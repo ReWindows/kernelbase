@@ -3083,6 +3083,12 @@
       "first_windows": "10.0.22621.5413",
       "key": "1770551956-669A4CC82BFB1CBFA4EF99C2C3983C06-1",
       "sha256": "4fa00802a42500a800ad8f73809b9215ac98e953a8d7f491812b595f005548b9"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.22621.5415",
+      "key": "3285955678-F11DC37B4C42AE6263CAEDD32B156CDB-1",
+      "sha256": "3f1fd1489416ff3afa384c4d5e148069af6cfba96d7d28fbf70f9511770f2fc0"
     }
   ],
   "format": 2,
