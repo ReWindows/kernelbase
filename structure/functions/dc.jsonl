@@ -24,3 +24,4 @@
 {"@id":"WerRegisterMemoryBlock","symbol_ids":["WerRegisterMemoryBlock"]}
 {"@id":"WerReportSubmit","symbol_ids":["WerReportSubmit"]}
 {"@id":"wcscmp","symbol_ids":["wcscmp"]}
+{"@id":"wistd::__function::__func<<lambda_6357837327afab38b027ae83b2b41896>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::operator()","symbol_ids":["wistd::__function::__func<<lambda_6357837327afab38b027ae83b2b41896>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::operator()"]}

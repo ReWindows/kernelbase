@@ -1,4 +1,3 @@
-{"@id":"<lambda_1374d4a9a6483183a9d9058edd1308db>::operator()","symbol_ids":["<lambda_1374d4a9a6483183a9d9058edd1308db>::operator()"]}
 {"@id":"??1?$ActivityData@VFeatureTuningTelemetry@details@fc@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ","symbol_ids":["??1?$ActivityData@VFeatureTuningTelemetry@details@fc@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ"]}
 {"@id":"??1?$_TlgActivityBase@V?$ActivityData@VFeatureTuningTelemetry@details@fc@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@$0EAAAAAAAAAAA@$04@@IEAA@XZ","symbol_ids":["??1?$_TlgActivityBase@V?$ActivityData@VFeatureTuningTelemetry@details@fc@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@$0EAAAAAAAAAAA@$04@@IEAA@XZ"]}
 {"@id":"??1?$unique_ptr@UStoredTestData@details@tip2@@U?$default_delete@UStoredTestData@details@tip2@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@UStoredTestData@details@tip2@@U?$default_delete@UStoredTestData@details@tip2@@@std@@@std@@QEAA@XZ"]}
@@ -15,6 +14,7 @@
 {"@id":"GetExitCodeProcess","symbol_ids":["GetExitCodeProcess"]}
 {"@id":"GetLongPathNameA$fin$0","symbol_ids":["GetLongPathNameA$fin$0"]}
 {"@id":"GuardCheckLongJumpTarget","symbol_ids":["GuardCheckLongJumpTarget"]}
+{"@id":"IsoSessionGetAgentOwnerInfo","symbol_ids":["IsoSessionGetAgentOwnerInfo"]}
 {"@id":"NlsGetCodePageFromLocale","symbol_ids":["NlsGetCodePageFromLocale"]}
 {"@id":"PathMatchSingleSpec","symbol_ids":["PathMatchSingleSpec"]}
 {"@id":"RegRestoreKeyW","symbol_ids":["RegRestoreKeyW"]}

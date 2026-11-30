@@ -1,4 +1,3 @@
-{"@id":"<lambda_89bd3235cc0dd2b5e15f5250b62e583b>::operator()","symbol_ids":["<lambda_89bd3235cc0dd2b5e15f5250b62e583b>::operator()"]}
 {"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z","symbol_ids":["?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z"]}
 {"@id":"?EnumeratePackageAliases@@YAJ_NIIIPEAXAEAI2@Z","symbol_ids":["?EnumeratePackageAliases@@YAJ_NIIIPEAXAEAI2@Z"]}
@@ -22,3 +21,4 @@
 {"@id":"PathCchCanonicalize","symbol_ids":["PathCchCanonicalize"]}
 {"@id":"UrlGetPartW","symbol_ids":["UrlGetPartW"]}
 {"@id":"ValStateReleaseValues","symbol_ids":["ValStateReleaseValues"]}
+{"@id":"wistd::__function::__func<<lambda_3dbac45967955aacffbedb835f180c59>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()","symbol_ids":["wistd::__function::__func<<lambda_3dbac45967955aacffbedb835f180c59>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()"]}
