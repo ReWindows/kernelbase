@@ -2,6 +2,7 @@
 {"@id":"?IsSeparator@@YAHPEBG@Z","symbol_ids":["?IsSeparator@@YAHPEBG@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?RtlStringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?RtlStringCchCatW@@YAJPEAG_KPEBG@Z","RtlStringCchCatW"]}
+{"@id":"?push_back@?$vector_nothrow@V?$unique_ptr@UStoredTestData@details@tip@@U?$default_delete@UStoredTestData@details@tip@@@std@@@std@@@tip@@QEAA_N$$QEAV?$unique_ptr@UStoredTestData@details@tip@@U?$default_delete@UStoredTestData@details@tip@@@std@@@std@@@Z","symbol_ids":["?push_back@?$vector_nothrow@V?$unique_ptr@UStoredTestData@details@tip@@U?$default_delete@UStoredTestData@details@tip@@@std@@@std@@@tip@@QEAA_N$$QEAV?$unique_ptr@UStoredTestData@details@tip@@U?$default_delete@UStoredTestData@details@tip@@@std@@@std@@@Z"]}
 {"@id":"ComSvcsLogError","symbol_ids":["ComSvcsLogError"]}
 {"@id":"CreateThreadpool","symbol_ids":["CreateThreadpool"]}
 {"@id":"DsGetDcNameWithAccountW","symbol_ids":["DsGetDcNameWithAccountW","InternetConvertUrlFromWireToWideChar"]}

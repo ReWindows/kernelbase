@@ -1,6 +1,7 @@
 {"@id":"?BuildQuery@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildQuery@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"]}
 {"@id":"?IsLockdownSKU@@YAJPEAH@Z","symbol_ids":["?IsLockdownSKU@@YAJPEAH@Z","IsLockdownSKU"]}
 {"@id":"?OpenAppContainerKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z","symbol_ids":["?OpenAppContainerKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z","AppContainerRegistration::OpenAppContainerKey"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"BaseRegQueryMultipleValuesOld","symbol_ids":["BaseRegQueryMultipleValuesOld"]}
 {"@id":"BasepDisableLocalFileBuffering","symbol_ids":["BasepDisableLocalFileBuffering"]}
 {"@id":"BasepIsCopyCancelled","symbol_ids":["BasepIsCopyCancelled"]}

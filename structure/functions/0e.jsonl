@@ -5,6 +5,8 @@
 {"@id":"?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ","symbol_ids":["?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ","StateEnumerator<AtomSettingsItemFetcher>::EnumerateNextItem"]}
 {"@id":"?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ","symbol_ids":["?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ"]}
 {"@id":"?LastLiveSegment@@YAPEAGPEAGKH@Z","symbol_ids":["?LastLiveSegment@@YAPEAGPEAGKH@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?clear@?$vector_nothrow@UAggregateReport@details@tip@@@tip@@QEAAXXZ","symbol_ids":["?clear@?$vector_nothrow@UAggregateReport@details@tip@@@tip@@QEAAXXZ"]}
 {"@id":"GetLastError","symbol_ids":["GetLastError"]}
 {"@id":"GetSafeClsidOrAlternateClsid","symbol_ids":["GetSafeClsidOrAlternateClsid"]}
 {"@id":"IsoPrefixBrowserAppQualifierToName","symbol_ids":["IsoPrefixBrowserAppQualifierToName"]}
