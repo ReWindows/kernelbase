@@ -10,10 +10,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1371160,"/size":96,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_RefreshPackageInfoPpgStatic@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452384,"/size":160,"@id":"AttachConsole"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1219264,"/size":288,"@id":"CommitStateAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1608020,"/size":52,"@id":"Feature_Win32alacarteSupport_PROC_THREAD_ATTRIBUTE_JOB_LIST__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1608036,"/size":52,"@id":"Feature_Win32alacarteSupport_PROC_THREAD_ATTRIBUTE_JOB_LIST__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530880,"/size":132,"@id":"LoadResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512928,"/size":96,"@id":"PathFileExistsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1097908,"/size":428,"@id":"TelGetNumericPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1233632,"/size":32,"@id":"api_ms_win_appmodel_advertisingid_l1_1_0_CreateNewAdvertisingId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1647424,"/size":16,"@id":"glCheckFramebufferStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1647440,"/size":16,"@id":"glCheckFramebufferStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834080,"/size":348,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}

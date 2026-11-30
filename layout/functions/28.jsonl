@@ -12,8 +12,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":920688,"/size":784,"@id":"GetSpecificDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161344,"/size":240,"@id":"IsCharAlphaA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615208,"/size":136,"@id":"McTemplateU0qjj_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1652160,"/size":15,"@id":"MsiLocateComponentA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1655408,"/size":19,"@id":"RpcAsyncCancelCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1652176,"/size":15,"@id":"MsiLocateComponentA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1655424,"/size":19,"@id":"RpcAsyncCancelCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":613364,"/size":188,"@id":"ValidateStringArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666136,"/size":92,"@id":"WerpAcquirePebLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1225734,"/size":18,"@id":"__imp_load_BaseRegGetVersion"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1313532,"/size":63,"@id":"<lambda_2243a144df1cbb0bc97dfe9653e92ee4>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1642832,"/size":48,"@id":"?EfsDllDplAppKeyCachingFeatureEnabled@@YAHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1642848,"/size":48,"@id":"?EfsDllDplAppKeyCachingFeatureEnabled@@YAHPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1322152,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1389236,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648864,"/size":16,"@id":"?GetPeripheralNameByMask@@YAPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648880,"/size":16,"@id":"?GetPeripheralNameByMask@@YAPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1405608,"/size":48,"@id":"?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1120996,"/size":76,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111084,"/size":340,"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":453928,"/size":160,"@id":"InitExeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20360,"/size":248,"@id":"InsertFullWidthFormC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285248,"/size":768,"@id":"IsWellKnownSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1652384,"/size":32,"@id":"LsFetchAppendToCurrentSubline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1652400,"/size":32,"@id":"LsFetchAppendToCurrentSubline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647712,"/size":112,"@id":"MulDiv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1195268,"/size":673,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1297040,"/size":64,"@id":"PathAddBackslashA"}

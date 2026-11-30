@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1533144,"/size":172,"@id":"??$ReportFailure_GetLastError@$01@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":856964,"/size":44,"@id":"??$reset@PEAG@?$unique_ptr@$$BY0A@GU?$function_deleter@P6AXPEAX@Z$1?SRCache_Free@@YAX0@Z@wil@@@wistd@@QEAAXPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1644656,"/size":16,"@id":"?DispBrokerTraceLogHelper@@YAXKPEBDPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644672,"/size":16,"@id":"?DispBrokerTraceLogHelper@@YAXKPEBDPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481872,"/size":68,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1390104,"/size":804,"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1529476,"/size":68,"@id":"?_Tidy_deallocate@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXXZ"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1430376,"/size":104,"@id":"McTemplateU0jj_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1295360,"/size":64,"@id":"QueryThreadpoolStackInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1100176,"/size":112,"@id":"RegDeleteTreeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1656496,"/size":26,"@id":"SHBindToParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1656512,"/size":26,"@id":"SHBindToParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1190624,"/size":216,"@id":"SetConsoleNumberOfCommandsInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1249056,"/size":128,"@id":"StrCatChainW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1388112,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}

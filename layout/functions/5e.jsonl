@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":795868,"/size":252,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1221000,"/size":216,"@id":"?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1152176,"/size":120,"@id":"?record_usage@failure_subscription_manager@details@wil@@AEAAXKAEBUWilFailureSubscriptionInfo@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1679899,"/size":22,"@id":"BaseFiberStart$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1679915,"/size":22,"@id":"BaseFiberStart$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456564,"/size":696,"@id":"ConsoleInitializeServerData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":837808,"/size":32,"@id":"CreateWaitableTimerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1049648,"/size":456,"@id":"DefineDosDeviceW"}
@@ -19,9 +19,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1244372,"/size":220,"@id":"MakeFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":784148,"/size":352,"@id":"OpenCustomLocaleKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1116000,"/size":24,"@id":"OpenPackageInfoByFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1654048,"/size":48,"@id":"PSGetNamedValueAndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1654064,"/size":48,"@id":"PSGetNamedValueAndPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28992,"/size":864,"@id":"QueryRegSortVersionDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175968,"/size":1216,"@id":"RegQueryValueExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":764912,"/size":932,"@id":"ResolveLocaleHashNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1680901,"/size":48,"@id":"WerpRegisterDumpCollection$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1680917,"/size":48,"@id":"WerpRegisterDumpCollection$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1237846,"/size":18,"@id":"__imp_load_BasepQueryModuleChpeSettings2"}

@@ -12,12 +12,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1245744,"/size":112,"@id":"DsMakePasswordCredentialsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266564,"/size":156,"@id":"ExtractClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1435376,"/size":48,"@id":"FillConsoleOutputCharacterW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1659760,"/size":32,"@id":"GetCurrentExpressionId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1614448,"/size":128,"@id":"GetSystemLeapSecondInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659776,"/size":32,"@id":"GetCurrentExpressionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1614464,"/size":128,"@id":"GetSystemLeapSecondInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462056,"/size":312,"@id":"GetTzSpecificTimeBias"}
 {"/cfg_edges":[],"/instructions":[],"/rva":933816,"/size":300,"@id":"KGetUnlockSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":914144,"/size":128,"@id":"OpenThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164800,"/size":288,"@id":"PathFindFileNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412336,"/size":96,"@id":"RegCreateKeyExW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1612928,"/size":272,"@id":"SetCommConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1667473,"/size":27,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1612944,"/size":272,"@id":"SetCommConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1667489,"/size":27,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}

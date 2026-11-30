@@ -9,9 +9,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1041936,"/size":80,"@id":"CreateThreadpoolCleanupGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280484,"/size":128,"@id":"DeepCopyString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450172,"/size":104,"@id":"EnumTableGetRootState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1608000,"/size":20,"@id":"Feature_DecoupleAppContainerAndIntegrityLevel__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1608016,"/size":20,"@id":"Feature_DecoupleAppContainerAndIntegrityLevel__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520996,"/size":396,"@id":"GetConstructedLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834880,"/size":36,"@id":"InitializeCriticalSectionAndSpinCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1657936,"/size":27,"@id":"TdhGetProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1659008,"/size":12,"@id":"VariantToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1657952,"/size":27,"@id":"TdhGetProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659024,"/size":12,"@id":"VariantToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1212032,"/size":12,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}

@@ -11,11 +11,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1039192,"/size":372,"@id":"BasepInitializeNtCopyChunkContexts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548528,"/size":2128,"@id":"BasepLoadLibraryAsDataFileInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1132720,"/size":116,"@id":"CreateEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1626284,"/size":52,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1626300,"/size":52,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1141392,"/size":160,"@id":"GetCurrentPackageContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39280,"/size":104,"@id":"GetSortHashValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":801948,"/size":200,"@id":"IsValidCurrencyFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1652304,"/size":14,"@id":"LsCreateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1652320,"/size":14,"@id":"LsCreateContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128160,"/size":1776,"@id":"PathCchCombineEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1110160,"/size":84,"@id":"QueryUnbiasedInterruptTimePrecise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1218336,"/size":348,"@id":"ReclaimVirtualMemory"}

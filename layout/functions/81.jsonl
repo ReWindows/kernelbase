@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":110056,"/size":136,"@id":"?TranslateEscapedOctetW@@YAEPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1345836,"/size":380,"@id":"?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":848576,"/size":424,"@id":"BasepAllocateActivationContextActivationBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650080,"/size":35,"@id":"FastMimeGetFileExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650096,"/size":35,"@id":"FastMimeGetFileExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1008596,"/size":72,"@id":"GetAsciiDigit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451544,"/size":172,"@id":"GetLocaleFileInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39212,"/size":68,"@id":"GetSortVersionDllTableEntry"}
@@ -13,11 +13,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1034768,"/size":96,"@id":"GetUserPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":820656,"/size":64,"@id":"IsValidSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1107488,"/size":292,"@id":"NotifyRedirectedStringChange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1655632,"/size":9,"@id":"SampGetHasNeverTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1655648,"/size":9,"@id":"SampGetHasNeverTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":942736,"/size":576,"@id":"SearchPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1657872,"/size":40,"@id":"SqmGetMachineId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1657888,"/size":40,"@id":"SqmGetMachineId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":943776,"/size":100,"@id":"StringCopyWorkerA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661520,"/size":16,"@id":"WerUnregisterMemoryBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1660864,"/size":19,"@id":"WerpRestartApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1660880,"/size":19,"@id":"WerpRestartApplication"}
 {"/cfg_edges":[],"/instructions":[],"/rva":723184,"/size":256,"@id":"Wow64NtQueryValueKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":995856,"/size":64,"@id":"_initterm"}

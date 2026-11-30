@@ -10,19 +10,19 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":260400,"/size":1664,"@id":"BaseRegQueryInfoKeyOldInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17984,"/size":416,"@id":"CharLowerBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1125584,"/size":160,"@id":"CheckIfStateChangeNotificationExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648080,"/size":18,"@id":"DRMIsWindowProtected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648096,"/size":18,"@id":"DRMIsWindowProtected"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1197308,"/size":108,"@id":"DeleteCurrentUserRegValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1607948,"/size":52,"@id":"Feature_DecoupleAppContainerAndIntegrityLevel__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1665824,"/size":35,"@id":"FindResourceExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1607964,"/size":52,"@id":"Feature_DecoupleAppContainerAndIntegrityLevel__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1665840,"/size":35,"@id":"FindResourceExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1434480,"/size":16,"@id":"GetConsoleCommandHistoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1381568,"/size":144,"@id":"GetProcessesUsingPackageDependency"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1240192,"/size":205,"@id":"IsProcessPrngGuidPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1274656,"/size":64,"@id":"IsValidLanguageGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1204716,"/size":136,"@id":"NlsSetUserLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1653536,"/size":20,"@id":"VarDiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653552,"/size":20,"@id":"VarDiv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1241664,"/size":736,"@id":"VerFindFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":760800,"/size":208,"@id":"VirtualFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1200076,"/size":66,"@id":"WerpPathTail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1071552,"/size":208,"@id":"WriteFileGather"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1678881,"/size":24,"@id":"lstrcpynA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1678897,"/size":24,"@id":"lstrcpynA$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1329396,"/size":55,"@id":"wil::details::lambda_call<<lambda_0b89d972cdc021a9e9c3f69c46f7cdee> >::~lambda_call<<lambda_0b89d972cdc021a9e9c3f69c46f7cdee> >"}

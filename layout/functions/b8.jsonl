@@ -18,7 +18,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1038800,"/size":88,"@id":"K32QueryWorkingSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336960,"/size":1200,"@id":"LCMapStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1128880,"/size":80,"@id":"VirtualAllocFromApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648368,"/size":7,"@id":"WfpRIORegisterBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648384,"/size":7,"@id":"WfpRIORegisterBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1043872,"/size":136,"@id":"WriteStateAtomValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1234128,"/size":32,"@id":"api_ms_win_core_perfcounters_l1_1_0_PerfDecrementULongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1552368,"/size":12,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_2>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__clone"}
