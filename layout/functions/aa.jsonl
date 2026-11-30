@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":758800,"/size":60,"@id":"InitJapaneseEraStruct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459436,"/size":456,"@id":"IsFileOwnedByTrustedInstaller"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394224,"/size":48,"@id":"IsValidAcl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":975760,"/size":29,"@id":"PerfStartProviderEx#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":975744,"/size":29,"@id":"PerfStartProviderEx#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":981360,"/size":11,"@id":"SHPackDispParams"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518711,"/size":6,"@id":"memcpy"}
