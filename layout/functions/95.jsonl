@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":91044,"/size":56,"@id":"?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446576,"/size":528,"@id":"CreatePipe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":926864,"/size":16,"@id":"FwStringBuild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538240,"/size":164,"@id":"GetComputerNameExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538224,"/size":164,"@id":"GetComputerNameExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395344,"/size":48,"@id":"GetSystemTimePreciseAsFileTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554136,"/size":78,"@id":"IsAppxValidatePackagesPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554120,"/size":78,"@id":"IsAppxValidatePackagesPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473028,"/size":116,"@id":"MapKanaWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68432,"/size":168,"@id":"SHRegCreateUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27520,"/size":60,"@id":"UnregisterStateChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548803,"/size":12,"@id":"__imp_load_QueryActCtxSettingsWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930656,"/size":30,"@id":"wnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548787,"/size":12,"@id":"__imp_load_QueryActCtxSettingsWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930720,"/size":30,"@id":"wnsprintfW"}
