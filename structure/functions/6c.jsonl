@@ -1,3 +1,4 @@
+{"@id":"??$parse_type@J@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@J@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
 {"@id":"??1?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","??1AutoHandleModule@Common@@QEAA@XZ"]}
 {"@id":"??3@YAXPEAX_K@Z","symbol_ids":["??3@YAXPEAX_K@Z"]}
 {"@id":"?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z","symbol_ids":["?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z"]}
@@ -5,6 +6,8 @@
 {"@id":"?GetAppType@PackagedCreateProcess@@CA?AW4_PackagedAppType@@AEBVApplication_NoThrow@Entity@Cache@StateRepository@@@Z","symbol_ids":["?GetAppType@PackagedCreateProcess@@CA?AW4_PackagedAppType@@AEBVApplication_NoThrow@Entity@Cache@StateRepository@@@Z"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?Return_GetLastErrorMsg@in1diag3@details@wil@@YAJPEAXIPEBD1ZZ","symbol_ids":["?Return_GetLastErrorMsg@in1diag3@details@wil@@YAJPEAXIPEBD1ZZ"]}
+{"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIH@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDIH@Z"]}
+{"@id":"?static_change_callback@?$config_api@Vregistry_store@fc@@@fc@@CAXPEAXAEBV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z","symbol_ids":["?static_change_callback@?$config_api@Vregistry_store@fc@@@fc@@CAXPEAXAEBV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z"]}
 {"@id":"AccessibleChildren","symbol_ids":["AccessibleChildren"]}
 {"@id":"AddMonitorW","symbol_ids":["AddMonitorW","AddPrintProvidorW","AddPrinterDriverW"]}
 {"@id":"AppXReleaseAppXContext","symbol_ids":["AppXReleaseAppXContext"]}

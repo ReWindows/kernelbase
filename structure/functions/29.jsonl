@@ -9,7 +9,10 @@
 {"@id":"?TpmCertGetWindowsAik@@YAJ_KPEA_K@Z","symbol_ids":["?TpmCertGetWindowsAik@@YAJ_KPEA_K@Z"]}
 {"@id":"?TryOpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z","symbol_ids":["?TryOpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z","AppXMiniRepository::TryOpenPackageKey"]}
 {"@id":"?VanUIManager_CreateInstance@@YAJPEAPEAUIVanUIManager@@@Z","symbol_ids":["?VanUIManager_CreateInstance@@YAJPEAPEAUIVanUIManager@@@Z"]}
+{"@id":"?advance@read_buffer@fc_tson@@QEAAPEAEXZ","symbol_ids":["?advance@read_buffer@fc_tson@@QEAAPEAEXZ","?advance@read_buffer@tson@@QEAAPEAEXZ"]}
+{"@id":"?erase@?$vector_nothrow@Ufeature_storage@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAAXPEAUfeature_storage@?$config_api@Vregistry_store@fc@@@2@@Z","symbol_ids":["?erase@?$vector_nothrow@Ufeature_storage@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAAXPEAUfeature_storage@?$config_api@Vregistry_store@fc@@@2@@Z"]}
 {"@id":"?finish@write_buffer@tson@@QEAAJXZ","symbol_ids":["?finish@write_buffer@tson@@QEAAJXZ"]}
+{"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIJ@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDIJ@Z"]}
 {"@id":"AddAuditAccessAce","symbol_ids":["AddAuditAccessAce"]}
 {"@id":"AdjustForBias","symbol_ids":["AdjustForBias"]}
 {"@id":"AllocateAndCopyPointerData","symbol_ids":["AllocateAndCopyPointerData"]}

@@ -2,12 +2,12 @@
 {"@id":"??$?0AEBUpiecewise_construct_t@std@@V?$tuple@AEBU_GUID@@@1@V?$tuple@$$V@1@@?$_Tree_temp_node@U?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@std@@QEAA@AEAU?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@PEAX@1@AEBUpiecewise_construct_t@1@$$QEAV?$tuple@AEBU_GUID@@@1@$$QEAV?$tuple@$$V@1@@Z","symbol_ids":["??$?0AEBUpiecewise_construct_t@std@@V?$tuple@AEBU_GUID@@@1@V?$tuple@$$V@1@@?$_Tree_temp_node@U?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@std@@QEAA@AEAU?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@PEAX@1@AEBUpiecewise_construct_t@1@$$QEAV?$tuple@AEBU_GUID@@@1@$$QEAV?$tuple@$$V@1@@Z"]}
 {"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z","symbol_ids":["??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"]}
 {"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
-{"@id":"??_ETestInProductionTelemetry@details@tip2@@UEAAPEAXI@Z","symbol_ids":["??_ETestInProductionTelemetry@details@tip2@@UEAAPEAXI@Z","??_GTestInProductionTelemetry@details@tip2@@UEAAPEAXI@Z"]}
 {"@id":"?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z"]}
 {"@id":"?CopySegment@URL@@QEAAPEBGPEBGPEAVURL_STRING@@PEAH@Z","symbol_ids":["?CopySegment@URL@@QEAAPEBGPEBGPEAVURL_STRING@@PEAH@Z","URL::CopySegment"]}
 {"@id":"?DebugTest@@YAGGPEAD@Z","symbol_ids":["?DebugTest@@YAGGPEAD@Z"]}
 {"@id":"?GetReportingHash@details@tip2@@YAIAEBUTipReportingInfo@@@Z","symbol_ids":["?GetReportingHash@details@tip2@@YAIAEBUTipReportingInfo@@@Z"]}
 {"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ","symbol_ids":["?NotifyFragment@URL_STRING@@QEAAXXZ"]}
+{"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIK@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDIK@Z"]}
 {"@id":"AccountsMgmtQueryAccountProperties","symbol_ids":["AccountsMgmtQueryAccountProperties"]}
 {"@id":"AttestationCreateSession","symbol_ids":["AttestationCreateSession"]}
 {"@id":"AuthzInitializeCompoundContext","symbol_ids":["AuthzInitializeCompoundContext"]}

@@ -5,6 +5,7 @@
 {"@id":"?ProcessEapAuthPacket@@YAK_KPEAXP6AX1K1@Z1PEAPEAX@Z","symbol_ids":["?ProcessEapAuthPacket@@YAK_KPEAXP6AX1K1@Z1PEAPEAX@Z"]}
 {"@id":"?ProcessTraceDLOAD@@YAKPEA_KKPEAU_FILETIME@@1@Z","symbol_ids":["?ProcessTraceDLOAD@@YAKPEA_KKPEAU_FILETIME@@1@Z"]}
 {"@id":"?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z","symbol_ids":["?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z"]}
+{"@id":"?__move@?$__func@P6AXIW4__FC_Report_Kind@@IPEBDJPEAX@_E$$A6AXI0I1J2@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AXIW4__FC_Report_Kind@@IPEBDJPEAX@Z@23@@Z","symbol_ids":["?__move@?$__func@P6AXIW4__FC_Report_Kind@@IPEBDJPEAX@_E$$A6AXI0I1J2@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AXIW4__FC_Report_Kind@@IPEBDJPEAX@Z@23@@Z"]}
 {"@id":"AfpAdminConnect","symbol_ids":["AfpAdminConnect"]}
 {"@id":"ApplyThemeSections","symbol_ids":["ApplyThemeSections"]}
 {"@id":"AuthzSetAppContainerInformation","symbol_ids":["AuthzSetAppContainerInformation"]}

@@ -7,6 +7,7 @@
 {"@id":"?ParseApplicationUserModelId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z","symbol_ids":["?ParseApplicationUserModelId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z"]}
 {"@id":"?TpmCertGetHealthCorrelationId@@YAJPEAGPEAI0@Z","symbol_ids":["?TpmCertGetHealthCorrelationId@@YAJPEAGPEAI0@Z"]}
 {"@id":"?_Throw_tree_length_error@std@@YAXXZ","symbol_ids":["?_Throw_tree_length_error@std@@YAXXZ","?_Xlen_string@std@@YAXXZ","?_Xlength@?$vector@EU?$allocator@E@details_abi@tip2@@@std@@CAXXZ","?_Xlength@?$vector@GU?$allocator@G@details_abi@tip2@@@std@@CAXXZ","?_Xlength@?$vector@IU?$allocator@I@details_abi@tip2@@@std@@CAXXZ","?_Xlength@?$vector@UAggregateReport@details@tip2@@U?$allocator@UAggregateReport@details@tip2@@@details_abi@3@@std@@CAXXZ","?_Xlength@?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@CAXXZ","?_Xlength@?$vector@UTestIdentifierAndProps@details@tip2@@U?$allocator@UTestIdentifierAndProps@details@tip2@@@details_abi@3@@std@@CAXXZ"]}
+{"@id":"?start_array@json_writer@details@fc_tson@@UEAAJPEBDI_K@Z","symbol_ids":["?start_array@json_writer@details@fc_tson@@UEAAJPEBDI_K@Z"]}
 {"@id":"AllocCodePageHashTable","symbol_ids":["AllocCodePageHashTable"]}
 {"@id":"BaseSetDnsDomain","symbol_ids":["BaseSetDnsDomain"]}
 {"@id":"CheckForAppRecommendationServiceRedirectFromCVList","symbol_ids":["CheckForAppRecommendationServiceRedirectFromCVList"]}

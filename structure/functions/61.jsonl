@@ -10,6 +10,7 @@
 {"@id":"?Prettify@internal@rapidjson@@YAPEADPEADHHH@Z","symbol_ids":["?Prettify@internal@rapidjson@@YAPEADPEADHHH@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Tip2@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Tip2@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?WriteDouble@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NN@Z","symbol_ids":["?WriteDouble@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NN@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?feclient_EdpQueryCredServiceInfo@@YAJW4_EDP_CRED_SVC_INFO_TYPE@@PEBG1PEAU_EDP_CRED_SVC_INFO_CXT@@PEAPEAU_EDP_CRED_SVC_INFO@@@Z","symbol_ids":["?feclient_EdpQueryCredServiceInfo@@YAJW4_EDP_CRED_SVC_INFO_TYPE@@PEBG1PEAU_EDP_CRED_SVC_INFO_CXT@@PEAPEAU_EDP_CRED_SVC_INFO@@@Z"]}
 {"@id":"ASN1charstring_free","symbol_ids":["ASN1charstring_free"]}
 {"@id":"AdjustTokenGroups","symbol_ids":["AdjustTokenGroups"]}

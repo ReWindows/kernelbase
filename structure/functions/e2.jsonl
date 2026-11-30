@@ -6,6 +6,7 @@
 {"@id":"?FormatTagFromWfx@@YAGPEBUtWAVEFORMATEX@@@Z","symbol_ids":["?FormatTagFromWfx@@YAGPEBUtWAVEFORMATEX@@@Z"]}
 {"@id":"?TpmGatherTpmData@@YAXPEAG@Z","symbol_ids":["?TpmGatherTpmData@@YAXPEAG@Z","ASN1ztchar16string_free","SanitizeForPrivacy","mySysFreeString"]}
 {"@id":"?feclient_EfsClientGetEncryptedFileVersion@@YAKPEBGPEAK1@Z","symbol_ids":["?feclient_EfsClientGetEncryptedFileVersion@@YAKPEBGPEAK1@Z"]}
+{"@id":"?publish_config_updates_for_change_time@registry_store@fc@@AEBAJW4change_time@2@AEBV?$vector_nothrow@I@2@@Z","symbol_ids":["?publish_config_updates_for_change_time@registry_store@fc@@AEBAJW4change_time@2@AEBV?$vector_nothrow@I@2@@Z"]}
 {"@id":"ASN1BEREncExplicitTag","symbol_ids":["ASN1BEREncExplicitTag"]}
 {"@id":"BaseFiberStart","symbol_ids":["BaseFiberStart"]}
 {"@id":"BrRegisterBrokeredEvent","symbol_ids":["BrRegisterBrokeredEvent"]}

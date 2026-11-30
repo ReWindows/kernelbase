@@ -3,6 +3,7 @@
 {"@id":"?PAL_BluetoothOpenFirewall@Nfp@@YAJ_NK_KGPEAPEAUIBluetoothBrokeredSession@@@Z","symbol_ids":["?PAL_BluetoothOpenFirewall@Nfp@@YAJ_NK_KGPEAPEAUIBluetoothBrokeredSession@@@Z"]}
 {"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@ByteBuffer@Common@@QEAAJK@Z","Common::ByteBuffer::SetLength"]}
 {"@id":"?WilApiImpl_RecordFeatureError@details@wil@@YAXIPEBUFEATURE_ERROR@@@Z","symbol_ids":["?WilApiImpl_RecordFeatureError@details@wil@@YAXIPEBUFEATURE_ERROR@@@Z"]}
+{"@id":"?query_config@?$config_api@Vregistry_store@fc@@@fc@@QEAAJIW4__FC_Query_Flags@@PEAU__FC_Config_Info@@@Z","symbol_ids":["?query_config@?$config_api@Vregistry_store@fc@@@fc@@QEAAJIW4__FC_Query_Flags@@PEAU__FC_Config_Info@@@Z"]}
 {"@id":"ASN1BEREncZeroMultibyteString","symbol_ids":["ASN1BEREncZeroMultibyteString","ASN1DEREncZeroMultibyteString"]}
 {"@id":"AddDependencyToProcessPackageGraph_IsBetterMatch","symbol_ids":["AddDependencyToProcessPackageGraph_IsBetterMatch"]}
 {"@id":"AppXGetApplicationData","symbol_ids":["AppXGetApplicationData"]}

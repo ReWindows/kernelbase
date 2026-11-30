@@ -4,6 +4,7 @@
 {"@id":"?WldpQueryWindowsLockdownRestriction@@YAJPEAW4WLDP_WINDOWS_LOCKDOWN_RESTRICTION@@@Z","symbol_ids":["?WldpQueryWindowsLockdownRestriction@@YAJPEAW4WLDP_WINDOWS_LOCKDOWN_RESTRICTION@@@Z"]}
 {"@id":"?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","StateChangeNotification::WriteStateName"]}
 {"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z"]}
+{"@id":"?serialize@fc@@YAJAEBUconfig@1@AEAV?$vector_nothrow@E@1@@Z","symbol_ids":["?serialize@fc@@YAJAEBUconfig@1@AEAV?$vector_nothrow@E@1@@Z"]}
 {"@id":"BasepInitializeFindFileHandle","symbol_ids":["BasepInitializeFindFileHandle"]}
 {"@id":"CM_Get_HW_Prof_Flags_ExW","symbol_ids":["CM_Get_HW_Prof_Flags_ExW"]}
 {"@id":"CanonicalizedComparePropVal","symbol_ids":["CanonicalizedComparePropVal"]}

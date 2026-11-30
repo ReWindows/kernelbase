@@ -8,6 +8,7 @@
 {"@id":"?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z","symbol_ids":["?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z","?HotPlugEjectDeviceEx@@YAKPEAUHWND__@@PEBGK@Z"]}
 {"@id":"?OpenByHostName@AppUriHandlerIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z","symbol_ids":["?OpenByHostName@AppUriHandlerIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_NiwTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_NiwTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCbCopyW@@YAJPEAG_KPEBG@Z","StringCbCopyW"]}
 {"@id":"ASN1BERDecZeroChar32String","symbol_ids":["ASN1BERDecZeroChar32String"]}
 {"@id":"AddSecurityPackageA","symbol_ids":["AddSecurityPackageA"]}

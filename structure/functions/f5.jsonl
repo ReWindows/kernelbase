@@ -4,7 +4,6 @@
 {"@id":"?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z","symbol_ids":["?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z","AppContainerRegistration::RegisterSid"]}
 {"@id":"?ResetUpdateAPISpacesCaps@@YAXXZ","symbol_ids":["?ResetUpdateAPISpacesCaps@@YAXXZ","CoVrfNotifyExtraOleUninit","CoVrfNotifyOleInit","CoVrfNotifyOleUninit","CoVrfShouldCallOleInit","CtfImmAppCompatEnableIMEonProtectedCode","CtfImmCoUninitialize","DelayLoad_SetLastNtStatusAndWin32Error","FWDestroyExtensionDllCriticalSection","FXSAPIFree","FwAddrChangeSourceShutdown","FwChangeSourceShutdown","FwInitMemoryMgr","FwShutdownMemoryMgr","FwVerifyNoHeapLeaks","I_CertWnfEnableFlushCache","LoadLocalFonts","LoadRemoteFonts","RevertProcessPrivileges","UnInitializeRAS","myFreeColumnDisplayNames","myRegisterMemDump"]}
 {"@id":"?TestCreate@ProcessTestManager@details@tip2@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@W4TestProperties@@PEBDAEAU_GUID@@@Z","symbol_ids":["?TestCreate@ProcessTestManager@details@tip2@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@W4TestProperties@@PEBDAEAU_GUID@@@Z"]}
-{"@id":"?consume_n@read_buffer@tson@@QEAA_NPEAX_K@Z","symbol_ids":["?consume_n@read_buffer@tson@@QEAA_NPEAX_K@Z"]}
 {"@id":"ASN1EncSetError","symbol_ids":["ASN1EncSetError"]}
 {"@id":"AuthzInitializeObjectAccessAuditEvent2","symbol_ids":["AuthzInitializeObjectAccessAuditEvent2"]}
 {"@id":"Bcp47FromCompactTagInternal","symbol_ids":["Bcp47FromCompactTagInternal"]}

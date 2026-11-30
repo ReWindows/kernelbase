@@ -2,6 +2,7 @@
 {"@id":"?CreateCacheMapIfNeeded@Common@@YAJXZ","symbol_ids":["?CreateCacheMapIfNeeded@Common@@YAJXZ"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?ProcessGroupPolicyCompletedInternal@@YAKPEAU_GUID@@_KK@Z","symbol_ids":["?ProcessGroupPolicyCompletedInternal@@YAKPEAU_GUID@@_KK@Z","ProcessGroupPolicyCompleted"]}
+{"@id":"?Provider@FeatureTuningTelemetry@details@fc@@SAQEBU_tlgProvider_t@@XZ","symbol_ids":["?Provider@FeatureTuningTelemetry@details@fc@@SAQEBU_tlgProvider_t@@XZ"]}
 {"@id":"?QueryAllTracesWDLOAD@@YAKPEAPEAU_EVENT_TRACE_PROPERTIES@@KPEAK@Z","symbol_ids":["?QueryAllTracesWDLOAD@@YAKPEAPEAU_EVENT_TRACE_PROPERTIES@@KPEAK@Z"]}
 {"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z","symbol_ids":["?ReleaseMutex@details@wil@@YAXPEAX@Z","wil::details::ReleaseMutex"]}
 {"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z","symbol_ids":["?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z","StateChangeNotification::Unregister"]}

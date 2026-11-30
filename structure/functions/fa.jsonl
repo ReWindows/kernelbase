@@ -7,6 +7,7 @@
 {"@id":"?SetRoamingLastObservedChangeTime@StateSpace@@QEAAJPEBU_FILETIME@@@Z","symbol_ids":["?SetRoamingLastObservedChangeTime@StateSpace@@QEAAJPEBU_FILETIME@@@Z"]}
 {"@id":"?StartTimer@TestExpirationTimer@details@tip2@@AEAAXXZ","symbol_ids":["?StartTimer@TestExpirationTimer@details@tip2@@AEAAXXZ"]}
 {"@id":"?TpmCertInstallEkCertInRegistry@@YAJPEAEI@Z","symbol_ids":["?TpmCertInstallEkCertInRegistry@@YAJPEAEI@Z"]}
+{"@id":"?is_tson_string@fc_tson@@YA_NPEBDAEA_K@Z","symbol_ids":["?is_tson_string@fc_tson@@YA_NPEBDAEA_K@Z","?is_tson_string@tson@@YA_NPEBDAEA_K@Z"]}
 {"@id":"ADsEnumerateNext","symbol_ids":["ADsEnumerateNext"]}
 {"@id":"AccessCheck#1","symbol_ids":["AccessCheck"]}
 {"@id":"AuthBrokerCreateClientContext","symbol_ids":["AuthBrokerCreateClientContext"]}

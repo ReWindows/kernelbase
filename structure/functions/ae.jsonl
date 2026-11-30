@@ -15,6 +15,7 @@
 {"@id":"DevObjCreateDeviceInfoList","symbol_ids":["DevObjCreateDeviceInfoList"]}
 {"@id":"DriverPackageEnumDriversW","symbol_ids":["DriverPackageEnumDriversW"]}
 {"@id":"EdpAuditRead","symbol_ids":["EdpAuditRead"]}
+{"@id":"FeatureTuningInitializeGlobals","symbol_ids":["FeatureTuningInitializeGlobals"]}
 {"@id":"FlushPrinter","symbol_ids":["FlushPrinter"]}
 {"@id":"FreeWorkerProcessCapabilities","symbol_ids":["FreeWorkerProcessCapabilities"]}
 {"@id":"FwAllocCheckSize","symbol_ids":["FwAllocCheckSize","FwBaseAllocCheckSize"]}

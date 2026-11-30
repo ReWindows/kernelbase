@@ -4,6 +4,7 @@
 {"@id":"??8details@tip2@@YA_NAEBUAggregateReportId@01@0@Z","symbol_ids":["??8details@tip2@@YA_NAEBUAggregateReportId@01@0@Z"]}
 {"@id":"?CloseFidoAuthenticationSession@@YAJPEAX@Z","symbol_ids":["?CloseFidoAuthenticationSession@@YAJPEAX@Z","HTTP2IISDirectReceive","HTTP2IISSenderDirectSend","HTTP2PlugChannelDirectSend","HTTP_Abort","HTTP_Recv","HttpSendIdentifyResponse","PdhCloseQuery","PdhCollectQueryData","PdhRemoveCounter","Query_Main","RpcServerInterfaceGroupActivate","RpcServerInterfaceGroupClose","Send_AndRecvUdpWithParam","SrpRestoreEnterpriseContext"]}
 {"@id":"?ResetStructuredStateLocality@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@@Z","symbol_ids":["?ResetStructuredStateLocality@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@@Z"]}
+{"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDI0_K@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDI0_K@Z"]}
 {"@id":"AccessCheckAndAuditAlarmW","symbol_ids":["AccessCheckAndAuditAlarmW"]}
 {"@id":"AddResourceAttributeAce","symbol_ids":["AddResourceAttributeAce"]}
 {"@id":"AddScopedPolicyIDAce","symbol_ids":["AddScopedPolicyIDAce"]}
