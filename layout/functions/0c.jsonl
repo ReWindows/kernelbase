@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":812480,"/size":32,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812672,"/size":32,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259540,"/size":1174,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243124,"/size":156,"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231800,"/size":454,"@id":"?PackageNameAndPublisherIdFromFamilyName@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82560,"/size":593,"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812544,"/size":32,"@id":"CreateTouchTooltip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498688,"/size":9,"@id":"IsDialUpConnection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812736,"/size":32,"@id":"CreateTouchTooltip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498672,"/size":9,"@id":"IsDialUpConnection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471344,"/size":328,"@id":"PerfpEnumerateInstances"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216736,"/size":656,"@id":"RegQueryInfoKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406640,"/size":528,"@id":"UpdateProcThreadAttribute"}

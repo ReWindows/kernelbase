@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":766368,"/size":224,"@id":"AllocateUserPhysicalPagesNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766384,"/size":224,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467744,"/size":208,"@id":"BasePrepareReasonContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497648,"/size":6,"@id":"EaCreateAggregatedEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497680,"/size":6,"@id":"EaCreateAggregatedEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97764,"/size":60,"@id":"FindLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442992,"/size":96,"@id":"GetFileMUIPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444832,"/size":48,"@id":"GetProductInfo"}
@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":182432,"/size":112,"@id":"GetSystemDefaultLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416000,"/size":64,"@id":"IdnToAscii"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504898,"/size":32,"@id":"LocalUnlock$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818112,"/size":17,"@id":"PSPropertyBag_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816032,"/size":17,"@id":"PSPropertyBag_ReadStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":626816,"/size":208,"@id":"PathCchStripPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480272,"/size":48,"@id":"RefreshPolicyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481824,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}

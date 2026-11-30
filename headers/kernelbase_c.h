@@ -2528,6 +2528,7 @@ extern "C" {
 // Export: SHUpdateImageW (ABI unverified)
 // Export: SamDsExtFree (ABI unverified)
 // Export: SamICopyCurrentDomainAccountSettings (ABI unverified)
+// Export: SamIFreeAuthzSecurityAttributesInfo (ABI unverified)
 // Export: SamIFreeClaimsBlob (ABI unverified)
 // Export: SamIFreeDecodedClaimsSet (ABI unverified)
 // Export: SamIFreeLookupNamesInfo (ABI unverified)

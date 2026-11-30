@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61048,"/size":71,"@id":"?OpenIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323008,"/size":248,"@id":"BaseRegGetUserPrefixLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267248,"/size":304,"@id":"CopyFile2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775440,"/size":224,"@id":"GetCommMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722592,"/size":136,"@id":"PsmEqualPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775456,"/size":224,"@id":"GetCommMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722608,"/size":136,"@id":"PsmEqualPackage"}
