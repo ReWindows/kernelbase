@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":794368,"/size":28,"@id":"??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":914516,"/size":136,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798120,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429752,"/size":200,"@id":"BaseRegTranslateToMachineClassKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294792,"/size":1296,"@id":"BasepConvertWin32AttributeList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768860,"/size":104,"@id":"BasepRemoteIsSMBv1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450080,"/size":156,"@id":"CreateTimerQueueTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469280,"/size":184,"@id":"DisablePredefinedHandleTableInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923760,"/size":128,"@id":"GetCurrentTargetPlatformContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177080,"/size":248,"@id":"GetGeoInfoWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420896,"/size":800,"@id":"GetProcessMitigationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848736,"/size":100,"@id":"NlsDestroyProcessCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":913680,"/size":128,"@id":"ProductIdFromPackageFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":973840,"/size":96,"@id":"StmAllocateFlat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130416,"/size":48,"@id":"StrChrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562912,"/size":140,"@id":"__imp_load_GetGPOListInternalAWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557976,"/size":76,"@id":"__security_init_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":935700,"/size":75,"@id":"`anonymous namespace'::Remover::DeleteFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794560,"/size":28,"@id":"??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":914708,"/size":136,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798312,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427080,"/size":200,"@id":"BaseRegTranslateToMachineClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289032,"/size":1296,"@id":"BasepConvertWin32AttributeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769052,"/size":104,"@id":"BasepRemoteIsSMBv1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447824,"/size":156,"@id":"CreateTimerQueueTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464048,"/size":184,"@id":"DisablePredefinedHandleTableInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923952,"/size":128,"@id":"GetCurrentTargetPlatformContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255464,"/size":248,"@id":"GetGeoInfoWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413920,"/size":800,"@id":"GetProcessMitigationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848928,"/size":100,"@id":"NlsDestroyProcessCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":913872,"/size":128,"@id":"ProductIdFromPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":974032,"/size":96,"@id":"StmAllocateFlat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208800,"/size":48,"@id":"StrChrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564432,"/size":140,"@id":"__imp_load_GetGPOListInternalAWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559496,"/size":76,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":935892,"/size":75,"@id":"`anonymous namespace'::Remover::DeleteFileW"}

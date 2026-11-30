@@ -9,5 +9,6 @@
 {"@id":"HeapSummary","symbol_ids":["HeapSummary"]}
 {"@id":"IsCharAlphaNumericA","symbol_ids":["IsCharAlphaNumericA"]}
 {"@id":"IsValidLocaleName","symbol_ids":["IsValidLocaleName"]}
+{"@id":"IsValidRelativeSecurityDescriptor#1","symbol_ids":["IsValidRelativeSecurityDescriptor"]}
 {"@id":"SHRegWriteUSValueW","symbol_ids":["SHRegWriteUSValueW"]}
 {"@id":"SetUserGeoID","symbol_ids":["SetUserGeoID"]}
