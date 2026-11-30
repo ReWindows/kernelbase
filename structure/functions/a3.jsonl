@@ -2,6 +2,7 @@
 {"@id":"?Reset@ShStrW@@QEAAXXZ","symbol_ids":["?Reset@ShStrW@@QEAAXXZ"]}
 {"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z","symbol_ids":["?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z"]}
 {"@id":"AddAuditAccessAceEx","symbol_ids":["AddAuditAccessAceEx"]}
+{"@id":"AddConsoleAliasInternal","symbol_ids":["AddConsoleAliasInternal"]}
 {"@id":"CStdStubBuffer_DebugServerQueryInterface","symbol_ids":["CStdStubBuffer_DebugServerQueryInterface"]}
 {"@id":"CharPrevExA","symbol_ids":["CharPrevExA"]}
 {"@id":"EnumCalendarInfoW","symbol_ids":["EnumCalendarInfoW"]}

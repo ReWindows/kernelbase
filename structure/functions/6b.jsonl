@@ -7,7 +7,6 @@
 {"@id":"GetWsChangesInternal","symbol_ids":["GetWsChangesInternal"]}
 {"@id":"OpenStateExplicitForUserSidString","symbol_ids":["OpenStateExplicitForUserSidString"]}
 {"@id":"PsspDefaultProcessHeapAllocRoutine","symbol_ids":["PsspDefaultProcessHeapAllocRoutine"]}
-{"@id":"StringCchCopyW","symbol_ids":["StringCchCopyW"]}
 {"@id":"WSAEnumNetworkEvents","symbol_ids":["WSAEnumNetworkEvents"]}
 {"@id":"Wow64SetThreadDefaultGuestMachine","symbol_ids":["Wow64SetThreadDefaultGuestMachine"]}
 {"@id":"WriteFileEx","symbol_ids":["WriteFileEx"]}

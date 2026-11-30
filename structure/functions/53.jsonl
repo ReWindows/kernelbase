@@ -1,5 +1,7 @@
+{"@id":"<lambda_dfff7f03d4eeb29ba7545ad6a40a5f7b>::operator()","symbol_ids":["<lambda_dfff7f03d4eeb29ba7545ad6a40a5f7b>::operator()"]}
 {"@id":"BasepCopyGetSMBCAChunkInfo","symbol_ids":["BasepCopyGetSMBCAChunkInfo"]}
 {"@id":"BasepIsKernelDebuggerPresent","symbol_ids":["BasepIsKernelDebuggerPresent"]}
+{"@id":"GetConsoleAliasExesW","symbol_ids":["GetConsoleAliasExesW"]}
 {"@id":"GetPortFromUrlScheme","symbol_ids":["GetPortFromUrlScheme"]}
 {"@id":"GetWCDecomposedSBErr","symbol_ids":["GetWCDecomposedSBErr"]}
 {"@id":"GlobalMemoryStatusEx","symbol_ids":["GlobalMemoryStatusEx"]}

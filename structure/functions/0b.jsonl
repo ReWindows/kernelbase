@@ -1,9 +1,9 @@
 {"@id":"?DefaultDetectServer@URL@@AEAAHXZ","symbol_ids":["?DefaultDetectServer@URL@@AEAAHXZ"]}
 {"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","FileBreakServer"]}
-{"@id":"?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z","symbol_ids":["?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z"]}
 {"@id":"BasepGetComputerNameExWRtlAlloc","symbol_ids":["BasepGetComputerNameExWRtlAlloc"]}
 {"@id":"CreateHardLinkW$fin$0","symbol_ids":["CreateHardLinkW$fin$0"]}
 {"@id":"FindNextChangeNotification","symbol_ids":["FindNextChangeNotification"]}
+{"@id":"GetConsoleAliasA","symbol_ids":["GetConsoleAliasA"]}
 {"@id":"InitializeSid","symbol_ids":["InitializeSid"]}
 {"@id":"MakeAbsoluteSD","symbol_ids":["MakeAbsoluteSD"]}
 {"@id":"PathCombineW#1","symbol_ids":["PathCombineW"]}

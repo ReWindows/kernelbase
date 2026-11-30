@@ -5,9 +5,11 @@
 {"@id":"CreateHardLinkA","symbol_ids":["CreateHardLinkA"]}
 {"@id":"FlsGetValue","symbol_ids":["FlsGetValue"]}
 {"@id":"GdipGetCompositingQuality","symbol_ids":["GdipGetCompositingQuality","GdipGetInterpolationMode","GdipGetPixelOffsetMode","GdipGetSmoothingMode"]}
+{"@id":"GetConsoleAliasesInternal","symbol_ids":["GetConsoleAliasesInternal"]}
 {"@id":"GetFileAttributesA","symbol_ids":["GetFileAttributesA"]}
 {"@id":"GetInstalledMUILanguages","symbol_ids":["GetInstalledMUILanguages"]}
 {"@id":"McGenControlCallbackV2","symbol_ids":["McGenControlCallbackV2"]}
+{"@id":"PackageFamilyNameFromFullName","symbol_ids":["PackageFamilyNameFromFullName"]}
 {"@id":"PathRemoveFileSpecW","symbol_ids":["PathRemoveFileSpecW"]}
 {"@id":"PssWalkMarkerRewind","symbol_ids":["PssWalkMarkerRewind","PssWalkMarkerSeekToBeginning"]}
 {"@id":"PsspValidateWin32WalkMarker$filt$0","symbol_ids":["PsspValidateWin32WalkMarker$filt$0"]}
@@ -18,4 +20,4 @@
 {"@id":"Win32Rename","symbol_ids":["Win32Rename"]}
 {"@id":"__imp_load_DsWriteNgcKeyWWorker","symbol_ids":["__imp_load_DsWriteNgcKeyWWorker"]}
 {"@id":"`WerpAddRuntimeDllToPEB'::`1'::fin$0","symbol_ids":["`WerpAddRuntimeDllToPEB'::`1'::fin$0"]}
-{"@id":"wil_details_SetHasNotificationStateCallback","symbol_ids":["wil_details_SetHasNotificationStateCallback"]}
+{"@id":"api_ms_win_stateseparation_helpers_l1_1_0_GetPersistedFileLocationW","symbol_ids":["api_ms_win_stateseparation_helpers_l1_1_0_GetPersistedFileLocationW","api_ms_win_stateseparation_helpers_l1_1_0_GetPersistedRegistryLocationW","api_ms_win_stateseparation_helpers_l1_1_0_GetPersistedRegistryValueW","api_ms_win_stateseparation_helpers_l1_1_0_GetRegistryValueWithFallbackW"]}

@@ -1,5 +1,5 @@
-{"@id":"?CreateSubKey@RegistryKey@Common@@QEAAJPEBGKKQEAU_SECURITY_ATTRIBUTES@@AEAVAutoHandleHKEY@2@PEAK@Z","symbol_ids":["?CreateSubKey@RegistryKey@Common@@QEAAJPEBGKKQEAU_SECURITY_ATTRIBUTES@@AEAVAutoHandleHKEY@2@PEAK@Z","Common::RegistryKey::CreateSubKey"]}
-{"@id":"?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z","symbol_ids":["?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z"]}
+{"@id":"?CreateSubKey@RegistryKey@Common@@QEAAJPEBGKKQEAU_SECURITY_ATTRIBUTES@@AEAVAutoHandleHKEY@2@PEAK@Z","symbol_ids":["?CreateSubKey@RegistryKey@Common@@QEAAJPEBGKKQEAU_SECURITY_ATTRIBUTES@@AEAVAutoHandleHKEY@2@PEAK@Z"]}
+{"@id":"?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z","symbol_ids":["?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z","EscapeSegmentsGetNeededSize"]}
 {"@id":"?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z","symbol_ids":["?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z"]}
 {"@id":"?SchemeTypeFromStringW@@YA?AW4URL_SCHEME@@PEBGK@Z","symbol_ids":["?SchemeTypeFromStringW@@YA?AW4URL_SCHEME@@PEBGK@Z"]}
 {"@id":"?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z","symbol_ids":["?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z"]}

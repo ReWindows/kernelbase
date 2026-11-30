@@ -1,3 +1,4 @@
+{"@id":"??$IsStringProhibited@G@ReservedForLocalUse@@YA_N_KPEBG@Z","symbol_ids":["??$IsStringProhibited@G@ReservedForLocalUse@@YA_N_KPEBG@Z","ReservedForLocalUse::IsStringProhibited<unsigned short>"]}
 {"@id":"?DetectPath@URL@@QEAAHXZ","symbol_ids":["?DetectPath@URL@@QEAAHXZ"]}
 {"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","symbol_ids":["?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","wil::details::LogFailure"]}
 {"@id":"GetSystemDefaultUILanguage","symbol_ids":["GetSystemDefaultUILanguage"]}

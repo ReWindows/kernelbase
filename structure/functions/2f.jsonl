@@ -3,7 +3,6 @@
 {"@id":"BaseRegOpenClassKey","symbol_ids":["BaseRegOpenClassKey"]}
 {"@id":"BasepIsProcessLongPathAwareByManifest","symbol_ids":["BasepIsProcessLongPathAwareByManifest"]}
 {"@id":"GetCompressedFileSizeW","symbol_ids":["GetCompressedFileSizeW"]}
-{"@id":"GetFileAttributesExInternal","symbol_ids":["GetFileAttributesExInternal"]}
 {"@id":"GetNTFileName","symbol_ids":["GetNTFileName"]}
 {"@id":"GetPackageId","symbol_ids":["GetPackageId"]}
 {"@id":"PsspThunkWin32Nt_PROCESS_INFORMATION","symbol_ids":["PsspThunkWin32Nt_PROCESS_INFORMATION"]}
@@ -18,3 +17,4 @@
 {"@id":"WerRegisterFile","symbol_ids":["WerRegisterFile"]}
 {"@id":"_VerifySourceString","symbol_ids":["_VerifySourceString"]}
 {"@id":"__imp_load_BaseElevationPostProcessing","symbol_ids":["__imp_load_BaseElevationPostProcessing"]}
+{"@id":"ext_ms_win_hyperv_hvemulation_l1_1_0_WHvEmulatorCreateEmulator","symbol_ids":["ext_ms_win_hyperv_hvemulation_l1_1_0_WHvEmulatorCreateEmulator","ext_ms_win_hyperv_hvemulation_l1_1_0_WHvEmulatorDestroyEmulator","ext_ms_win_hyperv_hvemulation_l1_1_0_WHvEmulatorTryIoEmulation","ext_ms_win_hyperv_hvemulation_l1_1_0_WHvEmulatorTryMmioEmulation","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvCancelRunVirtualProcessor","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvCreatePartition","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvCreateVirtualProcessor","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvDeletePartition","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvDeleteVirtualProcessor","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvGetCapability","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvGetPartitionProperty","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvGetVirtualProcessorRegisters","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvMapGpaRange","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvRunVirtualProcessor","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvSetPartitionProperty","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvSetVirtualProcessorRegisters","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvSetupPartition","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvTranslateGva","ext_ms_win_hyperv_hvplatform_l1_1_0_WHvUnmapGpaRange"]}

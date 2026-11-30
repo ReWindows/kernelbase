@@ -2,6 +2,7 @@
 {"@id":"?Unsubscribe@StateChangeNotification@@QEAAJXZ","symbol_ids":["?Unsubscribe@StateChangeNotification@@QEAAJXZ","StateChangeNotification::Unsubscribe"]}
 {"@id":"AcquireIAMKey","symbol_ids":["AcquireIAMKey"]}
 {"@id":"BaseGetConsoleReference","symbol_ids":["BaseGetConsoleReference"]}
+{"@id":"GetConsoleAliasesLengthInternal","symbol_ids":["GetConsoleAliasesLengthInternal"]}
 {"@id":"OpenState","symbol_ids":["OpenState"]}
 {"@id":"SetTwoDigitYearInfo","symbol_ids":["SetTwoDigitYearInfo"]}
 {"@id":"SwitchedCloseHandleRaiseUMException_Current","symbol_ids":["SwitchedCloseHandleRaiseUMException_Current"]}

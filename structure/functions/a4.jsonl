@@ -12,4 +12,5 @@
 {"@id":"StrSlash","symbol_ids":["StrSlash"]}
 {"@id":"TracePrintfExA","symbol_ids":["TracePrintfExA"]}
 {"@id":"__imp_load_BasepSetFileEncryptionCompression","symbol_ids":["__imp_load_BasepSetFileEncryptionCompression"]}
+{"@id":"__imp_load_CompleteAppExecutionAliasProcessCreationEx","symbol_ids":["__imp_load_CompleteAppExecutionAliasProcessCreationEx"]}
 {"@id":"__imp_load_GetNextFgPolicyRefreshInfoInternalWorker","symbol_ids":["__imp_load_GetNextFgPolicyRefreshInfoInternalWorker"]}

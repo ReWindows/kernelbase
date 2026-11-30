@@ -1,5 +1,4 @@
-{"@id":"??1?$unique_any_t@V?$unique_storage@U?$handle_invalid_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$handle_invalid_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
-{"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBG0K@Z","symbol_ids":["?SetStringValue@RegistryKey@Common@@QEAAJPEBG0K@Z","Common::RegistryKey::SetStringValue"]}
+{"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBG0K@Z","symbol_ids":["?SetStringValue@RegistryKey@Common@@QEAAJPEBG0K@Z"]}
 {"@id":"?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"BaseNlsThreadCleanup","symbol_ids":["BaseNlsThreadCleanup"]}
 {"@id":"CoreUICallCreateConversationHost","symbol_ids":["CoreUICallCreateConversationHost","D3D12SerializeRootSignature"]}

@@ -13,4 +13,5 @@
 {"@id":"IsFolderPrivateForUser","symbol_ids":["IsFolderPrivateForUser","SHGetWindowSubclassData"]}
 {"@id":"SHRegDeleteEmptyUSKeyA","symbol_ids":["SHRegDeleteEmptyUSKeyA"]}
 {"@id":"StrCpyNW#1","symbol_ids":["StrCpyNW"]}
+{"@id":"__imp_load_PerformAppxLicenseRundownEx","symbol_ids":["__imp_load_PerformAppxLicenseRundownEx"]}
 {"@id":"ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime","symbol_ids":["ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime","ext_ms_win_ntuser_mouse_l1_1_0_GetDoubleClickTime","ext_ms_win_ntuser_mouse_l1_1_1_GetDoubleClickTime"]}

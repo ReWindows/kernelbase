@@ -17,4 +17,5 @@
 {"@id":"SHUnicodeToAnsiCP","symbol_ids":["SHUnicodeToAnsiCP"]}
 {"@id":"SetProcessAffinityUpdateMode","symbol_ids":["SetProcessAffinityUpdateMode"]}
 {"@id":"SettingSync_GetLocalBackupPath","symbol_ids":["SettingSync_GetLocalBackupPath"]}
+{"@id":"ValidateAppXAliasFallback","symbol_ids":["ValidateAppXAliasFallback"]}
 {"@id":"WdiGetQueuedResolutionExpirationDate","symbol_ids":["WdiGetQueuedResolutionExpirationDate","WdiGetScenarioInstanceCreatedDate"]}

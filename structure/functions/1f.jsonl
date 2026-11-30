@@ -1,7 +1,7 @@
+{"@id":"??1?$unique_ptr@VStateChangeNotification@@U?$default_delete@VStateChangeNotification@@@wistd@@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@VStateChangeNotification@@U?$default_delete@VStateChangeNotification@@@wistd@@@wistd@@QEAA@XZ"]}
 {"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z","symbol_ids":["?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z","Common::CryptoProvider::Create"]}
 {"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z","symbol_ids":["?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"]}
 {"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetSharedLocalFolder"]}
-{"@id":"?VerifyPackageFamilyName@Internal@ARI@@YAJPEBG@Z","symbol_ids":["?VerifyPackageFamilyName@Internal@ARI@@YAJPEBG@Z"]}
 {"@id":"AppModelStateManagerCleanup","symbol_ids":["AppModelStateManagerCleanup"]}
 {"@id":"FindFirstChangeNotificationW","symbol_ids":["FindFirstChangeNotificationW"]}
 {"@id":"GetPackageFullName","symbol_ids":["GetPackageFullName"]}

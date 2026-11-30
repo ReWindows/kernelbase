@@ -1,11 +1,13 @@
-{"@id":"<lambda_c96abd92b605b748e9d321ce51cd0c07>::operator()","symbol_ids":["<lambda_c96abd92b605b748e9d321ce51cd0c07>::operator()"]}
 {"@id":"?AreOptionsValidAndOptInLongPathAwareProcess@@YA_NAEAW4PATHCCH_OPTIONS@@@Z","symbol_ids":["?AreOptionsValidAndOptInLongPathAwareProcess@@YA_NAEAW4PATHCCH_OPTIONS@@@Z","AreOptionsValidAndOptInLongPathAwareProcess"]}
-{"@id":"?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z","symbol_ids":["?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z"]}
+{"@id":"?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z","symbol_ids":["?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z","BreakFragment"]}
 {"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"]}
+{"@id":"?IncrementStatusVersion@Internal@ARI@@YAJXZ","symbol_ids":["?IncrementStatusVersion@Internal@ARI@@YAJXZ"]}
 {"@id":"?PathIsVolumeGUIDWorker@@YA_NPEBG@Z","symbol_ids":["?PathIsVolumeGUIDWorker@@YA_NPEBG@Z","PathIsVolumeGUIDWorker"]}
 {"@id":"AllocateLocallyUniqueId","symbol_ids":["AllocateLocallyUniqueId"]}
 {"@id":"BaseRegOpenClassKeyFromLocation","symbol_ids":["BaseRegOpenClassKeyFromLocation"]}
 {"@id":"EnumProcessModules","symbol_ids":["EnumProcessModules","K32EnumProcessModules"]}
+{"@id":"GetConsoleAliasExesLengthInternal","symbol_ids":["GetConsoleAliasExesLengthInternal"]}
+{"@id":"GetCurrentConsoleFontEx","symbol_ids":["GetCurrentConsoleFontEx"]}
 {"@id":"GetCurrentDirectoryW","symbol_ids":["GetCurrentDirectoryW"]}
 {"@id":"GetProcessHeap","symbol_ids":["GetProcessHeap"]}
 {"@id":"GetSystemAppDataFolder","symbol_ids":["GetSystemAppDataFolder"]}

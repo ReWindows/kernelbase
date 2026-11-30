@@ -2,6 +2,7 @@
 {"@id":"?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z","symbol_ids":["?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z"]}
 {"@id":"?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z","symbol_ids":["?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z","Common::StringBuilder::InsertChars"]}
 {"@id":"?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z","symbol_ids":["?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z","SHUrlParse"]}
+{"@id":"AddConsoleAliasW","symbol_ids":["AddConsoleAliasW"]}
 {"@id":"AllocTables","symbol_ids":["AllocTables"]}
 {"@id":"BaseDllMapResourceIdW","symbol_ids":["BaseDllMapResourceIdW"]}
 {"@id":"BasepUnInitComputerNameCache","symbol_ids":["BasepUnInitComputerNameCache"]}
@@ -15,5 +16,4 @@
 {"@id":"PathFindFileNameA","symbol_ids":["PathFindFileNameA"]}
 {"@id":"RegCreateKeyExW#1","symbol_ids":["RegCreateKeyExW"]}
 {"@id":"SetCommConfig","symbol_ids":["SetCommConfig"]}
-{"@id":"__imp_load_CompleteAppExecutionAliasProcessCreation","symbol_ids":["__imp_load_CompleteAppExecutionAliasProcessCreation"]}
 {"@id":"`WerpAddGatherToPEB'::`1'::fin$0","symbol_ids":["`WerpAddGatherToPEB'::`1'::fin$0"]}

@@ -1,4 +1,3 @@
-{"@id":"<lambda_454d7a7ab382f606cf109829a7ded8ee>::operator()","symbol_ids":["<lambda_454d7a7ab382f606cf109829a7ded8ee>::operator()"]}
 {"@id":"??_GStateAtom@@QEAAPEAXI@Z","symbol_ids":["??_GStateAtom@@QEAAPEAXI@Z"]}
 {"@id":"?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z","symbol_ids":["?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z"]}
 {"@id":"?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJ_KPEBG1PEAPEAG@Z","symbol_ids":["?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJ_KPEBG1PEAPEAG@Z","ARI::DependencyMiniRepository::BuildFilenameForPackage"]}

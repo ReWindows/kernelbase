@@ -3,6 +3,7 @@
 {"@id":"ConsoleIsCallerInLowbox","symbol_ids":["ConsoleIsCallerInLowbox"]}
 {"@id":"CopyOffloadIncapableStatus","symbol_ids":["CopyOffloadIncapableStatus"]}
 {"@id":"EnumDeviceDrivers","symbol_ids":["EnumDeviceDrivers","K32EnumDeviceDrivers"]}
+{"@id":"ExpungeConsoleCommandHistoryInternal","symbol_ids":["ExpungeConsoleCommandHistoryInternal"]}
 {"@id":"ImpersonateNamedPipeClient","symbol_ids":["ImpersonateNamedPipeClient"]}
 {"@id":"LocalFree$filt$0","symbol_ids":["LocalFree$filt$0"]}
 {"@id":"MergeLNFixedVerInfo$filt$0","symbol_ids":["MergeLNFixedVerInfo$filt$0"]}

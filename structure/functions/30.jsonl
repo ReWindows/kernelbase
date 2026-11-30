@@ -1,4 +1,4 @@
-{"@id":"?GetUserProfileFolderPath@UserProfile@Common@@YAJW4PROFILE_FOLDER_ID@12@PEBGAEAVStringBuffer@2@@Z","symbol_ids":["?GetUserProfileFolderPath@UserProfile@Common@@YAJW4PROFILE_FOLDER_ID@12@PEBGAEAVStringBuffer@2@@Z"]}
+{"@id":"?GetUserProfileFolderPath@UserProfile@Common@@YAJW4PROFILE_FOLDER_ID@12@PEBGAEAVStringBuffer@2@@Z","symbol_ids":["?GetUserProfileFolderPath@UserProfile@Common@@YAJW4PROFILE_FOLDER_ID@12@PEBGAEAVStringBuffer@2@@Z","Common::UserProfile::GetUserProfileFolderPath"]}
 {"@id":"?PathCchRemoveBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z","symbol_ids":["?PathCchRemoveBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"]}
 {"@id":"?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z","symbol_ids":["?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z","RtlStringCchLengthW"]}
 {"@id":"BaseReadAppCompatDataForProcess","symbol_ids":["BaseReadAppCompatDataForProcess"]}

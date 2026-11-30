@@ -10,6 +10,7 @@
 {"@id":"GetTempPathW","symbol_ids":["GetTempPathW"]}
 {"@id":"HeapLock","symbol_ids":["HeapLock"]}
 {"@id":"ResetWriteWatch","symbol_ids":["ResetWriteWatch"]}
+{"@id":"StringStartsWith","symbol_ids":["StringStartsWith"]}
 {"@id":"_ParseSourceString","symbol_ids":["_ParseSourceString"]}
 {"@id":"_TlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv","_TlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv","_TlgDefineProvider_annotation__Tlgg_hKernelBaseTraceLoggingProviderProv"]}
 {"@id":"__imp_load_QueryActCtxWWorker","symbol_ids":["__imp_load_QueryActCtxWWorker"]}

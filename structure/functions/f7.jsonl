@@ -3,6 +3,7 @@
 {"@id":"?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z","symbol_ids":["?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z","_PrivOpenNonRelativeUSKeyW"]}
 {"@id":"BasepConvertMitigationPolicyFlags","symbol_ids":["BasepConvertMitigationPolicyFlags"]}
 {"@id":"CheckAllowDecryptedRemoteDestinationPolicy","symbol_ids":["CheckAllowDecryptedRemoteDestinationPolicy"]}
+{"@id":"GetExeName","symbol_ids":["GetExeName"]}
 {"@id":"MapTraditionalSimplified","symbol_ids":["MapTraditionalSimplified"]}
 {"@id":"NullTerminateRegSzString","symbol_ids":["NullTerminateRegSzString"]}
 {"@id":"OpenPackageInfoByFullNameForUser","symbol_ids":["OpenPackageInfoByFullNameForUser"]}

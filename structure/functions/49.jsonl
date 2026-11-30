@@ -8,5 +8,6 @@
 {"@id":"QueryIdleProcessorCycleTimeEx","symbol_ids":["QueryIdleProcessorCycleTimeEx"]}
 {"@id":"ReadConsoleInternal","symbol_ids":["ReadConsoleInternal"]}
 {"@id":"SetConsoleMode","symbol_ids":["SetConsoleMode"]}
+{"@id":"SetConsoleTitleInternal","symbol_ids":["SetConsoleTitleInternal"]}
 {"@id":"StringCopyWorkerW#2","symbol_ids":["StringCopyWorkerW"]}
 {"@id":"__imp_load_DsUnBindWWorker","symbol_ids":["__imp_load_DsUnBindWWorker"]}

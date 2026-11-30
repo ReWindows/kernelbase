@@ -1,4 +1,3 @@
-{"@id":"<lambda_577ff4f2e2820833a5e6647eddc9c80b>::operator()","symbol_ids":["<lambda_577ff4f2e2820833a5e6647eddc9c80b>::operator()"]}
 {"@id":"??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z","symbol_ids":["??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z","wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>::`scalar deleting destructor'"]}
 {"@id":"CreateMutexW","symbol_ids":["CreateMutexW"]}
 {"@id":"GetTickCount64","symbol_ids":["GetTickCount64"]}

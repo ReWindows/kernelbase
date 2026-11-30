@@ -1,10 +1,10 @@
-{"@id":"?AppModelPolicy_GetPolicy@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@@Z","symbol_ids":["?AppModelPolicy_GetPolicy@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@@Z"]}
 {"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0AEAVStringBuffer@Common@@@Z","symbol_ids":["?GetUserProfileFolderPathFromSid@@YAJPEBG0AEAVStringBuffer@Common@@@Z","GetUserProfileFolderPathFromSid"]}
-{"@id":"?SetStr@ShStrW@@QEAAJPEBGK@Z","symbol_ids":["?SetStr@ShStrW@@QEAAJPEBGK@Z","ShStrW::SetStr"]}
+{"@id":"?ProcessorArchitectureParseStringA@Common@@YAJPEBD_KPEAI@Z","symbol_ids":["?ProcessorArchitectureParseStringA@Common@@YAJPEBD_KPEAI@Z"]}
 {"@id":"BaseDllMapResourceIdA","symbol_ids":["BaseDllMapResourceIdA"]}
 {"@id":"BasepCsvCheckCopyChunkFile","symbol_ids":["BasepCsvCheckCopyChunkFile"]}
 {"@id":"CreateProcessInternalW$fin$2","symbol_ids":["CreateProcessInternalW$fin$2"]}
 {"@id":"GetCalendar","symbol_ids":["GetCalendar"]}
+{"@id":"GetConsoleAliasesLengthW","symbol_ids":["GetConsoleAliasesLengthW"]}
 {"@id":"GetConsoleInputExeNameA","symbol_ids":["GetConsoleInputExeNameA"]}
 {"@id":"GetCutOverTime","symbol_ids":["GetCutOverTime"]}
 {"@id":"GetNumaProximityNodeEx","symbol_ids":["GetNumaProximityNodeEx"]}
@@ -13,3 +13,4 @@
 {"@id":"PcwCompleteNotification","symbol_ids":["PcwCompleteNotification"]}
 {"@id":"SignalObjectAndWait","symbol_ids":["SignalObjectAndWait"]}
 {"@id":"ValStateUpdate","symbol_ids":["ValStateUpdate"]}
+{"@id":"ext_ms_win_resources_languageoverlay_l1_1_0_IsLanguageOverlayBlockedByPolicy","symbol_ids":["ext_ms_win_resources_languageoverlay_l1_1_0_IsLanguageOverlayBlockedByPolicy"]}

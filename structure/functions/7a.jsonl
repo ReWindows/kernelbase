@@ -12,7 +12,9 @@
 {"@id":"GetProcessHeaps","symbol_ids":["GetProcessHeaps"]}
 {"@id":"GetUserOverrideString","symbol_ids":["GetUserOverrideString"]}
 {"@id":"IsGlobalDeviceMap","symbol_ids":["IsGlobalDeviceMap"]}
+{"@id":"MapViewOfFile3FromApp","symbol_ids":["MapViewOfFile3FromApp"]}
 {"@id":"MarkThreadHandle","symbol_ids":["MarkThreadHandle"]}
+{"@id":"PackageNameAndPublisherIdFromFamilyNameA","symbol_ids":["PackageNameAndPublisherIdFromFamilyNameA"]}
 {"@id":"ReplaceFileExInternal$fin$0","symbol_ids":["ReplaceFileExInternal$fin$0"]}
 {"@id":"SetupSystemLocaleHashNode","symbol_ids":["SetupSystemLocaleHashNode"]}
 {"@id":"SleepConditionVariableCS","symbol_ids":["SleepConditionVariableCS"]}

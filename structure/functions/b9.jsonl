@@ -2,6 +2,7 @@
 {"@id":"?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAI@Z","symbol_ids":["?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAI@Z","ARI::DependencyMiniRepository::_DEPENDENCY_GRAPH::SizeAsPackageInfo"]}
 {"@id":"AltGetSystemDefaultUILanguage","symbol_ids":["AltGetSystemDefaultUILanguage"]}
 {"@id":"BasepMapModuleHandle","symbol_ids":["BasepMapModuleHandle"]}
+{"@id":"ConvertComNameToNumber","symbol_ids":["ConvertComNameToNumber"]}
 {"@id":"CreateThreadpoolWait","symbol_ids":["CreateThreadpoolWait"]}
 {"@id":"GetSystemLocaleHashNode","symbol_ids":["GetSystemLocaleHashNode"]}
 {"@id":"IsCharSpaceW","symbol_ids":["IsCharSpaceW"]}

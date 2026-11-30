@@ -1,6 +1,5 @@
 {"@id":"?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z","symbol_ids":["?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z"]}
 {"@id":"?ExtraSpaceIfNeeded@@YA_KW4PATHCCH_OPTIONS@@_K@Z","symbol_ids":["?ExtraSpaceIfNeeded@@YA_KW4PATHCCH_OPTIONS@@_K@Z","ExtraSpaceIfNeeded"]}
-{"@id":"?IsStringProhibited@ReservedForLocalUse@@YA_NIPEBG@Z","symbol_ids":["?IsStringProhibited@ReservedForLocalUse@@YA_NIPEBG@Z","ReservedForLocalUse::IsStringProhibited"]}
 {"@id":"ApphelpCheckShellObject","symbol_ids":["ApphelpCheckShellObject"]}
 {"@id":"BaseFormatTimeOut","symbol_ids":["BaseFormatTimeOut"]}
 {"@id":"ConvertGroupingWordsToInt","symbol_ids":["ConvertGroupingWordsToInt"]}

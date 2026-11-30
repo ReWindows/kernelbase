@@ -5,6 +5,7 @@
 {"@id":"DisableRegCachingForConstrainedImpersonation","symbol_ids":["DisableRegCachingForConstrainedImpersonation"]}
 {"@id":"DisplayUrlParseError","symbol_ids":["DisplayUrlParseError","PropVariantToBooleanWithDefault","PropVariantToInt32WithDefault","PropVariantToUInt32WithDefault","VariantToBooleanWithDefault","VariantToInt32WithDefault","VariantToUInt32WithDefault"]}
 {"@id":"EnumResourceLanguagesInternal$filt$0","symbol_ids":["EnumResourceLanguagesInternal$filt$0"]}
+{"@id":"GetGeoInfoEx","symbol_ids":["GetGeoInfoEx"]}
 {"@id":"ImmGetCompositionStringA","symbol_ids":["ImmGetCompositionStringA","ImmGetCompositionStringW"]}
 {"@id":"McTemplateU0jj","symbol_ids":["McTemplateU0jj"]}
 {"@id":"PathFileExistsA","symbol_ids":["PathFileExistsA"]}

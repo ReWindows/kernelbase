@@ -4,7 +4,6 @@
 {"@id":"CharLowerW","symbol_ids":["CharLowerW"]}
 {"@id":"CopySid","symbol_ids":["CopySid"]}
 {"@id":"NdrMesProcEncodeDecode2","symbol_ids":["NdrMesProcEncodeDecode2"]}
-{"@id":"OpenLangGroupsKey","symbol_ids":["OpenLangGroupsKey"]}
 {"@id":"PathIsPrefixA","symbol_ids":["PathIsPrefixA"]}
 {"@id":"PerfpAddInstanceToStream","symbol_ids":["PerfpAddInstanceToStream"]}
 {"@id":"ReadFile$filt$0","symbol_ids":["ReadFile$filt$0"]}

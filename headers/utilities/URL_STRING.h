@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 8 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 7 member(s).
 class URL_STRING {
 public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Accept@URL_STRING@@QEAAXPEBG@Z
-    void Accept(unsigned short const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Accept@URL_STRING@@QEAAXG@Z
     void Accept(unsigned short);

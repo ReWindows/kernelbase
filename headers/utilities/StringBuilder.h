@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 6 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 5 member(s).
 namespace Common {
 class StringBuilder {
 public:
@@ -11,9 +11,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AppendString@StringBuilder@Common@@QEAAJPEBG@Z
     long AppendString(unsigned short const *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AppendString@StringBuilder@Common@@QEAAJPEBUCOMMON_STRING@2@@Z
-    long AppendString(::Common::COMMON_STRING const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Insert@StringBuilder@Common@@QEAAJKK@Z
     long Insert(unsigned long, unsigned long);

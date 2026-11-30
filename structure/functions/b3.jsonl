@@ -1,6 +1,8 @@
-{"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z","_UnExpandEnvironmentString"]}
+{"@id":"?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"]}
+{"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z"]}
 {"@id":"BasepInitializeFindFileHandle","symbol_ids":["BasepInitializeFindFileHandle"]}
 {"@id":"CharNextA#1","symbol_ids":["CharNextA"]}
+{"@id":"DCompositionCreateCrossDeviceVisualHandle","symbol_ids":["DCompositionCreateCrossDeviceVisualHandle"]}
 {"@id":"DestroyCPHashNode","symbol_ids":["DestroyCPHashNode"]}
 {"@id":"FindTimeZoneCache","symbol_ids":["FindTimeZoneCache"]}
 {"@id":"GetCurrentActCtx","symbol_ids":["GetCurrentActCtx"]}
@@ -13,5 +15,6 @@
 {"@id":"RegOpenKeyExA","symbol_ids":["RegOpenKeyExA"]}
 {"@id":"ReservedForLocalUse::PackageListEntry::PopPackageEntry","symbol_ids":["ReservedForLocalUse::PackageListEntry::PopPackageEntry"]}
 {"@id":"SHCreateSessionKey","symbol_ids":["SHCreateSessionKey"]}
+{"@id":"SetUserGeoName","symbol_ids":["SetUserGeoName"]}
 {"@id":"__imp_load_GetCurrentActCtxWorker","symbol_ids":["__imp_load_GetCurrentActCtxWorker"]}
 {"@id":"__imp_load_PerfRegQueryValue","symbol_ids":["__imp_load_PerfRegQueryValue"]}

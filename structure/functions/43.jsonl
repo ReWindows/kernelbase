@@ -1,4 +1,3 @@
-{"@id":"??1AutoHandle@Common@@QEAA@XZ","symbol_ids":["??1AutoHandle@Common@@QEAA@XZ","Common::AutoHandle::~AutoHandle"]}
 {"@id":"?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z","symbol_ids":["?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z","StateAtom::Create"]}
 {"@id":"?PathCchCanonicalizeEx@@YAJPEAG_KPEBGW4PATHCCH_OPTIONS@@@Z","symbol_ids":["?PathCchCanonicalizeEx@@YAJPEAG_KPEBGW4PATHCCH_OPTIONS@@@Z","PathCchCanonicalizeEx"]}
 {"@id":"?WerpAddMetadataToPEB@@YAJPEAU_WER_METADATA@@@Z","symbol_ids":["?WerpAddMetadataToPEB@@YAJPEAU_WER_METADATA@@@Z"]}

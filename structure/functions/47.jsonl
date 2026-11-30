@@ -1,7 +1,9 @@
-{"@id":"?CheckIfProgIdExistsForUser@@YAJAEAVRegistryKey@Common@@PEAXAEA_N@Z","symbol_ids":["?CheckIfProgIdExistsForUser@@YAJAEAVRegistryKey@Common@@PEAXAEA_N@Z"]}
+{"@id":"<lambda_f9bf5f6e6d67481dba0a34289b8d9168>::operator()","symbol_ids":["<lambda_f9bf5f6e6d67481dba0a34289b8d9168>::operator()"]}
+{"@id":"?CheckIfProgIdExistsForUser@@YAJAEAVRegistryKey@Common@@PEAXAEA_N@Z","symbol_ids":["?CheckIfProgIdExistsForUser@@YAJAEAVRegistryKey@Common@@PEAXAEA_N@Z","CheckIfProgIdExistsForUser"]}
 {"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z","symbol_ids":["?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z","Common::SidHelper::GetCurrentUserSid"]}
 {"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"]}
 {"@id":"DebugActiveProcess","symbol_ids":["DebugActiveProcess"]}
+{"@id":"GetCurrentConsoleFont","symbol_ids":["GetCurrentConsoleFont"]}
 {"@id":"GetModuleHandleW","symbol_ids":["GetModuleHandleW"]}
 {"@id":"GetPackagePathByFullName","symbol_ids":["GetPackagePathByFullName"]}
 {"@id":"LogRuntimeDestroyPackageFamilyRegistryEnumerateError","symbol_ids":["LogRuntimeDestroyPackageFamilyRegistryEnumerateError"]}

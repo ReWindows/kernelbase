@@ -1,9 +1,10 @@
 {"@id":"??_GStateContainer@@QEAAPEAXI@Z","symbol_ids":["??_GStateContainer@@QEAAPEAXI@Z"]}
 {"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z","symbol_ids":["?ReleaseMutex@details@wil@@YAXPEAX@Z"]}
-{"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z","symbol_ids":["?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z","StateChangeNotification::Unregister"]}
+{"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z","symbol_ids":["?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z"]}
 {"@id":"?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
 {"@id":"?WerpHeapCreate@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z","symbol_ids":["?WerpHeapCreate@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z","WerpHeapCreate"]}
 {"@id":"BasepTpIoCallback","symbol_ids":["BasepTpIoCallback"]}
+{"@id":"CreateLookasidePath","symbol_ids":["CreateLookasidePath"]}
 {"@id":"CreateThreadpoolCleanupGroup","symbol_ids":["CreateThreadpoolCleanupGroup"]}
 {"@id":"EnumTableGetRootState","symbol_ids":["EnumTableGetRootState"]}
 {"@id":"GetConstructedLanguageName","symbol_ids":["GetConstructedLanguageName"]}

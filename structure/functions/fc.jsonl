@@ -1,4 +1,6 @@
+{"@id":"?GetAutoUpdatePolicy@@YAJPEAPEAG@Z","symbol_ids":["?GetAutoUpdatePolicy@@YAJPEAPEAG@Z","?ReleaseAutoUpdatePolicy@@YAJPEAPEAG@Z","?ReleaseEnterprisePolicyValue@@YAJPEAPEAUtagEnterprisePolicyValue_V1@@@Z","?ReleaseUpdatePolicyValue@@YAJPEAPEAUtagUpdatePolicyValue_V1@@@Z","CoGetContextToken","CoIncrementMTAUsage","CreateHrtfEngineFactory","CreateOutlookApp","CreateResourceManagerClientProxy","FmsFreeEnumerator","FmsInitializeEnumerator","GetAllHostNames","GetCurrentProcessExplicitAppUserModelID","GetCurrentWindow","GetSettingsEnvironmentInstance","SHCreateThreadUndoManager","SHGetDesktopFolder","SHGetMalloc","SHGetThreadUndoManager","WSDXMLCreateContext"]}
 {"@id":"?OpenProcess@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z","symbol_ids":["?OpenProcess@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z"]}
+{"@id":"?PackageNameAndPublisherIdFromFamilyName@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z","symbol_ids":["?PackageNameAndPublisherIdFromFamilyName@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z"]}
 {"@id":"?ReportFailure_GetLastErrorHrMsg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@1PEAD@Z","symbol_ids":["?ReportFailure_GetLastErrorHrMsg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@1PEAD@Z"]}
 {"@id":"?WalkSetting@WalkStructuredState@@CAJPEAXAEBUtag_STATE_ENUM_ITEM@@AEBU_FILETIME@@22@Z","symbol_ids":["?WalkSetting@WalkStructuredState@@CAJPEAXAEBUtag_STATE_ENUM_ITEM@@AEBU_FILETIME@@22@Z"]}
 {"@id":"BasepCreateProcessParameters","symbol_ids":["BasepCreateProcessParameters"]}
@@ -8,9 +10,9 @@
 {"@id":"GetPublisherCacheFolder","symbol_ids":["GetPublisherCacheFolder"]}
 {"@id":"LeaveCriticalPolicySectionInternal","symbol_ids":["LeaveCriticalPolicySectionInternal"]}
 {"@id":"LocalBaseRegQueryValue","symbol_ids":["LocalBaseRegQueryValue"]}
-{"@id":"OpenJapaneseCalendarKey","symbol_ids":["OpenJapaneseCalendarKey"]}
 {"@id":"PeekNamedPipe$filt$0","symbol_ids":["PeekNamedPipe$filt$0"]}
 {"@id":"PsmCreateKey","symbol_ids":["PsmCreateKey"]}
 {"@id":"PssWalkMarkerGetPosition","symbol_ids":["PssWalkMarkerGetPosition","PssWalkMarkerTell"]}
 {"@id":"StrCSpnA","symbol_ids":["StrCSpnA"]}
 {"@id":"TrySubmitThreadpoolCallback","symbol_ids":["TrySubmitThreadpoolCallback"]}
+{"@id":"VirtualAlloc2FromApp","symbol_ids":["VirtualAlloc2FromApp"]}

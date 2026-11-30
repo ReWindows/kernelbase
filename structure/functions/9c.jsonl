@@ -9,6 +9,7 @@
 {"@id":"ICClose","symbol_ids":["ICClose","ICGetInfo"]}
 {"@id":"LsCreateSubline","symbol_ids":["LsCreateSubline","LsDestroyContext","LsDestroyLine","LsDestroySubline","LsDisplayLine","LsDisplaySubline","LsEnumLine","LsEnumSubline","LsForceBreakSubline","LsGetHihLsimethods","LsGetMinDurBreaks","LsGetReverseLsimethods","LsGetRubyLsimethods","LsGetSpecialEffectsSubline","LsGetTatenakayokoLsimethods","LsGetWarichuLsimethods","LsMatchPresSubline","LsQueryLineCpPpoint","LsQueryLineDup","LsQueryLinePointPcp","LsSetBreakSubline","LsSetBreaking","LsSetCompression","LsSetDoc","LsSetExpansion","LsSetModWidthPairs","LsTruncateSubline","LsdnFinishRegular","LsdnQueryObjDimRange","LsdnSubmitSublines","LssbFDonePresSubline","LssbFIsSublineEmpty","LssbGetObjDimSubline"]}
 {"@id":"PerfSetULongCounterValue","symbol_ids":["PerfSetULongCounterValue"]}
+{"@id":"ResetThreadUIPreferredLanguage","symbol_ids":["ResetThreadUIPreferredLanguage"]}
 {"@id":"SHRegWriteUSValueA","symbol_ids":["SHRegWriteUSValueA"]}
 {"@id":"TlsFree","symbol_ids":["TlsFree"]}
 {"@id":"WerUnregisterAdditionalProcess","symbol_ids":["WerUnregisterAdditionalProcess"]}

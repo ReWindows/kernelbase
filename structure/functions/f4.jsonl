@@ -8,6 +8,7 @@
 {"@id":"GetExitCodeProcess","symbol_ids":["GetExitCodeProcess"]}
 {"@id":"GetLongPathNameA$fin$0","symbol_ids":["GetLongPathNameA$fin$0"]}
 {"@id":"GuardCheckLongJumpTarget","symbol_ids":["GuardCheckLongJumpTarget"]}
+{"@id":"NlsGetCodePageFromLocale","symbol_ids":["NlsGetCodePageFromLocale"]}
 {"@id":"PathMatchSingleSpec","symbol_ids":["PathMatchSingleSpec"]}
 {"@id":"RegRestoreKeyW","symbol_ids":["RegRestoreKeyW"]}
 {"@id":"SetCurrentDirectoryA","symbol_ids":["SetCurrentDirectoryA"]}

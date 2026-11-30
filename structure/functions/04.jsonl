@@ -1,9 +1,9 @@
-{"@id":"?GetPackageOriginRegistryLocation@Common@@YAJKPEAG@Z","symbol_ids":["?GetPackageOriginRegistryLocation@Common@@YAJKPEAG@Z","Common::GetPackageOriginRegistryLocation"]}
 {"@id":"?IsPackageInGraph@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBA_NPEBG@Z","symbol_ids":["?IsPackageInGraph@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBA_NPEBG@Z"]}
 {"@id":"?NtFreeUserSidString@Security@Common@@YAXPEAG@Z","symbol_ids":["?NtFreeUserSidString@Security@Common@@YAXPEAG@Z"]}
 {"@id":"?NtGetUserSidString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z","symbol_ids":["?NtGetUserSidString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"]}
 {"@id":"?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z","symbol_ids":["?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z"]}
 {"@id":"?WerpIsProtectedProcess@@YAHPEAX@Z","symbol_ids":["?WerpIsProtectedProcess@@YAHPEAX@Z"]}
+{"@id":"?wil_details_SetPropertyCacheOpportunityCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetPropertyCacheOpportunityCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","wil_details_SetPropertyCacheOpportunityCallback"]}
 {"@id":"AllocateAndInitializeSid","symbol_ids":["AllocateAndInitializeSid"]}
 {"@id":"CoInternetCombineIUri","symbol_ids":["CoInternetCombineIUri"]}
 {"@id":"GdipCreateBitmapFromGdiDib","symbol_ids":["GdipCreateBitmapFromGdiDib","GdipCreateBitmapFromHBITMAP","GdipCreateBitmapFromResource","GdipCreateCachedBitmap","GdipCreateFontFamilyFromName","GdipCreateFontFromLogfontW","GdipCreateStringFormat","GdipCreateTexture"]}

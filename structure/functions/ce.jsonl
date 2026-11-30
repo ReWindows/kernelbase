@@ -3,11 +3,10 @@
 {"@id":"?GetPackagePath_LocalMachine@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetPackagePath_LocalMachine@ARI@@YAJPEBGPEAIPEAG@Z"]}
 {"@id":"?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z","symbol_ids":["?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z","ARI::GetPackagePath_Read"]}
 {"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ","symbol_ids":["?RtlDllShutdownInProgress@details@wil@@YAEXZ"]}
-{"@id":"?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z","symbol_ids":["?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z"]}
+{"@id":"?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z","symbol_ids":["?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z","_FindDumpCollectionByPid"]}
 {"@id":"AddMandatoryAce","symbol_ids":["AddMandatoryAce"]}
 {"@id":"CreateWaitableTimerExW","symbol_ids":["CreateWaitableTimerExW"]}
 {"@id":"GetSecurityDescriptorControl","symbol_ids":["GetSecurityDescriptorControl"]}
-{"@id":"IsValidSortId","symbol_ids":["IsValidSortId"]}
 {"@id":"LogRuntimePackageFamilyRegistryCorrupt","symbol_ids":["LogRuntimePackageFamilyRegistryCorrupt"]}
 {"@id":"ReadSettingsCache","symbol_ids":["ReadSettingsCache"]}
 {"@id":"TzSpecificLocalTimeToSystemTime","symbol_ids":["TzSpecificLocalTimeToSystemTime"]}

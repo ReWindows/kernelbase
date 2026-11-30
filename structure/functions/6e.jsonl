@@ -10,4 +10,6 @@
 {"@id":"IsOnDemandRegistrationSupportedForExtensionCategory","symbol_ids":["IsOnDemandRegistrationSupportedForExtensionCategory"]}
 {"@id":"OutputDebugStringA$filt$1","symbol_ids":["OutputDebugStringA$filt$1"]}
 {"@id":"PackageRelativeApplicationIdFromProductId","symbol_ids":["PackageRelativeApplicationIdFromProductId"]}
+{"@id":"RaiseCustomSystemEventTrigger","symbol_ids":["RaiseCustomSystemEventTrigger"]}
+{"@id":"SetConsoleNumberOfCommandsA","symbol_ids":["SetConsoleNumberOfCommandsA"]}
 {"@id":"__imp_load_RemoteRegEnumValueWrapper","symbol_ids":["__imp_load_RemoteRegEnumValueWrapper"]}

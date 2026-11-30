@@ -1,4 +1,5 @@
 {"@id":"AreAllAccessesGranted","symbol_ids":["AreAllAccessesGranted"]}
+{"@id":"GetConsoleHistoryInfo","symbol_ids":["GetConsoleHistoryInfo"]}
 {"@id":"GetCurrentProcess","symbol_ids":["GetCurrentProcess","MsiSetExternalUIA","PropertySheetA","PropertySheetW","WfpRIOCreateChannel","socket"]}
 {"@id":"GetEffectivePackageStatusForUserSid","symbol_ids":["GetEffectivePackageStatusForUserSid"]}
 {"@id":"GetSortVersionHandle","symbol_ids":["GetSortVersionHandle"]}

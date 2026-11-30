@@ -13,6 +13,7 @@
 {"@id":"IsProcessorFeaturePresent","symbol_ids":["IsProcessorFeaturePresent"]}
 {"@id":"MapViewOfFileNuma2","symbol_ids":["MapViewOfFileNuma2"]}
 {"@id":"NlsValidateLocale","symbol_ids":["NlsValidateLocale"]}
+{"@id":"PathFindFileName","symbol_ids":["PathFindFileName"]}
 {"@id":"PathIsRelativeW","symbol_ids":["PathIsRelativeW"]}
 {"@id":"ReadConsoleOutputString","symbol_ids":["ReadConsoleOutputString"]}
 {"@id":"RegLoadAppKeyW","symbol_ids":["RegLoadAppKeyW"]}

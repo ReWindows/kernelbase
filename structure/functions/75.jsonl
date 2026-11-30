@@ -1,3 +1,4 @@
+{"@id":"<lambda_a0a65f60f3d1c4ec2c7ed207ae231047>::operator()","symbol_ids":["<lambda_a0a65f60f3d1c4ec2c7ed207ae231047>::operator()"]}
 {"@id":"?SetValueFromString@StringBuffer@Common@@QEAAJPEBG@Z","symbol_ids":["?SetValueFromString@StringBuffer@Common@@QEAAJPEBG@Z","Common::StringBuffer::SetValueFromString"]}
 {"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z","symbol_ids":["?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z"]}
 {"@id":"BasepIoCompletionSimple","symbol_ids":["BasepIoCompletionSimple"]}

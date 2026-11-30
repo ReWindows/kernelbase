@@ -1,11 +1,11 @@
 {"@id":"?HashAndBase64EncodePackageFullName@Common@@YAJPEBGPEAGK@Z","symbol_ids":["?HashAndBase64EncodePackageFullName@Common@@YAJPEBGPEAGK@Z","Common::HashAndBase64EncodePackageFullName"]}
 {"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCatW@@YAJPEAG_KPEBG@Z","StringCchCatW"]}
-{"@id":"?VerifyPackageFullName@Internal@ARI@@YAJPEBG@Z","symbol_ids":["?VerifyPackageFullName@Internal@ARI@@YAJPEBG@Z"]}
 {"@id":"CGMIsAdministrator","symbol_ids":["CGMIsAdministrator","ComPlusPartitionsEnabled","ComPlusRemoteAccessEnabled"]}
 {"@id":"CharUpperBuffA","symbol_ids":["CharUpperBuffA"]}
 {"@id":"CreateDirectoryExW","symbol_ids":["CreateDirectoryExW"]}
 {"@id":"CreateEventW","symbol_ids":["CreateEventW"]}
 {"@id":"FindResourceExW$filt$1","symbol_ids":["FindResourceExW$filt$1"]}
+{"@id":"GetConsoleAliasesLengthA","symbol_ids":["GetConsoleAliasesLengthA"]}
 {"@id":"LocalBaseRegSetKeySecurity","symbol_ids":["LocalBaseRegSetKeySecurity"]}
 {"@id":"PurgeComm","symbol_ids":["PurgeComm"]}
 {"@id":"RegSetKeyValueA","symbol_ids":["RegSetKeyValueA"]}

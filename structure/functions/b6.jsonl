@@ -9,4 +9,3 @@
 {"@id":"ReservedForLocalUse::PackageListEntry::TraverseToNextPackage","symbol_ids":["ReservedForLocalUse::PackageListEntry::TraverseToNextPackage"]}
 {"@id":"UpdateNlsInfoCache","symbol_ids":["UpdateNlsInfoCache"]}
 {"@id":"UrlIsOpaqueW","symbol_ids":["UrlIsOpaqueW"]}
-{"@id":"__imp_load_PerformAppxLicenseRundown","symbol_ids":["__imp_load_PerformAppxLicenseRundown"]}

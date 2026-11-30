@@ -1,7 +1,6 @@
 {"@id":"?BuildDosPath@@YAJPEAU_UrlParts@@PEAVShStrW@@K@Z","symbol_ids":["?BuildDosPath@@YAJPEAU_UrlParts@@PEAVShStrW@@K@Z","BuildDosPath"]}
-{"@id":"?FormatPublisherId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z","symbol_ids":["?FormatPublisherId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"]}
 {"@id":"?GetHeap@ReservedForLocalUse@@YAPEAXXZ","symbol_ids":["?GetHeap@ReservedForLocalUse@@YAPEAXXZ"]}
-{"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z"]}
+{"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z","StringCchCopyW"]}
 {"@id":"ConvertDateStringToTokenizedWords","symbol_ids":["ConvertDateStringToTokenizedWords"]}
 {"@id":"DabInitialize","symbol_ids":["DabInitialize","DfsrAbortDemotionW","DfsrAbortPromotionW","DfsrCommitDemotionW","DfsrCommitPromotionW","DfsrDeleteSysvolMember","DfsrPrepareForDemotionUsingCredW","DfsrPrepareForDemotionW","DfsrPrepareForPromotionW","DfsrStartDemotionW","DfsrStartPromotionW","DfsrWaitForDemotionW","DfsrWaitForPromotionW","SaferiRegisterExtensionDll"]}
 {"@id":"EnumDateTime","symbol_ids":["EnumDateTime"]}

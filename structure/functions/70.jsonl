@@ -1,8 +1,11 @@
+{"@id":"<lambda_84dc96db39092c0b5ff14f0525a70434>::operator()","symbol_ids":["<lambda_84dc96db39092c0b5ff14f0525a70434>::operator()"]}
 {"@id":"??$Allocate@E@ARI@@YAPEAE_K@Z","symbol_ids":["??$Allocate@E@ARI@@YAPEAE_K@Z"]}
 {"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ","symbol_ids":["?GetCurrentModuleName@details@wil@@YAPEBDXZ"]}
 {"@id":"?GetHResultFromError@Common@@YAJK@Z","symbol_ids":["?GetHResultFromError@Common@@YAJK@Z"]}
 {"@id":"?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z","symbol_ids":["?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z","_PrivOpenRelativeUSKeyW"]}
+{"@id":"AddConsoleAliasA","symbol_ids":["AddConsoleAliasA"]}
 {"@id":"ConsoleCleanupConnectionState","symbol_ids":["ConsoleCleanupConnectionState"]}
+{"@id":"DaxLookasideOpenImpl","symbol_ids":["DaxLookasideOpenImpl"]}
 {"@id":"GetCIMSSM","symbol_ids":["GetCIMSSM"]}
 {"@id":"GetCurrentPackageSecurityContext","symbol_ids":["GetCurrentPackageSecurityContext"]}
 {"@id":"GetMBDefault","symbol_ids":["GetMBDefault"]}

@@ -6,10 +6,12 @@
 {"@id":"GetGPOListInternalA","symbol_ids":["GetGPOListInternalA"]}
 {"@id":"GetStringTypeW","symbol_ids":["GetStringTypeW"]}
 {"@id":"GetTimeZoneInformationForYear","symbol_ids":["GetTimeZoneInformationForYear"]}
+{"@id":"InitializeCtrlHandling","symbol_ids":["InitializeCtrlHandling"]}
 {"@id":"RegisterForNetworkChangeNotification","symbol_ids":["RegisterForNetworkChangeNotification"]}
 {"@id":"SetPriorityClass","symbol_ids":["SetPriorityClass"]}
 {"@id":"StmDeinitialize","symbol_ids":["StmDeinitialize"]}
 {"@id":"VerifyPackageFamilyName","symbol_ids":["VerifyPackageFamilyName"]}
+{"@id":"VirtualAlloc2","symbol_ids":["VirtualAlloc2"]}
 {"@id":"WriteRegistryFailureEvent","symbol_ids":["WriteRegistryFailureEvent"]}
 {"@id":"_OpenMuiStringCache","symbol_ids":["_OpenMuiStringCache"]}
 {"@id":"midiOutOpen","symbol_ids":["midiOutOpen"]}

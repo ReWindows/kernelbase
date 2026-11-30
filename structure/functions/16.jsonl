@@ -7,7 +7,9 @@
 {"@id":"CryptEnumProvidersA","symbol_ids":["CryptEnumProvidersA","CryptEnumProvidersW"]}
 {"@id":"EnumProcessModulesInternal","symbol_ids":["EnumProcessModulesInternal"]}
 {"@id":"EnumStateDestroy","symbol_ids":["EnumStateDestroy"]}
+{"@id":"FormatApplicationUserModelIdA","symbol_ids":["FormatApplicationUserModelIdA"]}
 {"@id":"GenerateUserModeServiceName","symbol_ids":["GenerateUserModeServiceName","PSStringFromPropertyKey","PropVariantToInt16","PropVariantToString","PropVariantToUInt16","VariantToInt16","VariantToString","VariantToUInt16"]}
+{"@id":"GetLookasidePathBytes","symbol_ids":["GetLookasidePathBytes"]}
 {"@id":"GetSortNode","symbol_ids":["GetSortNode"]}
 {"@id":"RegKrnGetClassesEnumTableAddressInternal","symbol_ids":["RegKrnGetClassesEnumTableAddressInternal"]}
 {"@id":"SHRegGetBoolUSValueA","symbol_ids":["SHRegGetBoolUSValueA"]}

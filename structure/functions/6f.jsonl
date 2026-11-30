@@ -1,4 +1,5 @@
 {"@id":"?GetPackageFamilyName@Logging@@CA?BJIPEAG@Z","symbol_ids":["?GetPackageFamilyName@Logging@@CA?BJIPEAG@Z"]}
+{"@id":"?ReportRegReadErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z","symbol_ids":["?ReportRegReadErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z"]}
 {"@id":"?StringCchCatA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCatA@@YAJPEAD_KPEBD@Z"]}
 {"@id":"BasepOemStringToUnicodeSize","symbol_ids":["BasepOemStringToUnicodeSize"]}
 {"@id":"CreateWellKnownSid","symbol_ids":["CreateWellKnownSid"]}

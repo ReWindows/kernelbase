@@ -1,5 +1,4 @@
 {"@id":"?AppendChar@StringBuilder@Common@@QEAAJG@Z","symbol_ids":["?AppendChar@StringBuilder@Common@@QEAAJG@Z","Common::StringBuilder::AppendChar"]}
-{"@id":"?BuildFragment@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildFragment@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"]}
 {"@id":"?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ","symbol_ids":["?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ"]}
 {"@id":"?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z","symbol_ids":["?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z"]}
 {"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBG0K@Z","PathMatchSpecHelper"]}

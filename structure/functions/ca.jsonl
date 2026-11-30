@@ -1,6 +1,6 @@
 {"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z"]}
 {"@id":"?RecordReturn@details@wil@@YAHJ@Z","symbol_ids":["?RecordReturn@details@wil@@YAHJ@Z"]}
-{"@id":"?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z","symbol_ids":["?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z","AppContainerRegistration::UnregisterSid"]}
+{"@id":"?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z","symbol_ids":["?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z"]}
 {"@id":"BuildTrusteeWithSidA","symbol_ids":["BuildTrusteeWithSidA","BuildTrusteeWithSidW"]}
 {"@id":"DeleteTimerQueueEx","symbol_ids":["DeleteTimerQueueEx"]}
 {"@id":"FreeLibraryAndExitThread","symbol_ids":["FreeLibraryAndExitThread"]}

@@ -1,6 +1,6 @@
 {"@id":"?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z","symbol_ids":["?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z"]}
 {"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@StringBuffer@Common@@QEAAJK@Z","Common::StringBuffer::SetLength"]}
-{"@id":"?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH4@Z","symbol_ids":["?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH4@Z"]}
+{"@id":"?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH4@Z","symbol_ids":["?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH4@Z","CreateProcessExtensions::VerifyParametersAndGetEffectivePackageMoniker"]}
 {"@id":"CompareObjectHandles","symbol_ids":["CompareObjectHandles"]}
 {"@id":"ConvertFiberToThread","symbol_ids":["ConvertFiberToThread"]}
 {"@id":"DestroySortingGlobals","symbol_ids":["DestroySortingGlobals"]}

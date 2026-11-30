@@ -5,6 +5,7 @@
 {"@id":"CDLocateCheckSum","symbol_ids":["CDLocateCheckSum"]}
 {"@id":"CheckGroupPolicyEnabled","symbol_ids":["CheckGroupPolicyEnabled"]}
 {"@id":"GetCurrentThread","symbol_ids":["GetCurrentThread"]}
+{"@id":"GetLookasidePathMachine","symbol_ids":["GetLookasidePathMachine"]}
 {"@id":"IsTokenForChildAppContainer","symbol_ids":["IsTokenForChildAppContainer"]}
 {"@id":"LogRuntimeRegOpenCurrentUserError","symbol_ids":["LogRuntimeRegOpenCurrentUserError"]}
 {"@id":"PathIsFileSpecW","symbol_ids":["PathIsFileSpecW"]}

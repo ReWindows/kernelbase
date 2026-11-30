@@ -6,6 +6,7 @@
 {"@id":"CreateProcessAsUserA","symbol_ids":["CreateProcessAsUserA"]}
 {"@id":"DsBindWithSpnExW","symbol_ids":["DsBindWithSpnExW"]}
 {"@id":"FlsAlloc","symbol_ids":["FlsAlloc"]}
+{"@id":"GetConsoleCommandHistoryW","symbol_ids":["GetConsoleCommandHistoryW"]}
 {"@id":"GetCurrencyFormatWorker","symbol_ids":["GetCurrencyFormatWorker"]}
 {"@id":"GetModuleFileNameExA","symbol_ids":["GetModuleFileNameExA","K32GetModuleFileNameExA"]}
 {"@id":"NamedPipeEventSelect","symbol_ids":["NamedPipeEventSelect"]}

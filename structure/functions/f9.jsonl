@@ -1,7 +1,9 @@
+{"@id":"??$ParseVersion@DPEBD@ReservedForLocalUse@@YAJPEBDPEAUPACKAGE_VERSION@@@Z","symbol_ids":["??$ParseVersion@DPEBD@ReservedForLocalUse@@YAJPEBDPEAUPACKAGE_VERSION@@@Z"]}
 {"@id":"?DetectAbsolutePath@URL@@QEAAHXZ","symbol_ids":["?DetectAbsolutePath@URL@@QEAAHXZ"]}
 {"@id":"?DetectServer@URL@@QEAAHXZ","symbol_ids":["?DetectServer@URL@@QEAAHXZ","URL::DetectServer"]}
 {"@id":"?SetCapacity@StringBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetCapacity@StringBuffer@Common@@QEAAJK@Z","Common::StringBuffer::SetCapacity"]}
 {"@id":"BasepIsLogonSid","symbol_ids":["BasepIsLogonSid"]}
+{"@id":"DaxLookasideGetCurrentUserSid","symbol_ids":["DaxLookasideGetCurrentUserSid"]}
 {"@id":"DsFreeDomainControllerInfoW","symbol_ids":["DsFreeDomainControllerInfoW"]}
 {"@id":"GetLanguageName","symbol_ids":["GetLanguageName"]}
 {"@id":"IsValidCodePage","symbol_ids":["IsValidCodePage"]}

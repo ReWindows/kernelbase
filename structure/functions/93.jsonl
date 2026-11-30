@@ -13,7 +13,6 @@
 {"@id":"PathCchCombineEx","symbol_ids":["PathCchCombineEx"]}
 {"@id":"QueryUnbiasedInterruptTimePrecise","symbol_ids":["QueryUnbiasedInterruptTimePrecise"]}
 {"@id":"ReclaimVirtualMemory","symbol_ids":["ReclaimVirtualMemory"]}
-{"@id":"RtlStringCchCatW","symbol_ids":["RtlStringCchCatW"]}
 {"@id":"SHCoCreateInstance","symbol_ids":["SHCoCreateInstance"]}
 {"@id":"SetupComm","symbol_ids":["SetupComm"]}
 {"@id":"SubscribeStateChangeNotification","symbol_ids":["SubscribeStateChangeNotification"]}

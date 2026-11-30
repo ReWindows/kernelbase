@@ -14,9 +14,6 @@ pub struct ARI_DependencyMiniRepository { _opaque: [u8; 0] }
 pub struct ARI_DependencyMiniRepository__ALTERNATE_PATH { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ARI_DependencyMiniRepository__APPLICATION { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ARI_DependencyMiniRepository__DEPENDENCY_GRAPH { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -39,6 +36,15 @@ pub struct ARI_DependencyMiniRepository__TOC { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ARI_Globals { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ARI_Identity_Convert_char__char____char_const____struct_PACKAGE_ID { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ARI_Identity_Convert_char__char____char_const____struct_PACKAGE_IDA { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ARI_Identity_Convert_unsigned_short__unsigned_short____unsigned_short_const____struct_PACKAGE_ID { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ARI_Internal { _opaque: [u8; 0] }
@@ -74,40 +80,16 @@ pub struct CTLocalAllocPolicy { _opaque: [u8; 0] }
 pub struct Common { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CommonHelper { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Common_Array_class_Common__StringBuffer__class_Common__ContainerOperations_class_Common__StringBuffer__class_Common__StringBuffer___class_Common__NoKey__class_Common__ContainerOperations_class_Common__NoKey__class_Common__StringBuffer___class_Common__ArrayOperations_class_Common__StringBuffer__class_Common__NoKey { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Common_AutoHandle { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_AutoHandleHKEY { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Common_AutoPtrLocal_void { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Common_AutoPtr_class_AppXMiniRepository__void____cdecl_Common__AutoPtrDeallocate_class_AppXMiniRepository______class_AppXMiniRepository { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Common_AutoPtr_class_Common__StringBuffer__void____cdecl_Common__AutoPtrDeallocate_class_Common__StringBuffer______class_Common__StringBuffer { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Common_AutoPtr_struct__APPX_PROCESS_CONTEXT__void____cdecl_Common__AutoPtrDeallocate_struct__APPX_PROCESS_CONTEXT______struct__APPX_PROCESS_CONTEXT { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Common_AutoPtr_struct__SECURITY_CAPABILITIES__void____cdecl_Common__AutoPtrDeallocate_struct__SECURITY_CAPABILITIES______struct__SECURITY_CAPABILITIES { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Common_AutoPtr_struct__SID_AND_ATTRIBUTES__void____cdecl_Common__AutoPtrDeallocate_struct__SID_AND_ATTRIBUTES______struct__SID_AND_ATTRIBUTES { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__AutoPtrDeallocate_struct__SID______struct__SID { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Common_AutoPtr_unsigned_short__void____cdecl_Common__AutoPtrDeallocate_unsigned_short______unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_Base32Encoding { _opaque: [u8; 0] }
@@ -246,9 +228,6 @@ pub struct StateManagerTelemetry { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct StateSpace { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct State_AutoPtrStateHeap_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct TrustLabelAceHelpers { _opaque: [u8; 0] }

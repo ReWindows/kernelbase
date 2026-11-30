@@ -1,13 +1,15 @@
-{"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"]}
+{"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z","BuildUrl"]}
 {"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z","symbol_ids":["?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z","AppContainerRegistration::IsChildAppContainerSid"]}
 {"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z","symbol_ids":["?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"]}
-{"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z"]}
+{"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z","CreateProcessExtensions::PreCreationExtension"]}
+{"@id":"?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ","symbol_ids":["?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"]}
 {"@id":"BasepCopyFileExW$fin$0","symbol_ids":["BasepCopyFileExW$fin$0"]}
 {"@id":"CheckTokenCapability","symbol_ids":["CheckTokenCapability"]}
 {"@id":"DeletePackageFullName","symbol_ids":["DeletePackageFullName"]}
 {"@id":"DrawGadgetTree","symbol_ids":["DrawGadgetTree"]}
 {"@id":"FindFirstFileExA","symbol_ids":["FindFirstFileExA"]}
 {"@id":"GetAppDataFolder","symbol_ids":["GetAppDataFolder"]}
+{"@id":"GetCommPorts","symbol_ids":["GetCommPorts"]}
 {"@id":"GetDeviceDriverBaseNameA","symbol_ids":["GetDeviceDriverBaseNameA","K32GetDeviceDriverBaseNameA"]}
 {"@id":"GetLongPathNameW","symbol_ids":["GetLongPathNameW"]}
 {"@id":"IsCheckAppXPackageBreakawayPresent","symbol_ids":["IsCheckAppXPackageBreakawayPresent"]}

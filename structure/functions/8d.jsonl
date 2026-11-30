@@ -2,10 +2,12 @@
 {"@id":"?CopyUrlForParse@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?CopyUrlForParse@@YAJPEBGPEAVShStrW@@K@Z","CopyUrlForParse"]}
 {"@id":"?Create@StateContainer@@SAJAEBV1@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z","symbol_ids":["?Create@StateContainer@@SAJAEBV1@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z","StateContainer::Create"]}
 {"@id":"?IsEscapedOctetW@@YAHPEBG@Z","symbol_ids":["?IsEscapedOctetW@@YAHPEBG@Z"]}
+{"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"]}
 {"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z","symbol_ids":["?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z","wil::details::ReportFailure"]}
 {"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z","symbol_ids":["?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"]}
 {"@id":"GetFirstAndLastEntryValues","symbol_ids":["GetFirstAndLastEntryValues"]}
 {"@id":"GetPackageFamilyName","symbol_ids":["GetPackageFamilyName"]}
+{"@id":"GetParentPath","symbol_ids":["GetParentPath"]}
 {"@id":"StmAlignSize","symbol_ids":["StmAlignSize"]}
 {"@id":"WerpRegisterRuntimeExceptionModule","symbol_ids":["WerpRegisterRuntimeExceptionModule"]}
 {"@id":"__imp_load_TermsrvDeleteValue","symbol_ids":["__imp_load_TermsrvDeleteValue"]}

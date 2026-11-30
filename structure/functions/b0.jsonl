@@ -8,6 +8,7 @@
 {"@id":"CreateIoCompletionPort","symbol_ids":["CreateIoCompletionPort"]}
 {"@id":"GetEightBitStringToUnicodeSizeRoutine","symbol_ids":["GetEightBitStringToUnicodeSizeRoutine"]}
 {"@id":"GetSecurityDescriptorGroup","symbol_ids":["GetSecurityDescriptorGroup"]}
+{"@id":"PackageFamilyNameFromFullNameA","symbol_ids":["PackageFamilyNameFromFullNameA"]}
 {"@id":"PackageIdFromProductId","symbol_ids":["PackageIdFromProductId"]}
 {"@id":"ParseURLA","symbol_ids":["ParseURLA"]}
 {"@id":"PathSearchAndQualifyW","symbol_ids":["PathSearchAndQualifyW"]}
@@ -15,3 +16,4 @@
 {"@id":"RegQueryMultipleValuesW","symbol_ids":["RegQueryMultipleValuesW"]}
 {"@id":"SignalObjectAndWait$fin$0","symbol_ids":["SignalObjectAndWait$fin$0"]}
 {"@id":"`anonymous namespace'::FindFileHandle::Close","symbol_ids":["`anonymous namespace'::FindFileHandle::Close"]}
+{"@id":"ext_ms_win_sensors_utilities_private_l1_1_2_IsKeyPresentInPropertyList","symbol_ids":["ext_ms_win_sensors_utilities_private_l1_1_2_IsKeyPresentInPropertyList"]}

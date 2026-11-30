@@ -8,6 +8,7 @@
 {"@id":"DeleteStateContainer","symbol_ids":["DeleteStateContainer"]}
 {"@id":"FoldLigatures","symbol_ids":["FoldLigatures"]}
 {"@id":"GetConsoleProcessList","symbol_ids":["GetConsoleProcessList"]}
+{"@id":"GetConsoleTitleInternal2","symbol_ids":["GetConsoleTitleInternal2"]}
 {"@id":"GetCurrencyFormatEx","symbol_ids":["GetCurrencyFormatEx"]}
 {"@id":"GetLogicalDriveStringsW","symbol_ids":["GetLogicalDriveStringsW"]}
 {"@id":"GetLongPathNameA","symbol_ids":["GetLongPathNameA"]}

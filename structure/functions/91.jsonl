@@ -1,4 +1,5 @@
 {"@id":"?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z","symbol_ids":["?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z"]}
+{"@id":"?wil_details_FeaturePropertyCache_ReportUsageToService@@YAXPEATwil_details_FeaturePropertyCache@@IPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","symbol_ids":["?wil_details_FeaturePropertyCache_ReportUsageToService@@YAXPEATwil_details_FeaturePropertyCache@@IPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"]}
 {"@id":"GetPhysicallyInstalledSystemMemory","symbol_ids":["GetPhysicallyInstalledSystemMemory"]}
 {"@id":"Internal_EnumSystemCodePages","symbol_ids":["Internal_EnumSystemCodePages"]}
 {"@id":"PrivCopyFileExW$fin$0","symbol_ids":["PrivCopyFileExW$fin$0"]}

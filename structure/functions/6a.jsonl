@@ -14,6 +14,7 @@
 {"@id":"PerfIncrementULongCounterValue","symbol_ids":["PerfIncrementULongCounterValue"]}
 {"@id":"StrCmpIW","symbol_ids":["StrCmpIW"]}
 {"@id":"UrlUnescapeA","symbol_ids":["UrlUnescapeA"]}
+{"@id":"VerifyApplicationUserModelIdA","symbol_ids":["VerifyApplicationUserModelIdA"]}
 {"@id":"WaitForSingleObject","symbol_ids":["WaitForSingleObject"]}
 {"@id":"__imp_load_BaseUpdateAppcompatCacheWorker","symbol_ids":["__imp_load_BaseUpdateAppcompatCacheWorker"]}
 {"@id":"api_ms_win_downlevel_advapi32_l4_1_0_LsaEnumerateTrustedDomains","symbol_ids":["api_ms_win_downlevel_advapi32_l4_1_0_LsaEnumerateTrustedDomains","api_ms_win_downlevel_advapi32_l4_1_0_LsaManageSidNameMapping"]}

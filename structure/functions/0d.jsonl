@@ -1,4 +1,4 @@
-{"@id":"?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z","symbol_ids":["?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z"]}
+{"@id":"?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z","symbol_ids":["?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z","IsCBSManifestRegisteredPackage"]}
 {"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z","symbol_ids":["?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"]}
 {"@id":"BasepSelectReadyChunk","symbol_ids":["BasepSelectReadyChunk"]}
 {"@id":"FaxFreeSenderInformation","symbol_ids":["FaxFreeSenderInformation","FaxGetSenderInformation","FaxSetSenderInformation"]}

@@ -1,7 +1,7 @@
-{"@id":"<lambda_6ff101974206451fb99dab38e5d705ce>::operator()","symbol_ids":["<lambda_6ff101974206451fb99dab38e5d705ce>::operator()"]}
 {"@id":"?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z","symbol_ids":["?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z","CopyOutW"]}
 {"@id":"?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ","symbol_ids":["?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ","StateEnumerator<RegKeyItemFetcher>::EnumerateNextItem"]}
 {"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z","symbol_ids":["?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"]}
+{"@id":"?GetNode@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAPEBU_DEPENDENCY_GRAPH_NODE@23@I@Z","symbol_ids":["?GetNode@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAPEBU_DEPENDENCY_GRAPH_NODE@23@I@Z"]}
 {"@id":"?WerpStringOnlyContainsChars@@YAHPEBG0@Z","symbol_ids":["?WerpStringOnlyContainsChars@@YAHPEBG0@Z"]}
 {"@id":"CloseStateChangeNotification","symbol_ids":["CloseStateChangeNotification"]}
 {"@id":"ConnectNamedPipe","symbol_ids":["ConnectNamedPipe"]}
