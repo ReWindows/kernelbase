@@ -8,10 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347968,"/size":208,"@id":"GetModuleBaseNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182492,"/size":84,"@id":"LocalBaseRegCreateKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":816784,"/size":48,"@id":"NeedCurrentDirectoryForExePathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847280,"/size":19,"@id":"NetpGetLsaPrimaryDomain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847136,"/size":19,"@id":"NetpGetLsaPrimaryDomain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358512,"/size":160,"@id":"PathFindFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176080,"/size":48,"@id":"RegOpenKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":778672,"/size":21,"@id":"ReservedForLocalUse::PackageListEntry::PopPackageEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849904,"/size":10,"@id":"SHCreateSessionKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849840,"/size":10,"@id":"SHCreateSessionKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504384,"/size":32,"@id":"__imp_load_GetCurrentActCtxWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510096,"/size":32,"@id":"__imp_load_PerfRegQueryValue"}

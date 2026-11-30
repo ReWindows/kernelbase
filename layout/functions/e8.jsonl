@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":745692,"/size":56,"@id":"??1AutoNoImpersonateDuringScope@Common@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745564,"/size":56,"@id":"??1AutoNoImpersonateDuringScope@Common@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":797088,"/size":224,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493684,"/size":204,"@id":"BasePrepareReasonContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299532,"/size":1644,"@id":"BasepCopyEncryptionIfNeeded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516848,"/size":6,"@id":"EaCreateAggregatedEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516832,"/size":6,"@id":"EaCreateAggregatedEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234116,"/size":56,"@id":"FindLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460032,"/size":96,"@id":"GetFileMUIPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466304,"/size":48,"@id":"GetProductInfo"}

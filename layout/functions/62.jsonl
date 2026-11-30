@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":401888,"/size":224,"@id":"GetStartupInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120300,"/size":160,"@id":"InitExeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477648,"/size":432,"@id":"IsWellKnownSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515536,"/size":31,"@id":"LsFetchAppendToCurrentSubline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515552,"/size":31,"@id":"LsFetchAppendToCurrentSubline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355424,"/size":128,"@id":"MulDiv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714676,"/size":446,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714548,"/size":446,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479056,"/size":52,"@id":"PathAddBackslashA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435760,"/size":32,"@id":"PerfpAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439296,"/size":48,"@id":"SetSecurityDescriptorGroup"}

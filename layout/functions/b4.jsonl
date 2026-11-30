@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":781024,"/size":96,"@id":"PcwSetCounterSetSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161548,"/size":396,"@id":"QueryRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95748,"/size":276,"@id":"RTL_TZItoTZI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718000,"/size":48,"@id":"ReadConsoleOutputA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717872,"/size":48,"@id":"ReadConsoleOutputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287712,"/size":4832,"@id":"ReplaceFileExInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516768,"/size":4,"@id":"Shell_MergeMenus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226656,"/size":272,"@id":"SpecialMBToWC"}

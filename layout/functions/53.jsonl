@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":802528,"/size":180,"@id":"OpenWaitableTimerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336048,"/size":688,"@id":"PathReplaceGreedy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":827424,"/size":380,"@id":"RaiseFailFastException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516448,"/size":6,"@id":"SceCloseProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516464,"/size":6,"@id":"SceCloseProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125872,"/size":160,"@id":"SetConsoleTitleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":827804,"/size":212,"@id":"SignalStartWerSvc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844464,"/size":31,"@id":"StgConvertPropertyToVariant"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517776,"/size":15,"@id":"WSCInstallProviderAndChains64_32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844384,"/size":31,"@id":"StgConvertPropertyToVariant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517760,"/size":15,"@id":"WSCInstallProviderAndChains64_32"}

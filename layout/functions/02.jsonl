@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":658800,"/size":304,"@id":"?EscapeSpaces@@YAJPEBGPEAVShStrW@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846240,"/size":32,"@id":"ARGBColorFromEnumI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853760,"/size":32,"@id":"ARGBColorFromEnumI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494272,"/size":48,"@id":"BaseInitAppcompatCacheSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799568,"/size":48,"@id":"BasepAnsiStringToUnicodeSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457128,"/size":152,"@id":"BasepFreePrefixAlias"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":813296,"/size":64,"@id":"GetThreadGroupAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458048,"/size":48,"@id":"ImpersonateAnonymousToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524630,"/size":29,"@id":"LocalUnlock$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705548,"/size":292,"@id":"NlsProcessDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705420,"/size":292,"@id":"NlsProcessDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24976,"/size":32,"@id":"PathUnExpandEnvStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5656,"/size":72,"@id":"QueryKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411356,"/size":120,"@id":"RemoveCtrlHandler"}
