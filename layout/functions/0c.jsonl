@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":926000,"/size":32,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94444,"/size":152,"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827716,"/size":80,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827700,"/size":80,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113232,"/size":488,"@id":"?PackageNameAndPublisherIdFromFamilyName@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846944,"/size":100,"@id":"?Push@FindDataStack@@QEAAJPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846928,"/size":100,"@id":"?Push@FindDataStack@@QEAAJPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302432,"/size":687,"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926096,"/size":32,"@id":"CreateTouchTooltip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522512,"/size":9,"@id":"IsDialUpConnection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":865720,"/size":692,"@id":"PerfpEnumerateInstances"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926064,"/size":32,"@id":"CreateTouchTooltip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522544,"/size":9,"@id":"IsDialUpConnection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865704,"/size":692,"@id":"PerfpEnumerateInstances"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242016,"/size":880,"@id":"RegQueryInfoKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441440,"/size":640,"@id":"UpdateProcThreadAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222800,"/size":420,"@id":"UrlIsW"}

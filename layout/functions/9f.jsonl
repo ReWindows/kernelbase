@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":125472,"/size":896,"@id":"GetExtensionProgIds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494176,"/size":16,"@id":"GetOverlappedResult_Win7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153952,"/size":704,"@id":"GetStringTableEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541520,"/size":384,"@id":"HeapWalk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529664,"/size":64,"@id":"PerfpCompareCounterSets"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538720,"/size":80,"@id":"QueryIdleProcessorCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541504,"/size":384,"@id":"HeapWalk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529648,"/size":64,"@id":"PerfpCompareCounterSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538704,"/size":80,"@id":"QueryIdleProcessorCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371120,"/size":176,"@id":"SetHandleInformation"}
