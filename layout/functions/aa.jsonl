@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":210160,"/size":76,"@id":"?CommonHeapReAllocDefault@@YAJPEAX_K1PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19784,"/size":206,"@id":"?GetStateVersion@StateSpace@@QEAAJPEAIPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674244,"/size":228,"@id":"?UrlApplyDefaultScheme@@YAJPEBGPEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513824,"/size":8,"@id":"GetCurrentUserSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513920,"/size":8,"@id":"GetCurrentUserSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198800,"/size":320,"@id":"GetNamedPipeAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464592,"/size":80,"@id":"GetProcessorSystemCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430448,"/size":80,"@id":"GetSecurityDescriptorSacl"}
@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":721028,"/size":68,"@id":"InitJapaneseEraStruct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457684,"/size":460,"@id":"IsFileOwnedByTrustedInstaller"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396880,"/size":48,"@id":"IsValidAcl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841712,"/size":29,"@id":"PerfStartProviderEx#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848768,"/size":11,"@id":"SHPackDispParams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841744,"/size":29,"@id":"PerfStartProviderEx#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848608,"/size":11,"@id":"SHPackDispParams"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512324,"/size":12,"@id":"memcpy"}

@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":679552,"/size":172,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514080,"/size":6,"@id":"?DiscoverEndpointEx@@YAJPEBG00KKPEAKPEAW4MDMAuthPolicy@@PEAPEAG333@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514128,"/size":6,"@id":"?DiscoverEndpointEx@@YAJPEBG00KKPEAKPEAW4MDMAuthPolicy@@PEAPEAG333@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":836296,"/size":392,"@id":"BaseSetDnsName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443056,"/size":64,"@id":"GetSecurityDescriptorOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65856,"/size":32,"@id":"LoadStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515136,"/size":16,"@id":"LocalOpenDynData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515152,"/size":16,"@id":"LocalOpenDynData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429648,"/size":208,"@id":"OpenSemaphoreW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254512,"/size":116,"@id":"OpenStateExplicit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686900,"/size":684,"@id":"ReplaceSeparators"}
 {"/cfg_edges":[],"/instructions":[],"/rva":756376,"/size":184,"@id":"RtlStringExHandleOtherFlagsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841952,"/size":31,"@id":"TraceMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841984,"/size":31,"@id":"TraceMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72432,"/size":256,"@id":"UrlUnescapeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503168,"/size":32,"@id":"__imp_load_AddRefActCtxWorker"}

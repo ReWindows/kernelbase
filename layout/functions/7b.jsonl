@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":645952,"/size":80,"@id":"IsSyncForegroundPolicyRefresh"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453520,"/size":16,"@id":"MapGenericMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":806432,"/size":48,"@id":"MapUserPhysicalPages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849664,"/size":19,"@id":"TdhGetPropertySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849536,"/size":19,"@id":"TdhGetPropertySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516448,"/size":36,"@id":"htonl"}

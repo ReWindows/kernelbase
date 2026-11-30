@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":671696,"/size":304,"@id":"?EscapeSpaces@@YAJPEBGPEAVShStrW@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843120,"/size":32,"@id":"ARGBColorFromEnumI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849568,"/size":32,"@id":"ARGBColorFromEnumI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492960,"/size":48,"@id":"BaseInitAppcompatCacheSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808272,"/size":48,"@id":"BasepAnsiStringToUnicodeSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456616,"/size":152,"@id":"BasepFreePrefixAlias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513472,"/size":17,"@id":"BuildTrusteeWithSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513488,"/size":17,"@id":"BuildTrusteeWithSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99408,"/size":36,"@id":"DefaultSortVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524440,"/size":36,"@id":"FindParent$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822000,"/size":64,"@id":"GetThreadGroupAffinity"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36432,"/size":32,"@id":"PathUnExpandEnvStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12516,"/size":76,"@id":"QueryKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406844,"/size":120,"@id":"RemoveCtrlHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848880,"/size":56,"@id":"SHRegGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848720,"/size":56,"@id":"SHRegGetValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666272,"/size":48,"@id":"StrCatBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667824,"/size":224,"@id":"StrTrimA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":835232,"/size":400,"@id":"TerminateProcessOnMemoryExhaustion"}

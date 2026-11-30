@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":765440,"/size":96,"@id":"AppPolicyGetCreateFileAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821584,"/size":80,"@id":"CreateThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491892,"/size":396,"@id":"LocalBaseRegLoadKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846208,"/size":8,"@id":"LresultFromObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514128,"/size":15,"@id":"LsCreateLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846032,"/size":8,"@id":"LresultFromObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514192,"/size":15,"@id":"LsCreateLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4756,"/size":140,"@id":"RtlStringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666000,"/size":112,"@id":"StrCSpnIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666848,"/size":80,"@id":"StrIsIntlEqualA"}

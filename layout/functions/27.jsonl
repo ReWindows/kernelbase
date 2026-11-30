@@ -6,11 +6,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27576,"/size":60,"@id":"?WininetFixFileSlashes@@YAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330192,"/size":112,"@id":"EnumClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396832,"/size":48,"@id":"GetAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515440,"/size":9,"@id":"GetMetroMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515424,"/size":9,"@id":"GetMetroMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824976,"/size":80,"@id":"GetProcessHandleCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375024,"/size":80,"@id":"GetWindowsDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308800,"/size":512,"@id":"GlobalAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842272,"/size":43,"@id":"QueryBatteryData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842336,"/size":43,"@id":"QueryBatteryData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36256,"/size":64,"@id":"SetCachedSigningLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":828960,"/size":128,"@id":"SetComputerNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328816,"/size":56,"@id":"StateObjectListRemove"}

@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":841040,"/size":32,"@id":"AcmEngineCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123024,"/size":48,"@id":"BaseDllFreeResourceId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497344,"/size":25,"@id":"BluetoothAddressToString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515232,"/size":10,"@id":"CoGetContextToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515264,"/size":10,"@id":"CoGetContextToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470192,"/size":128,"@id":"CouldMultiUserAppsBehaviorBePossibleForPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452544,"/size":164,"@id":"CreateIoCompletionPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808480,"/size":16,"@id":"GetEightBitStringToUnicodeSizeRoutine"}
