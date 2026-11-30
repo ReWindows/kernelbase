@@ -12,6 +12,7 @@
 {"@id":"DeleteFiber$fin$0","symbol_ids":["DeleteFiber$fin$0"]}
 {"@id":"GetDirOfFile","symbol_ids":["GetDirOfFile"]}
 {"@id":"HasPolicyForegroundProcessingCompletedInternal","symbol_ids":["HasPolicyForegroundProcessingCompletedInternal"]}
+{"@id":"LocalBaseRegQueryMultipleValues2","symbol_ids":["LocalBaseRegQueryMultipleValues2"]}
 {"@id":"LocalFileTimeToFileTime","symbol_ids":["LocalFileTimeToFileTime"]}
 {"@id":"SHRegCreateUSKeyA","symbol_ids":["SHRegCreateUSKeyA"]}
 {"@id":"SetThreadErrorMode","symbol_ids":["SetThreadErrorMode"]}

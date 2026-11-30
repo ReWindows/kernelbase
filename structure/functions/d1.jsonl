@@ -11,6 +11,7 @@
 {"@id":"GetPackageResourcesProperty","symbol_ids":["GetPackageResourcesProperty"]}
 {"@id":"IsMatchingPrefix","symbol_ids":["IsMatchingPrefix"]}
 {"@id":"LockResource","symbol_ids":["LockResource","PathFindFileNameW","WS_HTTP2_INITIAL_CONNECTION__new"]}
+{"@id":"McTemplateU0q","symbol_ids":["McTemplateU0q"]}
 {"@id":"NullTerminateRegMultiSzString","symbol_ids":["NullTerminateRegMultiSzString"]}
 {"@id":"OpenAltSortsKey","symbol_ids":["OpenAltSortsKey"]}
 {"@id":"PSStrFormatByteSizeEx","symbol_ids":["PSStrFormatByteSizeEx","StrFormatByteSizeEx"]}

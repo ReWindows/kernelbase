@@ -1,4 +1,4 @@
-{"@id":"?CheckIfRepairNeeded@ZuneMusicRepairer@@CAJPEBGPEA_N@Z","symbol_ids":["?CheckIfRepairNeeded@ZuneMusicRepairer@@CAJPEBGPEA_N@Z","ZuneMusicRepairer::CheckIfRepairNeeded"]}
+{"@id":"?CheckIfRepairNeeded@ZuneMusicRepairer@@CAJPEBGPEA_N@Z","symbol_ids":["?CheckIfRepairNeeded@ZuneMusicRepairer@@CAJPEBGPEA_N@Z"]}
 {"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z","symbol_ids":["?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"]}
 {"@id":"?IsDefaultBrowserCreation@CreateProcessExtensions@@SAHPEAUCOMMON_STRING@Common@@@Z","symbol_ids":["?IsDefaultBrowserCreation@CreateProcessExtensions@@SAHPEAUCOMMON_STRING@Common@@@Z"]}
 {"@id":"CancelIoEx","symbol_ids":["CancelIoEx"]}

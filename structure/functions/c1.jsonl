@@ -5,6 +5,7 @@
 {"@id":"GetTimeFormatInternal","symbol_ids":["GetTimeFormatInternal"]}
 {"@id":"GetWCDecomposedMBErr","symbol_ids":["GetWCDecomposedMBErr"]}
 {"@id":"IntlPercentEncodeNormalize","symbol_ids":["IntlPercentEncodeNormalize"]}
+{"@id":"LoadEnclaveImageW","symbol_ids":["LoadEnclaveImageW"]}
 {"@id":"MFllMulDiv","symbol_ids":["MFllMulDiv"]}
 {"@id":"NlsGetCacheUpdateCount","symbol_ids":["NlsGetCacheUpdateCount"]}
 {"@id":"PathIsUNCServerW","symbol_ids":["PathIsUNCServerW"]}

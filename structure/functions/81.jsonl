@@ -1,3 +1,4 @@
+{"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
 {"@id":"?SbFilterProcedure_GetFileVersion@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_GetFileVersion@@YAPEAXPEAX@Z"]}
 {"@id":"?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z","symbol_ids":["?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z"]}
 {"@id":"BasepAllocateActivationContextActivationBlock","symbol_ids":["BasepAllocateActivationContextActivationBlock"]}
@@ -17,4 +18,5 @@
 {"@id":"StringCopyWorkerA#1","symbol_ids":["StringCopyWorkerA"]}
 {"@id":"WerUnregisterMemoryBlock","symbol_ids":["WerUnregisterMemoryBlock"]}
 {"@id":"WerpRestartApplication","symbol_ids":["WerpRestartApplication"]}
+{"@id":"Wow64NtQueryValueKey","symbol_ids":["Wow64NtQueryValueKey"]}
 {"@id":"_initterm","symbol_ids":["_initterm"]}

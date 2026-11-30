@@ -1,4 +1,7 @@
+{"@id":"<lambda_9329f4caea6a3148afc7556d4ce2da10>::operator()","symbol_ids":["<lambda_9329f4caea6a3148afc7556d4ce2da10>::operator()"]}
+{"@id":"<lambda_be1f2ce59612d4b1b9d0b18b1e31d2b8>::operator()","symbol_ids":["<lambda_be1f2ce59612d4b1b9d0b18b1e31d2b8>::operator()"]}
 {"@id":"?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z","symbol_ids":["?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z","Common::RegistryKey::GetStringValue"]}
+{"@id":"?OpenMappingsRegistryKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z","symbol_ids":["?OpenMappingsRegistryKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z","AppContainerRegistration::OpenMappingsRegistryKey"]}
 {"@id":"?RepairFamilyFullNameXrefCorruption@ReservedForLocalUse@@YAXPEBGPEAI@Z","symbol_ids":["?RepairFamilyFullNameXrefCorruption@ReservedForLocalUse@@YAXPEBGPEAI@Z"]}
 {"@id":"AppContainerDeriveSidFromMoniker","symbol_ids":["AppContainerDeriveSidFromMoniker"]}
 {"@id":"AppContainerFreeMemory","symbol_ids":["AppContainerFreeMemory","AppXFreeMemory"]}

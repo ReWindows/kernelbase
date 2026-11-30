@@ -1,6 +1,7 @@
 {"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z","symbol_ids":["?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"]}
 {"@id":"?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z","symbol_ids":["?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z","ARI::DependencyMiniRepository::_PACKAGE_IDENTITY::ConvertToPackageId"]}
 {"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z","symbol_ids":["?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z","Common::SidHelper::GetUserSidFromToken"]}
+{"@id":"BaseRegQueryAndMergeValues","symbol_ids":["BaseRegQueryAndMergeValues"]}
 {"@id":"BaseValidateDns","symbol_ids":["BaseValidateDns"]}
 {"@id":"CallNamedPipeW","symbol_ids":["CallNamedPipeW"]}
 {"@id":"CheckRemoteDebuggerPresent","symbol_ids":["CheckRemoteDebuggerPresent"]}

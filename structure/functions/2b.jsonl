@@ -5,7 +5,6 @@
 {"@id":"GetPublisherRootFolder","symbol_ids":["GetPublisherRootFolder"]}
 {"@id":"IsCharLowerW","symbol_ids":["IsCharLowerW"]}
 {"@id":"IsFileTypeNameValid","symbol_ids":["IsFileTypeNameValid"]}
-{"@id":"IsNlsSqmOptedIn","symbol_ids":["IsNlsSqmOptedIn"]}
 {"@id":"PathUnquoteSpacesA","symbol_ids":["PathUnquoteSpacesA"]}
 {"@id":"PerfpNextInstance","symbol_ids":["PerfpNextInstance"]}
 {"@id":"QueryStateContainerCreatedNew","symbol_ids":["QueryStateContainerCreatedNew"]}

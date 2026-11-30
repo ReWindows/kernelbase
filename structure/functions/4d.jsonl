@@ -10,3 +10,4 @@
 {"@id":"PerfpFindCounter","symbol_ids":["PerfpFindCounter"]}
 {"@id":"__imp_load_LeaveCriticalPolicySectionInternalWorker","symbol_ids":["__imp_load_LeaveCriticalPolicySectionInternalWorker"]}
 {"@id":"__imp_load_PerfRegSetValue","symbol_ids":["__imp_load_PerfRegSetValue"]}
+{"@id":"eglGetError","symbol_ids":["eglGetError"]}

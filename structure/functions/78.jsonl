@@ -5,6 +5,7 @@
 {"@id":"CreateTimerQueueTimer","symbol_ids":["CreateTimerQueueTimer"]}
 {"@id":"DisablePredefinedHandleTableInternal","symbol_ids":["DisablePredefinedHandleTableInternal"]}
 {"@id":"GetCurrentTargetPlatformContext","symbol_ids":["GetCurrentTargetPlatformContext"]}
+{"@id":"GetGeoInfoWorker","symbol_ids":["GetGeoInfoWorker"]}
 {"@id":"GetProcessMitigationPolicy","symbol_ids":["GetProcessMitigationPolicy"]}
 {"@id":"NlsDestroyProcessCache","symbol_ids":["NlsDestroyProcessCache"]}
 {"@id":"ProductIdFromPackageFamilyName","symbol_ids":["ProductIdFromPackageFamilyName"]}

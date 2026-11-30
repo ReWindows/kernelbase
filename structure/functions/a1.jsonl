@@ -8,7 +8,6 @@
 {"@id":"FlsAlloc","symbol_ids":["FlsAlloc"]}
 {"@id":"GetCurrencyFormatWorker","symbol_ids":["GetCurrencyFormatWorker"]}
 {"@id":"GetModuleFileNameExA","symbol_ids":["GetModuleFileNameExA","K32GetModuleFileNameExA"]}
-{"@id":"IsPsmAdjustActivationTokenPresent","symbol_ids":["IsPsmAdjustActivationTokenPresent"]}
 {"@id":"NamedPipeEventSelect","symbol_ids":["NamedPipeEventSelect"]}
 {"@id":"NetCaptureProvisioningPackage","symbol_ids":["NetCaptureProvisioningPackage"]}
 {"@id":"PathRemoveExtensionW","symbol_ids":["PathRemoveExtensionW"]}

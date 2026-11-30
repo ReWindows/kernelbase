@@ -1,3 +1,4 @@
+{"@id":"?GetPackageOriginRegistryLocation@Common@@YAJKPEAG@Z","symbol_ids":["?GetPackageOriginRegistryLocation@Common@@YAJKPEAG@Z","Common::GetPackageOriginRegistryLocation"]}
 {"@id":"?IsPackageInGraph@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBA_NPEBG@Z","symbol_ids":["?IsPackageInGraph@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBA_NPEBG@Z"]}
 {"@id":"?NtFreeUserSidString@Security@Common@@YAXPEAG@Z","symbol_ids":["?NtFreeUserSidString@Security@Common@@YAXPEAG@Z"]}
 {"@id":"?NtGetUserSidString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z","symbol_ids":["?NtGetUserSidString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"]}

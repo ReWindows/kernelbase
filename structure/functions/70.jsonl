@@ -1,5 +1,6 @@
 {"@id":"??$Allocate@E@ARI@@YAPEAE_K@Z","symbol_ids":["??$Allocate@E@ARI@@YAPEAE_K@Z"]}
 {"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ","symbol_ids":["?GetCurrentModuleName@details@wil@@YAPEBDXZ"]}
+{"@id":"?GetHResultFromError@Common@@YAJK@Z","symbol_ids":["?GetHResultFromError@Common@@YAJK@Z"]}
 {"@id":"?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z","symbol_ids":["?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z","_PrivOpenRelativeUSKeyW"]}
 {"@id":"ConsoleCleanupConnectionState","symbol_ids":["ConsoleCleanupConnectionState"]}
 {"@id":"GetCIMSSM","symbol_ids":["GetCIMSSM"]}

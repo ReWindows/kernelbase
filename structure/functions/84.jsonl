@@ -1,9 +1,8 @@
-{"@id":"??1?$AutoPtrStateHeap@G@State@@QEAA@XZ","symbol_ids":["??1?$AutoPtrStateHeap@G@State@@QEAA@XZ"]}
 {"@id":"?GetPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z","ARI::GetPackagePathForFullName"]}
 {"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCchPrintfA@@YAJPEAD_KPEBDZZ","StringCchPrintfA"]}
 {"@id":"BasepGetConsoleHost","symbol_ids":["BasepGetConsoleHost"]}
 {"@id":"FindNLSStringEx","symbol_ids":["FindNLSStringEx","SortFindString"]}
-{"@id":"GetApplicationURL","symbol_ids":["GetApplicationURL","SHStrDupW","UiaHostProviderFromHwnd"]}
+{"@id":"GetApplicationURL","symbol_ids":["GetApplicationURL","SHStrDupW","UiaHostProviderFromHwnd","WMCreateWriter"]}
 {"@id":"GetCachedSigningLevel","symbol_ids":["GetCachedSigningLevel"]}
 {"@id":"GetDiskFreeSpaceA","symbol_ids":["GetDiskFreeSpaceA"]}
 {"@id":"GetVolumePathNameInternalW","symbol_ids":["GetVolumePathNameInternalW"]}

@@ -4,6 +4,7 @@
 {"@id":"CallNamedDateTimeEnumProc","symbol_ids":["CallNamedDateTimeEnumProc"]}
 {"@id":"CryptHashCertificate","symbol_ids":["CryptHashCertificate","CryptHashCertificate2"]}
 {"@id":"CtrlRoutine","symbol_ids":["CtrlRoutine"]}
+{"@id":"DeleteEnclave","symbol_ids":["DeleteEnclave"]}
 {"@id":"ExtensionProgIdExists","symbol_ids":["ExtensionProgIdExists"]}
 {"@id":"FatalAppExitA","symbol_ids":["FatalAppExitA"]}
 {"@id":"FindFirstFileA","symbol_ids":["FindFirstFileA"]}

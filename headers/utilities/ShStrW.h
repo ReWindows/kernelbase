@@ -13,10 +13,10 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetSize@ShStrW@@QEAAJK@Z
     long SetSize(unsigned long);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetStr@ShStrW@@QEAAJPEBGK@Z
+    long SetStr(unsigned short const *, unsigned long);
 private:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?_SetStr@ShStrW@@AEAAJPEBGK@Z
-    long _SetStr(unsigned short const *, unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?_SetStr@ShStrW@@AEAAJPEBDK@Z
     long _SetStr(char const *, unsigned long);

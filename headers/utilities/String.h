@@ -12,11 +12,11 @@ public:
     // Symbol: ?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z
     static int CaseInsensitiveEquals(unsigned short const *, unsigned short const *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z
-    static long CaseInsensitiveStartsWith(unsigned short const *, unsigned short const *, int *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?CaseInsensitiveStartsWith@String@Common@@SAHPEBGK0K@Z
     static int CaseInsensitiveStartsWith(unsigned short const *, unsigned long, unsigned short const *, unsigned long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z
+    static long CaseInsensitiveStartsWith(unsigned short const *, unsigned short const *, int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Equals@String@Common@@SAHPEBGK0K@Z
     static int Equals(unsigned short const *, unsigned long, unsigned short const *, unsigned long);

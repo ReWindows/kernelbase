@@ -17,3 +17,4 @@
 {"@id":"PathStripToRootW","symbol_ids":["PathStripToRootW"]}
 {"@id":"RemoveDllDirectory","symbol_ids":["RemoveDllDirectory"]}
 {"@id":"ValStateAddValueToSortedValues","symbol_ids":["ValStateAddValueToSortedValues"]}
+{"@id":"glGetError","symbol_ids":["glGetError"]}

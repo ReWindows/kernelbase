@@ -8,3 +8,4 @@
 {"@id":"StrCSpnW","symbol_ids":["StrCSpnW"]}
 {"@id":"StrRChrIW","symbol_ids":["StrRChrIW"]}
 {"@id":"__imp_load_BaseRegFlushKey","symbol_ids":["__imp_load_BaseRegFlushKey"]}
+{"@id":"__imp_load_RemoteRegQueryMultipleValuesWrapper","symbol_ids":["__imp_load_RemoteRegQueryMultipleValuesWrapper"]}

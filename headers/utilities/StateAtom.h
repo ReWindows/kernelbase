@@ -42,9 +42,10 @@ protected:
     // Symbol: ?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z
     long FindSetting(unsigned short const *, StateAtomSetting * *) const;
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z
-    long ReadSetting(unsigned short const *, int *, unsigned int *, void const * *) const;
-    // Category: Method | Source: PDB Internal
     // Symbol: ?ReserveBuffer@StateAtom@@IEAAJI@Z
     long ReserveBuffer(unsigned int);
+private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ValidateSettingNode@StateAtom@@AEBAJPEAUStateAtomSetting@@@Z
+    long ValidateSettingNode(StateAtomSetting *) const;
 };

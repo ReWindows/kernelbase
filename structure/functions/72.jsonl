@@ -1,7 +1,7 @@
 {"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"]}
-{"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z","symbol_ids":["?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z"]}
+{"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z","symbol_ids":["?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z","AppContainerRegistration::IsChildAppContainerSid"]}
 {"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z","symbol_ids":["?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"]}
-{"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z","CreateProcessExtensions::PreCreationExtension"]}
+{"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z"]}
 {"@id":"BasepCopyFileExW$fin$0","symbol_ids":["BasepCopyFileExW$fin$0"]}
 {"@id":"CheckTokenCapability","symbol_ids":["CheckTokenCapability"]}
 {"@id":"DeletePackageFullName","symbol_ids":["DeletePackageFullName"]}
@@ -10,8 +10,9 @@
 {"@id":"GetAppDataFolder","symbol_ids":["GetAppDataFolder"]}
 {"@id":"GetDeviceDriverBaseNameA","symbol_ids":["GetDeviceDriverBaseNameA","K32GetDeviceDriverBaseNameA"]}
 {"@id":"GetLongPathNameW","symbol_ids":["GetLongPathNameW"]}
-{"@id":"IsCheckAppXPackageBreakawayPresent","symbol_ids":["IsCheckAppXPackageBreakawayPresent","IsLoadAppExecutionAliasInfoPresent"]}
+{"@id":"IsCheckAppXPackageBreakawayPresent","symbol_ids":["IsCheckAppXPackageBreakawayPresent"]}
 {"@id":"PrefetchVirtualMemory","symbol_ids":["PrefetchVirtualMemory"]}
+{"@id":"SetUserGeoNameAndIdHelper","symbol_ids":["SetUserGeoNameAndIdHelper"]}
 {"@id":"ShellEnableFriendlyUI","symbol_ids":["ShellEnableFriendlyUI","ShellEnableMultipleUsers","ShellEnableRemoteConnections"]}
 {"@id":"UrlFixupW","symbol_ids":["UrlFixupW"]}
 {"@id":"Wow64pNtCreateKeyInternal","symbol_ids":["Wow64pNtCreateKeyInternal"]}

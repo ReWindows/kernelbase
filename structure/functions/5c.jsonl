@@ -1,4 +1,5 @@
 {"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"?GetPackageOriginFromRegistry@Common@@YAJPEBGPEAW4PackageOrigin@@@Z","symbol_ids":["?GetPackageOriginFromRegistry@Common@@YAJPEBGPEAW4PackageOrigin@@@Z","Common::GetPackageOriginFromRegistry"]}
 {"@id":"?StringIsGUIDWorker@@YA_NPEBG@Z","symbol_ids":["?StringIsGUIDWorker@@YA_NPEBG@Z"]}
 {"@id":"CoInternetGetSession","symbol_ids":["CoInternetGetSession","PSCreateMemoryPropertyStore","PropVariantToStringAlloc"]}
 {"@id":"InitializeContext","symbol_ids":["InitializeContext"]}

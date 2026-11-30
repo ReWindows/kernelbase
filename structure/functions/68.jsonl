@@ -3,9 +3,12 @@
 {"@id":"?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z","symbol_ids":["?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z","StateAtom::WriteSetting"]}
 {"@id":"BasepCopyEfsDescriptorProtector","symbol_ids":["BasepCopyEfsDescriptorProtector"]}
 {"@id":"BasepOpenPendingRenameMutex","symbol_ids":["BasepOpenPendingRenameMutex"]}
+{"@id":"EdpAuditLogSiteLearning","symbol_ids":["EdpAuditLogSiteLearning","EnableScheduledDiagnostics","GetScheduledDiagnosticsExecutionLevel","IsDeviceVirtual"]}
 {"@id":"FindParent","symbol_ids":["FindParent"]}
 {"@id":"GetEffectivePackageStatusForUser","symbol_ids":["GetEffectivePackageStatusForUser"]}
+{"@id":"GetGamingDeviceModelInformation","symbol_ids":["GetGamingDeviceModelInformation"]}
 {"@id":"IsValidSeparatorString","symbol_ids":["IsValidSeparatorString"]}
+{"@id":"KernelbasePostInit","symbol_ids":["KernelbasePostInit"]}
 {"@id":"PerfpNotificationCallback","symbol_ids":["PerfpNotificationCallback"]}
 {"@id":"PssCaptureSnapshot","symbol_ids":["PssCaptureSnapshot"]}
 {"@id":"SetEndOfFile","symbol_ids":["SetEndOfFile"]}

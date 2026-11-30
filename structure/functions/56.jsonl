@@ -1,5 +1,4 @@
 {"@id":"?HashAndBase64EncodePackageFullName@Common@@YAJPEBGPEAGK@Z","symbol_ids":["?HashAndBase64EncodePackageFullName@Common@@YAJPEBGPEAGK@Z","Common::HashAndBase64EncodePackageFullName"]}
-{"@id":"?IsStringProhibitedStartsWith@ReservedForLocalUse@@YA_NIPEBG@Z","symbol_ids":["?IsStringProhibitedStartsWith@ReservedForLocalUse@@YA_NIPEBG@Z","ReservedForLocalUse::IsStringProhibitedStartsWith"]}
 {"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCatW@@YAJPEAG_KPEBG@Z","StringCchCatW"]}
 {"@id":"?VerifyPackageFullName@Internal@ARI@@YAJPEBG@Z","symbol_ids":["?VerifyPackageFullName@Internal@ARI@@YAJPEBG@Z"]}
 {"@id":"CGMIsAdministrator","symbol_ids":["CGMIsAdministrator","ComPlusPartitionsEnabled","ComPlusRemoteAccessEnabled"]}

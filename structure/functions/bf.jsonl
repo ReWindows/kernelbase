@@ -1,3 +1,4 @@
+{"@id":"?DebugBreak@details@wil@@YAXXZ","symbol_ids":["?DebugBreak@details@wil@@YAXXZ","DebugBreak"]}
 {"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z","symbol_ids":["?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z","WerpGetHeaderFromProcess"]}
 {"@id":"BigStrcat","symbol_ids":["BigStrcat","DsrWriteAutoJoinSvcAdminEvent","DsrWriteAutoJoinSvcDebugEvent"]}
 {"@id":"DisconnectNamedPipe","symbol_ids":["DisconnectNamedPipe"]}

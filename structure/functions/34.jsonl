@@ -1,6 +1,4 @@
 {"@id":"?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z","symbol_ids":["?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z"]}
-{"@id":"?LookupStringValue@AppContainerRegistration@@CAJQEAXPEBGKPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupStringValue@AppContainerRegistration@@CAJQEAXPEBGKPEAVStringBuffer@Common@@@Z","AppContainerRegistration::LookupStringValue"]}
-{"@id":"?ValidateContainerPathAndGetDepth@SettingValidator@@SA?BJKPEBGPEAK@Z","symbol_ids":["?ValidateContainerPathAndGetDepth@SettingValidator@@SA?BJKPEBGPEAK@Z","SettingValidator::ValidateContainerPathAndGetDepth"]}
 {"@id":"?_StrCmpNMixed@@YAHPEBDPEBGK@Z","symbol_ids":["?_StrCmpNMixed@@YAHPEBDPEBGK@Z"]}
 {"@id":"BaseRegConstructUserClassPrefix","symbol_ids":["BaseRegConstructUserClassPrefix"]}
 {"@id":"BasepGetModuleHandleExParameterValidation","symbol_ids":["BasepGetModuleHandleExParameterValidation"]}

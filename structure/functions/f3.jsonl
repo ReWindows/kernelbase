@@ -1,5 +1,5 @@
 {"@id":"?Verify@_SECURITY_CONTEXT@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_SECURITY_CONTEXT@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
-{"@id":"ADsOpenObject","symbol_ids":["ADsOpenObject","CoInternetCreateExtension","RatingCheckUserAccess","RatingCheckUserAccessW","WSDCreateDeviceProxy2","WSDGenerateFault"]}
+{"@id":"ADsOpenObject","symbol_ids":["ADsOpenObject","CoInternetCreateExtension","CoreUICreateICoreWindowFactory","RatingCheckUserAccess","RatingCheckUserAccessW","WSDCreateDeviceProxy2","WSDGenerateFault"]}
 {"@id":"BasepOpenFileForWrite","symbol_ids":["BasepOpenFileForWrite"]}
 {"@id":"GetEraNameCountedString","symbol_ids":["GetEraNameCountedString"]}
 {"@id":"IsBadLocaleName","symbol_ids":["IsBadLocaleName"]}

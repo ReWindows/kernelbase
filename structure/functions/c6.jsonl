@@ -1,6 +1,6 @@
 {"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
 {"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z","symbol_ids":["?NextLiveSegment@@YAPEAGPEAGPEAKK@Z"]}
-{"@id":"ADsGetObject","symbol_ids":["ADsGetObject","CreateDedicatedDispatcherQueue","CreateURLMonikerEx2","GetAggregateCache","MQGetSecurityContextEx","MsgBlobCreateShared","MsgStringCreateShared","NdrDllGetClassObject","WSDCreateDeviceHost","WSDCreateHttpTransport","WSDNotifyNetworkChange","WSDXMLBuildAnyForSingleElement","WSDXMLGetNameFromBuiltinNamespace"]}
+{"@id":"ADsGetObject","symbol_ids":["ADsGetObject","CreateURLMonikerEx2","GetAggregateCache","MQGetSecurityContextEx","MsgBlobCreateShared","MsgStringCreateShared","NdrDllGetClassObject","WSDCreateDeviceHost","WSDCreateHttpTransport","WSDNotifyNetworkChange","WSDXMLBuildAnyForSingleElement","WSDXMLGetNameFromBuiltinNamespace"]}
 {"@id":"BasepFreeBnoIsolationParameter","symbol_ids":["BasepFreeBnoIsolationParameter"]}
 {"@id":"BasepGetObjectNTName","symbol_ids":["BasepGetObjectNTName"]}
 {"@id":"CloseState","symbol_ids":["CloseState"]}

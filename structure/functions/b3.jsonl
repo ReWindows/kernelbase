@@ -1,4 +1,3 @@
-{"@id":"?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"]}
 {"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z","_UnExpandEnvironmentString"]}
 {"@id":"BasepInitializeFindFileHandle","symbol_ids":["BasepInitializeFindFileHandle"]}
 {"@id":"CharNextA#1","symbol_ids":["CharNextA"]}
@@ -6,6 +5,7 @@
 {"@id":"FindTimeZoneCache","symbol_ids":["FindTimeZoneCache"]}
 {"@id":"GetCurrentActCtx","symbol_ids":["GetCurrentActCtx"]}
 {"@id":"GetModuleBaseNameW","symbol_ids":["GetModuleBaseNameW","K32GetModuleBaseNameW"]}
+{"@id":"LCIEIsCurrentProcessInPrivateOverrideSet","symbol_ids":["LCIEIsCurrentProcessInPrivateOverrideSet","ToplHeapIsEmpty"]}
 {"@id":"LocalBaseRegCreateKey","symbol_ids":["LocalBaseRegCreateKey"]}
 {"@id":"NeedCurrentDirectoryForExePathA","symbol_ids":["NeedCurrentDirectoryForExePathA"]}
 {"@id":"NetpGetLsaPrimaryDomain","symbol_ids":["NetpGetLsaPrimaryDomain"]}

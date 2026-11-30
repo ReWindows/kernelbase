@@ -1,7 +1,6 @@
-{"@id":"?GetStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z","symbol_ids":["?GetStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z"]}
-{"@id":"?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z","symbol_ids":["?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z"]}
+{"@id":"?GetStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z","symbol_ids":["?GetStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z","StateSpace::GetStateRootSubfolderPath"]}
+{"@id":"?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z","symbol_ids":["?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z","StateSpace::GetSystemAppDataKey"]}
 {"@id":"?PackageFamilyNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z","symbol_ids":["?PackageFamilyNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"]}
-{"@id":"?RegQueryStringExpand@@YAJPEAUHKEY__@@PEBGPEAG_K@Z","symbol_ids":["?RegQueryStringExpand@@YAJPEAUHKEY__@@PEBGPEAG_K@Z","RegQueryStringExpand"]}
 {"@id":"AddAccessDeniedAceEx","symbol_ids":["AddAccessDeniedAceEx"]}
 {"@id":"BaseRegTranslateToUserClassKey","symbol_ids":["BaseRegTranslateToUserClassKey"]}
 {"@id":"CopyOffloadGetVolumeName","symbol_ids":["CopyOffloadGetVolumeName"]}

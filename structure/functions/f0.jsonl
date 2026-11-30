@@ -18,3 +18,4 @@
 {"@id":"Win32Rename","symbol_ids":["Win32Rename"]}
 {"@id":"__imp_load_DsWriteNgcKeyWWorker","symbol_ids":["__imp_load_DsWriteNgcKeyWWorker"]}
 {"@id":"`WerpAddRuntimeDllToPEB'::`1'::fin$0","symbol_ids":["`WerpAddRuntimeDllToPEB'::`1'::fin$0"]}
+{"@id":"wil_details_SetHasNotificationStateCallback","symbol_ids":["wil_details_SetHasNotificationStateCallback"]}

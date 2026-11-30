@@ -5,7 +5,6 @@
 {"@id":"EnumResourceNamesExW","symbol_ids":["EnumResourceNamesExW"]}
 {"@id":"FlsSetValue","symbol_ids":["FlsSetValue"]}
 {"@id":"GetPackageApplicationContext","symbol_ids":["GetPackageApplicationContext"]}
-{"@id":"GetServerForPMP","symbol_ids":["GetServerForPMP"]}
 {"@id":"IsUrlCacheEntryExpiredA","symbol_ids":["IsUrlCacheEntryExpiredA","IsUrlCacheEntryExpiredW"]}
 {"@id":"SetSecurityAccessMask","symbol_ids":["SetSecurityAccessMask"]}
 {"@id":"UnregisterWaitEx","symbol_ids":["UnregisterWaitEx"]}

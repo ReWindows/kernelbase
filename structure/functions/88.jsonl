@@ -1,3 +1,4 @@
+{"@id":"<lambda_0b42df88a0e01a1d49d4c67ce793bbb2>::operator()","symbol_ids":["<lambda_0b42df88a0e01a1d49d4c67ce793bbb2>::operator()"]}
 {"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z","symbol_ids":["?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z","StateContainer::DuplicateObject"]}
 {"@id":"?Equals@String@Common@@SAHPEBGK0K@Z","symbol_ids":["?Equals@String@Common@@SAHPEBGK0K@Z"]}
 {"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z","symbol_ids":["?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z","StateSpace::GetStateFolder"]}

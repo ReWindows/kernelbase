@@ -8,6 +8,7 @@
 {"@id":"GetCharExpansion","symbol_ids":["GetCharExpansion"]}
 {"@id":"GetModuleBaseNameA","symbol_ids":["GetModuleBaseNameA","K32GetModuleBaseNameA"]}
 {"@id":"GetProtocolProperty","symbol_ids":["GetProtocolProperty"]}
+{"@id":"GetSFGAOFlagsStringsFromAttributes","symbol_ids":["GetSFGAOFlagsStringsFromAttributes","InitPropVariantFromCLSID","InitPropVariantFromFileTime","InitPropVariantFromGUIDAsString","InitPropVariantFromStreamAsBlob","InitPropVariantFromStringAsVector","InitPropVariantVectorFromPropVariant","InitVariantFromFileTime","InitVariantFromGUIDAsString","WinRTPropertyValueToPropVariant"]}
 {"@id":"HeapQueryInformation","symbol_ids":["HeapQueryInformation"]}
 {"@id":"IsQuirkGetData2WorkerPresent","symbol_ids":["IsQuirkGetData2WorkerPresent","IsQuirkGetDataWorkerPresent","IsQuirkIsEnabled2WorkerPresent","IsQuirkIsEnabled3WorkerPresent","IsQuirkIsEnabledForPackage2WorkerPresent","IsQuirkIsEnabledForPackageWorkerPresent","IsQuirkIsEnabledForProcessWorkerPresent","IsQuirkIsEnabledWorkerPresent"]}
 {"@id":"MakeConstructedLocaleFromHashNode","symbol_ids":["MakeConstructedLocaleFromHashNode"]}
@@ -15,7 +16,6 @@
 {"@id":"RtlpEdpEnabledStateChangedCallback","symbol_ids":["RtlpEdpEnabledStateChangedCallback"]}
 {"@id":"ScrollConsoleScreenBufferA","symbol_ids":["ScrollConsoleScreenBufferA"]}
 {"@id":"StrToIntExA","symbol_ids":["StrToIntExA"]}
-{"@id":"Template_qjzq","symbol_ids":["Template_qjzq"]}
 {"@id":"_TlgWrite","symbol_ids":["_TlgWrite"]}
 {"@id":"__imp_load_SetSecurityInfo","symbol_ids":["__imp_load_SetSecurityInfo"]}
 {"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}

@@ -14,6 +14,7 @@
 {"@id":"StrStrIW","symbol_ids":["StrStrIW"]}
 {"@id":"TransmitCommChar","symbol_ids":["TransmitCommChar"]}
 {"@id":"UrlCombineW#1","symbol_ids":["UrlCombineW"]}
+{"@id":"WerRegisterAppLocalDump","symbol_ids":["WerRegisterAppLocalDump"]}
 {"@id":"__imp_load_BasepReportFault","symbol_ids":["__imp_load_BasepReportFault"]}
 {"@id":"__imp_load_DsFreeNgcKeyWorker","symbol_ids":["__imp_load_DsFreeNgcKeyWorker"]}
-{"@id":"__imp_load_PsmAdjustActivationTokenPkgClaim","symbol_ids":["__imp_load_PsmAdjustActivationTokenPkgClaim"]}
+{"@id":"wil::details::lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >::~lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >","symbol_ids":["wil::details::lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >::~lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >"]}

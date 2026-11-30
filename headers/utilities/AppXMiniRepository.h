@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 14 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 16 member(s).
 class AppXMiniRepository {
 public:
     // Category: Method | Source: PDB Internal
@@ -25,6 +25,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z
     static long Open(void *, bool, AppXMiniRepository * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?OpenWithSid@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z
+    static long OpenWithSid(void *, bool, AppXMiniRepository * *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetCapabilities@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z
     long SetCapabilities(::Common::COMMON_STRING const *, _SID_AND_ATTRIBUTES * const, unsigned long);
@@ -44,6 +47,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SerializeCapabilitiesAndAttributes@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z
     long SerializeCapabilitiesAndAttributes(::Common::RegistryKey &, _SID_AND_ATTRIBUTES * const, unsigned long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?TryOpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z
+    long TryOpenPackageKey(::Common::COMMON_STRING const *, ::Common::RegistryKey *, int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UpdateRegistryKeyAcls@AppXMiniRepository@@CAJPEAX00AEAVRegistryKey@Common@@@Z
     static long UpdateRegistryKeyAcls(void *, void *, void *, ::Common::RegistryKey &);

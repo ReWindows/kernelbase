@@ -8,6 +8,7 @@
 {"@id":"GetVolumePathNamesForVolumeNameW","symbol_ids":["GetVolumePathNamesForVolumeNameW"]}
 {"@id":"IsEnclaveTypeSupported","symbol_ids":["IsEnclaveTypeSupported"]}
 {"@id":"KeyStateListDestroy","symbol_ids":["KeyStateListDestroy"]}
+{"@id":"LoadEnclaveImageA","symbol_ids":["LoadEnclaveImageA"]}
 {"@id":"MakeAbsoluteSD2","symbol_ids":["MakeAbsoluteSD2"]}
 {"@id":"OpenOrCreateKeyWithFlags","symbol_ids":["OpenOrCreateKeyWithFlags"]}
 {"@id":"ProcessIdToSessionId","symbol_ids":["ProcessIdToSessionId"]}

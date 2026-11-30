@@ -1,13 +1,12 @@
+{"@id":"<lambda_94cc2f3e6f803c220425d96595d340a3>::operator()","symbol_ids":["<lambda_94cc2f3e6f803c220425d96595d340a3>::operator()"]}
 {"@id":"?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z","symbol_ids":["?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z","ReservedForLocalUse::IsStringProhibitedContains"]}
 {"@id":"CeipIsOptedIn","symbol_ids":["CeipIsOptedIn"]}
 {"@id":"EnumDynamicTimeZoneInformation","symbol_ids":["EnumDynamicTimeZoneInformation"]}
 {"@id":"GetFileMUIInfo","symbol_ids":["GetFileMUIInfo"]}
 {"@id":"GetPriorityClass","symbol_ids":["GetPriorityClass"]}
-{"@id":"GetSecureSystemAppDataFolder","symbol_ids":["GetSecureSystemAppDataFolder"]}
 {"@id":"GetSpecificDynamicTimeZoneInformation","symbol_ids":["GetSpecificDynamicTimeZoneInformation"]}
 {"@id":"IsCharAlphaA","symbol_ids":["IsCharAlphaA"]}
 {"@id":"MsiLocateComponentA","symbol_ids":["MsiLocateComponentA"]}
-{"@id":"QueryProcessActivityThrottlePolicy","symbol_ids":["QueryProcessActivityThrottlePolicy"]}
 {"@id":"RpcAsyncCancelCall","symbol_ids":["RpcAsyncCancelCall","RpcAsyncCompleteCall","RpcBindingVectorFree","RpcEpResolveBinding"]}
 {"@id":"ValidateStringArray","symbol_ids":["ValidateStringArray"]}
 {"@id":"__imp_load_BaseRegGetVersion","symbol_ids":["__imp_load_BaseRegGetVersion"]}

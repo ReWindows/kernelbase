@@ -3,6 +3,7 @@
 {"@id":"BaseRegOpenClassKey","symbol_ids":["BaseRegOpenClassKey"]}
 {"@id":"BasepIsProcessLongPathAwareByManifest","symbol_ids":["BasepIsProcessLongPathAwareByManifest"]}
 {"@id":"GetCompressedFileSizeW","symbol_ids":["GetCompressedFileSizeW"]}
+{"@id":"GetFileAttributesExInternal","symbol_ids":["GetFileAttributesExInternal"]}
 {"@id":"GetNTFileName","symbol_ids":["GetNTFileName"]}
 {"@id":"GetPackageId","symbol_ids":["GetPackageId"]}
 {"@id":"PsspThunkWin32Nt_PROCESS_INFORMATION","symbol_ids":["PsspThunkWin32Nt_PROCESS_INFORMATION"]}

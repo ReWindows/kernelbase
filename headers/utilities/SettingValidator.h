@@ -5,12 +5,12 @@
 class SettingValidator {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ValidateContainerPathAndGetDepth@SettingValidator@@SA?BJKPEBGPEAK@Z
+    // Symbol: ?ValidateContainerPathAndGetDepth@SettingValidator@@SAJKPEBGPEAK@Z
     static long ValidateContainerPathAndGetDepth(unsigned long, unsigned short const *, unsigned long *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ValidateSettingNameInAtom@SettingValidator@@SA?BJPEBG@Z
+    // Symbol: ?ValidateSettingNameInAtom@SettingValidator@@SAJPEBG@Z
     static long ValidateSettingNameInAtom(unsigned short const *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SA?BJPEBGKPEAPEAGPEAIPEAK12@Z
+    // Symbol: ?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SAJPEBGKPEAPEAGPEAIPEAK12@Z
     static long ValidateSettingPathAndSplitInContainerPathAndValueName(unsigned short const *, unsigned long, unsigned short * *, unsigned int *, unsigned long *, unsigned short * *, unsigned int *);
 };

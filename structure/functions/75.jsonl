@@ -3,6 +3,7 @@
 {"@id":"BasepIoCompletionSimple","symbol_ids":["BasepIoCompletionSimple"]}
 {"@id":"BasepNotifyTrackingService$fin$0","symbol_ids":["BasepNotifyTrackingService$fin$0"]}
 {"@id":"GetNumberFormatW","symbol_ids":["GetNumberFormatW"]}
+{"@id":"McTemplateU0jqzq","symbol_ids":["McTemplateU0jqzq"]}
 {"@id":"OutputDebugStringW","symbol_ids":["OutputDebugStringW"]}
 {"@id":"PerfCreateInstance","symbol_ids":["PerfCreateInstance"]}
 {"@id":"SetTimeZoneInformation","symbol_ids":["SetTimeZoneInformation"]}

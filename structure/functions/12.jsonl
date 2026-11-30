@@ -10,5 +10,4 @@
 {"@id":"PsmGetKeyFromProcess","symbol_ids":["PsmGetKeyFromProcess"]}
 {"@id":"PssFreeSnapshot","symbol_ids":["PssFreeSnapshot"]}
 {"@id":"ReadStateContainerValue","symbol_ids":["ReadStateContainerValue"]}
-{"@id":"RemoveDirectoryTree","symbol_ids":["RemoveDirectoryTree"]}
 {"@id":"StrStrNIW","symbol_ids":["StrStrNIW"]}

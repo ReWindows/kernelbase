@@ -1,4 +1,5 @@
 {"@id":"?Reset@ShStrA@@QEAAXXZ","symbol_ids":["?Reset@ShStrA@@QEAAXXZ"]}
+{"@id":"BaseRegQueryMultipleClassKeyValues","symbol_ids":["BaseRegQueryMultipleClassKeyValues"]}
 {"@id":"BasepCopyAlternateDataStreams","symbol_ids":["BasepCopyAlternateDataStreams"]}
 {"@id":"InitializeSecurityDescriptor","symbol_ids":["InitializeSecurityDescriptor"]}
 {"@id":"QueryInterruptTime","symbol_ids":["QueryInterruptTime"]}

@@ -1,5 +1,6 @@
 {"@id":"?BuildFilename@StateLock@@SAJPEAXPEAPEAG@Z","symbol_ids":["?BuildFilename@StateLock@@SAJPEAXPEAPEAG@Z","StateLock::BuildFilename"]}
 {"@id":"?CopyOutA@@YAJPEAVShStrA@@PEADPEAK@Z","symbol_ids":["?CopyOutA@@YAJPEAVShStrA@@PEADPEAK@Z"]}
+{"@id":"?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEBU_GUID@@PEAX11KPEAKPEAPEAX@Z","symbol_ids":["?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEBU_GUID@@PEAX11KPEAKPEAPEAX@Z","AppContainerRegistration::CreateAppContainerKeySecurityDescriptor"]}
 {"@id":"AddAccessDeniedAce","symbol_ids":["AddAccessDeniedAce"]}
 {"@id":"CharLowerBuffA","symbol_ids":["CharLowerBuffA"]}
 {"@id":"CheckIfStateChangeNotificationExists","symbol_ids":["CheckIfStateChangeNotificationExists"]}

@@ -8,9 +8,10 @@
 {"@id":"PackageFullNameFromId","symbol_ids":["PackageFullNameFromId"]}
 {"@id":"PathGetCharTypeA","symbol_ids":["PathGetCharTypeA"]}
 {"@id":"QueryUserConfig","symbol_ids":["QueryUserConfig"]}
+{"@id":"ReadDirectoryChangesExW","symbol_ids":["ReadDirectoryChangesExW"]}
 {"@id":"SHWaitForSendMessageThread","symbol_ids":["SHWaitForSendMessageThread","SHWaitForThreadWithWakeMask"]}
 {"@id":"WdiGetParameterByName","symbol_ids":["WdiGetParameterByName"]}
-{"@id":"WerComGetAdminStores","symbol_ids":["WerComGetAdminStores","WerComGetUserStores"]}
+{"@id":"WerComGetAdminStores","symbol_ids":["WerComGetAdminStores"]}
 {"@id":"WerSetFlags","symbol_ids":["WerSetFlags"]}
 {"@id":"WerpUnregisterRuntimeExceptionModule$fin$0","symbol_ids":["WerpUnregisterRuntimeExceptionModule$fin$0"]}
 {"@id":"__imp_load_RefreshPolicyExInternalWorker","symbol_ids":["__imp_load_RefreshPolicyExInternalWorker"]}

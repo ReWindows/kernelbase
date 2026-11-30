@@ -80,10 +80,34 @@ pub struct CommonHelper { _opaque: [u8; 0] }
 pub struct Common_Array_class_Common__StringBuffer__class_Common__ContainerOperations_class_Common__StringBuffer__class_Common__StringBuffer___class_Common__NoKey__class_Common__ContainerOperations_class_Common__NoKey__class_Common__StringBuffer___class_Common__ArrayOperations_class_Common__StringBuffer__class_Common__NoKey { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Common_AutoHandle { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoHandleHKEY { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoPtrLocal_void { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoPtr_class_AppXMiniRepository__void____cdecl_Common__AutoPtrDeallocate_class_AppXMiniRepository______class_AppXMiniRepository { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Common_AutoPtr_class_Common__StringBuffer__void____cdecl_Common__AutoPtrDeallocate_class_Common__StringBuffer______class_Common__StringBuffer { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Common_AutoPtr_struct__APPX_PROCESS_CONTEXT__void____cdecl_Common__AutoPtrDeallocate_struct__APPX_PROCESS_CONTEXT______struct__APPX_PROCESS_CONTEXT { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoPtr_struct__SECURITY_CAPABILITIES__void____cdecl_Common__AutoPtrDeallocate_struct__SECURITY_CAPABILITIES______struct__SECURITY_CAPABILITIES { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoPtr_struct__SID_AND_ATTRIBUTES__void____cdecl_Common__AutoPtrDeallocate_struct__SID_AND_ATTRIBUTES______struct__SID_AND_ATTRIBUTES { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__AutoPtrDeallocate_struct__SID______struct__SID { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoPtr_unsigned_short__void____cdecl_Common__AutoPtrDeallocate_unsigned_short______unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_Base32Encoding { _opaque: [u8; 0] }
@@ -140,6 +164,9 @@ pub struct Common_StringBuilder { _opaque: [u8; 0] }
 pub struct Common_UInt32 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Common_UserProfile { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CreateProcessExtensions { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -162,6 +189,9 @@ pub struct PackageSid { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Policy { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct RegValueItemFetcher { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ReservedForLocalUse { _opaque: [u8; 0] }
@@ -216,9 +246,6 @@ pub struct StateManagerTelemetry { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct StateSpace { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct State_AutoPtrStateHeap_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct TrustLabelAceHelpers { _opaque: [u8; 0] }

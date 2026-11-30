@@ -10,7 +10,6 @@
 {"@id":"GetLabelsFromNamedHost","symbol_ids":["GetLabelsFromNamedHost"]}
 {"@id":"GetUserInfo","symbol_ids":["GetUserInfo"]}
 {"@id":"HTMLEncodeString","symbol_ids":["HTMLEncodeString"]}
-{"@id":"InitPropVariantFromCLSID","symbol_ids":["InitPropVariantFromCLSID","InitPropVariantFromFileTime","InitPropVariantFromGUIDAsString","InitPropVariantFromStreamAsBlob","InitPropVariantFromStringAsVector","InitPropVariantVectorFromPropVariant","InitVariantFromFileTime","InitVariantFromGUIDAsString","WinRTPropertyValueToPropVariant"]}
 {"@id":"PathIsLFNFileSpecA","symbol_ids":["PathIsLFNFileSpecA"]}
 {"@id":"PathParseIconLocationW","symbol_ids":["PathParseIconLocationW"]}
 {"@id":"PathRemoveExtensionA","symbol_ids":["PathRemoveExtensionA"]}

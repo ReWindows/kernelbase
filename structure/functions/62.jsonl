@@ -6,8 +6,10 @@
 {"@id":"GetStartupInfoW","symbol_ids":["GetStartupInfoW"]}
 {"@id":"InitExeName","symbol_ids":["InitExeName"]}
 {"@id":"IsWellKnownSid","symbol_ids":["IsWellKnownSid"]}
+{"@id":"LocalBaseRegQueryMultipleValues","symbol_ids":["LocalBaseRegQueryMultipleValues"]}
 {"@id":"LogRuntimePackageFamilyRegistryCorruptCannotRepair","symbol_ids":["LogRuntimePackageFamilyRegistryCorruptCannotRepair"]}
 {"@id":"LsFetchAppendToCurrentSubline","symbol_ids":["LsFetchAppendToCurrentSubline"]}
+{"@id":"McTemplateU0qj","symbol_ids":["McTemplateU0qj"]}
 {"@id":"MulDiv","symbol_ids":["MulDiv"]}
 {"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel","symbol_ids":["OpenGlobalizationUserSettingsKey_ForSingleUserModel"]}
 {"@id":"PathAddBackslashA","symbol_ids":["PathAddBackslashA"]}

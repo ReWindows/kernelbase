@@ -3,6 +3,7 @@
 {"@id":"?RecordLog@details@wil@@YAHJ@Z","symbol_ids":["?RecordLog@details@wil@@YAHJ@Z"]}
 {"@id":"BasepCopyCompression$fin$0","symbol_ids":["BasepCopyCompression$fin$0"]}
 {"@id":"BasepCopyFileCallbackNew","symbol_ids":["BasepCopyFileCallbackNew"]}
+{"@id":"BasepRunningInAppContainer","symbol_ids":["BasepRunningInAppContainer"]}
 {"@id":"ConsoleCreateStandardIoObjects","symbol_ids":["ConsoleCreateStandardIoObjects"]}
 {"@id":"GetFileAttributesExW","symbol_ids":["GetFileAttributesExW"]}
 {"@id":"GetIDATE","symbol_ids":["GetIDATE"]}
@@ -10,7 +11,6 @@
 {"@id":"GetPackageApplicationPropertyString","symbol_ids":["GetPackageApplicationPropertyString"]}
 {"@id":"IsDefaultVersion","symbol_ids":["IsDefaultVersion"]}
 {"@id":"IsFolderPrivateForUser","symbol_ids":["IsFolderPrivateForUser","SHGetWindowSubclassData"]}
-{"@id":"RtlULongLongAdd","symbol_ids":["RtlULongLongAdd"]}
 {"@id":"SHRegDeleteEmptyUSKeyA","symbol_ids":["SHRegDeleteEmptyUSKeyA"]}
 {"@id":"StrCpyNW#1","symbol_ids":["StrCpyNW"]}
 {"@id":"ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime","symbol_ids":["ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime","ext_ms_win_ntuser_mouse_l1_1_0_GetDoubleClickTime","ext_ms_win_ntuser_mouse_l1_1_1_GetDoubleClickTime"]}
