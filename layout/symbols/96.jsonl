@@ -101,7 +101,7 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"DusmQueryOperatorDataPlan"}
 {"/rva":979456,"/size":0,"/vaddr":6443430400,"@id":"EdpDllGetLockSessionWrappedKey"}
 {"/rva":473808,"/size":0,"/vaddr":6442924752,"@id":"EdpUtilGetEnterpriseContextByWindowHandle"}
-{"/rva":2287174,"/size":0,"/vaddr":6444738118,"@id":"ExitThread"}
+{"/rva":2287206,"/size":0,"/vaddr":6444738150,"@id":"ExitThread"}
 {"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"FaxEnableRoutingMethodA"}
 {"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"FaxRegisterForServerEvents"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"FwSortInterfaceLUIDs"}
@@ -125,7 +125,7 @@
 {"/procedure_size":15,"/rva":984496,"/size":15,"/vaddr":6443435440,"@id":"MsgBlobCreateShared"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"NetQueryServiceAccount"}
 {"/procedure_size":6,"/rva":475280,"/size":6,"/vaddr":6442926224,"@id":"OneXStartAuthentication"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"PSCreateAdapterFromPropertyStore"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"PSCreateAdapterFromPropertyStore"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"PathFindNextComponentW#1"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerEndEnumeration"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"PstGetCertificates"}
@@ -140,7 +140,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"SetupDiCallClassInstaller"}
 {"/procedure_size":36,"/rva":982080,"/size":36,"/vaddr":6443433024,"@id":"SqmReadSharedUserId"}
 {"/rva":688144,"/size":32,"/vaddr":6443139088,"@id":"StrCpyNW#1"}
-{"/rva":2315570,"/size":0,"/vaddr":6444766514,"@id":"SubmitThreadpoolWork"}
+{"/rva":2315602,"/size":0,"/vaddr":6444766546,"@id":"SubmitThreadpoolWork"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"UiaNodeFromHandle"}
 {"/procedure_size":17,"/rva":983952,"/size":17,"/vaddr":6443434896,"@id":"WerUIStart"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WlanSetProfileCustomUserData"}

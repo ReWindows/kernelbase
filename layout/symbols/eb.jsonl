@@ -27,7 +27,7 @@
 {"/rva":1843864,"/size":0,"/vaddr":6444294808,"@id":"??_C@_0BI@DADHFFLN@BrGetBrokeredEventState?$AA@"}
 {"/rva":2066944,"/size":0,"/vaddr":6444517888,"@id":"??_C@_0BI@EIEGJOFM@GetUserTokenFromContext?$AA@"}
 {"/rva":1703904,"/size":0,"/vaddr":6444154848,"@id":"??_C@_0BJ@IABIHJDF@NtGdiConvertMetafileRect?$AA@"}
-{"/rva":1647424,"/size":0,"/vaddr":6444098368,"@id":"??_C@_0BJ@IGHEKMIM@D3DKMTSetYieldPercentage?$AA@"}
+{"/rva":1647496,"/size":0,"/vaddr":6444098440,"@id":"??_C@_0BJ@IGHEKMIM@D3DKMTSetYieldPercentage?$AA@"}
 {"/rva":2087888,"/size":0,"/vaddr":6444538832,"@id":"??_C@_0BJ@MPAHJFLC@WinBioGetEnrolledFactors?$AA@"}
 {"/rva":1628584,"/size":0,"/vaddr":6444079528,"@id":"??_C@_0BK@PKOPBKCB@FindNextVolumeMountPointA?$AA@"}
 {"/rva":1670552,"/size":0,"/vaddr":6444121496,"@id":"??_C@_0BL@DFJEEMJO@LsaOpenTrustedDomainByName?$AA@"}
@@ -105,7 +105,7 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerGroupSearchRecords"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"PrivateGetMimeClassID"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"RegisterPausedHostCallback"}
-{"/rva":2310096,"/size":0,"/vaddr":6444761040,"@id":"ReleaseMutexWhenCallbackReturns"}
+{"/rva":2310128,"/size":0,"/vaddr":6444761072,"@id":"ReleaseMutexWhenCallbackReturns"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"ResourceManagerQueueIsResourceReference"}
 {"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"SHGetRestriction"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SLSetCurrentProductKey"}
@@ -158,7 +158,7 @@
 {"/rva":1330568,"/size":0,"/vaddr":6443781512,"@id":"c_Omap_hrtfapo"}
 {"/rva":1326680,"/size":0,"/vaddr":6443777624,"@id":"c_Omap_twinapi_appcore"}
 {"/rva":1140448,"/size":0,"/vaddr":6443591392,"@id":"c_PmapEntries_ext_ms_win_gaming_xinput_l1_1_0"}
-{"/rva":1242432,"/size":0,"/vaddr":6443693376,"@id":"c_PmapEntries_ext_ms_win_provisioning_platform_l1_1_0"}
+{"/rva":1242448,"/size":0,"/vaddr":6443693392,"@id":"c_PmapEntries_ext_ms_win_provisioning_platform_l1_1_0"}
 {"/rva":1229152,"/size":0,"/vaddr":6443680096,"@id":"c_Pmap_ext_ms_win_ntuser_rotationmanager_l1_1_1"}
 {"/rva":1287168,"/size":0,"/vaddr":6443738112,"@id":"c_Pmap_ext_ms_windowscore_deviceinfo_l1_1_0"}
 {"/rva":1330040,"/size":0,"/vaddr":6443780984,"@id":"c_Pmap_linkinfo"}

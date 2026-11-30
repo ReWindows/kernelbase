@@ -39,7 +39,7 @@
 {"/rva":1840024,"/size":0,"/vaddr":6444290968,"@id":"??_C@_0BI@MLAKABGO@GetApplicationLanguages?$AA@"}
 {"/rva":1630952,"/size":0,"/vaddr":6444081896,"@id":"??_C@_0BI@POECEIM@SetThreadExecutionState?$AA@"}
 {"/rva":1982040,"/size":0,"/vaddr":6444432984,"@id":"??_C@_0BJ@NMEJIAJ@PropMgrClient_LookupProp?$AA@"}
-{"/rva":1664280,"/size":0,"/vaddr":6444115224,"@id":"??_C@_0BK@CBAPBHJN@CreateSingleVisibleInList?$AA@"}
+{"/rva":1664536,"/size":0,"/vaddr":6444115480,"@id":"??_C@_0BK@CBAPBHJN@CreateSingleVisibleInList?$AA@"}
 {"/rva":1985808,"/size":0,"/vaddr":6444436752,"@id":"??_C@_0BK@DLELAJPD@PeerCollabSetPresenceInfo?$AA@"}
 {"/rva":1614104,"/size":0,"/vaddr":6444065048,"@id":"??_C@_0BK@LAMFJIBP@AppXGetOSMaxVersionTested?$AA@"}
 {"/rva":2023480,"/size":0,"/vaddr":6444474424,"@id":"??_C@_0BM@BPDDJDID@SamISetPasswordForeignUser3?$AA@"}
@@ -77,7 +77,7 @@
 {"/rva":2133080,"/size":0,"/vaddr":6444584024,"@id":"??_C@_0P@LEIGFCJD@OpenSCManagerW?$AA@"}
 {"/rva":2151072,"/size":0,"/vaddr":6444602016,"@id":"??_C@_15HDFMOIDK@?$BE?6?$BE?$AD?$AA?$AA@"}
 {"/rva":2150692,"/size":0,"/vaddr":6444601636,"@id":"??_C@_15MCAOCMBC@?$AAL?$AAJ?$AA?$AA@"}
-{"/rva":2176536,"/size":0,"/vaddr":6444627480,"@id":"??_C@_17KKLPNNMB@?$AAC?$AAO?$AAM?$AA?$AA@"}
+{"/rva":2176440,"/size":0,"/vaddr":6444627384,"@id":"??_C@_17KKLPNNMB@?$AAC?$AAO?$AAM?$AA?$AA@"}
 {"/rva":1778928,"/size":0,"/vaddr":6444229872,"@id":"??_C@_19DOANAKEN@?$AAl?$AAp?$AAt?$AA6?$AA?$AA@"}
 {"/rva":1600448,"/size":0,"/vaddr":6444051392,"@id":"??_C@_1IC@MFMOABGL@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe@"}
 {"/rva":1605584,"/size":0,"/vaddr":6444056528,"@id":"??_C@_1JC@EFDCBNGP@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
@@ -113,7 +113,7 @@
 {"/rva":976528,"/size":0,"/vaddr":6443427472,"@id":"GetSimpleTableDispenser"}
 {"/rva":73396,"/size":40,"/vaddr":6442524340,"@id":"GetSystemLocaleHashNode"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"IndexedDB_BrowserQuota_DeleteWebsiteDatabases"}
-{"/rva":2299005,"/size":0,"/vaddr":6444749949,"@id":"InterlockedFlushSList"}
+{"/rva":2299037,"/size":0,"/vaddr":6444749981,"@id":"InterlockedFlushSList"}
 {"/rva":504592,"/size":0,"/vaddr":6442955536,"@id":"IsBaseRegLoadKeyPresent"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"IsCharSpaceW"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"IsFileInSpecialDirs"}

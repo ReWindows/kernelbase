@@ -71,7 +71,7 @@
 {"/rva":2062104,"/size":0,"/vaddr":6444513048,"@id":"??_C@_0O@KGOHEIMB@GetWindowRect?$AA@"}
 {"/rva":1877744,"/size":0,"/vaddr":6444328688,"@id":"??_C@_0P@CBEHPPML@DsIsMangledDnW?$AA@"}
 {"/rva":1618528,"/size":0,"/vaddr":6444069472,"@id":"??_C@_0P@GAHAJAIH@GetStateFolder?$AA@"}
-{"/rva":1724976,"/size":0,"/vaddr":6444175920,"@id":"??_C@_0P@HFKAELEJ@MsiViewExecute?$AA@"}
+{"/rva":1725736,"/size":0,"/vaddr":6444176680,"@id":"??_C@_0P@HFKAELEJ@MsiViewExecute?$AA@"}
 {"/rva":1989656,"/size":0,"/vaddr":6444440600,"@id":"??_C@_0P@MGIPOKAN@IsDefaultStore?$AA@"}
 {"/rva":2153272,"/size":0,"/vaddr":6444604216,"@id":"??_C@_15FMJCKOKB@?$AG?$CG?$AG1?$AA?$AA@"}
 {"/rva":1779072,"/size":0,"/vaddr":6444230016,"@id":"??_C@_19EOEECBBE@?$AAc?$AAo?$AAm?$AA6?$AA?$AA@"}
@@ -131,7 +131,7 @@
 {"/rva":979456,"/size":0,"/vaddr":6443430400,"@id":"NgcQueryHardwarePolicy"}
 {"/rva":742692,"/size":128,"/vaddr":6443193636,"@id":"NlsIsDll"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"OleIsRunning"}
-{"/rva":474688,"/size":0,"/vaddr":6442925632,"@id":"PSPropertyBag_ReadStrAlloc"}
+{"/rva":474672,"/size":0,"/vaddr":6442925616,"@id":"PSPropertyBag_ReadStrAlloc"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"PerformOperationOverUrlCacheA"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"RIL_SetUiccServiceState"}
 {"/procedure_size":6,"/rva":976560,"/size":6,"/vaddr":6443427504,"@id":"RegisterTypeLib"}

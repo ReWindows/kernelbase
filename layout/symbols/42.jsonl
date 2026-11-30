@@ -248,4 +248,4 @@
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"pSetupGetGlobalFlags"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"wscProductInfoFree"}
 {"/rva":2424872,"/size":0,"/vaddr":6444875816,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2253904,"/size":0,"/vaddr":6444704848,"@id":"ext-ms-win-security-efswrt-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2253936,"/size":0,"/vaddr":6444704880,"@id":"ext-ms-win-security-efswrt-l1-1-0_NULL_THUNK_DATA_DLN"}

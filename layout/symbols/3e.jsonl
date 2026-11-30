@@ -3,7 +3,7 @@
 {"/rva":1636776,"/size":0,"/vaddr":6444087720,"@id":"??_C@_08ICNIKIFN@QISearch?$AA@"}
 {"/rva":1941496,"/size":0,"/vaddr":6444392440,"@id":"??_C@_08IGEKAHJA@MFTEnum2?$AA@"}
 {"/rva":1928576,"/size":0,"/vaddr":6444379520,"@id":"??_C@_0BA@MGNIBNON@GetIfStackTable?$AA@"}
-{"/rva":2140912,"/size":0,"/vaddr":6444591856,"@id":"??_C@_0BB@PDJALGIK@WHvUnmapGpaRange?$AA@"}
+{"/rva":2140928,"/size":0,"/vaddr":6444591872,"@id":"??_C@_0BB@PDJALGIK@WHvUnmapGpaRange?$AA@"}
 {"/rva":1845984,"/size":0,"/vaddr":6444296928,"@id":"??_C@_0BC@CJNDNOJK@CDPGetSystemAppId?$AA@"}
 {"/rva":1722848,"/size":0,"/vaddr":6444173792,"@id":"??_C@_0BC@DGIJEFDK@acmFormatDetailsW?$AA@"}
 {"/rva":1985712,"/size":0,"/vaddr":6444436656,"@id":"??_C@_0BC@FDFCCJHE@PeerCollabStartup?$AA@"}
@@ -59,7 +59,7 @@
 {"/rva":1812120,"/size":0,"/vaddr":6444263064,"@id":"??_C@_0DA@HOBPBJID@ext?9ms?9onecore?9appmodel?9tdlmigra@"}
 {"/rva":1825384,"/size":0,"/vaddr":6444276328,"@id":"??_C@_0DC@FPMFOGIA@api?9ms?9win?9core?9multipleprovider@"}
 {"/rva":1785040,"/size":0,"/vaddr":6444235984,"@id":"??_C@_0M@DFAOKAPB@netjoin?4dll?$AA@"}
-{"/rva":1728304,"/size":0,"/vaddr":6444179248,"@id":"??_C@_0M@EJLIIBHN@SetCaretPos?$AA@"}
+{"/rva":1728320,"/size":0,"/vaddr":6444179264,"@id":"??_C@_0M@EJLIIBHN@SetCaretPos?$AA@"}
 {"/rva":2079264,"/size":0,"/vaddr":6444530208,"@id":"??_C@_0N@DAAOEFHA@WsWriteValue?$AA@"}
 {"/rva":1828584,"/size":0,"/vaddr":6444279528,"@id":"??_C@_0N@INAGJMNN@advapi32?4dll?$AA@"}
 {"/rva":1982912,"/size":0,"/vaddr":6444433856,"@id":"??_C@_0O@LEMPJKNN@OleUIConvertA?$AA@"}
@@ -100,7 +100,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"EnumChildWindows"}
 {"/procedure_size":27,"/rva":977760,"/size":27,"/vaddr":6443428704,"@id":"FindNextStorageTypeEx"}
 {"/rva":466368,"/size":16,"/vaddr":6442917312,"@id":"FormatApplicationUserModelId"}
-{"/rva":2288467,"/size":0,"/vaddr":6444739411,"@id":"FreeLibraryWhenCallbackReturns"}
+{"/rva":2288499,"/size":0,"/vaddr":6444739443,"@id":"FreeLibraryWhenCallbackReturns"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"FwpmFreeMemory0"}
 {"/procedure_size":6,"/rva":473264,"/size":6,"/vaddr":6442924208,"@id":"GdipSetStringFormatAlign"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"GetAllPackagesToBeInstalledForUser"}

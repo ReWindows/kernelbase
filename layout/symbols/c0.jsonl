@@ -129,7 +129,7 @@
 {"/rva":410864,"/size":144,"/vaddr":6442861808,"@id":"SetConsoleCtrlHandler"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"SetupDiOpenDeviceInterfaceW"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"ShellExecCmdLine"}
-{"/rva":474736,"/size":16,"/vaddr":6442925680,"@id":"StgMakeUniqueName"}
+{"/rva":474720,"/size":16,"/vaddr":6442925664,"@id":"StgMakeUniqueName"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"StrTrimW"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"ThemesOnTerminateSession"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"TpmCertGetHealthCert"}
@@ -141,7 +141,7 @@
 {"/procedure_size":22,"/rva":980512,"/size":22,"/vaddr":6443431456,"@id":"WinStationConnectW"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WlanStoreRadioStateOnEnteringAirPlaneMode"}
 {"/procedure_size":6,"/rva":475280,"/size":6,"/vaddr":6442926224,"@id":"WsRemoveMappedHeader"}
-{"/rva":2251752,"/size":0,"/vaddr":6444702696,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}
+{"/rva":2251784,"/size":0,"/vaddr":6444702728,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}
 {"/rva":2425344,"/size":0,"/vaddr":6444876288,"@id":"__imp_GetAppliedGPOListInternalWWorker"}
 {"/rva":1584728,"/size":0,"/vaddr":6444035672,"@id":"__imp_NtAllocateUserPhysicalPages"}
 {"/rva":2425384,"/size":0,"/vaddr":6444876328,"@id":"__imp_RegisterGPNotificationInternalWorker"}

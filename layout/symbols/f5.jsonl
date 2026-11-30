@@ -49,7 +49,7 @@
 {"/rva":1876656,"/size":0,"/vaddr":6444327600,"@id":"??_C@_0BO@FPNKOPGE@DriverStoreGetObjectPropertyW?$AA@"}
 {"/rva":2056928,"/size":0,"/vaddr":6444507872,"@id":"??_C@_0BO@KOKIKDAL@IEGetUserPrivateNamespaceName?$AA@"}
 {"/rva":1803824,"/size":0,"/vaddr":6444254768,"@id":"??_C@_0BP@DKKICEM@ext?9ms?9win?9gdi?9font?9l1?91?92?4dll?$AA@"}
-{"/rva":1647528,"/size":0,"/vaddr":6444098472,"@id":"??_C@_0BP@LAFDDJJA@D3DKMTGetDWMVerticalBlankEvent?$AA@"}
+{"/rva":1647600,"/size":0,"/vaddr":6444098544,"@id":"??_C@_0BP@LAFDDJJA@D3DKMTGetDWMVerticalBlankEvent?$AA@"}
 {"/rva":1616392,"/size":0,"/vaddr":6444067336,"@id":"??_C@_0BP@MFNCDAGI@PackageFamilyNameFromFullNameA?$AA@"}
 {"/rva":2125968,"/size":0,"/vaddr":6444576912,"@id":"??_C@_0BP@PCBJBLDP@WSDCreateHttpMessageParameters?$AA@"}
 {"/rva":1758200,"/size":0,"/vaddr":6444209144,"@id":"??_C@_0CA@MABGFBND@StaticExtensionUnInitialization?$AA@"}
@@ -92,7 +92,7 @@
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"DosDateTimeToVariantTime"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"EnumDisplaySettingsW"}
 {"/rva":129424,"/size":40,"/vaddr":6442580368,"@id":"EnumResourceNamesExW"}
-{"/rva":2287053,"/size":0,"/vaddr":6444737997,"@id":"EventWriteString#1"}
+{"/rva":2287085,"/size":0,"/vaddr":6444738029,"@id":"EventWriteString#1"}
 {"/procedure_size":3,"/rva":472880,"/size":3,"/vaddr":6442923824,"@id":"ExecuteSecurityActionHandlerById"}
 {"/procedure_size":12,"/rva":440416,"/size":12,"/vaddr":6442891360,"@id":"FWFreeAuthenticationSet"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"FindExistingVersionInRegistryStore"}
@@ -129,7 +129,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"ReadPrinter"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"RegSaveKeyA"}
 {"/rva":490096,"/size":128,"/vaddr":6442941040,"@id":"SetSecurityAccessMask"}
-{"/rva":2314433,"/size":0,"/vaddr":6444765377,"@id":"SetThreadpoolWait"}
+{"/rva":2314465,"/size":0,"/vaddr":6444765409,"@id":"SetThreadpoolWait"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"SetupDiGetClassPropertyExW"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"SetupEnumInfSectionsW"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SfcConnectToServer"}

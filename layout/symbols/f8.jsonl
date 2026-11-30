@@ -42,12 +42,12 @@
 {"/rva":2014872,"/size":0,"/vaddr":6444465816,"@id":"??_C@_0BO@IJDPCACA@NetValidatePasswordPolicyFree?$AA@"}
 {"/rva":1693152,"/size":0,"/vaddr":6444144096,"@id":"??_C@_0BO@KKCNGABF@DMCSP_DevDetail_GetDeviceType?$AA@"}
 {"/rva":2118312,"/size":0,"/vaddr":6444569256,"@id":"??_C@_0BO@PPINIKOO@WlanGetProfileEapUserDataInfo?$AA@"}
-{"/rva":1664776,"/size":0,"/vaddr":6444115720,"@id":"??_C@_0BP@ENIFBCDH@SHCreateTransientVFolderIDList?$AA@"}
+{"/rva":1664448,"/size":0,"/vaddr":6444115392,"@id":"??_C@_0BP@ENIFBCDH@SHCreateTransientVFolderIDList?$AA@"}
 {"/rva":1675728,"/size":0,"/vaddr":6444126672,"@id":"??_C@_0CA@BDJDNJOE@IsMmeNotifyDeviceAddedSupported?$AA@"}
 {"/rva":1945312,"/size":0,"/vaddr":6444396256,"@id":"??_C@_0CA@DNBHPPOO@MFCreateMediaTypeFromProperties?$AA@"}
 {"/rva":1646144,"/size":0,"/vaddr":6444097088,"@id":"??_C@_0CA@IFMPNMBI@D3DKMTPresentMultiPlaneOverlay2?$AA@"}
 {"/rva":2053968,"/size":0,"/vaddr":6444504912,"@id":"??_C@_0CA@NPCMJCEG@UiaGetReservedNotSupportedValue?$AA@"}
-{"/rva":2140880,"/size":0,"/vaddr":6444591824,"@id":"??_C@_0CA@PHPHPBPP@WHvSetVirtualProcessorRegisters?$AA@"}
+{"/rva":2140832,"/size":0,"/vaddr":6444591776,"@id":"??_C@_0CA@PHPHPBPP@WHvSetVirtualProcessorRegisters?$AA@"}
 {"/rva":2069800,"/size":0,"/vaddr":6444520744,"@id":"??_C@_0CC@MKBMGNHN@CreateAppContainerProfileInterna@"}
 {"/rva":2098640,"/size":0,"/vaddr":6444549584,"@id":"??_C@_0CD@PGIJKDIF@TransformInputMethodsForLanguage@"}
 {"/rva":1858072,"/size":0,"/vaddr":6444309016,"@id":"??_C@_0CF@NIGINJLI@CertRemoveEnhancedKeyUsageIdenti@"}
@@ -105,7 +105,7 @@
 {"/rva":507348,"/size":0,"/vaddr":6442958292,"@id":"IsRefreshPolicyExInternalWorkerPresent"}
 {"/procedure_size":6,"/rva":473072,"/size":6,"/vaddr":6442924016,"@id":"JetResetSessionContext"}
 {"/procedure_size":7,"/rva":474016,"/size":7,"/vaddr":6442924960,"@id":"LPSAFEARRAY_Unmarshal"}
-{"/rva":2301405,"/size":0,"/vaddr":6444752349,"@id":"LeaveCriticalSection"}
+{"/rva":2301437,"/size":0,"/vaddr":6444752381,"@id":"LeaveCriticalSection"}
 {"/rva":114144,"/size":328,"/vaddr":6442565088,"@id":"LoadStringBaseExW"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"LogSqmIfMax"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"LsaIRegisterNotification"}

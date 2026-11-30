@@ -38,7 +38,7 @@
 {"/rva":1732432,"/size":0,"/vaddr":6444183376,"@id":"??_C@_0BI@EFNFKDAI@EvaluateProximityToRect?$AA@"}
 {"/rva":2087920,"/size":0,"/vaddr":6444538864,"@id":"??_C@_0BI@GMICFNHN@WinBioGetEnabledSetting?$AA@"}
 {"/rva":1950416,"/size":0,"/vaddr":6444401360,"@id":"??_C@_0BI@HOIIIAMH@MprAdminTransportCreate?$AA@"}
-{"/rva":1725488,"/size":0,"/vaddr":6444176432,"@id":"??_C@_0BI@LOEELAMK@MsiQueryComponentStateW?$AA@"}
+{"/rva":1725296,"/size":0,"/vaddr":6444176240,"@id":"??_C@_0BI@LOEELAMK@MsiQueryComponentStateW?$AA@"}
 {"/rva":1903080,"/size":0,"/vaddr":6444354024,"@id":"??_C@_0BI@PDCFPAGK@FwHResultToWindowsError?$AA@"}
 {"/rva":1940568,"/size":0,"/vaddr":6444391512,"@id":"??_C@_0BJ@GOJFIMII@MFCreateTransformWrapper?$AA@"}
 {"/rva":1632312,"/size":0,"/vaddr":6444083256,"@id":"??_C@_0BJ@OBCBFAPH@GetNamedPipeHandleStateA?$AA@"}
@@ -90,7 +90,7 @@
 {"/rva":146032,"/size":96,"/vaddr":6442596976,"@id":"?IsProtectedProcess@@YAHPEAX@Z"}
 {"/rva":51772,"/size":36,"/vaddr":6442502716,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/rva":263184,"/size":0,"/vaddr":6442714128,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
-{"/rva":2178368,"/size":0,"/vaddr":6444629312,"@id":"?WerSvcTriggerGuid@?1??SignalStartWerSvc@@9@9"}
+{"/rva":2178392,"/size":0,"/vaddr":6444629336,"@id":"?WerSvcTriggerGuid@?1??SignalStartWerSvc@@9@9"}
 {"/procedure_size":417,"/rva":142720,"/size":417,"/vaddr":6442593664,"@id":"AppIntegrityExtensions::PerformPathConsistencyChecks"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"AppxDeletePackageFiles"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"BCryptImportKeyPair"}

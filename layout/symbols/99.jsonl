@@ -76,7 +76,7 @@
 {"/rva":1632600,"/size":0,"/vaddr":6444083544,"@id":"??_C@_0P@HBEOGOOM@GetProfileIntA?$AA@"}
 {"/rva":2002824,"/size":0,"/vaddr":6444453768,"@id":"??_C@_0P@KPJEFHII@QOSCloseHandle?$AA@"}
 {"/rva":1599616,"/size":0,"/vaddr":6444050560,"@id":"??_C@_1BC@GLIGFLDD@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
-{"/rva":2177528,"/size":0,"/vaddr":6444628472,"@id":"??_C@_1BE@LNIGIBEH@?$AA?2?$AAG?$AAL?$AAO?$AAB?$AAA?$AAL?$AA?$DP?$AA?$DP?$AA?$AA@"}
+{"/rva":2177520,"/size":0,"/vaddr":6444628464,"@id":"??_C@_1BE@LNIGIBEH@?$AA?2?$AAG?$AAL?$AAO?$AAB?$AAA?$AAL?$AA?$DP?$AA?$DP?$AA?$AA@"}
 {"/rva":1762992,"/size":0,"/vaddr":6444213936,"@id":"??_C@_1FK@CKMALABM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAm?$AAo?$AAd?$AAe?$AAl?$AA?9?$AAa?$AAp?$AAp?$AAe?$AAx?$AAe?$AAc?$AAu?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":808832,"/size":0,"/vaddr":6443259776,"@id":"??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z"}
 {"/rva":183292,"/size":0,"/vaddr":6442634236,"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z"}
@@ -95,7 +95,7 @@
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"DSA_DeleteItem"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"DevRtlCreateTextLogSectionW"}
 {"/rva":979456,"/size":0,"/vaddr":6443430400,"@id":"DeviceCredentialMgrUpdateAuthenticationStage"}
-{"/rva":2170136,"/size":0,"/vaddr":6444621080,"@id":"DeviceMissing"}
+{"/rva":2170168,"/size":0,"/vaddr":6444621112,"@id":"DeviceMissing"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"EnableAnimations"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"EnumDependentServicesW"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"EvtClose"}

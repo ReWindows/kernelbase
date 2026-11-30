@@ -48,13 +48,13 @@
 {"/rva":2000872,"/size":0,"/vaddr":6444451816,"@id":"??_C@_0BP@HJKPKIM@InitPropVariantFromInt64Vector?$AA@"}
 {"/rva":1703992,"/size":0,"/vaddr":6444154936,"@id":"??_C@_0CA@LNEMNJIG@NtGdiCreateBitmapFromDxSurface2?$AA@"}
 {"/rva":1951728,"/size":0,"/vaddr":6444402672,"@id":"??_C@_0CA@OCKMPKLB@MprAdminInterfaceGetCredentials?$AA@"}
-{"/rva":1615304,"/size":0,"/vaddr":6444066248,"@id":"??_C@_0CB@HIJKFNCJ@GetEffectivePackageStatusForUser@"}
+{"/rva":1615656,"/size":0,"/vaddr":6444066600,"@id":"??_C@_0CB@HIJKFNCJ@GetEffectivePackageStatusForUser@"}
 {"/rva":1728048,"/size":0,"/vaddr":6444178992,"@id":"??_C@_0CB@MKPFBGPO@DsGetDomainControllerInfoWWorker@"}
 {"/rva":2053480,"/size":0,"/vaddr":6444504424,"@id":"??_C@_0CB@PPBIPADP@UiaRaiseTextEditTextChangedEvent@"}
 {"/rva":1724640,"/size":0,"/vaddr":6444175584,"@id":"??_C@_0CC@GKBCLKCP@MsaUser_GetInlineUxParameterValu@"}
 {"/rva":1619088,"/size":0,"/vaddr":6444070032,"@id":"??_C@_0CC@NDLMBOGC@UnregisterStateChangeNotificatio@"}
 {"/rva":1787088,"/size":0,"/vaddr":6444238032,"@id":"??_C@_0CE@FDPLGIKD@ext?9ms?9win?9xaml?9controls?9l1?91?90?4@"}
-{"/rva":1647696,"/size":0,"/vaddr":6444098640,"@id":"??_C@_0CH@MOKMMLFI@D3DKMTSetProcessSchedulingPriori@"}
+{"/rva":1647384,"/size":0,"/vaddr":6444098328,"@id":"??_C@_0CH@MOKMMLFI@D3DKMTSetProcessSchedulingPriori@"}
 {"/rva":1806456,"/size":0,"/vaddr":6444257400,"@id":"??_C@_0CL@JMKJLOGN@ext?9ms?9win?9core?9resourcemanager?9@"}
 {"/rva":1802536,"/size":0,"/vaddr":6444253480,"@id":"??_C@_0CN@HMMHGMMN@ext?9ms?9win?9kernel32?9errorhandlin@"}
 {"/rva":1735728,"/size":0,"/vaddr":6444186672,"@id":"??_C@_0DA@MDBCKPHH@DeriveAppContainerSidFromAppCont@"}
@@ -224,4 +224,4 @@
 {"/rva":510080,"/size":32,"/vaddr":6442961024,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetImmersiveColorTypeFromName"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"glGetProgramiv"}
 {"/rva":2343504,"/size":0,"/vaddr":6444794448,"@id":"lookasidePackagesKey"}
-{"/rva":2252664,"/size":0,"/vaddr":6444703608,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2252696,"/size":0,"/vaddr":6444703640,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLN"}

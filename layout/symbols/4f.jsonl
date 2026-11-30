@@ -130,7 +130,7 @@
 {"/rva":908232,"/size":616,"/vaddr":6443359176,"@id":"PerfpNotifyAndCollect"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"RIL_GetAllEmergencyNumbers"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"RIL_SetMsgInUiccStatus"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"SHGetItemFromObject"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"SHGetItemFromObject"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamCreateAliasInDomain"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamEnumerateAliasesInDomain"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamSetSecurityObject"}
@@ -142,7 +142,7 @@
 {"/rva":103696,"/size":352,"/vaddr":6442554640,"@id":"SystemTimeToTzSpecificLocalTime"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"TetheringDeinitApi"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"TokenBindingGenerateMessage"}
-{"/rva":2316137,"/size":0,"/vaddr":6444767081,"@id":"TryAcquireSRWLockShared"}
+{"/rva":2316169,"/size":0,"/vaddr":6444767113,"@id":"TryAcquireSRWLockShared"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"UnregisterGPNotification"}
 {"/rva":470496,"/size":80,"/vaddr":6442921440,"@id":"VerifyApplicationUserModelId"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WFDLowPrivGetSessionEndpointPairsInt"}

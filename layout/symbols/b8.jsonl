@@ -127,7 +127,7 @@
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"MFCreateStreamOnMFByteStreamEx"}
 {"/rva":982464,"/size":0,"/vaddr":6443433408,"@id":"MFCreateVideoPresenter"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"NdfCreatePnrpIncident"}
-{"/rva":474720,"/size":0,"/vaddr":6442925664,"@id":"PSPropertyBag_ReadUnknown"}
+{"/rva":474704,"/size":0,"/vaddr":6442925648,"@id":"PSPropertyBag_ReadUnknown"}
 {"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"PathMakePrettyW"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerCollabEnumApplications"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PolicyManager_GetConnectivityPolicy_AllowBluetooth"}
@@ -197,7 +197,7 @@
 {"/rva":1283504,"/size":0,"/vaddr":6443734448,"@id":"c_PmapEntries_ext_ms_win_wsclient_devlicense_l1_1_1"}
 {"/rva":1333720,"/size":0,"/vaddr":6443784664,"@id":"c_Pmap_aeinv"}
 {"/rva":1333608,"/size":0,"/vaddr":6443784552,"@id":"c_Pmap_api_ms_win_devices_query_l1_1_1"}
-{"/rva":1078592,"/size":0,"/vaddr":6443529536,"@id":"c_Pmap_api_ms_win_security_capability_l1_1_1"}
+{"/rva":1078480,"/size":0,"/vaddr":6443529424,"@id":"c_Pmap_api_ms_win_security_capability_l1_1_1"}
 {"/rva":1125312,"/size":0,"/vaddr":6443576256,"@id":"c_Pmap_ext_ms_win_compositor_hosting_l1_1_0"}
 {"/rva":1260320,"/size":0,"/vaddr":6443711264,"@id":"c_Pmap_ext_ms_win_session_usermgr_l1_2_0"}
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"ext_ms_win_appcompat_apphelp_l1_1_1_SE_COM_AddHook"}
@@ -243,5 +243,5 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"pSetupDiBuildInfoDataFromStrongName"}
 {"/rva":1780800,"/size":0,"/vaddr":6444231744,"@id":"sCurrency_buffer"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"sqlite3_result_text16"}
-{"/rva":2259832,"/size":0,"/vaddr":6444710776,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259864,"/size":0,"/vaddr":6444710808,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":2425960,"/size":0,"/vaddr":6444876904,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLA"}

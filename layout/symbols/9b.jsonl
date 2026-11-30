@@ -39,7 +39,7 @@
 {"/rva":1982272,"/size":0,"/vaddr":6444433216,"@id":"??_C@_0BL@GIDMBFFF@AccessibleObjectFromWindow?$AA@"}
 {"/rva":1655336,"/size":0,"/vaddr":6444106280,"@id":"??_C@_0BL@HKPCPDHB@GetWindowsAccountDomainSid?$AA@"}
 {"/rva":2027680,"/size":0,"/vaddr":6444478624,"@id":"??_C@_0BL@PMAGPCPJ@ImpersonateSecurityContext?$AA@"}
-{"/rva":1753648,"/size":0,"/vaddr":6444204592,"@id":"??_C@_0BM@CNPDABFK@SHChangeNotification_Unlock?$AA@"}
+{"/rva":1753328,"/size":0,"/vaddr":6444204272,"@id":"??_C@_0BM@CNPDABFK@SHChangeNotification_Unlock?$AA@"}
 {"/rva":1914864,"/size":0,"/vaddr":6444365808,"@id":"??_C@_0BM@EEECIBEL@GdipTranslateWorldTransform?$AA@"}
 {"/rva":1742984,"/size":0,"/vaddr":6444193928,"@id":"??_C@_0BN@GMFIHPFF@SensorGetDataFieldProperties?$AA@"}
 {"/rva":1739152,"/size":0,"/vaddr":6444190096,"@id":"??_C@_0BO@PENMNHOJ@GetRoutingInfoForWindowHandle?$AA@"}

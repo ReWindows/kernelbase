@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":787792,"/size":48,"@id":"PathStripToRootA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104320,"/size":544,"@id":"RegLoadMUIStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474384,"/size":6,"@id":"RpcBindingFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474864,"/size":16,"@id":"SHGetFolderPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474848,"/size":16,"@id":"SHGetFolderPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412208,"/size":28,"@id":"SetSecurityDescriptorDacl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278080,"/size":88,"@id":"SharedLocalIsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465392,"/size":64,"@id":"Wow64DisableWow64FsRedirection"}

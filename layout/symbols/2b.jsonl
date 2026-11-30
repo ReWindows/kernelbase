@@ -57,7 +57,7 @@
 {"/rva":1668512,"/size":0,"/vaddr":6444119456,"@id":"??_C@_0N@OHKBLKCJ@SRCache_Free?$AA@"}
 {"/rva":2122736,"/size":0,"/vaddr":6444573680,"@id":"??_C@_0O@NNNDDKOD@WmiCloseBlock?$AA@"}
 {"/rva":1650088,"/size":0,"/vaddr":6444101032,"@id":"??_C@_0P@DIOMOJLD@midiOutLongMsg?$AA@"}
-{"/rva":1652920,"/size":0,"/vaddr":6444103864,"@id":"??_C@_0P@EPNBELNG@InjectWinEvent?$AA@"}
+{"/rva":1652944,"/size":0,"/vaddr":6444103888,"@id":"??_C@_0P@EPNBELNG@InjectWinEvent?$AA@"}
 {"/rva":1975024,"/size":0,"/vaddr":6444425968,"@id":"??_C@_0P@ICHMAEMG@OleLockRunning?$AA@"}
 {"/rva":2011736,"/size":0,"/vaddr":6444462680,"@id":"??_C@_0P@ICOJEOJM@NdrOleAllocate?$AA@"}
 {"/rva":1814416,"/size":0,"/vaddr":6444265360,"@id":"??_C@_0P@PGAJBBHA@comppkgsup?4dll?$AA@"}
@@ -155,7 +155,7 @@
 {"/rva":1327176,"/size":0,"/vaddr":6443778120,"@id":"c_Omap_sndvolsso"}
 {"/rva":1125136,"/size":0,"/vaddr":6443576080,"@id":"c_PmapEntries_ext_ms_win_composition_holographic_l1_1_0"}
 {"/rva":1248336,"/size":0,"/vaddr":6443699280,"@id":"c_PmapEntries_ext_ms_win_rtcore_ntuser_dpi_l1_2_0"}
-{"/rva":1254464,"/size":0,"/vaddr":6443705408,"@id":"c_PmapEntries_ext_ms_win_security_cryptui_l1_1_0"}
+{"/rva":1254480,"/size":0,"/vaddr":6443705424,"@id":"c_PmapEntries_ext_ms_win_security_cryptui_l1_1_0"}
 {"/rva":1027424,"/size":0,"/vaddr":6443478368,"@id":"c_Pmap_api_ms_win_core_psm_plm_l1_1_0"}
 {"/rva":1055888,"/size":0,"/vaddr":6443506832,"@id":"c_Pmap_api_ms_win_gaming_tcui_l1_1_2"}
 {"/rva":1332440,"/size":0,"/vaddr":6443783384,"@id":"c_Pmap_cryptnet"}
@@ -206,5 +206,5 @@
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_rtree_geometry_callback"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_strnicmp"}
 {"/procedure_size":521,"/rva":166388,"/size":521,"/vaddr":6442617332,"@id":"wil::details::LogFailure"}
-{"/rva":2253120,"/size":0,"/vaddr":6444704064,"@id":"ext-ms-win-kernel32-appcompat-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":2253840,"/size":0,"/vaddr":6444704784,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":2253152,"/size":0,"/vaddr":6444704096,"@id":"ext-ms-win-kernel32-appcompat-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2253872,"/size":0,"/vaddr":6444704816,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLN"}

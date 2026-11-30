@@ -200,10 +200,10 @@
 {"/rva":1327768,"/size":0,"/vaddr":6443778712,"@id":"c_Omap_rilproxy"}
 {"/rva":1033200,"/size":0,"/vaddr":6443484144,"@id":"c_PmapEntries_api_ms_win_core_shutdown_ansi_l1_1_0"}
 {"/rva":1202792,"/size":0,"/vaddr":6443653736,"@id":"c_PmapEntries_ext_ms_win_mobilecore_deviceinfo_l1_1_0"}
-{"/rva":1249072,"/size":0,"/vaddr":6443700016,"@id":"c_PmapEntries_ext_ms_win_rtcore_ntuser_rawinput_l1_1_0"}
+{"/rva":1249088,"/size":0,"/vaddr":6443700032,"@id":"c_PmapEntries_ext_ms_win_rtcore_ntuser_rawinput_l1_1_0"}
 {"/rva":1254560,"/size":0,"/vaddr":6443705504,"@id":"c_PmapEntries_ext_ms_win_security_cryptui_l1_1_1"}
 {"/rva":1268848,"/size":0,"/vaddr":6443719792,"@id":"c_PmapEntries_ext_ms_win_shell_shdocvw_l1_1_0"}
-{"/rva":1058176,"/size":0,"/vaddr":6443509120,"@id":"c_Pmap_api_ms_win_mm_mme_l1_1_0"}
+{"/rva":1059808,"/size":0,"/vaddr":6443510752,"@id":"c_Pmap_api_ms_win_mm_mme_l1_1_0"}
 {"/rva":1081312,"/size":0,"/vaddr":6443532256,"@id":"c_Pmap_api_ms_win_security_provider_ansi_l1_1_0"}
 {"/rva":1258560,"/size":0,"/vaddr":6443709504,"@id":"c_Pmap_ext_ms_win_sensors_utilities_private_l1_1_0"}
 {"/rva":1326712,"/size":0,"/vaddr":6443777656,"@id":"c_Pmap_tpmcoreprovisioning"}

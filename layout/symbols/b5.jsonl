@@ -90,7 +90,6 @@
 {"/rva":153600,"/size":0,"/vaddr":6442604544,"@id":"?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z"}
 {"/rva":473968,"/size":0,"/vaddr":6442924912,"@id":"?I_RpcSNCHOption@@YAJW4HARDENING_OPTIONS@@PEAX@Z"}
 {"/rva":34732,"/size":196,"/vaddr":6442485676,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
-{"/rva":2347248,"/size":0,"/vaddr":6444798192,"@id":"?nDecryptionKey@?1??WarbirdUmGetDecryptionKey@@9@4_KA"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"AutoPilotGetOobeSettingsOverride"}
 {"/rva":667792,"/size":48,"/vaddr":6443118736,"@id":"BaseFlushAppcompatCache"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"BrGetPackageFullNameForBrokeredEvent"}
@@ -99,7 +98,7 @@
 {"/rva":30968,"/size":536,"/vaddr":6442481912,"@id":"ConsoleCreateConnectionObject"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"ConvertInterfaceLuidToGuid"}
 {"/procedure_size":15,"/rva":984480,"/size":15,"/vaddr":6443435424,"@id":"CoreUICreate"}
-{"/procedure_size":15,"/rva":474736,"/size":15,"/vaddr":6442925680,"@id":"CreateEndpointPairFromSockAddrs"}
+{"/procedure_size":15,"/rva":474720,"/size":15,"/vaddr":6442925664,"@id":"CreateEndpointPairFromSockAddrs"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CreateServiceW"}
 {"/procedure_size":6,"/rva":473056,"/size":6,"/vaddr":6442924000,"@id":"DevGetObjectPropertiesEx"}
 {"/rva":979456,"/size":0,"/vaddr":6443430400,"@id":"DeviceCredentialUpdatePresenceState"}
@@ -135,7 +134,7 @@
 {"/rva":362224,"/size":112,"/vaddr":6442813168,"@id":"QueryThreadCycleTime"}
 {"/rva":352288,"/size":384,"/vaddr":6442803232,"@id":"RegSetKeySecurity#1"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SHApplyPropertiesToItem"}
-{"/rva":474816,"/size":0,"/vaddr":6442925760,"@id":"SHCreateAssociationRegistration"}
+{"/rva":474800,"/size":0,"/vaddr":6442925744,"@id":"SHCreateAssociationRegistration"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamrDeleteGroup"}
 {"/procedure_size":3,"/rva":472880,"/size":3,"/vaddr":6442923824,"@id":"SecpTranslateNameEx"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SetCity"}
@@ -162,7 +161,7 @@
 {"/rva":1586424,"/size":0,"/vaddr":6444037368,"@id":"__imp___chkstk"}
 {"/rva":511623,"/size":12,"/vaddr":6442962567,"@id":"__imp_load_TermsrvDeleteKey"}
 {"/rva":1612256,"/size":0,"/vaddr":6444063200,"@id":"__sz_ext_ms_win_mrmcorer_resmanager_l1_1_0_dll"}
-{"/rva":2319697,"/size":0,"/vaddr":6444770641,"@id":"_local_unwind#1"}
+{"/rva":2319729,"/size":0,"/vaddr":6444770673,"@id":"_local_unwind#1"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"`anonymous namespace'::IsoGetTrustSplitComponent"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"`anonymous namespace'::IsoProcessManagerMessages"}
 {"/rva":509488,"/size":0,"/vaddr":6442960432,"@id":"api_ms_win_appmodel_runtime_l1_1_2_GetPackageApplicationIds"}

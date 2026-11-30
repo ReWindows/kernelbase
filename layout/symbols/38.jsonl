@@ -34,7 +34,7 @@
 {"/rva":2099360,"/size":0,"/vaddr":6444550304,"@id":"??_C@_0BH@GDAAIKGG@MFCreateWMPMDEOpCenter?$AA@"}
 {"/rva":2114776,"/size":0,"/vaddr":6444565720,"@id":"??_C@_0BH@HCAOPMLE@WTHelperCheckCertUsage?$AA@"}
 {"/rva":1948512,"/size":0,"/vaddr":6444399456,"@id":"??_C@_0BH@HEDDEDJL@WNetConnectionDialog1W?$AA@"}
-{"/rva":1725072,"/size":0,"/vaddr":6444176016,"@id":"??_C@_0BH@NLHAJFDG@MsiConfigureProductExW?$AA@"}
+{"/rva":1724880,"/size":0,"/vaddr":6444175824,"@id":"??_C@_0BH@NLHAJFDG@MsiConfigureProductExW?$AA@"}
 {"/rva":2069544,"/size":0,"/vaddr":6444520488,"@id":"??_C@_0BI@BBBEJNFI@DestroyEnvironmentBlock?$AA@"}
 {"/rva":1673736,"/size":0,"/vaddr":6444124680,"@id":"??_C@_0BI@LEFFKCDJ@MdilBindPackageEstimate?$AA@"}
 {"/rva":1864960,"/size":0,"/vaddr":6444315904,"@id":"??_C@_0BJ@CGNKEPKM@CryptXmlGetAlgorithmInfo?$AA@"}
@@ -88,7 +88,7 @@
 {"/rva":859776,"/size":304,"/vaddr":6443310720,"@id":"AppContainerRegisterSid"}
 {"/rva":2147880,"/size":0,"/vaddr":6444598824,"@id":"AppModelProcessStartFailureCheckpointAppDataCreation"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"BCryptQueryContextConfiguration"}
-{"/rva":2351168,"/size":0,"/vaddr":6444802112,"@id":"BasepMfErrorMsg"}
+{"/rva":2351160,"/size":0,"/vaddr":6444802104,"@id":"BasepMfErrorMsg"}
 {"/procedure_size":6,"/rva":472816,"/size":6,"/vaddr":6442923760,"@id":"CM_Open_DevNode_Key#1"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CertFindAttribute"}
 {"/rva":36440,"/size":484,"/vaddr":6442487384,"@id":"ConsoleInitialize"}
@@ -223,4 +223,4 @@
 {"/procedure_size":6,"/rva":475504,"/size":6,"/vaddr":6442926448,"@id":"mciSendStringW"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_bind_null"}
 {"/rva":474480,"/size":16,"/vaddr":6442925424,"@id":"sqlite3_log"}
-{"/rva":2259848,"/size":0,"/vaddr":6444710792,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259880,"/size":0,"/vaddr":6444710824,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -236,4 +236,4 @@
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"glGetnUniformfvEXT"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"sqlite3_set_auxdata"}
 {"/rva":2351232,"/size":0,"/vaddr":6444802176,"@id":"staticIoStatusBlock"}
-{"/rva":1580224,"/size":0,"/vaddr":6444031168,"@id":"usBeepName"}
+{"/rva":1580176,"/size":0,"/vaddr":6444031120,"@id":"usBeepName"}

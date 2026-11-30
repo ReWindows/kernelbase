@@ -1,5 +1,5 @@
 {"/rva":1785280,"/size":0,"/vaddr":6444236224,"@id":"??_C@_09FIPEMMCO@msiso?4dll?$AA@"}
-{"/rva":1743920,"/size":0,"/vaddr":6444194864,"@id":"??_C@_09LLOINDNO@ImmWorker?$AA@"}
+{"/rva":1743952,"/size":0,"/vaddr":6444194896,"@id":"??_C@_09LLOINDNO@ImmWorker?$AA@"}
 {"/rva":1730280,"/size":0,"/vaddr":6444181224,"@id":"??_C@_0BA@GLEAACMD@MITCoreMsgKSend?$AA@"}
 {"/rva":2099544,"/size":0,"/vaddr":6444550488,"@id":"??_C@_0BB@CKBPHFE@waveOutGetVolume?$AA@"}
 {"/rva":2082016,"/size":0,"/vaddr":6444532960,"@id":"??_C@_0BB@DHCIAACE@WsGetErrorString?$AA@"}
@@ -66,8 +66,8 @@
 {"/rva":1950680,"/size":0,"/vaddr":6444401624,"@id":"??_C@_0CB@KLBIKEB@MprAdminRoutingDomainGetConfigEx@"}
 {"/rva":1799208,"/size":0,"/vaddr":6444250152,"@id":"??_C@_0CB@KOCBNEJG@ext?9ms?9win?9ntuser?9gui?9l1?91?90?4dll@"}
 {"/rva":1742704,"/size":0,"/vaddr":6444193648,"@id":"??_C@_0CB@LJILNMGG@TokenBrokerGetPushCookieMonikers@"}
-{"/rva":1743976,"/size":0,"/vaddr":6444194920,"@id":"??_C@_0CB@NJGMCHOA@LoadRemoteFontsAndInitMiscWorker@"}
-{"/rva":1731144,"/size":0,"/vaddr":6444182088,"@id":"??_C@_0CC@KKNOHLDD@DwmGetRemoteSessionOcclusionStat@"}
+{"/rva":1744008,"/size":0,"/vaddr":6444194952,"@id":"??_C@_0CB@NJGMCHOA@LoadRemoteFontsAndInitMiscWorker@"}
+{"/rva":1731120,"/size":0,"/vaddr":6444182064,"@id":"??_C@_0CC@KKNOHLDD@DwmGetRemoteSessionOcclusionStat@"}
 {"/rva":1727784,"/size":0,"/vaddr":6444178728,"@id":"??_C@_0CD@LLCKLJBB@UpdateDriverForPlugAndPlayDevice@"}
 {"/rva":1644304,"/size":0,"/vaddr":6444095248,"@id":"??_C@_0CE@DOJFDOAH@D3DKMTOutputDuplGetPointerShapeD@"}
 {"/rva":2077552,"/size":0,"/vaddr":6444528496,"@id":"??_C@_0CF@GECHGKBJ@WdiGetQueuedResolutionExpiration@"}

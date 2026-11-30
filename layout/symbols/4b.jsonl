@@ -93,7 +93,7 @@
 {"/procedure_size":102,"/rva":263360,"/size":102,"/vaddr":6442714304,"@id":"Common::StringBuffer::SetLength"}
 {"/procedure_size":20,"/rva":976912,"/size":20,"/vaddr":6443427856,"@id":"CoreUICreateDuplicateWindowFactory"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CryptBinaryToStringW"}
-{"/rva":2284649,"/size":0,"/vaddr":6444735593,"@id":"DecodeSystemPointer"}
+{"/rva":2284681,"/size":0,"/vaddr":6444735625,"@id":"DecodeSystemPointer"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"DeferWindowPosAndBand"}
 {"/rva":742088,"/size":136,"/vaddr":6443193032,"@id":"DestroyCodePageHashTable"}
 {"/procedure_size":6,"/rva":472928,"/size":6,"/vaddr":6442923872,"@id":"DfsrDeleteSysvolMember"}
@@ -118,7 +118,7 @@
 {"/procedure_size":6,"/rva":386320,"/size":6,"/vaddr":6442837264,"@id":"IsIEDefaultBrowser"}
 {"/procedure_size":6,"/rva":473072,"/size":6,"/vaddr":6442924016,"@id":"JetDeleteTableA"}
 {"/procedure_size":6,"/rva":473072,"/size":6,"/vaddr":6442924016,"@id":"JetGetTruncateLogInfoInstanceA"}
-{"/rva":2301475,"/size":0,"/vaddr":6444752419,"@id":"LeaveCriticalSectionWhenCallbackReturns"}
+{"/rva":2301507,"/size":0,"/vaddr":6444752451,"@id":"LeaveCriticalSectionWhenCallbackReturns"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"LsaUnregisterPolicyChangeNotification"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"MprSetupIpInIpInterfaceFriendlyNameFree"}
 {"/rva":710168,"/size":344,"/vaddr":6443161112,"@id":"NlsAnsiToUnicode"}
@@ -244,4 +244,4 @@
 {"/procedure_size":6,"/rva":474880,"/size":6,"/vaddr":6442925824,"@id":"lineInitializeExA"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_prepare_v2"}
 {"/rva":2425280,"/size":0,"/vaddr":6444876224,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2253864,"/size":0,"/vaddr":6444704808,"@id":"ext-ms-win-ntuser-string-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2253896,"/size":0,"/vaddr":6444704840,"@id":"ext-ms-win-ntuser-string-l1-1-0_NULL_THUNK_DATA_DLN"}

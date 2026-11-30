@@ -83,9 +83,9 @@
 {"/rva":182808,"/size":300,"/vaddr":6442633752,"@id":"BaseRegGetUserAndMachineClass"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"CAFindCertTypeByName"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"CLSIDFromProgID"}
-{"/rva":2282638,"/size":0,"/vaddr":6444733582,"@id":"CloseThreadpoolWork"}
+{"/rva":2282670,"/size":0,"/vaddr":6444733614,"@id":"CloseThreadpoolWork"}
 {"/procedure_size":6,"/rva":474976,"/size":6,"/vaddr":6442925920,"@id":"CommandLineToArgvW"}
-{"/rva":474736,"/size":0,"/vaddr":6442925680,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage"}
+{"/rva":474720,"/size":0,"/vaddr":6442925664,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CryptAcquireCertificatePrivateKey"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CryptCATAdminEnumCatalogFromHash"}
 {"/procedure_size":10,"/rva":473824,"/size":10,"/vaddr":6442924768,"@id":"DirModifyDN"}

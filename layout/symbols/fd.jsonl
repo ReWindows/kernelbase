@@ -3,7 +3,7 @@
 {"/rva":1782808,"/size":0,"/vaddr":6444233752,"@id":"??_C@_07GBGIHKIB@tbs?4dll?$AA@"}
 {"/rva":1842336,"/size":0,"/vaddr":6444293280,"@id":"??_C@_0BA@DMGOCJHF@BCryptDeriveKey?$AA@"}
 {"/rva":2136696,"/size":0,"/vaddr":6444587640,"@id":"??_C@_0BB@CBKMDLCM@CredIsProtectedW?$AA@"}
-{"/rva":1753392,"/size":0,"/vaddr":6444204336,"@id":"??_C@_0BB@DHEEBAOJ@DAD_DragEnterEx2?$AA@"}
+{"/rva":1753072,"/size":0,"/vaddr":6444204016,"@id":"??_C@_0BB@DHEEBAOJ@DAD_DragEnterEx2?$AA@"}
 {"/rva":1616736,"/size":0,"/vaddr":6444067680,"@id":"??_C@_0BB@FGEAJCHL@ClosePackageInfo?$AA@"}
 {"/rva":1877424,"/size":0,"/vaddr":6444328368,"@id":"??_C@_0BB@FLFMIHHC@DSOpenSharedFile?$AA@"}
 {"/rva":1837768,"/size":0,"/vaddr":6444288712,"@id":"??_C@_0BB@FLODFLHJ@AuthzFreeContext?$AA@"}
@@ -96,7 +96,7 @@
 {"/rva":432304,"/size":16,"/vaddr":6442883248,"@id":"GetSidLengthRequired#1"}
 {"/rva":948480,"/size":96,"/vaddr":6443399424,"@id":"GetThreadIOPendingFlag"}
 {"/rva":473808,"/size":0,"/vaddr":6442924752,"@id":"HamGetApplicationInterruptiveUIState"}
-{"/rva":2298144,"/size":0,"/vaddr":6444749088,"@id":"HeapSize"}
+{"/rva":2298176,"/size":0,"/vaddr":6444749120,"@id":"HeapSize"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"HttpPushClose"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"IStream_Write"}
 {"/procedure_size":15,"/rva":980592,"/size":15,"/vaddr":6443431536,"@id":"IUnknown_QueryInterface_Proxy"}

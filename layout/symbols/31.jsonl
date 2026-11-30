@@ -4,7 +4,7 @@
 {"/rva":1756416,"/size":0,"/vaddr":6444207360,"@id":"??_C@_0BA@KGMMNKCF@EvtGetEventInfo?$AA@"}
 {"/rva":1715408,"/size":0,"/vaddr":6444166352,"@id":"??_C@_0BA@LGAPMOLB@SetPolyFillMode?$AA@"}
 {"/rva":1978936,"/size":0,"/vaddr":6444429880,"@id":"??_C@_0BB@CBNNLJL@HBITMAP_UserFree?$AA@"}
-{"/rva":1664352,"/size":0,"/vaddr":6444115296,"@id":"??_C@_0BC@HBCDMLIB@IsMSSearchEnabled?$AA@"}
+{"/rva":1664608,"/size":0,"/vaddr":6444115552,"@id":"??_C@_0BC@HBCDMLIB@IsMSSearchEnabled?$AA@"}
 {"/rva":2097104,"/size":0,"/vaddr":6444548048,"@id":"??_C@_0BC@IBJDPLCN@FtpFindFirstFileW?$AA@"}
 {"/rva":1863296,"/size":0,"/vaddr":6444314240,"@id":"??_C@_0BC@IPFJFCLP@SystemFunction007?$AA@"}
 {"/rva":1877376,"/size":0,"/vaddr":6444328320,"@id":"??_C@_0BD@EDLFKGKA@DriverPackageClose?$AA@"}
@@ -110,7 +110,7 @@
 {"/procedure_size":3,"/rva":472880,"/size":3,"/vaddr":6442923824,"@id":"LsaICryptProtectData"}
 {"/procedure_size":13,"/rva":473792,"/size":13,"/vaddr":6442924736,"@id":"NetSetupGetObjectPropertyKeys"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"NetShareAdd"}
-{"/procedure_size":10,"/rva":474720,"/size":10,"/vaddr":6442925664,"@id":"PSGetItemPropertyHandler"}
+{"/procedure_size":10,"/rva":474704,"/size":10,"/vaddr":6442925648,"@id":"PSGetItemPropertyHandler"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"PSPropertyBag_WriteUnknown"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"PageSetupDlgW"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"PvkFreeCryptProv"}
@@ -118,7 +118,7 @@
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"RasGetProjectionInfoW"}
 {"/rva":352096,"/size":192,"/vaddr":6442803040,"@id":"RegFlushKey#1"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"RegWinstationQuerySecurityConfig_Machine"}
-{"/rva":474688,"/size":0,"/vaddr":6442925632,"@id":"SHCreateMemoryStreamOnSharedBuffer"}
+{"/rva":474672,"/size":0,"/vaddr":6442925616,"@id":"SHCreateMemoryStreamOnSharedBuffer"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SHCreateNotConditionEx"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SHDefExtractIconA"}
 {"/procedure_size":3,"/rva":472880,"/size":3,"/vaddr":6442923824,"@id":"SampGetNT4UpgradeInProgress"}

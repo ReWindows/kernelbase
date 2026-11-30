@@ -3,7 +3,7 @@
 {"/rva":1971312,"/size":0,"/vaddr":6444422256,"@id":"??_C@_0BA@GNCEOBIG@DsBindWithCredA?$AA@"}
 {"/rva":1624704,"/size":0,"/vaddr":6444075648,"@id":"??_C@_0BB@FENFEJA@GetCatalogHelper?$AA@"}
 {"/rva":1854152,"/size":0,"/vaddr":6444305096,"@id":"??_C@_0BB@FJOKJKBI@GetOpenFileNameA?$AA@"}
-{"/rva":1725248,"/size":0,"/vaddr":6444176192,"@id":"??_C@_0BB@HOLCPDCO@MsiEnumProductsW?$AA@"}
+{"/rva":1725056,"/size":0,"/vaddr":6444176000,"@id":"??_C@_0BB@HOLCPDCO@MsiEnumProductsW?$AA@"}
 {"/rva":1838240,"/size":0,"/vaddr":6444289184,"@id":"??_C@_0BB@PMOBGJAN@AvTaskIndexYield?$AA@"}
 {"/rva":1848200,"/size":0,"/vaddr":6444299144,"@id":"??_C@_0BC@BKIJGDAP@CDPCreateActivity?$AA@"}
 {"/rva":1720600,"/size":0,"/vaddr":6444171544,"@id":"??_C@_0BC@JDDIAAHM@WerGetFlagsWorker?$AA@"}
@@ -141,7 +141,7 @@
 {"/procedure_size":22,"/rva":522681,"/size":22,"/vaddr":6442973625,"@id":"WerpUnregisterDumpCollection$fin$0"}
 {"/rva":473968,"/size":0,"/vaddr":6442924912,"@id":"WlanExtractPsdIEDataList"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"ZoneCheckHostEx"}
-{"/rva":2351440,"/size":0,"/vaddr":6444802384,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkilxhmzkUdrmDCUlyquivUznwGEUkivxlnkOlyq@psswin32"}
+{"/rva":2351448,"/size":0,"/vaddr":6444802392,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkilxhmzkUdrmDCUlyquivUznwGEUkivxlnkOlyq@psswin32"}
 {"/rva":1583328,"/size":0,"/vaddr":6444034272,"@id":"__imp_RtlAddAce"}
 {"/rva":1582168,"/size":0,"/vaddr":6444033112,"@id":"__imp_RtlGetSystemPreferredUILanguages"}
 {"/rva":1583272,"/size":0,"/vaddr":6444034216,"@id":"__imp_RtlInitializeSRWLock"}
@@ -230,4 +230,4 @@
 {"/rva":468252,"/size":28,"/vaddr":6442919196,"@id":"malloc"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_uri_boolean"}
 {"/procedure_size":235,"/rva":7348,"/size":235,"/vaddr":6442458292,"@id":"wil::details::ReportFailure_Msg"}
-{"/rva":2259752,"/size":0,"/vaddr":6444710696,"@id":"ext-ms-win-security-efswrt-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259784,"/size":0,"/vaddr":6444710728,"@id":"ext-ms-win-security-efswrt-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -60,7 +60,6 @@
 {"/rva":1789216,"/size":0,"/vaddr":6444240160,"@id":"??_C@_0CN@KIDKHOIA@ext?9ms?9win?9smbshare?9browserclien@"}
 {"/rva":1920208,"/size":0,"/vaddr":6444371152,"@id":"??_C@_0CP@CHEEDCGP@HasPolicyForegroundProcessingCom@"}
 {"/rva":2174904,"/size":0,"/vaddr":6444625848,"@id":"??_C@_0DN@GFDBIKIP@WER?1CrashAPI?3?$CFu?3?5TRACE?5Mapped?5pr@"}
-{"/rva":1861456,"/size":0,"/vaddr":6444312400,"@id":"??_C@_0ED@JAHELFHJ@NgcGetLogonDecryptionKeyNameForF@"}
 {"/rva":1968848,"/size":0,"/vaddr":6444419792,"@id":"??_C@_0L@FKHPFGGE@DirCompare?$AA@"}
 {"/rva":1909064,"/size":0,"/vaddr":6444360008,"@id":"??_C@_0M@FEOLAGMF@FaxSetQueue?$AA@"}
 {"/rva":2070448,"/size":0,"/vaddr":6444521392,"@id":"??_C@_0M@LCJEEKCF@ScriptBreak?$AA@"}
@@ -91,11 +90,11 @@
 {"/rva":2350984,"/size":0,"/vaddr":6444801928,"@id":"BasepFiberCookie"}
 {"/rva":976624,"/size":0,"/vaddr":6443427568,"@id":"CheckMemoryGates"}
 {"/rva":402428,"/size":240,"/vaddr":6442853372,"@id":"ClosePredefinedHandle"}
-{"/rva":2282508,"/size":0,"/vaddr":6444733452,"@id":"CloseThreadpoolIo"}
+{"/rva":2282540,"/size":0,"/vaddr":6444733484,"@id":"CloseThreadpoolIo"}
 {"/procedure_size":15,"/rva":978480,"/size":15,"/vaddr":6443429424,"@id":"CoCreateUserBroker"}
 {"/procedure_size":281,"/rva":275412,"/size":281,"/vaddr":6442726356,"@id":"Common::Base64Encoding::GetChars"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"CreateStdAccessibleProxyW"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"CreateXmlWriter"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"CreateXmlWriter"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CredUnmarshalCredentialA"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"DriverStoreRunDllW"}
 {"/procedure_size":12,"/rva":440416,"/size":12,"/vaddr":6442891360,"@id":"FwAppContainerChangeFree"}
@@ -168,7 +167,7 @@
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_storage_exports_internal_l1_1_0_Global_WindowsStorage_iLastSysIcon"}
 {"/rva":1248128,"/size":0,"/vaddr":6443699072,"@id":"c_OmapEntries_ext_ms_win_rtcore_ntuser_cursor_l1_1_1"}
 {"/rva":1029216,"/size":0,"/vaddr":6443480160,"@id":"c_PmapEntries_api_ms_win_core_psm_tc_l1_1_1"}
-{"/rva":1033664,"/size":0,"/vaddr":6443484608,"@id":"c_PmapEntries_api_ms_win_core_string_obsolete_l1_1_1"}
+{"/rva":1033648,"/size":0,"/vaddr":6443484592,"@id":"c_PmapEntries_api_ms_win_core_string_obsolete_l1_1_1"}
 {"/rva":1057632,"/size":0,"/vaddr":6443508576,"@id":"c_PmapEntries_api_ms_win_mm_misc_l1_1_1"}
 {"/rva":1125168,"/size":0,"/vaddr":6443576112,"@id":"c_PmapEntries_ext_ms_win_composition_init_l1_1_0"}
 {"/rva":1241536,"/size":0,"/vaddr":6443692480,"@id":"c_PmapEntries_ext_ms_win_profile_extender_l1_1_0"}

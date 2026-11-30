@@ -1,5 +1,5 @@
 {"/rva":2129228,"/size":0,"/vaddr":6444580172,"@id":"??_C@_04CEMLAJPE@?4pot?$AA@"}
-{"/rva":1728264,"/size":0,"/vaddr":6444179208,"@id":"??_C@_09FBANBDA@HideCaret?$AA@"}
+{"/rva":1728280,"/size":0,"/vaddr":6444179224,"@id":"??_C@_09FBANBDA@HideCaret?$AA@"}
 {"/rva":1987656,"/size":0,"/vaddr":6444438600,"@id":"??_C@_0BA@KEHKAAGF@PeerGraphDelete?$AA@"}
 {"/rva":1658936,"/size":0,"/vaddr":6444109880,"@id":"??_C@_0BA@LBEGNPMO@SHPinDllOfCLSID?$AA@"}
 {"/rva":1840560,"/size":0,"/vaddr":6444291504,"@id":"??_C@_0BA@NGMLNIIB@IsWellFormedTag?$AA@"}
@@ -79,7 +79,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"AddFormW"}
 {"/procedure_size":46,"/rva":274652,"/size":46,"/vaddr":6442725596,"@id":"Common::CryptoProvider::DigestData"}
 {"/rva":491320,"/size":360,"/vaddr":6442942264,"@id":"ConsoleSanitizeStandardIoObjects"}
-{"/rva":474768,"/size":0,"/vaddr":6442925712,"@id":"CreateHrtfEngineFactory"}
+{"/rva":474752,"/size":0,"/vaddr":6442925696,"@id":"CreateHrtfEngineFactory"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"CreateURLMonikerEx"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"CryptXmlEnumAlgorithmInfo"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"DeleteAppContainerProfile"}
@@ -99,7 +99,7 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"FwMultiByteToWideChar"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"FwpmBitmapIndexFree0"}
 {"/procedure_size":6,"/rva":473264,"/size":6,"/vaddr":6442924208,"@id":"GdipDeletePen"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"GetDefaultKindsForExtension"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"GetDefaultKindsForExtension"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"GetNextFgPolicyRefreshInfo"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"GetOpenCardNameW"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"GetPermLayers"}
@@ -256,4 +256,4 @@
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"glVertexAttrib3f"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_expired"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"sqlite3_randomness"}
-{"/rva":2260216,"/size":0,"/vaddr":6444711160,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2260248,"/size":0,"/vaddr":6444711192,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -46,7 +46,7 @@
 {"/rva":1628552,"/size":0,"/vaddr":6444079496,"@id":"??_C@_0BL@IEJOJGHO@FindFirstVolumeMountPointA?$AA@"}
 {"/rva":1983168,"/size":0,"/vaddr":6444434112,"@id":"??_C@_0BL@LGHGIEGD@OnDemandRemoveRouteRequest?$AA@"}
 {"/rva":1796480,"/size":0,"/vaddr":6444247424,"@id":"??_C@_0BN@DKODDFLP@ext?9ms?9win?9oleacc?9l1?91?91?4dll?$AA@"}
-{"/rva":1753552,"/size":0,"/vaddr":6444204496,"@id":"??_C@_0BN@EPGCELGO@PathYetAnotherMakeUniqueName?$AA@"}
+{"/rva":1753232,"/size":0,"/vaddr":6444204176,"@id":"??_C@_0BN@EPGCELGO@PathYetAnotherMakeUniqueName?$AA@"}
 {"/rva":1888736,"/size":0,"/vaddr":6444339680,"@id":"??_C@_0BN@GFDFKKGB@DeregisterPausedHostCallback?$AA@"}
 {"/rva":2119768,"/size":0,"/vaddr":6444570712,"@id":"??_C@_0BN@PGLEAHJA@WFDStartConnectorPairWithOOB?$AA@"}
 {"/rva":1805224,"/size":0,"/vaddr":6444256168,"@id":"??_C@_0BO@EJHOGOPO@ext?9ms?9win?9dx?9d3d9?9l1?91?90?4dll?$AA@"}
@@ -243,4 +243,4 @@
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"ext_ms_win_wer_wct_l1_1_0_OpenThreadWaitChainSession"}
 {"/rva":509728,"/size":0,"/vaddr":6442960672,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanScan"}
 {"/rva":509728,"/size":0,"/vaddr":6442960672,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_Wwan2SendDeviceServiceCommand"}
-{"/rva":2259320,"/size":0,"/vaddr":6444710264,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259352,"/size":0,"/vaddr":6444710296,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLB"}

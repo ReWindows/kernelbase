@@ -123,7 +123,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"UpdateWindow"}
 {"/procedure_size":15,"/rva":474416,"/size":15,"/vaddr":6442925360,"@id":"UuidCreate"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"ValidateRect"}
-{"/procedure_size":10,"/rva":474768,"/size":10,"/vaddr":6442925712,"@id":"WSDXMLCreateContext"}
+{"/procedure_size":10,"/rva":474752,"/size":10,"/vaddr":6442925696,"@id":"WSDXMLCreateContext"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"WerpSetIntegratorReportId"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WlanGetProfile"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WlanPrivateQuery11adPairedConfig"}

@@ -48,7 +48,7 @@
 {"/rva":1984120,"/size":0,"/vaddr":6444435064,"@id":"??_C@_0BM@FDIFJJNO@PeerIdentitySetFriendlyName?$AA@"}
 {"/rva":1973776,"/size":0,"/vaddr":6444424720,"@id":"??_C@_0BM@GOFDCKKP@SamOfflineGetMembersInAlias?$AA@"}
 {"/rva":1854888,"/size":0,"/vaddr":6444305832,"@id":"??_C@_0BN@HDAEMJIO@GetDisplayLanguageNativeName?$AA@"}
-{"/rva":1664472,"/size":0,"/vaddr":6444115416,"@id":"??_C@_0BN@KAPCLMPA@SEARCH_WriteAutoListContents?$AA@"}
+{"/rva":1664728,"/size":0,"/vaddr":6444115672,"@id":"??_C@_0BN@KAPCLMPA@SEARCH_WriteAutoListContents?$AA@"}
 {"/rva":2088760,"/size":0,"/vaddr":6444539704,"@id":"??_C@_0BN@PLKNIAPG@CreateNetworkAdapterFromGuid?$AA@"}
 {"/rva":2028968,"/size":0,"/vaddr":6444479912,"@id":"??_C@_0BO@KMNNKLOD@SetupQueryInfFileInformationW?$AA@"}
 {"/rva":1689232,"/size":0,"/vaddr":6444140176,"@id":"??_C@_0BO@MLHHFNGM@PsmInitializeServiceExtension?$AA@"}
@@ -101,7 +101,7 @@
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"EdpConsumerCredentialCreate"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"EfsReprotectFile"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"EnterprisePolicyManagerStore_DeleteVirtuallyDeletedHive"}
-{"/rva":2286725,"/size":0,"/vaddr":6444737669,"@id":"EventActivityIdControl#1"}
+{"/rva":2286757,"/size":0,"/vaddr":6444737701,"@id":"EventActivityIdControl#1"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"ExpandEnvironmentStringsForUserA"}
 {"/procedure_size":15,"/rva":978336,"/size":15,"/vaddr":6443429280,"@id":"GdipCreatePen1"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"GetClassNameW"}

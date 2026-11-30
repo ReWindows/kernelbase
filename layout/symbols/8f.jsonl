@@ -89,7 +89,7 @@
 {"/rva":814196,"/size":688,"/vaddr":6443265140,"@id":"?GetPublisherRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/rva":473376,"/size":0,"/vaddr":6442924320,"@id":"?KerbClientPackApReply@@YAJPEAUKERB_AP_REPLY@@PEAUKERB_ENCRYPTED_AP_REPLY@@PEAU_KERB_ENCRYPTION_KEY@@PEAPEAEPEAK@Z"}
 {"/rva":473968,"/size":0,"/vaddr":6442924912,"@id":"?NcaGetEvidenceCollectorResult@@YAKPEAXW4NCA_EVCOLLECTOR_@@KKPEAH@Z"}
-{"/rva":474816,"/size":0,"/vaddr":6442925760,"@id":"?ReadPolicy@@YAJW4tagUpdatePolicy@@PEAPEAUtagUpdatePolicyValue_V1@@@Z"}
+{"/rva":474800,"/size":0,"/vaddr":6442925744,"@id":"?ReadPolicy@@YAJW4tagUpdatePolicy@@PEAPEAUtagUpdatePolicyValue_V1@@@Z"}
 {"/rva":473808,"/size":0,"/vaddr":6442924752,"@id":"?SamIRandomizeStoredPassword@@YAJPEAX@Z"}
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserUnmarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"?sqlite3_win32_utf8_to_mbcs_v2@@YAPEADPEBDH@Z"}
@@ -98,7 +98,7 @@
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"BrCreateBrokeredEvent2"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"ConnectToConnectionPoint"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"CoreUnregisterApplicationService"}
-{"/procedure_size":15,"/rva":474704,"/size":15,"/vaddr":6442925648,"@id":"CreateXmlReaderInputWithEncodingCodePage"}
+{"/procedure_size":15,"/rva":474688,"/size":15,"/vaddr":6442925632,"@id":"CreateXmlReaderInputWithEncodingCodePage"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"DefWindowProcA"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"DriverStoreConfigureW"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"DsListInfoForServerW"}
@@ -108,7 +108,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"FwHashtableFind"}
 {"/procedure_size":6,"/rva":473264,"/size":6,"/vaddr":6442924208,"@id":"GdipGetImagePalette"}
 {"/rva":939648,"/size":240,"/vaddr":6443390592,"@id":"GetCommProperties"}
-{"/rva":2290616,"/size":0,"/vaddr":6444741560,"@id":"GetCurrentProcessorNumber"}
+{"/rva":2290648,"/size":0,"/vaddr":6444741592,"@id":"GetCurrentProcessorNumber"}
 {"/procedure_size":22,"/rva":977408,"/size":22,"/vaddr":6443428352,"@id":"GetGadgetFocus"}
 {"/procedure_size":22,"/rva":977408,"/size":22,"/vaddr":6443428352,"@id":"GetGadgetStyle"}
 {"/procedure_size":82,"/rva":519544,"/size":82,"/vaddr":6442970488,"@id":"GetLongPathNameW$fin$0"}
@@ -137,7 +137,7 @@
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"RtwqAllocateWorkQueue"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"SCardEstablishContext"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"SHCopyKeyW"}
-{"/procedure_size":15,"/rva":474736,"/size":15,"/vaddr":6442925680,"@id":"SHGetViewStatePropertyBag"}
+{"/procedure_size":15,"/rva":474720,"/size":15,"/vaddr":6442925664,"@id":"SHGetViewStatePropertyBag"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SHSetFolderPathW"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SLUnregisterPlugin"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamEnumerateUsersInDomain2"}
@@ -185,7 +185,7 @@
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_shell_shellfolders_l1_1_0_SHGetSpecialFolderPathW"}
 {"/rva":1029808,"/size":0,"/vaddr":6443480752,"@id":"c_PmapEntries_api_ms_win_core_shlwapi_legacy_l1_1_0"}
 {"/rva":1082080,"/size":0,"/vaddr":6443533024,"@id":"c_PmapEntries_api_ms_win_service_core_ansi_l1_1_0"}
-{"/rva":1082560,"/size":0,"/vaddr":6443533504,"@id":"c_PmapEntries_api_ms_win_service_management_l1_1_0"}
+{"/rva":1082544,"/size":0,"/vaddr":6443533488,"@id":"c_PmapEntries_api_ms_win_service_management_l1_1_0"}
 {"/rva":1212976,"/size":0,"/vaddr":6443663920,"@id":"c_PmapEntries_ext_ms_win_ntuser_gui_l1_2_0"}
 {"/rva":1242080,"/size":0,"/vaddr":6443693024,"@id":"c_PmapEntries_ext_ms_win_profile_userenv_l1_1_1"}
 {"/rva":1286000,"/size":0,"/vaddr":6443736944,"@id":"c_PmapEntries_ext_ms_win_xaml_pal_l1_1_0"}

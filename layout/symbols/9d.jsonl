@@ -12,7 +12,7 @@
 {"/rva":1696704,"/size":0,"/vaddr":6444147648,"@id":"??_C@_0BD@BHAEKFGH@XInputGetKeystroke?$AA@"}
 {"/rva":1642448,"/size":0,"/vaddr":6444093392,"@id":"??_C@_0BD@FPLKCFP@SHUnicodeToUnicode?$AA@"}
 {"/rva":2071712,"/size":0,"/vaddr":6444522656,"@id":"??_C@_0BD@GJDKKFNE@GetBufferedPaintDC?$AA@"}
-{"/rva":1637784,"/size":0,"/vaddr":6444088728,"@id":"??_C@_0BD@LENMFBJA@CreateSemaphoreExA?$AA@"}
+{"/rva":1637744,"/size":0,"/vaddr":6444088688,"@id":"??_C@_0BD@LENMFBJA@CreateSemaphoreExA?$AA@"}
 {"/rva":1898328,"/size":0,"/vaddr":6444349272,"@id":"??_C@_0BD@LOPEAPBA@FWCopyFirewallRule?$AA@"}
 {"/rva":1974936,"/size":0,"/vaddr":6444425880,"@id":"??_C@_0BE@BGBMBJCH@OleRegGetMiscStatus?$AA@"}
 {"/rva":2040384,"/size":0,"/vaddr":6444491328,"@id":"??_C@_0BE@FBAEFIAM@SpInfGetVersionNode?$AA@"}
@@ -84,7 +84,7 @@
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"?CDPAccountFromWebAccount@@YAJPEAPEAXPEAPEAPEAX@Z"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"?CDPCreateCallbackNotifierInternal@@YAJPEAPEAPEAX@Z"}
 {"/rva":161252,"/size":0,"/vaddr":6442612196,"@id":"?OpenIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
-{"/rva":2351424,"/size":0,"/vaddr":6444802368,"@id":"BaseDataFileHandleTableElementCount"}
+{"/rva":2351432,"/size":0,"/vaddr":6444802376,"@id":"BaseDataFileHandleTableElementCount"}
 {"/rva":218592,"/size":256,"/vaddr":6442669536,"@id":"BaseRegGetUserPrefixLength"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CertCreateSelfSignCertificate"}
 {"/rva":294368,"/size":288,"/vaddr":6442745312,"@id":"CopyFile2"}
@@ -113,7 +113,7 @@
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"LsaIGetNameFromLuid"}
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"MFCreateTempFile"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"NameMatchedStringNameOnly"}
-{"/procedure_size":15,"/rva":474704,"/size":15,"/vaddr":6442925648,"@id":"PSCreateDelayedMultiplexPropertyStore"}
+{"/procedure_size":15,"/rva":474688,"/size":15,"/vaddr":6442925632,"@id":"PSCreateDelayedMultiplexPropertyStore"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerIdentityImport"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PhoneGetCellularApiComponentInfo"}
 {"/rva":802976,"/size":144,"/vaddr":6443253920,"@id":"PsmEqualPackage"}

@@ -242,4 +242,4 @@
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"glBindVertexArrayOES"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_backup_finish"}
 {"/rva":475584,"/size":16,"/vaddr":6442926528,"@id":"sqlite3_snprintf"}
-{"/rva":2260232,"/size":0,"/vaddr":6444711176,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2260264,"/size":0,"/vaddr":6444711208,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLB"}

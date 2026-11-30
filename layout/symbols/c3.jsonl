@@ -106,7 +106,7 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"CoGetClassObjectFromURL"}
 {"/rva":758360,"/size":108,"/vaddr":6443209304,"@id":"ConvertDecimalToWord"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"CreateKnownFolderPath"}
-{"/rva":474720,"/size":0,"/vaddr":6442925664,"@id":"CreateRandomAccessStreamOnFileWithOptions"}
+{"/rva":474704,"/size":0,"/vaddr":6442925648,"@id":"CreateRandomAccessStreamOnFileWithOptions"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"CreateUserFilter"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CryptBinaryToStringA"}
 {"/procedure_size":25,"/rva":979072,"/size":25,"/vaddr":6443430016,"@id":"D3DKMTGetPostCompositionCaps"}
@@ -115,8 +115,8 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"DsrBeginDiscover"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"EnumFontFamiliesExW"}
 {"/rva":921168,"/size":144,"/vaddr":6443372112,"@id":"EnumResourceNamesExA"}
-{"/rva":2286945,"/size":0,"/vaddr":6444737889,"@id":"EventUnregister#1"}
-{"/rva":2288121,"/size":0,"/vaddr":6444739065,"@id":"FlushProcessWriteBuffers"}
+{"/rva":2286977,"/size":0,"/vaddr":6444737921,"@id":"EventUnregister#1"}
+{"/rva":2288153,"/size":0,"/vaddr":6444739097,"@id":"FlushProcessWriteBuffers"}
 {"/procedure_size":12,"/rva":440416,"/size":12,"/vaddr":6442891360,"@id":"FwCanonizeAuthorizedApps"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"GUIDFromStringW#1"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"GetAncestor"}
@@ -140,7 +140,7 @@
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"MsiGetFileVersionW"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"NPAddConnection3ForCSCAgent"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"OleCreateMenuDescriptor"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"PSGetNameFromPropertyKey"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"PSGetNameFromPropertyKey"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"PathResolve"}
 {"/procedure_size":6,"/rva":472720,"/size":6,"/vaddr":6442923664,"@id":"PcwSendStatelessNotification#1"}
 {"/rva":901568,"/size":208,"/vaddr":6443352512,"@id":"PerfQueryInstance"}
@@ -175,11 +175,11 @@
 {"/rva":1579152,"/size":0,"/vaddr":6444030096,"@id":"WowAmd64NodeString"}
 {"/procedure_size":6,"/rva":475280,"/size":6,"/vaddr":6442926224,"@id":"WsCall"}
 {"/procedure_size":6,"/rva":475280,"/size":6,"/vaddr":6442926224,"@id":"WsMatchPolicyAlternative"}
-{"/rva":2252232,"/size":0,"/vaddr":6444703176,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeployonecore_l1_1_0_dll"}
+{"/rva":2252264,"/size":0,"/vaddr":6444703208,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeployonecore_l1_1_0_dll"}
 {"/rva":2425704,"/size":0,"/vaddr":6444876648,"@id":"__imp_QuirkIsEnabledForPackageWorker"}
 {"/rva":1582680,"/size":0,"/vaddr":6444033624,"@id":"__imp_ZwOpenKey"}
 {"/rva":512146,"/size":12,"/vaddr":6442963090,"@id":"__imp_load_BasepFreeAppCompatData"}
-{"/rva":2180072,"/size":0,"/vaddr":6444631016,"@id":"__real@4039666666666666"}
+{"/rva":2180104,"/size":0,"/vaddr":6444631048,"@id":"__real@4039666666666666"}
 {"/rva":509488,"/size":0,"/vaddr":6442960432,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetPackagePathOnVolume"}
 {"/rva":509488,"/size":0,"/vaddr":6442960432,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_4_GetCurrentPackageApplicationResourcesContext"}
 {"/rva":509488,"/size":0,"/vaddr":6442960432,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_4_RemovePackageStatusForUser"}

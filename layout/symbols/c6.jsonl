@@ -10,13 +10,13 @@
 {"/rva":1990208,"/size":0,"/vaddr":6444441152,"@id":"??_C@_0BD@CKDFCIMD@CreateAttendeeList?$AA@"}
 {"/rva":1632632,"/size":0,"/vaddr":6444083576,"@id":"??_C@_0BD@FJBOLBGL@GetProfileSectionA?$AA@"}
 {"/rva":2072280,"/size":0,"/vaddr":6444523224,"@id":"??_C@_0BD@JGPJLPDJ@BeginBufferedPaint?$AA@"}
-{"/rva":2140688,"/size":0,"/vaddr":6444591632,"@id":"??_C@_0BD@LODOGABJ@WHvDeletePartition?$AA@"}
+{"/rva":2140624,"/size":0,"/vaddr":6444591568,"@id":"??_C@_0BD@LODOGABJ@WHvDeletePartition?$AA@"}
 {"/rva":1910968,"/size":0,"/vaddr":6444361912,"@id":"??_C@_0BD@OOPNGGDJ@FaxGetMessageTiffA?$AA@"}
 {"/rva":1980472,"/size":0,"/vaddr":6444431416,"@id":"??_C@_0BE@KMIINFKC@CoGetMarshalSizeMax?$AA@"}
 {"/rva":1935432,"/size":0,"/vaddr":6444386376,"@id":"??_C@_0BE@PNOGFGEE@LsaIGetNameFromLuid?$AA@"}
 {"/rva":1693648,"/size":0,"/vaddr":6444144592,"@id":"??_C@_0BF@EOCFEGH@DMCSP_DevInfo_GetDmV?$AA@"}
 {"/rva":1707072,"/size":0,"/vaddr":6444158016,"@id":"??_C@_0BF@HDEGGDNC@NtGdiDxgGenericThunk?$AA@"}
-{"/rva":1637808,"/size":0,"/vaddr":6444088752,"@id":"??_C@_0BF@NKGLEDNJ@CreateWaitableTimerA?$AA@"}
+{"/rva":1637768,"/size":0,"/vaddr":6444088712,"@id":"??_C@_0BF@NKGLEDNJ@CreateWaitableTimerA?$AA@"}
 {"/rva":2003632,"/size":0,"/vaddr":6444454576,"@id":"??_C@_0BG@DGMKEFH@RasGetProjectionInfoA?$AA@"}
 {"/rva":1705408,"/size":0,"/vaddr":6444156352,"@id":"??_C@_0BG@LAHJGGFC@NtGdiDdDestroySurface?$AA@"}
 {"/rva":2056728,"/size":0,"/vaddr":6444507672,"@id":"??_C@_0BH@GABBBIBJ@IEZoneCheckUrlExCacheW?$AA@"}
@@ -45,7 +45,7 @@
 {"/rva":1843176,"/size":0,"/vaddr":6444294120,"@id":"??_C@_0BM@ODGOFKLC@BthpCheckForUnsupportedGuid?$AA@"}
 {"/rva":1618816,"/size":0,"/vaddr":6444069760,"@id":"??_C@_0BM@PGNJBKJP@QueryStateContainerItemInfo?$AA@"}
 {"/rva":1699864,"/size":0,"/vaddr":6444150808,"@id":"??_C@_0BN@GBNEHOJP@GdiArtificialDecrementDriver?$AA@"}
-{"/rva":1744144,"/size":0,"/vaddr":6444195088,"@id":"??_C@_0BN@JMIJLIMA@SetupHotKeyForKeyboardLayout?$AA@"}
+{"/rva":1744176,"/size":0,"/vaddr":6444195120,"@id":"??_C@_0BN@JMIJLIMA@SetupHotKeyForKeyboardLayout?$AA@"}
 {"/rva":1837048,"/size":0,"/vaddr":6444287992,"@id":"??_C@_0BN@MHIEHIBA@AuthziCheckContextMembership?$AA@"}
 {"/rva":2068976,"/size":0,"/vaddr":6444519920,"@id":"??_C@_0BO@DOMPFIGL@ProcessGroupPolicyCompletedEx?$AA@"}
 {"/rva":1656968,"/size":0,"/vaddr":6444107912,"@id":"??_C@_0BO@LBKKOPDF@GetIdentityProviderInfoByName?$AA@"}

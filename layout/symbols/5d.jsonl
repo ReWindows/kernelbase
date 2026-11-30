@@ -88,7 +88,7 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"DwmpRegisterThumbnail"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"EdpCredentialCreate"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"EdpWriteLogSiteLearningEvents"}
-{"/rva":2286813,"/size":0,"/vaddr":6444737757,"@id":"EventProviderEnabled#1"}
+{"/rva":2286845,"/size":0,"/vaddr":6444737789,"@id":"EventProviderEnabled#1"}
 {"/rva":979456,"/size":0,"/vaddr":6443430400,"@id":"FidoSignWithCredential"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"FreeGPOListW"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"FwGetRemoteAdminSettings"}
@@ -127,7 +127,7 @@
 {"/procedure_size":12,"/rva":980192,"/size":12,"/vaddr":6443431136,"@id":"VariantGetInt16Elem"}
 {"/rva":466208,"/size":32,"/vaddr":6442917152,"@id":"VerQueryValueA#1"}
 {"/rva":984576,"/size":0,"/vaddr":6443435520,"@id":"WTSQuerySessionInformationA"}
-{"/rva":2318170,"/size":0,"/vaddr":6444769114,"@id":"WaitForThreadpoolWaitCallbacks"}
+{"/rva":2318202,"/size":0,"/vaddr":6444769146,"@id":"WaitForThreadpoolWaitCallbacks"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"WerpAuxmdFreeCopyBuffer"}
 {"/procedure_size":23,"/rva":915919,"/size":23,"/vaddr":6443366863,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
 {"/procedure_size":10,"/rva":475408,"/size":10,"/vaddr":6442926352,"@id":"WinBioGetDomainLogonSetting"}

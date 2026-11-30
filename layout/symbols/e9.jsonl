@@ -1,5 +1,5 @@
 {"/rva":175244,"/size":0,"/vaddr":6442626188,"@id":"??RRegValueItemFetcher@@QEAAJPEAGPEAKPEAW4tag_STATE_ITEM_TYPE@@@Z"}
-{"/rva":1743960,"/size":0,"/vaddr":6444194904,"@id":"??_C@_0BA@BBAKIHEF@IsTSAppCompatOn?$AA@"}
+{"/rva":1743992,"/size":0,"/vaddr":6444194936,"@id":"??_C@_0BA@BBAKIHEF@IsTSAppCompatOn?$AA@"}
 {"/rva":1966832,"/size":0,"/vaddr":6444417776,"@id":"??_C@_0BA@FMCJICJK@NTDSServiceMain?$AA@"}
 {"/rva":1912896,"/size":0,"/vaddr":6444363840,"@id":"??_C@_0BA@KLJADBFL@SetDCBrushColor?$AA@"}
 {"/rva":1941424,"/size":0,"/vaddr":6444392368,"@id":"??_C@_0BB@DLPDKJOJ@MFTRegisterLocal?$AA@"}
@@ -72,7 +72,7 @@
 {"/rva":1627248,"/size":0,"/vaddr":6444078192,"@id":"??_C@_0M@GKMANEJL@CopyFileExA?$AA@"}
 {"/rva":2080072,"/size":0,"/vaddr":6444531016,"@id":"??_C@_0M@KLBKFBMK@WsSetHeader?$AA@"}
 {"/rva":1740024,"/size":0,"/vaddr":6444190968,"@id":"??_C@_0N@GBGLKCJE@SamrRidToSid?$AA@"}
-{"/rva":1724992,"/size":0,"/vaddr":6444175936,"@id":"??_C@_0N@MFCIAMK@MsiViewFetch?$AA@"}
+{"/rva":1725752,"/size":0,"/vaddr":6444176696,"@id":"??_C@_0N@MFCIAMK@MsiViewFetch?$AA@"}
 {"/rva":2008656,"/size":0,"/vaddr":6444459600,"@id":"??_C@_0O@HPBBEGN@HTTP_SyncSend?$AA@"}
 {"/rva":1718728,"/size":0,"/vaddr":6444169672,"@id":"??_C@_0O@IBBIJLBJ@ImmDisableIME?$AA@"}
 {"/rva":2063216,"/size":0,"/vaddr":6444514160,"@id":"??_C@_0P@DJPHANID@GetGestureInfo?$AA@"}
@@ -94,7 +94,7 @@
 {"/rva":238080,"/size":256,"/vaddr":6442689024,"@id":"BaseGetNamedObjectDirectory"}
 {"/rva":124268,"/size":380,"/vaddr":6442575212,"@id":"BasepSetKernelIntegrityLabel"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"BufferedPaintRenderAnimation"}
-{"/rva":474672,"/size":0,"/vaddr":6442925616,"@id":"BuildUniqueLinkName"}
+{"/rva":474656,"/size":0,"/vaddr":6442925600,"@id":"BuildUniqueLinkName"}
 {"/procedure_size":4,"/rva":473216,"/size":4,"/vaddr":6442924160,"@id":"CMP_WaitNoPendingInstallEvents"}
 {"/procedure_size":115,"/rva":261528,"/size":115,"/vaddr":6442712472,"@id":"Common::RegistryKey::OpenSubKey"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"ConvertStringSDToSDDomainW"}
@@ -142,7 +142,7 @@
 {"/procedure_size":6,"/rva":474208,"/size":6,"/vaddr":6442925152,"@id":"RpcObjectSetType"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"RunInstallUninstallStubs"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SHCreateLeafConditionEx"}
-{"/procedure_size":15,"/rva":474736,"/size":15,"/vaddr":6442925680,"@id":"SHGetPropertyStoreFromParsingName"}
+{"/procedure_size":15,"/rva":474720,"/size":15,"/vaddr":6442925664,"@id":"SHGetPropertyStoreFromParsingName"}
 {"/procedure_size":25,"/rva":975520,"/size":25,"/vaddr":6443426464,"@id":"SetEntriesInAclA"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"ShellIsFriendlyUIActive"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"SpFileQueueFileInUse"}

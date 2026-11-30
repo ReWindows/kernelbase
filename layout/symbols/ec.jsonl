@@ -2,7 +2,7 @@
 {"/rva":1784760,"/size":0,"/vaddr":6444235704,"@id":"??_C@_08KNNBBBL@npsm?4dll?$AA@"}
 {"/rva":1712984,"/size":0,"/vaddr":6444163928,"@id":"??_C@_08NLHKLMJJ@ResetDCA?$AA@"}
 {"/rva":1932656,"/size":0,"/vaddr":6444383600,"@id":"??_C@_0BA@FMLDHGGD@GetLinkInfoData?$AA@"}
-{"/rva":1627232,"/size":0,"/vaddr":6444078176,"@id":"??_C@_0BA@KNGKCEPK@FindNextVolumeA?$AA@"}
+{"/rva":1627088,"/size":0,"/vaddr":6444078032,"@id":"??_C@_0BA@KNGKCEPK@FindNextVolumeA?$AA@"}
 {"/rva":1697432,"/size":0,"/vaddr":6444148376,"@id":"??_C@_0BA@KODBFLFH@GetFontFileInfo?$AA@"}
 {"/rva":1890896,"/size":0,"/vaddr":6444341840,"@id":"??_C@_0BA@MELHHGLL@JetGotoPosition?$AA@"}
 {"/rva":1702512,"/size":0,"/vaddr":6444153456,"@id":"??_C@_0BB@LJBNJHA@GetStringBitmapA?$AA@"}
@@ -59,7 +59,7 @@
 {"/rva":1831680,"/size":0,"/vaddr":6444282624,"@id":"??_C@_0N@OEKLFHHH@ProcessTrace?$AA@"}
 {"/rva":2063696,"/size":0,"/vaddr":6444514640,"@id":"??_C@_0O@ONDMICJK@GetClassNameW?$AA@"}
 {"/rva":1739224,"/size":0,"/vaddr":6444190168,"@id":"??_C@_0P@GEDGBMHP@DeviceAttached?$AA@"}
-{"/rva":1753520,"/size":0,"/vaddr":6444204464,"@id":"??_C@_0P@GLFAMEHJ@ILSaveToStream?$AA@"}
+{"/rva":1753200,"/size":0,"/vaddr":6444204144,"@id":"??_C@_0P@GLFAMEHJ@ILSaveToStream?$AA@"}
 {"/rva":2005088,"/size":0,"/vaddr":6444456032,"@id":"??_C@_0P@IBNFLGFB@WinReGetConfig?$AA@"}
 {"/rva":1971976,"/size":0,"/vaddr":6444422920,"@id":"??_C@_0P@PLLOFENH@KccExecuteTask?$AA@"}
 {"/rva":2151608,"/size":0,"/vaddr":6444602552,"@id":"??_C@_15KGHLMHLG@?$AAd?$CB?$BD?$AA?$AA@"}
@@ -116,7 +116,7 @@
 {"/rva":104320,"/size":544,"/vaddr":6442555264,"@id":"RegLoadMUIStringW"}
 {"/procedure_size":6,"/rva":475280,"/size":6,"/vaddr":6442926224,"@id":"RmRegisterResources"}
 {"/procedure_size":6,"/rva":474384,"/size":6,"/vaddr":6442925328,"@id":"RpcBindingFree"}
-{"/procedure_size":16,"/rva":474864,"/size":16,"/vaddr":6442925808,"@id":"SHGetFolderPathW"}
+{"/procedure_size":16,"/rva":474848,"/size":16,"/vaddr":6442925792,"@id":"SHGetFolderPathW"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SampAllocateNextCurrentRidFromIndex"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SampDsInitializeSingleDomain"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"SebSignalEvent"}

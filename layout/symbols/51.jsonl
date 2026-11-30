@@ -252,4 +252,4 @@
 {"/rva":1780520,"/size":0,"/vaddr":6444231464,"@id":"iPaperSize_buffer"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"midiOutGetNumDevs"}
 {"/procedure_size":6,"/rva":386320,"/size":6,"/vaddr":6442837264,"@id":"waveInPrepareHeader"}
-{"/rva":2252752,"/size":0,"/vaddr":6444703696,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2252784,"/size":0,"/vaddr":6444703728,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLN"}

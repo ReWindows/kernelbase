@@ -97,7 +97,7 @@
 {"/procedure_size":24,"/rva":976848,"/size":24,"/vaddr":6443427792,"@id":"D3D12SerializeRootSignature"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"DabTerminate"}
 {"/procedure_size":99,"/rva":49364,"/size":99,"/vaddr":6442500308,"@id":"DefaultBreakServer"}
-{"/rva":2284800,"/size":0,"/vaddr":6444735744,"@id":"DeleteCriticalSection"}
+{"/rva":2284832,"/size":0,"/vaddr":6444735776,"@id":"DeleteCriticalSection"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"DestroyLinkInfo"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"EncryptFileW"}
 {"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"FaxSetJobA"}
@@ -122,7 +122,7 @@
 {"/rva":440416,"/size":0,"/vaddr":6442891360,"@id":"NgcFreeEnumState"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"PathUndecorateW"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerGroupCreateInvitation"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"PhoneGetLinesEx"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"PhoneGetLinesEx"}
 {"/rva":941296,"/size":208,"/vaddr":6443392240,"@id":"PurgeComm"}
 {"/rva":793968,"/size":192,"/vaddr":6443244912,"@id":"RegSetKeyValueA"}
 {"/procedure_size":6,"/rva":474208,"/size":6,"/vaddr":6442925152,"@id":"RpcServerUseProtseqEpExW"}
@@ -211,5 +211,5 @@
 {"/rva":509728,"/size":0,"/vaddr":6442960672,"@id":"ext_ms_win_wlan_scard_l1_1_0_SCardFreeMemory"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"ldap_openW"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_step"}
-{"/rva":2253224,"/size":0,"/vaddr":6444704168,"@id":"ext-ms-win-kernel32-file-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2253256,"/size":0,"/vaddr":6444704200,"@id":"ext-ms-win-kernel32-file-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":2426344,"/size":0,"/vaddr":6444877288,"@id":"ext-ms-win-security-efswrt-l1-1-0_NULL_THUNK_DATA_DLA"}

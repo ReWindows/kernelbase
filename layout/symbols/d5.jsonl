@@ -169,7 +169,7 @@
 {"/rva":509872,"/size":0,"/vaddr":6442960816,"@id":"api_ms_win_shcore_registry_l1_1_0_SHDeleteKeyA"}
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_storage_exports_internal_l1_1_0_SHKnownFolderToCSIDL"}
 {"/rva":1329544,"/size":0,"/vaddr":6443780488,"@id":"c_Omap_mscms"}
-{"/rva":1013904,"/size":0,"/vaddr":6443464848,"@id":"c_PmapEntries_api_ms_win_core_featurestaging_l1_1_0"}
+{"/rva":1013920,"/size":0,"/vaddr":6443464864,"@id":"c_PmapEntries_api_ms_win_core_featurestaging_l1_1_0"}
 {"/rva":1060000,"/size":0,"/vaddr":6443510944,"@id":"c_PmapEntries_api_ms_win_net_isolation_l1_1_0"}
 {"/rva":1272704,"/size":0,"/vaddr":6443723648,"@id":"c_Pmap_ext_ms_win_shell_shlwapi_l1_1_1"}
 {"/rva":1326984,"/size":0,"/vaddr":6443777928,"@id":"c_Pmap_sspisrv"}

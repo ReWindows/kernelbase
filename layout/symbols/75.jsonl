@@ -117,7 +117,7 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerPnrpStartup"}
 {"/rva":486512,"/size":140,"/vaddr":6442937456,"@id":"PerfCreateInstance"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PolicyManager_PublishPolicyWNFCache"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"SHGetImageList"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"SHGetImageList"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SLSetAuthenticationData"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamISetPasswordForeignUser2"}
 {"/rva":946816,"/size":416,"/vaddr":6443397760,"@id":"SetTimeZoneInformation"}

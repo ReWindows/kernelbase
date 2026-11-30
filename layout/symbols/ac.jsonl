@@ -78,12 +78,12 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"CoreIsApplicationServiceSupported"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"CreateUpDownControl"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CredIsProtectedW"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"DCompositionCreateDevice3"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"DCompositionCreateDevice3"}
 {"/rva":460928,"/size":28,"/vaddr":6442911872,"@id":"DestroyPrivateObjectSecurity"}
 {"/rva":473968,"/size":0,"/vaddr":6442924912,"@id":"DnsConnectionSetPolicyEntries"}
 {"/procedure_size":16,"/rva":473952,"/size":16,"/vaddr":6442924896,"@id":"DsLogEntry"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"DsReplicaSyncW"}
-{"/rva":2287014,"/size":0,"/vaddr":6444737958,"@id":"EventWriteEx#1"}
+{"/rva":2287046,"/size":0,"/vaddr":6444737990,"@id":"EventWriteEx#1"}
 {"/rva":958944,"/size":144,"/vaddr":6443409888,"@id":"FindNextStreamW"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"FindWindowExW"}
 {"/rva":440416,"/size":0,"/vaddr":6442891360,"@id":"FreeIdentityProtectorList"}
@@ -168,7 +168,7 @@
 {"/rva":509760,"/size":0,"/vaddr":6442960704,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_SHFreeNameMappings"}
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_storage_exports_internal_l1_1_0_CreateExtrinsicPropertyStore"}
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_storage_exports_internal_l1_1_0_SetThreadFlags"}
-{"/rva":1224928,"/size":0,"/vaddr":6443675872,"@id":"c_Omap_ext_ms_win_ntuser_private_l1_2_0"}
+{"/rva":1225344,"/size":0,"/vaddr":6443676288,"@id":"c_Omap_ext_ms_win_ntuser_private_l1_2_0"}
 {"/rva":1335632,"/size":0,"/vaddr":6443786576,"@id":"c_PmapEntries_api_ms_win_devices_config_l1_1_2"}
 {"/rva":1074960,"/size":0,"/vaddr":6443525904,"@id":"c_PmapEntries_api_ms_win_security_base_l1_2_1"}
 {"/rva":1097216,"/size":0,"/vaddr":6443548160,"@id":"c_PmapEntries_ext_ms_onecore_defaultdiscovery_l1_1_0"}

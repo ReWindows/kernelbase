@@ -73,7 +73,7 @@
 {"/rva":1888976,"/size":0,"/vaddr":6444339920,"@id":"??_C@_0P@OACIFCJF@JetTruncateLog?$AA@"}
 {"/rva":2150596,"/size":0,"/vaddr":6444601540,"@id":"??_C@_15CGPDCPJK@?$AAA?$AAE?$AA?$AA@"}
 {"/rva":2153104,"/size":0,"/vaddr":6444604048,"@id":"??_C@_15PKONCJII@?$AGF?$AGI?$AA?$AA@"}
-{"/rva":2178560,"/size":0,"/vaddr":6444629504,"@id":"??_C@_1DG@NGKIBMLA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?$AA@"}
+{"/rva":2178504,"/size":0,"/vaddr":6444629448,"@id":"??_C@_1DG@NGKIBMLA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?$AA@"}
 {"/rva":1599696,"/size":0,"/vaddr":6444050640,"@id":"??_C@_1JG@LGAJCCDM@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":169876,"/size":0,"/vaddr":6442620820,"@id":"?GetSubfolderPath@StateSpace@@AEAAJPEAUBucketRootPath@1@PEBGIPEAGPEAI@Z"}
 {"/rva":264940,"/size":0,"/vaddr":6442715884,"@id":"?ParseApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z"}
@@ -123,7 +123,7 @@
 {"/procedure_size":14,"/rva":980352,"/size":14,"/vaddr":6443431296,"@id":"PropVariantToUInt16VectorAlloc"}
 {"/procedure_size":20,"/rva":982384,"/size":20,"/vaddr":6443433328,"@id":"RatingCheckUserAccessW"}
 {"/rva":473968,"/size":0,"/vaddr":6442924912,"@id":"RegIsSrcAcceptingConnections"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"SHCreateStdEnumFmtEtc"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"SHCreateStdEnumFmtEtc"}
 {"/rva":347024,"/size":256,"/vaddr":6442797968,"@id":"SHRegGetUSValueW#1"}
 {"/procedure_size":4,"/rva":473216,"/size":4,"/vaddr":6442924160,"@id":"SQLSetConnectAttrW"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"ScriptBreak"}

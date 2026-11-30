@@ -82,7 +82,7 @@
 {"/procedure_size":6,"/rva":472816,"/size":6,"/vaddr":6442923760,"@id":"CM_Get_Res_Des_Data#1"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"CheckPackagePreinstallPolicy"}
 {"/procedure_size":63,"/rva":158968,"/size":63,"/vaddr":6442609912,"@id":"Common::ImpersonationContext::GetEffectiveToken"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"CreateHostNameFromSockAddr"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"CreateHostNameFromSockAddr"}
 {"/rva":799312,"/size":92,"/vaddr":6443250256,"@id":"DelayLoadFailureHookLookup"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"DeletePrinterDataExW"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"DisableTimeZoneAutoUpdate"}
@@ -131,7 +131,7 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"TaskDialogIndirect"}
 {"/procedure_size":19,"/rva":982272,"/size":19,"/vaddr":6443433216,"@id":"TdhGetPropertySize"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"TpmIsEndorsementKeyPairPresent"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"VariantGetStringElem"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"VariantGetStringElem"}
 {"/procedure_size":24,"/rva":976400,"/size":24,"/vaddr":6443427344,"@id":"WSASocketW"}
 {"/rva":473968,"/size":0,"/vaddr":6442924912,"@id":"WebAuthNAuthenticatorGetAssertion"}
 {"/rva":474944,"/size":0,"/vaddr":6442925888,"@id":"WerpCleanWer"}

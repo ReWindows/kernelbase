@@ -94,7 +94,7 @@
 {"/procedure_size":6,"/rva":472816,"/size":6,"/vaddr":6442923760,"@id":"CM_Get_Device_Interface_ListW"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CertSetCertificateContextProperty"}
 {"/rva":35468,"/size":96,"/vaddr":6442486412,"@id":"ConsoleCallServerWithBuffers"}
-{"/procedure_size":10,"/rva":474720,"/size":10,"/vaddr":6442925664,"@id":"CreateXmlWriterOutputWithEncodingCodePage"}
+{"/procedure_size":10,"/rva":474704,"/size":10,"/vaddr":6442925648,"@id":"CreateXmlWriterOutputWithEncodingCodePage"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"DeletePortW"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"DeleteSecurityContext"}
 {"/procedure_size":6,"/rva":473056,"/size":6,"/vaddr":6442924000,"@id":"DevCreateObjectQueryFromIds"}
@@ -115,7 +115,7 @@
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"GetRelevantLocales"}
 {"/rva":133760,"/size":688,"/vaddr":6442584704,"@id":"GetStringTableEntry"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"GetThemeDocumentationProperty"}
-{"/rva":2297051,"/size":0,"/vaddr":6444747995,"@id":"GetTraceEnableFlags#1"}
+{"/rva":2297083,"/size":0,"/vaddr":6444748027,"@id":"GetTraceEnableFlags#1"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"HNetCfgGetPrivateIndex"}
 {"/rva":473808,"/size":0,"/vaddr":6442924752,"@id":"HamConnectForDebugging"}
 {"/rva":473808,"/size":0,"/vaddr":6442924752,"@id":"HamDisconnectForSessionState"}

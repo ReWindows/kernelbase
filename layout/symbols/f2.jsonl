@@ -10,7 +10,7 @@
 {"/rva":1961048,"/size":0,"/vaddr":6444411992,"@id":"??_C@_0BA@POEBKNEF@I_NetNotifyRole?$AA@"}
 {"/rva":1968064,"/size":0,"/vaddr":6444419008,"@id":"??_C@_0BC@BKPKFOJF@DsCheckConstraint?$AA@"}
 {"/rva":1928640,"/size":0,"/vaddr":6444379584,"@id":"??_C@_0BC@IEGALAEH@GetIcmpStatistics?$AA@"}
-{"/rva":2140856,"/size":0,"/vaddr":6444591800,"@id":"??_C@_0BC@KMHFCAGJ@WHvSetupPartition?$AA@"}
+{"/rva":2140904,"/size":0,"/vaddr":6444591848,"@id":"??_C@_0BC@KMHFCAGJ@WHvSetupPartition?$AA@"}
 {"/rva":1857504,"/size":0,"/vaddr":6444308448,"@id":"??_C@_0BC@LHLNNOLL@CryptEncodeObject?$AA@"}
 {"/rva":1713792,"/size":0,"/vaddr":6444164736,"@id":"??_C@_0BD@FPMHCAKK@SetFontEnumeration?$AA@"}
 {"/rva":1832224,"/size":0,"/vaddr":6444283168,"@id":"??_C@_0BE@HMFICAAD@LsaAddAccountRights?$AA@"}
@@ -39,7 +39,7 @@
 {"/rva":1973240,"/size":0,"/vaddr":6444424184,"@id":"??_C@_0BM@IGKBAJPP@LsaOfflineEnumerateAccounts?$AA@"}
 {"/rva":2139400,"/size":0,"/vaddr":6444590344,"@id":"??_C@_0BP@CDCCNAOF@PowerInternalImportPowerScheme?$AA@"}
 {"/rva":1657408,"/size":0,"/vaddr":6444108352,"@id":"??_C@_0BP@CPBMHJK@I_ScRegisterDeviceNotification?$AA@"}
-{"/rva":1615648,"/size":0,"/vaddr":6444066592,"@id":"??_C@_0BP@HAGNDOOM@ProductIdFromPackageFamilyName?$AA@"}
+{"/rva":1615496,"/size":0,"/vaddr":6444066440,"@id":"??_C@_0BP@HAGNDOOM@ProductIdFromPackageFamilyName?$AA@"}
 {"/rva":2018080,"/size":0,"/vaddr":6444469024,"@id":"??_C@_0BP@JIEDJCGD@SampSetTransactionWithinDomain?$AA@"}
 {"/rva":1888120,"/size":0,"/vaddr":6444339064,"@id":"??_C@_0CB@MFCAFFDK@DpmStreamOpenToProtectToIdentity@"}
 {"/rva":1985576,"/size":0,"/vaddr":6444436520,"@id":"??_C@_0CC@MPLLDDGL@PeerCollabUnsubscribeEndpointDat@"}
@@ -79,7 +79,7 @@
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"BCryptSetAuditingInterface"}
 {"/procedure_size":6,"/rva":472816,"/size":6,"/vaddr":6442923760,"@id":"CM_Get_Depth"}
 {"/procedure_size":695,"/rva":149028,"/size":695,"/vaddr":6442599972,"@id":"CheckIfProgIdExistsForUser"}
-{"/procedure_size":10,"/rva":474768,"/size":10,"/vaddr":6442925712,"@id":"CoIncrementMTAUsage"}
+{"/procedure_size":10,"/rva":474752,"/size":10,"/vaddr":6442925696,"@id":"CoIncrementMTAUsage"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"CreateProtectedModeRegistry"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"D2D1MakeRotateMatrix"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"DSInstanceFromSetupEx"}

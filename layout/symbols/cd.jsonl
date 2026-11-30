@@ -47,7 +47,7 @@
 {"/rva":2047456,"/size":0,"/vaddr":6444498400,"@id":"??_C@_0BJ@JPFGILOK@TetheringSetSharingState?$AA@"}
 {"/rva":1937984,"/size":0,"/vaddr":6444388928,"@id":"??_C@_0BJ@OMILEGOI@GetDomainFromAccountName?$AA@"}
 {"/rva":1857728,"/size":0,"/vaddr":6444308672,"@id":"??_C@_0BK@EOEOPOMJ@CertVerifyValidityNesting?$AA@"}
-{"/rva":2140472,"/size":0,"/vaddr":6444591416,"@id":"??_C@_0BK@JCFEBKAH@WHvEmulatorTryIoEmulation?$AA@"}
+{"/rva":2140536,"/size":0,"/vaddr":6444591480,"@id":"??_C@_0BK@JCFEBKAH@WHvEmulatorTryIoEmulation?$AA@"}
 {"/rva":1657752,"/size":0,"/vaddr":6444108696,"@id":"??_C@_0BK@LHGHCMJA@SHRegGetValueFromHKCUHKLM?$AA@"}
 {"/rva":1986664,"/size":0,"/vaddr":6444437608,"@id":"??_C@_0BL@FAAOPJMD@PeerCollabCancelInvitation?$AA@"}
 {"/rva":2116216,"/size":0,"/vaddr":6444567160,"@id":"??_C@_0BL@JMMGGLGC@WlanSetAutoConfigParameter?$AA@"}
@@ -134,7 +134,7 @@
 {"/procedure_size":10,"/rva":979056,"/size":10,"/vaddr":6443430000,"@id":"NetpSetLsaHandle"}
 {"/rva":979456,"/size":0,"/vaddr":6443430400,"@id":"NgcDeleteContainerEx"}
 {"/procedure_size":6,"/rva":475280,"/size":6,"/vaddr":6442926224,"@id":"OneXIndicateSessionChange"}
-{"/procedure_size":10,"/rva":474720,"/size":10,"/vaddr":6442925664,"@id":"PSCreatePropertyStoreFromPropertySetStorage"}
+{"/procedure_size":10,"/rva":474704,"/size":10,"/vaddr":6442925648,"@id":"PSCreatePropertyStoreFromPropertySetStorage"}
 {"/rva":786560,"/size":192,"/vaddr":6443237504,"@id":"PathIsValidCharA"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"PathStripPathA"}
 {"/rva":469920,"/size":80,"/vaddr":6442920864,"@id":"PathStripPathW"}
@@ -188,7 +188,7 @@
 {"/rva":509728,"/size":0,"/vaddr":6442960672,"@id":"api_ms_win_service_private_l1_1_0_I_ScBroadcastServiceControlMessage"}
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_ColorHLSToRGB"}
 {"/rva":1326392,"/size":0,"/vaddr":6443777336,"@id":"c_Omap_userenv"}
-{"/rva":1063040,"/size":0,"/vaddr":6443513984,"@id":"c_PmapEntries_api_ms_win_rtcore_minuser_private_l1_1_1"}
+{"/rva":1063024,"/size":0,"/vaddr":6443513968,"@id":"c_PmapEntries_api_ms_win_rtcore_minuser_private_l1_1_1"}
 {"/rva":1229408,"/size":0,"/vaddr":6443680352,"@id":"c_PmapEntries_ext_ms_win_ntuser_server_l1_1_1"}
 {"/rva":1246176,"/size":0,"/vaddr":6443697120,"@id":"c_PmapEntries_ext_ms_win_rpc_ssl_l1_1_0"}
 {"/rva":1248208,"/size":0,"/vaddr":6443699152,"@id":"c_PmapEntries_ext_ms_win_rtcore_ntuser_dc_access_l1_1_1"}

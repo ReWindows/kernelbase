@@ -28,7 +28,7 @@
 {"/rva":1971600,"/size":0,"/vaddr":6444422544,"@id":"??_C@_0BG@GAFCNNJH@InstallBackupServices?$AA@"}
 {"/rva":1958848,"/size":0,"/vaddr":6444409792,"@id":"??_C@_0BG@GAFHJDIM@SslCreateEphemeralKey?$AA@"}
 {"/rva":2124968,"/size":0,"/vaddr":6444575912,"@id":"??_C@_0BG@PFFPCPOE@WscRegisterForChanges?$AA@"}
-{"/rva":1744088,"/size":0,"/vaddr":6444195032,"@id":"??_C@_0BH@EEJGFKDA@ProcessTermSrvIniFiles?$AA@"}
+{"/rva":1744120,"/size":0,"/vaddr":6444195064,"@id":"??_C@_0BH@EEJGFKDA@ProcessTermSrvIniFiles?$AA@"}
 {"/rva":1881208,"/size":0,"/vaddr":6444332152,"@id":"??_C@_0BH@GHNEDPJB@ReleaseDetachedObjects?$AA@"}
 {"/rva":2026944,"/size":0,"/vaddr":6444477888,"@id":"??_C@_0BH@MBIFAJFP@SaslEnumerateProfilesA?$AA@"}
 {"/rva":1910280,"/size":0,"/vaddr":6444361224,"@id":"??_C@_0BI@LMOOJBHD@FaxInitializeEventQueue?$AA@"}

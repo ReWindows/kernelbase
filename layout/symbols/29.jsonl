@@ -56,7 +56,7 @@
 {"/rva":1868536,"/size":0,"/vaddr":6444319480,"@id":"??_C@_0CJ@OCADPHDK@DeviceCredentialMgrGetAuthentica@"}
 {"/rva":1993152,"/size":0,"/vaddr":6444444096,"@id":"??_C@_0CK@CCHDDLGA@PolicyManager_GetCameraPolicy_Al@"}
 {"/rva":1991640,"/size":0,"/vaddr":6444442584,"@id":"??_C@_0DE@EFAFMIFM@PolicyManager_GetExperiencePolic@"}
-{"/rva":2175824,"/size":0,"/vaddr":6444626768,"@id":"??_C@_0EB@MOPGNPPE@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5ov@"}
+{"/rva":2175664,"/size":0,"/vaddr":6444626608,"@id":"??_C@_0EB@MOPGNPPE@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5ov@"}
 {"/rva":1635656,"/size":0,"/vaddr":6444086600,"@id":"??_C@_0M@BPPIFGBG@PathAppendA?$AA@"}
 {"/rva":1783448,"/size":0,"/vaddr":6444234392,"@id":"??_C@_0M@KOFABFN@secur32?4dll?$AA@"}
 {"/rva":2133952,"/size":0,"/vaddr":6444584896,"@id":"??_C@_0N@FIGHKEAC@LogonUserExW?$AA@"}
@@ -123,11 +123,11 @@
 {"/rva":802736,"/size":240,"/vaddr":6443253680,"@id":"PsmEqualApplication"}
 {"/rva":799728,"/size":80,"/vaddr":6443250672,"@id":"QueryWorkingSet"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"RIL_GetUiccRecordStatus"}
-{"/rva":474704,"/size":0,"/vaddr":6442925648,"@id":"RandomAccessStreamCopyAsync"}
+{"/rva":474688,"/size":0,"/vaddr":6442925632,"@id":"RandomAccessStreamCopyAsync"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"RemoveInputsForAllLanguagesInternal"}
 {"/procedure_size":6,"/rva":474208,"/size":6,"/vaddr":6442925152,"@id":"RpcServerRegisterAuthInfoA"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SHAlloc"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"SHCreateTransferFallback"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"SHCreateTransferFallback"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SHSetUserPicturePath"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SLRegisterPlugin"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"SaferGetPolicyInformation"}

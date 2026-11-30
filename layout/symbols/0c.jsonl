@@ -21,7 +21,7 @@
 {"/rva":1740040,"/size":0,"/vaddr":6444190984,"@id":"??_C@_0BH@EHGEOMAO@ScesrvInitializeServer?$AA@"}
 {"/rva":1652480,"/size":0,"/vaddr":6444103424,"@id":"??_C@_0BH@JPGJPAHH@PowerCloseLimitsPolicy?$AA@"}
 {"/rva":1957488,"/size":0,"/vaddr":6444408432,"@id":"??_C@_0BH@LMNKFIKI@MtxCluIsClusterPresent?$AA@"}
-{"/rva":1753056,"/size":0,"/vaddr":6444204000,"@id":"??_C@_0BH@MPPNJECB@SHChangeNotifyRegister?$AA@"}
+{"/rva":1753392,"/size":0,"/vaddr":6444204336,"@id":"??_C@_0BH@MPPNJECB@SHChangeNotifyRegister?$AA@"}
 {"/rva":1634248,"/size":0,"/vaddr":6444085192,"@id":"??_C@_0BI@JBJFJOAC@PsmResetMaxMemoryUsage2?$AA@"}
 {"/rva":2128112,"/size":0,"/vaddr":6444579056,"@id":"??_C@_0BI@OABJPCOL@ShutdownPlatformLibrary?$AA@"}
 {"/rva":1653872,"/size":0,"/vaddr":6444104816,"@id":"??_C@_0BJ@BCCIDMK@GetPointerPenInfoHistory?$AA@"}
@@ -91,7 +91,7 @@
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"BCryptVerifySignature"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"Bcp47Normalize"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"CStdStubBuffer_Invoke"}
-{"/rva":2282344,"/size":0,"/vaddr":6444733288,"@id":"CloseThreadpool"}
+{"/rva":2282376,"/size":0,"/vaddr":6444733320,"@id":"CloseThreadpool"}
 {"/rva":977264,"/size":32,"/vaddr":6443428208,"@id":"CreateTouchTooltip"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CredGetSessionTypes"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CryptDecodeObjectEx"}
@@ -164,7 +164,7 @@
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_storage_exports_internal_l1_1_0_SHSetFolderPathW"}
 {"/rva":1330456,"/size":0,"/vaddr":6443781400,"@id":"c_Omap_ieframe"}
 {"/rva":1141152,"/size":0,"/vaddr":6443592096,"@id":"c_PmapEntries_ext_ms_win_gdi_dc_l1_2_1"}
-{"/rva":1283248,"/size":0,"/vaddr":6443734192,"@id":"c_PmapEntries_ext_ms_win_wpn_phoneext_l1_1_0"}
+{"/rva":1283232,"/size":0,"/vaddr":6443734176,"@id":"c_PmapEntries_ext_ms_win_wpn_phoneext_l1_1_0"}
 {"/rva":1045440,"/size":0,"/vaddr":6443496384,"@id":"c_Pmap_api_ms_win_dwmapi_l1_1_0"}
 {"/rva":1331416,"/size":0,"/vaddr":6443782360,"@id":"c_Pmap_dxilconv"}
 {"/rva":1124272,"/size":0,"/vaddr":6443575216,"@id":"c_Pmap_ext_ms_win_com_psmregister_l1_1_0"}

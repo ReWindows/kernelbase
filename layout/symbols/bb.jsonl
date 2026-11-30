@@ -9,7 +9,7 @@
 {"/rva":1971952,"/size":0,"/vaddr":6444422896,"@id":"??_C@_0BD@CHJGLLFK@KccGetFailureCache?$AA@"}
 {"/rva":2097264,"/size":0,"/vaddr":6444548208,"@id":"??_C@_0BD@GDGFKPMM@FreeUrlCacheSpaceW?$AA@"}
 {"/rva":1902544,"/size":0,"/vaddr":6444353488,"@id":"??_C@_0BD@PHKLPNNB@FwImageListDestroy?$AA@"}
-{"/rva":1615680,"/size":0,"/vaddr":6444066624,"@id":"??_C@_0BE@DEEHFDMF@RemovePackageStatus?$AA@"}
+{"/rva":1615528,"/size":0,"/vaddr":6444066472,"@id":"??_C@_0BE@DEEHFDMF@RemovePackageStatus?$AA@"}
 {"/rva":2010312,"/size":0,"/vaddr":6444461256,"@id":"??_C@_0BE@IHAFLBOP@RpcServerTestCancel?$AA@"}
 {"/rva":1728448,"/size":0,"/vaddr":6444179392,"@id":"??_C@_0BE@IPGLLJOP@MessageBoxIndirectA?$AA@"}
 {"/rva":1849576,"/size":0,"/vaddr":6444300520,"@id":"??_C@_0BF@DPFIEPJ@PstGetTrustAnchorsEx?$AA@"}
@@ -89,7 +89,7 @@
 {"/rva":1612832,"/size":0,"/vaddr":6444063776,"@id":"??_C@_1EG@FAJDMOAA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAh?$AAe?$AAl?$AAl?$AA3?$AA2?$AA?9?$AAs?$AAh?$AAe?$AAl?$AAl?$AAc?$AAo?$AAm?$AA?9?$AAl?$AA1?$AA?9?$AA1@"}
 {"/rva":885980,"/size":10272,"/vaddr":6443336924,"@id":"?CheckIfRepairNeeded@ZuneMusicRepairer@@CAJPEBGPEA_N@Z"}
 {"/rva":976816,"/size":16,"/vaddr":6443427760,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
-{"/rva":2279313,"/size":0,"/vaddr":6444730257,"@id":"AcquireSRWLockShared"}
+{"/rva":2279345,"/size":0,"/vaddr":6444730289,"@id":"AcquireSRWLockShared"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"AddPrintProvidorW"}
 {"/rva":2147832,"/size":0,"/vaddr":6444598776,"@id":"AppModelRuntimePackageFamilyRegistryCorruptCannotRepair"}
 {"/procedure_size":22,"/rva":980512,"/size":22,"/vaddr":6443431456,"@id":"AuditSetPerUserPolicy"}
@@ -132,14 +132,14 @@
 {"/rva":727616,"/size":376,"/vaddr":6443178560,"@id":"NlsDispatchAnsiEnumProc"}
 {"/rva":927848,"/size":300,"/vaddr":6443378792,"@id":"OpenWow64CrossProcessWorkConnection"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"PhysicalRectFromScaledRect"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"PropVariantGetUInt64Elem"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"PropVariantGetUInt64Elem"}
 {"/rva":417396,"/size":380,"/vaddr":6442868340,"@id":"QueryAppMemoryInformation"}
 {"/rva":691408,"/size":112,"/vaddr":6443142352,"@id":"QuirkIsEnabledForPackage2"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"RasIsSharedConnection"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"ResetDecompressor"}
-{"/procedure_size":15,"/rva":474736,"/size":15,"/vaddr":6442925680,"@id":"SHCreatePropertyBagOnRegKey"}
+{"/procedure_size":15,"/rva":474720,"/size":15,"/vaddr":6442925664,"@id":"SHCreatePropertyBagOnRegKey"}
 {"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"SHCreateWorkerWindowW"}
-{"/procedure_size":10,"/rva":474720,"/size":10,"/vaddr":6442925664,"@id":"SHGetKnownFolderPath"}
+{"/procedure_size":10,"/rva":474704,"/size":10,"/vaddr":6442925648,"@id":"SHGetKnownFolderPath"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SLGetPKeyInformation"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SampGetDomainServerRoleFromIndex"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SetCurrentProcessExplicitAppUserModelID"}
@@ -147,7 +147,7 @@
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"ShellIsSuspendAllowed"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"TetheringUnregisterNotification"}
 {"/procedure_size":6,"/rva":976560,"/size":6,"/vaddr":6443427504,"@id":"VarCyFromI2"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"VariantToUInt64"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"VariantToUInt64"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WNetRestoreSingleConnectionW"}
 {"/rva":984576,"/size":0,"/vaddr":6443435520,"@id":"WTSEnumerateListenersA"}
 {"/rva":473968,"/size":0,"/vaddr":6442924912,"@id":"WebAuthNGetCoseAlgorithmIdentifier"}

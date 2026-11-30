@@ -90,7 +90,7 @@
 {"/rva":2152800,"/size":0,"/vaddr":6444603744,"@id":"??_C@_15MGBJBKN@?$AG9?$AG?0?$AA?$AA@"}
 {"/rva":2152408,"/size":0,"/vaddr":6444603352,"@id":"??_C@_15POKKAJMJ@?$AF?P?$AF?$NM?$AA?$AA@"}
 {"/rva":2164848,"/size":0,"/vaddr":6444615792,"@id":"??_C@_17KNMKOPI@?$AAC?$AAN?$AA?$DN?$AA?$AA@"}
-{"/rva":2178896,"/size":0,"/vaddr":6444629840,"@id":"??_C@_1BE@JKPIEKMD@?$AA?2?$AAm?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AA?$AA@"}
+{"/rva":2178928,"/size":0,"/vaddr":6444629872,"@id":"??_C@_1BE@JKPIEKMD@?$AA?2?$AAm?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AA?$AA@"}
 {"/rva":1602896,"/size":0,"/vaddr":6444053840,"@id":"??_C@_1CE@LPDIBEJH@?$AA?2?$AAN?$AAl?$AAs?$AA?2?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AAL?$AAo?$AAc?$AAa?$AAl?$AAe?$AA?$AA@"}
 {"/rva":1774304,"/size":0,"/vaddr":6444225248,"@id":"??_C@_1FC@HFMDPOKM@?$AAR?$AAo?$AAu?$AAt?$AAi?$AAn?$AAe?$AA?5?$AAf?$AAo?$AAr?$AA?5?$AAd?$AAo?$AAw?$AAn?$AAl?$AAe?$AAv?$AAe?$AAl?$AA?5?$AAt?$AAh?$AAa?$AAt?$AA?5?$AAd?$AAo?$AAe?$AAs?$AA?5@"}
 {"/rva":846936,"/size":832,"/vaddr":6443297880,"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"}
@@ -132,12 +132,12 @@
 {"/rva":794160,"/size":112,"/vaddr":6443245104,"@id":"RegDeleteTreeA"}
 {"/procedure_size":6,"/rva":474208,"/size":6,"/vaddr":6442925152,"@id":"RpcMgmtIsServerListening"}
 {"/procedure_size":19,"/rva":981120,"/size":19,"/vaddr":6443432064,"@id":"SHBindToParent"}
-{"/procedure_size":10,"/rva":474720,"/size":10,"/vaddr":6442925664,"@id":"SHCreateFileExtractIconW"}
+{"/procedure_size":10,"/rva":474704,"/size":10,"/vaddr":6442925648,"@id":"SHCreateFileExtractIconW"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"SafeStrDup"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SampGetNextUnmodifiedRidFromIndex"}
 {"/procedure_size":6,"/rva":474512,"/size":6,"/vaddr":6442925456,"@id":"SceWrapperExportSecurityProfile"}
 {"/rva":770488,"/size":152,"/vaddr":6443221432,"@id":"SetConsoleNumberOfCommandsInternal"}
-{"/rva":2313098,"/size":0,"/vaddr":6444764042,"@id":"SetLastError#1"}
+{"/rva":2313130,"/size":0,"/vaddr":6444764074,"@id":"SetLastError#1"}
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"SetManagedExternally"}
 {"/procedure_size":6,"/rva":472720,"/size":6,"/vaddr":6442923664,"@id":"SspirAcquireCredentialsHandle"}
 {"/rva":687792,"/size":128,"/vaddr":6443138736,"@id":"StrCatChainW"}

@@ -41,7 +41,7 @@
 {"/rva":2013216,"/size":0,"/vaddr":6444464160,"@id":"??_C@_0BJ@DHIMIAMP@CStdStubBuffer_CountRefs?$AA@"}
 {"/rva":2168968,"/size":0,"/vaddr":6444619912,"@id":"??_C@_0BJ@EKPHIJPJ@Moniker?5?$CFws?5DispName?5?$CFws?$AA@"}
 {"/rva":1718336,"/size":0,"/vaddr":6444169280,"@id":"??_C@_0BJ@EPEIJPEF@HcsShutdownComputeSystem?$AA@"}
-{"/rva":1744192,"/size":0,"/vaddr":6444195136,"@id":"??_C@_0BJ@IAIGIGIF@CreateExplorerSessionKey?$AA@"}
+{"/rva":1743888,"/size":0,"/vaddr":6444194832,"@id":"??_C@_0BJ@IAIGIGIF@CreateExplorerSessionKey?$AA@"}
 {"/rva":1949704,"/size":0,"/vaddr":6444400648,"@id":"??_C@_0BK@NHMNGPOL@MprConfigInterfaceSetInfo?$AA@"}
 {"/rva":2121096,"/size":0,"/vaddr":6444572040,"@id":"??_C@_0BK@NICGINGB@WFDLowPrivCloseSessionInt?$AA@"}
 {"/rva":1864432,"/size":0,"/vaddr":6444315376,"@id":"??_C@_0BK@PBDGDHCL@CryptUIDlgViewSignerInfoW?$AA@"}
@@ -219,4 +219,4 @@
 {"/rva":2354416,"/size":0,"/vaddr":6444805360,"@id":"gpServerNlsUserInfo"}
 {"/procedure_size":6,"/rva":474880,"/size":6,"/vaddr":6442925824,"@id":"lineOpenA"}
 {"/rva":2425176,"/size":0,"/vaddr":6444876120,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLA"}
-{"/rva":2253936,"/size":0,"/vaddr":6444704880,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2253968,"/size":0,"/vaddr":6444704912,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}

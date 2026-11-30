@@ -115,11 +115,10 @@
 {"/procedure_size":6,"/rva":472720,"/size":6,"/vaddr":6442923664,"@id":"LsaDelete"}
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"MFCreateMediaSession"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"NetGroupEnum"}
-{"/rva":979456,"/size":0,"/vaddr":6443430400,"@id":"NgcGetLogonDecryptionKeyName"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"OmaDmWaitForAllSessionsCompletion"}
 {"/rva":901776,"/size":208,"/vaddr":6443352720,"@id":"PerfSetULongCounterValue"}
 {"/rva":67456,"/size":256,"/vaddr":6442518400,"@id":"ResetThreadUIPreferredLanguage"}
-{"/procedure_size":15,"/rva":474704,"/size":15,"/vaddr":6442925648,"@id":"SHCreateDataObject"}
+{"/procedure_size":15,"/rva":474688,"/size":15,"/vaddr":6442925632,"@id":"SHCreateDataObject"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SHCreateFilterFromFullText"}
 {"/rva":789200,"/size":400,"/vaddr":6443240144,"@id":"SHRegWriteUSValueA"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamRemoveMemberFromGroup"}

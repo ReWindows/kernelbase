@@ -56,7 +56,7 @@
 {"/rva":2110488,"/size":0,"/vaddr":6444561432,"@id":"??_C@_0BP@JJCJAOI@WinStationSetAutologonPassword?$AA@"}
 {"/rva":1689960,"/size":0,"/vaddr":6444140904,"@id":"??_C@_0CA@JBKONEBK@RmRegisterActivityHostCallbacks?$AA@"}
 {"/rva":1885680,"/size":0,"/vaddr":6444336624,"@id":"??_C@_0CA@NNNCLDOD@EdpAuditLogApplicationGenerated?$AA@"}
-{"/rva":1647456,"/size":0,"/vaddr":6444098400,"@id":"??_C@_0CB@GKCGDMFP@D3DKMTWaitForVerticalBlankEvent2@"}
+{"/rva":1647528,"/size":0,"/vaddr":6444098472,"@id":"??_C@_0CB@GKCGDMFP@D3DKMTWaitForVerticalBlankEvent2@"}
 {"/rva":2122984,"/size":0,"/vaddr":6444573928,"@id":"??_C@_0CB@MHOPMKOD@CallBlockTabForDialogUntilActive@"}
 {"/rva":2052464,"/size":0,"/vaddr":6444503408,"@id":"??_C@_0CC@FCPFHJCE@TpmCertGetHealthStatusRequestBlo@"}
 {"/rva":1732144,"/size":0,"/vaddr":6444183088,"@id":"??_C@_0CD@JIJBCKDD@InitializePointerDeviceInjection@"}
@@ -143,7 +143,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"StretchBlt"}
 {"/procedure_size":6,"/rva":473056,"/size":6,"/vaddr":6442924000,"@id":"TF_SetShowFloatingStatus"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"ToplIterGetObject"}
-{"/rva":2315991,"/size":0,"/vaddr":6444766935,"@id":"TraceMessageVa#1"}
+{"/rva":2316023,"/size":0,"/vaddr":6444766967,"@id":"TraceMessageVa#1"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"VaultAddItem"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WFDDiscoverDevicesExInt"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WFDLowPrivOpenHandleInt"}

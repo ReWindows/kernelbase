@@ -26,7 +26,7 @@
 {"/rva":1888280,"/size":0,"/vaddr":6444339224,"@id":"??_C@_0BH@IGEDCBCH@CdplProtectFileToLevel?$AA@"}
 {"/rva":1915856,"/size":0,"/vaddr":6444366800,"@id":"??_C@_0BH@KHMINJEJ@GdipSetCompositingMode?$AA@"}
 {"/rva":2092512,"/size":0,"/vaddr":6444543456,"@id":"??_C@_0BH@PMLOLHLJ@SetUrlCacheConfigInfoA?$AA@"}
-{"/rva":1615624,"/size":0,"/vaddr":6444066568,"@id":"??_C@_0BI@COHAJDGA@PackageSidFromProductId?$AA@"}
+{"/rva":1615472,"/size":0,"/vaddr":6444066416,"@id":"??_C@_0BI@COHAJDGA@PackageSidFromProductId?$AA@"}
 {"/rva":2135472,"/size":0,"/vaddr":6444586416,"@id":"??_C@_0BI@EECEDHK@EventWriteStartScenario?$AA@"}
 {"/rva":1670120,"/size":0,"/vaddr":6444121064,"@id":"??_C@_0BI@IMJKPDAC@AddUsersToEncryptedFile?$AA@"}
 {"/rva":1708760,"/size":0,"/vaddr":6444159704,"@id":"??_C@_0BI@JJAJIPIK@NtGdiGetColorAdjustment?$AA@"}
@@ -143,7 +143,7 @@
 {"/rva":473968,"/size":0,"/vaddr":6442924912,"@id":"WlanUpdateBasicProfileSecurity"}
 {"/procedure_size":6,"/rva":475280,"/size":6,"/vaddr":6442926224,"@id":"WsGetNamespaceFromPrefix"}
 {"/rva":2359328,"/size":0,"/vaddr":6444810272,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUwolzwUvcxvkgUlyquivUznwGEUkxsOlyq@dloadexcept"}
-{"/rva":2319916,"/size":0,"/vaddr":6444770860,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":2319948,"/size":0,"/vaddr":6444770892,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
 {"/rva":2424864,"/size":0,"/vaddr":6444875808,"@id":"__imp_NpGetUserName"}
 {"/rva":1584992,"/size":0,"/vaddr":6444035936,"@id":"__imp_NtCancelSynchronousIoFile"}
 {"/rva":1581512,"/size":0,"/vaddr":6444032456,"@id":"__imp_NtQueryEaFile"}
@@ -236,4 +236,4 @@
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_data_count"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_db_handle"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"sqlite3_result_value"}
-{"/rva":2253160,"/size":0,"/vaddr":6444704104,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2253192,"/size":0,"/vaddr":6444704136,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLN"}

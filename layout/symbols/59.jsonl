@@ -87,7 +87,7 @@
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"DeletePatternAndExtensionTables"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"DwmpSetColorizationColor"}
 {"/procedure_size":32,"/rva":520063,"/size":32,"/vaddr":6442971007,"@id":"EnumResourceNamesInternal$filt$1"}
-{"/rva":2286857,"/size":0,"/vaddr":6444737801,"@id":"EventRegister#1"}
+{"/rva":2286889,"/size":0,"/vaddr":6444737833,"@id":"EventRegister#1"}
 {"/rva":919584,"/size":48,"/vaddr":6443370528,"@id":"FindFirstFreeAce"}
 {"/rva":424752,"/size":784,"/vaddr":6442875696,"@id":"FindNextVolumeW"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"FwVerifyWFRuleSemantics"}
@@ -199,7 +199,7 @@
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHSendMessageBroadcastW"}
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHStringFromGUIDW"}
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_storage_exports_internal_l1_1_0_Global_WindowsStorage_ulNextID"}
-{"/rva":1224624,"/size":0,"/vaddr":6443675568,"@id":"c_OmapEntries_ext_ms_win_ntuser_private_l1_2_0"}
+{"/rva":1225040,"/size":0,"/vaddr":6443675984,"@id":"c_OmapEntries_ext_ms_win_ntuser_private_l1_2_0"}
 {"/rva":1466272,"/size":0,"/vaddr":6443917216,"@id":"c_OmapEntries_propsys"}
 {"/rva":1327480,"/size":0,"/vaddr":6443778424,"@id":"c_Omap_setnetworklocationflyout"}
 {"/rva":1098432,"/size":0,"/vaddr":6443549376,"@id":"c_PmapEntries_ext_ms_onecore_spectrumsyncclient_l1_1_0"}
@@ -266,4 +266,4 @@
 {"/procedure_size":6,"/rva":474880,"/size":6,"/vaddr":6442925824,"@id":"lineTranslateAddressW"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_column_decltype"}
 {"/procedure_size":11,"/rva":980992,"/size":11,"/vaddr":6443431936,"@id":"ualstrcpynW"}
-{"/rva":2258872,"/size":0,"/vaddr":6444709816,"@id":"ext-ms-win-advapi32-registry-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":2258904,"/size":0,"/vaddr":6444709848,"@id":"ext-ms-win-advapi32-registry-l1-1-1_NULL_THUNK_DATA_DLB"}

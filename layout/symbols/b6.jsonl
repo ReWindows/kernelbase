@@ -77,8 +77,8 @@
 {"/rva":2351296,"/size":0,"/vaddr":6444802240,"@id":"BaseTerminatedLoaderLockOwner"}
 {"/rva":455840,"/size":52,"/vaddr":6442906784,"@id":"ChangeTimerQueueTimer"}
 {"/procedure_size":437,"/rva":17748,"/size":437,"/vaddr":6442468692,"@id":"Common::Base32Encoding::GetChars"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"CreateClassMoniker"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"CreateItemMoniker"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"CreateClassMoniker"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"CreateItemMoniker"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CryptCATEnumerateAttr"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CryptEncodeObjectEx"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"DsCrackSpnW"}
@@ -231,4 +231,4 @@
 {"/rva":475568,"/size":16,"/vaddr":6442926512,"@id":"sqlite3_vtab_config"}
 {"/procedure_size":6,"/rva":386320,"/size":6,"/vaddr":6442837264,"@id":"waveOutGetPitch"}
 {"/rva":2425600,"/size":0,"/vaddr":6444876544,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2253920,"/size":0,"/vaddr":6444704864,"@id":"ext-ms-win-shell32-shellcom-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2253952,"/size":0,"/vaddr":6444704896,"@id":"ext-ms-win-shell32-shellcom-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -56,11 +56,11 @@
 {"/rva":1799288,"/size":0,"/vaddr":6444250232,"@id":"??_C@_0CC@FCPHNBL@ext?9ms?9win?9ntuser?9draw?9l1?91?91?4dl@"}
 {"/rva":1627848,"/size":0,"/vaddr":6444078792,"@id":"??_C@_0CC@JPELJDOB@SetFirmwareEnvironmentVariableEx@"}
 {"/rva":1795192,"/size":0,"/vaddr":6444246136,"@id":"??_C@_0CC@MHMJJFEA@ext?9ms?9win?9rdr?9davhlpr?9l1?91?90?4dl@"}
-{"/rva":1731104,"/size":0,"/vaddr":6444182048,"@id":"??_C@_0CC@MIJLFLDE@DwmGetRemoteSessionOcclusionEven@"}
+{"/rva":1731080,"/size":0,"/vaddr":6444182024,"@id":"??_C@_0CC@MIJLFLDE@DwmGetRemoteSessionOcclusionEven@"}
 {"/rva":1679520,"/size":0,"/vaddr":6444130464,"@id":"??_C@_0CD@BHBOKDFJ@AuthzrExtInitializeCompoundConte@"}
 {"/rva":1827040,"/size":0,"/vaddr":6444277984,"@id":"??_C@_0CG@HPPMIMNI@api?9ms?9win?9core?9biptcltapi?9l1?91?9@"}
 {"/rva":1792464,"/size":0,"/vaddr":6444243408,"@id":"??_C@_0CG@JINGGMEE@ext?9ms?9win?9security?9credui?9l1?91?9@"}
-{"/rva":1615384,"/size":0,"/vaddr":6444066328,"@id":"??_C@_0CG@OANELLJO@GetSystemMetadataPathForPackageF@"}
+{"/rva":1615232,"/size":0,"/vaddr":6444066176,"@id":"??_C@_0CG@OANELLJO@GetSystemMetadataPathForPackageF@"}
 {"/rva":1868760,"/size":0,"/vaddr":6444319704,"@id":"??_C@_0CH@MCENDKPO@DeviceCredentialInitializeProvis@"}
 {"/rva":1824944,"/size":0,"/vaddr":6444275888,"@id":"??_C@_0CJ@BNOEKOFF@api?9ms?9win?9core?9psm?9appnotify?9l1@"}
 {"/rva":1682600,"/size":0,"/vaddr":6444133544,"@id":"??_C@_0CJ@OCCHHBBO@BluetoothFindNextProtocolDescrip@"}
@@ -69,7 +69,7 @@
 {"/rva":1621928,"/size":0,"/vaddr":6444072872,"@id":"??_C@_0CM@GFEOLOGC@BiUpdateBackgroundAccessApplicat@"}
 {"/rva":1934248,"/size":0,"/vaddr":6444385192,"@id":"??_C@_0CP@JLJFEPDA@LsaIUnregisterPolicyChangeNotifi@"}
 {"/rva":1799776,"/size":0,"/vaddr":6444250720,"@id":"??_C@_0DC@CBACKCLP@ext?9ms?9win?9ntdsa?9activedirectory@"}
-{"/rva":2175632,"/size":0,"/vaddr":6444626576,"@id":"??_C@_0EE@MJNCCMHN@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5ov@"}
+{"/rva":2175744,"/size":0,"/vaddr":6444626688,"@id":"??_C@_0EE@MJNCCMHN@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5ov@"}
 {"/rva":2102464,"/size":0,"/vaddr":6444553408,"@id":"??_C@_0L@DKPJIAKK@EnumFormsW?$AA@"}
 {"/rva":1866752,"/size":0,"/vaddr":6444317696,"@id":"??_C@_0L@GDMHENGB@SymCleanup?$AA@"}
 {"/rva":1813136,"/size":0,"/vaddr":6444264080,"@id":"??_C@_0M@ECKICLIG@eappcfg?4dll?$AA@"}

@@ -75,7 +75,7 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"ClipGetFileIdFromAssociateId"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"CoMarshalInterface"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"ConvertInterfaceAliasToLuid"}
-{"/procedure_size":10,"/rva":474720,"/size":10,"/vaddr":6442925664,"@id":"CoreQueryWindowService"}
+{"/procedure_size":10,"/rva":474704,"/size":10,"/vaddr":6442925648,"@id":"CoreQueryWindowService"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CreateIconIndirect"}
 {"/rva":239792,"/size":14772,"/vaddr":6442690736,"@id":"CreateProcessInternalW"}
 {"/procedure_size":6,"/rva":473520,"/size":6,"/vaddr":6442924464,"@id":"CtfImeDestroyThreadMgr"}
@@ -131,9 +131,9 @@
 {"/procedure_size":20,"/rva":976912,"/size":20,"/vaddr":6443427856,"@id":"WSDCreateDeviceProxyAdvanced"}
 {"/rva":984576,"/size":0,"/vaddr":6443435520,"@id":"WTSCreateListenerW"}
 {"/rva":984576,"/size":0,"/vaddr":6443435520,"@id":"WTSFreeMemoryExW"}
-{"/rva":2318118,"/size":0,"/vaddr":6444769062,"@id":"WaitForThreadpoolTimerCallbacks"}
+{"/rva":2318150,"/size":0,"/vaddr":6444769094,"@id":"WaitForThreadpoolTimerCallbacks"}
 {"/procedure_size":6,"/rva":475280,"/size":6,"/vaddr":6442926224,"@id":"WsAddErrorString"}
-{"/rva":2180036,"/size":0,"/vaddr":6444630980,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":2180068,"/size":0,"/vaddr":6444631012,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":2350488,"/size":0,"/vaddr":6444801432,"@id":"__hmod__ext_ms_win_kernelbase_processthread_l1_1_0_dll"}
 {"/rva":1585680,"/size":0,"/vaddr":6444036624,"@id":"__imp_NtMapViewOfSectionEx"}
 {"/rva":1582792,"/size":0,"/vaddr":6444033736,"@id":"__imp_RtlExitUserThread"}

@@ -17,14 +17,14 @@
 {"/rva":1616968,"/size":0,"/vaddr":6444067912,"@id":"??_C@_0BF@LGOPBENB@GetPackageFamilyName?$AA@"}
 {"/rva":2138592,"/size":0,"/vaddr":6444589536,"@id":"??_C@_0BG@CGCLCMLG@AdjustTokenPrivileges?$AA@"}
 {"/rva":2050704,"/size":0,"/vaddr":6444501648,"@id":"??_C@_0BG@DOLBDNEA@TpmGet_ManufacturerId?$AA@"}
-{"/rva":1725536,"/size":0,"/vaddr":6444176480,"@id":"??_C@_0BG@IDDLHEOM@MsiQueryProductStateW?$AA@"}
+{"/rva":1725344,"/size":0,"/vaddr":6444176288,"@id":"??_C@_0BG@IDDLHEOM@MsiQueryProductStateW?$AA@"}
 {"/rva":1903104,"/size":0,"/vaddr":6444354048,"@id":"??_C@_0BG@MGFCCFFM@FwGetTokenInformation?$AA@"}
 {"/rva":2098224,"/size":0,"/vaddr":6444549168,"@id":"??_C@_0BH@CCCDOIKE@AppCacheGetManifestUrl?$AA@"}
 {"/rva":1880728,"/size":0,"/vaddr":6444331672,"@id":"??_C@_0BH@EJJBNECG@SetMinimumDCompVersion?$AA@"}
 {"/rva":1731720,"/size":0,"/vaddr":6444182664,"@id":"??_C@_0BH@ENDDODEH@RIMGetDeviceProperties?$AA@"}
 {"/rva":2026096,"/size":0,"/vaddr":6444477040,"@id":"??_C@_0BH@FAAKNKEL@SspiPrepareForCredRead?$AA@"}
 {"/rva":1875528,"/size":0,"/vaddr":6444326472,"@id":"??_C@_0BH@JNJBBCHC@DrtGetSearchResultSize?$AA@"}
-{"/rva":2140712,"/size":0,"/vaddr":6444591656,"@id":"??_C@_0BI@CCLFLAJM@WHvGetPartitionProperty?$AA@"}
+{"/rva":2140768,"/size":0,"/vaddr":6444591712,"@id":"??_C@_0BI@CCLFLAJM@WHvGetPartitionProperty?$AA@"}
 {"/rva":2046192,"/size":0,"/vaddr":6444497136,"@id":"??_C@_0BI@HKCFLBCM@lineNegotiateAPIVersion?$AA@"}
 {"/rva":1620696,"/size":0,"/vaddr":6444071640,"@id":"??_C@_0BI@IPCPOMOP@BiEnumerateUserContexts?$AA@"}
 {"/rva":2032352,"/size":0,"/vaddr":6444483296,"@id":"??_C@_0BI@NPMCMJHF@SetupDiCreateDevRegKeyW?$AA@"}
@@ -116,7 +116,7 @@
 {"/rva":473968,"/size":0,"/vaddr":6442924912,"@id":"RegWinStationQueryExtendedSettingsW"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"RegisterMacroControls"}
 {"/procedure_size":6,"/rva":475280,"/size":6,"/vaddr":6442926224,"@id":"RmStartSession"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"SHCreateDefaultExtractIcon"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"SHCreateDefaultExtractIcon"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"SLGetLicense"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamGetMembersInAlias"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamIHandleObjectUpdate"}
@@ -137,7 +137,7 @@
 {"/procedure_size":35,"/rva":983600,"/size":35,"/vaddr":6443434544,"@id":"WdiGetProgress"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"WintrustGetDefaultForUsage"}
 {"/procedure_size":6,"/rva":475280,"/size":6,"/vaddr":6442926224,"@id":"WsGetReaderProperty"}
-{"/rva":2251656,"/size":0,"/vaddr":6444702600,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_sidebyside_l1_1_0_dll"}
+{"/rva":2251688,"/size":0,"/vaddr":6444702632,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_sidebyside_l1_1_0_dll"}
 {"/rva":2350584,"/size":0,"/vaddr":6444801528,"@id":"__hmod__ext_ms_win_appmodel_appexecutionalias_l1_1_1_dll"}
 {"/rva":1584920,"/size":0,"/vaddr":6444035864,"@id":"__imp_NtCreateNamedPipeFile"}
 {"/rva":1585096,"/size":0,"/vaddr":6444036040,"@id":"__imp_NtCreateTimer"}

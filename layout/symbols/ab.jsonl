@@ -36,7 +36,7 @@
 {"/rva":2073776,"/size":0,"/vaddr":6444524720,"@id":"??_C@_0BK@EPPNOKNH@ShouldBlockRevertInternal?$AA@"}
 {"/rva":1750856,"/size":0,"/vaddr":6444201800,"@id":"??_C@_0BK@FONNEMG@SHELL32_SHLaunchPropSheet?$AA@"}
 {"/rva":1614160,"/size":0,"/vaddr":6444065104,"@id":"??_C@_0BL@BJEFMEAH@AppXGetPackageCapabilities?$AA@"}
-{"/rva":1724920,"/size":0,"/vaddr":6444175864,"@id":"??_C@_0BL@DJKOJFGK@MsiSummaryInfoGetPropertyW?$AA@"}
+{"/rva":1725680,"/size":0,"/vaddr":6444176624,"@id":"??_C@_0BL@DJKOJFGK@MsiSummaryInfoGetPropertyW?$AA@"}
 {"/rva":2053856,"/size":0,"/vaddr":6444504800,"@id":"??_C@_0BL@OLPNIEKA@UiaIAccessibleFromProvider?$AA@"}
 {"/rva":1720928,"/size":0,"/vaddr":6444171872,"@id":"??_C@_0BL@PGAJLCMF@RegisterApplicationRestart?$AA@"}
 {"/rva":1858608,"/size":0,"/vaddr":6444309552,"@id":"??_C@_0BL@PJJPAKMH@CertFreeCertificateContext?$AA@"}
@@ -74,13 +74,13 @@
 {"/rva":2163288,"/size":0,"/vaddr":6444614232,"@id":"??_C@_1CA@JJPEANLB@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAA?$AAt?$AAo?$AAm?$AA?$AA@"}
 {"/rva":1600608,"/size":0,"/vaddr":6444051552,"@id":"??_C@_1OA@LPPNAJMA@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?5?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs?$AA?2@"}
 {"/rva":695000,"/size":416,"/vaddr":6443145944,"@id":"?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z"}
-{"/rva":474768,"/size":0,"/vaddr":6442925712,"@id":"?ReleaseEnterprisePolicyValue@@YAJPEAPEAUtagEnterprisePolicyValue_V1@@@Z"}
+{"/rva":474752,"/size":0,"/vaddr":6442925696,"@id":"?ReleaseEnterprisePolicyValue@@YAJPEAPEAUtagEnterprisePolicyValue_V1@@@Z"}
 {"/rva":834284,"/size":96,"/vaddr":6443285228,"@id":"?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z"}
 {"/rva":145840,"/size":192,"/vaddr":6442596784,"@id":"AppXPostSuccessExtension"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"AuthzFreeCentralAccessPolicyCache"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CertCompareCertificate"}
-{"/procedure_size":15,"/rva":474736,"/size":15,"/vaddr":6442925680,"@id":"CoCreateInstance"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"CreatePointerMoniker"}
+{"/procedure_size":15,"/rva":474720,"/size":15,"/vaddr":6442925664,"@id":"CoCreateInstance"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"CreatePointerMoniker"}
 {"/rva":682512,"/size":956,"/vaddr":6443133456,"@id":"CreateSymbolicLinkW"}
 {"/rva":408480,"/size":48,"/vaddr":6442859424,"@id":"CreateThreadpoolTimer"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"CryptXmlGetReference"}
@@ -119,8 +119,8 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerGraphGetEventData"}
 {"/rva":920096,"/size":128,"/vaddr":6443371040,"@id":"PrivilegedServiceAuditAlarmW"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PromptForUsername"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"PropVariantToStreamObjectAsBlob"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"PropVariantToUInt64"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"PropVariantToStreamObjectAsBlob"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"PropVariantToUInt64"}
 {"/rva":691216,"/size":64,"/vaddr":6443142160,"@id":"QuirkGetData"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"RIL_GetIMSStatus"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"RemoveDemoAppLicense"}

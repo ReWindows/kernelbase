@@ -15,7 +15,7 @@
 {"/rva":2083272,"/size":0,"/vaddr":6444534216,"@id":"??_C@_0BE@GBDIFICO@WsAbortServiceProxy?$AA@"}
 {"/rva":2028368,"/size":0,"/vaddr":6444479312,"@id":"??_C@_0BE@NHKJMHEH@pSetupSetQueueFlags?$AA@"}
 {"/rva":1896280,"/size":0,"/vaddr":6444347224,"@id":"??_C@_0BE@OJOEIGAK@FhServiceStopBackup?$AA@"}
-{"/rva":1725096,"/size":0,"/vaddr":6444176040,"@id":"??_C@_0BF@BLHJCPDK@MsiConfigureProductW?$AA@"}
+{"/rva":1724904,"/size":0,"/vaddr":6444175848,"@id":"??_C@_0BF@BLHJCPDK@MsiConfigureProductW?$AA@"}
 {"/rva":1686160,"/size":0,"/vaddr":6444137104,"@id":"??_C@_0BF@FCDONAMJ@GetClusterGroupState?$AA@"}
 {"/rva":1846720,"/size":0,"/vaddr":6444297664,"@id":"??_C@_0BG@DKODIDGG@CDPCreateTaskInternal?$AA@"}
 {"/rva":2112448,"/size":0,"/vaddr":6444563392,"@id":"??_C@_0BG@OJMPJKDJ@WinStationGetDeviceId?$AA@"}
@@ -95,7 +95,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"FtpOpenFileA"}
 {"/rva":500256,"/size":0,"/vaddr":6442951200,"@id":"GetCustomAccentLoadStatus"}
 {"/rva":342592,"/size":260,"/vaddr":6442793536,"@id":"GetFileType"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"GetSystemPersistedStorageItemList"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"GetSystemPersistedStorageItemList"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"GetThreadFlags"}
 {"/rva":451312,"/size":16,"/vaddr":6442902256,"@id":"GetVersion_Win8"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"HACCEL_UserMarshal"}
@@ -103,7 +103,7 @@
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"IcfGetOperationalMode"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"ImmGetDefaultIMEWnd"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"Int_FwValidateComplianceAndReduceAuthSetToVersion"}
-{"/rva":2299242,"/size":0,"/vaddr":6444750186,"@id":"InterlockedPushListSListEx"}
+{"/rva":2299274,"/size":0,"/vaddr":6444750218,"@id":"InterlockedPushListSListEx"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"InternetCanonicalizeUrlW"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"InternetCloseHandle"}
 {"/rva":507348,"/size":0,"/vaddr":6442958292,"@id":"IsAreThereVisibleLogoffScriptsInternalWorkerPresent"}
@@ -119,11 +119,11 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PolicyManager_GetDeviceLockPolicy_AlphanumericDevicePasswordRequired"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"PowerInternalSetActiveScheme"}
 {"/procedure_size":19,"/rva":475040,"/size":19,"/vaddr":6442925984,"@id":"PropVariantToVariant"}
-{"/rva":2307452,"/size":0,"/vaddr":6444758396,"@id":"QueryPerformanceFrequency"}
+{"/rva":2307484,"/size":0,"/vaddr":6444758428,"@id":"QueryPerformanceFrequency"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"RegSetKeySecurity"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"RmAccessCheckOnSelf"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"SCardGetReaderDeviceInstanceIdW"}
-{"/procedure_size":15,"/rva":474736,"/size":15,"/vaddr":6442925680,"@id":"SHCreateItemInKnownFolder"}
+{"/procedure_size":15,"/rva":474720,"/size":15,"/vaddr":6442925664,"@id":"SHCreateItemInKnownFolder"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SLGetEncryptedPIDEx"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamDeleteUser"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamLookupNamesInDomain"}
@@ -225,4 +225,4 @@
 {"/rva":510304,"/size":0,"/vaddr":6442961248,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaProcessSpToken"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"glUniform1f"}
 {"/procedure_size":14,"/rva":475136,"/size":14,"/vaddr":6442926080,"@id":"wsprintfA"}
-{"/rva":2253184,"/size":0,"/vaddr":6444704128,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2253216,"/size":0,"/vaddr":6444704160,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLN"}

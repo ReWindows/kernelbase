@@ -104,7 +104,7 @@
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"DragQueryFileA"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"DsIsMangledDnA"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"EdpSetCredServiceInfo"}
-{"/rva":2285779,"/size":0,"/vaddr":6444736723,"@id":"EncodeSystemPointer"}
+{"/rva":2285811,"/size":0,"/vaddr":6444736755,"@id":"EncodeSystemPointer"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"EvtOpenChannelConfig"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"FWVerifyFirewallRuleQuery"}
 {"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"FaxPrintCoverPageA"}
@@ -134,7 +134,7 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerGroupOpenDirectConnection"}
 {"/procedure_size":22,"/rva":980512,"/size":22,"/vaddr":6443431456,"@id":"RemoteAssistancePrepareSystemRestore"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SHCreateAndOrConditionEx"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"SHGetPropertyStoreForWindow"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"SHGetPropertyStoreForWindow"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SLGetPKeyId"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SafeLPWSTR"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SampWriteGroupType"}
