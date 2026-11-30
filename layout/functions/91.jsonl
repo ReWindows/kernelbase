@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":758176,"/size":608,"@id":"Internal_EnumSystemCodePages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564606,"/size":123,"@id":"PrivCopyFileExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558288,"/size":80,"@id":"VirtualUnlockEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":931024,"/size":35,"@id":"WdiGetProgress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930976,"/size":35,"@id":"WdiGetProgress"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":133220,"/size":44,"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51404,"/size":96,"@id":"ConsoleCallServerWithBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925472,"/size":80,"@id":"FmsGetGdiLogicalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925488,"/size":80,"@id":"FmsGetGdiLogicalFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118144,"/size":896,"@id":"GetExtensionProgIds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472992,"/size":16,"@id":"GetOverlappedResult_Win7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145232,"/size":688,"@id":"GetStringTableEntry"}

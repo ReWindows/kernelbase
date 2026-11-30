@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":522576,"/size":16,"@id":"?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522624,"/size":16,"@id":"?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124516,"/size":428,"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":886640,"/size":32,"@id":"BadMemoryWnfCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708064,"/size":48,"@id":"DsFreeNgcKey"}
@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":199552,"/size":576,"@id":"IsValidLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445440,"/size":16,"@id":"LoadLibraryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514056,"/size":292,"@id":"LocalBaseRegDeleteValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927456,"/size":16,"@id":"PSPropertyBag_ReadPOINTL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927440,"/size":16,"@id":"PSPropertyBag_ReadPOINTL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290160,"/size":32,"@id":"PathCchRemoveBackslash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":735408,"/size":352,"@id":"PathCreateFromUrlA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":923040,"/size":32,"@id":"ProcessActionQueue"}
@@ -17,6 +17,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":394544,"/size":384,"@id":"SetThreadPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60656,"/size":16,"@id":"WerUnregisterFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559646,"/size":22,"@id":"WerpUnregisterFile$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554768,"/size":32,"@id":"ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554784,"/size":32,"@id":"ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567847,"/size":24,"@id":"lstrcpynW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560912,"/size":24,"@id":"lstrlenA$filt$0"}

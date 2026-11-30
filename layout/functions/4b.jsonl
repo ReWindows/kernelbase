@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":492004,"/size":48,"@id":"?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23392,"/size":204,"@id":"AppXGetDevelopmentMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389548,"/size":200,"@id":"BasepGetFileNameInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930176,"/size":20,"@id":"CoreUICreateDuplicateWindowFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924448,"/size":20,"@id":"CoreUICreateDuplicateWindowFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":771032,"/size":136,"@id":"DestroyCodePageHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48112,"/size":96,"@id":"GetConsoleScreenBufferInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930624,"/size":16,"@id":"GetCustomAccentPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930576,"/size":16,"@id":"GetCustomAccentPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769836,"/size":344,"@id":"GetMacCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451664,"/size":80,"@id":"GetVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527504,"/size":80,"@id":"GetWindowsDirectoryA"}
@@ -21,7 +21,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":460992,"/size":272,"@id":"SHRegQueryInfoUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470368,"/size":112,"@id":"SetProcessShutdownParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726288,"/size":112,"@id":"StrCSpnIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":932144,"/size":16,"@id":"WTSFreeMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":932128,"/size":16,"@id":"WTSFreeMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559456,"/size":16,"@id":"__guard_ss_verify_sp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556470,"/size":134,"@id":"__imp_load_AppxValidatePackages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555699,"/size":12,"@id":"__imp_load_TermsrvCreateRegEntry"}

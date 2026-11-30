@@ -2,13 +2,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":847900,"/size":452,"@id":"?CreateRepositoryKey@AppXMiniRepository@@CAJPEAXPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206936,"/size":48,"@id":"?FirstLiveSegment@@YAPEAGPEAGPEAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823352,"/size":284,"@id":"?FixRoamingTimestamps@RoamingTimestampFixer@@SAJPEAXAEBU_FILETIME@@11@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523680,"/size":6,"@id":"?LsaOfflineOpenPolicyExternal@@YAJPEAG000PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523744,"/size":6,"@id":"?LsaOfflineOpenPolicyExternal@@YAJPEAG000PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120156,"/size":66,"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBGAEBUCOMMON_STRING@2@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132228,"/size":68,"@id":"?Verify@_ALTERNATE_PATH@DependencyMiniRepository@ARI@@QEBAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322272,"/size":276,"@id":"CreateEventA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524512,"/size":6,"@id":"CurrentDateTimeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524544,"/size":6,"@id":"CurrentDateTimeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405088,"/size":92,"@id":"DelayLoadFailureHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923424,"/size":15,"@id":"ElfRegisterEventSourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923392,"/size":15,"@id":"ElfRegisterEventSourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757104,"/size":96,"@id":"EnumDateFormatsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566749,"/size":34,"@id":"GetFileVersionInfoByHandle$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":859248,"/size":96,"@id":"PcwSetCounterSetSecurity"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":262124,"/size":276,"@id":"RTL_TZItoTZI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796288,"/size":48,"@id":"ReadConsoleOutputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301168,"/size":4784,"@id":"ReplaceFileExInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524048,"/size":4,"@id":"Shell_MergeMenus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524080,"/size":4,"@id":"Shell_MergeMenus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169120,"/size":288,"@id":"SpecialMBToWC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147872,"/size":128,"@id":"StrChrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551276,"/size":12,"@id":"__imp_load_ResourceManagerQueueGetString"}

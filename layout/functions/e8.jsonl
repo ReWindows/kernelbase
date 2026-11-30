@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":886416,"/size":224,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534688,"/size":208,"@id":"BasePrepareReasonContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313368,"/size":1216,"@id":"BasepCopyEncryptionIfNeeded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524128,"/size":6,"@id":"EaCreateAggregatedEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524144,"/size":6,"@id":"EaCreateAggregatedEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176248,"/size":56,"@id":"FindLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468192,"/size":84,"@id":"GetFileMUIPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463792,"/size":48,"@id":"GetProductInfo"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":421568,"/size":64,"@id":"IdnToAscii"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566980,"/size":32,"@id":"LocalUnlock$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":828568,"/size":235,"@id":"LogRuntimeCreatePackageFamilyRegistryError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929008,"/size":17,"@id":"PSPropertyBag_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929024,"/size":17,"@id":"PSPropertyBag_ReadStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476288,"/size":112,"@id":"PathCchStripPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706064,"/size":64,"@id":"RefreshPolicyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547648,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}

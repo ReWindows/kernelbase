@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":103032,"/size":263,"@id":"?ValidateSettingNodes@StateAtom@@QEBAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415728,"/size":36,"@id":"AddAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357636,"/size":48,"@id":"CallNamedDateTimeEnumProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924480,"/size":30,"@id":"CryptHashCertificate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924512,"/size":30,"@id":"CryptHashCertificate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28896,"/size":240,"@id":"CtrlRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125712,"/size":336,"@id":"ExtensionProgIdExists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":906704,"/size":112,"@id":"FatalAppExitA"}
@@ -15,8 +15,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":516656,"/size":84,"@id":"LocalOpenCurrentConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":926800,"/size":46,"@id":"NetpCreateProvisioningPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532544,"/size":32,"@id":"ReadConsoleInputW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928608,"/size":16,"@id":"SHGetFolderPathW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524864,"/size":11,"@id":"SampLogPrint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928640,"/size":16,"@id":"SHGetFolderPathW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524912,"/size":11,"@id":"SampLogPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372560,"/size":208,"@id":"SetEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555530,"/size":133,"@id":"__imp_load_BasepNotifyLoadStringResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553824,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554016,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}

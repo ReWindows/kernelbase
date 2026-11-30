@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":858560,"/size":96,"@id":"PcwCreateNotifier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50440,"/size":252,"@id":"RegKrnInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486528,"/size":112,"@id":"SetXStateFeaturesMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":931328,"/size":15,"@id":"WerUIPromptUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931392,"/size":15,"@id":"WerUIPromptUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556006,"/size":12,"@id":"__imp_load_BasepAppXExtension"}

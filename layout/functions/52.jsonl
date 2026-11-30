@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":527340,"/size":52,"@id":"McGenEventUnregister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":801648,"/size":176,"@id":"PathIsLFNFileSpecW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473744,"/size":32,"@id":"PsmIsDynamicKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928624,"/size":30,"@id":"SHGetSetSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928656,"/size":30,"@id":"SHGetSetSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164704,"/size":64,"@id":"SetThreadLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550595,"/size":12,"@id":"__imp_load_QuirkIsEnabledForProcessWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554800,"/size":32,"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554816,"/size":32,"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW"}

@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":248272,"/size":376,"@id":"ReadFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380992,"/size":128,"@id":"SetConsoleInputExeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":880096,"/size":56,"@id":"SetPrivateObjectSecurityEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":932160,"/size":32,"@id":"WTSCreateListenerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":932144,"/size":32,"@id":"WTSCreateListenerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":874544,"/size":381,"@id":"WerpRegisterDumpCollection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":874972,"/size":544,"@id":"WerpRegisterMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549094,"/size":12,"@id":"__imp_load_RemoteRegEnumKeyWrapper"}

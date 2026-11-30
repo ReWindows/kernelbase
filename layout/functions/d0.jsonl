@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":918108,"/size":528,"@id":"BaseSetDnsName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450016,"/size":64,"@id":"GetSecurityDescriptorOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261520,"/size":32,"@id":"LoadStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523760,"/size":16,"@id":"LocalOpenDynData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523808,"/size":16,"@id":"LocalOpenDynData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412112,"/size":192,"@id":"OpenSemaphoreW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86560,"/size":112,"@id":"OpenStateExplicit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749616,"/size":688,"@id":"ReplaceSeparators"}
 {"/cfg_edges":[],"/instructions":[],"/rva":819072,"/size":184,"@id":"RtlStringExHandleOtherFlagsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475472,"/size":532,"@id":"TelpReadMdmSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923792,"/size":31,"@id":"TraceMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923760,"/size":31,"@id":"TraceMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202880,"/size":240,"@id":"UrlUnescapeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551119,"/size":12,"@id":"__imp_load_AddRefActCtxWorker"}

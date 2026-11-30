@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215760,"/size":80,"@id":"StrCmpNICW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65280,"/size":48,"@id":"VirtualAllocEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553203,"/size":13,"@id":"__imp_load_EfsClientFreeProtectorList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554672,"/size":32,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerDeriveSidFromMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554688,"/size":32,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerDeriveSidFromMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525168,"/size":15,"@id":"htons"}

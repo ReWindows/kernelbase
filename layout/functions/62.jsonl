@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":52620,"/size":156,"@id":"InitExeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495776,"/size":544,"@id":"IsWellKnownSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":829472,"/size":193,"@id":"LogRuntimePackageFamilyRegistryCorruptCannotRepair"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522832,"/size":31,"@id":"LsFetchAppendToCurrentSubline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522864,"/size":31,"@id":"LsFetchAppendToCurrentSubline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360656,"/size":160,"@id":"MulDiv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":793872,"/size":446,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525200,"/size":44,"@id":"PathAddBackslashA"}

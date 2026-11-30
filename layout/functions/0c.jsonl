@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":845584,"/size":100,"@id":"?Push@FindDataStack@@QEAAJPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294160,"/size":687,"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":924800,"/size":32,"@id":"CreateTouchTooltip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524784,"/size":9,"@id":"IsDialUpConnection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524800,"/size":9,"@id":"IsDialUpConnection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":864360,"/size":692,"@id":"PerfpEnumerateInstances"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233488,"/size":880,"@id":"RegQueryInfoKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424576,"/size":640,"@id":"UpdateProcThreadAttribute"}
