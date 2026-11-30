@@ -3,30 +3,30 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190472,"/size":284,"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191420,"/size":40,"@id":"?CountSlashes@@YAKPEAPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121496,"/size":32,"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1160328,"/size":1052,"@id":"?Open@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1127712,"/size":212,"@id":"?OpenAppxKey@StateChangeNotification@@CAJPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1160344,"/size":1052,"@id":"?Open@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1127728,"/size":212,"@id":"?OpenAppxKey@StateChangeNotification@@CAJPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1489408,"/size":16,"@id":"?TpmCertGetEkCertFromWeb@@YAJIPEAEI0PEAIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1200888,"/size":332,"@id":"?UpdateStatusForUserInAppxMiniRepository@Internal@ARI@@YAJPEAXPEBGII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1280892,"/size":104,"@id":"?_Change_array@?$vector@UTestIdentifier@details@tip@@U?$allocator@UTestIdentifier@details@tip@@@details_abi@3@@std@@AEAAXQEAUTestIdentifier@details@tip@@_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1200904,"/size":332,"@id":"?UpdateStatusForUserInAppxMiniRepository@Internal@ARI@@YAJPEAXPEBGII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1280908,"/size":104,"@id":"?_Change_array@?$vector@UTestIdentifier@details@tip@@U?$allocator@UTestIdentifier@details@tip@@@details_abi@3@@std@@AEAAXQEAUTestIdentifier@details@tip@@_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1488016,"/size":7,"@id":"AccountsMgmtGetNotifications"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1366896,"/size":29,"@id":"AuthzFreeContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1381296,"/size":29,"@id":"CertDuplicateCTLContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1382624,"/size":29,"@id":"CertIsStrongHashToSign"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1351952,"/size":32,"@id":"CheckForHiberboot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1351968,"/size":32,"@id":"CheckForHiberboot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1378144,"/size":7,"@id":"CoAllowSetForegroundWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1442944,"/size":7,"@id":"ConvertINetUnicodeToMultiByte"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767568,"/size":7,"@id":"CreateCrossfadeEffectFactory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1268552,"/size":36,"@id":"CtrlRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767584,"/size":7,"@id":"CreateCrossfadeEffectFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1268568,"/size":36,"@id":"CtrlRoutine$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593488,"/size":7,"@id":"Dot3QueryPlapCredentials"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1407856,"/size":7,"@id":"DusmGetAttributedNetworkUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1408128,"/size":7,"@id":"DwmpOpenGraphicsStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1372448,"/size":7,"@id":"EnrollCreateEphemeralSignerCert"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1301888,"/size":112,"@id":"EnterSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1301904,"/size":112,"@id":"EnterSynchronizationBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242320,"/size":900,"@id":"FindStringOrdinal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":974512,"/size":80,"@id":"ForceSyncFgPolicyInternal#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1177488,"/size":1552,"@id":"GetExtensionApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":974528,"/size":80,"@id":"ForceSyncFgPolicyInternal#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1177504,"/size":1552,"@id":"GetExtensionApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281928,"/size":136,"@id":"GetHashNodeIfNamedLocaleExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1118448,"/size":176,"@id":"GetRoamingLastObservedChangeTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1118464,"/size":176,"@id":"GetRoamingLastObservedChangeTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1412464,"/size":7,"@id":"GetStorageExecutionInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37360,"/size":632,"@id":"GetTempPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484800,"/size":32,"@id":"HeapLock"}
@@ -46,7 +46,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":649056,"/size":7,"@id":"SaslIdentifyPackageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1407152,"/size":29,"@id":"SetAtlasingHints"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659280,"/size":7,"@id":"SleepstudyHelperDestroyLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1348524,"/size":64,"@id":"StringStartsWith"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1348540,"/size":64,"@id":"StringStartsWith"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657264,"/size":7,"@id":"SysNotifyStartServer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655616,"/size":7,"@id":"UpdateWallpaperTransition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":677504,"/size":7,"@id":"WFDSvcLowPrivPublishServiceInt"}
@@ -58,7 +58,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173380,"/size":272,"@id":"_ParseSourceString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":723985,"/size":18,"@id":"__imp_load_QueryActCtxWWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597536,"/size":7,"@id":"`anonymous namespace'::LCIEGetMarshalSizeMaxOtherProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1203408,"/size":111,"@id":"`anonymous namespace'::Remover::DeleteDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1203424,"/size":111,"@id":"`anonymous namespace'::Remover::DeleteDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1539248,"/size":29,"@id":"gethostbyname"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672448,"/size":7,"@id":"midiOutClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675312,"/size":16,"@id":"sqlite3_result_error_code"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":424152,"/size":71,"@id":"?GetHivePath@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479664,"/size":58,"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659984,"/size":16,"@id":"?GetProcessUrlActionEx2Private@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@KPEAEK2KK_KPEAKK4@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1163484,"/size":1052,"@id":"?Open@Protocol_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1163500,"/size":1052,"@id":"?Open@Protocol_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79560,"/size":223,"@id":"?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12816,"/size":208,"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1448032,"/size":17,"@id":"ASN1ztcharstring_free"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":581536,"/size":7,"@id":"BCryptDecrypt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1430656,"/size":29,"@id":"BeginDeferWindowPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579184,"/size":7,"@id":"CM_Set_Class_Registry_PropertyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061500,"/size":68,"@id":"CheckAndGetTheString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061516,"/size":68,"@id":"CheckAndGetTheString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1409248,"/size":32,"@id":"CreateDXGIFactory2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1519888,"/size":11,"@id":"CreateNetworkAdapterFromGuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1491136,"/size":11,"@id":"CreateStoreManager"}
@@ -30,11 +30,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1417264,"/size":29,"@id":"FwIPV4RangeContainsMulticast"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1428976,"/size":29,"@id":"GdiAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1433664,"/size":21,"@id":"GdipCreateFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1262560,"/size":192,"@id":"GetConsoleCommandHistoryInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1262576,"/size":192,"@id":"GetConsoleCommandHistoryInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383904,"/size":176,"@id":"GetDeviceDriverBaseNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1357344,"/size":29,"@id":"GetFileSecurityA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1148864,"/size":112,"@id":"GetResolvedPackageFullNameForPackageDependency"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1358304,"/size":31,"@id":"GetTraceLoggerHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1357360,"/size":29,"@id":"GetFileSecurityA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1148880,"/size":112,"@id":"GetResolvedPackageFullNameForPackageDependency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1358320,"/size":31,"@id":"GetTraceLoggerHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605808,"/size":7,"@id":"HidP_GetUsageValueArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606640,"/size":7,"@id":"HttpWaitForDemandStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610240,"/size":7,"@id":"IEGetSignatureInfo"}
@@ -49,10 +49,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":157656,"/size":152,"@id":"MakeLocHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1431424,"/size":29,"@id":"MoveToEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622880,"/size":7,"@id":"MprAdminInterfaceGetCredentials"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1076968,"/size":112,"@id":"NlsClearAndSpinCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1076984,"/size":112,"@id":"NlsClearAndSpinCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1460288,"/size":11,"@id":"PSCreateMultiplexPropertyStore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1096000,"/size":16,"@id":"PathMatchSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1240384,"/size":96,"@id":"PcwClearCounterSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1096016,"/size":16,"@id":"PathMatchSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1240400,"/size":96,"@id":"PcwClearCounterSetSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621824,"/size":16,"@id":"PersistentRegPathSetString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1462064,"/size":11,"@id":"PropVariantGetDoubleElem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1467184,"/size":16,"@id":"RIL_SendMsgAck_V1"}

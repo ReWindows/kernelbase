@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":97064,"/size":40,"@id":"?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660112,"/size":16,"@id":"?GetZoneAgnosticSecurityIdFromUri@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@PEAEPEAK_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1491664,"/size":16,"@id":"?LoadJsonFromFile@@YAJPEBGPEAPEAUIJsonValue@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1123260,"/size":224,"@id":"?LogReadSettingError@Logging@@SAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1123276,"/size":224,"@id":"?LogReadSettingError@Logging@@SAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602256,"/size":7,"@id":"?NcaEngineOpen@@YAKPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447460,"/size":44,"@id":"?Provider@TestInProductionTelemetry@details@tip@@SAQEBU_tlgProvider_t@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46876,"/size":144,"@id":"?WerpHeapGetBlockFromFreeList@@YAPEAU_WER_HEAP_BLOCK_HEADER@@PEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
@@ -35,12 +35,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1458912,"/size":20,"@id":"InitPropVariantFromDateVector"}
 {"/cfg_edges":[],"/instructions":[],"/rva":599152,"/size":7,"@id":"JetCreateIndex3W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585056,"/size":16,"@id":"JsCreateNamedFunction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769952,"/size":34,"@id":"LocalFree$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769968,"/size":34,"@id":"LocalFree$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":626528,"/size":7,"@id":"LsdnSubmitSublines"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625392,"/size":7,"@id":"MsiRecordGetStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633776,"/size":7,"@id":"NtdsInstall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317440,"/size":192,"@id":"PathCchRemoveFileSpec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1096016,"/size":48,"@id":"PathMatchSpecExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1096032,"/size":48,"@id":"PathMatchSpecExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638144,"/size":7,"@id":"RasGetNapStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1527584,"/size":29,"@id":"ReadGuidsForConnectedNetworks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639824,"/size":7,"@id":"RegWinStationQuerySecurityW"}
@@ -49,8 +49,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1480736,"/size":7,"@id":"SHCreateStreamOnFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1478064,"/size":7,"@id":"SHGetPathFromIDListAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655264,"/size":4,"@id":"SHStartNetConnectionDialogW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1096848,"/size":144,"@id":"SHTruncateString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1327248,"/size":272,"@id":"SetComputerNameEx2W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1096864,"/size":144,"@id":"SHTruncateString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1327264,"/size":272,"@id":"SetComputerNameEx2W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1474208,"/size":29,"@id":"SetupSetDirectoryIdW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591168,"/size":7,"@id":"Socket_SetMulticastInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1487808,"/size":16,"@id":"SrpGetEnterpriseIds"}
@@ -58,7 +58,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":666480,"/size":7,"@id":"WebSetHttpRequestOption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666864,"/size":7,"@id":"WsCreateChannel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1398352,"/size":16,"@id":"_DismRevertPendingActions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1090160,"/size":20,"@id":"_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1090176,"/size":20,"@id":"_exit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729600,"/size":32,"@id":"api_ms_win_shell_shellfolders_l1_1_0_PathCleanupSpec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681232,"/size":4,"@id":"inet_ntoa"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675840,"/size":16,"@id":"sqlite3_table_column_metadata"}

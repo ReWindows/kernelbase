@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1124768,"/size":280,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U1@U1@U?$_tlgWrapSz@G@@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@33AEBU?$_tlgWrapSz@G@@5@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1124784,"/size":280,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U1@U1@U?$_tlgWrapSz@G@@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@33AEBU?$_tlgWrapSz@G@@5@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99212,"/size":632,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U?$_tlgWrapperByRef@$0BA@@@U2@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByVal@$01@@U3@U2@U3@U2@U3@U6@U2@U2@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@4AEBU?$_tlgWrapperByRef@$0BA@@@4AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByVal@$01@@5454584444@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54508,"/size":790,"@id":"?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1465264,"/size":16,"@id":"?PAL_ServiceFreeTransientObjectSecurityAttribute@Nfp@@YAJPEAPEAU_SECURITY_ATTRIBUTES@@@Z"}
@@ -34,7 +34,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1387904,"/size":48,"@id":"NgcAddPrebootProtector"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1453520,"/size":7,"@id":"OleCreatePropertyFrameIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636352,"/size":7,"@id":"OleUIChangeIconW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1096352,"/size":144,"@id":"PathRemoveBlanksA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1096368,"/size":144,"@id":"PathRemoveBlanksA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1491088,"/size":7,"@id":"Pdcv2ActivationClientRenewActivation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648992,"/size":7,"@id":"QuerySecurityPackageInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337284,"/size":228,"@id":"QueryValueInternalA"}
@@ -45,7 +45,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1484368,"/size":29,"@id":"SpFileQueueDelete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1487072,"/size":29,"@id":"SqmGetEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191760,"/size":84,"@id":"StrCmpICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1016608,"/size":368,"@id":"UrlEscapeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1016624,"/size":368,"@id":"UrlEscapeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622528,"/size":7,"@id":"WNetUseConnectionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678656,"/size":7,"@id":"WlanSaveTemporaryProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681760,"/size":7,"@id":"Wwan2QueryDeviceServiceSupportedCommands"}

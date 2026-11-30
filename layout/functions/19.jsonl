@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":659712,"/size":16,"@id":"?CreateBrowserEmulationFilter@@YAJHPEAPEAUIBrowserEmulationFilter@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39876,"/size":96,"@id":"?IsProtectedProcess@@YAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187112,"/size":56,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1278404,"/size":1056,"@id":"?ReportAggregateResults@TipTelemetryReporter@details@tip@@SA_NAEBV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1278420,"/size":1056,"@id":"?ReportAggregateResults@TipTelemetryReporter@details@tip@@SA_NAEBV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69136,"/size":137,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1537008,"/size":32,"@id":"?WldpQueryPolicySettingEnabled@@YAJW4WLDP_POLICY_SETTING@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1445568,"/size":29,"@id":"ASN1BEREncOpenType"}
@@ -31,8 +31,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":612768,"/size":7,"@id":"GetIfTable2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612976,"/size":7,"@id":"GetIpNetEntry2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586736,"/size":4,"@id":"GetOpenFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1102416,"/size":352,"@id":"GetRegistryExtensionFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1317200,"/size":96,"@id":"GetThreadIdealProcessorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1102432,"/size":352,"@id":"GetRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1317216,"/size":96,"@id":"GetThreadIdealProcessorEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1523616,"/size":29,"@id":"GetUrlCacheEntryInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634864,"/size":4,"@id":"HPALETTE_UserSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1435088,"/size":29,"@id":"HidD_FreePreparsedData"}
@@ -48,7 +48,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":619072,"/size":16,"@id":"MFCreateMediaType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676704,"/size":7,"@id":"MSMSecSanitizeAuthCipherList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641872,"/size":7,"@id":"MesEncodeFixedBufferHandleCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069536,"/size":372,"@id":"NlsPadInt64ToUnicodeStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069552,"/size":372,"@id":"NlsPadInt64ToUnicodeStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640160,"/size":4,"@id":"NormUpdateStats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673072,"/size":7,"@id":"NsiRpcDeregisterChangeNotificationEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637200,"/size":16,"@id":"PdhGetRawCounterValue"}
@@ -63,14 +63,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":662816,"/size":7,"@id":"ScriptShape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1488320,"/size":16,"@id":"SebQueryEventPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1488416,"/size":16,"@id":"SebSignalLevelEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1009216,"/size":200,"@id":"SetFileAttributesFromAppW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1009232,"/size":200,"@id":"SetFileAttributesFromAppW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442592,"/size":176,"@id":"SetFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1450832,"/size":7,"@id":"SetInteractionConfigurationInteractionContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1470128,"/size":29,"@id":"SetupDiDestroyClassImageList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1472672,"/size":32,"@id":"SetupGetFileCompressionInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428880,"/size":96,"@id":"StrChrIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657280,"/size":7,"@id":"SysNotifyStopServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1251324,"/size":344,"@id":"TelpReadEnterpriseGovSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1251340,"/size":344,"@id":"TelpReadEnterpriseGovSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658800,"/size":7,"@id":"UiaGetReservedMixedAttributeValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1519536,"/size":7,"@id":"WinBioSetCredential"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668800,"/size":7,"@id":"WsSetOutput"}

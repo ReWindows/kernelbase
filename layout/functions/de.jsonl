@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1150828,"/size":100,"@id":"??1AppUriHandler_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1198464,"/size":124,"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1150844,"/size":100,"@id":"??1AppUriHandler_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1198480,"/size":124,"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1491472,"/size":16,"@id":"?GetEnterprisePolicyName@@YAJW4tagEnterprisePolicy@@PEAPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1021516,"/size":120,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1021532,"/size":120,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1447584,"/size":17,"@id":"ASN1objectidentifier_free"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436992,"/size":112,"@id":"AppPolicyGetThreadInitializationType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1493792,"/size":29,"@id":"AppendMenuW"}
@@ -15,10 +15,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1400896,"/size":29,"@id":"DnsWriteQuestionToBuffer_UTF8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1497968,"/size":29,"@id":"EnumThreadWindows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1422208,"/size":48,"@id":"FaxGetMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1062752,"/size":180,"@id":"FindCurrencyLocaleHashNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1062768,"/size":180,"@id":"FindCurrencyLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604784,"/size":7,"@id":"GdipSetClipRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630464,"/size":4,"@id":"GetConfigDsName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1262752,"/size":16,"@id":"GetConsoleCommandHistoryLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1262768,"/size":16,"@id":"GetConsoleCommandHistoryLengthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1474704,"/size":32,"@id":"GetCurrentWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":613152,"/size":7,"@id":"GetNetworkConnectivityHintForInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658176,"/size":7,"@id":"GetOtlFeatureDefs"}
@@ -49,10 +49,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":655472,"/size":5,"@id":"ShellMessageBoxW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1487120,"/size":37,"@id":"SqmGetFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657808,"/size":16,"@id":"Tbsi_Get_OwnerAuth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1363280,"/size":32,"@id":"TraceMessageVa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1363296,"/size":32,"@id":"TraceMessageVa"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1404960,"/size":48,"@id":"UnicodeToMultiByte"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672224,"/size":7,"@id":"UrlCacheRetrieveEntryFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1015392,"/size":64,"@id":"UrlCombineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1015408,"/size":64,"@id":"UrlCombineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663536,"/size":7,"@id":"VaultGetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1540752,"/size":21,"@id":"WSDGenerateFaultEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665152,"/size":7,"@id":"WcmSetProxyInformation"}

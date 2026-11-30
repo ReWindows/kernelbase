@@ -14,15 +14,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1419472,"/size":48,"@id":"FaxAccessCheckEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1366544,"/size":7,"@id":"GenerateBytecodeForPackagesImplementation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179152,"/size":60,"@id":"GetFullPathNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":974768,"/size":128,"@id":"GetGPOListInternalA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":974784,"/size":128,"@id":"GetGPOListInternalA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515284,"/size":232,"@id":"GetMunResourceModuleForEnumIfExist"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1184768,"/size":80,"@id":"GetPackageResourcesContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1184784,"/size":80,"@id":"GetPackageResourcesContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71680,"/size":36,"@id":"GetPackageStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635216,"/size":4,"@id":"HMENU_UserFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640992,"/size":16,"@id":"HamTerminateSelfOnProcessExit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605792,"/size":7,"@id":"HidP_GetUsageValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1441136,"/size":32,"@id":"InitializeIpForwardEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1302000,"/size":80,"@id":"InitializeSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1302016,"/size":80,"@id":"InitializeSynchronizationBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1528448,"/size":16,"@id":"IpcfOpenFileOnHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1528480,"/size":16,"@id":"IpcfReadFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660592,"/size":7,"@id":"IsDomainSandboxNeutral"}
@@ -33,7 +33,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":625280,"/size":4,"@id":"MsiMessageBoxW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74784,"/size":96,"@id":"OpenStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1461216,"/size":32,"@id":"PSPropertyBag_ReadDWORD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1097744,"/size":96,"@id":"PathFindNextComponentA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1097760,"/size":96,"@id":"PathFindNextComponentA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702304,"/size":80,"@id":"PcwDisconnectCounterSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637360,"/size":4,"@id":"PhoneFreeCallInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580000,"/size":7,"@id":"PowerSettingAccessCheck"}
@@ -46,7 +46,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":647536,"/size":4,"@id":"SamIIsAttributeProtected"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646096,"/size":4,"@id":"SampGetDomainSidFromIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367632,"/size":224,"@id":"SetThreadInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1088304,"/size":56,"@id":"SetThreadpoolStackInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1088320,"/size":56,"@id":"SetThreadpoolStackInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1510752,"/size":29,"@id":"TrackPopupMenuEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1483392,"/size":22,"@id":"UrlCombineA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1537360,"/size":32,"@id":"WmiSetSingleItemW"}

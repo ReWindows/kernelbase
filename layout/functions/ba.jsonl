@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1115824,"/size":88,"@id":"?Close@StateLock@@SAJPEAU_HSTATE_LOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1115840,"/size":88,"@id":"?Close@StateLock@@SAJPEAU_HSTATE_LOCK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589984,"/size":16,"@id":"?FindDiscoveryServiceAsync@@YAJPEAXPEBGP6AX0J1H@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69280,"/size":194,"@id":"?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746832,"/size":88,"@id":"?wil_details_FlushFeatureUsageCache@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509488,"/size":108,"@id":"AppContainerDeriveSidFromMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47920,"/size":12,"@id":"AppContainerFreeMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534260,"/size":204,"@id":"BasepProcessNameGrafting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1296992,"/size":32,"@id":"BasepUnicodeStringToOemSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1297008,"/size":32,"@id":"BasepUnicodeStringToOemSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582288,"/size":7,"@id":"BrCheckCallerCapabilities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584336,"/size":7,"@id":"CM_Get_Device_Interface_Property_Keys_ExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1375520,"/size":29,"@id":"ClusterRegDeleteValue"}
@@ -19,9 +19,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1396864,"/size":29,"@id":"DevObjRestartDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633664,"/size":7,"@id":"DsWriteAccountSpnA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376592,"/size":208,"@id":"DuplicateTokenEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1349712,"/size":7,"@id":"EditConditionalAceClaims"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1349728,"/size":7,"@id":"EditConditionalAceClaims"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598400,"/size":4,"@id":"EfsDetail"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780642,"/size":167,"@id":"EnumResourceLanguagesInternal$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780658,"/size":167,"@id":"EnumResourceLanguagesInternal$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601872,"/size":7,"@id":"FWEnumDynamicKeywordAddressesByType0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1512352,"/size":29,"@id":"FileTimeToTzSpecificVariantTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1522720,"/size":29,"@id":"FtpFindFirstFileA"}
@@ -29,9 +29,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1416288,"/size":17,"@id":"FwInitializeHashContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602912,"/size":7,"@id":"FwpmFilterEnum0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1406624,"/size":29,"@id":"GetGadgetSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1118000,"/size":224,"@id":"GetHivePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1118016,"/size":224,"@id":"GetHivePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398912,"/size":96,"@id":"GetNamedPipeClientComputerNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1184848,"/size":48,"@id":"GetPackageSecurityContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1184864,"/size":48,"@id":"GetPackageSecurityContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1501664,"/size":29,"@id":"GetPointerProprietaryId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466288,"/size":64,"@id":"GetProcessIdOfThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1514576,"/size":7,"@id":"GetThemeTimingFunction"}
@@ -56,7 +56,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":655888,"/size":7,"@id":"ParseURLW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671968,"/size":7,"@id":"ParseX509EncodedCertificateForListBoxEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654224,"/size":32,"@id":"PathSeperateArgs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1248032,"/size":304,"@id":"PerfpReadNotificationData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1248048,"/size":304,"@id":"PerfpReadNotificationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445568,"/size":120,"@id":"QueryProcessCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1475120,"/size":32,"@id":"RegisterScaleChangeNotificationsForWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649888,"/size":7,"@id":"RtlCreateFilteringMicrodomWriter"}
@@ -68,7 +68,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":630704,"/size":7,"@id":"SampComputeGroupType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646928,"/size":7,"@id":"SampSetFixedAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648432,"/size":7,"@id":"SceSvcConvertTextToSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1270080,"/size":48,"@id":"SetConsoleDisplayMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1270096,"/size":48,"@id":"SetConsoleDisplayMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1407200,"/size":29,"@id":"SetGadgetBufferInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1470656,"/size":29,"@id":"SetupDiGetClassPropertyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1486000,"/size":29,"@id":"SpInfLocateLine"}

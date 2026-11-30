@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1114300,"/size":261,"@id":"<lambda_ace81162fb689c2702d826dab9c68bd9>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1114316,"/size":261,"@id":"<lambda_ace81162fb689c2702d826dab9c68bd9>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123512,"/size":208,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146484,"/size":92,"@id":"??$_Erase_tree@U?$allocator@U?$_Tree_node@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@PEAX@std@@@details_abi@tip@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@std@@@std@@QEAAXAEAU?$allocator@U?$_Tree_node@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@PEAX@std@@@details_abi@tip@@PEAU?$_Tree_node@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@PEAX@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1370256,"/size":16,"@id":"?CDPCreateResource@@YAJPEAD00PEAPEADGPEAPEAPEAX@Z"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1398528,"/size":7,"@id":"BinaryToHexString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587600,"/size":7,"@id":"CDLocateCSystem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584880,"/size":7,"@id":"CM_Set_Device_Interface_Property_ExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1117200,"/size":224,"@id":"CloseStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1117216,"/size":224,"@id":"CloseStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659552,"/size":7,"@id":"CoInternetApproveExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1492800,"/size":7,"@id":"CopyBindInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588048,"/size":7,"@id":"CryptXmlSetHMACSecret"}
@@ -20,12 +20,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":631488,"/size":4,"@id":"DoLogOverride"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1402064,"/size":29,"@id":"DriverPackageEnumRegKeysW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1497824,"/size":29,"@id":"EnumDisplaySettingsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1288116,"/size":3744,"@id":"EnumResourceTypesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1288132,"/size":3744,"@id":"EnumResourceTypesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1417840,"/size":7,"@id":"FWResolveGPONames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604256,"/size":7,"@id":"GdipGetPathGradientPresetBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590080,"/size":16,"@id":"GetDatabaseManagerInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684720,"/size":160,"@id":"GetFileVersionInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1322208,"/size":224,"@id":"GetProcessDefaultCpuSetMasks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1322224,"/size":224,"@id":"GetProcessDefaultCpuSetMasks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606288,"/size":7,"@id":"HttpFindUrlGroupId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611216,"/size":4,"@id":"ImageGetCertificateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586160,"/size":4,"@id":"ImageList_DrawEx"}
@@ -38,7 +38,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":639968,"/size":4,"@id":"MSResamplerxCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408048,"/size":64,"@id":"MoveFileWithProgressW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1461680,"/size":7,"@id":"PSPropertyBag_WriteGUID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1096592,"/size":48,"@id":"PathUnExpandEnvStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1096608,"/size":48,"@id":"PathUnExpandEnvStringsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1463312,"/size":15,"@id":"PropVariantToUInt16VectorAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1449344,"/size":21,"@id":"RatingCheckUserAccessW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639520,"/size":7,"@id":"RegIsSrcAcceptingConnections"}

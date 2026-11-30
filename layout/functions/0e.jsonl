@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1151976,"/size":360,"@id":"?CheckIfExtensionExistsForUser@@YAJAEAVManager_NoThrow@Cache@StateRepository@@_JPEAXAEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1151992,"/size":360,"@id":"?CheckIfExtensionExistsForUser@@YAJAEAVManager_NoThrow@Cache@StateRepository@@_JPEAXAEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1405808,"/size":48,"@id":"?DrawGadgetTree@@YAHPEAUHGADGET__@@PEAUHDC__@@PEBUtagRECT@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107124,"/size":342,"@id":"?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659856,"/size":16,"@id":"?GetActiveXCompatFlags@@YAJPEAUIUri@@PEAHPEAU_GUID@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1184040,"/size":120,"@id":"?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1184056,"/size":120,"@id":"?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13860,"/size":136,"@id":"?LastLiveSegment@@YAPEAGPEAGKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1367904,"/size":29,"@id":"AuthzUnregisterSecurityEventSource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581472,"/size":7,"@id":"BCryptCloseAlgorithmProvider"}
@@ -26,7 +26,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1452880,"/size":7,"@id":"OleSave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655920,"/size":4,"@id":"PathAddExtensionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428080,"/size":92,"@id":"PerfpCompareInstances"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1246360,"/size":212,"@id":"PerfpFreeQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1246376,"/size":212,"@id":"PerfpFreeQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1431856,"/size":29,"@id":"Polygon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1469264,"/size":7,"@id":"ReconstructWindowsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277776,"/size":64,"@id":"ReleaseMutex"}

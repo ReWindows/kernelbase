@@ -5,16 +5,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":469912,"/size":121,"@id":"?GetCurrentGlobalizationResourceIndex@ProcessPackageGraphEntry@ARI@@QEBAJPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117248,"/size":48,"@id":"?GetPublisher@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386368,"/size":359,"@id":"?MapDayMonthToDword@@YAKPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1146316,"/size":52,"@id":"?MemFree@?$ArrayOperations@VTransientContext@PackageDependency@ARI@@V123@@Common@@SAXPEAPEAVTransientContext@PackageDependency@ARI@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1207460,"/size":228,"@id":"?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1129808,"/size":100,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KQEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1146332,"/size":52,"@id":"?MemFree@?$ArrayOperations@VTransientContext@PackageDependency@ARI@@V123@@Common@@SAXPEAPEAVTransientContext@PackageDependency@ARI@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1207476,"/size":228,"@id":"?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1129824,"/size":100,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KQEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1476128,"/size":7,"@id":"AssocGetDetailsOfPropKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345540,"/size":20,"@id":"BaseRegReleaseKeySemantics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20840,"/size":608,"@id":"BasepCreateTokenFromLowboxToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1383056,"/size":29,"@id":"CertRDNValueToStrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587440,"/size":4,"@id":"CertViewPropertiesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1451072,"/size":32,"@id":"CreateNameResolutionHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1354240,"/size":29,"@id":"CredWriteA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1354256,"/size":29,"@id":"CredWriteA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1390784,"/size":29,"@id":"CryptGetHashParam#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586032,"/size":4,"@id":"CtfImeDispatchDefImeMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1427824,"/size":32,"@id":"D3DKMTQueryVidPnExclusiveOwnership"}
@@ -42,7 +42,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":658192,"/size":7,"@id":"GetOtlGlyphAlternates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1440800,"/size":29,"@id":"GetRTTAndHopCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603136,"/size":7,"@id":"IPsecSaEnum0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1364240,"/size":16,"@id":"InvCacheGetProviderMetadata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1364256,"/size":16,"@id":"InvCacheGetProviderMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616368,"/size":7,"@id":"LsaIGetTokenInformationForLocalUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619696,"/size":16,"@id":"MFDeserializeEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622800,"/size":7,"@id":"MprAdminConnectionGetInfo"}
@@ -50,7 +50,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":623200,"/size":7,"@id":"MprAdminTransportSetInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642288,"/size":4,"@id":"NdrUnmarshallBasetypeInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629216,"/size":9,"@id":"NetSetupFreeObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1176048,"/size":276,"@id":"PackageIsEffectiveSupportedUsersMultiple"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1176064,"/size":276,"@id":"PackageIsEffectiveSupportedUsersMultiple"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315920,"/size":96,"@id":"PathRemoveBackslashW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401728,"/size":160,"@id":"PerfpDereferenceInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1466848,"/size":16,"@id":"RIL_GetCallWaitingSettings"}
@@ -65,7 +65,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":581184,"/size":4,"@id":"SubscribeBatteryUpdateNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624256,"/size":11,"@id":"TF_CreateInputProcessorProfiles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1488720,"/size":7,"@id":"TetheringIsAllowed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1181920,"/size":80,"@id":"VerifyPackageFamilyNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1181936,"/size":80,"@id":"VerifyPackageFamilyNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670480,"/size":7,"@id":"VpnClientPluginUninstall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":677264,"/size":7,"@id":"WFDParseOOBBlob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680912,"/size":16,"@id":"WSCInstallProvider"}
@@ -76,7 +76,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":667056,"/size":7,"@id":"WsCreateServiceProxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682096,"/size":7,"@id":"WwanSetProfileMetaData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":727674,"/size":142,"@id":"__imp_load_GetNamedSecurityInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769133,"/size":45,"@id":"`WerpRegisterMemoryBlockInternal'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769149,"/size":45,"@id":"`WerpRegisterMemoryBlockInternal'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595984,"/size":16,"@id":"glVertexAttribPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672480,"/size":7,"@id":"midiOutShortMsg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1371216,"/size":7,"@id":"myCryptBinaryToString"}

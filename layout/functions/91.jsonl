@@ -23,13 +23,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1514496,"/size":7,"@id":"GetThemeSysFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614976,"/size":7,"@id":"I_NetGetForestTrustInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1491296,"/size":7,"@id":"InjectFirstBootRollbackKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1045520,"/size":784,"@id":"Internal_EnumSystemCodePages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1045536,"/size":784,"@id":"Internal_EnumSystemCodePages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614896,"/size":4,"@id":"IsValidLinkInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621040,"/size":16,"@id":"MFCreateSourceReaderFromMediaSource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625360,"/size":5,"@id":"MsiQueryFeatureStateW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1399696,"/size":29,"@id":"NetInfo_CopyNetworkIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1460976,"/size":20,"@id":"PSGetPropertyValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780815,"/size":174,"@id":"PrivCopyFileExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780831,"/size":174,"@id":"PrivCopyFileExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664240,"/size":7,"@id":"ProcessAdditionalAddressNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1467040,"/size":16,"@id":"RIL_ManageCalls_V3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639792,"/size":7,"@id":"RegWinStationQueryExtendedSettingsW"}
@@ -48,7 +48,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":635456,"/size":4,"@id":"StringFromGUID2#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1510704,"/size":29,"@id":"TrackPopupMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1515552,"/size":48,"@id":"VidGetProcessorTopology"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1296128,"/size":76,"@id":"VirtualUnlockEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1296144,"/size":76,"@id":"VirtualUnlockEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1538480,"/size":30,"@id":"WSARecv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1541872,"/size":29,"@id":"WTSDisconnectSession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1516976,"/size":36,"@id":"WdiGetProgress"}

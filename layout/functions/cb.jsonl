@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":632784,"/size":7,"@id":"DsBindW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1408432,"/size":7,"@id":"DwmSetIconicThumbnail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1428112,"/size":29,"@id":"Ellipse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1044576,"/size":32,"@id":"EnumSystemCodePagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044592,"/size":32,"@id":"EnumSystemCodePagesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1518400,"/size":29,"@id":"EvtNext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601824,"/size":7,"@id":"FWDeleteDynamicKeywordAddress_Int"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1422256,"/size":48,"@id":"FaxGetOutboxConfiguration"}
@@ -21,7 +21,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":603440,"/size":7,"@id":"GdipBitmapLockBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104720,"/size":272,"@id":"GetPackagedDataForFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631808,"/size":7,"@id":"GetRDNInfoExternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768657,"/size":48,"@id":"GetTempPathW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768673,"/size":48,"@id":"GetTempPathW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1514240,"/size":7,"@id":"GetThemeBackgroundContentRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1479504,"/size":7,"@id":"IConnectionPoint_InvokeWithCancel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615024,"/size":7,"@id":"I_NetLogonSamLogoff"}
@@ -37,8 +37,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1457904,"/size":7,"@id":"PolicyManager_GetPolicyBinaryGivenEnrollmentId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637760,"/size":5,"@id":"PropVariantToUInt16WithDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638496,"/size":7,"@id":"RasGetConnectionErrorStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1267184,"/size":64,"@id":"ReadConsoleOutputCharacterA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1103072,"/size":16,"@id":"RegKrnSetTermsrvRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1267200,"/size":64,"@id":"ReadConsoleOutputCharacterA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1103088,"/size":16,"@id":"RegKrnSetTermsrvRegistryExtensionFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642768,"/size":7,"@id":"RpcEpRegisterA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1475760,"/size":16,"@id":"SHManagedCreateStreamOnFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1409616,"/size":7,"@id":"ShowHTMLDialogEx"}

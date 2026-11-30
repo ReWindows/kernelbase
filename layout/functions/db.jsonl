@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":118652,"/size":331,"@id":"?GetPathValue@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAJPEBU_PACKAGE_MUTABLE_PATH@23@W4PackagePathType@@AEAIAEAPEBGAEAV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660208,"/size":16,"@id":"?GetZoneFromUrlPrivateForWebPlatform@@YAJPEAUIWebPlatformSecurityManager@@PEAUIUri@@PEAKKPEAPEAG2K2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586848,"/size":16,"@id":"?MFEnumLocalMFTRegistrations@@YAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796930,"/size":228,"@id":"?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796946,"/size":228,"@id":"?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1367328,"/size":29,"@id":"AuthzInitializeRemoteAccessCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1367376,"/size":29,"@id":"AuthzInitializeRemoteResourceManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1373600,"/size":32,"@id":"CfQueryProgress"}
@@ -25,7 +25,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1437184,"/size":32,"@id":"GetBrowserBrokerInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574000,"/size":1232,"@id":"GetComputerNameExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467280,"/size":240,"@id":"GetRegistryValueWithFallbackW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769719,"/size":32,"@id":"GetVolumeInformationByHandleW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769735,"/size":32,"@id":"GetVolumeInformationByHandleW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634800,"/size":4,"@id":"HMONITOR_UserMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583456,"/size":7,"@id":"IntPstGetCertificate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598896,"/size":7,"@id":"JetBeginSessionA"}
@@ -33,10 +33,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":614784,"/size":16,"@id":"L2GPPolicyDataRead"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618416,"/size":16,"@id":"MFCalculateBitmapImageSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1461504,"/size":32,"@id":"PSPropertyBag_ReadStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1099472,"/size":176,"@id":"PathSearchAndQualifyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775873,"/size":64,"@id":"PeekNamedPipe$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1099488,"/size":176,"@id":"PathSearchAndQualifyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775889,"/size":64,"@id":"PeekNamedPipe$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385072,"/size":48,"@id":"PulseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1005136,"/size":80,"@id":"QuirkIsEnabled2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1005152,"/size":80,"@id":"QuirkIsEnabled2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605504,"/size":4,"@id":"RefreshPolicyExInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1506976,"/size":29,"@id":"RegisterClipboardFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500568,"/size":500,"@id":"RetrieveTimeZoneInformation"}
@@ -48,11 +48,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":658256,"/size":7,"@id":"ShapingCreateFontCacheData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1487408,"/size":29,"@id":"SqmSetEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676752,"/size":4,"@id":"SsidToStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1097020,"/size":35,"@id":"StrSlash#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1097036,"/size":35,"@id":"StrSlash#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1489040,"/size":16,"@id":"TbCreateEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1476080,"/size":16,"@id":"UnregisterWindowMonitorChangeListener"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680336,"/size":10,"@id":"WMIsContentProtected"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669248,"/size":7,"@id":"WerReportAddDump"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1363840,"/size":32,"@id":"WmiQuerySingleInstanceMultipleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1363856,"/size":32,"@id":"WmiQuerySingleInstanceMultipleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595440,"/size":16,"@id":"glGetString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595536,"/size":16,"@id":"glPixelStorei"}

@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":716004,"/size":134,"@id":"?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":709756,"/size":116,"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198724,"/size":1244,"@id":"BaseDllFormatMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767168,"/size":16,"@id":"CheckHardwareRequirement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767184,"/size":16,"@id":"CheckHardwareRequirement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1372848,"/size":32,"@id":"CheckMemoryGates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407092,"/size":192,"@id":"ClosePredefinedHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1435984,"/size":16,"@id":"CoCreateUserBroker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635552,"/size":7,"@id":"CreateStdAccessibleProxyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1354096,"/size":29,"@id":"CredUnmarshalCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1354112,"/size":29,"@id":"CredUnmarshalCredentialA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593888,"/size":4,"@id":"DriverStoreRunDllW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1401536,"/size":29,"@id":"DrvSetupUninstallWuDrivers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1417904,"/size":17,"@id":"FwAppContainerChangeFree"}
@@ -39,7 +39,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":488032,"/size":276,"@id":"TZItoRTL_TZI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":677152,"/size":7,"@id":"WFDLowPrivStartUsingGroupInt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1543952,"/size":29,"@id":"WTSUnRegisterSessionNotificationEx#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781226,"/size":27,"@id":"WerpSetMaxProcessHoldMilliseconds$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781242,"/size":27,"@id":"WerpSetMaxProcessHoldMilliseconds$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669856,"/size":16,"@id":"WerpTraceImageCacheStatistics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586560,"/size":4,"@id":"_TrackMouseEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724900,"/size":18,"@id":"__imp_load_FreeGPOListInternalAWorker"}

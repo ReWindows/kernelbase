@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10596,"/size":44,"@id":"?is_match@key_cache@TipRegistryStorage@details@tip@@QEAA_NIU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":747848,"/size":128,"@id":"?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1478960,"/size":7,"@id":"AssocQueryStringByKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":986108,"/size":188,"@id":"BasepCopyIsServerSku"}
+{"/cfg_edges":[],"/instructions":[],"/rva":986124,"/size":188,"@id":"BasepCopyIsServerSku"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1493984,"/size":30,"@id":"BroadcastSystemMessageExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":651600,"/size":7,"@id":"CM_Get_DevNode_Status#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1380864,"/size":29,"@id":"CertControlStore"}
@@ -46,9 +46,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":619136,"/size":16,"@id":"MFCreateMemoryBufferFromRawBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614000,"/size":7,"@id":"NetpClearFullJoinState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640144,"/size":4,"@id":"NormSetParams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767216,"/size":7,"@id":"NotifyIfTimestampConfigChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767232,"/size":7,"@id":"NotifyIfTimestampConfigChange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636384,"/size":7,"@id":"OleUIChangeSourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1246572,"/size":632,"@id":"PerfpGetOrCreateQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1246588,"/size":632,"@id":"PerfpGetOrCreateQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1463536,"/size":7,"@id":"PropVariantToVariant#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1475040,"/size":16,"@id":"QuerySourceCreateFromKeyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638608,"/size":7,"@id":"RasGetEntryHrasconnW"}
@@ -58,7 +58,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":656144,"/size":7,"@id":"SHEnumKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645904,"/size":4,"@id":"SampFreeOemUserInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646016,"/size":4,"@id":"SampGetDnsDomainNameFromIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1264000,"/size":80,"@id":"SetConsoleTitleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1264016,"/size":80,"@id":"SetConsoleTitleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658272,"/size":7,"@id":"ShapingDrawGlyphs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658304,"/size":4,"@id":"ShapingGetCombiningOptions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440576,"/size":256,"@id":"TransactNamedPipe"}

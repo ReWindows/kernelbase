@@ -1,17 +1,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":145472,"/size":46,"@id":"??$InitGlobalWithStorage@VShutdownTestReporter@details@tip@@$$V@details@wil@@YAXW4WilInitializeCommand@1@PEAXAEAPEAVShutdownTestReporter@0tip@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614528,"/size":16,"@id":"?KerbClientSharedInit@@YAJPEBU_KerbClientConfiguration@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1145288,"/size":128,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1145304,"/size":128,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1465232,"/size":16,"@id":"?PAL_IsInteractiveApplicationId@Nfp@@YAJPEBGKPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186484,"/size":64,"@id":"?Reset@ShStrW@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323824,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1489824,"/size":16,"@id":"?TpmGetEndorsementKeyCertificateState@@YAJPEAW4TpmEKCertState@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588368,"/size":4,"@id":"?sqlite3_win32_sleep@@YAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1285200,"/size":112,"@id":"AddAuditAccessAceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1260864,"/size":288,"@id":"AddConsoleAliasInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1285216,"/size":112,"@id":"AddAuditAccessAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1260880,"/size":288,"@id":"AddConsoleAliasInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1368048,"/size":29,"@id":"AuthziFreeAuditEventType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1467872,"/size":16,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1373744,"/size":32,"@id":"CfSetAppPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":979504,"/size":128,"@id":"CharPrevExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":979520,"/size":128,"@id":"CharPrevExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637584,"/size":4,"@id":"ClearPropVariantArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580640,"/size":4,"@id":"ComparePhoneNumbers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1490544,"/size":16,"@id":"CreateApplicationViewTitleBar"}
@@ -21,8 +21,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":592192,"/size":4,"@id":"DnsIp6ReverseNameToAddressW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1408416,"/size":7,"@id":"DwmSetIconicLivePreviewBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1410480,"/size":16,"@id":"EdpRequestAccessForContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1044240,"/size":112,"@id":"EnumCalendarInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1342772,"/size":224,"@id":"EnumStateGetNextEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044256,"/size":112,"@id":"EnumCalendarInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1342788,"/size":224,"@id":"EnumStateGetNextEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1425232,"/size":48,"@id":"FaxSetPortExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1419104,"/size":7,"@id":"FwSetGlobalConfigInLocalTempStore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604272,"/size":7,"@id":"GdipGetPathGradientPresetBlendCount"}
@@ -30,12 +30,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":659872,"/size":7,"@id":"GetBrowserTransitionState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":613248,"/size":7,"@id":"GetOwnerModuleFromUdpEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416880,"/size":96,"@id":"GetVolumeNameForVolumeMountPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775190,"/size":32,"@id":"GlobalAlloc$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775206,"/size":32,"@id":"GlobalAlloc$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":599920,"/size":7,"@id":"JetGetAttachInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600608,"/size":7,"@id":"JetOSSnapshotFreezeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584928,"/size":16,"@id":"JsBoolToBoolean"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804016,"/size":29,"@id":"K32EnumProcessModulesEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1323228,"/size":276,"@id":"LoadAppExecutionAliasInfoForExecutable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804032,"/size":29,"@id":"K32EnumProcessModulesEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1323244,"/size":276,"@id":"LoadAppExecutionAliasInfoForExecutable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1378464,"/size":7,"@id":"LoadIconMetric"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1505168,"/size":29,"@id":"MB_GetString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617504,"/size":16,"@id":"MFCopyMFMetadata"}
@@ -49,7 +49,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":661520,"/size":7,"@id":"PropVariantToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661600,"/size":7,"@id":"RegisterBindStatusCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647648,"/size":7,"@id":"SamIQueryRealmList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767424,"/size":7,"@id":"SampFlagsToAccountControlEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767440,"/size":7,"@id":"SampFlagsToAccountControlEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646592,"/size":7,"@id":"SampPasswordChangeNotify"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1488208,"/size":16,"@id":"SebCreateDeviceServicingEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591040,"/size":7,"@id":"Send_MessagePrivateEx"}
@@ -59,7 +59,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":627936,"/size":7,"@id":"SslExpandTrafficKeys"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172676,"/size":83,"@id":"StringCopyWorkerW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151000,"/size":40,"@id":"TipInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1185712,"/size":208,"@id":"UpdatePackageStatusForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1185728,"/size":208,"@id":"UpdatePackageStatusForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1453984,"/size":11,"@id":"VarBstrFromBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151708,"/size":320,"@id":"WilInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1534224,"/size":29,"@id":"WinStationNameFromLogonIdW"}
@@ -67,7 +67,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":667552,"/size":7,"@id":"WsGetFaultErrorDetail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669072,"/size":7,"@id":"WsWriteQualifiedName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681568,"/size":16,"@id":"WwanProfileDecryptPassword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769493,"/size":32,"@id":"`WerpAcquirePebLock'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769509,"/size":32,"@id":"`WerpAcquirePebLock'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597728,"/size":7,"@id":"`anonymous namespace'::LCIEPackSizeOfVariant"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608848,"/size":32,"@id":"uplrules_openForType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672832,"/size":7,"@id":"waveInAddBuffer"}

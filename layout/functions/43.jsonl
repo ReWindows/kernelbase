@@ -2,13 +2,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":107472,"/size":264,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204096,"/size":1975,"@id":"?PathCchCanonicalizeEx@@YAJPEAG_KPEBGW4PATHCCH_OPTIONS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40780,"/size":222,"@id":"?WerpAddMetadataToPEB@@YAJPEAU_WER_METADATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1350016,"/size":7,"@id":"ADsBuildVarArrayInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1350032,"/size":7,"@id":"ADsBuildVarArrayInt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1487952,"/size":7,"@id":"AccountsMgmtConvertWebAccountIdFromAppSpecificId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1529392,"/size":29,"@id":"AddPrinterA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1368992,"/size":7,"@id":"Bcp47FromLcid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582384,"/size":7,"@id":"BrDecQuota"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583776,"/size":7,"@id":"CM_Add_Empty_Log_Conf_Ex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1352576,"/size":29,"@id":"ConvertSidToStringSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1352592,"/size":29,"@id":"ConvertSidToStringSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26896,"/size":128,"@id":"CreateFileMappingFromApp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83792,"/size":188,"@id":"CreateStateSubcontainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648640,"/size":7,"@id":"CredUnmarshalTargetInfo"}
@@ -31,8 +31,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":244328,"/size":56,"@id":"IS_DBCS_ENABLED"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1438848,"/size":29,"@id":"ImmAssociateContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671856,"/size":7,"@id":"InternetGetCookieEx2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1023744,"/size":304,"@id":"InternetTimeFromSystemTimeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1326138,"/size":59,"@id":"IsGlobalDeviceMap$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1023760,"/size":304,"@id":"InternetTimeFromSystemTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1326154,"/size":59,"@id":"IsGlobalDeviceMap$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1441776,"/size":48,"@id":"KeyCredentialManagerGetOperationErrorStates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619472,"/size":16,"@id":"MFCreateTelemetrySession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620096,"/size":16,"@id":"MFHeapAlloc"}
@@ -43,16 +43,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1467568,"/size":16,"@id":"RIL_SetUiccToolkitProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1449440,"/size":7,"@id":"RatingObtainQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577888,"/size":7,"@id":"RegCopyTreeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1303344,"/size":168,"@id":"RemoveHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1303360,"/size":168,"@id":"RemoveHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712704,"/size":48,"@id":"RestoreThreadPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645760,"/size":7,"@id":"SampDuplicateOemUserInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1463616,"/size":15,"@id":"StgSerializePropVariant"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1002032,"/size":112,"@id":"StrDupA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1002048,"/size":112,"@id":"StrDupA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358736,"/size":112,"@id":"SwitchedRegCloseKeyNoRaiseUMException_WinBLUE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1518976,"/size":29,"@id":"WIMGetAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1536608,"/size":29,"@id":"WTHelperGetProvSignerFromChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1543808,"/size":48,"@id":"WTSStopRemoteControlSession"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1303808,"/size":384,"@id":"WaitForDebugEventWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1303824,"/size":384,"@id":"WaitForDebugEventWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1517840,"/size":15,"@id":"WerpGetReportFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":727378,"/size":18,"@id":"__imp_load_SRCache_Free"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597216,"/size":7,"@id":"`anonymous namespace'::IsoRegisterWindowComponent"}

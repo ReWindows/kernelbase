@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":122364,"/size":166,"@id":"<lambda_415d29726c18b28c5414980b4cff58c9>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76916,"/size":146,"@id":"<lambda_f8ec5b3f7a312136628575378a1870d4>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1192512,"/size":144,"@id":"??$FormatNameFromMoniker@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1274544,"/size":632,"@id":"??$_Partition_by_median_guess_unchecked@PEAUAggregateReport@details@tip@@U?$less@X@std@@@std@@YA?AU?$pair@PEAUAggregateReport@details@tip@@PEAU123@@0@PEAUAggregateReport@details@tip@@0U?$less@X@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1192528,"/size":144,"@id":"??$FormatNameFromMoniker@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1274560,"/size":632,"@id":"??$_Partition_by_median_guess_unchecked@PEAUAggregateReport@details@tip@@U?$less@X@std@@@std@@YA?AU?$pair@PEAUAggregateReport@details@tip@@PEAU123@@0@PEAUAggregateReport@details@tip@@0U?$less@X@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609840,"/size":16,"@id":"?GetEdgeBrowsingEnvironment@@YAPEAUIEdgeBrowsingEnvironment@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1122900,"/size":120,"@id":"?LogDataStoreError@Logging@@SAJPEBGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1022924,"/size":104,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1122916,"/size":120,"@id":"?LogDataStoreError@Logging@@SAJPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1022940,"/size":104,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1445040,"/size":29,"@id":"ASN1BEREncBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581856,"/size":7,"@id":"BCryptKeyDerivation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437380,"/size":60,"@id":"BasepCheckImageVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1077316,"/size":1772,"@id":"BuildCalEraFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1077332,"/size":1772,"@id":"BuildCalEraFromReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576752,"/size":37,"@id":"BuildExplicitAccessWithNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578784,"/size":7,"@id":"CM_Get_Class_PropertyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707216,"/size":368,"@id":"CreateConsoleScreenBuffer"}
@@ -18,8 +18,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":587984,"/size":7,"@id":"CryptXmlGetTransforms"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593504,"/size":7,"@id":"Dot3QueryUIRequest"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1366480,"/size":7,"@id":"EnumPackagesByUserSidNamePublisherInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1110608,"/size":80,"@id":"EnumPageFilesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1343312,"/size":232,"@id":"EnumSubtreeStateCopyKeyInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1110624,"/size":80,"@id":"EnumPageFilesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1343328,"/size":232,"@id":"EnumSubtreeStateCopyKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1498112,"/size":29,"@id":"FillRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1415296,"/size":7,"@id":"FwGetAuthorizedApp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1418992,"/size":7,"@id":"FwOpenAppCDbPolicyStore"}
@@ -59,7 +59,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":668768,"/size":7,"@id":"WsSetListenerProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668976,"/size":7,"@id":"WsWriteBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":732068,"/size":18,"@id":"__imp_load_BasepProcessInvalidImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776331,"/size":32,"@id":"`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776347,"/size":32,"@id":"`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625664,"/size":7,"@id":"`anonymous namespace'::IsoAllocSharedMemory#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729920,"/size":32,"@id":"ext_ms_win_gdi_gdiplus_l1_1_0_GdipAddPathArcI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673888,"/size":16,"@id":"sqlite3_bind_parameter_index"}
