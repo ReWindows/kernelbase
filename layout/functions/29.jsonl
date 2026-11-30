@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":207928,"/size":54,"@id":"?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798192,"/size":64,"@id":"AddAuditAccessAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330284,"/size":500,"@id":"BaseRegNotifyClassKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324448,"/size":32,"@id":"EnumUILanguagesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682592,"/size":48,"@id":"GetPtrCalData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316240,"/size":184,"@id":"Internal_EnumTimeFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481760,"/size":96,"@id":"IsCharAlphaNumericW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172004,"/size":92,"@id":"LocaleNameIsSafe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739872,"/size":80,"@id":"PathIsUNCServerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207880,"/size":54,"@id":"?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798128,"/size":64,"@id":"AddAuditAccessAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330236,"/size":500,"@id":"BaseRegNotifyClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324400,"/size":32,"@id":"EnumUILanguagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682528,"/size":48,"@id":"GetPtrCalData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316192,"/size":184,"@id":"Internal_EnumTimeFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481712,"/size":96,"@id":"IsCharAlphaNumericW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171956,"/size":92,"@id":"LocaleNameIsSafe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739808,"/size":80,"@id":"PathIsUNCServerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22096,"/size":240,"@id":"PsmEqualApplication"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477712,"/size":48,"@id":"SetProcessPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825488,"/size":64,"@id":"SetThreadDescription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476064,"/size":48,"@id":"SetThreadpoolThreadMinimum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823840,"/size":544,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779032,"/size":146,"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477664,"/size":48,"@id":"SetProcessPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825424,"/size":64,"@id":"SetThreadDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476016,"/size":48,"@id":"SetThreadpoolThreadMinimum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823776,"/size":544,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778968,"/size":146,"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"}
