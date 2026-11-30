@@ -2,6 +2,7 @@
 {"@id":"?DefaultFindFirstCallback@DirectoryTreeWalker@Common@@CAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?DefaultFindFirstCallback@DirectoryTreeWalker@Common@@CAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?IsAppContainerToken@AppContainerRegistration@@CAJPEAXPEAH@Z","symbol_ids":["?IsAppContainerToken@AppContainerRegistration@@CAJPEAXPEAH@Z"]}
 {"@id":"?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@@Z","symbol_ids":["?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@@Z"]}
+{"@id":"?Log_IfFailedMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ","symbol_ids":["?Log_IfFailedMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"]}
 {"@id":"AppXGetOSMinVersion","symbol_ids":["AppXGetOSMinVersion"]}
 {"@id":"CompareFileTime","symbol_ids":["CompareFileTime"]}
 {"@id":"EnumTableGetKeyState","symbol_ids":["EnumTableGetKeyState"]}

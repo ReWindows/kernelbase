@@ -1,5 +1,6 @@
 {"@id":"?GetEscapeStringSize@@YAHPEBGKPEAK@Z","symbol_ids":["?GetEscapeStringSize@@YAHPEBGKPEAK@Z","GetEscapeStringSize"]}
 {"@id":"?IsDrive@@YAHPEBG@Z","symbol_ids":["?IsDrive@@YAHPEBG@Z"]}
+{"@id":"?ReportFailure_Win32Msg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K1PEAD@Z","symbol_ids":["?ReportFailure_Win32Msg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K1PEAD@Z"]}
 {"@id":"ConverStringWithHeapAlloc","symbol_ids":["ConverStringWithHeapAlloc"]}
 {"@id":"DuplicateToken","symbol_ids":["DuplicateToken"]}
 {"@id":"EnumSystemLocalesEx","symbol_ids":["EnumSystemLocalesEx"]}

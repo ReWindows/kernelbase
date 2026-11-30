@@ -1,6 +1,7 @@
 {"@id":"?DeleteSetting@StateAtom@@QEAAJPEBG@Z","symbol_ids":["?DeleteSetting@StateAtom@@QEAAJPEBG@Z","StateAtom::DeleteSetting"]}
 {"@id":"?FamilyMonikerStringToSid@PackageSid@@SAJPEBUCOMMON_STRING@Common@@PEAPEAX@Z","symbol_ids":["?FamilyMonikerStringToSid@PackageSid@@SAJPEBUCOMMON_STRING@Common@@PEAPEAX@Z","PackageSid::FamilyMonikerStringToSid"]}
 {"@id":"?FormatPackageRelativeApplicationId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z","symbol_ids":["?FormatPackageRelativeApplicationId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"]}
+{"@id":"?Log_Hr@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z","symbol_ids":["?Log_Hr@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"]}
 {"@id":"?PackagePublisherIdFromPublisher@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?PackagePublisherIdFromPublisher@Internal@ARI@@YAJPEBGPEAIPEAG@Z"]}
 {"@id":"?PathCchRemoveFileSpecA@@YAJPEAD_K@Z","symbol_ids":["?PathCchRemoveFileSpecA@@YAJPEAD_K@Z"]}
 {"@id":"?ValidateSettingNameInAtom@SettingValidator@@SA?BJPEBG@Z","symbol_ids":["?ValidateSettingNameInAtom@SettingValidator@@SA?BJPEBG@Z","SettingValidator::ValidateSettingNameInAtom"]}

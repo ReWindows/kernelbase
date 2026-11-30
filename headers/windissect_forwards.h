@@ -13,9 +13,10 @@ namespace ABI { namespace Windows { namespace Foundation { class IActivatableCla
 namespace ARI { class Globals; class ProcessPackageGraphEntry; } 
 namespace ARI { namespace DependencyMiniRepository { class _ALTERNATE_PATH; class _DEPENDENCY_GRAPH; class _DEPENDENCY_GRAPH_NODE; class _HEADER; class _MRT_RESOURCES; class _PACKAGE_IDENTITY; class _SECURITY_CONTEXT; class _TOC; } } 
 namespace ARI { namespace ProcessToken { class AutoSysAppId; } } 
-namespace Common { class AutoHandleHKEY; class Base32Encoding; class Base64Encoding; class BcryptLibrary; class ByteBuffer; class COMMON_BYTES; class COMMON_STRING; class CryptoProvider; class DirectoryTreeWalker; class GlobalHeap; class Guid; class ImpersonationContext; class RegistryKey; class SidHelper; class String; class StringBuffer; class StringBufferBuilder; class StringBuilder; class UInt32; } 
+namespace Common { class AutoHandleHKEY; class AutoNoImpersonateDuringScope; class Base32Encoding; class Base64Encoding; class BcryptLibrary; class ByteBuffer; class COMMON_BYTES; class COMMON_STRING; class CryptoProvider; class DirectoryTreeWalker; class GlobalHeap; class Guid; class ImpersonationContext; class RegistryKey; class SidHelper; class String; class StringBuffer; class StringBufferBuilder; class StringBuilder; class UInt32; } 
 namespace ControlLogging { class CLogInformation; } 
 namespace Nfp { class IConsoleDisplayStateNotification; class IForegroundNotification; class IForegroundNotifier; class IProviderAggregator; } 
 namespace ReservedForLocalUse { class AppIntegrityEtw; } 
 namespace wil { class FailureInfo; } 
+namespace wil { namespace details { class ThreadFailureCallbackHolder; } } 
 
