@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 8 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 9 member(s).
 namespace StateRepository::Cache::Entity {
 class User_NoThrow {
 public:
@@ -20,6 +20,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetByUserSidAsString@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z
     static long GetByUserSidAsString(::StateRepository::Cache::Manager_NoThrow &, unsigned short const *, int64_t &);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetCurrent@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@AEA_J@Z
+    static long GetCurrent(::StateRepository::Cache::Manager_NoThrow &, int64_t &);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetUserSid@User_NoThrow@Entity@Cache@StateRepository@@QEAAJPEAX@Z
     long SetUserSid(void *);
