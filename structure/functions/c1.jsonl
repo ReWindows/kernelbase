@@ -15,3 +15,4 @@
 {"@id":"RemovePackageStatus","symbol_ids":["RemovePackageStatus"]}
 {"@id":"SetEnvironmentVariableW","symbol_ids":["SetEnvironmentVariableW"]}
 {"@id":"SetFileApisToOEM","symbol_ids":["SetFileApisToOEM"]}
+{"@id":"__imp_load_SRCacheContext_OpenSubContext","symbol_ids":["__imp_load_SRCacheContext_OpenSubContext"]}

@@ -1,4 +1,5 @@
 {"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z","symbol_ids":["?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"]}
+{"@id":"?LogDeleteDirectoryError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogDeleteDirectoryError@Logging@@SAJPEBGJ@Z"]}
 {"@id":"BaseRegTranslateToMachineClassKey","symbol_ids":["BaseRegTranslateToMachineClassKey"]}
 {"@id":"BasepConvertWin32AttributeList","symbol_ids":["BasepConvertWin32AttributeList"]}
 {"@id":"BasepRemoteIsSMBv1","symbol_ids":["BasepRemoteIsSMBv1"]}

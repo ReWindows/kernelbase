@@ -1,5 +1,6 @@
 {"@id":"?OpenIfExists@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z","symbol_ids":["?OpenIfExists@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"]}
 {"@id":"ConvertDecimalToWord","symbol_ids":["ConvertDecimalToWord"]}
+{"@id":"CsrpLocalSetupForSecureProcess","symbol_ids":["CsrpLocalSetupForSecureProcess"]}
 {"@id":"EnumResourceNamesExA","symbol_ids":["EnumResourceNamesExA"]}
 {"@id":"GetSystemWindowsDirectoryA","symbol_ids":["GetSystemWindowsDirectoryA"]}
 {"@id":"PerfQueryInstance","symbol_ids":["PerfQueryInstance"]}

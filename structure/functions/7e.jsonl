@@ -17,4 +17,3 @@
 {"@id":"__imp_load_EfsClientGetEncryptedFileVersion","symbol_ids":["__imp_load_EfsClientGetEncryptedFileVersion"]}
 {"@id":"lstrlenW$filt$0","symbol_ids":["lstrlenW$filt$0"]}
 {"@id":"sqrt","symbol_ids":["sqrt"]}
-{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_e3677b78524259525a7355671269c01a> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_e3677b78524259525a7355671269c01a> >::NotifyFailure"]}

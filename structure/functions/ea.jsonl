@@ -1,7 +1,5 @@
-{"@id":"<lambda_223aa9e089b972c4b6beca42c9dc9818>::operator()","symbol_ids":["<lambda_223aa9e089b972c4b6beca42c9dc9818>::operator()"]}
 {"@id":"??1ProcessPackageGraphEntry@ARI@@QEAA@XZ","symbol_ids":["??1ProcessPackageGraphEntry@ARI@@QEAA@XZ"]}
 {"@id":"?Add@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJPEAVStringBuffer@2@@Z","symbol_ids":["?Add@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJPEAVStringBuffer@2@@Z"]}
-{"@id":"?ConvertToPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJIIPEBU_PACKAGE_MUTABLE_PATHS@23@W4PackagePathType@@IPEAE@Z","symbol_ids":["?ConvertToPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJIIPEBU_PACKAGE_MUTABLE_PATHS@23@W4PackagePathType@@IPEAE@Z","ARI::DependencyMiniRepository::_DEPENDENCY_GRAPH::ConvertToPackageInfo"]}
 {"@id":"?FeedFtpServer@URL@@AEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedFtpServer@URL@@AEAAXPEAVURL_STRING@@@Z"]}
 {"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z","symbol_ids":["?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"]}
 {"@id":"GetCommConfig","symbol_ids":["GetCommConfig"]}

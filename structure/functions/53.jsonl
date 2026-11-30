@@ -1,4 +1,3 @@
-{"@id":"<lambda_dfff7f03d4eeb29ba7545ad6a40a5f7b>::operator()","symbol_ids":["<lambda_dfff7f03d4eeb29ba7545ad6a40a5f7b>::operator()"]}
 {"@id":"BasepCopyGetSMBCAChunkInfo","symbol_ids":["BasepCopyGetSMBCAChunkInfo"]}
 {"@id":"BasepIsKernelDebuggerPresent","symbol_ids":["BasepIsKernelDebuggerPresent"]}
 {"@id":"GetConsoleAliasExesW","symbol_ids":["GetConsoleAliasExesW"]}
@@ -16,3 +15,4 @@
 {"@id":"StgConvertPropertyToVariant","symbol_ids":["StgConvertPropertyToVariant"]}
 {"@id":"WSCInstallProviderAndChains64_32","symbol_ids":["WSCInstallProviderAndChains64_32"]}
 {"@id":"WerRegisterExcludedMemoryBlock","symbol_ids":["WerRegisterExcludedMemoryBlock"]}
+{"@id":"ext_ms_win_shell_fileplaceholder_l1_1_0_FECommon_GetPlaceholderStatesFromFileAttributesAndReparsePointTag","symbol_ids":["ext_ms_win_shell_fileplaceholder_l1_1_0_FECommon_GetPlaceholderStatesFromFileAttributesAndReparsePointTag"]}

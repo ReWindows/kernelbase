@@ -1,4 +1,4 @@
-{"@id":"?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z"]}
+{"@id":"?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","StateSpace::Create"]}
 {"@id":"?EscapePath@@YAJPEAU_UrlParts@@K0PEAVShStrW@@@Z","symbol_ids":["?EscapePath@@YAJPEAU_UrlParts@@K0PEAVShStrW@@@Z","EscapePath"]}
 {"@id":"?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z","symbol_ids":["?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z","ReservedForLocalUse::PackageIdFullFromFullNameInternal"]}
 {"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ","symbol_ids":["?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"]}
@@ -7,7 +7,6 @@
 {"@id":"GetEightBitStringToUnicodeStringRoutine","symbol_ids":["GetEightBitStringToUnicodeStringRoutine"]}
 {"@id":"InstantiateComponentFromPackage","symbol_ids":["InstantiateComponentFromPackage"]}
 {"@id":"IsCharCntrlW","symbol_ids":["IsCharCntrlW"]}
-{"@id":"McTemplateU0qjzqq","symbol_ids":["McTemplateU0qjzqq"]}
 {"@id":"PerfStartProviderEx","symbol_ids":["PerfStartProviderEx"]}
 {"@id":"RegCreateKeyExInternalA","symbol_ids":["RegCreateKeyExInternalA"]}
 {"@id":"SHRegEnumUSValueW","symbol_ids":["SHRegEnumUSValueW"]}

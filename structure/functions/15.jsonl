@@ -1,7 +1,7 @@
-{"@id":"??1?$out_param_t@V?$unique_ptr@$$BY0A@GUsrcache_deleter@Cache@StateRepository@@@wistd@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$out_param_t@V?$unique_ptr@$$BY0A@GUsrcache_deleter@Cache@StateRepository@@@wistd@@@details@wil@@QEAA@XZ"]}
+{"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@@Z"]}
 {"@id":"?GetByUserSidAsString@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z","symbol_ids":["?GetByUserSidAsString@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z","StateRepository::Cache::Entity::User_NoThrow::GetByUserSidAsString"]}
 {"@id":"?MbsChrWorker@@YAPEADPEBDD@Z","symbol_ids":["?MbsChrWorker@@YAPEADPEBDD@Z"]}
-{"@id":"?ReportRegWriteErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z","symbol_ids":["?ReportRegWriteErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z","StateChangeNotification::ReportRegWriteErrorIfNeeded"]}
+{"@id":"?ReportRegWriteErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z","symbol_ids":["?ReportRegWriteErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z"]}
 {"@id":"CalcClientTimeZoneIdAndBias","symbol_ids":["CalcClientTimeZoneIdAndBias"]}
 {"@id":"ConsoleCloseIfConsoleHandle","symbol_ids":["ConsoleCloseIfConsoleHandle"]}
 {"@id":"CreateFileMappingNumaW","symbol_ids":["CreateFileMappingNumaW"]}

@@ -21,4 +21,3 @@
 {"@id":"SystemTimeToFileTime","symbol_ids":["SystemTimeToFileTime"]}
 {"@id":"Wow64DetectMachineTypeInternal","symbol_ids":["Wow64DetectMachineTypeInternal"]}
 {"@id":"Wow64DetermineEnvironment","symbol_ids":["Wow64DetermineEnvironment"]}
-{"@id":"_unlockexit","symbol_ids":["_unlockexit"]}

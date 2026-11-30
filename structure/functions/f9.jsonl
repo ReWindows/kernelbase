@@ -1,4 +1,3 @@
-{"@id":"<lambda_1767ce92012618ca4b21bf53e28f3fa9>::operator()","symbol_ids":["<lambda_1767ce92012618ca4b21bf53e28f3fa9>::operator()"]}
 {"@id":"??$ParseVersion@DPEBD@ReservedForLocalUse@@YAJPEBDPEAUPACKAGE_VERSION@@@Z","symbol_ids":["??$ParseVersion@DPEBD@ReservedForLocalUse@@YAJPEBDPEAUPACKAGE_VERSION@@@Z"]}
 {"@id":"?DetectAbsolutePath@URL@@QEAAHXZ","symbol_ids":["?DetectAbsolutePath@URL@@QEAAHXZ"]}
 {"@id":"?DetectServer@URL@@QEAAHXZ","symbol_ids":["?DetectServer@URL@@QEAAHXZ","URL::DetectServer"]}
@@ -14,8 +13,8 @@
 {"@id":"OutputDebugStringA$filt$0","symbol_ids":["OutputDebugStringA$filt$0"]}
 {"@id":"PathCanonicalizeW#1","symbol_ids":["PathCanonicalizeW"]}
 {"@id":"PropVariantCompareEx","symbol_ids":["PropVariantCompareEx","VariantCompare"]}
-{"@id":"ReadSsp","symbol_ids":["ReadSsp"]}
 {"@id":"RegOpenKeyExInternalW","symbol_ids":["RegOpenKeyExInternalW"]}
 {"@id":"SetClientTimeZoneInformation","symbol_ids":["SetClientTimeZoneInformation"]}
 {"@id":"WSAStartup","symbol_ids":["WSAStartup"]}
-{"@id":"ubrk_openRules","symbol_ids":["ubrk_openRules","ucal_getTimeZoneIDForWindowsID","udat_format","udatpg_getBestPattern","ureldatefmt_format"]}
+{"@id":"Wow64GetThreadContext","symbol_ids":["Wow64GetThreadContext"]}
+{"@id":"ubrk_openRules","symbol_ids":["ubrk_openRules","ucal_getCanonicalTimeZoneID","ucal_getTimeZoneDisplayName","ucal_getTimeZoneIDForWindowsID","udat_format","udatpg_getBestPattern","ureldatefmt_format"]}

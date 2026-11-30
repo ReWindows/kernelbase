@@ -1,8 +1,11 @@
-{"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z","symbol_ids":["?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z"]}
+{"@id":"??$Write@U?$_tlgWrapSz@G@@U1@U?$_tlgWrapperByVal@$03@@U2@U?$_tlgWrapperByVal@$07@@U2@U3@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@3AEBU?$_tlgWrapperByVal@$03@@4AEBU?$_tlgWrapperByVal@$07@@4545@Z","symbol_ids":["??$Write@U?$_tlgWrapSz@G@@U1@U?$_tlgWrapperByVal@$03@@U2@U?$_tlgWrapperByVal@$07@@U2@U3@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@3AEBU?$_tlgWrapperByVal@$03@@4AEBU?$_tlgWrapperByVal@$07@@4545@Z"]}
+{"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z","symbol_ids":["?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z","StateContainer::CreateContainerKey"]}
+{"@id":"?GetEffectiveLocationByUserAndPackage@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1AEAV?$unique_ptr@$$BY0A@GU?$default_delete@$$BY0A@G@wistd@@@wistd@@@Z","symbol_ids":["?GetEffectiveLocationByUserAndPackage@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1AEAV?$unique_ptr@$$BY0A@GU?$default_delete@$$BY0A@G@wistd@@@wistd@@@Z","StateRepository::Cache::Entity::Package_NoThrow::GetEffectiveLocationByUserAndPackage"]}
 {"@id":"?Unsubscribe@StateChangeNotification@@QEAAJXZ","symbol_ids":["?Unsubscribe@StateChangeNotification@@QEAAJXZ","StateChangeNotification::Unsubscribe"]}
 {"@id":"AcquireIAMKey","symbol_ids":["AcquireIAMKey"]}
 {"@id":"BaseGetConsoleReference","symbol_ids":["BaseGetConsoleReference"]}
 {"@id":"GetConsoleAliasesLengthInternal","symbol_ids":["GetConsoleAliasesLengthInternal"]}
+{"@id":"GetPackageInfo3","symbol_ids":["GetPackageInfo3"]}
 {"@id":"OpenState","symbol_ids":["OpenState"]}
 {"@id":"SetTwoDigitYearInfo","symbol_ids":["SetTwoDigitYearInfo"]}
 {"@id":"SwitchedCloseHandleRaiseUMException_Current","symbol_ids":["SwitchedCloseHandleRaiseUMException_Current"]}
@@ -10,3 +13,4 @@
 {"@id":"WaitCommEvent","symbol_ids":["WaitCommEvent"]}
 {"@id":"__imp_load_BaseReadAppCompatDataForProcessWorker","symbol_ids":["__imp_load_BaseReadAppCompatDataForProcessWorker"]}
 {"@id":"__imp_load_EfsClientEncryptFileEx","symbol_ids":["__imp_load_EfsClientEncryptFileEx"]}
+{"@id":"api_ms_win_downlevel_advapi32_l2_1_0_CredFree","symbol_ids":["api_ms_win_downlevel_advapi32_l2_1_0_CredFree","api_ms_win_downlevel_ole32_l1_1_0_CoFreeUnusedLibraries","api_ms_win_downlevel_ole32_l1_1_0_CoFreeUnusedLibrariesEx","api_ms_win_downlevel_ole32_l1_1_0_CoTaskMemFree","api_ms_win_downlevel_ole32_l1_1_0_CoUninitialize","api_ms_win_downlevel_shlwapi_l2_1_0_IUnknown_AtomicRelease","api_ms_win_downlevel_shlwapi_l2_1_0_IUnknown_Set","ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_FreeMemory","ext_ms_win_rastlsext_eap_l1_1_0_RasTlsExt_FreeMemory","ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_FreeMemoryExt"]}

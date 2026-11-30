@@ -14,3 +14,4 @@
 {"@id":"SetProcessDefaultCpuSets","symbol_ids":["SetProcessDefaultCpuSets"]}
 {"@id":"SetProcessWorkingSetSizeEx","symbol_ids":["SetProcessWorkingSetSizeEx"]}
 {"@id":"UnsubscribeEdpEnabledStateChange","symbol_ids":["UnsubscribeEdpEnabledStateChange","UnsubscribeWdagEnabledStateChange"]}
+{"@id":"WintrustGetRegPolicyFlags","symbol_ids":["WintrustGetRegPolicyFlags"]}

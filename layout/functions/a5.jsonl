@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":235680,"/size":303,"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228064,"/size":40,"@id":"?CountSlashes@@YAKPEAPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406092,"/size":28,"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586928,"/size":204,"@id":"?OpenAppxKey@StateChangeNotification@@CAJPEAPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606338,"/size":36,"@id":"CtrlRoutine$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1017344,"/size":112,"@id":"EnterSynchronizationBarrier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238336,"/size":1264,"@id":"FindStringOrdinal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":916816,"/size":1552,"@id":"GetExtensionApplicationUserModelId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226368,"/size":144,"@id":"GetHashNodeIfNamedLocaleExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":890688,"/size":160,"@id":"GetRoamingLastObservedChangeTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451280,"/size":640,"@id":"GetTempPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529520,"/size":32,"@id":"HeapLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406864,"/size":64,"@id":"ResetWriteWatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1060960,"/size":60,"@id":"StringStartsWith"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93484,"/size":276,"@id":"_ParseSourceString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746880,"/size":16,"@id":"_TlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571053,"/size":18,"@id":"__imp_load_QueryActCtxWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":935136,"/size":110,"@id":"`anonymous namespace'::Remover::DeleteDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":915128,"/size":210,"@id":"<lambda_3cc59887421f8435347627e0a52fb8be>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105136,"/size":284,"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96376,"/size":40,"@id":"?CountSlashes@@YAKPEAPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379208,"/size":32,"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927840,"/size":212,"@id":"?OpenAppxKey@StateChangeNotification@@CAJPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601576,"/size":36,"@id":"CtrlRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060896,"/size":112,"@id":"EnterSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107584,"/size":916,"@id":"FindStringOrdinal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":957664,"/size":1536,"@id":"GetExtensionApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100536,"/size":136,"@id":"GetHashNodeIfNamedLocaleExists"}
+{"/cfg_edges":[],"/instructions":[],"/rva":918112,"/size":176,"@id":"GetRoamingLastObservedChangeTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443808,"/size":632,"@id":"GetTempPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516272,"/size":32,"@id":"HeapLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395040,"/size":64,"@id":"ResetWriteWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1105916,"/size":64,"@id":"StringStartsWith"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83980,"/size":276,"@id":"_ParseSourceString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581157,"/size":18,"@id":"__imp_load_QueryActCtxWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":978560,"/size":111,"@id":"`anonymous namespace'::Remover::DeleteDirectory"}

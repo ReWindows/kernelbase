@@ -1,5 +1,5 @@
 {"@id":"??_GPackageValidationData@AppIntegrityExtensions@@QEAAPEAXI@Z","symbol_ids":["??_GPackageValidationData@AppIntegrityExtensions@@QEAAPEAXI@Z"]}
-{"@id":"?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z","symbol_ids":["?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z"]}
+{"@id":"?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z","symbol_ids":["?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z","Common::String::CaseInsensitiveEquals"]}
 {"@id":"?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z","symbol_ids":["?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z"]}
 {"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
 {"@id":"?PathMatchSpecHelper@@YAHPEBD0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBD0K@Z"]}
@@ -14,6 +14,7 @@
 {"@id":"IsSideloadingPolicyApplied","symbol_ids":["IsSideloadingPolicyApplied"]}
 {"@id":"NlsGetACPFromLocale","symbol_ids":["NlsGetACPFromLocale"]}
 {"@id":"PerfIncrementULongCounterValue","symbol_ids":["PerfIncrementULongCounterValue"]}
+{"@id":"RtlStringVPrintfWorkerW#1","symbol_ids":["RtlStringVPrintfWorkerW"]}
 {"@id":"StrCmpIW","symbol_ids":["StrCmpIW"]}
 {"@id":"UrlUnescapeA","symbol_ids":["UrlUnescapeA"]}
 {"@id":"VerifyApplicationUserModelIdA","symbol_ids":["VerifyApplicationUserModelIdA"]}

@@ -1,5 +1,7 @@
+{"@id":"?CloseTraceDLOAD@@YAK_K@Z","symbol_ids":["?CloseTraceDLOAD@@YAK_K@Z","?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z","?EnableTraceEx2DLOAD@@YAK_KPEBU_GUID@@KE00KPEAU_ENABLE_TRACE_PARAMETERS@@@Z","?EnumerateTraceGuidsExDLOAD@@YAKW4_TRACE_QUERY_INFO_CLASS@@PEAXK1KPEAK@Z","?EventAccessControlDLOAD@@YAKPEAU_GUID@@KPEAXKE@Z","?EventAccessQueryDLOAD@@YAKPEAU_GUID@@PEAXPEAK@Z","?EventAccessRemoveDLOAD@@YAKPEAU_GUID@@@Z","?OpenTraceWDLOAD@@YA_KPEAU_EVENT_TRACE_LOGFILEW@@@Z","?ProcessTraceDLOAD@@YAKPEA_KKPEAU_FILETIME@@1@Z","?QueryAllTracesWDLOAD@@YAKPEAPEAU_EVENT_TRACE_PROPERTIES@@KPEAK@Z","?QueryTraceProcessingHandleDLOAD@@YAK_KW4_ETW_PROCESS_HANDLE_INFO_TYPE@@PEAXK2KPEAK@Z","?StartTraceWDLOAD@@YAKPEA_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@@Z","?StopTraceWDLOAD@@YAKPEA_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@@Z","?TraceSetInformationDLOAD@@YAK_KW4_TRACE_QUERY_INFO_CLASS@@PEAXK@Z","?ext_ms_win_cng_rng_l1_1_0_ProcessPrng@@YAHPEAE_K@Z"]}
 {"@id":"?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"]}
 {"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z"]}
+{"@id":"?wil_details_FeatureReporting_ReportUsageToServiceDirect@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z","symbol_ids":["?wil_details_FeatureReporting_ReportUsageToServiceDirect@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z","wil_details_FeatureReporting_ReportUsageToServiceDirect"]}
 {"@id":"BasepInitializeFindFileHandle","symbol_ids":["BasepInitializeFindFileHandle"]}
 {"@id":"CharNextA#1","symbol_ids":["CharNextA"]}
 {"@id":"DCompositionCreateCrossDeviceVisualHandle","symbol_ids":["DCompositionCreateCrossDeviceVisualHandle"]}
@@ -20,4 +22,3 @@
 {"@id":"SetUserGeoName","symbol_ids":["SetUserGeoName"]}
 {"@id":"__imp_load_GetCurrentActCtxWorker","symbol_ids":["__imp_load_GetCurrentActCtxWorker"]}
 {"@id":"__imp_load_PerfRegQueryValue","symbol_ids":["__imp_load_PerfRegQueryValue"]}
-{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0af70b5b0de2cb0dfbf2ad1b9ebcd6cb> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_0af70b5b0de2cb0dfbf2ad1b9ebcd6cb> >::NotifyFailure"]}

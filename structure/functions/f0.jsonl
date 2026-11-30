@@ -1,3 +1,4 @@
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?StringCchCopyNExA@@YAJPEAD_KPEBD1PEAPEADPEA_KK@Z","symbol_ids":["?StringCchCopyNExA@@YAJPEAD_KPEBD1PEAPEADPEA_KK@Z"]}
 {"@id":"?TrackWhiteSpace@URL_STRING@@IEAAXG@Z","symbol_ids":["?TrackWhiteSpace@URL_STRING@@IEAAXG@Z"]}
 {"@id":"BasepRegistryAppendString","symbol_ids":["BasepRegistryAppendString"]}
@@ -20,4 +21,3 @@
 {"@id":"Win32Rename","symbol_ids":["Win32Rename"]}
 {"@id":"__imp_load_DsWriteNgcKeyWWorker","symbol_ids":["__imp_load_DsWriteNgcKeyWWorker"]}
 {"@id":"`WerpAddRuntimeDllToPEB'::`1'::fin$0","symbol_ids":["`WerpAddRuntimeDllToPEB'::`1'::fin$0"]}
-{"@id":"api_ms_win_stateseparation_helpers_l1_1_0_GetPersistedFileLocationW","symbol_ids":["api_ms_win_stateseparation_helpers_l1_1_0_GetPersistedFileLocationW","api_ms_win_stateseparation_helpers_l1_1_0_GetPersistedRegistryLocationW","api_ms_win_stateseparation_helpers_l1_1_0_GetPersistedRegistryValueW"]}

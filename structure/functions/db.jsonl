@@ -1,3 +1,5 @@
+{"@id":"?GetPathValue@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAJPEBU_PACKAGE_MUTABLE_PATH@23@W4PackagePathType@@AEAIAEAPEBGAEAV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@@Z","symbol_ids":["?GetPathValue@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAJPEBU_PACKAGE_MUTABLE_PATH@23@W4PackagePathType@@AEAIAEAPEBGAEAV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@@Z","ARI::DependencyMiniRepository::_DEPENDENCY_GRAPH_NODE::GetPathValue"]}
+{"@id":"?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z","symbol_ids":["?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z"]}
 {"@id":"GdipGetCompositingMode","symbol_ids":["GdipGetCompositingMode","GdipGetFontSize","GdipGetFontStyle","GdipGetImageEncodersSize","GdipGetImageFlags","GdipGetImageHorizontalResolution","GdipGetImageVerticalResolution","GdipGetPropertyCount","GdipGetTextContrast","GdipGetTextRenderingHint","GdipIsClipEmpty"]}
 {"@id":"GetComputerNameExW","symbol_ids":["GetComputerNameExW"]}
 {"@id":"GetRegistryValueWithFallbackW","symbol_ids":["GetRegistryValueWithFallbackW"]}
@@ -10,5 +12,6 @@
 {"@id":"RefreshPolicyExInternal","symbol_ids":["RefreshPolicyExInternal"]}
 {"@id":"RetrieveTimeZoneInformation","symbol_ids":["RetrieveTimeZoneInformation"]}
 {"@id":"SampGetLoopbackObjectClassId","symbol_ids":["SampGetLoopbackObjectClassId"]}
+{"@id":"ShapingCreateFontCacheData","symbol_ids":["ShapingCreateFontCacheData","ShapingDrawGlyphs","ShapingGetBreakingProperties","ShapingGetGlyphPositions","ShapingGetGlyphs","ShapingLoadScriptEngine"]}
 {"@id":"StrSlash#1","symbol_ids":["StrSlash"]}
 {"@id":"WMIsContentProtected","symbol_ids":["WMIsContentProtected"]}

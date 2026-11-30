@@ -1,3 +1,4 @@
+{"@id":"<lambda_3cc59887421f8435347627e0a52fb8be>::operator()","symbol_ids":["<lambda_3cc59887421f8435347627e0a52fb8be>::operator()"]}
 {"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z","BreakScheme"]}
 {"@id":"?CountSlashes@@YAKPEAPEBG@Z","symbol_ids":["?CountSlashes@@YAKPEAPEBG@Z"]}
 {"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ","symbol_ids":["?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"]}
@@ -13,6 +14,5 @@
 {"@id":"ResetWriteWatch","symbol_ids":["ResetWriteWatch"]}
 {"@id":"StringStartsWith","symbol_ids":["StringStartsWith"]}
 {"@id":"_ParseSourceString","symbol_ids":["_ParseSourceString"]}
-{"@id":"_TlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv","_TlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv","_TlgDefineProvider_annotation__Tlgg_hKernelBaseTraceLoggingProviderProv"]}
 {"@id":"__imp_load_QueryActCtxWWorker","symbol_ids":["__imp_load_QueryActCtxWWorker"]}
 {"@id":"`anonymous namespace'::Remover::DeleteDirectory","symbol_ids":["`anonymous namespace'::Remover::DeleteDirectory"]}

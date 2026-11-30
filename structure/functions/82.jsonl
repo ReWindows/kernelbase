@@ -1,4 +1,5 @@
-{"@id":"<lambda_0af70b5b0de2cb0dfbf2ad1b9ebcd6cb>::operator()","symbol_ids":["<lambda_0af70b5b0de2cb0dfbf2ad1b9ebcd6cb>::operator()"]}
+{"@id":"<lambda_16174e518c04ff4a16d635b7704f254d>::operator()","symbol_ids":["<lambda_16174e518c04ff4a16d635b7704f254d>::operator()"]}
+{"@id":"?GetSubfolderPath@StateSpace@@AEAAJPEBUBucketRootPath@1@PEBGIPEAGPEAI@Z","symbol_ids":["?GetSubfolderPath@StateSpace@@AEAAJPEBUBucketRootPath@1@PEBGIPEAGPEAI@Z","StateSpace::GetSubfolderPath"]}
 {"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z","symbol_ids":["?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z","ARI::DependencyMiniRepository::Open"]}
 {"@id":"ClosePrivateNamespace","symbol_ids":["ClosePrivateNamespace"]}
 {"@id":"DnsNameCompareEx_W","symbol_ids":["DnsNameCompareEx_W"]}
@@ -12,4 +13,6 @@
 {"@id":"QueueUserWorkItem","symbol_ids":["QueueUserWorkItem"]}
 {"@id":"RegUnLoadKeyA","symbol_ids":["RegUnLoadKeyA"]}
 {"@id":"SHRegCloseUSKey","symbol_ids":["SHRegCloseUSKey"]}
+{"@id":"WerpSetMaxProcessHoldMilliseconds","symbol_ids":["WerpSetMaxProcessHoldMilliseconds"]}
 {"@id":"__imp_load_DsMakePasswordCredentialsWWorker","symbol_ids":["__imp_load_DsMakePasswordCredentialsWWorker"]}
+{"@id":"wil_RtlStagingConfig_RecordFeatureUsage","symbol_ids":["wil_RtlStagingConfig_RecordFeatureUsage"]}

@@ -1,3 +1,4 @@
+{"@id":"<lambda_1ce9354cf961d6a5dd0d8c7a6b43b136>::operator()","symbol_ids":["<lambda_1ce9354cf961d6a5dd0d8c7a6b43b136>::operator()"]}
 {"@id":"?Verify@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
 {"@id":"AppPolicyGetShowDeveloperDiagnostic","symbol_ids":["AppPolicyGetShowDeveloperDiagnostic"]}
 {"@id":"ApplicationUserModelIdFromProductId","symbol_ids":["ApplicationUserModelIdFromProductId","DabInitialize","DfsrAbortDemotionW","DfsrAbortPromotionW","DfsrCommitDemotionW","DfsrCommitPromotionW","DfsrDeleteSysvolMember","DfsrPrepareForDemotionUsingCredW","DfsrPrepareForDemotionW","DfsrPrepareForPromotionW","DfsrStartDemotionW","DfsrStartPromotionW","DfsrWaitForDemotionW","DfsrWaitForPromotionW","PackageFullNameFromProductId","PackageIdFromProductId","PackageRelativeApplicationIdFromProductId","ProductIdFromPackageFamilyName","SaferiRegisterExtensionDll"]}
@@ -13,6 +14,5 @@
 {"@id":"PublishStateChangeNotification","symbol_ids":["PublishStateChangeNotification"]}
 {"@id":"QueryAssociations","symbol_ids":["QueryAssociations"]}
 {"@id":"SetSecurityDescriptorControl","symbol_ids":["SetSecurityDescriptorControl"]}
-{"@id":"SqmAddToStream","symbol_ids":["SqmAddToStream"]}
 {"@id":"StmWrite","symbol_ids":["StmWrite"]}
 {"@id":"VerifyPackageId","symbol_ids":["VerifyPackageId"]}

@@ -14,4 +14,3 @@
 {"@id":"WaitForDebugEventEx","symbol_ids":["WaitForDebugEventEx"]}
 {"@id":"WerpLaunchAeDebug","symbol_ids":["WerpLaunchAeDebug"]}
 {"@id":"__imp_load_GetTimeFormatAWorker","symbol_ids":["__imp_load_GetTimeFormatAWorker"]}
-{"@id":"wil::details::lambda_call<<lambda_32c94dc2cd55a4f257be734e37ae2210> >::~lambda_call<<lambda_32c94dc2cd55a4f257be734e37ae2210> >","symbol_ids":["wil::details::lambda_call<<lambda_32c94dc2cd55a4f257be734e37ae2210> >::~lambda_call<<lambda_32c94dc2cd55a4f257be734e37ae2210> >"]}

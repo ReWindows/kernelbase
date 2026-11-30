@@ -1,6 +1,5 @@
 {"@id":"??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z","symbol_ids":["??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z","Common::AutoPtr<Common::StringBuffer,&Common::AutoPtrDeallocate<Common::StringBuffer> >::operator="]}
-{"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","symbol_ids":["?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_AllowFullTrustUWP@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z","symbol_ids":["?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_AllowFullTrustUWP@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z","wil::Feature<__WilFeatureTraits_Feature_AllowFullTrustUWP>::GetCachedFeatureEnabledState"]}
+{"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","symbol_ids":["?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","StateAtom::FindSetting"]}
 {"@id":"?GetStatus@Internal@ARI@@YAJPEBGPEAI@Z","symbol_ids":["?GetStatus@Internal@ARI@@YAJPEBGPEAI@Z","ARI::Internal::GetStatus"]}
 {"@id":"AdjustTokenGroups","symbol_ids":["AdjustTokenGroups"]}
 {"@id":"CreateFileInternal","symbol_ids":["CreateFileInternal"]}
@@ -15,7 +14,6 @@
 {"@id":"RegEnumKeyExA#1","symbol_ids":["RegEnumKeyExA"]}
 {"@id":"RemoveScriptFromLocaleName","symbol_ids":["RemoveScriptFromLocaleName"]}
 {"@id":"RtlUnhandledExceptionFilter","symbol_ids":["RtlUnhandledExceptionFilter"]}
-{"@id":"ValidateNumericalRange","symbol_ids":["ValidateNumericalRange"]}
 {"@id":"WSAAccept","symbol_ids":["WSAAccept"]}
 {"@id":"__imp_load_RemoteRegQueryValueWrapper","symbol_ids":["__imp_load_RemoteRegQueryValueWrapper"]}
 {"@id":"__imp_load_TermsrvRestoreKey","symbol_ids":["__imp_load_TermsrvRestoreKey"]}

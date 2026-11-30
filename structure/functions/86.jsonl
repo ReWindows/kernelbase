@@ -1,7 +1,7 @@
 {"@id":"??$FormatPublisherId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z","symbol_ids":["??$FormatPublisherId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"]}
+{"@id":"??$StringContains@PEBG@ReservedForLocalUse@@YA_NPEBG0@Z","symbol_ids":["??$StringContains@PEBG@ReservedForLocalUse@@YA_NPEBG0@Z"]}
 {"@id":"?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z","symbol_ids":["?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z"]}
 {"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","symbol_ids":["?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","AppXMiniRepository::Open"]}
-{"@id":"?Provider@StateManagerTelemetry@@SAQEBU_TlgProvider_t@@XZ","symbol_ids":["?Provider@StateManagerTelemetry@@SAQEBU_TlgProvider_t@@XZ"]}
 {"@id":"BadMemoryWnfCallback","symbol_ids":["BadMemoryWnfCallback"]}
 {"@id":"DsFreeNgcKey","symbol_ids":["DsFreeNgcKey"]}
 {"@id":"GetResourceDirectory","symbol_ids":["GetResourceDirectory"]}
@@ -23,4 +23,4 @@
 {"@id":"ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv","symbol_ids":["ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv"]}
 {"@id":"lstrcpynW$filt$0","symbol_ids":["lstrcpynW$filt$0"]}
 {"@id":"lstrlenA$filt$0","symbol_ids":["lstrlenA$filt$0"]}
-{"@id":"udat_open","symbol_ids":["udat_open"]}
+{"@id":"udat_open","symbol_ids":["udat_open","ureldatefmt_combineDateAndTime"]}

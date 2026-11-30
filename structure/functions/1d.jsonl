@@ -9,6 +9,7 @@
 {"@id":"GetMBCompMB","symbol_ids":["GetMBCompMB"]}
 {"@id":"GetStdHandle","symbol_ids":["GetStdHandle"]}
 {"@id":"HeapDestroy","symbol_ids":["HeapDestroy"]}
+{"@id":"McTemplateU0q_EtwEventWriteTransfer","symbol_ids":["McTemplateU0q_EtwEventWriteTransfer"]}
 {"@id":"NeedCurrentDirectoryForExePathW","symbol_ids":["NeedCurrentDirectoryForExePathW"]}
 {"@id":"PathCchAddBackslash","symbol_ids":["PathCchAddBackslash"]}
 {"@id":"PerfpFindQuery","symbol_ids":["PerfpFindQuery"]}

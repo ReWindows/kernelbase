@@ -1,4 +1,4 @@
-{"@id":"<lambda_db67f683aebd65692e409abb456f5147>::operator()","symbol_ids":["<lambda_db67f683aebd65692e409abb456f5147>::operator()"]}
+{"@id":"?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0I@Z","symbol_ids":["?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0I@Z"]}
 {"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z","symbol_ids":["?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"]}
 {"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z","symbol_ids":["?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z","StringCchVPrintfW"]}
 {"@id":"BaseDllFormatMessage","symbol_ids":["BaseDllFormatMessage"]}
@@ -7,4 +7,5 @@
 {"@id":"CoCreateUserBroker","symbol_ids":["CoCreateUserBroker"]}
 {"@id":"GetModuleFileNameA","symbol_ids":["GetModuleFileNameA"]}
 {"@id":"TZItoRTL_TZI","symbol_ids":["TZItoRTL_TZI"]}
+{"@id":"WerpSetMaxProcessHoldMilliseconds$fin$0","symbol_ids":["WerpSetMaxProcessHoldMilliseconds$fin$0"]}
 {"@id":"__imp_load_FreeGPOListInternalAWorker","symbol_ids":["__imp_load_FreeGPOListInternalAWorker"]}

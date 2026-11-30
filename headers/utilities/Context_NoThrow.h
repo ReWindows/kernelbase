@@ -14,8 +14,8 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGAEAI@Z
     long GetField(unsigned short const *, unsigned int &);
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1Context_NoThrow@Cache@StateRepository@@QEAA@XZ
-    ~Context_NoThrow();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?OpenSubContext@Context_NoThrow@Cache@StateRepository@@QEAAJAEAV123@PEBGW4SRCacheFlags@@AEA_N@Z
+    long OpenSubContext(::StateRepository::Cache::Context_NoThrow &, unsigned short const *, int, bool &);
 };
 } // namespace StateRepository::Cache

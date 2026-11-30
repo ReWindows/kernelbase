@@ -1,6 +1,8 @@
+{"@id":"?PackageSidToPackageCapabilitySid@PackageSid@@SAJQEAXPEAPEAX@Z","symbol_ids":["?PackageSidToPackageCapabilitySid@PackageSid@@SAJQEAXPEAPEAX@Z"]}
 {"@id":"ConsoleSanitizeStandardIoObjects","symbol_ids":["ConsoleSanitizeStandardIoObjects"]}
 {"@id":"FindCloseChangeNotification","symbol_ids":["FindCloseChangeNotification"]}
 {"@id":"FindNextFileW","symbol_ids":["FindNextFileW"]}
+{"@id":"GetHrtfEngineMinFrameCount","symbol_ids":["GetHrtfEngineMinFrameCount"]}
 {"@id":"GetThreadPreferredUILanguages","symbol_ids":["GetThreadPreferredUILanguages"]}
 {"@id":"HttpIsHostHstsEnabled","symbol_ids":["HttpIsHostHstsEnabled"]}
 {"@id":"MakeTreeValueCanonical","symbol_ids":["MakeTreeValueCanonical"]}

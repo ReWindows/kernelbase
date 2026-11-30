@@ -1,4 +1,6 @@
+{"@id":"?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGW4ProcessPackageGraphEntryFlags@2@@Z","symbol_ids":["?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGW4ProcessPackageGraphEntryFlags@2@@Z","ARI::ProcessPackageGraphEntry::Attach"]}
 {"@id":"?EscapeSpaces@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?EscapeSpaces@@YAJPEBGPEAVShStrW@@K@Z"]}
+{"@id":"?OpenIndex@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@PEBGAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?OpenIndex@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@PEBGAEAVContext_NoThrow@34@AEA_N@Z","StateRepository::Cache::Entity::PackageExternalLocation_NoThrow::OpenIndex"]}
 {"@id":"?WerpAddRuntimeDllToPEB@@YAJPEAU_WER_RUNTIME_DLL@@PEAH@Z","symbol_ids":["?WerpAddRuntimeDllToPEB@@YAJPEAU_WER_RUNTIME_DLL@@PEAH@Z","WerpAddRuntimeDllToPEB"]}
 {"@id":"?_FindPackagesByPackageFamily@ReservedForLocalUse@@YAJPEBGIPEAIPEAPEAG1PEAG11@Z","symbol_ids":["?_FindPackagesByPackageFamily@ReservedForLocalUse@@YAJPEBGIPEAIPEAPEAG1PEAG11@Z","ReservedForLocalUse::_FindPackagesByPackageFamily"]}
 {"@id":"BaseInitAppcompatCacheSupport","symbol_ids":["BaseInitAppcompatCacheSupport"]}
@@ -21,4 +23,5 @@
 {"@id":"__GSHandlerCheck_SEH","symbol_ids":["__GSHandlerCheck_SEH"]}
 {"@id":"__imp_load_BaseRegCreateKey","symbol_ids":["__imp_load_BaseRegCreateKey"]}
 {"@id":"__imp_load_QuirkIsEnabledForPackage3Worker","symbol_ids":["__imp_load_QuirkIsEnabledForPackage3Worker"]}
+{"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}
 {"@id":"lstrcmpi","symbol_ids":["lstrcmpi","lstrcmpiA"]}

@@ -1,8 +1,8 @@
+{"@id":"<lambda_00743eba49e0fb7535ab7504a9925589>::operator()","symbol_ids":["<lambda_00743eba49e0fb7535ab7504a9925589>::operator()"]}
 {"@id":"??$Allocate@PEAU_MRT_RESOURCES@DependencyMiniRepository@ARI@@@ARI@@YAPEAPEAU_MRT_RESOURCES@DependencyMiniRepository@0@_K@Z","symbol_ids":["??$Allocate@PEAU_MRT_RESOURCES@DependencyMiniRepository@ARI@@@ARI@@YAPEAPEAU_MRT_RESOURCES@DependencyMiniRepository@0@_K@Z"]}
-{"@id":"??1Manager_NoThrow@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1Manager_NoThrow@Cache@StateRepository@@QEAA@XZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DeployCentennialAppsOnWCOSWithVAILProxy@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z","symbol_ids":["?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DeployCentennialAppsOnWCOSWithVAILProxy@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z","wil::Feature<__WilFeatureTraits_Feature_DeployCentennialAppsOnWCOSWithVAILProxy>::GetCachedFeatureEnabledState"]}
 {"@id":"?IsInsignificantWhite@@YAHG@Z","symbol_ids":["?IsInsignificantWhite@@YAHG@Z"]}
-{"@id":"?_FindMetadataByKey@@YAJPEBGPEAPEAU_WER_METADATA@@1@Z","symbol_ids":["?_FindMetadataByKey@@YAJPEBGPEAPEAU_WER_METADATA@@1@Z"]}
+{"@id":"?OpenByPackageFamily@PackageIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z","symbol_ids":["?OpenByPackageFamily@PackageIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z"]}
+{"@id":"?_FindMetadataByKey@@YAJPEBGPEAPEAU_WER_METADATA@@1@Z","symbol_ids":["?_FindMetadataByKey@@YAJPEBGPEAPEAU_WER_METADATA@@1@Z","_FindMetadataByKey"]}
 {"@id":"?get@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAAPEAVStateManagerTelemetry@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAAPEAVStateManagerTelemetry@@P6AXXZ@Z"]}
 {"@id":"DsFreePasswordCredentials","symbol_ids":["DsFreePasswordCredentials"]}
 {"@id":"EnumProcessModulesEx","symbol_ids":["EnumProcessModulesEx","K32EnumProcessModulesEx"]}

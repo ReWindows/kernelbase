@@ -1,7 +1,6 @@
 {"@id":"??$FormatName@DPEBD@ReservedForLocalUse@@YA_NPEBDIAEAIPEAD@Z","symbol_ids":["??$FormatName@DPEBD@ReservedForLocalUse@@YA_NPEBDIAEAIPEAD@Z"]}
 {"@id":"?FeedUntil@URL@@AEAAPEBGPEBGPEAVURL_STRING@@GGGG@Z","symbol_ids":["?FeedUntil@URL@@AEAAPEBGPEBGPEAVURL_STRING@@GGGG@Z"]}
 {"@id":"?GetStringRegValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAPEAG@Z","symbol_ids":["?GetStringRegValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAPEAG@Z"]}
-{"@id":"?GetUInt32Value@RegistryKey@Common@@QEAAJPEBGPEAI@Z","symbol_ids":["?GetUInt32Value@RegistryKey@Common@@QEAAJPEBGPEAI@Z"]}
 {"@id":"?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z","symbol_ids":["?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z","_PrivUpdateUSKeyComponent"]}
 {"@id":"BaseRegGetClassKeyValueState","symbol_ids":["BaseRegGetClassKeyValueState"]}
 {"@id":"CheckEnumFlags","symbol_ids":["CheckEnumFlags"]}
@@ -9,7 +8,6 @@
 {"@id":"GetExtensionProperty2","symbol_ids":["GetExtensionProperty2"]}
 {"@id":"QueryFullProcessImageNameW","symbol_ids":["QueryFullProcessImageNameW"]}
 {"@id":"SetSystemTime","symbol_ids":["SetSystemTime"]}
-{"@id":"SetUserLocale","symbol_ids":["SetUserLocale"]}
 {"@id":"_PrivCopyOffloadStatus","symbol_ids":["_PrivCopyOffloadStatus"]}
 {"@id":"__imp_load_MIDL_user_free_Ext","symbol_ids":["__imp_load_MIDL_user_free_Ext"]}
 {"@id":"__imp_load_TermsrvGetWindowsDirectoryA","symbol_ids":["__imp_load_TermsrvGetWindowsDirectoryA"]}

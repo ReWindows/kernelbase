@@ -1,8 +1,8 @@
-{"@id":"<lambda_f19b6cf5df6e37e0d0efcf19544da69d>::operator()","symbol_ids":["<lambda_f19b6cf5df6e37e0d0efcf19544da69d>::operator()"]}
 {"@id":"??$FormatResourceId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z","symbol_ids":["??$FormatResourceId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"]}
 {"@id":"?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z","symbol_ids":["?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z","CopyOutW"]}
-{"@id":"?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ","symbol_ids":["?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ"]}
+{"@id":"?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ","symbol_ids":["?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ","StateEnumerator<RegKeyItemFetcher>::EnumerateNextItem"]}
 {"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z","symbol_ids":["?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"]}
+{"@id":"?Open@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?Open@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"]}
 {"@id":"?WerpStringOnlyContainsChars@@YAHPEBG0@Z","symbol_ids":["?WerpStringOnlyContainsChars@@YAHPEBG0@Z"]}
 {"@id":"CloseStateChangeNotification","symbol_ids":["CloseStateChangeNotification"]}
 {"@id":"ConnectNamedPipe","symbol_ids":["ConnectNamedPipe"]}
@@ -10,3 +10,4 @@
 {"@id":"RegRestoreKeyA","symbol_ids":["RegRestoreKeyA"]}
 {"@id":"WerpGetRecoveryRoutine$fin$0","symbol_ids":["WerpGetRecoveryRoutine$fin$0"]}
 {"@id":"__imp_load_BasepReleaseAppXContext","symbol_ids":["__imp_load_BasepReleaseAppXContext"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >::NotifyFailure"]}

@@ -10,6 +10,7 @@
 {"@id":"GetNativeSystemInfo","symbol_ids":["GetNativeSystemInfo"]}
 {"@id":"GetProcessPriorityBoost","symbol_ids":["GetProcessPriorityBoost"]}
 {"@id":"GetSystemFirmwareTable$fin$0","symbol_ids":["GetSystemFirmwareTable$fin$0"]}
+{"@id":"IsMrtResourceRedirectionEnabled","symbol_ids":["IsMrtResourceRedirectionEnabled"]}
 {"@id":"OleUIBusyA","symbol_ids":["OleUIBusyA","OleUIBusyW","OleUIChangeIconA","OleUIChangeIconW","OleUIChangeSourceA","OleUIChangeSourceW","OleUIConvertA","OleUIConvertW","OleUIEditLinksA","OleUIEditLinksW","OleUIInsertObjectA","OleUIInsertObjectW","OleUIObjectPropertiesA","OleUIObjectPropertiesW","OleUIPasteSpecialA","OleUIPasteSpecialW"]}
 {"@id":"PSCreatePropertyStoreFromObject","symbol_ids":["PSCreatePropertyStoreFromObject"]}
 {"@id":"PsmIsValidKey","symbol_ids":["PsmIsValidKey"]}

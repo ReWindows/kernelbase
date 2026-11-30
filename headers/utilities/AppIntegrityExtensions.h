@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 5 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 8 member(s).
 class AppIntegrityExtensions {
 public:
     class PackageValidationData;
@@ -17,8 +17,17 @@ private:
     // Symbol: ?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z
     static long GenerateListOfPackagesToValidate(_APPX_PROCESS_CONTEXT *, bool, unsigned short const *, void *, _SINGLE_LIST_ENTRY * *, unsigned int *, ZuneMusicRepairer * *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetIsPackageIntegrityForContentEnabledFromSRCache@AppIntegrityExtensions@@CAJPEBGPEA_N@Z
+    static long GetIsPackageIntegrityForContentEnabledFromSRCache(unsigned short const *, bool *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetIsPackageStageInPlaceFromSRCache@AppIntegrityExtensions@@CAJPEBGPEA_N@Z
+    static long GetIsPackageStageInPlaceFromSRCache(unsigned short const *, bool *);
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetWindowsAppsLocation@AppIntegrityExtensions@@CAJPEAPEAG@Z
     static long GetWindowsAppsLocation(unsigned short * *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsIntegrityCheckRequiredSideloadedApp@AppIntegrityExtensions@@CA_NW4PackageOrigin@@PEBG@Z
+    static bool IsIntegrityCheckRequiredSideloadedApp(int, unsigned short const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ValidationThreadPoolCallback@AppIntegrityExtensions@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z
     static void ValidationThreadPoolCallback(_TP_CALLBACK_INSTANCE *, void *, _TP_WORK *);

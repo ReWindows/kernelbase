@@ -1,15 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 12 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 10 member(s).
 class StateContainer {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@StateContainer@@SAJAEBV1@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z
     static long Create(StateContainer const &, unsigned short const *, int, StateContainer * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z
-    static long Create(StateSpace &, int, unsigned short const *, int, StateContainer * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z
     long CreateContainerKey(HKEY__*, unsigned short const *, unsigned long, int);
@@ -32,6 +29,6 @@ public:
     // Symbol: ?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z
     long ReadSetting(unsigned short const *, int *, unsigned char *, unsigned int *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@PEAEIPEBU_FILETIME@@@Z
-    long WriteSetting(unsigned short const *, int, unsigned char *, unsigned int, _FILETIME const *);
+    // Symbol: ?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@QEAEIPEBU_FILETIME@@@Z
+    long WriteSetting(unsigned short const *, int, unsigned char * const, unsigned int, _FILETIME const *);
 };

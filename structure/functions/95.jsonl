@@ -1,6 +1,6 @@
-{"@id":"<lambda_a6de0827107e9706a45e5301b0d70901>::operator()","symbol_ids":["<lambda_a6de0827107e9706a45e5301b0d70901>::operator()"]}
 {"@id":"??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z","symbol_ids":["??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z","AutoPtrRtlHeapDeallocate<unsigned char>"]}
 {"@id":"??$IsPublisherValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z","symbol_ids":["??$IsPublisherValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z"]}
+{"@id":"?FindByPackageFamily@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JAEAVPackageIndexIterator_NoThrow@234@@Z","symbol_ids":["?FindByPackageFamily@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JAEAVPackageIndexIterator_NoThrow@234@@Z"]}
 {"@id":"?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z","symbol_ids":["?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z"]}
 {"@id":"?UpdateStatus@Internal@ARI@@YAJPEBGII@Z","symbol_ids":["?UpdateStatus@Internal@ARI@@YAJPEBGII@Z","ARI::Internal::UpdateStatus"]}
 {"@id":"CreatePipe","symbol_ids":["CreatePipe"]}

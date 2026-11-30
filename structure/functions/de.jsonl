@@ -6,9 +6,9 @@
 {"@id":"FindCurrencyLocaleHashNode","symbol_ids":["FindCurrencyLocaleHashNode"]}
 {"@id":"GetConsoleCommandHistoryLengthA","symbol_ids":["GetConsoleCommandHistoryLengthA"]}
 {"@id":"IsQuirkIsEnabledForPackage3WorkerPresent","symbol_ids":["IsQuirkIsEnabledForPackage3WorkerPresent","IsQuirkIsEnabledForPackage4WorkerPresent"]}
-{"@id":"McTemplateU0qjzq","symbol_ids":["McTemplateU0qjzq"]}
 {"@id":"PcwCreateQuery","symbol_ids":["PcwCreateQuery"]}
 {"@id":"RegEnumValueW","symbol_ids":["RegEnumValueW"]}
 {"@id":"SqmGetFlags","symbol_ids":["SqmGetFlags"]}
 {"@id":"UrlCombineA","symbol_ids":["UrlCombineA"]}
 {"@id":"__imp_load_BaseRegOpenKey","symbol_ids":["__imp_load_BaseRegOpenKey"]}
+{"@id":"api_ms_win_shcore_taskpool_l1_1_0_SHTaskPoolGetCurrentThreadLifetime","symbol_ids":["api_ms_win_shcore_taskpool_l1_1_0_SHTaskPoolGetCurrentThreadLifetime","api_ms_win_shcore_taskpool_l1_1_0_SHTaskPoolQueueTask","api_ms_win_shcore_thread_l1_1_0_SHCreateThreadRef","api_ms_win_shcore_thread_l1_1_0_SHGetThreadRef"]}

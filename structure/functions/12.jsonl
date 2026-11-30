@@ -1,10 +1,9 @@
-{"@id":"<lambda_6127a19f1fa6fa22414a3558465356bf>::operator()","symbol_ids":["<lambda_6127a19f1fa6fa22414a3558465356bf>::operator()"]}
 {"@id":"??$FormatName@GPEBG@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z","symbol_ids":["??$FormatName@GPEBG@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z"]}
+{"@id":"?ConvertToPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJIIIIPEBU_PACKAGE_MUTABLE_PATHS@23@W4PackagePathType@@IPEAEAEAI@Z","symbol_ids":["?ConvertToPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJIIIIPEBU_PACKAGE_MUTABLE_PATHS@23@W4PackagePathType@@IPEAEAEAI@Z","ARI::DependencyMiniRepository::_DEPENDENCY_GRAPH::ConvertToPackageInfo"]}
 {"@id":"?EtwDynamicPropertiesError@ReservedForLocalUse@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG@Z","symbol_ids":["?EtwDynamicPropertiesError@ReservedForLocalUse@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG@Z"]}
 {"@id":"?GetAppContainerSidFromToken@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAPEAX@Z","symbol_ids":["?GetAppContainerSidFromToken@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAPEAX@Z","AppContainerRegistration::GetAppContainerSidFromToken"]}
 {"@id":"?_SetStr@ShStrA@@AEAAJPEBGK@Z","symbol_ids":["?_SetStr@ShStrA@@AEAAJPEBGK@Z","ShStrA::_SetStr"]}
 {"@id":"AddRefActCtx","symbol_ids":["AddRefActCtx"]}
-{"@id":"AppModelPolicy_GetPolicy","symbol_ids":["AppModelPolicy_GetPolicy"]}
 {"@id":"CleanLocaleName","symbol_ids":["CleanLocaleName"]}
 {"@id":"ClearCommError","symbol_ids":["ClearCommError"]}
 {"@id":"GetCommModemStatus","symbol_ids":["GetCommModemStatus"]}
@@ -15,4 +14,3 @@
 {"@id":"PssFreeSnapshot","symbol_ids":["PssFreeSnapshot"]}
 {"@id":"ReadStateContainerValue","symbol_ids":["ReadStateContainerValue"]}
 {"@id":"StrStrNIW","symbol_ids":["StrStrNIW"]}
-{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_e5ff25e01e0041ec71627f397b1b62de> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_e5ff25e01e0041ec71627f397b1b62de> >::NotifyFailure"]}

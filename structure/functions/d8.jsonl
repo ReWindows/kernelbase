@@ -1,11 +1,10 @@
-{"@id":"<lambda_1903419dff9233e619411184042745de>::operator()","symbol_ids":["<lambda_1903419dff9233e619411184042745de>::operator()"]}
 {"@id":"?Append@Key_NoThrow@Cache@StateRepository@@QEAAJPEBG@Z","symbol_ids":["?Append@Key_NoThrow@Cache@StateRepository@@QEAAJPEBG@Z","StateRepository::Cache::Key_NoThrow::Append"]}
-{"@id":"?TpmSetInstance@@YAEPEAVCTpmCoreClass@@@Z","symbol_ids":["?TpmSetInstance@@YAEPEAVCTpmCoreClass@@@Z","EfsDllGetUserInfo","IsAnimationsEnabled","IsPalette","ext_ms_win_dx_d3dkmt_dxcore_l1_1_0_D3DKMTCheckExclusiveOwnership"]}
+{"@id":"?TpmSetInstance@@YAEPEAVCTpmCoreClass@@@Z","symbol_ids":["?TpmSetInstance@@YAEPEAVCTpmCoreClass@@@Z","EfsDllGetUserInfo","IsAnimationsEnabled","IsPalette","ext_ms_win_dx_d3dkmt_dxcore_l1_1_0_D3DKMTCheckExclusiveOwnership","ext_ms_win_dx_d3dkmt_dxcore_l1_1_1_D3DKMTCheckExclusiveOwnership"]}
 {"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z","symbol_ids":["?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"]}
 {"@id":"BaseValidateFQDnsName","symbol_ids":["BaseValidateFQDnsName"]}
-{"@id":"CfAbortOperation","symbol_ids":["CfAbortOperation","CfDehydratePlaceholder","CfDehydratePlaceholderEx","CfEnumAppPolicy","CfGetLastSyncStatus","CfGetPlaceholderInfo","CfGetSyncRootInfoByHandle","CfGetSyncRootInfoByPath","CfHydratePlaceholder","CfLockProperties","CfOpenAppPolicy","CfOpenProgressEvent","CfQueryProgress","CfRegisterSyncRoot","CfRetrieveProperties","CfSetAppPolicy","CfSetCorrelationVector","CfSetPinState","CfStoreProperties","CfUnlockProperties","CfUnregisterSyncRoot","GetPrintOutputInfo","ReportJobProcessingProgress"]}
+{"@id":"CfAbortOperation","symbol_ids":["CfAbortOperation","CfDehydratePlaceholder","CfDehydratePlaceholderEx","CfEnumAppPolicy","CfGetLastSyncStatus","CfGetPlaceholderInfo","CfGetSyncRootInfoByHandle","CfGetSyncRootInfoByPath","CfHydratePlaceholder","CfLockProperties","CfOpenAppPolicy","CfOpenProgressEvent","CfQueryProgress","CfRegisterSyncRoot","CfRetrieveProperties","CfSetAppPolicy","CfSetCorrelationVector","CfSetPinState","CfStoreProperties","CfUnlockProperties","CfUnregisterSyncRoot","DPA_LoadStream","DPA_SaveStream","EDL_AddNewDomain","EDL_GetDomainFromUri","EDL_InitializeAllowedDomainsList","EDL_IsDomainAllowed","EnumInHiveKey","EnumInHiveValue","EnumValue","GetBrowserBrokerInterface","GetPrintOutputInfo","GetTimestampValue","IEGetThreadRef","MarkUpgradedValue","ReportJobProcessingProgress"]}
 {"@id":"CoAddRefServerProcess","symbol_ids":["CoAddRefServerProcess","GetVersionExW_WinBLUE","HBA_GetAdapterAttributes","HBA_GetAdapterName","HBA_GetAdapterPortAttributes","ImmGetGuideLineW","ShellReturnToWelcome","SwitchedGetFileVersionInfo_WinBLUE"]}
-{"@id":"CreateNavClient","symbol_ids":["CreateNavClient","CreateUriWithFragment","ShowModelessHTMLDialog","WSDCreateDeviceHost2","WSDCreateDeviceHostAdvanced","WSDCreateDeviceProxyAdvanced","WSDCreateMetadataAgent","WSDGenerateFaultEx"]}
+{"@id":"CsrBaseClientConnectToServer","symbol_ids":["CsrBaseClientConnectToServer"]}
 {"@id":"EqualDomainSid","symbol_ids":["EqualDomainSid"]}
 {"@id":"FillConsoleOutput","symbol_ids":["FillConsoleOutput"]}
 {"@id":"FindSortHashNode","symbol_ids":["FindSortHashNode"]}
@@ -18,5 +17,6 @@
 {"@id":"SetConsoleScreenBufferInfoEx","symbol_ids":["SetConsoleScreenBufferInfoEx"]}
 {"@id":"WSAGetLastError","symbol_ids":["WSAGetLastError"]}
 {"@id":"__imp_load_BasepReleaseSxsCreateProcessUtilityStruct","symbol_ids":["__imp_load_BasepReleaseSxsCreateProcessUtilityStruct"]}
+{"@id":"__imp_load_ConvertStringSidToSidW","symbol_ids":["__imp_load_ConvertStringSidToSidW"]}
 {"@id":"__imp_load_FindActCtxSectionStringWWorker","symbol_ids":["__imp_load_FindActCtxSectionStringWWorker"]}
 {"@id":"api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA","symbol_ids":["api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA","api_ms_win_security_provider_ansi_l1_1_0_GetNamedSecurityInfoA","api_ms_win_security_provider_ansi_l1_1_0_SetEntriesInAclA","api_ms_win_security_provider_ansi_l1_1_0_SetNamedSecurityInfoA","api_ms_win_security_provider_l1_1_0_GetExplicitEntriesFromAclW","api_ms_win_security_provider_l1_1_0_GetNamedSecurityInfoW","api_ms_win_security_provider_l1_1_0_GetSecurityInfo","api_ms_win_security_provider_l1_1_0_SetEntriesInAclW","api_ms_win_security_provider_l1_1_0_SetNamedSecurityInfoW","api_ms_win_security_provider_l1_1_0_SetSecurityInfo"]}

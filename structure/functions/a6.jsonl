@@ -5,7 +5,6 @@
 {"@id":"?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
 {"@id":"GetGeoInfoFromRegionName","symbol_ids":["GetGeoInfoFromRegionName"]}
 {"@id":"IsGetEnterpriseActionForCopyPresent","symbol_ids":["IsGetEnterpriseActionForCopyPresent"]}
-{"@id":"NlsEventDataDescCreate","symbol_ids":["NlsEventDataDescCreate"]}
 {"@id":"PSLookupPropertyHandlerCLSID","symbol_ids":["PSLookupPropertyHandlerCLSID","PropVariantToGUID","SHCLSIDFromString","SHKnownFolderFromCSIDL","VariantToGUID"]}
 {"@id":"PssWalkSnapshot","symbol_ids":["PssWalkSnapshot"]}
 {"@id":"SetSecurityDescriptorRMControl","symbol_ids":["SetSecurityDescriptorRMControl"]}

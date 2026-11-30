@@ -1,4 +1,5 @@
-{"@id":"<lambda_9f5d275f42b0c25e6f6854e2f256b3cc>::operator()","symbol_ids":["<lambda_9f5d275f42b0c25e6f6854e2f256b3cc>::operator()"]}
+{"@id":"?IsSeparator@@YAHPEBG@Z","symbol_ids":["?IsSeparator@@YAHPEBG@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?RtlStringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?RtlStringCchCatW@@YAJPEAG_KPEBG@Z","RtlStringCchCatW"]}
 {"@id":"ComSvcsLogError","symbol_ids":["ComSvcsLogError"]}
 {"@id":"CreateThreadpool","symbol_ids":["CreateThreadpool"]}
@@ -11,6 +12,7 @@
 {"@id":"PerfStartProvider","symbol_ids":["PerfStartProvider"]}
 {"@id":"SHLoadIndirectString","symbol_ids":["SHLoadIndirectString"]}
 {"@id":"SetPrivateObjectSecurity","symbol_ids":["SetPrivateObjectSecurity"]}
+{"@id":"TraceLoggingRegisterEx_EtwEventRegister_EtwEventSetInformation","symbol_ids":["TraceLoggingRegisterEx_EtwEventRegister_EtwEventSetInformation"]}
 {"@id":"UrlIsOpaqueA","symbol_ids":["UrlIsOpaqueA"]}
 {"@id":"VerifyScripts","symbol_ids":["VerifyScripts"]}
 {"@id":"WriteConsoleOutputW","symbol_ids":["WriteConsoleOutputW"]}

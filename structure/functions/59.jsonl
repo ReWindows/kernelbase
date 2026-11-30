@@ -1,6 +1,6 @@
-{"@id":"??1?$unique_ptr@VStateAtom@@U?$default_delete@VStateAtom@@@wistd@@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@VStateAtom@@U?$default_delete@VStateAtom@@@wistd@@@wistd@@QEAA@XZ"]}
 {"@id":"?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z","symbol_ids":["?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z"]}
-{"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","symbol_ids":["?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"]}
+{"@id":"?ContextToObject@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","symbol_ids":["?ContextToObject@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"]}
+{"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","symbol_ids":["?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","StateContainer::ReadSetting"]}
 {"@id":"EnumResourceNamesInternal$filt$1","symbol_ids":["EnumResourceNamesInternal$filt$1"]}
 {"@id":"FindFirstFreeAce","symbol_ids":["FindFirstFreeAce"]}
 {"@id":"FindNextVolumeW","symbol_ids":["FindNextVolumeW"]}

@@ -1,3 +1,4 @@
+{"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@43@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@43@Z"]}
 {"@id":"BasepRequestCompressedTrafficForFile","symbol_ids":["BasepRequestCompressedTrafficForFile"]}
 {"@id":"CoInternetCombineUrlEx","symbol_ids":["CoInternetCombineUrlEx"]}
 {"@id":"ConsoleCreateHandle","symbol_ids":["ConsoleCreateHandle"]}
@@ -15,3 +16,4 @@
 {"@id":"SetConsoleWindowInfo","symbol_ids":["SetConsoleWindowInfo"]}
 {"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}
 {"@id":"__imp_load_FindActCtxSectionGuidWorker","symbol_ids":["__imp_load_FindActCtxSectionGuidWorker"]}
+{"@id":"api_ms_win_downlevel_advapi32_l2_1_0_OpenTraceW","symbol_ids":["api_ms_win_downlevel_advapi32_l2_1_0_OpenTraceW"]}

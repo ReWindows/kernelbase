@@ -1,15 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 37 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 35 member(s).
 class StateSpace {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z
-    static long Create(void *, unsigned short const *, StateSpace * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z
     static long Create(unsigned short const *, unsigned short const *, StateSpace * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z
+    static long Create(void *, unsigned short const *, StateSpace * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@StateSpace@@SAJPEAPEAV1@@Z
     static long Create(StateSpace * *);
@@ -19,9 +19,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z
     static long CreateWithSid(void *, unsigned short const *, StateSpace * *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z
-    long GetAppDataFolder(unsigned short *, unsigned int *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z
     long GetHive(int, HKEY__* *);
@@ -52,9 +49,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetStateVersion@StateSpace@@QEAAJPEAIPEAH@Z
     long GetStateVersion(unsigned int *, int *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetSystemAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z
-    long GetSystemAppDataFolder(unsigned short *, unsigned int *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z
     long GetSystemAppDataKey(HKEY__* *, unsigned short *, unsigned int *);
@@ -99,8 +93,8 @@ private:
     // Symbol: ?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z
     long GetStructuredSystemAppDataPath(HKEY__* *, WindissectOpaque * *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetSubfolderPath@StateSpace@@AEAAJPEAUBucketRootPath@1@PEBGIPEAGPEAI@Z
-    long GetSubfolderPath(WindissectOpaque *, unsigned short const *, unsigned int, unsigned short *, unsigned int *);
+    // Symbol: ?GetSubfolderPath@StateSpace@@AEAAJPEBUBucketRootPath@1@PEBGIPEAGPEAI@Z
+    long GetSubfolderPath(WindissectOpaque const *, unsigned short const *, unsigned int, unsigned short *, unsigned int *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetSystemMetadataPathForPackageFamily@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z
     long GetSystemMetadataPathForPackageFamily(WindissectOpaque * *);

@@ -1,6 +1,5 @@
-{"@id":"<lambda_e5ff25e01e0041ec71627f397b1b62de>::operator()","symbol_ids":["<lambda_e5ff25e01e0041ec71627f397b1b62de>::operator()"]}
 {"@id":"?DebugBreak@details@wil@@YAXXZ","symbol_ids":["?DebugBreak@details@wil@@YAXXZ","DebugBreak"]}
-{"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z","symbol_ids":["?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z"]}
+{"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z","symbol_ids":["?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z","WerpGetHeaderFromProcess"]}
 {"@id":"BigStrcat","symbol_ids":["BigStrcat","DsrWriteAutoJoinSvcAdminEvent","DsrWriteAutoJoinSvcDebugEvent"]}
 {"@id":"CheckForPackageRequiringLookaside","symbol_ids":["CheckForPackageRequiringLookaside"]}
 {"@id":"DisconnectNamedPipe","symbol_ids":["DisconnectNamedPipe"]}
@@ -16,3 +15,4 @@
 {"@id":"_CreateHandle","symbol_ids":["_CreateHandle"]}
 {"@id":"__imp_load_RemoteRegEnumKeyWrapper","symbol_ids":["__imp_load_RemoteRegEnumKeyWrapper"]}
 {"@id":"ldap_search_stW","symbol_ids":["ldap_search_stW"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_314a2b2f28693f30d9c9ba9eb0603995> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_314a2b2f28693f30d9c9ba9eb0603995> >::NotifyFailure"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 9 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 11 member(s).
 class Logging {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,6 +13,12 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogDataStoreError@Logging@@SAJPEBGJ@Z
     static long LogDataStoreError(unsigned short const *, long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogDeleteDirectoryError@Logging@@SAJPEBGJ@Z
+    static long LogDeleteDirectoryError(unsigned short const *, long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogDeleteFileError@Logging@@SAJPEBGJ@Z
+    static long LogDeleteFileError(unsigned short const *, long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogReadSettingError@Logging@@SAJJ@Z
     static long LogReadSettingError(long);

@@ -7,5 +7,5 @@
 {"@id":"QueryInterruptTime","symbol_ids":["QueryInterruptTime"]}
 {"@id":"SetConsoleInputExeNameW$fin$0","symbol_ids":["SetConsoleInputExeNameW$fin$0"]}
 {"@id":"SetCurrentDirectoryW","symbol_ids":["SetCurrentDirectoryW"]}
-{"@id":"StringCchCatNW","symbol_ids":["StringCchCatNW"]}
 {"@id":"WaitOnAddress","symbol_ids":["WaitOnAddress"]}
+{"@id":"WerpRegisterRestart$fin$0","symbol_ids":["WerpRegisterRestart$fin$0"]}

@@ -1,5 +1,6 @@
+{"@id":"<lambda_27863b9acef2cbd1d457e4a16fd27bda>::operator()","symbol_ids":["<lambda_27863b9acef2cbd1d457e4a16fd27bda>::operator()"]}
 {"@id":"??_GStateSpace@@QEAAPEAXI@Z","symbol_ids":["??_GStateSpace@@QEAAPEAXI@Z"]}
-{"@id":"?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z","symbol_ids":["?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z"]}
+{"@id":"?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z","symbol_ids":["?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z","StateLock::Create"]}
 {"@id":"?EnumKey@RegistryKey@Common@@QEAAJKAEAVStringBuffer@2@PEAU_FILETIME@@@Z","symbol_ids":["?EnumKey@RegistryKey@Common@@QEAAJKAEAVStringBuffer@2@PEAU_FILETIME@@@Z","Common::RegistryKey::EnumKey"]}
 {"@id":"?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z","URL::FeedFileServer"]}
 {"@id":"?GetResourceId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ","symbol_ids":["?GetResourceId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"]}

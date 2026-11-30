@@ -1,7 +1,5 @@
 {"@id":"??$FormatNameFromMoniker@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEAD@Z","symbol_ids":["??$FormatNameFromMoniker@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEAD@Z"]}
-{"@id":"??1AutoHandleContainer@State@@QEAA@XZ","symbol_ids":["??1AutoHandleContainer@State@@QEAA@XZ"]}
 {"@id":"?LogDataStoreError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogDataStoreError@Logging@@SAJPEBGJ@Z"]}
-{"@id":"BasepCheckImageVersion","symbol_ids":["BasepCheckImageVersion"]}
 {"@id":"BuildCalEraFromReg","symbol_ids":["BuildCalEraFromReg"]}
 {"@id":"BuildExplicitAccessWithNameA","symbol_ids":["BuildExplicitAccessWithNameA","BuildExplicitAccessWithNameW"]}
 {"@id":"CreateConsoleScreenBuffer","symbol_ids":["CreateConsoleScreenBuffer"]}
@@ -12,7 +10,6 @@
 {"@id":"GetTimeZoneInformation","symbol_ids":["GetTimeZoneInformation"]}
 {"@id":"LCMapStringW","symbol_ids":["LCMapStringW"]}
 {"@id":"LocalBaseRegQueryInfoKey","symbol_ids":["LocalBaseRegQueryInfoKey"]}
-{"@id":"NlsWriteEtwEvent","symbol_ids":["NlsWriteEtwEvent"]}
 {"@id":"VirtualAllocExNuma","symbol_ids":["VirtualAllocExNuma"]}
 {"@id":"__imp_load_BasepProcessInvalidImage","symbol_ids":["__imp_load_BasepProcessInvalidImage"]}
 {"@id":"`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0","symbol_ids":["`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0"]}

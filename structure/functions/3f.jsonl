@@ -13,6 +13,8 @@
 {"@id":"SetLastConsoleEventActive","symbol_ids":["SetLastConsoleEventActive"]}
 {"@id":"StrIsIntlEqualW","symbol_ids":["StrIsIntlEqualW"]}
 {"@id":"WerpSetFlags","symbol_ids":["WerpSetFlags"]}
+{"@id":"Wow64SuspendThread","symbol_ids":["Wow64SuspendThread"]}
 {"@id":"__imp_load_TermsrvOpenRegEntry","symbol_ids":["__imp_load_TermsrvOpenRegEntry"]}
 {"@id":"_invalid_parameter","symbol_ids":["_invalid_parameter"]}
 {"@id":"doexit","symbol_ids":["doexit"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_511a88a8b5860933233e54584ef69cbd> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_511a88a8b5860933233e54584ef69cbd> >::NotifyFailure"]}

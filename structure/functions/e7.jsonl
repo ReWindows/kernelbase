@@ -1,5 +1,4 @@
 {"@id":"?EscapeSegments@@YAJPEAGKKPEAU_UrlParts@@PEAVShStrW@@@Z","symbol_ids":["?EscapeSegments@@YAJPEAGKKPEAU_UrlParts@@PEAVShStrW@@@Z"]}
-{"@id":"?GetSystemAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetSystemAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z"]}
 {"@id":"?Register@StateLock@@SAJPEAX@Z","symbol_ids":["?Register@StateLock@@SAJPEAX@Z"]}
 {"@id":"?SHUrlApplyScheme@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHUrlApplyScheme@@YAJPEBGPEAVShStrW@@K@Z","SHUrlApplyScheme"]}
 {"@id":"?_FindMemBlockByAddress@@YAJPEAXPEAPEAU_WER_GATHER@@1H@Z","symbol_ids":["?_FindMemBlockByAddress@@YAJPEAXPEAPEAU_WER_GATHER@@1H@Z","_FindMemBlockByAddress"]}
@@ -7,7 +6,6 @@
 {"@id":"GetCurrencyPrototype","symbol_ids":["GetCurrencyPrototype"]}
 {"@id":"GetProtocolAumid","symbol_ids":["GetProtocolAumid"]}
 {"@id":"GetStringFromArrayInPool","symbol_ids":["GetStringFromArrayInPool"]}
-{"@id":"IsProtocolNameValid","symbol_ids":["IsProtocolNameValid"]}
 {"@id":"OpenProcess","symbol_ids":["OpenProcess"]}
 {"@id":"QueryProtectedPolicy","symbol_ids":["QueryProtectedPolicy"]}
 {"@id":"RegGetKeySecurity","symbol_ids":["RegGetKeySecurity"]}

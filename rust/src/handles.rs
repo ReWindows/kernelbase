@@ -5,9 +5,6 @@
 pub struct ARI { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ARI_AutoPtrAriHeap_unsigned_short { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ARI_CreateProcessExtensions { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -86,15 +83,6 @@ pub struct AppIntegrityExtensions_PackageValidationData { _opaque: [u8; 0] }
 pub struct AppXMiniRepository { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct AutoPtrRtlHeap_struct_tag_STATE_ENUM_ITEM { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct AutoPtrRtlHeap_unsigned_char { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct AutoPtrRtlHeap_unsigned_short { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CTLocalAllocPolicy { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -102,9 +90,6 @@ pub struct Common { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_Array_class_Common__StringBuffer__class_Common__ContainerOperations_class_Common__StringBuffer__class_Common__StringBuffer___class_Common__NoKey__class_Common__ContainerOperations_class_Common__NoKey__class_Common__StringBuffer___class_Common__ArrayOperations_class_Common__StringBuffer__class_Common__NoKey { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Common_AutoHandle { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_AutoHandleHKEY { _opaque: [u8; 0] }
@@ -119,19 +104,7 @@ pub struct Common_AutoPtr_class_Common__StringBuffer__void____cdecl_Common__Auto
 pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__AutoPtrDeallocate_struct__SID______struct__SID { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Common_AutoPtr_unsigned_short__void____cdecl_ARI__AutoPtrAriHeapDeallocate_unsigned_short______unsigned_short { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Common_AutoRtlReaderLock { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Common_AutoRtlWriterLock { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Common_Base32Encoding { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Common_Base64Encoding { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_BcryptLibrary { _opaque: [u8; 0] }
@@ -159,6 +132,12 @@ pub struct Common_Guid { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_ImpersonationContext { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_PackageMoniker { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_PathHelpers { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_RegistryKey { _opaque: [u8; 0] }
@@ -269,7 +248,13 @@ pub struct StateManagerTelemetry { _opaque: [u8; 0] }
 pub struct StateRepository_Cache_Context_NoThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct StateRepository_Cache_Entity_PackageExternalLocation_NoThrow { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct StateRepository_Cache_Entity_PackageFamily_NoThrow { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct StateRepository_Cache_Entity_PackageIndexIterator_NoThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct StateRepository_Cache_Entity_PackageUser_NoThrow { _opaque: [u8; 0] }
@@ -284,16 +269,7 @@ pub struct StateRepository_Cache_Entity_User_NoThrow { _opaque: [u8; 0] }
 pub struct StateRepository_Cache_Key_NoThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct StateRepository_Cache_Manager_NoThrow { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct StateSpace { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct State_AutoHandleContainer { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct State_AutoPtrStateHeap_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct TrustLabelAceHelpers { _opaque: [u8; 0] }
@@ -312,4 +288,10 @@ pub struct WalkStructuredState_Containers { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ZuneMusicRepairer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_5dce0da71e288338b5fb44c2606543f3 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
 

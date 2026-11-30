@@ -1,5 +1,4 @@
-{"@id":"<lambda_5921d625efd3ca33b512380b05209ccb>::operator()","symbol_ids":["<lambda_5921d625efd3ca33b512380b05209ccb>::operator()"]}
-{"@id":"?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z"]}
+{"@id":"?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetStateSettingsFolder"]}
 {"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z","symbol_ids":["?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"]}
 {"@id":"BasepCopyFileCallbackNew$fin$0","symbol_ids":["BasepCopyFileCallbackNew$fin$0"]}
 {"@id":"CallEnclave","symbol_ids":["CallEnclave"]}
@@ -11,9 +10,8 @@
 {"@id":"IsApiSetImplemented","symbol_ids":["IsApiSetImplemented"]}
 {"@id":"RegisterForNetworkChangeNotification","symbol_ids":["RegisterForNetworkChangeNotification"]}
 {"@id":"SetPriorityClass","symbol_ids":["SetPriorityClass"]}
-{"@id":"StmDeinitialize","symbol_ids":["StmDeinitialize"]}
 {"@id":"VerifyPackageFamilyName","symbol_ids":["VerifyPackageFamilyName"]}
 {"@id":"VirtualAlloc2","symbol_ids":["VirtualAlloc2"]}
-{"@id":"WriteRegistryFailureEvent","symbol_ids":["WriteRegistryFailureEvent"]}
 {"@id":"_OpenMuiStringCache","symbol_ids":["_OpenMuiStringCache"]}
 {"@id":"midiOutOpen","symbol_ids":["midiOutOpen"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_f89265d66d76923a7a5bcbf3563b9e4f> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_f89265d66d76923a7a5bcbf3563b9e4f> >::NotifyFailure"]}

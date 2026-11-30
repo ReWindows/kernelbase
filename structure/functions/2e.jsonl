@@ -11,3 +11,4 @@
 {"@id":"__imp_load_SRCacheManager_Close","symbol_ids":["__imp_load_SRCacheManager_Close"]}
 {"@id":"__imp_load_ZombifyActCtxWorker","symbol_ids":["__imp_load_ZombifyActCtxWorker"]}
 {"@id":"memcmp","symbol_ids":["memcmp"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_a6ffd5e4d944c01e10baec0a07876eb7> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_a6ffd5e4d944c01e10baec0a07876eb7> >::NotifyFailure"]}

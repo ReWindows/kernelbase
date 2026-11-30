@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 13 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 12 member(s).
 namespace Common {
 class RegistryKey {
 public:
@@ -23,9 +23,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z
     long GetStringValue(unsigned short const *, unsigned long, unsigned long *, unsigned short *, unsigned long *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetUInt32Value@RegistryKey@Common@@QEAAJPEBGPEAI@Z
-    long GetUInt32Value(unsigned short const *, unsigned int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z
     long Open(HKEY__* const, unsigned short const *, unsigned long);
@@ -36,11 +33,11 @@ public:
     // Symbol: ?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z
     long OpenSubKey(unsigned short const *, unsigned long, ::Common::AutoHandleHKEY &);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetStringValue@RegistryKey@Common@@QEAAJPEBGAEBUCOMMON_STRING@2@K@Z
-    long SetStringValue(unsigned short const *, ::Common::COMMON_STRING const &, unsigned long);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetStringValue@RegistryKey@Common@@QEAAJPEBG0K@Z
     long SetStringValue(unsigned short const *, unsigned short const *, unsigned long);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetStringValue@RegistryKey@Common@@QEAAJPEBGAEBUCOMMON_STRING@2@K@Z
+    long SetStringValue(unsigned short const *, ::Common::COMMON_STRING const &, unsigned long);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1RegistryKey@Common@@QEAA@XZ
     ~RegistryKey();

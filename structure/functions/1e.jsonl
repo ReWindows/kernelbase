@@ -1,3 +1,7 @@
+{"@id":"<lambda_39acdfc517c10ebdd75df4759bd914c3>::operator()","symbol_ids":["<lambda_39acdfc517c10ebdd75df4759bd914c3>::operator()"]}
+{"@id":"<lambda_798f64f47ffaeb4591c437d932687a5a>::operator()","symbol_ids":["<lambda_798f64f47ffaeb4591c437d932687a5a>::operator()"]}
+{"@id":"??4Package_NoThrow@Entity@Cache@StateRepository@@QEAAAEAV0123@$$QEAV0123@@Z","symbol_ids":["??4Package_NoThrow@Entity@Cache@StateRepository@@QEAAAEAV0123@$$QEAV0123@@Z"]}
+{"@id":"?AppendPathSegment@PathHelpers@Common@@SAJPEAVStringBufferBuilder@2@PEBG@Z","symbol_ids":["?AppendPathSegment@PathHelpers@Common@@SAJPEAVStringBufferBuilder@2@PEBG@Z","Common::PathHelpers::AppendPathSegment"]}
 {"@id":"?EnsureCapacity@Containers@WalkStructuredState@@AEAAJ_K@Z","symbol_ids":["?EnsureCapacity@Containers@WalkStructuredState@@AEAAJ_K@Z"]}
 {"@id":"?ParseApplicationUserModelId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z","symbol_ids":["?ParseApplicationUserModelId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z"]}
 {"@id":"AllocCodePageHashTable","symbol_ids":["AllocCodePageHashTable"]}
@@ -18,3 +22,5 @@
 {"@id":"ResolveDelayLoadedAPI","symbol_ids":["ResolveDelayLoadedAPI"]}
 {"@id":"WerUnregisterExcludedMemoryBlock","symbol_ids":["WerUnregisterExcludedMemoryBlock"]}
 {"@id":"_onexit","symbol_ids":["_onexit"]}
+{"@id":"api_ms_win_appmodel_runtime_internal_l1_1_7_GetCurrentPackageInfo3","symbol_ids":["api_ms_win_appmodel_runtime_internal_l1_1_7_GetCurrentPackageInfo3","api_ms_win_appmodel_runtime_internal_l1_1_7_GetPackageInfo3"]}
+{"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}

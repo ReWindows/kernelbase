@@ -1,5 +1,5 @@
 {"@id":"?CvCreateDataSource@@YAJKGKPEA_K@Z","symbol_ids":["?CvCreateDataSource@@YAJKGKPEA_K@Z","CIDLData_CreateFromIDArray","CoreQueryApplicationService","CoreQueryWindowService","CreateRandomAccessStreamOnFileWithOptions","CreateStorageItemFromShellItem_FullTrustCaller","CreateStorageItemFromShellItem_FullTrustCaller_UseImplicitFlagsAndPackage","CreateXmlWriterOutputWithEncodingCodePage","CreateXmlWriterOutputWithEncodingName","D2D1CreateFactory","IEParseDisplayNameWithBCW","MkParseDisplayName","PSCreateAdapterFromObject","PSCreateMultiplexPropertyStore","PSCreatePropertyKeyStore","PSCreatePropertyStoreFromObject","PSCreatePropertyStoreFromPropertySetStorage","PSFormatForDisplayAlloc","PSFormatPropertyValue","PSGetItemPropertyHandler","PSGetObjectIdentity","PSPropertyBag_ReadUnknown","QueryApplicationService","QueryWindowService","SHCreateFileExtractIconW","SHCreateItemFromParsingName","SHCreateLocalServer","SHCreateReadOnlySharedMemoryStream","SHCreateShellItem","SHGetKnownFolderIDList","SHGetKnownFolderPath","SHGetPropertyStoreFromIDList"]}
-{"@id":"?GetSystemMetadataPathForPackageFamily@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetSystemMetadataPathForPackageFamily@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"]}
+{"@id":"?GetSystemMetadataPathForPackageFamily@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetSystemMetadataPathForPackageFamily@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","StateSpace::GetSystemMetadataPathForPackageFamily"]}
 {"@id":"?LogInformationWithErrorCode@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z","symbol_ids":["?LogInformationWithErrorCode@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z"]}
 {"@id":"?LogResetError@@YAJPEBGW4ActionType@@JPEAX@Z","symbol_ids":["?LogResetError@@YAJPEBGW4ActionType@@JPEAX@Z"]}
 {"@id":"?TrimAndStripInsignificantWhite@@YAXPEAG@Z","symbol_ids":["?TrimAndStripInsignificantWhite@@YAXPEAG@Z","TrimAndStripInsignificantWhite"]}
@@ -14,7 +14,6 @@
 {"@id":"IsProcessorFeaturePresent","symbol_ids":["IsProcessorFeaturePresent"]}
 {"@id":"MapViewOfFileNuma2","symbol_ids":["MapViewOfFileNuma2"]}
 {"@id":"NlsValidateLocale","symbol_ids":["NlsValidateLocale"]}
-{"@id":"PathFindFileName","symbol_ids":["PathFindFileName"]}
 {"@id":"PathIsRelativeW","symbol_ids":["PathIsRelativeW"]}
 {"@id":"ReadConsoleOutputString","symbol_ids":["ReadConsoleOutputString"]}
 {"@id":"RegLoadAppKeyW","symbol_ids":["RegLoadAppKeyW"]}

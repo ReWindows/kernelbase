@@ -1,10 +1,11 @@
 {"@id":"?BuildDosPath@@YAJPEAU_UrlParts@@PEAVShStrW@@K@Z","symbol_ids":["?BuildDosPath@@YAJPEAU_UrlParts@@PEAVShStrW@@K@Z","BuildDosPath"]}
+{"@id":"?ContextToObject@User_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","symbol_ids":["?ContextToObject@User_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"]}
 {"@id":"?GetHeap@ReservedForLocalUse@@YAPEAXXZ","symbol_ids":["?GetHeap@ReservedForLocalUse@@YAPEAXXZ"]}
 {"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z","StringCchCopyW"]}
 {"@id":"ConvertDateStringToTokenizedWords","symbol_ids":["ConvertDateStringToTokenizedWords"]}
 {"@id":"EnumDateTime","symbol_ids":["EnumDateTime"]}
 {"@id":"EnumResourceTypesExW","symbol_ids":["EnumResourceTypesExW"]}
-{"@id":"FDSA_InsertItem","symbol_ids":["FDSA_InsertItem","GetGlyphIndicesW","SHGlobalCounterDecrement","SHGlobalCounterIncrement","WSCInstallNameSpaceEx"]}
+{"@id":"FDSA_InsertItem","symbol_ids":["FDSA_InsertItem","GetGlyphIndicesA","GetGlyphIndicesW","SHGlobalCounterDecrement","SHGlobalCounterIncrement","WSCInstallNameSpaceEx"]}
 {"@id":"GetFileVersionInfoA","symbol_ids":["GetFileVersionInfoA"]}
 {"@id":"RegisterWaitForSingleObjectEx","symbol_ids":["RegisterWaitForSingleObjectEx"]}
 {"@id":"SetCommBreak","symbol_ids":["SetCommBreak"]}

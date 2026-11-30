@@ -1,4 +1,5 @@
 {"@id":"?BlendParts@@YAXPEAU_UrlParts@@00@Z","symbol_ids":["?BlendParts@@YAXPEAU_UrlParts@@00@Z","BlendParts"]}
+{"@id":"?Get@PackageIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Package_NoThrow@234@AEAV6234@AEA_N@Z","symbol_ids":["?Get@PackageIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Package_NoThrow@234@AEAV6234@AEA_N@Z"]}
 {"@id":"?ResetState@StateSpace@@QEAAJXZ","symbol_ids":["?ResetState@StateSpace@@QEAAJXZ"]}
 {"@id":"BuildSubSysCommandLine","symbol_ids":["BuildSubSysCommandLine"]}
 {"@id":"CompareStringOrdinalNullTerminated","symbol_ids":["CompareStringOrdinalNullTerminated"]}

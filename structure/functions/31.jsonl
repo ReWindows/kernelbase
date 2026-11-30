@@ -14,3 +14,4 @@
 {"@id":"IsDBCSLeadByteEx","symbol_ids":["IsDBCSLeadByteEx"]}
 {"@id":"SystemTimeToTzSpecificLocalTimeEx","symbol_ids":["SystemTimeToTzSpecificLocalTimeEx"]}
 {"@id":"WaitForUserPolicyForegroundProcessingInternal","symbol_ids":["WaitForUserPolicyForegroundProcessingInternal"]}
+{"@id":"__imp_load_GetAppExecutionAliasPath","symbol_ids":["__imp_load_GetAppExecutionAliasPath"]}

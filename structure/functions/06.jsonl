@@ -1,6 +1,6 @@
+{"@id":"<lambda_39df65cff7c40be360d846647e1f4ba3>::operator()","symbol_ids":["<lambda_39df65cff7c40be360d846647e1f4ba3>::operator()"]}
 {"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0AEAVStringBuffer@Common@@@Z","symbol_ids":["?GetUserProfileFolderPathFromSid@@YAJPEBG0AEAVStringBuffer@Common@@@Z","GetUserProfileFolderPathFromSid"]}
 {"@id":"?ProcessorArchitectureParseStringA@Common@@YAJPEBD_KPEAI@Z","symbol_ids":["?ProcessorArchitectureParseStringA@Common@@YAJPEBD_KPEAI@Z"]}
-{"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_AllowFullTrustUWP@@@wil@@CAX_NW4ReportingKind@2@_K@Z","symbol_ids":["?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_AllowFullTrustUWP@@@wil@@CAX_NW4ReportingKind@2@_K@Z"]}
 {"@id":"BaseDllMapResourceIdA","symbol_ids":["BaseDllMapResourceIdA"]}
 {"@id":"BasepCsvCheckCopyChunkFile","symbol_ids":["BasepCsvCheckCopyChunkFile"]}
 {"@id":"CreateProcessInternalW$fin$2","symbol_ids":["CreateProcessInternalW$fin$2"]}
@@ -14,4 +14,3 @@
 {"@id":"PcwCompleteNotification","symbol_ids":["PcwCompleteNotification"]}
 {"@id":"SignalObjectAndWait","symbol_ids":["SignalObjectAndWait"]}
 {"@id":"ValStateUpdate","symbol_ids":["ValStateUpdate"]}
-{"@id":"ext_ms_win_resources_languageoverlay_l1_1_0_IsLanguageOverlayBlockedByPolicy","symbol_ids":["ext_ms_win_resources_languageoverlay_l1_1_0_IsLanguageOverlayBlockedByPolicy","ext_ms_win_resources_languageoverlay_l1_1_1_IsLanguageOverlayBlockedByPolicy","ext_ms_win_resources_languageoverlay_l1_1_2_IsLanguageOverlayBlockedByPolicy"]}

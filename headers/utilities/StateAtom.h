@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 17 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 16 member(s).
 class StateAtom {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,9 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z
     static long Create(StateContainer const &, unsigned short const *, StateAtom * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@StateAtom@@SAJPEAPEAV1@@Z
-    static long Create(StateAtom * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DeleteSetting@StateAtom@@QEAAJPEBG@Z
     long DeleteSetting(unsigned short const *);
@@ -36,8 +33,8 @@ public:
     long WriteSetting(unsigned short const *, int, unsigned int, void *);
 protected:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z
-    long AppendSetting(unsigned int, unsigned short const *, int, unsigned int, void *);
+    // Symbol: ?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEBX@Z
+    long AppendSetting(unsigned int, unsigned short const *, int, unsigned int, void const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DeleteSettingNode@StateAtom@@IEAAJPEAUStateAtomSetting@@@Z
     long DeleteSettingNode(StateAtomSetting *);

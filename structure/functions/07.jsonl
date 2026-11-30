@@ -1,5 +1,6 @@
+{"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@U2@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456445@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@U2@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456445@Z"]}
 {"@id":"?AppendChar@StringBuilder@Common@@QEAAJG@Z","symbol_ids":["?AppendChar@StringBuilder@Common@@QEAAJG@Z","Common::StringBuilder::AppendChar"]}
-{"@id":"?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ","symbol_ids":["?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ"]}
+{"@id":"?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ","symbol_ids":["?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ","ARI::ProcessPackageGraphEntry::Free"]}
 {"@id":"?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z","symbol_ids":["?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z","ARI::Registry::MapErrorForInvalidPackageFullName"]}
 {"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBG0K@Z","PathMatchSpecHelper"]}
 {"@id":"BasepGetEdpFileCopyAction","symbol_ids":["BasepGetEdpFileCopyAction"]}
@@ -11,9 +12,7 @@
 {"@id":"OpenEventW","symbol_ids":["OpenEventW"]}
 {"@id":"OpenProcessToken","symbol_ids":["OpenProcessToken"]}
 {"@id":"PathIsUNCEx","symbol_ids":["PathIsUNCEx"]}
-{"@id":"QueryValueInternalW","symbol_ids":["QueryValueInternalW"]}
 {"@id":"SetNamedPipeHandleState","symbol_ids":["SetNamedPipeHandleState"]}
 {"@id":"SetThreadIdealProcessorEx","symbol_ids":["SetThreadIdealProcessorEx"]}
 {"@id":"SymUnDName","symbol_ids":["SymUnDName","SymUnDName64","UnDecorateSymbolName"]}
 {"@id":"ValStateSetPhysicalIndexFromLogical","symbol_ids":["ValStateSetPhysicalIndexFromLogical"]}
-{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_9f5d275f42b0c25e6f6854e2f256b3cc> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_9f5d275f42b0c25e6f6854e2f256b3cc> >::NotifyFailure"]}

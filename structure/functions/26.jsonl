@@ -1,4 +1,4 @@
-{"@id":"?DeleteSetting@StateAtom@@QEAAJPEBG@Z","symbol_ids":["?DeleteSetting@StateAtom@@QEAAJPEBG@Z"]}
+{"@id":"?DeleteSetting@StateAtom@@QEAAJPEBG@Z","symbol_ids":["?DeleteSetting@StateAtom@@QEAAJPEBG@Z","StateAtom::DeleteSetting"]}
 {"@id":"?FamilyMonikerStringToSid@PackageSid@@SAJPEBUCOMMON_STRING@Common@@PEAPEAX@Z","symbol_ids":["?FamilyMonikerStringToSid@PackageSid@@SAJPEBUCOMMON_STRING@Common@@PEAPEAX@Z","PackageSid::FamilyMonikerStringToSid"]}
 {"@id":"?Log_Hr@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z","symbol_ids":["?Log_Hr@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"]}
 {"@id":"?PackagePublisherIdFromPublisher@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?PackagePublisherIdFromPublisher@Internal@ARI@@YAJPEBGPEAIPEAG@Z"]}
@@ -16,6 +16,5 @@
 {"@id":"RemoveUnitFromList","symbol_ids":["RemoveUnitFromList"]}
 {"@id":"SetFileInformationByHandle","symbol_ids":["SetFileInformationByHandle"]}
 {"@id":"SetFileValidData","symbol_ids":["SetFileValidData"]}
-{"@id":"StmpFreeChunks","symbol_ids":["StmpFreeChunks"]}
 {"@id":"StrToIntW","symbol_ids":["StrToIntW"]}
 {"@id":"__imp_load_BaseUpdateVDMEntry","symbol_ids":["__imp_load_BaseUpdateVDMEntry"]}

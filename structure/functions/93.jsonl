@@ -2,6 +2,7 @@
 {"@id":"?CopySegment@URL@@QEAAPEBGPEBGPEAVURL_STRING@@PEAH@Z","symbol_ids":["?CopySegment@URL@@QEAAPEBGPEBGPEAVURL_STRING@@PEAH@Z","URL::CopySegment"]}
 {"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ","symbol_ids":["?NotifyFragment@URL_STRING@@QEAAXXZ"]}
 {"@id":"?WerpStringIsValidXmlElementName@@YAHPEBG@Z","symbol_ids":["?WerpStringIsValidXmlElementName@@YAHPEBG@Z"]}
+{"@id":"?zInternalRelatedId@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEBAPEBU_GUID@@XZ","symbol_ids":["?zInternalRelatedId@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEBAPEBU_GUID@@XZ"]}
 {"@id":"BaseFreeAppCompatDataForProcess","symbol_ids":["BaseFreeAppCompatDataForProcess"]}
 {"@id":"BasepCsvEnableDirectIO","symbol_ids":["BasepCsvEnableDirectIO"]}
 {"@id":"BasepLoadLibraryAsDataFileInternal","symbol_ids":["BasepLoadLibraryAsDataFileInternal"]}
@@ -16,3 +17,4 @@
 {"@id":"SHCoCreateInstance","symbol_ids":["SHCoCreateInstance"]}
 {"@id":"SetupComm","symbol_ids":["SetupComm"]}
 {"@id":"SubscribeStateChangeNotification","symbol_ids":["SubscribeStateChangeNotification"]}
+{"@id":"_tlgWriteTransfer_EtwEventWriteTransfer","symbol_ids":["_tlgWriteTransfer_EtwEventWriteTransfer"]}

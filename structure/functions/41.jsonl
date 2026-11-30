@@ -1,4 +1,5 @@
 {"@id":"?OpenPackage@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z","symbol_ids":["?OpenPackage@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"]}
+{"@id":"?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z","symbol_ids":["?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z"]}
 {"@id":"?WerpCurrentPeb@@YAPEAU_PEB@@XZ","symbol_ids":["?WerpCurrentPeb@@YAPEAU_PEB@@XZ"]}
 {"@id":"BasepSetProcessBackground","symbol_ids":["BasepSetProcessBackground"]}
 {"@id":"CreatePrivateObjectSecurityEx","symbol_ids":["CreatePrivateObjectSecurityEx"]}
@@ -8,6 +9,7 @@
 {"@id":"GetCurrentPackageApplicationContext","symbol_ids":["GetCurrentPackageApplicationContext"]}
 {"@id":"GetStagedPackagePathByFullName2","symbol_ids":["GetStagedPackagePathByFullName2"]}
 {"@id":"IsBasepNotifyLoadStringResourcePresent","symbol_ids":["IsBasepNotifyLoadStringResourcePresent","IsTermsrvCreateRegEntryPresent","IsTermsrvDeleteKeyPresent","IsTermsrvDeleteValuePresent","IsTermsrvGetPreSetValuePresent","IsTermsrvGetWindowsDirectoryAPresent","IsTermsrvGetWindowsDirectoryWPresent","IsTermsrvOpenRegEntryPresent","IsTermsrvOpenUserClassesPresent","IsTermsrvRestoreKeyPresent","IsTermsrvSetKeySecurityPresent","IsTermsrvSetValueKeyPresent"]}
+{"@id":"IsGetAppExecutionAliasPathPresent","symbol_ids":["IsGetAppExecutionAliasPathPresent"]}
 {"@id":"MinSortIsDefinedString","symbol_ids":["MinSortIsDefinedString"]}
 {"@id":"NetIsServiceAccount","symbol_ids":["NetIsServiceAccount"]}
 {"@id":"NlsCreateDataFile","symbol_ids":["NlsCreateDataFile"]}
