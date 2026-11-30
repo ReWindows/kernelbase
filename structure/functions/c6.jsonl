@@ -23,6 +23,7 @@
 {"@id":"DrtUpdateKey","symbol_ids":["DrtUpdateKey"]}
 {"@id":"EnumDateFormatsW","symbol_ids":["EnumDateFormatsW"]}
 {"@id":"FaxGetJobA","symbol_ids":["FaxGetJobA"]}
+{"@id":"Feature_Servicing_AssemblyManifestRedirectTrust__private_IsEnabled","symbol_ids":["Feature_Servicing_AssemblyManifestRedirectTrust__private_IsEnabled"]}
 {"@id":"Feature_Servicing_CopyInvalidSource_40747040__private_IsEnabled","symbol_ids":["Feature_Servicing_CopyInvalidSource_40747040__private_IsEnabled"]}
 {"@id":"GetActiveObject","symbol_ids":["GetActiveObject"]}
 {"@id":"GetFileSecurityW","symbol_ids":["GetFileSecurityW"]}
