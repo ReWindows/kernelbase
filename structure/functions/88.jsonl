@@ -4,6 +4,7 @@
 {"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z","symbol_ids":["?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z","StateSpace::GetStateFolder"]}
 {"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z","symbol_ids":["?PathCchStripToRootA@@YAJPEAD_K@Z"]}
 {"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z","symbol_ids":["?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"]}
 {"@id":"BaseDllMapResourceIdW$fin$0","symbol_ids":["BaseDllMapResourceIdW$fin$0"]}
 {"@id":"GetFallbackDisplayName","symbol_ids":["GetFallbackDisplayName"]}
 {"@id":"GetUserOverrideWord","symbol_ids":["GetUserOverrideWord"]}

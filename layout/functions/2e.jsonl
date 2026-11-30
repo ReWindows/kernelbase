@@ -1,14 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":998432,"/size":224,"@id":"?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835364,"/size":100,"@id":"?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270312,"/size":56,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10216,"/size":43,"@id":"ConvertChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1101504,"/size":972,"@id":"DeleteVolumeMountPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419272,"/size":548,"@id":"EnumTableAddKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828208,"/size":80,"@id":"IsCharPunctW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102116,"/size":276,"@id":"MakeLocHashNodeFromSystemLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594748,"/size":18,"@id":"__imp_load_BasepConstructSxsCreateProcessMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586056,"/size":139,"@id":"__imp_load_RemoteRegQueryMultipleValues2Wrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591579,"/size":18,"@id":"__imp_load_SRCacheManager_Close"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588469,"/size":18,"@id":"__imp_load_ZombifyActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617931,"/size":12,"@id":"memcmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1007232,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_a6ffd5e4d944c01e10baec0a07876eb7> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":669568,"/size":584,"@id":"??$ReportTestResult@$04$01@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1120544,"/size":224,"@id":"?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":957556,"/size":100,"@id":"?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64724,"/size":56,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11608,"/size":43,"@id":"ConvertChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1223616,"/size":972,"@id":"DeleteVolumeMountPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55560,"/size":548,"@id":"EnumTableAddKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":950400,"/size":80,"@id":"IsCharPunctW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107748,"/size":276,"@id":"MakeLocHashNodeFromSystemLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623420,"/size":18,"@id":"__imp_load_BasepConstructSxsCreateProcessMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614472,"/size":139,"@id":"__imp_load_RemoteRegQueryMultipleValues2Wrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619995,"/size":18,"@id":"__imp_load_SRCacheManager_Close"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616885,"/size":18,"@id":"__imp_load_ZombifyActCtxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745339,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1129344,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_a6ffd5e4d944c01e10baec0a07876eb7> >::NotifyFailure"}

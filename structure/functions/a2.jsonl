@@ -5,6 +5,7 @@
 {"@id":"?OnSRUMTimer@FeatureStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnSRUMTimer@FeatureStateManager@details@wil@@QEAAXXZ"]}
 {"@id":"?PackageFullNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z","symbol_ids":["?PackageFullNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z"]}
 {"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z","symbol_ids":["?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z","StringCchCopyExA"]}
+{"@id":"?_FailFast_UnexpectedMsg@in1diag3@details@wil@@YAXPEAXIPEBD01PEAD@Z","symbol_ids":["?_FailFast_UnexpectedMsg@in1diag3@details@wil@@YAXPEAXIPEBD01PEAD@Z"]}
 {"@id":"AttachConsole","symbol_ids":["AttachConsole"]}
 {"@id":"CommitStateAtom","symbol_ids":["CommitStateAtom"]}
 {"@id":"LoadResource","symbol_ids":["LoadResource"]}

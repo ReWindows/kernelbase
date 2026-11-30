@@ -1,16 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":236624,"/size":84,"@id":"?AppendString@StringBuilder@Common@@QEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459568,"/size":128,"@id":"?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226596,"/size":97,"@id":"?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1W4CacheFlags@1234@AEAV1234@AEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517220,"/size":60,"@id":"?RtlAcquireSRWLockExclusive@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583088,"/size":80,"@id":"AddDllDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509408,"/size":96,"@id":"CharPrevA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069384,"/size":32,"@id":"EnumResourceTypesInternal$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80952,"/size":104,"@id":"GetDynamicTimeZoneInformationRaw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535760,"/size":18,"@id":"NdrMesProcEncodeDecode3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549360,"/size":12,"@id":"PackageNameAndPublisherIdFromFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1132960,"/size":12,"@id":"PropVariantGetFileTimeElem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157808,"/size":84,"@id":"RtlAreLongPathsEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302960,"/size":240,"@id":"SHRegGetUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":857424,"/size":216,"@id":"SetLocaleInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1005228,"/size":91,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >::~ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1007456,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_aba55d323bf6000d1438205a8fce64d8> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677196,"/size":592,"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAE@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252080,"/size":84,"@id":"?AppendString@StringBuilder@Common@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167324,"/size":124,"@id":"?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58896,"/size":97,"@id":"?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1W4CacheFlags@1234@AEAV1234@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704280,"/size":448,"@id":"?MergeCachedResults@details@tip@@YAXAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@AEBV?$map@UAggregateReportId@details@tip@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@details_abi@3@@4@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547188,"/size":60,"@id":"?RtlAcquireSRWLockExclusive@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611440,"/size":80,"@id":"AddDllDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738760,"/size":76,"@id":"BaseRegFlushKeyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539632,"/size":96,"@id":"CharPrevA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1191496,"/size":32,"@id":"EnumResourceTypesInternal$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391768,"/size":104,"@id":"GetDynamicTimeZoneInformationRaw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564848,"/size":18,"@id":"NdrMesProcEncodeDecode3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577616,"/size":12,"@id":"PackageNameAndPublisherIdFromFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1253792,"/size":12,"@id":"PropVariantGetFileTimeElem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235836,"/size":84,"@id":"RtlAreLongPathsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541888,"/size":240,"@id":"SHRegGetUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":979632,"/size":216,"@id":"SetLocaleInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1127340,"/size":91,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >::~ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1129568,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_aba55d323bf6000d1438205a8fce64d8> >::NotifyFailure"}

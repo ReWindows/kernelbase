@@ -1,3 +1,4 @@
+{"@id":"??0?$basic_string@DU?$char_traits@D@std@@U?$allocator@D@details_abi@tip@@@std@@QEAA@QEBD@Z","symbol_ids":["??0?$basic_string@DU?$char_traits@D@std@@U?$allocator@D@details_abi@tip@@@std@@QEAA@QEBD@Z"]}
 {"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ","symbol_ids":["??1FeatureStateManager@details@wil@@QEAA@XZ"]}
 {"@id":"?Acquire@StateLock@@QEAAJII@Z","symbol_ids":["?Acquire@StateLock@@QEAAJII@Z","StateLock::Acquire"]}
 {"@id":"?LoadHive@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","symbol_ids":["?LoadHive@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","StateSpace::LoadHive"]}
@@ -14,5 +15,6 @@
 {"@id":"QuerySecurityAccessMask","symbol_ids":["QuerySecurityAccessMask"]}
 {"@id":"SampGetEnterpriseSidList","symbol_ids":["SampGetEnterpriseSidList"]}
 {"@id":"SetThreadIdealProcessor","symbol_ids":["SetThreadIdealProcessor"]}
+{"@id":"TestUnlockData","symbol_ids":["TestUnlockData"]}
 {"@id":"__imp_load_BaseRegLoadKey","symbol_ids":["__imp_load_BaseRegLoadKey"]}
 {"@id":"__imp_load_GetEmbeddedImageMitigationPolicy","symbol_ids":["__imp_load_GetEmbeddedImageMitigationPolicy"]}

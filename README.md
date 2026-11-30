@@ -3,7 +3,7 @@
 What `kernelbase` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-372 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+381 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -415,3 +415,12 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `3716420137-D17DD537428DB9A7504711D46E0F3EF1-1` | Windows 10.0.19042.1865 | 3 |
 | `3924682454-AB85D4403177BE041AFDA7FCB6D65852-1` | Windows 10.0.19042.1889 | 3 |
 | `3407013262-0906964A80B8AD2D145F0D5FBCDF3913-1` | Windows 10.0.19042.1949 | 3 |
+| `2453276727-D77223C454AF1A2C006F290643636F9B-1` | Windows 10.0.19042.2075 | 3 |
+| `2969224905-DE5A7522B6B3E2FB826514EA1DF2BE1B-1` | Windows 10.0.19042.2130 | 3 |
+| `2138071777-0EB320CB46668ED0D296B4B714C3A63B-1` | Windows 10.0.19042.2193 | 3 |
+| `2616150211-D0277162B535F519BE6DB0451D950258-1` | Windows 10.0.19042.2311 | 3 |
+| `1534938402-3A8F1E13C59E59072D268F31DB7E9E23-1` | Windows 10.0.19042.2364 | 3 |
+| `3907628187-F5C42514559E9F20F57A590DF9FCFA44-1` | Windows 10.0.19042.2546 | 3 |
+| `3890559566-DAB9B69530E66325D8353875FB415CAD-1` | Windows 10.0.19042.2728 | 3 |
+| `1659212758-2C446BDD83FED14F819F479BF3DC0B22-1` | Windows 10.0.19042.2788 | 3 |
+| `2713970800-0D11B95DB67D8A3EBBB956C60591550B-1` | Windows 10.0.19042.2965 | 3 |
