@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":489408,"/size":16,"@id":"?BthTraceLocalRadioInfo@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":669984,"/size":1232,"@id":"?FInternalParseHttpDate@@YAHPEAU_FILETIME@@PEAU_SYSTEMTIME@@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416784,"/size":128,"@id":"BasepFindPrefixAlias"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659472,"/size":80,"@id":"IsCharDigitW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244288,"/size":176,"@id":"PathCchStripToRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735120,"/size":128,"@id":"PathIsSameRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825248,"/size":64,"@id":"SHGetThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177172,"/size":172,"@id":"SetupAnsiOemCodeHashNodes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56688,"/size":128,"@id":"StrCmpNIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487092,"/size":156,"@id":"WaitForWerSvc"}

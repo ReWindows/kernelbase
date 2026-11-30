@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":783680,"/size":384,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640528,"/size":160,"@id":"BaseCheckAppcompatCacheEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301684,"/size":228,"@id":"BasepCopyFileCallbackOld"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333232,"/size":384,"@id":"FindModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361056,"/size":224,"@id":"GetVersionExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507168,"/size":96,"@id":"IsSetSecurityInfoPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471068,"/size":68,"@id":"PerfpFindCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505952,"/size":32,"@id":"__imp_load_LeaveCriticalPolicySectionInternalWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501136,"/size":32,"@id":"__imp_load_PerfRegSetValue"}

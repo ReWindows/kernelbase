@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":213136,"/size":48,"@id":"??$Allocate@PEAU_MRT_RESOURCES@DependencyMiniRepository@ARI@@@ARI@@YAPEAPEAU_MRT_RESOURCES@DependencyMiniRepository@0@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151084,"/size":36,"@id":"?IsInsignificantWhite@@YAHG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766384,"/size":112,"@id":"?Report@Remover@?A0x53f96602@@AEAAJPEBGW4ActionType@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29728,"/size":48,"@id":"DsFreePasswordCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746848,"/size":344,"@id":"EnumProcessModulesEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183568,"/size":572,"@id":"FindPackagesByPackageFamily"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24492,"/size":52,"@id":"GetLocaleNullStringFromArrayInPool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810384,"/size":224,"@id":"GetProcessDefaultCpuSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359504,"/size":48,"@id":"InitializeCriticalSectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684736,"/size":752,"@id":"Internal_EnumLanguageGroupLocales"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60792,"/size":104,"@id":"IsValidNumberFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508112,"/size":16,"@id":"RtlDispatchAPC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658592,"/size":176,"@id":"StrToInt64ExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31424,"/size":40,"@id":"_AddMUIStringToCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501536,"/size":32,"@id":"__imp_load_BaseFreeAppCompatDataForProcessWorker"}

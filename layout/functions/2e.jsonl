@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":766924,"/size":220,"@id":"?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664648,"/size":100,"@id":"?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829664,"/size":32,"@id":"CreateRandomAccessStreamOnPlaceholderFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717600,"/size":924,"@id":"DeleteVolumeMountPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349668,"/size":564,"@id":"EnumTableAddKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659552,"/size":80,"@id":"IsCharPunctW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174596,"/size":292,"@id":"MakeLocHashNodeFromSystemLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510960,"/size":32,"@id":"__imp_load_BasepConstructSxsCreateProcessMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503712,"/size":32,"@id":"__imp_load_ZombifyActCtxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512280,"/size":12,"@id":"memcmp"}

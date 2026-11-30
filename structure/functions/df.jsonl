@@ -1,0 +1,11 @@
+{"@id":"?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z","symbol_ids":["?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z"]}
+{"@id":"BasepCopySecurityInformation","symbol_ids":["BasepCopySecurityInformation"]}
+{"@id":"BasepTpIoFinalizationCallback","symbol_ids":["BasepTpIoFinalizationCallback"]}
+{"@id":"GetThreadErrorMode","symbol_ids":["GetThreadErrorMode"]}
+{"@id":"NamedPipeEventEnum","symbol_ids":["NamedPipeEventEnum"]}
+{"@id":"PssDuplicateSnapshot","symbol_ids":["PssDuplicateSnapshot"]}
+{"@id":"ReadConsoleInputA","symbol_ids":["ReadConsoleInputA"]}
+{"@id":"StrRChrIA","symbol_ids":["StrRChrIA"]}
+{"@id":"StrSpnA","symbol_ids":["StrSpnA"]}
+{"@id":"WriteConsoleInputA","symbol_ids":["WriteConsoleInputA"]}
+{"@id":"__imp_load_UnregisterGPNotificationInternalWorker","symbol_ids":["__imp_load_UnregisterGPNotificationInternalWorker"]}

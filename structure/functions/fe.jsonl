@@ -1,0 +1,10 @@
+{"@id":"?Alloc@GlobalHeap@Common@@SAJ_KPEAPEAX@Z","symbol_ids":["?Alloc@GlobalHeap@Common@@SAJ_KPEAPEAX@Z"]}
+{"@id":"EnsureCalendarId","symbol_ids":["EnsureCalendarId"]}
+{"@id":"GetGPOListInternalW","symbol_ids":["GetGPOListInternalW"]}
+{"@id":"GetProcessTimes","symbol_ids":["GetProcessTimes"]}
+{"@id":"GetSystemDirectoryA","symbol_ids":["GetSystemDirectoryA"]}
+{"@id":"GetVersion_Current","symbol_ids":["GetVersion_Current"]}
+{"@id":"OpenRegistryInternationalKey","symbol_ids":["OpenRegistryInternationalKey"]}
+{"@id":"ParseApplicationUserModelId","symbol_ids":["ParseApplicationUserModelId"]}
+{"@id":"ResolveLocaleName","symbol_ids":["ResolveLocaleName"]}
+{"@id":"WriteConsoleInputInternal","symbol_ids":["WriteConsoleInputInternal"]}

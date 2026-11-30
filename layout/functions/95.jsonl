@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":444884,"/size":28,"@id":"??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212888,"/size":60,"@id":"?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410208,"/size":528,"@id":"CreatePipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488192,"/size":320,"@id":"GetComputerNameExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357952,"/size":48,"@id":"GetSystemTimePreciseAsFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511440,"/size":96,"@id":"IsAppxValidatePackagesPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445228,"/size":120,"@id":"MapKanaWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434400,"/size":172,"@id":"SHRegCreateUSKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27120,"/size":68,"@id":"UnregisterStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503936,"/size":20,"@id":"__imp_load_QueryActCtxSettingsWWorker"}

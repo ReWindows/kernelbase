@@ -1,0 +1,14 @@
+{"@id":"?Create@?$StateEnumerator@VRegKeyItemFetcher@@@@SAJIPEAUtag_STATE_ENUM_ITEM@@PEAVRegKeyItemFetcher@@0PEAIPEA_NPEAPEAV1@@Z","symbol_ids":["?Create@?$StateEnumerator@VRegKeyItemFetcher@@@@SAJIPEAUtag_STATE_ENUM_ITEM@@PEAVRegKeyItemFetcher@@0PEAIPEA_NPEAPEAV1@@Z","?Create@?$StateEnumerator@VRegValueItemFetcher@@@@SAJIPEAUtag_STATE_ENUM_ITEM@@PEAVRegValueItemFetcher@@0PEAIPEA_NPEAPEAV1@@Z"]}
+{"@id":"?OpenPackage@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z","symbol_ids":["?OpenPackage@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"]}
+{"@id":"BasepSetProcessBackground","symbol_ids":["BasepSetProcessBackground"]}
+{"@id":"CreatePrivateObjectSecurityEx","symbol_ids":["CreatePrivateObjectSecurityEx"]}
+{"@id":"FindVersionResourceSafe","symbol_ids":["FindVersionResourceSafe"]}
+{"@id":"GetCurrentPackageApplicationContext","symbol_ids":["GetCurrentPackageApplicationContext"]}
+{"@id":"IsBasepNotifyLoadStringResourcePresent","symbol_ids":["IsBasepNotifyLoadStringResourcePresent","IsTermsrvCreateRegEntryPresent","IsTermsrvDeleteKeyPresent","IsTermsrvDeleteValuePresent","IsTermsrvGetPreSetValuePresent","IsTermsrvGetWindowsDirectoryAPresent","IsTermsrvGetWindowsDirectoryWPresent","IsTermsrvOpenRegEntryPresent","IsTermsrvOpenUserClassesPresent","IsTermsrvRestoreKeyPresent","IsTermsrvSetKeySecurityPresent","IsTermsrvSetValueKeyPresent"]}
+{"@id":"MinSortIsDefinedString","symbol_ids":["MinSortIsDefinedString"]}
+{"@id":"NlsCreateDataFile","symbol_ids":["NlsCreateDataFile"]}
+{"@id":"NtTerminateProcess","symbol_ids":["NtTerminateProcess"]}
+{"@id":"ReadFileScatter","symbol_ids":["ReadFileScatter"]}
+{"@id":"SetProcessPriorityBoost","symbol_ids":["SetProcessPriorityBoost"]}
+{"@id":"StrRStrIA","symbol_ids":["StrRStrIA"]}
+{"@id":"__tailMerge_ext_ms_win_shell32_shellcom_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_shell32_shellcom_l1_1_0_dll"]}

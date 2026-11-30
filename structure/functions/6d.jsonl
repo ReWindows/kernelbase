@@ -1,0 +1,8 @@
+{"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z","symbol_ids":["?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"]}
+{"@id":"?ParseVersionField@ReservedForLocalUse@@YAJGPEBGPEAGPEAI@Z","symbol_ids":["?ParseVersionField@ReservedForLocalUse@@YAJGPEBGPEAGPEAI@Z"]}
+{"@id":"BaseDllFormatMessage","symbol_ids":["BaseDllFormatMessage"]}
+{"@id":"CheckMemoryGates","symbol_ids":["CheckMemoryGates","PartitionAccessCheck"]}
+{"@id":"ClosePredefinedHandle","symbol_ids":["ClosePredefinedHandle"]}
+{"@id":"GetModuleFileNameA","symbol_ids":["GetModuleFileNameA"]}
+{"@id":"TZItoRTL_TZI","symbol_ids":["TZItoRTL_TZI"]}
+{"@id":"__imp_load_FreeGPOListInternalAWorker","symbol_ids":["__imp_load_FreeGPOListInternalAWorker"]}

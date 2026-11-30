@@ -1,0 +1,8 @@
+{"@id":"BaseCleanupAppcompatCacheSupport","symbol_ids":["BaseCleanupAppcompatCacheSupport"]}
+{"@id":"BasepCheckCopyChunkFile","symbol_ids":["BasepCheckCopyChunkFile"]}
+{"@id":"GetProcessShutdownParameters","symbol_ids":["GetProcessShutdownParameters"]}
+{"@id":"GetStagedPackagePathByFullName","symbol_ids":["GetStagedPackagePathByFullName"]}
+{"@id":"GetThreadUILanguage","symbol_ids":["GetThreadUILanguage"]}
+{"@id":"QueryActCtxW","symbol_ids":["QueryActCtxW"]}
+{"@id":"UnicodeToUTF7","symbol_ids":["UnicodeToUTF7"]}
+{"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}

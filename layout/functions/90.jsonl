@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":210752,"/size":96,"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762364,"/size":48,"@id":"?CleanupContextForChildProcess@?A0xb331d315@@YAXPEAGPEAX11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767372,"/size":248,"@id":"?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117536,"/size":192,"@id":"BaseFormatObjectAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450640,"/size":144,"@id":"GetCurrentPackageApplicationResourcesContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453536,"/size":464,"@id":"GetDiskFreeSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440512,"/size":208,"@id":"GetPackageFullNameFromToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760992,"/size":192,"@id":"GetPackageSecurityProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359552,"/size":64,"@id":"InitOnceBeginInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182544,"/size":100,"@id":"OpenSortingKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395824,"/size":112,"@id":"SetThreadPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636072,"/size":712,"@id":"VerpQueryValue16"}

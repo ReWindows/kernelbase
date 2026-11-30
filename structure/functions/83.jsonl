@@ -1,0 +1,14 @@
+{"@id":"?OpenMappingsRegistryKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z","symbol_ids":["?OpenMappingsRegistryKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z"]}
+{"@id":"?VisitorCallback@Remover@?A0x53f96602@@SAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?VisitorCallback@Remover@?A0x53f96602@@SAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"BaseDumpAppcompatCache","symbol_ids":["BaseDumpAppcompatCache"]}
+{"@id":"BasepSetProcessPriorities","symbol_ids":["BasepSetProcessPriorities"]}
+{"@id":"CalculateAspectRatio","symbol_ids":["CalculateAspectRatio","ColorRGBToHLS","DelayLoad_SetLastNtStatusAndWin32Error","DpmBufferFree","DpmStreamClose","FXSAPIFree","FaxFreeBuffer","FreeIdentityProtectorList","FreeMibTable","InitializeIpForwardEntry","InitializeIpInterfaceEntry","InitializeUnicastIpAddressEntry","NgcFreeEnumState","SHFreeDataBlockList","SHGlobalCounterSetValue","SHPropagateMessage","SHRemoveDefaultDialogFont","SHSetDefaultDialogFont","SHUnregisterClassesW","SHWeakReleaseInterface"]}
+{"@id":"CharUpperBuffW","symbol_ids":["CharUpperBuffW"]}
+{"@id":"CreateDUIWrapper","symbol_ids":["CreateDUIWrapper","GetThemeHandle","HStrDup","HrSysAllocString"]}
+{"@id":"GetApplicationUserModelId","symbol_ids":["GetApplicationUserModelId"]}
+{"@id":"GetCurrencyFormatW","symbol_ids":["GetCurrencyFormatW"]}
+{"@id":"GetLengthSid","symbol_ids":["GetLengthSid"]}
+{"@id":"PcwSendStatelessNotification","symbol_ids":["PcwSendStatelessNotification"]}
+{"@id":"PcwSetQueryItemUserData","symbol_ids":["PcwSetQueryItemUserData"]}
+{"@id":"RestrictRegType","symbol_ids":["RestrictRegType"]}
+{"@id":"__imp_load_BaseRegDeleteKeyEx","symbol_ids":["__imp_load_BaseRegDeleteKeyEx"]}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":765744,"/size":120,"@id":"?DeleteDirectory@Remover@?A0x53f96602@@AEAAJPEBGAEBU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824208,"/size":32,"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149976,"/size":84,"@id":"?IsLocalDrive@URL@@AEAAHPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418260,"/size":144,"@id":"?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376260,"/size":200,"@id":"?SHUrlUnescapeA@@YAJPEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644212,"/size":180,"@id":"BasepCopyIsServerSku"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481496,"/size":436,"@id":"PerfpGetOrCreateQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405744,"/size":48,"@id":"ReleaseActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409136,"/size":192,"@id":"TransactNamedPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301296,"/size":388,"@id":"WriteFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505920,"/size":32,"@id":"__imp_load_GetAppliedGPOListInternalWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499160,"/size":24,"@id":"wcsrchr"}

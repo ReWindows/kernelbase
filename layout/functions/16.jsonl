@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":156160,"/size":112,"@id":"?DefaultBreakSegments@@YAXPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149316,"/size":476,"@id":"?DetectAndFeedScheme@URL@@QEAAHPEAVURL_STRING@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10412,"/size":148,"@id":"?EtwLogEvent@Internal@ARI@@YAXAEBU_EVENT_DESCRIPTOR@@KPEAU_EVENT_DATA_DESCRIPTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276208,"/size":144,"@id":"AppContainerLookupDisplayNameMrtReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117728,"/size":304,"@id":"BasepAdjustObjectAttributesForPrivateNamespace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442992,"/size":48,"@id":"CreateTimerQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332108,"/size":452,"@id":"EnumProcessModulesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349616,"/size":52,"@id":"EnumStateDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81264,"/size":720,"@id":"GetSortNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424176,"/size":48,"@id":"RegKrnGetClassesEnumTableAddressInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662032,"/size":180,"@id":"SHRegGetBoolUSValueA"}

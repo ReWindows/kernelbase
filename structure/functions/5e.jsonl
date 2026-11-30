@@ -1,0 +1,17 @@
+{"@id":"?GetAppContainerSid@SidHelper@Common@@SAJPEAXPEAW4_APPCONTAINER_SID_TYPE@@K0@Z","symbol_ids":["?GetAppContainerSid@SidHelper@Common@@SAJPEAXPEAW4_APPCONTAINER_SID_TYPE@@K0@Z"]}
+{"@id":"?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z","symbol_ids":["?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z"]}
+{"@id":"ConsoleInitializeServerData","symbol_ids":["ConsoleInitializeServerData"]}
+{"@id":"CreateWaitableTimerW","symbol_ids":["CreateWaitableTimerW"]}
+{"@id":"DefineDosDeviceW","symbol_ids":["DefineDosDeviceW"]}
+{"@id":"EnumTimeFormatsEx","symbol_ids":["EnumTimeFormatsEx"]}
+{"@id":"GetCalendarInfoEx","symbol_ids":["GetCalendarInfoEx"]}
+{"@id":"GetDeviceDriverFileNameW","symbol_ids":["GetDeviceDriverFileNameW","K32GetDeviceDriverFileNameW"]}
+{"@id":"GetPrivateObjectSecurity","symbol_ids":["GetPrivateObjectSecurity"]}
+{"@id":"MakeFileName","symbol_ids":["MakeFileName"]}
+{"@id":"OpenCustomLocaleKey","symbol_ids":["OpenCustomLocaleKey"]}
+{"@id":"OpenPackageInfoByFullName","symbol_ids":["OpenPackageInfoByFullName"]}
+{"@id":"PSGetNamedValueAndPath","symbol_ids":["PSGetNamedValueAndPath","PSGetValueAndPath"]}
+{"@id":"QueryRegSortVersionDll","symbol_ids":["QueryRegSortVersionDll"]}
+{"@id":"RegQueryValueExA","symbol_ids":["RegQueryValueExA"]}
+{"@id":"ResolveLocaleHashNode","symbol_ids":["ResolveLocaleHashNode"]}
+{"@id":"Template_jx","symbol_ids":["Template_jx"]}

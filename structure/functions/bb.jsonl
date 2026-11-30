@@ -1,0 +1,11 @@
+{"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z","symbol_ids":["?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"]}
+{"@id":"?IsDefaultBrowserCreation@CreateProcessExtensions@@SAHPEAUCOMMON_STRING@Common@@@Z","symbol_ids":["?IsDefaultBrowserCreation@CreateProcessExtensions@@SAHPEAUCOMMON_STRING@Common@@@Z"]}
+{"@id":"?Release@StateLock@@QEAAJXZ","symbol_ids":["?Release@StateLock@@QEAAJXZ"]}
+{"@id":"CancelIoEx","symbol_ids":["CancelIoEx"]}
+{"@id":"GetEnvironmentStrings","symbol_ids":["GetEnvironmentStrings","GetEnvironmentStringsA"]}
+{"@id":"GetGroupPolicyColors","symbol_ids":["GetGroupPolicyColors"]}
+{"@id":"GetLocalTime","symbol_ids":["GetLocalTime"]}
+{"@id":"GetSystemInfoInternal","symbol_ids":["GetSystemInfoInternal"]}
+{"@id":"NlsDispatchAnsiEnumProc","symbol_ids":["NlsDispatchAnsiEnumProc"]}
+{"@id":"QueryAppMemoryInformation","symbol_ids":["QueryAppMemoryInformation"]}
+{"@id":"QuirkIsEnabledForPackage2","symbol_ids":["QuirkIsEnabledForPackage2"]}

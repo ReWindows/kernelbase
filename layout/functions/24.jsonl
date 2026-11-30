@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":8940,"/size":160,"@id":"?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776376,"/size":1020,"@id":"?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351600,"/size":360,"@id":"EnumStateChooseNext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456512,"/size":304,"@id":"FindNextFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441728,"/size":192,"@id":"GetAppContainerNamedObjectPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748096,"/size":80,"@id":"InitializeProcessForWsWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28608,"/size":128,"@id":"PathIsSameRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289152,"/size":368,"@id":"SetFilePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499580,"/size":740,"@id":"_wsetargv"}

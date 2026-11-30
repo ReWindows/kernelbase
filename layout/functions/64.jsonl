@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":63100,"/size":212,"@id":"?CanonSegments@@YAXPEAGKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761740,"/size":152,"@id":"?EtwUpdatePackageStatusError@Internal@ARI@@YAXPEBGJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214604,"/size":52,"@id":"?GetFullName@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468884,"/size":180,"@id":"?PathCchAddBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719444,"/size":108,"@id":"BasepIsRealtimeAllowed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110928,"/size":864,"@id":"GetDriveTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437796,"/size":236,"@id":"GetLCIDFromTransientLanguageKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397456,"/size":80,"@id":"GetThreadPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245952,"/size":160,"@id":"HashData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347040,"/size":320,"@id":"LocalBaseRegDeleteKeyEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713116,"/size":272,"@id":"NlsSqmUnspecifiedLocaleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739840,"/size":16,"@id":"RegKrnSetDllHasThreadStateGlobal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804000,"/size":288,"@id":"SetCommTimeouts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516208,"/size":65536,"@id":"StrRetToBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832928,"/size":896,"@id":"VE_CreateApplicationInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500816,"/size":32,"@id":"__imp_load_SafeBaseRegGetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504816,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_windowserrorreporting_l1_1_1_dll"}

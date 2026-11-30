@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":162088,"/size":248,"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451936,"/size":16,"@id":"ConvertThreadToFiber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332816,"/size":416,"@id":"GetModuleFileNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795408,"/size":368,"@id":"GetNamedPipeHandleStateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390336,"/size":224,"@id":"GetStartupInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182220,"/size":160,"@id":"InitExeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339184,"/size":528,"@id":"IsWellKnownSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334128,"/size":92,"@id":"MulDiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468832,"/size":52,"@id":"PathAddBackslashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414000,"/size":32,"@id":"PerfpAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406528,"/size":48,"@id":"SetSecurityDescriptorGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352476,"/size":88,"@id":"StateObjectListFind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510368,"/size":20,"@id":"__imp_load_TermsrvGetPreSetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504400,"/size":32,"@id":"__imp_load_WerRegisterMemoryBlockWorker"}

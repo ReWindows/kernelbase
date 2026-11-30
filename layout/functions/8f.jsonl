@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":825952,"/size":160,"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151904,"/size":140,"@id":"?FindSchemeW@@YAPEBGPEBGPEAKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18772,"/size":312,"@id":"?GetPublisherRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339712,"/size":64,"@id":"EqualSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345616,"/size":112,"@id":"FindActCtxSectionGuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800816,"/size":256,"@id":"GetCommProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379072,"/size":1120,"@id":"Internal_EnumUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825904,"/size":48,"@id":"MFCreateVideoMixerAndPresenter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678000,"/size":212,"@id":"NlsUpdateSystemLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723344,"/size":48,"@id":"PeekConsoleInputA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276800,"/size":224,"@id":"QISearch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428480,"/size":960,"@id":"RegQueryInfoKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683780,"/size":348,"@id":"StringCchCatExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832880,"/size":48,"@id":"VE_GetAllTilesInViewFastMarshal"}

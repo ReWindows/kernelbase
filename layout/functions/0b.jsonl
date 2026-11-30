@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":149128,"/size":96,"@id":"?DefaultDetectServer@URL@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156832,"/size":200,"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820440,"/size":160,"@id":"BasepGetComputerNameExWRtlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451104,"/size":112,"@id":"FindNextChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424480,"/size":48,"@id":"InitializeSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407120,"/size":144,"@id":"MakeAbsoluteSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275380,"/size":140,"@id":"RtlStringCbCopyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503344,"/size":32,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512304,"/size":12,"@id":"memset"}

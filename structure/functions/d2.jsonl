@@ -1,0 +1,15 @@
+{"@id":"??1DirectoryTreeWalker@Common@@QEAA@XZ","symbol_ids":["??1DirectoryTreeWalker@Common@@QEAA@XZ"]}
+{"@id":"?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z","symbol_ids":["?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"]}
+{"@id":"?ParseVersion@ReservedForLocalUse@@YAJPEBGPEAUPACKAGE_VERSION@@@Z","symbol_ids":["?ParseVersion@ReservedForLocalUse@@YAJPEBGPEAUPACKAGE_VERSION@@@Z"]}
+{"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z","symbol_ids":["?StringCchLengthW@@YAJPEBG_KPEA_K@Z"]}
+{"@id":"?WininetCopyUrlForParse@@YAJPEAVShStrW@@PEBG@Z","symbol_ids":["?WininetCopyUrlForParse@@YAJPEAVShStrW@@PEBG@Z"]}
+{"@id":"BasepSetThreadPriorities","symbol_ids":["BasepSetThreadPriorities"]}
+{"@id":"ChrCmpIA","symbol_ids":["ChrCmpIA"]}
+{"@id":"CreateMultipartUserClassKey","symbol_ids":["CreateMultipartUserClassKey"]}
+{"@id":"GetNextFgPolicyRefreshInfoInternal","symbol_ids":["GetNextFgPolicyRefreshInfoInternal"]}
+{"@id":"KernelBaseDllInitialize","symbol_ids":["KernelBaseDllInitialize"]}
+{"@id":"NlsUpdateCacheInfo","symbol_ids":["NlsUpdateCacheInfo"]}
+{"@id":"PathRemoveFileSpecA","symbol_ids":["PathRemoveFileSpecA"]}
+{"@id":"SetConsoleInputExeNameA","symbol_ids":["SetConsoleInputExeNameA"]}
+{"@id":"UrlGetLocationW","symbol_ids":["UrlGetLocationW"]}
+{"@id":"UrlmonCreateInstance","symbol_ids":["UrlmonCreateInstance"]}

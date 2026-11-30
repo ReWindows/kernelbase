@@ -1,0 +1,13 @@
+{"@id":"?EtwDynamicPropertiesError@ReservedForLocalUse@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG@Z","symbol_ids":["?EtwDynamicPropertiesError@ReservedForLocalUse@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG@Z"]}
+{"@id":"?_SetStr@ShStrA@@AEAAJPEBGK@Z","symbol_ids":["?_SetStr@ShStrA@@AEAAJPEBGK@Z"]}
+{"@id":"AddRefActCtx","symbol_ids":["AddRefActCtx"]}
+{"@id":"CleanLocaleName","symbol_ids":["CleanLocaleName"]}
+{"@id":"ClearCommError","symbol_ids":["ClearCommError"]}
+{"@id":"GetCommModemStatus","symbol_ids":["GetCommModemStatus"]}
+{"@id":"GetDiskFreeSpaceExA","symbol_ids":["GetDiskFreeSpaceExA"]}
+{"@id":"PSPropertyBag_ReadPOINTS","symbol_ids":["PSPropertyBag_ReadPOINTS"]}
+{"@id":"PsmGetKeyFromProcess","symbol_ids":["PsmGetKeyFromProcess"]}
+{"@id":"PssFreeSnapshot","symbol_ids":["PssFreeSnapshot"]}
+{"@id":"ReadStateContainerValue","symbol_ids":["ReadStateContainerValue"]}
+{"@id":"RemoveDirectoryTree","symbol_ids":["RemoveDirectoryTree"]}
+{"@id":"StrStrNIW","symbol_ids":["StrStrNIW"]}

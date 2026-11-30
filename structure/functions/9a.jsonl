@@ -1,0 +1,13 @@
+{"@id":"?LogWriteSettingError@Logging@@SAJJ@Z","symbol_ids":["?LogWriteSettingError@Logging@@SAJJ@Z"]}
+{"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z","symbol_ids":["?_SetStr@ShStrW@@AEAAJPEBDK@Z"]}
+{"@id":"AccessCheckByTypeAndAuditAlarmW","symbol_ids":["AccessCheckByTypeAndAuditAlarmW"]}
+{"@id":"GetNumberString","symbol_ids":["GetNumberString"]}
+{"@id":"IsCharXDigitW","symbol_ids":["IsCharXDigitW"]}
+{"@id":"KernelBaseBaseDllInitialize","symbol_ids":["KernelBaseBaseDllInitialize"]}
+{"@id":"LocalOpenPerformanceText","symbol_ids":["LocalOpenPerformanceText"]}
+{"@id":"OfferVirtualMemory","symbol_ids":["OfferVirtualMemory"]}
+{"@id":"PathSkipRootA","symbol_ids":["PathSkipRootA"]}
+{"@id":"RegQueryValueExW","symbol_ids":["RegQueryValueExW"]}
+{"@id":"ScrollConsoleScreenBufferW","symbol_ids":["ScrollConsoleScreenBufferW"]}
+{"@id":"SetStateVersion","symbol_ids":["SetStateVersion"]}
+{"@id":"StrRetToBufW","symbol_ids":["StrRetToBufW"]}

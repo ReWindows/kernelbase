@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":166376,"/size":260,"@id":"?EscapeSegments@@YAJPEAGKKPEAU_UrlParts@@PEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26500,"/size":124,"@id":"?Register@StateLock@@SAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21064,"/size":312,"@id":"?SHUrlApplyScheme@@YAJPEBGPEAVShStrW@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35576,"/size":2040,"@id":"BasepCreateLowBoxObjectDirectories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65472,"/size":48,"@id":"GetStringFromArrayInPool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124944,"/size":128,"@id":"OpenProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459472,"/size":48,"@id":"QueryProtectedPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138704,"/size":432,"@id":"RegGetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342736,"/size":48,"@id":"ReleaseSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357872,"/size":80,"@id":"UnmapViewOfFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502096,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_file_l1_1_0_dll"}

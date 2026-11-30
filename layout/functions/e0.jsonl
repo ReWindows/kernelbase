@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":186476,"/size":96,"@id":"?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166636,"/size":60,"@id":"?EscapePath@@YAJPEAU_UrlParts@@K0PEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759512,"/size":520,"@id":"?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6928,"/size":664,"@id":"ClassKeyCountSubKeys"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450784,"/size":16,"@id":"GetEightBitStringToUnicodeStringRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824656,"/size":32,"@id":"InstantiateComponentFromPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659440,"/size":32,"@id":"IsCharCntrlW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412112,"/size":120,"@id":"PerfStartProviderEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427376,"/size":484,"@id":"RegCreateKeyExInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432432,"/size":288,"@id":"SHRegEnumUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781232,"/size":152,"@id":"StmReduceSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638688,"/size":64,"@id":"WaitForMachinePolicyForegroundProcessingInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506576,"/size":32,"@id":"__imp_load_DsFreePasswordCredentialsWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500976,"/size":32,"@id":"__imp_load_RemoteRegQueryInfoKeyWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504208,"/size":20,"@id":"__imp_load_ResourceManagerQueueIsResourceReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507040,"/size":128,"@id":"__tailMerge_ext_ms_win_advapi32_ntmarta_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726384,"/size":32,"@id":"atexit"}

@@ -1,0 +1,14 @@
+{"@id":"??$AutoPtrDeallocate@VCryptoProvider@Common@@@Common@@YAXPEAVCryptoProvider@0@@Z","symbol_ids":["??$AutoPtrDeallocate@VCryptoProvider@Common@@@Common@@YAXPEAVCryptoProvider@0@@Z"]}
+{"@id":"?Initialize@Globals@ARI@@SAJXZ","symbol_ids":["?Initialize@Globals@ARI@@SAJXZ"]}
+{"@id":"?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z","symbol_ids":["?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z"]}
+{"@id":"BasepCpuSetMasksToIdList","symbol_ids":["BasepCpuSetMasksToIdList"]}
+{"@id":"CreateDBWinMutex","symbol_ids":["CreateDBWinMutex"]}
+{"@id":"CreateFileA","symbol_ids":["CreateFileA"]}
+{"@id":"EnumSystemLocalesA","symbol_ids":["EnumSystemLocalesA"]}
+{"@id":"GetPackageResourcesProperty","symbol_ids":["GetPackageResourcesProperty"]}
+{"@id":"LockResource","symbol_ids":["LockResource"]}
+{"@id":"NullTerminateRegMultiSzString","symbol_ids":["NullTerminateRegMultiSzString"]}
+{"@id":"OpenAltSortsKey","symbol_ids":["OpenAltSortsKey"]}
+{"@id":"PerfpFreeMemory","symbol_ids":["PerfpFreeMemory"]}
+{"@id":"VerQueryValueW","symbol_ids":["VerQueryValueW"]}
+{"@id":"WriteConsoleOutputString","symbol_ids":["WriteConsoleOutputString"]}

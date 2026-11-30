@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":158420,"/size":1144,"@id":"?BlendUrls@@YAJAEAVURL@@0PEAVURL_STRING@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437004,"/size":180,"@id":"?Create@StateSpace@@SAJPEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757348,"/size":244,"@id":"?LogDMRApplicationNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809776,"/size":156,"@id":"BasepCpuSetIdListToMasks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797952,"/size":96,"@id":"DebugActiveProcessStop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462288,"/size":16,"@id":"GetUserDefaultLangID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705184,"/size":108,"@id":"NlsConvertGroupingStringToUINT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736464,"/size":48,"@id":"PathStripToRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41888,"/size":544,"@id":"RegLoadMUIStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395408,"/size":48,"@id":"SetSecurityDescriptorDacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235616,"/size":96,"@id":"SharedLocalIsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455392,"/size":64,"@id":"Wow64DisableWow64FsRedirection"}

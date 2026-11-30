@@ -1,0 +1,9 @@
+{"@id":"?DefaultDetectServer@URL@@AEAAHXZ","symbol_ids":["?DefaultDetectServer@URL@@AEAAHXZ"]}
+{"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"]}
+{"@id":"BasepGetComputerNameExWRtlAlloc","symbol_ids":["BasepGetComputerNameExWRtlAlloc"]}
+{"@id":"FindNextChangeNotification","symbol_ids":["FindNextChangeNotification"]}
+{"@id":"InitializeSid","symbol_ids":["InitializeSid"]}
+{"@id":"MakeAbsoluteSD","symbol_ids":["MakeAbsoluteSD"]}
+{"@id":"RtlStringCbCopyNW","symbol_ids":["RtlStringCbCopyNW"]}
+{"@id":"__imp_load_QuirkIsEnabledForPackageWorker","symbol_ids":["__imp_load_QuirkIsEnabledForPackageWorker"]}
+{"@id":"memset","symbol_ids":["memset"]}

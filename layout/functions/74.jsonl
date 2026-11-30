@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":434804,"/size":244,"@id":"?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5988,"/size":80,"@id":"AddTimeZoneRule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96712,"/size":1160,"@id":"GetCalendarInfoWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762064,"/size":272,"@id":"GetPackagePathOnVolume"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336960,"/size":236,"@id":"GetProcAddressForCaller"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387952,"/size":240,"@id":"GetTempPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415056,"/size":64,"@id":"McGenEventRegister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405648,"/size":48,"@id":"SetSecurityDescriptorOwner"}

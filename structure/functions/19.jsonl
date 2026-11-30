@@ -1,0 +1,13 @@
+{"@id":"?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z","symbol_ids":["?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"]}
+{"@id":"?IsProtectedProcess@@YAHPEAX@Z","symbol_ids":["?IsProtectedProcess@@YAHPEAX@Z"]}
+{"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z","symbol_ids":["?NextChar@URL@@AEAAPEBGPEBG@Z"]}
+{"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z","symbol_ids":["?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"]}
+{"@id":"ConsoleCommitState","symbol_ids":["ConsoleCommitState"]}
+{"@id":"GetDateFormatInternal","symbol_ids":["GetDateFormatInternal"]}
+{"@id":"GetRegistryExtensionFlags","symbol_ids":["GetRegistryExtensionFlags"]}
+{"@id":"GetThreadIdealProcessorEx","symbol_ids":["GetThreadIdealProcessorEx"]}
+{"@id":"IsTokenRestricted","symbol_ids":["IsTokenRestricted"]}
+{"@id":"LCMapStringEx","symbol_ids":["LCMapStringEx"]}
+{"@id":"NlsPadInt64ToUnicodeStr","symbol_ids":["NlsPadInt64ToUnicodeStr"]}
+{"@id":"SetFileTime","symbol_ids":["SetFileTime"]}
+{"@id":"StrChrIW","symbol_ids":["StrChrIW"]}

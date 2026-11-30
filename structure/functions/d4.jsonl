@@ -1,0 +1,14 @@
+{"@id":"?SbFilterProcedure_Registry@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_Registry@@YAPEAXPEAX@Z"]}
+{"@id":"BasepGetVolumeNameForVolumeMountPoint","symbol_ids":["BasepGetVolumeNameForVolumeMountPoint"]}
+{"@id":"EnumUILanguagesProcW","symbol_ids":["EnumUILanguagesProcW"]}
+{"@id":"GetThreadLocale","symbol_ids":["GetThreadLocale"]}
+{"@id":"IsCharUpperW","symbol_ids":["IsCharUpperW"]}
+{"@id":"LocalBaseRegRestoreKey","symbol_ids":["LocalBaseRegRestoreKey"]}
+{"@id":"MapViewOfFileFromApp","symbol_ids":["MapViewOfFileFromApp"]}
+{"@id":"PssQuerySnapshot","symbol_ids":["PssQuerySnapshot"]}
+{"@id":"RegSetKeyValueW","symbol_ids":["RegSetKeyValueW"]}
+{"@id":"ResetState","symbol_ids":["ResetState"]}
+{"@id":"SetStdHandleEx","symbol_ids":["SetStdHandleEx"]}
+{"@id":"SetSystemFileCacheSize","symbol_ids":["SetSystemFileCacheSize"]}
+{"@id":"Sleep","symbol_ids":["Sleep"]}
+{"@id":"__imp_load_PerfRegEnumKey","symbol_ids":["__imp_load_PerfRegEnumKey"]}

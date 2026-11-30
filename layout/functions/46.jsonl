@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":188284,"/size":56,"@id":"??_GStateSpace@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242052,"/size":128,"@id":"?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148744,"/size":216,"@id":"?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214656,"/size":44,"@id":"?GetResourceId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457840,"/size":48,"@id":"DsUnBindW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813248,"/size":332,"@id":"EnumSystemFirmwareTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816416,"/size":704,"@id":"GetVolumeInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695996,"/size":464,"@id":"IgnoreCharacters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380576,"/size":176,"@id":"LocalLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339952,"/size":48,"@id":"QuirkIsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53724,"/size":68,"@id":"SkipPathTypeIndicator_U"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713388,"/size":388,"@id":"UTF7ToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341120,"/size":368,"@id":"UrlCanonicalizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450848,"/size":64,"@id":"WerRegisterRuntimeExceptionModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707068,"/size":100,"@id":"_FillBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505344,"/size":32,"@id":"__imp_load_HasPolicyForegroundProcessingCompletedInternalWorker"}

@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":459808,"/size":16,"@id":"?BeginPanningFeedback@@YAHPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155924,"/size":176,"@id":"?BreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778388,"/size":108,"@id":"?GetUnlockPolicyValue@@YAJPEBGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763648,"/size":60,"@id":"?IsPublisherValid@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220436,"/size":240,"@id":"?StartDigest@CryptoProvider@Common@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637904,"/size":112,"@id":"GetAppliedGPOListInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472096,"/size":340,"@id":"GetDateFormatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487456,"/size":92,"@id":"LocateXStateFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716888,"/size":312,"@id":"MinSortGetHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335968,"/size":64,"@id":"PathFindExtensionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413384,"/size":536,"@id":"PerfpAddCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499232,"/size":12,"@id":"RtlVirtualUnwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246640,"/size":132,"@id":"StringCbCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747572,"/size":360,"@id":"Wow64FindNextModuleEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501472,"/size":32,"@id":"__imp_load_BaseIsAppcompatInfrastructureDisabledWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509408,"/size":32,"@id":"__imp_load_PerfRegQueryInfoKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510112,"/size":32,"@id":"__imp_load_TermsrvOpenUserClasses"}

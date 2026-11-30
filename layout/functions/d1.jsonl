@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":220296,"/size":40,"@id":"??$AutoPtrDeallocate@VCryptoProvider@Common@@@Common@@YAXPEAVCryptoProvider@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245160,"/size":696,"@id":"?Initialize@Globals@ARI@@SAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193860,"/size":468,"@id":"?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809932,"/size":144,"@id":"BasepCpuSetMasksToIdList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466736,"/size":896,"@id":"CreateDBWinMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396656,"/size":144,"@id":"CreateFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462128,"/size":48,"@id":"EnumSystemLocalesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444720,"/size":164,"@id":"GetPackageResourcesProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422704,"/size":16,"@id":"LockResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404348,"/size":308,"@id":"NullTerminateRegMultiSzString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169868,"/size":100,"@id":"OpenAltSortsKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412032,"/size":80,"@id":"PerfpFreeMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64784,"/size":32,"@id":"VerQueryValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724320,"/size":144,"@id":"WriteConsoleOutputString"}

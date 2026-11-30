@@ -1,0 +1,11 @@
+{"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z","symbol_ids":["?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"]}
+{"@id":"?Reset@ShStrW@@QEAAXXZ","symbol_ids":["?Reset@ShStrW@@QEAAXXZ"]}
+{"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z","symbol_ids":["?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z"]}
+{"@id":"AddAuditAccessAceEx","symbol_ids":["AddAuditAccessAceEx"]}
+{"@id":"CharPrevExA","symbol_ids":["CharPrevExA"]}
+{"@id":"EnumCalendarInfoW","symbol_ids":["EnumCalendarInfoW"]}
+{"@id":"EnumStateGetNextEnum","symbol_ids":["EnumStateGetNextEnum"]}
+{"@id":"GetVolumeNameForVolumeMountPointW","symbol_ids":["GetVolumeNameForVolumeMountPointW"]}
+{"@id":"PcwpSendIoctl","symbol_ids":["PcwpSendIoctl"]}
+{"@id":"SetTEBLangID","symbol_ids":["SetTEBLangID"]}
+{"@id":"UpdatePackageStatusForUser","symbol_ids":["UpdatePackageStatusForUser"]}

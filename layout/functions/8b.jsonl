@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":387864,"/size":88,"@id":"BasepCreateDefaultTimerQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356956,"/size":228,"@id":"BasepFillUEFInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350292,"/size":220,"@id":"EnumTableClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395308,"/size":100,"@id":"GetKeyPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514000,"/size":16,"@id":"MFCreateProtectedEnvironmentAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677280,"/size":720,"@id":"NlsUpdateLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105312,"/size":160,"@id":"OpenRegistryInternationalKeyWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412232,"/size":328,"@id":"PerfpCreateProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809680,"/size":96,"@id":"SetFileIoOverlappedRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249840,"/size":80,"@id":"StrPBrkW"}

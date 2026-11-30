@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":665100,"/size":444,"@id":"?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197516,"/size":280,"@id":"?ValidateSettingNodes@StateAtom@@QEBAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405696,"/size":48,"@id":"AddAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62052,"/size":92,"@id":"CallNamedDateTimeEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25984,"/size":256,"@id":"CtrlRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810160,"/size":112,"@id":"FatalAppExitA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54032,"/size":368,"@id":"FindFirstFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54400,"/size":48,"@id":"FindFirstFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342784,"/size":320,"@id":"GetConsoleTitleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424528,"/size":16,"@id":"GetSidLengthRequired"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338208,"/size":272,"@id":"GetWindowsAccountDomainSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463056,"/size":96,"@id":"LocalOpenCurrentConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470576,"/size":48,"@id":"ReadConsoleInputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344880,"/size":208,"@id":"SetEnvironmentStringsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509888,"/size":32,"@id":"__imp_load_BasepNotifyLoadStringResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508720,"/size":32,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsIsStringEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508272,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}

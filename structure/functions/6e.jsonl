@@ -1,0 +1,7 @@
+{"@id":"CreateHardLinkW","symbol_ids":["CreateHardLinkW"]}
+{"@id":"DisableThreadLibraryCalls","symbol_ids":["DisableThreadLibraryCalls"]}
+{"@id":"GetProcessImageFileNameA","symbol_ids":["GetProcessImageFileNameA","K32GetProcessImageFileNameA"]}
+{"@id":"GetThreadContext","symbol_ids":["GetThreadContext"]}
+{"@id":"InsertLegacyDecomposedCharacter","symbol_ids":["InsertLegacyDecomposedCharacter"]}
+{"@id":"PackageRelativeApplicationIdFromProductId","symbol_ids":["PackageRelativeApplicationIdFromProductId"]}
+{"@id":"__imp_load_RemoteRegEnumValueWrapper","symbol_ids":["__imp_load_RemoteRegEnumValueWrapper"]}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":146732,"/size":380,"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188528,"/size":324,"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750864,"/size":96,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824976,"/size":208,"@id":"CreateDirect3D11DeviceFromDXGIDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468640,"/size":176,"@id":"CreateMutexExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247904,"/size":96,"@id":"GetModuleHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490196,"/size":124,"@id":"LocalBaseRegUnLoadKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459888,"/size":112,"@id":"PathFindNextComponentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475360,"/size":48,"@id":"RsopLoggingEnabledInternal"}

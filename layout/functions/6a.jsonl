@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":238676,"/size":52,"@id":"?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775848,"/size":424,"@id":"?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757592,"/size":268,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731480,"/size":172,"@id":"?PathMatchSpecHelper@@YAHPEBD0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132912,"/size":624,"@id":"ConstructKernelKeyPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271792,"/size":232,"@id":"GetCPFileNameFromRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41616,"/size":128,"@id":"GetDynamicTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29248,"/size":56,"@id":"GetPackageOSMaxVersionTested"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506756,"/size":92,"@id":"IsSHCoCreateInstanceWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778576,"/size":80,"@id":"IsSideloadingPolicyApplied"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834384,"/size":160,"@id":"MFCreateDXSurfaceBuffer_Stub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77808,"/size":112,"@id":"NlsGetACPFromLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497136,"/size":208,"@id":"PerfIncrementULongCounterValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78032,"/size":192,"@id":"StrCmpIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375968,"/size":292,"@id":"UrlUnescapeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109120,"/size":16,"@id":"WaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501328,"/size":32,"@id":"__imp_load_BaseUpdateAppcompatCacheWorker"}

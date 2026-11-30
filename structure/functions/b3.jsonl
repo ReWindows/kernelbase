@@ -1,0 +1,13 @@
+{"@id":"?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"]}
+{"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z"]}
+{"@id":"BasepInitializeFindFileHandle","symbol_ids":["BasepInitializeFindFileHandle"]}
+{"@id":"DestroyCPHashNode","symbol_ids":["DestroyCPHashNode"]}
+{"@id":"FindTimeZoneCache","symbol_ids":["FindTimeZoneCache"]}
+{"@id":"GetCurrentActCtx","symbol_ids":["GetCurrentActCtx"]}
+{"@id":"GetModuleBaseNameW","symbol_ids":["GetModuleBaseNameW","K32GetModuleBaseNameW"]}
+{"@id":"LocalBaseRegCreateKey","symbol_ids":["LocalBaseRegCreateKey"]}
+{"@id":"NeedCurrentDirectoryForExePathA","symbol_ids":["NeedCurrentDirectoryForExePathA"]}
+{"@id":"PathFindFileNameW","symbol_ids":["PathFindFileNameW"]}
+{"@id":"RegOpenKeyExA","symbol_ids":["RegOpenKeyExA"]}
+{"@id":"__imp_load_GetCurrentActCtxWorker","symbol_ids":["__imp_load_GetCurrentActCtxWorker"]}
+{"@id":"__imp_load_PerfRegQueryValue","symbol_ids":["__imp_load_PerfRegQueryValue"]}

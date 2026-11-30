@@ -1,0 +1,10 @@
+{"@id":"BaseSetDnsName","symbol_ids":["BaseSetDnsName"]}
+{"@id":"GetSecurityDescriptorOwner","symbol_ids":["GetSecurityDescriptorOwner"]}
+{"@id":"LoadStringW","symbol_ids":["LoadStringW"]}
+{"@id":"LocalOpenDynData","symbol_ids":["LocalOpenDynData","RegLoadMUIStringA","SfpDeleteCatalog","SfpInstallCatalog"]}
+{"@id":"OpenSemaphoreW","symbol_ids":["OpenSemaphoreW"]}
+{"@id":"OpenStateExplicit","symbol_ids":["OpenStateExplicit"]}
+{"@id":"ReplaceSeparators","symbol_ids":["ReplaceSeparators"]}
+{"@id":"UrlUnescapeW","symbol_ids":["UrlUnescapeW"]}
+{"@id":"__imp_load_AddRefActCtxWorker","symbol_ids":["__imp_load_AddRefActCtxWorker"]}
+{"@id":"ext_ms_win_rometadata_dispenser_l1_1_0_MetaDataGetDispenser","symbol_ids":["ext_ms_win_rometadata_dispenser_l1_1_0_MetaDataGetDispenser"]}

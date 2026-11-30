@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":242364,"/size":248,"@id":"?Acquire@StateLock@@QEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214820,"/size":248,"@id":"?ConvertToPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJIIIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189248,"/size":284,"@id":"?LoadHive@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161056,"/size":568,"@id":"?SHUrlUnescapeW@@YAJPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646132,"/size":1212,"@id":"BasepOpenRestartableFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442432,"/size":48,"@id":"CreateActCtxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377408,"/size":80,"@id":"CreateDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248288,"/size":128,"@id":"CreateProcessA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796800,"/size":400,"@id":"GetFinalPathNameByHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715936,"/size":160,"@id":"IsNLSDefinedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240924,"/size":308,"@id":"IsThisARootDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779176,"/size":200,"@id":"KSetUnlockSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732560,"/size":48,"@id":"PathCombineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375888,"/size":80,"@id":"QuerySecurityAccessMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417520,"/size":64,"@id":"SetThreadIdealProcessor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500912,"/size":32,"@id":"__imp_load_BaseRegLoadKey"}
