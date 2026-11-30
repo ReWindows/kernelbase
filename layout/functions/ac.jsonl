@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":708716,"/size":72,"@id":"??I?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAPEAPEAUHKEY__@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708700,"/size":72,"@id":"??I?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAPEAPEAUHKEY__@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181160,"/size":501,"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234068,"/size":1554,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477600,"/size":48,"@id":"DestroyPrivateObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513568,"/size":16,"@id":"DsLogEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":951264,"/size":132,"@id":"FindNextStreamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":951248,"/size":132,"@id":"FindNextStreamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491440,"/size":96,"@id":"GetIsEdpEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493072,"/size":64,"@id":"IdnToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61452,"/size":204,"@id":"NlsConvertIntegerToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242816,"/size":720,"@id":"RegDeleteTreeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":895408,"/size":64,"@id":"SetIsSideloadingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":895392,"/size":64,"@id":"SetIsSideloadingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422144,"/size":80,"@id":"VirtualQuery"}

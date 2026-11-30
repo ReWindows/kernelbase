@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":260428,"/size":1000,"@id":"<lambda_c96abd92b605b748e9d321ce51cd0c07>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168584,"/size":94,"@id":"?AreOptionsValidAndOptInLongPathAwareProcess@@YA_NAEAW4PATHCCH_OPTIONS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169536,"/size":72,"@id":"?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749136,"/size":216,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749120,"/size":216,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169056,"/size":103,"@id":"?PathIsVolumeGUIDWorker@@YA_NPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502272,"/size":48,"@id":"AllocateLocallyUniqueId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131344,"/size":1392,"@id":"BaseRegOpenClassKeyFromLocation"}
@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":476304,"/size":32,"@id":"GetCurrentDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385792,"/size":32,"@id":"GetProcessHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14288,"/size":116,"@id":"GetSystemAppDataFolder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833616,"/size":80,"@id":"K32QueryWorkingSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752192,"/size":736,"@id":"LCMapStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927072,"/size":64,"@id":"VirtualAllocFromApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833600,"/size":80,"@id":"K32QueryWorkingSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752176,"/size":736,"@id":"LCMapStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927056,"/size":64,"@id":"VirtualAllocFromApp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512736,"/size":6,"@id":"WfpRIORegisterBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456640,"/size":148,"@id":"WriteStateAtomValue"}
