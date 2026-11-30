@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12468,"/size":52,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748580,"/size":12,"@id":"?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748708,"/size":12,"@id":"?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350744,"/size":156,"@id":"?SetSize@ShStrA@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461012,"/size":156,"@id":"BasepUpdateProcessParametersField"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394160,"/size":112,"@id":"CloseStateContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444640,"/size":712,"@id":"CreateNamedPipeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525093,"/size":66,"@id":"CreateThreadpoolIo$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192240,"/size":560,"@id":"DeviceIoControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516704,"/size":6,"@id":"DirUnBind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516672,"/size":6,"@id":"DirUnBind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262400,"/size":280,"@id":"DoFormatNumber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670392,"/size":240,"@id":"GetConstructedRegionName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437760,"/size":16,"@id":"LocalOpenCurrentUser"}
