@@ -12,7 +12,7 @@
 {"/rva":2335736,"/size":0,"/vaddr":6444786680,"@id":"??_C@_0BA@PGMHCPK@MappingDoAction@"}
 {"/rva":2361488,"/size":0,"/vaddr":6444812432,"@id":"??_C@_0BB@EBNIMNBN@FaxEnumMessagesW@"}
 {"/rva":2364208,"/size":0,"/vaddr":6444815152,"@id":"??_C@_0BC@DJOAGEOM@EnumFontFamiliesW@"}
-{"/rva":2651904,"/size":0,"/vaddr":6445102848,"@id":"??_C@_0BC@OEEFHFFI@RtlStringCchCopyW@"}
+{"/rva":2651768,"/size":0,"/vaddr":6445102712,"@id":"??_C@_0BC@OEEFHFFI@RtlStringCchCopyW@"}
 {"/rva":2308776,"/size":0,"/vaddr":6444759720,"@id":"??_C@_0BD@BGDCHDKF@D3D10CreateDevice1@"}
 {"/rva":2348192,"/size":0,"/vaddr":6444799136,"@id":"??_C@_0BD@FMEEEBCD@Isv6AddressesEmpty@"}
 {"/rva":2599976,"/size":0,"/vaddr":6445050920,"@id":"??_C@_0BD@FNMCOIBC@WTSCreateListenerW@"}
@@ -38,7 +38,7 @@
 {"/rva":2534616,"/size":0,"/vaddr":6444985560,"@id":"??_C@_0BI@OKJCHABA@ConvertSchedPlusToRenTz@"}
 {"/rva":2384800,"/size":0,"/vaddr":6444835744,"@id":"??_C@_0BJ@DDLBHLAG@NetpManageMachineSecret2@"}
 {"/rva":2021360,"/size":0,"/vaddr":6444472304,"@id":"??_C@_0BJ@LLPCGDIE@PackageSidFromFamilyName@"}
-{"/rva":2653288,"/size":0,"/vaddr":6445104232,"@id":"??_C@_0BJ@MECGMBEM@RtlStringCchCatW?5PROFILE@"}
+{"/rva":2653264,"/size":0,"/vaddr":6445104208,"@id":"??_C@_0BJ@MECGMBEM@RtlStringCchCatW?5PROFILE@"}
 {"/rva":2337424,"/size":0,"/vaddr":6444788368,"@id":"??_C@_0BJ@NAACHCLJ@JetOSSnapshotTruncateLog@"}
 {"/rva":2047904,"/size":0,"/vaddr":6444498848,"@id":"??_C@_0BK@GFBMCCKC@WindowsDeleteStringBuffer@"}
 {"/rva":2556720,"/size":0,"/vaddr":6445007664,"@id":"??_C@_0BK@ICLILCNH@IsMiracastSupportedByWlan@"}
@@ -287,7 +287,7 @@
 {"/rva":593856,"/size":0,"/vaddr":6443044800,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetDatePickerSelection"}
 {"/procedure_size":7,"/rva":539392,"/size":7,"/vaddr":6442990336,"@id":"lineGetCallStatus"}
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"mmTaskSignal"}
-{"/rva":2846336,"/size":0,"/vaddr":6445297280,"@id":"slash"}
+{"/rva":2846288,"/size":0,"/vaddr":6445297232,"@id":"slash"}
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"sqlite3_bind_int64"}
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"sqlite3_bind_value"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"sqlite3_result_blob64"}

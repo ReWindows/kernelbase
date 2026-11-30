@@ -1,5 +1,5 @@
 {"/rva":676620,"/size":132,"/vaddr":6443127564,"@id":"??0ProcessTestManager@details@tip@@QEAA@PEAUTestRecoveryContext@12@@Z"}
-{"/rva":2661096,"/size":0,"/vaddr":6445112040,"@id":"??_C@_05MDJJBEK@lpt9?4@"}
+{"/rva":2661088,"/size":0,"/vaddr":6445112032,"@id":"??_C@_05MDJJBEK@lpt9?4@"}
 {"/rva":2517440,"/size":0,"/vaddr":6444968384,"@id":"??_C@_07IINIFFBE@UiaFind@"}
 {"/rva":2526672,"/size":0,"/vaddr":6444977616,"@id":"??_C@_09EGDKNPAD@LoadIconA@"}
 {"/rva":2321584,"/size":0,"/vaddr":6444772528,"@id":"??_C@_0BA@KDAKKAKA@DrtGetEventData@"}
@@ -89,7 +89,7 @@
 {"/rva":2638556,"/size":0,"/vaddr":6445089500,"@id":"??_C@_15DIFCJIMJ@?$PP?a?$PP?i@"}
 {"/rva":2642160,"/size":0,"/vaddr":6445093104,"@id":"??_C@_15JNHNCIBK@?$PP?$NN?$AAJ@"}
 {"/rva":2640736,"/size":0,"/vaddr":6445091680,"@id":"??_C@_15LIJFBHNF@?$AAC?$AAJ@"}
-{"/rva":2661488,"/size":0,"/vaddr":6445112432,"@id":"??_C@_1CI@DJDCHKNF@?$AAR?$AAe?$AAa?$AAd?$AA?3?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAV?$AAe?$AAr@"}
+{"/rva":2661376,"/size":0,"/vaddr":6445112320,"@id":"??_C@_1CI@DJDCHKNF@?$AAR?$AAe?$AAa?$AAd?$AA?3?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAV?$AAe?$AAr@"}
 {"/rva":2636584,"/size":0,"/vaddr":6445087528,"@id":"??_C@_1M@HDLJNKCD@?$AAy?$AA?1?$AAM?$AA?1?$AAd@"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?CDPCreateTask@@YAJPEAPEAPEAX@Z"}
 {"/rva":602612,"/size":52,"/vaddr":6443053556,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
@@ -99,7 +99,7 @@
 {"/rva":696924,"/size":108,"/vaddr":6443147868,"@id":"?GrisuRound@internal@rapidjson@@YAXPEADH_K111@Z"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?TpmCreateEndorsementKeyPair@@YAJXZ"}
 {"/rva":611768,"/size":120,"/vaddr":6443062712,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
-{"/rva":2859064,"/size":0,"/vaddr":6445310008,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":2858984,"/size":0,"/vaddr":6445309928,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@3@XZ@4V453@A"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"ASN1DEREncEndBlk"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"AddPrintProcessorW"}
 {"/rva":491664,"/size":112,"/vaddr":6442942608,"@id":"AppPolicyGetClrCompat"}

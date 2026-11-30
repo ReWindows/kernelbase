@@ -56,7 +56,7 @@
 {"/rva":2376936,"/size":0,"/vaddr":6444827880,"@id":"??_C@_0BP@DCCMGMIE@FastMimeGetIsMimeFilterEnabled@"}
 {"/rva":2431904,"/size":0,"/vaddr":6444882848,"@id":"??_C@_0BP@NGMEMJPJ@SetFolderPermissionsForSharing@"}
 {"/rva":2105608,"/size":0,"/vaddr":6444556552,"@id":"??_C@_0CB@JEKCEBML@RegisterDesktopAppXPackageFamil@"}
-{"/rva":2652792,"/size":0,"/vaddr":6445103736,"@id":"??_C@_0CB@OJOABOML@AppContainerDeriveSidFromMonike@"}
+{"/rva":2652968,"/size":0,"/vaddr":6445103912,"@id":"??_C@_0CB@OJOABOML@AppContainerDeriveSidFromMonike@"}
 {"/rva":2545816,"/size":0,"/vaddr":6444996760,"@id":"??_C@_0CC@DCGHCDIM@WdiGetParameterDiagnosticModule@"}
 {"/rva":2047552,"/size":0,"/vaddr":6444498496,"@id":"??_C@_0CC@JHJKNMDH@RoGetActivatableClassRegistrati@"}
 {"/rva":2021688,"/size":0,"/vaddr":6444472632,"@id":"??_C@_0CD@JHNBIKEP@GetExtensionApplicationUserMode@"}
@@ -66,7 +66,7 @@
 {"/rva":2056512,"/size":0,"/vaddr":6444507456,"@id":"??_C@_0CF@FBGIDJIN@D3DKMTSetProcessDeviceRemovalSu@"}
 {"/rva":2424360,"/size":0,"/vaddr":6444875304,"@id":"??_C@_0CG@JBDEEAAI@NsiSetAllPersistentParametersWi@"}
 {"/rva":2272816,"/size":0,"/vaddr":6444723760,"@id":"??_C@_0CH@DEBKNMGF@GetPackageFilesDiskUsageImpleme@"}
-{"/rva":2656496,"/size":0,"/vaddr":6445107440,"@id":"??_C@_0CH@MGEDOMFD@FindSetting?5?$CFws?5len?5?$CFu?5type?5?$CFu?5@"}
+{"/rva":2656640,"/size":0,"/vaddr":6445107584,"@id":"??_C@_0CH@MGEDOMFD@FindSetting?5?$CFws?5len?5?$CFu?5type?5?$CFu?5@"}
 {"/rva":2255168,"/size":0,"/vaddr":6444706112,"@id":"??_C@_0CI@PKGKOOKM@api?9ms?9win?9oobe?9notification?9l1@"}
 {"/rva":2077272,"/size":0,"/vaddr":6444528216,"@id":"??_C@_0CP@BDNBJACK@RegisterOnAfterHostRunningInBac@"}
 {"/rva":2077320,"/size":0,"/vaddr":6444528264,"@id":"??_C@_0DA@NHNIJNEC@RegisterOnBeforeHostRunningInBa@"}
@@ -133,7 +133,7 @@
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"GetDomainFromAccountName"}
 {"/rva":306068,"/size":116,"/vaddr":6442757012,"@id":"GetWindowsLocaleData"}
 {"/rva":527264,"/size":32,"/vaddr":6442978208,"@id":"HeapUnlock"}
-{"/rva":2855864,"/size":0,"/vaddr":6445306808,"@id":"HotPatchSpareGlobal10"}
+{"/rva":2855800,"/size":0,"/vaddr":6445306744,"@id":"HotPatchSpareGlobal10"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"HttpReceiveHttpRequest"}
 {"/procedure_size":7,"/rva":535984,"/size":7,"/vaddr":6442986928,"@id":"IAS_Open"}
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"IECompatLoggingEnabledInternal"}

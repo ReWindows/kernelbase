@@ -1,4 +1,4 @@
-{"/rva":2859296,"/size":0,"/vaddr":6445310240,"@id":"?$TSS0@?1??get_reports@TipRegistryAggregateResultsStorage@details@tip@@QEAAAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@XZ@4HA"}
+{"/rva":2859216,"/size":0,"/vaddr":6445310160,"@id":"?$TSS0@?1??get_reports@TipRegistryAggregateResultsStorage@details@tip@@QEAAAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@XZ@4HA"}
 {"/rva":2049924,"/size":0,"/vaddr":6444500868,"@id":"??_C@_04PPOEPJMC@IsOS@"}
 {"/rva":2266336,"/size":0,"/vaddr":6444717280,"@id":"??_C@_08HDJPKNEP@DelNodeA@"}
 {"/rva":2555464,"/size":0,"/vaddr":6445006408,"@id":"??_C@_08KMHLAMGL@EvtQuery@"}
@@ -28,7 +28,7 @@
 {"/rva":2531152,"/size":0,"/vaddr":6444982096,"@id":"??_C@_0BF@KGEFEENI@CreateWindowInBandEx@"}
 {"/rva":2352904,"/size":0,"/vaddr":6444803848,"@id":"??_C@_0BF@KPACOHEF@FwBaseAllocCheckSize@"}
 {"/rva":2504128,"/size":0,"/vaddr":6444955072,"@id":"??_C@_0BF@LEMPKMKF@SqmTimerAddToAverage@"}
-{"/rva":2651880,"/size":0,"/vaddr":6445102824,"@id":"??_C@_0BF@LOCPFLJH@GetStateRootPathBase@"}
+{"/rva":2651792,"/size":0,"/vaddr":6445102736,"@id":"??_C@_0BF@LOCPFLJH@GetStateRootPathBase@"}
 {"/rva":2570048,"/size":0,"/vaddr":6445020992,"@id":"??_C@_0BG@BFAFLAMK@winmmbaseGetWOWHandle@"}
 {"/rva":2578208,"/size":0,"/vaddr":6445029152,"@id":"??_C@_0BG@CIBAIILF@sqlite3_create_module@"}
 {"/rva":2079120,"/size":0,"/vaddr":6444530064,"@id":"??_C@_0BG@GALADGDF@SRUpdatePackageStatus@"}
@@ -85,8 +85,8 @@
 {"/rva":2252336,"/size":0,"/vaddr":6444703280,"@id":"??_C@_0CM@MHBDJGB@api?9ms?9win?9security?9isolationap@"}
 {"/rva":2082992,"/size":0,"/vaddr":6444533936,"@id":"??_C@_0CN@DFAPCEHI@GetAppExecutionAliasApplication@"}
 {"/rva":2348592,"/size":0,"/vaddr":6444799536,"@id":"??_C@_0DG@HKNBFKNC@Int_FwValidateComplianceAndRedu@"}
-{"/rva":2183800,"/size":0,"/vaddr":6444634744,"@id":"??_C@_0DK@KCOKEBA@onecore?2base?2appmodel?2runtime?2s@"}
-{"/rva":2667664,"/size":0,"/vaddr":6445118608,"@id":"??_C@_0EB@ELPKNILM@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
+{"/rva":2184040,"/size":0,"/vaddr":6444634984,"@id":"??_C@_0DK@KCOKEBA@onecore?2base?2appmodel?2runtime?2s@"}
+{"/rva":2668368,"/size":0,"/vaddr":6445119312,"@id":"??_C@_0EB@ELPKNILM@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
 {"/rva":2168528,"/size":0,"/vaddr":6444619472,"@id":"??_C@_0EC@JNNNILNP@FECommon_GetPlaceholderStatesFr@"}
 {"/rva":2171096,"/size":0,"/vaddr":6444622040,"@id":"??_C@_0L@CAIMABFK@ScanVolume@"}
 {"/rva":2214240,"/size":0,"/vaddr":6444665184,"@id":"??_C@_0M@BDCOGHAL@gdiplus?4dll@"}
@@ -111,7 +111,7 @@
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"?ObjectStublessClient7@@YAXXZ"}
 {"/rva":222396,"/size":56,"/vaddr":6442673340,"@id":"?RtlAcquireSRWLockShared@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?TpmHasVulnerableFW@@YAJPEA_NPEA_K@Z"}
-{"/rva":2859432,"/size":0,"/vaddr":6445310376,"@id":"?empty@?1??get_reports@TipRegistryAggregateResultsStorage@details@tip@@QEAAAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@XZ@4V56@A"}
+{"/rva":2859352,"/size":0,"/vaddr":6445310296,"@id":"?empty@?1??get_reports@TipRegistryAggregateResultsStorage@details@tip@@QEAAAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@XZ@4V56@A"}
 {"/rva":432944,"/size":144,"/vaddr":6442883888,"@id":"AccessCheck"}
 {"/rva":1240816,"/size":0,"/vaddr":6443691760,"@id":"AcmEngineCreate"}
 {"/procedure_size":4,"/rva":520176,"/size":4,"/vaddr":6442971120,"@id":"AudioHIDShutdown"}
@@ -294,7 +294,7 @@
 {"/rva":593856,"/size":0,"/vaddr":6443044800,"@id":"ext_ms_win_shell_shell32_l1_2_2_SHCreateItemFromParsingName"}
 {"/rva":593856,"/size":0,"/vaddr":6443044800,"@id":"ext_ms_win_storage_sense_l1_2_0_CloseFindStorageSearch"}
 {"/rva":593856,"/size":0,"/vaddr":6443044800,"@id":"ext_ms_win_winrt_storage_l1_2_2_GetSystemPersistedStorageItemListForUser"}
-{"/rva":1981168,"/size":0,"/vaddr":6444432112,"@id":"objaBeep"}
+{"/rva":1981184,"/size":0,"/vaddr":6444432128,"@id":"objaBeep"}
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"sqlite3_bind_blob"}
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"sqlite3_uri_int64"}
-{"/rva":2755784,"/size":0,"/vaddr":6445206728,"@id":"ext-ms-win-kernel32-file-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2755808,"/size":0,"/vaddr":6445206752,"@id":"ext-ms-win-kernel32-file-l1-1-0_NULL_THUNK_DATA_DLB"}

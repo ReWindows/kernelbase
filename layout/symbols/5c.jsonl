@@ -82,8 +82,8 @@
 {"/rva":2115624,"/size":0,"/vaddr":6444566568,"@id":"??_C@_0O@OMHHBFJN@LpkDrawTextEx@"}
 {"/rva":2037328,"/size":0,"/vaddr":6444488272,"@id":"??_C@_0P@FMJDPGFB@GetBinaryTypeW@"}
 {"/rva":2639504,"/size":0,"/vaddr":6445090448,"@id":"??_C@_15MBCJMGMN@?$AAP?$AAa@"}
-{"/rva":2645144,"/size":0,"/vaddr":6445096088,"@id":"??_C@_1CA@HHKODMEF@?$AAG?$AAe?$AAt?$AAS?$AAt?$AAa?$AAt?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
-{"/rva":2647168,"/size":0,"/vaddr":6445098112,"@id":"??_C@_1EC@KFKJCKIC@?$AAS?$AAe?$AAt?$AAR?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg?$AAL?$AAa?$AAs?$AAt?$AAO@"}
+{"/rva":2645136,"/size":0,"/vaddr":6445096080,"@id":"??_C@_1CA@HHKODMEF@?$AAG?$AAe?$AAt?$AAS?$AAt?$AAa?$AAt?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":2647024,"/size":0,"/vaddr":6445097968,"@id":"??_C@_1EC@KFKJCKIC@?$AAS?$AAe?$AAt?$AAR?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg?$AAL?$AAa?$AAs?$AAt?$AAO@"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?CDPInitializeSGPowerOnPacket@@YAJPEBD@Z"}
 {"/rva":1115744,"/size":44,"/vaddr":6443566688,"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?FveGetAllRecoveryPasswordsFromCloudDomain@@YAJPEAKPEAPEAPEAU_FVE_AAD_GET_RESPONSE@@PEA_N@Z"}
@@ -273,6 +273,6 @@
 {"/rva":2207560,"/size":0,"/vaddr":6444658504,"@id":"sTimeFormat_buffer"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"sqlite3_thread_cleanup"}
 {"/rva":536656,"/size":0,"/vaddr":6442987600,"@id":"ubrk_getBinaryRules"}
-{"/rva":2748344,"/size":0,"/vaddr":6445199288,"@id":"api-ms-win-core-psm-app-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2748368,"/size":0,"/vaddr":6445199312,"@id":"api-ms-win-core-psm-app-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":2932960,"/size":0,"/vaddr":6445383904,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2755824,"/size":0,"/vaddr":6445206768,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2755848,"/size":0,"/vaddr":6445206792,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -95,7 +95,7 @@
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"?PAL_RegisterConsoleDisplayStateNotifications@Nfp@@YAXPEAUIConsoleDisplayStateNotification@1@@Z"}
 {"/rva":535760,"/size":0,"/vaddr":6442986704,"@id":"?RasRpcConnectServer@@YAKPEAGPEAPEAX@Z"}
 {"/rva":448792,"/size":52,"/vaddr":6442899736,"@id":"?Reset@ShStrA@@QEAAXXZ"}
-{"/rva":2857056,"/size":0,"/vaddr":6445308000,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@3@@Z@4JC"}
+{"/rva":2856992,"/size":0,"/vaddr":6445307936,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@3@@Z@4JC"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"ASN1BEREncUTCTime"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"AppCacheFinalize"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"AuthzInitializeContextFromAuthzContext"}
@@ -109,7 +109,7 @@
 {"/procedure_size":32,"/rva":1242592,"/size":32,"/vaddr":6443693536,"@id":"CfSetPinState"}
 {"/procedure_size":32,"/rva":1241184,"/size":32,"/vaddr":6443692128,"@id":"ClusterResourceControl"}
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"CoGetSystemWow64DirectoryW"}
-{"/rva":2670088,"/size":0,"/vaddr":6445121032,"@id":"CodeGenerationCapabilitySid"}
+{"/rva":2670184,"/size":0,"/vaddr":6445121128,"@id":"CodeGenerationCapabilitySid"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"CreateRectRgnIndirect"}
 {"/procedure_size":7,"/rva":535968,"/size":7,"/vaddr":6442986912,"@id":"CryptXmlClose"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"DrtCreatePnrpBootstrapResolver"}
@@ -119,7 +119,7 @@
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"EnumPrinterDriversW"}
 {"/rva":1241232,"/size":0,"/vaddr":6443692176,"@id":"FaxEnumOutboundRulesW"}
 {"/rva":1241232,"/size":0,"/vaddr":6443692176,"@id":"FaxGetSenderInfoW"}
-{"/rva":2859832,"/size":0,"/vaddr":6445310776,"@id":"Feature_LongPathsEnabled_GlobalRegKey__private_reporting"}
+{"/rva":2859752,"/size":0,"/vaddr":6445310696,"@id":"Feature_LongPathsEnabled_GlobalRegKey__private_reporting"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"FindFirstUrlCacheEntryExW"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"ForceFocusBasedMouseWheelRouting"}
 {"/procedure_size":7,"/rva":536512,"/size":7,"/vaddr":6442987456,"@id":"GdipGetImagePaletteSize"}

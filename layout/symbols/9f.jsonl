@@ -65,7 +65,7 @@
 {"/rva":2250640,"/size":0,"/vaddr":6444701584,"@id":"??_C@_0CF@MAGDPOJN@api?9ms?9win?9service?9winsvc?9l1?91?9@"}
 {"/rva":2027336,"/size":0,"/vaddr":6444478280,"@id":"??_C@_0CF@OBDFLNKO@BiAssociateApplicationExtension@"}
 {"/rva":2237312,"/size":0,"/vaddr":6444688256,"@id":"??_C@_0CG@DCDNFGGL@ext?9ms?9win?9drvinst?9desktop?9l1?91@"}
-{"/rva":2182872,"/size":0,"/vaddr":6444633816,"@id":"??_C@_0CH@DLHFNNLE@RtlSubscribeWnfStateChangeNotif@"}
+{"/rva":2182856,"/size":0,"/vaddr":6444633800,"@id":"??_C@_0CH@DLHFNNLE@RtlSubscribeWnfStateChangeNotif@"}
 {"/rva":2257064,"/size":0,"/vaddr":6444708008,"@id":"??_C@_0CI@OFPHMHNN@api?9ms?9win?9downlevel?9shell32?9l1@"}
 {"/rva":2295408,"/size":0,"/vaddr":6444746352,"@id":"??_C@_0CK@JHLCNNMB@WcWaitForContainerTerminationNo@"}
 {"/rva":2518128,"/size":0,"/vaddr":6444969072,"@id":"??_C@_0CK@MBKEPLGH@Pdcv2ActivationClientSetBrokere@"}
@@ -87,7 +87,7 @@
 {"/rva":2201856,"/size":0,"/vaddr":6444652800,"@id":"??_C@_1JK@BCPKPPPG@?$AAR?$AAo?$AAu?$AAt?$AAi?$AAn?$AAe?$AA?5?$AAf?$AAo?$AAr?$AA?5?$AAc?$AAu?$AAr@"}
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"?MFPlatformBigEndian@@YAHXZ"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?TpmResetSrkAuth@@YAJPEBG@Z"}
-{"/rva":2627420,"/size":0,"/vaddr":6445078364,"@id":"?_tlgEvent@?3??ReportTestAggregateMetrics@TestInProductionTelemetry@details@tip@@SAXPEBIPEBEPEBG0000G@Z@4U<unnamed-type-_tlgEvent>@?3??1234@SAX0120000G@Z@B"}
+{"/rva":2632280,"/size":0,"/vaddr":6445083224,"@id":"?_tlgEvent@?3??ReportTestAggregateMetrics@TestInProductionTelemetry@details@tip@@SAXPEBIPEBEPEBG0000G@Z@4U<unnamed-type-_tlgEvent>@?3??1234@SAX0120000G@Z@B"}
 {"/rva":959552,"/size":108,"/vaddr":6443410496,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"AutoPilotGetSetting"}
 {"/procedure_size":17,"/rva":498464,"/size":17,"/vaddr":6442949408,"@id":"BcdCloseObject"}
@@ -121,7 +121,7 @@
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"GetProfilesDirectoryW"}
 {"/rva":327264,"/size":688,"/vaddr":6442778208,"@id":"GetStringTableEntry"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"GetThemeDocumentationProperty"}
-{"/rva":2794993,"/size":0,"/vaddr":6445245937,"@id":"GetTraceEnableFlags#1"}
+{"/rva":2795009,"/size":0,"/vaddr":6445245953,"@id":"GetTraceEnableFlags#1"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"HNetCfgGetPrivateIndex"}
 {"/rva":535968,"/size":0,"/vaddr":6442986912,"@id":"HamConnectForDebugging"}
 {"/rva":535968,"/size":0,"/vaddr":6442986912,"@id":"HamDisconnectForSessionState"}

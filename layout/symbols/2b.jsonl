@@ -1,4 +1,4 @@
-{"/rva":2660904,"/size":0,"/vaddr":6445111848,"@id":"??_C@_04MNNPFCIK@lpt7@"}
+{"/rva":2660912,"/size":0,"/vaddr":6445111856,"@id":"??_C@_04MNNPFCIK@lpt7@"}
 {"/rva":2571448,"/size":0,"/vaddr":6445022392,"@id":"??_C@_07MHOGILEG@SetJobW@"}
 {"/rva":2026896,"/size":0,"/vaddr":6444477840,"@id":"??_C@_08OFKBNBNB@AddAtomW@"}
 {"/rva":2530344,"/size":0,"/vaddr":6444981288,"@id":"??_C@_09IHMMMHNJ@EndDialog@"}
@@ -63,7 +63,7 @@
 {"/rva":2251968,"/size":0,"/vaddr":6444702912,"@id":"??_C@_0CJ@EBHODJDF@api?9ms?9win?9security?9lsalookup?9l@"}
 {"/rva":2233256,"/size":0,"/vaddr":6444684200,"@id":"??_C@_0CJ@IMCKFDKG@ext?9ms?9win?9kernel32?9elevation?9l@"}
 {"/rva":2252016,"/size":0,"/vaddr":6444702960,"@id":"??_C@_0CJ@MHOKELJL@api?9ms?9win?9security?9lsalookup?9l@"}
-{"/rva":2665808,"/size":0,"/vaddr":6445116752,"@id":"??_C@_0DA@NPHPFNLD@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpInit@"}
+{"/rva":2666240,"/size":0,"/vaddr":6445117184,"@id":"??_C@_0DA@NPHPFNLD@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpInit@"}
 {"/rva":2239624,"/size":0,"/vaddr":6444690568,"@id":"??_C@_0DE@PPLGLBOO@ext?9ms?9win?9core?9app?9package?9reg@"}
 {"/rva":2223800,"/size":0,"/vaddr":6444674744,"@id":"??_C@_0DJ@CIKFFNAL@ext?9ms?9win?9rtcore?9ntuser?9contro@"}
 {"/rva":2659496,"/size":0,"/vaddr":6445110440,"@id":"??_C@_0DM@PEEIHHIN@onecore?2base?2appmodel?2runtime?2s@"}
@@ -92,8 +92,8 @@
 {"/rva":708168,"/size":124,"/vaddr":6443159112,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?TpmConvertToOwnerAuth@@YAJPEBGPEAIPEAG@Z"}
 {"/rva":723800,"/size":176,"/vaddr":6443174744,"@id":"?duplicate_tson_string@tson@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@PEBD@Z"}
-{"/rva":2858288,"/size":0,"/vaddr":6445309232,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_24_02_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_02_NonSec@@@details@3@XZ@4V453@A"}
-{"/rva":2858944,"/size":0,"/vaddr":6445309888,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TipCrashAwarenessFix@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TipCrashAwarenessFix@@@details@3@XZ@4V453@A"}
+{"/rva":2858208,"/size":0,"/vaddr":6445309152,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_24_02_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_02_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":2858864,"/size":0,"/vaddr":6445309808,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TipCrashAwarenessFix@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TipCrashAwarenessFix@@@details@3@XZ@4V453@A"}
 {"/rva":2635328,"/size":0,"/vaddr":6445086272,"@id":"APPMODELSTATE_DELETE_DIRECTORY_ERROR_EVENT"}
 {"/rva":2635360,"/size":0,"/vaddr":6445086304,"@id":"AppModelRuntimeDMRExceptionDuringLoad"}
 {"/procedure_size":7,"/rva":535968,"/size":7,"/vaddr":6442986912,"@id":"BCryptEnumContexts"}
@@ -141,7 +141,7 @@
 {"/procedure_size":7,"/rva":535968,"/size":7,"/vaddr":6442986912,"@id":"SamrOpenDomain"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"SetActiveWindow"}
 {"/procedure_size":7,"/rva":535968,"/size":7,"/vaddr":6442986912,"@id":"SslExpandExporterMasterKey"}
-{"/rva":2850504,"/size":0,"/vaddr":6445301448,"@id":"SystemRangeStart"}
+{"/rva":2850472,"/size":0,"/vaddr":6445301416,"@id":"SystemRangeStart"}
 {"/rva":1190320,"/size":48,"/vaddr":6443641264,"@id":"UnregisterBadMemoryNotification"}
 {"/rva":952560,"/size":400,"/vaddr":6443403504,"@id":"UrlCompareA"}
 {"/rva":546816,"/size":100,"/vaddr":6442997760,"@id":"VerifyPackagePublisher"}
@@ -260,6 +260,6 @@
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"sqlite3_strnicmp"}
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"usearch_open"}
 {"/procedure_size":490,"/rva":242892,"/size":490,"/vaddr":6442693836,"@id":"wil::details::LogFailure"}
-{"/rva":2748360,"/size":0,"/vaddr":6445199304,"@id":"api-ms-win-security-isolationpolicy-l1-2-0_NULL_THUNK_DATA_DLN"}
-{"/rva":2749256,"/size":0,"/vaddr":6445200200,"@id":"ext-ms-win-kernel32-appcompat-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":2750000,"/size":0,"/vaddr":6445200944,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":2748384,"/size":0,"/vaddr":6445199328,"@id":"api-ms-win-security-isolationpolicy-l1-2-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2749280,"/size":0,"/vaddr":6445200224,"@id":"ext-ms-win-kernel32-appcompat-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2750024,"/size":0,"/vaddr":6445200968,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLN"}

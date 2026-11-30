@@ -1,7 +1,7 @@
 {"/rva":678484,"/size":52,"/vaddr":6443129428,"@id":"??1ProcessTestData@details@tip@@QEAA@XZ"}
 {"/rva":2425128,"/size":0,"/vaddr":6444876072,"@id":"??_C@_07NIDIFJPD@THAlloc@"}
 {"/rva":2266032,"/size":0,"/vaddr":6444716976,"@id":"??_C@_09HIJDEMBJ@SetStreet@"}
-{"/rva":2654440,"/size":0,"/vaddr":6445105384,"@id":"??_C@_0BA@EIFIHFPI@CreateFileW?5?$CFws@"}
+{"/rva":2654568,"/size":0,"/vaddr":6445105512,"@id":"??_C@_0BA@EIFIHFPI@CreateFileW?5?$CFws@"}
 {"/rva":2281184,"/size":0,"/vaddr":6444732128,"@id":"??_C@_0BA@KMENPNNP@BthpInnerRecord@"}
 {"/rva":2291024,"/size":0,"/vaddr":6444741968,"@id":"??_C@_0BB@EIBFOJAA@JsCreateFunction@"}
 {"/rva":2411352,"/size":0,"/vaddr":6444862296,"@id":"??_C@_0BB@GIKDNENJ@ASN1BERDecU16Val@"}
@@ -70,7 +70,7 @@
 {"/rva":2242744,"/size":0,"/vaddr":6444693688,"@id":"??_C@_0CJ@KOOFPDNM@ext?9ms?9win?9appmodel?9state?9ext?9l@"}
 {"/rva":2582720,"/size":0,"/vaddr":6445033664,"@id":"??_C@_0CL@BOAMNFAM@WinStationPreCreateGlassReplace@"}
 {"/rva":2221600,"/size":0,"/vaddr":6444672544,"@id":"??_C@_0CM@GNGEBAIF@ext?9ms?9win?9security?9authz?9helpe@"}
-{"/rva":2666512,"/size":0,"/vaddr":6445117456,"@id":"??_C@_0CO@BMPNLCFK@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?532?5PE@"}
+{"/rva":2666472,"/size":0,"/vaddr":6445117416,"@id":"??_C@_0CO@BMPNLCFK@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?532?5PE@"}
 {"/rva":2239568,"/size":0,"/vaddr":6444690512,"@id":"??_C@_0DE@DEOKGCEL@ext?9ms?9win?9core?9app?9package?9reg@"}
 {"/rva":2452912,"/size":0,"/vaddr":6444903856,"@id":"??_C@_0DL@PJAMDPFH@PolicyManager_GetDeviceLockPoli@"}
 {"/rva":2555240,"/size":0,"/vaddr":6445006184,"@id":"??_C@_0L@PJMHMDCH@WerUIStart@"}
@@ -78,7 +78,7 @@
 {"/rva":2362608,"/size":0,"/vaddr":6444813552,"@id":"??_C@_0O@FHMOCECB@SetBrushOrgEx@"}
 {"/rva":2097592,"/size":0,"/vaddr":6444548536,"@id":"??_C@_0P@CDNEKIEE@DestroyCluster@"}
 {"/rva":2126392,"/size":0,"/vaddr":6444577336,"@id":"??_C@_0P@DBAHNGEC@SetICMProfileA@"}
-{"/rva":2644336,"/size":0,"/vaddr":6445095280,"@id":"??_C@_0P@FJPAPOPH@?$CFProgramFiles?$CF@"}
+{"/rva":2644360,"/size":0,"/vaddr":6445095304,"@id":"??_C@_0P@FJPAPOPH@?$CFProgramFiles?$CF@"}
 {"/rva":2557976,"/size":0,"/vaddr":6445008920,"@id":"??_C@_0P@JMNILJG@EulaFreeBuffer@"}
 {"/rva":2363312,"/size":0,"/vaddr":6444814256,"@id":"??_C@_0P@OPLPICEC@GetStockObject@"}
 {"/rva":2640416,"/size":0,"/vaddr":6445091360,"@id":"??_C@_15BJFELKAM@?$AA?0?$AAE@"}

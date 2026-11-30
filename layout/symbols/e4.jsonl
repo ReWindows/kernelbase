@@ -53,7 +53,7 @@
 {"/rva":2564384,"/size":0,"/vaddr":6445015328,"@id":"??_C@_0BK@GHKMJHOB@InternetFreeProxyInfoList@"}
 {"/rva":2095456,"/size":0,"/vaddr":6444546400,"@id":"??_C@_0BK@KHFEBKMM@ManageCI_GetSBCPTokenByID@"}
 {"/rva":2580880,"/size":0,"/vaddr":6445031824,"@id":"??_C@_0BK@MEHLFJOJ@_WinStationAnnoyancePopup@"}
-{"/rva":2183400,"/size":0,"/vaddr":6444634344,"@id":"??_C@_0BL@HHBIGKAG@SbFilterProcedure_Registry@"}
+{"/rva":2183408,"/size":0,"/vaddr":6444634352,"@id":"??_C@_0BL@HHBIGKAG@SbFilterProcedure_Registry@"}
 {"/rva":2456904,"/size":0,"/vaddr":6444907848,"@id":"??_C@_0BL@JFIIO@VariantToDoubleWithDefault@"}
 {"/rva":2587840,"/size":0,"/vaddr":6445038784,"@id":"??_C@_0BL@JMMGGLGC@WlanSetAutoConfigParameter@"}
 {"/rva":2369896,"/size":0,"/vaddr":6444820840,"@id":"??_C@_0BL@PKGAHDII@GdipCreateBitmapFromGdiDib@"}
@@ -87,7 +87,7 @@
 {"/rva":2548728,"/size":0,"/vaddr":6444999672,"@id":"??_C@_0P@MEOPHMLM@WsWriteElement@"}
 {"/rva":2642032,"/size":0,"/vaddr":6445092976,"@id":"??_C@_15PDCIEKEO@?$PP?$KB?$AAI@"}
 {"/rva":2636072,"/size":0,"/vaddr":6445087016,"@id":"??_C@_19OEJILAMN@?$AAI?$AAt?$AAa?$AAl@"}
-{"/rva":2673328,"/size":0,"/vaddr":6445124272,"@id":"??_C@_1DG@IOMDFJHH@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":2673232,"/size":0,"/vaddr":6445124176,"@id":"??_C@_1DG@IOMDFJHH@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":2636728,"/size":0,"/vaddr":6445087672,"@id":"??_C@_1O@MDPBHMK@?$AAh?$AAH?$AAm?$AAs?$AAt?$AA?8@"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?CDPCreateAppRegistrationManagerInternal@@YAJPEAPEAPEAX@Z"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"?DsFreeCloneDcResult@@YAXPEAX@Z"}
@@ -99,7 +99,7 @@
 {"/rva":66692,"/size":28,"/vaddr":6442517636,"@id":"?Win32FromResult@@YAKJ@Z"}
 {"/rva":457140,"/size":156,"/vaddr":6442908084,"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z"}
 {"/rva":721928,"/size":16,"/vaddr":6443172872,"@id":"?_Xlength@?$vector@UTestIdentifierAndProps@details@tip@@U?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@std@@CAXXZ"}
-{"/rva":2858224,"/size":0,"/vaddr":6445309168,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_MRTResourceLoader@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_MRTResourceLoader@@@details@3@XZ@4V453@A"}
+{"/rva":2858144,"/size":0,"/vaddr":6445309088,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_MRTResourceLoader@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_MRTResourceLoader@@@details@3@XZ@4V453@A"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"ASN1ztchar16string_cmp"}
 {"/procedure_size":341,"/rva":235660,"/size":341,"/vaddr":6442686604,"@id":"AppXMiniRepository::OpenWithSid"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"AvSetMmThreadPriority"}

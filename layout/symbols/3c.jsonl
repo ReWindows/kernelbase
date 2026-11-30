@@ -93,7 +93,7 @@
 {"/rva":1082852,"/size":136,"/vaddr":6443533796,"@id":"?Open@Manager_NoThrow@Cache@StateRepository@@QEAAJXZ"}
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"?PAL_BluetoothFindDeviceClose@Nfp@@YAHPEAX@Z"}
 {"/rva":535984,"/size":0,"/vaddr":6442986928,"@id":"?ShouldAllowBFCaching@@YAJPEAUIUri@@PEAH@Z"}
-{"/rva":2858304,"/size":0,"/vaddr":6445309248,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":2858224,"/size":0,"/vaddr":6445309168,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@details@3@XZ@4V453@A"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"ASN1utctime_cmp"}
 {"/rva":1240848,"/size":32,"/vaddr":6443691792,"@id":"AcmMatchPluginExecute"}
 {"/procedure_size":322,"/rva":21296,"/size":322,"/vaddr":6442472240,"@id":"AppIntegrityExtensions::GetIsPackageStageInPlaceFromSRCache"}
@@ -105,7 +105,7 @@
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"DevObjDeleteDeviceInterfaceData"}
 {"/rva":1243280,"/size":0,"/vaddr":6443694224,"@id":"EdpDllCredentialQuery"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"EqualSid#1"}
-{"/rva":2851040,"/size":0,"/vaddr":6445301984,"@id":"ExeNameBuffer"}
+{"/rva":2850976,"/size":0,"/vaddr":6445301920,"@id":"ExeNameBuffer"}
 {"/rva":1241232,"/size":0,"/vaddr":6443692176,"@id":"FaxAbort"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"FreePropVariantArray"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"FveGetSecureBootBindingState"}

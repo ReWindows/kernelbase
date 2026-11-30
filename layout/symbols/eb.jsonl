@@ -2,7 +2,7 @@
 {"/rva":654232,"/size":592,"/vaddr":6443105176,"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAA@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"}
 {"/rva":2000788,"/size":0,"/vaddr":6444451732,"@id":"??_C@_06MIKANEJK@Create@"}
 {"/rva":2044880,"/size":0,"/vaddr":6444495824,"@id":"??_C@_09NINFNKFM@StrCmpNIA@"}
-{"/rva":2186176,"/size":0,"/vaddr":6444637120,"@id":"??_C@_09OMDJNLDP@timestamp@"}
+{"/rva":2185936,"/size":0,"/vaddr":6444636880,"@id":"??_C@_09OMDJNLDP@timestamp@"}
 {"/rva":2049672,"/size":0,"/vaddr":6444500616,"@id":"??_C@_0BA@DEHOKEJP@CreateErrorInfo@"}
 {"/rva":2379896,"/size":0,"/vaddr":6444830840,"@id":"??_C@_0BA@HNODJJMO@ResolveNeighbor@"}
 {"/rva":2246736,"/size":0,"/vaddr":6444697680,"@id":"??_C@_0BA@OAKPBDFK@edpauditapi?4dll@"}
@@ -23,7 +23,7 @@
 {"/rva":2335664,"/size":0,"/vaddr":6444786608,"@id":"??_C@_0BD@PECIMOAF@MappingGetServices@"}
 {"/rva":2051064,"/size":0,"/vaddr":6444502008,"@id":"??_C@_0BE@CKCMJMPJ@D3DKMTCreateOverlay@"}
 {"/rva":2505016,"/size":0,"/vaddr":6444955960,"@id":"??_C@_0BE@EJHDPIOB@SrpGetEnterpriseIds@"}
-{"/rva":2645968,"/size":0,"/vaddr":6445096912,"@id":"??_C@_0BE@LACMKKJD@GetSystemAppDataKey@"}
+{"/rva":2645888,"/size":0,"/vaddr":6445096832,"@id":"??_C@_0BE@LACMKKJD@GetSystemAppDataKey@"}
 {"/rva":2577848,"/size":0,"/vaddr":6445028792,"@id":"??_C@_0BE@LBGOHBBF@sqlite3_db_status64@"}
 {"/rva":2067008,"/size":0,"/vaddr":6444517952,"@id":"??_C@_0BE@LKAOMBPM@GetServiceDirectory@"}
 {"/rva":2024312,"/size":0,"/vaddr":6444475256,"@id":"??_C@_0BE@MJEGHELP@CloseStateContainer@"}
@@ -52,7 +52,7 @@
 {"/rva":2458720,"/size":0,"/vaddr":6444909664,"@id":"??_C@_0BL@BHDGBCPO@PropVariantToBooleanVector@"}
 {"/rva":2090864,"/size":0,"/vaddr":6444541808,"@id":"??_C@_0BL@KCGMLEJD@WinBioNotifyPasswordChange@"}
 {"/rva":2476104,"/size":0,"/vaddr":6444927048,"@id":"??_C@_0BL@PCLKFDNN@RtwqGetWorkQueueMMCSSClass@"}
-{"/rva":2649336,"/size":0,"/vaddr":6445100280,"@id":"??_C@_0BM@NPDNFAMK@LogEvent?5LOAD_APPHIVE_START@"}
+{"/rva":2649144,"/size":0,"/vaddr":6445100088,"@id":"??_C@_0BM@NPDNFAMK@LogEvent?5LOAD_APPHIVE_START@"}
 {"/rva":2341184,"/size":0,"/vaddr":6444792128,"@id":"??_C@_0BN@KBJBLOK@MFCreateVideoSampleAllocator@"}
 {"/rva":2436352,"/size":0,"/vaddr":6444887296,"@id":"??_C@_0BN@KFPDEOMC@NdrProxyForwardingFunction25@"}
 {"/rva":2506768,"/size":0,"/vaddr":6444957712,"@id":"??_C@_0BN@NPODAOLI@AccountsMgmtGetNotifications@"}
@@ -100,7 +100,7 @@
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?TpmIsReadyInformation@@YAJPEAEPEAI@Z"}
 {"/rva":1157988,"/size":301,"/vaddr":6443608932,"@id":"?WerpAddDumpCollectionToPEB@@YAJPEAU_WER_DUMP_COLLECTION@@@Z"}
 {"/rva":155092,"/size":0,"/vaddr":6442606036,"@id":"?WerpCheckOkToRegister@@YAHXZ"}
-{"/rva":2630266,"/size":0,"/vaddr":6445081210,"@id":"?_tlgEvent@?6???$ReportTestResult@$04$0CAAAAAAAAAAC@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?6???$ReportTestResult@$04$0CAAAAAAAAAAC@@123@SAX0@Z@B"}
+{"/rva":2622074,"/size":0,"/vaddr":6445073018,"@id":"?_tlgEvent@?6???$ReportTestResult@$04$0CAAAAAAAAAAC@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?6???$ReportTestResult@$04$0CAAAAAAAAAAC@@123@SAX0@Z@B"}
 {"/rva":498580,"/size":76,"/vaddr":6442949524,"@id":"BasepIsCurDirAllowedForPlainExeNames"}
 {"/rva":286984,"/size":296,"/vaddr":6442737928,"@id":"BuildRootKeyName"}
 {"/procedure_size":7,"/rva":536000,"/size":7,"/vaddr":6442986944,"@id":"CM_Get_Device_Interface_ListA"}
@@ -135,7 +135,7 @@
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"PathAddExtensionW#1"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"PeerGroupSearchRecords"}
 {"/procedure_size":7,"/rva":535984,"/size":7,"/vaddr":6442986928,"@id":"PrivateGetMimeClassID"}
-{"/rva":2808308,"/size":0,"/vaddr":6445259252,"@id":"ReleaseMutexWhenCallbackReturns"}
+{"/rva":2808324,"/size":0,"/vaddr":6445259268,"@id":"ReleaseMutexWhenCallbackReturns"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"ResourceManagerQueueIsResourceReference"}
 {"/rva":1241232,"/size":0,"/vaddr":6443692176,"@id":"SHGetRestriction"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"SLSetCurrentProductKey"}

@@ -28,7 +28,7 @@
 {"/rva":2101368,"/size":0,"/vaddr":6444552312,"@id":"??_C@_0BF@IMHEOGD@GetEditionNameFromId@"}
 {"/rva":2078208,"/size":0,"/vaddr":6444529152,"@id":"??_C@_0BF@LANIBNB@SRCacheManager_Close@"}
 {"/rva":2466560,"/size":0,"/vaddr":6444917504,"@id":"??_C@_0BF@MCDLAPOA@RegWinStationQueryEx@"}
-{"/rva":2645480,"/size":0,"/vaddr":6445096424,"@id":"??_C@_0BF@MHGMKAKC@GetSharedLocalFolder@"}
+{"/rva":2645336,"/size":0,"/vaddr":6445096280,"@id":"??_C@_0BF@MHGMKAKC@GetSharedLocalFolder@"}
 {"/rva":2414616,"/size":0,"/vaddr":6444865560,"@id":"??_C@_0BF@POBOAJN@LsdnQueryObjDimRange@"}
 {"/rva":2119080,"/size":0,"/vaddr":6444570024,"@id":"??_C@_0BG@IILFPNPO@NtGdiDeleteColorSpace@"}
 {"/rva":2555320,"/size":0,"/vaddr":6445006264,"@id":"??_C@_0BG@POMPDMFF@WerUIGetUserSelection@"}
@@ -43,7 +43,7 @@
 {"/rva":2292192,"/size":0,"/vaddr":6444743136,"@id":"??_C@_0BK@KIOJCCFC@CfGetSyncRootInfoByHandle@"}
 {"/rva":2464544,"/size":0,"/vaddr":6444915488,"@id":"??_C@_0BK@OMDMJPBO@RasGetSubEntryPropertiesW@"}
 {"/rva":2175928,"/size":0,"/vaddr":6444626872,"@id":"??_C@_0BK@ONNLDACF@CreateApplicationBarProxy@"}
-{"/rva":2653824,"/size":0,"/vaddr":6445104768,"@id":"??_C@_0BL@CEKJJAF@RtlStringCchCatW?5Family?5?$CFd@"}
+{"/rva":2653912,"/size":0,"/vaddr":6445104856,"@id":"??_C@_0BL@CEKJJAF@RtlStringCchCatW?5Family?5?$CFd@"}
 {"/rva":2472600,"/size":0,"/vaddr":6444923544,"@id":"??_C@_0BL@IOLAGOBE@RpcBindingToStringBindingA@"}
 {"/rva":2097208,"/size":0,"/vaddr":6444548152,"@id":"??_C@_0BL@OEAJJEMN@ClusterResourceCloseEnumEx@"}
 {"/rva":2537216,"/size":0,"/vaddr":6444988160,"@id":"??_C@_0BM@CIHBPBCL@IsThemeDialogTextureEnabled@"}
@@ -105,7 +105,7 @@
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"DsBindByInstanceA"}
 {"/rva":346112,"/size":116,"/vaddr":6442797056,"@id":"DuplicateHandle"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"EdpGetClipboardAccessDeniedData"}
-{"/rva":2851552,"/size":0,"/vaddr":6445302496,"@id":"ExeNameLength"}
+{"/rva":2851488,"/size":0,"/vaddr":6445302432,"@id":"ExeNameLength"}
 {"/rva":1241232,"/size":0,"/vaddr":6443692176,"@id":"FaxGetLoggingCategoriesA"}
 {"/rva":1241232,"/size":0,"/vaddr":6443692176,"@id":"FaxRegisterServiceProviderExW"}
 {"/procedure_size":55,"/rva":760565,"/size":55,"/vaddr":6443211509,"@id":"FindNextFileNameW$fin$0"}
@@ -157,7 +157,7 @@
 {"/rva":399760,"/size":360,"/vaddr":6442850704,"@id":"SystemTimeToTzSpecificLocalTime"}
 {"/procedure_size":4,"/rva":520176,"/size":4,"/vaddr":6442971120,"@id":"TetheringDeinitApi"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"TokenBindingGenerateMessage"}
-{"/rva":2814616,"/size":0,"/vaddr":6445265560,"@id":"TryAcquireSRWLockShared"}
+{"/rva":2814632,"/size":0,"/vaddr":6445265576,"@id":"TryAcquireSRWLockShared"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"UnregisterGPNotification"}
 {"/rva":533024,"/size":80,"/vaddr":6442983968,"@id":"VerifyApplicationUserModelId"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"WFDLowPrivGetSessionEndpointPairsInt"}

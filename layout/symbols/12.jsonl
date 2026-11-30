@@ -1,6 +1,6 @@
 {"/rva":1105112,"/size":132,"/vaddr":6443556056,"@id":"??$FormatName@GPEBG@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z"}
 {"/rva":659036,"/size":264,"/vaddr":6443109980,"@id":"??$_Emplace_reallocate@AEBI@?$vector@IU?$allocator@I@details_abi@tip@@@std@@QEAAPEAIQEAIAEBI@Z"}
-{"/rva":2670880,"/size":0,"/vaddr":6445121824,"@id":"??_C@_06IBPDNHAF@csrsrv@"}
+{"/rva":2671016,"/size":0,"/vaddr":6445121960,"@id":"??_C@_06IBPDNHAF@csrsrv@"}
 {"/rva":2569568,"/size":0,"/vaddr":6445020512,"@id":"??_C@_09CMIDEKPN@mixerOpen@"}
 {"/rva":2538392,"/size":0,"/vaddr":6444989336,"@id":"??_C@_0BA@HFOMBDCC@DrawThemeTextEx@"}
 {"/rva":2434464,"/size":0,"/vaddr":6444885408,"@id":"??_C@_0BA@JBBJCAGB@OleSetClipboard@"}
@@ -83,10 +83,10 @@
 {"/rva":2641008,"/size":0,"/vaddr":6445091952,"@id":"??_C@_15BDHOEKMJ@?$AAv?$AAQ@"}
 {"/rva":2641696,"/size":0,"/vaddr":6445092640,"@id":"??_C@_15CJLCFPJD@?$AA?7?$AAJ@"}
 {"/rva":2641552,"/size":0,"/vaddr":6445092496,"@id":"??_C@_15HJEEDPNB@?$PP?$KC?$AA?0@"}
-{"/rva":2182424,"/size":0,"/vaddr":6444633368,"@id":"??_C@_1BC@HOGHCIFF@?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3?$AA?5@"}
+{"/rva":2182384,"/size":0,"/vaddr":6444633328,"@id":"??_C@_1BC@HOGHCIFF@?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3?$AA?5@"}
 {"/rva":2181464,"/size":0,"/vaddr":6444632408,"@id":"??_C@_1DE@JIBMEOJC@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAn?$AAg?$AA?9@"}
-{"/rva":2661824,"/size":0,"/vaddr":6445112768,"@id":"??_C@_1GG@OPBBLIHF@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":2182640,"/size":0,"/vaddr":6444633584,"@id":"??_C@_1O@PJKHPDBK@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$FN?$AA?6@"}
+{"/rva":2661856,"/size":0,"/vaddr":6445112800,"@id":"??_C@_1GG@OPBBLIHF@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":2182648,"/size":0,"/vaddr":6444633592,"@id":"??_C@_1O@PJKHPDBK@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$FN?$AA?6@"}
 {"/rva":34192,"/size":0,"/vaddr":6442485136,"@id":"?ConvertToPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJIIIIPEBU_PACKAGE_MUTABLE_PATHS@23@W4PackagePathType@@IPEAEAEAI@Z"}
 {"/rva":1097492,"/size":212,"/vaddr":6443548436,"@id":"?EtwDynamicPropertiesError@ReservedForLocalUse@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG@Z"}
 {"/rva":559284,"/size":0,"/vaddr":6443010228,"@id":"?GetAppContainerSidFromToken@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAPEAX@Z"}
@@ -129,7 +129,7 @@
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"IsPackageInUpgradeKey"}
 {"/rva":595932,"/size":0,"/vaddr":6443046876,"@id":"IsTermsrvDeleteKeyPresent"}
 {"/rva":595688,"/size":0,"/vaddr":6443046632,"@id":"IsWerpGetDebuggerPresent"}
-{"/rva":2856400,"/size":0,"/vaddr":6445307344,"@id":"KernelBaseAssemblyManifestIgnoreImpersonatedDeviceMap"}
+{"/rva":2856336,"/size":0,"/vaddr":6445307280,"@id":"KernelBaseAssemblyManifestIgnoreImpersonatedDeviceMap"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"LoadProfileBasic"}
 {"/rva":535776,"/size":0,"/vaddr":6442986720,"@id":"MFCreateASFStreamConfig"}
 {"/rva":535776,"/size":0,"/vaddr":6442986720,"@id":"MFCreateByteCacheFile"}

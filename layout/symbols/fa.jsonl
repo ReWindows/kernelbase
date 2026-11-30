@@ -78,7 +78,7 @@
 {"/rva":2219696,"/size":0,"/vaddr":6444670640,"@id":"??_C@_0DA@IDAMPCIL@ext?9ms?9win?9sensors?9utilities?9pr@"}
 {"/rva":2243328,"/size":0,"/vaddr":6444694272,"@id":"??_C@_0DB@CHEFNPEC@ext?9ms?9win?9appmodel?9appexecutio@"}
 {"/rva":2076736,"/size":0,"/vaddr":6444527680,"@id":"??_C@_0DC@BOACCICO@DeregisterOnBeforeHostRunningIn@"}
-{"/rva":2668080,"/size":0,"/vaddr":6445119024,"@id":"??_C@_0EG@BHOBEKDL@WER?1CrashAPI?3?$CFu?3?5TRACE?5Faulting@"}
+{"/rva":2668240,"/size":0,"/vaddr":6445119184,"@id":"??_C@_0EG@BHOBEKDL@WER?1CrashAPI?3?$CFu?3?5TRACE?5Faulting@"}
 {"/rva":2607568,"/size":0,"/vaddr":6445058512,"@id":"??_C@_0L@JMEHOADM@EventWrite@"}
 {"/rva":2212848,"/size":0,"/vaddr":6444663792,"@id":"??_C@_0L@JOFDMDGN@msls31?4dll@"}
 {"/rva":2337024,"/size":0,"/vaddr":6444787968,"@id":"??_C@_0M@DCIOAMGN@JetReadFile@"}
@@ -97,7 +97,7 @@
 {"/rva":2639680,"/size":0,"/vaddr":6445090624,"@id":"??_C@_15EKFHILJO@?$AAG?$AAy@"}
 {"/rva":2601416,"/size":0,"/vaddr":6445052360,"@id":"??_C@_19BHBAHPON@?$AA?4?$AAh?$AAt?$AAm@"}
 {"/rva":2636168,"/size":0,"/vaddr":6445087112,"@id":"??_C@_19MKJFPONJ@?$AAM?$AAe?$AAr?$AAo@"}
-{"/rva":2662304,"/size":0,"/vaddr":6445113248,"@id":"??_C@_1BK@JFDDAMNB@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs@"}
+{"/rva":2662352,"/size":0,"/vaddr":6445113296,"@id":"??_C@_1BK@JFDDAMNB@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs@"}
 {"/rva":1980912,"/size":0,"/vaddr":6444431856,"@id":"?AppModelRoot@StateSeparation@Common@@2UStateSeparationRedirectionMapping@2@B"}
 {"/rva":535760,"/size":0,"/vaddr":6442986704,"@id":"?CreateAuthBuffer@@YAJPEBG0PEAPEAG@Z"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"?NdrProxyForwardingFunction10@@YAXXZ"}
@@ -130,7 +130,7 @@
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"GetPropW"}
 {"/rva":209728,"/size":120,"/vaddr":6442660672,"@id":"GetUserDefaultLocaleName"}
 {"/rva":1047824,"/size":0,"/vaddr":6443498768,"@id":"GetWsChangesEx"}
-{"/rva":2795908,"/size":0,"/vaddr":6445246852,"@id":"HeapAlloc"}
+{"/rva":2795924,"/size":0,"/vaddr":6445246868,"@id":"HeapAlloc"}
 {"/procedure_size":7,"/rva":536544,"/size":7,"/vaddr":6442987488,"@id":"HidP_GetUsagesEx"}
 {"/procedure_size":4,"/rva":520176,"/size":4,"/vaddr":6442971120,"@id":"IECompatLogFileUploadNoPath"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"IERegisterXMLNS"}

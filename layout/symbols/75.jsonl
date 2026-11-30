@@ -55,7 +55,7 @@
 {"/rva":2329928,"/size":0,"/vaddr":6444780872,"@id":"??_C@_0BK@JEKBPMLC@DwmGetTransportAttributes@"}
 {"/rva":2456104,"/size":0,"/vaddr":6444907048,"@id":"??_C@_0BK@JEKGBNEM@VariantToUInt64ArrayAlloc@"}
 {"/rva":2344544,"/size":0,"/vaddr":6444795488,"@id":"??_C@_0BK@KKANPEGK@FwCopyWFAddressesContents@"}
-{"/rva":2644952,"/size":0,"/vaddr":6445095896,"@id":"??_C@_0BK@NDKACCDN@CreateFileW?5?$CFu?5timeout?5?$CFu@"}
+{"/rva":2644960,"/size":0,"/vaddr":6445095904,"@id":"??_C@_0BK@NDKACCDN@CreateFileW?5?$CFu?5timeout?5?$CFu@"}
 {"/rva":2098920,"/size":0,"/vaddr":6444549864,"@id":"??_C@_0BL@MOOHMHII@WNetCancelConnection2WStub@"}
 {"/rva":2433936,"/size":0,"/vaddr":6444884880,"@id":"??_C@_0BL@OMAAGLKL@StgOpenStorageOnILockBytes@"}
 {"/rva":2307240,"/size":0,"/vaddr":6444758184,"@id":"??_C@_0BM@BDBBEMKN@IsCmcResponseForAttestation@"}
@@ -104,7 +104,7 @@
 {"/rva":2639360,"/size":0,"/vaddr":6445090304,"@id":"??_C@_15BPLGCDCE@?$PP?$LM?$AA?$BD@"}
 {"/rva":2640584,"/size":0,"/vaddr":6445091528,"@id":"??_C@_15MGBJBKN@?$AA9?$AA?0@"}
 {"/rva":2004848,"/size":0,"/vaddr":6444455792,"@id":"??_C@_1BC@FICMKHCF@?$AAH?$AAo?$AAs?$AAt?$AAn?$AAa?$AAm?$AAe@"}
-{"/rva":2672464,"/size":0,"/vaddr":6445123408,"@id":"??_C@_1FA@NMDPIOEE@?$AA?2?$AA?$HL?$AA3?$AA6?$AAB?$AAB?$AAB?$AA7?$AA4?$AA5?$AA?9?$AA0?$AA9?$AA9?$AA9@"}
+{"/rva":2672640,"/size":0,"/vaddr":6445123584,"@id":"??_C@_1FA@NMDPIOEE@?$AA?2?$AA?$HL?$AA3?$AA6?$AAB?$AAB?$AAB?$AA7?$AA4?$AA5?$AA?9?$AA0?$AA9?$AA9?$AA9@"}
 {"/rva":2601568,"/size":0,"/vaddr":6445052512,"@id":"??_C@_1HK@BDCJFGLI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":2014032,"/size":0,"/vaddr":6444464976,"@id":"??_C@_1IG@HDHPCFON@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":535984,"/size":0,"/vaddr":6442986928,"@id":"?GetZoneFromUrlPrivate@@YAJPEAUIInternetSecurityManager@@PEBGPEAKKK2@Z"}
@@ -117,7 +117,7 @@
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"ASN1BEREncFlush"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"ASN1CEREncNewBlkElement"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"AllocateAndGetTcpExTableFromStack"}
-{"/rva":2183184,"/size":0,"/vaddr":6444634128,"@id":"AppModelRuntimeServerPackageValidationFailed"}
+{"/rva":2183192,"/size":0,"/vaddr":6444634136,"@id":"AppModelRuntimeServerPackageValidationFailed"}
 {"/rva":497888,"/size":80,"/vaddr":6442948832,"@id":"BasepIoCompletionSimple"}
 {"/procedure_size":16,"/rva":756576,"/size":16,"/vaddr":6443207520,"@id":"BasepNotifyTrackingService$fin$0"}
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"CSCIsCSCEnabled"}

@@ -88,10 +88,10 @@
 {"/rva":2318888,"/size":0,"/vaddr":6444769832,"@id":"??_C@_0P@PHHKDHAC@Dns_FreeMsgBuf@"}
 {"/rva":2641224,"/size":0,"/vaddr":6445092168,"@id":"??_C@_15CIMMDAJB@?$AA?$CI?$AAG@"}
 {"/rva":2642384,"/size":0,"/vaddr":6445093328,"@id":"??_C@_15IGBBCIHK@?$AA?5?$AAP@"}
-{"/rva":2182616,"/size":0,"/vaddr":6444633560,"@id":"??_C@_1BI@PKOCHLJN@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAh?$AAs?$AA?$CJ?$AA?$FN?$AA?6@"}
+{"/rva":2182576,"/size":0,"/vaddr":6444633520,"@id":"??_C@_1BI@PKOCHLJN@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAh?$AAs?$AA?$CJ?$AA?$FN?$AA?6@"}
 {"/rva":2008208,"/size":0,"/vaddr":6444459152,"@id":"??_C@_1CM@DHJDDPJO@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAS?$AAe?$AAt?$AAu?$AAp?$AAI?$AAn?$AAP?$AAr@"}
-{"/rva":2613712,"/size":0,"/vaddr":6445064656,"@id":"??_C@_1CO@HCAPGOEH@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR@"}
-{"/rva":2645008,"/size":0,"/vaddr":6445095952,"@id":"??_C@_1DI@JIBNDHFH@?$AAO?$AAp?$AAe?$AAn?$AAS?$AAt?$AAa?$AAt?$AAe?$AAE?$AAx?$AAp?$AAl?$AAi?$AAc@"}
+{"/rva":2613592,"/size":0,"/vaddr":6445064536,"@id":"??_C@_1CO@HCAPGOEH@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR@"}
+{"/rva":2645248,"/size":0,"/vaddr":6445096192,"@id":"??_C@_1DI@JIBNDHFH@?$AAO?$AAp?$AAe?$AAn?$AAS?$AAt?$AAa?$AAt?$AAe?$AAE?$AAx?$AAp?$AAl?$AAi?$AAc@"}
 {"/rva":2638264,"/size":0,"/vaddr":6445089208,"@id":"??_C@_1DI@NCBGGCBD@?$AA?2?$AAN?$AAl?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AAe?$AA?2?$AAA?$AAl?$AAt@"}
 {"/rva":2001328,"/size":0,"/vaddr":6444452272,"@id":"??_C@_1MG@GDJFBAAK@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs@"}
 {"/rva":2636808,"/size":0,"/vaddr":6445087752,"@id":"??_C@_1O@DACCAJCF@?$AAT?$AAa?$AAi?$AAw?$AAa?$AAn@"}
@@ -279,7 +279,7 @@
 {"/rva":593952,"/size":0,"/vaddr":6443044896,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_OpenThemeData"}
 {"/rva":593744,"/size":0,"/vaddr":6443044688,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetThemeMargins"}
 {"/rva":593952,"/size":0,"/vaddr":6443044896,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtOpenSession"}
-{"/rva":2859824,"/size":0,"/vaddr":6445310768,"@id":"g_pszTransientSpecific"}
+{"/rva":2859744,"/size":0,"/vaddr":6445310688,"@id":"g_pszTransientSpecific"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"glGetTexParameteriv"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"glTexParameterf"}
 {"/procedure_size":7,"/rva":535408,"/size":7,"/vaddr":6442986352,"@id":"mixerGetLineControlsW"}

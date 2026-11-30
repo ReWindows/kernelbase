@@ -69,10 +69,10 @@
 {"/rva":2588480,"/size":0,"/vaddr":6445039424,"@id":"??_C@_0CJ@ILMOGNPK@WlanProfileIpConfigurationGetAd@"}
 {"/rva":2357040,"/size":0,"/vaddr":6444807984,"@id":"??_C@_0CJ@JLKPHNHO@CalculateOpenPortOrAuthAppAddrS@"}
 {"/rva":2222424,"/size":0,"/vaddr":6444673368,"@id":"??_C@_0CO@FFALABHI@ext?9ms?9win?9rtcore?9ntuser?9syspar@"}
-{"/rva":2614784,"/size":0,"/vaddr":6445065728,"@id":"??_C@_0CP@CFIMNFEO@D3DKMTQueryRemoteVidPnSourceFro@"}
+{"/rva":2614776,"/size":0,"/vaddr":6445065720,"@id":"??_C@_0CP@CFIMNFEO@D3DKMTQueryRemoteVidPnSourceFro@"}
 {"/rva":2224880,"/size":0,"/vaddr":6444675824,"@id":"??_C@_0DA@MBLEBDGG@ext?9ms?9win?9resources?9languageov@"}
 {"/rva":2086968,"/size":0,"/vaddr":6444537912,"@id":"??_C@_0DD@MPLAFGPD@IsPbmRegisterPlaybackManagerNot@"}
-{"/rva":2653552,"/size":0,"/vaddr":6445104496,"@id":"??_C@_0M@EDBLJNBO@Allocate?5?$CFu@"}
+{"/rva":2653376,"/size":0,"/vaddr":6445104320,"@id":"??_C@_0M@EDBLJNBO@Allocate?5?$CFu@"}
 {"/rva":2112912,"/size":0,"/vaddr":6444563856,"@id":"??_C@_0N@BPIHFHFN@GdiConvertDC@"}
 {"/rva":2495984,"/size":0,"/vaddr":6444946928,"@id":"??_C@_0N@IGLAIBJK@SHLoadInProc@"}
 {"/rva":2470168,"/size":0,"/vaddr":6444921112,"@id":"??_C@_0O@HPBBEGN@HTTP_SyncSend@"}
@@ -80,7 +80,7 @@
 {"/rva":2537528,"/size":0,"/vaddr":6444988472,"@id":"??_C@_0P@LDACBGGM@GetThemeSysInt@"}
 {"/rva":2029560,"/size":0,"/vaddr":6444480504,"@id":"??_C@_0P@NCCIIHCC@BiPtFreeMemory@"}
 {"/rva":2200656,"/size":0,"/vaddr":6444651600,"@id":"??_C@_1BI@DBBKDEHN@?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AAC?$AAa?$AAc?$AAh?$AAe@"}
-{"/rva":2646040,"/size":0,"/vaddr":6445096984,"@id":"??_C@_1CC@CGHDJPLM@?$AAG?$AAe?$AAt?$AAA?$AAp?$AAp?$AAD?$AAa?$AAt?$AAa?$AAF?$AAo?$AAl?$AAd?$AAe@"}
+{"/rva":2645800,"/size":0,"/vaddr":6445096744,"@id":"??_C@_1CC@CGHDJPLM@?$AAG?$AAe?$AAt?$AAA?$AAp?$AAp?$AAD?$AAa?$AAt?$AAa?$AAF?$AAo?$AAl?$AAd?$AAe@"}
 {"/rva":2206144,"/size":0,"/vaddr":6444657088,"@id":"??_C@_1CM@BAFLMGEE@?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AAE?$AAx?$AAW?$AA_?$AAC@"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?CDPCreateAppId@@YAJIPEBDG0PEAPEAPEAX@Z"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?CDPStartCCSPolling@@YAJXZ"}
@@ -93,8 +93,8 @@
 {"/rva":535664,"/size":16,"/vaddr":6442986608,"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"}
 {"/rva":535760,"/size":0,"/vaddr":6442986704,"@id":"?StartSigningFidoClientData@@YAJPEAXPEBG@Z"}
 {"/rva":204772,"/size":0,"/vaddr":6442655716,"@id":"?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z"}
-{"/rva":2625962,"/size":0,"/vaddr":6445076906,"@id":"?_tlgEvent@?6???$ReportTestResult@$01$00@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?6???$ReportTestResult@$01$00@123@SAX0@Z@B"}
-{"/rva":2856320,"/size":0,"/vaddr":6445307264,"@id":"?generationId@Globals@ARI@@2IA"}
+{"/rva":2631065,"/size":0,"/vaddr":6445082009,"@id":"?_tlgEvent@?6???$ReportTestResult@$01$00@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?6???$ReportTestResult@$01$00@123@SAX0@Z@B"}
+{"/rva":2856248,"/size":0,"/vaddr":6445307192,"@id":"?generationId@Globals@ARI@@2IA"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"AppCacheGetInfo"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"AvRevertMmThreadCharacteristics"}
 {"/rva":258508,"/size":2544,"/vaddr":6442709452,"@id":"BasepConvertMitigationPolicyFlags"}
@@ -109,7 +109,7 @@
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"DeleteAnycastIpAddressEntry"}
 {"/procedure_size":4,"/rva":520176,"/size":4,"/vaddr":6442971120,"@id":"EapHostPeerFreeErrorMemory"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"EnterprisePolicyManagerStore_PerformEvaluatorMerge"}
-{"/rva":2857520,"/size":0,"/vaddr":6445308464,"@id":"ExeNameLock"}
+{"/rva":2857440,"/size":0,"/vaddr":6445308384,"@id":"ExeNameLock"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"ExtCreateRegion"}
 {"/rva":1241232,"/size":0,"/vaddr":6443692176,"@id":"FaxGetConfigurationA"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"FindNextUrlCacheEntryExW"}

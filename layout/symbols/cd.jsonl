@@ -68,7 +68,7 @@
 {"/rva":2075536,"/size":0,"/vaddr":6444526480,"@id":"??_C@_0CF@NBLAKAOJ@SystemOsNotifyMediaEngineInitia@"}
 {"/rva":2173480,"/size":0,"/vaddr":6444624424,"@id":"??_C@_0CF@OAIAEGGO@EvtIntReportAuthzEventAndSource@"}
 {"/rva":2593896,"/size":0,"/vaddr":6445044840,"@id":"??_C@_0CH@HPKMEHGD@WFDAcceptGroupRequestAndOpenSes@"}
-{"/rva":2668808,"/size":0,"/vaddr":6445119752,"@id":"??_C@_0DK@COLMECK@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5r@"}
+{"/rva":2668944,"/size":0,"/vaddr":6445119888,"@id":"??_C@_0DK@COLMECK@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5r@"}
 {"/rva":2374016,"/size":0,"/vaddr":6444824960,"@id":"??_C@_0L@HJALBFBL@HttpAddUrl@"}
 {"/rva":2362064,"/size":0,"/vaddr":6444813008,"@id":"??_C@_0L@OFDPAFAH@FXSAPIFree@"}
 {"/rva":2523232,"/size":0,"/vaddr":6444974176,"@id":"??_C@_0L@PAOJMKBF@VkKeyScanW@"}
@@ -89,7 +89,7 @@
 {"/rva":694088,"/size":176,"/vaddr":6443145032,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":122660,"/size":44,"/vaddr":6442573604,"@id":"?IsSafe@@YAHGG@Z"}
 {"/rva":1023572,"/size":300,"/vaddr":6443474516,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
-{"/rva":2629780,"/size":0,"/vaddr":6445080724,"@id":"?_tlgEvent@?6???$ReportTestResult@$04$0EAAAAAAAAAAC@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?6???$ReportTestResult@$04$0EAAAAAAAAAAC@@123@SAX0@Z@B"}
+{"/rva":2621588,"/size":0,"/vaddr":6445072532,"@id":"?_tlgEvent@?6???$ReportTestResult@$04$0EAAAAAAAAAAC@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?6???$ReportTestResult@$04$0EAAAAAAAAAAC@@123@SAX0@Z@B"}
 {"/rva":491376,"/size":96,"/vaddr":6442942320,"@id":"AppPolicyGetMediaFoundationCodecLoading"}
 {"/procedure_size":7,"/rva":535968,"/size":7,"/vaddr":6442986912,"@id":"BCryptDuplicateKey"}
 {"/rva":1221700,"/size":108,"/vaddr":6443672644,"@id":"BaseFindFirstDevice"}

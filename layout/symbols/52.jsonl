@@ -73,7 +73,7 @@
 {"/rva":2058976,"/size":0,"/vaddr":6444509920,"@id":"??_C@_0O@MMMOGCPJ@auxOutMessage@"}
 {"/rva":2526128,"/size":0,"/vaddr":6444977072,"@id":"??_C@_0P@CKGAPCCP@OemToCharBuffW@"}
 {"/rva":2640192,"/size":0,"/vaddr":6445091136,"@id":"??_C@_15FIPHIMO@?$AA?$CG?$PP?U@"}
-{"/rva":2646408,"/size":0,"/vaddr":6445097352,"@id":"??_C@_1CC@HFALGMBA@?$AAA?$AAc?$AAq?$AAu?$AAi?$AAr?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAL?$AAo?$AAc@"}
+{"/rva":2646296,"/size":0,"/vaddr":6445097240,"@id":"??_C@_1CC@HFALGMBA@?$AAA?$AAc?$AAq?$AAu?$AAi?$AAr?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAL?$AAo?$AAc@"}
 {"/rva":2016384,"/size":0,"/vaddr":6444467328,"@id":"??_C@_1KG@EOFJGAPB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?CStdAsyncStubBuffer_Invoke@@YAJPEAUIRpcStubBuffer@@PEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
 {"/rva":139992,"/size":0,"/vaddr":6442590936,"@id":"?DetectDots@URL@@QEAAKPEAPEBG@Z"}
@@ -111,7 +111,7 @@
 {"/procedure_size":7,"/rva":535984,"/size":7,"/vaddr":6442986928,"@id":"IsUriIntranetExtended"}
 {"/procedure_size":7,"/rva":536416,"/size":7,"/vaddr":6442987360,"@id":"JetOpenFileInstanceW"}
 {"/rva":536144,"/size":0,"/vaddr":6442987088,"@id":"JsCollectGarbage"}
-{"/rva":2850880,"/size":0,"/vaddr":6445301824,"@id":"LastConsoleEventActive"}
+{"/rva":2850844,"/size":0,"/vaddr":6445301788,"@id":"LastConsoleEventActive"}
 {"/procedure_size":4,"/rva":520176,"/size":4,"/vaddr":6442971120,"@id":"LsaIFreeReturnBuffer"}
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"LsaIIsSuppressChannelBindingInfo"}
 {"/procedure_size":7,"/rva":535968,"/size":7,"/vaddr":6442986912,"@id":"LsaOfflineCreateAccount"}
@@ -262,4 +262,4 @@
 {"/rva":1653432,"/size":0,"/vaddr":6444104376,"@id":"iMeasure"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"sqlite3_result_null"}
 {"/procedure_size":7,"/rva":535408,"/size":7,"/vaddr":6442986352,"@id":"waveInClose"}
-{"/rva":2749896,"/size":0,"/vaddr":6445200840,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2749920,"/size":0,"/vaddr":6445200864,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLN"}

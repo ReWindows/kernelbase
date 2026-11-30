@@ -36,7 +36,7 @@
 {"/rva":2064968,"/size":0,"/vaddr":6444515912,"@id":"??_C@_0BG@MCBEMGHG@ObjectOpenAuditAlarmW@"}
 {"/rva":2482120,"/size":0,"/vaddr":6444933064,"@id":"??_C@_0BH@HKEKFHNL@SampGetFixedAttributes@"}
 {"/rva":2435160,"/size":0,"/vaddr":6444886104,"@id":"??_C@_0BH@KIBPCHAC@Ole32DllGetClassObject@"}
-{"/rva":2653464,"/size":0,"/vaddr":6445104408,"@id":"??_C@_0BI@BIDKBIKA@RtlStringCchCatW?5Family@"}
+{"/rva":2653456,"/size":0,"/vaddr":6445104400,"@id":"??_C@_0BI@BIDKBIKA@RtlStringCchCatW?5Family@"}
 {"/rva":2290504,"/size":0,"/vaddr":6444741448,"@id":"??_C@_0BI@HFDLJFEN@JsGetRuntimeMemoryLimit@"}
 {"/rva":2363288,"/size":0,"/vaddr":6444814232,"@id":"??_C@_0BI@IECLBLJO@GetSystemPaletteEntries@"}
 {"/rva":2418040,"/size":0,"/vaddr":6444868984,"@id":"??_C@_0BJ@EJPLFHC@SslComputeClientAuthHash@"}
@@ -78,7 +78,7 @@
 {"/rva":2144384,"/size":0,"/vaddr":6444595328,"@id":"??_C@_0P@DFANCDOJ@MapVirtualKeyA@"}
 {"/rva":2336648,"/size":0,"/vaddr":6444787592,"@id":"??_C@_0P@EBKIOHAG@JetRetrieveKey@"}
 {"/rva":2539752,"/size":0,"/vaddr":6444990696,"@id":"??_C@_0P@EGBPEC@VerQueryValueA@"}
-{"/rva":2653368,"/size":0,"/vaddr":6445104312,"@id":"??_C@_0P@JHFGFPAD@path?5?$CFws?5?$CFu?5?$CFu@"}
+{"/rva":2653560,"/size":0,"/vaddr":6445104504,"@id":"??_C@_0P@JHFGFPAD@path?5?$CFws?5?$CFu?5?$CFu@"}
 {"/rva":2642000,"/size":0,"/vaddr":6445092944,"@id":"??_C@_15GDJLAFJJ@?$PP?U?$AAI@"}
 {"/rva":2639864,"/size":0,"/vaddr":6445090808,"@id":"??_C@_15GNHEPPDD@?$AA?$HP?$AAt@"}
 {"/rva":2010016,"/size":0,"/vaddr":6444460960,"@id":"??_C@_1BM@GAONCJJJ@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAF?$AAa?$AAm?$AAi?$AAl?$AAy@"}
@@ -88,7 +88,7 @@
 {"/rva":210100,"/size":368,"/vaddr":6442661044,"@id":"?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"?ObjectStublessClient25@@YAXXZ"}
 {"/rva":958832,"/size":96,"/vaddr":6443409776,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
-{"/rva":2859640,"/size":0,"/vaddr":6445310584,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestUx32@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@3@XZ@4V453@A"}
+{"/rva":2859560,"/size":0,"/vaddr":6445310504,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestUx32@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@3@XZ@4V453@A"}
 {"/rva":729156,"/size":88,"/vaddr":6443180100,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
 {"/procedure_size":72,"/rva":230688,"/size":72,"/vaddr":6442681632,"@id":"ARI::ProcessToken::AutoSysAppId::OpenIfPackaged"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"ASN1BEREncRemoveZeroBits2"}
@@ -139,7 +139,7 @@
 {"/procedure_size":7,"/rva":535776,"/size":7,"/vaddr":6442986720,"@id":"SetNetworkCategory"}
 {"/rva":541968,"/size":48,"/vaddr":6442992912,"@id":"SetProtocolProperty"}
 {"/rva":535776,"/size":0,"/vaddr":6442986720,"@id":"SetRecoveryRetryCount"}
-{"/rva":2812779,"/size":0,"/vaddr":6445263723,"@id":"SetThreadpoolTimer"}
+{"/rva":2812795,"/size":0,"/vaddr":6445263739,"@id":"SetThreadpoolTimer"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"ShellMessageBoxW#1"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"SignerFreeSignerContext"}
 {"/rva":1241232,"/size":0,"/vaddr":6443692176,"@id":"StrFromTimeIntervalW"}
@@ -154,7 +154,7 @@
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"WfpRIOCreateRequestQueue"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"WinBioGetCredentialState"}
 {"/procedure_size":7,"/rva":538224,"/size":7,"/vaddr":6442989168,"@id":"WsGetSecurityTokenProperty"}
-{"/rva":2747120,"/size":0,"/vaddr":6445198064,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_registry_l1_1_0_dll"}
+{"/rva":2747144,"/size":0,"/vaddr":6445198088,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_registry_l1_1_0_dll"}
 {"/rva":2934088,"/size":0,"/vaddr":6445385032,"@id":"__imp_BaseElevationPostProcessing"}
 {"/rva":1983504,"/size":0,"/vaddr":6444434448,"@id":"__imp_RtlConvertSidToUnicodeString"}
 {"/rva":1986784,"/size":0,"/vaddr":6444437728,"@id":"__imp_RtlGetCurrentProcessorNumberEx"}

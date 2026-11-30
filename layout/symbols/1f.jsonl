@@ -1,6 +1,6 @@
 {"/procedure_size":158,"/rva":63988,"/size":158,"/vaddr":6442514932,"@id":"<lambda_54ea55b06f7fe596eb739e3598ac0933>::operator()"}
 {"/rva":956208,"/size":32,"/vaddr":6443407152,"@id":"??1last_error_context@wil@@QEAA@XZ"}
-{"/rva":2660880,"/size":0,"/vaddr":6445111824,"@id":"??_C@_04LAKIKGMP@lpt2@"}
+{"/rva":2660824,"/size":0,"/vaddr":6445111768,"@id":"??_C@_04LAKIKGMP@lpt2@"}
 {"/rva":2529448,"/size":0,"/vaddr":6444980392,"@id":"??_C@_07EFNNHCHI@GetDCEx@"}
 {"/rva":2438904,"/size":0,"/vaddr":6444889848,"@id":"??_C@_07IIDGHAHI@FindExt@"}
 {"/rva":2266048,"/size":0,"/vaddr":6444716992,"@id":"??_C@_08JMKFDPFL@SetState@"}
@@ -55,7 +55,7 @@
 {"/rva":2469704,"/size":0,"/vaddr":6444920648,"@id":"??_C@_0BN@MEBMFCJC@HamCompleteExtendedExecution@"}
 {"/rva":2106096,"/size":0,"/vaddr":6444557040,"@id":"??_C@_0BO@BCOKAGF@DMCSP_DevDetail_GetDeviceName@"}
 {"/rva":2556328,"/size":0,"/vaddr":6445007272,"@id":"??_C@_0BO@CAEGHBEP@WFDSConMgrCloseSessionContext@"}
-{"/rva":2656288,"/size":0,"/vaddr":6445107232,"@id":"??_C@_0BO@GJAAMDIE@ValidateSettingNameInAtom?5?$CFws@"}
+{"/rva":2656416,"/size":0,"/vaddr":6445107360,"@id":"??_C@_0BO@GJAAMDIE@ValidateSettingNameInAtom?5?$CFws@"}
 {"/rva":2550800,"/size":0,"/vaddr":6445001744,"@id":"??_C@_0BO@KOPJMIDH@WsGetOperationContextProperty@"}
 {"/rva":2486872,"/size":0,"/vaddr":6444937816,"@id":"??_C@_0BO@LMPKFLGJ@RtlLookupElementGenericTable2@"}
 {"/rva":2516984,"/size":0,"/vaddr":6444967928,"@id":"??_C@_0CA@IKFMHAE@UiaRaiseAsyncContentLoadedEvent@"}
@@ -81,7 +81,7 @@
 {"/rva":2149888,"/size":0,"/vaddr":6444600832,"@id":"??_C@_0CO@JFMDPCIH@RefreshSuspendFolderPolicyAndUp@"}
 {"/rva":2454584,"/size":0,"/vaddr":6444905528,"@id":"??_C@_0DI@CDCOPCDD@EnterprisePolicyManagerStore_De@"}
 {"/rva":2088440,"/size":0,"/vaddr":6444539384,"@id":"??_C@_0DL@DNMDLBFF@AudioPolicyManagerExtension_Doe@"}
-{"/rva":2666352,"/size":0,"/vaddr":6445117296,"@id":"??_C@_0EL@BJKDHPDN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Arithmet@"}
+{"/rva":2666016,"/size":0,"/vaddr":6445116960,"@id":"??_C@_0EL@BJKDHPDN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Arithmet@"}
 {"/rva":2247376,"/size":0,"/vaddr":6444698320,"@id":"??_C@_0L@BOBLBIAL@dfscli?4dll@"}
 {"/rva":2211016,"/size":0,"/vaddr":6444661960,"@id":"??_C@_0L@PONHIGBB@samlib?4dll@"}
 {"/rva":2043400,"/size":0,"/vaddr":6444494344,"@id":"??_C@_0N@JOIIHDPJ@IsCharSpaceW@"}

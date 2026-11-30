@@ -90,7 +90,7 @@
 {"/rva":1179040,"/size":112,"/vaddr":6443629984,"@id":"AddAuditAccessAceEx"}
 {"/rva":1165344,"/size":288,"/vaddr":6443616288,"@id":"AddConsoleAliasInternal"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"AuthziFreeAuditEventType"}
-{"/rva":2850016,"/size":0,"/vaddr":6445300960,"@id":"BasepInitializationStage"}
+{"/rva":2850456,"/size":0,"/vaddr":6445301400,"@id":"BasepInitializationStage"}
 {"/procedure_size":16,"/rva":1248592,"/size":16,"/vaddr":6443699536,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
 {"/procedure_size":32,"/rva":1242592,"/size":32,"/vaddr":6443693536,"@id":"CfSetAppPolicy"}
 {"/rva":918320,"/size":128,"/vaddr":6443369264,"@id":"CharPrevExA"}
@@ -151,7 +151,7 @@
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"TcDeleteFlow"}
 {"/rva":615772,"/size":40,"/vaddr":6443066716,"@id":"TipInitialize"}
 {"/rva":1101200,"/size":208,"/vaddr":6443552144,"@id":"UpdatePackageStatusForUser"}
-{"/rva":1650288,"/size":0,"/vaddr":6444101232,"@id":"UserStringKey"}
+{"/rva":1650272,"/size":0,"/vaddr":6444101216,"@id":"UserStringKey"}
 {"/procedure_size":11,"/rva":1247360,"/size":11,"/vaddr":6443698304,"@id":"VarBstrFromBool"}
 {"/rva":302480,"/size":292,"/vaddr":6442753424,"@id":"WilInitialize"}
 {"/procedure_size":29,"/rva":1240960,"/size":29,"/vaddr":6443691904,"@id":"WinStationNameFromLogonIdW"}

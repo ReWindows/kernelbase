@@ -35,7 +35,7 @@
 {"/rva":2315816,"/size":0,"/vaddr":6444766760,"@id":"??_C@_0BJ@IKDOCLDF@DispBrokerTraceLogHelper@"}
 {"/rva":2039864,"/size":0,"/vaddr":6444490808,"@id":"??_C@_0BJ@NHEDDPNI@PcwSetCounterSetSecurity@"}
 {"/rva":2067776,"/size":0,"/vaddr":6444518720,"@id":"??_C@_0BK@CHNEFPMP@GetDpiForShellUIComponent@"}
-{"/rva":2645312,"/size":0,"/vaddr":6445096256,"@id":"??_C@_0BK@LHPHLGND@IsPersistAttribInRange?5?$CFu@"}
+{"/rva":2645496,"/size":0,"/vaddr":6445096440,"@id":"??_C@_0BK@LHPHLGND@IsPersistAttribInRange?5?$CFu@"}
 {"/rva":2122744,"/size":0,"/vaddr":6444573688,"@id":"??_C@_0BK@LPDIADGC@NtGdiHLSurfSetInformation@"}
 {"/rva":2012872,"/size":0,"/vaddr":6444463816,"@id":"??_C@_0BL@BFMMFPLA@RegOpenKeyExW?5?$CFws?5depth?5?$CFu@"}
 {"/rva":2130544,"/size":0,"/vaddr":6444581488,"@id":"??_C@_0BL@EONDMGHI@HamHostIdRetrieveDynamicId@"}
@@ -73,7 +73,7 @@
 {"/rva":2549568,"/size":0,"/vaddr":6445000512,"@id":"??_C@_0P@LFMGHMGF@WsRequestReply@"}
 {"/rva":2604936,"/size":0,"/vaddr":6445055880,"@id":"??_C@_0P@NCBDPDCN@OperationStart@"}
 {"/rva":2638864,"/size":0,"/vaddr":6445089808,"@id":"??_C@_15PBLCJNDJ@?$AA9?$AA?$AD@"}
-{"/rva":2670296,"/size":0,"/vaddr":6445121240,"@id":"??_C@_1BK@EDEJHKAB@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAB?$AAe?$AAe?$AAp@"}
+{"/rva":2670312,"/size":0,"/vaddr":6445121256,"@id":"??_C@_1BK@EDEJHKAB@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAB?$AAe?$AAe?$AAp@"}
 {"/rva":2002872,"/size":0,"/vaddr":6444453816,"@id":"??_C@_1BM@DEFPKFAI@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAO?$AAr?$AAi?$AAg?$AAi?$AAn@"}
 {"/rva":2005168,"/size":0,"/vaddr":6444456112,"@id":"??_C@_1IM@OHOJCPLG@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":2188480,"/size":0,"/vaddr":6444639424,"@id":"?AppModelPolicy_PolicyValue_Table@?1??AppModelPolicy_GetPolicy_Internal@@9@9"}
@@ -254,8 +254,8 @@
 {"/rva":594320,"/size":0,"/vaddr":6443045264,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanAuthChallenge"}
 {"/rva":594320,"/size":0,"/vaddr":6443045264,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanScan"}
 {"/rva":1258392,"/size":0,"/vaddr":6443709336,"@id":"g_DllMap"}
-{"/rva":2859856,"/size":0,"/vaddr":6445310800,"@id":"g_ProcessAppKeyEvent"}
-{"/rva":2853728,"/size":0,"/vaddr":6445304672,"@id":"g_pSortVersionDlls"}
+{"/rva":2859776,"/size":0,"/vaddr":6445310720,"@id":"g_ProcessAppKeyEvent"}
+{"/rva":2853664,"/size":0,"/vaddr":6445304608,"@id":"g_pSortVersionDlls"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"glBufferData"}
 {"/procedure_size":7,"/rva":540368,"/size":7,"/vaddr":6442991312,"@id":"ldap_unbind"}
 {"/rva":536160,"/size":0,"/vaddr":6442987104,"@id":"ubrk_last"}

@@ -81,6 +81,7 @@
 {"/rva":2603368,"/size":0,"/vaddr":6445054312,"@id":"??_C@_0P@JDDLNNIL@RegRestoreKeyW@"}
 {"/rva":2636376,"/size":0,"/vaddr":6445087320,"@id":"??_C@_19GAFKAMID@?$AAS?$AAy?$AAr?$AAn@"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?CDPGetActivityStoreForStoreInfoAndUser@@YAJPEAPEAX_KPEAPEAPEAX@Z"}
+{"/rva":2846480,"/size":0,"/vaddr":6445297424,"@id":"?EncryptionCipher@?1??WarbirdUmGetEncryptionCipher@@9@4PAEA"}
 {"/rva":462156,"/size":292,"/vaddr":6442913100,"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"}
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"?FormatTagFromWfx@@YAGPEBUtWAVEFORMATEX@@@Z"}
 {"/rva":619944,"/size":184,"/vaddr":6443070888,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}
@@ -91,7 +92,7 @@
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"ASN1BEREncExplicitTag"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"AutoPilotStoreSetting"}
 {"/rva":478384,"/size":80,"/vaddr":6442929328,"@id":"BaseFiberStart"}
-{"/rva":2850496,"/size":0,"/vaddr":6445301440,"@id":"BaseRCNumber"}
+{"/rva":2850208,"/size":0,"/vaddr":6445301152,"@id":"BaseRCNumber"}
 {"/rva":361428,"/size":268,"/vaddr":6442812372,"@id":"BasepIsProcessLongPathAwareByPolicy"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"BrRegisterBrokeredEvent"}
 {"/procedure_size":32,"/rva":1241008,"/size":32,"/vaddr":6443691952,"@id":"BuildSecurityDescriptorA"}

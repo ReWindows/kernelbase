@@ -36,7 +36,7 @@
 {"/rva":2432056,"/size":0,"/vaddr":6444883000,"@id":"??_C@_0BH@FKEGAECE@NuipStreamReleaseFrame@"}
 {"/rva":2283296,"/size":0,"/vaddr":6444734240,"@id":"??_C@_0BH@GMDJBENL@SCCDFreeParsedElements@"}
 {"/rva":2084976,"/size":0,"/vaddr":6444535920,"@id":"??_C@_0BH@HAACEIPJ@WPEnterpriseAppAllowed@"}
-{"/rva":2645720,"/size":0,"/vaddr":6445096664,"@id":"??_C@_0BH@IMCNJDO@GetStateRootFolderBase@"}
+{"/rva":2645592,"/size":0,"/vaddr":6445096536,"@id":"??_C@_0BH@IMCNJDO@GetStateRootFolderBase@"}
 {"/rva":2540080,"/size":0,"/vaddr":6444991024,"@id":"??_C@_0BH@JBOLBLDP@VidMemReserveSetTarget@"}
 {"/rva":2321512,"/size":0,"/vaddr":6444772456,"@id":"??_C@_0BH@NJOGFMCK@DrtGetInstanceNameSize@"}
 {"/rva":2379712,"/size":0,"/vaddr":6444830656,"@id":"??_C@_0BI@CPOHLEID@SetInterfaceDnsSettings@"}
@@ -51,7 +51,7 @@
 {"/rva":2267680,"/size":0,"/vaddr":6444718624,"@id":"??_C@_0BK@FJOJLHIC@SwDeviceInterfaceRegister@"}
 {"/rva":2132424,"/size":0,"/vaddr":6444583368,"@id":"??_C@_0BK@KAAKAIGI@HcnEnumerateLoadBalancers@"}
 {"/rva":2514720,"/size":0,"/vaddr":6444965664,"@id":"??_C@_0BK@MOIIIPHK@TpmEnableAutoProvisioning@"}
-{"/rva":2649152,"/size":0,"/vaddr":6445100096,"@id":"??_C@_0BL@HKMKONJP@LogEvent?5COMMIT_ATOM_START@"}
+{"/rva":2649328,"/size":0,"/vaddr":6445100272,"@id":"??_C@_0BL@HKMKONJP@LogEvent?5COMMIT_ATOM_START@"}
 {"/rva":2469400,"/size":0,"/vaddr":6444920344,"@id":"??_C@_0BM@INLFJKBJ@HamCreateActivityForProcess@"}
 {"/rva":2286080,"/size":0,"/vaddr":6444737024,"@id":"??_C@_0BM@NJDAKOCA@CDPCreateBinaryHostInternal@"}
 {"/rva":2158128,"/size":0,"/vaddr":6444609072,"@id":"??_C@_0BM@NNHHKLLD@NgcLocalAddCredentialSilent@"}
@@ -70,12 +70,12 @@
 {"/rva":2086648,"/size":0,"/vaddr":6444537592,"@id":"??_C@_0CI@LPLOBDEJ@IsHdAudioProtocolNotifyRundownS@"}
 {"/rva":2332216,"/size":0,"/vaddr":6444783160,"@id":"??_C@_0CK@EGGDPMFH@EdpUtilGetEnterpriseContextByWi@"}
 {"/rva":2261920,"/size":0,"/vaddr":6444712864,"@id":"??_C@_0CK@MCEKFDIK@api?9ms?9win?9core?9featurestaging?9@"}
-{"/rva":2669544,"/size":0,"/vaddr":6445120488,"@id":"??_C@_0CM@MFJJEGOP@WER?1Heap?3?$CFu?3?5ERROR?5Failed?5to?5lo@"}
+{"/rva":2669528,"/size":0,"/vaddr":6445120472,"@id":"??_C@_0CM@MFJJEGOP@WER?1Heap?3?$CFu?3?5ERROR?5Failed?5to?5lo@"}
 {"/rva":2222568,"/size":0,"/vaddr":6444673512,"@id":"??_C@_0CN@DMIOEHNJ@ext?9ms?9win?9rtcore?9ntuser?9rawinp@"}
-{"/rva":2663000,"/size":0,"/vaddr":6445113944,"@id":"??_C@_0CN@INDGKFLL@minkernel?2appmodel?2unlock?2appmo@"}
+{"/rva":2663224,"/size":0,"/vaddr":6445114168,"@id":"??_C@_0CN@INDGKFLL@minkernel?2appmodel?2unlock?2appmo@"}
 {"/rva":2249488,"/size":0,"/vaddr":6444700432,"@id":"??_C@_0CO@MDEGEGHK@api?9ms?9win?9stateseparation?9help@"}
 {"/rva":2072712,"/size":0,"/vaddr":6444523656,"@id":"??_C@_0DL@FHBIFMDA@Global_WindowsStorage_fIconCach@"}
-{"/rva":2658368,"/size":0,"/vaddr":6445109312,"@id":"??_C@_0FA@GBGEICEF@onecore?2private?2base?2inc?2appmod@"}
+{"/rva":2658352,"/size":0,"/vaddr":6445109296,"@id":"??_C@_0FA@GBGEICEF@onecore?2private?2base?2inc?2appmod@"}
 {"/rva":2316432,"/size":0,"/vaddr":6444767376,"@id":"??_C@_0L@IHJKOFLG@InvStrCmpW@"}
 {"/rva":2210944,"/size":0,"/vaddr":6444661888,"@id":"??_C@_0L@KACFDJPM@scecli?4dll@"}
 {"/rva":2569264,"/size":0,"/vaddr":6445020208,"@id":"??_C@_0M@DEPJBPP@timeGetTime@"}
@@ -106,8 +106,8 @@
 {"/rva":285756,"/size":0,"/vaddr":6442736700,"@id":"?LoadHive@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
 {"/rva":535760,"/size":0,"/vaddr":6442986704,"@id":"?ProcessTrafficSelectorsRequest@@YAK_KPEA_KPEAXPEAPEAX@Z"}
 {"/rva":135056,"/size":0,"/vaddr":6442586000,"@id":"?SHUrlUnescapeW@@YAJPEAGK@Z"}
-{"/rva":2629294,"/size":0,"/vaddr":6445080238,"@id":"?_tlgEvent@?6???$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?6???$ReportTestResult@$02$0CAAAAAAAAAAM@@123@SAX0@Z@B"}
-{"/rva":2613168,"/size":0,"/vaddr":6445064112,"@id":"?kCachedPowers_E@?1??GetCachedPowerByIndex@internal@rapidjson@@YA?AUDiyFp@23@_K@Z@4QBFB"}
+{"/rva":2621345,"/size":0,"/vaddr":6445072289,"@id":"?_tlgEvent@?6???$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?6???$ReportTestResult@$02$0CAAAAAAAAAAM@@123@SAX0@Z@B"}
+{"/rva":2612288,"/size":0,"/vaddr":6445063232,"@id":"?kCachedPowers_E@?1??GetCachedPowerByIndex@internal@rapidjson@@YA?AUDiyFp@23@_K@Z@4QBFB"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"AddPdmProperty"}
 {"/rva":925576,"/size":1588,"/vaddr":6443376520,"@id":"BasepOpenRestartableFile"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"BfGenerateMappingConfiguration"}
@@ -142,7 +142,7 @@
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"GetThemeTextMetrics"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"GetUpdateResultsEx"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"GetVersionFromFileW"}
-{"/rva":2855792,"/size":0,"/vaddr":6445306736,"@id":"HotPatchSpareGlobal14"}
+{"/rva":2855728,"/size":0,"/vaddr":6445306672,"@id":"HotPatchSpareGlobal14"}
 {"/procedure_size":7,"/rva":535968,"/size":7,"/vaddr":6442986912,"@id":"IntPstGetNameIdentifierForCertificate"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"IpcfEncryptFile"}
 {"/rva":591624,"/size":84,"/vaddr":6443042568,"@id":"IsDsWriteNgcKeyWWorkerPresent"}
@@ -181,7 +181,7 @@
 {"/rva":571952,"/size":64,"/vaddr":6443022896,"@id":"SetThreadIdealProcessor"}
 {"/rva":733104,"/size":92,"/vaddr":6443184048,"@id":"TestUnlockData"}
 {"/procedure_size":7,"/rva":1242480,"/size":7,"/vaddr":6443693424,"@id":"VarDateFromCy"}
-{"/rva":2816839,"/size":0,"/vaddr":6445267783,"@id":"WaitForThreadpoolWorkCallbacks"}
+{"/rva":2816855,"/size":0,"/vaddr":6445267799,"@id":"WaitForThreadpoolWorkCallbacks"}
 {"/procedure_size":11,"/rva":537088,"/size":11,"/vaddr":6442988032,"@id":"WebCreateUri"}
 {"/procedure_size":29,"/rva":1240960,"/size":29,"/vaddr":6443691904,"@id":"WinStationSetAutologonPassword"}
 {"/procedure_size":7,"/rva":538224,"/size":7,"/vaddr":6442989168,"@id":"WsReadBody"}
