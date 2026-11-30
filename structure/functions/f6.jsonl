@@ -8,7 +8,6 @@
 {"@id":"CreateStdAccessibleObject","symbol_ids":["CreateStdAccessibleObject","IUnknown_QueryService","UiaProviderForNonClient","UiaProviderFromIAccessible","WerReportCreate"]}
 {"@id":"GetModuleHandleA","symbol_ids":["GetModuleHandleA"]}
 {"@id":"GetMultiSzCompatibleTypesFromDeviceInfo","symbol_ids":["GetMultiSzCompatibleTypesFromDeviceInfo","GetMultiSzCompatibleTypesFromPnpIds"]}
-{"@id":"LocalBaseRegUnLoadKey","symbol_ids":["LocalBaseRegUnLoadKey"]}
 {"@id":"PSCreateItemStoresFromDelegate","symbol_ids":["PSCreateItemStoresFromDelegate"]}
 {"@id":"PathFindNextComponentW","symbol_ids":["PathFindNextComponentW"]}
 {"@id":"RsopLoggingEnabledInternal","symbol_ids":["RsopLoggingEnabledInternal"]}

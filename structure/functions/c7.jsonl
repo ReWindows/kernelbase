@@ -18,6 +18,7 @@
 {"@id":"IsUserCetAvailableInEnvironment","symbol_ids":["IsUserCetAvailableInEnvironment"]}
 {"@id":"LocalFileTimeToLocalSystemTime","symbol_ids":["LocalFileTimeToLocalSystemTime"]}
 {"@id":"MimeOleParseMhtmlUrl","symbol_ids":["MimeOleParseMhtmlUrl"]}
+{"@id":"OpenCurrentConfigInternal","symbol_ids":["OpenCurrentConfigInternal"]}
 {"@id":"QuirkIsEnabled3","symbol_ids":["QuirkIsEnabled3"]}
 {"@id":"SafeMultToUShort","symbol_ids":["SafeMultToUShort"]}
 {"@id":"StringCchCopyNW","symbol_ids":["StringCchCopyNW"]}

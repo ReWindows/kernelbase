@@ -10,6 +10,7 @@
 {"@id":"CreateTouchTooltip","symbol_ids":["CreateTouchTooltip"]}
 {"@id":"GetCurrentPackagePath2","symbol_ids":["GetCurrentPackagePath2"]}
 {"@id":"IsDialUpConnection","symbol_ids":["IsDialUpConnection","IsLanConnection"]}
+{"@id":"OpenLocalMachineInternal","symbol_ids":["OpenLocalMachineInternal"]}
 {"@id":"PerfpEnumerateInstances","symbol_ids":["PerfpEnumerateInstances"]}
 {"@id":"RegQueryInfoKeyW","symbol_ids":["RegQueryInfoKeyW"]}
 {"@id":"UpdateProcThreadAttribute","symbol_ids":["UpdateProcThreadAttribute"]}

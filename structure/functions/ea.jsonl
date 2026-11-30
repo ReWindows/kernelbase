@@ -2,6 +2,7 @@
 {"@id":"?Add@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJPEAVStringBuffer@2@@Z","symbol_ids":["?Add@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJPEAVStringBuffer@2@@Z"]}
 {"@id":"?FeedFtpServer@URL@@AEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedFtpServer@URL@@AEAAXPEAVURL_STRING@@@Z"]}
 {"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z","symbol_ids":["?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"]}
+{"@id":"BaseRegQueryMultipleValues2Old","symbol_ids":["BaseRegQueryMultipleValues2Old"]}
 {"@id":"GetCommConfig","symbol_ids":["GetCommConfig"]}
 {"@id":"GetPackageApplicationProperty","symbol_ids":["GetPackageApplicationProperty"]}
 {"@id":"GetQueuedCompletionStatusEx$fin$0","symbol_ids":["GetQueuedCompletionStatusEx$fin$0"]}

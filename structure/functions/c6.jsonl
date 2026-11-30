@@ -4,6 +4,7 @@
 {"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z","symbol_ids":["?NextLiveSegment@@YAPEAGPEAGPEAKK@Z"]}
 {"@id":"?PackageFamilyNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z","symbol_ids":["?PackageFamilyNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z"]}
 {"@id":"ADsGetObject","symbol_ids":["ADsGetObject","CreateNavigationClientWindowAdapter","CreateURLMonikerEdge","CreateURLMonikerEx2","FixRelativeUrl","GetAggregateCache","GetMultiSzIdsWithUMBPrefix","MQGetSecurityContextEx","MsgBlobCreateShared","MsgStringCreateShared","NdrDllGetClassObject","WSDCreateDeviceHost","WSDCreateHttpTransport","WSDNotifyNetworkChange","WSDXMLBuildAnyForSingleElement","WSDXMLGetNameFromBuiltinNamespace"]}
+{"@id":"BaseRegSaveKeyExInternal","symbol_ids":["BaseRegSaveKeyExInternal"]}
 {"@id":"BasepFreeBnoIsolationParameter","symbol_ids":["BasepFreeBnoIsolationParameter"]}
 {"@id":"BasepGetObjectNTName","symbol_ids":["BasepGetObjectNTName"]}
 {"@id":"CloseState","symbol_ids":["CloseState"]}
@@ -12,7 +13,6 @@
 {"@id":"GetFileSecurityW","symbol_ids":["GetFileSecurityW"]}
 {"@id":"GetNLSVersion","symbol_ids":["GetNLSVersion"]}
 {"@id":"InsertSortHashNode","symbol_ids":["InsertSortHashNode"]}
-{"@id":"LocalBaseRegSaveKeyEx","symbol_ids":["LocalBaseRegSaveKeyEx"]}
 {"@id":"MoveFileExW","symbol_ids":["MoveFileExW"]}
 {"@id":"PathIsUNCServerShareW","symbol_ids":["PathIsUNCServerShareW"]}
 {"@id":"PropVariantToBSTR","symbol_ids":["PropVariantToBSTR"]}
