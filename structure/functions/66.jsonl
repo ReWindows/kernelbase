@@ -6,6 +6,7 @@
 {"@id":"?LogDeleteSettingInAtomStop@Logging@@SAJXZ","symbol_ids":["?LogDeleteSettingInAtomStop@Logging@@SAJXZ"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_08_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_08_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBD@Z"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@QEAAXPEAD@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@QEAAXPEAD@Z"]}
 {"@id":"AreShortNamesEnabled","symbol_ids":["AreShortNamesEnabled"]}
 {"@id":"DsCrackNamesW","symbol_ids":["DsCrackNamesW"]}
 {"@id":"GetAppliedGPOListInternalA","symbol_ids":["GetAppliedGPOListInternalA"]}

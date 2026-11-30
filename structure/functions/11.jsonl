@@ -2,6 +2,7 @@
 {"@id":"?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","symbol_ids":["?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","StateSpace::CreateWithSid"]}
 {"@id":"?Find@?$GenericMap@PEBGPEBG@Common@@QEAAPEBGPEBG@Z","symbol_ids":["?Find@?$GenericMap@PEBGPEBG@Common@@QEAAPEBGPEBG@Z"]}
 {"@id":"?IsDotDot@@YAHPEBG@Z","symbol_ids":["?IsDotDot@@YAHPEBG@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FTConfigurationAllowed@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FTConfigurationAllowed@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@ByteBuffer@Common@@QEAAJK@Z"]}
 {"@id":"?WilApiImpl_RecordFeatureError@details@wil@@YAXIPEBUFEATURE_ERROR@@@Z","symbol_ids":["?WilApiImpl_RecordFeatureError@details@wil@@YAXIPEBUFEATURE_ERROR@@@Z"]}
 {"@id":"?query_config@?$config_api@Vregistry_store@fc@@@fc@@QEAAJIW4__FC_Query_Flags@@PEAU__FC_Config_Info@@@Z","symbol_ids":["?query_config@?$config_api@Vregistry_store@fc@@@fc@@QEAAJIW4__FC_Query_Flags@@PEAU__FC_Config_Info@@@Z"]}

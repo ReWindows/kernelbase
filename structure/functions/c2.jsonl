@@ -3,6 +3,7 @@
 {"@id":"?IsValidPtrOut@@YAHPEAX_K@Z","symbol_ids":["?IsValidPtrOut@@YAHPEAX_K@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z","symbol_ids":["?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"]}
+{"@id":"?get_config@registry_store@fc@@AEAAJPEAUHKEY__@@IAEAUconfig@2@@Z","symbol_ids":["?get_config@registry_store@fc@@AEAAJPEAUHKEY__@@IAEAUconfig@2@@Z"]}
 {"@id":"?zInternalStart@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEAAXXZ","symbol_ids":["?zInternalStart@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEAAXXZ"]}
 {"@id":"AccessCheckByType","symbol_ids":["AccessCheckByType"]}
 {"@id":"AddAccessAllowedObjectAce","symbol_ids":["AddAccessAllowedObjectAce"]}

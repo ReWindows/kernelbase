@@ -5,6 +5,7 @@
 {"@id":"?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z","symbol_ids":["?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z","EscapeString"]}
 {"@id":"?IsEnabled_@TraceLoggingProvider@wil@@IEBA_NE_K@Z","symbol_ids":["?IsEnabled_@TraceLoggingProvider@wil@@IEBA_NE_K@Z"]}
 {"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
+{"@id":"?PublishWnfForChangeTime@details@fc@@YAJW4change_time@2@_KPEBX@Z","symbol_ids":["?PublishWnfForChangeTime@details@fc@@YAJW4change_time@2@_KPEBX@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MuteVerboseTelemetry@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MuteVerboseTelemetry@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","wil::details::FeatureImpl<__WilFeatureTraits_Feature_MuteVerboseTelemetry>::ReportUsage"]}
 {"@id":"?Unregister@StateLock@@SAJPEAXI@Z","symbol_ids":["?Unregister@StateLock@@SAJPEAXI@Z"]}
 {"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}

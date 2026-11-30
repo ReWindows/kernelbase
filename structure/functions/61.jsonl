@@ -1,3 +1,4 @@
+{"@id":"??1config_info@details@fc@@QEAA@XZ","symbol_ids":["??1config_info@details@fc@@QEAA@XZ"]}
 {"@id":"??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z","symbol_ids":["??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z"]}
 {"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","symbol_ids":["?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
@@ -6,7 +7,6 @@
 {"@id":"?MergeCachedResults@details@tip2@@YAXAEAV?$vector@UAggregateReport@details@tip2@@U?$allocator@UAggregateReport@details@tip2@@@details_abi@3@@std@@AEBV?$vector_nothrow@UAggregateReport@details@tip2@@@2@@Z","symbol_ids":["?MergeCachedResults@details@tip2@@YAXAEAV?$vector@UAggregateReport@details@tip2@@U?$allocator@UAggregateReport@details@tip2@@@details_abi@3@@std@@AEBV?$vector_nothrow@UAggregateReport@details@tip2@@@2@@Z"]}
 {"@id":"?Prettify@internal@rapidjson@@YAPEADPEADHHH@Z","symbol_ids":["?Prettify@internal@rapidjson@@YAPEADPEADHHH@Z"]}
 {"@id":"?WriteDouble@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NN@Z","symbol_ids":["?WriteDouble@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NN@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"AdjustTokenGroups","symbol_ids":["AdjustTokenGroups"]}
 {"@id":"CreateFileFromAppW","symbol_ids":["CreateFileFromAppW"]}
 {"@id":"CreateFileInternal","symbol_ids":["CreateFileInternal"]}

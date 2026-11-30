@@ -2375,6 +2375,7 @@ extern "C" {
 // Export: ucal_close (ABI unverified)
 // Export: ucol_close (ABI unverified)
 // Export: ucol_setStrength (ABI unverified)
+// Export: ucsdet_close (ABI unverified)
 // Export: udat_close (ABI unverified)
 // Export: udatpg_close (ABI unverified)
 // Export: uenum_close (ABI unverified)

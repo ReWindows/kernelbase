@@ -19,6 +19,7 @@
 {"@id":"IsCharBlankW","symbol_ids":["IsCharBlankW"]}
 {"@id":"McTemplateU0jq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0jq_EtwEventWriteTransfer"]}
 {"@id":"NetpHandleJoinedStateInfo","symbol_ids":["NetpHandleJoinedStateInfo"]}
+{"@id":"OnQuerySystemFlagsChanged","symbol_ids":["OnQuerySystemFlagsChanged"]}
 {"@id":"RtlSetClientDynamicTimeZoneInformation","symbol_ids":["RtlSetClientDynamicTimeZoneInformation"]}
 {"@id":"RtlStringCbCopyW","symbol_ids":["RtlStringCbCopyW"]}
 {"@id":"StrChrIA","symbol_ids":["StrChrIA"]}

@@ -2,6 +2,7 @@
 {"@id":"?IsDosDrive@@YAHPEBG@Z","symbol_ids":["?IsDosDrive@@YAHPEBG@Z"]}
 {"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z","symbol_ids":["?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z","AppIntegrityExtensions::PerformPathConsistencyChecks"]}
 {"@id":"?StartsWith@String@Common@@SAHPEBG_K01@Z","symbol_ids":["?StartsWith@String@Common@@SAHPEBG_K01@Z"]}
+{"@id":"?TsonToJson@details@fc@@YAXPEBDW4__FC_Report_Kind@@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@Z","symbol_ids":["?TsonToJson@details@fc@@YAXPEBDW4__FC_Report_Kind@@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@Z"]}
 {"@id":"?WerpHeapCreate@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z","symbol_ids":["?WerpHeapCreate@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z"]}
 {"@id":"BasepGetVolumeGUIDFromNTName","symbol_ids":["BasepGetVolumeGUIDFromNTName"]}
 {"@id":"BasepMoveFileDelayed","symbol_ids":["BasepMoveFileDelayed"]}
