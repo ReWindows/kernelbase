@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":713844,"/size":160,"@id":"?PathCchRemoveBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285132,"/size":100,"@id":"?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452032,"/size":80,"@id":"BaseReadAppCompatDataForProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332896,"/size":80,"@id":"GetThreadInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70480,"/size":1228,"@id":"Internal_EnumSystemLocales"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92912,"/size":64,"@id":"IsDBCSLeadByte"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770708,"/size":156,"@id":"TelpCeipIsOptedInImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701748,"/size":160,"@id":"?PathCchRemoveBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230220,"/size":100,"@id":"?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449504,"/size":80,"@id":"BaseReadAppCompatDataForProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347264,"/size":80,"@id":"GetThreadInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69584,"/size":1228,"@id":"Internal_EnumSystemLocales"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91712,"/size":64,"@id":"IsDBCSLeadByte"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758596,"/size":156,"@id":"TelpCeipIsOptedInImpl"}

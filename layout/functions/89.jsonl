@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":266528,"/size":816,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247360,"/size":528,"@id":"?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703232,"/size":80,"@id":"BasepTpIoCleanupCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774352,"/size":48,"@id":"EnumResourceTypesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4896,"/size":212,"@id":"FoldStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642336,"/size":80,"@id":"IsCharSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130496,"/size":420,"@id":"LoadLibraryExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139460,"/size":604,"@id":"LocalBaseRegEnumKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444752,"/size":96,"@id":"QuirkIsEnabledForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204868,"/size":816,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194996,"/size":524,"@id":"?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691136,"/size":80,"@id":"BasepTpIoCleanupCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762240,"/size":48,"@id":"EnumResourceTypesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5856,"/size":212,"@id":"FoldStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630224,"/size":80,"@id":"IsCharSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129552,"/size":432,"@id":"LoadLibraryExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443840,"/size":96,"@id":"QuirkIsEnabledForPackage"}

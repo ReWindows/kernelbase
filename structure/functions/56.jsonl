@@ -5,7 +5,6 @@
 {"@id":"CharUpperBuffA","symbol_ids":["CharUpperBuffA"]}
 {"@id":"CreateDirectoryExW","symbol_ids":["CreateDirectoryExW"]}
 {"@id":"CreateEventW","symbol_ids":["CreateEventW"]}
-{"@id":"LocalBaseRegSetKeySecurity","symbol_ids":["LocalBaseRegSetKeySecurity"]}
 {"@id":"PurgeComm","symbol_ids":["PurgeComm"]}
 {"@id":"RegSetKeyValueA","symbol_ids":["RegSetKeyValueA"]}
 {"@id":"UTFCPInfo","symbol_ids":["UTFCPInfo"]}

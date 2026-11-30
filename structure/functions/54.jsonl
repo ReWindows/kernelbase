@@ -1,6 +1,7 @@
 {"@id":"?BuildFilename@StateLock@@SAJPEAXPEAPEAG@Z","symbol_ids":["?BuildFilename@StateLock@@SAJPEAXPEAPEAG@Z"]}
 {"@id":"?CopyOutA@@YAJPEAVShStrA@@PEADPEAK@Z","symbol_ids":["?CopyOutA@@YAJPEAVShStrA@@PEADPEAK@Z"]}
 {"@id":"AddAccessDeniedAce","symbol_ids":["AddAccessDeniedAce"]}
+{"@id":"BaseRegQueryInfoKeyOldInternal","symbol_ids":["BaseRegQueryInfoKeyOldInternal"]}
 {"@id":"CharLowerBuffA","symbol_ids":["CharLowerBuffA"]}
 {"@id":"CheckIfStateChangeNotificationExists","symbol_ids":["CheckIfStateChangeNotificationExists"]}
 {"@id":"CopyLocaleNames","symbol_ids":["CopyLocaleNames"]}
