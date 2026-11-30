@@ -3,6 +3,7 @@
 {"@id":"EnumDynamicTimeZoneInformation","symbol_ids":["EnumDynamicTimeZoneInformation"]}
 {"@id":"GetFileMUIInfo","symbol_ids":["GetFileMUIInfo"]}
 {"@id":"GetPriorityClass","symbol_ids":["GetPriorityClass"]}
+{"@id":"GetSecureSystemAppDataFolder","symbol_ids":["GetSecureSystemAppDataFolder"]}
 {"@id":"GetSpecificDynamicTimeZoneInformation","symbol_ids":["GetSpecificDynamicTimeZoneInformation"]}
 {"@id":"IsCharAlphaA","symbol_ids":["IsCharAlphaA"]}
 {"@id":"MsiLocateComponentA","symbol_ids":["MsiLocateComponentA"]}
