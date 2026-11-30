@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4784,"/size":480,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByVal@$03@@U2@U?$_tlgWrapperByVal@$01@@U3@U3@U?$_tlgWrapSz@G@@U2@U4@U4@U3@U?$_tlgWrapSz@D@@U6@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByVal@$03@@4AEBU?$_tlgWrapperByVal@$01@@55AEBU?$_tlgWrapSz@G@@4665AEBU?$_tlgWrapSz@D@@8@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1273844,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAGP6AXPEAG@Z$1?SysFreeString@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1273828,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAGP6AXPEAG@Z$1?SysFreeString@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1175716,"/size":268,"@id":"?TestCreate@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@W4TestProperties@@PEBDAEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1674256,"/size":32,"@id":"?WldpQueryPolicySettingEnabled2@@YAJPEBGPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1588128,"/size":192,"@id":"?write_minmax@json_writer@details@fc_tson@@UEAAJPEBD_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1588112,"/size":192,"@id":"?write_minmax@json_writer@details@fc_tson@@UEAAJPEBD_J1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1655776,"/size":12,"@id":"BuildImpersonateTrusteeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1658864,"/size":47,"@id":"D3D11On12CreateDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1099200,"/size":48,"@id":"DeleteAce"}
@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1661008,"/size":21,"@id":"GdipBitmapApplyEffect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1037704,"/size":216,"@id":"GetNLSVersionHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362256,"/size":848,"@id":"GetPackageFamilyNameFromToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1331668,"/size":76,"@id":"GetWsChangesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1331652,"/size":76,"@id":"GetWsChangesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1084544,"/size":144,"@id":"OpenStateExplicitForUserSidString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1331408,"/size":30,"@id":"PsspDefaultProcessHeapAllocRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1331392,"/size":30,"@id":"PsspDefaultProcessHeapAllocRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1648208,"/size":288,"@id":"QueryIgnoreLogicalMemoryDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541408,"/size":112,"@id":"StringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1674368,"/size":50,"@id":"WSAEnumNetworkEvents"}

@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":656316,"/size":108,"@id":"??$ReportFailure_HrMsg@$00@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295016,"/size":56,"@id":"??1AutoSysAppId@ProcessToken@ARI@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1564592,"/size":48,"@id":"??R?$__func@V<lambda_00863dc8cfaf620d27650c33f81bc808>@@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@__function@wistd@@UEAAXAEBUon_last_process_promotion_payload@fc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1564576,"/size":48,"@id":"??R?$__func@V<lambda_00863dc8cfaf620d27650c33f81bc808>@@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@__function@wistd@@UEAAXAEBUon_last_process_promotion_payload@fc@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65200,"/size":636,"@id":"?OpenTestKey@TipRegistryStorage@details@tip2@@AEAA?AVkey_cache@123@IU_GUID@@W4OpenMode@123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1583472,"/size":80,"@id":"?reset@?$shared_object@V?$ActivityData@VFeatureTuningTelemetry@details@fc@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1316200,"/size":468,"@id":"BasepGetPersistedRegistryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1583456,"/size":80,"@id":"?reset@?$shared_object@V?$ActivityData@VFeatureTuningTelemetry@details@fc@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1316184,"/size":468,"@id":"BasepGetPersistedRegistryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502392,"/size":240,"@id":"CreateTransientSpecificChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1686105,"/size":36,"@id":"CtrlRoutine$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1259232,"/size":112,"@id":"DsReadNgcKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1259216,"/size":112,"@id":"DsReadNgcKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1640780,"/size":20,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":995648,"/size":112,"@id":"FlushViewOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243776,"/size":3520,"@id":"GET_CP_HASH_NODE"}
@@ -21,6 +21,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1673136,"/size":18,"@id":"WerpGetStoreType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657056,"/size":88,"@id":"WilFailureWatcherUnsubscribe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474728,"/size":520,"@id":"_StrCmpNA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1242566,"/size":18,"@id":"__imp_load_AreThereVisibleLogoffScriptsInternalWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1242550,"/size":18,"@id":"__imp_load_AreThereVisibleLogoffScriptsInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1015744,"/size":72,"@id":"_initterm_e"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1677924,"/size":32,"@id":"`WerpCheckOkToRegister'::`1'::filt$0"}

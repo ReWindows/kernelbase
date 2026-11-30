@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1200068,"/size":768,"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAF@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1558912,"/size":316,"@id":"??$parse_type@I@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1558896,"/size":316,"@id":"??$parse_type@I@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1034956,"/size":64,"@id":"?Close@StateLock@@SAJPEAU_HSTATE_LOCK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182704,"/size":816,"@id":"?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650112,"/size":272,"@id":"AppContainerDeriveSidFromMoniker"}
@@ -18,7 +18,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1668896,"/size":32,"@id":"PathSeperateArgs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691944,"/size":264,"@id":"PerfpReadNotificationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1037360,"/size":128,"@id":"QueryProcessCycleTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1443440,"/size":160,"@id":"SetConsoleDisplayMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1443424,"/size":160,"@id":"SetConsoleDisplayMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1672544,"/size":16,"@id":"WdiGetEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1241444,"/size":18,"@id":"__imp_load_QuirkIsEnabled3Worker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1564768,"/size":15,"@id":"wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1241428,"/size":18,"@id":"__imp_load_QuirkIsEnabled3Worker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1564752,"/size":15,"@id":"wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::operator()"}

@@ -4,13 +4,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1657664,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643548,"/size":148,"@id":"?zInternalStart@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":809760,"/size":192,"@id":"AccessCheckByType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1591200,"/size":112,"@id":"AddAccessAllowedObjectAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1591184,"/size":112,"@id":"AddAccessAllowedObjectAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":949328,"/size":224,"@id":"GetProcessImageFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1641872,"/size":96,"@id":"IsProcessCritical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1685374,"/size":32,"@id":"OutputDebugStringW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1146448,"/size":16,"@id":"PackageFullNameFromId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1321296,"/size":112,"@id":"PathGetCharTypeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1296672,"/size":160,"@id":"QueryIoRingCapabilities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1321280,"/size":112,"@id":"PathGetCharTypeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1296656,"/size":160,"@id":"QueryIoRingCapabilities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1667456,"/size":16,"@id":"QueryUserConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":858688,"/size":544,"@id":"ReadDirectoryChangesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1668624,"/size":16,"@id":"SHWaitForSendMessageThread"}
@@ -19,5 +19,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1673264,"/size":15,"@id":"WerComGetAdminStores"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1149296,"/size":16,"@id":"WerSetFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1678460,"/size":27,"@id":"WerpUnregisterRuntimeExceptionModule$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1242512,"/size":18,"@id":"__imp_load_RefreshPolicyExInternalWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1236552,"/size":40,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1242496,"/size":18,"@id":"__imp_load_RefreshPolicyExInternalWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1236536,"/size":40,"@id":"__raise_securityfailure"}

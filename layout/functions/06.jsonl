@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":585824,"/size":956,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52452,"/size":124,"@id":"?GetSecureStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312204,"/size":1272,"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0AEAVStringBuffer@Common@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1405524,"/size":352,"@id":"?ProcessorArchitectureParseStringA@Common@@YAJPEBD_KPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1405508,"/size":352,"@id":"?ProcessorArchitectureParseStringA@Common@@YAJPEBD_KPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":775892,"/size":76,"@id":"?SaveCachedResults@ShutdownTestReporter@details@tip2@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437216,"/size":576,"@id":"?SetStr@ShStrW@@QEAAJPEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74644,"/size":52,"@id":"?reset@?$unique_ptr@$$BY0A@GU?$default_delete@$$BY0A@G@wistd@@@wistd@@QEAAX$$T@Z"}
@@ -13,8 +13,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1094128,"/size":216,"@id":"CreateFile2FromAppW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1679949,"/size":4418,"@id":"CreateProcessInternalW$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529088,"/size":96,"@id":"GetCalendar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1440768,"/size":16,"@id":"GetConsoleAliasesLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1234000,"/size":240,"@id":"GetConsoleInputExeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1440752,"/size":16,"@id":"GetConsoleAliasesLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1233984,"/size":240,"@id":"GetConsoleInputExeNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715344,"/size":524,"@id":"GetCutOverTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1648112,"/size":96,"@id":"GetNumaProximityNodeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":951776,"/size":48,"@id":"GetSystemDefaultLCID"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1467204,"/size":768,"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1467188,"/size":768,"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":788448,"/size":208,"@id":"?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667464,"/size":656,"@id":"?EnumeratePackageAliases@@YAJ_NIIIPEAXAEAI2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":980480,"/size":280,"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"}
@@ -14,8 +14,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1664400,"/size":33,"@id":"GetColorDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539088,"/size":272,"@id":"GetTimeFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":922208,"/size":400,"@id":"ImpersonateLoggedOnUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1260624,"/size":124,"@id":"IsCharUpperA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1296608,"/size":64,"@id":"IsIoRingOpSupported"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1260608,"/size":124,"@id":"IsCharUpperA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1296592,"/size":64,"@id":"IsIoRingOpSupported"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1092244,"/size":44,"@id":"IsValidCalendar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":924276,"/size":232,"@id":"MergeLNFixedVerInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1054544,"/size":16,"@id":"PathCchCanonicalize"}

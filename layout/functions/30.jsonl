@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1478876,"/size":1088,"@id":"??$ReportTestResult@$02$09@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1478860,"/size":1088,"@id":"??$ReportTestResult@$02$09@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1184604,"/size":108,"@id":"?AddString@?$MetadataBuilderBase@V?$vector@EV?$allocator@E@std@@@std@@@detail@tld@@IEAAXPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1367460,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_SuppressCorrectInboxPackageCheckForSystem@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1367444,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_SuppressCorrectInboxPackageCheckForSystem@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30112,"/size":910,"@id":"?GetPackagedDataForFile@PackagedCreateProcess@@SAJPEBGPEAX_NPEAVExtendedPackagedAppContext@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313488,"/size":2496,"@id":"?GetUserProfileFolderPath@UserProfile@Common@@YAJW4PROFILE_FOLDER_ID@12@PEBGAEAVStringBuffer@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463264,"/size":168,"@id":"?PathCchRemoveBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1388020,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_BestEffortRemoveExtensionProgIds@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1388004,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_BestEffortRemoveExtensionProgIds@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":767760,"/size":112,"@id":"?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1230240,"/size":40,"@id":"?release@unique_hmodule@ScopedDisableBrokering@FileAPIs@Win32@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1230224,"/size":40,"@id":"?release@unique_hmodule@ScopedDisableBrokering@FileAPIs@Win32@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1115712,"/size":96,"@id":"BaseReadAppCompatDataForProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1690517,"/size":86,"@id":"CopyFile2$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":767536,"/size":224,"@id":"GetThreadInformation"}
@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1669472,"/size":18,"@id":"PathFindExtensionA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1669632,"/size":31,"@id":"SHMessageBoxCheckW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1660480,"/size":25,"@id":"SelectStorageVolumeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1261652,"/size":236,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1261636,"/size":236,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

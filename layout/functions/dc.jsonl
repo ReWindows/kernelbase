@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1552208,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_ce6547426454ee43d95c3abfdec4c011>@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1553548,"/size":172,"@id":"??$FC_ReportConfig@AEAIAEAY0EA@DPEAD@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0EA@D$$QEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1552192,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_ce6547426454ee43d95c3abfdec4c011>@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1553532,"/size":172,"@id":"??$FC_ReportConfig@AEAIAEAY0EA@DPEAD@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0EA@D$$QEAPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1198212,"/size":768,"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAA@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9940,"/size":448,"@id":"??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U3@U1@U1@U2@U3@U3@U3@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@533455544@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1564944,"/size":184,"@id":"??R?$function@$$A6AXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@wistd@@@Z@wistd@@QEBAXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1564928,"/size":184,"@id":"??R?$function@$$A6AXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@wistd@@@Z@wistd@@QEBAXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1136784,"/size":244,"@id":"?Get@Activation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664080,"/size":444,"@id":"?GetIsPackageStageInPlaceFromSRCache@AppIntegrityExtensions@@CAJPEBGPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133304,"/size":176,"@id":"?LogApiSetError@Logging@@SAJPEBGJ@Z"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":82716,"/size":80,"@id":"?RtlAllocateFastFailOnErr@details_abi@tip2@@YAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25632,"/size":550,"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1079844,"/size":188,"@id":"?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1549104,"/size":504,"@id":"?_report_prev_results_and_delete_tree@TipRegistryAggregateResultsStorage@details@tip2@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1549088,"/size":504,"@id":"?_report_prev_results_and_delete_tree@TipRegistryAggregateResultsStorage@details@tip2@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":989304,"/size":232,"@id":"BaseInitializeFiberContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1044800,"/size":172,"@id":"BasepCsrCaptureSxsMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1691544,"/size":62,"@id":"EnumSystemFirmwareTables$fin$0"}

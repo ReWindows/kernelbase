@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1552320,"/size":84,"@id":"?<lambda_invoker_cdecl>@<lambda_fba3345bce85dc38c59527ce4dfd0753>@@CA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1449220,"/size":1672,"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAD@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1552304,"/size":84,"@id":"?<lambda_invoker_cdecl>@<lambda_fba3345bce85dc38c59527ce4dfd0753>@@CA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1449204,"/size":1672,"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAD@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1184968,"/size":56,"@id":"??$_Deallocate@$0BA@$0A@@std@@YAXPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1185376,"/size":96,"@id":"??1?$Event@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433424,"/size":396,"@id":"?BuildDosPath@@YAJPEAU_UrlParts@@PEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88484,"/size":436,"@id":"?ContextToObject@User_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1541920,"/size":124,"@id":"?EnableCallback@Provider@tld@@CAXPEBU_GUID@@KE_K1PEAU_EVENT_FILTER_DESCRIPTOR@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1541904,"/size":124,"@id":"?EnableCallback@Provider@tld@@CAXPEBU_GUID@@KE_K1PEAU_EVENT_FILTER_DESCRIPTOR@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80076,"/size":40,"@id":"?GetHeap@ReservedForLocalUse@@YAPEAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64960,"/size":240,"@id":"?ReadProps@TipRegistryStorage@details@tip2@@QEAA_NIU_GUID@@AEAUStoredProps@23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442432,"/size":112,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":923264,"/size":176,"@id":"GetFileVersionInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1030016,"/size":160,"@id":"RegisterWaitForSingleObjectEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1630288,"/size":16,"@id":"SetCommBreak"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1246840,"/size":32,"@id":"_DllMainCRTStartupForGS2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1247760,"/size":32,"@id":"api_ms_win_core_psm_tc_l1_1_0_PsmApplyTaskCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1246824,"/size":32,"@id":"_DllMainCRTStartupForGS2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1247744,"/size":32,"@id":"api_ms_win_core_psm_tc_l1_1_0_PsmApplyTaskCompletion"}

@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1000708,"/size":28,"@id":"??1RegistryKey@Common@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134024,"/size":280,"@id":"?AppendPathSegment@PathHelpers@Common@@SAJPEAVStringBuffer@2@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1042520,"/size":128,"@id":"?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1408000,"/size":144,"@id":"AppXLookupDisplayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1592112,"/size":288,"@id":"CveEventWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1407984,"/size":144,"@id":"AppXLookupDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1592096,"/size":288,"@id":"CveEventWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1640800,"/size":48,"@id":"Feature_EnableRunningHostedAppsWithAEA__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1365884,"/size":620,"@id":"GetBestMatchPackageFullNameAndStatusFallbackForInboxPackageScenario"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1365868,"/size":620,"@id":"GetBestMatchPackageFullNameAndStatusFallbackForInboxPackageScenario"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1662672,"/size":18,"@id":"GetBrowserElevationBrokerData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1646272,"/size":128,"@id":"GetDiskSpaceInformationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537452,"/size":188,"@id":"NormalizeWrapper"}
@@ -18,5 +18,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":916256,"/size":64,"@id":"StrChrNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255616,"/size":32,"@id":"WaitForMultipleObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228928,"/size":352,"@id":"WaitForSingleObjectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1239894,"/size":18,"@id":"__imp_load_BaseCleanupAppcompatCacheSupportWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1241759,"/size":18,"@id":"__imp_load_DeactivateActCtxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1239878,"/size":18,"@id":"__imp_load_BaseCleanupAppcompatCacheSupportWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1241743,"/size":18,"@id":"__imp_load_DeactivateActCtxWorker"}

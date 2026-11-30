@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1652332,"/size":168,"@id":"BasepGetComputerNameExWRtlAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1690097,"/size":159,"@id":"CreateHardLinkW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1085936,"/size":112,"@id":"FindNextChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1439712,"/size":64,"@id":"GetConsoleAliasA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1439696,"/size":64,"@id":"GetConsoleAliasA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1645104,"/size":168,"@id":"GetDeveloperDriveEnablementState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":986496,"/size":48,"@id":"InitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":966560,"/size":160,"@id":"MakeAbsoluteSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1241251,"/size":139,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1241235,"/size":139,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1684844,"/size":32,"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1248096,"/size":32,"@id":"api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1237889,"/size":31,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1248080,"/size":32,"@id":"api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1237873,"/size":31,"@id":"memset"}
