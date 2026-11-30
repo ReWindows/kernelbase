@@ -11,12 +11,12 @@ pub struct VTableSlot { pub table_rva: u32, pub slot: u32, pub byte_offset: u32,
 
 pub static VTABLES: &[VTableInfo] = &[
     VTableInfo { name: "const wil::details::ThreadFailureCallbackFn<class <lambda_a7e2ac7161271bb339dcb3b223e76553> >::`vftable'", rva: 0x106F90, first_slot: 0, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const Common::StringBufferBuilder::`vftable'", rva: 0x147CE0, first_slot: 1, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const Common::StringBufferBuilder::`vftable'", rva: 0x147D00, first_slot: 1, slot_count: 1, confidence: "likely" },
 ];
 
 pub static VTABLE_SLOTS: &[VTableSlot] = &[
-    VTableSlot { table_rva: 0x106F90, slot: 0, byte_offset: 0, target_rva: 0xB6FD0, target_id: Some("?NotifyFailure@?$ThreadFailureCallbackFn@V<lambda_a7e2ac7161271bb339dcb3b223e76553>@@@details@wil@@UEAA_NAEBUFailureInfo@3@@Z"), target_name: Some("public: virtual bool __cdecl wil::details::ThreadFailureCallbackFn<class <lambda_a7e2ac7161271bb339dcb3b223e76553> >::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x147CE0, slot: 0, byte_offset: 0, target_rva: 0x22520, target_id: Some("?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl Common::StringBufferBuilder::SetLength(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x106F90, slot: 0, byte_offset: 0, target_rva: 0xB6A90, target_id: Some("?NotifyFailure@?$ThreadFailureCallbackFn@V<lambda_a7e2ac7161271bb339dcb3b223e76553>@@@details@wil@@UEAA_NAEBUFailureInfo@3@@Z"), target_name: Some("public: virtual bool __cdecl wil::details::ThreadFailureCallbackFn<class <lambda_a7e2ac7161271bb339dcb3b223e76553> >::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x147D00, slot: 0, byte_offset: 0, target_rva: 0x22520, target_id: Some("?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl Common::StringBufferBuilder::SetLength(unsigned long)"), ambiguous: false, this_adjustment: None },
 ];
 
 /// Reads a raw function pointer from an object's primary vftable.
