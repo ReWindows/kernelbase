@@ -4,6 +4,7 @@
 {"@id":"?RemoveTrafficSelectors@@YAK_K0@Z","symbol_ids":["?RemoveTrafficSelectors@@YAK_K0@Z"]}
 {"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCatW@@YAJPEAG_KPEBG@Z","StringCchCatW"]}
 {"@id":"?TpmCreateHealthAttestationClaim@@YAJ_KKPEAEPEAK1PEAGPEAI@Z","symbol_ids":["?TpmCreateHealthAttestationClaim@@YAJ_KKPEAEPEAK1PEAGPEAI@Z","?TpmCreateHealthStatusClaim@@YAJ_KKPEAEPEAK1PEAGPEAI@Z"]}
+{"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z","symbol_ids":["?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"]}
 {"@id":"AcquireCredentialsHandleA","symbol_ids":["AcquireCredentialsHandleA"]}
 {"@id":"AppxOnSecurityProblem","symbol_ids":["AppxOnSecurityProblem","ClearAutoSuggestForForms","IEWSCrawl","IEWSSetEnabledProviders","`anonymous namespace'::IsoFreeMessageBuffer","`anonymous namespace'::IsoFreeSharedMemory","`anonymous namespace'::IsoRemoveArtifact","`anonymous namespace'::IsoUnlockArtifact","`anonymous namespace'::LCIE2IsComponentSharedFlagValueSet_FromComponentThread","`anonymous namespace'::LCIEIsComponentSharedFlagValueSet_FromComponentThread"]}
 {"@id":"CGMIsAdministrator","symbol_ids":["CGMIsAdministrator","ComPlusPartitionsEnabled","ComPlusRemoteAccessEnabled"]}

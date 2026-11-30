@@ -5,6 +5,7 @@
 {"@id":"?IsAppContainerToken@AppContainerRegistration@@CAJPEAXPEAH@Z","symbol_ids":["?IsAppContainerToken@AppContainerRegistration@@CAJPEAXPEAH@Z","AppContainerRegistration::IsAppContainerToken"]}
 {"@id":"?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@@Z","symbol_ids":["?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@@Z","Logging::LogEvent"]}
 {"@id":"?Log_IfFailedMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ","symbol_ids":["?Log_IfFailedMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"]}
+{"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@PEAX@2@@Z","symbol_ids":["?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@PEAX@2@@Z","?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@2@@Z"]}
 {"@id":"ASN1char32string_cmp","symbol_ids":["ASN1char32string_cmp"]}
 {"@id":"AppXGetOSMinVersion","symbol_ids":["AppXGetOSMinVersion"]}

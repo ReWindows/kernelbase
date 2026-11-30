@@ -4,6 +4,7 @@
 {"@id":"?NcaGetConfig@@YAKPEAXW4NCA_CONFIG_@@0PEAK@Z","symbol_ids":["?NcaGetConfig@@YAKPEAXW4NCA_CONFIG_@@0PEAK@Z"]}
 {"@id":"?RtlAllocateFastFailOnErr@details_abi@tip@@YAPEAX_K@Z","symbol_ids":["?RtlAllocateFastFailOnErr@details_abi@tip@@YAPEAX_K@Z","tip::details_abi::RtlAllocateFastFailOnErr"]}
 {"@id":"?_Change_array@?$vector@EU?$allocator@E@details_abi@tip@@@std@@AEAAXQEAE_K1@Z","symbol_ids":["?_Change_array@?$vector@EU?$allocator@E@details_abi@tip@@@std@@AEAAXQEAE_K1@Z"]}
+{"@id":"?wil_details_RecordFeatureUsageCallback@@YAXIIIPEBD@Z","symbol_ids":["?wil_details_RecordFeatureUsageCallback@@YAXIIIPEBD@Z"]}
 {"@id":"AccountsMgmtEnumAccounts","symbol_ids":["AccountsMgmtEnumAccounts"]}
 {"@id":"BaseDllMapResourceIdA$fin$0","symbol_ids":["BaseDllMapResourceIdA$fin$0"]}
 {"@id":"CACreateLocalAutoEnrollmentObject","symbol_ids":["CACreateLocalAutoEnrollmentObject"]}

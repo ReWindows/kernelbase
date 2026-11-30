@@ -1,4 +1,5 @@
 {"@id":"?CDPCreateActivityStoreInfoWatcherForUser@@YAJ_KPEAPEAPEAX@Z","symbol_ids":["?CDPCreateActivityStoreInfoWatcherForUser@@YAJ_KPEAPEAPEAX@Z","?CDPCreateAllDevicesQueryForUser@@YAJ_KPEAPEAPEAX@Z","?CDPCreateAppRegistrationManagerForUser@@YAJ_KPEAPEAPEAX@Z","?CDPCreateDeviceQueryForUser@@YAJ_KPEAPEAPEAX@Z","?CDPCreateUserServiceNotificationClientForUser@@YAJ_KPEAPEAPEAX@Z","?CDPGetActivityStoreForUser@@YAJ_KPEAPEAPEAX@Z","?CDPGetUserActivitySettingsForUser@@YAJ_KPEAPEAPEAX@Z"]}
+{"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z","symbol_ids":["?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"]}
 {"@id":"?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0I@Z","symbol_ids":["?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0I@Z","ARI::ProcessPackageGraphEntry::Insert"]}
 {"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z","symbol_ids":["?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"]}
 {"@id":"BaseDllFormatMessage","symbol_ids":["BaseDllFormatMessage"]}

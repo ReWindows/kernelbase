@@ -44,6 +44,7 @@
 {"@id":"SampCreateAliasInDomain","symbol_ids":["SampCreateAliasInDomain","SampCreateGroupInDomain"]}
 {"@id":"SampIsDomainHosted","symbol_ids":["SampIsDomainHosted"]}
 {"@id":"SetSoftwareUpdateAdvertisementState","symbol_ids":["SetSoftwareUpdateAdvertisementState"]}
+{"@id":"SubscribeFeatureUsageFlush","symbol_ids":["SubscribeFeatureUsageFlush"]}
 {"@id":"TabbedTextOutW","symbol_ids":["TabbedTextOutW"]}
 {"@id":"WFDGetDefaultGroupProfileInt","symbol_ids":["WFDGetDefaultGroupProfileInt"]}
 {"@id":"WFDLowPrivQueryPropertyInt","symbol_ids":["WFDLowPrivQueryPropertyInt","WFDQueryPropertyInt"]}

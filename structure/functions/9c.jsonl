@@ -1,3 +1,4 @@
+{"@id":"??$invoke@P6AXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@ZAEAPEAU1@@wistd@@YAX$$QEAP6AXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@ZAEAPEAU1@@Z","symbol_ids":["??$invoke@P6AXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@ZAEAPEAU1@@wistd@@YAX$$QEAP6AXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@ZAEAPEAU1@@Z"]}
 {"@id":"??1Container@WalkStructuredState@@QEAA@XZ","symbol_ids":["??1Container@WalkStructuredState@@QEAA@XZ"]}
 {"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","symbol_ids":["??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","std::_Tree_unchecked_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<_GUID const ,tip::details::StoredTestData> > >,std::_Iterator_base0>::operator++"]}
 {"@id":"?DirectoryExists@Common@@YAJPEBGPEA_N@Z","symbol_ids":["?DirectoryExists@Common@@YAJPEBGPEA_N@Z"]}
@@ -5,6 +6,7 @@
 {"@id":"?HvsiPolicyManager_GetHvsiPolicy@@YAJW4HvsiPolicyEnum@@PEAH@Z","symbol_ids":["?HvsiPolicyManager_GetHvsiPolicy@@YAJW4HvsiPolicyEnum@@PEAH@Z"]}
 {"@id":"?Open@Package_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?Open@Package_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","StateRepository::Cache::Entity::Package_NoThrow::Open"]}
 {"@id":"?RemoveStateNameFromList@StateChangeNotification@@CAJPEAVStateSpace@@@Z","symbol_ids":["?RemoveStateNameFromList@StateChangeNotification@@CAJPEAVStateSpace@@@Z"]}
+{"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?_FailFast_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_FailFast_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"AuthzReportSecurityEventFromParams","symbol_ids":["AuthzReportSecurityEventFromParams"]}
 {"@id":"BasepBuildNameFromComponentsW","symbol_ids":["BasepBuildNameFromComponentsW"]}

@@ -1,7 +1,9 @@
+{"@id":"??$invoke@P6AXPEAX@ZAEAPEAX@wistd@@YAX$$QEAP6AXPEAX@ZAEAPEAX@Z","symbol_ids":["??$invoke@P6AXPEAX@ZAEAPEAX@wistd@@YAX$$QEAP6AXPEAX@ZAEAPEAX@Z"]}
 {"@id":"?CDPGetActivityStoreForStoreInfoAndUser@@YAJPEAPEAX_KPEAPEAPEAX@Z","symbol_ids":["?CDPGetActivityStoreForStoreInfoAndUser@@YAJPEAPEAX_KPEAPEAPEAX@Z"]}
 {"@id":"?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z","symbol_ids":["?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z"]}
 {"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z","symbol_ids":["?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"]}
 {"@id":"?FormatTagFromWfx@@YAGPEBUtWAVEFORMATEX@@@Z","symbol_ids":["?FormatTagFromWfx@@YAGPEBUtWAVEFORMATEX@@@Z"]}
+{"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z","symbol_ids":["?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"]}
 {"@id":"?TpmGatherTpmData@@YAXPEAG@Z","symbol_ids":["?TpmGatherTpmData@@YAXPEAG@Z","ASN1ztchar16string_free","mySysFreeString"]}
 {"@id":"?feclient_EfsClientGetEncryptedFileVersion@@YAKPEBGPEAK1@Z","symbol_ids":["?feclient_EfsClientGetEncryptedFileVersion@@YAKPEBGPEAK1@Z"]}
 {"@id":"ASN1BEREncExplicitTag","symbol_ids":["ASN1BEREncExplicitTag"]}
@@ -66,3 +68,4 @@
 {"@id":"WerpAddAppCompatData","symbol_ids":["WerpAddAppCompatData"]}
 {"@id":"WinBioEnrollCommit","symbol_ids":["WinBioEnrollCommit"]}
 {"@id":"WsMarkHeaderAsUnderstood","symbol_ids":["WsMarkHeaderAsUnderstood"]}
+{"@id":"wil_HasFeatureVariantTestState","symbol_ids":["wil_HasFeatureVariantTestState"]}

@@ -1,6 +1,7 @@
 {"@id":"<lambda_fb90f7735ed610e185a14d6d04416b95>::operator()","symbol_ids":["<lambda_fb90f7735ed610e185a14d6d04416b95>::operator()"]}
 {"@id":"?GetAppContainerSid@SidHelper@Common@@SAJPEAXPEAW4_APPCONTAINER_SID_TYPE@@K0@Z","symbol_ids":["?GetAppContainerSid@SidHelper@Common@@SAJPEAXPEAW4_APPCONTAINER_SID_TYPE@@K0@Z","Common::SidHelper::GetAppContainerSid"]}
 {"@id":"?InternalForkingSupport_ShouldUseEdge@@YA?B_NXZ","symbol_ids":["?InternalForkingSupport_ShouldUseEdge@@YA?B_NXZ"]}
+{"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z","symbol_ids":["?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"]}
 {"@id":"?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z","symbol_ids":["?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z"]}
 {"@id":"BaseFiberStart$filt$0","symbol_ids":["BaseFiberStart$filt$0"]}
 {"@id":"BrGetBrokeredAppState","symbol_ids":["BrGetBrokeredAppState"]}

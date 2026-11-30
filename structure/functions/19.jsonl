@@ -54,6 +54,7 @@
 {"@id":"PdhGetRawCounterValue","symbol_ids":["PdhGetRawCounterValue"]}
 {"@id":"PowerEnumerate","symbol_ids":["PowerEnumerate"]}
 {"@id":"PremultiplyAlphaChannel","symbol_ids":["PremultiplyAlphaChannel"]}
+{"@id":"RecordFeatureUsage2","symbol_ids":["RecordFeatureUsage2"]}
 {"@id":"SHCreateDirectoryExA","symbol_ids":["SHCreateDirectoryExA"]}
 {"@id":"SHRegSetValue","symbol_ids":["SHRegSetValue"]}
 {"@id":"SHStringFromGUIDA","symbol_ids":["SHStringFromGUIDA"]}

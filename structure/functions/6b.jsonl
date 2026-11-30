@@ -47,6 +47,7 @@
 {"@id":"PersistentRegPathSetDWORD","symbol_ids":["PersistentRegPathSetDWORD"]}
 {"@id":"PowerApplySettingChanges","symbol_ids":["PowerApplySettingChanges"]}
 {"@id":"PsspDefaultProcessHeapAllocRoutine","symbol_ids":["PsspDefaultProcessHeapAllocRoutine"]}
+{"@id":"QueryIgnoreLogicalMemoryDevices","symbol_ids":["QueryIgnoreLogicalMemoryDevices"]}
 {"@id":"SHQueryInfoKeyW","symbol_ids":["SHQueryInfoKeyW"]}
 {"@id":"SLInstallProofOfPurchaseEx","symbol_ids":["SLInstallProofOfPurchaseEx"]}
 {"@id":"SampAddSameDomainMemberToGlobalOrUniversalGroup","symbol_ids":["SampAddSameDomainMemberToGlobalOrUniversalGroup"]}
