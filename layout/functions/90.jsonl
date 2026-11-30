@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84376,"/size":84,"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844404,"/size":364,"@id":"?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226288,"/size":208,"@id":"BaseFormatObjectAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465264,"/size":176,"@id":"GetCurrentPackageApplicationResourcesContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464096,"/size":464,"@id":"GetDiskFreeSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470080,"/size":208,"@id":"GetPackageFullNameFromToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838880,"/size":192,"@id":"GetPackageSecurityProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844388,"/size":364,"@id":"?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227280,"/size":208,"@id":"BaseFormatObjectAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466256,"/size":176,"@id":"GetCurrentPackageApplicationResourcesContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465088,"/size":464,"@id":"GetDiskFreeSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471072,"/size":208,"@id":"GetPackageFullNameFromToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838864,"/size":192,"@id":"GetPackageSecurityProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85888,"/size":56,"@id":"InitOnceBeginInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138480,"/size":544,"@id":"OpenSortingKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523248,"/size":19,"@id":"PropVariantChangeType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411424,"/size":96,"@id":"SetThreadPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703264,"/size":720,"@id":"VerpQueryValue16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843624,"/size":52,"@id":"`anonymous namespace'::Remover::Report"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524208,"/size":19,"@id":"PropVariantChangeType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412416,"/size":96,"@id":"SetThreadPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703312,"/size":720,"@id":"VerpQueryValue16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843608,"/size":52,"@id":"`anonymous namespace'::Remover::Report"}
