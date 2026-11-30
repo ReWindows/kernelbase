@@ -3,7 +3,7 @@
 {"/rva":3174704,"/size":0,"/vaddr":6445625648,"@id":"??_C@_08LFIJLPOM@Register@"}
 {"/rva":2822552,"/size":0,"/vaddr":6445273496,"@id":"??_C@_08NBNBCJCI@IsWvdSku@"}
 {"/rva":2633640,"/size":0,"/vaddr":6445084584,"@id":"??_C@_09GLMDCHOP@SQLCancel@"}
-{"/rva":2604544,"/size":0,"/vaddr":6445055488,"@id":"??_C@_0BA@DBJBLLMH@EngFindResource@"}
+{"/rva":2604576,"/size":0,"/vaddr":6445055520,"@id":"??_C@_0BA@DBJBLLMH@EngFindResource@"}
 {"/rva":2629400,"/size":0,"/vaddr":6445080344,"@id":"??_C@_0BA@EKCDOMK@GetComboBoxInfo@"}
 {"/rva":3024872,"/size":0,"/vaddr":6445475816,"@id":"??_C@_0BA@KEGHFGIH@ShellExecuteExA@"}
 {"/rva":2961088,"/size":0,"/vaddr":6445412032,"@id":"??_C@_0BA@POGMPGLC@CLSIDFromProgID@"}
@@ -104,7 +104,7 @@
 {"/procedure_size":7,"/rva":1436928,"/size":7,"/vaddr":6443887872,"@id":"DwmpAddSharedProjectedShadowCaster"}
 {"/rva":1439184,"/size":48,"/vaddr":6443890128,"@id":"EdpDllGetLockSessionWrappedKey"}
 {"/rva":628464,"/size":16,"/vaddr":6443079408,"@id":"EdpUtilGetEnterpriseContextByWindowHandle"}
-{"/rva":3310063,"/size":0,"/vaddr":6445761007,"@id":"ExitThread"}
+{"/rva":3310079,"/size":0,"/vaddr":6445761023,"@id":"ExitThread"}
 {"/rva":1448288,"/size":48,"/vaddr":6443899232,"@id":"FaxEnableRoutingMethodA"}
 {"/rva":1451840,"/size":48,"/vaddr":6443902784,"@id":"FaxRegisterForServerEvents"}
 {"/rva":809872,"/size":16,"/vaddr":6443260816,"@id":"FveSetupTpmCallback"}
@@ -152,7 +152,7 @@
 {"/procedure_size":29,"/rva":1497936,"/size":29,"/vaddr":6443948880,"@id":"SetupDiCallClassInstaller"}
 {"/procedure_size":40,"/rva":1515120,"/size":40,"/vaddr":6443966064,"@id":"SqmReadSharedUserId"}
 {"/rva":1033744,"/size":32,"/vaddr":6443484688,"@id":"StrCpyNW#1"}
-{"/rva":3340028,"/size":0,"/vaddr":6445790972,"@id":"SubmitThreadpoolWork"}
+{"/rva":3340044,"/size":0,"/vaddr":6445790988,"@id":"SubmitThreadpoolWork"}
 {"/procedure_size":7,"/rva":689008,"/size":7,"/vaddr":6443139952,"@id":"UiaNodeFromHandle"}
 {"/rva":1543232,"/size":48,"/vaddr":6443994176,"@id":"VbsIsRecommended"}
 {"/procedure_size":18,"/rva":1546352,"/size":18,"/vaddr":6443997296,"@id":"WerUIStart"}

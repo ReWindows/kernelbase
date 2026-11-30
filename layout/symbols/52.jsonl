@@ -11,7 +11,7 @@
 {"/rva":2551136,"/size":0,"/vaddr":6445002080,"@id":"??_C@_0BB@JJAPCCAB@ShellMessageBoxW@"}
 {"/rva":2580936,"/size":0,"/vaddr":6445031880,"@id":"??_C@_0BB@NGDMOBJ@EvictClusterNode@"}
 {"/rva":2859624,"/size":0,"/vaddr":6445310568,"@id":"??_C@_0BB@OMFFCLDG@FilterGetMessage@"}
-{"/rva":2606584,"/size":0,"/vaddr":6445057528,"@id":"??_C@_0BC@CPLCIHEA@GdiValidateHandle@"}
+{"/rva":2606616,"/size":0,"/vaddr":6445057560,"@id":"??_C@_0BC@CPLCIHEA@GdiValidateHandle@"}
 {"/rva":2843488,"/size":0,"/vaddr":6445294432,"@id":"??_C@_0BC@GFKGFICN@DxcCreateInstance@"}
 {"/rva":2634560,"/size":0,"/vaddr":6445085504,"@id":"??_C@_0BD@CMALGFLG@MonikerLoadTypeLib@"}
 {"/rva":3049600,"/size":0,"/vaddr":6445500544,"@id":"??_C@_0BD@DCJPAIEM@PdcPortSendMessage@"}
@@ -34,7 +34,7 @@
 {"/rva":2521680,"/size":0,"/vaddr":6444972624,"@id":"??_C@_0BI@DAHONJGJ@PcwReadNotificationData@"}
 {"/rva":2920640,"/size":0,"/vaddr":6445371584,"@id":"??_C@_0BI@LANMHDPN@NdisQueryPhysicalMedium@"}
 {"/rva":2901736,"/size":0,"/vaddr":6445352680,"@id":"??_C@_0BI@MMJIGNHL@KerbKdcReplyContainsTgt@"}
-{"/rva":2603896,"/size":0,"/vaddr":6445054840,"@id":"??_C@_0BI@NFGBMCOP@CreateFontIndirectWImpl@"}
+{"/rva":2603928,"/size":0,"/vaddr":6445054872,"@id":"??_C@_0BI@NFGBMCOP@CreateFontIndirectWImpl@"}
 {"/rva":3095648,"/size":0,"/vaddr":6445546592,"@id":"??_C@_0BJ@OGNPAPMI@UnlockUrlCacheEntryFileA@"}
 {"/rva":3078144,"/size":0,"/vaddr":6445529088,"@id":"??_C@_0BK@NBCJHGCH@WcmDeleteProxyInformation@"}
 {"/rva":3006816,"/size":0,"/vaddr":6445457760,"@id":"??_C@_0BK@PCBAMOOA@SamIUpdateLogonStatistics@"}
@@ -301,5 +301,5 @@
 {"/rva":2037136,"/size":0,"/vaddr":6444488080,"@id":"iMeasure"}
 {"/rva":705408,"/size":16,"/vaddr":6443156352,"@id":"sqlite3_result_null"}
 {"/procedure_size":7,"/rva":702928,"/size":7,"/vaddr":6443153872,"@id":"waveInClose"}
-{"/rva":3280784,"/size":0,"/vaddr":6445731728,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-2_NULL_THUNK_DATA_DLB"}
-{"/rva":3273168,"/size":0,"/vaddr":6445724112,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3280800,"/size":0,"/vaddr":6445731744,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-2_NULL_THUNK_DATA_DLB"}
+{"/rva":3273184,"/size":0,"/vaddr":6445724128,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -17,7 +17,7 @@
 {"/rva":2779280,"/size":0,"/vaddr":6445230224,"@id":"??_C@_0BC@NMGLNOGH@BCryptGetProperty@"}
 {"/rva":2946832,"/size":0,"/vaddr":6445397776,"@id":"??_C@_0BC@OCFOGFIO@DsaDisableUpdates@"}
 {"/rva":2821280,"/size":0,"/vaddr":6445272224,"@id":"??_C@_0BC@PACKHBEM@DismRemovePackage@"}
-{"/rva":2601240,"/size":0,"/vaddr":6445052184,"@id":"??_C@_0BC@PHCGBBMP@NtGdiUnmapMemFont@"}
+{"/rva":2601272,"/size":0,"/vaddr":6445052216,"@id":"??_C@_0BC@PHCGBBMP@NtGdiUnmapMemFont@"}
 {"/rva":2921472,"/size":0,"/vaddr":6445372416,"@id":"??_C@_0BD@BGGNAHMK@DeInitializeTimers@"}
 {"/rva":2501040,"/size":0,"/vaddr":6444951984,"@id":"??_C@_0BD@DGJKJADP@GetPackageProperty@"}
 {"/rva":3040288,"/size":0,"/vaddr":6445491232,"@id":"??_C@_0BD@FIMJPJGA@TetheringIsAllowed@"}
@@ -30,7 +30,7 @@
 {"/rva":2769232,"/size":0,"/vaddr":6445220176,"@id":"??_C@_0BE@FBMFLIJD@IsSystemInAuditBoot@"}
 {"/rva":3118128,"/size":0,"/vaddr":6445569072,"@id":"??_C@_0BE@FPFJBPFA@WinStationConnectEx@"}
 {"/rva":2548152,"/size":0,"/vaddr":6444999096,"@id":"??_C@_0BE@HIOGHHCF@LsaLookupFreeMemory@"}
-{"/rva":2602824,"/size":0,"/vaddr":6445053768,"@id":"??_C@_0BF@BBFHJGDK@SetVirtualResolution@"}
+{"/rva":2602856,"/size":0,"/vaddr":6445053800,"@id":"??_C@_0BF@BBFHJGDK@SetVirtualResolution@"}
 {"/rva":2946464,"/size":0,"/vaddr":6445397408,"@id":"??_C@_0BF@BNDHNBPN@ImpersonateAnyClient@"}
 {"/rva":2885808,"/size":0,"/vaddr":6445336752,"@id":"??_C@_0BF@CKFEJBM@HidD_SetOutputReport@"}
 {"/rva":2978336,"/size":0,"/vaddr":6445429280,"@id":"??_C@_0BF@HBLPFHAP@PropVariantToBoolean@"}
@@ -62,7 +62,7 @@
 {"/rva":2670248,"/size":0,"/vaddr":6445121192,"@id":"??_C@_0BK@NKBKKHIO@XblaIsPass3UpdateComplete@"}
 {"/rva":2589496,"/size":0,"/vaddr":6445040440,"@id":"??_C@_0BL@GLFHLPGN@IsGraphicsExclusiveProcess@"}
 {"/rva":2917072,"/size":0,"/vaddr":6445368016,"@id":"??_C@_0BL@KHGJBFIH@MFCreateMediaBufferWrapper@"}
-{"/rva":2596080,"/size":0,"/vaddr":6445047024,"@id":"??_C@_0BM@EDGKBJDF@NtGdiDvpReleaseNotification@"}
+{"/rva":2596112,"/size":0,"/vaddr":6445047056,"@id":"??_C@_0BM@EDGKBJDF@NtGdiDvpReleaseNotification@"}
 {"/rva":3060256,"/size":0,"/vaddr":6445511200,"@id":"??_C@_0BM@IALPMPLJ@GetThreadDpiHostingBehavior@"}
 {"/rva":3021760,"/size":0,"/vaddr":6445472704,"@id":"??_C@_0BM@KMNALHMB@SetupDiGetDeviceInstanceIdW@"}
 {"/rva":2784984,"/size":0,"/vaddr":6445235928,"@id":"??_C@_0BM@LFHNNLHL@CDPCreateDedupedDeviceQuery@"}
@@ -84,7 +84,7 @@
 {"/rva":3122864,"/size":0,"/vaddr":6445573808,"@id":"??_C@_0CJ@FIAGAACG@WlanInternalGetNetworkBssListWi@"}
 {"/rva":2657328,"/size":0,"/vaddr":6445108272,"@id":"??_C@_0CJ@GOANJBFI@SHELL32_IconCache_ExpandEnvAndS@"}
 {"/rva":2617560,"/size":0,"/vaddr":6445068504,"@id":"??_C@_0CJ@LODMPGGP@HcnUnregisterGuestNetworkServic@"}
-{"/rva":3198048,"/size":0,"/vaddr":6445648992,"@id":"??_C@_0CK@BIELIPLJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
+{"/rva":3198064,"/size":0,"/vaddr":6445649008,"@id":"??_C@_0CK@BIELIPLJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
 {"/rva":2908200,"/size":0,"/vaddr":6445359144,"@id":"??_C@_0CK@DEIGEIMH@LuiRegisterForEnterpriseEsimNot@"}
 {"/rva":2719904,"/size":0,"/vaddr":6445170848,"@id":"??_C@_0CM@FLLCJCFO@ext?9ms?9win?9provisioning?9platfor@"}
 {"/rva":2750608,"/size":0,"/vaddr":6445201552,"@id":"??_C@_0CM@HPPABEEI@api?9ms?9win?9security?9base?9privat@"}
@@ -92,9 +92,9 @@
 {"/rva":2751240,"/size":0,"/vaddr":6445202184,"@id":"??_C@_0CO@NNPKNBMI@api?9ms?9win?9rtcore?9ntuser?9wmpoin@"}
 {"/rva":2721472,"/size":0,"/vaddr":6445172416,"@id":"??_C@_0DA@OFBGCPJB@ext?9ms?9win?9ntuser?9windowstation@"}
 {"/rva":2571616,"/size":0,"/vaddr":6445022560,"@id":"??_C@_0EB@CJCBOMBL@AudioPolicyManagerExtension_IsC@"}
-{"/rva":3186784,"/size":0,"/vaddr":6445637728,"@id":"??_C@_0HE@GHDEGNDK@AddDependencyToProcessPackageGr@"}
+{"/rva":3186800,"/size":0,"/vaddr":6445637744,"@id":"??_C@_0HE@GHDEGNDK@AddDependencyToProcessPackageGr@"}
 {"/rva":2704712,"/size":0,"/vaddr":6445155656,"@id":"??_C@_0L@ILPLELHG@nlaapi?4dll@"}
-{"/rva":2606944,"/size":0,"/vaddr":6445057888,"@id":"??_C@_0M@DJHPBOFH@GetCodePage@"}
+{"/rva":2606976,"/size":0,"/vaddr":6445057920,"@id":"??_C@_0M@DJHPBOFH@GetCodePage@"}
 {"/rva":3069752,"/size":0,"/vaddr":6445520696,"@id":"??_C@_0M@FMELGHKG@ScriptShape@"}
 {"/rva":3054720,"/size":0,"/vaddr":6445505664,"@id":"??_C@_0M@MOECBHCJ@ToUnicodeEx@"}
 {"/rva":2893512,"/size":0,"/vaddr":6445344456,"@id":"??_C@_0M@OKKMJOGM@ImmLockIMCC@"}

@@ -32,7 +32,7 @@
 {"/rva":2813736,"/size":0,"/vaddr":6445264680,"@id":"??_C@_0BH@GFMHGGLD@DirectDrawEnumerateExA@"}
 {"/rva":3093928,"/size":0,"/vaddr":6445544872,"@id":"??_C@_0BH@JINPBBJ@WinHttpPacJsWorkerMain@"}
 {"/rva":2865672,"/size":0,"/vaddr":6445316616,"@id":"??_C@_0BH@LLOILHDE@FwCriticalSectionLeave@"}
-{"/rva":2596432,"/size":0,"/vaddr":6445047376,"@id":"??_C@_0BI@KGOAFKNK@NtGdiEngComputeGlyphSet@"}
+{"/rva":2596464,"/size":0,"/vaddr":6445047408,"@id":"??_C@_0BI@KGOAFKNK@NtGdiEngComputeGlyphSet@"}
 {"/rva":2941192,"/size":0,"/vaddr":6445392136,"@id":"??_C@_0BI@ODOIJACF@NetSetupSerializeFilter@"}
 {"/rva":3093160,"/size":0,"/vaddr":6445544104,"@id":"??_C@_0BJ@BECGDLCB@WinHttpWebSocketShutdown@"}
 {"/rva":3088024,"/size":0,"/vaddr":6445538968,"@id":"??_C@_0BJ@LEBGNPDH@WerpAddTerminationReason@"}

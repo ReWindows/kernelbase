@@ -7,7 +7,7 @@
 {"/rva":2830912,"/size":0,"/vaddr":6445281856,"@id":"??_C@_0BA@NAJHNBKL@DnsFreeNrptRule@"}
 {"/rva":3102600,"/size":0,"/vaddr":6445553544,"@id":"??_C@_0BB@CMOENGMG@waveOutSetVolume@"}
 {"/rva":3066928,"/size":0,"/vaddr":6445517872,"@id":"??_C@_0BB@KILCLFIP@SecondsBetweenFT@"}
-{"/rva":2600296,"/size":0,"/vaddr":6445051240,"@id":"??_C@_0BB@PLDCHGGO@NtGdiSelectBrush@"}
+{"/rva":2600328,"/size":0,"/vaddr":6445051272,"@id":"??_C@_0BB@PLDCHGGO@NtGdiSelectBrush@"}
 {"/rva":2798056,"/size":0,"/vaddr":6445249000,"@id":"??_C@_0BC@GEHHIMHF@WcLaunchContainer@"}
 {"/rva":3067800,"/size":0,"/vaddr":6445518744,"@id":"??_C@_0BC@GIPHOLI@StreamFromStringW@"}
 {"/rva":2958312,"/size":0,"/vaddr":6445409256,"@id":"??_C@_0BC@GKKMECBN@HACCEL_UserSize64@"}
@@ -74,7 +74,7 @@
 {"/rva":2743248,"/size":0,"/vaddr":6445194192,"@id":"??_C@_0CK@PNKDEJGD@ext?9ms?9onecore?9appmodel?9emsvcs?9@"}
 {"/rva":2561584,"/size":0,"/vaddr":6445012528,"@id":"??_C@_0CM@IKJACCFN@SRGetEffectivePackageStatusForU@"}
 {"/rva":2762728,"/size":0,"/vaddr":6445213672,"@id":"??_C@_0DA@KHJGFFAH@api?9ms?9win?9appmodel?9runtime?9int@"}
-{"/rva":3198464,"/size":0,"/vaddr":6445649408,"@id":"??_C@_0EN@KADABJFK@WER?1CrashAPI?3?$CFu?3?5ERROR?5Arithmet@"}
+{"/rva":3198480,"/size":0,"/vaddr":6445649424,"@id":"??_C@_0EN@KADABJFK@WER?1CrashAPI?3?$CFu?3?5ERROR?5Arithmet@"}
 {"/rva":2516600,"/size":0,"/vaddr":6444967544,"@id":"??_C@_0L@NBONFCEK@GlobalLock@"}
 {"/rva":3072320,"/size":0,"/vaddr":6445523264,"@id":"??_C@_0N@GMOFFLM@HvciIsActive@"}
 {"/rva":3038672,"/size":0,"/vaddr":6445489616,"@id":"??_C@_0N@KKNKBNPC@Tbsi_ShaHash@"}
@@ -318,4 +318,4 @@
 {"/rva":625376,"/size":0,"/vaddr":6443076320,"@id":"glGenBuffers"}
 {"/rva":704256,"/size":16,"/vaddr":6443155200,"@id":"sqlite3_column_double"}
 {"/rva":611264,"/size":16,"/vaddr":6443062208,"@id":"u_charDigitValue"}
-{"/rva":3273240,"/size":0,"/vaddr":6445724184,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3273256,"/size":0,"/vaddr":6445724200,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLN"}

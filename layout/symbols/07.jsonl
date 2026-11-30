@@ -3,7 +3,7 @@
 {"/rva":2704216,"/size":0,"/vaddr":6445155160,"@id":"??_C@_08CDICBMJN@onex?4dll@"}
 {"/rva":2701488,"/size":0,"/vaddr":6445152432,"@id":"??_C@_09CJGGDJCC@webio?4dll@"}
 {"/rva":3051384,"/size":0,"/vaddr":6445502328,"@id":"??_C@_09FGIJMDDK@ParseJson@"}
-{"/rva":2603248,"/size":0,"/vaddr":6445054192,"@id":"??_C@_09LIECBAHJ@AbortPath@"}
+{"/rva":2603280,"/size":0,"/vaddr":6445054224,"@id":"??_C@_09LIECBAHJ@AbortPath@"}
 {"/rva":3078472,"/size":0,"/vaddr":6445529416,"@id":"??_C@_0BA@ELOEKJGD@WdiOpenInstance@"}
 {"/rva":2927448,"/size":0,"/vaddr":6445378392,"@id":"??_C@_0BA@LIOKBIEA@ASN1utctime_cmp@"}
 {"/rva":3129104,"/size":0,"/vaddr":6445580048,"@id":"??_C@_0BB@DDHMGHDP@WmiQueryAllDataW@"}
@@ -74,7 +74,7 @@
 {"/rva":3106032,"/size":0,"/vaddr":6445556976,"@id":"??_C@_0L@BDOGDBEL@EnumPortsW@"}
 {"/rva":3130280,"/size":0,"/vaddr":6445581224,"@id":"??_C@_0L@EEFLCHHA@WSAStartup@"}
 {"/rva":2745056,"/size":0,"/vaddr":6445196000,"@id":"??_C@_0L@GPJNPP@cscdll?4dll@"}
-{"/rva":3184408,"/size":0,"/vaddr":6445635352,"@id":"??_C@_0M@DABCMAIO@itemFetcher@"}
+{"/rva":3184424,"/size":0,"/vaddr":6445635368,"@id":"??_C@_0M@DABCMAIO@itemFetcher@"}
 {"/rva":2867408,"/size":0,"/vaddr":6445318352,"@id":"??_C@_0M@DJBELEGN@FwSetConfig@"}
 {"/rva":3129624,"/size":0,"/vaddr":6445580568,"@id":"??_C@_0M@MBIPAJOD@getaddrinfo@"}
 {"/rva":2848592,"/size":0,"/vaddr":6445299536,"@id":"??_C@_0N@BHMFLDGB@ehTraceEvent@"}
@@ -86,7 +86,7 @@
 {"/rva":2850304,"/size":0,"/vaddr":6445301248,"@id":"??_C@_0O@MIHIGMAF@JetOpenTableA@"}
 {"/rva":2823320,"/size":0,"/vaddr":6445274264,"@id":"??_C@_0P@IADHECMA@DmGetTargetAik@"}
 {"/rva":3162776,"/size":0,"/vaddr":6445613720,"@id":"??_C@_0P@KEPNMJBE@AcceptLanguage@"}
-{"/rva":2599888,"/size":0,"/vaddr":6445050832,"@id":"??_C@_0P@MLBOHNEG@NtGdiRectangle@"}
+{"/rva":2599920,"/size":0,"/vaddr":6445050864,"@id":"??_C@_0P@MLBOHNEG@NtGdiRectangle@"}
 {"/rva":3168832,"/size":0,"/vaddr":6445619776,"@id":"??_C@_15EFILEEBN@?$AA6?$AA?9@"}
 {"/rva":3170152,"/size":0,"/vaddr":6445621096,"@id":"??_C@_15IDKOBKDJ@?$PP?J?$AAJ@"}
 {"/rva":3169720,"/size":0,"/vaddr":6445620664,"@id":"??_C@_15IKGLHJPP@?$AA?9?$AAJ@"}

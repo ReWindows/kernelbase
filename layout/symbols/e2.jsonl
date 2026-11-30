@@ -1,7 +1,7 @@
 {"/rva":766676,"/size":32,"/vaddr":6443217620,"@id":"??$invoke@P6AXPEAX@ZAEAPEAX@wistd@@YAX$$QEAP6AXPEAX@ZAEAPEAX@Z"}
 {"/rva":3056104,"/size":0,"/vaddr":6445507048,"@id":"??_C@_07LENDAIHG@SetMenu@"}
 {"/rva":3063488,"/size":0,"/vaddr":6445514432,"@id":"??_C@_08DOFOKALF@DrawEdge@"}
-{"/rva":2606032,"/size":0,"/vaddr":6445056976,"@id":"??_C@_0BA@CCAHAMDB@GdiGetPageCount@"}
+{"/rva":2606064,"/size":0,"/vaddr":6445057008,"@id":"??_C@_0BA@CCAHAMDB@GdiGetPageCount@"}
 {"/rva":2527712,"/size":0,"/vaddr":6444978656,"@id":"??_C@_0BA@FCBGIKMJ@Process32FirstW@"}
 {"/rva":2865656,"/size":0,"/vaddr":6445316600,"@id":"??_C@_0BA@KMHLFMDJ@FwDWordMultiply@"}
 {"/rva":3113272,"/size":0,"/vaddr":6445564216,"@id":"??_C@_0BB@GGPBAKIM@sqlite3_bind_int@"}
@@ -45,7 +45,7 @@
 {"/rva":2657920,"/size":0,"/vaddr":6445108864,"@id":"??_C@_0BJ@MAMNFDOF@SHELL32_Printjob_GetPidl@"}
 {"/rva":2519392,"/size":0,"/vaddr":6444970336,"@id":"??_C@_0BJ@OGDGPEEF@SetTermsrvAppInstallMode@"}
 {"/rva":2581808,"/size":0,"/vaddr":6445032752,"@id":"??_C@_0BK@FNAIEDNN@GetClusterResourceTypeKey@"}
-{"/rva":2611240,"/size":0,"/vaddr":6445062184,"@id":"??_C@_0BK@FPCLIFCB@NtGdiDdSetOverlayPosition@"}
+{"/rva":2611272,"/size":0,"/vaddr":6445062216,"@id":"??_C@_0BK@FPCLIFCB@NtGdiDdSetOverlayPosition@"}
 {"/rva":2580160,"/size":0,"/vaddr":6445031104,"@id":"??_C@_0BK@PAOICIFA@CreateClusterNotifyPortV2@"}
 {"/rva":2521368,"/size":0,"/vaddr":6444972312,"@id":"??_C@_0BK@PILIICGH@CreateBoundaryDescriptorA@"}
 {"/rva":2784264,"/size":0,"/vaddr":6445235208,"@id":"??_C@_0BL@BAJKAECC@CDPCreateTestActivityAsset@"}
@@ -80,7 +80,7 @@
 {"/rva":2645776,"/size":0,"/vaddr":6445096720,"@id":"??_C@_0CK@INLFLJNL@LsapAdtGenerateLsaAuditSystemAc@"}
 {"/rva":2740280,"/size":0,"/vaddr":6445191224,"@id":"??_C@_0CK@JFDFALC@ext?9ms?9win?9appmodel?9activation?9@"}
 {"/rva":2642192,"/size":0,"/vaddr":6445093136,"@id":"??_C@_0CK@JONGPJAN@SamIGetResourceGroupMemberships@"}
-{"/rva":3192280,"/size":0,"/vaddr":6445643224,"@id":"??_C@_0CN@PFAMCHBO@onecore?2base?2appmodel?2common?2pa@"}
+{"/rva":3192296,"/size":0,"/vaddr":6445643240,"@id":"??_C@_0CN@PFAMCHBO@onecore?2base?2appmodel?2common?2pa@"}
 {"/rva":3043464,"/size":0,"/vaddr":6445494408,"@id":"??_C@_0DC@KBDFFNAF@TpmIsUseLegacyDictionaryAttackP@"}
 {"/rva":3124176,"/size":0,"/vaddr":6445575120,"@id":"??_C@_0L@OGHAPGFA@WlanDoPlap@"}
 {"/rva":3029584,"/size":0,"/vaddr":6445480528,"@id":"??_C@_0M@DGAODMB@PathAppendW@"}

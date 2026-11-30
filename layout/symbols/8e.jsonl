@@ -31,13 +31,13 @@
 {"/rva":2644336,"/size":0,"/vaddr":6445095280,"@id":"??_C@_0BF@HNLIKCIO@CredUIParseUserNameA@"}
 {"/rva":2983104,"/size":0,"/vaddr":6445434048,"@id":"??_C@_0BF@LEEEDPDK@EnumProcessModulesEx@"}
 {"/rva":2899072,"/size":0,"/vaddr":6445350016,"@id":"??_C@_0BF@MNPIKODD@DeleteIpForwardEntry@"}
-{"/rva":2605952,"/size":0,"/vaddr":6445056896,"@id":"??_C@_0BF@PDNIKGNM@GdiGetDevmodeForPage@"}
+{"/rva":2605984,"/size":0,"/vaddr":6445056928,"@id":"??_C@_0BF@PDNIKGNM@GdiGetDevmodeForPage@"}
 {"/rva":2582312,"/size":0,"/vaddr":6445033256,"@id":"??_C@_0BG@DIBAOLIK@ResUtilGetBinaryValue@"}
 {"/rva":3174888,"/size":0,"/vaddr":6445625832,"@id":"??_C@_0BG@FMEHMLOM@Acquire?5?$CFu?5timeout?5?$CFu@"}
 {"/rva":2946760,"/size":0,"/vaddr":6445397704,"@id":"??_C@_0BG@MHHPDMHE@DsaSetInstallCallback@"}
 {"/rva":2968360,"/size":0,"/vaddr":6445419304,"@id":"??_C@_0BG@MLPLOHKN@PdhAddEnglishCounterA@"}
 {"/rva":3070696,"/size":0,"/vaddr":6445521640,"@id":"??_C@_0BH@CKPAKHNE@GetThemePropertyOrigin@"}
-{"/rva":2604808,"/size":0,"/vaddr":6445055752,"@id":"??_C@_0BH@NJDOGFFI@EngWideCharToMultiByte@"}
+{"/rva":2604840,"/size":0,"/vaddr":6445055784,"@id":"??_C@_0BH@NJDOGFFI@EngWideCharToMultiByte@"}
 {"/rva":2851224,"/size":0,"/vaddr":6445302168,"@id":"??_C@_0BH@NLANNGBK@JetGetSystemParameterW@"}
 {"/rva":3142552,"/size":0,"/vaddr":6445593496,"@id":"??_C@_0BH@OPDOCNNK@GetEventLogInformation@"}
 {"/rva":2787344,"/size":0,"/vaddr":6445238288,"@id":"??_C@_0BI@CAGIPBNN@CACertTypeAccessCheckEx@"}
@@ -170,7 +170,7 @@
 {"/procedure_size":29,"/rva":1514576,"/size":29,"/vaddr":6443965520,"@id":"SpInfSourcePathFromHandle"}
 {"/procedure_size":5,"/rva":686496,"/size":5,"/vaddr":6443137440,"@id":"StrCmpLogicalW"}
 {"/procedure_size":7,"/rva":1397968,"/size":7,"/vaddr":6443848912,"@id":"TetheringStartSharingAsync"}
-{"/rva":3340505,"/size":0,"/vaddr":6445791449,"@id":"TraceEvent#1"}
+{"/rva":3340521,"/size":0,"/vaddr":6445791465,"@id":"TraceEvent#1"}
 {"/procedure_size":29,"/rva":809472,"/size":29,"/vaddr":6443260416,"@id":"UnadviseHook"}
 {"/procedure_size":7,"/rva":685392,"/size":7,"/vaddr":6443136336,"@id":"UpdatePdcRegenerationRegKey"}
 {"/procedure_size":7,"/rva":706848,"/size":7,"/vaddr":6443157792,"@id":"WFDAcceptConnectRequestAndOpenSessionInt"}
@@ -301,4 +301,4 @@
 {"/rva":2036992,"/size":0,"/vaddr":6444487936,"@id":"iFirstDayOfWeek"}
 {"/rva":637456,"/size":32,"/vaddr":6443088400,"@id":"ubrk_setText"}
 {"/procedure_size":4,"/rva":667648,"/size":4,"/vaddr":6443118592,"@id":"vPrinterPropPages"}
-{"/rva":3280448,"/size":0,"/vaddr":6445731392,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3280464,"/size":0,"/vaddr":6445731408,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLB"}

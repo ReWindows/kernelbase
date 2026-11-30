@@ -37,7 +37,7 @@
 {"/rva":3115912,"/size":0,"/vaddr":6445566856,"@id":"??_C@_0BM@INPELIJN@WinStationQueryInformationA@"}
 {"/rva":2529344,"/size":0,"/vaddr":6444980288,"@id":"??_C@_0BM@JFPHBGBH@RoRevokeActivationFactories@"}
 {"/rva":2871672,"/size":0,"/vaddr":6445322616,"@id":"??_C@_0BN@DCCNDLCM@FaxSetReceiptsConfigurationA@"}
-{"/rva":2601960,"/size":0,"/vaddr":6445052904,"@id":"??_C@_0BN@GIMDAPPD@ScriptApplyDigitSubstitution@"}
+{"/rva":2601992,"/size":0,"/vaddr":6445052936,"@id":"??_C@_0BN@GIMDAPPD@ScriptApplyDigitSubstitution@"}
 {"/rva":2503784,"/size":0,"/vaddr":6444954728,"@id":"??_C@_0BO@GJNAKHLO@PackageFamilyNameFromFullName@"}
 {"/rva":3104744,"/size":0,"/vaddr":6445555688,"@id":"??_C@_0BO@MEPMOOCC@SCardGetCardTypeProviderNameW@"}
 {"/rva":2509664,"/size":0,"/vaddr":6444960608,"@id":"??_C@_0BP@LEIDOOHM@BiResetActiveSessionForPackage@"}
@@ -66,8 +66,8 @@
 {"/rva":2949008,"/size":0,"/vaddr":6445399952,"@id":"??_C@_0P@ILFEEKHM@DsReplicaSyncW@"}
 {"/rva":3170536,"/size":0,"/vaddr":6445621480,"@id":"??_C@_15CBODDLME@?$PP?P?$AAJ@"}
 {"/rva":2672880,"/size":0,"/vaddr":6445123824,"@id":"??_C@_1GE@HAHGIOFD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAx@"}
-{"/rva":3183120,"/size":0,"/vaddr":6445634064,"@id":"??_C@_1GM@KFBDAAFI@?$AAR?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg?$AAT?$AAi?$AAm?$AAe?$AAs?$AAt?$AAa?$AAm@"}
-{"/rva":3190456,"/size":0,"/vaddr":6445641400,"@id":"??_C@_1O@DBJBLCKN@?$AAx?$AA8?$AA6?$AAa?$AA6?$AA4@"}
+{"/rva":3183136,"/size":0,"/vaddr":6445634080,"@id":"??_C@_1GM@KFBDAAFI@?$AAR?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg?$AAT?$AAi?$AAm?$AAe?$AAs?$AAt?$AAa?$AAm@"}
+{"/rva":3190472,"/size":0,"/vaddr":6445641416,"@id":"??_C@_1O@DBJBLCKN@?$AAx?$AA8?$AA6?$AAa?$AA6?$AA4@"}
 {"/rva":82084,"/size":0,"/vaddr":6442533028,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/rva":72520,"/size":0,"/vaddr":6442523464,"@id":"?GetByUserSidAsString@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z"}
 {"/rva":1124016,"/size":120,"/vaddr":6443574960,"@id":"?MbsChrWorker@@YAPEADPEBDD@Z"}
@@ -108,7 +108,7 @@
 {"/procedure_size":29,"/rva":1447568,"/size":29,"/vaddr":6443898512,"@id":"GetOpenPortOrAuthAppAddrScope"}
 {"/rva":1354848,"/size":128,"/vaddr":6443805792,"@id":"GetSystemCpuSetInformation"}
 {"/procedure_size":29,"/rva":1380608,"/size":29,"/vaddr":6443831552,"@id":"ImpersonateLoggedOnUser#1"}
-{"/rva":3194616,"/size":0,"/vaddr":6445645560,"@id":"InstanceCreateFail"}
+{"/rva":3194632,"/size":0,"/vaddr":6445645576,"@id":"InstanceCreateFail"}
 {"/rva":751668,"/size":0,"/vaddr":6443202612,"@id":"IsBaseRegCloseKeyPresent"}
 {"/procedure_size":4,"/rva":639536,"/size":4,"/vaddr":6443090480,"@id":"IsInProcTraceSessionStarted"}
 {"/rva":751752,"/size":0,"/vaddr":6443202696,"@id":"IsRemoteRegQueryMultipleValues2WrapperPresent"}

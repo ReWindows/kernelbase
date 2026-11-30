@@ -2,7 +2,7 @@
 {"/rva":2633784,"/size":0,"/vaddr":6445084728,"@id":"??_C@_08MDDFMIOG@SQLFetch@"}
 {"/rva":2705232,"/size":0,"/vaddr":6445156176,"@id":"??_C@_09FIPEMMCO@msiso?4dll@"}
 {"/rva":3175440,"/size":0,"/vaddr":6445626384,"@id":"??_C@_09KDKJLHFG@Subscribe@"}
-{"/rva":2600656,"/size":0,"/vaddr":6445051600,"@id":"??_C@_0BA@BJBEECBF@NtGdiSetIcmMode@"}
+{"/rva":2600688,"/size":0,"/vaddr":6445051632,"@id":"??_C@_0BA@BJBEECBF@NtGdiSetIcmMode@"}
 {"/rva":2885160,"/size":0,"/vaddr":6445336104,"@id":"??_C@_0BA@NGFOLPIB@HBA_OpenAdapter@"}
 {"/rva":3017760,"/size":0,"/vaddr":6445468704,"@id":"??_C@_0BB@BBCPBNHD@GetTemporaryPath@"}
 {"/rva":3108280,"/size":0,"/vaddr":6445559224,"@id":"??_C@_0BB@BMOHHLIH@sqlite3_strnicmp@"}
@@ -11,7 +11,7 @@
 {"/rva":3107704,"/size":0,"/vaddr":6445558648,"@id":"??_C@_0BC@LOMMOGIM@sqlite3_value_int@"}
 {"/rva":3130632,"/size":0,"/vaddr":6445581576,"@id":"??_C@_0BC@MAOAMGDN@WSAEnumProtocolsW@"}
 {"/rva":2541528,"/size":0,"/vaddr":6444992472,"@id":"??_C@_0BC@MMOCJNJN@midiStreamRestart@"}
-{"/rva":2607592,"/size":0,"/vaddr":6445058536,"@id":"??_C@_0BC@PJNKPILD@GetStretchBltMode@"}
+{"/rva":2607624,"/size":0,"/vaddr":6445058568,"@id":"??_C@_0BC@PJNKPILD@GetStretchBltMode@"}
 {"/rva":3104232,"/size":0,"/vaddr":6445555176,"@id":"??_C@_0BD@BLCLMBNL@NsiConnectToServer@"}
 {"/rva":2519968,"/size":0,"/vaddr":6444970912,"@id":"??_C@_0BD@DBIPMLDN@BaseSetLastNTError@"}
 {"/rva":2775704,"/size":0,"/vaddr":6445226648,"@id":"??_C@_0BD@IKEFKGBI@CleanupBatteryData@"}
@@ -24,7 +24,7 @@
 {"/rva":2993840,"/size":0,"/vaddr":6445444784,"@id":"??_C@_0BE@EDPMIHNJ@RpcBindingInqObject@"}
 {"/rva":3143960,"/size":0,"/vaddr":6445594904,"@id":"??_C@_0BE@FEBCJLON@CredProfileLoadedEx@"}
 {"/rva":2890920,"/size":0,"/vaddr":6445341864,"@id":"??_C@_0BE@IHNMCOGA@u_hasBinaryProperty@"}
-{"/rva":3179864,"/size":0,"/vaddr":6445630808,"@id":"??_C@_0BE@KJHFKPLH@GetStateRootPath?5?$CFu@"}
+{"/rva":3179872,"/size":0,"/vaddr":6445630816,"@id":"??_C@_0BE@KJHFKPLH@GetStateRootPath?5?$CFu@"}
 {"/rva":2913552,"/size":0,"/vaddr":6445364496,"@id":"??_C@_0BE@MILLGJKC@MFPlatformBigEndian@"}
 {"/rva":2520392,"/size":0,"/vaddr":6444971336,"@id":"??_C@_0BE@OCCHOBJP@EnumCalendarInfoExA@"}
 {"/rva":2840824,"/size":0,"/vaddr":6445291768,"@id":"??_C@_0BF@BODGLFMH@ForwardGadgetMessage@"}
@@ -88,9 +88,9 @@
 {"/rva":2972864,"/size":0,"/vaddr":6445423808,"@id":"??_C@_0CM@IKDFMEGC@PolicyManager_GetBrowserPolicy_@"}
 {"/rva":2921232,"/size":0,"/vaddr":6445372176,"@id":"??_C@_0CM@OHLFGKFL@GetNetworkAccountBindingDeviceI@"}
 {"/rva":2714472,"/size":0,"/vaddr":6445165416,"@id":"??_C@_0CP@FLNDOMFD@ext?9ms?9win?9security?9developerun@"}
-{"/rva":3191056,"/size":0,"/vaddr":6445642000,"@id":"??_C@_0DD@BDEFLHAG@OID?42?425?43117293689139843176544@"}
+{"/rva":3191072,"/size":0,"/vaddr":6445642016,"@id":"??_C@_0DD@BDEFLHAG@OID?42?425?43117293689139843176544@"}
 {"/rva":2783512,"/size":0,"/vaddr":6445234456,"@id":"??_C@_0DE@EPINPEIH@CDPGetNearShareAuthorizationPol@"}
-{"/rva":3197992,"/size":0,"/vaddr":6445648936,"@id":"??_C@_0DG@DOLHOOMP@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpHeap@"}
+{"/rva":3198008,"/size":0,"/vaddr":6445648952,"@id":"??_C@_0DG@DOLHOOMP@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpHeap@"}
 {"/rva":2873424,"/size":0,"/vaddr":6445324368,"@id":"??_C@_0M@GFLHBIFO@FaxGetPortW@"}
 {"/rva":2630304,"/size":0,"/vaddr":6445081248,"@id":"??_C@_0M@LGDNAAEB@DrawMenuBar@"}
 {"/rva":2869024,"/size":0,"/vaddr":6445319968,"@id":"??_C@_0N@EAKEJKKF@FwCopyMMRule@"}
@@ -317,5 +317,5 @@
 {"/rva":704192,"/size":0,"/vaddr":6443155136,"@id":"sqlite3_errcode"}
 {"/procedure_size":200,"/rva":204712,"/size":200,"/vaddr":6442655656,"@id":"std::map<_GUID,tip::details::ProcessTestData,tip::details::CompareGUID,tip::details_abi::allocator<std::pair<_GUID const ,tip::details::ProcessTestData> > >::_Try_emplace<_GUID const &>"}
 {"/procedure_size":31,"/rva":98480,"/size":31,"/vaddr":6442549424,"@id":"wil::details::in1diag3::Log_HrIfMsg"}
-{"/rva":3281080,"/size":0,"/vaddr":6445732024,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":3280136,"/size":0,"/vaddr":6445731080,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3281096,"/size":0,"/vaddr":6445732040,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3280152,"/size":0,"/vaddr":6445731096,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLB"}

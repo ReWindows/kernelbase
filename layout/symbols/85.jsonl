@@ -2,7 +2,7 @@
 {"/rva":767300,"/size":32,"/vaddr":6443218244,"@id":"??1?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/rva":1183200,"/size":0,"/vaddr":6443634144,"@id":"??1FileTypeAssociation_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"}
 {"/rva":392532,"/size":60,"/vaddr":6442843476,"@id":"??1TipRegistryAggregateResultsStorage@details@tip@@QEAA@XZ"}
-{"/rva":3190496,"/size":0,"/vaddr":6445641440,"@id":"??_C@_03NDFEINMN@x86@"}
+{"/rva":3190512,"/size":0,"/vaddr":6445641456,"@id":"??_C@_03NDFEINMN@x86@"}
 {"/rva":2842192,"/size":0,"/vaddr":6445293136,"@id":"??_C@_08FHMBKDEL@DusmFree@"}
 {"/rva":2746200,"/size":0,"/vaddr":6445197144,"@id":"??_C@_08JBKFIPKK@avrt?4dll@"}
 {"/rva":3053976,"/size":0,"/vaddr":6445504920,"@id":"??_C@_09FOPFMPEJ@wsprintfA@"}
@@ -77,7 +77,7 @@
 {"/rva":3016632,"/size":0,"/vaddr":6445467576,"@id":"??_C@_0CM@OCCGCGJF@RtlConvertWin32RegistryPathToNt@"}
 {"/rva":2751432,"/size":0,"/vaddr":6445202376,"@id":"??_C@_0CO@FDHFNGCL@api?9ms?9win?9rtcore?9ntuser?9wmpoin@"}
 {"/rva":2571424,"/size":0,"/vaddr":6445022368,"@id":"??_C@_0DM@ODLALAGJ@AudioPolicyManagerExtension_Han@"}
-{"/rva":3184552,"/size":0,"/vaddr":6445635496,"@id":"??_C@_0DO@LILGGKND@ValidateSettingPathAndSplitInCo@"}
+{"/rva":3184568,"/size":0,"/vaddr":6445635512,"@id":"??_C@_0DO@LILGGKND@ValidateSettingPathAndSplitInCo@"}
 {"/rva":2987008,"/size":0,"/vaddr":6445437952,"@id":"??_C@_0M@IAFCEBFA@RegPdQueryW@"}
 {"/rva":2743824,"/size":0,"/vaddr":6445194768,"@id":"??_C@_0M@JDJJHKJD@edputil?4dll@"}
 {"/rva":3139232,"/size":0,"/vaddr":6445590176,"@id":"??_C@_0M@KEOLPCO@RegFlushKey@"}
@@ -88,7 +88,7 @@
 {"/rva":2763384,"/size":0,"/vaddr":6445214328,"@id":"??_C@_0N@LEOGOOFC@activeds?4dll@"}
 {"/rva":3057840,"/size":0,"/vaddr":6445508784,"@id":"??_C@_0N@NGNDAMBL@OpenDesktopA@"}
 {"/rva":3062416,"/size":0,"/vaddr":6445513360,"@id":"??_C@_0O@PBKEDHEN@GetClassNameA@"}
-{"/rva":2606280,"/size":0,"/vaddr":6445057224,"@id":"??_C@_0P@CPDODBJP@GdiPlayPageEMF@"}
+{"/rva":2606312,"/size":0,"/vaddr":6445057256,"@id":"??_C@_0P@CPDODBJP@GdiPlayPageEMF@"}
 {"/rva":2846776,"/size":0,"/vaddr":6445297720,"@id":"??_C@_0P@EECFHLGC@EdpAuditAction@"}
 {"/rva":2826344,"/size":0,"/vaddr":6445277288,"@id":"??_C@_0P@HECNOCGE@HostsFile_Open@"}
 {"/rva":3010032,"/size":0,"/vaddr":6445460976,"@id":"??_C@_0P@LMPBOIDG@SecpFreeMemory@"}

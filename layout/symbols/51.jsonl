@@ -2,7 +2,7 @@
 {"/rva":2527352,"/size":0,"/vaddr":6444978296,"@id":"??_C@_08GJGGNGOA@lstrcmpW@"}
 {"/rva":2515368,"/size":0,"/vaddr":6444966312,"@id":"??_C@_0BB@BGAJMHJJ@GetConsoleTitleA@"}
 {"/rva":2779912,"/size":0,"/vaddr":6445230856,"@id":"??_C@_0BB@CILAMIFC@BCryptCreateHash@"}
-{"/rva":2606464,"/size":0,"/vaddr":6445057408,"@id":"??_C@_0BB@CPNAPNDK@GdiSetBatchLimit@"}
+{"/rva":2606496,"/size":0,"/vaddr":6445057440,"@id":"??_C@_0BB@CPNAPNDK@GdiSetBatchLimit@"}
 {"/rva":3008376,"/size":0,"/vaddr":6445459320,"@id":"??_C@_0BB@HHEAOGIK@SamIClaimIsValid@"}
 {"/rva":2858176,"/size":0,"/vaddr":6445309120,"@id":"??_C@_0BB@JGENKOHB@FwAllocCheckSize@"}
 {"/rva":2629440,"/size":0,"/vaddr":6445080384,"@id":"??_C@_0BB@KLJHLEOO@ExcludeUpdateRgn@"}
@@ -20,7 +20,7 @@
 {"/rva":3145080,"/size":0,"/vaddr":6445596024,"@id":"??_C@_0BF@FAOIICCL@ChangeServiceConfigW@"}
 {"/rva":2999728,"/size":0,"/vaddr":6445450672,"@id":"??_C@_0BF@GMADLGNH@SamGetMembersInAlias@"}
 {"/rva":3013216,"/size":0,"/vaddr":6445464160,"@id":"??_C@_0BF@PNNPHJIM@RtlSplitEncodedLBlob@"}
-{"/rva":2598880,"/size":0,"/vaddr":6445049824,"@id":"??_C@_0BG@CJKGAAMB@NtGdiGetTextExtentExW@"}
+{"/rva":2598912,"/size":0,"/vaddr":6445049856,"@id":"??_C@_0BG@CJKGAAMB@NtGdiGetTextExtentExW@"}
 {"/rva":2869944,"/size":0,"/vaddr":6445320888,"@id":"??_C@_0BG@CKOIHLGB@CreateDefaultIcmpRule@"}
 {"/rva":2913656,"/size":0,"/vaddr":6445364600,"@id":"??_C@_0BG@JAKPEEPF@MFLockSharedWorkQueue@"}
 {"/rva":2945560,"/size":0,"/vaddr":6445396504,"@id":"??_C@_0BG@MKMENLFK@SampDsAttrFromSamAttr@"}
@@ -33,7 +33,7 @@
 {"/rva":3045000,"/size":0,"/vaddr":6445495944,"@id":"??_C@_0BI@HKCMJEOF@TpmGetDeviceInformation@"}
 {"/rva":2998616,"/size":0,"/vaddr":6445449560,"@id":"??_C@_0BI@MELLFDL@NetLocalGroupAddMembers@"}
 {"/rva":2896728,"/size":0,"/vaddr":6445347672,"@id":"??_C@_0BJ@DEMAEHBM@GetUnicastIpAddressEntry@"}
-{"/rva":3181704,"/size":0,"/vaddr":6445632648,"@id":"??_C@_0BJ@DINPLKHG@GetStateRootPathInternal@"}
+{"/rva":3181712,"/size":0,"/vaddr":6445632656,"@id":"??_C@_0BJ@DINPLKHG@GetStateRootPathInternal@"}
 {"/rva":2789024,"/size":0,"/vaddr":6445239968,"@id":"??_C@_0BJ@GFIBIBAI@CM_Get_HW_Prof_Flags_ExW@"}
 {"/rva":2504008,"/size":0,"/vaddr":6444954952,"@id":"??_C@_0BJ@IDNJBAAH@GetPackageApplicationIds@"}
 {"/rva":2950808,"/size":0,"/vaddr":6445401752,"@id":"??_C@_0BJ@IIFOHOEC@UnRegisterBackupServices@"}
@@ -310,4 +310,4 @@
 {"/procedure_size":7,"/rva":1400160,"/size":7,"/vaddr":6443851104,"@id":"myVariantClear"}
 {"/rva":637808,"/size":32,"/vaddr":6443088752,"@id":"ucal_setGregorianChange"}
 {"/procedure_size":7,"/rva":702912,"/size":7,"/vaddr":6443153856,"@id":"waveInPrepareHeader"}
-{"/rva":3272088,"/size":0,"/vaddr":6445723032,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3272104,"/size":0,"/vaddr":6445723048,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLN"}

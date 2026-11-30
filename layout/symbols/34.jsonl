@@ -56,7 +56,7 @@
 {"/rva":2892152,"/size":0,"/vaddr":6445343096,"@id":"??_C@_0BP@DCCMGMIE@FastMimeGetIsMimeFilterEnabled@"}
 {"/rva":2951584,"/size":0,"/vaddr":6445402528,"@id":"??_C@_0BP@NGMEMJPJ@SetFolderPermissionsForSharing@"}
 {"/rva":2590320,"/size":0,"/vaddr":6445041264,"@id":"??_C@_0CB@JEKCEBML@RegisterDesktopAppXPackageFamil@"}
-{"/rva":3181336,"/size":0,"/vaddr":6445632280,"@id":"??_C@_0CB@OJOABOML@AppContainerDeriveSidFromMonike@"}
+{"/rva":3181344,"/size":0,"/vaddr":6445632288,"@id":"??_C@_0CB@OJOABOML@AppContainerDeriveSidFromMonike@"}
 {"/rva":3079024,"/size":0,"/vaddr":6445529968,"@id":"??_C@_0CC@DCGHCDIM@WdiGetParameterDiagnosticModule@"}
 {"/rva":2529496,"/size":0,"/vaddr":6444980440,"@id":"??_C@_0CC@JHJKNMDH@RoGetActivatableClassRegistrati@"}
 {"/rva":2502152,"/size":0,"/vaddr":6444953096,"@id":"??_C@_0CD@JHNBIKEP@GetExtensionApplicationUserMode@"}
@@ -68,7 +68,7 @@
 {"/rva":2646584,"/size":0,"/vaddr":6445097528,"@id":"??_C@_0CF@MLBOIBBF@LsapAdtAuditLogonProcessRegistr@"}
 {"/rva":2944000,"/size":0,"/vaddr":6445394944,"@id":"??_C@_0CG@JBDEEAAI@NsiSetAllPersistentParametersWi@"}
 {"/rva":2772112,"/size":0,"/vaddr":6445223056,"@id":"??_C@_0CH@DEBKNMGF@GetPackageFilesDiskUsageImpleme@"}
-{"/rva":3184984,"/size":0,"/vaddr":6445635928,"@id":"??_C@_0CH@MGEDOMFD@FindSetting?5?$CFws?5len?5?$CFu?5type?5?$CFu?5@"}
+{"/rva":3185000,"/size":0,"/vaddr":6445635944,"@id":"??_C@_0CH@MGEDOMFD@FindSetting?5?$CFws?5len?5?$CFu?5type?5?$CFu?5@"}
 {"/rva":2752880,"/size":0,"/vaddr":6445203824,"@id":"??_C@_0CI@PKGKOOKM@api?9ms?9win?9oobe?9notification?9l1@"}
 {"/rva":2559720,"/size":0,"/vaddr":6445010664,"@id":"??_C@_0CP@BDNBJACK@RegisterOnAfterHostRunningInBac@"}
 {"/rva":2559768,"/size":0,"/vaddr":6445010712,"@id":"??_C@_0DA@NHNIJNEC@RegisterOnBeforeHostRunningInBa@"}

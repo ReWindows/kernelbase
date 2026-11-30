@@ -10,7 +10,7 @@
 {"/rva":3061792,"/size":0,"/vaddr":6445512736,"@id":"??_C@_0BA@LGGPEDOH@GetDpiForWindow@"}
 {"/rva":3141712,"/size":0,"/vaddr":6445592656,"@id":"??_C@_0BA@OBEAAJIA@ImpersonateSelf@"}
 {"/rva":2883104,"/size":0,"/vaddr":6445334048,"@id":"??_C@_0BB@BBLDFJAH@GdipCreateMatrix@"}
-{"/rva":2601936,"/size":0,"/vaddr":6445052880,"@id":"??_C@_0BB@BPCHGBFA@ScaleWindowExtEx@"}
+{"/rva":2601968,"/size":0,"/vaddr":6445052912,"@id":"??_C@_0BB@BPCHGBFA@ScaleWindowExtEx@"}
 {"/rva":3026192,"/size":0,"/vaddr":6445477136,"@id":"??_C@_0BB@CKBMIKEA@SHFileOperationW@"}
 {"/rva":2660912,"/size":0,"/vaddr":6445111856,"@id":"??_C@_0BB@JJOMNOLA@SHGetSetSettings@"}
 {"/rva":3030176,"/size":0,"/vaddr":6445481120,"@id":"??_C@_0BB@LHMANNDH@SLInstallLicense@"}
@@ -94,12 +94,12 @@
 {"/rva":3055168,"/size":0,"/vaddr":6445506112,"@id":"??_C@_0O@CJICEPLE@SetWindowWord@"}
 {"/rva":3139040,"/size":0,"/vaddr":6445589984,"@id":"??_C@_0O@COHOBMLB@RegOpenKeyExW@"}
 {"/rva":2533952,"/size":0,"/vaddr":6444984896,"@id":"??_C@_0O@IDGMJKKG@D3DKMTPresent@"}
-{"/rva":2606000,"/size":0,"/vaddr":6445056944,"@id":"??_C@_0O@OALKNFBP@GdiGetLocalDC@"}
+{"/rva":2606032,"/size":0,"/vaddr":6445056976,"@id":"??_C@_0O@OALKNFBP@GdiGetLocalDC@"}
 {"/rva":2864248,"/size":0,"/vaddr":6445315192,"@id":"??_C@_0P@DFHDBGP@FwIsValidPorts@"}
 {"/rva":3082096,"/size":0,"/vaddr":6445533040,"@id":"??_C@_0P@MEOPHMLM@WsWriteElement@"}
 {"/rva":3170344,"/size":0,"/vaddr":6445621288,"@id":"??_C@_15PDCIEKEO@?$PP?$KB?$AAI@"}
 {"/rva":3164400,"/size":0,"/vaddr":6445615344,"@id":"??_C@_19OEJILAMN@?$AAI?$AAt?$AAa?$AAl@"}
-{"/rva":3205776,"/size":0,"/vaddr":6445656720,"@id":"??_C@_1DG@IOMDFJHH@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":3205792,"/size":0,"/vaddr":6445656736,"@id":"??_C@_1DG@IOMDFJHH@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":3165008,"/size":0,"/vaddr":6445615952,"@id":"??_C@_1O@MDPBHMK@?$AAh?$AAH?$AAm?$AAs?$AAt?$AA?8@"}
 {"/rva":1398448,"/size":0,"/vaddr":6443849392,"@id":"?CDPCreateAppRegistrationManagerInternal@@YAJPEAPEAPEAX@Z"}
 {"/rva":606416,"/size":0,"/vaddr":6443057360,"@id":"?DsFreeCloneDcResult@@YAXPEAX@Z"}

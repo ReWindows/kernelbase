@@ -5,7 +5,7 @@
 {"/rva":2867224,"/size":0,"/vaddr":6445318168,"@id":"??_C@_09JLOLJBAO@FwSidCopy@"}
 {"/rva":2526768,"/size":0,"/vaddr":6444977712,"@id":"??_C@_09NFECFPIK@StrCmpNCA@"}
 {"/rva":2795120,"/size":0,"/vaddr":6445246064,"@id":"??_C@_0BA@BDALKOF@ClusterOpenEnum@"}
-{"/rva":2605888,"/size":0,"/vaddr":6445056832,"@id":"??_C@_0BB@FAMOEOEN@GdiGetBatchLimit@"}
+{"/rva":2605920,"/size":0,"/vaddr":6445056864,"@id":"??_C@_0BB@FAMOEOEN@GdiGetBatchLimit@"}
 {"/rva":2928688,"/size":0,"/vaddr":6445379632,"@id":"??_C@_0BB@OFOGIBPM@ASN1DEREncEndBlk@"}
 {"/rva":2944568,"/size":0,"/vaddr":6445395512,"@id":"??_C@_0BC@FDNMGFPE@UpdateDSPerfStats@"}
 {"/rva":2949136,"/size":0,"/vaddr":6445400080,"@id":"??_C@_0BC@IANHEELC@DsReplicaGetInfoW@"}
@@ -41,10 +41,10 @@
 {"/rva":2575512,"/size":0,"/vaddr":6445026456,"@id":"??_C@_0BJ@DNPIMBMA@BluetoothFindNextClassId@"}
 {"/rva":2978480,"/size":0,"/vaddr":6445429424,"@id":"??_C@_0BJ@MOCPLKCB@PropVariantGetStringElem@"}
 {"/rva":2570024,"/size":0,"/vaddr":6445020968,"@id":"??_C@_0BJ@NGJFIANO@IsPbmSoundLevelSupported@"}
-{"/rva":2608856,"/size":0,"/vaddr":6445059800,"@id":"??_C@_0BK@BLMFIFCN@NtGdiClearBrushAttributes@"}
+{"/rva":2608888,"/size":0,"/vaddr":6445059832,"@id":"??_C@_0BK@BLMFIFCN@NtGdiClearBrushAttributes@"}
 {"/rva":2923744,"/size":0,"/vaddr":6445374688,"@id":"??_C@_0BK@CPDMFADK@MprConfigInterfaceGetInfo@"}
 {"/rva":2929376,"/size":0,"/vaddr":6445380320,"@id":"??_C@_0BK@DFKKALDM@ASN1BEREncMultibyteString@"}
-{"/rva":2595872,"/size":0,"/vaddr":6445046816,"@id":"??_C@_0BK@FGHGLABD@NtGdiDvpGetVideoPortField@"}
+{"/rva":2595904,"/size":0,"/vaddr":6445046848,"@id":"??_C@_0BK@FGHGLABD@NtGdiDvpGetVideoPortField@"}
 {"/rva":3122528,"/size":0,"/vaddr":6445573472,"@id":"??_C@_0BK@LCMBOJAE@WlanNotifyVsIeProviderInt@"}
 {"/rva":2989480,"/size":0,"/vaddr":6445440424,"@id":"??_C@_0BK@OGJIEODO@HamDisconnectForFullTrust@"}
 {"/rva":2835848,"/size":0,"/vaddr":6445286792,"@id":"??_C@_0BK@PNPFLMMN@DriverPackageEnumRegKeysW@"}
@@ -82,7 +82,7 @@
 {"/rva":3089424,"/size":0,"/vaddr":6445540368,"@id":"??_C@_0CL@BHGEHPCM@WFDSConMgrIntGetInfracastBackch@"}
 {"/rva":2846472,"/size":0,"/vaddr":6445297416,"@id":"??_C@_0CM@FEOOIIOD@EdpGetAppLockerUniqueAppIdentif@"}
 {"/rva":2843136,"/size":0,"/vaddr":6445294080,"@id":"??_C@_0CM@NHDIBECM@MilCompositionEngine_CreateCurs@"}
-{"/rva":3185720,"/size":0,"/vaddr":6445636664,"@id":"??_C@_0CN@NDMGJHHD@RtlStringCchCopyW?5?$CFws?5depth?5?$CFu?5@"}
+{"/rva":3185736,"/size":0,"/vaddr":6445636680,"@id":"??_C@_0CN@NDMGJHHD@RtlStringCchCopyW?5?$CFws?5depth?5?$CFu?5@"}
 {"/rva":2636200,"/size":0,"/vaddr":6445087144,"@id":"??_C@_0DB@CGJFCOLO@InitializeSuspendFolderPolicyAn@"}
 {"/rva":2866336,"/size":0,"/vaddr":6445317280,"@id":"??_C@_0L@FOPGPHIC@FwArrayCat@"}
 {"/rva":2641904,"/size":0,"/vaddr":6445092848,"@id":"??_C@_0L@MGIPKLEO@ClipCursor@"}

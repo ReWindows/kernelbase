@@ -14,7 +14,7 @@
 {"/rva":2516008,"/size":0,"/vaddr":6444966952,"@id":"??_C@_0BD@HDHEDHKP@CreateFileFromAppW@"}
 {"/rva":2800232,"/size":0,"/vaddr":6445251176,"@id":"??_C@_0BE@BPACEJGB@CredUIStoreSSOCredW@"}
 {"/rva":2817824,"/size":0,"/vaddr":6445268768,"@id":"??_C@_0BE@IPBCEDBM@NetDfsGetClientInfo@"}
-{"/rva":2604760,"/size":0,"/vaddr":6445055704,"@id":"??_C@_0BE@MINKPPID@EngReleaseSemaphore@"}
+{"/rva":2604792,"/size":0,"/vaddr":6445055736,"@id":"??_C@_0BE@MINKPPID@EngReleaseSemaphore@"}
 {"/rva":2649792,"/size":0,"/vaddr":6445100736,"@id":"??_C@_0BE@NCMAKACC@SensorRegisterEvent@"}
 {"/rva":3081800,"/size":0,"/vaddr":6445532744,"@id":"??_C@_0BE@PGJDLOGD@WsWriteStartElement@"}
 {"/rva":2930464,"/size":0,"/vaddr":6445381408,"@id":"??_C@_0BF@CGCKKEH@ASN1BERDecCharString@"}
@@ -49,14 +49,14 @@
 {"/rva":2802192,"/size":0,"/vaddr":6445253136,"@id":"??_C@_0BN@KKKPKDHL@CryptObjectLocatorGetContent@"}
 {"/rva":3099184,"/size":0,"/vaddr":6445550128,"@id":"??_C@_0BN@LLCNGHKP@HttpWebSocketCompleteUpgrade@"}
 {"/rva":2896760,"/size":0,"/vaddr":6445347704,"@id":"??_C@_0BN@NPNIBIEP@GetUniDirectionalAdapterInfo@"}
-{"/rva":2608968,"/size":0,"/vaddr":6445059912,"@id":"??_C@_0BO@BICMLDM@NtGdiComputeXformCoefficients@"}
+{"/rva":2609000,"/size":0,"/vaddr":6445059944,"@id":"??_C@_0BO@BICMLDM@NtGdiComputeXformCoefficients@"}
 {"/rva":2781872,"/size":0,"/vaddr":6445232816,"@id":"??_C@_0BO@CLADMGDB@BluetoothAuthenticateDeviceEx@"}
 {"/rva":2821928,"/size":0,"/vaddr":6445272872,"@id":"??_C@_0BO@FBIKMPCO@DismAddProvisionedAppxPackage@"}
 {"/rva":3082304,"/size":0,"/vaddr":6445533248,"@id":"??_C@_0BO@OHPDGNKC@WsStartReaderCanonicalization@"}
 {"/rva":2859648,"/size":0,"/vaddr":6445310592,"@id":"??_C@_0BP@EIJGPBJE@FilterConnectCommunicationPort@"}
 {"/rva":2501904,"/size":0,"/vaddr":6444952848,"@id":"??_C@_0BP@HAGNDOOM@ProductIdFromPackageFamilyName@"}
 {"/rva":3093280,"/size":0,"/vaddr":6445544224,"@id":"??_C@_0CA@EALLGAHK@WinHttpWebSocketCompleteUpgrade@"}
-{"/rva":2597264,"/size":0,"/vaddr":6445048208,"@id":"??_C@_0CA@EKFEKNC@NtGdiFONTOBJ_pvTrueTypeFontFile@"}
+{"/rva":2597296,"/size":0,"/vaddr":6445048240,"@id":"??_C@_0CA@EKFEKNC@NtGdiFONTOBJ_pvTrueTypeFontFile@"}
 {"/rva":2591688,"/size":0,"/vaddr":6445042632,"@id":"??_C@_0CA@HGNPLDHL@DMUI_DisplayConfigurationResult@"}
 {"/rva":3047776,"/size":0,"/vaddr":6445498720,"@id":"??_C@_0CA@NPCMJCEG@UiaGetReservedNotSupportedValue@"}
 {"/rva":2618744,"/size":0,"/vaddr":6445069688,"@id":"??_C@_0CA@PHPHPBPP@WHvSetVirtualProcessorRegisters@"}
@@ -82,7 +82,7 @@
 {"/rva":3168864,"/size":0,"/vaddr":6445619808,"@id":"??_C@_15HAEFEIFE@?$AA7?$AAE@"}
 {"/rva":3164656,"/size":0,"/vaddr":6445615600,"@id":"??_C@_19CHELHOHE@?$AAS?$AAa?$AAm?$AAr@"}
 {"/rva":2494296,"/size":0,"/vaddr":6444945240,"@id":"??_C@_1BM@CGDIAPDH@?$AAw?$AAi?$AAn?$AAn?$AAl?$AAs?$AAr?$AAe?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":3187352,"/size":0,"/vaddr":6445638296,"@id":"??_C@_1O@KPBFAGIH@?$AAH?$AAo?$AAs?$AAt?$AAI?$AAd@"}
+{"/rva":3187368,"/size":0,"/vaddr":6445638312,"@id":"??_C@_1O@KPBFAGIH@?$AAH?$AAo?$AAs?$AAt?$AAI?$AAd@"}
 {"/rva":105420,"/size":0,"/vaddr":6442556364,"@id":"?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
 {"/rva":546448,"/size":0,"/vaddr":6442997392,"@id":"?PAL_BluetoothFindRadioClose@Nfp@@YAHPEAX@Z"}
 {"/rva":1493568,"/size":16,"/vaddr":6443944512,"@id":"?PAL_ServiceFreeTransientObjectSecurityAttribute@Nfp@@YAJPEAPEAU_SECURITY_ATTRIBUTES@@@Z"}
@@ -262,4 +262,4 @@
 {"/procedure_size":168,"/rva":200788,"/size":168,"/vaddr":6442651732,"@id":"tip::details::ProcessTestManager::TestOpen"}
 {"/rva":637072,"/size":16,"/vaddr":6443088016,"@id":"u_strlen"}
 {"/rva":3490432,"/size":0,"/vaddr":6445941376,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLA"}
-{"/rva":3273368,"/size":0,"/vaddr":6445724312,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3273384,"/size":0,"/vaddr":6445724328,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}

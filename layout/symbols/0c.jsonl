@@ -32,7 +32,7 @@
 {"/rva":2775752,"/size":0,"/vaddr":6445226696,"@id":"??_C@_0BH@IHGLAAKF@BatMeterIconThemeReset@"}
 {"/rva":2795040,"/size":0,"/vaddr":6445245984,"@id":"??_C@_0BH@OLENJLCB@ClusterRegCloseBatchEx@"}
 {"/rva":3109528,"/size":0,"/vaddr":6445560472,"@id":"??_C@_0BH@PKDMFKPH@sqlite3_result_error16@"}
-{"/rva":2610048,"/size":0,"/vaddr":6445060992,"@id":"??_C@_0BI@CHNBAGBB@NtGdiDdBeginMoCompFrame@"}
+{"/rva":2610080,"/size":0,"/vaddr":6445061024,"@id":"??_C@_0BI@CHNBAGBB@NtGdiDdBeginMoCompFrame@"}
 {"/rva":2528376,"/size":0,"/vaddr":6444979320,"@id":"??_C@_0BI@GFANCALD@WerRegisterAppLocalDump@"}
 {"/rva":3080584,"/size":0,"/vaddr":6445531528,"@id":"??_C@_0BI@HNCMIEIN@WebAuthNCtapSendCommand@"}
 {"/rva":2788904,"/size":0,"/vaddr":6445239848,"@id":"??_C@_0BI@LGEGHDLN@CM_Get_Next_Log_Conf_Ex@"}
@@ -104,7 +104,7 @@
 {"/procedure_size":17,"/rva":1399120,"/size":17,"/vaddr":6443850064,"@id":"CSPrintErrorLineFile"}
 {"/procedure_size":7,"/rva":1479648,"/size":7,"/vaddr":6443930592,"@id":"CStdStubBuffer_Invoke"}
 {"/procedure_size":17,"/rva":1408992,"/size":17,"/vaddr":6443859936,"@id":"CertCloseServerOcspResponse"}
-{"/rva":3304991,"/size":0,"/vaddr":6445755935,"@id":"CloseThreadpool"}
+{"/rva":3305007,"/size":0,"/vaddr":6445755951,"@id":"CloseThreadpool"}
 {"/procedure_size":7,"/rva":1480320,"/size":7,"/vaddr":6443931264,"@id":"CoGetStdMarshalEx"}
 {"/rva":1432368,"/size":32,"/vaddr":6443883312,"@id":"CreateTouchTooltip"}
 {"/procedure_size":29,"/rva":1382032,"/size":29,"/vaddr":6443832976,"@id":"CredGetSessionTypes"}
