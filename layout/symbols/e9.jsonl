@@ -6,7 +6,7 @@
 {"/rva":2948832,"/size":0,"/vaddr":6445399776,"@id":"??_C@_09DDCKJDFN@DsUnBindW@"}
 {"/rva":2848960,"/size":0,"/vaddr":6445299904,"@id":"??_C@_09HFJGIODF@JetUpdate@"}
 {"/rva":3131048,"/size":0,"/vaddr":6445581992,"@id":"??_C@_09LOHNDPCG@InetPtonW@"}
-{"/rva":3190888,"/size":0,"/vaddr":6445641832,"@id":"??_C@_0BA@ELKGOGDA@?$CFhu?4?$CFhu?4?$CFhu?4?$CFhu@"}
+{"/rva":3190904,"/size":0,"/vaddr":6445641848,"@id":"??_C@_0BA@ELKGOGDA@?$CFhu?4?$CFhu?4?$CFhu?4?$CFhu@"}
 {"/rva":2885304,"/size":0,"/vaddr":6445336248,"@id":"??_C@_0BA@KBCDMEA@HBA_FreeLibrary@"}
 {"/rva":2835392,"/size":0,"/vaddr":6445286336,"@id":"??_C@_0BB@DLPFPHFF@DriverStoreFindW@"}
 {"/rva":2855336,"/size":0,"/vaddr":6445306280,"@id":"??_C@_0BB@ECCLBNKF@EfsReprotectFile@"}
@@ -23,7 +23,7 @@
 {"/rva":3146760,"/size":0,"/vaddr":6445597704,"@id":"??_C@_0BF@FBHCGDHE@PowerReadDescription@"}
 {"/rva":2847592,"/size":0,"/vaddr":6445298536,"@id":"??_C@_0BF@FHMHOMNO@EfsUtilGetCurrentKey@"}
 {"/rva":3101296,"/size":0,"/vaddr":6445552240,"@id":"??_C@_0BF@GKMHKOJG@DeleteUrlCacheEntryA@"}
-{"/rva":2595704,"/size":0,"/vaddr":6445046648,"@id":"??_C@_0BF@IEDJMIBP@NtGdiDvpColorControl@"}
+{"/rva":2595736,"/size":0,"/vaddr":6445046680,"@id":"??_C@_0BF@IEDJMIBP@NtGdiDvpColorControl@"}
 {"/rva":2967296,"/size":0,"/vaddr":6445418240,"@id":"??_C@_0BG@FDMFFB@PeerGraphGetEventData@"}
 {"/rva":2517888,"/size":0,"/vaddr":6444968832,"@id":"??_C@_0BG@OEMDOHFG@DosDateTimeToFileTime@"}
 {"/rva":2794824,"/size":0,"/vaddr":6445245768,"@id":"??_C@_0BG@PECGKNKO@ClusterRegDeleteValue@"}
@@ -76,8 +76,8 @@
 {"/rva":2727408,"/size":0,"/vaddr":6445178352,"@id":"??_C@_0CP@MCJMJBBJ@ext?9ms?9win?9kernelbase?9processth@"}
 {"/rva":2973896,"/size":0,"/vaddr":6445424840,"@id":"??_C@_0DD@DMFKODEG@EnterprisePolicyManagerStore_Ge@"}
 {"/rva":2701328,"/size":0,"/vaddr":6445152272,"@id":"??_C@_0M@HOJIFDLJ@wimgapi?4dll@"}
-{"/rva":3178848,"/size":0,"/vaddr":6445629792,"@id":"??_C@_0M@KMLLHGDP@OpenAppxKey@"}
-{"/rva":3191912,"/size":0,"/vaddr":6445642856,"@id":"??_C@_0N@BCAFEKCH@DispName?5?$CFws@"}
+{"/rva":3178888,"/size":0,"/vaddr":6445629832,"@id":"??_C@_0M@KMLLHGDP@OpenAppxKey@"}
+{"/rva":3191928,"/size":0,"/vaddr":6445642872,"@id":"??_C@_0N@BCAFEKCH@DispName?5?$CFws@"}
 {"/rva":2518384,"/size":0,"/vaddr":6444969328,"@id":"??_C@_0N@CMNFBGGC@GetTempPathA@"}
 {"/rva":3108704,"/size":0,"/vaddr":6445559648,"@id":"??_C@_0N@FFHNKLOL@sqlite3_step@"}
 {"/rva":2789720,"/size":0,"/vaddr":6445240664,"@id":"??_C@_0N@HCKLDEBK@CM_Get_Depth@"}
@@ -88,9 +88,9 @@
 {"/rva":3171608,"/size":0,"/vaddr":6445622552,"@id":"??_C@_1CG@JMAFPDIG@?$AAP?$AAr?$AAe?$AAv?$AAe?$AAn?$AAt?$AAG?$AAe?$AAo?$AAI?$AAd?$AAC?$AAh?$AAa@"}
 {"/rva":3174352,"/size":0,"/vaddr":6445625296,"@id":"??_C@_1CO@OAEEDJJA@?$AAG?$AAe?$AAt?$AAP?$AAu?$AAb?$AAl?$AAi?$AAs?$AAh?$AAe?$AAr?$AAR?$AAo?$AAo@"}
 {"/rva":2697200,"/size":0,"/vaddr":6445148144,"@id":"??_C@_1DE@DJDGLFBG@?$AAG?$AAe?$AAt?$AAO?$AAv?$AAe?$AAr?$AAl?$AAa?$AAp?$AAp?$AAe?$AAd?$AAR?$AAe@"}
-{"/rva":3190000,"/size":0,"/vaddr":6445640944,"@id":"??_C@_1DG@HEJJAGHF@?$AA?$CI?$AAW?$AAI?$AAN?$AA?3?$AA?1?$AA?1?$AAS?$AAY?$AAS?$AAA?$AAP?$AAP?$AAI?$AAD@"}
+{"/rva":3190016,"/size":0,"/vaddr":6445640960,"@id":"??_C@_1DG@HEJJAGHF@?$AA?$CI?$AAW?$AAI?$AAN?$AA?3?$AA?1?$AA?1?$AAS?$AAY?$AAS?$AAA?$AAP?$AAP?$AAI?$AAD@"}
 {"/rva":2498640,"/size":0,"/vaddr":6444949584,"@id":"??_C@_1FC@EIGDPCGG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAf?$AAe?$AAc?$AAl@"}
-{"/rva":3195040,"/size":0,"/vaddr":6445645984,"@id":"??_C@_1JC@MLAFHEJF@?$AAO?$AAS?$AAD?$AAA?$AAT?$AAA?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe@"}
+{"/rva":3195056,"/size":0,"/vaddr":6445646000,"@id":"??_C@_1JC@MLAFHEJF@?$AAO?$AAS?$AAD?$AAA?$AAT?$AAA?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe@"}
 {"/rva":825888,"/size":10996,"/vaddr":6443276832,"@id":"??__Fempty@?1??get_reports@TipRegistryAggregateResultsStorage@details@tip@@QEAAAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@XZ@YAXXZ"}
 {"/rva":84508,"/size":0,"/vaddr":6442535452,"@id":"?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z"}
 {"/rva":610944,"/size":0,"/vaddr":6443061888,"@id":"?ObjectStublessClient14@@YAXXZ"}

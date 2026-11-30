@@ -1,7 +1,7 @@
 {"/rva":766368,"/size":48,"/vaddr":6443217312,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z"}
 {"/rva":1144776,"/size":172,"/vaddr":6443595720,"@id":"??$ReportFailure_NtStatus@$01@details@wil@@YAJPEAXIPEBD110J@Z"}
 {"/rva":1308628,"/size":64,"/vaddr":6443759572,"@id":"??1?$_List_node_emplace_op2@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@std@@QEAA@XZ"}
-{"/rva":3185544,"/size":0,"/vaddr":6445636488,"@id":"??_C@_04DCNKJIEI@i?5?$CFd@"}
+{"/rva":3185560,"/size":0,"/vaddr":6445636504,"@id":"??_C@_04DCNKJIEI@i?5?$CFd@"}
 {"/rva":3136524,"/size":0,"/vaddr":6445587468,"@id":"??_C@_04LJEEFDJB@?4xps@"}
 {"/rva":2850840,"/size":0,"/vaddr":6445301784,"@id":"??_C@_08CEJFIGND@JetInit2@"}
 {"/rva":2744224,"/size":0,"/vaddr":6445195168,"@id":"??_C@_09KJDIDJBE@dpapi?4dll@"}
@@ -19,7 +19,7 @@
 {"/rva":3112816,"/size":0,"/vaddr":6445563760,"@id":"??_C@_0BD@DFBDEHGM@sqlite3_blob_write@"}
 {"/rva":2826784,"/size":0,"/vaddr":6445277728,"@id":"??_C@_0BD@DFBNOBAA@Dns_SendAndRecvUdp@"}
 {"/rva":3012600,"/size":0,"/vaddr":6445463544,"@id":"??_C@_0BD@EDAFAJAK@SczAllocFromAnsiSz@"}
-{"/rva":2600456,"/size":0,"/vaddr":6445051400,"@id":"??_C@_0BD@JJGLLGJL@NtGdiSetBoundsRect@"}
+{"/rva":2600488,"/size":0,"/vaddr":6445051432,"@id":"??_C@_0BD@JJGLLGJL@NtGdiSetBoundsRect@"}
 {"/rva":2968176,"/size":0,"/vaddr":6445419120,"@id":"??_C@_0BD@KBNGGLHO@PdhGetCounterInfoW@"}
 {"/rva":2853088,"/size":0,"/vaddr":6445304032,"@id":"??_C@_0BD@MOPGFBON@JetCreateInstanceW@"}
 {"/rva":3015024,"/size":0,"/vaddr":6445465968,"@id":"??_C@_0BD@NKFGEBMD@RtlHashLUtf8String@"}
@@ -182,7 +182,7 @@
 {"/procedure_size":4,"/rva":677456,"/size":4,"/vaddr":6443128400,"@id":"SamIFree_SAMPR_ENUMERATION_BUFFER"}
 {"/procedure_size":12,"/rva":676544,"/size":12,"/vaddr":6443127488,"@id":"SampLogPrint"}
 {"/rva":431072,"/size":216,"/vaddr":6442882016,"@id":"SetEnvironmentStringsW"}
-{"/rva":3336955,"/size":0,"/vaddr":6445787899,"@id":"SetEventWhenCallbackReturns"}
+{"/rva":3336971,"/size":0,"/vaddr":6445787915,"@id":"SetEventWhenCallbackReturns"}
 {"/procedure_size":7,"/rva":1479120,"/size":7,"/vaddr":6443930064,"@id":"SetHoldParameterInteractionContext"}
 {"/procedure_size":29,"/rva":1512704,"/size":29,"/vaddr":6443963648,"@id":"SpFileQueueGetFlags"}
 {"/procedure_size":4,"/rva":641440,"/size":4,"/vaddr":6443092384,"@id":"StackWalk64"}

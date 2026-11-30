@@ -43,7 +43,7 @@
 {"/rva":2852352,"/size":0,"/vaddr":6445303296,"@id":"??_C@_0BI@JFHFJABN@JetEnableMultiInstanceW@"}
 {"/rva":3018752,"/size":0,"/vaddr":6445469696,"@id":"??_C@_0BI@JFODEOLC@pSetupGetRealSystemTime@"}
 {"/rva":2923968,"/size":0,"/vaddr":6445374912,"@id":"??_C@_0BJ@GGCHJLED@MprConfigInterfaceCreate@"}
-{"/rva":3181304,"/size":0,"/vaddr":6445632248,"@id":"??_C@_0BJ@NHPJHPOJ@RtlAddAccessAllowedAceEx@"}
+{"/rva":3181312,"/size":0,"/vaddr":6445632256,"@id":"??_C@_0BJ@NHPJHPOJ@RtlAddAccessAllowedAceEx@"}
 {"/rva":2918856,"/size":0,"/vaddr":6445369800,"@id":"??_C@_0BK@DOBNILJP@GetAMSubtypeFromD3DFormat@"}
 {"/rva":3127352,"/size":0,"/vaddr":6445578296,"@id":"??_C@_0BK@EAADDMG@WFDCloseOOBPairingSession@"}
 {"/rva":3093808,"/size":0,"/vaddr":6445544752,"@id":"??_C@_0BK@EMLOBLJE@WinHttpQueryDataAvailable@"}
@@ -114,7 +114,7 @@
 {"/procedure_size":7,"/rva":1400416,"/size":7,"/vaddr":6443851360,"@id":"CAFreeCAProperty"}
 {"/procedure_size":7,"/rva":681552,"/size":7,"/vaddr":6443132496,"@id":"CM_Add_Res_Des"}
 {"/procedure_size":43,"/rva":11352,"/size":43,"/vaddr":6442462296,"@id":"ConvertChar"}
-{"/rva":3305760,"/size":0,"/vaddr":6445756704,"@id":"CopyMemoryNonTemporal"}
+{"/rva":3305776,"/size":0,"/vaddr":6445756720,"@id":"CopyMemoryNonTemporal"}
 {"/rva":1502896,"/size":32,"/vaddr":6443953840,"@id":"CreateRandomAccessStreamOnPlaceholderFile"}
 {"/rva":735920,"/size":188,"/vaddr":6443186864,"@id":"DeleteVolumeMountPointW"}
 {"/procedure_size":29,"/rva":1424736,"/size":29,"/vaddr":6443875680,"@id":"DevObjGetDeviceProperty"}
@@ -311,4 +311,4 @@
 {"/rva":704192,"/size":0,"/vaddr":6443155136,"@id":"sqlite3_db_cacheflush"}
 {"/rva":705408,"/size":0,"/vaddr":6443156352,"@id":"sqlite3_result_error_toobig"}
 {"/procedure_size":307,"/rva":203692,"/size":307,"/vaddr":6442654636,"@id":"tip::details::ProcessTestManager::TestUnlockData"}
-{"/rva":3273144,"/size":0,"/vaddr":6445724088,"@id":"ext-ms-win-kernelbase-processthread-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":3273160,"/size":0,"/vaddr":6445724104,"@id":"ext-ms-win-kernelbase-processthread-l1-1-2_NULL_THUNK_DATA_DLN"}

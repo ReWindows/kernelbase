@@ -1,5 +1,5 @@
 {"/rva":1577584,"/size":0,"/vaddr":6444028528,"@id":"??_7ProcessCreationTraceProvider@@6B@"}
-{"/rva":3190624,"/size":0,"/vaddr":6445641568,"@id":"??_C@_04JLIFPFAM@lpt1@"}
+{"/rva":3190640,"/size":0,"/vaddr":6445641584,"@id":"??_C@_04JLIFPFAM@lpt1@"}
 {"/rva":3105656,"/size":0,"/vaddr":6445556600,"@id":"??_C@_07CDIPABEA@GetJobA@"}
 {"/rva":3059008,"/size":0,"/vaddr":6445509952,"@id":"??_C@_08NPKGCNEH@IsIconic@"}
 {"/rva":2967112,"/size":0,"/vaddr":6445418056,"@id":"??_C@_0BA@BEFCKOFM@PeerGraphListen@"}
@@ -31,7 +31,7 @@
 {"/rva":3129432,"/size":0,"/vaddr":6445580376,"@id":"??_C@_0BH@CFMBLMJM@WMCreateProfileManager@"}
 {"/rva":2568952,"/size":0,"/vaddr":6445019896,"@id":"??_C@_0BH@DCGGGJPG@UserContextExtSetToken@"}
 {"/rva":2502848,"/size":0,"/vaddr":6444953792,"@id":"??_C@_0BH@EPLLMDON@VerifyPackageFullNameA@"}
-{"/rva":3181280,"/size":0,"/vaddr":6445632224,"@id":"??_C@_0BH@EPNIPBJD@RtlQueryInformationAcl@"}
+{"/rva":3181288,"/size":0,"/vaddr":6445632232,"@id":"??_C@_0BH@EPNIPBJD@RtlQueryInformationAcl@"}
 {"/rva":2932616,"/size":0,"/vaddr":6445383560,"@id":"??_C@_0BH@LMBOAFIJ@CtfImeEnumRegisterWord@"}
 {"/rva":3022168,"/size":0,"/vaddr":6445473112,"@id":"??_C@_0BH@NOPEAHCA@SetupDiGetClassDevsExW@"}
 {"/rva":2767000,"/size":0,"/vaddr":6445217944,"@id":"??_C@_0BI@BJNODIBF@LsaSetInformationPolicy@"}

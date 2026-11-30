@@ -35,7 +35,7 @@
 {"/rva":3003936,"/size":0,"/vaddr":6445454880,"@id":"??_C@_0BJ@MNPEOOKA@SampGetExtendedAttribute@"}
 {"/rva":3129776,"/size":0,"/vaddr":6445580720,"@id":"??_C@_0BK@DHDIEDPG@WSCSetApplicationCategory@"}
 {"/rva":2508312,"/size":0,"/vaddr":6444959256,"@id":"??_C@_0BK@DIIIOKIA@ApiSetQueryApiSetPresence@"}
-{"/rva":2610088,"/size":0,"/vaddr":6445061032,"@id":"??_C@_0BK@HDLOBBOG@NtGdiDdCanCreateD3DBuffer@"}
+{"/rva":2610120,"/size":0,"/vaddr":6445061064,"@id":"??_C@_0BK@HDLOBBOG@NtGdiDdCanCreateD3DBuffer@"}
 {"/rva":3140112,"/size":0,"/vaddr":6445591056,"@id":"??_C@_0BK@IBEPHKHF@QueryLocalUserServiceName@"}
 {"/rva":2585456,"/size":0,"/vaddr":6445036400,"@id":"??_C@_0BK@PKGIHGMM@GetLicenseProtocolVersion@"}
 {"/rva":2543976,"/size":0,"/vaddr":6444994920,"@id":"??_C@_0BL@BKBFFFJL@CPSSPeekStringSettingByKey@"}
@@ -52,9 +52,9 @@
 {"/rva":2785184,"/size":0,"/vaddr":6445236128,"@id":"??_C@_0CC@CJEOFIKC@CDPCreateCallbackNotifierIntern@"}
 {"/rva":2865776,"/size":0,"/vaddr":6445316720,"@id":"??_C@_0CC@JEANKPIH@FwCreateSDDLStringFromPolicyApp@"}
 {"/rva":2842120,"/size":0,"/vaddr":6445293064,"@id":"??_C@_0CC@NBGKNGGE@DusmGetConnectionListNetworkUsa@"}
-{"/rva":3180504,"/size":0,"/vaddr":6445631448,"@id":"??_C@_0CD@IDLMELJB@GetStateRootSubfolderPath?5SETTI@"}
+{"/rva":3180512,"/size":0,"/vaddr":6445631456,"@id":"??_C@_0CD@IDLMELJB@GetStateRootSubfolderPath?5SETTI@"}
 {"/rva":2812360,"/size":0,"/vaddr":6445263304,"@id":"??_C@_0CD@ILJMDDNM@DavCheckAndConvertHttpUrlToUncN@"}
-{"/rva":2598464,"/size":0,"/vaddr":6445049408,"@id":"??_C@_0CE@LDBEBLFN@NtGdiGetOutlineTextMetricsInter@"}
+{"/rva":2598496,"/size":0,"/vaddr":6445049440,"@id":"??_C@_0CE@LDBEBLFN@NtGdiGetOutlineTextMetricsInter@"}
 {"/rva":2750696,"/size":0,"/vaddr":6445201640,"@id":"??_C@_0CE@MEGAGNNI@api?9ms?9win?9security?9base?9l1?92?91@"}
 {"/rva":2970712,"/size":0,"/vaddr":6445421656,"@id":"??_C@_0CF@JPMNPFHI@SettingsManagerStore_ReleaseWnf@"}
 {"/rva":2757824,"/size":0,"/vaddr":6445208768,"@id":"??_C@_0CG@EELMIDGN@api?9ms?9win?9core?9psm?9rtimer?9l1?91@"}
@@ -166,7 +166,7 @@
 {"/procedure_size":4,"/rva":669616,"/size":4,"/vaddr":6443120560,"@id":"RegMergeOnlyMachinePolicy"}
 {"/rva":290528,"/size":768,"/vaddr":6442741472,"@id":"RegQueryValueExW"}
 {"/procedure_size":4,"/rva":691712,"/size":4,"/vaddr":6443142656,"@id":"ReleaseBindInfo"}
-{"/rva":3334834,"/size":0,"/vaddr":6445785778,"@id":"RemoveVectoredExceptionHandler"}
+{"/rva":3334850,"/size":0,"/vaddr":6445785794,"@id":"RemoveVectoredExceptionHandler"}
 {"/procedure_size":7,"/rva":680320,"/size":7,"/vaddr":6443131264,"@id":"RtlInitLUnicodeStringFromUnicodeString"}
 {"/procedure_size":7,"/rva":1491872,"/size":7,"/vaddr":6443942816,"@id":"SHPropStgReadMultiple"}
 {"/procedure_size":7,"/rva":674720,"/size":7,"/vaddr":6443125664,"@id":"SamCreateGroupInDomain"}

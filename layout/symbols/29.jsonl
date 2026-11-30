@@ -1,6 +1,6 @@
 {"/procedure_size":198,"/rva":61428,"/size":198,"/vaddr":6442512372,"@id":"<lambda_00da2d6245fac3de08f794a295b2f3b3>::operator()"}
 {"/rva":2791536,"/size":0,"/vaddr":6445242480,"@id":"??_C@_08FBKPJHKJ@JsEquals@"}
-{"/rva":2605744,"/size":0,"/vaddr":6445056688,"@id":"??_C@_09PBMBPNCK@GdiEntry2@"}
+{"/rva":2605776,"/size":0,"/vaddr":6445056720,"@id":"??_C@_09PBMBPNCK@GdiEntry2@"}
 {"/rva":2883048,"/size":0,"/vaddr":6445333992,"@id":"??_C@_0BA@BLDKBBKJ@GdipCreatePath2@"}
 {"/rva":2508632,"/size":0,"/vaddr":6444959576,"@id":"??_C@_0BA@FNMNFHGE@GlobalFindAtomW@"}
 {"/rva":3027240,"/size":0,"/vaddr":6445478184,"@id":"??_C@_0BA@HLDBALKH@FindExecutableW@"}
@@ -26,7 +26,7 @@
 {"/rva":2550176,"/size":0,"/vaddr":6445001120,"@id":"??_C@_0BG@FIFCAMK@AssocCreateForClasses@"}
 {"/rva":2951440,"/size":0,"/vaddr":6445402384,"@id":"??_C@_0BG@MBHJNOKE@GetNamedSecurityInfoW@"}
 {"/rva":2632192,"/size":0,"/vaddr":6445083136,"@id":"??_C@_0BG@OEPGDFGE@RemoveInjectionDevice@"}
-{"/rva":2596872,"/size":0,"/vaddr":6445047816,"@id":"??_C@_0BG@PFFFFJHN@NtGdiEngUnlockSurface@"}
+{"/rva":2596904,"/size":0,"/vaddr":6445047848,"@id":"??_C@_0BG@PFFFFJHN@NtGdiEngUnlockSurface@"}
 {"/rva":2923216,"/size":0,"/vaddr":6445374160,"@id":"??_C@_0BH@CNLNOMEP@MprConfigServerConnect@"}
 {"/rva":3073896,"/size":0,"/vaddr":6445524840,"@id":"??_C@_0BH@ECGHMACD@BreakMirrorVirtualDisk@"}
 {"/rva":2529208,"/size":0,"/vaddr":6444980152,"@id":"??_C@_0BH@ELDDNMMN@RoGetActivationFactory@"}
@@ -44,7 +44,7 @@
 {"/rva":3039232,"/size":0,"/vaddr":6445490176,"@id":"??_C@_0BK@GPKFIMJP@TetheringStopSharingAsync@"}
 {"/rva":2980944,"/size":0,"/vaddr":6445431888,"@id":"??_C@_0BK@ILHMKNEL@InitVariantFromInt16Array@"}
 {"/rva":2994848,"/size":0,"/vaddr":6445445792,"@id":"??_C@_0BL@GPFJNFLJ@NdrGetSimpleTypeMemorySize@"}
-{"/rva":2601040,"/size":0,"/vaddr":6445051984,"@id":"??_C@_0BL@IJINKLCG@NtGdiStretchDIBitsInternal@"}
+{"/rva":2601072,"/size":0,"/vaddr":6445052016,"@id":"??_C@_0BL@IJINKLCG@NtGdiStretchDIBitsInternal@"}
 {"/rva":2641984,"/size":0,"/vaddr":6445092928,"@id":"??_C@_0BM@BFBMODII@RegisterSessionWorkerThread@"}
 {"/rva":2903840,"/size":0,"/vaddr":6445354784,"@id":"??_C@_0BM@DGNGJCD@NetEnumerateServiceAccounts@"}
 {"/rva":2805392,"/size":0,"/vaddr":6445256336,"@id":"??_C@_0BM@JNPAHNPJ@CertCloseServerOcspResponse@"}
@@ -62,10 +62,10 @@
 {"/rva":2785952,"/size":0,"/vaddr":6445236896,"@id":"??_C@_0CD@GOGOIPBF@CDPCreateActivityStoreInfoInter@"}
 {"/rva":2663352,"/size":0,"/vaddr":6445114296,"@id":"??_C@_0CF@HHKILAOH@MemUtilIsProcessGroupTooLargeFo@"}
 {"/rva":2700952,"/size":0,"/vaddr":6445151896,"@id":"??_C@_0CG@PBBKHKFG@windowsperformancerecordercontr@"}
-{"/rva":3178488,"/size":0,"/vaddr":6445629432,"@id":"??_C@_0CG@PPKEFKIA@RemoveStateNameFromList?5?$CFws?5?$CFws@"}
+{"/rva":3178464,"/size":0,"/vaddr":6445629408,"@id":"??_C@_0CG@PPKEFKIA@RemoveStateNameFromList?5?$CFws?5?$CFws@"}
 {"/rva":2752400,"/size":0,"/vaddr":6445203344,"@id":"??_C@_0CI@EPIAACCA@api?9ms?9win?9rtcore?9navigation?9l1@"}
 {"/rva":2714784,"/size":0,"/vaddr":6445165728,"@id":"??_C@_0CI@HEOGPPCI@ext?9ms?9win?9security?9chambers?9l1@"}
-{"/rva":3183712,"/size":0,"/vaddr":6445634656,"@id":"??_C@_0CM@PKDEOGLB@RegCreateKeyExW?5?$CFws?5depth?5?$CFu?5di@"}
+{"/rva":3183728,"/size":0,"/vaddr":6445634672,"@id":"??_C@_0CM@PKDEOGLB@RegCreateKeyExW?5?$CFws?5depth?5?$CFu?5di@"}
 {"/rva":2971120,"/size":0,"/vaddr":6445422064,"@id":"??_C@_0DE@FHAFLEPB@PolicyManager_GetSystemPolicy_A@"}
 {"/rva":2973688,"/size":0,"/vaddr":6445424632,"@id":"??_C@_0DJ@JDEFNICC@EnterprisePolicyManagerStore_Is@"}
 {"/rva":3027552,"/size":0,"/vaddr":6445478496,"@id":"??_C@_0L@MGMCEOFG@wnsprintfW@"}
@@ -76,7 +76,7 @@
 {"/rva":2535096,"/size":0,"/vaddr":6444986040,"@id":"??_C@_0M@MGLIEHCI@D3DKMTEvict@"}
 {"/rva":3108112,"/size":0,"/vaddr":6445559056,"@id":"??_C@_0O@CMEAJGNP@sqlite3_trace@"}
 {"/rva":2875720,"/size":0,"/vaddr":6445326664,"@id":"??_C@_0O@CNIFDFPA@SetBoundsRect@"}
-{"/rva":2600992,"/size":0,"/vaddr":6445051936,"@id":"??_C@_0O@EKLOJCHK@NtGdiStartDoc@"}
+{"/rva":2601024,"/size":0,"/vaddr":6445051968,"@id":"??_C@_0O@EKLOJCHK@NtGdiStartDoc@"}
 {"/rva":2932144,"/size":0,"/vaddr":6445383088,"@id":"??_C@_0O@EPKAAPEF@TF_CUASAppFix@"}
 {"/rva":2862832,"/size":0,"/vaddr":6445313776,"@id":"??_C@_0O@JHHJFOMP@FwStringCopyA@"}
 {"/rva":3143568,"/size":0,"/vaddr":6445594512,"@id":"??_C@_0O@KGGKBBLF@DeleteService@"}

@@ -22,7 +22,7 @@
 {"/rva":2929648,"/size":0,"/vaddr":6445380592,"@id":"??_C@_0BE@BDLPALNF@ASN1BEREncBitString@"}
 {"/rva":2543160,"/size":0,"/vaddr":6444994104,"@id":"??_C@_0BE@DPLOLOPN@PerfOpenQueryHandle@"}
 {"/rva":3134856,"/size":0,"/vaddr":6445585800,"@id":"??_C@_0BE@EBMMMCAO@WwanProfileLoadFile@"}
-{"/rva":2602448,"/size":0,"/vaddr":6445053392,"@id":"??_C@_0BE@FPDOPJKP@SetBitmapAttributes@"}
+{"/rva":2602480,"/size":0,"/vaddr":6445053424,"@id":"??_C@_0BE@FPDOPJKP@SetBitmapAttributes@"}
 {"/rva":3141896,"/size":0,"/vaddr":6445592840,"@id":"??_C@_0BE@JCHMKLLJ@GetTraceEnableLevel@"}
 {"/rva":2544664,"/size":0,"/vaddr":6444995608,"@id":"??_C@_0BE@NCPCIHKO@AddVisualIdentifier@"}
 {"/rva":2898240,"/size":0,"/vaddr":6445349184,"@id":"??_C@_0BE@OFOOFCPL@GetIcmpStatisticsEx@"}
@@ -49,7 +49,7 @@
 {"/rva":2811032,"/size":0,"/vaddr":6445261976,"@id":"??_C@_0BI@MMCNEKAC@OfflineFilesQueryStatus@"}
 {"/rva":2934288,"/size":0,"/vaddr":6445385232,"@id":"??_C@_0BJ@BMLNIBMO@MsiApplyMultiplePatchesW@"}
 {"/rva":2869968,"/size":0,"/vaddr":6445320912,"@id":"??_C@_0BJ@GFFMBLGG@CreateDefaultAuthAppRule@"}
-{"/rva":2608912,"/size":0,"/vaddr":6445059856,"@id":"??_C@_0BJ@GIFPJDDK@NtGdiColorCorrectPalette@"}
+{"/rva":2608944,"/size":0,"/vaddr":6445059888,"@id":"??_C@_0BJ@GIFPJDDK@NtGdiColorCorrectPalette@"}
 {"/rva":2870624,"/size":0,"/vaddr":6445321568,"@id":"??_C@_0BJ@KMNLGKHI@IPsecSaContextSubscribe0@"}
 {"/rva":3106320,"/size":0,"/vaddr":6445557264,"@id":"??_C@_0BJ@LMFNCGJJ@DeletePrinterConnectionW@"}
 {"/rva":2528400,"/size":0,"/vaddr":6444979344,"@id":"??_C@_0BK@EEOBEJED@WerUnregisterAppLocalDump@"}
@@ -294,4 +294,4 @@
 {"/rva":704432,"/size":16,"/vaddr":6443155376,"@id":"sqlite3_create_filename"}
 {"/rva":704192,"/size":0,"/vaddr":6443155136,"@id":"sqlite3_db_release_memory"}
 {"/rva":3490800,"/size":0,"/vaddr":6445941744,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":3280256,"/size":0,"/vaddr":6445731200,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3280272,"/size":0,"/vaddr":6445731216,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLB"}

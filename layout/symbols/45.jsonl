@@ -40,9 +40,9 @@
 {"/rva":2665392,"/size":0,"/vaddr":6445116336,"@id":"??_C@_0BG@DLDMOLLF@WerUIpDefSubclassProc@"}
 {"/rva":3143544,"/size":0,"/vaddr":6445594488,"@id":"??_C@_0BG@LPHFFLAA@DeregisterEventSource@"}
 {"/rva":2786728,"/size":0,"/vaddr":6445237672,"@id":"??_C@_0BG@PCFKGKDC@CAGetCertTypeProperty@"}
-{"/rva":2599256,"/size":0,"/vaddr":6445050200,"@id":"??_C@_0BH@CBAEPKMM@NtGdiIntersectClipRect@"}
+{"/rva":2599288,"/size":0,"/vaddr":6445050232,"@id":"??_C@_0BH@CBAEPKMM@NtGdiIntersectClipRect@"}
 {"/rva":2616288,"/size":0,"/vaddr":6445067232,"@id":"??_C@_0BH@CEAICMKK@HcsRevokeVmGroupAccess@"}
-{"/rva":2606768,"/size":0,"/vaddr":6445057712,"@id":"??_C@_0BH@CPEALBPC@GetCharABCWidthsFloatW@"}
+{"/rva":2606800,"/size":0,"/vaddr":6445057744,"@id":"??_C@_0BH@CPEALBPC@GetCharABCWidthsFloatW@"}
 {"/rva":2668696,"/size":0,"/vaddr":6445119640,"@id":"??_C@_0BH@DDCIPCJE@CreatePhoneAppBarProxy@"}
 {"/rva":2648952,"/size":0,"/vaddr":6445099896,"@id":"??_C@_0BH@NAOECBOG@ShutdownExPrintReasons@"}
 {"/rva":2967000,"/size":0,"/vaddr":6445417944,"@id":"??_C@_0BH@NLGDKFKC@PeerGraphRegisterEvent@"}
@@ -101,10 +101,10 @@
 {"/rva":2803664,"/size":0,"/vaddr":6445254608,"@id":"??_C@_0O@IGLCKIGD@CertSaveStore@"}
 {"/rva":2700488,"/size":0,"/vaddr":6445151432,"@id":"??_C@_0P@FHGELCBN@wpaxholder?4dll@"}
 {"/rva":2517120,"/size":0,"/vaddr":6444968064,"@id":"??_C@_0P@HDKJJMCM@OpenJobObjectW@"}
-{"/rva":3181136,"/size":0,"/vaddr":6445632080,"@id":"??_C@_0P@KKPBONGB@RegCreateKeyEx@"}
+{"/rva":3181144,"/size":0,"/vaddr":6445632088,"@id":"??_C@_0P@KKPBONGB@RegCreateKeyEx@"}
 {"/rva":3167056,"/size":0,"/vaddr":6445618000,"@id":"??_C@_15ODBCGHBP@?$AAq?$AAt@"}
 {"/rva":2487328,"/size":0,"/vaddr":6444938272,"@id":"??_C@_1FC@GCPDABOO@?$AAX?$AAb?$AAo?$AAx?$AA?4?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AAT?$AAr?$AAo@"}
-{"/rva":3190440,"/size":0,"/vaddr":6445641384,"@id":"??_C@_1M@CDOFHCHO@?$AAa?$AAr?$AAm?$AA6?$AA4@"}
+{"/rva":3190456,"/size":0,"/vaddr":6445641400,"@id":"??_C@_1M@CDOFHCHO@?$AAa?$AAr?$AAm?$AA6?$AA4@"}
 {"/rva":74160,"/size":0,"/vaddr":6442525104,"@id":"?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGPEAPEAG@Z"}
 {"/rva":690192,"/size":16,"/vaddr":6443141136,"@id":"?GetZoneAgnosticSecurityIdFromUri@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@PEAEPEAK_K@Z"}
 {"/rva":1519904,"/size":0,"/vaddr":6443970848,"@id":"?LoadJsonFromFile@@YAJPEBGPEAPEAUIJsonValue@@@Z"}

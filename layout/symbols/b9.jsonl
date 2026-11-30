@@ -1,5 +1,5 @@
 {"/rva":1248352,"/size":96,"/vaddr":6443699296,"@id":"??R?$__func@V<lambda_7c31f4b771a944a04be3eb69c7761320>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z"}
-{"/rva":2607936,"/size":0,"/vaddr":6445058880,"@id":"??_C@_07BDGKPMCH@LineDDA@"}
+{"/rva":2607968,"/size":0,"/vaddr":6445058912,"@id":"??_C@_07BDGKPMCH@LineDDA@"}
 {"/rva":2629904,"/size":0,"/vaddr":6445080848,"@id":"??_C@_07JGJDNKNM@ToAscii@"}
 {"/rva":2704120,"/size":0,"/vaddr":6445155064,"@id":"??_C@_07OPODLDBJ@pdh?4dll@"}
 {"/rva":3064800,"/size":0,"/vaddr":6445515744,"@id":"??_C@_09NDIPLPHO@CharPrevA@"}
@@ -45,7 +45,7 @@
 {"/rva":2702440,"/size":0,"/vaddr":6445153384,"@id":"??_C@_0BH@HPKHFCCD@textinputframework?4dll@"}
 {"/rva":3130592,"/size":0,"/vaddr":6445581536,"@id":"??_C@_0BH@IJKLFIKC@WSAGetOverlappedResult@"}
 {"/rva":2870656,"/size":0,"/vaddr":6445321600,"@id":"??_C@_0BH@LIDKHBNA@IPsecSaContextGetById0@"}
-{"/rva":2598680,"/size":0,"/vaddr":6445049624,"@id":"??_C@_0BI@CFNBPBMP@NtGdiGetRealizationInfo@"}
+{"/rva":2598712,"/size":0,"/vaddr":6445049656,"@id":"??_C@_0BI@CFNBPBMP@NtGdiGetRealizationInfo@"}
 {"/rva":3142456,"/size":0,"/vaddr":6445593400,"@id":"??_C@_0BI@DOBPCBKO@GetKernelObjectSecurity@"}
 {"/rva":2907600,"/size":0,"/vaddr":6445358544,"@id":"??_C@_0BI@IJJLEOFI@LsaIAuditAccountLogonEx@"}
 {"/rva":2523184,"/size":0,"/vaddr":6444974128,"@id":"??_C@_0BJ@OFMMMAJE@PsmQueryQuotaInformation@"}
@@ -97,7 +97,7 @@
 {"/rva":2874608,"/size":0,"/vaddr":6445325552,"@id":"??_C@_0P@HIBPOBE@FaxEnumJobsExA@"}
 {"/rva":3088592,"/size":0,"/vaddr":6445539536,"@id":"??_C@_0P@IFLBDEGK@WerUITerminate@"}
 {"/rva":2875288,"/size":0,"/vaddr":6445326232,"@id":"??_C@_0P@KLPJJNCN@SetWindowExtEx@"}
-{"/rva":2597008,"/size":0,"/vaddr":6445047952,"@id":"??_C@_0P@KNFALGMM@NtGdiExtEscape@"}
+{"/rva":2597040,"/size":0,"/vaddr":6445047984,"@id":"??_C@_0P@KNFALGMM@NtGdiExtEscape@"}
 {"/rva":2867208,"/size":0,"/vaddr":6445318152,"@id":"??_C@_0P@LKHFJCOJ@FwSidsToString@"}
 {"/rva":2941488,"/size":0,"/vaddr":6445392432,"@id":"??_C@_0P@NGMNOKDM@NetSetupCommit@"}
 {"/rva":3170288,"/size":0,"/vaddr":6445621232,"@id":"??_C@_15DEEIIKJJ@?$PP?R?$AAE@"}
@@ -150,7 +150,7 @@
 {"/rva":317868,"/size":52,"/vaddr":6442768812,"@id":"GetSystemLocaleHashNode"}
 {"/procedure_size":7,"/rva":640448,"/size":7,"/vaddr":6443091392,"@id":"IEOpStateSetData"}
 {"/rva":1437856,"/size":16,"/vaddr":6443888800,"@id":"IndexedDB_BrowserQuota_DeleteWebsiteDatabases"}
-{"/rva":3322672,"/size":0,"/vaddr":6445773616,"@id":"InterlockedFlushSList"}
+{"/rva":3322688,"/size":0,"/vaddr":6445773632,"@id":"InterlockedFlushSList"}
 {"/procedure_size":7,"/rva":641904,"/size":7,"/vaddr":6443092848,"@id":"InternalDeleteUnicastIpAddressEntry"}
 {"/rva":751668,"/size":0,"/vaddr":6443202612,"@id":"IsBaseRegLoadKeyPresent"}
 {"/rva":387952,"/size":128,"/vaddr":6442838896,"@id":"IsCharSpaceW"}

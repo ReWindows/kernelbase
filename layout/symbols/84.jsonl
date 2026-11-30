@@ -72,7 +72,7 @@
 {"/rva":2717768,"/size":0,"/vaddr":6445168712,"@id":"??_C@_0DB@DNCNLKGI@ext?9ms?9win?9rtcore?9minuser?9priva@"}
 {"/rva":2972640,"/size":0,"/vaddr":6445423584,"@id":"??_C@_0EB@JKDJOAK@PolicyManager_GetDeviceLockPoli@"}
 {"/rva":2972496,"/size":0,"/vaddr":6445423440,"@id":"??_C@_0EF@JIDJGEJK@PolicyManager_GetDeviceLockPoli@"}
-{"/rva":3192864,"/size":0,"/vaddr":6445643808,"@id":"??_C@_0FG@GBIICICN@onecore?2private?2base?2inc?2appmod@"}
+{"/rva":3192880,"/size":0,"/vaddr":6445643824,"@id":"??_C@_0FG@GBIICICN@onecore?2private?2base?2inc?2appmod@"}
 {"/rva":2702528,"/size":0,"/vaddr":6445153472,"@id":"??_C@_0L@EJKIIGNO@tapi32?4dll@"}
 {"/rva":3144240,"/size":0,"/vaddr":6445595184,"@id":"??_C@_0M@EKEGHADD@CredDeleteA@"}
 {"/rva":2700552,"/size":0,"/vaddr":6445151496,"@id":"??_C@_0M@IJOKDCEK@wmiclnt?4dll@"}
@@ -82,9 +82,9 @@
 {"/rva":3019440,"/size":0,"/vaddr":6445470384,"@id":"??_C@_0P@EIEDPEKI@SetupLogErrorW@"}
 {"/rva":2678024,"/size":0,"/vaddr":6445128968,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd@"}
 {"/rva":2694928,"/size":0,"/vaddr":6445145872,"@id":"??_C@_19JEAEMCMG@?$AAl?$AAp?$AAt?$AA4@"}
-{"/rva":3201944,"/size":0,"/vaddr":6445652888,"@id":"??_C@_1CC@PBHIKADN@?$AA?9?$AA?9?$AAi?$AAn?$AAh?$AAe?$AAr?$AAi?$AAt?$AAc?$AAu?$AAr?$AAs?$AAo?$AAr@"}
+{"/rva":3201960,"/size":0,"/vaddr":6445652904,"@id":"??_C@_1CC@PBHIKADN@?$AA?9?$AA?9?$AAi?$AAn?$AAh?$AAe?$AAr?$AAi?$AAt?$AAc?$AAu?$AAr?$AAs?$AAo?$AAr@"}
 {"/rva":2494592,"/size":0,"/vaddr":6444945536,"@id":"??_C@_1DM@EIIGPCD@?$AAP?$AAe?$AAn?$AAd?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAR?$AAe?$AAn?$AAa@"}
-{"/rva":3188128,"/size":0,"/vaddr":6445639072,"@id":"??_C@_1EG@EAHEOLCN@?$AAF?$AAi?$AAl?$AAe?$AAT?$AAy?$AAp?$AAe?$AAA?$AAs?$AAs?$AAo?$AAc?$AAi?$AAa@"}
+{"/rva":3188144,"/size":0,"/vaddr":6445639088,"@id":"??_C@_1EG@EAHEOLCN@?$AAF?$AAi?$AAl?$AAe?$AAT?$AAy?$AAp?$AAe?$AAA?$AAs?$AAs?$AAo?$AAc?$AAi?$AAa@"}
 {"/rva":3165160,"/size":0,"/vaddr":6445616104,"@id":"??_C@_1O@IOFBOOI@?$AAK?$AAo?$AAr?$AAe?$AAa?$AAn@"}
 {"/rva":1187748,"/size":216,"/vaddr":6443638692,"@id":"?Get@AppUriHandlerIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@AppUriHandler_NoThrow@234@AEAV6234@AEA_N@Z"}
 {"/rva":573016,"/size":0,"/vaddr":6443023960,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}

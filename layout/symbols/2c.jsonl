@@ -89,7 +89,7 @@
 {"/rva":3067824,"/size":0,"/vaddr":6445518768,"@id":"??_C@_0N@BIIFHAHE@StreamCopyTo@"}
 {"/rva":3140584,"/size":0,"/vaddr":6445591528,"@id":"??_C@_0O@DNOKPFDH@NpGetUserName@"}
 {"/rva":3126912,"/size":0,"/vaddr":6445577856,"@id":"??_C@_0O@GAJAMMAB@WFDGetOOBBlob@"}
-{"/rva":2608064,"/size":0,"/vaddr":6445059008,"@id":"??_C@_0O@JKKDFJKG@LpkPSMTextOut@"}
+{"/rva":2608096,"/size":0,"/vaddr":6445059040,"@id":"??_C@_0O@JKKDFJKG@LpkPSMTextOut@"}
 {"/rva":2744552,"/size":0,"/vaddr":6445195496,"@id":"??_C@_0O@PNKHOOFA@dhcpcsvc6?4dll@"}
 {"/rva":3052424,"/size":0,"/vaddr":6445503368,"@id":"??_C@_0P@MIEDAKPB@IsAsyncMoniker@"}
 {"/rva":2827152,"/size":0,"/vaddr":6445278096,"@id":"??_C@_0P@PHHKDHAC@Dns_FreeMsgBuf@"}
@@ -98,7 +98,7 @@
 {"/rva":2675848,"/size":0,"/vaddr":6445126792,"@id":"??_C@_1BI@PKOCHLJN@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAh?$AAs?$AA?$CJ?$AA?$FN?$AA?6@"}
 {"/rva":2496288,"/size":0,"/vaddr":6444947232,"@id":"??_C@_1CM@DHJDDPJO@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAS?$AAe?$AAt?$AAu?$AAp?$AAI?$AAn?$AAP?$AAr@"}
 {"/rva":3148288,"/size":0,"/vaddr":6445599232,"@id":"??_C@_1CO@HCAPGOEH@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR@"}
-{"/rva":3187168,"/size":0,"/vaddr":6445638112,"@id":"??_C@_1DG@LAOGMACJ@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAE?$AAx?$AAt?$AAe@"}
+{"/rva":3187184,"/size":0,"/vaddr":6445638128,"@id":"??_C@_1DG@LAOGMACJ@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAE?$AAx?$AAt?$AAe@"}
 {"/rva":3173656,"/size":0,"/vaddr":6445624600,"@id":"??_C@_1DI@JIBNDHFH@?$AAO?$AAp?$AAe?$AAn?$AAS?$AAt?$AAa?$AAt?$AAe?$AAE?$AAx?$AAp?$AAl?$AAi?$AAc@"}
 {"/rva":3166568,"/size":0,"/vaddr":6445617512,"@id":"??_C@_1DI@NCBGGCBD@?$AA?2?$AAN?$AAl?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AAe?$AA?2?$AAA?$AAl?$AAt@"}
 {"/rva":2482944,"/size":0,"/vaddr":6444933888,"@id":"??_C@_1MG@GDJFBAAK@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs@"}
@@ -149,7 +149,7 @@
 {"/procedure_size":29,"/rva":1552000,"/size":29,"/vaddr":6444002944,"@id":"GetUrlCacheEntryInfoW"}
 {"/procedure_size":7,"/rva":1437808,"/size":7,"/vaddr":6443888752,"@id":"GuidFromString"}
 {"/rva":670480,"/size":0,"/vaddr":6443121424,"@id":"HamCloseActivity"}
-{"/rva":3321680,"/size":0,"/vaddr":6445772624,"@id":"HeapFree#1"}
+{"/rva":3321696,"/size":0,"/vaddr":6445772640,"@id":"HeapFree#1"}
 {"/procedure_size":7,"/rva":700768,"/size":7,"/vaddr":6443151712,"@id":"IWICBitmapFrameEncode_WriteSource_Proxy"}
 {"/procedure_size":7,"/rva":645072,"/size":7,"/vaddr":6443096016,"@id":"I_NetLogonGetCapabilities"}
 {"/rva":1270896,"/size":80,"/vaddr":6443721840,"@id":"IsDeveloperModePolicyApplied"}

@@ -1,5 +1,5 @@
 {"/rva":2850856,"/size":0,"/vaddr":6445301800,"@id":"??_C@_07OJPCCEHD@JetInit@"}
-{"/rva":2605856,"/size":0,"/vaddr":6445056800,"@id":"??_C@_09BCDFCEOB@GdiEntry9@"}
+{"/rva":2605888,"/size":0,"/vaddr":6445056832,"@id":"??_C@_09BCDFCEOB@GdiEntry9@"}
 {"/rva":3145752,"/size":0,"/vaddr":6445596696,"@id":"??_C@_09ENBGMGPK@AuditFree@"}
 {"/rva":2953584,"/size":0,"/vaddr":6445404528,"@id":"??_C@_0BA@HEBEPDDD@StringFromGUID2@"}
 {"/rva":2876344,"/size":0,"/vaddr":6445327288,"@id":"??_C@_0BA@HHNPOPIO@GetTextMetricsW@"}
@@ -9,7 +9,7 @@
 {"/rva":2899096,"/size":0,"/vaddr":6445350040,"@id":"??_C@_0BA@OPJAMAHA@DeleteIPAddress@"}
 {"/rva":3090776,"/size":0,"/vaddr":6445541720,"@id":"??_C@_0BB@ONBKHHCF@WinBioImproveEnd@"}
 {"/rva":2939424,"/size":0,"/vaddr":6445390368,"@id":"??_C@_0BC@BDEFIECB@NdfCreateIncident@"}
-{"/rva":2602656,"/size":0,"/vaddr":6445053600,"@id":"??_C@_0BC@KCPPGAND@SetMiterLimitImpl@"}
+{"/rva":2602688,"/size":0,"/vaddr":6445053632,"@id":"??_C@_0BC@KCPPGAND@SetMiterLimitImpl@"}
 {"/rva":3015832,"/size":0,"/vaddr":6445466776,"@id":"??_C@_0BC@KNPKCMDN@RtlDuplicateLBlob@"}
 {"/rva":2630672,"/size":0,"/vaddr":6445081616,"@id":"??_C@_0BC@NHGPJPFD@GetTouchInputInfo@"}
 {"/rva":2949184,"/size":0,"/vaddr":6445400128,"@id":"??_C@_0BC@POAOGGHL@DsReplicaFreeInfo@"}
@@ -71,8 +71,8 @@
 {"/rva":2981672,"/size":0,"/vaddr":6445432616,"@id":"??_C@_0CA@JIMENLGL@InitPropVariantFromDoubleVector@"}
 {"/rva":2731312,"/size":0,"/vaddr":6445182256,"@id":"??_C@_0CA@KLALDEKO@ext?9ms?9win?9fs?9cscapi?9l1?91?91?4dll@"}
 {"/rva":2799256,"/size":0,"/vaddr":6445250200,"@id":"??_C@_0CA@MJODGGGB@CreateDispatcherQueueController@"}
-{"/rva":2595840,"/size":0,"/vaddr":6445046784,"@id":"??_C@_0CA@NDICNIIC@NtGdiDvpGetVideoPortConnectInfo@"}
-{"/rva":3182656,"/size":0,"/vaddr":6445633600,"@id":"??_C@_0CB@FOHHJKND@DuplicateStateContainerHandle?5?$CF@"}
+{"/rva":2595872,"/size":0,"/vaddr":6445046816,"@id":"??_C@_0CA@NDICNIIC@NtGdiDvpGetVideoPortConnectInfo@"}
+{"/rva":3182672,"/size":0,"/vaddr":6445633616,"@id":"??_C@_0CB@FOHHJKND@DuplicateStateContainerHandle?5?$CF@"}
 {"/rva":2845368,"/size":0,"/vaddr":6445296312,"@id":"??_C@_0CB@GFMKBIPA@EdpShouldShowEnterpriseIndicato@"}
 {"/rva":2915424,"/size":0,"/vaddr":6445366368,"@id":"??_C@_0CC@IDNEKAJF@MFDeserializeAttributesFromStre@"}
 {"/rva":2754272,"/size":0,"/vaddr":6445205216,"@id":"??_C@_0CD@DELFBNMC@api?9ms?9win?9eventing?9tdh?9l1?91?91?4@"}

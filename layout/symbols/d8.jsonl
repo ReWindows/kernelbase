@@ -1,4 +1,4 @@
-{"/rva":3190832,"/size":0,"/vaddr":6445641776,"@id":"??_C@_05BKOBEJM@lpt3?4@"}
+{"/rva":3190848,"/size":0,"/vaddr":6445641792,"@id":"??_C@_05BKOBEJM@lpt3?4@"}
 {"/rva":2526528,"/size":0,"/vaddr":6444977472,"@id":"??_C@_09EGJHBDLP@StrCSpnIA@"}
 {"/rva":3058688,"/size":0,"/vaddr":6445509632,"@id":"??_C@_0BA@KKLHGEKD@IsWindowUnicode@"}
 {"/rva":3078056,"/size":0,"/vaddr":6445529000,"@id":"??_C@_0BB@BEKNCBBD@WcmEnterNetQuiet@"}
@@ -22,7 +22,7 @@
 {"/rva":3056208,"/size":0,"/vaddr":6445507152,"@id":"??_C@_0BE@CGIBJMLM@SetForegroundWindow@"}
 {"/rva":2976304,"/size":0,"/vaddr":6445427248,"@id":"??_C@_0BE@FBPGBHOE@VariantToInt32Array@"}
 {"/rva":2995864,"/size":0,"/vaddr":6445446808,"@id":"??_C@_0BE@LAAGBBIE@I_RpcMapWin32Status@"}
-{"/rva":2598928,"/size":0,"/vaddr":6445049872,"@id":"??_C@_0BF@IFGHDLJG@NtGdiGetTextMetricsW@"}
+{"/rva":2598960,"/size":0,"/vaddr":6445049904,"@id":"??_C@_0BF@IFGHDLJG@NtGdiGetTextMetricsW@"}
 {"/rva":2585856,"/size":0,"/vaddr":6445036800,"@id":"??_C@_0BF@IJICBOJI@GetEditionIdFromName@"}
 {"/rva":3047904,"/size":0,"/vaddr":6445498848,"@id":"??_C@_0BG@BMNKECFA@UiaDisconnectProvider@"}
 {"/rva":2978072,"/size":0,"/vaddr":6445429016,"@id":"??_C@_0BG@FOJDCJHK@PropVariantToFileTime@"}
@@ -44,8 +44,8 @@
 {"/rva":2567224,"/size":0,"/vaddr":6445018168,"@id":"??_C@_0BK@FHJPBADA@FreeAppExecutionAliasInfo@"}
 {"/rva":2832840,"/size":0,"/vaddr":6445283784,"@id":"??_C@_0BK@INGAOCFB@DnsAcquireContextHandle_A@"}
 {"/rva":3057984,"/size":0,"/vaddr":6445508928,"@id":"??_C@_0BK@LPJAAOIP@MsgWaitForMultipleObjects@"}
-{"/rva":2599448,"/size":0,"/vaddr":6445050392,"@id":"??_C@_0BK@OADIIJKG@NtGdiModifyWorldTransform@"}
-{"/rva":2603816,"/size":0,"/vaddr":6445054760,"@id":"??_C@_0BK@OBENPFDJ@CreateEllipticRgnIndirect@"}
+{"/rva":2599480,"/size":0,"/vaddr":6445050424,"@id":"??_C@_0BK@OADIIJKG@NtGdiModifyWorldTransform@"}
+{"/rva":2603848,"/size":0,"/vaddr":6445054792,"@id":"??_C@_0BK@OBENPFDJ@CreateEllipticRgnIndirect@"}
 {"/rva":3011008,"/size":0,"/vaddr":6445461952,"@id":"??_C@_0BL@HKADEGOK@InitializeSecurityContextW@"}
 {"/rva":3015360,"/size":0,"/vaddr":6445466304,"@id":"??_C@_0BM@NGHDFECM@RtlExecuteXPathOverMicrodom@"}
 {"/rva":2845608,"/size":0,"/vaddr":6445296552,"@id":"??_C@_0BM@OKHMKAJN@EdpParseProtectorDescriptor@"}
@@ -95,7 +95,7 @@
 {"/rva":3168408,"/size":0,"/vaddr":6445619352,"@id":"??_C@_15FKGHLLHB@?$PP?d?$PP?$LM@"}
 {"/rva":3167352,"/size":0,"/vaddr":6445618296,"@id":"??_C@_15GJFALGLJ@?$PP?$JE?$AA?$AD@"}
 {"/rva":2695056,"/size":0,"/vaddr":6445146000,"@id":"??_C@_19FMPBIOPK@?$AAc?$AAo?$AAm?$AA5@"}
-{"/rva":3204008,"/size":0,"/vaddr":6445654952,"@id":"??_C@_19LFDMGLCC@?$AAT?$AAE?$AAM?$AAP@"}
+{"/rva":3204024,"/size":0,"/vaddr":6445654968,"@id":"??_C@_19LFDMGLCC@?$AAT?$AAE?$AAM?$AAP@"}
 {"/rva":2692312,"/size":0,"/vaddr":6445143256,"@id":"??_C@_1BI@MKLEFGLA@?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AAS?$AAt?$AAa?$AAt?$AAe@"}
 {"/rva":75488,"/size":0,"/vaddr":6442526432,"@id":"?Append@Key_NoThrow@Cache@StateRepository@@QEAAJPEBG@Z"}
 {"/rva":668080,"/size":16,"/vaddr":6443119024,"@id":"?ConnectAndAbortSession@Nfp@@YAXPEAUNFP_SESSION_INFO@@@Z"}
@@ -181,8 +181,8 @@
 {"/procedure_size":29,"/rva":1415184,"/size":29,"/vaddr":6443866128,"@id":"WlanAllocateMemory"}
 {"/procedure_size":7,"/rva":707872,"/size":7,"/vaddr":6443158816,"@id":"WlanGetInterfaceCapability"}
 {"/rva":3380236,"/size":0,"/vaddr":6445831180,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkxdUwooUoryUlyquivUznwGEUkxdkOlyq@pcwum_lib"}
-{"/rva":3270440,"/size":0,"/vaddr":6445721384,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
-{"/rva":3271240,"/size":0,"/vaddr":6445722184,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_0_dll"}
+{"/rva":3270456,"/size":0,"/vaddr":6445721400,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/rva":3271256,"/size":0,"/vaddr":6445722200,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_0_dll"}
 {"/rva":2404120,"/size":0,"/vaddr":6444855064,"@id":"__imp_EventSetInformation"}
 {"/rva":2406272,"/size":0,"/vaddr":6444857216,"@id":"__imp_PssNtCaptureSnapshot"}
 {"/rva":2406280,"/size":0,"/vaddr":6444857224,"@id":"__imp_PssNtValidateDescriptor"}

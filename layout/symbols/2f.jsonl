@@ -9,7 +9,7 @@
 {"/rva":3029832,"/size":0,"/vaddr":6445480776,"@id":"??_C@_0BB@BHHKJLFF@AssocIsDangerous@"}
 {"/rva":3076568,"/size":0,"/vaddr":6445527512,"@id":"??_C@_0BB@BJAKCMNF@ToplGraphDestroy@"}
 {"/rva":2700288,"/size":0,"/vaddr":6445151232,"@id":"??_C@_0BB@DJBPHHBM@wudfplatform?4dll@"}
-{"/rva":2601552,"/size":0,"/vaddr":6445052496,"@id":"??_C@_0BB@DKONJHB@PolyBezierToImpl@"}
+{"/rva":2601584,"/size":0,"/vaddr":6445052528,"@id":"??_C@_0BB@DKONJHB@PolyBezierToImpl@"}
 {"/rva":2918184,"/size":0,"/vaddr":6445369128,"@id":"??_C@_0BB@FLIELJB@MFClearLocalMFTs@"}
 {"/rva":2840280,"/size":0,"/vaddr":6445291224,"@id":"??_C@_0BB@GBIBELIO@InvalidateGadget@"}
 {"/rva":3029672,"/size":0,"/vaddr":6445480616,"@id":"??_C@_0BB@GPCFBGCI@GetMenuPosFromID@"}
@@ -19,7 +19,7 @@
 {"/rva":2901200,"/size":0,"/vaddr":6445352144,"@id":"??_C@_0BC@FOACDJLJ@NetpLsaOpenSecret@"}
 {"/rva":2775528,"/size":0,"/vaddr":6445226472,"@id":"??_C@_0BC@KNIDACFG@GetBatteryDetails@"}
 {"/rva":2512928,"/size":0,"/vaddr":6444963872,"@id":"??_C@_0BC@LPCPNKMD@CoRevokeMallocSpy@"}
-{"/rva":2597520,"/size":0,"/vaddr":6445048464,"@id":"??_C@_0BD@DDDPLJFB@NtGdiGetAppClipBox@"}
+{"/rva":2597552,"/size":0,"/vaddr":6445048496,"@id":"??_C@_0BD@DDDPLJFB@NtGdiGetAppClipBox@"}
 {"/rva":2540512,"/size":0,"/vaddr":6444991456,"@id":"??_C@_0BD@DIBIEKOM@mmioInstallIOProcA@"}
 {"/rva":2895600,"/size":0,"/vaddr":6445346544,"@id":"??_C@_0BD@DIILOCEF@ResolveIpNetEntry2@"}
 {"/rva":3107456,"/size":0,"/vaddr":6445558400,"@id":"??_C@_0BD@KOINAIMG@sqlite3_value_type@"}
@@ -42,8 +42,8 @@
 {"/rva":2663048,"/size":0,"/vaddr":6445113992,"@id":"??_C@_0BH@PKCNDEKJ@PfsSwCtxUpdateSnapshot@"}
 {"/rva":2966232,"/size":0,"/vaddr":6445417176,"@id":"??_C@_0BI@HFKEMOEC@PeerCollabExportContact@"}
 {"/rva":2895872,"/size":0,"/vaddr":6445346816,"@id":"??_C@_0BI@JIJBKDOF@NotifyIpInterfaceChange@"}
-{"/rva":2600224,"/size":0,"/vaddr":6445051168,"@id":"??_C@_0BI@KNLPJMNO@NtGdiScaleViewportExtEx@"}
-{"/rva":2603336,"/size":0,"/vaddr":6445054280,"@id":"??_C@_0BI@KNOIDKBE@AddFontResourceTracking@"}
+{"/rva":2600256,"/size":0,"/vaddr":6445051200,"@id":"??_C@_0BI@KNLPJMNO@NtGdiScaleViewportExtEx@"}
+{"/rva":2603368,"/size":0,"/vaddr":6445054312,"@id":"??_C@_0BI@KNOIDKBE@AddFontResourceTracking@"}
 {"/rva":2661480,"/size":0,"/vaddr":6445112424,"@id":"??_C@_0BI@MGCOECFG@SsCoreExtMiSessionClose@"}
 {"/rva":3034320,"/size":0,"/vaddr":6445485264,"@id":"??_C@_0BJ@LDNAFONO@SrpGetAllowedEnterprises@"}
 {"/rva":2918824,"/size":0,"/vaddr":6445369768,"@id":"??_C@_0BK@BBKCPKKB@GetD3DFormatFromMFSubtype@"}
@@ -65,7 +65,7 @@
 {"/rva":3052656,"/size":0,"/vaddr":6445503600,"@id":"??_C@_0BO@KOKIKDAL@IEGetUserPrivateNamespaceName@"}
 {"/rva":3074528,"/size":0,"/vaddr":6445525472,"@id":"??_C@_0BP@FICBNOLK@ProcessTrafficSelectorsRequest@"}
 {"/rva":2862504,"/size":0,"/vaddr":6445313448,"@id":"??_C@_0BP@GAHFCONI@FwVerifyConnectionSecurityRule@"}
-{"/rva":2610448,"/size":0,"/vaddr":6445061392,"@id":"??_C@_0BP@JBFPLPDN@NtGdiDdDestroyFullscreenSprite@"}
+{"/rva":2610480,"/size":0,"/vaddr":6445061424,"@id":"??_C@_0BP@JBFPLPDN@NtGdiDdDestroyFullscreenSprite@"}
 {"/rva":2820304,"/size":0,"/vaddr":6445271248,"@id":"??_C@_0CA@LOIPPFAG@_DismGetProvisioningPackageInfo@"}
 {"/rva":2837736,"/size":0,"/vaddr":6445288680,"@id":"??_C@_0CB@CGNFMLLA@DsrCanCurrentUserProvisionNgcKe@"}
 {"/rva":2884240,"/size":0,"/vaddr":6445335184,"@id":"??_C@_0CB@CICLHCNP@UnregisterGPNotificationInterna@"}
@@ -150,7 +150,7 @@
 {"/procedure_size":29,"/rva":1415920,"/size":29,"/vaddr":6443866864,"@id":"I_CryptNetSetUrlCacheFlushInfo"}
 {"/procedure_size":29,"/rva":1467472,"/size":29,"/vaddr":6443918416,"@id":"ImmGetCandidateWindow"}
 {"/procedure_size":29,"/rva":1468720,"/size":29,"/vaddr":6443919664,"@id":"ImmSetConversionStatus"}
-{"/rva":3322272,"/size":0,"/vaddr":6445773216,"@id":"InitializeCriticalSection"}
+{"/rva":3322288,"/size":0,"/vaddr":6445773232,"@id":"InitializeCriticalSection"}
 {"/procedure_size":7,"/rva":1407568,"/size":7,"/vaddr":6443858512,"@id":"InitializeHostSettings"}
 {"/procedure_size":29,"/rva":1387296,"/size":29,"/vaddr":6443838240,"@id":"InitiateSystemShutdownA"}
 {"/rva":751668,"/size":0,"/vaddr":6443202612,"@id":"IsBaseRegUnLoadKeyPresent"}

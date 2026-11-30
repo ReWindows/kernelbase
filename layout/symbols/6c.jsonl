@@ -1,6 +1,6 @@
 {"/rva":1308904,"/size":12,"/vaddr":6443759848,"@id":"??3@YAXPEAX_K@Z"}
-{"/rva":3190592,"/size":0,"/vaddr":6445641536,"@id":"??_C@_04ENBJCLCM@com6@"}
-{"/rva":3190616,"/size":0,"/vaddr":6445641560,"@id":"??_C@_04FEACBKGN@com7@"}
+{"/rva":3190608,"/size":0,"/vaddr":6445641552,"@id":"??_C@_04ENBJCLCM@com6@"}
+{"/rva":3190632,"/size":0,"/vaddr":6445641576,"@id":"??_C@_04FEACBKGN@com7@"}
 {"/rva":2704176,"/size":0,"/vaddr":6445155120,"@id":"??_C@_07EAGDOPGC@p2p?4dll@"}
 {"/rva":2852688,"/size":0,"/vaddr":6445303632,"@id":"??_C@_09FIDGFGPB@JetDelete@"}
 {"/rva":2936944,"/size":0,"/vaddr":6445387888,"@id":"??_C@_0BA@FMBHMPKC@SslOpenProvider@"}
@@ -27,7 +27,7 @@
 {"/rva":2883160,"/size":0,"/vaddr":6445334104,"@id":"??_C@_0BE@KHOPNOGG@GdipCreateLineBrush@"}
 {"/rva":2952096,"/size":0,"/vaddr":6445403040,"@id":"??_C@_0BF@BIJMGOLO@HrInstallClipLicense@"}
 {"/rva":2805192,"/size":0,"/vaddr":6445256136,"@id":"??_C@_0BF@DJAHPLBJ@CertCreateCTLContext@"}
-{"/rva":2610664,"/size":0,"/vaddr":6445061608,"@id":"??_C@_0BF@HCIGFBOC@NtGdiDdGetDriverInfo@"}
+{"/rva":2610696,"/size":0,"/vaddr":6445061640,"@id":"??_C@_0BF@HCIGFBOC@NtGdiDdGetDriverInfo@"}
 {"/rva":2970240,"/size":0,"/vaddr":6445421184,"@id":"??_C@_0BG@KKKOJJOA@FindMatchingContactEx@"}
 {"/rva":3107600,"/size":0,"/vaddr":6445558544,"@id":"??_C@_0BG@KKPHHPPB@sqlite3_value_pointer@"}
 {"/rva":3060976,"/size":0,"/vaddr":6445511920,"@id":"??_C@_0BG@NCMIPCJD@GetPointerInfoHistory@"}
@@ -41,9 +41,9 @@
 {"/rva":2556504,"/size":0,"/vaddr":6445007448,"@id":"??_C@_0BH@OLDCKIJH@CreateResultSetFactory@"}
 {"/rva":2650264,"/size":0,"/vaddr":6445101208,"@id":"??_C@_0BH@PLHONEBC@SensorSetBarThresholds@"}
 {"/rva":2630712,"/size":0,"/vaddr":6445081656,"@id":"??_C@_0BI@CBLKONJL@RegisterRawInputDevices@"}
-{"/rva":3179368,"/size":0,"/vaddr":6445630312,"@id":"??_C@_0BI@CLGACNMC@Package?5?$CFws?5userSid?5?$CFws@"}
+{"/rva":3179376,"/size":0,"/vaddr":6445630320,"@id":"??_C@_0BI@CLGACNMC@Package?5?$CFws?5userSid?5?$CFws@"}
 {"/rva":2985344,"/size":0,"/vaddr":6445436288,"@id":"??_C@_0BI@DBLNBJGI@RasUserEnableManualDial@"}
-{"/rva":2610120,"/size":0,"/vaddr":6445061064,"@id":"??_C@_0BI@KCPKIJBM@NtGdiDdCanCreateSurface@"}
+{"/rva":2610152,"/size":0,"/vaddr":6445061096,"@id":"??_C@_0BI@KCPKIJBM@NtGdiDdCanCreateSurface@"}
 {"/rva":2798352,"/size":0,"/vaddr":6445249296,"@id":"??_C@_0BI@NEFPGBP@UnregisterComputeSystem@"}
 {"/rva":2615256,"/size":0,"/vaddr":6445066200,"@id":"??_C@_0BJ@EPEIJPEF@HcsShutdownComputeSystem@"}
 {"/rva":2979272,"/size":0,"/vaddr":6445430216,"@id":"??_C@_0BJ@JDIFEEPP@PSPropertyBag_WriteDWORD@"}

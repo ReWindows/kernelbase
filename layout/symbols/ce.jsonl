@@ -35,7 +35,7 @@
 {"/rva":3002536,"/size":0,"/vaddr":6445453480,"@id":"??_C@_0BG@PPPLKOFB@SampQueryCapabilities@"}
 {"/rva":2851464,"/size":0,"/vaddr":6445302408,"@id":"??_C@_0BH@BHPGHLGK@JetGetLogInfoInstanceW@"}
 {"/rva":2769080,"/size":0,"/vaddr":6445220024,"@id":"??_C@_0BI@CJOKDMEI@PackageFamilyNameFromId@"}
-{"/rva":2610568,"/size":0,"/vaddr":6445061512,"@id":"??_C@_0BI@IIBLIDOO@NtGdiDdFlipToGDISurface@"}
+{"/rva":2610600,"/size":0,"/vaddr":6445061544,"@id":"??_C@_0BI@IIBLIDOO@NtGdiDdFlipToGDISurface@"}
 {"/rva":3013240,"/size":0,"/vaddr":6445464184,"@id":"??_C@_0BI@OIDGIKCE@RtlSmartUcsEncoder_Utf8@"}
 {"/rva":2621504,"/size":0,"/vaddr":6445072448,"@id":"??_C@_0BI@PMNHEPFE@WerUnregisterFileWorker@"}
 {"/rva":3121888,"/size":0,"/vaddr":6445572832,"@id":"??_C@_0BJ@CHFLDMFD@WlanQueryPlapCredentials@"}
@@ -45,10 +45,10 @@
 {"/rva":2832368,"/size":0,"/vaddr":6445283312,"@id":"??_C@_0BJ@KAGFMNJK@DnsCleanupTcpConnections@"}
 {"/rva":2908040,"/size":0,"/vaddr":6445358984,"@id":"??_C@_0BJ@LNBBFHJF@LuiSetDefaultSmdpAddress@"}
 {"/rva":2926712,"/size":0,"/vaddr":6445377656,"@id":"??_C@_0BK@MKKMPCHO@ResourceManagerQueueReset@"}
-{"/rva":2610392,"/size":0,"/vaddr":6445061336,"@id":"??_C@_0BL@DLNEMKP@NtGdiDdDeleteSurfaceObject@"}
+{"/rva":2610424,"/size":0,"/vaddr":6445061368,"@id":"??_C@_0BL@DLNEMKP@NtGdiDdDeleteSurfaceObject@"}
 {"/rva":3123456,"/size":0,"/vaddr":6445574400,"@id":"??_C@_0BL@DOOPGBKF@WlanHostedNetworkForceStop@"}
 {"/rva":2932008,"/size":0,"/vaddr":6445382952,"@id":"??_C@_0BM@EJKBMDAK@TF_CreateCicLoadWinStaMutex@"}
-{"/rva":3179888,"/size":0,"/vaddr":6445630832,"@id":"??_C@_0BM@FMMLGEI@RtlStringCchCatW?5?$CFu?5size?5?$CFu@"}
+{"/rva":3179896,"/size":0,"/vaddr":6445630840,"@id":"??_C@_0BM@FMMLGEI@RtlStringCchCatW?5?$CFu?5size?5?$CFu@"}
 {"/rva":3061960,"/size":0,"/vaddr":6445512904,"@id":"??_C@_0BM@PKNCFDOE@GetDisplayConfigBufferSizes@"}
 {"/rva":3132536,"/size":0,"/vaddr":6445583480,"@id":"??_C@_0BN@GFPEFMJI@WSDCreateDiscoveryPublisher2@"}
 {"/rva":2625296,"/size":0,"/vaddr":6445076240,"@id":"??_C@_0BN@LPEBNCO@MsaUI_SetThreadClientContext@"}
@@ -64,7 +64,7 @@
 {"/rva":2542392,"/size":0,"/vaddr":6444993336,"@id":"??_C@_0CC@FFHEMAO@NgcSerializeConvenienceCredenti@"}
 {"/rva":2755328,"/size":0,"/vaddr":6445206272,"@id":"??_C@_0CE@CFEPJGBM@api?9ms?9win?9devices?9query?9l1?91?91@"}
 {"/rva":2997912,"/size":0,"/vaddr":6445448856,"@id":"??_C@_0CG@KKNKDNJP@RtwqBeginUnregisterWorkQueueWit@"}
-{"/rva":3198136,"/size":0,"/vaddr":6445649080,"@id":"??_C@_0CG@OJALEBEI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
+{"/rva":3198152,"/size":0,"/vaddr":6445649096,"@id":"??_C@_0CG@OJALEBEI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
 {"/rva":2578472,"/size":0,"/vaddr":6445029416,"@id":"??_C@_0CH@GGAHILEH@RegisterExitSilentBootModeNotif@"}
 {"/rva":2536920,"/size":0,"/vaddr":6444987864,"@id":"??_C@_0CH@MMKNILCG@D3DKMTGetProcessSchedulingPrior@"}
 {"/rva":2534416,"/size":0,"/vaddr":6444985360,"@id":"??_C@_0CI@BDKKONIP@D3DKMTSetProcessSchedulingPrior@"}
@@ -85,7 +85,7 @@
 {"/rva":3076504,"/size":0,"/vaddr":6445527448,"@id":"??_C@_0O@HDBGLEDI@ToplGraphInit@"}
 {"/rva":3133872,"/size":0,"/vaddr":6445584816,"@id":"??_C@_0P@CIFJAMPA@WTSOpenServerA@"}
 {"/rva":3167096,"/size":0,"/vaddr":6445618040,"@id":"??_C@_15OKBGOGOP@?$AAq?$PP?$IA@"}
-{"/rva":3192272,"/size":0,"/vaddr":6445643216,"@id":"??_C@_15PKPONJIK@?$AA?2?$AA?$CK@"}
+{"/rva":3192288,"/size":0,"/vaddr":6445643232,"@id":"??_C@_15PKPONJIK@?$AA?2?$AA?$CK@"}
 {"/rva":3164688,"/size":0,"/vaddr":6445615632,"@id":"??_C@_19JCDANEFO@?$AAS?$AAy?$AAr?$AAc@"}
 {"/rva":3172016,"/size":0,"/vaddr":6445622960,"@id":"??_C@_1BG@MGGDIOJP@?$AAF?$AAi?$AAl?$AAe?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm@"}
 {"/rva":576540,"/size":40,"/vaddr":6443027484,"@id":"??_GCryptoProvider@Common@@QEAAPEAXI@Z"}
@@ -314,4 +314,4 @@
 {"/rva":2700040,"/size":0,"/vaddr":6445150984,"@id":"iFirstWeekOfYear_buffer"}
 {"/rva":704640,"/size":0,"/vaddr":6443155584,"@id":"sqlite3_txn_state"}
 {"/rva":637088,"/size":16,"/vaddr":6443088032,"@id":"ubrk_close"}
-{"/rva":3273312,"/size":0,"/vaddr":6445724256,"@id":"ext-ms-win-security-capauthz-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":3273328,"/size":0,"/vaddr":6445724272,"@id":"ext-ms-win-security-capauthz-l1-1-1_NULL_THUNK_DATA_DLN"}

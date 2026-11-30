@@ -27,8 +27,8 @@
 {"/rva":2541032,"/size":0,"/vaddr":6444991976,"@id":"??_C@_0BE@NJBNBEIO@midiInPrepareHeader@"}
 {"/rva":2945584,"/size":0,"/vaddr":6445396528,"@id":"??_C@_0BE@ODCGKGPH@SampDoesDomainExist@"}
 {"/rva":2989904,"/size":0,"/vaddr":6445440848,"@id":"??_C@_0BF@CKEFJMIB@HamConnectToServerEx@"}
-{"/rva":2596280,"/size":0,"/vaddr":6445047224,"@id":"??_C@_0BF@KLKJLIKH@NtGdiEndGdiRendering@"}
-{"/rva":2598736,"/size":0,"/vaddr":6445049680,"@id":"??_C@_0BF@PHMGLPNM@NtGdiGetSpoolMessage@"}
+{"/rva":2596312,"/size":0,"/vaddr":6445047256,"@id":"??_C@_0BF@KLKJLIKH@NtGdiEndGdiRendering@"}
+{"/rva":2598768,"/size":0,"/vaddr":6445049712,"@id":"??_C@_0BF@PHMGLPNM@NtGdiGetSpoolMessage@"}
 {"/rva":2964576,"/size":0,"/vaddr":6445415520,"@id":"??_C@_0BG@CJIDMKDO@PeerGroupPasswordJoin@"}
 {"/rva":3099976,"/size":0,"/vaddr":6445550920,"@id":"??_C@_0BG@OPEEMFBG@GetUrlCacheHeaderData@"}
 {"/rva":2618408,"/size":0,"/vaddr":6445069352,"@id":"??_C@_0BG@PIBBHLJC@HgsUnwrapKeyProtector@"}
@@ -40,7 +40,7 @@
 {"/rva":3097680,"/size":0,"/vaddr":6445548624,"@id":"??_C@_0BH@IEPHGOGB@InternetGetProxyForUrl@"}
 {"/rva":2665080,"/size":0,"/vaddr":6445116024,"@id":"??_C@_0BH@MACJBLBF@GetUserColorPreference@"}
 {"/rva":2828208,"/size":0,"/vaddr":6445279152,"@id":"??_C@_0BH@NCALEDEE@DnsStartMulticastQuery@"}
-{"/rva":2599592,"/size":0,"/vaddr":6445050536,"@id":"??_C@_0BI@GCNCPFFM@NtGdiPATHOBJ_vEnumStart@"}
+{"/rva":2599624,"/size":0,"/vaddr":6445050568,"@id":"??_C@_0BI@GCNCPFFM@NtGdiPATHOBJ_vEnumStart@"}
 {"/rva":2893168,"/size":0,"/vaddr":6445344112,"@id":"??_C@_0BI@JEONJOOG@CreateDDrawSurfaceOnDIB@"}
 {"/rva":2900680,"/size":0,"/vaddr":6445351624,"@id":"??_C@_0BI@LAFHGAML@IpNatHlpStartDhcpServer@"}
 {"/rva":2703704,"/size":0,"/vaddr":6445154648,"@id":"??_C@_0BI@LHDMNGKK@proximityservicepal?4dll@"}
@@ -78,8 +78,8 @@
 {"/rva":2785448,"/size":0,"/vaddr":6445236392,"@id":"??_C@_0CH@FIPDBAHE@CDPCreateAppRegistrationManager@"}
 {"/rva":2588016,"/size":0,"/vaddr":6445038960,"@id":"??_C@_0CH@MKLCHJGL@InterruptiveUIStateChanged_Unsu@"}
 {"/rva":2843624,"/size":0,"/vaddr":6445294568,"@id":"??_C@_0CJ@PFLIPCE@EapHostPeerQueryInteractiveUIIn@"}
-{"/rva":3183544,"/size":0,"/vaddr":6445634488,"@id":"??_C@_0CK@DFCBCMGD@RegOpenKeyExW?5?$CFws?5depth?5?$CFu?5disp@"}
-{"/rva":3199696,"/size":0,"/vaddr":6445650640,"@id":"??_C@_0DN@KBALCDPG@WER?1CrashAPI?3?$CFu?3?5ERROR?5RtlInitU@"}
+{"/rva":3183560,"/size":0,"/vaddr":6445634504,"@id":"??_C@_0CK@DFCBCMGD@RegOpenKeyExW?5?$CFws?5depth?5?$CFu?5disp@"}
+{"/rva":3199712,"/size":0,"/vaddr":6445650656,"@id":"??_C@_0DN@KBALCDPG@WER?1CrashAPI?3?$CFu?3?5ERROR?5RtlInitU@"}
 {"/rva":3068280,"/size":0,"/vaddr":6445519224,"@id":"??_C@_0L@CMKAJLPA@CopyStream@"}
 {"/rva":2649864,"/size":0,"/vaddr":6445100808,"@id":"??_C@_0L@DINKBBLK@SensorStop@"}
 {"/rva":2783584,"/size":0,"/vaddr":6445234528,"@id":"??_C@_0L@ECJGKOBG@CDPGetHost@"}
@@ -88,7 +88,7 @@
 {"/rva":2705320,"/size":0,"/vaddr":6445156264,"@id":"??_C@_0M@LHGOIOMA@msfeeds?4dll@"}
 {"/rva":3084984,"/size":0,"/vaddr":6445535928,"@id":"??_C@_0M@MEPIGBBD@WsEncodeUrl@"}
 {"/rva":2540768,"/size":0,"/vaddr":6444991712,"@id":"??_C@_0N@HIGPNENN@auxGetVolume@"}
-{"/rva":3181392,"/size":0,"/vaddr":6445632336,"@id":"??_C@_0O@JIDOCKAP@RtlGetAce?5?$CFlu@"}
+{"/rva":3181400,"/size":0,"/vaddr":6445632344,"@id":"??_C@_0O@JIDOCKAP@RtlGetAce?5?$CFlu@"}
 {"/rva":3137656,"/size":0,"/vaddr":6445588600,"@id":"??_C@_0P@ECFJFPAL@SetThreadToken@"}
 {"/rva":2706024,"/size":0,"/vaddr":6445156968,"@id":"??_C@_0P@EPBPEOGO@keycredmgr?4dll@"}
 {"/rva":2926640,"/size":0,"/vaddr":6445377584,"@id":"??_C@_0P@MMBPIMJM@MQCreateCursor@"}
@@ -302,5 +302,5 @@
 {"/rva":606096,"/size":0,"/vaddr":6443057040,"@id":"sqlite3_os_end"}
 {"/rva":611264,"/size":0,"/vaddr":6443062208,"@id":"sqlite3_release_memory"}
 {"/rva":705344,"/size":16,"/vaddr":6443156288,"@id":"sqlite3_result_double"}
-{"/rva":3280040,"/size":0,"/vaddr":6445730984,"@id":"ext-ms-win-kernel32-quirks-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3280056,"/size":0,"/vaddr":6445731000,"@id":"ext-ms-win-kernel32-quirks-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":3491848,"/size":0,"/vaddr":6445942792,"@id":"ext-ms-win-winrt-storage-win32broker-l1-1-0_NULL_THUNK_DATA_DLA"}

@@ -26,7 +26,7 @@
 {"/rva":2793024,"/size":0,"/vaddr":6445243968,"@id":"??_C@_0BF@MPFMBJHJ@CfGetPlaceholderInfo@"}
 {"/rva":3002224,"/size":0,"/vaddr":6445453168,"@id":"??_C@_0BF@OOABNLII@SampReleaseWriteLock@"}
 {"/rva":2951376,"/size":0,"/vaddr":6445402320,"@id":"??_C@_0BG@DECPAHOF@SetNamedSecurityInfoW@"}
-{"/rva":3179648,"/size":0,"/vaddr":6445630592,"@id":"??_C@_0BG@LOBAAGNP@GetAppContainerSid?5?$CFu@"}
+{"/rva":3179656,"/size":0,"/vaddr":6445630600,"@id":"??_C@_0BG@LOBAAGNP@GetAppContainerSid?5?$CFu@"}
 {"/rva":3030936,"/size":0,"/vaddr":6445481880,"@id":"??_C@_0BH@BFNHAHJN@SLAcquireGenuineTicket@"}
 {"/rva":3073480,"/size":0,"/vaddr":6445524424,"@id":"??_C@_0BH@FEGAHKAJ@VidGetCpuGroupProperty@"}
 {"/rva":2817104,"/size":0,"/vaddr":6445268048,"@id":"??_C@_0BH@ILCPBPOM@DevObjDeleteDeviceInfo@"}
@@ -40,7 +40,7 @@
 {"/rva":2977000,"/size":0,"/vaddr":6445427944,"@id":"??_C@_0BI@HGOLFNJJ@StgSerializePropVariant@"}
 {"/rva":2979248,"/size":0,"/vaddr":6445430192,"@id":"??_C@_0BI@ILGJMDK@PSPropertyBag_WriteGUID@"}
 {"/rva":3066536,"/size":0,"/vaddr":6445517480,"@id":"??_C@_0BI@KFHICLKD@GetRpcClientThreadToken@"}
-{"/rva":2607712,"/size":0,"/vaddr":6445058656,"@id":"??_C@_0BJ@CMPLDPCP@GetTextExtentExPointWPri@"}
+{"/rva":2607744,"/size":0,"/vaddr":6445058688,"@id":"??_C@_0BJ@CMPLDPCP@GetTextExtentExPointWPri@"}
 {"/rva":2537136,"/size":0,"/vaddr":6444988080,"@id":"??_C@_0BJ@IGHEKMIM@D3DKMTSetYieldPercentage@"}
 {"/rva":2961368,"/size":0,"/vaddr":6445412312,"@id":"??_C@_0BJ@NMEJIAJ@PropMgrClient_LookupProp@"}
 {"/rva":3041096,"/size":0,"/vaddr":6445492040,"@id":"??_C@_0BK@FJMIJLMK@TetheringStationEnumerate@"}
@@ -49,7 +49,7 @@
 {"/rva":2623624,"/size":0,"/vaddr":6445074568,"@id":"??_C@_0BL@LAMOIBJF@CreateDragOperationPrivate@"}
 {"/rva":2591720,"/size":0,"/vaddr":6445042664,"@id":"??_C@_0BL@NPCOIEIL@DMUI_GetUserEditFieldInput@"}
 {"/rva":2557120,"/size":0,"/vaddr":6445008064,"@id":"??_C@_0BM@BJEDFMNO@WslIsDistributionRegistered@"}
-{"/rva":3178216,"/size":0,"/vaddr":6445629160,"@id":"??_C@_0BM@LINCIIPC@NtQueryWnfStateData?5?$CFlu?3?$CFlu@"}
+{"/rva":3178248,"/size":0,"/vaddr":6445629192,"@id":"??_C@_0BM@LINCIIPC@NtQueryWnfStateData?5?$CFlu?3?$CFlu@"}
 {"/rva":2830144,"/size":0,"/vaddr":6445281088,"@id":"??_C@_0BM@PPMFCJEO@DnsIp6AddressToReverseNameW@"}
 {"/rva":2870976,"/size":0,"/vaddr":6445321920,"@id":"??_C@_0BN@GIEIHONG@FwpmFilterDestroyEnumHandle0@"}
 {"/rva":2533888,"/size":0,"/vaddr":6444984832,"@id":"??_C@_0BN@KPNNOOOA@D3DKMTOutputDuplReleaseFrame@"}
@@ -84,7 +84,7 @@
 {"/rva":3166740,"/size":0,"/vaddr":6445617684,"@id":"??_C@_15LLGHOEOC@?$AAo?$AAe@"}
 {"/rva":2694976,"/size":0,"/vaddr":6445145920,"@id":"??_C@_19KDNKDCPE@?$AAl?$AAp?$AAt?$AA1@"}
 {"/rva":3164752,"/size":0,"/vaddr":6445615696,"@id":"??_C@_19OPLGEGCM@?$AAT?$AAh?$AAa?$AAa@"}
-{"/rva":3179808,"/size":0,"/vaddr":6445630752,"@id":"??_C@_1DI@BAEEFJHA@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAS?$AAe?$AAt@"}
+{"/rva":3179816,"/size":0,"/vaddr":6445630760,"@id":"??_C@_1DI@BAEEFJHA@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAS?$AAe?$AAt@"}
 {"/rva":109232,"/size":48,"/vaddr":6442560176,"@id":"?Verify@_GLOBALIZATION@DependencyMiniRepository@ARI@@QEBAJI@Z"}
 {"/rva":3163568,"/size":0,"/vaddr":6445614512,"@id":"AppModelProcessStartFailureCheckpointPreCreationExtension"}
 {"/procedure_size":4,"/rva":606416,"/size":4,"/vaddr":6443057360,"@id":"CommitTakeOwnershipSession"}
@@ -110,7 +110,7 @@
 {"/procedure_size":4,"/rva":606096,"/size":4,"/vaddr":6443057040,"@id":"IsNeedEdgeBrowserInstalled"}
 {"/rva":754864,"/size":0,"/vaddr":6443205808,"@id":"IsRefreshPolicyInternalWorkerPresent"}
 {"/rva":754864,"/size":0,"/vaddr":6443205808,"@id":"IsRsopLoggingEnabledInternalWorkerPresent"}
-{"/rva":3324019,"/size":0,"/vaddr":6445774963,"@id":"IsThreadpoolTimerSet"}
+{"/rva":3324035,"/size":0,"/vaddr":6445774979,"@id":"IsThreadpoolTimerSet"}
 {"/rva":370704,"/size":192,"/vaddr":6442821648,"@id":"K32GetModuleInformation"}
 {"/procedure_size":53,"/rva":1387888,"/size":53,"/vaddr":6443838832,"@id":"LookupAccountSidW"}
 {"/procedure_size":7,"/rva":646848,"/size":7,"/vaddr":6443097792,"@id":"LsarLookupSids"}

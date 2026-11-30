@@ -5,7 +5,7 @@
 {"/rva":3127336,"/size":0,"/vaddr":6445578280,"@id":"??_C@_0BA@LMHBBHBG@WFDCloseSession@"}
 {"/rva":2929968,"/size":0,"/vaddr":6445380912,"@id":"??_C@_0BA@NHLEIANL@ASN1BERDecSXVal@"}
 {"/rva":2838232,"/size":0,"/vaddr":6445289176,"@id":"??_C@_0BB@KCCKBBBG@DsRoleFreeMemory@"}
-{"/rva":2606208,"/size":0,"/vaddr":6445057152,"@id":"??_C@_0BC@GABBKELI@GdiLoadType1Fonts@"}
+{"/rva":2606240,"/size":0,"/vaddr":6445057184,"@id":"??_C@_0BC@GABBKELI@GdiLoadType1Fonts@"}
 {"/rva":2703176,"/size":0,"/vaddr":6445154120,"@id":"??_C@_0BC@HPOLHBLK@sedenctestapi?4dll@"}
 {"/rva":2810464,"/size":0,"/vaddr":6445261408,"@id":"??_C@_0BC@KOAJPJHE@CryptUIDlgCertMgr@"}
 {"/rva":2653856,"/size":0,"/vaddr":6445104800,"@id":"??_C@_0BC@MOKLIFAM@DPA_DeleteAllPtrs@"}
@@ -55,7 +55,7 @@
 {"/rva":2590136,"/size":0,"/vaddr":6445041080,"@id":"??_C@_0CA@MNJPFMJE@SetDesktopAppXMetadataForFolder@"}
 {"/rva":2613776,"/size":0,"/vaddr":6445064720,"@id":"??_C@_0CA@MOOMBLPC@DUI70_DUIXmlParserCreateElement@"}
 {"/rva":2615160,"/size":0,"/vaddr":6445066104,"@id":"??_C@_0CB@JMKGMGLN@HcsRegisterComputeSystemCallbac@"}
-{"/rva":3184792,"/size":0,"/vaddr":6445635736,"@id":"??_C@_0CB@KMHCMBGE@SizeTToUInt32?5?$CFws?5len?5?$CFu?5type?5?$CF@"}
+{"/rva":3184808,"/size":0,"/vaddr":6445635752,"@id":"??_C@_0CB@KMHCMBGE@SizeTToUInt32?5?$CFws?5len?5?$CFu?5type?5?$CF@"}
 {"/rva":3074048,"/size":0,"/vaddr":6445524992,"@id":"??_C@_0CB@OHCACCHA@VmsIfNicNotifyInitializeMinipor@"}
 {"/rva":2815848,"/size":0,"/vaddr":6445266792,"@id":"??_C@_0CC@IAFHPCAN@DeviceCredentialAbortProvisioni@"}
 {"/rva":3092888,"/size":0,"/vaddr":6445543832,"@id":"??_C@_0CD@FGKGGCMP@IWICBitmapEncoder_Initialize_Pr@"}
@@ -79,7 +79,7 @@
 {"/rva":2705704,"/size":0,"/vaddr":6445156648,"@id":"??_C@_0O@KJOMGLAE@mfnetcore?4dll@"}
 {"/rva":3024024,"/size":0,"/vaddr":6445474968,"@id":"??_C@_0P@BPAAMOJN@SHRegGetValueW@"}
 {"/rva":3000064,"/size":0,"/vaddr":6445451008,"@id":"??_C@_0P@ECHHLMMK@SamDeleteAlias@"}
-{"/rva":2601656,"/size":0,"/vaddr":6445052600,"@id":"??_C@_0P@FOOANKP@PolylineToImpl@"}
+{"/rva":2601688,"/size":0,"/vaddr":6445052632,"@id":"??_C@_0P@FOOANKP@PolylineToImpl@"}
 {"/rva":3070768,"/size":0,"/vaddr":6445521712,"@id":"??_C@_0P@GFDBACLM@GetThemeMetric@"}
 {"/rva":3101664,"/size":0,"/vaddr":6445552608,"@id":"??_C@_0P@GIDJGMPF@AppCacheLookup@"}
 {"/rva":3111880,"/size":0,"/vaddr":6445562824,"@id":"??_C@_0P@JNFJFPDB@sqlite3_config@"}
@@ -173,8 +173,8 @@
 {"/procedure_size":7,"/rva":1547648,"/size":7,"/vaddr":6443998592,"@id":"WinBioEnumBiometricUnits"}
 {"/procedure_size":7,"/rva":710192,"/size":7,"/vaddr":6443161136,"@id":"WmiNotificationRegistrationA"}
 {"/rva":597556,"/size":172,"/vaddr":6443048500,"@id":"_StrCmpNA"}
-{"/rva":3271272,"/size":0,"/vaddr":6445722216,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_3_dll"}
-{"/rva":3270280,"/size":0,"/vaddr":6445721224,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell32_shellcom_l1_1_0_dll"}
+{"/rva":3271288,"/size":0,"/vaddr":6445722232,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_3_dll"}
+{"/rva":3270296,"/size":0,"/vaddr":6445721240,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell32_shellcom_l1_1_0_dll"}
 {"/rva":2404792,"/size":0,"/vaddr":6444855736,"@id":"__imp_NtCreateKey"}
 {"/rva":755146,"/size":18,"/vaddr":6443206090,"@id":"__imp_load_AreThereVisibleLogoffScriptsInternalWorker"}
 {"/rva":755356,"/size":0,"/vaddr":6443206300,"@id":"__tailMerge_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}
