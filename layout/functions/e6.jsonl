@@ -1,18 +1,18 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":81360,"/size":1635,"@id":"?PackageIdBasicFromFullName@Internal@ARI@@YAJPEBGIPEAIPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491960,"/size":216,"@id":"CsrBasepSetClientTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634064,"/size":128,"@id":"DsGetDomainControllerInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492072,"/size":216,"@id":"CsrBasepSetClientTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634176,"/size":128,"@id":"DsGetDomainControllerInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54992,"/size":224,"@id":"GetCurrentPackageId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670292,"/size":204,"@id":"GetScriptName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635728,"/size":128,"@id":"IsCharLowerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501520,"/size":96,"@id":"IsCheckDBCSEnabledExtPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722064,"/size":44,"@id":"PathMatchSpecExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779728,"/size":96,"@id":"PcwQueryCounterSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670404,"/size":204,"@id":"GetScriptName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635840,"/size":128,"@id":"IsCharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501632,"/size":96,"@id":"IsCheckDBCSEnabledExtPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722176,"/size":44,"@id":"PathMatchSpecExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779840,"/size":96,"@id":"PcwQueryCounterSetSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106048,"/size":320,"@id":"RTL_DTZItoDTZI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734192,"/size":16,"@id":"RegKrnGetAppKeyLoaded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218944,"/size":84,"@id":"StrCmpNICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403872,"/size":48,"@id":"VirtualAllocEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507504,"/size":20,"@id":"__imp_load_EfsClientFreeProtectorList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504512,"/size":32,"@id":"__imp_load_WerRegisterFileWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761344,"/size":37,"@id":"`anonymous namespace'::CleanupContextForChildProcess#2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508640,"/size":32,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerDeriveSidFromMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516896,"/size":15,"@id":"htons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734304,"/size":16,"@id":"RegKrnGetAppKeyLoaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219056,"/size":84,"@id":"StrCmpNICW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403984,"/size":48,"@id":"VirtualAllocEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507616,"/size":20,"@id":"__imp_load_EfsClientFreeProtectorList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504624,"/size":32,"@id":"__imp_load_WerRegisterFileWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761456,"/size":37,"@id":"`anonymous namespace'::CleanupContextForChildProcess#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508704,"/size":32,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerDeriveSidFromMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517056,"/size":15,"@id":"htons"}
