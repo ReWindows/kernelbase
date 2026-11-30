@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":73876,"/size":44,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207280,"/size":132,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46044,"/size":404,"@id":"ConsoleCommitState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384276,"/size":252,"@id":"GetDateFormatInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710560,"/size":304,"@id":"GetRegistryExtensionFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770640,"/size":96,"@id":"GetThreadIdealProcessorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384372,"/size":252,"@id":"GetDateFormatInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710656,"/size":304,"@id":"GetRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770736,"/size":96,"@id":"GetThreadIdealProcessorEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64528,"/size":164,"@id":"IsTokenRestricted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108944,"/size":2512,"@id":"LCMapStringEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14336,"/size":304,"@id":"NlsPadInt64ToUnicodeStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437904,"/size":192,"@id":"SetFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438000,"/size":192,"@id":"SetFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103392,"/size":280,"@id":"StrChrIW"}
