@@ -51,6 +51,7 @@
 {"@id":"MFInitMediaTypeFromMPEG2VideoInfo","symbol_ids":["MFInitMediaTypeFromMPEG2VideoInfo"]}
 {"@id":"MimeOleParseMhtmlUrl","symbol_ids":["MimeOleParseMhtmlUrl"]}
 {"@id":"NetInfo_IsAddrConfig","symbol_ids":["NetInfo_IsAddrConfig"]}
+{"@id":"OpenCurrentConfigInternal","symbol_ids":["OpenCurrentConfigInternal"]}
 {"@id":"PFVerifySiteDialog","symbol_ids":["PFVerifySiteDialog"]}
 {"@id":"PSGetPropertyDescription","symbol_ids":["PSGetPropertyDescription"]}
 {"@id":"PdcPortClose","symbol_ids":["PdcPortClose"]}

@@ -9,6 +9,7 @@
 {"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?_FailFast_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_FailFast_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"AuthzReportSecurityEventFromParams","symbol_ids":["AuthzReportSecurityEventFromParams"]}
+{"@id":"BaseRegRestoreKeyInternal","symbol_ids":["BaseRegRestoreKeyInternal"]}
 {"@id":"BasepBuildNameFromComponentsW","symbol_ids":["BasepBuildNameFromComponentsW"]}
 {"@id":"BasepIsCopyOverSMBCAWithLargeMTU","symbol_ids":["BasepIsCopyOverSMBCAWithLargeMTU"]}
 {"@id":"BasepMoveFileCopyProgress$fin$0","symbol_ids":["BasepMoveFileCopyProgress$fin$0"]}

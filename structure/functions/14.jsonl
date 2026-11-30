@@ -34,7 +34,6 @@
 {"@id":"IERegResolve","symbol_ids":["IERegResolve"]}
 {"@id":"ImmGetProperty","symbol_ids":["ImmGetProperty"]}
 {"@id":"LoadTypeLib","symbol_ids":["LoadTypeLib"]}
-{"@id":"LocalBaseRegQueryMultipleValues2","symbol_ids":["LocalBaseRegQueryMultipleValues2"]}
 {"@id":"LocalFileTimeToFileTime","symbol_ids":["LocalFileTimeToFileTime"]}
 {"@id":"LsaGetInterface","symbol_ids":["LsaGetInterface"]}
 {"@id":"LsaIEqualSupplementalTokenInfo","symbol_ids":["LsaIEqualSupplementalTokenInfo"]}

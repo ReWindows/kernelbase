@@ -21,7 +21,6 @@
 {"@id":"ImpersonateSelf#1","symbol_ids":["ImpersonateSelf"]}
 {"@id":"IsCharSpaceA","symbol_ids":["IsCharSpaceA"]}
 {"@id":"LoadLibraryExW","symbol_ids":["LoadLibraryExW"]}
-{"@id":"LocalBaseRegEnumKey","symbol_ids":["LocalBaseRegEnumKey"]}
 {"@id":"MSOOBE_DisplayUI","symbol_ids":["MSOOBE_DisplayUI"]}
 {"@id":"NCryptGetProperty","symbol_ids":["NCryptGetProperty"]}
 {"@id":"NCryptStreamUpdate","symbol_ids":["NCryptStreamUpdate"]}

@@ -7,6 +7,7 @@
 {"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"]}
 {"@id":"?sqlite3_win32_mbcs_to_utf8@@YAPEADPEBD@Z","symbol_ids":["?sqlite3_win32_mbcs_to_utf8@@YAPEADPEBD@Z","?sqlite3_win32_utf8_to_mbcs@@YAPEADPEBD@Z","DnsGetDomainName"]}
 {"@id":"ASN1BEREoid_free","symbol_ids":["ASN1BEREoid_free"]}
+{"@id":"BaseRegEnumKeyOld","symbol_ids":["BaseRegEnumKeyOld"]}
 {"@id":"BasepBuildPackageSecurityDescriptor","symbol_ids":["BasepBuildPackageSecurityDescriptor"]}
 {"@id":"BasepUnicodeStringToAnsiSize","symbol_ids":["BasepUnicodeStringToAnsiSize"]}
 {"@id":"CAGetCertTypePropertyEx","symbol_ids":["CAGetCertTypePropertyEx"]}

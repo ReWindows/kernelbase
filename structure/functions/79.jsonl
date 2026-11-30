@@ -39,7 +39,6 @@
 {"@id":"IsBaseCheckElevationPresent","symbol_ids":["IsBaseCheckElevationPresent","IsBaseDestroyVDMEnvironmentPresent","IsBaseElevationPostProcessingPresent","IsBaseIsDosApplicationPresent","IsBaseUpdateVDMEntryPresent","IsBaseWriteErrorElevationRequiredEventPresent","IsBasepAppContainerEnvironmentExtensionPresent","IsBasepAppXExtensionPresent","IsBasepCheckWebBladeHashesPresent","IsBasepCheckWinSaferRestrictionsPresent","IsBasepConstructSxsCreateProcessMessagePresent","IsBasepFreeAppCompatDataPresent","IsBasepGetAppCompatDataPresent","IsBasepInitAppCompatDataPresent","IsBasepIsProcessAllowedPresent","IsBasepProcessInvalidImagePresent","IsBasepQueryAppCompatPresent","IsBasepQueryModuleChpeSettingsPresent","IsBasepReleaseSxsCreateProcessUtilityStructPresent","IsNtVdm64CreateProcessInternalWPresent","IsRaiseInvalid16BitExeErrorPresent"]}
 {"@id":"IsValidURLEdge","symbol_ids":["IsValidURLEdge"]}
 {"@id":"JetRetrieveColumns","symbol_ids":["JetRetrieveColumns"]}
-{"@id":"LocalBaseRegGetKeySecurity","symbol_ids":["LocalBaseRegGetKeySecurity"]}
 {"@id":"MFCreateDeviceSourceActivate","symbol_ids":["MFCreateDeviceSourceActivate"]}
 {"@id":"MFCreateMemoryBuffer","symbol_ids":["MFCreateMemoryBuffer"]}
 {"@id":"MsiSetExternalUIA","symbol_ids":["MsiSetExternalUIA"]}

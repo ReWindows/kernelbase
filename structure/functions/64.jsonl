@@ -38,7 +38,6 @@
 {"@id":"IERegGetBufferSizeSz","symbol_ids":["IERegGetBufferSizeSz","IERegGetBufferSizeTz","IERegGetBufferSizeWz"]}
 {"@id":"IESHQueueUserWorkItem","symbol_ids":["IESHQueueUserWorkItem","SHQueueUserWorkItem"]}
 {"@id":"IsCSRuleTunnelMode","symbol_ids":["IsCSRuleTunnelMode"]}
-{"@id":"LocalBaseRegDeleteKeyEx","symbol_ids":["LocalBaseRegDeleteKeyEx"]}
 {"@id":"NameMatched","symbol_ids":["NameMatched"]}
 {"@id":"NetRemoteComputerSupports","symbol_ids":["NetRemoteComputerSupports"]}
 {"@id":"PdhGetFormattedCounterArrayW","symbol_ids":["PdhGetFormattedCounterArrayW"]}

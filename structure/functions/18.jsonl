@@ -5,6 +5,7 @@
 {"@id":"?WldpTraceLoggingWDACBlockDialogShown@@YAXPEBGJU_GUID@@@Z","symbol_ids":["?WldpTraceLoggingWDACBlockDialogShown@@YAXPEBGJU_GUID@@@Z"]}
 {"@id":"ASN1BERDecOpenType","symbol_ids":["ASN1BERDecOpenType","ASN1BERDecOpenType2"]}
 {"@id":"ASN1BERDecZeroChar16String","symbol_ids":["ASN1BERDecZeroChar16String"]}
+{"@id":"BaseRegQueryMultipleValuesOld","symbol_ids":["BaseRegQueryMultipleValuesOld"]}
 {"@id":"BasepDisableLocalFileBuffering","symbol_ids":["BasepDisableLocalFileBuffering"]}
 {"@id":"BasepIsCopyCancelled","symbol_ids":["BasepIsCopyCancelled"]}
 {"@id":"CM_Set_Device_Interface_PropertyW","symbol_ids":["CM_Set_Device_Interface_PropertyW"]}

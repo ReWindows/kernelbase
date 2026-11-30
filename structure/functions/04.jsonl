@@ -15,6 +15,7 @@
 {"@id":"?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"]}
 {"@id":"AcceptEx","symbol_ids":["AcceptEx"]}
 {"@id":"AllocateAndInitializeSid","symbol_ids":["AllocateAndInitializeSid","myAllocateAndInitializeSid"]}
+{"@id":"BaseRegCreateKeyInternal","symbol_ids":["BaseRegCreateKeyInternal"]}
 {"@id":"CancelIfTimestampConfigChange","symbol_ids":["CancelIfTimestampConfigChange","UnregisterInterfaceTimestampConfigChange"]}
 {"@id":"CoInternetCombineIUri","symbol_ids":["CoInternetCombineIUri"]}
 {"@id":"ConvertRemoteInterfaceAliasToLuid","symbol_ids":["ConvertRemoteInterfaceAliasToLuid"]}

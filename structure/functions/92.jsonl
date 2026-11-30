@@ -6,6 +6,7 @@
 {"@id":"CmsInternalQueryInformationStorage","symbol_ids":["CmsInternalQueryInformationStorage"]}
 {"@id":"ConvertINetString","symbol_ids":["ConvertINetString"]}
 {"@id":"ConvertSchedPlusToRenTz","symbol_ids":["ConvertSchedPlusToRenTz"]}
+{"@id":"DaxLookasideOpen","symbol_ids":["DaxLookasideOpen"]}
 {"@id":"DsrDeviceHostNameUpdate","symbol_ids":["DsrDeviceHostNameUpdate"]}
 {"@id":"FilterConnectCommunicationPort","symbol_ids":["FilterConnectCommunicationPort"]}
 {"@id":"FindFirstStreamW","symbol_ids":["FindFirstStreamW"]}

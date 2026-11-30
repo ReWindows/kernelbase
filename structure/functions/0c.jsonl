@@ -41,6 +41,7 @@
 {"@id":"NdrConvert2","symbol_ids":["NdrConvert2"]}
 {"@id":"NduDeleteNetworkStatistics","symbol_ids":["NduDeleteNetworkStatistics"]}
 {"@id":"NormSetFormat","symbol_ids":["NormSetFormat"]}
+{"@id":"OpenLocalMachineInternal","symbol_ids":["OpenLocalMachineInternal"]}
 {"@id":"PeerPnrpUpdateRegistration","symbol_ids":["PeerPnrpUpdateRegistration"]}
 {"@id":"PerfpEnumerateInstances","symbol_ids":["PerfpEnumerateInstances"]}
 {"@id":"RaFreeSidList","symbol_ids":["RaFreeSidList","RaInitSidList"]}

@@ -43,7 +43,6 @@
 {"@id":"IsDWORDProperty","symbol_ids":["IsDWORDProperty","IsStringProperty"]}
 {"@id":"KIsDeveloperModeEnabled","symbol_ids":["KIsDeveloperModeEnabled"]}
 {"@id":"LanguageListAsMuiForm","symbol_ids":["LanguageListAsMuiForm"]}
-{"@id":"LocalBaseRegSetValue","symbol_ids":["LocalBaseRegSetValue"]}
 {"@id":"LogonIdFromWinStationNameA","symbol_ids":["LogonIdFromWinStationNameA"]}
 {"@id":"LsaICLookupNamesWithCreds","symbol_ids":["LsaICLookupNamesWithCreds"]}
 {"@id":"LsaIGetRemoteCredGuardLogonBuffer","symbol_ids":["LsaIGetRemoteCredGuardLogonBuffer"]}

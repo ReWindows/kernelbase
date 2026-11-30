@@ -4,6 +4,7 @@
 {"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z","symbol_ids":["?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"]}
 {"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z","symbol_ids":["?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"]}
 {"@id":"BCryptDeleteContext","symbol_ids":["BCryptDeleteContext"]}
+{"@id":"BaseRegQueryMultipleValues2Old","symbol_ids":["BaseRegQueryMultipleValues2Old"]}
 {"@id":"CM_Get_Class_Property_Keys_Ex","symbol_ids":["CM_Get_Class_Property_Keys_Ex"]}
 {"@id":"CM_Open_Class_KeyW","symbol_ids":["CM_Open_Class_KeyW"]}
 {"@id":"CertAddCRLContextToStore","symbol_ids":["CertAddCRLContextToStore"]}
