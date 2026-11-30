@@ -15,17 +15,9 @@ pub unsafe fn Common_CryptoProvider_Create(p0: *mut ::core::ffi::c_void) -> i32 
     f(p0)
 }
 
-/// Method | PDB Internal | ABI __cdecl | ?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z
-pub unsafe fn Common_CryptoProvider_DigestData(this: *mut Common_CryptoProvider, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x31ea0);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut Common_CryptoProvider, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(this, p0)
-}
-
 /// Method | PDB Internal | ABI __cdecl | ?StartDigest@CryptoProvider@Common@@QEAAJXZ
 pub unsafe fn Common_CryptoProvider_StartDigest(this: *mut Common_CryptoProvider) -> i32 {
-    let address = crate::resolve(0x31edc);
+    let address = crate::resolve(0x31ea0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Common_CryptoProvider) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -33,7 +25,15 @@ pub unsafe fn Common_CryptoProvider_StartDigest(this: *mut Common_CryptoProvider
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetDigest@CryptoProvider@Common@@QEAAJPEAUCOMMON_BYTES@2@@Z
 pub unsafe fn Common_CryptoProvider_GetDigest(this: *mut Common_CryptoProvider, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x31fbc);
+    let address = crate::resolve(0x31f80);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut Common_CryptoProvider, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(this, p0)
+}
+
+/// Method | PDB Internal | ABI __cdecl | ?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z
+pub unsafe fn Common_CryptoProvider_DigestData(this: *mut Common_CryptoProvider, p0: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x3203c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Common_CryptoProvider, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
