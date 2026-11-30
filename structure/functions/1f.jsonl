@@ -52,4 +52,3 @@
 {"@id":"WriteConsoleOutputInternal","symbol_ids":["WriteConsoleOutputInternal"]}
 {"@id":"sqlite3_prepare16_v3","symbol_ids":["sqlite3_prepare16_v3"]}
 {"@id":"ubrk_open","symbol_ids":["ubrk_open"]}
-{"@id":"wil_QueryFeatureState","symbol_ids":["wil_QueryFeatureState"]}

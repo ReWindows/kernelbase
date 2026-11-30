@@ -23,7 +23,7 @@
 {"@id":"FWGPUnlockEx","symbol_ids":["FWGPUnlockEx"]}
 {"@id":"FaxGetActivityLoggingConfigurationW","symbol_ids":["FaxGetActivityLoggingConfigurationW"]}
 {"@id":"FaxStartPrintJobA","symbol_ids":["FaxStartPrintJobA"]}
-{"@id":"FhQueryConfiguredUsersCount","symbol_ids":["FhQueryConfiguredUsersCount","MFAllocateWorkQueue","MFGetTimerPeriodicity","TF_GetShowFloatingStatus","`anonymous namespace'::IsoGetManagerExitBehavior","`anonymous namespace'::IsoIsSharedScopeActive"]}
+{"@id":"FhQueryConfiguredUsersCount","symbol_ids":["FhQueryConfiguredUsersCount","GetMmpcEnrollmentFlag","MFAllocateWorkQueue","MFGetTimerPeriodicity","TF_GetShowFloatingStatus","`anonymous namespace'::IsoGetManagerExitBehavior","`anonymous namespace'::IsoIsSharedScopeActive"]}
 {"@id":"FmsGetFilteredPropertyList","symbol_ids":["FmsGetFilteredPropertyList"]}
 {"@id":"FwGetVersionField","symbol_ids":["FwGetVersionField"]}
 {"@id":"GetBatMeterIconAnimationTimeDelay","symbol_ids":["GetBatMeterIconAnimationTimeDelay","GetCchTailMin","GetColorPreferencePresetCount","GetCurrentThreadCompartmentId","GetDefaultCompartmentId","GetImmersiveColorSetCount","GetSystemDefaultCodepage","glCreateProgram","midiOutGetNumDevs","mixerGetNumDevs","waveInGetNumDevs","waveOutGetNumDevs"]}

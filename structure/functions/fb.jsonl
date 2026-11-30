@@ -60,4 +60,3 @@
 {"@id":"`anonymous namespace'::LCIEPackCookieDataInMessage","symbol_ids":["`anonymous namespace'::LCIEPackCookieDataInMessage"]}
 {"@id":"ubrk_following","symbol_ids":["ubrk_following","ubrk_preceding"]}
 {"@id":"ucol_setStrength","symbol_ids":["ucol_setStrength"]}
-{"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}

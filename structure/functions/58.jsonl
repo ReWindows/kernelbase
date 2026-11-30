@@ -35,7 +35,7 @@
 {"@id":"K32GetMappedFileNameW","symbol_ids":["K32GetMappedFileNameW"]}
 {"@id":"LsaIGetCcgClient","symbol_ids":["LsaIGetCcgClient"]}
 {"@id":"MFEndCreateFile","symbol_ids":["MFEndCreateFile"]}
-{"@id":"MFLockWorkQueue","symbol_ids":["MFLockWorkQueue","MFRemovePeriodicCallback","MFSetMinimumMemoryAlignment","MFUnlockWorkQueue","RtwqLockWorkQueue","RtwqRemovePeriodicCallback","RtwqUnlockWorkQueue","`anonymous namespace'::IsoDeleteAppContainer","`anonymous namespace'::IsoIsArtifactInstanceTrusted","`anonymous namespace'::IsoReleaseSuspendLock","`anonymous namespace'::IsoSetManagerExitBehavior"]}
+{"@id":"MFLockWorkQueue","symbol_ids":["MFLockWorkQueue","MFRemovePeriodicCallback","MFSetMinimumMemoryAlignment","MFUnlockWorkQueue","RtwqLockWorkQueue","RtwqRemovePeriodicCallback","RtwqUnlockWorkQueue","SetMmpcEnrollmentFlag","`anonymous namespace'::IsoDeleteAppContainer","`anonymous namespace'::IsoIsArtifactInstanceTrusted","`anonymous namespace'::IsoReleaseSuspendLock","`anonymous namespace'::IsoSetManagerExitBehavior"]}
 {"@id":"MFSetSockaddrAny","symbol_ids":["MFSetSockaddrAny"]}
 {"@id":"MapSpnServiceClass","symbol_ids":["MapSpnServiceClass"]}
 {"@id":"MprAdminInterfaceTransportGetInfo","symbol_ids":["MprAdminInterfaceTransportGetInfo","MprConfigInterfaceGetInfo"]}
