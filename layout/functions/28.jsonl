@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":496304,"/size":144,"@id":"?EdpCheckIsDpapiNgEntId@@YA_NPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283744,"/size":160,"@id":"?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644688,"/size":16,"@id":"CeipIsOptedIn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457920,"/size":136,"@id":"EnumDynamicTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689744,"/size":1280,"@id":"GetFileMUIInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442832,"/size":128,"@id":"GetPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318152,"/size":752,"@id":"GetSpecificDynamicTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625424,"/size":160,"@id":"IsCharAlphaA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821472,"/size":32,"@id":"SHGetWindowSubclassData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426356,"/size":92,"@id":"StringIsGUIDWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685900,"/size":136,"@id":"ValidateStringArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483344,"/size":32,"@id":"__imp_load_BaseRegGetVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491616,"/size":32,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetPlaceholderStatesFromFileAttributesAndReparsePointTag"}

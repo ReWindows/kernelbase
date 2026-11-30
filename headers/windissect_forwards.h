@@ -1,0 +1,19 @@
+#pragma once
+
+#include <cstddef>
+#include <cstdint>
+#include <exception>
+#include <new>
+#include <typeinfo>
+
+// Forward declarations (automatically generated)
+class WindissectOpaque;
+class APARTMENT_SHUTDOWN_REGISTRATION_COOKIE__; class AppContainerRegistration; class AppIntegrityExtensions; class AppXMiniRepository; class AtomSettingsItemFetcher; class CTLocalAllocPolicy; class CommonHelper; class CreateProcessExtensions; class FindDataStack; class HDC__; class HINSTANCE__; class HKEY__; class HMONITOR__; class HSTRING__; class HWND__; class IActivationFactory; class IApartmentShutdown; class ICrmLogControl; class IInspectable; class IObjectContext; class IPopupBase; class IRpcChannelBuffer; class IRpcStubBuffer; class ISimpleTableDispenser; class ISimpleTableWrite; class IUnknown; class IUri; class IUrlRedirectionPolicyManager; class IVanUIManager; class IWbemClassObject; class IWbemServices; class Logging; class MTA_METRICS; class NCA_STATUS_EVENT_const; class PACKAGE_ID; class PACKAGE_INFO; class PACKAGE_VERSION; class PackageSid; class Policy; class RO_REGISTRATION_COOKIE; class RegKeyItemFetcher; class RegValueItemFetcher; class RoamingTimestampFixer; class SettingValidator; class SettingsTypeSystem; class ShStrA; class ShStrW; class StateAtom; class StateAtomSetting; class StateChangeNotification; class StateContainer; class StateEnumerator; class StateFileTime; class StateLock; class StateSpace; class TrustLabelAceHelpers; class URL; class URL_STRING; class WalkStructuredState; class _APPX_PROCESS_CONTEXT; class _DLOAD_DLL_ENTRY; class _DLOAD_DLL_MAP; class _DSA_RPC_INST; class _DSNAME; class _DS_REPL_KCC_DSA_FAILURESW; class _ENABLE_TRACE_PARAMETERS; class _ENCRYPTION_PROTECTOR_LIST; class _EVENT_DATA_DESCRIPTOR; class _EVENT_DESCRIPTOR; class _EVENT_TRACE_LOGFILEW; class _EVENT_TRACE_PROPERTIES; class _EXCEPTION_POINTERS; class _FILETIME; class _FVE_AUTH_ELEMENT; class _GENERIC_MAPPING; class _GUID; class _HSTATE_LOCK; class _LOGON; class _OBJECT_TYPE_LIST; class _PACKAGE_APPLICATION_CONTEXT_REFERENCE; class _PAS_Data; class _POLICYSETTINGSTATUSINFO; class _PRIVILEGE_SET; class _ReplicaLink; class _SECURITY_ATTRIBUTES; class _SECURITY_CAPABILITIES; class _SID; class _SID_AND_ATTRIBUTES; class _SINGLE_LIST_ENTRY; class _STM_STREAM; class _STOWED_EXCEPTION_INFORMATION_V1; class _STOWED_EXCEPTION_INFORMATION_V2; class _SYSTEMTIME; class _TOKEN_SECURITY_ATTRIBUTES_INFORMATION; class _TOKEN_SECURITY_ATTRIBUTE_V1const; class _TP_CALLBACK_INSTANCE; class _TP_WORK; class _UNICODE_STRING; class _UrlParts; class _WIN32_FIND_DATAW; class _WINSTATIONCONFIG2W; class _WNF_STATE_NAME; class _WNF_TYPE_ID; class __MIDL_drsuapi_0029; class tWAVEFORMATEX; class tagRECT; class tagRPCOLEMESSAGE; class tagRedirectionPolicyFlags; class tagUSKEY; class tag_STATE_ENUM_ITEM; class tag_STATE_ITEM_INFO; class type; class unnamed; 
+namespace ABI { namespace Windows { namespace Foundation { class IActivatableClassRegistration; } } } 
+namespace ARI { class Globals; class ProcessPackageGraphEntry; } 
+namespace ARI { namespace DependencyMiniRepository { class _ALTERNATE_PATH; class _APPLICATION; class _DEPENDENCY_GRAPH; class _DEPENDENCY_GRAPH_NODE; class _HEADER; class _MRT_RESOURCES; class _PACKAGE_IDENTITY; class _SECURITY_CONTEXT; class _TOC; } } 
+namespace ARI { namespace ProcessToken { class AutoSysAppId; } } 
+namespace Common { class AutoHandleHKEY; class Base32Encoding; class BcryptLibrary; class ByteBuffer; class COMMON_BYTES; class COMMON_STRING; class CryptoProvider; class DirectoryTreeWalker; class GlobalHeap; class Guid; class ImpersonationContext; class RegistryKey; class SidHelper; class String; class StringBuffer; class StringBufferBuilder; class StringBuilder; class UInt32; } 
+namespace ControlLogging { class CLogInformation; } 
+namespace ReservedForLocalUse { class AppIntegrityEtw; } 
+

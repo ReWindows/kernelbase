@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":402252,"/size":92,"@id":"?FindDosPath@@YAPEBGPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740832,"/size":148,"@id":"?FixStructuredRoamingTimestamps@RoamingTimestampFixer@@CAJPEAXAEBU_FILETIME@@11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293908,"/size":244,"@id":"?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814752,"/size":32,"@id":"AcmMatchPluginExecute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655952,"/size":356,"@id":"CheckGroupPolicyEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478624,"/size":16,"@id":"GetCurrentThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403632,"/size":48,"@id":"PathIsFileSpecW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768752,"/size":80,"@id":"PcwRemoveQueryItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359920,"/size":96,"@id":"SetStdHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624416,"/size":64,"@id":"ZombifyActCtx"}

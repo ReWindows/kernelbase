@@ -1,0 +1,17 @@
+{"@id":"?GetPackageFamilyName@Logging@@CA?BJIPEAG@Z","symbol_ids":["?GetPackageFamilyName@Logging@@CA?BJIPEAG@Z"]}
+{"@id":"?StringCchCatA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCatA@@YAJPEAD_KPEBD@Z"]}
+{"@id":"BasepOemStringToUnicodeSize","symbol_ids":["BasepOemStringToUnicodeSize"]}
+{"@id":"CreateWellKnownSid","symbol_ids":["CreateWellKnownSid"]}
+{"@id":"GetCPInfo","symbol_ids":["GetCPInfo"]}
+{"@id":"GetModuleHandleExA","symbol_ids":["GetModuleHandleExA"]}
+{"@id":"GetUnicodeStringToEightBitSizeRoutine","symbol_ids":["GetUnicodeStringToEightBitSizeRoutine"]}
+{"@id":"IndexEras","symbol_ids":["IndexEras"]}
+{"@id":"LocalAlloc","symbol_ids":["LocalAlloc"]}
+{"@id":"LocalOpenLocalMachine","symbol_ids":["LocalOpenLocalMachine"]}
+{"@id":"OpenFileMappingFromApp","symbol_ids":["OpenFileMappingFromApp"]}
+{"@id":"PathCchAppendEx","symbol_ids":["PathCchAppendEx"]}
+{"@id":"RegOpenKeyExInternalA","symbol_ids":["RegOpenKeyExInternalA"]}
+{"@id":"SetAclInformation","symbol_ids":["SetAclInformation"]}
+{"@id":"StrCmpNIW","symbol_ids":["StrCmpNIW"]}
+{"@id":"StrDupW","symbol_ids":["StrDupW"]}
+{"@id":"WaitNamedPipeW","symbol_ids":["WaitNamedPipeW"]}

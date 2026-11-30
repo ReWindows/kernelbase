@@ -1,0 +1,14 @@
+{"@id":"?CvCreateDataSource@@YAJKGKPEA_K@Z","symbol_ids":["?CvCreateDataSource@@YAJKGKPEA_K@Z","CreateRandomAccessStreamOnFileWithOptions","CreateStorageItemFromShellItem_FullTrustCaller_UseImplicitFlagsAndPackage","PSGetObjectIdentity","PSPropertyBag_ReadUnknown","SHCreateReadOnlySharedMemoryStream","SHCreateStartLayoutTraversalOrder","SettingSync_GetAccountForCollectionPolicy"]}
+{"@id":"?GetSystemMetadataPathForPackageFamily@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetSystemMetadataPathForPackageFamily@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"]}
+{"@id":"?LogInformationWithErrorCode@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z","symbol_ids":["?LogInformationWithErrorCode@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z"]}
+{"@id":"?LogResetError@@YAJPEBGW4ActionType@@JPEAX@Z","symbol_ids":["?LogResetError@@YAJPEBGW4ActionType@@JPEAX@Z"]}
+{"@id":"?TrimAndStripInsignificantWhite@@YAXPEAG@Z","symbol_ids":["?TrimAndStripInsignificantWhite@@YAXPEAG@Z"]}
+{"@id":"CharUpperA","symbol_ids":["CharUpperA"]}
+{"@id":"EqualPrefixSid","symbol_ids":["EqualPrefixSid"]}
+{"@id":"IsProcessorFeaturePresent","symbol_ids":["IsProcessorFeaturePresent"]}
+{"@id":"NlsValidateLocale","symbol_ids":["NlsValidateLocale"]}
+{"@id":"PathIsRelativeW","symbol_ids":["PathIsRelativeW"]}
+{"@id":"ReadConsoleOutputString","symbol_ids":["ReadConsoleOutputString"]}
+{"@id":"RegLoadAppKeyW","symbol_ids":["RegLoadAppKeyW"]}
+{"@id":"UnlockFile","symbol_ids":["UnlockFile"]}
+{"@id":"VerpQueryValue","symbol_ids":["VerpQueryValue"]}

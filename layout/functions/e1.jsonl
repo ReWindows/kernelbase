@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":695180,"/size":1236,"@id":"BuildCalEraFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707232,"/size":608,"@id":"CreateConsoleScreenBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169536,"/size":1280,"@id":"CreateRemoteThreadEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734208,"/size":80,"@id":"EnumPageFilesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278280,"/size":148,"@id":"EnumSubtreeStateCopyKeyInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65584,"/size":612,"@id":"GetTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108496,"/size":352,"@id":"LCMapStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145608,"/size":1232,"@id":"LocalBaseRegQueryInfoKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692944,"/size":124,"@id":"NlsWriteEtwEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347376,"/size":128,"@id":"VirtualAllocExNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493376,"/size":32,"@id":"__imp_load_BasepProcessInvalidImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491648,"/size":32,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath"}

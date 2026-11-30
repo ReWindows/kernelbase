@@ -1,0 +1,17 @@
+{"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
+{"@id":"?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z"]}
+{"@id":"AllocateUserPhysicalPages","symbol_ids":["AllocateUserPhysicalPages"]}
+{"@id":"EnumerateStateContainerItems","symbol_ids":["EnumerateStateContainerItems"]}
+{"@id":"FileTimeToLocalFileTime","symbol_ids":["FileTimeToLocalFileTime"]}
+{"@id":"GetCurrentNlsCache","symbol_ids":["GetCurrentNlsCache"]}
+{"@id":"GetFileSizeEx","symbol_ids":["GetFileSizeEx"]}
+{"@id":"GetLogicalDrives","symbol_ids":["GetLogicalDrives"]}
+{"@id":"GetStateSettingsFolder","symbol_ids":["GetStateSettingsFolder"]}
+{"@id":"NlsCheckPolicy","symbol_ids":["NlsCheckPolicy"]}
+{"@id":"PathCchCanonicalizeEx","symbol_ids":["PathCchCanonicalizeEx"]}
+{"@id":"QuirkIsEnabledForPackage3","symbol_ids":["QuirkIsEnabledForPackage3"]}
+{"@id":"ReadConsoleW","symbol_ids":["ReadConsoleW"]}
+{"@id":"SetConsoleActiveScreenBuffer","symbol_ids":["SetConsoleActiveScreenBuffer"]}
+{"@id":"SetProcessInformation","symbol_ids":["SetProcessInformation"]}
+{"@id":"SuspendThread","symbol_ids":["SuspendThread"]}
+{"@id":"__imp_load_IsSyncForegroundPolicyRefreshWorker","symbol_ids":["__imp_load_IsSyncForegroundPolicyRefreshWorker"]}

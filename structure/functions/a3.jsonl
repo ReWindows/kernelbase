@@ -1,0 +1,12 @@
+{"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z","symbol_ids":["?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"]}
+{"@id":"?Reset@ShStrW@@QEAAXXZ","symbol_ids":["?Reset@ShStrW@@QEAAXXZ"]}
+{"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z","symbol_ids":["?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z"]}
+{"@id":"AddAuditAccessAceEx","symbol_ids":["AddAuditAccessAceEx"]}
+{"@id":"CharPrevExA","symbol_ids":["CharPrevExA"]}
+{"@id":"EnumCalendarInfoW","symbol_ids":["EnumCalendarInfoW"]}
+{"@id":"EnumStateGetNextEnum","symbol_ids":["EnumStateGetNextEnum"]}
+{"@id":"GetVolumeNameForVolumeMountPointW","symbol_ids":["GetVolumeNameForVolumeMountPointW"]}
+{"@id":"PcwpSendIoctl","symbol_ids":["PcwpSendIoctl"]}
+{"@id":"SetTEBLangID","symbol_ids":["SetTEBLangID"]}
+{"@id":"UpdatePackageStatusForUser","symbol_ids":["UpdatePackageStatusForUser"]}
+{"@id":"api_ms_win_security_accesshlpr_l1_1_0_BuildSecurityDescriptorForSharingAccess","symbol_ids":["api_ms_win_security_accesshlpr_l1_1_0_BuildSecurityDescriptorForSharingAccess","api_ms_win_security_accesshlpr_l1_1_0_BuildSecurityDescriptorForSharingAccessEx","api_ms_win_security_accesshlpr_l1_1_0_QueryTransientObjectSecurityDescriptor","api_ms_win_security_capability_l1_1_0_CapabilityCheck","ext_ms_onecore_appmodel_plm_l1_1_0_PlmGetHostIdForDynamicProcess","ext_ms_onecore_appmodel_plm_l1_1_0_PlmGetHostIdForMixedHost","ext_ms_onecore_appmodel_plm_l1_1_0_PlmGetHostIdForPple"]}

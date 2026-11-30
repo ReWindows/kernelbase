@@ -1,0 +1,14 @@
+{"@id":"?InsertGuid@StringBuilder@Common@@QEAAJKPEAU_GUID@@@Z","symbol_ids":["?InsertGuid@StringBuilder@Common@@QEAAJKPEAU_GUID@@@Z"]}
+{"@id":"ConsoleSanitizeStandardIoObjects","symbol_ids":["ConsoleSanitizeStandardIoObjects"]}
+{"@id":"FindCloseChangeNotification","symbol_ids":["FindCloseChangeNotification"]}
+{"@id":"FindNextFileW","symbol_ids":["FindNextFileW"]}
+{"@id":"GetThreadPreferredUILanguages","symbol_ids":["GetThreadPreferredUILanguages"]}
+{"@id":"HttpIsHostHstsEnabled","symbol_ids":["HttpIsHostHstsEnabled"]}
+{"@id":"PathCommonPrefixW","symbol_ids":["PathCommonPrefixW"]}
+{"@id":"PerfpWildcardMatch","symbol_ids":["PerfpWildcardMatch"]}
+{"@id":"RegDeleteKeyExInternalW","symbol_ids":["RegDeleteKeyExInternalW"]}
+{"@id":"RegSetValueExW","symbol_ids":["RegSetValueExW"]}
+{"@id":"SleepEx","symbol_ids":["SleepEx"]}
+{"@id":"__imp_load_BasepSetFileEncryptionCompression","symbol_ids":["__imp_load_BasepSetFileEncryptionCompression"]}
+{"@id":"__imp_load_GetNextFgPolicyRefreshInfoInternalWorker","symbol_ids":["__imp_load_GetNextFgPolicyRefreshInfoInternalWorker"]}
+{"@id":"__tailMerge_ext_ms_win_appxdeploymentclient_appxdeployonecore_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_appxdeploymentclient_appxdeployonecore_l1_1_0_dll"]}

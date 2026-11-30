@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":624736,"/size":48,"@id":"BaseCleanupAppcompatCacheSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626644,"/size":880,"@id":"BasepCheckCopyChunkFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801200,"/size":144,"@id":"GetProcessShutdownParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268080,"/size":40,"@id":"GetStagedPackagePathByFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96704,"/size":260,"@id":"GetThreadUILanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414576,"/size":128,"@id":"QueryActCtxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698524,"/size":592,"@id":"UnicodeToUTF7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480784,"/size":36,"@id":"__security_check_cookie"}

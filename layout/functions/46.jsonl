@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":742604,"/size":164,"@id":"??RAtomSettingsItemFetcher@@QEAAJPEAGPEAKPEAW4tag_STATE_ITEM_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292612,"/size":56,"@id":"??_GStateSpace@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296012,"/size":128,"@id":"?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75532,"/size":216,"@id":"?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252564,"/size":44,"@id":"?GetResourceId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447696,"/size":48,"@id":"DsUnBindW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804208,"/size":332,"@id":"EnumSystemFirmwareTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808624,"/size":704,"@id":"GetVolumeInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680300,"/size":464,"@id":"IgnoreCharacters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359024,"/size":176,"@id":"LocalLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327168,"/size":48,"@id":"QuirkIsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37260,"/size":68,"@id":"SkipPathTypeIndicator_U"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698020,"/size":388,"@id":"UTF7ToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59936,"/size":368,"@id":"UrlCanonicalizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436608,"/size":64,"@id":"WerRegisterRuntimeExceptionModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691196,"/size":100,"@id":"_FillBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488032,"/size":32,"@id":"__imp_load_HasPolicyForegroundProcessingCompletedInternalWorker"}

@@ -1,0 +1,8 @@
+{"@id":"DisconnectNamedPipe","symbol_ids":["DisconnectNamedPipe"]}
+{"@id":"GetSystemTimes","symbol_ids":["GetSystemTimes"]}
+{"@id":"ReadConsoleInputExA","symbol_ids":["ReadConsoleInputExA"]}
+{"@id":"ReadFile","symbol_ids":["ReadFile"]}
+{"@id":"SetConsoleInputExeNameW","symbol_ids":["SetConsoleInputExeNameW"]}
+{"@id":"SetPrivateObjectSecurityEx","symbol_ids":["SetPrivateObjectSecurityEx"]}
+{"@id":"WTSCreateListenerA","symbol_ids":["WTSCreateListenerA","WTSCreateListenerW","WTSEnableChildSessions","WTSEnumerateListenersA","WTSEnumerateListenersW","WTSEnumerateProcessesExA","WTSEnumerateProcessesExW","WTSFreeMemoryExA","WTSFreeMemoryExW","WTSGetChildSessionId","WTSGetListenerSecurityA","WTSGetListenerSecurityW","WTSIsChildSessionsEnabled","WTSLogoffSession","WTSOpenServerA","WTSOpenServerExA","WTSOpenServerExW","WTSOpenServerW","WTSQueryListenerConfigA","WTSQueryListenerConfigW","WTSQuerySessionInformationA","WTSQuerySessionInformationW","WTSQueryUserToken","WTSRegisterSessionNotification","WTSSendMessageA","WTSSendMessageW","WTSSetListenerSecurityA","WTSSetListenerSecurityW","WTSStopRemoteControlSession","WTSUnRegisterSessionNotification"]}
+{"@id":"__imp_load_RemoteRegEnumKeyWrapper","symbol_ids":["__imp_load_RemoteRegEnumKeyWrapper"]}

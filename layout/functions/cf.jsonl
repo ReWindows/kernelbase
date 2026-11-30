@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":264320,"/size":24,"@id":"?AppendString@StringBuilder@Common@@QEAAJPEBUCOMMON_STRING@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252008,"/size":504,"@id":"?ConvertToPackageInfo@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431724,"/size":228,"@id":"?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176064,"/size":48,"@id":"CreateMutexA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14768,"/size":116,"@id":"GetStateRootFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713408,"/size":128,"@id":"PathRenameExtensionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770968,"/size":184,"@id":"PerfpAddMultiCountersBlockToStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724304,"/size":400,"@id":"RemapPredefinedHandleInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803728,"/size":96,"@id":"SetComputerNameExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495072,"/size":480,"@id":"SwitchToFiberContext"}

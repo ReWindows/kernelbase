@@ -1,0 +1,8 @@
+{"@id":"?FindFirstFileW@Remover@?A0xa3038b17@@SAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?FindFirstFileW@Remover@?A0xa3038b17@@SAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z"]}
+{"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"]}
+{"@id":"AppContainerUnregisterSid","symbol_ids":["AppContainerUnregisterSid"]}
+{"@id":"GetAppModelVersion","symbol_ids":["GetAppModelVersion"]}
+{"@id":"PathRelativePathToW","symbol_ids":["PathRelativePathToW"]}
+{"@id":"PcwIsNotifierAlive","symbol_ids":["PcwIsNotifierAlive"]}
+{"@id":"StrCpyNXW","symbol_ids":["StrCpyNXW"]}

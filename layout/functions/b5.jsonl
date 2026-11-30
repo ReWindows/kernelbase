@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":254080,"/size":464,"@id":"?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624816,"/size":48,"@id":"BaseFlushAppcompatCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44012,"/size":528,"@id":"ConsoleCreateConnectionObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800768,"/size":112,"@id":"GetProcessGroupAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96964,"/size":188,"@id":"NlsConvertStringToIntegerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16464,"/size":12,"@id":"PackageSidFromFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89152,"/size":184,"@id":"ParseURLW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331376,"/size":112,"@id":"QueryThreadCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326912,"/size":96,"@id":"StrCmpNICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492752,"/size":32,"@id":"__imp_load_TermsrvDeleteKey"}

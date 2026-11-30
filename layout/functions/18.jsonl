@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":287824,"/size":160,"@id":"?FormatName@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440620,"/size":244,"@id":"BasepDisableLocalFileBuffering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186576,"/size":72,"@id":"BasepIsCopyCancelled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367184,"/size":32,"@id":"FreeEnvironmentStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49684,"/size":216,"@id":"GetConsoleInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824560,"/size":16,"@id":"GetCustomAccentTopRatio"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824576,"/size":48,"@id":"GetCustomColorSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496112,"/size":16,"@id":"GetImmersiveColorTypeFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396480,"/size":48,"@id":"PerfStopProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21664,"/size":96,"@id":"UrlHashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486368,"/size":32,"@id":"__imp_load_ActivateActCtxWorker"}

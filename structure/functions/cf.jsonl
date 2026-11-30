@@ -1,0 +1,10 @@
+{"@id":"?AppendString@StringBuilder@Common@@QEAAJPEBUCOMMON_STRING@2@@Z","symbol_ids":["?AppendString@StringBuilder@Common@@QEAAJPEBUCOMMON_STRING@2@@Z"]}
+{"@id":"?ConvertToPackageInfo@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z","symbol_ids":["?ConvertToPackageInfo@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z"]}
+{"@id":"?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z"]}
+{"@id":"CreateMutexA","symbol_ids":["CreateMutexA"]}
+{"@id":"GetStateRootFolder","symbol_ids":["GetStateRootFolder"]}
+{"@id":"PathRenameExtensionW","symbol_ids":["PathRenameExtensionW"]}
+{"@id":"PerfpAddMultiCountersBlockToStream","symbol_ids":["PerfpAddMultiCountersBlockToStream"]}
+{"@id":"RemapPredefinedHandleInternal","symbol_ids":["RemapPredefinedHandleInternal"]}
+{"@id":"SetComputerNameExA","symbol_ids":["SetComputerNameExA"]}
+{"@id":"SwitchToFiberContext","symbol_ids":["SwitchToFiberContext"]}

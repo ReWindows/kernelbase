@@ -1,0 +1,12 @@
+{"@id":"?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ","symbol_ids":["?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ"]}
+{"@id":"?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ","symbol_ids":["?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ"]}
+{"@id":"?LastLiveSegment@@YAPEAGPEAGKH@Z","symbol_ids":["?LastLiveSegment@@YAPEAGPEAGKH@Z"]}
+{"@id":"CheckRestrictedLocaleList","symbol_ids":["CheckRestrictedLocaleList"]}
+{"@id":"GetLastError","symbol_ids":["GetLastError"]}
+{"@id":"PathAddExtensionW","symbol_ids":["PathAddExtensionW"]}
+{"@id":"PerfpCompareInstances","symbol_ids":["PerfpCompareInstances"]}
+{"@id":"PerfpFreeQuery","symbol_ids":["PerfpFreeQuery"]}
+{"@id":"ReleaseMutex","symbol_ids":["ReleaseMutex"]}
+{"@id":"StrCmpCA","symbol_ids":["StrCmpCA"]}
+{"@id":"_KernelBaseBaseDllInitialize","symbol_ids":["_KernelBaseBaseDllInitialize"]}
+{"@id":"__imp_load_ReleaseActCtxWorker","symbol_ids":["__imp_load_ReleaseActCtxWorker"]}

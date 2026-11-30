@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":420304,"/size":44,"@id":"AddAccessAllowedAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729776,"/size":96,"@id":"DelayLoadFailureHookLookup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621680,"/size":64,"@id":"FreeGPOListInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293712,"/size":148,"@id":"GetStateFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622592,"/size":80,"@id":"IsSyncForegroundPolicyRefresh"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391088,"/size":16,"@id":"MapGenericMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780992,"/size":48,"@id":"MapUserPhysicalPages"}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":811856,"/size":400,"@id":"BaseSetDnsName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411728,"/size":64,"@id":"GetSecurityDescriptorOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67584,"/size":32,"@id":"LoadStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497648,"/size":16,"@id":"LocalOpenDynData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416864,"/size":192,"@id":"OpenSemaphoreW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278848,"/size":128,"@id":"OpenStateExplicit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662388,"/size":684,"@id":"ReplaceSeparators"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90816,"/size":256,"@id":"UrlUnescapeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486336,"/size":32,"@id":"__imp_load_AddRefActCtxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491520,"/size":32,"@id":"ext_ms_win_rometadata_dispenser_l1_1_0_MetaDataGetDispenser"}

@@ -1,0 +1,10 @@
+{"@id":"?FindDosPath@@YAPEBGPEBG@Z","symbol_ids":["?FindDosPath@@YAPEBGPEBG@Z"]}
+{"@id":"?FixStructuredRoamingTimestamps@RoamingTimestampFixer@@CAJPEAXAEBU_FILETIME@@11@Z","symbol_ids":["?FixStructuredRoamingTimestamps@RoamingTimestampFixer@@CAJPEAXAEBU_FILETIME@@11@Z"]}
+{"@id":"?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z"]}
+{"@id":"AcmMatchPluginExecute","symbol_ids":["AcmMatchPluginExecute"]}
+{"@id":"CheckGroupPolicyEnabled","symbol_ids":["CheckGroupPolicyEnabled"]}
+{"@id":"GetCurrentThread","symbol_ids":["GetCurrentThread"]}
+{"@id":"PathIsFileSpecW","symbol_ids":["PathIsFileSpecW"]}
+{"@id":"PcwRemoveQueryItem","symbol_ids":["PcwRemoveQueryItem"]}
+{"@id":"SetStdHandle","symbol_ids":["SetStdHandle"]}
+{"@id":"ZombifyActCtx","symbol_ids":["ZombifyActCtx"]}

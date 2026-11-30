@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":497504,"/size":96,"@id":"?MFEnumLocalMFTRegistrations@@YAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148784,"/size":996,"@id":"GetComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721648,"/size":176,"@id":"PathSearchAndQualifyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359200,"/size":48,"@id":"PulseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644992,"/size":64,"@id":"QuirkIsEnabled2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622672,"/size":64,"@id":"RefreshPolicyExInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314336,"/size":500,"@id":"RetrieveTimeZoneInformation"}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":752036,"/size":184,"@id":"?FormatResourceId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496448,"/size":144,"@id":"?GetMinLayoutWidth@@YAJPEAUIUri@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811568,"/size":288,"@id":"BaseDllMapResourceIdA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629092,"/size":784,"@id":"BasepCsvCheckCopyChunkFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54960,"/size":92,"@id":"GetCalendar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710400,"/size":208,"@id":"GetConsoleInputExeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316012,"/size":260,"@id":"GetCutOverTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308576,"/size":48,"@id":"GetSystemDefaultLCID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143884,"/size":944,"@id":"LocalBaseRegEnumValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474352,"/size":96,"@id":"PcwCompleteNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786272,"/size":324,"@id":"SignalObjectAndWait"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7824,"/size":600,"@id":"ValStateUpdate"}

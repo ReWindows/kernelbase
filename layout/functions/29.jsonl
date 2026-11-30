@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":260768,"/size":60,"@id":"?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480128,"/size":64,"@id":"AddAuditAccessAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360284,"/size":508,"@id":"BaseRegNotifyClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308624,"/size":32,"@id":"EnumUILanguagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659376,"/size":64,"@id":"GetPtrCalData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334032,"/size":184,"@id":"Internal_EnumTimeFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300608,"/size":144,"@id":"IsCharAlphaNumericW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70920,"/size":84,"@id":"LocaleNameIsSafe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718272,"/size":80,"@id":"PathIsUNCServerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208496,"/size":240,"@id":"PsmEqualApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454400,"/size":48,"@id":"SetProcessPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453648,"/size":48,"@id":"SetThreadpoolThreadMinimum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797600,"/size":544,"@id":"TzSpecificLocalTimeToSystemTimeEx"}

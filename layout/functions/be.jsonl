@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":754800,"/size":120,"@id":"?DeleteDirectory@Remover@?A0xa3038b17@@AEAAJPEBGAEBU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75068,"/size":464,"@id":"?FeedHttpServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757388,"/size":264,"@id":"?Visit@DirectoryTreeWalker@Common@@AEAAJ_KPEAGPEBU_WIN32_FIND_DATAW@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490752,"/size":16,"@id":"?api_ms_win_core_winrt_errorprivate_l1_1_0_RoFailFastWithErrorContextInternal2@@YAXJKQEAPEAU_STOWED_EXCEPTION_INFORMATION_V2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786736,"/size":96,"@id":"ContinueDebugEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45056,"/size":1148,"@id":"GetShortPathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355824,"/size":112,"@id":"GetSystemWow64DirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208848,"/size":400,"@id":"PsmGetKeyFromToken"}

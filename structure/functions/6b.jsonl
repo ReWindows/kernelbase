@@ -1,0 +1,10 @@
+{"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle","symbol_ids":["CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle","RandomAccessStreamCopyAsync","SHRegGetCLSIDKey"]}
+{"@id":"DeleteAce","symbol_ids":["DeleteAce"]}
+{"@id":"GetNLSVersionHelper","symbol_ids":["GetNLSVersionHelper"]}
+{"@id":"GetPackageFamilyNameFromToken","symbol_ids":["GetPackageFamilyNameFromToken"]}
+{"@id":"GetWsChangesInternal","symbol_ids":["GetWsChangesInternal"]}
+{"@id":"OpenStateExplicitForUserSidString","symbol_ids":["OpenStateExplicitForUserSidString"]}
+{"@id":"StringCchCopyW","symbol_ids":["StringCchCopyW"]}
+{"@id":"WriteFileEx","symbol_ids":["WriteFileEx"]}
+{"@id":"_ExtractVersionResource16W","symbol_ids":["_ExtractVersionResource16W"]}
+{"@id":"_local_unwind","symbol_ids":["_local_unwind"]}

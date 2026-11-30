@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":451024,"/size":80,"@id":"?GetContentUriRules@_APPLICATION@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92684,"/size":172,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705920,"/size":128,"@id":"AllocConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415600,"/size":48,"@id":"CloseGlobalizationUserSettingsKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784176,"/size":80,"@id":"CreateRemoteThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43668,"/size":344,"@id":"FindLFNorSFN_U"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671124,"/size":500,"@id":"FoldDigits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660016,"/size":48,"@id":"GetUserInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720320,"/size":144,"@id":"PathIsLFNFileSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330608,"/size":176,"@id":"PathParseIconLocationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721456,"/size":64,"@id":"PathRemoveExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795952,"/size":288,"@id":"SetLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692364,"/size":212,"@id":"_SetGlobalCacheGeneration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429872,"/size":56,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487968,"/size":32,"@id":"__imp_load_FreeGPOListInternalWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482256,"/size":12,"@id":"time"}

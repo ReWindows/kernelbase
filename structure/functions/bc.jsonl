@@ -1,0 +1,15 @@
+{"@id":"?StateRegTypeToStateType@SettingsTypeSystem@@SA?AW4tag_STATE_VALUE_TYPE@@K@Z","symbol_ids":["?StateRegTypeToStateType@SettingsTypeSystem@@SA?AW4tag_STATE_VALUE_TYPE@@K@Z"]}
+{"@id":"GetAclInformation","symbol_ids":["GetAclInformation"]}
+{"@id":"GetConsoleInputExeNameW","symbol_ids":["GetConsoleInputExeNameW"]}
+{"@id":"GetGeoInfoW","symbol_ids":["GetGeoInfoW"]}
+{"@id":"GetMemoryErrorHandlingCapabilities","symbol_ids":["GetMemoryErrorHandlingCapabilities"]}
+{"@id":"GetOsManufacturingMode","symbol_ids":["GetOsManufacturingMode"]}
+{"@id":"GetSerializedAtomBytes","symbol_ids":["GetSerializedAtomBytes"]}
+{"@id":"IsValidExtensionWorker","symbol_ids":["IsValidExtensionWorker"]}
+{"@id":"MultiByteToWideChar","symbol_ids":["MultiByteToWideChar"]}
+{"@id":"NlsIsUserDefaultLocale","symbol_ids":["NlsIsUserDefaultLocale"]}
+{"@id":"PathCchCombine","symbol_ids":["PathCchCombine"]}
+{"@id":"PerfpLookupInstance","symbol_ids":["PerfpLookupInstance"]}
+{"@id":"QueryActCtxSettingsW","symbol_ids":["QueryActCtxSettingsW"]}
+{"@id":"SetCtrlHandler","symbol_ids":["SetCtrlHandler"]}
+{"@id":"StringCchPrintfW","symbol_ids":["StringCchPrintfW"]}

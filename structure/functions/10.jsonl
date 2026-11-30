@@ -1,0 +1,13 @@
+{"@id":"?AllocateAndCopyPackageId@ProcessPackageGraphEntry@ARI@@QEBAJPEAIPEAPEAUPACKAGE_ID@@@Z","symbol_ids":["?AllocateAndCopyPackageId@ProcessPackageGraphEntry@ARI@@QEBAJPEAIPEAPEAUPACKAGE_ID@@@Z"]}
+{"@id":"?DetectSymbols@URL@@AEAAHGGG@Z","symbol_ids":["?DetectSymbols@URL@@AEAAHGGG@Z"]}
+{"@id":"?GetStateRootFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"]}
+{"@id":"?MFPlatformLittleEndian@@YAHXZ","symbol_ids":["?MFPlatformLittleEndian@@YAHXZ","FlushInstructionCache","GetVersionExW_Win8","SettingSync_IsCollectionPermittedToUploadOrDownload","SettingSync_ShouldInlineBlobsOnFindChanges","SwitchedGetFileVersionInfo_Win8","mixerGetID"]}
+{"@id":"?ValidationThreadPoolCallback@AppIntegrityExtensions@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z","symbol_ids":["?ValidationThreadPoolCallback@AppIntegrityExtensions@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"]}
+{"@id":"BaseSetLastNTError","symbol_ids":["BaseSetLastNTError"]}
+{"@id":"BasepMoveFileCopyProgress","symbol_ids":["BasepMoveFileCopyProgress"]}
+{"@id":"GetSidSubAuthorityCount","symbol_ids":["GetSidSubAuthorityCount"]}
+{"@id":"GetTokenInformation","symbol_ids":["GetTokenInformation"]}
+{"@id":"GetWsChanges","symbol_ids":["GetWsChanges","K32GetWsChanges"]}
+{"@id":"PathRenameExtensionA","symbol_ids":["PathRenameExtensionA"]}
+{"@id":"UnregisterGPNotificationInternal","symbol_ids":["UnregisterGPNotificationInternal"]}
+{"@id":"__imp_load_BasepCheckWebBladeHashes","symbol_ids":["__imp_load_BasepCheckWebBladeHashes"]}

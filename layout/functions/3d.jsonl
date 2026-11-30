@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":304000,"/size":156,"@id":"?SetSize@ShStrA@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439148,"/size":164,"@id":"BasepUpdateProcessParametersField"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274400,"/size":56,"@id":"CloseStateContainer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419328,"/size":736,"@id":"CreateNamedPipeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125840,"/size":528,"@id":"DeviceIoControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335920,"/size":280,"@id":"DoFormatNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658648,"/size":248,"@id":"GetConstructedRegionName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415552,"/size":48,"@id":"LocalOpenCurrentUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319760,"/size":144,"@id":"PathCchRemoveExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477552,"/size":128,"@id":"PcwSendNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329312,"/size":64,"@id":"PostQueuedCompletionStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670928,"/size":68,"@id":"QsortStringcompareFunc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667532,"/size":424,"@id":"SetUserInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325368,"/size":264,"@id":"_ExpandRegString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484320,"/size":32,"@id":"__imp_load_BaseCheckAppcompatCacheWorker"}

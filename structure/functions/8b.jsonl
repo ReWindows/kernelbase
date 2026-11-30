@@ -1,0 +1,10 @@
+{"@id":"BasepCreateDefaultTimerQueue","symbol_ids":["BasepCreateDefaultTimerQueue"]}
+{"@id":"BasepFillUEFInfo","symbol_ids":["BasepFillUEFInfo"]}
+{"@id":"EnumTableClear","symbol_ids":["EnumTableClear"]}
+{"@id":"GetKeyPath","symbol_ids":["GetKeyPath"]}
+{"@id":"MFCreateProtectedEnvironmentAccess","symbol_ids":["MFCreateProtectedEnvironmentAccess","MFGetSystemId"]}
+{"@id":"NlsUpdateLocale","symbol_ids":["NlsUpdateLocale"]}
+{"@id":"OpenRegistryInternationalKeyWrapper","symbol_ids":["OpenRegistryInternationalKeyWrapper"]}
+{"@id":"PerfpCreateProvider","symbol_ids":["PerfpCreateProvider"]}
+{"@id":"SetFileIoOverlappedRange","symbol_ids":["SetFileIoOverlappedRange"]}
+{"@id":"StrPBrkW","symbol_ids":["StrPBrkW"]}

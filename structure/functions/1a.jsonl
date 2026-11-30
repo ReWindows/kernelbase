@@ -1,0 +1,13 @@
+{"@id":"CreateTransientSpecificChain","symbol_ids":["CreateTransientSpecificChain"]}
+{"@id":"DsReadNgcKeyW","symbol_ids":["DsReadNgcKeyW"]}
+{"@id":"FlushViewOfFile","symbol_ids":["FlushViewOfFile"]}
+{"@id":"GET_CP_HASH_NODE","symbol_ids":["GET_CP_HASH_NODE"]}
+{"@id":"GetCompressedFileSizeA","symbol_ids":["GetCompressedFileSizeA"]}
+{"@id":"IsValidDate","symbol_ids":["IsValidDate"]}
+{"@id":"PerfpCloseCounterSet","symbol_ids":["PerfpCloseCounterSet"]}
+{"@id":"StmpCopyTo","symbol_ids":["StmpCopyTo"]}
+{"@id":"SwitchedCloseHandleNoRaiseUMException_WinBLUE","symbol_ids":["SwitchedCloseHandleNoRaiseUMException_WinBLUE"]}
+{"@id":"_StrCmpNA","symbol_ids":["_StrCmpNA"]}
+{"@id":"__imp_load_AreThereVisibleLogoffScriptsInternalWorker","symbol_ids":["__imp_load_AreThereVisibleLogoffScriptsInternalWorker"]}
+{"@id":"__tailMerge_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"]}
+{"@id":"_initterm_e","symbol_ids":["_initterm_e"]}

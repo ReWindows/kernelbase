@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":454092,"/size":68,"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255256,"/size":196,"@id":"?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15916,"/size":216,"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259824,"/size":232,"@id":"AppXGetPackageSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682656,"/size":68,"@id":"CheckAndGetTheString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363568,"/size":224,"@id":"DeleteAllKeyValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60352,"/size":160,"@id":"GetDeviceDriverBaseNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53244,"/size":204,"@id":"MakeLocHashNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694760,"/size":104,"@id":"NlsClearAndSpinCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718448,"/size":16,"@id":"PathMatchSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768480,"/size":96,"@id":"PcwClearCounterSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466256,"/size":144,"@id":"SHRegOpenUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347232,"/size":96,"@id":"StrRChrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483856,"/size":32,"@id":"__imp_load_BaseDumpAppcompatCacheWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491808,"/size":32,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray"}

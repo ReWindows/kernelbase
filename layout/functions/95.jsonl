@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":446376,"/size":24,"@id":"??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755828,"/size":152,"@id":"?Append@TemporarilyAppendFileNameToPath@?A0x4eff3063@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250136,"/size":60,"@id":"?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402976,"/size":528,"@id":"CreatePipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476960,"/size":168,"@id":"GetComputerNameExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343200,"/size":48,"@id":"GetSystemTimePreciseAsFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493984,"/size":96,"@id":"IsAppxValidatePackagesPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436812,"/size":120,"@id":"MapKanaWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431952,"/size":204,"@id":"SHRegCreateUSKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23056,"/size":68,"@id":"UnregisterStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486624,"/size":20,"@id":"__imp_load_QueryActCtxSettingsWWorker"}

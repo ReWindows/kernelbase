@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":648384,"/size":144,"@id":"?GetSchemeTypeAndFlagsA@@YA?AW4URL_SCHEME@@PEBDKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67020,"/size":324,"@id":"ConvertTimeZoneMuiString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125696,"/size":144,"@id":"GetEnvironmentVariableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14656,"/size":112,"@id":"GetPublisherRootFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625104,"/size":96,"@id":"IsCharLowerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404220,"/size":68,"@id":"IsNlsSqmOptedIn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719040,"/size":96,"@id":"PathUnquoteSpacesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473884,"/size":104,"@id":"PerfpNextInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782368,"/size":48,"@id":"UnregisterBadMemoryNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650352,"/size":400,"@id":"UrlCompareA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341040,"/size":112,"@id":"VirtualProtectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635192,"/size":60,"@id":"_TlgCreateWsz"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484640,"/size":20,"@id":"__imp_load_CheckDBCSEnabledExt"}

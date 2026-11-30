@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":295792,"/size":220,"@id":"?BuildFilename@StateLock@@SAJPEAXPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303732,"/size":104,"@id":"?CopyOutA@@YAJPEAVShStrA@@PEADPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453520,"/size":48,"@id":"AddAccessDeniedAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413088,"/size":240,"@id":"CharLowerBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737104,"/size":112,"@id":"CheckIfStateChangeNotificationExists"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227904,"/size":280,"@id":"CopyLocaleNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817856,"/size":32,"@id":"DRMIsWindowProtected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657888,"/size":104,"@id":"DeleteCurrentUserRegValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660096,"/size":272,"@id":"IsValidLanguageGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694952,"/size":228,"@id":"NlsSetUserLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620832,"/size":592,"@id":"VerFindFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327216,"/size":112,"@id":"VirtualFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421744,"/size":176,"@id":"WriteFileGather"}

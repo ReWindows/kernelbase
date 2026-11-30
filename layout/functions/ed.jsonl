@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":303948,"/size":52,"@id":"?Reset@ShStrA@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376540,"/size":1412,"@id":"BasepCopyAlternateDataStreams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405472,"/size":48,"@id":"InitializeSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70652,"/size":84,"@id":"PathIsVolumeGUIDWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795248,"/size":32,"@id":"QueryInterruptTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394688,"/size":96,"@id":"SetCurrentDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697220,"/size":224,"@id":"StringCchCatNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417424,"/size":80,"@id":"WaitOnAddress"}

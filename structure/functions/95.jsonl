@@ -1,0 +1,11 @@
+{"@id":"??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z","symbol_ids":["??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z"]}
+{"@id":"?Append@TemporarilyAppendFileNameToPath@?A0x4eff3063@@QEAAJPEBG@Z","symbol_ids":["?Append@TemporarilyAppendFileNameToPath@?A0x4eff3063@@QEAAJPEBG@Z"]}
+{"@id":"?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z","symbol_ids":["?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z"]}
+{"@id":"CreatePipe","symbol_ids":["CreatePipe"]}
+{"@id":"GetComputerNameExA","symbol_ids":["GetComputerNameExA"]}
+{"@id":"GetSystemTimePreciseAsFileTime","symbol_ids":["GetSystemTimePreciseAsFileTime"]}
+{"@id":"IsAppxValidatePackagesPresent","symbol_ids":["IsAppxValidatePackagesPresent"]}
+{"@id":"MapKanaWidth","symbol_ids":["MapKanaWidth"]}
+{"@id":"SHRegCreateUSKeyW","symbol_ids":["SHRegCreateUSKeyW"]}
+{"@id":"UnregisterStateChangeNotification","symbol_ids":["UnregisterStateChangeNotification"]}
+{"@id":"__imp_load_QueryActCtxSettingsWWorker","symbol_ids":["__imp_load_QueryActCtxSettingsWWorker"]}

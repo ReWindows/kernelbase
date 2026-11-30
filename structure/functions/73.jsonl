@@ -1,0 +1,8 @@
+{"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0PEAG_K@Z","symbol_ids":["?GetUserProfileFolderPathFromSid@@YAJPEBG0PEAG_K@Z"]}
+{"@id":"CreateMutexW","symbol_ids":["CreateMutexW"]}
+{"@id":"GetTickCount64","symbol_ids":["GetTickCount64"]}
+{"@id":"PathRemoveBlanksA","symbol_ids":["PathRemoveBlanksA"]}
+{"@id":"QueryValueInternalA","symbol_ids":["QueryValueInternalA"]}
+{"@id":"StrCmpICW","symbol_ids":["StrCmpICW"]}
+{"@id":"UrlEscapeA","symbol_ids":["UrlEscapeA"]}
+{"@id":"__tailMerge_ext_ms_win_kernel32_errorhandling_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_kernel32_errorhandling_l1_1_0_dll"]}

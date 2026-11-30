@@ -1,0 +1,13 @@
+{"@id":"?FindFragmentW@@YAPEBGPEBGH@Z","symbol_ids":["?FindFragmentW@@YAPEBGPEBGH@Z"]}
+{"@id":"?OpenFamily@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z","symbol_ids":["?OpenFamily@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"]}
+{"@id":"?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z","symbol_ids":["?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z"]}
+{"@id":"BasepCopyEfsDescriptorProtector","symbol_ids":["BasepCopyEfsDescriptorProtector"]}
+{"@id":"BasepOpenPendingRenameMutex","symbol_ids":["BasepOpenPendingRenameMutex"]}
+{"@id":"FindParent","symbol_ids":["FindParent"]}
+{"@id":"GetEffectivePackageStatusForUser","symbol_ids":["GetEffectivePackageStatusForUser"]}
+{"@id":"IsValidSeparatorString","symbol_ids":["IsValidSeparatorString"]}
+{"@id":"PerfpNotificationCallback","symbol_ids":["PerfpNotificationCallback"]}
+{"@id":"PssCaptureSnapshot","symbol_ids":["PssCaptureSnapshot"]}
+{"@id":"SetEndOfFile","symbol_ids":["SetEndOfFile"]}
+{"@id":"__imp_load_EfsClientDecryptFile","symbol_ids":["__imp_load_EfsClientDecryptFile"]}
+{"@id":"_wcsicmp","symbol_ids":["_wcsicmp"]}

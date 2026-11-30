@@ -1,0 +1,8 @@
+{"@id":"?Accept@URL_STRING@@QEAAXG@Z","symbol_ids":["?Accept@URL_STRING@@QEAAXG@Z"]}
+{"@id":"EnumSystemCodePagesW","symbol_ids":["EnumSystemCodePagesW"]}
+{"@id":"ReadConsoleOutputCharacterA","symbol_ids":["ReadConsoleOutputCharacterA"]}
+{"@id":"RegKrnSetTermsrvRegistryExtensionFlags","symbol_ids":["RegKrnSetTermsrvRegistryExtensionFlags"]}
+{"@id":"__dllonexit3","symbol_ids":["__dllonexit3"]}
+{"@id":"__imp_load_BasepIsProcessAllowed","symbol_ids":["__imp_load_BasepIsProcessAllowed"]}
+{"@id":"__imp_load_DsFreeDomainControllerInfoWWorker","symbol_ids":["__imp_load_DsFreeDomainControllerInfoWWorker"]}
+{"@id":"__imp_load_PerfRegEnumValue","symbol_ids":["__imp_load_PerfRegEnumValue"]}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":816176,"/size":32,"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76696,"/size":84,"@id":"?IsLocalDrive@URL@@AEAAHPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414016,"/size":144,"@id":"?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303540,"/size":192,"@id":"?SHUrlUnescapeA@@YAJPEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474728,"/size":436,"@id":"PerfpGetOrCreateQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345792,"/size":48,"@id":"ReleaseActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404288,"/size":192,"@id":"TransactNamedPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185296,"/size":360,"@id":"WriteFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488608,"/size":32,"@id":"__imp_load_GetAppliedGPOListInternalWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481848,"/size":24,"@id":"wcsrchr"}

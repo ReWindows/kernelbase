@@ -1,0 +1,14 @@
+{"@id":"?DeleteSetting@StateContainer@@QEAAJPEBG@Z","symbol_ids":["?DeleteSetting@StateContainer@@QEAAJPEBG@Z"]}
+{"@id":"?GetEffectiveToken@ImpersonationContext@Common@@SAJPEAPEAX@Z","symbol_ids":["?GetEffectiveToken@ImpersonationContext@Common@@SAJPEAPEAX@Z"]}
+{"@id":"?GetWindowsAppsLocation@AppIntegrityExtensions@@CAJPEAPEAG@Z","symbol_ids":["?GetWindowsAppsLocation@AppIntegrityExtensions@@CAJPEAPEAG@Z"]}
+{"@id":"?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z","symbol_ids":["?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z","?HotPlugEjectDeviceEx@@YAKPEAUHWND__@@PEBGK@Z"]}
+{"@id":"GetDefaultPartitionForSid","symbol_ids":["GetDefaultPartitionForSid"]}
+{"@id":"GetPackagePropertyString","symbol_ids":["GetPackagePropertyString"]}
+{"@id":"GetTimeFormatEx","symbol_ids":["GetTimeFormatEx"]}
+{"@id":"NlsDestroyAnsiOemCodeHashNodes","symbol_ids":["NlsDestroyAnsiOemCodeHashNodes"]}
+{"@id":"PathQuoteSpacesA","symbol_ids":["PathQuoteSpacesA"]}
+{"@id":"PsmIsChildKey","symbol_ids":["PsmIsChildKey"]}
+{"@id":"ReadConsoleA","symbol_ids":["ReadConsoleA"]}
+{"@id":"RegOpenCurrentUser","symbol_ids":["RegOpenCurrentUser"]}
+{"@id":"SetProcessGroupAffinity","symbol_ids":["SetProcessGroupAffinity"]}
+{"@id":"__tailMerge_ext_ms_win_kernel32_windowserrorreporting_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_kernel32_windowserrorreporting_l1_1_0_dll"]}

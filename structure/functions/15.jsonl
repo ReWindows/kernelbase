@@ -1,0 +1,16 @@
+{"@id":"?MbsChrWorker@@YAPEADPEBDD@Z","symbol_ids":["?MbsChrWorker@@YAPEADPEBDD@Z"]}
+{"@id":"CalcClientTimeZoneIdAndBias","symbol_ids":["CalcClientTimeZoneIdAndBias"]}
+{"@id":"ConsoleCloseIfConsoleHandle","symbol_ids":["ConsoleCloseIfConsoleHandle"]}
+{"@id":"CreateFileMappingNumaW","symbol_ids":["CreateFileMappingNumaW"]}
+{"@id":"DeleteBoundaryDescriptor","symbol_ids":["DeleteBoundaryDescriptor"]}
+{"@id":"FormatMessageA","symbol_ids":["FormatMessageA"]}
+{"@id":"GetLogicalProcessorInformation","symbol_ids":["GetLogicalProcessorInformation"]}
+{"@id":"GetSystemCpuSetInformation","symbol_ids":["GetSystemCpuSetInformation"]}
+{"@id":"IsBaseRegCloseKeyPresent","symbol_ids":["IsBaseRegCloseKeyPresent","IsBaseRegCreateKeyPresent","IsBaseRegDeleteKeyExPresent","IsBaseRegDeleteValuePresent","IsBaseRegFlushKeyPresent","IsBaseRegGetVersionPresent","IsBaseRegLoadKeyPresent","IsBaseRegOpenKeyPresent","IsBaseRegRestoreKeyPresent","IsBaseRegSaveKeyExPresent","IsBaseRegSetKeySecurityPresent","IsBaseRegSetValuePresent","IsBaseRegUnLoadKeyPresent","IsMIDL_user_free_ExtPresent","IsPerfRegCloseKeyPresent","IsPerfRegEnumKeyPresent","IsPerfRegEnumValuePresent","IsPerfRegQueryInfoKeyPresent","IsPerfRegQueryValuePresent","IsPerfRegSetValuePresent","IsRemoteRegEnumKeyWrapperPresent","IsRemoteRegEnumValueWrapperPresent","IsRemoteRegQueryInfoKeyWrapperPresent","IsRemoteRegQueryValueWrapperPresent","IsSafeBaseRegGetKeySecurityPresent"]}
+{"@id":"LoadStringByReference","symbol_ids":["LoadStringByReference"]}
+{"@id":"PathIsUNCA","symbol_ids":["PathIsUNCA"]}
+{"@id":"RegCreateKeyExA","symbol_ids":["RegCreateKeyExA"]}
+{"@id":"RegLoadKeyW","symbol_ids":["RegLoadKeyW"]}
+{"@id":"SHRegDeleteEmptyUSKeyW","symbol_ids":["SHRegDeleteEmptyUSKeyW"]}
+{"@id":"SetRoamingLastObservedChangeTime","symbol_ids":["SetRoamingLastObservedChangeTime"]}
+{"@id":"WTSEnumerateSessionsExA","symbol_ids":["WTSEnumerateSessionsExA","WTSEnumerateSessionsExW","WTSEnumerateSessionsW"]}

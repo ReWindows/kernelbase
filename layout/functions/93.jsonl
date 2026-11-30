@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":230192,"/size":528,"@id":"?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74348,"/size":204,"@id":"?CopySegment@URL@@QEAAPEBGPEBGPEAVURL_STRING@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24936,"/size":40,"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451520,"/size":40,"@id":"BaseFreeAppCompatDataForProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629876,"/size":328,"@id":"BasepCsvEnableDirectIO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174320,"/size":1600,"@id":"BasepLoadLibraryAsDataFileInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23424,"/size":80,"@id":"GetCurrentPackageContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42128,"/size":92,"@id":"GetSortHashValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497840,"/size":16,"@id":"IStream_ReadStrLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689176,"/size":136,"@id":"IsValidCurrencyFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81328,"/size":448,"@id":"PathCchCombineEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795328,"/size":76,"@id":"QueryUnbiasedInterruptTimePrecise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781840,"/size":272,"@id":"ReclaimVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366032,"/size":112,"@id":"SHCoCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793280,"/size":288,"@id":"SetupComm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437872,"/size":76,"@id":"SubscribeStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490584,"/size":24,"@id":"_guard_check_icall"}

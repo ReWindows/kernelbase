@@ -1,0 +1,8 @@
+{"@id":"ConsoleAttachOrAllocate","symbol_ids":["ConsoleAttachOrAllocate"]}
+{"@id":"IsWerGetFlagsWorkerPresent","symbol_ids":["IsWerGetFlagsWorkerPresent","IsWerSetFlagsWorkerPresent"]}
+{"@id":"PerfDecrementULongCounterValue","symbol_ids":["PerfDecrementULongCounterValue"]}
+{"@id":"PrivilegeCheck","symbol_ids":["PrivilegeCheck"]}
+{"@id":"SetThreadPriorityBoost","symbol_ids":["SetThreadPriorityBoost"]}
+{"@id":"StrCSpnW","symbol_ids":["StrCSpnW"]}
+{"@id":"StrRChrIW","symbol_ids":["StrRChrIW"]}
+{"@id":"__imp_load_BaseRegFlushKey","symbol_ids":["__imp_load_BaseRegFlushKey"]}

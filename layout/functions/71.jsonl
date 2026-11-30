@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":746940,"/size":280,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92380,"/size":240,"@id":"?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780240,"/size":48,"@id":"AllocateUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429184,"/size":160,"@id":"EnumerateStateContainerItems"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315856,"/size":128,"@id":"FileTimeToLocalFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101552,"/size":208,"@id":"GetCurrentNlsCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380752,"/size":112,"@id":"GetFileSizeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392736,"/size":80,"@id":"GetLogicalDrives"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737968,"/size":176,"@id":"GetStateSettingsFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660368,"/size":96,"@id":"NlsCheckPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80208,"/size":1024,"@id":"PathCchCanonicalizeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427008,"/size":104,"@id":"QuirkIsEnabledForPackage3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711424,"/size":80,"@id":"ReadConsoleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709728,"/size":64,"@id":"SetConsoleActiveScreenBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454448,"/size":192,"@id":"SetProcessInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406464,"/size":48,"@id":"SuspendThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488352,"/size":32,"@id":"__imp_load_IsSyncForegroundPolicyRefreshWorker"}

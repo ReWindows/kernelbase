@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":261864,"/size":456,"@id":"?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432448,"/size":56,"@id":"ChangeTimerQueueTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668304,"/size":112,"@id":"EnumCalendarInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278720,"/size":128,"@id":"GetSystemAppDataKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387456,"/size":348,"@id":"NlsInitIsInteractiveUserProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428288,"/size":32,"@id":"RegDisablePredefinedCacheEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653408,"/size":16,"@id":"UrlIsOpaqueW"}

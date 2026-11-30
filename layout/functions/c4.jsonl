@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":247020,"/size":292,"@id":"?ValidateType@SettingsTypeSystem@@SAJW4tag_STATE_VALUE_TYPE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626448,"/size":196,"@id":"BaseMarkFileForDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285952,"/size":1872,"@id":"CompareStringOrdinalCounted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748784,"/size":188,"@id":"GetApplicationUserModelIdFromToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395680,"/size":64,"@id":"GetProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135936,"/size":192,"@id":"OpenGlobalizationUserSettingsKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17920,"/size":256,"@id":"PathCchRenameExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722928,"/size":416,"@id":"SHRegQueryInfoUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770272,"/size":256,"@id":"StmCoalesceChunks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98288,"/size":1264,"@id":"WideCharToMultiByte"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708944,"/size":48,"@id":"WriteConsoleOutputCharacterA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482144,"/size":112,"@id":"_time64"}
