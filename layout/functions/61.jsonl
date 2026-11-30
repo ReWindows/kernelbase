@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":804576,"/size":320,"@id":"EscapeCommFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450032,"/size":64,"@id":"GetThreadId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476112,"/size":16,"@id":"LocalOpenPerformanceData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515616,"/size":31,"@id":"LsFetchAppendToCurrentSublineResume"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515632,"/size":31,"@id":"LsFetchAppendToCurrentSublineResume"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478096,"/size":960,"@id":"PrivCopyFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718080,"/size":560,"@id":"ReadConsoleOutputInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163440,"/size":764,"@id":"RegEnumKeyExA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164684,"/size":132,"@id":"RemoveScriptFromLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499828,"/size":12,"@id":"RtlUnhandledExceptionFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854544,"/size":50,"@id":"WSAAccept"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854032,"/size":50,"@id":"WSAAccept"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501584,"/size":32,"@id":"__imp_load_RemoteRegQueryValueWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511392,"/size":32,"@id":"__imp_load_TermsrvRestoreKey"}

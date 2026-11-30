@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":451904,"/size":16,"@id":"GetCommandLineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297984,"/size":452,"@id":"GetFileInformationByHandleEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17376,"/size":64,"@id":"GetPackageContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826211,"/size":93,"@id":"GetVolumeInformationA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826019,"/size":93,"@id":"GetVolumeInformationA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459316,"/size":264,"@id":"MapHalfKana"}
 {"/cfg_edges":[],"/instructions":[],"/rva":720032,"/size":48,"@id":"SetLastConsoleEventActive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384624,"/size":64,"@id":"StrIsIntlEqualW"}

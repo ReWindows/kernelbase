@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":767968,"/size":44,"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839676,"/size":380,"@id":"BaseRegDeleteKeyExInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852432,"/size":15,"@id":"CoInternetGetSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839228,"/size":380,"@id":"BaseRegDeleteKeyExInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851776,"/size":15,"@id":"CoInternetGetSession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467216,"/size":192,"@id":"InitializeContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462736,"/size":320,"@id":"LocalOpenCurrentUserLocalSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388896,"/size":192,"@id":"SetEnvironmentVariableA"}

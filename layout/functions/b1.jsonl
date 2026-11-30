@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":60040,"/size":220,"@id":"?RegQueryStringAlloc@@YAJPEAUHKEY__@@PEBGPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631376,"/size":64,"@id":"AreThereVisibleLogoffScriptsInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216032,"/size":64,"@id":"CharNextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515856,"/size":10,"@id":"DirAddEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515872,"/size":10,"@id":"DirAddEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418188,"/size":3632,"@id":"EnumResourceNamesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91168,"/size":592,"@id":"GetFileVersionInfoExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":813552,"/size":80,"@id":"GetThreadPriorityBoost"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":504892,"/size":84,"@id":"IsGetApplicationRecoveryCallbackWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629600,"/size":248,"@id":"LoadVersionResource16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397376,"/size":176,"@id":"LocalUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848048,"/size":32,"@id":"MsiSetInternalUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847600,"/size":32,"@id":"MsiSetInternalUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406288,"/size":284,"@id":"OpenClassesRootInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408784,"/size":16,"@id":"PathMatchSpecW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38856,"/size":128,"@id":"RtlStringVPrintfWorkerW"}
