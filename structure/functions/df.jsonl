@@ -3,7 +3,6 @@
 {"@id":"?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z","symbol_ids":["?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z","Common::CryptoProvider::DigestData"]}
 {"@id":"?MayNeedExtendedLengthPrefix@@YA_NW4PATHCCH_OPTIONS@@@Z","symbol_ids":["?MayNeedExtendedLengthPrefix@@YA_NW4PATHCCH_OPTIONS@@@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestGateImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestGateImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?TestOpen@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@PEAU_GUID@@AEAUTestInfo@TestInfo_ODR_guard@@@Z","symbol_ids":["?TestOpen@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@PEAU_GUID@@AEAUTestInfo@TestInfo_ODR_guard@@@Z"]}
 {"@id":"?TpmGetIsClearPossible@@YAJPEA_N@Z","symbol_ids":["?TpmGetIsClearPossible@@YAJPEA_N@Z","GetHttpAcceptLanguageOptOut","GetUserLocaleFromLanguageProfileOptOut","IsCleanupTaskComplete","IsTetheringGPAllowed"]}
 {"@id":"ASN1CEREncBeginBlk","symbol_ids":["ASN1CEREncBeginBlk","ASN1DEREncBeginBlk"]}

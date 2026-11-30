@@ -21,7 +21,6 @@
 {"@id":"DisableRegCachingForConstrainedImpersonation","symbol_ids":["DisableRegCachingForConstrainedImpersonation"]}
 {"@id":"DisplayUrlParseError","symbol_ids":["DisplayUrlParseError"]}
 {"@id":"DnsRecordSetCompare","symbol_ids":["DnsRecordSetCompare"]}
-{"@id":"EdpGetPrimaryIdentities","symbol_ids":["EdpGetPrimaryIdentities"]}
 {"@id":"EfsUtilFreeParsedRecoveryPolicy","symbol_ids":["EfsUtilFreeParsedRecoveryPolicy"]}
 {"@id":"EnterprisePolicyManagerStore_GetAllURIsOfProviders","symbol_ids":["EnterprisePolicyManagerStore_GetAllURIsOfProviders"]}
 {"@id":"EnumResourceLanguagesInternal$filt$0","symbol_ids":["EnumResourceLanguagesInternal$filt$0"]}

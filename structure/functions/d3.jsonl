@@ -1,7 +1,6 @@
 {"@id":"?EnsureCapacity@Key_NoThrow@Cache@StateRepository@@QEAAJ_K_N@Z","symbol_ids":["?EnsureCapacity@Key_NoThrow@Cache@StateRepository@@QEAAJ_K_N@Z","StateRepository::Cache::Key_NoThrow::EnsureCapacity"]}
 {"@id":"?FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"?OpenByProgID@ProtocolIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z","symbol_ids":["?OpenByProgID@ProtocolIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_02_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_02_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"ApphelpCheckExe","symbol_ids":["ApphelpCheckExe"]}
 {"@id":"BaseSetNameInReg","symbol_ids":["BaseSetNameInReg"]}
 {"@id":"CM_Is_Dock_Station_Present","symbol_ids":["CM_Is_Dock_Station_Present"]}

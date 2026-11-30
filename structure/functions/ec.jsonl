@@ -67,3 +67,4 @@
 {"@id":"Wow64DisableWow64FsRedirection","symbol_ids":["Wow64DisableWow64FsRedirection"]}
 {"@id":"WsReadChars","symbol_ids":["WsReadChars"]}
 {"@id":"pSetupGetIndirectStringsFromDriverInfo","symbol_ids":["pSetupGetIndirectStringsFromDriverInfo"]}
+{"@id":"wil::details::lambda_call<<lambda_607e8e3914739413a676e49e27232b68> >::~lambda_call<<lambda_607e8e3914739413a676e49e27232b68> >","symbol_ids":["wil::details::lambda_call<<lambda_607e8e3914739413a676e49e27232b68> >::~lambda_call<<lambda_607e8e3914739413a676e49e27232b68> >"]}

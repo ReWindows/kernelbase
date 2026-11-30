@@ -17,6 +17,7 @@
 {"@id":"CryptSetProviderW","symbol_ids":["CryptSetProviderW","DecryptFileW","InternetSetPerSiteCookieDecisionW","SetupLogErrorW","UnlockUrlCacheEntryFileW","WIMRegisterLogFile"]}
 {"@id":"DevRtlCreateTextLogSectionA","symbol_ids":["DevRtlCreateTextLogSectionA"]}
 {"@id":"DispatchMessageW","symbol_ids":["DispatchMessageW"]}
+{"@id":"DmGetAllActiveUserSids","symbol_ids":["DmGetAllActiveUserSids","EdpGetPrimaryIdentities"]}
 {"@id":"DnsGetDdrInfo","symbol_ids":["DnsGetDdrInfo"]}
 {"@id":"DnsIsStringCountValidForTextType","symbol_ids":["DnsIsStringCountValidForTextType"]}
 {"@id":"DusmSetBackgroundRestriction","symbol_ids":["DusmSetBackgroundRestriction"]}

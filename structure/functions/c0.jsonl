@@ -65,4 +65,3 @@
 {"@id":"lineSetDevConfigA","symbol_ids":["lineSetDevConfigA"]}
 {"@id":"sqlite3_vfs_find","symbol_ids":["sqlite3_vfs_find"]}
 {"@id":"uplrules_close","symbol_ids":["uplrules_close"]}
-{"@id":"wil::details::lambda_call<<lambda_4433d739b94fe5d71ff78b2583f19d36> >::~lambda_call<<lambda_4433d739b94fe5d71ff78b2583f19d36> >","symbol_ids":["wil::details::lambda_call<<lambda_4433d739b94fe5d71ff78b2583f19d36> >::~lambda_call<<lambda_4433d739b94fe5d71ff78b2583f19d36> >"]}
