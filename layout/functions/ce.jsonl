@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":275144,"/size":116,"@id":"??_GCryptoProvider@Common@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706196,"/size":60,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706452,"/size":60,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23716,"/size":108,"@id":"?GetPackagePath_LocalMachine@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142152,"/size":132,"@id":"?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707760,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708016,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11988,"/size":187,"@id":"?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469312,"/size":64,"@id":"AddMandatoryAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236368,"/size":224,"@id":"CreateWaitableTimerExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294368,"/size":48,"@id":"GetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830152,"/size":200,"@id":"LogRuntimePackageFamilyRegistryCorrupt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830408,"/size":200,"@id":"LogRuntimePackageFamilyRegistryCorrupt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29896,"/size":516,"@id":"ReadSettingsCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119616,"/size":320,"@id":"TzSpecificLocalTimeToSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464660,"/size":196,"@id":"_GetMuiStringCacheID"}
