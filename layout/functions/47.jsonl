@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":268352,"/size":686,"@id":"?CheckIfProgIdExistsForUser@@YAJAEAVRegistryKey@Common@@PEAXAEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267796,"/size":40,"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":897548,"/size":244,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1064672,"/size":144,"@id":"DebugActiveProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1042128,"/size":112,"@id":"GetCurrentConsoleFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208208,"/size":128,"@id":"GetModuleHandleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524176,"/size":96,"@id":"GetPackagePathByFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":958116,"/size":258,"@id":"LogRuntimeDestroyPackageFamilyRegistryEnumerateError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202560,"/size":288,"@id":"OpenFileMappingW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574064,"/size":36,"@id":"ReadConsoleOutputW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837352,"/size":3496,"@id":"SetLocaleInfoHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296800,"/size":208,"@id":"VerLanguageNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584768,"/size":32,"@id":"_purecall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":990896,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_803b47d287fb52d80ca29ddb186e5523> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268304,"/size":686,"@id":"?CheckIfProgIdExistsForUser@@YAJAEAVRegistryKey@Common@@PEAXAEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267748,"/size":40,"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":894700,"/size":244,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061824,"/size":144,"@id":"DebugActiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1039280,"/size":112,"@id":"GetCurrentConsoleFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208160,"/size":128,"@id":"GetModuleHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524080,"/size":96,"@id":"GetPackagePathByFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":955268,"/size":258,"@id":"LogRuntimeDestroyPackageFamilyRegistryEnumerateError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202512,"/size":288,"@id":"OpenFileMappingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573968,"/size":36,"@id":"ReadConsoleOutputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834504,"/size":3496,"@id":"SetLocaleInfoHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296720,"/size":208,"@id":"VerLanguageNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584672,"/size":32,"@id":"_purecall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":988048,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_803b47d287fb52d80ca29ddb186e5523> >::NotifyFailure"}

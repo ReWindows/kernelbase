@@ -4,7 +4,6 @@
 {"@id":"AreDvdCodecsEnabled","symbol_ids":["AreDvdCodecsEnabled"]}
 {"@id":"ChrCmpIW","symbol_ids":["ChrCmpIW"]}
 {"@id":"DuplicateStateContainerHandle","symbol_ids":["DuplicateStateContainerHandle"]}
-{"@id":"Feature_Servicing_2106c_32315318__private_IsEnabled","symbol_ids":["Feature_Servicing_2106c_32315318__private_IsEnabled"]}
 {"@id":"GetAcceptLanguagesW","symbol_ids":["GetAcceptLanguagesW"]}
 {"@id":"HBA_FreeLibrary","symbol_ids":["HBA_FreeLibrary","HBA_LoadLibrary"]}
 {"@id":"IsBasepCopyEncryptionPresent","symbol_ids":["IsBasepCopyEncryptionPresent","IsBasepGetComputerNameFromNtPathPresent","IsBasepSetFileEncryptionCompressionPresent","IsSetVolumeMountPointWStubPresent"]}

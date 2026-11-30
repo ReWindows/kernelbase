@@ -3,7 +3,6 @@
 {"@id":"?OpenAppContainerKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z","symbol_ids":["?OpenAppContainerKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z","AppContainerRegistration::OpenAppContainerKey"]}
 {"@id":"BasepDisableLocalFileBuffering","symbol_ids":["BasepDisableLocalFileBuffering"]}
 {"@id":"BasepIsCopyCancelled","symbol_ids":["BasepIsCopyCancelled"]}
-{"@id":"Feature_Servicing_Allow_FailFast_WER_Reports_in_Argon_Containers_32418335__private_IsEnabled","symbol_ids":["Feature_Servicing_Allow_FailFast_WER_Reports_in_Argon_Containers_32418335__private_IsEnabled"]}
 {"@id":"GetConsoleInput","symbol_ids":["GetConsoleInput"]}
 {"@id":"GetCustomAccentTopRatio","symbol_ids":["GetCustomAccentTopRatio","IsTimeZoneAutoUpdateEnabled"]}
 {"@id":"GetCustomColorSet","symbol_ids":["GetCustomColorSet"]}
