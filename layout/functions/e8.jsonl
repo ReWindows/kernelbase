@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":817436,"/size":285,"@id":"<lambda_005b23434ecc78b7a1babe0b05a4cb8f>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":877632,"/size":1747,"@id":"<lambda_c9763ac3349ec0c6001cf73e5098c66e>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853408,"/size":196,"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927888,"/size":224,"@id":"AllocateUserPhysicalPagesNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817180,"/size":285,"@id":"<lambda_005b23434ecc78b7a1babe0b05a4cb8f>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":877352,"/size":1747,"@id":"<lambda_c9763ac3349ec0c6001cf73e5098c66e>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853152,"/size":196,"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927616,"/size":224,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22352,"/size":192,"@id":"BasePrepareReasonContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307524,"/size":1208,"@id":"BasepCopyEncryptionIfNeeded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473104,"/size":6,"@id":"EaCreateAggregatedEvent"}
@@ -11,9 +11,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5104,"/size":108,"@id":"GetSubKeyCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276944,"/size":128,"@id":"GetSystemDefaultLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409664,"/size":64,"@id":"IdnToAscii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526216,"/size":32,"@id":"LocalUnlock$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829680,"/size":242,"@id":"LogRuntimeCreatePackageFamilyRegistryError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981392,"/size":17,"@id":"PSPropertyBag_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525960,"/size":32,"@id":"LocalUnlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829424,"/size":242,"@id":"LogRuntimeCreatePackageFamilyRegistryError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981120,"/size":17,"@id":"PSPropertyBag_ReadStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468000,"/size":112,"@id":"PathCchStripPrefix"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665920,"/size":64,"@id":"RefreshPolicyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665664,"/size":64,"@id":"RefreshPolicyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503232,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}
