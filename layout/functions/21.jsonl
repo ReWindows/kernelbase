@@ -3,11 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":738060,"/size":264,"@id":"?FormatVersion@ReservedForLocalUse@@YA_NAEBUPACKAGE_VERSION@@IPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479904,"/size":64,"@id":"AddDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429824,"/size":96,"@id":"CharPrevA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":765912,"/size":32,"@id":"EnumResourceTypesInternal$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339468,"/size":84,"@id":"GetDynamicTimeZoneInformationRaw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497472,"/size":17,"@id":"NdrMesProcEncodeDecode3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453056,"/size":16,"@id":"PackageNameAndPublisherIdFromFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816352,"/size":11,"@id":"PropVariantGetFileTimeElem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465920,"/size":240,"@id":"SHRegGetUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652160,"/size":548,"@id":"SetLocaleInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490960,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCopyKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490976,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCopyKeyA"}

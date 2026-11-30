@@ -1,16 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":71984,"/size":1137,"@id":"?BlendUrls@@YAJAEAVURL@@0PEAVURL_STRING@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71984,"/size":1152,"@id":"?BlendUrls@@YAJAEAVURL@@0PEAVURL_STRING@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258356,"/size":188,"@id":"?Create@StateSpace@@SAJPEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":732132,"/size":244,"@id":"?LogDMRApplicationNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":786032,"/size":156,"@id":"BasepCpuSetIdListToMasks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812432,"/size":46,"@id":"D3D11CreateDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773040,"/size":96,"@id":"DebugActiveProcessStop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":765776,"/size":136,"@id":"EnumResourceTypesInternal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453728,"/size":16,"@id":"GetUserDefaultLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675072,"/size":108,"@id":"NlsConvertGroupingStringToUINT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707840,"/size":48,"@id":"PathStripToRootA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35136,"/size":544,"@id":"RegLoadMUIStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497504,"/size":6,"@id":"RpcBindingFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498048,"/size":16,"@id":"SHGetFolderPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403424,"/size":48,"@id":"SetSecurityDescriptorDacl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183216,"/size":96,"@id":"SharedLocalIsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447184,"/size":64,"@id":"Wow64DisableWow64FsRedirection"}

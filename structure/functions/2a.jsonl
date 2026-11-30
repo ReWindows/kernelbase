@@ -5,9 +5,6 @@
 {"@id":"GetOverlappedResultEx","symbol_ids":["GetOverlappedResultEx"]}
 {"@id":"GetSystemFileCacheSize","symbol_ids":["GetSystemFileCacheSize"]}
 {"@id":"ImpersonateSelf","symbol_ids":["ImpersonateSelf"]}
-{"@id":"LocalReAlloc$fin$1","symbol_ids":["LocalReAlloc$fin$1"]}
-{"@id":"NdrAsyncServerCall","symbol_ids":["NdrAsyncServerCall","NdrServerCall2","NdrServerCallAll"]}
-{"@id":"NdrMesTypeAlignSize2","symbol_ids":["NdrMesTypeAlignSize2","NdrMesTypeAlignSize3"]}
 {"@id":"PerfpFindCounterSet","symbol_ids":["PerfpFindCounterSet"]}
 {"@id":"SetProcessDefaultCpuSets","symbol_ids":["SetProcessDefaultCpuSets"]}
 {"@id":"SetProcessWorkingSetSizeEx","symbol_ids":["SetProcessWorkingSetSizeEx"]}

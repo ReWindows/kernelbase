@@ -1,15 +1,12 @@
-{"@id":"?EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ","symbol_ids":["?EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ","StateEnumerator<RegValueItemFetcher>::EnumerateNextItem"]}
+{"@id":"?EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ","symbol_ids":["?EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ"]}
 {"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"]}
 {"@id":"ConvertDefaultLocale","symbol_ids":["ConvertDefaultLocale"]}
 {"@id":"CreatePrivateObjectSecurityWithMultipleInheritance","symbol_ids":["CreatePrivateObjectSecurityWithMultipleInheritance"]}
-{"@id":"DsaDisableUpdates","symbol_ids":["DsaDisableUpdates","DsaEnableUpdates"]}
 {"@id":"EnumPageFilesW","symbol_ids":["EnumPageFilesW","K32EnumPageFilesW"]}
 {"@id":"GetClientTimeZoneInformation","symbol_ids":["GetClientTimeZoneInformation"]}
 {"@id":"GetDateFormatEx","symbol_ids":["GetDateFormatEx"]}
 {"@id":"GetUserDefaultUILanguage","symbol_ids":["GetUserDefaultUILanguage"]}
 {"@id":"LoadStringBaseExW","symbol_ids":["LoadStringBaseExW"]}
-{"@id":"NetpManageMachineSecret2","symbol_ids":["NetpManageMachineSecret2","NetpSetLsaPrimaryDomain"]}
 {"@id":"ReverseBytes","symbol_ids":["ReverseBytes"]}
 {"@id":"TlsAlloc","symbol_ids":["TlsAlloc"]}
 {"@id":"UnhandledExceptionFilter","symbol_ids":["UnhandledExceptionFilter"]}
-{"@id":"showInAddressBookArrayV1","symbol_ids":["showInAddressBookArrayV1"]}

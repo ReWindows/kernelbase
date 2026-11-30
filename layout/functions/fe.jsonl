@@ -1,15 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207212,"/size":68,"@id":"?Alloc@GlobalHeap@Common@@SAJ_KPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821456,"/size":22,"@id":"AuditComputeEffectivePolicyBySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812544,"/size":10,"@id":"DCompositionCreateSurfaceHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390752,"/size":64,"@id":"EnsureCalendarId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497984,"/size":15,"@id":"GetBatteryImmersiveIcon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607728,"/size":128,"@id":"GetGPOListInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346464,"/size":144,"@id":"GetProcessTimes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431792,"/size":128,"@id":"GetSystemDirectoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426400,"/size":64,"@id":"GetVersion_Current"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421924,"/size":60,"@id":"OpenRegistryInternationalKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243536,"/size":12,"@id":"ParseApplicationUserModelId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816576,"/size":15,"@id":"RasIsTrustedCustomDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70912,"/size":184,"@id":"ResolveLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820352,"/size":25,"@id":"ToplGraphFindEdgesForMST"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694508,"/size":148,"@id":"WriteConsoleInputInternal"}

@@ -1,11 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":729632,"/size":292,"@id":"?EnumerateSettingNodes@StateAtom@@QEBAJPEAUtag_STATE_ENUM_ITEM@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724960,"/size":176,"@id":"?GetPublisherCacheFolder@StateSpace@@QEAAJPEBGPEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250256,"/size":67,"@id":"?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206852,"/size":153,"@id":"?Insert@StringBuilder@Common@@QEAAJKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250256,"/size":76,"@id":"?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206852,"/size":160,"@id":"?Insert@StringBuilder@Common@@QEAAJKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211708,"/size":128,"@id":"?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739680,"/size":128,"@id":"AppXGetDevelopmentMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172712,"/size":208,"@id":"BasepGetFileNameInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813120,"/size":20,"@id":"CoreUICreateDuplicateWindowFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668816,"/size":140,"@id":"DestroyCodePageHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43088,"/size":96,"@id":"GetConsoleScreenBufferInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":820064,"/size":32,"@id":"GetCustomAccentPath"}

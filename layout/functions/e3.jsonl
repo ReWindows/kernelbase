@@ -1,13 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":385096,"/size":188,"@id":"?GetAppUserModelId@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":759888,"/size":96,"@id":"AddAccessDeniedObjectAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819008,"/size":30,"@id":"CoInternetCanonicalizeIUri"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452880,"/size":96,"@id":"GetFileVersionInfoSizeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486660,"/size":92,"@id":"IsResourceManagerQueueIsResourceReferencePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398576,"/size":176,"@id":"PerfpCloseProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497280,"/size":4,"@id":"PropVariantToInt16WithDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77920,"/size":128,"@id":"StrStrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60848,"/size":48,"@id":"UrlCombineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395056,"/size":80,"@id":"VirtualUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820496,"/size":20,"@id":"WdiDiagnose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484992,"/size":20,"@id":"__imp_load_BasepGetComputerNameFromNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453012,"/size":44,"@id":"malloc"}
