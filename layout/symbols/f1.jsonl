@@ -91,7 +91,7 @@
 {"/rva":1173696,"/size":0,"/vaddr":6443624640,"@id":"c_OmapEntries_aclui"}
 {"/rva":960736,"/size":0,"/vaddr":6443411680,"@id":"c_PmapEntries_ext_ms_win_bluetooth_apis_private_l1_1_0"}
 {"/rva":1079160,"/size":0,"/vaddr":6443530104,"@id":"c_PmapEntries_ext_ms_win_ui_viewmanagement_l1_1_0"}
-{"/rva":1053936,"/size":0,"/vaddr":6443504880,"@id":"c_Pmap_ext_ms_win_security_srp_l1_1_0"}
+{"/rva":1053824,"/size":0,"/vaddr":6443504768,"@id":"c_Pmap_ext_ms_win_security_srp_l1_1_0"}
 {"/rva":1142344,"/size":0,"/vaddr":6443593288,"@id":"c_Pmap_mi"}
 {"/rva":508688,"/size":0,"/vaddr":6442959632,"@id":"ext_ms_win_advapi32_lsa_l1_1_0_LsaGetUserName"}
 {"/rva":508688,"/size":0,"/vaddr":6442959632,"@id":"ext_ms_win_advapi32_lsa_l1_1_0_LsaSetSystemAccessAccount"}
