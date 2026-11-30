@@ -1,9 +1,11 @@
+{"@id":"??$?0V<lambda_e85781d3b5209b9b69a1e97c831cfcaa>@@X@?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEAA@V<lambda_e85781d3b5209b9b69a1e97c831cfcaa>@@@Z","symbol_ids":["??$?0V<lambda_e85781d3b5209b9b69a1e97c831cfcaa>@@X@?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEAA@V<lambda_e85781d3b5209b9b69a1e97c831cfcaa>@@@Z"]}
 {"@id":"??$parse_type@_N@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@_N@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
 {"@id":"?Provider@StateManagerTelemetry@@SAPEBU_tlgProvider_t@@XZ","symbol_ids":["?Provider@StateManagerTelemetry@@SAPEBU_tlgProvider_t@@XZ"]}
 {"@id":"?SbFilterProcedure_GetFileVersion@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_GetFileVersion@@YAPEAXPEAX@Z"]}
 {"@id":"?StopWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ","symbol_ids":["?StopWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ"]}
 {"@id":"?TranslateEscapedOctetW@@YAEPEBG@Z","symbol_ids":["?TranslateEscapedOctetW@@YAEPEBG@Z"]}
 {"@id":"?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z","symbol_ids":["?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z"]}
+{"@id":"?resize@?$vector_nothrow@UEnrichedAggregateReport@details@tip2@@@tip2@@QEAA_N_K@Z","symbol_ids":["?resize@?$vector_nothrow@UEnrichedAggregateReport@details@tip2@@@tip2@@QEAA_N_K@Z"]}
 {"@id":"?zInternalRelatedId@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0A@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0A@$04@@QEBAPEBU_GUID@@XZ","symbol_ids":["?zInternalRelatedId@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0A@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0A@$04@@QEBAPEBU_GUID@@XZ","?zInternalRelatedId@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEBAPEBU_GUID@@XZ"]}
 {"@id":"BasepAllocateActivationContextActivationBlock","symbol_ids":["BasepAllocateActivationContextActivationBlock"]}
 {"@id":"FastMimeGetFileExtension","symbol_ids":["FastMimeGetFileExtension"]}

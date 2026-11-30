@@ -1,9 +1,11 @@
 {"@id":"??$create_global_mutex@I@details@fc@@YAJAEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@PEBGI@Z","symbol_ids":["??$create_global_mutex@I@details@fc@@YAJAEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@PEBGI@Z"]}
+{"@id":"??$make_unique_nothrow@UAppSessionEnrichedAggregate@details@tip2@@$$V@wil@@YA?AV?$unique_ptr@UAppSessionEnrichedAggregate@details@tip2@@U?$default_delete@UAppSessionEnrichedAggregate@details@tip2@@@wistd@@@wistd@@XZ","symbol_ids":["??$make_unique_nothrow@UAppSessionEnrichedAggregate@details@tip2@@$$V@wil@@YA?AV?$unique_ptr@UAppSessionEnrichedAggregate@details@tip2@@U?$default_delete@UAppSessionEnrichedAggregate@details@tip2@@@wistd@@@wistd@@XZ"]}
 {"@id":"?AdjustActivationToken@ExtendedPackagedAppContext@@AEAAJPEAX@Z","symbol_ids":["?AdjustActivationToken@ExtendedPackagedAppContext@@AEAAJPEAX@Z"]}
 {"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ","symbol_ids":["?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"]}
 {"@id":"?InsertGuid@StringBuilder@Common@@QEAAJKPEBU_GUID@@@Z","symbol_ids":["?InsertGuid@StringBuilder@Common@@QEAAJKPEBU_GUID@@@Z"]}
 {"@id":"?Log_HrIfMsg@in1diag3@details@wil@@YA_NPEAXIPEBDJ_N1ZZ","symbol_ids":["?Log_HrIfMsg@in1diag3@details@wil@@YA_NPEAXIPEBDJ_N1ZZ"]}
 {"@id":"?PsmStateChangeNotificationHandler@@YAXEPEAX0@Z","symbol_ids":["?PsmStateChangeNotificationHandler@@YAXEPEAX0@Z"]}
+{"@id":"?TryValueNameToHourBin@details@tip2@@YA_NPEBG_KAEAI@Z","symbol_ids":["?TryValueNameToHourBin@details@tip2@@YA_NPEBG_KAEAI@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AllocateUserPhysicalPages2","symbol_ids":["AllocateUserPhysicalPages2"]}
 {"@id":"BasepCopyFileCallbackOld$fin$0","symbol_ids":["BasepCopyFileCallbackOld$fin$0"]}

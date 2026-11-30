@@ -6,7 +6,6 @@
 {"@id":"?GetIslandCount@@YAKPEAK@Z","symbol_ids":["?GetIslandCount@@YAKPEAK@Z","IsProcessInIsolatedWindowsEnvironment"]}
 {"@id":"?IsOpcodeSupported@um_io_ring@ioring_impl@@QEAA_NW4IORING_OP_CODE@@@Z","symbol_ids":["?IsOpcodeSupported@um_io_ring@ioring_impl@@QEAA_NW4IORING_OP_CODE@@@Z"]}
 {"@id":"?ReadData@TipRegistryStorage@details@tip2@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@IU_GUID@@W4TestProperties@@AEAW4TestFlags@@@Z","symbol_ids":["?ReadData@TipRegistryStorage@details@tip2@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@IU_GUID@@W4TestProperties@@AEAW4TestFlags@@@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_4224694587@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_4224694587@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?write_name@json_writer@details@fc_tson@@AEAAXPEBD@Z","symbol_ids":["?write_name@json_writer@details@fc_tson@@AEAAXPEBD@Z"]}
 {"@id":"BaseCleanupAppcompatCacheSupport","symbol_ids":["BaseCleanupAppcompatCacheSupport"]}
 {"@id":"BasepCheckCopyChunkFile","symbol_ids":["BasepCheckCopyChunkFile"]}

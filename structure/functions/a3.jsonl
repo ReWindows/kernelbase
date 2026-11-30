@@ -1,9 +1,10 @@
 {"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$00@@U2@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$01@@U4@U3@U?$_tlgWrapSz@D@@U5@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$00@@4AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$01@@65AEBU?$_tlgWrapSz@D@@7@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$00@@U2@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$01@@U4@U3@U?$_tlgWrapSz@D@@U5@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$00@@4AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$01@@65AEBU?$_tlgWrapSz@D@@7@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPCsiIntegration@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPCsiIntegration@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetStateRootPathBase@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStateRootPathBase@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"]}
 {"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z","symbol_ids":["?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"]}
 {"@id":"?Reset@ShStrW@@QEAAXXZ","symbol_ids":["?Reset@ShStrW@@QEAAXXZ"]}
 {"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBG@Z"]}
-{"@id":"?reserve@?$vector_nothrow@E@fc@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@E@fc@@QEAA_N_K@Z"]}
+{"@id":"?reserve@?$vector_nothrow@E@fc@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@E@fc@@QEAA_N_K@Z","?reserve@?$vector_nothrow@E@tip2@@QEAA_N_K@Z"]}
 {"@id":"AddAuditAccessAceEx","symbol_ids":["AddAuditAccessAceEx"]}
 {"@id":"AddConsoleAliasInternal","symbol_ids":["AddConsoleAliasInternal"]}
 {"@id":"CStdStubBuffer_DebugServerQueryInterface","symbol_ids":["CStdStubBuffer_DebugServerQueryInterface"]}

@@ -3,6 +3,7 @@
 {"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
 {"@id":"?GetSubfolderPath@StateSpace@@AEAAJPEBUBucketRootPath@1@PEBGIPEAGPEAI@Z","symbol_ids":["?GetSubfolderPath@StateSpace@@AEAAJPEBUBucketRootPath@1@PEBGIPEAGPEAI@Z"]}
 {"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z","symbol_ids":["?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValUxPerf2@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValUxPerf2@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"ClosePrivateNamespace","symbol_ids":["ClosePrivateNamespace"]}
 {"@id":"GetConsoleLangId","symbol_ids":["GetConsoleLangId"]}
 {"@id":"GetDurationFormatWorker","symbol_ids":["GetDurationFormatWorker"]}

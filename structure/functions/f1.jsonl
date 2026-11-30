@@ -3,6 +3,7 @@
 {"@id":"??1?$AutoArray@G$1??$AutoArrayDeallocate@G@Common@@YAXPEAG@Z@Common@@QEAA@XZ","symbol_ids":["??1?$AutoArray@G$1??$AutoArrayDeallocate@G@Common@@YAXPEAG@Z@Common@@QEAA@XZ"]}
 {"@id":"??_Gfeature_storage@?$config_api@Vregistry_store@fc@@@fc@@QEAAPEAXI@Z","symbol_ids":["??_Gfeature_storage@?$config_api@Vregistry_store@fc@@@fc@@QEAAPEAXI@Z"]}
 {"@id":"?BreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?BreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z"]}
+{"@id":"?DeserializeEnrichedAggregateBin@details@tip2@@YAJPEBE_KAEAV?$vector_nothrow@V?$unique_ptr@UAppSessionEnrichedAggregate@details@tip2@@U?$default_delete@UAppSessionEnrichedAggregate@details@tip2@@@wistd@@@wistd@@@2@@Z","symbol_ids":["?DeserializeEnrichedAggregateBin@details@tip2@@YAJPEBE_KAEAV?$vector_nothrow@V?$unique_ptr@UAppSessionEnrichedAggregate@details@tip2@@U?$default_delete@UAppSessionEnrichedAggregate@details@tip2@@@wistd@@@wistd@@@2@@Z"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPReclassifyFailures@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPReclassifyFailures@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetUnlockPolicyValue@@YAJPEBGPEAK@Z","symbol_ids":["?GetUnlockPolicyValue@@YAJPEBGPEAK@Z"]}
 {"@id":"?IsTrustLabelAceSupported@PackagedCreateProcess@@CA_NW4PackagePathType@@@Z","symbol_ids":["?IsTrustLabelAceSupported@PackagedCreateProcess@@CA_NW4PackagePathType@@@Z"]}

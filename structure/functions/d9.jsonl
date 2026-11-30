@@ -7,7 +7,9 @@
 {"@id":"?IsValidSchemeCharW@@YAHG@Z","symbol_ids":["?IsValidSchemeCharW@@YAHG@Z"]}
 {"@id":"?OpenByApplication@ApplicationExtensionIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z","symbol_ids":["?OpenByApplication@ApplicationExtensionIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z","StateRepository::Cache::Entity::ApplicationExtensionIndexIterator_NoThrow::OpenByApplication"]}
 {"@id":"?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z","symbol_ids":["?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z","ioring_impl::um_io_ring::Submit"]}
+{"@id":"?TraceLoggingInfo@TestInProductionEnrichedTelemetry@details@tip2@@SAXPEBDZZ","symbol_ids":["?TraceLoggingInfo@TestInProductionEnrichedTelemetry@details@tip2@@SAXPEBDZZ"]}
 {"@id":"?on_last_process_promotion_requested@details@fc@@YAJXZ","symbol_ids":["?on_last_process_promotion_requested@details@fc@@YAJXZ"]}
+{"@id":"Feature_DelayJobAssignmentForOptionalIdentity__private_IsEnabledFallback","symbol_ids":["Feature_DelayJobAssignmentForOptionalIdentity__private_IsEnabledFallback"]}
 {"@id":"FmsToggleOnDesignAxis","symbol_ids":["FmsToggleOnDesignAxis"]}
 {"@id":"GetDeviceDriverFileNameA","symbol_ids":["GetDeviceDriverFileNameA","K32GetDeviceDriverFileNameA"]}
 {"@id":"GetScaleFactor","symbol_ids":["GetScaleFactor"]}
