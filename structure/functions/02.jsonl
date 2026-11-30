@@ -3,7 +3,6 @@
 {"@id":"?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGW4ProcessPackageGraphEntryFlags@2@@Z","symbol_ids":["?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGW4ProcessPackageGraphEntryFlags@2@@Z","ARI::ProcessPackageGraphEntry::Attach"]}
 {"@id":"?Destroy@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@IEAAXXZ","symbol_ids":["?Destroy@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@IEAAXXZ","wil::ActivityBase<ProcessCreationTraceProvider,0,0,5,50331648,_TlgReflectorTag_Param0IsProviderType>::Destroy"]}
 {"@id":"?EscapeSpaces@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?EscapeSpaces@@YAJPEBGPEAVShStrW@@K@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPOSVersionImprovement@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPOSVersionImprovement@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"BaseInitAppcompatCacheSupport","symbol_ids":["BaseInitAppcompatCacheSupport"]}
 {"@id":"BasepAnsiStringToUnicodeSize","symbol_ids":["BasepAnsiStringToUnicodeSize"]}
 {"@id":"BasepFreePrefixAlias","symbol_ids":["BasepFreePrefixAlias"]}

@@ -1,6 +1,5 @@
 {"@id":"??$ReportTestResult@$04$0CAAAAAAAAAAC@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$04$0CAAAAAAAAAAC@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValAccTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValAccTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPOSVersionFix@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPOSVersionFix@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIG@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDIG@Z"]}
 {"@id":"AddToOrUpdateAttributesList","symbol_ids":["AddToOrUpdateAttributesList"]}
 {"@id":"BasepIsCurDirAllowedForPlainExeNames","symbol_ids":["BasepIsCurDirAllowedForPlainExeNames"]}

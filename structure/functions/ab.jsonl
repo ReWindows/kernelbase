@@ -1,6 +1,7 @@
 {"@id":"??$parse_type@F@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@F@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
 {"@id":"?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z","symbol_ids":["?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UseAEAForUnsupportedPackagedCreateProcessScenario@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UseAEAForUnsupportedPackagedCreateProcessScenario@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_4023367995@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_4023367995@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AppXPostSuccessExtension","symbol_ids":["AppXPostSuccessExtension"]}
 {"@id":"CreateSymbolicLinkW","symbol_ids":["CreateSymbolicLinkW"]}
 {"@id":"CreateThreadpoolTimer","symbol_ids":["CreateThreadpoolTimer"]}

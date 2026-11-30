@@ -5,7 +5,6 @@
 {"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z","symbol_ids":["?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"]}
 {"@id":"?SetPackageFamilyName@ExtendedPackagedAppContext@@QEAAJPEBG@Z","symbol_ids":["?SetPackageFamilyName@ExtendedPackagedAppContext@@QEAAJPEBG@Z"]}
 {"@id":"?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z","symbol_ids":["?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z","StateAtom::WriteSetting"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPOSVersionImprovement@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPOSVersionImprovement@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUex12@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUex12@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDII@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDII@Z","?save_value@json_writer@details@fc_tson@@UEAAJPEBDIK@Z"]}
 {"@id":"?start@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA?AU_GUID@@XZ","symbol_ids":["?start@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA?AU_GUID@@XZ"]}
