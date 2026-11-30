@@ -21,6 +21,7 @@
 {"@id":"DwmGetCompositionTimingInfo","symbol_ids":["DwmGetCompositionTimingInfo"]}
 {"@id":"DwmGetTransportAttributes","symbol_ids":["DwmGetTransportAttributes"]}
 {"@id":"EnumCalendarInfoExEx","symbol_ids":["EnumCalendarInfoExEx"]}
+{"@id":"Feature_Servicing_RestartableSmallStream_40408118__private_IsEnabled","symbol_ids":["Feature_Servicing_RestartableSmallStream_40408118__private_IsEnabled"]}
 {"@id":"FindAllMatchingContactsEx3","symbol_ids":["FindAllMatchingContactsEx3"]}
 {"@id":"FmsMapGdiLogicalFont","symbol_ids":["FmsMapGdiLogicalFont"]}
 {"@id":"GdipDrawCachedBitmap","symbol_ids":["GdipDrawCachedBitmap"]}

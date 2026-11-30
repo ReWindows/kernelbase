@@ -24,6 +24,7 @@
 {"@id":"EnumProcesses","symbol_ids":["EnumProcesses","K32EnumProcesses"]}
 {"@id":"FaxInitializeEventQueue","symbol_ids":["FaxInitializeEventQueue"]}
 {"@id":"FaxSetOutboundRuleW","symbol_ids":["FaxSetOutboundRuleW"]}
+{"@id":"Feature_Servicing_CopyFileChunkRestartableState_40230452__private_IsEnabled","symbol_ids":["Feature_Servicing_CopyFileChunkRestartableState_40230452__private_IsEnabled"]}
 {"@id":"GetSharedLocalFolder","symbol_ids":["GetSharedLocalFolder"]}
 {"@id":"HNetCfgUpdateSharingSettingsFromStorage","symbol_ids":["HNetCfgUpdateSharingSettingsFromStorage"]}
 {"@id":"HTTP2ChannelDataOriginatorDirectSend","symbol_ids":["HTTP2ChannelDataOriginatorDirectSend"]}
