@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":449888,"/size":576,"@id":"CreateHardLinkW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399552,"/size":48,"@id":"DisableThreadLibraryCalls"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734336,"/size":240,"@id":"GetProcessImageFileNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414752,"/size":48,"@id":"GetThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449712,"/size":576,"@id":"CreateHardLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399376,"/size":48,"@id":"DisableThreadLibraryCalls"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734096,"/size":240,"@id":"GetProcessImageFileNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414576,"/size":48,"@id":"GetThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323320,"/size":152,"@id":"InsertLegacyDecomposedCharacter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744448,"/size":80,"@id":"PackageRelativeApplicationIdFromProductId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823264,"/size":32,"@id":"VE_CreateApplicationInformation2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487728,"/size":32,"@id":"__imp_load_RemoteRegEnumValueWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744256,"/size":80,"@id":"PackageRelativeApplicationIdFromProductId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823056,"/size":32,"@id":"VE_CreateApplicationInformation2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487552,"/size":32,"@id":"__imp_load_RemoteRegEnumValueWrapper"}

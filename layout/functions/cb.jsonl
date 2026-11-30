@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":78416,"/size":512,"@id":"?Accept@URL_STRING@@QEAAXG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667008,"/size":32,"@id":"EnumSystemCodePagesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706736,"/size":48,"@id":"ReadConsoleOutputCharacterA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723648,"/size":16,"@id":"RegKrnSetTermsrvRegistryExtensionFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412144,"/size":224,"@id":"__dllonexit3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497696,"/size":32,"@id":"__imp_load_BasepIsProcessAllowed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493648,"/size":32,"@id":"__imp_load_DsFreeDomainControllerInfoWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496176,"/size":32,"@id":"__imp_load_PerfRegEnumValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666656,"/size":32,"@id":"EnumSystemCodePagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706496,"/size":48,"@id":"ReadConsoleOutputCharacterA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723408,"/size":16,"@id":"RegKrnSetTermsrvRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411968,"/size":224,"@id":"__dllonexit3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497520,"/size":32,"@id":"__imp_load_BasepIsProcessAllowed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493472,"/size":32,"@id":"__imp_load_DsFreeDomainControllerInfoWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496000,"/size":32,"@id":"__imp_load_PerfRegEnumValue"}
