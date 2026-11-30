@@ -5,12 +5,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11332,"/size":163,"@id":"?erase@?$_Tree@V?$_Tmap_traits@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@QEAA_KAEBU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1529200,"/size":29,"@id":"AddJobW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1367472,"/size":29,"@id":"AuthzInitializeResourceManagerEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1086184,"/size":464,"@id":"BasepGetPersistedRegistryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1086200,"/size":464,"@id":"BasepGetPersistedRegistryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641664,"/size":4,"@id":"CStdStubBuffer_IsIIDSupported"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1352848,"/size":29,"@id":"ConvertStringSidToSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1352864,"/size":29,"@id":"ConvertStringSidToSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1426384,"/size":29,"@id":"CreateCompatibleBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061628,"/size":688,"@id":"CreateTransientSpecificChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1268572,"/size":36,"@id":"CtrlRoutine$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061644,"/size":688,"@id":"CreateTransientSpecificChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1268588,"/size":36,"@id":"CtrlRoutine$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588224,"/size":4,"@id":"D2D1MakeSkewMatrix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586000,"/size":5,"@id":"DSA_InsertItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588960,"/size":7,"@id":"DafCreateAssociationContextFromOobBlob"}
@@ -30,8 +30,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1435552,"/size":7,"@id":"HNetCfgStartSharingEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655744,"/size":16,"@id":"IStream_ReadStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1386880,"/size":29,"@id":"I_CryptFindLruEntryData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1358768,"/size":32,"@id":"InitiateShutdownW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1079908,"/size":100,"@id":"IsValidDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1358784,"/size":32,"@id":"InitiateShutdownW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1079924,"/size":100,"@id":"IsValidDate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1451168,"/size":32,"@id":"JoinHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617104,"/size":16,"@id":"MFCreateASFProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617456,"/size":16,"@id":"MFCreateASFStreamPrioritization"}
@@ -48,7 +48,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1407296,"/size":29,"@id":"SetGadgetFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627888,"/size":7,"@id":"SslExpandBinderKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1392784,"/size":29,"@id":"StackWalk64#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801796,"/size":92,"@id":"StmpCopyTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801812,"/size":92,"@id":"StmpCopyTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473104,"/size":192,"@id":"SubscribeWdagEnabledStateChange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358464,"/size":112,"@id":"SwitchedCloseHandleNoRaiseUMException_WinBLUE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624192,"/size":4,"@id":"TF_CreateCicLoadMutex"}
@@ -62,6 +62,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":333928,"/size":168,"@id":"_StrCmpNA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724810,"/size":18,"@id":"__imp_load_AreThereVisibleLogoffScriptsInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430480,"/size":64,"@id":"_initterm_e"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769412,"/size":32,"@id":"`WerpCheckOkToRegister'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769428,"/size":32,"@id":"`WerpCheckOkToRegister'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595552,"/size":16,"@id":"glReadnPixelsEXT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1511712,"/size":17,"@id":"keybd_event"}

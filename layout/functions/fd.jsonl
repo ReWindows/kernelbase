@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":323684,"/size":140,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609776,"/size":16,"@id":"?GetAbsoluteAppContainerRegistryRootPath@@YAXPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743060,"/size":104,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797392,"/size":36,"@id":"?Return_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1349856,"/size":32,"@id":"AcmEngineGetCapabilityList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797408,"/size":36,"@id":"?Return_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1349872,"/size":32,"@id":"AcmEngineGetCapabilityList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1371936,"/size":7,"@id":"CADeleteCertTypeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1382192,"/size":29,"@id":"CertGetEnhancedKeyUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587424,"/size":4,"@id":"CertSelectCertificateW"}
@@ -22,11 +22,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28608,"/size":32,"@id":"GetCurrentPackagePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1429840,"/size":29,"@id":"GetDCDpiScaleValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663760,"/size":4,"@id":"GetFileVersionInfoW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1350240,"/size":7,"@id":"GetOutlookExtensionSupportFromAccessor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1148176,"/size":608,"@id":"GetPackageApplicationIds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1357952,"/size":29,"@id":"GetSidLengthRequired#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1350256,"/size":7,"@id":"GetOutlookExtensionSupportFromAccessor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1148192,"/size":608,"@id":"GetPackageApplicationIds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1357968,"/size":29,"@id":"GetSidLengthRequired#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1469120,"/size":7,"@id":"GetTemporaryPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1317088,"/size":96,"@id":"GetThreadIOPendingFlag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1317104,"/size":96,"@id":"GetThreadIOPendingFlag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640608,"/size":16,"@id":"HamGetApplicationInterruptiveUIState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671632,"/size":4,"@id":"HttpPushClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1479600,"/size":16,"@id":"IStream_Write"}
@@ -54,10 +54,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":648048,"/size":7,"@id":"SamrSetInformationGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1468736,"/size":16,"@id":"SedEncExportDiskMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465376,"/size":80,"@id":"SetConsoleCursorPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1270112,"/size":128,"@id":"SetConsoleHistoryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1270496,"/size":96,"@id":"SetConsoleScreenBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1270128,"/size":128,"@id":"SetConsoleHistoryInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1270512,"/size":96,"@id":"SetConsoleScreenBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624512,"/size":4,"@id":"TF_Notify"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1363312,"/size":32,"@id":"TreeResetNamedSecurityInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1363328,"/size":32,"@id":"TreeResetNamedSecurityInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1453920,"/size":7,"@id":"VarBoolFromStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1454176,"/size":11,"@id":"VarBstrFromUI1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666048,"/size":7,"@id":"WebFlushCookies"}
@@ -66,4 +66,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":625856,"/size":8,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729168,"/size":32,"@id":"api_ms_win_core_shutdown_ansi_l1_1_0_InitiateShutdownA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674288,"/size":16,"@id":"sqlite3_context_db_handle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1090568,"/size":456,"@id":"vhwprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1090584,"/size":456,"@id":"vhwprintf_s"}

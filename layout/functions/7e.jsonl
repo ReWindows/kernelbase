@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":71056,"/size":112,"@id":"??0StateSpace@@AEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112456,"/size":151,"@id":"?Encode@UInt32@Common@@SAJKPEAGKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1197664,"/size":116,"@id":"?RtlStringCchPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1197680,"/size":116,"@id":"?RtlStringCchPrintfA@@YAJPEAD_KPEBDZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655312,"/size":7,"@id":"?Tpm20ResetLockoutCountIfNeeded@@YAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745424,"/size":36,"@id":"?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1446560,"/size":29,"@id":"ASN1_CreateModule"}
@@ -12,25 +12,25 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1373312,"/size":32,"@id":"CfGetSyncRootInfoByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1426192,"/size":29,"@id":"CopyMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528852,"/size":96,"@id":"CopyOffloadIsSameVolume"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1352896,"/size":29,"@id":"CopySid#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1352912,"/size":29,"@id":"CopySid#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585856,"/size":4,"@id":"DPA_Sort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1397472,"/size":16,"@id":"DismAddDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605312,"/size":4,"@id":"EnterCriticalPolicySectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1356320,"/size":29,"@id":"EnumServicesStatusExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1356336,"/size":29,"@id":"EnumServicesStatusExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346944,"/size":180,"@id":"EnumTableRemoveKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1456912,"/size":7,"@id":"FindLivePdmPrinterById"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1414752,"/size":7,"@id":"FwArrayCreateFromRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1419040,"/size":7,"@id":"FwReduceObjectsToVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612496,"/size":7,"@id":"GetAdaptersAddresses"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1499216,"/size":29,"@id":"GetClipboardFormatNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1313232,"/size":144,"@id":"GetSystemTimeAdjustmentPrecise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1313248,"/size":144,"@id":"GetSystemTimeAdjustmentPrecise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1524144,"/size":29,"@id":"GopherGetAttributeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1439952,"/size":29,"@id":"ImmLockIMC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1459616,"/size":20,"@id":"InitVariantFromInt16Array"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1503968,"/size":29,"@id":"InsertMenuW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1286224,"/size":64,"@id":"IsValidRelativeSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1286240,"/size":64,"@id":"IsValidRelativeSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600752,"/size":7,"@id":"JetOpenTempTable3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769984,"/size":32,"@id":"LocalAlloc$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770000,"/size":32,"@id":"LocalAlloc$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616064,"/size":4,"@id":"LsaIEventWritePackageNotCacheLogonUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662528,"/size":13,"@id":"MapiIdToEmailUdmId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408112,"/size":2176,"@id":"MoveFileWithProgressTransactedW"}
@@ -57,5 +57,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":726308,"/size":139,"@id":"__imp_load_EfsClientGetEncryptedFileVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596624,"/size":4,"@id":"`anonymous namespace'::IsoGetAuthority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625744,"/size":7,"@id":"`anonymous namespace'::IsoGetNextArtifact#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770064,"/size":24,"@id":"lstrlenW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767851,"/size":12,"@id":"sqrt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770080,"/size":24,"@id":"lstrlenW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767867,"/size":12,"@id":"sqrt"}

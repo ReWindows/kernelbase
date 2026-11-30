@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":151288,"/size":84,"@id":"??$InitGlobalWithStorage@VTestReportingCache@details@tip@@$$V@details@wil@@YAXW4WilInitializeCommand@1@PEAXAEAPEAVTestReportingCache@0tip@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":760876,"/size":408,"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAF@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1006684,"/size":36,"@id":"??1?$unique_storage@U?$handle_invalid_resource_policy@P6AHPEAX@Z$1?FindClose@@YAH0@Z@details@wil@@@details@wil@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1006700,"/size":36,"@id":"??1?$unique_storage@U?$handle_invalid_resource_policy@P6AHPEAX@Z$1?FindClose@@YAH0@Z@details@wil@@@details@wil@@IEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47464,"/size":118,"@id":"?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510260,"/size":207,"@id":"?GetDigest@CryptoProvider@Common@@QEAAJPEAUCOMMON_BYTES@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1138632,"/size":80,"@id":"?IsInRange@StateFileTime@@SA_NAEBU_FILETIME@@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1146172,"/size":128,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1138648,"/size":80,"@id":"?IsInRange@StateFileTime@@SA_NAEBU_FILETIME@@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1146188,"/size":128,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102908,"/size":551,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460236,"/size":176,"@id":"?LogInformation@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64944,"/size":72,"@id":"?OpenProcessIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
@@ -46,7 +46,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":485296,"/size":80,"@id":"IsUserCetAvailableInEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1465760,"/size":7,"@id":"LoadIFilterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1504928,"/size":29,"@id":"LoadKeyboardLayoutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1313376,"/size":128,"@id":"LocalFileTimeToLocalSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1313392,"/size":128,"@id":"LocalFileTimeToLocalSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615792,"/size":7,"@id":"LsaIAuditAccountLogonEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620192,"/size":16,"@id":"MFInitMediaTypeFromMPEG2VideoInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1440576,"/size":30,"@id":"MimeOleParseMhtmlUrl"}
@@ -71,10 +71,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":622224,"/size":7,"@id":"WNetDisconnectDialog1W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1520032,"/size":7,"@id":"WPRCCreateInstanceUnderInstanceName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1542224,"/size":51,"@id":"WTSEnumerateProcessesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":979200,"/size":16,"@id":"WerRegisterAdditionalProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":979216,"/size":16,"@id":"WerRegisterAdditionalProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670320,"/size":11,"@id":"WinBioGetEnabledSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669008,"/size":7,"@id":"WsWriteCharsUtf8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769374,"/size":32,"@id":"`WerpValidateHeapSignature'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769390,"/size":32,"@id":"`WerpValidateHeapSignature'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1412032,"/size":32,"@id":"ext_ms_onecore_service_devicedirectory_claims_l1_1_0_FreeDeviceClaimsResponse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595760,"/size":16,"@id":"glUniform1fv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675456,"/size":16,"@id":"sqlite3_rollback_hook"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22792,"/size":221,"@id":"??$_Try_emplace@AEBI$$V@?$map@IU?$TestCase@UStoredTestData@details@tip@@@details@tip@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@details_abi@3@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@PEAX@std@@_N@1@AEBI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1143088,"/size":36,"@id":"??1?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1143104,"/size":36,"@id":"??1?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142988,"/size":76,"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385872,"/size":487,"@id":"?FInternalParseHttpDate@@YAHPEAU_FILETIME@@PEAU_SYSTEMTIME@@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1203376,"/size":16,"@id":"?GenericMapFree@?$GenericMap@PEBGPEBG@Common@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1123124,"/size":120,"@id":"?LogDeleteFileError@Logging@@SAJPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1203392,"/size":16,"@id":"?GenericMapFree@?$GenericMap@PEBGPEBG@Common@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1123140,"/size":120,"@id":"?LogDeleteFileError@Logging@@SAJPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29688,"/size":167,"@id":"?OpenTestCaseKey@TipRegistryStorage@details@tip@@AEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581952,"/size":7,"@id":"BCryptRegisterConfigChangeNotify"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436276,"/size":156,"@id":"BasepFindPrefixAlias"}
@@ -23,7 +23,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1418528,"/size":17,"@id":"FwDownlevelFirewallRuleEmpty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604512,"/size":7,"@id":"GdipGraphicsClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663632,"/size":16,"@id":"HvciIncompatibilityScanOverrideServicesKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1004400,"/size":80,"@id":"IsCharDigitW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1004416,"/size":80,"@id":"IsCharDigitW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":599456,"/size":7,"@id":"JetDefragment2A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620112,"/size":16,"@id":"MFInitAMMediaTypeFromMFMediaType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1440480,"/size":16,"@id":"MimeOleCreateMessage"}
@@ -34,7 +34,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":633808,"/size":7,"@id":"NtdsPrepareForDemotion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1458384,"/size":7,"@id":"PTOpenProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317168,"/size":176,"@id":"PathCchStripToRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1098432,"/size":128,"@id":"PathIsSameRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1098448,"/size":128,"@id":"PathIsSameRootA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1456512,"/size":7,"@id":"PeerPnrpGetCloudInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525468,"/size":196,"@id":"ReplaceFileRenameHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673232,"/size":7,"@id":"SCardFreeMemory"}
@@ -48,7 +48,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":473296,"/size":192,"@id":"SubscribeEdpEnabledStateChange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1510368,"/size":29,"@id":"SystemParametersInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672096,"/size":7,"@id":"UrlCacheCreateContainer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1337368,"/size":196,"@id":"WaitForWerSvc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1337384,"/size":196,"@id":"WaitForWerSvc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478308,"/size":296,"@id":"WerpRegisterRestart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597520,"/size":7,"@id":"`anonymous namespace'::LCIEGetMarshalSizeMaxForHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729536,"/size":32,"@id":"api_ms_win_security_sddlparsecond_l1_1_1_IsArrayType"}

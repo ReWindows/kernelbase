@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":680384,"/size":16,"@id":"?CallBlockTabForDialogUntilActive@@YAJPEAPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189204,"/size":353,"@id":"?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739940,"/size":108,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1116384,"/size":220,"@id":"?Unregister@StateLock@@SAJPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1116400,"/size":220,"@id":"?Unregister@StateLock@@SAJPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":744464,"/size":48,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4376,"/size":136,"@id":"?_HashData@@YAXPEBEKPEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1116688,"/size":256,"@id":"AcquireStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1340744,"/size":168,"@id":"BaseValidateNetbiosName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1301252,"/size":33,"@id":"BasepIoCompletion$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1116704,"/size":256,"@id":"AcquireStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1340760,"/size":168,"@id":"BaseValidateNetbiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1301268,"/size":33,"@id":"BasepIoCompletion$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584704,"/size":7,"@id":"CM_Query_And_Remove_SubTree_ExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1382768,"/size":29,"@id":"CertNameToStrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1490512,"/size":7,"@id":"CoreRegisterApplicationService"}
@@ -17,7 +17,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1394016,"/size":48,"@id":"DeviceCredentialFindClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1397536,"/size":16,"@id":"DismCommitImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1497728,"/size":29,"@id":"EnumDisplayDevicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776978,"/size":209,"@id":"EnumResourceNamesInternal$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776994,"/size":209,"@id":"EnumResourceNamesInternal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601920,"/size":7,"@id":"FWEnumProducts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602192,"/size":7,"@id":"FWVerifyCryptoSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1457376,"/size":16,"@id":"FindMatchingContactEx"}
@@ -35,9 +35,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":618688,"/size":16,"@id":"MFCreateAlignedSharedMemoryBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618064,"/size":16,"@id":"MFGetSupportedDLNAProfileInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588656,"/size":7,"@id":"NtCompositionSetDropTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1094656,"/size":373,"@id":"PathMatchSingleSpec#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1094672,"/size":373,"@id":"PathMatchSingleSpec#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1457024,"/size":7,"@id":"PhoneGetBrandingText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1149824,"/size":320,"@id":"RemovePackageDependency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1149840,"/size":320,"@id":"RemovePackageDependency"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630080,"/size":7,"@id":"RtlAsn1EncodeAndAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1477984,"/size":7,"@id":"SHGetLocalizedName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374672,"/size":400,"@id":"SHRegQueryUSValueW"}

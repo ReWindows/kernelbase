@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1114552,"/size":296,"@id":"<lambda_b2b771bc507e0698374b19976e08499d>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1114568,"/size":296,"@id":"<lambda_b2b771bc507e0698374b19976e08499d>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101876,"/size":168,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22388,"/size":29,"@id":"??1?$_Tree_temp_node@U?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1277440,"/size":48,"@id":"??_E?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip@@U?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@3@@std@@EEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1277456,"/size":48,"@id":"??_E?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip@@U?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@3@@std@@EEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424368,"/size":133,"@id":"?GetSubfolderPath@StateSpace@@AEAAJPEBUBucketRootPath@1@PEBGIPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660624,"/size":16,"@id":"?IsRedirectToBrokerNeeded@@YAJPEBGPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58416,"/size":355,"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z"}
@@ -27,7 +27,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":680432,"/size":7,"@id":"GetAddrInfoExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1499600,"/size":29,"@id":"GetDCompositionHwndBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631792,"/size":7,"@id":"GetDnsRootAlias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069352,"/size":168,"@id":"GetDurationFormatWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069368,"/size":168,"@id":"GetDurationFormatWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440144,"/size":128,"@id":"GetHandleInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1530640,"/size":32,"@id":"GetPrinterDataW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1503344,"/size":29,"@id":"GetWindowFeedbackSetting"}
@@ -36,7 +36,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":430704,"/size":64,"@id":"InitOnceComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671776,"/size":7,"@id":"InternetDialA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587168,"/size":4,"@id":"IsTraceLevelEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1083360,"/size":80,"@id":"IsValidGroupingString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1083376,"/size":80,"@id":"IsValidGroupingString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601312,"/size":7,"@id":"JetSetSystemParameterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585392,"/size":16,"@id":"JsSetProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617136,"/size":16,"@id":"MFCreateASFSplitter"}
@@ -54,7 +54,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1512784,"/size":7,"@id":"ReadStreamContent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1506736,"/size":29,"@id":"RedrawWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1466384,"/size":29,"@id":"RegDenyTSConnectionsPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1103728,"/size":272,"@id":"RegUnLoadKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1103744,"/size":272,"@id":"RegUnLoadKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719861,"/size":12,"@id":"RtlReleaseSRWLockExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1475728,"/size":16,"@id":"SHLoadRegUIStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374528,"/size":144,"@id":"SHRegCloseUSKey"}
@@ -75,4 +75,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":725562,"/size":18,"@id":"__imp_load_DsMakePasswordCredentialsWWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597072,"/size":7,"@id":"`anonymous namespace'::IsoPostMessageUsingDataInBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675504,"/size":16,"@id":"sqlite3_serialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981404,"/size":116,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981420,"/size":116,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

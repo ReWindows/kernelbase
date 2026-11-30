@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13368,"/size":256,"@id":"?BlendParts@@YAXPEAU_UrlParts@@00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95288,"/size":130,"@id":"?Get@PackageIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Package_NoThrow@234@AEAV6234@AEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1135000,"/size":416,"@id":"?ResetState@StateSpace@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1135016,"/size":416,"@id":"?ResetState@StateSpace@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745644,"/size":144,"@id":"?construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1447952,"/size":17,"@id":"ASN1ztchar32string_free"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1368928,"/size":7,"@id":"AppendUserLanguages"}
@@ -22,8 +22,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":338736,"/size":132,"@id":"ExpandEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1522624,"/size":29,"@id":"FtpCommandA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1429024,"/size":29,"@id":"GdiArtificialDecrementDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802112,"/size":48,"@id":"GetCurrentThreadStackLimits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776566,"/size":34,"@id":"GetFileVersionInfoSizeExW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802128,"/size":48,"@id":"GetCurrentThreadStackLimits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776582,"/size":34,"@id":"GetFileVersionInfoSizeExW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1541392,"/size":16,"@id":"GetMultiSzIdsWithUMBPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366960,"/size":160,"@id":"GetSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1514480,"/size":7,"@id":"GetThemeStream"}
@@ -49,7 +49,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":643600,"/size":7,"@id":"UuidFromStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676992,"/size":7,"@id":"WFDGetSessionEndpointPairsInt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1536656,"/size":29,"@id":"WTHelperIsChainedToMicrosoft"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1260328,"/size":388,"@id":"WerpUnregisterRuntimeExceptionModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1090112,"/size":32,"@id":"_cexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1260344,"/size":388,"@id":"WerpUnregisterRuntimeExceptionModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1090128,"/size":32,"@id":"_cexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1371776,"/size":7,"@id":"myVariantClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607696,"/size":32,"@id":"ucal_setGregorianChange"}

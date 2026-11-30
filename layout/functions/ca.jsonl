@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1151440,"/size":81,"@id":"<lambda_86f01d7d0b9d63c376341a2e740484bc>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1151456,"/size":81,"@id":"<lambda_86f01d7d0b9d63c376341a2e740484bc>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65760,"/size":97,"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103908,"/size":32,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":688832,"/size":340,"@id":"?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z"}
@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":581600,"/size":7,"@id":"BCryptDeriveKeyPBKDF2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576976,"/size":18,"@id":"BuildTrusteeWithSidA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1379680,"/size":32,"@id":"CreateDispatcherQueueForCurrentThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1353792,"/size":29,"@id":"CredMarshalCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1353808,"/size":29,"@id":"CredMarshalCredentialW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589120,"/size":7,"@id":"DafStartEnumCeremonies"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1467712,"/size":7,"@id":"DeleteResourceManagerClientProxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473024,"/size":80,"@id":"DeleteTimerQueueEx"}
@@ -17,14 +17,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":601952,"/size":7,"@id":"FWFreeFirewallRules"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442096,"/size":96,"@id":"FreeLibraryAndExitThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602848,"/size":7,"@id":"FwpmFilterAdd0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1365552,"/size":7,"@id":"GetAllUpdatedPackages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1365568,"/size":7,"@id":"GetAllUpdatedPackages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357072,"/size":336,"@id":"GetModuleHandleExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438752,"/size":96,"@id":"GetNLSVersionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1502288,"/size":29,"@id":"GetReasonTitleFromReasonCode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1502720,"/size":29,"@id":"GetThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1034480,"/size":144,"@id":"GetUserDefaultCalendarId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1034496,"/size":144,"@id":"GetUserDefaultCalendarId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640464,"/size":16,"@id":"HamCreateActivity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1358432,"/size":32,"@id":"I_ScRegisterPreshutdownRestart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1358448,"/size":32,"@id":"I_ScRegisterPreshutdownRestart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1438896,"/size":29,"@id":"ImmCreateIMCC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600368,"/size":7,"@id":"JetGetThreadStats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327840,"/size":624,"@id":"LookupRedirectionNode"}
@@ -39,11 +39,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1465104,"/size":7,"@id":"OpenProvisioningPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686732,"/size":25,"@id":"PsspMapNtPriorityToWin32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578064,"/size":7,"@id":"RegGetValueW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1361744,"/size":32,"@id":"RemoveTraceCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1361760,"/size":32,"@id":"RemoveTraceCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1477920,"/size":16,"@id":"SHGetKnownFolderItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1399072,"/size":7,"@id":"SafeStringToDword"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647136,"/size":17,"@id":"SampWriteEventLog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661856,"/size":7,"@id":"VariantToPropVariant"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1464752,"/size":12,"@id":"VariantToUInt16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1517712,"/size":7,"@id":"WebSocketEndClientHandshake"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1026696,"/size":100,"@id":"`anonymous namespace'::ValidateFileRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1026712,"/size":100,"@id":"`anonymous namespace'::ValidateFileRef"}

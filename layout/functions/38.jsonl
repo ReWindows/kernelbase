@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":169508,"/size":64,"@id":"?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":748728,"/size":72,"@id":"?GetCurrentApplication@ProcessPackageGraphEntry@ARI@@QEBAPEBU_APPLICATION@DependencyMiniRepository@2@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74224,"/size":78,"@id":"?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1233876,"/size":1156,"@id":"?OpenByUserAndDependentPackageAndDependencyType@DependencyGraphIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J1W4DependencyGraphType@34@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1233892,"/size":1156,"@id":"?OpenByUserAndDependentPackageAndDependencyType@DependencyGraphIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J1W4DependencyGraphType@34@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638128,"/size":16,"@id":"?RasConfigUserProxySettingsW@@YAXHQEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473868,"/size":92,"@id":"?_Change_array@?$vector@IU?$allocator@I@details_abi@tip@@@std@@AEAAXQEAI_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1091076,"/size":24,"@id":"?_ExpandEnvironmentStringSimple@@YAKPEAXPEBGPEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1011016,"/size":392,"@id":"?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1091092,"/size":24,"@id":"?_ExpandEnvironmentStringSimple@@YAKPEAXPEBGPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1011032,"/size":392,"@id":"?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630000,"/size":7,"@id":"ASN1DER_DecTagLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1447072,"/size":17,"@id":"ASN1char32string_free"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1447664,"/size":17,"@id":"ASN1octetstring_free"}
@@ -21,7 +21,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":584736,"/size":7,"@id":"CM_Register_Device_Interface_ExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1381536,"/size":29,"@id":"CertFindAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154724,"/size":460,"@id":"ConsoleInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1075480,"/size":332,"@id":"CreateAndMapFileSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1075496,"/size":332,"@id":"CreateAndMapFileSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28448,"/size":36,"@id":"CreateAppContainerToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1392096,"/size":60,"@id":"D3D11CreateDeviceAndSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653408,"/size":7,"@id":"DAD_SetDragImage"}
@@ -33,7 +33,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":497824,"/size":280,"@id":"FindClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1433920,"/size":16,"@id":"GdipCreateImageAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604384,"/size":7,"@id":"GdipGetPointCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":974656,"/size":96,"@id":"GenerateGPNotificationInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":974672,"/size":96,"@id":"GenerateGPNotificationInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1376480,"/size":29,"@id":"GetClusterFromGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612848,"/size":7,"@id":"GetInvertedIfStackTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602592,"/size":7,"@id":"Int_FWVerifyCryptoSet"}
@@ -46,11 +46,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1389632,"/size":48,"@id":"NgcGetUserIdKeyPublicKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1530784,"/size":29,"@id":"OpenPrinter2W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583648,"/size":7,"@id":"PstValidate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1185600,"/size":32,"@id":"RemovePackageStatusForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1185616,"/size":32,"@id":"RemovePackageStatusForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642864,"/size":16,"@id":"RpcEpUnregister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1475504,"/size":48,"@id":"SHDeleteValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1488240,"/size":16,"@id":"SebCreateSessionConnectedEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1327664,"/size":224,"@id":"SetComputerNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1327680,"/size":224,"@id":"SetComputerNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1509264,"/size":30,"@id":"SetThreadDpiHostingBehavior"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1472384,"/size":29,"@id":"SetupFindFirstLineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1483024,"/size":29,"@id":"StrDupA#1"}

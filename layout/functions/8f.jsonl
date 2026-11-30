@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":353624,"/size":94,"@id":"??$_Sort_unchecked@PEAUAggregateReport@details@tip@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@details@tip@@0_JU?$less@X@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1364560,"/size":48,"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1364576,"/size":48,"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378344,"/size":112,"@id":"?FindSchemeW@@YAPEBGPEBGPEAKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1194068,"/size":408,"@id":"?FormatApplicationUserModelId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBD0PEAIPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1194084,"/size":408,"@id":"?FormatApplicationUserModelId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBD0PEAIPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19936,"/size":274,"@id":"?GetPublisherRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614496,"/size":16,"@id":"?KerbClientPackApReply@@YAJPEAUKERB_AP_REPLY@@PEAUKERB_ENCRYPTED_AP_REPLY@@PEAU_KERB_ENCRYPTION_KEY@@PEAPEAEPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627024,"/size":16,"@id":"?NcaGetEvidenceCollectorResult@@YAKPEAXW4NCA_EVCOLLECTOR_@@KKPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1491504,"/size":32,"@id":"?ReadPolicy@@YAJW4tagUpdatePolicy@@PEAPEAUtagUpdatePolicyValue_V1@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1365264,"/size":7,"@id":"AddUpgradePackageToPreinstalledVolume"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1365280,"/size":7,"@id":"AddUpgradePackageToPreinstalledVolume"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655680,"/size":7,"@id":"AssocIsDangerous"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582368,"/size":7,"@id":"BrCreateBrokeredEvent2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1376048,"/size":29,"@id":"ClusterResourceGetEnumCount"}
@@ -16,27 +16,27 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1496192,"/size":29,"@id":"DefWindowProcA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592000,"/size":7,"@id":"DnsGetCacheDataTableEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593776,"/size":7,"@id":"DriverStoreConfigureW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1356464,"/size":29,"@id":"EqualSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1356480,"/size":29,"@id":"EqualSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360784,"/size":112,"@id":"FindActCtxSectionGuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1414704,"/size":7,"@id":"FwArrayAppend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1415712,"/size":29,"@id":"FwHashtableFind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604128,"/size":7,"@id":"GdipGetImagePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1306912,"/size":272,"@id":"GetCommProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1306928,"/size":272,"@id":"GetCommProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1406384,"/size":29,"@id":"GetGadgetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776386,"/size":94,"@id":"GetLongPathNameW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776402,"/size":94,"@id":"GetLongPathNameW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317968,"/size":1188,"@id":"Internal_EnumUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663072,"/size":4,"@id":"IsThemeClassDefined"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600592,"/size":7,"@id":"JetOSSnapshotFreezeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1359712,"/size":16,"@id":"LsaOpenPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1359728,"/size":16,"@id":"LsaOpenPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1411824,"/size":48,"@id":"MFCreateVideoMixerAndPresenter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620224,"/size":16,"@id":"MFInitMediaTypeFromVideoInfoHeader2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620288,"/size":16,"@id":"MFIsContentProtectionDeviceSupported"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625120,"/size":5,"@id":"MsiGetComponentPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656880,"/size":7,"@id":"NetFileClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1036480,"/size":132,"@id":"NlsUpdateSystemLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036496,"/size":132,"@id":"NlsUpdateSystemLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636320,"/size":4,"@id":"OleUICanConvertOrActivateAs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1455200,"/size":16,"@id":"OmaDmGetUserInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801888,"/size":48,"@id":"PeekConsoleInputA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801904,"/size":48,"@id":"PeekConsoleInputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621776,"/size":16,"@id":"PersistentRegPathGetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579968,"/size":7,"@id":"PowerSetBrightnessAndTransitionTimes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308192,"/size":240,"@id":"QISearch"}
@@ -51,7 +51,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1478672,"/size":7,"@id":"SHSetFolderPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644672,"/size":7,"@id":"SamEnumerateUsersInDomain2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1441664,"/size":17,"@id":"SidKeyDebugTraceError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1043224,"/size":180,"@id":"StringCchCatExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1043240,"/size":180,"@id":"StringCchCatExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1488784,"/size":7,"@id":"TetheringSettingsResetSettingToDefaultGlobal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1516336,"/size":17,"@id":"ToplGetSpanningTreeEdgesForVtx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44036,"/size":232,"@id":"WerpUnregisterMemoryBlock"}
@@ -65,4 +65,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":606944,"/size":16,"@id":"u_strToLower"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607216,"/size":32,"@id":"ubrk_openBinaryRules"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608272,"/size":32,"@id":"ufieldpositer_open"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1213024,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_bc084723e89e7dfb8585d0919b1c5cbe> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1213040,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_bc084723e89e7dfb8585d0919b1c5cbe> >::NotifyFailure"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84992,"/size":175,"@id":"<lambda_6c2d3f93d535d6db3ed0963a09d12b12>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468060,"/size":132,"@id":"??$ReportFailure_Win32@$00@details@wil@@YAJPEAXIPEBD110K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":763724,"/size":404,"@id":"??$ReportTestResult@$04$01@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1204468,"/size":224,"@id":"?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1014484,"/size":100,"@id":"?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1204484,"/size":224,"@id":"?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1014500,"/size":100,"@id":"?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101332,"/size":36,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1489840,"/size":16,"@id":"?TpmGetHealthCertRequest@@YAJIHPEAEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1478816,"/size":7,"@id":"AssocCopyVerbs"}
@@ -25,7 +25,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1498496,"/size":30,"@id":"GetAwarenessFromDpiAwarenessContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586320,"/size":4,"@id":"ImageList_Replace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1441248,"/size":7,"@id":"IpNatHlpStartSharing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1004480,"/size":80,"@id":"IsCharPunctW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1004496,"/size":80,"@id":"IsCharPunctW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600384,"/size":7,"@id":"JetGetVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1431328,"/size":29,"@id":"LineTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618352,"/size":16,"@id":"MFBeginGetHostByName"}
@@ -52,6 +52,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":625632,"/size":7,"@id":"`anonymous namespace'::IsoAddIdleTask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597200,"/size":4,"@id":"`anonymous namespace'::IsoRegisterWinProcComponent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657520,"/size":7,"@id":"lineGetTranslateCapsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767803,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767819,"/size":12,"@id":"memcmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":651920,"/size":7,"@id":"pSetupInstallCatalog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674016,"/size":16,"@id":"sqlite3_blob_open"}

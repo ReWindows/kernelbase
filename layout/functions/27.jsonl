@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":162380,"/size":112,"@id":"??$FormatPackageRelativeApplicationId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1193264,"/size":84,"@id":"??$IsPublisherIdValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1193280,"/size":84,"@id":"??$IsPublisherIdValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400008,"/size":420,"@id":"??1StateSpace@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589360,"/size":4,"@id":"?AfpAdminDisconnect@@YAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449008,"/size":64,"@id":"?CompareMarkWith@URL_STRING@@QEAAKPEBG@Z"}
@@ -17,7 +17,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":643696,"/size":4,"@id":"CorruptionInject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1496048,"/size":29,"@id":"CreateWindowInBandEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587920,"/size":7,"@id":"CryptXmlGetDocContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1350192,"/size":7,"@id":"DownloadEmailAttachment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1350208,"/size":7,"@id":"DownloadEmailAttachment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1401312,"/size":7,"@id":"DrtCreateDerivedKeySecurityProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1372480,"/size":7,"@id":"DsrGetResourceAccount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445688,"/size":120,"@id":"EnumClassKey"}
@@ -29,7 +29,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1366048,"/size":7,"@id":"GetApplicablePackages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658592,"/size":10,"@id":"GetMetroMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24720,"/size":76,"@id":"GetProcessHandleCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1358000,"/size":29,"@id":"GetSidSubAuthority#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1358016,"/size":29,"@id":"GetSidSubAuthority#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508704,"/size":80,"@id":"GetWindowsDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355488,"/size":560,"@id":"GlobalAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593664,"/size":7,"@id":"HrGetPnpDeviceStatus"}
@@ -46,15 +46,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":629888,"/size":7,"@id":"NsiRegisterChangeNotificationEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1419360,"/size":7,"@id":"OpenPortOrAuthAppAddrToStringInt2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1371440,"/size":7,"@id":"PropVariantClear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1190720,"/size":592,"@id":"PublisherFromPackageFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1190736,"/size":592,"@id":"PublisherFromPackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1368848,"/size":44,"@id":"QueryBatteryData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638320,"/size":7,"@id":"RasEditPhonebookEntryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643408,"/size":7,"@id":"RpcServerUseProtseqW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630096,"/size":4,"@id":"RtlAsn1GetModuleHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653008,"/size":4,"@id":"SHIsRestricted2W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1482304,"/size":48,"@id":"SHRestrictionLookup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1286832,"/size":80,"@id":"SetCachedSigningLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1327072,"/size":160,"@id":"SetComputerNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1286848,"/size":80,"@id":"SetCachedSigningLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1327088,"/size":160,"@id":"SetComputerNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627728,"/size":7,"@id":"SslComputeSessionHash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347124,"/size":56,"@id":"StateObjectListRemove"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661920,"/size":5,"@id":"VariantToStringWithDefault#1"}

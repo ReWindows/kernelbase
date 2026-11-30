@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61192,"/size":167,"@id":"?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630160,"/size":16,"@id":"?DSInstanceFromNameEx@@YAPEAU_DSA_RPC_INST@@PEAU_DSNAME@@P6APEAX_K@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179540,"/size":46,"@id":"?EscapePath@@YAJPEAU_UrlParts@@K0PEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797722,"/size":550,"@id":"?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797738,"/size":550,"@id":"?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1489904,"/size":16,"@id":"?TpmGetSignedEKFromVendorCommand@@YAJIPEAEI0PEAI1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138388,"/size":40,"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@2@PEAU32@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673632,"/size":16,"@id":"?sqlite3_win32_unicode_to_utf8@@YAPEADPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508372,"/size":60,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580944,"/size":4,"@id":"AudioHIDInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1350880,"/size":29,"@id":"AuditEnumerateCategories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1350896,"/size":29,"@id":"AuditEnumerateCategories"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581648,"/size":7,"@id":"BCryptEnumContextFunctionProviders"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582032,"/size":7,"@id":"BCryptSecretAgreement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583856,"/size":7,"@id":"CM_Delete_Class_Key"}
@@ -26,7 +26,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1418688,"/size":17,"@id":"FwFreeDynamicKeywordAddressesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602480,"/size":7,"@id":"FwHashtableCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1537184,"/size":7,"@id":"GetAuthStateEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1261632,"/size":16,"@id":"GetConsoleAliasExesLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1261648,"/size":16,"@id":"GetConsoleAliasExesLengthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477712,"/size":32,"@id":"GetEightBitStringToUnicodeStringRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612720,"/size":7,"@id":"GetIfEntry2Ex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1514448,"/size":7,"@id":"GetThemePropertyOrigin"}
@@ -34,7 +34,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":610160,"/size":4,"@id":"IECompatLogLMZL2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609344,"/size":4,"@id":"IEWinMain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1378832,"/size":32,"@id":"InstantiateComponentFromPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1004352,"/size":48,"@id":"IsCharCntrlW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1004368,"/size":48,"@id":"IsCharCntrlW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577328,"/size":7,"@id":"LsaCreateAccount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":623408,"/size":7,"@id":"MprInfoBlockFind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1460352,"/size":11,"@id":"PSCreatePropertyKeyStore"}
@@ -49,11 +49,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":459168,"/size":272,"@id":"SHRegEnumUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655296,"/size":4,"@id":"SHUpdateImageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647856,"/size":7,"@id":"SampGetUserAccountControlComputed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1249684,"/size":148,"@id":"StmReduceSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1251872,"/size":220,"@id":"TelpReadLocalSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1249700,"/size":148,"@id":"StmReduceSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1251888,"/size":220,"@id":"TelpReadLocalSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1488864,"/size":7,"@id":"TetheringSettingsSaveSettingWithIccid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1399280,"/size":16,"@id":"WSPFreeBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":975536,"/size":64,"@id":"WaitForMachinePolicyForegroundProcessingInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":975552,"/size":64,"@id":"WaitForMachinePolicyForegroundProcessingInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1533280,"/size":29,"@id":"WinStationGetAllUserSessions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668928,"/size":7,"@id":"WsWriteArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":728093,"/size":18,"@id":"__imp_load_BrokeredCreateDirectoryW"}
@@ -61,7 +61,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":721698,"/size":18,"@id":"__imp_load_RemoteRegQueryInfoKeyWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724147,"/size":139,"@id":"__imp_load_ResourceManagerQueueIsResourceReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733431,"/size":18,"@id":"__imp_load_SRUpdatePackageStatusForUserSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769553,"/size":32,"@id":"`WerpValidatePebHeader'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769569,"/size":32,"@id":"`WerpValidatePebHeader'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387840,"/size":32,"@id":"atexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657360,"/size":7,"@id":"lineConfigDialogW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673872,"/size":16,"@id":"sqlite3_bind_parameter_count"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1192820,"/size":180,"@id":"??$FormatResourceId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1192836,"/size":180,"@id":"??$FormatResourceId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":737024,"/size":64,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184992,"/size":157,"@id":"?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76556,"/size":353,"@id":"?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1199112,"/size":192,"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1199128,"/size":192,"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29360,"/size":124,"@id":"?FindLatestTestInStorage@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAA_NIAEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482604,"/size":68,"@id":"?GetNode@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAPEBU_DEPENDENCY_GRAPH_NODE@23@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25768,"/size":633,"@id":"?Open@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
@@ -30,7 +30,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":661392,"/size":20,"@id":"InitVariantFromResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1525152,"/size":29,"@id":"InternetAlgIdToStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600176,"/size":7,"@id":"JetGetLogInfoInstance2W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1359344,"/size":51,"@id":"LookupAccountSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1359360,"/size":51,"@id":"LookupAccountSidA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1442240,"/size":16,"@id":"LuiAddProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1442432,"/size":16,"@id":"LuiSetEsimPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619088,"/size":16,"@id":"MFCreateMediaTypeFromProperties"}
@@ -43,7 +43,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1461184,"/size":32,"@id":"PSPropertyBag_ReadBSTR"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1461696,"/size":16,"@id":"PSPropertyBag_WriteLONG"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1467392,"/size":16,"@id":"RIL_SetGeolocationData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1105856,"/size":336,"@id":"RegRestoreKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1105872,"/size":336,"@id":"RegRestoreKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1527680,"/size":29,"@id":"RegisterUrlCacheNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643088,"/size":7,"@id":"RpcServerInqBindingsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646432,"/size":4,"@id":"SampIsAuditingEnabled"}
@@ -56,7 +56,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":622480,"/size":7,"@id":"WNetPasswordChangeNotify"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1539008,"/size":30,"@id":"WSCInstallNameSpaceEx32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1516464,"/size":7,"@id":"WcCreateSandboxStubFiles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1255962,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1255978,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":731580,"/size":140,"@id":"__imp_load_BasepReleaseAppXContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679600,"/size":4,"@id":"ldap_get_option"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674032,"/size":16,"@id":"sqlite3_blob_read"}

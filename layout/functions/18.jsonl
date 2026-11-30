@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":680080,"/size":16,"@id":"?WldpTraceLoggingWDACBlockDialogShown@@YAXPEBGJU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1444368,"/size":29,"@id":"ASN1BERDecOpenType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1444800,"/size":29,"@id":"ASN1BERDecZeroChar16String"}
-{"/cfg_edges":[],"/instructions":[],"/rva":987808,"/size":236,"@id":"BasepDisableLocalFileBuffering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":987824,"/size":236,"@id":"BasepDisableLocalFileBuffering"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544220,"/size":68,"@id":"BasepIsCopyCancelled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584864,"/size":7,"@id":"CM_Set_Device_Interface_PropertyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1382048,"/size":29,"@id":"CertGetCTLContextProperty"}
@@ -38,7 +38,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1438016,"/size":29,"@id":"NeedsUpgradeValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589472,"/size":7,"@id":"NetDfsRemoveRootTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1506064,"/size":29,"@id":"OpenDesktopW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1360656,"/size":32,"@id":"PerfStopProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1360672,"/size":32,"@id":"PerfStopProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":701808,"/size":48,"@id":"PerfStopProvider#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649984,"/size":7,"@id":"RtlCreateXMLDSIGSession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654832,"/size":4,"@id":"SHExtractIconsW"}

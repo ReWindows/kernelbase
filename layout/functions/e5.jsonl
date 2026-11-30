@@ -6,13 +6,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1493744,"/size":29,"@id":"AnimateWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581568,"/size":7,"@id":"BCryptDeriveKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1377536,"/size":7,"@id":"CmsInternalSetContainerDebugPausePolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1311712,"/size":48,"@id":"CompareObjectHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1311728,"/size":48,"@id":"CompareObjectHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429584,"/size":112,"@id":"ConvertFiberToThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1384400,"/size":29,"@id":"CryptExportPublicKeyInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1392288,"/size":16,"@id":"D3D12CreateRootSignatureDeserializer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585888,"/size":4,"@id":"DSA_Create"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1541104,"/size":7,"@id":"DUIDFromEndpointReferenceAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1083440,"/size":284,"@id":"DestroySortingGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1083456,"/size":284,"@id":"DestroySortingGlobals"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589872,"/size":7,"@id":"Dhcpv6QueryLeaseInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1397744,"/size":16,"@id":"DismGetPackageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590720,"/size":4,"@id":"Dns_SetRecordsSection"}
@@ -25,17 +25,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1378560,"/size":7,"@id":"GetDocumentBitStg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502784,"/size":576,"@id":"GetFullPathNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260288,"/size":96,"@id":"GetNameHashValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1357856,"/size":29,"@id":"GetServiceDisplayNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1357872,"/size":29,"@id":"GetServiceDisplayNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640912,"/size":16,"@id":"HamStartActivityAsync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1435136,"/size":29,"@id":"HidD_GetAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1528512,"/size":16,"@id":"IpcfSetFileProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1299424,"/size":112,"@id":"LoadEnclaveData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1299440,"/size":112,"@id":"LoadEnclaveData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":623024,"/size":4,"@id":"MprAdminIsServiceRunning"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1388288,"/size":48,"@id":"NgcCreateUserIdKeyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411344,"/size":12,"@id":"PathAllocCanonicalize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583568,"/size":7,"@id":"PstGetCertificateChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1466720,"/size":16,"@id":"RIL_DevSpecific"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1267056,"/size":48,"@id":"ReadConsoleInputExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1267072,"/size":48,"@id":"ReadConsoleInputExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673456,"/size":7,"@id":"SCardStatusA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647248,"/size":4,"@id":"SamICopyCurrentDomainAccountSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580416,"/size":4,"@id":"SdbInitDatabaseEx"}
@@ -49,7 +49,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":668880,"/size":7,"@id":"WsStartWriterCanonicalization"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596944,"/size":4,"@id":"`anonymous namespace'::IsoGetVariableArtifactSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597360,"/size":4,"@id":"`anonymous namespace'::IsoSubscriptionManager"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1090496,"/size":32,"@id":"exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1090512,"/size":32,"@id":"exit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1411984,"/size":48,"@id":"ext_ms_onecore_service_devicedirectory_claims_l1_1_0_DdcGetDeviceClaimsForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595328,"/size":16,"@id":"glGetBufferParameteriv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1474416,"/size":29,"@id":"pSetupInfIsInbox"}

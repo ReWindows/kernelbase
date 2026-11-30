@@ -1,15 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":45056,"/size":181,"@id":"?WerpGetHeapHandle@@YAPEAU_WER_HEAP_MAIN_HEADER@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581808,"/size":7,"@id":"BCryptHash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155444,"/size":112,"@id":"BaseNlsDllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1027152,"/size":416,"@id":"BuildIoRingReadFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1027168,"/size":416,"@id":"BuildIoRingReadFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578992,"/size":7,"@id":"CM_Get_Device_Interface_List_SizeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584576,"/size":7,"@id":"CM_Get_Resource_Conflict_DetailsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602752,"/size":7,"@id":"CalculateOpenPortOrAuthAppAddrStringSize2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1110368,"/size":224,"@id":"CallBackConvertToAscii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1110384,"/size":224,"@id":"CallBackConvertToAscii"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475856,"/size":48,"@id":"CancelIo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1380960,"/size":29,"@id":"CertCreateCTLContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1383152,"/size":29,"@id":"CertRegisterPhysicalStore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1352176,"/size":32,"@id":"CloseTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1352192,"/size":32,"@id":"CloseTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1409104,"/size":29,"@id":"CompatValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1544656,"/size":7,"@id":"CreateXpsPrintPackageContentFromFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1385264,"/size":29,"@id":"CryptMsgOpenToEncode"}
@@ -17,7 +17,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4512,"/size":20,"@id":"DiscardVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591984,"/size":4,"@id":"DnsGetCacheDataTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590048,"/size":16,"@id":"EnrollEngineInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1007968,"/size":352,"@id":"FindFirstFileExFromAppW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1007984,"/size":352,"@id":"FindFirstFileExFromAppW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1413728,"/size":16,"@id":"FmsAddFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1417872,"/size":7,"@id":"FwAddRule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1458560,"/size":11,"@id":"GetBasicProfileFolderPathAlloc"}
@@ -26,7 +26,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":660272,"/size":4,"@id":"IECompatLogIDNNavigation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634640,"/size":7,"@id":"I_RpcOpenClientProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1528320,"/size":16,"@id":"IpcfDecryptFileStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1293288,"/size":207,"@id":"IsValidInstalledLang"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1293304,"/size":207,"@id":"IsValidInstalledLang"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619024,"/size":16,"@id":"MFCreateMediaEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621120,"/size":16,"@id":"MFCreateSensorGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676656,"/size":7,"@id":"MSMSecGetNetworkCapabilitiesFromBSSDescriptionList"}
@@ -34,7 +34,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1449808,"/size":7,"@id":"NdfCreateIncident"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615584,"/size":15,"@id":"NetEnumerateServiceAccounts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1450976,"/size":29,"@id":"NormalizeString#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1360320,"/size":29,"@id":"OperationEnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1360336,"/size":29,"@id":"OperationEnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586752,"/size":4,"@id":"PageSetupDlgA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1467088,"/size":16,"@id":"RIL_RemoveCallForwarding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649792,"/size":7,"@id":"RtlCompareLUtf8Strings"}
@@ -51,7 +51,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1488960,"/size":16,"@id":"TextInputHostSiteCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664752,"/size":4,"@id":"ToplGraphFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591232,"/size":7,"@id":"Update_ReplaceAddressRecordsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1018400,"/size":32,"@id":"UrlIsNoHistoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1018416,"/size":32,"@id":"UrlIsNoHistoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1516544,"/size":7,"@id":"WcInitializeSandboxEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1516864,"/size":16,"@id":"WdiGetLoggerSnapshotPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669728,"/size":16,"@id":"WerpSetReportOption"}
@@ -63,5 +63,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":595568,"/size":16,"@id":"glRenderbufferStorage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679776,"/size":4,"@id":"ldap_parse_resultW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248560,"/size":656,"@id":"lstrcmpiW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767827,"/size":12,"@id":"memmove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767843,"/size":12,"@id":"memmove"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675792,"/size":16,"@id":"sqlite3_str_vappendf"}

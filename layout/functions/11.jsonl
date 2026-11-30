@@ -3,14 +3,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":65948,"/size":50,"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1445904,"/size":29,"@id":"ASN1BEREncZeroMultibyteString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715384,"/size":134,"@id":"AddDependencyToProcessPackageGraph_IsBetterMatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1201408,"/size":528,"@id":"AppXGetApplicationData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1201424,"/size":528,"@id":"AppXGetApplicationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583712,"/size":7,"@id":"CMP_Register_Notification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":651584,"/size":7,"@id":"CM_Get_DevNode_Registry_Property_ExW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1374848,"/size":32,"@id":"ClusterGroupControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618208,"/size":16,"@id":"CopyPropVariant"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576320,"/size":16,"@id":"CreateFileDowngrade_Win7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1384064,"/size":29,"@id":"CryptDecryptMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1355232,"/size":29,"@id":"CryptImportKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1355248,"/size":29,"@id":"CryptImportKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1370928,"/size":39,"@id":"DbgPrintf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673008,"/size":4,"@id":"DefDriverProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484144,"/size":288,"@id":"DeriveCapabilitySidsFromName"}
@@ -20,7 +20,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":633680,"/size":7,"@id":"DsWriteAccountSpnW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1403376,"/size":17,"@id":"DsrFreeDiscoveryMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1407936,"/size":7,"@id":"DusmQueryCost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1342980,"/size":316,"@id":"EnumStateSetLimits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1342996,"/size":316,"@id":"EnumStateSetLimits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1523344,"/size":29,"@id":"FtpRenameFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1498448,"/size":29,"@id":"GetAsyncKeyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612912,"/size":7,"@id":"GetIpForwardTable"}
@@ -44,7 +44,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":630752,"/size":7,"@id":"SampNetlogonPing"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1476000,"/size":16,"@id":"ScaleAndMapRelativeRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1484848,"/size":48,"@id":"SpInfEnumInfSections"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1299712,"/size":80,"@id":"TerminateEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1299728,"/size":80,"@id":"TerminateEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1464688,"/size":11,"@id":"VariantToStringArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680368,"/size":7,"@id":"WMValidateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1449104,"/size":16,"@id":"__AddMachineCertToLicenseStore"}

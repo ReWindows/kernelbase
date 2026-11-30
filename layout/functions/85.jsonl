@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":60044,"/size":68,"@id":"??$Allocate@G@ARI@@YAPEAG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":736100,"/size":32,"@id":"??1?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1151296,"/size":76,"@id":"??1FileTypeAssociation_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1151312,"/size":76,"@id":"??1FileTypeAssociation_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336020,"/size":60,"@id":"??1TipRegistryAggregateResultsStorage@details@tip@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1277488,"/size":56,"@id":"??_ETestInProductionTelemetry@details@tip@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1277504,"/size":56,"@id":"??_ETestInProductionTelemetry@details@tip@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576480,"/size":7,"@id":"?CloseFidoAuthenticationSession@@YAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1135416,"/size":312,"@id":"?ResetStructuredStateLocality@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1135432,"/size":312,"@id":"?ResetStructuredStateLocality@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397504,"/size":272,"@id":"AccessCheckAndAuditAlarmW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1285440,"/size":96,"@id":"AddResourceAttributeAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1285536,"/size":64,"@id":"AddScopedPolicyIDAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1285456,"/size":96,"@id":"AddResourceAttributeAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1285552,"/size":64,"@id":"AddScopedPolicyIDAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419460,"/size":36,"@id":"BasepValidateExtendedFlagsAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583264,"/size":16,"@id":"CCGInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614752,"/size":4,"@id":"CPlApplet"}
@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":596368,"/size":4,"@id":"CertAutoRemove"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1436064,"/size":15,"@id":"CoInternetFeatureValueInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453056,"/size":128,"@id":"CreateProcessAsUserW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1268624,"/size":32,"@id":"DefaultHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1268640,"/size":32,"@id":"DefaultHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589904,"/size":7,"@id":"Dhcpv6RequestParams"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590352,"/size":7,"@id":"DnsCheckNrptRuleIntegrity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593472,"/size":7,"@id":"Dot3QueryAutoConfigParameter"}
@@ -24,19 +24,19 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1522960,"/size":29,"@id":"FtpGetFileSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117376,"/size":484,"@id":"GetCurrentPackageInfo3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517632,"/size":212,"@id":"GetProcAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1118608,"/size":144,"@id":"GetStateContainerDepth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1118624,"/size":144,"@id":"GetStateContainerDepth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605936,"/size":16,"@id":"HlinkCreateFromMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1524768,"/size":29,"@id":"HttpSendRequestExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638240,"/size":16,"@id":"IsActiveAutoTriggerConnection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1513488,"/size":7,"@id":"IsAppContainerProfilePresentInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596096,"/size":4,"@id":"IsHVSITrustedABI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392744,"/size":308,"@id":"KIsUnlockSettingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769904,"/size":32,"@id":"LocalFree$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769920,"/size":32,"@id":"LocalFree$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577632,"/size":7,"@id":"LsaQuerySecurityObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617568,"/size":16,"@id":"MFCreateAudioRenderer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1411904,"/size":32,"@id":"MFCreateVideoSampleAllocator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620160,"/size":16,"@id":"MFInitMediaTypeFromMFVideoFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1359792,"/size":29,"@id":"MakeSelfRelativeSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1359808,"/size":29,"@id":"MakeSelfRelativeSD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704348,"/size":52,"@id":"McGenEventRegister_EtwEventRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602416,"/size":7,"@id":"MprAdminMarkServerOffline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":623280,"/size":7,"@id":"MprConfigInterfaceTransportEnum"}
@@ -48,10 +48,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":332288,"/size":64,"@id":"PathIsURLA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637712,"/size":4,"@id":"PropVariantToInt32WithDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586480,"/size":6,"@id":"PropertySheetW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1106464,"/size":464,"@id":"RegSaveKeyExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1119600,"/size":240,"@id":"RegisterStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1106480,"/size":464,"@id":"RegSaveKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1119616,"/size":240,"@id":"RegisterStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1482096,"/size":57,"@id":"SHRegGetValueW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1091952,"/size":144,"@id":"SHRegSetUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1091968,"/size":144,"@id":"SHRegSetUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1483936,"/size":7,"@id":"SLGetPolicyInformationDWORD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647488,"/size":7,"@id":"SamIGetUserLogonInformation2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662784,"/size":7,"@id":"ScriptPlace"}
@@ -66,4 +66,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1518176,"/size":15,"@id":"WerUIShowUpsell"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72208,"/size":172,"@id":"WriteStateContainerValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":623536,"/size":7,"@id":"acmDriverEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1212384,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0be3b18deac37a70a078f81157ec4985> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1212400,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0be3b18deac37a70a078f81157ec4985> >::NotifyFailure"}
