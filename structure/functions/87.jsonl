@@ -6,6 +6,7 @@
 {"@id":"?GetUserKey@StateChangeNotification@@CAJPEBG_NPEAPEAUHKEY__@@@Z","symbol_ids":["?GetUserKey@StateChangeNotification@@CAJPEBG_NPEAPEAUHKEY__@@@Z","StateChangeNotification::GetUserKey"]}
 {"@id":"?LookupMoniker@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupMoniker@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","AppContainerRegistration::LookupMoniker"]}
 {"@id":"?Open@AppUriHandler_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?Open@AppUriHandler_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"]}
+{"@id":"?String@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NPEBDI_N@Z","symbol_ids":["?String@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NPEBDI_N@Z"]}
 {"@id":"?Tpm2ReadWindowsNvBit@@YAJW4Tpm2WindowsNvBit@@PEAH@Z","symbol_ids":["?Tpm2ReadWindowsNvBit@@YAJW4Tpm2WindowsNvBit@@PEAH@Z"]}
 {"@id":"?TpmRetrieveEkCertificateURL@@YAJPEAGIPEAI_N@Z","symbol_ids":["?TpmRetrieveEkCertificateURL@@YAJPEAGIPEAI_N@Z"]}
 {"@id":"?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SAJPEBGKPEAPEAGPEAIPEAK12@Z","symbol_ids":["?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SAJPEBGKPEAPEAGPEAIPEAK12@Z","SettingValidator::ValidateSettingPathAndSplitInContainerPathAndValueName"]}

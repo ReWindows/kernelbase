@@ -3,6 +3,7 @@
 {"@id":"?IsPackageUserStatusInStateRepository@Internal@ARI@@YA_NXZ","symbol_ids":["?IsPackageUserStatusInStateRepository@Internal@ARI@@YA_NXZ"]}
 {"@id":"?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z"]}
 {"@id":"?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z","symbol_ids":["?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z","Common::StringBuffer::SetValue"]}
+{"@id":"?WriteBool@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_N@Z","symbol_ids":["?WriteBool@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_N@Z"]}
 {"@id":"?save@TipRegistryAggregateResultsStorage@details@tip@@QEAA_NXZ","symbol_ids":["?save@TipRegistryAggregateResultsStorage@details@tip@@QEAA_NXZ"]}
 {"@id":"AddPackageDependency","symbol_ids":["AddPackageDependency"]}
 {"@id":"BCryptGetFipsAlgorithmMode","symbol_ids":["BCryptGetFipsAlgorithmMode","SamISameSite","SeciIsProtectedUser"]}

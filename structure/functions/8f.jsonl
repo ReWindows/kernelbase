@@ -5,6 +5,7 @@
 {"@id":"?GetPublisherRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetPublisherRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","StateSpace::GetPublisherRootPath"]}
 {"@id":"?KerbClientPackApReply@@YAJPEAUKERB_AP_REPLY@@PEAUKERB_ENCRYPTED_AP_REPLY@@PEAU_KERB_ENCRYPTION_KEY@@PEAPEAEPEAK@Z","symbol_ids":["?KerbClientPackApReply@@YAJPEAUKERB_AP_REPLY@@PEAUKERB_ENCRYPTED_AP_REPLY@@PEAU_KERB_ENCRYPTION_KEY@@PEAPEAEPEAK@Z"]}
 {"@id":"?NcaGetEvidenceCollectorResult@@YAKPEAXW4NCA_EVCOLLECTOR_@@KKPEAH@Z","symbol_ids":["?NcaGetEvidenceCollectorResult@@YAKPEAXW4NCA_EVCOLLECTOR_@@KKPEAH@Z"]}
+{"@id":"?NormalizedBoundaries@DiyFp@internal@rapidjson@@QEBAXPEAU123@0@Z","symbol_ids":["?NormalizedBoundaries@DiyFp@internal@rapidjson@@QEBAXPEAU123@0@Z"]}
 {"@id":"?ReadPolicy@@YAJW4tagUpdatePolicy@@PEAPEAUtagUpdatePolicyValue_V1@@@Z","symbol_ids":["?ReadPolicy@@YAJW4tagUpdatePolicy@@PEAPEAUtagUpdatePolicyValue_V1@@@Z"]}
 {"@id":"AddUpgradePackageToPreinstalledVolume","symbol_ids":["AddUpgradePackageToPreinstalledVolume"]}
 {"@id":"AssocIsDangerous","symbol_ids":["AssocIsDangerous"]}

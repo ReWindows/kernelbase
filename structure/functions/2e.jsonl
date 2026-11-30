@@ -1,4 +1,5 @@
 {"@id":"??$ReportFailure_Win32@$00@details@wil@@YAJPEAXIPEBD110K@Z","symbol_ids":["??$ReportFailure_Win32@$00@details@wil@@YAJPEAXIPEBD110K@Z"]}
+{"@id":"??$ReportTestResult@$04$01@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$01@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??1?$unique_ptr@VTransientContext@PackageDependency@ARI@@U?$default_delete@VTransientContext@PackageDependency@ARI@@@wistd@@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@VTransientContext@PackageDependency@ARI@@U?$default_delete@VTransientContext@PackageDependency@ARI@@@wistd@@@wistd@@QEAA@XZ"]}
 {"@id":"?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z","symbol_ids":["?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"]}
 {"@id":"?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"]}

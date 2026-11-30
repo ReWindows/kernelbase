@@ -7,6 +7,7 @@
 {"@id":"?Return_Win32Msg@in1diag3@details@wil@@YAJPEAXIPEBDK1ZZ","symbol_ids":["?Return_Win32Msg@in1diag3@details@wil@@YAJPEAXIPEBDK1ZZ"]}
 {"@id":"?WerpHeapFree@@YA_NPEAUWER_HEAP_MAIN_HEADER@@PEAX@Z","symbol_ids":["?WerpHeapFree@@YA_NPEAUWER_HEAP_MAIN_HEADER@@PEAX@Z","WerpHeapFree"]}
 {"@id":"?feclient_EfsClientDecryptFile@@YAKPEBGK@Z","symbol_ids":["?feclient_EfsClientDecryptFile@@YAKPEBGK@Z","RecordApplicationEligibilityForPrelaunch","TraceRegisterExW","UrlCacheContainerSetEntryMaximumAge"]}
+{"@id":"?tson_to_json@tson@@YAJPEBDAEAVjson_write_buffer@1@@Z","symbol_ids":["?tson_to_json@tson@@YAJPEBDAEAVjson_write_buffer@1@@Z"]}
 {"@id":"AllocatePredefinedHandleUnit","symbol_ids":["AllocatePredefinedHandleUnit"]}
 {"@id":"CAEnumCertTypesForCAEx","symbol_ids":["CAEnumCertTypesForCAEx","WcLaunchApplicationContainer"]}
 {"@id":"CfEnumAppPolicy","symbol_ids":["CfEnumAppPolicy"]}

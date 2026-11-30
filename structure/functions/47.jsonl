@@ -45,6 +45,7 @@
 {"@id":"SetLocaleInfoHelper","symbol_ids":["SetLocaleInfoHelper"]}
 {"@id":"SetWindowPos","symbol_ids":["SetWindowPos"]}
 {"@id":"SetupInstallFromInfSectionA","symbol_ids":["SetupInstallFromInfSectionA"]}
+{"@id":"ShellRegisterHotKey","symbol_ids":["ShellRegisterHotKey"]}
 {"@id":"VarCyFromStr","symbol_ids":["VarCyFromStr"]}
 {"@id":"VerLanguageNameW","symbol_ids":["VerLanguageNameW"]}
 {"@id":"WSAStringToAddressA","symbol_ids":["WSAStringToAddressA"]}

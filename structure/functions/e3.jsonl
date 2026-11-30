@@ -32,6 +32,7 @@
 {"@id":"Feature_PackagedCreateProcess__private_IsEnabledPreCheck","symbol_ids":["Feature_PackagedCreateProcess__private_IsEnabledPreCheck"]}
 {"@id":"FindNextUrlCacheGroup","symbol_ids":["FindNextUrlCacheGroup"]}
 {"@id":"FreeInstallFeaturesResult","symbol_ids":["FreeInstallFeaturesResult"]}
+{"@id":"FwStringPrefixConcat","symbol_ids":["FwStringPrefixConcat"]}
 {"@id":"GetFileVersionInfoSizeA","symbol_ids":["GetFileVersionInfoSizeA"]}
 {"@id":"GetPropA","symbol_ids":["GetPropA"]}
 {"@id":"HTTP2TestHook","symbol_ids":["HTTP2TestHook"]}

@@ -1,4 +1,5 @@
 {"@id":"<lambda_bbcd6e5d4e18732fca3cccff515bf568>::operator()","symbol_ids":["<lambda_bbcd6e5d4e18732fca3cccff515bf568>::operator()"]}
+{"@id":"??$parse_type@N@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@N@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
 {"@id":"??1AppxIntegrityCheck@ProcessCreationTraceProvider@@QEAA@XZ","symbol_ids":["??1AppxIntegrityCheck@ProcessCreationTraceProvider@@QEAA@XZ","ProcessCreationTraceProvider::AppxIntegrityCheck::~AppxIntegrityCheck"]}
 {"@id":"??4StoredTestData@details@tip@@QEAAAEAU012@$$QEAU012@@Z","symbol_ids":["??4StoredTestData@details@tip@@QEAAAEAU012@$$QEAU012@@Z"]}
 {"@id":"?CDPCreateAccountInternalForUser@@YAJPEBDG_KPEAPEAPEAX@Z","symbol_ids":["?CDPCreateAccountInternalForUser@@YAJPEBDG_KPEAPEAPEAX@Z"]}

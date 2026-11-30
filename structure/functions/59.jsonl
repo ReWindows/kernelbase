@@ -5,6 +5,7 @@
 {"@id":"?PAL_BluetoothEnableDiscovery@Nfp@@YAHPEAXH@Z","symbol_ids":["?PAL_BluetoothEnableDiscovery@Nfp@@YAHPEAXH@Z","GetThemeSysBool","GetThemeSysSize","RegisterGPNotificationInternal"]}
 {"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","symbol_ids":["?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","StateContainer::ReadSetting"]}
 {"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_RTL_SRWLOCK@@@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_RTL_SRWLOCK@@@Z"]}
+{"@id":"?top@?$stack@W4node_type@json_writer@details@tson@@@details@tson@@QEAAAEAW4node_type@json_writer@23@XZ","symbol_ids":["?top@?$stack@W4node_type@json_writer@details@tson@@@details@tson@@QEAAAEAW4node_type@json_writer@23@XZ"]}
 {"@id":"ASN1_CloseModule","symbol_ids":["ASN1_CloseModule"]}
 {"@id":"CM_Request_Eject_PC#1","symbol_ids":["CM_Request_Eject_PC"]}
 {"@id":"ConvertNtStatusToHResult","symbol_ids":["ConvertNtStatusToHResult","DefaultMakeHresultFromJetError","FwNtStatusToHResult","MapWin32ErrorToSTG","NgcUpdateCertEnrollStatistics","NgcUpdateStatistics"]}
