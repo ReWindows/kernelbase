@@ -3,6 +3,7 @@
 {"@id":"?MergeCapabilityArrays@ReservedForLocalUse@@YAJPEAPEAXK0KPEAPEAPEAXPEAK@Z","symbol_ids":["?MergeCapabilityArrays@ReservedForLocalUse@@YAJPEAPEAXK0KPEAPEAPEAXPEAK@Z"]}
 {"@id":"?SbFilterProcedure_GetFileVersion@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_GetFileVersion@@YAPEAXPEAX@Z"]}
 {"@id":"?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z","symbol_ids":["?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z"]}
+{"@id":"?reserve@?$vector_nothrow@PEAUTestData@details@tip@@@tip@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@PEAUTestData@details@tip@@@tip@@QEAA_N_K@Z"]}
 {"@id":"BasepAllocateActivationContextActivationBlock","symbol_ids":["BasepAllocateActivationContextActivationBlock"]}
 {"@id":"BasepCreateLowBoxSymbolicLinks","symbol_ids":["BasepCreateLowBoxSymbolicLinks"]}
 {"@id":"FastMimeGetFileExtension","symbol_ids":["FastMimeGetFileExtension"]}

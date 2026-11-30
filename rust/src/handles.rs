@@ -350,6 +350,9 @@ pub struct tip_details_ExpiredTestContext { _opaque: [u8; 0] }
 pub struct tip_details_PersistedRegistryKeyPath { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct tip_details_ProcessTestData { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tip_details_ProcessTestManager { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -395,6 +398,12 @@ pub struct tip_details_abi_allocator_unsigned_int { _opaque: [u8; 0] }
 pub struct tip_details_abi_allocator_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct tip_vector_nothrow_struct_tip__details__AggregateReport { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_vector_nothrow_struct_tip__details__TestData { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tson { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -411,6 +420,9 @@ pub struct tson_details_stack_enum_tson__details__json_writer__node_type { _opaq
 
 #[repr(C)]
 pub struct tson_json_write_buffer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_output_archive { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tson_read_buffer { _opaque: [u8; 0] }

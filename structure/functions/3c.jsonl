@@ -1,5 +1,6 @@
 {"@id":"??0TestExpirationTimer@details@tip@@QEAA@P6A_NI@ZI@Z","symbol_ids":["??0TestExpirationTimer@details@tip@@QEAA@P6A_NI@ZI@Z"]}
 {"@id":"?FindDosPath@@YAPEBGPEBG@Z","symbol_ids":["?FindDosPath@@YAPEBGPEBG@Z","FindDosPath"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z","ARI::Internal::GetSystemMetadataPathForPackage"]}
 {"@id":"AcmMatchPluginExecute","symbol_ids":["AcmMatchPluginExecute"]}
 {"@id":"BasepCopyAlternateDataStreams$fin$0","symbol_ids":["BasepCopyAlternateDataStreams$fin$0"]}
