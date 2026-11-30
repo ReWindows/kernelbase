@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":65556,"/size":59,"@id":"?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680352,"/size":32,"@id":"EnumSystemCodePagesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524732,"/size":42,"@id":"GetTempPathW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848624,"/size":19,"@id":"PSStrFormatByteSizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848528,"/size":19,"@id":"PSStrFormatByteSizeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516560,"/size":9,"@id":"PathBuildRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717984,"/size":48,"@id":"ReadConsoleOutputCharacterA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735376,"/size":16,"@id":"RegKrnSetTermsrvRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718112,"/size":48,"@id":"ReadConsoleOutputCharacterA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735504,"/size":16,"@id":"RegKrnSetTermsrvRegistryExtensionFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166848,"/size":78,"@id":"StringCopyWorkerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428848,"/size":80,"@id":"__dllonexit3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512032,"/size":32,"@id":"__imp_load_BasepIsProcessAllowed"}

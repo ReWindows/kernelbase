@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347556,"/size":110,"@id":"?BreakLogon@@YAXPEAGPEAU_LOGON@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845984,"/size":48,"@id":"FmsToggleOnDesignAxis"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740512,"/size":128,"@id":"GetDeviceDriverFileNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845152,"/size":32,"@id":"GetScaleFactor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846048,"/size":48,"@id":"FmsToggleOnDesignAxis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740640,"/size":128,"@id":"GetDeviceDriverFileNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845232,"/size":32,"@id":"GetScaleFactor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426736,"/size":288,"@id":"GetUserGeoID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375776,"/size":80,"@id":"GetWriteWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515152,"/size":6,"@id":"HidP_GetUsages"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":158480,"/size":350,"@id":"NlsCheckStaleCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14176,"/size":80,"@id":"NormalizeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346960,"/size":92,"@id":"PathIsUNCW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731424,"/size":80,"@id":"PathRemoveBackslashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731552,"/size":80,"@id":"PathRemoveBackslashA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695876,"/size":1568,"@id":"ValidateLocaleFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175096,"/size":356,"@id":"Wow64NtCreateKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501616,"/size":32,"@id":"__imp_load_BaseRegSaveKeyEx"}
