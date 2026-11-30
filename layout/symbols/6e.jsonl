@@ -32,7 +32,7 @@
 {"/rva":2130936,"/size":0,"/vaddr":6444581880,"@id":"??_C@_0BH@DENHCBMC@ObjectStublessClient10?$AA@"}
 {"/rva":2141776,"/size":0,"/vaddr":6444592720,"@id":"??_C@_0BH@FHLAAFPN@PeerGraphSearchRecords?$AA@"}
 {"/rva":2294128,"/size":0,"/vaddr":6444745072,"@id":"??_C@_0BH@OPDOCNNK@GetEventLogInformation?$AA@"}
-{"/rva":2301448,"/size":0,"/vaddr":6444752392,"@id":"??_C@_0BI@HLKIKGML@WHvSetPartitionProperty?$AA@"}
+{"/rva":2301344,"/size":0,"/vaddr":6444752288,"@id":"??_C@_0BI@HLKIKGML@WHvSetPartitionProperty?$AA@"}
 {"/rva":2083000,"/size":0,"/vaddr":6444533944,"@id":"??_C@_0BI@ICICOKAH@ConvertLengthToIpv4Mask?$AA@"}
 {"/rva":2064768,"/size":0,"/vaddr":6444515712,"@id":"??_C@_0BI@IHCGEOGP@FaxEnableRoutingMethodA?$AA@"}
 {"/rva":2154448,"/size":0,"/vaddr":6444605392,"@id":"??_C@_0BJ@JCAHFLBA@PSGetItemPropertyHandler?$AA@"}

@@ -38,7 +38,7 @@
 {"/rva":2183648,"/size":0,"/vaddr":6444634592,"@id":"??_C@_0BI@GANMJJCF@IsDestinationReachableA?$AA@"}
 {"/rva":1985160,"/size":0,"/vaddr":6444436104,"@id":"??_C@_0BJ@ELGBEJAJ@FreeApplicabilityContext?$AA@"}
 {"/rva":1862168,"/size":0,"/vaddr":6444313112,"@id":"??_C@_0BJ@OBFKBNIB@MrtGetBuildConfiguration?$AA@"}
-{"/rva":2301240,"/size":0,"/vaddr":6444752184,"@id":"??_C@_0BK@OJPAHFIN@WHvCreateVirtualProcessor?$AA@"}
+{"/rva":2301152,"/size":0,"/vaddr":6444752096,"@id":"??_C@_0BK@OJPAHFIN@WHvCreateVirtualProcessor?$AA@"}
 {"/rva":2157088,"/size":0,"/vaddr":6444608032,"@id":"??_C@_0BK@PCANKDGB@PAL_AllowNetworkInterface?$AA@"}
 {"/rva":2250672,"/size":0,"/vaddr":6444701616,"@id":"??_C@_0BK@PNILOOFB@PrivacySetZonePreferenceW?$AA@"}
 {"/rva":1982440,"/size":0,"/vaddr":6444433384,"@id":"??_C@_0BL@BHMDNFJN@ReleaseAppCategoryInfoList?$AA@"}

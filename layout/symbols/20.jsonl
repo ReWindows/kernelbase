@@ -49,7 +49,7 @@
 {"/rva":1761216,"/size":0,"/vaddr":6444212160,"@id":"??_C@_0CA@IKJDJENN@InternalGetWindowPropInterface2?$AA@"}
 {"/rva":1760176,"/size":0,"/vaddr":6444211120,"@id":"??_C@_0CA@JAFEMMIG@InternalIrotGetTimeOfLastChange?$AA@"}
 {"/rva":1840912,"/size":0,"/vaddr":6444291856,"@id":"??_C@_0CA@JFIFCBAP@NtGdiCreatePatternBrushInternal?$AA@"}
-{"/rva":2300840,"/size":0,"/vaddr":6444751784,"@id":"??_C@_0CB@HJELLJJG@AntiTheftUnprotectDeviceFromOOBE@"}
+{"/rva":2300896,"/size":0,"/vaddr":6444751840,"@id":"??_C@_0CB@HJELLJJG@AntiTheftUnprotectDeviceFromOOBE@"}
 {"/rva":2332128,"/size":0,"/vaddr":6444783072,"@id":"??_C@_0CB@NBDCFMGO@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5args?6@"}
 {"/rva":2209640,"/size":0,"/vaddr":6444660584,"@id":"??_C@_0CC@LDJEPCK@UiaGetReservedMixedAttributeValu@"}
 {"/rva":2258712,"/size":0,"/vaddr":6444709656,"@id":"??_C@_0CD@FKIKIMPL@NsiRpcDeregisterChangeNotificati@"}

@@ -12,7 +12,7 @@
 {"/rva":1870008,"/size":0,"/vaddr":6444320952,"@id":"??_C@_0BD@GPEANHJB@InjectPointerInput?$AA@"}
 {"/rva":2062528,"/size":0,"/vaddr":6444513472,"@id":"??_C@_0BD@KFBBAFFO@FaxSendDocumentExA?$AA@"}
 {"/rva":1845704,"/size":0,"/vaddr":6444296648,"@id":"??_C@_0BD@NNHCLBFK@NtGdiGetMiterLimit?$AA@"}
-{"/rva":2301216,"/size":0,"/vaddr":6444752160,"@id":"??_C@_0BD@PCELJNOP@WHvCreatePartition?$AA@"}
+{"/rva":2301128,"/size":0,"/vaddr":6444752072,"@id":"??_C@_0BD@PCELJNOP@WHvCreatePartition?$AA@"}
 {"/rva":2274168,"/size":0,"/vaddr":6444725112,"@id":"??_C@_0BE@BFLHNCHJ@NetWkstaUserGetInfo?$AA@"}
 {"/rva":1780960,"/size":0,"/vaddr":6444231904,"@id":"??_C@_0BE@ILNEDMHP@D3DKMTSubmitCommand?$AA@"}
 {"/rva":1899320,"/size":0,"/vaddr":6444350264,"@id":"??_C@_0BF@MIDNNNGK@XblaAllowTestMethods?$AA@"}

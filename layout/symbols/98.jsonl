@@ -36,7 +36,7 @@
 {"/rva":2171336,"/size":0,"/vaddr":6444622280,"@id":"??_C@_0BJ@HPIFPNLM@SamRemoveMemberFromAlias?$AA@"}
 {"/rva":1865928,"/size":0,"/vaddr":6444316872,"@id":"??_C@_0BJ@JKEIAPDA@CheckUSBClearOfflineMode?$AA@"}
 {"/rva":2167376,"/size":0,"/vaddr":6444618320,"@id":"??_C@_0BK@CFBMKEFA@NdrCStdStubBuffer_Release?$AA@"}
-{"/rva":2301064,"/size":0,"/vaddr":6444752008,"@id":"??_C@_0BK@ILJGHCCB@WHvEmulatorCreateEmulator?$AA@"}
+{"/rva":2301000,"/size":0,"/vaddr":6444751944,"@id":"??_C@_0BK@ILJGHCCB@WHvEmulatorCreateEmulator?$AA@"}
 {"/rva":1990552,"/size":0,"/vaddr":6444441496,"@id":"??_C@_0BK@PFOCIDB@Bcp47GetSubtagMapInternal?$AA@"}
 {"/rva":2239088,"/size":0,"/vaddr":6444690032,"@id":"??_C@_0BK@PKLIECHI@WsGetServiceProxyProperty?$AA@"}
 {"/rva":2092896,"/size":0,"/vaddr":6444543840,"@id":"??_C@_0BL@CNANGLM@MFCreateWMVEncoderActivate?$AA@"}

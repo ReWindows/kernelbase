@@ -58,7 +58,7 @@
 {"/rva":2265936,"/size":0,"/vaddr":6444716880,"@id":"??_C@_0BP@CAHGJOLH@sqlite3_create_window_function?$AA@"}
 {"/rva":2086560,"/size":0,"/vaddr":6444537504,"@id":"??_C@_0BP@GGEJMFEM@NlBindingRemoveServerFromCache?$AA@"}
 {"/rva":1769936,"/size":0,"/vaddr":6444220880,"@id":"??_C@_0BP@HAJKJHAM@RtlDeleteGrowableFunctionTable?$AA@"}
-{"/rva":2301272,"/size":0,"/vaddr":6444752216,"@id":"??_C@_0CA@CGFBBOCL@WHvGetVirtualProcessorRegisters?$AA@"}
+{"/rva":2301368,"/size":0,"/vaddr":6444752312,"@id":"??_C@_0CA@CGFBBOCL@WHvGetVirtualProcessorRegisters?$AA@"}
 {"/rva":2096664,"/size":0,"/vaddr":6444547608,"@id":"??_C@_0CA@GPDEFIAH@MFInitMediaTypeFromWaveFormatEx?$AA@"}
 {"/rva":1877264,"/size":0,"/vaddr":6444328208,"@id":"??_C@_0CB@BCNHFMJL@IsLanguageOverlayBlockedByPolicy@"}
 {"/rva":1749232,"/size":0,"/vaddr":6444200176,"@id":"??_C@_0CB@LLEOEBBM@GetPackageTargetPlatformProperty@"}
