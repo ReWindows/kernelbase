@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1996281490U || rva >= image_size) return nullptr;
+if (live_timestamp != 194675786U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "d5e1827d56ece5773d83a66f28956728acd38bc1a8bc27d53e66c749b80f7cdf"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "64da07cf15920d51f265d6465b8a352837da61dcf872ece85a6624aa5a252593"; }
 
 // RVA 0x1118; ?_HashData@@YAXPEBEKPEAEK@Z; PDB internal.
 inline void global__HashData(const void* p0, std::uint32_t p1, void* p2, std::uint32_t p3) {
@@ -5834,6 +5834,13 @@ inline void Internal_EtwUpdatePackageStatusForUserError(void* self, const void* 
 
 // RVA 0x8D320; ?TpmEnableAutoProvisioning@@YAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_TpmEnableAutoProvisioning() {
+    using Fn = std::int32_t (*)();
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8D320U)));
+    return target();
+}
+
+// RVA 0x8D320; ?TpmEnrollWindowsAikCertificate@@YAJXZ; PDB internal.
+[[nodiscard]] inline std::int32_t global_TpmEnrollWindowsAikCertificate() {
     using Fn = std::int32_t (*)();
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8D320U)));
     return target();
