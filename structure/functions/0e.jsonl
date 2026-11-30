@@ -5,7 +5,6 @@
 {"@id":"?GetActiveXCompatFlags@@YAJPEAUIUri@@PEAHPEAU_GUID@@1@Z","symbol_ids":["?GetActiveXCompatFlags@@YAJPEAUIUri@@PEAHPEAU_GUID@@1@Z"]}
 {"@id":"?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ","symbol_ids":["?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ"]}
 {"@id":"?LastLiveSegment@@YAPEAGPEAGKH@Z","symbol_ids":["?LastLiveSegment@@YAPEAGPEAGKH@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_EnsureCorrectInboxAppVersionIsRegistered@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_EnsureCorrectInboxAppVersionIsRegistered@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AuthzUnregisterSecurityEventSource","symbol_ids":["AuthzUnregisterSecurityEventSource"]}
 {"@id":"BCryptCloseAlgorithmProvider","symbol_ids":["BCryptCloseAlgorithmProvider","BCryptFinalizeKeyPair","HamSessionStateLogoffSession","LsaOfflineSetSystemAccessAccount","SamRemoveMemberFromGroup","SslChangeNotify","WfpRIOIndicateActivityThreshold"]}
 {"@id":"BCryptConfigureContextFunction","symbol_ids":["BCryptConfigureContextFunction"]}

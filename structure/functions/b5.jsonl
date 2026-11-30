@@ -52,7 +52,6 @@
 {"@id":"RtlStringCchCatNW","symbol_ids":["RtlStringCchCatNW"]}
 {"@id":"SHApplyPropertiesToItem","symbol_ids":["SHApplyPropertiesToItem"]}
 {"@id":"SecpTranslateNameEx","symbol_ids":["SecpTranslateNameEx"]}
-{"@id":"SetCity","symbol_ids":["SetCity","SetCountryName","SetPostalCode","SetState","SetStreet"]}
 {"@id":"SetConvertStg","symbol_ids":["SetConvertStg"]}
 {"@id":"StgOpenAsyncDocfileOnIFillLockBytes","symbol_ids":["StgOpenAsyncDocfileOnIFillLockBytes"]}
 {"@id":"StrCmpNICA","symbol_ids":["StrCmpNICA"]}

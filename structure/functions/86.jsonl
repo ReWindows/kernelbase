@@ -4,7 +4,6 @@
 {"@id":"??$StringContains@PEBG@ReservedForLocalUse@@YA_NPEBG0@Z","symbol_ids":["??$StringContains@PEBG@ReservedForLocalUse@@YA_NPEBG0@Z"]}
 {"@id":"?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z","symbol_ids":["?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z"]}
 {"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","symbol_ids":["?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","AppXMiniRepository::Open"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_EnsureCorrectInboxAppVersionIsRegistered@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_EnsureCorrectInboxAppVersionIsRegistered@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"BadMemoryWnfCallback","symbol_ids":["BadMemoryWnfCallback"]}
 {"@id":"CAAccessCheck","symbol_ids":["CAAccessCheck","CACertTypeAccessCheck","CACertTypeSetSecurity","FwCopyLUID","PeerGroupResumePasswordAuthentication","RIL_DrainModemLogs","RIL_EnumerateSlots","RIL_GetAllEmergencyNumbers","RIL_GetEquipmentState","RIL_GetExecutorFocus","RIL_GetRFState","RIL_GetRadioConfiguration","RIL_GetUiccToolkitProfile","RIL_StartModemLogs","RIL_StopModemLogs","WcLaunchContainer"]}
 {"@id":"CM_Get_Resource_Conflict_Count","symbol_ids":["CM_Get_Resource_Conflict_Count"]}

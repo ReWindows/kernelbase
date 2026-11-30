@@ -53,7 +53,6 @@
 {"@id":"NgcAddBioProtector","symbol_ids":["NgcAddBioProtector"]}
 {"@id":"OpenJapaneseErasKey","symbol_ids":["OpenJapaneseErasKey"]}
 {"@id":"PathFindExtensionA#1","symbol_ids":["PathFindExtensionA"]}
-{"@id":"PathMakeSystemFolderW","symbol_ids":["PathMakeSystemFolderW"]}
 {"@id":"RegOverridePredefKey","symbol_ids":["RegOverridePredefKey"]}
 {"@id":"RegSaveKeyW","symbol_ids":["RegSaveKeyW"]}
 {"@id":"RegUserConfigQuery","symbol_ids":["RegUserConfigQuery"]}
