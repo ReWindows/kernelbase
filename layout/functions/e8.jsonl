@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":842840,"/size":278,"@id":"<lambda_005b23434ecc78b7a1babe0b05a4cb8f>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923520,"/size":224,"@id":"AllocateUserPhysicalPagesNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842568,"/size":278,"@id":"<lambda_005b23434ecc78b7a1babe0b05a4cb8f>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923216,"/size":224,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389904,"/size":544,"@id":"BasePrepareReasonContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359480,"/size":1208,"@id":"BasepCopyEncryptionIfNeeded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515936,"/size":6,"@id":"EaCreateAggregatedEvent"}
@@ -9,9 +9,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":261636,"/size":108,"@id":"GetSubKeyCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465104,"/size":128,"@id":"GetSystemDefaultLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461712,"/size":64,"@id":"IdnToAscii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564425,"/size":32,"@id":"LocalUnlock$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849992,"/size":242,"@id":"LogRuntimeCreatePackageFamilyRegistryError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":967136,"/size":17,"@id":"PSPropertyBag_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564153,"/size":32,"@id":"LocalUnlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849720,"/size":242,"@id":"LogRuntimeCreatePackageFamilyRegistryError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":966832,"/size":17,"@id":"PSPropertyBag_ReadStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508400,"/size":112,"@id":"PathCchStripPrefix"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711072,"/size":64,"@id":"RefreshPolicyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710800,"/size":64,"@id":"RefreshPolicyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540592,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}

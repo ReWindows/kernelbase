@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":861148,"/size":116,"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747960,"/size":72,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860876,"/size":116,"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747688,"/size":72,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479600,"/size":96,"@id":"AppPolicyGetThreadInitializationType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443664,"/size":288,"@id":"ConvertThreadToFiberEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441392,"/size":84,"@id":"DisablePredefinedHandleTableForIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543576,"/size":78,"@id":"IsQuirkIsEnabledForPackage3WorkerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":896004,"/size":184,"@id":"McTemplateU0qjzq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":895700,"/size":184,"@id":"McTemplateU0qjzq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514672,"/size":80,"@id":"PcwCreateQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132208,"/size":544,"@id":"RegEnumValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":969056,"/size":30,"@id":"SqmGetFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743552,"/size":48,"@id":"UrlCombineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968752,"/size":30,"@id":"SqmGetFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743280,"/size":48,"@id":"UrlCombineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542106,"/size":12,"@id":"__imp_load_BaseRegOpenKey"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":198984,"/size":124,"@id":"?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210480,"/size":501,"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":864208,"/size":144,"@id":"AppXLookupDisplayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":915792,"/size":256,"@id":"CveEventWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":965504,"/size":17,"@id":"GetBrowserElevationBrokerData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863936,"/size":144,"@id":"AppXLookupDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":915488,"/size":256,"@id":"CveEventWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":965200,"/size":17,"@id":"GetBrowserElevationBrokerData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490176,"/size":80,"@id":"NormalizeWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412624,"/size":96,"@id":"PathIsPrefixW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63288,"/size":216,"@id":"QueryRegDefaultSortingVersion"}

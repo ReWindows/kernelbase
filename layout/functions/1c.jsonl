@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":480088,"/size":41,"@id":"?GetAppModelPolicy@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115492,"/size":251,"@id":"?GetSettingInfo@StateAtom@@QEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334500,"/size":1300,"@id":"BasepBuildPackageSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925968,"/size":32,"@id":"BasepUnicodeStringToAnsiSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517600,"/size":10,"@id":"GUIDFromStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925664,"/size":32,"@id":"BasepUnicodeStringToAnsiSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517584,"/size":10,"@id":"GUIDFromStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482080,"/size":624,"@id":"GetTempFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523020,"/size":104,"@id":"PerfpCloseInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523692,"/size":404,"@id":"PerfpCreateInstance"}
