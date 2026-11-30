@@ -26,6 +26,7 @@
 {"@id":"EnumPrinterKeyW","symbol_ids":["EnumPrinterKeyW"]}
 {"@id":"EnumSystemLocalesA","symbol_ids":["EnumSystemLocalesA"]}
 {"@id":"FaxStartPrintJob2W","symbol_ids":["FaxStartPrintJob2W"]}
+{"@id":"Feature_Servicing_CopyFileChunkSparseHang_40362430__private_IsEnabled","symbol_ids":["Feature_Servicing_CopyFileChunkSparseHang_40362430__private_IsEnabled"]}
 {"@id":"FwAlloc","symbol_ids":["FwAlloc","FwBaseAlloc","myCoTaskMemAlloc","myNew"]}
 {"@id":"FwLookupAccountSid","symbol_ids":["FwLookupAccountSid","GetClaimDomainInfo"]}
 {"@id":"GdipGetTextureImage","symbol_ids":["GdipGetTextureImage"]}
