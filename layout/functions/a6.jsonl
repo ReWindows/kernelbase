@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":125900,"/size":62,"@id":"GetGlobalizationUserSettingsKind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507124,"/size":92,"@id":"IsGetEnterpriseActionForCopyPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717008,"/size":368,"@id":"NlsEventDataDescCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848400,"/size":15,"@id":"PSLookupPropertyHandlerCLSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848016,"/size":15,"@id":"PSLookupPropertyHandlerCLSID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238304,"/size":648,"@id":"PssWalkSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473216,"/size":32,"@id":"SetSecurityDescriptorRMControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510496,"/size":32,"@id":"__imp_load_BasepQueryAppCompat"}

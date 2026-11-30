@@ -4,14 +4,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":282416,"/size":1501,"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522463,"/size":211,"@id":"BasepCopyFileExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442016,"/size":96,"@id":"CheckTokenCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843632,"/size":32,"@id":"DrawGadgetTree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843664,"/size":32,"@id":"DrawGadgetTree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494848,"/size":376,"@id":"FindFirstFileExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23584,"/size":156,"@id":"GetAppDataFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63568,"/size":152,"@id":"GetDeviceDriverBaseNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51200,"/size":1104,"@id":"GetLongPathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508900,"/size":92,"@id":"IsCheckAppXPackageBreakawayPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448784,"/size":68,"@id":"PrefetchVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845840,"/size":22,"@id":"ShellEnableFriendlyUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845728,"/size":22,"@id":"ShellEnableFriendlyUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678000,"/size":720,"@id":"UrlFixupW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":840980,"/size":60,"@id":"Wow64pNtCreateKeyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":771436,"/size":45,"@id":"`anonymous namespace'::CleanupContextForChildProcess#1"}

@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":311536,"/size":480,"@id":"LocaleNameToLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458544,"/size":140,"@id":"MapChineseJapanese"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333728,"/size":224,"@id":"PathIsValidCharW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848224,"/size":14,"@id":"SHGetFolderPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848096,"/size":14,"@id":"SHGetFolderPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260048,"/size":16,"@id":"VerifyPackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509152,"/size":32,"@id":"__imp_load_LoadAppExecutionAliasInfo"}
