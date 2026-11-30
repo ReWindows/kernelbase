@@ -84,7 +84,7 @@
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"AddDirectXFeatureLevelToContext"}
 {"/procedure_size":6,"/rva":534960,"/size":6,"/vaddr":6442985904,"@id":"BCryptDuplicateHash"}
 {"/rva":279176,"/size":160,"/vaddr":6442730120,"@id":"BaseRegTranslateToUserClassKey"}
-{"/rva":2489520,"/size":0,"/vaddr":6444940464,"@id":"BasepAlreadyHadHardError"}
+{"/rva":2489488,"/size":0,"/vaddr":6444940432,"@id":"BasepAlreadyHadHardError"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"BiRtRegisterWorkItem"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"CertGetIntendedKeyUsage"}
 {"/procedure_size":3,"/rva":530864,"/size":3,"/vaddr":6442981808,"@id":"ChangeClipboardChain"}
@@ -219,7 +219,7 @@
 {"/rva":564928,"/size":0,"/vaddr":6443015872,"@id":"ext_ms_win_wwaext_module_l1_1_0_GetExtensionWebModuleFactory"}
 {"/rva":565344,"/size":0,"/vaddr":6443016288,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_Wwan2QueryDeviceServiceSupportedCommands"}
 {"/rva":565344,"/size":0,"/vaddr":6443016288,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanGetProfile"}
-{"/rva":2489516,"/size":0,"/vaddr":6444940460,"@id":"g_Win64Registry"}
+{"/rva":2489484,"/size":0,"/vaddr":6444940428,"@id":"g_Win64Registry"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"pSetupLoadIndirectString"}
 {"/rva":2477408,"/size":0,"/vaddr":6444928352,"@id":"pfnUnicodeStringToEightBitSize"}
 {"/rva":530864,"/size":0,"/vaddr":6442981808,"@id":"sqlite3_column_origin_name"}

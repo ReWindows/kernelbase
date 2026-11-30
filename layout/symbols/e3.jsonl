@@ -146,7 +146,7 @@
 {"/procedure_size":27,"/rva":977823,"/size":27,"/vaddr":6443428767,"@id":"WerpUnregisterDumpCollection$fin$0"}
 {"/rva":534736,"/size":0,"/vaddr":6442985680,"@id":"WlanExtractPsdIEDataList"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"ZoneCheckHostEx"}
-{"/rva":2483280,"/size":0,"/vaddr":6444934224,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkilxhmzkUdrmDCUlyquivUznwGEUkivxlnkOlyq@psswin32"}
+{"/rva":2483276,"/size":0,"/vaddr":6444934220,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkilxhmzkUdrmDCUlyquivUznwGEUkivxlnkOlyq@psswin32"}
 {"/rva":1689736,"/size":0,"/vaddr":6444140680,"@id":"__imp_RtlAddAce"}
 {"/rva":1688640,"/size":0,"/vaddr":6444139584,"@id":"__imp_RtlGetSystemPreferredUILanguages"}
 {"/rva":1689680,"/size":0,"/vaddr":6444140624,"@id":"__imp_RtlInitializeSRWLock"}

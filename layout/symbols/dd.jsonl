@@ -99,7 +99,7 @@
 {"/rva":55264,"/size":0,"/vaddr":6442506208,"@id":"?LoadContextForChildProcess@CreateProcessExtensions@ARI@@YAJPEAXPEBGPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/rva":259600,"/size":88,"/vaddr":6442710544,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
 {"/rva":2489624,"/size":0,"/vaddr":6444940568,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXXZEA"}
-{"/rva":2488608,"/size":0,"/vaddr":6444939552,"@id":"?lock@Logging@@0U_RTL_SRWLOCK@@A"}
+{"/rva":2488576,"/size":0,"/vaddr":6444939520,"@id":"?lock@Logging@@0U_RTL_SRWLOCK@@A"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"AutoPilotIsLocalProfileAvailable"}
 {"/rva":2482040,"/size":0,"/vaddr":6444932984,"@id":"BaseDllHandle"}
 {"/procedure_size":6,"/rva":534976,"/size":6,"/vaddr":6442985920,"@id":"CheckDeveloperLicense"}

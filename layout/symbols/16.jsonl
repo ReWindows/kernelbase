@@ -99,7 +99,7 @@
 {"/rva":17896,"/size":160,"/vaddr":6442468840,"@id":"?EtwLogEvent@Internal@ARI@@YAXAEBU_EVENT_DESCRIPTOR@@KPEAU_EVENT_DATA_DESCRIPTOR@@@Z"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"?FlushUrlmonZonesCache@@YAXXZ"}
 {"/rva":916428,"/size":56,"/vaddr":6443367372,"@id":"?StringEqualsIgnoreCase@ReservedForLocalUse@@YA_NPEBD_K01@Z"}
-{"/rva":2487716,"/size":0,"/vaddr":6444938660,"@id":"?g_dwUCFlags@@3KA"}
+{"/rva":2487684,"/size":0,"/vaddr":6444938628,"@id":"?g_dwUCFlags@@3KA"}
 {"/rva":2489888,"/size":0,"/vaddr":6444940832,"@id":"?g_wil_details_apiSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
 {"/rva":269536,"/size":160,"/vaddr":6442720480,"@id":"AppContainerLookupDisplayNameMrtReference"}
 {"/rva":1877312,"/size":0,"/vaddr":6444328256,"@id":"AppModelDynamicPropertiesInvalid"}
@@ -258,7 +258,7 @@
 {"/rva":564928,"/size":0,"/vaddr":6443015872,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtSetChannelConfigProperty"}
 {"/rva":565040,"/size":0,"/vaddr":6443015984,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetXboxLiveTitleId"}
 {"/rva":565040,"/size":0,"/vaddr":6443015984,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtGetCloudSettingBlockCrossPlatform"}
-{"/rva":2489384,"/size":0,"/vaddr":6444940328,"@id":"hCustomLocaleKey"}
+{"/rva":2489352,"/size":0,"/vaddr":6444940296,"@id":"hCustomLocaleKey"}
 {"/procedure_size":6,"/rva":538592,"/size":6,"/vaddr":6442989536,"@id":"mciSendCommandW"}
 {"/procedure_size":3,"/rva":530864,"/size":3,"/vaddr":6442981808,"@id":"mixerGetNumDevs"}
 {"/procedure_size":29,"/rva":1054512,"/size":29,"/vaddr":6443505456,"@id":"recv"}

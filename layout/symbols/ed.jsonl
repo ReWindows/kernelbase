@@ -83,7 +83,7 @@
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"?PAL_RegisterConsoleDisplayStateNotifications@Nfp@@YAXPEAUIConsoleDisplayStateNotification@1@@Z"}
 {"/rva":534736,"/size":0,"/vaddr":6442985680,"@id":"?RasRpcConnectServer@@YAKPEAGPEAPEAX@Z"}
 {"/rva":18696,"/size":52,"/vaddr":6442469640,"@id":"?Reset@ShStrA@@QEAAXXZ"}
-{"/rva":2488220,"/size":0,"/vaddr":6444939164,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@3@@Z@4JC"}
+{"/rva":2488188,"/size":0,"/vaddr":6444939132,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@3@@Z@4JC"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"AppCacheFinalize"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"AuthzInitializeContextFromAuthzContext"}
 {"/rva":1052032,"/size":276,"/vaddr":6443502976,"@id":"BaseRegQueryMultipleClassKeyValues"}

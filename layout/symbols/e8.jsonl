@@ -94,7 +94,7 @@
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"?ObjectStublessClient6@@YAXXZ"}
 {"/rva":534976,"/size":0,"/vaddr":6442985920,"@id":"?ShouldAllowFlashForImmersiveBrowser@@YAJPEAUIUri@@HPEAH@Z"}
 {"/rva":2474656,"/size":0,"/vaddr":6444925600,"@id":"?g_SbTableEntry_GetFileVersionInfoSwitch_GetFileVersion@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
-{"/rva":2488048,"/size":0,"/vaddr":6444938992,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
+{"/rva":2488016,"/size":0,"/vaddr":6444938960,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
 {"/rva":1000448,"/size":240,"/vaddr":6443451392,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/rva":1877360,"/size":0,"/vaddr":6444328304,"@id":"AppModelRuntimeAppIntegrityCheckTimedOut"}
 {"/rva":262656,"/size":592,"/vaddr":6442713600,"@id":"BasePrepareReasonContext"}

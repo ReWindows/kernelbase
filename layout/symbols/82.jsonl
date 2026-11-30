@@ -94,7 +94,7 @@
 {"/rva":71320,"/size":0,"/vaddr":6442522264,"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z"}
 {"/procedure_size":6,"/rva":534960,"/size":6,"/vaddr":6442985904,"@id":"AddSecurityPackageW"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"AllocateVirtualMachineGroupSid"}
-{"/rva":2487640,"/size":0,"/vaddr":6444938584,"@id":"BaseUsePrivateNamespaces"}
+{"/rva":2487608,"/size":0,"/vaddr":6444938552,"@id":"BaseUsePrivateNamespaces"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"CertFindChainInStore"}
 {"/procedure_size":3,"/rva":530864,"/size":3,"/vaddr":6442981808,"@id":"ClassicSystemParametersInfoA"}
 {"/rva":506896,"/size":172,"/vaddr":6442957840,"@id":"ClosePrivateNamespace"}

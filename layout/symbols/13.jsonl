@@ -94,7 +94,7 @@
 {"/rva":534736,"/size":0,"/vaddr":6442985680,"@id":"?feclient_EfsClientDecryptFile@@YAKPEBGK@Z"}
 {"/rva":482112,"/size":80,"/vaddr":6442933056,"@id":"AllocatePredefinedHandleUnit"}
 {"/rva":2482576,"/size":0,"/vaddr":6444933520,"@id":"BasepTimerQueueDoneFlag"}
-{"/rva":2489376,"/size":0,"/vaddr":6444940320,"@id":"BasepUEFLock"}
+{"/rva":2489344,"/size":0,"/vaddr":6444940288,"@id":"BasepUEFLock"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"CAEnumCertTypesForCAEx"}
 {"/procedure_size":31,"/rva":1054464,"/size":31,"/vaddr":6443505408,"@id":"CfEnumAppPolicy"}
 {"/procedure_size":31,"/rva":1054464,"/size":31,"/vaddr":6443505408,"@id":"CfOpenProgressEvent"}

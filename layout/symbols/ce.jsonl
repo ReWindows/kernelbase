@@ -262,7 +262,7 @@
 {"/rva":565344,"/size":0,"/vaddr":6443016288,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanSetProfileMetaData"}
 {"/rva":564928,"/size":0,"/vaddr":6443015872,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaHasRenewableExpiredDevkitCapabilityCertInFlash"}
 {"/rva":565040,"/size":0,"/vaddr":6443015984,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtCloseXvnMgr"}
-{"/rva":2485536,"/size":0,"/vaddr":6444936480,"@id":"gNlsProcessLocalCache"}
+{"/rva":2485504,"/size":0,"/vaddr":6444936448,"@id":"gNlsProcessLocalCache"}
 {"/rva":1900520,"/size":0,"/vaddr":6444351464,"@id":"iFirstWeekOfYear_buffer"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"ubrk_close"}
 {"/rva":2382528,"/size":0,"/vaddr":6444833472,"@id":"ext-ms-win-security-capauthz-l1-1-1_NULL_THUNK_DATA_DLN"}

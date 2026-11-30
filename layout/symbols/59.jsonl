@@ -87,7 +87,7 @@
 {"/rva":92524,"/size":0,"/vaddr":6442543468,"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"?TpmGetPhysicalPresenceResponse@@YAJPEAI0@Z"}
 {"/rva":564928,"/size":0,"/vaddr":6443015872,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserMarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
-{"/rva":2487944,"/size":0,"/vaddr":6444938888,"@id":"?heap@ReservedForLocalUse@@3PEAXEA"}
+{"/rva":2487912,"/size":0,"/vaddr":6444938856,"@id":"?heap@ReservedForLocalUse@@3PEAXEA"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"AddPrinterConnectionW"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"AppCacheGetIEGroupList"}
 {"/rva":2279408,"/size":0,"/vaddr":6444730352,"@id":"AppModelRuntimeDMRDuplicateSectionFound"}

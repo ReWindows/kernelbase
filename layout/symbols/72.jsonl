@@ -93,7 +93,7 @@
 {"/rva":2275754,"/size":0,"/vaddr":6444726698,"@id":"?_TlgEvent@?3???R<lambda_ed1f4c892dd41f5484e429e3085cd1c8>@@QEBA_NAEBUFailureInfo@wil@@@Z@4U<unnamed-type-_TlgEvent>@?3???R1@QEBA_N0@Z@B"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"?efswrt_GetEnterpriseActionForCopy@@YAJPEAX0PEBG1KHHPEAPEAGPEAK@Z"}
 {"/rva":2489864,"/size":0,"/vaddr":6444940808,"@id":"?g_wil_details_apiGetFeatureEnabledState@@3P6A?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@ZEA"}
-{"/rva":2488224,"/size":0,"/vaddr":6444939168,"@id":"?s_cErrorCount@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2488192,"/size":0,"/vaddr":6444939136,"@id":"?s_cErrorCount@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":226,"/rva":266672,"/size":226,"/vaddr":6442717616,"@id":"AppContainerRegistration::CheckPolicyChildAppContainer"}
 {"/procedure_size":236,"/rva":583314,"/size":236,"/vaddr":6443034258,"@id":"BasepCopyFileExW$fin$0"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"CAEnumNextCA"}
@@ -160,7 +160,7 @@
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"SrpGetEnterprisePolicy"}
 {"/procedure_size":68,"/rva":528060,"/size":68,"/vaddr":6442979004,"@id":"StateChangeNotification::`scalar deleting destructor'"}
 {"/procedure_size":15,"/rva":1057760,"/size":15,"/vaddr":6443508704,"@id":"StiCreateInstanceW"}
-{"/rva":2487424,"/size":0,"/vaddr":6444938368,"@id":"TblPtrs"}
+{"/rva":2487392,"/size":0,"/vaddr":6444938336,"@id":"TblPtrs"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"TextInputHostCreate"}
 {"/rva":776944,"/size":896,"/vaddr":6443227888,"@id":"UrlFixupW"}
 {"/rva":1053104,"/size":0,"/vaddr":6443504048,"@id":"VidSetPartitionProperty"}

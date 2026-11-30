@@ -241,7 +241,7 @@
 {"/rva":565040,"/size":0,"/vaddr":6443015984,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerpCreateIntegratorReportId"}
 {"/rva":564928,"/size":0,"/vaddr":6443015872,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_1_EvtExportLog"}
 {"/rva":564928,"/size":0,"/vaddr":6443015872,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtSaveChannelConfig"}
-{"/rva":2488384,"/size":0,"/vaddr":6444939328,"@id":"g_definedDefaultSortVersion"}
+{"/rva":2488352,"/size":0,"/vaddr":6444939296,"@id":"g_definedDefaultSortVersion"}
 {"/procedure_size":24,"/rva":584939,"/size":24,"/vaddr":6443035883,"@id":"lstrcpynW$filt$0"}
 {"/procedure_size":24,"/rva":581833,"/size":24,"/vaddr":6443032777,"@id":"lstrlenA$filt$0"}
 {"/procedure_size":3,"/rva":530864,"/size":3,"/vaddr":6442981808,"@id":"ualstrlenW"}

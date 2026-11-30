@@ -134,7 +134,7 @@
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"OmaDmRegistryRetrieveCurrentUsersHKCU"}
 {"/rva":1059744,"/size":0,"/vaddr":6443510688,"@id":"PSPropertyBag_ReadSHORT"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"PeerCollabAsyncInviteContact"}
-{"/rva":2489400,"/size":0,"/vaddr":6444940344,"@id":"PerfProviderLock"}
+{"/rva":2489368,"/size":0,"/vaddr":6444940312,"@id":"PerfProviderLock"}
 {"/rva":966900,"/size":100,"/vaddr":6443417844,"@id":"PerfpValidateMachineName"}
 {"/procedure_size":17,"/rva":493120,"/size":17,"/vaddr":6442944064,"@id":"PostQuitMessage"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"ProcessGroupPolicyCompletedEx"}
@@ -174,7 +174,7 @@
 {"/rva":562652,"/size":18,"/vaddr":6443013596,"@id":"__imp_load_EnterCriticalPolicySectionInternalWorker"}
 {"/rva":561602,"/size":18,"/vaddr":6443012546,"@id":"__imp_load_QuirkIsEnabled2Worker"}
 {"/rva":562580,"/size":18,"/vaddr":6443013524,"@id":"__imp_load_WaitForUserPolicyForegroundProcessingInternalWorker"}
-{"/rva":2489456,"/size":0,"/vaddr":6444940400,"@id":"__wargv"}
+{"/rva":2489424,"/size":0,"/vaddr":6444940368,"@id":"__wargv"}
 {"/procedure_size":6,"/rva":534752,"/size":6,"/vaddr":6442985696,"@id":"`anonymous namespace'::IsoCreateAppContainer"}
 {"/procedure_size":6,"/rva":534752,"/size":6,"/vaddr":6442985696,"@id":"`anonymous namespace'::LCIEMakeSecurityProxyMaster"}
 {"/rva":565008,"/size":0,"/vaddr":6443015952,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_4_UpdatePackageStatusForUser"}

@@ -218,6 +218,6 @@
 {"/rva":564928,"/size":0,"/vaddr":6443015872,"@id":"ext_ms_win_usp10_l1_1_0_ScriptString_pLogAttr"}
 {"/rva":565344,"/size":0,"/vaddr":6443016288,"@id":"ext_ms_win_wwan_wwapi_l1_1_0_WwanOpenHandle"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"glVertexAttrib2f"}
-{"/rva":2489392,"/size":0,"/vaddr":6444940336,"@id":"hExtendedLocaleKey"}
+{"/rva":2489360,"/size":0,"/vaddr":6444940304,"@id":"hExtendedLocaleKey"}
 {"/rva":2477384,"/size":0,"/vaddr":6444928328,"@id":"pfnUnicodeStringToEightBitString"}
 {"/rva":1389112,"/size":0,"/vaddr":6443840056,"@id":"sMonDecimalSep"}

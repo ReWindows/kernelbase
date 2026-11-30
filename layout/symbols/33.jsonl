@@ -91,7 +91,7 @@
 {"/rva":26688,"/size":80,"/vaddr":6442477632,"@id":"?GetContentUriRules@_APPLICATION@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
 {"/rva":534736,"/size":0,"/vaddr":6442985680,"@id":"?PAL_FWResetIndicatedTupleInUse@Nfp@@YAKW4_tag_FW_TUPLE_COLLECTION_TYPE@@PEBG_K@Z"}
 {"/rva":372956,"/size":180,"/vaddr":6442823900,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
-{"/rva":2488192,"/size":0,"/vaddr":6444939136,"@id":"?g_lockUC@@3JA"}
+{"/rva":2488160,"/size":0,"/vaddr":6444939104,"@id":"?g_lockUC@@3JA"}
 {"/rva":530864,"/size":0,"/vaddr":6442981808,"@id":"?sqlite3_win32_utf8_to_mbcs@@YAPEADPEBD@Z"}
 {"/rva":27552,"/size":128,"/vaddr":6442478496,"@id":"AllocConsole"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"BrCheckCallerIsAppContainer"}

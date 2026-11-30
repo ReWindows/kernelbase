@@ -253,7 +253,7 @@
 {"/rva":565040,"/size":0,"/vaddr":6443015984,"@id":"ext_ms_win_wer_reporting_l1_1_1_WerStoreGetFirstReportKey"}
 {"/rva":565344,"/size":0,"/vaddr":6443016288,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_Wwan2CloseHandle"}
 {"/rva":565344,"/size":0,"/vaddr":6443016288,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_Wwan2EnumerateDeviceServices"}
-{"/rva":2484416,"/size":0,"/vaddr":6444935360,"@id":"g_pSortGuidHash"}
+{"/rva":2484384,"/size":0,"/vaddr":6444935328,"@id":"g_pSortGuidHash"}
 {"/procedure_size":4,"/rva":535136,"/size":4,"/vaddr":6442986080,"@id":"getpeername"}
 {"/rva":534928,"/size":0,"/vaddr":6442985872,"@id":"glIsEnabled"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"glShaderSource"}

@@ -95,7 +95,7 @@
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"?PAL_ServiceFreeTransientObjectSecurityAttribute@Nfp@@YAJPEAPEAU_SECURITY_ATTRIBUTES@@@Z"}
 {"/rva":564992,"/size":0,"/vaddr":6443015936,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserFree64@@YAXPEAKPEAPEAUHSTRING__@@@Z"}
 {"/rva":1711432,"/size":0,"/vaddr":6444162376,"@id":"AppIntegrityProcessCreationStop"}
-{"/rva":2488840,"/size":0,"/vaddr":6444939784,"@id":"BasepPriorityStateLock"}
+{"/rva":2488808,"/size":0,"/vaddr":6444939752,"@id":"BasepPriorityStateLock"}
 {"/procedure_size":6,"/rva":534992,"/size":6,"/vaddr":6442985936,"@id":"CM_Unregister_Notification"}
 {"/rva":534960,"/size":0,"/vaddr":6442985904,"@id":"CallNtPowerInformation"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"ConvertInterfaceIndexToLuid"}
@@ -220,7 +220,7 @@
 {"/rva":564928,"/size":0,"/vaddr":6443015872,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_ShellMessageBoxA"}
 {"/rva":564992,"/size":0,"/vaddr":6443015936,"@id":"ext_ms_win_wer_reporting_l1_1_1_WerStoreClose"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"glUniform1iv"}
-{"/rva":2487408,"/size":0,"/vaddr":6444938352,"@id":"gpServerNlsUserInfo"}
+{"/rva":2487376,"/size":0,"/vaddr":6444938320,"@id":"gpServerNlsUserInfo"}
 {"/procedure_size":6,"/rva":537808,"/size":6,"/vaddr":6442988752,"@id":"lineOpenA"}
 {"/rva":2556264,"/size":0,"/vaddr":6445007208,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLA"}
 {"/rva":2382584,"/size":0,"/vaddr":6444833528,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}

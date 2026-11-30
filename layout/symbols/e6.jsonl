@@ -70,7 +70,7 @@
 {"/rva":2305536,"/size":0,"/vaddr":6444756480,"@id":"??_C@_1BK@KDPOKCA@?$AAS?$AAy?$AAm?$AAb?$AAo?$AAl?$AAi?$AAc?$AAL?$AAi?$AAn?$AAk?$AA?$AA@"}
 {"/rva":1898392,"/size":0,"/vaddr":6444349336,"@id":"??_C@_1CA@KPBCKEDJ@?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA_?$AAW?$AAi?$AAn?$AA8?$AA?$AA@"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"?ObjectStublessClient23@@YAXXZ"}
-{"/rva":2488768,"/size":0,"/vaddr":6444939712,"@id":"?data@?1??GetFeaturePropertyCache@?$Feature@U__WilFeatureTraits_Feature_Servicing_2009c_27548243@@@wil@@CAAEATwil_details_FeaturePropertyCache@@XZ@4T4@A"}
+{"/rva":2488736,"/size":0,"/vaddr":6444939680,"@id":"?data@?1??GetFeaturePropertyCache@?$Feature@U__WilFeatureTraits_Feature_Servicing_2009c_27548243@@@wil@@CAAEATwil_details_FeaturePropertyCache@@XZ@4T4@A"}
 {"/rva":565248,"/size":0,"/vaddr":6443016192,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_IsEndpointExemptFromLayoutPolicy@@YAHPEBG@Z"}
 {"/procedure_size":6,"/rva":534960,"/size":6,"/vaddr":6442985904,"@id":"BCryptHashData"}
 {"/rva":2481776,"/size":0,"/vaddr":6444932720,"@id":"BasepFilterInfo"}

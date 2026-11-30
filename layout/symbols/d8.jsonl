@@ -79,7 +79,7 @@
 {"/rva":1055904,"/size":0,"/vaddr":6443506848,"@id":"?TpmSetInstance@@YAEPEAVCTpmCoreClass@@@Z"}
 {"/rva":922900,"/size":1108,"/vaddr":6443373844,"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"}
 {"/rva":2276558,"/size":0,"/vaddr":6444727502,"@id":"?_TlgEvent@?3???R<lambda_b7248510f069b4c9b93f7e8525679afb>@@QEBA_NAEBUFailureInfo@wil@@@Z@4U<unnamed-type-_TlgEvent>@?3???R1@QEBA_N0@Z@B"}
-{"/rva":2487704,"/size":0,"/vaddr":6444938648,"@id":"?s_pfnRtlAreLongPathsEnabled@?1??RtlAreLongPathsEnabled@@9@4P6AEXZEA"}
+{"/rva":2487672,"/size":0,"/vaddr":6444938616,"@id":"?s_pfnRtlAreLongPathsEnabled@?1??RtlAreLongPathsEnabled@@9@4P6AEXZEA"}
 {"/procedure_size":6,"/rva":534976,"/size":6,"/vaddr":6442985920,"@id":"AppXIUriToFileIUri"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"AuthziInitializeAuditParams"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"AzureDpsRegisterDevice"}
@@ -144,7 +144,7 @@
 {"/procedure_size":28,"/rva":1052832,"/size":28,"/vaddr":6443503776,"@id":"WinStationShutdownSystem"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"WlanAllocateMemory"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"WlanGetInterfaceCapability"}
-{"/rva":2483276,"/size":0,"/vaddr":6444934220,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkxdUwooUoryUlyquivUznwGEUkxdkOlyq@pcwum_lib"}
+{"/rva":2483272,"/size":0,"/vaddr":6444934216,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkxdUwooUoryUlyquivUznwGEUkxdkOlyq@pcwum_lib"}
 {"/rva":2380576,"/size":0,"/vaddr":6444831520,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
 {"/rva":2380896,"/size":0,"/vaddr":6444831840,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_0_dll"}
 {"/rva":1687512,"/size":0,"/vaddr":6444138456,"@id":"__imp_EventSetInformation"}

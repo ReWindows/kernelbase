@@ -131,7 +131,7 @@
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"OpenWindowStationA"}
 {"/rva":112112,"/size":96,"/vaddr":6442563056,"@id":"PathFileExistsW"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"PowerSettingUnregisterNotification"}
-{"/rva":2488472,"/size":0,"/vaddr":6444939416,"@id":"PredefinedHandleTableSRWLock"}
+{"/rva":2488440,"/size":0,"/vaddr":6444939384,"@id":"PredefinedHandleTableSRWLock"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"RIL_GetHideConnectedIdSettings"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"RIL_GetUiccAppPersoCheckState"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"RIL_SetCellBroadcastMsgConfig"}

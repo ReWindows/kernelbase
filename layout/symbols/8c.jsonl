@@ -150,7 +150,7 @@
 {"/procedure_size":6,"/rva":536784,"/size":6,"/vaddr":6442987728,"@id":"WsWriteNode"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"WwanOpenHandle"}
 {"/procedure_size":28,"/rva":1052832,"/size":28,"/vaddr":6443503776,"@id":"_WinStationReInitializeSecurity"}
-{"/rva":2483368,"/size":0,"/vaddr":6444934312,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUpvimvoyzhvUwzbglmzfgroUlyquivUznwGEUpvimvoyzhvOlyq@kernelbaseutil"}
+{"/rva":2483336,"/size":0,"/vaddr":6444934280,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUpvimvoyzhvUwzbglmzfgroUlyquivUznwGEUpvimvoyzhvOlyq@kernelbaseutil"}
 {"/rva":1692040,"/size":0,"/vaddr":6444142984,"@id":"__imp_RtlFindClearBitsAndSet"}
 {"/rva":1690432,"/size":0,"/vaddr":6444141376,"@id":"__imp_RtlSetInformationAcl"}
 {"/rva":2556872,"/size":0,"/vaddr":6445007816,"@id":"__imp_TermsrvOpenUserClasses"}

@@ -244,7 +244,7 @@
 {"/rva":564896,"/size":0,"/vaddr":6443015840,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_AssocQueryStringW"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"getservbyport"}
 {"/rva":1685792,"/size":0,"/vaddr":6444136736,"@id":"hostDir"}
-{"/rva":2488012,"/size":0,"/vaddr":6444938956,"@id":"packageRequiresLookaside"}
+{"/rva":2487980,"/size":0,"/vaddr":6444938924,"@id":"packageRequiresLookaside"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"sqlite3_result_error_nomem"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"sqlite3_result_text64"}
 {"/rva":538608,"/size":16,"/vaddr":6442989552,"@id":"sqlite3_value_double"}

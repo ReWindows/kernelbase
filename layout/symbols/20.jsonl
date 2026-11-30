@@ -97,7 +97,7 @@
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"I_CryptNetSetUrlCachePreFetchInfo"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"I_NetServerSetServiceBitsEx"}
 {"/procedure_size":19,"/rva":1059136,"/size":19,"/vaddr":6443510080,"@id":"InitVariantFromUInt16Array"}
-{"/rva":2489412,"/size":0,"/vaddr":6444940356,"@id":"InteractiveUserNameSpaceSeparation"}
+{"/rva":2489380,"/size":0,"/vaddr":6444940324,"@id":"InteractiveUserNameSpaceSeparation"}
 {"/rva":560088,"/size":0,"/vaddr":6443011032,"@id":"IsBaseFlushAppcompatCacheWorkerPresent"}
 {"/rva":560664,"/size":0,"/vaddr":6443011608,"@id":"IsBasepCopyEncryptionPresent"}
 {"/rva":216976,"/size":536,"/vaddr":6442667920,"@id":"LCIDToLocaleName"}
@@ -235,6 +235,6 @@
 {"/rva":566048,"/size":32,"/vaddr":6443016992,"@id":"ext_ms_win_winrt_device_access_l1_1_0_BrokeredOpenCommPort"}
 {"/rva":564992,"/size":16,"/vaddr":6443015936,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanFreeMemory"}
 {"/rva":564928,"/size":0,"/vaddr":6443015872,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaHasExternalDevkitCapabilityCert"}
-{"/rva":2487400,"/size":0,"/vaddr":6444938344,"@id":"gAnsiCodePage"}
+{"/rva":2487368,"/size":0,"/vaddr":6444938312,"@id":"gAnsiCodePage"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"glUniform2iv"}
 {"/procedure_size":3,"/rva":530864,"/size":3,"/vaddr":6442981808,"@id":"ldap_next_entry"}

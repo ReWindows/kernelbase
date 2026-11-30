@@ -92,7 +92,7 @@
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"?KerbClientFreeSupplementalCredentials@@YAXPEAPEAU_SECPKG_SUPPLEMENTAL_CRED_ARRAY@@@Z"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"?TpmCertGetHealthStatusRequestBlob@@YAJPEAEI0I0IPEAPEAEPEAIPEAG2@Z"}
 {"/rva":456844,"/size":0,"/vaddr":6442907788,"@id":"?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z"}
-{"/rva":2487928,"/size":0,"/vaddr":6444938872,"@id":"?packageId@Globals@ARI@@2PEAUPACKAGE_ID@@EA"}
+{"/rva":2487896,"/size":0,"/vaddr":6444938840,"@id":"?packageId@Globals@ARI@@2PEAUPACKAGE_ID@@EA"}
 {"/rva":978240,"/size":92,"/vaddr":6443429184,"@id":"AddConsoleAliasA"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"AuthziSourceAudit"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"AutoPilotRetrieveSettings"}

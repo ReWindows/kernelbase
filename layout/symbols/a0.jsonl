@@ -116,7 +116,7 @@
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"FWVerifyFirewallRuleQuery"}
 {"/rva":1053104,"/size":0,"/vaddr":6443504048,"@id":"FaxPrintCoverPageA"}
 {"/rva":1053104,"/size":0,"/vaddr":6443504048,"@id":"FaxUnregisterServiceProviderExA"}
-{"/rva":2488320,"/size":0,"/vaddr":6444939264,"@id":"Feature_UTF8Allowed__private_propertyCache"}
+{"/rva":2488288,"/size":0,"/vaddr":6444939232,"@id":"Feature_UTF8Allowed__private_propertyCache"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"FindFirstUrlCacheEntryA"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"FtpCommandW"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"FwTriggerUnregisterWait"}

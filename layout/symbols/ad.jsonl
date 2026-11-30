@@ -76,7 +76,7 @@
 {"/rva":881284,"/size":252,"/vaddr":6443332228,"@id":"?SetStateVersion@StateSpace@@QEAAJI@Z"}
 {"/rva":551972,"/size":0,"/vaddr":6443002916,"@id":"?WerpReadPebFromProcess@@YAJPEAX0KK@Z"}
 {"/rva":564928,"/size":0,"/vaddr":6443015872,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserMarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
-{"/rva":2487912,"/size":0,"/vaddr":6444938856,"@id":"?eventRegisteredHandle@Logging@@0_KA"}
+{"/rva":2487880,"/size":0,"/vaddr":6444938824,"@id":"?eventRegisteredHandle@Logging@@0_KA"}
 {"/rva":991008,"/size":400,"/vaddr":6443441952,"@id":"AccessCheckByTypeResultListAndAuditAlarmW"}
 {"/rva":148208,"/size":704,"/vaddr":6442599152,"@id":"BaseRegGetKeySemantics"}
 {"/procedure_size":28,"/rva":1052832,"/size":28,"/vaddr":6443503776,"@id":"BthpIsTopOfServiceGroup"}

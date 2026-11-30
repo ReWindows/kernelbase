@@ -82,7 +82,7 @@
 {"/rva":13628,"/size":684,"/vaddr":6442464572,"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"?TpmCertGetTpmManufacturerId12@@YAJPEAI@Z"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"?TpmEKCertValidateAndCleanup@@YAJXZ"}
-{"/rva":2487936,"/size":0,"/vaddr":6444938880,"@id":"?packageIdSize@Globals@ARI@@2IA"}
+{"/rva":2487904,"/size":0,"/vaddr":6444938848,"@id":"?packageIdSize@Globals@ARI@@2IA"}
 {"/rva":2279104,"/size":0,"/vaddr":6444730048,"@id":"AppModelPackageStatusGetFailed"}
 {"/rva":919328,"/size":304,"/vaddr":6443370272,"@id":"AppXUpdatePackageCapabilities"}
 {"/procedure_size":6,"/rva":534960,"/size":6,"/vaddr":6442985904,"@id":"AuthBrokerSetThreadClientContext"}
@@ -224,6 +224,6 @@
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"glGetVertexAttribfv"}
 {"/rva":534928,"/size":0,"/vaddr":6442985872,"@id":"glIsProgram"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"glStencilOpSeparate"}
-{"/rva":2487880,"/size":0,"/vaddr":6444938824,"@id":"gpMACCPHashN"}
+{"/rva":2487848,"/size":0,"/vaddr":6444938792,"@id":"gpMACCPHashN"}
 {"/procedure_size":3,"/rva":530864,"/size":3,"/vaddr":6442981808,"@id":"pSetupStringTableStringFromId"}
 {"/rva":1389000,"/size":0,"/vaddr":6443839944,"@id":"s1159"}

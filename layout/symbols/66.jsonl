@@ -93,7 +93,7 @@
 {"/rva":2281928,"/size":0,"/vaddr":6444732872,"@id":"??_C@_1M@KLDMPMAJ@?X?$DN?$NM1?5?$AN?X?$DN?$NMd?$AA?$AA@"}
 {"/rva":534752,"/size":0,"/vaddr":6442985696,"@id":"?FindDiscoveryServiceEx@@YAJPEBGKPEAPEBGPEAH@Z"}
 {"/rva":781208,"/size":88,"/vaddr":6443232152,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/rva":2488200,"/size":0,"/vaddr":6444939144,"@id":"?s_processLocalData@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
+{"/rva":2488168,"/size":0,"/vaddr":6444939112,"@id":"?s_processLocalData@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
 {"/procedure_size":3,"/rva":524512,"/size":3,"/vaddr":6442975456,"@id":"AuditFree"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"AuthzComputeEffectivePermission"}
 {"/procedure_size":6,"/rva":535520,"/size":6,"/vaddr":6442986464,"@id":"CM_Get_Res_Des_Data"}
