@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":673712,"/size":144,"@id":"GetCurrencyFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394832,"/size":240,"@id":"GetLogicalDriveStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690384,"/size":596,"@id":"GetLongPathNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488944,"/size":84,"@id":"IsDsFreeNgcKeyWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489028,"/size":92,"@id":"IsDsFreeNgcKeyWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127728,"/size":160,"@id":"OpenEventA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716992,"/size":64,"@id":"PssWalkMarkerSeek"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434272,"/size":752,"@id":"RegSetValueExA"}

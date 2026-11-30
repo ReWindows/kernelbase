@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":466400,"/size":288,"@id":"SHRegQueryUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382832,"/size":372,"@id":"SetThreadPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434160,"/size":64,"@id":"WerUnregisterFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491824,"/size":32,"@id":"ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491856,"/size":32,"@id":"ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv"}
