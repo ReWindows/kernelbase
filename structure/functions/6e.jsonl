@@ -1,4 +1,3 @@
-{"@id":"<lambda_d6966e8120efd0735825259ec0420f29>::operator()","symbol_ids":["<lambda_d6966e8120efd0735825259ec0420f29>::operator()"]}
 {"@id":"??1?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ","symbol_ids":["??1?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ"]}
 {"@id":"?AdjustActivationToken@ExtendedPackagedAppContext@@AEAAJPEAX@Z","symbol_ids":["?AdjustActivationToken@ExtendedPackagedAppContext@@AEAAJPEAX@Z"]}
 {"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ","symbol_ids":["?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"]}
@@ -71,3 +70,4 @@
 {"@id":"sndPlaySoundW","symbol_ids":["sndPlaySoundW"]}
 {"@id":"sqlite3_collation_needed","symbol_ids":["sqlite3_collation_needed"]}
 {"@id":"u_strFromWCS","symbol_ids":["u_strFromWCS"]}
+{"@id":"wil::details::lambda_call<<lambda_0e34cd0b49c9eca97822eda2c9455279> >::~lambda_call<<lambda_0e34cd0b49c9eca97822eda2c9455279> >","symbol_ids":["wil::details::lambda_call<<lambda_0e34cd0b49c9eca97822eda2c9455279> >::~lambda_call<<lambda_0e34cd0b49c9eca97822eda2c9455279> >"]}

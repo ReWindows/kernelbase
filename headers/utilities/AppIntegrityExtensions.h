@@ -1,10 +1,8 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 8 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 9 member(s).
 class AppIntegrityExtensions {
-public:
-    class PackageValidationData;
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z
@@ -14,11 +12,14 @@ public:
     static long PerformPathConsistencyChecks(unsigned short const *, unsigned short const *, unsigned short const *, bool *);
 private:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z
-    static long GenerateListOfPackagesToValidate(_APPX_PROCESS_CONTEXT *, bool, unsigned short const *, void *, _SINGLE_LIST_ENTRY * *, unsigned int *, ZuneMusicRepairer * *);
+    // Symbol: ?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z
+    static long GenerateListOfPackagesToValidate(_APPX_PROCESS_CONTEXT *, bool, unsigned short const *, void *, _SINGLE_LIST_ENTRY * *, unsigned int *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetIsPackageIntegrityForContentEnabledFromSRCache@AppIntegrityExtensions@@CAJPEBGPEA_N@Z
     static long GetIsPackageIntegrityForContentEnabledFromSRCache(unsigned short const *, bool *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetIsPackageMsixvcFromSRCache@AppIntegrityExtensions@@CAJPEBGPEA_N@Z
+    static long GetIsPackageMsixvcFromSRCache(unsigned short const *, bool *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetIsPackageStageInPlaceFromSRCache@AppIntegrityExtensions@@CAJPEBGPEA_N@Z
     static long GetIsPackageStageInPlaceFromSRCache(unsigned short const *, bool *);

@@ -8,8 +8,8 @@
 {"@id":"?TpmChangeOwnerAuth@@YAJPEBG0EE@Z","symbol_ids":["?TpmChangeOwnerAuth@@YAJPEBG0EE@Z"]}
 {"@id":"?UrlmonCreateInstance@@YAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z","symbol_ids":["?UrlmonCreateInstance@@YAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z","MsfeedsCreateInstance"]}
 {"@id":"?WininetFixFileSlashes@@YAXPEAG@Z","symbol_ids":["?WininetFixFileSlashes@@YAXPEAG@Z"]}
-{"@id":"?zInternalStop@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXXZ","symbol_ids":["?zInternalStop@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXXZ"]}
-{"@id":"BcdCloseStore","symbol_ids":["BcdCloseStore","BcdForciblyUnloadStore","ElfDeregisterEventSource","ElfFlushEventLog","LsaClose","LsaDelete","LsaFreeMemory"]}
+{"@id":"?zInternalStop@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXXZ","symbol_ids":["?zInternalStop@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXXZ","wil::ActivityBase<ProcessCreationTraceProvider,0,0,5,50331648,_TlgReflectorTag_Param0IsProviderType>::zInternalStop"]}
+{"@id":"BcdCloseStore","symbol_ids":["BcdCloseStore","BcdForciblyUnloadStore","LsaClose","LsaDelete","LsaFreeMemory"]}
 {"@id":"CfUnregisterSyncRoot","symbol_ids":["CfUnregisterSyncRoot"]}
 {"@id":"CoGetClassObjectFromURLInternal","symbol_ids":["CoGetClassObjectFromURLInternal"]}
 {"@id":"CoGetClassObjectSafe","symbol_ids":["CoGetClassObjectSafe"]}
@@ -57,6 +57,7 @@
 {"@id":"SetComputerNameA","symbol_ids":["SetComputerNameA"]}
 {"@id":"SslComputeSessionHash","symbol_ids":["SslComputeSessionHash"]}
 {"@id":"StateObjectListRemove","symbol_ids":["StateObjectListRemove"]}
+{"@id":"UninstallWindows","symbol_ids":["UninstallWindows"]}
 {"@id":"VariantToStringWithDefault#1","symbol_ids":["VariantToStringWithDefault"]}
 {"@id":"WSDXMLAddChild","symbol_ids":["WSDXMLAddChild","WSDXMLAddSibling"]}
 {"@id":"WerGetFlags","symbol_ids":["WerGetFlags"]}

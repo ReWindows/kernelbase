@@ -8,7 +8,16 @@ pub struct ARI { _opaque: [u8; 0] }
 pub struct ARI_AutoPtrAriHeap_class_ARI__ProcessPackageGraphEntry { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ARI_AutoPtrAriHeap_struct_PACKAGE_ID { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ARI_AutoPtrAriHeap_unsigned_char { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ARI_AutoPtrAriHeap_unsigned_short { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ARI_AutoPtrNtMapViewOfSection_struct_ARI__DependencyMiniRepository___HEADER { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ARI_CreateProcessExtensions { _opaque: [u8; 0] }
@@ -20,7 +29,7 @@ pub struct ARI_DependencyMiniRepository { _opaque: [u8; 0] }
 pub struct ARI_DependencyMiniRepository__ALTERNATE_PATH { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ARI_DependencyMiniRepository__APPLICATION { _opaque: [u8; 0] }
+pub struct ARI_DependencyMiniRepository__APPLICATIONS { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ARI_DependencyMiniRepository__DEPENDENCY_GRAPH { _opaque: [u8; 0] }
@@ -92,9 +101,6 @@ pub struct AppContainerRegistration { _opaque: [u8; 0] }
 pub struct AppIntegrityExtensions { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct AppIntegrityExtensions_PackageValidationData { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct AppXMiniRepository { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -119,13 +125,37 @@ pub struct Common_Array_class_Common__StringBuffer__class_Common__ContainerOpera
 pub struct Common_Array_int64_t__class_Common__ContainerOperations_int64_t__int64_t___class_Common__NoKey__class_Common__ContainerOperations_class_Common__NoKey__int64_t___class_Common__ArrayOperations_int64_t__class_Common__NoKey { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Common_AutoArray_unsigned_short__void____cdecl_Common__AutoArrayDeallocate_unsigned_short______unsigned_short { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoHandle { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoHandleModule { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Common_AutoNoImpersonateDuringScope { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoPtr_class_AppXMiniRepository__void____cdecl_Common__AutoPtrDeallocate_class_AppXMiniRepository______class_AppXMiniRepository { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoPtr_class_Common__CryptoProvider__void____cdecl_Common__AutoPtrDeallocate_class_Common__CryptoProvider______class_Common__CryptoProvider { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_AutoPtr_class_Common__StringBuffer__void____cdecl_Common__AutoPtrDeallocate_class_Common__StringBuffer______class_Common__StringBuffer { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Common_AutoPtr_struct__APPX_PROCESS_CONTEXT__void____cdecl_ReservedForLocalUse__AutoReleaseAppXContext_____struct__APPX_PROCESS_CONTEXT { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__AutoPtrDeallocate_struct__SID______struct__SID { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__DeleteSid_____struct__SID { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoRtlReaderLock { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_AutoRtlWriterLock { _opaque: [u8; 0] }
@@ -225,9 +255,6 @@ pub struct ProcessCreationTraceProvider { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ProcessCreationTraceProvider_AppxIntegrityCheck { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct RegValueItemFetcher { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ReservedForLocalUse { _opaque: [u8; 0] }
@@ -353,6 +380,12 @@ pub struct StateRepository_Cache_Manager_NoThrow { _opaque: [u8; 0] }
 pub struct StateSpace { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct State_AutoHandleContainer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct State_AutoPtrStateHeap_unsigned_short { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct TrustLabelAceHelpers { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -371,10 +404,10 @@ pub struct WalkStructuredState_Container { _opaque: [u8; 0] }
 pub struct WalkStructuredState_Containers { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ZuneMusicRepairer { _opaque: [u8; 0] }
+pub struct di_TelemetryAssert { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct di_TelemetryAssert { _opaque: [u8; 0] }
+pub struct ioring_impl { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ioring_impl_um_io_ring { _opaque: [u8; 0] }
@@ -410,7 +443,13 @@ pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
 pub struct lambda_d094db74b39ba668dfbe03edb2950c4f { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_f196e20f90f9019039bb051f038faab7 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct public____cdecl_tip_details_TipRegistryAggregateResultsStorage_get_reports_void____2__empty { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip_details { _opaque: [u8; 0] }
@@ -468,4 +507,25 @@ pub struct tip_details_abi_allocator_unsigned_int { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip_details_abi_allocator_unsigned_short { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tlx_unique_any_struct_tlx__file_handle_traits { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_unique_ptr_class_ioring_impl__um_io_ring__struct_utl__default_delete_class_ioring_impl__um_io_ring { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_unique_ptr_struct__KEY_VALUE_PARTIAL_INFORMATION__struct_tlx__generic_delete_struct__KEY_VALUE_PARTIAL_INFORMATION__struct_virtualfree_release { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_unique_ptr_struct__PROC_THREAD_ATTRIBUTE_LIST__struct_tlx__generic_delete_struct__PROC_THREAD_ATTRIBUTE_LIST__struct_virtualfree_release { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_unique_ptr_wchar_t_0___struct_tlx__generic_delete_wchar_t_0___struct_virtualfree_release { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_vector_unsigned_int__class_utl__allocator_unsigned_int { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct wer_ProcessInformation { _opaque: [u8; 0] }
 

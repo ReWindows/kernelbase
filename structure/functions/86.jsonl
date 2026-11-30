@@ -1,7 +1,7 @@
-{"@id":"??$FindLatestTestInMap@UStoredTestData@details@tip@@@details@tip@@YAPEAUStoredTestData@01@IAEAV?$map@IU?$TestCase@UStoredTestData@details@tip@@@details@tip@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@details_abi@3@@std@@PEBU_GUID@@W4TestRetrievalOptions@@@Z","symbol_ids":["??$FindLatestTestInMap@UStoredTestData@details@tip@@@details@tip@@YAPEAUStoredTestData@01@IAEAV?$map@IU?$TestCase@UStoredTestData@details@tip@@@details@tip@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@details_abi@3@@std@@PEBU_GUID@@W4TestRetrievalOptions@@@Z"]}
+{"@id":"?<lambda_invoker_cdecl>@<lambda_883d1f59d129c612ad9ca61eb9221645>@@CA@XZ","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_883d1f59d129c612ad9ca61eb9221645>@@CA@XZ"]}
+{"@id":"??$FindLatestTestInMap@UStoredTestData@details@tip@@@details@tip@@YAPEAUStoredTestData@01@IAEAV?$map@IU?$TestCase@UStoredTestData@details@tip@@@details@tip@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@details_abi@3@@std@@PEBU_GUID@@W4TestRetrievalOptions@@@Z","symbol_ids":["??$FindLatestTestInMap@UStoredTestData@details@tip@@@details@tip@@YAPEAUStoredTestData@01@IAEAV?$map@IU?$TestCase@UStoredTestData@details@tip@@@details@tip@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@details_abi@3@@std@@PEBU_GUID@@W4TestRetrievalOptions@@@Z","tip::details::FindLatestTestInMap<tip::details::StoredTestData>"]}
 {"@id":"??$FormatPublisherId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z","symbol_ids":["??$FormatPublisherId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"]}
 {"@id":"??$StringContains@PEBG@ReservedForLocalUse@@YA_NPEBG0@Z","symbol_ids":["??$StringContains@PEBG@ReservedForLocalUse@@YA_NPEBG0@Z"]}
-{"@id":"??_EProcessCreationTraceProvider@@UEAAPEAXI@Z","symbol_ids":["??_EProcessCreationTraceProvider@@UEAAPEAXI@Z","??_EStateManagerTelemetry@@UEAAPEAXI@Z","??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z","??_GProcessCreationTraceProvider@@UEAAPEAXI@Z","??_GStateManagerTelemetry@@UEAAPEAXI@Z","??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"]}
 {"@id":"?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z","symbol_ids":["?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z"]}
 {"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","symbol_ids":["?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","AppXMiniRepository::Open"]}
 {"@id":"BadMemoryWnfCallback","symbol_ids":["BadMemoryWnfCallback"]}
@@ -35,6 +35,7 @@
 {"@id":"JetUnregisterCallback","symbol_ids":["JetUnregisterCallback"]}
 {"@id":"KdcAccountChangeNotification","symbol_ids":["KdcAccountChangeNotification","SampDeltaChangeNotify"]}
 {"@id":"LoadLibraryW","symbol_ids":["LoadLibraryW"]}
+{"@id":"LocalBaseRegDeleteValue","symbol_ids":["LocalBaseRegDeleteValue"]}
 {"@id":"NuipStreamClose","symbol_ids":["NuipStreamClose"]}
 {"@id":"PSPropertyBag_ReadPOINTL","symbol_ids":["PSPropertyBag_ReadPOINTL"]}
 {"@id":"PathCchRemoveBackslash","symbol_ids":["PathCchRemoveBackslash"]}

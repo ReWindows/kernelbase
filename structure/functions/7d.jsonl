@@ -37,7 +37,6 @@
 {"@id":"NetUserModalsGet","symbol_ids":["NetUserModalsGet"]}
 {"@id":"NsiSetAllPersistentParametersWithMask","symbol_ids":["NsiSetAllPersistentParametersWithMask"]}
 {"@id":"OmaDmInitiateSession","symbol_ids":["OmaDmInitiateSession"]}
-{"@id":"OpenUsersInternal","symbol_ids":["OpenUsersInternal"]}
 {"@id":"PathRenameExtensionA#1","symbol_ids":["PathRenameExtensionA"]}
 {"@id":"PhoneRemoveListener","symbol_ids":["PhoneRemoveListener"]}
 {"@id":"PropVariantToFileTimeVector","symbol_ids":["PropVariantToFileTimeVector"]}

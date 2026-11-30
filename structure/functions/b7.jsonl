@@ -1,6 +1,8 @@
 {"@id":"??$FormatName@DPEBD@ReservedForLocalUse@@YA_NPEBDIAEAIPEAD@Z","symbol_ids":["??$FormatName@DPEBD@ReservedForLocalUse@@YA_NPEBDIAEAIPEAD@Z"]}
-{"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"]}
-{"@id":"?CheckIfValidCall@PackagedCreateProcess@@CAJPEAXPEBGAEA_N@Z","symbol_ids":["?CheckIfValidCall@PackagedCreateProcess@@CAJPEAXPEBGAEA_N@Z"]}
+{"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAL@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAL@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??1?$unique_any@Ufile_handle_traits@tlx@@@tlx@@QEAA@XZ","symbol_ids":["??1?$unique_any@Ufile_handle_traits@tlx@@@tlx@@QEAA@XZ"]}
+{"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?Free@GlobalHeap@Common@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?Free@GlobalHeap@Common@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
+{"@id":"?CheckIfValidCall@PackagedCreateProcess@@CAJPEAXPEBGAEA_N@Z","symbol_ids":["?CheckIfValidCall@PackagedCreateProcess@@CAJPEAXPEBGAEA_N@Z","PackagedCreateProcess::CheckIfValidCall"]}
 {"@id":"?ContextToObject@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","symbol_ids":["?ContextToObject@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"]}
 {"@id":"?FeedUntil@URL@@AEAAPEBGPEBGPEAVURL_STRING@@GGGG@Z","symbol_ids":["?FeedUntil@URL@@AEAAPEBGPEBGPEAVURL_STRING@@GGGG@Z"]}
 {"@id":"?GetCurrentSleepTime@TestExpirationTimer@details@tip@@AEBAI_J@Z","symbol_ids":["?GetCurrentSleepTime@TestExpirationTimer@details@tip@@AEBAI_J@Z"]}
@@ -11,7 +13,7 @@
 {"@id":"?wil_HasFeatureVariantTestState@@YAHIPEAEPEAIPEAW4wil_FeatureVariantPayloadKind@@@Z","symbol_ids":["?wil_HasFeatureVariantTestState@@YAHIPEAEPEAIPEAW4wil_FeatureVariantPayloadKind@@@Z"]}
 {"@id":"BaseRegGetClassKeyValueState","symbol_ids":["BaseRegGetClassKeyValueState"]}
 {"@id":"BrSignalBrokerEvent","symbol_ids":["BrSignalBrokerEvent"]}
-{"@id":"CAEnumCertTypes","symbol_ids":["CAEnumCertTypes","GetQueryProcessHandle","GetRpcClientThreadToken","IpcGetGlobalProperty","IpcpAllocMemory","MAPIAllocateBuffer"]}
+{"@id":"CAEnumCertTypes","symbol_ids":["CAEnumCertTypes","DwmpCreateSessionShutdownEvent","GetQueryProcessHandle","GetRpcClientThreadToken","IpcGetGlobalProperty","IpcpAllocMemory","MAPIAllocateBuffer"]}
 {"@id":"CheckEnumFlags","symbol_ids":["CheckEnumFlags"]}
 {"@id":"ConvertFrequencyToBandChannel","symbol_ids":["ConvertFrequencyToBandChannel"]}
 {"@id":"CreateAppxUrlHelper","symbol_ids":["CreateAppxUrlHelper"]}
@@ -66,9 +68,12 @@
 {"@id":"WinStationGetLastWinlogonNotification","symbol_ids":["WinStationGetLastWinlogonNotification"]}
 {"@id":"WmiSetSingleInstanceW","symbol_ids":["WmiSetSingleInstanceW"]}
 {"@id":"WsFreeHeap","symbol_ids":["WsFreeHeap"]}
+{"@id":"WtdsGetProcessId","symbol_ids":["WtdsGetProcessId"]}
 {"@id":"_PrivCopyOffloadStatus","symbol_ids":["_PrivCopyOffloadStatus"]}
+{"@id":"__imp_load_BrokeredGetFileAttributesW","symbol_ids":["__imp_load_BrokeredGetFileAttributesW"]}
 {"@id":"__imp_load_MIDL_user_free_Ext","symbol_ids":["__imp_load_MIDL_user_free_Ext"]}
 {"@id":"__imp_load_TermsrvGetWindowsDirectoryA","symbol_ids":["__imp_load_TermsrvGetWindowsDirectoryA"]}
+{"@id":"`anonymous namespace'::IsKnownVersion","symbol_ids":["`anonymous namespace'::IsKnownVersion"]}
 {"@id":"glGetIntegerv","symbol_ids":["glGetIntegerv"]}
 {"@id":"ldap_get_values_lenA","symbol_ids":["ldap_get_values_lenA"]}
 {"@id":"midiOutMessage","symbol_ids":["midiOutMessage"]}

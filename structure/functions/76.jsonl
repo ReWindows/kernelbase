@@ -1,3 +1,4 @@
+{"@id":"??$FindAllRunningTestsInMap@UProcessTestData@details@tip@@@details@tip@@YAXAEBV?$map@IU?$TestCase@UProcessTestData@details@tip@@@details@tip@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@@details_abi@3@@std@@AEAV?$vector@UTestIdentifier@details@tip@@U?$allocator@UTestIdentifier@details@tip@@@details_abi@3@@3@@Z","symbol_ids":["??$FindAllRunningTestsInMap@UProcessTestData@details@tip@@@details@tip@@YAXAEBV?$map@IU?$TestCase@UProcessTestData@details@tip@@@details@tip@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@@details_abi@3@@std@@AEAV?$vector@UTestIdentifier@details@tip@@U?$allocator@UTestIdentifier@details@tip@@@details_abi@3@@3@@Z","tip::details::FindAllRunningTestsInMap<tip::details::ProcessTestData>"]}
 {"@id":"?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z","symbol_ids":["?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z","BuildSegments"]}
 {"@id":"?CDPCreateActivityStoreInfoInternal@@YAJPEBD_NPEAPEAPEAX@Z","symbol_ids":["?CDPCreateActivityStoreInfoInternal@@YAJPEBD_NPEAPEAPEAX@Z"]}
 {"@id":"?CDPCreateBinaryHost@@YAJPEAPEAX0PEBDPEAPEAPEAX@Z","symbol_ids":["?CDPCreateBinaryHost@@YAJPEAPEAX0PEBDPEAPEAPEAX@Z","?CDPCreateBinaryHostInternal@@YAJPEAPEAX0PEBDPEAPEAPEAX@Z","?CDPCreateMessagingHost@@YAJPEAPEAX0PEBDPEAPEAPEAX@Z","?CDPCreateMessagingHostInternal@@YAJPEAPEAX0PEBDPEAPEAPEAX@Z"]}
@@ -22,7 +23,7 @@
 {"@id":"GetStateInteractionContext","symbol_ids":["GetStateInteractionContext"]}
 {"@id":"GetTickCount","symbol_ids":["GetTickCount"]}
 {"@id":"HSTRING_UserSize","symbol_ids":["HSTRING_UserSize","HSTRING_UserSize64"]}
-{"@id":"HttpWebSocketCompleteUpgrade","symbol_ids":["HttpWebSocketCompleteUpgrade","SymFunctionTableAccess64","WinHttpWebSocketCompleteUpgrade","myCoTaskMemRealloc"]}
+{"@id":"HttpWebSocketCompleteUpgrade","symbol_ids":["HttpWebSocketCompleteUpgrade","SymFunctionTableAccess64","WinHttpConnectionOnlyConvert","WinHttpWebSocketCompleteUpgrade","myCoTaskMemRealloc"]}
 {"@id":"IUnknown_Set#1","symbol_ids":["IUnknown_Set"]}
 {"@id":"IntlPercentEncodeNormalize#1","symbol_ids":["IntlPercentEncodeNormalize"]}
 {"@id":"MFCreateVideoOTA","symbol_ids":["MFCreateVideoOTA"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 11 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 12 member(s).
 namespace StateRepository::Cache::Entity {
 class Package_NoThrow {
 public:
@@ -11,6 +11,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Get@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z
     static long Get(::StateRepository::Cache::Manager_NoThrow &, int64_t, int, ::StateRepository::Cache::Entity::Package_NoThrow &, bool &);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetAreMrtResourcesRedirected@Package_NoThrow@Entity@Cache@StateRepository@@QEBA_NXZ
+    bool GetAreMrtResourcesRedirected() const;
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetByApplication@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z
     static long GetByApplication(::StateRepository::Cache::Manager_NoThrow &, int64_t, int, ::StateRepository::Cache::Entity::Package_NoThrow &, bool &);

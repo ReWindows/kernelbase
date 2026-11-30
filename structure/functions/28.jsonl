@@ -1,3 +1,4 @@
+{"@id":"<lambda_bbcd6e5d4e18732fca3cccff515bf568>::operator()","symbol_ids":["<lambda_bbcd6e5d4e18732fca3cccff515bf568>::operator()"]}
 {"@id":"??1AppxIntegrityCheck@ProcessCreationTraceProvider@@QEAA@XZ","symbol_ids":["??1AppxIntegrityCheck@ProcessCreationTraceProvider@@QEAA@XZ","ProcessCreationTraceProvider::AppxIntegrityCheck::~AppxIntegrityCheck"]}
 {"@id":"??4StoredTestData@details@tip@@QEAAAEAU012@$$QEAU012@@Z","symbol_ids":["??4StoredTestData@details@tip@@QEAAAEAU012@$$QEAU012@@Z"]}
 {"@id":"?CDPCreateAccountInternalForUser@@YAJPEBDG_KPEAPEAPEAX@Z","symbol_ids":["?CDPCreateAccountInternalForUser@@YAJPEBDG_KPEAPEAPEAX@Z"]}
@@ -55,6 +56,7 @@
 {"@id":"VariantToBooleanArrayAlloc","symbol_ids":["VariantToBooleanArrayAlloc"]}
 {"@id":"VariantToUInt32Array","symbol_ids":["VariantToUInt32Array"]}
 {"@id":"VidGetSystemInformation","symbol_ids":["VidGetSystemInformation"]}
+{"@id":"WerpAcquirePebLock","symbol_ids":["WerpAcquirePebLock"]}
 {"@id":"WinStationGetDeviceId","symbol_ids":["WinStationGetDeviceId"]}
 {"@id":"WlanGetProfileList","symbol_ids":["WlanGetProfileList"]}
 {"@id":"__imp_load_BaseRegGetVersion","symbol_ids":["__imp_load_BaseRegGetVersion"]}

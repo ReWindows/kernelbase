@@ -1,10 +1,12 @@
+{"@id":"<lambda_e8b0cf070f90aa6e95eb80243189105a>::operator()","symbol_ids":["<lambda_e8b0cf070f90aa6e95eb80243189105a>::operator()"]}
 {"@id":"??$FormatVersion@G@ReservedForLocalUse@@YA_NAEBUPACKAGE_VERSION@@IPEAIPEAG@Z","symbol_ids":["??$FormatVersion@G@ReservedForLocalUse@@YA_NAEBUPACKAGE_VERSION@@IPEAIPEAG@Z"]}
 {"@id":"?BreakUrls@@YAJPEAGPEAU_UrlParts@@PEBGPEAVShStrW@@1K@Z","symbol_ids":["?BreakUrls@@YAJPEAGPEAU_UrlParts@@PEBGPEAVShStrW@@1K@Z"]}
 {"@id":"?DefaultFindFirstCallback@DirectoryTreeWalker@Common@@CAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?DefaultFindFirstCallback@DirectoryTreeWalker@Common@@CAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z","symbol_ids":["?FreeProcessHeap@details@wil@@YAXPEAX@Z","?MemoryFree@@YAXPEAX@Z"]}
+{"@id":"?GetIsPackageMsixvcFromSRCache@AppIntegrityExtensions@@CAJPEBGPEA_N@Z","symbol_ids":["?GetIsPackageMsixvcFromSRCache@AppIntegrityExtensions@@CAJPEBGPEA_N@Z"]}
 {"@id":"?IsAppContainerToken@AppContainerRegistration@@CAJPEAXPEAH@Z","symbol_ids":["?IsAppContainerToken@AppContainerRegistration@@CAJPEAXPEAH@Z","AppContainerRegistration::IsAppContainerToken"]}
 {"@id":"?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@@Z","symbol_ids":["?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@@Z","Logging::LogEvent"]}
-{"@id":"?Log_IfFailedMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ","symbol_ids":["?Log_IfFailedMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"]}
+{"@id":"?Log_IfFailedMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ","symbol_ids":["?Log_IfFailedMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ","wil::details::in1diag3::Log_IfFailedMsg"]}
 {"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@PEAX@2@@Z","symbol_ids":["?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@PEAX@2@@Z","?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@2@@Z"]}
 {"@id":"ASN1char32string_cmp","symbol_ids":["ASN1char32string_cmp"]}
@@ -39,6 +41,7 @@
 {"@id":"IsBaseCheckElevationPresent","symbol_ids":["IsBaseCheckElevationPresent","IsBaseDestroyVDMEnvironmentPresent","IsBaseElevationPostProcessingPresent","IsBaseIsDosApplicationPresent","IsBaseUpdateVDMEntryPresent","IsBaseWriteErrorElevationRequiredEventPresent","IsBasepAppContainerEnvironmentExtensionPresent","IsBasepAppXExtensionPresent","IsBasepCheckWebBladeHashesPresent","IsBasepCheckWinSaferRestrictionsPresent","IsBasepConstructSxsCreateProcessMessagePresent","IsBasepFreeAppCompatDataPresent","IsBasepGetAppCompatDataPresent","IsBasepInitAppCompatDataPresent","IsBasepIsProcessAllowedPresent","IsBasepProcessInvalidImagePresent","IsBasepQueryAppCompatPresent","IsBasepQueryModuleChpeSettingsPresent","IsBasepReleaseSxsCreateProcessUtilityStructPresent","IsNtVdm64CreateProcessInternalWPresent","IsRaiseInvalid16BitExeErrorPresent"]}
 {"@id":"IsValidURLEdge","symbol_ids":["IsValidURLEdge"]}
 {"@id":"JetRetrieveColumns","symbol_ids":["JetRetrieveColumns"]}
+{"@id":"LocalBaseRegGetKeySecurity","symbol_ids":["LocalBaseRegGetKeySecurity"]}
 {"@id":"MFCreateDeviceSourceActivate","symbol_ids":["MFCreateDeviceSourceActivate"]}
 {"@id":"MFCreateMemoryBuffer","symbol_ids":["MFCreateMemoryBuffer"]}
 {"@id":"MsiSetExternalUIA","symbol_ids":["MsiSetExternalUIA"]}
@@ -64,4 +67,3 @@
 {"@id":"WinHttpProbeConnectivity","symbol_ids":["WinHttpProbeConnectivity"]}
 {"@id":"WinList_GetShellWindows","symbol_ids":["WinList_GetShellWindows"]}
 {"@id":"WinReGetConfig","symbol_ids":["WinReGetConfig"]}
-{"@id":"sqlite3_autovacuum_pages","symbol_ids":["sqlite3_autovacuum_pages"]}

@@ -16,13 +16,16 @@
 {"@id":"DafCreateAssociationContextFromOobBlob","symbol_ids":["DafCreateAssociationContextFromOobBlob"]}
 {"@id":"DsReadNgcKeyW","symbol_ids":["DsReadNgcKeyW"]}
 {"@id":"EdpUtilFreeEnterpriseContext","symbol_ids":["EdpUtilFreeEnterpriseContext"]}
+{"@id":"FWEnumHyperVPorts0","symbol_ids":["FWEnumHyperVPorts0"]}
 {"@id":"FaxRemoveOutboundRule","symbol_ids":["FaxRemoveOutboundRule"]}
 {"@id":"FlushViewOfFile","symbol_ids":["FlushViewOfFile"]}
+{"@id":"FwpmProviderContextAdd3","symbol_ids":["FwpmProviderContextAdd3"]}
 {"@id":"GET_CP_HASH_NODE","symbol_ids":["GET_CP_HASH_NODE"]}
 {"@id":"GdipAddPathArcI","symbol_ids":["GdipAddPathArcI"]}
 {"@id":"GdipDeleteCachedBitmap","symbol_ids":["GdipDeleteCachedBitmap"]}
 {"@id":"GdipGetImageEncoders","symbol_ids":["GdipGetImageEncoders"]}
 {"@id":"GdipGetPropertyItemSize","symbol_ids":["GdipGetPropertyItemSize"]}
+{"@id":"GetAnimationScenarioNameFromGUID","symbol_ids":["GetAnimationScenarioNameFromGUID"]}
 {"@id":"GetBatMeterIconAnimationUpdate","symbol_ids":["GetBatMeterIconAnimationUpdate"]}
 {"@id":"GetCompressedFileSizeA","symbol_ids":["GetCompressedFileSizeA"]}
 {"@id":"GetGadgetFlags","symbol_ids":["GetGadgetFlags","GetGadgetStyle"]}
@@ -57,6 +60,7 @@
 {"@id":"WNetGetLastErrorW","symbol_ids":["WNetGetLastErrorW"]}
 {"@id":"WTSVirtualChannelQuery","symbol_ids":["WTSVirtualChannelQuery"]}
 {"@id":"WerpGetStoreType","symbol_ids":["WerpGetStoreType"]}
+{"@id":"WilFailureWatcherUnsubscribe","symbol_ids":["WilFailureWatcherUnsubscribe"]}
 {"@id":"WinBioEnumBiometricUnits","symbol_ids":["WinBioEnumBiometricUnits"]}
 {"@id":"WmiNotificationRegistrationA","symbol_ids":["WmiNotificationRegistrationA","WmiNotificationRegistrationW"]}
 {"@id":"_StrCmpNA","symbol_ids":["_StrCmpNA"]}

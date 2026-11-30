@@ -8,7 +8,7 @@
 {"@id":"BasepGetNameNonVolatileFromReg","symbol_ids":["BasepGetNameNonVolatileFromReg"]}
 {"@id":"BasepOpenBaseObjectDirectory","symbol_ids":["BasepOpenBaseObjectDirectory"]}
 {"@id":"BrCreateBrokerInstance","symbol_ids":["BrCreateBrokerInstance"]}
-{"@id":"CACertTypeGetSecurity","symbol_ids":["CACertTypeGetSecurity","CAEnumNextCA","CAEnumNextCertType","CAGetCASecurity","DrtGetCacheStatsEx","RfxVmtGetDataAvailableEvent"]}
+{"@id":"CACertTypeGetSecurity","symbol_ids":["CACertTypeGetSecurity","CAEnumNextCA","CAEnumNextCertType","CAGetCASecurity","DrtGetCacheStatsEx","MilCompositionEngine_CreateChannel","RfxVmtGetDataAvailableEvent"]}
 {"@id":"CheckIsMSIXPackage","symbol_ids":["CheckIsMSIXPackage"]}
 {"@id":"CopyNameGraftNow","symbol_ids":["CopyNameGraftNow"]}
 {"@id":"CreateDataAdviseHolder","symbol_ids":["CreateDataAdviseHolder"]}

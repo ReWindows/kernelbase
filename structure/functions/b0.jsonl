@@ -27,6 +27,7 @@
 {"@id":"DnsGetNrptRuleNamesList","symbol_ids":["DnsGetNrptRuleNamesList","NlaGetCaptivePortalHosts","UrlCacheGetContentPaths"]}
 {"@id":"DrtGetInstanceName","symbol_ids":["DrtGetInstanceName"]}
 {"@id":"DsReplicaUpdateRefsW","symbol_ids":["DsReplicaUpdateRefsW"]}
+{"@id":"FWSetHyperVVMConfig0","symbol_ids":["FWSetHyperVVMConfig0"]}
 {"@id":"GetEightBitStringToUnicodeSizeRoutine","symbol_ids":["GetEightBitStringToUnicodeSizeRoutine"]}
 {"@id":"GetPerTcpConnectionEStats","symbol_ids":["GetPerTcpConnectionEStats"]}
 {"@id":"GetSecurityDescriptorGroup","symbol_ids":["GetSecurityDescriptorGroup","GetSecurityDescriptorOwner"]}

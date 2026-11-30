@@ -1,4 +1,3 @@
-{"@id":"<lambda_9125fd98a9c21b66cbe47ca227d157f1>::operator()","symbol_ids":["<lambda_9125fd98a9c21b66cbe47ca227d157f1>::operator()"]}
 {"@id":"??$FormatResourceId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEADPEA_N@Z","symbol_ids":["??$FormatResourceId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEADPEA_N@Z"]}
 {"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAC@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0EAAAAAAAAAAC@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?CStdAsyncStubBuffer2_Release@@YAKPEAUIRpcStubBuffer@@@Z","symbol_ids":["?CStdAsyncStubBuffer2_Release@@YAKPEAUIRpcStubBuffer@@@Z","?CStdAsyncStubBuffer_AddRef@@YAKPEAUIRpcStubBuffer@@@Z","?CStdAsyncStubBuffer_Release@@YAKPEAUIRpcStubBuffer@@@Z","?CStdStubBuffer2_CountRefs@@YAKPEAUIRpcStubBuffer@@@Z","CStdStubBuffer_CountRefs"]}
@@ -34,6 +33,7 @@
 {"@id":"InternetTimeToSystemTimeA","symbol_ids":["InternetTimeToSystemTimeA"]}
 {"@id":"JetBeginTransaction","symbol_ids":["JetBeginTransaction","JetCloseFile","JetEndExternalBackupInstance","JetResetSessionContext","JetStopBackupInstance","JetStopServiceInstance","JetTerm","JetTruncateLogInstance"]}
 {"@id":"JsGetIndexedProperty","symbol_ids":["JsGetIndexedProperty","JsGetProperty"]}
+{"@id":"LocalSize","symbol_ids":["LocalSize"]}
 {"@id":"MQCreateQueue","symbol_ids":["MQCreateQueue"]}
 {"@id":"MakeNamedLocaleHashNode","symbol_ids":["MakeNamedLocaleHashNode"]}
 {"@id":"NcsiGetWebProbeConfig","symbol_ids":["NcsiGetWebProbeConfig"]}

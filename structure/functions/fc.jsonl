@@ -14,7 +14,6 @@
 {"@id":"BasepCreateProcessParameters","symbol_ids":["BasepCreateProcessParameters"]}
 {"@id":"BrDeleteBrokerInstance","symbol_ids":["BrDeleteBrokerInstance","BrInitializeBrokerInstance"]}
 {"@id":"CAGetCertTypeExtensions","symbol_ids":["CAGetCertTypeExtensions"]}
-{"@id":"CMP_Get_Device_ID_List","symbol_ids":["CMP_Get_Device_ID_List","CM_Get_Device_ID_ListW"]}
 {"@id":"CertFindCTLInStore","symbol_ids":["CertFindCTLInStore"]}
 {"@id":"CoInternetCanonicalizeIUriEdge","symbol_ids":["CoInternetCanonicalizeIUriEdge"]}
 {"@id":"CoInternetIsFeatureEnabledForUrl","symbol_ids":["CoInternetIsFeatureEnabledForUrl"]}
@@ -71,4 +70,3 @@
 {"@id":"myVariantCopy","symbol_ids":["myVariantCopy","myVariantCopyInd"]}
 {"@id":"sqlite3_vfs_register","symbol_ids":["sqlite3_vfs_register"]}
 {"@id":"usearch_close","symbol_ids":["usearch_close"]}
-{"@id":"wil_details_FeatureStateCache_GetCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_GetCachedFeatureEnabledState"]}

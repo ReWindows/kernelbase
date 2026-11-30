@@ -1,8 +1,9 @@
 {"@id":"<lambda_fb90f7735ed610e185a14d6d04416b95>::operator()","symbol_ids":["<lambda_fb90f7735ed610e185a14d6d04416b95>::operator()"]}
 {"@id":"?GetAppContainerSid@SidHelper@Common@@SAJPEAXPEAW4_APPCONTAINER_SID_TYPE@@K0@Z","symbol_ids":["?GetAppContainerSid@SidHelper@Common@@SAJPEAXPEAW4_APPCONTAINER_SID_TYPE@@K0@Z","Common::SidHelper::GetAppContainerSid"]}
 {"@id":"?InternalForkingSupport_ShouldUseEdge@@YA?B_NXZ","symbol_ids":["?InternalForkingSupport_ShouldUseEdge@@YA?B_NXZ"]}
-{"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z","symbol_ids":["?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"]}
+{"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z","symbol_ids":["?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z","wil::details::IsFeatureConfigured"]}
 {"@id":"?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z","symbol_ids":["?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z"]}
+{"@id":"?record_usage@failure_subscription_manager@details@wil@@AEAAXKAEBUWilFailureSubscriptionInfo@@K@Z","symbol_ids":["?record_usage@failure_subscription_manager@details@wil@@AEAAXKAEBUWilFailureSubscriptionInfo@@K@Z"]}
 {"@id":"BaseFiberStart$filt$0","symbol_ids":["BaseFiberStart$filt$0"]}
 {"@id":"BrGetBrokeredAppState","symbol_ids":["BrGetBrokeredAppState"]}
 {"@id":"Cab_GetFileSizeList","symbol_ids":["Cab_GetFileSizeList"]}
@@ -55,5 +56,4 @@
 {"@id":"VarParseNumFromStr","symbol_ids":["VarParseNumFromStr"]}
 {"@id":"WerpRegisterDumpCollection$fin$0","symbol_ids":["WerpRegisterDumpCollection$fin$0"]}
 {"@id":"WinHttpFreeProxyResult","symbol_ids":["WinHttpFreeProxyResult"]}
-{"@id":"`anonymous namespace'::HRESULT_FROM_NTSTATUS","symbol_ids":["`anonymous namespace'::HRESULT_FROM_NTSTATUS"]}
 {"@id":"wil::details::ThreadFailureCallbackFn<<lambda_d4c77733b30bd7fcbe0b73416ac93806> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_d4c77733b30bd7fcbe0b73416ac93806> >::NotifyFailure"]}

@@ -19,6 +19,7 @@
 {"@id":"EnumResourceTypesExW","symbol_ids":["EnumResourceTypesExW"]}
 {"@id":"FDSA_InsertItem","symbol_ids":["FDSA_InsertItem"]}
 {"@id":"FaxAddOutboundRuleW","symbol_ids":["FaxAddOutboundRuleW"]}
+{"@id":"FwCopyHyperVPort","symbol_ids":["FwCopyHyperVPort"]}
 {"@id":"GetAllHostNames","symbol_ids":["GetAllHostNames"]}
 {"@id":"GetAllPackagesToBeInstalledForSetupPhase","symbol_ids":["GetAllPackagesToBeInstalledForSetupPhase"]}
 {"@id":"GetFileVersionInfoA","symbol_ids":["GetFileVersionInfoA"]}

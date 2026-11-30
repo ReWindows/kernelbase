@@ -5,13 +5,13 @@
 {"@id":"?KccExecuteTask@@YAKKPEAT__MIDL_drsuapi_0029@@@Z","symbol_ids":["?KccExecuteTask@@YAKKPEAT__MIDL_drsuapi_0029@@@Z"]}
 {"@id":"?TpmSetInstance@@YAEPEAVCTpmCoreClass@@@Z","symbol_ids":["?TpmSetInstance@@YAEPEAVCTpmCoreClass@@@Z"]}
 {"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z","symbol_ids":["?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"]}
+{"@id":"?WerpValidateHeapSignature@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z","symbol_ids":["?WerpValidateHeapSignature@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z","WerpValidateHeapSignature"]}
 {"@id":"AppXIUriToFileIUri","symbol_ids":["AppXIUriToFileIUri"]}
 {"@id":"AuthziInitializeAuditParams","symbol_ids":["AuthziInitializeAuditParams"]}
 {"@id":"BaseValidateFQDnsName","symbol_ids":["BaseValidateFQDnsName"]}
 {"@id":"BufferPointerPacketsInteractionContext","symbol_ids":["BufferPointerPacketsInteractionContext"]}
 {"@id":"CfAbortOperation","symbol_ids":["CfAbortOperation"]}
 {"@id":"ClusterGroupOpenEnum","symbol_ids":["ClusterGroupOpenEnum"]}
-{"@id":"CmsInternalGetContainerActivityInfos","symbol_ids":["CmsInternalGetContainerActivityInfos"]}
 {"@id":"CoAddRefServerProcess","symbol_ids":["CoAddRefServerProcess"]}
 {"@id":"CsrBaseClientConnectToServer","symbol_ids":["CsrBaseClientConnectToServer"]}
 {"@id":"DafStartWriteCeremonyData","symbol_ids":["DafStartWriteCeremonyData"]}
@@ -20,6 +20,7 @@
 {"@id":"DsCrackNamesW#1","symbol_ids":["DsCrackNamesW"]}
 {"@id":"DsInitialize","symbol_ids":["DsInitialize"]}
 {"@id":"EqualDomainSid","symbol_ids":["EqualDomainSid"]}
+{"@id":"FWGetHyperVVMConfig0","symbol_ids":["FWGetHyperVVMConfig0"]}
 {"@id":"FillConsoleOutput","symbol_ids":["FillConsoleOutput"]}
 {"@id":"FindSortHashNode","symbol_ids":["FindSortHashNode"]}
 {"@id":"FwAuthorizedAppEncode","symbol_ids":["FwAuthorizedAppEncode"]}
@@ -57,6 +58,7 @@
 {"@id":"WNetGetNetworkInformationA","symbol_ids":["WNetGetNetworkInformationA"]}
 {"@id":"WSAGetLastError","symbol_ids":["WSAGetLastError"]}
 {"@id":"WerpStitchedMinidumpVmPostReadCallback","symbol_ids":["WerpStitchedMinidumpVmPostReadCallback"]}
+{"@id":"WinHttpRegisterProxyChangeNotification","symbol_ids":["WinHttpRegisterProxyChangeNotification"]}
 {"@id":"WlanGetInterfaceCapability","symbol_ids":["WlanGetInterfaceCapability"]}
 {"@id":"__imp_load_BasepReleaseSxsCreateProcessUtilityStruct","symbol_ids":["__imp_load_BasepReleaseSxsCreateProcessUtilityStruct"]}
 {"@id":"__imp_load_ConvertStringSidToSidW","symbol_ids":["__imp_load_ConvertStringSidToSidW"]}

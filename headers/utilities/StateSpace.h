@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 35 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 34 member(s).
 class StateSpace {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,9 +16,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z
     long CreateSystemAppDataRoamingSubkey(HKEY__* *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z
-    static long CreateWithSid(void *, unsigned short const *, StateSpace * *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z
     long GetHive(int, HKEY__* *);

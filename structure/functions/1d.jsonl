@@ -2,6 +2,7 @@
 {"@id":"?GetAMSubtypeFromD3DFormat@@YA?AU_GUID@@I@Z","symbol_ids":["?GetAMSubtypeFromD3DFormat@@YA?AU_GUID@@I@Z"]}
 {"@id":"?GetPackageFamilyName@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z","symbol_ids":["?GetPackageFamilyName@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z"]}
 {"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z","symbol_ids":["?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z","wil::details_abi::SemaphoreValue::GetValueFromSemaphore"]}
+{"@id":"?ReportFeatureToggleUsageAssert@FeatureToggleTelemetry@details@wil@@SAXW4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GIAEBUWilFailureReport@@@Z","symbol_ids":["?ReportFeatureToggleUsageAssert@FeatureToggleTelemetry@details@wil@@SAXW4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GIAEBUWilFailureReport@@@Z"]}
 {"@id":"AreAnyAccessesGranted","symbol_ids":["AreAnyAccessesGranted"]}
 {"@id":"AuthziQuerySecurityAttributes","symbol_ids":["AuthziQuerySecurityAttributes"]}
 {"@id":"BasepGetNameFromReg","symbol_ids":["BasepGetNameFromReg"]}
@@ -28,6 +29,7 @@
 {"@id":"GetMenuInfo","symbol_ids":["GetMenuInfo"]}
 {"@id":"GetMimeStreamFromMessage","symbol_ids":["GetMimeStreamFromMessage"]}
 {"@id":"GetStdHandle","symbol_ids":["GetStdHandle"]}
+{"@id":"GlobalUnlock$fin$1","symbol_ids":["GlobalUnlock$fin$1"]}
 {"@id":"HeapDestroy","symbol_ids":["HeapDestroy"]}
 {"@id":"HvciGetConfigFromVBSKey","symbol_ids":["HvciGetConfigFromVBSKey"]}
 {"@id":"MFCreateSampleGrabberSinkActivate","symbol_ids":["MFCreateSampleGrabberSinkActivate"]}
@@ -56,6 +58,7 @@
 {"@id":"WSDCreateMetadataAgent","symbol_ids":["WSDCreateMetadataAgent"]}
 {"@id":"WinStationRcmShadow2","symbol_ids":["WinStationRcmShadow2"]}
 {"@id":"WinStationWaitSystemEvent","symbol_ids":["WinStationWaitSystemEvent"]}
+{"@id":"_FindMemBlockByAddress","symbol_ids":["_FindMemBlockByAddress"]}
 {"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}
 {"@id":"__imp_load_SRCache_AllocStringBuffer","symbol_ids":["__imp_load_SRCache_AllocStringBuffer"]}
 {"@id":"sqlite3_backup_init","symbol_ids":["sqlite3_backup_init"]}

@@ -1,7 +1,8 @@
+{"@id":"<lambda_a122d692990b4d13c625190cd13e268a>::operator()","symbol_ids":["<lambda_a122d692990b4d13c625190cd13e268a>::operator()"]}
 {"@id":"?Close@StateLock@@SAJPEAU_HSTATE_LOCK@@@Z","symbol_ids":["?Close@StateLock@@SAJPEAU_HSTATE_LOCK@@@Z"]}
 {"@id":"?FindDiscoveryServiceAsync@@YAJPEAXPEBGP6AX0J1H@Z@Z","symbol_ids":["?FindDiscoveryServiceAsync@@YAJPEAXPEBGP6AX0J1H@Z@Z"]}
 {"@id":"?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z","symbol_ids":["?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z","Common::RegistryKey::GetStringValue"]}
-{"@id":"?wil_details_FlushFeatureUsageCache@@YAXPEAX@Z","symbol_ids":["?wil_details_FlushFeatureUsageCache@@YAXPEAX@Z"]}
+{"@id":"?wil_details_FlushFeatureUsageCache@@YAXPEAX@Z","symbol_ids":["?wil_details_FlushFeatureUsageCache@@YAXPEAX@Z","wil_details_FlushFeatureUsageCache"]}
 {"@id":"AppContainerDeriveSidFromMoniker","symbol_ids":["AppContainerDeriveSidFromMoniker"]}
 {"@id":"AppContainerFreeMemory","symbol_ids":["AppContainerFreeMemory","AppXFreeMemory"]}
 {"@id":"BasepProcessNameGrafting","symbol_ids":["BasepProcessNameGrafting"]}
@@ -17,7 +18,6 @@
 {"@id":"CryptStringToBinaryA","symbol_ids":["CryptStringToBinaryA"]}
 {"@id":"D3DKMTSetVidPnSourceHwProtection","symbol_ids":["D3DKMTSetVidPnSourceHwProtection"]}
 {"@id":"DevObjRestartDevices","symbol_ids":["DevObjRestartDevices"]}
-{"@id":"DmGetKeyFromContext","symbol_ids":["DmGetKeyFromContext"]}
 {"@id":"DsWriteAccountSpnA","symbol_ids":["DsWriteAccountSpnA"]}
 {"@id":"DuplicateTokenEx","symbol_ids":["DuplicateTokenEx"]}
 {"@id":"EditConditionalAceClaims","symbol_ids":["EditConditionalAceClaims"]}
@@ -44,6 +44,7 @@
 {"@id":"IsDWORDProperty","symbol_ids":["IsDWORDProperty","IsStringProperty"]}
 {"@id":"KIsDeveloperModeEnabled","symbol_ids":["KIsDeveloperModeEnabled"]}
 {"@id":"LanguageListAsMuiForm","symbol_ids":["LanguageListAsMuiForm"]}
+{"@id":"LocalBaseRegSetValue","symbol_ids":["LocalBaseRegSetValue"]}
 {"@id":"LogonIdFromWinStationNameA","symbol_ids":["LogonIdFromWinStationNameA"]}
 {"@id":"LsaICLookupNamesWithCreds","symbol_ids":["LsaICLookupNamesWithCreds"]}
 {"@id":"LsaIGetRemoteCredGuardLogonBuffer","symbol_ids":["LsaIGetRemoteCredGuardLogonBuffer"]}

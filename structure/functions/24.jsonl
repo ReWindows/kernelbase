@@ -2,12 +2,13 @@
 {"@id":"??$FormatArchitecture@DPEBD@ReservedForLocalUse@@YA_NIIPEAIPEAD@Z","symbol_ids":["??$FormatArchitecture@DPEBD@ReservedForLocalUse@@YA_NIIPEAIPEAD@Z"]}
 {"@id":"??$IsPublisherValid@GPEBG@ReservedForLocalUse@@YA_NPEBGAEAI@Z","symbol_ids":["??$IsPublisherValid@GPEBG@ReservedForLocalUse@@YA_NPEBGAEAI@Z"]}
 {"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
-{"@id":"??$_Med3_unchecked@PEAUAggregateReport@details@tip@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@details@tip@@00U?$less@X@0@@Z","symbol_ids":["??$_Med3_unchecked@PEAUAggregateReport@details@tip@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@details@tip@@00U?$less@X@0@@Z"]}
+{"@id":"??$_Med3_unchecked@PEAUAggregateReport@details@tip@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@details@tip@@00U?$less@X@0@@Z","symbol_ids":["??$_Med3_unchecked@PEAUAggregateReport@details@tip@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@details@tip@@00U?$less@X@0@@Z","std::_Med3_unchecked<tip::details::AggregateReport *,std::less<void> >"]}
 {"@id":"?CleanBrowserEmulationCache@@YAJH@Z","symbol_ids":["?CleanBrowserEmulationCache@@YAJH@Z","?CoInternetSetBrowserUserAgentMode@@YAJH@Z","CoInternetSetCVListPlatform","CoInternetSetUserAgentPlatform","RestrictHTTP2","SetEnterpriseModeBrowserEmulation","SetSQMOption"]}
 {"@id":"?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z","symbol_ids":["?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z","URL::FeedPort"]}
 {"@id":"?GetIsEffectiveSupportedUsersMultiple@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N@Z","symbol_ids":["?GetIsEffectiveSupportedUsersMultiple@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N@Z"]}
 {"@id":"?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z","symbol_ids":["?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z"]}
 {"@id":"?ProcessGroupPolicyCompletedExInternal@@YAKPEAU_GUID@@_KKJ@Z","symbol_ids":["?ProcessGroupPolicyCompletedExInternal@@YAKPEAU_GUID@@_KKJ@Z","ProcessGroupPolicyCompletedEx"]}
+{"@id":"?unsubscribe@failure_subscription_manager@details@wil@@QEAAXKPEAUHWILFAILUREWATCH__@@K@Z","symbol_ids":["?unsubscribe@failure_subscription_manager@details@wil@@QEAAXKPEAUHWILFAILUREWATCH__@@K@Z"]}
 {"@id":"CM_Get_Device_Interface_List_Size_ExW","symbol_ids":["CM_Get_Device_Interface_List_Size_ExW"]}
 {"@id":"CertGetCertificateContextProperty","symbol_ids":["CertGetCertificateContextProperty"]}
 {"@id":"CommitUrlCacheEntryA","symbol_ids":["CommitUrlCacheEntryA"]}
@@ -55,6 +56,7 @@
 {"@id":"SHSetInstanceExplorer","symbol_ids":["SHSetInstanceExplorer","TrackingProtectionInitialize","`anonymous namespace'::IsoSetMainDispatcher","`anonymous namespace'::ProcessSetRefCountIUnknown"]}
 {"@id":"SQLErrorW","symbol_ids":["SQLErrorW"]}
 {"@id":"SetFilePointer","symbol_ids":["SetFilePointer"]}
+{"@id":"SpInfFilenameFromHandle","symbol_ids":["SpInfFilenameFromHandle","SpInfGetOriginalInfName"]}
 {"@id":"SpInfGetLineCountFromSection","symbol_ids":["SpInfGetLineCountFromSection"]}
 {"@id":"SspiGetComputerNameForSPN","symbol_ids":["SspiGetComputerNameForSPN"]}
 {"@id":"TetheringAuthorize","symbol_ids":["TetheringAuthorize"]}

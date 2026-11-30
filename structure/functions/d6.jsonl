@@ -7,7 +7,6 @@
 {"@id":"AppCacheDeleteGroup","symbol_ids":["AppCacheDeleteGroup","AppCacheDeleteIEGroup","DeleteApplicationEligibilityForPrelaunch","DhcpAcquireParameters","DhcpAcquireParametersByBroadcast","DhcpReleaseParameters","DhcpStaticRefreshParams","Dhcpv6AcquireParameters","Dhcpv6ReleaseParameters","DnsRemoveNrptRule","DsValidateSubnetNameW","GetSessionIdFromEndpointId","I_BrowserResetNetlogonState","I_BrowserResetStatistics","NetworkIsolationDiagnoseConnectFailure","WcmCheckCapabilityStatus","pSetupUninstallCatalog"]}
 {"@id":"AuthzEvaluateSacl","symbol_ids":["AuthzEvaluateSacl"]}
 {"@id":"BSTR_UserUnmarshal","symbol_ids":["BSTR_UserUnmarshal"]}
-{"@id":"BaseRegDeleteValueInternal","symbol_ids":["BaseRegDeleteValueInternal"]}
 {"@id":"BasepRemoteFile","symbol_ids":["BasepRemoteFile"]}
 {"@id":"BeginPaint","symbol_ids":["BeginPaint"]}
 {"@id":"CM_Locate_DevNode_ExW","symbol_ids":["CM_Locate_DevNode_ExW"]}
@@ -18,7 +17,7 @@
 {"@id":"CreateTunnel","symbol_ids":["CreateTunnel"]}
 {"@id":"CryptVerifyDetachedMessageSignature","symbol_ids":["CryptVerifyDetachedMessageSignature"]}
 {"@id":"DCompositionAttachMouseDragToHwnd","symbol_ids":["DCompositionAttachMouseDragToHwnd","DCompositionAttachMouseWheelToHwnd"]}
-{"@id":"DhcpIsEnabled","symbol_ids":["DhcpIsEnabled","DhcpIsMeteredDetected","InternetIsSuffixDomain","InternetIsSuffixTld","IsDotlessTld","IsFullDCInSiteForNetlogon","IsRODCInSiteForNetlogon"]}
+{"@id":"DhcpIsEnabled","symbol_ids":["DhcpIsEnabled","DhcpIsMeteredDetected","InternetIsSuffixDomain","InternetIsSuffixTld","IsFullDCInSiteForNetlogon","IsRODCInSiteForNetlogon"]}
 {"@id":"DismGetMountedImageInfo","symbol_ids":["DismGetMountedImageInfo"]}
 {"@id":"EnterprisePolicyManagerStore_DeleteProviderContextSidAreaPolicy","symbol_ids":["EnterprisePolicyManagerStore_DeleteProviderContextSidAreaPolicy","SLRegisterPlugin","WSNotifyPackageInstalled"]}
 {"@id":"EnumMonitorsW","symbol_ids":["EnumMonitorsW","EnumPortsW"]}
@@ -47,7 +46,6 @@
 {"@id":"RoGetAgileReference","symbol_ids":["RoGetAgileReference"]}
 {"@id":"SHCreateThreadWithHandle#1","symbol_ids":["SHCreateThreadWithHandle"]}
 {"@id":"SHLoadFilterFromStream","symbol_ids":["SHLoadFilterFromStream"]}
-{"@id":"SamIFreeAuthzSecurityAttributesInfo","symbol_ids":["SamIFreeAuthzSecurityAttributesInfo"]}
 {"@id":"SampExamineSid","symbol_ids":["SampExamineSid"]}
 {"@id":"SampExistsDsLoopback","symbol_ids":["SampExistsDsLoopback"]}
 {"@id":"ServiceTriggerEnumerateTransferredSockets","symbol_ids":["ServiceTriggerEnumerateTransferredSockets"]}

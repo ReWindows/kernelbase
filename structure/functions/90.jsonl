@@ -1,6 +1,6 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_2dc8c16b065ff3f125398c2fa221b2b5>@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_2dc8c16b065ff3f125398c2fa221b2b5>@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
+{"@id":"<lambda_e8875fec378b88216aa81e8b13f5dfd4>::operator()","symbol_ids":["<lambda_e8875fec378b88216aa81e8b13f5dfd4>::operator()"]}
 {"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z","symbol_ids":["?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z","ARI::DependencyMiniRepository::BuildFilenameForPackageForUserSid"]}
-{"@id":"?CheckBuiltInAccountUser@@YAJAEA_N@Z","symbol_ids":["?CheckBuiltInAccountUser@@YAJAEA_N@Z","CheckBuiltInAccountUser"]}
+{"@id":"?CheckBuiltInAccountUser@@YAJAEA_N@Z","symbol_ids":["?CheckBuiltInAccountUser@@YAJAEA_N@Z"]}
 {"@id":"?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?GetSecureSystemAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetSecureSystemAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetSecureSystemAppDataFolder"]}
 {"@id":"?LoadDependencyMiniRepository@Globals@ARI@@SAJPEAU_HEADER@DependencyMiniRepository@2@PEBGPEAVProcessPackageGraphEntry@2@@Z","symbol_ids":["?LoadDependencyMiniRepository@Globals@ARI@@SAJPEAU_HEADER@DependencyMiniRepository@2@PEBGPEAVProcessPackageGraphEntry@2@@Z","ARI::Globals::LoadDependencyMiniRepository"]}
@@ -48,10 +48,10 @@
 {"@id":"Int_FwValidateComplianceAndReduceMainModeRuleToVersion","symbol_ids":["Int_FwValidateComplianceAndReduceMainModeRuleToVersion"]}
 {"@id":"InternetGetCookieExA","symbol_ids":["InternetGetCookieExA"]}
 {"@id":"LCIERevertAllPICConfigurations","symbol_ids":["LCIERevertAllPICConfigurations"]}
+{"@id":"LocalSize$fin$1","symbol_ids":["LocalSize$fin$1"]}
 {"@id":"LsaIExtractTargetInfo","symbol_ids":["LsaIExtractTargetInfo"]}
 {"@id":"MFEndRegisterWorkQueueWithMMCSS","symbol_ids":["MFEndRegisterWorkQueueWithMMCSS"]}
 {"@id":"NgcDecryptWithUserIdKeySilent","symbol_ids":["NgcDecryptWithUserIdKeySilent","NgcSignWithUserIdKeySilent"]}
-{"@id":"OpenCurrentUserInternal","symbol_ids":["OpenCurrentUserInternal"]}
 {"@id":"OpenSortingKey","symbol_ids":["OpenSortingKey"]}
 {"@id":"PFXImportCertStore","symbol_ids":["PFXImportCertStore"]}
 {"@id":"PropVariantChangeType","symbol_ids":["PropVariantChangeType"]}

@@ -1,3 +1,4 @@
+{"@id":"<lambda_8f2f2148f6814b2db7b3fbde8ed275de>::operator()","symbol_ids":["<lambda_8f2f2148f6814b2db7b3fbde8ed275de>::operator()"]}
 {"@id":"??1key_cache@TipRegistryStorage@details@tip@@QEAA@XZ","symbol_ids":["??1key_cache@TipRegistryStorage@details@tip@@QEAA@XZ"]}
 {"@id":"?GetPackagedDataForFile@ExtendedPackagedAppContext@@QEAAJPEBGPEAX_N@Z","symbol_ids":["?GetPackagedDataForFile@ExtendedPackagedAppContext@@QEAAJPEBGPEAX_N@Z","ExtendedPackagedAppContext::GetPackagedDataForFile"]}
 {"@id":"?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z","symbol_ids":["?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z","StateAtom::ReadSetting"]}
@@ -11,6 +12,8 @@
 {"@id":"CoQueryProxyBlanket","symbol_ids":["CoQueryProxyBlanket"]}
 {"@id":"ConvertStringSidToSidA","symbol_ids":["ConvertStringSidToSidA"]}
 {"@id":"CreateVssExamineWriterMetadataInternal","symbol_ids":["CreateVssExamineWriterMetadataInternal"]}
+{"@id":"DCompositionCreateInteractionStats","symbol_ids":["DCompositionCreateInteractionStats"]}
+{"@id":"DCompositionCreateStats","symbol_ids":["DCompositionCreateStats"]}
 {"@id":"DevObjSetClassProperty","symbol_ids":["DevObjSetClassProperty","SetupDiSetClassPropertyExW"]}
 {"@id":"DirFindEntry","symbol_ids":["DirFindEntry"]}
 {"@id":"Dns_SetRecordsScopeId","symbol_ids":["Dns_SetRecordsScopeId"]}

@@ -1,3 +1,5 @@
+{"@id":"??$ReportTestResult@$02$07@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$07@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$ReportTestResult@$04$0A@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0A@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??$_tlgWriteActivityAutoStop@$0EAAAAAAAAAAA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z","symbol_ids":["??$_tlgWriteActivityAutoStop@$0EAAAAAAAAAAA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z"]}
 {"@id":"?FindFragmentW@@YAPEBGPEBGH@Z","symbol_ids":["?FindFragmentW@@YAPEBGPEBGH@Z","FindFragmentW"]}
 {"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z","symbol_ids":["?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"]}
@@ -29,7 +31,6 @@
 {"@id":"GetGamingDeviceModelInformation","symbol_ids":["GetGamingDeviceModelInformation"]}
 {"@id":"HidP_MaxUsageListLength","symbol_ids":["HidP_MaxUsageListLength"]}
 {"@id":"I_BrowserQueryOtherDomains","symbol_ids":["I_BrowserQueryOtherDomains"]}
-{"@id":"IsConfigRefreshSemaphoreSignaled","symbol_ids":["IsConfigRefreshSemaphoreSignaled","PathMakeSystemFolderW"]}
 {"@id":"IsValidSeparatorString","symbol_ids":["IsValidSeparatorString"]}
 {"@id":"KernelbasePostInit","symbol_ids":["KernelbasePostInit"]}
 {"@id":"LsaICLookupSidsWithCreds","symbol_ids":["LsaICLookupSidsWithCreds"]}
@@ -65,6 +66,7 @@
 {"@id":"_wcsicmp","symbol_ids":["_wcsicmp"]}
 {"@id":"`WerpHeapFree'::`1'::fin$0","symbol_ids":["`WerpHeapFree'::`1'::fin$0"]}
 {"@id":"`anonymous namespace'::IsoPostMessage","symbol_ids":["`anonymous namespace'::IsoPostMessage"]}
+{"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::~TemporarilyAppendFileNameToPath","symbol_ids":["`anonymous namespace'::TemporarilyAppendFileNameToPath::~TemporarilyAppendFileNameToPath"]}
 {"@id":"getprotobyname","symbol_ids":["getprotobyname"]}
 {"@id":"glCopyTexImage2D","symbol_ids":["glCopyTexImage2D"]}
 {"@id":"ldap_rename_ext_sW","symbol_ids":["ldap_rename_ext_sW"]}

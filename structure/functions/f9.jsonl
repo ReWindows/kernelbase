@@ -3,7 +3,7 @@
 {"@id":"?DetectAbsolutePath@URL@@QEAAHXZ","symbol_ids":["?DetectAbsolutePath@URL@@QEAAHXZ"]}
 {"@id":"?DetectServer@URL@@QEAAHXZ","symbol_ids":["?DetectServer@URL@@QEAAHXZ","URL::DetectServer"]}
 {"@id":"?EnumerateTraceGuidsExDLOAD@@YAKW4_TRACE_QUERY_INFO_CLASS@@PEAXK1KPEAK@Z","symbol_ids":["?EnumerateTraceGuidsExDLOAD@@YAKW4_TRACE_QUERY_INFO_CLASS@@PEAXK1KPEAK@Z"]}
-{"@id":"?OpenPackageInfoByFile@ReservedForLocalUse@@YAJAEAV?$AutoPtrAriHeap@G@ARI@@PEAPEAU_PACKAGE_INFO_REFERENCE@@@Z","symbol_ids":["?OpenPackageInfoByFile@ReservedForLocalUse@@YAJAEAV?$AutoPtrAriHeap@G@ARI@@PEAPEAU_PACKAGE_INFO_REFERENCE@@@Z","ReservedForLocalUse::OpenPackageInfoByFile"]}
+{"@id":"?OpenPackageInfoByFile@ReservedForLocalUse@@YAJAEAV?$AutoPtrAriHeap@G@ARI@@PEAPEAU_PACKAGE_INFO_REFERENCE@@@Z","symbol_ids":["?OpenPackageInfoByFile@ReservedForLocalUse@@YAJAEAV?$AutoPtrAriHeap@G@ARI@@PEAPEAU_PACKAGE_INFO_REFERENCE@@@Z"]}
 {"@id":"?SetCapacity@StringBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetCapacity@StringBuffer@Common@@QEAAJK@Z","Common::StringBuffer::SetCapacity"]}
 {"@id":"?feclient_EfsClientQueryProtectors@@YAKPEBGPEAPEAU_ENCRYPTION_PROTECTOR_LIST@@@Z","symbol_ids":["?feclient_EfsClientQueryProtectors@@YAKPEBGPEAPEAU_ENCRYPTION_PROTECTOR_LIST@@@Z"]}
 {"@id":"ASN1BERDecS32Val","symbol_ids":["ASN1BERDecS32Val"]}

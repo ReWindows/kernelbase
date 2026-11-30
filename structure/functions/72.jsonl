@@ -1,4 +1,4 @@
-{"@id":"<lambda_635b933a382168a75c0c1dba196922c4>::operator()","symbol_ids":["<lambda_635b933a382168a75c0c1dba196922c4>::operator()"]}
+{"@id":"??1?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ","??1AutoHandle@Common@@QEAA@XZ"]}
 {"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z","BuildUrl"]}
 {"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z","symbol_ids":["?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"]}
 {"@id":"?GetZoneFromFileUri@@YAJPEAUIUri@@PEAK@Z","symbol_ids":["?GetZoneFromFileUri@@YAJPEAUIUri@@PEAK@Z","GetSecMgrCacheSeed"]}
@@ -6,10 +6,13 @@
 {"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z","symbol_ids":["?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"]}
 {"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z","CreateProcessExtensions::PreCreationExtension"]}
 {"@id":"?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ","symbol_ids":["?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"]}
+{"@id":"?StringCchCopyW@@YAJPEA_W_KPEB_W@Z","symbol_ids":["?StringCchCopyW@@YAJPEA_W_KPEB_W@Z","StringCchCopyW"]}
 {"@id":"?Tpm2SetWindowsNvBit@@YAJW4Tpm2WindowsNvBit@@@Z","symbol_ids":["?Tpm2SetWindowsNvBit@@YAJW4Tpm2WindowsNvBit@@@Z"]}
+{"@id":"?WldpTraceLoggingWDACBlockDialogShown@@YAXPEBGJU_GUID@@0@Z","symbol_ids":["?WldpTraceLoggingWDACBlockDialogShown@@YAXPEBGJU_GUID@@0@Z"]}
 {"@id":"?efswrt_GetEnterpriseActionForCopy@@YAJPEAX0PEBG1KHHPEAPEAGPEAK@Z","symbol_ids":["?efswrt_GetEnterpriseActionForCopy@@YAJPEAX0PEBG1KHHPEAPEAGPEAK@Z"]}
 {"@id":"AutoEnrollWizard","symbol_ids":["AutoEnrollWizard"]}
 {"@id":"BasepCopyFileExW$fin$0","symbol_ids":["BasepCopyFileExW$fin$0"]}
+{"@id":"CdplSetIsPolicyEnabledForCurrentUser","symbol_ids":["CdplSetIsPolicyEnabledForCurrentUser","CheckInitDde","CtfImmSetCiceroStartInThread","DCompositionBoostCompositorClock","DsrWriteAutoJoinSvcTriggerEvent","DwmEnableMMCSS","DwmpBeginTransitionRequest","DwmpEnableRedirection","DwmpEndTransitionRequest","EdpSetSourceIsEnlightenedForClipboard","EnableTheming","TetheringSetIsPeerlessTimeoutEnabled","myDoesDSExist"]}
 {"@id":"CertGetSubjectCertificateFromStore","symbol_ids":["CertGetSubjectCertificateFromStore"]}
 {"@id":"CheckTokenCapability","symbol_ids":["CheckTokenCapability"]}
 {"@id":"CoCreateGuid","symbol_ids":["CoCreateGuid","PhoneGetDefaultOutgoingLine","SebCreateApplicationTriggerEvent","SebCreateAuthenticatorDeviceAuthEvent","SebCreateBackgroundTransferCompletionEvent","SebCreateCallBlockedNotificationEvent","SebCreateCallOriginDataRequestedEvent","SebCreateCommunicationBlockingAppSetAsActiveEvent","SebCreateMediaProcessingTriggerEvent"]}
@@ -48,7 +51,6 @@
 {"@id":"PrefetchVirtualMemory","symbol_ids":["PrefetchVirtualMemory"]}
 {"@id":"PrintUIDownloadAndInstallLegacyDriver","symbol_ids":["PrintUIDownloadAndInstallLegacyDriver","SHEmptyRecycleBinW"]}
 {"@id":"RasSrvAddPropPages","symbol_ids":["RasSrvAddPropPages"]}
-{"@id":"ReleaseSRWLockExclusive","symbol_ids":["ReleaseSRWLockExclusive"]}
 {"@id":"RpcServerUnregisterIfEx","symbol_ids":["RpcServerUnregisterIfEx"]}
 {"@id":"RpcStringBindingParseA","symbol_ids":["RpcStringBindingParseA"]}
 {"@id":"SQLAllocHandle","symbol_ids":["SQLAllocHandle"]}
@@ -60,7 +62,6 @@
 {"@id":"SetupOpenAppendInfFileA","symbol_ids":["SetupOpenAppendInfFileA"]}
 {"@id":"ShellEnableFriendlyUI","symbol_ids":["ShellEnableFriendlyUI","ShellEnableMultipleUsers","ShellEnableRemoteConnections"]}
 {"@id":"SpInfGetInfInformation","symbol_ids":["SpInfGetInfInformation"]}
-{"@id":"SpInfGetOriginalInfName","symbol_ids":["SpInfGetOriginalInfName"]}
 {"@id":"SrpGetEnterprisePolicy","symbol_ids":["SrpGetEnterprisePolicy"]}
 {"@id":"StiCreateInstanceW","symbol_ids":["StiCreateInstanceW"]}
 {"@id":"TextInputHostCreate","symbol_ids":["TextInputHostCreate"]}

@@ -3,10 +3,10 @@
 
 // Reconstructed from kernelbase.dll by Windissect. 1 member(s).
 namespace ARI::DependencyMiniRepository {
-class _APPLICATION {
+class _APPLICATIONS {
 public:
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetContentUriRules@_APPLICATION@DependencyMiniRepository@ARI@@QEBAPEBGXZ
-    unsigned short const * GetContentUriRules() const;
+    // Symbol: ?GetNode@_APPLICATIONS@DependencyMiniRepository@ARI@@QEBAPEBU_APPLICATION@23@I@Z
+    ::ARI::DependencyMiniRepository::_APPLICATION const * GetNode(unsigned int) const;
 };
 } // namespace ARI::DependencyMiniRepository

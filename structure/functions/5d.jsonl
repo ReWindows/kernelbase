@@ -1,6 +1,6 @@
 {"@id":"??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z"]}
 {"@id":"??1AutoRtlWriterLock@Common@@QEAA@XZ","symbol_ids":["??1AutoRtlWriterLock@Common@@QEAA@XZ"]}
-{"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"]}
+{"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z","BuildServer"]}
 {"@id":"?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z","symbol_ids":["?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z"]}
 {"@id":"?wil_details_HasTestState@@YAHIW4wil_details_FeatureTestStateKind@@PEAUwil_details_FeatureTestState@@@Z","symbol_ids":["?wil_details_HasTestState@@YAHIW4wil_details_FeatureTestStateKind@@PEAUwil_details_FeatureTestState@@@Z"]}
 {"@id":"AddGadgetMessageHandler","symbol_ids":["AddGadgetMessageHandler","RemoveGadgetMessageHandler"]}
@@ -27,11 +27,12 @@
 {"@id":"InetPtonW","symbol_ids":["InetPtonW"]}
 {"@id":"LPSAFEARRAY_Marshal","symbol_ids":["LPSAFEARRAY_Marshal"]}
 {"@id":"LuiInstallProfile","symbol_ids":["LuiInstallProfile"]}
+{"@id":"McGenEventUnregister_EventUnregister","symbol_ids":["McGenEventUnregister_EventUnregister"]}
 {"@id":"MdmProcessConfigXmlWithAttributes","symbol_ids":["MdmProcessConfigXmlWithAttributes"]}
 {"@id":"MprAdminInterfaceTransportAdd","symbol_ids":["MprAdminInterfaceTransportAdd","MprAdminInterfaceTransportSetInfo"]}
 {"@id":"MprAdminInterfaceTransportRemove","symbol_ids":["MprAdminInterfaceTransportRemove"]}
 {"@id":"NCryptSetProperty","symbol_ids":["NCryptSetProperty"]}
-{"@id":"NgcGetDefaultDecryptionKeyName","symbol_ids":["NgcGetDefaultDecryptionKeyName"]}
+{"@id":"NgcGetDefaultDecryptionKeyName","symbol_ids":["NgcGetDefaultDecryptionKeyName","NgcGetLogonDecryptionKeyName"]}
 {"@id":"OpenProcessToken#1","symbol_ids":["OpenProcessToken"]}
 {"@id":"PathFindFileNameW#1","symbol_ids":["PathFindFileNameW"]}
 {"@id":"PcaSendToService","symbol_ids":["PcaSendToService"]}
@@ -46,6 +47,7 @@
 {"@id":"SystemFunction030","symbol_ids":["SystemFunction030","SystemFunction031"]}
 {"@id":"VariantGetInt16Elem","symbol_ids":["VariantGetInt16Elem"]}
 {"@id":"VerQueryValueA#1","symbol_ids":["VerQueryValueA"]}
+{"@id":"VidMemPartGetIndexFromName","symbol_ids":["VidMemPartGetIndexFromName"]}
 {"@id":"WTSQuerySessionInformationA","symbol_ids":["WTSQuerySessionInformationA"]}
 {"@id":"WerpRegisterAppLocalDumpSubpath$fin$0","symbol_ids":["WerpRegisterAppLocalDumpSubpath$fin$0"]}
 {"@id":"WinBioGetDomainLogonSetting","symbol_ids":["WinBioGetDomainLogonSetting"]}

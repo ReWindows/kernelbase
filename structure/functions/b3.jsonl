@@ -1,8 +1,8 @@
 {"@id":"?CloseTraceDLOAD@@YAK_K@Z","symbol_ids":["?CloseTraceDLOAD@@YAK_K@Z"]}
 {"@id":"?WldpQueryWindowsLockdownRestriction@@YAJPEAW4WLDP_WINDOWS_LOCKDOWN_RESTRICTION@@@Z","symbol_ids":["?WldpQueryWindowsLockdownRestriction@@YAJPEAW4WLDP_WINDOWS_LOCKDOWN_RESTRICTION@@@Z"]}
-{"@id":"?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"]}
+{"@id":"?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","StateChangeNotification::WriteStateName"]}
 {"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z"]}
-{"@id":"?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z","symbol_ids":["?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z"]}
+{"@id":"?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z","symbol_ids":["?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z","wil_details_RecordCachedUsage"]}
 {"@id":"BasepInitializeFindFileHandle","symbol_ids":["BasepInitializeFindFileHandle"]}
 {"@id":"CM_Get_HW_Prof_Flags_ExW","symbol_ids":["CM_Get_HW_Prof_Flags_ExW"]}
 {"@id":"CanonicalizedComparePropVal","symbol_ids":["CanonicalizedComparePropVal"]}
@@ -20,6 +20,7 @@
 {"@id":"DsFreeSpnArrayW","symbol_ids":["DsFreeSpnArrayW"]}
 {"@id":"DwmpQueryWindowThumbnailSourceSize","symbol_ids":["DwmpQueryWindowThumbnailSourceSize"]}
 {"@id":"EnumDisplayMonitors","symbol_ids":["EnumDisplayMonitors"]}
+{"@id":"FWAddConnectionSecurityRule","symbol_ids":["FWAddConnectionSecurityRule"]}
 {"@id":"FindTimeZoneCache","symbol_ids":["FindTimeZoneCache"]}
 {"@id":"FwEnumSets","symbol_ids":["FwEnumSets"]}
 {"@id":"GetCurrentActCtx","symbol_ids":["GetCurrentActCtx"]}
@@ -29,7 +30,7 @@
 {"@id":"GetWebPlatformSecurityManagerFactoryCallback","symbol_ids":["GetWebPlatformSecurityManagerFactoryCallback"]}
 {"@id":"InitVariantFromBuffer","symbol_ids":["InitVariantFromBuffer"]}
 {"@id":"InitializeContext2","symbol_ids":["InitializeContext2"]}
-{"@id":"IsPackageFamilyInUninstallBlocklist","symbol_ids":["IsPackageFamilyInUninstallBlocklist","IsPackageFamilyInUninstallBlocklistByPackageFullName","IsPackageInStagedKey","IsPrinterConnection"]}
+{"@id":"InstallFeatures","symbol_ids":["InstallFeatures"]}
 {"@id":"LCIEIsCurrentProcessInPrivateOverrideSet","symbol_ids":["LCIEIsCurrentProcessInPrivateOverrideSet"]}
 {"@id":"LocalBaseRegCreateKey","symbol_ids":["LocalBaseRegCreateKey"]}
 {"@id":"LsaCreateSecret","symbol_ids":["LsaCreateSecret","LsaOpenSecret"]}
@@ -58,8 +59,10 @@
 {"@id":"ShowSNLFlyout","symbol_ids":["ShowSNLFlyout"]}
 {"@id":"Socket_SetMulticastLoopBack","symbol_ids":["Socket_SetMulticastLoopBack"]}
 {"@id":"SqmAddToStreamDWord64","symbol_ids":["SqmAddToStreamDWord64"]}
+{"@id":"TelGetNumericPolicy#1","symbol_ids":["TelGetNumericPolicy"]}
 {"@id":"TokenBindingVerifyMessage","symbol_ids":["TokenBindingVerifyMessage"]}
 {"@id":"ToplScheduleImport","symbol_ids":["ToplScheduleImport"]}
+{"@id":"VbsSetKernelShadowStacksScenarioEnableToVBSKey","symbol_ids":["VbsSetKernelShadowStacksScenarioEnableToVBSKey"]}
 {"@id":"WMCreateReaderPriv","symbol_ids":["WMCreateReaderPriv"]}
 {"@id":"WSDCreateDeviceHost2","symbol_ids":["WSDCreateDeviceHost2"]}
 {"@id":"WsSetChannelProperty","symbol_ids":["WsSetChannelProperty"]}

@@ -1,3 +1,4 @@
+{"@id":"<lambda_cd7eb81e5176f8c9a34de09f2ddd2905>::operator()","symbol_ids":["<lambda_cd7eb81e5176f8c9a34de09f2ddd2905>::operator()"]}
 {"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z","symbol_ids":["?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"]}
 {"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","symbol_ids":["?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","AppXMiniRepository::ReadPackageCapabilities"]}
 {"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@PEAX@2@@Z","symbol_ids":["?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@PEAX@2@@Z","?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@2@@Z"]}
@@ -21,6 +22,7 @@
 {"@id":"ImpersonateSelf#1","symbol_ids":["ImpersonateSelf"]}
 {"@id":"IsCharSpaceA","symbol_ids":["IsCharSpaceA"]}
 {"@id":"LoadLibraryExW","symbol_ids":["LoadLibraryExW"]}
+{"@id":"LocalBaseRegEnumKey","symbol_ids":["LocalBaseRegEnumKey"]}
 {"@id":"MSOOBE_DisplayUI","symbol_ids":["MSOOBE_DisplayUI"]}
 {"@id":"NCryptGetProperty","symbol_ids":["NCryptGetProperty"]}
 {"@id":"NCryptStreamUpdate","symbol_ids":["NCryptStreamUpdate"]}

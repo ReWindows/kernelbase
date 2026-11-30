@@ -1,3 +1,5 @@
+{"@id":"<lambda_f32924705be097298cea1f8ce6720b38>::operator()","symbol_ids":["<lambda_f32924705be097298cea1f8ce6720b38>::operator()"]}
+{"@id":"??1?$AutoPtr@VAppXMiniRepository@@$1??$AutoPtrDeallocate@VAppXMiniRepository@@@Common@@YAXPEAV1@@Z@Common@@QEAA@XZ","symbol_ids":["??1?$AutoPtr@VAppXMiniRepository@@$1??$AutoPtrDeallocate@VAppXMiniRepository@@@Common@@YAXPEAV1@@Z@Common@@QEAA@XZ"]}
 {"@id":"?Free@ARI@@YAXPEAX@Z","symbol_ids":["?Free@ARI@@YAXPEAX@Z"]}
 {"@id":"BCryptQueryProviderRegistration","symbol_ids":["BCryptQueryProviderRegistration"]}
 {"@id":"BaseRegCreateMultipartKey","symbol_ids":["BaseRegCreateMultipartKey"]}
@@ -6,7 +8,6 @@
 {"@id":"CmsInternalQueryInformationStorage","symbol_ids":["CmsInternalQueryInformationStorage"]}
 {"@id":"ConvertINetString","symbol_ids":["ConvertINetString"]}
 {"@id":"ConvertSchedPlusToRenTz","symbol_ids":["ConvertSchedPlusToRenTz"]}
-{"@id":"DaxLookasideOpen","symbol_ids":["DaxLookasideOpen"]}
 {"@id":"DsrDeviceHostNameUpdate","symbol_ids":["DsrDeviceHostNameUpdate"]}
 {"@id":"FilterConnectCommunicationPort","symbol_ids":["FilterConnectCommunicationPort"]}
 {"@id":"FindFirstStreamW","symbol_ids":["FindFirstStreamW"]}
@@ -21,6 +22,7 @@
 {"@id":"NetpSetLsaPrimaryDomain","symbol_ids":["NetpSetLsaPrimaryDomain"]}
 {"@id":"NgcGetKeyImplType","symbol_ids":["NgcGetKeyImplType"]}
 {"@id":"NotifyServiceStatusChangeW","symbol_ids":["NotifyServiceStatusChangeW"]}
+{"@id":"Parse_Cmdline","symbol_ids":["Parse_Cmdline"]}
 {"@id":"PolicyManager_GetPolicyStringValues","symbol_ids":["PolicyManager_GetPolicyStringValues"]}
 {"@id":"RIL_SetCallWaitingStatus","symbol_ids":["RIL_SetCallWaitingStatus"]}
 {"@id":"RegNotifyChangeKeyValue#1","symbol_ids":["RegNotifyChangeKeyValue"]}
@@ -47,4 +49,3 @@
 {"@id":"WsCreateWriter","symbol_ids":["WsCreateWriter"]}
 {"@id":"_ResizePseudoConsole","symbol_ids":["_ResizePseudoConsole"]}
 {"@id":"__imp_load_DsGetDomainControllerInfoWWorker","symbol_ids":["__imp_load_DsGetDomainControllerInfoWWorker"]}
-{"@id":"wil_details_HasTestState","symbol_ids":["wil_details_HasTestState"]}

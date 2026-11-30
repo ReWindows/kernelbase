@@ -1,4 +1,3 @@
-{"@id":"<lambda_8fad2d76ad9e61b28e09318464dfbd6f>::operator()","symbol_ids":["<lambda_8fad2d76ad9e61b28e09318464dfbd6f>::operator()"]}
 {"@id":"?CreateIETldListManager@@YAJPEAPEAUIIETldListManager@@@Z","symbol_ids":["?CreateIETldListManager@@YAJPEAPEAUIIETldListManager@@@Z"]}
 {"@id":"?DeleteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?DeleteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"]}
 {"@id":"?GetPackageFamilyName@Logging@@CA?BJIPEAG@Z","symbol_ids":["?GetPackageFamilyName@Logging@@CA?BJIPEAG@Z"]}
@@ -6,8 +5,9 @@
 {"@id":"?StringCchCatA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCatA@@YAJPEAD_KPEBD@Z"]}
 {"@id":"?_ExpandEnvironmentStringSimple@@YAKPEAXPEBDPEADK@Z","symbol_ids":["?_ExpandEnvironmentStringSimple@@YAKPEAXPEBDPEADK@Z"]}
 {"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@2@PEAU32@@Z","symbol_ids":["?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@2@PEAU32@@Z"]}
+{"@id":"?wil_details_GetKernelBaseModuleHandle@@YAPEAUHINSTANCE__@@XZ","symbol_ids":["?wil_details_GetKernelBaseModuleHandle@@YAPEAUHINSTANCE__@@XZ"]}
 {"@id":"AttachVirtualDisk","symbol_ids":["AttachVirtualDisk"]}
-{"@id":"AutoPilotGetPolicyStringByName","symbol_ids":["AutoPilotGetPolicyStringByName","ConvertHtmlStringToPlainTextStringOneCore","ConvertPlainTextStringToHtmlStringOneCore","DMProcessConfigXML","DSGetSharedFileName","DmGetAadEnrollmentResource","DmInitializeContainer","EdpConvertProtectorToExternalId","EdpGetContainerIdentity","EdpGetPrimaryIdentityIfManaged","EdpQueryDplEnforcedPolicyOwnerIds","FwCreateSDDLStringFromPolicyAppId","FwExpandEnvironmentStrings","FwGetPolicyAppIdFromSDDLString","FwGetSysPathName","FwLoadIndirectString","FwMigrateLegacyAuthenticatedBypassSddl","FwRemovePolicyAppIdFromSDDLString","FwStringCanonicalizeCopy","FwStringCopy","FwSubstituteDeviceName","GetAppContainerFolderPath","GetAppUserModelId","GetContentTypeFromFilePath","GetDialableNumber","GetDomainFromAccountName","GetFileExtensionFromContentType","MergeSystemResourceFilesImplementation","OmaDmCreateInternalAcctID","OmaDmGetFirstMatchingAccountID","PeerCollabExportContact","PeerHostNameToPeerName","PeerIdentityGetFriendlyName","PeerIdentityGetXML","PeerNameToPeerHostName","RemoveLeadingAndTrailingSpace","SHExpandEnvironmentStringsAlloc","SHStrDupW","SHUserGetPasswordHint","SrpGetAppxFqbnFromPackageFullName","mmdDevGetInstanceIdFromMMDeviceId","mmdDevGetInterfaceIdFromMMDeviceId","mmdDevGetMMDeviceIdFromInterfaceId"]}
+{"@id":"AutoPilotGetPolicyStringByName","symbol_ids":["AutoPilotGetPolicyStringByName","ConvertHtmlStringToPlainTextStringOneCore","ConvertPlainTextStringToHtmlStringOneCore","DMProcessConfigXML","DSGetSharedFileName","DmInitializeContainer","EdpConvertProtectorToExternalId","EdpGetContainerIdentity","EdpGetPrimaryIdentityIfManaged","EdpQueryDplEnforcedPolicyOwnerIds","FwExpandEnvironmentStrings","FwGetSysPathName","FwLoadIndirectString","FwMigrateLegacyAuthenticatedBypassSddl","FwStringCanonicalizeCopy","FwStringCopy","FwSubstituteDeviceName","GetAppContainerFolderPath","GetAppUserModelId","GetContentTypeFromFilePath","GetDeviceContainerIdByPerUserPrinterName","GetDialableNumber","GetDomainFromAccountName","GetFileExtensionFromContentType","GetSidFromUPPrinterName","MergeSystemResourceFilesImplementation","OmaDmCreateInternalAcctID","OmaDmGetFirstMatchingAccountID","PeerCollabExportContact","PeerHostNameToPeerName","PeerIdentityGetFriendlyName","PeerIdentityGetXML","PeerNameToPeerHostName","RemoveLeadingAndTrailingSpace","SHExpandEnvironmentStringsAlloc","SHStrDupW","SHUserGetPasswordHint","SrpGetAppxFqbnFromPackageFullName","mmdDevGetInstanceIdFromInterfaceId","mmdDevGetInstanceIdFromMMDeviceId","mmdDevGetInterfaceIdFromMMDeviceId","mmdDevGetMMDeviceIdFromInterfaceId"]}
 {"@id":"BasepOemStringToUnicodeSize","symbol_ids":["BasepOemStringToUnicodeSize"]}
 {"@id":"CoGetInstanceFromFile","symbol_ids":["CoGetInstanceFromFile"]}
 {"@id":"CreateIdentityHandle","symbol_ids":["CreateIdentityHandle"]}
@@ -31,6 +31,7 @@
 {"@id":"I_NetServerAuthenticate3","symbol_ids":["I_NetServerAuthenticate3"]}
 {"@id":"IndexEras","symbol_ids":["IndexEras"]}
 {"@id":"IsActiveAutoTriggerConnectionEx","symbol_ids":["IsActiveAutoTriggerConnectionEx"]}
+{"@id":"KernelShadowStacksGetConfigFromVBSKey","symbol_ids":["KernelShadowStacksGetConfigFromVBSKey"]}
 {"@id":"KsCreateClock2","symbol_ids":["KsCreateClock2"]}
 {"@id":"LoadIFilter","symbol_ids":["LoadIFilter"]}
 {"@id":"LocalAlloc","symbol_ids":["LocalAlloc"]}
@@ -51,7 +52,7 @@
 {"@id":"RegDeleteKeyTransactedW","symbol_ids":["RegDeleteKeyTransactedW"]}
 {"@id":"RegOpenKeyExInternalA","symbol_ids":["RegOpenKeyExInternalA"]}
 {"@id":"SHSetWindowBits","symbol_ids":["SHSetWindowBits"]}
-{"@id":"SampAccountControlToFlags","symbol_ids":["SampAccountControlToFlags","SampAllocateNextCurrentRidFromIndex","SampGetBehaviorVersion","SampGetNextUnmodifiedRidFromIndex","SampPositionOfHighestBit","SymSetOptions","`anonymous namespace'::IsoDebugSetBehavior","`anonymous namespace'::IsoReferenceThread","`anonymous namespace'::IsoReleaseDefaultScope","`anonymous namespace'::IsoReleaseThread"]}
+{"@id":"SampAccountControlToFlags","symbol_ids":["SampAccountControlToFlags","SampAllocateNextCurrentRidFromIndex","SampGetBehaviorVersion","SampGetNextUnmodifiedRidFromIndex","SampPositionOfHighestBit","SslGetMaximumKeySize","SymSetOptions","`anonymous namespace'::IsoDebugSetBehavior","`anonymous namespace'::IsoReferenceThread","`anonymous namespace'::IsoReleaseDefaultScope","`anonymous namespace'::IsoReleaseThread"]}
 {"@id":"SampAddAccountsAndApplyMemberships","symbol_ids":["SampAddAccountsAndApplyMemberships"]}
 {"@id":"SampGetNewAccountSecurityNt4","symbol_ids":["SampGetNewAccountSecurityNt4"]}
 {"@id":"SceSetupUpdateSecurityFile","symbol_ids":["SceSetupUpdateSecurityFile"]}
@@ -63,5 +64,5 @@
 {"@id":"WinHttpConnectionSetProxyInfo","symbol_ids":["WinHttpConnectionSetProxyInfo"]}
 {"@id":"WwanProfileGenerateXml","symbol_ids":["WwanProfileGenerateXml"]}
 {"@id":"listen","symbol_ids":["listen","shutdown"]}
-{"@id":"sqlite3_changes","symbol_ids":["sqlite3_changes","sqlite3_close","sqlite3_close_v2","sqlite3_db_cacheflush","sqlite3_db_release_memory","sqlite3_errcode","sqlite3_error_offset","sqlite3_extended_errcode","sqlite3_get_autocommit","sqlite3_is_interrupted","sqlite3_system_errno","sqlite3_total_changes","sqlite3_vtab_on_conflict"]}
+{"@id":"sqlite3_changes","symbol_ids":["sqlite3_changes","sqlite3_close","sqlite3_close_v2","sqlite3_db_cacheflush","sqlite3_db_release_memory","sqlite3_errcode","sqlite3_extended_errcode","sqlite3_get_autocommit","sqlite3_system_errno","sqlite3_total_changes","sqlite3_vtab_on_conflict"]}
 {"@id":"wil::details::ThreadFailureCallbackFn<<lambda_6fe7205874ac273a67bd8584f313d4d6> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_6fe7205874ac273a67bd8584f313d4d6> >::NotifyFailure"]}

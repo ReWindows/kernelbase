@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 5 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 6 member(s).
 namespace StateRepository::Cache::Entity {
 class PackageExternalLocation_NoThrow {
 public:
@@ -14,6 +14,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1AEA_J@Z
     static long GetByUserAndPackage(::StateRepository::Cache::Manager_NoThrow &, int64_t, int64_t, int64_t &);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ
+    ~PackageExternalLocation_NoThrow();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Open@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z

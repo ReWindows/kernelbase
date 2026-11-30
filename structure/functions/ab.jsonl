@@ -1,9 +1,9 @@
-{"@id":"?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z","symbol_ids":["?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z","BlendPath"]}
+{"@id":"?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z","symbol_ids":["?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z"]}
 {"@id":"?ReleaseEnterprisePolicyValue@@YAJPEAPEAUtagEnterprisePolicyValue_V1@@@Z","symbol_ids":["?ReleaseEnterprisePolicyValue@@YAJPEAPEAUtagEnterprisePolicyValue_V1@@@Z"]}
 {"@id":"?TpmHealthCertGetAndVerify@@YAJPEBGPEAIPEAG1PEAU_FILETIME@@PEAE1@Z","symbol_ids":["?TpmHealthCertGetAndVerify@@YAJPEBGPEAIPEAG1PEAU_FILETIME@@PEAE1@Z"]}
 {"@id":"ASN1BERDecFlush","symbol_ids":["ASN1BERDecFlush","ASN1BERDecSkip"]}
 {"@id":"AppXPostSuccessExtension","symbol_ids":["AppXPostSuccessExtension"]}
-{"@id":"AuthzFreeCentralAccessPolicyCache","symbol_ids":["AuthzFreeCentralAccessPolicyCache","ClearForeground","CloseClipboard","CountClipboardFormats","CredProfileLoaded","CredProfileUnloaded","CtfImmEnterCoInitCountSkipMode","CtfImmIsCiceroStartedInThread","CtfImmLeaveCoInitCountSkipMode","CtxInitUser32","DestroyCaret","DoConnectoidsExist","DrainThreadCoreMessagingCompletions","EmptyClipboard","EnableMouseInPointerForThread","FWInitExtensionDllCriticalSection","FwLicensingIsIoT","FwLicensingIsNetIsolationOnly","FwLicensingIsVAILContainer","FwLicensingIsXbox","GdiFlush","GdiIsUMPDSandboxingEnabled","GdiSupportsFontChangeEvent","HasDeferredKeyboardInput","IEIsScriptDebuggingEnabled","ImmDisableLegacyIME","InSendMessage","InternetClearAllPerSiteCookieDecisions","IsDesktopSku","IsProcessDPIAware","IsProfilesEnabled","IsSETEnabled","IsThreadDesktopComposited","IsWvdSku","LoadUrlCacheContent","LockWorkStation","RasMobileCore","ReleaseCapture","RevertToSelf","SetProcessDPIAware","SignalRedirectionStartComplete","SpoolerInit","SqmIsWindowsOptedIn","TelIsProcessorModeAllowed","UnadviseHook","Util_IsIp6Running","WaitForRedirectionStartComplete","WaitMessage","WaitMessageEx","pSetupIsUserAdmin"]}
+{"@id":"AuthzFreeCentralAccessPolicyCache","symbol_ids":["AuthzFreeCentralAccessPolicyCache","ClearForeground","CloseClipboard","CountClipboardFormats","CredProfileLoaded","CredProfileUnloaded","CtfImmEnterCoInitCountSkipMode","CtfImmIsCiceroStartedInThread","CtfImmLeaveCoInitCountSkipMode","CtxInitUser32","DestroyCaret","DoConnectoidsExist","DrainThreadCoreMessagingCompletions","EmptyClipboard","EnableMouseInPointerForThread","FWInitExtensionDllCriticalSection","FwLicensingIsIoT","FwLicensingIsNetIsolationOnly","FwLicensingIsVAILContainer","FwLicensingIsXbox","GdiFlush","GdiIsUMPDSandboxingEnabled","GdiSupportsFontChangeEvent","HasDeferredKeyboardInput","IEIsScriptDebuggingEnabled","ImmDisableLegacyIME","InSendMessage","InternetClearAllPerSiteCookieDecisions","IsDesktopSku","IsProcessDPIAware","IsProfilesEnabled","IsSETEnabled","IsThreadDesktopComposited","IsWvdSku","LoadUrlCacheContent","LockWorkStation","RasMobileCore","ReleaseCapture","RevertToSelf","SetProcessDPIAware","SignalRedirectionStartComplete","SpoolerInit","SqmIsWindowsOptedIn","UnadviseHook","Util_IsIp6Running","WaitForRedirectionStartComplete","WaitMessage","WaitMessageEx","pSetupIsUserAdmin"]}
 {"@id":"CM_Get_Res_Des_Data_Size_Ex","symbol_ids":["CM_Get_Res_Des_Data_Size_Ex"]}
 {"@id":"CertCompareCertificate","symbol_ids":["CertCompareCertificate"]}
 {"@id":"CoCreateInstance","symbol_ids":["CoCreateInstance"]}
@@ -44,6 +44,7 @@
 {"@id":"LsdnQueryObjDimRange","symbol_ids":["LsdnQueryObjDimRange"]}
 {"@id":"NaRuleValidate","symbol_ids":["NaRuleValidate"]}
 {"@id":"NgcCreateTicketForSmartCardKeyOperation","symbol_ids":["NgcCreateTicketForSmartCardKeyOperation"]}
+{"@id":"NlmDiagSendWlanDisconnectionDiagnostics","symbol_ids":["NlmDiagSendWlanDisconnectionDiagnostics"]}
 {"@id":"OpenRegStream","symbol_ids":["OpenRegStream"]}
 {"@id":"PeerGraphGetEventData","symbol_ids":["PeerGraphGetEventData"]}
 {"@id":"PrivilegedServiceAuditAlarmW","symbol_ids":["PrivilegedServiceAuditAlarmW"]}
@@ -63,6 +64,7 @@
 {"@id":"VarBstrCat","symbol_ids":["VarBstrCat"]}
 {"@id":"WSALookupServiceBeginW","symbol_ids":["WSALookupServiceBeginW"]}
 {"@id":"WebReceiveHttpResponseEntity","symbol_ids":["WebReceiveHttpResponseEntity","WebReceiveProtocolData"]}
+{"@id":"WerpAddGatherToPEB","symbol_ids":["WerpAddGatherToPEB"]}
 {"@id":"WlanGetProfileIndex","symbol_ids":["WlanGetProfileIndex"]}
 {"@id":"WlanStringToSsid","symbol_ids":["WlanStringToSsid","WlanStringToUtf8Ssid"]}
 {"@id":"Wow64FindModuleEx","symbol_ids":["Wow64FindModuleEx"]}

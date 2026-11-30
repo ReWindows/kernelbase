@@ -1,8 +1,10 @@
+{"@id":"??$ReportFailure_HrMsg@$02@details@wil@@YAXPEAXIPEBD110J1PEAD@Z","symbol_ids":["??$ReportFailure_HrMsg@$02@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"]}
 {"@id":"??$_Guess_median_unchecked@PEAUAggregateReport@details@tip@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@details@tip@@00U?$less@X@0@@Z","symbol_ids":["??$_Guess_median_unchecked@PEAUAggregateReport@details@tip@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@details@tip@@00U?$less@X@0@@Z"]}
 {"@id":"?ConvertToPackageInfo@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAJPEBU_PACKAGE_MUTABLE_PATH@23@W4PackagePathType@@AEAUPACKAGE_INFO@@AEAIAEAPEAE@Z","symbol_ids":["?ConvertToPackageInfo@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAJPEBU_PACKAGE_MUTABLE_PATH@23@W4PackagePathType@@AEAUPACKAGE_INFO@@AEAIAEAPEAE@Z","ARI::DependencyMiniRepository::_DEPENDENCY_GRAPH_NODE::ConvertToPackageInfo"]}
 {"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z","symbol_ids":["?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"]}
 {"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z","symbol_ids":["?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"]}
 {"@id":"ASN1BEREncEoid","symbol_ids":["ASN1BEREncEoid"]}
+{"@id":"AcquireSRWLockShared","symbol_ids":["AcquireSRWLockShared"]}
 {"@id":"AuditSetPerUserPolicy","symbol_ids":["AuditSetPerUserPolicy"]}
 {"@id":"AuthzGetInformationFromContext","symbol_ids":["AuthzGetInformationFromContext"]}
 {"@id":"Bcp47GetDistance","symbol_ids":["Bcp47GetDistance"]}
@@ -57,6 +59,7 @@
 {"@id":"WTSEnumerateListenersA","symbol_ids":["WTSEnumerateListenersA"]}
 {"@id":"WebAuthNGetCoseAlgorithmIdentifier","symbol_ids":["WebAuthNGetCoseAlgorithmIdentifier"]}
 {"@id":"WinBioIdentify","symbol_ids":["WinBioIdentify"]}
+{"@id":"WinHttpConnectionOnlySend","symbol_ids":["WinHttpConnectionOnlySend"]}
 {"@id":"WlanGetFilterList","symbol_ids":["WlanGetFilterList"]}
 {"@id":"WsWriteXmlBuffer","symbol_ids":["WsWriteXmlBuffer"]}
 {"@id":"sqlite3_column_value","symbol_ids":["sqlite3_column_value"]}

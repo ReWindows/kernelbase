@@ -1,10 +1,10 @@
+{"@id":"??1?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","??1AutoHandleModule@Common@@QEAA@XZ"]}
 {"@id":"??3@YAXPEAX_K@Z","symbol_ids":["??3@YAXPEAX_K@Z"]}
 {"@id":"?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z","symbol_ids":["?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z"]}
 {"@id":"?FromStatus@ResultStatus@details@wil@@SA?AU123@J@Z","symbol_ids":["?FromStatus@ResultStatus@details@wil@@SA?AU123@J@Z"]}
 {"@id":"?GetAppType@PackagedCreateProcess@@CA?AW4_PackagedAppType@@AEBVApplication_NoThrow@Entity@Cache@StateRepository@@@Z","symbol_ids":["?GetAppType@PackagedCreateProcess@@CA?AW4_PackagedAppType@@AEBVApplication_NoThrow@Entity@Cache@StateRepository@@@Z"]}
 {"@id":"?Return_GetLastErrorMsg@in1diag3@details@wil@@YAJPEAXIPEBD1ZZ","symbol_ids":["?Return_GetLastErrorMsg@in1diag3@details@wil@@YAJPEAXIPEBD1ZZ"]}
 {"@id":"?TestClose@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@QEAAXPEAUHTIPTEST__@@@Z","symbol_ids":["?TestClose@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@QEAAXPEAUHTIPTEST__@@@Z"]}
-{"@id":"?__move@?$__func@V<lambda_9a6078e406d4e3573af6aa9c2f697a76>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z","symbol_ids":["?__move@?$__func@V<lambda_9a6078e406d4e3573af6aa9c2f697a76>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z"]}
 {"@id":"AccessibleChildren","symbol_ids":["AccessibleChildren"]}
 {"@id":"AddMonitorW","symbol_ids":["AddMonitorW","AddPrintProvidorW","AddPrinterDriverW"]}
 {"@id":"AppXReleaseAppXContext","symbol_ids":["AppXReleaseAppXContext"]}
@@ -60,6 +60,7 @@
 {"@id":"ToplGraphMakeRing","symbol_ids":["ToplGraphMakeRing"]}
 {"@id":"UiaProviderForNonClient","symbol_ids":["UiaProviderForNonClient"]}
 {"@id":"ValStateRelease","symbol_ids":["ValStateRelease"]}
+{"@id":"WebAuthNFreePlatformCredentialList","symbol_ids":["WebAuthNFreePlatformCredentialList"]}
 {"@id":"WinStationGetUserCredentials","symbol_ids":["WinStationGetUserCredentials"]}
 {"@id":"WlanDeleteProfile","symbol_ids":["WlanDeleteProfile","WwanDeleteProfile"]}
 {"@id":"WwanGetProfileIndex","symbol_ids":["WwanGetProfileIndex"]}

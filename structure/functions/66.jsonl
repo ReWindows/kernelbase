@@ -2,8 +2,7 @@
 {"@id":"??$allocate_shared@VStoredTipReportingInfo@details@tip@@U?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@3@AEBUTipReportingInfo@@HAEBI@std@@YA?AV?$shared_ptr@VStoredTipReportingInfo@details@tip@@@0@AEBU?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@tip@@AEBUTipReportingInfo@@$$QEAHAEBI@Z","symbol_ids":["??$allocate_shared@VStoredTipReportingInfo@details@tip@@U?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@3@AEBUTipReportingInfo@@HAEBI@std@@YA?AV?$shared_ptr@VStoredTipReportingInfo@details@tip@@@0@AEBU?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@tip@@AEBUTipReportingInfo@@$$QEAHAEBI@Z"]}
 {"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ","symbol_ids":["??1TraceLoggingProvider@wil@@MEAA@XZ"]}
 {"@id":"?GetByToken@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXAEA_J@Z","symbol_ids":["?GetByToken@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXAEA_J@Z","StateRepository::Cache::Entity::User_NoThrow::GetByToken"]}
-{"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBD@Z"]}
-{"@id":"?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z","symbol_ids":["?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z"]}
+{"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBD@Z","wil::details::ResultStringSize"]}
 {"@id":"AreShortNamesEnabled","symbol_ids":["AreShortNamesEnabled"]}
 {"@id":"AuthzComputeEffectivePermission","symbol_ids":["AuthzComputeEffectivePermission"]}
 {"@id":"CM_Get_Res_Des_Data","symbol_ids":["CM_Get_Res_Des_Data"]}
@@ -19,7 +18,7 @@
 {"@id":"DsrFreeDomainRegistrationData","symbol_ids":["DsrFreeDomainRegistrationData"]}
 {"@id":"EfsUtilGetUserKey","symbol_ids":["EfsUtilGetUserKey"]}
 {"@id":"EnumServiceGroupW","symbol_ids":["EnumServiceGroupW"]}
-{"@id":"FwAdvPolicyEncodeRule","symbol_ids":["FwAdvPolicyEncodeRule"]}
+{"@id":"FwAdvPolicyEncodeRule","symbol_ids":["FwAdvPolicyEncodeRule","FwEncodeSyntacticallyImportantFieldsInt"]}
 {"@id":"GetAppliedGPOListInternalA","symbol_ids":["GetAppliedGPOListInternalA"]}
 {"@id":"GetEnterpriseIdHostPolicyForFile","symbol_ids":["GetEnterpriseIdHostPolicyForFile"]}
 {"@id":"GetIsWdagEnabled","symbol_ids":["GetIsWdagEnabled"]}

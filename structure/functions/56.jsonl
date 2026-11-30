@@ -4,7 +4,7 @@
 {"@id":"?RemoveTrafficSelectors@@YAK_K0@Z","symbol_ids":["?RemoveTrafficSelectors@@YAK_K0@Z"]}
 {"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCatW@@YAJPEAG_KPEBG@Z","StringCchCatW"]}
 {"@id":"?TpmCreateHealthAttestationClaim@@YAJ_KKPEAEPEAK1PEAGPEAI@Z","symbol_ids":["?TpmCreateHealthAttestationClaim@@YAJ_KKPEAEPEAK1PEAGPEAI@Z","?TpmCreateHealthStatusClaim@@YAJ_KKPEAEPEAK1PEAGPEAI@Z"]}
-{"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z","symbol_ids":["?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"]}
+{"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z","symbol_ids":["?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z","wil::details_abi::UsageIndexProperty::Write"]}
 {"@id":"AcquireCredentialsHandleA","symbol_ids":["AcquireCredentialsHandleA"]}
 {"@id":"AppxOnSecurityProblem","symbol_ids":["AppxOnSecurityProblem","ClearAutoSuggestForForms","IEWSCrawl","IEWSSetEnabledProviders","`anonymous namespace'::IsoFreeMessageBuffer","`anonymous namespace'::IsoFreeSharedMemory","`anonymous namespace'::IsoRemoveArtifact","`anonymous namespace'::IsoUnlockArtifact","`anonymous namespace'::LCIE2IsComponentSharedFlagValueSet_FromComponentThread","`anonymous namespace'::LCIEIsComponentSharedFlagValueSet_FromComponentThread"]}
 {"@id":"CGMIsAdministrator","symbol_ids":["CGMIsAdministrator","ComPlusPartitionsEnabled","ComPlusRemoteAccessEnabled"]}
@@ -27,10 +27,13 @@
 {"@id":"GetConsoleAliasesLengthA","symbol_ids":["GetConsoleAliasesLengthA"]}
 {"@id":"GetIUriPriv2","symbol_ids":["GetIUriPriv2"]}
 {"@id":"GetInertiaEndInteractionContext","symbol_ids":["GetInertiaEndInteractionContext"]}
+{"@id":"GetPackageGraphRevisionId","symbol_ids":["GetPackageGraphRevisionId"]}
 {"@id":"GetScaleFactorForMonitor","symbol_ids":["GetScaleFactorForMonitor","GetScaleFactorForMonitor_Uncached"]}
 {"@id":"GetUpdateResults","symbol_ids":["GetUpdateResults"]}
 {"@id":"GetUrlCacheEntryInfoExA","symbol_ids":["GetUrlCacheEntryInfoExA"]}
 {"@id":"JetGetAttachInfoA","symbol_ids":["JetGetAttachInfoA","JetGetLogInfoA"]}
+{"@id":"LocalBaseRegSetKeySecurity","symbol_ids":["LocalBaseRegSetKeySecurity"]}
+{"@id":"LogStagedFeatureUsage","symbol_ids":["LogStagedFeatureUsage"]}
 {"@id":"LsaIIsLocalHost","symbol_ids":["LsaIIsLocalHost"]}
 {"@id":"MFCreateASFMediaSinkActivateFromByteStream","symbol_ids":["MFCreateASFMediaSinkActivateFromByteStream"]}
 {"@id":"MFCreateMuxStreamAttributes","symbol_ids":["MFCreateMuxStreamAttributes"]}
@@ -45,6 +48,8 @@
 {"@id":"SetupDiEnumDriverInfoW","symbol_ids":["SetupDiEnumDriverInfoW"]}
 {"@id":"UTFCPInfo","symbol_ids":["UTFCPInfo"]}
 {"@id":"UuidFromStringW","symbol_ids":["UuidFromStringW"]}
+{"@id":"WldpCanExecuteBuffer","symbol_ids":["WldpCanExecuteBuffer"]}
+{"@id":"WtdsGetEventData","symbol_ids":["WtdsGetEventData"]}
 {"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}
 {"@id":"`anonymous namespace'::LCIESerializeCoCreateInstance","symbol_ids":["`anonymous namespace'::LCIESerializeCoCreateInstance"]}
 {"@id":"tsfGetAsyncKeyState","symbol_ids":["tsfGetAsyncKeyState","tsfGetKeyState"]}

@@ -1,4 +1,5 @@
-{"@id":"?BreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?BreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z"]}
+{"@id":"??1?$AutoArray@G$1??$AutoArrayDeallocate@G@Common@@YAXPEAG@Z@Common@@QEAA@XZ","symbol_ids":["??1?$AutoArray@G$1??$AutoArrayDeallocate@G@Common@@YAXPEAG@Z@Common@@QEAA@XZ"]}
+{"@id":"?BreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?BreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z","BreakPath"]}
 {"@id":"?GetUnlockPolicyValue@@YAJPEBGPEAK@Z","symbol_ids":["?GetUnlockPolicyValue@@YAJPEBGPEAK@Z"]}
 {"@id":"?IsTrustLabelAceSupported@PackagedCreateProcess@@CA_NW4PackagePathType@@@Z","symbol_ids":["?IsTrustLabelAceSupported@PackagedCreateProcess@@CA_NW4PackagePathType@@@Z"]}
 {"@id":"?LookupStringValue@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEBGKPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupStringValue@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEBGKPEAVStringBuffer@Common@@@Z","AppContainerRegistration::LookupStringValue"]}
@@ -22,6 +23,7 @@
 {"@id":"Dot3GetProfile","symbol_ids":["Dot3GetProfile"]}
 {"@id":"DwmpUpdateSharedMultiWindowVisual","symbol_ids":["DwmpUpdateSharedMultiWindowVisual"]}
 {"@id":"EfsUtilCreateSelfSignedCertificate","symbol_ids":["EfsUtilCreateSelfSignedCertificate"]}
+{"@id":"FwCopyHyperVRule","symbol_ids":["FwCopyHyperVRule"]}
 {"@id":"GetAppliedGPOListInternalW","symbol_ids":["GetAppliedGPOListInternalW"]}
 {"@id":"GetDateFormatA","symbol_ids":["GetDateFormatA"]}
 {"@id":"GetNextFileMapContentInternal","symbol_ids":["GetNextFileMapContentInternal"]}

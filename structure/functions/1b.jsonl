@@ -1,15 +1,15 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z"]}
 {"@id":"??$ReportFailure_NtStatus@$01@details@wil@@YAJPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_NtStatus@$01@details@wil@@YAJPEAXIPEBD110J@Z"]}
-{"@id":"??1?$_List_node_emplace_op2@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@std@@QEAA@XZ","symbol_ids":["??1?$_List_node_emplace_op2@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@std@@QEAA@XZ"]}
+{"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAN@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAN@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??1?$_List_node_emplace_op2@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@std@@QEAA@XZ","symbol_ids":["??1?$_List_node_emplace_op2@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@std@@QEAA@XZ","std::_List_node_emplace_op2<tip::details_abi::allocator<std::_List_node<std::shared_ptr<tip::details::StoredTipReportingInfo>,void *> > >::~_List_node_emplace_op2<tip::details_abi::allocator<std::_List_node<std::shared_ptr<tip::details::StoredTipReportingInfo>,void *> > >"]}
 {"@id":"?IECompatLogNoCompression@@YAXJ@Z","symbol_ids":["?IECompatLogNoCompression@@YAXJ@Z","MFRecordError"]}
 {"@id":"?Insert@ProcessPackageGraphEntry@ARI@@SAJAEAPEAV12@PEAV12@I0@Z","symbol_ids":["?Insert@ProcessPackageGraphEntry@ARI@@SAJAEAPEAV12@PEAV12@I0@Z"]}
 {"@id":"?KerbClientVerifyFastArmoredKerbError@@YAJHPEAPEAUKERB_ERROR@@PEAU_KERB_ENCRYPTION_KEY@@PEAPEAUKrbFastResponse@@@Z","symbol_ids":["?KerbClientVerifyFastArmoredKerbError@@YAJHPEAPEAUKERB_ERROR@@PEAU_KERB_ENCRYPTION_KEY@@PEAPEAUKrbFastResponse@@@Z"]}
-{"@id":"?StartActivity@AppxIntegrityCheck@ProcessCreationTraceProvider@@QEAAXPEBG@Z","symbol_ids":["?StartActivity@AppxIntegrityCheck@ProcessCreationTraceProvider@@QEAAXPEBG@Z"]}
+{"@id":"?StartActivity@AppxIntegrityCheck@ProcessCreationTraceProvider@@QEAAXPEBG@Z","symbol_ids":["?StartActivity@AppxIntegrityCheck@ProcessCreationTraceProvider@@QEAAXPEBG@Z","ProcessCreationTraceProvider::AppxIntegrityCheck::StartActivity"]}
 {"@id":"?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z","symbol_ids":["?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z","UrlGuessScheme"]}
 {"@id":"?ValidateSettingNodes@StateAtom@@QEBAJXZ","symbol_ids":["?ValidateSettingNodes@StateAtom@@QEBAJXZ","StateAtom::ValidateSettingNodes"]}
 {"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z","symbol_ids":["?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"]}
 {"@id":"AddAce","symbol_ids":["AddAce"]}
-{"@id":"AppCacheDuplicateHandle","symbol_ids":["AppCacheDuplicateHandle","HttpDuplicateDependencyHandle","IcfChangeNotificationCreate","MprInfoDuplicate","ProxyHelperProviderUnregisterEventNotification","WinHttpCreateProxyResolver"]}
+{"@id":"AppCacheDuplicateHandle","symbol_ids":["AppCacheDuplicateHandle","HttpDuplicateDependencyHandle","IcfChangeNotificationCreate","MprInfoDuplicate","NcsiRegisterConnectivityStatusChange","ProxyHelperProviderUnregisterEventNotification","WinHttpCreateProxyResolver"]}
 {"@id":"CM_Query_And_Remove_SubTree_ExA","symbol_ids":["CM_Query_And_Remove_SubTree_ExA"]}
 {"@id":"CallNamedDateTimeEnumProc","symbol_ids":["CallNamedDateTimeEnumProc"]}
 {"@id":"ClientGetAllPackagesToBeInstalledForUser","symbol_ids":["ClientGetAllPackagesToBeInstalledForUser","GetAllPackagesToBeInstalledForUser","GetPackagesThatMayNeedPreinstallPackageStatusMarked"]}

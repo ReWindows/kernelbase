@@ -1,9 +1,9 @@
-{"@id":"<lambda_330af90e83e3d6bb64958d17dfa9f76d>::operator()","symbol_ids":["<lambda_330af90e83e3d6bb64958d17dfa9f76d>::operator()"]}
-{"@id":"??$_Erase_tree@U?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@QEAAXAEAU?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@1@@Z","symbol_ids":["??$_Erase_tree@U?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@QEAAXAEAU?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@1@@Z"]}
+{"@id":"??$_Erase_tree@U?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@QEAAXAEAU?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@1@@Z","symbol_ids":["??$_Erase_tree@U?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@QEAAXAEAU?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@1@@Z","std::_Tree_val<std::_Tree_simple_types<std::pair<_GUID const ,tip::details::ProcessTestData> > >::_Erase_tree<tip::details_abi::allocator<std::_Tree_node<std::pair<_GUID const ,tip::details::ProcessTestData>,void *> > >"]}
 {"@id":"??0ExpiredTestContext@details@tip@@QEAA@XZ","symbol_ids":["??0ExpiredTestContext@details@tip@@QEAA@XZ"]}
 {"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
+{"@id":"?ArmFeatureUsageSubscriberFlushNotification@FeatureStateManager@details@wil@@QEAAXXZ","symbol_ids":["?ArmFeatureUsageSubscriberFlushNotification@FeatureStateManager@details@wil@@QEAAXXZ"]}
 {"@id":"?GetPersistedRegKeyPath@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEAG@Z","symbol_ids":["?GetPersistedRegKeyPath@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEAG@Z","Common::StateSeparation::GetPersistedRegKeyPath"]}
-{"@id":"?GetUserKey@StateChangeNotification@@CAJPEBG_NPEAPEAUHKEY__@@@Z","symbol_ids":["?GetUserKey@StateChangeNotification@@CAJPEBG_NPEAPEAUHKEY__@@@Z"]}
+{"@id":"?GetUserKey@StateChangeNotification@@CAJPEBG_NPEAPEAUHKEY__@@@Z","symbol_ids":["?GetUserKey@StateChangeNotification@@CAJPEBG_NPEAPEAUHKEY__@@@Z","StateChangeNotification::GetUserKey"]}
 {"@id":"?LookupMoniker@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupMoniker@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","AppContainerRegistration::LookupMoniker"]}
 {"@id":"?Open@AppUriHandler_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?Open@AppUriHandler_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"]}
 {"@id":"?Tpm2ReadWindowsNvBit@@YAJW4Tpm2WindowsNvBit@@PEAH@Z","symbol_ids":["?Tpm2ReadWindowsNvBit@@YAJW4Tpm2WindowsNvBit@@PEAH@Z"]}
@@ -38,6 +38,7 @@
 {"@id":"GetPointerInfoHistory","symbol_ids":["GetPointerInfoHistory"]}
 {"@id":"GetProcessPreferredUILanguages","symbol_ids":["GetProcessPreferredUILanguages"]}
 {"@id":"GetStorageDebugInfo","symbol_ids":["GetStorageDebugInfo"]}
+{"@id":"HamDebugSuspendPackage","symbol_ids":["HamDebugSuspendPackage"]}
 {"@id":"IWICBitmapSource_GetSize_Proxy","symbol_ids":["IWICBitmapSource_GetSize_Proxy"]}
 {"@id":"IsValidSecurityDescriptor","symbol_ids":["IsValidSecurityDescriptor"]}
 {"@id":"JetBeginExternalBackup","symbol_ids":["JetBeginExternalBackup","JetConfigureProcessForCrashDump"]}
@@ -75,6 +76,7 @@
 {"@id":"WFDForceDisconnectInt","symbol_ids":["WFDForceDisconnectInt","WFDLowPrivDeclineDeviceApiConnectionRequestInt","WFDPairCancelByDeviceAddressInt"]}
 {"@id":"WTSFreeMemoryExA","symbol_ids":["WTSFreeMemoryExA","WTSFreeMemoryExW"]}
 {"@id":"WerpWalkGatherBlocks","symbol_ids":["WerpWalkGatherBlocks"]}
+{"@id":"WilFailureWatcherSubscribe","symbol_ids":["WilFailureWatcherSubscribe"]}
 {"@id":"WlanDisconnect","symbol_ids":["WlanDisconnect"]}
 {"@id":"WlanRegisterNotification","symbol_ids":["WlanRegisterNotification"]}
 {"@id":"WriteConsoleInputW","symbol_ids":["WriteConsoleInputW"]}

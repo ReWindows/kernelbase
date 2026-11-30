@@ -1,7 +1,6 @@
 {"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAA@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0EAAAAAAAAAAA@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?TpmIsReadyInformation@@YAJPEAEPEAI@Z","symbol_ids":["?TpmIsReadyInformation@@YAJPEAEPEAI@Z"]}
-{"@id":"?WerpAddDumpCollectionToPEB@@YAJPEAU_WER_DUMP_COLLECTION@@@Z","symbol_ids":["?WerpAddDumpCollectionToPEB@@YAJPEAU_WER_DUMP_COLLECTION@@@Z"]}
-{"@id":"?WerpCheckOkToRegister@@YAHXZ","symbol_ids":["?WerpCheckOkToRegister@@YAHXZ","WerpCheckOkToRegister"]}
 {"@id":"BasepIsCurDirAllowedForPlainExeNames","symbol_ids":["BasepIsCurDirAllowedForPlainExeNames"]}
 {"@id":"BuildRootKeyName","symbol_ids":["BuildRootKeyName"]}
 {"@id":"CBSWdsLog","symbol_ids":["CBSWdsLog"]}
@@ -43,6 +42,5 @@
 {"@id":"`anonymous namespace'::IsoGetProcessManagerDispatcherAndSite","symbol_ids":["`anonymous namespace'::IsoGetProcessManagerDispatcherAndSite"]}
 {"@id":"ldap_get_valuesW","symbol_ids":["ldap_get_valuesW"]}
 {"@id":"lineDevSpecific","symbol_ids":["lineDevSpecific"]}
-{"@id":"sqlite3_vtab_distinct","symbol_ids":["sqlite3_vtab_distinct"]}
 {"@id":"waveInMessage","symbol_ids":["waveInMessage"]}
 {"@id":"wprintf","symbol_ids":["wprintf"]}

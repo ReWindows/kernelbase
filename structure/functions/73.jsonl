@@ -47,6 +47,7 @@
 {"@id":"StrCmpICW","symbol_ids":["StrCmpICW"]}
 {"@id":"UrlEscapeA","symbol_ids":["UrlEscapeA"]}
 {"@id":"WNetUseConnectionW","symbol_ids":["WNetUseConnectionW"]}
+{"@id":"WinHttpConnectionOnlyReceive","symbol_ids":["WinHttpConnectionOnlyReceive"]}
 {"@id":"WlanSaveTemporaryProfile","symbol_ids":["WlanSaveTemporaryProfile"]}
 {"@id":"Wwan2QueryDeviceServiceSupportedCommands","symbol_ids":["Wwan2QueryDeviceServiceSupportedCommands"]}
 {"@id":"`anonymous namespace'::LCIESharedMemorySpace_Open","symbol_ids":["`anonymous namespace'::LCIESharedMemorySpace_Open"]}

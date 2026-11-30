@@ -1,9 +1,8 @@
 {"@id":"??$InitGlobalWithStorage@VTestExpirationTimer@details@tip@@P6A_NI@_E@details@wil@@YAXW4WilInitializeCommand@1@PEAXAEAPEAVTestExpirationTimer@0tip@@$$QEAP6A_NI@_E@Z","symbol_ids":["??$InitGlobalWithStorage@VTestExpirationTimer@details@tip@@P6A_NI@_E@details@wil@@YAXW4WilInitializeCommand@1@PEAXAEAPEAVTestExpirationTimer@0tip@@$$QEAP6A_NI@_E@Z"]}
 {"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ","symbol_ids":["??1EnabledStateManager@details@wil@@QEAA@XZ"]}
-{"@id":"??_GPackageValidationData@AppIntegrityExtensions@@QEAAPEAXI@Z","symbol_ids":["??_GPackageValidationData@AppIntegrityExtensions@@QEAAPEAXI@Z"]}
 {"@id":"?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z","symbol_ids":["?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z","Common::String::CaseInsensitiveEquals"]}
 {"@id":"?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z","symbol_ids":["?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z"]}
-{"@id":"?InitUserAgentGlobals@@YAXPEAD@Z","symbol_ids":["?InitUserAgentGlobals@@YAXPEAD@Z","DsFreeNgcKey","EapHostPeerFreeMemory","PathStripPathA","ldap_memfree","ldap_memfreeA"]}
+{"@id":"?InitUserAgentGlobals@@YAXPEAD@Z","symbol_ids":["?InitUserAgentGlobals@@YAXPEAD@Z","DsFreeNgcKey","EapHostPeerFreeMemory","PathStripPathA","ldap_memfree","ldap_memfreeA","sqlite3_free_filename"]}
 {"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
 {"@id":"?PathMatchSpecHelper@@YAHPEBD0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBD0K@Z"]}
 {"@id":"?Verify@_REDIRECTION_DLL@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_REDIRECTION_DLL@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
@@ -34,6 +33,7 @@
 {"@id":"I_CertDiagControl","symbol_ids":["I_CertDiagControl"]}
 {"@id":"Int_FwValidateComplianceAndReduceCryptoSetToVersion","symbol_ids":["Int_FwValidateComplianceAndReduceCryptoSetToVersion"]}
 {"@id":"InternetErrorDlg","symbol_ids":["InternetErrorDlg"]}
+{"@id":"IsMandatoryPsaMissing","symbol_ids":["IsMandatoryPsaMissing"]}
 {"@id":"IsSHCoCreateInstanceWorkerPresent","symbol_ids":["IsSHCoCreateInstanceWorkerPresent"]}
 {"@id":"IsSideloadingPolicyApplied","symbol_ids":["IsSideloadingPolicyApplied"]}
 {"@id":"LsaIContextToHandleNoRef","symbol_ids":["LsaIContextToHandleNoRef"]}

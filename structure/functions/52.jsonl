@@ -59,6 +59,7 @@
 {"@id":"SpInfQueryInfVersionInformation","symbol_ids":["SpInfQueryInfVersionInformation"]}
 {"@id":"TestHook_SimpleShellMessageBox","symbol_ids":["TestHook_SimpleShellMessageBox"]}
 {"@id":"USEventMaskToObjectType","symbol_ids":["USEventMaskToObjectType"]}
+{"@id":"UdmCancelAsyncTask","symbol_ids":["UdmCancelAsyncTask"]}
 {"@id":"VariantToUInt16ArrayAlloc","symbol_ids":["VariantToUInt16ArrayAlloc"]}
 {"@id":"WinVerifyTrustEx","symbol_ids":["WinVerifyTrustEx"]}
 {"@id":"WsRevokeSecurityContext","symbol_ids":["WsRevokeSecurityContext"]}

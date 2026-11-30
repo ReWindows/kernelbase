@@ -1,16 +1,17 @@
 {"@id":"?CallBlockTabForDialogUntilActive@@YAJPEAPEAUHWND__@@@Z","symbol_ids":["?CallBlockTabForDialogUntilActive@@YAJPEAPEAUHWND__@@@Z"]}
 {"@id":"?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z","symbol_ids":["?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z","EscapeString"]}
+{"@id":"?GetByToken@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByToken@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXW4CacheFlags@1234@AEAV1234@AEA_N@Z","StateRepository::Cache::Entity::User_NoThrow::GetByToken"]}
+{"@id":"?IsEnabled_@TraceLoggingProvider@wil@@IEBA_NE_K@Z","symbol_ids":["?IsEnabled_@TraceLoggingProvider@wil@@IEBA_NE_K@Z"]}
 {"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
-{"@id":"?Unregister@StateLock@@SAJPEAXI@Z","symbol_ids":["?Unregister@StateLock@@SAJPEAXI@Z"]}
-{"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"?_HashData@@YAXPEBEKPEAEK@Z","symbol_ids":["?_HashData@@YAXPEBEKPEAEK@Z"]}
+{"@id":"?get@?$static_lazy@VFeatureToggleTelemetry@details@wil@@@details@wil@@QEAAPEAVFeatureToggleTelemetry@23@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VFeatureToggleTelemetry@details@wil@@@details@wil@@QEAAPEAVFeatureToggleTelemetry@23@P6AXXZ@Z"]}
 {"@id":"AcquireStateLock","symbol_ids":["AcquireStateLock"]}
 {"@id":"BaseValidateNetbiosName","symbol_ids":["BaseValidateNetbiosName"]}
 {"@id":"BasepIoCompletion$fin$0","symbol_ids":["BasepIoCompletion$fin$0"]}
 {"@id":"CM_Query_And_Remove_SubTree_ExW","symbol_ids":["CM_Query_And_Remove_SubTree_ExW"]}
 {"@id":"CertNameToStrW","symbol_ids":["CertNameToStrW"]}
 {"@id":"CoreRegisterApplicationService","symbol_ids":["CoreRegisterApplicationService","RegisterApplicationService"]}
-{"@id":"CreateSoftwareDevnode","symbol_ids":["CreateSoftwareDevnode","EdpDecontainerizeFile","FwModifySDDLStringWithPolicyAppId","FwReplacePolicyAppIdInSDDLString","GetEntryPoint","PeerCreatePeerName","PeerIdentityExport","PeerIdentityImport","PolicyManager_GetPolicyString","PrependHtmlOneCore"]}
+{"@id":"CreateSoftwareDevnode","symbol_ids":["CreateSoftwareDevnode","EdpDecontainerizeFile","GetEntryPoint","PeerCreatePeerName","PeerIdentityExport","PeerIdentityImport","PolicyManager_GetPolicyString","PrependHtmlOneCore"]}
 {"@id":"CryptVerifyMessageSignature","symbol_ids":["CryptVerifyMessageSignature"]}
 {"@id":"CtfImeCreateThreadMgr","symbol_ids":["CtfImeCreateThreadMgr","MFStartup","`anonymous namespace'::IsoChangeArtifactOwner","`anonymous namespace'::IsoMakeComponentTrustSplit","`anonymous namespace'::IsoRemoveTask","`anonymous namespace'::LCIEInSameProcess"]}
 {"@id":"DeactivateActCtx","symbol_ids":["DeactivateActCtx"]}
@@ -49,7 +50,6 @@
 {"@id":"ShellMessageBoxA","symbol_ids":["ShellMessageBoxA"]}
 {"@id":"SpInfDetermineInfStyle","symbol_ids":["SpInfDetermineInfStyle"]}
 {"@id":"TdhFormatProperty","symbol_ids":["TdhFormatProperty"]}
-{"@id":"ValidateLocaleRegistryKey","symbol_ids":["ValidateLocaleRegistryKey"]}
 {"@id":"VarBstrFromI4","symbol_ids":["VarBstrFromI4"]}
 {"@id":"VariantToDoubleArray","symbol_ids":["VariantToDoubleArray"]}
 {"@id":"WSDCreateDeviceHost","symbol_ids":["WSDCreateDeviceHost"]}
@@ -57,6 +57,7 @@
 {"@id":"WSDNotifyNetworkChange","symbol_ids":["WSDNotifyNetworkChange"]}
 {"@id":"WdiDeleteQueuedResolution","symbol_ids":["WdiDeleteQueuedResolution","WdiLaunchQueuedResolution"]}
 {"@id":"WerpSetReportApplicationIdentity","symbol_ids":["WerpSetReportApplicationIdentity"]}
+{"@id":"WerpValidatePebHeader","symbol_ids":["WerpValidatePebHeader"]}
 {"@id":"__imp_load_BrokeredGetFileAttributesExW","symbol_ids":["__imp_load_BrokeredGetFileAttributesExW"]}
 {"@id":"__imp_load_QuirkIsEnabledForPackage2Worker","symbol_ids":["__imp_load_QuirkIsEnabledForPackage2Worker"]}
 {"@id":"`anonymous namespace'::IsoGetProcessAndManagerFromPid","symbol_ids":["`anonymous namespace'::IsoGetProcessAndManagerFromPid"]}

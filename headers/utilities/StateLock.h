@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 6 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 4 member(s).
 class StateLock {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,10 +16,4 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z
     static long Create(void *, _HSTATE_LOCK * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Register@StateLock@@SAJPEAX@Z
-    static long Register(void *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Unregister@StateLock@@SAJPEAXI@Z
-    static long Unregister(void *, unsigned int);
 };

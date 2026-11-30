@@ -1,7 +1,7 @@
-{"@id":"<lambda_b2b771bc507e0698374b19976e08499d>::operator()","symbol_ids":["<lambda_b2b771bc507e0698374b19976e08499d>::operator()"]}
 {"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
 {"@id":"??1?$_Tree_temp_node@U?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@std@@QEAA@XZ","symbol_ids":["??1?$_Tree_temp_node@U?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@std@@QEAA@XZ","std::_Tree_temp_node<tip::details_abi::allocator<std::_Tree_node<std::pair<_GUID const ,tip::details::StoredTestData>,void *> > >::~_Tree_temp_node<tip::details_abi::allocator<std::_Tree_node<std::pair<_GUID const ,tip::details::StoredTestData>,void *> > >"]}
 {"@id":"??_E?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip@@U?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@3@@std@@EEAAPEAXI@Z","symbol_ids":["??_E?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip@@U?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@3@@std@@EEAAPEAXI@Z","??_G?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip@@U?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@3@@std@@EEAAPEAXI@Z"]}
+{"@id":"??_Gfailure_subscription_manager@details@wil@@QEAAPEAXI@Z","symbol_ids":["??_Gfailure_subscription_manager@details@wil@@QEAAPEAXI@Z"]}
 {"@id":"?GetSubfolderPath@StateSpace@@AEAAJPEBUBucketRootPath@1@PEBGIPEAGPEAI@Z","symbol_ids":["?GetSubfolderPath@StateSpace@@AEAAJPEBUBucketRootPath@1@PEBGIPEAGPEAI@Z","StateSpace::GetSubfolderPath"]}
 {"@id":"?IsRedirectToBrokerNeeded@@YAJPEBGPEBX@Z","symbol_ids":["?IsRedirectToBrokerNeeded@@YAJPEBGPEBX@Z"]}
 {"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z","symbol_ids":["?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z","ARI::DependencyMiniRepository::Open"]}
@@ -75,4 +75,5 @@
 {"@id":"__imp_load_DsMakePasswordCredentialsWWorker","symbol_ids":["__imp_load_DsMakePasswordCredentialsWWorker"]}
 {"@id":"`anonymous namespace'::IsoPostMessageUsingDataInBuffer","symbol_ids":["`anonymous namespace'::IsoPostMessageUsingDataInBuffer"]}
 {"@id":"sqlite3_serialize","symbol_ids":["sqlite3_serialize"]}
+{"@id":"wil::details::lambda_call<<lambda_3995343b1f1e41ca0df3d6dafb730084> >::~lambda_call<<lambda_3995343b1f1e41ca0df3d6dafb730084> >","symbol_ids":["wil::details::lambda_call<<lambda_3995343b1f1e41ca0df3d6dafb730084> >::~lambda_call<<lambda_3995343b1f1e41ca0df3d6dafb730084> >"]}
 {"@id":"wil_RtlStagingConfig_RecordFeatureUsage","symbol_ids":["wil_RtlStagingConfig_RecordFeatureUsage"]}

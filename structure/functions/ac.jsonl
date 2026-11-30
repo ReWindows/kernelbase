@@ -3,7 +3,6 @@
 {"@id":"?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEBU_GUID@@PEAX11KPEAKPEAPEAXPEAG@Z","symbol_ids":["?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEBU_GUID@@PEAX11KPEAKPEAPEAXPEAG@Z","AppContainerRegistration::CreateAppContainerKeySecurityDescriptor"]}
 {"@id":"?CreateQueryStringBuilder@@YAJPEAPEAUIQueryStringBuilder@@@Z","symbol_ids":["?CreateQueryStringBuilder@@YAJPEAPEAUIQueryStringBuilder@@@Z"]}
 {"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","symbol_ids":["?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","FormUrlCombineResultW"]}
-{"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z","symbol_ids":["?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z","AppIntegrityExtensions::GenerateListOfPackagesToValidate"]}
 {"@id":"?KerbClientDecryptPacCredentials@@YAJPEAU_KERB_ENCRYPTION_KEY@@KKKPEAEPEAPEAU_SECPKG_SUPPLEMENTAL_CRED_ARRAY@@@Z","symbol_ids":["?KerbClientDecryptPacCredentials@@YAJPEAU_KERB_ENCRYPTION_KEY@@KKKPEAEPEAPEAU_SECPKG_SUPPLEMENTAL_CRED_ARRAY@@@Z"]}
 {"@id":"AppCacheCreateAndCommitFile","symbol_ids":["AppCacheCreateAndCommitFile"]}
 {"@id":"CM_Get_Device_ID_Size_Ex#1","symbol_ids":["CM_Get_Device_ID_Size_Ex","CM_Get_Parent_Ex"]}
@@ -17,6 +16,7 @@
 {"@id":"DestroyPrivateObjectSecurity","symbol_ids":["DestroyPrivateObjectSecurity"]}
 {"@id":"DismAddCapability","symbol_ids":["DismAddCapability"]}
 {"@id":"DnsConnectionSetPolicyEntries","symbol_ids":["DnsConnectionSetPolicyEntries"]}
+{"@id":"DnsGetDdrInfoCancel","symbol_ids":["DnsGetDdrInfoCancel"]}
 {"@id":"DnsLogEvent","symbol_ids":["DnsLogEvent"]}
 {"@id":"DsLogEntry","symbol_ids":["DsLogEntry"]}
 {"@id":"EnumResourceNamesA","symbol_ids":["EnumResourceNamesA"]}
@@ -50,11 +50,13 @@
 {"@id":"SetupOpenAppendInfFileW","symbol_ids":["SetupOpenAppendInfFileW"]}
 {"@id":"SslImportMasterKey","symbol_ids":["SslImportMasterKey"]}
 {"@id":"SslLookupCipherSuiteInfo","symbol_ids":["SslLookupCipherSuiteInfo"]}
+{"@id":"TraceLoggingUnregister_EventUnregister","symbol_ids":["TraceLoggingUnregister_EventUnregister"]}
 {"@id":"VarUI4FromStr","symbol_ids":["VarUI4FromStr"]}
 {"@id":"VirtualQuery","symbol_ids":["VirtualQuery"]}
 {"@id":"WcmGetProfileListByPurpose","symbol_ids":["WcmGetProfileListByPurpose"]}
 {"@id":"WdsGetSetupLog","symbol_ids":["WdsGetSetupLog"]}
 {"@id":"WerpTraceAuxMemDumpStatistics","symbol_ids":["WerpTraceAuxMemDumpStatistics","WerpTraceUnmappedVaRangesStatistics"]}
+{"@id":"WilFailureWatcherSuspend","symbol_ids":["WilFailureWatcherSuspend"]}
 {"@id":"WinHttpConnectionFreeProxyList","symbol_ids":["WinHttpConnectionFreeProxyList"]}
 {"@id":"WinStationGetLanAdapterNameA","symbol_ids":["WinStationGetLanAdapterNameA"]}
 {"@id":"Windows::Identity::Rtl::CreateKeyformFromAttributesIntoBuffer","symbol_ids":["Windows::Identity::Rtl::CreateKeyformFromAttributesIntoBuffer"]}

@@ -1,6 +1,7 @@
 {"@id":"??$_Try_emplace@AEBI$$V@?$map@IU?$TestCase@UStoredTestData@details@tip@@@details@tip@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@details_abi@3@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@PEAX@std@@_N@1@AEBI@Z","symbol_ids":["??$_Try_emplace@AEBI$$V@?$map@IU?$TestCase@UStoredTestData@details@tip@@@details@tip@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@details_abi@3@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@PEAX@std@@_N@1@AEBI@Z","std::map<unsigned int,tip::details::TestCase<tip::details::StoredTestData>,std::less<unsigned int>,tip::details_abi::allocator<std::pair<unsigned int const ,tip::details::TestCase<tip::details::StoredTestData> > > >::_Try_emplace<unsigned int const &>"]}
 {"@id":"??1?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@QEAA@XZ"]}
 {"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","symbol_ids":["??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ"]}
+{"@id":"?CreateGlobbedPackage@@YAJW4CreateGlobbedPackageFlags@@W4CreateGlobbedPackageScenario@@AEBU_LUNICODE_STRING@@22@Z","symbol_ids":["?CreateGlobbedPackage@@YAJW4CreateGlobbedPackageFlags@@W4CreateGlobbedPackageScenario@@AEBU_LUNICODE_STRING@@22@Z"]}
 {"@id":"?FInternalParseHttpDate@@YAHPEAU_FILETIME@@PEAU_SYSTEMTIME@@PEBD@Z","symbol_ids":["?FInternalParseHttpDate@@YAHPEAU_FILETIME@@PEAU_SYSTEMTIME@@PEBD@Z","FInternalParseHttpDate"]}
 {"@id":"?GenericMapFree@?$GenericMap@PEBGPEBG@Common@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z","symbol_ids":["?GenericMapFree@?$GenericMap@PEBGPEBG@Common@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z"]}
 {"@id":"?LogDeleteFileError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogDeleteFileError@Logging@@SAJPEBGJ@Z"]}
@@ -8,7 +9,7 @@
 {"@id":"BCryptRegisterConfigChangeNotify","symbol_ids":["BCryptRegisterConfigChangeNotify","DCompositionCreateSharedVisualHandle","HamConnectForServicing","HamConnectForSessionState","I_NetLogonNewChangeLog","LsaConnectUntrusted","LsaIOpenPolicyTrusted","LsaImpersonateKsecCaller","LsarClose","LsarDeleteObject","SamrCloseHandle","SamrDeleteAlias","SamrDeleteGroup","SamrDeleteUser"]}
 {"@id":"BasepFindPrefixAlias","symbol_ids":["BasepFindPrefixAlias"]}
 {"@id":"BfGenerateBatchedConfig","symbol_ids":["BfGenerateBatchedConfig"]}
-{"@id":"CdplProtectFileToLevel","symbol_ids":["CdplProtectFileToLevel","CleanupProfileForUser","EdpUnprotectFile","QueryLayoutOrTipString","StopAndWaitForFullyNamedService","StopAndWaitForService"]}
+{"@id":"CdplProtectFileToLevel","symbol_ids":["CdplProtectFileToLevel","CleanupProfileForUser","EdpUnprotectFile","LaunchPsaAppForError","QueryLayoutOrTipString","StopAndWaitForFullyNamedService","StopAndWaitForService"]}
 {"@id":"CertSetEnhancedKeyUsage","symbol_ids":["CertSetEnhancedKeyUsage"]}
 {"@id":"CoInternetCombineUrl","symbol_ids":["CoInternetCombineUrl"]}
 {"@id":"CryptSetProviderExA","symbol_ids":["CryptSetProviderExA"]}
@@ -17,6 +18,7 @@
 {"@id":"Dns_AllocateMsgBuf","symbol_ids":["Dns_AllocateMsgBuf"]}
 {"@id":"DsrBeginDeviceAndResourceAccountJoin","symbol_ids":["DsrBeginDeviceAndResourceAccountJoin"]}
 {"@id":"EdpAuditLoggerRegister","symbol_ids":["EdpAuditLoggerRegister","EdpAuditLoggerUnregister"]}
+{"@id":"FWEnumHyperVRules0","symbol_ids":["FWEnumHyperVRules0"]}
 {"@id":"FlushIpPathTable","symbol_ids":["FlushIpPathTable"]}
 {"@id":"FreeP3PObject","symbol_ids":["FreeP3PObject","GetP3PRequestStatus"]}
 {"@id":"FwAuthSuiteEmptyByVersion","symbol_ids":["FwAuthSuiteEmptyByVersion"]}
@@ -39,7 +41,6 @@
 {"@id":"ReplaceFileRenameHelper","symbol_ids":["ReplaceFileRenameHelper"]}
 {"@id":"SCardFreeMemory","symbol_ids":["SCardFreeMemory"]}
 {"@id":"SHGetThreadRef","symbol_ids":["SHGetThreadRef"]}
-{"@id":"SamiSetDSRMPassword","symbol_ids":["SamiSetDSRMPassword","SampCreateDefaultUPN"]}
 {"@id":"SceSvcConvertSDToText","symbol_ids":["SceSvcConvertSDToText"]}
 {"@id":"SetWindowsHandleIntegrityLevel","symbol_ids":["SetWindowsHandleIntegrityLevel"]}
 {"@id":"SetupAnsiOemCodeHashNodes","symbol_ids":["SetupAnsiOemCodeHashNodes"]}

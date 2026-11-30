@@ -1,4 +1,5 @@
 {"@id":"??$IsCharacterValid@G@ReservedForLocalUse@@YA_NG@Z","symbol_ids":["??$IsCharacterValid@G@ReservedForLocalUse@@YA_NG@Z"]}
+{"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z","symbol_ids":["??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"]}
 {"@id":"?CheckPolicyChildAppContainer@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAHPEAPEAU_SID@@@Z","symbol_ids":["?CheckPolicyChildAppContainer@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAHPEAPEAU_SID@@@Z","AppContainerRegistration::CheckPolicyChildAppContainer"]}
 {"@id":"?GetPersistedRegKeyPath@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEAPEAG@Z","symbol_ids":["?GetPersistedRegKeyPath@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEAPEAG@Z","Common::StateSeparation::GetPersistedRegKeyPath"]}
@@ -32,11 +33,13 @@
 {"@id":"GetFormW","symbol_ids":["GetFormW","GetPrinterDriverW"]}
 {"@id":"GetIpInterfaceTable","symbol_ids":["GetIpInterfaceTable"]}
 {"@id":"GetPointerDeviceRects","symbol_ids":["GetPointerDeviceRects"]}
+{"@id":"GlobalSize$fin$1","symbol_ids":["GlobalSize$fin$1"]}
 {"@id":"InternalCreateIpForwardEntry2","symbol_ids":["InternalCreateIpForwardEntry2","InternalDeleteIpForwardEntry2"]}
 {"@id":"JetGetAttachInfoInstanceA","symbol_ids":["JetGetAttachInfoInstanceA","JetGetLogInfoInstanceA","JetGetTruncateLogInfoInstanceA"]}
 {"@id":"JetInit","symbol_ids":["JetInit"]}
 {"@id":"OleCreatePropertyFrame","symbol_ids":["OleCreatePropertyFrame"]}
 {"@id":"OleSetMenuDescriptor","symbol_ids":["OleSetMenuDescriptor"]}
+{"@id":"OnPrinterSelected","symbol_ids":["OnPrinterSelected"]}
 {"@id":"PSStringFromPropertyKey","symbol_ids":["PSStringFromPropertyKey"]}
 {"@id":"PcwCollectData","symbol_ids":["PcwCollectData"]}
 {"@id":"ReportActivationHang","symbol_ids":["ReportActivationHang","ReportCoreHang","ReportNavigationHang"]}
@@ -57,4 +60,5 @@
 {"@id":"WinHttpReadDataEx","symbol_ids":["WinHttpReadDataEx"]}
 {"@id":"WinStationEnableChildSessions","symbol_ids":["WinStationEnableChildSessions"]}
 {"@id":"WinStationGetRedirectAuthInfo","symbol_ids":["WinStationGetRedirectAuthInfo"]}
+{"@id":"_DeleteElement#1","symbol_ids":["_DeleteElement"]}
 {"@id":"pSetupLoadIndirectString","symbol_ids":["pSetupLoadIndirectString"]}

@@ -7,6 +7,7 @@
 {"@id":"BasepGetEdpFileCopyAction$fin$0","symbol_ids":["BasepGetEdpFileCopyAction$fin$0"]}
 {"@id":"Beep","symbol_ids":["Beep"]}
 {"@id":"BfRemoveMappingEx","symbol_ids":["BfRemoveMappingEx"]}
+{"@id":"BuildIoRingWriteFile","symbol_ids":["BuildIoRingWriteFile"]}
 {"@id":"CloseEnumIdentitiesHandle","symbol_ids":["CloseEnumIdentitiesHandle"]}
 {"@id":"CopyFileW","symbol_ids":["CopyFileW"]}
 {"@id":"CreateAppDataProtocolClassFactory","symbol_ids":["CreateAppDataProtocolClassFactory"]}
@@ -16,7 +17,6 @@
 {"@id":"DsaSetInstallCallback","symbol_ids":["DsaSetInstallCallback"]}
 {"@id":"DsrGetJoinInfo","symbol_ids":["DsrGetJoinInfo","NetGetAadJoinInformation"]}
 {"@id":"DwmpFreeSecurityDescriptor","symbol_ids":["DwmpFreeSecurityDescriptor"]}
-{"@id":"FeatureServicing_40851744_EnableKey","symbol_ids":["FeatureServicing_40851744_EnableKey"]}
 {"@id":"GetAppContainerAce","symbol_ids":["GetAppContainerAce"]}
 {"@id":"GetCPHashNode","symbol_ids":["GetCPHashNode"]}
 {"@id":"GetCharExpansion","symbol_ids":["GetCharExpansion"]}
@@ -37,6 +37,7 @@
 {"@id":"MFBeginCreateFile","symbol_ids":["MFBeginCreateFile"]}
 {"@id":"MFCreateSequencerSegmentOffset","symbol_ids":["MFCreateSequencerSegmentOffset"]}
 {"@id":"MFCreateSinkWriterFromURL","symbol_ids":["MFCreateSinkWriterFromURL"]}
+{"@id":"MMDeviceCreateAudioSystemEffectsPropertyStore","symbol_ids":["MMDeviceCreateAudioSystemEffectsPropertyStore"]}
 {"@id":"MakeConstructedLocaleFromHashNode","symbol_ids":["MakeConstructedLocaleFromHashNode"]}
 {"@id":"NaRuleQuery","symbol_ids":["NaRuleQuery"]}
 {"@id":"NdrpGetProcFormatString","symbol_ids":["NdrpGetProcFormatString"]}
@@ -45,6 +46,7 @@
 {"@id":"PackageFamilyNameFromId#1","symbol_ids":["PackageFamilyNameFromId"]}
 {"@id":"PathCommonPrefixW#1","symbol_ids":["PathCommonPrefixW"]}
 {"@id":"PathUnquoteSpacesW","symbol_ids":["PathUnquoteSpacesW"]}
+{"@id":"PeerIdentityCreate","symbol_ids":["PeerIdentityCreate"]}
 {"@id":"PhoneAddListener","symbol_ids":["PhoneAddListener"]}
 {"@id":"RegInstallW","symbol_ids":["RegInstallW"]}
 {"@id":"RtlpEdpEnabledStateChangedCallback","symbol_ids":["RtlpEdpEnabledStateChangedCallback","RtlpWdagEnabledStateChangedCallback"]}
@@ -64,6 +66,5 @@
 {"@id":"__imp_load_SetSecurityInfo","symbol_ids":["__imp_load_SetSecurityInfo"]}
 {"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}
 {"@id":"`anonymous namespace'::IsoGetNextArtifact","symbol_ids":["`anonymous namespace'::IsoGetNextArtifact"]}
-{"@id":"ext_ms_win_hyperv_compute_l1_2_0_HcsGetOperationId","symbol_ids":["ext_ms_win_hyperv_compute_l1_2_0_HcsGetOperationId","ext_ms_win_hyperv_compute_l1_2_1_HcsGetOperationId","ext_ms_win_hyperv_compute_l1_2_2_HcsGetOperationId","ext_ms_win_kernel32_file_l1_1_0_OpenConsoleWStub","ext_ms_win_kernel32_sidebyside_l1_1_0_CreateActCtxWWorker","ext_ms_win_ntuser_window_l1_1_0_GetParent","ext_ms_win_ntuser_window_l1_1_0_GetPropA","ext_ms_win_ntuser_window_l1_1_0_GetPropW","ext_ms_win_ntuser_window_l1_1_0_RemovePropA","ext_ms_win_ntuser_window_l1_1_0_RemovePropW","ext_ms_win_ntuser_window_l1_1_1_GetParent","ext_ms_win_ntuser_window_l1_1_1_GetPropA","ext_ms_win_ntuser_window_l1_1_1_GetPropW","ext_ms_win_ntuser_window_l1_1_1_RemovePropA","ext_ms_win_ntuser_window_l1_1_1_RemovePropW","ext_ms_win_ntuser_window_l1_1_2_GetParent","ext_ms_win_ntuser_window_l1_1_2_GetPropA","ext_ms_win_ntuser_window_l1_1_2_GetPropW","ext_ms_win_ntuser_window_l1_1_2_RemovePropA","ext_ms_win_ntuser_window_l1_1_2_RemovePropW","ext_ms_win_ntuser_window_l1_1_3_GetParent","ext_ms_win_ntuser_window_l1_1_3_GetPropA","ext_ms_win_ntuser_window_l1_1_3_GetPropW","ext_ms_win_ntuser_window_l1_1_3_RemovePropA","ext_ms_win_ntuser_window_l1_1_3_RemovePropW","ext_ms_win_ntuser_window_l1_1_4_GetParent","ext_ms_win_ntuser_window_l1_1_4_GetPropA","ext_ms_win_ntuser_window_l1_1_4_GetPropW","ext_ms_win_ntuser_window_l1_1_4_RemovePropA","ext_ms_win_ntuser_window_l1_1_4_RemovePropW","ext_ms_win_ntuser_window_l1_1_5_GetParent","ext_ms_win_ntuser_window_l1_1_5_GetPropA","ext_ms_win_ntuser_window_l1_1_5_GetPropW","ext_ms_win_ntuser_window_l1_1_5_RemovePropA","ext_ms_win_ntuser_window_l1_1_5_RemovePropW","ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_GetParent","ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_GetPropW","ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_RemovePropW","ext_ms_win_rtcore_ntuser_window_ext_l1_1_1_GetParent","ext_ms_win_rtcore_ntuser_window_ext_l1_1_1_GetPropW","ext_ms_win_rtcore_ntuser_window_ext_l1_1_1_RemovePropW","ext_ms_win_sensors_core_private_l1_1_0_SensorOpenByInterface","ext_ms_win_sensors_core_private_l1_1_0_SensorOpenByType","ext_ms_win_sensors_core_private_l1_1_1_SensorOpenByInterface","ext_ms_win_sensors_core_private_l1_1_1_SensorOpenByType","ext_ms_win_sensors_core_private_l1_1_2_SensorOpenByInterface","ext_ms_win_sensors_core_private_l1_1_2_SensorOpenByType","ext_ms_win_sensors_core_private_l1_1_3_SensorOpenByInterface","ext_ms_win_sensors_core_private_l1_1_3_SensorOpenByType","ext_ms_win_sensors_core_private_l1_1_4_SensorOpenByInterface","ext_ms_win_sensors_core_private_l1_1_4_SensorOpenByType","ext_ms_win_sensors_core_private_l1_1_5_SensorOpenByInterface","ext_ms_win_sensors_core_private_l1_1_5_SensorOpenByType","ext_ms_win_sensors_core_private_l1_1_6_SensorOpenByInterface","ext_ms_win_sensors_core_private_l1_1_6_SensorOpenByType","ext_ms_win_setupapi_classinstallers_l1_1_0_SetupDiGetClassDevsW","ext_ms_win_setupapi_classinstallers_l1_1_1_SetupDiCreateDeviceInfoList","ext_ms_win_setupapi_classinstallers_l1_1_1_SetupDiGetClassDevsW","ext_ms_win_setupapi_classinstallers_l1_1_2_SetupDiCreateDeviceInfoList","ext_ms_win_setupapi_classinstallers_l1_1_2_SetupDiGetClassDevsA","ext_ms_win_setupapi_classinstallers_l1_1_2_SetupDiGetClassDevsW","ext_ms_win_setupapi_classinstallers_l1_1_2_SetupDiOpenDevRegKey","ext_ms_win_setupapi_inf_l1_1_0_SetupOpenInfFileW","ext_ms_win_setupapi_inf_l1_1_1_SetupOpenInfFileW","ext_ms_win_winrt_device_access_l1_1_0_BrokeredOpenCommPort"]}
 {"@id":"lineSetStatusMessages","symbol_ids":["lineSetStatusMessages"]}
 {"@id":"sqlite3_create_collation16","symbol_ids":["sqlite3_create_collation16"]}

@@ -28,6 +28,8 @@
 {"@id":"GetMimeStreamFromMMSMessage","symbol_ids":["GetMimeStreamFromMMSMessage"]}
 {"@id":"GetProcessId","symbol_ids":["GetProcessId"]}
 {"@id":"GetSendMessageReceiver","symbol_ids":["GetSendMessageReceiver"]}
+{"@id":"GetServicingStatus","symbol_ids":["GetServicingStatus"]}
+{"@id":"HamAssociateActivityContext","symbol_ids":["HamAssociateActivityContext"]}
 {"@id":"IEConfiguration_GetCLSID","symbol_ids":["IEConfiguration_GetCLSID"]}
 {"@id":"MFFrameRateToAverageTimePerFrame","symbol_ids":["MFFrameRateToAverageTimePerFrame"]}
 {"@id":"Ndr64AsyncClientCall","symbol_ids":["Ndr64AsyncClientCall","NdrClientCall3"]}

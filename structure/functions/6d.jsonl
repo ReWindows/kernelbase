@@ -1,5 +1,8 @@
+{"@id":"??$ReportTestResult@$02$0EAAAAAAAAAAM@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0EAAAAAAAAAAM@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??1?$thread_storage@Uthread_data@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$thread_storage@Uthread_data@details@wil@@@details@wil@@QEAA@XZ","wil::details::thread_storage<wil::details::thread_data>::~thread_storage<wil::details::thread_data>"]}
 {"@id":"?CDPCreateActivityStoreInfoWatcherForUser@@YAJ_KPEAPEAPEAX@Z","symbol_ids":["?CDPCreateActivityStoreInfoWatcherForUser@@YAJ_KPEAPEAPEAX@Z","?CDPCreateAllDevicesQueryForUser@@YAJ_KPEAPEAPEAX@Z","?CDPCreateAppRegistrationManagerForUser@@YAJ_KPEAPEAPEAX@Z","?CDPCreateDeviceQueryForUser@@YAJ_KPEAPEAPEAX@Z","?CDPCreateUserServiceNotificationClientForUser@@YAJ_KPEAPEAPEAX@Z","?CDPGetActivityStoreForUser@@YAJ_KPEAPEAPEAX@Z","?CDPGetUserActivitySettingsForUser@@YAJ_KPEAPEAPEAX@Z"]}
-{"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z","symbol_ids":["?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"]}
+{"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z","symbol_ids":["?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z","wil::details_abi::RawUsageIndex::FindInsertionPointOrIncrement"]}
+{"@id":"?GetByUserSidAsString@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByUserSidAsString@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z","StateRepository::Cache::Entity::User_NoThrow::GetByUserSidAsString"]}
 {"@id":"?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0I@Z","symbol_ids":["?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0I@Z","ARI::ProcessPackageGraphEntry::Insert"]}
 {"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z","symbol_ids":["?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"]}
 {"@id":"BaseDllFormatMessage","symbol_ids":["BaseDllFormatMessage"]}
@@ -11,6 +14,7 @@
 {"@id":"CredUnmarshalCredentialA","symbol_ids":["CredUnmarshalCredentialA"]}
 {"@id":"DriverStoreRunDllW","symbol_ids":["DriverStoreRunDllW","IndexedDB_App_CheckIfIndexedDBDataPresent_EntryPoint","KRShowKeyMgr","PRShowRestoreFromMsginaW","PRShowRestoreWizardExW","PRShowRestoreWizardW","PRShowSaveFromMsginaW","PRShowSaveWizardExW","PRShowSaveWizardW","StorageServer_DetachAllDatabasesForAppPackage_EntryPoint","StorageServer_DetachAllDatabasesForAppPackage_IsUninstalling_EntryPoint"]}
 {"@id":"DrvSetupUninstallWuDrivers","symbol_ids":["DrvSetupUninstallWuDrivers"]}
+{"@id":"FilterGetDosName","symbol_ids":["FilterGetDosName","GetMimeFileExtension","TelGetStringPolicy"]}
 {"@id":"FwAppContainerChangeFree","symbol_ids":["FwAppContainerChangeFree"]}
 {"@id":"GdiGradientFill","symbol_ids":["GdiGradientFill"]}
 {"@id":"GetAnycastIpAddressTable","symbol_ids":["GetAnycastIpAddressTable"]}
@@ -45,3 +49,4 @@
 {"@id":"__imp_load_FreeGPOListInternalAWorker","symbol_ids":["__imp_load_FreeGPOListInternalAWorker"]}
 {"@id":"glBindAttribLocation","symbol_ids":["glBindAttribLocation"]}
 {"@id":"u_getIntPropertyValue","symbol_ids":["u_getIntPropertyValue"]}
+{"@id":"uenum_reset","symbol_ids":["uenum_reset"]}

@@ -1,4 +1,3 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_748a8e5a7e823f3a8a7df59a8f7b9957>@@CAXXZ","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_748a8e5a7e823f3a8a7df59a8f7b9957>@@CAXXZ"]}
 {"@id":"??_GStateAtom@@QEAAPEAXI@Z","symbol_ids":["??_GStateAtom@@QEAAPEAXI@Z"]}
 {"@id":"?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJ_KPEBG1PEAPEAG@Z","symbol_ids":["?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJ_KPEBG1PEAPEAG@Z","ARI::DependencyMiniRepository::BuildFilenameForPackage"]}
 {"@id":"?CDPAccountFromWebAccount@@YAJPEAPEAXPEAPEAPEAX@Z","symbol_ids":["?CDPAccountFromWebAccount@@YAJPEAPEAXPEAPEAPEAX@Z","?CDPCreateAFSRegistrationClientInternal@@YAJPEAPEAXPEAPEAPEAX@Z","?CDPCreateCrossPlatformAppIdFromAppId@@YAJPEAPEAXPEAPEAPEAX@Z","?CDPCreateDedupedDevice@@YAJPEAPEAXPEAPEAPEAX@Z","?CDPCreateDeviceQueryInternal@@YAJPEAPEAXPEAPEAPEAX@Z","?CDPCreateDeviceQueryWithIdentity@@YAJPEAPEAXPEAPEAPEAX@Z","?CDPCreateUserInternal@@YAJPEAPEAXPEAPEAPEAX@Z","?CDPGetActivityStoreForAccount@@YAJPEAPEAXPEAPEAPEAX@Z","?CDPGetActivityStoreForAccountInternal@@YAJPEAPEAXPEAPEAPEAX@Z","?CDPGetActivityStoreForStoreInfo@@YAJPEAPEAXPEAPEAPEAX@Z","?CDPGetActivityStoreForStoreInfoInternal@@YAJPEAPEAXPEAPEAPEAX@Z"]}
@@ -23,6 +22,7 @@
 {"@id":"GetCommMask","symbol_ids":["GetCommMask"]}
 {"@id":"GetUpdateRgn","symbol_ids":["GetUpdateRgn","InvalidateRgn","SetWindowRgn"]}
 {"@id":"GetWindowDpiHostingBehavior","symbol_ids":["GetWindowDpiHostingBehavior"]}
+{"@id":"GlobalSize$filt$0","symbol_ids":["GlobalSize$filt$0"]}
 {"@id":"IECompatLogBinaryBhvr","symbol_ids":["IECompatLogBinaryBhvr","IECompatLogCSSFix","IECompatLogPopupMgr"]}
 {"@id":"I_CryptAllocTlsEx","symbol_ids":["I_CryptAllocTlsEx"]}
 {"@id":"ImageList_GetIcon","symbol_ids":["ImageList_GetIcon"]}

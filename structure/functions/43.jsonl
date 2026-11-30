@@ -1,7 +1,8 @@
+{"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAL@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAL@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z","symbol_ids":["?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z","StateAtom::Create"]}
-{"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z","symbol_ids":["?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"]}
+{"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z","symbol_ids":["?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z","wil::details::ThreadFailureCallbackHolder::GetThreadContext"]}
 {"@id":"?PathCchCanonicalizeEx@@YAJPEAG_KPEBGW4PATHCCH_OPTIONS@@@Z","symbol_ids":["?PathCchCanonicalizeEx@@YAJPEAG_KPEBGW4PATHCCH_OPTIONS@@@Z","PathCchCanonicalizeEx"]}
-{"@id":"?WerpAddMetadataToPEB@@YAJPEAU_WER_METADATA@@@Z","symbol_ids":["?WerpAddMetadataToPEB@@YAJPEAU_WER_METADATA@@@Z","WerpAddMetadataToPEB"]}
+{"@id":"?insert@heap_buffer@details_abi@wil@@QEAA_NPEAX0_K@Z","symbol_ids":["?insert@heap_buffer@details_abi@wil@@QEAA_NPEAX0_K@Z"]}
 {"@id":"ADsBuildVarArrayInt","symbol_ids":["ADsBuildVarArrayInt"]}
 {"@id":"AccountsMgmtConvertWebAccountIdFromAppSpecificId","symbol_ids":["AccountsMgmtConvertWebAccountIdFromAppSpecificId","AccountsMgmtConvertWebAccountIdToAppSpecificId"]}
 {"@id":"AddPrinterA","symbol_ids":["AddPrinterA"]}
@@ -20,7 +21,7 @@
 {"@id":"EnsurePolicyComplianceForSource","symbol_ids":["EnsurePolicyComplianceForSource"]}
 {"@id":"FtpPutFileW","symbol_ids":["FtpPutFileW"]}
 {"@id":"FwIsBuiltInPort","symbol_ids":["FwIsBuiltInPort"]}
-{"@id":"FwpmFilterDeleteByKey0","symbol_ids":["FwpmFilterDeleteByKey0","WFDSetSelectedWfdMgrInt","WlanInternalNonDisruptiveScan","WlanStartMovementDetector"]}
+{"@id":"FwpmFilterDeleteByKey0","symbol_ids":["FwpmFilterDeleteByKey0","FwpmProviderContextDeleteByKey0","WFDSetSelectedWfdMgrInt","WlanInternalNonDisruptiveScan","WlanStartMovementDetector"]}
 {"@id":"GdipSetClipRegion","symbol_ids":["GdipSetClipRegion"]}
 {"@id":"GetCursorFrameInfo","symbol_ids":["GetCursorFrameInfo"]}
 {"@id":"GetFileTime","symbol_ids":["GetFileTime"]}
@@ -54,6 +55,8 @@
 {"@id":"WTSStopRemoteControlSession","symbol_ids":["WTSStopRemoteControlSession"]}
 {"@id":"WaitForDebugEventWorker","symbol_ids":["WaitForDebugEventWorker"]}
 {"@id":"WerpGetReportFlags","symbol_ids":["WerpGetReportFlags"]}
+{"@id":"WilFailureNotifyWatchers","symbol_ids":["WilFailureNotifyWatchers"]}
 {"@id":"__imp_load_SRCache_Free","symbol_ids":["__imp_load_SRCache_Free"]}
 {"@id":"`anonymous namespace'::IsoRegisterWindowComponent","symbol_ids":["`anonymous namespace'::IsoRegisterWindowComponent"]}
 {"@id":"lstrcmp","symbol_ids":["lstrcmp","lstrcmpA"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_1554d24bb57cf6968c5e23a3bd0e663a> >::~ThreadFailureCallbackFn<<lambda_1554d24bb57cf6968c5e23a3bd0e663a> >","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_1554d24bb57cf6968c5e23a3bd0e663a> >::~ThreadFailureCallbackFn<<lambda_1554d24bb57cf6968c5e23a3bd0e663a> >"]}

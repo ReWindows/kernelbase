@@ -1,5 +1,6 @@
 {"@id":"<lambda_1554d24bb57cf6968c5e23a3bd0e663a>::operator()","symbol_ids":["<lambda_1554d24bb57cf6968c5e23a3bd0e663a>::operator()"]}
-{"@id":"??$_Eqrange@U_GUID@@@?$_Tree@V?$_Tmap_traits@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@IEBA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@std@@PEAU12@@1@AEBU_GUID@@@Z","symbol_ids":["??$_Eqrange@U_GUID@@@?$_Tree@V?$_Tmap_traits@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@IEBA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@std@@PEAU12@@1@AEBU_GUID@@@Z","std::_Tree<std::_Tmap_traits<_GUID,tip::details::StoredTestData,tip::details::CompareGUID,tip::details_abi::allocator<std::pair<_GUID const ,tip::details::StoredTestData> >,0> >::_Eqrange<_GUID>"]}
+{"@id":"??$_Eqrange@U_GUID@@@?$_Tree@V?$_Tmap_traits@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@IEBA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@std@@PEAU12@@1@AEBU_GUID@@@Z","symbol_ids":["??$_Eqrange@U_GUID@@@?$_Tree@V?$_Tmap_traits@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@IEBA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@std@@PEAU12@@1@AEBU_GUID@@@Z"]}
+{"@id":"?Clear@ProcessInformation@wer@@QEAAXXZ","symbol_ids":["?Clear@ProcessInformation@wer@@QEAAXXZ"]}
 {"@id":"?TpmCertGetIsActiveZeroExhaust@@YAJPEAK@Z","symbol_ids":["?TpmCertGetIsActiveZeroExhaust@@YAJPEAK@Z","CheckDataVolumeAutoUnlockKeys","CoGetCallerTID","DmStartContainerActivity","GetAggregateCacheGeneration","GetDefaultStoreId","HNetCfgGetDhcpScopeAddress","HNetCfgGetPrivateIndex","HNetCfgGetPublicIndex","IEInstallScope","PeerCollabGetSigninOptions","RIL_GetNumberOfModems","TelGetAllAllowedTelemetryTypes"]}
 {"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJPEBU_GUID@@QEAX1PEAH@Z","symbol_ids":["?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJPEBU_GUID@@QEAX1PEAH@Z"]}
 {"@id":"AddAccessDeniedAceEx#1","symbol_ids":["AddAccessDeniedAceEx"]}
@@ -54,7 +55,7 @@
 {"@id":"SpFileQueueCopy","symbol_ids":["SpFileQueueCopy"]}
 {"@id":"Streams_CreateByteChunk","symbol_ids":["Streams_CreateByteChunk","Streams_CreateWideCharChunk"]}
 {"@id":"Tbsi_Create_Windows_Key","symbol_ids":["Tbsi_Create_Windows_Key"]}
-{"@id":"TetheringStationConnect","symbol_ids":["TetheringStationConnect"]}
+{"@id":"TetheringStationConnect","symbol_ids":["TetheringStationConnect","TetheringStationConnectApp"]}
 {"@id":"ToplHeapDestroy","symbol_ids":["ToplHeapDestroy"]}
 {"@id":"URLOpenPullStreamA","symbol_ids":["URLOpenPullStreamA"]}
 {"@id":"VarI4FromR4","symbol_ids":["VarI4FromR4"]}

@@ -2,12 +2,12 @@
 {"@id":"?FveBackupRecoveryPasswordToCloudDomain@@YAJPEAXHHW4eFveVolumeType@@PEBU_GUID@@2PEBU_FVE_AUTH_ELEMENT@@PEBGHHH@Z","symbol_ids":["?FveBackupRecoveryPasswordToCloudDomain@@YAJPEAXHHW4eFveVolumeType@@PEBU_GUID@@2PEBU_FVE_AUTH_ELEMENT@@PEBGHHH@Z"]}
 {"@id":"?GetAppModelPolicy@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@@Z","symbol_ids":["?GetAppModelPolicy@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@@Z"]}
 {"@id":"?GetSettingInfo@StateAtom@@QEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@@Z","symbol_ids":["?GetSettingInfo@StateAtom@@QEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@@Z","StateAtom::GetSettingInfo"]}
+{"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K1K_N@Z","symbol_ids":["?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K1K_N@Z","ReservedForLocalUse::ReallocateCapabilityArray"]}
 {"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVrtlsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVrtlsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"?VideoCCCreate@@YAPEAXPEAW4tagColorConvertStatus@@PEBUtagBITMAPINFOHEADER@@1H@Z","symbol_ids":["?VideoCCCreate@@YAPEAXPEAW4tagColorConvertStatus@@PEBUtagBITMAPINFOHEADER@@1H@Z"]}
 {"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"]}
 {"@id":"?sqlite3_win32_mbcs_to_utf8@@YAPEADPEBD@Z","symbol_ids":["?sqlite3_win32_mbcs_to_utf8@@YAPEADPEBD@Z","?sqlite3_win32_utf8_to_mbcs@@YAPEADPEBD@Z","DnsGetDomainName"]}
 {"@id":"ASN1BEREoid_free","symbol_ids":["ASN1BEREoid_free"]}
-{"@id":"BaseRegEnumKeyOld","symbol_ids":["BaseRegEnumKeyOld"]}
 {"@id":"BasepBuildPackageSecurityDescriptor","symbol_ids":["BasepBuildPackageSecurityDescriptor"]}
 {"@id":"BasepUnicodeStringToAnsiSize","symbol_ids":["BasepUnicodeStringToAnsiSize"]}
 {"@id":"CAGetCertTypePropertyEx","symbol_ids":["CAGetCertTypePropertyEx"]}
@@ -40,6 +40,7 @@
 {"@id":"MFTEnum2","symbol_ids":["MFTEnum2"]}
 {"@id":"McTemplateU0jqzq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0jqzq_EtwEventWriteTransfer"]}
 {"@id":"NCryptVerifySignature","symbol_ids":["NCryptVerifySignature"]}
+{"@id":"NcsiNotifySessionChange","symbol_ids":["NcsiNotifySessionChange"]}
 {"@id":"PTCloseProvider","symbol_ids":["PTCloseProvider"]}
 {"@id":"PerfpCloseInstance","symbol_ids":["PerfpCloseInstance"]}
 {"@id":"PerfpCreateInstance","symbol_ids":["PerfpCreateInstance"]}

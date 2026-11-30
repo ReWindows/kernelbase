@@ -1,4 +1,4 @@
-{"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","symbol_ids":["??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","std::_Tree_unchecked_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned int const ,tip::details::TestCase<tip::details::ProcessTestData> > > >,std::_Iterator_base0>::operator++"]}
+{"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","symbol_ids":["??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ"]}
 {"@id":"?OpenIfExists@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z","symbol_ids":["?OpenIfExists@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"]}
 {"@id":"?ReleaseTestHandle@ProcessTestManager@details@tip@@AEAAXAEAUProcessTestData@23@@Z","symbol_ids":["?ReleaseTestHandle@ProcessTestManager@details@tip@@AEAAXAEAUProcessTestData@23@@Z"]}
 {"@id":"AppendUserLanguageInputMethods","symbol_ids":["AppendUserLanguageInputMethods","RemoveUserLanguageInputMethods","SetApplicationManifestLanguages","SetUserLanguageInputMethods"]}
@@ -26,10 +26,11 @@
 {"@id":"GetBatteryDetails","symbol_ids":["GetBatteryDetails"]}
 {"@id":"GetBestRoute2","symbol_ids":["GetBestRoute2"]}
 {"@id":"GetCurrentDpiInfoForWindow","symbol_ids":["GetCurrentDpiInfoForWindow"]}
+{"@id":"GetFeatureState","symbol_ids":["GetFeatureState"]}
 {"@id":"GetIESqmMutex","symbol_ids":["GetIESqmMutex","`anonymous namespace'::IsoCreateScopeArtifactEvent"]}
 {"@id":"GetSystemWindowsDirectoryA","symbol_ids":["GetSystemWindowsDirectoryA"]}
 {"@id":"GetTempPath2W","symbol_ids":["GetTempPath2W"]}
-{"@id":"HamDebugQueryPackageState","symbol_ids":["HamDebugQueryPackageState","HamDebugSuspendPackage"]}
+{"@id":"HamDebugQueryPackageState","symbol_ids":["HamDebugQueryPackageState"]}
 {"@id":"IcmpSendEcho","symbol_ids":["IcmpSendEcho"]}
 {"@id":"InitVariantFromStrRet","symbol_ids":["InitVariantFromStrRet"]}
 {"@id":"IpcpBootstrapUser","symbol_ids":["IpcpBootstrapUser"]}

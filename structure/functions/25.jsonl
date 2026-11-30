@@ -26,6 +26,7 @@
 {"@id":"GetFileSecurityW#1","symbol_ids":["GetFileSecurityW"]}
 {"@id":"GetMsgStoreFromMessage","symbol_ids":["GetMsgStoreFromMessage"]}
 {"@id":"GetTcpTable","symbol_ids":["GetTcpTable"]}
+{"@id":"GlobalLock","symbol_ids":["GlobalLock"]}
 {"@id":"HeapSummary","symbol_ids":["HeapSummary"]}
 {"@id":"I_NetServerGetTrustInfo","symbol_ids":["I_NetServerGetTrustInfo"]}
 {"@id":"IpcGetLicenseProperty","symbol_ids":["IpcGetLicenseProperty"]}
@@ -49,6 +50,7 @@
 {"@id":"SslDecryptPacket","symbol_ids":["SslDecryptPacket"]}
 {"@id":"VariantToInt16WithDefault","symbol_ids":["VariantToInt16WithDefault"]}
 {"@id":"WfpRIONotify","symbol_ids":["WfpRIONotify"]}
+{"@id":"WldpChangeVulnerableDriverBlocklistState","symbol_ids":["WldpChangeVulnerableDriverBlocklistState"]}
 {"@id":"WpValidateProfile","symbol_ids":["WpValidateProfile"]}
 {"@id":"WriteMapiBodiesFromMimeStreamEx","symbol_ids":["WriteMapiBodiesFromMimeStreamEx"]}
 {"@id":"WsAbortChannel","symbol_ids":["WsAbortChannel","WsResetChannel"]}

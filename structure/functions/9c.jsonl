@@ -1,4 +1,3 @@
-{"@id":"??$invoke@P6AXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@ZAEAPEAU1@@wistd@@YAX$$QEAP6AXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@ZAEAPEAU1@@Z","symbol_ids":["??$invoke@P6AXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@ZAEAPEAU1@@wistd@@YAX$$QEAP6AXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@ZAEAPEAU1@@Z"]}
 {"@id":"??1Container@WalkStructuredState@@QEAA@XZ","symbol_ids":["??1Container@WalkStructuredState@@QEAA@XZ"]}
 {"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","symbol_ids":["??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","std::_Tree_unchecked_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<_GUID const ,tip::details::StoredTestData> > >,std::_Iterator_base0>::operator++"]}
 {"@id":"?DirectoryExists@Common@@YAJPEBGPEA_N@Z","symbol_ids":["?DirectoryExists@Common@@YAJPEBGPEA_N@Z"]}
@@ -6,10 +5,9 @@
 {"@id":"?HvsiPolicyManager_GetHvsiPolicy@@YAJW4HvsiPolicyEnum@@PEAH@Z","symbol_ids":["?HvsiPolicyManager_GetHvsiPolicy@@YAJW4HvsiPolicyEnum@@PEAH@Z"]}
 {"@id":"?Open@Package_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?Open@Package_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","StateRepository::Cache::Entity::Package_NoThrow::Open"]}
 {"@id":"?RemoveStateNameFromList@StateChangeNotification@@CAJPEAVStateSpace@@@Z","symbol_ids":["?RemoveStateNameFromList@StateChangeNotification@@CAJPEAVStateSpace@@@Z"]}
-{"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?_FailFast_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_FailFast_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
+{"@id":"?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z","symbol_ids":["?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z"]}
 {"@id":"AuthzReportSecurityEventFromParams","symbol_ids":["AuthzReportSecurityEventFromParams"]}
-{"@id":"BaseRegRestoreKeyInternal","symbol_ids":["BaseRegRestoreKeyInternal"]}
 {"@id":"BasepBuildNameFromComponentsW","symbol_ids":["BasepBuildNameFromComponentsW"]}
 {"@id":"BasepIsCopyOverSMBCAWithLargeMTU","symbol_ids":["BasepIsCopyOverSMBCAWithLargeMTU"]}
 {"@id":"BasepMoveFileCopyProgress$fin$0","symbol_ids":["BasepMoveFileCopyProgress$fin$0"]}
@@ -53,6 +51,7 @@
 {"@id":"SeciAllocateAndSetCallTarget","symbol_ids":["SeciAllocateAndSetCallTarget"]}
 {"@id":"SetupDiReportDeviceInstallError","symbol_ids":["SetupDiReportDeviceInstallError"]}
 {"@id":"SpFileQueueGetQueueCount","symbol_ids":["SpFileQueueGetQueueCount"]}
+{"@id":"SslDeserializeCertificateStore","symbol_ids":["SslDeserializeCertificateStore"]}
 {"@id":"SystemFunction032","symbol_ids":["SystemFunction032","SystemFunction033"]}
 {"@id":"TlsFree","symbol_ids":["TlsFree"]}
 {"@id":"VariantGetInt32Elem","symbol_ids":["VariantGetInt32Elem"]}

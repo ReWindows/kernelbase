@@ -3,7 +3,6 @@
 {"@id":"?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEBX@Z","symbol_ids":["?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEBX@Z"]}
 {"@id":"?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z","symbol_ids":["?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z","?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"]}
 {"@id":"?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z"]}
-{"@id":"?GetCurrentApplication@ProcessPackageGraphEntry@ARI@@QEBAPEBU_APPLICATION@DependencyMiniRepository@2@XZ","symbol_ids":["?GetCurrentApplication@ProcessPackageGraphEntry@ARI@@QEBAPEBU_APPLICATION@DependencyMiniRepository@2@XZ"]}
 {"@id":"?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","StateSpace::GetStateRootPath"]}
 {"@id":"?OpenByUserAndDependentPackageAndDependencyType@DependencyGraphIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J1W4DependencyGraphType@34@@Z","symbol_ids":["?OpenByUserAndDependentPackageAndDependencyType@DependencyGraphIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J1W4DependencyGraphType@34@@Z"]}
 {"@id":"?RasConfigUserProxySettingsW@@YAXHQEAPEAG@Z","symbol_ids":["?RasConfigUserProxySettingsW@@YAXHQEAPEAG@Z"]}
@@ -53,6 +52,7 @@
 {"@id":"SetComputerNameW","symbol_ids":["SetComputerNameW"]}
 {"@id":"SetThreadDpiHostingBehavior","symbol_ids":["SetThreadDpiHostingBehavior"]}
 {"@id":"SetupFindFirstLineW","symbol_ids":["SetupFindFirstLineW"]}
+{"@id":"SslEmptyCacheW","symbol_ids":["SslEmptyCacheW"]}
 {"@id":"StrDupA#1","symbol_ids":["StrDupA"]}
 {"@id":"StringCchLengthW","symbol_ids":["StringCchLengthW"]}
 {"@id":"TpmCertGetHASProtocolVersion","symbol_ids":["TpmCertGetHASProtocolVersion"]}
@@ -67,7 +67,7 @@
 {"@id":"_LoadGlobalCacheGeneration","symbol_ids":["_LoadGlobalCacheGeneration"]}
 {"@id":"mciSendStringW","symbol_ids":["mciSendStringW"]}
 {"@id":"myHExceptionCodePrint","symbol_ids":["myHExceptionCodePrint"]}
-{"@id":"sqlite3_bind_null","symbol_ids":["sqlite3_bind_null","sqlite3_column_bytes","sqlite3_column_bytes16","sqlite3_column_int","sqlite3_column_type","sqlite3_stmt_explain"]}
+{"@id":"sqlite3_bind_null","symbol_ids":["sqlite3_bind_null","sqlite3_column_bytes","sqlite3_column_bytes16","sqlite3_column_int","sqlite3_column_type"]}
 {"@id":"sqlite3_log","symbol_ids":["sqlite3_log"]}
 {"@id":"ucol_close","symbol_ids":["ucol_close"]}
 {"@id":"udat_getCalendar","symbol_ids":["udat_getCalendar"]}

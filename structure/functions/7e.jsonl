@@ -23,6 +23,7 @@
 {"@id":"FwReduceObjectsToVersion","symbol_ids":["FwReduceObjectsToVersion"]}
 {"@id":"GetAdaptersAddresses","symbol_ids":["GetAdaptersAddresses"]}
 {"@id":"GetClipboardFormatNameW","symbol_ids":["GetClipboardFormatNameW"]}
+{"@id":"GetSortTokenValue","symbol_ids":["GetSortTokenValue"]}
 {"@id":"GetSystemTimeAdjustmentPrecise","symbol_ids":["GetSystemTimeAdjustmentPrecise"]}
 {"@id":"GopherGetAttributeW","symbol_ids":["GopherGetAttributeW"]}
 {"@id":"ImmLockIMC","symbol_ids":["ImmLockIMC"]}
@@ -49,6 +50,7 @@
 {"@id":"SetVmErrInfo","symbol_ids":["SetVmErrInfo"]}
 {"@id":"SpFileQueueRename","symbol_ids":["SpFileQueueRename"]}
 {"@id":"SslEnumCipherSuites","symbol_ids":["SslEnumCipherSuites"]}
+{"@id":"TestControlReporting","symbol_ids":["TestControlReporting"]}
 {"@id":"WerUIGetUserSelection","symbol_ids":["WerUIGetUserSelection","WerUIStart"]}
 {"@id":"WfpRIOReceive","symbol_ids":["WfpRIOReceive","WfpRIOSend"]}
 {"@id":"WinHttpReadProxySettings","symbol_ids":["WinHttpReadProxySettings"]}

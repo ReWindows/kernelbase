@@ -1,8 +1,6 @@
-{"@id":"<lambda_78c948cff5be9ba7358e6e1c017d9c26>::operator()","symbol_ids":["<lambda_78c948cff5be9ba7358e6e1c017d9c26>::operator()"]}
 {"@id":"?BreakLogon@@YAXPEAGPEAU_LOGON@@@Z","symbol_ids":["?BreakLogon@@YAXPEAGPEAU_LOGON@@@Z","BreakLogon"]}
 {"@id":"?CvGetData@@YAJ_KKPEAX@Z","symbol_ids":["?CvGetData@@YAJ_KKPEAX@Z","?CvSetData@@YAJ_KKPEAX@Z"]}
 {"@id":"?Get@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
-{"@id":"?IsValidSchemeCharW@@YAHG@Z","symbol_ids":["?IsValidSchemeCharW@@YAHG@Z"]}
 {"@id":"?OpenByApplication@ApplicationExtensionIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z","symbol_ids":["?OpenByApplication@ApplicationExtensionIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z"]}
 {"@id":"?ProcessEapAuthPacket@@YAK_KPEAXP6AX1K1@Z1PEAPEAX@Z","symbol_ids":["?ProcessEapAuthPacket@@YAK_KPEAXP6AX1K1@Z1PEAPEAX@Z"]}
 {"@id":"?ProcessTraceDLOAD@@YAKPEA_KKPEAU_FILETIME@@1@Z","symbol_ids":["?ProcessTraceDLOAD@@YAKPEA_KKPEAU_FILETIME@@1@Z"]}
@@ -12,6 +10,7 @@
 {"@id":"ApplyThemeSections","symbol_ids":["ApplyThemeSections"]}
 {"@id":"AuthzSetAppContainerInformation","symbol_ids":["AuthzSetAppContainerInformation"]}
 {"@id":"CDefFolderMenu_MergeMenu","symbol_ids":["CDefFolderMenu_MergeMenu"]}
+{"@id":"CimCreateHardLink","symbol_ids":["CimCreateHardLink"]}
 {"@id":"CryptCATGetMemberInfo","symbol_ids":["CryptCATGetMemberInfo"]}
 {"@id":"CtfImmGenerateMessage","symbol_ids":["CtfImmGenerateMessage","ImmSetOpenStatus"]}
 {"@id":"DnsConnectionGetProxyList","symbol_ids":["DnsConnectionGetProxyList"]}
@@ -30,6 +29,7 @@
 {"@id":"GetWriteWatch","symbol_ids":["GetWriteWatch"]}
 {"@id":"HBITMAP_UserSize","symbol_ids":["HBITMAP_UserSize","HBITMAP_UserSize64"]}
 {"@id":"HENHMETAFILE_UserSize","symbol_ids":["HENHMETAFILE_UserSize"]}
+{"@id":"HamTerminateSelfEx","symbol_ids":["HamTerminateSelfEx"]}
 {"@id":"HamTryEstimateRemainingQuiesceTime","symbol_ids":["HamTryEstimateRemainingQuiesceTime","LsaOfflineGetSystemAccessAccount","SamGetCompatibilityMode"]}
 {"@id":"HidP_GetUsages","symbol_ids":["HidP_GetUsages"]}
 {"@id":"Icmp6SendEcho2","symbol_ids":["Icmp6SendEcho2"]}

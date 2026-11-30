@@ -8,6 +8,7 @@
 {"@id":"AccountsMgmtSaveAccountProperties","symbol_ids":["AccountsMgmtSaveAccountProperties"]}
 {"@id":"AuthBrokerClearThreadClientContext","symbol_ids":["AuthBrokerClearThreadClientContext","AuthBrokerFreeClientContext","AuthBrokerSetThreadClientContext","BCryptDestroyHash","BCryptDestroyKey","BCryptDestroySecret","BCryptUnregisterConfigChangeNotify","CryptXmlClose","FreeContextBuffer","HamDisconnectForDebugging","HamDisconnectForExtendedExecution","HamDisconnectForFullTrust","HamDisconnectForServicing","HamDisconnectForSessionState","HamDisconnectForStateChangeNotifications","HamDisconnectFromServer","HamTerminateSelf","LsaDeregisterLogonProcess","LsaFreeReturnBuffer","LsaIAdjustTokenObjectIntegrity","LsaICancelNotification","LsaISetTokenDacl","LsaOfflineClose","LsaOfflineDelete","LsaOfflineFreeMemory","NCryptFreeBuffer","NtDCompositionCommitSynchronizationObject","PowerUnregisterFromEffectivePowerModeNotifications","SamCloseHandle","SamDeleteAlias","SamDeleteGroup","SamDeleteUser","SamFreeMemory","SamIDsResetBadPwdCountOnPdc","SamIRandomizeStoredPassword","SamIResetBadPwdCountOnPdc","SamOfflineCloseHandle","SamOfflineDeleteAlias","SamOfflineDeleteUser","SamOfflineFreeMemory","SampCommitBufferedWrites","SampSetAdminPassword","SampValidateDomainCacheCallback","SslFreeBuffer","SspiDecryptAuthIdentity","SspiEncryptAuthIdentity","SspiValidateAuthIdentity","WfpRIOChannelClose","WfpRIOResume","WfpRIOSuspend"]}
 {"@id":"BasepCpuSetIdListToMasks","symbol_ids":["BasepCpuSetIdListToMasks"]}
+{"@id":"BasepGetNextSparseRange","symbol_ids":["BasepGetNextSparseRange"]}
 {"@id":"BuildDropTarget","symbol_ids":["BuildDropTarget"]}
 {"@id":"ControlService","symbol_ids":["ControlService"]}
 {"@id":"ConvertAndEscapePostData","symbol_ids":["ConvertAndEscapePostData","FwStringCopyWtoAAlloc"]}
@@ -32,6 +33,7 @@
 {"@id":"GetTempPathFamilyUnicodeToAnsiHelper","symbol_ids":["GetTempPathFamilyUnicodeToAnsiHelper"]}
 {"@id":"GetUserDefaultLangID","symbol_ids":["GetUserDefaultLangID"]}
 {"@id":"GetVmErrInfo","symbol_ids":["GetVmErrInfo"]}
+{"@id":"GlobalReAlloc$filt$0","symbol_ids":["GlobalReAlloc$filt$0"]}
 {"@id":"HTTP_Initialize","symbol_ids":["HTTP_Initialize"]}
 {"@id":"HttpDelegateRequestEx","symbol_ids":["HttpDelegateRequestEx"]}
 {"@id":"InitVariantFromUInt64Array","symbol_ids":["InitVariantFromUInt64Array"]}

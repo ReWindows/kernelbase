@@ -1,8 +1,8 @@
-{"@id":"??1last_error_context@wil@@QEAA@XZ","symbol_ids":["??1last_error_context@wil@@QEAA@XZ"]}
+{"@id":"??1?$unique_ptr@VStateChangeNotification@@U?$default_delete@VStateChangeNotification@@@wistd@@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@VStateChangeNotification@@U?$default_delete@VStateChangeNotification@@@wistd@@@wistd@@QEAA@XZ"]}
 {"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z","symbol_ids":["?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z","Common::CryptoProvider::Create"]}
 {"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z","symbol_ids":["?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"]}
 {"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"]}
-{"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetSharedLocalFolder"]}
+{"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"]}
 {"@id":"?IEGetZoneIUriEx@@YAJPEAUIUri@@HPEAK1@Z","symbol_ids":["?IEGetZoneIUriEx@@YAJPEAUIUri@@HPEAK1@Z"]}
 {"@id":"?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","AppContainerRegistration::LookupDisplayName"]}
 {"@id":"?VideoDCCDestroy@@YA?AW4tagColorConvertStatus@@PEAX@Z","symbol_ids":["?VideoDCCDestroy@@YA?AW4tagColorConvertStatus@@PEAX@Z","VideoCCDestroy"]}
@@ -10,7 +10,7 @@
 {"@id":"AppModelStateManagerCleanup","symbol_ids":["AppModelStateManagerCleanup"]}
 {"@id":"BindMoniker","symbol_ids":["BindMoniker"]}
 {"@id":"Cab_CreateCabSelected","symbol_ids":["Cab_CreateCabSelected"]}
-{"@id":"CanShareFolder","symbol_ids":["CanShareFolder","LaunchEdgeWithURLUnsafe","WerpValidateReportKey"]}
+{"@id":"CanShareFolder","symbol_ids":["CanShareFolder","WerpValidateReportKey"]}
 {"@id":"ColorHLSToRGB","symbol_ids":["ColorHLSToRGB"]}
 {"@id":"ConvertGuidToStringA","symbol_ids":["ConvertGuidToStringA"]}
 {"@id":"CreateWrapFileStm","symbol_ids":["CreateWrapFileStm"]}
@@ -53,4 +53,3 @@
 {"@id":"WriteConsoleOutputInternal","symbol_ids":["WriteConsoleOutputInternal"]}
 {"@id":"sqlite3_prepare16_v3","symbol_ids":["sqlite3_prepare16_v3"]}
 {"@id":"ubrk_open","symbol_ids":["ubrk_open"]}
-{"@id":"wil_QueryFeatureState","symbol_ids":["wil_QueryFeatureState"]}

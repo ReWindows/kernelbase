@@ -1,11 +1,10 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z"]}
 {"@id":"??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z","symbol_ids":["??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z"]}
 {"@id":"?CLSIDFromStringByBitness@@YAJPEBGPEAU_GUID@@W4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z","symbol_ids":["?CLSIDFromStringByBitness@@YAJPEBGPEAU_GUID@@W4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"]}
 {"@id":"?DsAddCloneDCW@@YAKPEAXPEBG1PEAPEAG2PEAK2@Z","symbol_ids":["?DsAddCloneDCW@@YAKPEAXPEBG1PEAPEAG2PEAK2@Z"]}
 {"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","symbol_ids":["?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","StateAtom::FindSetting"]}
 {"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z","wil::details::ThreadFailureCallbackHolder::GetContextAndNotifyFailure"]}
 {"@id":"?GetStatus@Internal@ARI@@YAJPEBGPEAI@Z","symbol_ids":["?GetStatus@Internal@ARI@@YAJPEBGPEAI@Z","ARI::Internal::GetStatus"]}
-{"@id":"?ReadData@TipRegistryStorage@details@tip@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@IU_GUID@@AEAW4TestFlags@@@Z","symbol_ids":["?ReadData@TipRegistryStorage@details@tip@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@IU_GUID@@AEAW4TestFlags@@@Z"]}
+{"@id":"?ReadData@TipRegistryStorage@details@tip@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@IU_GUID@@AEAW4TestFlags@@@Z","symbol_ids":["?ReadData@TipRegistryStorage@details@tip@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@IU_GUID@@AEAW4TestFlags@@@Z","tip::details::TipRegistryStorage::ReadData"]}
 {"@id":"?feclient_EdpQueryCredServiceInfo@@YAJW4_EDP_CRED_SVC_INFO_TYPE@@PEBG1PEAU_EDP_CRED_SVC_INFO_CXT@@PEAPEAU_EDP_CRED_SVC_INFO@@@Z","symbol_ids":["?feclient_EdpQueryCredServiceInfo@@YAJW4_EDP_CRED_SVC_INFO_TYPE@@PEBG1PEAU_EDP_CRED_SVC_INFO_CXT@@PEAPEAU_EDP_CRED_SVC_INFO@@@Z"]}
 {"@id":"ASN1charstring_free","symbol_ids":["ASN1charstring_free"]}
 {"@id":"AdjustTokenGroups","symbol_ids":["AdjustTokenGroups"]}
@@ -65,3 +64,4 @@
 {"@id":"`WerpAddMetadataToPEB'::`1'::fin$0","symbol_ids":["`WerpAddMetadataToPEB'::`1'::fin$0"]}
 {"@id":"ldap_bind_s","symbol_ids":["ldap_bind_s"]}
 {"@id":"sqlite3_drop_modules","symbol_ids":["sqlite3_drop_modules"]}
+{"@id":"ucurr_getDefaultFractionDigits","symbol_ids":["ucurr_getDefaultFractionDigits"]}

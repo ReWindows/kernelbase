@@ -1,3 +1,4 @@
+{"@id":"<lambda_495e725622e9ff9064558d73243206c3>::operator()","symbol_ids":["<lambda_495e725622e9ff9064558d73243206c3>::operator()"]}
 {"@id":"?GetMatchingPackageLocation@PackagedCreateProcess@@CAJPEBGAEBU_FILE_ID_INFO@@000_N00PEAVExtendedPackagedAppContext@@AEA_N@Z","symbol_ids":["?GetMatchingPackageLocation@PackagedCreateProcess@@CAJPEBGAEBU_FILE_ID_INFO@@000_N00PEAVExtendedPackagedAppContext@@AEA_N@Z"]}
 {"@id":"?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z","symbol_ids":["?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z"]}
 {"@id":"?baseAccept@URL_STRING@@IEAAXG@Z","symbol_ids":["?baseAccept@URL_STRING@@IEAAXG@Z","URL_STRING::baseAccept"]}
@@ -22,6 +23,7 @@
 {"@id":"GdipCloneBitmapAreaI","symbol_ids":["GdipCloneBitmapAreaI"]}
 {"@id":"GdipDrawImagePointRectI","symbol_ids":["GdipDrawImagePointRectI"]}
 {"@id":"GetContainerSettingsVersion","symbol_ids":["GetContainerSettingsVersion"]}
+{"@id":"GlobalUnlock","symbol_ids":["GlobalUnlock"]}
 {"@id":"GrayStringW","symbol_ids":["GrayStringW"]}
 {"@id":"HlinkSimpleNavigateToString","symbol_ids":["HlinkSimpleNavigateToString"]}
 {"@id":"InitPropVariantFromStringVector","symbol_ids":["InitPropVariantFromStringVector"]}
@@ -51,13 +53,13 @@
 {"@id":"SetCalendarInfoW","symbol_ids":["SetCalendarInfoW"]}
 {"@id":"SetHandleAccess","symbol_ids":["SetHandleAccess"]}
 {"@id":"SetProcessMousewheelRoutingMode","symbol_ids":["SetProcessMousewheelRoutingMode"]}
-{"@id":"SspiSetChannelBindingFlags","symbol_ids":["SspiSetChannelBindingFlags"]}
 {"@id":"SystemFunction013","symbol_ids":["SystemFunction013","SystemFunction015"]}
 {"@id":"UuidEqual","symbol_ids":["UuidEqual"]}
 {"@id":"WTSSetRenderHint","symbol_ids":["WTSSetRenderHint","WinStationSetRenderHint"]}
 {"@id":"WerUnregisterRuntimeExceptionModule","symbol_ids":["WerUnregisterRuntimeExceptionModule"]}
 {"@id":"WlanGenerateProfileXmlBasicSettings","symbol_ids":["WlanGenerateProfileXmlBasicSettings"]}
 {"@id":"WsFreeServiceHost","symbol_ids":["WsFreeServiceHost"]}
+{"@id":"_FindFileByPath","symbol_ids":["_FindFileByPath"]}
 {"@id":"_c_exit","symbol_ids":["_c_exit"]}
 {"@id":"acmStreamOpen","symbol_ids":["acmStreamOpen"]}
 {"@id":"iCryptIdentifyProtection","symbol_ids":["iCryptIdentifyProtection"]}

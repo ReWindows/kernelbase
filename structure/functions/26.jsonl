@@ -30,6 +30,7 @@
 {"@id":"GetHiragana","symbol_ids":["GetHiragana"]}
 {"@id":"GetMultiSzCompatibleTypesFromPnpIds","symbol_ids":["GetMultiSzCompatibleTypesFromPnpIds"]}
 {"@id":"GetSignatureInterface","symbol_ids":["GetSignatureInterface"]}
+{"@id":"HamCompleteActivityRestore","symbol_ids":["HamCompleteActivityRestore"]}
 {"@id":"HidP_GetScaledUsageValue","symbol_ids":["HidP_GetScaledUsageValue"]}
 {"@id":"ImmGetCompositionFontW","symbol_ids":["ImmGetCompositionFontW","ImmSetCompositionFontW"]}
 {"@id":"LoadStringW#1","symbol_ids":["LoadStringW"]}

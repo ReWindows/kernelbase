@@ -1,14 +1,14 @@
-{"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@@Z"]}
+{"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@@Z","_tlgWriteTemplate<long __cdecl(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,unsigned int,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer,_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<4>,_tlgWrapSz<unsigned short> >"]}
 {"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","symbol_ids":["?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire"]}
 {"@id":"?GetByUserSidAsString@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z","symbol_ids":["?GetByUserSidAsString@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z","StateRepository::Cache::Entity::User_NoThrow::GetByUserSidAsString"]}
 {"@id":"?MbsChrWorker@@YAPEADPEBDD@Z","symbol_ids":["?MbsChrWorker@@YAPEADPEBDD@Z"]}
 {"@id":"?Remove@ProcessPackageGraphEntry@ARI@@SAJAEAPEAV12@PEAV12@1@Z","symbol_ids":["?Remove@ProcessPackageGraphEntry@ARI@@SAJAEAPEAV12@PEAV12@1@Z"]}
-{"@id":"?ReportRegWriteErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z","symbol_ids":["?ReportRegWriteErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z"]}
 {"@id":"?TpmCertPostHealthXmlData@@YAJPEAEIIIPEBG10PEAIPEAG22@Z","symbol_ids":["?TpmCertPostHealthXmlData@@YAJPEAEIIIPEBG10PEAIPEAG22@Z"]}
 {"@id":"ASN1BERDecOctetString","symbol_ids":["ASN1BERDecOctetString","ASN1BERDecOctetString2"]}
 {"@id":"Cab_FreeFileList","symbol_ids":["Cab_FreeFileList"]}
 {"@id":"CalcClientTimeZoneIdAndBias","symbol_ids":["CalcClientTimeZoneIdAndBias"]}
 {"@id":"ChangeServiceConfig2W","symbol_ids":["ChangeServiceConfig2W","SetServiceObjectSecurity"]}
+{"@id":"CimDismountImage","symbol_ids":["CimDismountImage","CleanupPolicyComplianceEnsuranceForSource","PeerCollabDeleteObject","SHLoadInProc"]}
 {"@id":"ConsoleCloseIfConsoleHandle","symbol_ids":["ConsoleCloseIfConsoleHandle"]}
 {"@id":"CreateFileMappingNumaW","symbol_ids":["CreateFileMappingNumaW"]}
 {"@id":"CreateProcessInternalA$fin$2","symbol_ids":["CreateProcessInternalA$fin$2"]}
@@ -20,15 +20,17 @@
 {"@id":"DrawAnimatedRects","symbol_ids":["DrawAnimatedRects"]}
 {"@id":"DsTraceEvent","symbol_ids":["DsTraceEvent"]}
 {"@id":"DsrBeginDeviceUpdate","symbol_ids":["DsrBeginDeviceUpdate"]}
-{"@id":"DupString","symbol_ids":["DupString","FwStringConcat","SczAllocConcatSz","SczAllocFromSz","SczAllocPrefixSz"]}
+{"@id":"DupString","symbol_ids":["DupString","SczAllocConcatSz","SczAllocFromSz","SczAllocPrefixSz"]}
 {"@id":"DwGetCustomAuthData","symbol_ids":["DwGetCustomAuthData"]}
 {"@id":"EqualRgn","symbol_ids":["EqualRgn"]}
+{"@id":"FWCreateHyperVPort0","symbol_ids":["FWCreateHyperVPort0","FWSetHyperVPort0"]}
 {"@id":"FormatMessageA","symbol_ids":["FormatMessageA"]}
 {"@id":"FwArrayErase","symbol_ids":["FwArrayErase"]}
 {"@id":"GetLogicalProcessorInformation","symbol_ids":["GetLogicalProcessorInformation"]}
 {"@id":"GetMouseWheelParameterInteractionContext","symbol_ids":["GetMouseWheelParameterInteractionContext"]}
 {"@id":"GetOpenPortOrAuthAppAddrScope","symbol_ids":["GetOpenPortOrAuthAppAddrScope"]}
 {"@id":"GetSystemCpuSetInformation","symbol_ids":["GetSystemCpuSetInformation"]}
+{"@id":"GlobalReAlloc","symbol_ids":["GlobalReAlloc"]}
 {"@id":"IsBaseRegCloseKeyPresent","symbol_ids":["IsBaseRegCloseKeyPresent","IsBaseRegCreateKeyPresent","IsBaseRegDeleteKeyExPresent","IsBaseRegDeleteValuePresent","IsBaseRegFlushKeyPresent","IsBaseRegGetVersionPresent","IsBaseRegLoadKeyPresent","IsBaseRegOpenKeyPresent","IsBaseRegRestoreKeyPresent","IsBaseRegSaveKeyExPresent","IsBaseRegSetKeySecurityPresent","IsBaseRegSetValuePresent","IsBaseRegUnLoadKeyPresent","IsMIDL_user_free_ExtPresent","IsPerfRegCloseKeyPresent","IsPerfRegEnumKeyPresent","IsPerfRegEnumValuePresent","IsPerfRegQueryInfoKeyPresent","IsPerfRegQueryValuePresent","IsPerfRegSetValuePresent","IsRemoteRegEnumKeyWrapperPresent","IsRemoteRegEnumValueWrapperPresent","IsRemoteRegQueryInfoKeyWrapperPresent","IsRemoteRegQueryValueWrapperPresent","IsSafeBaseRegGetKeySecurityPresent"]}
 {"@id":"IsRemoteRegQueryMultipleValues2WrapperPresent","symbol_ids":["IsRemoteRegQueryMultipleValues2WrapperPresent","IsRemoteRegQueryMultipleValuesWrapperPresent"]}
 {"@id":"LoadStringByReference","symbol_ids":["LoadStringByReference"]}
@@ -58,6 +60,7 @@
 {"@id":"WTSQueryListenerConfigW","symbol_ids":["WTSQueryListenerConfigW"]}
 {"@id":"WcAddRuntimeVirtualKeysToContainer","symbol_ids":["WcAddRuntimeVirtualKeysToContainer"]}
 {"@id":"WinStationRegisterNotificationEvent","symbol_ids":["WinStationRegisterNotificationEvent"]}
+{"@id":"WtdsFreeEvent","symbol_ids":["WtdsFreeEvent"]}
 {"@id":"acmDriverAddW","symbol_ids":["acmDriverAddW"]}
 {"@id":"eglInitialize","symbol_ids":["eglInitialize"]}
 {"@id":"wglMakeCurrent","symbol_ids":["wglMakeCurrent"]}

@@ -28,7 +28,6 @@
 {"@id":"GetSecurityDescriptorOwner","symbol_ids":["GetSecurityDescriptorOwner"]}
 {"@id":"GetUserNameExW","symbol_ids":["GetUserNameExW"]}
 {"@id":"IdentifyMIMEType","symbol_ids":["IdentifyMIMEType"]}
-{"@id":"InitializeAttestationLibrary","symbol_ids":["InitializeAttestationLibrary"]}
 {"@id":"InvCacheOpenVerProvider","symbol_ids":["InvCacheOpenVerProvider"]}
 {"@id":"IsDeviceVirtual","symbol_ids":["IsDeviceVirtual"]}
 {"@id":"JetReadFile","symbol_ids":["JetReadFile"]}
@@ -64,4 +63,5 @@
 {"@id":"__imp_load_AddRefActCtxWorker","symbol_ids":["__imp_load_AddRefActCtxWorker"]}
 {"@id":"`anonymous namespace'::CIESubscriptionManager_CreateInstance","symbol_ids":["`anonymous namespace'::CIESubscriptionManager_CreateInstance"]}
 {"@id":"ext_ms_win_bluetooth_apis_internal_l1_1_0_BluetoothIsTopOfServiceGroup","symbol_ids":["ext_ms_win_bluetooth_apis_internal_l1_1_0_BluetoothIsTopOfServiceGroup","ext_ms_win_sensors_utilities_private_l1_1_2_IsKeyPresentInPropertyList","ext_ms_win_sensors_utilities_private_l1_1_3_IsKeyPresentInPropertyList","ext_ms_win_sensors_utilities_private_l1_1_4_IsKeyPresentInPropertyList"]}
+{"@id":"ucal_openCountryTimeZones","symbol_ids":["ucal_openCountryTimeZones"]}
 {"@id":"ucal_setDate","symbol_ids":["ucal_setDate"]}

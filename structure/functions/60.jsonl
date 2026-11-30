@@ -1,4 +1,8 @@
+{"@id":"<lambda_7eab7f6f13b6e1a981e66b8bcbaa336f>::operator()","symbol_ids":["<lambda_7eab7f6f13b6e1a981e66b8bcbaa336f>::operator()"]}
+{"@id":"?<lambda_invoker_cdecl>@<lambda_4e4c124ec39f92f1d8674e3458fb02bd>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_4e4c124ec39f92f1d8674e3458fb02bd>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
+{"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
 {"@id":"?Verify@_GLOBALIZATION@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_GLOBALIZATION@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
+{"@id":"CombineKeyInfo","symbol_ids":["CombineKeyInfo"]}
 {"@id":"ConsoleAttachOrAllocate","symbol_ids":["ConsoleAttachOrAllocate"]}
 {"@id":"DnsCreateStringCopy","symbol_ids":["DnsCreateStringCopy"]}
 {"@id":"DriverStoreMountNodeW","symbol_ids":["DriverStoreMountNodeW"]}
@@ -7,6 +11,7 @@
 {"@id":"FreeInterfaceDnsSettings","symbol_ids":["FreeInterfaceDnsSettings"]}
 {"@id":"FveCertIsValidCertInfo","symbol_ids":["FveCertIsValidCertInfo"]}
 {"@id":"GetPackageFamilyNameFromProgId","symbol_ids":["GetPackageFamilyNameFromProgId"]}
+{"@id":"GlobalHandle","symbol_ids":["GlobalHandle"]}
 {"@id":"InstallApplication","symbol_ids":["InstallApplication"]}
 {"@id":"IpcDecrypt","symbol_ids":["IpcDecrypt","IpcEncrypt"]}
 {"@id":"IsAccelerator","symbol_ids":["IsAccelerator"]}
@@ -20,11 +25,13 @@
 {"@id":"PrivilegeCheck","symbol_ids":["PrivilegeCheck"]}
 {"@id":"RIL_WatchUiccFileChange","symbol_ids":["RIL_WatchUiccFileChange"]}
 {"@id":"RaCreateWellKnownSid","symbol_ids":["RaCreateWellKnownSid"]}
+{"@id":"RefreshPolicyEx","symbol_ids":["RefreshPolicyEx"]}
 {"@id":"SHBrowseForFolderA","symbol_ids":["SHBrowseForFolderA"]}
 {"@id":"SHCreateShellPalette","symbol_ids":["SHCreateShellPalette"]}
 {"@id":"SampIncrementNetlogonChangeLogSerialNumber","symbol_ids":["SampIncrementNetlogonChangeLogSerialNumber"]}
 {"@id":"SetCustomLogging","symbol_ids":["SetCustomLogging"]}
 {"@id":"SetThreadPriorityBoost","symbol_ids":["SetThreadPriorityBoost"]}
+{"@id":"SslFreeCertificate","symbol_ids":["SslFreeCertificate"]}
 {"@id":"StrCSpnW","symbol_ids":["StrCSpnW"]}
 {"@id":"StrRChrIW","symbol_ids":["StrRChrIW"]}
 {"@id":"SyncNormalizePhoneNumber","symbol_ids":["SyncNormalizePhoneNumber"]}
@@ -33,8 +40,10 @@
 {"@id":"WTHelperProvDataFromStateData","symbol_ids":["WTHelperProvDataFromStateData"]}
 {"@id":"WebAuthNFreeUserEntityList","symbol_ids":["WebAuthNFreeUserEntityList"]}
 {"@id":"WlanQueryInterface","symbol_ids":["WlanQueryInterface"]}
+{"@id":"WldpCanExecuteFile","symbol_ids":["WldpCanExecuteFile"]}
 {"@id":"WsReadValue","symbol_ids":["WsReadValue"]}
 {"@id":"__imp_load_BaseRegFlushKey","symbol_ids":["__imp_load_BaseRegFlushKey"]}
 {"@id":"__imp_load_RemoteRegQueryMultipleValuesWrapper","symbol_ids":["__imp_load_RemoteRegQueryMultipleValuesWrapper"]}
-{"@id":"_tlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv","symbol_ids":["_tlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv","_tlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv","_tlgDefineProvider_annotation__Tlgg_hKernelBaseTraceLoggingProviderProv","_tlgDefineProvider_annotation__Tlgg_hStateManagerTraceProviderProv"]}
+{"@id":"_tlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv","symbol_ids":["_tlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv","_tlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv","_tlgDefineProvider_annotation__Tlgg_hKernelBaseTraceLoggingProviderProv","_tlgDefineProvider_annotation__Tlgg_hKernelbaseFallbackProviderProv","_tlgDefineProvider_annotation__Tlgg_hStateManagerTraceProviderProv"]}
 {"@id":"ldap_result2error","symbol_ids":["ldap_result2error"]}
+{"@id":"wil::details::ScopeExitFn<<lambda_63a193f6de88a525c696dbdeff3ea2b6> >::~ScopeExitFn<<lambda_63a193f6de88a525c696dbdeff3ea2b6> >","symbol_ids":["wil::details::ScopeExitFn<<lambda_63a193f6de88a525c696dbdeff3ea2b6> >::~ScopeExitFn<<lambda_63a193f6de88a525c696dbdeff3ea2b6> >"]}

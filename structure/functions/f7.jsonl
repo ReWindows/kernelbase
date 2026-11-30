@@ -1,5 +1,5 @@
 {"@id":"??$FailTests@V?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@@details@tip@@YAXAEAV?$DurableTestManager@VTipRegistryStorage@details@tip@@@01@GAEBV?$vector@UTestIdentifier@details@tip@@U?$allocator@UTestIdentifier@details@tip@@@details_abi@3@@std@@@Z","symbol_ids":["??$FailTests@V?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@@details@tip@@YAXAEAV?$DurableTestManager@VTipRegistryStorage@details@tip@@@01@GAEBV?$vector@UTestIdentifier@details@tip@@U?$allocator@UTestIdentifier@details@tip@@@details_abi@3@@std@@@Z","tip::details::FailTests<tip::details::DurableTestManager<tip::details::TipRegistryStorage> >"]}
-{"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnregisterWilFeatureConfigurationChange@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnregisterWilFeatureConfigurationChange@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"]}
+{"@id":"??$ReportTestResult@$01$0N@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0N@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?CDPCreateAppId@@YAJIPEBDG0PEAPEAPEAX@Z","symbol_ids":["?CDPCreateAppId@@YAJIPEBDG0PEAPEAPEAX@Z"]}
 {"@id":"?CreateMappingsRegistryKey@AppContainerRegistration@@CAJPEBU_GUID@@AEAVRegistryKey@Common@@PEBGPEAXPEAV34@PEAG@Z","symbol_ids":["?CreateMappingsRegistryKey@AppContainerRegistration@@CAJPEBU_GUID@@AEAVRegistryKey@Common@@PEBGPEAXPEAV34@PEAG@Z"]}
 {"@id":"?FindExpiredTestsInStorage@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAA?AV?$vector@UTestIdentifier@details@tip@@U?$allocator@UTestIdentifier@details@tip@@@details_abi@3@@std@@AEBUExpiredTestContext@23@@Z","symbol_ids":["?FindExpiredTestsInStorage@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAA?AV?$vector@UTestIdentifier@details@tip@@U?$allocator@UTestIdentifier@details@tip@@@details_abi@3@@std@@AEBUExpiredTestContext@23@@Z"]}
@@ -60,6 +60,7 @@
 {"@id":"SetUrlCacheEntryGroupA","symbol_ids":["SetUrlCacheEntryGroupA"]}
 {"@id":"SizeofResource$filt$0","symbol_ids":["SizeofResource$filt$0"]}
 {"@id":"SpFileQueueSetFlags","symbol_ids":["SpFileQueueSetFlags"]}
+{"@id":"SslCrackCertificate","symbol_ids":["SslCrackCertificate"]}
 {"@id":"StgOpenStorageOnILockBytes","symbol_ids":["StgOpenStorageOnILockBytes"]}
 {"@id":"SystemFunction035","symbol_ids":["SystemFunction035"]}
 {"@id":"SystemRadioChanged","symbol_ids":["SystemRadioChanged"]}

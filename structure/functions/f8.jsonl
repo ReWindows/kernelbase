@@ -1,4 +1,3 @@
-{"@id":"<lambda_0d647222a178ebd228db754ef0b42d65>::operator()","symbol_ids":["<lambda_0d647222a178ebd228db754ef0b42d65>::operator()"]}
 {"@id":"<lambda_9073771774db34276c44eea49def1564>::operator()","symbol_ids":["<lambda_9073771774db34276c44eea49def1564>::operator()"]}
 {"@id":"??$InitGlobalWithStorage@V?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@$$V@details@wil@@YAXW4WilInitializeCommand@1@PEAXAEAPEAV?$DurableTestManager@VTipRegistryStorage@details@tip@@@0tip@@@Z","symbol_ids":["??$InitGlobalWithStorage@V?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@$$V@details@wil@@YAXW4WilInitializeCommand@1@PEAXAEAPEAV?$DurableTestManager@VTipRegistryStorage@details@tip@@@0tip@@@Z"]}
 {"@id":"?EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ","symbol_ids":["?EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ","StateEnumerator<RegValueItemFetcher>::EnumerateNextItem"]}
@@ -29,6 +28,7 @@
 {"@id":"IsCreateDesktopAppXActivationInfoPresent","symbol_ids":["IsCreateDesktopAppXActivationInfoPresent"]}
 {"@id":"LPSAFEARRAY_Unmarshal","symbol_ids":["LPSAFEARRAY_Unmarshal"]}
 {"@id":"LoadStringBaseExW","symbol_ids":["LoadStringBaseExW"]}
+{"@id":"LocalSize$filt$0","symbol_ids":["LocalSize$filt$0"]}
 {"@id":"LsaIRegisterNotification","symbol_ids":["LsaIRegisterNotification"]}
 {"@id":"NetpManageMachineSecret2","symbol_ids":["NetpManageMachineSecret2"]}
 {"@id":"NgcCreateUserIdKeyHandle","symbol_ids":["NgcCreateUserIdKeyHandle"]}
@@ -36,6 +36,7 @@
 {"@id":"PSPropertyBag_WriteBSTR","symbol_ids":["PSPropertyBag_WriteBSTR"]}
 {"@id":"RIL_GetCallForwardingSettings","symbol_ids":["RIL_GetCallForwardingSettings"]}
 {"@id":"RIL_ReadPhonebookEntries","symbol_ids":["RIL_ReadPhonebookEntries"]}
+{"@id":"RegisterForTooltipDismissNotification","symbol_ids":["RegisterForTooltipDismissNotification"]}
 {"@id":"ReportEventW","symbol_ids":["ReportEventW"]}
 {"@id":"RetrieveUrlCacheEntryStreamW","symbol_ids":["RetrieveUrlCacheEntryStreamW"]}
 {"@id":"ReverseBytes","symbol_ids":["ReverseBytes"]}

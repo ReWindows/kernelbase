@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 21 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 53 member(s).
 namespace tip::details {
 class TestInProductionTelemetry {
 public:

@@ -49,6 +49,7 @@
 {"@id":"SHRegEnumUSValueW","symbol_ids":["SHRegEnumUSValueW"]}
 {"@id":"SHUpdateImageW","symbol_ids":["SHUpdateImageW"]}
 {"@id":"SampGetUserAccountControlComputed","symbol_ids":["SampGetUserAccountControlComputed"]}
+{"@id":"SceWriteSecurityProfileInfo","symbol_ids":["SceWriteSecurityProfileInfo"]}
 {"@id":"StmReduceSize","symbol_ids":["StmReduceSize"]}
 {"@id":"TelpReadLocalSetting","symbol_ids":["TelpReadLocalSetting"]}
 {"@id":"TetheringSettingsSaveSettingWithIccid","symbol_ids":["TetheringSettingsSaveSettingWithIccid"]}

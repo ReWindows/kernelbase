@@ -1,10 +1,13 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 7 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 8 member(s).
 namespace tip::details {
 class ProcessTestManager {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?TestClose@ProcessTestManager@details@tip@@QEAAXPEAUHTIPTEST__@@@Z
+    void TestClose(HTIPTEST__*);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TestCreate@ProcessTestManager@details@tip@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@W4TestProperties@@PEBDAEAU_GUID@@@Z
     HTIPTEST__* TestCreate(unsigned int, int, int, char const *, _GUID &);

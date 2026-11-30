@@ -1,3 +1,4 @@
+{"@id":"<lambda_85008f4025d9242226c8f3d8edae2679>::operator()","symbol_ids":["<lambda_85008f4025d9242226c8f3d8edae2679>::operator()"]}
 {"@id":"?Load@BcryptLibrary@Common@@SAJXZ","symbol_ids":["?Load@BcryptLibrary@Common@@SAJXZ","Common::BcryptLibrary::Load"]}
 {"@id":"?NotifyFailure@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z","symbol_ids":["?NotifyFailure@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z"]}
 {"@id":"?_PrivCreateNonRelativeUSKeyW@@YAJPEBGKKPEAUtagUSKEY@@@Z","symbol_ids":["?_PrivCreateNonRelativeUSKeyW@@YAJPEBGKKPEAUtagUSKEY@@@Z","_PrivCreateNonRelativeUSKeyW"]}
@@ -34,6 +35,7 @@
 {"@id":"HidP_GetValueCaps","symbol_ids":["HidP_GetValueCaps"]}
 {"@id":"I_BrowserQueryStatistics","symbol_ids":["I_BrowserQueryStatistics"]}
 {"@id":"ImageList_SetImageCount","symbol_ids":["ImageList_SetImageCount"]}
+{"@id":"IsEqualFwPorts","symbol_ids":["IsEqualFwPorts"]}
 {"@id":"JetRetrieveColumn","symbol_ids":["JetRetrieveColumn"]}
 {"@id":"LoadImageW","symbol_ids":["LoadImageW"]}
 {"@id":"LsaRegisterInterface","symbol_ids":["LsaRegisterInterface"]}

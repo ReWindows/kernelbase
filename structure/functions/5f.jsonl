@@ -26,6 +26,7 @@
 {"@id":"IpcfOpenFileOnHandle","symbol_ids":["IpcfOpenFileOnHandle"]}
 {"@id":"IpcfReadFile","symbol_ids":["IpcfReadFile","IpcfWriteFile"]}
 {"@id":"IsDomainSandboxNeutral","symbol_ids":["IsDomainSandboxNeutral"]}
+{"@id":"IsSameUserContextBySid","symbol_ids":["IsSameUserContextBySid"]}
 {"@id":"JetRetrieveKey","symbol_ids":["JetRetrieveKey","JetUpdate2"]}
 {"@id":"JsGetPropertyIdFromName","symbol_ids":["JsGetPropertyIdFromName"]}
 {"@id":"LocalOpenClassesRoot","symbol_ids":["LocalOpenClassesRoot"]}

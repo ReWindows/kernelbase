@@ -1,3 +1,4 @@
+{"@id":"?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z"]}
 {"@id":"??$_Pop_heap_hole_by_index@PEAUAggregateReport@details@tip@@U123@U?$less@X@std@@@std@@YAXPEAUAggregateReport@details@tip@@_J1$$QEAU123@U?$less@X@0@@Z","symbol_ids":["??$_Pop_heap_hole_by_index@PEAUAggregateReport@details@tip@@U123@U?$less@X@std@@@std@@YAXPEAUAggregateReport@details@tip@@_J1$$QEAU123@U?$less@X@0@@Z"]}
 {"@id":"?Free@GlobalHeap@Common@@SAXPEAX@Z","symbol_ids":["?Free@GlobalHeap@Common@@SAXPEAX@Z"]}
 {"@id":"?GetSerializedAuthBuffer@@YAJPEAXHPEAKPEAPEAE@Z","symbol_ids":["?GetSerializedAuthBuffer@@YAJPEAXHPEAKPEAPEAE@Z"]}
@@ -45,7 +46,6 @@
 {"@id":"SafeArrayPtrOfIndex","symbol_ids":["SafeArrayPtrOfIndex"]}
 {"@id":"SampGetDomainContextFromIndex","symbol_ids":["SampGetDomainContextFromIndex"]}
 {"@id":"SetConsoleCursorInfo","symbol_ids":["SetConsoleCursorInfo"]}
-{"@id":"SpInfSetDirIdHandler","symbol_ids":["SpInfSetDirIdHandler"]}
 {"@id":"StartCaretTracking","symbol_ids":["StartCaretTracking"]}
 {"@id":"SymRegisterCallback64","symbol_ids":["SymRegisterCallback64"]}
 {"@id":"UirOutCreateOutputFile","symbol_ids":["UirOutCreateOutputFile"]}

@@ -1,3 +1,4 @@
+{"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?DefaultBreakSegments@@YAXPEAGPEAU_UrlParts@@@Z","symbol_ids":["?DefaultBreakSegments@@YAXPEAGPEAU_UrlParts@@@Z","DefaultBreakSegments"]}
 {"@id":"?DetectAndFeedScheme@URL@@QEAAHPEAVURL_STRING@@H@Z","symbol_ids":["?DetectAndFeedScheme@URL@@QEAAHPEAVURL_STRING@@H@Z","URL::DetectAndFeedScheme"]}
 {"@id":"?EtwLogEvent@Internal@ARI@@YAXAEBU_EVENT_DESCRIPTOR@@KPEAU_EVENT_DATA_DESCRIPTOR@@@Z","symbol_ids":["?EtwLogEvent@Internal@ARI@@YAXAEBU_EVENT_DESCRIPTOR@@KPEAU_EVENT_DATA_DESCRIPTOR@@@Z"]}
@@ -8,6 +9,7 @@
 {"@id":"BasepAdjustObjectAttributesForPrivateNamespace","symbol_ids":["BasepAdjustObjectAttributesForPrivateNamespace"]}
 {"@id":"CM_Delete_DevNode_Key_Ex","symbol_ids":["CM_Delete_DevNode_Key_Ex","CM_Set_DevNode_Problem_Ex"]}
 {"@id":"CM_Get_Device_ID_ExW#1","symbol_ids":["CM_Get_Device_ID_ExW"]}
+{"@id":"CimCloseImage","symbol_ids":["CimCloseImage"]}
 {"@id":"CmsInternalGetContainerState","symbol_ids":["CmsInternalGetContainerState"]}
 {"@id":"CmsInternalSetContainerManualStateFlags","symbol_ids":["CmsInternalSetContainerManualStateFlags"]}
 {"@id":"CommandLineFromMsiDescriptor","symbol_ids":["CommandLineFromMsiDescriptor"]}
@@ -25,7 +27,6 @@
 {"@id":"GenerateUserModeServiceName","symbol_ids":["GenerateUserModeServiceName"]}
 {"@id":"GetComputerObjectNameA","symbol_ids":["GetComputerObjectNameA","GetUserNameExA"]}
 {"@id":"GetInterfaceDnsSettings","symbol_ids":["GetInterfaceDnsSettings"]}
-{"@id":"GetLookasidePathBytes","symbol_ids":["GetLookasidePathBytes"]}
 {"@id":"GetSortNode","symbol_ids":["GetSortNode"]}
 {"@id":"HStrDup","symbol_ids":["HStrDup"]}
 {"@id":"InitPropVariantFromUInt32Vector","symbol_ids":["InitPropVariantFromUInt32Vector"]}

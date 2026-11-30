@@ -1,7 +1,7 @@
 {"@id":"??$_Find_lower_bound@U_GUID@@@?$_Tree@V?$_Tmap_traits@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@std@@@1@AEBU_GUID@@@Z","symbol_ids":["??$_Find_lower_bound@U_GUID@@@?$_Tree@V?$_Tmap_traits@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@std@@@1@AEBU_GUID@@@Z","std::_Tree<std::_Tmap_traits<_GUID,tip::details::StoredTestData,tip::details::CompareGUID,tip::details_abi::allocator<std::pair<_GUID const ,tip::details::StoredTestData> >,0> >::_Find_lower_bound<_GUID>"]}
 {"@id":"??$str_build_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@details@wil@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@1@PEAPEBG_K@Z","symbol_ids":["??$str_build_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@details@wil@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@1@PEAPEBG_K@Z"]}
-{"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","??1?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"]}
-{"@id":"?FeedDefaultServer@URL@@AEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedDefaultServer@URL@@AEAAXPEAVURL_STRING@@@Z","URL::FeedDefaultServer"]}
+{"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
+{"@id":"?FeedDefaultServer@URL@@AEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedDefaultServer@URL@@AEAAXPEAVURL_STRING@@@Z"]}
 {"@id":"?HexToWord@@YAGG@Z","symbol_ids":["?HexToWord@@YAGG@Z"]}
 {"@id":"?IsExtendedLengthDosDevicePath@@YA_NPEBG@Z","symbol_ids":["?IsExtendedLengthDosDevicePath@@YA_NPEBG@Z"]}
 {"@id":"?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
@@ -17,6 +17,7 @@
 {"@id":"DnsUpdate","symbol_ids":["DnsUpdate","Dns_UpdateLib"]}
 {"@id":"DrtCreateIpv6UdpTransport","symbol_ids":["DrtCreateIpv6UdpTransport"]}
 {"@id":"FaxEnumPortsExA","symbol_ids":["FaxEnumPortsExA"]}
+{"@id":"FwEncodeSyntacticallyImportantFields","symbol_ids":["FwEncodeSyntacticallyImportantFields"]}
 {"@id":"FwGetAddressesAsString","symbol_ids":["FwGetAddressesAsString","GetOpenPortorAuthAppAddrAsString"]}
 {"@id":"FwMetaDataIsEnforcementStatePresent","symbol_ids":["FwMetaDataIsEnforcementStatePresent"]}
 {"@id":"GUIDFromStringA#1","symbol_ids":["GUIDFromStringA"]}
@@ -54,6 +55,7 @@
 {"@id":"VarRound","symbol_ids":["VarRound"]}
 {"@id":"WFDStartBackgroundDiscoveryInt","symbol_ids":["WFDStartBackgroundDiscoveryInt"]}
 {"@id":"WebAuthNCancelCurrentOperation","symbol_ids":["WebAuthNCancelCurrentOperation"]}
+{"@id":"WerpStringIsValidXmlElementName","symbol_ids":["WerpStringIsValidXmlElementName"]}
 {"@id":"WlanPrivateGetBssInfo","symbol_ids":["WlanPrivateGetBssInfo"]}
 {"@id":"__imp_load_BasepQueryAppCompat","symbol_ids":["__imp_load_BasepQueryAppCompat"]}
 {"@id":"`anonymous namespace'::LCIEPostMessage","symbol_ids":["`anonymous namespace'::LCIEPostMessage"]}

@@ -1,4 +1,3 @@
-{"@id":"<lambda_2efc90ba69bc1ce430f501888b9b7e54>::operator()","symbol_ids":["<lambda_2efc90ba69bc1ce430f501888b9b7e54>::operator()"]}
 {"@id":"?LCIEGetRedirectionPolicyForURL@@YAJPEBGHHKPEAKPEAH@Z","symbol_ids":["?LCIEGetRedirectionPolicyForURL@@YAJPEBGHHKPEAKPEAH@Z"]}
 {"@id":"?SetRegistryPathFullControlByTrustedAC@@YAJPEAUHKEY__@@PEBG_N1@Z","symbol_ids":["?SetRegistryPathFullControlByTrustedAC@@YAJPEAUHKEY__@@PEBG_N1@Z"]}
 {"@id":"AccountsMgmtAdviseAccount","symbol_ids":["AccountsMgmtAdviseAccount"]}
@@ -13,7 +12,6 @@
 {"@id":"CertOpenServerOcspResponse","symbol_ids":["CertOpenServerOcspResponse"]}
 {"@id":"CharUpperBuffW","symbol_ids":["CharUpperBuffW"]}
 {"@id":"CheckWindowThreadDesktop","symbol_ids":["CheckWindowThreadDesktop","DestroyDCompositionHwndTarget","RegisterBSDRWindow","RegisterErrorReportingDialog","RegisterTouchHitTestingWindow","SetFallbackForeground"]}
-{"@id":"CoTaskMemFree","symbol_ids":["CoTaskMemFree"]}
 {"@id":"CrackSingleName","symbol_ids":["CrackSingleName"]}
 {"@id":"CreateDUIWrapper","symbol_ids":["CreateDUIWrapper"]}
 {"@id":"CryptCATAdminResolveCatalogPath","symbol_ids":["CryptCATAdminResolveCatalogPath"]}
@@ -24,6 +22,7 @@
 {"@id":"DriverStoreEnumNodesW","symbol_ids":["DriverStoreEnumNodesW"]}
 {"@id":"EfsDllOefsAcquireExclusiveOperation","symbol_ids":["EfsDllOefsAcquireExclusiveOperation"]}
 {"@id":"FaxGetPersonalCoverPagesOption","symbol_ids":["FaxGetPersonalCoverPagesOption"]}
+{"@id":"FwGetHyperVVMCreatorIdsFromRegistry","symbol_ids":["FwGetHyperVVMCreatorIdsFromRegistry"]}
 {"@id":"FwIcfIpV4SubNetsCanonize","symbol_ids":["FwIcfIpV4SubNetsCanonize"]}
 {"@id":"GCVerifyCacheLookup","symbol_ids":["GCVerifyCacheLookup"]}
 {"@id":"GetApplicationUserModelId","symbol_ids":["GetApplicationUserModelId"]}

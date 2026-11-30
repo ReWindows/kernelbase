@@ -1,7 +1,6 @@
 {"@id":"?PathIsUNCExA@@YAHPEBDPEAPEBD@Z","symbol_ids":["?PathIsUNCExA@@YAHPEBDPEAPEBD@Z"]}
 {"@id":"?TpmCertIsHealthCertOnBootEnabled@@YAHXZ","symbol_ids":["?TpmCertIsHealthCertOnBootEnabled@@YAHXZ","?TpmIsUseLegacyDictionaryAttackParametersPolicySet@@YAHXZ","FXSAPIInitialize","IsUIAutomationProviderEnabled"]}
-{"@id":"?WerpInitPEBStore@@YAJXZ","symbol_ids":["?WerpInitPEBStore@@YAJXZ","WerpInitPEBStore"]}
-{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >::reset"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"]}
 {"@id":"ASN1BEREncS32","symbol_ids":["ASN1BEREncS32"]}
 {"@id":"AccountsMgmtCreateAccount","symbol_ids":["AccountsMgmtCreateAccount"]}
 {"@id":"BatMeterOnDeviceChange","symbol_ids":["BatMeterOnDeviceChange","SHSettingsChanged"]}
@@ -14,11 +13,13 @@
 {"@id":"FindFullNameForFamilyNameInAppxAllUserStore","symbol_ids":["FindFullNameForFamilyNameInAppxAllUserStore"]}
 {"@id":"FwCopyCryptoSet","symbol_ids":["FwCopyCryptoSet"]}
 {"@id":"FwCopyMainModeRule","symbol_ids":["FwCopyMainModeRule"]}
+{"@id":"FwFreeHyperVRulesBySchemaVersion","symbol_ids":["FwFreeHyperVRulesBySchemaVersion"]}
 {"@id":"GetClosenessOfUnIsoRegionTags","symbol_ids":["GetClosenessOfUnIsoRegionTags"]}
 {"@id":"GetOverlappedResult_Vista","symbol_ids":["GetOverlappedResult_Vista"]}
 {"@id":"GetPackageVolumeSisPath","symbol_ids":["GetPackageVolumeSisPath"]}
 {"@id":"GetUnicodeFileInfo","symbol_ids":["GetUnicodeFileInfo"]}
 {"@id":"GetWindowDisplayAffinity","symbol_ids":["GetWindowDisplayAffinity"]}
+{"@id":"GlobalUnlock$filt$0","symbol_ids":["GlobalUnlock$filt$0"]}
 {"@id":"GopherOpenFileA","symbol_ids":["GopherOpenFileA"]}
 {"@id":"HGLOBAL_UserFree","symbol_ids":["HGLOBAL_UserFree","HGLOBAL_UserFree64"]}
 {"@id":"HttpSendHttpResponse","symbol_ids":["HttpSendHttpResponse"]}
@@ -32,6 +33,7 @@
 {"@id":"NdrMesTypeEncode2","symbol_ids":["NdrMesTypeEncode2"]}
 {"@id":"NetpSaveFullJoinStateInternal","symbol_ids":["NetpSaveFullJoinStateInternal"]}
 {"@id":"NgcGetKeyId","symbol_ids":["NgcGetKeyId"]}
+{"@id":"NlmDiagSendWlanConnectionAttemptDiagnostics","symbol_ids":["NlmDiagSendWlanConnectionAttemptDiagnostics"]}
 {"@id":"PBKDF2","symbol_ids":["PBKDF2"]}
 {"@id":"PathParseIconLocationA","symbol_ids":["PathParseIconLocationA"]}
 {"@id":"PlgBlt","symbol_ids":["PlgBlt"]}

@@ -27,7 +27,7 @@
 {"@id":"FveGetStatusW","symbol_ids":["FveGetStatusW"]}
 {"@id":"GdipSetSmoothingMode","symbol_ids":["GdipSetSmoothingMode"]}
 {"@id":"GetApplicablePackagesWithAppChosenResources","symbol_ids":["GetApplicablePackagesWithAppChosenResources"]}
-{"@id":"GetBatteryWorkingState","symbol_ids":["GetBatteryWorkingState"]}
+{"@id":"GetBatteryWorkingState","symbol_ids":["GetBatteryWorkingState","KernelShadowStacksIsActive"]}
 {"@id":"GetProcessGroupAffinity","symbol_ids":["GetProcessGroupAffinity"]}
 {"@id":"IEZoneCheckUrlExCacheA","symbol_ids":["IEZoneCheckUrlExCacheA"]}
 {"@id":"IUnknown_QueryServiceExec","symbol_ids":["IUnknown_QueryServiceExec"]}
@@ -51,6 +51,7 @@
 {"@id":"RtlStringCchCatNW","symbol_ids":["RtlStringCchCatNW"]}
 {"@id":"SHApplyPropertiesToItem","symbol_ids":["SHApplyPropertiesToItem"]}
 {"@id":"SecpTranslateNameEx","symbol_ids":["SecpTranslateNameEx"]}
+{"@id":"SetCity","symbol_ids":["SetCity","SetCountryName","SetPostalCode","SetState","SetStreet"]}
 {"@id":"SetConvertStg","symbol_ids":["SetConvertStg"]}
 {"@id":"StgOpenAsyncDocfileOnIFillLockBytes","symbol_ids":["StgOpenAsyncDocfileOnIFillLockBytes"]}
 {"@id":"StrCmpNICA","symbol_ids":["StrCmpNICA"]}

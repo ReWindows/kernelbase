@@ -1,6 +1,7 @@
+{"@id":"??1PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"]}
 {"@id":"?CDPSetExtendedLocalDeviceStatus@@YAJEE@Z","symbol_ids":["?CDPSetExtendedLocalDeviceStatus@@YAJEE@Z"]}
 {"@id":"?Close@AutoSysAppId@ProcessToken@ARI@@QEAAJXZ","symbol_ids":["?Close@AutoSysAppId@ProcessToken@ARI@@QEAAJXZ"]}
-{"@id":"?FirstLiveSegment@@YAPEAGPEAGPEAKK@Z","symbol_ids":["?FirstLiveSegment@@YAPEAGPEAGPEAKK@Z"]}
+{"@id":"?FirstLiveSegment@@YAPEAGPEAGPEAKK@Z","symbol_ids":["?FirstLiveSegment@@YAPEAGPEAGPEAKK@Z","FirstLiveSegment"]}
 {"@id":"?FixRoamingTimestamps@RoamingTimestampFixer@@SAJPEAXAEBU_FILETIME@@11@Z","symbol_ids":["?FixRoamingTimestamps@RoamingTimestampFixer@@SAJPEAXAEBU_FILETIME@@11@Z"]}
 {"@id":"?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z","symbol_ids":["?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z","StateRepository::Cache::Entity::Package_NoThrow::GetByPackageFullName"]}
 {"@id":"?LsaOfflineOpenPolicyExternal@@YAJPEAG000PEAPEAX@Z","symbol_ids":["?LsaOfflineOpenPolicyExternal@@YAJPEAG000PEAPEAX@Z","?SamOfflineConnectExternal@@YAJPEAG000PEAPEAX@Z"]}
@@ -11,7 +12,6 @@
 {"@id":"ChooseColorA","symbol_ids":["ChooseColorA"]}
 {"@id":"ConvertHex","symbol_ids":["ConvertHex"]}
 {"@id":"CreateEventA","symbol_ids":["CreateEventA"]}
-{"@id":"CreateResourceManagerClientProxy","symbol_ids":["CreateResourceManagerClientProxy"]}
 {"@id":"CreateUrlCacheEntryW","symbol_ids":["CreateUrlCacheEntryW"]}
 {"@id":"CurrentDateTimeString","symbol_ids":["CurrentDateTimeString"]}
 {"@id":"DelayLoadFailureHook","symbol_ids":["DelayLoadFailureHook"]}
@@ -22,7 +22,6 @@
 {"@id":"EdpGetContextForWindow","symbol_ids":["EdpGetContextForWindow"]}
 {"@id":"EdpUtilGetEnterpriseContextForCurrentView","symbol_ids":["EdpUtilGetEnterpriseContextForCurrentView"]}
 {"@id":"EfsUtilIsSmartcardKey","symbol_ids":["EfsUtilIsSmartcardKey"]}
-{"@id":"ElfRegisterEventSourceW","symbol_ids":["ElfRegisterEventSourceW"]}
 {"@id":"EnumDateFormatsExW","symbol_ids":["EnumDateFormatsExW"]}
 {"@id":"EnumPrintersW","symbol_ids":["EnumPrintersW"]}
 {"@id":"FWOpenPolicyStore","symbol_ids":["FWOpenPolicyStore"]}
@@ -65,6 +64,7 @@
 {"@id":"StrChrA","symbol_ids":["StrChrA"]}
 {"@id":"TokenBindingGetKeyTypesClient","symbol_ids":["TokenBindingGetKeyTypesClient","TokenBindingGetKeyTypesServer"]}
 {"@id":"ValidateAppExecutionAliasRedirectPackageIdentity","symbol_ids":["ValidateAppExecutionAliasRedirectPackageIdentity"]}
+{"@id":"VidMemPartEnumerate","symbol_ids":["VidMemPartEnumerate"]}
 {"@id":"WFDDisplaySinkInit","symbol_ids":["WFDDisplaySinkInit"]}
 {"@id":"WTSVirtualChannelOpen","symbol_ids":["WTSVirtualChannelOpen"]}
 {"@id":"WsAbandonMessage","symbol_ids":["WsAbandonMessage"]}

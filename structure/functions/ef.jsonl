@@ -1,3 +1,4 @@
+{"@id":"??1?$AutoPtr@U_SID@@$1?DeleteSid@Common@@YAXPEAU1@@Z@Common@@QEAA@XZ","symbol_ids":["??1?$AutoPtr@U_SID@@$1?DeleteSid@Common@@YAXPEAU1@@Z@Common@@QEAA@XZ","??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6APEAXPEAX@Z$1?FreeSid@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6APEAXPEAX@Z$1?RtlFreeSid@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
 {"@id":"??4?$AutoPtr@U_SID@@$1??$AutoPtrDeallocate@U_SID@@@Common@@YAXPEAU1@@Z@Common@@QEAAPEAU_SID@@PEAU2@@Z","symbol_ids":["??4?$AutoPtr@U_SID@@$1??$AutoPtrDeallocate@U_SID@@@Common@@YAXPEAU1@@Z@Common@@QEAAPEAU_SID@@PEAU2@@Z"]}
 {"@id":"?CheckForRemovableMediaEfsEncryption@TrustLabelAceHelpers@@CAJPEAXPEA_N@Z","symbol_ids":["?CheckForRemovableMediaEfsEncryption@TrustLabelAceHelpers@@CAJPEAXPEA_N@Z","TrustLabelAceHelpers::CheckForRemovableMediaEfsEncryption"]}
 {"@id":"?TpmGetPssSalt@@YAJPEAKPEBGK@Z","symbol_ids":["?TpmGetPssSalt@@YAJPEAKPEBGK@Z"]}
@@ -18,7 +19,7 @@
 {"@id":"CsrBasepNlsGetUserInfo","symbol_ids":["CsrBasepNlsGetUserInfo"]}
 {"@id":"DafCloseImportExportContext","symbol_ids":["DafCloseImportExportContext"]}
 {"@id":"DrvSetupInstallDriver","symbol_ids":["DrvSetupInstallDriver","DrvSetupUninstallDriver","pDrvSetupUninstallDriver"]}
-{"@id":"EnableInProcTracingForProvider","symbol_ids":["EnableInProcTracingForProvider","UdmCancelAsyncTask"]}
+{"@id":"EnableInProcTracingForProvider","symbol_ids":["EnableInProcTracingForProvider"]}
 {"@id":"EnumFindResource","symbol_ids":["EnumFindResource"]}
 {"@id":"EnumProcesses","symbol_ids":["EnumProcesses","K32EnumProcesses"]}
 {"@id":"FaxInitializeEventQueue","symbol_ids":["FaxInitializeEventQueue"]}
@@ -26,6 +27,7 @@
 {"@id":"GetSharedLocalFolder","symbol_ids":["GetSharedLocalFolder"]}
 {"@id":"HNetCfgUpdateSharingSettingsFromStorage","symbol_ids":["HNetCfgUpdateSharingSettingsFromStorage"]}
 {"@id":"HTTP2ChannelDataOriginatorDirectSend","symbol_ids":["HTTP2ChannelDataOriginatorDirectSend"]}
+{"@id":"HamServicingEnableServicing","symbol_ids":["HamServicingEnableServicing"]}
 {"@id":"I_RpcBindingInqLocalClientPID","symbol_ids":["I_RpcBindingInqLocalClientPID"]}
 {"@id":"InternetGetConnectedStateExA","symbol_ids":["InternetGetConnectedStateExA"]}
 {"@id":"IpcpGetKeyBits","symbol_ids":["IpcpGetKeyBits"]}

@@ -1,12 +1,11 @@
 {"@id":"??1?$_Tree_temp_node@U?$allocator@U?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@std@@QEAA@XZ","symbol_ids":["??1?$_Tree_temp_node@U?$allocator@U?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@std@@QEAA@XZ","std::_Tree_temp_node<tip::details_abi::allocator<std::_Tree_node<std::pair<unsigned int const ,tip::details::TestCase<tip::details::StoredTestData> >,void *> > >::~_Tree_temp_node<tip::details_abi::allocator<std::_Tree_node<std::pair<unsigned int const ,tip::details::TestCase<tip::details::StoredTestData> >,void *> > >"]}
-{"@id":"??1?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"]}
 {"@id":"?GetHivePath@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z","symbol_ids":["?GetHivePath@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z","StateSpace::GetHivePath"]}
-{"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z","symbol_ids":["?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z","ReservedForLocalUse::GetPackageApplicationContextFromPackageGraph"]}
+{"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z","symbol_ids":["?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z"]}
 {"@id":"?GetProcessUrlActionEx2Private@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@KPEAEK2KK_KPEAKK4@Z","symbol_ids":["?GetProcessUrlActionEx2Private@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@KPEAEK2KK_KPEAKK4@Z"]}
 {"@id":"?Open@Protocol_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?Open@Protocol_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"]}
 {"@id":"?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","symbol_ids":["?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","StateAtom::ReadSettingFromAtom"]}
-{"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z","symbol_ids":["?StringCchCatNA@@YAJPEAD_KPEBD1@Z","StringCchCatNA"]}
-{"@id":"ASN1ztcharstring_free","symbol_ids":["ASN1ztcharstring_free","WebAuthNFreeEncodedAccountInformation"]}
+{"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z","symbol_ids":["?StringCchCatNA@@YAJPEAD_KPEBD1@Z"]}
+{"@id":"ASN1ztcharstring_free","symbol_ids":["ASN1ztcharstring_free","Cab_FreeBuffer","WebAuthNFreeEncodedAccountInformation"]}
 {"@id":"AcquireReadLock","symbol_ids":["AcquireReadLock","DeleteReadWriteLock","ReleaseReadLock"]}
 {"@id":"AppXGetPackageSid","symbol_ids":["AppXGetPackageSid"]}
 {"@id":"BCryptDecrypt","symbol_ids":["BCryptDecrypt","BCryptEncrypt"]}
@@ -28,6 +27,7 @@
 {"@id":"FidoDeregisterKey","symbol_ids":["FidoDeregisterKey"]}
 {"@id":"FwGetService","symbol_ids":["FwGetService"]}
 {"@id":"FwIPV4RangeContainsMulticast","symbol_ids":["FwIPV4RangeContainsMulticast","Int_FwIPV4RangeContainsMulticast"]}
+{"@id":"FwSetHyperVVMConfigInRegistry","symbol_ids":["FwSetHyperVVMConfigInRegistry"]}
 {"@id":"GdiAlphaBlend","symbol_ids":["GdiAlphaBlend"]}
 {"@id":"GdipCreateFont","symbol_ids":["GdipCreateFont"]}
 {"@id":"GetConsoleCommandHistoryInternal","symbol_ids":["GetConsoleCommandHistoryInternal"]}

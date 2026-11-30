@@ -1,4 +1,5 @@
 {"@id":"??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z"]}
+{"@id":"??1?$unique_ptr@Vum_io_ring@ioring_impl@@U?$default_delete@Vum_io_ring@ioring_impl@@@utl@@@utl@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@Vum_io_ring@ioring_impl@@U?$default_delete@Vum_io_ring@ioring_impl@@@utl@@@utl@@QEAA@XZ"]}
 {"@id":"?EnsurePackageDependencyTransientContextListIsReady@@YAJXZ","symbol_ids":["?EnsurePackageDependencyTransientContextListIsReady@@YAJXZ"]}
 {"@id":"?TpmManufacturerId_From_TpmVersionInfo@@YAJIPEAEPEAI@Z","symbol_ids":["?TpmManufacturerId_From_TpmVersionInfo@@YAJIPEAEPEAI@Z"]}
 {"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
@@ -7,17 +8,20 @@
 {"@id":"BaseCheckAppcompatCacheEx","symbol_ids":["BaseCheckAppcompatCacheEx"]}
 {"@id":"BasepCopyFileCallbackOld","symbol_ids":["BasepCopyFileCallbackOld"]}
 {"@id":"CAGetCertTypeExpiration","symbol_ids":["CAGetCertTypeExpiration","CASetCertTypeExpiration","PeerGraphPeerTimeToUniversalTime","PeerGraphUniversalTimeToPeerTime","PeerGroupPeerTimeToUniversalTime","PeerGroupUniversalTimeToPeerTime"]}
+{"@id":"CimCommitImage","symbol_ids":["CimCommitImage"]}
 {"@id":"CoGetClassObjectOfPackagedImplementationClass","symbol_ids":["CoGetClassObjectOfPackagedImplementationClass"]}
 {"@id":"CreateCompatibleDC","symbol_ids":["CreateCompatibleDC"]}
 {"@id":"CreateSnippetUsingCondition","symbol_ids":["CreateSnippetUsingCondition"]}
 {"@id":"CryptSetProviderW","symbol_ids":["CryptSetProviderW","DecryptFileW","InternetSetPerSiteCookieDecisionW","SetupLogErrorW","UnlockUrlCacheEntryFileW","WIMRegisterLogFile"]}
 {"@id":"DevRtlCreateTextLogSectionA","symbol_ids":["DevRtlCreateTextLogSectionA"]}
 {"@id":"DispatchMessageW","symbol_ids":["DispatchMessageW"]}
+{"@id":"DnsGetDdrInfo","symbol_ids":["DnsGetDdrInfo"]}
 {"@id":"DnsIsStringCountValidForTextType","symbol_ids":["DnsIsStringCountValidForTextType"]}
 {"@id":"DusmSetBackgroundRestriction","symbol_ids":["DusmSetBackgroundRestriction"]}
 {"@id":"FaxEnumJobsExW","symbol_ids":["FaxEnumJobsExW"]}
 {"@id":"FindModule","symbol_ids":["FindModule"]}
 {"@id":"FormatPoomIdToString","symbol_ids":["FormatPoomIdToString"]}
+{"@id":"FwCopyHyperVVMCreator","symbol_ids":["FwCopyHyperVVMCreator"]}
 {"@id":"FwRegCreateKey","symbol_ids":["FwRegCreateKey"]}
 {"@id":"GUIDFromStringW","symbol_ids":["GUIDFromStringW"]}
 {"@id":"GdipGetMatrixElements","symbol_ids":["GdipGetMatrixElements"]}

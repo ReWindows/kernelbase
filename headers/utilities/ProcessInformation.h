@@ -2,9 +2,11 @@
 #include "../windissect_forwards.h"
 
 // Reconstructed from kernelbase.dll by Windissect. 1 member(s).
-class ZuneMusicRepairer {
+namespace wer {
+class ProcessInformation {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Repair@ZuneMusicRepairer@@QEAAJXZ
-    long Repair();
+    // Symbol: ?Clear@ProcessInformation@wer@@QEAAXXZ
+    void Clear();
 };
+} // namespace wer

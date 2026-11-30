@@ -37,6 +37,7 @@
 {"@id":"MFCreateMediaExtensionActivate","symbol_ids":["MFCreateMediaExtensionActivate"]}
 {"@id":"McGenControlCallbackV2","symbol_ids":["McGenControlCallbackV2"]}
 {"@id":"MsgWaitForMultipleObjects","symbol_ids":["MsgWaitForMultipleObjects"]}
+{"@id":"NcsiUpdateClientPresence","symbol_ids":["NcsiUpdateClientPresence"]}
 {"@id":"OpenClusterEx","symbol_ids":["OpenClusterEx"]}
 {"@id":"PackageFamilyNameFromFullName","symbol_ids":["PackageFamilyNameFromFullName"]}
 {"@id":"PathRemoveFileSpecW","symbol_ids":["PathRemoveFileSpecW"]}

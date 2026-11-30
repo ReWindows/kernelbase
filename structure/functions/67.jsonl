@@ -1,3 +1,4 @@
+{"@id":"??$ReportTestResult@$02$0EAAAAAAAAAAI@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0EAAAAAAAAAAI@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z","symbol_ids":["?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z"]}
 {"@id":"?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z","symbol_ids":["?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z","Common::StringBuilder::InsertChars"]}
 {"@id":"?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z","symbol_ids":["?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z","SHUrlParse"]}
@@ -7,6 +8,7 @@
 {"@id":"AllocTables","symbol_ids":["AllocTables"]}
 {"@id":"BaseDllMapResourceIdW","symbol_ids":["BaseDllMapResourceIdW"]}
 {"@id":"BasepUnInitComputerNameCache","symbol_ids":["BasepUnInitComputerNameCache"]}
+{"@id":"CimCloseStream","symbol_ids":["CimCloseStream"]}
 {"@id":"ClusterRegCloseBatchEx","symbol_ids":["ClusterRegCloseBatchEx"]}
 {"@id":"ClusterRegCreateKey","symbol_ids":["ClusterRegCreateKey"]}
 {"@id":"CreateDCompositionHwndTarget","symbol_ids":["CreateDCompositionHwndTarget","SetAdditionalForegroundBoostProcesses"]}
@@ -27,6 +29,7 @@
 {"@id":"FWVerifyFirewallRule","symbol_ids":["FWVerifyFirewallRule","FwVerifyFirewallRule"]}
 {"@id":"FillConsoleOutputCharacterW","symbol_ids":["FillConsoleOutputCharacterW"]}
 {"@id":"FwChangeSinkCreate","symbol_ids":["FwChangeSinkCreate"]}
+{"@id":"FwGetHyperVVMConfigFromRegistry","symbol_ids":["FwGetHyperVVMConfigFromRegistry"]}
 {"@id":"FwSizeTAdd","symbol_ids":["FwSizeTAdd","FwSizeTMultiply"]}
 {"@id":"GetClusterSharedVolumeNameForFile","symbol_ids":["GetClusterSharedVolumeNameForFile"]}
 {"@id":"GetCurrentExpressionId","symbol_ids":["GetCurrentExpressionId"]}
