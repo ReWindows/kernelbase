@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1543800,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1558156,"/size":224,"@id":"?reserve@?$vector_nothrow@Uprocess_marker@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114464,"/size":688,"@id":"BaseRegSetValueInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1640656,"/size":22,"@id":"BigStrcat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1640624,"/size":22,"@id":"BigStrcat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1004400,"/size":288,"@id":"DisconnectNamedPipe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772704,"/size":1056,"@id":"GetSystemTimes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1360600,"/size":95,"@id":"IsRunningOnLocalSystem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1671881,"/size":42,"@id":"MoveFileWithProgressTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1671849,"/size":42,"@id":"MoveFileWithProgressTransactedW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1432736,"/size":48,"@id":"ReadConsoleInputExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217088,"/size":560,"@id":"ReadFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1076160,"/size":160,"@id":"SetConsoleInputExeNameW"}
@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1435364,"/size":172,"@id":"_CreateHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1200196,"/size":254,"@id":"_FindDumpCollectionByPid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1220208,"/size":18,"@id":"__imp_load_RemoteRegEnumKeyWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1655680,"/size":16,"@id":"ldap_search_stW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1655648,"/size":16,"@id":"ldap_search_stW"}

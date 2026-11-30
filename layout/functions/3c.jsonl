@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":387368,"/size":242,"@id":"?FindDosPath@@YAPEBGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258816,"/size":1616,"@id":"?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1522376,"/size":744,"@id":"?ReportTestAggregateMetrics@TestInProductionTelemetry@details@tip2@@SAXPEBIPEBEPEBG0000GV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636992,"/size":32,"@id":"AcmMatchPluginExecute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1669981,"/size":143,"@id":"BasepCopyAlternateDataStreams$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1639904,"/size":7,"@id":"CDLocateCheckSum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1636960,"/size":32,"@id":"AcmMatchPluginExecute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1669949,"/size":143,"@id":"BasepCopyAlternateDataStreams$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1639872,"/size":7,"@id":"CDLocateCheckSum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":788624,"/size":540,"@id":"CheckGroupPolicyEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1268880,"/size":64,"@id":"CloseIoRing"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1212352,"/size":16,"@id":"GetCurrentThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1649856,"/size":32,"@id":"GetProposedScaleFactorForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649824,"/size":32,"@id":"GetProposedScaleFactorForWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90280,"/size":265,"@id":"IsTokenForChildAppContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":904032,"/size":48,"@id":"PathIsFileSpecW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713632,"/size":80,"@id":"PcwRemoveQueryItem"}

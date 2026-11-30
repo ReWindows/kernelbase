@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1081980,"/size":581,"@id":"?Open@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1204980,"/size":216,"@id":"?OpenAppxKey@StateChangeNotification@@CAJPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1256716,"/size":36,"@id":"?Provider@FeatureToggleTelemetry@details@wil@@SAPEBU_tlgProvider_t@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1667661,"/size":36,"@id":"CtrlRoutine$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1606896,"/size":112,"@id":"EnterSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1667629,"/size":36,"@id":"CtrlRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1606864,"/size":112,"@id":"EnterSynchronizationBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719712,"/size":1712,"@id":"FindStringOrdinal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1130160,"/size":1424,"@id":"GetExtensionApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463788,"/size":148,"@id":"GetHashNodeIfNamedLocaleExists"}
@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":966880,"/size":64,"@id":"ResetWriteWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1527344,"/size":12,"@id":"TestRecoverResults"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1222621,"/size":18,"@id":"__imp_load_QueryActCtxWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1643680,"/size":32,"@id":"ures_getUTF8StringByIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1643648,"/size":32,"@id":"ures_getUTF8StringByIndex"}

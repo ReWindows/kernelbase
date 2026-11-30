@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1320608,"/size":248,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDataRepairLog@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1544636,"/size":100,"@id":"?StartArray@?$PrettyWriter@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83704,"/size":1020,"@id":"?TestQueryData@ProcessTestManager@details@tip2@@QEAAHPEAUHTIPTEST__@@W4TestQueryOptions@@IAEAUTestInfo@TestInfo_ODR_guard@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1640336,"/size":32,"@id":"CreateDXGIFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1640304,"/size":32,"@id":"CreateDXGIFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":784096,"/size":560,"@id":"CreateThreadpoolIo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1264224,"/size":395,"@id":"FastWideCharStringToMultiByteString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1042096,"/size":128,"@id":"GetLocaleInfoNativeDigits"}
@@ -15,8 +15,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1231448,"/size":84,"@id":"IsBaseMarkProcessTokenForInstallersPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":903376,"/size":80,"@id":"RevertToSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624932,"/size":60,"@id":"RtlpGetLastBias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650992,"/size":9,"@id":"SHDefWindowProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1604640,"/size":64,"@id":"SetFileApisToANSI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650960,"/size":9,"@id":"SHDefWindowProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1604608,"/size":64,"@id":"SetFileApisToANSI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1232670,"/size":18,"@id":"__imp_load_BaseDestroyVDMEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1233277,"/size":139,"@id":"__imp_load_SRGetExternalLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1228608,"/size":32,"@id":"api_ms_win_core_psm_appnotify_l1_1_0_RegisterAppStateChangeNotification"}

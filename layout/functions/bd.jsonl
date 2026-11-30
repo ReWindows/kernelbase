@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1146604,"/size":88,"@id":"?TestClose@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAAXPEAUHTIPTEST__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1525840,"/size":200,"@id":"?reserve@?$vector_nothrow@V?$unique_ptr@UProcessTestData@details@tip2@@U?$default_delete@UProcessTestData@details@tip2@@@std@@@std@@@tip2@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":982400,"/size":144,"@id":"BasepFindPrefixAlias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1655056,"/size":32,"@id":"FreeP3PObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1655024,"/size":32,"@id":"FreeP3PObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1056224,"/size":272,"@id":"GetAppExecutionAliasInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1244048,"/size":80,"@id":"IsCharDigitW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1388512,"/size":48,"@id":"IsPackageFeatureSupported"}

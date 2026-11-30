@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1564628,"/size":60,"@id":"?zInternalStop@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620936,"/size":632,"@id":"AddTimeZoneRules"}
 {"/cfg_edges":[],"/instructions":[],"/rva":934540,"/size":132,"@id":"BasepAdjustApplicationPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1641536,"/size":7,"@id":"BriCreateBrokeredEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641504,"/size":7,"@id":"BriCreateBrokeredEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":748784,"/size":156,"@id":"CharNextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595812,"/size":76,"@id":"CleanupSortVersionDllTableEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":986352,"/size":336,"@id":"GetConsoleMode"}
@@ -21,7 +21,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1128208,"/size":80,"@id":"GetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":939920,"/size":64,"@id":"IsValidSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1137424,"/size":20,"@id":"LocalOpenPerformanceNlsText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645584,"/size":32,"@id":"LsaIFilterInboundNamespace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645552,"/size":32,"@id":"LsaIFilterInboundNamespace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593872,"/size":1456,"@id":"MakeSortHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220640,"/size":448,"@id":"MapViewOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486180,"/size":220,"@id":"NlsEnumUnicodeToAnsi"}

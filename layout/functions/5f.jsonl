@@ -4,12 +4,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1359772,"/size":248,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GetCurrentPackage3ApiShouldTreatBufferErrorAsExpected@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1321264,"/size":136,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1323596,"/size":140,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUex12@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1639744,"/size":16,"@id":"CoInternetCreateSecurityManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1639712,"/size":16,"@id":"CoInternetCreateSecurityManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218112,"/size":80,"@id":"GetFullPathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483832,"/size":284,"@id":"GetMunResourceModuleForEnumIfExist"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1386832,"/size":68,"@id":"GetPackageResourcesContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256736,"/size":36,"@id":"GetPackageStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1607008,"/size":68,"@id":"InitializeSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1606976,"/size":68,"@id":"InitializeSynchronizationBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":840784,"/size":308,"@id":"LocalOpenClassesRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1009680,"/size":140,"@id":"OpenStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1286752,"/size":304,"@id":"ParseResourceStringInfo"}
@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":136608,"/size":2400,"@id":"RegGetValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792608,"/size":224,"@id":"SetThreadInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1291536,"/size":64,"@id":"SetThreadpoolStackInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1651376,"/size":22,"@id":"UrlCombineA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1651344,"/size":22,"@id":"UrlCombineA#1"}

@@ -15,12 +15,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":934672,"/size":1216,"@id":"GetVolumePathNamesForVolumeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1135184,"/size":72,"@id":"IsEnclaveTypeSupported"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165932,"/size":84,"@id":"KeyStateListDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1606704,"/size":80,"@id":"LoadEnclaveImageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1606672,"/size":80,"@id":"LoadEnclaveImageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1134112,"/size":48,"@id":"MakeAbsoluteSD2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":771760,"/size":368,"@id":"ProcessIdToSessionId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645712,"/size":17,"@id":"WNetSetLastErrorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1655456,"/size":76,"@id":"WTGetSignatureInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1654336,"/size":16,"@id":"WebAuthNGetErrorName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645680,"/size":17,"@id":"WNetSetLastErrorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1655424,"/size":76,"@id":"WTGetSignatureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1654304,"/size":16,"@id":"WebAuthNGetErrorName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1433296,"/size":48,"@id":"WriteConsoleOutputCharacterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1227752,"/size":108,"@id":"_Init_thread_footer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1232086,"/size":18,"@id":"__imp_load_BasepCheckWinSaferRestrictions"}

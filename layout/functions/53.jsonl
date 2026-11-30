@@ -2,20 +2,20 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1413972,"/size":36,"@id":"??1?$out_param_t@V?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@@details@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1523264,"/size":136,"@id":"?TestFailExpired@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAA_NAEBUExpiredTestContext@23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1152732,"/size":360,"@id":"BasepCopyGetSMBCAChunkInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1630400,"/size":80,"@id":"BasepIsKernelDebuggerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1630368,"/size":80,"@id":"BasepIsKernelDebuggerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1431104,"/size":16,"@id":"GetConsoleAliasExesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1673041,"/size":36,"@id":"GlobalFlags$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1673009,"/size":36,"@id":"GlobalFlags$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757392,"/size":544,"@id":"GlobalMemoryStatusEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1641040,"/size":48,"@id":"MultiByteToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641008,"/size":48,"@id":"MultiByteToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498560,"/size":464,"@id":"OpenCodePageKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1102592,"/size":224,"@id":"OpenWaitableTimerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1089696,"/size":472,"@id":"RaiseFailFastException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1649568,"/size":7,"@id":"SceCloseProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649536,"/size":7,"@id":"SceCloseProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":972000,"/size":68,"@id":"SetConsoleTitleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1244944,"/size":48,"@id":"SetPersistedRegistryBOOL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1090168,"/size":228,"@id":"SignalStartWerSvc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1639392,"/size":32,"@id":"StgConvertPropertyToVariant"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1656080,"/size":16,"@id":"WSCInstallProviderAndChains64_32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1639360,"/size":32,"@id":"StgConvertPropertyToVariant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1656048,"/size":16,"@id":"WSCInstallProviderAndChains64_32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1241328,"/size":32,"@id":"WerRegisterExcludedMemoryBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1229648,"/size":32,"@id":"ext_ms_win_shell_fileplaceholder_l1_1_0_FECommon_GetPlaceholderStatesFromFileAttributesAndReparsePointTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1307012,"/size":73,"@id":"wil::details::lambda_call<<lambda_f87a3ea7458f3f252b1abcfd1f69d654> >::~lambda_call<<lambda_f87a3ea7458f3f252b1abcfd1f69d654> >"}

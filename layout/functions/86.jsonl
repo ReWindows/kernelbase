@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":273580,"/size":160,"@id":"??$StringContains@PEBG@ReservedForLocalUse@@YA_NPEBG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1388928,"/size":128,"@id":"??R?$__func@V<lambda_886b3c00af32abd9391db67bbe19760d>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645136,"/size":16,"@id":"?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645104,"/size":16,"@id":"?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1406680,"/size":144,"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1559728,"/size":80,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1570192,"/size":32,"@id":"BadMemoryWnfCallback"}
@@ -9,19 +9,19 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":694704,"/size":816,"@id":"GetVolumeInformationByHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1010016,"/size":160,"@id":"IsValidLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1032288,"/size":16,"@id":"LoadLibraryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648144,"/size":32,"@id":"PSPropertyBag_ReadPOINTL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648112,"/size":32,"@id":"PSPropertyBag_ReadPOINTL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20528,"/size":128,"@id":"PathCchRemoveBackslash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1250816,"/size":352,"@id":"PathCreateFromUrlA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1637024,"/size":48,"@id":"ProcessActionQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1636992,"/size":48,"@id":"ProcessActionQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1046964,"/size":140,"@id":"QueryStringValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1213472,"/size":16,"@id":"RegKrnGetHKEY_ClassesRootAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652256,"/size":400,"@id":"SHRegQueryUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769408,"/size":208,"@id":"SetCurrentConsoleFontEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":800192,"/size":764,"@id":"SetThreadPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1087312,"/size":16,"@id":"WerUnregisterFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1659113,"/size":27,"@id":"WerpUnregisterFile$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659081,"/size":27,"@id":"WerpUnregisterFile$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1229680,"/size":32,"@id":"ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1672251,"/size":24,"@id":"lstrcpynW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1658944,"/size":32,"@id":"lstrlenA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1643488,"/size":32,"@id":"udat_open"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1672219,"/size":24,"@id":"lstrcpynW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1658912,"/size":32,"@id":"lstrlenA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1643456,"/size":32,"@id":"udat_open"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1412880,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_120bcca6d141331816a2f921ec7885da> >::NotifyFailure"}

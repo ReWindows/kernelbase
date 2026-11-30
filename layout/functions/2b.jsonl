@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1250304,"/size":136,"@id":"?GetSchemeTypeAndFlagsA@@YA?AW4URL_SCHEME@@PEBDKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1548516,"/size":256,"@id":"?change_callback@?$config_api@Vregistry_store@fc@@@fc@@AEAAXAEBV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":909160,"/size":468,"@id":"?duplicate_tson_string@tson@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1654864,"/size":19,"@id":"BrandingLoadStringForEdition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1621216,"/size":336,"@id":"GetEaAumid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1654832,"/size":19,"@id":"BrandingLoadStringForEdition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1621184,"/size":336,"@id":"GetEaAumid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":905952,"/size":176,"@id":"GetEnvironmentVariableW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1096736,"/size":256,"@id":"GetMachineTypeAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1107184,"/size":196,"@id":"GetPublisherRootFolder"}
@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1251520,"/size":400,"@id":"UrlCompareA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1134608,"/size":16,"@id":"VerifyPackagePublisher"}
 {"/cfg_edges":[],"/instructions":[],"/rva":748592,"/size":192,"@id":"VirtualProtectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1654384,"/size":24,"@id":"WebGetCookies"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1654352,"/size":24,"@id":"WebGetCookies"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1232423,"/size":18,"@id":"__imp_load_BasepGetPackageActivationTokenForSxS3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1221208,"/size":139,"@id":"__imp_load_CheckDBCSEnabledExt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1228384,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}

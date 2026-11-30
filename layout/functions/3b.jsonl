@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":826384,"/size":32,"@id":"?Provider@ProcessCreationTraceProvider@@SAPEBU_tlgProvider_t@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1546912,"/size":132,"@id":"?WriteIndent@?$PrettyWriter@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":990848,"/size":84,"@id":"CreateBoundaryDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1620408,"/size":20,"@id":"Feature_AlwaysUseAppxExtensionForPackagedProcesses__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1620376,"/size":20,"@id":"Feature_AlwaysUseAppxExtensionForPackagedProcesses__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468736,"/size":676,"@id":"FindNamedLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1432112,"/size":116,"@id":"FreeConsole"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695520,"/size":388,"@id":"GetFileInformationByHandle"}
@@ -18,4 +18,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1326304,"/size":192,"@id":"OverrideRoamingDataModificationTimesInRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1123632,"/size":16,"@id":"PackageFamilyNameFromId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":995536,"/size":48,"@id":"SetKernelObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1615760,"/size":224,"@id":"SetThreadSelectedCpuSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1615728,"/size":224,"@id":"SetThreadSelectedCpuSets"}

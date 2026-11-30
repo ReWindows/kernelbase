@@ -9,10 +9,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":920872,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_RTL_SRWLOCK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1087328,"/size":64,"@id":"AddMandatoryAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":814272,"/size":384,"@id":"CreateWaitableTimerExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1620340,"/size":48,"@id":"Feature_AllowDisableProcessTreeBreakawayFlagForWin32alacarte__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1620388,"/size":20,"@id":"Feature_AllowDisableProcessTreeBreakawayFlagForWin32alacarte__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1620308,"/size":48,"@id":"Feature_AllowDisableProcessTreeBreakawayFlagForWin32alacarte__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1620356,"/size":20,"@id":"Feature_AllowDisableProcessTreeBreakawayFlagForWin32alacarte__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":956416,"/size":48,"@id":"GetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1655136,"/size":32,"@id":"InstallPrinterDriverFromPackageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1655104,"/size":32,"@id":"InstallPrinterDriverFromPackageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1006540,"/size":720,"@id":"ReadSettingsCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614112,"/size":768,"@id":"TzSpecificLocalTimeToSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1049460,"/size":264,"@id":"_GetMuiStringCacheID"}
