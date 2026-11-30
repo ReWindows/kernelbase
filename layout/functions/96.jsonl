@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":442736,"/size":80,"@id":"IsDefaultVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":966144,"/size":12,"@id":"IsFolderPrivateForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":738144,"/size":144,"@id":"SHRegDeleteEmptyUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":968400,"/size":14,"@id":"StrCpyNW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968416,"/size":14,"@id":"StrCpyNW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547760,"/size":32,"@id":"ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime"}
