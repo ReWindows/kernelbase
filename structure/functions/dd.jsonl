@@ -1,6 +1,7 @@
 {"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z","symbol_ids":["?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z","ReservedForLocalUse::GetDynamicApplicationContentUriRules"]}
 {"@id":"?NtCloseHandleHelper@Common@@YAXPEAX@Z","symbol_ids":["?NtCloseHandleHelper@Common@@YAXPEAX@Z"]}
 {"@id":"BaseRegQueryValueInternal","symbol_ids":["BaseRegQueryValueInternal"]}
+{"@id":"EvaluateCurrentStateFromRegistry","symbol_ids":["EvaluateCurrentStateFromRegistry"]}
 {"@id":"GetModuleInformation","symbol_ids":["GetModuleInformation","K32GetModuleInformation"]}
 {"@id":"GetNumberFormatEx","symbol_ids":["GetNumberFormatEx"]}
 {"@id":"GetRegionName","symbol_ids":["GetRegionName"]}

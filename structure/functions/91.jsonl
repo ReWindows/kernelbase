@@ -2,4 +2,5 @@
 {"@id":"GetPhysicallyInstalledSystemMemory","symbol_ids":["GetPhysicallyInstalledSystemMemory"]}
 {"@id":"Internal_EnumSystemCodePages","symbol_ids":["Internal_EnumSystemCodePages"]}
 {"@id":"PrivCopyFileExW$fin$0","symbol_ids":["PrivCopyFileExW$fin$0"]}
+{"@id":"RetrieveFinalPathName","symbol_ids":["RetrieveFinalPathName"]}
 {"@id":"WdiGetProgress","symbol_ids":["WdiGetProgress"]}
