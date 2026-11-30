@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":769620,"/size":152,"@id":"?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176024,"/size":56,"@id":"BaseRegReleaseKeySemantics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16752,"/size":544,"@id":"BasepCreateTokenFromLowboxToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849920,"/size":25,"@id":"FileTimeToLocalFileTimeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842896,"/size":25,"@id":"FindStdColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850000,"/size":25,"@id":"FileTimeToLocalFileTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842944,"/size":25,"@id":"FindStdColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473728,"/size":48,"@id":"FindVolumeClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331760,"/size":96,"@id":"PathRemoveBackslashW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482032,"/size":144,"@id":"PerfpDereferenceInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286624,"/size":64,"@id":"ReplaceFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516944,"/size":15,"@id":"WSCInstallProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852112,"/size":22,"@id":"WTSConnectSessionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851936,"/size":22,"@id":"WTSConnectSessionA"}

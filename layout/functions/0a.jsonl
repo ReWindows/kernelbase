@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":845280,"/size":6,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845472,"/size":6,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39696,"/size":130,"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20472,"/size":108,"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307780,"/size":76,"@id":"BasepQueryDeviceCharacteristics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412048,"/size":52,"@id":"GetKernelObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845648,"/size":12,"@id":"PSFormatForDisplay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847664,"/size":12,"@id":"PSFormatForDisplay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207728,"/size":64,"@id":"PathIsURLW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":736608,"/size":144,"@id":"RegDeleteKeyExInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":802604,"/size":132,"@id":"SaveThreadHandle"}
