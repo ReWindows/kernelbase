@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1104612,"/size":44,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1225288,"/size":40,"@id":"?EraseMarkedText@URL_STRING@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1401144,"/size":188,"@id":"?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1401224,"/size":188,"@id":"?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160816,"/size":154,"@id":"?PathCchIsRootA@@YAHPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1231344,"/size":29,"@id":"ASN1BERDecBitString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631248,"/size":17,"@id":"AutoTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631312,"/size":17,"@id":"AutoTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1155684,"/size":440,"@id":"BasepWriteRestartState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":991136,"/size":680,"@id":"CreateFiberEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1427056,"/size":48,"@id":"FillConsoleOutputAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632048,"/size":19,"@id":"FmsGetCurrentFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1564672,"/size":48,"@id":"FreeUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1427136,"/size":48,"@id":"FillConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632112,"/size":19,"@id":"FmsGetCurrentFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1564752,"/size":48,"@id":"FreeUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653496,"/size":200,"@id":"GetClientDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":813696,"/size":2424,"@id":"GetNumberFormatWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1320624,"/size":192,"@id":"GetStateVersion"}
@@ -18,4 +18,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":491552,"/size":48,"@id":"PathStripToRootW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1138592,"/size":48,"@id":"RemoveDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215848,"/size":216,"@id":"ValStateAddValueToSortedValues"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631440,"/size":16,"@id":"glGetError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631504,"/size":16,"@id":"glGetError"}

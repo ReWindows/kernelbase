@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1488108,"/size":264,"@id":"??$ReportTestResult@$04$0CAAAAAAAAAAI@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1488188,"/size":264,"@id":"??$ReportTestResult@$04$0CAAAAAAAAAAI@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":677304,"/size":352,"@id":"??0StoredTipReportingInfo@details@tip2@@QEAA@AEBUTipReportingInfo@@II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1009948,"/size":148,"@id":"??1ProcessTestManager@details@tip2@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675420,"/size":428,"@id":"?ReadStoredTestData@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAA_NAEAUStoredTestData@23@W4ReadTestDataOptions@23@PEAIPEAUStoredProps@23@@Z"}
@@ -8,14 +8,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":679756,"/size":116,"@id":"?is_tson_string@fc_tson@@YA_NPEBDAEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190736,"/size":120,"@id":"CreateStateContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654244,"/size":392,"@id":"DTZItoRTL_DTZI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1630480,"/size":14,"@id":"DebugCreateEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1630544,"/size":14,"@id":"DebugCreateEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1299044,"/size":20,"@id":"Feature_1483149627__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1195368,"/size":20,"@id":"Feature_DiscountProcessFreezeTimeFromUnbiasedInterruptTimePrecise__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":951456,"/size":256,"@id":"GetUserDefaultLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1317280,"/size":48,"@id":"GetWsChangesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664576,"/size":64,"@id":"InitOnceExecuteOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":946832,"/size":172,"@id":"IsDeveloperModeEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1628048,"/size":19,"@id":"LsaSetForestTrustInformation2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1641440,"/size":12,"@id":"SHUnicodeToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1628112,"/size":19,"@id":"LsaSetForestTrustInformation2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641504,"/size":12,"@id":"SHUnicodeToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1234744,"/size":18,"@id":"__imp_load_BaseRegSetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1237928,"/size":18,"@id":"__imp_load_GenerateGPNotificationInternalWorker"}

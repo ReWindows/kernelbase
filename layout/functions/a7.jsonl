@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1325932,"/size":16,"@id":"<lambda_22ea00fdf8225a01e8cda7423f99f100>::<lambda_22ea00fdf8225a01e8cda7423f99f100>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1506028,"/size":416,"@id":"??$_Emplace_reallocate@AEBUAggregateReport@tip2@@@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAPEAUAggregateReport@tip2@@QEAU23@AEBU23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1506108,"/size":416,"@id":"??$_Emplace_reallocate@AEBUAggregateReport@tip2@@@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAPEAUAggregateReport@tip2@@QEAU23@AEBU23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1175168,"/size":140,"@id":"??$_Reallocate@$0A@@?$vector@EU?$allocator@E@details_abi@tip2@@@std@@AEAAXAEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440164,"/size":164,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571684,"/size":460,"@id":"?Acquire@StateLock@@QEAAJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1141364,"/size":28,"@id":"?GetHResultFromLastError@Common@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222160,"/size":766,"@id":"?LoadHive@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115456,"/size":1040,"@id":"?SHUrlUnescapeW@@YAJPEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1418348,"/size":124,"@id":"?SetAppLocation@ExtendedPackagedAppContext@@QEAAJW4PackagePathType@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1418428,"/size":124,"@id":"?SetAppLocation@ExtendedPackagedAppContext@@QEAAJW4PackagePathType@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1123344,"/size":60,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1556016,"/size":80,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIN@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1556096,"/size":80,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIN@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1276080,"/size":180,"@id":"?suspend@failure_subscription_manager@details@wil@@QEAAXKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1147508,"/size":1580,"@id":"BasepOpenRestartableFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1301688,"/size":696,"@id":"BasepRegGetValue"}
@@ -17,12 +17,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":733616,"/size":128,"@id":"CreateProcessA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583968,"/size":448,"@id":"GetFinalPathNameByHandleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1053232,"/size":144,"@id":"IsNLSDefinedString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1421192,"/size":216,"@id":"KSetUnlockSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1421272,"/size":216,"@id":"KSetUnlockSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1137696,"/size":64,"@id":"PathCombineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":953568,"/size":112,"@id":"QuerySecurityAccessMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1637088,"/size":20,"@id":"SampGetEnterpriseSidList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1637152,"/size":20,"@id":"SampGetEnterpriseSidList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":987312,"/size":72,"@id":"SetThreadIdealProcessor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552848,"/size":100,"@id":"TestUnlockData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1234762,"/size":18,"@id":"__imp_load_BaseRegLoadKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1250067,"/size":21,"@id":"__imp_load_GetEmbeddedImageMitigationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1536064,"/size":39,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_1>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::`scalar deleting destructor'"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1536144,"/size":39,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_1>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::`scalar deleting destructor'"}

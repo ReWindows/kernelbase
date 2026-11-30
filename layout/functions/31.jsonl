@@ -1,15 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1325988,"/size":449,"@id":"<lambda_1aedbf3cb6fd5dfc1b62186a84a54815>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223528,"/size":172,"@id":"<lambda_e3f71dcf34174382154e09dae3b148ed>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1535008,"/size":32,"@id":"??1registry_store_lock@details@fc@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1535088,"/size":32,"@id":"??1registry_store_lock@details@fc@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1356756,"/size":220,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxLabTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680084,"/size":124,"@id":"?consume_version@tson@@YAJAEAVread_buffer@1@W4archive_marker@details@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":961016,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":789328,"/size":368,"@id":"BaseRegGetBestAncestor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1160232,"/size":488,"@id":"BasepTransferEncryption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1142416,"/size":64,"@id":"CancelSynchronousIo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1629760,"/size":19,"@id":"CoreUIClientCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1629824,"/size":19,"@id":"CoreUIClientCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":874688,"/size":80,"@id":"CreateThreadpoolWork"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1610144,"/size":148,"@id":"FatalAppExitW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1610208,"/size":148,"@id":"FatalAppExitW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122704,"/size":80,"@id":"FormatMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":983456,"/size":16,"@id":"GetACP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485216,"/size":64,"@id":"GetPackageInfo2"}
@@ -18,4 +18,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":301136,"/size":1488,"@id":"IsDBCSLeadByteEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643968,"/size":752,"@id":"SystemTimeToTzSpecificLocalTimeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1252496,"/size":56,"@id":"WaitForUserPolicyForegroundProcessingInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1397104,"/size":221,"@id":"`anonymous namespace'::Remover::Delete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1397184,"/size":221,"@id":"`anonymous namespace'::Remover::Delete"}

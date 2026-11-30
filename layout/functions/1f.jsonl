@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1017128,"/size":40,"@id":"??1last_error_context@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1268928,"/size":208,"@id":"??R<lambda_1>@?1??Serialize@SerializedFailure@details_abi@wil@@SA_NAEBUFEATURE_ERROR@@PEA_KPEAX_K@Z@QEBA@PEBDAEAGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524736,"/size":208,"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1394880,"/size":200,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1394960,"/size":200,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530032,"/size":108,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1152772,"/size":236,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":818044,"/size":137,"@id":"?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1088832,"/size":408,"@id":"PathCommonPrefixA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400240,"/size":688,"@id":"RegCloseKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":968404,"/size":860,"@id":"WriteConsoleOutputInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1548528,"/size":25,"@id":"on_reload_change_tracking_list_changed_async"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633200,"/size":32,"@id":"ubrk_open"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1548608,"/size":25,"@id":"on_reload_change_tracking_list_changed_async"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633264,"/size":32,"@id":"ubrk_open"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441508,"/size":252,"@id":"wil_QueryFeatureState"}

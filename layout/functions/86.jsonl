@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1390104,"/size":120,"@id":"??$StringContains@PEBG@ReservedForLocalUse@@YA_NPEBG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635216,"/size":16,"@id":"?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1403708,"/size":148,"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1555520,"/size":80,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1564640,"/size":32,"@id":"BadMemoryWnfCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1390184,"/size":120,"@id":"??$StringContains@PEBG@ReservedForLocalUse@@YA_NPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635280,"/size":16,"@id":"?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1403788,"/size":148,"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1555600,"/size":80,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1564720,"/size":32,"@id":"BadMemoryWnfCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1254048,"/size":48,"@id":"DsFreeNgcKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1298992,"/size":52,"@id":"Feature_1483149627__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1041892,"/size":204,"@id":"GetResourceDirectory"}
@@ -11,16 +11,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1055328,"/size":16,"@id":"LoadLibraryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493648,"/size":128,"@id":"PathCchRemoveBackslash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1264848,"/size":352,"@id":"PathCreateFromUrlA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1627008,"/size":48,"@id":"ProcessActionQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1627072,"/size":48,"@id":"ProcessActionQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1071984,"/size":144,"@id":"QueryStringValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1223024,"/size":16,"@id":"RegKrnGetHKEY_ClassesRootAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178752,"/size":416,"@id":"SHRegQueryUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799296,"/size":208,"@id":"SetCurrentConsoleFontEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844176,"/size":772,"@id":"SetThreadPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561392,"/size":12,"@id":"WerUnregisterFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1649794,"/size":27,"@id":"WerpUnregisterFile$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649858,"/size":27,"@id":"WerpUnregisterFile$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1244144,"/size":32,"@id":"ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1661941,"/size":24,"@id":"lstrcpynW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648816,"/size":32,"@id":"lstrlenA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633536,"/size":32,"@id":"udat_open"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1409280,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_120bcca6d141331816a2f921ec7885da> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1662005,"/size":24,"@id":"lstrcpynW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648880,"/size":32,"@id":"lstrlenA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633600,"/size":32,"@id":"udat_open"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1409360,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_120bcca6d141331816a2f921ec7885da> >::NotifyFailure"}

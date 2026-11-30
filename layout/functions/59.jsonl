@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1499748,"/size":264,"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAK@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1499828,"/size":264,"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAK@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1212632,"/size":52,"@id":"??$_Copy_memmove_tail@PEAE@std@@YAPEAEQEBDQEAE_K2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1526120,"/size":172,"@id":"??$make_unique_ansistring_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@0@PEBD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1526200,"/size":172,"@id":"??$make_unique_ansistring_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@0@PEBD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1205808,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAU1@@Z$1?UnsubscribeProcessWideUsageFlush@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1334828,"/size":488,"@id":"?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707452,"/size":48,"@id":"?AppXPreCreationExtension_Stop_@AppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@QEAAXXZ"}
@@ -9,19 +9,19 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":948088,"/size":391,"@id":"?IsLockdownDeveloperModeEnabled@@YAJPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198736,"/size":1035,"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1275544,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_RTL_SRWLOCK@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1651331,"/size":32,"@id":"EnumResourceNamesInternal$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1562832,"/size":64,"@id":"FindFirstFreeAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1651395,"/size":32,"@id":"EnumResourceNamesInternal$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1562912,"/size":64,"@id":"FindFirstFreeAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":966064,"/size":848,"@id":"FindNextVolumeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":803680,"/size":288,"@id":"GetCurrentPackageFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1074976,"/size":192,"@id":"GetCurrentPackageResourcesContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618320,"/size":208,"@id":"GetModuleFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":826624,"/size":384,"@id":"GetSystemWow64Directory2A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315952,"/size":144,"@id":"IsValidCalendarType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631536,"/size":32,"@id":"MappingDoAction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631600,"/size":32,"@id":"MappingDoAction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430492,"/size":224,"@id":"NlsProcessInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492960,"/size":688,"@id":"PathCchSkipRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1052544,"/size":48,"@id":"SetTokenInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425508,"/size":40,"@id":"StateObjectListAdd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1646352,"/size":16,"@id":"WSCGetApplicationCategory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1646416,"/size":16,"@id":"WSCGetApplicationCategory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576312,"/size":59,"@id":"`anonymous namespace'::VerifyValidIoRingHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1640224,"/size":12,"@id":"ualstrcpynW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1640288,"/size":12,"@id":"ualstrcpynW"}

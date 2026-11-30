@@ -2,17 +2,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":940552,"/size":152,"@id":"?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511060,"/size":168,"@id":"?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1W4CacheFlags@1234@AEAV1234@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1356536,"/size":220,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TrackOtrRegistrationStatusInPackageFamilyList@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1544932,"/size":60,"@id":"?erase@?$vector_nothrow@I@fc@@QEAAXPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1545012,"/size":60,"@id":"?erase@?$vector_nothrow@I@fc@@QEAAXPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1100832,"/size":96,"@id":"AddDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164064,"/size":188,"@id":"CharPrevA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1652008,"/size":32,"@id":"EnumResourceTypesInternal$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1652072,"/size":32,"@id":"EnumResourceTypesInternal$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653360,"/size":136,"@id":"GetDynamicTimeZoneInformationRaw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1658320,"/size":36,"@id":"GlobalHandle$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1639328,"/size":21,"@id":"NdrMesProcEncodeDecode3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1658384,"/size":36,"@id":"GlobalHandle$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1639392,"/size":21,"@id":"NdrMesProcEncodeDecode3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839328,"/size":844,"@id":"PackageNameAndPublisherIdFromFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1638576,"/size":12,"@id":"PropVariantGetFileTimeElem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1638640,"/size":12,"@id":"PropVariantGetFileTimeElem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134864,"/size":80,"@id":"RtlAreLongPathsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178272,"/size":320,"@id":"SHRegGetUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338432,"/size":240,"@id":"SetLocaleInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566124,"/size":227,"@id":"WerpCheckOkToRegister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1409264,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0b2c40933f802670b5633eb19ad28cc9> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1409344,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0b2c40933f802670b5633eb19ad28cc9> >::NotifyFailure"}

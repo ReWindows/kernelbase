@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1178132,"/size":1656,"@id":"??$ReportTestResult@$04$0CAAAAAAAAAAC@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1387432,"/size":20,"@id":"??0?$unique_any_array_ptr@PEAGU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@Uempty_deleter@2@_K@wil@@QEAA@PEAPEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1387512,"/size":20,"@id":"??0?$unique_any_array_ptr@PEAGU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@Uempty_deleter@2@_K@wil@@QEAA@PEAPEAG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1365056,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValAccTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1520472,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPOSVersionFix@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1555680,"/size":80,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1520552,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPOSVersionFix@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1555760,"/size":80,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1223084,"/size":56,"@id":"AddToOrUpdateAttributesList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1108340,"/size":76,"@id":"BasepIsCurDirAllowedForPlainExeNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231044,"/size":300,"@id":"BuildRootKeyName"}

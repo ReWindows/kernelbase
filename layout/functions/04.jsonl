@@ -12,11 +12,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":680972,"/size":144,"@id":"?finish@json_writer@details@tson@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1217208,"/size":96,"@id":"?push_back@?$vector_nothrow@V?$unique_ptr@UStoredTestData@details@tip2@@U?$default_delete@UStoredTestData@details@tip2@@@std@@@std@@@tip2@@QEAA_N$$QEAV?$unique_ptr@UStoredTestData@details@tip2@@U?$default_delete@UStoredTestData@details@tip2@@@std@@@std@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1369920,"/size":228,"@id":"?push_back@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAA_N$$QEAVStoredFailureInfo@wil@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1555600,"/size":80,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIF@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1555680,"/size":80,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIF@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":869600,"/size":128,"@id":"AllocateAndInitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395232,"/size":1920,"@id":"BaseRegCreateKeyInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1642224,"/size":43,"@id":"CoInternetCombineIUri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632560,"/size":19,"@id":"GdipCreateBitmapFromGdiDib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1642288,"/size":43,"@id":"CoInternetCombineIUri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632624,"/size":19,"@id":"GdipCreateBitmapFromGdiDib"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584416,"/size":2352,"@id":"GetFinalPathNameByHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1098816,"/size":160,"@id":"LoadStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1013152,"/size":64,"@id":"QueryInterruptTimePrecise"}

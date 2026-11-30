@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1195388,"/size":2013,"@id":"<lambda_ab847ca6ef09e7e9991c2922a5556920>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194544,"/size":104,"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1471020,"/size":264,"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1471100,"/size":264,"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532676,"/size":975,"@id":"?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1222960,"/size":48,"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1092624,"/size":48,"@id":"BaseFreeAppCompatDataForProcess"}
@@ -8,11 +8,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1056200,"/size":372,"@id":"BasepInitializeNtCopyChunkContexts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349056,"/size":2128,"@id":"BasepLoadLibraryAsDataFileInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1146016,"/size":116,"@id":"CreateEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1610364,"/size":52,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1610428,"/size":52,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1155024,"/size":160,"@id":"GetCurrentPackageContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39584,"/size":104,"@id":"GetSortHashValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":810492,"/size":200,"@id":"IsValidCurrencyFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636304,"/size":14,"@id":"LsCreateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1636368,"/size":14,"@id":"LsCreateContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128464,"/size":1776,"@id":"PathCchCombineEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1125856,"/size":84,"@id":"QueryUnbiasedInterruptTimePrecise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1227664,"/size":348,"@id":"ReclaimVirtualMemory"}
@@ -22,4 +22,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1080640,"/size":172,"@id":"SubscribeStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1094616,"/size":176,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1377776,"/size":73,"@id":"wil::details::ScopeExitFn<<lambda_2d2d99d07462886260c774614ead2742> >::~ScopeExitFn<<lambda_2d2d99d07462886260c774614ead2742> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1409392,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_b4fe8c3f041ef704305c8b82ba7af9fb> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1409472,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_b4fe8c3f041ef704305c8b82ba7af9fb> >::NotifyFailure"}

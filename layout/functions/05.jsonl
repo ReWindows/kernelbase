@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1523600,"/size":216,"@id":"??$FC_PayloadError@AEAIAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1523680,"/size":216,"@id":"??$FC_PayloadError@AEAIAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1191132,"/size":12,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1434152,"/size":264,"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAB@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1434232,"/size":264,"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAB@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1349160,"/size":36,"@id":"??1?$test_data_control@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1255632,"/size":7,"@id":"?CallBlockTabForDialogUntilActive@@YAJPEAPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534044,"/size":36,"@id":"?DeleteSid@Common@@YAXPEAU_SID@@@Z"}
@@ -14,10 +14,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":806144,"/size":144,"@id":"?_HashData@@YAXPEBEKPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1205592,"/size":216,"@id":"?get@?$static_lazy@VFeatureToggleTelemetry@details@wil@@@details@wil@@QEAAPEAVFeatureToggleTelemetry@23@P6AXXZ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1128320,"/size":176,"@id":"AcquireStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1623712,"/size":164,"@id":"BaseValidateNetbiosName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1663338,"/size":33,"@id":"BasepIoCompletion$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1623776,"/size":164,"@id":"BaseValidateNetbiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1663402,"/size":33,"@id":"BasepIoCompletion$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":926288,"/size":80,"@id":"DeactivateActCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1651120,"/size":211,"@id":"EnumResourceNamesInternal$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1651184,"/size":211,"@id":"EnumResourceNamesInternal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":976880,"/size":144,"@id":"FlushFileBuffers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":697856,"/size":48,"@id":"GetFileVersionInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":955168,"/size":192,"@id":"LoadLibraryExA"}

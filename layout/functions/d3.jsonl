@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1190520,"/size":32,"@id":"?FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1360096,"/size":124,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1209608,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_EnsureProcessPackageGraphApisPickCorrectInboxPackageAndRegisterIfNeeded@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1543776,"/size":32,"@id":"?__clone@?$__func@V<lambda_1>@?6??on_last_process_promotion_requested_impl@details@fc@@YA_NI@Z@$$A6AXAEBUon_last_process_promotion_payload@4@@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1622596,"/size":384,"@id":"BaseSetNameInReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1639824,"/size":13,"@id":"CM_Is_Dock_Station_Present"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635360,"/size":32,"@id":"DsGetDcNextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1543856,"/size":32,"@id":"?__clone@?$__func@V<lambda_1>@?6??on_last_process_promotion_requested_impl@details@fc@@YA_NI@Z@$$A6AXAEBUon_last_process_promotion_payload@4@@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1622660,"/size":384,"@id":"BaseSetNameInReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1639888,"/size":13,"@id":"CM_Is_Dock_Station_Present"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635424,"/size":32,"@id":"DsGetDcNextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79440,"/size":432,"@id":"GetLocHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1089504,"/size":16,"@id":"GetUnicodeStringToEightBitStringRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1246080,"/size":84,"@id":"IsBasepGetPackagedAppInfoForFilePresent"}
@@ -19,6 +19,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":617264,"/size":328,"@id":"SetWaitableTimerEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1000548,"/size":236,"@id":"UnicodeFromAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":870160,"/size":80,"@id":"VirtualQueryEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1662032,"/size":84,"@id":"_PrivCopyOffloadCapable$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1662096,"/size":84,"@id":"_PrivCopyOffloadCapable$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1233168,"/size":102,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650052,"/size":27,"@id":"`WerpGetHeapHandle'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650116,"/size":27,"@id":"`WerpGetHeapHandle'::`1'::fin$0"}

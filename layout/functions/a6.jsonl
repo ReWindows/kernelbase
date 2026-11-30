@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":157948,"/size":337,"@id":"?FeedDefaultServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157824,"/size":80,"@id":"?HexToWord@@YAGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490720,"/size":48,"@id":"?IsExtendedLengthDosDevicePath@@YA_NPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1519948,"/size":144,"@id":"?WriteExponent@internal@rapidjson@@YAPEADHPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1550400,"/size":68,"@id":"?parse_until@callback_parser@fc_tson@@AEAAJW4archive_marker@details@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1520028,"/size":144,"@id":"?WriteExponent@internal@rapidjson@@YAPEADHPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1550480,"/size":68,"@id":"?parse_until@callback_parser@fc_tson@@AEAAJW4archive_marker@details@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1040848,"/size":80,"@id":"?reset@?$unique_ptr@V?$StateEnumerator@VAtomSettingsItemFetcher@@@@U?$default_delete@V?$StateEnumerator@VAtomSettingsItemFetcher@@@@@wistd@@@wistd@@QEAAXPEAV?$StateEnumerator@VAtomSettingsItemFetcher@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342448,"/size":208,"@id":"GetGeoInfoFromRegionName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1239640,"/size":205,"@id":"IsGetEnterpriseActionForCopyPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1638128,"/size":13,"@id":"PSLookupPropertyHandlerCLSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1638192,"/size":13,"@id":"PSLookupPropertyHandlerCLSID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641808,"/size":752,"@id":"PssWalkSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1108096,"/size":32,"@id":"SetSecurityDescriptorRMControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569808,"/size":156,"@id":"WerpStringIsValidXmlElementName"}

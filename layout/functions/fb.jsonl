@@ -1,25 +1,25 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1410296,"/size":36,"@id":"??$?0V<lambda_61d68d5dd73aab65049d30531303fd56>@@X@?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEAA@V<lambda_61d68d5dd73aab65049d30531303fd56>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1410376,"/size":36,"@id":"??$?0V<lambda_61d68d5dd73aab65049d30531303fd56>@@X@?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEAA@V<lambda_61d68d5dd73aab65049d30531303fd56>@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1190856,"/size":104,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679632,"/size":48,"@id":"??1?$unique_ptr@UProcessTestData@details@tip2@@U?$default_delete@UProcessTestData@details@tip2@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1038004,"/size":997,"@id":"?FormUrlCombineResultA@@YAJPEBD0PEADPEAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178016,"/size":247,"@id":"?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158788,"/size":124,"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1520320,"/size":84,"@id":"?_Throw_bad_array_new_length@std@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1520400,"/size":84,"@id":"?_Throw_bad_array_new_length@std@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1370636,"/size":380,"@id":"?reserve@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673180,"/size":140,"@id":"?save@TipRegistryAggregateResultsStorage@details@tip2@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1627280,"/size":121,"@id":"BuildTrusteeWithObjectsAndSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1627344,"/size":121,"@id":"BuildTrusteeWithObjectsAndSidA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1210656,"/size":204,"@id":"EnumResourceLanguagesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1634032,"/size":34,"@id":"ExistsInHiveExtKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1566108,"/size":20,"@id":"Feature_TestReadyFlag__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1634096,"/size":34,"@id":"ExistsInHiveExtKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1566188,"/size":20,"@id":"Feature_TestReadyFlag__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1089520,"/size":240,"@id":"GetNamedPipeInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1057648,"/size":20,"@id":"GetSecurityDescriptorLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1300208,"/size":304,"@id":"MinSortFindString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1638336,"/size":32,"@id":"PSPropertyBag_ReadRECTL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1638400,"/size":32,"@id":"PSPropertyBag_ReadRECTL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628708,"/size":452,"@id":"PerfpReplyNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1639488,"/size":15,"@id":"RpcRaiseException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1639552,"/size":15,"@id":"RpcRaiseException"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799872,"/size":144,"@id":"SetConsoleTextAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1093088,"/size":16,"@id":"SetProcessWorkingSetSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1422676,"/size":204,"@id":"TelpReadGroupPolicySetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1422452,"/size":123,"@id":"TelpReadRegistryDword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1422756,"/size":204,"@id":"TelpReadGroupPolicySetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1422532,"/size":123,"@id":"TelpReadRegistryDword"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442036,"/size":532,"@id":"wil_details_GetCurrentFeatureEnabledState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1535536,"/size":15,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_3>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1535616,"/size":15,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_3>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()"}

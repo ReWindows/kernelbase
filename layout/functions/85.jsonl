@@ -1,25 +1,25 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":218872,"/size":172,"@id":"<lambda_72956243fd9976fd8ed0d019b1161af6>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544144,"/size":64,"@id":"??$Allocate@G@ARI@@YAPEAG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450336,"/size":56,"@id":"??1?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1392548,"/size":672,"@id":"?PackagePublisherAddUserIfNecessary@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAXPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1392628,"/size":672,"@id":"?PackagePublisherAddUserIfNecessary@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAXPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1332772,"/size":300,"@id":"?ResetStructuredStateLocality@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1384768,"/size":32,"@id":"?SetOutputForNoDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1384848,"/size":32,"@id":"?SetOutputForNoDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAI0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1222632,"/size":60,"@id":"?_Tidy@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1555344,"/size":96,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDI0_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1555424,"/size":96,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDI0_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":859648,"/size":336,"@id":"AccessCheckAndAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1231184,"/size":96,"@id":"AddResourceAttributeAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1562656,"/size":64,"@id":"AddScopedPolicyIDAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1562736,"/size":64,"@id":"AddScopedPolicyIDAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1112320,"/size":48,"@id":"BasepValidateExtendedFlagsAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633888,"/size":18,"@id":"CoInternetFeatureValueInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633952,"/size":18,"@id":"CoInternetFeatureValueInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":735248,"/size":128,"@id":"CreateProcessAsUserW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1208544,"/size":28,"@id":"DefaultHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1641024,"/size":12,"@id":"FixupPnpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641088,"/size":12,"@id":"FixupPnpId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387808,"/size":732,"@id":"GetCurrentPackageInfo3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134544,"/size":320,"@id":"GetProcAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1320272,"/size":144,"@id":"GetStateContainerDepth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633008,"/size":19,"@id":"HlinkCreateFromMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633072,"/size":19,"@id":"HlinkCreateFromMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":947128,"/size":368,"@id":"KIsUnlockSettingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648736,"/size":32,"@id":"LocalFree$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648800,"/size":32,"@id":"LocalFree$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":966912,"/size":64,"@id":"MakeSelfRelativeSD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621092,"/size":52,"@id":"McGenEventRegister_EtwEventRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1054192,"/size":64,"@id":"PathIsURLA"}
@@ -28,8 +28,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1066656,"/size":192,"@id":"SHRegSetUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1034064,"/size":176,"@id":"SetThreadGroupAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1000784,"/size":64,"@id":"StrToIntExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1644080,"/size":31,"@id":"WdiCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644144,"/size":31,"@id":"WdiCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188848,"/size":224,"@id":"WriteStateContainerValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1241422,"/size":139,"@id":"__imp_load_CPSSPeekDwordSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1409360,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_78a108696515e53b0f2602c5c93a5ace> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1409440,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_78a108696515e53b0f2602c5c93a5ace> >::NotifyFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444184,"/size":44,"@id":"wil_details_FeatureDescriptors_SkipPadding"}
