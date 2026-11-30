@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":143284,"/size":152,"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243348,"/size":152,"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17180,"/size":220,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335212,"/size":137,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117904,"/size":548,"@id":"?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160368,"/size":116,"@id":"AppModelStateManagerCleanup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518432,"/size":352,"@id":"FindFirstChangeNotificationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322624,"/size":208,"@id":"GetPackageFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518112,"/size":96,"@id":"ObjectCloseAuditAlarmW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502288,"/size":80,"@id":"PathCanonicalizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851280,"/size":320,"@id":"PathCommonPrefixA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217280,"/size":384,"@id":"RegCloseKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539700,"/size":544,"@id":"WriteConsoleOutputInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529088,"/size":32,"@id":"ubrk_open"}
-{"/cfg_edges":[],"/instructions":[],"/rva":936752,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_ed1f4c892dd41f5484e429e3085cd1c8> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55984,"/size":137,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265632,"/size":548,"@id":"?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352304,"/size":116,"@id":"AppModelStateManagerCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522384,"/size":352,"@id":"FindFirstChangeNotificationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66096,"/size":208,"@id":"GetPackageFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522064,"/size":96,"@id":"ObjectCloseAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506736,"/size":80,"@id":"PathCanonicalizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849888,"/size":320,"@id":"PathCommonPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146288,"/size":384,"@id":"RegCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543364,"/size":544,"@id":"WriteConsoleOutputInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532752,"/size":32,"@id":"ubrk_open"}
+{"/cfg_edges":[],"/instructions":[],"/rva":935360,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_ed1f4c892dd41f5484e429e3085cd1c8> >::NotifyFailure"}
