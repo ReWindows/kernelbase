@@ -7,9 +7,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":435872,"/size":84,"@id":"PathGetDriveNumberA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":753104,"/size":25,"@id":"PsspDefaultProcessHeapFreeRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211952,"/size":144,"@id":"RaiseException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841888,"/size":33,"@id":"RegCreateKeyExA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841856,"/size":33,"@id":"RegCreateKeyExA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428400,"/size":80,"@id":"SleepConditionVariableSRW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334176,"/size":160,"@id":"StrStrNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844944,"/size":16,"@id":"_GetStdLocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844912,"/size":16,"@id":"_GetStdLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496800,"/size":28,"@id":"__report_rangecheckfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470720,"/size":80,"@id":"__wgetmainargs"}

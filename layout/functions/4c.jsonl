@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":696308,"/size":8208,"@id":"GetCharExpansion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":754640,"/size":168,"@id":"GetModuleBaseNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":833888,"/size":64,"@id":"HeapQueryInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500916,"/size":84,"@id":"IsQuirkGetData2WorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501000,"/size":88,"@id":"IsQuirkGetData2WorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291636,"/size":348,"@id":"MakeConstructedLocaleFromHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334672,"/size":96,"@id":"PathUnquoteSpacesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650240,"/size":64,"@id":"RtlpEdpEnabledStateChangedCallback"}

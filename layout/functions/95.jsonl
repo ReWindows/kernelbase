@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":445376,"/size":172,"@id":"SHRegCreateUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33104,"/size":68,"@id":"UnregisterStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502000,"/size":32,"@id":"__imp_load_QueryActCtxSettingsWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849248,"/size":30,"@id":"wnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849296,"/size":30,"@id":"wnsprintfW"}

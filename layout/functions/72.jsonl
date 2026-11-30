@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":51200,"/size":1104,"@id":"GetLongPathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507892,"/size":92,"@id":"IsCheckAppXPackageBreakawayPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447776,"/size":68,"@id":"PrefetchVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845872,"/size":22,"@id":"ShellEnableFriendlyUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845904,"/size":22,"@id":"ShellEnableFriendlyUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678112,"/size":720,"@id":"UrlFixupW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":841044,"/size":60,"@id":"Wow64pNtCreateKeyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":771500,"/size":45,"@id":"`anonymous namespace'::CleanupContextForChildProcess#1"}

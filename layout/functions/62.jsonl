@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":395920,"/size":224,"@id":"GetStartupInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189948,"/size":160,"@id":"InitExeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474960,"/size":432,"@id":"IsWellKnownSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513200,"/size":31,"@id":"LsFetchAppendToCurrentSubline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513152,"/size":31,"@id":"LsFetchAppendToCurrentSubline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306256,"/size":128,"@id":"MulDiv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":727412,"/size":446,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476368,"/size":52,"@id":"PathAddBackslashA"}

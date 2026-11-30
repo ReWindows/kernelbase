@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":425328,"/size":96,"@id":"AppPolicyGetThreadInitializationType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409712,"/size":288,"@id":"ConvertThreadToFiberEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406724,"/size":88,"@id":"DisablePredefinedHandleTableForIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501000,"/size":88,"@id":"IsQuirkIsEnabledForPackage3WorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500916,"/size":84,"@id":"IsQuirkIsEnabledForPackage3WorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431056,"/size":80,"@id":"PcwCreateQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132976,"/size":544,"@id":"RegEnumValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":849424,"/size":30,"@id":"SqmGetFlags"}

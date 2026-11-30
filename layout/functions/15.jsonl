@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":823024,"/size":112,"@id":"CreateAppContainerTokenForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317408,"/size":528,"@id":"CreateFileMappingNumaW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521736,"/size":119,"@id":"CreateProcessInternalA$fin$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512656,"/size":10,"@id":"DebugCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513392,"/size":10,"@id":"DebugCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458608,"/size":16,"@id":"DeleteBoundaryDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468288,"/size":432,"@id":"FormatMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455168,"/size":128,"@id":"GetLogicalProcessorInformation"}
@@ -16,9 +16,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":741120,"/size":48,"@id":"PathIsUNCA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323392,"/size":96,"@id":"RegCreateKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490656,"/size":228,"@id":"RegLoadKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848672,"/size":32,"@id":"SHAnsiToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848624,"/size":32,"@id":"SHAnsiToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671120,"/size":32,"@id":"SHRegDeleteEmptyUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17248,"/size":80,"@id":"SetRoamingLastObservedChangeTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514864,"/size":3,"@id":"ToplHeapIsEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514480,"/size":15,"@id":"UiaIAccessibleFromProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514800,"/size":3,"@id":"ToplHeapIsEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514416,"/size":15,"@id":"UiaIAccessibleFromProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852736,"/size":64,"@id":"WTSEnumerateSessionsExA"}
