@@ -1,0 +1,21 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1510216,"/size":76,"@id":"??0read_buffer@tson@@QEAA@PEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453032,"/size":615,"@id":"?EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844824,"/size":264,"@id":"?Get@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1275076,"/size":364,"@id":"?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638256,"/size":128,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1077696,"/size":48,"@id":"ConvertDefaultLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1076048,"/size":112,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1634400,"/size":7,"@id":"DsaDisableUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1126192,"/size":368,"@id":"EnumPageFilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936724,"/size":204,"@id":"GetClientTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":951664,"/size":304,"@id":"GetDateFormatEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1614848,"/size":464,"@id":"GetDiskSpaceInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746192,"/size":76,"@id":"GetUserDefaultUILanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1243716,"/size":205,"@id":"IsCreateDesktopAppXActivationInfoPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57168,"/size":368,"@id":"LoadStringBaseExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1658774,"/size":32,"@id":"LocalSize$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632432,"/size":19,"@id":"NetpManageMachineSecret2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059488,"/size":64,"@id":"TlsAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1130416,"/size":1552,"@id":"UnhandledExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1634272,"/size":7,"@id":"showInAddressBookArrayV1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1408224,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_e1a3e8daa6d6ed307549aecd7b7d7ee8> >::NotifyFailure"}

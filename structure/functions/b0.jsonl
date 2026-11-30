@@ -1,0 +1,24 @@
+{"@id":"<lambda_22a55fedbe684167380f5321c292047c>::<lambda_22a55fedbe684167380f5321c292047c>","symbol_ids":["<lambda_22a55fedbe684167380f5321c292047c>::<lambda_22a55fedbe684167380f5321c292047c>","??0<lambda_61d68d5dd73aab65049d30531303fd56>@@QEAA@AEAPEBG@Z"]}
+{"@id":"??_GTransientContext@PackageDependency@ARI@@QEAAPEAXI@Z","symbol_ids":["??_GTransientContext@PackageDependency@ARI@@QEAAPEAXI@Z"]}
+{"@id":"?ContextToObject@Activation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","symbol_ids":["?ContextToObject@Activation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"]}
+{"@id":"?GetLocationInfo@PackagedCreateProcess@@CAJPEBGPEAU_FILE_ID_INFO@@AEA_N@Z","symbol_ids":["?GetLocationInfo@PackagedCreateProcess@@CAJPEBGPEAU_FILE_ID_INFO@@AEA_N@Z"]}
+{"@id":"?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z","symbol_ids":["?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z"]}
+{"@id":"?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z","symbol_ids":["?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"]}
+{"@id":"?reserve@?$vector_nothrow@I@fc@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@I@fc@@QEAA_N_K@Z"]}
+{"@id":"AccessCheck","symbol_ids":["AccessCheck"]}
+{"@id":"AcmEngineCreate","symbol_ids":["AcmEngineCreate","AcmEngineGenerateMigXml"]}
+{"@id":"BaseDllFreeResourceId","symbol_ids":["BaseDllFreeResourceId"]}
+{"@id":"CouldMultiUserAppsBehaviorBePossibleForPackage","symbol_ids":["CouldMultiUserAppsBehaviorBePossibleForPackage"]}
+{"@id":"CreateIoCompletionPort","symbol_ids":["CreateIoCompletionPort"]}
+{"@id":"DeleteTimerQueue","symbol_ids":["DeleteTimerQueue"]}
+{"@id":"GetEightBitStringToUnicodeSizeRoutine","symbol_ids":["GetEightBitStringToUnicodeSizeRoutine"]}
+{"@id":"GetSecurityDescriptorGroup","symbol_ids":["GetSecurityDescriptorGroup"]}
+{"@id":"NlsIsInteractiveUserProcess","symbol_ids":["NlsIsInteractiveUserProcess"]}
+{"@id":"PackageFamilyNameFromFullNameA","symbol_ids":["PackageFamilyNameFromFullNameA"]}
+{"@id":"ParseURLA","symbol_ids":["ParseURLA"]}
+{"@id":"PathSearchAndQualifyW","symbol_ids":["PathSearchAndQualifyW"]}
+{"@id":"RegDeleteKeyExW","symbol_ids":["RegDeleteKeyExW"]}
+{"@id":"RegQueryMultipleValuesW","symbol_ids":["RegQueryMultipleValuesW"]}
+{"@id":"SbGetProcessSwitchContext","symbol_ids":["SbGetProcessSwitchContext"]}
+{"@id":"SignalObjectAndWait$fin$0","symbol_ids":["SignalObjectAndWait$fin$0"]}
+{"@id":"`anonymous namespace'::FindFileHandle::Close","symbol_ids":["`anonymous namespace'::FindFileHandle::Close"]}

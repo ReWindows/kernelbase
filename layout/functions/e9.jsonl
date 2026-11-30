@@ -1,0 +1,27 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1120752,"/size":84,"@id":"??0ScopedDisableBrokering@FileAPIs@Win32@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1113272,"/size":84,"@id":"??1StateChangeNotification@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510448,"/size":284,"@id":"?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827736,"/size":504,"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1273552,"/size":1240,"@id":"?ReportFeatureToggleError@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GIPEBUWilFailureCodeLocation@@PEBUWilFailureReport@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1539192,"/size":728,"@id":"?Stop@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@QEAAX_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1558528,"/size":548,"@id":"?write_next_info@json_writer@details@fc_tson@@UEAAJPEBD0W4nvpd_flags@3@0G0G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347200,"/size":456,"@id":"BaseGetNamedObjectDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1606756,"/size":156,"@id":"BasepCpuSetMasksToGroupAffinities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536072,"/size":448,"@id":"BasepSetKernelIntegrityLabel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635312,"/size":13,"@id":"BuildUniqueLinkName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1626672,"/size":5,"@id":"CMP_WaitNoPendingInstallEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738368,"/size":640,"@id":"CreateEventExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1613232,"/size":104,"@id":"FindFirstChangeNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371536,"/size":80,"@id":"GetCurrentPackageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50816,"/size":272,"@id":"GetQueuedCompletionStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722640,"/size":32,"@id":"GetSystemTimeAsFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105388,"/size":212,"@id":"GetTransientLCID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483168,"/size":896,"@id":"GetVolumeInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":948944,"/size":80,"@id":"SwitchToFiber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586768,"/size":544,"@id":"WaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1200284,"/size":219,"@id":"_DeleteElement#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537736,"/size":904,"@id":"_RefreshCacheForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1244900,"/size":139,"@id":"__imp_load_BasepFreeActivationTokenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1239234,"/size":18,"@id":"__imp_load_ConvertSidToStringSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1247267,"/size":18,"@id":"__imp_load_SRDeletePackageDependency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1202832,"/size":12,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_6>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__clone"}

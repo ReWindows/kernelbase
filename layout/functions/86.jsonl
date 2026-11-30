@@ -1,0 +1,26 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1388904,"/size":120,"@id":"??$StringContains@PEBG@ReservedForLocalUse@@YA_NPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632544,"/size":16,"@id":"?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1402508,"/size":148,"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1554368,"/size":80,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1563488,"/size":32,"@id":"BadMemoryWnfCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1253280,"/size":48,"@id":"DsFreeNgcKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1302304,"/size":52,"@id":"Feature_1483149627__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1041316,"/size":204,"@id":"GetResourceDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484064,"/size":768,"@id":"GetVolumeInformationByHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1017216,"/size":160,"@id":"IsValidLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1056032,"/size":16,"@id":"LoadLibraryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318528,"/size":128,"@id":"PathCchRemoveBackslash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1264080,"/size":352,"@id":"PathCreateFromUrlA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1624336,"/size":48,"@id":"ProcessActionQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071664,"/size":144,"@id":"QueryStringValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1222256,"/size":16,"@id":"RegKrnGetHKEY_ClassesRootAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177904,"/size":416,"@id":"SHRegQueryUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768208,"/size":208,"@id":"SetCurrentConsoleFontEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811424,"/size":772,"@id":"SetThreadPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660416,"/size":12,"@id":"WerUnregisterFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648581,"/size":27,"@id":"WerpUnregisterFile$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1243376,"/size":32,"@id":"ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659261,"/size":24,"@id":"lstrcpynW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1646144,"/size":32,"@id":"lstrlenA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1630864,"/size":32,"@id":"udat_open"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1408080,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_120bcca6d141331816a2f921ec7885da> >::NotifyFailure"}

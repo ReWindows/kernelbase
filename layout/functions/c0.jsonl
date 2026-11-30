@@ -1,0 +1,20 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1510468,"/size":188,"@id":"??1TestReportingCache@details@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":949988,"/size":60,"@id":"?IsDosDrive@@YAHPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508992,"/size":683,"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1538712,"/size":272,"@id":"?StartActivity@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1222976,"/size":44,"@id":"?StartsWith@String@Common@@SAHPEBG_K01@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1540528,"/size":184,"@id":"?TsonToJson@details@fc@@YAXPEBDW4__FC_Report_Kind@@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828936,"/size":72,"@id":"?UnregisterTraceLoggingIfNeeded@AppContainerRegistration@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670132,"/size":180,"@id":"?WerpHeapCreate@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":777792,"/size":992,"@id":"BasepGetVolumeGUIDFromNTName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538640,"/size":1012,"@id":"BasepMoveFileDelayed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861872,"/size":64,"@id":"CallbackMayRunLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1628256,"/size":48,"@id":"CreateDUIWrapperFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849600,"/size":136,"@id":"CreateStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554112,"/size":224,"@id":"GetFileSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1051616,"/size":48,"@id":"HeapSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":933216,"/size":128,"@id":"OpenPredefinedKeyForSpecialAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1047760,"/size":180,"@id":"SetConsoleCtrlHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758000,"/size":256,"@id":"StrTrimW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665384,"/size":87,"@id":"WerpCurrentPeb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633600,"/size":11,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr"}

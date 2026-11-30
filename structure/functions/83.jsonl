@@ -1,0 +1,17 @@
+{"@id":"??3@YAXPEAX@Z","symbol_ids":["??3@YAXPEAX@Z"]}
+{"@id":"??_EFeatureTuningTelemetry@details@fc@@UEAAPEAXI@Z","symbol_ids":["??_EFeatureTuningTelemetry@details@fc@@UEAAPEAXI@Z","??_EFeatureTuningTelemetryCore@details@fc@@UEAAPEAXI@Z","??_ETestInProductionTelemetry@details@tip2@@UEAAPEAXI@Z","??_GFeatureTuningTelemetry@details@fc@@UEAAPEAXI@Z","??_GFeatureTuningTelemetryCore@details@fc@@UEAAPEAXI@Z","??_GTestInProductionTelemetry@details@tip2@@UEAAPEAXI@Z"]}
+{"@id":"?LookupMonikerFromSRCache@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupMonikerFromSRCache@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z"]}
+{"@id":"AssignProcessToJobList","symbol_ids":["AssignProcessToJobList"]}
+{"@id":"BaseDumpAppcompatCache","symbol_ids":["BaseDumpAppcompatCache"]}
+{"@id":"BasepSetProcessPriorities","symbol_ids":["BasepSetProcessPriorities"]}
+{"@id":"CharUpperBuffW","symbol_ids":["CharUpperBuffW"]}
+{"@id":"CoTaskMemFree","symbol_ids":["CoTaskMemFree"]}
+{"@id":"CreateDUIWrapper","symbol_ids":["CreateDUIWrapper","GetThemeHandle","HStrDup","HrSysAllocString"]}
+{"@id":"GetApplicationUserModelId","symbol_ids":["GetApplicationUserModelId"]}
+{"@id":"GetCurrencyFormatW","symbol_ids":["GetCurrencyFormatW"]}
+{"@id":"GetLengthSid","symbol_ids":["GetLengthSid"]}
+{"@id":"PcwSendStatelessNotification","symbol_ids":["PcwSendStatelessNotification"]}
+{"@id":"PcwSetQueryItemUserData","symbol_ids":["PcwSetQueryItemUserData"]}
+{"@id":"RpcServerUnsubscribeForNotification","symbol_ids":["RpcServerUnsubscribeForNotification"]}
+{"@id":"UnicodeOnlyLocalesAreUTF8","symbol_ids":["UnicodeOnlyLocalesAreUTF8"]}
+{"@id":"__imp_load_BaseRegDeleteKeyEx","symbol_ids":["__imp_load_BaseRegDeleteKeyEx"]}

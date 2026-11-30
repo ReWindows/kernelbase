@@ -1,0 +1,26 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1526196,"/size":312,"@id":"??$parse_string@G@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209760,"/size":1883,"@id":"?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEBU_GUID@@PEAX11KPEAKPEAPEAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138688,"/size":1072,"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842824,"/size":664,"@id":"?OpenByPackageSIDAsString@PackageFamilyIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1538228,"/size":208,"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@QEAAX_NW4Variant_FTOnLastProcessPromotion@@W4VariantReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1538668,"/size":44,"@id":"?SetEvent@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1368308,"/size":124,"@id":"?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":994640,"/size":48,"@id":"DestroyPrivateObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1634464,"/size":17,"@id":"DsLogEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1562560,"/size":48,"@id":"EnumResourceNamesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1165560,"/size":24,"@id":"Feature_Copy_Test_BlockCloningFallback_EnabledAndVariant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1139520,"/size":164,"@id":"FindNextStreamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312056,"/size":136,"@id":"GetCalendarNameForId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768000,"/size":112,"@id":"GetConsoleWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1003008,"/size":128,"@id":"GetIsEdpEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1077808,"/size":112,"@id":"IdnToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302800,"/size":296,"@id":"NlsConvertIntegerToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1381920,"/size":16,"@id":"ParseApplicationUserModelIdA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459616,"/size":832,"@id":"RegDeleteTreeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1419424,"/size":76,"@id":"SetIsSideloadingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860064,"/size":96,"@id":"VirtualQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1280096,"/size":48,"@id":"WilFailureWatcherSuspend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645520,"/size":48,"@id":"_guard_dispatch_icall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1630672,"/size":32,"@id":"ucal_getType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1375832,"/size":73,"@id":"wil::details::ScopeExitFn<<lambda_1354b4723f1a899e9ec23260eb7fa4dd> >::~ScopeExitFn<<lambda_1354b4723f1a899e9ec23260eb7fa4dd> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645136,"/size":72,"@id":"wil_details_RecordFeatureUsageCallbackUm"}

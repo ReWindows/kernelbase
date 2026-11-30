@@ -1,0 +1,29 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1498532,"/size":264,"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAK@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1211864,"/size":52,"@id":"??$_Copy_memmove_tail@PEAE@std@@YAPEAEQEBDQEAE_K2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1524904,"/size":172,"@id":"??$make_unique_ansistring_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@0@PEBD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1205040,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAU1@@Z$1?UnsubscribeProcessWideUsageFlush@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1338140,"/size":488,"@id":"?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":975228,"/size":48,"@id":"?AppXPreCreationExtension_Stop_@AppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847660,"/size":144,"@id":"?ContextToObject@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1357980,"/size":220,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_HardenSetPackageStatus@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1271200,"/size":124,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":944936,"/size":391,"@id":"?IsLockdownDeveloperModeEnabled@@YAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451024,"/size":1035,"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1278832,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_RTL_SRWLOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1647683,"/size":32,"@id":"EnumResourceNamesInternal$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1561680,"/size":64,"@id":"FindFirstFreeAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":962352,"/size":848,"@id":"FindNextVolumeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208864,"/size":288,"@id":"GetCurrentPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1076240,"/size":192,"@id":"GetCurrentPackageResourcesContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586528,"/size":208,"@id":"GetModuleFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793872,"/size":384,"@id":"GetSystemWow64Directory2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283712,"/size":144,"@id":"IsValidCalendarType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1628864,"/size":32,"@id":"MappingDoAction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414300,"/size":224,"@id":"NlsProcessInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317840,"/size":688,"@id":"PathCchSkipRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1052496,"/size":48,"@id":"SetTokenInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409316,"/size":40,"@id":"StateObjectListAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1643680,"/size":16,"@id":"WSCGetApplicationCategory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824456,"/size":59,"@id":"`anonymous namespace'::VerifyValidIoRingHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1637552,"/size":12,"@id":"ualstrcpynW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1375800,"/size":25,"@id":"wil::ScopeExit<<lambda_1354b4723f1a899e9ec23260eb7fa4dd> >"}

@@ -1,0 +1,24 @@
+{"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z","symbol_ids":["?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z"]}
+{"@id":"?EnumeratePackageAliases@@YAJ_NIIIPEAXAEAI2@Z","symbol_ids":["?EnumeratePackageAliases@@YAJ_NIIIPEAXAEAI2@Z"]}
+{"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z","symbol_ids":["?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"]}
+{"@id":"BaseFiberStart","symbol_ids":["BaseFiberStart"]}
+{"@id":"BuildSecurityDescriptorA","symbol_ids":["BuildSecurityDescriptorA","BuildSecurityDescriptorW","CheckForHiberboot","ControlTraceW","GetAuditedPermissionsFromAclA","GetAuditedPermissionsFromAclW","GetEffectiveRightsFromAclA","GetEffectiveRightsFromAclW","GetExplicitEntriesFromAclW","GetInheritanceSourceW","GetNamedSecurityInfoW","GetSecurityInfo","InitiateShutdownW","SetEntriesInAclA","SetEntriesInAclW","SetNamedSecurityInfoA","SetNamedSecurityInfoW","SetSecurityInfo","TreeResetNamedSecurityInfoW","TreeSetNamedSecurityInfoW"]}
+{"@id":"CLOSE_LOCAL_HANDLE_INTERNAL","symbol_ids":["CLOSE_LOCAL_HANDLE_INTERNAL"]}
+{"@id":"ChrCmpA_inline","symbol_ids":["ChrCmpA_inline"]}
+{"@id":"CompareStringEx","symbol_ids":["CompareStringEx","SortCompareString"]}
+{"@id":"CreateXpsRasterizationFactory","symbol_ids":["CreateXpsRasterizationFactory","GetBrowserElevationBrokerIEUserBrokerKnownObject","StiCreateInstanceW"]}
+{"@id":"DoFormatDuration","symbol_ids":["DoFormatDuration"]}
+{"@id":"EnterCriticalPolicySectionInternal","symbol_ids":["EnterCriticalPolicySectionInternal"]}
+{"@id":"FindFirstFileExW","symbol_ids":["FindFirstFileExW"]}
+{"@id":"GetColorDirectoryW","symbol_ids":["GetColorDirectoryW"]}
+{"@id":"GetTimeFormatW","symbol_ids":["GetTimeFormatW"]}
+{"@id":"ImpersonateLoggedOnUser","symbol_ids":["ImpersonateLoggedOnUser"]}
+{"@id":"IsCharUpperA","symbol_ids":["IsCharUpperA"]}
+{"@id":"IsIoRingOpSupported","symbol_ids":["IsIoRingOpSupported"]}
+{"@id":"IsValidCalendar","symbol_ids":["IsValidCalendar"]}
+{"@id":"MergeLNFixedVerInfo","symbol_ids":["MergeLNFixedVerInfo"]}
+{"@id":"PathCchCanonicalize","symbol_ids":["PathCchCanonicalize"]}
+{"@id":"UrlGetPartW","symbol_ids":["UrlGetPartW"]}
+{"@id":"ValStateReleaseValues","symbol_ids":["ValStateReleaseValues"]}
+{"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_5>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::operator()","symbol_ids":["wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_5>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::operator()"]}

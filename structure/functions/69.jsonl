@@ -1,0 +1,22 @@
+{"@id":"??$FormatArchitecture@GPEBG@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z","symbol_ids":["??$FormatArchitecture@GPEBG@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z","ReservedForLocalUse::FormatArchitecture<unsigned short,unsigned short const *>"]}
+{"@id":"??$_Insertion_sort_unchecked@PEAIU?$less@X@std@@@std@@YAPEAIQEAI0U?$less@X@0@@Z","symbol_ids":["??$_Insertion_sort_unchecked@PEAIU?$less@X@std@@@std@@YAPEAIQEAI0U?$less@X@0@@Z"]}
+{"@id":"??1?$_Alloc_construct_ptr@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@std@@QEAA@XZ","symbol_ids":["??1?$_Alloc_construct_ptr@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@std@@QEAA@XZ","??1?$_Alloc_construct_ptr@U?$allocator@V?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip2@@U?$allocator@VStoredTipReportingInfo@details@tip2@@@details_abi@3@@std@@@details_abi@tip2@@@std@@QEAA@XZ","??1_Reallocation_guard@?$vector@EU?$allocator@E@details_abi@tip2@@@std@@QEAA@XZ","??1_Reallocation_guard@?$vector@GU?$allocator@G@details_abi@tip2@@@std@@QEAA@XZ","??1_Reallocation_guard@?$vector@IU?$allocator@I@details_abi@tip2@@@std@@QEAA@XZ","??1_Reallocation_guard@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@QEAA@XZ","??1_Reallocation_guard@?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@QEAA@XZ","??1_Reallocation_guard@?$vector@UTestIdentifierAndProps@details@tip2@@U?$allocator@UTestIdentifierAndProps@details@tip2@@@details_abi@3@@std@@QEAA@XZ","??1_Simple_reallocation_guard@?$vector@EU?$allocator@E@details_abi@tip2@@@std@@QEAA@XZ","??1_Simple_reallocation_guard@?$vector@GU?$allocator@G@details_abi@tip2@@@std@@QEAA@XZ","??1_Simple_reallocation_guard@?$vector@IU?$allocator@I@details_abi@tip2@@@std@@QEAA@XZ"]}
+{"@id":"??1RegistryKey@Common@@QEAA@XZ","symbol_ids":["??1RegistryKey@Common@@QEAA@XZ"]}
+{"@id":"?AppendPathSegment@PathHelpers@Common@@SAJPEAVStringBuffer@2@PEBG@Z","symbol_ids":["?AppendPathSegment@PathHelpers@Common@@SAJPEAVStringBuffer@2@PEBG@Z"]}
+{"@id":"?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z","symbol_ids":["?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z"]}
+{"@id":"AppXLookupDisplayName","symbol_ids":["AppXLookupDisplayName"]}
+{"@id":"CveEventWrite","symbol_ids":["CveEventWrite"]}
+{"@id":"Feature_EnableRunningHostedAppsWithAEA__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_EnableRunningHostedAppsWithAEA__private_IsEnabledDeviceUsageNoInline"]}
+{"@id":"GetBestMatchPackageFullNameAndStatusFallbackForInboxPackageScenario","symbol_ids":["GetBestMatchPackageFullNameAndStatusFallbackForInboxPackageScenario"]}
+{"@id":"GetBrowserElevationBrokerData","symbol_ids":["GetBrowserElevationBrokerData","ORGetVersion"]}
+{"@id":"GetDiskSpaceInformationA","symbol_ids":["GetDiskSpaceInformationA"]}
+{"@id":"NormalizeWrapper","symbol_ids":["NormalizeWrapper"]}
+{"@id":"PathIsPrefixW","symbol_ids":["PathIsPrefixW"]}
+{"@id":"QueryRegDefaultSortingVersion","symbol_ids":["QueryRegDefaultSortingVersion"]}
+{"@id":"ReadProcessMemory","symbol_ids":["ReadProcessMemory"]}
+{"@id":"SetClientDynamicTimeZoneInformation","symbol_ids":["SetClientDynamicTimeZoneInformation"]}
+{"@id":"StrChrNW","symbol_ids":["StrChrNW"]}
+{"@id":"WaitForMultipleObjects","symbol_ids":["WaitForMultipleObjects"]}
+{"@id":"WaitForSingleObjectEx","symbol_ids":["WaitForSingleObjectEx"]}
+{"@id":"__imp_load_BaseCleanupAppcompatCacheSupportWorker","symbol_ids":["__imp_load_BaseCleanupAppcompatCacheSupportWorker"]}
+{"@id":"__imp_load_DeactivateActCtxWorker","symbol_ids":["__imp_load_DeactivateActCtxWorker"]}

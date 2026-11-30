@@ -1,0 +1,17 @@
+{"@id":"?Append@Key_NoThrow@Cache@StateRepository@@QEAAJG@Z","symbol_ids":["?Append@Key_NoThrow@Cache@StateRepository@@QEAAJG@Z","StateRepository::Cache::Key_NoThrow::Append"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UseAEAForUnsupportedPackagedCreateProcessScenario@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UseAEAForUnsupportedPackagedCreateProcessScenario@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z"]}
+{"@id":"?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z","symbol_ids":["?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z"]}
+{"@id":"?WriteBool@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_N@Z","symbol_ids":["?WriteBool@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_N@Z"]}
+{"@id":"?unsubscribe@?$config_api@Vregistry_store@fc@@@fc@@QEAAXPEAU__FC_CONFIGCHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?unsubscribe@?$config_api@Vregistry_store@fc@@@fc@@QEAAXPEAU__FC_CONFIGCHANGE_SUBSCRIPTION__@@@Z"]}
+{"@id":"AddPackageDependency","symbol_ids":["AddPackageDependency"]}
+{"@id":"ConsoleLaunchServerProcess","symbol_ids":["ConsoleLaunchServerProcess"]}
+{"@id":"CreateSortVersionDllTableEntry","symbol_ids":["CreateSortVersionDllTableEntry"]}
+{"@id":"GetSecurityDescriptorRMControl","symbol_ids":["GetSecurityDescriptorRMControl"]}
+{"@id":"ObjectPrivilegeAuditAlarmW","symbol_ids":["ObjectPrivilegeAuditAlarmW"]}
+{"@id":"QueryIdleProcessorCycleTimeEx","symbol_ids":["QueryIdleProcessorCycleTimeEx"]}
+{"@id":"ReadConsoleInternal","symbol_ids":["ReadConsoleInternal"]}
+{"@id":"SetConsoleMode","symbol_ids":["SetConsoleMode"]}
+{"@id":"SetConsoleTitleInternal","symbol_ids":["SetConsoleTitleInternal"]}
+{"@id":"__imp_load_BrokeredCreateFile2","symbol_ids":["__imp_load_BrokeredCreateFile2"]}
+{"@id":"__imp_load_DsUnBindWWorker","symbol_ids":["__imp_load_DsUnBindWWorker"]}

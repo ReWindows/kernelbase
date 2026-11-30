@@ -1,0 +1,18 @@
+{"@id":"?AppendString@StringBuilder@Common@@QEAAJPEBG@Z","symbol_ids":["?AppendString@StringBuilder@Common@@QEAAJPEBG@Z"]}
+{"@id":"?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"]}
+{"@id":"?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1W4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1W4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TrackOtrRegistrationStatusInPackageFamilyList@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TrackOtrRegistrationStatusInPackageFamilyList@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?erase@?$vector_nothrow@I@fc@@QEAAXPEAI@Z","symbol_ids":["?erase@?$vector_nothrow@I@fc@@QEAAXPEAI@Z"]}
+{"@id":"AddDllDirectory","symbol_ids":["AddDllDirectory"]}
+{"@id":"CharPrevA","symbol_ids":["CharPrevA"]}
+{"@id":"EnumResourceTypesInternal$filt$1","symbol_ids":["EnumResourceTypesInternal$filt$1"]}
+{"@id":"GetDynamicTimeZoneInformationRaw","symbol_ids":["GetDynamicTimeZoneInformationRaw"]}
+{"@id":"GlobalHandle$fin$1","symbol_ids":["GlobalHandle$fin$1"]}
+{"@id":"NdrMesProcEncodeDecode3","symbol_ids":["NdrMesProcEncodeDecode3"]}
+{"@id":"PackageNameAndPublisherIdFromFamilyName","symbol_ids":["PackageNameAndPublisherIdFromFamilyName"]}
+{"@id":"PropVariantGetFileTimeElem","symbol_ids":["PropVariantGetFileTimeElem","PropVariantToFileTime","VariantToFileTime"]}
+{"@id":"RtlAreLongPathsEnabled","symbol_ids":["RtlAreLongPathsEnabled"]}
+{"@id":"SHRegGetUSValueA","symbol_ids":["SHRegGetUSValueA"]}
+{"@id":"SetLocaleInfoW","symbol_ids":["SetLocaleInfoW"]}
+{"@id":"WerpCheckOkToRegister","symbol_ids":["WerpCheckOkToRegister"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0b2c40933f802670b5633eb19ad28cc9> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_0b2c40933f802670b5633eb19ad28cc9> >::NotifyFailure"]}

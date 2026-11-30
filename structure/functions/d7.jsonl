@@ -1,0 +1,15 @@
+{"@id":"??_GStateContainer@@QEAAPEAXI@Z","symbol_ids":["??_GStateContainer@@QEAAPEAXI@Z"]}
+{"@id":"?CreateCacheMapIfNeeded@Common@@YAJXZ","symbol_ids":["?CreateCacheMapIfNeeded@Common@@YAJXZ"]}
+{"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z","symbol_ids":["?ReleaseMutex@details@wil@@YAXPEAX@Z"]}
+{"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z","symbol_ids":["?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z"]}
+{"@id":"?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FTConfigurationAllowed@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FTConfigurationAllowed@@@details@wil@@QEAA_NXZ"]}
+{"@id":"BasepTpIoCallback","symbol_ids":["BasepTpIoCallback"]}
+{"@id":"CreateThreadpoolCleanupGroup","symbol_ids":["CreateThreadpoolCleanupGroup"]}
+{"@id":"DeepCopyString","symbol_ids":["DeepCopyString"]}
+{"@id":"EnumTableGetRootState","symbol_ids":["EnumTableGetRootState"]}
+{"@id":"GetConstructedLanguageName","symbol_ids":["GetConstructedLanguageName"]}
+{"@id":"InitializeCriticalSectionAndSpinCount","symbol_ids":["InitializeCriticalSectionAndSpinCount"]}
+{"@id":"TdhGetProperty","symbol_ids":["TdhGetProperty"]}
+{"@id":"VariantToString","symbol_ids":["VariantToString"]}
+{"@id":"wil_StagingConfig_LogStagedFeatureUsage","symbol_ids":["wil_StagingConfig_LogStagedFeatureUsage"]}

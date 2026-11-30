@@ -1,0 +1,24 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1450132,"/size":264,"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209552,"/size":208,"@id":"?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490644,"/size":664,"@id":"?EnumeratePackageAliases@@YAJ_NIIIPEAXAEAI2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":985520,"/size":272,"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1083856,"/size":80,"@id":"BaseFiberStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1624528,"/size":32,"@id":"BuildSecurityDescriptorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391840,"/size":628,"@id":"CLOSE_LOCAL_HANDLE_INTERNAL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163404,"/size":68,"@id":"ChrCmpA_inline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29568,"/size":464,"@id":"CompareStringEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631488,"/size":19,"@id":"CreateXpsRasterizationFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299024,"/size":804,"@id":"DoFormatDuration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1104272,"/size":64,"@id":"EnterCriticalPolicySectionInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562608,"/size":64,"@id":"FindFirstFileExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633184,"/size":36,"@id":"GetColorDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":978784,"/size":240,"@id":"GetTimeFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930960,"/size":416,"@id":"ImpersonateLoggedOnUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1255008,"/size":124,"@id":"IsCharUpperA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1285376,"/size":64,"@id":"IsIoRingOpSupported"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296952,"/size":36,"@id":"IsValidCalendar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":986600,"/size":232,"@id":"MergeLNFixedVerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1056496,"/size":16,"@id":"PathCchCanonicalize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110016,"/size":780,"@id":"UrlGetPartW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472064,"/size":124,"@id":"ValStateReleaseValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1534384,"/size":90,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_5>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::operator()"}

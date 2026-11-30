@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1175792,"/size":184,"@id":"??$_Med3_unchecked@PEAUAggregateReport@tip2@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@tip2@@00U?$less@X@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516488,"/size":40,"@id":"??_GCryptoProvider@Common@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1189728,"/size":36,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1400200,"/size":64,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1276864,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1540760,"/size":276,"@id":"?WriteBool@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1364980,"/size":48,"@id":"?close@?$test_data_control@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832540,"/size":92,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_RTL_SRWLOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1108320,"/size":64,"@id":"AddMandatoryAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816048,"/size":384,"@id":"CreateWaitableTimerExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1608068,"/size":52,"@id":"Feature_AllowDisableProcessTreeBreakawayFlagForWin32alacarte__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1608120,"/size":20,"@id":"Feature_AllowDisableProcessTreeBreakawayFlagForWin32alacarte__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968720,"/size":48,"@id":"GetSecurityDescriptorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1642752,"/size":32,"@id":"InstallPrinterDriverFromPackageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1016220,"/size":728,"@id":"ReadSettingsCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614336,"/size":768,"@id":"TzSpecificLocalTimeToSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1534352,"/size":15,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::operator()"}

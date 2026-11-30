@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":852072,"/size":172,"@id":"<lambda_7eab7f6f13b6e1a981e66b8bcbaa336f>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645728,"/size":44,"@id":"??0?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220896,"/size":112,"@id":"??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036432,"/size":64,"@id":"?Verify@_GLOBALIZATION@DependencyMiniRepository@ARI@@QEBAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472188,"/size":100,"@id":"CombineKeyInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417656,"/size":512,"@id":"ConsoleAttachOrAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815808,"/size":208,"@id":"GlobalHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1625200,"/size":53,"@id":"LookupAccountSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593280,"/size":256,"@id":"PerfDecrementULongCounterValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936928,"/size":72,"@id":"PrivilegeCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":961376,"/size":76,"@id":"SetThreadPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928560,"/size":80,"@id":"StrCSpnW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033616,"/size":112,"@id":"StrRChrIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1233609,"/size":18,"@id":"__imp_load_BaseRegFlushKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1234187,"/size":18,"@id":"__imp_load_RemoteRegQueryMultipleValuesWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1249320,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1242000,"/size":32,"@id":"api_ms_win_core_bicltapi_l1_1_0_BiActivateWorkItem"}

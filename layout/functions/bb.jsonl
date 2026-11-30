@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1189592,"/size":136,"@id":"??$ReportFailure_HrMsg@$02@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1053600,"/size":48,"@id":"??_E?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip2@@U?$allocator@VStoredTipReportingInfo@details@tip2@@@details_abi@3@@std@@EEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1626864,"/size":32,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658912,"/size":152,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1138980,"/size":60,"@id":"?Release@StateLock@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1275800,"/size":160,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_EnableResultOriginateHandlingForKernelBase@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036368,"/size":64,"@id":"CancelIoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1656086,"/size":185,"@id":"CopyNameGraftNow$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1114240,"/size":340,"@id":"GetEnvironmentStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641200,"/size":32,"@id":"GetGroupPolicyColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617504,"/size":1504,"@id":"GetLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1261072,"/size":176,"@id":"MoveFileFromAppW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297088,"/size":468,"@id":"NlsDispatchAnsiEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1088224,"/size":204,"@id":"PopIoRingCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":947652,"/size":380,"@id":"QueryAppMemoryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1121040,"/size":112,"@id":"QuirkIsEnabledForPackage2"}
