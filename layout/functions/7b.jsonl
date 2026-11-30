@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":663744,"/size":64,"@id":"FreeGPOListInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162016,"/size":144,"@id":"GetStateFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664544,"/size":80,"@id":"IsSyncForegroundPolicyRefresh"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439216,"/size":8,"@id":"MapGenericMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439248,"/size":8,"@id":"MapGenericMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":927344,"/size":48,"@id":"MapUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":952776,"/size":168,"@id":"StringCbCopyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":982272,"/size":19,"@id":"TdhGetPropertySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484096,"/size":304,"@id":"WerpGetRecoveryRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475760,"/size":5,"@id":"htonl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484128,"/size":304,"@id":"WerpGetRecoveryRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475792,"/size":5,"@id":"htonl"}

@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":309108,"/size":220,"@id":"BasepCopyFileCallbackOld"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340592,"/size":352,"@id":"FindModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":978400,"/size":20,"@id":"GdiplusStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475136,"/size":9,"@id":"GetLunarDateOfCalendar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475168,"/size":9,"@id":"GetLunarDateOfCalendar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382784,"/size":208,"@id":"GetVersionExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508536,"/size":78,"@id":"IsSetSecurityInfoPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487732,"/size":56,"@id":"PerfpFindCounter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507478,"/size":12,"@id":"__imp_load_LeaveCriticalPolicySectionInternalWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505055,"/size":12,"@id":"__imp_load_PerfRegSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472976,"/size":16,"@id":"eglGetError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508568,"/size":78,"@id":"IsSetSecurityInfoPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487764,"/size":56,"@id":"PerfpFindCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507510,"/size":12,"@id":"__imp_load_LeaveCriticalPolicySectionInternalWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505087,"/size":12,"@id":"__imp_load_PerfRegSetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473008,"/size":16,"@id":"eglGetError"}

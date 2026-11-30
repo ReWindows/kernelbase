@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":392752,"/size":240,"@id":"CharUpperBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683648,"/size":3712,"@id":"CreateDirectoryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345440,"/size":320,"@id":"CreateEventW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520131,"/size":32,"@id":"FindResourceExW$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520163,"/size":32,"@id":"FindResourceExW$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769232,"/size":8,"@id":"GetConsoleAliasesLengthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360216,"/size":180,"@id":"LocalBaseRegSetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":941296,"/size":208,"@id":"PurgeComm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":793968,"/size":192,"@id":"RegSetKeyValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":760368,"/size":108,"@id":"UTFCPInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519472,"/size":16,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519504,"/size":16,"@id":"_guard_dispatch_icall_nop"}

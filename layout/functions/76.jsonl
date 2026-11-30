@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":195968,"/size":544,"@id":"RegEnumKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231936,"/size":188,"@id":"SHRegOpenUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24416,"/size":16,"@id":"UrlIsNoHistoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462272,"/size":144,"@id":"VirtualFreeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475488,"/size":16,"@id":"sqlite3_column_double"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462304,"/size":144,"@id":"VirtualFreeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475520,"/size":16,"@id":"sqlite3_column_double"}

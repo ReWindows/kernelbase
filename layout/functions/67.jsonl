@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":117008,"/size":176,"@id":"PathFindFileNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186208,"/size":96,"@id":"RegCreateKeyExW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":941520,"/size":240,"@id":"SetCommConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523073,"/size":22,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523105,"/size":22,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}

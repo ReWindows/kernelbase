@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":140188,"/size":220,"@id":"?GetSystemStorageId@TrustLabelAceHelpers@@CAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226828,"/size":351,"@id":"?PathAllocCombine@@YAJPEBG0W4PATHCCH_OPTIONS@@PEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":816040,"/size":228,"@id":"?SetStateVersion@StateSpace@@QEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490708,"/size":132,"@id":"?WerpReadPebFromProcess@@YAJPEAX0KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509792,"/size":16,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserMarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490740,"/size":132,"@id":"?WerpReadPebFromProcess@@YAJPEAX0KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509824,"/size":16,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserMarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":917744,"/size":368,"@id":"AccessCheckByTypeResultListAndAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208660,"/size":684,"@id":"BaseRegGetKeySemantics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437152,"/size":112,"@id":"CreateStateAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437184,"/size":112,"@id":"CreateStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":711584,"/size":152,"@id":"FindNLSString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":774304,"/size":96,"@id":"GetConsoleSelectionInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690336,"/size":64,"@id":"IsCharBlankW"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":945428,"/size":76,"@id":"RtlSetClientDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729180,"/size":136,"@id":"RtlStringCbCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104048,"/size":112,"@id":"StrChrIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981776,"/size":26,"@id":"StrToInt64ExW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981792,"/size":26,"@id":"StrToInt64ExW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30848,"/size":120,"@id":"StringCbPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398208,"/size":32,"@id":"UnmapViewOfFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509488,"/size":32,"@id":"api_ms_win_appmodel_state_l1_1_0_AcquireStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509520,"/size":32,"@id":"api_ms_win_appmodel_state_l1_1_0_AcquireStateLock"}

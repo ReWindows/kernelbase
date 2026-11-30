@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":816704,"/size":336,"@id":"?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183592,"/size":607,"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520031,"/size":32,"@id":"EnumResourceNamesInternal$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520063,"/size":32,"@id":"EnumResourceNamesInternal$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":919584,"/size":48,"@id":"FindFirstFreeAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424720,"/size":784,"@id":"FindNextVolumeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424752,"/size":784,"@id":"FindNextVolumeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154560,"/size":272,"@id":"GetCurrentPackageFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153024,"/size":160,"@id":"GetCurrentPackageResourcesContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346048,"/size":192,"@id":"GetModuleFileNameW"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":977664,"/size":25,"@id":"MappingDoAction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38404,"/size":188,"@id":"NlsProcessInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231232,"/size":176,"@id":"PathCchSkipRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460848,"/size":48,"@id":"SetTokenInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460880,"/size":48,"@id":"SetTokenInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373580,"/size":32,"@id":"StateObjectListAdd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475696,"/size":15,"@id":"WSCGetApplicationCategory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981936,"/size":11,"@id":"ualstrcpynW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475728,"/size":15,"@id":"WSCGetApplicationCategory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":980992,"/size":11,"@id":"ualstrcpynW"}

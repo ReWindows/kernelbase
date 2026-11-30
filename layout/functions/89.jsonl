@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":690592,"/size":80,"@id":"IsCharSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207104,"/size":448,"@id":"LoadLibraryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203568,"/size":496,"@id":"LocalBaseRegEnumKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473648,"/size":7,"@id":"MSOOBE_DisplayUI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462176,"/size":96,"@id":"QuirkIsEnabledForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473680,"/size":7,"@id":"MSOOBE_DisplayUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462208,"/size":96,"@id":"QuirkIsEnabledForPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":983920,"/size":20,"@id":"WerUICreate"}

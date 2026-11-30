@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":808880,"/size":180,"@id":"?GetPackageFamilyName@Logging@@CA?BJIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514236,"/size":232,"@id":"?ReportRegReadErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514268,"/size":232,"@id":"?ReportRegReadErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":782848,"/size":136,"@id":"?StringCchCatA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":930576,"/size":32,"@id":"BasepOemStringToUnicodeSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471232,"/size":688,"@id":"CreateWellKnownSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471264,"/size":688,"@id":"CreateWellKnownSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126624,"/size":248,"@id":"GetCPInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429696,"/size":140,"@id":"GetModuleHandleExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429728,"/size":140,"@id":"GetModuleHandleExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":930720,"/size":16,"@id":"GetUnicodeStringToEightBitSizeRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":758920,"/size":72,"@id":"IndexEras"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227760,"/size":460,"@id":"LocalAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526053,"/size":32,"@id":"LocalLock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526085,"/size":32,"@id":"LocalLock$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205808,"/size":224,"@id":"LocalOpenLocalMachine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":941056,"/size":240,"@id":"OpenCommPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":949920,"/size":128,"@id":"OpenFileMappingFromApp"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":920224,"/size":48,"@id":"SetAclInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409472,"/size":64,"@id":"StrCmpNIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231584,"/size":96,"@id":"StrDupW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438224,"/size":592,"@id":"WaitNamedPipeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438256,"/size":592,"@id":"WaitNamedPipeW"}

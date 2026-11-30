@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":671132,"/size":52,"@id":"BasepChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":958000,"/size":791,"@id":"FindFirstStreamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773856,"/size":96,"@id":"GetConsoleDisplayMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437408,"/size":400,"@id":"SetFileAttributesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483584,"/size":60,"@id":"UnsubscribeStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437440,"/size":400,"@id":"SetFileAttributesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483616,"/size":60,"@id":"UnsubscribeStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850016,"/size":64,"@id":"UpdatePackageStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850288,"/size":64,"@id":"UpdatePackageStatusForUserSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474384,"/size":15,"@id":"UuidCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474416,"/size":15,"@id":"UuidCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":776576,"/size":40,"@id":"WriteConsoleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507791,"/size":12,"@id":"__imp_load_DsGetDomainControllerInfoWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507823,"/size":12,"@id":"__imp_load_DsGetDomainControllerInfoWWorker"}
