@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":845856,"/size":36,"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731416,"/size":200,"@id":"?StringIsGUIDWorker@@YA_NPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":931552,"/size":15,"@id":"CoInternetGetSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845872,"/size":36,"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731432,"/size":200,"@id":"?StringIsGUIDWorker@@YA_NPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931424,"/size":15,"@id":"CoInternetGetSession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506016,"/size":192,"@id":"InitializeContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492000,"/size":304,"@id":"LocalOpenCurrentUserLocalSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416496,"/size":192,"@id":"SetEnvironmentVariableA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508156,"/size":196,"@id":"SortGetHashCode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789084,"/size":296,"@id":"WriteErasETW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547250,"/size":12,"@id":"__imp_load_BaseFlushAppcompatCacheWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563957,"/size":29,"@id":"_onexit$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789100,"/size":296,"@id":"WriteErasETW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547266,"/size":12,"@id":"__imp_load_BaseFlushAppcompatCacheWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563973,"/size":29,"@id":"_onexit$fin$0"}

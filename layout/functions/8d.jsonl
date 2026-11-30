@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":510516,"/size":24,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377040,"/size":160,"@id":"GetFirstAndLastEntryValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274368,"/size":160,"@id":"GetPackageFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":861936,"/size":48,"@id":"StmAlignSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861952,"/size":48,"@id":"StmAlignSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66832,"/size":400,"@id":"WerpRegisterRuntimeExceptionModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553463,"/size":12,"@id":"__imp_load_TermsrvDeleteValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553479,"/size":12,"@id":"__imp_load_TermsrvDeleteValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174896,"/size":656,"@id":"lstrcmpW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419184,"/size":68,"@id":"wil_details_FeaturePropertyCache_ReportUsageToService"}
