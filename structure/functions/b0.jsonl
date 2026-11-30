@@ -22,5 +22,4 @@
 {"@id":"RegQueryMultipleValuesW","symbol_ids":["RegQueryMultipleValuesW"]}
 {"@id":"SbGetProcessSwitchContext","symbol_ids":["SbGetProcessSwitchContext"]}
 {"@id":"SignalObjectAndWait$fin$0","symbol_ids":["SignalObjectAndWait$fin$0"]}
-{"@id":"__imp_load_GetExtendedAttributeAUMIDForAutoIdentity","symbol_ids":["__imp_load_GetExtendedAttributeAUMIDForAutoIdentity"]}
 {"@id":"`anonymous namespace'::FindFileHandle::Close","symbol_ids":["`anonymous namespace'::FindFileHandle::Close"]}

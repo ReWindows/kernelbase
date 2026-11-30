@@ -18,6 +18,7 @@
 {"@id":"GetVersion_Current","symbol_ids":["GetVersion_Current"]}
 {"@id":"OpenRegistryInternationalKey","symbol_ids":["OpenRegistryInternationalKey"]}
 {"@id":"ParseApplicationUserModelId","symbol_ids":["ParseApplicationUserModelId"]}
+{"@id":"ParseAutoSparseEAData","symbol_ids":["ParseAutoSparseEAData"]}
 {"@id":"RasIsTrustedCustomDll","symbol_ids":["RasIsTrustedCustomDll"]}
 {"@id":"ResolveLocaleName","symbol_ids":["ResolveLocaleName"]}
 {"@id":"ToplGraphFindEdgesForMST","symbol_ids":["ToplGraphFindEdgesForMST"]}
