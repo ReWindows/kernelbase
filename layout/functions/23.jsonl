@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":208056,"/size":40,"@id":"?Free@GlobalHeap@Common@@SAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208040,"/size":40,"@id":"?Free@GlobalHeap@Common@@SAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24896,"/size":48,"@id":"GetIntegratedDisplaySizeWNFCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767216,"/size":416,"@id":"OfferVirtualMemoryInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695776,"/size":80,"@id":"SetConsoleCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767184,"/size":416,"@id":"OfferVirtualMemoryInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695744,"/size":80,"@id":"SetConsoleCursorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21760,"/size":68,"@id":"UnregisterStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605480,"/size":124,"@id":"VerpCheckBlock16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694736,"/size":48,"@id":"WriteConsoleOutputA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493616,"/size":32,"@id":"__imp_load_BaseCheckElevation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698288,"/size":40,"@id":"hwprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605432,"/size":124,"@id":"VerpCheckBlock16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694704,"/size":48,"@id":"WriteConsoleOutputA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493568,"/size":32,"@id":"__imp_load_BaseCheckElevation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698256,"/size":40,"@id":"hwprintf"}

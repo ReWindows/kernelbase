@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":85288,"/size":260,"@id":"?EscapeSegments@@YAJPEAGKKPEAU_UrlParts@@PEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22852,"/size":124,"@id":"?Register@StateLock@@SAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449416,"/size":152,"@id":"?SHUrlApplyScheme@@YAJPEBGPEAVShStrW@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449400,"/size":152,"@id":"?SHUrlApplyScheme@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32608,"/size":2040,"@id":"BasepCreateLowBoxObjectDirectories"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55932,"/size":36,"@id":"GetStringFromArrayInPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130288,"/size":112,"@id":"OpenProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449568,"/size":48,"@id":"QueryProtectedPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215744,"/size":752,"@id":"RegGetKeySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359968,"/size":48,"@id":"ReleaseSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348864,"/size":16,"@id":"UnmapViewOfFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484864,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_file_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449552,"/size":48,"@id":"QueryProtectedPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215728,"/size":752,"@id":"RegGetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359984,"/size":48,"@id":"ReleaseSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348880,"/size":16,"@id":"UnmapViewOfFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484816,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_file_l1_1_0_dll"}

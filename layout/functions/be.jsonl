@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":74924,"/size":464,"@id":"?FeedHttpServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743460,"/size":264,"@id":"?Visit@DirectoryTreeWalker@Common@@AEAAJ_KPEAGPEBU_WIN32_FIND_DATAW@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491104,"/size":16,"@id":"?api_ms_win_core_winrt_errorprivate_l1_1_0_RoFailFastWithErrorContextInternal2@@YAXJKQEAPEAU_STOWED_EXCEPTION_INFORMATION_V2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772880,"/size":96,"@id":"ContinueDebugEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743428,"/size":264,"@id":"?Visit@DirectoryTreeWalker@Common@@AEAAJ_KPEAGPEBU_WIN32_FIND_DATAW@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491856,"/size":16,"@id":"?api_ms_win_core_winrt_errorprivate_l1_1_0_RoFailFastWithErrorContextInternal2@@YAXJKQEAPEAU_STOWED_EXCEPTION_INFORMATION_V2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772848,"/size":96,"@id":"ContinueDebugEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44880,"/size":1148,"@id":"GetShortPathNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372336,"/size":112,"@id":"GetSystemWow64DirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176640,"/size":400,"@id":"PsmGetKeyFromToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372352,"/size":112,"@id":"GetSystemWow64DirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176624,"/size":400,"@id":"PsmGetKeyFromToken"}

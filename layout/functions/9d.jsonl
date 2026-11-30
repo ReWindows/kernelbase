@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":250332,"/size":80,"@id":"??_GStateAtom@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251368,"/size":140,"@id":"?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244148,"/size":244,"@id":"?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJ_KPEBG1PEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250316,"/size":80,"@id":"??_GStateAtom@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251352,"/size":140,"@id":"?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244132,"/size":244,"@id":"?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJ_KPEBG1PEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61032,"/size":88,"@id":"?OpenIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323008,"/size":248,"@id":"BaseRegGetUserPrefixLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267248,"/size":304,"@id":"CopyFile2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775504,"/size":224,"@id":"GetCommMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722656,"/size":336,"@id":"PsmEqualPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323024,"/size":248,"@id":"BaseRegGetUserPrefixLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267264,"/size":304,"@id":"CopyFile2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775472,"/size":224,"@id":"GetCommMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722624,"/size":336,"@id":"PsmEqualPackage"}

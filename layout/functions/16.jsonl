@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7864,"/size":136,"@id":"?EtwLogEvent@Internal@ARI@@YAXAEBU_EVENT_DESCRIPTOR@@KPEAU_EVENT_DATA_DESCRIPTOR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12608,"/size":136,"@id":"AppContainerLookupDisplayNameMrtReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130400,"/size":288,"@id":"BasepAdjustObjectAttributesForPrivateNamespace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441296,"/size":48,"@id":"CreateTimerQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335132,"/size":436,"@id":"EnumProcessModulesInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313568,"/size":52,"@id":"EnumStateDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441280,"/size":48,"@id":"CreateTimerQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335148,"/size":436,"@id":"EnumProcessModulesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313584,"/size":52,"@id":"EnumStateDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106752,"/size":528,"@id":"GetSortNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316512,"/size":48,"@id":"RegKrnGetClassesEnumTableAddressInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631488,"/size":180,"@id":"SHRegGetBoolUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316528,"/size":48,"@id":"RegKrnGetClassesEnumTableAddressInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631440,"/size":180,"@id":"SHRegGetBoolUSValueA"}

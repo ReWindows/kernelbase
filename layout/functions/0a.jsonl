@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":815968,"/size":48,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178464,"/size":136,"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822144,"/size":6,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178448,"/size":136,"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15996,"/size":108,"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288956,"/size":84,"@id":"BasepQueryDeviceCharacteristics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288972,"/size":84,"@id":"BasepQueryDeviceCharacteristics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142096,"/size":64,"@id":"GetKernelObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88944,"/size":64,"@id":"PathIsURLW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478576,"/size":124,"@id":"RegDeleteKeyExInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773644,"/size":132,"@id":"SaveThreadHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756164,"/size":220,"@id":"Template_qjzqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491888,"/size":32,"@id":"api_ms_win_core_slapi_l1_1_0_SLQueryLicenseValueFromApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478528,"/size":124,"@id":"RegDeleteKeyExInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773612,"/size":132,"@id":"SaveThreadHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756132,"/size":220,"@id":"Template_qjzqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491696,"/size":32,"@id":"api_ms_win_core_slapi_l1_1_0_SLQueryLicenseValueFromApp"}
