@@ -6,7 +6,6 @@
 {"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z","symbol_ids":["?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z","wil::GetFailureLogString"]}
 {"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z","symbol_ids":["?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"]}
 {"@id":"BaseRegQueryMultipleValues2Old","symbol_ids":["BaseRegQueryMultipleValues2Old"]}
-{"@id":"Feature_NoTransientLocales__private_IsEnabledDeviceUsage","symbol_ids":["Feature_NoTransientLocales__private_IsEnabledDeviceUsage"]}
 {"@id":"GetCommConfig","symbol_ids":["GetCommConfig"]}
 {"@id":"GetPackageApplicationProperty","symbol_ids":["GetPackageApplicationProperty"]}
 {"@id":"GetQueuedCompletionStatusEx$fin$0","symbol_ids":["GetQueuedCompletionStatusEx$fin$0"]}

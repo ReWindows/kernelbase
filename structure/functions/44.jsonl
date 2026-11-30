@@ -4,6 +4,7 @@
 {"@id":"?DetectPath@URL@@QEAAHXZ","symbol_ids":["?DetectPath@URL@@QEAAHXZ"]}
 {"@id":"?StringCchPrintfW@@YAJPEA_W_KPEB_WZZ","symbol_ids":["?StringCchPrintfW@@YAJPEA_W_KPEB_WZZ"]}
 {"@id":"BuildIoRingFlushFile","symbol_ids":["BuildIoRingFlushFile"]}
+{"@id":"Feature_NoTransientLocales__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_NoTransientLocales__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"GetSystemDefaultUILanguage","symbol_ids":["GetSystemDefaultUILanguage"]}
 {"@id":"InternetTimeToSystemTimeW","symbol_ids":["InternetTimeToSystemTimeW"]}
 {"@id":"PathSkipRootW","symbol_ids":["PathSkipRootW"]}

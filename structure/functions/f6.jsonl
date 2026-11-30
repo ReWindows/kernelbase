@@ -6,6 +6,7 @@
 {"@id":"BasepCreateBnoIsolationObjectDirectories","symbol_ids":["BasepCreateBnoIsolationObjectDirectories"]}
 {"@id":"CreateMutexExW","symbol_ids":["CreateMutexExW"]}
 {"@id":"CreateStdAccessibleObject","symbol_ids":["CreateStdAccessibleObject","IUnknown_QueryService","UiaProviderForNonClient","UiaProviderFromIAccessible","WerReportCreate"]}
+{"@id":"Feature_Copy_CompletedPausedEOF__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_Copy_CompletedPausedEOF__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"GetModuleHandleA","symbol_ids":["GetModuleHandleA"]}
 {"@id":"GetMultiSzCompatibleTypesFromDeviceInfo","symbol_ids":["GetMultiSzCompatibleTypesFromDeviceInfo","GetMultiSzCompatibleTypesFromPnpIds"]}
 {"@id":"PSCreateItemStoresFromDelegate","symbol_ids":["PSCreateItemStoresFromDelegate"]}

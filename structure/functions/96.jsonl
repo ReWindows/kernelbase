@@ -5,6 +5,7 @@
 {"@id":"BasepCopyCompression$fin$0","symbol_ids":["BasepCopyCompression$fin$0"]}
 {"@id":"BasepCopyFileCallbackNew","symbol_ids":["BasepCopyFileCallbackNew"]}
 {"@id":"ConsoleCreateStandardIoObjects","symbol_ids":["ConsoleCreateStandardIoObjects"]}
+{"@id":"Feature_RestrictKernelAddressLeaks__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_RestrictKernelAddressLeaks__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"GetFileAttributesExW","symbol_ids":["GetFileAttributesExW"]}
 {"@id":"GetIDATE","symbol_ids":["GetIDATE"]}
 {"@id":"GetPackageApplicationPropertyString","symbol_ids":["GetPackageApplicationPropertyString"]}
