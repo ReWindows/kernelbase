@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":486116,"/size":92,"@id":"IsGetDateFormatAWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131008,"/size":1040,"@id":"MapPredefinedHandleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17568,"/size":104,"@id":"QuirkIsEnabledForPackage4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709984,"/size":80,"@id":"SetConsoleCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709968,"/size":80,"@id":"SetConsoleCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342112,"/size":48,"@id":"VirtualProtect"}

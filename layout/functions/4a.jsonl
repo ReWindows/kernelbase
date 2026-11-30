@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":251456,"/size":48,"@id":"??$Allocate@PEAU_MRT_RESOURCES@DependencyMiniRepository@ARI@@@ARI@@YAPEAPEAU_MRT_RESOURCES@DependencyMiniRepository@0@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78956,"/size":36,"@id":"?IsInsignificantWhite@@YAHG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755632,"/size":112,"@id":"?Report@Remover@?A0x53f96602@@AEAAJPEBGW4ActionType@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755568,"/size":112,"@id":"?Report@Remover@?A0x53f96602@@AEAAJPEBGW4ActionType@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25808,"/size":48,"@id":"DsFreePasswordCredentials"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734816,"/size":352,"@id":"EnumProcessModulesEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734800,"/size":352,"@id":"EnumProcessModulesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273376,"/size":572,"@id":"FindPackagesByPackageFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370152,"/size":40,"@id":"GetLocaleNullStringFromArrayInPool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800736,"/size":224,"@id":"GetProcessDefaultCpuSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800704,"/size":224,"@id":"GetProcessDefaultCpuSets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343392,"/size":48,"@id":"InitializeCriticalSectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668864,"/size":752,"@id":"Internal_EnumLanguageGroupLocales"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668848,"/size":752,"@id":"Internal_EnumLanguageGroupLocales"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338268,"/size":104,"@id":"IsValidNumberFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491744,"/size":16,"@id":"RtlDispatchAPC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643264,"/size":176,"@id":"StrToInt64ExA"}

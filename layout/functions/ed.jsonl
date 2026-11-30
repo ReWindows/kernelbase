@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":377660,"/size":1412,"@id":"BasepCopyAlternateDataStreams"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406592,"/size":48,"@id":"InitializeSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71708,"/size":84,"@id":"PathIsVolumeGUIDWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795440,"/size":32,"@id":"QueryInterruptTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795408,"/size":32,"@id":"QueryInterruptTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395808,"/size":96,"@id":"SetCurrentDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697416,"/size":224,"@id":"StringCchCatNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697400,"/size":224,"@id":"StringCchCatNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418544,"/size":80,"@id":"WaitOnAddress"}

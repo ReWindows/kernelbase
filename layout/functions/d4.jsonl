@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":461136,"/size":112,"@id":"EnumUILanguagesProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329792,"/size":32,"@id":"GetThreadLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625072,"/size":96,"@id":"IsCharUpperW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814448,"/size":464,"@id":"LocalBaseRegRestoreKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814416,"/size":464,"@id":"LocalBaseRegRestoreKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331200,"/size":96,"@id":"MapViewOfFileFromApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730272,"/size":672,"@id":"PssQuerySnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730256,"/size":672,"@id":"PssQuerySnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430096,"/size":208,"@id":"RegSetKeyValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738576,"/size":96,"@id":"ResetState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810976,"/size":144,"@id":"SetStdHandleEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782384,"/size":176,"@id":"SetSystemFileCacheSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738560,"/size":96,"@id":"ResetState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810944,"/size":144,"@id":"SetStdHandleEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782352,"/size":176,"@id":"SetSystemFileCacheSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211664,"/size":16,"@id":"Sleep"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493008,"/size":32,"@id":"__imp_load_PerfRegEnumKey"}

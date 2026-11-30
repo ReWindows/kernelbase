@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":755200,"/size":432,"@id":"?FindFirstFileW@Remover@?A0x53f96602@@SAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752080,"/size":148,"@id":"?FormatArchitecture@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755136,"/size":432,"@id":"?FindFirstFileW@Remover@?A0x53f96602@@SAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752016,"/size":148,"@id":"?FormatArchitecture@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293788,"/size":32,"@id":"?StringCchCatW@CommonHelper@@SA?BJPEAGIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224304,"/size":216,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418384,"/size":48,"@id":"AddSIDToBoundaryDescriptor"}
@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":658332,"/size":188,"@id":"GetConstructedLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315956,"/size":552,"@id":"GetDynamicTimeZoneInformationCacheForYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5296,"/size":308,"@id":"GetQueuedCompletionStatusEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771344,"/size":124,"@id":"PerfpDuplicateString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771312,"/size":124,"@id":"PerfpDuplicateString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388004,"/size":28,"@id":"ULongLongAdd"}

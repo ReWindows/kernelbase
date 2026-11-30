@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":780480,"/size":224,"@id":"AllocateUserPhysicalPagesNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780448,"/size":224,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468736,"/size":208,"@id":"BasePrepareReasonContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98708,"/size":60,"@id":"FindLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439936,"/size":96,"@id":"GetFileMUIPath"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":481376,"/size":48,"@id":"RefreshPolicyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482928,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214724,"/size":208,"@id":"StringCchCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815024,"/size":1120,"@id":"WSDXMLBuildAnyForSingleElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814992,"/size":896,"@id":"WSDXMLBuildAnyForSingleElement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488560,"/size":32,"@id":"__imp_load_GetApplicationRecoveryCallbackWorker"}

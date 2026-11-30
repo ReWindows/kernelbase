@@ -7,12 +7,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29208,"/size":380,"@id":"BasepOpenShadowRpcControlDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379072,"/size":64,"@id":"DeleteFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657864,"/size":240,"@id":"DeriveReadingLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805440,"/size":960,"@id":"FindFirstFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805408,"/size":960,"@id":"FindFirstFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426032,"/size":32,"@id":"GetCurrentApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114096,"/size":10096,"@id":"GetLocaleInfoHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174736,"/size":96,"@id":"IsProcessInJob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461248,"/size":48,"@id":"McGenEventUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713440,"/size":160,"@id":"PathIsLFNFileSpecW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713424,"/size":160,"@id":"PathIsLFNFileSpecW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209536,"/size":32,"@id":"PsmIsDynamicKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310880,"/size":192,"@id":"SetThreadLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486800,"/size":32,"@id":"__imp_load_QuirkIsEnabledForProcessWorker"}

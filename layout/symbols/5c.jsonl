@@ -62,7 +62,7 @@
 {"/rva":1488544,"/size":0,"/vaddr":6443939488,"@id":"??_C@_0P@MDPPDJBE@TbUpdateCEvent?$AA@"}
 {"/rva":1632736,"/size":0,"/vaddr":6444083680,"@id":"??_C@_15FOLGOLMC@?$POt?$AGQ?$AA?$AA@"}
 {"/rva":1635032,"/size":0,"/vaddr":6444085976,"@id":"??_C@_1BK@MGMFAEKH@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":756576,"/size":44,"/vaddr":6443207520,"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
+{"/rva":756544,"/size":44,"/vaddr":6443207488,"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
 {"/rva":451632,"/size":0,"/vaddr":6442902576,"@id":"?IsLicensedComponentMPEG2@@YAHXZ"}
 {"/rva":451632,"/size":0,"/vaddr":6442902576,"@id":"?MFIsFeatureEnabled@@YAHW4MF_DEPENDENT_FEATURE@@@Z"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserMarshal@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
@@ -75,10 +75,10 @@
 {"/rva":498864,"/size":0,"/vaddr":6442949808,"@id":"SHCreatePropertyStoreOnXML"}
 {"/rva":498864,"/size":0,"/vaddr":6442949808,"@id":"SHInvokeCommandWithFlagsAndSite"}
 {"/rva":351200,"/size":192,"/vaddr":6442802144,"@id":"SetEnvironmentVariableA"}
-{"/rva":700804,"/size":204,"/vaddr":6443151748,"@id":"SortGetHashCode"}
+{"/rva":700788,"/size":204,"/vaddr":6443151732,"@id":"SortGetHashCode"}
 {"/rva":1763608,"/size":0,"/vaddr":6444214552,"@id":"TraceEvent"}
 {"/rva":1061260,"/size":0,"/vaddr":6443512204,"@id":"UIA_LegacyIAccessibleRolePropertyId"}
-{"/rva":697640,"/size":304,"/vaddr":6443148584,"@id":"WriteErasETW"}
+{"/rva":697624,"/size":304,"/vaddr":6443148568,"@id":"WriteErasETW"}
 {"/rva":1859832,"/size":0,"/vaddr":6444310776,"@id":"__imp_AppxValidatePackages"}
 {"/rva":827784,"/size":0,"/vaddr":6443278728,"@id":"__imp_NtFsControlFile"}
 {"/rva":828432,"/size":0,"/vaddr":6443279376,"@id":"__imp_NtQueryInstallUILanguage"}
@@ -87,7 +87,7 @@
 {"/rva":492704,"/size":0,"/vaddr":6442943648,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_GetSystemMetadataPathForPackageFamily"}
 {"/rva":491760,"/size":0,"/vaddr":6442942704,"@id":"api_ms_win_appmodel_state_l1_1_0_EnumerateStateAtomValues"}
 {"/rva":491760,"/size":0,"/vaddr":6442942704,"@id":"api_ms_win_appmodel_state_l1_1_1_UnsubscribeStateChangeNotification"}
-{"/rva":492160,"/size":0,"/vaddr":6442943104,"@id":"api_ms_win_core_com_l1_1_0_CoFreeUnusedLibrariesEx"}
+{"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"api_ms_win_core_com_l1_1_0_CoFreeUnusedLibrariesEx"}
 {"/rva":492768,"/size":0,"/vaddr":6442943712,"@id":"api_ms_win_networking_interfacecontexts_l1_1_0_GetInterfaceContextTableForHostName"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"api_ms_win_rtcore_ntuser_window_l1_1_0_InSendMessageEx"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"api_ms_win_security_base_l1_2_0_AccessCheckAndAuditAlarmW"}
@@ -112,9 +112,9 @@
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"ext_ms_win_ntuser_misc_l1_2_0_GetTouchInputInfo"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"ext_ms_win_ntuser_private_l1_1_1_SetWindowStationUser"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"ext_ms_win_ntuser_windowstation_l1_1_0_SetThreadDesktop"}
-{"/rva":492160,"/size":0,"/vaddr":6442943104,"@id":"ext_ms_win_ole32_oleautomation_l1_1_0_CLIPFORMAT_UserFreeExt"}
+{"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_ole32_oleautomation_l1_1_0_CLIPFORMAT_UserFreeExt"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"ext_ms_win_printer_winspool_l1_1_2_GetPrinterW"}
-{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_win_security_chambers_l1_1_0_CreateProcessInChamber"}
+{"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_security_chambers_l1_1_0_CreateProcessInChamber"}
 {"/rva":492768,"/size":0,"/vaddr":6442943712,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CDBurn_GetLiveFSDiscInfo"}
 {"/rva":492768,"/size":0,"/vaddr":6442943712,"@id":"ext_ms_win_winbici_l1_1_0_GetNextTransactionContext"}
 {"/rva":492768,"/size":0,"/vaddr":6442943712,"@id":"ext_ms_win_winbici_l1_1_0_GetTransactionContextScenarioId"}

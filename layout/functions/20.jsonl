@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":752676,"/size":220,"@id":"?HashThePublisher@ReservedForLocalUse@@YAJIPEBGIAEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752612,"/size":220,"@id":"?HashThePublisher@ReservedForLocalUse@@YAJIPEBGIAEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230368,"/size":536,"@id":"AppXPreCreationExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497200,"/size":80,"@id":"AreDvdCodecsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104616,"/size":424,"@id":"CheckSpecialLocales"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":56160,"/size":144,"@id":"LCIDToLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460060,"/size":92,"@id":"OpenExtendedLocaleKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392224,"/size":240,"@id":"QueryFullProcessImageNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725328,"/size":48,"@id":"RegKrnGetAppKeyEventAddressInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725312,"/size":48,"@id":"RegKrnGetAppKeyEventAddressInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642032,"/size":32,"@id":"StrCpyNW"}

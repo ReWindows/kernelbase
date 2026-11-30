@@ -4,13 +4,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":402732,"/size":520,"@id":"?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51892,"/size":132,"@id":"AllocTables"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69152,"/size":320,"@id":"BaseDllMapResourceIdW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812832,"/size":80,"@id":"BasepUnInitComputerNameCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812800,"/size":80,"@id":"BasepUnInitComputerNameCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24976,"/size":96,"@id":"DsMakePasswordCredentialsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814052,"/size":396,"@id":"ExtractClassKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708240,"/size":48,"@id":"FillConsoleOutputCharacterW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814020,"/size":396,"@id":"ExtractClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708224,"/size":48,"@id":"FillConsoleOutputCharacterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824736,"/size":32,"@id":"GetCurrentExpressionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443560,"/size":280,"@id":"KGetUnlockSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129616,"/size":112,"@id":"OpenThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411120,"/size":160,"@id":"PathFindFileNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791664,"/size":240,"@id":"SetCommConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791632,"/size":240,"@id":"SetCommConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492528,"/size":16,"@id":"ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_FreeMemory"}

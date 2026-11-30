@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":258616,"/size":40,"@id":"??$AutoPtrDeallocate@VCryptoProvider@Common@@@Common@@YAXPEAVCryptoProvider@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395108,"/size":700,"@id":"?Initialize@Globals@ARI@@SAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277340,"/size":436,"@id":"?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800284,"/size":144,"@id":"BasepCpuSetMasksToIdList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800252,"/size":144,"@id":"BasepCpuSetMasksToIdList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322572,"/size":900,"@id":"CreateDBWinMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241584,"/size":144,"@id":"CreateFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455408,"/size":48,"@id":"EnumSystemLocalesA"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":56664,"/size":100,"@id":"OpenAltSortsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397984,"/size":80,"@id":"PerfpFreeMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333184,"/size":28,"@id":"VerQueryValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709232,"/size":144,"@id":"WriteConsoleOutputString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709216,"/size":144,"@id":"WriteConsoleOutputString"}
