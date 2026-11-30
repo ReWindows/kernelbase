@@ -6,6 +6,7 @@
 {"@id":"GetDynamicTimeZoneInformationEffectiveYears","symbol_ids":["GetDynamicTimeZoneInformationEffectiveYears"]}
 {"@id":"GetGPOListInternalA","symbol_ids":["GetGPOListInternalA"]}
 {"@id":"GetStringTypeW","symbol_ids":["GetStringTypeW"]}
+{"@id":"GetSystemTimeAndBias","symbol_ids":["GetSystemTimeAndBias"]}
 {"@id":"GetTimeZoneInformationForYear","symbol_ids":["GetTimeZoneInformationForYear"]}
 {"@id":"InitializeCtrlHandling","symbol_ids":["InitializeCtrlHandling"]}
 {"@id":"IsApiSetImplemented","symbol_ids":["IsApiSetImplemented"]}
