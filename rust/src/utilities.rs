@@ -6035,6 +6035,14 @@ pub unsafe fn TpmEnableAutoProvisioning() -> i32 {
     f()
 }
 
+/// CFunc | PDB Internal | ABI __cdecl | ?TpmEnrollWindowsAikCertificate@@YAJXZ
+pub unsafe fn TpmEnrollWindowsAikCertificate() -> i32 {
+    let address = crate::resolve(0x8d320);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn() -> i32 = ::core::mem::transmute(address);
+    f()
+}
+
 /// CFunc | PDB Internal | ABI __cdecl | ?TpmGatherLogs@@YAJPEBG@Z
 pub unsafe fn TpmGatherLogs(p0: *mut ::core::ffi::c_void) -> i32 {
     let address = crate::resolve(0x8d320);
