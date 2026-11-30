@@ -3,6 +3,7 @@
 {"@id":"?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","symbol_ids":["?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","StateSpace::CreateWithSid"]}
 {"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@ByteBuffer@Common@@QEAAJK@Z","Common::ByteBuffer::SetLength"]}
 {"@id":"AppXGetApplicationData","symbol_ids":["AppXGetApplicationData"]}
+{"@id":"BasepCopyAdjustChunkSize","symbol_ids":["BasepCopyAdjustChunkSize"]}
 {"@id":"CreateFileDowngrade_Win7","symbol_ids":["CreateFileDowngrade_Win7"]}
 {"@id":"DbgPrintf","symbol_ids":["DbgPrintf","ExistsExtKey","NlaAnd","NlaOr"]}
 {"@id":"DeriveCapabilitySidsFromName","symbol_ids":["DeriveCapabilitySidsFromName"]}

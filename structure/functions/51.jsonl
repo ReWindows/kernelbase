@@ -2,6 +2,7 @@
 {"@id":"?Get@PackageIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Package_NoThrow@234@AEAV6234@AEA_N@Z","symbol_ids":["?Get@PackageIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Package_NoThrow@234@AEAV6234@AEA_N@Z"]}
 {"@id":"?ResetState@StateSpace@@QEAAJXZ","symbol_ids":["?ResetState@StateSpace@@QEAAJXZ"]}
 {"@id":"?construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"]}
+{"@id":"BasepWriteRestartState$fin$1","symbol_ids":["BasepWriteRestartState$fin$1"]}
 {"@id":"BuildSubSysCommandLine","symbol_ids":["BuildSubSysCommandLine"]}
 {"@id":"CompareStringOrdinalNullTerminated","symbol_ids":["CompareStringOrdinalNullTerminated"]}
 {"@id":"ConsoleCallServerGeneric","symbol_ids":["ConsoleCallServerGeneric"]}
