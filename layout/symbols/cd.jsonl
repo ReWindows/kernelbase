@@ -50,7 +50,7 @@
 {"/rva":2202968,"/size":0,"/vaddr":6444653912,"@id":"??_C@_0BJ@JPFGILOK@TetheringSetSharingState?$AA@"}
 {"/rva":2091976,"/size":0,"/vaddr":6444542920,"@id":"??_C@_0BJ@OMILEGOI@GetDomainFromAccountName?$AA@"}
 {"/rva":2009128,"/size":0,"/vaddr":6444460072,"@id":"??_C@_0BK@EOEOPOMJ@CertVerifyValidityNesting?$AA@"}
-{"/rva":2301032,"/size":0,"/vaddr":6444751976,"@id":"??_C@_0BK@JCFEBKAH@WHvEmulatorTryIoEmulation?$AA@"}
+{"/rva":2301096,"/size":0,"/vaddr":6444752040,"@id":"??_C@_0BK@JCFEBKAH@WHvEmulatorTryIoEmulation?$AA@"}
 {"/rva":1792568,"/size":0,"/vaddr":6444243512,"@id":"??_C@_0BK@LHGHCMJA@SHRegGetValueFromHKCUHKLM?$AA@"}
 {"/rva":1856480,"/size":0,"/vaddr":6444307424,"@id":"??_C@_0BK@OGIFAJLK@HcnQueryNetworkProperties?$AA@"}
 {"/rva":2141344,"/size":0,"/vaddr":6444592288,"@id":"??_C@_0BL@FAAOPJMD@PeerCollabCancelInvitation?$AA@"}

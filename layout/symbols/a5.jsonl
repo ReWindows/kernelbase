@@ -56,7 +56,7 @@
 {"/rva":1829456,"/size":0,"/vaddr":6444280400,"@id":"??_C@_0BO@BCOKAGF@DMCSP_DevDetail_GetDeviceName?$AA@"}
 {"/rva":2208152,"/size":0,"/vaddr":6444659096,"@id":"??_C@_0BO@DMPKHECO@TpmCertGetHealthCorrelationId?$AA@"}
 {"/rva":1991072,"/size":0,"/vaddr":6444442016,"@id":"??_C@_0BO@FAJHJCEK@GetApplicationLayoutDirection?$AA@"}
-{"/rva":2300880,"/size":0,"/vaddr":6444751824,"@id":"??_C@_0BP@CILAFHAL@AntiTheftCheckProtectionStatus?$AA@"}
+{"/rva":2300776,"/size":0,"/vaddr":6444751720,"@id":"??_C@_0BP@CILAFHAL@AntiTheftCheckProtectionStatus?$AA@"}
 {"/rva":1889776,"/size":0,"/vaddr":6444340720,"@id":"??_C@_0BP@MJCHINLM@SHELL32_IconOverlayManagerInit?$AA@"}
 {"/rva":2277112,"/size":0,"/vaddr":6444728056,"@id":"??_C@_0CB@NDCEIDN@WlanHostedNetworkFreeWCNSettings@"}
 {"/rva":1905272,"/size":0,"/vaddr":6444356216,"@id":"??_C@_0CC@GGBGACGI@NtDeleteWnfStateName?5?$CFws?5?$CFws?5?$CFul@"}

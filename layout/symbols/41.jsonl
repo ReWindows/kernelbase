@@ -27,7 +27,7 @@
 {"/rva":2285080,"/size":0,"/vaddr":6444736024,"@id":"??_C@_0BG@DLNAEABO@WSDCreateUdpTransport?$AA@"}
 {"/rva":1817336,"/size":0,"/vaddr":6444268280,"@id":"??_C@_0BH@BPCBICEL@BluetoothGetDeviceInfo?$AA@"}
 {"/rva":2284904,"/size":0,"/vaddr":6444735848,"@id":"??_C@_0BH@CMJHEPIG@WSDNotifyNetworkChange?$AA@"}
-{"/rva":2301424,"/size":0,"/vaddr":6444752368,"@id":"??_C@_0BH@PKIEEMGK@WHvRunVirtualProcessor?$AA@"}
+{"/rva":2301320,"/size":0,"/vaddr":6444752264,"@id":"??_C@_0BH@PKIEEMGK@WHvRunVirtualProcessor?$AA@"}
 {"/rva":2261560,"/size":0,"/vaddr":6444712504,"@id":"??_C@_0BH@PPEFBBPI@sqlite3_wal_checkpoint?$AA@"}
 {"/rva":2203512,"/size":0,"/vaddr":6444654456,"@id":"??_C@_0BJ@FFKOOBGP@TetheringGetLastApiError?$AA@"}
 {"/rva":2198360,"/size":0,"/vaddr":6444649304,"@id":"??_C@_0BJ@IADBDIPD@AppIDFreeAttributeString?$AA@"}
