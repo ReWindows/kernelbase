@@ -54,7 +54,7 @@
 {"/rva":2729248,"/size":0,"/vaddr":6445180192,"@id":"??_C@_0BP@IMHCAGFA@TransformPointsToDesktopVisual@"}
 {"/rva":2795552,"/size":0,"/vaddr":6445246496,"@id":"??_C@_0CA@OAOIPELG@ext?9ms?9win?9tsf?9msctf?9l1?91?92?4dll@"}
 {"/rva":3176720,"/size":0,"/vaddr":6445627664,"@id":"??_C@_0CB@EHNPOHP@PhoneGetCellularApiComponentInf@"}
-{"/rva":2663264,"/size":0,"/vaddr":6445114208,"@id":"??_C@_0CB@HLJPGBJB@SetPlatformSpecificDMRPropertie@"}
+{"/rva":2663368,"/size":0,"/vaddr":6445114312,"@id":"??_C@_0CB@HLJPGBJB@SetPlatformSpecificDMRPropertie@"}
 {"/rva":3175920,"/size":0,"/vaddr":6445626864,"@id":"??_C@_0CB@OEGAHGLF@SampGetDomainServerRoleFromInde@"}
 {"/rva":3191400,"/size":0,"/vaddr":6445642344,"@id":"??_C@_0CC@BGOLGCAD@CDPCreateAppControlClientIntern@"}
 {"/rva":3189000,"/size":0,"/vaddr":6445639944,"@id":"??_C@_0CC@BOAGAJOB@OpenPortOrAuthAppAddrToStringIn@"}

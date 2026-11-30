@@ -249,7 +249,7 @@
 {"/rva":1870096,"/size":0,"/vaddr":6444321040,"@id":"c_Pmap_ext_ms_win_eventing_pdh_l1_1_0"}
 {"/rva":1963424,"/size":0,"/vaddr":6444414368,"@id":"c_Pmap_ext_ms_win_mininput_systeminputhost_l1_1_0"}
 {"/rva":2072448,"/size":0,"/vaddr":6444523392,"@id":"c_Pmap_ext_ms_win_shell_shdocvw_l1_1_0"}
-{"/rva":2079408,"/size":0,"/vaddr":6444530352,"@id":"c_Pmap_ext_ms_win_shell_shell32_l1_3_0"}
+{"/rva":2078080,"/size":0,"/vaddr":6444529024,"@id":"c_Pmap_ext_ms_win_shell_shell32_l1_3_0"}
 {"/rva":2090752,"/size":0,"/vaddr":6444541696,"@id":"c_Pmap_ext_ms_win_storage_sense_l1_2_1"}
 {"/rva":2166616,"/size":0,"/vaddr":6444617560,"@id":"c_Pmap_websocket"}
 {"/rva":2167240,"/size":0,"/vaddr":6444618184,"@id":"c_Pmap_wintrust"}

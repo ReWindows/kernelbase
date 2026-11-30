@@ -90,7 +90,7 @@
 {"/rva":2817872,"/size":0,"/vaddr":6445268816,"@id":"??_C@_0CH@FHCJEHKG@ext?9ms?9win?9session?9winlogon?9l1?9@"}
 {"/rva":2597616,"/size":0,"/vaddr":6445048560,"@id":"??_C@_0CH@FLBPDCEB@InternalCoUnregisterDisconnectC@"}
 {"/rva":2820392,"/size":0,"/vaddr":6445271336,"@id":"??_C@_0CI@EEEMINME@ext?9ms?9win?9gpapi?9grouppolicy?9l1@"}
-{"/rva":2663304,"/size":0,"/vaddr":6445114248,"@id":"??_C@_0CJ@IDDBEDFH@UnregisterExitSilentBootModeNot@"}
+{"/rva":2663408,"/size":0,"/vaddr":6445114352,"@id":"??_C@_0CJ@IDDBEDFH@UnregisterExitSilentBootModeNot@"}
 {"/rva":2826976,"/size":0,"/vaddr":6445277920,"@id":"??_C@_0CK@MLMENCKB@ext?9ms?9win?9advapi32?9npusername?9@"}
 {"/rva":2839072,"/size":0,"/vaddr":6445290016,"@id":"??_C@_0CP@HALKIHCF@api?9ms?9win?9audiocore?9spatial?9co@"}
 {"/rva":2783520,"/size":0,"/vaddr":6445234464,"@id":"??_C@_0L@PNAEKNJO@srvcli?4dll@"}

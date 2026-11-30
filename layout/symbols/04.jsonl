@@ -271,7 +271,7 @@
 {"/rva":2158728,"/size":0,"/vaddr":6444609672,"@id":"c_Pmap_cdp"}
 {"/rva":1800320,"/size":0,"/vaddr":6444251264,"@id":"c_Pmap_ext_ms_onecore_appmodel_deployment_internal_l1_1_0"}
 {"/rva":1820528,"/size":0,"/vaddr":6444271472,"@id":"c_Pmap_ext_ms_win_biometrics_winbio_core_l1_1_1"}
-{"/rva":1826640,"/size":0,"/vaddr":6444277584,"@id":"c_Pmap_ext_ms_win_casting_receiver_l1_1_0"}
+{"/rva":1826832,"/size":0,"/vaddr":6444277776,"@id":"c_Pmap_ext_ms_win_casting_receiver_l1_1_0"}
 {"/rva":1858832,"/size":0,"/vaddr":6444309776,"@id":"c_Pmap_ext_ms_win_desktopappx_l1_2_1"}
 {"/rva":2046320,"/size":0,"/vaddr":6444497264,"@id":"c_Pmap_ext_ms_win_security_credui_l1_1_0"}
 {"/rva":2104032,"/size":0,"/vaddr":6444554976,"@id":"c_Pmap_ext_ms_win_wevtapi_eventlog_l1_1_3"}

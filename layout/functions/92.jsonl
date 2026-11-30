@@ -21,7 +21,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1542368,"/size":7,"@id":"NdfCreateWinSockIncident"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670096,"/size":7,"@id":"NetUserEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1534016,"/size":16,"@id":"NetpSetLsaPrimaryDomain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1480784,"/size":48,"@id":"NgcGetKeyImplType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1480784,"/size":96,"@id":"NgcGetKeyImplType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602416,"/size":4,"@id":"NotifyServiceStatusChangeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397160,"/size":616,"@id":"Parse_Cmdline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1550352,"/size":7,"@id":"PolicyManager_GetPolicyStringValues"}

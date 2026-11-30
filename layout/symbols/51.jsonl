@@ -13,7 +13,7 @@
 {"/rva":2937784,"/size":0,"/vaddr":6445388728,"@id":"??_C@_0BD@JHEICJFK@WSDGenerateFaultEx@"}
 {"/rva":2944288,"/size":0,"/vaddr":6445395232,"@id":"??_C@_0BD@JHHHGJJB@RpcAsyncCancelCall@"}
 {"/rva":2938216,"/size":0,"/vaddr":6445389160,"@id":"??_C@_0BD@KGNOBKMO@WlanQueryInterface@"}
-{"/rva":2663144,"/size":0,"/vaddr":6445114088,"@id":"??_C@_0BD@KMCAMJCJ@LaunchWindowsStore@"}
+{"/rva":2663248,"/size":0,"/vaddr":6445114192,"@id":"??_C@_0BD@KMCAMJCJ@LaunchWindowsStore@"}
 {"/rva":2961664,"/size":0,"/vaddr":6445412608,"@id":"??_C@_0BE@KIBIJJOJ@SendMessageTimeoutW@"}
 {"/rva":2704584,"/size":0,"/vaddr":6445155528,"@id":"??_C@_0BE@NNPEGOLH@HgsIssueCertificate@"}
 {"/rva":2736080,"/size":0,"/vaddr":6445187024,"@id":"??_C@_0BF@EPNHJCDH@LsapAuditLogonHelper@"}

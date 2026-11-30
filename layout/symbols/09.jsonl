@@ -240,7 +240,7 @@
 {"/rva":2098528,"/size":0,"/vaddr":6444549472,"@id":"c_OmapEntries_ext_ms_win_uxtheme_themes_l1_1_1"}
 {"/rva":1714080,"/size":0,"/vaddr":6444165024,"@id":"c_PmapEntries_api_ms_win_deprecated_apis_advapi_l1_1_0"}
 {"/rva":1746560,"/size":0,"/vaddr":6444197504,"@id":"c_PmapEntries_api_ms_win_http_time_l1_1_0"}
-{"/rva":1826656,"/size":0,"/vaddr":6444277600,"@id":"c_PmapEntries_ext_ms_win_casting_receiver_l1_1_0"}
+{"/rva":1826640,"/size":0,"/vaddr":6444277584,"@id":"c_PmapEntries_ext_ms_win_casting_receiver_l1_1_0"}
 {"/rva":1867456,"/size":0,"/vaddr":6444318400,"@id":"c_PmapEntries_ext_ms_win_edputil_policy_l1_1_0"}
 {"/rva":1874272,"/size":0,"/vaddr":6444325216,"@id":"c_PmapEntries_ext_ms_win_gaming_xblgamesave_l1_1_0"}
 {"/rva":1943824,"/size":0,"/vaddr":6444394768,"@id":"c_PmapEntries_ext_ms_win_gdi_rgn_l1_1_0"}

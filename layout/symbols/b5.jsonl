@@ -100,7 +100,6 @@
 {"/rva":250268,"/size":116,"/vaddr":6442701212,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
 {"/rva":3271154,"/size":0,"/vaddr":6445722098,"@id":"?_tlgEvent@?9???$ReportTestResult@$01$0EAAAAAAAAAAL@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?9???$ReportTestResult@$01$0EAAAAAAAAAAL@@123@SAX0@Z@B"}
 {"/rva":762752,"/size":0,"/vaddr":6443213696,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAdtLogonPerUserAuditing@@YAJPEAXPEAU_LUID@@0@Z"}
-{"/rva":3497952,"/size":0,"/vaddr":6445948896,"@id":"?nDecryptionKey@?1??WarbirdUmGetDecryptionKey@@9@4_KA"}
 {"/procedure_size":29,"/rva":1539312,"/size":29,"/vaddr":6443990256,"@id":"ASN1_GetEncoderOption"}
 {"/rva":1459904,"/size":16,"/vaddr":6443910848,"@id":"AutoPilotGetOobeSettingsOverride"}
 {"/rva":1048576,"/size":48,"/vaddr":6443499520,"@id":"BaseFlushAppcompatCache"}
