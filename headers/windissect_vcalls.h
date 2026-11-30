@@ -520,6 +520,14 @@ inline void wistd____function____func_long____cdecl____void___long___cdecl__void
     return function_ptr(self);
 }
 
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+inline void wistd____function____func_long____cdecl____void___long___cdecl__void_vslot_8_destroy(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    function_ptr(self);
+}
+
 // Slot 0; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* wil__details__wnf_subscription_state_struct_fc__on_last_process_promotion_payload_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
