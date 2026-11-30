@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":515872,"/size":10,"@id":"DirAddEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418188,"/size":3632,"@id":"EnumResourceNamesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91168,"/size":592,"@id":"GetFileVersionInfoExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813552,"/size":80,"@id":"GetThreadPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813680,"/size":80,"@id":"GetThreadPriorityBoost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512960,"/size":84,"@id":"IsAppxCreateSharedLocalFolderPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504892,"/size":84,"@id":"IsGetApplicationRecoveryCallbackWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629600,"/size":248,"@id":"LoadVersionResource16"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":406288,"/size":284,"@id":"OpenClassesRootInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408784,"/size":16,"@id":"PathMatchSpecW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38856,"/size":128,"@id":"RtlStringVPrintfWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782828,"/size":108,"@id":"Template_jj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782956,"/size":108,"@id":"Template_jj"}

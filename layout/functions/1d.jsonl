@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":405364,"/size":204,"@id":"?GetPackageFamilyName@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787040,"/size":32,"@id":"AreAnyAccessesGranted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787168,"/size":32,"@id":"AreAnyAccessesGranted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383244,"/size":92,"@id":"BasepGetNameFromReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383336,"/size":456,"@id":"BasepGetValueFromReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446016,"/size":48,"@id":"CreateSemaphoreW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848688,"/size":19,"@id":"CreateSnippet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848592,"/size":19,"@id":"CreateSnippet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370036,"/size":272,"@id":"EnumStateCompareSubtrees"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515104,"/size":10,"@id":"FwpmSystemPortsGet0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692320,"/size":912,"@id":"GetMBCompMB"}

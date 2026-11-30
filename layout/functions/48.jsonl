@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":767288,"/size":16,"@id":"??1?$AutoPtrRtlHeap@U_WIN32_FIND_DATAW@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767416,"/size":16,"@id":"??1?$AutoPtrRtlHeap@U_WIN32_FIND_DATAW@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98132,"/size":60,"@id":"?IsCharacterValid@ReservedForLocalUse@@YA_NG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80880,"/size":190,"@id":"?IsStringProhibitedEquals@ReservedForLocalUse@@YA_NIPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":758688,"/size":44,"@id":"?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758816,"/size":44,"@id":"?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214520,"/size":82,"@id":"?baseAccept@URL_STRING@@IEAAXG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114672,"/size":496,"@id":"ConsoleAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":846352,"/size":20,"@id":"GdipCloneBitmapAreaI"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":658144,"/size":144,"@id":"SHRegDeleteUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674672,"/size":460,"@id":"SetCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635856,"/size":64,"@id":"WerUnregisterRuntimeExceptionModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721984,"/size":32,"@id":"_c_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722112,"/size":32,"@id":"_c_exit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":847488,"/size":15,"@id":"acmStreamOpen"}
