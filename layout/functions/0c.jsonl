@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1032844,"/size":132,"@id":"??4?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631248,"/size":32,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631312,"/size":32,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1145512,"/size":56,"@id":"?Enumerate@TipRegistryStorage@details@tip2@@QEAA?AV?$vector@UTestIdentifierAndProps@details@tip2@@U?$allocator@UTestIdentifierAndProps@details@tip2@@@details_abi@3@@std@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558472,"/size":2496,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1166828,"/size":248,"@id":"?Get@Application_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"}
@@ -9,10 +9,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":707644,"/size":788,"@id":"?WerpHeapAlloc@@YAPEAXPEAUWER_HEAP_MAIN_HEADER@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1376384,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436764,"/size":80,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631360,"/size":32,"@id":"CreateTouchTooltip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631424,"/size":32,"@id":"CreateTouchTooltip"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539792,"/size":416,"@id":"GetCurrentPackagePath2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636416,"/size":37,"@id":"IsColorProfileValid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645568,"/size":10,"@id":"IsDialUpConnection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1636480,"/size":37,"@id":"IsColorProfileValid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645632,"/size":10,"@id":"IsDialUpConnection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627048,"/size":1236,"@id":"PerfpEnumerateInstances"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174576,"/size":1440,"@id":"RegQueryInfoKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1011600,"/size":832,"@id":"UpdateProcThreadAttribute"}

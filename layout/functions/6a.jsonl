@@ -12,12 +12,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1405792,"/size":324,"@id":"AppXCheckPplSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187984,"/size":720,"@id":"ConstructKernelKeyPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1249968,"/size":560,"@id":"DeletePersistedRegistryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632704,"/size":11,"@id":"DsGetSiteNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632768,"/size":11,"@id":"DsGetSiteNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1210680,"/size":104,"@id":"Feature_BlockCloningInCopy__private_ReportDeviceUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470800,"/size":368,"@id":"GetCPFileNameFromRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646608,"/size":560,"@id":"GetDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1380416,"/size":64,"@id":"GetPackageOSMaxVersionTested"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632240,"/size":11,"@id":"GetStorageSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632304,"/size":11,"@id":"GetStorageSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1230076,"/size":205,"@id":"IsSHCoCreateInstanceWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1418368,"/size":64,"@id":"IsSideloadingPolicyApplied"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1281536,"/size":100,"@id":"NlsGetACPFromLocale"}

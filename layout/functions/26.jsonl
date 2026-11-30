@@ -8,14 +8,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":598692,"/size":60,"@id":"?Register@TraceLoggingProvider@wil@@IEAAXQEBU_tlgProvider_t@@P6AXPEBU_GUID@@KE_K2PEAU_EVENT_FILTER_DESCRIPTOR@@PEAX@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1544928,"/size":1576,"@id":"?parse@callback_parser@fc_tson@@AEAAJAEAW4archive_marker@details@2@PEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":868512,"/size":64,"@id":"CancelWaitableTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1595572,"/size":28,"@id":"Feature_Win32alacarteSupport_PROC_THREAD_ATTRIBUTE_JOB_LIST__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1595636,"/size":28,"@id":"Feature_Win32alacarteSupport_PROC_THREAD_ATTRIBUTE_JOB_LIST__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":929376,"/size":128,"@id":"FindActCtxSectionStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":978740,"/size":476,"@id":"FindDeviceDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1080128,"/size":32,"@id":"GetCurrentProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1092176,"/size":112,"@id":"GetDriveTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":919544,"/size":56,"@id":"GetHiragana"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635408,"/size":11,"@id":"NetpLoadFullJoinState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1638528,"/size":11,"@id":"PSPropertyBag_ReadBOOL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635472,"/size":11,"@id":"NetpLoadFullJoinState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1638592,"/size":11,"@id":"PSPropertyBag_ReadBOOL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1377600,"/size":32,"@id":"PackageIdFromFullNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673312,"/size":144,"@id":"QueryMemoryResourceNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79696,"/size":48,"@id":"RemoveUnitFromList"}

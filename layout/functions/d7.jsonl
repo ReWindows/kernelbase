@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1002100,"/size":104,"@id":"EnumTableGetRootState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508740,"/size":396,"@id":"GetConstructedLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851088,"/size":48,"@id":"InitializeCriticalSectionAndSpinCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1642208,"/size":27,"@id":"TdhGetProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1643248,"/size":12,"@id":"VariantToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1642272,"/size":27,"@id":"TdhGetProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1643312,"/size":12,"@id":"VariantToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1168416,"/size":16,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}

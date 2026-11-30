@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":784544,"/size":852,"@id":"?UpdateLoaderAlternatePath@Globals@ARI@@SAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1188536,"/size":64,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FeatureTuningAPI@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1391544,"/size":424,"@id":"AppXLookupPerMachineValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1628192,"/size":31,"@id":"AvCreateTaskIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1628256,"/size":31,"@id":"AvCreateTaskIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1245984,"/size":112,"@id":"DsWriteNgcKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510128,"/size":512,"@id":"GetCPInfoExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":762112,"/size":872,"@id":"GetExtensionProperty"}
@@ -16,12 +16,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":969392,"/size":96,"@id":"GetSystemWindowsDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713408,"/size":100,"@id":"IsWow64Process"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1078480,"/size":480,"@id":"RegLoadKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1643824,"/size":21,"@id":"RenFromStdTimeZoneInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1643888,"/size":21,"@id":"RenFromStdTimeZoneInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1223216,"/size":16,"@id":"SetConsoleNumberOfCommandsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263024,"/size":176,"@id":"SetErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":995248,"/size":384,"@id":"SetThreadStackGuarantee"}
 {"/cfg_edges":[],"/instructions":[],"/rva":774432,"/size":368,"@id":"SetThreadUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850496,"/size":416,"@id":"StrCmpW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1646864,"/size":51,"@id":"WTSEnumerateProcessesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1646928,"/size":51,"@id":"WTSEnumerateProcessesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1230961,"/size":18,"@id":"__imp_load_EfsClientQueryProtectors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1233199,"/size":139,"@id":"__imp_load_WinVerifyTrust"}

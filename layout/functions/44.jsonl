@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1276784,"/size":256,"@id":"InternetTimeToSystemTimeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581248,"/size":80,"@id":"PathSkipRootW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1303200,"/size":144,"@id":"QueryGlobalizationUserSettingsStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1601232,"/size":1104,"@id":"SetCommState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1601296,"/size":1104,"@id":"SetCommState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1116080,"/size":232,"@id":"_OpenSubKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1651573,"/size":27,"@id":"`WerpCheckOkToRegister'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1651637,"/size":27,"@id":"`WerpCheckOkToRegister'::`1'::fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1234672,"/size":32,"@id":"api_ms_win_downlevel_ole32_l1_1_0_CLSIDFromProgID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":947376,"/size":460,"@id":"hgets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346496,"/size":48,"@id":"lstrlenW"}

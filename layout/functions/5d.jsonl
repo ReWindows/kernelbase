@@ -3,16 +3,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28256,"/size":576,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572820,"/size":24,"@id":"?CloseHandleHelper@Common@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550040,"/size":176,"@id":"?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631584,"/size":29,"@id":"AddGadgetMessageHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631648,"/size":29,"@id":"AddGadgetMessageHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1147552,"/size":64,"@id":"GetPackageFamilyNameFromFilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1062704,"/size":160,"@id":"GetSystemTimeAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1086848,"/size":64,"@id":"McGenEventUnregister_EventUnregister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1309216,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60096,"/size":124,"@id":"StrCmpNA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1001648,"/size":368,"@id":"StrToInt64ExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1628736,"/size":24,"@id":"SystemFunction030"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1664434,"/size":29,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645216,"/size":11,"@id":"WinBioGetDomainLogonSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1628800,"/size":24,"@id":"SystemFunction030"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1664498,"/size":29,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645280,"/size":11,"@id":"WinBioGetDomainLogonSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1016960,"/size":1072,"@id":"_PrivCopyOffloadCapable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1724432,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1392528,"/size":479,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}

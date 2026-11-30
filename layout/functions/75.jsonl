@@ -7,14 +7,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1274852,"/size":232,"@id":"?resume@failure_subscription_manager@details@wil@@QEAAXKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1554184,"/size":220,"@id":"?try_promote_unused_onlastprocess_feature@registry_store@fc@@QEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":979536,"/size":96,"@id":"BasepIoCompletionSimple"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1660250,"/size":16,"@id":"BasepNotifyTrackingService$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1619520,"/size":448,"@id":"GetNumaNodeProcessorMask2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1660314,"/size":16,"@id":"BasepNotifyTrackingService$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1619584,"/size":448,"@id":"GetNumaNodeProcessorMask2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823712,"/size":144,"@id":"GetNumberFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":828176,"/size":288,"@id":"OutputDebugStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1377664,"/size":16,"@id":"PackagePublisherIdFromPublisher"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629104,"/size":224,"@id":"PerfCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1562976,"/size":96,"@id":"QueryPartitionInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1604800,"/size":448,"@id":"SetTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1604864,"/size":448,"@id":"SetTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1148256,"/size":204,"@id":"UrlApplySchemeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":812368,"/size":240,"@id":"_ExtractVersionResource16WByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1556816,"/size":96,"@id":"__FC_Query_Config"}

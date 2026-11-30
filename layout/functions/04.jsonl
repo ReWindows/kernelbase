@@ -16,8 +16,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1552080,"/size":80,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIF@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":868384,"/size":128,"@id":"AllocateAndInitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177488,"/size":1856,"@id":"BaseRegCreateKeyInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1642480,"/size":40,"@id":"CoInternetCombineIUri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632960,"/size":16,"@id":"GdipCreateBitmapFromGdiDib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1642544,"/size":40,"@id":"CoInternetCombineIUri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633024,"/size":16,"@id":"GdipCreateBitmapFromGdiDib"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297968,"/size":2352,"@id":"GetFinalPathNameByHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1102192,"/size":160,"@id":"LoadStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":998096,"/size":48,"@id":"QueryInterruptTimePrecise"}

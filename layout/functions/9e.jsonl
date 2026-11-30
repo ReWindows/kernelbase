@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":98572,"/size":524,"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1544708,"/size":188,"@id":"?on_reload_change_tracking_list_changed@registry_store@fc@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1551364,"/size":364,"@id":"?save_string@callback_parser@fc_tson@@AEAAJPEBDIPEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1626464,"/size":544,"@id":"BaseRegQueryAndMergeValues"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1623372,"/size":492,"@id":"BaseValidateDns"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1626528,"/size":544,"@id":"BaseRegQueryAndMergeValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1623436,"/size":492,"@id":"BaseValidateDns"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1120828,"/size":164,"@id":"BasepIsCopyOverSMB311OrNewer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":998144,"/size":400,"@id":"CallNamedPipeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1071984,"/size":128,"@id":"CheckRemoteDebuggerPresent"}
@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1227332,"/size":205,"@id":"IsGetDateFormatAWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183088,"/size":1072,"@id":"MapPredefinedHandleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1099872,"/size":108,"@id":"QuirkIsEnabledForPackage4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1637760,"/size":11,"@id":"SafeArrayAllocDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1637824,"/size":11,"@id":"SafeArrayAllocDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807344,"/size":128,"@id":"SetConsoleCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":815088,"/size":192,"@id":"VirtualProtect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650654,"/size":32,"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650718,"/size":32,"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"}

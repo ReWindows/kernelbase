@@ -10,17 +10,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1159260,"/size":680,"@id":"BasepGetEdpFileCopyAction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217216,"/size":72,"@id":"EnumSubtreeStateClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1187788,"/size":40,"@id":"FeatureTuningInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1618100,"/size":28,"@id":"Feature_LongPathsEnabled_GlobalRegKey2__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1618164,"/size":28,"@id":"Feature_LongPathsEnabled_GlobalRegKey2__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1090784,"/size":240,"@id":"GetOsSafeBootMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645344,"/size":32,"@id":"GetPreferredFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645408,"/size":32,"@id":"GetPreferredFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":942112,"/size":492,"@id":"GetProcessInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1647212,"/size":108,"@id":"HviIsAnyHypervisorPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1647276,"/size":108,"@id":"HviIsAnyHypervisorPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1009456,"/size":256,"@id":"ObjectOpenAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":806128,"/size":656,"@id":"OpenEventW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277696,"/size":64,"@id":"OpenProcessToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":853520,"/size":224,"@id":"PathIsUNCEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":998960,"/size":288,"@id":"SetNamedPipeHandleState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1107696,"/size":96,"@id":"SetThreadIdealProcessorEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1634992,"/size":17,"@id":"SymUnDName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635056,"/size":17,"@id":"SymUnDName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154752,"/size":100,"@id":"ValStateSetPhysicalIndexFromLogical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1532288,"/size":90,"@id":"wistd::__function::__func<<lambda_089dd9d50de037527adcc6a22fc5549e>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::operator()"}

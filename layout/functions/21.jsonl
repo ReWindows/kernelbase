@@ -5,12 +5,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1541484,"/size":68,"@id":"?erase@?$vector_nothrow@I@fc@@QEAAXPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1104416,"/size":96,"@id":"AddDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62464,"/size":192,"@id":"CharPrevA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650616,"/size":32,"@id":"EnumResourceTypesInternal$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650680,"/size":32,"@id":"EnumResourceTypesInternal$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653296,"/size":132,"@id":"GetDynamicTimeZoneInformationRaw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1658656,"/size":36,"@id":"GlobalHandle$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1639664,"/size":18,"@id":"NdrMesProcEncodeDecode3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1658720,"/size":36,"@id":"GlobalHandle$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1639728,"/size":18,"@id":"NdrMesProcEncodeDecode3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326528,"/size":832,"@id":"PackageNameAndPublisherIdFromFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1638928,"/size":12,"@id":"PropVariantGetFileTimeElem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1638992,"/size":12,"@id":"PropVariantGetFileTimeElem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336448,"/size":80,"@id":"RtlAreLongPathsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1055088,"/size":304,"@id":"SHRegGetUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690176,"/size":224,"@id":"SetLocaleInfoW"}

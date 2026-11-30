@@ -8,12 +8,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":82724,"/size":116,"@id":"?is_tson_string@fc_tson@@YA_NPEBDAEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165120,"/size":120,"@id":"CreateStateContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653620,"/size":392,"@id":"DTZItoRTL_DTZI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1630864,"/size":11,"@id":"DebugCreateEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1630928,"/size":11,"@id":"DebugCreateEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":943920,"/size":256,"@id":"GetUserDefaultLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1316880,"/size":48,"@id":"GetWsChangesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672544,"/size":64,"@id":"InitOnceExecuteOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":939376,"/size":172,"@id":"IsDeveloperModeEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1628480,"/size":16,"@id":"LsaSetForestTrustInformation2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1641712,"/size":12,"@id":"SHUnicodeToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1628544,"/size":16,"@id":"LsaSetForestTrustInformation2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641776,"/size":12,"@id":"SHUnicodeToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1226104,"/size":18,"@id":"__imp_load_BaseRegSetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1229288,"/size":18,"@id":"__imp_load_GenerateGPNotificationInternalWorker"}

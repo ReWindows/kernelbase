@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1561920,"/size":48,"@id":"AllocateUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769712,"/size":576,"@id":"BaseRegGetKeySecurityOldInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577508,"/size":24,"@id":"DBL_BSLASH"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635632,"/size":15,"@id":"DsEnumerateDomainTrustsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635696,"/size":15,"@id":"DsEnumerateDomainTrustsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164304,"/size":224,"@id":"EnumerateStateContainerItems"}
 {"/cfg_edges":[],"/instructions":[],"/rva":919648,"/size":192,"@id":"FileTimeToLocalFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1424192,"/size":32,"@id":"GetConsoleTitleA"}
@@ -27,6 +27,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1283916,"/size":108,"@id":"SetUserInfoWord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1003072,"/size":64,"@id":"SuspendThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1147616,"/size":16,"@id":"UnsubscribeFeatureUsageFlush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1606944,"/size":48,"@id":"Wow64SetThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1607008,"/size":48,"@id":"Wow64SetThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1229252,"/size":18,"@id":"__imp_load_IsSyncForegroundPolicyRefreshWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1235600,"/size":32,"@id":"ext_ms_win_wer_xbox_l1_2_0_XerShouldWerManageRootDirectory"}

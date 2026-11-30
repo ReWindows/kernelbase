@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1271868,"/size":156,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValAccTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1194028,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPOSVersionFix@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1552160,"/size":80,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1609272,"/size":52,"@id":"AddToOrUpdateAttributesList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1609336,"/size":52,"@id":"AddToOrUpdateAttributesList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1120992,"/size":80,"@id":"BasepIsCurDirAllowedForPlainExeNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590644,"/size":300,"@id":"BuildRootKeyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189780,"/size":108,"@id":"EnumStateClear"}
