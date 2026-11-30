@@ -28,7 +28,6 @@
 {"@id":"GetActiveWindow","symbol_ids":["GetActiveWindow","GetCapture","GetClipboardOwner","GetDesktopWindow","GetFocus","GetForegroundWindow","GetOpenClipboardWindow","GetShellChangeNotifyWindow","GetShellWindow","GetTaskmanWindow"]}
 {"@id":"GetDeviceGammaRamp","symbol_ids":["GetDeviceGammaRamp","InternalGetAppliedGDIGammaRamp","SetDeviceGammaRamp"]}
 {"@id":"GetExtensionProperty2","symbol_ids":["GetExtensionProperty2"]}
-{"@id":"GetIsImmersiveExpression","symbol_ids":["GetIsImmersiveExpression","IsValidTag","IsValidUnIsoRegionTag","IsWellFormedTag"]}
 {"@id":"GetTcp6Table","symbol_ids":["GetTcp6Table"]}
 {"@id":"GetUserLanguagesForAllUsers","symbol_ids":["GetUserLanguagesForAllUsers"]}
 {"@id":"HttpOpenRequestA","symbol_ids":["HttpOpenRequestA"]}
