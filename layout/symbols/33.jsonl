@@ -132,7 +132,7 @@
 {"/rva":403792,"/size":176,"/vaddr":6442854736,"@id":"PathParseIconLocationW"}
 {"/rva":853520,"/size":64,"/vaddr":6443304464,"@id":"PathRemoveExtensionA"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"PolicyManager_GetExperiencePolicy_AllowScreenCapture"}
-{"/rva":2433543,"/size":0,"/vaddr":6444884487,"@id":"QueryPerformanceCounter"}
+{"/rva":2433511,"/size":0,"/vaddr":6444884455,"@id":"QueryPerformanceCounter"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"RIL_CloseUiccLogicalChannel"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"SHGetStockIconInfo"}
 {"/procedure_size":3,"/rva":527168,"/size":3,"/vaddr":6442978112,"@id":"SampAcquireSamLockExclusive"}
@@ -260,4 +260,4 @@
 {"/procedure_size":6,"/rva":537632,"/size":6,"/vaddr":6442988576,"@id":"mmdDevGetInterfaceIdFromMMDevice"}
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"sqlite3_vmprintf"}
 {"/rva":560800,"/size":12,"/vaddr":6443011744,"@id":"time"}
-{"/rva":2378152,"/size":0,"/vaddr":6444829096,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":2378120,"/size":0,"/vaddr":6444829064,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLN"}

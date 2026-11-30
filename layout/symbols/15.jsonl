@@ -1,4 +1,4 @@
-{"/rva":2292088,"/size":0,"/vaddr":6444743032,"@id":"??_C@_05DLNEMCLN@com5?4?$AA@"}
+{"/rva":2292120,"/size":0,"/vaddr":6444743064,"@id":"??_C@_05DLNEMCLN@com5?4?$AA@"}
 {"/rva":2189448,"/size":0,"/vaddr":6444640392,"@id":"??_C@_09HKJAMJGO@EqualRect?$AA@"}
 {"/rva":1951960,"/size":0,"/vaddr":6444402904,"@id":"??_C@_0BA@IEFIPLEH@ApphelpCheckExe?$AA@"}
 {"/rva":1956656,"/size":0,"/vaddr":6444407600,"@id":"??_C@_0BA@IKMGOKLO@AuthzModifySids?$AA@"}
@@ -106,7 +106,7 @@
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"GetOpenPortOrAuthAppAddrScope"}
 {"/rva":1027248,"/size":112,"/vaddr":6443478192,"@id":"GetSystemCpuSetInformation"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"ImpersonateLoggedOnUser#1"}
-{"/rva":2294536,"/size":0,"/vaddr":6444745480,"@id":"InstanceCreateFail"}
+{"/rva":2294520,"/size":0,"/vaddr":6444745464,"@id":"InstanceCreateFail"}
 {"/rva":561824,"/size":0,"/vaddr":6443012768,"@id":"IsBaseRegCloseKeyPresent"}
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"IsInProcTraceSessionStarted"}
 {"/rva":561908,"/size":0,"/vaddr":6443012852,"@id":"IsRemoteRegQueryMultipleValues2WrapperPresent"}

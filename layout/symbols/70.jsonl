@@ -80,7 +80,7 @@
 {"/rva":2280848,"/size":0,"/vaddr":6444731792,"@id":"??_C@_15IDNNENKK@?$AAm?$AAs?$AA?$AA@"}
 {"/rva":2283704,"/size":0,"/vaddr":6444734648,"@id":"??_C@_15IGBBCIHK@?$AA?5?$AGP?$AA?$AA@"}
 {"/rva":2279724,"/size":0,"/vaddr":6444730668,"@id":"??_C@_15JCMDLNKB@?$AAI?$AAJ?$AA?$AA@"}
-{"/rva":2290240,"/size":0,"/vaddr":6444741184,"@id":"??_C@_1BAA@BGBGLOEP@?$AAH?$AAK?$AAE?$AAY?$AA_?$AAU?$AAS?$AAE?$AAR?$AAS?$AA?2?$AA?4?$AA?4?$AA?4?$AAU?$AAs?$AAe?$AAr?$AAS?$AAi?$AAd?$AA?4?$AA?4?$AA?4?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr@"}
+{"/rva":2289888,"/size":0,"/vaddr":6444740832,"@id":"??_C@_1BAA@BGBGLOEP@?$AAH?$AAK?$AAE?$AAY?$AA_?$AAU?$AAS?$AAE?$AAR?$AAS?$AA?2?$AA?4?$AA?4?$AA?4?$AAU?$AAs?$AAe?$AAr?$AAS?$AAi?$AAd?$AA?4?$AA?4?$AA?4?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr@"}
 {"/rva":1711200,"/size":0,"/vaddr":6444162144,"@id":"??_C@_1HA@BNEPOLGC@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt@"}
 {"/rva":2256856,"/size":0,"/vaddr":6444707800,"@id":"??_C@_1M@BBALOCNK@?$AA?4?$AAp?$AAp?$AAt?$AAx?$AA?$AA@"}
 {"/rva":573120,"/size":504,"/vaddr":6443024064,"@id":"?AddStateNameToList@StateChangeNotification@@CAJU_WNF_STATE_NAME@@PEAVStateSpace@@@Z"}
@@ -92,7 +92,7 @@
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"?KerbClientFreeSupplementalCredentials@@YAXPEAPEAU_SECPKG_SUPPLEMENTAL_CRED_ARRAY@@@Z"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?TpmCertGetHealthStatusRequestBlob@@YAJPEAEI0I0IPEAPEAEPEAIPEAG2@Z"}
 {"/rva":459484,"/size":0,"/vaddr":6442910428,"@id":"?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z"}
-{"/rva":2483824,"/size":0,"/vaddr":6444934768,"@id":"?packageId@Globals@ARI@@2PEAUPACKAGE_ID@@EA"}
+{"/rva":2483832,"/size":0,"/vaddr":6444934776,"@id":"?packageId@Globals@ARI@@2PEAUPACKAGE_ID@@EA"}
 {"/rva":976944,"/size":92,"/vaddr":6443427888,"@id":"AddConsoleAliasA"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"AuthziSourceAudit"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"AutoPilotRetrieveSettings"}
@@ -259,4 +259,4 @@
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"sqlite3_backup_finish"}
 {"/rva":541248,"/size":16,"/vaddr":6442992192,"@id":"sqlite3_snprintf"}
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"sqlite3_vtab_nochange"}
-{"/rva":2386000,"/size":0,"/vaddr":6444836944,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2385968,"/size":0,"/vaddr":6444836912,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,7 +1,7 @@
 {"/procedure_size":153,"/rva":18984,"/size":153,"/vaddr":6442469928,"@id":"<lambda_993682d61fafb4f0f1e0ee1b391e6d02>::operator()"}
 {"/rva":877296,"/size":32,"/vaddr":6443328240,"@id":"??1StringBuffer@Common@@QEAA@XZ"}
 {"/rva":876564,"/size":96,"/vaddr":6443327508,"@id":"??1ThreadFailureCallbackHolder@details@wil@@QEAA@XZ"}
-{"/rva":2292120,"/size":0,"/vaddr":6444743064,"@id":"??_C@_05DCMODLNJ@com9?4?$AA@"}
+{"/rva":2292152,"/size":0,"/vaddr":6444743096,"@id":"??_C@_05DCMODLNJ@com9?4?$AA@"}
 {"/rva":2001568,"/size":0,"/vaddr":6444452512,"@id":"??_C@_07IEKOKLL@HStrDup?$AA@"}
 {"/rva":2004728,"/size":0,"/vaddr":6444455672,"@id":"??_C@_08FHMBKDEL@DusmFree?$AA@"}
 {"/rva":2213480,"/size":0,"/vaddr":6444664424,"@id":"??_C@_08HJNINAG@EvtClose?$AA@"}
@@ -65,7 +65,7 @@
 {"/rva":1786416,"/size":0,"/vaddr":6444237360,"@id":"??_C@_0BN@NMPEHMLL@WinBioNgcAuthorizeEnrollment?$AA@"}
 {"/rva":1827688,"/size":0,"/vaddr":6444278632,"@id":"??_C@_0BO@BEAFBNND@BaseCheckAppcompatCacheWorker?$AA@"}
 {"/rva":2115624,"/size":0,"/vaddr":6444566568,"@id":"??_C@_0BO@EIGHMOAO@PolicyManager_GetPolicyString?$AA@"}
-{"/rva":2292928,"/size":0,"/vaddr":6444743872,"@id":"??_C@_0BO@NHFHPFHP@GetPersistedRegistryLocationW?$AA@"}
+{"/rva":2292944,"/size":0,"/vaddr":6444743888,"@id":"??_C@_0BO@NHFHPFHP@GetPersistedRegistryLocationW?$AA@"}
 {"/rva":2220536,"/size":0,"/vaddr":6444671480,"@id":"??_C@_0BP@KEBAHJCL@InternetShowSecurityInfoByURLA?$AA@"}
 {"/rva":2092080,"/size":0,"/vaddr":6444543024,"@id":"??_C@_0CA@EHJBNFKF@DsGetServersAndSitesForNetLogon?$AA@"}
 {"/rva":1917952,"/size":0,"/vaddr":6444368896,"@id":"??_C@_0CB@HGCPCAPO@ext?9ms?9win?9msimg?9draw?9l1?91?90?4dll@"}

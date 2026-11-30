@@ -70,7 +70,7 @@
 {"/rva":2213744,"/size":0,"/vaddr":6444664688,"@id":"??_C@_0CK@OENAEPEG@WFDSConMgrNewDiscoveredEntryOver@"}
 {"/rva":2147904,"/size":0,"/vaddr":6444598848,"@id":"??_C@_0DA@BPPMIGAF@SampAddSameDomainMemberToGlobalO@"}
 {"/rva":1954536,"/size":0,"/vaddr":6444405480,"@id":"??_C@_0DD@BNKBDJGI@GetApplicablePackagesForUserWith@"}
-{"/rva":2298896,"/size":0,"/vaddr":6444749840,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
+{"/rva":2298944,"/size":0,"/vaddr":6444749888,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
 {"/rva":2139960,"/size":0,"/vaddr":6444590904,"@id":"??_C@_0L@PMENMJEC@NetUserAdd?$AA@"}
 {"/rva":1900088,"/size":0,"/vaddr":6444351032,"@id":"??_C@_0M@HAGFGAFG@rtworkq?4dll?$AA@"}
 {"/rva":1999760,"/size":0,"/vaddr":6444450704,"@id":"??_C@_0M@HIDIKAPH@NgcGetKeyId?$AA@"}
@@ -135,7 +135,7 @@
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"MBToUnicode"}
 {"/rva":515036,"/size":140,"/vaddr":6442965980,"@id":"MapChineseJapanese"}
 {"/procedure_size":15,"/rva":539488,"/size":15,"/vaddr":6442990432,"@id":"MesIncrementalHandleReset"}
-{"/rva":2268356,"/size":0,"/vaddr":6444719300,"@id":"Microsoft_Windows_Diagnosis_PCWLevels"}
+{"/rva":2268408,"/size":0,"/vaddr":6444719352,"@id":"Microsoft_Windows_Diagnosis_PCWLevels"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"MprConfigFreeRoutingDomainConfigEx"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"NciGetConnectionName"}
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"PathIsValidCharW"}

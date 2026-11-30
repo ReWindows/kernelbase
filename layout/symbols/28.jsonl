@@ -252,4 +252,4 @@
 {"/procedure_size":16,"/rva":541568,"/size":16,"/vaddr":6442992512,"@id":"ntohs"}
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"sqlite3_malloc64"}
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"sqlite3_mutex_alloc"}
-{"/rva":2378168,"/size":0,"/vaddr":6444829112,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2378136,"/size":0,"/vaddr":6444829080,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLN"}

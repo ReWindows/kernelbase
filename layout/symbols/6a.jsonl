@@ -69,7 +69,7 @@
 {"/rva":2174416,"/size":0,"/vaddr":6444625360,"@id":"??_C@_0P@MNGOFFKK@TpmSetInstance?$AA@"}
 {"/rva":2281088,"/size":0,"/vaddr":6444732032,"@id":"??_C@_15BMBDCGHJ@?$AAP?$AAH?$AA?$AA@"}
 {"/rva":2285864,"/size":0,"/vaddr":6444736808,"@id":"??_C@_1CE@CNACFJPG@?$AAO?$AAp?$AAe?$AAn?$AAS?$AAt?$AAa?$AAt?$AAe?$AAE?$AAx?$AAp?$AAl?$AAi?$AAc?$AAi?$AAt?$AA?$AA@"}
-{"/rva":2293264,"/size":0,"/vaddr":6444744208,"@id":"??_C@_1CO@NEJAINOI@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAU?$AAr?$AAi?$AAs?$AA?$AA@"}
+{"/rva":2293248,"/size":0,"/vaddr":6444744192,"@id":"??_C@_1CO@NEJAINOI@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAU?$AAr?$AAi?$AAs?$AA?$AA@"}
 {"/rva":940144,"/size":68,"/vaddr":6443391088,"@id":"??_GPackageValidationData@AppIntegrityExtensions@@QEAAPEAXI@Z"}
 {"/rva":49024,"/size":64,"/vaddr":6442499968,"@id":"?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z"}
 {"/rva":938316,"/size":716,"/vaddr":6443389260,"@id":"?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z"}
@@ -149,7 +149,7 @@
 {"/rva":537392,"/size":0,"/vaddr":6442988336,"@id":"WlanUpdateBasicProfileSecurity"}
 {"/procedure_size":6,"/rva":539328,"/size":6,"/vaddr":6442990272,"@id":"WsGetNamespaceFromPrefix"}
 {"/rva":2485744,"/size":0,"/vaddr":6444936688,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUwolzwUvcxvkgUlyquivUznwGEUkxsOlyq@dloadexcept"}
-{"/rva":2446192,"/size":0,"/vaddr":6444897136,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":2446160,"/size":0,"/vaddr":6444897104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
 {"/rva":2551856,"/size":0,"/vaddr":6445002800,"@id":"__imp_NpGetUserName"}
 {"/rva":1688000,"/size":0,"/vaddr":6444138944,"@id":"__imp_NtCancelSynchronousIoFile"}
 {"/rva":1684504,"/size":0,"/vaddr":6444135448,"@id":"__imp_NtQueryEaFile"}
@@ -246,4 +246,4 @@
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"sqlite3_data_count"}
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"sqlite3_db_handle"}
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"sqlite3_result_value"}
-{"/rva":2378896,"/size":0,"/vaddr":6444829840,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2378864,"/size":0,"/vaddr":6444829808,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLN"}

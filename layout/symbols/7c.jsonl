@@ -115,7 +115,7 @@
 {"/rva":1684648,"/size":0,"/vaddr":6444135592,"@id":"__imp_NtReleaseMutant"}
 {"/rva":1689136,"/size":0,"/vaddr":6444140080,"@id":"__imp_RtlSetCurrentDirectory_U"}
 {"/rva":1685464,"/size":0,"/vaddr":6444136408,"@id":"__imp_sqrt"}
-{"/rva":2305200,"/size":0,"/vaddr":6444756144,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":2305160,"/size":0,"/vaddr":6444756104,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":559360,"/size":36,"/vaddr":6443010304,"@id":"__security_check_cookie"}
 {"/rva":567632,"/size":0,"/vaddr":6443018576,"@id":"api_ms_win_appmodel_state_l1_2_0_UnregisterStateLock"}
 {"/rva":567664,"/size":0,"/vaddr":6443018608,"@id":"api_ms_win_core_bicltapi_l1_1_4_BiQuerySystemStateBroadcastChannels"}

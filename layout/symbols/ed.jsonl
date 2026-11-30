@@ -96,7 +96,7 @@
 {"/procedure_size":31,"/rva":1053168,"/size":31,"/vaddr":6443504112,"@id":"CfSetPinState"}
 {"/procedure_size":31,"/rva":1051760,"/size":31,"/vaddr":6443502704,"@id":"ClusterResourceControl"}
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"CoGetSystemWow64DirectoryW"}
-{"/rva":2301616,"/size":0,"/vaddr":6444752560,"@id":"CodeGenerationCapabilitySid"}
+{"/rva":2301656,"/size":0,"/vaddr":6444752600,"@id":"CodeGenerationCapabilitySid"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"CreateRectRgnIndirect"}
 {"/procedure_size":6,"/rva":537616,"/size":6,"/vaddr":6442988560,"@id":"CryptXmlClose"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"DrtCreatePnrpBootstrapResolver"}

@@ -70,7 +70,7 @@
 {"/rva":2280320,"/size":0,"/vaddr":6444731264,"@id":"??_C@_15IKDIBIED@?$BFK?$BE?$AD?$AA?$AA@"}
 {"/rva":2283200,"/size":0,"/vaddr":6444734144,"@id":"??_C@_15MNCOCDFF@?$PM?O?$AG?0?$AA?$AA@"}
 {"/rva":2282792,"/size":0,"/vaddr":6444733736,"@id":"??_C@_15ODHKILKH@?$AG6?$AGJ?$AA?$AA@"}
-{"/rva":2302928,"/size":0,"/vaddr":6444753872,"@id":"??_C@_1BG@GOEBHBDC@?$AAU?$AAS?$AAE?$AAR?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
+{"/rva":2302872,"/size":0,"/vaddr":6444753816,"@id":"??_C@_1BG@GOEBHBDC@?$AAU?$AAS?$AAE?$AAR?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
 {"/rva":1710888,"/size":0,"/vaddr":6444161832,"@id":"??_C@_1BO@BFCMHECJ@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?CDPCreateAFSRegistrationClientInternal@@YAJPEAPEAXPEAPEAPEAX@Z"}
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"?PAL_BluetoothFindFirstDevice@Nfp@@YAPEAXPEBU_BLUETOOTH_DEVICE_SEARCH_PARAMS@@PEAU_BLUETOOTH_DEVICE_INFO@@@Z"}
@@ -101,7 +101,7 @@
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"GetStorageDeviceInfo"}
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"HICON_UserMarshal64"}
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"ImmGetConversionListW"}
-{"/rva":2425106,"/size":0,"/vaddr":6444876050,"@id":"InterlockedPopEntrySList"}
+{"/rva":2425074,"/size":0,"/vaddr":6444876018,"@id":"InterlockedPopEntrySList"}
 {"/rva":565020,"/size":0,"/vaddr":6443015964,"@id":"IsGetAppliedGPOListInternalWWorkerPresent"}
 {"/procedure_size":3,"/rva":537584,"/size":3,"/vaddr":6442988528,"@id":"IsUserEligibleForSNL"}
 {"/rva":532612,"/size":428,"/vaddr":6442983556,"@id":"LocalBaseRegLoadKey"}
@@ -124,7 +124,7 @@
 {"/rva":355276,"/size":132,"/vaddr":6442806220,"@id":"RtlStringCchCopyW"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"SebSignalDeviceEvent"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"SetJobW"}
-{"/rva":2440496,"/size":0,"/vaddr":6444891440,"@id":"SetThreadpoolThreadMaximum"}
+{"/rva":2440464,"/size":0,"/vaddr":6444891408,"@id":"SetThreadpoolThreadMaximum"}
 {"/procedure_size":31,"/rva":1051760,"/size":31,"/vaddr":6443502704,"@id":"SetupDecompressOrCopyFileA"}
 {"/procedure_size":6,"/rva":537632,"/size":6,"/vaddr":6442988576,"@id":"ShouldBlockRevertInternal"}
 {"/procedure_size":3,"/rva":527168,"/size":3,"/vaddr":6442978112,"@id":"SruUnregisterRealTimeStats"}
@@ -235,7 +235,7 @@
 {"/rva":567600,"/size":0,"/vaddr":6443018544,"@id":"ext_ms_win_wer_reporting_l1_1_3_WerStoreGetReportCount"}
 {"/rva":567488,"/size":0,"/vaddr":6443018432,"@id":"ext_ms_win_wwaext_module_l1_1_0_GetExtensionHostModuleCount"}
 {"/rva":567904,"/size":0,"/vaddr":6443018848,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanRegister"}
-{"/rva":2474104,"/size":0,"/vaddr":6444925048,"@id":"lookasideKey"}
+{"/rva":2474072,"/size":0,"/vaddr":6444925016,"@id":"lookasideKey"}
 {"/procedure_size":6,"/rva":442880,"/size":6,"/vaddr":6442893824,"@id":"mixerOpen"}
 {"/procedure_size":29,"/rva":1053216,"/size":29,"/vaddr":6443504160,"@id":"recvfrom"}
 {"/rva":1385016,"/size":0,"/vaddr":6443835960,"@id":"s2359"}

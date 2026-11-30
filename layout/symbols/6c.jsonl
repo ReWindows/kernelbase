@@ -99,7 +99,7 @@
 {"/procedure_size":132,"/rva":51524,"/size":132,"/vaddr":6442502468,"@id":"ARI::GetPackagePath_Read"}
 {"/procedure_size":6,"/rva":537632,"/size":6,"/vaddr":6442988576,"@id":"AccessibleChildren"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"AddMonitorW"}
-{"/rva":2478504,"/size":0,"/vaddr":6444929448,"@id":"AllocatedHandlerListLength"}
+{"/rva":2478532,"/size":0,"/vaddr":6444929476,"@id":"AllocatedHandlerListLength"}
 {"/procedure_size":635,"/rva":85328,"/size":635,"/vaddr":6442536272,"@id":"AppXMiniRepository::TryOpenPackageKey"}
 {"/rva":511728,"/size":44,"/vaddr":6442962672,"@id":"AppXReleaseAppXContext"}
 {"/procedure_size":6,"/rva":537632,"/size":6,"/vaddr":6442988576,"@id":"AssocQueryKeyW"}
@@ -250,4 +250,4 @@
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"glGetnUniformfvEXT"}
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"sqlite3_set_auxdata"}
 {"/rva":2478256,"/size":0,"/vaddr":6444929200,"@id":"staticIoStatusBlock"}
-{"/rva":1683344,"/size":0,"/vaddr":6444134288,"@id":"usBeepName"}
+{"/rva":1683392,"/size":0,"/vaddr":6444134336,"@id":"usBeepName"}

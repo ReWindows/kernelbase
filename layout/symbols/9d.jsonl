@@ -62,8 +62,8 @@
 {"/rva":2240040,"/size":0,"/vaddr":6444690984,"@id":"??_C@_0CI@LCJGIFEF@WinStationGetCurrentSessionTermi@"}
 {"/rva":1908280,"/size":0,"/vaddr":6444359224,"@id":"??_C@_0CL@BLPOJEEJ@ext?9ms?9win?9sensors?9core?9private?9@"}
 {"/rva":1942760,"/size":0,"/vaddr":6444393704,"@id":"??_C@_0CL@BNGEMFBE@api?9ms?9win?9core?9sidebyside?9ansi?9@"}
-{"/rva":2293152,"/size":0,"/vaddr":6444744096,"@id":"??_C@_0CM@CJCAMIOM@onecore?2base?2appmodel?2common?2byt@"}
-{"/rva":2298248,"/size":0,"/vaddr":6444749192,"@id":"??_C@_0CO@BMPNLCFK@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?532?5PEB@"}
+{"/rva":2293168,"/size":0,"/vaddr":6444744112,"@id":"??_C@_0CM@CJCAMIOM@onecore?2base?2appmodel?2common?2byt@"}
+{"/rva":2298072,"/size":0,"/vaddr":6444749016,"@id":"??_C@_0CO@BMPNLCFK@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?532?5PEB@"}
 {"/rva":1858008,"/size":0,"/vaddr":6444308952,"@id":"??_C@_0DA@HHPMBDNN@SHELL32_CPL_IsLegacyCanonicalNam@"}
 {"/rva":1822736,"/size":0,"/vaddr":6444273680,"@id":"??_C@_0DL@HJLGFDAO@WGIGetCompatibleInputMethodsForL@"}
 {"/rva":1817216,"/size":0,"/vaddr":6444268160,"@id":"??_C@_0N@IAJNLGCK@NtGdiMaskBlt?$AA@"}
@@ -89,7 +89,7 @@
 {"/rva":61852,"/size":0,"/vaddr":6442512796,"@id":"?OpenIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?TpmGetPhysicalPresenceConfirmationStatus@@YAJIPEAI@Z"}
 {"/rva":64408,"/size":0,"/vaddr":6442515352,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAUHKEY__@@@Z"}
-{"/rva":2478496,"/size":0,"/vaddr":6444929440,"@id":"BaseDataFileHandleTableElementCount"}
+{"/rva":2478504,"/size":0,"/vaddr":6444929448,"@id":"BaseDataFileHandleTableElementCount"}
 {"/rva":153424,"/size":288,"/vaddr":6442604368,"@id":"BaseRegGetUserPrefixLength"}
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"CCGTeardown"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"CertCreateSelfSignCertificate"}

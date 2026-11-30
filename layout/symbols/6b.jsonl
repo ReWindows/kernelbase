@@ -79,14 +79,14 @@
 {"/rva":2281144,"/size":0,"/vaddr":6444732088,"@id":"??_C@_15OBGAPKKA@?$AAf?$AAl?$AA?$AA@"}
 {"/rva":2281352,"/size":0,"/vaddr":6444732296,"@id":"??_C@_15OCIDKPAC@?$AF?Y?$AF?$LM?$AA?$AA@"}
 {"/rva":2280544,"/size":0,"/vaddr":6444731488,"@id":"??_C@_17LJHLHDLJ@?$AAe?$AAm?$AA?$LD?$AA?$AA@"}
-{"/rva":2290496,"/size":0,"/vaddr":6444741440,"@id":"??_C@_1BBK@CICBBEKP@?$AAH?$AAK?$AAE?$AAY?$AA_?$AAU?$AAS?$AAE?$AAR?$AAS?$AA?2?$AA?4?$AA?4?$AA?4?$AAU?$AAs?$AAe?$AAr?$AAS?$AAi?$AAd?$AA?4?$AA?4?$AA?4?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr@"}
+{"/rva":2290208,"/size":0,"/vaddr":6444741152,"@id":"??_C@_1BBK@CICBBEKP@?$AAH?$AAK?$AAE?$AAY?$AA_?$AAU?$AAS?$AAE?$AAR?$AAS?$AA?2?$AA?4?$AA?4?$AA?4?$AAU?$AAs?$AAe?$AAr?$AAS?$AAi?$AAd?$AA?4?$AA?4?$AA?4?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr@"}
 {"/rva":1895160,"/size":0,"/vaddr":6444346104,"@id":"??_C@_1CC@JIFLAFLH@?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AAS?$AAw?$AAi?$AAt?$AAc?$AAh?$AA?$AA@"}
 {"/rva":2287600,"/size":0,"/vaddr":6444738544,"@id":"??_C@_1FI@JGJNJMJL@?$AAO?$AAv?$AAe?$AAr?$AAr?$AAi?$AAd?$AAe?$AAR?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg?$AAD?$AAa?$AAt?$AAa?$AAM?$AAo?$AAd?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAT@"}
 {"/rva":2288416,"/size":0,"/vaddr":6444739360,"@id":"??_C@_1GE@ECIJADED@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAN?$AAo?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?3?$AA?3?$AA?$HO?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC@"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?CDPGetActivityStore@@YAJGPEAPEAPEAX@Z"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?SHGetKnownFolderPath@NetWPHelper@@YAJAEBU_GUID@@KPEAXPEAPEAG@Z"}
 {"/rva":567552,"/size":0,"/vaddr":6443018496,"@id":"?api_ms_win_core_winrt_errorprivate_l1_1_1_RoFailFastWithErrorContextInternal@@YAXJKQEAPEAU_STOWED_EXCEPTION_INFORMATION_V1@@@Z"}
-{"/rva":2485860,"/size":0,"/vaddr":6444936804,"@id":"?data@?1??GetFeaturePropertyCache@?$Feature@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@wil@@CAAEATwil_details_FeaturePropertyCache@@XZ@4T4@A"}
+{"/rva":2485864,"/size":0,"/vaddr":6444936808,"@id":"?data@?1??GetFeaturePropertyCache@?$Feature@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@wil@@CAAEATwil_details_FeaturePropertyCache@@XZ@4T4@A"}
 {"/procedure_size":11,"/rva":537472,"/size":11,"/vaddr":6442988416,"@id":"BuildImpersonateTrusteeA"}
 {"/procedure_size":6,"/rva":537648,"/size":6,"/vaddr":6442988592,"@id":"CM_Reenumerate_DevNode"}
 {"/procedure_size":6,"/rva":537648,"/size":6,"/vaddr":6442988592,"@id":"CM_Set_DevNode_Problem"}

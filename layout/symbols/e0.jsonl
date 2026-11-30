@@ -77,7 +77,7 @@
 {"/rva":2281568,"/size":0,"/vaddr":6444732512,"@id":"??_C@_15POOBCBOD@?$AG?$CG?$AG?0?$AA?$AA@"}
 {"/rva":2257072,"/size":0,"/vaddr":6444708016,"@id":"??_C@_19LLIKHJML@?$AA?4?$AAx?$AAl?$AAw?$AA?$AA@"}
 {"/rva":1704528,"/size":0,"/vaddr":6444155472,"@id":"??_C@_1FC@GCPDABOO@?$AAX?$AAb?$AAo?$AAx?$AA?4?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AAT?$AAr?$AAo?$AAu?$AAb?$AAl?$AAe?$AAs?$AAh?$AAo?$AAo?$AAt?$AAe?$AAr?$AA_?$AAc?$AAw?$AA5?$AAn?$AA1@"}
-{"/rva":2268088,"/size":0,"/vaddr":6444719032,"@id":"??_C@_1M@HCOHMAPB@?$AAc?$AAo?$AAm?$AA3?$AA?4?$AA?$AA@"}
+{"/rva":2268056,"/size":0,"/vaddr":6444719000,"@id":"??_C@_1M@HCOHMAPB@?$AAc?$AAo?$AAm?$AA3?$AA?4?$AA?$AA@"}
 {"/rva":38148,"/size":0,"/vaddr":6442489092,"@id":"?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z"}
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"?DSInstanceFromNameEx@@YAPEAU_DSA_RPC_INST@@PEAU_DSNAME@@P6APEAX_K@Z@Z"}
 {"/rva":371776,"/size":0,"/vaddr":6442822720,"@id":"?EscapePath@@YAJPEAU_UrlParts@@K0PEAVShStrW@@@Z"}
@@ -139,12 +139,12 @@
 {"/rva":499584,"/size":268,"/vaddr":6442950528,"@id":"SHRegEnumUSValueW"}
 {"/procedure_size":3,"/rva":527168,"/size":3,"/vaddr":6442978112,"@id":"SHUpdateImageW"}
 {"/procedure_size":6,"/rva":537616,"/size":6,"/vaddr":6442988560,"@id":"SampGetUserAccountControlComputed"}
-{"/rva":2441017,"/size":0,"/vaddr":6444891961,"@id":"StartThreadpoolIo"}
+{"/rva":2440985,"/size":0,"/vaddr":6444891929,"@id":"StartThreadpoolIo"}
 {"/procedure_size":3,"/rva":527168,"/size":3,"/vaddr":6442978112,"@id":"StmReduceSize"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"WIMCloseHandle"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"WSPFreeBuffer"}
 {"/rva":739600,"/size":64,"/vaddr":6443190544,"@id":"WaitForMachinePolicyForegroundProcessingInternal"}
-{"/rva":2444712,"/size":0,"/vaddr":6444895656,"@id":"WakeByAddressSingle"}
+{"/rva":2444680,"/size":0,"/vaddr":6444895624,"@id":"WakeByAddressSingle"}
 {"/procedure_size":28,"/rva":1051536,"/size":28,"/vaddr":6443502480,"@id":"WinStationGetAllUserSessions"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"WlanStartMovementDetector"}
 {"/procedure_size":6,"/rva":539328,"/size":6,"/vaddr":6442990272,"@id":"WsWriteArray"}

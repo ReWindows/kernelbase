@@ -99,7 +99,7 @@
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"GetOldestEventLogRecord"}
 {"/rva":537296,"/size":0,"/vaddr":6442988240,"@id":"GetOverlappedResult_Vista"}
 {"/rva":45200,"/size":372,"/vaddr":6442496144,"@id":"GetPackageVolumeSisPath"}
-{"/rva":2423126,"/size":0,"/vaddr":6444874070,"@id":"GetTraceEnableLevel#1"}
+{"/rva":2423094,"/size":0,"/vaddr":6444874038,"@id":"GetTraceEnableLevel#1"}
 {"/rva":352984,"/size":160,"/vaddr":6442803928,"@id":"GetUnicodeFileInfo"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"GetWindowDisplayAffinity"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"GetWindowLongW"}

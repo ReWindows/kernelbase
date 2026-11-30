@@ -74,7 +74,7 @@
 {"/rva":1726800,"/size":0,"/vaddr":6444177744,"@id":"??_C@_0CM@GFEOLOGC@BiUpdateBackgroundAccessApplicat@"}
 {"/rva":2057592,"/size":0,"/vaddr":6444508536,"@id":"??_C@_0CP@JLJFEPDA@LsaIUnregisterPolicyChangeNotifi@"}
 {"/rva":1916888,"/size":0,"/vaddr":6444367832,"@id":"??_C@_0DC@CBACKCLP@ext?9ms?9win?9ntdsa?9activedirectory@"}
-{"/rva":2300912,"/size":0,"/vaddr":6444751856,"@id":"??_C@_0EE@MJNCCMHN@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5ov@"}
+{"/rva":2300768,"/size":0,"/vaddr":6444751712,"@id":"??_C@_0EE@MJNCCMHN@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5ov@"}
 {"/rva":2229856,"/size":0,"/vaddr":6444680800,"@id":"??_C@_0L@DKPJIAKK@EnumFormsW?$AA@"}
 {"/rva":1987672,"/size":0,"/vaddr":6444438616,"@id":"??_C@_0L@GDMHENGB@SymCleanup?$AA@"}
 {"/rva":1931280,"/size":0,"/vaddr":6444382224,"@id":"??_C@_0M@ECKICLIG@eappcfg?4dll?$AA@"}

@@ -80,7 +80,7 @@
 {"/rva":1712240,"/size":0,"/vaddr":6444163184,"@id":"??_C@_1BA@HJNPPCGK@?$AAh?$AAo?$AAt?$AAk?$AAe?$AAy?$AA?4?$AA?$AA@"}
 {"/rva":1712024,"/size":0,"/vaddr":6444162968,"@id":"??_C@_1BC@HIBBLOLI@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?$AA@"}
 {"/rva":1711784,"/size":0,"/vaddr":6444162728,"@id":"??_C@_1BO@FFPNCKK@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?$AA@"}
-{"/rva":2294928,"/size":0,"/vaddr":6444745872,"@id":"??_C@_1GG@FMMOKAKO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
+{"/rva":2294944,"/size":0,"/vaddr":6444745888,"@id":"??_C@_1GG@FMMOKAKO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
 {"/rva":1054432,"/size":0,"/vaddr":6443505376,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"?NdrProxyForwardingFunction9@@YAXXZ"}
 {"/rva":60144,"/size":176,"/vaddr":6442511088,"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"}
@@ -93,7 +93,7 @@
 {"/procedure_size":6,"/rva":537616,"/size":6,"/vaddr":6442988560,"@id":"BCryptVerifySignature"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"Bcp47Normalize"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"CStdStubBuffer_Invoke"}
-{"/rva":2408295,"/size":0,"/vaddr":6444859239,"@id":"CloseThreadpool"}
+{"/rva":2408263,"/size":0,"/vaddr":6444859207,"@id":"CloseThreadpool"}
 {"/rva":1054528,"/size":32,"/vaddr":6443505472,"@id":"CreateTouchTooltip"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"CredGetSessionTypes"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"CryptDecodeObjectEx"}

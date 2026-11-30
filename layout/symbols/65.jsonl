@@ -59,7 +59,7 @@
 {"/rva":1799576,"/size":0,"/vaddr":6444250520,"@id":"??_C@_0CM@IPHIDKKE@RegisterDesktopAppXPackageFamily@"}
 {"/rva":1913976,"/size":0,"/vaddr":6444364920,"@id":"??_C@_0DA@COEKPMDE@ext?9ms?9win?9ntuser?9windowstation?9@"}
 {"/rva":1863936,"/size":0,"/vaddr":6444314880,"@id":"??_C@_0DA@DEHGHODM@SsCoreExtMiOperationOptionsSetRe@"}
-{"/rva":2302400,"/size":0,"/vaddr":6444753344,"@id":"??_C@_0GG@OPHCNNAK@SXS?3?5?$CFs?5?9?5Failing?5thread?5create?5@"}
+{"/rva":2302144,"/size":0,"/vaddr":6444753088,"@id":"??_C@_0GG@OPHCNNAK@SXS?3?5?$CFs?5?9?5Failing?5thread?5create?5@"}
 {"/rva":1900296,"/size":0,"/vaddr":6444351240,"@id":"??_C@_0L@GOLHBEDF@rastls?4dll?$AA@"}
 {"/rva":1903120,"/size":0,"/vaddr":6444354064,"@id":"??_C@_0L@HNIHLBIG@hbaapi?4dll?$AA@"}
 {"/rva":1899672,"/size":0,"/vaddr":6444350616,"@id":"??_C@_0L@MIICLLOE@slcext?4dll?$AA@"}
@@ -73,7 +73,7 @@
 {"/rva":2228320,"/size":0,"/vaddr":6444679264,"@id":"??_C@_0P@OAEADJAF@SCardReconnect?$AA@"}
 {"/rva":2280504,"/size":0,"/vaddr":6444731448,"@id":"??_C@_15HGOKHIAF@?$AAA?$AAU?$AA?$AA@"}
 {"/rva":2282312,"/size":0,"/vaddr":6444733256,"@id":"??_C@_15IIOPAINP@?$POr?$AGQ?$AA?$AA@"}
-{"/rva":2289600,"/size":0,"/vaddr":6444740544,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP?$AA?$AA@"}
+{"/rva":2289608,"/size":0,"/vaddr":6444740552,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP?$AA?$AA@"}
 {"/rva":2283832,"/size":0,"/vaddr":6444734776,"@id":"??_C@_19GPPGNEPN@?$AA?9?$AA0?$AA0?$AA1?$AA?$AA@"}
 {"/rva":2278416,"/size":0,"/vaddr":6444729360,"@id":"??_C@_1BE@KPLIOOPI@?$AAs?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AA?$AA@"}
 {"/rva":1708840,"/size":0,"/vaddr":6444159784,"@id":"??_C@_1BM@CKIMBCDM@?$AA?2?$AAN?$AAl?$AAs?$AA?2?$AAC?$AAo?$AAd?$AAe?$AAp?$AAa?$AAg?$AAe?$AA?$AA@"}
@@ -240,4 +240,4 @@
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"glClearColor"}
 {"/procedure_size":4,"/rva":537792,"/size":4,"/vaddr":6442988736,"@id":"ldap_count_valuesW"}
 {"/procedure_size":6,"/rva":442880,"/size":6,"/vaddr":6442893824,"@id":"mmioDescend"}
-{"/rva":2385544,"/size":0,"/vaddr":6444836488,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2385512,"/size":0,"/vaddr":6444836456,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}

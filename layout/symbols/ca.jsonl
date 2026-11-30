@@ -69,7 +69,7 @@
 {"/rva":2280016,"/size":0,"/vaddr":6444730960,"@id":"??_C@_15DPAODCIE@?$APL?$AP?$LH?$AA?$AA@"}
 {"/rva":2280520,"/size":0,"/vaddr":6444731464,"@id":"??_C@_15GMIMALHA@?$AAp?$AAc?$AA?$AA@"}
 {"/rva":2277688,"/size":0,"/vaddr":6444728632,"@id":"??_C@_19BBAHNDM@?$AAO?$AAr?$AAk?$AAh?$AA?$AA@"}
-{"/rva":2267960,"/size":0,"/vaddr":6444718904,"@id":"??_C@_19GGGOBKBL@?$AAl?$AAp?$AAt?$AA9?$AA?$AA@"}
+{"/rva":2267944,"/size":0,"/vaddr":6444718888,"@id":"??_C@_19GGGOBKBL@?$AAl?$AAp?$AAt?$AA9?$AA?$AA@"}
 {"/rva":2285024,"/size":0,"/vaddr":6444735968,"@id":"??_C@_1BE@LLEILKPG@?$AA?$CF?$AAA?$AAP?$AAP?$AAD?$AAA?$AAT?$AAA?$AA?$CF?$AA?$AA@"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?CDPSetAppControlHostCallback@@YAJPEAPEAX@Z"}
 {"/rva":38364,"/size":0,"/vaddr":6442489308,"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z"}

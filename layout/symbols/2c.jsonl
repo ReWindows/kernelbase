@@ -1,5 +1,5 @@
 {"/rva":1736192,"/size":0,"/vaddr":6444187136,"@id":"??_C@_06NAHHJBM@_lopen?$AA@"}
-{"/rva":2291856,"/size":0,"/vaddr":6444742800,"@id":"??_C@_07CIFAGBMG@unknown?$AA@"}
+{"/rva":2291864,"/size":0,"/vaddr":6444742808,"@id":"??_C@_07CIFAGBMG@unknown?$AA@"}
 {"/rva":1997104,"/size":0,"/vaddr":6444448048,"@id":"??_C@_08JEKMJHLP@DrtClose?$AA@"}
 {"/rva":2263256,"/size":0,"/vaddr":6444714200,"@id":"??_C@_0BA@FAKLIPIC@EventUnregister?$AA@"}
 {"/rva":1813872,"/size":0,"/vaddr":6444264816,"@id":"??_C@_0BA@KGGJGHGM@NtGdiEnableEudc?$AA@"}
@@ -87,7 +87,7 @@
 {"/rva":2280552,"/size":0,"/vaddr":6444731496,"@id":"??_C@_15JKLJPKGI@?$AAI?$AAU?$AA?$AA@"}
 {"/rva":2285184,"/size":0,"/vaddr":6444736128,"@id":"??_C@_1CC@MOHCPBPG@?$AA?2?$AA?2?$AA?$CF?$AAC?$AAO?$AAM?$AAP?$AAU?$AAT?$AAE?$AAR?$AAN?$AAA?$AAM?$AAE?$AA?$CF?$AA?$AA@"}
 {"/rva":2286616,"/size":0,"/vaddr":6444737560,"@id":"??_C@_1CE@CIJMMBBF@?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAS?$AAt?$AAa?$AAt?$AAe?$AAL?$AAo?$AAc?$AAk?$AA?$AA@"}
-{"/rva":2268816,"/size":0,"/vaddr":6444719760,"@id":"??_C@_1CG@LGNOMKJP@?$AAE?$AAD?$AAJ?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AAD?$AAN?$AAS?$AA?$AA@"}
+{"/rva":2268904,"/size":0,"/vaddr":6444719848,"@id":"??_C@_1CG@LGNOMKJP@?$AAE?$AAD?$AAJ?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AAD?$AAN?$AAS?$AA?$AA@"}
 {"/rva":2287784,"/size":0,"/vaddr":6444738728,"@id":"??_C@_1DM@FALHEKNI@?$AAQ?$AAu?$AAe?$AAr?$AAy?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAd?$AAN?$AAe?$AAw?$AA?$AA@"}
 {"/rva":1704256,"/size":0,"/vaddr":6444155200,"@id":"??_C@_1EA@JGHPCAGP@?$AAX?$AAb?$AAo?$AAx?$AA?4?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AA_?$AAc?$AAw?$AA5?$AAn?$AA1?$AAh?$AA2?$AAt?$AAx?$AAy?$AAe?$AAw?$AAy?$AA?$AA@"}
 {"/rva":1715344,"/size":0,"/vaddr":6444166288,"@id":"??_C@_1EI@LLNCKGIP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa?$AAp?$AAi?$AA3?$AA2?$AA?9?$AAr?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?9?$AAl?$AA1?$AA?9@"}
@@ -125,7 +125,7 @@
 {"/rva":824656,"/size":132,"/vaddr":6443275600,"@id":"GetUILanguageInfo"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"GetUrlCacheEntryInfoW"}
 {"/rva":537616,"/size":0,"/vaddr":6442988560,"@id":"HamCloseActivity"}
-{"/rva":2424058,"/size":0,"/vaddr":6444875002,"@id":"HeapFree#1"}
+{"/rva":2424026,"/size":0,"/vaddr":6444874970,"@id":"HeapFree#1"}
 {"/procedure_size":6,"/rva":537632,"/size":6,"/vaddr":6442988576,"@id":"IWICBitmapFrameEncode_WriteSource_Proxy"}
 {"/procedure_size":6,"/rva":537616,"/size":6,"/vaddr":6442988560,"@id":"I_NetLogonGetCapabilities"}
 {"/rva":953200,"/size":64,"/vaddr":6443404144,"@id":"IsDeveloperModePolicyApplied"}

@@ -11,7 +11,7 @@
 {"/rva":1840096,"/size":0,"/vaddr":6444291040,"@id":"??_C@_0BD@GPEANHJB@InjectPointerInput?$AA@"}
 {"/rva":2032064,"/size":0,"/vaddr":6444483008,"@id":"??_C@_0BD@KFBBAFFO@FaxSendDocumentExA?$AA@"}
 {"/rva":1816096,"/size":0,"/vaddr":6444267040,"@id":"??_C@_0BD@NNHCLBFK@NtGdiGetMiterLimit?$AA@"}
-{"/rva":2269480,"/size":0,"/vaddr":6444720424,"@id":"??_C@_0BD@PCELJNOP@WHvCreatePartition?$AA@"}
+{"/rva":2269568,"/size":0,"/vaddr":6444720512,"@id":"??_C@_0BD@PCELJNOP@WHvCreatePartition?$AA@"}
 {"/rva":2242840,"/size":0,"/vaddr":6444693784,"@id":"??_C@_0BE@BFLHNCHJ@NetWkstaUserGetInfo?$AA@"}
 {"/rva":1751328,"/size":0,"/vaddr":6444202272,"@id":"??_C@_0BE@ILNEDMHP@D3DKMTSubmitCommand?$AA@"}
 {"/rva":1869400,"/size":0,"/vaddr":6444320344,"@id":"??_C@_0BF@MIDNNNGK@XblaAllowTestMethods?$AA@"}
@@ -68,14 +68,14 @@
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?CDPCreateActivityAssetInternal@@YAJPEAPEAPEAX@Z"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?CvSetDataSourceName@@YAJ_KPEAG@Z"}
 {"/rva":537392,"/size":0,"/vaddr":6442988336,"@id":"?RegWinStationQueryExW@@YAJPEAGPEAU_WINSTATIONCONFIG2W@@K@Z"}
-{"/rva":2485768,"/size":0,"/vaddr":6444936712,"@id":"?g_wil_details_internalGetFeatureEnabledState@@3P6A?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@ZEA"}
+{"/rva":2485760,"/size":0,"/vaddr":6444936704,"@id":"?g_wil_details_internalGetFeatureEnabledState@@3P6A?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@ZEA"}
 {"/rva":2483856,"/size":0,"/vaddr":6444934800,"@id":"?registeredTraceLogging@AppContainerRegistration@@2_NA"}
 {"/rva":2484752,"/size":0,"/vaddr":6444935696,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ@4PAGA"}
 {"/rva":537408,"/size":0,"/vaddr":6442988352,"@id":"AcmEngineApply"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"AssocMakeApplicationByKeyW"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"AvTaskIndexYield"}
 {"/rva":2483920,"/size":0,"/vaddr":6444934864,"@id":"BasePrivatenamespaceLock"}
-{"/rva":2301664,"/size":0,"/vaddr":6444752608,"@id":"BasepMmHighMemoryConditionEventName"}
+{"/rva":2301584,"/size":0,"/vaddr":6444752528,"@id":"BasepMmHighMemoryConditionEventName"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"ClearTheme"}
 {"/procedure_size":21,"/rva":1061664,"/size":21,"/vaddr":6443512608,"@id":"CoInternetCombineUrlEx"}
 {"/rva":356572,"/size":228,"/vaddr":6442807516,"@id":"ConsoleCreateHandle"}

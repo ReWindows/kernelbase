@@ -145,7 +145,7 @@
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"StretchBlt"}
 {"/procedure_size":6,"/rva":537408,"/size":6,"/vaddr":6442988352,"@id":"TF_SetShowFloatingStatus"}
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"ToplIterGetObject"}
-{"/rva":2442233,"/size":0,"/vaddr":6444893177,"@id":"TraceMessageVa#1"}
+{"/rva":2442201,"/size":0,"/vaddr":6444893145,"@id":"TraceMessageVa#1"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"VaultAddItem"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"WFDDiscoverDevicesExInt"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"WFDLowPrivOpenHandleInt"}

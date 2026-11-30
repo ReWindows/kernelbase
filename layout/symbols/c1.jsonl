@@ -74,7 +74,7 @@
 {"/rva":2283376,"/size":0,"/vaddr":6444734320,"@id":"??_C@_15LBFAHEBD@?$PM?$KE?$AGJ?$AA?$AA@"}
 {"/rva":2275624,"/size":0,"/vaddr":6444726568,"@id":"??_C@_17GHIEKAJH@?$AA?3?$AA7?$AA0?$AA?$AA@"}
 {"/rva":1708872,"/size":0,"/vaddr":6444159816,"@id":"??_C@_17LGGGMOOB@?$AA?$CF?$AAh?$AAs?$AA?$AA@"}
-{"/rva":1876400,"/size":0,"/vaddr":6444327344,"@id":"??_C@_19PINKOIBI@?$AA?4?$AAb?$AAa?$AAt?$AA?$AA@"}
+{"/rva":1876296,"/size":0,"/vaddr":6444327240,"@id":"??_C@_19PINKOIBI@?$AA?4?$AAb?$AAa?$AAt?$AA?$AA@"}
 {"/rva":2288536,"/size":0,"/vaddr":6444739480,"@id":"??_C@_1DI@HMJHCNLD@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAG?$AAe?$AAt?$AAS?$AAt?$AAa?$AAt?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":2285904,"/size":0,"/vaddr":6444736848,"@id":"??_C@_1DI@JIBNDHFH@?$AAO?$AAp?$AAe?$AAn?$AAS?$AAt?$AAa?$AAt?$AAe?$AAE?$AAx?$AAp?$AAl?$AAi?$AAc?$AAi?$AAt?$AAF?$AAo?$AAr?$AAU?$AAs?$AAe?$AAr?$AAS?$AAi?$AAd?$AA?$AA@"}
 {"/rva":2256904,"/size":0,"/vaddr":6444707848,"@id":"??_C@_1M@KKONCPLP@?$AA?4?$AAx?$AAb?$AAa?$AAp?$AA?$AA@"}
@@ -86,12 +86,12 @@
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"AddCurrentWindowCandidate"}
 {"/rva":21744,"/size":32,"/vaddr":6442472688,"@id":"AreAllAccessesGranted"}
 {"/rva":1683424,"/size":0,"/vaddr":6444134368,"@id":"BaseTempVariableName"}
-{"/rva":2478592,"/size":0,"/vaddr":6444929536,"@id":"ConsoleConnectionState"}
+{"/rva":2478560,"/size":0,"/vaddr":6444929504,"@id":"ConsoleConnectionState"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"CreateDefaultAuthAppRule"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"CryptEnumProvidersW#1"}
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"DAD_DragMove"}
 {"/procedure_size":31,"/rva":1054272,"/size":31,"/vaddr":6443505216,"@id":"DXGIReportAdapterConfiguration"}
-{"/rva":2410967,"/size":0,"/vaddr":6444861911,"@id":"DeleteSynchronizationBarrier"}
+{"/rva":2410935,"/size":0,"/vaddr":6444861879,"@id":"DeleteSynchronizationBarrier"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"DevObjGetClassRegistryProperty"}
 {"/rva":1053888,"/size":0,"/vaddr":6443504832,"@id":"DeviceCredentialAbortAuthentication"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"DwmpTransitionWindow"}

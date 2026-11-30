@@ -72,7 +72,7 @@
 {"/rva":1945280,"/size":0,"/vaddr":6444396224,"@id":"??_C@_0CK@NECKCPCO@api?9ms?9win?9core?9debug?9minidump?9l@"}
 {"/rva":1845712,"/size":0,"/vaddr":6444296656,"@id":"??_C@_0CL@CBJKKHBC@RasTlsExt_GetConfigCacheOnlyCert@"}
 {"/rva":1955632,"/size":0,"/vaddr":6444406576,"@id":"??_C@_0CL@KOLPACIJ@EnumPackagesByUserSidNamePublish@"}
-{"/rva":2291720,"/size":0,"/vaddr":6444742664,"@id":"??_C@_0CO@LMENDDFK@onecore?2base?2appmodel?2runtime?2sr@"}
+{"/rva":2291736,"/size":0,"/vaddr":6444742680,"@id":"??_C@_0CO@LMENDDFK@onecore?2base?2appmodel?2runtime?2sr@"}
 {"/rva":1937720,"/size":0,"/vaddr":6444388664,"@id":"??_C@_0CO@NFOBKEIF@api?9ms?9win?9rtcore?9ntuser?9wmpoint@"}
 {"/rva":1936480,"/size":0,"/vaddr":6444387424,"@id":"??_C@_0CP@KABGIMDD@api?9ms?9win?9security?9isolationpol@"}
 {"/rva":1875968,"/size":0,"/vaddr":6444326912,"@id":"??_C@_0EG@OFPOIKNF@onecore?2base?2appmodel?2processcre@"}

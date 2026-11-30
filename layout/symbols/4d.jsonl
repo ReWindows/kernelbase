@@ -78,7 +78,7 @@
 {"/rva":2281936,"/size":0,"/vaddr":6444732880,"@id":"??_C@_15EBBJNGIK@?$AGA?$AG?4?$AA?$AA@"}
 {"/rva":1711968,"/size":0,"/vaddr":6444162912,"@id":"??_C@_1BA@NPEHGALP@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
 {"/rva":2279576,"/size":0,"/vaddr":6444730520,"@id":"??_C@_1DI@NCBGGCBD@?$AA?2?$AAN?$AAl?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AAe?$AA?2?$AAA?$AAl?$AAt?$AAe?$AAr?$AAn?$AAa?$AAt?$AAe?$AA?5?$AAS?$AAo?$AAr?$AAt?$AAs?$AA?$AA@"}
-{"/rva":2292656,"/size":0,"/vaddr":6444743600,"@id":"??_C@_1LI@CBMFGPAL@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?5?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs?$AA?2@"}
+{"/rva":2292672,"/size":0,"/vaddr":6444743616,"@id":"??_C@_1LI@CBMFGPAL@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?5?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs?$AA?2@"}
 {"/rva":537408,"/size":0,"/vaddr":6442988352,"@id":"?DiscoveryAsync@@YAJPEAXPEBG1KP6AX0J1111@Z@Z"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?TpmManufacturerId_From_TpmVersionInfo@@YAJIPEAEPEAI@Z"}
 {"/rva":2483584,"/size":0,"/vaddr":6444934528,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDXZEA"}
@@ -140,7 +140,7 @@
 {"/rva":537408,"/size":0,"/vaddr":6442988352,"@id":"SwitchAADLinkedEnrollment"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"TakeOwnershipOnFolder"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"TetheringSetPrivateConnectionSettings"}
-{"/rva":2442196,"/size":0,"/vaddr":6444893140,"@id":"TraceMessage#1"}
+{"/rva":2442164,"/size":0,"/vaddr":6444893108,"@id":"TraceMessage#1"}
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"UnregisterNowPlayingSessionManagerFactory"}
 {"/procedure_size":3,"/rva":527168,"/size":3,"/vaddr":6442978112,"@id":"WsFreeChannel"}
 {"/procedure_size":6,"/rva":539328,"/size":6,"/vaddr":6442990272,"@id":"WsWriteEnvelopeEnd"}
@@ -237,5 +237,5 @@
 {"/rva":567568,"/size":0,"/vaddr":6443018512,"@id":"ext_ms_win_sensors_utilities_private_l1_1_3_PropKeyFindKeyGetNthInt64"}
 {"/rva":567488,"/size":0,"/vaddr":6443018432,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_0_SetupDiGetDeviceInstallParamsW"}
 {"/rva":567456,"/size":32,"/vaddr":6443018400,"@id":"ext_ms_win_wsclient_devlicense_l1_1_1_WSNotifyPackageInstalled"}
-{"/rva":2473296,"/size":0,"/vaddr":6444924240,"@id":"pfnEightBitStringToUnicodeSize"}
+{"/rva":2473288,"/size":0,"/vaddr":6444924232,"@id":"pfnEightBitStringToUnicodeSize"}
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"sqlite3_reset_auto_extension"}

@@ -47,7 +47,7 @@
 {"/rva":2245248,"/size":0,"/vaddr":6444696192,"@id":"??_C@_0CA@IHOCGHGG@WlanInternalNonDisruptiveScanEx?$AA@"}
 {"/rva":2150136,"/size":0,"/vaddr":6444601080,"@id":"??_C@_0CE@KHAKGLJE@ServiceTriggerRetrieveSocketCont@"}
 {"/rva":2031912,"/size":0,"/vaddr":6444482856,"@id":"??_C@_0CE@NOKCIOOP@FaxSetActivityLoggingConfigurati@"}
-{"/rva":2296824,"/size":0,"/vaddr":6444747768,"@id":"??_C@_0CF@FOGAACPA@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5H@"}
+{"/rva":2296920,"/size":0,"/vaddr":6444747864,"@id":"??_C@_0CF@FOGAACPA@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5H@"}
 {"/rva":1751616,"/size":0,"/vaddr":6444202560,"@id":"??_C@_0CF@KPFOOKMB@D3DKMTCheckMultiPlaneOverlaySupp@"}
 {"/rva":1995328,"/size":0,"/vaddr":6444446272,"@id":"??_C@_0CG@BHNOJGFK@DnsRecordListUnmapV4MappedAAAAIn@"}
 {"/rva":1830024,"/size":0,"/vaddr":6444280968,"@id":"??_C@_0CG@CGIJOAHL@BasepAppContainerEnvironmentExte@"}
@@ -73,7 +73,7 @@
 {"/rva":2120096,"/size":0,"/vaddr":6444571040,"@id":"??_C@_0P@IEDCLJPI@VariantToInt32?$AA@"}
 {"/rva":1790832,"/size":0,"/vaddr":6444241776,"@id":"??_C@_0P@KAMGJBMF@AddClusterNode?$AA@"}
 {"/rva":2279932,"/size":0,"/vaddr":6444730876,"@id":"??_C@_15JPHPPDJO@?$AFe?$AF?$IC?$AA?$AA@"}
-{"/rva":2299528,"/size":0,"/vaddr":6444750472,"@id":"??_C@_1BO@MDMBDJMH@?$AA?$CF?$AAs?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
+{"/rva":2299664,"/size":0,"/vaddr":6444750608,"@id":"??_C@_1BO@MDMBDJMH@?$AA?$CF?$AAs?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
 {"/rva":98260,"/size":0,"/vaddr":6442549204,"@id":"?AppendPath@Common@@YAJPEBG0PEAPEAG@Z"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?CDPCreateUserServiceNotificationClientForUser@@YAJ_KPEAPEAPEAX@Z"}
 {"/rva":537584,"/size":0,"/vaddr":6442988528,"@id":"?PAL_IsMachineDomainJoined@Nfp@@YA_NXZ"}
@@ -114,7 +114,7 @@
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"PeerGroupSearchRecords"}
 {"/procedure_size":6,"/rva":537632,"/size":6,"/vaddr":6442988576,"@id":"PrivateGetMimeClassID"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"RegisterPausedHostCallback"}
-{"/rva":2436246,"/size":0,"/vaddr":6444887190,"@id":"ReleaseMutexWhenCallbackReturns"}
+{"/rva":2436214,"/size":0,"/vaddr":6444887158,"@id":"ReleaseMutexWhenCallbackReturns"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"ResourceManagerQueueIsResourceReference"}
 {"/rva":1051808,"/size":0,"/vaddr":6443502752,"@id":"SHGetRestriction"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"SLSetCurrentProductKey"}

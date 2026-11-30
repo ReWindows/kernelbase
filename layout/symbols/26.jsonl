@@ -43,11 +43,11 @@
 {"/rva":2158816,"/size":0,"/vaddr":6444609760,"@id":"??_C@_0BN@ONICPLL@SHGetPropertyStoreFromIDList?$AA@"}
 {"/rva":2104728,"/size":0,"/vaddr":6444555672,"@id":"??_C@_0BP@JHBANKGB@CoGetInterfaceAndReleaseStream?$AA@"}
 {"/rva":1996056,"/size":0,"/vaddr":6444447000,"@id":"??_C@_0CA@IBBJDLF@DnsConnectionUpdateIfIndexTable?$AA@"}
-{"/rva":2298112,"/size":0,"/vaddr":6444749056,"@id":"??_C@_0CE@IOGMNIPL@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5a@"}
+{"/rva":2297976,"/size":0,"/vaddr":6444748920,"@id":"??_C@_0CE@IOGMNIPL@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5a@"}
 {"/rva":2216976,"/size":0,"/vaddr":6444667920,"@id":"??_C@_0CH@KDGHHJAC@IWICBitmapFrameEncode_Initialize@"}
 {"/rva":1912712,"/size":0,"/vaddr":6444363656,"@id":"??_C@_0CM@NNCGOAPA@ext?9ms?9win?9provisioning?9platform@"}
 {"/rva":1782560,"/size":0,"/vaddr":6444233504,"@id":"??_C@_0CP@GPAEPKAE@IsPbmUnregisterAppManagerNotific@"}
-{"/rva":2291664,"/size":0,"/vaddr":6444742608,"@id":"??_C@_0DE@KCIAKACJ@onecore?2base?2appmodel?2runtime?2sr@"}
+{"/rva":2291680,"/size":0,"/vaddr":6444742624,"@id":"??_C@_0DE@KCIAKACJ@onecore?2base?2appmodel?2runtime?2sr@"}
 {"/rva":2206488,"/size":0,"/vaddr":6444657432,"@id":"??_C@_0M@HCPMOEKB@WsWriteNode?$AA@"}
 {"/rva":2184072,"/size":0,"/vaddr":6444635016,"@id":"??_C@_0M@MOECBHCJ@ToUnicodeEx?$AA@"}
 {"/rva":1817528,"/size":0,"/vaddr":6444268472,"@id":"??_C@_0M@ONLMJICF@NtGdiPlgBlt?$AA@"}
@@ -133,7 +133,7 @@
 {"/procedure_size":11,"/rva":1058608,"/size":11,"/vaddr":6443509552,"@id":"VariantToFileTime"}
 {"/procedure_size":3,"/rva":538320,"/size":3,"/vaddr":6442989264,"@id":"VariantToInt32WithDefault"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"VaultCreateItemType"}
-{"/rva":2443521,"/size":0,"/vaddr":6444894465,"@id":"VerSetConditionMask"}
+{"/rva":2443489,"/size":0,"/vaddr":6444894433,"@id":"VerSetConditionMask"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"WFDSConMgrReadCeremonyData"}
 {"/procedure_size":29,"/rva":1053216,"/size":29,"/vaddr":6443504160,"@id":"WSASend"}
 {"/procedure_size":28,"/rva":1051536,"/size":28,"/vaddr":6443502480,"@id":"WinStationGetInitialApplication"}
