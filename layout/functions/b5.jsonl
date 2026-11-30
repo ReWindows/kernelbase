@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":123436,"/size":528,"@id":"ConsoleCreateConnectionObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":816288,"/size":112,"@id":"GetProcessGroupAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131236,"/size":184,"@id":"NlsConvertStringToIntegerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848144,"/size":30,"@id":"PSApplyPropertyChangeToStore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848064,"/size":30,"@id":"PSApplyPropertyChangeToStore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28192,"/size":12,"@id":"PackageSidFromFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218368,"/size":384,"@id":"ParseURLW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851728,"/size":31,"@id":"QueryClsidAssociation"}

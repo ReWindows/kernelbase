@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":76020,"/size":130,"@id":"?DeleteSetting@StateAtom@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131600,"/size":464,"@id":"?FamilyMonikerStringToSid@PackageSid@@SAJPEBUCOMMON_STRING@Common@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78552,"/size":152,"@id":"?FormatPackageRelativeApplicationId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747872,"/size":72,"@id":"?Log_Hr@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748000,"/size":72,"@id":"?Log_Hr@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":764464,"/size":160,"@id":"?PackagePublisherIdFromPublisher@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725976,"/size":184,"@id":"?PathCchRemoveFileSpecA@@YAJPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726104,"/size":184,"@id":"?PathCchRemoveFileSpecA@@YAJPEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77728,"/size":153,"@id":"?ValidateSettingNameInAtom@SettingValidator@@SA?BJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393936,"/size":48,"@id":"CancelWaitableTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441616,"/size":112,"@id":"FindActCtxSectionStringW"}
@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":475792,"/size":20,"@id":"GetCurrentProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456816,"/size":96,"@id":"GetDriveTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691572,"/size":52,"@id":"GetHiragana"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515296,"/size":10,"@id":"NetpLoadFullJoinState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848752,"/size":10,"@id":"PSPropertyBag_ReadBOOL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515184,"/size":10,"@id":"NetpLoadFullJoinState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848544,"/size":10,"@id":"PSPropertyBag_ReadBOOL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450672,"/size":112,"@id":"QueryMemoryResourceNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412640,"/size":64,"@id":"RemoveUnitFromList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438336,"/size":164,"@id":"SetFileInformationByHandle"}

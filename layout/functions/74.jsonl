@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":51696,"/size":237,"@id":"?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6948,"/size":96,"@id":"AddTimeZoneRule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515856,"/size":10,"@id":"DirBind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515840,"/size":10,"@id":"DirBind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254072,"/size":2200,"@id":"GetCalendarInfoWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":762192,"/size":272,"@id":"GetPackagePathOnVolume"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371472,"/size":224,"@id":"GetProcAddressForCaller"}
