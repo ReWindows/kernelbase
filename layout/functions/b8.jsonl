@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22240,"/size":160,"@id":"GetSystemAppDataFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733536,"/size":80,"@id":"K32QueryWorkingSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656480,"/size":732,"@id":"LCMapStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782336,"/size":48,"@id":"VirtualAllocFromApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782320,"/size":48,"@id":"VirtualAllocFromApp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246640,"/size":208,"@id":"WriteStateAtomValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487456,"/size":32,"@id":"__imp_load_GetApplicationRestartSettingsWorker"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":262400,"/size":816,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243232,"/size":528,"@id":"?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705024,"/size":80,"@id":"BasepTpIoCleanupCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775920,"/size":48,"@id":"EnumResourceTypesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775904,"/size":48,"@id":"EnumResourceTypesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4896,"/size":212,"@id":"FoldStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644432,"/size":80,"@id":"IsCharSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126368,"/size":420,"@id":"LoadLibraryExW"}

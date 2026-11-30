@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":266408,"/size":200,"@id":"?GetPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689340,"/size":124,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800156,"/size":84,"@id":"BasepGetConsoleHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800140,"/size":84,"@id":"BasepGetConsoleHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96160,"/size":508,"@id":"FindNLSStringEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774304,"/size":64,"@id":"GetCachedSigningLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807984,"/size":128,"@id":"GetDiskFreeSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774288,"/size":64,"@id":"GetCachedSigningLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807968,"/size":128,"@id":"GetDiskFreeSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215824,"/size":1316,"@id":"GetVolumePathNameInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211632,"/size":80,"@id":"IsCPHashNodeLoaded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86720,"/size":184,"@id":"PathCreateFromUrlW"}

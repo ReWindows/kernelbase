@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":248808,"/size":1272,"@id":"?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177008,"/size":276,"@id":"BasepCopyGetChunkInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":783872,"/size":112,"@id":"CalloutOnFiberStack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783856,"/size":112,"@id":"CalloutOnFiberStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390728,"/size":440,"@id":"CopyOffloadUpdateCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61972,"/size":64,"@id":"CreateLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682644,"/size":76,"@id":"CreateTransientParentChain"}
@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":622400,"/size":112,"@id":"HasPolicyForegroundProcessingCompletedInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312560,"/size":144,"@id":"LocalFileTimeToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645344,"/size":144,"@id":"SHRegCreateUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497040,"/size":160,"@id":"SetHandleCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497072,"/size":240,"@id":"SetHandleCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331136,"/size":176,"@id":"SetThreadErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67616,"/size":96,"@id":"SizeofResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683972,"/size":220,"@id":"TestNameForScriptAndRegion"}

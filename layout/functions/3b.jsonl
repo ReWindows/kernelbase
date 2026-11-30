@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":756900,"/size":232,"@id":"?IsRootValidToWalk@DirectoryTreeWalker@Common@@CAJPEBGPEA_KPEA_N22@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752684,"/size":516,"@id":"?PackageFullNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756884,"/size":232,"@id":"?IsRootValidToWalk@DirectoryTreeWalker@Common@@CAJPEBGPEA_KPEA_N22@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752636,"/size":516,"@id":"?PackageFullNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755424,"/size":104,"@id":"?VisitorCallback@Remover@?A0x4dd326e4@@SAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411136,"/size":64,"@id":"CreateBoundaryDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821104,"/size":80,"@id":"EnableScheduledDiagnostics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821056,"/size":80,"@id":"EnableScheduledDiagnostics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71460,"/size":128,"@id":"FindNamedLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707040,"/size":112,"@id":"FreeConsole"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221648,"/size":276,"@id":"GetFileInformationByHandle"}
@@ -11,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":738096,"/size":112,"@id":"OverrideRoamingDataModificationTimesInRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453456,"/size":16,"@id":"PackageFamilyNameFromId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430144,"/size":48,"@id":"SetKernelObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784944,"/size":208,"@id":"SetThreadSelectedCpuSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784928,"/size":208,"@id":"SetThreadSelectedCpuSets"}

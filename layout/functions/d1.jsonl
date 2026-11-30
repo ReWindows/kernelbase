@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":257576,"/size":40,"@id":"??$AutoPtrDeallocate@VCryptoProvider@Common@@@Common@@YAXPEAVCryptoProvider@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394068,"/size":700,"@id":"?Initialize@Globals@ARI@@SAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276300,"/size":436,"@id":"?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800012,"/size":144,"@id":"BasepCpuSetMasksToIdList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799996,"/size":144,"@id":"BasepCpuSetMasksToIdList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321532,"/size":900,"@id":"CreateDBWinMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240544,"/size":144,"@id":"CreateFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454368,"/size":48,"@id":"EnumSystemLocalesA"}

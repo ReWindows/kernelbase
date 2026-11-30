@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":450592,"/size":16,"@id":"?BeginPanningFeedback@@YAHPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87668,"/size":88,"@id":"?BreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767396,"/size":108,"@id":"?GetUnlockPolicyValue@@YAJPEBGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752624,"/size":60,"@id":"?IsPublisherValid@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767380,"/size":108,"@id":"?GetUnlockPolicyValue@@YAJPEBGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752576,"/size":60,"@id":"?IsPublisherValid@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257716,"/size":240,"@id":"?StartDigest@CryptoProvider@Common@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621872,"/size":112,"@id":"GetAppliedGPOListInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461712,"/size":224,"@id":"GetDateFormatA"}

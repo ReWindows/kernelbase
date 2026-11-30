@@ -1,4 +1,5 @@
 {"@id":"?IsFileSystemObjectTrustable@TrustLabelAceHelpers@@SAJPEBGPEAX_N22PEA_N@Z","symbol_ids":["?IsFileSystemObjectTrustable@TrustLabelAceHelpers@@SAJPEBGPEAX_N22PEA_N@Z"]}
+{"@id":"?Report@Remover@?A0x4dd326e4@@AEAAJPEBGW4ActionType@@J@Z","symbol_ids":["?Report@Remover@?A0x4dd326e4@@AEAAJPEBGW4ActionType@@J@Z"]}
 {"@id":"CloseStateAtom","symbol_ids":["CloseStateAtom"]}
 {"@id":"GetEnvironmentVariableA","symbol_ids":["GetEnvironmentVariableA"]}
 {"@id":"GetLocaleInfoA","symbol_ids":["GetLocaleInfoA"]}

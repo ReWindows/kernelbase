@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":411088,"/size":48,"@id":"FlsAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":688060,"/size":1036,"@id":"GetCurrencyFormatWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":734896,"/size":172,"@id":"GetModuleFileNameExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798928,"/size":288,"@id":"NamedPipeEventSelect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798912,"/size":288,"@id":"NamedPipeEventSelect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319808,"/size":32,"@id":"PathRemoveExtensionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471624,"/size":220,"@id":"PerfpAddOrRemoveCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126788,"/size":284,"@id":"Wow64NtOpenKey"}

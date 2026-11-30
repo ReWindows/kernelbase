@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":735872,"/size":240,"@id":"GetProcessImageFileNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410576,"/size":48,"@id":"GetThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319144,"/size":152,"@id":"InsertLegacyDecomposedCharacter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746032,"/size":80,"@id":"PackageRelativeApplicationIdFromProductId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824704,"/size":32,"@id":"VE_CreateApplicationInformation2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745984,"/size":80,"@id":"PackageRelativeApplicationIdFromProductId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824720,"/size":32,"@id":"VE_CreateApplicationInformation2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483552,"/size":32,"@id":"__imp_load_RemoteRegEnumValueWrapper"}

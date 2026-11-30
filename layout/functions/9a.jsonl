@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":738684,"/size":96,"@id":"?LogWriteSettingError@Logging@@SAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713600,"/size":172,"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772432,"/size":304,"@id":"AccessCheckByTypeAndAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772416,"/size":304,"@id":"AccessCheckByTypeAndAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336280,"/size":948,"@id":"GetNumberString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644512,"/size":96,"@id":"IsCharXDigitW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47952,"/size":112,"@id":"KernelBaseBaseDllInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455328,"/size":16,"@id":"LocalOpenPerformanceText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780960,"/size":32,"@id":"OfferVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780944,"/size":32,"@id":"OfferVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721744,"/size":80,"@id":"PathSkipRootA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129456,"/size":512,"@id":"RegQueryValueExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":709600,"/size":48,"@id":"ScrollConsoleScreenBufferW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":738432,"/size":88,"@id":"SetStateVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821504,"/size":224,"@id":"StrRetToBufW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821488,"/size":192,"@id":"StrRetToBufW"}

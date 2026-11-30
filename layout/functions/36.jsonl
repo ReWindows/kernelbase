@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8992,"/size":24,"@id":"AppContainerUnregisterSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14160,"/size":416,"@id":"GetAppModelVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225584,"/size":440,"@id":"PathRelativePathToW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768496,"/size":80,"@id":"PcwIsNotifierAlive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768480,"/size":80,"@id":"PcwIsNotifierAlive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642176,"/size":80,"@id":"StrCpyNXW"}

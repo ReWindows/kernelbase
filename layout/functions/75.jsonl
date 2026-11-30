@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":333440,"/size":144,"@id":"GetNumberFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68960,"/size":240,"@id":"OutputDebugStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397472,"/size":144,"@id":"PerfCreateInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796448,"/size":384,"@id":"SetTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796432,"/size":384,"@id":"SetTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447344,"/size":168,"@id":"UrlApplySchemeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23736,"/size":164,"@id":"_ExtractVersionResource16WByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492960,"/size":32,"@id":"__imp_load_TermsrvSetValueKey"}

@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":124688,"/size":416,"@id":"ReadFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342624,"/size":120,"@id":"SetConsoleInputExeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478336,"/size":64,"@id":"SetPrivateObjectSecurityEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826320,"/size":96,"@id":"WTSCreateListenerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826416,"/size":64,"@id":"WTSCreateListenerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483520,"/size":32,"@id":"__imp_load_RemoteRegEnumKeyWrapper"}

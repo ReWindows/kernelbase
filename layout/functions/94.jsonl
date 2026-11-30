@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":53244,"/size":204,"@id":"MakeLocHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694680,"/size":104,"@id":"NlsClearAndSpinCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718368,"/size":16,"@id":"PathMatchSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768400,"/size":96,"@id":"PcwClearCounterSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768384,"/size":96,"@id":"PcwClearCounterSetSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466336,"/size":144,"@id":"SHRegOpenUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347312,"/size":96,"@id":"StrRChrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483936,"/size":32,"@id":"__imp_load_BaseDumpAppcompatCacheWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491024,"/size":32,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490976,"/size":32,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray"}

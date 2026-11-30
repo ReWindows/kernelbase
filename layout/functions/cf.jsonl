@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":176064,"/size":48,"@id":"CreateMutexA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14768,"/size":116,"@id":"GetStateRootFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713328,"/size":128,"@id":"PathRenameExtensionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770888,"/size":184,"@id":"PerfpAddMultiCountersBlockToStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770872,"/size":184,"@id":"PerfpAddMultiCountersBlockToStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724224,"/size":400,"@id":"RemapPredefinedHandleInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803648,"/size":96,"@id":"SetComputerNameExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803632,"/size":96,"@id":"SetComputerNameExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495152,"/size":480,"@id":"SwitchToFiberContext"}

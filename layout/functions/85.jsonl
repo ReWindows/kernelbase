@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":739812,"/size":88,"@id":"?ResetStructuredStateLocality@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25508,"/size":28,"@id":"?SetOutputForNoDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAI0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405200,"/size":240,"@id":"AccessCheckAndAuditAlarmW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774064,"/size":80,"@id":"AddResourceAttributeAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774144,"/size":64,"@id":"AddScopedPolicyIDAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774048,"/size":80,"@id":"AddResourceAttributeAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774128,"/size":64,"@id":"AddScopedPolicyIDAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394032,"/size":36,"@id":"BasepValidateExtendedFlagsAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428192,"/size":112,"@id":"CreateProcessAsUserW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22208,"/size":32,"@id":"DefaultHandler"}
@@ -17,5 +17,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":713456,"/size":144,"@id":"SHRegSetUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477840,"/size":160,"@id":"SetThreadGroupAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428672,"/size":48,"@id":"StrToIntExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771536,"/size":120,"@id":"Template_jq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771520,"/size":120,"@id":"Template_jq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246848,"/size":204,"@id":"WriteStateContainerValue"}

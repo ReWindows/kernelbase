@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208528,"/size":240,"@id":"PsmEqualApplication"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454480,"/size":48,"@id":"SetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453728,"/size":48,"@id":"SetThreadpoolThreadMinimum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797520,"/size":544,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797504,"/size":544,"@id":"TzSpecificLocalTimeToSystemTimeEx"}

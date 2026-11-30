@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":745200,"/size":160,"@id":"?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751292,"/size":48,"@id":"?CleanupContextForChildProcess@?A0x14d20acf@@YAXPEAGPEAX11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745152,"/size":160,"@id":"?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306128,"/size":1072,"@id":"GetPhysicallyInstalledSystemMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669584,"/size":656,"@id":"Internal_EnumSystemCodePages"}

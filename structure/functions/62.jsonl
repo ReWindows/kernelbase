@@ -1,4 +1,3 @@
-{"@id":"?DeleteFileW@Remover@?A0x57b13fad@@AEAAJPEBGAEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?DeleteFileW@Remover@?A0x57b13fad@@AEAAJPEBGAEBU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z","symbol_ids":["?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z"]}
 {"@id":"ConvertThreadToFiber","symbol_ids":["ConvertThreadToFiber"]}
 {"@id":"GetModuleFileNameExW","symbol_ids":["GetModuleFileNameExW","K32GetModuleFileNameExW"]}
