@@ -1,15 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":181600,"/size":1114,"@id":"?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73884,"/size":352,"@id":"?FormatApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBG0PEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280032,"/size":404,"@id":"BaseRegOpenClassKeyRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756372,"/size":492,"@id":"CopyReparsePoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424128,"/size":48,"@id":"CreateFiber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1056144,"/size":15,"@id":"CreateUri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835756,"/size":340,"@id":"FreeCalendarEraMem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363168,"/size":32,"@id":"GetTickCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1060752,"/size":15,"@id":"PSPropertyBag_ReadGUID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279904,"/size":404,"@id":"BaseRegOpenClassKeyRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756164,"/size":492,"@id":"CopyReparsePoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424000,"/size":48,"@id":"CreateFiber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1055856,"/size":15,"@id":"CreateUri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835548,"/size":340,"@id":"FreeCalendarEraMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363040,"/size":32,"@id":"GetTickCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060464,"/size":15,"@id":"PSPropertyBag_ReadGUID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137024,"/size":576,"@id":"RegEnumKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157792,"/size":192,"@id":"SHRegOpenUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37152,"/size":16,"@id":"UrlIsNoHistoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520528,"/size":144,"@id":"VirtualFreeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538320,"/size":16,"@id":"sqlite3_column_double"}
-{"/cfg_edges":[],"/instructions":[],"/rva":939344,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520400,"/size":144,"@id":"VirtualFreeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538192,"/size":16,"@id":"sqlite3_column_double"}
+{"/cfg_edges":[],"/instructions":[],"/rva":939136,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >::NotifyFailure"}
