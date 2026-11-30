@@ -3,7 +3,6 @@
 {"@id":"??$ReportTestResult@$02$0EAAAAAAAAAAE@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0EAAAAAAAAAAE@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
 {"@id":"??4?$vector@IV?$allocator@I@utl@@@utl@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$vector@IV?$allocator@I@utl@@@utl@@QEAAAEAV01@$$QEAV01@@Z"]}
-{"@id":"??R<lambda_4e65771f8e9705340bb5e20894095682>@@QEBA@W4callback_options@fc_tson@@@Z","symbol_ids":["??R<lambda_4e65771f8e9705340bb5e20894095682>@@QEBA@W4callback_options@fc_tson@@@Z"]}
 {"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z","StateSpace::Create"]}
 {"@id":"?RecordReturn@details@wil@@YAHJ@Z","symbol_ids":["?RecordReturn@details@wil@@YAHJ@Z"]}
 {"@id":"?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z","symbol_ids":["?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z","AppContainerRegistration::UnregisterSid"]}

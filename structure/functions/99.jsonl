@@ -6,6 +6,7 @@
 {"@id":"?ReportTestAggregateMetrics@TestInProductionTelemetry@details@tip2@@SAXPEBIPEBEPEBG0000G@Z","symbol_ids":["?ReportTestAggregateMetrics@TestInProductionTelemetry@details@tip2@@SAXPEBIPEBEPEBG0000G@Z"]}
 {"@id":"?SetFilePathFullControlByTrustedAC@@YAJPEBG_N0@Z","symbol_ids":["?SetFilePathFullControlByTrustedAC@@YAJPEBG_N0@Z"]}
 {"@id":"?Unsubscribe@StateChangeNotification@@QEAAJXZ","symbol_ids":["?Unsubscribe@StateChangeNotification@@QEAAJXZ","StateChangeNotification::Unsubscribe"]}
+{"@id":"?__clone@?$__func@P6AXXZ$$A6AXXZ@__function@wistd@@UEBAXPEAV?$__base@$$A6AXXZ@23@@Z","symbol_ids":["?__clone@?$__func@P6AXXZ$$A6AXXZ@__function@wistd@@UEBAXPEAV?$__base@$$A6AXXZ@23@@Z"]}
 {"@id":"?start_node@json_writer@details@tson@@QEAAXXZ","symbol_ids":["?start_node@json_writer@details@tson@@QEAAXXZ"]}
 {"@id":"AcquireIAMKey","symbol_ids":["AcquireIAMKey"]}
 {"@id":"AllowSetForegroundWindow","symbol_ids":["AllowSetForegroundWindow","DbgIsSSActive","I_CryptUninstallAsn1Module","ImmDisableIME","InternetAutodialHangup","InternetInitializeAutoProxyDll","IsThreadTSFEventAware","UpdatePerUserSystemParameters","User32InitializeImmEntryTable"]}

@@ -1,6 +1,7 @@
 {"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
 {"@id":"?EfsDllDplAppKeyCachingFeatureEnabled@@YAHPEAH@Z","symbol_ids":["?EfsDllDplAppKeyCachingFeatureEnabled@@YAHPEAH@Z","FaxGetConfigWizardUsed"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Tip2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Tip2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetPeripheralNameByMask@@YAPEAGK@Z","symbol_ids":["?GetPeripheralNameByMask@@YAPEAGK@Z"]}
 {"@id":"?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"]}

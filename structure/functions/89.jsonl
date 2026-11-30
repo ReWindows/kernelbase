@@ -4,6 +4,7 @@
 {"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z","symbol_ids":["?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"]}
 {"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","symbol_ids":["?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","AppXMiniRepository::ReadPackageCapabilities"]}
 {"@id":"?RecordFeatureError@FeatureStateManager@details@wil@@QEAAXIAEBUFEATURE_ERROR@@@Z","symbol_ids":["?RecordFeatureError@FeatureStateManager@details@wil@@QEAAXIAEBUFEATURE_ERROR@@@Z"]}
+{"@id":"?has_subscribers@registry_store@fc@@QEAA_NXZ","symbol_ids":["?has_subscribers@registry_store@fc@@QEAA_NXZ"]}
 {"@id":"AcmEngineCollect","symbol_ids":["AcmEngineCollect"]}
 {"@id":"BasepTpIoCleanupCallback","symbol_ids":["BasepTpIoCleanupCallback"]}
 {"@id":"BuildOtlCache","symbol_ids":["BuildOtlCache"]}

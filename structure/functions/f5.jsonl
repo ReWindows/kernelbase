@@ -23,7 +23,6 @@
 {"@id":"EnumResourceNamesExW","symbol_ids":["EnumResourceNamesExW"]}
 {"@id":"ExecuteSecurityActionHandlerById","symbol_ids":["ExecuteSecurityActionHandlerById"]}
 {"@id":"FWFreeAuthenticationSet","symbol_ids":["FWFreeAuthenticationSet","FwAuthSetFree"]}
-{"@id":"Feature_Servicing_MemoryLeakFix_CopyFile__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_MemoryLeakFix_CopyFile__private_IsEnabledDeviceUsage"]}
 {"@id":"FindExistingVersionInRegistryStore","symbol_ids":["FindExistingVersionInRegistryStore"]}
 {"@id":"FlsSetValue","symbol_ids":["FlsSetValue"]}
 {"@id":"FwFreeCertCriteria","symbol_ids":["FwFreeCertCriteria"]}

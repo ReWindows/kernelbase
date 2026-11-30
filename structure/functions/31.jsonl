@@ -68,3 +68,4 @@
 {"@id":"acmFormatTagDetailsW","symbol_ids":["acmFormatTagDetailsW"]}
 {"@id":"ldap_next_attributeA","symbol_ids":["ldap_next_attributeA"]}
 {"@id":"sqlite3_aggregate_count","symbol_ids":["sqlite3_aggregate_count","sqlite3_vtab_nochange"]}
+{"@id":"wil::details::lambda_call<<lambda_9b51b5ed0d8caa2faeb5cb35e60a6ef1> >::~lambda_call<<lambda_9b51b5ed0d8caa2faeb5cb35e60a6ef1> >","symbol_ids":["wil::details::lambda_call<<lambda_9b51b5ed0d8caa2faeb5cb35e60a6ef1> >::~lambda_call<<lambda_9b51b5ed0d8caa2faeb5cb35e60a6ef1> >"]}

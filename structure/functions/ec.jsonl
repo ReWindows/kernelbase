@@ -25,6 +25,7 @@
 {"@id":"DeviceCredentialInitializeAuthentication","symbol_ids":["DeviceCredentialInitializeAuthentication"]}
 {"@id":"DnsFreeNrptRule","symbol_ids":["DnsFreeNrptRule"]}
 {"@id":"Dns_CreateSocket","symbol_ids":["Dns_CreateSocket"]}
+{"@id":"EXPERIMENTAL_WebAuthNPluginGetAuthenticatorState","symbol_ids":["EXPERIMENTAL_WebAuthNPluginGetAuthenticatorState"]}
 {"@id":"EditResourceCondition","symbol_ids":["EditResourceCondition"]}
 {"@id":"EdpDplUpgradePinInfo","symbol_ids":["EdpDplUpgradePinInfo"]}
 {"@id":"EnumResourceTypesInternal$fin$0","symbol_ids":["EnumResourceTypesInternal$fin$0"]}

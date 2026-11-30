@@ -57,4 +57,3 @@
 {"@id":"WsInitializeMessage","symbol_ids":["WsInitializeMessage"]}
 {"@id":"`anonymous namespace'::LCIEVariantArrayUnpackVars","symbol_ids":["`anonymous namespace'::LCIEVariantArrayUnpackVars"]}
 {"@id":"sqlite3_prepare","symbol_ids":["sqlite3_prepare","sqlite3_prepare_v2"]}
-{"@id":"wil::details::lambda_call<<lambda_d2ee30e59f03e4d35350dddd6e0ac2ff> >::~lambda_call<<lambda_d2ee30e59f03e4d35350dddd6e0ac2ff> >","symbol_ids":["wil::details::lambda_call<<lambda_d2ee30e59f03e4d35350dddd6e0ac2ff> >::~lambda_call<<lambda_d2ee30e59f03e4d35350dddd6e0ac2ff> >"]}

@@ -63,7 +63,7 @@
 {"@id":"ToplGraphMakeRing","symbol_ids":["ToplGraphMakeRing"]}
 {"@id":"UiaProviderForNonClient","symbol_ids":["UiaProviderForNonClient"]}
 {"@id":"ValStateRelease","symbol_ids":["ValStateRelease"]}
-{"@id":"WebAuthNFreePlatformCredentialList","symbol_ids":["WebAuthNFreePlatformCredentialList","WebAuthNPluginFreeGetCredentialsResponse"]}
+{"@id":"WebAuthNFreePlatformCredentialList","symbol_ids":["WebAuthNFreePlatformCredentialList"]}
 {"@id":"WinStationGetUserCredentials","symbol_ids":["WinStationGetUserCredentials"]}
 {"@id":"WlanDeleteProfile","symbol_ids":["WlanDeleteProfile","WwanDeleteProfile"]}
 {"@id":"WwanGetProfileIndex","symbol_ids":["WwanGetProfileIndex"]}

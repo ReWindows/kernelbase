@@ -1,5 +1,6 @@
 {"@id":"?GetNext@Containers@WalkStructuredState@@QEAAJPEAPEAX@Z","symbol_ids":["?GetNext@Containers@WalkStructuredState@@QEAAJPEAPEAX@Z"]}
 {"@id":"?PathCchSkipRootA@@YAJPEBDPEAPEBD@Z","symbol_ids":["?PathCchSkipRootA@@YAJPEBDPEAPEBD@Z"]}
+{"@id":"?PublishWnfForChangeTime@@YAJW4change_time@fc@@_KPEBX@Z","symbol_ids":["?PublishWnfForChangeTime@@YAJW4change_time@fc@@_KPEBX@Z"]}
 {"@id":"?RecordLog@details@wil@@YAHJ@Z","symbol_ids":["?RecordLog@details@wil@@YAHJ@Z"]}
 {"@id":"?fnv_update@details@wil@@YAXAEAIPEBUWilFailureCodeLocation@@@Z","symbol_ids":["?fnv_update@details@wil@@YAXAEAIPEBUWilFailureCodeLocation@@@Z"]}
 {"@id":"?push_back@?$vector_nothrow@Uprocess_marker@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N$$QEAUprocess_marker@?$config_api@Vregistry_store@fc@@@2@@Z","symbol_ids":["?push_back@?$vector_nothrow@Uprocess_marker@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N$$QEAUprocess_marker@?$config_api@Vregistry_store@fc@@@2@@Z"]}

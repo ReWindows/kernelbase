@@ -1,6 +1,7 @@
 {"@id":"??_GStateChangeNotification@@QEAAPEAXI@Z","symbol_ids":["??_GStateChangeNotification@@QEAAPEAXI@Z"]}
 {"@id":"?ConvertToPackageInfo@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z","symbol_ids":["?ConvertToPackageInfo@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z","ARI::DependencyMiniRepository::_PACKAGE_IDENTITY::ConvertToPackageInfo"]}
 {"@id":"?FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?InitializeChannelBasedConnectionForProviderProxy@@YAJPEAUHWND__@@IK@Z","symbol_ids":["?InitializeChannelBasedConnectionForProviderProxy@@YAJPEAUHWND__@@IK@Z"]}
 {"@id":"?PathIsRelativeWorkerA@@YAHPEBD@Z","symbol_ids":["?PathIsRelativeWorkerA@@YAHPEBD@Z"]}
 {"@id":"?ProcessTraceBufferDecrementReferenceDLOAD@@YAKPEBUETW_BUFFER_HEADER@@@Z","symbol_ids":["?ProcessTraceBufferDecrementReferenceDLOAD@@YAKPEBUETW_BUFFER_HEADER@@@Z"]}
