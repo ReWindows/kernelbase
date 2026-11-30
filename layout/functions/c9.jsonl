@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":76276,"/size":579,"@id":"?ParseApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532352,"/size":6,"@id":"CDLocateCSystem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21824,"/size":112,"@id":"CloseStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1028828,"/size":564,"@id":"DeleteVolumeNameForRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":991876,"/size":3607,"@id":"EnumResourceTypesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1028812,"/size":564,"@id":"DeleteVolumeNameForRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":991860,"/size":3607,"@id":"EnumResourceTypesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":735440,"/size":160,"@id":"GetFileVersionInfoExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401712,"/size":48,"@id":"MoveFileWithProgressW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849184,"/size":32,"@id":"PathUnExpandEnvStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849168,"/size":32,"@id":"PathUnExpandEnvStringsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273860,"/size":68,"@id":"StateObjectListClear"}

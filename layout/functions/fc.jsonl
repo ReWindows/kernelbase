@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":534784,"/size":10,"@id":"?GetAutoUpdatePolicy@@YAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68724,"/size":148,"@id":"?OpenProcess@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":911284,"/size":368,"@id":"?PackageNameAndPublisherIdFromFamilyName@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929792,"/size":156,"@id":"?ReportFailure_GetLastErrorHrMsg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":881144,"/size":440,"@id":"?WalkSetting@WalkStructuredState@@CAJPEAXAEBUtag_STATE_ENUM_ITEM@@AEBU_FILETIME@@22@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":911268,"/size":368,"@id":"?PackageNameAndPublisherIdFromFamilyName@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929776,"/size":156,"@id":"?ReportFailure_GetLastErrorHrMsg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":881128,"/size":440,"@id":"?WalkSetting@WalkStructuredState@@CAJPEAXAEBUtag_STATE_ENUM_ITEM@@AEBU_FILETIME@@22@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259252,"/size":68,"@id":"AppModelFreeUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303944,"/size":1248,"@id":"BasepCreateProcessParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473888,"/size":88,"@id":"DeleteTimerQueueTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453592,"/size":88,"@id":"GetInvariantSort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571031,"/size":48,"@id":"GetModuleFileNameA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":870320,"/size":208,"@id":"GetPublisherCacheFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":870304,"/size":208,"@id":"GetPublisherCacheFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553488,"/size":64,"@id":"LeaveCriticalPolicySectionInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140976,"/size":1344,"@id":"LocalBaseRegQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566948,"/size":76,"@id":"OpenJapaneseCalendarKey"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":446448,"/size":64,"@id":"PssWalkMarkerGetPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":760656,"/size":112,"@id":"StrCSpnA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457664,"/size":40,"@id":"TrySubmitThreadpoolCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1000432,"/size":64,"@id":"VirtualAlloc2FromApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1000416,"/size":64,"@id":"VirtualAlloc2FromApp"}

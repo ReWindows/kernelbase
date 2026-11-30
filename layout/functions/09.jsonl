@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":882784,"/size":488,"@id":"?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926836,"/size":2116,"@id":"?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":882768,"/size":488,"@id":"?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926820,"/size":2116,"@id":"?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73904,"/size":832,"@id":"?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAIPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493536,"/size":108,"@id":"AppPolicyGetClrCompat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1044140,"/size":552,"@id":"BaseRegMapClassOnAccessDenied"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1043784,"/size":264,"@id":"BasepGetNameNonVolatileFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044124,"/size":552,"@id":"BaseRegMapClassOnAccessDenied"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1043768,"/size":264,"@id":"BasepGetNameNonVolatileFromReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336464,"/size":424,"@id":"BasepOpenBaseObjectDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":752324,"/size":1679,"@id":"CopyNameGraftNow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524640,"/size":304,"@id":"GetCurrentDirectoryA"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":439088,"/size":112,"@id":"LocaleNameToLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509644,"/size":140,"@id":"MapChineseJapanese"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424320,"/size":224,"@id":"PathIsValidCharW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1058160,"/size":14,"@id":"SHGetFolderPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1058144,"/size":14,"@id":"SHGetFolderPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510432,"/size":128,"@id":"VerifyPackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564788,"/size":18,"@id":"__imp_load_BasepQueryModuleChpeSettings"}

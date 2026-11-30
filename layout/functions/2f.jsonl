@@ -1,16 +1,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":63004,"/size":318,"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928952,"/size":168,"@id":"?GetOSMinVersion@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1044692,"/size":236,"@id":"BaseRegOpenClassKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1034004,"/size":140,"@id":"BasepIsProcessLongPathAwareByManifest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928936,"/size":168,"@id":"?GetOSMinVersion@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044676,"/size":236,"@id":"BaseRegOpenClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033988,"/size":140,"@id":"BasepIsProcessLongPathAwareByManifest"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545984,"/size":368,"@id":"GetCompressedFileSizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827768,"/size":360,"@id":"GetNTFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827752,"/size":360,"@id":"GetNTFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513984,"/size":148,"@id":"GetPackageId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566724,"/size":20,"@id":"HeapFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372612,"/size":324,"@id":"PsspThunkWin32Nt_PROCESS_INFORMATION"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528000,"/size":16,"@id":"RegKrnGetTermsrvRegistryExtensionFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139488,"/size":512,"@id":"RegQueryValueExW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567024,"/size":104,"@id":"SHExpandEnvironmentStringsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":901664,"/size":608,"@id":"SetExtensionProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":901648,"/size":608,"@id":"SetExtensionProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506992,"/size":48,"@id":"SetSecurityDescriptorSacl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549936,"/size":144,"@id":"StringCbCatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174992,"/size":120,"@id":"StringCbLengthW"}
@@ -18,4 +18,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":232160,"/size":12,"@id":"WerRegisterFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106692,"/size":188,"@id":"_VerifySourceString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565058,"/size":18,"@id":"__imp_load_BaseElevationPostProcessing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1053568,"/size":48,"@id":"ext_ms_win_hyperv_hvemulation_l1_1_0_WHvEmulatorCreateEmulator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1053552,"/size":48,"@id":"ext_ms_win_hyperv_hvemulation_l1_1_0_WHvEmulatorCreateEmulator"}

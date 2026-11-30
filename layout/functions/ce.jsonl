@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5008,"/size":317,"@id":"?GetPackagePath_LocalMachine@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50052,"/size":132,"@id":"?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":777904,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":968328,"/size":229,"@id":"?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968312,"/size":229,"@id":"?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527616,"/size":64,"@id":"AddMandatoryAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440752,"/size":256,"@id":"CreateWaitableTimerExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472624,"/size":48,"@id":"GetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":891208,"/size":218,"@id":"LogRuntimePackageFamilyRegistryCorrupt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":891192,"/size":218,"@id":"LogRuntimePackageFamilyRegistryCorrupt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224328,"/size":176,"@id":"ReadSettingsCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392032,"/size":192,"@id":"TzSpecificLocalTimeToSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518644,"/size":236,"@id":"_GetMuiStringCacheID"}

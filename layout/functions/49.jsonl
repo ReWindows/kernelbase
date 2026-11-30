@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":97668,"/size":213,"@id":"?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355152,"/size":224,"@id":"ConsoleLaunchServerProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244976,"/size":288,"@id":"CreateSortVersionDllTableEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1050496,"/size":32,"@id":"ElfReportEventW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1050480,"/size":32,"@id":"ElfReportEventW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528128,"/size":48,"@id":"GetSecurityDescriptorRMControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":990352,"/size":144,"@id":"ObjectPrivilegeAuditAlarmW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1038848,"/size":112,"@id":"QueryIdleProcessorCycleTimeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":986104,"/size":504,"@id":"ReadConsoleInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":990336,"/size":144,"@id":"ObjectPrivilegeAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1038832,"/size":112,"@id":"QueryIdleProcessorCycleTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":986088,"/size":504,"@id":"ReadConsoleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348448,"/size":144,"@id":"SetConsoleMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334548,"/size":108,"@id":"SetConsoleTitleInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794592,"/size":115,"@id":"StringCopyWorkerW#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794576,"/size":115,"@id":"StringCopyWorkerW#2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560185,"/size":18,"@id":"__imp_load_DsUnBindWWorker"}
