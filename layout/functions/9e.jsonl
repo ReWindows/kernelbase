@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":738892,"/size":284,"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738620,"/size":284,"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217344,"/size":351,"@id":"?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287384,"/size":289,"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":961452,"/size":468,"@id":"BaseRegQueryAndMergeValues"}
-{"/cfg_edges":[],"/instructions":[],"/rva":957176,"/size":448,"@id":"BaseValidateDns"}
+{"/cfg_edges":[],"/instructions":[],"/rva":961148,"/size":468,"@id":"BaseRegQueryAndMergeValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":956872,"/size":448,"@id":"BaseValidateDns"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31504,"/size":272,"@id":"CallNamedPipeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501792,"/size":96,"@id":"CheckRemoteDebuggerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492272,"/size":48,"@id":"GetPackagesByPackageFamily"}
@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":543248,"/size":78,"@id":"IsGetDateFormatAWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139904,"/size":1296,"@id":"MapPredefinedHandleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511072,"/size":112,"@id":"QuirkIsEnabledForPackage4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":966512,"/size":10,"@id":"SafeArrayAllocDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808512,"/size":80,"@id":"SetConsoleCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":966208,"/size":10,"@id":"SafeArrayAllocDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808240,"/size":80,"@id":"SetConsoleCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421568,"/size":96,"@id":"VirtualProtect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558056,"/size":32,"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715936,"/size":224,"@id":"wil_details_SetPropertyCacheUsageCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557784,"/size":32,"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715664,"/size":224,"@id":"wil_details_SetPropertyCacheUsageCallback"}

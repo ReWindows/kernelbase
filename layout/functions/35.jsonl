@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159792,"/size":112,"@id":"?IsPublisherIdValid@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":946768,"/size":400,"@id":"DnsHostnameToComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":946464,"/size":400,"@id":"DnsHostnameToComputerNameExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320464,"/size":224,"@id":"FreeLibrary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550888,"/size":48,"@id":"GetInternalJapaneseErasCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386960,"/size":656,"@id":"GetStringTypeExW"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":839520,"/size":64,"@id":"?LogDataStoreError@Logging@@SAJPEBGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795316,"/size":1668,"@id":"BuildCalEraFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839248,"/size":64,"@id":"?LogDataStoreError@Logging@@SAJPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795044,"/size":1668,"@id":"BuildCalEraFromReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515440,"/size":36,"@id":"BuildExplicitAccessWithNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805968,"/size":584,"@id":"CreateConsoleScreenBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805696,"/size":584,"@id":"CreateConsoleScreenBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291872,"/size":1360,"@id":"CreateRemoteThreadEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832800,"/size":80,"@id":"EnumPageFilesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832528,"/size":80,"@id":"EnumPageFilesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260688,"/size":144,"@id":"EnumSubtreeStateCopyKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11920,"/size":308,"@id":"GetStringSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323648,"/size":192,"@id":"GetTimeZoneInformation"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23760,"/size":116,"@id":"NlsWriteEtwEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460272,"/size":128,"@id":"VirtualAllocExNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549398,"/size":12,"@id":"__imp_load_BasepProcessInvalidImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558201,"/size":32,"@id":"`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557929,"/size":32,"@id":"`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547760,"/size":32,"@id":"ext_ms_win_gdi_gdiplus_l1_1_0_GdipAddPathArcI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547984,"/size":32,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath"}
