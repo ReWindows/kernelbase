@@ -8,12 +8,12 @@
 {"/rva":2990888,"/size":0,"/vaddr":6445441832,"@id":"??_C@_09NMGNJJDM@RmRestart@"}
 {"/rva":2822736,"/size":0,"/vaddr":6445273680,"@id":"??_C@_0BA@DLNJLAOH@DnsSetNrptRules@"}
 {"/rva":2926456,"/size":0,"/vaddr":6445377400,"@id":"??_C@_0BA@IHOCENDL@CtfImeToAsciiEx@"}
-{"/rva":2595320,"/size":0,"/vaddr":6445046264,"@id":"??_C@_0BA@JCHLMAFP@NtGdiStretchBlt@"}
+{"/rva":2595384,"/size":0,"/vaddr":6445046328,"@id":"??_C@_0BA@JCHLMAFP@NtGdiStretchBlt@"}
 {"/rva":2978552,"/size":0,"/vaddr":6445429496,"@id":"??_C@_0BA@PMBAJKID@RasGetNapStatus@"}
 {"/rva":2534272,"/size":0,"/vaddr":6444985216,"@id":"??_C@_0BB@HPCJGCJM@ShowGameInviteUI@"}
 {"/rva":2804440,"/size":0,"/vaddr":6445255384,"@id":"??_C@_0BB@INPNJGML@CryptDestroyHash@"}
 {"/rva":3108408,"/size":0,"/vaddr":6445559352,"@id":"??_C@_0BB@KFJHCGCC@_NWLogonSetAdmin@"}
-{"/rva":2597328,"/size":0,"/vaddr":6445048272,"@id":"??_C@_0BB@OFMLMPCM@UpdateICMRegKeyW@"}
+{"/rva":2597392,"/size":0,"/vaddr":6445048336,"@id":"??_C@_0BB@OFMLMPCM@UpdateICMRegKeyW@"}
 {"/rva":3078536,"/size":0,"/vaddr":6445529480,"@id":"??_C@_0BC@GMEBKLBB@WsGetHeapProperty@"}
 {"/rva":2615968,"/size":0,"/vaddr":6445066912,"@id":"??_C@_0BC@IBBEBNIG@TermsrvRestoreKey@"}
 {"/rva":3070336,"/size":0,"/vaddr":6445521280,"@id":"??_C@_0BC@ICPKFDEP@ToplIterGetObject@"}
@@ -25,7 +25,7 @@
 {"/rva":3044400,"/size":0,"/vaddr":6445495344,"@id":"??_C@_0BD@JLCKBONL@IsUSPropValPresent@"}
 {"/rva":2628536,"/size":0,"/vaddr":6445079480,"@id":"??_C@_0BE@FDHOHHGD@RealGetWindowClassA@"}
 {"/rva":3133816,"/size":0,"/vaddr":6445584760,"@id":"??_C@_0BE@GOLDJCHI@RegConnectRegistryW@"}
-{"/rva":2599136,"/size":0,"/vaddr":6445050080,"@id":"??_C@_0BF@DCNGLONG@ExtSelectClipRgnImpl@"}
+{"/rva":2599200,"/size":0,"/vaddr":6445050144,"@id":"??_C@_0BF@DCNGLONG@ExtSelectClipRgnImpl@"}
 {"/rva":3108912,"/size":0,"/vaddr":6445559856,"@id":"??_C@_0BF@FIHALLFA@WinStationShadowStop@"}
 {"/rva":2845800,"/size":0,"/vaddr":6445296744,"@id":"??_C@_0BF@LAMCAIB@JetGetRecordPosition@"}
 {"/rva":2977856,"/size":0,"/vaddr":6445428800,"@id":"??_C@_0BF@MPJGFFNN@RasTriggerConnection@"}

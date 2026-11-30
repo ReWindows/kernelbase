@@ -22,7 +22,7 @@
 {"/rva":2509432,"/size":0,"/vaddr":6444960376,"@id":"??_C@_0BD@FKIKDLOJ@InternalIrotRevoke@"}
 {"/rva":2858520,"/size":0,"/vaddr":6445309464,"@id":"??_C@_0BD@JMJINBLN@FwIpV4SubNetDecode@"}
 {"/rva":2500856,"/size":0,"/vaddr":6444951800,"@id":"??_C@_0BD@NGNOILAG@ReadStateAtomValue@"}
-{"/rva":2596784,"/size":0,"/vaddr":6445047728,"@id":"??_C@_0BD@ODODHDDE@SetBrushAttributes@"}
+{"/rva":2596848,"/size":0,"/vaddr":6445047792,"@id":"??_C@_0BD@ODODHDDE@SetBrushAttributes@"}
 {"/rva":2898256,"/size":0,"/vaddr":6445349200,"@id":"??_C@_0BE@EDGIKIJN@I_NetLogonSendToSam@"}
 {"/rva":2512152,"/size":0,"/vaddr":6444963096,"@id":"??_C@_0BE@GLODNBHG@PopIoRingCompletion@"}
 {"/rva":2816304,"/size":0,"/vaddr":6445267248,"@id":"??_C@_0BE@IAKBALCF@DismGetCapabilities@"}
@@ -45,7 +45,7 @@
 {"/rva":3076720,"/size":0,"/vaddr":6445527664,"@id":"??_C@_0BI@BKJAOAIL@WsSetFaultErrorProperty@"}
 {"/rva":3117720,"/size":0,"/vaddr":6445568664,"@id":"??_C@_0BI@IEMBIMGJ@WlanGetSecuritySettings@"}
 {"/rva":2621176,"/size":0,"/vaddr":6445072120,"@id":"??_C@_0BI@LOEELAMK@MsiQueryComponentStateW@"}
-{"/rva":2604952,"/size":0,"/vaddr":6445055896,"@id":"??_C@_0BJ@GHOIOKON@NtGdiDdGetMoCompBuffInfo@"}
+{"/rva":2605016,"/size":0,"/vaddr":6445055960,"@id":"??_C@_0BJ@GHOIOKON@NtGdiDdGetMoCompBuffInfo@"}
 {"/rva":2781600,"/size":0,"/vaddr":6445232544,"@id":"??_C@_0BJ@HEFECHHL@CAFreeCertTypeExtensions@"}
 {"/rva":2983776,"/size":0,"/vaddr":6445434720,"@id":"??_C@_0BJ@IIBADHCK@HamDebugTerminatePackage@"}
 {"/rva":2940112,"/size":0,"/vaddr":6445391056,"@id":"??_C@_0BJ@INGOLOCK@ReplicaLinkSizeFromParts@"}
@@ -54,7 +54,7 @@
 {"/rva":3072632,"/size":0,"/vaddr":6445523576,"@id":"??_C@_0BK@BLLKPPBC@WdiLaunchQueuedResolution@"}
 {"/rva":2658632,"/size":0,"/vaddr":6445109576,"@id":"??_C@_0BK@CHFEIDDE@MemUtilQueryProcessCommit@"}
 {"/rva":3122344,"/size":0,"/vaddr":6445573288,"@id":"??_C@_0BK@DBDMHIED@WlanLowPrivEnumInterfaces@"}
-{"/rva":2601336,"/size":0,"/vaddr":6445052280,"@id":"??_C@_0BK@GPNDKHGG@GetEnhMetaFilePixelFormat@"}
+{"/rva":2601400,"/size":0,"/vaddr":6445052344,"@id":"??_C@_0BK@GPNDKHGG@GetEnhMetaFilePixelFormat@"}
 {"/rva":2987392,"/size":0,"/vaddr":6445438336,"@id":"??_C@_0BL@DDCFKIKA@RpcMgmtInqServerPrincNameW@"}
 {"/rva":2545144,"/size":0,"/vaddr":6444996088,"@id":"??_C@_0BL@HNEIEGHI@UnregisterScaleChangeEvent@"}
 {"/rva":3018112,"/size":0,"/vaddr":6445469056,"@id":"??_C@_0BL@PJCEPFCL@SHTaskPoolAllowThreadReuse@"}

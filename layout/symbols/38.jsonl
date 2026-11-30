@@ -31,7 +31,7 @@
 {"/rva":2574872,"/size":0,"/vaddr":6445025816,"@id":"??_C@_0BH@JPHJNNII@ManageCI_ValidateState@"}
 {"/rva":3170832,"/size":0,"/vaddr":6445621776,"@id":"??_C@_0BI@CFNLKLCH@ReadSettingFromAtom?5?$CFws@"}
 {"/rva":3054896,"/size":0,"/vaddr":6445505840,"@id":"??_C@_0BI@DFKBFLJE@GetProcessWindowStation@"}
-{"/rva":2596448,"/size":0,"/vaddr":6445047392,"@id":"??_C@_0BI@OJMFBBLL@ScriptGetFontScriptTags@"}
+{"/rva":2596512,"/size":0,"/vaddr":6445047456,"@id":"??_C@_0BI@OJMFBBLL@ScriptGetFontScriptTags@"}
 {"/rva":2609848,"/size":0,"/vaddr":6445060792,"@id":"??_C@_0BJ@GKDOMFNP@HamHostIdCreateSingleUse@"}
 {"/rva":2501240,"/size":0,"/vaddr":6444952184,"@id":"??_C@_0BJ@JJHNMPAI@GetAlternatePackageRoots@"}
 {"/rva":2819144,"/size":0,"/vaddr":6445270088,"@id":"??_C@_0BK@DMGCGEKJ@SystemTimeToISO8601String@"}
@@ -49,7 +49,7 @@
 {"/rva":2971632,"/size":0,"/vaddr":6445422576,"@id":"??_C@_0BP@BADFEIMF@PropVariantToStringWithDefault@"}
 {"/rva":2553216,"/size":0,"/vaddr":6445004160,"@id":"??_C@_0BP@DAHMEGNE@VideoCodecsXboxFeaturesEnabled@"}
 {"/rva":2641096,"/size":0,"/vaddr":6445092040,"@id":"??_C@_0BP@FJEGCCGA@LsapAdtMergeAuditPolicyOptions@"}
-{"/rva":2594872,"/size":0,"/vaddr":6445045816,"@id":"??_C@_0BP@HADPPPKM@NtGdiSetDIBitsToDeviceInternal@"}
+{"/rva":2594936,"/size":0,"/vaddr":6445045880,"@id":"??_C@_0BP@HADPPPKM@NtGdiSetDIBitsToDeviceInternal@"}
 {"/rva":2913480,"/size":0,"/vaddr":6445364424,"@id":"??_C@_0CA@MNMCAMOE@MFCreateSensorProfileCollection@"}
 {"/rva":2911304,"/size":0,"/vaddr":6445362248,"@id":"??_C@_0CB@CLMCNNHE@MFCreateMediaBufferFromMediaTyp@"}
 {"/rva":2989728,"/size":0,"/vaddr":6445440672,"@id":"??_C@_0CB@OANBLPHK@MesDecodeIncrementalHandleCreat@"}
@@ -71,7 +71,7 @@
 {"/rva":2698616,"/size":0,"/vaddr":6445149560,"@id":"??_C@_0L@NDNMEOLA@rasman?4dll@"}
 {"/rva":2887808,"/size":0,"/vaddr":6445338752,"@id":"??_C@_0N@NLEGAHGJ@ImmGetHotKey@"}
 {"/rva":2545696,"/size":0,"/vaddr":6444996640,"@id":"??_C@_0N@NNIHICEG@ILFindLastID@"}
-{"/rva":2599072,"/size":0,"/vaddr":6445050016,"@id":"??_C@_0O@EMDKKGLM@EudcLoadLinkW@"}
+{"/rva":2599136,"/size":0,"/vaddr":6445050080,"@id":"??_C@_0O@EMDKKGLM@EudcLoadLinkW@"}
 {"/rva":3036240,"/size":0,"/vaddr":6445487184,"@id":"??_C@_0O@GMPEBEDK@TbDeleteEvent@"}
 {"/rva":3064456,"/size":0,"/vaddr":6445515400,"@id":"??_C@_0O@HPIAPJGK@IsThemeActive@"}
 {"/rva":2619048,"/size":0,"/vaddr":6445069992,"@id":"??_C@_0O@JCHJNBIG@SetInputFocus@"}

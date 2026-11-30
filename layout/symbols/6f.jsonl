@@ -55,9 +55,9 @@
 {"/rva":2612560,"/size":0,"/vaddr":6445063504,"@id":"??_C@_0BN@EOFCOIBG@HcnModifyGuestNetworkService@"}
 {"/rva":2612408,"/size":0,"/vaddr":6445063352,"@id":"??_C@_0BN@HEFLMMNG@HcnCreateGuestNetworkService@"}
 {"/rva":2824048,"/size":0,"/vaddr":6445274992,"@id":"??_C@_0BN@HJPKPNH@DnsNetworkInfo_CreateFromFAZ@"}
-{"/rva":2604352,"/size":0,"/vaddr":6445055296,"@id":"??_C@_0BO@BBEGNHHF@NtGdiDdCreateDirectDrawObject@"}
+{"/rva":2604416,"/size":0,"/vaddr":6445055360,"@id":"??_C@_0BO@BBEGNHHF@NtGdiDdCreateDirectDrawObject@"}
 {"/rva":2553400,"/size":0,"/vaddr":6445004344,"@id":"??_C@_0BO@KGJLAJCI@XboxGetAsyncComputeShaderCaps@"}
-{"/rva":2604384,"/size":0,"/vaddr":6445055328,"@id":"??_C@_0BO@MKJMLAMB@NtGdiDdCreateFullscreenSprite@"}
+{"/rva":2604448,"/size":0,"/vaddr":6445055392,"@id":"??_C@_0BO@MKJMLAMB@NtGdiDdCreateFullscreenSprite@"}
 {"/rva":2810112,"/size":0,"/vaddr":6445261056,"@id":"??_C@_0BO@OAHBBK@DeviceCredentialGetDeviceInfo@"}
 {"/rva":2921024,"/size":0,"/vaddr":6445371968,"@id":"??_C@_0BO@OJJLGLOL@ResourceManagerQueueGetString@"}
 {"/rva":2783320,"/size":0,"/vaddr":6445234264,"@id":"??_C@_0BP@KGNEOGMG@CM_Get_Resource_Conflict_Count@"}

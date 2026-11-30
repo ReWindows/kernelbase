@@ -20,7 +20,7 @@
 {"/rva":3105544,"/size":0,"/vaddr":6445556488,"@id":"??_C@_0BC@MLGNOIP@sqlite3_db_handle@"}
 {"/rva":3020512,"/size":0,"/vaddr":6445471456,"@id":"??_C@_0BD@CKNMNKGC@SHEmptyRecycleBinW@"}
 {"/rva":2633816,"/size":0,"/vaddr":6445084760,"@id":"??_C@_0BD@KCCPGEPC@CrmActivityRequest@"}
-{"/rva":2596672,"/size":0,"/vaddr":6445047616,"@id":"??_C@_0BD@LNPFICCO@SelectClipPathImpl@"}
+{"/rva":2596736,"/size":0,"/vaddr":6445047680,"@id":"??_C@_0BD@LNPFICCO@SelectClipPathImpl@"}
 {"/rva":2629384,"/size":0,"/vaddr":6445080328,"@id":"??_C@_0BD@MPIAJHFP@GetActiveObjectExt@"}
 {"/rva":2986608,"/size":0,"/vaddr":6445437552,"@id":"??_C@_0BE@IHAFLBOP@RpcServerTestCancel@"}
 {"/rva":2841256,"/size":0,"/vaddr":6445292200,"@id":"??_C@_0BE@IILHKCDE@EfsUIUtilSelectCard@"}
@@ -80,7 +80,7 @@
 {"/rva":2548200,"/size":0,"/vaddr":6444999144,"@id":"??_C@_0CD@LAFCLIDP@STORAGE_SHOpenFolderAndSelectIt@"}
 {"/rva":2736024,"/size":0,"/vaddr":6445186968,"@id":"??_C@_0CD@NKPCOEFD@ext?9ms?9win?9advapi32?9lsa?9l1?91?91?4@"}
 {"/rva":2938528,"/size":0,"/vaddr":6445389472,"@id":"??_C@_0CD@NMIGNDME@NsiEnumerateObjectsAllParameter@"}
-{"/rva":2603744,"/size":0,"/vaddr":6445054688,"@id":"??_C@_0CD@PFPNJDGO@NtGdiCreateSessionMappedDIBSect@"}
+{"/rva":2603808,"/size":0,"/vaddr":6445054752,"@id":"??_C@_0CD@PFPNJDGO@NtGdiCreateSessionMappedDIBSect@"}
 {"/rva":3048512,"/size":0,"/vaddr":6445499456,"@id":"??_C@_0CD@PMECEBLH@UnregisterPowerSettingNotificat@"}
 {"/rva":3122528,"/size":0,"/vaddr":6445573472,"@id":"??_C@_0CE@BBAFIJBM@WldpQueryWindowsLockdownRestric@"}
 {"/rva":2585104,"/size":0,"/vaddr":6445036048,"@id":"??_C@_0CF@GCHANCDB@EnableDesktopAppXDebuggingForPa@"}

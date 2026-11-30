@@ -31,7 +31,7 @@
 {"/rva":2572072,"/size":0,"/vaddr":6445023016,"@id":"??_C@_0BJ@JDPHLJPC@BluetoothGATTGetServices@"}
 {"/rva":3111504,"/size":0,"/vaddr":6445562448,"@id":"??_C@_0BK@EBIIMJLO@WinStationGetAllSessionsW@"}
 {"/rva":2940288,"/size":0,"/vaddr":6445391232,"@id":"??_C@_0BK@NHPFMOP@NameMatchedStringNameOnly@"}
-{"/rva":2605520,"/size":0,"/vaddr":6445056464,"@id":"??_C@_0BM@EECOGDKA@NtGdiDdWaitForVerticalBlank@"}
+{"/rva":2605584,"/size":0,"/vaddr":6445056528,"@id":"??_C@_0BM@EECOGDKA@NtGdiDdWaitForVerticalBlank@"}
 {"/rva":2928208,"/size":0,"/vaddr":6445379152,"@id":"??_C@_0BM@FOBAIHAN@MsiEnumComponentQualifiersW@"}
 {"/rva":2775624,"/size":0,"/vaddr":6445226568,"@id":"??_C@_0BM@LPNKNGAH@BrInitializeBrokerInstance2@"}
 {"/rva":2612912,"/size":0,"/vaddr":6445063856,"@id":"??_C@_0BN@BAAFBAOK@HcsExportLegacyWritableLayer@"}

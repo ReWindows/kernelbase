@@ -37,7 +37,7 @@
 {"/rva":2507792,"/size":0,"/vaddr":6444958736,"@id":"??_C@_0BI@GBIFIJIM@CoGetModuleArchitecture@"}
 {"/rva":2895064,"/size":0,"/vaddr":6445346008,"@id":"??_C@_0BI@KECNJDDE@NetpSetLsaPrimaryDomain@"}
 {"/rva":2646520,"/size":0,"/vaddr":6445097464,"@id":"??_C@_0BI@KNLHDOFC@CamConnectCandidateUser@"}
-{"/rva":2591456,"/size":0,"/vaddr":6445042400,"@id":"??_C@_0BI@NEJGMNMJ@NtGdiFONTOBJ_cGetGlyphs@"}
+{"/rva":2591520,"/size":0,"/vaddr":6445042464,"@id":"??_C@_0BI@NEJGMNMJ@NtGdiFONTOBJ_cGetGlyphs@"}
 {"/rva":3140048,"/size":0,"/vaddr":6445590992,"@id":"??_C@_0BJ@ECIKFEOL@AllocateAndInitializeSid@"}
 {"/rva":2802904,"/size":0,"/vaddr":6445253848,"@id":"??_C@_0BJ@FHGNDBOP@NgcCreateContainerSilent@"}
 {"/rva":3057944,"/size":0,"/vaddr":6445508888,"@id":"??_C@_0BK@FCAADGPI@DeregisterShellHookWindow@"}

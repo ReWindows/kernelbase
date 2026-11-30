@@ -11,7 +11,7 @@
 {"/rva":2701832,"/size":0,"/vaddr":6445152776,"@id":"??_C@_0BB@PAOINDHP@fveskybackup?4dll@"}
 {"/rva":2954264,"/size":0,"/vaddr":6445405208,"@id":"??_C@_0BB@PCIMLAAE@CoGetCallContext@"}
 {"/rva":2614024,"/size":0,"/vaddr":6445064968,"@id":"??_C@_0BB@PDJALGIK@WHvUnmapGpaRange@"}
-{"/rva":2597216,"/size":0,"/vaddr":6445048160,"@id":"??_C@_0BC@BJFCNBGC@StretchDIBitsImpl@"}
+{"/rva":2597280,"/size":0,"/vaddr":6445048224,"@id":"??_C@_0BC@BJFCNBGC@StretchDIBitsImpl@"}
 {"/rva":2535368,"/size":0,"/vaddr":6444986312,"@id":"??_C@_0BC@HLNEHNKO@mciGetCreatorTask@"}
 {"/rva":2852320,"/size":0,"/vaddr":6445303264,"@id":"??_C@_0BC@LIGFHEAA@FwGetVersionField@"}
 {"/rva":2646176,"/size":0,"/vaddr":6445097120,"@id":"??_C@_0BC@MFLCMJGG@EnumerateFeatures@"}
@@ -52,7 +52,7 @@
 {"/rva":2790992,"/size":0,"/vaddr":6445241936,"@id":"??_C@_0BK@FOHIKEDB@ImageList_SetOverlayImage@"}
 {"/rva":2944416,"/size":0,"/vaddr":6445395360,"@id":"??_C@_0BK@JIIKKIIF@DsFreePasswordCredentials@"}
 {"/rva":3090360,"/size":0,"/vaddr":6445541304,"@id":"??_C@_0BK@PNILOOFB@PrivacySetZonePreferenceW@"}
-{"/rva":2602624,"/size":0,"/vaddr":6445053568,"@id":"??_C@_0BL@BFONFPGP@NtGdiBRUSHOBJ_DeleteRbrush@"}
+{"/rva":2602688,"/size":0,"/vaddr":6445053632,"@id":"??_C@_0BL@BFONFPGP@NtGdiBRUSHOBJ_DeleteRbrush@"}
 {"/rva":3005480,"/size":0,"/vaddr":6445456424,"@id":"??_C@_0BL@HFACIIFA@EnumerateSecurityPackagesA@"}
 {"/rva":2975168,"/size":0,"/vaddr":6445426112,"@id":"??_C@_0BM@CEDMJODE@InitVariantFromGUIDAsString@"}
 {"/rva":2532576,"/size":0,"/vaddr":6444983520,"@id":"??_C@_0BN@KEHKDJFL@D3DKMTDestroyTrackedWorkload@"}

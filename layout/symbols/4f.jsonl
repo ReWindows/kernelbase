@@ -32,7 +32,7 @@
 {"/rva":2980864,"/size":0,"/vaddr":6445431808,"@id":"??_C@_0BF@MCDLAPOA@RegWinStationQueryEx@"}
 {"/rva":3168144,"/size":0,"/vaddr":6445619088,"@id":"??_C@_0BF@MHGMKAKC@GetSharedLocalFolder@"}
 {"/rva":2928688,"/size":0,"/vaddr":6445379632,"@id":"??_C@_0BF@POBOAJN@LsdnQueryObjDimRange@"}
-{"/rva":2605576,"/size":0,"/vaddr":6445056520,"@id":"??_C@_0BG@IILFPNPO@NtGdiDeleteColorSpace@"}
+{"/rva":2605640,"/size":0,"/vaddr":6445056584,"@id":"??_C@_0BG@IILFPNPO@NtGdiDeleteColorSpace@"}
 {"/rva":3082832,"/size":0,"/vaddr":6445533776,"@id":"??_C@_0BG@POMPDMFF@WerUIGetUserSelection@"}
 {"/rva":3084824,"/size":0,"/vaddr":6445535768,"@id":"??_C@_0BH@BJCNKPBN@WinBioSetMSACredential@"}
 {"/rva":2635024,"/size":0,"/vaddr":6445085968,"@id":"??_C@_0BH@BNCELKE@GetWindowsUpdateServer@"}
@@ -40,7 +40,7 @@
 {"/rva":3084432,"/size":0,"/vaddr":6445535376,"@id":"??_C@_0BH@OCJGMJDN@WIMSetImageInformation@"}
 {"/rva":2664040,"/size":0,"/vaddr":6445114984,"@id":"??_C@_0BH@OOPJGKD@SetStatusBarVisibility@"}
 {"/rva":2996216,"/size":0,"/vaddr":6445447160,"@id":"??_C@_0BI@KNOPKIEF@SampReplaceUserV1aFixed@"}
-{"/rva":2595160,"/size":0,"/vaddr":6445046104,"@id":"??_C@_0BJ@CIMFCKBJ@NtGdiSetSystemPaletteUse@"}
+{"/rva":2595224,"/size":0,"/vaddr":6445046168,"@id":"??_C@_0BJ@CIMFCKBJ@NtGdiSetSystemPaletteUse@"}
 {"/rva":2858760,"/size":0,"/vaddr":6445309704,"@id":"??_C@_0BJ@KAHDKHGP@FwIcfIpV4SubNetsCanonize@"}
 {"/rva":2787488,"/size":0,"/vaddr":6445238432,"@id":"??_C@_0BK@KIOJCCFC@CfGetSyncRootInfoByHandle@"}
 {"/rva":2978392,"/size":0,"/vaddr":6445429336,"@id":"??_C@_0BK@OMDMJPBO@RasGetSubEntryPropertiesW@"}

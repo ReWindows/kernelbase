@@ -39,7 +39,7 @@
 {"/rva":2958648,"/size":0,"/vaddr":6445409592,"@id":"??_C@_0BH@OHCGHDLF@PeerGroupSearchRecords@"}
 {"/rva":2576144,"/size":0,"/vaddr":6445027088,"@id":"??_C@_0BI@GNOIJIJL@FreeClusFaultDomainInfo@"}
 {"/rva":2556584,"/size":0,"/vaddr":6445007528,"@id":"??_C@_0BI@MDBHFHKC@SRCache_DuplicateBuffer@"}
-{"/rva":2605352,"/size":0,"/vaddr":6445056296,"@id":"??_C@_0BI@PMGMDDKF@NtGdiDdSetExclusiveMode@"}
+{"/rva":2605416,"/size":0,"/vaddr":6445056360,"@id":"??_C@_0BI@PMGMDDKF@NtGdiDdSetExclusiveMode@"}
 {"/rva":2938736,"/size":0,"/vaddr":6445389680,"@id":"??_C@_0BJ@BGINFCIL@showInAddressBookArrayV1@"}
 {"/rva":2933968,"/size":0,"/vaddr":6445384912,"@id":"??_C@_0BJ@FBFCENAF@NetGetAadJoinInformation@"}
 {"/rva":2800000,"/size":0,"/vaddr":6445250944,"@id":"??_C@_0BJ@GAHPFCHP@CertAddStoreToCollection@"}
@@ -92,7 +92,7 @@
 {"/rva":2881000,"/size":0,"/vaddr":6445331944,"@id":"??_C@_0O@JMIJJADC@HttpTerminate@"}
 {"/rva":3133712,"/size":0,"/vaddr":6445584656,"@id":"??_C@_0O@NNILLHLD@RegCreateKeyW@"}
 {"/rva":3100576,"/size":0,"/vaddr":6445551520,"@id":"??_C@_0P@CCKEHMCA@DeleteMonitorW@"}
-{"/rva":2591008,"/size":0,"/vaddr":6445041952,"@id":"??_C@_0P@EGDKGHMM@NtGdiEngPlgBlt@"}
+{"/rva":2591072,"/size":0,"/vaddr":6445042016,"@id":"??_C@_0P@EGDKGHMM@NtGdiEngPlgBlt@"}
 {"/rva":2962616,"/size":0,"/vaddr":6445413560,"@id":"??_C@_0P@JBAEDLJO@SavePdmPrinter@"}
 {"/rva":2921360,"/size":0,"/vaddr":6445372304,"@id":"??_C@_0P@LNINPENJ@acmFormatEnumW@"}
 {"/rva":3163376,"/size":0,"/vaddr":6445614320,"@id":"??_C@_15IBNHOOMC@?$AAJ?$AA?0@"}

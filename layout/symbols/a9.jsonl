@@ -68,7 +68,7 @@
 {"/rva":3174160,"/size":0,"/vaddr":6445625104,"@id":"??_C@_0CA@GKCJCKCP@RtlStringCchPrintfW?5?$CFws?5size?5?$CFu@"}
 {"/rva":2727776,"/size":0,"/vaddr":6445178720,"@id":"??_C@_0CB@BHEOJNMK@ext?9ms?9win?9dwmapi?9ext?9l1?91?91?4dl@"}
 {"/rva":2716296,"/size":0,"/vaddr":6445167240,"@id":"??_C@_0CC@FDKMLCAG@ext?9ms?9win?9odbc?9odbc32?9l1?91?90?4d@"}
-{"/rva":2606128,"/size":0,"/vaddr":6445057072,"@id":"??_C@_0CC@PMEFAKB@NtGdiDvpGetVideoPortOutputForma@"}
+{"/rva":2606192,"/size":0,"/vaddr":6445057136,"@id":"??_C@_0CC@PMEFAKB@NtGdiDvpGetVideoPortOutputForma@"}
 {"/rva":2851512,"/size":0,"/vaddr":6445302456,"@id":"??_C@_0CF@HOGGBAFI@NetworkIsolationGetEnterpriseId@"}
 {"/rva":3044224,"/size":0,"/vaddr":6445495168,"@id":"??_C@_0CF@KNLBDPLO@RemoveStaleChangeTrackingDataOn@"}
 {"/rva":2757016,"/size":0,"/vaddr":6445207960,"@id":"??_C@_0CG@JHDJOFEN@api?9ms?9win?9base?9bootconfig?9l1?91@"}

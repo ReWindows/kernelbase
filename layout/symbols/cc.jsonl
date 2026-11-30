@@ -17,12 +17,12 @@
 {"/rva":2702016,"/size":0,"/vaddr":6445152960,"@id":"??_C@_0BE@CLODBHOL@extrasxmlparser?4dll@"}
 {"/rva":2615920,"/size":0,"/vaddr":6445066864,"@id":"??_C@_0BE@DHCHGJEC@TermsrvOpenRegEntry@"}
 {"/rva":2936640,"/size":0,"/vaddr":6445387584,"@id":"??_C@_0BE@EABBJJIM@NgcRecoverPinSilent@"}
-{"/rva":2593288,"/size":0,"/vaddr":6445044232,"@id":"??_C@_0BE@EGDFPNCH@NtGdiGetUFIPathname@"}
+{"/rva":2593352,"/size":0,"/vaddr":6445044296,"@id":"??_C@_0BE@EGDFPNCH@NtGdiGetUFIPathname@"}
 {"/rva":2823536,"/size":0,"/vaddr":6445274480,"@id":"??_C@_0BE@NCAJAMKE@DnsRecordSetCompare@"}
 {"/rva":2996664,"/size":0,"/vaddr":6445447608,"@id":"??_C@_0BF@CMAGAABF@SampQueryPolicyValue@"}
 {"/rva":2505776,"/size":0,"/vaddr":6444956720,"@id":"??_C@_0BF@HIDAHLID@BiPtActivateWorkItem@"}
 {"/rva":2944392,"/size":0,"/vaddr":6445395336,"@id":"??_C@_0BF@IDONLLAG@DsFreeSchemaGuidMapA@"}
-{"/rva":2602936,"/size":0,"/vaddr":6445053880,"@id":"??_C@_0BF@JBLKLEOF@NtGdiChangeGhostFont@"}
+{"/rva":2603000,"/size":0,"/vaddr":6445053944,"@id":"??_C@_0BF@JBLKLEOF@NtGdiChangeGhostFont@"}
 {"/rva":3124648,"/size":0,"/vaddr":6445575592,"@id":"??_C@_0BG@DCIFGHGB@WSALookupServiceNextW@"}
 {"/rva":2521040,"/size":0,"/vaddr":6444971984,"@id":"??_C@_0BG@GDMHJBOI@PathIsUNCServerShareA@"}
 {"/rva":2789808,"/size":0,"/vaddr":6445240752,"@id":"??_C@_0BG@GJMHAPIC@ClusterGroupCloseEnum@"}

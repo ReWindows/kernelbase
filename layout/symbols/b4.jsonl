@@ -6,7 +6,7 @@
 {"/rva":3103888,"/size":0,"/vaddr":6445554832,"@id":"??_C@_0BA@IJNJAEAE@sqlite3_realloc@"}
 {"/rva":2523832,"/size":0,"/vaddr":6444974776,"@id":"??_C@_0BB@ECEGDADH@RoOriginateError@"}
 {"/rva":3124240,"/size":0,"/vaddr":6445575184,"@id":"??_C@_0BB@HCDOFLJ@WSCEnumProtocols@"}
-{"/rva":2594800,"/size":0,"/vaddr":6445045744,"@id":"??_C@_0BB@MDAHFHAP@NtGdiSetBrushOrg@"}
+{"/rva":2594864,"/size":0,"/vaddr":6445045808,"@id":"??_C@_0BB@MDAHFHAP@NtGdiSetBrushOrg@"}
 {"/rva":3102232,"/size":0,"/vaddr":6445553176,"@id":"??_C@_0BB@PJHAEBEK@sqlite3_trace_v2@"}
 {"/rva":3118384,"/size":0,"/vaddr":6445569328,"@id":"??_C@_0BC@EDFBJLKF@WlanDeleteProfile@"}
 {"/rva":2908168,"/size":0,"/vaddr":6445359112,"@id":"??_C@_0BC@IGLDGHPD@MFInitVideoFormat@"}
@@ -16,7 +16,7 @@
 {"/rva":3093360,"/size":0,"/vaddr":6445544304,"@id":"??_C@_0BD@MHIOHHA@HttpWebSocketClose@"}
 {"/rva":3107152,"/size":0,"/vaddr":6445558096,"@id":"??_C@_0BD@NICODFBO@sqlite3_bind_value@"}
 {"/rva":2660832,"/size":0,"/vaddr":6445111776,"@id":"??_C@_0BD@OMHONCKN@XerDumpNotifyStart@"}
-{"/rva":2598424,"/size":0,"/vaddr":6445049368,"@id":"??_C@_0BE@DKOAKBLO@DescribePixelFormat@"}
+{"/rva":2598488,"/size":0,"/vaddr":6445049432,"@id":"??_C@_0BE@DKOAKBLO@DescribePixelFormat@"}
 {"/rva":2508224,"/size":0,"/vaddr":6444959168,"@id":"??_C@_0BE@DNJBJAIK@CoVrfGetThreadState@"}
 {"/rva":2658400,"/size":0,"/vaddr":6445109344,"@id":"??_C@_0BE@JAMEFPN@MemUtilEmptyProcess@"}
 {"/rva":2888504,"/size":0,"/vaddr":6445339448,"@id":"??_C@_0BF@DLEHCHEL@CtfImmCoUninitialize@"}
@@ -62,7 +62,7 @@
 {"/rva":2559824,"/size":0,"/vaddr":6445010768,"@id":"??_C@_0CA@DDIAHGCG@LsaQueryTrustedDomainInfoByName@"}
 {"/rva":2773752,"/size":0,"/vaddr":6445224696,"@id":"??_C@_0CA@EGGPIFFB@BCryptQueryContextConfiguration@"}
 {"/rva":2760712,"/size":0,"/vaddr":6445211656,"@id":"??_C@_0CA@FAFDPHPN@CM_Get_Class_Registry_PropertyW@"}
-{"/rva":2602656,"/size":0,"/vaddr":6445053600,"@id":"??_C@_0CB@CABLPEOF@NtGdiBRUSHOBJ_hGetColorTransfor@"}
+{"/rva":2602720,"/size":0,"/vaddr":6445053664,"@id":"??_C@_0CB@CABLPEOF@NtGdiBRUSHOBJ_hGetColorTransfor@"}
 {"/rva":3116616,"/size":0,"/vaddr":6445567560,"@id":"??_C@_0CB@POEPBNGH@WlanParseProfileXmlBasicSetting@"}
 {"/rva":3109368,"/size":0,"/vaddr":6445560312,"@id":"??_C@_0CC@NDKFDDLB@WinStationReportLoggedOnComplet@"}
 {"/rva":3086992,"/size":0,"/vaddr":6445537936,"@id":"??_C@_0CD@EKPIGNIK@IWICBitmapFrameEncode_Commit_Pr@"}

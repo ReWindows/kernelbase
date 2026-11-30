@@ -33,9 +33,9 @@
 {"/rva":2925968,"/size":0,"/vaddr":6445376912,"@id":"??_C@_0BG@JHIELMOE@TF_GetInitSystemFlags@"}
 {"/rva":2788280,"/size":0,"/vaddr":6445239224,"@id":"??_C@_0BG@NCKIKGOD@OpenClusterResourceEx@"}
 {"/rva":2917080,"/size":0,"/vaddr":6445368024,"@id":"??_C@_0BG@NGOJBJDH@MprInfoBlockQuerySize@"}
-{"/rva":2597024,"/size":0,"/vaddr":6445047968,"@id":"??_C@_0BG@PPOGCEGN@SetStretchBltModeImpl@"}
+{"/rva":2597088,"/size":0,"/vaddr":6445048032,"@id":"??_C@_0BG@PPOGCEGN@SetStretchBltModeImpl@"}
 {"/rva":2775504,"/size":0,"/vaddr":6445226448,"@id":"??_C@_0BH@CDLHBEDO@BrQueryBrokeredEvents2@"}
-{"/rva":2602792,"/size":0,"/vaddr":6445053736,"@id":"??_C@_0BH@DAKPLPHF@NtGdiBeginGdiRendering@"}
+{"/rva":2602856,"/size":0,"/vaddr":6445053800,"@id":"??_C@_0BH@DAKPLPHF@NtGdiBeginGdiRendering@"}
 {"/rva":2637536,"/size":0,"/vaddr":6445088480,"@id":"??_C@_0BH@EHGEOMAO@ScesrvInitializeServer@"}
 {"/rva":2769832,"/size":0,"/vaddr":6445220776,"@id":"??_C@_0BH@GHNHIGED@SetBatteryWorkingState@"}
 {"/rva":2973208,"/size":0,"/vaddr":6445424152,"@id":"??_C@_0BH@HAFGJBOD@PSPropertyBag_WriteStr@"}

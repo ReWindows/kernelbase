@@ -12,7 +12,7 @@
 {"/rva":2502600,"/size":0,"/vaddr":6444953544,"@id":"??_C@_0BC@GLGLBKKH@CmsCreateActivity@"}
 {"/rva":3082352,"/size":0,"/vaddr":6445533296,"@id":"??_C@_0BC@OPJPPABE@WerpAddFileBuffer@"}
 {"/rva":3112360,"/size":0,"/vaddr":6445563304,"@id":"??_C@_0BD@GGCFGEDD@WinStationConnectA@"}
-{"/rva":2597280,"/size":0,"/vaddr":6445048224,"@id":"??_C@_0BD@IDKJGHHK@UnloadNetworkFonts@"}
+{"/rva":2597344,"/size":0,"/vaddr":6445048288,"@id":"??_C@_0BD@IDKJGHHK@UnloadNetworkFonts@"}
 {"/rva":2782176,"/size":0,"/vaddr":6445233120,"@id":"??_C@_0BD@ILEDAAPJ@PstGetCertificates@"}
 {"/rva":2929584,"/size":0,"/vaddr":6445380528,"@id":"??_C@_0BD@JHCOPJJC@RatingObtainCancel@"}
 {"/rva":2504648,"/size":0,"/vaddr":6444955592,"@id":"??_C@_0BD@KJFJDKNO@BiUpdateEventFlags@"}
@@ -25,7 +25,7 @@
 {"/rva":2784808,"/size":0,"/vaddr":6445235752,"@id":"??_C@_0BE@PEAKNBBF@CM_Delete_Class_Key@"}
 {"/rva":2810768,"/size":0,"/vaddr":6445261712,"@id":"??_C@_0BF@BIBGCHH@DevObjRestartDevices@"}
 {"/rva":2997360,"/size":0,"/vaddr":6445448304,"@id":"??_C@_0BF@BLHCGCJC@SampGetWillNeverTime@"}
-{"/rva":2594264,"/size":0,"/vaddr":6445045208,"@id":"??_C@_0BF@BPONLKFK@NtGdiRemoveMergeFont@"}
+{"/rva":2594328,"/size":0,"/vaddr":6445045272,"@id":"??_C@_0BF@BPONLKFK@NtGdiRemoveMergeFont@"}
 {"/rva":2796904,"/size":0,"/vaddr":6445247848,"@id":"??_C@_0BF@CNHFPDMO@CryptMsgOpenToEncode@"}
 {"/rva":2796928,"/size":0,"/vaddr":6445247872,"@id":"??_C@_0BF@OBMFAILJ@CryptMsgOpenToDecode@"}
 {"/rva":2867944,"/size":0,"/vaddr":6445318888,"@id":"??_C@_0BF@OPBFCEAB@FaxGetExtensionDataW@"}

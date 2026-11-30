@@ -32,9 +32,9 @@
 {"/rva":3053824,"/size":0,"/vaddr":6445504768,"@id":"??_C@_0BH@FFCJBJLH@GetWindowProcessHandle@"}
 {"/rva":2998024,"/size":0,"/vaddr":6445448968,"@id":"??_C@_0BI@BNFHAGCM@SampGetIgnoreGCFailures@"}
 {"/rva":2823360,"/size":0,"/vaddr":6445274304,"@id":"??_C@_0BI@DPKIIPAO@DnsReleaseContextHandle@"}
-{"/rva":2594776,"/size":0,"/vaddr":6445045720,"@id":"??_C@_0BI@NBDILKKL@NtGdiSetBrushAttributes@"}
+{"/rva":2594840,"/size":0,"/vaddr":6445045784,"@id":"??_C@_0BI@NBDILKKL@NtGdiSetBrushAttributes@"}
 {"/rva":3086232,"/size":0,"/vaddr":6445537176,"@id":"??_C@_0BJ@CPNBEGDP@VpnClientPluginUninstall@"}
-{"/rva":2599688,"/size":0,"/vaddr":6445050632,"@id":"??_C@_0BJ@KNLPLNNN@GdiDeleteSpoolFileHandle@"}
+{"/rva":2599752,"/size":0,"/vaddr":6445050696,"@id":"??_C@_0BJ@KNLPLNNN@GdiDeleteSpoolFileHandle@"}
 {"/rva":2617840,"/size":0,"/vaddr":6445068784,"@id":"??_C@_0BJ@LBFHJECC@IsKioskModeAppConfigured@"}
 {"/rva":2791536,"/size":0,"/vaddr":6445242480,"@id":"??_C@_0BJ@PHDIOHMK@DestroyPropertySheetPage@"}
 {"/rva":2570448,"/size":0,"/vaddr":6445021392,"@id":"??_C@_0BK@CPHOJLAE@BluetoothFindFirstClassId@"}

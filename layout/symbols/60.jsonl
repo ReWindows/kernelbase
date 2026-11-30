@@ -40,7 +40,7 @@
 {"/rva":2971192,"/size":0,"/vaddr":6445422136,"@id":"??_C@_0BI@HGOLFNJJ@StgSerializePropVariant@"}
 {"/rva":2973440,"/size":0,"/vaddr":6445424384,"@id":"??_C@_0BI@ILGJMDK@PSPropertyBag_WriteGUID@"}
 {"/rva":3060672,"/size":0,"/vaddr":6445511616,"@id":"??_C@_0BI@KFHICLKD@GetRpcClientThreadToken@"}
-{"/rva":2601872,"/size":0,"/vaddr":6445052816,"@id":"??_C@_0BJ@CMPLDPCP@GetTextExtentExPointWPri@"}
+{"/rva":2601936,"/size":0,"/vaddr":6445052880,"@id":"??_C@_0BJ@CMPLDPCP@GetTextExtentExPointWPri@"}
 {"/rva":2532320,"/size":0,"/vaddr":6444983264,"@id":"??_C@_0BJ@IGHEKMIM@D3DKMTSetYieldPercentage@"}
 {"/rva":2955568,"/size":0,"/vaddr":6445406512,"@id":"??_C@_0BJ@NMEJIAJ@PropMgrClient_LookupProp@"}
 {"/rva":3035232,"/size":0,"/vaddr":6445486176,"@id":"??_C@_0BK@FJMIJLMK@TetheringStationEnumerate@"}

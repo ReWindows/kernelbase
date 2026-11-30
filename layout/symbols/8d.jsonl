@@ -36,7 +36,7 @@
 {"/rva":3103336,"/size":0,"/vaddr":6445554280,"@id":"??_C@_0BG@OEOLLNLI@sqlite3_result_text64@"}
 {"/rva":2934696,"/size":0,"/vaddr":6445385640,"@id":"??_C@_0BI@BGNPBGMO@I_NetLogonGetAuthDataEx@"}
 {"/rva":2874464,"/size":0,"/vaddr":6445325408,"@id":"??_C@_0BJ@GOKKMKEO@GdipRotateWorldTransform@"}
-{"/rva":2605160,"/size":0,"/vaddr":6445056104,"@id":"??_C@_0BJ@HBDAKCKJ@NtGdiDdQueryMoCompStatus@"}
+{"/rva":2605224,"/size":0,"/vaddr":6445056168,"@id":"??_C@_0BJ@HBDAKCKJ@NtGdiDdQueryMoCompStatus@"}
 {"/rva":2640720,"/size":0,"/vaddr":6445091664,"@id":"??_C@_0BJ@HOPFDDPI@LsapAdtCreateEmptyPolicy@"}
 {"/rva":2985432,"/size":0,"/vaddr":6445436376,"@id":"??_C@_0BJ@KJHFJLIP@HTTP2ProcessComplexTSend@"}
 {"/rva":3087248,"/size":0,"/vaddr":6445538192,"@id":"??_C@_0BK@JNFPDPEP@WinHttpWriteProxySettings@"}

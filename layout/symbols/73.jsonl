@@ -14,7 +14,7 @@
 {"/rva":2511192,"/size":0,"/vaddr":6444962136,"@id":"??_C@_0BD@HDHEDHKP@CreateFileFromAppW@"}
 {"/rva":2794808,"/size":0,"/vaddr":6445245752,"@id":"??_C@_0BE@BPACEJGB@CredUIStoreSSOCredW@"}
 {"/rva":2812400,"/size":0,"/vaddr":6445263344,"@id":"??_C@_0BE@IPBCEDBM@NetDfsGetClientInfo@"}
-{"/rva":2598920,"/size":0,"/vaddr":6445049864,"@id":"??_C@_0BE@MINKPPID@EngReleaseSemaphore@"}
+{"/rva":2598984,"/size":0,"/vaddr":6445049928,"@id":"??_C@_0BE@MINKPPID@EngReleaseSemaphore@"}
 {"/rva":2644928,"/size":0,"/vaddr":6445095872,"@id":"??_C@_0BE@NCMAKACC@SensorRegisterEvent@"}
 {"/rva":3075944,"/size":0,"/vaddr":6445526888,"@id":"??_C@_0BE@PGJDLOGD@WsWriteStartElement@"}
 {"/rva":2924664,"/size":0,"/vaddr":6445375608,"@id":"??_C@_0BF@CGCKKEH@ASN1BERDecCharString@"}
@@ -49,14 +49,14 @@
 {"/rva":2796768,"/size":0,"/vaddr":6445247712,"@id":"??_C@_0BN@KKKPKDHL@CryptObjectLocatorGetContent@"}
 {"/rva":3093328,"/size":0,"/vaddr":6445544272,"@id":"??_C@_0BN@LLCNGHKP@HttpWebSocketCompleteUpgrade@"}
 {"/rva":2890904,"/size":0,"/vaddr":6445341848,"@id":"??_C@_0BN@NPNIBIEP@GetUniDirectionalAdapterInfo@"}
-{"/rva":2603128,"/size":0,"/vaddr":6445054072,"@id":"??_C@_0BO@BICMLDM@NtGdiComputeXformCoefficients@"}
+{"/rva":2603192,"/size":0,"/vaddr":6445054136,"@id":"??_C@_0BO@BICMLDM@NtGdiComputeXformCoefficients@"}
 {"/rva":2776504,"/size":0,"/vaddr":6445227448,"@id":"??_C@_0BO@CLADMGDB@BluetoothAuthenticateDeviceEx@"}
 {"/rva":2816504,"/size":0,"/vaddr":6445267448,"@id":"??_C@_0BO@FBIKMPCO@DismAddProvisionedAppxPackage@"}
 {"/rva":3076448,"/size":0,"/vaddr":6445527392,"@id":"??_C@_0BO@OHPDGNKC@WsStartReaderCanonicalization@"}
 {"/rva":2854072,"/size":0,"/vaddr":6445305016,"@id":"??_C@_0BP@EIJGPBJE@FilterConnectCommunicationPort@"}
 {"/rva":2497088,"/size":0,"/vaddr":6444948032,"@id":"??_C@_0BP@HAGNDOOM@ProductIdFromPackageFamilyName@"}
 {"/rva":3087424,"/size":0,"/vaddr":6445538368,"@id":"??_C@_0CA@EALLGAHK@WinHttpWebSocketCompleteUpgrade@"}
-{"/rva":2591560,"/size":0,"/vaddr":6445042504,"@id":"??_C@_0CA@EKFEKNC@NtGdiFONTOBJ_pvTrueTypeFontFile@"}
+{"/rva":2591624,"/size":0,"/vaddr":6445042568,"@id":"??_C@_0CA@EKFEKNC@NtGdiFONTOBJ_pvTrueTypeFontFile@"}
 {"/rva":2586872,"/size":0,"/vaddr":6445037816,"@id":"??_C@_0CA@HGNPLDHL@DMUI_DisplayConfigurationResult@"}
 {"/rva":3041912,"/size":0,"/vaddr":6445492856,"@id":"??_C@_0CA@NPCMJCEG@UiaGetReservedNotSupportedValue@"}
 {"/rva":2613952,"/size":0,"/vaddr":6445064896,"@id":"??_C@_0CA@PHPHPBPP@WHvSetVirtualProcessorRegisters@"}

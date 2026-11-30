@@ -12,7 +12,7 @@
 {"/rva":3013488,"/size":0,"/vaddr":6445464432,"@id":"??_C@_0BC@DNPNJBKB@SetupOpenInfFileW@"}
 {"/rva":3072008,"/size":0,"/vaddr":6445522952,"@id":"??_C@_0BC@FGHBGOLA@WcmGetRoutingHint@"}
 {"/rva":2927384,"/size":0,"/vaddr":6445378328,"@id":"??_C@_0BC@HEJODOMB@MsiVerifyPackageW@"}
-{"/rva":2591512,"/size":0,"/vaddr":6445042456,"@id":"??_C@_0BC@ILCFNIHC@NtGdiFONTOBJ_pfdg@"}
+{"/rva":2591576,"/size":0,"/vaddr":6445042520,"@id":"??_C@_0BC@ILCFNIHC@NtGdiFONTOBJ_pfdg@"}
 {"/rva":2844664,"/size":0,"/vaddr":6445295608,"@id":"??_C@_0BC@MBNKKKDJ@JetOpenTempTable2@"}
 {"/rva":2853960,"/size":0,"/vaddr":6445304904,"@id":"??_C@_0BC@NEEODDEN@FilterSendMessage@"}
 {"/rva":3140136,"/size":0,"/vaddr":6445591080,"@id":"??_C@_0BD@EIGAJLOG@AddAccessDeniedAce@"}
@@ -24,7 +24,7 @@
 {"/rva":2700800,"/size":0,"/vaddr":6445151744,"@id":"??_C@_0BE@CABNIEBO@mdmregistration?4dll@"}
 {"/rva":3134368,"/size":0,"/vaddr":6445585312,"@id":"??_C@_0BE@GAHIPCO@PerfStartProviderEx@"}
 {"/rva":3067136,"/size":0,"/vaddr":6445518080,"@id":"??_C@_0BE@JIHADGJK@GetFileVersionInfoA@"}
-{"/rva":2601976,"/size":0,"/vaddr":6445052920,"@id":"??_C@_0BE@LDGANDEB@GetTextMetricsAImpl@"}
+{"/rva":2602040,"/size":0,"/vaddr":6445052984,"@id":"??_C@_0BE@LDGANDEB@GetTextMetricsAImpl@"}
 {"/rva":2532608,"/size":0,"/vaddr":6444983552,"@id":"??_C@_0BE@MBCKMNA@D3DKMTDispMgrCreate@"}
 {"/rva":2824344,"/size":0,"/vaddr":6445275288,"@id":"??_C@_0BE@MDCIHNJO@DnsMapRcodeToStatus@"}
 {"/rva":2806664,"/size":0,"/vaddr":6445257608,"@id":"??_C@_0BE@MEFAAAFE@DabNotifyPowerEvent@"}
@@ -57,7 +57,7 @@
 {"/rva":3011608,"/size":0,"/vaddr":6445462552,"@id":"??_C@_0BJ@MPBLEPMB@RtlAllocateUnicodeString@"}
 {"/rva":2970464,"/size":0,"/vaddr":6445421408,"@id":"??_C@_0BJ@OGBONCAJ@VariantToInt32ArrayAlloc@"}
 {"/rva":3114936,"/size":0,"/vaddr":6445565880,"@id":"??_C@_0BK@DBFFNIHI@WlanUtf8SsidToDisplayName@"}
-{"/rva":2591072,"/size":0,"/vaddr":6445042016,"@id":"??_C@_0BK@FGHKOFBE@NtGdiEngStrokeAndFillPath@"}
+{"/rva":2591136,"/size":0,"/vaddr":6445042080,"@id":"??_C@_0BK@FGHKOFBE@NtGdiEngStrokeAndFillPath@"}
 {"/rva":2970712,"/size":0,"/vaddr":6445421656,"@id":"??_C@_0BK@NABCFELE@VariantToDoubleArrayAlloc@"}
 {"/rva":2874680,"/size":0,"/vaddr":6445325624,"@id":"??_C@_0BL@IECBHMA@GdipLoadImageFromStreamICM@"}
 {"/rva":2894224,"/size":0,"/vaddr":6445345168,"@id":"??_C@_0BL@LFIDFGKH@ConvertInterfaceGuidToLuid@"}

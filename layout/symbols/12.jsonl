@@ -20,7 +20,7 @@
 {"/rva":2932352,"/size":0,"/vaddr":6445383296,"@id":"??_C@_0BC@NDFOJOGA@NCryptVerifyClaim@"}
 {"/rva":2869576,"/size":0,"/vaddr":6445320520,"@id":"??_C@_0BC@NMNBHDKN@SetStretchBltMode@"}
 {"/rva":2569368,"/size":0,"/vaddr":6445020312,"@id":"??_C@_0BD@CEINGOFN@WinBioEnrollRevoke@"}
-{"/rva":2596808,"/size":0,"/vaddr":6445047752,"@id":"??_C@_0BD@FBPIHAPN@SetColorAdjustment@"}
+{"/rva":2596872,"/size":0,"/vaddr":6445047816,"@id":"??_C@_0BD@FBPIHAPN@SetColorAdjustment@"}
 {"/rva":3091992,"/size":0,"/vaddr":6445542936,"@id":"??_C@_0BD@JEGEGPEC@InternetGetCookieW@"}
 {"/rva":2920600,"/size":0,"/vaddr":6445371544,"@id":"??_C@_0BD@LNNEEHNP@MQSetQueueSecurity@"}
 {"/rva":2880752,"/size":0,"/vaddr":6445331696,"@id":"??_C@_0BE@BJHEJGHF@HotPlugEjectVetoedW@"}
@@ -32,7 +32,7 @@
 {"/rva":2529640,"/size":0,"/vaddr":6444980584,"@id":"??_C@_0BF@DLAPMHPL@D3DKMTSetQueuedLimit@"}
 {"/rva":3081600,"/size":0,"/vaddr":6445532544,"@id":"??_C@_0BF@ELBKNFEH@WerpGetStoreLocation@"}
 {"/rva":2627248,"/size":0,"/vaddr":6445078192,"@id":"??_C@_0BF@LMBNAKBE@RIMSetTestModeStatus@"}
-{"/rva":2593720,"/size":0,"/vaddr":6445044664,"@id":"??_C@_0BF@MCNLNICF@NtGdiMirrorWindowOrg@"}
+{"/rva":2593784,"/size":0,"/vaddr":6445044728,"@id":"??_C@_0BF@MCNLNICF@NtGdiMirrorWindowOrg@"}
 {"/rva":2781024,"/size":0,"/vaddr":6445231968,"@id":"??_C@_0BF@POFHGHIH@MAPI_CompareEntryIDs@"}
 {"/rva":3053424,"/size":0,"/vaddr":6445504368,"@id":"??_C@_0BG@DKGMHICN@InternalGetWindowIcon@"}
 {"/rva":2631224,"/size":0,"/vaddr":6445082168,"@id":"??_C@_0BG@LDIPGGJI@UnloadProfileExtender@"}
@@ -81,7 +81,7 @@
 {"/rva":3186200,"/size":0,"/vaddr":6445637144,"@id":"??_C@_0DB@DFFEBCDD@onecore?2base?2appmodel?2common?2st@"}
 {"/rva":2980256,"/size":0,"/vaddr":6445431200,"@id":"??_C@_0L@JOBCHDL@RasGetInfo@"}
 {"/rva":2584976,"/size":0,"/vaddr":6445035920,"@id":"??_C@_0M@DNLBBFJM@NAVShutdown@"}
-{"/rva":2606384,"/size":0,"/vaddr":6445057328,"@id":"??_C@_0M@PAJMJFIE@NtGdiEndDoc@"}
+{"/rva":2606448,"/size":0,"/vaddr":6445057392,"@id":"??_C@_0M@PAJMJFIE@NtGdiEndDoc@"}
 {"/rva":3052464,"/size":0,"/vaddr":6445503408,"@id":"??_C@_0N@FAPLKDOM@MB_GetString@"}
 {"/rva":2697104,"/size":0,"/vaddr":6445148048,"@id":"??_C@_0N@HLFMENLC@upshared?4dll@"}
 {"/rva":2770056,"/size":0,"/vaddr":6445221000,"@id":"??_C@_0N@LOCMGBNN@IsBatteryBad@"}

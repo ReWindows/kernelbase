@@ -27,7 +27,7 @@
 {"/rva":2877304,"/size":0,"/vaddr":6445328248,"@id":"??_C@_0BE@KHOPNOGG@GdipCreateLineBrush@"}
 {"/rva":2946296,"/size":0,"/vaddr":6445397240,"@id":"??_C@_0BF@BIJMGOLO@HrInstallClipLicense@"}
 {"/rva":2799768,"/size":0,"/vaddr":6445250712,"@id":"??_C@_0BF@DJAHPLBJ@CertCreateCTLContext@"}
-{"/rva":2604824,"/size":0,"/vaddr":6445055768,"@id":"??_C@_0BF@HCIGFBOC@NtGdiDdGetDriverInfo@"}
+{"/rva":2604888,"/size":0,"/vaddr":6445055832,"@id":"??_C@_0BF@HCIGFBOC@NtGdiDdGetDriverInfo@"}
 {"/rva":2964440,"/size":0,"/vaddr":6445415384,"@id":"??_C@_0BG@KKKOJJOA@FindMatchingContactEx@"}
 {"/rva":3101744,"/size":0,"/vaddr":6445552688,"@id":"??_C@_0BG@KKPHHPPB@sqlite3_value_pointer@"}
 {"/rva":3055112,"/size":0,"/vaddr":6445506056,"@id":"??_C@_0BG@NCMIPCJD@GetPointerInfoHistory@"}
@@ -43,7 +43,7 @@
 {"/rva":2625856,"/size":0,"/vaddr":6445076800,"@id":"??_C@_0BI@CBLKONJL@RegisterRawInputDevices@"}
 {"/rva":3173536,"/size":0,"/vaddr":6445624480,"@id":"??_C@_0BI@CLGACNMC@Package?5?$CFws?5userSid?5?$CFws@"}
 {"/rva":2979536,"/size":0,"/vaddr":6445430480,"@id":"??_C@_0BI@DBLNBJGI@RasUserEnableManualDial@"}
-{"/rva":2604280,"/size":0,"/vaddr":6445055224,"@id":"??_C@_0BI@KCPKIJBM@NtGdiDdCanCreateSurface@"}
+{"/rva":2604344,"/size":0,"/vaddr":6445055288,"@id":"??_C@_0BI@KCPKIJBM@NtGdiDdCanCreateSurface@"}
 {"/rva":2792928,"/size":0,"/vaddr":6445243872,"@id":"??_C@_0BI@NEFPGBP@UnregisterComputeSystem@"}
 {"/rva":2610464,"/size":0,"/vaddr":6445061408,"@id":"??_C@_0BJ@EPEIJPEF@HcsShutdownComputeSystem@"}
 {"/rva":2973464,"/size":0,"/vaddr":6445424408,"@id":"??_C@_0BJ@JDIFEEPP@PSPropertyBag_WriteDWORD@"}

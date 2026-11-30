@@ -13,7 +13,7 @@
 {"/rva":2611104,"/size":0,"/vaddr":6445062048,"@id":"??_C@_0BB@JMLAPJPC@HcsGrantVmAccess@"}
 {"/rva":3120040,"/size":0,"/vaddr":6445570984,"@id":"??_C@_0BB@MDHIOEJK@WFDOpenHandleInt@"}
 {"/rva":2830904,"/size":0,"/vaddr":6445281848,"@id":"??_C@_0BB@MFONKPLB@DsQuoteRdnValueA@"}
-{"/rva":2592928,"/size":0,"/vaddr":6445043872,"@id":"??_C@_0BC@CIMBADCA@NtGdiGetRandomRgn@"}
+{"/rva":2592992,"/size":0,"/vaddr":6445043936,"@id":"??_C@_0BC@CIMBADCA@NtGdiGetRandomRgn@"}
 {"/rva":2621152,"/size":0,"/vaddr":6445072096,"@id":"??_C@_0BC@IKIIMDAA@MsiProcessMessage@"}
 {"/rva":2759528,"/size":0,"/vaddr":6445210472,"@id":"??_C@_0BC@JFJGLAFN@DownloadEmailBody@"}
 {"/rva":2800480,"/size":0,"/vaddr":6445251424,"@id":"??_C@_0BC@KEHEABHM@SystemFunction004@"}
@@ -21,7 +21,7 @@
 {"/rva":2957656,"/size":0,"/vaddr":6445408600,"@id":"??_C@_0BD@KEKFBFNH@OneXFreeAuthParams@"}
 {"/rva":2825976,"/size":0,"/vaddr":6445276920,"@id":"??_C@_0BE@DPDHHLKO@DnsDhcpRegisterTerm@"}
 {"/rva":3094488,"/size":0,"/vaddr":6445545432,"@id":"??_C@_0BE@EFFDFFGH@FtpRemoveDirectoryA@"}
-{"/rva":2605376,"/size":0,"/vaddr":6445056320,"@id":"??_C@_0BE@JGGEDFHH@NtGdiDdSetGammaRamp@"}
+{"/rva":2605440,"/size":0,"/vaddr":6445056384,"@id":"??_C@_0BE@JGGEDFHH@NtGdiDdSetGammaRamp@"}
 {"/rva":2786616,"/size":0,"/vaddr":6445237560,"@id":"??_C@_0BE@KOHIFNFI@CvSetDataSourceName@"}
 {"/rva":2833000,"/size":0,"/vaddr":6445283944,"@id":"??_C@_0BF@ILCDPGMJ@RegisterMiscControls@"}
 {"/rva":2823408,"/size":0,"/vaddr":6445274352,"@id":"??_C@_0BF@NCNHMNIM@DnsRecordTypeForName@"}
@@ -101,7 +101,7 @@
 {"/rva":2791728,"/size":0,"/vaddr":6445242672,"@id":"??_C@_0O@GKFHANH@PageSetupDlgA@"}
 {"/rva":2661032,"/size":0,"/vaddr":6445111976,"@id":"??_C@_0O@IFOJPJEJ@EvtGetLogInfo@"}
 {"/rva":2943512,"/size":0,"/vaddr":6445394456,"@id":"??_C@_0O@NILNKFL@DsReplicaAddA@"}
-{"/rva":2596848,"/size":0,"/vaddr":6445047792,"@id":"??_C@_0O@NOKOPCOL@SetDCPenColor@"}
+{"/rva":2596912,"/size":0,"/vaddr":6445047856,"@id":"??_C@_0O@NOKOPCOL@SetDCPenColor@"}
 {"/rva":2549688,"/size":0,"/vaddr":6445000632,"@id":"??_C@_0P@BGKMCEHB@GetThreadFlags@"}
 {"/rva":2503696,"/size":0,"/vaddr":6444954640,"@id":"??_C@_0P@IIFKEJNG@GlobalAddAtomA@"}
 {"/rva":3070304,"/size":0,"/vaddr":6445521248,"@id":"??_C@_0P@NLILCLGI@ToplListCreate@"}

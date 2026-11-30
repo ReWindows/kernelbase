@@ -14,7 +14,7 @@
 {"/rva":2948216,"/size":0,"/vaddr":6445399160,"@id":"??_C@_0BB@FCIINBED@PropVariantClear@"}
 {"/rva":2892088,"/size":0,"/vaddr":6445343032,"@id":"??_C@_0BB@JKAPBJMA@GetInterfaceInfo@"}
 {"/rva":2791120,"/size":0,"/vaddr":6445242064,"@id":"??_C@_0BB@LPEHFECA@ImageList_Remove@"}
-{"/rva":2593512,"/size":0,"/vaddr":6445044456,"@id":"??_C@_0BC@FCIKIFEM@NtGdiIcmBrushInfo@"}
+{"/rva":2593576,"/size":0,"/vaddr":6445044520,"@id":"??_C@_0BC@FCIKIFEM@NtGdiIcmBrushInfo@"}
 {"/rva":2528512,"/size":0,"/vaddr":6444979456,"@id":"??_C@_0BC@IDCJBMBK@D3DKMTGetScanLine@"}
 {"/rva":2863808,"/size":0,"/vaddr":6445314752,"@id":"??_C@_0BC@IEIICEFL@FWResolveGPONames@"}
 {"/rva":2803304,"/size":0,"/vaddr":6445254248,"@id":"??_C@_0BC@IMNNIGNB@SystemFunction027@"}
@@ -41,7 +41,7 @@
 {"/rva":3087648,"/size":0,"/vaddr":6445538592,"@id":"??_C@_0BG@ELILALAM@WinHttpSetCredentials@"}
 {"/rva":3070568,"/size":0,"/vaddr":6445521512,"@id":"??_C@_0BG@GJBPMELN@ToplGraphRemoveVertex@"}
 {"/rva":3005528,"/size":0,"/vaddr":6445456472,"@id":"??_C@_0BG@LNIAGFEF@DeleteSecurityContext@"}
-{"/rva":2591952,"/size":0,"/vaddr":6445042896,"@id":"??_C@_0BG@MIPPMPBP@NtGdiGetCharWidthInfo@"}
+{"/rva":2592016,"/size":0,"/vaddr":6445042960,"@id":"??_C@_0BG@MIPPMPBP@NtGdiGetCharWidthInfo@"}
 {"/rva":2659456,"/size":0,"/vaddr":6445110400,"@id":"??_C@_0BG@OPENCPDA@SetDefaultLayoutOrTip@"}
 {"/rva":3081248,"/size":0,"/vaddr":6445532192,"@id":"??_C@_0BH@DHNDAMDA@WerpRestartApplication@"}
 {"/rva":3046312,"/size":0,"/vaddr":6445497256,"@id":"??_C@_0BH@DPPKADHN@RegisterMediaTypeClass@"}
@@ -104,7 +104,7 @@
 {"/rva":2527328,"/size":0,"/vaddr":6444978272,"@id":"??_C@_0M@OLHJJCBD@SHSetValueA@"}
 {"/rva":2876744,"/size":0,"/vaddr":6445327688,"@id":"??_C@_0N@FPJDHCMJ@GdipDrawArcI@"}
 {"/rva":3009240,"/size":0,"/vaddr":6445460184,"@id":"??_C@_0N@IHDFMPMM@RtlHashLBlob@"}
-{"/rva":2602344,"/size":0,"/vaddr":6445053288,"@id":"??_C@_0N@KHJEMCFH@MoveToExImpl@"}
+{"/rva":2602408,"/size":0,"/vaddr":6445053352,"@id":"??_C@_0N@KHJEMCFH@MoveToExImpl@"}
 {"/rva":2980296,"/size":0,"/vaddr":6445431240,"@id":"??_C@_0N@NMLDKICF@RasGetBuffer@"}
 {"/rva":3029320,"/size":0,"/vaddr":6445480264,"@id":"??_C@_0O@EHBDMEKK@LocalAliasGet@"}
 {"/rva":2513152,"/size":0,"/vaddr":6444964096,"@id":"??_C@_0O@JNBDIIDL@FindResourceA@"}

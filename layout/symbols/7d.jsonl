@@ -39,7 +39,7 @@
 {"/rva":2946264,"/size":0,"/vaddr":6445397208,"@id":"??_C@_0BK@GENHLCDI@HrNotifyPhoneLicenseReady@"}
 {"/rva":3074192,"/size":0,"/vaddr":6445525136,"@id":"??_C@_0BK@KODFGLAA@WebAuthNGetCancellationId@"}
 {"/rva":2561600,"/size":0,"/vaddr":6445012544,"@id":"??_C@_0BK@OAEDENFI@CreateAppExecutionAliasEx@"}
-{"/rva":2604488,"/size":0,"/vaddr":6445055432,"@id":"??_C@_0BL@DAIOGFFP@NtGdiDdCreateSurfaceObject@"}
+{"/rva":2604552,"/size":0,"/vaddr":6445055496,"@id":"??_C@_0BL@DAIOGFFP@NtGdiDdCreateSurfaceObject@"}
 {"/rva":2795496,"/size":0,"/vaddr":6445246440,"@id":"??_C@_0BL@IIMAEDOJ@I_CryptGetDefaultCryptProv@"}
 {"/rva":3084112,"/size":0,"/vaddr":6445535056,"@id":"??_C@_0BL@JDBGKGJD@WFDDisplaySinkCloseSession@"}
 {"/rva":2819296,"/size":0,"/vaddr":6445270240,"@id":"??_C@_0BL@LHKPJPAD@DMProcessConfigXMLFiltered@"}

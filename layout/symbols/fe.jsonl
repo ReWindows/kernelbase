@@ -34,7 +34,7 @@
 {"/rva":3009168,"/size":0,"/vaddr":6445460112,"@id":"??_C@_0BI@BBECIPBH@RtlIndexIntoGrowingList@"}
 {"/rva":2543248,"/size":0,"/vaddr":6444994192,"@id":"??_C@_0BI@FNMOFECK@LookupAccountNameLocalW@"}
 {"/rva":2647232,"/size":0,"/vaddr":6445098176,"@id":"??_C@_0BI@NJFEOHMP@UMgrDisconnectLocalUser@"}
-{"/rva":2592288,"/size":0,"/vaddr":6445043232,"@id":"??_C@_0BI@POCGNALM@NtGdiGetEudcTimeStampEx@"}
+{"/rva":2592352,"/size":0,"/vaddr":6445043296,"@id":"??_C@_0BI@POCGNALM@NtGdiGetEudcTimeStampEx@"}
 {"/rva":2636032,"/size":0,"/vaddr":6445086976,"@id":"??_C@_0BJ@DFDFLGBM@ResetIndicatedPortsInUse@"}
 {"/rva":3075528,"/size":0,"/vaddr":6445526472,"@id":"??_C@_0BJ@EFBNIJC@WebAuthNCtapGetAssertion@"}
 {"/rva":3065528,"/size":0,"/vaddr":6445516472,"@id":"??_C@_0BJ@LIFKDABA@EnableThemeDialogTexture@"}
@@ -54,7 +54,7 @@
 {"/rva":3049056,"/size":0,"/vaddr":6445500000,"@id":"??_C@_0BP@GDFADEBJ@SignalRedirectionStartComplete@"}
 {"/rva":2704280,"/size":0,"/vaddr":6445155224,"@id":"??_C@_0CA@DGLBBHKL@ext?9ms?9win?9tsf?9msctf?9l1?91?94?4dll@"}
 {"/rva":2724512,"/size":0,"/vaddr":6445175456,"@id":"??_C@_0CA@JLPJGEAA@ext?9ms?9win?9gui?9dui70?9l1?91?90?4dll@"}
-{"/rva":2603248,"/size":0,"/vaddr":6445054192,"@id":"??_C@_0CA@LNEMNJIG@NtGdiCreateBitmapFromDxSurface2@"}
+{"/rva":2603312,"/size":0,"/vaddr":6445054256,"@id":"??_C@_0CA@LNEMNJIG@NtGdiCreateBitmapFromDxSurface2@"}
 {"/rva":2585352,"/size":0,"/vaddr":6445036296,"@id":"??_C@_0CB@ODEHMHNK@SetDesktopAppXMetadataForPackag@"}
 {"/rva":3075408,"/size":0,"/vaddr":6445526352,"@id":"??_C@_0CD@KJKBAJPD@WebAuthNCtapIsStopSendCommandEr@"}
 {"/rva":2839496,"/size":0,"/vaddr":6445290440,"@id":"??_C@_0CD@NMADCGMK@EdpUtilGetEnterpriseContextForV@"}
@@ -80,7 +80,7 @@
 {"/rva":3084528,"/size":0,"/vaddr":6445535472,"@id":"??_C@_0O@DNGJDLHP@WIMMountImage@"}
 {"/rva":3022024,"/size":0,"/vaddr":6445472968,"@id":"??_C@_0O@FLOMDDD@StrToInt64ExW@"}
 {"/rva":2956424,"/size":0,"/vaddr":6445407368,"@id":"??_C@_0O@KIFHCPAK@OleUIConvertW@"}
-{"/rva":2592912,"/size":0,"/vaddr":6445043856,"@id":"??_C@_0O@NMIDCKNF@NtGdiGetPixel@"}
+{"/rva":2592976,"/size":0,"/vaddr":6445043920,"@id":"??_C@_0O@NMIDCKNF@NtGdiGetPixel@"}
 {"/rva":3115544,"/size":0,"/vaddr":6445566488,"@id":"??_C@_0P@CMCPELLI@WlanSetProfile@"}
 {"/rva":2741120,"/size":0,"/vaddr":6445192064,"@id":"??_C@_0P@FKJHKELC@bcp47langs?4dll@"}
 {"/rva":3049928,"/size":0,"/vaddr":6445500872,"@id":"??_C@_0P@JGODEAAD@SetScrollRange@"}

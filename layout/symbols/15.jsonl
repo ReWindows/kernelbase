@@ -37,7 +37,7 @@
 {"/rva":3110056,"/size":0,"/vaddr":6445561000,"@id":"??_C@_0BM@INPELIJN@WinStationQueryInformationA@"}
 {"/rva":2524528,"/size":0,"/vaddr":6444975472,"@id":"??_C@_0BM@JFPHBGBH@RoRevokeActivationFactories@"}
 {"/rva":2865816,"/size":0,"/vaddr":6445316760,"@id":"??_C@_0BN@DCCNDLCM@FaxSetReceiptsConfigurationA@"}
-{"/rva":2596256,"/size":0,"/vaddr":6445047200,"@id":"??_C@_0BN@GIMDAPPD@ScriptApplyDigitSubstitution@"}
+{"/rva":2596320,"/size":0,"/vaddr":6445047264,"@id":"??_C@_0BN@GIMDAPPD@ScriptApplyDigitSubstitution@"}
 {"/rva":2498968,"/size":0,"/vaddr":6444949912,"@id":"??_C@_0BO@GJNAKHLO@PackageFamilyNameFromFullName@"}
 {"/rva":3098888,"/size":0,"/vaddr":6445549832,"@id":"??_C@_0BO@MEPMOOCC@SCardGetCardTypeProviderNameW@"}
 {"/rva":2504848,"/size":0,"/vaddr":6444955792,"@id":"??_C@_0BP@LEIDOOHM@BiResetActiveSessionForPackage@"}

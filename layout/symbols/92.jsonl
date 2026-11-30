@@ -1,6 +1,6 @@
 {"/rva":2925720,"/size":0,"/vaddr":6445376664,"@id":"??_C@_09JIEJBCFM@TF_Notify@"}
 {"/rva":2977664,"/size":0,"/vaddr":6445428608,"@id":"??_C@_09KOKPENLG@QOSCancel@"}
-{"/rva":2605728,"/size":0,"/vaddr":6445056672,"@id":"??_C@_0BA@DNALMNAK@NtGdiDrawEscape@"}
+{"/rva":2605792,"/size":0,"/vaddr":6445056736,"@id":"??_C@_0BA@DNALMNAK@NtGdiDrawEscape@"}
 {"/rva":2590448,"/size":0,"/vaddr":6445041392,"@id":"??_C@_0BB@MHIHFEEK@GetGlyphOutlineW@"}
 {"/rva":2916984,"/size":0,"/vaddr":6445367928,"@id":"??_C@_0BB@ODEPGPIP@MprInfoDuplicate@"}
 {"/rva":2569208,"/size":0,"/vaddr":6445020152,"@id":"??_C@_0BB@OOPMOAOJ@WinBioUnlockUnit@"}
@@ -52,7 +52,7 @@
 {"/rva":2809456,"/size":0,"/vaddr":6445260400,"@id":"??_C@_0CA@GNIPLPIF@DeviceCredentialSetFriendlyName@"}
 {"/rva":2851592,"/size":0,"/vaddr":6445302536,"@id":"??_C@_0CA@NIGHIIOP@NetworkIsolationGetEnterpriseId@"}
 {"/rva":3002072,"/size":0,"/vaddr":6445453016,"@id":"??_C@_0CB@ECOMAJLA@SamIFree_SAMPR_GET_GROUPS_BUFFE@"}
-{"/rva":2606056,"/size":0,"/vaddr":6445057000,"@id":"??_C@_0CB@EOAOPONI@NtGdiDvpGetVideoPortInputFormat@"}
+{"/rva":2606120,"/size":0,"/vaddr":6445057064,"@id":"??_C@_0CB@EOAOPONI@NtGdiDvpGetVideoPortInputFormat@"}
 {"/rva":2642192,"/size":0,"/vaddr":6445093136,"@id":"??_C@_0CB@MOKEJDJJ@LsapAdtInitParametersArrayWorke@"}
 {"/rva":2582800,"/size":0,"/vaddr":6445033744,"@id":"??_C@_0CB@PGODKCGJ@CreateResourcePolicyEngineClien@"}
 {"/rva":2650280,"/size":0,"/vaddr":6445101224,"@id":"??_C@_0CB@PHPOAPND@SHELL32_CDefFolderMenu_MergeMen@"}
@@ -110,7 +110,7 @@
 {"/procedure_size":7,"/rva":1477664,"/size":7,"/vaddr":6443928608,"@id":"NdfCreateWinSockIncident"}
 {"/procedure_size":7,"/rva":672816,"/size":7,"/vaddr":6443123760,"@id":"NetUserEnum"}
 {"/procedure_size":16,"/rva":1469328,"/size":16,"/vaddr":6443920272,"@id":"NetpSetLsaPrimaryDomain"}
-{"/rva":1416912,"/size":48,"/vaddr":6443867856,"@id":"NgcGetKeyImplType"}
+{"/rva":1416912,"/size":96,"/vaddr":6443867856,"@id":"NgcGetKeyImplType"}
 {"/procedure_size":4,"/rva":606112,"/size":4,"/vaddr":6443057056,"@id":"NotifyServiceStatusChangeW"}
 {"/procedure_size":7,"/rva":808800,"/size":7,"/vaddr":6443259744,"@id":"OleFlushClipboard"}
 {"/procedure_size":4,"/rva":633696,"/size":4,"/vaddr":6443084640,"@id":"OshPvAlloc"}

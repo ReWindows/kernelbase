@@ -16,7 +16,7 @@
 {"/rva":2858352,"/size":0,"/vaddr":6445309296,"@id":"??_C@_0BC@JCJJCGAA@FwLicensingIsXbox@"}
 {"/rva":2924048,"/size":0,"/vaddr":6445374992,"@id":"??_C@_0BC@NLDKLIMO@ASN1BERDecUTCTime@"}
 {"/rva":2971904,"/size":0,"/vaddr":6445422848,"@id":"??_C@_0BD@CBIPOJDG@PropVariantToInt64@"}
-{"/rva":2597896,"/size":0,"/vaddr":6445048840,"@id":"??_C@_0BD@DOBGHOKL@ColorMatchToTarget@"}
+{"/rva":2597960,"/size":0,"/vaddr":6445048904,"@id":"??_C@_0BD@DOBGHOKL@ColorMatchToTarget@"}
 {"/rva":2787208,"/size":0,"/vaddr":6445238152,"@id":"??_C@_0BD@IIIBKPDH@CfUnlockProperties@"}
 {"/rva":2942304,"/size":0,"/vaddr":6445393248,"@id":"??_C@_0BD@JHHPPIKI@DirErrorToWinError@"}
 {"/rva":3078776,"/size":0,"/vaddr":6445529720,"@id":"??_C@_0BD@KPFKHHIM@WsFreeServiceProxy@"}
@@ -40,7 +40,7 @@
 {"/rva":2979088,"/size":0,"/vaddr":6445430032,"@id":"??_C@_0BH@FABOGGNI@RasEditPhonebookEntryA@"}
 {"/rva":2905776,"/size":0,"/vaddr":6445356720,"@id":"??_C@_0BH@INCIMBC@MFCreateASFContentInfo@"}
 {"/rva":2663336,"/size":0,"/vaddr":6445114280,"@id":"??_C@_0BH@MCGODILH@WwanGetDMConfigProfile@"}
-{"/rva":2591912,"/size":0,"/vaddr":6445042856,"@id":"??_C@_0BH@NKFLPKIB@NtGdiGetCharABCWidthsW@"}
+{"/rva":2591976,"/size":0,"/vaddr":6445042920,"@id":"??_C@_0BH@NKFLPKIB@NtGdiGetCharABCWidthsW@"}
 {"/rva":2791992,"/size":0,"/vaddr":6445242936,"@id":"??_C@_0BH@NOCBLANH@UnregisterServerForPMP@"}
 {"/rva":3094336,"/size":0,"/vaddr":6445545280,"@id":"??_C@_0BH@OBAICFLB@GetUrlCacheConfigInfoW@"}
 {"/rva":3090280,"/size":0,"/vaddr":6445541224,"@id":"??_C@_0BI@CNCGIKFF@ResumeSuspendedDownload@"}
@@ -62,7 +62,7 @@
 {"/rva":2563344,"/size":0,"/vaddr":6445014288,"@id":"??_C@_0BM@BEKLCCPG@CompleteDeploymentOperation@"}
 {"/rva":2652768,"/size":0,"/vaddr":6445103712,"@id":"??_C@_0BM@DJBDNCKD@SHELL32_LookupBackIconIndex@"}
 {"/rva":2839416,"/size":0,"/vaddr":6445290360,"@id":"??_C@_0BM@FMJEIGFK@GetProcessUniqueIdFromToken@"}
-{"/rva":2592056,"/size":0,"/vaddr":6445043000,"@id":"??_C@_0BM@IOHLEMCJ@NtGdiGetColorSpaceforBitmap@"}
+{"/rva":2592120,"/size":0,"/vaddr":6445043064,"@id":"??_C@_0BM@IOHLEMCJ@NtGdiGetColorSpaceforBitmap@"}
 {"/rva":2577376,"/size":0,"/vaddr":6445028320,"@id":"??_C@_0BM@KADDNDFL@ResUtilAddUnknownProperties@"}
 {"/rva":2670592,"/size":0,"/vaddr":6445121536,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
 {"/rva":2792432,"/size":0,"/vaddr":6445243376,"@id":"??_C@_0BN@EFAPNFCE@DeserializeContactFromString@"}

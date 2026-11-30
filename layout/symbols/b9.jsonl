@@ -1,5 +1,5 @@
 {"/rva":1247776,"/size":96,"/vaddr":6443698720,"@id":"??R?$__func@V<lambda_7c31f4b771a944a04be3eb69c7761320>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z"}
-{"/rva":2602096,"/size":0,"/vaddr":6445053040,"@id":"??_C@_07BDGKPMCH@LineDDA@"}
+{"/rva":2602160,"/size":0,"/vaddr":6445053104,"@id":"??_C@_07BDGKPMCH@LineDDA@"}
 {"/rva":2625048,"/size":0,"/vaddr":6445075992,"@id":"??_C@_07JGJDNKNM@ToAscii@"}
 {"/rva":2699128,"/size":0,"/vaddr":6445150072,"@id":"??_C@_07OPODLDBJ@pdh?4dll@"}
 {"/rva":3058936,"/size":0,"/vaddr":6445509880,"@id":"??_C@_09NDIPLPHO@CharPrevA@"}
@@ -45,7 +45,7 @@
 {"/rva":2697448,"/size":0,"/vaddr":6445148392,"@id":"??_C@_0BH@HPKHFCCD@textinputframework?4dll@"}
 {"/rva":3124736,"/size":0,"/vaddr":6445575680,"@id":"??_C@_0BH@IJKLFIKC@WSAGetOverlappedResult@"}
 {"/rva":2864800,"/size":0,"/vaddr":6445315744,"@id":"??_C@_0BH@LIDKHBNA@IPsecSaContextGetById0@"}
-{"/rva":2592976,"/size":0,"/vaddr":6445043920,"@id":"??_C@_0BI@CFNBPBMP@NtGdiGetRealizationInfo@"}
+{"/rva":2593040,"/size":0,"/vaddr":6445043984,"@id":"??_C@_0BI@CFNBPBMP@NtGdiGetRealizationInfo@"}
 {"/rva":3136600,"/size":0,"/vaddr":6445587544,"@id":"??_C@_0BI@DOBPCBKO@GetKernelObjectSecurity@"}
 {"/rva":2901744,"/size":0,"/vaddr":6445352688,"@id":"??_C@_0BI@IJJLEOFI@LsaIAuditAccountLogonEx@"}
 {"/rva":2518368,"/size":0,"/vaddr":6444969312,"@id":"??_C@_0BJ@OFMMMAJE@PsmQueryQuotaInformation@"}
@@ -97,7 +97,7 @@
 {"/rva":2868752,"/size":0,"/vaddr":6445319696,"@id":"??_C@_0P@HIBPOBE@FaxEnumJobsExA@"}
 {"/rva":3082736,"/size":0,"/vaddr":6445533680,"@id":"??_C@_0P@IFLBDEGK@WerUITerminate@"}
 {"/rva":2869432,"/size":0,"/vaddr":6445320376,"@id":"??_C@_0P@KLPJJNCN@SetWindowExtEx@"}
-{"/rva":2591304,"/size":0,"/vaddr":6445042248,"@id":"??_C@_0P@KNFALGMM@NtGdiExtEscape@"}
+{"/rva":2591368,"/size":0,"/vaddr":6445042312,"@id":"??_C@_0P@KNFALGMM@NtGdiExtEscape@"}
 {"/rva":2861352,"/size":0,"/vaddr":6445312296,"@id":"??_C@_0P@LKHFJCOJ@FwSidsToString@"}
 {"/rva":2935688,"/size":0,"/vaddr":6445386632,"@id":"??_C@_0P@NGMNOKDM@NetSetupCommit@"}
 {"/rva":3164432,"/size":0,"/vaddr":6445615376,"@id":"??_C@_15DEEIIKJJ@?$PP?R?$AAE@"}

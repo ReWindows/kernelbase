@@ -5,13 +5,13 @@
 {"/rva":2545824,"/size":0,"/vaddr":6444996768,"@id":"??_C@_0BA@ICFNIIGI@PathCleanupSpec@"}
 {"/rva":2959840,"/size":0,"/vaddr":6445410784,"@id":"??_C@_0BB@CGLAMCLF@PeerCollabSignin@"}
 {"/rva":2930080,"/size":0,"/vaddr":6445381024,"@id":"??_C@_0BB@DJEMCIMH@PvkFreeCryptProv@"}
-{"/rva":2596648,"/size":0,"/vaddr":6445047592,"@id":"??_C@_0BB@GBFJOILM@SelectBrushLocal@"}
+{"/rva":2596712,"/size":0,"/vaddr":6445047656,"@id":"??_C@_0BB@GBFJOILM@SelectBrushLocal@"}
 {"/rva":2788200,"/size":0,"/vaddr":6445239144,"@id":"??_C@_0BB@GBJKICIN@ClipCleanUpState@"}
 {"/rva":2992920,"/size":0,"/vaddr":6445443864,"@id":"??_C@_0BB@LPBNMGJI@NetGroupGetUsers@"}
 {"/rva":3020680,"/size":0,"/vaddr":6445471624,"@id":"??_C@_0BC@BIOAOIND@SHCreateShellItem@"}
 {"/rva":2501912,"/size":0,"/vaddr":6444952856,"@id":"??_C@_0BC@DPBHABLJ@DwmInitializePort@"}
 {"/rva":2869648,"/size":0,"/vaddr":6445320592,"@id":"??_C@_0BC@LEDCLEOH@SetMetaFileBitsEx@"}
-{"/rva":2600856,"/size":0,"/vaddr":6445051800,"@id":"??_C@_0BC@MFGGDDHK@GetCharABCWidthsA@"}
+{"/rva":2600920,"/size":0,"/vaddr":6445051864,"@id":"??_C@_0BC@MFGGDDHK@GetCharABCWidthsA@"}
 {"/rva":2663992,"/size":0,"/vaddr":6445114936,"@id":"??_C@_0BC@OFNKLMEF@RasterizeGlyphRun@"}
 {"/rva":3103976,"/size":0,"/vaddr":6445554920,"@id":"??_C@_0BD@BBCKLKBK@sqlite3_prepare_v3@"}
 {"/rva":2932424,"/size":0,"/vaddr":6445383368,"@id":"??_C@_0BD@DHGMFEEG@NCryptStreamUpdate@"}
@@ -58,7 +58,7 @@
 {"/rva":2851664,"/size":0,"/vaddr":6445302608,"@id":"??_C@_0BP@FLKMHKEE@NetworkIsolationDiagnoseListen@"}
 {"/rva":2837696,"/size":0,"/vaddr":6445288640,"@id":"??_C@_0BP@NHPDLPBH@DXGIReportAdapterConfiguration@"}
 {"/rva":2568832,"/size":0,"/vaddr":6445019776,"@id":"??_C@_0CA@DHPDPMIF@WinBioAsyncEnumServiceProviders@"}
-{"/rva":2598336,"/size":0,"/vaddr":6445049280,"@id":"??_C@_0CA@OELEOCH@CreateScalableFontResourceWImpl@"}
+{"/rva":2598400,"/size":0,"/vaddr":6445049344,"@id":"??_C@_0CA@OELEOCH@CreateScalableFontResourceWImpl@"}
 {"/rva":2496824,"/size":0,"/vaddr":6444947768,"@id":"??_C@_0CB@LLEOEBBM@GetPackageTargetPlatformPropert@"}
 {"/rva":2585696,"/size":0,"/vaddr":6445036640,"@id":"??_C@_0CC@GFAIPDEJ@DoesPackageHaveUIAccessCapabili@"}
 {"/rva":2721168,"/size":0,"/vaddr":6445172112,"@id":"??_C@_0CD@BOLPPCJF@ext?9ms?9win?9msiltcfg?9msi?9l1?91?90?4@"}

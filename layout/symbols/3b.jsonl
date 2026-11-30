@@ -29,7 +29,7 @@
 {"/rva":2865960,"/size":0,"/vaddr":6445316904,"@id":"??_C@_0BE@PADDGHJI@FaxSetOutboundRuleW@"}
 {"/rva":2793704,"/size":0,"/vaddr":6445244648,"@id":"??_C@_0BE@PMEFCFEH@MsgBlobCreateShared@"}
 {"/rva":2764848,"/size":0,"/vaddr":6445215792,"@id":"??_C@_0BF@JDDGPKPG@GetPackageSetupPhase@"}
-{"/rva":2597656,"/size":0,"/vaddr":6445048600,"@id":"??_C@_0BF@LOLLEDBM@AddFontResourceWImpl@"}
+{"/rva":2597720,"/size":0,"/vaddr":6445048664,"@id":"??_C@_0BF@LOLLEDBM@AddFontResourceWImpl@"}
 {"/rva":3089424,"/size":0,"/vaddr":6445540368,"@id":"??_C@_0BF@LOLPGGGC@UrlCacheGetEntryInfo@"}
 {"/rva":2912808,"/size":0,"/vaddr":6445363752,"@id":"??_C@_0BF@PEPLCKN@MFBeginGetHostByName@"}
 {"/rva":2861680,"/size":0,"/vaddr":6445312624,"@id":"??_C@_0BG@BOKACBDI@FwPolioMergeAddresses@"}

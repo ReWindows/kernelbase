@@ -15,7 +15,7 @@
 {"/rva":2929608,"/size":0,"/vaddr":6445380552,"@id":"??_C@_0BC@ONODKMMD@RatingFreeDetails@"}
 {"/rva":2769976,"/size":0,"/vaddr":6445220920,"@id":"??_C@_0BC@PDOLMPLP@IsBatteryLevelLow@"}
 {"/rva":2977392,"/size":0,"/vaddr":6445428336,"@id":"??_C@_0BD@BEKAEDCD@CITextToFullTreeEx@"}
-{"/rva":2592560,"/size":0,"/vaddr":6445043504,"@id":"??_C@_0BD@BNPADMMD@NtGdiGetLinkedUFIs@"}
+{"/rva":2592624,"/size":0,"/vaddr":6445043568,"@id":"??_C@_0BD@BNPADMMD@NtGdiGetLinkedUFIs@"}
 {"/rva":2905616,"/size":0,"/vaddr":6445356560,"@id":"??_C@_0BD@CBONCPDF@MFCreateASFProfile@"}
 {"/rva":2830120,"/size":0,"/vaddr":6445281064,"@id":"??_C@_0BD@HFEJIGO@DriverPackageOpenW@"}
 {"/rva":2812768,"/size":0,"/vaddr":6445263712,"@id":"??_C@_0BD@NBKAAADC@DfsrAbortDemotionW@"}
@@ -35,7 +35,7 @@
 {"/rva":3077360,"/size":0,"/vaddr":6445528304,"@id":"??_C@_0BF@FFAGIKGO@WsReadStartAttribute@"}
 {"/rva":2582416,"/size":0,"/vaddr":6445033360,"@id":"??_C@_0BF@HNDHKEJL@RmReleaseResourceSet@"}
 {"/rva":2508984,"/size":0,"/vaddr":6444959928,"@id":"??_C@_0BF@PFKHPJ@InternalCreateCAggId@"}
-{"/rva":2602464,"/size":0,"/vaddr":6445053408,"@id":"??_C@_0BG@HLIAMBDF@NtGdiAddFontResourceW@"}
+{"/rva":2602528,"/size":0,"/vaddr":6445053472,"@id":"??_C@_0BG@HLIAMBDF@NtGdiAddFontResourceW@"}
 {"/rva":2541912,"/size":0,"/vaddr":6444992856,"@id":"??_C@_0BG@MCBEMGHG@ObjectOpenAuditAlarmW@"}
 {"/rva":2998072,"/size":0,"/vaddr":6445449016,"@id":"??_C@_0BH@HKEKFHNL@SampGetFixedAttributes@"}
 {"/rva":2949040,"/size":0,"/vaddr":6445399984,"@id":"??_C@_0BH@KIBPCHAC@Ole32DllGetClassObject@"}

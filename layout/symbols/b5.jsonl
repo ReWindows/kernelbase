@@ -9,7 +9,7 @@
 {"/rva":2988856,"/size":0,"/vaddr":6445439800,"@id":"??_C@_0BC@DIKLFLFO@NdrMesTypeEncode2@"}
 {"/rva":2507624,"/size":0,"/vaddr":6444958568,"@id":"??_C@_0BC@FKLCOJFO@CoCreateErrorInfo@"}
 {"/rva":2936312,"/size":0,"/vaddr":6445387256,"@id":"??_C@_0BC@GEICPIOF@DiUninstallDevice@"}
-{"/rva":2596976,"/size":0,"/vaddr":6445047920,"@id":"??_C@_0BC@NDHLCLCC@SetPaletteEntries@"}
+{"/rva":2597040,"/size":0,"/vaddr":6445047984,"@id":"??_C@_0BC@NDHLCLCC@SetPaletteEntries@"}
 {"/rva":2999832,"/size":0,"/vaddr":6445450776,"@id":"??_C@_0BC@OGKMHPFA@SampCreateFullSid@"}
 {"/rva":3128576,"/size":0,"/vaddr":6445579520,"@id":"??_C@_0BD@FAIIIJBN@WTSConnectSessionW@"}
 {"/rva":2510936,"/size":0,"/vaddr":6444961880,"@id":"??_C@_0BD@LAMCFDPO@GetVolumePathNameA@"}
@@ -62,7 +62,7 @@
 {"/rva":2525192,"/size":0,"/vaddr":6444976136,"@id":"??_C@_0BP@KGNLONEJ@WindowsPreallocateStringBuffer@"}
 {"/rva":2851880,"/size":0,"/vaddr":6445302824,"@id":"??_C@_0CA@LHINALKK@NetworkIsolationDeleteContainer@"}
 {"/rva":2983368,"/size":0,"/vaddr":6445434312,"@id":"??_C@_0CA@LLJOFAAP@HamGetApplicationStateForPsmKey@"}
-{"/rva":2593912,"/size":0,"/vaddr":6445044856,"@id":"??_C@_0CB@MLNEMNDM@NtGdiPATHOBJ_vEnumStartClipLine@"}
+{"/rva":2593976,"/size":0,"/vaddr":6445044920,"@id":"??_C@_0CB@MLNEMNDM@NtGdiPATHOBJ_vEnumStartClipLine@"}
 {"/rva":2768640,"/size":0,"/vaddr":6445219584,"@id":"??_C@_0CB@PGBGHIIG@AuthzInitializeResourceManagerE@"}
 {"/rva":2724976,"/size":0,"/vaddr":6445175920,"@id":"??_C@_0CD@BJBBDHLG@ext?9ms?9win?9gdi?9metafile?9l1?91?92?4@"}
 {"/rva":2751840,"/size":0,"/vaddr":6445202784,"@id":"??_C@_0CD@BKHEDLI@api?9ms?9win?9core?9sysinfo?9l2?91?90?4@"}
@@ -97,7 +97,6 @@
 {"/rva":42572,"/size":0,"/vaddr":6442493516,"@id":"?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z"}
 {"/rva":214508,"/size":116,"/vaddr":6442665452,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
 {"/rva":757536,"/size":0,"/vaddr":6443208480,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAdtLogonPerUserAuditing@@YAJPEAXPEAU_LUID@@0@Z"}
-{"/rva":3366856,"/size":0,"/vaddr":6445817800,"@id":"?nDecryptionKey@?1??WarbirdUmGetDecryptionKey@@9@4_KA"}
 {"/procedure_size":29,"/rva":1474608,"/size":29,"/vaddr":6443925552,"@id":"ASN1_GetEncoderOption"}
 {"/rva":1396320,"/size":16,"/vaddr":6443847264,"@id":"AutoPilotGetOobeSettingsOverride"}
 {"/rva":1009536,"/size":48,"/vaddr":6443460480,"@id":"BaseFlushAppcompatCache"}

@@ -1,7 +1,7 @@
 {"/rva":1302740,"/size":264,"/vaddr":6443753684,"@id":"??$FindLatestTestInMap@UStoredTestData@details@tip@@@details@tip@@YAPEAUStoredTestData@01@IAEAV?$map@IU?$TestCase@UStoredTestData@details@tip@@@details@tip@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@details_abi@3@@std@@PEBU_GUID@@W4TestRetrievalOptions@@@Z"}
 {"/rva":224972,"/size":112,"/vaddr":6442675916,"@id":"??$FormatPublisherId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"}
 {"/rva":15556,"/size":124,"/vaddr":6442466500,"@id":"??$StringContains@PEBG@ReservedForLocalUse@@YA_NPEBG0@Z"}
-{"/rva":2601200,"/size":0,"/vaddr":6445052144,"@id":"??_C@_06DFPMKMLL@GetETM@"}
+{"/rva":2601264,"/size":0,"/vaddr":6445052208,"@id":"??_C@_06DFPMKMLL@GetETM@"}
 {"/rva":3097272,"/size":0,"/vaddr":6445548216,"@id":"??_C@_08KDOGIFPM@mmioSeek@"}
 {"/rva":3114456,"/size":0,"/vaddr":6445565400,"@id":"??_C@_09JMEDFIFD@NetUseDel@"}
 {"/rva":3021976,"/size":0,"/vaddr":6445472920,"@id":"??_C@_09LEMGPMK@StrToIntW@"}
@@ -30,7 +30,7 @@
 {"/rva":2868016,"/size":0,"/vaddr":6445318960,"@id":"??_C@_0BE@PJAJALOI@FaxGetDeviceStatusA@"}
 {"/rva":3123872,"/size":0,"/vaddr":6445574816,"@id":"??_C@_0BF@DPBLKINL@WSCSetProviderInfo32@"}
 {"/rva":2528280,"/size":0,"/vaddr":6444979224,"@id":"??_C@_0BF@EOCIKFLL@D3DKMTGetDeviceState@"}
-{"/rva":2602960,"/size":0,"/vaddr":6445053904,"@id":"??_C@_0BF@NJBJIPKC@NtGdiCheckBitmapBits@"}
+{"/rva":2603024,"/size":0,"/vaddr":6445053968,"@id":"??_C@_0BF@NJBJIPKC@NtGdiCheckBitmapBits@"}
 {"/rva":2883840,"/size":0,"/vaddr":6445334784,"@id":"??_C@_0BG@CDNDBLEF@udatpg_getBestPattern@"}
 {"/rva":2935880,"/size":0,"/vaddr":6445386824,"@id":"??_C@_0BG@LMIPCCLB@NetpwNameCanonicalize@"}
 {"/rva":2658952,"/size":0,"/vaddr":6445109896,"@id":"??_C@_0BH@BMDCKBJO@MemWatcherQueryMetrics@"}

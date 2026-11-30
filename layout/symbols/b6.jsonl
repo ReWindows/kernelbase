@@ -28,7 +28,7 @@
 {"/rva":2936008,"/size":0,"/vaddr":6445386952,"@id":"??_C@_0BF@FNFGLIL@NetpIsShareNameValid@"}
 {"/rva":2939840,"/size":0,"/vaddr":6445390784,"@id":"??_C@_0BF@GACFGLOE@SampComputeGroupType@"}
 {"/rva":2988304,"/size":0,"/vaddr":6445439248,"@id":"??_C@_0BF@JMLJHIHJ@RpcAsyncCompleteCall@"}
-{"/rva":2595608,"/size":0,"/vaddr":6445046552,"@id":"??_C@_0BF@MDLOMFIL@NtGdiUpdateTransform@"}
+{"/rva":2595672,"/size":0,"/vaddr":6445046616,"@id":"??_C@_0BF@MDLOMFIL@NtGdiUpdateTransform@"}
 {"/rva":2905184,"/size":0,"/vaddr":6445356128,"@id":"??_C@_0BF@OGEBBNMA@MFCreateMediaSession@"}
 {"/rva":2621520,"/size":0,"/vaddr":6445072464,"@id":"??_C@_0BG@HCCFGDNH@VpnCmOracleInitialize@"}
 {"/rva":2498760,"/size":0,"/vaddr":6444949704,"@id":"??_C@_0BG@JDNPOJGN@GetCurrentPackageInfo@"}
@@ -89,11 +89,11 @@
 {"/rva":3063936,"/size":0,"/vaddr":6445514880,"@id":"??_C@_0M@DBDPKOOB@ScriptPlace@"}
 {"/rva":2698832,"/size":0,"/vaddr":6445149776,"@id":"??_C@_0M@EEPMPPHA@printui?4dll@"}
 {"/rva":2530400,"/size":0,"/vaddr":6444981344,"@id":"??_C@_0M@ELMKLKEM@D3DKMTLock2@"}
-{"/rva":2601600,"/size":0,"/vaddr":6445052544,"@id":"??_C@_0N@CNLJEHFO@GetMetaFileA@"}
+{"/rva":2601664,"/size":0,"/vaddr":6445052608,"@id":"??_C@_0N@CNLJEHFO@GetMetaFileA@"}
 {"/rva":2697928,"/size":0,"/vaddr":6445148872,"@id":"??_C@_0N@HCMEEEOA@shfolder?4dll@"}
-{"/rva":2606352,"/size":0,"/vaddr":6445057296,"@id":"??_C@_0N@KEGONIAG@NtGdiEllipse@"}
+{"/rva":2606416,"/size":0,"/vaddr":6445057360,"@id":"??_C@_0N@KEGONIAG@NtGdiEllipse@"}
 {"/rva":2843576,"/size":0,"/vaddr":6445294520,"@id":"??_C@_0O@OHKCCPML@JetStopBackup@"}
-{"/rva":2602816,"/size":0,"/vaddr":6445053760,"@id":"??_C@_0P@DEEGIDB@NtGdiBeginPath@"}
+{"/rva":2602880,"/size":0,"/vaddr":6445053824,"@id":"??_C@_0P@DEEGIDB@NtGdiBeginPath@"}
 {"/rva":2815968,"/size":0,"/vaddr":6445266912,"@id":"??_C@_0P@DONMBOIE@DismMountImage@"}
 {"/rva":2828016,"/size":0,"/vaddr":6445278960,"@id":"??_C@_0P@DPCMGHHK@Dot3FreeMemory@"}
 {"/rva":2569904,"/size":0,"/vaddr":6445020848,"@id":"??_C@_0P@KLJPEBKO@WinBioIsLegacy@"}

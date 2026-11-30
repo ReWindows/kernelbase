@@ -19,8 +19,8 @@
 {"/rva":3138400,"/size":0,"/vaddr":6445589344,"@id":"??_C@_0BD@INGGIJLP@CreateWellKnownSid@"}
 {"/rva":3100416,"/size":0,"/vaddr":6445551360,"@id":"??_C@_0BD@KAMLENAA@DeletePrinterDataW@"}
 {"/rva":2533736,"/size":0,"/vaddr":6444984680,"@id":"??_C@_0BD@LLMKIMGC@D3DKMTPinResources@"}
-{"/rva":2605328,"/size":0,"/vaddr":6445056272,"@id":"??_C@_0BD@LNLHOLDJ@NtGdiDdSetColorKey@"}
-{"/rva":2591840,"/size":0,"/vaddr":6445042784,"@id":"??_C@_0BD@NKCNDAAK@NtGdiGetBitmapBits@"}
+{"/rva":2605392,"/size":0,"/vaddr":6445056336,"@id":"??_C@_0BD@LNLHOLDJ@NtGdiDdSetColorKey@"}
+{"/rva":2591904,"/size":0,"/vaddr":6445042848,"@id":"??_C@_0BD@NKCNDAAK@NtGdiGetBitmapBits@"}
 {"/rva":2896984,"/size":0,"/vaddr":6445347928,"@id":"??_C@_0BE@DOGJNMBE@PRShowSaveWizardExW@"}
 {"/rva":2854192,"/size":0,"/vaddr":6445305136,"@id":"??_C@_0BE@JEHGMBJD@FmsSetDefaultFilter@"}
 {"/rva":3092288,"/size":0,"/vaddr":6445543232,"@id":"??_C@_0BE@JLAKAKBH@InternetFreeCookies@"}

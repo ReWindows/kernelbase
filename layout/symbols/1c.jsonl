@@ -22,7 +22,7 @@
 {"/rva":2923848,"/size":0,"/vaddr":6445374792,"@id":"??_C@_0BE@BDLPALNF@ASN1BEREncBitString@"}
 {"/rva":2538344,"/size":0,"/vaddr":6444989288,"@id":"??_C@_0BE@DPLOLOPN@PerfOpenQueryHandle@"}
 {"/rva":3129000,"/size":0,"/vaddr":6445579944,"@id":"??_C@_0BE@EBMMMCAO@WwanProfileLoadFile@"}
-{"/rva":2596744,"/size":0,"/vaddr":6445047688,"@id":"??_C@_0BE@FPDOPJKP@SetBitmapAttributes@"}
+{"/rva":2596808,"/size":0,"/vaddr":6445047752,"@id":"??_C@_0BE@FPDOPJKP@SetBitmapAttributes@"}
 {"/rva":3136040,"/size":0,"/vaddr":6445586984,"@id":"??_C@_0BE@JCHMKLLJ@GetTraceEnableLevel@"}
 {"/rva":2539848,"/size":0,"/vaddr":6444990792,"@id":"??_C@_0BE@NCPCIHKO@AddVisualIdentifier@"}
 {"/rva":2892384,"/size":0,"/vaddr":6445343328,"@id":"??_C@_0BE@OFOOFCPL@GetIcmpStatisticsEx@"}
@@ -48,7 +48,7 @@
 {"/rva":2805608,"/size":0,"/vaddr":6445256552,"@id":"??_C@_0BI@MMCNEKAC@OfflineFilesQueryStatus@"}
 {"/rva":2928488,"/size":0,"/vaddr":6445379432,"@id":"??_C@_0BJ@BMLNIBMO@MsiApplyMultiplePatchesW@"}
 {"/rva":2864112,"/size":0,"/vaddr":6445315056,"@id":"??_C@_0BJ@GFFMBLGG@CreateDefaultAuthAppRule@"}
-{"/rva":2603072,"/size":0,"/vaddr":6445054016,"@id":"??_C@_0BJ@GIFPJDDK@NtGdiColorCorrectPalette@"}
+{"/rva":2603136,"/size":0,"/vaddr":6445054080,"@id":"??_C@_0BJ@GIFPJDDK@NtGdiColorCorrectPalette@"}
 {"/rva":2864768,"/size":0,"/vaddr":6445315712,"@id":"??_C@_0BJ@KMNLGKHI@IPsecSaContextSubscribe0@"}
 {"/rva":3100464,"/size":0,"/vaddr":6445551408,"@id":"??_C@_0BJ@LMFNCGJJ@DeletePrinterConnectionW@"}
 {"/rva":2523584,"/size":0,"/vaddr":6444974528,"@id":"??_C@_0BK@EEOBEJED@WerUnregisterAppLocalDump@"}

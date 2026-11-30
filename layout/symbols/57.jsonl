@@ -1,5 +1,5 @@
 {"/rva":2513732,"/size":0,"/vaddr":6444964676,"@id":"??_C@_06GKHHNDLD@MulDiv@"}
-{"/rva":2597760,"/size":0,"/vaddr":6445048704,"@id":"??_C@_08DLKELHKG@CancelDC@"}
+{"/rva":2597824,"/size":0,"/vaddr":6445048768,"@id":"??_C@_08DLKELHKG@CancelDC@"}
 {"/rva":2977632,"/size":0,"/vaddr":6445428576,"@id":"??_C@_0BA@CNPFNDPK@QOSCreateHandle@"}
 {"/rva":2892824,"/size":0,"/vaddr":6445343768,"@id":"??_C@_0BA@DDLNFLMH@GetAdapterIndex@"}
 {"/rva":2907920,"/size":0,"/vaddr":6445358864,"@id":"??_C@_0BA@NOFLLNBD@MFJoinWorkQueue@"}
@@ -25,7 +25,7 @@
 {"/rva":2624224,"/size":0,"/vaddr":6445075168,"@id":"??_C@_0BG@IHEMHAGG@DdeAbandonTransaction@"}
 {"/rva":2970888,"/size":0,"/vaddr":6445421832,"@id":"??_C@_0BG@IKBJELPE@VariantToBooleanArray@"}
 {"/rva":3126000,"/size":0,"/vaddr":6445576944,"@id":"??_C@_0BG@LMANGHIN@WSDXMLGetValueFromAny@"}
-{"/rva":2600784,"/size":0,"/vaddr":6445051728,"@id":"??_C@_0BH@BCCOLCKE@GetAspectRatioFilterEx@"}
+{"/rva":2600848,"/size":0,"/vaddr":6445051792,"@id":"??_C@_0BH@BCCOLCKE@GetAspectRatioFilterEx@"}
 {"/rva":2523720,"/size":0,"/vaddr":6444974664,"@id":"??_C@_0BH@FGOBHFOK@GetRestrictedErrorInfo@"}
 {"/rva":3073392,"/size":0,"/vaddr":6445524336,"@id":"??_C@_0BH@GFCMNMEE@WdiGetInstanceFilePath@"}
 {"/rva":3019512,"/size":0,"/vaddr":6445470456,"@id":"??_C@_0BI@EAFCACGO@SHGetSpecialFolderPathW@"}
@@ -70,7 +70,7 @@
 {"/rva":2902968,"/size":0,"/vaddr":6445353912,"@id":"??_C@_0CC@DKGEMHPM@SetDataProtectionPropertyForSto@"}
 {"/rva":2759376,"/size":0,"/vaddr":6445210320,"@id":"??_C@_0CC@ICIPJAFN@GetUserInfoForUnconfiguredAccou@"}
 {"/rva":2894568,"/size":0,"/vaddr":6445345512,"@id":"??_C@_0CC@JPFGIPPI@AllocateAndGetUdpExTableFromSta@"}
-{"/rva":2592384,"/size":0,"/vaddr":6445043328,"@id":"??_C@_0CC@LLFOPCEL@NtGdiGetFontResourceInfoInterna@"}
+{"/rva":2592448,"/size":0,"/vaddr":6445043392,"@id":"??_C@_0CC@LLFOPCEL@NtGdiGetFontResourceInfoInterna@"}
 {"/rva":2809000,"/size":0,"/vaddr":6445259944,"@id":"??_C@_0CC@MJHDHODD@DafCreateAssociationContextForA@"}
 {"/rva":2826408,"/size":0,"/vaddr":6445277352,"@id":"??_C@_0CE@BMFMEALL@DnsConnectionGetProxyInfoForHos@"}
 {"/rva":2642272,"/size":0,"/vaddr":6445093216,"@id":"??_C@_0CG@BHHHGEAO@LsapAdtInitializePerUserAuditin@"}

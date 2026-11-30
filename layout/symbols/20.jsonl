@@ -39,9 +39,9 @@
 {"/rva":2860528,"/size":0,"/vaddr":6445311472,"@id":"??_C@_0BJ@KFHFIJGI@FwAddrChangeSourceSignal@"}
 {"/rva":3088272,"/size":0,"/vaddr":6445539216,"@id":"??_C@_0BJ@LIOHABKJ@WinHttpGetProxyForUrlEx2@"}
 {"/rva":2877776,"/size":0,"/vaddr":6445328720,"@id":"??_C@_0BK@BNOKKANE@GdipCreateBitmapFromHICON@"}
-{"/rva":2595256,"/size":0,"/vaddr":6445046200,"@id":"??_C@_0BK@FDGEICA@NtGdiSetVirtualResolution@"}
+{"/rva":2595320,"/size":0,"/vaddr":6445046264,"@id":"??_C@_0BK@FDGEICA@NtGdiSetVirtualResolution@"}
 {"/rva":3015168,"/size":0,"/vaddr":6445466112,"@id":"??_C@_0BK@GOKHDBHG@SetupDiRegisterDeviceInfo@"}
-{"/rva":2601272,"/size":0,"/vaddr":6445052216,"@id":"??_C@_0BL@BFCCAODG@GetEnhMetaFileDescriptionA@"}
+{"/rva":2601336,"/size":0,"/vaddr":6445052280,"@id":"??_C@_0BL@BFCCAODG@GetEnhMetaFileDescriptionA@"}
 {"/rva":2955536,"/size":0,"/vaddr":6445406480,"@id":"??_C@_0BL@DLLONCCC@WindowFromAccessibleObject@"}
 {"/rva":2877680,"/size":0,"/vaddr":6445328624,"@id":"??_C@_0BL@OMBCOKHB@GdipCreateBitmapFromStream@"}
 {"/rva":3108752,"/size":0,"/vaddr":6445559696,"@id":"??_C@_0BN@BJANJGPD@WinStationSystemShutdownWait@"}
