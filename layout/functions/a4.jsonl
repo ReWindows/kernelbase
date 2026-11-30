@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":989368,"/size":380,"@id":"?PackageSidToPackageCapabilitySid@PackageSid@@SAJQEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":989400,"/size":380,"@id":"?PackageSidToPackageCapabilitySid@PackageSid@@SAJQEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573588,"/size":236,"@id":"ConsoleSanitizeStandardIoObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528096,"/size":16,"@id":"FindCloseChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301536,"/size":704,"@id":"FindNextFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533840,"/size":16,"@id":"GetHrtfEngineMinFrameCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457024,"/size":48,"@id":"GetThreadPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537424,"/size":16,"@id":"HttpIsHostHstsEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1113952,"/size":20,"@id":"MakeTreeValueCanonical"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1113984,"/size":20,"@id":"MakeTreeValueCanonical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428320,"/size":308,"@id":"PathCommonPrefixW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1018448,"/size":264,"@id":"PerfpWildcardMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1018480,"/size":264,"@id":"PerfpWildcardMatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444544,"/size":220,"@id":"RegDeleteKeyExInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176960,"/size":620,"@id":"RegSetValueExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300432,"/size":320,"@id":"SleepEx"}
