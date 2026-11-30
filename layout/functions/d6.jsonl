@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":510208,"/size":40,"@id":"AddSIDToBoundaryDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538208,"/size":7,"@id":"BSTR_UserUnmarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263232,"/size":76,"@id":"BasepRemoteFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":983280,"/size":16,"@id":"GetConsoleAliasExesLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":983264,"/size":16,"@id":"GetConsoleAliasExesLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":793304,"/size":556,"@id":"GetConstructedLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69144,"/size":552,"@id":"GetDynamicTimeZoneInformationCacheForYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1029808,"/size":350,"@id":"GetQueuedCompletionStatusEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1029792,"/size":350,"@id":"GetQueuedCompletionStatusEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592080,"/size":34,"@id":"GlobalFree$fin$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964908,"/size":108,"@id":"PerfpDuplicateString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":987072,"/size":24,"@id":"ResizePseudoConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964892,"/size":108,"@id":"PerfpDuplicateString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":987056,"/size":24,"@id":"ResizePseudoConsole"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259292,"/size":212,"@id":"wil_details_RecordUsageInPropertyCache"}

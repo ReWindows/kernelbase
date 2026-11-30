@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":578552,"/size":174,"@id":"<lambda_993682d61fafb4f0f1e0ee1b391e6d02>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246076,"/size":32,"@id":"??1StringBuffer@Common@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":972172,"/size":32,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":891788,"/size":608,"@id":"?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":972156,"/size":32,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":891772,"/size":608,"@id":"?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90180,"/size":156,"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059936,"/size":31,"@id":"FwGetProfileIndexFromProfileType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059920,"/size":31,"@id":"FwGetProfileIndexFromProfileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498832,"/size":16,"@id":"GetCommandLineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192320,"/size":304,"@id":"GetConsoleOutputCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127952,"/size":32,"@id":"GetVolumePathNameW"}
@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":483920,"/size":144,"@id":"LockFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127440,"/size":60,"@id":"PathAppendW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480960,"/size":512,"@id":"PeekNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1006528,"/size":96,"@id":"QueryVirtualMemoryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1006512,"/size":96,"@id":"QueryVirtualMemoryInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772176,"/size":64,"@id":"StrCpyNXA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511504,"/size":192,"@id":"StrRStrIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586368,"/size":128,"@id":"TlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061024,"/size":32,"@id":"WebCrypto_GenerateIEKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061008,"/size":32,"@id":"WebCrypto_GenerateIEKey"}

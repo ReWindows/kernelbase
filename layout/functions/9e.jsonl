@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":779316,"/size":292,"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318424,"/size":352,"@id":"?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244276,"/size":296,"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1056300,"/size":488,"@id":"BaseRegQueryAndMergeValues"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1049708,"/size":528,"@id":"BaseValidateDns"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1056284,"/size":488,"@id":"BaseRegQueryAndMergeValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1049692,"/size":528,"@id":"BaseValidateDns"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757328,"/size":128,"@id":"BasepIsCopyOverSMB311OrNewer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555392,"/size":272,"@id":"CallNamedPipeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524784,"/size":104,"@id":"CheckRemoteDebuggerPresent"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":566372,"/size":84,"@id":"IsGetDateFormatAWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168224,"/size":976,"@id":"MapPredefinedHandleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527056,"/size":112,"@id":"QuirkIsEnabledForPackage4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1063888,"/size":10,"@id":"SafeArrayAllocDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":992112,"/size":112,"@id":"SetConsoleCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063872,"/size":10,"@id":"SafeArrayAllocDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":992096,"/size":112,"@id":"SetConsoleCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413216,"/size":112,"@id":"VirtualProtect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591675,"/size":32,"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"}
