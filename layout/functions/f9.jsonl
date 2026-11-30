@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":77052,"/size":92,"@id":"?DetectServer@URL@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269024,"/size":152,"@id":"?SetCapacity@StringBuffer@Common@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32260,"/size":132,"@id":"BasepIsLogonSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482048,"/size":80,"@id":"DsFreeDomainControllerInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657172,"/size":188,"@id":"GetLanguageName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482000,"/size":80,"@id":"DsFreeDomainControllerInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657124,"/size":188,"@id":"GetLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215504,"/size":256,"@id":"IsValidCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347488,"/size":656,"@id":"LocalReAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347440,"/size":656,"@id":"LocalReAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22848,"/size":92,"@id":"OpenStateExplicitForUserSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132976,"/size":608,"@id":"RegOpenKeyExInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793888,"/size":352,"@id":"SetClientTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793840,"/size":352,"@id":"SetClientTimeZoneInformation"}
