@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":498960,"/size":64,"@id":"?CvCreateDataSource@@YAJKGKPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498944,"/size":80,"@id":"?CvCreateDataSource@@YAJKGKPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289804,"/size":188,"@id":"?GetSystemMetadataPathForPackageFamily@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211484,"/size":180,"@id":"?LogInformationWithErrorCode@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739664,"/size":64,"@id":"?LogResetError@@YAJPEBGW4ActionType@@JPEAX@Z"}
