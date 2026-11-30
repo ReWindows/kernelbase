@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":420592,"/size":208,"@id":"GetPackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468976,"/size":80,"@id":"ObjectCloseAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445168,"/size":80,"@id":"PathCanonicalizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807520,"/size":304,"@id":"PathCommonPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807536,"/size":304,"@id":"PathCommonPrefixA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243664,"/size":512,"@id":"RegCloseKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536160,"/size":496,"@id":"WriteConsoleOutputInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536176,"/size":496,"@id":"WriteConsoleOutputInternal"}

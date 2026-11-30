@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":868784,"/size":28,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556512,"/size":412,"@id":"?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868800,"/size":28,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556528,"/size":412,"@id":"?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65444,"/size":156,"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925296,"/size":25,"@id":"FwGetProfileIndexFromProfileType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925408,"/size":25,"@id":"FwGetProfileIndexFromProfileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450976,"/size":16,"@id":"GetCommandLineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176816,"/size":272,"@id":"GetConsoleOutputCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263936,"/size":16,"@id":"GetVolumePathNameW"}
@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":439808,"/size":144,"@id":"LockFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425728,"/size":64,"@id":"PathAppendW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424864,"/size":512,"@id":"PeekNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":887760,"/size":80,"@id":"QueryVirtualMemoryInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726576,"/size":64,"@id":"StrCpyNXA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887776,"/size":80,"@id":"QueryVirtualMemoryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726592,"/size":64,"@id":"StrCpyNXA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15872,"/size":192,"@id":"StrRStrIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557376,"/size":128,"@id":"TlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924816,"/size":16,"@id":"WebCrypto_GenerateIEKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557392,"/size":128,"@id":"TlsGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924944,"/size":16,"@id":"WebCrypto_GenerateIEKey"}

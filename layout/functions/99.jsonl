@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":100604,"/size":292,"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28604,"/size":64,"@id":"?Unsubscribe@StateChangeNotification@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930080,"/size":26,"@id":"AcquireIAMKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930096,"/size":26,"@id":"AcquireIAMKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468528,"/size":76,"@id":"OpenState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":754288,"/size":1728,"@id":"SetTwoDigitYearInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754304,"/size":1728,"@id":"SetTwoDigitYearInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401840,"/size":48,"@id":"SwitchedCloseHandleRaiseUMException_Current"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352000,"/size":160,"@id":"TlsSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":900496,"/size":304,"@id":"WaitCommEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548502,"/size":12,"@id":"__imp_load_BaseReadAppCompatDataForProcessWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552111,"/size":12,"@id":"__imp_load_EfsClientEncryptFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":900512,"/size":304,"@id":"WaitCommEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548518,"/size":12,"@id":"__imp_load_BaseReadAppCompatDataForProcessWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552127,"/size":12,"@id":"__imp_load_EfsClientEncryptFileEx"}
