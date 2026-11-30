@@ -553,6 +553,10 @@ unsafe extern "C" {
     #[link_name = "?InitializeThermalNotifications@@YAKXZ"]
     pub fn InitializeThermalNotifications() -> u32;
 
+    /// Accessor | PE Export | ABI __cdecl | ?IsDriveAndNotIPv6@@YAHPEBG@Z
+    #[link_name = "?IsDriveAndNotIPv6@@YAHPEBG@Z"]
+    pub fn IsDriveAndNotIPv6(p0: *mut ::core::ffi::c_void) -> i32;
+
     /// Accessor | PE Export | ABI __cdecl | ?IsLicensedComponentAC3_ENC@@YAHXZ
     #[link_name = "?IsLicensedComponentAC3_ENC@@YAHXZ"]
     pub fn IsLicensedComponentAC3_ENC() -> i32;
