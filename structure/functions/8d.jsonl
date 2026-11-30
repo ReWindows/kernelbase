@@ -6,6 +6,7 @@
 {"@id":"?GetWindowsPplTrustLabelSid@TrustLabelAceHelpers@@SAJPEAPEAX@Z","symbol_ids":["?GetWindowsPplTrustLabelSid@TrustLabelAceHelpers@@SAJPEAPEAX@Z","TrustLabelAceHelpers::GetWindowsPplTrustLabelSid"]}
 {"@id":"?IsEscapedOctetW@@YAHPEBG@Z","symbol_ids":["?IsEscapedOctetW@@YAHPEBG@Z"]}
 {"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DependencyGraph_logging@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DependencyGraph_logging@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z","symbol_ids":["?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"]}
 {"@id":"?get_or_create_local@?$thread_storage@Uthread_data@details@wil@@@details@wil@@QEAAPEAUthread_data@23@K@Z","symbol_ids":["?get_or_create_local@?$thread_storage@Uthread_data@details@wil@@@details@wil@@QEAAPEAUthread_data@23@K@Z"]}
 {"@id":"AuthziLogAuditEvent","symbol_ids":["AuthziLogAuditEvent"]}
