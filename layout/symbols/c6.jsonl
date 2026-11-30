@@ -10,7 +10,7 @@
 {"/rva":2151128,"/size":0,"/vaddr":6444602072,"@id":"??_C@_0BD@CKDFCIMD@CreateAttendeeList?$AA@"}
 {"/rva":1772368,"/size":0,"/vaddr":6444223312,"@id":"??_C@_0BD@FJBOLBGL@GetProfileSectionA?$AA@"}
 {"/rva":2234552,"/size":0,"/vaddr":6444685496,"@id":"??_C@_0BD@JGPJLPDJ@BeginBufferedPaint?$AA@"}
-{"/rva":2307944,"/size":0,"/vaddr":6444758888,"@id":"??_C@_0BD@LODOGABJ@WHvDeletePartition?$AA@"}
+{"/rva":2308048,"/size":0,"/vaddr":6444758992,"@id":"??_C@_0BD@LODOGABJ@WHvDeletePartition?$AA@"}
 {"/rva":2069144,"/size":0,"/vaddr":6444520088,"@id":"??_C@_0BD@OOPNGGDJ@FaxGetMessageTiffA?$AA@"}
 {"/rva":2141048,"/size":0,"/vaddr":6444591992,"@id":"??_C@_0BE@KMIINFKC@CoGetMarshalSizeMax?$AA@"}
 {"/rva":2095136,"/size":0,"/vaddr":6444546080,"@id":"??_C@_0BE@PNOGFGEE@LsaIGetNameFromLuid?$AA@"}
@@ -92,7 +92,7 @@
 {"/rva":2029688,"/size":0,"/vaddr":6444480632,"@id":"??_C@_0P@HCKEJLIP@DmRevertToSelf?$AA@"}
 {"/rva":1881272,"/size":0,"/vaddr":6444332216,"@id":"??_C@_0P@OHIPJDPJ@CrmUnsubscribe?$AA@"}
 {"/rva":2318424,"/size":0,"/vaddr":6444769368,"@id":"??_C@_15PAPLCGFL@?$AP?$JA?$AP?$LF?$AA?$AA@"}
-{"/rva":2306352,"/size":0,"/vaddr":6444757296,"@id":"??_C@_1M@BICADADC@?$AAc?$AAo?$AAm?$AA8?$AA?4?$AA?$AA@"}
+{"/rva":2306320,"/size":0,"/vaddr":6444757264,"@id":"??_C@_1M@BICADADC@?$AAc?$AAo?$AAm?$AA8?$AA?4?$AA?$AA@"}
 {"/rva":101936,"/size":0,"/vaddr":6442552880,"@id":"?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAG_K@Z"}
 {"/rva":918456,"/size":300,"/vaddr":6443369400,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
 {"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"?NcaExecuteAndCaptureLogs@@YAKPEAXPEBG@Z"}

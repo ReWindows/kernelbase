@@ -1,6 +1,6 @@
 {"/procedure_size":8,"/rva":538032,"/size":8,"/vaddr":6442988976,"@id":"<lambda_de60afcaebfad0251941b14b9f500853>::<lambda_invoker_cdecl>"}
 {"/rva":2295212,"/size":0,"/vaddr":6444746156,"@id":"??_C@_04DDLBONLJ@?4ppt?$AA@"}
-{"/rva":2330312,"/size":0,"/vaddr":6444781256,"@id":"??_C@_04MNEEANCM@con?4?$AA@"}
+{"/rva":2330304,"/size":0,"/vaddr":6444781248,"@id":"??_C@_04MNEEANCM@con?4?$AA@"}
 {"/rva":2323512,"/size":0,"/vaddr":6444774456,"@id":"??_C@_07BCPCOLOG@?3?3$DATA?$AA@"}
 {"/rva":1777008,"/size":0,"/vaddr":6444227952,"@id":"??_C@_08MJEEPHJC@StrStrNW?$AA@"}
 {"/rva":1767888,"/size":0,"/vaddr":6444218832,"@id":"??_C@_09CFGEIEPC@LocalLock?$AA@"}
@@ -127,7 +127,7 @@
 {"/procedure_size":9,"/rva":552512,"/size":9,"/vaddr":6443003456,"@id":"PropVariantToBoolean"}
 {"/procedure_size":14,"/rva":1076960,"/size":14,"/vaddr":6443527904,"@id":"PropVariantToInt32VectorAlloc"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"RatingEnabledQuery"}
-{"/rva":2474676,"/size":0,"/vaddr":6444925620,"@id":"ReleaseSRWLockShared"}
+{"/rva":2474740,"/size":0,"/vaddr":6444925684,"@id":"ReleaseSRWLockShared"}
 {"/procedure_size":55,"/rva":32624,"/size":55,"/vaddr":6442483568,"@id":"ReservedForLocalUse::GetPackageApplicationContextFromPackageGraph"}
 {"/procedure_size":12,"/rva":1078032,"/size":12,"/vaddr":6443528976,"@id":"SHGetDriveMedia"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"SamISameSite"}

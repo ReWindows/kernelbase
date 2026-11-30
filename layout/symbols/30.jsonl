@@ -80,8 +80,8 @@
 {"/rva":2290688,"/size":0,"/vaddr":6444741632,"@id":"??_C@_0P@HBKJCDFD@GetAddrInfoExA?$AA@"}
 {"/rva":2318960,"/size":0,"/vaddr":6444769904,"@id":"??_C@_15IBHEJGHO@?$AAm?$CB?$BD?$AA?$AA@"}
 {"/rva":2316104,"/size":0,"/vaddr":6444767048,"@id":"??_C@_19JCDANEFO@?$AAS?$AAy?$AAr?$AAc?$AA?$AA@"}
-{"/rva":2340008,"/size":0,"/vaddr":6444790952,"@id":"??_C@_1BK@EDEJHKAB@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAB?$AAe?$AAe?$AAp?$AA?$AA@"}
-{"/rva":2331584,"/size":0,"/vaddr":6444782528,"@id":"??_C@_1CC@BIMLKNED@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAS?$AAt?$AAa?$AAr?$AAt?$AAP?$AAa?$AAg?$AAe?$AA?$AA@"}
+{"/rva":2340056,"/size":0,"/vaddr":6444791000,"@id":"??_C@_1BK@EDEJHKAB@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAB?$AAe?$AAe?$AAp?$AA?$AA@"}
+{"/rva":2331552,"/size":0,"/vaddr":6444782496,"@id":"??_C@_1CC@BIMLKNED@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAS?$AAt?$AAa?$AAr?$AAt?$AAP?$AAa?$AAg?$AAe?$AA?$AA@"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CvGetDataSourceName@@YAJ_KPEAG0@Z"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"?DSInstanceFromNTDSAddrEx@@YAPEAU_DSA_RPC_INST@@PEAGP6APEAX_K@Z@Z"}
 {"/rva":102624,"/size":0,"/vaddr":6442553568,"@id":"?GetUserProfileFolderPath@UserProfile@Common@@YAJW4PROFILE_FOLDER_ID@12@PEBGAEAVStringBuffer@2@@Z"}
@@ -122,7 +122,7 @@
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"HWND_UserSize"}
 {"/procedure_size":16,"/rva":539328,"/size":16,"/vaddr":6442990272,"@id":"IEGlobalCounterDecrement"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"IEInstallScope"}
-{"/rva":2463142,"/size":0,"/vaddr":6444914086,"@id":"InitializeSListHead"}
+{"/rva":2463206,"/size":0,"/vaddr":6444914150,"@id":"InitializeSListHead"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"Int_FwValidateAndMigrateSecurityDescriptor"}
 {"/rva":254288,"/size":1104,"/vaddr":6442705232,"@id":"Internal_EnumSystemLocales"}
 {"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"IsApplicationEligibleForPrelaunch"}

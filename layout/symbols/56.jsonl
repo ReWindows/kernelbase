@@ -66,7 +66,7 @@
 {"/rva":1882008,"/size":0,"/vaddr":6444332952,"@id":"??_C@_0CL@KIPPHGGB@RmGameModeReenableForRegisteredP@"}
 {"/rva":2218584,"/size":0,"/vaddr":6444669528,"@id":"??_C@_0CM@PJFDMPBB@RegisterWebPlatformPermanentSecu@"}
 {"/rva":1953168,"/size":0,"/vaddr":6444404112,"@id":"??_C@_0CP@HFADAEBC@ext?9ms?9win?9networking?9ncsiuserpr@"}
-{"/rva":2338576,"/size":0,"/vaddr":6444789520,"@id":"??_C@_0DO@JBBOPJHE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5a@"}
+{"/rva":2338568,"/size":0,"/vaddr":6444789512,"@id":"??_C@_0DO@JBBOPJHE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5a@"}
 {"/rva":1934768,"/size":0,"/vaddr":6444385712,"@id":"??_C@_0M@NAIOMFGJ@traffic?4dll?$AA@"}
 {"/rva":1876248,"/size":0,"/vaddr":6444327192,"@id":"??_C@_0M@PNFAIEJM@SoundSentry?$AA@"}
 {"/rva":2064648,"/size":0,"/vaddr":6444515592,"@id":"??_C@_0N@CJEHICBD@FwCopyCSRule?$AA@"}
@@ -105,7 +105,7 @@
 {"/procedure_size":24,"/rva":1071872,"/size":24,"/vaddr":6443522816,"@id":"D3D12SerializeRootSignature"}
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"DabTerminate"}
 {"/procedure_size":99,"/rva":203088,"/size":99,"/vaddr":6442654032,"@id":"DefaultBreakServer"}
-{"/rva":2449022,"/size":0,"/vaddr":6444899966,"@id":"DeleteCriticalSection"}
+{"/rva":2449086,"/size":0,"/vaddr":6444900030,"@id":"DeleteCriticalSection"}
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"DestroyLinkInfo"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"EncryptFileW"}
 {"/rva":1070128,"/size":0,"/vaddr":6443521072,"@id":"FaxSetJobA"}
@@ -227,5 +227,5 @@
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"ldap_openW"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_step"}
 {"/rva":539216,"/size":0,"/vaddr":6442990160,"@id":"ubrk_refreshUText"}
-{"/rva":2417128,"/size":0,"/vaddr":6444868072,"@id":"ext-ms-win-kernel32-file-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2417184,"/size":0,"/vaddr":6444868128,"@id":"ext-ms-win-kernel32-file-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":2594296,"/size":0,"/vaddr":6445045240,"@id":"ext-ms-win-security-efswrt-l1-1-0_NULL_THUNK_DATA_DLA"}

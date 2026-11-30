@@ -60,7 +60,7 @@
 {"/rva":1893024,"/size":0,"/vaddr":6444343968,"@id":"??_C@_0CK@LCDPBFMC@SHELL32_CMountPoint_WantAutorunU@"}
 {"/rva":2153312,"/size":0,"/vaddr":6444604256,"@id":"??_C@_0EC@JMAEHJFE@PolicyManager_GetDeviceLockPolic@"}
 {"/rva":2069296,"/size":0,"/vaddr":6444520240,"@id":"??_C@_0L@GGIJLCOK@FaxGetJobA?$AA@"}
-{"/rva":2331112,"/size":0,"/vaddr":6444782056,"@id":"??_C@_0N@BCAFEKCH@DispName?5?$CFws?$AA@"}
+{"/rva":2331128,"/size":0,"/vaddr":6444782072,"@id":"??_C@_0N@BCAFEKCH@DispName?5?$CFws?$AA@"}
 {"/rva":2222232,"/size":0,"/vaddr":6444673176,"@id":"??_C@_0N@HADBEMKH@SendMessageW?$AA@"}
 {"/rva":2129360,"/size":0,"/vaddr":6444580304,"@id":"??_C@_0N@HDLEHODF@DirFindEntry?$AA@"}
 {"/rva":1848808,"/size":0,"/vaddr":6444299752,"@id":"??_C@_0N@KEGONIAG@NtGdiEllipse?$AA@"}
@@ -224,4 +224,4 @@
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_create_filename"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_db_release_memory"}
 {"/rva":2593424,"/size":0,"/vaddr":6445044368,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2423280,"/size":0,"/vaddr":6444874224,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2423336,"/size":0,"/vaddr":6444874280,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLB"}

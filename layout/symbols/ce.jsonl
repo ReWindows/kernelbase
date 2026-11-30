@@ -55,7 +55,7 @@
 {"/rva":2098480,"/size":0,"/vaddr":6444549424,"@id":"??_C@_0BM@PAGCMEOI@DiscoverManagementServiceEx?$AA@"}
 {"/rva":2147160,"/size":0,"/vaddr":6444598104,"@id":"??_C@_0BN@EGCDGPJE@PeerCollabDeleteEndpointData?$AA@"}
 {"/rva":2186184,"/size":0,"/vaddr":6444637128,"@id":"??_C@_0BN@LCDCGAFP@SamIFreeSidAndAttributesList?$AA@"}
-{"/rva":2307912,"/size":0,"/vaddr":6444758856,"@id":"??_C@_0BN@MMKLGEJA@WHvCancelRunVirtualProcessor?$AA@"}
+{"/rva":2307968,"/size":0,"/vaddr":6444758912,"@id":"??_C@_0BN@MMKLGEJA@WHvCancelRunVirtualProcessor?$AA@"}
 {"/rva":1823664,"/size":0,"/vaddr":6444274608,"@id":"??_C@_0CA@KCHODOLP@BluetoothFindProtocolEntryClose?$AA@"}
 {"/rva":1857760,"/size":0,"/vaddr":6444308704,"@id":"??_C@_0CB@CELIAMLK@EnterCriticalPolicySectionExStub@"}
 {"/rva":1790904,"/size":0,"/vaddr":6444241848,"@id":"??_C@_0CC@OKMBLHMK@NgcSerializeMsaPasswordCredentia@"}
@@ -66,9 +66,9 @@
 {"/rva":1862584,"/size":0,"/vaddr":6444313528,"@id":"??_C@_0CH@GAKPFLDD@BaseCleanupAppcompatCacheSupport@"}
 {"/rva":1786904,"/size":0,"/vaddr":6444237848,"@id":"??_C@_0CH@KBJNIHAB@D3DKMTSubmitSignalSyncObjectsToH@"}
 {"/rva":1806464,"/size":0,"/vaddr":6444257408,"@id":"??_C@_0CJ@HDENECAI@XboxHardwareJpegDecoderIsFormatS@"}
-{"/rva":2334944,"/size":0,"/vaddr":6444785888,"@id":"??_C@_0CM@BDJGBLKD@WER?1CrashAPI?3?$CFu?3?5ERROR?5VirtualAl@"}
+{"/rva":2334848,"/size":0,"/vaddr":6444785792,"@id":"??_C@_0CM@BDJGBLKD@WER?1CrashAPI?3?$CFu?3?5ERROR?5VirtualAl@"}
 {"/rva":1830344,"/size":0,"/vaddr":6444281288,"@id":"??_C@_0CM@FHEJLJED@SkuGetUpgradeProductKeyFromDownl@"}
-{"/rva":2334640,"/size":0,"/vaddr":6444785584,"@id":"??_C@_0DF@NOCKBGCB@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpValid@"}
+{"/rva":2334792,"/size":0,"/vaddr":6444785736,"@id":"??_C@_0DF@NOCKBGCB@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpValid@"}
 {"/rva":1946672,"/size":0,"/vaddr":6444397616,"@id":"??_C@_0DJ@CIKFFNAL@ext?9ms?9win?9rtcore?9ntuser?9control@"}
 {"/rva":2080080,"/size":0,"/vaddr":6444531024,"@id":"??_C@_0L@OPPOLOJK@IcfConnect?$AA@"}
 {"/rva":1936776,"/size":0,"/vaddr":6444387720,"@id":"??_C@_0M@MMJJGKPN@ntshrui?4dll?$AA@"}
@@ -271,4 +271,4 @@
 {"/rva":1932808,"/size":0,"/vaddr":6444383752,"@id":"iFirstWeekOfYear_buffer"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_txn_state"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"ubrk_close"}
-{"/rva":2417784,"/size":0,"/vaddr":6444868728,"@id":"ext-ms-win-security-capauthz-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":2417840,"/size":0,"/vaddr":6444868784,"@id":"ext-ms-win-security-capauthz-l1-1-1_NULL_THUNK_DATA_DLN"}

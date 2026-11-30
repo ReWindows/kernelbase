@@ -53,7 +53,7 @@
 {"/rva":1895248,"/size":0,"/vaddr":6444346192,"@id":"??_C@_0CI@NAFGIBMF@SHELL32_NotifyLinkTrackingServic@"}
 {"/rva":1800672,"/size":0,"/vaddr":6444251616,"@id":"??_C@_0CK@DJJAJDHA@STORAGE_SHCreateShellItemArrayFr@"}
 {"/rva":1801232,"/size":0,"/vaddr":6444252176,"@id":"??_C@_0CK@INFPJEDA@CFreeThreadedItemContainer_Creat@"}
-{"/rva":2336680,"/size":0,"/vaddr":6444787624,"@id":"??_C@_0CL@GLMJDONN@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?5PEB?5fo@"}
+{"/rva":2336536,"/size":0,"/vaddr":6444787480,"@id":"??_C@_0CL@GLMJDONN@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?5PEB?5fo@"}
 {"/rva":2058352,"/size":0,"/vaddr":6444509296,"@id":"??_C@_0CL@NKCGFCPF@Int_FwValidateAndMigrateSecurity@"}
 {"/rva":2217176,"/size":0,"/vaddr":6444668120,"@id":"??_C@_0CN@MNMAAOAK@GetCurrentProcessRundownProtecti@"}
 {"/rva":2162552,"/size":0,"/vaddr":6444613496,"@id":"??_C@_0DA@FBEICOFB@PAL_ServiceFreeTransientObjectSe@"}
@@ -89,7 +89,7 @@
 {"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"DnsConnectionSetPolicyEntries"}
 {"/procedure_size":16,"/rva":540080,"/size":16,"/vaddr":6442991024,"@id":"DsLogEntry"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"DsReplicaSyncW"}
-{"/rva":2451236,"/size":0,"/vaddr":6444902180,"@id":"EventWriteEx#1"}
+{"/rva":2451300,"/size":0,"/vaddr":6444902244,"@id":"EventWriteEx#1"}
 {"/rva":1054432,"/size":176,"/vaddr":6443505376,"@id":"FindNextStreamW"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"FindWindowExW"}
 {"/rva":486272,"/size":0,"/vaddr":6442937216,"@id":"FreeIdentityProtectorList"}

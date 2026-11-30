@@ -1,4 +1,4 @@
-{"/rva":2330184,"/size":0,"/vaddr":6444781128,"@id":"??_C@_04GGDEHIOP@com5?$AA@"}
+{"/rva":2330200,"/size":0,"/vaddr":6444781144,"@id":"??_C@_04GGDEHIOP@com5?$AA@"}
 {"/rva":2198368,"/size":0,"/vaddr":6444649312,"@id":"??_C@_07EAGPLDEO@StrChrA?$AA@"}
 {"/rva":1777240,"/size":0,"/vaddr":6444228184,"@id":"??_C@_08CELJMBIE@lstrcatW?$AA@"}
 {"/rva":1890904,"/size":0,"/vaddr":6444341848,"@id":"??_C@_08NIBKABBB@DPA_Grow?$AA@"}
@@ -70,7 +70,7 @@
 {"/rva":2250656,"/size":0,"/vaddr":6444701600,"@id":"??_C@_0CK@OENAEPEG@WFDSConMgrNewDiscoveredEntryOver@"}
 {"/rva":2184664,"/size":0,"/vaddr":6444635608,"@id":"??_C@_0DA@BPPMIGAF@SampAddSameDomainMemberToGlobalO@"}
 {"/rva":1990280,"/size":0,"/vaddr":6444441224,"@id":"??_C@_0DD@BNKBDJGI@GetApplicablePackagesForUserWith@"}
-{"/rva":2337168,"/size":0,"/vaddr":6444788112,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
+{"/rva":2337136,"/size":0,"/vaddr":6444788080,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
 {"/rva":2176656,"/size":0,"/vaddr":6444627600,"@id":"??_C@_0L@PMENMJEC@NetUserAdd?$AA@"}
 {"/rva":1935736,"/size":0,"/vaddr":6444386680,"@id":"??_C@_0M@HAGFGAFG@rtworkq?4dll?$AA@"}
 {"/rva":2035664,"/size":0,"/vaddr":6444486608,"@id":"??_C@_0M@HIDIKAPH@NgcGetKeyId?$AA@"}
@@ -137,7 +137,7 @@
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"MBToUnicode"}
 {"/rva":515372,"/size":140,"/vaddr":6442966316,"@id":"MapChineseJapanese"}
 {"/procedure_size":15,"/rva":540416,"/size":15,"/vaddr":6442991360,"@id":"MesIncrementalHandleReset"}
-{"/rva":2306540,"/size":0,"/vaddr":6444757484,"@id":"Microsoft_Windows_Diagnosis_PCWLevels"}
+{"/rva":2306592,"/size":0,"/vaddr":6444757536,"@id":"Microsoft_Windows_Diagnosis_PCWLevels"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"MprConfigFreeRoutingDomainConfigEx"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"NciGetConnectionName"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"PathIsValidCharW"}

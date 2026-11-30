@@ -98,7 +98,7 @@
 {"/procedure_size":102,"/rva":126336,"/size":102,"/vaddr":6442577280,"@id":"Common::StringBuffer::SetLength"}
 {"/procedure_size":20,"/rva":1069824,"/size":20,"/vaddr":6443520768,"@id":"CoreUICreateDuplicateWindowFactory"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"CryptBinaryToStringW"}
-{"/rva":2448871,"/size":0,"/vaddr":6444899815,"@id":"DecodeSystemPointer"}
+{"/rva":2448935,"/size":0,"/vaddr":6444899879,"@id":"DecodeSystemPointer"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"DeferWindowPosAndBand"}
 {"/rva":835380,"/size":148,"/vaddr":6443286324,"@id":"DestroyCodePageHashTable"}
 {"/procedure_size":6,"/rva":538528,"/size":6,"/vaddr":6442989472,"@id":"DfsrDeleteSysvolMember"}
@@ -123,7 +123,7 @@
 {"/procedure_size":6,"/rva":426384,"/size":6,"/vaddr":6442877328,"@id":"IsIEDefaultBrowser"}
 {"/procedure_size":6,"/rva":538944,"/size":6,"/vaddr":6442989888,"@id":"JetDeleteTableA"}
 {"/procedure_size":6,"/rva":538944,"/size":6,"/vaddr":6442989888,"@id":"JetGetTruncateLogInfoInstanceA"}
-{"/rva":2465831,"/size":0,"/vaddr":6444916775,"@id":"LeaveCriticalSectionWhenCallbackReturns"}
+{"/rva":2465895,"/size":0,"/vaddr":6444916839,"@id":"LeaveCriticalSectionWhenCallbackReturns"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"LsaUnregisterPolicyChangeNotification"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"MprSetupIpInIpInterfaceFriendlyNameFree"}
 {"/rva":801596,"/size":356,"/vaddr":6443252540,"@id":"NlsAnsiToUnicode"}
@@ -257,4 +257,4 @@
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_str_length"}
 {"/procedure_size":90,"/rva":952884,"/size":90,"/vaddr":6443403828,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >::~ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >"}
 {"/rva":2593232,"/size":0,"/vaddr":6445044176,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2417768,"/size":0,"/vaddr":6444868712,"@id":"ext-ms-win-ntuser-string-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2417824,"/size":0,"/vaddr":6444868768,"@id":"ext-ms-win-ntuser-string-l1-1-0_NULL_THUNK_DATA_DLN"}

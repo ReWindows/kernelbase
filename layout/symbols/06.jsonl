@@ -1,4 +1,4 @@
-{"/rva":2330424,"/size":0,"/vaddr":6444781368,"@id":"??_C@_05GMHOKL@lpt2?4?$AA@"}
+{"/rva":2330408,"/size":0,"/vaddr":6444781352,"@id":"??_C@_05GMHOKL@lpt2?4?$AA@"}
 {"/rva":2129328,"/size":0,"/vaddr":6444580272,"@id":"??_C@_07KJAHCOEH@DirList?$AA@"}
 {"/rva":2048440,"/size":0,"/vaddr":6444499384,"@id":"??_C@_08CEJFIGND@JetInit2?$AA@"}
 {"/rva":1933320,"/size":0,"/vaddr":6444384264,"@id":"??_C@_08DMJLHCFA@wldp?4dll?$AA@"}
@@ -235,5 +235,5 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtGetQueryInfo"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetTimePickerSelection"}
 {"/rva":538512,"/size":0,"/vaddr":6442989456,"@id":"u_charType"}
-{"/rva":2423592,"/size":0,"/vaddr":6444874536,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2423648,"/size":0,"/vaddr":6444874592,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":2593576,"/size":0,"/vaddr":6445044520,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLA"}

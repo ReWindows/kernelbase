@@ -104,7 +104,7 @@
 {"/rva":2331656,"/size":0,"/vaddr":6444782600,"@id":"??_C@_1BM@CDOBDDEN@?$AAP?$AAa?$AAr?$AAe?$AAn?$AAt?$AAM?$AAo?$AAn?$AAi?$AAk?$AAe?$AAr?$AA?$AA@"}
 {"/rva":1750496,"/size":0,"/vaddr":6444201440,"@id":"??_C@_1EA@HPKMPIL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAs?$AAt?$AAr?$AAi?$AAn?$AAg?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA0?$AA?$AA@"}
 {"/rva":1891376,"/size":0,"/vaddr":6444342320,"@id":"??_C@_1EK@GMIAHMHG@?$AAP?$AAl?$AAa?$AAc?$AAe?$AAh?$AAo?$AAl?$AAd?$AAe?$AAr?$AAR?$AAe?$AAs?$AAo?$AAl?$AAv?$AAe?$AAr?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAI?$AAn?$AAf?$AAo?$AAr?$AAm?$AAa@"}
-{"/rva":2342784,"/size":0,"/vaddr":6444793728,"@id":"??_C@_1EO@PMMLBCDN@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4@"}
+{"/rva":2342960,"/size":0,"/vaddr":6444793904,"@id":"??_C@_1EO@PMMLBCDN@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4@"}
 {"/rva":1929632,"/size":0,"/vaddr":6444380576,"@id":"??_C@_1GA@INIOEGOE@?$AAA?$AAl?$AAl?$AAo?$AAw?$AA?5?$AAr?$AAa?$AAc?$AAe?$AA?5?$AAc?$AAo?$AAn?$AAd?$AAi?$AAt?$AAi?$AAo?$AAn?$AA?5?$AAf?$AAi?$AAx?$AA?5?$AAi?$AAn?$AA?5?$AAG?$AAe?$AAt?$AAO@"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPCreateCurrentCrossPlatformAppId@@YAJPEBDPEAPEAPEAX@Z"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"?CStdStubBuffer2_Disconnect@@YAXPEAUIRpcStubBuffer@@@Z"}
@@ -173,7 +173,7 @@
 {"/procedure_size":93,"/rva":574260,"/size":93,"/vaddr":6443025204,"@id":"StringVPrintfWorkerW#1"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"SystemFunction013"}
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"ToplListAddElem"}
-{"/rva":2481141,"/size":0,"/vaddr":6444932085,"@id":"UnregisterTraceGuids#1"}
+{"/rva":2481205,"/size":0,"/vaddr":6444932149,"@id":"UnregisterTraceGuids#1"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WFDOpenHandle"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"WTSSetRenderHint"}
 {"/rva":24560,"/size":12,"/vaddr":6442475504,"@id":"WerUnregisterRuntimeExceptionModule"}

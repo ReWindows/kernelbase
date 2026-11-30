@@ -221,5 +221,5 @@
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_rtree_geometry_callback"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_strnicmp"}
 {"/procedure_size":489,"/rva":295424,"/size":489,"/vaddr":6442746368,"@id":"wil::details::LogFailure"}
-{"/rva":2417024,"/size":0,"/vaddr":6444867968,"@id":"ext-ms-win-kernel32-appcompat-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":2417744,"/size":0,"/vaddr":6444868688,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":2417080,"/size":0,"/vaddr":6444868024,"@id":"ext-ms-win-kernel32-appcompat-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2417800,"/size":0,"/vaddr":6444868744,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLN"}

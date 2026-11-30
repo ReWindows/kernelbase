@@ -1,4 +1,4 @@
-{"/rva":2330232,"/size":0,"/vaddr":6444781176,"@id":"??_C@_04LAKIKGMP@lpt2?$AA@"}
+{"/rva":2330248,"/size":0,"/vaddr":6444781192,"@id":"??_C@_04LAKIKGMP@lpt2?$AA@"}
 {"/rva":1968992,"/size":0,"/vaddr":6444419936,"@id":"??_C@_07GDBIHLLK@bcd?4dll?$AA@"}
 {"/rva":1769408,"/size":0,"/vaddr":6444220352,"@id":"??_C@_08JHCHADLJ@OpenFile?$AA@"}
 {"/rva":1876984,"/size":0,"/vaddr":6444327928,"@id":"??_C@_08MDDFMIOG@SQLFetch?$AA@"}
@@ -37,7 +37,7 @@
 {"/rva":2203944,"/size":0,"/vaddr":6444654888,"@id":"??_C@_0BG@JECMKFNM@SqmIsNamespaceEnabled?$AA@"}
 {"/rva":2071520,"/size":0,"/vaddr":6444522464,"@id":"??_C@_0BG@LBCNMFDL@GetTextExtentExPointI?$AA@"}
 {"/rva":2029800,"/size":0,"/vaddr":6444480744,"@id":"??_C@_0BG@OBMBKPAG@DmGetUserSidFromToken?$AA@"}
-{"/rva":2340592,"/size":0,"/vaddr":6444791536,"@id":"??_C@_0BG@OHHNKDAA@CsrCreateRemoteThread?$AA@"}
+{"/rva":2340752,"/size":0,"/vaddr":6444791696,"@id":"??_C@_0BG@OHHNKDAA@CsrCreateRemoteThread?$AA@"}
 {"/rva":2241888,"/size":0,"/vaddr":6444692832,"@id":"??_C@_0BG@OMGIIJGJ@WebAuthNSignAssertion?$AA@"}
 {"/rva":2293552,"/size":0,"/vaddr":6444744496,"@id":"??_C@_0BG@PDBPNLIH@WTSEnumerateSessionsW?$AA@"}
 {"/rva":2183752,"/size":0,"/vaddr":6444634696,"@id":"??_C@_0BH@CMKHLPLM@SampCreateUserInDomain?$AA@"}
@@ -118,7 +118,7 @@
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"CryptQueryObject"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"CryptUIDlgViewCertificateW"}
 {"/rva":1072208,"/size":0,"/vaddr":6443523152,"@id":"DeviceCredentialFindFirst"}
-{"/rva":2449493,"/size":0,"/vaddr":6444900437,"@id":"DisassociateCurrentThreadFromCallback"}
+{"/rva":2449557,"/size":0,"/vaddr":6444900501,"@id":"DisassociateCurrentThreadFromCallback"}
 {"/procedure_size":17,"/rva":486272,"/size":17,"/vaddr":6442937216,"@id":"FWFreeConnectionSecurityRule"}
 {"/rva":1070128,"/size":0,"/vaddr":6443521072,"@id":"FaxGetRecipientsLimit"}
 {"/procedure_size":15,"/rva":1074272,"/size":15,"/vaddr":6443525216,"@id":"GdipCreateFontFromLogfontW"}
@@ -162,7 +162,7 @@
 {"/rva":486272,"/size":0,"/vaddr":6442937216,"@id":"WebAuthNCtapFreeSelectedDeviceInformation"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WlanGetStoredRadioState"}
 {"/rva":2527196,"/size":0,"/vaddr":6444978140,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkknlwvoUfmolxpUfhviUlyquivUznwGEUkivxlnkOlyq@AppModel.Unlock"}
-{"/rva":2484596,"/size":0,"/vaddr":6444935540,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-1"}
+{"/rva":2484660,"/size":0,"/vaddr":6444935604,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-1"}
 {"/rva":1721520,"/size":0,"/vaddr":6444172464,"@id":"__imp_NtDeleteObjectAuditAlarm"}
 {"/procedure_size":6,"/rva":538336,"/size":6,"/vaddr":6442989280,"@id":"`anonymous namespace'::IsoRemoveComponentDependenciesWithFlag"}
 {"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_3_GetPackageFullNameFromToken"}

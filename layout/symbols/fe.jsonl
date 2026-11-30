@@ -7,7 +7,7 @@
 {"/rva":2175392,"/size":0,"/vaddr":6444626336,"@id":"??_C@_0BA@HCCGCDCK@RouterLogEventW?$AA@"}
 {"/rva":2066376,"/size":0,"/vaddr":6444517320,"@id":"??_C@_0BA@IJCCEAMH@FwpmFreeMemory0?$AA@"}
 {"/rva":1983456,"/size":0,"/vaddr":6444434400,"@id":"??_C@_0BA@MOBFDFKI@acmigration?4dll?$AA@"}
-{"/rva":2308256,"/size":0,"/vaddr":6444759200,"@id":"??_C@_0BA@OGJOGANK@WHvTranslateGva?$AA@"}
+{"/rva":2308200,"/size":0,"/vaddr":6444759144,"@id":"??_C@_0BA@OGJOGANK@WHvTranslateGva?$AA@"}
 {"/rva":2165544,"/size":0,"/vaddr":6444616488,"@id":"??_C@_0BA@PPEJCLEO@RasUserPrefsDlg?$AA@"}
 {"/rva":2249728,"/size":0,"/vaddr":6444700672,"@id":"??_C@_0BB@BNAKKICI@WerReportAddFile?$AA@"}
 {"/rva":1983888,"/size":0,"/vaddr":6444434832,"@id":"??_C@_0BB@CJONFONK@AcmEngineCollect?$AA@"}
@@ -156,7 +156,7 @@
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WlanPrivateDeleteProfile"}
 {"/rva":1004188,"/size":180,"/vaddr":6443455132,"@id":"WriteConsoleInputInternal"}
 {"/procedure_size":6,"/rva":540256,"/size":6,"/vaddr":6442991200,"@id":"WsReadMessageStart"}
-{"/rva":2415384,"/size":0,"/vaddr":6444866328,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_file_l1_1_0_dll"}
+{"/rva":2415440,"/size":0,"/vaddr":6444866384,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_file_l1_1_0_dll"}
 {"/rva":1719600,"/size":0,"/vaddr":6444170544,"@id":"__imp_EtwEventUnregister"}
 {"/rva":1720400,"/size":0,"/vaddr":6444171344,"@id":"__imp_NtDeletePrivateNamespace"}
 {"/rva":1720584,"/size":0,"/vaddr":6444171528,"@id":"__imp_NtSetInformationProcess"}

@@ -1,4 +1,4 @@
-{"/rva":2330140,"/size":0,"/vaddr":6444781084,"@id":"??_C@_03EPNNLCDK@con?$AA@"}
+{"/rva":2330148,"/size":0,"/vaddr":6444781092,"@id":"??_C@_03EPNNLCDK@con?$AA@"}
 {"/rva":2294972,"/size":0,"/vaddr":6444745916,"@id":"??_C@_05ENDMHGHN@?4xbap?$AA@"}
 {"/rva":2039104,"/size":0,"/vaddr":6444490048,"@id":"??_C@_08PJLAHGM@GetDebug?$AA@"}
 {"/rva":1902368,"/size":0,"/vaddr":6444353312,"@id":"??_C@_09DJNNPHHE@WLGPAInit?$AA@"}
@@ -217,5 +217,5 @@
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_db_name"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_db_readonly"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_errcode"}
-{"/rva":2423808,"/size":0,"/vaddr":6444874752,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":2423160,"/size":0,"/vaddr":6444874104,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2423864,"/size":0,"/vaddr":6444874808,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2423216,"/size":0,"/vaddr":6444874160,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLB"}

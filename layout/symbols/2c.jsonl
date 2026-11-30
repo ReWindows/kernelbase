@@ -1,5 +1,5 @@
 {"/rva":1770872,"/size":0,"/vaddr":6444221816,"@id":"??_C@_06NAHHJBM@_lopen?$AA@"}
-{"/rva":2330120,"/size":0,"/vaddr":6444781064,"@id":"??_C@_07CIFAGBMG@unknown?$AA@"}
+{"/rva":2330128,"/size":0,"/vaddr":6444781072,"@id":"??_C@_07CIFAGBMG@unknown?$AA@"}
 {"/rva":2033008,"/size":0,"/vaddr":6444483952,"@id":"??_C@_08JEKMJHLP@DrtClose?$AA@"}
 {"/rva":2301344,"/size":0,"/vaddr":6444752288,"@id":"??_C@_0BA@FAKLIPIC@EventUnregister?$AA@"}
 {"/rva":1848824,"/size":0,"/vaddr":6444299768,"@id":"??_C@_0BA@KGGJGHGM@NtGdiEnableEudc?$AA@"}
@@ -127,7 +127,7 @@
 {"/rva":845296,"/size":132,"/vaddr":6443296240,"@id":"GetUILanguageInfo"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"GetUrlCacheEntryInfoW"}
 {"/rva":538544,"/size":0,"/vaddr":6442989488,"@id":"HamCloseActivity"}
-{"/rva":2462349,"/size":0,"/vaddr":6444913293,"@id":"HeapFree#1"}
+{"/rva":2462413,"/size":0,"/vaddr":6444913357,"@id":"HeapFree#1"}
 {"/procedure_size":6,"/rva":538560,"/size":6,"/vaddr":6442989504,"@id":"IWICBitmapFrameEncode_WriteSource_Proxy"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"I_NetLogonGetCapabilities"}
 {"/rva":972768,"/size":64,"/vaddr":6443423712,"@id":"IsDeveloperModePolicyApplied"}

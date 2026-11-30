@@ -139,7 +139,7 @@
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"SHSetKnownFolderPath"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"SamOpenGroup"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"SampGetSidAttribute"}
-{"/rva":2476877,"/size":0,"/vaddr":6444927821,"@id":"SetCriticalSectionSpinCount"}
+{"/rva":2476941,"/size":0,"/vaddr":6444927885,"@id":"SetCriticalSectionSpinCount"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"SetupGetIntField"}
 {"/rva":173168,"/size":112,"/vaddr":6442624112,"@id":"SleepConditionVariableSRW"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"SqmSet"}
@@ -260,4 +260,4 @@
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_column_origin_name16"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"sqlite3_free"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_threadsafe"}
-{"/rva":2416688,"/size":0,"/vaddr":6444867632,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2416744,"/size":0,"/vaddr":6444867688,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLN"}

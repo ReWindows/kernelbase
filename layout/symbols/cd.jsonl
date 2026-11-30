@@ -50,7 +50,7 @@
 {"/rva":2209248,"/size":0,"/vaddr":6444660192,"@id":"??_C@_0BJ@JPFGILOK@TetheringSetSharingState?$AA@"}
 {"/rva":2097872,"/size":0,"/vaddr":6444548816,"@id":"??_C@_0BJ@OMILEGOI@GetDomainFromAccountName?$AA@"}
 {"/rva":2014432,"/size":0,"/vaddr":6444465376,"@id":"??_C@_0BK@EOEOPOMJ@CertVerifyValidityNesting?$AA@"}
-{"/rva":2307816,"/size":0,"/vaddr":6444758760,"@id":"??_C@_0BK@JCFEBKAH@WHvEmulatorTryIoEmulation?$AA@"}
+{"/rva":2307880,"/size":0,"/vaddr":6444758824,"@id":"??_C@_0BK@JCFEBKAH@WHvEmulatorTryIoEmulation?$AA@"}
 {"/rva":1797744,"/size":0,"/vaddr":6444248688,"@id":"??_C@_0BK@LHGHCMJA@SHRegGetValueFromHKCUHKLM?$AA@"}
 {"/rva":1861664,"/size":0,"/vaddr":6444312608,"@id":"??_C@_0BK@OGIFAJLK@HcnQueryNetworkProperties?$AA@"}
 {"/rva":2147240,"/size":0,"/vaddr":6444598184,"@id":"??_C@_0BL@FAAOPJMD@PeerCollabCancelInvitation?$AA@"}
@@ -84,7 +84,7 @@
 {"/rva":2154192,"/size":0,"/vaddr":6444605136,"@id":"??_C@_0CM@IKDFMEGC@PolicyManager_GetBrowserPolicy_A@"}
 {"/rva":1899776,"/size":0,"/vaddr":6444350720,"@id":"??_C@_0CO@GDHEKPDK@SxsOleAut32MapConfiguredClsidToR@"}
 {"/rva":2001904,"/size":0,"/vaddr":6444452848,"@id":"??_C@_0DE@EPINPEIH@CDPGetNearShareAuthorizationPoli@"}
-{"/rva":2336944,"/size":0,"/vaddr":6444787888,"@id":"??_C@_0GC@LLNPCBNM@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpNtWow@"}
+{"/rva":2336800,"/size":0,"/vaddr":6444787744,"@id":"??_C@_0GC@LLNPCBNM@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpNtWow@"}
 {"/rva":2230656,"/size":0,"/vaddr":6444681600,"@id":"??_C@_0L@MDOFNBFO@SafeLPWSTR?$AA@"}
 {"/rva":2221128,"/size":0,"/vaddr":6444672072,"@id":"??_C@_0L@OKGBCELB@ShowWindow?$AA@"}
 {"/rva":2068440,"/size":0,"/vaddr":6444519384,"@id":"??_C@_0M@COMLNPGI@FaxOpenPort?$AA@"}

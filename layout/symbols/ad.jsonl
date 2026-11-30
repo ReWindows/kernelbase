@@ -1,4 +1,4 @@
-{"/rva":2330432,"/size":0,"/vaddr":6444781376,"@id":"??_C@_05FCDGICO@lpt5?4?$AA@"}
+{"/rva":2330448,"/size":0,"/vaddr":6444781392,"@id":"??_C@_05FCDGICO@lpt5?4?$AA@"}
 {"/rva":1933296,"/size":0,"/vaddr":6444384240,"@id":"??_C@_07LLOCCMHG@wmi?4dll?$AA@"}
 {"/rva":1856824,"/size":0,"/vaddr":6444307768,"@id":"??_C@_08NKPLNHC@FillPath?$AA@"}
 {"/rva":2044120,"/size":0,"/vaddr":6444495064,"@id":"??_C@_0BA@BALCLKAL@EdpGetIsManaged?$AA@"}
@@ -67,9 +67,9 @@
 {"/rva":2318132,"/size":0,"/vaddr":6444769076,"@id":"??_C@_15NJNKFDOI@?$AAd?$AAz?$AA?$AA@"}
 {"/rva":2294984,"/size":0,"/vaddr":6444745928,"@id":"??_C@_19EAPMCMHM@?$AA?4?$AAx?$AAp?$AAs?$AA?$AA@"}
 {"/rva":1751936,"/size":0,"/vaddr":6444202880,"@id":"??_C@_1EG@LBPAJCEE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa?$AAp?$AAi?$AA3?$AA2?$AA?9?$AAn?$AAt?$AAm?$AAa?$AAr?$AAt?$AAa?$AA?9?$AAl?$AA1?$AA?9?$AA1@"}
-{"/rva":2335760,"/size":0,"/vaddr":6444786704,"@id":"??_C@_1MA@BPONDEOM@?$AA?5?$AAA?$AAB?$AAC?$AAD?$AAE?$AAF?$AAG?$AAH?$AAI?$AAJ?$AAK?$AAL?$AAM?$AAN?$AAO?$AAP?$AAQ?$AAR?$AAS?$AAT?$AAU?$AAV?$AAW?$AAX?$AAY?$AAZ?$AAa?$AAb?$AAc?$AAd?$AAe@"}
+{"/rva":2335664,"/size":0,"/vaddr":6444786608,"@id":"??_C@_1MA@BPONDEOM@?$AA?5?$AAA?$AAB?$AAC?$AAD?$AAE?$AAF?$AAG?$AAH?$AAI?$AAJ?$AAK?$AAL?$AAM?$AAN?$AAO?$AAP?$AAQ?$AAR?$AAS?$AAT?$AAU?$AAV?$AAW?$AAX?$AAY?$AAZ?$AAa?$AAb?$AAc?$AAd?$AAe@"}
 {"/rva":1928832,"/size":0,"/vaddr":6444379776,"@id":"??_C@_1MG@FHAKDDDD@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAs?$AA?5?$AAr?$AAa?$AAi?$AAs?$AAi?$AAn?$AAg?$AA?5?$AAa?$AA?5?$AAu?$AAs?$AAe?$AAr?$AAm?$AAo?$AAd?$AAe?$AA?5?$AAe?$AAx?$AAc?$AAe@"}
-{"/rva":2342368,"/size":0,"/vaddr":6444793312,"@id":"??_C@_1O@HEJDOEN@?$AA?2?$AAC?$AAL?$AAS?$AAI?$AAD?$AA?$AA@"}
+{"/rva":2342536,"/size":0,"/vaddr":6444793480,"@id":"??_C@_1O@HEJDOEN@?$AA?2?$AAC?$AAL?$AAS?$AAI?$AAD?$AA?$AA@"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPCreateActivityInternal@@YAJPEAU_GUID@@PEAPEAPEAX@Z"}
 {"/rva":39712,"/size":0,"/vaddr":6442490656,"@id":"?GetSystemStorageId@TrustLabelAceHelpers@@CAJPEAK@Z"}
 {"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"?NcaStatusEventSubscribe@@YAKPEAXP6AX0PEBUNCA_STATUS_EVENT_@@@Z0PEAPEAX@Z"}

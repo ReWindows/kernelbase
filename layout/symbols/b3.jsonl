@@ -89,7 +89,7 @@
 {"/rva":551292,"/size":160,"/vaddr":6443002236,"@id":"BasepInitializeFindFileHandle"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"CanonicalizedComparePropVal"}
 {"/rva":86480,"/size":68,"/vaddr":6442537424,"@id":"CharNextA#1"}
-{"/rva":2519576,"/size":0,"/vaddr":6444970520,"@id":"ConsoleIsConsoleApplication"}
+{"/rva":2519608,"/size":0,"/vaddr":6444970552,"@id":"ConsoleIsConsoleApplication"}
 {"/procedure_size":10,"/rva":541104,"/size":10,"/vaddr":6442992048,"@id":"CreateOutlookApp"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"CredUIStoreSSOCredW"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"CryptFormatObject"}
