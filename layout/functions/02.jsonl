@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":644448,"/size":304,"@id":"?EscapeSpaces@@YAJPEBGPEAVShStrW@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821664,"/size":528,"@id":"ARGBColorFromEnumI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821616,"/size":560,"@id":"ARGBColorFromEnumI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473200,"/size":48,"@id":"BaseInitAppcompatCacheSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":781216,"/size":48,"@id":"BasepAnsiStringToUnicodeSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431880,"/size":152,"@id":"BasepFreePrefixAlias"}

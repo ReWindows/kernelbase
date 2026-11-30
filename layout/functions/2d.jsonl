@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":630536,"/size":536,"@id":"BasepWriteRestartState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439936,"/size":360,"@id":"CreateFiberEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706336,"/size":48,"@id":"FillConsoleOutputAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816672,"/size":32,"@id":"FmsGetCurrentFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818112,"/size":336,"@id":"FmsGetCurrentFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":779200,"/size":48,"@id":"FreeUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":793456,"/size":192,"@id":"GetClientDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339844,"/size":332,"@id":"GetNumberFormatWorker"}

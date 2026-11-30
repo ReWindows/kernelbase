@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":91416,"/size":32,"@id":"?IsAsciiCharW@@YAHG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":782272,"/size":288,"@id":"Beep"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450464,"/size":48,"@id":"CopyFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502096,"/size":32,"@id":"FmsFreeEnumerator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502032,"/size":32,"@id":"FmsFreeEnumerator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369952,"/size":240,"@id":"GetAppContainerAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113424,"/size":400,"@id":"GetCPHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670244,"/size":8208,"@id":"GetCharExpansion"}

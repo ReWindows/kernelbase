@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":272344,"/size":332,"@id":"?GetStagedPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89436,"/size":88,"@id":"?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502032,"/size":16,"@id":"CreateWritableSharedMemoryStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502144,"/size":48,"@id":"CreateWritableSharedMemoryStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449552,"/size":144,"@id":"DeleteStateContainerValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412112,"/size":32,"@id":"IsDebuggerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402208,"/size":96,"@id":"PcwRegisterCounterSet"}
