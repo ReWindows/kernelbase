@@ -1,20 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":298016,"/size":184,"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297856,"/size":184,"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139832,"/size":88,"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839392,"/size":144,"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839200,"/size":144,"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78512,"/size":1702,"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568346,"/size":211,"@id":"BasepCopyFileExW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400144,"/size":96,"@id":"CheckTokenCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512248,"/size":253,"@id":"DeletePackageFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923408,"/size":32,"@id":"DrawGadgetTree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547520,"/size":368,"@id":"FindFirstFileExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568202,"/size":211,"@id":"BasepCopyFileExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399984,"/size":96,"@id":"CheckTokenCapability"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512088,"/size":253,"@id":"DeletePackageFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923088,"/size":32,"@id":"DrawGadgetTree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547376,"/size":368,"@id":"FindFirstFileExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21872,"/size":160,"@id":"GetAppDataFolder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155360,"/size":152,"@id":"GetDeviceDriverBaseNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149424,"/size":1120,"@id":"GetLongPathNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558196,"/size":78,"@id":"IsCheckAppXPackageBreakawayPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455760,"/size":80,"@id":"PrefetchVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925104,"/size":22,"@id":"ShellEnableFriendlyUI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736736,"/size":752,"@id":"UrlFixupW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":921436,"/size":52,"@id":"Wow64pNtCreateKeyInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839352,"/size":37,"@id":"`anonymous namespace'::CleanupContextForChildProcess#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798782,"/size":36,"@id":"doexit$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148288,"/size":48,"@id":"lstrlen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155200,"/size":152,"@id":"GetDeviceDriverBaseNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149264,"/size":1120,"@id":"GetLongPathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558052,"/size":78,"@id":"IsCheckAppXPackageBreakawayPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455600,"/size":80,"@id":"PrefetchVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924720,"/size":22,"@id":"ShellEnableFriendlyUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736544,"/size":752,"@id":"UrlFixupW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":921116,"/size":52,"@id":"Wow64pNtCreateKeyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839160,"/size":37,"@id":"`anonymous namespace'::CleanupContextForChildProcess#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798590,"/size":36,"@id":"doexit$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148128,"/size":48,"@id":"lstrlen"}
