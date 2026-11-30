@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":245792,"/size":85,"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246640,"/size":85,"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19528,"/size":202,"@id":"?CheckBuiltInAccountUser@@YAJAEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":979996,"/size":340,"@id":"?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201808,"/size":192,"@id":"BaseFormatObjectAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504416,"/size":208,"@id":"GetCurrentPackageApplicationResourcesContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207568,"/size":496,"@id":"GetDiskFreeSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499120,"/size":208,"@id":"GetPackageFullNameFromToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":963520,"/size":184,"@id":"GetPackageSecurityProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429728,"/size":80,"@id":"GetPersistedRegistryLocationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":880624,"/size":784,"@id":"GetUserDefaultGeoName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288544,"/size":72,"@id":"InitOnceBeginInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263904,"/size":444,"@id":"OpenSortingKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535488,"/size":19,"@id":"PropVariantChangeType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":982380,"/size":340,"@id":"?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202656,"/size":192,"@id":"BaseFormatObjectAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505744,"/size":208,"@id":"GetCurrentPackageApplicationResourcesContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208416,"/size":496,"@id":"GetDiskFreeSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500448,"/size":208,"@id":"GetPackageFullNameFromToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":965904,"/size":184,"@id":"GetPackageSecurityProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431056,"/size":80,"@id":"GetPersistedRegistryLocationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":883008,"/size":784,"@id":"GetUserDefaultGeoName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289840,"/size":72,"@id":"InitOnceBeginInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264752,"/size":444,"@id":"OpenSortingKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536816,"/size":19,"@id":"PropVariantChangeType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99568,"/size":16,"@id":"SetThreadPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":960736,"/size":128,"@id":"VerifyPackageFullNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781036,"/size":752,"@id":"VerpQueryValue16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":979252,"/size":53,"@id":"`anonymous namespace'::Remover::Report"}
+{"/cfg_edges":[],"/instructions":[],"/rva":963120,"/size":128,"@id":"VerifyPackageFullNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781228,"/size":752,"@id":"VerpQueryValue16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981636,"/size":53,"@id":"`anonymous namespace'::Remover::Report"}
