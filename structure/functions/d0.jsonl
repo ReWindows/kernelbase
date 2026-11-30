@@ -1,6 +1,6 @@
 {"@id":"??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$03@@U2@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$03@@43@Z","symbol_ids":["??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$03@@U2@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$03@@43@Z"]}
-{"@id":"??$parse_type@G@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@G@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
 {"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
+{"@id":"??1StoredTestData@details@tip@@QEAA@XZ","symbol_ids":["??1StoredTestData@details@tip@@QEAA@XZ"]}
 {"@id":"?Get@AppUriHandler_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@AppUriHandler_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
 {"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCchPrintfW@@YAJPEAG_KPEBGZZ","StringCchPrintfW"]}
 {"@id":"?_Xlength_error@std@@YAXPEBD@Z","symbol_ids":["?_Xlength_error@std@@YAXPEBD@Z"]}
@@ -28,7 +28,6 @@
 {"@id":"GetSecurityDescriptorOwner","symbol_ids":["GetSecurityDescriptorOwner"]}
 {"@id":"GetUserNameExW","symbol_ids":["GetUserNameExW"]}
 {"@id":"IdentifyMIMEType","symbol_ids":["IdentifyMIMEType"]}
-{"@id":"InitializeAttestationLibrary","symbol_ids":["InitializeAttestationLibrary"]}
 {"@id":"InvCacheOpenVerProvider","symbol_ids":["InvCacheOpenVerProvider"]}
 {"@id":"IsDeviceVirtual","symbol_ids":["IsDeviceVirtual"]}
 {"@id":"JetReadFile","symbol_ids":["JetReadFile"]}

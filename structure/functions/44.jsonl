@@ -1,11 +1,11 @@
 {"@id":"??$IsStringProhibited@G@ReservedForLocalUse@@YA_N_KPEBG@Z","symbol_ids":["??$IsStringProhibited@G@ReservedForLocalUse@@YA_N_KPEBG@Z","ReservedForLocalUse::IsStringProhibited<unsigned short>"]}
+{"@id":"??$consume@E@read_buffer@tson@@QEAA_NAEAE@Z","symbol_ids":["??$consume@E@read_buffer@tson@@QEAA_NAEAE@Z"]}
 {"@id":"?AcquireSubmissionQueueEntry@um_io_ring@ioring_impl@@QEAAJV?$span@$$CBUIORING_BUFFER_INFO@@$0?0@utl@@PEAPEAU_NT_IORING_SQE@@@Z","symbol_ids":["?AcquireSubmissionQueueEntry@um_io_ring@ioring_impl@@QEAAJV?$span@$$CBUIORING_BUFFER_INFO@@$0?0@utl@@PEAPEAU_NT_IORING_SQE@@@Z"]}
 {"@id":"?DetectPath@URL@@QEAAHXZ","symbol_ids":["?DetectPath@URL@@QEAAHXZ"]}
 {"@id":"?GetZoneFromUriPrivate@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@PEAKKPEAPEAG2K2@Z","symbol_ids":["?GetZoneFromUriPrivate@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@PEAKKPEAPEAG2K2@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PackageStatusInStateRepository@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PackageStatusInStateRepository@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?StringCchPrintfW@@YAJPEA_W_KPEB_WZZ","symbol_ids":["?StringCchPrintfW@@YAJPEA_W_KPEB_WZZ","StringCchPrintfW"]}
 {"@id":"AddPortW","symbol_ids":["AddPortW","ConfigurePortW","DeletePortW"]}
-{"@id":"AttestationAttest","symbol_ids":["AttestationAttest"]}
 {"@id":"BuildIoRingFlushFile","symbol_ids":["BuildIoRingFlushFile"]}
 {"@id":"CreateBufferedReadOnlyStream","symbol_ids":["CreateBufferedReadOnlyStream"]}
 {"@id":"CreateHostNameFromString","symbol_ids":["CreateHostNameFromString"]}

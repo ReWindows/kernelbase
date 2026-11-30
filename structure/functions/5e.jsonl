@@ -1,12 +1,8 @@
 {"@id":"<lambda_fb90f7735ed610e185a14d6d04416b95>::operator()","symbol_ids":["<lambda_fb90f7735ed610e185a14d6d04416b95>::operator()"]}
-{"@id":"??$FC_ErrorCodeRemapped@AEAIAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@Z","symbol_ids":["??$FC_ErrorCodeRemapped@AEAIAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@Z"]}
-{"@id":"??$wnf_query_nothrow@Uon_last_process_promotion_payload@fc@@@wil@@YAJAEBU_WNF_STATE_NAME@@PEA_NPEAUon_last_process_promotion_payload@fc@@PEAUWNF_CHANGE_STAMP_STRUCT@0@@Z","symbol_ids":["??$wnf_query_nothrow@Uon_last_process_promotion_payload@fc@@@wil@@YAJAEBU_WNF_STATE_NAME@@PEA_NPEAUon_last_process_promotion_payload@fc@@PEAUWNF_CHANGE_STAMP_STRUCT@0@@Z"]}
 {"@id":"?GetAppContainerSid@SidHelper@Common@@SAJPEAXPEAW4_APPCONTAINER_SID_TYPE@@K0@Z","symbol_ids":["?GetAppContainerSid@SidHelper@Common@@SAJPEAXPEAW4_APPCONTAINER_SID_TYPE@@K0@Z","Common::SidHelper::GetAppContainerSid"]}
 {"@id":"?InternalForkingSupport_ShouldUseEdge@@YA?B_NXZ","symbol_ids":["?InternalForkingSupport_ShouldUseEdge@@YA?B_NXZ"]}
 {"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z","symbol_ids":["?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z","wil::details::IsFeatureConfigured"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z","symbol_ids":["?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPDynamicTelemetry@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPDynamicTelemetry@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?record_usage@failure_subscription_manager@details@wil@@AEAAXKAEBUWilFailureSubscriptionInfo@@K@Z","symbol_ids":["?record_usage@failure_subscription_manager@details@wil@@AEAAXKAEBUWilFailureSubscriptionInfo@@K@Z"]}
 {"@id":"BaseFiberStart$filt$0","symbol_ids":["BaseFiberStart$filt$0"]}
 {"@id":"BrGetBrokeredAppState","symbol_ids":["BrGetBrokeredAppState"]}
@@ -19,6 +15,7 @@
 {"@id":"CreateWaitableTimerW","symbol_ids":["CreateWaitableTimerW"]}
 {"@id":"CryptMsgOpenToDecode","symbol_ids":["CryptMsgOpenToDecode"]}
 {"@id":"DefineDosDeviceW","symbol_ids":["DefineDosDeviceW"]}
+{"@id":"DmGenerateAttestationClaims","symbol_ids":["DmGenerateAttestationClaims"]}
 {"@id":"DsReplicaConsistencyCheck","symbol_ids":["DsReplicaConsistencyCheck"]}
 {"@id":"EnumEnhMetaFile","symbol_ids":["EnumEnhMetaFile"]}
 {"@id":"EnumTimeFormatsEx","symbol_ids":["EnumTimeFormatsEx"]}

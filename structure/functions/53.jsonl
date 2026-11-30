@@ -1,4 +1,6 @@
 {"@id":"<lambda_def2bcbbd0f6ca190600acd2486dd3e9>::operator()","symbol_ids":["<lambda_def2bcbbd0f6ca190600acd2486dd3e9>::operator()"]}
+{"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAD@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAD@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??4?$basic_string@DU?$char_traits@D@std@@U?$allocator@D@details_abi@tip@@@std@@QEAAAEAV01@QEBD@Z","symbol_ids":["??4?$basic_string@DU?$char_traits@D@std@@U?$allocator@D@details_abi@tip@@@std@@QEAAAEAV01@QEBD@Z"]}
 {"@id":"?TpmUnattendedSetup@@YAXPEAUHWND__@@PEAUHINSTANCE__@@PEBGH@Z","symbol_ids":["?TpmUnattendedSetup@@YAXPEAUHWND__@@PEAUHINSTANCE__@@PEBGH@Z"]}
 {"@id":"BasepCopyGetSMBCAChunkInfo","symbol_ids":["BasepCopyGetSMBCAChunkInfo"]}
 {"@id":"BasepIsKernelDebuggerPresent","symbol_ids":["BasepIsKernelDebuggerPresent"]}

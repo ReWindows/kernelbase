@@ -1,5 +1,3 @@
-{"@id":"??$Expand@ULevel@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@@?$Stack@Vjson_allocator@details@fc_tson@@@internal@rapidjson@@AEAAX_K@Z","symbol_ids":["??$Expand@ULevel@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@@?$Stack@Vjson_allocator@details@fc_tson@@@internal@rapidjson@@AEAAX_K@Z","??$Expand@ULevel@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@@?$Stack@Vjson_allocator@details@tson@@@internal@rapidjson@@AEAAX_K@Z"]}
-{"@id":"??$ReportTestResult@$02$0EAAAAAAAAAAM@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$02$0EAAAAAAAAAAM@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
 {"@id":"BCryptHash","symbol_ids":["BCryptHash"]}
 {"@id":"BaseNlsDllInitialize","symbol_ids":["BaseNlsDllInitialize"]}
 {"@id":"BuildIoRingReadFile","symbol_ids":["BuildIoRingReadFile"]}
@@ -17,7 +15,6 @@
 {"@id":"DPA_SaveStream","symbol_ids":["DPA_SaveStream"]}
 {"@id":"DiscardVirtualMemory","symbol_ids":["DiscardVirtualMemory"]}
 {"@id":"DnsGetCacheDataTable","symbol_ids":["DnsGetCacheDataTable"]}
-{"@id":"EXPERIMENTAL_WebAuthNDecodeMakeCredentialRequest","symbol_ids":["EXPERIMENTAL_WebAuthNDecodeMakeCredentialRequest"]}
 {"@id":"EnrollEngineInitialize","symbol_ids":["EnrollEngineInitialize"]}
 {"@id":"FindFirstFileExFromAppW","symbol_ids":["FindFirstFileExFromAppW"]}
 {"@id":"FmsAddFilter","symbol_ids":["FmsAddFilter","FmsSetFilter"]}
@@ -56,7 +53,6 @@
 {"@id":"UrlIsNoHistoryA","symbol_ids":["UrlIsNoHistoryA"]}
 {"@id":"WcInitializeSandboxEx","symbol_ids":["WcInitializeSandboxEx"]}
 {"@id":"WdiGetLoggerSnapshotPath","symbol_ids":["WdiGetLoggerSnapshotPath"]}
-{"@id":"WebAuthNPluginSetAuthenticatorState","symbol_ids":["WebAuthNPluginSetAuthenticatorState"]}
 {"@id":"WerpSetReportOption","symbol_ids":["WerpSetReportOption"]}
 {"@id":"WerpSubmitReportFromStore","symbol_ids":["WerpSubmitReportFromStore"]}
 {"@id":"WsGetPolicyProperty","symbol_ids":["WsGetPolicyProperty"]}

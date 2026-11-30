@@ -1,7 +1,7 @@
 {"@id":"??$IsCharacterValid@G@ReservedForLocalUse@@YA_NG@Z","symbol_ids":["??$IsCharacterValid@G@ReservedForLocalUse@@YA_NG@Z"]}
+{"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z","symbol_ids":["??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"]}
 {"@id":"?CheckPolicyChildAppContainer@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAHPEAPEAU_SID@@@Z","symbol_ids":["?CheckPolicyChildAppContainer@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAHPEAPEAU_SID@@@Z","AppContainerRegistration::CheckPolicyChildAppContainer"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetPersistedRegKeyPath@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEAPEAG@Z","symbol_ids":["?GetPersistedRegKeyPath@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEAPEAG@Z","Common::StateSeparation::GetPersistedRegKeyPath"]}
 {"@id":"?GetStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z","symbol_ids":["?GetStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z","StateSpace::GetStateRootSubfolderPath"]}
 {"@id":"?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z","symbol_ids":["?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z","StateSpace::GetSystemAppDataKey"]}
@@ -62,5 +62,4 @@
 {"@id":"WinStationEnableChildSessions","symbol_ids":["WinStationEnableChildSessions"]}
 {"@id":"WinStationGetRedirectAuthInfo","symbol_ids":["WinStationGetRedirectAuthInfo"]}
 {"@id":"_DeleteElement#1","symbol_ids":["_DeleteElement"]}
-{"@id":"_invalid_parameter_noinfo_noreturn","symbol_ids":["_invalid_parameter_noinfo_noreturn"]}
 {"@id":"pSetupLoadIndirectString","symbol_ids":["pSetupLoadIndirectString"]}

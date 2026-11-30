@@ -1,13 +1,8 @@
 {"@id":"<lambda_1554d24bb57cf6968c5e23a3bd0e663a>::operator()","symbol_ids":["<lambda_1554d24bb57cf6968c5e23a3bd0e663a>::operator()"]}
-{"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAA@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAA@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
-{"@id":"??$ReportTestResult@$04$0M@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0M@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
-{"@id":"??R<lambda_2eddc1d14d27224349aec1e49e480929>@@QEBA@PEBD_K@Z","symbol_ids":["??R<lambda_2eddc1d14d27224349aec1e49e480929>@@QEBA@PEBD_K@Z"]}
+{"@id":"??$_Eqrange@U_GUID@@@?$_Tree@V?$_Tmap_traits@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@IEBA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@std@@PEAU12@@1@AEBU_GUID@@@Z","symbol_ids":["??$_Eqrange@U_GUID@@@?$_Tree@V?$_Tmap_traits@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@IEBA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@std@@PEAU12@@1@AEBU_GUID@@@Z"]}
 {"@id":"?Clear@ProcessInformation@wer@@QEAAXXZ","symbol_ids":["?Clear@ProcessInformation@wer@@QEAAXXZ"]}
 {"@id":"?TpmCertGetIsActiveZeroExhaust@@YAJPEAK@Z","symbol_ids":["?TpmCertGetIsActiveZeroExhaust@@YAJPEAK@Z","CheckDataVolumeAutoUnlockKeys","CoGetCallerTID","DmStartContainerActivity","GetAggregateCacheGeneration","GetDefaultStoreId","HNetCfgGetDhcpScopeAddress","HNetCfgGetPrivateIndex","HNetCfgGetPublicIndex","IEInstallScope","PeerCollabGetSigninOptions","RIL_GetNumberOfModems","TelGetAllAllowedTelemetryTypes"]}
 {"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJPEBU_GUID@@QEAX1PEAH@Z","symbol_ids":["?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJPEBU_GUID@@QEAX1PEAH@Z"]}
-{"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z","symbol_ids":["?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"]}
-{"@id":"?_Change_array@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAXQEAUAggregateReport@tip2@@_K1@Z","symbol_ids":["?_Change_array@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAXQEAUAggregateReport@tip2@@_K1@Z"]}
-{"@id":"?allocate@heap_allocator@details@wil@@SAPEAX_K@Z","symbol_ids":["?allocate@heap_allocator@details@wil@@SAPEAX_K@Z"]}
 {"@id":"AddAccessDeniedAceEx#1","symbol_ids":["AddAccessDeniedAceEx"]}
 {"@id":"AddCurrentWindowCandidate","symbol_ids":["AddCurrentWindowCandidate","BufferedPaintStopAllAnimations","CoreUnregisterAllWindowServices","DragDropSetFDT","DwmAttachMilContent","DwmDetachMilContent","DwmInvalidateIconicBitmaps","DwmpSetImmersiveIconicNotifyWindow","EfsUIUtilSelectCard","IpcProtectWindow","IpcUnprotectWindow","RevokeDragDrop","UnregisterAllWindowServices","WldpEnableDeveloperMode"]}
 {"@id":"AreAllAccessesGranted","symbol_ids":["AreAllAccessesGranted"]}
@@ -18,7 +13,6 @@
 {"@id":"DevObjGetClassRegistryProperty","symbol_ids":["DevObjGetClassRegistryProperty"]}
 {"@id":"DeviceCredentialAbortAuthentication","symbol_ids":["DeviceCredentialAbortAuthentication","DeviceCredentialAbortProvisioning"]}
 {"@id":"DwmpTransitionWindow","symbol_ids":["DwmpTransitionWindow"]}
-{"@id":"EXPERIMENTAL2_WebAuthNPluginAddAuthenticator","symbol_ids":["EXPERIMENTAL2_WebAuthNPluginAddAuthenticator"]}
 {"@id":"EvtQuery","symbol_ids":["EvtQuery"]}
 {"@id":"FDIIsCabinet","symbol_ids":["FDIIsCabinet"]}
 {"@id":"FaxCompleteJobParamsA","symbol_ids":["FaxCompleteJobParamsA"]}

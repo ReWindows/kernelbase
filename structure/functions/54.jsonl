@@ -4,6 +4,7 @@
 {"@id":"?GetPackageFamilyNameFromConditionalAce@PackageLocationInformation@ARI@@SAJPEBGAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z","symbol_ids":["?GetPackageFamilyNameFromConditionalAce@PackageLocationInformation@ARI@@SAJPEBGAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z","ARI::PackageLocationInformation::GetPackageFamilyNameFromConditionalAce"]}
 {"@id":"?KerbKdcReplyContainsTgt@@YAEPEAUKERB_ENCRYPTED_KDC_REPLY@@@Z","symbol_ids":["?KerbKdcReplyContainsTgt@@YAEPEAUKERB_ENCRYPTED_KDC_REPLY@@@Z"]}
 {"@id":"?ReadPolicyWithFallback@@YAJW4tagEnterprisePolicy@@PEAPEAUtagEnterprisePolicyValue_V1@@@Z","symbol_ids":["?ReadPolicyWithFallback@@YAJW4tagEnterprisePolicy@@PEAPEAUtagEnterprisePolicyValue_V1@@@Z"]}
+{"@id":"?ReportTestResult@TipTelemetryReporter@details@tip@@SAX_NAEBUTipReportingInfo@@@Z","symbol_ids":["?ReportTestResult@TipTelemetryReporter@details@tip@@SAX_NAEBUTipReportingInfo@@@Z","tip::details::TipTelemetryReporter::ReportTestResult"]}
 {"@id":"AcceptSecurityContext","symbol_ids":["AcceptSecurityContext","SaslAcceptSecurityContext"]}
 {"@id":"AddAccessAllowedAce#1","symbol_ids":["AddAccessAllowedAce"]}
 {"@id":"AddAccessDeniedAce","symbol_ids":["AddAccessDeniedAce"]}

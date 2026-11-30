@@ -1,5 +1,4 @@
 {"@id":"??$FormatPublisherId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEAD@Z","symbol_ids":["??$FormatPublisherId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEAD@Z"]}
-{"@id":"??1StoredTipReportingInfo@details@tip2@@QEAA@XZ","symbol_ids":["??1StoredTipReportingInfo@details@tip2@@QEAA@XZ"]}
 {"@id":"?CaseInsensitiveGetSubString@String@Common@@SAPEBGPEBGK0K@Z","symbol_ids":["?CaseInsensitiveGetSubString@String@Common@@SAPEBGPEBGK0K@Z"]}
 {"@id":"?Initialize@Globals@ARI@@SAJXZ","symbol_ids":["?Initialize@Globals@ARI@@SAJXZ","ARI::Globals::Initialize"]}
 {"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z","symbol_ids":["?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z","wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::MakeAndInitialize"]}
@@ -7,7 +6,6 @@
 {"@id":"?StartFidoAuthenticationSession@@YAJPEAXU_GUID@@PEAPEAX@Z","symbol_ids":["?StartFidoAuthenticationSession@@YAJPEAXU_GUID@@PEAPEAX@Z"]}
 {"@id":"?TpmCertGetHealthCertFromWeb@@YAJPEAEIPEAG_K0PEAIH13@Z","symbol_ids":["?TpmCertGetHealthCertFromWeb@@YAJPEAEIPEAG_K0PEAIH13@Z"]}
 {"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z","symbol_ids":["?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z","wil::details::WilApi_GetFeatureEnabledState"]}
-{"@id":"?set_next_run_timestamp@TipRegistryAggregateResultsStorage@details@tip2@@SA_N_J@Z","symbol_ids":["?set_next_run_timestamp@TipRegistryAggregateResultsStorage@details@tip2@@SA_N_J@Z"]}
 {"@id":"AccTreeResetNamedSecurityInfo","symbol_ids":["AccTreeResetNamedSecurityInfo"]}
 {"@id":"AddAce#1","symbol_ids":["AddAce"]}
 {"@id":"AuthzModifyClaims","symbol_ids":["AuthzModifyClaims"]}

@@ -1,6 +1,8 @@
 {"@id":"??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z"]}
+{"@id":"??1AutoRtlWriterLock@Common@@QEAA@XZ","symbol_ids":["??1AutoRtlWriterLock@Common@@QEAA@XZ"]}
 {"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z","BuildServer"]}
 {"@id":"?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z","symbol_ids":["?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z"]}
+{"@id":"?wil_details_HasTestState@@YAHIW4wil_details_FeatureTestStateKind@@PEAUwil_details_FeatureTestState@@@Z","symbol_ids":["?wil_details_HasTestState@@YAHIW4wil_details_FeatureTestStateKind@@PEAUwil_details_FeatureTestState@@@Z"]}
 {"@id":"AddGadgetMessageHandler","symbol_ids":["AddGadgetMessageHandler","RemoveGadgetMessageHandler"]}
 {"@id":"AppCacheGetDownloadList","symbol_ids":["AppCacheGetDownloadList"]}
 {"@id":"BaseRegMapClassRegistrationKey","symbol_ids":["BaseRegMapClassRegistrationKey"]}
@@ -31,7 +33,7 @@
 {"@id":"MprAdminInterfaceTransportAdd","symbol_ids":["MprAdminInterfaceTransportAdd","MprAdminInterfaceTransportSetInfo"]}
 {"@id":"MprAdminInterfaceTransportRemove","symbol_ids":["MprAdminInterfaceTransportRemove"]}
 {"@id":"NCryptSetProperty","symbol_ids":["NCryptSetProperty"]}
-{"@id":"NgcGetDefaultDecryptionKeyName","symbol_ids":["NgcGetDefaultDecryptionKeyName","NgcGetLogonDecryptionKeyName"]}
+{"@id":"NgcGetDefaultDecryptionKeyName","symbol_ids":["NgcGetDefaultDecryptionKeyName"]}
 {"@id":"OpenProcessToken#1","symbol_ids":["OpenProcessToken"]}
 {"@id":"PathFindFileNameW#1","symbol_ids":["PathFindFileNameW"]}
 {"@id":"PcaSendToService","symbol_ids":["PcaSendToService"]}

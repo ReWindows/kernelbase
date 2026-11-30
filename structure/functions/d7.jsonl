@@ -1,13 +1,11 @@
+{"@id":"??$ReportTestResult@$04$0M@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0M@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??_GStateContainer@@QEAAPEAXI@Z","symbol_ids":["??_GStateContainer@@QEAAPEAXI@Z"]}
 {"@id":"?CreateCacheMapIfNeeded@Common@@YAJXZ","symbol_ids":["?CreateCacheMapIfNeeded@Common@@YAJXZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?ProcessGroupPolicyCompletedInternal@@YAKPEAU_GUID@@_KK@Z","symbol_ids":["?ProcessGroupPolicyCompletedInternal@@YAKPEAU_GUID@@_KK@Z","ProcessGroupPolicyCompleted"]}
-{"@id":"?Provider@FeatureTuningTelemetry@details@fc@@SAQEBU_tlgProvider_t@@XZ","symbol_ids":["?Provider@FeatureTuningTelemetry@details@fc@@SAQEBU_tlgProvider_t@@XZ"]}
 {"@id":"?QueryAllTracesWDLOAD@@YAKPEAPEAU_EVENT_TRACE_PROPERTIES@@KPEAK@Z","symbol_ids":["?QueryAllTracesWDLOAD@@YAKPEAPEAU_EVENT_TRACE_PROPERTIES@@KPEAK@Z"]}
 {"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z","symbol_ids":["?ReleaseMutex@details@wil@@YAXPEAX@Z","wil::details::ReleaseMutex"]}
 {"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z","symbol_ids":["?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z","StateChangeNotification::Unregister"]}
 {"@id":"?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FTConfigurationAllowed@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FTConfigurationAllowed@@@details@wil@@QEAA_NXZ"]}
 {"@id":"ASN1BERDecZeroCharString","symbol_ids":["ASN1BERDecZeroCharString","ASN1BERDecZeroMultibyteString"]}
 {"@id":"AuthziAccessCheckEx","symbol_ids":["AuthziAccessCheckEx"]}
 {"@id":"BasepTpIoCallback","symbol_ids":["BasepTpIoCallback"]}
@@ -55,5 +53,3 @@
 {"@id":"`anonymous namespace'::IsoReferenceDefaultScope","symbol_ids":["`anonymous namespace'::IsoReferenceDefaultScope"]}
 {"@id":"mySafeArrayGetElement","symbol_ids":["mySafeArrayGetElement"]}
 {"@id":"sqlite3_config","symbol_ids":["sqlite3_config","sqlite3_test_control"]}
-{"@id":"sqlite3_vtab_in_first","symbol_ids":["sqlite3_vtab_in_first","sqlite3_vtab_in_next"]}
-{"@id":"wil_StagingConfig_LogStagedFeatureUsage","symbol_ids":["wil_StagingConfig_LogStagedFeatureUsage"]}

@@ -1,14 +1,13 @@
-{"@id":"<lambda_04017675b031a833f63c9329e630ada5>::operator()","symbol_ids":["<lambda_04017675b031a833f63c9329e630ada5>::operator()"]}
 {"@id":"??$ReportFailure_Win32@$01@details@wil@@YAJPEAXIPEBD110K@Z","symbol_ids":["??$ReportFailure_Win32@$01@details@wil@@YAJPEAXIPEBD110K@Z"]}
-{"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAA@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0EAAAAAAAAAAA@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$_Try_emplace@AEBUAggregateReportId@details@tip@@$$V@?$map@UAggregateReportId@details@tip@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@details_abi@3@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@PEAX@std@@_N@1@AEBUAggregateReportId@details@tip@@@Z","symbol_ids":["??$_Try_emplace@AEBUAggregateReportId@details@tip@@$$V@?$map@UAggregateReportId@details@tip@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@details_abi@3@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@PEAX@std@@_N@1@AEBUAggregateReportId@details@tip@@@Z"]}
 {"@id":"??0DiyFp@internal@rapidjson@@QEAA@N@Z","symbol_ids":["??0DiyFp@internal@rapidjson@@QEAA@N@Z"]}
-{"@id":"??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z"]}
 {"@id":"?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEBX@Z","symbol_ids":["?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEBX@Z"]}
 {"@id":"?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z","symbol_ids":["?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z","?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"]}
 {"@id":"?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z"]}
 {"@id":"?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","StateSpace::GetStateRootPath"]}
 {"@id":"?OpenByUserAndDependentPackageAndDependencyType@DependencyGraphIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J1W4DependencyGraphType@34@@Z","symbol_ids":["?OpenByUserAndDependentPackageAndDependencyType@DependencyGraphIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J1W4DependencyGraphType@34@@Z"]}
 {"@id":"?RasConfigUserProxySettingsW@@YAXHQEAPEAG@Z","symbol_ids":["?RasConfigUserProxySettingsW@@YAXHQEAPEAG@Z"]}
+{"@id":"?_Change_array@?$vector@IU?$allocator@I@details_abi@tip@@@std@@AEAAXQEAI_K1@Z","symbol_ids":["?_Change_array@?$vector@IU?$allocator@I@details_abi@tip@@@std@@AEAAXQEAI_K1@Z"]}
 {"@id":"?_ExpandEnvironmentStringSimple@@YAKPEAXPEBGPEAGK@Z","symbol_ids":["?_ExpandEnvironmentStringSimple@@YAKPEAXPEBGPEAGK@Z"]}
 {"@id":"?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z","symbol_ids":["?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z"]}
 {"@id":"ASN1DER_DecTagLength","symbol_ids":["ASN1DER_DecTagLength"]}
@@ -69,7 +68,7 @@
 {"@id":"_LoadGlobalCacheGeneration","symbol_ids":["_LoadGlobalCacheGeneration"]}
 {"@id":"mciSendStringW","symbol_ids":["mciSendStringW"]}
 {"@id":"myHExceptionCodePrint","symbol_ids":["myHExceptionCodePrint"]}
-{"@id":"sqlite3_bind_null","symbol_ids":["sqlite3_bind_null","sqlite3_column_bytes","sqlite3_column_bytes16","sqlite3_column_int","sqlite3_column_type","sqlite3_stmt_explain"]}
+{"@id":"sqlite3_bind_null","symbol_ids":["sqlite3_bind_null","sqlite3_column_bytes","sqlite3_column_bytes16","sqlite3_column_int","sqlite3_column_type"]}
 {"@id":"sqlite3_log","symbol_ids":["sqlite3_log"]}
 {"@id":"ucol_close","symbol_ids":["ucol_close"]}
 {"@id":"udat_getCalendar","symbol_ids":["udat_getCalendar"]}

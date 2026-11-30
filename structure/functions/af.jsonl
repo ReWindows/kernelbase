@@ -9,9 +9,8 @@
 {"@id":"?IsDirAndShouldBeWalked@DirectoryTreeWalker@Common@@AEBA_NAEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?IsDirAndShouldBeWalked@DirectoryTreeWalker@Common@@AEBA_NAEBU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?PackageNameAndPublisherIdFromFamilyName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z","symbol_ids":["?PackageNameAndPublisherIdFromFamilyName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z","ARI::Identity::Convert<unsigned short,unsigned short *,unsigned short const *,PACKAGE_ID>::PackageNameAndPublisherIdFromFamilyName"]}
 {"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCopyA@@YAJPEAD_KPEBD@Z","StringCchCopyA"]}
+{"@id":"?_Delete_this@?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip@@U?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@3@@std@@EEAAXXZ","symbol_ids":["?_Delete_this@?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip@@U?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@3@@std@@EEAAXXZ"]}
 {"@id":"?ext_ms_win_cng_rng_l1_1_0_ProcessPrng@@YAHPEAE_K@Z","symbol_ids":["?ext_ms_win_cng_rng_l1_1_0_ProcessPrng@@YAHPEAE_K@Z"]}
-{"@id":"?reserve@?$vector_nothrow@V?$unique_ptr@UStoredTestData@details@tip2@@U?$default_delete@UStoredTestData@details@tip2@@@std@@@std@@@tip2@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@V?$unique_ptr@UStoredTestData@details@tip2@@U?$default_delete@UStoredTestData@details@tip2@@@std@@@std@@@tip2@@QEAA_N_K@Z"]}
-{"@id":"?tson_size_to_marker@tson@@YAI_K@Z","symbol_ids":["?tson_size_to_marker@tson@@YAI_K@Z"]}
 {"@id":"AiEvaluatePlugin","symbol_ids":["AiEvaluatePlugin"]}
 {"@id":"BcdImportStoreWithFlags","symbol_ids":["BcdImportStoreWithFlags"]}
 {"@id":"CheckMenuItem","symbol_ids":["CheckMenuItem"]}

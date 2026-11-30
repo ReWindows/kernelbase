@@ -3,10 +3,9 @@
 {"@id":"?DrawGadgetTree@@YAHPEAUHGADGET__@@PEAUHDC__@@PEBUtagRECT@@I@Z","symbol_ids":["?DrawGadgetTree@@YAHPEAUHGADGET__@@PEAUHDC__@@PEBUtagRECT@@I@Z"]}
 {"@id":"?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ","symbol_ids":["?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ","StateEnumerator<AtomSettingsItemFetcher>::EnumerateNextItem"]}
 {"@id":"?GetActiveXCompatFlags@@YAJPEAUIUri@@PEAHPEAU_GUID@@1@Z","symbol_ids":["?GetActiveXCompatFlags@@YAJPEAUIUri@@PEAHPEAU_GUID@@1@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ","symbol_ids":["?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ"]}
 {"@id":"?LastLiveSegment@@YAPEAGPEAGKH@Z","symbol_ids":["?LastLiveSegment@@YAPEAGPEAGKH@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_EnsureCorrectInboxAppVersionIsRegistered@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_EnsureCorrectInboxAppVersionIsRegistered@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AuthzUnregisterSecurityEventSource","symbol_ids":["AuthzUnregisterSecurityEventSource"]}
 {"@id":"BCryptCloseAlgorithmProvider","symbol_ids":["BCryptCloseAlgorithmProvider","BCryptFinalizeKeyPair","HamSessionStateLogoffSession","LsaOfflineSetSystemAccessAccount","SamRemoveMemberFromGroup","SslChangeNotify","WfpRIOIndicateActivityThreshold"]}
 {"@id":"BCryptConfigureContextFunction","symbol_ids":["BCryptConfigureContextFunction"]}

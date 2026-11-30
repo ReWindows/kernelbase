@@ -1,15 +1,13 @@
-{"@id":"??$AddField@D@?$EventBuilder@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAAXPEBDW4Type@1@I@Z","symbol_ids":["??$AddField@D@?$EventBuilder@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAAXPEBDW4Type@1@I@Z"]}
-{"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
-{"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
-{"@id":"??$_Pop_heap_hole_by_index@PEAUAggregateReport@tip2@@U12@U?$less@X@std@@@std@@YAXPEAUAggregateReport@tip2@@_J1$$QEAU12@U?$less@X@0@@Z","symbol_ids":["??$_Pop_heap_hole_by_index@PEAUAggregateReport@tip2@@U12@U?$less@X@std@@@std@@YAXPEAUAggregateReport@tip2@@_J1$$QEAU12@U?$less@X@0@@Z"]}
+{"@id":"??$_Eqrange@U_GUID@@@?$_Tree@V?$_Tmap_traits@U_GUID@@UProcessTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@IEBA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@PEAU12@@1@AEBU_GUID@@@Z","symbol_ids":["??$_Eqrange@U_GUID@@@?$_Tree@V?$_Tmap_traits@U_GUID@@UProcessTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@IEBA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@PEAU12@@1@AEBU_GUID@@@Z"]}
 {"@id":"??1Activation_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1Activation_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"]}
 {"@id":"??1PackageFamily_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1PackageFamily_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"]}
 {"@id":"?Get@ProtocolIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Protocol_NoThrow@234@AEAV6234@AEA_N@Z","symbol_ids":["?Get@ProtocolIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Protocol_NoThrow@234@AEAV6234@AEA_N@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_EnsureCorrectInboxAppVersionIsRegistered@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_EnsureCorrectInboxAppVersionIsRegistered@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetStateRootFolderBase"]}
 {"@id":"?PAL_OpenProcessForQuery@Nfp@@YAJHKPEAPEAX@Z","symbol_ids":["?PAL_OpenProcessForQuery@Nfp@@YAJHKPEAPEAX@Z"]}
-{"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","symbol_ids":["?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"]}
+{"@id":"?ReadAndValidateProps@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAA_NIU_GUID@@AEAUStoredProps@23@@Z","symbol_ids":["?ReadAndValidateProps@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAA_NIU_GUID@@AEAUStoredProps@23@@Z","tip::details::DurableTestManager<tip::details::TipRegistryStorage>::ReadAndValidateProps"]}
+{"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","symbol_ids":["?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","wil::details::ReportUsageToServiceDirect"]}
 {"@id":"?ThawLocalTransactionManagers@@YAJXZ","symbol_ids":["?ThawLocalTransactionManagers@@YAJXZ","CreateComRegDBWriter","DestroyComRegDBWriter","SysprepComplus2"]}
-{"@id":"?ValidateProps@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAA_NIU_GUID@@AEBUStoredProps@23@@Z","symbol_ids":["?ValidateProps@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAA_NIU_GUID@@AEBUStoredProps@23@@Z"]}
 {"@id":"?_Log_Win32@in1diag3@details@wil@@YAXPEAXIPEBDK@Z","symbol_ids":["?_Log_Win32@in1diag3@details@wil@@YAXPEAXIPEBDK@Z"]}
 {"@id":"AppPolicyGetLifecycleManagement","symbol_ids":["AppPolicyGetLifecycleManagement"]}
 {"@id":"AuditQueryGlobalSaclW","symbol_ids":["AuditQueryGlobalSaclW"]}
@@ -69,7 +67,6 @@
 {"@id":"SymGetModuleBase64#1","symbol_ids":["SymGetModuleBase64"]}
 {"@id":"VidGetSystemTopology","symbol_ids":["VidGetSystemTopology"]}
 {"@id":"WebAuthNCtapManageGetDisplayCredentials","symbol_ids":["WebAuthNCtapManageGetDisplayCredentials"]}
-{"@id":"WebAuthNPluginGetAuthenticatorList","symbol_ids":["WebAuthNPluginGetAuthenticatorList"]}
 {"@id":"WlanQueryAutoConfigParameter","symbol_ids":["WlanQueryAutoConfigParameter"]}
 {"@id":"WsCloseServiceHost","symbol_ids":["WsCloseServiceHost","WsOpenServiceHost"]}
 {"@id":"__imp_load_BaseCheckAppcompatCacheExWorker","symbol_ids":["__imp_load_BaseCheckAppcompatCacheExWorker"]}

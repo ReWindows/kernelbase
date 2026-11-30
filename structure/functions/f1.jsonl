@@ -1,12 +1,10 @@
 {"@id":"??1?$AutoArray@G$1??$AutoArrayDeallocate@G@Common@@YAXPEAG@Z@Common@@QEAA@XZ","symbol_ids":["??1?$AutoArray@G$1??$AutoArrayDeallocate@G@Common@@YAXPEAG@Z@Common@@QEAA@XZ"]}
-{"@id":"??_Gfeature_storage@?$config_api@Vregistry_store@fc@@@fc@@QEAAPEAXI@Z","symbol_ids":["??_Gfeature_storage@?$config_api@Vregistry_store@fc@@@fc@@QEAAPEAXI@Z"]}
 {"@id":"?BreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?BreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z","BreakPath"]}
 {"@id":"?GetUnlockPolicyValue@@YAJPEBGPEAK@Z","symbol_ids":["?GetUnlockPolicyValue@@YAJPEBGPEAK@Z"]}
 {"@id":"?IsTrustLabelAceSupported@PackagedCreateProcess@@CA_NW4PackagePathType@@@Z","symbol_ids":["?IsTrustLabelAceSupported@PackagedCreateProcess@@CA_NW4PackagePathType@@@Z"]}
 {"@id":"?LookupStringValue@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEBGKPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupStringValue@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEBGKPEAVStringBuffer@Common@@@Z","AppContainerRegistration::LookupStringValue"]}
 {"@id":"?OpenByFileType@FileTypeAssociationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z","symbol_ids":["?OpenByFileType@FileTypeAssociationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z"]}
 {"@id":"?StartDigest@CryptoProvider@Common@@QEAAJXZ","symbol_ids":["?StartDigest@CryptoProvider@Common@@QEAAJXZ","Common::CryptoProvider::StartDigest"]}
-{"@id":"?allocate@?$allocator@UAggregateReport@tip2@@@details_abi@tip2@@QEAAPEAUAggregateReport@3@_K@Z","symbol_ids":["?allocate@?$allocator@UAggregateReport@tip2@@@details_abi@tip2@@QEAAPEAUAggregateReport@3@_K@Z"]}
 {"@id":"AddPackageToRegistryStore","symbol_ids":["AddPackageToRegistryStore","UpdateUpgradePackageInRegistryStore"]}
 {"@id":"AppCacheFreeGroupList","symbol_ids":["AppCacheFreeGroupList"]}
 {"@id":"AppIDDecodeAttributeString","symbol_ids":["AppIDDecodeAttributeString","CredUIReadSSOCredW","FwConstructRemoteMachineSPN","VpnClientGetProxyForUrlAndSingleSessionDeviceUser"]}
@@ -58,6 +56,7 @@
 {"@id":"Tbsip_Context_Close","symbol_ids":["Tbsip_Context_Close"]}
 {"@id":"UiaLookupId","symbol_ids":["UiaLookupId"]}
 {"@id":"UiaRaiseStructureChangedEvent","symbol_ids":["UiaRaiseStructureChangedEvent"]}
+{"@id":"WebAuthNIsUserVerifyingPlatformAuthenticatorAvailable","symbol_ids":["WebAuthNIsUserVerifyingPlatformAuthenticatorAvailable"]}
 {"@id":"WerUnregisterAppLocalDump","symbol_ids":["WerUnregisterAppLocalDump"]}
 {"@id":"WerpAddFileCallback","symbol_ids":["WerpAddFileCallback"]}
 {"@id":"WlanProfileIpConfigurationGetAddressList","symbol_ids":["WlanProfileIpConfigurationGetAddressList"]}

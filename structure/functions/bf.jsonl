@@ -1,11 +1,9 @@
-{"@id":"??$__invoke@AEAP6AXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@wistd@@@_EIW41@IPEBDJIPEBDPEBDPEAXV23@@wistd@@YAXAEAP6AXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@0@@_E$$QEAI$$QEAW41@5$$QEAPEBD$$QEAJ577$$QEAPEAX$$QEAV20@@Z","symbol_ids":["??$__invoke@AEAP6AXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@wistd@@@_EIW41@IPEBDJIPEBDPEBDPEAXV23@@wistd@@YAXAEAP6AXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@0@@_E$$QEAI$$QEAW41@5$$QEAPEBD$$QEAJ577$$QEAPEAX$$QEAV20@@Z"]}
+{"@id":"??$_Emplace_reallocate@AEBG@?$vector@GU?$allocator@G@details_abi@tip@@@std@@QEAAPEAGQEAGAEBG@Z","symbol_ids":["??$_Emplace_reallocate@AEBG@?$vector@GU?$allocator@G@details_abi@tip@@@std@@QEAAPEAGQEAGAEBG@Z"]}
 {"@id":"??1?$AutoPtrAriHeap@E@ARI@@QEAA@XZ","symbol_ids":["??1?$AutoPtrAriHeap@E@ARI@@QEAA@XZ","??1?$AutoPtrAriHeap@G@ARI@@QEAA@XZ","??1?$AutoPtrAriHeap@UPACKAGE_ID@@@ARI@@QEAA@XZ","??1?$AutoPtrAriHeap@VProcessPackageGraphEntry@ARI@@@ARI@@QEAA@XZ"]}
 {"@id":"?DebugBreak@details@wil@@YAXXZ","symbol_ids":["?DebugBreak@details@wil@@YAXXZ","DebugBreak"]}
 {"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ","symbol_ids":["?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"]}
 {"@id":"?Get@ApplicationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Application_NoThrow@234@AEAV6234@AEA_N@Z","symbol_ids":["?Get@ApplicationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Application_NoThrow@234@AEAV6234@AEA_N@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?get_reports@TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ","symbol_ids":["?get_reports@TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ"]}
-{"@id":"?reserve@?$vector_nothrow@Uprocess_marker@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@Uprocess_marker@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N_K@Z"]}
+{"@id":"?GetReportingHash@details@tip@@YAIAEBUTipReportingInfo@@@Z","symbol_ids":["?GetReportingHash@details@tip@@YAIAEBUTipReportingInfo@@@Z"]}
 {"@id":"BCryptDeriveKeyCapi","symbol_ids":["BCryptDeriveKeyCapi"]}
 {"@id":"BigStrcat","symbol_ids":["BigStrcat"]}
 {"@id":"BrandingLoadBitmap","symbol_ids":["BrandingLoadBitmap"]}
@@ -32,7 +30,6 @@
 {"@id":"GetRawInputDeviceList","symbol_ids":["GetRawInputDeviceList"]}
 {"@id":"GetSystemTimes","symbol_ids":["GetSystemTimes"]}
 {"@id":"HttpEvaluateRequest","symbol_ids":["HttpEvaluateRequest"]}
-{"@id":"IsRunningOnLocalSystem","symbol_ids":["IsRunningOnLocalSystem"]}
 {"@id":"JetGetSessionParameter","symbol_ids":["JetGetSessionParameter"]}
 {"@id":"MFCreateASFStreamingMediaSinkActivate","symbol_ids":["MFCreateASFStreamingMediaSinkActivate"]}
 {"@id":"MoveFileWithProgressTransactedW$fin$0","symbol_ids":["MoveFileWithProgressTransactedW$fin$0"]}

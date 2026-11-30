@@ -1,6 +1,3 @@
-{"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAB@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAB@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
-{"@id":"??$Write@U?$_tlgWrapSz@G@@U1@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@3AEBU?$_tlgWrapperByVal@$07@@@Z","symbol_ids":["??$Write@U?$_tlgWrapSz@G@@U1@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@3AEBU?$_tlgWrapperByVal@$07@@@Z"]}
-{"@id":"??R?$__func@P6AXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@wistd@@@_E$$A6AXI0I1JI1123@Z@__function@wistd@@UEAAX$$QEAI$$QEAW4__FC_Report_Kind@@0$$QEAPEBD$$QEAJ022$$QEAPEAX$$QEAV?$function@$$A6AJI@Z@2@@Z","symbol_ids":["??R?$__func@P6AXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@wistd@@@_E$$A6AXI0I1JI1123@Z@__function@wistd@@UEAAX$$QEAI$$QEAW4__FC_Report_Kind@@0$$QEAPEBD$$QEAJ022$$QEAPEAX$$QEAV?$function@$$A6AJI@Z@2@@Z"]}
 {"@id":"?Commit@StateAtom@@QEAAJAEBVStateContainer@@PEBG@Z","symbol_ids":["?Commit@StateAtom@@QEAAJAEBVStateContainer@@PEBG@Z"]}
 {"@id":"?HvsiPolicyManager_GetRebootNeeded@@YA_NXZ","symbol_ids":["?HvsiPolicyManager_GetRebootNeeded@@YA_NXZ","?HvsiPolicyManager_IsWdagInstalled@@YA_NXZ","?IsFileLaunchForWdagEnabled@@YA_NXZ","?IsPlatformModeEnabled@@YA_NXZ","?IsSaveFilesToHostEnabled@@YA_NXZ","?PAL_IsMachineDomainJoined@Nfp@@YA_NXZ","GetAirplaneModeFromRegistry","GroupPolicyAllowsSNL","IEShims_InDllMainContext","IsDarkModeAllowedForApp","IsProtocolMonitorAttached","IsUserEligibleForSNL","LCIEIsCurrentProcessInPrivate","LCIEIsCurrentProcessUsingInPrivateComponents","ShouldAppsUseDarkMode","ShouldSystemUseDarkMode","SqmRestartIESession","`anonymous namespace'::LCIEIsCurrentProcessIMPinnedSite"]}
 {"@id":"?PAL_GetConsoleSessionInfo@Nfp@@YAXPEAKPEA_N@Z","symbol_ids":["?PAL_GetConsoleSessionInfo@Nfp@@YAXPEAKPEA_N@Z"]}
@@ -16,7 +13,6 @@
 {"@id":"CreateEnvironmentBlock","symbol_ids":["CreateEnvironmentBlock"]}
 {"@id":"CreateIoRing","symbol_ids":["CreateIoRing"]}
 {"@id":"CreateUriPriv","symbol_ids":["CreateUriPriv"]}
-{"@id":"DmGetTargetAikWithRetryOld","symbol_ids":["DmGetTargetAikWithRetryOld"]}
 {"@id":"ExpandEnvironmentStringsForUserA","symbol_ids":["ExpandEnvironmentStringsForUserA"]}
 {"@id":"GdipCreatePen1","symbol_ids":["GdipCreatePen1"]}
 {"@id":"GetAdapterOrderMap","symbol_ids":["GetAdapterOrderMap"]}
@@ -61,10 +57,8 @@
 {"@id":"SystemTimeToFileTime","symbol_ids":["SystemTimeToFileTime"]}
 {"@id":"UrlCacheFindFirstEntry","symbol_ids":["UrlCacheFindFirstEntry"]}
 {"@id":"VariantToUInt64WithDefault","symbol_ids":["VariantToUInt64WithDefault"]}
-{"@id":"WebAuthNPluginFreeAuthenticatorList","symbol_ids":["WebAuthNPluginFreeAuthenticatorList"]}
 {"@id":"Wow64DetectMachineTypeInternal","symbol_ids":["Wow64DetectMachineTypeInternal"]}
 {"@id":"Wow64DetermineEnvironment","symbol_ids":["Wow64DetermineEnvironment"]}
 {"@id":"`anonymous namespace'::GlobalThreadState","symbol_ids":["`anonymous namespace'::GlobalThreadState"]}
 {"@id":"glTexParameteri","symbol_ids":["glTexParameteri"]}
 {"@id":"lineClose","symbol_ids":["lineClose","lineDeallocateCall","lineShutdown"]}
-{"@id":"wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__move","symbol_ids":["wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__move"]}

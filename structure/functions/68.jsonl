@@ -1,11 +1,10 @@
+{"@id":"??$ReportTestResult@$02$07@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$07@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$ReportTestResult@$04$0A@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0A@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??$_tlgWriteActivityAutoStop@$0EAAAAAAAAAAA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z","symbol_ids":["??$_tlgWriteActivityAutoStop@$0EAAAAAAAAAAA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z"]}
-{"@id":"??$parse_type@E@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@E@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
 {"@id":"?FindFragmentW@@YAPEBGPEBGH@Z","symbol_ids":["?FindFragmentW@@YAPEBGPEBGH@Z","FindFragmentW"]}
 {"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z","symbol_ids":["?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_06_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_06_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetPackageFamilyName@ExtendedPackagedAppContext@@QEAAJPEBG@Z","symbol_ids":["?SetPackageFamilyName@ExtendedPackagedAppContext@@QEAAJPEBG@Z"]}
 {"@id":"?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z","symbol_ids":["?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z","StateAtom::WriteSetting"]}
-{"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDII@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDII@Z"]}
 {"@id":"AuthzFreeAuditEvent","symbol_ids":["AuthzFreeAuditEvent"]}
 {"@id":"BasepCopyEfsDescriptorProtector","symbol_ids":["BasepCopyEfsDescriptorProtector"]}
 {"@id":"BasepCopyTuneThrottlingParams","symbol_ids":["BasepCopyTuneThrottlingParams"]}
@@ -32,7 +31,6 @@
 {"@id":"GetGamingDeviceModelInformation","symbol_ids":["GetGamingDeviceModelInformation"]}
 {"@id":"HidP_MaxUsageListLength","symbol_ids":["HidP_MaxUsageListLength"]}
 {"@id":"I_BrowserQueryOtherDomains","symbol_ids":["I_BrowserQueryOtherDomains"]}
-{"@id":"IsConfigRefreshSemaphoreSignaled","symbol_ids":["IsConfigRefreshSemaphoreSignaled","PathMakeSystemFolderW"]}
 {"@id":"IsValidSeparatorString","symbol_ids":["IsValidSeparatorString"]}
 {"@id":"KernelbasePostInit","symbol_ids":["KernelbasePostInit"]}
 {"@id":"LsaICLookupSidsWithCreds","symbol_ids":["LsaICLookupSidsWithCreds"]}
@@ -75,4 +73,3 @@
 {"@id":"lineGetDevCapsA","symbol_ids":["lineGetDevCapsA","lineGetDevCapsW"]}
 {"@id":"sqlite3_create_module_v2","symbol_ids":["sqlite3_create_module_v2"]}
 {"@id":"sqlite3_result_double","symbol_ids":["sqlite3_result_double"]}
-{"@id":"wil_details_InvalidateFeatureStateCaches","symbol_ids":["wil_details_InvalidateFeatureStateCaches"]}

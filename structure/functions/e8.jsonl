@@ -1,12 +1,10 @@
 {"@id":"?<lambda_invoker_cdecl>@<lambda_748a8e5a7e823f3a8a7df59a8f7b9957>@@CA@XZ","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_748a8e5a7e823f3a8a7df59a8f7b9957>@@CA@XZ"]}
 {"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z","symbol_ids":["??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"]}
-{"@id":"??$verify_hresult@J@wil@@YAJJ@Z","symbol_ids":["??$verify_hresult@J@wil@@YAJJ@Z"]}
 {"@id":"?CDPCreateActivityStoreReaderForUser@@YAJPEBD_KPEAPEAPEAX@Z","symbol_ids":["?CDPCreateActivityStoreReaderForUser@@YAJPEBD_KPEAPEAPEAX@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?RunResetApp@@YAKW4RunResetAppFlags@@PEAW4RunResetAppDisposition@@@Z","symbol_ids":["?RunResetApp@@YAKW4RunResetAppFlags@@PEAW4RunResetAppDisposition@@@Z"]}
 {"@id":"?SetCurrentDirectoryW@ExtendedPackagedAppContext@@QEAAJPEAG@Z","symbol_ids":["?SetCurrentDirectoryW@ExtendedPackagedAppContext@@QEAAJPEAG@Z"]}
 {"@id":"?ShouldAllowFlashForImmersiveBrowser@@YAJPEAUIUri@@HPEAH@Z","symbol_ids":["?ShouldAllowFlashForImmersiveBrowser@@YAJPEAUIUri@@HPEAH@Z"]}
-{"@id":"?__clone@?$__func@P6AX_K@Z$$A6AX0@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AX_K@Z@23@@Z","symbol_ids":["?__clone@?$__func@P6AX_K@Z$$A6AX0@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AX_K@Z@23@@Z"]}
+{"@id":"?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@2@@Z","symbol_ids":["?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@2@@Z"]}
 {"@id":"?should_report_hash@feature_reporting_tracker@details@wil@@AEAA_NI@Z","symbol_ids":["?should_report_hash@feature_reporting_tracker@details@wil@@AEAA_NI@Z"]}
 {"@id":"AllocateUserPhysicalPagesNuma","symbol_ids":["AllocateUserPhysicalPagesNuma"]}
 {"@id":"BasePrepareReasonContext","symbol_ids":["BasePrepareReasonContext"]}

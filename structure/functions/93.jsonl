@@ -1,14 +1,10 @@
 {"@id":"<lambda_80cb8e1e0878f365bdc614cfb6b7ca44>::operator()","symbol_ids":["<lambda_80cb8e1e0878f365bdc614cfb6b7ca44>::operator()"]}
 {"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z","symbol_ids":["??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"]}
-{"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z"]}
 {"@id":"?CopySegment@URL@@QEAAPEBGPEBGPEAVURL_STRING@@PEAH@Z","symbol_ids":["?CopySegment@URL@@QEAAPEBGPEBGPEAVURL_STRING@@PEAH@Z","URL::CopySegment"]}
 {"@id":"?DebugTest@@YAGGPEAD@Z","symbol_ids":["?DebugTest@@YAGGPEAD@Z"]}
-{"@id":"?GetReportingHash@details@tip2@@YAIAEBUTipReportingInfo@@@Z","symbol_ids":["?GetReportingHash@details@tip2@@YAIAEBUTipReportingInfo@@@Z"]}
 {"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ","symbol_ids":["?NotifyFragment@URL_STRING@@QEAAXXZ"]}
-{"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIK@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDIK@Z"]}
 {"@id":"AccountsMgmtQueryAccountProperties","symbol_ids":["AccountsMgmtQueryAccountProperties"]}
-{"@id":"AttestationCreateSession","symbol_ids":["AttestationCreateSession"]}
 {"@id":"AuthzInitializeCompoundContext","symbol_ids":["AuthzInitializeCompoundContext"]}
 {"@id":"BCryptEnumProviders","symbol_ids":["BCryptEnumProviders"]}
 {"@id":"BaseFreeAppCompatDataForProcess","symbol_ids":["BaseFreeAppCompatDataForProcess"]}
@@ -23,7 +19,6 @@
 {"@id":"DnsGetProxyInformationEx","symbol_ids":["DnsGetProxyInformationEx"]}
 {"@id":"DnsStringToAddress","symbol_ids":["DnsStringToAddress"]}
 {"@id":"DwCloneEntry","symbol_ids":["DwCloneEntry","NetGroupAddUser","NetGroupDelUser","RasRenameEntryW","WcmDeprovisionCapability"]}
-{"@id":"EXPERIMENTAL_WebAuthNPluginPerformUv","symbol_ids":["EXPERIMENTAL_WebAuthNPluginPerformUv"]}
 {"@id":"FreeGPOListInternalW#1","symbol_ids":["FreeGPOListInternalW"]}
 {"@id":"FwHashtableInsert","symbol_ids":["FwHashtableInsert"]}
 {"@id":"FwSortAddresses","symbol_ids":["FwSortAddresses"]}

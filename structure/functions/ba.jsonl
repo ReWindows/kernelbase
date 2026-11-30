@@ -1,11 +1,9 @@
 {"@id":"<lambda_a122d692990b4d13c625190cd13e268a>::operator()","symbol_ids":["<lambda_a122d692990b4d13c625190cd13e268a>::operator()"]}
-{"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAF@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAF@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
-{"@id":"??$parse_type@I@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@I@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
 {"@id":"?Close@StateLock@@SAJPEAU_HSTATE_LOCK@@@Z","symbol_ids":["?Close@StateLock@@SAJPEAU_HSTATE_LOCK@@@Z"]}
 {"@id":"?FindDiscoveryServiceAsync@@YAJPEAXPEBGP6AX0J1H@Z@Z","symbol_ids":["?FindDiscoveryServiceAsync@@YAJPEAXPEBGP6AX0J1H@Z@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z","symbol_ids":["?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z","Common::RegistryKey::GetStringValue"]}
+{"@id":"?wil_details_FlushFeatureUsageCache@@YAXPEAX@Z","symbol_ids":["?wil_details_FlushFeatureUsageCache@@YAXPEAX@Z","wil_details_FlushFeatureUsageCache"]}
 {"@id":"AppContainerDeriveSidFromMoniker","symbol_ids":["AppContainerDeriveSidFromMoniker"]}
 {"@id":"AppContainerFreeMemory","symbol_ids":["AppContainerFreeMemory","AppXFreeMemory"]}
 {"@id":"BasepProcessNameGrafting","symbol_ids":["BasepProcessNameGrafting"]}
@@ -21,7 +19,6 @@
 {"@id":"CryptStringToBinaryA","symbol_ids":["CryptStringToBinaryA"]}
 {"@id":"D3DKMTSetVidPnSourceHwProtection","symbol_ids":["D3DKMTSetVidPnSourceHwProtection"]}
 {"@id":"DevObjRestartDevices","symbol_ids":["DevObjRestartDevices"]}
-{"@id":"DmGetKeyFromContext","symbol_ids":["DmGetKeyFromContext"]}
 {"@id":"DsWriteAccountSpnA","symbol_ids":["DsWriteAccountSpnA"]}
 {"@id":"DuplicateTokenEx","symbol_ids":["DuplicateTokenEx"]}
 {"@id":"EditConditionalAceClaims","symbol_ids":["EditConditionalAceClaims"]}
@@ -88,4 +85,3 @@
 {"@id":"ldap_first_attributeW","symbol_ids":["ldap_first_attributeW"]}
 {"@id":"mmdDevGetRelatedInterfaceId","symbol_ids":["mmdDevGetRelatedInterfaceId"]}
 {"@id":"sqlite3_value_dup","symbol_ids":["sqlite3_value_dup"]}
-{"@id":"wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::operator()","symbol_ids":["wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::operator()"]}

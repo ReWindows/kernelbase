@@ -1,16 +1,13 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 7 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 6 member(s).
 namespace Common {
 class String {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z
     static int CaseInsensitiveCompare(unsigned short const *, unsigned long, unsigned short const *, unsigned long);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CaseInsensitiveCompare@String@Common@@SAHPEBG0@Z
-    static int CaseInsensitiveCompare(unsigned short const *, unsigned short const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z
     static int CaseInsensitiveEquals(unsigned short const *, unsigned short const *);

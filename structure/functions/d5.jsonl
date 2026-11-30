@@ -1,13 +1,14 @@
 {"@id":"??1?$lambda_call@V<lambda_0c0772d7404248102fe597848284555b>@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$lambda_call@V<lambda_0c0772d7404248102fe597848284555b>@@@details@wil@@QEAA@XZ"]}
+{"@id":"??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"]}
 {"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"]}
 {"@id":"?CDPCreateComObjectInternal@@YAJPEBD0_NAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CDPCreateComObjectInternal@@YAJPEBD0_NAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ","symbol_ids":["?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ","wil::details::EnsureSubscribedToFeatureConfigurationChanges"]}
 {"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ","symbol_ids":["?GetLastErrorFailHr@details@wil@@YAJXZ"]}
 {"@id":"?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetStateSettingsFolder"]}
 {"@id":"?KerbClientBuildKeyList@@YAJPEAU_UNICODE_STRING@@00PEAUKERB_PA_DATA@@PEAU_KERB_STORED_CREDENTIAL@@0W4_KERB_ACCOUNT_TYPE@@KHPEAPEAU3@@Z","symbol_ids":["?KerbClientBuildKeyList@@YAJPEAU_UNICODE_STRING@@00PEAUKERB_PA_DATA@@PEAU_KERB_STORED_CREDENTIAL@@0W4_KERB_ACCOUNT_TYPE@@KHPEAPEAU3@@Z"]}
+{"@id":"?Record@TestReportingCache@details@tip@@QEAA?AV?$map@UAggregateReportId@details@tip@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@details_abi@3@@std@@XZ","symbol_ids":["?Record@TestReportingCache@details@tip@@QEAA?AV?$map@UAggregateReportId@details@tip@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@details_abi@3@@std@@XZ"]}
 {"@id":"?TpmCertCheckEkCertMatchedEkPub@@YAJPEAEI0I@Z","symbol_ids":["?TpmCertCheckEkCertMatchedEkPub@@YAJPEAEI0I@Z"]}
 {"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z","symbol_ids":["?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"]}
-{"@id":"?get@?$static_lazy@VTestInProductionTelemetry@details@tip2@@@details@wil@@QEAAPEAVTestInProductionTelemetry@2tip2@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VTestInProductionTelemetry@details@tip2@@@details@wil@@QEAAPEAVTestInProductionTelemetry@2tip2@@P6AXXZ@Z"]}
 {"@id":"?report@feature_reporting_tracker@details@wil@@QEAAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GPEBUWilFailureCodeLocation@@PEBUWilFailureReport@@_N@Z","symbol_ids":["?report@feature_reporting_tracker@details@wil@@QEAAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GPEBUWilFailureCodeLocation@@PEBUWilFailureReport@@_N@Z","wil::details::feature_reporting_tracker::report"]}
 {"@id":"ASN1BEREoid2DotVal","symbol_ids":["ASN1BEREoid2DotVal"]}
 {"@id":"ASN1char16string_free","symbol_ids":["ASN1char16string_free"]}
@@ -32,7 +33,6 @@
 {"@id":"FWResetIndicatedPortInUse","symbol_ids":["FWResetIndicatedPortInUse"]}
 {"@id":"FaxRemoveMessage","symbol_ids":["FaxRemoveMessage"]}
 {"@id":"FreeDnsSettings","symbol_ids":["FreeDnsSettings"]}
-{"@id":"GetBestMatchPackageFullNameAndStatus#1","symbol_ids":["GetBestMatchPackageFullNameAndStatus"]}
 {"@id":"GetDynamicTimeZoneInformationEffectiveYears","symbol_ids":["GetDynamicTimeZoneInformationEffectiveYears"]}
 {"@id":"GetGPOListInternalA","symbol_ids":["GetGPOListInternalA"]}
 {"@id":"GetMACAddress","symbol_ids":["GetMACAddress"]}

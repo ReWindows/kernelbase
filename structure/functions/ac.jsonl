@@ -1,13 +1,9 @@
 {"@id":"<lambda_e855ed27ec0d185802d332c482001451>::operator()","symbol_ids":["<lambda_e855ed27ec0d185802d332c482001451>::operator()"]}
-{"@id":"??$parse_string@G@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_string@G@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
 {"@id":"?BthProcessEventOccurrenceResult@@YAXPEBDJ@Z","symbol_ids":["?BthProcessEventOccurrenceResult@@YAXPEBDJ@Z"]}
 {"@id":"?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEBU_GUID@@PEAX11KPEAKPEAPEAXPEAG@Z","symbol_ids":["?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEBU_GUID@@PEAX11KPEAKPEAPEAXPEAG@Z","AppContainerRegistration::CreateAppContainerKeySecurityDescriptor"]}
 {"@id":"?CreateQueryStringBuilder@@YAJPEAPEAUIQueryStringBuilder@@@Z","symbol_ids":["?CreateQueryStringBuilder@@YAJPEAPEAUIQueryStringBuilder@@@Z"]}
 {"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","symbol_ids":["?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","FormUrlCombineResultW"]}
 {"@id":"?KerbClientDecryptPacCredentials@@YAJPEAU_KERB_ENCRYPTION_KEY@@KKKPEAEPEAPEAU_SECPKG_SUPPLEMENTAL_CRED_ARRAY@@@Z","symbol_ids":["?KerbClientDecryptPacCredentials@@YAJPEAU_KERB_ENCRYPTION_KEY@@KKKPEAEPEAPEAU_SECPKG_SUPPLEMENTAL_CRED_ARRAY@@@Z"]}
-{"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@QEAAX_NW4Variant_FTOnLastProcessPromotion@@W4VariantReportingKind@3@_K@Z","symbol_ids":["?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@QEAAX_NW4Variant_FTOnLastProcessPromotion@@W4VariantReportingKind@3@_K@Z"]}
-{"@id":"?SetEvent@details@wil@@YAXPEAX@Z","symbol_ids":["?SetEvent@details@wil@@YAXPEAX@Z"]}
-{"@id":"?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z","symbol_ids":["?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z"]}
 {"@id":"AppCacheCreateAndCommitFile","symbol_ids":["AppCacheCreateAndCommitFile"]}
 {"@id":"CM_Get_Device_ID_Size_Ex#1","symbol_ids":["CM_Get_Device_ID_Size_Ex","CM_Get_Parent_Ex"]}
 {"@id":"Cab_FreeFileSizeList","symbol_ids":["Cab_FreeFileSizeList"]}

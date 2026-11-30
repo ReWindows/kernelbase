@@ -4,10 +4,10 @@
 {"@id":"?GetAppModelPolicy@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@@Z","symbol_ids":["?GetAppModelPolicy@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@@Z"]}
 {"@id":"?GetSettingInfo@StateAtom@@QEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@@Z","symbol_ids":["?GetSettingInfo@StateAtom@@QEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@@Z","StateAtom::GetSettingInfo"]}
 {"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K1K_N@Z","symbol_ids":["?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K1K_N@Z","ReservedForLocalUse::ReallocateCapabilityArray"]}
-{"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVrtlsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVrtlsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","wil::details_abi::SubscriptionList::Unsubscribe"]}
+{"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVrtlsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVrtlsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"?VideoCCCreate@@YAPEAXPEAW4tagColorConvertStatus@@PEBUtagBITMAPINFOHEADER@@1H@Z","symbol_ids":["?VideoCCCreate@@YAPEAXPEAW4tagColorConvertStatus@@PEBUtagBITMAPINFOHEADER@@1H@Z"]}
 {"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"]}
-{"@id":"?allocate@?$allocator@I@details_abi@tip2@@QEAAPEAI_K@Z","symbol_ids":["?allocate@?$allocator@I@details_abi@tip2@@QEAAPEAI_K@Z"]}
+{"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@U?$allocator@D@details_abi@tip@@@std@@QEAAAEAV12@QEBD@Z","symbol_ids":["?assign@?$basic_string@DU?$char_traits@D@std@@U?$allocator@D@details_abi@tip@@@std@@QEAAAEAV12@QEBD@Z","std::basic_string<char,std::char_traits<char>,tip::details_abi::allocator<char> >::assign"]}
 {"@id":"?sqlite3_win32_mbcs_to_utf8@@YAPEADPEBD@Z","symbol_ids":["?sqlite3_win32_mbcs_to_utf8@@YAPEADPEBD@Z","?sqlite3_win32_utf8_to_mbcs@@YAPEADPEBD@Z","DnsGetDomainName"]}
 {"@id":"ASN1BEREoid_free","symbol_ids":["ASN1BEREoid_free"]}
 {"@id":"BasepBuildPackageSecurityDescriptor","symbol_ids":["BasepBuildPackageSecurityDescriptor"]}
