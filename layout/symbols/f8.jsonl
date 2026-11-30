@@ -47,7 +47,7 @@
 {"/rva":2099728,"/size":0,"/vaddr":6444550672,"@id":"??_C@_0CA@DNBHPPOO@MFCreateMediaTypeFromProperties?$AA@"}
 {"/rva":1780960,"/size":0,"/vaddr":6444231904,"@id":"??_C@_0CA@IFMPNMBI@D3DKMTPresentMultiPlaneOverlay2?$AA@"}
 {"/rva":2210000,"/size":0,"/vaddr":6444660944,"@id":"??_C@_0CA@NPCMJCEG@UiaGetReservedNotSupportedValue?$AA@"}
-{"/rva":2302120,"/size":0,"/vaddr":6444753064,"@id":"??_C@_0CA@PHPHPBPP@WHvSetVirtualProcessorRegisters?$AA@"}
+{"/rva":2302208,"/size":0,"/vaddr":6444753152,"@id":"??_C@_0CA@PHPHPBPP@WHvSetVirtualProcessorRegisters?$AA@"}
 {"/rva":2094976,"/size":0,"/vaddr":6444545920,"@id":"??_C@_0CB@GHLEADIL@MFCreateExtendedCameraIntrinsics@"}
 {"/rva":2226168,"/size":0,"/vaddr":6444677112,"@id":"??_C@_0CC@MKBMGNHN@CreateAppContainerProfileInterna@"}
 {"/rva":2256952,"/size":0,"/vaddr":6444707896,"@id":"??_C@_0CD@PGIJKDIF@TransformInputMethodsForLanguage@"}
