@@ -66,4 +66,3 @@
 {"@id":"midiOutClose","symbol_ids":["midiOutClose"]}
 {"@id":"sqlite3_result_error_code","symbol_ids":["sqlite3_result_error_code","sqlite3_result_int","sqlite3_result_zeroblob"]}
 {"@id":"sqlite3_vfs_unregister","symbol_ids":["sqlite3_vfs_unregister"]}
-{"@id":"wil_details_RecordFeatureUsageCallback","symbol_ids":["wil_details_RecordFeatureUsageCallback"]}

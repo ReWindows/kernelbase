@@ -21,7 +21,7 @@
 {"@id":"DeleteWpadCacheForNetworks","symbol_ids":["DeleteWpadCacheForNetworks"]}
 {"@id":"DestroyInteractionContext","symbol_ids":["DestroyInteractionContext","ProcessBufferedPacketsInteractionContext","ProcessInertiaInteractionContext","ResetInteractionContext","StopInteractionContext"]}
 {"@id":"DevObjGetDeviceInterfaceDetail","symbol_ids":["DevObjGetDeviceInterfaceDetail"]}
-{"@id":"DmGetAadDeviceMdmEnrollmentResourceUrlForRecovery","symbol_ids":["DmGetAadDeviceMdmEnrollmentResourceUrlForRecovery"]}
+{"@id":"DmGetAadDeviceMdmEnrollmentResourceUrlForRecovery","symbol_ids":["DmGetAadDeviceMdmEnrollmentResourceUrlForRecovery","DmGetAadDeviceToken","DmRequestAadUserToken","EdpCredentialCreate","EdpCredentialQuery","PolicyManager_GetPolicyStringGivenEnrollmentId","ResourceManagerQueueGetString","ResourceManagerQueueGetStringDirect"]}
 {"@id":"DnsRecordBuild_W","symbol_ids":["DnsRecordBuild_W"]}
 {"@id":"EfsDllGetUserInfo","symbol_ids":["EfsDllGetUserInfo"]}
 {"@id":"FhServiceOpenPipe","symbol_ids":["FhServiceOpenPipe"]}

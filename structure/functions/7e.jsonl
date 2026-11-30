@@ -5,7 +5,6 @@
 {"@id":"?_Log_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_Log_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
 {"@id":"?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z","symbol_ids":["?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"]}
 {"@id":"?get@?$static_lazy@VFeatureTuningTelemetryCore@details@fc@@@details@wil@@QEAAPEAVFeatureTuningTelemetryCore@2fc@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VFeatureTuningTelemetryCore@details@fc@@@details@wil@@QEAAPEAVFeatureTuningTelemetryCore@2fc@@P6AXXZ@Z"]}
-{"@id":"?read_storage_value@fc@@YAJ_KPEBEIAEAUregistry_data_block@1@@Z","symbol_ids":["?read_storage_value@fc@@YAJ_KPEBEIAEAUregistry_data_block@1@@Z"]}
 {"@id":"ASN1_CreateModule","symbol_ids":["ASN1_CreateModule"]}
 {"@id":"ASN1char16string_cmp","symbol_ids":["ASN1char16string_cmp"]}
 {"@id":"AutoPilotGetPolicyDwordByName","symbol_ids":["AutoPilotGetPolicyDwordByName","CdplGetFileProtectionLevel","FwParseInterfaceType","IpcfIsFileEncrypted","NgcReadRegistryValue","OnDemandGetRoutingHint","PTQuerySchemaVersionSupport","SLGetWindowsInformationDWORD"]}

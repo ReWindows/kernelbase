@@ -6,6 +6,7 @@
 {"@id":"?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z","StateRepository::Cache::Entity::Package_NoThrow::GetByPackageFullName"]}
 {"@id":"?SamOfflineSetInformationUser@@YAJPEAXW4_USER_INFORMATION_CLASS@@0@Z","symbol_ids":["?SamOfflineSetInformationUser@@YAJPEAXW4_USER_INFORMATION_CLASS@@0@Z","SamSetInformationUser"]}
 {"@id":"?SetCategory@ExtendedPackagedAppContext@@QEAAJPEBG@Z","symbol_ids":["?SetCategory@ExtendedPackagedAppContext@@QEAAJPEBG@Z"]}
+{"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z","symbol_ids":["?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"]}
 {"@id":"?__clone@?$__func@V<lambda_aad62a8e118bb0a8c9416e436d84083a>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z","symbol_ids":["?__clone@?$__func@V<lambda_aad62a8e118bb0a8c9416e436d84083a>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z"]}
 {"@id":"AssocGetPerceivedType","symbol_ids":["AssocGetPerceivedType"]}
 {"@id":"AuthzInitializeResourceManager","symbol_ids":["AuthzInitializeResourceManager"]}
@@ -76,3 +77,4 @@
 {"@id":"glGetTexParameterfv","symbol_ids":["glGetTexParameterfv","glGetVertexAttribfv"]}
 {"@id":"glStencilFuncSeparate","symbol_ids":["glStencilFuncSeparate"]}
 {"@id":"sqlite3_vsnprintf","symbol_ids":["sqlite3_vsnprintf"]}
+{"@id":"wil_details_RecordFeatureUsageReportingUm","symbol_ids":["wil_details_RecordFeatureUsageReportingUm"]}

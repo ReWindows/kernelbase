@@ -14,7 +14,6 @@
 {"@id":"?KerbClientAlloc@@YAPEAX_K@Z","symbol_ids":["?KerbClientAlloc@@YAPEAX_K@Z","CoTaskMemAlloc","GdipAlloc","NdrOleAllocate","SAM_MIDL_user_allocate","SHAlloc","SamDsExtAlloc","THAlloc","WpAllocMemory","auMalloc","sqlite3_malloc64"]}
 {"@id":"?OpenTraceFromBufferStreamDLOAD@@YA_KPEBUETW_OPEN_TRACE_OPTIONS@@P6AXPEBUETW_BUFFER_HEADER@@PEAX@Z2@Z","symbol_ids":["?OpenTraceFromBufferStreamDLOAD@@YA_KPEBUETW_OPEN_TRACE_OPTIONS@@P6AXPEBUETW_BUFFER_HEADER@@PEAX@Z2@Z"]}
 {"@id":"?SHUrlEscape@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHUrlEscape@@YAJPEBGPEAVShStrW@@K@Z","SHUrlEscape"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TipCrashAwarenessFix@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TipCrashAwarenessFix@@@details@wil@@QEAA_NXZ"]}
 {"@id":"ASN1ztcharstring_cmp","symbol_ids":["ASN1ztcharstring_cmp"]}
 {"@id":"AfpAdminServerSetInfo","symbol_ids":["AfpAdminServerSetInfo"]}
 {"@id":"CMP_Get_Device_ID_List_Size","symbol_ids":["CMP_Get_Device_ID_List_Size","CM_Get_Device_ID_List_SizeW"]}
