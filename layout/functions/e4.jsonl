@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":870304,"/size":28,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":870288,"/size":28,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65444,"/size":156,"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925856,"/size":25,"@id":"FwGetProfileIndexFromProfileType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925792,"/size":25,"@id":"FwGetProfileIndexFromProfileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470112,"/size":16,"@id":"GetCommandLineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186384,"/size":272,"@id":"GetConsoleOutputCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273504,"/size":16,"@id":"GetVolumePathNameW"}
@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":457968,"/size":144,"@id":"LockFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443632,"/size":64,"@id":"PathAppendW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442768,"/size":512,"@id":"PeekNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":889280,"/size":80,"@id":"QueryVirtualMemoryInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728176,"/size":64,"@id":"StrCpyNXA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":889264,"/size":80,"@id":"QueryVirtualMemoryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728160,"/size":64,"@id":"StrCpyNXA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15872,"/size":192,"@id":"StrRStrIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555344,"/size":128,"@id":"TlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926416,"/size":16,"@id":"WebCrypto_GenerateIEKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555328,"/size":128,"@id":"TlsGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926400,"/size":16,"@id":"WebCrypto_GenerateIEKey"}

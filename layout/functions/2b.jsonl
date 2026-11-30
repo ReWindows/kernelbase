@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":735316,"/size":136,"@id":"?GetSchemeTypeAndFlagsA@@YA?AW4URL_SCHEME@@PEBDKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735300,"/size":136,"@id":"?GetSchemeTypeAndFlagsA@@YA?AW4URL_SCHEME@@PEBDKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":932784,"/size":18,"@id":"BrandingLoadStringForEdition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269024,"/size":308,"@id":"ConvertTimeZoneMuiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259120,"/size":144,"@id":"GetEnvironmentVariableW"}
@@ -6,13 +6,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16064,"/size":56,"@id":"IsCharLowerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512560,"/size":77,"@id":"IsFileTypeNameValid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427696,"/size":48,"@id":"IsNlsSqmOptedIn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808496,"/size":96,"@id":"PathUnquoteSpacesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863316,"/size":100,"@id":"PerfpNextInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808480,"/size":96,"@id":"PathUnquoteSpacesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863300,"/size":100,"@id":"PerfpNextInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425200,"/size":80,"@id":"QueryStateContainerCreatedNew"}
-{"/cfg_edges":[],"/instructions":[],"/rva":889936,"/size":48,"@id":"UnregisterBadMemoryNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738112,"/size":400,"@id":"UrlCompareA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":889920,"/size":48,"@id":"UnregisterBadMemoryNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738096,"/size":400,"@id":"UrlCompareA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17504,"/size":80,"@id":"VirtualProtectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522256,"/size":23,"@id":"WebGetCookies"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522320,"/size":23,"@id":"WebGetCookies"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445932,"/size":56,"@id":"_TlgCreateWsz"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547526,"/size":12,"@id":"__imp_load_CheckDBCSEnabledExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551440,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547510,"/size":12,"@id":"__imp_load_CheckDBCSEnabledExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551424,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}
