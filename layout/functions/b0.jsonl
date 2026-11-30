@@ -1,19 +1,19 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":180332,"/size":188,"@id":"?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926320,"/size":192,"@id":"?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927248,"/size":192,"@id":"?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114528,"/size":144,"@id":"AccessCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1068832,"/size":32,"@id":"AcmEngineCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069840,"/size":32,"@id":"AcmEngineCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261568,"/size":64,"@id":"BaseDllFreeResourceId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069232,"/size":31,"@id":"BluetoothAddressToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1070240,"/size":31,"@id":"BluetoothAddressToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527616,"/size":144,"@id":"CouldMultiUserAppsBehaviorBePossibleForPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500848,"/size":176,"@id":"CreateIoCompletionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1021056,"/size":16,"@id":"GetEightBitStringToUnicodeSizeRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1021984,"/size":16,"@id":"GetEightBitStringToUnicodeSizeRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507936,"/size":64,"@id":"GetSecurityDescriptorGroup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":922320,"/size":144,"@id":"PackageFamilyNameFromFullNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":914400,"/size":64,"@id":"PackageIdFromProductId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790384,"/size":176,"@id":"ParseURLA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923248,"/size":144,"@id":"PackageFamilyNameFromFullNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":915328,"/size":64,"@id":"PackageIdFromProductId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791312,"/size":176,"@id":"ParseURLA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283200,"/size":240,"@id":"PathSearchAndQualifyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264704,"/size":32,"@id":"RegDeleteKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":881792,"/size":1232,"@id":"RegQueryMultipleValuesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1026523,"/size":42,"@id":"SignalObjectAndWait$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":937704,"/size":41,"@id":"`anonymous namespace'::FindFileHandle::Close"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568752,"/size":32,"@id":"ext_ms_win_sensors_utilities_private_l1_1_2_IsKeyPresentInPropertyList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":882720,"/size":1232,"@id":"RegQueryMultipleValuesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1027451,"/size":42,"@id":"SignalObjectAndWait$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":938632,"/size":41,"@id":"`anonymous namespace'::FindFileHandle::Close"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568512,"/size":32,"@id":"ext_ms_win_sensors_utilities_private_l1_1_2_IsKeyPresentInPropertyList"}
