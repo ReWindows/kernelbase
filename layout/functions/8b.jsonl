@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":415512,"/size":88,"@id":"BasepCreateDefaultTimerQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377228,"/size":228,"@id":"BasepFillUEFInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853584,"/size":17,"@id":"BrandingLoadString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853552,"/size":17,"@id":"BrandingLoadString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522240,"/size":140,"@id":"CopyOffloadGetVolumeName$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519071,"/size":90,"@id":"CreateProcessInternalW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368140,"/size":220,"@id":"EnumTableClear"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":816576,"/size":96,"@id":"SetFileIoOverlappedRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372240,"/size":80,"@id":"StrPBrkW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520112,"/size":36,"@id":"WaitForSingleObjectEx$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509584,"/size":32,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CLSIDFromProgID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509568,"/size":32,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CLSIDFromProgID"}

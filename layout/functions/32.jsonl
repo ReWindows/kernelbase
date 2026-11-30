@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":798768,"/size":16,"@id":"GetLargePageMinimum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261184,"/size":344,"@id":"GetUserDefaultLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516592,"/size":18,"@id":"NdrAsyncClientCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848672,"/size":12,"@id":"PSPropertyBag_ReadSHORT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848640,"/size":12,"@id":"PSPropertyBag_ReadSHORT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488476,"/size":100,"@id":"PerfpValidateMachineName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848512,"/size":19,"@id":"PropVariantChangeType#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848528,"/size":19,"@id":"PropVariantChangeType#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":843536,"/size":15,"@id":"RegEnumKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354416,"/size":304,"@id":"RegGetValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500304,"/size":12,"@id":"RtlCaptureContext"}
@@ -20,4 +20,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":506576,"/size":32,"@id":"__imp_load_EnterCriticalPolicySectionInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504368,"/size":32,"@id":"__imp_load_QuirkIsEnabled2Worker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506448,"/size":32,"@id":"__imp_load_WaitForUserPolicyForegroundProcessingInternalWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510336,"/size":32,"@id":"ext_ms_win_kernel32_file_l1_1_0_OpenConsoleWStub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510144,"/size":32,"@id":"ext_ms_win_kernel32_file_l1_1_0_OpenConsoleWStub"}

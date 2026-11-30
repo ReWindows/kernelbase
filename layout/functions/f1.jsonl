@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":781072,"/size":96,"@id":"?GetUnlockPolicyValue@@YAJPEBGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":765104,"/size":60,"@id":"?IsPublisherValid@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136624,"/size":216,"@id":"?StartDigest@CryptoProvider@Common@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843872,"/size":32,"@id":"AvSetMmThreadCharacteristicsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843920,"/size":32,"@id":"AvSetMmThreadCharacteristicsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632672,"/size":112,"@id":"GetAppliedGPOListInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482320,"/size":352,"@id":"GetDateFormatA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471536,"/size":96,"@id":"LocateXStateFeature"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":502720,"/size":32,"@id":"__imp_load_BaseIsAppcompatInfrastructureDisabledWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510576,"/size":32,"@id":"__imp_load_PerfRegQueryInfoKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511712,"/size":32,"@id":"__imp_load_TermsrvOpenUserClasses"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510128,"/size":32,"@id":"api_ms_win_core_multipleproviderrouter_l1_1_0_DoBroadcastSystemMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510176,"/size":32,"@id":"api_ms_win_core_multipleproviderrouter_l1_1_0_DoBroadcastSystemMessage"}

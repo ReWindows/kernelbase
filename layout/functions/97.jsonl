@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":64536,"/size":63,"@id":"?GetEffectiveToken@ImpersonationContext@Common@@SAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40052,"/size":170,"@id":"?GetWindowsAppsLocation@AppIntegrityExtensions@@CAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516880,"/size":6,"@id":"?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844208,"/size":32,"@id":"GetDefaultPartitionForSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844224,"/size":32,"@id":"GetDefaultPartitionForSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14256,"/size":112,"@id":"GetPackagePropertyString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268320,"/size":80,"@id":"GetTimeFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524456,"/size":32,"@id":"GlobalFree$filt$1"}

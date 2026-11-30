@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456320,"/size":48,"@id":"DeleteAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515632,"/size":11,"@id":"DeleteExtValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846000,"/size":20,"@id":"GdipBitmapApplyEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846048,"/size":20,"@id":"GdipBitmapApplyEffect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265308,"/size":164,"@id":"GetNLSVersionHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21936,"/size":160,"@id":"GetPackageFamilyNameFromToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":744012,"/size":68,"@id":"GetWsChangesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468912,"/size":96,"@id":"OpenStateExplicitForUserSidString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466576,"/size":25,"@id":"PsspDefaultProcessHeapAllocRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207600,"/size":128,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854128,"/size":37,"@id":"WSAEnumNetworkEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854096,"/size":37,"@id":"WSAEnumNetworkEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381520,"/size":92,"@id":"Wow64SetThreadDefaultGuestMachine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407808,"/size":240,"@id":"WriteFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286396,"/size":132,"@id":"_ExtractVersionResource16W"}

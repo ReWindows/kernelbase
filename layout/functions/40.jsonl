@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":516464,"/size":6,"@id":"OleUIBusyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851984,"/size":15,"@id":"PSCreatePropertyStoreFromObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433456,"/size":160,"@id":"PsmIsValidKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853328,"/size":24,"@id":"WerpGetStoreLocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853296,"/size":24,"@id":"WerpGetStoreLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506384,"/size":32,"@id":"__imp_load_AreThereVisibleShutdownScriptsInternalWorker"}

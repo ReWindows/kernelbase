@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":516496,"/size":6,"@id":"PropVariantCompareEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184960,"/size":864,"@id":"RegOpenKeyExInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":812144,"/size":352,"@id":"SetClientTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854176,"/size":25,"@id":"WSAStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854144,"/size":25,"@id":"WSAStartup"}

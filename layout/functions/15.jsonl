@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":817920,"/size":112,"@id":"GetSystemCpuSetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501620,"/size":92,"@id":"IsBaseRegCloseKeyPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98992,"/size":2240,"@id":"LoadStringByReference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847248,"/size":36,"@id":"MQGetQueueProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847296,"/size":36,"@id":"MQGetQueueProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729600,"/size":48,"@id":"PathIsUNCA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389920,"/size":96,"@id":"RegCreateKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493808,"/size":304,"@id":"RegLoadKeyW"}
@@ -21,4 +21,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17440,"/size":80,"@id":"SetRoamingLastObservedChangeTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517664,"/size":3,"@id":"ToplHeapIsEmpty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517280,"/size":15,"@id":"UiaIAccessibleFromProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854368,"/size":64,"@id":"WTSEnumerateSessionsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854336,"/size":64,"@id":"WTSEnumerateSessionsExA"}

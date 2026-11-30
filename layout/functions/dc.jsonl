@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":650288,"/size":264,"@id":"QueryFeatureOverride"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35152,"/size":240,"@id":"RegDeleteValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487028,"/size":96,"@id":"StmpStreamAllocateNewChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852880,"/size":14,"@id":"WdiGetClientLCID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852848,"/size":14,"@id":"WdiGetClientLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446560,"/size":64,"@id":"WerRegisterMemoryBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853296,"/size":18,"@id":"WerReportSubmit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853264,"/size":18,"@id":"WerReportSubmit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514184,"/size":24,"@id":"wcscmp"}

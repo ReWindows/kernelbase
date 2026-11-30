@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":384080,"/size":32,"@id":"InitializeCriticalSectionAndSpinCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851184,"/size":26,"@id":"TdhGetProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517488,"/size":11,"@id":"VariantToString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518000,"/size":32,"@id":"sqlite3_config"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518032,"/size":32,"@id":"sqlite3_config"}

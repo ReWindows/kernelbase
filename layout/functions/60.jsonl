@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":716792,"/size":352,"@id":"ConsoleAttachOrAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505404,"/size":84,"@id":"IsWerGetFlagsWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505320,"/size":84,"@id":"IsWerGetFlagsWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":843344,"/size":46,"@id":"LookupAccountSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":782464,"/size":208,"@id":"PerfDecrementULongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424032,"/size":64,"@id":"PrivilegeCheck"}

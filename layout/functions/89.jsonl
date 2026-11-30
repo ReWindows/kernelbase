@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":192800,"/size":432,"@id":"LoadLibraryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516128,"/size":7,"@id":"MSOOBE_DisplayUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461856,"/size":96,"@id":"QuirkIsEnabledForPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853488,"/size":20,"@id":"WerUICreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853456,"/size":20,"@id":"WerUICreate"}
