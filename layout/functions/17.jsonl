@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":745480,"/size":300,"@id":"CleanupPredefinedHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745352,"/size":300,"@id":"CleanupPredefinedHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247936,"/size":48,"@id":"ClosePackageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193564,"/size":84,"@id":"ConsoleCallServer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":800712,"/size":2241,"@id":"EnumResourceLanguagesInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845168,"/size":32,"@id":"GetAppImport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845696,"/size":32,"@id":"GetAppImport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476416,"/size":112,"@id":"GetApplicationRecoveryCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103392,"/size":592,"@id":"GetMBNoDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411952,"/size":96,"@id":"LocalOpenUsers"}

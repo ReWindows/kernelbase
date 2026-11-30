@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15924,"/size":219,"@id":"?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459136,"/size":196,"@id":"AppXPostSuccessExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518864,"/size":15,"@id":"CoCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518832,"/size":15,"@id":"CoCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197572,"/size":60,"@id":"ConsoleParseReserved"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659904,"/size":928,"@id":"CreateSymbolicLinkW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398080,"/size":48,"@id":"CreateThreadpoolTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746944,"/size":1552,"@id":"DuplicateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746816,"/size":1552,"@id":"DuplicateKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475392,"/size":56,"@id":"FlushConsoleInputBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34768,"/size":96,"@id":"GetApplicationRestartSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499456,"/size":288,"@id":"GetTimeFormatA"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":799568,"/size":128,"@id":"PrivilegedServiceAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667584,"/size":64,"@id":"QuirkGetData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37072,"/size":48,"@id":"SetDefaultDllDirectories"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753692,"/size":168,"@id":"Wow64FindModuleEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753564,"/size":168,"@id":"Wow64FindModuleEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512848,"/size":32,"@id":"__imp_load_CheckForReadOnlyResourceFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505024,"/size":32,"@id":"__imp_load_SetVolumeMountPointWStub"}

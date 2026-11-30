@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456228,"/size":13,"@id":"??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254496,"/size":60,"@id":"?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428608,"/size":528,"@id":"CreatePipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847120,"/size":16,"@id":"FwStringBuild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847200,"/size":16,"@id":"FwStringBuild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490912,"/size":168,"@id":"GetComputerNameExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377920,"/size":48,"@id":"GetSystemTimePreciseAsFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313584,"/size":161,"@id":"InitalizeGeoIDExclusionList"}

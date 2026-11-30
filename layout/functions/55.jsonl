@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14448,"/size":176,"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34912,"/size":64,"@id":"CloseStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443408,"/size":192,"@id":"ConnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844464,"/size":44,"@id":"LookupAccountSidA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750528,"/size":304,"@id":"RegRestoreKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844496,"/size":44,"@id":"LookupAccountSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750400,"/size":304,"@id":"RegRestoreKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513696,"/size":32,"@id":"__imp_load_BasepReleaseAppXContext"}

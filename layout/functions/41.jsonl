@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":67208,"/size":128,"@id":"FindVersionResourceSafe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243616,"/size":60,"@id":"GetCurrentPackageApplicationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513092,"/size":92,"@id":"IsBasepNotifyLoadStringResourcePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724864,"/size":68,"@id":"MinSortIsDefinedString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517616,"/size":10,"@id":"NetIsServiceAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716732,"/size":144,"@id":"NlsCreateDataFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724736,"/size":68,"@id":"MinSortIsDefinedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517600,"/size":10,"@id":"NetIsServiceAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716604,"/size":144,"@id":"NlsCreateDataFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501988,"/size":12,"@id":"NtTerminateProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467024,"/size":176,"@id":"ReadFileScatter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477184,"/size":64,"@id":"SetProcessPriorityBoost"}

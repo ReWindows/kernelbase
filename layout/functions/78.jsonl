@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":411232,"/size":260,"@id":"DisablePredefinedHandleTableInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772272,"/size":64,"@id":"GetCurrentTargetPlatformContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395424,"/size":224,"@id":"GetProcessMitigationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717352,"/size":88,"@id":"NlsDestroyProcessCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717224,"/size":88,"@id":"NlsDestroyProcessCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768352,"/size":100,"@id":"ProductIdFromPackageFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488752,"/size":92,"@id":"StmAllocateFlat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77184,"/size":48,"@id":"StrChrW"}

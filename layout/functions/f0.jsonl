@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":738872,"/size":220,"@id":"?StringCchCopyNExA@@YAJPEAD_KPEBD1PEAPEADPEA_KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738744,"/size":220,"@id":"?StringCchCopyNExA@@YAJPEAD_KPEBD1PEAPEADPEA_KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641104,"/size":32,"@id":"?TrackWhiteSpace@URL_STRING@@IEAAXG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659624,"/size":280,"@id":"BasepRegistryAppendString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350048,"/size":352,"@id":"BasepSetThreadBackground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667424,"/size":160,"@id":"CreateHardLinkA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296592,"/size":80,"@id":"FlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847472,"/size":14,"@id":"GdipGetCompositingQuality"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847520,"/size":14,"@id":"GdipGetCompositingQuality"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131440,"/size":68,"@id":"GetFileAttributesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807312,"/size":948,"@id":"GetInstalledMUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468960,"/size":208,"@id":"McGenControlCallbackV2"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":524451,"/size":139,"@id":"PsspValidateWin32WalkMarker$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447376,"/size":224,"@id":"ReadDirectoryChangesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327392,"/size":96,"@id":"RegDeleteKeyValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850608,"/size":64,"@id":"SHGlobalCounterGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850672,"/size":64,"@id":"SHGlobalCounterGetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440004,"/size":364,"@id":"Win32Rename"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509520,"/size":20,"@id":"__imp_load_DsWriteNgcKeyWWorker"}
