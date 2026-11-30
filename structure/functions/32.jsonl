@@ -19,6 +19,7 @@
 {"@id":"CreateUriFromMultiByteString","symbol_ids":["CreateUriFromMultiByteString"]}
 {"@id":"CreateWellKnownSid#1","symbol_ids":["CreateWellKnownSid"]}
 {"@id":"DirErrorToNtStatus","symbol_ids":["DirErrorToNtStatus"]}
+{"@id":"DmGetKeyNameFromContext","symbol_ids":["DmGetKeyNameFromContext"]}
 {"@id":"DnsAddrArrayAddAddr","symbol_ids":["DnsAddrArrayAddAddr"]}
 {"@id":"Dns_SetRecordDatalength","symbol_ids":["Dns_SetRecordDatalength"]}
 {"@id":"DsGetDomainControllerInfoW#1","symbol_ids":["DsGetDomainControllerInfoW"]}
