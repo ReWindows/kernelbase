@@ -9,6 +9,7 @@
 {"@id":"PropVariantToInt64WithDefault","symbol_ids":["PropVariantToInt64WithDefault","PropVariantToStringWithDefault","PropVariantToUInt64WithDefault","VariantToInt64WithDefault","VariantToStringWithDefault","VariantToUInt64WithDefault"]}
 {"@id":"PssDuplicateSnapshot","symbol_ids":["PssDuplicateSnapshot"]}
 {"@id":"ReadConsoleInputA","symbol_ids":["ReadConsoleInputA"]}
+{"@id":"RtlStringCopyWorkerW","symbol_ids":["RtlStringCopyWorkerW"]}
 {"@id":"StrRChrIA","symbol_ids":["StrRChrIA"]}
 {"@id":"StrSpnA","symbol_ids":["StrSpnA"]}
 {"@id":"VerifyExtension","symbol_ids":["VerifyExtension"]}
