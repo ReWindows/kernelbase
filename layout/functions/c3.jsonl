@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":982972,"/size":72,"@id":"?OpenIfExists@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":877296,"/size":112,"@id":"ConvertDecimalToWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1097124,"/size":588,"@id":"CsrpLocalSetupForSecureProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1046976,"/size":144,"@id":"EnumResourceNamesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":983004,"/size":72,"@id":"?OpenIfExists@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":877328,"/size":112,"@id":"ConvertDecimalToWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1097156,"/size":588,"@id":"CsrpLocalSetupForSecureProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1047008,"/size":144,"@id":"EnumResourceNamesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557504,"/size":144,"@id":"GetSystemWindowsDirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1010384,"/size":224,"@id":"PerfQueryInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":903168,"/size":144,"@id":"RegLoadAppKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1010416,"/size":224,"@id":"PerfQueryInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":903200,"/size":144,"@id":"RegLoadAppKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598596,"/size":68,"@id":"RtlpKernelSupportsTimeZoneVirtualization"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402704,"/size":48,"@id":"SetEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300800,"/size":96,"@id":"StrCmpICA"}

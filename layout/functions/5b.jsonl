@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1108752,"/size":32,"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1108784,"/size":32,"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223580,"/size":84,"@id":"?IsLocalDrive@URL@@AEAAHPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454260,"/size":152,"@id":"?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439264,"/size":103,"@id":"?SHUrlUnescapeA@@YAJPEADK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791948,"/size":188,"@id":"BasepCopyIsServerSku"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1108896,"/size":30,"@id":"BroadcastSystemMessageExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1015540,"/size":552,"@id":"PerfpGetOrCreateQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791980,"/size":188,"@id":"BasepCopyIsServerSku"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1108928,"/size":30,"@id":"BroadcastSystemMessageExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1015572,"/size":552,"@id":"PerfpGetOrCreateQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480800,"/size":48,"@id":"ReleaseActCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1033280,"/size":80,"@id":"SetConsoleTitleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033312,"/size":80,"@id":"SetConsoleTitleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488272,"/size":256,"@id":"TransactNamedPipe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174560,"/size":384,"@id":"WriteFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589204,"/size":18,"@id":"__imp_load_GetAppliedGPOListInternalWWorker"}

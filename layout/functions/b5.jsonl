@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":236136,"/size":237,"@id":"?GetRegKeyContainingValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAVRegistryKey@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243716,"/size":544,"@id":"?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69628,"/size":196,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787312,"/size":48,"@id":"BaseFlushAppcompatCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787344,"/size":48,"@id":"BaseFlushAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74968,"/size":440,"@id":"ConsoleCreateConnectionObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534544,"/size":16,"@id":"DsGetDcNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1079792,"/size":112,"@id":"GetProcessGroupAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1079824,"/size":112,"@id":"GetProcessGroupAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264728,"/size":168,"@id":"NlsConvertStringToIntegerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1113984,"/size":31,"@id":"PSApplyPropertyChangeToStore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1114016,"/size":31,"@id":"PSApplyPropertyChangeToStore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558176,"/size":16,"@id":"PackageSidFromFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148528,"/size":448,"@id":"ParseURLW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1117632,"/size":31,"@id":"QueryClsidAssociation"}

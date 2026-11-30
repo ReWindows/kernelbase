@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":246340,"/size":437,"@id":"<lambda_d4681cdaa059e178347204ee6d70787c>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":954100,"/size":44,"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":954132,"/size":44,"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266728,"/size":1011,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":885760,"/size":48,"@id":"BasepTpIoCleanupCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":885792,"/size":48,"@id":"BasepTpIoCleanupCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536640,"/size":7,"@id":"BuildOtlCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1117744,"/size":16,"@id":"CreateURLMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1047168,"/size":48,"@id":"EnumResourceTypesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846480,"/size":1184,"@id":"FoldStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810704,"/size":80,"@id":"IsCharSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1047200,"/size":48,"@id":"EnumResourceTypesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846512,"/size":1184,"@id":"FoldStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810736,"/size":80,"@id":"IsCharSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175232,"/size":448,"@id":"LoadLibraryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196288,"/size":512,"@id":"LocalBaseRegEnumKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535104,"/size":8,"@id":"MSOOBE_DisplayUI"}
