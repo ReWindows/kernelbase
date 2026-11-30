@@ -58,7 +58,6 @@
 {"@id":"WerpGetStorePath","symbol_ids":["WerpGetStorePath"]}
 {"@id":"WinStationGenerateLicense","symbol_ids":["WinStationGenerateLicense"]}
 {"@id":"WlanAllocateProfileIpConfiguration","symbol_ids":["WlanAllocateProfileIpConfiguration"]}
-{"@id":"_ParseSourceString","symbol_ids":["_ParseSourceString"]}
 {"@id":"__imp_load_QueryActCtxWWorker","symbol_ids":["__imp_load_QueryActCtxWWorker"]}
 {"@id":"`anonymous namespace'::LCIEGetMarshalSizeMaxOtherProcess","symbol_ids":["`anonymous namespace'::LCIEGetMarshalSizeMaxOtherProcess","`anonymous namespace'::LCIEGetMarshalSizeMaxSameProcess"]}
 {"@id":"`anonymous namespace'::Remover::DeleteDirectory","symbol_ids":["`anonymous namespace'::Remover::DeleteDirectory"]}
