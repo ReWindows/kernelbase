@@ -2,7 +2,7 @@
 {"@id":"?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z","symbol_ids":["?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z"]}
 {"@id":"?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJ_KPEBG1PEAPEAG@Z","symbol_ids":["?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJ_KPEBG1PEAPEAG@Z","ARI::DependencyMiniRepository::BuildFilenameForPackage"]}
 {"@id":"?OpenIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z","symbol_ids":["?OpenIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z","ARI::ProcessToken::AutoSysAppId::OpenIfPackaged"]}
-{"@id":"BaseRegGetUserPrefixLength","symbol_ids":["BaseRegGetUserPrefixLength"]}
 {"@id":"CopyFile2","symbol_ids":["CopyFile2"]}
 {"@id":"GetCommMask","symbol_ids":["GetCommMask"]}
 {"@id":"PsmEqualPackage","symbol_ids":["PsmEqualPackage"]}
+{"@id":"`WerpInitPEBStore'::`1'::fin$0","symbol_ids":["`WerpInitPEBStore'::`1'::fin$0"]}

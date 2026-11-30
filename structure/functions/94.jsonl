@@ -13,4 +13,5 @@
 {"@id":"SHRegOpenUSKeyA","symbol_ids":["SHRegOpenUSKeyA"]}
 {"@id":"StrRChrW","symbol_ids":["StrRChrW"]}
 {"@id":"__imp_load_BaseDumpAppcompatCacheWorker","symbol_ids":["__imp_load_BaseDumpAppcompatCacheWorker"]}
+{"@id":"__imp_load_BasepInitAppCompatData","symbol_ids":["__imp_load_BasepInitAppCompatData"]}
 {"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray","symbol_ids":["api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray","ext_ms_mf_pal_l2_1_0_MFSVRGetDefaultSwapchainLength","ext_ms_win_msiltcfg_msi_l1_1_0_MsiSetInternalUI","ext_ms_win_winlogon_mincreds_l1_1_0_MinCredGetLogonType"]}

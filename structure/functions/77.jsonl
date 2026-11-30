@@ -1,9 +1,13 @@
 {"@id":"?FreeSidsInSidArray@ReservedForLocalUse@@YAXPEAPEAXKH@Z","symbol_ids":["?FreeSidsInSidArray@ReservedForLocalUse@@YAXPEAPEAXKH@Z"]}
+{"@id":"?UpdateLoaderAlternatePath@Globals@ARI@@SAJXZ","symbol_ids":["?UpdateLoaderAlternatePath@Globals@ARI@@SAJXZ"]}
+{"@id":"?VerifyApplicationUserModelId@Internal@ARI@@YAJPEBG@Z","symbol_ids":["?VerifyApplicationUserModelId@Internal@ARI@@YAJPEBG@Z"]}
+{"@id":"?WerpHeapFree@@YAHPEAU_WER_HEAP_MAIN_HEADER@@PEAX@Z","symbol_ids":["?WerpHeapFree@@YAHPEAU_WER_HEAP_MAIN_HEADER@@PEAX@Z","WerpHeapFree"]}
 {"@id":"AppXLookupPerMachineValue","symbol_ids":["AppXLookupPerMachineValue"]}
 {"@id":"AvCreateTaskIndex","symbol_ids":["AvCreateTaskIndex","CSCFindFirstFileForSidW","CreateEnlistment","CreateResourceManager","CreateTransaction","CreateTransactionManager","CryptCATOpen","DevObjCreateClassDeviceInfoList","DialogBoxIndirectParamA","DialogBoxParamA","DialogBoxParamW","GetTraceLoggerHandle","IcmpCreateFile","NsiConnectToServer","OpenTraceW","SetupDiCreateDevRegKeyW","SetupDiCreateDeviceInfoList","SetupDiCreateDeviceInfoListExW","SetupDiCreateDeviceInterfaceRegKeyW","SetupDiGetClassDevsA","SetupDiGetClassDevsExW","SetupDiGetClassDevsW","SetupDiOpenClassRegKey","SetupDiOpenClassRegKeyExA","SetupDiOpenClassRegKeyExW","SetupDiOpenDevRegKey","SetupDiOpenDeviceInterfaceRegKey","SetupOpenFileQueue","SetupOpenInfFileA","SetupOpenInfFileW","SetupOpenMasterInf","WSASocketA","WSASocketW","accept"]}
 {"@id":"DsWriteNgcKeyW","symbol_ids":["DsWriteNgcKeyW"]}
 {"@id":"GetAMSubtypeFromD3DFormat","symbol_ids":["GetAMSubtypeFromD3DFormat"]}
 {"@id":"GetCPInfoExW","symbol_ids":["GetCPInfoExW"]}
+{"@id":"GetExtensionProperty","symbol_ids":["GetExtensionProperty"]}
 {"@id":"GetSystemInfo","symbol_ids":["GetSystemInfo"]}
 {"@id":"GetSystemWindowsDirectoryW","symbol_ids":["GetSystemWindowsDirectoryW"]}
 {"@id":"IsWow64Process","symbol_ids":["IsWow64Process"]}

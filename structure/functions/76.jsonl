@@ -2,7 +2,7 @@
 {"@id":"BaseRegOpenClassKeyRoot","symbol_ids":["BaseRegOpenClassKeyRoot"]}
 {"@id":"CopyReparsePoint","symbol_ids":["CopyReparsePoint"]}
 {"@id":"CreateFiber","symbol_ids":["CreateFiber"]}
-{"@id":"CreateUri","symbol_ids":["CreateUri","GetMarkOfTheWeb","MFCreateDXSurfaceBuffer_Stub","MFCreateVideoMixer","MFCreateVideoPresenter","MFCreateVideoPresenter2","MQOpenQueue","MsgStringCreateStack","WSDCreateDeviceProxy","WSDCreateDiscoveryProvider2","WSDCreateDiscoveryPublisher2","WSDXMLGetValueFromAny"]}
+{"@id":"CreateUri","symbol_ids":["CreateUri","D3D12CreateDevice","GetMarkOfTheWeb","MFCreateDXSurfaceBuffer_Stub","MFCreateVideoMixer","MFCreateVideoPresenter","MFCreateVideoPresenter2","MQOpenQueue","MsgStringCreateStack","WSDCreateDeviceProxy","WSDCreateDiscoveryProvider2","WSDCreateDiscoveryPublisher2","WSDXMLGetValueFromAny"]}
 {"@id":"FreeCalendarEraMem","symbol_ids":["FreeCalendarEraMem"]}
 {"@id":"GetTickCount","symbol_ids":["GetTickCount"]}
 {"@id":"PSPropertyBag_ReadGUID","symbol_ids":["PSPropertyBag_ReadGUID","PropVariantToSystemTime"]}

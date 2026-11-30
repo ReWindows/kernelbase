@@ -14,5 +14,7 @@
 {"@id":"ReadDirectoryChangesW","symbol_ids":["ReadDirectoryChangesW"]}
 {"@id":"RegDeleteKeyValueW","symbol_ids":["RegDeleteKeyValueW"]}
 {"@id":"SHGlobalCounterGetValue","symbol_ids":["SHGlobalCounterGetValue"]}
+{"@id":"WerpSetFlags$fin$0","symbol_ids":["WerpSetFlags$fin$0"]}
 {"@id":"Win32Rename","symbol_ids":["Win32Rename"]}
 {"@id":"__imp_load_DsWriteNgcKeyWWorker","symbol_ids":["__imp_load_DsWriteNgcKeyWWorker"]}
+{"@id":"`WerpAddRuntimeDllToPEB'::`1'::fin$0","symbol_ids":["`WerpAddRuntimeDllToPEB'::`1'::fin$0"]}

@@ -1,7 +1,6 @@
 {"@id":"?Reset@ShStrA@@QEAAXXZ","symbol_ids":["?Reset@ShStrA@@QEAAXXZ"]}
 {"@id":"BasepCopyAlternateDataStreams","symbol_ids":["BasepCopyAlternateDataStreams"]}
 {"@id":"InitializeSecurityDescriptor","symbol_ids":["InitializeSecurityDescriptor"]}
-{"@id":"PathIsVolumeGUIDWorker","symbol_ids":["PathIsVolumeGUIDWorker"]}
 {"@id":"QueryInterruptTime","symbol_ids":["QueryInterruptTime"]}
 {"@id":"SetConsoleInputExeNameW$fin$0","symbol_ids":["SetConsoleInputExeNameW$fin$0"]}
 {"@id":"SetCurrentDirectoryW","symbol_ids":["SetCurrentDirectoryW"]}

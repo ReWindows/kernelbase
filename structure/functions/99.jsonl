@@ -6,6 +6,5 @@
 {"@id":"SwitchedCloseHandleRaiseUMException_Current","symbol_ids":["SwitchedCloseHandleRaiseUMException_Current"]}
 {"@id":"TlsSetValue","symbol_ids":["TlsSetValue"]}
 {"@id":"WaitCommEvent","symbol_ids":["WaitCommEvent"]}
-{"@id":"Wow64pNtOpenKeyInternal","symbol_ids":["Wow64pNtOpenKeyInternal"]}
 {"@id":"__imp_load_BaseReadAppCompatDataForProcessWorker","symbol_ids":["__imp_load_BaseReadAppCompatDataForProcessWorker"]}
 {"@id":"__imp_load_EfsClientEncryptFileEx","symbol_ids":["__imp_load_EfsClientEncryptFileEx"]}

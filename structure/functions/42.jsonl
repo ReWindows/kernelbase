@@ -1,5 +1,6 @@
 {"@id":"?GetEscapeStringSize@@YAHPEBGKPEAK@Z","symbol_ids":["?GetEscapeStringSize@@YAHPEBGKPEAK@Z","GetEscapeStringSize"]}
 {"@id":"?IsDrive@@YAHPEBG@Z","symbol_ids":["?IsDrive@@YAHPEBG@Z"]}
+{"@id":"?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z","symbol_ids":["?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"]}
 {"@id":"?ReportFailure_Win32Msg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K1PEAD@Z","symbol_ids":["?ReportFailure_Win32Msg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K1PEAD@Z"]}
 {"@id":"ConverStringWithHeapAlloc","symbol_ids":["ConverStringWithHeapAlloc"]}
 {"@id":"DuplicateToken","symbol_ids":["DuplicateToken"]}
@@ -11,11 +12,12 @@
 {"@id":"IsTIFileDescriptor","symbol_ids":["IsTIFileDescriptor"]}
 {"@id":"OpenPrivateNamespaceW","symbol_ids":["OpenPrivateNamespaceW"]}
 {"@id":"PathAppendA","symbol_ids":["PathAppendA"]}
+{"@id":"QueryAuxiliaryCounterFrequency","symbol_ids":["QueryAuxiliaryCounterFrequency"]}
 {"@id":"RegDeleteKeyValueA","symbol_ids":["RegDeleteKeyValueA"]}
 {"@id":"SHBindToFolderIDListParent","symbol_ids":["SHBindToFolderIDListParent"]}
 {"@id":"SetIsDeveloperModeEnabled","symbol_ids":["SetIsDeveloperModeEnabled"]}
 {"@id":"StrSpnW","symbol_ids":["StrSpnW"]}
 {"@id":"WTSIsServerContainer","symbol_ids":["WTSIsServerContainer"]}
 {"@id":"__imp_load_GetDateFormatWWorker","symbol_ids":["__imp_load_GetDateFormatWWorker"]}
-{"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob","symbol_ids":["api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob","api_ms_win_security_credentials_l2_1_0_CredParseUserNameWithType","api_ms_win_security_credentials_l2_1_0_CredpEncodeSecret"]}
+{"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob","symbol_ids":["api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob","api_ms_win_security_credentials_l2_1_0_CredParseUserNameWithType","api_ms_win_security_credentials_l2_1_0_CredpEncodeSecret","ext_ms_win_security_certpoleng_l1_1_0_IntPstGetCertificate","ext_ms_win_security_certpoleng_l1_1_0_IntPstGetNameIdentifierForCertificate","ext_ms_win_security_certpoleng_l1_1_0_IntPstGetTrustAnchors","ext_ms_win_security_certpoleng_l1_1_0_IntPstMapCertificateToProvider","ext_ms_win_security_certpoleng_l1_1_0_IntPstMapUserCredsToProvider","ext_ms_win_security_certpoleng_l1_1_0_IntPstValidate","ext_ms_win_security_certpoleng_l1_1_0_PstAcquirePrivateKey","ext_ms_win_security_certpoleng_l1_1_0_PstGetCertificateChain","ext_ms_win_security_certpoleng_l1_1_0_PstGetUserNameForCertificate"]}
 {"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference","symbol_ids":["ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference","ext_ms_win_uxtheme_themes_l1_1_1_GetImmersiveUserColorSetPreference"]}

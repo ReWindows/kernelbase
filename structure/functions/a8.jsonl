@@ -1,4 +1,5 @@
 {"@id":"?CopyToLocalTarget@ReservedForLocalUse@@YAJPEAPEAXKKPEAPEAEPEAEK@Z","symbol_ids":["?CopyToLocalTarget@ReservedForLocalUse@@YAJPEAPEAXKKPEAPEAEPEAEK@Z"]}
+{"@id":"?WerpHeapAlloc@@YAPEAXPEAU_WER_HEAP_MAIN_HEADER@@_K@Z","symbol_ids":["?WerpHeapAlloc@@YAPEAXPEAU_WER_HEAP_MAIN_HEADER@@_K@Z","WerpHeapAlloc"]}
 {"@id":"AddAuditAccessObjectAce","symbol_ids":["AddAuditAccessObjectAce"]}
 {"@id":"BasepCopyFileCallback","symbol_ids":["BasepCopyFileCallback"]}
 {"@id":"BasepCopyFileCancelEventCallback","symbol_ids":["BasepCopyFileCancelEventCallback"]}
@@ -14,6 +15,7 @@
 {"@id":"MakeCPHashNode","symbol_ids":["MakeCPHashNode"]}
 {"@id":"MsiLocateComponentW","symbol_ids":["MsiLocateComponentW"]}
 {"@id":"PerfpIsWildcardInstance","symbol_ids":["PerfpIsWildcardInstance"]}
+{"@id":"RefreshPackageInfo","symbol_ids":["RefreshPackageInfo"]}
 {"@id":"__imp_load_DsBindWithSpnExWWorker","symbol_ids":["__imp_load_DsBindWithSpnExWWorker"]}
 {"@id":"__imp_load_GetAppliedGPOListInternalAWorker","symbol_ids":["__imp_load_GetAppliedGPOListInternalAWorker"]}
 {"@id":"pSetupConcatenatePaths","symbol_ids":["pSetupConcatenatePaths"]}

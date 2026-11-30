@@ -6,7 +6,6 @@
 {"@id":"GetProcessorSystemCycleTime","symbol_ids":["GetProcessorSystemCycleTime"]}
 {"@id":"GetSecurityDescriptorSacl","symbol_ids":["GetSecurityDescriptorSacl"]}
 {"@id":"GetWCDecomposedMB","symbol_ids":["GetWCDecomposedMB"]}
-{"@id":"InitJapaneseEraStruct","symbol_ids":["InitJapaneseEraStruct"]}
 {"@id":"IsFileOwnedByTrustedInstaller","symbol_ids":["IsFileOwnedByTrustedInstaller"]}
 {"@id":"IsValidAcl","symbol_ids":["IsValidAcl"]}
 {"@id":"PerfStartProviderEx#1","symbol_ids":["PerfStartProviderEx"]}

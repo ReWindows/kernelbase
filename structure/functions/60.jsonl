@@ -1,5 +1,6 @@
+{"@id":"AddPackageToFamilyXref","symbol_ids":["AddPackageToFamilyXref"]}
 {"@id":"ConsoleAttachOrAllocate","symbol_ids":["ConsoleAttachOrAllocate"]}
-{"@id":"IsWerGetFlagsWorkerPresent","symbol_ids":["IsWerGetFlagsWorkerPresent","IsWerSetFlagsWorkerPresent"]}
+{"@id":"GetPackageFamilyNameFromProgId","symbol_ids":["GetPackageFamilyNameFromProgId"]}
 {"@id":"LookupAccountSidW","symbol_ids":["LookupAccountSidW"]}
 {"@id":"PerfDecrementULongCounterValue","symbol_ids":["PerfDecrementULongCounterValue"]}
 {"@id":"PrivilegeCheck","symbol_ids":["PrivilegeCheck"]}

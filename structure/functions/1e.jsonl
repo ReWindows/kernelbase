@@ -6,6 +6,8 @@
 {"@id":"GetSystemWow64DirectoryA","symbol_ids":["GetSystemWow64DirectoryA"]}
 {"@id":"IsEfsClientDecryptFilePresent","symbol_ids":["IsEfsClientDecryptFilePresent","IsEfsClientDuplicateEncryptionInfoPresent","IsEfsClientEncryptFileExPresent","IsEfsClientGetEncryptedFileVersionPresent","IsEfsClientQueryProtectorsPresent"]}
 {"@id":"IsNormalizedString","symbol_ids":["IsNormalizedString"]}
+{"@id":"LookupHandlerInStateRepository","symbol_ids":["LookupHandlerInStateRepository"]}
+{"@id":"LsaIAllowProtectedCredLogon","symbol_ids":["LsaIAllowProtectedCredLogon"]}
 {"@id":"OpenRegKey","symbol_ids":["OpenRegKey"]}
 {"@id":"PerfpGetBufferPointer","symbol_ids":["PerfpGetBufferPointer"]}
 {"@id":"ProcessIdToHandle","symbol_ids":["ProcessIdToHandle"]}
@@ -13,6 +15,5 @@
 {"@id":"ReadConsoleOutputCharacterW","symbol_ids":["ReadConsoleOutputCharacterW"]}
 {"@id":"ResetEvent","symbol_ids":["ResetEvent"]}
 {"@id":"ResolveDelayLoadedAPI","symbol_ids":["ResolveDelayLoadedAPI"]}
-{"@id":"__tailMerge_ext_ms_win_kernel32_datetime_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_kernel32_datetime_l1_1_0_dll"]}
-{"@id":"__tailMerge_ext_ms_win_ntuser_string_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_ntuser_string_l1_1_0_dll"]}
+{"@id":"WerUnregisterExcludedMemoryBlock","symbol_ids":["WerUnregisterExcludedMemoryBlock"]}
 {"@id":"_onexit","symbol_ids":["_onexit"]}

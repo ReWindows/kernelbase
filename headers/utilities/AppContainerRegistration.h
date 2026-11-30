@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 11 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 12 member(s).
 class AppContainerRegistration {
 public:
     // Category: Method | Source: PDB Internal
@@ -11,6 +11,9 @@ public:
     // Symbol: ?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z
     static long UnregisterSid(void * const);
 private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CheckPolicyChildAppContainer@AppContainerRegistration@@CAJPEAXPEAHPEAPEAU_SID@@@Z
+    static long CheckPolicyChildAppContainer(void *, int *, _SID * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEAX00KPEAKPEAPEAX@Z
     static long CreateAppContainerKeySecurityDescriptor(void *, void *, void *, unsigned long, unsigned long *, void * *);

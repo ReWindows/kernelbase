@@ -4,7 +4,6 @@
 {"@id":"FwStringBuild","symbol_ids":["FwStringBuild"]}
 {"@id":"GetComputerNameExA","symbol_ids":["GetComputerNameExA"]}
 {"@id":"GetSystemTimePreciseAsFileTime","symbol_ids":["GetSystemTimePreciseAsFileTime"]}
-{"@id":"InitalizeGeoIDExclusionList","symbol_ids":["InitalizeGeoIDExclusionList"]}
 {"@id":"IsAppxValidatePackagesPresent","symbol_ids":["IsAppxValidatePackagesPresent"]}
 {"@id":"MapKanaWidth","symbol_ids":["MapKanaWidth"]}
 {"@id":"SHRegCreateUSKeyW","symbol_ids":["SHRegCreateUSKeyW"]}

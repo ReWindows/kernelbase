@@ -5,9 +5,9 @@
 {"@id":"DirAddEntry","symbol_ids":["DirAddEntry","DirFindEntry","DirModifyDN","DirModifyEntry","DirNotifyUnRegister","DirOperationControl","DirRead","DirRemoveEntry","DirSearch"]}
 {"@id":"EnumResourceNamesInternal","symbol_ids":["EnumResourceNamesInternal"]}
 {"@id":"GetFileVersionInfoExW","symbol_ids":["GetFileVersionInfoExW"]}
+{"@id":"GetNormalizedExtensionCategory","symbol_ids":["GetNormalizedExtensionCategory"]}
 {"@id":"GetThreadPriorityBoost","symbol_ids":["GetThreadPriorityBoost"]}
 {"@id":"IsAppxCreateSharedLocalFolderPresent","symbol_ids":["IsAppxCreateSharedLocalFolderPresent"]}
-{"@id":"IsGetApplicationRecoveryCallbackWorkerPresent","symbol_ids":["IsGetApplicationRecoveryCallbackWorkerPresent","IsGetApplicationRestartSettingsWorkerPresent","IsWerRegisterFileWorkerPresent","IsWerRegisterMemoryBlockWorkerPresent","IsWerRegisterRuntimeExceptionModuleWorkerPresent","IsWerUnregisterFileWorkerPresent","IsWerUnregisterMemoryBlockWorkerPresent","IsWerUnregisterRuntimeExceptionModuleWorkerPresent","IsWerpNotifyLoadStringResourceWorkerPresent","IsWerpNotifyUseStringResourceWorkerPresent"]}
 {"@id":"LoadVersionResource16","symbol_ids":["LoadVersionResource16"]}
 {"@id":"LocalUnlock","symbol_ids":["LocalUnlock"]}
 {"@id":"MsiSetInternalUI","symbol_ids":["MsiSetInternalUI"]}

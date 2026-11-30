@@ -1,9 +1,8 @@
-{"@id":"?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z","symbol_ids":["?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z"]}
+{"@id":"?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z","symbol_ids":["?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z","ReservedForLocalUse::FormatProductId"]}
 {"@id":"?ReportFailure_Msg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z","symbol_ids":["?ReportFailure_Msg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"]}
 {"@id":"?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@PEAEIPEBU_FILETIME@@@Z","symbol_ids":["?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@PEAEIPEBU_FILETIME@@@Z","StateContainer::WriteSetting"]}
 {"@id":"AppXReleaseAppXContext","symbol_ids":["AppXReleaseAppXContext"]}
 {"@id":"CreateMutexExA","symbol_ids":["CreateMutexExA"]}
-{"@id":"DeleteRegValue","symbol_ids":["DeleteRegValue"]}
 {"@id":"GetPackageInfo","symbol_ids":["GetPackageInfo"]}
 {"@id":"GetSystemMetadataPath","symbol_ids":["GetSystemMetadataPath"]}
 {"@id":"InitSecurityAcls","symbol_ids":["InitSecurityAcls"]}

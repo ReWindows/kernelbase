@@ -9,6 +9,7 @@
 {"@id":"PathGetPathDisplayName","symbol_ids":["PathGetPathDisplayName"]}
 {"@id":"SHRegQueryInfoUSKeyA","symbol_ids":["SHRegQueryInfoUSKeyA"]}
 {"@id":"StmCoalesceChunks","symbol_ids":["StmCoalesceChunks"]}
+{"@id":"WerpGetDebugger","symbol_ids":["WerpGetDebugger"]}
 {"@id":"WideCharToMultiByte","symbol_ids":["WideCharToMultiByte"]}
 {"@id":"WriteConsoleOutputCharacterA","symbol_ids":["WriteConsoleOutputCharacterA"]}
 {"@id":"_time64","symbol_ids":["_time64"]}

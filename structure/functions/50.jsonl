@@ -1,4 +1,6 @@
 {"@id":"?FindFragmentA@@YAPEBDPEBDHH@Z","symbol_ids":["?FindFragmentA@@YAPEBDPEBDHH@Z"]}
+{"@id":"?Repair@ZuneMusicRepairer@@QEAAJXZ","symbol_ids":["?Repair@ZuneMusicRepairer@@QEAAJXZ"]}
+{"@id":"?cleanup@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAAXXZ","symbol_ids":["?cleanup@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAAXXZ"]}
 {"@id":"BasepCopyEncryptionIfNeeded$fin$0","symbol_ids":["BasepCopyEncryptionIfNeeded$fin$0"]}
 {"@id":"CharPrevW","symbol_ids":["CharPrevW"]}
 {"@id":"EnumCalendarInfoExEx","symbol_ids":["EnumCalendarInfoExEx"]}
@@ -11,4 +13,3 @@
 {"@id":"StrStrIA","symbol_ids":["StrStrIA"]}
 {"@id":"Wow64RevertWow64FsRedirection","symbol_ids":["Wow64RevertWow64FsRedirection"]}
 {"@id":"__imp_load_RsopLoggingEnabledInternalWorker","symbol_ids":["__imp_load_RsopLoggingEnabledInternalWorker"]}
-{"@id":"__imp_load_WerSetFlagsWorker","symbol_ids":["__imp_load_WerSetFlagsWorker"]}

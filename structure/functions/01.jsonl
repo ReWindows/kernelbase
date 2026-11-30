@@ -1,5 +1,6 @@
 {"@id":"?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z","symbol_ids":["?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z","StateAtom::ReadSetting"]}
 {"@id":"BasepBaseCopyStreamStartActivity","symbol_ids":["BasepBaseCopyStreamStartActivity"]}
+{"@id":"BasepGetNamedObjectDirectoryForToken","symbol_ids":["BasepGetNamedObjectDirectoryForToken"]}
 {"@id":"BasepIoCompletion","symbol_ids":["BasepIoCompletion"]}
 {"@id":"CStdStubBuffer_QueryInterface","symbol_ids":["CStdStubBuffer_QueryInterface","IUnknown_QueryInterface_Proxy"]}
 {"@id":"CloseAllProcessHandles","symbol_ids":["CloseAllProcessHandles"]}

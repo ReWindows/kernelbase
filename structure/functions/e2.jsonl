@@ -1,6 +1,8 @@
 {"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z","symbol_ids":["?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"]}
 {"@id":"?PackageFamilyNameFromFullName@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?PackageFamilyNameFromFullName@Internal@ARI@@YAJPEBGPEAIPEAG@Z","PackageFamilyNameFromFullName"]}
 {"@id":"BaseFiberStart","symbol_ids":["BaseFiberStart"]}
+{"@id":"BasepIsProcessLongPathAwareByPolicy","symbol_ids":["BasepIsProcessLongPathAwareByPolicy"]}
+{"@id":"BuildSecurityDescriptorA","symbol_ids":["BuildSecurityDescriptorA","BuildSecurityDescriptorW","CheckForHiberboot","ControlTraceW","GetAuditedPermissionsFromAclA","GetAuditedPermissionsFromAclW","GetEffectiveRightsFromAclA","GetEffectiveRightsFromAclW","GetExplicitEntriesFromAclW","GetInheritanceSourceW","GetNamedSecurityInfoW","GetSecurityInfo","InitiateShutdownW","SetEntriesInAclA","SetEntriesInAclW","SetNamedSecurityInfoA","SetNamedSecurityInfoW","SetSecurityInfo","TreeResetNamedSecurityInfoW","TreeSetNamedSecurityInfoW"]}
 {"@id":"CLOSE_LOCAL_HANDLE_INTERNAL","symbol_ids":["CLOSE_LOCAL_HANDLE_INTERNAL"]}
 {"@id":"ChrCmpA_inline","symbol_ids":["ChrCmpA_inline"]}
 {"@id":"CompareStringEx","symbol_ids":["CompareStringEx","SortCompareString"]}
@@ -18,4 +20,3 @@
 {"@id":"PathCchCanonicalize","symbol_ids":["PathCchCanonicalize"]}
 {"@id":"UrlGetPartW","symbol_ids":["UrlGetPartW"]}
 {"@id":"WebQueryHttpResponseHeaders","symbol_ids":["WebQueryHttpResponseHeaders"]}
-{"@id":"__imp_load_WerUnregisterRuntimeExceptionModuleWorker","symbol_ids":["__imp_load_WerUnregisterRuntimeExceptionModuleWorker"]}

@@ -10,4 +10,5 @@
 {"@id":"GetSystemTime","symbol_ids":["GetSystemTime"]}
 {"@id":"PathCchAppend","symbol_ids":["PathCchAppend"]}
 {"@id":"RegOpenUserClassesRoot","symbol_ids":["RegOpenUserClassesRoot"]}
+{"@id":"WerpUnregisterRuntimeExceptionModule","symbol_ids":["WerpUnregisterRuntimeExceptionModule"]}
 {"@id":"_cexit","symbol_ids":["_cexit"]}

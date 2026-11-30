@@ -1,7 +1,7 @@
+{"@id":"?AppendString@StringBuilder@Common@@QEAAJPEBG@Z","symbol_ids":["?AppendString@StringBuilder@Common@@QEAAJPEBG@Z","Common::StringBuilder::AppendString"]}
 {"@id":"?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","DefaultBreakServer"]}
 {"@id":"?FormatVersion@ReservedForLocalUse@@YA_NAEBUPACKAGE_VERSION@@IPEAIPEAG@Z","symbol_ids":["?FormatVersion@ReservedForLocalUse@@YA_NAEBUPACKAGE_VERSION@@IPEAIPEAG@Z"]}
 {"@id":"AddDllDirectory","symbol_ids":["AddDllDirectory"]}
-{"@id":"BaseRegFlushKeyInternal","symbol_ids":["BaseRegFlushKeyInternal"]}
 {"@id":"CharPrevA","symbol_ids":["CharPrevA"]}
 {"@id":"EnumResourceTypesInternal$filt$1","symbol_ids":["EnumResourceTypesInternal$filt$1"]}
 {"@id":"GetDynamicTimeZoneInformationRaw","symbol_ids":["GetDynamicTimeZoneInformationRaw"]}
@@ -9,5 +9,6 @@
 {"@id":"NdrMesProcEncodeDecode3","symbol_ids":["NdrMesProcEncodeDecode3"]}
 {"@id":"PackageNameAndPublisherIdFromFamilyName","symbol_ids":["PackageNameAndPublisherIdFromFamilyName"]}
 {"@id":"PropVariantGetFileTimeElem","symbol_ids":["PropVariantGetFileTimeElem","PropVariantToFileTime","VariantToFileTime"]}
+{"@id":"RtlAreLongPathsEnabled","symbol_ids":["RtlAreLongPathsEnabled"]}
 {"@id":"SHRegGetUSValueA","symbol_ids":["SHRegGetUSValueA"]}
 {"@id":"SetLocaleInfoW","symbol_ids":["SetLocaleInfoW"]}

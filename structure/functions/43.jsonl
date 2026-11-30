@@ -1,4 +1,6 @@
 {"@id":"?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z","symbol_ids":["?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z","StateAtom::Create"]}
+{"@id":"?PathCchCanonicalizeEx@@YAJPEAG_KPEBGW4PATHCCH_OPTIONS@@@Z","symbol_ids":["?PathCchCanonicalizeEx@@YAJPEAG_KPEBGW4PATHCCH_OPTIONS@@@Z","PathCchCanonicalizeEx"]}
+{"@id":"?WerpAddMetadataToPEB@@YAJPEAU_WER_METADATA@@@Z","symbol_ids":["?WerpAddMetadataToPEB@@YAJPEAU_WER_METADATA@@@Z"]}
 {"@id":"CreateFileMappingFromApp","symbol_ids":["CreateFileMappingFromApp"]}
 {"@id":"CreateStateSubcontainer","symbol_ids":["CreateStateSubcontainer"]}
 {"@id":"GetFileTime","symbol_ids":["GetFileTime"]}
@@ -12,5 +14,4 @@
 {"@id":"StrDupA","symbol_ids":["StrDupA"]}
 {"@id":"SwitchedRegCloseKeyNoRaiseUMException_WinBLUE","symbol_ids":["SwitchedRegCloseKeyNoRaiseUMException_WinBLUE"]}
 {"@id":"WaitForDebugEventWorker","symbol_ids":["WaitForDebugEventWorker"]}
-{"@id":"__tailMerge_ext_ms_win_mrmcorer_resmanager_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_mrmcorer_resmanager_l1_1_0_dll"]}
 {"@id":"lstrcmp","symbol_ids":["lstrcmp","lstrcmpA"]}

@@ -3,6 +3,7 @@
 {"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z","symbol_ids":["?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z","_PathUnExpandEnvStrings"]}
 {"@id":"AppPolicyGetMediaFoundationCodecLoading","symbol_ids":["AppPolicyGetMediaFoundationCodecLoading"]}
 {"@id":"BaseFindFirstDevice","symbol_ids":["BaseFindFirstDevice"]}
+{"@id":"BasepConvertBnoIsolationAttribute","symbol_ids":["BasepConvertBnoIsolationAttribute"]}
 {"@id":"DeleteStateAtomValue","symbol_ids":["DeleteStateAtomValue"]}
 {"@id":"GetEnvironmentStringsW","symbol_ids":["GetEnvironmentStringsW"]}
 {"@id":"GetLegacyComposition","symbol_ids":["GetLegacyComposition"]}

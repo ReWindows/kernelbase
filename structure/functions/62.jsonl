@@ -6,6 +6,7 @@
 {"@id":"GetStartupInfoW","symbol_ids":["GetStartupInfoW"]}
 {"@id":"InitExeName","symbol_ids":["InitExeName"]}
 {"@id":"IsWellKnownSid","symbol_ids":["IsWellKnownSid"]}
+{"@id":"LogRuntimePackageFamilyRegistryCorruptCannotRepair","symbol_ids":["LogRuntimePackageFamilyRegistryCorruptCannotRepair"]}
 {"@id":"LsFetchAppendToCurrentSubline","symbol_ids":["LsFetchAppendToCurrentSubline"]}
 {"@id":"MulDiv","symbol_ids":["MulDiv"]}
 {"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel","symbol_ids":["OpenGlobalizationUserSettingsKey_ForSingleUserModel"]}
@@ -14,4 +15,3 @@
 {"@id":"SetSecurityDescriptorGroup","symbol_ids":["SetSecurityDescriptorGroup"]}
 {"@id":"StateObjectListFind","symbol_ids":["StateObjectListFind"]}
 {"@id":"__imp_load_TermsrvGetPreSetValue","symbol_ids":["__imp_load_TermsrvGetPreSetValue"]}
-{"@id":"__imp_load_WerRegisterMemoryBlockWorker","symbol_ids":["__imp_load_WerRegisterMemoryBlockWorker"]}

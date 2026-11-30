@@ -1,11 +1,14 @@
 {"@id":"?EscapeSegments@@YAJPEAGKKPEAU_UrlParts@@PEAVShStrW@@@Z","symbol_ids":["?EscapeSegments@@YAJPEAGKKPEAU_UrlParts@@PEAVShStrW@@@Z"]}
 {"@id":"?Register@StateLock@@SAJPEAX@Z","symbol_ids":["?Register@StateLock@@SAJPEAX@Z"]}
 {"@id":"?SHUrlApplyScheme@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHUrlApplyScheme@@YAJPEBGPEAVShStrW@@K@Z"]}
+{"@id":"?_FindMemBlockByAddress@@YAJPEAXPEAPEAU_WER_GATHER@@1H@Z","symbol_ids":["?_FindMemBlockByAddress@@YAJPEAXPEAPEAU_WER_GATHER@@1H@Z","_FindMemBlockByAddress"]}
 {"@id":"BasepCreateLowBoxObjectDirectories","symbol_ids":["BasepCreateLowBoxObjectDirectories"]}
+{"@id":"GetProtocolAumid","symbol_ids":["GetProtocolAumid"]}
 {"@id":"GetStringFromArrayInPool","symbol_ids":["GetStringFromArrayInPool"]}
+{"@id":"IsProtocolNameValid","symbol_ids":["IsProtocolNameValid"]}
 {"@id":"OpenProcess","symbol_ids":["OpenProcess"]}
 {"@id":"QueryProtectedPolicy","symbol_ids":["QueryProtectedPolicy"]}
 {"@id":"RegGetKeySecurity","symbol_ids":["RegGetKeySecurity"]}
 {"@id":"ReleaseSemaphore","symbol_ids":["ReleaseSemaphore"]}
 {"@id":"UnmapViewOfFile","symbol_ids":["UnmapViewOfFile"]}
-{"@id":"__tailMerge_ext_ms_win_kernel32_file_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_kernel32_file_l1_1_0_dll"]}
+{"@id":"WerRegisterCustomMetadata","symbol_ids":["WerRegisterCustomMetadata"]}

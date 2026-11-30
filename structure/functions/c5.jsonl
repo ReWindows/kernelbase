@@ -1,14 +1,14 @@
 {"@id":"?Accept@URL_STRING@@QEAAXPEBG@Z","symbol_ids":["?Accept@URL_STRING@@QEAAXPEBG@Z"]}
 {"@id":"?ApplicationUserModelIdFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z","symbol_ids":["?ApplicationUserModelIdFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"]}
 {"@id":"?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z","symbol_ids":["?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"]}
-{"@id":"?PeekAndCloseDirectoryHandle@FindDataStack@@QEAAHPEAPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?PeekAndCloseDirectoryHandle@FindDataStack@@QEAAHPEAPEAU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"?UpdateStatusForUser@Internal@ARI@@YAJPEAXPEBGII@Z","symbol_ids":["?UpdateStatusForUser@Internal@ARI@@YAJPEAXPEBGII@Z","ARI::Internal::UpdateStatusForUser"]}
 {"@id":"?_SetStr@ShStrW@@AEAAJPEBGK@Z","symbol_ids":["?_SetStr@ShStrW@@AEAAJPEBGK@Z","ShStrW::_SetStr"]}
 {"@id":"AppCache_BrowserQuota_GetAppCacheUsage","symbol_ids":["AppCache_BrowserQuota_GetAppCacheUsage","DCompositionCreateCrossDeviceVisual"]}
 {"@id":"BasepTrackDataFileHandle","symbol_ids":["BasepTrackDataFileHandle"]}
 {"@id":"ClassesEnumTableInitFn","symbol_ids":["ClassesEnumTableInitFn"]}
 {"@id":"CompareStringOrdinal","symbol_ids":["CompareStringOrdinal"]}
 {"@id":"ConvertVariantTimeToFileTime","symbol_ids":["ConvertVariantTimeToFileTime"]}
-{"@id":"CoreUICallCreateEndpointHost","symbol_ids":["CoreUICallCreateEndpointHost"]}
+{"@id":"CoreUICallCreateEndpointHost","symbol_ids":["CoreUICallCreateEndpointHost","D3D12SerializeVersionedRootSignature"]}
 {"@id":"FindNextFileW$fin$0","symbol_ids":["FindNextFileW$fin$0"]}
 {"@id":"GetEnabledXStateFeatures","symbol_ids":["GetEnabledXStateFeatures"]}
 {"@id":"GetFullPath","symbol_ids":["GetFullPath"]}
@@ -22,4 +22,5 @@
 {"@id":"StmReserve","symbol_ids":["StmReserve"]}
 {"@id":"StrRChrA","symbol_ids":["StrRChrA"]}
 {"@id":"WSCSetApplicationCategory","symbol_ids":["WSCSetApplicationCategory"]}
+{"@id":"WerpRegisterMetadata$fin$0","symbol_ids":["WerpRegisterMetadata$fin$0"]}
 {"@id":"__imp_load_DsCrackNamesWWorker","symbol_ids":["__imp_load_DsCrackNamesWWorker"]}

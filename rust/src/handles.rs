@@ -14,6 +14,9 @@ pub struct ARI_DependencyMiniRepository { _opaque: [u8; 0] }
 pub struct ARI_DependencyMiniRepository__ALTERNATE_PATH { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ARI_DependencyMiniRepository__APPLICATION { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ARI_DependencyMiniRepository__DEPENDENCY_GRAPH { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -59,10 +62,10 @@ pub struct AppContainerRegistration { _opaque: [u8; 0] }
 pub struct AppIntegrityExtensions { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct AppXMiniRepository { _opaque: [u8; 0] }
+pub struct AppIntegrityExtensions_PackageValidationData { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct AutoPtrRtlHeap_struct__WIN32_FIND_DATAW { _opaque: [u8; 0] }
+pub struct AppXMiniRepository { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CTLocalAllocPolicy { _opaque: [u8; 0] }
@@ -74,7 +77,10 @@ pub struct Common { _opaque: [u8; 0] }
 pub struct CommonHelper { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Common_AutoNoImpersonateDuringScope { _opaque: [u8; 0] }
+pub struct Common_Array_class_Common__StringBuffer__class_Common__ContainerOperations_class_Common__StringBuffer__class_Common__StringBuffer___class_Common__NoKey__class_Common__ContainerOperations_class_Common__NoKey__class_Common__StringBuffer___class_Common__ArrayOperations_class_Common__StringBuffer__class_Common__NoKey { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoPtr_class_Common__StringBuffer__void____cdecl_Common__AutoPtrDeallocate_class_Common__StringBuffer______class_Common__StringBuffer { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__AutoPtrDeallocate_struct__SID______struct__SID { _opaque: [u8; 0] }
@@ -90,6 +96,9 @@ pub struct Common_BcryptLibrary { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_ByteBuffer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_ContainerOperations_class_Common__StringBuffer__class_Common__StringBuffer { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_CryptoProvider { _opaque: [u8; 0] }
@@ -203,10 +212,10 @@ pub struct StateFileTime { _opaque: [u8; 0] }
 pub struct StateLock { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct StateSpace { _opaque: [u8; 0] }
+pub struct StateManagerTelemetry { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct State_AutoPtrStateHeap_unsigned_short { _opaque: [u8; 0] }
+pub struct StateSpace { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct TrustLabelAceHelpers { _opaque: [u8; 0] }
@@ -222,4 +231,7 @@ pub struct WalkStructuredState { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct WalkStructuredState_Containers { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ZuneMusicRepairer { _opaque: [u8; 0] }
 

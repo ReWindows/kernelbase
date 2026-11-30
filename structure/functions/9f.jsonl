@@ -1,7 +1,7 @@
-{"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z","symbol_ids":["??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z","??$AutoPtrRtlHeapDeallocate@U_WIN32_FIND_DATAW@@@@YAXPEAU_WIN32_FIND_DATAW@@@Z","??$AutoPtrRtlHeapDeallocate@Utag_STATE_ENUM_ITEM@@@@YAXPEAUtag_STATE_ENUM_ITEM@@@Z"]}
-{"@id":"?GetNTDLLModuleHandle@details@wil@@YAPEAUHINSTANCE__@@XZ","symbol_ids":["?GetNTDLLModuleHandle@details@wil@@YAPEAUHINSTANCE__@@XZ"]}
+{"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z","symbol_ids":["??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z","??$AutoPtrRtlHeapDeallocate@Utag_STATE_ENUM_ITEM@@@@YAXPEAUtag_STATE_ENUM_ITEM@@@Z","?Free@ARI@@YAXPEAX@Z"]}
 {"@id":"ConsoleCallServerWithBuffers","symbol_ids":["ConsoleCallServerWithBuffers"]}
 {"@id":"FmsGetGdiLogicalFont","symbol_ids":["FmsGetGdiLogicalFont"]}
+{"@id":"GetExtensionProgIds","symbol_ids":["GetExtensionProgIds"]}
 {"@id":"GetOverlappedResult_Win7","symbol_ids":["GetOverlappedResult_Win7"]}
 {"@id":"GetStringTableEntry","symbol_ids":["GetStringTableEntry"]}
 {"@id":"HeapWalk","symbol_ids":["HeapWalk"]}

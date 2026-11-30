@@ -10,10 +10,8 @@
 {"@id":"PackageFamilyNameFromProductId","symbol_ids":["PackageFamilyNameFromProductId"]}
 {"@id":"PathCchAddExtension","symbol_ids":["PathCchAddExtension"]}
 {"@id":"PerfSetULongLongCounterValue","symbol_ids":["PerfSetULongLongCounterValue"]}
-{"@id":"RunningInSystem","symbol_ids":["RunningInSystem"]}
 {"@id":"SetFileSecurityW","symbol_ids":["SetFileSecurityW"]}
 {"@id":"SetSystemTimeAdjustment","symbol_ids":["SetSystemTimeAdjustment"]}
 {"@id":"StrToIntA","symbol_ids":["StrToIntA"]}
 {"@id":"UrlEscapeW","symbol_ids":["UrlEscapeW","UrlUnescapeW"]}
-{"@id":"__imp_load_WerpGetDebugger","symbol_ids":["__imp_load_WerpGetDebugger"]}
 {"@id":"wvnsprintfW","symbol_ids":["wvnsprintfW"]}

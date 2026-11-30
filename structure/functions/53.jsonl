@@ -1,4 +1,5 @@
 {"@id":"BasepCopyGetSMBCAChunkInfo","symbol_ids":["BasepCopyGetSMBCAChunkInfo"]}
+{"@id":"BasepIsKernelDebuggerPresent","symbol_ids":["BasepIsKernelDebuggerPresent"]}
 {"@id":"GetPortFromUrlScheme","symbol_ids":["GetPortFromUrlScheme"]}
 {"@id":"GetWCDecomposedSBErr","symbol_ids":["GetWCDecomposedSBErr"]}
 {"@id":"GlobalMemoryStatusEx","symbol_ids":["GlobalMemoryStatusEx"]}
@@ -12,3 +13,4 @@
 {"@id":"SignalStartWerSvc","symbol_ids":["SignalStartWerSvc"]}
 {"@id":"StgConvertPropertyToVariant","symbol_ids":["StgConvertPropertyToVariant"]}
 {"@id":"WSCInstallProviderAndChains64_32","symbol_ids":["WSCInstallProviderAndChains64_32"]}
+{"@id":"WerRegisterExcludedMemoryBlock","symbol_ids":["WerRegisterExcludedMemoryBlock"]}

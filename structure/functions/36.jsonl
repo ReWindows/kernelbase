@@ -1,6 +1,5 @@
 {"@id":"?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z","StateSpace::GetStructuredSystemAppDataPath"]}
-{"@id":"?Pop@FindDataStack@@QEAAXPEAPEAX0PEAPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?Pop@FindDataStack@@QEAAXPEAPEAX0PEAPEAU_WIN32_FIND_DATAW@@@Z"]}
-{"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z","symbol_ids":["?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"]}
+{"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z","symbol_ids":["?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z","wil::details::ReportFailure_GetLastErrorHr"]}
 {"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ","RtlStringCchPrintfW"]}
 {"@id":"AppContainerUnregisterSid","symbol_ids":["AppContainerUnregisterSid"]}
 {"@id":"AppPolicyGetWindowingModel","symbol_ids":["AppPolicyGetWindowingModel"]}

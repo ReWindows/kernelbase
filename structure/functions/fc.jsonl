@@ -7,10 +7,9 @@
 {"@id":"GetPublisherCacheFolder","symbol_ids":["GetPublisherCacheFolder"]}
 {"@id":"LeaveCriticalPolicySectionInternal","symbol_ids":["LeaveCriticalPolicySectionInternal"]}
 {"@id":"LocalBaseRegQueryValue","symbol_ids":["LocalBaseRegQueryValue"]}
-{"@id":"OpenJapaneseCalendarKey","symbol_ids":["OpenJapaneseCalendarKey"]}
 {"@id":"PeekNamedPipe$filt$0","symbol_ids":["PeekNamedPipe$filt$0"]}
 {"@id":"PsmCreateKey","symbol_ids":["PsmCreateKey"]}
 {"@id":"PssWalkMarkerGetPosition","symbol_ids":["PssWalkMarkerGetPosition","PssWalkMarkerTell"]}
 {"@id":"StrCSpnA","symbol_ids":["StrCSpnA"]}
 {"@id":"TrySubmitThreadpoolCallback","symbol_ids":["TrySubmitThreadpoolCallback"]}
-{"@id":"_TlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv"]}
+{"@id":"_TlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv","_TlgDefineProvider_annotation__Tlgg_hKernelBaseTraceLoggingProviderProv"]}

@@ -22,5 +22,6 @@
 {"@id":"SetProcessShutdownParameters","symbol_ids":["SetProcessShutdownParameters"]}
 {"@id":"StrCSpnIW","symbol_ids":["StrCSpnIW"]}
 {"@id":"WTSFreeMemory","symbol_ids":["WTSFreeMemory"]}
+{"@id":"__guard_ss_verify_sp","symbol_ids":["__guard_ss_verify_sp"]}
 {"@id":"__imp_load_AppxValidatePackages","symbol_ids":["__imp_load_AppxValidatePackages"]}
 {"@id":"__imp_load_TermsrvCreateRegEntry","symbol_ids":["__imp_load_TermsrvCreateRegEntry"]}

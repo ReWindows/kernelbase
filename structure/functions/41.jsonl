@@ -1,5 +1,6 @@
 {"@id":"?Create@?$StateEnumerator@VRegKeyItemFetcher@@@@SAJIPEAUtag_STATE_ENUM_ITEM@@PEAVRegKeyItemFetcher@@0PEAIPEA_NPEAPEAV1@@Z","symbol_ids":["?Create@?$StateEnumerator@VRegKeyItemFetcher@@@@SAJIPEAUtag_STATE_ENUM_ITEM@@PEAVRegKeyItemFetcher@@0PEAIPEA_NPEAPEAV1@@Z","?Create@?$StateEnumerator@VRegValueItemFetcher@@@@SAJIPEAUtag_STATE_ENUM_ITEM@@PEAVRegValueItemFetcher@@0PEAIPEA_NPEAPEAV1@@Z","StateEnumerator<RegKeyItemFetcher>::Create","StateEnumerator<RegValueItemFetcher>::Create"]}
 {"@id":"?OpenPackage@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z","symbol_ids":["?OpenPackage@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"]}
+{"@id":"?WerpCurrentPeb@@YAPEAU_PEB@@XZ","symbol_ids":["?WerpCurrentPeb@@YAPEAU_PEB@@XZ"]}
 {"@id":"BasepSetProcessBackground","symbol_ids":["BasepSetProcessBackground"]}
 {"@id":"CreatePrivateObjectSecurityEx","symbol_ids":["CreatePrivateObjectSecurityEx"]}
 {"@id":"CreateProcessInternalA$filt$1","symbol_ids":["CreateProcessInternalA$filt$1"]}
@@ -13,4 +14,4 @@
 {"@id":"ReadFileScatter","symbol_ids":["ReadFileScatter"]}
 {"@id":"SetProcessPriorityBoost","symbol_ids":["SetProcessPriorityBoost"]}
 {"@id":"StrRStrIA","symbol_ids":["StrRStrIA"]}
-{"@id":"__tailMerge_ext_ms_win_shell32_shellcom_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_shell32_shellcom_l1_1_0_dll"]}
+{"@id":"`_FindFileByPath'::`1'::filt$0","symbol_ids":["`_FindFileByPath'::`1'::filt$0"]}

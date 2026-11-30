@@ -1,6 +1,5 @@
-{"@id":"??1DirectoryTreeWalker@Common@@QEAA@XZ","symbol_ids":["??1DirectoryTreeWalker@Common@@QEAA@XZ"]}
 {"@id":"?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z","symbol_ids":["?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z","StateSpace::CreateSystemAppDataRoamingSubkey"]}
-{"@id":"?ParseVersion@ReservedForLocalUse@@YAJPEBGPEAUPACKAGE_VERSION@@@Z","symbol_ids":["?ParseVersion@ReservedForLocalUse@@YAJPEBGPEAUPACKAGE_VERSION@@@Z"]}
+{"@id":"?PathAllocCanonicalize@@YAJPEBGW4PATHCCH_OPTIONS@@PEAPEAG@Z","symbol_ids":["?PathAllocCanonicalize@@YAJPEBGW4PATHCCH_OPTIONS@@PEAPEAG@Z","PathAllocCanonicalize"]}
 {"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z","symbol_ids":["?StringCchLengthW@@YAJPEBG_KPEA_K@Z","StringCchLengthW"]}
 {"@id":"?WininetCopyUrlForParse@@YAJPEAVShStrW@@PEBG@Z","symbol_ids":["?WininetCopyUrlForParse@@YAJPEAVShStrW@@PEBG@Z","WininetCopyUrlForParse"]}
 {"@id":"BasepSetThreadPriorities","symbol_ids":["BasepSetThreadPriorities"]}

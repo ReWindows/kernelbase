@@ -5,6 +5,7 @@
 {"@id":"InitOnceComplete","symbol_ids":["InitOnceComplete"]}
 {"@id":"IsValidGroupingString","symbol_ids":["IsValidGroupingString"]}
 {"@id":"PathGetDriveNumberW","symbol_ids":["PathGetDriveNumberW"]}
+{"@id":"PredictStorageHealth","symbol_ids":["PredictStorageHealth"]}
 {"@id":"ProcessVirtualMemory","symbol_ids":["ProcessVirtualMemory"]}
 {"@id":"QueueUserWorkItem","symbol_ids":["QueueUserWorkItem"]}
 {"@id":"RegUnLoadKeyA","symbol_ids":["RegUnLoadKeyA"]}

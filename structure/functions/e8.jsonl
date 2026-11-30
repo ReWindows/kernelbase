@@ -1,4 +1,3 @@
-{"@id":"??1AutoNoImpersonateDuringScope@Common@@QEAA@XZ","symbol_ids":["??1AutoNoImpersonateDuringScope@Common@@QEAA@XZ"]}
 {"@id":"AllocateUserPhysicalPagesNuma","symbol_ids":["AllocateUserPhysicalPagesNuma"]}
 {"@id":"BasePrepareReasonContext","symbol_ids":["BasePrepareReasonContext"]}
 {"@id":"BasepCopyEncryptionIfNeeded","symbol_ids":["BasepCopyEncryptionIfNeeded"]}
@@ -10,9 +9,8 @@
 {"@id":"GetSystemDefaultLocaleName","symbol_ids":["GetSystemDefaultLocaleName"]}
 {"@id":"IdnToAscii","symbol_ids":["IdnToAscii"]}
 {"@id":"LocalUnlock$filt$0","symbol_ids":["LocalUnlock$filt$0"]}
+{"@id":"LogRuntimeCreatePackageFamilyRegistryError","symbol_ids":["LogRuntimeCreatePackageFamilyRegistryError"]}
 {"@id":"PSPropertyBag_ReadStr","symbol_ids":["PSPropertyBag_ReadStr","SHPropertyBag_ReadStr"]}
 {"@id":"PathCchStripPrefix","symbol_ids":["PathCchStripPrefix"]}
 {"@id":"RefreshPolicyInternal","symbol_ids":["RefreshPolicyInternal"]}
 {"@id":"RtlAnsiStringToUnicodeString","symbol_ids":["RtlAnsiStringToUnicodeString"]}
-{"@id":"StringCchCatW","symbol_ids":["StringCchCatW"]}
-{"@id":"__imp_load_GetApplicationRecoveryCallbackWorker","symbol_ids":["__imp_load_GetApplicationRecoveryCallbackWorker"]}

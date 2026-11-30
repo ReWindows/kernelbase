@@ -1,6 +1,7 @@
 {"@id":"?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","StateSpace::Create"]}
-{"@id":"?EscapePath@@YAJPEAU_UrlParts@@K0PEAVShStrW@@@Z","symbol_ids":["?EscapePath@@YAJPEAU_UrlParts@@K0PEAVShStrW@@@Z","EscapePath"]}
+{"@id":"?EscapePath@@YAJPEAU_UrlParts@@K0PEAVShStrW@@@Z","symbol_ids":["?EscapePath@@YAJPEAU_UrlParts@@K0PEAVShStrW@@@Z"]}
 {"@id":"?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z","symbol_ids":["?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z"]}
+{"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ","symbol_ids":["?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"]}
 {"@id":"ClassKeyCountSubKeys","symbol_ids":["ClassKeyCountSubKeys"]}
 {"@id":"GetEightBitStringToUnicodeStringRoutine","symbol_ids":["GetEightBitStringToUnicodeStringRoutine"]}
 {"@id":"InstantiateComponentFromPackage","symbol_ids":["InstantiateComponentFromPackage"]}
@@ -13,5 +14,5 @@
 {"@id":"__imp_load_DsFreePasswordCredentialsWorker","symbol_ids":["__imp_load_DsFreePasswordCredentialsWorker"]}
 {"@id":"__imp_load_RemoteRegQueryInfoKeyWrapper","symbol_ids":["__imp_load_RemoteRegQueryInfoKeyWrapper"]}
 {"@id":"__imp_load_ResourceManagerQueueIsResourceReference","symbol_ids":["__imp_load_ResourceManagerQueueIsResourceReference"]}
-{"@id":"__tailMerge_ext_ms_win_advapi32_ntmarta_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_advapi32_ntmarta_l1_1_0_dll"]}
+{"@id":"`WerpValidatePebHeader'::`1'::filt$0","symbol_ids":["`WerpValidatePebHeader'::`1'::filt$0"]}
 {"@id":"atexit","symbol_ids":["atexit"]}

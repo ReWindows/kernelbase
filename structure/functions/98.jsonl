@@ -11,4 +11,5 @@
 {"@id":"StrCmpNW","symbol_ids":["StrCmpNW"]}
 {"@id":"VersionValue","symbol_ids":["VersionValue"]}
 {"@id":"WaitForDebugEventEx","symbol_ids":["WaitForDebugEventEx"]}
+{"@id":"WerpLaunchAeDebug","symbol_ids":["WerpLaunchAeDebug"]}
 {"@id":"__imp_load_GetTimeFormatAWorker","symbol_ids":["__imp_load_GetTimeFormatAWorker"]}

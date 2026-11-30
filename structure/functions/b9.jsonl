@@ -1,4 +1,3 @@
-{"@id":"??$AutoPtrDeallocate@VAppXMiniRepository@@@Common@@YAXPEAVAppXMiniRepository@@@Z","symbol_ids":["??$AutoPtrDeallocate@VAppXMiniRepository@@@Common@@YAXPEAVAppXMiniRepository@@@Z"]}
 {"@id":"?PathCchFindExtensionA@@YAJPEBD_KPEAPEBD@Z","symbol_ids":["?PathCchFindExtensionA@@YAJPEBD_KPEAPEBD@Z"]}
 {"@id":"?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAI@Z","symbol_ids":["?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAI@Z","ARI::DependencyMiniRepository::_DEPENDENCY_GRAPH::SizeAsPackageInfo"]}
 {"@id":"AltGetSystemDefaultUILanguage","symbol_ids":["AltGetSystemDefaultUILanguage"]}
@@ -17,4 +16,5 @@
 {"@id":"TransactNamedPipe$filt$0","symbol_ids":["TransactNamedPipe$filt$0"]}
 {"@id":"WebQueryHttpRequestOption","symbol_ids":["WebQueryHttpRequestOption","WebQueryProtocolOption","WebReceiveHttpResponseEntity","WebReceiveProtocolData"]}
 {"@id":"__imp_load_CheckAppXPackageBreakaway","symbol_ids":["__imp_load_CheckAppXPackageBreakaway"]}
-{"@id":"__tailMerge_ext_ms_win_kernel32_quirks_l1_1_1_dll","symbol_ids":["__tailMerge_ext_ms_win_kernel32_quirks_l1_1_1_dll"]}
+{"@id":"`_FindMetadataByKey'::`1'::fin$0","symbol_ids":["`_FindMetadataByKey'::`1'::fin$0"]}
+{"@id":"ext_ms_win_ntuser_synch_l1_1_0_MsgWaitForMultipleObjects","symbol_ids":["ext_ms_win_ntuser_synch_l1_1_0_MsgWaitForMultipleObjects","ext_ms_win_ntuser_synch_l1_1_0_MsgWaitForMultipleObjectsEx"]}

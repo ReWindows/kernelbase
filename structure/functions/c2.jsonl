@@ -12,5 +12,6 @@
 {"@id":"WdiGetParameterByName","symbol_ids":["WdiGetParameterByName"]}
 {"@id":"WerComGetAdminStores","symbol_ids":["WerComGetAdminStores","WerComGetUserStores"]}
 {"@id":"WerSetFlags","symbol_ids":["WerSetFlags"]}
+{"@id":"WerpUnregisterRuntimeExceptionModule$fin$0","symbol_ids":["WerpUnregisterRuntimeExceptionModule$fin$0"]}
 {"@id":"__imp_load_RefreshPolicyExInternalWorker","symbol_ids":["__imp_load_RefreshPolicyExInternalWorker"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

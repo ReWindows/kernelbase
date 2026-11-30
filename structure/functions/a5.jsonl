@@ -4,6 +4,7 @@
 {"@id":"CtrlRoutine$fin$0","symbol_ids":["CtrlRoutine$fin$0"]}
 {"@id":"EnterSynchronizationBarrier","symbol_ids":["EnterSynchronizationBarrier"]}
 {"@id":"FindStringOrdinal","symbol_ids":["FindStringOrdinal"]}
+{"@id":"GetExtensionApplicationUserModelId","symbol_ids":["GetExtensionApplicationUserModelId"]}
 {"@id":"GetHashNodeIfNamedLocaleExists","symbol_ids":["GetHashNodeIfNamedLocaleExists"]}
 {"@id":"GetRoamingLastObservedChangeTime","symbol_ids":["GetRoamingLastObservedChangeTime"]}
 {"@id":"GetTempPathW","symbol_ids":["GetTempPathW"]}

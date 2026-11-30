@@ -13,3 +13,4 @@
 {"@id":"ReplaceFileW","symbol_ids":["ReplaceFileW"]}
 {"@id":"WSCInstallProvider","symbol_ids":["WSCInstallProvider","WSCInstallProvider64_32"]}
 {"@id":"WTSConnectSessionA","symbol_ids":["WTSConnectSessionA","WTSConnectSessionW","WTSDisconnectSession","WTSQueryUserConfigA","WTSQueryUserConfigW","WTSRegisterSessionNotificationEx","WTSSetUserConfigA","WTSSetUserConfigW","WTSShutdownSystem","WTSStartRemoteControlSessionA","WTSStartRemoteControlSessionW","WTSTerminateProcess","WTSUnRegisterSessionNotificationEx","WTSVirtualChannelClose","WTSVirtualChannelOpen","WTSVirtualChannelOpenEx","WTSVirtualChannelPurgeInput","WTSVirtualChannelPurgeOutput","WTSVirtualChannelQuery","WTSVirtualChannelRead","WTSVirtualChannelWrite","WTSWaitSystemEvent"]}
+{"@id":"`WerpRegisterMemoryBlockInternal'::`1'::fin$0","symbol_ids":["`WerpRegisterMemoryBlockInternal'::`1'::fin$0"]}

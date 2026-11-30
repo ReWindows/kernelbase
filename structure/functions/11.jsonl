@@ -5,6 +5,7 @@
 {"@id":"AppXGetApplicationData","symbol_ids":["AppXGetApplicationData"]}
 {"@id":"CreateFileDowngrade_Win7","symbol_ids":["CreateFileDowngrade_Win7"]}
 {"@id":"DbgPrintf","symbol_ids":["DbgPrintf"]}
+{"@id":"DeriveCapabilitySidsFromName","symbol_ids":["DeriveCapabilitySidsFromName"]}
 {"@id":"EnumStateSetLimits","symbol_ids":["EnumStateSetLimits"]}
 {"@id":"GetStagedPackageOrigin","symbol_ids":["GetStagedPackageOrigin"]}
 {"@id":"GlobalFree","symbol_ids":["GlobalFree"]}
@@ -13,4 +14,3 @@
 {"@id":"MapViewOfFileEx","symbol_ids":["MapViewOfFileEx"]}
 {"@id":"SHGetDriveMedia","symbol_ids":["SHGetDriveMedia"]}
 {"@id":"__imp_load_RefreshPolicyInternalWorker","symbol_ids":["__imp_load_RefreshPolicyInternalWorker"]}
-{"@id":"__tailMerge_ext_ms_win_security_capauthz_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_security_capauthz_l1_1_0_dll"]}

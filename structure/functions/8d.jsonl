@@ -7,5 +7,7 @@
 {"@id":"GetFirstAndLastEntryValues","symbol_ids":["GetFirstAndLastEntryValues"]}
 {"@id":"GetPackageFamilyName","symbol_ids":["GetPackageFamilyName"]}
 {"@id":"StmAlignSize","symbol_ids":["StmAlignSize"]}
+{"@id":"WerpRegisterRuntimeExceptionModule","symbol_ids":["WerpRegisterRuntimeExceptionModule"]}
 {"@id":"__imp_load_TermsrvDeleteValue","symbol_ids":["__imp_load_TermsrvDeleteValue"]}
 {"@id":"lstrcmpW","symbol_ids":["lstrcmpW"]}
+{"@id":"wil_details_FeaturePropertyCache_ReportUsageToService","symbol_ids":["wil_details_FeaturePropertyCache_ReportUsageToService"]}

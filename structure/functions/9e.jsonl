@@ -13,3 +13,4 @@
 {"@id":"SetConsoleCP","symbol_ids":["SetConsoleCP"]}
 {"@id":"VirtualProtect","symbol_ids":["VirtualProtect"]}
 {"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0","symbol_ids":["`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"]}
+{"@id":"wil_details_SetPropertyCacheUsageCallback","symbol_ids":["wil_details_SetPropertyCacheUsageCallback"]}

@@ -7,7 +7,6 @@
 {"@id":"GetWsChangesEx","symbol_ids":["GetWsChangesEx","K32GetWsChangesEx"]}
 {"@id":"InitOnceExecuteOnce","symbol_ids":["InitOnceExecuteOnce"]}
 {"@id":"IsDeveloperModeEnabled","symbol_ids":["IsDeveloperModeEnabled"]}
-{"@id":"KeySemanticsRemovePrefix","symbol_ids":["KeySemanticsRemovePrefix"]}
 {"@id":"SHUnicodeToAnsi","symbol_ids":["SHUnicodeToAnsi"]}
 {"@id":"__imp_load_BaseRegSetKeySecurity","symbol_ids":["__imp_load_BaseRegSetKeySecurity"]}
 {"@id":"__imp_load_GenerateGPNotificationInternalWorker","symbol_ids":["__imp_load_GenerateGPNotificationInternalWorker"]}

@@ -1,11 +1,13 @@
-{"@id":"?FeedPath@URL@@QEAAXPEAVURL_STRING@@H@Z","symbol_ids":["?FeedPath@URL@@QEAAXPEAVURL_STRING@@H@Z"]}
+{"@id":"?FeedPath@URL@@QEAAXPEAVURL_STRING@@H@Z","symbol_ids":["?FeedPath@URL@@QEAAXPEAVURL_STRING@@H@Z","URL::FeedPath"]}
 {"@id":"?IsAsciiCharW@@YAHG@Z","symbol_ids":["?IsAsciiCharW@@YAHG@Z"]}
+{"@id":"BasepGetEdpFileCopyAction$fin$0","symbol_ids":["BasepGetEdpFileCopyAction$fin$0"]}
 {"@id":"Beep","symbol_ids":["Beep"]}
 {"@id":"CopyFileW","symbol_ids":["CopyFileW"]}
 {"@id":"GetAppContainerAce","symbol_ids":["GetAppContainerAce"]}
 {"@id":"GetCPHashNode","symbol_ids":["GetCPHashNode"]}
 {"@id":"GetCharExpansion","symbol_ids":["GetCharExpansion"]}
 {"@id":"GetModuleBaseNameA","symbol_ids":["GetModuleBaseNameA","K32GetModuleBaseNameA"]}
+{"@id":"GetProtocolProperty","symbol_ids":["GetProtocolProperty"]}
 {"@id":"HeapQueryInformation","symbol_ids":["HeapQueryInformation"]}
 {"@id":"IsQuirkGetData2WorkerPresent","symbol_ids":["IsQuirkGetData2WorkerPresent","IsQuirkGetDataWorkerPresent","IsQuirkIsEnabled2WorkerPresent","IsQuirkIsEnabled3WorkerPresent","IsQuirkIsEnabledForPackage2WorkerPresent","IsQuirkIsEnabledForPackageWorkerPresent","IsQuirkIsEnabledForProcessWorkerPresent","IsQuirkIsEnabledWorkerPresent"]}
 {"@id":"MakeConstructedLocaleFromHashNode","symbol_ids":["MakeConstructedLocaleFromHashNode"]}

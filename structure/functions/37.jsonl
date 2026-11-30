@@ -8,3 +8,4 @@
 {"@id":"GetFileAttributesExA","symbol_ids":["GetFileAttributesExA"]}
 {"@id":"PcwCollectData","symbol_ids":["PcwCollectData"]}
 {"@id":"VirtualProtectFromApp","symbol_ids":["VirtualProtectFromApp"]}
+{"@id":"WerpRegisterFile$fin$0","symbol_ids":["WerpRegisterFile$fin$0"]}

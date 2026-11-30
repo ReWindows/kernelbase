@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 6 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 7 member(s).
 class Logging {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogApiSetError@Logging@@SAJPEBGJ@Z
+    static long LogApiSetError(unsigned short const *, long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogReadSettingError@Logging@@SAJJ@Z
     static long LogReadSettingError(long);

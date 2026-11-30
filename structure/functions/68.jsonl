@@ -11,3 +11,4 @@
 {"@id":"SetEndOfFile","symbol_ids":["SetEndOfFile"]}
 {"@id":"__imp_load_EfsClientDecryptFile","symbol_ids":["__imp_load_EfsClientDecryptFile"]}
 {"@id":"_wcsicmp","symbol_ids":["_wcsicmp"]}
+{"@id":"`WerpHeapFree'::`1'::fin$0","symbol_ids":["`WerpHeapFree'::`1'::fin$0"]}

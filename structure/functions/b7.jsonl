@@ -4,6 +4,7 @@
 {"@id":"BaseRegGetClassKeyValueState","symbol_ids":["BaseRegGetClassKeyValueState"]}
 {"@id":"CheckEnumFlags","symbol_ids":["CheckEnumFlags"]}
 {"@id":"CreateProcessW","symbol_ids":["CreateProcessW"]}
+{"@id":"GetExtensionProperty2","symbol_ids":["GetExtensionProperty2"]}
 {"@id":"NlsCompareInvariantNoCase","symbol_ids":["NlsCompareInvariantNoCase"]}
 {"@id":"QueryFullProcessImageNameW","symbol_ids":["QueryFullProcessImageNameW"]}
 {"@id":"SetSystemTime","symbol_ids":["SetSystemTime"]}

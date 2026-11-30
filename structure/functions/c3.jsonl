@@ -1,7 +1,6 @@
 {"@id":"ConvertDecimalToWord","symbol_ids":["ConvertDecimalToWord"]}
 {"@id":"EnumResourceNamesExA","symbol_ids":["EnumResourceNamesExA"]}
 {"@id":"GetSystemWindowsDirectoryA","symbol_ids":["GetSystemWindowsDirectoryA"]}
-{"@id":"GetTempPath2W","symbol_ids":["GetTempPath2W"]}
 {"@id":"PerfQueryInstance","symbol_ids":["PerfQueryInstance"]}
 {"@id":"RegLoadAppKeyA","symbol_ids":["RegLoadAppKeyA"]}
 {"@id":"SetEvent","symbol_ids":["SetEvent"]}
@@ -9,4 +8,5 @@
 {"@id":"VE_GetTileInfoByAppRefFastMarshal","symbol_ids":["VE_GetTileInfoByAppRefFastMarshal"]}
 {"@id":"VerLanguageNameA","symbol_ids":["VerLanguageNameA"]}
 {"@id":"WTSGetServiceSessionId","symbol_ids":["WTSGetServiceSessionId"]}
+{"@id":"WerpRegisterFile","symbol_ids":["WerpRegisterFile"]}
 {"@id":"__imp_load_BasepFreeAppCompatData","symbol_ids":["__imp_load_BasepFreeAppCompatData"]}

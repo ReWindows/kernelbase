@@ -1,5 +1,4 @@
 {"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z","symbol_ids":["?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"]}
-{"@id":"?ParseVersionField@ReservedForLocalUse@@YAJGPEBGPEAGPEAI@Z","symbol_ids":["?ParseVersionField@ReservedForLocalUse@@YAJGPEBGPEAGPEAI@Z"]}
 {"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z","symbol_ids":["?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z","StringCchVPrintfW"]}
 {"@id":"BaseDllFormatMessage","symbol_ids":["BaseDllFormatMessage"]}
 {"@id":"CheckMemoryGates","symbol_ids":["CheckMemoryGates","PartitionAccessCheck"]}

@@ -11,7 +11,6 @@
 {"@id":"PsmCreateKeyWithDynamicId","symbol_ids":["PsmCreateKeyWithDynamicId"]}
 {"@id":"QueryProcessAffinityUpdateMode","symbol_ids":["QueryProcessAffinityUpdateMode"]}
 {"@id":"RpcStringFreeA","symbol_ids":["RpcStringFreeA","RpcStringFreeW"]}
-{"@id":"SpmpEventWrite","symbol_ids":["SpmpEventWrite","sqlite3_db_config","sqlite3_vtab_config"]}
 {"@id":"TransactNamedPipe$filt$1","symbol_ids":["TransactNamedPipe$filt$1"]}
 {"@id":"UnicodeOrASCIIFromUnicode","symbol_ids":["UnicodeOrASCIIFromUnicode"]}
 {"@id":"WSCEnumProtocols","symbol_ids":["WSCEnumProtocols","WSCEnumProtocols32"]}

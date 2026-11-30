@@ -1,3 +1,4 @@
+{"@id":"??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z","symbol_ids":["??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z","Common::AutoPtr<Common::StringBuffer,&Common::AutoPtrDeallocate<Common::StringBuffer> >::operator="]}
 {"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","symbol_ids":["?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z"]}
 {"@id":"AdjustTokenGroups","symbol_ids":["AdjustTokenGroups"]}
 {"@id":"CreateFileInternal","symbol_ids":["CreateFileInternal"]}
@@ -15,3 +16,4 @@
 {"@id":"WSAAccept","symbol_ids":["WSAAccept"]}
 {"@id":"__imp_load_RemoteRegQueryValueWrapper","symbol_ids":["__imp_load_RemoteRegQueryValueWrapper"]}
 {"@id":"__imp_load_TermsrvRestoreKey","symbol_ids":["__imp_load_TermsrvRestoreKey"]}
+{"@id":"`WerpAddMetadataToPEB'::`1'::fin$0","symbol_ids":["`WerpAddMetadataToPEB'::`1'::fin$0"]}

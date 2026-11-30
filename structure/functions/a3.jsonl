@@ -1,6 +1,6 @@
 {"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z","symbol_ids":["?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"]}
 {"@id":"?Reset@ShStrW@@QEAAXXZ","symbol_ids":["?Reset@ShStrW@@QEAAXXZ"]}
-{"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z","symbol_ids":["?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z","AppContainerRegistration::VerifyChildParentAppContainerRelationship"]}
+{"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z","symbol_ids":["?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z"]}
 {"@id":"AddAuditAccessAceEx","symbol_ids":["AddAuditAccessAceEx"]}
 {"@id":"CStdStubBuffer_DebugServerQueryInterface","symbol_ids":["CStdStubBuffer_DebugServerQueryInterface"]}
 {"@id":"CharPrevExA","symbol_ids":["CharPrevExA"]}
@@ -14,3 +14,4 @@
 {"@id":"UpdatePackageStatusForUser","symbol_ids":["UpdatePackageStatusForUser"]}
 {"@id":"VarBstrFromBool","symbol_ids":["VarBstrFromBool","VarBstrFromCy","VarBstrFromDate","VarBstrFromI2","VarBstrFromI4","VarBstrFromR4","VarBstrFromR8","VarBstrFromUI1","VarBstrFromUI2","VarBstrFromUI4"]}
 {"@id":"WilInitialize","symbol_ids":["WilInitialize"]}
+{"@id":"`WerpAcquirePebLock'::`1'::filt$0","symbol_ids":["`WerpAcquirePebLock'::`1'::filt$0"]}

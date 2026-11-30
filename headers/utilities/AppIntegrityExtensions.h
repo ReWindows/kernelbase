@@ -4,6 +4,8 @@
 // Reconstructed from kernelbase.dll by Windissect. 5 member(s).
 class AppIntegrityExtensions {
 public:
+    class PackageValidationData;
+public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z
     static long AppxIntegrityCheck(_APPX_PROCESS_CONTEXT *);
@@ -12,8 +14,8 @@ public:
     static long PerformPathConsistencyChecks(unsigned short const *, unsigned short const *, unsigned short const *, bool *);
 private:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z
-    static long GenerateListOfPackagesToValidate(_APPX_PROCESS_CONTEXT *, bool, unsigned short const *, void *, _SINGLE_LIST_ENTRY * *, unsigned int *);
+    // Symbol: ?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z
+    static long GenerateListOfPackagesToValidate(_APPX_PROCESS_CONTEXT *, bool, unsigned short const *, void *, _SINGLE_LIST_ENTRY * *, unsigned int *, ZuneMusicRepairer * *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetWindowsAppsLocation@AppIntegrityExtensions@@CAJPEAPEAG@Z
     static long GetWindowsAppsLocation(unsigned short * *);

@@ -1,6 +1,4 @@
-{"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z","symbol_ids":["?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z","ReservedForLocalUse::GetDynamicApplicationContentUriRules"]}
-{"@id":"?NtCloseHandleHelper@Common@@YAXPEAX@Z","symbol_ids":["?NtCloseHandleHelper@Common@@YAXPEAX@Z"]}
-{"@id":"BaseRegQueryValueInternal","symbol_ids":["BaseRegQueryValueInternal"]}
+{"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z","symbol_ids":["?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"]}
 {"@id":"GetModuleInformation","symbol_ids":["GetModuleInformation","K32GetModuleInformation"]}
 {"@id":"GetNumberFormatEx","symbol_ids":["GetNumberFormatEx"]}
 {"@id":"GetRegionName","symbol_ids":["GetRegionName"]}
@@ -10,3 +8,4 @@
 {"@id":"SHBindToParent","symbol_ids":["SHBindToParent"]}
 {"@id":"StrCatChainW","symbol_ids":["StrCatChainW"]}
 {"@id":"VerifyPackageRelativeApplicationId","symbol_ids":["VerifyPackageRelativeApplicationId"]}
+{"@id":"WerpGetRestartCommandLine","symbol_ids":["WerpGetRestartCommandLine"]}

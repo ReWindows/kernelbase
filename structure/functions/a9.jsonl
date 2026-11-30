@@ -13,3 +13,4 @@
 {"@id":"SetConsoleOutputCP","symbol_ids":["SetConsoleOutputCP"]}
 {"@id":"SetFilePointerEx","symbol_ids":["SetFilePointerEx"]}
 {"@id":"StringCchPrintfA","symbol_ids":["StringCchPrintfA"]}
+{"@id":"WerpGetFlags","symbol_ids":["WerpGetFlags"]}

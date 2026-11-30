@@ -1,7 +1,7 @@
-{"@id":"?EraseMarkedText@URL_STRING@@QEAAXXZ","symbol_ids":["?EraseMarkedText@URL_STRING@@QEAAXXZ"]}
 {"@id":"?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z","symbol_ids":["?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z"]}
 {"@id":"?PackageFamilyNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z","symbol_ids":["?PackageFamilyNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z","ARI::Internal::PackageFamilyNameFromId"]}
 {"@id":"?PathCchIsRootA@@YAHPEBD@Z","symbol_ids":["?PathCchIsRootA@@YAHPEBD@Z"]}
+{"@id":"?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z","symbol_ids":["?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z","WerpHeapLock"]}
 {"@id":"AutoTrace","symbol_ids":["AutoTrace"]}
 {"@id":"BasepWriteRestartState","symbol_ids":["BasepWriteRestartState"]}
 {"@id":"CreateFiberEx","symbol_ids":["CreateFiberEx"]}

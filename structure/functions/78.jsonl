@@ -11,6 +11,5 @@
 {"@id":"StmAllocateFlat","symbol_ids":["StmAllocateFlat"]}
 {"@id":"StrChrW","symbol_ids":["StrChrW"]}
 {"@id":"__imp_load_GetGPOListInternalAWorker","symbol_ids":["__imp_load_GetGPOListInternalAWorker"]}
-{"@id":"__imp_load_WerGetFlagsWorker","symbol_ids":["__imp_load_WerGetFlagsWorker"]}
 {"@id":"__security_init_cookie","symbol_ids":["__security_init_cookie"]}
 {"@id":"`anonymous namespace'::Remover::DeleteFileW","symbol_ids":["`anonymous namespace'::Remover::DeleteFileW"]}

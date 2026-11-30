@@ -1,5 +1,6 @@
 {"@id":"?FeedDefaultServer@URL@@AEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedDefaultServer@URL@@AEAAXPEAVURL_STRING@@@Z","URL::FeedDefaultServer"]}
 {"@id":"?HexToWord@@YAGG@Z","symbol_ids":["?HexToWord@@YAGG@Z"]}
+{"@id":"?IsExtendedLengthDosDevicePath@@YA_NPEBG@Z","symbol_ids":["?IsExtendedLengthDosDevicePath@@YA_NPEBG@Z"]}
 {"@id":"?IsRegistryKeyOwnedBySystem@AppXMiniRepository@@CAJPEAUHKEY__@@@Z","symbol_ids":["?IsRegistryKeyOwnedBySystem@AppXMiniRepository@@CAJPEAUHKEY__@@@Z"]}
 {"@id":"?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
 {"@id":"GetGeoInfoFromRegionName","symbol_ids":["GetGeoInfoFromRegionName"]}

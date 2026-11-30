@@ -7,6 +7,7 @@
 {"@id":"PcwRegisterCounterSet","symbol_ids":["PcwRegisterCounterSet"]}
 {"@id":"PssWalkMarkerFree","symbol_ids":["PssWalkMarkerFree"]}
 {"@id":"PsspValidateWin32WalkMarker","symbol_ids":["PsspValidateWin32WalkMarker"]}
+{"@id":"RemoveExtensionProgIds","symbol_ids":["RemoveExtensionProgIds"]}
 {"@id":"SHLoadIndirectStringInternal","symbol_ids":["SHLoadIndirectStringInternal"]}
 {"@id":"SaveProcessHandle","symbol_ids":["SaveProcessHandle"]}
 {"@id":"__imp_load_BaseRegUnLoadKey","symbol_ids":["__imp_load_BaseRegUnLoadKey"]}

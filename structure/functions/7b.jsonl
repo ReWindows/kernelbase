@@ -1,4 +1,4 @@
-{"@id":"?GetPackageStateKey@StateChangeNotification@@CAJ_NPEAPEAUHKEY__@@@Z","symbol_ids":["?GetPackageStateKey@StateChangeNotification@@CAJ_NPEAPEAUHKEY__@@@Z"]}
+{"@id":"?WerpRegisterMemoryBlockInternal@@YAJPEAXKH@Z","symbol_ids":["?WerpRegisterMemoryBlockInternal@@YAJPEAXKH@Z","WerpRegisterMemoryBlockInternal"]}
 {"@id":"AddAccessAllowedAceEx","symbol_ids":["AddAccessAllowedAceEx"]}
 {"@id":"DelayLoadFailureHookLookup","symbol_ids":["DelayLoadFailureHookLookup"]}
 {"@id":"FreeGPOListInternalW","symbol_ids":["FreeGPOListInternalW"]}
@@ -7,4 +7,5 @@
 {"@id":"MapGenericMask","symbol_ids":["MapGenericMask"]}
 {"@id":"MapUserPhysicalPages","symbol_ids":["MapUserPhysicalPages"]}
 {"@id":"TdhGetPropertySize","symbol_ids":["TdhGetPropertySize"]}
+{"@id":"WerpGetRecoveryRoutine","symbol_ids":["WerpGetRecoveryRoutine"]}
 {"@id":"htonl","symbol_ids":["htonl","ntohl"]}

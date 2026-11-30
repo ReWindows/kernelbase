@@ -7,4 +7,5 @@
 {"@id":"PerfpAddCounterToStream","symbol_ids":["PerfpAddCounterToStream"]}
 {"@id":"RegKrnResetAppKeyLoaded","symbol_ids":["RegKrnResetAppKeyLoaded"]}
 {"@id":"Wow64EnumProcessModules","symbol_ids":["Wow64EnumProcessModules"]}
+{"@id":"`_FindMemBlockByAddress'::`1'::fin$0","symbol_ids":["`_FindMemBlockByAddress'::`1'::fin$0"]}
 {"@id":"lstrcpynW","symbol_ids":["lstrcpynW"]}

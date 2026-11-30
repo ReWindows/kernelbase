@@ -7,7 +7,6 @@
 {"@id":"DebugActiveProcessStop","symbol_ids":["DebugActiveProcessStop"]}
 {"@id":"EnumResourceTypesInternal$fin$0","symbol_ids":["EnumResourceTypesInternal$fin$0"]}
 {"@id":"GetSortNodeFromToken","symbol_ids":["GetSortNodeFromToken"]}
-{"@id":"GetTempPathFamilyUnicodeToAnsiHelper","symbol_ids":["GetTempPathFamilyUnicodeToAnsiHelper"]}
 {"@id":"GetUserDefaultLangID","symbol_ids":["GetUserDefaultLangID"]}
 {"@id":"NlsConvertGroupingStringToUINT","symbol_ids":["NlsConvertGroupingStringToUINT"]}
 {"@id":"PathStripToRootA","symbol_ids":["PathStripToRootA"]}
@@ -17,3 +16,4 @@
 {"@id":"SetSecurityDescriptorDacl","symbol_ids":["SetSecurityDescriptorDacl"]}
 {"@id":"SharedLocalIsEnabled","symbol_ids":["SharedLocalIsEnabled"]}
 {"@id":"Wow64DisableWow64FsRedirection","symbol_ids":["Wow64DisableWow64FsRedirection"]}
+{"@id":"__guard_ss_verify_failure","symbol_ids":["__guard_ss_verify_failure"]}

@@ -1,5 +1,5 @@
 {"@id":"?IsRootValidToWalk@DirectoryTreeWalker@Common@@CAJPEBGPEA_KPEA_N22@Z","symbol_ids":["?IsRootValidToWalk@DirectoryTreeWalker@Common@@CAJPEBGPEA_KPEA_N22@Z"]}
-{"@id":"?PackageFullNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z","symbol_ids":["?PackageFullNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z"]}
+{"@id":"?PackageFullNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z","symbol_ids":["?PackageFullNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z","ARI::Internal::PackageFullNameFromId"]}
 {"@id":"CreateBoundaryDescriptorW","symbol_ids":["CreateBoundaryDescriptorW"]}
 {"@id":"EnableScheduledDiagnostics","symbol_ids":["EnableScheduledDiagnostics","GetScheduledDiagnosticsExecutionLevel","IsDeviceVirtual"]}
 {"@id":"FindNamedLocaleHashNode","symbol_ids":["FindNamedLocaleHashNode"]}

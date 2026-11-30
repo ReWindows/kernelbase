@@ -20,8 +20,5 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetValueFromString@StringBuffer@Common@@QEAAJPEBG@Z
     long SetValueFromString(unsigned short const *);
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1StringBuffer@Common@@QEAA@XZ
-    ~StringBuffer();
 };
 } // namespace Common

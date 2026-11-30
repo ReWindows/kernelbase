@@ -1,5 +1,4 @@
 {"@id":"?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z","symbol_ids":["?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z"]}
-{"@id":"?NotifyQuery@URL_STRING@@QEAAXXZ","symbol_ids":["?NotifyQuery@URL_STRING@@QEAAXXZ"]}
 {"@id":"?OpenAppContainerKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z","symbol_ids":["?OpenAppContainerKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z","AppContainerRegistration::OpenAppContainerKey"]}
 {"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","symbol_ids":["?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","StateContainer::ReadSetting"]}
 {"@id":"?ResultFromHeapFree@@YAJPEAX@Z","symbol_ids":["?ResultFromHeapFree@@YAJPEAX@Z"]}
