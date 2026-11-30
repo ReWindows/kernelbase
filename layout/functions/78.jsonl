@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":909248,"/size":136,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":909536,"/size":136,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342732,"/size":196,"@id":"BaseRegTranslateToMachineClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375452,"/size":1268,"@id":"BasepConvertWin32AttributeList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":759468,"/size":104,"@id":"BasepRemoteIsSMBv1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759756,"/size":104,"@id":"BasepRemoteIsSMBv1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445200,"/size":156,"@id":"CreateTimerQueueTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458304,"/size":184,"@id":"DisablePredefinedHandleTableInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":918656,"/size":128,"@id":"GetCurrentTargetPlatformContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":918944,"/size":128,"@id":"GetCurrentTargetPlatformContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244632,"/size":248,"@id":"GetGeoInfoWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421248,"/size":512,"@id":"GetProcessMitigationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841360,"/size":100,"@id":"NlsDestroyProcessCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":960784,"/size":96,"@id":"StmAllocateFlat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841648,"/size":100,"@id":"NlsDestroyProcessCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":961104,"/size":96,"@id":"StmAllocateFlat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191024,"/size":48,"@id":"StrChrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567888,"/size":140,"@id":"__imp_load_GetGPOListInternalAWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562968,"/size":76,"@id":"__security_init_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930356,"/size":75,"@id":"`anonymous namespace'::Remover::DeleteFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930644,"/size":75,"@id":"`anonymous namespace'::Remover::DeleteFileW"}
