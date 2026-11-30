@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":77588,"/size":160,"@id":"??$FormatNameFromMoniker@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96652,"/size":75,"@id":"?InitializeCommonString@String@Common@@SAJPEAGPEAUCOMMON_STRING@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743200,"/size":64,"@id":"CharNextExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743152,"/size":64,"@id":"CharNextExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289040,"/size":16348,"@id":"CreateProcessInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538416,"/size":6,"@id":"CtfImeDestroyThreadMgr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741568,"/size":48,"@id":"DsFreeNameResultW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741520,"/size":48,"@id":"DsFreeNameResultW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362512,"/size":72,"@id":"FindCodePageHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200432,"/size":640,"@id":"GetLocaleInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1049864,"/size":96,"@id":"GetLookasidePathUser"}
@@ -11,9 +11,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1059376,"/size":32,"@id":"GetScaleFactorForWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577628,"/size":93,"@id":"GetVolumeInformationByHandleW$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476944,"/size":32,"@id":"PackageIdFromFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844864,"/size":144,"@id":"PathQuoteSpacesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844816,"/size":144,"@id":"PathQuoteSpacesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526864,"/size":140,"@id":"RegFlushKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361152,"/size":80,"@id":"StrChrA_MB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1023568,"/size":272,"@id":"TerminateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796692,"/size":60,"@id":"TouchRegValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1023520,"/size":272,"@id":"TerminateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796644,"/size":60,"@id":"TouchRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1063600,"/size":15,"@id":"mmioOpenW"}

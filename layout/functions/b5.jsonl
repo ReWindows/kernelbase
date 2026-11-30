@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":97444,"/size":271,"@id":"?GetRegKeyContainingValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAVRegistryKey@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61008,"/size":493,"@id":"?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348972,"/size":184,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742704,"/size":48,"@id":"BaseFlushAppcompatCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742656,"/size":48,"@id":"BaseFlushAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354168,"/size":440,"@id":"ConsoleCreateConnectionObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1026896,"/size":112,"@id":"GetProcessGroupAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1026848,"/size":112,"@id":"GetProcessGroupAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248948,"/size":220,"@id":"NlsConvertStringToIntegerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1057968,"/size":30,"@id":"PSApplyPropertyChangeToStore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29776,"/size":12,"@id":"PackageSidFromFamilyName"}

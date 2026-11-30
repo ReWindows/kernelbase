@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":512124,"/size":13,"@id":"??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":910220,"/size":52,"@id":"??$IsPublisherValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":910172,"/size":52,"@id":"??$IsPublisherValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69708,"/size":60,"@id":"?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36720,"/size":157,"@id":"?UpdateStatus@Internal@ARI@@YAJPEBGII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490064,"/size":544,"@id":"CreatePipe"}

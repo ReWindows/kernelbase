@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":540752,"/size":16,"@id":"HttpIsHostHstsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1057936,"/size":19,"@id":"MakeTreeValueCanonical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443472,"/size":304,"@id":"PathCommonPrefixW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":965768,"/size":260,"@id":"PerfpWildcardMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":965720,"/size":260,"@id":"PerfpWildcardMatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265168,"/size":220,"@id":"RegDeleteKeyExInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162448,"/size":588,"@id":"RegSetValueExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235536,"/size":320,"@id":"SleepEx"}

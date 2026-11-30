@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":772708,"/size":444,"@id":"?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772660,"/size":444,"@id":"?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94224,"/size":155,"@id":"?ValidateSettingNodes@StateAtom@@QEBAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473984,"/size":48,"@id":"AddAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226212,"/size":60,"@id":"CallNamedDateTimeEnumProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1053808,"/size":36,"@id":"CryptHashCertificate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544144,"/size":272,"@id":"CtrlRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1005936,"/size":48,"@id":"DeleteEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1005888,"/size":48,"@id":"DeleteEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47520,"/size":288,"@id":"ExtensionProgIdExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1026384,"/size":144,"@id":"FatalAppExitA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1026336,"/size":144,"@id":"FatalAppExitA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492304,"/size":368,"@id":"FindFirstFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150464,"/size":48,"@id":"FindFirstFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349776,"/size":84,"@id":"GetConsoleTitleW"}
@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":387824,"/size":176,"@id":"GetWindowsAccountDomainSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558800,"/size":96,"@id":"LocalOpenCurrentConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1057440,"/size":46,"@id":"NetpCreateProvisioningPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":984192,"/size":32,"@id":"ReadConsoleInputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":984144,"/size":32,"@id":"ReadConsoleInputW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1059856,"/size":16,"@id":"SHGetFolderPathW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539504,"/size":11,"@id":"SampLogPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430672,"/size":224,"@id":"SetEnvironmentStringsW"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":865632,"/size":112,"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865584,"/size":112,"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262536,"/size":130,"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245920,"/size":1612,"@id":"BaseDllFormatMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1053152,"/size":32,"@id":"CheckMemoryGates"}

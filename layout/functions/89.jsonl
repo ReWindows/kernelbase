@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":886916,"/size":40,"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886868,"/size":40,"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76224,"/size":881,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841632,"/size":48,"@id":"BasepTpIoCleanupCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841584,"/size":48,"@id":"BasepTpIoCleanupCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1061744,"/size":15,"@id":"CreateURLMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":993552,"/size":48,"@id":"EnumResourceTypesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801824,"/size":1184,"@id":"FoldStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":765696,"/size":80,"@id":"IsCharSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":993504,"/size":48,"@id":"EnumResourceTypesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801776,"/size":1184,"@id":"FoldStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765648,"/size":80,"@id":"IsCharSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217088,"/size":16,"@id":"IsLocaleLanguageEmpty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127552,"/size":416,"@id":"LoadLibraryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145568,"/size":640,"@id":"LocalBaseRegEnumKey"}
