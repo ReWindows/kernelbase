@@ -6,7 +6,7 @@
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"]}
 {"@id":"?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","AppContainerRegistration::LookupDisplayName"]}
-{"@id":"DnsGetNetworkServers","symbol_ids":["DnsGetNetworkServers","DnsGetZtTrustedCa","DnsSetZtSettings","DnsSetZtTrustedCa","LocalOpenDynData","RegLoadMUIStringA","SfpDeleteCatalog","SfpInstallCatalog"]}
+{"@id":"DnsGetNetworkServers","symbol_ids":["DnsGetNetworkServers","DnsGetZtTrustedCa","DnsSetZtSettings","DnsSetZtTrustedCa","DnsZtHelperGetSettings","DnsZtHelperProcessClientCerts","DnsZtNotifyDnscache","LocalOpenDynData","RegLoadMUIStringA","SfpDeleteCatalog","SfpInstallCatalog"]}
 {"@id":"FindFirstChangeNotificationW","symbol_ids":["FindFirstChangeNotificationW"]}
 {"@id":"GetPackageFullName","symbol_ids":["GetPackageFullName"]}
 {"@id":"ObjectCloseAuditAlarmW","symbol_ids":["ObjectCloseAuditAlarmW"]}

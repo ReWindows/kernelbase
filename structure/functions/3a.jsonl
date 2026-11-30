@@ -7,7 +7,6 @@
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_EnsureProcessPackageGraphApisPickCorrectInboxPackageAndRegisterIfNeeded@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_EnsureProcessPackageGraphApisPickCorrectInboxPackageAndRegisterIfNeeded@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetEffectiveToken@CommonHelper@@SAJPEAPEAX@Z","symbol_ids":["?GetEffectiveToken@CommonHelper@@SAJPEAPEAX@Z"]}
 {"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z","symbol_ids":["?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z","IsRecycleBinKnownFolder"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Fix_Regression_ProcessPackageGraph@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Fix_Regression_ProcessPackageGraph@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z","symbol_ids":["?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z"]}
 {"@id":"?SetValue@RegistryKey@Common@@QEAAJPEBGPEBXKK@Z","symbol_ids":["?SetValue@RegistryKey@Common@@QEAAJPEBGPEBXKK@Z"]}
 {"@id":"?TrimEndWhiteSpace@URL_STRING@@QEAAXXZ","symbol_ids":["?TrimEndWhiteSpace@URL_STRING@@QEAAXXZ"]}
