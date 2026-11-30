@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91648,"/size":160,"@id":"?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268240,"/size":372,"@id":"?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91712,"/size":160,"@id":"?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268304,"/size":380,"@id":"?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7520,"/size":168,"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438784,"/size":64,"@id":"CloseStateChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415440,"/size":192,"@id":"ConnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815184,"/size":44,"@id":"LookupAccountSidA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728672,"/size":304,"@id":"RegRestoreKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494784,"/size":32,"@id":"__imp_load_BasepReleaseAppXContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438848,"/size":64,"@id":"CloseStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415504,"/size":192,"@id":"ConnectNamedPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728976,"/size":304,"@id":"RegRestoreKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494848,"/size":32,"@id":"__imp_load_BasepReleaseAppXContext"}

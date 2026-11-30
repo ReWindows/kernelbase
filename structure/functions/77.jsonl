@@ -7,10 +7,8 @@
 {"@id":"GetSystemWindowsDirectoryW","symbol_ids":["GetSystemWindowsDirectoryW"]}
 {"@id":"IsWow64Process","symbol_ids":["IsWow64Process"]}
 {"@id":"RegLoadKeyA","symbol_ids":["RegLoadKeyA"]}
-{"@id":"RenFromStdTimeZoneInfo","symbol_ids":["RenFromStdTimeZoneInfo"]}
 {"@id":"SetErrorMode","symbol_ids":["SetErrorMode"]}
 {"@id":"SetThreadStackGuarantee","symbol_ids":["SetThreadStackGuarantee"]}
 {"@id":"SetThreadUILanguage","symbol_ids":["SetThreadUILanguage"]}
 {"@id":"StrCmpW","symbol_ids":["StrCmpW"]}
-{"@id":"WTSEnumerateProcessesA","symbol_ids":["WTSEnumerateProcessesA","WTSEnumerateProcessesW","WTSEnumerateSessionsA"]}
 {"@id":"__imp_load_EfsClientQueryProtectors","symbol_ids":["__imp_load_EfsClientQueryProtectors"]}

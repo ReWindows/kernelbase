@@ -1,11 +1,7 @@
-{"@id":"?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z","symbol_ids":["?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z","AppXMiniRepository::OpenPackageKey"]}
+{"@id":"?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z","symbol_ids":["?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"]}
 {"@id":"ChangeTimerQueueTimer","symbol_ids":["ChangeTimerQueueTimer"]}
 {"@id":"EnumCalendarInfoExW","symbol_ids":["EnumCalendarInfoExW"]}
-{"@id":"GdipCloneBrush","symbol_ids":["GdipCloneBrush","GdipCloneImage","GdipCreateBitmapFromFile","GdipCreateBitmapFromFileICM","GdipCreateBitmapFromHICON","GdipCreateBitmapFromStream","GdipCreateBitmapFromStreamICM","GdipCreateEffect","GdipCreateFontFromDC","GdipCreateFromHDC","GdipCreateFromHWND","GdipCreateFromHWNDICM","GdipCreateHBITMAPFromBitmap","GdipCreateHICONFromBitmap","GdipCreatePath","GdipCreatePathGradientFromPath","GdipCreateSolidFill","GdipGetDC","GdipGetImageGraphicsContext","GdipLoadImageFromStream","GdipLoadImageFromStreamICM"]}
 {"@id":"GetSystemAppDataKey","symbol_ids":["GetSystemAppDataKey"]}
-{"@id":"GetTopFolders","symbol_ids":["GetTopFolders"]}
 {"@id":"NlsInitIsInteractiveUserProcess","symbol_ids":["NlsInitIsInteractiveUserProcess"]}
 {"@id":"RegDisablePredefinedCacheEx","symbol_ids":["RegDisablePredefinedCacheEx"]}
-{"@id":"ReservedForLocalUse::PackageListEntry::TraverseToNextPackage","symbol_ids":["ReservedForLocalUse::PackageListEntry::TraverseToNextPackage"]}
-{"@id":"UpdateNlsInfoCache","symbol_ids":["UpdateNlsInfoCache"]}
 {"@id":"UrlIsOpaqueW","symbol_ids":["UrlIsOpaqueW"]}

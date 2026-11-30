@@ -1,6 +1,6 @@
-{"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z","symbol_ids":["?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z","ReservedForLocalUse::GetPackageApplicationContextFromPackageGraph"]}
+{"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z","symbol_ids":["?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z"]}
 {"@id":"?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","symbol_ids":["?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"]}
-{"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z","symbol_ids":["?StringCchCatNA@@YAJPEAD_KPEBD1@Z","StringCchCatNA"]}
+{"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z","symbol_ids":["?StringCchCatNA@@YAJPEAD_KPEBD1@Z"]}
 {"@id":"AppXGetPackageSid","symbol_ids":["AppXGetPackageSid"]}
 {"@id":"CheckAndGetTheString","symbol_ids":["CheckAndGetTheString"]}
 {"@id":"DeleteAllKeyValues","symbol_ids":["DeleteAllKeyValues"]}

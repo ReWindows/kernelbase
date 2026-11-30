@@ -1,9 +1,6 @@
 {"@id":"?Free@GlobalHeap@Common@@SAXPEAX@Z","symbol_ids":["?Free@GlobalHeap@Common@@SAXPEAX@Z"]}
-{"@id":"BaseDllMapResourceIdA$fin$0","symbol_ids":["BaseDllMapResourceIdA$fin$0"]}
 {"@id":"GetIntegratedDisplaySizeWNFCallback","symbol_ids":["GetIntegratedDisplaySizeWNFCallback"]}
-{"@id":"MesHandleFree","symbol_ids":["MesHandleFree","MesIncrementalHandleReset","RpcAsyncAbortCall","RpcBindingInqAuthClientW","RpcBindingInqObject","RpcErrorAddRecord","RpcServerInqCallAttributesW","RpcServerListen","RpcServerTestCancel"]}
 {"@id":"OfferVirtualMemoryInternal","symbol_ids":["OfferVirtualMemoryInternal"]}
-{"@id":"SafeArrayPtrOfIndex","symbol_ids":["SafeArrayPtrOfIndex","VarBstrCat"]}
 {"@id":"SetConsoleCursorInfo","symbol_ids":["SetConsoleCursorInfo"]}
 {"@id":"UnregisterStateLock","symbol_ids":["UnregisterStateLock"]}
 {"@id":"VerpCheckBlock16","symbol_ids":["VerpCheckBlock16"]}

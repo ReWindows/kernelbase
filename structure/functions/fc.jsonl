@@ -3,13 +3,11 @@
 {"@id":"BasepCreateProcessParameters","symbol_ids":["BasepCreateProcessParameters"]}
 {"@id":"DeleteTimerQueueTimer","symbol_ids":["DeleteTimerQueueTimer"]}
 {"@id":"GetInvariantSort","symbol_ids":["GetInvariantSort"]}
-{"@id":"GetModuleFileNameA$fin$0","symbol_ids":["GetModuleFileNameA$fin$0"]}
 {"@id":"GetPublisherCacheFolder","symbol_ids":["GetPublisherCacheFolder"]}
 {"@id":"LeaveCriticalPolicySectionInternal","symbol_ids":["LeaveCriticalPolicySectionInternal"]}
 {"@id":"LocalBaseRegQueryValue","symbol_ids":["LocalBaseRegQueryValue"]}
-{"@id":"PeekNamedPipe$filt$0","symbol_ids":["PeekNamedPipe$filt$0"]}
+{"@id":"OpenJapaneseCalendarKey","symbol_ids":["OpenJapaneseCalendarKey"]}
 {"@id":"PsmCreateKey","symbol_ids":["PsmCreateKey"]}
 {"@id":"PssWalkMarkerGetPosition","symbol_ids":["PssWalkMarkerGetPosition","PssWalkMarkerTell"]}
 {"@id":"StrCSpnA","symbol_ids":["StrCSpnA"]}
 {"@id":"TrySubmitThreadpoolCallback","symbol_ids":["TrySubmitThreadpoolCallback"]}
-{"@id":"_TlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv"]}
