@@ -6,7 +6,7 @@
 {"/rva":2065000,"/size":0,"/vaddr":6444515944,"@id":"??_C@_0BA@NLHGOBLD@CreateWindowExA?$AA@"}
 {"/rva":1908432,"/size":0,"/vaddr":6444359376,"@id":"??_C@_0BB@BDJHAHFJ@FwpmEngineClose0?$AA@"}
 {"/rva":1630928,"/size":0,"/vaddr":6444081872,"@id":"??_C@_0BB@DGKGMLFG@GetDllDirectoryW?$AA@"}
-{"/rva":1627208,"/size":0,"/vaddr":6444078152,"@id":"??_C@_0BB@GCAJGDFO@FindFirstVolumeA?$AA@"}
+{"/rva":1627064,"/size":0,"/vaddr":6444078008,"@id":"??_C@_0BB@GCAJGDFO@FindFirstVolumeA?$AA@"}
 {"/rva":1969136,"/size":0,"/vaddr":6444420080,"@id":"??_C@_0BC@EGAHEFNF@DSInstanceCompare?$AA@"}
 {"/rva":1912832,"/size":0,"/vaddr":6444363776,"@id":"??_C@_0BC@FCDINEBL@SetDIBitsToDevice?$AA@"}
 {"/rva":1626336,"/size":0,"/vaddr":6444077280,"@id":"??_C@_0BC@PCMDIGLP@NdrpFindInterface?$AA@"}
@@ -104,7 +104,7 @@
 {"/rva":473808,"/size":0,"/vaddr":6442924752,"@id":"EdpGetLogFullPathFromRelativePath"}
 {"/rva":473808,"/size":0,"/vaddr":6442924752,"@id":"EdpUtilGetEnterpriseContextByName"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"EnableShellWindowManagementBehavior"}
-{"/rva":2287138,"/size":0,"/vaddr":6444738082,"@id":"ExitProcess"}
+{"/rva":2287170,"/size":0,"/vaddr":6444738114,"@id":"ExitProcess"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"ExtTextOutW"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"ExtractAssociatedIconExW"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"FindFirstUrlCacheGroup"}
@@ -116,7 +116,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"GetTextMetricsW"}
 {"/procedure_size":10,"/rva":474000,"/size":10,"/vaddr":6442924944,"@id":"IUnknown_QueryService"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"I_NetChainSetClientAttributes"}
-{"/rva":2299181,"/size":0,"/vaddr":6444750125,"@id":"InterlockedPushListSList"}
+{"/rva":2299213,"/size":0,"/vaddr":6444750157,"@id":"InterlockedPushListSList"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"IpcfEncryptFileStream"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"IsProcessAnExplorer"}
 {"/procedure_size":92,"/rva":839840,"/size":92,"/vaddr":6443290784,"@id":"IsProtocolNameValid"}

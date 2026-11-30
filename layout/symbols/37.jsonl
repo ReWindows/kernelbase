@@ -110,7 +110,7 @@
 {"/rva":413088,"/size":48,"/vaddr":6442864032,"@id":"PcwCollectData"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerGraphGetItemCount"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"ReportActivationHang"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"SHCreateItemFromIDList"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"SHCreateItemFromIDList"}
 {"/rva":976160,"/size":32,"/vaddr":6443427104,"@id":"SHRegGetValueFromHKCUHKLM"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamDeleteGroup"}
 {"/procedure_size":4,"/rva":473216,"/size":4,"/vaddr":6442924160,"@id":"SampDsClassFromSamObjectType"}

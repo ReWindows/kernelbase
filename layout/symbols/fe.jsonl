@@ -8,12 +8,12 @@
 {"/rva":2013912,"/size":0,"/vaddr":6444464856,"@id":"??_C@_0BA@HCCGCDCK@RouterLogEventW?$AA@"}
 {"/rva":1908200,"/size":0,"/vaddr":6444359144,"@id":"??_C@_0BA@IJCCEAMH@FwpmFreeMemory0?$AA@"}
 {"/rva":1828680,"/size":0,"/vaddr":6444279624,"@id":"??_C@_0BA@MOBFDFKI@acmigration?4dll?$AA@"}
-{"/rva":2140936,"/size":0,"/vaddr":6444591880,"@id":"??_C@_0BA@OGJOGANK@WHvTranslateGva?$AA@"}
+{"/rva":2140888,"/size":0,"/vaddr":6444591832,"@id":"??_C@_0BA@OGJOGANK@WHvTranslateGva?$AA@"}
 {"/rva":2004504,"/size":0,"/vaddr":6444455448,"@id":"??_C@_0BA@PPEJCLEO@RasUserPrefsDlg?$AA@"}
 {"/rva":2085696,"/size":0,"/vaddr":6444536640,"@id":"??_C@_0BB@BNAKKICI@WerReportAddFile?$AA@"}
 {"/rva":1829112,"/size":0,"/vaddr":6444280056,"@id":"??_C@_0BB@CJONFONK@AcmEngineCollect?$AA@"}
 {"/rva":1630216,"/size":0,"/vaddr":6444081160,"@id":"??_C@_0BB@FCPPHFOE@SetDllDirectoryW?$AA@"}
-{"/rva":1664504,"/size":0,"/vaddr":6444115448,"@id":"??_C@_0BB@HBHMKHEE@SHCreateAutoList?$AA@"}
+{"/rva":1664760,"/size":0,"/vaddr":6444115704,"@id":"??_C@_0BB@HBHMKHEE@SHCreateAutoList?$AA@"}
 {"/rva":1631584,"/size":0,"/vaddr":6444082528,"@id":"??_C@_0BB@HIJHFOOA@EnumUILanguagesA?$AA@"}
 {"/rva":1781128,"/size":0,"/vaddr":6444232072,"@id":"??_C@_0BB@HMIOBEOL@wpcwebfilter?4dll?$AA@"}
 {"/rva":1928504,"/size":0,"/vaddr":6444379448,"@id":"??_C@_0BB@JKAPBJMA@GetInterfaceInfo?$AA@"}
@@ -96,7 +96,7 @@
 {"/rva":2124704,"/size":0,"/vaddr":6444575648,"@id":"??_C@_0O@CFCNHMHO@FreeAddrInfoW?$AA@"}
 {"/rva":2012072,"/size":0,"/vaddr":6444463016,"@id":"??_C@_0P@FCMGKDAC@NdrClientCall3?$AA@"}
 {"/rva":2117216,"/size":0,"/vaddr":6444568160,"@id":"??_C@_0P@JGLLEIBF@WlanOpenHandle?$AA@"}
-{"/rva":1664312,"/size":0,"/vaddr":6444115256,"@id":"??_C@_0P@PICDJADB@GetGatherAdmin?$AA@"}
+{"/rva":1664568,"/size":0,"/vaddr":6444115512,"@id":"??_C@_0P@PICDJADB@GetGatherAdmin?$AA@"}
 {"/rva":1764888,"/size":0,"/vaddr":6444215832,"@id":"??_C@_1CC@CGAFIBB@?$AAP?$AAr?$AAo?$AAf?$AAi?$AAl?$AAe?$AAI?$AAm?$AAa?$AAg?$AAe?$AAP?$AAa?$AAt?$AAh?$AA?$AA@"}
 {"/rva":147800,"/size":52,"/vaddr":6442598744,"@id":"?Alloc@GlobalHeap@Common@@SAJ_KPEAPEAX@Z"}
 {"/rva":148064,"/size":0,"/vaddr":6442599008,"@id":"?Initialize@Globals@ARI@@SAJPEBU_HEADER@DependencyMiniRepository@2@_KPEBG@Z"}
@@ -154,7 +154,7 @@
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WlanPrivateDeleteProfile"}
 {"/rva":773140,"/size":156,"/vaddr":6443224084,"@id":"WriteConsoleInputInternal"}
 {"/procedure_size":6,"/rva":475280,"/size":6,"/vaddr":6442926224,"@id":"WsReadMessageStart"}
-{"/rva":2251528,"/size":0,"/vaddr":6444702472,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_file_l1_1_0_dll"}
+{"/rva":2251560,"/size":0,"/vaddr":6444702504,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_file_l1_1_0_dll"}
 {"/rva":1581960,"/size":0,"/vaddr":6444032904,"@id":"__imp_EtwEventUnregister"}
 {"/rva":1581928,"/size":0,"/vaddr":6444032872,"@id":"__imp_NtDeletePrivateNamespace"}
 {"/rva":1582752,"/size":0,"/vaddr":6444033696,"@id":"__imp_NtSetInformationProcess"}
@@ -184,7 +184,7 @@
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_service_winsvc_l1_2_0_QueryServiceConfigA"}
 {"/rva":509872,"/size":0,"/vaddr":6442960816,"@id":"api_ms_win_shcore_registry_l1_1_0_SHQueryValueExA"}
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_PathFileExistsDefExtW"}
-{"/rva":1063232,"/size":0,"/vaddr":6443514176,"@id":"c_PmapEntries_api_ms_win_rtcore_ntuser_clipboard_l1_1_0"}
+{"/rva":1063248,"/size":0,"/vaddr":6443514192,"@id":"c_PmapEntries_api_ms_win_rtcore_ntuser_clipboard_l1_1_0"}
 {"/rva":1067184,"/size":0,"/vaddr":6443518128,"@id":"c_PmapEntries_api_ms_win_rtcore_ntuser_synch_l1_1_0"}
 {"/rva":1185824,"/size":0,"/vaddr":6443636768,"@id":"c_PmapEntries_ext_ms_win_globalization_input_l1_1_1"}
 {"/rva":1026064,"/size":0,"/vaddr":6443477008,"@id":"c_Pmap_api_ms_win_core_marshal_l1_1_0"}

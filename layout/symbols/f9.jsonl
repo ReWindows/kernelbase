@@ -73,7 +73,7 @@
 {"/rva":1599272,"/size":0,"/vaddr":6444050216,"@id":"??_C@_1BE@JDLPANCI@?$AAl?$AAo?$AAc?$AAa?$AAl?$AAh?$AAo?$AAs?$AAt?$AA?$AA@"}
 {"/rva":2163872,"/size":0,"/vaddr":6444614816,"@id":"??_C@_1CK@EJIICFPE@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAL?$AAo?$AAa?$AAd?$AAH?$AAi?$AAv?$AAe?$AA?$AA@"}
 {"/rva":2145248,"/size":0,"/vaddr":6444596192,"@id":"??_C@_1DK@KGFKHAIL@?$AAS?$AAM?$AAB?$AAC?$AAA?$AAC?$AAo?$AAp?$AAy?$AAF?$AAi?$AAl?$AAe?$AAO?$AAv?$AAe?$AAr?$AAl?$AAa?$AAp?$AAp?$AAe?$AAd?$AAC?$AAo?$AAu?$AAn?$AAt?$AA?$AA@"}
-{"/rva":2179472,"/size":0,"/vaddr":6444630416,"@id":"??_C@_1FM@HBIDDIMP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2?$AA?$CK?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
+{"/rva":2179424,"/size":0,"/vaddr":6444630368,"@id":"??_C@_1FM@HBIDDIMP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2?$AA?$CK?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
 {"/rva":1762736,"/size":0,"/vaddr":6444213680,"@id":"??_C@_1HC@EGAILIFA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAx?$AAd?$AAe?$AAp?$AAl?$AAo?$AAy?$AAm?$AAe?$AAn?$AAt?$AAc?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?9@"}
 {"/rva":52908,"/size":80,"/vaddr":6442503852,"@id":"?DetectAbsolutePath@URL@@QEAAHXZ"}
 {"/rva":53900,"/size":0,"/vaddr":6442504844,"@id":"?DetectServer@URL@@QEAAHXZ"}
@@ -142,7 +142,7 @@
 {"/procedure_size":25,"/rva":984448,"/size":25,"/vaddr":6443435392,"@id":"WSAStartup"}
 {"/rva":984576,"/size":0,"/vaddr":6443435520,"@id":"WTSGetListenerSecurityA"}
 {"/procedure_size":6,"/rva":475280,"/size":6,"/vaddr":6442926224,"@id":"WsGetErrorString"}
-{"/rva":2251624,"/size":0,"/vaddr":6444702568,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_quirks_l1_1_1_dll"}
+{"/rva":2251656,"/size":0,"/vaddr":6444702600,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_quirks_l1_1_1_dll"}
 {"/rva":1583728,"/size":0,"/vaddr":6444034672,"@id":"__imp_NtDuplicateToken"}
 {"/rva":1586408,"/size":0,"/vaddr":6444037352,"@id":"__imp_NtSetInformationKey"}
 {"/rva":1585368,"/size":0,"/vaddr":6444036312,"@id":"__imp_NtSetSystemTime"}

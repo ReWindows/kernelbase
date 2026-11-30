@@ -14,7 +14,7 @@
 {"/rva":1698712,"/size":0,"/vaddr":6444149656,"@id":"??_C@_0BB@LFPBOBFC@CreateHatchBrush?$AA@"}
 {"/rva":2076448,"/size":0,"/vaddr":6444527392,"@id":"??_C@_0BC@FGHBGOLA@WcmGetRoutingHint?$AA@"}
 {"/rva":2094992,"/size":0,"/vaddr":6444545936,"@id":"??_C@_0BC@GFMFFCKG@InternetCrackUrlA?$AA@"}
-{"/rva":1725464,"/size":0,"/vaddr":6444176408,"@id":"??_C@_0BC@IKIIMDAA@MsiProcessMessage?$AA@"}
+{"/rva":1725272,"/size":0,"/vaddr":6444176216,"@id":"??_C@_0BC@IKIIMDAA@MsiProcessMessage?$AA@"}
 {"/rva":2025072,"/size":0,"/vaddr":6444476016,"@id":"??_C@_0BD@LIMGPJKM@SAM_MIDL_user_free?$AA@"}
 {"/rva":1634880,"/size":0,"/vaddr":6444085824,"@id":"??_C@_0BD@MNNBDNOL@PsmTimerInitialize?$AA@"}
 {"/rva":1713712,"/size":0,"/vaddr":6444164656,"@id":"??_C@_0BD@ODODHDDE@SetBrushAttributes?$AA@"}
@@ -74,7 +74,7 @@
 {"/rva":1851768,"/size":0,"/vaddr":6444302712,"@id":"??_C@_0P@JEIDLHLF@CfSetAppPolicy?$AA@"}
 {"/rva":1733152,"/size":0,"/vaddr":6444184096,"@id":"??_C@_0P@KHFKNDDF@SQLDescribeCol?$AA@"}
 {"/rva":2069200,"/size":0,"/vaddr":6444520144,"@id":"??_C@_0P@NCBBBLID@GetProfileType?$AA@"}
-{"/rva":1725040,"/size":0,"/vaddr":6444175984,"@id":"??_C@_0P@NNNGBNBP@MsiApplyPatchW?$AA@"}
+{"/rva":1724848,"/size":0,"/vaddr":6444175792,"@id":"??_C@_0P@NNNGBNBP@MsiApplyPatchW?$AA@"}
 {"/rva":2152384,"/size":0,"/vaddr":6444603328,"@id":"??_C@_15BMGFICIB@?$AF?Q?$AF?$LP?$AA?$AA@"}
 {"/rva":2152984,"/size":0,"/vaddr":6444603928,"@id":"??_C@_15DGBOINH@?$AGD?$AG?9?$AA?$AA@"}
 {"/rva":2152872,"/size":0,"/vaddr":6444603816,"@id":"??_C@_15PFFNLGNO@?$AGA?$AGJ?$AA?$AA@"}
@@ -139,7 +139,7 @@
 {"/rva":428848,"/size":80,"/vaddr":6442879792,"@id":"PrefetchVirtualMemory"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PrintUIDownloadAndInstallLegacyDriver"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"RasSrvAddPropPages"}
-{"/rva":2310161,"/size":0,"/vaddr":6444761105,"@id":"ReleaseSRWLockExclusive"}
+{"/rva":2310193,"/size":0,"/vaddr":6444761137,"@id":"ReleaseSRWLockExclusive"}
 {"/procedure_size":6,"/rva":474208,"/size":6,"/vaddr":6442925152,"@id":"RpcServerUnregisterIfEx"}
 {"/procedure_size":6,"/rva":474208,"/size":6,"/vaddr":6442925152,"@id":"RpcStringBindingParseA"}
 {"/procedure_size":4,"/rva":473216,"/size":4,"/vaddr":6442924160,"@id":"SQLAllocHandle"}

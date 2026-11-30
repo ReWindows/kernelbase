@@ -45,7 +45,7 @@
 {"/rva":1745112,"/size":0,"/vaddr":6444196056,"@id":"??_C@_0BK@DCNBFMMC@UMgrQueryUserTokenFromSid?$AA@"}
 {"/rva":2116088,"/size":0,"/vaddr":6444567032,"@id":"??_C@_0BK@DLNJPMDN@WlanSetProfileEapUserData?$AA@"}
 {"/rva":1704264,"/size":0,"/vaddr":6444155208,"@id":"??_C@_0BL@CPEMOGE@NtGdiCreateHalftonePalette?$AA@"}
-{"/rva":1664632,"/size":0,"/vaddr":6444115576,"@id":"??_C@_0BM@ICIPCDNM@SHCreateScopeItemFromIDList?$AA@"}
+{"/rva":1664304,"/size":0,"/vaddr":6444115248,"@id":"??_C@_0BM@ICIPCDNM@SHCreateScopeItemFromIDList?$AA@"}
 {"/rva":1856680,"/size":0,"/vaddr":6444307624,"@id":"??_C@_0BO@DFLGDICP@CryptSignAndEncodeCertificate?$AA@"}
 {"/rva":2001256,"/size":0,"/vaddr":6444452200,"@id":"??_C@_0BP@LPLDGNLD@OpenProvisioningPackageForRead?$AA@"}
 {"/rva":1719352,"/size":0,"/vaddr":6444170296,"@id":"??_C@_0BP@OBJKMGLB@BasepGetComputerNameFromNtPath?$AA@"}
@@ -94,7 +94,7 @@
 {"/procedure_size":25,"/rva":980544,"/size":25,"/vaddr":6443431488,"@id":"BthpMapStatusToErr"}
 {"/procedure_size":209,"/rva":279896,"/size":209,"/vaddr":6442730840,"@id":"Common::ProcessorArchitectureParseString"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"CryptXmlOpenToDecode"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"DCompositionCreateDevice"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"DCompositionCreateDevice"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"DeletePackageInfo"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"DeviceCreateHardwarePageEx"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"DsReplicaDelW"}
@@ -112,11 +112,11 @@
 {"/rva":755044,"/size":344,"/vaddr":6443205988,"@id":"GetNTFileName"}
 {"/rva":849616,"/size":160,"/vaddr":6443300560,"@id":"GetPackageId"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"GetUdpStatisticsEx"}
-{"/rva":2298032,"/size":0,"/vaddr":6444748976,"@id":"HeapFree"}
+{"/rva":2298064,"/size":0,"/vaddr":6444749008,"@id":"HeapFree"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"I_CryptNetSetUrlCacheFlushInfo"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"ImmGetCandidateWindow"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"ImmSetConversionStatus"}
-{"/rva":2298605,"/size":0,"/vaddr":6444749549,"@id":"InitializeCriticalSection"}
+{"/rva":2298637,"/size":0,"/vaddr":6444749581,"@id":"InitializeCriticalSection"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"InitiateSystemShutdownA"}
 {"/rva":504592,"/size":0,"/vaddr":6442955536,"@id":"IsBaseRegUnLoadKeyPresent"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"LsaOfflineSetSystemAccessAccount"}
@@ -126,7 +126,7 @@
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"NtdsFreeDnsRRInfo"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"OmaDmRegistrySetString"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"PIDGenExW"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"PSCreateAggregatePropertyProvider"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"PSCreateAggregatePropertyProvider"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerGetNextItem"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerGraphSuspendTimers"}
 {"/rva":494800,"/size":128,"/vaddr":6442945744,"@id":"PerfSetULongLongCounterValue#1"}

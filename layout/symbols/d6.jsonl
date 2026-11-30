@@ -64,7 +64,7 @@
 {"/rva":1872568,"/size":0,"/vaddr":6444323512,"@id":"??_C@_0L@IHJKOFLG@InvStrCmpW?$AA@"}
 {"/rva":1942920,"/size":0,"/vaddr":6444393864,"@id":"??_C@_0M@JLMGBANE@MFHeapAlloc?$AA@"}
 {"/rva":1893576,"/size":0,"/vaddr":6444344520,"@id":"??_C@_0N@CCBOEAE@JetCloseFile?$AA@"}
-{"/rva":2175992,"/size":0,"/vaddr":6444626936,"@id":"??_C@_0O@DPCDIBEI@?2twain_32?4dll?$AA@"}
+{"/rva":2176000,"/size":0,"/vaddr":6444626944,"@id":"??_C@_0O@DPCDIBEI@?2twain_32?4dll?$AA@"}
 {"/rva":1713848,"/size":0,"/vaddr":6444164792,"@id":"??_C@_0P@CNJPGDJF@SetICMProfileW?$AA@"}
 {"/rva":1896192,"/size":0,"/vaddr":6444347136,"@id":"??_C@_0P@EMECFHPM@DpElScanEvents?$AA@"}
 {"/rva":2037288,"/size":0,"/vaddr":6444488232,"@id":"??_C@_0P@GDBCDEPA@SHAutoComplete?$AA@"}
@@ -117,7 +117,7 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"RatingSetupUIW"}
 {"/rva":664752,"/size":64,"/vaddr":6443115696,"@id":"RefreshPolicyInternal#1"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"RoGetAgileReference"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"SHLoadFilterFromStream"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"SHLoadFilterFromStream"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SampExamineSid"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SampExistsDsLoopback"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"SaveDC"}
@@ -151,7 +151,7 @@
 {"/rva":1135680,"/size":0,"/vaddr":6443586624,"@id":"c_OmapEntries_ext_ms_win_dwmapi_ext_l1_1_1"}
 {"/rva":1092032,"/size":0,"/vaddr":6443542976,"@id":"c_PmapEntries_api_ms_win_stateseparation_helpers_l1_1_0"}
 {"/rva":1124400,"/size":0,"/vaddr":6443575344,"@id":"c_PmapEntries_ext_ms_win_com_psmregister_l1_2_1"}
-{"/rva":990608,"/size":0,"/vaddr":6443441552,"@id":"c_Pmap_api_ms_win_appmodel_runtime_internal_l1_1_2"}
+{"/rva":989888,"/size":0,"/vaddr":6443440832,"@id":"c_Pmap_api_ms_win_appmodel_runtime_internal_l1_1_2"}
 {"/rva":1087136,"/size":0,"/vaddr":6443538080,"@id":"c_Pmap_api_ms_win_shell_associations_l1_1_1"}
 {"/rva":1190304,"/size":0,"/vaddr":6443641248,"@id":"c_Pmap_ext_ms_win_kernel32_localization_l1_1_0"}
 {"/rva":1206784,"/size":0,"/vaddr":6443657728,"@id":"c_Pmap_ext_ms_win_networking_radiomonitor_l1_1_0"}

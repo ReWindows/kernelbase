@@ -23,7 +23,7 @@
 {"/rva":1879160,"/size":0,"/vaddr":6444330104,"@id":"??_C@_0BI@CLCIEEBI@DsrBeginDeviceJoinRenew?$AA@"}
 {"/rva":1998840,"/size":0,"/vaddr":6444449784,"@id":"??_C@_0BJ@ILMPFNNG@PSPropertyBag_ReadStream?$AA@"}
 {"/rva":1746928,"/size":0,"/vaddr":6444197872,"@id":"??_C@_0BJ@LLANBKOO@SHELL32_CDBurn_GetCDInfo?$AA@"}
-{"/rva":1753616,"/size":0,"/vaddr":6444204560,"@id":"??_C@_0BK@FEPCJNPH@SHChangeNotification_Lock?$AA@"}
+{"/rva":1753296,"/size":0,"/vaddr":6444204240,"@id":"??_C@_0BK@FEPCJNPH@SHChangeNotification_Lock?$AA@"}
 {"/rva":1620664,"/size":0,"/vaddr":6444071608,"@id":"??_C@_0BK@IGOBGNCI@BiEnumerateBrokeredEvents?$AA@"}
 {"/rva":1995536,"/size":0,"/vaddr":6444446480,"@id":"??_C@_0BK@JBKJCKIJ@VariantToInt64WithDefault?$AA@"}
 {"/rva":2017776,"/size":0,"/vaddr":6444468720,"@id":"??_C@_0BL@GPNFOPIN@SampUpgradeUserParmsActual?$AA@"}
@@ -85,7 +85,7 @@
 {"/procedure_size":6,"/rva":473264,"/size":6,"/vaddr":6442924208,"@id":"GdipSetClipRect"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"GetConfigDsName"}
 {"/rva":769584,"/size":8,"/vaddr":6443220528,"@id":"GetConsoleCommandHistoryLengthA"}
-{"/rva":474768,"/size":0,"/vaddr":6442925712,"@id":"GetCurrentWindow"}
+{"/rva":474752,"/size":0,"/vaddr":6442925696,"@id":"GetCurrentWindow"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"GuidBasedDNSNameFromDSName"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"HidP_GetSpecificValueCaps"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"IEZoneCheckUrlExA"}
@@ -106,7 +106,7 @@
 {"/rva":979456,"/size":0,"/vaddr":6443430400,"@id":"NgcDeleteContainer"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"OmaDmDeleteAcctInfo"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"PRShowSaveWizardExW"}
-{"/procedure_size":15,"/rva":474736,"/size":15,"/vaddr":6442925680,"@id":"PSCreateSimplePropertyChange"}
+{"/procedure_size":15,"/rva":474720,"/size":15,"/vaddr":6442925664,"@id":"PSCreateSimplePropertyChange"}
 {"/rva":412768,"/size":80,"/vaddr":6442863712,"@id":"PcwCreateQuery"}
 {"/procedure_size":6,"/rva":472720,"/size":6,"/vaddr":6442923664,"@id":"PcwEnumerateInstances#1"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"QuerySourceCreateFromKey"}

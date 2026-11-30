@@ -4,7 +4,7 @@
 {"/rva":1981024,"/size":0,"/vaddr":6444431968,"@id":"??_C@_0BB@FBCNKNOO@CoCreateInstance?$AA@"}
 {"/rva":1852608,"/size":0,"/vaddr":6444303552,"@id":"??_C@_0BB@GBJKICIN@ClipCleanUpState?$AA@"}
 {"/rva":1986944,"/size":0,"/vaddr":6444437888,"@id":"??_C@_0BB@NHOMMCFF@PeerGraphStartup?$AA@"}
-{"/rva":1753304,"/size":0,"/vaddr":6444204248,"@id":"??_C@_0BB@PANKKDGN@Shell_MergeMenus?$AA@"}
+{"/rva":1753640,"/size":0,"/vaddr":6444204584,"@id":"??_C@_0BB@PANKKDGN@Shell_MergeMenus?$AA@"}
 {"/rva":1859864,"/size":0,"/vaddr":6444310808,"@id":"??_C@_0BC@BCFOKLFP@SystemFunction029?$AA@"}
 {"/rva":1916288,"/size":0,"/vaddr":6444367232,"@id":"??_C@_0BC@GJBNDODB@GdipMeasureString?$AA@"}
 {"/rva":2027816,"/size":0,"/vaddr":6444478760,"@id":"??_C@_0BC@LCABLLAA@FreeContextBuffer?$AA@"}
@@ -71,7 +71,7 @@
 {"/rva":2154288,"/size":0,"/vaddr":6444605232,"@id":"??_C@_15LBFAHEBD@?$PM?$KE?$AGJ?$AA?$AA@"}
 {"/rva":2146360,"/size":0,"/vaddr":6444597304,"@id":"??_C@_17GHIEKAJH@?$AA?3?$AA7?$AA0?$AA?$AA@"}
 {"/rva":1606056,"/size":0,"/vaddr":6444057000,"@id":"??_C@_17LGGGMOOB@?$AA?$CF?$AAh?$AAs?$AA?$AA@"}
-{"/rva":1765632,"/size":0,"/vaddr":6444216576,"@id":"??_C@_19PINKOIBI@?$AA?4?$AAb?$AAa?$AAt?$AA?$AA@"}
+{"/rva":1765528,"/size":0,"/vaddr":6444216472,"@id":"??_C@_19PINKOIBI@?$AA?4?$AAb?$AAa?$AAt?$AA?$AA@"}
 {"/rva":2163752,"/size":0,"/vaddr":6444614696,"@id":"??_C@_1DI@HMJHCNLD@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAG?$AAe?$AAt?$AAS?$AAt?$AAa?$AAt?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":2161232,"/size":0,"/vaddr":6444612176,"@id":"??_C@_1DI@JIBNDHFH@?$AAO?$AAp?$AAe?$AAn?$AAS?$AAt?$AAa?$AAt?$AAe?$AAE?$AAx?$AAp?$AAl?$AAi?$AAc?$AAi?$AAt?$AAF?$AAo?$AAr?$AAU?$AAs?$AAe?$AAr?$AAS?$AAi?$AAd?$AA?$AA@"}
 {"/rva":2129144,"/size":0,"/vaddr":6444580088,"@id":"??_C@_1M@KKONCPLP@?$AA?4?$AAx?$AAb?$AAa?$AAp?$AA?$AA@"}
@@ -86,7 +86,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CryptEnumProvidersW#1"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"DAD_DragMove"}
 {"/procedure_size":25,"/rva":977520,"/size":25,"/vaddr":6443428464,"@id":"DXGIReportAdapterConfiguration"}
-{"/rva":2285008,"/size":0,"/vaddr":6444735952,"@id":"DeleteSynchronizationBarrier"}
+{"/rva":2285040,"/size":0,"/vaddr":6444735984,"@id":"DeleteSynchronizationBarrier"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"DevObjGetClassRegistryProperty"}
 {"/rva":979456,"/size":0,"/vaddr":6443430400,"@id":"DeviceCredentialAbortAuthentication"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"DwmpTransitionWindow"}

@@ -23,7 +23,7 @@
 {"/rva":1664920,"/size":0,"/vaddr":6444115864,"@id":"??_C@_0BF@HGFOHCHP@WslLaunchInteractive?$AA@"}
 {"/rva":1875352,"/size":0,"/vaddr":6444326296,"@id":"??_C@_0BF@IHEJBKBJ@CryptProtectDataNoUI?$AA@"}
 {"/rva":1849672,"/size":0,"/vaddr":6444300616,"@id":"??_C@_0BF@IJDNDCMP@PstAcquirePrivateKey?$AA@"}
-{"/rva":2176656,"/size":0,"/vaddr":6444627600,"@id":"??_C@_0BF@PHKBGNNA@CreateRemoteThreadEx?$AA@"}
+{"/rva":2176544,"/size":0,"/vaddr":6444627488,"@id":"??_C@_0BF@PHKBGNNA@CreateRemoteThreadEx?$AA@"}
 {"/rva":1929272,"/size":0,"/vaddr":6444380216,"@id":"??_C@_0BG@EGDIHCL@CreateIpForwardEntry2?$AA@"}
 {"/rva":1923072,"/size":0,"/vaddr":6444374016,"@id":"??_C@_0BG@JDEDHHGI@HttpCloseRequestQueue?$AA@"}
 {"/rva":2091896,"/size":0,"/vaddr":6444542840,"@id":"??_C@_0BG@PDPICNKG@UrlCacheFreeEntryInfo?$AA@"}
@@ -75,7 +75,7 @@
 {"/rva":1877856,"/size":0,"/vaddr":6444328800,"@id":"??_C@_0M@BMEEOHOH@DsCrackSpnW?$AA@"}
 {"/rva":1784656,"/size":0,"/vaddr":6444235600,"@id":"??_C@_0N@BHANEACL@ntdsetup?4dll?$AA@"}
 {"/rva":1714400,"/size":0,"/vaddr":6444165344,"@id":"??_C@_0N@FIHGJJHF@UspAllocTemp?$AA@"}
-{"/rva":1753216,"/size":0,"/vaddr":6444204160,"@id":"??_C@_0N@KFMCOKMJ@SHRestricted?$AA@"}
+{"/rva":1753552,"/size":0,"/vaddr":6444204496,"@id":"??_C@_0N@KFMCOKMJ@SHRestricted?$AA@"}
 {"/rva":1967048,"/size":0,"/vaddr":6444417992,"@id":"??_C@_0N@KIJFDNJP@IsStringGuid?$AA@"}
 {"/rva":2012728,"/size":0,"/vaddr":6444463672,"@id":"??_C@_0O@KIHKKGOI@I_RpcLogEvent?$AA@"}
 {"/rva":1722912,"/size":0,"/vaddr":6444173856,"@id":"??_C@_0P@BBKNCMII@acmStreamReset?$AA@"}
@@ -138,7 +138,7 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"RegisterNotification"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"ReleaseStgMedium"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SHCloneSpecialIDList"}
-{"/procedure_size":15,"/rva":474736,"/size":15,"/vaddr":6442925680,"@id":"SHGetFolderLocation"}
+{"/procedure_size":15,"/rva":474720,"/size":15,"/vaddr":6442925664,"@id":"SHGetFolderLocation"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamLookupNamesInDomain2"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SampDsChangePasswordUser"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SampEncryptCredentialData"}

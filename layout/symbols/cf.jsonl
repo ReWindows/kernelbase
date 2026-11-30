@@ -21,7 +21,7 @@
 {"/rva":1765432,"/size":0,"/vaddr":6444216376,"@id":"??_C@_0BJ@NDLOPGCH@NtQuerySystemInformation?$AA@"}
 {"/rva":1995296,"/size":0,"/vaddr":6444446240,"@id":"??_C@_0BK@FOOIFIL@VariantToUInt16ArrayAlloc?$AA@"}
 {"/rva":2043784,"/size":0,"/vaddr":6444494728,"@id":"??_C@_0BK@GIEGNAHA@SspiDecryptAuthIdentityEx?$AA@"}
-{"/rva":2140656,"/size":0,"/vaddr":6444591600,"@id":"??_C@_0BK@KHKCPIJD@WHvDeleteVirtualProcessor?$AA@"}
+{"/rva":2140704,"/size":0,"/vaddr":6444591648,"@id":"??_C@_0BK@KHKCPIJD@WHvDeleteVirtualProcessor?$AA@"}
 {"/rva":1985616,"/size":0,"/vaddr":6444436560,"@id":"??_C@_0BK@LJJKDBBE@PeerCollabUnregisterEvent?$AA@"}
 {"/rva":2013096,"/size":0,"/vaddr":6444464040,"@id":"??_C@_0BK@ODKHNEKB@CStdStubBuffer_Disconnect?$AA@"}
 {"/rva":1745080,"/size":0,"/vaddr":6444196024,"@id":"??_C@_0BL@DPMHKNHB@UMgrQueryUserTokenFromName?$AA@"}
@@ -105,7 +105,7 @@
 {"/rva":790528,"/size":400,"/vaddr":6443241472,"@id":"RemapPredefinedHandleInternal"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"RemoveInboxInstalledStatusOfPackageForUser"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"RouterLogDeregisterW"}
-{"/rva":474720,"/size":0,"/vaddr":6442925664,"@id":"SHCreateReadOnlySharedMemoryStream"}
+{"/rva":474704,"/size":0,"/vaddr":6442925648,"@id":"SHCreateReadOnlySharedMemoryStream"}
 {"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"SHMessageBoxCheckExW"}
 {"/procedure_size":4,"/rva":473216,"/size":4,"/vaddr":6442924160,"@id":"SQLDriverConnectW"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamIUpdateLogonStatistics"}

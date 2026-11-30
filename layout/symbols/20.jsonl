@@ -45,11 +45,11 @@
 {"/rva":1626672,"/size":0,"/vaddr":6444077616,"@id":"??_C@_0CA@IKJDJENN@InternalGetWindowPropInterface2?$AA@"}
 {"/rva":1625632,"/size":0,"/vaddr":6444076576,"@id":"??_C@_0CA@JAFEMMIG@InternalIrotGetTimeOfLastChange?$AA@"}
 {"/rva":1704384,"/size":0,"/vaddr":6444155328,"@id":"??_C@_0CA@JFIFCBAP@NtGdiCreatePatternBrushInternal?$AA@"}
-{"/rva":2175584,"/size":0,"/vaddr":6444626528,"@id":"??_C@_0CB@NBDCFMGO@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5args?6@"}
+{"/rva":2175456,"/size":0,"/vaddr":6444626400,"@id":"??_C@_0CB@NBDCFMGO@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5args?6@"}
 {"/rva":2054000,"/size":0,"/vaddr":6444504944,"@id":"??_C@_0CC@LDJEPCK@UiaGetReservedMixedAttributeValu@"}
 {"/rva":2100712,"/size":0,"/vaddr":6444551656,"@id":"??_C@_0CD@FKIKIMPL@NsiRpcDeregisterChangeNotificati@"}
 {"/rva":1868224,"/size":0,"/vaddr":6444319168,"@id":"??_C@_0CD@MEJCDIEJ@DeviceCredentialScanDeploymentDa@"}
-{"/rva":1615232,"/size":0,"/vaddr":6444066176,"@id":"??_C@_0CE@JPEFANOA@ApplicationUserModelIdFromProduc@"}
+{"/rva":1615584,"/size":0,"/vaddr":6444066528,"@id":"??_C@_0CE@JPEFANOA@ApplicationUserModelIdFromProduc@"}
 {"/rva":1791336,"/size":0,"/vaddr":6444242280,"@id":"??_C@_0CG@FIELNFDA@ext?9ms?9win?9session?9usermgr?9l1?91?9@"}
 {"/rva":1829576,"/size":0,"/vaddr":6444280520,"@id":"??_C@_0CH@EIADBHBC@HandleEasMeetingResponseForAppoi@"}
 {"/rva":1806600,"/size":0,"/vaddr":6444257544,"@id":"??_C@_0CH@JKNNAICP@ext?9ms?9win?9core?9psm?9service?9l1?91@"}
@@ -92,7 +92,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"I_CryptNetSetUrlCachePreFetchInfo"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"I_NetServerSetServiceBitsEx"}
 {"/procedure_size":19,"/rva":979712,"/size":19,"/vaddr":6443430656,"@id":"InitVariantFromUInt16Array"}
-{"/rva":2360216,"/size":0,"/vaddr":6444811160,"@id":"InteractiveUserNameSpaceSeparation"}
+{"/rva":2360220,"/size":0,"/vaddr":6444811164,"@id":"InteractiveUserNameSpaceSeparation"}
 {"/rva":505268,"/size":0,"/vaddr":6442956212,"@id":"IsBaseFlushAppcompatCacheWorkerPresent"}
 {"/rva":505776,"/size":0,"/vaddr":6442956720,"@id":"IsBasepCopyEncryptionPresent"}
 {"/rva":62624,"/size":532,"/vaddr":6442513568,"@id":"LCIDToLocaleName"}
@@ -111,7 +111,7 @@
 {"/rva":660416,"/size":248,"/vaddr":6443111360,"@id":"QueryFullProcessImageNameA"}
 {"/rva":791360,"/size":48,"/vaddr":6443242304,"@id":"RegKrnGetAppKeyEventAddressInternal"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"RegWinstationSetSecurityConfig"}
-{"/rva":2309978,"/size":0,"/vaddr":6444760922,"@id":"RegisterTraceGuidsW#1"}
+{"/rva":2310010,"/size":0,"/vaddr":6444760954,"@id":"RegisterTraceGuidsW#1"}
 {"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"SHGetPerScreenResName"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SLInstallProofOfPurchase"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"ScriptStringCPtoX"}

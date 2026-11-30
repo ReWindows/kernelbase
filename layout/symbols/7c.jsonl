@@ -63,7 +63,7 @@
 {"/rva":2131808,"/size":0,"/vaddr":6444582752,"@id":"??_C@_0O@COHOBMLB@RegOpenKeyExW?$AA@"}
 {"/rva":1982896,"/size":0,"/vaddr":6444433840,"@id":"??_C@_0O@KIFHCPAK@OleUIConvertW?$AA@"}
 {"/rva":1850864,"/size":0,"/vaddr":6444301808,"@id":"??_C@_0P@LCDPOAGC@CM_Add_Res_Des?$AA@"}
-{"/rva":1753376,"/size":0,"/vaddr":6444204320,"@id":"??_C@_0P@NAGLKODH@DAD_AutoScroll?$AA@"}
+{"/rva":1753056,"/size":0,"/vaddr":6444204000,"@id":"??_C@_0P@NAGLKODH@DAD_AutoScroll?$AA@"}
 {"/rva":1814608,"/size":0,"/vaddr":6444265552,"@id":"??_C@_0P@POCPHPGH@certpoleng?4dll?$AA@"}
 {"/rva":2127952,"/size":0,"/vaddr":6444578896,"@id":"??_C@_0P@PPOFEFH@WTSCloseServer?$AA@"}
 {"/rva":2152632,"/size":0,"/vaddr":6444603576,"@id":"??_C@_15FMDCJKOC@?$AG?$CL?$AGJ?$AA?$AA@"}
@@ -116,7 +116,7 @@
 {"/rva":1581664,"/size":0,"/vaddr":6444032608,"@id":"__imp_NtReleaseMutant"}
 {"/rva":1586096,"/size":0,"/vaddr":6444037040,"@id":"__imp_RtlSetCurrentDirectory_U"}
 {"/rva":1582464,"/size":0,"/vaddr":6444033408,"@id":"__imp_sqrt"}
-{"/rva":2180040,"/size":0,"/vaddr":6444630984,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":2180072,"/size":0,"/vaddr":6444631016,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":502240,"/size":32,"/vaddr":6442953184,"@id":"__security_check_cookie"}
 {"/rva":509520,"/size":0,"/vaddr":6442960464,"@id":"api_ms_win_appmodel_state_l1_2_0_UnregisterStateLock"}
 {"/rva":509552,"/size":0,"/vaddr":6442960496,"@id":"api_ms_win_core_bicltapi_l1_1_4_BiQuerySystemStateBroadcastChannels"}
@@ -136,7 +136,7 @@
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_security_cryptoapi_l1_1_0_CryptDecrypt"}
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHCreatePropertyBagOnRegKey"}
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_GetSystemPersistedStorageItemList"}
-{"/rva":990624,"/size":0,"/vaddr":6443441568,"@id":"c_PmapEntries_api_ms_win_appmodel_runtime_internal_l1_1_3"}
+{"/rva":990640,"/size":0,"/vaddr":6443441584,"@id":"c_PmapEntries_api_ms_win_appmodel_runtime_internal_l1_1_3"}
 {"/rva":1208576,"/size":0,"/vaddr":6443659520,"@id":"c_PmapEntries_ext_ms_win_newdev_config_l1_1_3"}
 {"/rva":1216928,"/size":0,"/vaddr":6443667872,"@id":"c_PmapEntries_ext_ms_win_ntuser_menu_l1_1_3"}
 {"/rva":1276576,"/size":0,"/vaddr":6443727520,"@id":"c_PmapEntries_ext_ms_win_storage_sense_l1_2_0"}

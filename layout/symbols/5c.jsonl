@@ -18,7 +18,7 @@
 {"/rva":2074304,"/size":0,"/vaddr":6444525248,"@id":"??_C@_0BC@PIDGNPNF@ToplScheduleValid?$AA@"}
 {"/rva":1959552,"/size":0,"/vaddr":6444410496,"@id":"??_C@_0BC@PLKEHKGO@NCryptIsKeyHandle?$AA@"}
 {"/rva":2046552,"/size":0,"/vaddr":6444497496,"@id":"??_C@_0BD@CBLIMGPA@lineDeallocateCall?$AA@"}
-{"/rva":1725296,"/size":0,"/vaddr":6444176240,"@id":"??_C@_0BD@DNDPALLO@MsiGetPatchInfoExW?$AA@"}
+{"/rva":1725104,"/size":0,"/vaddr":6444176048,"@id":"??_C@_0BD@DNDPALLO@MsiGetPatchInfoExW?$AA@"}
 {"/rva":1728144,"/size":0,"/vaddr":6444179088,"@id":"??_C@_0BD@ELNMCBNM@DsFreeNgcKeyWorker?$AA@"}
 {"/rva":2082144,"/size":0,"/vaddr":6444533088,"@id":"??_C@_0BD@KPFKHHIM@WsFreeServiceProxy?$AA@"}
 {"/rva":1889352,"/size":0,"/vaddr":6444340296,"@id":"??_C@_0BE@IAMCOBAK@JetSetCurrentIndexW?$AA@"}
@@ -228,4 +228,4 @@
 {"/rva":1780320,"/size":0,"/vaddr":6444231264,"@id":"sTimeFormat_buffer"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"sqlite3_thread_cleanup"}
 {"/rva":2424896,"/size":0,"/vaddr":6444875840,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2259088,"/size":0,"/vaddr":6444710032,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259120,"/size":0,"/vaddr":6444710064,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLB"}

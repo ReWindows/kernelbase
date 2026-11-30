@@ -35,7 +35,7 @@
 {"/rva":2087272,"/size":0,"/vaddr":6444538216,"@id":"??_C@_0BI@LAPIFJHI@MiracastQueryParameters?$AA@"}
 {"/rva":1954536,"/size":0,"/vaddr":6444405480,"@id":"??_C@_0BI@MOLCILHO@TF_CreateLangBarItemMgr?$AA@"}
 {"/rva":2021912,"/size":0,"/vaddr":6444472856,"@id":"??_C@_0BJ@CFBFLDCF@SampDsChangePasswordUser?$AA@"}
-{"/rva":1753024,"/size":0,"/vaddr":6444203968,"@id":"??_C@_0BJ@DJEBBHGD@SHChangeNotifyDeregister?$AA@"}
+{"/rva":1753360,"/size":0,"/vaddr":6444204304,"@id":"??_C@_0BJ@DJEBBHGD@SHChangeNotifyDeregister?$AA@"}
 {"/rva":1640512,"/size":0,"/vaddr":6444091456,"@id":"??_C@_0BJ@FFEDDLPL@RtlLocateExtendedFeature?$AA@"}
 {"/rva":2130440,"/size":0,"/vaddr":6444581384,"@id":"??_C@_0BJ@MFOAIHCF@SetServiceObjectSecurity?$AA@"}
 {"/rva":2107344,"/size":0,"/vaddr":6444558288,"@id":"??_C@_0BJ@NNHBDLO@sqlite3_create_collation?$AA@"}
@@ -109,7 +109,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"GetPropW"}
 {"/rva":264576,"/size":144,"/vaddr":6442715520,"@id":"GetUserDefaultLocaleName"}
 {"/rva":802176,"/size":0,"/vaddr":6443253120,"@id":"GetWsChangesEx"}
-{"/rva":2297966,"/size":0,"/vaddr":6444748910,"@id":"HeapAlloc"}
+{"/rva":2297998,"/size":0,"/vaddr":6444748942,"@id":"HeapAlloc"}
 {"/procedure_size":6,"/rva":473136,"/size":6,"/vaddr":6442924080,"@id":"HidP_GetUsagesEx"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"IECompatLogFileUploadNoPath"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"IERegisterXMLNS"}

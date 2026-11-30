@@ -63,7 +63,7 @@
 {"/rva":2050456,"/size":0,"/vaddr":6444501400,"@id":"??_C@_0P@LFCIKKJO@TpmIsActivated?$AA@"}
 {"/rva":2151376,"/size":0,"/vaddr":6444602320,"@id":"??_C@_15LLHAMDKA@0?$II0?$IK?$AA?$AA@"}
 {"/rva":2150868,"/size":0,"/vaddr":6444601812,"@id":"??_C@_15OOHLKIDD@?$AF?Y?$AF?Y?$AA?$AA@"}
-{"/rva":2177104,"/size":0,"/vaddr":6444628048,"@id":"??_C@_1EI@LJIHGMEF@?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?2?$AAN?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe?$AAS?$AAe?$AAp?$AAa?$AAr?$AAa?$AAt@"}
+{"/rva":2177232,"/size":0,"/vaddr":6444628176,"@id":"??_C@_1EI@LJIHGMEF@?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?2?$AAN?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe?$AAS?$AAe?$AAp?$AAa?$AAr?$AAa?$AAt@"}
 {"/rva":1776192,"/size":0,"/vaddr":6444227136,"@id":"??_C@_1IA@JDFHEGFP@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAs?$AA?5?$AAt?$AAh?$AAe?$AA?5?$AAp?$AAo?$AAs?$AAs?$AAi?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AA?5?$AAo?$AAf?$AA?5?$AAU?$AAs?$AAe?$AAr?$AAM@"}
 {"/rva":2139872,"/size":0,"/vaddr":6444590816,"@id":"??_C@_1MA@OPEBJJNK@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?5?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs?$AA?2@"}
 {"/rva":272888,"/size":0,"/vaddr":6442723832,"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0AEAVStringBuffer@Common@@@Z"}
@@ -109,7 +109,7 @@
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"OverrideColorCurrentUser"}
 {"/rva":899152,"/size":96,"/vaddr":6443350096,"@id":"PcwCompleteNotification"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PolicyManager_GetPolicyString"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"SHILCreateFromPath"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"SHILCreateFromPath"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SHRunIndirectRegClientCommand"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamiChangePasswordUser"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SdbApphelpNotifyEx"}
@@ -218,5 +218,5 @@
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_ZoneCheckUrlExW"}
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtGetQueryInfo"}
 {"/rva":510304,"/size":0,"/vaddr":6442961248,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetTimePickerSelection"}
-{"/rva":2259656,"/size":0,"/vaddr":6444710600,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259688,"/size":0,"/vaddr":6444710632,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":2425624,"/size":0,"/vaddr":6444876568,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLA"}

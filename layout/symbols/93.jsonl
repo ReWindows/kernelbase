@@ -85,7 +85,7 @@
 {"/rva":2152320,"/size":0,"/vaddr":6444603264,"@id":"??_C@_15EHGCILMJ@?$AF?c?$AF?$LM?$AA?$AA@"}
 {"/rva":2154672,"/size":0,"/vaddr":6444605616,"@id":"??_C@_15ODLOJPOE@?$AGD?$AG?$CD?$AA?$AA@"}
 {"/rva":2129264,"/size":0,"/vaddr":6444580208,"@id":"??_C@_19KJDPNGCF@?$AA?4?$AAx?$AAl?$AAt?$AA?$AA@"}
-{"/rva":2179976,"/size":0,"/vaddr":6444630920,"@id":"??_C@_1CC@FEPMIPGD@?$AA?2?$AAM?$AAe?$AAd?$AAi?$AAa?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":2179984,"/size":0,"/vaddr":6444630928,"@id":"??_C@_1CC@FEPMIPGD@?$AA?2?$AAM?$AAe?$AAd?$AAi?$AAa?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":2161488,"/size":0,"/vaddr":6444612432,"@id":"??_C@_1CK@FNNPHIEK@?$AAG?$AAe?$AAt?$AAS?$AAh?$AAa?$AAr?$AAe?$AAd?$AAL?$AAo?$AAc?$AAa?$AAl?$AAF?$AAo?$AAl?$AAd?$AAe?$AAr?$AA?$AA@"}
 {"/rva":1777360,"/size":0,"/vaddr":6444228304,"@id":"??_C@_1EA@FKMMAPAF@?$AAS?$AAw?$AAi?$AAt?$AAc?$AAh?$AAe?$AAd?$AAG?$AAe?$AAt?$AAF?$AAi?$AAl?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AAI?$AAn?$AAf?$AAo?$AA_?$AAW?$AAi?$AAn?$AA8?$AA?$AA@"}
 {"/rva":2162672,"/size":0,"/vaddr":6444613616,"@id":"??_C@_1EG@EHNAOOPD@?$AAU?$AAn?$AAs?$AAu?$AAb?$AAs?$AAc?$AAr?$AAi?$AAb?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAN?$AAo?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi@"}
@@ -127,7 +127,7 @@
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"HTTP2SocketTransportChannel__ReceiveComplete"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"HTTP_Recv"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"IAS_Close"}
-{"/rva":474816,"/size":0,"/vaddr":6442925760,"@id":"IStream_ReadStrLong"}
+{"/rva":474800,"/size":0,"/vaddr":6442925744,"@id":"IStream_ReadStrLong"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"IntPstMapCertificateToProvider"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"IsDPLInEffect"}
 {"/rva":748036,"/size":132,"/vaddr":6443198980,"@id":"IsValidCurrencyFormat"}
@@ -147,7 +147,7 @@
 {"/rva":171224,"/size":212,"/vaddr":6442622168,"@id":"RtlStringCchCatW"}
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"RtwqPutWorkItem"}
 {"/procedure_size":15,"/rva":472768,"/size":15,"/vaddr":6442923712,"@id":"SHCoCreateInstance"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"SHCreateConditionFactory"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"SHCreateConditionFactory"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SHLogILFromFSIL"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SampRemoveUserFromGroup"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamrCloseHandle"}
@@ -196,7 +196,7 @@
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_security_cryptoapi_l1_1_0_CryptDuplicateHash"}
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_service_winsvc_l1_1_0_StartServiceA"}
 {"/rva":1089008,"/size":0,"/vaddr":6443539952,"@id":"c_OmapEntries_api_ms_win_shlwapi_winrt_storage_l1_1_0"}
-{"/rva":1247936,"/size":0,"/vaddr":6443698880,"@id":"c_OmapEntries_ext_ms_win_rtcore_ntuser_cursor_l1_1_0"}
+{"/rva":1247808,"/size":0,"/vaddr":6443698752,"@id":"c_OmapEntries_ext_ms_win_rtcore_ntuser_cursor_l1_1_0"}
 {"/rva":1332648,"/size":0,"/vaddr":6443783592,"@id":"c_Omap_coml2"}
 {"/rva":1272400,"/size":0,"/vaddr":6443723344,"@id":"c_Omap_ext_ms_win_shell_shell32_l1_2_2"}
 {"/rva":1113376,"/size":0,"/vaddr":6443564320,"@id":"c_PmapEntries_ext_ms_win_branding_winbrand_l1_1_2"}
@@ -243,7 +243,7 @@
 {"/rva":509728,"/size":0,"/vaddr":6442960672,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_Wwan2WriteDeviceServiceData"}
 {"/rva":510304,"/size":0,"/vaddr":6442961248,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetDatePickerSelection"}
 {"/procedure_size":6,"/rva":474880,"/size":6,"/vaddr":6442925824,"@id":"lineGetCallStatus"}
-{"/rva":2347136,"/size":0,"/vaddr":6444798080,"@id":"slash"}
+{"/rva":2347120,"/size":0,"/vaddr":6444798064,"@id":"slash"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_bind_int64"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_bind_value"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"sqlite3_result_blob64"}

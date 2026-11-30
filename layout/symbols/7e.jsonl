@@ -143,7 +143,7 @@
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WinHttpReadProxySettings"}
 {"/procedure_size":6,"/rva":475280,"/size":6,"/vaddr":6442926224,"@id":"WsCreateXmlBuffer"}
 {"/procedure_size":218,"/rva":232124,"/size":218,"/vaddr":6442683068,"@id":"_PrivOpenNonRelativeUSKeyW"}
-{"/rva":2252072,"/size":0,"/vaddr":6444703016,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_registry_l1_1_0_dll"}
+{"/rva":2252104,"/size":0,"/vaddr":6444703048,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_registry_l1_1_0_dll"}
 {"/rva":1585568,"/size":0,"/vaddr":6444036512,"@id":"__imp_NtQueueApcThread"}
 {"/rva":1581304,"/size":0,"/vaddr":6444032248,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
 {"/rva":512086,"/size":12,"/vaddr":6442963030,"@id":"__imp_load_BasepGetAppCompatData"}
@@ -186,7 +186,7 @@
 {"/rva":1124064,"/size":0,"/vaddr":6443575008,"@id":"c_Pmap_ext_ms_win_com_ole32_l1_1_5"}
 {"/rva":1132352,"/size":0,"/vaddr":6443583296,"@id":"c_Pmap_ext_ms_win_devmgmt_policy_l1_1_0"}
 {"/rva":1136272,"/size":0,"/vaddr":6443587216,"@id":"c_Pmap_ext_ms_win_dx_ddraw_l1_1_0"}
-{"/rva":1186080,"/size":0,"/vaddr":6443637024,"@id":"c_Pmap_ext_ms_win_gpapi_grouppolicy_l1_1_0"}
+{"/rva":1186464,"/size":0,"/vaddr":6443637408,"@id":"c_Pmap_ext_ms_win_gpapi_grouppolicy_l1_1_0"}
 {"/rva":1238160,"/size":0,"/vaddr":6443689104,"@id":"c_Pmap_ext_ms_win_odbc_odbc32_l1_1_0"}
 {"/rva":1330536,"/size":0,"/vaddr":6443781480,"@id":"c_Pmap_httpprxp"}
 {"/rva":1328280,"/size":0,"/vaddr":6443779224,"@id":"c_Pmap_pautoenr"}

@@ -47,7 +47,7 @@
 {"/rva":2074456,"/size":0,"/vaddr":6444525400,"@id":"??_C@_0BL@FDOFJBAO@ToplScheduleExportReadonly?$AA@"}
 {"/rva":2072936,"/size":0,"/vaddr":6444523880,"@id":"??_C@_0BL@ONGCLBAH@GetFileVersionInfoByHandle?$AA@"}
 {"/rva":2031672,"/size":0,"/vaddr":6444482616,"@id":"??_C@_0BL@PFANGBLH@SetupDiGetClassPropertyExW?$AA@"}
-{"/rva":1647560,"/size":0,"/vaddr":6444098504,"@id":"??_C@_0BM@CMHAKCPA@D3DKMTGetMemoryBudgetTarget?$AA@"}
+{"/rva":1647632,"/size":0,"/vaddr":6444098576,"@id":"??_C@_0BM@CMHAKCPA@D3DKMTGetMemoryBudgetTarget?$AA@"}
 {"/rva":2069952,"/size":0,"/vaddr":6444520896,"@id":"??_C@_0BM@NGMBLPHG@ScriptSubstituteSingleGlyph?$AA@"}
 {"/rva":1614712,"/size":0,"/vaddr":6444065656,"@id":"??_C@_0BN@JEKIHCGJ@GetPackageOSMaxVersionTested?$AA@"}
 {"/rva":1934904,"/size":0,"/vaddr":6444385848,"@id":"??_C@_0BN@NKBODKOA@LsaIModifyPerformanceCounter?$AA@"}
@@ -102,7 +102,7 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"HNetCfgStartSharing"}
 {"/rva":416224,"/size":32,"/vaddr":6442867168,"@id":"HeapValidate"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"InSendMessageEx"}
-{"/rva":2299121,"/size":0,"/vaddr":6444750065,"@id":"InterlockedPushEntrySList"}
+{"/rva":2299153,"/size":0,"/vaddr":6444750097,"@id":"InterlockedPushEntrySList"}
 {"/rva":505268,"/size":0,"/vaddr":6442956212,"@id":"IsBaseDumpAppcompatCacheWorkerPresent"}
 {"/rva":80544,"/size":112,"/vaddr":6442531488,"@id":"IsGuidNull"}
 {"/rva":898000,"/size":80,"/vaddr":6443348944,"@id":"IsSideloadingEnabled"}

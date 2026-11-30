@@ -95,7 +95,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"DevObjCreateDeviceInfoList"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"DriverPackageEnumDriversW"}
 {"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"EdpAuditRead"}
-{"/rva":2285864,"/size":0,"/vaddr":6444736808,"@id":"EnterCriticalSection"}
+{"/rva":2285896,"/size":0,"/vaddr":6444736840,"@id":"EnterCriticalSection"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"FlushPrinter"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"FwAllocCheckSize"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"FwRegDeleteAllValues"}

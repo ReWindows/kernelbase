@@ -113,7 +113,7 @@
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"ClearDestinationList"}
 {"/rva":402976,"/size":16,"/vaddr":6442853920,"@id":"ConvertThreadToFiber"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CreateGroupEx"}
-{"/rva":2284557,"/size":0,"/vaddr":6444735501,"@id":"DecodePointer"}
+{"/rva":2284589,"/size":0,"/vaddr":6444735533,"@id":"DecodePointer"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"DevObjSetDeviceRegistryProperty"}
 {"/rva":473968,"/size":0,"/vaddr":6442924912,"@id":"DnsConnectionGetProxyInfo"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"EnterprisePolicyManagerStore_SetProviderContextSidAreaPolicyValue"}
@@ -171,7 +171,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"UpdateWindowTrackingInfo"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"VaultGetItem"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WFDCancelOpenSessionInt"}
-{"/procedure_size":10,"/rva":474656,"/size":10,"/vaddr":6442925600,"@id":"WMCreateSyncReader"}
+{"/procedure_size":10,"/rva":474864,"/size":10,"/vaddr":6442925808,"@id":"WMCreateSyncReader"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"WcsGetDefaultColorProfileSize"}
 {"/procedure_size":26,"/rva":285116,"/size":26,"/vaddr":6442736060,"@id":"WerpHeapUnLock"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WlanSetProfileEapXmlUserData"}
@@ -206,7 +206,7 @@
 {"/rva":509728,"/size":0,"/vaddr":6442960672,"@id":"api_ms_win_service_private_l1_1_0_I_QueryTagInformation"}
 {"/rva":509728,"/size":0,"/vaddr":6442960672,"@id":"api_ms_win_service_private_l1_1_0_SubscribeServiceChangeNotifications"}
 {"/rva":1332216,"/size":0,"/vaddr":6443783160,"@id":"c_Omap_d3d12"}
-{"/rva":1209392,"/size":0,"/vaddr":6443660336,"@id":"c_PmapEntries_ext_ms_win_ntuser_caret_l1_1_0"}
+{"/rva":1209408,"/size":0,"/vaddr":6443660352,"@id":"c_PmapEntries_ext_ms_win_ntuser_caret_l1_1_0"}
 {"/rva":1211920,"/size":0,"/vaddr":6443662864,"@id":"c_PmapEntries_ext_ms_win_ntuser_draw_l1_1_2"}
 {"/rva":1332120,"/size":0,"/vaddr":6443783064,"@id":"c_Pmap_davhlpr"}
 {"/rva":1097696,"/size":0,"/vaddr":6443548640,"@id":"c_Pmap_ext_ms_onecore_mpc_input_l1_1_0"}

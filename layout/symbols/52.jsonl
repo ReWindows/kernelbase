@@ -1,7 +1,7 @@
 {"/rva":2169440,"/size":0,"/vaddr":6444620384,"@id":"??_C@_07MPLOLECB@Sid?5?$CFws?$AA@"}
 {"/rva":1719568,"/size":0,"/vaddr":6444170512,"@id":"??_C@_07NHLKNDLA@WinExec?$AA@"}
 {"/rva":1970680,"/size":0,"/vaddr":6444421624,"@id":"??_C@_09ILFABABM@DsGetSpnW?$AA@"}
-{"/rva":1627144,"/size":0,"/vaddr":6444078088,"@id":"??_C@_0BA@BHCFKLMB@QueryDosDeviceA?$AA@"}
+{"/rva":1627232,"/size":0,"/vaddr":6444078176,"@id":"??_C@_0BA@BHCFKLMB@QueryDosDeviceA?$AA@"}
 {"/rva":1983920,"/size":0,"/vaddr":6444434864,"@id":"??_C@_0BA@FONIFFKE@PeerPnrpStartup?$AA@"}
 {"/rva":1922912,"/size":0,"/vaddr":6444373856,"@id":"??_C@_0BA@LJLBAODB@HttpDeclarePush?$AA@"}
 {"/rva":1954984,"/size":0,"/vaddr":6444405928,"@id":"??_C@_0BB@EJMAEOC@CtfImeProcessKey?$AA@"}
@@ -61,7 +61,7 @@
 {"/rva":2151488,"/size":0,"/vaddr":6444602432,"@id":"??_C@_15EHDNMINK@?$AD?$LM?$AAA?$AA?$AA@"}
 {"/rva":2154224,"/size":0,"/vaddr":6444605168,"@id":"??_C@_15HBCOKKHH@?$PM?U?$AGJ?$AA?$AA@"}
 {"/rva":1598952,"/size":0,"/vaddr":6444049896,"@id":"??_C@_1BG@JEHLEJDO@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
-{"/rva":2176248,"/size":0,"/vaddr":6444627192,"@id":"??_C@_1CC@EIHGKOOD@?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2?$AAU?$AAN?$AAC?$AA?2?$AA?$AA@"}
+{"/rva":2176264,"/size":0,"/vaddr":6444627208,"@id":"??_C@_1CC@EIHGKOOD@?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2?$AAU?$AAN?$AAC?$AA?2?$AA?$AA@"}
 {"/rva":2150304,"/size":0,"/vaddr":6444601248,"@id":"??_C@_1EM@ONGNFEAJ@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAt?$AAi?$AAo?$AAn?$AAa?$AAl?$AA?2?$AAC?$AAa?$AAl?$AAe@"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"?CStdAsyncStubBuffer_Invoke@@YAJPEAUIRpcStubBuffer@@PEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
 {"/rva":52048,"/size":0,"/vaddr":6442502992,"@id":"?DetectDots@URL@@QEAAKPEAPEBG@Z"}
@@ -221,4 +221,4 @@
 {"/rva":1290568,"/size":0,"/vaddr":6443741512,"@id":"iMeasure"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"sqlite3_result_null"}
 {"/procedure_size":6,"/rva":386320,"/size":6,"/vaddr":6442837264,"@id":"waveInClose"}
-{"/rva":2253736,"/size":0,"/vaddr":6444704680,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2253768,"/size":0,"/vaddr":6444704712,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLN"}

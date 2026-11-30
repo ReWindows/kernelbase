@@ -60,7 +60,7 @@
 {"/rva":1899056,"/size":0,"/vaddr":6444350000,"@id":"??_C@_0CG@OFNHLIB@FveResetTpmDictionaryAttackParam@"}
 {"/rva":1896880,"/size":0,"/vaddr":6444347824,"@id":"??_C@_0CI@IDEOLDAP@NetworkIsolationDeleteUserAppCon@"}
 {"/rva":1764320,"/size":0,"/vaddr":6444215264,"@id":"??_C@_0DK@PCDKFFHO@onecore?2base?2appmodel?2statemanag@"}
-{"/rva":2176688,"/size":0,"/vaddr":6444627632,"@id":"??_C@_0GD@KCIDLACL@SXS?3?5?$CFs?5?9?5Failing?5thread?5create?5@"}
+{"/rva":2176832,"/size":0,"/vaddr":6444627776,"@id":"??_C@_0GD@KCIDLACL@SXS?3?5?$CFs?5?9?5Failing?5thread?5create?5@"}
 {"/rva":1941056,"/size":0,"/vaddr":6444392000,"@id":"??_C@_0L@CPPHFJGK@MFllMulDiv?$AA@"}
 {"/rva":1966816,"/size":0,"/vaddr":6444417760,"@id":"??_C@_0M@JOKIPFAO@NameMatched?$AA@"}
 {"/rva":2062336,"/size":0,"/vaddr":6444513280,"@id":"??_C@_0M@MOMGNEMP@GetWindowDC?$AA@"}
@@ -118,7 +118,7 @@
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"NsiGetAllParameters"}
 {"/rva":1780600,"/size":0,"/vaddr":6444231544,"@id":"NumShape_buffer"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"PRShowSaveFromMsginaW"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"PSGetPropertyDescriptionByName"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"PSGetPropertyDescriptionByName"}
 {"/rva":404128,"/size":32,"/vaddr":6442855072,"@id":"PerfpFree"}
 {"/procedure_size":10,"/rva":977824,"/size":10,"/vaddr":6443428768,"@id":"PropVariantToInt16Vector"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"QueryServiceConfig2W"}
@@ -134,7 +134,7 @@
 {"/rva":901984,"/size":48,"/vaddr":6443352928,"@id":"StmAlignSize"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"SyncGetDeviceUniqueID"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"ToplSTHeapCostReduced"}
-{"/rva":2316077,"/size":0,"/vaddr":6444767021,"@id":"TryAcquireSRWLockExclusive"}
+{"/rva":2316109,"/size":0,"/vaddr":6444767053,"@id":"TryAcquireSRWLockExclusive"}
 {"/procedure_size":168,"/rva":494564,"/size":168,"/vaddr":6442945508,"@id":"URL::FeedPort"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WFDSvcLowPrivConnectSessionInt"}
 {"/rva":280424,"/size":396,"/vaddr":6442731368,"@id":"WerpRegisterRuntimeExceptionModule"}

@@ -6,7 +6,7 @@
 {"/rva":1928840,"/size":0,"/vaddr":6444379784,"@id":"??_C@_0BB@KMFLAOGJ@GetBestInterface?$AA@"}
 {"/rva":1980736,"/size":0,"/vaddr":6444431680,"@id":"??_C@_0BB@PCIMLAAE@CoGetCallContext?$AA@"}
 {"/rva":1863128,"/size":0,"/vaddr":6444314072,"@id":"??_C@_0BC@KFLGGLEL@SystemFunction014?$AA@"}
-{"/rva":1725696,"/size":0,"/vaddr":6444176640,"@id":"??_C@_0BC@OAFEHNBF@MsiRemovePatchesW?$AA@"}
+{"/rva":1725504,"/size":0,"/vaddr":6444176448,"@id":"??_C@_0BC@OAFEHNBF@MsiRemovePatchesW?$AA@"}
 {"/rva":1910216,"/size":0,"/vaddr":6444361160,"@id":"??_C@_0BD@FCIHDPNL@FaxPrintCoverPageW?$AA@"}
 {"/rva":2014664,"/size":0,"/vaddr":6444465608,"@id":"??_C@_0BD@FKPJEMJF@RtwqCancelWorkItem?$AA@"}
 {"/rva":1859024,"/size":0,"/vaddr":6444309968,"@id":"??_C@_0BE@FFCKJGFH@CertEnumCRLsInStore?$AA@"}

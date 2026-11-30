@@ -140,7 +140,7 @@
 {"/rva":928496,"/size":80,"/vaddr":6443379440,"@id":"QueryVirtualMemoryInformation"}
 {"/procedure_size":6,"/rva":474208,"/size":6,"/vaddr":6442925152,"@id":"RpcBindingToStringBindingA"}
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"RtwqGetWorkQueueMMCSSPriority"}
-{"/rva":474688,"/size":0,"/vaddr":6442925632,"@id":"SHCreateIconImageList"}
+{"/rva":474672,"/size":0,"/vaddr":6442925616,"@id":"SHCreateIconImageList"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"SamIFree_UserInternal6Information"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"SampInvalidateDomainCache"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"SendMessageCallbackA"}

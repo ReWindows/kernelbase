@@ -71,7 +71,7 @@
 {"/rva":1881448,"/size":0,"/vaddr":6444332392,"@id":"??_C@_0P@HHFOAEMI@GetGadgetStyle?$AA@"}
 {"/rva":1696744,"/size":0,"/vaddr":6444147688,"@id":"??_C@_0P@KDAIIEFP@XInputSetState?$AA@"}
 {"/rva":1751728,"/size":0,"/vaddr":6444202672,"@id":"??_C@_1DG@CEHOMOPM@?$AAP?$AAl?$AAa?$AAc?$AAe?$AAh?$AAo?$AAl?$AAd?$AAe?$AAr?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AAr?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":2179392,"/size":0,"/vaddr":6444630336,"@id":"??_C@_1EK@BFDNIFFD@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2?$AA?$CK?$AA_?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4?$AA3?$AA2@"}
+{"/rva":2179280,"/size":0,"/vaddr":6444630224,"@id":"??_C@_1EK@BFDNIFFD@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2?$AA?$CK?$AA_?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4?$AA3?$AA2@"}
 {"/rva":2167800,"/size":0,"/vaddr":6444618744,"@id":"??_C@_1O@DBJBLCKN@?$AAx?$AA8?$AA6?$AAa?$AA6?$AA4?$AA?$AA@"}
 {"/rva":427976,"/size":0,"/vaddr":6442878920,"@id":"?AppModelPolicy_GetPolicy_Internal@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@PEAU_PS_PKG_CLAIM@@PEA_K@Z"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"?CDPGetActivityStoreForAccount@@YAJPEAPEAXPEAPEAPEAX@Z"}

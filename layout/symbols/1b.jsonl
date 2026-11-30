@@ -12,7 +12,7 @@
 {"/rva":2010904,"/size":0,"/vaddr":6444461848,"@id":"??_C@_0BD@HKNOFDND@RpcExceptionFilter?$AA@"}
 {"/rva":1983576,"/size":0,"/vaddr":6444434520,"@id":"??_C@_0BD@HMCJHEHD@OneXIndicatePacket?$AA@"}
 {"/rva":1919824,"/size":0,"/vaddr":6444370768,"@id":"??_C@_0BD@HNOJPCNI@GdipAddPathEllipse?$AA@"}
-{"/rva":1627080,"/size":0,"/vaddr":6444078024,"@id":"??_C@_0BD@LAMCFDPO@GetVolumePathNameA?$AA@"}
+{"/rva":1627168,"/size":0,"/vaddr":6444078112,"@id":"??_C@_0BD@LAMCFDPO@GetVolumePathNameA?$AA@"}
 {"/rva":1626880,"/size":0,"/vaddr":6444077824,"@id":"??_C@_0BD@NKFAFIPH@RecordFeatureUsage?$AA@"}
 {"/rva":1895088,"/size":0,"/vaddr":6444346032,"@id":"??_C@_0BE@IALBLJGP@EfsClientGetKeyInfo?$AA@"}
 {"/rva":1698280,"/size":0,"/vaddr":6444149224,"@id":"??_C@_0BE@INNMGCG@ColorCorrectPalette?$AA@"}
@@ -124,7 +124,7 @@
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"SamIFree_SAMPR_ENUMERATION_BUFFER"}
 {"/procedure_size":11,"/rva":474480,"/size":11,"/vaddr":6442925424,"@id":"SampLogPrint"}
 {"/rva":370112,"/size":208,"/vaddr":6442821056,"@id":"SetEnvironmentStringsW"}
-{"/rva":2312688,"/size":0,"/vaddr":6444763632,"@id":"SetEventWhenCallbackReturns"}
+{"/rva":2312720,"/size":0,"/vaddr":6444763664,"@id":"SetEventWhenCallbackReturns"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"SpFileQueueGetFlags"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"StackWalk64"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"TraceRegisterExW"}

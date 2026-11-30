@@ -12,7 +12,7 @@
 {"/rva":1854832,"/size":0,"/vaddr":6444305776,"@id":"??_C@_0BD@JHLEBIMK@GetRelevantLocales?$AA@"}
 {"/rva":2094944,"/size":0,"/vaddr":6444545888,"@id":"??_C@_0BD@KPCFAGDL@InternetCreateUrlA?$AA@"}
 {"/rva":1712632,"/size":0,"/vaddr":6444163576,"@id":"??_C@_0BD@LHPDBBHJ@PlayMetaFileRecord?$AA@"}
-{"/rva":1725344,"/size":0,"/vaddr":6444176288,"@id":"??_C@_0BD@LPFBFPAK@MsiGetProductInfoW?$AA@"}
+{"/rva":1725152,"/size":0,"/vaddr":6444176096,"@id":"??_C@_0BD@LPFBFPAK@MsiGetProductInfoW?$AA@"}
 {"/rva":2004752,"/size":0,"/vaddr":6444455696,"@id":"??_C@_0BD@NLKMNH@RasSrvAddPropPages?$AA@"}
 {"/rva":1866712,"/size":0,"/vaddr":6444317656,"@id":"??_C@_0BD@OPLHFNFD@SymEnumTypesByName?$AA@"}
 {"/rva":1729128,"/size":0,"/vaddr":6444180072,"@id":"??_C@_0BD@PBJHDMFP@CheckMenuRadioItem?$AA@"}
@@ -57,7 +57,7 @@
 {"/rva":2126024,"/size":0,"/vaddr":6444576968,"@id":"??_C@_0BN@GFPEFMJI@WSDCreateDiscoveryPublisher2?$AA@"}
 {"/rva":1724464,"/size":0,"/vaddr":6444175408,"@id":"??_C@_0BN@OEFBNLAH@MsaUser_CallerIsLoggedOnUser?$AA@"}
 {"/rva":2045400,"/size":0,"/vaddr":6444496344,"@id":"??_C@_0BO@EIELKNGM@SebCreateMobileBroadbandEvent?$AA@"}
-{"/rva":1627104,"/size":0,"/vaddr":6444078048,"@id":"??_C@_0CB@GHFMBDGF@GetVolumePathNamesForVolumeNameA@"}
+{"/rva":1627192,"/size":0,"/vaddr":6444078136,"@id":"??_C@_0CB@GHFMBDGF@GetVolumePathNamesForVolumeNameA@"}
 {"/rva":1741384,"/size":0,"/vaddr":6444192328,"@id":"??_C@_0CC@PGBPJOML@CredUIInternalConfirmCredentials@"}
 {"/rva":1752672,"/size":0,"/vaddr":6444203616,"@id":"??_C@_0CD@HFIPDJBF@SettingSync_IsBackupRestoreEnabl@"}
 {"/rva":1617840,"/size":0,"/vaddr":6444068784,"@id":"??_C@_0CF@OJOFEIGO@AppPolicyGetProcessTerminationMe@"}
@@ -92,7 +92,7 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"CreateEnvBlock"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"CreateIpNetEntry2"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CreatePalette"}
-{"/rva":474704,"/size":0,"/vaddr":6442925648,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle"}
+{"/rva":474688,"/size":0,"/vaddr":6442925632,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CreateWindowExA"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CryptImportPublicKeyInfoEx"}
 {"/procedure_size":4,"/rva":473216,"/size":4,"/vaddr":6442924160,"@id":"DPA_InsertPtr"}
@@ -128,7 +128,7 @@
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"MFCreateMuxStreamSample"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"MFGetSystemTime"}
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"MFIsLocallyRegisteredSchemeHandler"}
-{"/procedure_size":10,"/rva":474720,"/size":10,"/vaddr":6442925664,"@id":"MkParseDisplayName"}
+{"/procedure_size":10,"/rva":474704,"/size":10,"/vaddr":6442925648,"@id":"MkParseDisplayName"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"MprAdminAddRoutingDomain"}
 {"/rva":461376,"/size":112,"/vaddr":6442912320,"@id":"OpenStateExplicitForUserSidString"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerCollabInviteEndpoint"}

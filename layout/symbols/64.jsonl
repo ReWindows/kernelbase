@@ -71,7 +71,7 @@
 {"/rva":2102912,"/size":0,"/vaddr":6444553856,"@id":"??_C@_0M@FDPAFKL@AddPrinterW?$AA@"}
 {"/rva":1649752,"/size":0,"/vaddr":6444100696,"@id":"??_C@_0M@JAFFEICM@midiInGetID?$AA@"}
 {"/rva":1786112,"/size":0,"/vaddr":6444237056,"@id":"??_C@_0N@BBCKHBCL@iphlpapi?4dll?$AA@"}
-{"/rva":1753432,"/size":0,"/vaddr":6444204376,"@id":"??_C@_0N@NGBMECIP@DAD_DragMove?$AA@"}
+{"/rva":1753112,"/size":0,"/vaddr":6444204056,"@id":"??_C@_0N@NGBMECIP@DAD_DragMove?$AA@"}
 {"/rva":1756000,"/size":0,"/vaddr":6444206944,"@id":"??_C@_0O@OFIGPIGO@WerStoreClose?$AA@"}
 {"/rva":2063728,"/size":0,"/vaddr":6444514672,"@id":"??_C@_0O@OPFOGHA@GetClassLongW?$AA@"}
 {"/rva":1707648,"/size":0,"/vaddr":6444158592,"@id":"??_C@_0P@FDCIKIB@NtGdiEngLineTo?$AA@"}
@@ -140,7 +140,7 @@
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"Shim_CoCreateInstance"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SpcGetCertFromKey"}
 {"/procedure_size":361,"/rva":452696,"/size":361,"/vaddr":6442903640,"@id":"StateEnumerator<AtomSettingsItemFetcher>::EnumerateNextItem"}
-{"/rva":474656,"/size":0,"/vaddr":6442925600,"@id":"StrRetToBSTR"}
+{"/rva":474864,"/size":0,"/vaddr":6442925808,"@id":"StrRetToBSTR"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"UnregisterCurrentWindowChangeListener"}
 {"/rva":984576,"/size":0,"/vaddr":6443435520,"@id":"WTSEnumerateProcessesExW"}
 {"/rva":984576,"/size":0,"/vaddr":6443435520,"@id":"WTSSetListenerSecurityA"}

@@ -89,7 +89,7 @@
 {"/procedure_size":25,"/rva":980544,"/size":25,"/vaddr":6443431488,"@id":"GetClusterInformation"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"GetConfigurationName"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"GetShellWindow"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"GetSortedEndpointPairs"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"GetSortedEndpointPairs"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"HICON_UserFree64"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"HttpWebSocketShutdown"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"ILCreateFromPathW"}
@@ -107,7 +107,7 @@
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"RouterLogEventW"}
 {"/procedure_size":6,"/rva":474208,"/size":6,"/vaddr":6442925152,"@id":"RpcBindingSetAuthInfoExW"}
 {"/rva":397488,"/size":112,"/vaddr":6442848432,"@id":"SHCoCreateInstance#1"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"SHGetSpecialFolderLocation"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"SHGetSpecialFolderLocation"}
 {"/procedure_size":4,"/rva":473216,"/size":4,"/vaddr":6442924160,"@id":"SHHandleUpdateImage"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SHSetFolderPathA"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SHSimpleIDListFromPath"}

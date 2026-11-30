@@ -24,7 +24,7 @@
 {"/rva":2003432,"/size":0,"/vaddr":6444454376,"@id":"??_C@_0BH@EAMFHDNO@RasQuerySharedAutoDial?$AA@"}
 {"/rva":2108224,"/size":0,"/vaddr":6444559168,"@id":"??_C@_0BH@HEKCIIEN@sqlite3_clear_bindings?$AA@"}
 {"/rva":1694120,"/size":0,"/vaddr":6444145064,"@id":"??_C@_0BH@NCPBFPAP@DMUI_SyncMLAlertShowUI?$AA@"}
-{"/rva":1664528,"/size":0,"/vaddr":6444115472,"@id":"??_C@_0BH@PCADDKLJ@SHCreateAutoListWithID?$AA@"}
+{"/rva":1664784,"/size":0,"/vaddr":6444115728,"@id":"??_C@_0BH@PCADDKLJ@SHCreateAutoListWithID?$AA@"}
 {"/rva":1971712,"/size":0,"/vaddr":6444422656,"@id":"??_C@_0BH@POOIDMKJ@NtdsPrepareForDemotion?$AA@"}
 {"/rva":1923936,"/size":0,"/vaddr":6444374880,"@id":"??_C@_0BJ@COBNNNBM@IEGetProtectedModeCookie?$AA@"}
 {"/rva":1712000,"/size":0,"/vaddr":6444162944,"@id":"??_C@_0BJ@FJIAPOK@NtGdiSetUMPDSandboxState?$AA@"}
@@ -96,7 +96,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"GetOldestEventLogRecord"}
 {"/rva":472528,"/size":0,"/vaddr":6442923472,"@id":"GetOverlappedResult_Vista"}
 {"/rva":140416,"/size":336,"/vaddr":6442591360,"@id":"GetPackageVolumeSisPath"}
-{"/rva":2297100,"/size":0,"/vaddr":6444748044,"@id":"GetTraceEnableLevel#1"}
+{"/rva":2297132,"/size":0,"/vaddr":6444748076,"@id":"GetTraceEnableLevel#1"}
 {"/rva":37700,"/size":156,"/vaddr":6442488644,"@id":"GetUnicodeFileInfo"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"GetWindowDisplayAffinity"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"GetWindowLongW"}
@@ -136,7 +136,7 @@
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"ThemeUserLogoff"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"TpmWriteInformationSnapshotFile"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"UdmCreateSyncCallbackHandler"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"VariantToStringAlloc"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"VariantToStringAlloc"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"VerQueryValueA"}
 {"/rva":846048,"/size":128,"/vaddr":6443296992,"@id":"VerifyPackageIdA"}
 {"/procedure_size":29,"/rva":983744,"/size":29,"/vaddr":6443434688,"@id":"WdiGetScenarioInfo"}

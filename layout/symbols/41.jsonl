@@ -6,7 +6,7 @@
 {"/rva":1879272,"/size":0,"/vaddr":6444330216,"@id":"??_C@_0BB@KCCKBBBG@DsRoleFreeMemory?$AA@"}
 {"/rva":1934352,"/size":0,"/vaddr":6444385296,"@id":"??_C@_0BB@KOGEBFJP@LsaISetTokenDacl?$AA@"}
 {"/rva":1903128,"/size":0,"/vaddr":6444354072,"@id":"??_C@_0BB@LAIPOHHB@FwGetSysPathName?$AA@"}
-{"/rva":1725272,"/size":0,"/vaddr":6444176216,"@id":"??_C@_0BB@MLDENNMF@MsiFormatRecordW?$AA@"}
+{"/rva":1725080,"/size":0,"/vaddr":6444176024,"@id":"??_C@_0BB@MLDENNMF@MsiFormatRecordW?$AA@"}
 {"/rva":2063856,"/size":0,"/vaddr":6444514800,"@id":"??_C@_0BC@CEJDECNI@GetCaretBlinkTime?$AA@"}
 {"/rva":1619928,"/size":0,"/vaddr":6444070872,"@id":"??_C@_0BC@HPGLHIEA@DwmShutdownEngine?$AA@"}
 {"/rva":2035416,"/size":0,"/vaddr":6444486360,"@id":"??_C@_0BD@GFOLLAMD@SHBrowseForFolderW?$AA@"}
@@ -25,7 +25,7 @@
 {"/rva":2125808,"/size":0,"/vaddr":6444576752,"@id":"??_C@_0BG@DLNAEABO@WSDCreateUdpTransport?$AA@"}
 {"/rva":1681656,"/size":0,"/vaddr":6444132600,"@id":"??_C@_0BH@BPCBICEL@BluetoothGetDeviceInfo?$AA@"}
 {"/rva":2125632,"/size":0,"/vaddr":6444576576,"@id":"??_C@_0BH@CMJHEPIG@WSDNotifyNetworkChange?$AA@"}
-{"/rva":2140832,"/size":0,"/vaddr":6444591776,"@id":"??_C@_0BH@PKIEEMGK@WHvRunVirtualProcessor?$AA@"}
+{"/rva":2140792,"/size":0,"/vaddr":6444591736,"@id":"??_C@_0BH@PKIEEMGK@WHvRunVirtualProcessor?$AA@"}
 {"/rva":2103496,"/size":0,"/vaddr":6444554440,"@id":"??_C@_0BH@PPEFBBPI@sqlite3_wal_checkpoint?$AA@"}
 {"/rva":2048000,"/size":0,"/vaddr":6444498944,"@id":"??_C@_0BJ@FFKOOBGP@TetheringGetLastApiError?$AA@"}
 {"/rva":2042896,"/size":0,"/vaddr":6444493840,"@id":"??_C@_0BJ@IADBDIPD@AppIDFreeAttributeString?$AA@"}
@@ -38,7 +38,7 @@
 {"/rva":1682152,"/size":0,"/vaddr":6444133096,"@id":"??_C@_0BM@MKCMDKEI@BluetoothUpdateDeviceRecord?$AA@"}
 {"/rva":1887480,"/size":0,"/vaddr":6444338424,"@id":"??_C@_0BM@MNCKAJIM@EfsUIUtilPromptForPinDialog?$AA@"}
 {"/rva":2111072,"/size":0,"/vaddr":6444562016,"@id":"??_C@_0BN@PFNJPFOD@WinStationRedirectLogonError?$AA@"}
-{"/rva":1731208,"/size":0,"/vaddr":6444182152,"@id":"??_C@_0BO@BNPBPAMO@GetWindowCompositionAttribute?$AA@"}
+{"/rva":1731184,"/size":0,"/vaddr":6444182128,"@id":"??_C@_0BO@BNPBPAMO@GetWindowCompositionAttribute?$AA@"}
 {"/rva":1696256,"/size":0,"/vaddr":6444147200,"@id":"??_C@_0BO@HGBOKMJ@FindVolumeMountPointCloseStub?$AA@"}
 {"/rva":2019880,"/size":0,"/vaddr":6444470824,"@id":"??_C@_0BO@IJCABDCH@SampGetUnicodeStringAttribute?$AA@"}
 {"/rva":1703960,"/size":0,"/vaddr":6444154904,"@id":"??_C@_0BP@DJPMMLHA@NtGdiCreateBitmapFromDxSurface?$AA@"}

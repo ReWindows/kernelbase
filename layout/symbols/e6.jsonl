@@ -68,7 +68,7 @@
 {"/rva":2151008,"/size":0,"/vaddr":6444601952,"@id":"??_C@_17JAMHDJII@?$AP?$LD?$APq?$AP?$IA?$AA?$AA@"}
 {"/rva":1778944,"/size":0,"/vaddr":6444229888,"@id":"??_C@_19CMLIKFKD@?$AAl?$AAp?$AAt?$AA5?$AA?$AA@"}
 {"/rva":1601544,"/size":0,"/vaddr":6444052488,"@id":"??_C@_1BI@HLBCJFCO@?$AA?2?$AA?$CF?$AAs?$AA?4?$AAp?$AAc?$AAk?$AAg?$AAd?$AAe?$AAp?$AA?$AA@"}
-{"/rva":2177552,"/size":0,"/vaddr":6444628496,"@id":"??_C@_1BK@KDPOKCA@?$AAS?$AAy?$AAm?$AAb?$AAo?$AAl?$AAi?$AAc?$AAL?$AAi?$AAn?$AAk?$AA?$AA@"}
+{"/rva":2177568,"/size":0,"/vaddr":6444628512,"@id":"??_C@_1BK@KDPOKCA@?$AAS?$AAy?$AAm?$AAb?$AAo?$AAl?$AAi?$AAc?$AAL?$AAi?$AAn?$AAk?$AA?$AA@"}
 {"/rva":1775528,"/size":0,"/vaddr":6444226472,"@id":"??_C@_1CA@KPBCKEDJ@?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA_?$AAW?$AAi?$AAn?$AA8?$AA?$AA@"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"?ObjectStublessClient23@@YAXXZ"}
 {"/rva":510336,"/size":0,"/vaddr":6442961280,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_IsEndpointExemptFromLayoutPolicy@@YAHPEBG@Z"}
@@ -156,7 +156,7 @@
 {"/rva":1260672,"/size":0,"/vaddr":6443711616,"@id":"c_PmapEntries_ext_ms_win_session_winsta_l1_1_0"}
 {"/rva":1332152,"/size":0,"/vaddr":6443783096,"@id":"c_Pmap_dab"}
 {"/rva":1194768,"/size":0,"/vaddr":6443645712,"@id":"c_Pmap_ext_ms_win_mm_msacm_l1_1_0"}
-{"/rva":1204624,"/size":0,"/vaddr":6443655568,"@id":"c_Pmap_ext_ms_win_msa_user_l1_1_0"}
+{"/rva":1204560,"/size":0,"/vaddr":6443655504,"@id":"c_Pmap_ext_ms_win_msa_user_l1_1_0"}
 {"/rva":1211344,"/size":0,"/vaddr":6443662288,"@id":"c_Pmap_ext_ms_win_ntuser_dialogbox_l1_1_3"}
 {"/rva":1222864,"/size":0,"/vaddr":6443673808,"@id":"c_Pmap_ext_ms_win_ntuser_misc_l1_5_1"}
 {"/rva":1330328,"/size":0,"/vaddr":6443781272,"@id":"c_Pmap_imm32"}
@@ -210,4 +210,4 @@
 {"/procedure_size":16,"/rva":475808,"/size":16,"/vaddr":6442926752,"@id":"htons"}
 {"/procedure_size":6,"/rva":475600,"/size":6,"/vaddr":6442926544,"@id":"ldap_search_ext_sW"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"sqlite3_result_text"}
-{"/rva":2260264,"/size":0,"/vaddr":6444711208,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":2260296,"/size":0,"/vaddr":6444711240,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLB"}

@@ -1,6 +1,6 @@
 {"/rva":2124552,"/size":0,"/vaddr":6444575496,"@id":"??_C@_09JBBJNCLH@InetNtopW?$AA@"}
 {"/rva":2049720,"/size":0,"/vaddr":6444500664,"@id":"??_C@_0BA@BDPCCPGA@TpmResetSrkAuth?$AA@"}
-{"/rva":1725120,"/size":0,"/vaddr":6444176064,"@id":"??_C@_0BA@OEEONFKL@MsiCreateRecord?$AA@"}
+{"/rva":1724928,"/size":0,"/vaddr":6444175872,"@id":"??_C@_0BA@OEEONFKL@MsiCreateRecord?$AA@"}
 {"/rva":1939640,"/size":0,"/vaddr":6444390584,"@id":"??_C@_0BA@OFJIPJEC@MFCreateMuxSink?$AA@"}
 {"/rva":1854080,"/size":0,"/vaddr":6444305024,"@id":"??_C@_0BB@DIADEFJJ@GetSaveFileNameW?$AA@"}
 {"/rva":1960816,"/size":0,"/vaddr":6444411760,"@id":"??_C@_0BB@DOGJECBO@NetpDoDomainJoin?$AA@"}
@@ -122,7 +122,7 @@
 {"/procedure_size":25,"/rva":980544,"/size":25,"/vaddr":6443431488,"@id":"RegisterTraceGuidsA"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SAM_MIDL_user_allocate"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"SCardReleaseContext"}
-{"/procedure_size":10,"/rva":474768,"/size":10,"/vaddr":6442925712,"@id":"SHGetThreadUndoManager"}
+{"/procedure_size":10,"/rva":474752,"/size":10,"/vaddr":6442925696,"@id":"SHGetThreadUndoManager"}
 {"/rva":106976,"/size":16,"/vaddr":6442557920,"@id":"SHLoadIndirectString"}
 {"/procedure_size":457,"/rva":396360,"/size":457,"/vaddr":6442847304,"@id":"SHUrlEscape"}
 {"/procedure_size":3,"/rva":472880,"/size":3,"/vaddr":6442923824,"@id":"SampGetNoGcLogonEnforceNTLMCheck"}
@@ -140,7 +140,7 @@
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"VARIANT_UserFree"}
 {"/procedure_size":6,"/rva":976560,"/size":6,"/vaddr":6443427504,"@id":"VarFormat"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"VariantGetElementCount"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"VariantGetInt64Elem"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"VariantGetInt64Elem"}
 {"/rva":750800,"/size":608,"/vaddr":6443201744,"@id":"VerifyScripts"}
 {"/procedure_size":15,"/rva":475296,"/size":15,"/vaddr":6442926240,"@id":"WebReceiveProtocolData"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WlanVerifyProfileIpConfiguration"}

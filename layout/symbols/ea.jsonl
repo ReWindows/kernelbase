@@ -28,7 +28,7 @@
 {"/rva":1976208,"/size":0,"/vaddr":6444427152,"@id":"??_C@_0BH@GOBEDEA@ObjectStublessClient12?$AA@"}
 {"/rva":1872336,"/size":0,"/vaddr":6444323280,"@id":"??_C@_0BH@JBFNDBPB@OmaDmRegistrySetString?$AA@"}
 {"/rva":1670336,"/size":0,"/vaddr":6444121280,"@id":"??_C@_0BH@PBPDMNGC@LsaEnumeratePrivileges?$AA@"}
-{"/rva":1627016,"/size":0,"/vaddr":6444077960,"@id":"??_C@_0BI@GABLFAEM@GetLogicalDriveStringsA?$AA@"}
+{"/rva":1627104,"/size":0,"/vaddr":6444078048,"@id":"??_C@_0BI@GABLFAEM@GetLogicalDriveStringsA?$AA@"}
 {"/rva":2079216,"/size":0,"/vaddr":6444530160,"@id":"??_C@_0BI@HFKCDICA@WsWriteXmlBufferToBytes?$AA@"}
 {"/rva":1921880,"/size":0,"/vaddr":6444372824,"@id":"??_C@_0BI@KGJBAJGO@HotPlugWarmEjectVetoedW?$AA@"}
 {"/rva":2056072,"/size":0,"/vaddr":6444507016,"@id":"??_C@_0BI@KLOGPLBO@URLDownloadToCacheFileA?$AA@"}
@@ -79,7 +79,6 @@
 {"/rva":705404,"/size":608,"/vaddr":6443156348,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
 {"/rva":473968,"/size":0,"/vaddr":6442924912,"@id":"?RasGetDeviceConfigInfo@@YAKPEAXPEAK11PEAE@Z"}
 {"/rva":2164704,"/size":0,"/vaddr":6444615648,"@id":"?ReservedBegin@StateFileTime@@0U_FILETIME@@B"}
-{"/rva":2347424,"/size":0,"/vaddr":6444798368,"@id":"?nEncryptionKey@?1??WarbirdUmGetEncryptionKey@@9@4_KA"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"BCryptDeleteContext"}
 {"/procedure_size":6,"/rva":472816,"/size":6,"/vaddr":6442923760,"@id":"CM_Open_Class_KeyW"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CertAddCRLContextToStore"}
@@ -114,7 +113,7 @@
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"RevokeFormatEnumerator"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"RmAccessCheck"}
 {"/rva":399428,"/size":256,"/vaddr":6442850372,"@id":"RtlStringCbPrintfExW"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"SHCreateShellFolderView"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"SHCreateShellFolderView"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SHEnumerateUnreadMailAccountsW"}
 {"/procedure_size":220,"/rva":59756,"/size":220,"/vaddr":6442510700,"@id":"SHUrlGetPart"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SLGetApplicationInformation"}

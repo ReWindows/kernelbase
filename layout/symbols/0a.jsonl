@@ -111,10 +111,10 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"GetUserLanguageInputMethodsForUser"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"GhostWindowFromHungWindow"}
 {"/rva":473808,"/size":0,"/vaddr":6442924752,"@id":"HamResetExternalResourcePriority"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"ILLoadFromStreamEx"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"ILLoadFromStreamEx"}
 {"/procedure_size":10,"/rva":474224,"/size":10,"/vaddr":6442925168,"@id":"I_RpcLogEvent"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"ImageList_SetOverlayImage"}
-{"/procedure_size":10,"/rva":474752,"/size":10,"/vaddr":6442925696,"@id":"IncrSystemTime"}
+{"/procedure_size":10,"/rva":474736,"/size":10,"/vaddr":6442925680,"@id":"IncrSystemTime"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"InternetGetConnectedStateExW"}
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"IsManagementRegistrationAllowed"}
 {"/procedure_size":6,"/rva":473072,"/size":6,"/vaddr":6442924016,"@id":"JetRestoreInstanceW"}
@@ -122,7 +122,7 @@
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"LsaIAdtAuditingEnabledBySubCategory"}
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"MFCompareSockaddrAddresses"}
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"MFCreatePresentationDescriptorFromASFProfile"}
-{"/procedure_size":12,"/rva":474672,"/size":12,"/vaddr":6442925616,"@id":"PSFormatForDisplay"}
+{"/procedure_size":12,"/rva":474656,"/size":12,"/vaddr":6442925600,"@id":"PSFormatForDisplay"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"PathIsURLW"}
 {"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"PathUnExpandEnvStringsForUserW"}
 {"/rva":793728,"/size":144,"/vaddr":6443244672,"@id":"RegDeleteKeyExInternalA"}

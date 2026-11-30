@@ -36,7 +36,7 @@
 {"/rva":2097360,"/size":0,"/vaddr":6444548304,"@id":"??_C@_0BJ@FMGCAKPG@FindNextUrlCacheEntryExW?$AA@"}
 {"/rva":1693672,"/size":0,"/vaddr":6444144616,"@id":"??_C@_0BJ@IIKGFCMN@DMCSP_DevInfo_GetHwDevID?$AA@"}
 {"/rva":1996664,"/size":0,"/vaddr":6444447608,"@id":"??_C@_0BK@JKDKIFCM@PropVariantToUInt32Vector?$AA@"}
-{"/rva":1615704,"/size":0,"/vaddr":6444066648,"@id":"??_C@_0BL@IPCPCHAA@RemovePackageStatusForUser?$AA@"}
+{"/rva":1615552,"/size":0,"/vaddr":6444066496,"@id":"??_C@_0BL@IPCPCHAA@RemovePackageStatusForUser?$AA@"}
 {"/rva":2134320,"/size":0,"/vaddr":6444585264,"@id":"??_C@_0BL@NEFAPFEC@I_ScReparseServiceDatabase?$AA@"}
 {"/rva":1976280,"/size":0,"/vaddr":6444427224,"@id":"??_C@_0BM@EMLMLEMP@NdrProxyForwardingFunction9?$AA@"}
 {"/rva":1936768,"/size":0,"/vaddr":6444387712,"@id":"??_C@_0BN@HCAGLEEC@LuiSetUserAuthenticationMode?$AA@"}
@@ -86,7 +86,7 @@
 {"/rva":454368,"/size":208,"/vaddr":6442905312,"@id":"GetOsSafeBootMode"}
 {"/rva":984064,"/size":16,"/vaddr":6443435008,"@id":"GetPreferredFont"}
 {"/rva":417312,"/size":84,"/vaddr":6442868256,"@id":"GetProcessInformation"}
-{"/procedure_size":10,"/rva":474768,"/size":10,"/vaddr":6442925712,"@id":"GetSettingsEnvironmentInstance"}
+{"/procedure_size":10,"/rva":474752,"/size":10,"/vaddr":6442925696,"@id":"GetSettingsEnvironmentInstance"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"GetThemeSysInt"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"HMENU_UserUnmarshal64"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"HTTP_SetLastBufferToFree"}
@@ -213,5 +213,5 @@
 {"/rva":509728,"/size":0,"/vaddr":6442960672,"@id":"ext_ms_win_wwan_wwapi_l1_1_0_WwanOpenHandle"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"glVertexAttrib2f"}
 {"/rva":2358896,"/size":0,"/vaddr":6444809840,"@id":"hExtendedLocaleKey"}
-{"/rva":2346264,"/size":0,"/vaddr":6444797208,"@id":"pfnUnicodeStringToEightBitString"}
+{"/rva":2346280,"/size":0,"/vaddr":6444797224,"@id":"pfnUnicodeStringToEightBitString"}
 {"/rva":1290776,"/size":0,"/vaddr":6443741720,"@id":"sMonDecimalSep"}

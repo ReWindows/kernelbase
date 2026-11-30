@@ -123,7 +123,7 @@
 {"/rva":485136,"/size":48,"/vaddr":6442936080,"@id":"PssCaptureSnapshot"}
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"RtwqScheduleWorkItem"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SHCreateAndOrCondition"}
-{"/procedure_size":12,"/rva":474672,"/size":12,"/vaddr":6442925616,"@id":"SHGetFolderPathEx"}
+{"/procedure_size":12,"/rva":474656,"/size":12,"/vaddr":6442925600,"@id":"SHGetFolderPathEx"}
 {"/rva":372624,"/size":160,"/vaddr":6442823568,"@id":"SetEndOfFile"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SetInertiaParameterInteractionContext"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"SqmClearFlags"}
@@ -221,4 +221,4 @@
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_os_end"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_release_memory"}
 {"/rva":458480,"/size":0,"/vaddr":6442909424,"@id":"sqlite3_result_double"}
-{"/rva":2259128,"/size":0,"/vaddr":6444710072,"@id":"ext-ms-win-kernel32-quirks-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259160,"/size":0,"/vaddr":6444710104,"@id":"ext-ms-win-kernel32-quirks-l1-1-0_NULL_THUNK_DATA_DLB"}

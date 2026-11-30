@@ -67,7 +67,7 @@
 {"/rva":1960544,"/size":0,"/vaddr":6444411488,"@id":"??_C@_0P@ICLEKOGD@NetServiceEnum?$AA@"}
 {"/rva":2151320,"/size":0,"/vaddr":6444602264,"@id":"??_C@_15OEEMEMAO@?$BL?$AL?$BL5?$AA?$AA@"}
 {"/rva":2129288,"/size":0,"/vaddr":6444580232,"@id":"??_C@_19JDBJDHMJ@?$AA?4?$AAp?$AAp?$AAs?$AA?$AA@"}
-{"/rva":2179120,"/size":0,"/vaddr":6444630064,"@id":"??_C@_1CK@GDGDGMEP@?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4?$AA3?$AA2?$AAN?$AAo?$AAd?$AAe?$AA?$AA@"}
+{"/rva":2179080,"/size":0,"/vaddr":6444630024,"@id":"??_C@_1CK@GDGDGMEP@?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4?$AA3?$AA2?$AAN?$AAo?$AAd?$AAe?$AA?$AA@"}
 {"/rva":2170272,"/size":0,"/vaddr":6444621216,"@id":"??_C@_1KA@NGACKKKL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
 {"/rva":392456,"/size":216,"/vaddr":6442843400,"@id":"?GetPackageFamilyName@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z"}
 {"/rva":1610408,"/size":0,"/vaddr":6444061352,"@id":"APPMODELSTATE_DELETE_SETTING_STOP"}
@@ -101,7 +101,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"GetTextExtentPointW"}
 {"/rva":454320,"/size":48,"/vaddr":6442905264,"@id":"HeapDestroy"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"IMAllocateStringOnResourceId"}
-{"/rva":2298853,"/size":0,"/vaddr":6444749797,"@id":"InitializeSRWLock"}
+{"/rva":2298885,"/size":0,"/vaddr":6444749829,"@id":"InitializeSRWLock"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"InitializeSecurityDescriptor#1"}
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"MFCreateSampleGrabberSinkActivate"}
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"MFCreateTopologyNode"}

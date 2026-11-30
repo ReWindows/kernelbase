@@ -15,7 +15,7 @@
 {"/rva":2066176,"/size":0,"/vaddr":6444517120,"@id":"??_C@_0BD@BKPPKOOK@IsMatchingEAPrefix?$AA@"}
 {"/rva":1729416,"/size":0,"/vaddr":6444180360,"@id":"??_C@_0BD@MGBMFDNP@SendNotifyMessageA?$AA@"}
 {"/rva":1685616,"/size":0,"/vaddr":6444136560,"@id":"??_C@_0BE@GLMDNCCA@ClusterResourceEnum?$AA@"}
-{"/rva":1731064,"/size":0,"/vaddr":6444182008,"@id":"??_C@_0BE@JPDGMOOL@UnlockWindowStation?$AA@"}
+{"/rva":1731240,"/size":0,"/vaddr":6444182184,"@id":"??_C@_0BE@JPDGMOOL@UnlockWindowStation?$AA@"}
 {"/rva":1960096,"/size":0,"/vaddr":6444411040,"@id":"??_C@_0BE@NKKAELIC@NdfDiagnoseIncident?$AA@"}
 {"/rva":1996816,"/size":0,"/vaddr":6444447760,"@id":"??_C@_0BE@OBNGJFEP@PropVariantToUInt16?$AA@"}
 {"/rva":2023792,"/size":0,"/vaddr":6444474736,"@id":"??_C@_0BF@HBNKIDLG@SamIQueryServerRole2?$AA@"}
@@ -83,7 +83,7 @@
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"BCryptConfigureContextFunction"}
 {"/rva":2351104,"/size":0,"/vaddr":6444802048,"@id":"BaseHeapHandleTable"}
 {"/rva":711736,"/size":1172,"/vaddr":6443162680,"@id":"CheckRestrictedLocaleList"}
-{"/procedure_size":10,"/rva":474720,"/size":10,"/vaddr":6442925664,"@id":"CreateStorageItemFromShellItem_FullTrustCaller"}
+{"/procedure_size":10,"/rva":474704,"/size":10,"/vaddr":6442925648,"@id":"CreateStorageItemFromShellItem_FullTrustCaller"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CryptStringToBinaryW"}
 {"/procedure_size":6,"/rva":473056,"/size":6,"/vaddr":6442924000,"@id":"DafSelectCeremony"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"DnsServiceRegisterCancel"}

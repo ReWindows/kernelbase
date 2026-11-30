@@ -35,7 +35,7 @@
 {"/rva":2065792,"/size":0,"/vaddr":6444516736,"@id":"??_C@_0BK@EBEOJEAG@BroadcastSystemMessageExW?$AA@"}
 {"/rva":1631528,"/size":0,"/vaddr":6444082472,"@id":"??_C@_0BK@JHBNHLMJ@EnumSystemLanguageGroupsA?$AA@"}
 {"/rva":1714888,"/size":0,"/vaddr":6444165832,"@id":"??_C@_0BK@JIKHBONB@GdiCurrentProcessSplWow64?$AA@"}
-{"/rva":1725384,"/size":0,"/vaddr":6444176328,"@id":"??_C@_0BK@JOGEJHDB@MsiGetSummaryInformationW?$AA@"}
+{"/rva":1725192,"/size":0,"/vaddr":6444176136,"@id":"??_C@_0BK@JOGEJHDB@MsiGetSummaryInformationW?$AA@"}
 {"/rva":2054528,"/size":0,"/vaddr":6444505472,"@id":"??_C@_0BK@LBPIDAMB@UirResumeRecordingSession?$AA@"}
 {"/rva":1652576,"/size":0,"/vaddr":6444103520,"@id":"??_C@_0BK@OACBPBJP@PowerRegisterLimitsPolicy?$AA@"}
 {"/rva":1632376,"/size":0,"/vaddr":6444083320,"@id":"??_C@_0BK@PILIICGH@CreateBoundaryDescriptorA?$AA@"}
@@ -114,7 +114,7 @@
 {"/procedure_size":15,"/rva":984480,"/size":15,"/vaddr":6443435424,"@id":"MQBeginTransaction"}
 {"/procedure_size":6,"/rva":474208,"/size":6,"/vaddr":6442925152,"@id":"MesBufferHandleReset"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerCollabEnumObjects"}
-{"/rva":2170152,"/size":0,"/vaddr":6444621096,"@id":"QueryCollected"}
+{"/rva":2170184,"/size":0,"/vaddr":6444621128,"@id":"QueryCollected"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"RasSetAutodialParamW"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"RemoveControlByHandle2"}
 {"/procedure_size":6,"/rva":474208,"/size":6,"/vaddr":6442925152,"@id":"RpcBindingFromStringBindingA"}

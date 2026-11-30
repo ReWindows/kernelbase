@@ -69,7 +69,7 @@
 {"/rva":2153504,"/size":0,"/vaddr":6444604448,"@id":"??_C@_15EBNNMCMJ@?$AG3?$AGG?$AA?$AA@"}
 {"/rva":2151976,"/size":0,"/vaddr":6444602920,"@id":"??_C@_15OKPCBBEN@?$AAl?$AAn?$AA?$AA@"}
 {"/rva":2149176,"/size":0,"/vaddr":6444600120,"@id":"??_C@_17PMIHKLCO@?$AAn?$AAq?$AAo?$AA?$AA@"}
-{"/rva":2179648,"/size":0,"/vaddr":6444630592,"@id":"??_C@_1FA@NFDDCOIJ@?$AA?2?$AA?$HL?$AA1?$AAB?$AAD?$AA5?$AA1?$AAF?$AA8?$AAC?$AA?9?$AA8?$AAC?$AAF?$AAC?$AA?9?$AA4?$AA7?$AA0?$AA8?$AA?9?$AAA?$AA8?$AA8?$AAD?$AA?9?$AA5?$AA6?$AA9?$AA0?$AAD?$AAE@"}
+{"/rva":2179600,"/size":0,"/vaddr":6444630544,"@id":"??_C@_1FA@NFDDCOIJ@?$AA?2?$AA?$HL?$AA1?$AAB?$AAD?$AA5?$AA1?$AAF?$AA8?$AAC?$AA?9?$AA8?$AAC?$AAF?$AAC?$AA?9?$AA4?$AA7?$AA0?$AA8?$AA?9?$AAA?$AA8?$AA8?$AAD?$AA?9?$AA5?$AA6?$AA9?$AA0?$AAD?$AAE@"}
 {"/rva":147124,"/size":32,"/vaddr":6442598068,"@id":"?Free@GlobalHeap@Common@@SAXPEAX@Z"}
 {"/rva":473968,"/size":0,"/vaddr":6442924912,"@id":"?GetSerializedAuthBuffer@@YAJPEAXHPEAKPEAPEAE@Z"}
 {"/rva":473968,"/size":0,"/vaddr":6442924912,"@id":"?NcaGetConfig@@YAKPEAXW4NCA_CONFIG_@@0PEAK@Z"}
@@ -86,7 +86,7 @@
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"DsListDomainsInSiteW"}
 {"/procedure_size":6,"/rva":473088,"/size":6,"/vaddr":6442924032,"@id":"EaDeleteAggregation"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"EapHostPeerQueryUserBlobFromCredentialInputFields"}
-{"/rva":2286981,"/size":0,"/vaddr":6444737925,"@id":"EventWrite#1"}
+{"/rva":2287013,"/size":0,"/vaddr":6444737957,"@id":"EventWrite#1"}
 {"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"FaxConnectFaxServerW"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"GdipAlloc"}
 {"/rva":976528,"/size":0,"/vaddr":6443427472,"@id":"GetCatalogObject"}
@@ -111,7 +111,7 @@
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"PathIsExe"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerCollabQueryContactData"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerGroupCloseDirectConnection"}
-{"/rva":2170200,"/size":0,"/vaddr":6444621144,"@id":"PreCallback"}
+{"/rva":2170232,"/size":0,"/vaddr":6444621176,"@id":"PreCallback"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"PropVariantGetElementCount"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"ProxyHelperGetProxyEventInformation"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"RIL_GetNumberOfModems"}

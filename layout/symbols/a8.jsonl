@@ -93,7 +93,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"ClientToScreen"}
 {"/rva":230880,"/size":352,"/vaddr":6442681824,"@id":"CreateDirectoryW"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"DNSHostNameValueCheckForNetlogon"}
-{"/rva":474688,"/size":0,"/vaddr":6442925632,"@id":"DWriteCreateFactory"}
+{"/rva":474672,"/size":0,"/vaddr":6442925616,"@id":"DWriteCreateFactory"}
 {"/procedure_size":25,"/rva":980544,"/size":25,"/vaddr":6443431488,"@id":"DeletePrinterKeyW"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"DriverPackageEnumFilesW"}
 {"/rva":666992,"/size":112,"/vaddr":6443117936,"@id":"DsMakePasswordCredentialsW#1"}
@@ -134,8 +134,8 @@
 {"/procedure_size":6,"/rva":386320,"/size":6,"/vaddr":6442837264,"@id":"RegenerateUserEnvironment"}
 {"/procedure_size":15,"/rva":474368,"/size":15,"/vaddr":6442925312,"@id":"RpcEpResolveBinding"}
 {"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"SHBoolSystemParametersInfo"}
-{"/procedure_size":10,"/rva":474768,"/size":10,"/vaddr":6442925712,"@id":"SHCreateThreadUndoManager"}
-{"/procedure_size":10,"/rva":474768,"/size":10,"/vaddr":6442925712,"@id":"SHGetDesktopFolder"}
+{"/procedure_size":10,"/rva":474752,"/size":10,"/vaddr":6442925696,"@id":"SHCreateThreadUndoManager"}
+{"/procedure_size":10,"/rva":474752,"/size":10,"/vaddr":6442925696,"@id":"SHGetDesktopFolder"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SHIsLegacyAnsiProperty"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SampCheckForAccountLockout"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"SampGetDomainUpgradeTasks"}

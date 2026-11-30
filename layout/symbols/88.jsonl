@@ -31,7 +31,7 @@
 {"/rva":1884776,"/size":0,"/vaddr":6444335720,"@id":"??_C@_0BK@HBMPFCPG@EapHostPeerConfigXml2Blob?$AA@"}
 {"/rva":1715720,"/size":0,"/vaddr":6444166664,"@id":"??_C@_0BK@HPAPHDOA@WGIGetInputMethodTileName?$AA@"}
 {"/rva":2001776,"/size":0,"/vaddr":6444452720,"@id":"??_C@_0BK@IJJAJHJP@PAL_GetConsoleSessionInfo?$AA@"}
-{"/rva":1664568,"/size":0,"/vaddr":6444115512,"@id":"??_C@_0BL@JNEEJKLP@SHCreateScopeFromIDListsEx?$AA@"}
+{"/rva":1664240,"/size":0,"/vaddr":6444115184,"@id":"??_C@_0BL@JNEEJKLP@SHCreateScopeFromIDListsEx?$AA@"}
 {"/rva":1707392,"/size":0,"/vaddr":6444158336,"@id":"??_C@_0BL@LHABJDJN@NtGdiEngCreateDeviceBitmap?$AA@"}
 {"/rva":1845024,"/size":0,"/vaddr":6444295968,"@id":"??_C@_0BL@NDJBINHC@UdmFreeCallFavoriteItemSet?$AA@"}
 {"/rva":1845832,"/size":0,"/vaddr":6444296776,"@id":"??_C@_0BN@CMKCAFDI@CDPInitializeSGPowerOnPacket?$AA@"}
@@ -133,7 +133,7 @@
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"SspiPromptForCredentialsA"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SysStringLen"}
 {"/procedure_size":14,"/rva":474064,"/size":14,"/vaddr":6442925008,"@id":"VariantInit"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"VariantToInt64"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"VariantToInt64"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WNetRestoreAllConnectionsW"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WlanHostedNetworkQueryWCNSettings"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"WsFreeReader"}
@@ -172,7 +172,7 @@
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_storage_exports_internal_l1_1_0_Global_WindowsStorage_esServerMode"}
 {"/rva":1090784,"/size":0,"/vaddr":6443541728,"@id":"c_OmapEntries_api_ms_win_shlwapi_winrt_storage_l1_1_1"}
 {"/rva":1002112,"/size":0,"/vaddr":6443453056,"@id":"c_PmapEntries_api_ms_win_core_biptcltapi_l1_1_5"}
-{"/rva":1027120,"/size":0,"/vaddr":6443478064,"@id":"c_PmapEntries_api_ms_win_core_psm_app_l1_1_0"}
+{"/rva":1027136,"/size":0,"/vaddr":6443478080,"@id":"c_PmapEntries_api_ms_win_core_psm_app_l1_1_0"}
 {"/rva":1339568,"/size":0,"/vaddr":6443790512,"@id":"c_PmapEntries_appxdeploymentserver"}
 {"/rva":1119008,"/size":0,"/vaddr":6443569952,"@id":"c_PmapEntries_ext_ms_win_cmd_util_l1_1_0"}
 {"/rva":1129008,"/size":0,"/vaddr":6443579952,"@id":"c_PmapEntries_ext_ms_win_core_winsrv_l1_1_0"}

@@ -131,7 +131,7 @@
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WlanVMgrQueryCurrentScenariosInt"}
 {"/procedure_size":6,"/rva":475280,"/size":6,"/vaddr":6442926224,"@id":"WsCreateListener"}
 {"/rva":2350604,"/size":0,"/vaddr":6444801548,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUhwpgllohUwolzwUlyquivUznwGEUhwpgllohkxsOlyq@dloadsdktools"}
-{"/rva":2251912,"/size":0,"/vaddr":6444702856,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_feclient_encryptedfile_l1_1_0_dll"}
+{"/rva":2251944,"/size":0,"/vaddr":6444702888,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_feclient_encryptedfile_l1_1_0_dll"}
 {"/rva":1583184,"/size":0,"/vaddr":6444034128,"@id":"__imp_PssNtQuerySnapshot"}
 {"/rva":507426,"/size":12,"/vaddr":6442958370,"@id":"__imp_load_AreThereVisibleShutdownScriptsInternalWorker"}
 {"/rva":1771280,"/size":0,"/vaddr":6444222224,"@id":"adwData"}
@@ -213,4 +213,4 @@
 {"/procedure_size":6,"/rva":475600,"/size":6,"/vaddr":6442926544,"@id":"ldap_value_freeW"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_limit"}
 {"/procedure_size":6,"/rva":386320,"/size":6,"/vaddr":6442837264,"@id":"timeSetEvent"}
-{"/rva":2258936,"/size":0,"/vaddr":6444709880,"@id":"ext-ms-win-kernel32-appcompat-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2258968,"/size":0,"/vaddr":6444709912,"@id":"ext-ms-win-kernel32-appcompat-l1-1-0_NULL_THUNK_DATA_DLB"}

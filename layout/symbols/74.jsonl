@@ -76,7 +76,7 @@
 {"/rva":450140,"/size":0,"/vaddr":6442901084,"@id":"?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/rva":474944,"/size":0,"/vaddr":6442925888,"@id":"?GetZoneAgnosticSecurityIdFromUrl@@YAJPEAUIInternetSecurityManager@@PEBGPEAEPEAK_K@Z"}
 {"/rva":474944,"/size":0,"/vaddr":6442925888,"@id":"?LCIEGetRedirectionPolicyForURL2@@YAJPEBGHHKPEAKPEAHPEAPEAG@Z"}
-{"/rva":474768,"/size":0,"/vaddr":6442925712,"@id":"?ReleaseAutoUpdatePolicy@@YAJPEAPEAG@Z"}
+{"/rva":474752,"/size":0,"/vaddr":6442925696,"@id":"?ReleaseAutoUpdatePolicy@@YAJPEAPEAG@Z"}
 {"/procedure_size":524,"/rva":157544,"/size":524,"/vaddr":6442608488,"@id":"ARI::DependencyMiniRepository::_PACKAGE_IDENTITY::ConvertToPackageInfo"}
 {"/rva":15016,"/size":180,"/vaddr":6442465960,"@id":"AddTimeZoneRule"}
 {"/rva":1763448,"/size":0,"/vaddr":6444214392,"@id":"AppModelRuntimeAppIntegrityAppTerminated"}
@@ -127,7 +127,7 @@
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"OfflineFilesStart"}
 {"/procedure_size":19,"/rva":979712,"/size":19,"/vaddr":6443430656,"@id":"PropVariantConcatenateAsVector"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"QueryCredentialsAttributesA"}
-{"/procedure_size":10,"/rva":474720,"/size":10,"/vaddr":6442925664,"@id":"QueryWindowService"}
+{"/procedure_size":10,"/rva":474704,"/size":10,"/vaddr":6442925648,"@id":"QueryWindowService"}
 {"/rva":500240,"/size":0,"/vaddr":6442951184,"@id":"RIL_GetSubscriberNumbers"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"RatingEnableW"}
 {"/procedure_size":200,"/rva":266548,"/size":200,"/vaddr":6442717492,"@id":"ReservedForLocalUse::IsStringProhibited<unsigned short>"}
@@ -254,4 +254,4 @@
 {"/rva":475568,"/size":0,"/vaddr":6442926512,"@id":"sqlite3_db_config"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_initialize"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_total_changes"}
-{"/rva":2347120,"/size":0,"/vaddr":6444798064,"@id":"userSeparator"}
+{"/rva":2347104,"/size":0,"/vaddr":6444798048,"@id":"userSeparator"}

@@ -36,7 +36,7 @@
 {"/rva":1889016,"/size":0,"/vaddr":6444339960,"@id":"??_C@_0BI@EMHEMIKB@JetStopServiceInstance2?$AA@"}
 {"/rva":1974768,"/size":0,"/vaddr":6444425712,"@id":"??_C@_0BI@IHPDDHGI@OleTranslateAccelerator?$AA@"}
 {"/rva":1742960,"/size":0,"/vaddr":6444193904,"@id":"??_C@_0BI@PMKEOALG@SensorGetDataCollection?$AA@"}
-{"/rva":1647632,"/size":0,"/vaddr":6444098576,"@id":"??_C@_0BJ@HMFOJKGE@D3DKMTGetYieldPercentage?$AA@"}
+{"/rva":1647704,"/size":0,"/vaddr":6444098648,"@id":"??_C@_0BJ@HMFOJKGE@D3DKMTGetYieldPercentage?$AA@"}
 {"/rva":1614768,"/size":0,"/vaddr":6444065712,"@id":"??_C@_0BJ@PJHGKGBL@GetPackagePropertyString?$AA@"}
 {"/rva":2053360,"/size":0,"/vaddr":6444504304,"@id":"??_C@_0BK@ODPFMKPM@DisableTimeZoneAutoUpdate?$AA@"}
 {"/rva":1960664,"/size":0,"/vaddr":6444411608,"@id":"??_C@_0BK@OPJLPNKI@NetFreeAadJoinInformation?$AA@"}
@@ -94,7 +94,7 @@
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CertCompareIntegerBlob"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CertFreeCTLContext"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"CreateAppxProtocolClassFactory"}
-{"/rva":474816,"/size":0,"/vaddr":6442925760,"@id":"CreateHrtfApo"}
+{"/rva":474800,"/size":0,"/vaddr":6442925744,"@id":"CreateHrtfApo"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"CredPackAuthenticationBufferW"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CryptSignAndEncryptMessage"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"DevObjGetDeviceRegistryProperty"}
@@ -247,4 +247,4 @@
 {"/procedure_size":16,"/rva":475808,"/size":16,"/vaddr":6442926752,"@id":"ntohs"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_malloc64"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_mutex_alloc"}
-{"/rva":2252432,"/size":0,"/vaddr":6444703376,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2252464,"/size":0,"/vaddr":6444703408,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLN"}

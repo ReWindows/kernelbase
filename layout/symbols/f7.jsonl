@@ -214,7 +214,7 @@
 {"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetRegDataDrivenCommand"}
 {"/rva":1333032,"/size":0,"/vaddr":6443783976,"@id":"c_Omap_cabinet"}
 {"/rva":1248160,"/size":0,"/vaddr":6443699104,"@id":"c_PmapEntries_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0"}
-{"/rva":991360,"/size":0,"/vaddr":6443442304,"@id":"c_Pmap_api_ms_win_appmodel_runtime_internal_l1_1_3"}
+{"/rva":990624,"/size":0,"/vaddr":6443441568,"@id":"c_Pmap_api_ms_win_appmodel_runtime_internal_l1_1_3"}
 {"/rva":996960,"/size":0,"/vaddr":6443447904,"@id":"c_Pmap_api_ms_win_appmodel_state_l1_1_1"}
 {"/rva":1015440,"/size":0,"/vaddr":6443466384,"@id":"c_Pmap_api_ms_win_core_kernel32_legacy_ansi_l1_1_0"}
 {"/rva":1039104,"/size":0,"/vaddr":6443490048,"@id":"c_Pmap_api_ms_win_downlevel_advapi32_l2_1_1"}

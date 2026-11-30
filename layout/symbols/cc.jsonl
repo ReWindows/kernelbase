@@ -116,8 +116,8 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"OleCreateStaticFromData"}
 {"/rva":370896,"/size":112,"/vaddr":6442821840,"@id":"PathCchFindExtension"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PolicyManager_GetSystemPolicy_AllowLocation"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"PropVariantToWinRTPropertyValue"}
-{"/procedure_size":15,"/rva":474736,"/size":15,"/vaddr":6442925680,"@id":"SHCreateItemWithParent"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"PropVariantToWinRTPropertyValue"}
+{"/procedure_size":15,"/rva":474720,"/size":15,"/vaddr":6442925664,"@id":"SHCreateItemWithParent"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SHGetTemporaryPropertyForItem"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"SamIFreeDecodedClaimsSet"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SampDsGetPrimaryDomainStart"}
@@ -234,4 +234,4 @@
 {"/rva":1780384,"/size":0,"/vaddr":6444231328,"@id":"s2359_buffer"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_column_count"}
 {"/procedure_size":39,"/rva":660172,"/size":39,"/vaddr":6443111116,"@id":"wil::details::lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >::~lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >"}
-{"/rva":2260184,"/size":0,"/vaddr":6444711128,"@id":"ext-ms-win-appxdeploymentclient-appxdeploy-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2260216,"/size":0,"/vaddr":6444711160,"@id":"ext-ms-win-appxdeploymentclient-appxdeploy-l1-1-0_NULL_THUNK_DATA_DLB"}

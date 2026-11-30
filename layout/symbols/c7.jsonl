@@ -89,7 +89,6 @@
 {"/rva":264180,"/size":0,"/vaddr":6442715124,"@id":"?SetCapacity@ByteBuffer@Common@@QEAAJK@Z"}
 {"/rva":510336,"/size":0,"/vaddr":6442961280,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_DoesVolumeGroupApplyToEndpoint@@YAHPEBG0@Z"}
 {"/rva":510304,"/size":0,"/vaddr":6442961248,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_SetAudioConfig@@YAJAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@_N@Z"}
-{"/rva":2359488,"/size":0,"/vaddr":6444810432,"@id":"?g_arModuleInfo@WARBIRD@@3PAU_MODULE_INFO@1@A"}
 {"/procedure_size":359,"/rva":154864,"/size":359,"/vaddr":6442605808,"@id":"ARI::GetStagedPackagePathForFullName"}
 {"/procedure_size":486,"/rva":475936,"/size":486,"/vaddr":6442926880,"@id":"ARI::Identity::Convert<unsigned short,unsigned short * __ptr64,unsigned short const * __ptr64,PACKAGE_ID>::PackageFullNameFromId"}
 {"/rva":1610624,"/size":0,"/vaddr":6444061568,"@id":"AccountDomainSids"}
@@ -130,7 +129,7 @@
 {"/procedure_size":27,"/rva":980608,"/size":27,"/vaddr":6443431552,"@id":"Ndr64AsyncServerCallAll"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"NetpRemoveInitialDcRecord"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"PFVerifySiteDialog"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"PSGetPropertyDescription"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"PSGetPropertyDescription"}
 {"/procedure_size":6,"/rva":472720,"/size":6,"/vaddr":6442923664,"@id":"PcwCreateQuery#1"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PeerGraphSearchRecords"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"QOSAddSocketToFlow"}
@@ -139,7 +138,7 @@
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"RasGetAutodialAddressW"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"RegReplaceKeyW"}
 {"/procedure_size":115,"/rva":476424,"/size":115,"/vaddr":6442927368,"@id":"ReservedForLocalUse::FormatArchitecture<unsigned short,unsigned short const * __ptr64>"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"SHGetNameFromIDList"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"SHGetNameFromIDList"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SLGetGenuineInformation"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SLUnloadApplicationPolicies"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SLpGetGenuineLocal"}

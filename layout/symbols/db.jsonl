@@ -31,7 +31,7 @@
 {"/rva":1961304,"/size":0,"/vaddr":6444412248,"@id":"??_C@_0BH@BGELNCJM@I_NetLogonLdapLookupEx?$AA@"}
 {"/rva":2099424,"/size":0,"/vaddr":6444550368,"@id":"??_C@_0BH@DBHJOEGH@waveOutUnprepareHeader?$AA@"}
 {"/rva":1870392,"/size":0,"/vaddr":6444321336,"@id":"??_C@_0BH@ILCPBPOM@DevObjDeleteDeviceInfo?$AA@"}
-{"/rva":1753256,"/size":0,"/vaddr":6444204200,"@id":"??_C@_0BH@IOIIIAOI@SHSimpleIDListFromPath?$AA@"}
+{"/rva":1753592,"/size":0,"/vaddr":6444204536,"@id":"??_C@_0BH@IOIIIAOI@SHSimpleIDListFromPath?$AA@"}
 {"/rva":1620344,"/size":0,"/vaddr":6444071288,"@id":"??_C@_0BH@JDADBKDC@BiActivateInBackground?$AA@"}
 {"/rva":2044432,"/size":0,"/vaddr":6444495376,"@id":"??_C@_0BJ@CDBHHLHC@AccountsMgmtEnumAccounts?$AA@"}
 {"/rva":1702608,"/size":0,"/vaddr":6444153552,"@id":"??_C@_0BJ@CMPLDPCP@GetTextExtentExPointWPri?$AA@"}
@@ -86,7 +86,7 @@
 {"/rva":1580440,"/size":0,"/vaddr":6444031384,"@id":"BaseUserProfileVariableName"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"BrIncQuota"}
 {"/procedure_size":25,"/rva":976640,"/size":25,"/vaddr":6443427584,"@id":"CfQueryProgress"}
-{"/procedure_size":10,"/rva":474816,"/size":10,"/vaddr":6442925760,"@id":"CoGetObjectContext"}
+{"/procedure_size":10,"/rva":474800,"/size":10,"/vaddr":6442925744,"@id":"CoGetObjectContext"}
 {"/procedure_size":6,"/rva":474944,"/size":6,"/vaddr":6442925888,"@id":"CoInternetIsFeatureEnabledInternal"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"CommDlgExtendedError"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"CountClipboardFormats"}
@@ -121,7 +121,7 @@
 {"/procedure_size":242,"/rva":828996,"/size":242,"/vaddr":6443279940,"@id":"LogRuntimeDestroyPackageFamilyRegistryError"}
 {"/procedure_size":3,"/rva":472880,"/size":3,"/vaddr":6442923824,"@id":"LsaINoMoreWin2KDomain"}
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"MFCalculateBitmapImageSize"}
-{"/rva":474688,"/size":0,"/vaddr":6442925632,"@id":"PSPropertyBag_ReadStream"}
+{"/rva":474672,"/size":0,"/vaddr":6442925616,"@id":"PSPropertyBag_ReadStream"}
 {"/procedure_size":19,"/rva":980272,"/size":19,"/vaddr":6443431216,"@id":"PSStrFormatKBSizeW"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"PSUnregisterPropertySchema"}
 {"/rva":787456,"/size":176,"/vaddr":6443238400,"@id":"PathSearchAndQualifyA"}

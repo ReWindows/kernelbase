@@ -116,7 +116,7 @@
 {"/procedure_size":23,"/rva":479204,"/size":23,"/vaddr":6442930148,"@id":"PsspMapNtPriorityToWin32"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"RegGetValueW#1"}
 {"/procedure_size":25,"/rva":980544,"/size":25,"/vaddr":6443431488,"@id":"RemoveTraceCallback"}
-{"/procedure_size":15,"/rva":474736,"/size":15,"/vaddr":6442925680,"@id":"SHGetKnownFolderItem"}
+{"/procedure_size":15,"/rva":474720,"/size":15,"/vaddr":6442925664,"@id":"SHGetKnownFolderItem"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SafeStringToDword"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamOfflineOpenDomain"}
 {"/procedure_size":16,"/rva":474496,"/size":16,"/vaddr":6442925440,"@id":"SampWriteEventLog"}

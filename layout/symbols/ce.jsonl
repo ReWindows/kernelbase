@@ -55,7 +55,7 @@
 {"/rva":1938592,"/size":0,"/vaddr":6444389536,"@id":"??_C@_0BM@PAGCMEOI@DiscoverManagementServiceEx?$AA@"}
 {"/rva":1986584,"/size":0,"/vaddr":6444437528,"@id":"??_C@_0BN@EGCDGPJE@PeerCollabDeleteEndpointData?$AA@"}
 {"/rva":2024584,"/size":0,"/vaddr":6444475528,"@id":"??_C@_0BN@LCDCGAFP@SamIFreeSidAndAttributesList?$AA@"}
-{"/rva":2140568,"/size":0,"/vaddr":6444591512,"@id":"??_C@_0BN@MMKLGEJA@WHvCancelRunVirtualProcessor?$AA@"}
+{"/rva":2140592,"/size":0,"/vaddr":6444591536,"@id":"??_C@_0BN@MMKLGEJA@WHvCancelRunVirtualProcessor?$AA@"}
 {"/rva":1682800,"/size":0,"/vaddr":6444133744,"@id":"??_C@_0CA@KCHODOLP@BluetoothFindProtocolEntryClose?$AA@"}
 {"/rva":1716096,"/size":0,"/vaddr":6444167040,"@id":"??_C@_0CB@CELIAMLK@EnterCriticalPolicySectionExStub@"}
 {"/rva":1651328,"/size":0,"/vaddr":6444102272,"@id":"??_C@_0CC@OKMBLHMK@NgcSerializeMsaPasswordCredentia@"}
@@ -135,7 +135,7 @@
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"RequestContentGroups"}
 {"/rva":473056,"/size":0,"/vaddr":6442924000,"@id":"RtwqRegisterPlatformEvents"}
 {"/procedure_size":3,"/rva":468896,"/size":3,"/vaddr":6442919840,"@id":"SHChangeNotification_Lock"}
-{"/procedure_size":15,"/rva":474736,"/size":15,"/vaddr":6442925680,"@id":"SHCreateFileDataObject"}
+{"/procedure_size":15,"/rva":474720,"/size":15,"/vaddr":6442925664,"@id":"SHCreateFileDataObject"}
 {"/procedure_size":6,"/rva":976560,"/size":6,"/vaddr":6443427504,"@id":"SafeArrayPutElement"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamOfflineQueryInformationAlias"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SampReplaceUserV1aFixed"}
@@ -257,4 +257,4 @@
 {"/rva":510304,"/size":0,"/vaddr":6442961248,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtCloseXvnMgr"}
 {"/rva":2354432,"/size":0,"/vaddr":6444805376,"@id":"gNlsProcessLocalCache"}
 {"/rva":1780760,"/size":0,"/vaddr":6444231704,"@id":"iFirstWeekOfYear_buffer"}
-{"/rva":2253880,"/size":0,"/vaddr":6444704824,"@id":"ext-ms-win-security-capauthz-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":2253912,"/size":0,"/vaddr":6444704856,"@id":"ext-ms-win-security-capauthz-l1-1-1_NULL_THUNK_DATA_DLN"}

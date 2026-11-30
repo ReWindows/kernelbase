@@ -200,5 +200,5 @@
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"pServerDeleteDriverPackage"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_db_readonly"}
 {"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"sqlite3_errcode"}
-{"/rva":2259872,"/size":0,"/vaddr":6444710816,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":2259224,"/size":0,"/vaddr":6444710168,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259904,"/size":0,"/vaddr":6444710848,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259256,"/size":0,"/vaddr":6444710200,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLB"}

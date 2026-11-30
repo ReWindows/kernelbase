@@ -132,7 +132,7 @@
 {"/procedure_size":11,"/rva":980336,"/size":11,"/vaddr":6443431280,"@id":"VariantToFileTime"}
 {"/procedure_size":3,"/rva":473168,"/size":3,"/vaddr":6442924112,"@id":"VariantToInt32WithDefault"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"VaultCreateItemType"}
-{"/rva":2317245,"/size":0,"/vaddr":6444768189,"@id":"VerSetConditionMask"}
+{"/rva":2317277,"/size":0,"/vaddr":6444768221,"@id":"VerSetConditionMask"}
 {"/procedure_size":6,"/rva":473968,"/size":6,"/vaddr":6442924912,"@id":"WFDSConMgrReadCeremonyData"}
 {"/procedure_size":23,"/rva":982960,"/size":23,"/vaddr":6443433904,"@id":"WSASend"}
 {"/procedure_size":22,"/rva":980512,"/size":22,"/vaddr":6443431456,"@id":"WinStationGetInitialApplication"}

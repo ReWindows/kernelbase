@@ -86,7 +86,7 @@
 {"/rva":2358368,"/size":0,"/vaddr":6444809312,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ@4PAGA"}
 {"/procedure_size":204,"/rva":156848,"/size":204,"/vaddr":6442607792,"@id":"ARI::DependencyMiniRepository::_DEPENDENCY_GRAPH::SizeAsPackageInfo"}
 {"/rva":916880,"/size":304,"/vaddr":6443367824,"@id":"AccessCheckByTypeAndAuditAlarmW"}
-{"/procedure_size":10,"/rva":474688,"/size":10,"/vaddr":6442925632,"@id":"AssocCreate"}
+{"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"AssocCreate"}
 {"/procedure_size":6,"/rva":472720,"/size":6,"/vaddr":6442923664,"@id":"BcdSetSystemStoreDevice"}
 {"/procedure_size":22,"/rva":982304,"/size":22,"/vaddr":6443433248,"@id":"BthpIsDiscoverableByDefault"}
 {"/procedure_size":6,"/rva":472816,"/size":6,"/vaddr":6442923760,"@id":"CM_Locate_DevNodeA"}
@@ -144,7 +144,7 @@
 {"/procedure_size":22,"/rva":980512,"/size":22,"/vaddr":6443431456,"@id":"RegGetMachinePolicyEx"}
 {"/procedure_size":28,"/rva":976160,"/size":28,"/vaddr":6443427104,"@id":"RegQueryValueExW"}
 {"/procedure_size":3,"/rva":458480,"/size":3,"/vaddr":6442909424,"@id":"ReleaseBindInfo"}
-{"/rva":2310641,"/size":0,"/vaddr":6444761585,"@id":"RemoveVectoredExceptionHandler"}
+{"/rva":2310673,"/size":0,"/vaddr":6444761617,"@id":"RemoveVectoredExceptionHandler"}
 {"/procedure_size":6,"/rva":500240,"/size":6,"/vaddr":6442951184,"@id":"SHPropStgReadMultiple"}
 {"/procedure_size":6,"/rva":473808,"/size":6,"/vaddr":6442924752,"@id":"SamCreateGroupInDomain"}
 {"/procedure_size":3,"/rva":472880,"/size":3,"/vaddr":6442923824,"@id":"SampGetDisableResetBadPwdCountForward"}
