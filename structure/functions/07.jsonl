@@ -10,6 +10,7 @@
 {"@id":"BasepGetEdpFileCopyAction","symbol_ids":["BasepGetEdpFileCopyAction"]}
 {"@id":"EnumSubtreeStateClear","symbol_ids":["EnumSubtreeStateClear"]}
 {"@id":"FeatureTuningInitialize","symbol_ids":["FeatureTuningInitialize"]}
+{"@id":"Feature_LongPathsEnabled_GlobalRegKey2__private_IsEnabledFallback","symbol_ids":["Feature_LongPathsEnabled_GlobalRegKey2__private_IsEnabledFallback"]}
 {"@id":"GetOsSafeBootMode","symbol_ids":["GetOsSafeBootMode"]}
 {"@id":"GetPreferredFont","symbol_ids":["GetPreferredFont"]}
 {"@id":"GetProcessInformation","symbol_ids":["GetProcessInformation"]}

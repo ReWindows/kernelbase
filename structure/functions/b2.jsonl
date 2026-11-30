@@ -8,6 +8,7 @@
 {"@id":"CreateProcessInternalW","symbol_ids":["CreateProcessInternalW"]}
 {"@id":"CtfImeDestroyThreadMgr","symbol_ids":["CtfImeDestroyThreadMgr"]}
 {"@id":"DsFreeNameResultW","symbol_ids":["DsFreeNameResultW"]}
+{"@id":"Feature_LongPathsEnabled_GlobalRegKey2__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_LongPathsEnabled_GlobalRegKey2__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"FindPackageDependency","symbol_ids":["FindPackageDependency"]}
 {"@id":"GetLocaleInfoEx","symbol_ids":["GetLocaleInfoEx"]}
 {"@id":"GetPackageGlobalizationContext","symbol_ids":["GetPackageGlobalizationContext"]}

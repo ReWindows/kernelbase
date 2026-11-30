@@ -6,7 +6,6 @@
 {"@id":"?__clone@?$__func@V<lambda_00863dc8cfaf620d27650c33f81bc808>@@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@23@@Z","symbol_ids":["?__clone@?$__func@V<lambda_00863dc8cfaf620d27650c33f81bc808>@@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@23@@Z","?__move@?$__func@V<lambda_00863dc8cfaf620d27650c33f81bc808>@@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@23@@Z"]}
 {"@id":"BasepConvertMitigationPolicyFlags","symbol_ids":["BasepConvertMitigationPolicyFlags"]}
 {"@id":"CheckAllowDecryptedRemoteDestinationPolicy","symbol_ids":["CheckAllowDecryptedRemoteDestinationPolicy"]}
-{"@id":"Feature_Servicing_UseEnvironmentVariableForSystemTempPath__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_Servicing_UseEnvironmentVariableForSystemTempPath__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"GetCurrentPackageInfo2","symbol_ids":["GetCurrentPackageInfo2"]}
 {"@id":"GetExeName","symbol_ids":["GetExeName"]}
 {"@id":"OpenPackageInfoByFullNameForUser","symbol_ids":["OpenPackageInfoByFullNameForUser"]}

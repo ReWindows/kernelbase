@@ -4,7 +4,6 @@
 {"@id":"?GetPeripheralNameByMask@@YAPEAGK@Z","symbol_ids":["?GetPeripheralNameByMask@@YAPEAGK@Z"]}
 {"@id":"?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z","symbol_ids":["?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z"]}
 {"@id":"BuildIoRingReadFileScatter","symbol_ids":["BuildIoRingReadFileScatter"]}
 {"@id":"Common::IsPathSeparator","symbol_ids":["Common::IsPathSeparator"]}
