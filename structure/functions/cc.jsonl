@@ -3,6 +3,7 @@
 {"@id":"Basep8BitStringToDynamicUnicodeString","symbol_ids":["Basep8BitStringToDynamicUnicodeString"]}
 {"@id":"BasepGetVolumeNameFromReparsePoint","symbol_ids":["BasepGetVolumeNameFromReparsePoint"]}
 {"@id":"CreateEventExW","symbol_ids":["CreateEventExW"]}
+{"@id":"GenerateUserGlobalObjectName","symbol_ids":["GenerateUserGlobalObjectName","GenerateUserModeServiceName","PSStringFromPropertyKey","PropVariantToInt16","PropVariantToString","PropVariantToUInt16","VariantToInt16","VariantToString","VariantToUInt16"]}
 {"@id":"GetIntegratedDisplaySize","symbol_ids":["GetIntegratedDisplaySize"]}
 {"@id":"GetLocaleInfoW","symbol_ids":["GetLocaleInfoW"]}
 {"@id":"PathCchFindExtension","symbol_ids":["PathCchFindExtension"]}
@@ -11,5 +12,6 @@
 {"@id":"SetCurrentUserRegValue","symbol_ids":["SetCurrentUserRegValue"]}
 {"@id":"StrStrIW","symbol_ids":["StrStrIW"]}
 {"@id":"TransmitCommChar","symbol_ids":["TransmitCommChar"]}
+{"@id":"UrlCombineW#1","symbol_ids":["UrlCombineW"]}
 {"@id":"__imp_load_BasepReportFault","symbol_ids":["__imp_load_BasepReportFault"]}
 {"@id":"__imp_load_DsFreeNgcKeyWorker","symbol_ids":["__imp_load_DsFreeNgcKeyWorker"]}

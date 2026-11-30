@@ -4,10 +4,12 @@
 {"@id":"AddAccessAllowedObjectAce","symbol_ids":["AddAccessAllowedObjectAce"]}
 {"@id":"GetProcessImageFileNameW","symbol_ids":["GetProcessImageFileNameW","K32GetProcessImageFileNameW"]}
 {"@id":"IsProcessCritical","symbol_ids":["IsProcessCritical"]}
+{"@id":"OutputDebugStringW$filt$0","symbol_ids":["OutputDebugStringW$filt$0"]}
 {"@id":"PackageFullNameFromId","symbol_ids":["PackageFullNameFromId"]}
 {"@id":"PathGetCharTypeA","symbol_ids":["PathGetCharTypeA"]}
 {"@id":"QueryUserConfig","symbol_ids":["QueryUserConfig"]}
 {"@id":"SHWaitForSendMessageThread","symbol_ids":["SHWaitForSendMessageThread","SHWaitForThreadWithWakeMask"]}
+{"@id":"WdiGetParameterByName","symbol_ids":["WdiGetParameterByName"]}
 {"@id":"WerSetFlags","symbol_ids":["WerSetFlags"]}
 {"@id":"__imp_load_RefreshPolicyExInternalWorker","symbol_ids":["__imp_load_RefreshPolicyExInternalWorker"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

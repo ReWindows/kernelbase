@@ -6,13 +6,15 @@
 {"@id":"BasepUnicodeStringToOemSize","symbol_ids":["BasepUnicodeStringToOemSize"]}
 {"@id":"CreateRestrictedToken","symbol_ids":["CreateRestrictedToken"]}
 {"@id":"DuplicateTokenEx","symbol_ids":["DuplicateTokenEx"]}
+{"@id":"EnumResourceLanguagesInternal$fin$1","symbol_ids":["EnumResourceLanguagesInternal$fin$1"]}
 {"@id":"GetHivePath","symbol_ids":["GetHivePath"]}
 {"@id":"GetNamedPipeClientComputerNameW","symbol_ids":["GetNamedPipeClientComputerNameW"]}
 {"@id":"GetPackageSecurityContext","symbol_ids":["GetPackageSecurityContext"]}
 {"@id":"GetProcessIdOfThread","symbol_ids":["GetProcessIdOfThread"]}
 {"@id":"InitializeAcl","symbol_ids":["InitializeAcl"]}
+{"@id":"IsDWORDProperty","symbol_ids":["IsDWORDProperty"]}
 {"@id":"LocalBaseRegSetValue","symbol_ids":["LocalBaseRegSetValue"]}
 {"@id":"PerfpReadNotificationData","symbol_ids":["PerfpReadNotificationData"]}
 {"@id":"QueryProcessCycleTime","symbol_ids":["QueryProcessCycleTime"]}
-{"@id":"RegisterScaleChangeNotificationsForWindow","symbol_ids":["RegisterScaleChangeNotificationsForWindow"]}
+{"@id":"WdiGetEvent","symbol_ids":["WdiGetEvent","WdiGetInstanceFilePath","WdiGetParameterName","WdiGetQueuedResolutionPriority","WdiGetScenarioInstances","WdiIsQueuedResolutionAdmin"]}
 {"@id":"__imp_load_QuirkIsEnabled3Worker","symbol_ids":["__imp_load_QuirkIsEnabled3Worker"]}

@@ -1,10 +1,14 @@
 {"@id":"BasepCreateDefaultTimerQueue","symbol_ids":["BasepCreateDefaultTimerQueue"]}
 {"@id":"BasepFillUEFInfo","symbol_ids":["BasepFillUEFInfo"]}
+{"@id":"BrandingLoadString","symbol_ids":["BrandingLoadString"]}
+{"@id":"CopyOffloadGetVolumeName$fin$0","symbol_ids":["CopyOffloadGetVolumeName$fin$0"]}
+{"@id":"CreateProcessInternalW$fin$0","symbol_ids":["CreateProcessInternalW$fin$0"]}
 {"@id":"EnumTableClear","symbol_ids":["EnumTableClear"]}
 {"@id":"GetKeyPath","symbol_ids":["GetKeyPath"]}
-{"@id":"MFCreateProtectedEnvironmentAccess","symbol_ids":["MFCreateProtectedEnvironmentAccess","MFGetSystemId"]}
+{"@id":"MFCreateProtectedEnvironmentAccess","symbol_ids":["MFCreateProtectedEnvironmentAccess","MFGetSystemId","TF_CreateCategoryMgr","TF_CreateDisplayAttributeMgr","TF_CreateInputProcessorProfiles","TF_CreateLangBarItemMgr","TF_CreateLangBarMgr","TF_CreateThreadMgr","TF_GetGlobalCompartment","TF_GetThreadMgr"]}
 {"@id":"NlsUpdateLocale","symbol_ids":["NlsUpdateLocale"]}
 {"@id":"OpenRegistryInternationalKeyWrapper","symbol_ids":["OpenRegistryInternationalKeyWrapper"]}
 {"@id":"PerfpCreateProvider","symbol_ids":["PerfpCreateProvider"]}
 {"@id":"SetFileIoOverlappedRange","symbol_ids":["SetFileIoOverlappedRange"]}
 {"@id":"StrPBrkW","symbol_ids":["StrPBrkW"]}
+{"@id":"WaitForSingleObjectEx$fin$0","symbol_ids":["WaitForSingleObjectEx$fin$0"]}

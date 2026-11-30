@@ -1,9 +1,12 @@
-{"@id":"?FindDosPath@@YAPEBGPEBG@Z","symbol_ids":["?FindDosPath@@YAPEBGPEBG@Z"]}
+{"@id":"?FindDosPath@@YAPEBGPEBG@Z","symbol_ids":["?FindDosPath@@YAPEBGPEBG@Z","FindDosPath"]}
 {"@id":"?FixStructuredRoamingTimestamps@RoamingTimestampFixer@@CAJPEAXAEBU_FILETIME@@11@Z","symbol_ids":["?FixStructuredRoamingTimestamps@RoamingTimestampFixer@@CAJPEAXAEBU_FILETIME@@11@Z"]}
-{"@id":"?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z"]}
+{"@id":"?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z","ARI::Internal::GetSystemMetadataPathForPackage"]}
 {"@id":"AcmMatchPluginExecute","symbol_ids":["AcmMatchPluginExecute"]}
+{"@id":"BasepCopyAlternateDataStreams$fin$0","symbol_ids":["BasepCopyAlternateDataStreams$fin$0"]}
+{"@id":"CDLocateCheckSum","symbol_ids":["CDLocateCheckSum"]}
 {"@id":"CheckGroupPolicyEnabled","symbol_ids":["CheckGroupPolicyEnabled"]}
 {"@id":"GetCurrentThread","symbol_ids":["GetCurrentThread"]}
+{"@id":"IsTokenForChildAppContainer","symbol_ids":["IsTokenForChildAppContainer"]}
 {"@id":"PathIsFileSpecW","symbol_ids":["PathIsFileSpecW"]}
 {"@id":"PcwRemoveQueryItem","symbol_ids":["PcwRemoveQueryItem"]}
 {"@id":"SetStdHandle","symbol_ids":["SetStdHandle"]}
