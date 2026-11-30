@@ -64,8 +64,8 @@
 {"/rva":29920,"/size":196,"/vaddr":6442480864,"@id":"ConsoleCreateStandardIoObjects"}
 {"/rva":501632,"/size":0,"/vaddr":6442952576,"@id":"EdpUtilGetEnterpriseContextByWindowHandle"}
 {"/rva":1737474,"/size":0,"/vaddr":6444188418,"@id":"ExitThread"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxEnableRoutingMethodA"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxRegisterForServerEvents"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxEnableRoutingMethodA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxRegisterForServerEvents"}
 {"/rva":144304,"/size":352,"/vaddr":6442595248,"@id":"GetFileAttributesExW"}
 {"/rva":415628,"/size":132,"/vaddr":6442866572,"@id":"GetIDATE"}
 {"/rva":347124,"/size":140,"/vaddr":6442798068,"@id":"GetMBCompSB"}

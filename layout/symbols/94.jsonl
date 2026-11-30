@@ -40,7 +40,7 @@
 {"/rva":1434368,"/size":0,"/vaddr":6443885312,"@id":"??_C@_0CB@DKMJDBBJ@SampUpdateMixedModeAndFindDomain@"}
 {"/rva":1305104,"/size":0,"/vaddr":6443756048,"@id":"??_C@_0CB@LDNBNBIE@LsaISetPackageAttrInLogonSession@"}
 {"/rva":1375264,"/size":0,"/vaddr":6443826208,"@id":"??_C@_0CG@DNMFLAOH@CoMarshalInterThreadInterfaceInS@"}
-{"/rva":882528,"/size":0,"/vaddr":6443333472,"@id":"??_C@_0CH@FLBPDCEB@InternalCoUnregisterDisconnectCa@"}
+{"/rva":882560,"/size":0,"/vaddr":6443333504,"@id":"??_C@_0CH@FLBPDCEB@InternalCoUnregisterDisconnectCa@"}
 {"/rva":929664,"/size":0,"/vaddr":6443380608,"@id":"??_C@_0DD@EJEIEGA@Global_WindowsStorage_Untyped_pF@"}
 {"/rva":1186336,"/size":0,"/vaddr":6443637280,"@id":"??_C@_0M@GIOEANCK@PrintDlgExW?$AA@"}
 {"/rva":1565520,"/size":0,"/vaddr":6444016464,"@id":"??_C@_0N@DEEPPINC@waveOutReset?$AA@"}
@@ -73,8 +73,8 @@
 {"/rva":61408,"/size":0,"/vaddr":6442512352,"@id":"GetDeviceDriverBaseNameW"}
 {"/rva":1746162,"/size":0,"/vaddr":6444197106,"@id":"GetTraceLoggerHandle"}
 {"/rva":488624,"/size":96,"/vaddr":6442939568,"@id":"IsMBToWCSExtPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFGetConfigurationPolicy"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFSerializeEvent"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFGetConfigurationPolicy"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFSerializeEvent"}
 {"/rva":53244,"/size":204,"/vaddr":6442504188,"@id":"MakeLocHashNode"}
 {"/rva":692696,"/size":104,"/vaddr":6443143640,"@id":"NlsClearAndSpinCache"}
 {"/rva":716592,"/size":16,"/vaddr":6443167536,"@id":"PathMatchSpecA"}

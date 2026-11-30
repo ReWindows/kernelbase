@@ -20,7 +20,7 @@
 {"/rva":1440512,"/size":0,"/vaddr":6443891456,"@id":"??_C@_0BF@HMFMFNDK@SamILookupNamesBySid?$AA@"}
 {"/rva":1453408,"/size":0,"/vaddr":6443904352,"@id":"??_C@_0BF@HMKFIDPO@SetupDiGetClassDevsA?$AA@"}
 {"/rva":962232,"/size":0,"/vaddr":6443413176,"@id":"??_C@_0BF@HNDHKEJL@RmReleaseResourceSet?$AA@"}
-{"/rva":881712,"/size":0,"/vaddr":6443332656,"@id":"??_C@_0BG@IANCOFDN@CoRegisterSurrogateEx?$AA@"}
+{"/rva":881744,"/size":0,"/vaddr":6443332688,"@id":"??_C@_0BG@IANCOFDN@CoRegisterSurrogateEx?$AA@"}
 {"/rva":1024784,"/size":0,"/vaddr":6443475728,"@id":"??_C@_0BG@KEOKCIGD@ReadStorageProperties?$AA@"}
 {"/rva":984432,"/size":0,"/vaddr":6443435376,"@id":"??_C@_0BG@KMIIEDLP@QuirkIsEnabled2Worker?$AA@"}
 {"/rva":1280816,"/size":0,"/vaddr":6443731760,"@id":"??_C@_0BG@OMJPLPHO@GdipBitmapApplyEffect?$AA@"}
@@ -65,12 +65,12 @@
 {"/rva":247284,"/size":92,"/vaddr":6442698228,"@id":"Basep8BitStringToDynamicUnicodeString"}
 {"/rva":74500,"/size":540,"/vaddr":6442525444,"@id":"BasepGetVolumeNameFromReparsePoint"}
 {"/rva":190304,"/size":212,"/vaddr":6442641248,"@id":"CreateEventExW"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"EdpSetSourceAppIdForClipboard"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"EdpSetSourceAppIdForClipboard"}
 {"/rva":24016,"/size":112,"/vaddr":6442474960,"@id":"GetIntegratedDisplaySize"}
 {"/rva":113824,"/size":272,"/vaddr":6442564768,"@id":"GetLocaleInfoW"}
-{"/rva":502592,"/size":0,"/vaddr":6442953536,"@id":"GetZoneFromUrlPrivate"}
+{"/rva":502624,"/size":0,"/vaddr":6442953568,"@id":"GetZoneFromUrlPrivate"}
 {"/rva":1078352,"/size":0,"/vaddr":6443529296,"@id":"LegacyDecompositionTable"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"NgcQueryEnabled"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"NgcQueryEnabled"}
 {"/rva":324224,"/size":108,"/vaddr":6442775168,"@id":"PathCchFindExtension"}
 {"/rva":485952,"/size":12,"/vaddr":6442936896,"@id":"RtlUnicodeStringToOemString"}
 {"/rva":790112,"/size":240,"/vaddr":6443241056,"@id":"SetCommMask"}
@@ -79,7 +79,7 @@
 {"/rva":96208,"/size":144,"/vaddr":6442547152,"@id":"StrStrIW"}
 {"/rva":814576,"/size":16,"/vaddr":6443265520,"@id":"SysprepComplus2"}
 {"/rva":791968,"/size":208,"/vaddr":6443242912,"@id":"TransmitCommChar"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"UnregisterServerForPMP"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"UnregisterServerForPMP"}
 {"/rva":1860304,"/size":0,"/vaddr":6444311248,"@id":"__imp_BasepSetFileEncryptionCompression"}
 {"/rva":828640,"/size":0,"/vaddr":6443279584,"@id":"__imp_NtDeleteKey"}
 {"/rva":496336,"/size":32,"/vaddr":6442947280,"@id":"__imp_load_BasepReportFault"}

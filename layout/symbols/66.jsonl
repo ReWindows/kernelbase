@@ -67,7 +67,7 @@
 {"/rva":433424,"/size":0,"/vaddr":6442884368,"@id":"GetPerformanceInfo"}
 {"/rva":21216,"/size":272,"/vaddr":6442472160,"@id":"IncrementPackageStatusVersion"}
 {"/rva":766260,"/size":380,"/vaddr":6443217204,"@id":"KSetIsUnlockSettingEnabled"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateStreamDescriptor"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateStreamDescriptor"}
 {"/rva":335040,"/size":96,"/vaddr":6442785984,"@id":"PathRemoveBlanksW"}
 {"/rva":483744,"/size":96,"/vaddr":6442934688,"@id":"PcwCreateNotifier"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"PdhGetFormattedCounterValue"}

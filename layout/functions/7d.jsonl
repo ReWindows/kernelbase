@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35840,"/size":64,"@id":"InitializeInvariantSort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343184,"/size":2064,"@id":"QueryDosDeviceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":778576,"/size":16,"@id":"ResolveDelayLoadsFromDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820496,"/size":96,"@id":"SHMapIDListToSystemImageListIndexAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820592,"/size":96,"@id":"SHMapIDListToSystemImageListIndexAsync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707684,"/size":140,"@id":"ScrollConsoleScreenBufferInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320528,"/size":164,"@id":"SystemTimeToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710208,"/size":32,"@id":"_unlockexit"}

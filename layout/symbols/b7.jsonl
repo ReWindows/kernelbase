@@ -50,12 +50,12 @@
 {"/rva":391456,"/size":68,"/vaddr":6442842400,"@id":"CheckEnumFlags"}
 {"/rva":416656,"/size":128,"/vaddr":6442867600,"@id":"CreateProcessW"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"DpmProtectSecretToIdentity"}
-{"/rva":1803744,"/size":0,"/vaddr":6444254688,"@id":"ExeNameInitialized"}
-{"/rva":500224,"/size":0,"/vaddr":6442951168,"@id":"GetIsImmersiveExpression"}
+{"/rva":1803712,"/size":0,"/vaddr":6444254656,"@id":"ExeNameInitialized"}
+{"/rva":500208,"/size":0,"/vaddr":6442951152,"@id":"GetIsImmersiveExpression"}
 {"/rva":492912,"/size":0,"/vaddr":6442943856,"@id":"IsDsFreeDomainControllerInfoWWorkerPresent"}
 {"/rva":491796,"/size":0,"/vaddr":6442942740,"@id":"IsGetGPOListInternalAWorkerPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateAsyncResult"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"NgcGetPkcs7ChainBlobFromCertificateBlob"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateAsyncResult"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"NgcGetPkcs7ChainBlobFromCertificateBlob"}
 {"/rva":72644,"/size":140,"/vaddr":6442523588,"@id":"NlsCompareInvariantNoCase"}
 {"/rva":395424,"/size":288,"/vaddr":6442846368,"@id":"QueryFullProcessImageNameW"}
 {"/rva":794640,"/size":224,"/vaddr":6443245584,"@id":"SetSystemTime"}
@@ -63,8 +63,8 @@
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"TbEnumerateEvents"}
 {"/rva":1061788,"/size":0,"/vaddr":6443512732,"@id":"UIA_GroupControlTypeId"}
 {"/rva":392628,"/size":84,"/vaddr":6442843572,"@id":"_PrivCopyOffloadStatus"}
-{"/rva":1798312,"/size":0,"/vaddr":6444249256,"@id":"__@@_PchSym_@00@nrmpvimvoUxlmhlovUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@conclnt"}
-{"/rva":1805536,"/size":0,"/vaddr":6444256480,"@id":"__dllonexit_data"}
+{"/rva":1798280,"/size":0,"/vaddr":6444249224,"@id":"__@@_PchSym_@00@nrmpvimvoUxlmhlovUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@conclnt"}
+{"/rva":1805472,"/size":0,"/vaddr":6444256416,"@id":"__dllonexit_data"}
 {"/rva":831968,"/size":0,"/vaddr":6443282912,"@id":"__imp_DbgUiGetThreadDebugObject"}
 {"/rva":832384,"/size":0,"/vaddr":6443283328,"@id":"__imp_RtlCharToInteger"}
 {"/rva":830288,"/size":0,"/vaddr":6443281232,"@id":"__imp_RtlGetGroupSecurityDescriptor"}

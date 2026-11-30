@@ -55,8 +55,8 @@
 {"/rva":495904,"/size":0,"/vaddr":6442946848,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserFree64@@YAXPEAKPEAPEAUHSTRING__@@@Z"}
 {"/rva":1074832,"/size":0,"/vaddr":6443525776,"@id":"APPMODELSTATE_DATASTOREERROR_EVENT"}
 {"/rva":430592,"/size":128,"/vaddr":6442881536,"@id":"CreateMemoryResourceNotification"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxAddOutboundGroupA"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxEnumRoutingExtensionsW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxAddOutboundGroupA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxEnumRoutingExtensionsW"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"GetColorFromPreference"}
 {"/rva":457312,"/size":144,"/vaddr":6442908256,"@id":"GetCurrentPackagePath"}
 {"/rva":19296,"/size":316,"/vaddr":6442470240,"@id":"GetPackageApplicationIds"}
@@ -65,9 +65,9 @@
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"IECompatLogApplicationProtocolDialog"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"IStream_Write"}
 {"/rva":421472,"/size":32,"/vaddr":6442872416,"@id":"IsThreadAFiber"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateSampleCopierMFT"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"NgcEncryptWithAsymmetricKey"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"NgcSignWithSymmetricPopKey"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateSampleCopierMFT"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"NgcEncryptWithAsymmetricKey"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"NgcSignWithSymmetricPopKey"}
 {"/rva":413280,"/size":336,"/vaddr":6442864224,"@id":"OpenFileById"}
 {"/rva":433888,"/size":64,"/vaddr":6442884832,"@id":"SetConsoleCursorPosition"}
 {"/rva":708368,"/size":80,"/vaddr":6443159312,"@id":"SetConsoleScreenBufferSize"}

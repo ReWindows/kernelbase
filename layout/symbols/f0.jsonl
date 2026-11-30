@@ -60,7 +60,7 @@
 {"/rva":462672,"/size":348,"/vaddr":6442913616,"@id":"GetInstalledMUILanguages"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"HGLOBAL_UserFree64"}
 {"/rva":487268,"/size":92,"/vaddr":6442938212,"@id":"IsSafeBaseRegGetKeySecurityPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateMediaExtensionActivate"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateMediaExtensionActivate"}
 {"/rva":443024,"/size":204,"/vaddr":6442893968,"@id":"McGenControlCallbackV2"}
 {"/rva":285680,"/size":128,"/vaddr":6442736624,"@id":"PackageFamilyNameFromFullName"}
 {"/rva":62016,"/size":84,"/vaddr":6442512960,"@id":"PathRemoveFileSpecW"}
@@ -68,7 +68,7 @@
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"RasSetDeviceConfigInfo"}
 {"/rva":415968,"/size":224,"/vaddr":6442866912,"@id":"ReadDirectoryChangesW"}
 {"/rva":725712,"/size":96,"/vaddr":6443176656,"@id":"RegDeleteKeyValueW"}
-{"/rva":819936,"/size":64,"/vaddr":6443270880,"@id":"SHGlobalCounterGetValue"}
+{"/rva":820048,"/size":64,"/vaddr":6443270992,"@id":"SHGlobalCounterGetValue"}
 {"/rva":1061556,"/size":0,"/vaddr":6443512500,"@id":"UIA_ForegroundColorAttributeId"}
 {"/rva":1060832,"/size":0,"/vaddr":6443511776,"@id":"UIA_MenuModeStartEventId"}
 {"/rva":420120,"/size":344,"/vaddr":6442871064,"@id":"Win32Rename"}

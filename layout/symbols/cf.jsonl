@@ -46,14 +46,14 @@
 {"/rva":494784,"/size":0,"/vaddr":6442945728,"@id":"?api_ms_win_core_winrt_l1_1_0_RoUnregisterForApartmentShutdown@@YAJPEAUAPARTMENT_SHUTDOWN_REGISTRATION_COOKIE__@@@Z"}
 {"/rva":180208,"/size":48,"/vaddr":6442631152,"@id":"CreateMutexA"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"EKCliAuthorityKeyGetInfo"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxClose"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxClose"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"FveIsDeviceLockable"}
 {"/rva":14768,"/size":116,"/vaddr":6442465712,"@id":"GetStateRootFolder"}
 {"/rva":711552,"/size":128,"/vaddr":6443162496,"@id":"PathRenameExtensionW"}
 {"/rva":769336,"/size":184,"/vaddr":6443220280,"@id":"PerfpAddMultiCountersBlockToStream"}
 {"/rva":722448,"/size":400,"/vaddr":6443173392,"@id":"RemapPredefinedHandleInternal"}
-{"/rva":501824,"/size":0,"/vaddr":6442952768,"@id":"SHCreateReadOnlySharedMemoryStream"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"SHMessageBoxCheckExW"}
+{"/rva":501808,"/size":0,"/vaddr":6442952752,"@id":"SHCreateReadOnlySharedMemoryStream"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"SHMessageBoxCheckExW"}
 {"/rva":802128,"/size":96,"/vaddr":6443253072,"@id":"SetComputerNameExA"}
 {"/rva":499152,"/size":480,"/vaddr":6442950096,"@id":"SwitchToFiberContext"}
 {"/rva":1061536,"/size":0,"/vaddr":6443512480,"@id":"UIA_CapStyleAttributeId"}

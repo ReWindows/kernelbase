@@ -78,13 +78,13 @@
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"?NdrProxyForwardingFunction27@@YAXXZ"}
 {"/rva":181428,"/size":1104,"/vaddr":6442632372,"@id":"BasepCopySecurityInformation"}
 {"/rva":427264,"/size":96,"/vaddr":6442878208,"@id":"BasepTpIoFinalizationCallback"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxEnableRoutingMethodW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxEnableRoutingMethodW"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"FlushUrlmonZonesCache"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"FmsSetFontAutoActivationMode"}
 {"/rva":798176,"/size":64,"/vaddr":6443249120,"@id":"GetThreadErrorMode"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"IndexedDB_BrowserQuota_DeleteAllDatabases"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateLegacyMediaBufferOnMFMediaBuffer"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFGetPluginControl"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateLegacyMediaBufferOnMFMediaBuffer"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFGetPluginControl"}
 {"/rva":797120,"/size":288,"/vaddr":6443248064,"@id":"NamedPipeEventEnum"}
 {"/rva":728016,"/size":128,"/vaddr":6443178960,"@id":"PssDuplicateSnapshot"}
 {"/rva":22816,"/size":32,"/vaddr":6442473760,"@id":"ReadConsoleInputA"}

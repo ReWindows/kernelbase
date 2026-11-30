@@ -67,11 +67,11 @@
 {"/rva":732128,"/size":224,"/vaddr":6443183072,"@id":"CallBackConvertToAscii"}
 {"/rva":452960,"/size":48,"/vaddr":6442903904,"@id":"CancelIo"}
 {"/rva":778960,"/size":32,"/vaddr":6443229904,"@id":"DiscardVirtualMemory"}
-{"/rva":502592,"/size":0,"/vaddr":6442953536,"@id":"EnrollEngineInitialize"}
+{"/rva":502624,"/size":0,"/vaddr":6442953568,"@id":"EnrollEngineInitialize"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"FmsAddFilter"}
 {"/rva":437712,"/size":80,"/vaddr":6442888656,"@id":"GetNumaHighestNodeNumber"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"HueShiftPalettizedPNG"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateMediaEvent"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateMediaEvent"}
 {"/rva":158580,"/size":156,"/vaddr":6442609524,"@id":"MapSDToRpcSD"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"SHClearViewStatePropertyBag"}
 {"/rva":470768,"/size":176,"/vaddr":6442921712,"@id":"SetProcessMitigationPolicy"}

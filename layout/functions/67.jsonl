@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24976,"/size":96,"@id":"DsMakePasswordCredentialsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":812260,"/size":396,"@id":"ExtractClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706192,"/size":48,"@id":"FillConsoleOutputCharacterW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823008,"/size":32,"@id":"GetCurrentExpressionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822976,"/size":32,"@id":"GetCurrentExpressionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446520,"/size":280,"@id":"KGetUnlockSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132720,"/size":112,"@id":"OpenThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414080,"/size":160,"@id":"PathFindFileNameA"}

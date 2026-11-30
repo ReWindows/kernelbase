@@ -52,7 +52,7 @@
 {"/rva":1316992,"/size":0,"/vaddr":6443767936,"@id":"??_C@_0O@FPBJGJBO@MFRecordError?$AA@"}
 {"/rva":1004664,"/size":0,"/vaddr":6443455608,"@id":"??_C@_0P@CJJFJGDO@MapVirtualKeyW?$AA@"}
 {"/rva":1507096,"/size":0,"/vaddr":6443958040,"@id":"??_C@_0P@DGPIEHPI@OemToCharBuffA?$AA@"}
-{"/rva":881792,"/size":0,"/vaddr":6443332736,"@id":"??_C@_0P@EGJKHHCH@CoUnloadingWOW?$AA@"}
+{"/rva":881824,"/size":0,"/vaddr":6443332768,"@id":"??_C@_0P@EGJKHHCH@CoUnloadingWOW?$AA@"}
 {"/rva":1616728,"/size":0,"/vaddr":6444067672,"@id":"??_C@_0P@MKAPCLI@EqualDomainSid?$AA@"}
 {"/rva":1631952,"/size":0,"/vaddr":6444082896,"@id":"??_C@_15GNBJHPAA@?$AF?i?$AF?B?$AA?$AA@"}
 {"/rva":854648,"/size":0,"/vaddr":6443305592,"@id":"??_C@_1BA@EELBMBKA@?$AAM?$AAU?$AAI?$AA_?$AAD?$AAl?$AAt?$AA?$AA@"}
@@ -61,8 +61,8 @@
 {"/rva":177972,"/size":124,"/vaddr":6442628916,"@id":"BasepAdjustApplicationPath"}
 {"/rva":302928,"/size":160,"/vaddr":6442753872,"@id":"CharNextW"}
 {"/rva":698288,"/size":60,"/vaddr":6443149232,"@id":"CleanupSortVersionDllTableEntry"}
-{"/rva":1798976,"/size":0,"/vaddr":6444249920,"@id":"ConsoleStateLock"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetVersion"}
+{"/rva":1798944,"/size":0,"/vaddr":6444249888,"@id":"ConsoleStateLock"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetVersion"}
 {"/rva":330912,"/size":256,"/vaddr":6442781856,"@id":"GetConsoleMode"}
 {"/rva":656728,"/size":120,"/vaddr":6443107672,"@id":"GetCurrentJaEraIndex"}
 {"/rva":688960,"/size":64,"/vaddr":6443139904,"@id":"GetProcessPreferredUILanguages"}
@@ -70,8 +70,8 @@
 {"/rva":396304,"/size":48,"/vaddr":6442847248,"@id":"IsValidSecurityDescriptor"}
 {"/rva":459344,"/size":16,"/vaddr":6442910288,"@id":"LocalOpenPerformanceNlsText"}
 {"/rva":501632,"/size":0,"/vaddr":6442952576,"@id":"LsaImpersonateKsecCaller"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateCollection"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFTGetInfo"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateCollection"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFTGetInfo"}
 {"/rva":41276,"/size":240,"/vaddr":6442492220,"@id":"MakeSortHashNode"}
 {"/rva":334480,"/size":48,"/vaddr":6442785424,"@id":"MapViewOfFile"}
 {"/rva":668620,"/size":212,"/vaddr":6443119564,"@id":"NlsEnumUnicodeToAnsi"}
@@ -84,9 +84,9 @@
 {"/rva":1061248,"/size":0,"/vaddr":6443512192,"@id":"UIA_TransformCanResizePropertyId"}
 {"/rva":824800,"/size":0,"/vaddr":6443275744,"@id":"WTSFreeMemoryExA"}
 {"/rva":1765710,"/size":0,"/vaddr":6444216654,"@id":"WaitForThreadpoolIoCallbacks"}
-{"/rva":502544,"/size":48,"/vaddr":6442953488,"@id":"WerpWalkGatherBlocks"}
+{"/rva":502576,"/size":48,"/vaddr":6442953520,"@id":"WerpWalkGatherBlocks"}
 {"/rva":706944,"/size":32,"/vaddr":6443157888,"@id":"WriteConsoleInputW"}
-{"/rva":1805636,"/size":0,"/vaddr":6444256580,"@id":"__@@_PchSym_@00@yzhvUzkknlwvoUkzxpztvUzkrUlyquivUznwGEUkivxlnkOlyq@AppModel.Package"}
+{"/rva":1805572,"/size":0,"/vaddr":6444256516,"@id":"__@@_PchSym_@00@yzhvUzkknlwvoUkzxpztvUzkrUlyquivUznwGEUkivxlnkOlyq@AppModel.Package"}
 {"/rva":829232,"/size":0,"/vaddr":6443280176,"@id":"__imp_NtCreatePrivateNamespace"}
 {"/rva":1859792,"/size":0,"/vaddr":6444310736,"@id":"__imp_PerfRegQueryInfoKey"}
 {"/rva":831224,"/size":0,"/vaddr":6443282168,"@id":"__imp_RtlFlsAlloc"}

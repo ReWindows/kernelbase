@@ -65,7 +65,7 @@
 {"/rva":1629816,"/size":0,"/vaddr":6444080760,"@id":"??_C@_1BA@OPCCHKMF@?$AAi?$AAT?$AAL?$AAZ?$AAe?$AAr?$AAo?$AA?$AA@"}
 {"/rva":1634840,"/size":0,"/vaddr":6444085784,"@id":"??_C@_1O@JBBHAGJJ@?$AA?$CF?$AAs?$AA?$CF?$AAs?$AA?$CF?$AAs?$AA?$AA@"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"?CStdAsyncStubBuffer2_Disconnect@@YAXPEAUIRpcStubBuffer@@@Z"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"?NgcShellUnlock@@YAJXZ"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"?NgcShellUnlock@@YAJXZ"}
 {"/rva":62100,"/size":156,"/vaddr":6442513044,"@id":"?OpenProcess@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z"}
 {"/rva":740160,"/size":336,"/vaddr":6443191104,"@id":"?WalkSetting@WalkStructuredState@@CAJPEAXAEBUtag_STATE_ENUM_ITEM@@AEBU_FILETIME@@22@Z"}
 {"/rva":1791648,"/size":0,"/vaddr":6444242592,"@id":"?g_SbTableEntry_CloseHandleMainSwitch_KernelBase@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
@@ -77,7 +77,7 @@
 {"/rva":488148,"/size":0,"/vaddr":6442939092,"@id":"IsBaseCleanupAppcompatCacheSupportWorkerPresent"}
 {"/rva":472864,"/size":48,"/vaddr":6442923808,"@id":"LeaveCriticalPolicySectionInternal"}
 {"/rva":135152,"/size":1040,"/vaddr":6442586096,"@id":"LocalBaseRegQueryValue"}
-{"/rva":1798240,"/size":0,"/vaddr":6444249184,"@id":"LocalIoStatusBlock"}
+{"/rva":1798208,"/size":0,"/vaddr":6444249152,"@id":"LocalIoStatusBlock"}
 {"/rva":695304,"/size":64,"/vaddr":6443146248,"@id":"OpenJapaneseCalendarKey"}
 {"/rva":213600,"/size":152,"/vaddr":6442664544,"@id":"PsmCreateKey"}
 {"/rva":729264,"/size":0,"/vaddr":6443180208,"@id":"PssWalkMarkerGetPosition"}
@@ -86,9 +86,9 @@
 {"/rva":369792,"/size":48,"/vaddr":6442820736,"@id":"TrySubmitThreadpoolCallback"}
 {"/rva":1061692,"/size":0,"/vaddr":6443512636,"@id":"UIA_CheckBoxControlTypeId"}
 {"/rva":1060788,"/size":0,"/vaddr":6443511732,"@id":"UIA_MenuClosedEventId"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"UnregisterDeviceWithManagement"}
-{"/rva":1805652,"/size":0,"/vaddr":6444256596,"@id":"__@@_PchSym_@00@nrmrlUhvxfirgbUorxvmhrmtUhkxzooUoryUyfrowPxorvmgPfnUlyquivUznwGEUhgwzucOlyq@spcall_client_um"}
-{"/rva":1805668,"/size":0,"/vaddr":6444256612,"@id":"__@@_PchSym_@00@whUkfyorhsvwUwolzwUlyquivUznwGEUwhkxsOlyq@dloadds"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"UnregisterDeviceWithManagement"}
+{"/rva":1805588,"/size":0,"/vaddr":6444256532,"@id":"__@@_PchSym_@00@nrmrlUhvxfirgbUorxvmhrmtUhkxzooUoryUyfrowPxorvmgPfnUlyquivUznwGEUhgwzucOlyq@spcall_client_um"}
+{"/rva":1805604,"/size":0,"/vaddr":6444256548,"@id":"__@@_PchSym_@00@whUkfyorhsvwUwolzwUlyquivUznwGEUwhkxsOlyq@dloadds"}
 {"/rva":1704792,"/size":0,"/vaddr":6444155736,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_errorhandling_l1_1_0_dll"}
 {"/rva":832264,"/size":0,"/vaddr":6443283208,"@id":"__imp_RtlValidateHeap"}
 {"/rva":831088,"/size":0,"/vaddr":6443282032,"@id":"__imp_TpCaptureCaller"}

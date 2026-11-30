@@ -57,11 +57,11 @@
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"?ValidateWaveFormat@@YAHPEBUtWAVEFORMATEX@@@Z"}
 {"/rva":1074704,"/size":0,"/vaddr":6443525648,"@id":"APPMODELSTATE_OUT_OF_MEMORY_EVENT"}
 {"/rva":427880,"/size":264,"/vaddr":6442878824,"@id":"CreateTransientLocales"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxEnumMessagesW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxEnumMessagesW"}
 {"/rva":432352,"/size":16,"/vaddr":6442883296,"@id":"GetCommandLineA"}
 {"/rva":356576,"/size":464,"/vaddr":6442807520,"@id":"GetFileInformationByHandleEx"}
 {"/rva":448288,"/size":64,"/vaddr":6442899232,"@id":"GetPackageContext"}
-{"/rva":502592,"/size":0,"/vaddr":6442953536,"@id":"IEWSChangeNotifyProcessEntries"}
+{"/rva":502624,"/size":0,"/vaddr":6442953568,"@id":"IEWSChangeNotifyProcessEntries"}
 {"/rva":491080,"/size":88,"/vaddr":6442942024,"@id":"IsWerSetFlagsWorkerPresent"}
 {"/rva":441012,"/size":260,"/vaddr":6442891956,"@id":"MapHalfKana"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"ProcessEapAuthPacket"}

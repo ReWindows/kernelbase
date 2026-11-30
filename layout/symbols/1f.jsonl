@@ -26,7 +26,7 @@
 {"/rva":1168032,"/size":0,"/vaddr":6443618976,"@id":"??_C@_0BH@KIKBDNNC@BatMeterOnDeviceChange?$AA@"}
 {"/rva":1410856,"/size":0,"/vaddr":6443861800,"@id":"??_C@_0BH@KIMCDAOO@RasSetAutodialAddressW?$AA@"}
 {"/rva":1239560,"/size":0,"/vaddr":6443690504,"@id":"??_C@_0BI@BGJGLMGF@JetGetLogInfoInstance2W?$AA@"}
-{"/rva":881400,"/size":0,"/vaddr":6443332344,"@id":"??_C@_0BI@IIKNHMGD@CoCreateObjectInContext?$AA@"}
+{"/rva":881432,"/size":0,"/vaddr":6443332376,"@id":"??_C@_0BI@IIKNHMGD@CoCreateObjectInContext?$AA@"}
 {"/rva":1052952,"/size":0,"/vaddr":6443503896,"@id":"??_C@_0BI@KGIBKHBD@SHELL32_NormalizeRating?$AA@"}
 {"/rva":1377456,"/size":0,"/vaddr":6443828400,"@id":"??_C@_0BJ@FCBOHCOG@GetProcessHandleFromHwnd?$AA@"}
 {"/rva":1402872,"/size":0,"/vaddr":6443853816,"@id":"??_C@_0BK@BMAEDJAM@StgDeserializePropVariant?$AA@"}
@@ -65,14 +65,14 @@
 {"/rva":273904,"/size":268,"/vaddr":6442724848,"@id":"?GetUserProfileFolderPath@@YAJW4PROFILE_FOLDER_ID@@PEBGPEAG_K@Z"}
 {"/rva":501632,"/size":0,"/vaddr":6442952576,"@id":"?SamOfflineConnectExternal@@YAJPEAG000PEAPEAX@Z"}
 {"/rva":302176,"/size":68,"/vaddr":6442753120,"@id":"?VerifyPackageFamilyName@Internal@ARI@@YAJPEBG@Z"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"ColorHLSToRGB"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"ColorHLSToRGB"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"EdpEnableUIPolicyEvaluationForThread"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxRelease"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxRelease"}
 {"/rva":442576,"/size":320,"/vaddr":6442893520,"@id":"FindFirstChangeNotificationW"}
 {"/rva":251488,"/size":208,"/vaddr":6442702432,"@id":"GetPackageFullName"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"InternalGetIPPhysicalInterfaceForDestination"}
 {"/rva":497012,"/size":0,"/vaddr":6442947956,"@id":"IsBasepReleaseSxsCreateProcessUtilityStructPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateVideoMediaType"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateVideoMediaType"}
 {"/rva":445536,"/size":80,"/vaddr":6442896480,"@id":"ObjectCloseAuditAlarmW"}
 {"/rva":429424,"/size":80,"/vaddr":6442880368,"@id":"PathCanonicalizeW"}
 {"/rva":717808,"/size":304,"/vaddr":6443168752,"@id":"PathCommonPrefixA"}

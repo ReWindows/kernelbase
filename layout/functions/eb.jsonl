@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":800848,"/size":140,"@id":"FindSymbolicLinkEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235440,"/size":80,"@id":"LoadLibraryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370700,"/size":268,"@id":"OpenCombinedClassesRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819808,"/size":48,"@id":"SHCreateStartModelOnSTA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819920,"/size":48,"@id":"SHCreateStartModelOnSTA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50112,"/size":208,"@id":"WriteConsoleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495632,"/size":32,"@id":"api_ms_win_core_psm_plm_l1_1_0_PsmIsProcessInApplication"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710992,"/size":64,"@id":"wprintf"}

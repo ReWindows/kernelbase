@@ -35,7 +35,7 @@
 {"/rva":1435416,"/size":0,"/vaddr":6443886360,"@id":"??_C@_0BM@KIMOCNKD@SampReleaseSamLockExclusive?$AA@"}
 {"/rva":1559120,"/size":0,"/vaddr":6444010064,"@id":"??_C@_0BN@EHEDGONF@InternetGetConnectedStateExA?$AA@"}
 {"/rva":1302168,"/size":0,"/vaddr":6443753112,"@id":"??_C@_0BO@FIANNCDO@UnloadPerfCounterTextStringsW?$AA@"}
-{"/rva":882616,"/size":0,"/vaddr":6443333560,"@id":"??_C@_0BO@MMDBCLHN@InternalCreateIdentityHandler?$AA@"}
+{"/rva":882648,"/size":0,"/vaddr":6443333592,"@id":"??_C@_0BO@MMDBCLHN@InternalCreateIdentityHandler?$AA@"}
 {"/rva":967408,"/size":0,"/vaddr":6443418352,"@id":"??_C@_0BP@EOFMMNF@DwmpAllocateSecurityDescriptor?$AA@"}
 {"/rva":886488,"/size":0,"/vaddr":6443337432,"@id":"??_C@_0BP@OPDFJNIC@PsmQueryApplicationProperties2?$AA@"}
 {"/rva":1588256,"/size":0,"/vaddr":6444039200,"@id":"??_C@_0CC@JEDEGELP@WFDLowPrivUnregisterVMgrCallerIn@"}
@@ -68,7 +68,7 @@
 {"/rva":487268,"/size":0,"/vaddr":6442938212,"@id":"IsBaseRegOpenKeyPresent"}
 {"/rva":734512,"/size":176,"/vaddr":6443185456,"@id":"K32GetMappedFileNameA"}
 {"/rva":65648,"/size":192,"/vaddr":6442516592,"@id":"K32GetProcessImageFileNameW"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFLockPlatform"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFLockPlatform"}
 {"/rva":435392,"/size":80,"/vaddr":6442886336,"@id":"PathSkipRootW"}
 {"/rva":790352,"/size":1040,"/vaddr":6443241296,"@id":"SetCommState"}
 {"/rva":1060776,"/size":0,"/vaddr":6443511720,"@id":"UIA_AutomationPropertyChangedEventId"}

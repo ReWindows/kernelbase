@@ -58,11 +58,11 @@
 {"/rva":1623352,"/size":0,"/vaddr":6444074296,"@id":"??_C@_1M@OFOPDOFG@?$AAl?$AAp?$AAt?$AA6?$AA?4?$AA?$AA@"}
 {"/rva":1639256,"/size":0,"/vaddr":6444090200,"@id":"??_C@_1O@GGMOMCPO@?$AA?2?$AAA?$AAC?$AA?2?$AA?$CD?$AA?$CB?$AA?$AA@"}
 {"/rva":443536,"/size":496,"/vaddr":6442894480,"@id":"?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"?NgcShowActionRequiredDialogImpl@@YAJPEBG00H@Z"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"?NgcShowActionRequiredDialogImpl@@YAJPEBG00H@Z"}
 {"/rva":494784,"/size":0,"/vaddr":6442945728,"@id":"?api_ms_win_core_winrt_l1_1_0_RoRegisterActivationFactories@@YAJPEAPEAUHSTRING__@@PEAP6AJPEAU1@PEAPEAUIActivationFactory@@@ZIPEAPEAU<unnamed-type-RO_REGISTRATION_COOKIE>@@@Z"}
 {"/rva":457040,"/size":144,"/vaddr":6442907984,"@id":"CreateFileMappingFromApp"}
 {"/rva":275184,"/size":136,"/vaddr":6442726128,"@id":"CreateStateSubcontainer"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"EdpGetSourceAppIdForClipboard"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"EdpGetSourceAppIdForClipboard"}
 {"/rva":415200,"/size":160,"/vaddr":6442866144,"@id":"GetFileTime"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"GetLockSessionUnwrappedKey"}
 {"/rva":439072,"/size":0,"/vaddr":6442890016,"@id":"GetProcessMemoryInfo"}
@@ -71,7 +71,7 @@
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"IpcProtectWindow"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"MFHeapAlloc"}
 {"/rva":847000,"/size":0,"/vaddr":6443297944,"@id":"MachineStringKey"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"NgcUnpackAuthBuffer"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"NgcUnpackAuthBuffer"}
 {"/rva":724976,"/size":640,"/vaddr":6443175920,"@id":"RegCopyTreeW"}
 {"/rva":785624,"/size":160,"/vaddr":6443236568,"@id":"RemoveHandles"}
 {"/rva":640176,"/size":112,"/vaddr":6443091120,"@id":"StrDupA"}

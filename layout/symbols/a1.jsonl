@@ -47,7 +47,7 @@
 {"/rva":1623384,"/size":0,"/vaddr":6444074328,"@id":"??_C@_1M@NPOFFPCG@?$AAl?$AAp?$AAt?$AA8?$AA?4?$AA?$AA@"}
 {"/rva":62572,"/size":456,"/vaddr":6442513516,"@id":"?Open@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z"}
 {"/rva":427764,"/size":116,"/vaddr":6442878708,"@id":"?StrCopyOutW@@YAJPEBGPEAGPEAK@Z"}
-{"/rva":1805608,"/size":0,"/vaddr":6444256552,"@id":"?cachedAppModelVersion@?1??GetCachedAppModelVersionPtr@ReservedForLocalUse@@YAPEC_KXZ@4_KC"}
+{"/rva":1805544,"/size":0,"/vaddr":6444256488,"@id":"?cachedAppModelVersion@?1??GetCachedAppModelVersionPtr@ReservedForLocalUse@@YAPEC_KXZ@4_KC"}
 {"/rva":258720,"/size":124,"/vaddr":6442709664,"@id":"AppXGetOSMaxVersionTested"}
 {"/rva":458960,"/size":112,"/vaddr":6442909904,"@id":"CreateProcessAsUserA"}
 {"/rva":448528,"/size":112,"/vaddr":6442899472,"@id":"DsBindWithSpnExW"}
@@ -61,7 +61,7 @@
 {"/rva":797408,"/size":288,"/vaddr":6443248352,"@id":"NamedPipeEventSelect"}
 {"/rva":323984,"/size":32,"/vaddr":6442774928,"@id":"PathRemoveExtensionW"}
 {"/rva":475624,"/size":220,"/vaddr":6442926568,"@id":"PerfpAddOrRemoveCounter"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"WerpAuxmdDumpProcessImages"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"WerpAuxmdDumpProcessImages"}
 {"/rva":130932,"/size":284,"/vaddr":6442581876,"@id":"Wow64NtOpenKey"}
 {"/rva":1860176,"/size":0,"/vaddr":6444311120,"@id":"__imp_BaseIsAppcompatInfrastructureDisabledWorker"}
 {"/rva":829952,"/size":0,"/vaddr":6443280896,"@id":"__imp_NtAccessCheckByTypeResultList"}

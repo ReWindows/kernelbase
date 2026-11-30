@@ -49,7 +49,7 @@
 {"/rva":265640,"/size":48,"/vaddr":6442716584,"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z"}
 {"/rva":853632,"/size":0,"/vaddr":6443304576,"@id":"?StateBucketNamespaces@StateSpace@@0QBUStateBucketNamespace@1@B"}
 {"/rva":751584,"/size":400,"/vaddr":6443202528,"@id":"AppXGetApplicationData"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"CopyPropVariant"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"CopyPropVariant"}
 {"/rva":144288,"/size":16,"/vaddr":6442595232,"@id":"CreateFileDowngrade_Win7"}
 {"/rva":278216,"/size":232,"/vaddr":6442729160,"@id":"EnumStateSetLimits"}
 {"/rva":235808,"/size":8124,"/vaddr":6442686752,"@id":"GetStagedPackageOrigin"}
@@ -64,11 +64,11 @@
 {"/rva":334432,"/size":48,"/vaddr":6442785376,"@id":"MapViewOfFileEx"}
 {"/rva":1758477,"/size":0,"/vaddr":6444209421,"@id":"ReleaseSRWLockShared"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"ScaleAndMapRelativeRect"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"SpInfEnumInfSections"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"SpInfEnumInfSections"}
 {"/rva":1060984,"/size":0,"/vaddr":6443511928,"@id":"UIA_IsOffscreenPropertyId"}
 {"/rva":1061620,"/size":0,"/vaddr":6443512564,"@id":"UIA_OverlineStyleAttributeId"}
-{"/rva":1805640,"/size":0,"/vaddr":6444256584,"@id":"__@@_PchSym_@00@yzhvUzkknlwvoUkilxvhhxivzgrlmUlyquivUznwGEUkivxlnkOlyq@AppModel.ProcessCreation"}
-{"/rva":501920,"/size":272,"/vaddr":6442952864,"@id":"__AddMachineCertToLicenseStore"}
+{"/rva":1805576,"/size":0,"/vaddr":6444256520,"@id":"__@@_PchSym_@00@yzhvUzkknlwvoUkilxvhhxivzgrlmUlyquivUznwGEUkivxlnkOlyq@AppModel.ProcessCreation"}
+{"/rva":501920,"/size":80,"/vaddr":6442952864,"@id":"__AddMachineCertToLicenseStore"}
 {"/rva":828576,"/size":0,"/vaddr":6443279520,"@id":"__imp_RtlIdnToNameprepUnicode"}
 {"/rva":492560,"/size":32,"/vaddr":6442943504,"@id":"__imp_load_RefreshPolicyInternalWorker"}
 {"/rva":494096,"/size":128,"/vaddr":6442945040,"@id":"__tailMerge_ext_ms_win_security_capauthz_l1_1_0_dll"}
@@ -100,4 +100,4 @@
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SHEncryptFile"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_0_EvtOpenChannelConfig"}
 {"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaIsPegasusConsole"}
-{"/rva":1804032,"/size":0,"/vaddr":6444254976,"@id":"hCodePageKey"}
+{"/rva":1804000,"/size":0,"/vaddr":6444254944,"@id":"hCodePageKey"}

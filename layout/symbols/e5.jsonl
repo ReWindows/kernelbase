@@ -60,16 +60,16 @@
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"?EndPanningFeedback@@YAHPEAUHWND__@@H@Z"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"?KccUnInitializeTrigger@@YAXXZ"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"?ObjectStublessClient27@@YAXXZ"}
-{"/rva":269192,"/size":84,"/vaddr":6442720136,"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z"}
+{"/rva":269040,"/size":84,"/vaddr":6442719984,"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z"}
 {"/rva":792496,"/size":44,"/vaddr":6443243440,"@id":"CompareObjectHandles"}
 {"/rva":782464,"/size":112,"/vaddr":6443233408,"@id":"ConvertFiberToThread"}
 {"/rva":698348,"/size":292,"/vaddr":6443149292,"@id":"DestroySortingGlobals"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"DestroyUrlBlockClient"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxSetOutboundGroupA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxSetOutboundGroupA"}
 {"/rva":244832,"/size":448,"/vaddr":6442695776,"@id":"GetFullPathNameA"}
 {"/rva":72784,"/size":80,"/vaddr":6442523728,"@id":"GetNameHashValue"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateMP3MediaSink"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFStartup"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateMP3MediaSink"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFStartup"}
 {"/rva":424144,"/size":240,"/vaddr":6442875088,"@id":"PathAllocCanonicalize"}
 {"/rva":706336,"/size":48,"/vaddr":6443157280,"@id":"ReadConsoleInputExW"}
 {"/rva":96352,"/size":16,"/vaddr":6442547296,"@id":"SetLastError"}
@@ -111,5 +111,5 @@
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_ntuser_uicontext_ext_l1_1_0_IsImmersiveProcess"}
 {"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"ext_ms_win_rpc_ssl_l1_1_0_ProcessAndProvisionCertificate"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_WindowFromPoint"}
-{"/rva":1803728,"/size":0,"/vaddr":6444254672,"@id":"g_pSystemDefaultSort"}
+{"/rva":1803696,"/size":0,"/vaddr":6444254640,"@id":"g_pSystemDefaultSort"}
 {"/rva":1092944,"/size":0,"/vaddr":6443543888,"@id":"sNegativeSign_buffer"}

@@ -84,13 +84,13 @@
 {"/rva":1635784,"/size":0,"/vaddr":6444086728,"@id":"Clock24HrKey_buffer"}
 {"/rva":23424,"/size":80,"/vaddr":6442474368,"@id":"GetCurrentPackageContext"}
 {"/rva":42128,"/size":92,"/vaddr":6442493072,"@id":"GetSortHashValue"}
-{"/rva":501888,"/size":0,"/vaddr":6442952832,"@id":"IStream_ReadStrLong"}
+{"/rva":501872,"/size":0,"/vaddr":6442952816,"@id":"IStream_ReadStrLong"}
 {"/rva":687112,"/size":136,"/vaddr":6443138056,"@id":"IsValidCurrencyFormat"}
 {"/rva":82384,"/size":448,"/vaddr":6442533328,"@id":"PathCchCombineEx"}
 {"/rva":793728,"/size":76,"/vaddr":6443244672,"@id":"QueryUnbiasedInterruptTimePrecise"}
 {"/rva":780240,"/size":272,"/vaddr":6443231184,"@id":"ReclaimVirtualMemory"}
 {"/rva":296924,"/size":208,"/vaddr":6442747868,"@id":"RtlStringCchCatW"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"RtwqPutWorkItem"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"RtwqPutWorkItem"}
 {"/rva":370288,"/size":112,"/vaddr":6442821232,"@id":"SHCoCreateInstance"}
 {"/rva":791680,"/size":288,"/vaddr":6443242624,"@id":"SetupComm"}
 {"/rva":441952,"/size":76,"/vaddr":6442892896,"@id":"SubscribeStateChangeNotification"}

@@ -64,9 +64,9 @@
 {"/rva":811040,"/size":80,"/vaddr":6443261984,"@id":"BasepUnInitComputerNameCache"}
 {"/rva":24976,"/size":96,"/vaddr":6442475920,"@id":"DsMakePasswordCredentialsW"}
 {"/rva":812260,"/size":396,"/vaddr":6443263204,"@id":"ExtractClassKey"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"FhServiceReloadConfiguration"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"FhServiceReloadConfiguration"}
 {"/rva":706192,"/size":48,"/vaddr":6443157136,"@id":"FillConsoleOutputCharacterW"}
-{"/rva":823008,"/size":32,"/vaddr":6443273952,"@id":"GetCurrentExpressionId"}
+{"/rva":822976,"/size":32,"/vaddr":6443273920,"@id":"GetCurrentExpressionId"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"GetPhysicalDpiForDevice"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"IndexedDB_App_CheckIfIndexedDBDataPresent_EntryPoint"}
 {"/rva":446520,"/size":280,"/vaddr":6442897464,"@id":"KGetUnlockSetting"}

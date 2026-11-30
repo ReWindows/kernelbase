@@ -61,7 +61,7 @@
 {"/rva":737168,"/size":96,"/vaddr":6443188112,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserUnmarshal@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
 {"/rva":854336,"/size":0,"/vaddr":6443305280,"@id":"APPMODELSTATE_LOAD_APPHIVE_START"}
-{"/rva":824704,"/size":0,"/vaddr":6443275648,"@id":"CreateDirect3D11DeviceFromDXGIDevice"}
+{"/rva":816256,"/size":0,"/vaddr":6443267200,"@id":"CreateDirect3D11DeviceFromDXGIDevice"}
 {"/rva":175008,"/size":272,"/vaddr":6442625952,"@id":"CreateMutexExW"}
 {"/rva":246624,"/size":96,"/vaddr":6442697568,"@id":"GetModuleHandleA"}
 {"/rva":496420,"/size":0,"/vaddr":6442947364,"@id":"IsTermsrvCreateRegEntryPresent"}
@@ -69,7 +69,7 @@
 {"/rva":482580,"/size":124,"/vaddr":6442933524,"@id":"LocalBaseRegUnLoadKey"}
 {"/rva":452416,"/size":112,"/vaddr":6442903360,"@id":"PathFindNextComponentW"}
 {"/rva":472432,"/size":48,"/vaddr":6442923376,"@id":"RsopLoggingEnabledInternal"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"RtwqAddPeriodicCallback"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"RtwqAddPeriodicCallback"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"UnInitProcessPriv"}
 {"/rva":1704920,"/size":0,"/vaddr":6444155864,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}
 {"/rva":1767324,"/size":0,"/vaddr":6444218268,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}

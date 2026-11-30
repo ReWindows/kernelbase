@@ -64,7 +64,7 @@
 {"/rva":501632,"/size":0,"/vaddr":6442952576,"@id":"?SamIValidateNewAccountName@@YAJPEAXPEAU_UNICODE_STRING@@1W4_SAMP_OBJECT_TYPE@@E@Z"}
 {"/rva":421740,"/size":36,"/vaddr":6442872684,"@id":"BaseFormatTimeOut"}
 {"/rva":683964,"/size":60,"/vaddr":6443134908,"@id":"ConvertGroupingWordsToInt"}
-{"/rva":502592,"/size":0,"/vaddr":6442953536,"@id":"CreateSyncServiceInstance"}
+{"/rva":502624,"/size":0,"/vaddr":6442953568,"@id":"CreateSyncServiceInstance"}
 {"/rva":684024,"/size":1768,"/vaddr":6443134968,"@id":"DoFormatCurrency"}
 {"/rva":501632,"/size":0,"/vaddr":6442952576,"@id":"EdpAuditLogProtectionRemoved"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"EdpIsClipboardUsePredicted"}

@@ -52,9 +52,9 @@
 {"/rva":851992,"/size":0,"/vaddr":6443302936,"@id":"??_C@_1CE@KFBGHPPI@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAR?$AAo?$AAo?$AAt?$AAF?$AAo?$AAl?$AAd?$AAe?$AAr?$AA?$AA@"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"?CvSetDataSourceName@@YAJ_KPEAG@Z"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"?RegWinStationQueryExW@@YAJPEAGPEAU_WINSTATIONCONFIG2W@@K@Z"}
-{"/rva":1804848,"/size":0,"/vaddr":6444255792,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ@4PAGA"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"AcmEngineApply"}
-{"/rva":1803840,"/size":0,"/vaddr":6444254784,"@id":"BasePrivatenamespaceLock"}
+{"/rva":1804816,"/size":0,"/vaddr":6444255760,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ@4PAGA"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"AcmEngineApply"}
+{"/rva":1803808,"/size":0,"/vaddr":6444254752,"@id":"BasePrivatenamespaceLock"}
 {"/rva":1641760,"/size":0,"/vaddr":6444092704,"@id":"BasepMmHighMemoryConditionEventName"}
 {"/rva":30612,"/size":224,"/vaddr":6442481556,"@id":"ConsoleCreateHandle"}
 {"/rva":704792,"/size":76,"/vaddr":6443155736,"@id":"ConsoleIsCallerInLowbox"}
@@ -62,8 +62,8 @@
 {"/rva":369424,"/size":0,"/vaddr":6442820368,"@id":"EnumDeviceDrivers"}
 {"/rva":396352,"/size":224,"/vaddr":6442847296,"@id":"ImpersonateNamedPipeClient"}
 {"/rva":501632,"/size":0,"/vaddr":6442952576,"@id":"LsaRegisterExtension"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateWMAEncoderActivate"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFRegisterLocalSchemeHandler"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateWMAEncoderActivate"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFRegisterLocalSchemeHandler"}
 {"/rva":146912,"/size":192,"/vaddr":6442597856,"@id":"OpenMutexW"}
 {"/rva":855208,"/size":0,"/vaddr":6443306152,"@id":"PCW_EVENT_PROVIDER"}
 {"/rva":464640,"/size":68,"/vaddr":6442915584,"@id":"PerfDeleteInstance"}

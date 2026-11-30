@@ -9,7 +9,7 @@
 {"/rva":1202032,"/size":0,"/vaddr":6443652976,"@id":"??_C@_0BC@OOFNOKMI@D2D1CreateFactory?$AA@"}
 {"/rva":1600504,"/size":0,"/vaddr":6444051448,"@id":"??_C@_0BC@POKPGDDC@WTSShutdownSystem?$AA@"}
 {"/rva":1495128,"/size":0,"/vaddr":6443946072,"@id":"??_C@_0BD@FEEAHACB@CompareSecurityIds?$AA@"}
-{"/rva":879464,"/size":0,"/vaddr":6443330408,"@id":"??_C@_0BD@JHOJBPFF@InternalStubInvoke?$AA@"}
+{"/rva":879496,"/size":0,"/vaddr":6443330440,"@id":"??_C@_0BD@JHOJBPFF@InternalStubInvoke?$AA@"}
 {"/rva":1494952,"/size":0,"/vaddr":6443945896,"@id":"??_C@_0BD@NLCPDLKA@CreateURLMonikerEx?$AA@"}
 {"/rva":1275992,"/size":0,"/vaddr":6443726936,"@id":"??_C@_0BE@DPAFNDE@GdipTranslateMatrix?$AA@"}
 {"/rva":1277808,"/size":0,"/vaddr":6443728752,"@id":"??_C@_0BE@JLBHAGMH@GdipGetPropertyItem?$AA@"}
@@ -57,7 +57,7 @@
 {"/rva":850664,"/size":0,"/vaddr":6443301608,"@id":"??_C@_1BM@CKIMBCDM@?$AA?2?$AAN?$AAl?$AAs?$AA?2?$AAC?$AAo?$AAd?$AAe?$AAp?$AAa?$AAg?$AAe?$AA?$AA@"}
 {"/rva":852512,"/size":0,"/vaddr":6443303456,"@id":"??_C@_1CM@NBDBJMHM@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAR?$AAe?$AAp?$AAo?$AAs?$AAi?$AAt?$AAo?$AAr?$AAy?$AAR?$AAo?$AAo?$AAt?$AA?$AA@"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"?CvCloseDataSource@@YAJ_K@Z"}
-{"/rva":501824,"/size":0,"/vaddr":6442952768,"@id":"?CvCreateDataSource@@YAJKGKPEA_K@Z"}
+{"/rva":501808,"/size":0,"/vaddr":6442952752,"@id":"?CvCreateDataSource@@YAJKGKPEA_K@Z"}
 {"/rva":292908,"/size":188,"/vaddr":6442743852,"@id":"?GetSystemMetadataPathForPackageFamily@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/rva":214588,"/size":180,"/vaddr":6442665532,"@id":"?LogInformationWithErrorCode@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z"}
 {"/rva":737632,"/size":64,"/vaddr":6443188576,"@id":"?LogResetError@@YAJPEBGW4ActionType@@JPEAX@Z"}
@@ -66,7 +66,7 @@
 {"/rva":851384,"/size":0,"/vaddr":6443302328,"@id":"APPMODELSTATE_READ_SETTING_IN_ATOM_START"}
 {"/rva":353488,"/size":80,"/vaddr":6442804432,"@id":"CharUpperA"}
 {"/rva":457664,"/size":64,"/vaddr":6442908608,"@id":"EqualPrefixSid"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetCountryListW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetCountryListW"}
 {"/rva":488148,"/size":0,"/vaddr":6442939092,"@id":"IsBaseFreeAppCompatDataForProcessWorkerPresent"}
 {"/rva":409648,"/size":32,"/vaddr":6442860592,"@id":"IsProcessorFeaturePresent"}
 {"/rva":501632,"/size":0,"/vaddr":6442952576,"@id":"LsaIAuditReplay"}

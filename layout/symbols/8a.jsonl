@@ -31,7 +31,7 @@
 {"/rva":1358608,"/size":0,"/vaddr":6443809552,"@id":"??_C@_0BK@BMLPJMOC@DsReplicaConsistencyCheck?$AA@"}
 {"/rva":939816,"/size":0,"/vaddr":6443390760,"@id":"??_C@_0BK@JFHOHBAM@CreateAppxMetadataProfile?$AA@"}
 {"/rva":1261552,"/size":0,"/vaddr":6443712496,"@id":"??_C@_0BK@PPMCJAMA@IPsecSaDestroyEnumHandle0?$AA@"}
-{"/rva":879032,"/size":0,"/vaddr":6443329976,"@id":"??_C@_0BL@CAHAKGPB@InternalIrotNoteChangeTime?$AA@"}
+{"/rva":879064,"/size":0,"/vaddr":6443330008,"@id":"??_C@_0BL@CAHAKGPB@InternalIrotNoteChangeTime?$AA@"}
 {"/rva":1240864,"/size":0,"/vaddr":6443691808,"@id":"??_C@_0BL@EMNEIIKI@JetCreateTableColumnIndexW?$AA@"}
 {"/rva":1615832,"/size":0,"/vaddr":6444066776,"@id":"??_C@_0BL@NGDAALJK@GetSecurityDescriptorOwner?$AA@"}
 {"/rva":904008,"/size":0,"/vaddr":6443354952,"@id":"??_C@_0BL@PJDDKNBI@GetPointerFrameInfoHistory?$AA@"}
@@ -64,10 +64,10 @@
 {"/rva":1635952,"/size":0,"/vaddr":6444086896,"@id":"??_C@_1BO@DDCIOKNA@?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AA?5?$AAP?$AAr?$AAo?$AAm?$AAp?$AAt?$AA?$AA@"}
 {"/rva":1088808,"/size":0,"/vaddr":6443539752,"@id":"??_C@_1DE@LPIDIJL@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAF?$AAi?$AAl?$AAe?$AAD?$AAo?$AAw?$AAn?$AAg?$AAr?$AAa?$AAd?$AAe?$AA_?$AAV?$AAi?$AAs?$AAt?$AAa?$AA?$AA@"}
 {"/rva":272344,"/size":332,"/vaddr":6442723288,"@id":"?GetStagedPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"?MFGetRandomNumber@@YAJPEAXK@Z"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"?MFGetRandomNumber@@YAJPEAXK@Z"}
 {"/rva":89436,"/size":88,"/vaddr":6442540380,"@id":"?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z"}
-{"/rva":1805384,"/size":0,"/vaddr":6444256328,"@id":"AppcontainerUserNameSpaceSeparation"}
-{"/rva":501840,"/size":0,"/vaddr":6442952784,"@id":"CreateWritableSharedMemoryStream"}
+{"/rva":1805352,"/size":0,"/vaddr":6444256296,"@id":"AppcontainerUserNameSpaceSeparation"}
+{"/rva":501824,"/size":0,"/vaddr":6442952768,"@id":"CreateWritableSharedMemoryStream"}
 {"/rva":847576,"/size":0,"/vaddr":6443298520,"@id":"DefaultExtension"}
 {"/rva":449376,"/size":144,"/vaddr":6442900320,"@id":"DeleteStateContainerValue"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"EdpGetCredServiceState"}
@@ -75,7 +75,7 @@
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"EnumEnabledLayoutOrTipPrivate"}
 {"/rva":411936,"/size":32,"/vaddr":6442862880,"@id":"IsDebuggerPresent"}
 {"/rva":487268,"/size":0,"/vaddr":6442938212,"@id":"IsRemoteRegEnumKeyWrapperPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateAudioRendererActivate"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateAudioRendererActivate"}
 {"/rva":1092232,"/size":0,"/vaddr":6443543176,"@id":"NumShape"}
 {"/rva":402032,"/size":96,"/vaddr":6442852976,"@id":"PcwRegisterCounterSet"}
 {"/rva":729024,"/size":112,"/vaddr":6443179968,"@id":"PssWalkMarkerFree"}

@@ -26,7 +26,7 @@
 {"/rva":1560096,"/size":0,"/vaddr":6444011040,"@id":"??_C@_0BK@OBEABJID@InternalInternetGetCookie?$AA@"}
 {"/rva":1183888,"/size":0,"/vaddr":6443634832,"@id":"??_C@_0BL@KPJONCKN@GetClassInfoForCurrentUser?$AA@"}
 {"/rva":1401816,"/size":0,"/vaddr":6443852760,"@id":"??_C@_0BL@MPGAKMPI@VariantToStringWithDefault?$AA@"}
-{"/rva":879200,"/size":0,"/vaddr":6443330144,"@id":"??_C@_0BM@FAICCLGO@InternalNotifyDDStartOrStop?$AA@"}
+{"/rva":879232,"/size":0,"/vaddr":6443330176,"@id":"??_C@_0BM@FAICCLGO@InternalNotifyDDStartOrStop?$AA@"}
 {"/rva":1588704,"/size":0,"/vaddr":6444039648,"@id":"??_C@_0BM@FMBKABCC@WFDLowPrivIsWfdSupportedInt?$AA@"}
 {"/rva":1238648,"/size":0,"/vaddr":6443689592,"@id":"??_C@_0BM@PKAMHBIO@JetOSSnapshotGetFreezeInfoW?$AA@"}
 {"/rva":1169648,"/size":0,"/vaddr":6443620592,"@id":"??_C@_0BN@JCHPGGDI@GetParentCompositeRegionCode?$AA@"}
@@ -71,7 +71,7 @@
 {"/rva":391936,"/size":112,"/vaddr":6442842880,"@id":"HeapCreate"}
 {"/rva":371584,"/size":1604,"/vaddr":6442822528,"@id":"Internal_EnumCalendarInfo"}
 {"/rva":492912,"/size":0,"/vaddr":6442943856,"@id":"IsDsBindWithSpnExWWorkerPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFPutWorkItemEx2"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFPutWorkItemEx2"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"PSPropertyBag_WriteRECTL"}
 {"/rva":429504,"/size":60,"/vaddr":6442880448,"@id":"PathCombineW"}
 {"/rva":475120,"/size":176,"/vaddr":6442926064,"@id":"PerfpEndQuery"}

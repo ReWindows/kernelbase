@@ -58,13 +58,13 @@
 {"/rva":651264,"/size":1232,"/vaddr":6443102208,"@id":"?FInternalParseHttpDate@@YAHPEAU_FILETIME@@PEAU_SYSTEMTIME@@PEBD@Z"}
 {"/rva":180752,"/size":128,"/vaddr":6442631696,"@id":"BasepFindPrefixAlias"}
 {"/rva":501632,"/size":0,"/vaddr":6442952576,"@id":"EdpAuditLoggerRegister"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxAccessCheck"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxAccessCheck"}
 {"/rva":488148,"/size":0,"/vaddr":6442939092,"@id":"IsBaseIsAppcompatInfrastructureDisabledWorkerPresent"}
 {"/rva":642192,"/size":80,"/vaddr":6443093136,"@id":"IsCharDigitW"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFInitAMMediaTypeFromMFMediaType"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFInitAMMediaTypeFromMFMediaType"}
 {"/rva":404224,"/size":176,"/vaddr":6442855168,"@id":"PathCchStripToRoot"}
 {"/rva":718784,"/size":128,"/vaddr":6443169728,"@id":"PathIsSameRootA"}
-{"/rva":815088,"/size":128,"/vaddr":6443266032,"@id":"SHGetThreadRef"}
+{"/rva":815120,"/size":128,"/vaddr":6443266064,"@id":"SHGetThreadRef"}
 {"/rva":52656,"/size":172,"/vaddr":6442503600,"@id":"SetupAnsiOemCodeHashNodes"}
 {"/rva":309104,"/size":128,"/vaddr":6442760048,"@id":"StrCmpNIA"}
 {"/rva":1060836,"/size":0,"/vaddr":6443511780,"@id":"UIA_MenuModeEndEventId"}

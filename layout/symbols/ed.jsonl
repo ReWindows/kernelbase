@@ -54,10 +54,10 @@
 {"/rva":308204,"/size":52,"/vaddr":6442759148,"@id":"?Reset@ShStrA@@QEAAXXZ"}
 {"/rva":380796,"/size":1412,"/vaddr":6442831740,"@id":"BasepCopyAlternateDataStreams"}
 {"/rva":1641712,"/size":0,"/vaddr":6444092656,"@id":"CodeGenerationCapabilitySid"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxEnumOutboundRulesW"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetSenderInfoW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxEnumOutboundRulesW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetSenderInfoW"}
 {"/rva":409552,"/size":48,"/vaddr":6442860496,"@id":"InitializeSecurityDescriptor"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MoCopyMediaType"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MoCopyMediaType"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"PathIsNetworkPathA"}
 {"/rva":71708,"/size":84,"/vaddr":6442522652,"@id":"PathIsVolumeGUIDWorker"}
 {"/rva":793648,"/size":32,"/vaddr":6443244592,"@id":"QueryInterruptTime"}

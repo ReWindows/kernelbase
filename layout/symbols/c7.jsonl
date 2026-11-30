@@ -3,7 +3,7 @@
 {"/rva":1510368,"/size":0,"/vaddr":6443961312,"@id":"??_C@_0BB@LMDINIMD@DispatchMessageA?$AA@"}
 {"/rva":1170192,"/size":0,"/vaddr":6443621136,"@id":"??_C@_0BB@NHEMCBDL@Bcp47GetDistance?$AA@"}
 {"/rva":1542104,"/size":0,"/vaddr":6443993048,"@id":"??_C@_0BC@LACNJHGJ@WerpTraceDuration?$AA@"}
-{"/rva":879336,"/size":0,"/vaddr":6443330280,"@id":"??_C@_0BC@LGHAIOBE@InternalSTAInvoke?$AA@"}
+{"/rva":879368,"/size":0,"/vaddr":6443330312,"@id":"??_C@_0BC@LGHAIOBE@InternalSTAInvoke?$AA@"}
 {"/rva":1194848,"/size":0,"/vaddr":6443645792,"@id":"??_C@_0BC@NJADPFDJ@SystemFunction001?$AA@"}
 {"/rva":970096,"/size":0,"/vaddr":6443421040,"@id":"??_C@_0BD@MCLLMNPD@FveSysSetUserFlags?$AA@"}
 {"/rva":1015992,"/size":0,"/vaddr":6443466936,"@id":"??_C@_0BE@NANHNGD@RIMAddInputObserver?$AA@"}
@@ -67,7 +67,7 @@
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"ISO8601StringToSystemTime"}
 {"/rva":63384,"/size":296,"/vaddr":6442514328,"@id":"InsertLocaleHashNode"}
 {"/rva":496420,"/size":0,"/vaddr":6442947364,"@id":"IsTermsrvRestoreKeyPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFInitMediaTypeFromMPEG2VideoInfo"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFInitMediaTypeFromMPEG2VideoInfo"}
 {"/rva":335744,"/size":64,"/vaddr":6442786688,"@id":"QuirkIsEnabled3"}
 {"/rva":361300,"/size":60,"/vaddr":6442812244,"@id":"SafeMultToUShort"}
 {"/rva":56344,"/size":172,"/vaddr":6442507288,"@id":"StringCchCopyNW"}

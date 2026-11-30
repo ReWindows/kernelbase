@@ -61,7 +61,7 @@
 {"/rva":457648,"/size":16,"/vaddr":6442908592,"@id":"GetUserDefaultLangID"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"IpcCreateLicenseFromScratch"}
 {"/rva":732352,"/size":80,"/vaddr":6443183296,"@id":"K32EnumPageFilesA"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateASFStreamingMediaSink"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateASFStreamingMediaSink"}
 {"/rva":687248,"/size":108,"/vaddr":6443138192,"@id":"NlsConvertGroupingStringToUINT"}
 {"/rva":720128,"/size":48,"/vaddr":6443171072,"@id":"PathStripToRootA"}
 {"/rva":35296,"/size":544,"/vaddr":6442486240,"@id":"RegLoadMUIStringW"}

@@ -76,7 +76,7 @@
 {"/rva":487268,"/size":0,"/vaddr":6442938212,"@id":"IsPerfRegCloseKeyPresent"}
 {"/rva":229432,"/size":296,"/vaddr":6442680376,"@id":"IsThisARootDirectory"}
 {"/rva":766640,"/size":208,"/vaddr":6443217584,"@id":"KSetUnlockSetting"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"NgcDecryptWithSymmetricPopKey"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"NgcDecryptWithSymmetricPopKey"}
 {"/rva":716144,"/size":48,"/vaddr":6443167088,"@id":"PathCombineA"}
 {"/rva":349136,"/size":96,"/vaddr":6442800080,"@id":"QuerySecurityAccessMask"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"SHCreateStreamOnModuleResourceW"}

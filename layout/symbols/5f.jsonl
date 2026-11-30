@@ -63,7 +63,7 @@
 {"/rva":1623272,"/size":0,"/vaddr":6444074216,"@id":"??_C@_1M@PIOKAOOO@?$AAl?$AAp?$AAt?$AA1?$AA?4?$AA?$AA@"}
 {"/rva":495312,"/size":0,"/vaddr":6442946256,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserSize@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
 {"/rva":1078016,"/size":0,"/vaddr":6443528960,"@id":"?registryToApiSetTypeTable@SettingsTypeSystem@@1QBUtag_RegistryTypeToApiSetTypeTableEntry@1@B"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxAccessCheckEx"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxAccessCheckEx"}
 {"/rva":223344,"/size":64,"/vaddr":6442674288,"@id":"GetFullPathNameW"}
 {"/rva":747648,"/size":64,"/vaddr":6443198592,"@id":"GetPackageResourcesContext"}
 {"/rva":299376,"/size":248,"/vaddr":6442750320,"@id":"GetPackageStatus"}
@@ -73,7 +73,7 @@
 {"/rva":497012,"/size":0,"/vaddr":6442947956,"@id":"IsBasepCheckWinSaferRestrictionsPresent"}
 {"/rva":370400,"/size":16,"/vaddr":6442821344,"@id":"LocalOpenClassesRoot"}
 {"/rva":443456,"/size":80,"/vaddr":6442894400,"@id":"OpenStateAtom"}
-{"/rva":820000,"/size":0,"/vaddr":6443270944,"@id":"PSPropertyBag_ReadDWORD"}
+{"/rva":819280,"/size":0,"/vaddr":6443270224,"@id":"PSPropertyBag_ReadDWORD"}
 {"/rva":718112,"/size":80,"/vaddr":6443169056,"@id":"PathFindNextComponentA"}
 {"/rva":464560,"/size":80,"/vaddr":6442915504,"@id":"PcwDisconnectCounterSet"}
 {"/rva":360544,"/size":232,"/vaddr":6442811488,"@id":"ReadFileEx"}

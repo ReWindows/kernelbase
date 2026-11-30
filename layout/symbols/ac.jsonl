@@ -60,9 +60,9 @@
 {"/rva":450672,"/size":0,"/vaddr":6442901616,"@id":"FreeIdentityProtectorList"}
 {"/rva":456432,"/size":64,"/vaddr":6442907376,"@id":"IdnToUnicode"}
 {"/rva":490164,"/size":92,"/vaddr":6442941108,"@id":"IsZombifyActCtxWorkerPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreatePresentationDescriptor"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFInitMediaTypeFromWaveFormatEx"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFShutdownObject"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreatePresentationDescriptor"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFInitMediaTypeFromWaveFormatEx"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFShutdownObject"}
 {"/rva":56864,"/size":212,"/vaddr":6442507808,"@id":"NlsConvertIntegerToString"}
 {"/rva":366336,"/size":656,"/vaddr":6442817280,"@id":"RegDeleteTreeW"}
 {"/rva":501472,"/size":0,"/vaddr":6442952416,"@id":"RpcBindingSetAuthInfoA"}

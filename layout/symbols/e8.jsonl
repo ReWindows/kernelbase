@@ -65,7 +65,7 @@
 {"/rva":778688,"/size":224,"/vaddr":6443229632,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/rva":1074912,"/size":0,"/vaddr":6443525856,"@id":"AppModelRuntimeAppIntegrityCheckTimedOut"}
 {"/rva":471696,"/size":208,"/vaddr":6442922640,"@id":"BasePrepareReasonContext"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetReceiptsConfigurationW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetReceiptsConfigurationW"}
 {"/rva":98708,"/size":60,"/vaddr":6442549652,"@id":"FindLocaleHashNode"}
 {"/rva":442896,"/size":96,"/vaddr":6442893840,"@id":"GetFileMUIPath"}
 {"/rva":445728,"/size":48,"/vaddr":6442896672,"@id":"GetProductInfo"}
@@ -73,13 +73,13 @@
 {"/rva":446800,"/size":112,"/vaddr":6442897744,"@id":"GetSystemDefaultLocaleName"}
 {"/rva":416272,"/size":64,"/vaddr":6442867216,"@id":"IdnToAscii"}
 {"/rva":490164,"/size":0,"/vaddr":6442941108,"@id":"IsGetCurrentActCtxWorkerPresent"}
-{"/rva":820912,"/size":144,"/vaddr":6443271856,"@id":"PSPropertyBag_ReadStr"}
+{"/rva":821024,"/size":1952,"/vaddr":6443271968,"@id":"PSPropertyBag_ReadStr"}
 {"/rva":639120,"/size":208,"/vaddr":6443090064,"@id":"PathCchStripPrefix"}
 {"/rva":484336,"/size":48,"/vaddr":6442935280,"@id":"RefreshPolicyInternal"}
 {"/rva":485888,"/size":16,"/vaddr":6442936832,"@id":"RtlAnsiStringToUnicodeString"}
 {"/rva":217828,"/size":208,"/vaddr":6442668772,"@id":"StringCchCatW"}
-{"/rva":822128,"/size":880,"/vaddr":6443273072,"@id":"WSDXMLBuildAnyForSingleElement"}
-{"/rva":1805696,"/size":0,"/vaddr":6444256640,"@id":"__@@_PchSym_@00@mvgUkfyorhsvwUoryUwolzwvcgUlyquivUznwGEUmvgkxsOlyq@dloadnetext"}
+{"/rva":824768,"/size":32,"/vaddr":6443275712,"@id":"WSDXMLBuildAnyForSingleElement"}
+{"/rva":1805632,"/size":0,"/vaddr":6444256576,"@id":"__@@_PchSym_@00@mvgUkfyorhsvwUoryUwolzwvcgUlyquivUznwGEUmvgkxsOlyq@dloadnetext"}
 {"/rva":831648,"/size":0,"/vaddr":6443282592,"@id":"__imp_DbgUiDebugActiveProcess"}
 {"/rva":829840,"/size":0,"/vaddr":6443280784,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
 {"/rva":830096,"/size":0,"/vaddr":6443281040,"@id":"__imp_RtlSubAuthorityCountSid"}

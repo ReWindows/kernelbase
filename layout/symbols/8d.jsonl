@@ -69,7 +69,7 @@
 {"/rva":60816,"/size":176,"/vaddr":6442511760,"@id":"GetPackageFamilyName"}
 {"/rva":1603560,"/size":0,"/vaddr":6444054504,"@id":"GregorianKey_buffer"}
 {"/rva":487268,"/size":0,"/vaddr":6442938212,"@id":"IsBaseRegSetKeySecurityPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateMemoryStream"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateMemoryStream"}
 {"/rva":1627952,"/size":0,"/vaddr":6444078896,"@id":"NLS_ETW_EVENT_POLICY_RESTRICT_USER_LOCALES"}
 {"/rva":1093256,"/size":0,"/vaddr":6443544200,"@id":"NumShape_buffer"}
 {"/rva":371440,"/size":32,"/vaddr":6442822384,"@id":"PerfpFree"}

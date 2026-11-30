@@ -26,7 +26,7 @@
 {"/rva":1408560,"/size":0,"/vaddr":6443859504,"@id":"??_C@_0BJ@FEKDIPFC@GetProcessImageFileNameW?$AA@"}
 {"/rva":1559912,"/size":0,"/vaddr":6444010856,"@id":"??_C@_0BJ@FKHJAEIH@InternetCanonicalizeUrlA?$AA@"}
 {"/rva":1404496,"/size":0,"/vaddr":6443855440,"@id":"??_C@_0BJ@HFPANAML@PropVariantGetDoubleElem?$AA@"}
-{"/rva":878808,"/size":0,"/vaddr":6443329752,"@id":"??_C@_0BJ@NJOJIOLM@InternalIrotEnumRunning2?$AA@"}
+{"/rva":878840,"/size":0,"/vaddr":6443329784,"@id":"??_C@_0BJ@NJOJIOLM@InternalIrotEnumRunning2?$AA@"}
 {"/rva":1177512,"/size":0,"/vaddr":6443628456,"@id":"??_C@_0BK@FAIMFEPJ@CAGetCertTypeExtensionsEx?$AA@"}
 {"/rva":1438880,"/size":0,"/vaddr":6443889824,"@id":"??_C@_0BL@FPDKCMGA@SampComputePasswordExpired?$AA@"}
 {"/rva":1276704,"/size":0,"/vaddr":6443727648,"@id":"??_C@_0BL@KJFLELFJ@GdipSetLineGammaCorrection?$AA@"}
@@ -75,7 +75,7 @@
 {"/rva":716416,"/size":80,"/vaddr":6443167360,"@id":"PathIsUNCServerA"}
 {"/rva":212672,"/size":240,"/vaddr":6442663616,"@id":"PsmEqualApplication"}
 {"/rva":731760,"/size":80,"/vaddr":6443182704,"@id":"QueryWorkingSet"}
-{"/rva":501808,"/size":0,"/vaddr":6442952752,"@id":"RandomAccessStreamCopyAsync"}
+{"/rva":501792,"/size":0,"/vaddr":6442952736,"@id":"RandomAccessStreamCopyAsync"}
 {"/rva":458480,"/size":48,"/vaddr":6442909424,"@id":"SetProcessPreferredUILanguages"}
 {"/rva":457728,"/size":48,"/vaddr":6442908672,"@id":"SetThreadpoolThreadMinimum"}
 {"/rva":796000,"/size":544,"/vaddr":6443246944,"@id":"TzSpecificLocalTimeToSystemTimeEx"}

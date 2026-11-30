@@ -60,9 +60,9 @@
 {"/rva":656072,"/size":228,"/vaddr":6443107016,"@id":"GetConstructedLanguageName"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"GetHostInfo"}
 {"/rva":336096,"/size":32,"/vaddr":6442787040,"@id":"InitializeCriticalSectionAndSpinCount"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFConvertColorInfoToDXVA"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateAlignedMemoryBuffer"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateSystemTimeSource"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFConvertColorInfoToDXVA"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateAlignedMemoryBuffer"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateSystemTimeSource"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"MFMapDX9FormatToDXGIFormat"}
 {"/rva":1641224,"/size":0,"/vaddr":6444092168,"@id":"QueryCollected"}
 {"/rva":450672,"/size":0,"/vaddr":6442901616,"@id":"SHRemoveDefaultDialogFont"}

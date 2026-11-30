@@ -35,7 +35,7 @@
 {"/rva":1166584,"/size":0,"/vaddr":6443617528,"@id":"??_C@_0BN@MHIEHIBA@AuthziCheckContextMembership?$AA@"}
 {"/rva":1516896,"/size":0,"/vaddr":6443967840,"@id":"??_C@_0BO@DOMPFIGL@ProcessGroupPolicyCompletedEx?$AA@"}
 {"/rva":912768,"/size":0,"/vaddr":6443363712,"@id":"??_C@_0BO@LBKKOPDF@GetIdentityProviderInfoByName?$AA@"}
-{"/rva":879360,"/size":0,"/vaddr":6443330304,"@id":"??_C@_0BO@LGICLNBM@InternalServerExceptionFilter?$AA@"}
+{"/rva":879392,"/size":0,"/vaddr":6443330336,"@id":"??_C@_0BO@LGICLNBM@InternalServerExceptionFilter?$AA@"}
 {"/rva":1359088,"/size":0,"/vaddr":6443810032,"@id":"??_C@_0BO@OLNMIIIK@DsListServersForDomainInSiteA?$AA@"}
 {"/rva":1515072,"/size":0,"/vaddr":6443966016,"@id":"??_C@_0CA@CMGLEPPK@FileTimeToTzSpecificVariantTime?$AA@"}
 {"/rva":1328544,"/size":0,"/vaddr":6443779488,"@id":"??_C@_0CB@DDGCFLGD@MprAdminInterfaceSetCustomInfoEx@"}
@@ -73,13 +73,13 @@
 {"/rva":217624,"/size":204,"/vaddr":6442668568,"@id":"BasepGetObjectNTName"}
 {"/rva":283200,"/size":56,"/vaddr":6442734144,"@id":"CloseState"}
 {"/rva":666528,"/size":96,"/vaddr":6443117472,"@id":"EnumDateFormatsW"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetJobA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetJobA"}
 {"/rva":348800,"/size":336,"/vaddr":6442799744,"@id":"GetFileSecurityW"}
 {"/rva":416336,"/size":80,"/vaddr":6442867280,"@id":"GetNLSVersion"}
 {"/rva":41636,"/size":492,"/vaddr":6442492580,"@id":"InsertSortHashNode"}
 {"/rva":18688,"/size":608,"/vaddr":6442469632,"@id":"LocalBaseRegSaveKeyEx"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateUdpSockets"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFPutWorkItem2"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateUdpSockets"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFPutWorkItem2"}
 {"/rva":373344,"/size":48,"/vaddr":6442824288,"@id":"MoveFileExW"}
 {"/rva":429616,"/size":64,"/vaddr":6442880560,"@id":"PathIsUNCServerShareW"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"QueryLayoutOrTipString"}

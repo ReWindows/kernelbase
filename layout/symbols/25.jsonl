@@ -54,7 +54,7 @@
 {"/rva":292208,"/size":196,"/vaddr":6442743152,"@id":"?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z"}
 {"/rva":480724,"/size":316,"/vaddr":6442931668,"@id":"BasepRemotePrefetchSource"}
 {"/rva":142016,"/size":128,"/vaddr":6442592960,"@id":"CreateFileW"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxSetLoggingCategoriesW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxSetLoggingCategoriesW"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"FreeEapAuthAttributes"}
 {"/rva":619456,"/size":64,"/vaddr":6443070400,"@id":"FreeGPOListInternalA"}
 {"/rva":808544,"/size":192,"/vaddr":6443259488,"@id":"HeapSummary"}
@@ -62,10 +62,10 @@
 {"/rva":623424,"/size":160,"/vaddr":6443074368,"@id":"IsCharAlphaNumericA"}
 {"/rva":69936,"/size":80,"/vaddr":6442520880,"@id":"IsValidLocaleName"}
 {"/rva":731840,"/size":128,"/vaddr":6443182784,"@id":"K32GetDeviceDriverFileNameA"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"NgcGetPregenKeyState"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"NgcGetPregenKeyState"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"PdhRemoveCounter"}
 {"/rva":1641176,"/size":0,"/vaddr":6444092120,"@id":"ProviderUnregisterFail"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"SHExpandEnvironmentStringsForUserW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"SHExpandEnvironmentStringsForUserW"}
 {"/rva":426304,"/size":240,"/vaddr":6442877248,"@id":"SHRegWriteUSValueW"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"SetImmersiveColorSetInSharedMemory"}
 {"/rva":697552,"/size":600,"/vaddr":6443148496,"@id":"SetUserGeoID"}

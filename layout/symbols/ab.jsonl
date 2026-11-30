@@ -62,7 +62,7 @@
 {"/rva":45004,"/size":52,"/vaddr":6442495948,"@id":"ConsoleParseReserved"}
 {"/rva":634608,"/size":928,"/vaddr":6443085552,"@id":"CreateSymbolicLinkW"}
 {"/rva":409600,"/size":48,"/vaddr":6442860544,"@id":"CreateThreadpoolTimer"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"DeleteMetaFile"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"DeleteMetaFile"}
 {"/rva":723424,"/size":1552,"/vaddr":6443174368,"@id":"DuplicateKey"}
 {"/rva":455936,"/size":64,"/vaddr":6442906880,"@id":"FlushConsoleInputBuffer"}
 {"/rva":458800,"/size":96,"/vaddr":6442909744,"@id":"GetApplicationRestartSettings"}

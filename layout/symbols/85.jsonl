@@ -70,9 +70,9 @@
 {"/rva":451712,"/size":64,"/vaddr":6442902656,"@id":"GetStateContainerDepth"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"IsActiveAutoTriggerConnection"}
 {"/rva":446360,"/size":160,"/vaddr":6442897304,"@id":"KIsUnlockSettingEnabled"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateAudioRenderer"}
-{"/rva":824704,"/size":0,"/vaddr":6443275648,"@id":"MFCreateVideoSampleAllocator"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFInitMediaTypeFromMFVideoFormat"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateAudioRenderer"}
+{"/rva":816256,"/size":0,"/vaddr":6443267200,"@id":"MFCreateVideoSampleAllocator"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFInitMediaTypeFromMFVideoFormat"}
 {"/rva":408608,"/size":64,"/vaddr":6442859552,"@id":"MakeSelfRelativeSD"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"PSPropertyBag_WritePOINTS"}
 {"/rva":720176,"/size":64,"/vaddr":6443171120,"@id":"PathIsURLA"}

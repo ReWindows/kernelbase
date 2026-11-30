@@ -60,10 +60,10 @@
 {"/rva":743424,"/size":160,"/vaddr":6443194368,"@id":"?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z"}
 {"/rva":814592,"/size":32,"/vaddr":6443265536,"@id":"ComPlusRemoteAccessEnabled"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"CreateIUrlReputationSolution2"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"FhServiceMigrationStarting"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"FhServiceMigrationStarting"}
 {"/rva":310304,"/size":1072,"/vaddr":6442761248,"@id":"GetPhysicallyInstalledSystemMemory"}
 {"/rva":667568,"/size":656,"/vaddr":6443118512,"@id":"Internal_EnumSystemCodePages"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateSourceReaderFromMediaSource"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateSourceReaderFromMediaSource"}
 {"/rva":846840,"/size":0,"/vaddr":6443297784,"@id":"NLS_GUID_NULL"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"RegWinStationQueryExtendedSettingsW"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"RegisterMacroControls"}
@@ -114,4 +114,4 @@
 {"/rva":495040,"/size":0,"/vaddr":6442945984,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SHCreateDefaultContextMenu"}
 {"/rva":494784,"/size":0,"/vaddr":6442945728,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetThemeFont"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_wwaext_module_l1_1_0_GetExtensionWebModuleCount"}
-{"/rva":1804024,"/size":0,"/vaddr":6444254968,"@id":"gNlsProcessCacheLock"}
+{"/rva":1803992,"/size":0,"/vaddr":6444254936,"@id":"gNlsProcessCacheLock"}

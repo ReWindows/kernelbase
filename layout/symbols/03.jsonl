@@ -7,7 +7,7 @@
 {"/rva":1362832,"/size":0,"/vaddr":6443813776,"@id":"??_C@_0BB@FNCMHFH@LsaOfflineDelete?$AA@"}
 {"/rva":1036448,"/size":0,"/vaddr":6443487392,"@id":"??_C@_0BB@IGEGAAPA@SamIUninitialize?$AA@"}
 {"/rva":1505016,"/size":0,"/vaddr":6443955960,"@id":"??_C@_0BB@OFBGMKEL@UnregisterClassW?$AA@"}
-{"/rva":881472,"/size":0,"/vaddr":6443332416,"@id":"??_C@_0BC@IOELJCG@CoGetClassVersion?$AA@"}
+{"/rva":881504,"/size":0,"/vaddr":6443332448,"@id":"??_C@_0BC@IOELJCG@CoGetClassVersion?$AA@"}
 {"/rva":1041040,"/size":0,"/vaddr":6443491984,"@id":"??_C@_0BC@OCFIFHDD@SensorGetDeviceId?$AA@"}
 {"/rva":1542664,"/size":0,"/vaddr":6443993608,"@id":"??_C@_0BC@OOPICDBL@WerpOpenUserQueue?$AA@"}
 {"/rva":1266448,"/size":0,"/vaddr":6443717392,"@id":"??_C@_0BD@EOBPIKAM@FaxPrintCoverPageA?$AA@"}
@@ -70,11 +70,11 @@
 {"/rva":474740,"/size":284,"/vaddr":6442925684,"@id":"CopyRectangle"}
 {"/rva":850136,"/size":0,"/vaddr":6443301080,"@id":"CounterSetRegisterFail"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"CreateTempStreamName"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxUnregisterRoutingExtensionW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxUnregisterRoutingExtensionW"}
 {"/rva":258112,"/size":144,"/vaddr":6442709056,"@id":"GetPackageStatusForUser"}
 {"/rva":1746112,"/size":0,"/vaddr":6444197056,"@id":"GetTraceEnableLevel"}
 {"/rva":491796,"/size":0,"/vaddr":6442942740,"@id":"IsForceSyncFgPolicyInternalWorkerPresent"}
-{"/rva":502592,"/size":0,"/vaddr":6442953536,"@id":"MapUriToBrowserEmulationState"}
+{"/rva":502624,"/size":0,"/vaddr":6442953568,"@id":"MapUriToBrowserEmulationState"}
 {"/rva":339268,"/size":204,"/vaddr":6442790212,"@id":"NlsStrEqualW"}
 {"/rva":422192,"/size":96,"/vaddr":6442873136,"@id":"PathGetDriveNumberA"}
 {"/rva":176528,"/size":144,"/vaddr":6442627472,"@id":"RaiseException"}
@@ -130,6 +130,6 @@
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_ntuser_windowstation_l1_1_0_CreateWindowStationW"}
 {"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHGetStockIconInfo"}
 {"/rva":495104,"/size":0,"/vaddr":6442946048,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanGetProfileList"}
-{"/rva":1805416,"/size":0,"/vaddr":6444256360,"@id":"gpapsJapaneseEraItems"}
+{"/rva":1805384,"/size":0,"/vaddr":6444256328,"@id":"gpapsJapaneseEraItems"}
 {"/rva":1093152,"/size":0,"/vaddr":6443544096,"@id":"iMeasure_buffer"}
 {"/rva":1705288,"/size":0,"/vaddr":6444156232,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLN"}

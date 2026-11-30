@@ -70,11 +70,11 @@
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"HDC_UserUnmarshal"}
 {"/rva":457504,"/size":32,"/vaddr":6442908448,"@id":"HeapLock"}
 {"/rva":496420,"/size":0,"/vaddr":6442947364,"@id":"IsTermsrvGetWindowsDirectoryWPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFGetAttributesAsBlobSize"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFGetAttributesAsBlobSize"}
 {"/rva":1641208,"/size":0,"/vaddr":6444092152,"@id":"PreNotification"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"RelativeRectFromPhysicalRectWithScale"}
 {"/rva":337344,"/size":48,"/vaddr":6442788288,"@id":"ResetWriteWatch"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"SHSetIniStringW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"SHSetIniStringW"}
 {"/rva":1060784,"/size":0,"/vaddr":6443511728,"@id":"UIA_AsyncContentLoadedEventId"}
 {"/rva":1061676,"/size":0,"/vaddr":6443512620,"@id":"UIA_CaretPositionAttributeId"}
 {"/rva":1061512,"/size":0,"/vaddr":6443512456,"@id":"UIA_LevelPropertyId"}

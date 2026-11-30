@@ -63,7 +63,7 @@
 {"/rva":765072,"/size":772,"/vaddr":6443216016,"@id":"?ValidationThreadPoolCallback@AppIntegrityExtensions@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}
 {"/rva":139440,"/size":36,"/vaddr":6442590384,"@id":"BaseSetLastNTError"}
 {"/rva":25536,"/size":80,"/vaddr":6442476480,"@id":"BasepMoveFileCopyProgress"}
-{"/rva":1797584,"/size":0,"/vaddr":6444248528,"@id":"BasepTimerQueueInitFlag"}
+{"/rva":1797580,"/size":0,"/vaddr":6444248524,"@id":"BasepTimerQueueInitFlag"}
 {"/rva":1077480,"/size":0,"/vaddr":6443528424,"@id":"ClusterNameVars"}
 {"/rva":1603480,"/size":0,"/vaddr":6444054424,"@id":"Currencies_buffer"}
 {"/rva":814624,"/size":0,"/vaddr":6443265568,"@id":"GetComputerObject"}
@@ -73,8 +73,8 @@
 {"/rva":487268,"/size":0,"/vaddr":6442938212,"@id":"IsBaseRegGetVersionPresent"}
 {"/rva":490164,"/size":0,"/vaddr":6442941108,"@id":"IsReleaseActCtxWorkerPresent"}
 {"/rva":1635768,"/size":0,"/vaddr":6444086712,"@id":"LongTime"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateSourceReaderFromURL"}
-{"/rva":501824,"/size":0,"/vaddr":6442952768,"@id":"PSGetObjectIdentity"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateSourceReaderFromURL"}
+{"/rva":501808,"/size":0,"/vaddr":6442952752,"@id":"PSGetObjectIdentity"}
 {"/rva":719664,"/size":128,"/vaddr":6443170608,"@id":"PathRenameExtensionA"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"SwitchedGetFileVersionInfo_Current"}
 {"/rva":1060696,"/size":0,"/vaddr":6443511640,"@id":"UIA_LegacyIAccessiblePatternId"}

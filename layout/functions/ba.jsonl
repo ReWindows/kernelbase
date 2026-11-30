@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159864,"/size":456,"@id":"LocalBaseRegSetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479728,"/size":224,"@id":"PerfpReadNotificationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413168,"/size":112,"@id":"QueryProcessCycleTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819248,"/size":464,"@id":"RegisterScaleChangeNotificationsForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819360,"/size":464,"@id":"RegisterScaleChangeNotificationsForWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490080,"/size":32,"@id":"__imp_load_QuirkIsEnabled3Worker"}

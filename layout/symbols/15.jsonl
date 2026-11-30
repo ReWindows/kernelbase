@@ -25,7 +25,7 @@
 {"/rva":1210984,"/size":0,"/vaddr":6443661928,"@id":"??_C@_0BH@LPBIBAGD@OmaDmRegistryGetString?$AA@"}
 {"/rva":1439352,"/size":0,"/vaddr":6443890296,"@id":"??_C@_0BH@MHEBJCCO@SampAssignPrimaryGroup?$AA@"}
 {"/rva":1182400,"/size":0,"/vaddr":6443633344,"@id":"??_C@_0BI@EIMFNOEJ@ComPlusEnablePartitions?$AA@"}
-{"/rva":881304,"/size":0,"/vaddr":6443332248,"@id":"??_C@_0BI@IBNOFGBD@CleanupOleStateInAllTls?$AA@"}
+{"/rva":881336,"/size":0,"/vaddr":6443332280,"@id":"??_C@_0BI@IBNOFGBD@CleanupOleStateInAllTls?$AA@"}
 {"/rva":1331784,"/size":0,"/vaddr":6443782728,"@id":"??_C@_0BJ@CIAGFOFL@TF_SetShowFloatingStatus?$AA@"}
 {"/rva":1213888,"/size":0,"/vaddr":6443664832,"@id":"??_C@_0BJ@DBEOOLIK@iCryptIdentifyProtection?$AA@"}
 {"/rva":1228008,"/size":0,"/vaddr":6443678952,"@id":"??_C@_0BJ@HDEPEMEL@CreateReadingListManager?$AA@"}
@@ -59,7 +59,7 @@
 {"/rva":1629640,"/size":0,"/vaddr":6444080584,"@id":"??_C@_1BE@HLCODNEK@?$AAi?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAc?$AAy?$AA?$AA@"}
 {"/rva":711996,"/size":120,"/vaddr":6443162940,"@id":"?MbsChrWorker@@YAPEADPEBDD@Z"}
 {"/rva":847752,"/size":0,"/vaddr":6443298696,"@id":"?childrenKeyNameString@AppContainerRegistration@@0UCOMMON_STRING@Common@@B"}
-{"/rva":1803552,"/size":0,"/vaddr":6444254496,"@id":"?g_iScheme@@3HA"}
+{"/rva":1803520,"/size":0,"/vaddr":6444254464,"@id":"?g_iScheme@@3HA"}
 {"/rva":471324,"/size":208,"/vaddr":6442922268,"@id":"CalcClientTimeZoneIdAndBias"}
 {"/rva":43568,"/size":100,"/vaddr":6442494512,"@id":"ConsoleCloseIfConsoleHandle"}
 {"/rva":175536,"/size":416,"/vaddr":6442626480,"@id":"CreateFileMappingNumaW"}
@@ -71,11 +71,11 @@
 {"/rva":1641144,"/size":0,"/vaddr":6444092088,"@id":"InstanceCreateFail"}
 {"/rva":487268,"/size":0,"/vaddr":6442938212,"@id":"IsBaseRegCloseKeyPresent"}
 {"/rva":37760,"/size":2260,"/vaddr":6442488704,"@id":"LoadStringByReference"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"PathFileExistsAndAttributesA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"PathFileExistsAndAttributesA"}
 {"/rva":716368,"/size":48,"/vaddr":6443167312,"@id":"PathIsUNCA"}
 {"/rva":418928,"/size":96,"/vaddr":6442869872,"@id":"RegCreateKeyExA"}
 {"/rva":450720,"/size":228,"/vaddr":6442901664,"@id":"RegLoadKeyW"}
-{"/rva":501840,"/size":0,"/vaddr":6442952784,"@id":"RegisterWindowMonitorChangeListener"}
+{"/rva":501824,"/size":0,"/vaddr":6442952768,"@id":"RegisterWindowMonitorChangeListener"}
 {"/rva":643552,"/size":32,"/vaddr":6443094496,"@id":"SHRegDeleteEmptyUSKeyW"}
 {"/rva":301856,"/size":76,"/vaddr":6442752800,"@id":"SetRoamingLastObservedChangeTime"}
 {"/rva":1061524,"/size":0,"/vaddr":6443512468,"@id":"UIA_AnimationStyleAttributeId"}

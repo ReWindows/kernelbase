@@ -45,7 +45,7 @@
 {"/rva":1051080,"/size":0,"/vaddr":6443502024,"@id":"??_C@_0CD@BIABOAOA@SHELL32_CopyExtrinsicPropertySto@"}
 {"/rva":1229816,"/size":0,"/vaddr":6443680760,"@id":"??_C@_0CD@NMADCGMK@EdpUtilGetEnterpriseContextForVi@"}
 {"/rva":1436424,"/size":0,"/vaddr":6443887368,"@id":"??_C@_0CF@GALHGHEA@SampGetSuccessAccountAuditingEna@"}
-{"/rva":882152,"/size":0,"/vaddr":6443333096,"@id":"??_C@_0CF@LDIFDKIB@InternalCCGetClassInformationFro@"}
+{"/rva":882184,"/size":0,"/vaddr":6443333128,"@id":"??_C@_0CF@LDIFDKIB@InternalCCGetClassInformationFro@"}
 {"/rva":1577576,"/size":0,"/vaddr":6444028520,"@id":"??_C@_0CI@LPJAEMOH@WinStationGetCurrentSessionCapab@"}
 {"/rva":1152496,"/size":0,"/vaddr":6443603440,"@id":"??_C@_0DE@NGFFKODC@api?9ms?9win?9core?9winrt?9propertyse@"}
 {"/rva":1217728,"/size":0,"/vaddr":6443668672,"@id":"??_C@_0L@KOLMOAFI@DsMakeSpnW?$AA@"}
@@ -72,7 +72,7 @@
 {"/rva":695064,"/size":80,"/vaddr":6443146008,"@id":"IndexEras"}
 {"/rva":66144,"/size":496,"/vaddr":6442517088,"@id":"LocalAlloc"}
 {"/rva":147408,"/size":96,"/vaddr":6442598352,"@id":"LocalOpenLocalMachine"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateVideoMediaTypeFromVideoInfoHeader"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateVideoMediaTypeFromVideoInfoHeader"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"MFTraceFuncEnter"}
 {"/rva":797760,"/size":128,"/vaddr":6443248704,"@id":"OpenFileMappingFromApp"}
 {"/rva":79232,"/size":144,"/vaddr":6442530176,"@id":"PathCchAppendEx"}
@@ -122,5 +122,5 @@
 {"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"ext_ms_win_tsf_msctf_l1_1_0_SetInputScope"}
 {"/rva":494784,"/size":0,"/vaddr":6442945728,"@id":"ext_ms_win_wsclient_devlicense_l1_1_1_WSLicenseClose"}
 {"/rva":1793944,"/size":0,"/vaddr":6444244888,"@id":"pfnEightBitStringToUnicodeString"}
-{"/rva":815376,"/size":176,"/vaddr":6443266320,"@id":"shlwapi_PathSearchAndQualifyW"}
+{"/rva":815408,"/size":176,"/vaddr":6443266352,"@id":"shlwapi_PathSearchAndQualifyW"}
 {"/rva":1711560,"/size":0,"/vaddr":6444162504,"@id":"ext-ms-win-ntuser-string-l1-1-0_NULL_THUNK_DATA_DLB"}

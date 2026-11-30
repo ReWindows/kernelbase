@@ -61,10 +61,10 @@
 {"/rva":59140,"/size":172,"/vaddr":6442510084,"@id":"?RegQueryString@@YAJPEAUHKEY__@@PEBGPEAGK@Z"}
 {"/rva":77836,"/size":56,"/vaddr":6442528780,"@id":"?Setup@URL@@QEAAXPEBGK@Z"}
 {"/rva":814176,"/size":0,"/vaddr":6443265120,"@id":"?StartTraceWDLOAD@@YAKPEA_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@@Z"}
-{"/rva":502592,"/size":0,"/vaddr":6442953536,"@id":"CreateDomainListBrowserEmulationFilter"}
+{"/rva":502624,"/size":0,"/vaddr":6442953568,"@id":"CreateDomainListBrowserEmulationFilter"}
 {"/rva":400048,"/size":432,"/vaddr":6442850992,"@id":"CreateThreadpoolIo"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"EfsUtilGetCurrentKey"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetQueueStates"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetQueueStates"}
 {"/rva":480576,"/size":148,"/vaddr":6442931520,"@id":"GetLocaleInfoNativeDigits"}
 {"/rva":657968,"/size":32,"/vaddr":6443108912,"@id":"GetUserInfoWord"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"IUnknown_TranslateAcceleratorIO"}
@@ -72,11 +72,11 @@
 {"/rva":491796,"/size":0,"/vaddr":6442942740,"@id":"IsGetAppliedGPOListInternalAWorkerPresent"}
 {"/rva":487268,"/size":0,"/vaddr":6442938212,"@id":"IsPerfRegEnumKeyPresent"}
 {"/rva":731968,"/size":160,"/vaddr":6443182912,"@id":"K32GetDeviceDriverFileNameW"}
-{"/rva":1798220,"/size":0,"/vaddr":6444249164,"@id":"Microsoft_Windows_Diagnosis_PCWEnableBits"}
+{"/rva":1798188,"/size":0,"/vaddr":6444249132,"@id":"Microsoft_Windows_Diagnosis_PCWEnableBits"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"PdhOpenQueryW"}
 {"/rva":330848,"/size":64,"/vaddr":6442781792,"@id":"RevertToSelf"}
 {"/rva":793804,"/size":52,"/vaddr":6443244748,"@id":"RtlpGetLastBias"}
-{"/rva":821056,"/size":1072,"/vaddr":6443272000,"@id":"SHDefWindowProc"}
+{"/rva":820912,"/size":112,"/vaddr":6443271856,"@id":"SHDefWindowProc"}
 {"/rva":782000,"/size":64,"/vaddr":6443232944,"@id":"SetFileApisToANSI"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"StartMessagePump"}
 {"/rva":1061144,"/size":0,"/vaddr":6443512088,"@id":"UIA_GridRowCountPropertyId"}

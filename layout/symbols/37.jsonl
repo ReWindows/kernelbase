@@ -62,11 +62,11 @@
 {"/rva":1074768,"/size":0,"/vaddr":6443525712,"@id":"APPMODELSTATE_DELETE_FILE_ERROR_EVENT"}
 {"/rva":772112,"/size":80,"/vaddr":6443223056,"@id":"AddAccessDeniedAceEx"}
 {"/rva":366048,"/size":96,"/vaddr":6442816992,"@id":"BaseRegTranslateToUserClassKey"}
-{"/rva":1805660,"/size":0,"/vaddr":6444256604,"@id":"BasepAlreadyHadHardError"}
+{"/rva":1805596,"/size":0,"/vaddr":6444256540,"@id":"BasepAlreadyHadHardError"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"BiRtRegisterWorkItem"}
 {"/rva":393700,"/size":824,"/vaddr":6442844644,"@id":"CopyOffloadGetVolumeName"}
 {"/rva":1737353,"/size":0,"/vaddr":6444188297,"@id":"EventWriteString"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxSetRoutingInfoA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxSetRoutingInfoA"}
 {"/rva":801472,"/size":80,"/vaddr":6443252416,"@id":"GetFileAttributesExA"}
 {"/rva":403424,"/size":56,"/vaddr":6442854368,"@id":"PcwCollectData"}
 {"/rva":814048,"/size":128,"/vaddr":6443264992,"@id":"SHRegGetValueFromHKCUHKLM"}
@@ -101,6 +101,6 @@
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_IsAllowedByGroupPolicy"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_wwaext_module_l1_1_0_GetExtensionWebModuleFactory"}
 {"/rva":495104,"/size":0,"/vaddr":6442946048,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_Wwan2QueryDeviceServiceSupportedCommands"}
-{"/rva":1805460,"/size":0,"/vaddr":6444256404,"@id":"g_Win64Registry"}
+{"/rva":1805428,"/size":0,"/vaddr":6444256372,"@id":"g_Win64Registry"}
 {"/rva":1794384,"/size":0,"/vaddr":6444245328,"@id":"pfnUnicodeStringToEightBitSize"}
 {"/rva":1859840,"/size":0,"/vaddr":6444310784,"@id":"ext-ms-win-appxdeploymentclient-appxdeploy-l1-1-0_NULL_THUNK_DATA_DLA"}

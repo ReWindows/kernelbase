@@ -61,11 +61,11 @@
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"AppIDFreeAttributeString"}
 {"/rva":362904,"/size":120,"/vaddr":6442813848,"@id":"BasepCreateDefaultTimerQueue"}
 {"/rva":346092,"/size":228,"/vaddr":6442797036,"@id":"BasepFillUEFInfo"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"EdpIsFileAccessAllowed"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"EdpIsFileAccessAllowed"}
 {"/rva":272000,"/size":220,"/vaddr":6442722944,"@id":"EnumTableClear"}
 {"/rva":385220,"/size":92,"/vaddr":6442836164,"@id":"GetKeyPath"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateASFIndexer"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateMFVideoFormatFromMFMediaType"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateASFIndexer"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateMFVideoFormatFromMFMediaType"}
 {"/rva":500672,"/size":0,"/vaddr":6442951616,"@id":"MFCreateProtectedEnvironmentAccess"}
 {"/rva":659360,"/size":720,"/vaddr":6443110304,"@id":"NlsUpdateLocale"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"OmaDmSetNodeValuePresence"}
@@ -73,7 +73,7 @@
 {"/rva":401144,"/size":328,"/vaddr":6442852088,"@id":"PerfpCreateProvider"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"SHSetWindowSubclass"}
 {"/rva":798240,"/size":96,"/vaddr":6443249184,"@id":"SetFileIoOverlappedRange"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"SetMetaFileBitsEx"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"SetMetaFileBitsEx"}
 {"/rva":223264,"/size":80,"/vaddr":6442674208,"@id":"StrPBrkW"}
 {"/rva":829384,"/size":0,"/vaddr":6443280328,"@id":"__imp_RtlMakeSelfRelativeSD"}
 {"/rva":494720,"/size":0,"/vaddr":6442945664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetCurrentPackageApplicationContext"}
