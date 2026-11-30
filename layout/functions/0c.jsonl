@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":815504,"/size":32,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226068,"/size":1180,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297732,"/size":156,"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286408,"/size":460,"@id":"?PackageNameAndPublisherIdFromFamilyName@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226052,"/size":1180,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297716,"/size":156,"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286392,"/size":460,"@id":"?PackageNameAndPublisherIdFromFamilyName@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83744,"/size":608,"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":815568,"/size":32,"@id":"CreateTouchTooltip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475296,"/size":328,"@id":"PerfpEnumerateInstances"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149104,"/size":648,"@id":"RegQueryInfoKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408672,"/size":528,"@id":"UpdateProcThreadAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475584,"/size":328,"@id":"PerfpEnumerateInstances"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149088,"/size":648,"@id":"RegQueryInfoKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408880,"/size":528,"@id":"UpdateProcThreadAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89936,"/size":208,"@id":"UrlIsW"}
