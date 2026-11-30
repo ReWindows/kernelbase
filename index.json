@@ -2843,6 +2843,12 @@
       "first_windows": "10.0.22621.755",
       "key": "433218705-A50F50B21869583448B43BFC2EF66E02-1",
       "sha256": "44863512f829d867d6a5007657fe35d56efb0ee70ff3467b0801bf8ddc8a7990"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.22621.900",
+      "key": "3124482807-2D97F2774A50B1C26D57DDC70B610E3A-1",
+      "sha256": "d18860a797c81fe1313c1adf7b980fb76f74df6c1cbb779fda1adaf22d047d9c"
     }
   ],
   "format": 2,

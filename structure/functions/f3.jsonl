@@ -50,6 +50,7 @@
 {"@id":"WTSUnRegisterSessionNotificationEx","symbol_ids":["WTSUnRegisterSessionNotificationEx"]}
 {"@id":"WinBioEnrollBegin","symbol_ids":["WinBioEnrollBegin"]}
 {"@id":"WinStationFreeGAPMemory","symbol_ids":["WinStationFreeGAPMemory"]}
+{"@id":"WldpSendSmartAppControlBlockToast2","symbol_ids":["WldpSendSmartAppControlBlockToast2"]}
 {"@id":"Wow64EnumProcessModules","symbol_ids":["Wow64EnumProcessModules"]}
 {"@id":"WsSendFaultMessageForError","symbol_ids":["WsSendFaultMessageForError"]}
 {"@id":"WsVerifyXmlNCName","symbol_ids":["WsVerifyXmlNCName"]}
