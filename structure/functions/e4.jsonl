@@ -9,7 +9,6 @@
 {"@id":"?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","symbol_ids":["?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","StateSpace::GetSecureStateRootPathInternal"]}
 {"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z","symbol_ids":["?_PrivPathAddBackslashW@@YAJPEAG_K@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_EmptyProgIdDeletion@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_EmptyProgIdDeletion@@@details@wil@@QEAA_NXZ"]}
 {"@id":"FwGetProfileIndexFromProfileType","symbol_ids":["FwGetProfileIndexFromProfileType","I_CryptNetGetConnectivity","ImmGetGuideLineW"]}
 {"@id":"GetCommandLineW","symbol_ids":["GetCommandLineW"]}
 {"@id":"GetConsoleOutputCP","symbol_ids":["GetConsoleOutputCP"]}

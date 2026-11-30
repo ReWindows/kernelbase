@@ -7,7 +7,6 @@
 {"@id":"?LogReadSettingStart@Logging@@SAJXZ","symbol_ids":["?LogReadSettingStart@Logging@@SAJXZ"]}
 {"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"]}
 {"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z","symbol_ids":["?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AddPreRegisterInfoToRegistryAndReportFromAddDependencyToProcessPackageGraph@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AddPreRegisterInfoToRegistryAndReportFromAddDependencyToProcessPackageGraph@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"BaseRegGetUserAndMachineClass","symbol_ids":["BaseRegGetUserAndMachineClass"]}
 {"@id":"CommandLineToArgvW","symbol_ids":["CommandLineToArgvW"]}
 {"@id":"Feature_UseAEAForUnsupportedPackagedCreateProcessScenario__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_UseAEAForUnsupportedPackagedCreateProcessScenario__private_IsEnabledDeviceUsageNoInline"]}
