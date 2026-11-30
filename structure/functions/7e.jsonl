@@ -14,5 +14,6 @@
 {"@id":"RegSaveKeyExW","symbol_ids":["RegSaveKeyExW"]}
 {"@id":"WerUIGetUserSelection","symbol_ids":["WerUIGetUserSelection","WerUIStart"]}
 {"@id":"__imp_load_BasepGetAppCompatData","symbol_ids":["__imp_load_BasepGetAppCompatData"]}
+{"@id":"__imp_load_EfsClientGetEncryptedFileVersion","symbol_ids":["__imp_load_EfsClientGetEncryptedFileVersion"]}
 {"@id":"lstrlenW$filt$0","symbol_ids":["lstrlenW$filt$0"]}
 {"@id":"sqrt","symbol_ids":["sqrt"]}

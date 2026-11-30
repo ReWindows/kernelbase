@@ -3,7 +3,6 @@
 {"@id":"BasepFindPrefixAlias","symbol_ids":["BasepFindPrefixAlias"]}
 {"@id":"FreeP3PObject","symbol_ids":["FreeP3PObject","GetP3PPolicy","GetP3PRequestStatus","MapResourceToPolicy"]}
 {"@id":"IsCharDigitW","symbol_ids":["IsCharDigitW"]}
-{"@id":"IsNewJaEra","symbol_ids":["IsNewJaEra"]}
 {"@id":"PathCchStripToRoot","symbol_ids":["PathCchStripToRoot"]}
 {"@id":"PathIsSameRootA","symbol_ids":["PathIsSameRootA"]}
 {"@id":"ReplaceFileRenameHelper","symbol_ids":["ReplaceFileRenameHelper"]}
