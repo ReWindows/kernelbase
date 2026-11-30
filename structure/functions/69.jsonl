@@ -61,6 +61,7 @@
 {"@id":"VariantTimeToSystemTime","symbol_ids":["VariantTimeToSystemTime"]}
 {"@id":"WaitForMultipleObjects","symbol_ids":["WaitForMultipleObjects"]}
 {"@id":"WaitForSingleObjectEx","symbol_ids":["WaitForSingleObjectEx"]}
+{"@id":"WebAuthNAuthenticatorDBGetInfo","symbol_ids":["WebAuthNAuthenticatorDBGetInfo"]}
 {"@id":"WebAuthNCtapManageFreeDisplayCredentials","symbol_ids":["WebAuthNCtapManageFreeDisplayCredentials"]}
 {"@id":"_WinStationUpdateClientCachedCredentials","symbol_ids":["_WinStationUpdateClientCachedCredentials"]}
 {"@id":"__imp_load_BaseCleanupAppcompatCacheSupportWorker","symbol_ids":["__imp_load_BaseCleanupAppcompatCacheSupportWorker"]}

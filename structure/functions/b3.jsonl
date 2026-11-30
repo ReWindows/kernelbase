@@ -66,6 +66,7 @@
 {"@id":"VbsSetKernelShadowStacksScenarioEnableToVBSKey","symbol_ids":["VbsSetKernelShadowStacksScenarioEnableToVBSKey"]}
 {"@id":"WMCreateReaderPriv","symbol_ids":["WMCreateReaderPriv"]}
 {"@id":"WSDCreateDeviceHost2","symbol_ids":["WSDCreateDeviceHost2"]}
+{"@id":"WebAuthNSyncIsSaveLocalDeviceEnabled","symbol_ids":["WebAuthNSyncIsSaveLocalDeviceEnabled","WebAuthNSyncIsSyncEnabled"]}
 {"@id":"WsSetChannelProperty","symbol_ids":["WsSetChannelProperty"]}
 {"@id":"WsWriteAttribute","symbol_ids":["WsWriteAttribute"]}
 {"@id":"__imp_load_BrokeredFindFirstFileExW","symbol_ids":["__imp_load_BrokeredFindFirstFileExW"]}

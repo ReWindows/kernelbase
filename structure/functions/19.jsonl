@@ -11,7 +11,6 @@
 {"@id":"?NoiseHandshakeProcessMessage@@YAJPEAUNOISE_HANDLE__@@QEAEKKPEAEPEAKPEAH@Z","symbol_ids":["?NoiseHandshakeProcessMessage@@YAJPEAUNOISE_HANDLE__@@QEAEKKPEAEPEAKPEAH@Z"]}
 {"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z","symbol_ids":["?SetLength@StringBufferBuilder@Common@@UEAAJK@Z","Common::StringBufferBuilder::SetLength"]}
 {"@id":"?WldpQueryPolicySettingEnabled@@YAJW4WLDP_POLICY_SETTING@@PEAH@Z","symbol_ids":["?WldpQueryPolicySettingEnabled@@YAJW4WLDP_POLICY_SETTING@@PEAH@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"ASN1BEREncOpenType","symbol_ids":["ASN1BEREncOpenType"]}
 {"@id":"ASN1_CloseDecoder","symbol_ids":["ASN1_CloseDecoder"]}
 {"@id":"BCryptImportKeyPair","symbol_ids":["BCryptImportKeyPair"]}

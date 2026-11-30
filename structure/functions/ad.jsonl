@@ -21,7 +21,7 @@
 {"@id":"DragAcceptFiles","symbol_ids":["DragAcceptFiles"]}
 {"@id":"DragQueryFileW","symbol_ids":["DragQueryFileW"]}
 {"@id":"DsGetBindAddrW","symbol_ids":["DsGetBindAddrW","DsGetBindAnnotW"]}
-{"@id":"EXPERIMENTAL_WebAuthNPluginAuthenticatorAddCredentials","symbol_ids":["EXPERIMENTAL_WebAuthNPluginAuthenticatorAddCredentials"]}
+{"@id":"EXPERIMENTAL_WebAuthNPluginAuthenticatorAddCredentials","symbol_ids":["EXPERIMENTAL_WebAuthNPluginAuthenticatorAddCredentials","EXPERIMENTAL_WebAuthNPluginAuthenticatorRemoveCredentials"]}
 {"@id":"EventRegister","symbol_ids":["EventRegister"]}
 {"@id":"FDSA_Initialize","symbol_ids":["FDSA_Initialize"]}
 {"@id":"FaxRefreshArchive","symbol_ids":["FaxRefreshArchive"]}
