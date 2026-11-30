@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":74852,"/size":155,"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75684,"/size":40,"@id":"?CountSlashes@@YAKPEAPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247560,"/size":28,"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515316,"/size":30,"@id":"CtrlRoutine$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810336,"/size":80,"@id":"EnterSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247544,"/size":28,"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515300,"/size":30,"@id":"CtrlRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810320,"/size":80,"@id":"EnterSynchronizationBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58208,"/size":768,"@id":"FindStringOrdinal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118860,"/size":132,"@id":"GetHashNodeIfNamedLocaleExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756928,"/size":112,"@id":"GetRoamingLastObservedChangeTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394352,"/size":688,"@id":"GetTempPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470608,"/size":32,"@id":"HeapLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332720,"/size":48,"@id":"ResetWriteWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756912,"/size":112,"@id":"GetRoamingLastObservedChangeTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394336,"/size":688,"@id":"GetTempPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470592,"/size":32,"@id":"HeapLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332704,"/size":48,"@id":"ResetWriteWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57812,"/size":260,"@id":"_ParseSourceString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501712,"/size":32,"@id":"__imp_load_QueryActCtxWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774616,"/size":112,"@id":"`anonymous namespace'::Remover::DeleteDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501696,"/size":32,"@id":"__imp_load_QueryActCtxWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774600,"/size":112,"@id":"`anonymous namespace'::Remover::DeleteDirectory"}
