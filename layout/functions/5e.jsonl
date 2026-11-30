@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":468080,"/size":548,"@id":"DefineDosDeviceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269872,"/size":96,"@id":"EnumTimeFormatsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253840,"/size":120,"@id":"GetCalendarInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739520,"/size":160,"@id":"GetDeviceDriverFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739392,"/size":160,"@id":"GetDeviceDriverFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":786432,"/size":64,"@id":"GetPrivateObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632568,"/size":216,"@id":"MakeFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478748,"/size":100,"@id":"OpenCustomLocaleKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27104,"/size":24,"@id":"OpenPackageInfoByFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845728,"/size":48,"@id":"PSGetNamedValueAndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845696,"/size":48,"@id":"PSGetNamedValueAndPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130284,"/size":248,"@id":"QueryRegSortVersionDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178208,"/size":1344,"@id":"RegQueryValueExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167704,"/size":440,"@id":"ResolveLocaleHashNode"}

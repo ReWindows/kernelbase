@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":785648,"/size":128,"@id":"AddAuditAccessObjectAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308352,"/size":160,"@id":"BasepCopyFileCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639200,"/size":132,"@id":"BasepCopyFileCancelEventCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712976,"/size":80,"@id":"BasepFreeActivationContextActivationBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712848,"/size":80,"@id":"BasepFreeActivationContextActivationBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114172,"/size":304,"@id":"BasepOpenLowBoxRootDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391872,"/size":352,"@id":"CreateDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367160,"/size":300,"@id":"EnumStateInit"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":331424,"/size":224,"@id":"GetStringTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":847104,"/size":9,"@id":"ILIsEqual"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121980,"/size":220,"@id":"MakeCPHashNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845024,"/size":16,"@id":"MsiLocateComponentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845008,"/size":16,"@id":"MsiLocateComponentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":782156,"/size":40,"@id":"PerfpIsWildcardInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505664,"/size":32,"@id":"__imp_load_DsBindWithSpnExWWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505376,"/size":32,"@id":"__imp_load_GetAppliedGPOListInternalAWorker"}

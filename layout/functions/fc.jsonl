@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":431312,"/size":96,"@id":"DeleteTimerQueueTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220396,"/size":68,"@id":"GetInvariantSort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523311,"/size":42,"@id":"GetModuleFileNameA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742912,"/size":176,"@id":"GetPublisherCacheFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742784,"/size":176,"@id":"GetPublisherCacheFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493408,"/size":48,"@id":"LeaveCriticalPolicySectionInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187632,"/size":16,"@id":"LocalBaseRegQueryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707208,"/size":64,"@id":"OpenJapaneseCalendarKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707080,"/size":64,"@id":"OpenJapaneseCalendarKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523836,"/size":32,"@id":"PeekNamedPipe$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38448,"/size":152,"@id":"PsmCreateKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359408,"/size":64,"@id":"PssWalkMarkerGetPosition"}

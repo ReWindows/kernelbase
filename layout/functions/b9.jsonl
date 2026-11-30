@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":134260,"/size":88,"@id":"??$AutoPtrDeallocate@VAppXMiniRepository@@@Common@@YAXPEAVAppXMiniRepository@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724408,"/size":136,"@id":"?PathCchFindExtensionA@@YAJPEBD_KPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724280,"/size":136,"@id":"?PathCchFindExtensionA@@YAJPEBD_KPEAPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55952,"/size":206,"@id":"?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700040,"/size":72,"@id":"AltGetSystemDefaultUILanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699912,"/size":72,"@id":"AltGetSystemDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207140,"/size":44,"@id":"BasepMapModuleHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430560,"/size":48,"@id":"CreateThreadpoolWait"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232948,"/size":44,"@id":"GetSystemLocaleHashNode"}
@@ -9,12 +9,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":124972,"/size":48,"@id":"IsTransientLcid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693952,"/size":324,"@id":"LoadCodePageAsDLL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389076,"/size":92,"@id":"MapSAToRpcSA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514816,"/size":3,"@id":"Netbios"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846016,"/size":14,"@id":"PropVariantToBooleanVectorAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514832,"/size":3,"@id":"Netbios"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846096,"/size":14,"@id":"PropVariantToBooleanVectorAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439840,"/size":192,"@id":"QueueUserAPC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461568,"/size":64,"@id":"RegisterGPNotificationInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850224,"/size":12,"@id":"ToplScheduleMerge"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850256,"/size":12,"@id":"ToplScheduleMerge"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524298,"/size":32,"@id":"TransactNamedPipe$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516336,"/size":15,"@id":"WebQueryHttpRequestOption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516304,"/size":15,"@id":"WebQueryHttpRequestOption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509392,"/size":32,"@id":"__imp_load_CheckAppXPackageBreakaway"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502784,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_quirks_l1_1_1_dll"}
