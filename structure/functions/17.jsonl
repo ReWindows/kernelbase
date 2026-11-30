@@ -1,5 +1,7 @@
 {"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CAXPEAX@Z"]}
 {"@id":"??$ReportTestResult@$04$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
+{"@id":"?reserve@?$vector_nothrow@V?$unique_ptr@UStoredTestData@details@tip@@U?$default_delete@UStoredTestData@details@tip@@@std@@@std@@@tip@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@V?$unique_ptr@UStoredTestData@details@tip@@U?$default_delete@UStoredTestData@details@tip@@@std@@@std@@@tip@@QEAA_N_K@Z"]}
 {"@id":"CleanupPredefinedHandles","symbol_ids":["CleanupPredefinedHandles"]}
 {"@id":"ClosePackageInfo","symbol_ids":["ClosePackageInfo"]}
 {"@id":"ConsoleCallServer","symbol_ids":["ConsoleCallServer"]}

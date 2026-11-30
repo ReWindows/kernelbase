@@ -1,5 +1,6 @@
 {"@id":"<lambda_086a4c36dfebb25f64c9c35c8a30669d>::operator()","symbol_ids":["<lambda_086a4c36dfebb25f64c9c35c8a30669d>::operator()"]}
 {"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAI@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAI@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetSystemStorageId@TrustLabelAceHelpers@@CAJPEAK@Z","symbol_ids":["?GetSystemStorageId@TrustLabelAceHelpers@@CAJPEAK@Z","TrustLabelAceHelpers::GetSystemStorageId"]}
 {"@id":"?PathAllocCombine@@YAJPEBG0W4PATHCCH_OPTIONS@@PEAPEAG@Z","symbol_ids":["?PathAllocCombine@@YAJPEBG0W4PATHCCH_OPTIONS@@PEAPEAG@Z","PathAllocCombine"]}
 {"@id":"?SetStateVersion@StateSpace@@QEAAJI@Z","symbol_ids":["?SetStateVersion@StateSpace@@QEAAJI@Z"]}

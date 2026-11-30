@@ -3,6 +3,7 @@
 {"@id":"?SbFilterProcedure_Registry@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_Registry@@YAPEAXPEAX@Z"]}
 {"@id":"?_Alloc_sentinel_and_proxy@?$_Tree@V?$_Tmap_traits@UAggregateReportId@details@tip@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@details_abi@3@$0A@@std@@@std@@IEAAXXZ","symbol_ids":["?_Alloc_sentinel_and_proxy@?$_Tree@V?$_Tmap_traits@UAggregateReportId@details@tip@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@details_abi@3@$0A@@std@@@std@@IEAAXXZ"]}
 {"@id":"?allocate@?$allocator@I@details_abi@tip@@QEAAPEAI_K@Z","symbol_ids":["?allocate@?$allocator@I@details_abi@tip@@QEAAPEAI_K@Z"]}
+{"@id":"?reserve@?$vector_nothrow@V?$unique_ptr@UProcessTestData@details@tip@@U?$default_delete@UProcessTestData@details@tip@@@std@@@std@@@tip@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@V?$unique_ptr@UProcessTestData@details@tip@@U?$default_delete@UProcessTestData@details@tip@@@std@@@std@@@tip@@QEAA_N_K@Z"]}
 {"@id":"BasepGetVolumeNameForVolumeMountPoint","symbol_ids":["BasepGetVolumeNameForVolumeMountPoint"]}
 {"@id":"EnumUILanguagesProcW","symbol_ids":["EnumUILanguagesProcW"]}
 {"@id":"GetThreadLocale","symbol_ids":["GetThreadLocale"]}
