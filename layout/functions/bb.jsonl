@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":815024,"/size":32,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814992,"/size":32,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233992,"/size":72,"@id":"?IsDefaultBrowserCreation@CreateProcessExtensions@@SAHPEAUCOMMON_STRING@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300500,"/size":40,"@id":"?Release@StateLock@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429520,"/size":64,"@id":"CancelIoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346512,"/size":224,"@id":"GetEnvironmentStrings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823152,"/size":32,"@id":"GetGroupPolicyColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823088,"/size":32,"@id":"GetGroupPolicyColors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319664,"/size":208,"@id":"GetLocalTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342028,"/size":196,"@id":"GetSystemInfoInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668208,"/size":396,"@id":"NlsDispatchAnsiEnumProc"}

@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456592,"/size":64,"@id":"IdnToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56864,"/size":212,"@id":"NlsConvertIntegerToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366272,"/size":656,"@id":"RegDeleteTreeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501760,"/size":112,"@id":"RpcBindingSetAuthInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501776,"/size":112,"@id":"RpcBindingSetAuthInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766176,"/size":68,"@id":"SetIsSideloadingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346256,"/size":80,"@id":"VirtualQuery"}

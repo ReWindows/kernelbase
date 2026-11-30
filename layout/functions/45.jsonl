@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":736796,"/size":96,"@id":"?LogReadSettingError@Logging@@SAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494992,"/size":32,"@id":"?api_ms_win_core_winrt_l1_1_0_RoActivateInstance@@YAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495008,"/size":32,"@id":"?api_ms_win_core_winrt_l1_1_0_RoActivateInstance@@YAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450640,"/size":32,"@id":"AreFileApisANSI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352352,"/size":96,"@id":"CheckTokenMembership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443152,"/size":32,"@id":"GetCurrentThreadId"}

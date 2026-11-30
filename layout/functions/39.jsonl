@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":296908,"/size":208,"@id":"?RtlStringCchCatW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815088,"/size":32,"@id":"ComSvcsLogError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815056,"/size":32,"@id":"ComSvcsLogError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445104,"/size":48,"@id":"CreateThreadpool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467264,"/size":56,"@id":"EnumResourceLanguagesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666720,"/size":80,"@id":"EnumTimeFormatsW"}
