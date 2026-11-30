@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":335584,"/size":451,"@id":"LookupRedirectionNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365796,"/size":612,"@id":"NullTerminateRegExpandSzString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281424,"/size":23,"@id":"PsspMapNtPriorityToWin32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516416,"/size":16,"@id":"SampWriteEventLog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516384,"/size":16,"@id":"SampWriteEventLog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503440,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_quirks_l1_1_0_dll"}

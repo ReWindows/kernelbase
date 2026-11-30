@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":368596,"/size":48,"@id":"EnumTableGetRootState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669976,"/size":228,"@id":"GetConstructedLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383792,"/size":32,"@id":"InitializeCriticalSectionAndSpinCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851328,"/size":26,"@id":"TdhGetProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517040,"/size":11,"@id":"VariantToString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517520,"/size":32,"@id":"sqlite3_config"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851296,"/size":26,"@id":"TdhGetProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517088,"/size":11,"@id":"VariantToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517584,"/size":32,"@id":"sqlite3_config"}
