@@ -56,4 +56,5 @@
 {"@id":"__imp_load_BasepReportFault","symbol_ids":["__imp_load_BasepReportFault"]}
 {"@id":"__imp_load_DsFreeNgcKeyWorker","symbol_ids":["__imp_load_DsFreeNgcKeyWorker"]}
 {"@id":"unum_setTextAttribute","symbol_ids":["unum_setTextAttribute"]}
+{"@id":"wil::details::lambda_call<<lambda_3aee6d6404814ebbe7a23a6eb80ff4e3> >::~lambda_call<<lambda_3aee6d6404814ebbe7a23a6eb80ff4e3> >","symbol_ids":["wil::details::lambda_call<<lambda_3aee6d6404814ebbe7a23a6eb80ff4e3> >::~lambda_call<<lambda_3aee6d6404814ebbe7a23a6eb80ff4e3> >"]}
 {"@id":"wil::details::lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >::~lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >","symbol_ids":["wil::details::lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >::~lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >"]}
