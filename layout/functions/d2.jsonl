@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":719088,"/size":96,"@id":"PathRemoveFileSpecA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710928,"/size":112,"@id":"SetConsoleInputExeNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452864,"/size":112,"@id":"UrlGetLocationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499248,"/size":176,"@id":"UrlmonCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499232,"/size":176,"@id":"UrlmonCreateInstance"}

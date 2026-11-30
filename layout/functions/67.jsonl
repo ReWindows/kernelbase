@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129616,"/size":112,"@id":"OpenThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411120,"/size":160,"@id":"PathFindFileNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791632,"/size":240,"@id":"SetCommConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492528,"/size":16,"@id":"ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_FreeMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492560,"/size":16,"@id":"ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_FreeMemory"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":350112,"/size":144,"@id":"?BreakLogon@@YAXPEAGPEAU_LOGON@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78992,"/size":48,"@id":"?IsValidSchemeCharW@@YAHG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818240,"/size":80,"@id":"FmsToggleOnDesignAxis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818208,"/size":80,"@id":"FmsToggleOnDesignAxis"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733872,"/size":128,"@id":"GetDeviceDriverFileNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":817408,"/size":32,"@id":"GetScaleFactor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407296,"/size":288,"@id":"GetUserGeoID"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":684228,"/size":1568,"@id":"ValidateLocaleFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154148,"/size":380,"@id":"Wow64NtCreateKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484848,"/size":32,"@id":"__imp_load_BaseRegSaveKeyEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492704,"/size":32,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetAppModelVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491920,"/size":32,"@id":"api_ms_win_http_time_l1_1_0_InternetTimeFromSystemTimeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492672,"/size":32,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetAppModelVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491936,"/size":32,"@id":"api_ms_win_http_time_l1_1_0_InternetTimeFromSystemTimeA"}

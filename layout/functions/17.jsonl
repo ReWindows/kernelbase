@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456224,"/size":112,"@id":"GetApplicationRecoveryCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100592,"/size":688,"@id":"GetMBNoDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396464,"/size":96,"@id":"LocalOpenUsers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498768,"/size":32,"@id":"PathBuildRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498736,"/size":48,"@id":"PathBuildRootA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25072,"/size":112,"@id":"PcwEnumerateInstances"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644928,"/size":80,"@id":"QuirkIsEnabledForProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475776,"/size":72,"@id":"StmInitialize"}
