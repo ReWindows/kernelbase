@@ -1,5 +1,6 @@
 {"@id":"?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGH@Z","symbol_ids":["?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGH@Z"]}
 {"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z","symbol_ids":["?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"]}
+{"@id":"BasepAllowProduceDirtyPagesOnCsvFs","symbol_ids":["BasepAllowProduceDirtyPagesOnCsvFs"]}
 {"@id":"BasepCopyGetChunkInfo","symbol_ids":["BasepCopyGetChunkInfo"]}
 {"@id":"CopyOffloadUpdateCache","symbol_ids":["CopyOffloadUpdateCache"]}
 {"@id":"CreateLocaleHashNode","symbol_ids":["CreateLocaleHashNode"]}

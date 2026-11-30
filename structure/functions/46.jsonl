@@ -16,4 +16,5 @@
 {"@id":"UrlCanonicalizeW","symbol_ids":["UrlCanonicalizeW"]}
 {"@id":"WerRegisterRuntimeExceptionModule","symbol_ids":["WerRegisterRuntimeExceptionModule"]}
 {"@id":"_FillBuffer","symbol_ids":["_FillBuffer"]}
+{"@id":"__imp_load_FreeAppExecutionAliasInfoWithLicenseRundown","symbol_ids":["__imp_load_FreeAppExecutionAliasInfoWithLicenseRundown"]}
 {"@id":"__imp_load_HasPolicyForegroundProcessingCompletedInternalWorker","symbol_ids":["__imp_load_HasPolicyForegroundProcessingCompletedInternalWorker"]}
