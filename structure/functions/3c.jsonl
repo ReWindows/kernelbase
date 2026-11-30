@@ -1,4 +1,3 @@
-{"@id":"?EvaluateCurrentStateFromRegistry@@YAHIW4reg_FeatureStage@@PECJ@Z","symbol_ids":["?EvaluateCurrentStateFromRegistry@@YAHIW4reg_FeatureStage@@PECJ@Z"]}
 {"@id":"?FindDosPath@@YAPEBGPEBG@Z","symbol_ids":["?FindDosPath@@YAPEBGPEBG@Z","FindDosPath"]}
 {"@id":"?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z","ARI::Internal::GetSystemMetadataPathForPackage"]}
 {"@id":"AcmMatchPluginExecute","symbol_ids":["AcmMatchPluginExecute"]}
