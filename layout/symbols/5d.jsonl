@@ -27,7 +27,7 @@
 {"/rva":1031984,"/size":0,"/vaddr":6443482928,"@id":"??_C@_0BP@BJKDJOOM@WDDMConBeginUpdateDisplayBatch?$AA@"}
 {"/rva":1567928,"/size":0,"/vaddr":6444018872,"@id":"??_C@_0CA@GHCAFOHO@SCardGetReaderDeviceInstanceIdA?$AA@"}
 {"/rva":994784,"/size":0,"/vaddr":6443445728,"@id":"??_C@_0CB@BKLDFIPB@MsaUi_CreateClientContextFromWab@"}
-{"/rva":978720,"/size":0,"/vaddr":6443429664,"@id":"??_C@_0CB@CMMODMPB@RsopLoggingEnabledInternalWorker@"}
+{"/rva":979080,"/size":0,"/vaddr":6443430024,"@id":"??_C@_0CB@CMMODMPB@RsopLoggingEnabledInternalWorker@"}
 {"/rva":950368,"/size":0,"/vaddr":6443401312,"@id":"??_C@_0CE@DBGMBCPF@GetPlatformSpecificDeviceControl@"}
 {"/rva":890200,"/size":0,"/vaddr":6443341144,"@id":"??_C@_0CE@KPGLAPGL@WindowsSubstringWithSpecifiedLen@"}
 {"/rva":1327760,"/size":0,"/vaddr":6443778704,"@id":"??_C@_0CG@NIGBLMOE@MprAdminRoutingDomainConnectionE@"}

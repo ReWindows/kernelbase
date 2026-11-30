@@ -32,7 +32,7 @@
 {"/rva":1560448,"/size":0,"/vaddr":6444011392,"@id":"??_C@_0BK@HGHBFCFL@HttpCloseDependencyHandle?$AA@"}
 {"/rva":1402128,"/size":0,"/vaddr":6443853072,"@id":"??_C@_0BK@JEDIDFAC@VariantToInt16WithDefault?$AA@"}
 {"/rva":1032880,"/size":0,"/vaddr":6443483824,"@id":"??_C@_0BM@HJBGLKGN@CompositorNotifyExitWindows?$AA@"}
-{"/rva":978648,"/size":0,"/vaddr":6443429592,"@id":"??_C@_0BM@PKCNLOCF@RefreshPolicyInternalWorker?$AA@"}
+{"/rva":979008,"/size":0,"/vaddr":6443429952,"@id":"??_C@_0BM@PKCNLOCF@RefreshPolicyInternalWorker?$AA@"}
 {"/rva":1217128,"/size":0,"/vaddr":6443668072,"@id":"??_C@_0BN@GFNLHOGB@DSGetSharingTokenInformation?$AA@"}
 {"/rva":1577128,"/size":0,"/vaddr":6444028072,"@id":"??_C@_0BN@OEGEJHBB@WinStationGetLanAdapterNameA?$AA@"}
 {"/rva":1288160,"/size":0,"/vaddr":6443739104,"@id":"??_C@_0BN@OKFHANCO@CreateUriFromMultiByteString?$AA@"}

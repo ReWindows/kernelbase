@@ -31,7 +31,7 @@
 {"/rva":1067472,"/size":0,"/vaddr":6443518416,"@id":"??_C@_0CB@MBOFCHFK@FileTypeHasPackageManagerHandler@"}
 {"/rva":1132264,"/size":0,"/vaddr":6443583208,"@id":"??_C@_0CF@PPPGNIEI@ext?9ms?9win?9raschapext?9eap?9l1?91?90@"}
 {"/rva":1151808,"/size":0,"/vaddr":6443602752,"@id":"??_C@_0CG@KDIHPMGM@api?9ms?9win?9downlevel?9ole32?9l1?91?9@"}
-{"/rva":978376,"/size":0,"/vaddr":6443429320,"@id":"??_C@_0CJ@DBFHNFDH@GetNextFgPolicyRefreshInfoIntern@"}
+{"/rva":978736,"/size":0,"/vaddr":6443429680,"@id":"??_C@_0CJ@DBFHNFDH@GetNextFgPolicyRefreshInfoIntern@"}
 {"/rva":873680,"/size":0,"/vaddr":6443324624,"@id":"??_C@_0CJ@HMGNPLDK@BiChangeApplicationStateForPsmKe@"}
 {"/rva":930560,"/size":0,"/vaddr":6443381504,"@id":"??_C@_0CL@MIIJAEAC@Global_WindowsStorage_tlsChangeC@"}
 {"/rva":866720,"/size":0,"/vaddr":6443317664,"@id":"??_C@_0L@CGCCJNBJ@CloseState?$AA@"}

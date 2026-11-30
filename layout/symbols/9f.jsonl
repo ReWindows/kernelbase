@@ -32,7 +32,7 @@
 {"/rva":1459800,"/size":0,"/vaddr":6443910744,"@id":"??_C@_0BK@PFGNCDCO@SHGetFolderPathAndSubDirW?$AA@"}
 {"/rva":910480,"/size":0,"/vaddr":6443361424,"@id":"??_C@_0BL@BGNLHAJN@CredReadDomainCredentialsA?$AA@"}
 {"/rva":1595552,"/size":0,"/vaddr":6444046496,"@id":"??_C@_0BL@DBAFPECH@WSAEnumNameSpaceProvidersA?$AA@"}
-{"/rva":979528,"/size":0,"/vaddr":6443430472,"@id":"??_C@_0BL@JBCIEKOM@FreeGPOListInternalAWorker?$AA@"}
+{"/rva":978488,"/size":0,"/vaddr":6443429432,"@id":"??_C@_0BL@JBCIEKOM@FreeGPOListInternalAWorker?$AA@"}
 {"/rva":952456,"/size":0,"/vaddr":6443403400,"@id":"??_C@_0BM@DBDBDBCH@ClusterRegSetValueForceSync?$AA@"}
 {"/rva":1026192,"/size":0,"/vaddr":6443477136,"@id":"??_C@_0BO@LMAMOKDD@GetProfileAndHivePathOverride?$AA@"}
 {"/rva":1600200,"/size":0,"/vaddr":6444051144,"@id":"??_C@_0BO@MHEJMFAL@WTSStartRemoteControlSessionA?$AA@"}

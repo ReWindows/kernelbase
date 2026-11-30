@@ -32,7 +32,7 @@
 {"/rva":1312480,"/size":0,"/vaddr":6443763424,"@id":"??_C@_0CC@DIGPHNCD@MFCreatePartialSeekableByteStrea@"}
 {"/rva":1043144,"/size":0,"/vaddr":6443494088,"@id":"??_C@_0CE@DPPLLBIO@UMgrQuerySessionVirtualAccountTo@"}
 {"/rva":1450216,"/size":0,"/vaddr":6443901160,"@id":"??_C@_0CG@LFCKACPB@SetupQueryInfOriginalFileInforma@"}
-{"/rva":979448,"/size":0,"/vaddr":6443430392,"@id":"??_C@_0CJ@BMNAOEHN@EnterCriticalPolicySectionIntern@"}
+{"/rva":978408,"/size":0,"/vaddr":6443429352,"@id":"??_C@_0CJ@BMNAOEHN@EnterCriticalPolicySectionIntern@"}
 {"/rva":929616,"/size":0,"/vaddr":6443380560,"@id":"??_C@_0CJ@EELCACF@Global_WindowsStorage_Untyped_Mo@"}
 {"/rva":928776,"/size":0,"/vaddr":6443379720,"@id":"??_C@_0CL@GMBMLIIL@CShellItemArrayAsCollection_Crea@"}
 {"/rva":867416,"/size":0,"/vaddr":6443318360,"@id":"??_C@_0CM@MMKCJKPB@OverrideRoamingDataModificationT@"}

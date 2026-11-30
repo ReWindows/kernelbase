@@ -55,7 +55,7 @@
 {"/rva":1276456,"/size":0,"/vaddr":6443727400,"@id":"??_C@_0BP@MLMEHCN@GdipSetPathGradientPresetBlend?$AA@"}
 {"/rva":983424,"/size":0,"/vaddr":6443434368,"@id":"??_C@_0BP@MNDMMAP@DuplicateEncryptionInfoFileExt?$AA@"}
 {"/rva":1490016,"/size":0,"/vaddr":6443940960,"@id":"??_C@_0CA@IKFMHAE@UiaRaiseAsyncContentLoadedEvent?$AA@"}
-{"/rva":979496,"/size":0,"/vaddr":6443430440,"@id":"??_C@_0CA@NHCHKMBB@ForceSyncFgPolicyInternalWorker?$AA@"}
+{"/rva":978456,"/size":0,"/vaddr":6443429400,"@id":"??_C@_0CA@NHCHKMBB@ForceSyncFgPolicyInternalWorker?$AA@"}
 {"/rva":1135848,"/size":0,"/vaddr":6443586792,"@id":"??_C@_0CB@LJJNJKI@ext?9ms?9win?9net?9isoext?9l1?91?90?4dll@"}
 {"/rva":1195248,"/size":0,"/vaddr":6443646192,"@id":"??_C@_0CC@NLBHFGLI@I_CryptNetSetUrlCachePreFetchInf@"}
 {"/rva":1558552,"/size":0,"/vaddr":6444009496,"@id":"??_C@_0CC@OLEOFDKE@InternetGetPerSiteCookieDecision@"}
