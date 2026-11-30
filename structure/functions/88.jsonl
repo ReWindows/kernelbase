@@ -18,7 +18,7 @@
 {"@id":"CryptXmlGetAlgorithmInfo","symbol_ids":["CryptXmlGetAlgorithmInfo"]}
 {"@id":"DestroyPropVariant","symbol_ids":["DestroyPropVariant","MFGetSupportedMimeTypes","MFGetSupportedSchemes"]}
 {"@id":"DevObjGetClassDevs","symbol_ids":["DevObjGetClassDevs"]}
-{"@id":"DisconnectWindowsDialog","symbol_ids":["DisconnectWindowsDialog","IESHRestrictedMessageBox","SHChangeNotifyDeregisterWindow","UiaOnDestroySink"]}
+{"@id":"DisconnectWindowsDialog","symbol_ids":["DisconnectWindowsDialog","EnableTextScalingForWindow","IESHRestrictedMessageBox","SHChangeNotifyDeregisterWindow","UiaOnDestroySink"]}
 {"@id":"DismGetCapabilities","symbol_ids":["DismGetCapabilities"]}
 {"@id":"DnsValidateUtf8Byte","symbol_ids":["DnsValidateUtf8Byte"]}
 {"@id":"DriverPackageEnumFiltersW","symbol_ids":["DriverPackageEnumFiltersW"]}

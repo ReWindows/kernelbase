@@ -21,6 +21,7 @@
 {"@id":"DeviceCredentialFindNext","symbol_ids":["DeviceCredentialFindNext"]}
 {"@id":"DriverPackageEnumPropertiesW","symbol_ids":["DriverPackageEnumPropertiesW"]}
 {"@id":"DwmpCreateSharedThumbnailVisual","symbol_ids":["DwmpCreateSharedThumbnailVisual"]}
+{"@id":"EXPERIMENTAL_WebAuthNPluginAuthenticatorRemoveCredentials","symbol_ids":["EXPERIMENTAL_WebAuthNPluginAuthenticatorRemoveCredentials"]}
 {"@id":"EdpUtilGetEnterpriseContextForView","symbol_ids":["EdpUtilGetEnterpriseContextForView"]}
 {"@id":"FWIndicatePortInUse","symbol_ids":["FWIndicatePortInUse"]}
 {"@id":"FwIOWritePortUseIndications","symbol_ids":["FwIOWritePortUseIndications"]}
@@ -60,7 +61,7 @@
 {"@id":"ToplGraphMakeRing","symbol_ids":["ToplGraphMakeRing"]}
 {"@id":"UiaProviderForNonClient","symbol_ids":["UiaProviderForNonClient"]}
 {"@id":"ValStateRelease","symbol_ids":["ValStateRelease"]}
-{"@id":"WebAuthNFreePlatformCredentialList","symbol_ids":["WebAuthNFreePlatformCredentialList"]}
+{"@id":"WebAuthNFreePlatformCredentialList","symbol_ids":["WebAuthNFreePlatformCredentialList","WebAuthNPluginFreeGetCredentialsResponse"]}
 {"@id":"WinStationGetUserCredentials","symbol_ids":["WinStationGetUserCredentials"]}
 {"@id":"WlanDeleteProfile","symbol_ids":["WlanDeleteProfile","WwanDeleteProfile"]}
 {"@id":"WwanGetProfileIndex","symbol_ids":["WwanGetProfileIndex"]}

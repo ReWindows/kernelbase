@@ -51,7 +51,6 @@
 {"@id":"VersionValue","symbol_ids":["VersionValue"]}
 {"@id":"WaitForDebugEventEx","symbol_ids":["WaitForDebugEventEx"]}
 {"@id":"WcAttachFilterEx","symbol_ids":["WcAttachFilterEx"]}
-{"@id":"WebAuthNPluginUpdateAuthenticatorDetails","symbol_ids":["WebAuthNPluginUpdateAuthenticatorDetails"]}
 {"@id":"WerpLaunchAeDebug","symbol_ids":["WerpLaunchAeDebug"]}
 {"@id":"WsCreateServiceHost","symbol_ids":["WsCreateServiceHost"]}
 {"@id":"__imp_load_GetTimeFormatAWorker","symbol_ids":["__imp_load_GetTimeFormatAWorker"]}

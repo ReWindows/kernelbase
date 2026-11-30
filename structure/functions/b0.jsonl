@@ -63,7 +63,6 @@
 {"@id":"VariantToInt64ArrayAlloc","symbol_ids":["VariantToInt64ArrayAlloc"]}
 {"@id":"WIMMountImage","symbol_ids":["WIMMountImage"]}
 {"@id":"WMCreateWriter","symbol_ids":["WMCreateWriter"]}
-{"@id":"WebAuthNIsUserVerifyingNativePlatformAuthenticatorAvailable","symbol_ids":["WebAuthNIsUserVerifyingNativePlatformAuthenticatorAvailable","WebAuthNIsUserVerifyingPlatformAuthenticatorAvailable","WebAuthNSyncIsSaveLocalDeviceEnabled","WebAuthNSyncIsSyncEnabled"]}
 {"@id":"WinHttpGetProxyForUrlEx2","symbol_ids":["WinHttpGetProxyForUrlEx2"]}
 {"@id":"WinStationEnumerate_IndexedA","symbol_ids":["WinStationEnumerate_IndexedA"]}
 {"@id":"WsAcceptChannel","symbol_ids":["WsAcceptChannel"]}

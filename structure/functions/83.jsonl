@@ -22,6 +22,7 @@
 {"@id":"DnsRecordListFree","symbol_ids":["DnsRecordListFree"]}
 {"@id":"DnsWriteQuestionToBuffer_W","symbol_ids":["DnsWriteQuestionToBuffer_W"]}
 {"@id":"DriverStoreEnumNodesW","symbol_ids":["DriverStoreEnumNodesW"]}
+{"@id":"EXPERIMENTAL_WebAuthNPluginFreeAddCredentialsResponse","symbol_ids":["EXPERIMENTAL_WebAuthNPluginFreeAddCredentialsResponse"]}
 {"@id":"EfsDllOefsAcquireExclusiveOperation","symbol_ids":["EfsDllOefsAcquireExclusiveOperation"]}
 {"@id":"FaxGetPersonalCoverPagesOption","symbol_ids":["FaxGetPersonalCoverPagesOption"]}
 {"@id":"FwGetHyperVVMCreatorIdsFromRegistry","symbol_ids":["FwGetHyperVVMCreatorIdsFromRegistry"]}

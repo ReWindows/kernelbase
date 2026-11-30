@@ -24,6 +24,7 @@
 {"@id":"Dns_SkipToRecord","symbol_ids":["Dns_SkipToRecord"]}
 {"@id":"DsQuoteRdnValueA","symbol_ids":["DsQuoteRdnValueA","DsUnquoteRdnValueA"]}
 {"@id":"DwmpDxGetWindowSharedSurface","symbol_ids":["DwmpDxGetWindowSharedSurface"]}
+{"@id":"EXPERIMENTAL_WebAuthNPluginAuthenticatorRemoveAllCredentials","symbol_ids":["EXPERIMENTAL_WebAuthNPluginAuthenticatorRemoveAllCredentials"]}
 {"@id":"EapHostPeerConfigXml2Blob","symbol_ids":["EapHostPeerConfigXml2Blob"]}
 {"@id":"FWRuleDuplicateStatusByRuleID","symbol_ids":["FWRuleDuplicateStatusByRuleID"]}
 {"@id":"FaxSetReceiptsConfigurationA","symbol_ids":["FaxSetReceiptsConfigurationA"]}

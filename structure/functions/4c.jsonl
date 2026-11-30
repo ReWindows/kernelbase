@@ -57,7 +57,6 @@
 {"@id":"Tbsi_Get_TCG_Log","symbol_ids":["Tbsi_Get_TCG_Log"]}
 {"@id":"UriFromHostAndScheme","symbol_ids":["UriFromHostAndScheme"]}
 {"@id":"VariantChangeType","symbol_ids":["VariantChangeType"]}
-{"@id":"WebAuthNPluginAuthenticatorRemoveCredentials","symbol_ids":["WebAuthNPluginAuthenticatorRemoveCredentials"]}
 {"@id":"WinHttpConnectionSetPolicyEntries","symbol_ids":["WinHttpConnectionSetPolicyEntries"]}
 {"@id":"WlanParseProfileXmlBasicSettings","symbol_ids":["WlanParseProfileXmlBasicSettings"]}
 {"@id":"WsGetHeapProperty","symbol_ids":["WsGetHeapProperty"]}

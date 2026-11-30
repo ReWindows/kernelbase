@@ -48,7 +48,6 @@
 {"@id":"VirtualFreeEx","symbol_ids":["VirtualFreeEx"]}
 {"@id":"WFPRIODequeueCompletion","symbol_ids":["WFPRIODequeueCompletion"]}
 {"@id":"WdiGetQueuedResolutionName","symbol_ids":["WdiGetQueuedResolutionName","WdiGetScenarioSourceName","WdiGetScenarioTypeName"]}
-{"@id":"WebAuthNPluginPerformUv","symbol_ids":["WebAuthNPluginPerformUv"]}
 {"@id":"WsEndWriterCanonicalization","symbol_ids":["WsEndWriterCanonicalization","WsWriteEndAttribute","WsWriteEndCData","WsWriteEndElement","WsWriteEndStartElement","WsWriteStartCData"]}
 {"@id":"WsFillBody","symbol_ids":["WsFillBody","WsFlushBody"]}
 {"@id":"WsFillReader","symbol_ids":["WsFillReader"]}

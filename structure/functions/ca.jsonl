@@ -50,6 +50,6 @@
 {"@id":"SampWriteEventLog","symbol_ids":["SampWriteEventLog"]}
 {"@id":"VariantToPropVariant","symbol_ids":["VariantToPropVariant"]}
 {"@id":"VariantToUInt16","symbol_ids":["VariantToUInt16"]}
-{"@id":"WebAuthNPluginRemoveAuthenticator","symbol_ids":["WebAuthNPluginRemoveAuthenticator"]}
 {"@id":"WebSocketEndClientHandshake","symbol_ids":["WebSocketEndClientHandshake"]}
 {"@id":"WilFailureWatcherResume","symbol_ids":["WilFailureWatcherResume"]}
+{"@id":"__FC_Subscribe","symbol_ids":["__FC_Subscribe"]}

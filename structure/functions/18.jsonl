@@ -18,6 +18,7 @@
 {"@id":"DsQuoteRdnValueW","symbol_ids":["DsQuoteRdnValueW","DsUnquoteRdnValueW"]}
 {"@id":"DurationBetweenFT","symbol_ids":["DurationBetweenFT"]}
 {"@id":"DwmQueryThumbnailSourceSize","symbol_ids":["DwmQueryThumbnailSourceSize"]}
+{"@id":"EXPERIMENTAL_WebAuthNPluginFreeUpdateAuthenticatorDetailsResponse","symbol_ids":["EXPERIMENTAL_WebAuthNPluginFreeUpdateAuthenticatorDetailsResponse"]}
 {"@id":"FaxGetRecipientInfoA","symbol_ids":["FaxGetRecipientInfoA","FaxGetSenderInfoA"]}
 {"@id":"FaxSetArchiveConfigurationA","symbol_ids":["FaxSetArchiveConfigurationA"]}
 {"@id":"FindExt","symbol_ids":["FindExt","LookupDeviceDisplayFromPnPXCategory","pSetupGetFileTitle"]}

@@ -15,6 +15,7 @@
 {"@id":"CopySid#1","symbol_ids":["CopySid"]}
 {"@id":"DPA_Sort","symbol_ids":["DPA_Sort"]}
 {"@id":"DismAddDriver","symbol_ids":["DismAddDriver","DismApplyUnattend"]}
+{"@id":"EXPERIMENTAL_WebAuthNDecodeGetAssertionRequest","symbol_ids":["EXPERIMENTAL_WebAuthNDecodeGetAssertionRequest"]}
 {"@id":"EnterCriticalPolicySectionEx","symbol_ids":["EnterCriticalPolicySectionEx"]}
 {"@id":"EnumServicesStatusExW","symbol_ids":["EnumServicesStatusExW"]}
 {"@id":"EnumTableRemoveKey","symbol_ids":["EnumTableRemoveKey"]}

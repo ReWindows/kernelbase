@@ -16,6 +16,7 @@
 {"@id":"DeviceCredentialInitializeProvisioning","symbol_ids":["DeviceCredentialInitializeProvisioning"]}
 {"@id":"DialogBoxIndirectParamW","symbol_ids":["DialogBoxIndirectParamW"]}
 {"@id":"DsUninitialize","symbol_ids":["DsUninitialize"]}
+{"@id":"EXPERIMENTAL_WebAuthNEncodeGetAssertionResponse","symbol_ids":["EXPERIMENTAL_WebAuthNEncodeGetAssertionResponse"]}
 {"@id":"EdpCredentialDelete","symbol_ids":["EdpCredentialDelete"]}
 {"@id":"FreeClaimDefinitions","symbol_ids":["FreeClaimDefinitions"]}
 {"@id":"FwDeleteDynamicKeywordAddressInRegistry","symbol_ids":["FwDeleteDynamicKeywordAddressInRegistry"]}

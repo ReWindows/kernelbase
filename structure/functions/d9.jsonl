@@ -15,6 +15,7 @@
 {"@id":"DnsConnectionGetProxyList","symbol_ids":["DnsConnectionGetProxyList"]}
 {"@id":"Dns_ParsePacketRecord","symbol_ids":["Dns_ParsePacketRecord","Dns_ReadRecordStructureFromPacket"]}
 {"@id":"DrawThemeIcon","symbol_ids":["DrawThemeIcon"]}
+{"@id":"EXPERIMENTAL_WebAuthNPluginRemoveAuthenticator","symbol_ids":["EXPERIMENTAL_WebAuthNPluginRemoveAuthenticator"]}
 {"@id":"EncryptedFileKeyInfo","symbol_ids":["EncryptedFileKeyInfo"]}
 {"@id":"FmsToggleOnDesignAxis","symbol_ids":["FmsToggleOnDesignAxis"]}
 {"@id":"FwpmFilterDeleteById0","symbol_ids":["FwpmFilterDeleteById0","NduRegisterVpnInnerInterface"]}
@@ -52,7 +53,6 @@
 {"@id":"UnhookWindowsHookEx","symbol_ids":["UnhookWindowsHookEx"]}
 {"@id":"ValidateLocaleFile","symbol_ids":["ValidateLocaleFile"]}
 {"@id":"VarBoolFromR4","symbol_ids":["VarBoolFromR4","VarI2FromR4"]}
-{"@id":"WebAuthNDecodeMakeCredentialRequest","symbol_ids":["WebAuthNDecodeMakeCredentialRequest"]}
 {"@id":"WerUnregisterCustomMetadata","symbol_ids":["WerUnregisterCustomMetadata"]}
 {"@id":"WlanEnumAllInterfaces","symbol_ids":["WlanEnumAllInterfaces"]}
 {"@id":"Wow64NtCreateKey","symbol_ids":["Wow64NtCreateKey"]}

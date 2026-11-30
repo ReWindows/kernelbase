@@ -31,6 +31,7 @@
 {"@id":"GetGadgetFlags","symbol_ids":["GetGadgetFlags","GetGadgetStyle"]}
 {"@id":"GetThemeAnimationProperty","symbol_ids":["GetThemeAnimationProperty"]}
 {"@id":"HNetCfgStartSharingEx","symbol_ids":["HNetCfgStartSharingEx"]}
+{"@id":"IIDFromString","symbol_ids":["IIDFromString"]}
 {"@id":"IStream_ReadStr","symbol_ids":["IStream_ReadStr"]}
 {"@id":"I_CryptFindLruEntryData","symbol_ids":["I_CryptFindLruEntryData"]}
 {"@id":"InitiateShutdownW","symbol_ids":["InitiateShutdownW"]}
