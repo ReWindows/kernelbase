@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":392240,"/size":184,"@id":"?GetAppUserModelId@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":884348,"/size":132,"@id":"?ReportFailure_NtStatusMsg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":919472,"/size":96,"@id":"AddAccessDeniedObjectAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":983536,"/size":29,"@id":"CoInternetCanonicalizeIUri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":884068,"/size":132,"@id":"?ReportFailure_NtStatusMsg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":919200,"/size":96,"@id":"AddAccessDeniedObjectAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":983264,"/size":29,"@id":"CoInternetCanonicalizeIUri"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466128,"/size":96,"@id":"GetFileVersionInfoSizeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507152,"/size":78,"@id":"IsResourceManagerQueueIsResourceReferencePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410016,"/size":28,"@id":"IsWow64Process2"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":59216,"/size":120,"@id":"StrStrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451344,"/size":48,"@id":"UrlCombineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220448,"/size":64,"@id":"VirtualUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":984672,"/size":20,"@id":"WdiDiagnose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522862,"/size":22,"@id":"WerpUnregisterDumpCollection$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":984400,"/size":20,"@id":"WdiDiagnose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522606,"/size":22,"@id":"WerpUnregisterDumpCollection$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505894,"/size":14,"@id":"__imp_load_BasepGetComputerNameFromNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468268,"/size":28,"@id":"malloc"}

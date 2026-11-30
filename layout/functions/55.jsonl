@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":48848,"/size":146,"@id":"?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171436,"/size":436,"@id":"?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859508,"/size":172,"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837388,"/size":52,"@id":"?GetNode@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAPEBU_DEPENDENCY_GRAPH_NODE@23@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":912380,"/size":48,"@id":"?WerpStringOnlyContainsChars@@YAHPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859252,"/size":172,"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837132,"/size":52,"@id":"?GetNode@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAPEBU_DEPENDENCY_GRAPH_NODE@23@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":912108,"/size":48,"@id":"?WerpStringOnlyContainsChars@@YAHPEBG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483584,"/size":48,"@id":"CloseStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416544,"/size":192,"@id":"ConnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":977104,"/size":44,"@id":"LookupAccountSidA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799120,"/size":304,"@id":"RegRestoreKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528048,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":976832,"/size":44,"@id":"LookupAccountSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798864,"/size":304,"@id":"RegRestoreKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527792,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511711,"/size":133,"@id":"__imp_load_BasepReleaseAppXContext"}

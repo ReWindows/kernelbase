@@ -92,9 +92,6 @@ pub struct Common_AutoPtr_class_Common__StringBuffer__void____cdecl_Common__Auto
 pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__AutoPtrDeallocate_struct__SID______struct__SID { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Common_AutoPtr_struct__WIN32_FIND_DATAW__void____cdecl_Common__AutoPtrDeallocate_struct__WIN32_FIND_DATAW______struct__WIN32_FIND_DATAW { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Common_Base32Encoding { _opaque: [u8; 0] }
 
 #[repr(C)]

@@ -1,17 +1,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":58096,"/size":283,"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55684,"/size":32,"@id":"?CountSlashes@@YAKPEAPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158188,"/size":24,"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522930,"/size":30,"@id":"CtrlRoutine$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":936160,"/size":96,"@id":"EnterSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522674,"/size":30,"@id":"CtrlRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":935888,"/size":96,"@id":"EnterSynchronizationBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61296,"/size":1204,"@id":"FindStringOrdinal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841888,"/size":1632,"@id":"GetExtensionApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841632,"/size":1632,"@id":"GetExtensionApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62500,"/size":124,"@id":"GetHashNodeIfNamedLocaleExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807296,"/size":160,"@id":"GetRoamingLastObservedChangeTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807040,"/size":160,"@id":"GetRoamingLastObservedChangeTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395648,"/size":592,"@id":"GetTempPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469712,"/size":32,"@id":"HeapLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378672,"/size":64,"@id":"ResetWriteWatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":975604,"/size":48,"@id":"StringStartsWith"}
+{"/cfg_edges":[],"/instructions":[],"/rva":975332,"/size":48,"@id":"StringStartsWith"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109752,"/size":264,"@id":"_ParseSourceString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":885344,"/size":4,"@id":"_TlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":885064,"/size":4,"@id":"_TlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506899,"/size":12,"@id":"__imp_load_QueryActCtxWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863456,"/size":110,"@id":"`anonymous namespace'::Remover::DeleteDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863200,"/size":110,"@id":"`anonymous namespace'::Remover::DeleteDirectory"}

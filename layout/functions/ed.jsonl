@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16564,"/size":48,"@id":"?Reset@ShStrA@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":976120,"/size":260,"@id":"BaseRegQueryMultipleClassKeyValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":975848,"/size":260,"@id":"BaseRegQueryMultipleClassKeyValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448072,"/size":1416,"@id":"BasepCopyAlternateDataStreams"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415712,"/size":48,"@id":"InitializeSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":946464,"/size":32,"@id":"QueryInterruptTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526187,"/size":29,"@id":"SetConsoleInputExeNameW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":946192,"/size":32,"@id":"QueryInterruptTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525931,"/size":29,"@id":"SetConsoleInputExeNameW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433920,"/size":80,"@id":"SetCurrentDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760616,"/size":240,"@id":"StringCchCatNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":936848,"/size":88,"@id":"WaitOnAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760360,"/size":240,"@id":"StringCchCatNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936576,"/size":88,"@id":"WaitOnAddress"}
