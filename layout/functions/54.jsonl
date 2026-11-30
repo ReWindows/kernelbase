@@ -11,18 +11,18 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":117552,"/size":1648,"@id":"BaseRegQueryInfoKeyOldInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":948112,"/size":416,"@id":"CharLowerBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1128992,"/size":160,"@id":"CheckIfStateChangeNotificationExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1642000,"/size":15,"@id":"DRMIsWindowProtected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641968,"/size":15,"@id":"DRMIsWindowProtected"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1207572,"/size":104,"@id":"DeleteCurrentUserRegValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1660432,"/size":35,"@id":"FindResourceExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1660400,"/size":35,"@id":"FindResourceExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1431776,"/size":16,"@id":"GetConsoleCommandHistoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1374160,"/size":128,"@id":"GetProcessesUsingPackageDependency"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1234240,"/size":205,"@id":"IsProcessPrngGuidPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1270144,"/size":64,"@id":"IsValidLanguageGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1207676,"/size":136,"@id":"NlsSetUserLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1647424,"/size":20,"@id":"VarDiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1647392,"/size":20,"@id":"VarDiv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1235984,"/size":736,"@id":"VerFindFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":758448,"/size":208,"@id":"VirtualFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1199008,"/size":67,"@id":"WerpPathTail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1065728,"/size":208,"@id":"WriteFileGather"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1672147,"/size":24,"@id":"lstrcpynA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1672115,"/size":24,"@id":"lstrcpynA$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1328076,"/size":55,"@id":"wil::details::lambda_call<<lambda_0b89d972cdc021a9e9c3f69c46f7cdee> >::~lambda_call<<lambda_0b89d972cdc021a9e9c3f69c46f7cdee> >"}

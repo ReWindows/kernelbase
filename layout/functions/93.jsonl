@@ -10,17 +10,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1034344,"/size":376,"@id":"BasepInitializeNtCopyChunkContexts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244064,"/size":2096,"@id":"BasepLoadLibraryAsDataFileInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1135920,"/size":128,"@id":"CreateEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1620428,"/size":48,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1620396,"/size":48,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1144784,"/size":140,"@id":"GetCurrentPackageContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595328,"/size":104,"@id":"GetSortHashValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":778092,"/size":200,"@id":"IsValidCurrencyFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1646240,"/size":11,"@id":"LsCreateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1646208,"/size":11,"@id":"LsCreateContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282704,"/size":1792,"@id":"PathCchCombineEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":758768,"/size":96,"@id":"QueryUnbiasedInterruptTimePrecise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1571008,"/size":352,"@id":"ReclaimVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1140720,"/size":212,"@id":"RtlStringCchCatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":917696,"/size":112,"@id":"SHCoCreateInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1611376,"/size":304,"@id":"SetupComm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1611344,"/size":304,"@id":"SetupComm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1072304,"/size":168,"@id":"SubscribeStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1073432,"/size":184,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1375604,"/size":73,"@id":"wil::details::ScopeExitFn<<lambda_2d2d99d07462886260c774614ead2742> >::~ScopeExitFn<<lambda_2d2d99d07462886260c774614ead2742> >"}

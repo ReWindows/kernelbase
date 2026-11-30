@@ -6,17 +6,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":729232,"/size":128,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1054032,"/size":48,"@id":"ConvertDefaultLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1050832,"/size":112,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1646976,"/size":7,"@id":"DsaDisableUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1646944,"/size":7,"@id":"DsaDisableUpdates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1109616,"/size":368,"@id":"EnumPageFilesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920292,"/size":204,"@id":"GetClientTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499792,"/size":336,"@id":"GetDateFormatEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1627808,"/size":464,"@id":"GetDiskSpaceInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1627776,"/size":464,"@id":"GetDiskSpaceInformationW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":753296,"/size":76,"@id":"GetUserDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1230020,"/size":205,"@id":"IsCreateDesktopAppXActivationInfoPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211360,"/size":368,"@id":"LoadStringBaseExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1671548,"/size":32,"@id":"LocalSize$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645024,"/size":16,"@id":"NetpManageMachineSecret2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1671516,"/size":32,"@id":"LocalSize$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644992,"/size":16,"@id":"NetpManageMachineSecret2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1035888,"/size":64,"@id":"TlsAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1119456,"/size":1472,"@id":"UnhandledExceptionFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1646848,"/size":7,"@id":"showInAddressBookArrayV1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1646816,"/size":7,"@id":"showInAddressBookArrayV1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1413024,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_e1a3e8daa6d6ed307549aecd7b7d7ee8> >::NotifyFailure"}

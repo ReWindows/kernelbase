@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1125136,"/size":832,"@id":"?_PrivCreateRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1187108,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_EnsureProcessPackageGraphApisPickCorrectInboxPackageAndRegisterIfNeeded@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1398416,"/size":136,"@id":"AppXLookupMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632844,"/size":80,"@id":"BaseSetNetbiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632812,"/size":80,"@id":"BaseSetNetbiosName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844880,"/size":9156,"@id":"BasepCopyFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":870016,"/size":852,"@id":"BasepNotifyTrackingService"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480440,"/size":312,"@id":"EnumFindResource"}
@@ -19,5 +19,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":696288,"/size":516,"@id":"PerfpCreateQueryItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429280,"/size":288,"@id":"StrStrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1253824,"/size":176,"@id":"UrlHashW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1671841,"/size":34,"@id":"__dllonexit3$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1671809,"/size":34,"@id":"__dllonexit3$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1412912,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_349542e4110294cf23c7cfc0dc2826fb> >::NotifyFailure"}

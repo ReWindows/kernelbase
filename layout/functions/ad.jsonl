@@ -15,11 +15,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":768384,"/size":128,"@id":"GetConsoleSelectionInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1243936,"/size":64,"@id":"IsCharBlankW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1206208,"/size":124,"@id":"McTemplateU0jq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1644928,"/size":16,"@id":"NetpHandleJoinedStateInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644896,"/size":16,"@id":"NetpHandleJoinedStateInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625560,"/size":100,"@id":"RtlSetClientDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492056,"/size":120,"@id":"RtlStringCbCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430192,"/size":1392,"@id":"StrChrIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1651328,"/size":33,"@id":"StrToInt64ExW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1651296,"/size":33,"@id":"StrToInt64ExW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168080,"/size":124,"@id":"StringCbPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":837728,"/size":600,"@id":"TestReport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":809008,"/size":176,"@id":"UnmapViewOfFileEx"}

@@ -15,11 +15,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1096992,"/size":76,"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545968,"/size":160,"@id":"CreateMutexA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1012616,"/size":48,"@id":"EdpGetEdpEnforcementLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1667192,"/size":157,"@id":"FindFirstStreamW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1667160,"/size":157,"@id":"FindFirstStreamW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1002112,"/size":208,"@id":"GetStateRootFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1104464,"/size":128,"@id":"PathRenameExtensionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702692,"/size":348,"@id":"PerfpAddMultiCountersBlockToStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1297696,"/size":400,"@id":"RemapPredefinedHandleInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1625344,"/size":144,"@id":"SetComputerNameExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1657424,"/size":560,"@id":"SwitchToFiberContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1625312,"/size":144,"@id":"SetComputerNameExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1657392,"/size":560,"@id":"SwitchToFiberContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1196548,"/size":243,"@id":"TelpEvaluateWithoutLicenseCheck"}

@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1194740,"/size":216,"@id":"?FindLatestTestInStorage@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAA_NIAEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60244,"/size":316,"@id":"?GetByToken@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXAEA_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632472,"/size":80,"@id":"?LogDeleteSettingInAtomStop@Logging@@SAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1638272,"/size":7,"@id":"?LsaOfflineCreateSecret@@YAJPEAXPEAU_UNICODE_STRING@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1638240,"/size":7,"@id":"?LsaOfflineCreateSecret@@YAJPEAXPEAU_UNICODE_STRING@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1005744,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1558928,"/size":80,"@id":"?reset@?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@QEAAXPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1288896,"/size":296,"@id":"AreShortNamesEnabled"}
@@ -15,10 +15,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1156464,"/size":532,"@id":"GetPerformanceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1135392,"/size":16,"@id":"IncrementPackageStatusVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1426300,"/size":484,"@id":"KSetIsUnlockSettingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648048,"/size":26,"@id":"PSLookupPropertyHandlerCLSIDAndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648016,"/size":26,"@id":"PSLookupPropertyHandlerCLSIDAndPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":904496,"/size":240,"@id":"PathRemoveBlanksW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713536,"/size":96,"@id":"PcwCreateNotifier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1127664,"/size":240,"@id":"SetXStateFeaturesMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1654576,"/size":16,"@id":"WerUIPromptUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1654544,"/size":16,"@id":"WerUIPromptUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1231736,"/size":18,"@id":"__imp_load_BasepAppXExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1229808,"/size":25,"@id":"ext_ms_win_windowing_external_l1_1_0_GetWindowFromWindowId"}

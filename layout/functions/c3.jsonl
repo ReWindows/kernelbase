@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1446720,"/size":1672,"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAL@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1485384,"/size":260,"@id":"??$ReportTestResult@$02$0EAAAAAAAAAAK@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1640048,"/size":16,"@id":"CCategoryProvider_CreateWithParams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1640016,"/size":16,"@id":"CCategoryProvider_CreateWithParams"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1200796,"/size":120,"@id":"ConvertDecimalToWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1630992,"/size":604,"@id":"CsrpLocalSetupForSecureProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1630960,"/size":604,"@id":"CsrpLocalSetupForSecureProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1569312,"/size":144,"@id":"EnumResourceNamesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1078880,"/size":144,"@id":"GetSystemWindowsDirectoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1168320,"/size":532,"@id":"GetTempPath2W"}

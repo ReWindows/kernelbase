@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":764516,"/size":156,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_EnsureCorrectInboxAppVersionIsRegistered@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1423728,"/size":128,"@id":"?SetCategory@ExtendedPackagedAppContext@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1078096,"/size":68,"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650768,"/size":26,"@id":"AssocGetPerceivedType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1660567,"/size":32,"@id":"BaseDllMapResourceIdW$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650736,"/size":26,"@id":"AssocGetPerceivedType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1660535,"/size":32,"@id":"BaseDllMapResourceIdW$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805144,"/size":216,"@id":"BasepUnicodeToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175984,"/size":144,"@id":"CharLowerBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308960,"/size":3304,"@id":"CompareStringW"}
@@ -25,8 +25,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":553984,"/size":208,"@id":"OpenEventA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":935984,"/size":80,"@id":"PssWalkMarkerSeek"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112336,"/size":800,"@id":"RegSetValueExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1644320,"/size":50,"@id":"SymGetModuleInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1657139,"/size":12,"@id":"__chkstk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644288,"/size":50,"@id":"SymGetModuleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1657107,"/size":12,"@id":"__chkstk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1221713,"/size":18,"@id":"__imp_load_GetDateFormatAWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1222360,"/size":20,"@id":"__imp_load_QuirkIsEnabledForPackage4Worker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528320,"/size":160,"@id":"wil_details_RecordFeatureUsageReportingUm"}

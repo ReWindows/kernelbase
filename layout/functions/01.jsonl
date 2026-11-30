@@ -9,13 +9,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1210112,"/size":196,"@id":"BasepBaseCopyStreamStartActivity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549248,"/size":2240,"@id":"BasepGetNamedObjectDirectoryForToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1105424,"/size":224,"@id":"BasepIoCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648976,"/size":16,"@id":"CStdStubBuffer_QueryInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1607076,"/size":156,"@id":"CloseAllProcessHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648944,"/size":16,"@id":"CStdStubBuffer_QueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1607044,"/size":156,"@id":"CloseAllProcessHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1206192,"/size":10,"@id":"GetCustomAccentLoadStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799216,"/size":368,"@id":"GetFileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1065200,"/size":16,"@id":"GetVersion_Win8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1223164,"/size":84,"@id":"IsAreThereVisibleLogoffScriptsInternalWorkerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1660608,"/size":32,"@id":"LoadResource$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1660576,"/size":32,"@id":"LoadResource$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1288496,"/size":320,"@id":"MinSortGetSortKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1049328,"/size":132,"@id":"OpenPackageInfoByFullNameForMachine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435632,"/size":1728,"@id":"RegSetKeySecurity"}
@@ -24,4 +24,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1223554,"/size":18,"@id":"__imp_load_GetPreviousFgPolicyRefreshInfoInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1225731,"/size":139,"@id":"__imp_load_SRCacheContext_Open"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1330496,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0589e553dbdbe3854d0b1de734ee5d2e> >::NotifyFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1653120,"/size":15,"@id":"wsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653088,"/size":15,"@id":"wsprintfA"}

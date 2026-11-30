@@ -18,9 +18,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":917308,"/size":388,"@id":"IsTIFileDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":981760,"/size":152,"@id":"OpenPrivateNamespaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426304,"/size":92,"@id":"PathAppendA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1612432,"/size":80,"@id":"QueryAuxiliaryCounterFrequency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1612400,"/size":80,"@id":"QueryAuxiliaryCounterFrequency"}
 {"/cfg_edges":[],"/instructions":[],"/rva":924368,"/size":112,"@id":"RegDeleteKeyValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650336,"/size":25,"@id":"SHBindToFolderIDListParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650304,"/size":25,"@id":"SHBindToFolderIDListParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1426144,"/size":80,"@id":"SetIsDeveloperModeEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1243856,"/size":80,"@id":"StrSpnW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1028784,"/size":36,"@id":"WTSIsServerContainer"}
@@ -28,4 +28,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1228944,"/size":32,"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1229168,"/size":32,"@id":"ext_ms_mf_pal_l2_1_0_MFSVRGetDefaultSwapchainLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1229744,"/size":32,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1643440,"/size":16,"@id":"ucal_setDefaultTimeZone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1643408,"/size":16,"@id":"ucal_setDefaultTimeZone"}
