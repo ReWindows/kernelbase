@@ -20,6 +20,7 @@
 {"@id":"GetAggregateCache","symbol_ids":["GetAggregateCache"]}
 {"@id":"GetApplicationLanguages","symbol_ids":["GetApplicationLanguages","GetApplicationManifestLanguages","GetUserLanguageInputMethods"]}
 {"@id":"GetHashInterface","symbol_ids":["GetHashInterface"]}
+{"@id":"GetRecoveryStatusEnum","symbol_ids":["GetRecoveryStatusEnum"]}
 {"@id":"GetSystemAppDataKey","symbol_ids":["GetSystemAppDataKey"]}
 {"@id":"GetTopFolders","symbol_ids":["GetTopFolders"]}
 {"@id":"GetUniDirectionalAdapterInfo","symbol_ids":["GetUniDirectionalAdapterInfo"]}

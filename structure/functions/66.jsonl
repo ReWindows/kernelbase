@@ -47,6 +47,7 @@
 {"@id":"PropVariantToDouble","symbol_ids":["PropVariantToDouble"]}
 {"@id":"RegKrnInitialize","symbol_ids":["RegKrnInitialize"]}
 {"@id":"SHCreateShellItemArrayFromIDLists","symbol_ids":["SHCreateShellItemArrayFromIDLists"]}
+{"@id":"SetRecoveryStateAndErrorCode","symbol_ids":["SetRecoveryStateAndErrorCode"]}
 {"@id":"SetRectRgn","symbol_ids":["SetRectRgn"]}
 {"@id":"SetTokenInformation#1","symbol_ids":["SetTokenInformation"]}
 {"@id":"SetXStateFeaturesMask","symbol_ids":["SetXStateFeaturesMask"]}

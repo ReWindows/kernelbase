@@ -49,6 +49,7 @@
 {"@id":"SHGetNavigateTarget","symbol_ids":["SHGetNavigateTarget"]}
 {"@id":"STGMEDIUM_UserSize","symbol_ids":["STGMEDIUM_UserSize"]}
 {"@id":"SamEnumerateUsersInDomain","symbol_ids":["SamEnumerateUsersInDomain","SamOfflineEnumerateUsersInDomain2"]}
+{"@id":"SetEnrollState","symbol_ids":["SetEnrollState"]}
 {"@id":"SetUrlCacheEntryGroupW","symbol_ids":["SetUrlCacheEntryGroupW"]}
 {"@id":"SpInfUnlockInf","symbol_ids":["SpInfUnlockInf"]}
 {"@id":"SysAllocStringByteLen","symbol_ids":["SysAllocStringByteLen"]}

@@ -39,6 +39,7 @@
 {"@id":"RtlStringCchPrintfW","symbol_ids":["RtlStringCchPrintfW"]}
 {"@id":"SetNetworkCategory","symbol_ids":["SetNetworkCategory"]}
 {"@id":"SetProtocolProperty","symbol_ids":["SetProtocolProperty"]}
+{"@id":"SetRecoveryRetryCount","symbol_ids":["SetRecoveryRetryCount"]}
 {"@id":"ShellMessageBoxW#1","symbol_ids":["ShellMessageBoxW"]}
 {"@id":"SignerFreeSignerContext","symbol_ids":["SignerFreeSignerContext"]}
 {"@id":"SortGetHandle","symbol_ids":["SortGetHandle"]}

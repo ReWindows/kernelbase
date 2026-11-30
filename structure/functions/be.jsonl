@@ -23,6 +23,7 @@
 {"@id":"DeviceCredentialFindFirst","symbol_ids":["DeviceCredentialFindFirst"]}
 {"@id":"FWFreeConnectionSecurityRule","symbol_ids":["FWFreeConnectionSecurityRule","FwCSRuleFree"]}
 {"@id":"GdipCreateFontFromLogfontW","symbol_ids":["GdipCreateFontFromLogfontW"]}
+{"@id":"GetEnrollmentAuthPolicy","symbol_ids":["GetEnrollmentAuthPolicy"]}
 {"@id":"GetMediaComponentPackageInfo","symbol_ids":["GetMediaComponentPackageInfo"]}
 {"@id":"GetMenuItemInfoA","symbol_ids":["GetMenuItemInfoA"]}
 {"@id":"GetRoleTextW","symbol_ids":["GetRoleTextW"]}
