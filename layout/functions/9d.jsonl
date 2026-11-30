@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209128,"/size":244,"@id":"?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJ_KPEBG1PEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170936,"/size":88,"@id":"?OpenIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139712,"/size":252,"@id":"BaseRegGetUserPrefixLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280112,"/size":284,"@id":"CopyFile2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800368,"/size":224,"@id":"GetCommMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748576,"/size":328,"@id":"PsmEqualPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280144,"/size":284,"@id":"CopyFile2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800352,"/size":224,"@id":"GetCommMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748560,"/size":328,"@id":"PsmEqualPackage"}

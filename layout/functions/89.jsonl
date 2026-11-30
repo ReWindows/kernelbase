@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":224452,"/size":724,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231360,"/size":528,"@id":"?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720224,"/size":80,"@id":"BasepTpIoCleanupCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786576,"/size":48,"@id":"EnumResourceTypesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224484,"/size":724,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231392,"/size":528,"@id":"?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720208,"/size":80,"@id":"BasepTpIoCleanupCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786560,"/size":48,"@id":"EnumResourceTypesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6560,"/size":212,"@id":"FoldStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659632,"/size":80,"@id":"IsCharSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659600,"/size":80,"@id":"IsCharSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116240,"/size":432,"@id":"LoadLibraryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133536,"/size":608,"@id":"LocalBaseRegEnumKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446960,"/size":96,"@id":"QuirkIsEnabledForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446992,"/size":96,"@id":"QuirkIsEnabledForPackage"}
