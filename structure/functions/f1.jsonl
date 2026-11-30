@@ -4,6 +4,7 @@
 {"@id":"?StartDigest@CryptoProvider@Common@@QEAAJXZ","symbol_ids":["?StartDigest@CryptoProvider@Common@@QEAAJXZ","Common::CryptoProvider::StartDigest"]}
 {"@id":"AvSetMmThreadCharacteristicsA","symbol_ids":["AvSetMmThreadCharacteristicsA","AvSetMmThreadCharacteristicsW"]}
 {"@id":"BasepAddToOrUpdateAttributesList","symbol_ids":["BasepAddToOrUpdateAttributesList"]}
+{"@id":"FeatureServicing_40524482_EnableKey","symbol_ids":["FeatureServicing_40524482_EnableKey"]}
 {"@id":"GetAppliedGPOListInternalW","symbol_ids":["GetAppliedGPOListInternalW"]}
 {"@id":"GetDateFormatA","symbol_ids":["GetDateFormatA"]}
 {"@id":"LocateXStateFeature","symbol_ids":["LocateXStateFeature"]}
