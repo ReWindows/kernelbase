@@ -78,6 +78,7 @@
 {"/rva":250692,"/size":0,"/vaddr":6442701636,"@id":"?OpenProcessIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
 {"/rva":205248,"/size":0,"/vaddr":6442656192,"@id":"?SetCapacity@ByteBuffer@Common@@QEAAJK@Z"}
 {"/rva":507056,"/size":0,"/vaddr":6442958000,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_DoesVolumeGroupApplyToEndpoint@@YAHPEBG0@Z"}
+{"/rva":2038752,"/size":0,"/vaddr":6444489696,"@id":"?g_arModuleInfo@WARBIRD@@3PAU_MODULE_INFO@1@A"}
 {"/procedure_size":325,"/rva":253000,"/size":325,"/vaddr":6442703944,"@id":"ARI::GetStagedPackagePathForFullName"}
 {"/rva":1371840,"/size":0,"/vaddr":6443822784,"@id":"AccountDomainSids"}
 {"/procedure_size":6,"/rva":512640,"/size":6,"/vaddr":6442963584,"@id":"AddStringToDatapointValueList"}
