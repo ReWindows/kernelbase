@@ -2,6 +2,7 @@
 {"@id":"??$_Try_emplace@AEBU_GUID@@$$V@?$map@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@std@@_N@1@AEBU_GUID@@@Z","symbol_ids":["??$_Try_emplace@AEBU_GUID@@$$V@?$map@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@PEAX@std@@_N@1@AEBU_GUID@@@Z","std::map<_GUID,tip::details::StoredTestData,tip::details::CompareGUID,tip::details_abi::allocator<std::pair<_GUID const ,tip::details::StoredTestData> > >::_Try_emplace<_GUID const &>"]}
 {"@id":"?IsValidDSInstance@@YAHPEAU_DSA_RPC_INST@@@Z","symbol_ids":["?IsValidDSInstance@@YAHPEAU_DSA_RPC_INST@@@Z"]}
 {"@id":"?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z","symbol_ids":["?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"]}
+{"@id":"BaseRegLoadKeyInternal","symbol_ids":["BaseRegLoadKeyInternal"]}
 {"@id":"ChangeTimerQueueTimer","symbol_ids":["ChangeTimerQueueTimer"]}
 {"@id":"ClusterResourceOpenEnum","symbol_ids":["ClusterResourceOpenEnum"]}
 {"@id":"CreateClassMoniker","symbol_ids":["CreateClassMoniker"]}

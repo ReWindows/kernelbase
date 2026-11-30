@@ -25,7 +25,6 @@
 {"@id":"GetRunningObjectTable","symbol_ids":["GetRunningObjectTable"]}
 {"@id":"GetStorageDeviceInfo","symbol_ids":["GetStorageDeviceInfo"]}
 {"@id":"ImmGetConversionListW","symbol_ids":["ImmGetConversionListW"]}
-{"@id":"LocalBaseRegLoadKey","symbol_ids":["LocalBaseRegLoadKey"]}
 {"@id":"LresultFromObject","symbol_ids":["LresultFromObject"]}
 {"@id":"LsCreateLine","symbol_ids":["LsCreateLine"]}
 {"@id":"MFCompareFullToPartialMediaType","symbol_ids":["MFCompareFullToPartialMediaType"]}

@@ -35,7 +35,6 @@
 {"@id":"JetUnregisterCallback","symbol_ids":["JetUnregisterCallback"]}
 {"@id":"KdcAccountChangeNotification","symbol_ids":["KdcAccountChangeNotification","SampDeltaChangeNotify"]}
 {"@id":"LoadLibraryW","symbol_ids":["LoadLibraryW"]}
-{"@id":"LocalBaseRegDeleteValue","symbol_ids":["LocalBaseRegDeleteValue"]}
 {"@id":"NuipStreamClose","symbol_ids":["NuipStreamClose"]}
 {"@id":"PSPropertyBag_ReadPOINTL","symbol_ids":["PSPropertyBag_ReadPOINTL"]}
 {"@id":"PathCchRemoveBackslash","symbol_ids":["PathCchRemoveBackslash"]}

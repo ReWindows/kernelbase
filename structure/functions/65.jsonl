@@ -16,6 +16,7 @@
 {"@id":"AllocateAndGetIpAddrTableFromStack","symbol_ids":["AllocateAndGetIpAddrTableFromStack"]}
 {"@id":"AppendStrings","symbol_ids":["AppendStrings"]}
 {"@id":"AvSetMmThreadCharacteristicsW","symbol_ids":["AvSetMmThreadCharacteristicsW"]}
+{"@id":"BaseRegOpenKeyInternal","symbol_ids":["BaseRegOpenKeyInternal"]}
 {"@id":"BeginEnrollmentScope","symbol_ids":["BeginEnrollmentScope"]}
 {"@id":"BlockInput","symbol_ids":["BlockInput","CredProfileLoadedEx","DPA_Create","DSA_DeleteAllItems","DSA_Destroy","EnableEUDC","EnableMouseInPointer","ForceEnableNumpadTranslation","ForceFocusBasedMouseWheelRouting","GetSystemMetrics","IsGUIThread","NotifyBootConfigStatus","RefreshPolicy","SetupOpenLog","ShowCursor"]}
 {"@id":"CMP_DeleteServiceDevices","symbol_ids":["CMP_DeleteServiceDevices"]}

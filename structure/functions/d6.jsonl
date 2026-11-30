@@ -7,6 +7,7 @@
 {"@id":"AppCacheDeleteGroup","symbol_ids":["AppCacheDeleteGroup","AppCacheDeleteIEGroup","DeleteApplicationEligibilityForPrelaunch","DhcpAcquireParameters","DhcpAcquireParametersByBroadcast","DhcpReleaseParameters","DhcpStaticRefreshParams","Dhcpv6AcquireParameters","Dhcpv6ReleaseParameters","DnsRemoveNrptRule","DsValidateSubnetNameW","GetSessionIdFromEndpointId","I_BrowserResetNetlogonState","I_BrowserResetStatistics","NetworkIsolationDiagnoseConnectFailure","WcmCheckCapabilityStatus","pSetupUninstallCatalog"]}
 {"@id":"AuthzEvaluateSacl","symbol_ids":["AuthzEvaluateSacl"]}
 {"@id":"BSTR_UserUnmarshal","symbol_ids":["BSTR_UserUnmarshal"]}
+{"@id":"BaseRegDeleteValueInternal","symbol_ids":["BaseRegDeleteValueInternal"]}
 {"@id":"BasepRemoteFile","symbol_ids":["BasepRemoteFile"]}
 {"@id":"BeginPaint","symbol_ids":["BeginPaint"]}
 {"@id":"CM_Locate_DevNode_ExW","symbol_ids":["CM_Locate_DevNode_ExW"]}

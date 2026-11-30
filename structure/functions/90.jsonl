@@ -51,6 +51,7 @@
 {"@id":"LsaIExtractTargetInfo","symbol_ids":["LsaIExtractTargetInfo"]}
 {"@id":"MFEndRegisterWorkQueueWithMMCSS","symbol_ids":["MFEndRegisterWorkQueueWithMMCSS"]}
 {"@id":"NgcDecryptWithUserIdKeySilent","symbol_ids":["NgcDecryptWithUserIdKeySilent","NgcSignWithUserIdKeySilent"]}
+{"@id":"OpenCurrentUserInternal","symbol_ids":["OpenCurrentUserInternal"]}
 {"@id":"OpenSortingKey","symbol_ids":["OpenSortingKey"]}
 {"@id":"PFXImportCertStore","symbol_ids":["PFXImportCertStore"]}
 {"@id":"PropVariantChangeType","symbol_ids":["PropVariantChangeType"]}

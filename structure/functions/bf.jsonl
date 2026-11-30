@@ -4,6 +4,7 @@
 {"@id":"?Get@ApplicationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Application_NoThrow@234@AEAV6234@AEA_N@Z","symbol_ids":["?Get@ApplicationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Application_NoThrow@234@AEAV6234@AEA_N@Z"]}
 {"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z","symbol_ids":["?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z","WerpGetHeaderFromProcess"]}
 {"@id":"BCryptDeriveKeyCapi","symbol_ids":["BCryptDeriveKeyCapi"]}
+{"@id":"BaseRegSetValueInternal","symbol_ids":["BaseRegSetValueInternal"]}
 {"@id":"BigStrcat","symbol_ids":["BigStrcat"]}
 {"@id":"BrandingLoadBitmap","symbol_ids":["BrandingLoadBitmap"]}
 {"@id":"CITextToFullTreeEx","symbol_ids":["CITextToFullTreeEx"]}

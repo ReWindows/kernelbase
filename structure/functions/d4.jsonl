@@ -27,7 +27,6 @@
 {"@id":"IsCharUpperW","symbol_ids":["IsCharUpperW"]}
 {"@id":"JetBackupA","symbol_ids":["JetBackupA"]}
 {"@id":"JetDefragmentW","symbol_ids":["JetDefragmentW"]}
-{"@id":"LocalBaseRegRestoreKey","symbol_ids":["LocalBaseRegRestoreKey"]}
 {"@id":"MFCreate3GPMediaSink","symbol_ids":["MFCreate3GPMediaSink","MFCreateFMPEG4MediaSink","MFCreateMPEG4MediaSink"]}
 {"@id":"MFTUnregister","symbol_ids":["MFTUnregister","MFTUnregisterLocalByCLSID"]}
 {"@id":"MapViewOfFileFromApp","symbol_ids":["MapViewOfFileFromApp"]}

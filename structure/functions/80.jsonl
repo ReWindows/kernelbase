@@ -7,6 +7,7 @@
 {"@id":"?WerpValidatePebHeader@@YAJPEAU_WER_PEB_HEADER_BLOCK@@@Z","symbol_ids":["?WerpValidatePebHeader@@YAJPEAU_WER_PEB_HEADER_BLOCK@@@Z","WerpValidatePebHeader"]}
 {"@id":"ApphelpCheckRunApp","symbol_ids":["ApphelpCheckRunApp"]}
 {"@id":"AuthziInitializeAuditEvent","symbol_ids":["AuthziInitializeAuditEvent"]}
+{"@id":"BaseRegSetKeySecurityInternal","symbol_ids":["BaseRegSetKeySecurityInternal"]}
 {"@id":"BrSignalBrokerEvent2","symbol_ids":["BrSignalBrokerEvent2"]}
 {"@id":"CertGetCertificateChain","symbol_ids":["CertGetCertificateChain"]}
 {"@id":"CreateRemoteThreadEx$fin$0","symbol_ids":["CreateRemoteThreadEx$fin$0"]}

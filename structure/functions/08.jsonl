@@ -33,7 +33,6 @@
 {"@id":"GetUserInfoWord","symbol_ids":["GetUserInfoWord"]}
 {"@id":"IUnknown_TranslateAcceleratorIO","symbol_ids":["IUnknown_TranslateAcceleratorIO"]}
 {"@id":"InstallELAMCertificateInfo","symbol_ids":["InstallELAMCertificateInfo"]}
-{"@id":"LocalBaseRegFlushKey","symbol_ids":["LocalBaseRegFlushKey"]}
 {"@id":"LookupPrivilegeNameW","symbol_ids":["LookupPrivilegeNameW"]}
 {"@id":"LsaICallPackage","symbol_ids":["LsaICallPackage"]}
 {"@id":"MQCreateCursor","symbol_ids":["MQCreateCursor"]}

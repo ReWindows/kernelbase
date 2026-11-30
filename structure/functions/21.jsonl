@@ -9,6 +9,7 @@
 {"@id":"?RtlAcquireSRWLockExclusive@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z","symbol_ids":["?RtlAcquireSRWLockExclusive@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z"]}
 {"@id":"?TpmRetrieveHealthCertOrReschedule@@YAJPEAGHH@Z","symbol_ids":["?TpmRetrieveHealthCertOrReschedule@@YAJPEAGHH@Z"]}
 {"@id":"AddDllDirectory","symbol_ids":["AddDllDirectory"]}
+{"@id":"BaseRegFlushKeyInternal","symbol_ids":["BaseRegFlushKeyInternal"]}
 {"@id":"CACountCAs","symbol_ids":["CACountCAs","CACountCertTypes","MAPIFreeBuffer","MSResamplerxReset","SHGetSizeShared","ToplEdgeGetWeight","ToplGraphNumberOfVertices","ToplListNumberOfElements","ToplScheduleDuration","ToplScheduleMaxUnavailable","ToplScheduleNumEntries","ToplVertexGetId","ToplVertexNumberOfInEdges","ToplVertexNumberOfOutEdges","WIMGetImageCount","WerpAuxmdDumpRegisteredBlocks","pSetupGetQueueFlags"]}
 {"@id":"CStdStubBuffer_AddRef","symbol_ids":["CStdStubBuffer_AddRef"]}
 {"@id":"CertEnumCertificatesInStore","symbol_ids":["CertEnumCertificatesInStore"]}

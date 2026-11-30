@@ -32,7 +32,6 @@
 {"@id":"ImmIsIME","symbol_ids":["ImmIsIME","UnloadKeyboardLayout"]}
 {"@id":"InitExeName","symbol_ids":["InitExeName"]}
 {"@id":"IsWellKnownSid","symbol_ids":["IsWellKnownSid"]}
-{"@id":"LocalBaseRegQueryMultipleValues","symbol_ids":["LocalBaseRegQueryMultipleValues"]}
 {"@id":"LsFetchAppendToCurrentSubline","symbol_ids":["LsFetchAppendToCurrentSubline"]}
 {"@id":"MprGetUsrParams","symbol_ids":["MprGetUsrParams"]}
 {"@id":"MulDiv","symbol_ids":["MulDiv"]}
