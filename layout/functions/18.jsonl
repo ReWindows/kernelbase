@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343000,"/size":120,"@id":"?BuildQuery@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79088,"/size":160,"@id":"?FormatName@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769136,"/size":136,"@id":"?Push@FindDataStack@@QEAAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769008,"/size":136,"@id":"?Push@FindDataStack@@QEAAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498624,"/size":22,"@id":"AbortPrinter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488652,"/size":204,"@id":"BasepDisableLocalFileBuffering"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309648,"/size":72,"@id":"BasepIsCopyCancelled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401312,"/size":32,"@id":"FreeEnvironmentStringsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116468,"/size":216,"@id":"GetConsoleInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852592,"/size":48,"@id":"GetCustomColorSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852480,"/size":48,"@id":"GetCustomColorSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434112,"/size":48,"@id":"PerfStopProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850192,"/size":21,"@id":"Shell_GetImageLists"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850112,"/size":21,"@id":"Shell_GetImageLists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4288,"/size":88,"@id":"UrlHashA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504416,"/size":32,"@id":"__imp_load_ActivateActCtxWorker"}

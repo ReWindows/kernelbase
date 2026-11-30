@@ -1,20 +1,20 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":342688,"/size":192,"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128440,"/size":104,"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762636,"/size":148,"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762508,"/size":148,"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48036,"/size":1501,"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749220,"/size":60,"@id":"?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522448,"/size":211,"@id":"BasepCopyFileExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441728,"/size":96,"@id":"CheckTokenCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845456,"/size":32,"@id":"DrawGadgetTree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845408,"/size":32,"@id":"DrawGadgetTree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496160,"/size":376,"@id":"FindFirstFileExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23952,"/size":156,"@id":"GetAppDataFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94608,"/size":152,"@id":"GetDeviceDriverBaseNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101664,"/size":1104,"@id":"GetLongPathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510212,"/size":92,"@id":"IsCheckAppXPackageBreakawayPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448608,"/size":80,"@id":"PrefetchVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847584,"/size":22,"@id":"ShellEnableFriendlyUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847536,"/size":22,"@id":"ShellEnableFriendlyUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665104,"/size":720,"@id":"UrlFixupW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842696,"/size":56,"@id":"Wow64pNtCreateKeyInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762540,"/size":45,"@id":"`anonymous namespace'::CleanupContextForChildProcess#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842712,"/size":56,"@id":"Wow64pNtCreateKeyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762412,"/size":45,"@id":"`anonymous namespace'::CleanupContextForChildProcess#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":722406,"/size":36,"@id":"doexit$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351936,"/size":48,"@id":"lstrlen"}

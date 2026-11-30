@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":412572,"/size":68,"@id":"MapPredefinedRegistryHandleToIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729488,"/size":144,"@id":"PathAddExtensionA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516032,"/size":14,"@id":"VariantInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827168,"/size":89,"@id":"lstrcpyn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827184,"/size":89,"@id":"lstrcpyn"}
