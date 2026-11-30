@@ -211,7 +211,7 @@
 {"/rva":1608224,"/size":0,"/vaddr":6444059168,"@id":"c_PmapEntries_propsys"}
 {"/rva":1209120,"/size":0,"/vaddr":6443660064,"@id":"c_Pmap_ext_ms_win_advapi32_encryptedfile_l1_1_1"}
 {"/rva":1311888,"/size":0,"/vaddr":6443762832,"@id":"c_Pmap_ext_ms_win_gdi_path_l1_1_0"}
-{"/rva":1400768,"/size":0,"/vaddr":6443851712,"@id":"c_Pmap_ext_ms_win_shell_comctl32_init_l1_1_1"}
+{"/rva":1400912,"/size":0,"/vaddr":6443851856,"@id":"c_Pmap_ext_ms_win_shell_comctl32_init_l1_1_1"}
 {"/rva":1412640,"/size":0,"/vaddr":6443863584,"@id":"c_Pmap_ext_ms_win_tsf_inputsetting_l1_1_0"}
 {"/rva":1464584,"/size":0,"/vaddr":6443915528,"@id":"c_Pmap_winscard"}
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"ext_ms_win_appxdeploymentclient_appxdeployonecore_l1_1_0_AppxCreateSharedLocalFolder"}

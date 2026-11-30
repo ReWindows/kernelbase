@@ -213,7 +213,7 @@
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"api_ms_win_security_lsalookup_ansi_l2_1_0_LookupPrivilegeDisplayNameA"}
 {"/rva":572528,"/size":0,"/vaddr":6443023472,"@id":"api_ms_win_security_sddlparsecond_l1_1_0_LocalGetStringForCondition"}
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_IUnknown_SetOwner"}
-{"/rva":1239296,"/size":0,"/vaddr":6443690240,"@id":"c_PmapEntries_ext_ms_win_core_resourcemanager_l1_2_1"}
+{"/rva":1239280,"/size":0,"/vaddr":6443690224,"@id":"c_PmapEntries_ext_ms_win_core_resourcemanager_l1_2_1"}
 {"/rva":1334672,"/size":0,"/vaddr":6443785616,"@id":"c_PmapEntries_ext_ms_win_networking_nlaapi_l1_1_0"}
 {"/rva":1418736,"/size":0,"/vaddr":6443869680,"@id":"c_PmapEntries_ext_ms_win_winrt_storage_l1_2_2"}
 {"/rva":1133568,"/size":0,"/vaddr":6443584512,"@id":"c_Pmap_api_ms_win_deprecated_apis_legacy_l1_1_0"}

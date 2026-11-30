@@ -191,7 +191,7 @@
 {"/rva":1205600,"/size":0,"/vaddr":6443656544,"@id":"c_Pmap_ext_ms_onecore_appmodel_pacmanclient_l1_1_0"}
 {"/rva":1230832,"/size":0,"/vaddr":6443681776,"@id":"c_Pmap_ext_ms_win_com_ole32_l1_1_0"}
 {"/rva":1238144,"/size":0,"/vaddr":6443689088,"@id":"c_Pmap_ext_ms_win_core_psm_service_l1_1_3"}
-{"/rva":1240080,"/size":0,"/vaddr":6443691024,"@id":"c_Pmap_ext_ms_win_core_resourcepolicyserver_l1_1_0"}
+{"/rva":1240064,"/size":0,"/vaddr":6443691008,"@id":"c_Pmap_ext_ms_win_core_resourcepolicyserver_l1_1_0"}
 {"/rva":1369152,"/size":0,"/vaddr":6443820096,"@id":"c_Pmap_ext_ms_win_oleacc_l1_1_1"}
 {"/rva":1394576,"/size":0,"/vaddr":6443845520,"@id":"c_Pmap_ext_ms_win_session_candidateaccountmgr_l1_1_0"}
 {"/rva":1467992,"/size":0,"/vaddr":6443918936,"@id":"c_Pmap_ngckeyenum"}

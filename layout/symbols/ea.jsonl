@@ -183,7 +183,7 @@
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHLoadMenuPopup"}
 {"/rva":1172448,"/size":0,"/vaddr":6443623392,"@id":"c_PmapEntries_api_ms_win_rtcore_ntuser_private_l1_1_9"}
 {"/rva":1225440,"/size":0,"/vaddr":6443676384,"@id":"c_PmapEntries_ext_ms_win_cloudap_tbal_l1_1_0"}
-{"/rva":1238800,"/size":0,"/vaddr":6443689744,"@id":"c_PmapEntries_ext_ms_win_core_resourcemanager_l1_1_0"}
+{"/rva":1238816,"/size":0,"/vaddr":6443689760,"@id":"c_PmapEntries_ext_ms_win_core_resourcemanager_l1_1_0"}
 {"/rva":1385760,"/size":0,"/vaddr":6443836704,"@id":"c_PmapEntries_ext_ms_win_search_folder_l1_1_0"}
 {"/rva":1395360,"/size":0,"/vaddr":6443846304,"@id":"c_PmapEntries_ext_ms_win_session_usermgr_l1_2_0"}
 {"/rva":1187296,"/size":0,"/vaddr":6443638240,"@id":"c_Pmap_api_ms_win_security_cryptoapi_l1_1_0"}
