@@ -1,4 +1,3 @@
-{"@id":"??$FC_PayloadError@AEAIAEAPEBDAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@FeatureTuningClientTelemetryCore@details@fc@@SAXAEAIAEAPEBDAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@Z","symbol_ids":["??$FC_PayloadError@AEAIAEAPEBDAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@FeatureTuningClientTelemetryCore@details@fc@@SAXAEAIAEAPEBDAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@Z"]}
 {"@id":"??$ReportTestResult@$04$0CAAAAAAAAAAK@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0CAAAAAAAAAAK@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??1?$out_param_t@V?$unique_ptr@$$BY0A@GU?$function_deleter@P6AXPEAX@Z$1?SRCache_Free@@YAX0@Z@wil@@@wistd@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$out_param_t@V?$unique_ptr@$$BY0A@GU?$function_deleter@P6AXPEAX@Z$1?SRCache_Free@@YAX0@Z@wil@@@wistd@@@details@wil@@QEAA@XZ"]}
 {"@id":"?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z","symbol_ids":["?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z"]}
@@ -7,6 +6,7 @@
 {"@id":"?Record@TestReportingCache@details@tip2@@QEAA?AV?$map@UAggregateReportId@tip2@@UAggregateReportData@2@U?$less@UAggregateReportId@tip2@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@tip2@@UAggregateReportData@2@@std@@@details_abi@2@@std@@XZ","symbol_ids":["?Record@TestReportingCache@details@tip2@@QEAA?AV?$map@UAggregateReportId@tip2@@UAggregateReportData@2@U?$less@UAggregateReportId@tip2@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@tip2@@UAggregateReportData@2@@std@@@details_abi@2@@std@@XZ"]}
 {"@id":"?get_keypath_for_store@fc@@YAXW4store_type@1@W4store_kind@1@_KPEAG@Z","symbol_ids":["?get_keypath_for_store@fc@@YAXW4store_type@1@W4store_kind@1@_KPEAG@Z"]}
 {"@id":"?is_tson@tson@@YA_NPEAX_K@Z","symbol_ids":["?is_tson@tson@@YA_NPEAX_K@Z"]}
+{"@id":"?search@input_archive@tson@@AEAA_NXZ","symbol_ids":["?search@input_archive@tson@@AEAA_NXZ"]}
 {"@id":"BaseRegOpenClassKeyRoot","symbol_ids":["BaseRegOpenClassKeyRoot"]}
 {"@id":"BasepConvertMitigationAuditPolicyFlags","symbol_ids":["BasepConvertMitigationAuditPolicyFlags"]}
 {"@id":"CopyReparsePoint","symbol_ids":["CopyReparsePoint"]}

@@ -7,6 +7,8 @@
 {"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z","symbol_ids":["?PathCchStripToRootA@@YAJPEAD_K@Z"]}
 {"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z","symbol_ids":["?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"]}
 {"@id":"?WriteInt@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NH@Z","symbol_ids":["?WriteInt@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NH@Z"]}
+{"@id":"?find_flags_match@details@tip2@@YAPEBUtest_requirement@2@AEBVtest_state@2@PEBU32@_N@Z","symbol_ids":["?find_flags_match@details@tip2@@YAPEBUtest_requirement@2@AEBVtest_state@2@PEBU32@_N@Z"]}
+{"@id":"?startNode@output_archive@tson@@QEAAXXZ","symbol_ids":["?startNode@output_archive@tson@@QEAAXXZ"]}
 {"@id":"BaseDllMapResourceIdW$fin$0","symbol_ids":["BaseDllMapResourceIdW$fin$0"]}
 {"@id":"BasepCopyThrottlingDelay","symbol_ids":["BasepCopyThrottlingDelay"]}
 {"@id":"GetFallbackDisplayName","symbol_ids":["GetFallbackDisplayName"]}

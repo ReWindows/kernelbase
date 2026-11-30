@@ -18,6 +18,7 @@
 {"@id":"GlobalFlags$filt$0","symbol_ids":["GlobalFlags$filt$0"]}
 {"@id":"HexStringToDword","symbol_ids":["HexStringToDword"]}
 {"@id":"ImmGetCompositionStringA","symbol_ids":["ImmGetCompositionStringA","ImmGetCompositionStringW"]}
+{"@id":"IsTempProfilePBReminderSet","symbol_ids":["IsTempProfilePBReminderSet"]}
 {"@id":"PathFileExistsA","symbol_ids":["PathFileExistsA"]}
 {"@id":"PerfIncrementULongLongCounterValue","symbol_ids":["PerfIncrementULongLongCounterValue"]}
 {"@id":"RtlUnicodeStringToAnsiString","symbol_ids":["RtlUnicodeStringToAnsiString"]}

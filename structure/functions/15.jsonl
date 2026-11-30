@@ -8,6 +8,7 @@
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?Write@?$Event@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAAJAEBVProvider@2@@Z","symbol_ids":["?Write@?$Event@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAAJAEBVProvider@2@@Z"]}
 {"@id":"?get@?$static_lazy@VFeatureTuningTelemetry@details@fc@@@details@wil@@QEAAPEAVFeatureTuningTelemetry@2fc@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VFeatureTuningTelemetry@details@fc@@@details@wil@@QEAAPEAVFeatureTuningTelemetry@2fc@@P6AXXZ@Z"]}
+{"@id":"?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z","symbol_ids":["?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z"]}
 {"@id":"CalcClientTimeZoneIdAndBias","symbol_ids":["CalcClientTimeZoneIdAndBias"]}
 {"@id":"ConsoleCloseIfConsoleHandle","symbol_ids":["ConsoleCloseIfConsoleHandle"]}
 {"@id":"CreateFileMappingNumaW","symbol_ids":["CreateFileMappingNumaW"]}

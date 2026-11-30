@@ -584,10 +584,37 @@ pub struct tip2_details_TipTelemetryReporter { _opaque: [u8; 0] }
 pub struct tip2_details_abi { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct tip2_details_merged_data_struct__tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest__struct__tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_details_shared_data_0__0__0 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_test_data_control_class_tip2__details__merged_data_struct__tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest__struct__tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_test_flag { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_test_state { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_test_watcher_class_tip2__details__merged_data_struct__tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest__struct__tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_tip_test_class_tip2__details__merged_data_struct__tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest__struct__tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tip2_vector_nothrow_struct_tip2__AggregateReport { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip2_vector_nothrow_struct_tip2__details__TestData { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_vector_nothrow_struct_tip2__test_flag { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tld { _opaque: [u8; 0] }
@@ -615,6 +642,12 @@ pub struct tson_details_json_writer { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tson_details_stack_enum_tson__details__json_writer__node_type { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_details_stack_enum_tson__output_archive__node_type { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_input_archive { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tson_json_write_buffer { _opaque: [u8; 0] }

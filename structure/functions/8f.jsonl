@@ -11,6 +11,7 @@
 {"@id":"?recover_test_data@details@tip2@@YAJQEAXPEBXAEAUTestData@12@PEBUTestRecoveryInfo@@@Z","symbol_ids":["?recover_test_data@details@tip2@@YAJQEAXPEBXAEAUTestData@12@PEBUTestRecoveryInfo@@@Z"]}
 {"@id":"CoreUICallGetAddressOfParameterInBuffer","symbol_ids":["CoreUICallGetAddressOfParameterInBuffer","CreateUri","D3D12CreateDevice","D3D12CreateRootSignatureDeserializer","GetMarkOfTheWeb","MFCreateDXSurfaceBuffer_Stub","MFCreateVideoMixer","MFCreateVideoPresenter","MFCreateVideoPresenter2","MQOpenQueue","MsgBlobCreateStack","MsgStringCreateStack","WSDCreateDeviceProxy","WSDCreateDiscoveryProvider2","WSDCreateDiscoveryPublisher2","WSDXMLGetValueFromAny"]}
 {"@id":"EqualSid","symbol_ids":["EqualSid"]}
+{"@id":"Feature_Servicing_UndockedKeys_TestReady__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_UndockedKeys_TestReady__private_IsEnabledFallback"]}
 {"@id":"FindActCtxSectionGuid","symbol_ids":["FindActCtxSectionGuid"]}
 {"@id":"GetCommProperties","symbol_ids":["GetCommProperties"]}
 {"@id":"GetLongPathNameW$fin$0","symbol_ids":["GetLongPathNameW$fin$0"]}

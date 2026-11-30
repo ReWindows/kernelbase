@@ -5,10 +5,12 @@
 {"@id":"?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","StateChangeNotification::ReadStateName"]}
 {"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z","symbol_ids":["?StringCchCopyNA@@YAJPEAD_KPEBD1@Z"]}
 {"@id":"?_Throw_bad_array_new_length@std@@YAXXZ","symbol_ids":["?_Throw_bad_array_new_length@std@@YAXXZ"]}
+{"@id":"?reserve@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAA_N_K@Z"]}
 {"@id":"?save@TipRegistryAggregateResultsStorage@details@tip2@@QEAA_NXZ","symbol_ids":["?save@TipRegistryAggregateResultsStorage@details@tip2@@QEAA_NXZ"]}
 {"@id":"BuildTrusteeWithObjectsAndSidA","symbol_ids":["BuildTrusteeWithObjectsAndSidA","BuildTrusteeWithObjectsAndSidW"]}
 {"@id":"EnumResourceLanguagesExA","symbol_ids":["EnumResourceLanguagesExA"]}
 {"@id":"ExistsInHiveExtKey","symbol_ids":["ExistsInHiveExtKey","ExistsInHiveExtValue","SqmAddToStream"]}
+{"@id":"Feature_TestReadyFlag__private_IsEnabledFallback","symbol_ids":["Feature_TestReadyFlag__private_IsEnabledFallback"]}
 {"@id":"GetNamedPipeInfo","symbol_ids":["GetNamedPipeInfo"]}
 {"@id":"GetSecurityDescriptorLength","symbol_ids":["GetSecurityDescriptorLength"]}
 {"@id":"MinSortFindString","symbol_ids":["MinSortFindString"]}

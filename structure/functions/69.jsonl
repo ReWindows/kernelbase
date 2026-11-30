@@ -19,4 +19,3 @@
 {"@id":"WaitForSingleObjectEx","symbol_ids":["WaitForSingleObjectEx"]}
 {"@id":"__imp_load_BaseCleanupAppcompatCacheSupportWorker","symbol_ids":["__imp_load_BaseCleanupAppcompatCacheSupportWorker"]}
 {"@id":"__imp_load_DeactivateActCtxWorker","symbol_ids":["__imp_load_DeactivateActCtxWorker"]}
-{"@id":"wil::scope_exit<<lambda_51355fec4e97300861b72c8444b19950> >","symbol_ids":["wil::scope_exit<<lambda_51355fec4e97300861b72c8444b19950> >"]}

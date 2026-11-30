@@ -2,6 +2,7 @@
 {"@id":"??1?$unique_ptr@U_KEY_VALUE_PARTIAL_INFORMATION@@U?$generic_delete@U_KEY_VALUE_PARTIAL_INFORMATION@@Uvirtualfree_release@@@tlx@@@utl@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@U_KEY_VALUE_PARTIAL_INFORMATION@@U?$generic_delete@U_KEY_VALUE_PARTIAL_INFORMATION@@Uvirtualfree_release@@@tlx@@@utl@@QEAA@XZ"]}
 {"@id":"?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","symbol_ids":["?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","StateSpace::CreateWithSid"]}
 {"@id":"?Find@?$GenericMap@PEBGPEBG@Common@@QEAAPEBGPEBG@Z","symbol_ids":["?Find@?$GenericMap@PEBGPEBG@Common@@QEAAPEBGPEBG@Z"]}
+{"@id":"?GetOSVersion@PersistedRegistryKeyPath@details@tip2@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ","symbol_ids":["?GetOSVersion@PersistedRegistryKeyPath@details@tip2@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"]}
 {"@id":"?IsDotDot@@YAHPEBG@Z","symbol_ids":["?IsDotDot@@YAHPEBG@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FTConfigurationAllowed@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FTConfigurationAllowed@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@ByteBuffer@Common@@QEAAJK@Z"]}

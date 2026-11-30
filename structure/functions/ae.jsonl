@@ -6,6 +6,7 @@
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"BasepOpenShadowGlobalDirectory","symbol_ids":["BasepOpenShadowGlobalDirectory"]}
 {"@id":"FeatureTuningInitializeGlobals","symbol_ids":["FeatureTuningInitializeGlobals"]}
+{"@id":"Feature_TestReadyFlag__private_IsEnabledNoReportingNoInline","symbol_ids":["Feature_TestReadyFlag__private_IsEnabledNoReportingNoInline"]}
 {"@id":"GetOEMCP","symbol_ids":["GetOEMCP"]}
 {"@id":"GetPackageDependencyInformation","symbol_ids":["GetPackageDependencyInformation"]}
 {"@id":"GetPtrCalDataByEra","symbol_ids":["GetPtrCalDataByEra"]}

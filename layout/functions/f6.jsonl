@@ -1,17 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":683260,"/size":248,"@id":"??$_Try_emplace@AEBU_GUID@@$$V@?$map@U_GUID@@UStoredTestData@details@tip2@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@@details_abi@4@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@PEAX@std@@_N@1@AEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1619856,"/size":32,"@id":"?CDPCreateUuid@@YA?AU_GUID@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127360,"/size":2307,"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1366556,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718256,"/size":366,"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380352,"/size":183,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1587776,"/size":488,"@id":"BasepCreateBnoIsolationObjectDirectories"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390256,"/size":388,"@id":"CreateMutexExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1628160,"/size":11,"@id":"CreateStdAccessibleObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1262336,"/size":48,"@id":"Feature_Copy_CompletedPausedEOF__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863792,"/size":304,"@id":"GetModuleHandleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1637104,"/size":34,"@id":"GetMultiSzCompatibleTypesFromDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1628752,"/size":16,"@id":"PSCreateItemStoresFromDelegate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620432,"/size":112,"@id":"PathFindNextComponentW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1165616,"/size":44,"@id":"RsopLoggingEnabledInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1252575,"/size":139,"@id":"__imp_load_BasepReleasePackagedAppInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1401024,"/size":54,"@id":"wil::ThreadFailureCallback<<lambda_c2bfac048f38f734398233ac42c3cb40> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706960,"/size":248,"@id":"??$_Try_emplace@AEBU_GUID@@$$V@?$map@U_GUID@@UStoredTestData@details@tip2@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@@details_abi@4@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@PEAX@std@@_N@1@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1656128,"/size":32,"@id":"?CDPCreateUuid@@YA?AU_GUID@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127504,"/size":2307,"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1402172,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741872,"/size":366,"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368988,"/size":183,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1363328,"/size":308,"@id":"?write_name@output_archive@tson@@AEAA_N_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1624656,"/size":488,"@id":"BasepCreateBnoIsolationObjectDirectories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378896,"/size":388,"@id":"CreateMutexExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1664432,"/size":11,"@id":"CreateStdAccessibleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1261968,"/size":48,"@id":"Feature_Copy_CompletedPausedEOF__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868080,"/size":304,"@id":"GetModuleHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1673376,"/size":34,"@id":"GetMultiSzCompatibleTypesFromDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1665024,"/size":16,"@id":"PSCreateItemStoresFromDelegate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605936,"/size":112,"@id":"PathFindNextComponentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1167344,"/size":44,"@id":"RsopLoggingEnabledInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1252207,"/size":139,"@id":"__imp_load_BasepReleasePackagedAppInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1395152,"/size":54,"@id":"wil::ThreadFailureCallback<<lambda_c2bfac048f38f734398233ac42c3cb40> >"}

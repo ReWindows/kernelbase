@@ -1,4 +1,5 @@
 {"@id":"??$ReportTestResult@$04$0CAAAAAAAAAAE@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$04$0CAAAAAAAAAAE@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
+{"@id":"??$_Construct@$01PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXQEBG_K@Z","symbol_ids":["??$_Construct@$01PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXQEBG_K@Z"]}
 {"@id":"??0json_writer@details@tson@@QEAA@AEAVjson_write_buffer@2@@Z","symbol_ids":["??0json_writer@details@tson@@QEAA@AEAVjson_write_buffer@2@@Z"]}
 {"@id":"?GetByUserAndApplicationUserModelId@Application_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JPEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByUserAndApplicationUserModelId@Application_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JPEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z","StateRepository::Cache::Entity::Application_NoThrow::GetByUserAndApplicationUserModelId"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
@@ -6,6 +7,7 @@
 {"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBG0K@Z","symbol_ids":["?SetStringValue@RegistryKey@Common@@QEAAJPEBG0K@Z"]}
 {"@id":"?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?WriteStoredTestData@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAA_NAEAUStoredTestData@23@AEBUStoredProps@23@PEBD@Z","symbol_ids":["?WriteStoredTestData@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAA_NAEAUStoredTestData@23@AEBUStoredProps@23@PEBD@Z"]}
+{"@id":"?write_type@output_archive@tson@@AEAA_N_NW4archive_marker@details@2@@Z","symbol_ids":["?write_type@output_archive@tson@@AEAA_N_NW4archive_marker@details@2@@Z"]}
 {"@id":"BaseNlsThreadCleanup","symbol_ids":["BaseNlsThreadCleanup"]}
 {"@id":"CoreUICallCreateConversationHost","symbol_ids":["CoreUICallCreateConversationHost","CoreUICallCreateEndpointHostWithSendPriority","D3D12SerializeRootSignature"]}
 {"@id":"DuplicateHandle","symbol_ids":["DuplicateHandle"]}

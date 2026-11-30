@@ -6,6 +6,8 @@
 {"@id":"?GetMatchingAppUserModelIdIfPresent@PackagedCreateProcess@@CAJPEBGAEBVPackage_NoThrow@Entity@Cache@StateRepository@@_JAEAVManager_NoThrow@45@PEAVExtendedPackagedAppContext@@@Z","symbol_ids":["?GetMatchingAppUserModelIdIfPresent@PackagedCreateProcess@@CAJPEBGAEBVPackage_NoThrow@Entity@Cache@StateRepository@@_JAEAVManager_NoThrow@45@PEAVExtendedPackagedAppContext@@@Z"]}
 {"@id":"?IsEnabled@TestInProductionTelemetry@details@tip2@@SA_NE_K@Z","symbol_ids":["?IsEnabled@TestInProductionTelemetry@details@tip2@@SA_NE_K@Z"]}
 {"@id":"?ValidateSettingNode@StateAtom@@AEBAJPEAUStateAtomSetting@@@Z","symbol_ids":["?ValidateSettingNode@StateAtom@@AEBAJPEAUStateAtomSetting@@@Z"]}
+{"@id":"?get_or_add_flag_under_lock@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAPEAUtest_flag@3@GPEBD@Z","symbol_ids":["?get_or_add_flag_under_lock@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAPEAUtest_flag@3@GPEBD@Z"]}
+{"@id":"?make_string_tag@tson@@YA?AUansistring_tag@1@PEBD@Z","symbol_ids":["?make_string_tag@tson@@YA?AUansistring_tag@1@PEBD@Z"]}
 {"@id":"?write_minmax@json_writer@details@fc_tson@@UEAAJPEBDNN@Z","symbol_ids":["?write_minmax@json_writer@details@fc_tson@@UEAAJPEBDNN@Z"]}
 {"@id":"BasepCopyEncryptionIfNeeded$fin$0","symbol_ids":["BasepCopyEncryptionIfNeeded$fin$0"]}
 {"@id":"CharPrevW","symbol_ids":["CharPrevW"]}
