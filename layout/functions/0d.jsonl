@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":679344,"/size":88,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679392,"/size":88,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218232,"/size":220,"@id":"BasepSelectReadyChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516896,"/size":36,"@id":"BuildExplicitAccessWithNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847152,"/size":32,"@id":"FaxFreeSenderInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516864,"/size":36,"@id":"BuildExplicitAccessWithNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847184,"/size":32,"@id":"FaxFreeSenderInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424800,"/size":68,"@id":"GetRcConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53648,"/size":124,"@id":"RtlStringCchPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674240,"/size":352,"@id":"UrlApplySchemeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674288,"/size":352,"@id":"UrlApplySchemeA"}

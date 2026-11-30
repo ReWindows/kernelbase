@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":271096,"/size":132,"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481128,"/size":172,"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726720,"/size":136,"@id":"AttachConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755296,"/size":160,"@id":"CommitStateAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726896,"/size":136,"@id":"AttachConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755472,"/size":160,"@id":"CommitStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126512,"/size":96,"@id":"LoadResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61840,"/size":96,"@id":"PathFileExistsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89628,"/size":212,"@id":"VerpCheckBlock32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659292,"/size":56,"@id":"_TlgKeywordOn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659340,"/size":56,"@id":"_TlgKeywordOn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507760,"/size":32,"@id":"__imp_load_WerUnregisterMemoryBlockWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513072,"/size":20,"@id":"__imp_load_WerpLaunchAeDebug"}
