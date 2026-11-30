@@ -1,5 +1,5 @@
 {"@id":"?Initialize@Globals@ARI@@SAJXZ","symbol_ids":["?Initialize@Globals@ARI@@SAJXZ","ARI::Globals::Initialize"]}
-{"@id":"?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z","symbol_ids":["?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z","StateContainer::QueryItemInfo"]}
+{"@id":"?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z","symbol_ids":["?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z"]}
 {"@id":"BasepCpuSetMasksToIdList","symbol_ids":["BasepCpuSetMasksToIdList"]}
 {"@id":"BuildTrusteeWithNameA","symbol_ids":["BuildTrusteeWithNameA","BuildTrusteeWithNameW"]}
 {"@id":"CreateDBWinMutex","symbol_ids":["CreateDBWinMutex"]}

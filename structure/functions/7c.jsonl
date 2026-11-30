@@ -1,12 +1,12 @@
 {"@id":"<lambda_6ac86ad87b5c56253bcf211f7b570faf>::operator()","symbol_ids":["<lambda_6ac86ad87b5c56253bcf211f7b570faf>::operator()"]}
-{"@id":"?OnTimer@FeatureStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnTimer@FeatureStateManager@details@wil@@QEAAXXZ"]}
+{"@id":"<lambda_fc89b60f8941b33968cefd2238982890>::operator()","symbol_ids":["<lambda_fc89b60f8941b33968cefd2238982890>::operator()"]}
+{"@id":"?_TlgCreateAuto@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z","symbol_ids":["?_TlgCreateAuto@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z"]}
 {"@id":"BaseCleanupAppcompatCacheSupport","symbol_ids":["BaseCleanupAppcompatCacheSupport"]}
 {"@id":"BasepCheckCopyChunkFile","symbol_ids":["BasepCheckCopyChunkFile"]}
 {"@id":"FindFirstFileNameW$fin$0","symbol_ids":["FindFirstFileNameW$fin$0"]}
 {"@id":"GetProcessShutdownParameters","symbol_ids":["GetProcessShutdownParameters"]}
 {"@id":"GetStagedPackagePathByFullName","symbol_ids":["GetStagedPackagePathByFullName"]}
 {"@id":"GetThreadUILanguage","symbol_ids":["GetThreadUILanguage"]}
-{"@id":"InternetConvertUrlFromWireToWideChar","symbol_ids":["InternetConvertUrlFromWireToWideChar"]}
 {"@id":"PsmGetDynamicIdFromKey","symbol_ids":["PsmGetDynamicIdFromKey"]}
 {"@id":"QueryActCtxW","symbol_ids":["QueryActCtxW"]}
 {"@id":"UnicodeToUTF7","symbol_ids":["UnicodeToUTF7"]}

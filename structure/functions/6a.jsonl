@@ -5,6 +5,7 @@
 {"@id":"?PathMatchSpecHelper@@YAHPEBD0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBD0K@Z"]}
 {"@id":"?Verify@_REDIRECTION_DLL@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_REDIRECTION_DLL@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
 {"@id":"ConstructKernelKeyPath","symbol_ids":["ConstructKernelKeyPath"]}
+{"@id":"DsGetSiteNameW","symbol_ids":["DsGetSiteNameW","FwpmSystemPortsGet0","WebCompleteProtocolUpgrade"]}
 {"@id":"GetCPFileNameFromRegistry","symbol_ids":["GetCPFileNameFromRegistry"]}
 {"@id":"GetDynamicTimeZoneInformation","symbol_ids":["GetDynamicTimeZoneInformation"]}
 {"@id":"GetPackageOSMaxVersionTested","symbol_ids":["GetPackageOSMaxVersionTested"]}

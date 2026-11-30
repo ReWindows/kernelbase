@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 34 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 37 member(s).
 class StateSpace {
 public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@StateSpace@@SAJPEAPEAV1@@Z
-    static long Create(StateSpace * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z
     static long Create(void *, unsigned short const *, StateSpace * *);
@@ -14,8 +11,17 @@ public:
     // Symbol: ?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z
     static long Create(unsigned short const *, unsigned short const *, StateSpace * *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?Create@StateSpace@@SAJPEAPEAV1@@Z
+    static long Create(StateSpace * *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z
     long CreateSystemAppDataRoamingSubkey(HKEY__* *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z
+    static long CreateWithSid(void *, unsigned short const *, StateSpace * *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z
+    long GetAppDataFolder(unsigned short *, unsigned int *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z
     long GetHive(int, HKEY__* *);
@@ -47,11 +53,14 @@ public:
     // Symbol: ?GetStateVersion@StateSpace@@QEAAJPEAIPEAH@Z
     long GetStateVersion(unsigned int *, int *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetSystemAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z
+    long GetSystemAppDataFolder(unsigned short *, unsigned int *);
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z
     long GetSystemAppDataKey(HKEY__* *, unsigned short *, unsigned int *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z
-    long OpenSystemAppDataRoamingSubkey(unsigned long, HKEY__* *);
+    // Symbol: ?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z
+    long OpenSystemAppDataRoamingSubkey(HKEY__* *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ResetState@StateSpace@@QEAAJXZ
     long ResetState();

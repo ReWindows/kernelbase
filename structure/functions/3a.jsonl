@@ -1,6 +1,4 @@
 {"@id":"??$ParseVersionField@DPEBD@ReservedForLocalUse@@YAJDPEBDPEAGPEAI@Z","symbol_ids":["??$ParseVersionField@DPEBD@ReservedForLocalUse@@YAJDPEBDPEAGPEAI@Z"]}
-{"@id":"?ChangeThreadToken@AutoNoImpersonateDuringScope@Common@@AEAAJPEAX@Z","symbol_ids":["?ChangeThreadToken@AutoNoImpersonateDuringScope@Common@@AEAAJPEAX@Z"]}
-{"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@@Z","symbol_ids":["?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@@Z"]}
 {"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z","symbol_ids":["?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z"]}
 {"@id":"?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z","symbol_ids":["?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z"]}
 {"@id":"?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z","symbol_ids":["?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z"]}
@@ -8,7 +6,6 @@
 {"@id":"FindResourceW","symbol_ids":["FindResourceW"]}
 {"@id":"GetConsoleCommandHistoryLengthInternal","symbol_ids":["GetConsoleCommandHistoryLengthInternal"]}
 {"@id":"IsBasepReportFaultPresent","symbol_ids":["IsBasepReportFaultPresent","IsCheckForReadOnlyResourceFilterPresent","IsWerpGetDebuggerPresent","IsWerpLaunchAeDebugPresent"]}
-{"@id":"NetpGetLsaHandle","symbol_ids":["NetpGetLsaHandle","NetpQueryService","WebCreateSession","WebCreateUri","WebInitialize"]}
 {"@id":"ParseUIntDownTempBuffer","symbol_ids":["ParseUIntDownTempBuffer"]}
 {"@id":"StrCmpCW","symbol_ids":["StrCmpCW"]}
 {"@id":"__imp_load_GetSecurityInfo","symbol_ids":["__imp_load_GetSecurityInfo"]}

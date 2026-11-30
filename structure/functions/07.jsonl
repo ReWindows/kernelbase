@@ -1,8 +1,7 @@
 {"@id":"?AppendChar@StringBuilder@Common@@QEAAJG@Z","symbol_ids":["?AppendChar@StringBuilder@Common@@QEAAJG@Z","Common::StringBuilder::AppendChar"]}
 {"@id":"?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ","symbol_ids":["?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ"]}
-{"@id":"?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z","symbol_ids":["?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z"]}
+{"@id":"?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z","symbol_ids":["?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z","ARI::Registry::MapErrorForInvalidPackageFullName"]}
 {"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBG0K@Z","PathMatchSpecHelper"]}
-{"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"]}
 {"@id":"BasepGetEdpFileCopyAction","symbol_ids":["BasepGetEdpFileCopyAction"]}
 {"@id":"EnumSubtreeStateClear","symbol_ids":["EnumSubtreeStateClear"]}
 {"@id":"GetOsSafeBootMode","symbol_ids":["GetOsSafeBootMode"]}
@@ -17,3 +16,4 @@
 {"@id":"SetThreadIdealProcessorEx","symbol_ids":["SetThreadIdealProcessorEx"]}
 {"@id":"SymUnDName","symbol_ids":["SymUnDName","SymUnDName64","UnDecorateSymbolName"]}
 {"@id":"ValStateSetPhysicalIndexFromLogical","symbol_ids":["ValStateSetPhysicalIndexFromLogical"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_9f5d275f42b0c25e6f6854e2f256b3cc> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_9f5d275f42b0c25e6f6854e2f256b3cc> >::NotifyFailure"]}

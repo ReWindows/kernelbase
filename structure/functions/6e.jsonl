@@ -1,6 +1,4 @@
-{"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ","symbol_ids":["?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"]}
 {"@id":"?InsertGuid@StringBuilder@Common@@QEAAJKPEBU_GUID@@@Z","symbol_ids":["?InsertGuid@StringBuilder@Common@@QEAAJKPEBU_GUID@@@Z"]}
-{"@id":"?Log_HrIfMsg@in1diag3@details@wil@@YA_NPEAXIPEBDJ_N1ZZ","symbol_ids":["?Log_HrIfMsg@in1diag3@details@wil@@YA_NPEAXIPEBDJ_N1ZZ"]}
 {"@id":"BasepCopyFileCallbackOld$fin$0","symbol_ids":["BasepCopyFileCallbackOld$fin$0"]}
 {"@id":"CreateHardLinkW","symbol_ids":["CreateHardLinkW"]}
 {"@id":"CreateIUriBuilder","symbol_ids":["CreateIUriBuilder","HostNameToScriptList"]}
@@ -11,7 +9,6 @@
 {"@id":"InsertLegacyDecomposedCharacter","symbol_ids":["InsertLegacyDecomposedCharacter"]}
 {"@id":"IsOnDemandRegistrationSupportedForExtensionCategory","symbol_ids":["IsOnDemandRegistrationSupportedForExtensionCategory"]}
 {"@id":"OutputDebugStringA$filt$1","symbol_ids":["OutputDebugStringA$filt$1"]}
-{"@id":"PackageRelativeApplicationIdFromProductId","symbol_ids":["PackageRelativeApplicationIdFromProductId"]}
 {"@id":"RaiseCustomSystemEventTrigger","symbol_ids":["RaiseCustomSystemEventTrigger"]}
 {"@id":"SetConsoleNumberOfCommandsA","symbol_ids":["SetConsoleNumberOfCommandsA"]}
 {"@id":"SetProcessValidCallTargetsForMappedView","symbol_ids":["SetProcessValidCallTargetsForMappedView"]}

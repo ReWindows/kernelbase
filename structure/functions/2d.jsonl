@@ -1,8 +1,6 @@
-{"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ","symbol_ids":["??1SemaphoreValue@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z","symbol_ids":["?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z"]}
 {"@id":"?PathCchIsRootA@@YAHPEBD@Z","symbol_ids":["?PathCchIsRootA@@YAHPEBD@Z"]}
 {"@id":"?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z","symbol_ids":["?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z","WerpHeapLock"]}
-{"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z","symbol_ids":["?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"]}
 {"@id":"AutoTrace","symbol_ids":["AutoTrace"]}
 {"@id":"BasepWriteRestartState","symbol_ids":["BasepWriteRestartState"]}
 {"@id":"CreateFiberEx","symbol_ids":["CreateFiberEx"]}
@@ -19,3 +17,4 @@
 {"@id":"RemoveDllDirectory","symbol_ids":["RemoveDllDirectory"]}
 {"@id":"ValStateAddValueToSortedValues","symbol_ids":["ValStateAddValueToSortedValues"]}
 {"@id":"glGetError","symbol_ids":["glGetError"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_07c576da55dd6c8cd33b88a5da5c3e0d> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_07c576da55dd6c8cd33b88a5da5c3e0d> >::NotifyFailure"]}

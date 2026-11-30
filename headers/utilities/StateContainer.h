@@ -1,15 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 11 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 12 member(s).
 class StateContainer {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z
-    static long Create(StateSpace &, int, unsigned short const *, int, StateContainer * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Create@StateContainer@@SAJAEBV1@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z
     static long Create(StateContainer const &, unsigned short const *, int, StateContainer * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z
+    static long Create(StateSpace &, int, unsigned short const *, int, StateContainer * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z
     long CreateContainerKey(HKEY__*, unsigned short const *, unsigned long, int);

@@ -1,4 +1,5 @@
-{"@id":"?PackageIdBasicFromFullName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGIPEAIPEAE@Z","symbol_ids":["?PackageIdBasicFromFullName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGIPEAIPEAE@Z","ARI::Identity::Convert<unsigned short,unsigned short * __ptr64,unsigned short const * __ptr64,PACKAGE_ID>::PackageIdBasicFromFullName"]}
+{"@id":"<lambda_77971a3d215c58cccf46ba4e718f95a1>::operator()","symbol_ids":["<lambda_77971a3d215c58cccf46ba4e718f95a1>::operator()"]}
+{"@id":"?PackageIdBasicFromFullName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGIPEAIPEAE@Z","symbol_ids":["?PackageIdBasicFromFullName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGIPEAIPEAE@Z","ARI::Identity::Convert<unsigned short,unsigned short *,unsigned short const *,PACKAGE_ID>::PackageIdBasicFromFullName"]}
 {"@id":"CeipIsOptedIn","symbol_ids":["CeipIsOptedIn"]}
 {"@id":"EnumDynamicTimeZoneInformation","symbol_ids":["EnumDynamicTimeZoneInformation"]}
 {"@id":"GetFileMUIInfo","symbol_ids":["GetFileMUIInfo"]}

@@ -1,6 +1,5 @@
 {"@id":"??RRegValueItemFetcher@@QEAAJPEAGPEAKPEAW4tag_STATE_ITEM_TYPE@@@Z","symbol_ids":["??RRegValueItemFetcher@@QEAAJPEAGPEAKPEAW4tag_STATE_ITEM_TYPE@@@Z","RegValueItemFetcher::operator()"]}
 {"@id":"?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z","symbol_ids":["?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z","Common::String::CaseInsensitiveStartsWith"]}
-{"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z","symbol_ids":["?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z"]}
 {"@id":"BaseGetNamedObjectDirectory","symbol_ids":["BaseGetNamedObjectDirectory"]}
 {"@id":"BasepSetKernelIntegrityLabel","symbol_ids":["BasepSetKernelIntegrityLabel"]}
 {"@id":"BuildUniqueLinkName","symbol_ids":["BuildUniqueLinkName","PSFormatForDisplay","SHGetFolderPathEx"]}
@@ -16,3 +15,4 @@
 {"@id":"SwitchToFiber","symbol_ids":["SwitchToFiber"]}
 {"@id":"WaitForMultipleObjectsEx","symbol_ids":["WaitForMultipleObjectsEx"]}
 {"@id":"_RefreshCacheForUser","symbol_ids":["_RefreshCacheForUser"]}
+{"@id":"__imp_load_ConvertSidToStringSidW","symbol_ids":["__imp_load_ConvertSidToStringSidW"]}

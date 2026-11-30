@@ -1,4 +1,3 @@
-{"@id":"<lambda_7963fd5ab6aafe23cd7593b108ee510d>::operator()","symbol_ids":["<lambda_7963fd5ab6aafe23cd7593b108ee510d>::operator()"]}
 {"@id":"?DefaultDetectServer@URL@@AEAAHXZ","symbol_ids":["?DefaultDetectServer@URL@@AEAAHXZ"]}
 {"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","FileBreakServer"]}
 {"@id":"?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z","symbol_ids":["?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z"]}
@@ -12,5 +11,5 @@
 {"@id":"RtlStringCbCopyNW","symbol_ids":["RtlStringCbCopyNW"]}
 {"@id":"__imp_load_QuirkIsEnabledForPackageWorker","symbol_ids":["__imp_load_QuirkIsEnabledForPackageWorker"]}
 {"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0","symbol_ids":["`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"]}
-{"@id":"api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess","symbol_ids":["api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess","api_ms_win_security_isolationapi_l1_1_0_CreateIsolationContainer","api_ms_win_security_isolationapi_l1_1_0_DeleteIsolationContainer"]}
+{"@id":"api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess","symbol_ids":["api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess","api_ms_win_security_isolationapi_l1_1_0_CreateIsolationContainer","api_ms_win_security_isolationapi_l1_1_0_DeleteIsolationContainer","api_ms_win_security_isolationapi_l1_2_0_CreateIsolatedProcess","api_ms_win_security_isolationapi_l1_2_0_CreateIsolationContainer","api_ms_win_security_isolationapi_l1_2_0_DeleteIsolationContainer"]}
 {"@id":"memset","symbol_ids":["memset"]}

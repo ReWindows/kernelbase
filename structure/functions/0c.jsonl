@@ -1,12 +1,13 @@
-{"@id":"??_GEnabledStateManager@details@wil@@QEAAPEAXI@Z","symbol_ids":["??_GEnabledStateManager@details@wil@@QEAAPEAXI@Z"]}
+{"@id":"<lambda_6a85d19182fa0babbe75577f6b957767>::operator()","symbol_ids":["<lambda_6a85d19182fa0babbe75577f6b957767>::operator()"]}
+{"@id":"<lambda_f5591a9c62afdcb9f5360cdfc32fe7da>::operator()","symbol_ids":["<lambda_f5591a9c62afdcb9f5360cdfc32fe7da>::operator()"]}
 {"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z","symbol_ids":["?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z","CreateDUIWrapperEx"]}
 {"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z","symbol_ids":["?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"]}
 {"@id":"?NtStatusToHr@details@wil@@YAJJ@Z","symbol_ids":["?NtStatusToHr@details@wil@@YAJJ@Z"]}
 {"@id":"?Push@FindDataStack@@QEAAJPEAXPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?Push@FindDataStack@@QEAAJPEAXPEAU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z","SHUrlCreateFromPath"]}
 {"@id":"CreateTouchTooltip","symbol_ids":["CreateTouchTooltip"]}
+{"@id":"GetCurrentPackagePath2","symbol_ids":["GetCurrentPackagePath2"]}
 {"@id":"IsDialUpConnection","symbol_ids":["IsDialUpConnection","IsLanConnection"]}
-{"@id":"OpenLocalMachineInternal","symbol_ids":["OpenLocalMachineInternal"]}
 {"@id":"PerfpEnumerateInstances","symbol_ids":["PerfpEnumerateInstances"]}
 {"@id":"RegQueryInfoKeyW","symbol_ids":["RegQueryInfoKeyW"]}
 {"@id":"UpdateProcThreadAttribute","symbol_ids":["UpdateProcThreadAttribute"]}

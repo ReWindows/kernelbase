@@ -1,6 +1,6 @@
-{"@id":"<lambda_694cf3250e255c878c64dabf1ae2e40c>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_694cf3250e255c878c64dabf1ae2e40c>::<lambda_invoker_cdecl>"]}
 {"@id":"?AreOptionsValidAndOptInLongPathAwareProcess@@YA_NAEAW4PATHCCH_OPTIONS@@@Z","symbol_ids":["?AreOptionsValidAndOptInLongPathAwareProcess@@YA_NAEAW4PATHCCH_OPTIONS@@@Z","AreOptionsValidAndOptInLongPathAwareProcess"]}
 {"@id":"?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z","symbol_ids":["?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z","BreakFragment"]}
+{"@id":"?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGAEAI@Z","symbol_ids":["?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGAEAI@Z","StateRepository::Cache::Context_NoThrow::GetField"]}
 {"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"]}
 {"@id":"?IncrementStatusVersion@Internal@ARI@@YAJXZ","symbol_ids":["?IncrementStatusVersion@Internal@ARI@@YAJXZ","ARI::Internal::IncrementStatusVersion"]}
 {"@id":"?PathIsVolumeGUIDWorker@@YA_NPEBG@Z","symbol_ids":["?PathIsVolumeGUIDWorker@@YA_NPEBG@Z","PathIsVolumeGUIDWorker"]}

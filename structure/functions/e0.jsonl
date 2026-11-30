@@ -1,4 +1,4 @@
-{"@id":"?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","StateSpace::Create"]}
+{"@id":"?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z"]}
 {"@id":"?EscapePath@@YAJPEAU_UrlParts@@K0PEAVShStrW@@@Z","symbol_ids":["?EscapePath@@YAJPEAU_UrlParts@@K0PEAVShStrW@@@Z","EscapePath"]}
 {"@id":"?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z","symbol_ids":["?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z","ReservedForLocalUse::PackageIdFullFromFullNameInternal"]}
 {"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ","symbol_ids":["?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"]}
@@ -12,6 +12,7 @@
 {"@id":"RegCreateKeyExInternalA","symbol_ids":["RegCreateKeyExInternalA"]}
 {"@id":"SHRegEnumUSValueW","symbol_ids":["SHRegEnumUSValueW"]}
 {"@id":"StmReduceSize","symbol_ids":["StmReduceSize"]}
+{"@id":"TelpReadLocalSetting","symbol_ids":["TelpReadLocalSetting"]}
 {"@id":"WaitForMachinePolicyForegroundProcessingInternal","symbol_ids":["WaitForMachinePolicyForegroundProcessingInternal"]}
 {"@id":"__imp_load_DsFreePasswordCredentialsWorker","symbol_ids":["__imp_load_DsFreePasswordCredentialsWorker"]}
 {"@id":"__imp_load_RemoteRegQueryInfoKeyWrapper","symbol_ids":["__imp_load_RemoteRegQueryInfoKeyWrapper"]}

@@ -1,7 +1,8 @@
-{"@id":"??1SubscriptionList@details_abi@wil@@QEAA@XZ","symbol_ids":["??1SubscriptionList@details_abi@wil@@QEAA@XZ"]}
+{"@id":"<lambda_9f5d275f42b0c25e6f6854e2f256b3cc>::operator()","symbol_ids":["<lambda_9f5d275f42b0c25e6f6854e2f256b3cc>::operator()"]}
 {"@id":"?RtlStringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?RtlStringCchCatW@@YAJPEAG_KPEBG@Z","RtlStringCchCatW"]}
 {"@id":"ComSvcsLogError","symbol_ids":["ComSvcsLogError"]}
 {"@id":"CreateThreadpool","symbol_ids":["CreateThreadpool"]}
+{"@id":"DsGetDcNameWithAccountW","symbol_ids":["DsGetDcNameWithAccountW","InternetConvertUrlFromWireToWideChar"]}
 {"@id":"EnumResourceLanguagesExW","symbol_ids":["EnumResourceLanguagesExW"]}
 {"@id":"EnumTimeFormatsW","symbol_ids":["EnumTimeFormatsW"]}
 {"@id":"GetClassFileOrMime","symbol_ids":["GetClassFileOrMime"]}

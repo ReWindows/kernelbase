@@ -1,4 +1,5 @@
-{"@id":"<lambda_be20ccb14bbec42b2c808302b88d28cc>::operator()","symbol_ids":["<lambda_be20ccb14bbec42b2c808302b88d28cc>::operator()"]}
+{"@id":"<lambda_c8292840f99a104fdc9a675079ad7949>::operator()","symbol_ids":["<lambda_c8292840f99a104fdc9a675079ad7949>::operator()"]}
+{"@id":"??1?$AutoPtrRtlHeap@E@@QEAA@XZ","symbol_ids":["??1?$AutoPtrRtlHeap@E@@QEAA@XZ"]}
 {"@id":"?FInternalParseHttpDate@@YAHPEAU_FILETIME@@PEAU_SYSTEMTIME@@PEBD@Z","symbol_ids":["?FInternalParseHttpDate@@YAHPEAU_FILETIME@@PEAU_SYSTEMTIME@@PEBD@Z","FInternalParseHttpDate"]}
 {"@id":"?GenericMapFree@?$GenericMap@PEBGPEBG@Common@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z","symbol_ids":["?GenericMapFree@?$GenericMap@PEBGPEBG@Common@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z"]}
 {"@id":"BasepFindPrefixAlias","symbol_ids":["BasepFindPrefixAlias"]}

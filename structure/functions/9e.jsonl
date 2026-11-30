@@ -3,6 +3,7 @@
 {"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z","symbol_ids":["?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z","Common::SidHelper::GetUserSidFromToken"]}
 {"@id":"BaseRegQueryAndMergeValues","symbol_ids":["BaseRegQueryAndMergeValues"]}
 {"@id":"BaseValidateDns","symbol_ids":["BaseValidateDns"]}
+{"@id":"BasepIsCopyOverSMB311OrNewer","symbol_ids":["BasepIsCopyOverSMB311OrNewer"]}
 {"@id":"CallNamedPipeW","symbol_ids":["CallNamedPipeW"]}
 {"@id":"CheckRemoteDebuggerPresent","symbol_ids":["CheckRemoteDebuggerPresent"]}
 {"@id":"GetPackagesByPackageFamily","symbol_ids":["GetPackagesByPackageFamily"]}

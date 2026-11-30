@@ -1,13 +1,11 @@
 {"@id":"<lambda_5921d625efd3ca33b512380b05209ccb>::operator()","symbol_ids":["<lambda_5921d625efd3ca33b512380b05209ccb>::operator()"]}
-{"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ","symbol_ids":["?GetLastErrorFailHr@details@wil@@YAJXZ"]}
-{"@id":"?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetStateSettingsFolder"]}
+{"@id":"?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z"]}
 {"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z","symbol_ids":["?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"]}
 {"@id":"BasepCopyFileCallbackNew$fin$0","symbol_ids":["BasepCopyFileCallbackNew$fin$0"]}
 {"@id":"CallEnclave","symbol_ids":["CallEnclave"]}
 {"@id":"GetDynamicTimeZoneInformationEffectiveYears","symbol_ids":["GetDynamicTimeZoneInformationEffectiveYears"]}
 {"@id":"GetGPOListInternalA","symbol_ids":["GetGPOListInternalA"]}
 {"@id":"GetStringTypeW","symbol_ids":["GetStringTypeW"]}
-{"@id":"GetSystemTimeAndBias","symbol_ids":["GetSystemTimeAndBias"]}
 {"@id":"GetTimeZoneInformationForYear","symbol_ids":["GetTimeZoneInformationForYear"]}
 {"@id":"InitializeCtrlHandling","symbol_ids":["InitializeCtrlHandling"]}
 {"@id":"IsApiSetImplemented","symbol_ids":["IsApiSetImplemented"]}

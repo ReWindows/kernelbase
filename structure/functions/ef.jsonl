@@ -1,8 +1,6 @@
-{"@id":"<lambda_cb68dd66dde55f3155a4758b2bcf9086>::operator()","symbol_ids":["<lambda_cb68dd66dde55f3155a4758b2bcf9086>::operator()"]}
 {"@id":"??4?$AutoPtr@U_SID@@$1??$AutoPtrDeallocate@U_SID@@@Common@@YAXPEAU1@@Z@Common@@QEAAPEAU_SID@@PEAU2@@Z","symbol_ids":["??4?$AutoPtr@U_SID@@$1??$AutoPtrDeallocate@U_SID@@@Common@@YAXPEAU1@@Z@Common@@QEAAPEAU_SID@@PEAU2@@Z"]}
 {"@id":"?CheckForRemovableMediaEfsEncryption@TrustLabelAceHelpers@@CAJPEAXPEA_N@Z","symbol_ids":["?CheckForRemovableMediaEfsEncryption@TrustLabelAceHelpers@@CAJPEAXPEA_N@Z","TrustLabelAceHelpers::CheckForRemovableMediaEfsEncryption"]}
 {"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z","symbol_ids":["?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z"]}
-{"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
 {"@id":"?_PrivCreateRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKK0@Z","symbol_ids":["?_PrivCreateRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKK0@Z"]}
 {"@id":"AppXLookupMoniker","symbol_ids":["AppXLookupMoniker"]}
 {"@id":"BaseSetNetbiosName","symbol_ids":["BaseSetNetbiosName"]}
@@ -11,7 +9,6 @@
 {"@id":"CsrBasepNlsGetUserInfo","symbol_ids":["CsrBasepNlsGetUserInfo"]}
 {"@id":"EnumFindResource","symbol_ids":["EnumFindResource"]}
 {"@id":"EnumProcesses","symbol_ids":["EnumProcesses","K32EnumProcesses"]}
-{"@id":"GetDeviceVolatileMemoryKb","symbol_ids":["GetDeviceVolatileMemoryKb"]}
 {"@id":"GetSharedLocalFolder","symbol_ids":["GetSharedLocalFolder"]}
 {"@id":"KIsSideloadingEnabled","symbol_ids":["KIsSideloadingEnabled"]}
 {"@id":"McTemplateU0jqq","symbol_ids":["McTemplateU0jqq"]}
@@ -21,3 +18,4 @@
 {"@id":"StrStrA","symbol_ids":["StrStrA"]}
 {"@id":"UrlHashW","symbol_ids":["UrlHashW"]}
 {"@id":"__dllonexit3$fin$0","symbol_ids":["__dllonexit3$fin$0"]}
+{"@id":"wil::details::lambda_call<<lambda_56a190c169988750062340fc23aeb958> >::~lambda_call<<lambda_56a190c169988750062340fc23aeb958> >","symbol_ids":["wil::details::lambda_call<<lambda_56a190c169988750062340fc23aeb958> >::~lambda_call<<lambda_56a190c169988750062340fc23aeb958> >"]}

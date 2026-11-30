@@ -1,6 +1,4 @@
-{"@id":"<lambda_c3988caabe1adf69c9d7980cc5498ce5>::operator()","symbol_ids":["<lambda_c3988caabe1adf69c9d7980cc5498ce5>::operator()"]}
 {"@id":"?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z","ARI::Internal::GetSystemMetadataPathForPackageFamily"]}
-{"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z","symbol_ids":["?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"]}
 {"@id":"AddTimeZoneRule","symbol_ids":["AddTimeZoneRule"]}
 {"@id":"DirBind","symbol_ids":["DirBind","DirCompare","DirList"]}
 {"@id":"FindNextStorageTypeExAsync","symbol_ids":["FindNextStorageTypeExAsync"]}
@@ -11,3 +9,4 @@
 {"@id":"GetThreadDescription","symbol_ids":["GetThreadDescription"]}
 {"@id":"McGenEventRegister","symbol_ids":["McGenEventRegister"]}
 {"@id":"SetSecurityDescriptorOwner","symbol_ids":["SetSecurityDescriptorOwner"]}
+{"@id":"sqlite3_db_config","symbol_ids":["sqlite3_db_config","sqlite3_vtab_config"]}

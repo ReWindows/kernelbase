@@ -1,10 +1,9 @@
 {"@id":"?CreateMappingsRegistryKey@AppContainerRegistration@@CAJPEBU_GUID@@AEAVRegistryKey@Common@@PEBGPEAXPEAV34@PEAG@Z","symbol_ids":["?CreateMappingsRegistryKey@AppContainerRegistration@@CAJPEBU_GUID@@AEAVRegistryKey@Common@@PEBGPEAXPEAV34@PEAG@Z"]}
-{"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
 {"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"]}
-{"@id":"?UpdateRegistryKeyAcls@AppXMiniRepository@@CAJPEAX00AEAVRegistryKey@Common@@@Z","symbol_ids":["?UpdateRegistryKeyAcls@AppXMiniRepository@@CAJPEAX00AEAVRegistryKey@Common@@@Z"]}
 {"@id":"?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z","symbol_ids":["?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z","_PrivOpenNonRelativeUSKeyW"]}
 {"@id":"BasepConvertMitigationPolicyFlags","symbol_ids":["BasepConvertMitigationPolicyFlags"]}
 {"@id":"CheckAllowDecryptedRemoteDestinationPolicy","symbol_ids":["CheckAllowDecryptedRemoteDestinationPolicy"]}
+{"@id":"GetCurrentPackageInfo2","symbol_ids":["GetCurrentPackageInfo2"]}
 {"@id":"GetExeName","symbol_ids":["GetExeName"]}
 {"@id":"MapTraditionalSimplified","symbol_ids":["MapTraditionalSimplified"]}
 {"@id":"NullTerminateRegSzString","symbol_ids":["NullTerminateRegSzString"]}

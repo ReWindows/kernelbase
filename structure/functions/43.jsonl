@@ -1,5 +1,4 @@
-{"@id":"??1AutoHandle@Common@@QEAA@XZ","symbol_ids":["??1AutoHandle@Common@@QEAA@XZ","Common::AutoHandle::~AutoHandle"]}
-{"@id":"?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z","symbol_ids":["?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z","StateAtom::Create"]}
+{"@id":"?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z","symbol_ids":["?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z"]}
 {"@id":"?PathCchCanonicalizeEx@@YAJPEAG_KPEBGW4PATHCCH_OPTIONS@@@Z","symbol_ids":["?PathCchCanonicalizeEx@@YAJPEAG_KPEBGW4PATHCCH_OPTIONS@@@Z","PathCchCanonicalizeEx"]}
 {"@id":"?WerpAddMetadataToPEB@@YAJPEAU_WER_METADATA@@@Z","symbol_ids":["?WerpAddMetadataToPEB@@YAJPEAU_WER_METADATA@@@Z"]}
 {"@id":"CreateFileMappingFromApp","symbol_ids":["CreateFileMappingFromApp"]}
@@ -15,4 +14,5 @@
 {"@id":"StrDupA","symbol_ids":["StrDupA"]}
 {"@id":"SwitchedRegCloseKeyNoRaiseUMException_WinBLUE","symbol_ids":["SwitchedRegCloseKeyNoRaiseUMException_WinBLUE"]}
 {"@id":"WaitForDebugEventWorker","symbol_ids":["WaitForDebugEventWorker"]}
+{"@id":"__imp_load_SRCache_Free","symbol_ids":["__imp_load_SRCache_Free"]}
 {"@id":"lstrcmp","symbol_ids":["lstrcmp","lstrcmpA"]}

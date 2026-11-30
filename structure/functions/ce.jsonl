@@ -1,12 +1,11 @@
 {"@id":"??_GCryptoProvider@Common@@QEAAPEAXI@Z","symbol_ids":["??_GCryptoProvider@Common@@QEAAPEAXI@Z"]}
 {"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
-{"@id":"?GetPackagePath_LocalMachine@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetPackagePath_LocalMachine@ARI@@YAJPEBGPEAIPEAG@Z","ARI::GetPackagePath_LocalMachine"]}
-{"@id":"?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z","symbol_ids":["?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z","ARI::GetPackagePath_Read"]}
 {"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ","symbol_ids":["?RtlDllShutdownInProgress@details@wil@@YAEXZ"]}
 {"@id":"?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z","symbol_ids":["?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z"]}
 {"@id":"AddMandatoryAce","symbol_ids":["AddMandatoryAce"]}
 {"@id":"CreateWaitableTimerExW","symbol_ids":["CreateWaitableTimerExW"]}
 {"@id":"GetSecurityDescriptorControl","symbol_ids":["GetSecurityDescriptorControl"]}
+{"@id":"InstallPrinterDriverFromPackageW","symbol_ids":["InstallPrinterDriverFromPackageW","IsUrlCacheEntryExpiredA","IsUrlCacheEntryExpiredW"]}
 {"@id":"LogRuntimePackageFamilyRegistryCorrupt","symbol_ids":["LogRuntimePackageFamilyRegistryCorrupt"]}
 {"@id":"ReadSettingsCache","symbol_ids":["ReadSettingsCache"]}
 {"@id":"TzSpecificLocalTimeToSystemTime","symbol_ids":["TzSpecificLocalTimeToSystemTime"]}

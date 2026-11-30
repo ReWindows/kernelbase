@@ -1,4 +1,5 @@
 {"@id":"<lambda_de60afcaebfad0251941b14b9f500853>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_de60afcaebfad0251941b14b9f500853>::<lambda_invoker_cdecl>"]}
+{"@id":"?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","symbol_ids":["?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z"]}
 {"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@ByteBuffer@Common@@QEAAJK@Z","Common::ByteBuffer::SetLength"]}
 {"@id":"AppXGetApplicationData","symbol_ids":["AppXGetApplicationData"]}
 {"@id":"BasepCopyAdjustChunkSize","symbol_ids":["BasepCopyAdjustChunkSize"]}

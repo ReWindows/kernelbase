@@ -1,5 +1,6 @@
 {"@id":"?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z","symbol_ids":["?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z"]}
 {"@id":"?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z","symbol_ids":["?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"]}
+{"@id":"?RtlAcquireSRWLockShared@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z","symbol_ids":["?RtlAcquireSRWLockShared@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z"]}
 {"@id":"AccessCheck","symbol_ids":["AccessCheck"]}
 {"@id":"AcmEngineCreate","symbol_ids":["AcmEngineCreate","AcmEngineGenerateMigXml"]}
 {"@id":"BaseDllFreeResourceId","symbol_ids":["BaseDllFreeResourceId"]}
@@ -9,7 +10,6 @@
 {"@id":"GetEightBitStringToUnicodeSizeRoutine","symbol_ids":["GetEightBitStringToUnicodeSizeRoutine"]}
 {"@id":"GetSecurityDescriptorGroup","symbol_ids":["GetSecurityDescriptorGroup"]}
 {"@id":"PackageFamilyNameFromFullNameA","symbol_ids":["PackageFamilyNameFromFullNameA"]}
-{"@id":"PackageIdFromProductId","symbol_ids":["PackageIdFromProductId"]}
 {"@id":"ParseURLA","symbol_ids":["ParseURLA"]}
 {"@id":"PathSearchAndQualifyW","symbol_ids":["PathSearchAndQualifyW"]}
 {"@id":"RegDeleteKeyExW","symbol_ids":["RegDeleteKeyExW"]}
@@ -17,3 +17,4 @@
 {"@id":"SignalObjectAndWait$fin$0","symbol_ids":["SignalObjectAndWait$fin$0"]}
 {"@id":"`anonymous namespace'::FindFileHandle::Close","symbol_ids":["`anonymous namespace'::FindFileHandle::Close"]}
 {"@id":"ext_ms_win_sensors_utilities_private_l1_1_2_IsKeyPresentInPropertyList","symbol_ids":["ext_ms_win_sensors_utilities_private_l1_1_2_IsKeyPresentInPropertyList","ext_ms_win_sensors_utilities_private_l1_1_3_IsKeyPresentInPropertyList"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_e5ff25e01e0041ec71627f397b1b62de> >::~ThreadFailureCallbackFn<<lambda_e5ff25e01e0041ec71627f397b1b62de> >","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_e5ff25e01e0041ec71627f397b1b62de> >::~ThreadFailureCallbackFn<<lambda_e5ff25e01e0041ec71627f397b1b62de> >"]}

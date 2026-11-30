@@ -1,7 +1,6 @@
 {"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z","BreakScheme"]}
 {"@id":"?CountSlashes@@YAKPEAPEBG@Z","symbol_ids":["?CountSlashes@@YAKPEAPEBG@Z"]}
 {"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ","symbol_ids":["?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"]}
-{"@id":"?OpenAppxKey@StateChangeNotification@@CAJPEAPEAUHKEY__@@@Z","symbol_ids":["?OpenAppxKey@StateChangeNotification@@CAJPEAPEAUHKEY__@@@Z"]}
 {"@id":"CtrlRoutine$fin$0","symbol_ids":["CtrlRoutine$fin$0"]}
 {"@id":"EnterSynchronizationBarrier","symbol_ids":["EnterSynchronizationBarrier"]}
 {"@id":"FindStringOrdinal","symbol_ids":["FindStringOrdinal"]}

@@ -1,4 +1,3 @@
-{"@id":"??0AutoNoImpersonateDuringScope@Common@@QEAA@XZ","symbol_ids":["??0AutoNoImpersonateDuringScope@Common@@QEAA@XZ"]}
 {"@id":"?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z","symbol_ids":["?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z"]}
 {"@id":"?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z","symbol_ids":["?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z","Common::StringBuilder::InsertChars"]}
 {"@id":"?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z","symbol_ids":["?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z","SHUrlParse"]}
@@ -12,6 +11,7 @@
 {"@id":"FillConsoleOutputCharacterW","symbol_ids":["FillConsoleOutputCharacterW"]}
 {"@id":"GetCurrentExpressionId","symbol_ids":["GetCurrentExpressionId"]}
 {"@id":"GetFallbackRegionDisplayName","symbol_ids":["GetFallbackRegionDisplayName"]}
+{"@id":"GetSystemLeapSecondInformation","symbol_ids":["GetSystemLeapSecondInformation"]}
 {"@id":"GetTzSpecificTimeBias","symbol_ids":["GetTzSpecificTimeBias"]}
 {"@id":"KGetUnlockSetting","symbol_ids":["KGetUnlockSetting"]}
 {"@id":"OpenThread","symbol_ids":["OpenThread"]}
@@ -19,3 +19,4 @@
 {"@id":"RegCreateKeyExW#1","symbol_ids":["RegCreateKeyExW"]}
 {"@id":"SetCommConfig","symbol_ids":["SetCommConfig"]}
 {"@id":"`WerpAddGatherToPEB'::`1'::fin$0","symbol_ids":["`WerpAddGatherToPEB'::`1'::fin$0"]}
+{"@id":"wil::details::lambda_call<<lambda_d63ffb1015535a097a2a550b8dbdc9aa> >::~lambda_call<<lambda_d63ffb1015535a097a2a550b8dbdc9aa> >","symbol_ids":["wil::details::lambda_call<<lambda_d63ffb1015535a097a2a550b8dbdc9aa> >::~lambda_call<<lambda_d63ffb1015535a097a2a550b8dbdc9aa> >"]}

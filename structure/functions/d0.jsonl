@@ -1,6 +1,7 @@
 {"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCchPrintfW@@YAJPEAG_KPEBGZZ","StringCchPrintfW"]}
 {"@id":"BaseSetDnsName","symbol_ids":["BaseSetDnsName"]}
+{"@id":"DsGetDcSiteCoverageW","symbol_ids":["DsGetDcSiteCoverageW"]}
 {"@id":"GetSecurityDescriptorOwner","symbol_ids":["GetSecurityDescriptorOwner"]}
 {"@id":"LoadStringW","symbol_ids":["LoadStringW"]}
 {"@id":"LocalOpenDynData","symbol_ids":["LocalOpenDynData","RegLoadMUIStringA","SfpDeleteCatalog","SfpInstallCatalog"]}

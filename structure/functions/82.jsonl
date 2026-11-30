@@ -1,3 +1,4 @@
+{"@id":"<lambda_0af70b5b0de2cb0dfbf2ad1b9ebcd6cb>::operator()","symbol_ids":["<lambda_0af70b5b0de2cb0dfbf2ad1b9ebcd6cb>::operator()"]}
 {"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z","symbol_ids":["?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z","ARI::DependencyMiniRepository::Open"]}
 {"@id":"ClosePrivateNamespace","symbol_ids":["ClosePrivateNamespace"]}
 {"@id":"DnsNameCompareEx_W","symbol_ids":["DnsNameCompareEx_W"]}
@@ -12,4 +13,3 @@
 {"@id":"RegUnLoadKeyA","symbol_ids":["RegUnLoadKeyA"]}
 {"@id":"SHRegCloseUSKey","symbol_ids":["SHRegCloseUSKey"]}
 {"@id":"__imp_load_DsMakePasswordCredentialsWWorker","symbol_ids":["__imp_load_DsMakePasswordCredentialsWWorker"]}
-{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_ae51460c218626b52ce943698ed1c3cc> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_ae51460c218626b52ce943698ed1c3cc> >::NotifyFailure"]}

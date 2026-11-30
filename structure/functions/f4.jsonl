@@ -3,6 +3,7 @@
 {"@id":"AppXGetPackageCapabilities","symbol_ids":["AppXGetPackageCapabilities"]}
 {"@id":"CreateFileMappingW","symbol_ids":["CreateFileMappingW"]}
 {"@id":"CreatePrivateObjectSecurity","symbol_ids":["CreatePrivateObjectSecurity"]}
+{"@id":"CreatePseudoConsoleAsUser","symbol_ids":["CreatePseudoConsoleAsUser"]}
 {"@id":"EnumSystemLocalesW","symbol_ids":["EnumSystemLocalesW"]}
 {"@id":"GetConsoleInputExeNameW$fin$0","symbol_ids":["GetConsoleInputExeNameW$fin$0"]}
 {"@id":"GetExitCodeProcess","symbol_ids":["GetExitCodeProcess"]}

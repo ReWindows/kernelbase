@@ -1,6 +1,4 @@
-{"@id":"<lambda_3afcffc299c33b5df6a6ff9b0003b491>::operator()","symbol_ids":["<lambda_3afcffc299c33b5df6a6ff9b0003b491>::operator()"]}
 {"@id":"?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z","symbol_ids":["?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z","BlendPath"]}
-{"@id":"?Destroy@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?Destroy@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"]}
 {"@id":"AppXPostSuccessExtension","symbol_ids":["AppXPostSuccessExtension"]}
 {"@id":"CoCreateInstance","symbol_ids":["CoCreateInstance","CoGetClassObject","CoreQueryWindowServiceEx","CreateEndpointPairFromSockAddrs","CreateInfoTipFromItem","CreateStorageItemFromShellItem_FullTrustCaller_ForPackage","FindMatchingContactEx","FindMatchingContactEx2","PSCreateAdapterFromObjects","PSCreateMemoryPropertyStoreFromSerializedData","PSCreateSimplePropertyChange","PSGetItemPropertyHandlerWithCreateObject","SHBindToFolderIDListParentEx","SHBindToObject","SHCreateDelegatingTransfer","SHCreateFileDataObject","SHCreateItemFromRelativeName","SHCreateItemInKnownFolder","SHCreateItemWithParent","SHCreatePropertyBagOnRegKey","SHCreateShellItemArray","SHEnumClassesOfCategories","SHGetFolderLocation","SHGetKnownFolderItem","SHGetPropertyStoreFromParsingName","SHGetViewStatePropertyBag","StgMakeUniqueName"]}
 {"@id":"CreateSymbolicLinkW","symbol_ids":["CreateSymbolicLinkW"]}
@@ -8,7 +6,6 @@
 {"@id":"DuplicateKey","symbol_ids":["DuplicateKey"]}
 {"@id":"FlushConsoleInputBuffer","symbol_ids":["FlushConsoleInputBuffer"]}
 {"@id":"GetApplicationRestartSettings","symbol_ids":["GetApplicationRestartSettings"]}
-{"@id":"GetSystemGlobalData","symbol_ids":["GetSystemGlobalData"]}
 {"@id":"GetTimeFormatA","symbol_ids":["GetTimeFormatA"]}
 {"@id":"LocalFree","symbol_ids":["LocalFree"]}
 {"@id":"PrivilegedServiceAuditAlarmW","symbol_ids":["PrivilegedServiceAuditAlarmW"]}
@@ -17,4 +14,3 @@
 {"@id":"Wow64FindModuleEx","symbol_ids":["Wow64FindModuleEx"]}
 {"@id":"__imp_load_CheckForReadOnlyResourceFilter","symbol_ids":["__imp_load_CheckForReadOnlyResourceFilter"]}
 {"@id":"__imp_load_SetVolumeMountPointWStub","symbol_ids":["__imp_load_SetVolumeMountPointWStub"]}
-{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_d8b028ba3444d213739e7cc09140c849> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_d8b028ba3444d213739e7cc09140c849> >::NotifyFailure"]}

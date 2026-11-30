@@ -1,10 +1,10 @@
-{"@id":"<lambda_d8b028ba3444d213739e7cc09140c849>::operator()","symbol_ids":["<lambda_d8b028ba3444d213739e7cc09140c849>::operator()"]}
-{"@id":"?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","StateChangeNotification::WriteStateName"]}
+{"@id":"?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"]}
 {"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z"]}
 {"@id":"BasepInitializeFindFileHandle","symbol_ids":["BasepInitializeFindFileHandle"]}
 {"@id":"CharNextA#1","symbol_ids":["CharNextA"]}
 {"@id":"DCompositionCreateCrossDeviceVisualHandle","symbol_ids":["DCompositionCreateCrossDeviceVisualHandle"]}
 {"@id":"DestroyCPHashNode","symbol_ids":["DestroyCPHashNode"]}
+{"@id":"DsAddressToSiteNamesW","symbol_ids":["DsAddressToSiteNamesW","NetpLsaOpenSecret","WebCreateHttpRequest","WebQueryHttpResponseReasonPhrase"]}
 {"@id":"FindTimeZoneCache","symbol_ids":["FindTimeZoneCache"]}
 {"@id":"GetCurrentActCtx","symbol_ids":["GetCurrentActCtx"]}
 {"@id":"GetModuleBaseNameW","symbol_ids":["GetModuleBaseNameW","K32GetModuleBaseNameW"]}
@@ -20,3 +20,4 @@
 {"@id":"SetUserGeoName","symbol_ids":["SetUserGeoName"]}
 {"@id":"__imp_load_GetCurrentActCtxWorker","symbol_ids":["__imp_load_GetCurrentActCtxWorker"]}
 {"@id":"__imp_load_PerfRegQueryValue","symbol_ids":["__imp_load_PerfRegQueryValue"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0af70b5b0de2cb0dfbf2ad1b9ebcd6cb> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_0af70b5b0de2cb0dfbf2ad1b9ebcd6cb> >::NotifyFailure"]}

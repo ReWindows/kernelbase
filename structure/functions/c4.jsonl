@@ -1,5 +1,4 @@
-{"@id":"<lambda_908a8638ee57663e6e5e2bade2982202>::operator()","symbol_ids":["<lambda_908a8638ee57663e6e5e2bade2982202>::operator()"]}
-{"@id":"?ValidateType@SettingsTypeSystem@@SAJW4tag_STATE_VALUE_TYPE@@I@Z","symbol_ids":["?ValidateType@SettingsTypeSystem@@SAJW4tag_STATE_VALUE_TYPE@@I@Z","SettingsTypeSystem::ValidateType"]}
+{"@id":"?ValidateType@SettingsTypeSystem@@SAJW4tag_STATE_VALUE_TYPE@@I@Z","symbol_ids":["?ValidateType@SettingsTypeSystem@@SAJW4tag_STATE_VALUE_TYPE@@I@Z"]}
 {"@id":"BaseMarkFileForDelete","symbol_ids":["BaseMarkFileForDelete"]}
 {"@id":"CompareStringOrdinalCounted","symbol_ids":["CompareStringOrdinalCounted"]}
 {"@id":"GetApplicationUserModelIdFromToken","symbol_ids":["GetApplicationUserModelIdFromToken"]}

@@ -8,5 +8,6 @@
 {"@id":"MakeLocHashNodeFromSystemLocale","symbol_ids":["MakeLocHashNodeFromSystemLocale"]}
 {"@id":"__imp_load_BasepConstructSxsCreateProcessMessage","symbol_ids":["__imp_load_BasepConstructSxsCreateProcessMessage"]}
 {"@id":"__imp_load_RemoteRegQueryMultipleValues2Wrapper","symbol_ids":["__imp_load_RemoteRegQueryMultipleValues2Wrapper"]}
+{"@id":"__imp_load_SRCacheManager_Close","symbol_ids":["__imp_load_SRCacheManager_Close"]}
 {"@id":"__imp_load_ZombifyActCtxWorker","symbol_ids":["__imp_load_ZombifyActCtxWorker"]}
 {"@id":"memcmp","symbol_ids":["memcmp"]}

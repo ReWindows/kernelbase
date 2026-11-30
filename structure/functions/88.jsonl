@@ -1,5 +1,5 @@
-{"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z","symbol_ids":["?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z","StateContainer::DuplicateObject"]}
-{"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z","symbol_ids":["?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z","StateSpace::GetStateFolder"]}
+{"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z","symbol_ids":["?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z"]}
+{"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z","symbol_ids":["?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"]}
 {"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z","symbol_ids":["?PathCchStripToRootA@@YAJPEAD_K@Z"]}
 {"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z","symbol_ids":["?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"]}
 {"@id":"BaseDllMapResourceIdW$fin$0","symbol_ids":["BaseDllMapResourceIdW$fin$0"]}
@@ -11,4 +11,3 @@
 {"@id":"VariantInit","symbol_ids":["VariantInit"]}
 {"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName","symbol_ids":["`anonymous namespace'::IsoPrefixScopeQualifierToName"]}
 {"@id":"lstrcpyn","symbol_ids":["lstrcpyn","lstrcpynA"]}
-{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_99f23f91b2286eab4e8edf882d0000b1> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_99f23f91b2286eab4e8edf882d0000b1> >::NotifyFailure"]}

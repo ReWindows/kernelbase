@@ -1,5 +1,3 @@
-{"@id":"<lambda_b016f156097499cf06449bf0fa5513f3>::operator()","symbol_ids":["<lambda_b016f156097499cf06449bf0fa5513f3>::operator()"]}
-{"@id":"?wil_details_RecordCachedUsage@@YAXIPEATwil_details_FeaturePropertyCache@@P6AXIIIPEBD@Z@Z","symbol_ids":["?wil_details_RecordCachedUsage@@YAXIPEATwil_details_FeaturePropertyCache@@P6AXIIIPEBD@Z@Z"]}
 {"@id":"GdipGetCompositingMode","symbol_ids":["GdipGetCompositingMode","GdipGetFontSize","GdipGetFontStyle","GdipGetImageEncodersSize","GdipGetImageFlags","GdipGetImageHorizontalResolution","GdipGetImageVerticalResolution","GdipGetPropertyCount","GdipGetTextContrast","GdipGetTextRenderingHint","GdipIsClipEmpty"]}
 {"@id":"GetComputerNameExW","symbol_ids":["GetComputerNameExW"]}
 {"@id":"GetRegistryValueWithFallbackW","symbol_ids":["GetRegistryValueWithFallbackW"]}

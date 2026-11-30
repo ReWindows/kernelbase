@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":906276,"/size":156,"@id":"?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10880,"/size":1048,"@id":"GetPhysicallyInstalledSystemMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818816,"/size":800,"@id":"Internal_EnumSystemCodePages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493864,"/size":24,"@id":"IsLocaleRegionEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618341,"/size":153,"@id":"PrivCopyFileExW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574636,"/size":308,"@id":"RetrieveFinalPathName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10800,"/size":80,"@id":"VirtualUnlockEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1081168,"/size":35,"@id":"WdiGetProgress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307220,"/size":89,"@id":"?wil_details_FeaturePropertyCache_ReportUsageToService@@YAXPEATwil_details_FeaturePropertyCache@@IPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324432,"/size":1072,"@id":"GetPhysicallyInstalledSystemMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808240,"/size":784,"@id":"Internal_EnumSystemCodePages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482120,"/size":24,"@id":"IsLocaleRegionEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596916,"/size":153,"@id":"PrivCopyFileExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480000,"/size":80,"@id":"VirtualUnlockEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069008,"/size":35,"@id":"WdiGetProgress"}

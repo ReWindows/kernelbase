@@ -1,8 +1,5 @@
 {"@id":"?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z","symbol_ids":["?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z"]}
-{"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ","symbol_ids":["?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"]}
-{"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z","symbol_ids":["?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"]}
 {"@id":"?_StrCmpNMixed@@YAHPEBDPEBGK@Z","symbol_ids":["?_StrCmpNMixed@@YAHPEBDPEBGK@Z"]}
-{"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z","symbol_ids":["?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"]}
 {"@id":"BaseRegConstructUserClassPrefix","symbol_ids":["BaseRegConstructUserClassPrefix"]}
 {"@id":"BasepGetModuleHandleExParameterValidation","symbol_ids":["BasepGetModuleHandleExParameterValidation"]}
 {"@id":"ConvertToAutoInheritPrivateObjectSecurity","symbol_ids":["ConvertToAutoInheritPrivateObjectSecurity"]}
@@ -14,12 +11,10 @@
 {"@id":"HeapUnlock","symbol_ids":["HeapUnlock"]}
 {"@id":"InternetTimeFromSystemTimeA","symbol_ids":["InternetTimeFromSystemTimeA"]}
 {"@id":"NlsClearUserOverrides","symbol_ids":["NlsClearUserOverrides"]}
-{"@id":"OpenPerformanceDataInternal","symbol_ids":["OpenPerformanceDataInternal"]}
 {"@id":"PerfpRegisterEventProvider","symbol_ids":["PerfpRegisterEventProvider"]}
 {"@id":"QuirkGetData2","symbol_ids":["QuirkGetData2"]}
 {"@id":"RegOpenKeyExW","symbol_ids":["RegOpenKeyExW"]}
 {"@id":"SHUnicodeToAnsiCP","symbol_ids":["SHUnicodeToAnsiCP"]}
 {"@id":"SetProcessAffinityUpdateMode","symbol_ids":["SetProcessAffinityUpdateMode"]}
-{"@id":"SettingSync_GetLocalBackupPath","symbol_ids":["SettingSync_GetLocalBackupPath"]}
 {"@id":"ValidateAppXAliasFallback","symbol_ids":["ValidateAppXAliasFallback"]}
 {"@id":"WdiGetQueuedResolutionExpirationDate","symbol_ids":["WdiGetQueuedResolutionExpirationDate","WdiGetScenarioInstanceCreatedDate"]}

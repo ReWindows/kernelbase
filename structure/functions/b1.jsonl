@@ -1,5 +1,6 @@
+{"@id":"<lambda_3cba297c5577590c6e7ef85b41f5b6a9>::operator()","symbol_ids":["<lambda_3cba297c5577590c6e7ef85b41f5b6a9>::operator()"]}
 {"@id":"<lambda_896d9454be5b4d82144fddfe349bd208>::operator()","symbol_ids":["<lambda_896d9454be5b4d82144fddfe349bd208>::operator()"]}
-{"@id":"?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z","symbol_ids":["?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z","StateContainer::DeleteContainerKey"]}
+{"@id":"?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z","symbol_ids":["?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z"]}
 {"@id":"?Return_NtStatusMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ","symbol_ids":["?Return_NtStatusMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"]}
 {"@id":"AreThereVisibleLogoffScriptsInternal","symbol_ids":["AreThereVisibleLogoffScriptsInternal"]}
 {"@id":"CharNextA","symbol_ids":["CharNextA"]}

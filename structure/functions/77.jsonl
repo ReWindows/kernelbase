@@ -5,7 +5,6 @@
 {"@id":"AppXLookupPerMachineValue","symbol_ids":["AppXLookupPerMachineValue"]}
 {"@id":"AvCreateTaskIndex","symbol_ids":["AvCreateTaskIndex","CSCFindFirstFileForSidW","CreateEnlistment","CreateResourceManager","CreateTransaction","CreateTransactionManager","CryptCATOpen","DevObjCreateClassDeviceInfoList","DialogBoxIndirectParamA","DialogBoxParamA","DialogBoxParamW","GetTraceLoggerHandle","IcmpCreateFile","NsiConnectToServer","OpenTraceW","SetupDiCreateDevRegKeyW","SetupDiCreateDeviceInfoList","SetupDiCreateDeviceInfoListExW","SetupDiCreateDeviceInterfaceRegKeyW","SetupDiGetClassDevsA","SetupDiGetClassDevsExW","SetupDiGetClassDevsW","SetupDiOpenClassRegKey","SetupDiOpenClassRegKeyExA","SetupDiOpenClassRegKeyExW","SetupDiOpenDevRegKey","SetupDiOpenDeviceInterfaceRegKey","SetupOpenFileQueue","SetupOpenInfFileA","SetupOpenInfFileW","SetupOpenMasterInf","WSASocketA","WSASocketW","accept"]}
 {"@id":"DsWriteNgcKeyW","symbol_ids":["DsWriteNgcKeyW"]}
-{"@id":"GetAMSubtypeFromD3DFormat","symbol_ids":["GetAMSubtypeFromD3DFormat"]}
 {"@id":"GetCPInfoExW","symbol_ids":["GetCPInfoExW"]}
 {"@id":"GetExtensionProperty","symbol_ids":["GetExtensionProperty"]}
 {"@id":"GetSystemInfo","symbol_ids":["GetSystemInfo"]}

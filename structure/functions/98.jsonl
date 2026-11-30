@@ -1,4 +1,3 @@
-{"@id":"<lambda_f889e8bdd24e6cca06d7007ad2fd0f0e>::operator()","symbol_ids":["<lambda_f889e8bdd24e6cca06d7007ad2fd0f0e>::operator()"]}
 {"@id":"?IsFileSystemObjectTrustable@TrustLabelAceHelpers@@SAJPEBGPEAX_N22PEA_N@Z","symbol_ids":["?IsFileSystemObjectTrustable@TrustLabelAceHelpers@@SAJPEBGPEAX_N22PEA_N@Z"]}
 {"@id":"BasepWriteRestartState$fin$0","symbol_ids":["BasepWriteRestartState$fin$0"]}
 {"@id":"CloseStateAtom","symbol_ids":["CloseStateAtom"]}
@@ -15,3 +14,4 @@
 {"@id":"WaitForDebugEventEx","symbol_ids":["WaitForDebugEventEx"]}
 {"@id":"WerpLaunchAeDebug","symbol_ids":["WerpLaunchAeDebug"]}
 {"@id":"__imp_load_GetTimeFormatAWorker","symbol_ids":["__imp_load_GetTimeFormatAWorker"]}
+{"@id":"wil::details::lambda_call<<lambda_32c94dc2cd55a4f257be734e37ae2210> >::~lambda_call<<lambda_32c94dc2cd55a4f257be734e37ae2210> >","symbol_ids":["wil::details::lambda_call<<lambda_32c94dc2cd55a4f257be734e37ae2210> >::~lambda_call<<lambda_32c94dc2cd55a4f257be734e37ae2210> >"]}

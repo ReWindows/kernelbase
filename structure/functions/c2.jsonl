@@ -1,6 +1,8 @@
+{"@id":"??$?0PEAU_ACL@@$$V@?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_ACL@@P6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@$$QEAPEAU_ACL@@@Z","symbol_ids":["??$?0PEAU_ACL@@$$V@?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_ACL@@P6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@$$QEAPEAU_ACL@@@Z","??$?0PEAX$$V@?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@$$QEAPEAX@Z"]}
 {"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z","symbol_ids":["?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"]}
 {"@id":"AccessCheckByType","symbol_ids":["AccessCheckByType"]}
 {"@id":"AddAccessAllowedObjectAce","symbol_ids":["AddAccessAllowedObjectAce"]}
+{"@id":"CDBuildIntegrityVect","symbol_ids":["CDBuildIntegrityVect","CDFindCommonCSystemWithKey","CDGetIntegrityVect","HMACwithSHA","KRBFXCF2","PBKDF2","RtlAsn1Decode","RtlAsn1DecodeAndAllocate","RtlAsn1EncodeAndAllocate","aesCTSDecryptMsg","aesCTSEncryptMsg"]}
 {"@id":"GetProcessImageFileNameW","symbol_ids":["GetProcessImageFileNameW","K32GetProcessImageFileNameW"]}
 {"@id":"IsProcessCritical","symbol_ids":["IsProcessCritical"]}
 {"@id":"OutputDebugStringW$filt$0","symbol_ids":["OutputDebugStringW$filt$0"]}
@@ -9,7 +11,6 @@
 {"@id":"QueryUserConfig","symbol_ids":["QueryUserConfig"]}
 {"@id":"ReadDirectoryChangesExW","symbol_ids":["ReadDirectoryChangesExW"]}
 {"@id":"SHWaitForSendMessageThread","symbol_ids":["SHWaitForSendMessageThread","SHWaitForThreadWithWakeMask"]}
-{"@id":"SubscribeFeatureUsageFlush","symbol_ids":["SubscribeFeatureUsageFlush"]}
 {"@id":"WdiGetParameterByName","symbol_ids":["WdiGetParameterByName"]}
 {"@id":"WerComGetAdminStores","symbol_ids":["WerComGetAdminStores"]}
 {"@id":"WerSetFlags","symbol_ids":["WerSetFlags"]}

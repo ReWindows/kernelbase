@@ -1,5 +1,5 @@
+{"@id":"<lambda_e3677b78524259525a7355671269c01a>::operator()","symbol_ids":["<lambda_e3677b78524259525a7355671269c01a>::operator()"]}
 {"@id":"??$FormatResourceId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEADPEA_N@Z","symbol_ids":["??$FormatResourceId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEADPEA_N@Z"]}
-{"@id":"?SubscribeFeaturePropertyCacheToEnabledStateChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeaturePropertyCache@@W4wil_FeatureChangeTime@@@Z","symbol_ids":["?SubscribeFeaturePropertyCacheToEnabledStateChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeaturePropertyCache@@W4wil_FeatureChangeTime@@@Z","wil::details::EnabledStateManager::SubscribeFeaturePropertyCacheToEnabledStateChanges"]}
 {"@id":"BasepCopyIntegrity","symbol_ids":["BasepCopyIntegrity"]}
 {"@id":"DnsHostnameToComputerNameExW","symbol_ids":["DnsHostnameToComputerNameExW"]}
 {"@id":"FreeLibrary","symbol_ids":["FreeLibrary"]}

@@ -1,12 +1,11 @@
 {"@id":"?EtwGetPackageStatusError@Internal@ARI@@YAXPEBGJ@Z","symbol_ids":["?EtwGetPackageStatusError@Internal@ARI@@YAXPEBGJ@Z"]}
 {"@id":"?FindSchemeA@@YAPEBDPEBDPEAK@Z","symbol_ids":["?FindSchemeA@@YAPEBDPEBDPEAK@Z"]}
-{"@id":"?GetOSMaxVersionTested@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEA_K@Z","symbol_ids":["?GetOSMaxVersionTested@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEA_K@Z","AppXMiniRepository::GetOSMaxVersionTested"]}
 {"@id":"?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIPEBX@Z","symbol_ids":["?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIPEBX@Z"]}
 {"@id":"?PackageFullNameFromId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBUPACKAGE_ID@@PEAIPEAG@Z","symbol_ids":["?PackageFullNameFromId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBUPACKAGE_ID@@PEAIPEAG@Z"]}
 {"@id":"?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_GATHER@@1@Z","symbol_ids":["?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_GATHER@@1@Z","_DeleteElement"]}
-{"@id":"CoreUIFailFastOOM","symbol_ids":["CoreUIFailFastOOM"]}
 {"@id":"ExpandRtm","symbol_ids":["ExpandRtm"]}
 {"@id":"FindNextFileNameW","symbol_ids":["FindNextFileNameW"]}
+{"@id":"GetDeviceMemoryKb","symbol_ids":["GetDeviceMemoryKb"]}
 {"@id":"GetDurationFormatEx","symbol_ids":["GetDurationFormatEx"]}
 {"@id":"GetNativeSystemInfo","symbol_ids":["GetNativeSystemInfo"]}
 {"@id":"GetProcessPriorityBoost","symbol_ids":["GetProcessPriorityBoost"]}

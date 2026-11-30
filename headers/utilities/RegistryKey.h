@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 14 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 13 member(s).
 namespace Common {
 class RegistryKey {
 public:
@@ -26,12 +26,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetUInt32Value@RegistryKey@Common@@QEAAJPEBGPEAI@Z
     long GetUInt32Value(unsigned short const *, unsigned int *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z
-    long GetUInt64Value(unsigned short const *, uint64_t *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsKeyOwnedByUser@RegistryKey@Common@@SAJQEAUHKEY__@@PEAXPEA_N@Z
-    static long IsKeyOwnedByUser(HKEY__* const, void *, bool *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z
     long Open(HKEY__* const, unsigned short const *, unsigned long);
@@ -47,5 +41,8 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetStringValue@RegistryKey@Common@@QEAAJPEBG0K@Z
     long SetStringValue(unsigned short const *, unsigned short const *, unsigned long);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1RegistryKey@Common@@QEAA@XZ
+    ~RegistryKey();
 };
 } // namespace Common

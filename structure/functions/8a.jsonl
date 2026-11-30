@@ -1,4 +1,3 @@
-{"@id":"?GetStagedPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetStagedPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z","ARI::GetStagedPackagePathForFullName"]}
 {"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z","symbol_ids":["?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"]}
 {"@id":"?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z","symbol_ids":["?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z"]}
 {"@id":"DeleteStateContainerValue","symbol_ids":["DeleteStateContainerValue"]}
@@ -14,4 +13,3 @@
 {"@id":"SaveProcessHandle","symbol_ids":["SaveProcessHandle"]}
 {"@id":"__imp_load_BaseRegUnLoadKey","symbol_ids":["__imp_load_BaseRegUnLoadKey"]}
 {"@id":"__imp_load_BasepPostSuccessAppXExtension","symbol_ids":["__imp_load_BasepPostSuccessAppXExtension"]}
-{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_1ede30d25075fb73de2f4c228178709f> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_1ede30d25075fb73de2f4c228178709f> >::NotifyFailure"]}

@@ -20,7 +20,6 @@
 {"@id":"RegisterStateChangeNotification","symbol_ids":["RegisterStateChangeNotification"]}
 {"@id":"SHRegSetUSValueW","symbol_ids":["SHRegSetUSValueW"]}
 {"@id":"SetThreadGroupAffinity","symbol_ids":["SetThreadGroupAffinity"]}
-{"@id":"SqmGetSessionStartTime","symbol_ids":["SqmGetSessionStartTime"]}
 {"@id":"StrToIntExW","symbol_ids":["StrToIntExW"]}
 {"@id":"WdiCreateInstance","symbol_ids":["WdiCreateInstance"]}
 {"@id":"WriteStateContainerValue","symbol_ids":["WriteStateContainerValue"]}

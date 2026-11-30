@@ -8,6 +8,7 @@
 {"@id":"GetVolumeInformationByHandleW","symbol_ids":["GetVolumeInformationByHandleW"]}
 {"@id":"IsValidLocale","symbol_ids":["IsValidLocale"]}
 {"@id":"LoadLibraryW","symbol_ids":["LoadLibraryW"]}
+{"@id":"LocalBaseRegDeleteValue","symbol_ids":["LocalBaseRegDeleteValue"]}
 {"@id":"PSPropertyBag_ReadPOINTL","symbol_ids":["PSPropertyBag_ReadPOINTL"]}
 {"@id":"PathCchRemoveBackslash","symbol_ids":["PathCchRemoveBackslash"]}
 {"@id":"PathCreateFromUrlA","symbol_ids":["PathCreateFromUrlA"]}
@@ -22,3 +23,4 @@
 {"@id":"ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv","symbol_ids":["ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv"]}
 {"@id":"lstrcpynW$filt$0","symbol_ids":["lstrcpynW$filt$0"]}
 {"@id":"lstrlenA$filt$0","symbol_ids":["lstrlenA$filt$0"]}
+{"@id":"udat_open","symbol_ids":["udat_open"]}
