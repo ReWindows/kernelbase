@@ -5,7 +5,6 @@
 {"@id":"?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z","symbol_ids":["?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z","StateContainer::QueryItemInfo"]}
 {"@id":"?StartFidoAuthenticationSession@@YAJPEAXU_GUID@@PEAPEAX@Z","symbol_ids":["?StartFidoAuthenticationSession@@YAJPEAXU_GUID@@PEAPEAX@Z"]}
 {"@id":"?TpmCertGetHealthCertFromWeb@@YAJPEAEIPEAG_K0PEAIH13@Z","symbol_ids":["?TpmCertGetHealthCertFromWeb@@YAJPEAEIPEAG_K0PEAIH13@Z"]}
-{"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z","symbol_ids":["?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z","wil::details::WilApi_GetFeatureEnabledState"]}
 {"@id":"AccTreeResetNamedSecurityInfo","symbol_ids":["AccTreeResetNamedSecurityInfo"]}
 {"@id":"AddAce#1","symbol_ids":["AddAce"]}
 {"@id":"AuthzModifyClaims","symbol_ids":["AuthzModifyClaims"]}

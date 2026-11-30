@@ -1,5 +1,4 @@
 {"@id":"??$AutoPtrRtlHeapDeallocate@Utag_STATE_ENUM_ITEM@@@@YAXPEAUtag_STATE_ENUM_ITEM@@@Z","symbol_ids":["??$AutoPtrRtlHeapDeallocate@Utag_STATE_ENUM_ITEM@@@@YAXPEAUtag_STATE_ENUM_ITEM@@@Z"]}
-{"@id":"??$ReportFailure_Win32@$02@details@wil@@YAJPEAXIPEBD110K@Z","symbol_ids":["??$ReportFailure_Win32@$02@details@wil@@YAJPEAXIPEBD110K@Z"]}
 {"@id":"??$ReportTestResult@$02$01@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$01@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?GetByPackageFamilyName@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z","symbol_ids":["?GetByPackageFamilyName@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z","StateRepository::Cache::Entity::PackageFamily_NoThrow::GetByPackageFamilyName"]}
 {"@id":"?GetTrafficSelectorsRequest@@YAK_KPEA_KPEAPEAX@Z","symbol_ids":["?GetTrafficSelectorsRequest@@YAK_KPEA_KPEAPEAX@Z"]}
