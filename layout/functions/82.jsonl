@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":455344,"/size":168,"@id":"ClosePrivateNamespace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440768,"/size":112,"@id":"GetHandleInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451328,"/size":48,"@id":"InitOnceComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724156,"/size":88,"@id":"IsValidGroupingString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724140,"/size":88,"@id":"IsValidGroupingString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380384,"/size":104,"@id":"PathGetDriveNumberW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806416,"/size":352,"@id":"ProcessVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806400,"/size":352,"@id":"ProcessVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436576,"/size":48,"@id":"QueueUserWorkItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751696,"/size":240,"@id":"RegUnLoadKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751680,"/size":240,"@id":"RegUnLoadKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148896,"/size":144,"@id":"SHRegCloseUSKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504544,"/size":32,"@id":"__imp_load_DsMakePasswordCredentialsWWorker"}

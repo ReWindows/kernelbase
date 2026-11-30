@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25664,"/size":80,"@id":"CreateStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376576,"/size":144,"@id":"GetFileSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430752,"/size":48,"@id":"HeapSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747188,"/size":108,"@id":"OpenPredefinedKeyForSpecialAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747172,"/size":108,"@id":"OpenPredefinedKeyForSpecialAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406480,"/size":148,"@id":"SetConsoleCtrlHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242064,"/size":280,"@id":"StrTrimW"}

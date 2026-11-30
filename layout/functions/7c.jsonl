@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":649280,"/size":48,"@id":"BaseCleanupAppcompatCacheSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651460,"/size":880,"@id":"BasepCheckCopyChunkFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824512,"/size":144,"@id":"GetProcessShutdownParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649264,"/size":48,"@id":"BaseCleanupAppcompatCacheSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651444,"/size":880,"@id":"BasepCheckCopyChunkFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824496,"/size":144,"@id":"GetProcessShutdownParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51648,"/size":40,"@id":"GetStagedPackagePathByFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224288,"/size":260,"@id":"GetThreadUILanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514704,"/size":64,"@id":"InternetConvertUrlFromWireToWideChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443856,"/size":128,"@id":"QueryActCtxW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722636,"/size":592,"@id":"UnicodeToUTF7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722620,"/size":592,"@id":"UnicodeToUTF7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496000,"/size":36,"@id":"__security_check_cookie"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":134932,"/size":44,"@id":"??1ProcessPackageGraphEntry@ARI@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672224,"/size":448,"@id":"?FeedFtpServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672208,"/size":448,"@id":"?FeedFtpServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76644,"/size":140,"@id":"?FormatNameFromMoniker@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14928,"/size":408,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813088,"/size":576,"@id":"GetCommConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813072,"/size":576,"@id":"GetCommConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469744,"/size":304,"@id":"GetPackageApplicationProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121224,"/size":392,"@id":"RtlStringCbPrintfExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394048,"/size":192,"@id":"SetProcessValidCallTargets"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842944,"/size":80,"@id":"UiaOnGetObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678944,"/size":176,"@id":"UrlGetLocationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842912,"/size":80,"@id":"UiaOnGetObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678928,"/size":176,"@id":"UrlGetLocationA"}

@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":97408,"/size":72,"@id":"BasepIsCopyCancelled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392848,"/size":32,"@id":"FreeEnvironmentStringsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219716,"/size":216,"@id":"GetConsoleInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850208,"/size":48,"@id":"GetCustomColorSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513184,"/size":16,"@id":"GetImmersiveColorTypeFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850160,"/size":48,"@id":"GetCustomColorSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513200,"/size":144,"@id":"GetImmersiveColorTypeFromName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431568,"/size":48,"@id":"PerfStopProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7472,"/size":88,"@id":"UrlHashA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501712,"/size":32,"@id":"__imp_load_ActivateActCtxWorker"}

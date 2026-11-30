@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":459456,"/size":64,"@id":"AdjustTokenGroups"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186384,"/size":1888,"@id":"CreateFileInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427104,"/size":172,"@id":"CreatePrivateNamespaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812768,"/size":320,"@id":"EscapeCommFunction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812752,"/size":320,"@id":"EscapeCommFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448992,"/size":64,"@id":"GetThreadId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473040,"/size":16,"@id":"LocalOpenPerformanceData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475024,"/size":960,"@id":"PrivCopyFileExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731024,"/size":560,"@id":"ReadConsoleOutputInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731008,"/size":560,"@id":"ReadConsoleOutputInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200792,"/size":124,"@id":"RemoveScriptFromLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497124,"/size":12,"@id":"RtlUnhandledExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498880,"/size":32,"@id":"__imp_load_RemoteRegQueryValueWrapper"}

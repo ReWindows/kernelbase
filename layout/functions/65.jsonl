@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":513824,"/size":16,"@id":"?CvCreateDataSource@@YAJKGKPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513904,"/size":32,"@id":"?CvCreateDataSource@@YAJKGKPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53536,"/size":188,"@id":"?GetSystemMetadataPathForPackageFamily@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122060,"/size":180,"@id":"?LogInformationWithErrorCode@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":758880,"/size":64,"@id":"?LogResetError@@YAJPEBGW4ActionType@@JPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758864,"/size":64,"@id":"?LogResetError@@YAJPEBGW4ActionType@@JPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236204,"/size":132,"@id":"?TrimAndStripInsignificantWhite@@YAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386304,"/size":80,"@id":"CharUpperA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471376,"/size":64,"@id":"EqualPrefixSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422992,"/size":32,"@id":"IsProcessorFeaturePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267664,"/size":504,"@id":"NlsValidateLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380320,"/size":64,"@id":"PathIsRelativeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731584,"/size":176,"@id":"ReadConsoleOutputString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731568,"/size":176,"@id":"ReadConsoleOutputString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44704,"/size":444,"@id":"RegLoadAppKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392880,"/size":96,"@id":"UnlockFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255816,"/size":852,"@id":"VerpQueryValue"}

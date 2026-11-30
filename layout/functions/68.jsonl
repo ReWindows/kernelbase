@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":243904,"/size":208,"@id":"?FindFragmentW@@YAPEBGPEBGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58488,"/size":232,"@id":"?OpenFamily@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64388,"/size":336,"@id":"?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653260,"/size":308,"@id":"BasepCopyEfsDescriptorProtector"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661220,"/size":116,"@id":"BasepOpenPendingRenameMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653244,"/size":308,"@id":"BasepCopyEfsDescriptorProtector"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661204,"/size":116,"@id":"BasepOpenPendingRenameMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492968,"/size":344,"@id":"FindParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48880,"/size":112,"@id":"GetEffectivePackageStatusForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293696,"/size":80,"@id":"IsValidSeparatorString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481680,"/size":220,"@id":"PerfpNotificationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753136,"/size":80,"@id":"PssCaptureSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753120,"/size":80,"@id":"PssCaptureSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435584,"/size":176,"@id":"SetEndOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505648,"/size":32,"@id":"__imp_load_EfsClientDecryptFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497052,"/size":12,"@id":"_wcsicmp"}

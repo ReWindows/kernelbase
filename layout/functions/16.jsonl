@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":338560,"/size":52,"@id":"EnumStateDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261104,"/size":656,"@id":"GetSortNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430704,"/size":48,"@id":"RegKrnGetClassesEnumTableAddressInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671424,"/size":180,"@id":"SHRegGetBoolUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671408,"/size":180,"@id":"SHRegGetBoolUSValueA"}

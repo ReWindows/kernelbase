@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":766340,"/size":128,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766324,"/size":128,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251068,"/size":68,"@id":"?Reset@ShStrW@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15580,"/size":160,"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794880,"/size":96,"@id":"AddAuditAccessAceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649808,"/size":128,"@id":"CharPrevExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693072,"/size":112,"@id":"EnumCalendarInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794864,"/size":96,"@id":"AddAuditAccessAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649792,"/size":128,"@id":"CharPrevExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693056,"/size":112,"@id":"EnumCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340296,"/size":228,"@id":"EnumStateGetNextEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446560,"/size":96,"@id":"GetVolumeNameForVolumeMountPointW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433784,"/size":272,"@id":"PcwpSendIoctl"}

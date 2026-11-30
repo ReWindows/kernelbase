@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":125412,"/size":396,"@id":"DTZItoRTL_DTZI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332408,"/size":248,"@id":"GetMBDefaultComp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76928,"/size":120,"@id":"GetUserDefaultLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755744,"/size":48,"@id":"GetWsChangesEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755728,"/size":48,"@id":"GetWsChangesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327248,"/size":48,"@id":"InitOnceExecuteOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409328,"/size":76,"@id":"IsDeveloperModeEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160100,"/size":92,"@id":"KeySemanticsRemovePrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498752,"/size":32,"@id":"__imp_load_BaseRegSetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503552,"/size":32,"@id":"__imp_load_GenerateGPNotificationInternalWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506912,"/size":48,"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506848,"/size":48,"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet"}
