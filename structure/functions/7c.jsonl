@@ -1,9 +1,10 @@
+{"@id":"??$ReportTestResult@$04$07@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$07@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z","symbol_ids":["?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z","wil::details::EnabledStateManager::EnsureSubscribedToUsageFlush"]}
 {"@id":"?FreezeLocalTransactionManagers@@YAJKK@Z","symbol_ids":["?FreezeLocalTransactionManagers@@YAJKK@Z"]}
 {"@id":"?GetIslandCount@@YAKPEAK@Z","symbol_ids":["?GetIslandCount@@YAKPEAK@Z"]}
 {"@id":"?IsOpcodeSupported@um_io_ring@ioring_impl@@QEAA_NW4IORING_OP_CODE@@@Z","symbol_ids":["?IsOpcodeSupported@um_io_ring@ioring_impl@@QEAA_NW4IORING_OP_CODE@@@Z"]}
 {"@id":"?KerbClientVerifyChecksum@@YAJPEAU_KERB_ENCRYPTION_KEY@@KKPEBEK1PEAH@Z","symbol_ids":["?KerbClientVerifyChecksum@@YAJPEAU_KERB_ENCRYPTION_KEY@@KKPEBEK1PEAH@Z"]}
-{"@id":"?wil_StagingConfig_LogStagedFeatureUsage@@YAXIIE@Z","symbol_ids":["?wil_StagingConfig_LogStagedFeatureUsage@@YAXIIE@Z"]}
+{"@id":"?ReadData@TipRegistryStorage@details@tip2@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@IU_GUID@@W4TestProperties@@AEAW4TestFlags@@@Z","symbol_ids":["?ReadData@TipRegistryStorage@details@tip2@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@IU_GUID@@W4TestProperties@@AEAW4TestFlags@@@Z"]}
 {"@id":"ASN1BEREncChar32String","symbol_ids":["ASN1BEREncChar32String","ASN1DEREncChar32String"]}
 {"@id":"BaseCleanupAppcompatCacheSupport","symbol_ids":["BaseCleanupAppcompatCacheSupport"]}
 {"@id":"BasepCheckCopyChunkFile","symbol_ids":["BasepCheckCopyChunkFile"]}

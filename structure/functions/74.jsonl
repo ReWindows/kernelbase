@@ -3,7 +3,6 @@
 {"@id":"?GetZoneAgnosticSecurityIdFromUrl@@YAJPEAUIInternetSecurityManager@@PEBGPEAEPEAK_K@Z","symbol_ids":["?GetZoneAgnosticSecurityIdFromUrl@@YAJPEAUIInternetSecurityManager@@PEBGPEAEPEAK_K@Z"]}
 {"@id":"?LCIEGetRedirectionPolicyForURL2@@YAJPEBGHHKPEAKPEAHPEAPEAG@Z","symbol_ids":["?LCIEGetRedirectionPolicyForURL2@@YAJPEBGHHKPEAKPEAHPEAPEAG@Z"]}
 {"@id":"?OpenByName@ProtocolIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z","symbol_ids":["?OpenByName@ProtocolIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z"]}
-{"@id":"?ReportCachedResults@ShutdownTestReporter@details@tip@@QEAAXXZ","symbol_ids":["?ReportCachedResults@ShutdownTestReporter@details@tip@@QEAAXXZ","tip::details::ShutdownTestReporter::ReportCachedResults"]}
 {"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z","symbol_ids":["?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z","wil::details_abi::SemaphoreValue::TryGetValueInternal"]}
 {"@id":"AddTimeZoneRule","symbol_ids":["AddTimeZoneRule"]}
 {"@id":"CM_Disconnect_Machine","symbol_ids":["CM_Disconnect_Machine"]}

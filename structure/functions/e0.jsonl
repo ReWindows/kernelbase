@@ -1,10 +1,11 @@
+{"@id":"??$ReportTestResult@$02$07@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$07@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","StateSpace::Create"]}
 {"@id":"?DSInstanceFromNameEx@@YAPEAU_DSA_RPC_INST@@PEAU_DSNAME@@P6APEAX_K@Z@Z","symbol_ids":["?DSInstanceFromNameEx@@YAPEAU_DSA_RPC_INST@@PEAU_DSNAME@@P6APEAX_K@Z@Z"]}
 {"@id":"?EndArray@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NI@Z","symbol_ids":["?EndArray@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NI@Z"]}
 {"@id":"?EscapePath@@YAJPEAU_UrlParts@@K0PEAVShStrW@@@Z","symbol_ids":["?EscapePath@@YAJPEAU_UrlParts@@K0PEAVShStrW@@@Z","EscapePath"]}
 {"@id":"?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z","symbol_ids":["?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?TpmGetSignedEKFromVendorCommand@@YAJIPEAEI0PEAI1@Z","symbol_ids":["?TpmGetSignedEKFromVendorCommand@@YAJIPEAEI0PEAI1@Z"]}
-{"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@2@PEAU32@@Z","symbol_ids":["?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@2@PEAU32@@Z"]}
 {"@id":"?sqlite3_win32_unicode_to_utf8@@YAPEADPEBG@Z","symbol_ids":["?sqlite3_win32_unicode_to_utf8@@YAPEADPEBG@Z"]}
 {"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ","symbol_ids":["?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"]}
 {"@id":"AudioHIDInitialize","symbol_ids":["AudioHIDInitialize","BeginPanningFeedback","CreateBatteryData","IEZoneComputePaneSize","IsImmersiveWindow","IsThemeDialogTextureEnabled","IsWindow","IsWindowArranged","IsWindowEnabled","IsZoomed","MakeDragList","UiaHasServerSideProvider","UnsubscribeBatteryUpdateNotification"]}

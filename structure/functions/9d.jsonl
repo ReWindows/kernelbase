@@ -1,3 +1,4 @@
+{"@id":"??$_Partition_by_median_guess_unchecked@PEAUAggregateReport@details@tip2@@U?$less@X@std@@@std@@YA?AU?$pair@PEAUAggregateReport@details@tip2@@PEAU123@@0@PEAUAggregateReport@details@tip2@@0U?$less@X@0@@Z","symbol_ids":["??$_Partition_by_median_guess_unchecked@PEAUAggregateReport@details@tip2@@U?$less@X@std@@@std@@YA?AU?$pair@PEAUAggregateReport@details@tip2@@PEAU123@@0@PEAUAggregateReport@details@tip2@@0U?$less@X@0@@Z"]}
 {"@id":"??$parse_type@H@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@H@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","??$parse_type@J@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
 {"@id":"??_GStateAtom@@QEAAPEAXI@Z","symbol_ids":["??_GStateAtom@@QEAAPEAXI@Z"]}
 {"@id":"?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJ_KPEBG1PEAPEAG@Z","symbol_ids":["?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJ_KPEBG1PEAPEAG@Z","ARI::DependencyMiniRepository::BuildFilenameForPackage"]}
@@ -5,7 +6,7 @@
 {"@id":"?ContextToObject@Package_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","symbol_ids":["?ContextToObject@Package_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","StateRepository::Cache::Entity::Package_NoThrow::ContextToObject"]}
 {"@id":"?GetAppType@PackagedCreateProcess@@CA?AW4_PackagedAppType@@AEBVActivation_NoThrow@Entity@Cache@StateRepository@@@Z","symbol_ids":["?GetAppType@PackagedCreateProcess@@CA?AW4_PackagedAppType@@AEBVActivation_NoThrow@Entity@Cache@StateRepository@@@Z"]}
 {"@id":"?OpenIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z","symbol_ids":["?OpenIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z","ARI::ProcessToken::AutoSysAppId::OpenIfPackaged"]}
-{"@id":"?_load@TipRegistryAggregateResultsStorage@details@tip@@AEAAXXZ","symbol_ids":["?_load@TipRegistryAggregateResultsStorage@details@tip@@AEAAXXZ","tip::details::TipRegistryAggregateResultsStorage::_load"]}
+{"@id":"?reserve@?$vector@IU?$allocator@I@details_abi@tip2@@@std@@QEAAX_K@Z","symbol_ids":["?reserve@?$vector@IU?$allocator@I@details_abi@tip2@@@std@@QEAAX_K@Z"]}
 {"@id":"ASN1_CreateEncoder","symbol_ids":["ASN1_CreateEncoder"]}
 {"@id":"ASN1generalizedtime_cmp","symbol_ids":["ASN1generalizedtime_cmp"]}
 {"@id":"CCGTeardown","symbol_ids":["CCGTeardown","IECompatLogAjaxNavigation","IECompatLogCodepageDisabled","IECompatLogDirectXFilterPrefix","IECompatLogFileDownload","IECompatLogFileUploadNoPath","IECompatLogMkAndViewSource","IECompatLogObjCache","IECompatLogRedirectUrl","IECompatLogStandardsMode","RunInstallUninstallStubs","WerpFreeString"]}

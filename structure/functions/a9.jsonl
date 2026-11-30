@@ -1,9 +1,10 @@
+{"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAD@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAD@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??$parse_type@D@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@D@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
+{"@id":"??0TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ","symbol_ids":["??0TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ"]}
 {"@id":"?Append@ShStrW@@QEAAJPEBGK@Z","symbol_ids":["?Append@ShStrW@@QEAAJPEBGK@Z"]}
 {"@id":"?BthProcessEventOccurrence@@YAXPEBD@Z","symbol_ids":["?BthProcessEventOccurrence@@YAXPEBD@Z","ConfigureDownlevelInput","SampSetCheckpointInfo","sqlite3_free_filename"]}
 {"@id":"?EnumerateContainerItems@StateContainer@@QEAAJW4tag_ENUMERATE_ITEM_TYPE@@PEAUtag_STATE_ENUM_ITEM@@PEAI@Z","symbol_ids":["?EnumerateContainerItems@StateContainer@@QEAAJW4tag_ENUMERATE_ITEM_TYPE@@PEAUtag_STATE_ENUM_ITEM@@PEAI@Z","StateContainer::EnumerateContainerItems"]}
 {"@id":"?MapExceptionToHResult@@YAJAEBVexception@@@Z","symbol_ids":["?MapExceptionToHResult@@YAJAEBVexception@@@Z"]}
-{"@id":"?TestOpen@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@PEAU_GUID@@AEAUTestInfo@@@Z","symbol_ids":["?TestOpen@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@PEAU_GUID@@AEAUTestInfo@@@Z"]}
 {"@id":"AdjustClipInsideRef","symbol_ids":["AdjustClipInsideRef","SetGadgetFocusEx","SetWindowResizeFlag"]}
 {"@id":"AssocQueryKeyA","symbol_ids":["AssocQueryKeyA"]}
 {"@id":"BytesToDigits","symbol_ids":["BytesToDigits"]}

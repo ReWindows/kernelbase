@@ -1,12 +1,10 @@
 {"@id":"??1?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ","symbol_ids":["??1?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ"]}
 {"@id":"?AdjustActivationToken@ExtendedPackagedAppContext@@AEAAJPEAX@Z","symbol_ids":["?AdjustActivationToken@ExtendedPackagedAppContext@@AEAAJPEAX@Z"]}
-{"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ","symbol_ids":["?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"]}
 {"@id":"?GetCorrectBrowsingEnvironment@@YAPEAUIBrowsingEnvironment@@XZ","symbol_ids":["?GetCorrectBrowsingEnvironment@@YAPEAUIBrowsingEnvironment@@XZ"]}
 {"@id":"?InsertGuid@StringBuilder@Common@@QEAAJKPEBU_GUID@@@Z","symbol_ids":["?InsertGuid@StringBuilder@Common@@QEAAJKPEBU_GUID@@@Z"]}
 {"@id":"?Log_HrIfMsg@in1diag3@details@wil@@YA_NPEAXIPEBDJ_N1ZZ","symbol_ids":["?Log_HrIfMsg@in1diag3@details@wil@@YA_NPEAXIPEBDJ_N1ZZ","wil::details::in1diag3::Log_HrIfMsg"]}
 {"@id":"?PsmStateChangeNotificationHandler@@YAXEPEAX0@Z","symbol_ids":["?PsmStateChangeNotificationHandler@@YAXEPEAX0@Z"]}
 {"@id":"?feclient_EfsClientFreeProtectorList@@YAXPEAU_ENCRYPTION_PROTECTOR_LIST@@@Z","symbol_ids":["?feclient_EfsClientFreeProtectorList@@YAXPEAU_ENCRYPTION_PROTECTOR_LIST@@@Z"]}
-{"@id":"?wil_details_FeatureReporting_IncrementUsageInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_FeatureReporting_IncrementUsageInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","wil_details_FeatureReporting_IncrementUsageInCache"]}
 {"@id":"AddPointerInteractionContext","symbol_ids":["AddPointerInteractionContext","RemovePointerInteractionContext"]}
 {"@id":"AddUrlToFavorites","symbol_ids":["AddUrlToFavorites"]}
 {"@id":"AllocateUserPhysicalPages2","symbol_ids":["AllocateUserPhysicalPages2"]}

@@ -1,11 +1,10 @@
-{"@id":"??$ReportTestResult@$01$08@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$08@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??1?$unique_ptr@UProcessTestData@details@tip2@@U?$default_delete@UProcessTestData@details@tip2@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@UProcessTestData@details@tip2@@U?$default_delete@UProcessTestData@details@tip2@@@std@@@std@@QEAA@XZ"]}
 {"@id":"?FormUrlCombineResultA@@YAJPEBD0PEADPEAKK@Z","symbol_ids":["?FormUrlCombineResultA@@YAJPEBD0PEADPEAKK@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?KerbClientVerifyEncryptedChallengePaData@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAUKERB_PA_DATA@@PEAE@Z","symbol_ids":["?KerbClientVerifyEncryptedChallengePaData@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAUKERB_PA_DATA@@PEAE@Z"]}
 {"@id":"?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","StateChangeNotification::ReadStateName"]}
-{"@id":"?SaveCachedResults@ShutdownTestReporter@details@tip@@QEAAXXZ","symbol_ids":["?SaveCachedResults@ShutdownTestReporter@details@tip@@QEAAXXZ"]}
 {"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z","symbol_ids":["?StringCchCopyNA@@YAJPEAD_KPEBD1@Z","StringCchCopyNA"]}
-{"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@2@@Z","symbol_ids":["?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@2@@Z"]}
-{"@id":"?set_next_run_timestamp@TipRegistryAggregateResultsStorage@details@tip@@SA_N_J@Z","symbol_ids":["?set_next_run_timestamp@TipRegistryAggregateResultsStorage@details@tip@@SA_N_J@Z"]}
+{"@id":"?save@TipRegistryAggregateResultsStorage@details@tip2@@QEAA_NXZ","symbol_ids":["?save@TipRegistryAggregateResultsStorage@details@tip2@@QEAA_NXZ"]}
 {"@id":"AcmEngineSetBaseWorkingDirectory","symbol_ids":["AcmEngineSetBaseWorkingDirectory"]}
 {"@id":"BCryptCreateHash","symbol_ids":["BCryptCreateHash","BCryptGenerateSymmetricKey"]}
 {"@id":"BrCreateBrokeredEvent","symbol_ids":["BrCreateBrokeredEvent"]}

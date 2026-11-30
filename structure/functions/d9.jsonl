@@ -4,7 +4,6 @@
 {"@id":"?OpenByApplication@ApplicationExtensionIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z","symbol_ids":["?OpenByApplication@ApplicationExtensionIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z"]}
 {"@id":"?ProcessEapAuthPacket@@YAK_KPEAXP6AX1K1@Z1PEAPEAX@Z","symbol_ids":["?ProcessEapAuthPacket@@YAK_KPEAXP6AX1K1@Z1PEAPEAX@Z"]}
 {"@id":"?ProcessTraceDLOAD@@YAKPEA_KKPEAU_FILETIME@@1@Z","symbol_ids":["?ProcessTraceDLOAD@@YAKPEA_KKPEAU_FILETIME@@1@Z"]}
-{"@id":"?ReportTestAggregateMetrics@TestInProductionTelemetry@details@tip@@SAXPEBIPEBEPEBG0000G@Z","symbol_ids":["?ReportTestAggregateMetrics@TestInProductionTelemetry@details@tip@@SAXPEBIPEBEPEBG0000G@Z"]}
 {"@id":"?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z","symbol_ids":["?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z"]}
 {"@id":"AfpAdminConnect","symbol_ids":["AfpAdminConnect"]}
 {"@id":"ApplyThemeSections","symbol_ids":["ApplyThemeSections"]}

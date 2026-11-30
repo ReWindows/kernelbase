@@ -410,6 +410,9 @@ pub struct ioring_impl { _opaque: [u8; 0] }
 pub struct ioring_impl_um_io_ring { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_057488ec2a114cea6fb77af5c8c7453a { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -428,16 +431,16 @@ pub struct lambda_5c328152646180ee288d1a9dd0b78bc9 { _opaque: [u8; 0] }
 pub struct lambda_5dce0da71e288338b5fb44c2606543f3 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_748a8e5a7e823f3a8a7df59a8f7b9957 { _opaque: [u8; 0] }
+pub struct lambda_719c6fc4777a9aaaa6831932c9ad5532 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_883d1f59d129c612ad9ca61eb9221645 { _opaque: [u8; 0] }
+pub struct lambda_748a8e5a7e823f3a8a7df59a8f7b9957 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_d094db74b39ba668dfbe03edb2950c4f { _opaque: [u8; 0] }
+pub struct lambda_db52de8bccb1c87b75426729c5edfdf4 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_f196e20f90f9019039bb051f038faab7 { _opaque: [u8; 0] }
@@ -446,7 +449,7 @@ pub struct lambda_f196e20f90f9019039bb051f038faab7 { _opaque: [u8; 0] }
 pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct public____cdecl_tip_details_TipRegistryAggregateResultsStorage_get_reports_void____2__empty { _opaque: [u8; 0] }
+pub struct public____cdecl_tip2_details_TipRegistryAggregateResultsStorage_get_reports_void____2__empty { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct rapidjson_PrettyWriter_class_tson__json_write_buffer__struct_rapidjson__UTF8_char___struct_rapidjson__UTF8_char___class_tson__details__json_allocator__0 { _opaque: [u8; 0] }
@@ -464,61 +467,70 @@ pub struct rapidjson_internal_DiyFp { _opaque: [u8; 0] }
 pub struct rapidjson_internal_Stack_class_tson__details__json_allocator { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details { _opaque: [u8; 0] }
+pub struct tip2_details { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_DurableTestManager_class_tip__details__TipRegistryStorage { _opaque: [u8; 0] }
+pub struct tip2_details_DurableTestManager_class_tip2__details__TipRegistryStorage { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_ExpiredTestContext { _opaque: [u8; 0] }
+pub struct tip2_details_ExpiredTestContext { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_PersistedRegistryKeyPath { _opaque: [u8; 0] }
+pub struct tip2_details_PersistedRegistryKeyPath { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_ProcessTestManager { _opaque: [u8; 0] }
+pub struct tip2_details_ProcessTestData { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_ShutdownTestReporter { _opaque: [u8; 0] }
+pub struct tip2_details_ProcessTestManager { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_StoredTestData { _opaque: [u8; 0] }
+pub struct tip2_details_ShutdownTestReporter { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_StoredTipReportingInfo { _opaque: [u8; 0] }
+pub struct tip2_details_StoredTestData { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_TestExpirationTimer { _opaque: [u8; 0] }
+pub struct tip2_details_StoredTipReportingInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_TestInProductionTelemetry { _opaque: [u8; 0] }
+pub struct tip2_details_TestExpirationTimer { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_TestReportingCache { _opaque: [u8; 0] }
+pub struct tip2_details_TestInProductionTelemetry { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_TipRegistryAggregateResultsStorage { _opaque: [u8; 0] }
+pub struct tip2_details_TestReportingCache { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_TipRegistryStorage { _opaque: [u8; 0] }
+pub struct tip2_details_TipRegistryAggregateResultsStorage { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_TipRegistryStorage_key_cache { _opaque: [u8; 0] }
+pub struct tip2_details_TipRegistryStorage { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_TipTelemetryReporter { _opaque: [u8; 0] }
+pub struct tip2_details_TipRegistryStorage_key_cache { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_abi { _opaque: [u8; 0] }
+pub struct tip2_details_TipTelemetryReporter { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_abi_allocator_struct_tip__details__AggregateReport { _opaque: [u8; 0] }
+pub struct tip2_details_abi { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_abi_allocator_unsigned_int { _opaque: [u8; 0] }
+pub struct tip2_details_abi_allocator_struct_tip2__details__AggregateReport { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_abi_allocator_unsigned_short { _opaque: [u8; 0] }
+pub struct tip2_details_abi_allocator_unsigned_int { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_details_abi_allocator_unsigned_short { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_vector_nothrow_struct_tip2__details__AggregateReport { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_vector_nothrow_struct_tip2__details__TestData { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tlx_unique_any_struct_tlx__file_handle_traits { _opaque: [u8; 0] }
@@ -539,7 +551,7 @@ pub struct tson_details_json_writer { _opaque: [u8; 0] }
 pub struct tson_details_stack_enum_tson__details__json_writer__node_type { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tson_json_write_buffer { _opaque: [u8; 0] }
+pub struct tson_output_archive { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tson_read_buffer { _opaque: [u8; 0] }

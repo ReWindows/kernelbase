@@ -3,6 +3,7 @@
 {"@id":"??1?$unique_ptr@$$BY0A@_WU?$generic_delete@$$BY0A@_WUvirtualfree_release@@@tlx@@@utl@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@$$BY0A@_WU?$generic_delete@$$BY0A@_WUvirtualfree_release@@@tlx@@@utl@@QEAA@XZ","??1?$unique_ptr@U_KEY_VALUE_PARTIAL_INFORMATION@@U?$generic_delete@U_KEY_VALUE_PARTIAL_INFORMATION@@Uvirtualfree_release@@@tlx@@@utl@@QEAA@XZ","??1?$unique_ptr@U_PROC_THREAD_ATTRIBUTE_LIST@@U?$generic_delete@U_PROC_THREAD_ATTRIBUTE_LIST@@Uvirtualfree_release@@@tlx@@@utl@@QEAA@XZ"]}
 {"@id":"?IsLockdownSKU@@YAJPEAH@Z","symbol_ids":["?IsLockdownSKU@@YAJPEAH@Z","IsLockdownSKU"]}
 {"@id":"?OpenAppContainerKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z","symbol_ids":["?OpenAppContainerKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z","AppContainerRegistration::OpenAppContainerKey"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"ASN1BERDecOpenType","symbol_ids":["ASN1BERDecOpenType","ASN1BERDecOpenType2"]}
 {"@id":"ASN1BERDecZeroChar16String","symbol_ids":["ASN1BERDecZeroChar16String"]}
 {"@id":"BasepDisableLocalFileBuffering","symbol_ids":["BasepDisableLocalFileBuffering"]}

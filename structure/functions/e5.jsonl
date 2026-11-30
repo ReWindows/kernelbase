@@ -1,4 +1,5 @@
 {"@id":"?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z","symbol_ids":["?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@StringBuffer@Common@@QEAAJK@Z","Common::StringBuffer::SetLength"]}
 {"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","wil::manually_managed_shutdown_aware_object<wil::details::FeatureStateManager>::destroy"]}
 {"@id":"?is_tson_string@tson@@YA_NPEBDAEA_K@Z","symbol_ids":["?is_tson_string@tson@@YA_NPEBDAEA_K@Z"]}
@@ -55,3 +56,4 @@
 {"@id":"glGetBufferParameteriv","symbol_ids":["glGetBufferParameteriv","glGetProgramiv","glGetRenderbufferParameteriv","glGetShaderiv","glGetTexParameteriv","glGetVertexAttribiv"]}
 {"@id":"pSetupInfIsInbox","symbol_ids":["pSetupInfIsInbox"]}
 {"@id":"sqlite3_commit_hook","symbol_ids":["sqlite3_commit_hook"]}
+{"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification","symbol_ids":["wil_details_RtlRegisterFeatureConfigurationChangeNotification"]}

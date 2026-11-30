@@ -1,7 +1,8 @@
-{"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAK@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0EAAAAAAAAAAK@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$_Emplace_reallocate@UTestIdentifier@details@tip2@@@?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@QEAAPEAUTestIdentifier@details@tip2@@QEAU234@$$QEAU234@@Z","symbol_ids":["??$_Emplace_reallocate@UTestIdentifier@details@tip2@@@?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@QEAAPEAUTestIdentifier@details@tip2@@QEAU234@$$QEAU234@@Z"]}
 {"@id":"?FveDeleteRecoveryPasswordsFromCloudDomain@@YAJPEBGPEAU_FVE_AAD_DELETE_REQUEST@@KPEAH2PEAK@Z","symbol_ids":["?FveDeleteRecoveryPasswordsFromCloudDomain@@YAJPEBGPEAU_FVE_AAD_DELETE_REQUEST@@KPEAH2PEAK@Z"]}
 {"@id":"?PAL_BluetoothOpenFirewall@Nfp@@YAJ_NK_KGPEAPEAUIBluetoothBrokeredSession@@@Z","symbol_ids":["?PAL_BluetoothOpenFirewall@Nfp@@YAJ_NK_KGPEAPEAUIBluetoothBrokeredSession@@@Z"]}
 {"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@ByteBuffer@Common@@QEAAJK@Z","Common::ByteBuffer::SetLength"]}
+{"@id":"?WilApiImpl_RecordFeatureError@details@wil@@YAXIPEBUFEATURE_ERROR@@@Z","symbol_ids":["?WilApiImpl_RecordFeatureError@details@wil@@YAXIPEBUFEATURE_ERROR@@@Z"]}
 {"@id":"ASN1BEREncZeroMultibyteString","symbol_ids":["ASN1BEREncZeroMultibyteString","ASN1DEREncZeroMultibyteString"]}
 {"@id":"AddDependencyToProcessPackageGraph_IsBetterMatch","symbol_ids":["AddDependencyToProcessPackageGraph_IsBetterMatch"]}
 {"@id":"AppXGetApplicationData","symbol_ids":["AppXGetApplicationData"]}

@@ -1,10 +1,11 @@
+{"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??Mdetails@tip2@@YA_NAEBUAggregateReportId@01@0@Z","symbol_ids":["??Mdetails@tip2@@YA_NAEBUAggregateReportId@01@0@Z"]}
 {"@id":"?CDPCreateResourceCollection@@YAJPEAPEAD0GPEAPEAPEAX@Z","symbol_ids":["?CDPCreateResourceCollection@@YAJPEAPEAD0GPEAPEAPEAX@Z"]}
 {"@id":"?Get@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","StateRepository::Cache::Entity::Package_NoThrow::Get"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_TriggerEnsurePackageIsRegistered@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_TriggerEnsurePackageIsRegistered@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?SbFilterProcedure_Registry@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_Registry@@YAPEAXPEAX@Z"]}
 {"@id":"?UpdateFromAppChange@@YAJPEAUISimpleTableDispenser@@PEAUISimpleTableWrite@@@Z","symbol_ids":["?UpdateFromAppChange@@YAJPEAUISimpleTableDispenser@@PEAUISimpleTableWrite@@@Z"]}
 {"@id":"?_SetCapacity@?$vector@IV?$allocator@I@utl@@@utl@@AEAA_N_K@Z","symbol_ids":["?_SetCapacity@?$vector@IV?$allocator@I@utl@@@utl@@AEAA_N_K@Z"]}
-{"@id":"?allocate@?$allocator@I@details_abi@tip@@QEAAPEAI_K@Z","symbol_ids":["?allocate@?$allocator@I@details_abi@tip@@QEAAPEAI_K@Z","tip::details_abi::allocator<unsigned int>::allocate"]}
 {"@id":"BasepGetVolumeNameForVolumeMountPoint","symbol_ids":["BasepGetVolumeNameForVolumeMountPoint"]}
 {"@id":"BstrFromVector","symbol_ids":["BstrFromVector"]}
 {"@id":"CancelIPChangeNotify","symbol_ids":["CancelIPChangeNotify"]}

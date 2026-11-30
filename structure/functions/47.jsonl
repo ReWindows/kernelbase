@@ -5,7 +5,6 @@
 {"@id":"?TpmCertParseHealthResponse@@YAJ_KPEBGPEAEPEAI1@Z","symbol_ids":["?TpmCertParseHealthResponse@@YAJ_KPEBGPEAEPEAI1@Z"]}
 {"@id":"?WasDTCInstalledBySQL@@YAJXZ","symbol_ids":["?WasDTCInstalledBySQL@@YAJXZ","OACleanup","ShutdownInProcLogger"]}
 {"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"]}
-{"@id":"?allocate@?$allocator@UAggregateReport@details@tip@@@details_abi@tip@@QEAAPEAUAggregateReport@details@3@_K@Z","symbol_ids":["?allocate@?$allocator@UAggregateReport@details@tip@@@details_abi@tip@@QEAAPEAUAggregateReport@details@3@_K@Z","tip::details_abi::allocator<tip::details::AggregateReport>::allocate"]}
 {"@id":"CStorageItem_GetValidatedStorageItem","symbol_ids":["CStorageItem_GetValidatedStorageItem"]}
 {"@id":"CertAddEnhancedKeyUsageIdentifier","symbol_ids":["CertAddEnhancedKeyUsageIdentifier","CertRemoveEnhancedKeyUsageIdentifier","WTHelperCheckCertUsage"]}
 {"@id":"CertSelectionGetSerializedBlob","symbol_ids":["CertSelectionGetSerializedBlob"]}

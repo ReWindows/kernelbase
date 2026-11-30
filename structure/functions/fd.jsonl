@@ -19,6 +19,7 @@
 {"@id":"FWFreeProducts","symbol_ids":["FWFreeProducts"]}
 {"@id":"FaxAddOutboundGroupA","symbol_ids":["FaxAddOutboundGroupA","FaxRemoveOutboundGroupA","FaxUnregisterRoutingExtensionA","FaxUnregisterServiceProviderExA"]}
 {"@id":"FaxEnumRoutingExtensionsW","symbol_ids":["FaxEnumRoutingExtensionsW"]}
+{"@id":"Feature_FsctlProcessMitigation__private_IsEnabledNoReporting","symbol_ids":["Feature_FsctlProcessMitigation__private_IsEnabledNoReporting"]}
 {"@id":"GetClusterFromResource","symbol_ids":["GetClusterFromResource"]}
 {"@id":"GetColorFromPreference","symbol_ids":["GetColorFromPreference"]}
 {"@id":"GetCurrentPackagePath","symbol_ids":["GetCurrentPackagePath"]}
