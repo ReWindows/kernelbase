@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":690864,"/size":124,"@id":"NlsWriteEtwEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351568,"/size":128,"@id":"VirtualAllocExNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497696,"/size":32,"@id":"__imp_load_BasepProcessInvalidImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496000,"/size":32,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495968,"/size":32,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath"}

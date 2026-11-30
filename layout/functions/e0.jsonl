@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":251828,"/size":396,"@id":"?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5604,"/size":660,"@id":"ClassKeyCountSubKeys"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438304,"/size":16,"@id":"GetEightBitStringToUnicodeStringRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814944,"/size":32,"@id":"InstantiateComponentFromPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814992,"/size":32,"@id":"InstantiateComponentFromPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642144,"/size":32,"@id":"IsCharCntrlW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401184,"/size":120,"@id":"PerfStartProviderEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419184,"/size":484,"@id":"RegCreateKeyExInternalA"}

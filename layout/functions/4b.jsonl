@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":217400,"/size":208,"@id":"BasepGetFileNameInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680976,"/size":140,"@id":"DestroyCodePageHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43248,"/size":96,"@id":"GetConsoleScreenBufferInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822992,"/size":32,"@id":"GetCustomAccentPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823056,"/size":32,"@id":"GetCustomAccentPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679716,"/size":348,"@id":"GetMacCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426160,"/size":112,"@id":"GetVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464416,"/size":80,"@id":"GetWindowsDirectoryA"}

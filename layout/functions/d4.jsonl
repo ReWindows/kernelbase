@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":334272,"/size":96,"@id":"MapViewOfFileFromApp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":728208,"/size":672,"@id":"PssQuerySnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433216,"/size":208,"@id":"RegSetKeyValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736512,"/size":96,"@id":"ResetState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736544,"/size":96,"@id":"ResetState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":809200,"/size":144,"@id":"SetStdHandleEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":780576,"/size":176,"@id":"SetSystemFileCacheSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214752,"/size":16,"@id":"Sleep"}

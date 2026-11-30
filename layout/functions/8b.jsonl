@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":346028,"/size":228,"@id":"BasepFillUEFInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271984,"/size":220,"@id":"EnumTableClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385380,"/size":92,"@id":"GetKeyPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500928,"/size":16,"@id":"MFCreateProtectedEnvironmentAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500912,"/size":256,"@id":"MFCreateProtectedEnvironmentAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659344,"/size":720,"@id":"NlsUpdateLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422012,"/size":136,"@id":"OpenRegistryInternationalKeyWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401304,"/size":328,"@id":"PerfpCreateProvider"}
