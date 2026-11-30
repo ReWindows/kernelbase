@@ -1,6 +1,5 @@
 {"@id":"??0StateSpace@@AEAA@XZ","symbol_ids":["??0StateSpace@@AEAA@XZ"]}
 {"@id":"?Encode@UInt32@Common@@SAJKPEAGKPEAK@Z","symbol_ids":["?Encode@UInt32@Common@@SAJKPEAGKPEAK@Z"]}
-{"@id":"?VisitorCallback@Remover@?A0xa3038b17@@SAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?VisitorCallback@Remover@?A0xa3038b17@@SAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"BaseIsAppcompatInfrastructureDisabled","symbol_ids":["BaseIsAppcompatInfrastructureDisabled"]}
 {"@id":"BasepCopyCheckNoBuffering","symbol_ids":["BasepCopyCheckNoBuffering"]}
 {"@id":"CopyOffloadIsSameVolume","symbol_ids":["CopyOffloadIsSameVolume"]}
