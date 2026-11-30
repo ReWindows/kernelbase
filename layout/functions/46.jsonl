@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":514568,"/size":24,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428144,"/size":96,"@id":"AppPolicyGetProcessTerminationMethod"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635152,"/size":64,"@id":"DsUnBindW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821216,"/size":269,"@id":"EnumSystemFirmwareTables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825440,"/size":579,"@id":"GetVolumeInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821200,"/size":269,"@id":"EnumSystemFirmwareTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825424,"/size":579,"@id":"GetVolumeInformationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691676,"/size":488,"@id":"IgnoreCharacters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397552,"/size":176,"@id":"LocalLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848560,"/size":27,"@id":"PropVariantToBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848704,"/size":27,"@id":"PropVariantToBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380256,"/size":48,"@id":"QuirkIsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98480,"/size":64,"@id":"SkipPathTypeIndicator_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":709192,"/size":388,"@id":"UTF7ToUnicode"}
@@ -18,4 +18,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":702668,"/size":100,"@id":"_FillBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510528,"/size":20,"@id":"__imp_load_FreeAppExecutionAliasInfoWithLicenseRundown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506448,"/size":32,"@id":"__imp_load_HasPolicyForegroundProcessingCompletedInternalWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762364,"/size":42,"@id":"`anonymous namespace'::CleanupContextForChildProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762492,"/size":42,"@id":"`anonymous namespace'::CleanupContextForChildProcess"}
