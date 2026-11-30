@@ -60,6 +60,7 @@
 #include "utilities/PackageIndexIterator_NoThrow.h"
 #include "utilities/PackageUser_NoThrow.h"
 #include "utilities/CTLocalAllocPolicy.h"
+#include "utilities/CommonHelper.h"
 #include "utilities/FindDataStack.h"
 #include "utilities/Policy.h"
 #include "values/RegValueItemFetcher.h"

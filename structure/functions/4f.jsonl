@@ -3,6 +3,7 @@
 {"@id":"BaseNlsThreadCleanup","symbol_ids":["BaseNlsThreadCleanup"]}
 {"@id":"CoreUICallCreateConversationHost","symbol_ids":["CoreUICallCreateConversationHost","CoreUICallCreateEndpointHostWithSendPriority","D3D12SerializeRootSignature"]}
 {"@id":"DuplicateHandle","symbol_ids":["DuplicateHandle"]}
+{"@id":"FindNextFileNameW$fin$0","symbol_ids":["FindNextFileNameW$fin$0"]}
 {"@id":"GetAdjustObjectAttributesForPrivateNamespaceRoutine","symbol_ids":["GetAdjustObjectAttributesForPrivateNamespaceRoutine"]}
 {"@id":"IsBrokeredOpenCommPortPresent","symbol_ids":["IsBrokeredOpenCommPortPresent"]}
 {"@id":"PathCchAddBackslashEx","symbol_ids":["PathCchAddBackslashEx"]}
