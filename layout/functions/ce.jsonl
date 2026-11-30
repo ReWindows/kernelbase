@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1318972,"/size":183,"@id":"<lambda_94f053eb66a450177fd7fd803439fd40>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1175152,"/size":184,"@id":"??$_Med3_unchecked@PEAUAggregateReport@tip2@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@tip2@@00U?$less@X@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1318796,"/size":183,"@id":"<lambda_94f053eb66a450177fd7fd803439fd40>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1174868,"/size":184,"@id":"??$_Med3_unchecked@PEAUAggregateReport@tip2@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@tip2@@00U?$less@X@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236428,"/size":40,"@id":"??_GCryptoProvider@Common@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1181452,"/size":36,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1409880,"/size":64,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1265552,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1550456,"/size":276,"@id":"?WriteBool@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1372068,"/size":48,"@id":"?close@?$test_data_control@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748940,"/size":92,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_RTL_SRWLOCK@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1091648,"/size":64,"@id":"AddMandatoryAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838128,"/size":384,"@id":"CreateWaitableTimerExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1625268,"/size":52,"@id":"Feature_AllowDisableProcessTreeBreakawayFlagForWin32alacarte__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1625320,"/size":20,"@id":"Feature_AllowDisableProcessTreeBreakawayFlagForWin32alacarte__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":961888,"/size":48,"@id":"GetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1660480,"/size":32,"@id":"InstallPrinterDriverFromPackageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1010348,"/size":728,"@id":"ReadSettingsCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462448,"/size":768,"@id":"TzSpecificLocalTimeToSystemTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1056440,"/size":264,"@id":"_GetMuiStringCacheID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1544064,"/size":15,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1181204,"/size":36,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1409128,"/size":64,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1265376,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1550472,"/size":276,"@id":"?WriteBool@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1371656,"/size":48,"@id":"?close@?$test_data_control@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748684,"/size":92,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_RTL_SRWLOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1091424,"/size":64,"@id":"AddMandatoryAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837840,"/size":384,"@id":"CreateWaitableTimerExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1626212,"/size":52,"@id":"Feature_AllowDisableProcessTreeBreakawayFlagForWin32alacarte__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1626264,"/size":20,"@id":"Feature_AllowDisableProcessTreeBreakawayFlagForWin32alacarte__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":961520,"/size":48,"@id":"GetSecurityDescriptorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1661424,"/size":32,"@id":"InstallPrinterDriverFromPackageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1009980,"/size":728,"@id":"ReadSettingsCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462368,"/size":768,"@id":"TzSpecificLocalTimeToSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1056216,"/size":264,"@id":"_GetMuiStringCacheID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1544080,"/size":15,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::operator()"}
