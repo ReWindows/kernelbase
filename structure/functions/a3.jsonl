@@ -49,6 +49,7 @@
 {"@id":"PropVariantToFileTime","symbol_ids":["PropVariantToFileTime"]}
 {"@id":"RegisterBindStatusCallback","symbol_ids":["RegisterBindStatusCallback"]}
 {"@id":"SamIQueryRealmList","symbol_ids":["SamIQueryRealmList"]}
+{"@id":"SampFlagsToAccountControlEx","symbol_ids":["SampFlagsToAccountControlEx"]}
 {"@id":"SampPasswordChangeNotify","symbol_ids":["SampPasswordChangeNotify"]}
 {"@id":"SebCreateDeviceServicingEvent","symbol_ids":["SebCreateDeviceServicingEvent","SebCreateDeviceUseEvent","SebCreateInfrastructureConditionEvent","SebCreateNetOperatorHotSpotAuthEvent","SebCreateOEMPreInstallEvent"]}
 {"@id":"Send_MessagePrivateEx","symbol_ids":["Send_MessagePrivateEx"]}
