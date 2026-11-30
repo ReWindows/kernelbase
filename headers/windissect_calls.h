@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1580187807U || rva >= image_size) return nullptr;
+if (live_timestamp != 1583310345U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "09c64e8a833544c4c8f9f0c6296f562fad72f404279352bba0323f4df29e9032"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "0ae878590859b18747b276256f40dd7f7a110d3a319b5d3feedf861e7f9374f6"; }
 
 // RVA 0x18EC; ?CanonCombineSegs@@YAXPEAU_UrlParts@@@Z; PDB internal.
 inline void global_CanonCombineSegs(void* p0) {
