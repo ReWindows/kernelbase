@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":96852,"/size":132,"@id":"?SetRoamingLastObservedChangeTime@StateSpace@@QEAAJPEBU_FILETIME@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92384,"/size":104,"@id":"CreateStateContainer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375356,"/size":384,"@id":"DTZItoRTL_DTZI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520416,"/size":10,"@id":"DebugCreateEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161276,"/size":276,"@id":"GetMBDefaultComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439888,"/size":128,"@id":"GetUserDefaultLocaleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819744,"/size":48,"@id":"GetWsChangesEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368512,"/size":28,"@id":"InitOnceExecuteOnce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33408,"/size":68,"@id":"IsDeveloperModeEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930512,"/size":11,"@id":"SHUnicodeToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546886,"/size":12,"@id":"__imp_load_BaseRegSetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549466,"/size":12,"@id":"__imp_load_GenerateGPNotificationInternalWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552192,"/size":32,"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet"}

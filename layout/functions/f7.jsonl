@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":519664,"/size":16,"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854172,"/size":128,"@id":"?UpdateRegistryKeyAcls@AppXMiniRepository@@CAJPEAX00AEAVRegistryKey@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57068,"/size":218,"@id":"?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296548,"/size":1372,"@id":"BasepConvertMitigationPolicyFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719248,"/size":188,"@id":"CheckAllowDecryptedRemoteDestinationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769944,"/size":144,"@id":"MapTraditionalSimplified"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231056,"/size":204,"@id":"NullTerminateRegSzString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84448,"/size":420,"@id":"OpenPackageInfoByFullNameForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860912,"/size":208,"@id":"PerfDecrementULongLongCounterValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101216,"/size":88,"@id":"QueryStateContainerItemInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142832,"/size":1104,"@id":"RegEnumValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70496,"/size":128,"@id":"RtlStringCbPrintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557494,"/size":32,"@id":"SizeofResource$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928416,"/size":19,"@id":"VarNeg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522352,"/size":11,"@id":"WebQueryHttpResponseStatusCode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823168,"/size":48,"@id":"_TlgCreateSz"}

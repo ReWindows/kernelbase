@@ -1,0 +1,15 @@
+{"@id":"?IsPackageInGraph@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBA_NPEBG@Z","symbol_ids":["?IsPackageInGraph@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBA_NPEBG@Z"]}
+{"@id":"?NtFreeUserSidString@Security@Common@@YAXPEAG@Z","symbol_ids":["?NtFreeUserSidString@Security@Common@@YAXPEAG@Z"]}
+{"@id":"?NtGetUserSidString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z","symbol_ids":["?NtGetUserSidString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"]}
+{"@id":"?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z","symbol_ids":["?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z"]}
+{"@id":"?WerpIsProtectedProcess@@YAHPEAX@Z","symbol_ids":["?WerpIsProtectedProcess@@YAHPEAX@Z"]}
+{"@id":"AllocateAndInitializeSid","symbol_ids":["AllocateAndInitializeSid"]}
+{"@id":"CoInternetCombineIUri","symbol_ids":["CoInternetCombineIUri"]}
+{"@id":"GdipCreateBitmapFromGdiDib","symbol_ids":["GdipCreateBitmapFromGdiDib","GdipCreateBitmapFromHBITMAP","GdipCreateBitmapFromResource","GdipCreateCachedBitmap","GdipCreateFontFamilyFromName","GdipCreateFontFromLogfontW","GdipCreateStringFormat","GdipCreateTexture"]}
+{"@id":"GetFinalPathNameByHandleW","symbol_ids":["GetFinalPathNameByHandleW"]}
+{"@id":"LoadStringA","symbol_ids":["LoadStringA"]}
+{"@id":"PackageFullNameFromProductId","symbol_ids":["PackageFullNameFromProductId"]}
+{"@id":"QueryInterruptTimePrecise","symbol_ids":["QueryInterruptTimePrecise"]}
+{"@id":"__imp_load_BaseIsDosApplication","symbol_ids":["__imp_load_BaseIsDosApplication"]}
+{"@id":"__imp_load_GetTimeFormatWWorker","symbol_ids":["__imp_load_GetTimeFormatWWorker"]}
+{"@id":"_dllonexit3_nolock","symbol_ids":["_dllonexit3_nolock"]}

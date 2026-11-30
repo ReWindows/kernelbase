@@ -1,0 +1,14 @@
+{"@id":"?CreateMappingsRegistryKey@AppContainerRegistration@@CAJAEAVRegistryKey@Common@@PEBGPEAXPEAV23@@Z","symbol_ids":["?CreateMappingsRegistryKey@AppContainerRegistration@@CAJAEAVRegistryKey@Common@@PEBGPEAXPEAV23@@Z"]}
+{"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z","symbol_ids":["?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"]}
+{"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z","ARI::Internal::GetSystemMetadataPath"]}
+{"@id":"GetOEMCP","symbol_ids":["GetOEMCP"]}
+{"@id":"GetPtrCalDataByEra","symbol_ids":["GetPtrCalDataByEra"]}
+{"@id":"NlsGetEtwStringByteSize","symbol_ids":["NlsGetEtwStringByteSize"]}
+{"@id":"PathCreateFromUrlAlloc","symbol_ids":["PathCreateFromUrlAlloc"]}
+{"@id":"ReadConsoleOutputAttribute","symbol_ids":["ReadConsoleOutputAttribute"]}
+{"@id":"RegisterStateLock","symbol_ids":["RegisterStateLock"]}
+{"@id":"SortGetToken","symbol_ids":["SortGetToken"]}
+{"@id":"StrChrNIW","symbol_ids":["StrChrNIW"]}
+{"@id":"Template_qjj","symbol_ids":["Template_qjj"]}
+{"@id":"UrlIsA","symbol_ids":["UrlIsA"]}
+{"@id":"WdiGetQueuedResolutionId","symbol_ids":["WdiGetQueuedResolutionId","WdiGetScenarioInstanceId"]}

@@ -1,0 +1,15 @@
+{"@id":"?GetAppUserModelId@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z","symbol_ids":["?GetAppUserModelId@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z"]}
+{"@id":"AddAccessDeniedObjectAce","symbol_ids":["AddAccessDeniedObjectAce"]}
+{"@id":"CoInternetCanonicalizeIUri","symbol_ids":["CoInternetCanonicalizeIUri"]}
+{"@id":"GetFileVersionInfoSizeA","symbol_ids":["GetFileVersionInfoSizeA"]}
+{"@id":"IsResourceManagerQueueIsResourceReferencePresent","symbol_ids":["IsResourceManagerQueueIsResourceReferencePresent"]}
+{"@id":"IsWow64Process2","symbol_ids":["IsWow64Process2"]}
+{"@id":"PerfpCloseProvider","symbol_ids":["PerfpCloseProvider"]}
+{"@id":"PropVariantToInt16WithDefault","symbol_ids":["PropVariantToInt16WithDefault","PropVariantToUInt16WithDefault","VariantToInt16WithDefault","VariantToUInt16WithDefault"]}
+{"@id":"StrStrW","symbol_ids":["StrStrW"]}
+{"@id":"UrlCombineW","symbol_ids":["UrlCombineW"]}
+{"@id":"VirtualUnlock","symbol_ids":["VirtualUnlock"]}
+{"@id":"WdiDiagnose","symbol_ids":["WdiDiagnose","WdiGetClientActivityId","WdiGetDiagnosticModuleId","WdiGetInstanceId","WdiGetParameterDiagnosticModuleId","WdiOpenInstance","WdiResolve"]}
+{"@id":"WerpUnregisterDumpCollection$fin$0","symbol_ids":["WerpUnregisterDumpCollection$fin$0"]}
+{"@id":"__imp_load_BasepGetComputerNameFromNtPath","symbol_ids":["__imp_load_BasepGetComputerNameFromNtPath"]}
+{"@id":"malloc","symbol_ids":["malloc"]}

@@ -1,0 +1,14 @@
+{"@id":"?GetPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z","ARI::GetPackagePathForFullName"]}
+{"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCchPrintfA@@YAJPEAD_KPEBDZZ","StringCchPrintfA"]}
+{"@id":"BasepGetConsoleHost","symbol_ids":["BasepGetConsoleHost"]}
+{"@id":"FindNLSStringEx","symbol_ids":["FindNLSStringEx","SortFindString"]}
+{"@id":"GetApplicationURL","symbol_ids":["GetApplicationURL","SHStrDupW","UiaHostProviderFromHwnd"]}
+{"@id":"GetCachedSigningLevel","symbol_ids":["GetCachedSigningLevel"]}
+{"@id":"GetDiskFreeSpaceA","symbol_ids":["GetDiskFreeSpaceA"]}
+{"@id":"GetVolumePathNameInternalW","symbol_ids":["GetVolumePathNameInternalW"]}
+{"@id":"IsCPHashNodeLoaded","symbol_ids":["IsCPHashNodeLoaded"]}
+{"@id":"MimeOleInetDateToFileTime","symbol_ids":["MimeOleInetDateToFileTime"]}
+{"@id":"PathCreateFromUrlW","symbol_ids":["PathCreateFromUrlW"]}
+{"@id":"PathFindExtensionA","symbol_ids":["PathFindExtensionA"]}
+{"@id":"SHExpandEnvironmentStringsW","symbol_ids":["SHExpandEnvironmentStringsW"]}
+{"@id":"UrlCreateFromPathA","symbol_ids":["UrlCreateFromPathA"]}

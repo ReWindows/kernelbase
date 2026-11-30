@@ -1,0 +1,10 @@
+{"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z","symbol_ids":["??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z","??$AutoPtrRtlHeapDeallocate@Utag_STATE_ENUM_ITEM@@@@YAXPEAUtag_STATE_ENUM_ITEM@@@Z","?Free@ARI@@YAXPEAX@Z"]}
+{"@id":"ConsoleCallServerWithBuffers","symbol_ids":["ConsoleCallServerWithBuffers"]}
+{"@id":"FmsGetGdiLogicalFont","symbol_ids":["FmsGetGdiLogicalFont"]}
+{"@id":"GetExtensionProgIds","symbol_ids":["GetExtensionProgIds"]}
+{"@id":"GetOverlappedResult_Win7","symbol_ids":["GetOverlappedResult_Win7"]}
+{"@id":"GetStringTableEntry","symbol_ids":["GetStringTableEntry"]}
+{"@id":"HeapWalk","symbol_ids":["HeapWalk"]}
+{"@id":"PerfpCompareCounterSets","symbol_ids":["PerfpCompareCounterSets"]}
+{"@id":"QueryIdleProcessorCycleTime","symbol_ids":["QueryIdleProcessorCycleTime"]}
+{"@id":"SetHandleInformation","symbol_ids":["SetHandleInformation"]}

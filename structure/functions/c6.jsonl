@@ -1,0 +1,17 @@
+{"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
+{"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z","symbol_ids":["?NextLiveSegment@@YAPEAGPEAGPEAKK@Z"]}
+{"@id":"ADsGetObject","symbol_ids":["ADsGetObject","CreateDedicatedDispatcherQueue","CreateURLMonikerEx2","GetAggregateCache","MQGetSecurityContextEx","MsgBlobCreateShared","MsgStringCreateShared","NdrDllGetClassObject","WSDCreateDeviceHost","WSDCreateHttpTransport","WSDNotifyNetworkChange","WSDXMLBuildAnyForSingleElement","WSDXMLGetNameFromBuiltinNamespace"]}
+{"@id":"BasepFreeBnoIsolationParameter","symbol_ids":["BasepFreeBnoIsolationParameter"]}
+{"@id":"BasepGetObjectNTName","symbol_ids":["BasepGetObjectNTName"]}
+{"@id":"CloseState","symbol_ids":["CloseState"]}
+{"@id":"CryptGetDefaultProviderW","symbol_ids":["CryptGetDefaultProviderW"]}
+{"@id":"EnumDateFormatsW","symbol_ids":["EnumDateFormatsW"]}
+{"@id":"GetFileSecurityW","symbol_ids":["GetFileSecurityW"]}
+{"@id":"GetNLSVersion","symbol_ids":["GetNLSVersion"]}
+{"@id":"InsertSortHashNode","symbol_ids":["InsertSortHashNode"]}
+{"@id":"LocalBaseRegSaveKeyEx","symbol_ids":["LocalBaseRegSaveKeyEx"]}
+{"@id":"MoveFileExW","symbol_ids":["MoveFileExW"]}
+{"@id":"PathIsUNCServerShareW","symbol_ids":["PathIsUNCServerShareW"]}
+{"@id":"PropVariantToBSTR","symbol_ids":["PropVariantToBSTR"]}
+{"@id":"VirtualLock","symbol_ids":["VirtualLock"]}
+{"@id":"__imp_load_SHCoCreateInstanceWorker","symbol_ids":["__imp_load_SHCoCreateInstanceWorker"]}

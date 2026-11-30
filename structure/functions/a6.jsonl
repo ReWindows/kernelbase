@@ -1,0 +1,13 @@
+{"@id":"?FeedDefaultServer@URL@@AEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedDefaultServer@URL@@AEAAXPEAVURL_STRING@@@Z","URL::FeedDefaultServer"]}
+{"@id":"?HexToWord@@YAGG@Z","symbol_ids":["?HexToWord@@YAGG@Z"]}
+{"@id":"?IsExtendedLengthDosDevicePath@@YA_NPEBG@Z","symbol_ids":["?IsExtendedLengthDosDevicePath@@YA_NPEBG@Z"]}
+{"@id":"?IsRegistryKeyOwnedBySystem@AppXMiniRepository@@CAJPEAUHKEY__@@@Z","symbol_ids":["?IsRegistryKeyOwnedBySystem@AppXMiniRepository@@CAJPEAUHKEY__@@@Z"]}
+{"@id":"?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
+{"@id":"GetGeoInfoFromRegionName","symbol_ids":["GetGeoInfoFromRegionName"]}
+{"@id":"GetGlobalizationUserSettingsKind","symbol_ids":["GetGlobalizationUserSettingsKind"]}
+{"@id":"IsGetEnterpriseActionForCopyPresent","symbol_ids":["IsGetEnterpriseActionForCopyPresent"]}
+{"@id":"NlsEventDataDescCreate","symbol_ids":["NlsEventDataDescCreate"]}
+{"@id":"PSLookupPropertyHandlerCLSID","symbol_ids":["PSLookupPropertyHandlerCLSID","PropVariantToGUID","SHCLSIDFromString","SHKnownFolderFromCSIDL","VariantToGUID"]}
+{"@id":"PssWalkSnapshot","symbol_ids":["PssWalkSnapshot"]}
+{"@id":"SetSecurityDescriptorRMControl","symbol_ids":["SetSecurityDescriptorRMControl"]}
+{"@id":"__imp_load_BasepQueryAppCompat","symbol_ids":["__imp_load_BasepQueryAppCompat"]}

@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":713888,"/size":328,"@id":"BasepCopyGetSMBCAChunkInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":918396,"/size":84,"@id":"BasepIsKernelDebuggerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931184,"/size":11,"@id":"GetPortFromUrlScheme"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771880,"/size":92,"@id":"GetWCDecomposedSBErr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358800,"/size":352,"@id":"GlobalMemoryStatusEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926128,"/size":32,"@id":"MultiByteToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408688,"/size":544,"@id":"OpenCodePageKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":894704,"/size":176,"@id":"OpenWaitableTimerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356112,"/size":704,"@id":"PathReplaceGreedy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523712,"/size":236,"@id":"RaiseFailFastException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521424,"/size":6,"@id":"SceCloseProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489424,"/size":160,"@id":"SetConsoleTitleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524108,"/size":212,"@id":"SignalStartWerSvc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925568,"/size":31,"@id":"StgConvertPropertyToVariant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522864,"/size":15,"@id":"WSCInstallProviderAndChains64_32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710656,"/size":32,"@id":"WerRegisterExcludedMemoryBlock"}

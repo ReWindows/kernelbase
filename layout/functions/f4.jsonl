@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":130976,"/size":338,"@id":"?Load@BcryptLibrary@Common@@SAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68180,"/size":231,"@id":"?_PrivCreateNonRelativeUSKeyW@@YAJPEBGKKPEAUtagUSKEY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133424,"/size":704,"@id":"AppXGetPackageCapabilities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383312,"/size":48,"@id":"CreateFileMappingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31328,"/size":64,"@id":"CreatePrivateObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758816,"/size":48,"@id":"EnumSystemLocalesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800445,"/size":29,"@id":"GetConsoleInputExeNameW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454864,"/size":80,"@id":"GetExitCodeProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794776,"/size":96,"@id":"GetLongPathNameA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":918080,"/size":96,"@id":"GuardCheckLongJumpTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157120,"/size":299,"@id":"PathMatchSingleSpec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816336,"/size":240,"@id":"RegRestoreKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538800,"/size":112,"@id":"SetCurrentDirectoryA"}

@@ -1,0 +1,13 @@
+{"@id":"BaseRegGetBestAncestor","symbol_ids":["BaseRegGetBestAncestor"]}
+{"@id":"BasepTransferEncryption","symbol_ids":["BasepTransferEncryption"]}
+{"@id":"CancelSynchronousIo","symbol_ids":["CancelSynchronousIo"]}
+{"@id":"CoreUIClientCreate","symbol_ids":["CoreUIClientCreate","CoreUICreate","CoreUICreateAnonymousStream","CoreUICreateClientWindowIDManager","CoreUICreateSystemWindowIDManager","CoreUIFactoryCreate","CoreUIOpenExisting","CreateDispatcherQueueForCurrentThread","MQBeginTransaction","MimeOleCreateVirtualStream","SHGetThreadRef","WSDCopyNameList","WSDCreateHttpAddress","WSDCreateHttpMessageParameters","WSDCreateOutboundAttachment","WSDCreateUdpAddress","WSDCreateUdpMessageParameters","WSDCreateUdpTransport"]}
+{"@id":"CreateThreadpoolWork","symbol_ids":["CreateThreadpoolWork"]}
+{"@id":"FatalAppExitW","symbol_ids":["FatalAppExitW"]}
+{"@id":"FormatMessageW","symbol_ids":["FormatMessageW"]}
+{"@id":"GetACP","symbol_ids":["GetACP"]}
+{"@id":"GetXStateFeaturesMask","symbol_ids":["GetXStateFeaturesMask"]}
+{"@id":"Internal_EnumSystemLanguageGroups","symbol_ids":["Internal_EnumSystemLanguageGroups"]}
+{"@id":"IsDBCSLeadByteEx","symbol_ids":["IsDBCSLeadByteEx"]}
+{"@id":"SystemTimeToTzSpecificLocalTimeEx","symbol_ids":["SystemTimeToTzSpecificLocalTimeEx"]}
+{"@id":"WaitForUserPolicyForegroundProcessingInternal","symbol_ids":["WaitForUserPolicyForegroundProcessingInternal"]}

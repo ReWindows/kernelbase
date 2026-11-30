@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":845096,"/size":32,"@id":"?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421252,"/size":329,"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438528,"/size":16,"@id":"ConvertThreadToFiber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359872,"/size":416,"@id":"GetModuleFileNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":892752,"/size":368,"@id":"GetNamedPipeHandleStateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424528,"/size":204,"@id":"GetStartupInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52620,"/size":156,"@id":"InitExeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516128,"/size":544,"@id":"IsWellKnownSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830864,"/size":193,"@id":"LogRuntimePackageFamilyRegistryCorruptCannotRepair"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520576,"/size":31,"@id":"LsFetchAppendToCurrentSubline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368352,"/size":160,"@id":"MulDiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795312,"/size":446,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522944,"/size":44,"@id":"PathAddBackslashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527856,"/size":28,"@id":"PerfpAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516736,"/size":48,"@id":"SetSecurityDescriptorGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389944,"/size":84,"@id":"StateObjectListFind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553527,"/size":12,"@id":"__imp_load_TermsrvGetPreSetValue"}

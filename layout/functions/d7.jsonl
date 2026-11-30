@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":105092,"/size":60,"@id":"??_GStateContainer@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742172,"/size":36,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27580,"/size":95,"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91100,"/size":104,"@id":"?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60480,"/size":169,"@id":"?WerpHeapCreate@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393936,"/size":128,"@id":"BasepTpIoCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471344,"/size":48,"@id":"CreateThreadpoolCleanupGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388544,"/size":44,"@id":"EnumTableGetRootState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746212,"/size":476,"@id":"GetConstructedLanguageName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401552,"/size":20,"@id":"InitializeCriticalSectionAndSpinCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931024,"/size":26,"@id":"TdhGetProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522096,"/size":11,"@id":"VariantToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522608,"/size":32,"@id":"sqlite3_config"}

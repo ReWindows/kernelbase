@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":871592,"/size":172,"@id":"?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_DUMP_COLLECTION@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":919996,"/size":228,"@id":"BaseSetNameInReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521472,"/size":9,"@id":"CM_Is_Dock_Station_Present"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185696,"/size":120,"@id":"GetLocHashNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485824,"/size":16,"@id":"GetUnicodeStringToEightBitStringRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270928,"/size":32,"@id":"IsTimeZoneRedirectionEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401056,"/size":192,"@id":"LockFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809504,"/size":96,"@id":"PathGetArgsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810016,"/size":64,"@id":"PathIsRelativeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868680,"/size":664,"@id":"PerfpValidateCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357424,"/size":288,"@id":"SetWaitableTimerEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729804,"/size":228,"@id":"UnicodeFromAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415008,"/size":64,"@id":"VirtualQueryEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560924,"/size":69,"@id":"_PrivCopyOffloadCapable$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545496,"/size":120,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556550,"/size":22,"@id":"`WerpGetHeapHandle'::`1'::fin$0"}

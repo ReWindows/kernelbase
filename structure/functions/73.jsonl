@@ -1,0 +1,9 @@
+{"@id":"??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z","symbol_ids":["??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z","wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>::`scalar deleting destructor'"]}
+{"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0PEAG_K@Z","symbol_ids":["?GetUserProfileFolderPathFromSid@@YAJPEBG0PEAG_K@Z","GetUserProfileFolderPathFromSid"]}
+{"@id":"CreateMutexW","symbol_ids":["CreateMutexW"]}
+{"@id":"GetTickCount64","symbol_ids":["GetTickCount64"]}
+{"@id":"PathRemoveBlanksA","symbol_ids":["PathRemoveBlanksA"]}
+{"@id":"QueryValueInternalA","symbol_ids":["QueryValueInternalA"]}
+{"@id":"StrCmpICW","symbol_ids":["StrCmpICW"]}
+{"@id":"UrlEscapeA","symbol_ids":["UrlEscapeA","UrlUnescapeA"]}
+{"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW","symbol_ids":["__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"]}

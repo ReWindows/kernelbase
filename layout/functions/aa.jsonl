@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":129516,"/size":96,"@id":"?CommonHeapReAllocDefault@@YAJPEAX_K1PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24492,"/size":206,"@id":"?GetStateVersion@StateSpace@@QEAAJPEAIPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735836,"/size":248,"@id":"?UrlApplyDefaultScheme@@YAJPEBGPEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520208,"/size":8,"@id":"GetCurrentUserSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438928,"/size":320,"@id":"GetNamedPipeAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494096,"/size":80,"@id":"GetProcessorSystemCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453344,"/size":80,"@id":"GetSecurityDescriptorSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362484,"/size":156,"@id":"GetWCDecomposedMB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487860,"/size":456,"@id":"IsFileOwnedByTrustedInstaller"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420064,"/size":32,"@id":"IsValidAcl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924944,"/size":29,"@id":"PerfStartProviderEx#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930384,"/size":11,"@id":"SHPackDispParams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555304,"/size":6,"@id":"memcpy"}

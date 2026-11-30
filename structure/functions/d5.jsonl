@@ -1,0 +1,12 @@
+{"@id":"BasepCopyFileCallbackNew$fin$0","symbol_ids":["BasepCopyFileCallbackNew$fin$0"]}
+{"@id":"GetDynamicTimeZoneInformationEffectiveYears","symbol_ids":["GetDynamicTimeZoneInformationEffectiveYears"]}
+{"@id":"GetGPOListInternalA","symbol_ids":["GetGPOListInternalA"]}
+{"@id":"GetStringTypeW","symbol_ids":["GetStringTypeW"]}
+{"@id":"GetTimeZoneInformationForYear","symbol_ids":["GetTimeZoneInformationForYear"]}
+{"@id":"RegisterForNetworkChangeNotification","symbol_ids":["RegisterForNetworkChangeNotification"]}
+{"@id":"SetPriorityClass","symbol_ids":["SetPriorityClass"]}
+{"@id":"StmDeinitialize","symbol_ids":["StmDeinitialize"]}
+{"@id":"VerifyPackageFamilyName","symbol_ids":["VerifyPackageFamilyName"]}
+{"@id":"WriteRegistryFailureEvent","symbol_ids":["WriteRegistryFailureEvent"]}
+{"@id":"_OpenMuiStringCache","symbol_ids":["_OpenMuiStringCache"]}
+{"@id":"midiOutOpen","symbol_ids":["midiOutOpen"]}

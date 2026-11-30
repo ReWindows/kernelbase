@@ -1,0 +1,17 @@
+{"@id":"BaseCopyStream","symbol_ids":["BaseCopyStream"]}
+{"@id":"BasepIsDebugPortPresent","symbol_ids":["BasepIsDebugPortPresent"]}
+{"@id":"ConvertTimeZoneMuiStrings","symbol_ids":["ConvertTimeZoneMuiStrings"]}
+{"@id":"GetFixedKeyInfo","symbol_ids":["GetFixedKeyInfo"]}
+{"@id":"GetLogicalProcessorInformationEx","symbol_ids":["GetLogicalProcessorInformationEx"]}
+{"@id":"GetSystemFirmwareTable","symbol_ids":["GetSystemFirmwareTable"]}
+{"@id":"IdnToNameprepUnicode","symbol_ids":["IdnToNameprepUnicode"]}
+{"@id":"IsActivateActCtxWorkerPresent","symbol_ids":["IsActivateActCtxWorkerPresent","IsAddRefActCtxWorkerPresent","IsCreateActCtxWWorkerPresent","IsDeactivateActCtxWorkerPresent","IsFindActCtxSectionGuidWorkerPresent","IsFindActCtxSectionStringWWorkerPresent","IsGetCurrentActCtxWorkerPresent","IsQueryActCtxSettingsWWorkerPresent","IsQueryActCtxWWorkerPresent","IsReleaseActCtxWorkerPresent","IsZombifyActCtxWorkerPresent"]}
+{"@id":"MapFullKana","symbol_ids":["MapFullKana"]}
+{"@id":"PackageFamilyNameFromProductId","symbol_ids":["PackageFamilyNameFromProductId"]}
+{"@id":"PathCchAddExtension","symbol_ids":["PathCchAddExtension"]}
+{"@id":"PerfSetULongLongCounterValue","symbol_ids":["PerfSetULongLongCounterValue"]}
+{"@id":"SetFileSecurityW","symbol_ids":["SetFileSecurityW"]}
+{"@id":"SetSystemTimeAdjustment","symbol_ids":["SetSystemTimeAdjustment"]}
+{"@id":"StrToIntA","symbol_ids":["StrToIntA"]}
+{"@id":"UrlEscapeW","symbol_ids":["UrlEscapeW","UrlUnescapeW"]}
+{"@id":"wvnsprintfW","symbol_ids":["wvnsprintfW"]}

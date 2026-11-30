@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":796256,"/size":400,"@id":"ConsoleSanitizeStandardIoObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533328,"/size":8,"@id":"FindCloseChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271840,"/size":656,"@id":"FindNextFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437040,"/size":32,"@id":"GetThreadPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522496,"/size":16,"@id":"HttpIsHostHstsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928560,"/size":19,"@id":"MakeTreeValueCanonical"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404832,"/size":300,"@id":"PathCommonPrefixW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":869440,"/size":248,"@id":"PerfpWildcardMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141040,"/size":208,"@id":"RegDeleteKeyExInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276784,"/size":580,"@id":"RegSetValueExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356832,"/size":320,"@id":"SleepEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405132,"/size":26,"@id":"StrSlash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521328,"/size":11,"@id":"TracePrintfExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547538,"/size":134,"@id":"__imp_load_BasepSetFileEncryptionCompression"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549574,"/size":12,"@id":"__imp_load_GetNextFgPolicyRefreshInfoInternalWorker"}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":121748,"/size":676,"@id":"?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479744,"/size":64,"@id":"ChangeTimerQueueTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758336,"/size":112,"@id":"EnumCalendarInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927072,"/size":15,"@id":"GdipCloneBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95104,"/size":128,"@id":"GetSystemAppDataKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926592,"/size":14,"@id":"GetTopFolders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159084,"/size":356,"@id":"NlsInitIsInteractiveUserProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426656,"/size":32,"@id":"RegDisablePredefinedCacheEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":858016,"/size":21,"@id":"ReservedForLocalUse::PackageListEntry::TraverseToNextPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205424,"/size":384,"@id":"UpdateNlsInfoCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741232,"/size":12,"@id":"UrlIsOpaqueW"}
