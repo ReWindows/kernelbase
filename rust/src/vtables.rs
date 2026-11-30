@@ -37,7 +37,7 @@ pub static VTABLES: &[VTableInfo] = &[
     VTableInfo { name: "const wil::ActivityBase<class fc::details::FeatureTuningTelemetry, 1, 0, 5, 16777216, struct _TlgReflectorTag_Param0IsProviderType>::`vftable'", rva: 0x230AC8, first_slot: 132, slot_count: 23, confidence: "likely" },
     VTableInfo { name: "const fc::details::FeatureTuningDockedTelemetry::OnLastProcessPromotion::`vftable'", rva: 0x230B80, first_slot: 155, slot_count: 3, confidence: "likely" },
     VTableInfo { name: "", rva: 0x230B98, first_slot: 158, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const DatabaseManagerFake::`vftable'", rva: 0x23E410, first_slot: 163, slot_count: 8, confidence: "likely" },
+    VTableInfo { name: "const DatabaseManagerFake::`vftable'", rva: 0x23E610, first_slot: 163, slot_count: 8, confidence: "likely" },
 ];
 
 pub static VTABLE_SLOTS: &[VTableSlot] = &[
@@ -100,8 +100,8 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0x230848, slot: 4, byte_offset: 32, target_rva: 0x15F9F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x230848, slot: 5, byte_offset: 40, target_rva: 0x15F9E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x230848, slot: 6, byte_offset: 48, target_rva: 0x15F9D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x230848, slot: 7, byte_offset: 56, target_rva: 0x15F990, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x230848, slot: 8, byte_offset: 64, target_rva: 0x15FA10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x230848, slot: 7, byte_offset: 56, target_rva: 0x15FA10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x230848, slot: 8, byte_offset: 64, target_rva: 0x15F990, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x230848, slot: 9, byte_offset: 72, target_rva: 0x15F980, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x230848, slot: 10, byte_offset: 80, target_rva: 0x15F9B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x230848, slot: 11, byte_offset: 88, target_rva: 0x15F9C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
@@ -204,14 +204,14 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0x230B98, slot: 2, byte_offset: 16, target_rva: 0x185230, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x230B98, slot: 3, byte_offset: 24, target_rva: 0x11ABA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x230B98, slot: 4, byte_offset: 32, target_rva: 0x182C60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x23E410, slot: 0, byte_offset: 0, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x23E410, slot: 1, byte_offset: 8, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x23E410, slot: 2, byte_offset: 16, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x23E410, slot: 3, byte_offset: 24, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x23E410, slot: 4, byte_offset: 32, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x23E410, slot: 5, byte_offset: 40, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x23E410, slot: 6, byte_offset: 48, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x23E410, slot: 7, byte_offset: 56, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x23E610, slot: 0, byte_offset: 0, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x23E610, slot: 1, byte_offset: 8, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x23E610, slot: 2, byte_offset: 16, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x23E610, slot: 3, byte_offset: 24, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x23E610, slot: 4, byte_offset: 32, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x23E610, slot: 5, byte_offset: 40, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x23E610, slot: 6, byte_offset: 48, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x23E610, slot: 7, byte_offset: 56, target_rva: 0x134530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
 ];
 
 /// Reads a raw function pointer from an object's primary vftable.
