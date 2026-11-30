@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1561180,"/size":44,"@id":"?SetEvent@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1369308,"/size":124,"@id":"?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1002912,"/size":48,"@id":"DestroyPrivateObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1655008,"/size":17,"@id":"DsLogEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1654672,"/size":17,"@id":"DsLogEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1585936,"/size":48,"@id":"EnumResourceNamesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1151408,"/size":160,"@id":"FindNextStreamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":826920,"/size":136,"@id":"GetCalendarNameForId"}
@@ -19,6 +19,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1427472,"/size":76,"@id":"SetIsSideloadingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":868976,"/size":96,"@id":"VirtualQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1282960,"/size":48,"@id":"WilFailureWatcherSuspend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1665776,"/size":48,"@id":"_guard_dispatch_icall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1651264,"/size":32,"@id":"ucal_getType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1665440,"/size":48,"@id":"_guard_dispatch_icall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650928,"/size":32,"@id":"ucal_getType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1078720,"/size":80,"@id":"wil_details_RecordFeatureUsageCallbackUm"}

@@ -13,8 +13,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1081504,"/size":32,"@id":"GetCurrentProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602272,"/size":108,"@id":"GetDriveTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":917960,"/size":56,"@id":"GetHiragana"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1652928,"/size":11,"@id":"NetpLoadFullJoinState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1656048,"/size":11,"@id":"PSPropertyBag_ReadBOOL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1652592,"/size":11,"@id":"NetpLoadFullJoinState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1655712,"/size":11,"@id":"PSPropertyBag_ReadBOOL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1386624,"/size":32,"@id":"PackageIdFromFullNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":731808,"/size":144,"@id":"QueryMemoryResourceNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1086252,"/size":52,"@id":"RemoveUnitFromList"}

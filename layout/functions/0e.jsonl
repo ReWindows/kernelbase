@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1436868,"/size":96,"@id":"??$?HGU?$char_traits@G@std@@V?$allocator@G@1@@std@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@0@$$QEAV10@QEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9624,"/size":316,"@id":"??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U1@U1@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@334@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1649216,"/size":48,"@id":"?DrawGadgetTree@@YAHPEAUHGADGET__@@PEAUHDC__@@PEBUtagRECT@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648880,"/size":48,"@id":"?DrawGadgetTree@@YAHPEAUHGADGET__@@PEAUHDC__@@PEBUtagRECT@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1050448,"/size":565,"@id":"?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416276,"/size":140,"@id":"?LastLiveSegment@@YAPEAGPEAGKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635620,"/size":28,"@id":"Feature_Servicing_UseEnvironmentVariableForSystemTempPath__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635284,"/size":28,"@id":"Feature_Servicing_UseEnvironmentVariableForSystemTempPath__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741232,"/size":16,"@id":"GetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1660160,"/size":14,"@id":"GetSafeClsidOrAlternateClsid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1652240,"/size":16,"@id":"IsoPrefixBrowserAppQualifierToName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659824,"/size":14,"@id":"GetSafeClsidOrAlternateClsid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1651904,"/size":16,"@id":"IsoPrefixBrowserAppQualifierToName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1076848,"/size":144,"@id":"PathAddExtensionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1016016,"/size":96,"@id":"PerfpCompareInstances"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640880,"/size":168,"@id":"PerfpFreeQuery"}

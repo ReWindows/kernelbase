@@ -10,16 +10,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1584000,"/size":96,"@id":"AddResourceAttributeAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1584096,"/size":64,"@id":"AddScopedPolicyIDAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1119256,"/size":36,"@id":"BasepValidateExtendedFlagsAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1651808,"/size":15,"@id":"CoInternetFeatureValueInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1651472,"/size":15,"@id":"CoInternetFeatureValueInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607920,"/size":112,"@id":"CreateProcessAsUserW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1224272,"/size":28,"@id":"DefaultHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1658816,"/size":12,"@id":"FixupPnpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1658480,"/size":12,"@id":"FixupPnpId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101728,"/size":1328,"@id":"GetCurrentPackageInfo3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305216,"/size":352,"@id":"GetProcAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1327296,"/size":144,"@id":"GetStateContainerDepth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650928,"/size":16,"@id":"HlinkCreateFromMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650592,"/size":16,"@id":"HlinkCreateFromMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":936548,"/size":368,"@id":"KIsUnlockSettingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1666256,"/size":32,"@id":"LocalFree$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1665920,"/size":32,"@id":"LocalFree$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":961984,"/size":64,"@id":"MakeSelfRelativeSD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656464,"/size":52,"@id":"McGenEventRegister_EtwEventRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1060512,"/size":64,"@id":"PathIsURLA"}
@@ -28,7 +28,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1068080,"/size":208,"@id":"SHRegSetUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1039648,"/size":176,"@id":"SetThreadGroupAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1008576,"/size":64,"@id":"StrToIntExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1661824,"/size":25,"@id":"WdiCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1661488,"/size":25,"@id":"WdiCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110112,"/size":224,"@id":"WriteStateContainerValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1247742,"/size":139,"@id":"__imp_load_CPSSPeekDwordSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1414176,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_78a108696515e53b0f2602c5c93a5ace> >::NotifyFailure"}

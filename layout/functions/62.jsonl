@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":702664,"/size":72,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1644832,"/size":48,"@id":"?EfsDllDplAppKeyCachingFeatureEnabled@@YAHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644496,"/size":48,"@id":"?EfsDllDplAppKeyCachingFeatureEnabled@@YAHPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1384492,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650784,"/size":16,"@id":"?GetPeripheralNameByMask@@YAPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650448,"/size":16,"@id":"?GetPeripheralNameByMask@@YAPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1401960,"/size":48,"@id":"?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1109496,"/size":88,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1363436,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":182432,"/size":160,"@id":"InitExeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194888,"/size":248,"@id":"InsertFullWidthFormC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258976,"/size":756,"@id":"IsWellKnownSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1654288,"/size":32,"@id":"LsFetchAppendToCurrentSubline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653952,"/size":32,"@id":"LsFetchAppendToCurrentSubline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":731600,"/size":112,"@id":"MulDiv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1221816,"/size":661,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1311616,"/size":64,"@id":"PathAddBackslashA"}

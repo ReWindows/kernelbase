@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":754432,"/size":520,"@id":"?ParseApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693808,"/size":204,"@id":"?get@?$static_lazy@VProcessCreationTraceProvider@@@details@wil@@QEAAPEAVProcessCreationTraceProvider@@P6AXXZ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1281116,"/size":60,"@id":"?get_report_properties@failure_subscription_manager@details@wil@@AEAA?AW4ReportProperties@23@W4WilFailureProperties@@AEA_N1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1647856,"/size":7,"@id":"CDLocateCSystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1647520,"/size":7,"@id":"CDLocateCSystem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1043872,"/size":76,"@id":"CloseStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1234852,"/size":556,"@id":"DeleteVolumeNameForRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1136932,"/size":4396,"@id":"EnumResourceTypesInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648688,"/size":16,"@id":"GetDatabaseManagerInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648352,"/size":16,"@id":"GetDatabaseManagerInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":926144,"/size":176,"@id":"GetFileVersionInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1630832,"/size":224,"@id":"GetProcessDefaultCpuSetMasks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1630848,"/size":224,"@id":"GetProcessDefaultCpuSetMasks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":972144,"/size":80,"@id":"MoveFileWithProgressW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1312160,"/size":32,"@id":"PathUnExpandEnvStringsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183256,"/size":68,"@id":"StateObjectListClear"}

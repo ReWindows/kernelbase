@@ -4,13 +4,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31568,"/size":740,"@id":"?DeleteSetting@StateContainer@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844404,"/size":92,"@id":"?GetEffectiveToken@ImpersonationContext@Common@@SAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":714368,"/size":276,"@id":"?GetWindowsAppsLocation@AppIntegrityExtensions@@CAJPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650960,"/size":7,"@id":"?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650624,"/size":7,"@id":"?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659576,"/size":116,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":931792,"/size":160,"@id":"FlushInstructionCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1647264,"/size":32,"@id":"GetDefaultPartitionForSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1646928,"/size":32,"@id":"GetDefaultPartitionForSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1390320,"/size":112,"@id":"GetPackagePropertyString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532336,"/size":272,"@id":"GetTimeFormatEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1668848,"/size":32,"@id":"GlobalFree$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1668512,"/size":32,"@id":"GlobalFree$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295920,"/size":9,"@id":"IsBackslash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1312016,"/size":144,"@id":"PathQuoteSpacesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1324768,"/size":84,"@id":"PsmIsChildKey"}

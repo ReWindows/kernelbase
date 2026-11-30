@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":263628,"/size":36,"@id":"?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451408,"/size":208,"@id":"?baseAccept@URL_STRING@@IEAAXG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1011728,"/size":984,"@id":"ConsoleAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650416,"/size":21,"@id":"GdipCloneBitmapAreaI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650080,"/size":21,"@id":"GdipCloneBitmapAreaI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":803712,"/size":208,"@id":"GlobalUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822024,"/size":280,"@id":"NlsSetSingleOverride"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536992,"/size":208,"@id":"NlsStrLenW"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1155328,"/size":16,"@id":"WerUnregisterRuntimeExceptionModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476296,"/size":332,"@id":"_FindFileByPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1310224,"/size":32,"@id":"_c_exit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1653744,"/size":16,"@id":"acmStreamOpen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653408,"/size":16,"@id":"acmStreamOpen"}

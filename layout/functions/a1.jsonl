@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":701484,"/size":40,"@id":"?IgnoreCurrentThread@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272752,"/size":607,"@id":"?Open@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1024240,"/size":496,"@id":"AppXGetOSMaxVersionTested"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1657792,"/size":16,"@id":"CDefFolderMenu_Create2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1657456,"/size":16,"@id":"CDefFolderMenu_Create2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1152064,"/size":112,"@id":"CreateProcessAsUserA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1162928,"/size":128,"@id":"DsBindWithSpnExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1025152,"/size":64,"@id":"FlsAlloc"}
@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":810344,"/size":1092,"@id":"GetCurrencyFormatWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746848,"/size":192,"@id":"GetModuleFileNameExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920256,"/size":272,"@id":"NamedPipeEventSelect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1654736,"/size":33,"@id":"NetCaptureProvisioningPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1654400,"/size":33,"@id":"NetCaptureProvisioningPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863424,"/size":160,"@id":"PathRemoveExtensionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655016,"/size":280,"@id":"PerfpAddOrRemoveCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150240,"/size":368,"@id":"Wow64NtOpenKey"}

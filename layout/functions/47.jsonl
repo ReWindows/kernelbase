@@ -5,13 +5,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":70864,"/size":52,"@id":"?GetPackagePath_Internal@ARI@@YAJ_NPEBGW4PackagePathType@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1311364,"/size":252,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1568584,"/size":568,"@id":"?on_last_process_promotion_requested_impl@details@fc@@YA_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1617872,"/size":144,"@id":"DebugActiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1617888,"/size":144,"@id":"DebugActiveProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1435232,"/size":144,"@id":"GetCurrentConsoleFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305072,"/size":144,"@id":"GetModuleHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1093408,"/size":96,"@id":"GetPackagePathByFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593824,"/size":368,"@id":"OpenFileMappingW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":962048,"/size":36,"@id":"ReadConsoleOutputW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1657648,"/size":21,"@id":"RtlEncodeUtf16LE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1657312,"/size":21,"@id":"RtlEncodeUtf16LE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823612,"/size":1296,"@id":"SetLocaleInfoHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502992,"/size":256,"@id":"VerLanguageNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1239584,"/size":32,"@id":"_purecall"}

@@ -3,16 +3,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":428016,"/size":576,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":723748,"/size":24,"@id":"?CloseHandleHelper@Common@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":701832,"/size":176,"@id":"?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1649104,"/size":29,"@id":"AddGadgetMessageHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648768,"/size":29,"@id":"AddGadgetMessageHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1154640,"/size":64,"@id":"GetPackageFamilyNameFromFilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1066400,"/size":160,"@id":"GetSystemTimeAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1089572,"/size":60,"@id":"McGenEventUnregister_EventUnregister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1316096,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459856,"/size":124,"@id":"StrCmpNA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1008640,"/size":368,"@id":"StrToInt64ExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1646256,"/size":24,"@id":"SystemFunction030"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1681910,"/size":29,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1662736,"/size":11,"@id":"WinBioGetDomainLogonSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645920,"/size":24,"@id":"SystemFunction030"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1681574,"/size":29,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1662400,"/size":11,"@id":"WinBioGetDomainLogonSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1022000,"/size":1072,"@id":"_PrivCopyOffloadCapable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1740816,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1401472,"/size":479,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}

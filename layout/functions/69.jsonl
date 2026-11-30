@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1400208,"/size":144,"@id":"AppXLookupDisplayName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1584272,"/size":288,"@id":"CveEventWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1353420,"/size":620,"@id":"GetBestMatchPackageFullNameAndStatusFallbackForInboxPackageScenario"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1652048,"/size":18,"@id":"GetBrowserElevationBrokerData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635648,"/size":128,"@id":"GetDiskSpaceInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1651712,"/size":18,"@id":"GetBrowserElevationBrokerData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635312,"/size":128,"@id":"GetDiskSpaceInformationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529596,"/size":188,"@id":"NormalizeWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341024,"/size":96,"@id":"PathIsPrefixW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202592,"/size":864,"@id":"QueryRegDefaultSortingVersion"}

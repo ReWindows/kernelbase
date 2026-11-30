@@ -8,11 +8,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1114312,"/size":248,"@id":"BasepDisableLocalFileBuffering"}
 {"/cfg_edges":[],"/instructions":[],"/rva":874156,"/size":100,"@id":"BasepIsCopyCancelled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":996708,"/size":588,"@id":"GetConsoleInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1659888,"/size":10,"@id":"GetCustomAccentTopRatio"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1661584,"/size":48,"@id":"GetCustomColorSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659552,"/size":10,"@id":"GetCustomAccentTopRatio"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1661248,"/size":48,"@id":"GetCustomColorSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372720,"/size":1824,"@id":"InternalFindFirstFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657232,"/size":96,"@id":"PerfStopProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1658656,"/size":22,"@id":"Shell_GetImageLists"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1658320,"/size":22,"@id":"Shell_GetImageLists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581696,"/size":216,"@id":"TestCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1273936,"/size":96,"@id":"UrlHashA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1243495,"/size":18,"@id":"__imp_load_ActivateActCtxWorker"}

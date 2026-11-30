@@ -16,8 +16,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1083952,"/size":240,"@id":"GetCommModemStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601968,"/size":128,"@id":"GetDiskFreeSpaceExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1231152,"/size":73,"@id":"OpenRegistryKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1655952,"/size":18,"@id":"PSGetPropertyKeyFromName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1656144,"/size":32,"@id":"PSPropertyBag_ReadPOINTS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1655616,"/size":18,"@id":"PSGetPropertyKeyFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1655808,"/size":32,"@id":"PSPropertyBag_ReadPOINTS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":949152,"/size":128,"@id":"PsmGetKeyFromProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1151968,"/size":96,"@id":"PssFreeSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113392,"/size":336,"@id":"ReadStateContainerValue"}

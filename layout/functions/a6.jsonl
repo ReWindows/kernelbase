@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1051020,"/size":76,"@id":"?reset@?$unique_ptr@V?$StateEnumerator@VAtomSettingsItemFetcher@@@@U?$default_delete@V?$StateEnumerator@VAtomSettingsItemFetcher@@@@@wistd@@@wistd@@QEAAXPEAV?$StateEnumerator@VAtomSettingsItemFetcher@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":826560,"/size":208,"@id":"GetGeoInfoFromRegionName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1245960,"/size":205,"@id":"IsGetEnterpriseActionForCopyPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1655984,"/size":13,"@id":"PSLookupPropertyHandlerCLSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1655648,"/size":13,"@id":"PSLookupPropertyHandlerCLSID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725584,"/size":752,"@id":"PssWalkSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1113520,"/size":32,"@id":"SetSecurityDescriptorRMControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484624,"/size":156,"@id":"WerpStringIsValidXmlElementName"}

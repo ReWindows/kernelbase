@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1328192,"/size":192,"@id":"RegisterStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1107968,"/size":112,"@id":"StrChrNIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1274208,"/size":272,"@id":"UrlIsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1662160,"/size":19,"@id":"WdiGetQueuedResolutionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1661824,"/size":19,"@id":"WdiGetQueuedResolutionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1266948,"/size":96,"@id":"`anonymous namespace'::ShouldBrokerFromAppApi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1063288,"/size":128,"@id":"wil_details_NtQueryWnfStateData"}

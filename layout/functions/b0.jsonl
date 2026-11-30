@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1364200,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_08_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1574600,"/size":164,"@id":"?reserve@?$vector_nothrow@I@fc@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":810048,"/size":160,"@id":"AccessCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1644896,"/size":32,"@id":"AcmEngineCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644560,"/size":32,"@id":"AcmEngineCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512432,"/size":56,"@id":"BaseDllFreeResourceId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1076640,"/size":208,"@id":"CouldMultiUserAppsBehaviorBePossibleForPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1006240,"/size":240,"@id":"CreateIoCompletionPort"}
@@ -20,5 +20,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33440,"/size":32,"@id":"RegDeleteKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":933024,"/size":992,"@id":"RegQueryMultipleValuesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1017340,"/size":36,"@id":"SbGetProcessSwitchContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1674304,"/size":42,"@id":"SignalObjectAndWait$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1673968,"/size":42,"@id":"SignalObjectAndWait$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1402404,"/size":41,"@id":"`anonymous namespace'::FindFileHandle::Close"}

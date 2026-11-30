@@ -17,6 +17,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1063200,"/size":88,"@id":"K32QueryWorkingSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533664,"/size":1200,"@id":"LCMapStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1154560,"/size":80,"@id":"VirtualAllocFromApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650256,"/size":7,"@id":"WfpRIORegisterBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649920,"/size":7,"@id":"WfpRIORegisterBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1025264,"/size":236,"@id":"WriteStateAtomValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1249008,"/size":32,"@id":"api_ms_win_core_perfcounters_l1_1_0_PerfDecrementULongCounterValue"}

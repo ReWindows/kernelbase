@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1326480,"/size":48,"@id":"?_Log_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1566968,"/size":320,"@id":"?get_config@registry_store@fc@@AEBAJPEAUHKEY__@@IAEAUconfig@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1575856,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_WNF_USER_SUBSCRIPTION@@P6AJPEAU1@@Z$1?RtlUnsubscribeWnfStateChangeNotification@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_WNF_USER_SUBSCRIPTION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1677344,"/size":1169,"@id":"BaseCopyStream$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1677008,"/size":1169,"@id":"BaseCopyStream$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1266176,"/size":64,"@id":"CopyContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":963892,"/size":604,"@id":"CopyRectangle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1007920,"/size":320,"@id":"GetPackageStatusForUser"}
@@ -17,10 +17,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":462704,"/size":96,"@id":"PathGetDriveNumberA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1162368,"/size":30,"@id":"PsspDefaultProcessHeapFreeRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":819136,"/size":192,"@id":"RaiseException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1646080,"/size":34,"@id":"RegCreateKeyExA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1626176,"/size":224,"@id":"SetThreadSelectedCpuSetMasks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645744,"/size":34,"@id":"RegCreateKeyExA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1626192,"/size":224,"@id":"SetThreadSelectedCpuSetMasks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234976,"/size":112,"@id":"SleepConditionVariableSRW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":919136,"/size":176,"@id":"StrStrNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1651744,"/size":17,"@id":"_GetStdLocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1651408,"/size":17,"@id":"_GetStdLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1238636,"/size":28,"@id":"__report_rangecheckfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1110640,"/size":84,"@id":"__wgetmainargs"}

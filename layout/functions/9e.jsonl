@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":59068,"/size":524,"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1569284,"/size":188,"@id":"?on_reload_change_tracking_list_changed@registry_store@fc@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1575940,"/size":364,"@id":"?save_string@callback_parser@fc_tson@@AEAAJPEBDIPEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1643984,"/size":544,"@id":"BaseRegQueryAndMergeValues"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1640892,"/size":492,"@id":"BaseValidateDns"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1643648,"/size":544,"@id":"BaseRegQueryAndMergeValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1640556,"/size":492,"@id":"BaseValidateDns"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1122348,"/size":164,"@id":"BasepIsCopyOverSMB311OrNewer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1005136,"/size":400,"@id":"CallNamedPipeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1072240,"/size":128,"@id":"CheckRemoteDebuggerPresent"}
@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1242292,"/size":205,"@id":"IsGetDateFormatAWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145712,"/size":1072,"@id":"MapPredefinedHandleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1102832,"/size":108,"@id":"QuirkIsEnabledForPackage4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1655280,"/size":11,"@id":"SafeArrayAllocDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1654944,"/size":11,"@id":"SafeArrayAllocDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":800320,"/size":128,"@id":"SetConsoleCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":804912,"/size":192,"@id":"VirtualProtect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1673749,"/size":32,"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1673413,"/size":32,"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"}

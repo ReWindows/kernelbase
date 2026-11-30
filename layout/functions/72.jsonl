@@ -9,21 +9,21 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37884,"/size":449,"@id":"?TestUnlockData@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAAXPEAUHTIPTEST__@@W4TestUnlockOptions@@PEBDAEAUTestInfo@TestInfo_ODR_guard@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1191612,"/size":168,"@id":"?compute_system_flags_impl@details@fc@@YA?AUComputeSystemFlagsResult@12@W4SystemEnvironmentFlags@12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1184328,"/size":216,"@id":"?insert@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KQEBD0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1680250,"/size":267,"@id":"BasepCopyFileExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1679914,"/size":267,"@id":"BasepCopyFileExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":934656,"/size":112,"@id":"CheckTokenCapability"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56996,"/size":100,"@id":"CoCreateGuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1378576,"/size":322,"@id":"DeletePackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1109680,"/size":448,"@id":"FindFirstFileExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18736,"/size":200,"@id":"GetAppDataFolder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1619280,"/size":720,"@id":"GetCommPorts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1619296,"/size":720,"@id":"GetCommPorts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":983056,"/size":180,"@id":"GetDeviceDriverBaseNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370544,"/size":2048,"@id":"GetLongPathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1250400,"/size":84,"@id":"IsCheckAppXPackageBreakawayPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1059280,"/size":80,"@id":"PrefetchVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822304,"/size":544,"@id":"SetUserGeoNameAndIdHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1654032,"/size":29,"@id":"ShellEnableFriendlyUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653696,"/size":29,"@id":"ShellEnableFriendlyUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1272848,"/size":880,"@id":"UrlFixupW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1251650,"/size":18,"@id":"__imp_load_BasepGetPackageActivationTokenForFilePath2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1681768,"/size":42,"@id":"doexit$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1681432,"/size":42,"@id":"doexit$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466288,"/size":48,"@id":"lstrlen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1214640,"/size":12,"@id":"wistd::__function::__func<<lambda_089dd9d50de037527adcc6a22fc5549e>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::__clone"}

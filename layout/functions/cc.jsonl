@@ -15,11 +15,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":939244,"/size":271,"@id":"QueryProcessMachine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1107216,"/size":288,"@id":"SetCommMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":825012,"/size":140,"@id":"SetCurrentUserRegValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631808,"/size":224,"@id":"SetProcessDefaultCpuSetMasks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631824,"/size":224,"@id":"SetProcessDefaultCpuSetMasks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311680,"/size":1184,"@id":"StrStrIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581088,"/size":196,"@id":"TestOpen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1622320,"/size":240,"@id":"TransmitCommChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1659376,"/size":23,"@id":"UrlCombineW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1622336,"/size":240,"@id":"TransmitCommChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659040,"/size":23,"@id":"UrlCombineW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1261536,"/size":16,"@id":"WerRegisterAppLocalDump"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1251087,"/size":21,"@id":"__imp_load_BasepReportFault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1245000,"/size":18,"@id":"__imp_load_DsFreeNgcKeyWorker"}

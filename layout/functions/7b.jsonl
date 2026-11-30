@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":62468,"/size":192,"@id":"??$_Emplace@AEBV?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@@?$list@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@U?$allocator@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@@details_abi@tip2@@@std@@QEAAPEAU?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@1@QEAU21@AEBV?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772932,"/size":116,"@id":"??0TestExpirationTimer@details@tip2@@QEAA@P6A_NI@_EI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1682256,"/size":32,"@id":"??__Fempty@?1??get_reports@TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1681920,"/size":32,"@id":"??__Fempty@?1??get_reports@TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1149776,"/size":352,"@id":"?GetPackageStateKey@StateChangeNotification@@CAJ_NPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1160332,"/size":36,"@id":"?SetKeySecurity@RegistryKey@Common@@QEAAJKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1658112,"/size":7,"@id":"?WldpQueryPolicySettingEnabledInternal@@YAJW4WLDP_POLICY_SETTING_INTERNAL@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1657776,"/size":7,"@id":"?WldpQueryPolicySettingEnabledInternal@@YAJW4WLDP_POLICY_SETTING_INTERNAL@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693480,"/size":40,"@id":"?_tlgGuidIsZero@@YA_NAEBU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580868,"/size":220,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659184,"/size":96,"@id":"AddAccessAllowedAceEx"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1065568,"/size":32,"@id":"MapGenericMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1587296,"/size":48,"@id":"MapUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1234628,"/size":224,"@id":"StringCbCopyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1659776,"/size":20,"@id":"TdhGetPropertySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659440,"/size":20,"@id":"TdhGetPropertySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1232584,"/size":504,"@id":"WerpGetRecoveryRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1664064,"/size":6,"@id":"htonl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1663728,"/size":6,"@id":"htonl"}

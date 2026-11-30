@@ -16,10 +16,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1391504,"/size":16,"@id":"GetSystemMetadataPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":867808,"/size":560,"@id":"InitSecurityAcls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":955296,"/size":88,"@id":"K32QueryWorkingSetEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1656176,"/size":20,"@id":"PSPropertyBag_ReadPropertyKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1655840,"/size":20,"@id":"PSPropertyBag_ReadPropertyKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":727080,"/size":83,"@id":"PsspMapNtProcessPriorityClassToWin32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1150128,"/size":180,"@id":"ReleaseStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636868,"/size":172,"@id":"RtlStringCbCopyUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1636532,"/size":172,"@id":"RtlStringCbCopyUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1314176,"/size":352,"@id":"SHRegEnumUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":925104,"/size":160,"@id":"ValStateRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1241678,"/size":18,"@id":"__imp_load_BaseInitAppcompatCacheSupportWorker"}

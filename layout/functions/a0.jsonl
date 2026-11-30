@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":446068,"/size":120,"@id":"?EnableMunging@URL_STRING@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460156,"/size":696,"@id":"?PathCchCombineA@@YAJPEAD_KPEBD2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1105328,"/size":96,"@id":"AppModelPolicy_GetProcessPolicy_ImplicitPackageBreakaway"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1641876,"/size":76,"@id":"BasepGetLatestName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641540,"/size":76,"@id":"BasepGetLatestName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192832,"/size":368,"@id":"CharLowerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1086528,"/size":132,"@id":"CreateStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":801184,"/size":144,"@id":"GetConsoleCursorInfo"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1052224,"/size":144,"@id":"InitializeProcThreadAttributeList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1149584,"/size":176,"@id":"UrlCanonicalizeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1246726,"/size":18,"@id":"__imp_load_SRCacheContext_GetField_String"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1663568,"/size":16,"@id":"ldap_search_sW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1663232,"/size":16,"@id":"ldap_search_sW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1414192,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_96644efa6dfc71f0d52161c93ee425fc> >::NotifyFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574640,"/size":76,"@id":"wil_details_RtlUnregisterFeatureConfigurationChangeNotification"}

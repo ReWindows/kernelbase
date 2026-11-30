@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":44760,"/size":108,"@id":"??$parse_type@E@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1384256,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769840,"/size":1152,"@id":"GetPhysicallyInstalledSystemMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1627324,"/size":564,"@id":"InternalCreateDirectoryW_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1627340,"/size":564,"@id":"InternalCreateDirectoryW_Old"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1292656,"/size":640,"@id":"Internal_EnumSystemCodePages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1679985,"/size":174,"@id":"PrivCopyFileExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1679649,"/size":174,"@id":"PrivCopyFileExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1154984,"/size":296,"@id":"RetrieveFinalPathName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1588688,"/size":80,"@id":"VirtualUnlockEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1662048,"/size":36,"@id":"WdiGetProgress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1661712,"/size":36,"@id":"WdiGetProgress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1249664,"/size":32,"@id":"ext_ms_win_audiocore_spatial_l1_1_0_GetHrtfMinFrameCount"}

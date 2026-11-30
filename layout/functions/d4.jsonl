@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35844,"/size":80,"@id":"?LogDeleteSettingStop@Logging@@SAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1322768,"/size":16,"@id":"?SbFilterProcedure_Registry@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1285192,"/size":220,"@id":"?_SetCapacity@?$vector@IV?$allocator@I@utl@@@utl@@AEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1634948,"/size":624,"@id":"BasepGetFileRedirectionStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1634612,"/size":624,"@id":"BasepGetFileRedirectionStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1117760,"/size":168,"@id":"EnumUILanguagesProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1067688,"/size":88,"@id":"GetPartialFormCChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":924784,"/size":32,"@id":"GetThreadLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1660608,"/size":20,"@id":"InitPropVariantFromBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1660272,"/size":20,"@id":"InitPropVariantFromBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1093040,"/size":80,"@id":"IsCharUpperW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":829648,"/size":224,"@id":"MapViewOfFileFromApp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":923120,"/size":784,"@id":"PssQuerySnapshot"}
@@ -18,6 +18,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1016960,"/size":136,"@id":"SetStdHandleEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1588192,"/size":224,"@id":"SetSystemFileCacheSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808992,"/size":16,"@id":"Sleep"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1667822,"/size":32,"@id":"WerpGetFlags$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1667486,"/size":32,"@id":"WerpGetFlags$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484788,"/size":420,"@id":"WerpUnregisterMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1250363,"/size":18,"@id":"__imp_load_PerfRegEnumKey"}
