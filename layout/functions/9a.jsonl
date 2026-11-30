@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":470576,"/size":16,"@id":"LocalOpenPerformanceText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":927392,"/size":24,"@id":"OfferVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":787632,"/size":80,"@id":"PathSkipRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":976160,"/size":28,"@id":"RegQueryValueExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":976144,"/size":28,"@id":"RegQueryValueExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":774800,"/size":48,"@id":"ScrollConsoleScreenBufferW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808160,"/size":208,"@id":"SetStateVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":980960,"/size":32,"@id":"StrRetToBufW"}
