@@ -1,5 +1,6 @@
 {"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAI@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAI@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?CDPCreateActivityInternal@@YAJPEAU_GUID@@PEAPEAPEAX@Z","symbol_ids":["?CDPCreateActivityInternal@@YAJPEAU_GUID@@PEAPEAPEAX@Z","?CDPCreateTaskInternal@@YAJPEAU_GUID@@PEAPEAPEAX@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPContinueOnProcessSuspend@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPContinueOnProcessSuspend@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetSystemStorageId@TrustLabelAceHelpers@@CAJPEAK@Z","symbol_ids":["?GetSystemStorageId@TrustLabelAceHelpers@@CAJPEAK@Z","TrustLabelAceHelpers::GetSystemStorageId"]}
 {"@id":"?NcaStatusEventSubscribe@@YAKPEAXP6AX0PEBUNCA_STATUS_EVENT_@@@Z0PEAPEAX@Z","symbol_ids":["?NcaStatusEventSubscribe@@YAKPEAXP6AX0PEBUNCA_STATUS_EVENT_@@@Z0PEAPEAX@Z"]}
 {"@id":"?PathAllocCombine@@YAJPEBG0W4PATHCCH_OPTIONS@@PEAPEAG@Z","symbol_ids":["?PathAllocCombine@@YAJPEBG0W4PATHCCH_OPTIONS@@PEAPEAG@Z","PathAllocCombine"]}
