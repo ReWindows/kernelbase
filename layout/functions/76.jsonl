@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":403268,"/size":388,"@id":"BaseRegOpenClassKeyRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646132,"/size":444,"@id":"CopyReparsePoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421424,"/size":48,"@id":"CreateFiber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851728,"/size":15,"@id":"CreateUri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843120,"/size":15,"@id":"CreateUri"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706696,"/size":216,"@id":"FreeCalendarEraMem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281664,"/size":32,"@id":"GetTickCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846256,"/size":15,"@id":"PSPropertyBag_ReadGUID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845952,"/size":15,"@id":"PSPropertyBag_ReadGUID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182512,"/size":736,"@id":"RegEnumKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204096,"/size":192,"@id":"SHRegOpenUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475408,"/size":16,"@id":"UrlIsNoHistoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426224,"/size":112,"@id":"VirtualFreeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516672,"/size":16,"@id":"sqlite3_column_double"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516592,"/size":16,"@id":"sqlite3_column_double"}

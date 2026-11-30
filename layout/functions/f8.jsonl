@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":266928,"/size":144,"@id":"GetDateFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96528,"/size":44,"@id":"GetUserDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96928,"/size":336,"@id":"LoadStringBaseExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844784,"/size":15,"@id":"NetpManageMachineSecret2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844832,"/size":15,"@id":"NetpManageMachineSecret2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28056,"/size":136,"@id":"ReverseBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397360,"/size":272,"@id":"TlsAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374720,"/size":596,"@id":"UnhandledExceptionFilter"}
