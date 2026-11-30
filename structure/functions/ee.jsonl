@@ -2,6 +2,7 @@
 {"@id":"??$HashThePublisher@GPEBG@ReservedForLocalUse@@YAJIPEBGIAEAIPEAG@Z","symbol_ids":["??$HashThePublisher@GPEBG@ReservedForLocalUse@@YAJIPEBGIAEAIPEAG@Z","ReservedForLocalUse::HashThePublisher<unsigned short,unsigned short const *>"]}
 {"@id":"??$InitGlobalWithStorage@VTestReportingCache@details@tip2@@PEAUTestRecoveryContext@23@@details@wil@@YAXW4WilInitializeCommand@1@PEAXAEAPEAVTestReportingCache@0tip2@@$$QEAPEAUTestRecoveryContext@04@@Z","symbol_ids":["??$InitGlobalWithStorage@VTestReportingCache@details@tip2@@PEAUTestRecoveryContext@23@@details@wil@@YAXW4WilInitializeCommand@1@PEAXAEAPEAVTestReportingCache@0tip2@@$$QEAPEAUTestRecoveryContext@04@@Z"]}
 {"@id":"??$parse_type@F@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@F@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestValidate@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestValidate@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetDependencyGraph@ReservedForLocalUse@@YAJPEAU_APPX_PROCESS_CONTEXT@@PEAPEBU_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@@Z","symbol_ids":["?GetDependencyGraph@ReservedForLocalUse@@YAJPEAU_APPX_PROCESS_CONTEXT@@PEAPEBU_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@@Z"]}
 {"@id":"?GetSchemeTypeAndFlagsSpecialW@@YA?AW4URL_SCHEME@@PEAGKPEAK@Z","symbol_ids":["?GetSchemeTypeAndFlagsSpecialW@@YA?AW4URL_SCHEME@@PEAGKPEAK@Z"]}
 {"@id":"?InternetGetPart@@YAJKPEAU_UrlParts@@PEAVShStrW@@K@Z","symbol_ids":["?InternetGetPart@@YAJKPEAU_UrlParts@@PEAVShStrW@@K@Z"]}
@@ -88,5 +89,6 @@
 {"@id":"WinStationRedirectErrorMessage","symbol_ids":["WinStationRedirectErrorMessage"]}
 {"@id":"WriteFmtUserTypeStg","symbol_ids":["WriteFmtUserTypeStg"]}
 {"@id":"WwanSetInterface","symbol_ids":["WwanSetInterface"]}
+{"@id":"_invoke_watson","symbol_ids":["_invoke_watson"]}
 {"@id":"ehAllocateEventBuffer","symbol_ids":["ehAllocateEventBuffer"]}
 {"@id":"sqlite3_trace","symbol_ids":["sqlite3_trace"]}

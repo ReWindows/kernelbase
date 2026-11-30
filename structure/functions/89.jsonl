@@ -46,4 +46,5 @@
 {"@id":"WmsgSendMessage","symbol_ids":["WmsgSendMessage"]}
 {"@id":"WsAsyncExecute","symbol_ids":["WsAsyncExecute"]}
 {"@id":"__imp_load_CompletePackagedProcessCreationEx","symbol_ids":["__imp_load_CompletePackagedProcessCreationEx"]}
+{"@id":"on_reload_change_tracking_list_changed","symbol_ids":["on_reload_change_tracking_list_changed"]}
 {"@id":"sqlite3_value_text","symbol_ids":["sqlite3_value_text"]}

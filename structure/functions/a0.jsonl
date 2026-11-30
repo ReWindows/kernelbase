@@ -1,4 +1,6 @@
 {"@id":"<lambda_50c28b8ca753cd065d7ec9513d8c1a80>::operator()","symbol_ids":["<lambda_50c28b8ca753cd065d7ec9513d8c1a80>::operator()"]}
+{"@id":"??$Begin@G@?$ProviderMetadataBuilder@VByteArrayWrapper@tld@@@tld@@QEAAXPEBG@Z","symbol_ids":["??$Begin@G@?$ProviderMetadataBuilder@VByteArrayWrapper@tld@@@tld@@QEAAXPEBG@Z"]}
+{"@id":"??$_Emplace_reallocate@AEBE@?$vector@EV?$allocator@E@std@@@std@@QEAAPEAEQEAEAEBE@Z","symbol_ids":["??$_Emplace_reallocate@AEBE@?$vector@EV?$allocator@E@std@@@std@@QEAAPEAEQEAEAEBE@Z"]}
 {"@id":"??$lower_bound@PEAUAggregateReport@details@tip2@@UAggregateReportId@23@@std@@YAPEAUAggregateReport@details@tip2@@PEAU123@0AEBUAggregateReportId@23@@Z","symbol_ids":["??$lower_bound@PEAUAggregateReport@details@tip2@@UAggregateReportId@23@@std@@YAPEAUAggregateReport@details@tip2@@PEAU123@0AEBUAggregateReportId@23@@Z"]}
 {"@id":"??R?$__func@V<lambda_aad62a8e118bb0a8c9416e436d84083a>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z","symbol_ids":["??R?$__func@V<lambda_aad62a8e118bb0a8c9416e436d84083a>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z","wistd::__function::__func<<lambda_aad62a8e118bb0a8c9416e436d84083a>,long __cdecl(unsigned short *,unsigned __int64,unsigned __int64 *)>::operator()"]}
 {"@id":"?Clear@StringBuffer@Common@@QEAAXXZ","symbol_ids":["?Clear@StringBuffer@Common@@QEAAXXZ"]}
@@ -9,7 +11,6 @@
 {"@id":"?TpmDisableAutoProvisioning@@YAJE@Z","symbol_ids":["?TpmDisableAutoProvisioning@@YAJE@Z"]}
 {"@id":"?__clone@?$__func@P6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z$$A6AJ0123@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z@23@@Z","symbol_ids":["?__clone@?$__func@P6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z$$A6AJ0123@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z@23@@Z"]}
 {"@id":"?serialize@fc@@YAJAEBV?$vector_nothrow@I@1@AEA_KAEAV?$unique_ptr@EUprocess_heap_deleter@wil@@@wistd@@@Z","symbol_ids":["?serialize@fc@@YAJAEBV?$vector_nothrow@I@1@AEA_KAEAV?$unique_ptr@EUprocess_heap_deleter@wil@@@wistd@@@Z"]}
-{"@id":"?update_or_add_change_time@registry_store@fc@@AEAAJW4change_time@2@I@Z","symbol_ids":["?update_or_add_change_time@registry_store@fc@@AEAAJW4change_time@2@I@Z"]}
 {"@id":"AppModelPolicy_GetProcessPolicy_ImplicitPackageBreakaway","symbol_ids":["AppModelPolicy_GetProcessPolicy_ImplicitPackageBreakaway"]}
 {"@id":"AuthzFreeHandle","symbol_ids":["AuthzFreeHandle"]}
 {"@id":"BasepGetLatestName","symbol_ids":["BasepGetLatestName"]}

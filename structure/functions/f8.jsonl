@@ -6,7 +6,6 @@
 {"@id":"?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z","symbol_ids":["?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"]}
 {"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"]}
 {"@id":"?TpmGetTaskCompletionStatus@@YAHW4TpmTaskStep@@PEAI@Z","symbol_ids":["?TpmGetTaskCompletionStatus@@YAHW4TpmTaskStep@@PEAI@Z"]}
-{"@id":"?enumerate_configs@registry_store@fc@@AEAAJPEAUHKEY__@@W4feature_flags@2@AEAV?$vector_nothrow@Uconfig@fc@@@2@@Z","symbol_ids":["?enumerate_configs@registry_store@fc@@AEAAJPEAUHKEY__@@W4feature_flags@2@AEAV?$vector_nothrow@Uconfig@fc@@@2@@Z"]}
 {"@id":"BCryptFinishHash","symbol_ids":["BCryptFinishHash","BCryptGenRandom","BCryptHashData"]}
 {"@id":"CM_Get_First_Log_Conf","symbol_ids":["CM_Get_First_Log_Conf"]}
 {"@id":"CbsUtil_Assert","symbol_ids":["CbsUtil_Assert"]}

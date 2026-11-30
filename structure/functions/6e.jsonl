@@ -1,9 +1,11 @@
+{"@id":"??0registry_store@fc@@QEAA@V?$function@$$A6AJW4change_time@fc@@_KPEBX@Z@wistd@@V?$function@$$A6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z@3@V?$function@$$A6AXIW4__FC_Report_Kind@@IPEBDJPEAXV?$function@$$A6AJI@Z@wistd@@@Z@3@V?$function@$$A6AJI@Z@3@V?$function@$$A6AXXZ@3@V?$function@$$A6AJXZ@3@PEAUHKEY__@@@Z","symbol_ids":["??0registry_store@fc@@QEAA@V?$function@$$A6AJW4change_time@fc@@_KPEBX@Z@wistd@@V?$function@$$A6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z@3@V?$function@$$A6AXIW4__FC_Report_Kind@@IPEBDJPEAXV?$function@$$A6AJI@Z@wistd@@@Z@3@V?$function@$$A6AJI@Z@3@V?$function@$$A6AXXZ@3@V?$function@$$A6AJXZ@3@PEAUHKEY__@@@Z"]}
 {"@id":"??1?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ","symbol_ids":["??1?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ"]}
 {"@id":"?AdjustActivationToken@ExtendedPackagedAppContext@@AEAAJPEAX@Z","symbol_ids":["?AdjustActivationToken@ExtendedPackagedAppContext@@AEAAJPEAX@Z"]}
 {"@id":"?GetCorrectBrowsingEnvironment@@YAPEAUIBrowsingEnvironment@@XZ","symbol_ids":["?GetCorrectBrowsingEnvironment@@YAPEAUIBrowsingEnvironment@@XZ"]}
 {"@id":"?InsertGuid@StringBuilder@Common@@QEAAJKPEBU_GUID@@@Z","symbol_ids":["?InsertGuid@StringBuilder@Common@@QEAAJKPEBU_GUID@@@Z"]}
 {"@id":"?Log_HrIfMsg@in1diag3@details@wil@@YA_NPEAXIPEBDJ_N1ZZ","symbol_ids":["?Log_HrIfMsg@in1diag3@details@wil@@YA_NPEAXIPEBDJ_N1ZZ","wil::details::in1diag3::Log_HrIfMsg"]}
 {"@id":"?PsmStateChangeNotificationHandler@@YAXEPEAX0@Z","symbol_ids":["?PsmStateChangeNotificationHandler@@YAXEPEAX0@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?feclient_EfsClientFreeProtectorList@@YAXPEAU_ENCRYPTION_PROTECTOR_LIST@@@Z","symbol_ids":["?feclient_EfsClientFreeProtectorList@@YAXPEAU_ENCRYPTION_PROTECTOR_LIST@@@Z"]}
 {"@id":"AddPointerInteractionContext","symbol_ids":["AddPointerInteractionContext","RemovePointerInteractionContext"]}
 {"@id":"AddUrlToFavorites","symbol_ids":["AddUrlToFavorites"]}

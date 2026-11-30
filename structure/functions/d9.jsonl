@@ -5,6 +5,7 @@
 {"@id":"?ProcessEapAuthPacket@@YAK_KPEAXP6AX1K1@Z1PEAPEAX@Z","symbol_ids":["?ProcessEapAuthPacket@@YAK_KPEAXP6AX1K1@Z1PEAPEAX@Z"]}
 {"@id":"?ProcessTraceDLOAD@@YAKPEA_KKPEAU_FILETIME@@1@Z","symbol_ids":["?ProcessTraceDLOAD@@YAKPEA_KKPEAU_FILETIME@@1@Z"]}
 {"@id":"?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z","symbol_ids":["?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z"]}
+{"@id":"?on_last_process_promotion_requested@details@fc@@YAJXZ","symbol_ids":["?on_last_process_promotion_requested@details@fc@@YAJXZ"]}
 {"@id":"AfpAdminConnect","symbol_ids":["AfpAdminConnect"]}
 {"@id":"ApplyThemeSections","symbol_ids":["ApplyThemeSections"]}
 {"@id":"AuthzSetAppContainerInformation","symbol_ids":["AuthzSetAppContainerInformation"]}
@@ -15,7 +16,6 @@
 {"@id":"DnsConnectionGetProxyList","symbol_ids":["DnsConnectionGetProxyList"]}
 {"@id":"Dns_ParsePacketRecord","symbol_ids":["Dns_ParsePacketRecord","Dns_ReadRecordStructureFromPacket"]}
 {"@id":"DrawThemeIcon","symbol_ids":["DrawThemeIcon"]}
-{"@id":"EXPERIMENTAL_WebAuthNPluginRemoveAuthenticator","symbol_ids":["EXPERIMENTAL_WebAuthNPluginRemoveAuthenticator"]}
 {"@id":"EncryptedFileKeyInfo","symbol_ids":["EncryptedFileKeyInfo"]}
 {"@id":"FmsToggleOnDesignAxis","symbol_ids":["FmsToggleOnDesignAxis"]}
 {"@id":"FwpmFilterDeleteById0","symbol_ids":["FwpmFilterDeleteById0","NduRegisterVpnInnerInterface"]}

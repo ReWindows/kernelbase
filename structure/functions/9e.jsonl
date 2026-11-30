@@ -10,6 +10,7 @@
 {"@id":"?Open@FileTypeAssociation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?Open@FileTypeAssociation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"]}
 {"@id":"?PAL_GetCallingApplicationInfo@Nfp@@YAJPEAPEAGPEAPEAXPEAK2@Z","symbol_ids":["?PAL_GetCallingApplicationInfo@Nfp@@YAJPEAPEAGPEAPEAXPEAK2@Z"]}
 {"@id":"?TpmGetDictionaryAttackParameters@@YAJPEAI00@Z","symbol_ids":["?TpmGetDictionaryAttackParameters@@YAJPEAI00@Z","?TpmGetInstalledEkCertificateCount@@YAJPEAI00@Z"]}
+{"@id":"?on_reload_change_tracking_list_changed@registry_store@fc@@QEAAXXZ","symbol_ids":["?on_reload_change_tracking_list_changed@registry_store@fc@@QEAAXXZ"]}
 {"@id":"?save_string@callback_parser@fc_tson@@AEAAJPEBDIPEAGG@Z","symbol_ids":["?save_string@callback_parser@fc_tson@@AEAAJPEBDIPEAGG@Z"]}
 {"@id":"BaseRegQueryAndMergeValues","symbol_ids":["BaseRegQueryAndMergeValues"]}
 {"@id":"BaseValidateDns","symbol_ids":["BaseValidateDns"]}

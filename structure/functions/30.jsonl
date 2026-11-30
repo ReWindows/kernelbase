@@ -1,4 +1,5 @@
 {"@id":"??$ReportTestResult@$02$09@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$09@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"?AddString@?$MetadataBuilderBase@V?$vector@EV?$allocator@E@std@@@std@@@detail@tld@@IEAAXPEBD@Z","symbol_ids":["?AddString@?$MetadataBuilderBase@V?$vector@EV?$allocator@E@std@@@std@@@detail@tld@@IEAAXPEBD@Z"]}
 {"@id":"?CvGetDataSourceName@@YAJ_KPEAG0@Z","symbol_ids":["?CvGetDataSourceName@@YAJ_KPEAG0@Z"]}
 {"@id":"?DSInstanceFromNTDSAddrEx@@YAPEAU_DSA_RPC_INST@@PEAGP6APEAX_K@Z@Z","symbol_ids":["?DSInstanceFromNTDSAddrEx@@YAPEAU_DSA_RPC_INST@@PEAGP6APEAX_K@Z@Z"]}
 {"@id":"?Get@FileTypeAssociation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@FileTypeAssociation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
@@ -24,7 +25,7 @@
 {"@id":"Dns_SkipToRecord","symbol_ids":["Dns_SkipToRecord"]}
 {"@id":"DsQuoteRdnValueA","symbol_ids":["DsQuoteRdnValueA","DsUnquoteRdnValueA"]}
 {"@id":"DwmpDxGetWindowSharedSurface","symbol_ids":["DwmpDxGetWindowSharedSurface"]}
-{"@id":"EXPERIMENTAL_WebAuthNPluginAuthenticatorRemoveAllCredentials","symbol_ids":["EXPERIMENTAL_WebAuthNPluginAuthenticatorRemoveAllCredentials"]}
+{"@id":"EXPERIMENTAL_WebAuthNPluginAuthenticatorRemoveAllCredentials","symbol_ids":["EXPERIMENTAL_WebAuthNPluginAuthenticatorRemoveAllCredentials","EXPERIMENTAL_WebAuthNPluginRemoveAuthenticator","PdhValidatePathW","TokenBindingDeleteBinding"]}
 {"@id":"EapHostPeerConfigXml2Blob","symbol_ids":["EapHostPeerConfigXml2Blob"]}
 {"@id":"FWRuleDuplicateStatusByRuleID","symbol_ids":["FWRuleDuplicateStatusByRuleID"]}
 {"@id":"FaxSetReceiptsConfigurationA","symbol_ids":["FaxSetReceiptsConfigurationA"]}

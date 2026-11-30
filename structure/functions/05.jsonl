@@ -3,7 +3,6 @@
 {"@id":"?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z","symbol_ids":["?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z","EscapeString"]}
 {"@id":"?GetByToken@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByToken@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXW4CacheFlags@1234@AEAV1234@AEA_N@Z","StateRepository::Cache::Entity::User_NoThrow::GetByToken"]}
 {"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
-{"@id":"?PublishWnfForChangeTime@details@fc@@YAJW4change_time@2@_KPEBX@Z","symbol_ids":["?PublishWnfForChangeTime@details@fc@@YAJW4change_time@2@_KPEBX@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MuteVerboseTelemetry@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MuteVerboseTelemetry@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?_Change_array@?$vector@IU?$allocator@I@details_abi@tip2@@@std@@AEAAXQEAI_K1@Z","symbol_ids":["?_Change_array@?$vector@IU?$allocator@I@details_abi@tip2@@@std@@AEAAXQEAI_K1@Z"]}
 {"@id":"?_HashData@@YAXPEBEKPEAEK@Z","symbol_ids":["?_HashData@@YAXPEBEKPEAEK@Z"]}

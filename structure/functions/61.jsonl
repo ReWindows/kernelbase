@@ -1,6 +1,7 @@
 {"@id":"??0?$vector@UAggregateReport@details@tip2@@U?$allocator@UAggregateReport@details@tip2@@@details_abi@3@@std@@QEAA@_KAEBU?$allocator@UAggregateReport@details@tip2@@@details_abi@tip2@@@Z","symbol_ids":["??0?$vector@UAggregateReport@details@tip2@@U?$allocator@UAggregateReport@details@tip2@@@details_abi@3@@std@@QEAA@_KAEBU?$allocator@UAggregateReport@details@tip2@@@details_abi@tip2@@@Z"]}
 {"@id":"??1config_info@details@fc@@QEAA@XZ","symbol_ids":["??1config_info@details@fc@@QEAA@XZ"]}
 {"@id":"??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z","symbol_ids":["??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z"]}
+{"@id":"??R?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEAAJXZ","symbol_ids":["??R?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEAAJXZ"]}
 {"@id":"?CLSIDFromStringByBitness@@YAJPEBGPEAU_GUID@@W4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z","symbol_ids":["?CLSIDFromStringByBitness@@YAJPEBGPEAU_GUID@@W4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"]}
 {"@id":"?DsAddCloneDCW@@YAKPEAXPEBG1PEAPEAG2PEAK2@Z","symbol_ids":["?DsAddCloneDCW@@YAKPEAXPEBG1PEAPEAG2PEAK2@Z"]}
 {"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","symbol_ids":["?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","StateAtom::FindSetting"]}

@@ -39,7 +39,6 @@
 {"@id":"NetServiceEnum","symbol_ids":["NetServiceEnum"]}
 {"@id":"NetpGetLsaMachineAccountInfo","symbol_ids":["NetpGetLsaMachineAccountInfo"]}
 {"@id":"NsiAllocateAndGetTable","symbol_ids":["NsiAllocateAndGetTable"]}
-{"@id":"OnReloadFeatureTuningTrackingKeyChangedAsync","symbol_ids":["OnReloadFeatureTuningTrackingKeyChangedAsync"]}
 {"@id":"PackageFamilyNameFromIdA","symbol_ids":["PackageFamilyNameFromIdA"]}
 {"@id":"PathFindExtensionW","symbol_ids":["PathFindExtensionW"]}
 {"@id":"PerfpAddCounterSet","symbol_ids":["PerfpAddCounterSet"]}

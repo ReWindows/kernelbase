@@ -3,10 +3,12 @@
 {"@id":"?DirectoryExists@Common@@YAJPEBGPEA_N@Z","symbol_ids":["?DirectoryExists@Common@@YAJPEBGPEA_N@Z"]}
 {"@id":"?EnumerateData@Context_NoThrow@Cache@StateRepository@@QEAAJHAEA_J@Z","symbol_ids":["?EnumerateData@Context_NoThrow@Cache@StateRepository@@QEAAJHAEA_J@Z","StateRepository::Cache::Context_NoThrow::EnumerateData"]}
 {"@id":"?HvsiPolicyManager_GetHvsiPolicy@@YAJW4HvsiPolicyEnum@@PEAH@Z","symbol_ids":["?HvsiPolicyManager_GetHvsiPolicy@@YAJW4HvsiPolicyEnum@@PEAH@Z"]}
+{"@id":"?NotifyFailure@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z","symbol_ids":["?NotifyFailure@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z"]}
 {"@id":"?Open@Package_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?Open@Package_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","StateRepository::Cache::Entity::Package_NoThrow::Open"]}
 {"@id":"?RemoveStateNameFromList@StateChangeNotification@@CAJPEAVStateSpace@@@Z","symbol_ids":["?RemoveStateNameFromList@StateChangeNotification@@CAJPEAVStateSpace@@@Z"]}
 {"@id":"?_FailFast_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_FailFast_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z","symbol_ids":["?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z"]}
+{"@id":"?publish_change_tracking_list_wnf@details@fc@@YAJW4change_time@2@_KPEBX@Z","symbol_ids":["?publish_change_tracking_list_wnf@details@fc@@YAJW4change_time@2@_KPEBX@Z"]}
 {"@id":"AADTBAcquireTokenEx","symbol_ids":["AADTBAcquireTokenEx"]}
 {"@id":"AuthzReportSecurityEventFromParams","symbol_ids":["AuthzReportSecurityEventFromParams"]}
 {"@id":"BasepBuildNameFromComponentsW","symbol_ids":["BasepBuildNameFromComponentsW"]}

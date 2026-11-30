@@ -42,7 +42,6 @@
 {"@id":"MSMSecProfileValidForSafeMode","symbol_ids":["MSMSecProfileValidForSafeMode"]}
 {"@id":"MsiEnumComponentQualifiersW","symbol_ids":["MsiEnumComponentQualifiersW"]}
 {"@id":"NetpGetLsaHandle","symbol_ids":["NetpGetLsaHandle"]}
-{"@id":"OnChangeSubscriptionsModified","symbol_ids":["OnChangeSubscriptionsModified"]}
 {"@id":"ParseUIntDownTempBuffer","symbol_ids":["ParseUIntDownTempBuffer"]}
 {"@id":"PdhAddCounterW","symbol_ids":["PdhAddCounterW","PdhAddEnglishCounterW"]}
 {"@id":"RIL_AvoidCDMASystem","symbol_ids":["RIL_AvoidCDMASystem"]}

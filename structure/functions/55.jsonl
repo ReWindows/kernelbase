@@ -7,7 +7,6 @@
 {"@id":"?Open@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?Open@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","StateRepository::Cache::Entity::PackageExternalLocation_NoThrow::Open"]}
 {"@id":"?ProcessTrafficSelectorsReply@@YAK_K0PEAX@Z","symbol_ids":["?ProcessTrafficSelectorsReply@@YAK_K0PEAX@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?clear@?$vector_nothrow@Uconfig@fc@@@fc@@QEAAXXZ","symbol_ids":["?clear@?$vector_nothrow@Uconfig@fc@@@fc@@QEAAXXZ"]}
 {"@id":"?reserve@write_buffer@tson@@AEAA_N_K@Z","symbol_ids":["?reserve@write_buffer@tson@@AEAA_N_K@Z"]}
 {"@id":"?unsubscribe_changes@registry_store@fc@@QEAAXPEAU__FC_CHANGES_SUBSCRIPTION__@2@@Z","symbol_ids":["?unsubscribe_changes@registry_store@fc@@QEAAXPEAU__FC_CHANGES_SUBSCRIPTION__@2@@Z"]}
 {"@id":"AuthzInitializeObjectAccessAuditEvent","symbol_ids":["AuthzInitializeObjectAccessAuditEvent"]}

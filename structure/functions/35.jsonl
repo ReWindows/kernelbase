@@ -1,5 +1,7 @@
 {"@id":"??$FormatResourceId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEADPEA_N@Z","symbol_ids":["??$FormatResourceId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEADPEA_N@Z"]}
 {"@id":"??$ReportTestResult@$01$08@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$08@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAB@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAB@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
+{"@id":"??$ReportTestResult@$02$0EAAAAAAAAAAC@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$02$0EAAAAAAAAAAC@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
 {"@id":"??$parse_type@_K@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@_K@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
 {"@id":"?CStdAsyncStubBuffer2_Release@@YAKPEAUIRpcStubBuffer@@@Z","symbol_ids":["?CStdAsyncStubBuffer2_Release@@YAKPEAUIRpcStubBuffer@@@Z","?CStdAsyncStubBuffer_AddRef@@YAKPEAUIRpcStubBuffer@@@Z","?CStdAsyncStubBuffer_Release@@YAKPEAUIRpcStubBuffer@@@Z","?CStdStubBuffer2_CountRefs@@YAKPEAUIRpcStubBuffer@@@Z","CStdStubBuffer_CountRefs"]}
 {"@id":"?GetAndSendSigningInfo@@YAJQEBG000@Z","symbol_ids":["?GetAndSendSigningInfo@@YAJQEBG000@Z","WcCreateContainerImageFromPortableBaseLayer"]}

@@ -5,6 +5,7 @@
 {"@id":"?GetEnterprisePolicyName@@YAJW4tagEnterprisePolicy@@PEAPEBG@Z","symbol_ids":["?GetEnterprisePolicyName@@YAJW4tagEnterprisePolicy@@PEAPEBG@Z"]}
 {"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ","symbol_ids":["?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"]}
 {"@id":"?OpenTestCaseKey@TipRegistryStorage@details@tip2@@AEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@I@Z","symbol_ids":["?OpenTestCaseKey@TipRegistryStorage@details@tip2@@AEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@I@Z"]}
+{"@id":"?__move@?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEAAXPEAV?$__base@$$A6AJXZ@23@@Z","symbol_ids":["?__move@?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEAAXPEAV?$__base@$$A6AJXZ@23@@Z"]}
 {"@id":"ASN1objectidentifier_free","symbol_ids":["ASN1objectidentifier_free"]}
 {"@id":"AppPolicyGetThreadInitializationType","symbol_ids":["AppPolicyGetThreadInitializationType"]}
 {"@id":"AppendMenuW","symbol_ids":["AppendMenuW"]}

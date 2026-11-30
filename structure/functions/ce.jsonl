@@ -1,6 +1,7 @@
 {"@id":"<lambda_83ab296d8a48535627923c3d7469d917>::operator()","symbol_ids":["<lambda_83ab296d8a48535627923c3d7469d917>::operator()"]}
 {"@id":"??_GCryptoProvider@Common@@QEAAPEAXI@Z","symbol_ids":["??_GCryptoProvider@Common@@QEAAPEAXI@Z"]}
 {"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ","symbol_ids":["?RtlDllShutdownInProgress@details@wil@@YAEXZ"]}
 {"@id":"?SetResultLoggingCallback@wil@@YAXP6AXAEBUFailureInfo@1@@_E@Z","symbol_ids":["?SetResultLoggingCallback@wil@@YAXP6AXAEBUFailureInfo@1@@_E@Z"]}
 {"@id":"?WldpQueryWindowsLockdownMode@@YAJPEAW4WLDP_WINDOWS_LOCKDOWN_MODE@@@Z","symbol_ids":["?WldpQueryWindowsLockdownMode@@YAJPEAW4WLDP_WINDOWS_LOCKDOWN_MODE@@@Z"]}
@@ -61,7 +62,6 @@
 {"@id":"TzSpecificLocalTimeToSystemTime","symbol_ids":["TzSpecificLocalTimeToSystemTime"]}
 {"@id":"VariantToInt32Array","symbol_ids":["VariantToInt32Array"]}
 {"@id":"WFDGetVisibleDevicesExInt","symbol_ids":["WFDGetVisibleDevicesExInt"]}
-{"@id":"WebAuthNDeletePlatformSyncedCredential","symbol_ids":["WebAuthNDeletePlatformSyncedCredential"]}
 {"@id":"WebAuthNFreeAssertion","symbol_ids":["WebAuthNFreeAssertion"]}
 {"@id":"WebSendHttpRequest","symbol_ids":["WebSendHttpRequest"]}
 {"@id":"WinStationUserLoginAccessCheck","symbol_ids":["WinStationUserLoginAccessCheck"]}
