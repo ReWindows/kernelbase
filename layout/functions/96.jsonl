@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":763684,"/size":212,"@id":"?GetNext@Containers@WalkStructuredState@@QEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737696,"/size":252,"@id":"?PathCchSkipRootA@@YAJPEBDPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737568,"/size":252,"@id":"?PathCchSkipRootA@@YAJPEBDPEAPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475448,"/size":40,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":651525,"/size":16,"@id":"BasepCopyCompression$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498744,"/size":712,"@id":"BasepCopyFileCallbackNew"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":704640,"/size":336,"@id":"GetMBCompSB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474608,"/size":112,"@id":"GetPackageApplicationPropertyString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199400,"/size":68,"@id":"IsDefaultVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848944,"/size":12,"@id":"IsFolderPrivateForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848992,"/size":12,"@id":"IsFolderPrivateForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669376,"/size":144,"@id":"SHRegDeleteEmptyUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851872,"/size":14,"@id":"StrCpyNW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511920,"/size":32,"@id":"ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851840,"/size":14,"@id":"StrCpyNW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511936,"/size":32,"@id":"ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime"}
