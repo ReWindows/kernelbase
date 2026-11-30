@@ -6,7 +6,7 @@
 {"@id":"?LogWriteSettingStart@Logging@@SAJXZ","symbol_ids":["?LogWriteSettingStart@Logging@@SAJXZ"]}
 {"@id":"?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z","symbol_ids":["?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"]}
 {"@id":"?TestFailExpired@ProcessTestManager@details@tip2@@QEAA_NAEBUExpiredTestContext@23@@Z","symbol_ids":["?TestFailExpired@ProcessTestManager@details@tip2@@QEAA_NAEBUExpiredTestContext@23@@Z"]}
-{"@id":"?TestReport@TestReportingCache@details@tip2@@QEAA_NAEBUTipReportingInfo@@@Z","symbol_ids":["?TestReport@TestReportingCache@details@tip2@@QEAA_NAEBUTipReportingInfo@@@Z"]}
+{"@id":"?TestReport@TestReportingCache@details@tip2@@QEAA_NAEBUTipReportingInfo@@@Z","symbol_ids":["?TestReport@TestReportingCache@details@tip2@@QEAA_NAEBUTipReportingInfo@@@Z","tip2::details::TestReportingCache::TestReport"]}
 {"@id":"ConverStringWithHeapAlloc","symbol_ids":["ConverStringWithHeapAlloc"]}
 {"@id":"DuplicateToken","symbol_ids":["DuplicateToken"]}
 {"@id":"EnumSystemLocalesEx","symbol_ids":["EnumSystemLocalesEx"]}

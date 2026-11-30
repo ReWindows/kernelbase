@@ -3,6 +3,7 @@
 {"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"]}
 {"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_MuteVerboseTelemetry@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_MuteVerboseTelemetry@@@details@wil@@QEAA_NXZ","wil::details::FeatureImpl<__WilFeatureTraits_Feature_MuteVerboseTelemetry>::__private_IsEnabled"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"BasepOpenShadowGlobalDirectory","symbol_ids":["BasepOpenShadowGlobalDirectory"]}
 {"@id":"FeatureTuningInitializeGlobals","symbol_ids":["FeatureTuningInitializeGlobals"]}
 {"@id":"Feature_SystemBasicInformation__private_IsEnabledFallback","symbol_ids":["Feature_SystemBasicInformation__private_IsEnabledFallback"]}

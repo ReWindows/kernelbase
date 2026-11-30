@@ -33,7 +33,7 @@ inline void wistd____function____func_class__lambda_886b3c00af32abd9391db67bbe19
 }
 
 // Slot 0; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7cb3d6___long_74c6bb83d52c1704_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
+[[nodiscard]] inline void* wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool_109e50c63b9838ef_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -41,7 +41,7 @@ inline void wistd____function____func_class__lambda_886b3c00af32abd9391db67bbe19
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-inline void wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7cb3d6___long_74c6bb83d52c1704_vslot_3_destroy(void* self) {
+inline void wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool_109e50c63b9838ef_vslot_3_destroy(void* self) {
     using Fn = void (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -49,11 +49,43 @@ inline void wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7c
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7cb3d6___long_74c6bb83d52c1704_vslot_4_operator(void* self, void* p0, void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, void*, void*);
+[[nodiscard]] inline bool wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool_109e50c63b9838ef_vslot_4_operator(void* self, void* p0, void* p1, void* p2, void* p3, void* p4) {
+    using Fn = bool (*)(void*, void*, void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0, p1, p2);
+    return function_ptr(self, p0, p1, p2, p3, p4);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline bool ProcessCreationTraceProvider__AppxIntegrityCheck_vslot_0_NotifyFailure(void* self, const void* p0) {
+    using Fn = bool (*)(void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+inline void ProcessCreationTraceProvider__AppxIntegrityCheck_vslot_1_StopActivity(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline bool ProcessCreationTraceProvider__AppxIntegrityCheck_vslot_2_WasAlreadyReportedToTelemetry(void* self, std::int32_t p0) {
+    using Fn = bool (*)(void*, std::int32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline bool wil__ActivityBase_class_ProcessCreationTraceProvider__0__0__5__50331648__struct_359d3dd15749ffbf_vslot_0_NotifyFailure(void* self, const void* p0) {
+    using Fn = bool (*)(void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0);
 }
 
 // Slot 0; identity_ambiguous=true; ABI-equivalent=true.
@@ -137,7 +169,7 @@ inline void fc__details__FeatureTuningTelemetry_vslot_2_OnErrorReported(void* se
 }
 
 // Slot 0; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool_109e50c63b9838ef_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
+[[nodiscard]] inline void* wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7cb3d6___long_74c6bb83d52c1704_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -145,7 +177,7 @@ inline void fc__details__FeatureTuningTelemetry_vslot_2_OnErrorReported(void* se
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-inline void wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool_109e50c63b9838ef_vslot_3_destroy(void* self) {
+inline void wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7cb3d6___long_74c6bb83d52c1704_vslot_3_destroy(void* self) {
     using Fn = void (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -153,43 +185,11 @@ inline void wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline bool wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool_109e50c63b9838ef_vslot_4_operator(void* self, void* p0, void* p1, void* p2, void* p3, void* p4) {
-    using Fn = bool (*)(void*, void*, void*, void*, void*, void*);
+[[nodiscard]] inline std::int32_t wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7cb3d6___long_74c6bb83d52c1704_vslot_4_operator(void* self, void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0, p1, p2, p3, p4);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline bool ProcessCreationTraceProvider__AppxIntegrityCheck_vslot_0_NotifyFailure(void* self, const void* p0) {
-    using Fn = bool (*)(void*, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-inline void ProcessCreationTraceProvider__AppxIntegrityCheck_vslot_1_StopActivity(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline bool ProcessCreationTraceProvider__AppxIntegrityCheck_vslot_2_WasAlreadyReportedToTelemetry(void* self, std::int32_t p0) {
-    using Fn = bool (*)(void*, std::int32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self, p0);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline bool wil__ActivityBase_class_ProcessCreationTraceProvider__0__0__5__50331648__struct_359d3dd15749ffbf_vslot_0_NotifyFailure(void* self, const void* p0) {
-    using Fn = bool (*)(void*, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
+    return function_ptr(self, p0, p1, p2);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.

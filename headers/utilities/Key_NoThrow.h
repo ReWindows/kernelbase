@@ -6,13 +6,13 @@ namespace StateRepository::Cache {
 class Key_NoThrow {
 public:
     // Category: Method | Source: PDB Internal
+    // Symbol: ?Append@Key_NoThrow@Cache@StateRepository@@QEAAJPEBG@Z
+    long Append(unsigned short const *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?Append@Key_NoThrow@Cache@StateRepository@@QEAAJG@Z
     long Append(unsigned short);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Append@Key_NoThrow@Cache@StateRepository@@QEAAJ_K@Z
     long Append(uint64_t);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Append@Key_NoThrow@Cache@StateRepository@@QEAAJPEBG@Z
-    long Append(unsigned short const *);
 };
 } // namespace StateRepository::Cache

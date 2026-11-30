@@ -7,7 +7,6 @@
 {"@id":"?WriteWnfUsageBuffer@details_abi@wil@@YA_NPEBU__WIL__WNF_STATE_NAME@@KAEAVRawUsageIndex@12@@Z","symbol_ids":["?WriteWnfUsageBuffer@details_abi@wil@@YA_NPEBU__WIL__WNF_STATE_NAME@@KAEAVRawUsageIndex@12@@Z"]}
 {"@id":"?__clone@?$__func@P6A_NAEBUexperiment@fc@@@Z$$A6A_N0@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NAEBUexperiment@fc@@@Z@23@@Z","symbol_ids":["?__clone@?$__func@P6A_NAEBUexperiment@fc@@@Z$$A6A_N0@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NAEBUexperiment@fc@@@Z@23@@Z","?__move@?$__func@P6A_NAEBUexperiment@fc@@@Z$$A6A_N0@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NAEBUexperiment@fc@@@Z@23@@Z"]}
 {"@id":"?notify@failure_subscription_manager@details@wil@@QEAA?AUWilFailureReportInformation@@KAEBUWilFailureReport@@KK@Z","symbol_ids":["?notify@failure_subscription_manager@details@wil@@QEAA?AUWilFailureReportInformation@@KAEBUWilFailureReport@@KK@Z","wil::details::failure_subscription_manager::notify"]}
-{"@id":"?push_back@?$vector_nothrow@Usubscription@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_NAEBUsubscription@?$config_api@Vregistry_store@fc@@@2@@Z","symbol_ids":["?push_back@?$vector_nothrow@Usubscription@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_NAEBUsubscription@?$config_api@Vregistry_store@fc@@@2@@Z"]}
 {"@id":"?try_get_registry_value@fc@@YAJPEAUHKEY__@@PEBGAEAUregistry_data_block@1@@Z","symbol_ids":["?try_get_registry_value@fc@@YAJPEAUHKEY__@@PEBGAEAUregistry_data_block@1@@Z"]}
 {"@id":"BasepAddPrefixAlias","symbol_ids":["BasepAddPrefixAlias"]}
 {"@id":"FindNextStorageTypeEx","symbol_ids":["FindNextStorageTypeEx"]}
