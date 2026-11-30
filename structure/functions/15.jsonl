@@ -20,7 +20,7 @@
 {"@id":"DrawAnimatedRects","symbol_ids":["DrawAnimatedRects"]}
 {"@id":"DsTraceEvent","symbol_ids":["DsTraceEvent"]}
 {"@id":"DsrBeginDeviceUpdate","symbol_ids":["DsrBeginDeviceUpdate"]}
-{"@id":"DupString","symbol_ids":["DupString","SczAllocConcatSz","SczAllocFromSz","SczAllocPrefixSz"]}
+{"@id":"DupString","symbol_ids":["DupString","FwStringConcat","SczAllocConcatSz","SczAllocFromSz","SczAllocPrefixSz"]}
 {"@id":"DwGetCustomAuthData","symbol_ids":["DwGetCustomAuthData"]}
 {"@id":"EqualRgn","symbol_ids":["EqualRgn"]}
 {"@id":"FormatMessageA","symbol_ids":["FormatMessageA"]}

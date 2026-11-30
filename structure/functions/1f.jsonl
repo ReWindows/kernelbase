@@ -14,6 +14,7 @@
 {"@id":"ColorHLSToRGB","symbol_ids":["ColorHLSToRGB"]}
 {"@id":"ConvertGuidToStringA","symbol_ids":["ConvertGuidToStringA"]}
 {"@id":"CreateWrapFileStm","symbol_ids":["CreateWrapFileStm"]}
+{"@id":"DmGetEnrollmentTypeValue","symbol_ids":["DmGetEnrollmentTypeValue"]}
 {"@id":"DnsCreateReverseNameStringForIpAddress","symbol_ids":["DnsCreateReverseNameStringForIpAddress","ldap_err2stringA"]}
 {"@id":"DnsGetWellKnownServerProperty","symbol_ids":["DnsGetWellKnownServerProperty"]}
 {"@id":"Dot3UIResponse","symbol_ids":["Dot3UIResponse"]}
