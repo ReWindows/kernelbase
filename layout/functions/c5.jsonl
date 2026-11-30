@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":762868,"/size":276,"@id":"BasepTrackDataFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406912,"/size":84,"@id":"ClassesEnumTableInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233600,"/size":112,"@id":"CompareStringOrdinal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813808,"/size":432,"@id":"CoreUICallCreateEndpointHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813856,"/size":432,"@id":"CoreUICallCreateEndpointHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435280,"/size":32,"@id":"GetEnabledXStateFeatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624656,"/size":168,"@id":"GetFullPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609104,"/size":80,"@id":"GetPreviousFgPolicyRefreshInfoInternal"}

@@ -57,7 +57,7 @@
 {"/rva":816912,"/size":0,"/vaddr":6443267856,"@id":"?NgcShellLock@@YAJXZ"}
 {"/rva":458432,"/size":0,"/vaddr":6442909376,"@id":"?ObjectStublessClient16@@YAXXZ"}
 {"/rva":811700,"/size":188,"/vaddr":6443262644,"@id":"BaseRegSetKeySecurityInternal"}
-{"/rva":813376,"/size":0,"/vaddr":6443264320,"@id":"ComPlusPartitionsEnabled"}
+{"/rva":813424,"/size":0,"/vaddr":6443264368,"@id":"ComPlusPartitionsEnabled"}
 {"/rva":498080,"/size":0,"/vaddr":6442949024,"@id":"EdpUtilIsAppEnlightened"}
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"FaxSetConfigurationW"}
 {"/rva":340896,"/size":176,"/vaddr":6442791840,"@id":"FileTimeToSystemTime"}

@@ -52,7 +52,7 @@
 {"/rva":251924,"/size":180,"/vaddr":6442702868,"@id":"?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z"}
 {"/rva":772992,"/size":240,"/vaddr":6443223936,"@id":"BasepIoCompletion"}
 {"/rva":774356,"/size":140,"/vaddr":6443225300,"@id":"CloseAllProcessHandles"}
-{"/rva":817952,"/size":144,"/vaddr":6443268896,"@id":"GetCustomAccentLoadStatus"}
+{"/rva":817904,"/size":192,"/vaddr":6443268848,"@id":"GetCustomAccentLoadStatus"}
 {"/rva":344448,"/size":208,"/vaddr":6442795392,"@id":"GetFileType"}
 {"/rva":427616,"/size":16,"/vaddr":6442878560,"@id":"GetVersion_Win8"}
 {"/rva":1747917,"/size":0,"/vaddr":6444198861,"@id":"InterlockedPushListSListEx"}

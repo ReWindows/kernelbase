@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":77792,"/size":48,"@id":"?IsValidSchemeCharW@@YAHG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":815248,"/size":112,"@id":"FmsToggleOnDesignAxis"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721200,"/size":128,"@id":"GetDeviceDriverFileNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814336,"/size":32,"@id":"GetScaleFactor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814384,"/size":32,"@id":"GetScaleFactor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410016,"/size":288,"@id":"GetUserGeoID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366656,"/size":80,"@id":"GetWriteWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461920,"/size":80,"@id":"NormalizeString"}

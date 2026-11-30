@@ -71,9 +71,9 @@
 {"/rva":352112,"/size":64,"/vaddr":6442803056,"@id":"CompareFileTime"}
 {"/rva":317204,"/size":168,"/vaddr":6442768148,"@id":"EnumTableGetKeyState"}
 {"/rva":368272,"/size":528,"/vaddr":6442819216,"@id":"ExpandEnvironmentStringsA"}
-{"/rva":813440,"/size":32,"/vaddr":6443264384,"@id":"GetDefaultPartitionForCurrentUser"}
+{"/rva":813488,"/size":32,"/vaddr":6443264432,"@id":"GetDefaultPartitionForCurrentUser"}
 {"/rva":135152,"/size":688,"/vaddr":6442586096,"@id":"GetOverlappedResult"}
-{"/rva":814400,"/size":0,"/vaddr":6443265344,"@id":"IsAnimationsEnabled"}
+{"/rva":814448,"/size":0,"/vaddr":6443265392,"@id":"IsAnimationsEnabled"}
 {"/rva":494084,"/size":0,"/vaddr":6442945028,"@id":"IsBaseCheckElevationPresent"}
 {"/rva":489984,"/size":0,"/vaddr":6442940928,"@id":"IsDsFreeNameResultWWorkerPresent"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"MFCreateDeviceSourceActivate"}

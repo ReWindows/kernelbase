@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":739020,"/size":148,"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192912,"/size":1376,"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427632,"/size":96,"@id":"CheckTokenCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814592,"/size":96,"@id":"DrawGadgetTree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814640,"/size":96,"@id":"DrawGadgetTree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792608,"/size":400,"@id":"FindFirstFileExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24416,"/size":160,"@id":"GetAppDataFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60672,"/size":160,"@id":"GetDeviceDriverBaseNameA"}

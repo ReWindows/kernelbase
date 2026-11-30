@@ -68,7 +68,7 @@
 {"/rva":622436,"/size":908,"/vaddr":6443073380,"@id":"BasepMoveFileDelayed"}
 {"/rva":406768,"/size":48,"/vaddr":6442857712,"@id":"CallbackMayRunLong"}
 {"/rva":496704,"/size":224,"/vaddr":6442947648,"@id":"CalloutOnFiberStackInternal"}
-{"/rva":814272,"/size":32,"/vaddr":6443265216,"@id":"CreateDUIWrapperFromResource"}
+{"/rva":814320,"/size":32,"/vaddr":6443265264,"@id":"CreateDUIWrapperFromResource"}
 {"/rva":254544,"/size":80,"/vaddr":6442705488,"@id":"CreateStateLock"}
 {"/rva":360240,"/size":128,"/vaddr":6442811184,"@id":"GetFileSize"}
 {"/rva":412784,"/size":48,"/vaddr":6442863728,"@id":"HeapSetInformation"}

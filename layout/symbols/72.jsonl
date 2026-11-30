@@ -64,7 +64,7 @@
 {"/rva":739020,"/size":148,"/vaddr":6443189964,"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
 {"/rva":192912,"/size":1376,"/vaddr":6442643856,"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/rva":427632,"/size":96,"/vaddr":6442878576,"@id":"CheckTokenCapability"}
-{"/rva":814592,"/size":96,"/vaddr":6443265536,"@id":"DrawGadgetTree"}
+{"/rva":814640,"/size":96,"/vaddr":6443265584,"@id":"DrawGadgetTree"}
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"FaxUnregisterForServerEvents"}
 {"/rva":792608,"/size":400,"/vaddr":6443243552,"@id":"FindFirstFileExA"}
 {"/rva":24416,"/size":160,"/vaddr":6442475360,"@id":"GetAppDataFolder"}

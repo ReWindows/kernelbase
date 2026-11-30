@@ -71,7 +71,7 @@
 {"/rva":1632712,"/size":0,"/vaddr":6444083656,"@id":"??_C@_15GLHIHNFA@?$AAm?$AAb?$AA?$AA@"}
 {"/rva":1635712,"/size":0,"/vaddr":6444086656,"@id":"??_C@_1BG@IDPMNIFP@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAe?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
 {"/rva":1636208,"/size":0,"/vaddr":6444087152,"@id":"??_C@_1CG@JMAFPDIG@?$AAP?$AAr?$AAe?$AAv?$AAe?$AAn?$AAt?$AAG?$AAe?$AAo?$AAI?$AAd?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AA?$AA@"}
-{"/rva":813232,"/size":0,"/vaddr":6443264176,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
+{"/rva":813280,"/size":0,"/vaddr":6443264224,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
 {"/rva":89764,"/size":44,"/vaddr":6442540708,"@id":"?IsSafe@@YAHGG@Z"}
 {"/rva":13136,"/size":296,"/vaddr":6442464080,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
 {"/rva":24740,"/size":108,"/vaddr":6442475684,"@id":"BaseFindFirstDevice"}

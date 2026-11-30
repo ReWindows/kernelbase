@@ -64,7 +64,7 @@
 {"/rva":844928,"/size":0,"/vaddr":6443295872,"@id":"??_C@_1DC@BGGFLPH@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?2?$AAB?$AAa?$AAs?$AAe?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?$AA@"}
 {"/rva":499568,"/size":0,"/vaddr":6442950512,"@id":"?NcaNetworkOpen@@YAKPEAXPEBU_GUID@@PEAPEAX@Z"}
 {"/rva":458432,"/size":0,"/vaddr":6442909376,"@id":"?NdrProxyForwardingFunction31@@YAXXZ"}
-{"/rva":814880,"/size":0,"/vaddr":6443265824,"@id":"?OpenTraceWDLOAD@@YA_KPEAU_EVENT_TRACE_LOGFILEW@@@Z"}
+{"/rva":812976,"/size":0,"/vaddr":6443263920,"@id":"?OpenTraceWDLOAD@@YA_KPEAU_EVENT_TRACE_LOGFILEW@@@Z"}
 {"/rva":1628848,"/size":0,"/vaddr":6444079792,"@id":"AppModelPackageStatusVersionIncrementFailed"}
 {"/rva":632352,"/size":48,"/vaddr":6443083296,"@id":"CopyContext"}
 {"/rva":471924,"/size":284,"/vaddr":6442922868,"@id":"CopyRectangle"}

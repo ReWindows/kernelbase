@@ -58,7 +58,7 @@
 {"/rva":846288,"/size":0,"/vaddr":6443297232,"@id":"??_C@_1BC@HIBBLOLI@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?$AA@"}
 {"/rva":850024,"/size":0,"/vaddr":6443300968,"@id":"??_C@_1BO@FFPNCKK@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?$AA@"}
 {"/rva":1642448,"/size":0,"/vaddr":6444093392,"@id":"??_C@_1GG@FMMOKAKO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
-{"/rva":814240,"/size":0,"/vaddr":6443265184,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
+{"/rva":814288,"/size":0,"/vaddr":6443265232,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
 {"/rva":259620,"/size":1180,"/vaddr":6442710564,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z"}
 {"/rva":458432,"/size":0,"/vaddr":6442909376,"@id":"?NdrProxyForwardingFunction9@@YAXXZ"}
 {"/rva":243204,"/size":156,"/vaddr":6442694148,"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"}
@@ -66,7 +66,7 @@
 {"/rva":82544,"/size":608,"/vaddr":6442533488,"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/rva":1628720,"/size":0,"/vaddr":6444079664,"@id":"AppModelPackageStatusUpdateFailed"}
 {"/rva":1732724,"/size":0,"/vaddr":6444183668,"@id":"CloseThreadpool"}
-{"/rva":814304,"/size":32,"/vaddr":6443265248,"@id":"CreateTouchTooltip"}
+{"/rva":814352,"/size":32,"/vaddr":6443265296,"@id":"CreateTouchTooltip"}
 {"/rva":458432,"/size":0,"/vaddr":6442909376,"@id":"FreeEapAuthPacket"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"MFCreateSocketListener"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"MoDeleteMediaType"}

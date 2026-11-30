@@ -63,7 +63,7 @@
 {"/rva":211088,"/size":192,"/vaddr":6442662032,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBG_KAEAVByteBuffer@2@PEAK@Z"}
 {"/rva":495784,"/size":40,"/vaddr":6442946728,"@id":"?MemoryFree@@YAXPEAX@Z"}
 {"/rva":329052,"/size":112,"/vaddr":6442779996,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/rva":814880,"/size":160,"/vaddr":6443265824,"@id":"?ext_ms_win_cng_rng_l1_1_0_ProcessPrng@@YAHPEAE_K@Z"}
+{"/rva":812976,"/size":304,"/vaddr":6443263920,"@id":"?ext_ms_win_cng_rng_l1_1_0_ProcessPrng@@YAHPEAE_K@Z"}
 {"/rva":1628928,"/size":0,"/vaddr":6444079872,"@id":"APPMODELSTATE_WRITESETTING_ERROR_EVENT"}
 {"/rva":498080,"/size":0,"/vaddr":6442949024,"@id":"AiEvaluatePlugin"}
 {"/rva":44728,"/size":100,"/vaddr":6442495672,"@id":"ConsoleCopyStringToBuffer"}

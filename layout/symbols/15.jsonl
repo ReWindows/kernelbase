@@ -66,7 +66,7 @@
 {"/rva":141152,"/size":416,"/vaddr":6442592096,"@id":"CreateFileMappingNumaW"}
 {"/rva":435264,"/size":16,"/vaddr":6442886208,"@id":"DeleteBoundaryDescriptor"}
 {"/rva":439232,"/size":432,"/vaddr":6442890176,"@id":"FormatMessageA"}
-{"/rva":813408,"/size":0,"/vaddr":6443264352,"@id":"GetCatalogObject2"}
+{"/rva":813456,"/size":0,"/vaddr":6443264400,"@id":"GetCatalogObject2"}
 {"/rva":439664,"/size":128,"/vaddr":6442890608,"@id":"GetLogicalProcessorInformation"}
 {"/rva":789104,"/size":112,"/vaddr":6443240048,"@id":"GetSystemCpuSetInformation"}
 {"/rva":1642072,"/size":0,"/vaddr":6444093016,"@id":"InstanceCreateFail"}

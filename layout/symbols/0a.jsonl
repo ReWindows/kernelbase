@@ -56,7 +56,7 @@
 {"/rva":1632296,"/size":0,"/vaddr":6444083240,"@id":"??_C@_15IKPPGOHP@?$AAk?$AAg?$AA?$AA@"}
 {"/rva":1631696,"/size":0,"/vaddr":6444082640,"@id":"??_C@_15ODBCGHBP@?$APq?$APt?$AA?$AA@"}
 {"/rva":858720,"/size":0,"/vaddr":6443309664,"@id":"??_C@_1GC@IBDDFBEJ@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?9?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AAe?$AAr?$AAr?$AAo?$AAr@"}
-{"/rva":813264,"/size":0,"/vaddr":6443264208,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
+{"/rva":813312,"/size":0,"/vaddr":6443264256,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
 {"/rva":178448,"/size":136,"/vaddr":6442629392,"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z"}
 {"/rva":15996,"/size":108,"/vaddr":6442466940,"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/rva":458432,"/size":0,"/vaddr":6442909376,"@id":"?ObjectStublessClient29@@YAXXZ"}

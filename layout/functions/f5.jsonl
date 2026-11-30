@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":387184,"/size":44,"@id":"EnumResourceNamesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358352,"/size":112,"@id":"FlsSetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":736864,"/size":32,"@id":"GetPackageApplicationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813648,"/size":32,"@id":"GetServerForPMP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813696,"/size":32,"@id":"GetServerForPMP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427088,"/size":112,"@id":"SetSecurityAccessMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406688,"/size":80,"@id":"UnregisterWaitEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489728,"/size":32,"@id":"__imp_load_GetGPOListInternalWWorker"}

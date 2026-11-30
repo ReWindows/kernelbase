@@ -69,7 +69,7 @@
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"FaxSetRoutingInfoA"}
 {"/rva":790832,"/size":80,"/vaddr":6443241776,"@id":"GetFileAttributesExA"}
 {"/rva":402528,"/size":56,"/vaddr":6442853472,"@id":"PcwCollectData"}
-{"/rva":812784,"/size":448,"/vaddr":6443263728,"@id":"SHRegGetValueFromHKCUHKLM"}
+{"/rva":812784,"/size":192,"/vaddr":6443263728,"@id":"SHRegGetValueFromHKCUHKLM"}
 {"/rva":1061340,"/size":0,"/vaddr":6443512284,"@id":"UIA_DropTargetDropTargetEffectsPropertyId"}
 {"/rva":1060532,"/size":0,"/vaddr":6443511476,"@id":"UIA_WindowPatternId"}
 {"/rva":770224,"/size":144,"/vaddr":6443221168,"@id":"VirtualProtectFromApp"}

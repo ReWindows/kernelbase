@@ -58,7 +58,7 @@
 {"/rva":853824,"/size":0,"/vaddr":6443304768,"@id":"??_C@_1BE@JLPFNIFH@?$AA?2?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs?$AA?$AA@"}
 {"/rva":1641040,"/size":0,"/vaddr":6444091984,"@id":"??_C@_1II@OIAMNHEN@?$AAO?$AAp?$AAe?$AAn?$AA?3?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2@"}
 {"/rva":742256,"/size":120,"/vaddr":6443193200,"@id":"?DeleteDirectory@Remover@?A0x53f96602@@AEAAJPEBGAEBU_WIN32_FIND_DATAW@@@Z"}
-{"/rva":813280,"/size":32,"/vaddr":6443264224,"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"}
+{"/rva":813328,"/size":32,"/vaddr":6443264272,"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"}
 {"/rva":76552,"/size":84,"/vaddr":6442527496,"@id":"?IsLocalDrive@URL@@AEAAHPEBG@Z"}
 {"/rva":419376,"/size":144,"/vaddr":6442870320,"@id":"?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z"}
 {"/rva":328756,"/size":192,"/vaddr":6442779700,"@id":"?SHUrlUnescapeA@@YAJPEADK@Z"}

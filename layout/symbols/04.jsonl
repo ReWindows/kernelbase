@@ -64,7 +64,7 @@
 {"/rva":735444,"/size":92,"/vaddr":6443186388,"@id":"?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z"}
 {"/rva":362128,"/size":128,"/vaddr":6442813072,"@id":"AllocateAndInitializeSid"}
 {"/rva":802748,"/size":1320,"/vaddr":6443253692,"@id":"BaseRegCreateKeyInternal"}
-{"/rva":813264,"/size":0,"/vaddr":6443264208,"@id":"CreateComRegDBWriter"}
+{"/rva":813312,"/size":0,"/vaddr":6443264256,"@id":"CreateComRegDBWriter"}
 {"/rva":172000,"/size":696,"/vaddr":6442622944,"@id":"GetFinalPathNameByHandleW"}
 {"/rva":816912,"/size":0,"/vaddr":6443267856,"@id":"HMKDCreateHmacKey"}
 {"/rva":485220,"/size":0,"/vaddr":6442936164,"@id":"IsBaseReadAppCompatDataForProcessWorkerPresent"}

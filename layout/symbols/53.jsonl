@@ -72,7 +72,7 @@
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"MFCreateASFMultiplexer"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"MFCreateNetVRoot"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"MFCreateStandardQualityManager"}
-{"/rva":814480,"/size":0,"/vaddr":6443265424,"@id":"MultiByteToUnicode"}
+{"/rva":814528,"/size":0,"/vaddr":6443265472,"@id":"MultiByteToUnicode"}
 {"/rva":174416,"/size":112,"/vaddr":6442625360,"@id":"OpenCodePageKey"}
 {"/rva":773840,"/size":192,"/vaddr":6443224784,"@id":"OpenWaitableTimerW"}
 {"/rva":19936,"/size":244,"/vaddr":6442470880,"@id":"RaiseFailFastException"}

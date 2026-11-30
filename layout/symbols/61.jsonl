@@ -61,7 +61,7 @@
 {"/rva":1633064,"/size":0,"/vaddr":6444084008,"@id":"??_C@_15NMPDMJNP@?$AF?g?$AF?$LM?$AA?$AA@"}
 {"/rva":847912,"/size":0,"/vaddr":6443298856,"@id":"??_C@_1BK@HCAHJHON@?$AA?$CF?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?$CF?$AA?$AA@"}
 {"/rva":1644944,"/size":0,"/vaddr":6444095888,"@id":"??_C@_1HG@DJPIFFNN@?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo@"}
-{"/rva":813264,"/size":0,"/vaddr":6443264208,"@id":"?CLSIDFromStringByBitness@@YAJPEBGPEAU_GUID@@W4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
+{"/rva":813312,"/size":0,"/vaddr":6443264256,"@id":"?CLSIDFromStringByBitness@@YAJPEBGPEAU_GUID@@W4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
 {"/rva":738976,"/size":44,"/vaddr":6443189920,"@id":"?CleanupContextForChildProcess@?A0xb331d315@@YAXPEAX0@Z"}
 {"/rva":499568,"/size":0,"/vaddr":6442950512,"@id":"?DsAddCloneDCW@@YAKPEAXPEBG1PEAPEAG2PEAK2@Z"}
 {"/rva":251780,"/size":144,"/vaddr":6442702724,"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z"}
