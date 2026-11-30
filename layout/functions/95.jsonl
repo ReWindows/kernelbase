@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":463712,"/size":13,"@id":"??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129432,"/size":56,"@id":"?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432896,"/size":528,"@id":"CreatePipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923920,"/size":16,"@id":"FwStringBuild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924112,"/size":16,"@id":"FwStringBuild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543648,"/size":164,"@id":"GetComputerNameExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383680,"/size":48,"@id":"GetSystemTimePreciseAsFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559544,"/size":78,"@id":"IsAppxValidatePackagesPresent"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":68432,"/size":168,"@id":"SHRegCreateUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27520,"/size":60,"@id":"UnregisterStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554211,"/size":12,"@id":"__imp_load_QueryActCtxSettingsWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927744,"/size":30,"@id":"wnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928000,"/size":30,"@id":"wnsprintfW"}

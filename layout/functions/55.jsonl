@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":205856,"/size":146,"@id":"?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101368,"/size":393,"@id":"?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456460,"/size":180,"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":868552,"/size":48,"@id":"?WerpStringOnlyContainsChars@@YAHPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868840,"/size":48,"@id":"?WerpStringOnlyContainsChars@@YAHPEBG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28480,"/size":64,"@id":"CloseStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428448,"/size":192,"@id":"ConnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":921808,"/size":44,"@id":"LookupAccountSidA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812960,"/size":304,"@id":"RegRestoreKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569631,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":922096,"/size":44,"@id":"LookupAccountSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813232,"/size":304,"@id":"RegRestoreKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569903,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558947,"/size":133,"@id":"__imp_load_BasepReleaseAppXContext"}

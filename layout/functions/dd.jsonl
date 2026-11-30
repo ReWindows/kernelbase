@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":835892,"/size":836,"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836164,"/size":836,"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355840,"/size":176,"@id":"GetModuleInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361568,"/size":128,"@id":"GetNumberFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459348,"/size":208,"@id":"GetRegionName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380224,"/size":304,"@id":"MapViewOfFileExNuma"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791920,"/size":48,"@id":"QueryThreadpoolStackInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812064,"/size":112,"@id":"RegDeleteTreeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926832,"/size":19,"@id":"SHBindToParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724864,"/size":128,"@id":"StrCatChainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835424,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792192,"/size":48,"@id":"QueryThreadpoolStackInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812336,"/size":112,"@id":"RegDeleteTreeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927088,"/size":19,"@id":"SHBindToParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725136,"/size":128,"@id":"StrCatChainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835696,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29544,"/size":152,"@id":"WerpGetRestartCommandLine"}
