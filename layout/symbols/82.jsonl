@@ -71,16 +71,16 @@
 {"/rva":2736576,"/size":0,"/vaddr":6445187520,"@id":"??_C@_0CG@DAMHLPGD@ext?9ms?9win?9advapi32?9hwprof?9l1?91@"}
 {"/rva":2742600,"/size":0,"/vaddr":6445193544,"@id":"??_C@_0CH@BPLFICFN@api?9ms?9win?9shell?9dataobject?9l1?9@"}
 {"/rva":2574472,"/size":0,"/vaddr":6445025416,"@id":"??_C@_0CI@HNOEKNPF@GetExtractIconForContentDirecto@"}
-{"/rva":3184104,"/size":0,"/vaddr":6445635048,"@id":"??_C@_0DG@NEAJFELN@onecore?2base?2appmodel?2runtime?2s@"}
+{"/rva":3184088,"/size":0,"/vaddr":6445635032,"@id":"??_C@_0DG@NEAJFELN@onecore?2base?2appmodel?2runtime?2s@"}
 {"/rva":2698096,"/size":0,"/vaddr":6445149040,"@id":"??_C@_0M@HANELCHC@sspisrv?4dll@"}
 {"/rva":2992304,"/size":0,"/vaddr":6445443248,"@id":"??_C@_0N@LDIGFANI@RtwqShutdown@"}
 {"/rva":2921584,"/size":0,"/vaddr":6445372528,"@id":"??_C@_0O@NAECEBCK@MQCreateQueue@"}
 {"/rva":2487180,"/size":0,"/vaddr":6444938124,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
-{"/rva":3163696,"/size":0,"/vaddr":6445614640,"@id":"??_C@_15BCLCKDIO@?$AA?4?$AA?0@"}
-{"/rva":3163936,"/size":0,"/vaddr":6445614880,"@id":"??_C@_15HBNJDIAL@?$AAC?$AA?8@"}
+{"/rva":3163680,"/size":0,"/vaddr":6445614624,"@id":"??_C@_15BCLCKDIO@?$AA?4?$AA?0@"}
+{"/rva":3163920,"/size":0,"/vaddr":6445614864,"@id":"??_C@_15HBNJDIAL@?$AAC?$AA?8@"}
 {"/rva":2690968,"/size":0,"/vaddr":6445141912,"@id":"??_C@_19FNHNCMMK@?$AAc?$AAo?$AAn?$AA?4@"}
 {"/rva":2674224,"/size":0,"/vaddr":6445125168,"@id":"??_C@_1BG@OOIDABMF@?$AA?2?$AAF?$AAa?$AAm?$AAi?$AAl?$AAi?$AAe?$AAs?$AA?2@"}
-{"/rva":3183336,"/size":0,"/vaddr":6445634280,"@id":"??_C@_1CI@IBNIMKNE@?$AAP?$AAr?$AAo?$AAt?$AAo?$AAc?$AAo?$AAl?$AA?2?$AAI?$AAn?$AAd?$AAe?$AAx?$AA?2@"}
+{"/rva":3183320,"/size":0,"/vaddr":6445634264,"@id":"??_C@_1CI@IBNIMKNE@?$AAP?$AAr?$AAo?$AAt?$AAo?$AAc?$AAo?$AAl?$AA?2?$AAI?$AAn?$AAd?$AAe?$AAx?$AA?2@"}
 {"/rva":2494304,"/size":0,"/vaddr":6444945248,"@id":"??_C@_1FC@OCGKDKON@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAf?$AAe?$AAc?$AAl@"}
 {"/rva":1308576,"/size":0,"/vaddr":6443759520,"@id":"??_E?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip@@U?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@3@@std@@EEAAPEAXI@Z"}
 {"/rva":40800,"/size":0,"/vaddr":6442491744,"@id":"?GetSubfolderPath@StateSpace@@AEAAJPEBUBucketRootPath@1@PEBGIPEAGPEAI@Z"}
@@ -311,4 +311,4 @@
 {"/rva":758160,"/size":0,"/vaddr":6443209104,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_Wwan2SendDeviceServiceCommand"}
 {"/rva":704112,"/size":16,"/vaddr":6443155056,"@id":"sqlite3_serialize"}
 {"/rva":1012156,"/size":116,"/vaddr":6443463100,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
-{"/rva":3275128,"/size":0,"/vaddr":6445726072,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3275072,"/size":0,"/vaddr":6445726016,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLB"}

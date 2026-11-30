@@ -1,4 +1,4 @@
-{"/rva":3185728,"/size":0,"/vaddr":6445636672,"@id":"??_C@_05BKOBEJM@lpt3?4@"}
+{"/rva":3185712,"/size":0,"/vaddr":6445636656,"@id":"??_C@_05BKOBEJM@lpt3?4@"}
 {"/rva":2522000,"/size":0,"/vaddr":6444972944,"@id":"??_C@_09EGJHBDLP@StrCSpnIA@"}
 {"/rva":3053624,"/size":0,"/vaddr":6445504568,"@id":"??_C@_0BA@KKLHGEKD@IsWindowUnicode@"}
 {"/rva":3073000,"/size":0,"/vaddr":6445523944,"@id":"??_C@_0BB@BEKNCBBD@WcmEnterNetQuiet@"}
@@ -92,10 +92,10 @@
 {"/rva":3028720,"/size":0,"/vaddr":6445479664,"@id":"??_C@_0O@OHLPBLC@SqmGetSession@"}
 {"/rva":2499160,"/size":0,"/vaddr":6444950104,"@id":"??_C@_0P@GIGOPKIC@GetPackageInfo@"}
 {"/rva":2886296,"/size":0,"/vaddr":6445337240,"@id":"??_C@_0P@KGFDDAOF@CreateIAppRep2@"}
-{"/rva":3163352,"/size":0,"/vaddr":6445614296,"@id":"??_C@_15FKGHLLHB@?$PP?d?$PP?$LM@"}
-{"/rva":3162296,"/size":0,"/vaddr":6445613240,"@id":"??_C@_15GJFALGLJ@?$PP?$JE?$AA?$AD@"}
+{"/rva":3163336,"/size":0,"/vaddr":6445614280,"@id":"??_C@_15FKGHLLHB@?$PP?d?$PP?$LM@"}
+{"/rva":3162280,"/size":0,"/vaddr":6445613224,"@id":"??_C@_15GJFALGLJ@?$PP?$JE?$AA?$AD@"}
 {"/rva":2690496,"/size":0,"/vaddr":6445141440,"@id":"??_C@_19FMPBIOPK@?$AAc?$AAo?$AAm?$AA5@"}
-{"/rva":3198976,"/size":0,"/vaddr":6445649920,"@id":"??_C@_19LFDMGLCC@?$AAT?$AAE?$AAM?$AAP@"}
+{"/rva":3198880,"/size":0,"/vaddr":6445649824,"@id":"??_C@_19LFDMGLCC@?$AAT?$AAE?$AAM?$AAP@"}
 {"/rva":2687752,"/size":0,"/vaddr":6445138696,"@id":"??_C@_1BI@MKLEFGLA@?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AAS?$AAt?$AAa?$AAt?$AAe@"}
 {"/rva":75488,"/size":0,"/vaddr":6442526432,"@id":"?Append@Key_NoThrow@Cache@StateRepository@@QEAAJPEBG@Z"}
 {"/rva":666608,"/size":16,"/vaddr":6443117552,"@id":"?ConnectAndAbortSession@Nfp@@YAXPEAUNFP_SESSION_INFO@@@Z"}
@@ -181,8 +181,8 @@
 {"/procedure_size":29,"/rva":1414480,"/size":29,"/vaddr":6443865424,"@id":"WlanAllocateMemory"}
 {"/procedure_size":7,"/rva":706400,"/size":7,"/vaddr":6443157344,"@id":"WlanGetInterfaceCapability"}
 {"/rva":3376104,"/size":0,"/vaddr":6445827048,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkxdUwooUoryUlyquivUznwGEUkxdkOlyq@pcwum_lib"}
-{"/rva":3265336,"/size":0,"/vaddr":6445716280,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
-{"/rva":3266136,"/size":0,"/vaddr":6445717080,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_0_dll"}
+{"/rva":3265280,"/size":0,"/vaddr":6445716224,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/rva":3266080,"/size":0,"/vaddr":6445717024,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_0_dll"}
 {"/rva":2399640,"/size":0,"/vaddr":6444850584,"@id":"__imp_EventSetInformation"}
 {"/rva":2401792,"/size":0,"/vaddr":6444852736,"@id":"__imp_PssNtCaptureSnapshot"}
 {"/rva":2401800,"/size":0,"/vaddr":6444852744,"@id":"__imp_PssNtValidateDescriptor"}

@@ -6,7 +6,7 @@
 {"/rva":2502416,"/size":0,"/vaddr":6444953360,"@id":"??_C@_0BA@DHPHGAFF@CmsGetProcessId@"}
 {"/rva":2593136,"/size":0,"/vaddr":6445044080,"@id":"??_C@_0BA@JJABMDEL@NtGdiGetDCDword@"}
 {"/rva":2872040,"/size":0,"/vaddr":6445322984,"@id":"??_C@_0BA@JJIGEDEC@GetDCBrushColor@"}
-{"/rva":3171224,"/size":0,"/vaddr":6445622168,"@id":"??_C@_0BA@MIEKOOMN@ReadSetting?5?$CFws@"}
+{"/rva":3171208,"/size":0,"/vaddr":6445622152,"@id":"??_C@_0BA@MIEKOOMN@ReadSetting?5?$CFws@"}
 {"/rva":2697248,"/size":0,"/vaddr":6445148192,"@id":"??_C@_0BA@MNAHNJOB@vcardparser?4dll@"}
 {"/rva":2948960,"/size":0,"/vaddr":6445399904,"@id":"??_C@_0BA@NEHLDDIP@PropVariantCopy@"}
 {"/rva":2910264,"/size":0,"/vaddr":6445361208,"@id":"??_C@_0BA@PJENCLBB@MFEndCreateFile@"}
@@ -63,13 +63,13 @@
 {"/rva":3123248,"/size":0,"/vaddr":6445574192,"@id":"??_C@_0CF@LNDMIBHD@WldpResetWcosProductionConfigur@"}
 {"/rva":2890584,"/size":0,"/vaddr":6445341528,"@id":"??_C@_0CH@MFGJMAOA@RegisterInterfaceTimestampConfi@"}
 {"/rva":2722296,"/size":0,"/vaddr":6445173240,"@id":"??_C@_0CJ@JOANPOHO@ext?9ms?9win?9mininput?9inputhost?9l@"}
-{"/rva":3179960,"/size":0,"/vaddr":6445630904,"@id":"??_C@_0CM@MPEKKFI@AppendSetting?5?$CFws?5len?5?$CFu?5type?5?$CF@"}
+{"/rva":3179944,"/size":0,"/vaddr":6445630888,"@id":"??_C@_0CM@MPEKKFI@AppendSetting?5?$CFws?5len?5?$CFu?5type?5?$CF@"}
 {"/rva":2654656,"/size":0,"/vaddr":6445105600,"@id":"??_C@_0CN@EIILOMPM@FECommon_FilePlaceholder_BindTo@"}
 {"/rva":2810120,"/size":0,"/vaddr":6445261064,"@id":"??_C@_0CN@PGNBEJDL@DeviceCredentialMgrUpdateAuthen@"}
 {"/rva":2655504,"/size":0,"/vaddr":6445106448,"@id":"??_C@_0CP@FLCJBDE@CreateStorageItemFromShellItem_@"}
 {"/rva":2745568,"/size":0,"/vaddr":6445196512,"@id":"??_C@_0DB@KAGJGBBA@api?9ms?9win?9security?9isolatedcon@"}
 {"/rva":2541352,"/size":0,"/vaddr":6444992296,"@id":"??_C@_0DC@NBDDLHDP@AccessCheckByTypeResultListAndA@"}
-{"/rva":3182880,"/size":0,"/vaddr":6445633824,"@id":"??_C@_0FP@KKJIEOFB@onecore?2private?2base?2inc?2appmod@"}
+{"/rva":3182864,"/size":0,"/vaddr":6445633808,"@id":"??_C@_0FP@KKJIEOFB@onecore?2private?2base?2inc?2appmod@"}
 {"/rva":2514816,"/size":0,"/vaddr":6444965760,"@id":"??_C@_0L@DJANNOJJ@OpenMutexA@"}
 {"/rva":2601072,"/size":0,"/vaddr":6445052016,"@id":"??_C@_0L@FABACHAH@GdiEntry16@"}
 {"/rva":2888488,"/size":0,"/vaddr":6445339432,"@id":"??_C@_0L@JGAMEFKO@ImmLockIMC@"}
@@ -97,7 +97,7 @@
 {"/rva":46356,"/size":0,"/vaddr":6442497300,"@id":"?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z"}
 {"/rva":1173460,"/size":156,"/vaddr":6443624404,"@id":"?PackageFamilyNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"}
 {"/rva":757648,"/size":0,"/vaddr":6443208592,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_HandlePolicyVolumeUpdates@@YAJPEAUIAudioProcess@@@Z"}
-{"/rva":3158752,"/size":0,"/vaddr":6445609696,"@id":"APPMODELSTATE_DELETE_FILE_ERROR_EVENT"}
+{"/rva":3158736,"/size":0,"/vaddr":6445609680,"@id":"APPMODELSTATE_DELETE_FILE_ERROR_EVENT"}
 {"/procedure_size":131,"/rva":49064,"/size":131,"/vaddr":6442500008,"@id":"ARI::Registry::MapErrorForInvalidPackageFullName"}
 {"/procedure_size":4,"/rva":605376,"/size":4,"/vaddr":6443056320,"@id":"AddAccessDeniedAceEx"}
 {"/procedure_size":7,"/rva":1393680,"/size":7,"/vaddr":6443844624,"@id":"AddDirectXFeatureLevelToContext"}

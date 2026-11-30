@@ -3,7 +3,7 @@
 {"/rva":2696976,"/size":0,"/vaddr":6445147920,"@id":"??_C@_07COHKGJKF@wdi?4dll@"}
 {"/rva":2596864,"/size":0,"/vaddr":6445047808,"@id":"??_C@_08IAIFHHLE@PaintRgn@"}
 {"/rva":2988400,"/size":0,"/vaddr":6445439344,"@id":"??_C@_0BA@MGPMBJAE@RpcEpUnregister@"}
-{"/rva":3179448,"/size":0,"/vaddr":6445630392,"@id":"??_C@_0BA@PALMPMMJ@Type?5?$CFu?5size?5?$CFu@"}
+{"/rva":3179432,"/size":0,"/vaddr":6445630376,"@id":"??_C@_0BA@PALMPMMJ@Type?5?$CFu?5size?5?$CFu@"}
 {"/rva":2962824,"/size":0,"/vaddr":6445413768,"@id":"??_C@_0BB@EBECGLNG@PdhRemoveCounter@"}
 {"/rva":2511072,"/size":0,"/vaddr":6444962016,"@id":"??_C@_0BB@GBFDIBDB@DefineDosDeviceA@"}
 {"/rva":2524240,"/size":0,"/vaddr":6444975184,"@id":"??_C@_0BB@HNLGKALD@RoTransformError@"}
@@ -97,9 +97,9 @@
 {"/rva":3056272,"/size":0,"/vaddr":6445507216,"@id":"??_C@_0P@IDGNGOPJ@GetMenuStringW@"}
 {"/rva":2855768,"/size":0,"/vaddr":6445306712,"@id":"??_C@_0P@NCOLEONL@FveCloseHandle@"}
 {"/rva":2687528,"/size":0,"/vaddr":6445138472,"@id":"??_C@_13JOFGPIOO@?$AA?4@"}
-{"/rva":3164072,"/size":0,"/vaddr":6445615016,"@id":"??_C@_15DGKPOEJO@?$AAE?$AAE@"}
-{"/rva":3171920,"/size":0,"/vaddr":6445622864,"@id":"??_C@_1CK@IMJEPBII@?$AAS?$AAh?$AAa?$AAr?$AAe?$AAd?$AAL?$AAo?$AAc?$AAa?$AAl?$AAI?$AAs?$AAE?$AAn@"}
-{"/rva":3142752,"/size":0,"/vaddr":6445593696,"@id":"??_C@_1MK@JDPDBJPA@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
+{"/rva":3164056,"/size":0,"/vaddr":6445615000,"@id":"??_C@_15DGKPOEJO@?$AAE?$AAE@"}
+{"/rva":3171904,"/size":0,"/vaddr":6445622848,"@id":"??_C@_1CK@IMJEPBII@?$AAS?$AAh?$AAa?$AAr?$AAe?$AAd?$AAL?$AAo?$AAc?$AAa?$AAl?$AAI?$AAs?$AAE?$AAn@"}
+{"/rva":3142688,"/size":0,"/vaddr":6445593632,"@id":"??_C@_1MK@JDPDBJPA@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
 {"/rva":1400416,"/size":16,"/vaddr":6443851360,"@id":"?CLSIDFromStringByBitness@@YAJPEBGPEAU_GUID@@W4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
 {"/rva":661040,"/size":16,"/vaddr":6443111984,"@id":"?DsAddCloneDCW@@YAKPEAXPEBG1PEAPEAG2PEAK2@Z"}
 {"/rva":59472,"/size":0,"/vaddr":6442510416,"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z"}

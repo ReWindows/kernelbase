@@ -96,10 +96,10 @@
 {"/rva":2699872,"/size":0,"/vaddr":6445150816,"@id":"??_C@_0P@FHDGNCKG@oemlicense?4dll@"}
 {"/rva":3070384,"/size":0,"/vaddr":6445521328,"@id":"??_C@_0P@IMBGKNEK@ToplVertexInit@"}
 {"/rva":2606896,"/size":0,"/vaddr":6445057840,"@id":"??_C@_0P@NBPDMJPG@NtGdiDoPalette@"}
-{"/rva":3180848,"/size":0,"/vaddr":6445631792,"@id":"??_C@_17KNMKOPI@?$AAC?$AAN?$AA?$DN@"}
-{"/rva":3160864,"/size":0,"/vaddr":6445611808,"@id":"??_C@_1BI@GBIDBDIF@?$AAs?$AAT?$AAi?$AAm?$AAe?$AAF?$AAo?$AAr?$AAm?$AAa?$AAt@"}
-{"/rva":3160976,"/size":0,"/vaddr":6445611920,"@id":"??_C@_1M@GJCOENDK@?$AAs?$AA2?$AA3?$AA5?$AA9@"}
-{"/rva":3159080,"/size":0,"/vaddr":6445610024,"@id":"??_C@_1O@EKJBMENL@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAe@"}
+{"/rva":3180832,"/size":0,"/vaddr":6445631776,"@id":"??_C@_17KNMKOPI@?$AAC?$AAN?$AA?$DN@"}
+{"/rva":3160848,"/size":0,"/vaddr":6445611792,"@id":"??_C@_1BI@GBIDBDIF@?$AAs?$AAT?$AAi?$AAm?$AAe?$AAF?$AAo?$AAr?$AAm?$AAa?$AAt@"}
+{"/rva":3160960,"/size":0,"/vaddr":6445611904,"@id":"??_C@_1M@GJCOENDK@?$AAs?$AA2?$AA3?$AA5?$AA9@"}
+{"/rva":3159064,"/size":0,"/vaddr":6445610008,"@id":"??_C@_1O@EKJBMENL@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAe@"}
 {"/rva":110408,"/size":0,"/vaddr":6442561352,"@id":"?GetPersistedRegKeyPath@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEAG@Z"}
 {"/rva":1158304,"/size":428,"/vaddr":6443609248,"@id":"?GetUserKey@StateChangeNotification@@CAJPEBG_NPEAPEAUHKEY__@@@Z"}
 {"/rva":98072,"/size":0,"/vaddr":6442549016,"@id":"?LookupMoniker@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z"}
@@ -196,7 +196,7 @@
 {"/procedure_size":4,"/rva":690416,"/size":4,"/vaddr":6443141360,"@id":"VariantToBooleanWithDefault#1"}
 {"/procedure_size":7,"/rva":705488,"/size":7,"/vaddr":6443156432,"@id":"WFDForceDisconnectInt"}
 {"/rva":1570144,"/size":0,"/vaddr":6444021088,"@id":"WTSFreeMemoryExA"}
-{"/rva":3337707,"/size":0,"/vaddr":6445788651,"@id":"WaitForThreadpoolIoCallbacks"}
+{"/rva":3337659,"/size":0,"/vaddr":6445788603,"@id":"WaitForThreadpoolIoCallbacks"}
 {"/rva":698496,"/size":16,"/vaddr":6443149440,"@id":"WerpWalkGatherBlocks"}
 {"/procedure_size":29,"/rva":1559472,"/size":29,"/vaddr":6444010416,"@id":"WinStationOpenServerA"}
 {"/procedure_size":7,"/rva":706256,"/size":7,"/vaddr":6443157200,"@id":"WlanDisconnect"}

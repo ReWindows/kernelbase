@@ -72,7 +72,7 @@
 {"/rva":2726752,"/size":0,"/vaddr":6445177696,"@id":"??_C@_0CA@KLALDEKO@ext?9ms?9win?9fs?9cscapi?9l1?91?91?4dll@"}
 {"/rva":2794320,"/size":0,"/vaddr":6445245264,"@id":"??_C@_0CA@MJODGGGB@CreateDispatcherQueueController@"}
 {"/rva":2591184,"/size":0,"/vaddr":6445042128,"@id":"??_C@_0CA@NDICNIIC@NtGdiDvpGetVideoPortConnectInfo@"}
-{"/rva":3177624,"/size":0,"/vaddr":6445628568,"@id":"??_C@_0CB@FOHHJKND@DuplicateStateContainerHandle?5?$CF@"}
+{"/rva":3177608,"/size":0,"/vaddr":6445628552,"@id":"??_C@_0CB@FOHHJKND@DuplicateStateContainerHandle?5?$CF@"}
 {"/rva":2840328,"/size":0,"/vaddr":6445291272,"@id":"??_C@_0CB@GFMKBIPA@EdpShouldShowEnterpriseIndicato@"}
 {"/rva":2910384,"/size":0,"/vaddr":6445361328,"@id":"??_C@_0CC@IDNEKAJF@MFDeserializeAttributesFromStre@"}
 {"/rva":2749664,"/size":0,"/vaddr":6445200608,"@id":"??_C@_0CD@DELFBNMC@api?9ms?9win?9eventing?9tdh?9l1?91?91?4@"}
@@ -105,9 +105,9 @@
 {"/rva":2741432,"/size":0,"/vaddr":6445192376,"@id":"??_C@_0O@MHJBDHFM@brokerlib?4dll@"}
 {"/rva":3125560,"/size":0,"/vaddr":6445576504,"@id":"??_C@_0P@CIBLNKFF@WSAEventSelect@"}
 {"/rva":2774312,"/size":0,"/vaddr":6445225256,"@id":"??_C@_0P@FEJJFDFL@BCryptHashData@"}
-{"/rva":3163008,"/size":0,"/vaddr":6445613952,"@id":"??_C@_15JPIABJAO@?$AAl?$AAx@"}
-{"/rva":3164480,"/size":0,"/vaddr":6445615424,"@id":"??_C@_15NBKKJJFN@?$AA5?$AA?4@"}
-{"/rva":3163768,"/size":0,"/vaddr":6445614712,"@id":"??_C@_15PNDHCDHI@?$AA6?$AA?0@"}
+{"/rva":3162992,"/size":0,"/vaddr":6445613936,"@id":"??_C@_15JPIABJAO@?$AAl?$AAx@"}
+{"/rva":3164464,"/size":0,"/vaddr":6445615408,"@id":"??_C@_15NBKKJJFN@?$AA5?$AA?4@"}
+{"/rva":3163752,"/size":0,"/vaddr":6445614696,"@id":"??_C@_15PNDHCDHI@?$AA6?$AA?0@"}
 {"/rva":2478832,"/size":0,"/vaddr":6444929776,"@id":"??_C@_1JG@FCMCEFGE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":99152,"/size":184,"/vaddr":6442550096,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
 {"/rva":1256884,"/size":760,"/vaddr":6443707828,"@id":"?GetNewFilePathIfPresent@PackagedCreateProcess@@CAJPEBGAEAVManager_NoThrow@Cache@StateRepository@@AEBVPackage_NoThrow@Entity@34@_JW4PackagePathType@@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z"}

@@ -19,7 +19,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1477488,"/size":7,"@id":"NdfCreateWinSockIncident"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673072,"/size":7,"@id":"NetUserEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1469152,"/size":16,"@id":"NetpSetLsaPrimaryDomain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1416752,"/size":96,"@id":"NgcGetKeyImplType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1416752,"/size":48,"@id":"NgcGetKeyImplType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606400,"/size":4,"@id":"NotifyServiceStatusChangeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1485520,"/size":7,"@id":"PolicyManager_GetPolicyStringValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1494896,"/size":16,"@id":"RIL_SetCallWaitingStatus"}

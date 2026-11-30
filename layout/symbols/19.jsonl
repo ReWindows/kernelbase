@@ -92,10 +92,10 @@
 {"/rva":3073304,"/size":0,"/vaddr":6445524248,"@id":"??_C@_0P@JNAAMMAH@WdiSetProgress@"}
 {"/rva":3106032,"/size":0,"/vaddr":6445556976,"@id":"??_C@_0P@KAFNHAFH@sqlite3_errstr@"}
 {"/rva":2699856,"/size":0,"/vaddr":6445150800,"@id":"??_C@_0P@OANEIGAF@offlinelsa?4dll@"}
-{"/rva":3159136,"/size":0,"/vaddr":6445610080,"@id":"??_C@_13DIBMAFH@?$AA?$CJ@"}
-{"/rva":3159832,"/size":0,"/vaddr":6445610776,"@id":"??_C@_13FNCBLAIF@?$AAa@"}
-{"/rva":3162656,"/size":0,"/vaddr":6445613600,"@id":"??_C@_15LFIPBPKI@?$AAn?$AAm@"}
-{"/rva":3200976,"/size":0,"/vaddr":6445651920,"@id":"??_C@_1EE@HDBCEPHC@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
+{"/rva":3159120,"/size":0,"/vaddr":6445610064,"@id":"??_C@_13DIBMAFH@?$AA?$CJ@"}
+{"/rva":3159816,"/size":0,"/vaddr":6445610760,"@id":"??_C@_13FNCBLAIF@?$AAa@"}
+{"/rva":3162640,"/size":0,"/vaddr":6445613584,"@id":"??_C@_15LFIPBPKI@?$AAn?$AAm@"}
+{"/rva":3200816,"/size":0,"/vaddr":6445651760,"@id":"??_C@_1EE@HDBCEPHC@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
 {"/rva":2668528,"/size":0,"/vaddr":6445119472,"@id":"??_C@_1HA@CKDJBFCM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9@"}
 {"/rva":2691504,"/size":0,"/vaddr":6445142448,"@id":"??_C@_1MG@FHAKDDDD@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAs?$AA?5?$AAr?$AAa?$AAi?$AAs?$AAi?$AAn@"}
 {"/rva":2480592,"/size":0,"/vaddr":6444931536,"@id":"??_C@_1O@IJPIJCFP@?$AAF?$AAl?$AAa?$AAg?$AAs?$AA2@"}
@@ -109,7 +109,7 @@
 {"/rva":249640,"/size":56,"/vaddr":6442700584,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/rva":1309524,"/size":1056,"/vaddr":6443760468,"@id":"?ReportAggregateResults@TipTelemetryReporter@details@tip@@SA_NAEBV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@@Z"}
 {"/rva":121264,"/size":0,"/vaddr":6442572208,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
-{"/rva":3199512,"/size":0,"/vaddr":6445650456,"@id":"?WerSvcTriggerGuid@?1??SignalStartWerSvc@@9@9"}
+{"/rva":3199456,"/size":0,"/vaddr":6445650400,"@id":"?WerSvcTriggerGuid@?1??SignalStartWerSvc@@9@9"}
 {"/rva":1564592,"/size":32,"/vaddr":6444015536,"@id":"?WldpQueryPolicySettingEnabled@@YAJW4WLDP_POLICY_SETTING@@PEAH@Z"}
 {"/procedure_size":29,"/rva":1473184,"/size":29,"/vaddr":6443924128,"@id":"ASN1BEREncOpenType"}
 {"/procedure_size":17,"/rva":1473936,"/size":17,"/vaddr":6443924880,"@id":"ASN1_CloseDecoder"}
