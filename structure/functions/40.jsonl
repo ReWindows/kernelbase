@@ -20,7 +20,7 @@
 {"@id":"FindNextFileNameW","symbol_ids":["FindNextFileNameW"]}
 {"@id":"FreeUrlCacheSpaceA","symbol_ids":["FreeUrlCacheSpaceA"]}
 {"@id":"FwStringToSids","symbol_ids":["FwStringToSids"]}
-{"@id":"GetDefaultLayout","symbol_ids":["GetDefaultLayout","GetLayoutDescription","MQPathNameToFormatName"]}
+{"@id":"GetDefaultLayout","symbol_ids":["GetDefaultLayout","GetLayoutDescription","MQPathNameToFormatName","TelGetRegionalSettingsValue"]}
 {"@id":"GetDeviceMemoryKb","symbol_ids":["GetDeviceMemoryKb"]}
 {"@id":"GetDurationFormatEx","symbol_ids":["GetDurationFormatEx"]}
 {"@id":"GetIpNetworkConnectionBandwidthEstimates","symbol_ids":["GetIpNetworkConnectionBandwidthEstimates"]}
