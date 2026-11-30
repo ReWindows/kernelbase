@@ -1,6 +1,6 @@
-{"@id":"<lambda_88c32be9222ae943516c192d2d7d5feb>::operator()","symbol_ids":["<lambda_88c32be9222ae943516c192d2d7d5feb>::operator()"]}
 {"@id":"??3@YAXPEAX@Z","symbol_ids":["??3@YAXPEAX@Z"]}
 {"@id":"??_EFeatureTuningTelemetry@details@fc@@UEAAPEAXI@Z","symbol_ids":["??_EFeatureTuningTelemetry@details@fc@@UEAAPEAXI@Z","??_EFeatureTuningTelemetryCore@details@fc@@UEAAPEAXI@Z","??_ETestInProductionTelemetry@details@tip2@@UEAAPEAXI@Z","??_GFeatureTuningTelemetry@details@fc@@UEAAPEAXI@Z","??_GFeatureTuningTelemetryCore@details@fc@@UEAAPEAXI@Z","??_GTestInProductionTelemetry@details@tip2@@UEAAPEAXI@Z"]}
+{"@id":"?AddU8@?$MetadataBuilderBase@V?$vector@EV?$allocator@E@std@@@std@@@detail@tld@@IEAAXE@Z","symbol_ids":["?AddU8@?$MetadataBuilderBase@V?$vector@EV?$allocator@E@std@@@std@@@detail@tld@@IEAAXE@Z"]}
 {"@id":"?LookupMonikerFromSRCache@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupMonikerFromSRCache@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z"]}
 {"@id":"AssignProcessToJobList","symbol_ids":["AssignProcessToJobList"]}
 {"@id":"BaseDumpAppcompatCache","symbol_ids":["BaseDumpAppcompatCache"]}

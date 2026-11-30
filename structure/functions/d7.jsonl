@@ -1,3 +1,4 @@
+{"@id":"<lambda_41d8837e73c98e557c0749256fb71a55>::operator()","symbol_ids":["<lambda_41d8837e73c98e557c0749256fb71a55>::operator()"]}
 {"@id":"??_GStateContainer@@QEAAPEAXI@Z","symbol_ids":["??_GStateContainer@@QEAAPEAXI@Z"]}
 {"@id":"?CreateCacheMapIfNeeded@Common@@YAJXZ","symbol_ids":["?CreateCacheMapIfNeeded@Common@@YAJXZ"]}
 {"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z","symbol_ids":["?ReleaseMutex@details@wil@@YAXPEAX@Z"]}
@@ -8,6 +9,7 @@
 {"@id":"CreateThreadpoolCleanupGroup","symbol_ids":["CreateThreadpoolCleanupGroup"]}
 {"@id":"DeepCopyString","symbol_ids":["DeepCopyString"]}
 {"@id":"EnumTableGetRootState","symbol_ids":["EnumTableGetRootState"]}
+{"@id":"Feature_DecoupleAppContainerAndIntegrityLevel__private_IsEnabledFallback","symbol_ids":["Feature_DecoupleAppContainerAndIntegrityLevel__private_IsEnabledFallback"]}
 {"@id":"GetConstructedLanguageName","symbol_ids":["GetConstructedLanguageName"]}
 {"@id":"InitializeCriticalSectionAndSpinCount","symbol_ids":["InitializeCriticalSectionAndSpinCount"]}
 {"@id":"TdhGetProperty","symbol_ids":["TdhGetProperty"]}

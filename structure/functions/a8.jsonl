@@ -12,6 +12,8 @@
 {"@id":"BasepCopyFileCallback","symbol_ids":["BasepCopyFileCallback"]}
 {"@id":"BasepCopyFileCancelEventCallback","symbol_ids":["BasepCopyFileCancelEventCallback"]}
 {"@id":"BasepFreeActivationContextActivationBlock","symbol_ids":["BasepFreeActivationContextActivationBlock"]}
+{"@id":"BasepOpenLowBoxRootDirectory","symbol_ids":["BasepOpenLowBoxRootDirectory"]}
+{"@id":"BasepVerifyIsSameAppContainer","symbol_ids":["BasepVerifyIsSameAppContainer"]}
 {"@id":"CreateDirectoryW","symbol_ids":["CreateDirectoryW"]}
 {"@id":"EnumStateInit","symbol_ids":["EnumStateInit"]}
 {"@id":"GetConsoleAliasExesInternal","symbol_ids":["GetConsoleAliasExesInternal"]}

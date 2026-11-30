@@ -194,6 +194,12 @@ pub struct DatabaseManagerFake { _opaque: [u8; 0] }
 pub struct ExtendedPackagedAppContext { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct FeatureStaging { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct FindDataStack { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Logging { _opaque: [u8; 0] }
 
 #[repr(C)]

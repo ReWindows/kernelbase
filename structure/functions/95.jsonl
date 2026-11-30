@@ -3,9 +3,9 @@
 {"@id":"?FindByPackageFamily@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JAEAVPackageIndexIterator_NoThrow@234@@Z","symbol_ids":["?FindByPackageFamily@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JAEAVPackageIndexIterator_NoThrow@234@@Z"]}
 {"@id":"?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z","symbol_ids":["?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z"]}
 {"@id":"?InsertUInt64@StringBuilder@Common@@QEAAJK_K@Z","symbol_ids":["?InsertUInt64@StringBuilder@Common@@QEAAJK_K@Z"]}
-{"@id":"?ReportAggregateResults@TipTelemetryReporter@details@tip2@@SA_NAEBV?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@5@@Z","symbol_ids":["?ReportAggregateResults@TipTelemetryReporter@details@tip2@@SA_NAEBV?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@5@@Z"]}
 {"@id":"?UpdateStatus@Internal@ARI@@YAJPEBGII@Z","symbol_ids":["?UpdateStatus@Internal@ARI@@YAJPEBGII@Z","ARI::Internal::UpdateStatus"]}
 {"@id":"?WriteUint64@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_K@Z","symbol_ids":["?WriteUint64@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_K@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ProcessPackageGraphNonfatalTipWarnings@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ProcessPackageGraphNonfatalTipWarnings@@@details@wil@@QEAA_NXZ"]}
 {"@id":"CreatePipe","symbol_ids":["CreatePipe"]}
 {"@id":"FwStringBuild","symbol_ids":["FwStringBuild","SczAllocFormatted"]}
 {"@id":"GetComputerNameExA","symbol_ids":["GetComputerNameExA"]}

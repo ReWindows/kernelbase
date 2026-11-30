@@ -1,9 +1,9 @@
+{"@id":"<lambda_5d0f0fad937ad005ac5ab3dc21dca237>::operator()","symbol_ids":["<lambda_5d0f0fad937ad005ac5ab3dc21dca237>::operator()"]}
 {"@id":"??$ParseVersion@DPEBD@ReservedForLocalUse@@YAJPEBDPEAUPACKAGE_VERSION@@@Z","symbol_ids":["??$ParseVersion@DPEBD@ReservedForLocalUse@@YAJPEBDPEAUPACKAGE_VERSION@@@Z"]}
 {"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAN@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAN@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
 {"@id":"??$Status@AEAIAEAY0M@D@FeatureTuningClientTelemetryCore@details@fc@@SAXAEAIAEAY0M@D@Z","symbol_ids":["??$Status@AEAIAEAY0M@D@FeatureTuningClientTelemetryCore@details@fc@@SAXAEAIAEAY0M@D@Z"]}
 {"@id":"?DetectAbsolutePath@URL@@QEAAHXZ","symbol_ids":["?DetectAbsolutePath@URL@@QEAAHXZ"]}
 {"@id":"?DetectServer@URL@@QEAAHXZ","symbol_ids":["?DetectServer@URL@@QEAAHXZ","URL::DetectServer"]}
-{"@id":"?LogDeleteSettingStart@Logging@@SAJXZ","symbol_ids":["?LogDeleteSettingStart@Logging@@SAJXZ"]}
 {"@id":"?LogLoadAppHiveStart@Logging@@SAJXZ","symbol_ids":["?LogLoadAppHiveStart@Logging@@SAJXZ"]}
 {"@id":"?OpenPackageInfoByFile@ReservedForLocalUse@@YAJAEAV?$AutoPtrAriHeap@G@ARI@@PEAPEAU_PACKAGE_INFO_REFERENCE@@@Z","symbol_ids":["?OpenPackageInfoByFile@ReservedForLocalUse@@YAJAEAV?$AutoPtrAriHeap@G@ARI@@PEAPEAU_PACKAGE_INFO_REFERENCE@@@Z"]}
 {"@id":"?SetCapacity@StringBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetCapacity@StringBuffer@Common@@QEAAJK@Z"]}

@@ -9,6 +9,7 @@
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?RtlFreeFastFailOnErr@details_abi@tip2@@YAXPEAX@Z","symbol_ids":["?RtlFreeFastFailOnErr@details_abi@tip2@@YAXPEAX@Z"]}
 {"@id":"?parse@callback_parser@fc_tson@@AEAAJXZ","symbol_ids":["?parse@callback_parser@fc_tson@@AEAAJXZ"]}
+{"@id":"BasepCreateAppContainerObjectDirectories","symbol_ids":["BasepCreateAppContainerObjectDirectories"]}
 {"@id":"CreateAppSiloToken","symbol_ids":["CreateAppSiloToken"]}
 {"@id":"CreateMutexW","symbol_ids":["CreateMutexW"]}
 {"@id":"GetTickCount64","symbol_ids":["GetTickCount64"]}

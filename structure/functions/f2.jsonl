@@ -1,3 +1,4 @@
+{"@id":"<lambda_7957786a51f66428f7c380ddd6babee1>::operator()","symbol_ids":["<lambda_7957786a51f66428f7c380ddd6babee1>::operator()"]}
 {"@id":"<lambda_e73b05ba5ad3e182393fc6292e431afe>::operator()","symbol_ids":["<lambda_e73b05ba5ad3e182393fc6292e431afe>::operator()"]}
 {"@id":"??$ReportFailure_NtStatus@$02@details@wil@@YAJPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_NtStatus@$02@details@wil@@YAJPEAXIPEBD110J@Z"]}
 {"@id":"??$swap_wil@Uheap_buffer@details_abi@wil@@@wistd@@YAXAEAUheap_buffer@details_abi@wil@@0@Z","symbol_ids":["??$swap_wil@Uheap_buffer@details_abi@wil@@@wistd@@YAXAEAUheap_buffer@details_abi@wil@@0@Z"]}
@@ -10,6 +11,7 @@
 {"@id":"?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z","symbol_ids":["?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z"]}
 {"@id":"?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z","symbol_ids":["?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z"]}
 {"@id":"?StringCbCopyW@@YAJPEA_W_KPEB_W@Z","symbol_ids":["?StringCbCopyW@@YAJPEA_W_KPEB_W@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"FindResourceExW","symbol_ids":["FindResourceExW"]}
 {"@id":"GetStateRootFolderBase","symbol_ids":["GetStateRootFolderBase"]}
 {"@id":"GetVersion_WinBLUE","symbol_ids":["GetVersion_WinBLUE"]}
