@@ -3,6 +3,7 @@
 {"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z","symbol_ids":["?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z","TrustLabelAceHelpers::VerifyTrustSidPresentOnFilesystemObject"]}
 {"@id":"AddSIDToBoundaryDescriptor","symbol_ids":["AddSIDToBoundaryDescriptor"]}
 {"@id":"BSTR_UserUnmarshal","symbol_ids":["BSTR_UserUnmarshal","LPSAFEARRAY_Unmarshal","LPSAFEARRAY_UserUnmarshal"]}
+{"@id":"BaseRegDeleteValueInternal","symbol_ids":["BaseRegDeleteValueInternal"]}
 {"@id":"BasepRemoteFile","symbol_ids":["BasepRemoteFile"]}
 {"@id":"GetConstructedLocaleName","symbol_ids":["GetConstructedLocaleName"]}
 {"@id":"GetDynamicTimeZoneInformationCacheForYear","symbol_ids":["GetDynamicTimeZoneInformationCacheForYear"]}

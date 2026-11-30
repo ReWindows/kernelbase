@@ -2,6 +2,7 @@
 {"@id":"?CopyOutA@@YAJPEAVShStrA@@PEADPEAK@Z","symbol_ids":["?CopyOutA@@YAJPEAVShStrA@@PEADPEAK@Z"]}
 {"@id":"?KerbKdcReplyContainsTgt@@YAEPEAUKERB_ENCRYPTED_KDC_REPLY@@@Z","symbol_ids":["?KerbKdcReplyContainsTgt@@YAEPEAUKERB_ENCRYPTED_KDC_REPLY@@@Z"]}
 {"@id":"AddAccessDeniedAce","symbol_ids":["AddAccessDeniedAce"]}
+{"@id":"BaseRegQueryInfoKeyOldInternal","symbol_ids":["BaseRegQueryInfoKeyOldInternal"]}
 {"@id":"CharLowerBuffA","symbol_ids":["CharLowerBuffA"]}
 {"@id":"CheckIfStateChangeNotificationExists","symbol_ids":["CheckIfStateChangeNotificationExists"]}
 {"@id":"CopyLocaleNames","symbol_ids":["CopyLocaleNames"]}

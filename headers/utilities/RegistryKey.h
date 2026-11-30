@@ -24,11 +24,11 @@ public:
     // Symbol: ?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z
     long GetUInt64Value(unsigned short const *, uint64_t *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetValue@RegistryKey@Common@@QEAAJPEBG_KAEAVByteBuffer@2@PEAK@Z
-    long GetValue(unsigned short const *, uint64_t, ::Common::ByteBuffer &, unsigned long *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z
     long GetValue(unsigned short const *, void *, unsigned long *, unsigned long *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetValue@RegistryKey@Common@@QEAAJPEBG_KAEAVByteBuffer@2@PEAK@Z
+    long GetValue(unsigned short const *, uint64_t, ::Common::ByteBuffer &, unsigned long *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsKeyOwnedByUser@RegistryKey@Common@@SAJQEAUHKEY__@@PEAXPEA_N@Z
     static long IsKeyOwnedByUser(HKEY__* const, void *, bool *);

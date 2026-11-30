@@ -14,7 +14,6 @@
 {"@id":"InitializeAcl","symbol_ids":["InitializeAcl"]}
 {"@id":"IsDWORDProperty","symbol_ids":["IsDWORDProperty"]}
 {"@id":"KIsDeveloperModeEnabled","symbol_ids":["KIsDeveloperModeEnabled"]}
-{"@id":"LocalBaseRegSetValue","symbol_ids":["LocalBaseRegSetValue"]}
 {"@id":"PerfpReadNotificationData","symbol_ids":["PerfpReadNotificationData"]}
 {"@id":"QueryProcessCycleTime","symbol_ids":["QueryProcessCycleTime"]}
 {"@id":"WdiGetEvent","symbol_ids":["WdiGetEvent","WdiGetInstanceFilePath","WdiGetParameterName","WdiGetQueuedResolutionPriority","WdiGetScenarioInstances","WdiIsQueuedResolutionAdmin"]}

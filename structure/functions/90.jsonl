@@ -7,6 +7,7 @@
 {"@id":"GetPackageSecurityProperty","symbol_ids":["GetPackageSecurityProperty"]}
 {"@id":"InitOnceBeginInitialize","symbol_ids":["InitOnceBeginInitialize"]}
 {"@id":"LsaIExtractTargetInfo","symbol_ids":["LsaIExtractTargetInfo"]}
+{"@id":"OpenCurrentUserInternal","symbol_ids":["OpenCurrentUserInternal"]}
 {"@id":"OpenSortingKey","symbol_ids":["OpenSortingKey"]}
 {"@id":"PropVariantChangeType","symbol_ids":["PropVariantChangeType"]}
 {"@id":"SetThreadPreferredUILanguages","symbol_ids":["SetThreadPreferredUILanguages"]}
