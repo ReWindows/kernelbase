@@ -5,14 +5,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17916,"/size":304,"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":777632,"/size":232,"@id":"AppXUpdatePackageCapabilities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335268,"/size":340,"@id":"BaseRegGetUserAndMachineClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519568,"/size":6,"@id":"CommandLineToArgvW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519552,"/size":6,"@id":"CommandLineToArgvW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716148,"/size":332,"@id":"GetCodePageDLLPathName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453168,"/size":48,"@id":"GetTargetPlatformContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484288,"/size":128,"@id":"PerfSetCounterRefValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808432,"/size":64,"@id":"QueryOptionalDelayLoadedAPI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329968,"/size":268,"@id":"RegNotifyChangeKeyValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851696,"/size":28,"@id":"SHRegGetBoolUSValueW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845456,"/size":31,"@id":"StgConvertVariantToProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851584,"/size":28,"@id":"SHRegGetBoolUSValueW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845440,"/size":31,"@id":"StgConvertVariantToProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164852,"/size":220,"@id":"StringCchCopyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69296,"/size":176,"@id":"UrlCreateFromPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503808,"/size":32,"@id":"__imp_load_BaseRegDeleteValue"}

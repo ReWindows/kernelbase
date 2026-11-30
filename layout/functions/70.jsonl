@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":854048,"/size":6,"@id":"WdiAddFileToInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193600,"/size":48,"@id":"WriteConsoleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504160,"/size":32,"@id":"__imp_load_BaseRegRestoreKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520032,"/size":16,"@id":"sqlite3_snprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520048,"/size":16,"@id":"sqlite3_snprintf"}

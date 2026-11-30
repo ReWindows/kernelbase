@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":507404,"/size":84,"@id":"IsGetApplicationRecoveryCallbackWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641488,"/size":248,"@id":"LoadVersionResource16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397936,"/size":176,"@id":"LocalUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848768,"/size":32,"@id":"MsiSetInternalUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848608,"/size":32,"@id":"MsiSetInternalUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403264,"/size":284,"@id":"OpenClassesRootInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405936,"/size":16,"@id":"PathMatchSpecW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38840,"/size":128,"@id":"RtlStringVPrintfWorkerW"}

@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190612,"/size":132,"@id":"AllocTables"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126896,"/size":308,"@id":"BaseDllMapResourceIdW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":841544,"/size":80,"@id":"BasepUnInitComputerNameCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847248,"/size":25,"@id":"D3DKMTAdjustFullscreenGamma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847152,"/size":25,"@id":"D3DKMTAdjustFullscreenGamma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646816,"/size":112,"@id":"DsMakePasswordCredentialsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":842996,"/size":396,"@id":"ExtractClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729152,"/size":48,"@id":"FillConsoleOutputCharacterW"}

@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":284944,"/size":120,"@id":"GetSystemDefaultLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413376,"/size":64,"@id":"IdnToAscii"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526812,"/size":32,"@id":"LocalUnlock$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851664,"/size":17,"@id":"PSPropertyBag_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851552,"/size":17,"@id":"PSPropertyBag_ReadStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475792,"/size":112,"@id":"PathCchStripPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644576,"/size":64,"@id":"RefreshPolicyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502240,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}

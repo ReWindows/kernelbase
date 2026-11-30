@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20484,"/size":136,"@id":"?SetRoamingLastObservedChangeTime@StateSpace@@QEAAJPEBU_FILETIME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247984,"/size":112,"@id":"CreateStateContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43748,"/size":396,"@id":"DTZItoRTL_DTZI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517952,"/size":10,"@id":"DebugCreateEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517504,"/size":10,"@id":"DebugCreateEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322728,"/size":248,"@id":"GetMBDefaultComp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282976,"/size":120,"@id":"GetUserDefaultLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":754304,"/size":48,"@id":"GetWsChangesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313200,"/size":48,"@id":"InitOnceExecuteOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413536,"/size":76,"@id":"IsDeveloperModeEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131508,"/size":92,"@id":"KeySemanticsRemovePrefix"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851840,"/size":11,"@id":"SHUnicodeToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851744,"/size":11,"@id":"SHUnicodeToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503968,"/size":32,"@id":"__imp_load_BaseRegSetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508768,"/size":32,"@id":"__imp_load_GenerateGPNotificationInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512128,"/size":48,"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet"}
