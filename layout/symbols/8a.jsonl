@@ -88,14 +88,14 @@
 {"/rva":2159536,"/size":0,"/vaddr":6444610480,"@id":"??_C@_1BO@DDCIOKNA@?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AA?5?$AAP?$AAr?$AAo?$AAm?$AAp?$AAt?$AA?$AA@"}
 {"/rva":1774232,"/size":0,"/vaddr":6444225176,"@id":"??_C@_1DE@LPIDIJL@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAF?$AAi?$AAl?$AAe?$AAD?$AAo?$AAw?$AAn?$AAg?$AAr?$AAa?$AAd?$AAe?$AA_?$AAV?$AAi?$AAs?$AAt?$AAa?$AA?$AA@"}
 {"/rva":1604464,"/size":0,"/vaddr":6444055408,"@id":"??_C@_1EM@FHJDCJIA@?$AAS?$AAo?$AAn?$AAi?$AAc?$AAW?$AAA?$AAL?$AAL?$AA?4?$AAM?$AAo?$AAb?$AAi?$AAl?$AAe?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AA_?$AAc?$AAw?$AA5?$AAn?$AA1?$AAh?$AA2?$AAt@"}
-{"/rva":2175712,"/size":0,"/vaddr":6444626656,"@id":"??_C@_1GA@IINLKMOD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAH?$AAa?$AAr?$AAd?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc@"}
+{"/rva":2175776,"/size":0,"/vaddr":6444626720,"@id":"??_C@_1GA@IINLKMOD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAH?$AAa?$AAr?$AAd?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc@"}
 {"/rva":809440,"/size":48,"/vaddr":6443260384,"@id":"??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"}
 {"/rva":154864,"/size":0,"/vaddr":6442605808,"@id":"?GetStagedPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/rva":472912,"/size":0,"/vaddr":6442923856,"@id":"?MFGetRandomNumber@@YAJPEAXK@Z"}
 {"/rva":8184,"/size":124,"/vaddr":6442459128,"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"}
 {"/rva":2359144,"/size":0,"/vaddr":6444810088,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/procedure_size":1554,"/rva":137856,"/size":1554,"/vaddr":6442588800,"@id":"AppIntegrityExtensions::GenerateListOfPackagesToValidate"}
-{"/rva":2360220,"/size":0,"/vaddr":6444811164,"@id":"AppcontainerUserNameSpaceSeparation"}
+{"/rva":2360216,"/size":0,"/vaddr":6444811160,"@id":"AppcontainerUserNameSpaceSeparation"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CertCloseStore"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CloseServiceHandle"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"CmpST"}

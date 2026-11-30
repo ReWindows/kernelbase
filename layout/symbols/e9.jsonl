@@ -87,7 +87,7 @@
 {"/rva":278392,"/size":0,"/vaddr":6442729336,"@id":"?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"?ObjectStublessClient14@@YAXXZ"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"?ObjectStublessClient24@@YAXXZ"}
-{"/rva":2357072,"/size":0,"/vaddr":6444808016,"@id":"?g_szUCCanon@@3PAGA"}
+{"/rva":2357104,"/size":0,"/vaddr":6444808048,"@id":"?g_szUCCanon@@3PAGA"}
 {"/rva":2359176,"/size":0,"/vaddr":6444810120,"@id":"?s_pfnRtlDllShutdownInProgress@?1??RtlDllShutdownInProgress@details@wil@@YAEXZ@4P6AEXZEA"}
 {"/rva":472912,"/size":0,"/vaddr":6442923856,"@id":"ApiInjectButtonEvent"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"BCryptUnregisterProvider"}
@@ -237,5 +237,5 @@
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_AssocIsDangerous"}
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_tsf_inputsetting_l1_1_0_SaveDefaultUserInputSettings"}
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtCreateRenderContext"}
-{"/rva":2358968,"/size":0,"/vaddr":6444809912,"@id":"pfnAdjustObjectAttributesForPrivateNamespace"}
+{"/rva":2359000,"/size":0,"/vaddr":6444809944,"@id":"pfnAdjustObjectAttributesForPrivateNamespace"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_value_numeric_type"}

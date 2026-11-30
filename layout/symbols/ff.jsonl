@@ -210,8 +210,8 @@
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_storage_sense_l1_2_0_DismountVolume"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_wer_reporting_l1_1_2_WerStoreQueryReportMetadataV2"}
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanAllocateMemory"}
-{"/rva":2357592,"/size":0,"/vaddr":6444808536,"@id":"g_Initialized"}
-{"/rva":2356888,"/size":0,"/vaddr":6444807832,"@id":"gpInvLocHashN"}
+{"/rva":2357624,"/size":0,"/vaddr":6444808568,"@id":"g_Initialized"}
+{"/rva":2356920,"/size":0,"/vaddr":6444807864,"@id":"gpInvLocHashN"}
 {"/procedure_size":6,"/rva":386208,"/size":6,"/vaddr":6442837152,"@id":"mmioGetInfo"}
 {"/rva":1779448,"/size":0,"/vaddr":6444230392,"@id":"sDecimal_buffer"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_backup_pagecount"}

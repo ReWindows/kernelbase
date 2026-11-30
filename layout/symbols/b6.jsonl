@@ -67,14 +67,14 @@
 {"/rva":2151496,"/size":0,"/vaddr":6444602440,"@id":"??_C@_15BDNFBNNH@?$AF?V?$AF?$LM?$AA?$AA@"}
 {"/rva":2150560,"/size":0,"/vaddr":6444601504,"@id":"??_C@_15KJIEONAF@?$BL?7?$BL5?$AA?$AA@"}
 {"/rva":2153304,"/size":0,"/vaddr":6444604248,"@id":"??_C@_15PMMCFLKH@?$PM?C?$AGE?$AA?$AA@"}
-{"/rva":2139352,"/size":0,"/vaddr":6444590296,"@id":"??_C@_1CG@MNIOEOCG@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAI?$AAn?$AAf?$AAo?$AA?$AA@"}
+{"/rva":2139264,"/size":0,"/vaddr":6444590208,"@id":"??_C@_1CG@MNIOEOCG@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAI?$AAn?$AAf?$AAo?$AA?$AA@"}
 {"/rva":1775440,"/size":0,"/vaddr":6444226384,"@id":"??_C@_1FM@LFKADAEE@?$AAR?$AAe?$AAt?$AAu?$AAr?$AAn?$AA?5?$AA6?$AA?4?$AA2?$AA?5?$AAa?$AAs?$AA?5?$AAt?$AAh?$AAe?$AA?5?$AAv?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?5?$AAf?$AAr?$AAo?$AAm?$AA?5?$AAG@"}
 {"/rva":473824,"/size":0,"/vaddr":6442924768,"@id":"?HotPlugHibernateVetoedW@@YAKPEAUHWND__@@PEAUHINSTANCE__@@PEBGH@Z"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"?IsValidDSInstance@@YAHPEAU_DSA_RPC_INST@@@Z"}
 {"/rva":258996,"/size":92,"/vaddr":6442709940,"@id":"?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"}
 {"/rva":2142903,"/size":0,"/vaddr":6444593847,"@id":"?_TlgEvent@?HO@???R<lambda_7db5fce07bf941abd8aba27638a58f01>@@QEBA@XZ@4U<unnamed-type-_TlgEvent>@?HO@???R1@QEBA@XZ@B"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_SetProxyAppFlowAccess@@YAJW4__MIDL___MIDL_itf_mmdeviceapi_0000_0000_0001@@H@Z"}
-{"/rva":2351264,"/size":0,"/vaddr":6444802208,"@id":"BaseTerminatedLoaderLockOwner"}
+{"/rva":2351296,"/size":0,"/vaddr":6444802240,"@id":"BaseTerminatedLoaderLockOwner"}
 {"/rva":455696,"/size":52,"/vaddr":6442906640,"@id":"ChangeTimerQueueTimer"}
 {"/procedure_size":437,"/rva":17748,"/size":437,"/vaddr":6442468692,"@id":"Common::Base32Encoding::GetChars"}
 {"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"CreateClassMoniker"}
@@ -174,7 +174,7 @@
 {"/rva":509616,"/size":0,"/vaddr":6442960560,"@id":"api_ms_win_storage_exports_internal_l1_1_0_CFSFolder_AdjustForSlowColumn"}
 {"/rva":1096248,"/size":0,"/vaddr":6443547192,"@id":"c_PmapEntries_ext_ms_onecore_appmodel_pacmanclient_l1_1_0"}
 {"/rva":1283856,"/size":0,"/vaddr":6443734800,"@id":"c_PmapEntries_ext_ms_win_wwan_wwapi_l1_1_0"}
-{"/rva":1137824,"/size":0,"/vaddr":6443588768,"@id":"c_Pmap_ext_ms_win_els_elscore_l1_1_0"}
+{"/rva":1137888,"/size":0,"/vaddr":6443588832,"@id":"c_Pmap_ext_ms_win_els_elscore_l1_1_0"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_onecore_ipnathlp_l1_1_0_V2IpNatHlpStopSharingInternalPrefix"}
 {"/rva":509312,"/size":0,"/vaddr":6442960256,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_DeleteAppxInstallProfileEx"}
 {"/rva":509312,"/size":0,"/vaddr":6442960256,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_CreateXapChamberProfile"}
@@ -231,4 +231,4 @@
 {"/rva":475424,"/size":16,"/vaddr":6442926368,"@id":"sqlite3_vtab_config"}
 {"/procedure_size":6,"/rva":386208,"/size":6,"/vaddr":6442837152,"@id":"waveOutGetPitch"}
 {"/rva":2425600,"/size":0,"/vaddr":6444876544,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2253464,"/size":0,"/vaddr":6444704408,"@id":"ext-ms-win-shell32-shellcom-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2253528,"/size":0,"/vaddr":6444704472,"@id":"ext-ms-win-shell32-shellcom-l1-1-0_NULL_THUNK_DATA_DLN"}

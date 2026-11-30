@@ -61,7 +61,7 @@
 {"/rva":1819128,"/size":0,"/vaddr":6444270072,"@id":"??_C@_0CM@INMCNMBG@api?9ms?9win?9rtcore?9ntuser?9private@"}
 {"/rva":1888232,"/size":0,"/vaddr":6444339176,"@id":"??_C@_0DD@FKEMJGCL@EnterpriseResourceManagerStore_R@"}
 {"/rva":1677816,"/size":0,"/vaddr":6444128760,"@id":"??_C@_0DG@BPJCPFCI@AudioPolicyManagerExtension_Hand@"}
-{"/rva":2171888,"/size":0,"/vaddr":6444622832,"@id":"??_C@_0DO@LCAKHDML@WER?1CrashAPI?3?$CFu?3?5ERROR?5Final?5gat@"}
+{"/rva":2171968,"/size":0,"/vaddr":6444622912,"@id":"??_C@_0DO@LCAKHDML@WER?1CrashAPI?3?$CFu?3?5ERROR?5Final?5gat@"}
 {"/rva":1702792,"/size":0,"/vaddr":6444153736,"@id":"??_C@_0L@EGFMDHFO@LineToImpl?$AA@"}
 {"/rva":1829480,"/size":0,"/vaddr":6444280424,"@id":"??_C@_0M@NNCELFFF@RegInstallW?$AA@"}
 {"/rva":2135200,"/size":0,"/vaddr":6444586144,"@id":"??_C@_0M@PJLONHCH@EnableTrace?$AA@"}
@@ -223,4 +223,4 @@
 {"/procedure_size":6,"/rva":475360,"/size":6,"/vaddr":6442926304,"@id":"mciSendStringW"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_bind_null"}
 {"/rva":474336,"/size":16,"/vaddr":6442925280,"@id":"sqlite3_log"}
-{"/rva":2259392,"/size":0,"/vaddr":6444710336,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259456,"/size":0,"/vaddr":6444710400,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLB"}

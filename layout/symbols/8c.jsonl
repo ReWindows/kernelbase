@@ -1,7 +1,7 @@
 {"/rva":1702176,"/size":0,"/vaddr":6444153120,"@id":"??_C@_08HADFIKGB@GetHFONT?$AA@"}
 {"/rva":2060656,"/size":0,"/vaddr":6444511600,"@id":"??_C@_08KKLMKLCC@IsZoomed?$AA@"}
 {"/rva":1931992,"/size":0,"/vaddr":6444382936,"@id":"??_C@_0BA@ELJMKLMF@IsValidLinkInfo?$AA@"}
-{"/rva":2168720,"/size":0,"/vaddr":6444619664,"@id":"??_C@_0BA@PLGAJANH@Name?5?$CFws?5len?5?$CFu?$AA@"}
+{"/rva":2168712,"/size":0,"/vaddr":6444619656,"@id":"??_C@_0BA@PLGAJANH@Name?5?$CFws?5len?5?$CFu?$AA@"}
 {"/rva":1950144,"/size":0,"/vaddr":6444401088,"@id":"??_C@_0BB@BBLMNCLL@MprAdminPortEnum?$AA@"}
 {"/rva":1851520,"/size":0,"/vaddr":6444302464,"@id":"??_C@_0BB@CNBKECKE@CfCloseAppPolicy?$AA@"}
 {"/rva":1891192,"/size":0,"/vaddr":6444342136,"@id":"??_C@_0BB@DONHHDGA@JetGetCursorInfo?$AA@"}
@@ -59,7 +59,7 @@
 {"/rva":1715848,"/size":0,"/vaddr":6444166792,"@id":"??_C@_0CG@MOLPFLBE@WGITransformInputMethodsForLangu@"}
 {"/rva":1805752,"/size":0,"/vaddr":6444256696,"@id":"??_C@_0CK@IOADKHNC@ext?9ms?9win?9core?9resourcepolicy?9l@"}
 {"/rva":1818408,"/size":0,"/vaddr":6444269352,"@id":"??_C@_0CN@MCCBKLDL@api?9ms?9win?9rtcore?9ole32?9clipboar@"}
-{"/rva":2171160,"/size":0,"/vaddr":6444622104,"@id":"??_C@_0DG@DOLHOOMP@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpHeapF@"}
+{"/rva":2171072,"/size":0,"/vaddr":6444622016,"@id":"??_C@_0DG@DOLHOOMP@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpHeapF@"}
 {"/rva":1905760,"/size":0,"/vaddr":6444356704,"@id":"??_C@_0L@NHPEGDAK@FwCopyRule?$AA@"}
 {"/rva":1649400,"/size":0,"/vaddr":6444100344,"@id":"??_C@_0M@LFAOEMME@mmioSetInfo?$AA@"}
 {"/rva":2036256,"/size":0,"/vaddr":6444487200,"@id":"??_C@_0M@MFDMLDIB@SHGetValueA?$AA@"}
@@ -145,7 +145,7 @@
 {"/procedure_size":6,"/rva":475136,"/size":6,"/vaddr":6442926080,"@id":"WsWriteNode"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WwanOpenHandle"}
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"_WinStationReInitializeSecurity"}
-{"/rva":2352196,"/size":0,"/vaddr":6444803140,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUpvimvoyzhvUwzbglmzfgroUlyquivUznwGEUpvimvoyzhvOlyq@kernelbaseutil"}
+{"/rva":2352228,"/size":0,"/vaddr":6444803172,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUpvimvoyzhvUwzbglmzfgroUlyquivUznwGEUpvimvoyzhvOlyq@kernelbaseutil"}
 {"/rva":1585448,"/size":0,"/vaddr":6444036392,"@id":"__imp_RtlFindClearBitsAndSet"}
 {"/rva":1583848,"/size":0,"/vaddr":6444034792,"@id":"__imp_RtlSetInformationAcl"}
 {"/rva":2425784,"/size":0,"/vaddr":6444876728,"@id":"__imp_TermsrvOpenUserClasses"}

@@ -46,8 +46,8 @@
 {"/rva":1922624,"/size":0,"/vaddr":6444373568,"@id":"??_C@_0CJ@IMKFEJG@ProxyHelperProviderSetProxyConfi@"}
 {"/rva":1790272,"/size":0,"/vaddr":6444241216,"@id":"??_C@_0CP@KMOHAKPA@ext?9ms?9win?9setupapi?9classinstall@"}
 {"/rva":1835568,"/size":0,"/vaddr":6444286512,"@id":"??_C@_0CP@MHNEJKLO@EnumPackagesByUserSidPackageFami@"}
-{"/rva":2172672,"/size":0,"/vaddr":6444623616,"@id":"??_C@_0EA@NHELPMHF@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5to@"}
-{"/rva":2173648,"/size":0,"/vaddr":6444624592,"@id":"??_C@_0EB@ELPKNILM@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEBU@"}
+{"/rva":2172832,"/size":0,"/vaddr":6444623776,"@id":"??_C@_0EA@NHELPMHF@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5to@"}
+{"/rva":2173552,"/size":0,"/vaddr":6444624496,"@id":"??_C@_0EB@ELPKNILM@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEBU@"}
 {"/rva":1696728,"/size":0,"/vaddr":6444147672,"@id":"??_C@_0L@BLEFBOPF@GetClipRgn?$AA@"}
 {"/rva":2082200,"/size":0,"/vaddr":6444533144,"@id":"??_C@_0L@CFMAEELL@WsCopyNode?$AA@"}
 {"/rva":1715344,"/size":0,"/vaddr":6444166288,"@id":"??_C@_0L@GHLAFBCK@SetMetaRgn?$AA@"}
@@ -96,7 +96,7 @@
 {"/rva":432160,"/size":16,"/vaddr":6442883104,"@id":"GetSidLengthRequired#1"}
 {"/rva":949088,"/size":96,"/vaddr":6443400032,"@id":"GetThreadIOPendingFlag"}
 {"/rva":473664,"/size":0,"/vaddr":6442924608,"@id":"HamGetApplicationInterruptiveUIState"}
-{"/rva":2297696,"/size":0,"/vaddr":6444748640,"@id":"HeapSize"}
+{"/rva":2297760,"/size":0,"/vaddr":6444748704,"@id":"HeapSize"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"HttpPushClose"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"IStream_Write"}
 {"/procedure_size":15,"/rva":981200,"/size":15,"/vaddr":6443432144,"@id":"IUnknown_QueryInterface_Proxy"}

@@ -86,7 +86,7 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"AccountsMgmtVerifyExchangeMailBoxTokenAuth"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"AreDpiAwarenessContextsEqual"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"AreThereVisibleShutdownScriptsInternal"}
-{"/rva":2351232,"/size":0,"/vaddr":6444802176,"@id":"BaseAnsiCommandLine"}
+{"/rva":2351264,"/size":0,"/vaddr":6444802208,"@id":"BaseAnsiCommandLine"}
 {"/rva":2343376,"/size":0,"/vaddr":6444794320,"@id":"BasePrefixList"}
 {"/rva":500888,"/size":872,"/vaddr":6442951832,"@id":"BasepCopyCompression"}
 {"/rva":429724,"/size":164,"/vaddr":6442880668,"@id":"BasepGetModuleHandleExW"}

@@ -1223,6 +1223,12 @@
       "first_windows": "10.0.17134.407",
       "key": "2567187648-F4EEB437F634B4B76EE59F40C5E7FEFB-1",
       "sha256": "deb769520be20c73cf8bcb6c67e557ad9a9f446e5c4d71fa947b0dbdb0c6b339"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.17134.441",
+      "key": "1116595340-EB7E14D76C6D204407A0600FAE4359BC-1",
+      "sha256": "d021b60a549856f67814ec609499972f0153f60c79e514e06b5cc88d5eb788d1"
     }
   ],
   "format": 2,

@@ -90,7 +90,7 @@
 {"/rva":2153072,"/size":0,"/vaddr":6444604016,"@id":"??_C@_15FBEBEEH@?$PM?$KE?$AG?4?$AA?$AA@"}
 {"/rva":1778568,"/size":0,"/vaddr":6444229512,"@id":"??_C@_17HDPIJELC@?$AAa?$AAu?$AAx?$AA?$AA@"}
 {"/rva":1773280,"/size":0,"/vaddr":6444224224,"@id":"??_C@_1BG@OOIDABMF@?$AA?2?$AAF?$AAa?$AAm?$AAi?$AAl?$AAi?$AAe?$AAs?$AA?2?$AA?$AA@"}
-{"/rva":2179152,"/size":0,"/vaddr":6444630096,"@id":"??_C@_1DC@OCGJAOPP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2?$AA?$CK?$AA_?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?$AA@"}
+{"/rva":2179216,"/size":0,"/vaddr":6444630160,"@id":"??_C@_1DC@OCGJAOPP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2?$AA?$CK?$AA_?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?$AA@"}
 {"/rva":1609560,"/size":0,"/vaddr":6444060504,"@id":"??_C@_1DK@HGAFJPBP@?$AAE?$AAn?$AAu?$AAm?$AAe?$AAr?$AAa?$AAt?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAI?$AAt?$AAe?$AAm?$AAs?$AA?$AA@"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"?CDPCreateBinaryHostWithSettings@@YAJPEAPEAX0PEBDIPEAPEAPEAX@Z"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"?CDPGetUserActivitySettings@@YAJPEAPEAPEAX@Z"}
@@ -170,7 +170,7 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"WinBioEnumBiometricUnits"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WmiNotificationRegistrationA"}
 {"/rva":17376,"/size":124,"/vaddr":6442468320,"@id":"_StrCmpNA"}
-{"/rva":2251360,"/size":0,"/vaddr":6444702304,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell32_shellcom_l1_1_0_dll"}
+{"/rva":2251424,"/size":0,"/vaddr":6444702368,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell32_shellcom_l1_1_0_dll"}
 {"/rva":1581600,"/size":0,"/vaddr":6444032544,"@id":"__imp_NtCreateKey"}
 {"/rva":507414,"/size":12,"/vaddr":6442958358,"@id":"__imp_load_AreThereVisibleLogoffScriptsInternalWorker"}
 {"/rva":507558,"/size":0,"/vaddr":6442958502,"@id":"__tailMerge_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}

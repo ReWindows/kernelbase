@@ -25,7 +25,7 @@
 {"/rva":1889280,"/size":0,"/vaddr":6444340224,"@id":"??_C@_0BH@BGHPNPMK@JetResetSessionContext?$AA@"}
 {"/rva":1618488,"/size":0,"/vaddr":6444069432,"@id":"??_C@_0BH@DDNHGLMB@GetStateContainerDepth?$AA@"}
 {"/rva":1962312,"/size":0,"/vaddr":6444413256,"@id":"??_C@_0BH@FHJOFDGH@CreateProcessInChamber?$AA@"}
-{"/rva":1651960,"/size":0,"/vaddr":6444102904,"@id":"??_C@_0BH@FKANNKKJ@EnumDisplaySettingsExW?$AA@"}
+{"/rva":1651992,"/size":0,"/vaddr":6444102936,"@id":"??_C@_0BH@FKANNKKJ@EnumDisplaySettingsExW?$AA@"}
 {"/rva":1633120,"/size":0,"/vaddr":6444084064,"@id":"??_C@_0BH@GPIFPKBP@PsmShutdownApplication?$AA@"}
 {"/rva":1755592,"/size":0,"/vaddr":6444206536,"@id":"??_C@_0BH@OFHAEKCH@TtlsExt_GetContextData?$AA@"}
 {"/rva":1922512,"/size":0,"/vaddr":6444373456,"@id":"??_C@_0BH@OJAMCCN@HttpAddFragmentToCache?$AA@"}
@@ -62,7 +62,7 @@
 {"/rva":1787328,"/size":0,"/vaddr":6444238272,"@id":"??_C@_0CK@KBLEDJAG@ext?9ms?9win?9winrt?9device?9access?9l@"}
 {"/rva":1678472,"/size":0,"/vaddr":6444129416,"@id":"??_C@_0CL@MPPMCOOF@AudioPolicyManagerExtension_SetA@"}
 {"/rva":1990992,"/size":0,"/vaddr":6444441936,"@id":"??_C@_0DG@BBODLGFE@PolicyManager_GetExperiencePolic@"}
-{"/rva":2168696,"/size":0,"/vaddr":6444619640,"@id":"??_C@_0L@GHMJDBJK@SidType?5?$CFu?$AA@"}
+{"/rva":2168688,"/size":0,"/vaddr":6444619632,"@id":"??_C@_0L@GHMJDBJK@SidType?5?$CFu?$AA@"}
 {"/rva":2035656,"/size":0,"/vaddr":6444486600,"@id":"??_C@_0N@KPIMOJCC@StrRetToBufW?$AA@"}
 {"/rva":1732872,"/size":0,"/vaddr":6444183816,"@id":"??_C@_0N@NIIMGMEO@ScrollWindow?$AA@"}
 {"/rva":1912568,"/size":0,"/vaddr":6444363512,"@id":"??_C@_0N@OAMAKFBK@GetTextFaceW?$AA@"}
@@ -124,7 +124,7 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"ResetInteractionContext"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"SHExtractIconsW"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"SampSetTransactionDomain"}
-{"/procedure_size":21,"/rva":981920,"/size":21,"/vaddr":6443432864,"@id":"Shell_GetImageLists"}
+{"/procedure_size":21,"/rva":981904,"/size":21,"/vaddr":6443432848,"@id":"Shell_GetImageLists"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"SpInfLocateSection"}
 {"/procedure_size":143,"/rva":179084,"/size":143,"/vaddr":6442630028,"@id":"StateAtom::ValidateSettingNodes"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"StgCreateStorageEx"}

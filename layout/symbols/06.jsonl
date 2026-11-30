@@ -63,9 +63,9 @@
 {"/rva":2049688,"/size":0,"/vaddr":6444500632,"@id":"??_C@_0P@LFCIKKJO@TpmIsActivated?$AA@"}
 {"/rva":2150624,"/size":0,"/vaddr":6444601568,"@id":"??_C@_15LLHAMDKA@0?$II0?$IK?$AA?$AA@"}
 {"/rva":2150116,"/size":0,"/vaddr":6444601060,"@id":"??_C@_15OOHLKIDD@?$AF?Y?$AF?Y?$AA?$AA@"}
-{"/rva":2176400,"/size":0,"/vaddr":6444627344,"@id":"??_C@_1EI@LJIHGMEF@?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?2?$AAN?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe?$AAS?$AAe?$AAp?$AAa?$AAr?$AAa?$AAt@"}
+{"/rva":2176560,"/size":0,"/vaddr":6444627504,"@id":"??_C@_1EI@LJIHGMEF@?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?2?$AAN?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe?$AAS?$AAe?$AAp?$AAa?$AAr?$AAa?$AAt@"}
 {"/rva":1775584,"/size":0,"/vaddr":6444226528,"@id":"??_C@_1IA@JDFHEGFP@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAs?$AA?5?$AAt?$AAh?$AAe?$AA?5?$AAp?$AAo?$AAs?$AAs?$AAi?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AA?5?$AAo?$AAf?$AA?5?$AAU?$AAs?$AAe?$AAr?$AAM@"}
-{"/rva":2139056,"/size":0,"/vaddr":6444590000,"@id":"??_C@_1MA@OPEBJJNK@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?5?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs?$AA?2@"}
+{"/rva":2139072,"/size":0,"/vaddr":6444590016,"@id":"??_C@_1MA@OPEBJJNK@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?5?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs?$AA?2@"}
 {"/rva":272936,"/size":0,"/vaddr":6442723880,"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0AEAVStringBuffer@Common@@@Z"}
 {"/rva":857648,"/size":296,"/vaddr":6443308592,"@id":"?ProcessorArchitectureParseStringA@Common@@YAJPEBD_KPEAI@Z"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"AttrTypeToKey"}
@@ -218,5 +218,5 @@
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_ZoneCheckUrlExW"}
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtGetQueryInfo"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetTimePickerSelection"}
-{"/rva":2259200,"/size":0,"/vaddr":6444710144,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259264,"/size":0,"/vaddr":6444710208,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":2425624,"/size":0,"/vaddr":6444876568,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLA"}

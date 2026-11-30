@@ -111,7 +111,7 @@
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"HGLOBAL_UserMarshal64"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"HMONITOR_UserSize"}
 {"/rva":473664,"/size":0,"/vaddr":6442924608,"@id":"HamSetExternalResourcePriority"}
-{"/procedure_size":9,"/rva":981648,"/size":9,"/vaddr":6443432592,"@id":"ILIsEqual"}
+{"/procedure_size":9,"/rva":981632,"/size":9,"/vaddr":6443432576,"@id":"ILIsEqual"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"InternetAttemptConnect"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"InternetEnumPerSiteCookieDecisionW"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"InternetShowSecurityInfoByURLA"}

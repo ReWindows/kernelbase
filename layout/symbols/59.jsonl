@@ -79,7 +79,7 @@
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"?PAL_BluetoothEnableDiscovery@Nfp@@YAHPEAXH@Z"}
 {"/rva":183592,"/size":0,"/vaddr":6442634536,"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserMarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
-{"/rva":2356968,"/size":0,"/vaddr":6444807912,"@id":"?heap@ReservedForLocalUse@@3PEAXEA"}
+{"/rva":2357000,"/size":0,"/vaddr":6444807944,"@id":"?heap@ReservedForLocalUse@@3PEAXEA"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"AddPrinterConnectionW"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"AppCacheGetIEGroupList"}
 {"/rva":2146944,"/size":0,"/vaddr":6444597888,"@id":"AppModelRuntimeDMRDuplicateSectionFound"}
@@ -87,7 +87,7 @@
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"DeletePatternAndExtensionTables"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"DwmpSetColorizationColor"}
 {"/procedure_size":32,"/rva":519823,"/size":32,"/vaddr":6442970767,"@id":"EnumResourceNamesInternal$filt$1"}
-{"/rva":2286409,"/size":0,"/vaddr":6444737353,"@id":"EventRegister#1"}
+{"/rva":2286473,"/size":0,"/vaddr":6444737417,"@id":"EventRegister#1"}
 {"/rva":920192,"/size":48,"/vaddr":6443371136,"@id":"FindFirstFreeAce"}
 {"/rva":424608,"/size":784,"/vaddr":6442875552,"@id":"FindNextVolumeW"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"FwVerifyWFRuleSemantics"}
@@ -265,5 +265,5 @@
 {"/procedure_size":6,"/rva":475456,"/size":6,"/vaddr":6442926400,"@id":"ldap_check_filterW"}
 {"/procedure_size":6,"/rva":474736,"/size":6,"/vaddr":6442925680,"@id":"lineTranslateAddressW"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_column_decltype"}
-{"/procedure_size":11,"/rva":981600,"/size":11,"/vaddr":6443432544,"@id":"ualstrcpynW"}
-{"/rva":2258416,"/size":0,"/vaddr":6444709360,"@id":"ext-ms-win-advapi32-registry-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":11,"/rva":982544,"/size":11,"/vaddr":6443433488,"@id":"ualstrcpynW"}
+{"/rva":2258480,"/size":0,"/vaddr":6444709424,"@id":"ext-ms-win-advapi32-registry-l1-1-1_NULL_THUNK_DATA_DLB"}

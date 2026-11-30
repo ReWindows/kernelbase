@@ -153,7 +153,7 @@
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"WinStationSendMessageA"}
 {"/procedure_size":25,"/rva":981152,"/size":25,"/vaddr":6443432096,"@id":"WmiDevInstToInstanceNameW"}
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"_NWLogonSetAdmin"}
-{"/rva":2251488,"/size":0,"/vaddr":6444702432,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_efswrt_l1_1_0_dll"}
+{"/rva":2251552,"/size":0,"/vaddr":6444702496,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_efswrt_l1_1_0_dll"}
 {"/rva":1584448,"/size":0,"/vaddr":6444035392,"@id":"__imp_LdrGetFileNameFromLoadAsDataTable"}
 {"/rva":2425112,"/size":0,"/vaddr":6444876056,"@id":"__imp_RemoteRegQueryMultipleValues2Wrapper"}
 {"/rva":1583976,"/size":0,"/vaddr":6444034920,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}

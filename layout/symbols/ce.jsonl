@@ -66,8 +66,8 @@
 {"/rva":1718784,"/size":0,"/vaddr":6444169728,"@id":"??_C@_0CH@GAKPFLDD@BaseCleanupAppcompatCacheSupport@"}
 {"/rva":1647224,"/size":0,"/vaddr":6444098168,"@id":"??_C@_0CH@KBJNIHAB@D3DKMTSubmitSignalSyncObjectsToH@"}
 {"/rva":1666248,"/size":0,"/vaddr":6444117192,"@id":"??_C@_0CJ@HDENECAI@XboxHardwareJpegDecoderIsFormatS@"}
-{"/rva":2170880,"/size":0,"/vaddr":6444621824,"@id":"??_C@_0CM@BDJGBLKD@WER?1CrashAPI?3?$CFu?3?5ERROR?5VirtualAl@"}
-{"/rva":2170584,"/size":0,"/vaddr":6444621528,"@id":"??_C@_0DF@NOCKBGCB@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpValid@"}
+{"/rva":2170768,"/size":0,"/vaddr":6444621712,"@id":"??_C@_0CM@BDJGBLKD@WER?1CrashAPI?3?$CFu?3?5ERROR?5VirtualAl@"}
+{"/rva":2170712,"/size":0,"/vaddr":6444621656,"@id":"??_C@_0DF@NOCKBGCB@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpValid@"}
 {"/rva":1793512,"/size":0,"/vaddr":6444244456,"@id":"??_C@_0DJ@CIKFFNAL@ext?9ms?9win?9rtcore?9ntuser?9control@"}
 {"/rva":1920992,"/size":0,"/vaddr":6444371936,"@id":"??_C@_0L@OPPOLOJK@IcfConnect?$AA@"}
 {"/rva":1783984,"/size":0,"/vaddr":6444234928,"@id":"??_C@_0M@MMJJGKPN@ntshrui?4dll?$AA@"}
@@ -255,6 +255,6 @@
 {"/rva":509584,"/size":0,"/vaddr":6442960528,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanSetProfileMetaData"}
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaHasRenewableExpiredDevkitCapabilityCertInFlash"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtCloseXvnMgr"}
-{"/rva":2354400,"/size":0,"/vaddr":6444805344,"@id":"gNlsProcessLocalCache"}
+{"/rva":2354432,"/size":0,"/vaddr":6444805376,"@id":"gNlsProcessLocalCache"}
 {"/rva":1780152,"/size":0,"/vaddr":6444231096,"@id":"iFirstWeekOfYear_buffer"}
-{"/rva":2253424,"/size":0,"/vaddr":6444704368,"@id":"ext-ms-win-security-capauthz-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":2253488,"/size":0,"/vaddr":6444704432,"@id":"ext-ms-win-security-capauthz-l1-1-1_NULL_THUNK_DATA_DLN"}

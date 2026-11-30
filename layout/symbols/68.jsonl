@@ -51,7 +51,7 @@
 {"/rva":1647264,"/size":0,"/vaddr":6444098208,"@id":"??_C@_0CI@OFGOKPJN@D3DKMTSubmitWaitForSyncObjectsTo@"}
 {"/rva":2006432,"/size":0,"/vaddr":6444457376,"@id":"??_C@_0CJ@EBBABOEE@HamQueryTaskCompletionsForTermin@"}
 {"/rva":1962928,"/size":0,"/vaddr":6444413872,"@id":"??_C@_0CK@HHOHPJFE@SetCrossSlideParametersInteracti@"}
-{"/rva":2172288,"/size":0,"/vaddr":6444623232,"@id":"??_C@_0EK@KNDBLBPI@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
+{"/rva":2172192,"/size":0,"/vaddr":6444623136,"@id":"??_C@_0EK@KNDBLBPI@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
 {"/rva":1955048,"/size":0,"/vaddr":6444405992,"@id":"??_C@_0L@MHHLCNNL@AlphaBlend?$AA@"}
 {"/rva":2130696,"/size":0,"/vaddr":6444581640,"@id":"??_C@_0M@ELMMIIDL@RegSaveKeyW?$AA@"}
 {"/rva":2080264,"/size":0,"/vaddr":6444531208,"@id":"??_C@_0M@HLKFNJEA@WsReadBytes?$AA@"}
@@ -221,4 +221,4 @@
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_os_end"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_release_memory"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"sqlite3_result_double"}
-{"/rva":2258672,"/size":0,"/vaddr":6444709616,"@id":"ext-ms-win-kernel32-quirks-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2258736,"/size":0,"/vaddr":6444709680,"@id":"ext-ms-win-kernel32-quirks-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -95,7 +95,7 @@
 {"/procedure_size":132,"/rva":142152,"/size":132,"/vaddr":6442593096,"@id":"ARI::GetPackagePath_Read"}
 {"/procedure_size":6,"/rva":474800,"/size":6,"/vaddr":6442925744,"@id":"AccessibleChildren"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"AddMonitorW"}
-{"/rva":2351516,"/size":0,"/vaddr":6444802460,"@id":"AllocatedHandlerListLength"}
+{"/rva":2351548,"/size":0,"/vaddr":6444802492,"@id":"AllocatedHandlerListLength"}
 {"/procedure_size":722,"/rva":258272,"/size":722,"/vaddr":6442709216,"@id":"AppXMiniRepository::TryOpenPackageKey"}
 {"/rva":460192,"/size":40,"/vaddr":6442911136,"@id":"AppXReleaseAppXContext"}
 {"/procedure_size":6,"/rva":474800,"/size":6,"/vaddr":6442925744,"@id":"AssocQueryKeyW"}
@@ -235,5 +235,5 @@
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"glGetFramebufferAttachmentParameteriv"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"glGetnUniformfvEXT"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"sqlite3_set_auxdata"}
-{"/rva":2351184,"/size":0,"/vaddr":6444802128,"@id":"staticIoStatusBlock"}
+{"/rva":2351232,"/size":0,"/vaddr":6444802176,"@id":"staticIoStatusBlock"}
 {"/rva":1580080,"/size":0,"/vaddr":6444031024,"@id":"usBeepName"}

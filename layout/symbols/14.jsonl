@@ -52,7 +52,7 @@
 {"/rva":1832680,"/size":0,"/vaddr":6444283624,"@id":"??_C@_0CH@IIOKJPPI@RemoveUpgradePackagesFromRegistr@"}
 {"/rva":1647432,"/size":0,"/vaddr":6444098376,"@id":"??_C@_0CH@MMKNILCG@D3DKMTGetProcessSchedulingPriori@"}
 {"/rva":1786808,"/size":0,"/vaddr":6444237752,"@id":"??_C@_0CK@HFLNNPGP@ext?9ms?9win?9wsclient?9devlicense?9l@"}
-{"/rva":1764840,"/size":0,"/vaddr":6444215784,"@id":"??_C@_0CN@HKINMKBL@onecore?2base?2appmodel?2package?2pa@"}
+{"/rva":1764848,"/size":0,"/vaddr":6444215792,"@id":"??_C@_0CN@HKINMKBL@onecore?2base?2appmodel?2package?2pa@"}
 {"/rva":1797136,"/size":0,"/vaddr":6444248080,"@id":"??_C@_0CN@OMKEAHFA@ext?9ms?9win?9ntuser?9rotationmanage@"}
 {"/rva":1794256,"/size":0,"/vaddr":6444245200,"@id":"??_C@_0DA@MBLEBDGG@ext?9ms?9win?9resources?9languageove@"}
 {"/rva":1659536,"/size":0,"/vaddr":6444110480,"@id":"??_C@_0DN@CLMNNBID@STORAGE_CreateStorageItemFromPat@"}
@@ -67,7 +67,7 @@
 {"/rva":1685808,"/size":0,"/vaddr":6444136752,"@id":"??_C@_0O@LIBIOOLC@CreateCluster?$AA@"}
 {"/rva":1733392,"/size":0,"/vaddr":6444184336,"@id":"??_C@_0P@PHEABAGN@SQLMoreResults?$AA@"}
 {"/rva":2152072,"/size":0,"/vaddr":6444603016,"@id":"??_C@_15MMNLFLIK@?$AG?3?$AGE?$AA?$AA@"}
-{"/rva":2168808,"/size":0,"/vaddr":6444619752,"@id":"??_C@_1DC@IHOIDOLB@?$AAA?$AAp?$AAp?$AAx?$AAD?$AAe?$AAp?$AAl?$AAo?$AAy?$AAm?$AAe?$AAn?$AAt?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":2168832,"/size":0,"/vaddr":6444619776,"@id":"??_C@_1DC@IHOIDOLB@?$AAA?$AAp?$AAp?$AAx?$AAD?$AAe?$AAp?$AAl?$AAo?$AAy?$AAm?$AAe?$AAn?$AAt?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":2161704,"/size":0,"/vaddr":6444612648,"@id":"??_C@_1DM@ODPKIOAC@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAN?$AAo?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":159364,"/size":0,"/vaddr":6442610308,"@id":"?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGH@Z"}
 {"/rva":456296,"/size":148,"/vaddr":6442907240,"@id":"?IsValidExtensionWorker@@YA_NPEBG@Z"}

@@ -88,13 +88,13 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"CoInternetCompareUrl"}
 {"/rva":31872,"/size":88,"/vaddr":6442482816,"@id":"ConsoleCopyStringToBuffer"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CryptDecryptAndVerifyMessageSignature"}
-{"/rva":2284152,"/size":0,"/vaddr":6444735096,"@id":"DecodeRemotePointer"}
+{"/rva":2284216,"/size":0,"/vaddr":6444735160,"@id":"DecodeRemotePointer"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"DeleteAllPackagesFromPackageArray"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"DmGetFileSize"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"DwEnumEntryDetails"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"EdpConsumerCredentialQuery"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"EnumThemeSizes"}
-{"/rva":2286322,"/size":0,"/vaddr":6444737266,"@id":"EventEnabled#1"}
+{"/rva":2286386,"/size":0,"/vaddr":6444737330,"@id":"EventEnabled#1"}
 {"/rva":977776,"/size":0,"/vaddr":6443428720,"@id":"FaxSetJobW"}
 {"/rva":977776,"/size":0,"/vaddr":6443428720,"@id":"FaxSetOutboundGroupW"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"FrameRect"}

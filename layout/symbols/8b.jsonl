@@ -224,4 +224,4 @@
 {"/rva":509936,"/size":32,"/vaddr":6442960880,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetImmersiveColorTypeFromName"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"glGetProgramiv"}
 {"/rva":2343504,"/size":0,"/vaddr":6444794448,"@id":"lookasidePackagesKey"}
-{"/rva":2252208,"/size":0,"/vaddr":6444703152,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2252272,"/size":0,"/vaddr":6444703216,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLN"}

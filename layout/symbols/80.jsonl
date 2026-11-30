@@ -88,7 +88,7 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"DsrBeginDeviceJoin"}
 {"/rva":473664,"/size":0,"/vaddr":6442924608,"@id":"EdpUtilIsAppEnlightened"}
 {"/rva":977776,"/size":0,"/vaddr":6443428720,"@id":"FaxSetConfigurationW"}
-{"/rva":2357396,"/size":0,"/vaddr":6444808340,"@id":"Feature_LongPathsEnabled_GlobalRegKey__private_propertyCache"}
+{"/rva":2357428,"/size":0,"/vaddr":6444808372,"@id":"Feature_LongPathsEnabled_GlobalRegKey__private_propertyCache"}
 {"/rva":106512,"/size":176,"/vaddr":6442557456,"@id":"FileTimeToSystemTime"}
 {"/rva":424192,"/size":416,"/vaddr":6442875136,"@id":"FindFirstVolumeW"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"FreeResource"}
@@ -106,10 +106,10 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"PSCoerceToCanonicalValue"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"ParseExtrasXmlForExtensionInfo"}
 {"/procedure_size":25,"/rva":981152,"/size":25,"/vaddr":6443432096,"@id":"PerfSetCounterSetInfo"}
-{"/rva":2169512,"/size":0,"/vaddr":6444620456,"@id":"PostNotification"}
+{"/rva":2169528,"/size":0,"/vaddr":6444620472,"@id":"PostNotification"}
 {"/rva":977776,"/size":0,"/vaddr":6443428720,"@id":"ProcessAlphaBitmapI"}
 {"/rva":478884,"/size":176,"/vaddr":6442929828,"@id":"PsspThunkWin32Nt_THREAD_ENTRY"}
-{"/procedure_size":16,"/rva":982352,"/size":16,"/vaddr":6443433296,"@id":"SHStringFromGUIDW"}
+{"/procedure_size":16,"/rva":982336,"/size":16,"/vaddr":6443433280,"@id":"SHStringFromGUIDW"}
 {"/procedure_size":3,"/rva":472736,"/size":3,"/vaddr":6442923680,"@id":"SampNetLogonNotificationRequired"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"SampRenameKrbtgtAccount"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"SampSplitSid"}

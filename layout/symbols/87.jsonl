@@ -77,7 +77,7 @@
 {"/rva":1600072,"/size":0,"/vaddr":6444051016,"@id":"??_C@_1BA@EELBMBKA@?$AAM?$AAU?$AAI?$AA_?$AAD?$AAl?$AAt?$AA?$AA@"}
 {"/rva":2149336,"/size":0,"/vaddr":6444600280,"@id":"??_C@_1BG@BCHDPHMF@?$AAs?$AAY?$AAe?$AAa?$AAr?$AAM?$AAo?$AAn?$AAt?$AAh?$AA?$AA@"}
 {"/rva":181920,"/size":0,"/vaddr":6442632864,"@id":"?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SAJPEBGKPEAPEAGPEAIPEAK12@Z"}
-{"/rva":2356808,"/size":0,"/vaddr":6444807752,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2356840,"/size":0,"/vaddr":6444807784,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":491,"/rva":153600,"/size":491,"/vaddr":6442604544,"@id":"ARI::Internal::GetStatusForUser"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"AbortSystemShutdownW"}
 {"/rva":14632,"/size":384,"/vaddr":6442465576,"@id":"AddTimeZoneRules"}
@@ -91,7 +91,7 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"ClipGetAssociatedResults"}
 {"/procedure_size":12,"/rva":440272,"/size":12,"/vaddr":6442891216,"@id":"CloseDirectIoNic"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"CoInternetExtensionAllowed"}
-{"/rva":2351616,"/size":0,"/vaddr":6444802560,"@id":"ConsoleStateLock"}
+{"/rva":2351648,"/size":0,"/vaddr":6444802592,"@id":"ConsoleStateLock"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"CreateStreamOnHGlobal"}
 {"/procedure_size":6,"/rva":472912,"/size":6,"/vaddr":6442923856,"@id":"DevCreateObjectQueryFromIdsEx"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"DisableLocalUnistore"}
@@ -151,7 +151,7 @@
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"VariantTimeToDosDateTime"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WFDForceDisconnectInt"}
 {"/rva":985184,"/size":0,"/vaddr":6443436128,"@id":"WTSFreeMemoryExA"}
-{"/rva":2317610,"/size":0,"/vaddr":6444768554,"@id":"WaitForThreadpoolIoCallbacks"}
+{"/rva":2317674,"/size":0,"/vaddr":6444768618,"@id":"WaitForThreadpoolIoCallbacks"}
 {"/rva":472912,"/size":0,"/vaddr":6442923856,"@id":"WerpWalkGatherBlocks"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"WinStationOpenServerA"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WlanDisconnect"}

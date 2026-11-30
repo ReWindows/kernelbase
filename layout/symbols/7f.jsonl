@@ -67,7 +67,7 @@
 {"/rva":1789584,"/size":0,"/vaddr":6444240528,"@id":"??_C@_0CJ@HGNKGIGE@ext?9ms?9win?9shell?9embeddedmode?9l1@"}
 {"/rva":2008352,"/size":0,"/vaddr":6444459296,"@id":"??_C@_0CK@MAPJEKBM@HTTP2SocketTransportChannel__Sen@"}
 {"/rva":1834880,"/size":0,"/vaddr":6444285824,"@id":"??_C@_0CO@JCLMEGFL@SetPackageStatusBlockingForUserI@"}
-{"/rva":2174128,"/size":0,"/vaddr":6444625072,"@id":"??_C@_0EG@BHOBEKDL@WER?1CrashAPI?3?$CFu?3?5TRACE?5Faulting?5@"}
+{"/rva":2173968,"/size":0,"/vaddr":6444624912,"@id":"??_C@_0EG@BHOBEKDL@WER?1CrashAPI?3?$CFu?3?5TRACE?5Faulting?5@"}
 {"/rva":1780416,"/size":0,"/vaddr":6444231360,"@id":"??_C@_0L@MCHCCOBC@wsdapi?4dll?$AA@"}
 {"/rva":2100984,"/size":0,"/vaddr":6444551928,"@id":"??_C@_0M@PGMBJKIK@ScheduleJob?$AA@"}
 {"/rva":2068192,"/size":0,"/vaddr":6444519136,"@id":"??_C@_0O@BDMFIIIO@RefreshPolicy?$AA@"}
@@ -92,7 +92,7 @@
 {"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"DCompositionCreateTargetForHandle"}
 {"/procedure_size":4,"/rva":473072,"/size":4,"/vaddr":6442924016,"@id":"DocumentPropertiesWrap"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"DsrBeginWorkplaceJoinRenew"}
-{"/rva":2285282,"/size":0,"/vaddr":6444736226,"@id":"EncodeRemotePointer"}
+{"/rva":2285346,"/size":0,"/vaddr":6444736290,"@id":"EncodeRemotePointer"}
 {"/rva":977776,"/size":0,"/vaddr":6443428720,"@id":"FaxSetGlobalRoutingInfoW"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"FreeInstalledPackageInfo"}
 {"/procedure_size":15,"/rva":978864,"/size":15,"/vaddr":6443429808,"@id":"GdipCreateHICONFromBitmap"}
@@ -147,7 +147,7 @@
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"TpmCertGetMaximumSupportedProtocolVersion"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"TpmGetRandomAuthValue"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"TransportAddrFromMtxAddr"}
-{"/procedure_size":21,"/rva":982528,"/size":21,"/vaddr":6443433472,"@id":"UrlEscapeW"}
+{"/procedure_size":21,"/rva":982512,"/size":21,"/vaddr":6443433456,"@id":"UrlEscapeW"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"W32TimeDcPromo"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WFDDeclineGroupRequestInt"}
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"WinStationQueryEnforcementCore"}

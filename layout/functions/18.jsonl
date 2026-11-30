@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":983920,"/size":9,"@id":"GetCustomAccentTopRatio"}
 {"/cfg_edges":[],"/instructions":[],"/rva":983936,"/size":32,"@id":"GetCustomColorSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485712,"/size":40,"@id":"PerfStopProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981920,"/size":21,"@id":"Shell_GetImageLists"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981904,"/size":21,"@id":"Shell_GetImageLists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704928,"/size":96,"@id":"UrlHashA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506799,"/size":12,"@id":"__imp_load_ActivateActCtxWorker"}

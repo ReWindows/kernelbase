@@ -97,10 +97,10 @@
 {"/rva":2011304,"/size":0,"/vaddr":6444462248,"@id":"??_C@_0P@FCMGKDAC@NdrClientCall3?$AA@"}
 {"/rva":2116416,"/size":0,"/vaddr":6444567360,"@id":"??_C@_0P@JGLLEIBF@WlanOpenHandle?$AA@"}
 {"/rva":1664296,"/size":0,"/vaddr":6444115240,"@id":"??_C@_0P@PICDJADB@GetGatherAdmin?$AA@"}
-{"/rva":1764472,"/size":0,"/vaddr":6444215416,"@id":"??_C@_1CC@CGAFIBB@?$AAP?$AAr?$AAo?$AAf?$AAi?$AAl?$AAe?$AAI?$AAm?$AAa?$AAg?$AAe?$AAP?$AAa?$AAt?$AAh?$AA?$AA@"}
+{"/rva":1764600,"/size":0,"/vaddr":6444215544,"@id":"??_C@_1CC@CGAFIBB@?$AAP?$AAr?$AAo?$AAf?$AAi?$AAl?$AAe?$AAI?$AAm?$AAa?$AAg?$AAe?$AAP?$AAa?$AAt?$AAh?$AA?$AA@"}
 {"/rva":147800,"/size":52,"/vaddr":6442598744,"@id":"?Alloc@GlobalHeap@Common@@SAJ_KPEAPEAX@Z"}
 {"/rva":148064,"/size":0,"/vaddr":6442599008,"@id":"?Initialize@Globals@ARI@@SAJPEBU_HEADER@DependencyMiniRepository@2@_KPEBG@Z"}
-{"/rva":2357760,"/size":0,"/vaddr":6444808704,"@id":"?bcryptModule@BcryptLibrary@Common@@0REAXEA"}
+{"/rva":2357792,"/size":0,"/vaddr":6444808736,"@id":"?bcryptModule@BcryptLibrary@Common@@0REAXEA"}
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"AuditComputeEffectivePolicyBySid"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"BufferedPaintSetAlpha"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"Cab_ExtractOneToBuffer"}
@@ -154,7 +154,7 @@
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WlanPrivateDeleteProfile"}
 {"/rva":773748,"/size":156,"/vaddr":6443224692,"@id":"WriteConsoleInputInternal"}
 {"/procedure_size":6,"/rva":475136,"/size":6,"/vaddr":6442926080,"@id":"WsReadMessageStart"}
-{"/rva":2251072,"/size":0,"/vaddr":6444702016,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_file_l1_1_0_dll"}
+{"/rva":2251136,"/size":0,"/vaddr":6444702080,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_file_l1_1_0_dll"}
 {"/rva":1581864,"/size":0,"/vaddr":6444032808,"@id":"__imp_EtwEventUnregister"}
 {"/rva":1581832,"/size":0,"/vaddr":6444032776,"@id":"__imp_NtDeletePrivateNamespace"}
 {"/rva":1582656,"/size":0,"/vaddr":6444033600,"@id":"__imp_NtSetInformationProcess"}
@@ -191,7 +191,7 @@
 {"/rva":1035760,"/size":0,"/vaddr":6443486704,"@id":"c_Pmap_api_ms_win_core_winrt_propertysetprivate_l1_1_0"}
 {"/rva":1128224,"/size":0,"/vaddr":6443579168,"@id":"c_Pmap_ext_ms_win_core_resourcepolicy_l1_1_2"}
 {"/rva":1192304,"/size":0,"/vaddr":6443643248,"@id":"c_Pmap_ext_ms_win_kernel32_windowserrorreporting_l1_1_1"}
-{"/rva":1237136,"/size":0,"/vaddr":6443688080,"@id":"c_Pmap_ext_ms_win_ntuser_windowstation_l1_1_0"}
+{"/rva":1236944,"/size":0,"/vaddr":6443687888,"@id":"c_Pmap_ext_ms_win_ntuser_windowstation_l1_1_0"}
 {"/rva":1237152,"/size":0,"/vaddr":6443688096,"@id":"c_Pmap_ext_ms_win_ntuser_windowstation_l1_1_1"}
 {"/rva":1244752,"/size":0,"/vaddr":6443695696,"@id":"c_Pmap_ext_ms_win_ras_tapi32_l1_1_1"}
 {"/rva":509312,"/size":0,"/vaddr":6442960256,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_ProvisionMarketplaceApplicationEx"}
@@ -244,6 +244,6 @@
 {"/rva":509584,"/size":0,"/vaddr":6442960528,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanCloseHandle"}
 {"/rva":509584,"/size":0,"/vaddr":6442960528,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanAuthChallenge"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetListPickerSelection"}
-{"/rva":2357504,"/size":0,"/vaddr":6444808448,"@id":"gClassesEnumTable"}
+{"/rva":2357536,"/size":0,"/vaddr":6444808480,"@id":"gClassesEnumTable"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_create_function16"}
 {"/rva":2424856,"/size":0,"/vaddr":6444875800,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLA"}

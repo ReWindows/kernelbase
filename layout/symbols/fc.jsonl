@@ -112,7 +112,7 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"DrtCreateDnsBootstrapResolver"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"EnumServicesStatusExA"}
 {"/procedure_size":13,"/rva":982944,"/size":13,"/vaddr":6443433888,"@id":"EnumWindowServices"}
-{"/rva":2286452,"/size":0,"/vaddr":6444737396,"@id":"EventSetInformation#1"}
+{"/rva":2286516,"/size":0,"/vaddr":6444737460,"@id":"EventSetInformation#1"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"ExtCreatePen"}
 {"/rva":987776,"/size":0,"/vaddr":6443438720,"@id":"FileSystemRegKeyName"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"FwGetProfileTypeFromProfileIndex"}
@@ -129,7 +129,7 @@
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"IsBatteryBad"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"LeaveCriticalPolicySectionInternal"}
 {"/rva":200640,"/size":1200,"/vaddr":6442651584,"@id":"LocalBaseRegQueryValue"}
-{"/rva":2351424,"/size":0,"/vaddr":6444802368,"@id":"LocalIoStatusBlock"}
+{"/rva":2351456,"/size":0,"/vaddr":6444802400,"@id":"LocalIoStatusBlock"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"LsaIQueryPackageAttrInLogonSession"}
 {"/procedure_size":6,"/rva":474064,"/size":6,"/vaddr":6442925008,"@id":"MesDecodeBufferHandleCreate"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"NetJoinDomain"}
@@ -159,7 +159,7 @@
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"WinStationQueryLicense"}
 {"/rva":884760,"/size":0,"/vaddr":6443335704,"@id":"_TlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv"}
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"_WinStationNotifyLogon"}
-{"/rva":2251584,"/size":0,"/vaddr":6444702528,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_errorhandling_l1_1_0_dll"}
+{"/rva":2251648,"/size":0,"/vaddr":6444702592,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_errorhandling_l1_1_0_dll"}
 {"/rva":1586080,"/size":0,"/vaddr":6444037024,"@id":"__imp_RtlValidateHeap"}
 {"/rva":1585384,"/size":0,"/vaddr":6444036328,"@id":"__imp_TpCaptureCaller"}
 {"/rva":1583552,"/size":0,"/vaddr":6444034496,"@id":"__imp_TpStartAsyncIoOperation"}

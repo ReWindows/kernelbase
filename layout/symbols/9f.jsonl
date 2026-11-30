@@ -115,7 +115,7 @@
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"GetRelevantLocales"}
 {"/rva":133760,"/size":688,"/vaddr":6442584704,"@id":"GetStringTableEntry"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"GetThemeDocumentationProperty"}
-{"/rva":2296603,"/size":0,"/vaddr":6444747547,"@id":"GetTraceEnableFlags#1"}
+{"/rva":2296667,"/size":0,"/vaddr":6444747611,"@id":"GetTraceEnableFlags#1"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"HNetCfgGetPrivateIndex"}
 {"/rva":473664,"/size":0,"/vaddr":6442924608,"@id":"HamConnectForDebugging"}
 {"/rva":473664,"/size":0,"/vaddr":6442924608,"@id":"HamDisconnectForSessionState"}
@@ -145,7 +145,7 @@
 {"/procedure_size":22,"/rva":978016,"/size":22,"/vaddr":6443428960,"@id":"ReleaseLayeredRef"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"RetrieveUrlCacheEntryFileA"}
 {"/rva":472912,"/size":0,"/vaddr":6442923856,"@id":"RtwqSetDeadline2"}
-{"/rva":981984,"/size":0,"/vaddr":6443432928,"@id":"SHGlobalCounterIncrement"}
+{"/rva":981968,"/size":0,"/vaddr":6443432912,"@id":"SHGlobalCounterIncrement"}
 {"/rva":440272,"/size":0,"/vaddr":6442891216,"@id":"SHGlobalCounterSetValue"}
 {"/rva":341088,"/size":176,"/vaddr":6442792032,"@id":"SetHandleInformation"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"SettingSync_IsAllowedByGroupPolicy"}

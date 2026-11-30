@@ -57,9 +57,9 @@
 {"/rva":1763868,"/size":0,"/vaddr":6444214812,"@id":"??_C@_13NOLLCAOD@?$AA?$AA?$AA?$AA@"}
 {"/rva":2150872,"/size":0,"/vaddr":6444601816,"@id":"??_C@_15FJNMJNMF@?$AAf?$AAm?$AA?$AA@"}
 {"/rva":2151448,"/size":0,"/vaddr":6444602392,"@id":"??_C@_15MFIMPOMK@?$AF?P?$AF?$LM?$AA?$AA@"}
-{"/rva":2178768,"/size":0,"/vaddr":6444629712,"@id":"??_C@_1BI@PJOGKDFE@?$AA?2?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAS?$AAh?$AAo?$AAw?$AA?$AA@"}
+{"/rva":2178832,"/size":0,"/vaddr":6444629776,"@id":"??_C@_1BI@PJOGKDFE@?$AA?2?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAS?$AAh?$AAo?$AAw?$AA?$AA@"}
 {"/rva":1773992,"/size":0,"/vaddr":6444224936,"@id":"??_C@_1BO@MHOCFOI@?$AAW?$AAi?$AAn?$AA3?$AA2?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AA?$AA@"}
-{"/rva":2170408,"/size":0,"/vaddr":6444621352,"@id":"??_C@_1CG@MAMEDOLE@?$AAL?$AAa?$AAu?$AAn?$AAc?$AAh?$AAN?$AAo?$AAn?$AAP?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?$AA@"}
+{"/rva":2170344,"/size":0,"/vaddr":6444621288,"@id":"??_C@_1CG@MAMEDOLE@?$AAL?$AAa?$AAu?$AAn?$AAc?$AAh?$AAN?$AAo?$AAn?$AAP?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?$AA@"}
 {"/rva":2128064,"/size":0,"/vaddr":6444579008,"@id":"??_C@_1CO@CGCFHCLJ@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR?$AAK?$AA_?$AAF?$AAQ?$AAD?$AAN?$AA_?$AA?$AA@"}
 {"/rva":1608056,"/size":0,"/vaddr":6444059000,"@id":"??_C@_1DA@MLHAKDIL@?$AAR?$AAe?$AAs?$AAe?$AAr?$AAv?$AAe?$AAd?$AA?4?$AAP?$AAl?$AAa?$AAt?$AAf?$AAo?$AAr?$AAm?$AAS?$AAi?$AAg?$AAn?$AAe?$AAd?$AA?$AA@"}
 {"/rva":1775712,"/size":0,"/vaddr":6444226656,"@id":"??_C@_1FI@BKJKNCHN@?$AAS?$AAw?$AAi?$AAt?$AAc?$AAh?$AAe?$AAd?$AAC?$AAl?$AAo?$AAs?$AAe?$AAH?$AAa?$AAn?$AAd?$AAl?$AAe?$AAR?$AAa?$AAi?$AAs?$AAe?$AAU?$AAM?$AAE?$AAx?$AAc?$AAe?$AAp?$AAt@"}
@@ -82,7 +82,7 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"FwCopyAuthSetToLowerVersion"}
 {"/rva":472912,"/size":0,"/vaddr":6442923856,"@id":"GetInstalledEULAPath"}
 {"/rva":68448,"/size":128,"/vaddr":6442519392,"@id":"GetLocHashNode"}
-{"/rva":2296702,"/size":0,"/vaddr":6444747646,"@id":"GetTraceLoggerHandle#1"}
+{"/rva":2296766,"/size":0,"/vaddr":6444747710,"@id":"GetTraceLoggerHandle#1"}
 {"/rva":456928,"/size":16,"/vaddr":6442907872,"@id":"GetUnicodeStringToEightBitStringRoutine"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"HTTP2ProcessComplexTSend"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"ILRemoveLastID"}

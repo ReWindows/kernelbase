@@ -141,7 +141,7 @@
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"WinStationConnectW"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WlanStoreRadioStateOnEnteringAirPlaneMode"}
 {"/procedure_size":6,"/rva":475136,"/size":6,"/vaddr":6442926080,"@id":"WsRemoveMappedHeader"}
-{"/rva":2251296,"/size":0,"/vaddr":6444702240,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}
+{"/rva":2251360,"/size":0,"/vaddr":6444702304,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}
 {"/rva":2425344,"/size":0,"/vaddr":6444876288,"@id":"__imp_GetAppliedGPOListInternalWWorker"}
 {"/rva":1584632,"/size":0,"/vaddr":6444035576,"@id":"__imp_NtAllocateUserPhysicalPages"}
 {"/rva":2425384,"/size":0,"/vaddr":6444876328,"@id":"__imp_RegisterGPNotificationInternalWorker"}

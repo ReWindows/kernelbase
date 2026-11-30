@@ -113,7 +113,7 @@
 {"/procedure_size":6,"/rva":474800,"/size":6,"/vaddr":6442925744,"@id":"ClearDestinationList"}
 {"/rva":402864,"/size":16,"/vaddr":6442853808,"@id":"ConvertThreadToFiber"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CreateGroupEx"}
-{"/rva":2284109,"/size":0,"/vaddr":6444735053,"@id":"DecodePointer"}
+{"/rva":2284173,"/size":0,"/vaddr":6444735117,"@id":"DecodePointer"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"DevObjSetDeviceRegistryProperty"}
 {"/rva":473824,"/size":0,"/vaddr":6442924768,"@id":"DnsConnectionGetProxyInfo"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"EnterprisePolicyManagerStore_SetProviderContextSidAreaPolicyValue"}
@@ -266,5 +266,5 @@
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtIntAssertConfig"}
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_winlogon_mincreds_l1_1_0_MinCredGetLogonCredentials"}
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaIsSecurityProcessorPresent"}
-{"/rva":2356880,"/size":0,"/vaddr":6444807824,"@id":"hWinnlsResModule"}
+{"/rva":2356912,"/size":0,"/vaddr":6444807856,"@id":"hWinnlsResModule"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_realloc64"}

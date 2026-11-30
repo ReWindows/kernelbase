@@ -75,7 +75,7 @@
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"?GetSupportedBrowseTypes@@YA?AW4BrowseTypes@@XZ"}
 {"/rva":473824,"/size":0,"/vaddr":6442924768,"@id":"?KccExecuteTask@@YAKKPEAT__MIDL_drsuapi_0029@@@Z"}
 {"/rva":865628,"/size":1104,"/vaddr":6443316572,"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"}
-{"/rva":2356728,"/size":0,"/vaddr":6444807672,"@id":"?s_pfnRtlAreLongPathsEnabled@?1??RtlAreLongPathsEnabled@@9@4P6AEXZEA"}
+{"/rva":2356760,"/size":0,"/vaddr":6444807704,"@id":"?s_pfnRtlAreLongPathsEnabled@?1??RtlAreLongPathsEnabled@@9@4P6AEXZEA"}
 {"/procedure_size":6,"/rva":474800,"/size":6,"/vaddr":6442925744,"@id":"AppXIUriToFileIUri"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"AuthziInitializeAuditParams"}
 {"/rva":969260,"/size":288,"/vaddr":6443420204,"@id":"BaseValidateFQDnsName"}
@@ -137,9 +137,9 @@
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"WinStationShutdownSystem"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"WlanAllocateMemory"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WlanGetInterfaceCapability"}
-{"/rva":2351404,"/size":0,"/vaddr":6444802348,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkxdUwooUoryUlyquivUznwGEUkxdkOlyq@pcwum_lib"}
-{"/rva":2251520,"/size":0,"/vaddr":6444702464,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
-{"/rva":2251840,"/size":0,"/vaddr":6444702784,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_0_dll"}
+{"/rva":2351444,"/size":0,"/vaddr":6444802388,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkxdUwooUoryUlyquivUznwGEUkxdkOlyq@pcwum_lib"}
+{"/rva":2251584,"/size":0,"/vaddr":6444702528,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/rva":2251904,"/size":0,"/vaddr":6444702848,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_0_dll"}
 {"/rva":1580936,"/size":0,"/vaddr":6444031880,"@id":"__imp_EventSetInformation"}
 {"/rva":1583056,"/size":0,"/vaddr":6444034000,"@id":"__imp_PssNtCaptureSnapshot"}
 {"/rva":1583064,"/size":0,"/vaddr":6444034008,"@id":"__imp_PssNtValidateDescriptor"}

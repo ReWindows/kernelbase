@@ -31,7 +31,7 @@
 {"/rva":1963816,"/size":0,"/vaddr":6444414760,"@id":"??_C@_0BF@NPFHBJDK@IdnToNameprepUnicode?$AA@"}
 {"/rva":1705384,"/size":0,"/vaddr":6444156328,"@id":"??_C@_0BG@CLPNEMDC@NtGdiDdEndMoCompFrame?$AA@"}
 {"/rva":1916112,"/size":0,"/vaddr":6444367056,"@id":"??_C@_0BG@DAFJMNOJ@GdipGetPropertyIdList?$AA@"}
-{"/rva":1674600,"/size":0,"/vaddr":6444125544,"@id":"??_C@_0BG@JLBHPDDO@StartInstallOperation?$AA@"}
+{"/rva":1674720,"/size":0,"/vaddr":6444125664,"@id":"??_C@_0BG@JLBHPDDO@StartInstallOperation?$AA@"}
 {"/rva":1865952,"/size":0,"/vaddr":6444316896,"@id":"??_C@_0BG@JNAOOHAM@SymRegisterCallback64?$AA@"}
 {"/rva":1674992,"/size":0,"/vaddr":6444125936,"@id":"??_C@_0BG@MFNGMEEI@UserContextExtCleanup?$AA@"}
 {"/rva":1860328,"/size":0,"/vaddr":6444311272,"@id":"??_C@_0BG@OOHBMDEE@NgcRemoveBioProtector?$AA@"}
@@ -65,7 +65,7 @@
 {"/rva":2085824,"/size":0,"/vaddr":6444536768,"@id":"??_C@_0CK@OENAEPEG@WFDSConMgrNewDiscoveredEntryOver@"}
 {"/rva":2022320,"/size":0,"/vaddr":6444473264,"@id":"??_C@_0DA@BPPMIGAF@SampAddSameDomainMemberToGlobalO@"}
 {"/rva":1834520,"/size":0,"/vaddr":6444285464,"@id":"??_C@_0DD@BNKBDJGI@GetApplicablePackagesForUserWith@"}
-{"/rva":2173104,"/size":0,"/vaddr":6444624048,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
+{"/rva":2173056,"/size":0,"/vaddr":6444624000,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
 {"/rva":2014408,"/size":0,"/vaddr":6444465352,"@id":"??_C@_0L@PMENMJEC@NetUserAdd?$AA@"}
 {"/rva":1782976,"/size":0,"/vaddr":6444233920,"@id":"??_C@_0M@HAGFGAFG@rtworkq?4dll?$AA@"}
 {"/rva":1877680,"/size":0,"/vaddr":6444328624,"@id":"??_C@_0M@HIDIKAPH@NgcGetKeyId?$AA@"}
@@ -128,7 +128,7 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"MBToUnicode"}
 {"/rva":451504,"/size":136,"/vaddr":6442902448,"@id":"MapChineseJapanese"}
 {"/procedure_size":15,"/rva":474096,"/size":15,"/vaddr":6442925040,"@id":"MesIncrementalHandleReset"}
-{"/rva":2140712,"/size":0,"/vaddr":6444591656,"@id":"Microsoft_Windows_Diagnosis_PCWLevels"}
+{"/rva":2140664,"/size":0,"/vaddr":6444591608,"@id":"Microsoft_Windows_Diagnosis_PCWLevels"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"MprConfigFreeRoutingDomainConfigEx"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"NciGetConnectionName"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"PathIsValidCharW"}
@@ -140,7 +140,7 @@
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"RasSrvHangupConnection"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"ReadEventLogW"}
 {"/rva":194720,"/size":784,"/vaddr":6442645664,"@id":"RegQueryInfoKeyW#1"}
-{"/procedure_size":14,"/rva":981792,"/size":14,"/vaddr":6443432736,"@id":"SHGetFolderPathA"}
+{"/procedure_size":14,"/rva":981776,"/size":14,"/vaddr":6443432720,"@id":"SHGetFolderPathA"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"SKAllocValueW"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"SLGetAuthenticationResult"}
 {"/procedure_size":6,"/rva":474800,"/size":6,"/vaddr":6442925744,"@id":"SetFileHandleAppContainer"}

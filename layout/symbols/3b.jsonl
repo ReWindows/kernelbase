@@ -102,7 +102,7 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"HNetCfgStartSharing"}
 {"/rva":416112,"/size":32,"/vaddr":6442867056,"@id":"HeapValidate"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"InSendMessageEx"}
-{"/rva":2298673,"/size":0,"/vaddr":6444749617,"@id":"InterlockedPushEntrySList"}
+{"/rva":2298737,"/size":0,"/vaddr":6444749681,"@id":"InterlockedPushEntrySList"}
 {"/rva":505124,"/size":0,"/vaddr":6442956068,"@id":"IsBaseDumpAppcompatCacheWorkerPresent"}
 {"/rva":80544,"/size":112,"/vaddr":6442531488,"@id":"IsGuidNull"}
 {"/rva":898608,"/size":80,"/vaddr":6443349552,"@id":"IsSideloadingEnabled"}
@@ -231,6 +231,6 @@
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_shell_shell32_l1_2_0_ShellExecuteExW"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHCreateItemFromParsingName"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerpSetIntegratorReportId"}
-{"/rva":2357332,"/size":0,"/vaddr":6444808276,"@id":"gSystemLocale"}
+{"/rva":2357364,"/size":0,"/vaddr":6444808308,"@id":"gSystemLocale"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"glDeleteTextures"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_compileoption_used"}

@@ -96,7 +96,7 @@
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"Cab_ExtractSelected"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"CertFreeCertificateChain"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"CloseCompressor"}
-{"/rva":2282007,"/size":0,"/vaddr":6444732951,"@id":"CloseThreadpoolCleanupGroupMembers"}
+{"/rva":2282071,"/size":0,"/vaddr":6444733015,"@id":"CloseThreadpoolCleanupGroupMembers"}
 {"/procedure_size":22,"/rva":978016,"/size":22,"/vaddr":6443428960,"@id":"CreateGadget"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CryptEnumProviderTypesW"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"DecodeBase64W"}

@@ -2,7 +2,7 @@
 {"/rva":1966536,"/size":0,"/vaddr":6444417480,"@id":"??_C@_0BA@CFBGCDML@GetDnsRootAlias?$AA@"}
 {"/rva":1858200,"/size":0,"/vaddr":6444309144,"@id":"??_C@_0BA@HDELGBPB@CertFindRDNAttr?$AA@"}
 {"/rva":1635872,"/size":0,"/vaddr":6444086816,"@id":"??_C@_0BA@KMIMGOAP@PathIsFileSpecA?$AA@"}
-{"/rva":1724208,"/size":0,"/vaddr":6444175152,"@id":"??_C@_0BA@NILGPDK@MsaUI_RunWizard?$AA@"}
+{"/rva":1724280,"/size":0,"/vaddr":6444175224,"@id":"??_C@_0BA@NILGPDK@MsaUI_RunWizard?$AA@"}
 {"/rva":1968520,"/size":0,"/vaddr":6444419464,"@id":"??_C@_0BA@OLNBODPK@CrackSingleName?$AA@"}
 {"/rva":2086584,"/size":0,"/vaddr":6444537528,"@id":"??_C@_0BA@PKELCKOH@WIMUnmountImage?$AA@"}
 {"/rva":1876144,"/size":0,"/vaddr":6444327088,"@id":"??_C@_0BB@IHIILCPK@DriverStoreEnumW?$AA@"}
@@ -65,7 +65,7 @@
 {"/rva":2152024,"/size":0,"/vaddr":6444602968,"@id":"??_C@_15IONHJHLI@?$AG7?$AG?9?$AA?$AA@"}
 {"/rva":1778432,"/size":0,"/vaddr":6444229376,"@id":"??_C@_19KOJLFGCH@?$AAc?$AAo?$AAm?$AA8?$AA?$AA@"}
 {"/rva":2128584,"/size":0,"/vaddr":6444579528,"@id":"??_C@_19OMOAPHA@?$AA?4?$AAp?$AAp?$AAt?$AA?$AA@"}
-{"/rva":2177976,"/size":0,"/vaddr":6444628920,"@id":"??_C@_1BC@JNJCKBJF@?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AA?$AA@"}
+{"/rva":2178064,"/size":0,"/vaddr":6444629008,"@id":"??_C@_1BC@JNJCKBJF@?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AA?$AA@"}
 {"/rva":1613120,"/size":0,"/vaddr":6444064064,"@id":"??_C@_1FC@EIGDPCGG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAf?$AAe?$AAc?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?9?$AAe?$AAn?$AAc?$AAr?$AAy?$AAp?$AAt?$AAe?$AAd?$AAf?$AAi?$AAl@"}
 {"/rva":455868,"/size":0,"/vaddr":6442906812,"@id":"?BreakLogon@@YAXPEAGPEAU_LOGON@@@Z"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"?CDPCreateLegacyHostInternal@@YAJPEAPEAX0PEAPEAPEAX@Z"}
@@ -211,7 +211,7 @@
 {"/rva":509584,"/size":0,"/vaddr":6442960528,"@id":"ext_ms_win_profile_userenv_l1_1_0_ProcessGroupPolicyCompletedWorker"}
 {"/rva":509344,"/size":0,"/vaddr":6442960288,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorGetGyrData"}
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_AssocIsDangerous"}
-{"/rva":2356856,"/size":0,"/vaddr":6444807800,"@id":"gpOneCustomHashNode"}
+{"/rva":2356888,"/size":0,"/vaddr":6444807832,"@id":"gpOneCustomHashNode"}
 {"/rva":1779648,"/size":0,"/vaddr":6444230592,"@id":"sPositiveSign_buffer"}
-{"/rva":2251944,"/size":0,"/vaddr":6444702888,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":2252384,"/size":0,"/vaddr":6444703328,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2252008,"/size":0,"/vaddr":6444702952,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2252448,"/size":0,"/vaddr":6444703392,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -50,7 +50,7 @@
 {"/rva":1867112,"/size":0,"/vaddr":6444318056,"@id":"??_C@_0CH@DNNNJINJ@DafCreateAssociationContextFromO@"}
 {"/rva":1929024,"/size":0,"/vaddr":6444379968,"@id":"??_C@_0CK@KJMMIBJI@CloseGetIPPhysicalInterfaceForDe@"}
 {"/rva":1808728,"/size":0,"/vaddr":6444259672,"@id":"??_C@_0CO@HOMONLKD@ext?9ms?9win?9audiocore?9policymanag@"}
-{"/rva":2172368,"/size":0,"/vaddr":6444623312,"@id":"??_C@_0DJ@BGPHJHOG@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
+{"/rva":2172504,"/size":0,"/vaddr":6444623448,"@id":"??_C@_0DJ@BGPHJHOG@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
 {"/rva":1723864,"/size":0,"/vaddr":6444174808,"@id":"??_C@_0DK@BHFONCMA@MsaDevice_IsRstrUnencryptedInSer@"}
 {"/rva":1733264,"/size":0,"/vaddr":6444184208,"@id":"??_C@_0L@BBFMBELK@SQLFreeEnv?$AA@"}
 {"/rva":1725528,"/size":0,"/vaddr":6444176472,"@id":"??_C@_0L@GCPMEMJM@MsiSetMode?$AA@"}
@@ -72,7 +72,7 @@
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"?ValidateWaveFormat@@YAHPEBUtWAVEFORMATEX@@@Z"}
 {"/rva":911400,"/size":288,"/vaddr":6443362344,"@id":"?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z"}
 {"/rva":2143116,"/size":0,"/vaddr":6444594060,"@id":"?_TlgEvent@?CF@???R<lambda_7db5fce07bf941abd8aba27638a58f01>@@QEBA@XZ@4U<unnamed-type-_TlgEvent>@?CF@???R1@QEBA@XZ@B"}
-{"/rva":2357048,"/size":0,"/vaddr":6444807992,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
+{"/rva":2357080,"/size":0,"/vaddr":6444808024,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"AccountsMgmtDiscoverExchangeServerConfig"}
 {"/rva":472912,"/size":0,"/vaddr":6442923856,"@id":"ApiInjectTouchEvent"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"AppCacheFreeIESpace"}

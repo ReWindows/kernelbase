@@ -43,7 +43,7 @@
 {"/rva":1962680,"/size":0,"/vaddr":6444413624,"@id":"??_C@_0BI@EIOICIKJ@NgcIsPinRecoveryEnabled?$AA@"}
 {"/rva":2045400,"/size":0,"/vaddr":6444496344,"@id":"??_C@_0BI@EJAIKGAP@lineNegotiateExtVersion?$AA@"}
 {"/rva":2133472,"/size":0,"/vaddr":6444584416,"@id":"??_C@_0BI@HBGIAPJI@ImpersonateLoggedOnUser?$AA@"}
-{"/rva":1724184,"/size":0,"/vaddr":6444175128,"@id":"??_C@_0BI@JDCOIMIN@MsaUI_LaunchWebAuthFlow?$AA@"}
+{"/rva":1724256,"/size":0,"/vaddr":6444175200,"@id":"??_C@_0BI@JDCOIMIN@MsaUI_LaunchWebAuthFlow?$AA@"}
 {"/rva":2124088,"/size":0,"/vaddr":6444575032,"@id":"??_C@_0BI@MHCODCDO@wscAntiSpywareGetStatus?$AA@"}
 {"/rva":2019784,"/size":0,"/vaddr":6444470728,"@id":"??_C@_0BJ@MNPEOOKA@SampGetExtendedAttribute?$AA@"}
 {"/rva":2009320,"/size":0,"/vaddr":6444460264,"@id":"??_C@_0BK@BANFPDPJ@RpcSmDestroyClientContext?$AA@"}
@@ -112,7 +112,7 @@
 {"/rva":473824,"/size":0,"/vaddr":6442924768,"@id":"?StartSigningFidoClientData@@YAJPEAXPEBG@Z"}
 {"/rva":876812,"/size":128,"/vaddr":6443327756,"@id":"?UpdateRegistryKeyAcls@AppXMiniRepository@@CAJPEAX00AEAVRegistryKey@Common@@@Z"}
 {"/rva":232124,"/size":0,"/vaddr":6442683068,"@id":"?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z"}
-{"/rva":2356712,"/size":0,"/vaddr":6444807656,"@id":"?g_pfnRtlDllShutdownInProgress@details@wil@@3P6AEXZEA"}
+{"/rva":2356744,"/size":0,"/vaddr":6444807688,"@id":"?g_pfnRtlDllShutdownInProgress@details@wil@@3P6AEXZEA"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"AppCacheGetInfo"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"AvRevertMmThreadCharacteristics"}
 {"/rva":12292,"/size":1964,"/vaddr":6442463236,"@id":"BasepConvertMitigationPolicyFlags"}
@@ -125,7 +125,7 @@
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"DeleteAnycastIpAddressEntry"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"EapHostPeerFreeErrorMemory"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"EnterprisePolicyManagerStore_PerformEvaluatorMerge"}
-{"/rva":2357400,"/size":0,"/vaddr":6444808344,"@id":"ExeNameLock"}
+{"/rva":2357432,"/size":0,"/vaddr":6444808376,"@id":"ExeNameLock"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"ExtCreateRegion"}
 {"/rva":977776,"/size":0,"/vaddr":6443428720,"@id":"FaxGetConfigurationA"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"FindNextUrlCacheEntryExW"}

@@ -85,7 +85,7 @@
 {"/rva":1606928,"/size":0,"/vaddr":6444057872,"@id":"??_C@_1DA@PABLJOGE@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAu?$AAb?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AA?$AA@"}
 {"/rva":169100,"/size":0,"/vaddr":6442620044,"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
 {"/rva":874892,"/size":160,"/vaddr":6443325836,"@id":"?GetOSMinVersion@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEA_K@Z"}
-{"/rva":2356944,"/size":0,"/vaddr":6444807888,"@id":"?ppg@Globals@ARI@@2PEAVProcessPackageGraphEntry@2@EA"}
+{"/rva":2356976,"/size":0,"/vaddr":6444807920,"@id":"?ppg@Globals@ARI@@2PEAVProcessPackageGraphEntry@2@EA"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"ADsFreeEnumerator"}
 {"/procedure_size":178,"/rva":137676,"/size":178,"/vaddr":6442588620,"@id":"AppIntegrityExtensions::GetWindowsAppsLocation"}
 {"/rva":971172,"/size":232,"/vaddr":6443422116,"@id":"BaseRegOpenClassKey"}
@@ -112,11 +112,11 @@
 {"/rva":755764,"/size":344,"/vaddr":6443206708,"@id":"GetNTFileName"}
 {"/rva":850224,"/size":160,"/vaddr":6443301168,"@id":"GetPackageId"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"GetUdpStatisticsEx"}
-{"/rva":2297584,"/size":0,"/vaddr":6444748528,"@id":"HeapFree"}
+{"/rva":2297648,"/size":0,"/vaddr":6444748592,"@id":"HeapFree"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"I_CryptNetSetUrlCacheFlushInfo"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"ImmGetCandidateWindow"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"ImmSetConversionStatus"}
-{"/rva":2298157,"/size":0,"/vaddr":6444749101,"@id":"InitializeCriticalSection"}
+{"/rva":2298221,"/size":0,"/vaddr":6444749165,"@id":"InitializeCriticalSection"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"InitiateSystemShutdownA"}
 {"/rva":504448,"/size":0,"/vaddr":6442955392,"@id":"IsBaseRegUnLoadKeyPresent"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"LsaOfflineSetSystemAccessAccount"}

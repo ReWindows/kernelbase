@@ -68,7 +68,7 @@
 {"/rva":2359424,"/size":0,"/vaddr":6444810368,"@id":"?cachedAppModelVersion@?1??GetCachedAppModelVersionPtr@ReservedForLocalUse@@YAPEC_KXZ@4_KC"}
 {"/rva":449632,"/size":208,"/vaddr":6442900576,"@id":"AppXGetOSMaxVersionTested"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"Bcp47GetNlsForm"}
-{"/procedure_size":15,"/rva":981616,"/size":15,"/vaddr":6443432560,"@id":"CDefFolderMenu_Create2"}
+{"/procedure_size":15,"/rva":981600,"/size":15,"/vaddr":6443432544,"@id":"CDefFolderMenu_Create2"}
 {"/procedure_size":6,"/rva":472672,"/size":6,"/vaddr":6442923616,"@id":"CM_Get_Device_Interface_PropertyW"}
 {"/procedure_size":6,"/rva":472672,"/size":6,"/vaddr":6442923616,"@id":"CM_Open_Class_Key_ExW"}
 {"/procedure_size":6,"/rva":472912,"/size":6,"/vaddr":6442923856,"@id":"CdfPluginUpdatePresenceState"}

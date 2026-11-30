@@ -93,7 +93,7 @@
 {"/rva":53984,"/size":0,"/vaddr":6442504928,"@id":"?DetectAndFeedScheme@URL@@QEAAHPEAVURL_STRING@@H@Z"}
 {"/rva":858468,"/size":132,"/vaddr":6443309412,"@id":"?EtwLogEvent@Internal@ARI@@YAXAEBU_EVENT_DESCRIPTOR@@KPEAU_EVENT_DATA_DESCRIPTOR@@@Z"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"?FlushUrlmonZonesCache@@YAXXZ"}
-{"/rva":2356740,"/size":0,"/vaddr":6444807684,"@id":"?g_dwUCFlags@@3KA"}
+{"/rva":2356772,"/size":0,"/vaddr":6444807716,"@id":"?g_dwUCFlags@@3KA"}
 {"/rva":2359360,"/size":0,"/vaddr":6444810304,"@id":"?g_wil_details_apiSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
 {"/rva":8400,"/size":160,"/vaddr":6442459344,"@id":"AppContainerLookupDisplayNameMrtReference"}
 {"/rva":1763448,"/size":0,"/vaddr":6444214392,"@id":"AppModelDynamicPropertiesInvalid"}
@@ -189,7 +189,7 @@
 {"/rva":509632,"/size":0,"/vaddr":6442960576,"@id":"api_ms_win_shell_shellfolders_l1_1_0_SHGetFolderLocation"}
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_IUnknown_OnFocusChangeIS"}
 {"/rva":1462400,"/size":0,"/vaddr":6443913344,"@id":"c_OmapEntries_prntvpt"}
-{"/rva":1137840,"/size":0,"/vaddr":6443588784,"@id":"c_PmapEntries_ext_ms_win_els_elscore_l1_1_0"}
+{"/rva":1137824,"/size":0,"/vaddr":6443588768,"@id":"c_PmapEntries_ext_ms_win_els_elscore_l1_1_0"}
 {"/rva":1206224,"/size":0,"/vaddr":6443657168,"@id":"c_PmapEntries_ext_ms_win_netprovision_netprovfw_l1_1_0"}
 {"/rva":1209552,"/size":0,"/vaddr":6443660496,"@id":"c_PmapEntries_ext_ms_win_ntuser_dc_access_ext_l1_1_0"}
 {"/rva":1215744,"/size":0,"/vaddr":6443666688,"@id":"c_PmapEntries_ext_ms_win_ntuser_menu_l1_1_0"}
@@ -247,8 +247,8 @@
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtSetChannelConfigProperty"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetXboxLiveTitleId"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtGetCloudSettingBlockCrossPlatform"}
-{"/rva":2358856,"/size":0,"/vaddr":6444809800,"@id":"hCustomLocaleKey"}
+{"/rva":2358888,"/size":0,"/vaddr":6444809832,"@id":"hCustomLocaleKey"}
 {"/procedure_size":6,"/rva":475360,"/size":6,"/vaddr":6442926304,"@id":"mciSendCommandW"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"mixerGetNumDevs"}
 {"/procedure_size":23,"/rva":983568,"/size":23,"/vaddr":6443434512,"@id":"recv"}
-{"/rva":2259712,"/size":0,"/vaddr":6444710656,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259776,"/size":0,"/vaddr":6444710720,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLB"}

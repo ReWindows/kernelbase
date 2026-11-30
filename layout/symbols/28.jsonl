@@ -188,7 +188,7 @@
 {"/rva":1255392,"/size":0,"/vaddr":6443706336,"@id":"c_PmapEntries_ext_ms_win_security_shutdownext_l1_1_0"}
 {"/rva":1033248,"/size":0,"/vaddr":6443484192,"@id":"c_Pmap_api_ms_win_core_shutdown_ansi_l1_1_0"}
 {"/rva":1080992,"/size":0,"/vaddr":6443531936,"@id":"c_Pmap_api_ms_win_security_lsalookup_l1_1_2"}
-{"/rva":1082800,"/size":0,"/vaddr":6443533744,"@id":"c_Pmap_api_ms_win_service_management_l2_1_0"}
+{"/rva":1082672,"/size":0,"/vaddr":6443533616,"@id":"c_Pmap_api_ms_win_service_management_l2_1_0"}
 {"/rva":1331896,"/size":0,"/vaddr":6443782840,"@id":"c_Pmap_devrtl"}
 {"/rva":1096144,"/size":0,"/vaddr":6443547088,"@id":"c_Pmap_ext_ms_onecore_appmodel_emclient_l1_1_0"}
 {"/rva":1097072,"/size":0,"/vaddr":6443548016,"@id":"c_Pmap_ext_ms_onecore_appmodel_tdlmigration_l1_1_1"}
@@ -247,4 +247,4 @@
 {"/procedure_size":16,"/rva":475664,"/size":16,"/vaddr":6442926608,"@id":"ntohs"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_malloc64"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_mutex_alloc"}
-{"/rva":2251976,"/size":0,"/vaddr":6444702920,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2252040,"/size":0,"/vaddr":6444702984,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLN"}

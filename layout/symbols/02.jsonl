@@ -52,7 +52,7 @@
 {"/rva":2100200,"/size":0,"/vaddr":6444551144,"@id":"??_C@_0CG@CNKAFKJH@SCardListReadersWithDeviceInstan@"}
 {"/rva":1615528,"/size":0,"/vaddr":6444066472,"@id":"??_C@_0CK@GMGCBLHL@PackageRelativeApplicationIdFrom@"}
 {"/rva":1726088,"/size":0,"/vaddr":6444177032,"@id":"??_C@_0CO@CMGIKPMF@ProxyHelperClientRegisterForEven@"}
-{"/rva":2172784,"/size":0,"/vaddr":6444623728,"@id":"??_C@_0FK@CMACMGGE@WER?1CrashAPI?3?$CFu?3?5ERROR?5ReadProce@"}
+{"/rva":2172960,"/size":0,"/vaddr":6444623904,"@id":"??_C@_0FK@CMACMGGE@WER?1CrashAPI?3?$CFu?3?5ERROR?5ReadProce@"}
 {"/rva":1780296,"/size":0,"/vaddr":6444231240,"@id":"??_C@_0M@LOGFPLPB@xolehlp?4dll?$AA@"}
 {"/rva":1906112,"/size":0,"/vaddr":6444357056,"@id":"??_C@_0N@EMJAMAHO@FwCSRuleFree?$AA@"}
 {"/rva":2078880,"/size":0,"/vaddr":6444529824,"@id":"??_C@_0N@IFLIMPKG@WsWriteChars?$AA@"}
@@ -126,7 +126,7 @@
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"RepGetFileReputation"}
 {"/procedure_size":6,"/rva":474064,"/size":6,"/vaddr":6442925008,"@id":"RpcServerUseProtseqEpW"}
 {"/procedure_size":15,"/rva":474560,"/size":15,"/vaddr":6442925504,"@id":"SHExtCoCreateInstance"}
-{"/procedure_size":56,"/rva":982288,"/size":56,"/vaddr":6443433232,"@id":"SHRegGetValueW"}
+{"/procedure_size":56,"/rva":982272,"/size":56,"/vaddr":6443433216,"@id":"SHRegGetValueW"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"SamILookupSidsByName"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"SampAreSecretsLocal"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"SampAssignPrimaryGroup"}

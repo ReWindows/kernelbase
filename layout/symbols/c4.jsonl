@@ -60,7 +60,7 @@
 {"/rva":1866328,"/size":0,"/vaddr":6444317272,"@id":"??_C@_0N@CJOJJGCN@ImageRvaToVa?$AA@"}
 {"/rva":1845160,"/size":0,"/vaddr":6444296104,"@id":"??_C@_0P@MMMLKEEP@CDPPreShutdown?$AA@"}
 {"/rva":2153280,"/size":0,"/vaddr":6444604224,"@id":"??_C@_15IHDMIIKO@?$PM?$LN?$AGI?$AA?$AA@"}
-{"/rva":2178832,"/size":0,"/vaddr":6444629776,"@id":"??_C@_1BG@GLFHKKME@?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe?$AA?$AA@"}
+{"/rva":2178896,"/size":0,"/vaddr":6444629840,"@id":"??_C@_1BG@GLFHKKME@?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe?$AA?$AA@"}
 {"/rva":2162664,"/size":0,"/vaddr":6444613608,"@id":"??_C@_1CG@MLNJJBMF@?$AAR?$AAe?$AAa?$AAd?$AAS?$AAt?$AAa?$AAt?$AAe?$AAA?$AAt?$AAo?$AAm?$AAV?$AAa?$AAl?$AAu?$AAe?$AA?$AA@"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"?ObjectStublessClient4@@YAXXZ"}
 {"/rva":473824,"/size":0,"/vaddr":6442924768,"@id":"?PAL_CreateUnicastIpAddressEntry@Nfp@@YAKPEBU_MIB_UNICASTIPADDRESS_ROW@@@Z"}
@@ -102,7 +102,7 @@
 {"/rva":2128768,"/size":0,"/vaddr":6444579712,"@id":"NlsCurrencyData_buffer"}
 {"/rva":231680,"/size":136,"/vaddr":6442682624,"@id":"OpenGlobalizationUserSettingsKey"}
 {"/rva":693248,"/size":316,"/vaddr":6443144192,"@id":"PathCchRenameExtension"}
-{"/procedure_size":28,"/rva":981664,"/size":28,"/vaddr":6443432608,"@id":"PathGetPathDisplayName"}
+{"/procedure_size":28,"/rva":981648,"/size":28,"/vaddr":6443432592,"@id":"PathGetPathDisplayName"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"PathStripPathW#1"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"PeerGraphRegisterEvent"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"PrintDlgExW"}
@@ -194,4 +194,4 @@
 {"/rva":509728,"/size":0,"/vaddr":6442960672,"@id":"ext_ms_win_shell_settingsync_l1_1_0_SettingSync_CreateDirectory"}
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_shell_shell32_l1_2_1_Shell_GetImageLists"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"glDeleteFramebuffers"}
-{"/rva":2252864,"/size":0,"/vaddr":6444703808,"@id":"ext-ms-win-kernel32-quirks-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":2252928,"/size":0,"/vaddr":6444703872,"@id":"ext-ms-win-kernel32-quirks-l1-1-1_NULL_THUNK_DATA_DLN"}

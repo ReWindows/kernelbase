@@ -109,7 +109,7 @@
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"GetPropW"}
 {"/rva":264624,"/size":144,"/vaddr":6442715568,"@id":"GetUserDefaultLocaleName"}
 {"/rva":802784,"/size":0,"/vaddr":6443253728,"@id":"GetWsChangesEx"}
-{"/rva":2297518,"/size":0,"/vaddr":6444748462,"@id":"HeapAlloc"}
+{"/rva":2297582,"/size":0,"/vaddr":6444748526,"@id":"HeapAlloc"}
 {"/procedure_size":6,"/rva":472992,"/size":6,"/vaddr":6442923936,"@id":"HidP_GetUsagesEx"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"IECompatLogFileUploadNoPath"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"IERegisterXMLNS"}
@@ -126,7 +126,7 @@
 {"/rva":381744,"/size":64,"/vaddr":6442832688,"@id":"PathIsRelativeW#1"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"PstGetUserNameForCertificate"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"RequestMoveSizeOperation"}
-{"/procedure_size":11,"/rva":982368,"/size":11,"/vaddr":6443433312,"@id":"SHUnicodeToAnsi"}
+{"/procedure_size":11,"/rva":982352,"/size":11,"/vaddr":6443433296,"@id":"SHUnicodeToAnsi"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"SamIResetBadPwdCountOnPdc"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"SamIRetrieveNGCKeyCredential"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"SampAuditSidHistory"}
@@ -138,7 +138,7 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"TetheringGetPeerList"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"TpmClearUsingPhysicalPresence"}
 {"/procedure_size":6,"/rva":474800,"/size":6,"/vaddr":6442925744,"@id":"UseEdgeBrowserComponentsForProcess"}
-{"/rva":981984,"/size":32,"/vaddr":6443432928,"@id":"WSCInstallNameSpaceEx"}
+{"/rva":981968,"/size":32,"/vaddr":6443432912,"@id":"WSCInstallNameSpaceEx"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WebSendHttpRequestEntity"}
 {"/procedure_size":14,"/rva":979104,"/size":14,"/vaddr":6443430048,"@id":"WerUIPromptForSecondLevel"}
 {"/procedure_size":6,"/rva":472912,"/size":6,"/vaddr":6442923856,"@id":"WerpUnmapProcessViews"}

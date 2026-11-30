@@ -90,7 +90,7 @@
 {"/rva":146032,"/size":96,"/vaddr":6442596976,"@id":"?IsProtectedProcess@@YAHPEAX@Z"}
 {"/rva":51772,"/size":36,"/vaddr":6442502716,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/rva":263232,"/size":0,"/vaddr":6442714176,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
-{"/rva":2177888,"/size":0,"/vaddr":6444628832,"@id":"?WerSvcTriggerGuid@?1??SignalStartWerSvc@@9@9"}
+{"/rva":2177936,"/size":0,"/vaddr":6444628880,"@id":"?WerSvcTriggerGuid@?1??SignalStartWerSvc@@9@9"}
 {"/procedure_size":417,"/rva":142720,"/size":417,"/vaddr":6442593664,"@id":"AppIntegrityExtensions::PerformPathConsistencyChecks"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"AppxDeletePackageFiles"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"BCryptImportKeyPair"}

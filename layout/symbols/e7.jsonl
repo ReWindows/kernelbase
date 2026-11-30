@@ -64,7 +64,7 @@
 {"/rva":1808288,"/size":0,"/vaddr":6444259232,"@id":"??_C@_0CN@INNIGKPM@ext?9ms?9win?9biometrics?9winbio?9cor@"}
 {"/rva":1745568,"/size":0,"/vaddr":6444196512,"@id":"??_C@_0CN@MLLLMLIO@WinStationPreCreateGlassReplacem@"}
 {"/rva":1990616,"/size":0,"/vaddr":6444441560,"@id":"??_C@_0CP@JPKPFPAE@PolicyManager_GetPolicyStringGiv@"}
-{"/rva":2174344,"/size":0,"/vaddr":6444625288,"@id":"??_C@_0DE@GKJDNAIN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Debugger?5@"}
+{"/rva":2174432,"/size":0,"/vaddr":6444625376,"@id":"??_C@_0DE@GKJDNAIN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Debugger?5@"}
 {"/rva":1992672,"/size":0,"/vaddr":6444443616,"@id":"??_C@_0EC@HOJBANGD@PolicyManager_GetApplicationMana@"}
 {"/rva":2049344,"/size":0,"/vaddr":6444500288,"@id":"??_C@_0L@MOAFHAEK@TpmIsReady?$AA@"}
 {"/rva":2038136,"/size":0,"/vaddr":6444489080,"@id":"??_C@_0M@COGAGBMD@SLGetPKeyId?$AA@"}
@@ -104,7 +104,7 @@
 {"/rva":473664,"/size":0,"/vaddr":6442924608,"@id":"EdpGetLogFullPathFromRelativePath"}
 {"/rva":473664,"/size":0,"/vaddr":6442924608,"@id":"EdpUtilGetEnterpriseContextByName"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"EnableShellWindowManagementBehavior"}
-{"/rva":2286690,"/size":0,"/vaddr":6444737634,"@id":"ExitProcess"}
+{"/rva":2286754,"/size":0,"/vaddr":6444737698,"@id":"ExitProcess"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"ExtTextOutW"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"ExtractAssociatedIconExW"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"FindFirstUrlCacheGroup"}
@@ -116,7 +116,7 @@
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"GetTextMetricsW"}
 {"/procedure_size":10,"/rva":473856,"/size":10,"/vaddr":6442924800,"@id":"IUnknown_QueryService"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"I_NetChainSetClientAttributes"}
-{"/rva":2298733,"/size":0,"/vaddr":6444749677,"@id":"InterlockedPushListSList"}
+{"/rva":2298797,"/size":0,"/vaddr":6444749741,"@id":"InterlockedPushListSList"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"IpcfEncryptFileStream"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"IsProcessAnExplorer"}
 {"/procedure_size":92,"/rva":840448,"/size":92,"/vaddr":6443291392,"@id":"IsProtocolNameValid"}

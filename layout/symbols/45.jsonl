@@ -59,7 +59,7 @@
 {"/rva":1801840,"/size":0,"/vaddr":6444252784,"@id":"??_C@_0CM@DHNHDDJI@ext?9ms?9win?9kernel32?9localization@"}
 {"/rva":1761144,"/size":0,"/vaddr":6444212088,"@id":"??_C@_0DA@OIADJOFJ@XboxNetApiSvcExtIsXboxPlatformCa@"}
 {"/rva":1734712,"/size":0,"/vaddr":6444185656,"@id":"??_C@_0DE@PKHJLFPC@IsEnrollmentPermittedForLocalAcc@"}
-{"/rva":2173304,"/size":0,"/vaddr":6444624248,"@id":"??_C@_0DJ@PKNOBDIF@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEBU@"}
+{"/rva":2173480,"/size":0,"/vaddr":6444624424,"@id":"??_C@_0DJ@PKNOBDIF@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEBU@"}
 {"/rva":1630392,"/size":0,"/vaddr":6444081336,"@id":"??_C@_0L@DJANNOJJ@OpenMutexA?$AA@"}
 {"/rva":1784936,"/size":0,"/vaddr":6444235880,"@id":"??_C@_0L@LKMGDCKF@mprapi?4dll?$AA@"}
 {"/rva":1699696,"/size":0,"/vaddr":6444150640,"@id":"??_C@_0M@BEOPDOGE@FlattenPath?$AA@"}
@@ -85,7 +85,7 @@
 {"/rva":285732,"/size":156,"/vaddr":6442736676,"@id":"?WerpHeapGetBlockFromFreeList@@YAPEAU_WER_HEAP_BLOCK_HEADER@@PEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
 {"/rva":509632,"/size":0,"/vaddr":6442960576,"@id":"?api_ms_win_core_winrt_l1_1_0_RoActivateInstance@@YAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"}
 {"/rva":509664,"/size":0,"/vaddr":6442960608,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserSize@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
-{"/rva":2357224,"/size":0,"/vaddr":6444808168,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2357256,"/size":0,"/vaddr":6444808200,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/rva":455456,"/size":20,"/vaddr":6442906400,"@id":"AreFileApisANSI"}
 {"/procedure_size":62,"/rva":59336,"/size":62,"/vaddr":6442510280,"@id":"BreakFragment"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"CAOIDGetLdapURL"}
