@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":309228,"/size":24,"@id":"??1StringBuffer@Common@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":906648,"/size":28,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":906728,"/size":28,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365444,"/size":156,"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":966144,"/size":25,"@id":"FwGetProfileIndexFromProfileType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":966224,"/size":25,"@id":"FwGetProfileIndexFromProfileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478912,"/size":16,"@id":"GetCommandLineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236560,"/size":272,"@id":"GetConsoleOutputCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464736,"/size":32,"@id":"GetVolumePathNameW"}
@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":473136,"/size":144,"@id":"LockFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471056,"/size":64,"@id":"PathAppendW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460800,"/size":480,"@id":"PeekNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926112,"/size":80,"@id":"QueryVirtualMemoryInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734096,"/size":64,"@id":"StrCpyNXA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926192,"/size":80,"@id":"QueryVirtualMemoryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734176,"/size":64,"@id":"StrCpyNXA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12240,"/size":184,"@id":"StrRStrIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546544,"/size":128,"@id":"TlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":965632,"/size":16,"@id":"WebCrypto_GenerateIEKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546624,"/size":128,"@id":"TlsGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":965712,"/size":16,"@id":"WebCrypto_GenerateIEKey"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280896,"/size":112,"@id":"?IsPublisherIdValid@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":947872,"/size":400,"@id":"DnsHostnameToComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":947952,"/size":400,"@id":"DnsHostnameToComputerNameExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157344,"/size":224,"@id":"FreeLibrary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368752,"/size":640,"@id":"GetStringTypeExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19328,"/size":60,"@id":"InternetTimeToSystemTimeA"}

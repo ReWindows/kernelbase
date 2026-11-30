@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":526324,"/size":332,"@id":"BasepRemotePrefetchSource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268352,"/size":128,"@id":"CreateFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511280,"/size":10,"@id":"DirNotifyRegister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710544,"/size":64,"@id":"FreeGPOListInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":953696,"/size":176,"@id":"HeapSummary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715408,"/size":160,"@id":"IsCharAlphaNumericA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710624,"/size":64,"@id":"FreeGPOListInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":953776,"/size":176,"@id":"HeapSummary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715488,"/size":160,"@id":"IsCharAlphaNumericA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201680,"/size":148,"@id":"IsValidLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122128,"/size":240,"@id":"SHRegWriteUSValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800480,"/size":24,"@id":"SetUserGeoID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800560,"/size":24,"@id":"SetUserGeoID"}

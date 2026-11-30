@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":492416,"/size":64,"@id":"AdjustTokenGroups"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268480,"/size":1728,"@id":"CreateFileInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465472,"/size":172,"@id":"CreatePrivateNamespaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548184,"/size":38,"@id":"CreateProcessInternalW$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":932672,"/size":320,"@id":"EscapeCommFunction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548264,"/size":38,"@id":"CreateProcessInternalW$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":932752,"/size":320,"@id":"EscapeCommFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454416,"/size":64,"@id":"GetThreadId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506992,"/size":16,"@id":"LocalOpenPerformanceData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511056,"/size":31,"@id":"LsFetchAppendToCurrentSublineResume"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":124912,"/size":608,"@id":"RegEnumKeyExA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202332,"/size":132,"@id":"RemoveScriptFromLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535242,"/size":6,"@id":"RtlUnhandledExceptionFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":972512,"/size":50,"@id":"WSAAccept"}
+{"/cfg_edges":[],"/instructions":[],"/rva":972592,"/size":50,"@id":"WSAAccept"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536987,"/size":12,"@id":"__imp_load_RemoteRegQueryValueWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543659,"/size":12,"@id":"__imp_load_TermsrvRestoreKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":907268,"/size":22,"@id":"`WerpAddMetadataToPEB'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":907348,"/size":22,"@id":"`WerpAddMetadataToPEB'::`1'::fin$0"}

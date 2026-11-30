@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":841876,"/size":366,"@id":"<lambda_6413c25fd93d11b2444e1cde4f7eefae>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841956,"/size":366,"@id":"<lambda_6413c25fd93d11b2444e1cde4f7eefae>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331804,"/size":48,"@id":"??$Allocate@G@State@@YAPEAG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331852,"/size":44,"@id":"?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511392,"/size":6,"@id":"?CancelProcessEapAuthPacket@@YAKPEAX@Z"}
@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":292828,"/size":36,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309088,"/size":140,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185336,"/size":388,"@id":"ConsoleCommitState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":965088,"/size":15,"@id":"D3D10CreateDevice1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":965168,"/size":15,"@id":"D3D10CreateDevice1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449296,"/size":256,"@id":"GetDateFormatInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824176,"/size":304,"@id":"GetRegistryExtensionFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":941408,"/size":96,"@id":"GetThreadIdealProcessorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824256,"/size":304,"@id":"GetRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":941488,"/size":96,"@id":"GetThreadIdealProcessorEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441280,"/size":160,"@id":"IsTokenRestricted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229040,"/size":2432,"@id":"LCMapStringEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23168,"/size":288,"@id":"NlsPadInt64ToUnicodeStr"}
