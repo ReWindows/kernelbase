@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":740136,"/size":44,"@id":"??$AutoPtrRtlHeapDeallocate@U_WIN32_FIND_DATAW@@@@YAXPEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816528,"/size":32,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816512,"/size":32,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89908,"/size":44,"@id":"?IsSafe@@YAHGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12656,"/size":296,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24580,"/size":108,"@id":"BaseFindFirstDevice"}

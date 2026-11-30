@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":820000,"/size":256,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819824,"/size":48,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298176,"/size":144,"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15516,"/size":108,"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185900,"/size":84,"@id":"BasepQueryDeviceCharacteristics"}
@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":478736,"/size":124,"@id":"RegDeleteKeyExInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":787484,"/size":132,"@id":"SaveThreadHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":770036,"/size":220,"@id":"Template_qjzqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491648,"/size":32,"@id":"api_ms_win_core_slapi_l1_1_0_SLQueryLicenseValueFromApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491680,"/size":32,"@id":"api_ms_win_core_slapi_l1_1_0_SLQueryLicenseValueFromApp"}

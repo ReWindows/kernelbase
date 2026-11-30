@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25184,"/size":64,"@id":"GetPackageOSMaxVersionTested"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489508,"/size":92,"@id":"IsSHCoCreateInstanceWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":767648,"/size":80,"@id":"IsSideloadingPolicyApplied"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816992,"/size":64,"@id":"MFCreateDXSurfaceBuffer_Stub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826256,"/size":192,"@id":"MFCreateDXSurfaceBuffer_Stub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102336,"/size":112,"@id":"NlsGetACPFromLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769328,"/size":208,"@id":"PerfIncrementULongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344480,"/size":64,"@id":"StrCmpIW"}
