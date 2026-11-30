@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":477968,"/size":16,"@id":"FindCloseChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166368,"/size":688,"@id":"FindNextFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414576,"/size":48,"@id":"GetThreadPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519360,"/size":16,"@id":"HttpIsHostHstsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519376,"/size":16,"@id":"HttpIsHostHstsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":845440,"/size":19,"@id":"MakeTreeValueCanonical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383744,"/size":304,"@id":"PathCommonPrefixW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791044,"/size":252,"@id":"PerfpWildcardMatch"}

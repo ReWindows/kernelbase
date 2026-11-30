@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":522342,"/size":95,"@id":"OutputDebugStringA$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4496,"/size":260,"@id":"PsmCreateKeyWithDynamicId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824544,"/size":96,"@id":"QueryProcessAffinityUpdateMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846656,"/size":20,"@id":"RpcStringFreeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846720,"/size":20,"@id":"RpcStringFreeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527163,"/size":32,"@id":"TransactNamedPipe$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200804,"/size":56,"@id":"UnicodeOrASCIIFromUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519632,"/size":11,"@id":"WSCEnumProtocols"}

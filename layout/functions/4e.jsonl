@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":850176,"/size":15,"@id":"WdiGetLoggerSnapshotPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850736,"/size":22,"@id":"WerpSubmitReportFromStore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510256,"/size":32,"@id":"__imp_load_EfsClientDuplicateEncryptionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511392,"/size":32,"@id":"api_ms_win_ntuser_sysparams_l1_1_0_ChangeDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511424,"/size":32,"@id":"api_ms_win_ntuser_sysparams_l1_1_0_ChangeDisplaySettingsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95984,"/size":672,"@id":"lstrcmpiW"}

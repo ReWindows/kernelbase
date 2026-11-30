@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211316,"/size":708,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725680,"/size":48,"@id":"BasepTpIoCleanupCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849232,"/size":15,"@id":"CreateURLMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849264,"/size":15,"@id":"CreateURLMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799472,"/size":48,"@id":"EnumResourceTypesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16192,"/size":212,"@id":"FoldStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667200,"/size":80,"@id":"IsCharSpaceA"}

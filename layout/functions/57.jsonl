@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":450816,"/size":416,"@id":"RemoveDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":847280,"/size":14,"@id":"SHGetFolderPathAndSubDirA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462768,"/size":32,"@id":"VerQueryValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850480,"/size":29,"@id":"WdiGetScenarioInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850416,"/size":29,"@id":"WdiGetScenarioInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509840,"/size":32,"@id":"__imp_load_QueryApplicationCapabilities"}

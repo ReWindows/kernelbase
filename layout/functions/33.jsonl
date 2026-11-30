@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":83784,"/size":163,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726688,"/size":128,"@id":"AllocConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519072,"/size":12,"@id":"CachedGetUserFromSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519088,"/size":12,"@id":"CachedGetUserFromSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128784,"/size":48,"@id":"CloseGlobalizationUserSettingsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":820512,"/size":80,"@id":"CreateRemoteThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519988,"/size":32,"@id":"FindClose$filt$0"}
@@ -8,14 +8,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":693876,"/size":500,"@id":"FoldDigits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":848704,"/size":29,"@id":"GetLabelsFromNamedHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683120,"/size":48,"@id":"GetUserInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844256,"/size":15,"@id":"HTMLEncodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846288,"/size":19,"@id":"InitPropVariantFromCLSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844224,"/size":15,"@id":"HTMLEncodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845408,"/size":19,"@id":"InitPropVariantFromCLSID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741872,"/size":144,"@id":"PathIsLFNFileSpecA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338480,"/size":176,"@id":"PathParseIconLocationW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743008,"/size":64,"@id":"PathRemoveExtensionA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516784,"/size":27,"@id":"SdbQueryName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":819040,"/size":288,"@id":"SetLocalTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844416,"/size":58,"@id":"SymGetSymFromAddr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844384,"/size":58,"@id":"SymGetSymFromAddr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792344,"/size":488,"@id":"TelpReadUsersGroupPolicySetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715260,"/size":212,"@id":"_SetGlobalCacheGeneration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454496,"/size":64,"@id":"__delayLoadHelper2"}

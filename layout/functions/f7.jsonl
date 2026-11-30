@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":386016,"/size":1120,"@id":"RegEnumValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441736,"/size":136,"@id":"RtlStringCbPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524431,"/size":32,"@id":"SizeofResource$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845344,"/size":19,"@id":"VarNeg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519248,"/size":11,"@id":"WebQueryHttpResponseStatusCode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845312,"/size":19,"@id":"VarNeg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519264,"/size":11,"@id":"WebQueryHttpResponseStatusCode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502896,"/size":128,"@id":"__tailMerge_ext_ms_win_advapi32_registry_l1_1_0_dll"}

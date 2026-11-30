@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":404072,"/size":360,"@id":"BasepAllocateActivationContextActivationBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41312,"/size":304,"@id":"BasepCreateLowBoxSymbolicLinks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":840192,"/size":121,"@id":"BuildTrusteeWithObjectsAndSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844112,"/size":34,"@id":"FastMimeGetFileExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844080,"/size":34,"@id":"FastMimeGetFileExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694664,"/size":76,"@id":"GetAsciiDigit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189748,"/size":160,"@id":"GetLocaleFileInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199528,"/size":56,"@id":"GetSortVersionDllTableEntry"}

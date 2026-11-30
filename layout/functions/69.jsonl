@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":260536,"/size":259,"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773136,"/size":144,"@id":"AppXLookupDisplayName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":794976,"/size":256,"@id":"CveEventWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844160,"/size":17,"@id":"GetBrowserElevationBrokerData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844128,"/size":17,"@id":"GetBrowserElevationBrokerData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16404,"/size":156,"@id":"NormalizeWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383648,"/size":96,"@id":"PathIsPrefixW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194536,"/size":232,"@id":"QueryRegDefaultSortingVersion"}

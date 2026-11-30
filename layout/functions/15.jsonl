@@ -12,13 +12,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":824288,"/size":112,"@id":"GetSystemCpuSetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503076,"/size":92,"@id":"IsBaseRegCloseKeyPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55408,"/size":2240,"@id":"LoadStringByReference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844832,"/size":36,"@id":"MQGetQueueProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844800,"/size":36,"@id":"MQGetQueueProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739760,"/size":48,"@id":"PathIsUNCA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327472,"/size":96,"@id":"RegCreateKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494944,"/size":228,"@id":"RegLoadKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847664,"/size":32,"@id":"SHAnsiToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847632,"/size":32,"@id":"SHAnsiToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669488,"/size":32,"@id":"SHRegDeleteEmptyUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17248,"/size":80,"@id":"SetRoamingLastObservedChangeTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519120,"/size":3,"@id":"ToplHeapIsEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518736,"/size":15,"@id":"UiaIAccessibleFromProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519136,"/size":3,"@id":"ToplHeapIsEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518752,"/size":15,"@id":"UiaIAccessibleFromProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851680,"/size":64,"@id":"WTSEnumerateSessionsExA"}
