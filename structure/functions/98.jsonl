@@ -7,6 +7,7 @@
 {"@id":"BasepWriteRestartState$fin$0","symbol_ids":["BasepWriteRestartState$fin$0"]}
 {"@id":"CloseStateAtom","symbol_ids":["CloseStateAtom"]}
 {"@id":"D3D10CreateDeviceAndSwapChain","symbol_ids":["D3D10CreateDeviceAndSwapChain"]}
+{"@id":"Feature_UseAEAForUnsupportedPackagedCreateProcessScenario__private_IsEnabledFallback","symbol_ids":["Feature_UseAEAForUnsupportedPackagedCreateProcessScenario__private_IsEnabledFallback"]}
 {"@id":"GetEnvironmentVariableA","symbol_ids":["GetEnvironmentVariableA"]}
 {"@id":"GetLocaleInfoA","symbol_ids":["GetLocaleInfoA"]}
 {"@id":"GetShortPathNameW$fin$0","symbol_ids":["GetShortPathNameW$fin$0"]}

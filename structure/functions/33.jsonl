@@ -9,6 +9,7 @@
 {"@id":"CachedGetUserFromSid","symbol_ids":["CachedGetUserFromSid"]}
 {"@id":"CreateRemoteThread","symbol_ids":["CreateRemoteThread"]}
 {"@id":"EnumTableInit","symbol_ids":["EnumTableInit"]}
+{"@id":"Feature_SystemBasicInformation__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_SystemBasicInformation__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"FindClose$filt$0","symbol_ids":["FindClose$filt$0"]}
 {"@id":"FindLFNorSFN_U","symbol_ids":["FindLFNorSFN_U"]}
 {"@id":"FoldDigits","symbol_ids":["FoldDigits"]}

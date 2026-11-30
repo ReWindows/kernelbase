@@ -11,6 +11,7 @@
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AddPreRegisterInfoToRegistryAndReportFromAddDependencyToProcessPackageGraph@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AddPreRegisterInfoToRegistryAndReportFromAddDependencyToProcessPackageGraph@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"BaseRegGetUserAndMachineClass","symbol_ids":["BaseRegGetUserAndMachineClass"]}
 {"@id":"CommandLineToArgvW","symbol_ids":["CommandLineToArgvW"]}
+{"@id":"Feature_UseAEAForUnsupportedPackagedCreateProcessScenario__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_UseAEAForUnsupportedPackagedCreateProcessScenario__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"GetCodePageDLLPathName","symbol_ids":["GetCodePageDLLPathName"]}
 {"@id":"GetTargetPlatformContext","symbol_ids":["GetTargetPlatformContext"]}
 {"@id":"PerfSetCounterRefValue","symbol_ids":["PerfSetCounterRefValue"]}

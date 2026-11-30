@@ -14,7 +14,6 @@
 {"@id":"D3D10CreateDeviceAndSwapChain1","symbol_ids":["D3D10CreateDeviceAndSwapChain1"]}
 {"@id":"EnumDeviceDrivers","symbol_ids":["EnumDeviceDrivers","K32EnumDeviceDrivers"]}
 {"@id":"ExpungeConsoleCommandHistoryInternal","symbol_ids":["ExpungeConsoleCommandHistoryInternal"]}
-{"@id":"Feature_Copy_CompletedPausedEOF__private_IsEnabledFallback","symbol_ids":["Feature_Copy_CompletedPausedEOF__private_IsEnabledFallback"]}
 {"@id":"ImpersonateNamedPipeClient","symbol_ids":["ImpersonateNamedPipeClient"]}
 {"@id":"MergeLNFixedVerInfo$filt$0","symbol_ids":["MergeLNFixedVerInfo$filt$0"]}
 {"@id":"OpenMutexW","symbol_ids":["OpenMutexW"]}
