@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 4 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 3 member(s).
 namespace StateRepository::Cache {
 class Key_NoThrow {
 public:
@@ -14,8 +14,5 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnsureCapacity@Key_NoThrow@Cache@StateRepository@@QEAAJ_K_N@Z
     long EnsureCapacity(uint64_t, bool);
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1Key_NoThrow@Cache@StateRepository@@QEAA@XZ
-    ~Key_NoThrow();
 };
 } // namespace StateRepository::Cache

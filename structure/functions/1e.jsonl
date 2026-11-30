@@ -1,5 +1,6 @@
 {"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"]}
 {"@id":"??$parse_string@G@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_string@G@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
+{"@id":"?AddDependencyToProcessPackageGraph_old@@YAJPEBG0HI@Z","symbol_ids":["?AddDependencyToProcessPackageGraph_old@@YAJPEBG0HI@Z"]}
 {"@id":"?AppendPathSegment@PathHelpers@Common@@SAJPEAVStringBufferBuilder@2@PEBG@Z","symbol_ids":["?AppendPathSegment@PathHelpers@Common@@SAJPEAVStringBufferBuilder@2@PEBG@Z","Common::PathHelpers::AppendPathSegment"]}
 {"@id":"?ConvertToStateError@CommonHelper@@SA?BJJJ@Z","symbol_ids":["?ConvertToStateError@CommonHelper@@SA?BJJJ@Z"]}
 {"@id":"?EnsureCapacity@Containers@WalkStructuredState@@AEAAJ_K@Z","symbol_ids":["?EnsureCapacity@Containers@WalkStructuredState@@AEAAJ_K@Z"]}
