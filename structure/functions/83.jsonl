@@ -1,3 +1,4 @@
+{"@id":"<lambda_8c28c103093891e74f4a639796bdc1bb>::operator()","symbol_ids":["<lambda_8c28c103093891e74f4a639796bdc1bb>::operator()"]}
 {"@id":"?zInternalStart@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_TlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEAAXXZ","symbol_ids":["?zInternalStart@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_TlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEAAXXZ","_TlgActivityBase<TraceLoggingThreadActivity<&g_hAppmodelRuntimeProvider,70368744177664,5,_TlgReflectorTag_Param0IsHProvider>,70368744177664,5>::zInternalStart"]}
 {"@id":"BaseDumpAppcompatCache","symbol_ids":["BaseDumpAppcompatCache"]}
 {"@id":"BasepSetProcessPriorities","symbol_ids":["BasepSetProcessPriorities"]}

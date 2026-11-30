@@ -1,13 +1,16 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 7 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 8 member(s).
 namespace Common {
 class StringBuffer {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Clear@StringBuffer@Common@@QEAAXXZ
     void Clear();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetCapacity@StringBuffer@Common@@QEBAKXZ
+    unsigned long GetCapacity() const;
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetCapacity@StringBuffer@Common@@QEAAJK@Z
     long SetCapacity(unsigned long);
