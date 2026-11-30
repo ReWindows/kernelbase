@@ -4,13 +4,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":960528,"/size":112,"@id":"?DetectPath@URL@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499812,"/size":124,"@id":"?StringCchPrintfW@@YAJPEA_W_KPEB_WZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1299840,"/size":304,"@id":"BuildIoRingFlushFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1124672,"/size":96,"@id":"GetSystemDefaultUILanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1125216,"/size":96,"@id":"GetSystemDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1297568,"/size":256,"@id":"InternetTimeToSystemTimeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369856,"/size":80,"@id":"PathSkipRootW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1323920,"/size":144,"@id":"QueryGlobalizationUserSettingsStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1444864,"/size":1104,"@id":"SetCommState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1444928,"/size":1104,"@id":"SetCommState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355876,"/size":236,"@id":"_OpenSubKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1488234,"/size":27,"@id":"`WerpCheckOkToRegister'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1488298,"/size":27,"@id":"`WerpCheckOkToRegister'::`1'::fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1263296,"/size":32,"@id":"api_ms_win_downlevel_ole32_l1_1_0_CLSIDFromProgID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821152,"/size":464,"@id":"hgets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287712,"/size":48,"@id":"lstrlenW"}

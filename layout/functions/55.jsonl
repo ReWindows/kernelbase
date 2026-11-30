@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":794488,"/size":212,"@id":"?reserve@write_buffer@tson@@AEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1163840,"/size":44,"@id":"CloseStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1065264,"/size":224,"@id":"ConnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1467120,"/size":51,"@id":"LookupAccountSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1467184,"/size":51,"@id":"LookupAccountSidA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1333200,"/size":336,"@id":"RegRestoreKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1502730,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1502794,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1265791,"/size":21,"@id":"__imp_load_BasepReleaseAppXContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":794700,"/size":141,"@id":"memcpy_s"}

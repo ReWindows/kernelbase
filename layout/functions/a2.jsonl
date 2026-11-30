@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":641200,"/size":96,"@id":"PathFileExistsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1164420,"/size":396,"@id":"TelGetNumericPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1262496,"/size":32,"@id":"api_ms_win_appmodel_advertisingid_l1_1_0_CreateNewAdvertisingId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1470688,"/size":16,"@id":"glCheckFramebufferStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1470752,"/size":16,"@id":"glCheckFramebufferStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160336,"/size":500,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":200,"@id":"??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$03@@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$03@@4@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":783028,"/size":228,"@id":"?Add@TransientContextList@PackageDependency@ARI@@QEAAJPEBGPEAUSTATEREPOSITORY_PACKAGEDEPENDENCY_TRANSIENT_CONTEXT__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1108324,"/size":220,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1109972,"/size":220,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219828,"/size":699,"@id":"?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@QEAEIPEBU_FILETIME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1262864,"/size":32,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAdtConstructPolicyPerUserAuditing@@YAEPEAU_LSA_AUDIT_POLICY_STORAGE@@PEAU_PER_USER_AUDITING_ELEMENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1466432,"/size":21,"@id":"ADsOpenObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1466496,"/size":21,"@id":"ADsOpenObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1202840,"/size":500,"@id":"BasepOpenFileForWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1280128,"/size":128,"@id":"EnableProcessOptionalXStateFeatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1042984,"/size":200,"@id":"GetConsoleTitleInternal"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":360280,"/size":477,"@id":"UpdateUserLocaleLcidRegistryKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799220,"/size":924,"@id":"Wow64EnumProcessModules"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25584,"/size":164,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1488384,"/size":16,"@id":"`_FindMemBlockByAddress'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1488448,"/size":16,"@id":"`_FindMemBlockByAddress'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1061216,"/size":112,"@id":"lstrcpynW"}

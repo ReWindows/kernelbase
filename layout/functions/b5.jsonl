@@ -6,13 +6,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1275152,"/size":48,"@id":"BaseFlushAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":884984,"/size":324,"@id":"BasepCopySetContextAndCheckCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1049032,"/size":604,"@id":"ConsoleCreateConnectionObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1474336,"/size":16,"@id":"DsGetDcNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1474400,"/size":16,"@id":"DsGetDcNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1187104,"/size":112,"@id":"GetProcessGroupAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743312,"/size":224,"@id":"NlsConvertStringToIntegerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1476880,"/size":31,"@id":"PSApplyPropertyChangeToStore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1476944,"/size":31,"@id":"PSApplyPropertyChangeToStore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1205248,"/size":16,"@id":"PackageSidFromFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":838720,"/size":512,"@id":"ParseURLW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1481552,"/size":31,"@id":"QueryClsidAssociation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1481616,"/size":31,"@id":"QueryClsidAssociation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743616,"/size":128,"@id":"QueryThreadCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1007868,"/size":128,"@id":"RtlStringCchCatNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":836320,"/size":96,"@id":"StrCmpNICA"}

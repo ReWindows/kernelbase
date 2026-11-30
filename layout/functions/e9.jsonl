@@ -5,12 +5,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":756724,"/size":488,"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1290856,"/size":1280,"@id":"?ReportFeatureToggleError@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GIPEBUWilFailureCodeLocation@@PEBUWilFailureReport@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634352,"/size":448,"@id":"BaseGetNamedObjectDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1452432,"/size":156,"@id":"BasepCpuSetMasksToGroupAffinities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1452496,"/size":156,"@id":"BasepCpuSetMasksToGroupAffinities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18516,"/size":448,"@id":"BasepSetKernelIntegrityLabel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1476992,"/size":13,"@id":"BuildUniqueLinkName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1468656,"/size":5,"@id":"CMP_WaitNoPendingInstallEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1477056,"/size":13,"@id":"BuildUniqueLinkName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1468720,"/size":5,"@id":"CMP_WaitNoPendingInstallEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628144,"/size":544,"@id":"CreateEventExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1456032,"/size":104,"@id":"FindFirstChangeNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1456096,"/size":104,"@id":"FindFirstChangeNotificationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396208,"/size":80,"@id":"GetCurrentPackageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305776,"/size":272,"@id":"GetQueuedCompletionStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745616,"/size":32,"@id":"GetSystemTimeAsFileTime"}

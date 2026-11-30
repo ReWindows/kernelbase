@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1107120,"/size":112,"@id":"??$_Erase_tree@U?$allocator@U?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip2@@@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip2@@@details@tip2@@@std@@@std@@@std@@QEAAXAEAU?$allocator@U?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip2@@@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@PEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip2@@@details@tip2@@@std@@PEAX@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1108764,"/size":116,"@id":"??$_Erase_tree@U?$allocator@U?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip2@@@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip2@@@details@tip2@@@std@@@std@@@std@@QEAAXAEAU?$allocator@U?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip2@@@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@PEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip2@@@details@tip2@@@std@@PEAX@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581320,"/size":44,"@id":"??$reset@PEAG@?$unique_ptr@$$BY0A@GU?$function_deleter@P6AXPEAX@Z$1?SRCache_Free@@YAX0@Z@wil@@@wistd@@QEAAXPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1469968,"/size":16,"@id":"?DispBrokerTraceLogHelper@@YAXKPEBDPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1470032,"/size":16,"@id":"?DispBrokerTraceLogHelper@@YAXKPEBDPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601272,"/size":72,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1363148,"/size":804,"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418624,"/size":1440,"@id":"BaseRegQueryValueInternal"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1401464,"/size":112,"@id":"McTemplateU0jj_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1323792,"/size":64,"@id":"QueryThreadpoolStackInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1166128,"/size":112,"@id":"RegDeleteTreeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1479488,"/size":20,"@id":"SHBindToParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1479552,"/size":20,"@id":"SHBindToParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1225624,"/size":216,"@id":"SetConsoleNumberOfCommandsInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1277232,"/size":128,"@id":"StrCatChainW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1362496,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}

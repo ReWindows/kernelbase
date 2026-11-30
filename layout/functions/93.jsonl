@@ -13,12 +13,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1209840,"/size":140,"@id":"GetCurrentPackageContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675840,"/size":100,"@id":"GetSortHashValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":843244,"/size":200,"@id":"IsValidCurrencyFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1475360,"/size":11,"@id":"LsCreateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1475424,"/size":11,"@id":"LsCreateContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275024,"/size":1792,"@id":"PathCchCombineEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":803856,"/size":96,"@id":"QueryUnbiasedInterruptTimePrecise"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1437504,"/size":352,"@id":"ReclaimVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1437568,"/size":352,"@id":"ReclaimVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1204544,"/size":212,"@id":"RtlStringCchCatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":954064,"/size":112,"@id":"SHCoCreateInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1445968,"/size":304,"@id":"SetupComm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1128832,"/size":172,"@id":"SubscribeStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1446032,"/size":304,"@id":"SetupComm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1129376,"/size":172,"@id":"SubscribeStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1145768,"/size":184,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}

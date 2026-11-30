@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":721784,"/size":88,"@id":"CombineKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1047172,"/size":512,"@id":"ConsoleAttachOrAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":870160,"/size":208,"@id":"GlobalHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1467184,"/size":53,"@id":"LookupAccountSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1467248,"/size":53,"@id":"LookupAccountSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686256,"/size":256,"@id":"PerfDecrementULongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":959216,"/size":80,"@id":"PrivilegeCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1013216,"/size":76,"@id":"SetThreadPriorityBoost"}

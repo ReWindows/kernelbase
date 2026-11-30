@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1338944,"/size":192,"@id":"OverrideRoamingDataModificationTimesInRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1186800,"/size":16,"@id":"PackageFamilyNameFromId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1070176,"/size":48,"@id":"SetKernelObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1450352,"/size":224,"@id":"SetThreadSelectedCpuSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1450416,"/size":224,"@id":"SetThreadSelectedCpuSets"}

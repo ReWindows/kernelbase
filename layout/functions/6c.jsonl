@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1366560,"/size":16,"@id":"GetSystemMetadataPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":934624,"/size":560,"@id":"InitSecurityAcls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1008096,"/size":88,"@id":"K32QueryWorkingSetEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1477328,"/size":20,"@id":"PSPropertyBag_ReadPropertyKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1477392,"/size":20,"@id":"PSPropertyBag_ReadPropertyKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725720,"/size":83,"@id":"PsspMapNtProcessPriorityClassToWin32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1190656,"/size":180,"@id":"ReleaseStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1328016,"/size":352,"@id":"SHRegEnumUSKeyA"}

@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":813124,"/size":212,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1357072,"/size":256,"@id":"AddPackageNameAliasesByPackageDependency"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74816,"/size":5760,"@id":"CompareStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1468784,"/size":16,"@id":"CreateCacheServerRpcBinding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1468848,"/size":16,"@id":"CreateCacheServerRpcBinding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452480,"/size":816,"@id":"EnumStateCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1405648,"/size":32,"@id":"GetConsoleOriginalTitleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":830080,"/size":96,"@id":"GetErrorMode"}
@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1359072,"/size":112,"@id":"GetResolvedPackageFullNameForPackageDependency2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272064,"/size":576,"@id":"PathAllocCombine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1397360,"/size":48,"@id":"ReleasePackagedDataForFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1116420,"/size":44,"@id":"ULongLongMult"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1472768,"/size":32,"@id":"unum_parseDouble"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1116964,"/size":44,"@id":"ULongLongMult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1472832,"/size":32,"@id":"unum_parseDouble"}

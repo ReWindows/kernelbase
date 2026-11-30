@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1156704,"/size":64,"@id":"AddMandatoryAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":871152,"/size":384,"@id":"CreateWaitableTimerExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1021008,"/size":48,"@id":"GetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1484304,"/size":32,"@id":"InstallPrinterDriverFromPackageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1484368,"/size":32,"@id":"InstallPrinterDriverFromPackageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1076428,"/size":720,"@id":"ReadSettingsCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42448,"/size":768,"@id":"TzSpecificLocalTimeToSystemTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1123460,"/size":264,"@id":"_GetMuiStringCacheID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1124004,"/size":264,"@id":"_GetMuiStringCacheID"}

@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":249076,"/size":124,"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1193808,"/size":80,"@id":"AppContainerUnregisterSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611600,"/size":160,"@id":"AppPolicyGetWindowingModel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1483488,"/size":9,"@id":"ConstructPartialMsgIfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1483552,"/size":9,"@id":"ConstructPartialMsgIfA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1362624,"/size":288,"@id":"GetAppModelVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1449680,"/size":224,"@id":"GetThreadSelectedCpuSetMasks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1472352,"/size":7,"@id":"IsWDAGEnabledForApps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1449744,"/size":224,"@id":"GetThreadSelectedCpuSetMasks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1472416,"/size":7,"@id":"IsWDAGEnabledForApps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364016,"/size":624,"@id":"PathRelativePathToW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1400864,"/size":80,"@id":"PcwIsNotifierAlive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1146256,"/size":64,"@id":"StrCpyNXW"}

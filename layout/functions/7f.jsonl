@@ -15,9 +15,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1262429,"/size":12,"@id":"RtlSleepConditionVariableSRW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1006888,"/size":215,"@id":"RunningInSystem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1104736,"/size":464,"@id":"SetFileSecurityW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1448240,"/size":80,"@id":"SetSystemTimeAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1448304,"/size":80,"@id":"SetSystemTimeAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1096032,"/size":112,"@id":"StrToIntA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134976,"/size":244,"@id":"TipInitializeGlobals"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1480592,"/size":22,"@id":"UrlEscapeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1472368,"/size":16,"@id":"u_errorName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1480720,"/size":32,"@id":"wvnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1480656,"/size":22,"@id":"UrlEscapeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1472432,"/size":16,"@id":"u_errorName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1480784,"/size":32,"@id":"wvnsprintfW"}

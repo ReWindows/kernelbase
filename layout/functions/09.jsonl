@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1172232,"/size":120,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603488,"/size":160,"@id":"AppPolicyGetClrCompat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1184188,"/size":568,"@id":"BaseRegMapClassOnAccessDenied"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1463824,"/size":304,"@id":"BasepGetNameNonVolatileFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1463888,"/size":304,"@id":"BasepGetNameNonVolatileFromReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15420,"/size":476,"@id":"BasepOpenBaseObjectDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1118400,"/size":416,"@id":"CheckIsMSIXPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1118944,"/size":416,"@id":"CheckIsMSIXPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1206688,"/size":1768,"@id":"CopyNameGraftNow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1143568,"/size":416,"@id":"GetCurrentDirectoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":732256,"/size":704,"@id":"GetFileVersionInfoByHandle"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1171504,"/size":180,"@id":"IsInternetESCEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":866928,"/size":144,"@id":"LocaleNameToLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769056,"/size":320,"@id":"PathIsValidCharW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1479584,"/size":15,"@id":"SHGetFolderPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1479648,"/size":15,"@id":"SHGetFolderPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150912,"/size":116,"@id":"TestClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250080,"/size":128,"@id":"VerifyPackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1186816,"/size":48,"@id":"Wow64EnableWow64FsRedirection"}

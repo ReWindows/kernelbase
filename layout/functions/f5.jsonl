@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25976,"/size":676,"@id":"?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1195504,"/size":17,"@id":"?ResetUpdateAPISpacesCaps@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":965272,"/size":88,"@id":"?consume_n@read_buffer@tson@@QEAA_NPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1482000,"/size":32,"@id":"CanBrokerForceForeground"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1482064,"/size":32,"@id":"CanBrokerForceForeground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1023744,"/size":96,"@id":"CheckTokenMembershipEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1446624,"/size":112,"@id":"ConvertPerformanceCounterToAuxiliaryCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1446688,"/size":112,"@id":"ConvertPerformanceCounterToAuxiliaryCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648224,"/size":48,"@id":"EnumResourceNamesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":730240,"/size":48,"@id":"FlsSetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1364240,"/size":32,"@id":"GetPackageApplicationContext"}
