@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":333008,"/size":144,"@id":"CharPrevW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259536,"/size":112,"@id":"EnumCalendarInfoExEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445728,"/size":80,"@id":"GetExitCodeThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515968,"/size":6,"@id":"MsiDatabaseIsTablePersistentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515536,"/size":6,"@id":"MsiDatabaseIsTablePersistentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486312,"/size":100,"@id":"PerfpFindQueryItemInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435792,"/size":480,"@id":"PerfpRegisterCounterSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733392,"/size":144,"@id":"SHRegSetUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733520,"/size":144,"@id":"SHRegSetUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371696,"/size":80,"@id":"SetThreadToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351360,"/size":144,"@id":"StrStrIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":802464,"/size":48,"@id":"Wow64RevertWow64FsRedirection"}

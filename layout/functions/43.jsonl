@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":414232,"/size":40,"@id":"IS_DBCS_ENABLED"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29216,"/size":272,"@id":"InternetTimeFromSystemTimeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":817993,"/size":53,"@id":"IsGlobalDeviceMap$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736944,"/size":640,"@id":"RegCopyTreeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737072,"/size":640,"@id":"RegCopyTreeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":803464,"/size":160,"@id":"RemoveHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653840,"/size":112,"@id":"StrDupA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366800,"/size":96,"@id":"SwitchedRegCloseKeyNoRaiseUMException_WinBLUE"}

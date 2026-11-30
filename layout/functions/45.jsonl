@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":745356,"/size":96,"@id":"?LogReadSettingError@Logging@@SAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508896,"/size":32,"@id":"?api_ms_win_core_winrt_l1_1_0_RoActivateInstance@@YAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745484,"/size":96,"@id":"?LogReadSettingError@Logging@@SAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508816,"/size":32,"@id":"?api_ms_win_core_winrt_l1_1_0_RoActivateInstance@@YAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471552,"/size":28,"@id":"AreFileApisANSI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378672,"/size":96,"@id":"CheckTokenMembership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370016,"/size":20,"@id":"GetCurrentThreadId"}
@@ -7,10 +7,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":423248,"/size":64,"@id":"GetSystemPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520080,"/size":29,"@id":"LocalFree$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164816,"/size":224,"@id":"PathCchRemoveFileSpec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728496,"/size":48,"@id":"PathMatchSpecExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728624,"/size":48,"@id":"PathMatchSpecExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516000,"/size":7,"@id":"SHAnsiToUnicodeCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729184,"/size":132,"@id":"SHTruncateString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729312,"/size":132,"@id":"SHTruncateString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":820432,"/size":272,"@id":"SetComputerNameEx2W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511520,"/size":128,"@id":"__tailMerge_ext_ms_win_kernelbase_processthread_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722048,"/size":20,"@id":"_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722176,"/size":20,"@id":"_exit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509888,"/size":32,"@id":"api_ms_win_shell_shellfolders_l1_1_0_PathCleanupSpec"}
