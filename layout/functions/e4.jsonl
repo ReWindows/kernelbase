@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":627824,"/size":64,"@id":"StrCpyNXA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366912,"/size":192,"@id":"StrRStrIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495056,"/size":128,"@id":"TlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813104,"/size":144,"@id":"WebCrypto_GenerateIEKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813168,"/size":144,"@id":"WebCrypto_GenerateIEKey"}

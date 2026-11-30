@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":77152,"/size":80,"@id":"?Accept@URL_STRING@@QEAAXPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730108,"/size":156,"@id":"?ApplicationUserModelIdFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730156,"/size":156,"@id":"?ApplicationUserModelIdFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":742660,"/size":304,"@id":"?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743196,"/size":104,"@id":"?PeekAndCloseDirectoryHandle@FindDataStack@@QEAAHPEAPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92560,"/size":248,"@id":"?_SetStr@ShStrW@@AEAAJPEBGK@Z"}
@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":761300,"/size":276,"@id":"BasepTrackDataFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405872,"/size":84,"@id":"ClassesEnumTableInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233616,"/size":112,"@id":"CompareStringOrdinal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812160,"/size":32,"@id":"CoreUICallCreateEndpointHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812224,"/size":32,"@id":"CoreUICallCreateEndpointHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434240,"/size":32,"@id":"GetEnabledXStateFeatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":623328,"/size":176,"@id":"GetFullPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608032,"/size":80,"@id":"GetPreviousFgPolicyRefreshInfoInternal"}

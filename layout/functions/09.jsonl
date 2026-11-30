@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11528,"/size":1016,"@id":"?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEAX00KPEAKPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730264,"/size":364,"@id":"?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730312,"/size":364,"@id":"?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":747968,"/size":880,"@id":"?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206004,"/size":600,"@id":"?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAIPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799644,"/size":520,"@id":"BaseRegMapClassOnAccessDenied"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":354480,"/size":112,"@id":"LocaleNameToLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440352,"/size":140,"@id":"MapChineseJapanese"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356512,"/size":208,"@id":"PathIsValidCharW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734464,"/size":16,"@id":"VerifyPackageFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734512,"/size":16,"@id":"VerifyPackageFullName"}

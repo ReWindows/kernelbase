@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":480368,"/size":48,"@id":"RefreshPolicyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481920,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173124,"/size":208,"@id":"StringCchCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812192,"/size":368,"@id":"WSDXMLBuildAnyForSingleElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812256,"/size":128,"@id":"WSDXMLBuildAnyForSingleElement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487552,"/size":32,"@id":"__imp_load_GetApplicationRecoveryCallbackWorker"}
