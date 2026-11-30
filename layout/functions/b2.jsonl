@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":74036,"/size":76,"@id":"FindCodePageHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104944,"/size":240,"@id":"GetLocaleInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433280,"/size":192,"@id":"GetPackageTargetPlatformProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846736,"/size":32,"@id":"GetScaleFactorForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846896,"/size":32,"@id":"GetScaleFactorForWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269392,"/size":24,"@id":"PackageIdFromFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471904,"/size":76,"@id":"PathQuoteSpacesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464896,"/size":192,"@id":"RegFlushKey"}

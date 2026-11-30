@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":425136,"/size":96,"@id":"AppPolicyGetThreadInitializationType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409520,"/size":288,"@id":"ConvertThreadToFiberEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406532,"/size":88,"@id":"DisablePredefinedHandleTableForIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500808,"/size":88,"@id":"IsQuirkIsEnabledForPackage3WorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500724,"/size":84,"@id":"IsQuirkIsEnabledForPackage3WorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430864,"/size":80,"@id":"PcwCreateQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132976,"/size":544,"@id":"RegEnumValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676416,"/size":48,"@id":"UrlCombineA"}

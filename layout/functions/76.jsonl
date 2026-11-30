@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":122416,"/size":192,"@id":"SHRegOpenUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473440,"/size":16,"@id":"UrlIsNoHistoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424448,"/size":112,"@id":"VirtualFreeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514992,"/size":16,"@id":"sqlite3_column_double"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515008,"/size":32,"@id":"sqlite3_column_double"}

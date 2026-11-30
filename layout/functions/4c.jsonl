@@ -2,13 +2,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":81808,"/size":32,"@id":"?IsAsciiCharW@@YAHG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807824,"/size":288,"@id":"Beep"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365088,"/size":48,"@id":"CopyFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514112,"/size":32,"@id":"FmsFreeEnumerator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514096,"/size":48,"@id":"FmsFreeEnumerator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395392,"/size":240,"@id":"GetAppContainerAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87184,"/size":400,"@id":"GetCPHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696180,"/size":8208,"@id":"GetCharExpansion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":754480,"/size":168,"@id":"GetModuleBaseNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":832960,"/size":64,"@id":"HeapQueryInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500724,"/size":84,"@id":"IsQuirkGetData2WorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500808,"/size":88,"@id":"IsQuirkGetData2WorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291412,"/size":348,"@id":"MakeConstructedLocaleFromHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334448,"/size":96,"@id":"PathUnquoteSpacesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650112,"/size":64,"@id":"RtlpEdpEnabledStateChangedCallback"}

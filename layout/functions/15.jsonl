@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":490464,"/size":228,"@id":"RegLoadKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670992,"/size":32,"@id":"SHRegDeleteEmptyUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17248,"/size":80,"@id":"SetRoamingLastObservedChangeTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851792,"/size":64,"@id":"WTSEnumerateSessionsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851824,"/size":64,"@id":"WTSEnumerateSessionsExA"}
