@@ -11,3 +11,4 @@
 {"@id":"PSCreateItemStoresFromDelegate","symbol_ids":["PSCreateItemStoresFromDelegate"]}
 {"@id":"PathFindNextComponentW","symbol_ids":["PathFindNextComponentW"]}
 {"@id":"RsopLoggingEnabledInternal","symbol_ids":["RsopLoggingEnabledInternal"]}
+{"@id":"ucsdet_detect","symbol_ids":["ucsdet_detect","ucsdet_getName"]}
