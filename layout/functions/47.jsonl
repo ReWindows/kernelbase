@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":497776,"/size":32,"@id":"?CStdAsyncStubBuffer2_Connect@@YAJPEAUIRpcStubBuffer@@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497920,"/size":16,"@id":"?CStdAsyncStubBuffer2_Connect@@YAJPEAUIRpcStubBuffer@@PEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265464,"/size":148,"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717680,"/size":240,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":786752,"/size":112,"@id":"DebugActiveProcess"}

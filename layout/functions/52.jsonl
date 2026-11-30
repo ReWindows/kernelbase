@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":425564,"/size":36,"@id":"??$AutoPtrNtUmapViewOfSection@U_HEADER@DependencyMiniRepository@ARI@@@ARI@@YAXPEAU_HEADER@DependencyMiniRepository@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74280,"/size":68,"@id":"?DetectDots@URL@@QEAAKPEAPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497184,"/size":96,"@id":"?pcwum_StmCoalesceChunks@@YAJPEAPEAXPEAKPEAU_STM_STREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497200,"/size":96,"@id":"?pcwum_StmCoalesceChunks@@YAJPEAPEAXPEAKPEAU_STM_STREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254848,"/size":128,"@id":"AppContainerLookupMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624400,"/size":96,"@id":"BaseCheckAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450280,"/size":80,"@id":"BasepGetNameNonVolatile"}

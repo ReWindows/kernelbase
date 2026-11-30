@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":101552,"/size":208,"@id":"GetCurrentNlsCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380832,"/size":112,"@id":"GetFileSizeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392816,"/size":80,"@id":"GetLogicalDrives"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737888,"/size":176,"@id":"GetStateSettingsFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737920,"/size":176,"@id":"GetStateSettingsFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660288,"/size":96,"@id":"NlsCheckPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80208,"/size":1024,"@id":"PathCchCanonicalizeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427088,"/size":104,"@id":"QuirkIsEnabledForPackage3"}

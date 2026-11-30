@@ -2,7 +2,6 @@
 {"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z","symbol_ids":["?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z"]}
 {"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z","symbol_ids":["?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"]}
 {"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z"]}
-{"@id":"?VisitorCallback@Remover@?A0x9d07d426@@SAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?VisitorCallback@Remover@?A0x9d07d426@@SAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"CheckTokenCapability","symbol_ids":["CheckTokenCapability"]}
 {"@id":"DrawGadgetTree","symbol_ids":["DrawGadgetTree"]}
 {"@id":"FindFirstFileExA","symbol_ids":["FindFirstFileExA"]}

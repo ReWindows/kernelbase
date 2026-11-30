@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27224,"/size":92,"@id":"SetRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653296,"/size":16,"@id":"UrlIsNoHistoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490480,"/size":32,"@id":"__imp_load_EfsClientDuplicateEncryptionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491424,"/size":32,"@id":"api_ms_win_ntuser_sysparams_l1_1_0_ChangeDisplaySettingsExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491152,"/size":32,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmDriverAddW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491216,"/size":32,"@id":"api_ms_win_ntuser_sysparams_l1_1_0_ChangeDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491344,"/size":32,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmDriverAddW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107200,"/size":672,"@id":"lstrcmpiW"}

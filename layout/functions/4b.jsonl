@@ -19,6 +19,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":438256,"/size":320,"@id":"SHRegQueryInfoUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441888,"/size":112,"@id":"SetProcessShutdownParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641632,"/size":112,"@id":"StrCSpnIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826512,"/size":16,"@id":"WTSFreeMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826480,"/size":48,"@id":"WTSFreeMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494160,"/size":32,"@id":"__imp_load_AppxValidatePackages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492768,"/size":32,"@id":"__imp_load_TermsrvCreateRegEntry"}

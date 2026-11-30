@@ -1,9 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":754928,"/size":432,"@id":"?FindFirstFileW@Remover@?A0x57b13fad@@SAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10260,"/size":528,"@id":"?OpenMappingsRegistryKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624704,"/size":32,"@id":"BaseDumpAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421136,"/size":192,"@id":"BasepSetProcessPriorities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446672,"/size":32,"@id":"CalculateAspectRatio"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102464,"/size":112,"@id":"CharUpperBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817024,"/size":32,"@id":"CreateDUIWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817152,"/size":32,"@id":"CreateDUIWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425024,"/size":192,"@id":"GetApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":687920,"/size":140,"@id":"GetCurrencyFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266240,"/size":40,"@id":"GetLengthSid"}

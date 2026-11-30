@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":803744,"/size":384,"@id":"SetComputerNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239840,"/size":112,"@id":"StringCchLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40444,"/size":340,"@id":"_LoadGlobalCacheGeneration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491248,"/size":32,"@id":"api_ms_win_core_shutdown_l1_1_1_InitiateShutdownW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491456,"/size":32,"@id":"api_ms_win_core_shutdown_l1_1_1_InitiateShutdownW"}

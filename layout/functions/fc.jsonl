@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":172528,"/size":1168,"@id":"BasepCreateProcessParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380960,"/size":84,"@id":"DeleteTimerQueueTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111832,"/size":72,"@id":"GetInvariantSort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737600,"/size":176,"@id":"GetPublisherCacheFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737632,"/size":176,"@id":"GetPublisherCacheFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468864,"/size":48,"@id":"LeaveCriticalPolicySectionInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131008,"/size":1040,"@id":"LocalBaseRegQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209456,"/size":152,"@id":"PsmCreateKey"}
