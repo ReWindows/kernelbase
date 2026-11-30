@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":514592,"/size":16,"@id":"?SbFilterProcedure_GetFileVersion@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514624,"/size":16,"@id":"?SbFilterProcedure_GetFileVersion@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749204,"/size":100,"@id":"?StopWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":753392,"/size":252,"@id":"?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407784,"/size":360,"@id":"BasepAllocateActivationContextActivationBlock"}
@@ -13,9 +13,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":380352,"/size":48,"@id":"IsValidSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703472,"/size":284,"@id":"NotifyRedirectedStringChange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":783228,"/size":48,"@id":"PerfpGetStringSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516352,"/size":8,"@id":"SampGetHasNeverTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516400,"/size":8,"@id":"SampGetHasNeverTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372032,"/size":448,"@id":"SearchPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851552,"/size":36,"@id":"SqmGetMachineId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851584,"/size":36,"@id":"SqmGetMachineId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655272,"/size":69,"@id":"StringCopyWorkerA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460224,"/size":64,"@id":"WerUnregisterMemoryBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":853872,"/size":15,"@id":"WerpRestartApplication"}

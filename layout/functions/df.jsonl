@@ -4,12 +4,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":448368,"/size":84,"@id":"BasepTpIoFinalizationCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":815168,"/size":64,"@id":"GetThreadErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":801136,"/size":288,"@id":"NamedPipeEventEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516976,"/size":4,"@id":"PropVariantToInt64WithDefault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516096,"/size":4,"@id":"PropVariantToInt64WithDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468800,"/size":128,"@id":"PssDuplicateSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717744,"/size":32,"@id":"ReadConsoleInputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654128,"/size":144,"@id":"StrRChrIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654272,"/size":160,"@id":"StrSpnA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517712,"/size":10,"@id":"WSCDeinstallProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517696,"/size":10,"@id":"WSCDeinstallProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718864,"/size":28,"@id":"WriteConsoleInputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506160,"/size":32,"@id":"__imp_load_UnregisterGPNotificationInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513168,"/size":128,"@id":"__tailMerge_ext_ms_win_com_psmregister_l1_2_1_dll"}
