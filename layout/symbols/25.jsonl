@@ -50,6 +50,7 @@
 {"/rva":2155872,"/size":0,"/vaddr":6444606816,"@id":"??_C@_0BN@FHJABNEK@GetEnrollmentPartnerOpaqueID@"}
 {"/rva":2336560,"/size":0,"/vaddr":6444787504,"@id":"??_C@_0BN@FNBDJEBO@SLPersistApplicationPolicies@"}
 {"/rva":2360888,"/size":0,"/vaddr":6444811832,"@id":"??_C@_0BN@GCALCJJM@GetThreadDpiAwarenessContext@"}
+{"/rva":2143720,"/size":0,"/vaddr":6444594664,"@id":"??_C@_0BN@IGNLKJFL@NgcGetLogonDecryptionKeyName@"}
 {"/rva":1937528,"/size":0,"/vaddr":6444388472,"@id":"??_C@_0BO@DDFFOKPE@BluetoothFindBrowseGroupClose@"}
 {"/rva":2156048,"/size":0,"/vaddr":6444606992,"@id":"??_C@_0BO@DKNLPFAH@GatherAutoLogEventsFromMobile@"}
 {"/rva":2425776,"/size":0,"/vaddr":6444876720,"@id":"??_C@_0BO@HOGJPLGD@WFDCancelConnectorPairWithOOB@"}

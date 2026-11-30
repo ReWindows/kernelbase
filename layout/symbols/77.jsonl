@@ -78,6 +78,7 @@
 {"/rva":1853960,"/size":0,"/vaddr":6444304904,"@id":"??_C@_1DC@KMLDAMOK@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAA?$AAp?$AAp?$AA_?$AAc?$AAw?$AA5?$AAn@"}
 {"/rva":2490368,"/size":0,"/vaddr":6444941312,"@id":"??_C@_1HA@EPCJMEAH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1500928,"/size":0,"/vaddr":6443951872,"@id":"?Backslash@PathHelpers@Common@@2UCOMMON_STRING@2@B"}
+{"/rva":2662272,"/size":0,"/vaddr":6445113216,"@id":"?DecryptionCipher@?1??WarbirdUmGetDecryptionCipher@@9@4PAEA"}
 {"/rva":148180,"/size":76,"/vaddr":6442599124,"@id":"?FreeSidsInSidArray@ReservedForLocalUse@@YAXPEAPEAXKH@Z"}
 {"/rva":968328,"/size":156,"/vaddr":6443419272,"@id":"?UpdateLoaderAlternatePath@Globals@ARI@@SAJXZ"}
 {"/rva":371756,"/size":0,"/vaddr":6442822700,"@id":"?WerpHeapFree@@YAHPEAU_WER_HEAP_MAIN_HEADER@@PEAX@Z"}
