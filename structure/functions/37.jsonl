@@ -28,6 +28,7 @@
 {"@id":"DxcCreateInstance","symbol_ids":["DxcCreateInstance"]}
 {"@id":"EventWriteString","symbol_ids":["EventWriteString"]}
 {"@id":"FaxSetRoutingInfoA","symbol_ids":["FaxSetRoutingInfoA"]}
+{"@id":"FreeGameConfigStoreClient","symbol_ids":["FreeGameConfigStoreClient"]}
 {"@id":"GetDebug","symbol_ids":["GetDebug"]}
 {"@id":"GetFileAttributesExA","symbol_ids":["GetFileAttributesExA"]}
 {"@id":"GetFormW","symbol_ids":["GetFormW","GetPrinterDriverW"]}

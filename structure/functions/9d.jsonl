@@ -12,6 +12,7 @@
 {"@id":"CertCreateSelfSignCertificate","symbol_ids":["CertCreateSelfSignCertificate"]}
 {"@id":"CopyFile2","symbol_ids":["CopyFile2"]}
 {"@id":"CreateAppContainerProfileInternal","symbol_ids":["CreateAppContainerProfileInternal"]}
+{"@id":"CreateGameConfigStoreClient","symbol_ids":["CreateGameConfigStoreClient"]}
 {"@id":"CreateTransactionManager","symbol_ids":["CreateTransactionManager"]}
 {"@id":"CreateURLMonikerEx2","symbol_ids":["CreateURLMonikerEx2"]}
 {"@id":"DismGetDrivers","symbol_ids":["DismGetDrivers"]}

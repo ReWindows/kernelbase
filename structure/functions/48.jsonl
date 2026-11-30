@@ -53,6 +53,7 @@
 {"@id":"SetCalendarInfoW","symbol_ids":["SetCalendarInfoW"]}
 {"@id":"SetHandleAccess","symbol_ids":["SetHandleAccess"]}
 {"@id":"SetProcessMousewheelRoutingMode","symbol_ids":["SetProcessMousewheelRoutingMode"]}
+{"@id":"SspiSetChannelBindingFlags","symbol_ids":["SspiSetChannelBindingFlags"]}
 {"@id":"SystemFunction013","symbol_ids":["SystemFunction013","SystemFunction015"]}
 {"@id":"UuidEqual","symbol_ids":["UuidEqual"]}
 {"@id":"WTSSetRenderHint","symbol_ids":["WTSSetRenderHint","WinStationSetRenderHint"]}
