@@ -1,4 +1,3 @@
-{"@id":"<lambda_de9d55d79e5cbb17c79eb3549afdcdb6>::operator()","symbol_ids":["<lambda_de9d55d79e5cbb17c79eb3549afdcdb6>::operator()"]}
 {"@id":"??$str_printf_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@PEBGZZ","symbol_ids":["??$str_printf_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@PEBGZZ"]}
 {"@id":"??1?$wnf_subscription_state@Uon_last_process_promotion_payload@fc@@@details@wil@@UEAA@XZ","symbol_ids":["??1?$wnf_subscription_state@Uon_last_process_promotion_payload@fc@@@details@wil@@UEAA@XZ"]}
 {"@id":"??Mtip2@@YA_NAEBUAggregateReportId@0@0@Z","symbol_ids":["??Mtip2@@YA_NAEBUAggregateReportId@0@0@Z"]}
@@ -14,4 +13,3 @@
 {"@id":"ReadConsoleInputExW","symbol_ids":["ReadConsoleInputExW"]}
 {"@id":"SetLastError","symbol_ids":["SetLastError"]}
 {"@id":"exit","symbol_ids":["exit"]}
-{"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification","symbol_ids":["wil_details_RtlRegisterFeatureConfigurationChangeNotification"]}

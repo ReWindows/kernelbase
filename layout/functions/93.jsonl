@@ -1,26 +1,27 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1203132,"/size":2027,"@id":"<lambda_ab847ca6ef09e7e9991c2922a5556920>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146132,"/size":108,"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1468652,"/size":260,"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1504144,"/size":96,"@id":"??$_Make_heap_unchecked@PEAIU?$less@X@std@@@std@@YAXPEAI0U?$less@X@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641980,"/size":992,"@id":"?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1224304,"/size":48,"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1096016,"/size":48,"@id":"BaseFreeAppCompatDataForProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1161664,"/size":352,"@id":"BasepCsvEnableDirectIO"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059880,"/size":376,"@id":"BasepInitializeNtCopyChunkContexts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803536,"/size":2096,"@id":"BasepLoadLibraryAsDataFileInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1149648,"/size":128,"@id":"CreateEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1613068,"/size":48,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1158576,"/size":140,"@id":"GetCurrentPackageContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526352,"/size":104,"@id":"GetSortHashValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809788,"/size":200,"@id":"IsValidCurrencyFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1638752,"/size":11,"@id":"LsCreateContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334048,"/size":1792,"@id":"PathCchCombineEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766944,"/size":96,"@id":"QueryUnbiasedInterruptTimePrecise"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1563808,"/size":352,"@id":"ReclaimVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1154640,"/size":212,"@id":"RtlStringCchCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":944336,"/size":112,"@id":"SHCoCreateInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1604016,"/size":304,"@id":"SetupComm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1082560,"/size":172,"@id":"SubscribeStateChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1099368,"/size":184,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1372304,"/size":73,"@id":"wil::details::ScopeExitFn<<lambda_2d2d99d07462886260c774614ead2742> >::~ScopeExitFn<<lambda_2d2d99d07462886260c774614ead2742> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1405920,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_b4fe8c3f041ef704305c8b82ba7af9fb> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1192540,"/size":2027,"@id":"<lambda_ab847ca6ef09e7e9991c2922a5556920>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664368,"/size":108,"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1475724,"/size":260,"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1511216,"/size":96,"@id":"??$_Make_heap_unchecked@PEAIU?$less@X@std@@@std@@YAXPEAI0U?$less@X@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679328,"/size":872,"@id":"?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1213408,"/size":48,"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1364548,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DynamicDependency_LogPackageGraphChanges2@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069904,"/size":48,"@id":"BaseFreeAppCompatDataForProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1148384,"/size":352,"@id":"BasepCsvEnableDirectIO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1034344,"/size":376,"@id":"BasepInitializeNtCopyChunkContexts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244064,"/size":2096,"@id":"BasepLoadLibraryAsDataFileInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1135920,"/size":128,"@id":"CreateEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1620428,"/size":48,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1144784,"/size":140,"@id":"GetCurrentPackageContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595328,"/size":104,"@id":"GetSortHashValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778092,"/size":200,"@id":"IsValidCurrencyFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1646240,"/size":11,"@id":"LsCreateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282704,"/size":1792,"@id":"PathCchCombineEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758768,"/size":96,"@id":"QueryUnbiasedInterruptTimePrecise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1571008,"/size":352,"@id":"ReclaimVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1140720,"/size":212,"@id":"RtlStringCchCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":917696,"/size":112,"@id":"SHCoCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1611376,"/size":304,"@id":"SetupComm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1072304,"/size":168,"@id":"SubscribeStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1073432,"/size":184,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1375604,"/size":73,"@id":"wil::details::ScopeExitFn<<lambda_2d2d99d07462886260c774614ead2742> >::~ScopeExitFn<<lambda_2d2d99d07462886260c774614ead2742> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1412992,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_b4fe8c3f041ef704305c8b82ba7af9fb> >::NotifyFailure"}

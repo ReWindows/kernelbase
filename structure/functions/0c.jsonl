@@ -1,3 +1,5 @@
+{"@id":"<lambda_08996afcfe73c7ef3853f1da34205b74>::operator()","symbol_ids":["<lambda_08996afcfe73c7ef3853f1da34205b74>::operator()"]}
+{"@id":"<lambda_59fa14f92ee8f3295a10b36e67501e47>::operator()","symbol_ids":["<lambda_59fa14f92ee8f3295a10b36e67501e47>::operator()"]}
 {"@id":"??4?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@QEAAAEAV01@$$QEAV01@@Z"]}
 {"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z","symbol_ids":["?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z","CreateDUIWrapperEx"]}
 {"@id":"?Enumerate@TipRegistryStorage@details@tip2@@QEAA?AV?$vector@UTestIdentifierAndProps@details@tip2@@U?$allocator@UTestIdentifierAndProps@details@tip2@@@details_abi@3@@std@@I@Z","symbol_ids":["?Enumerate@TipRegistryStorage@details@tip2@@QEAA?AV?$vector@UTestIdentifierAndProps@details@tip2@@U?$allocator@UTestIdentifierAndProps@details@tip2@@@details_abi@3@@std@@I@Z"]}

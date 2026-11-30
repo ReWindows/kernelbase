@@ -1,3 +1,4 @@
+{"@id":"<lambda_b984e0fe81345f8fc9fee5ff3fb8dcff>::operator()","symbol_ids":["<lambda_b984e0fe81345f8fc9fee5ff3fb8dcff>::operator()"]}
 {"@id":"??$?HDU?$char_traits@D@std@@V?$allocator@D@1@@std@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@QEBD$$QEAV10@@Z","symbol_ids":["??$?HDU?$char_traits@D@std@@V?$allocator@D@1@@std@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@QEBD$$QEAV10@@Z"]}
 {"@id":"??$ReportFailure_NtStatus@$01@details@wil@@YAJPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_NtStatus@$01@details@wil@@YAJPEAXIPEBD110J@Z"]}
 {"@id":"?LookupDisplayNameFromRegistry@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupDisplayNameFromRegistry@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z"]}
@@ -15,6 +16,7 @@
 {"@id":"DeleteEnclave","symbol_ids":["DeleteEnclave"]}
 {"@id":"DsAddressToSiteNamesExW","symbol_ids":["DsAddressToSiteNamesExW"]}
 {"@id":"FatalAppExitA","symbol_ids":["FatalAppExitA"]}
+{"@id":"Feature_Servicing_LargeAddressAwareShim__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_Servicing_LargeAddressAwareShim__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"FindFirstFileA","symbol_ids":["FindFirstFileA"]}
 {"@id":"FindFirstFileW","symbol_ids":["FindFirstFileW"]}
 {"@id":"GetConsoleTitleW","symbol_ids":["GetConsoleTitleW"]}

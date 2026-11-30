@@ -22,4 +22,3 @@
 {"@id":"StrRStrIW","symbol_ids":["StrRStrIW"]}
 {"@id":"TlsGetValue","symbol_ids":["TlsGetValue"]}
 {"@id":"WebCrypto_GenerateIEKey","symbol_ids":["WebCrypto_GenerateIEKey"]}
-{"@id":"wil_details_GetNtDllProcedureAddress","symbol_ids":["wil_details_GetNtDllProcedureAddress"]}

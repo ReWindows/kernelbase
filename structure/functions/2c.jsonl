@@ -19,4 +19,5 @@
 {"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation","symbol_ids":["TraceLoggingRegisterEx_EventRegister_EventSetInformation"]}
 {"@id":"ValStateInitialize","symbol_ids":["ValStateInitialize"]}
 {"@id":"WriteProcessMemory","symbol_ids":["WriteProcessMemory"]}
+{"@id":"__imp_load_BaseMarkProcessTokenForInstallers","symbol_ids":["__imp_load_BaseMarkProcessTokenForInstallers"]}
 {"@id":"uregex_find","symbol_ids":["uregex_find"]}

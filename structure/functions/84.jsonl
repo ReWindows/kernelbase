@@ -24,4 +24,3 @@
 {"@id":"UrlCreateFromPathA","symbol_ids":["UrlCreateFromPathA"]}
 {"@id":"WdiGetQueuedResolutionAudience","symbol_ids":["WdiGetQueuedResolutionAudience"]}
 {"@id":"__imp_load_SRGetPackageDependencyInformation","symbol_ids":["__imp_load_SRGetPackageDependencyInformation"]}
-{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_3d8ca75d6a2d765c8fddc6f6b71d757e> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_3d8ca75d6a2d765c8fddc6f6b71d757e> >::NotifyFailure"]}

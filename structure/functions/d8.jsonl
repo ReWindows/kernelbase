@@ -11,6 +11,7 @@
 {"@id":"CharNextExA#1","symbol_ids":["CharNextExA"]}
 {"@id":"CoAddRefServerProcess","symbol_ids":["CoAddRefServerProcess","GetVersionExW_WinBLUE","HBA_GetAdapterAttributes","HBA_GetAdapterName","HBA_GetAdapterPortAttributes","SHSysErrorMessageBox","ShellReturnToWelcome","SwitchedGetFileVersionInfo_WinBLUE"]}
 {"@id":"EqualDomainSid","symbol_ids":["EqualDomainSid"]}
+{"@id":"Feature_ShadowAdminAppCompat__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_ShadowAdminAppCompat__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"FillConsoleOutput","symbol_ids":["FillConsoleOutput"]}
 {"@id":"GetNumaNodeProcessorMaskEx","symbol_ids":["GetNumaNodeProcessorMaskEx"]}
 {"@id":"GetPtrCalDataArray","symbol_ids":["GetPtrCalDataArray"]}

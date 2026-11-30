@@ -22,3 +22,4 @@
 {"@id":"VirtualAlloc2","symbol_ids":["VirtualAlloc2"]}
 {"@id":"_OpenMuiStringCache","symbol_ids":["_OpenMuiStringCache"]}
 {"@id":"midiOutOpen","symbol_ids":["midiOutOpen"]}
+{"@id":"wil::details::lambda_call<<lambda_f121479452c188dcdba97722e74ab8aa> >::~lambda_call<<lambda_f121479452c188dcdba97722e74ab8aa> >","symbol_ids":["wil::details::lambda_call<<lambda_f121479452c188dcdba97722e74ab8aa> >::~lambda_call<<lambda_f121479452c188dcdba97722e74ab8aa> >"]}

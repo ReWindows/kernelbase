@@ -1,4 +1,3 @@
-{"@id":"<lambda_6b901140ae3fffaee4e35dd6bafc0b02>::operator()","symbol_ids":["<lambda_6b901140ae3fffaee4e35dd6bafc0b02>::operator()"]}
 {"@id":"??$?RV?$nvp@AEAN@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAN@1@@Z","symbol_ids":["??$?RV?$nvp@AEAN@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAN@1@@Z"]}
 {"@id":"??$IsCharacterValid@G@ReservedForLocalUse@@YA_NG@Z","symbol_ids":["??$IsCharacterValid@G@ReservedForLocalUse@@YA_NG@Z"]}
 {"@id":"??0um_io_ring@ioring_impl@@QEAA@XZ","symbol_ids":["??0um_io_ring@ioring_impl@@QEAA@XZ"]}
@@ -21,3 +20,4 @@
 {"@id":"WerpRegisterFile$fin$0","symbol_ids":["WerpRegisterFile$fin$0"]}
 {"@id":"_DeleteElement#1","symbol_ids":["_DeleteElement"]}
 {"@id":"_invalid_parameter_noinfo_noreturn","symbol_ids":["_invalid_parameter_noinfo_noreturn"]}
+{"@id":"wil::details::lambda_call<<lambda_7fe577f9b04e2cee25f82b8e2ce634de> >::~lambda_call<<lambda_7fe577f9b04e2cee25f82b8e2ce634de> >","symbol_ids":["wil::details::lambda_call<<lambda_7fe577f9b04e2cee25f82b8e2ce634de> >::~lambda_call<<lambda_7fe577f9b04e2cee25f82b8e2ce634de> >"]}

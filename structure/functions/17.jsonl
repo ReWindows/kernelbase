@@ -18,3 +18,4 @@
 {"@id":"SetUserOverrideSparse","symbol_ids":["SetUserOverrideSparse"]}
 {"@id":"UrlGetPartA","symbol_ids":["UrlGetPartA"]}
 {"@id":"__imp_load_BaseWriteErrorElevationRequiredEvent","symbol_ids":["__imp_load_BaseWriteErrorElevationRequiredEvent"]}
+{"@id":"wil::details::lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >::~lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >","symbol_ids":["wil::details::lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >::~lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >"]}
