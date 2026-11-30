@@ -2,6 +2,7 @@
 {"@id":"?SubscribeFeaturePropertyCacheToEnabledStateChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeaturePropertyCache@@W4wil_FeatureChangeTime@@@Z","symbol_ids":["?SubscribeFeaturePropertyCacheToEnabledStateChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeaturePropertyCache@@W4wil_FeatureChangeTime@@@Z"]}
 {"@id":"DnsHostnameToComputerNameExW","symbol_ids":["DnsHostnameToComputerNameExW"]}
 {"@id":"FreeLibrary","symbol_ids":["FreeLibrary"]}
+{"@id":"GetInternalJapaneseErasCount","symbol_ids":["GetInternalJapaneseErasCount"]}
 {"@id":"GetStringTypeExW","symbol_ids":["GetStringTypeExW"]}
 {"@id":"InternetTimeToSystemTimeA","symbol_ids":["InternetTimeToSystemTimeA"]}
 {"@id":"MakeNamedLocaleHashNode","symbol_ids":["MakeNamedLocaleHashNode"]}
