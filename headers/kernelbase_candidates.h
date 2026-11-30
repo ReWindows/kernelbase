@@ -85,6 +85,7 @@
 #include "utilities/REDIRECTION_DLL.h"
 #include "utilities/SECURITY_CONTEXT.h"
 #include "utilities/AutoHandleHKEY.h"
+#include "utilities/AutoRtlReaderLock.h"
 #include "utilities/Base32Encoding.h"
 #include "utilities/BcryptLibrary.h"
 #include "utilities/PathHelpers.h"
