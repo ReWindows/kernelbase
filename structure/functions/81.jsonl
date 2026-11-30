@@ -17,7 +17,7 @@
 {"@id":"DPA_Clone#1","symbol_ids":["DPA_Clone"]}
 {"@id":"DafCloseInboundContext","symbol_ids":["DafCloseInboundContext"]}
 {"@id":"DevCreateObjectQueryEx","symbol_ids":["DevCreateObjectQueryEx"]}
-{"@id":"DnsApiRealloc","symbol_ids":["DnsApiRealloc"]}
+{"@id":"DnsApiRealloc","symbol_ids":["DnsApiRealloc","EnclaveAttestationConfigure"]}
 {"@id":"DnsGetPolicyTableInfo","symbol_ids":["DnsGetPolicyTableInfo","DnsGetPolicyTableInfoPrivate"]}
 {"@id":"Dns_CreateSocketEx","symbol_ids":["Dns_CreateSocketEx"]}
 {"@id":"EndDialog","symbol_ids":["EndDialog"]}

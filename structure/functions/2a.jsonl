@@ -17,7 +17,7 @@
 {"@id":"CryptXmlOpenToEncode","symbol_ids":["CryptXmlOpenToEncode"]}
 {"@id":"DPA_GetPtrIndex#1","symbol_ids":["DPA_GetPtrIndex"]}
 {"@id":"DelNodeA","symbol_ids":["DelNodeA"]}
-{"@id":"DnsApiSetDebugGlobals","symbol_ids":["DnsApiSetDebugGlobals","NDRCContextBinding","ToplEdgeGetFromVertex","ToplEdgeGetToVertex","ToplGetAlwaysSchedule","ToplIterGetObject","ToplVertexGetParent"]}
+{"@id":"DnsApiSetDebugGlobals","symbol_ids":["DnsApiSetDebugGlobals","EnclaveAttestationAttest","EnclaveAttestationCloseSession","EnclaveAttestationGetReport","NDRCContextBinding","ToplEdgeGetFromVertex","ToplEdgeGetToVertex","ToplGetAlwaysSchedule","ToplIterGetObject","ToplVertexGetParent"]}
 {"@id":"DnsNameCompare_A","symbol_ids":["DnsNameCompare_A","DnsNameCompare_UTF8","sqlite3_strglob","sqlite3_stricmp"]}
 {"@id":"DoAssert","symbol_ids":["DoAssert"]}
 {"@id":"DwmpStopVirtualMonitorCapture","symbol_ids":["DwmpStopVirtualMonitorCapture"]}

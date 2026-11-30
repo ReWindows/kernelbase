@@ -5,6 +5,7 @@
 {"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ","symbol_ids":["?NotifyFragment@URL_STRING@@QEAAXXZ"]}
 {"@id":"?WerpStringIsValidXmlElementName@@YAHPEBG@Z","symbol_ids":["?WerpStringIsValidXmlElementName@@YAHPEBG@Z"]}
 {"@id":"AccountsMgmtQueryAccountProperties","symbol_ids":["AccountsMgmtQueryAccountProperties"]}
+{"@id":"AttestationCreateSession","symbol_ids":["AttestationCreateSession"]}
 {"@id":"AuthzInitializeCompoundContext","symbol_ids":["AuthzInitializeCompoundContext"]}
 {"@id":"BCryptEnumProviders","symbol_ids":["BCryptEnumProviders"]}
 {"@id":"BaseFreeAppCompatDataForProcess","symbol_ids":["BaseFreeAppCompatDataForProcess"]}

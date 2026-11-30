@@ -28,6 +28,7 @@
 {"@id":"GetSecurityDescriptorOwner","symbol_ids":["GetSecurityDescriptorOwner"]}
 {"@id":"GetUserNameExW","symbol_ids":["GetUserNameExW"]}
 {"@id":"IdentifyMIMEType","symbol_ids":["IdentifyMIMEType"]}
+{"@id":"InitializeAttestationLibrary","symbol_ids":["InitializeAttestationLibrary"]}
 {"@id":"InvCacheOpenVerProvider","symbol_ids":["InvCacheOpenVerProvider"]}
 {"@id":"IsDeviceVirtual","symbol_ids":["IsDeviceVirtual"]}
 {"@id":"JetReadFile","symbol_ids":["JetReadFile"]}
