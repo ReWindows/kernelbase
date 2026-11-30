@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":501552,"/size":32,"@id":"__imp_load_RemoteRegQueryInfoKeyWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504544,"/size":32,"@id":"__imp_load_ResourceManagerQueueIsResourceReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507616,"/size":128,"@id":"__tailMerge_ext_ms_win_advapi32_ntmarta_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722080,"/size":32,"@id":"atexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721952,"/size":32,"@id":"atexit"}
