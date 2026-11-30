@@ -1,28 +1,28 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":781332,"/size":444,"@id":"?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124472,"/size":155,"@id":"?ValidateSettingNodes@StateAtom@@QEBAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453920,"/size":48,"@id":"AddAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444468,"/size":60,"@id":"CallNamedDateTimeEnumProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059056,"/size":36,"@id":"CryptHashCertificate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548512,"/size":272,"@id":"CtrlRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1009376,"/size":48,"@id":"DeleteEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537760,"/size":19,"@id":"DsAddressToSiteNamesExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505648,"/size":288,"@id":"ExtensionProgIdExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1029808,"/size":144,"@id":"FatalAppExitA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376096,"/size":368,"@id":"FindFirstFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177312,"/size":48,"@id":"FindFirstFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46720,"/size":208,"@id":"GetConsoleTitleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588164,"/size":37,"@id":"GetFileVersionInfoExW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484560,"/size":32,"@id":"GetSidLengthRequired"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557728,"/size":176,"@id":"GetWindowsAccountDomainSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562608,"/size":96,"@id":"LocalOpenCurrentConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1062784,"/size":46,"@id":"NetpCreateProvisioningPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":988640,"/size":32,"@id":"ReadConsoleInputW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1065216,"/size":16,"@id":"SHGetFolderPathW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539280,"/size":11,"@id":"SampLogPrint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417360,"/size":224,"@id":"SetEnvironmentStringsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300716,"/size":968,"@id":"VerifyParametersAndGetEffectivePackageMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573392,"/size":139,"@id":"__imp_load_BasepNotifyLoadStringResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571872,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537344,"/size":16,"@id":"ubrk_getLocaleByType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":941024,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_fc89b60f8941b33968cefd2238982890> >::NotifyFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":884148,"/size":90,"@id":"wil::details::lambda_call<<lambda_0c0772d7404248102fe597848284555b> >::~lambda_call<<lambda_0c0772d7404248102fe597848284555b> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785732,"/size":444,"@id":"?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162376,"/size":155,"@id":"?ValidateSettingNodes@StateAtom@@QEBAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455792,"/size":48,"@id":"AddAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446340,"/size":60,"@id":"CallNamedDateTimeEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063856,"/size":36,"@id":"CryptHashCertificate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549328,"/size":272,"@id":"CtrlRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1014176,"/size":48,"@id":"DeleteEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538576,"/size":19,"@id":"DsAddressToSiteNamesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507184,"/size":288,"@id":"ExtensionProgIdExists"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1034608,"/size":144,"@id":"FatalAppExitA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354384,"/size":368,"@id":"FindFirstFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215216,"/size":48,"@id":"FindFirstFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84624,"/size":208,"@id":"GetConsoleTitleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592712,"/size":37,"@id":"GetFileVersionInfoExW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486192,"/size":32,"@id":"GetSidLengthRequired"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558544,"/size":176,"@id":"GetWindowsAccountDomainSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563424,"/size":96,"@id":"LocalOpenCurrentConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067584,"/size":46,"@id":"NetpCreateProvisioningPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":993440,"/size":32,"@id":"ReadConsoleInputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1070016,"/size":16,"@id":"SHGetFolderPathW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540096,"/size":11,"@id":"SampLogPrint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419232,"/size":224,"@id":"SetEnvironmentStringsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384092,"/size":968,"@id":"VerifyParametersAndGetEffectivePackageMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574208,"/size":139,"@id":"__imp_load_BasepNotifyLoadStringResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572688,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538160,"/size":16,"@id":"ubrk_getLocaleByType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":945824,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_fc89b60f8941b33968cefd2238982890> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":888548,"/size":90,"@id":"wil::details::lambda_call<<lambda_0c0772d7404248102fe597848284555b> >::~lambda_call<<lambda_0c0772d7404248102fe597848284555b> >"}

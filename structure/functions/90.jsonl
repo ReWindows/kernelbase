@@ -1,6 +1,7 @@
 {"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z","symbol_ids":["?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z","ARI::DependencyMiniRepository::BuildFilenameForPackageForUserSid"]}
 {"@id":"?CheckBuiltInAccountUser@@YAJAEA_N@Z","symbol_ids":["?CheckBuiltInAccountUser@@YAJAEA_N@Z"]}
 {"@id":"?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_Servicing_2008c_27529029@@@wil@@CAX_NW4ReportingKind@2@_K@Z","symbol_ids":["?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_Servicing_2008c_27529029@@@wil@@CAX_NW4ReportingKind@2@_K@Z"]}
 {"@id":"?wil_details_SetPropertyFlagCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetPropertyFlagCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"]}
 {"@id":"BaseFormatObjectAttributes","symbol_ids":["BaseFormatObjectAttributes"]}
 {"@id":"GetCurrentPackageApplicationResourcesContext","symbol_ids":["GetCurrentPackageApplicationResourcesContext"]}
