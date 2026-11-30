@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":870180,"/size":193,"@id":"<lambda_0882bd4eda7f1c235aae315055deb4f7>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778936,"/size":108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":870132,"/size":193,"@id":"<lambda_0882bd4eda7f1c235aae315055deb4f7>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778888,"/size":108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262800,"/size":12,"@id":"?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18540,"/size":148,"@id":"?SetSize@ShStrA@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283340,"/size":132,"@id":"BasepUpdateProcessParametersField"}
@@ -9,13 +9,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":128080,"/size":496,"@id":"DeviceIoControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539952,"/size":6,"@id":"DirUnBind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488048,"/size":280,"@id":"DoFormatNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":783864,"/size":464,"@id":"GetConstructedRegionName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783816,"/size":464,"@id":"GetConstructedRegionName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505472,"/size":48,"@id":"LocalOpenCurrentUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462736,"/size":144,"@id":"PathCchRemoveExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":954880,"/size":128,"@id":"PcwSendNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":954832,"/size":128,"@id":"PcwSendNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461216,"/size":80,"@id":"PostQueuedCompletionStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800880,"/size":48,"@id":"QsortStringcompareFunc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800832,"/size":48,"@id":"QsortStringcompareFunc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576560,"/size":3,"@id":"SampDeriveMostBasicDsClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795368,"/size":60,"@id":"SetUserInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795320,"/size":60,"@id":"SetUserInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393332,"/size":172,"@id":"_ExpandRegString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562466,"/size":18,"@id":"__imp_load_BaseCheckAppcompatCacheWorker"}

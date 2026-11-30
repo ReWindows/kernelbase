@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":79332,"/size":386,"@id":"?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779904,"/size":96,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779856,"/size":96,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309280,"/size":188,"@id":"BasepSelectReadyChunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1055152,"/size":48,"@id":"FaxFreeSenderInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239936,"/size":80,"@id":"GetRcConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105296,"/size":128,"@id":"RtlStringCchPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":908336,"/size":48,"@id":"SetProtocolProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773984,"/size":352,"@id":"UrlApplySchemeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":936960,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_775f83007c9fe9420d4fb29af856a389> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":908288,"/size":48,"@id":"SetProtocolProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773936,"/size":352,"@id":"UrlApplySchemeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936912,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_775f83007c9fe9420d4fb29af856a389> >::NotifyFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424692,"/size":108,"@id":"wil_details_ModifyFeatureData"}

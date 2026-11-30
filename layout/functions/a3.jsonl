@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":898168,"/size":128,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":898120,"/size":128,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370424,"/size":72,"@id":"?Reset@ShStrW@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":990560,"/size":112,"@id":"AddAuditAccessAceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":977100,"/size":276,"@id":"AddConsoleAliasInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":990512,"/size":112,"@id":"AddAuditAccessAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":977052,"/size":276,"@id":"AddConsoleAliasInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1058912,"/size":15,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743264,"/size":128,"@id":"CharPrevExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796864,"/size":112,"@id":"EnumCalendarInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743216,"/size":128,"@id":"CharPrevExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796816,"/size":112,"@id":"EnumCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277172,"/size":228,"@id":"EnumStateGetNextEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507616,"/size":96,"@id":"GetVolumeNameForVolumeMountPointW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584456,"/size":32,"@id":"GlobalAlloc$filt$0"}

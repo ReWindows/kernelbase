@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":769684,"/size":292,"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769636,"/size":292,"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39724,"/size":352,"@id":"?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114220,"/size":301,"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1050264,"/size":488,"@id":"BaseRegQueryAndMergeValues"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":141376,"/size":976,"@id":"MapPredefinedHandleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532992,"/size":108,"@id":"QuirkIsEnabledForPackage4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1057680,"/size":10,"@id":"SafeArrayAllocDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":986640,"/size":112,"@id":"SetConsoleCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":986592,"/size":112,"@id":"SetConsoleCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429808,"/size":112,"@id":"VirtualProtect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577558,"/size":32,"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"}

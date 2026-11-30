@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":56928,"/size":117,"@id":"?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243228,"/size":182,"@id":"?GetDigest@CryptoProvider@Common@@QEAAJPEAUCOMMON_BYTES@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":882412,"/size":76,"@id":"?IsInRange@StateFileTime@@SA_NAEBU_FILETIME@@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":899060,"/size":128,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":882364,"/size":76,"@id":"?IsInRange@StateFileTime@@SA_NAEBU_FILETIME@@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":899012,"/size":128,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335456,"/size":172,"@id":"?LogInformation@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70116,"/size":71,"@id":"?OpenProcessIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96792,"/size":158,"@id":"?SetCapacity@ByteBuffer@Common@@QEAAJK@Z"}
@@ -11,14 +11,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1061328,"/size":35,"@id":"CoInternetParseIUri"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1056368,"/size":15,"@id":"CoInternetQueryFeatureDWORDDeprecated"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529088,"/size":96,"@id":"EnumDateFormatsExEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766848,"/size":240,"@id":"GetAcceptLanguagesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766800,"/size":240,"@id":"GetAcceptLanguagesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103580,"/size":308,"@id":"InsertLocaleHashNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1018896,"/size":128,"@id":"LocalFileTimeToLocalSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1018848,"/size":128,"@id":"LocalFileTimeToLocalSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1056864,"/size":29,"@id":"MimeOleParseMhtmlUrl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438880,"/size":64,"@id":"QuirkIsEnabled3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531236,"/size":76,"@id":"SafeMultToUShort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213456,"/size":128,"@id":"StringCchCopyNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742848,"/size":16,"@id":"WerRegisterAdditionalProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742800,"/size":16,"@id":"WerRegisterAdditionalProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540736,"/size":10,"@id":"WinBioGetEnabledSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579068,"/size":32,"@id":"`WerpValidateHeapSignature'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424368,"/size":124,"@id":"wil_details_FeaturePropertyCache_ReportUsageToServiceDirect"}
