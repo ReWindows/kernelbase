@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 2001021843U || rva >= image_size) return nullptr;
+if (live_timestamp != 177944830U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "daf22e8c3b6e5bb5f6ac7f4a2ec55756e91dd38813a74286d23d65e5dbbaa9a5"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "af0cb430d7818b349a0a7760d0f7d961db2f716cb8ef1448c66da317acaf531e"; }
 
 // RVA 0x35F0; ?EtwGetPackageStatusError@Internal@ARI@@YAXPEBGJ@Z; PDB internal.
 inline void Internal_EtwGetPackageStatusError(void* self, const void* p0, std::int32_t p1) {
