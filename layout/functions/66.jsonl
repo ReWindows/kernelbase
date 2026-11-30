@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":927564,"/size":44,"@id":"??$IsCharacterValid@D@ReservedForLocalUse@@YA_ND@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":892768,"/size":64,"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798640,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756208,"/size":144,"@id":"DsCrackNamesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753616,"/size":128,"@id":"GetAppliedGPOListInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508928,"/size":96,"@id":"GetIsWdagEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550864,"/size":64,"@id":"GetLargestConsoleWindowSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499952,"/size":560,"@id":"GetPerformanceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928492,"/size":44,"@id":"??$IsCharacterValid@D@ReservedForLocalUse@@YA_ND@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893696,"/size":64,"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799568,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757136,"/size":144,"@id":"DsCrackNamesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754544,"/size":128,"@id":"GetAppliedGPOListInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509936,"/size":96,"@id":"GetIsWdagEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552096,"/size":64,"@id":"GetLargestConsoleWindowSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500960,"/size":560,"@id":"GetPerformanceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31680,"/size":12,"@id":"IncrementPackageStatusVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":970780,"/size":504,"@id":"KSetIsUnlockSettingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1074240,"/size":26,"@id":"PSLookupPropertyHandlerCLSIDAndPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399008,"/size":112,"@id":"PathRemoveBlanksW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":971696,"/size":96,"@id":"PcwCreateNotifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":971708,"/size":504,"@id":"KSetIsUnlockSettingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1075168,"/size":26,"@id":"PSLookupPropertyHandlerCLSIDAndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399392,"/size":112,"@id":"PathRemoveBlanksW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":972624,"/size":96,"@id":"PcwCreateNotifier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53372,"/size":272,"@id":"RegKrnInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554032,"/size":112,"@id":"SetXStateFeaturesMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1079200,"/size":15,"@id":"WerUIPromptUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566960,"/size":18,"@id":"__imp_load_BasepAppXExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":954528,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_d7eddaec5d31a92715ff35b71e23c418> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555264,"/size":112,"@id":"SetXStateFeaturesMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1080128,"/size":15,"@id":"WerUIPromptUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568192,"/size":18,"@id":"__imp_load_BasepAppXExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":955456,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_d7eddaec5d31a92715ff35b71e23c418> >::NotifyFailure"}
