@@ -1,12 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":738528,"/size":176,"@id":"?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738576,"/size":176,"@id":"?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198208,"/size":144,"@id":"?LookupStringValue@AppContainerRegistration@@CAJQEAXPEBGKPEAVStringBuffer@Common@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229288,"/size":244,"@id":"?ValidateContainerPathAndGetDepth@SettingValidator@@SA?BJKPEBGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229288,"/size":238,"@id":"?ValidateContainerPathAndGetDepth@SettingValidator@@SA?BJKPEBGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636964,"/size":92,"@id":"?_StrCmpNMixed@@YAHPEBDPEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323488,"/size":160,"@id":"BaseRegConstructUserClassPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148080,"/size":128,"@id":"BasepGetModuleHandleExParameterValidation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":762832,"/size":64,"@id":"ConvertToAutoInheritPrivateObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278884,"/size":116,"@id":"CopyOffloadFreeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815856,"/size":32,"@id":"FmsGetBestMatchInFamily"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499696,"/size":6,"@id":"CreateStdDispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815856,"/size":15,"@id":"FmsGetBestMatchInFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53288,"/size":108,"@id":"GetWindowsLocaleData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454992,"/size":32,"@id":"HeapUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643136,"/size":336,"@id":"InternetTimeFromSystemTimeA"}
@@ -14,5 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":403160,"/size":88,"@id":"PerfpRegisterEventProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632912,"/size":64,"@id":"QuirkGetData2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222000,"/size":48,"@id":"RegOpenKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499200,"/size":7,"@id":"SHUnicodeToAnsiCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479632,"/size":80,"@id":"SetProcessAffinityUpdateMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819392,"/size":96,"@id":"SettingSync_GetLocalBackupPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819392,"/size":16,"@id":"SettingSync_GetLocalBackupPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823168,"/size":16,"@id":"WdiGetQueuedResolutionExpirationDate"}

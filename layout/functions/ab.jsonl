@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6976,"/size":228,"@id":"?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6976,"/size":219,"@id":"?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195840,"/size":196,"@id":"AppXPostSuccessExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499248,"/size":15,"@id":"CoCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44844,"/size":52,"@id":"ConsoleParseReserved"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624080,"/size":928,"@id":"CreateSymbolicLinkW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409008,"/size":48,"@id":"CreateThreadpoolTimer"}

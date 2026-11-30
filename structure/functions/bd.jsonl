@@ -1,9 +1,9 @@
 {"@id":"?FInternalParseHttpDate@@YAHPEAU_FILETIME@@PEAU_SYSTEMTIME@@PEBD@Z","symbol_ids":["?FInternalParseHttpDate@@YAHPEAU_FILETIME@@PEAU_SYSTEMTIME@@PEBD@Z"]}
 {"@id":"BasepFindPrefixAlias","symbol_ids":["BasepFindPrefixAlias"]}
+{"@id":"FreeP3PObject","symbol_ids":["FreeP3PObject","GetP3PPolicy","GetP3PRequestStatus","MapResourceToPolicy"]}
 {"@id":"IsCharDigitW","symbol_ids":["IsCharDigitW"]}
 {"@id":"PathCchStripToRoot","symbol_ids":["PathCchStripToRoot"]}
 {"@id":"PathIsSameRootA","symbol_ids":["PathIsSameRootA"]}
-{"@id":"SHGetThreadRef","symbol_ids":["SHGetThreadRef"]}
 {"@id":"SetupAnsiOemCodeHashNodes","symbol_ids":["SetupAnsiOemCodeHashNodes"]}
 {"@id":"StrCmpNIA","symbol_ids":["StrCmpNIA"]}
 {"@id":"WaitForWerSvc","symbol_ids":["WaitForWerSvc"]}

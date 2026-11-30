@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203304,"/size":88,"@id":"??$AutoPtrDeallocate@VAppXMiniRepository@@@Common@@YAXPEAVAppXMiniRepository@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703732,"/size":136,"@id":"?PathCchFindExtensionA@@YAJPEBD_KPEAPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248288,"/size":212,"@id":"?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248288,"/size":206,"@id":"?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":677756,"/size":84,"@id":"AltGetSystemDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68904,"/size":56,"@id":"BasepMapModuleHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416016,"/size":48,"@id":"CreateThreadpoolWait"}
@@ -9,6 +9,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":56404,"/size":48,"@id":"IsTransientLcid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671796,"/size":324,"@id":"LoadCodePageAsDLL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202184,"/size":80,"@id":"MapSAToRpcSA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498368,"/size":3,"@id":"Netbios"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818672,"/size":14,"@id":"PropVariantToBooleanVectorAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410656,"/size":176,"@id":"QueueUserAPC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446736,"/size":56,"@id":"RegisterGPNotificationInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822912,"/size":12,"@id":"ToplScheduleMerge"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506985,"/size":32,"@id":"TransactNamedPipe$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499936,"/size":15,"@id":"WebQueryHttpRequestOption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487232,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_quirks_l1_1_1_dll"}

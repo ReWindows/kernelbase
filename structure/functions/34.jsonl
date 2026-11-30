@@ -1,12 +1,13 @@
 {"@id":"?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z","symbol_ids":["?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z"]}
 {"@id":"?LookupStringValue@AppContainerRegistration@@CAJQEAXPEBGKPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupStringValue@AppContainerRegistration@@CAJQEAXPEBGKPEAVStringBuffer@Common@@@Z"]}
-{"@id":"?ValidateContainerPathAndGetDepth@SettingValidator@@SA?BJKPEBGPEAK@Z","symbol_ids":["?ValidateContainerPathAndGetDepth@SettingValidator@@SA?BJKPEBGPEAK@Z"]}
+{"@id":"?ValidateContainerPathAndGetDepth@SettingValidator@@SA?BJKPEBGPEAK@Z","symbol_ids":["?ValidateContainerPathAndGetDepth@SettingValidator@@SA?BJKPEBGPEAK@Z","SettingValidator::ValidateContainerPathAndGetDepth"]}
 {"@id":"?_StrCmpNMixed@@YAHPEBDPEBGK@Z","symbol_ids":["?_StrCmpNMixed@@YAHPEBDPEBGK@Z"]}
 {"@id":"BaseRegConstructUserClassPrefix","symbol_ids":["BaseRegConstructUserClassPrefix"]}
 {"@id":"BasepGetModuleHandleExParameterValidation","symbol_ids":["BasepGetModuleHandleExParameterValidation"]}
 {"@id":"ConvertToAutoInheritPrivateObjectSecurity","symbol_ids":["ConvertToAutoInheritPrivateObjectSecurity"]}
 {"@id":"CopyOffloadFreeContext","symbol_ids":["CopyOffloadFreeContext"]}
-{"@id":"FmsGetBestMatchInFamily","symbol_ids":["FmsGetBestMatchInFamily","FmsGetFilteredPropertyList","FmsGetFontProperty"]}
+{"@id":"CreateStdDispatch","symbol_ids":["CreateStdDispatch","DispGetIDsOfNames","DispGetParam","DispInvoke","GetActiveObject","PropVariantToFileTime","PropVariantToString","RegisterBindStatusCallback","SafeArrayGetElement","URLDownloadToFileA","URLDownloadToFileW","VariantCopy","VariantCopyInd","VariantToFileTime","VariantToGUID","VariantToPropVariant","VariantToStrRet"]}
+{"@id":"FmsGetBestMatchInFamily","symbol_ids":["FmsGetBestMatchInFamily","FmsGetFilteredPropertyList","FmsGetFontProperty","SHCompareIDsFull"]}
 {"@id":"GetWindowsLocaleData","symbol_ids":["GetWindowsLocaleData"]}
 {"@id":"HeapUnlock","symbol_ids":["HeapUnlock"]}
 {"@id":"InternetTimeFromSystemTimeA","symbol_ids":["InternetTimeFromSystemTimeA"]}
@@ -14,5 +15,7 @@
 {"@id":"PerfpRegisterEventProvider","symbol_ids":["PerfpRegisterEventProvider"]}
 {"@id":"QuirkGetData2","symbol_ids":["QuirkGetData2"]}
 {"@id":"RegOpenKeyExW","symbol_ids":["RegOpenKeyExW"]}
+{"@id":"SHUnicodeToAnsiCP","symbol_ids":["SHUnicodeToAnsiCP"]}
 {"@id":"SetProcessAffinityUpdateMode","symbol_ids":["SetProcessAffinityUpdateMode"]}
 {"@id":"SettingSync_GetLocalBackupPath","symbol_ids":["SettingSync_GetLocalBackupPath"]}
+{"@id":"WdiGetQueuedResolutionExpirationDate","symbol_ids":["WdiGetQueuedResolutionExpirationDate","WdiGetScenarioInstanceCreatedDate"]}

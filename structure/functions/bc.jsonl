@@ -8,8 +8,10 @@
 {"@id":"IsValidExtensionWorker","symbol_ids":["IsValidExtensionWorker"]}
 {"@id":"MultiByteToWideChar","symbol_ids":["MultiByteToWideChar"]}
 {"@id":"NlsIsUserDefaultLocale","symbol_ids":["NlsIsUserDefaultLocale"]}
+{"@id":"PSGetNamedPropertyFromPropertyStorage","symbol_ids":["PSGetNamedPropertyFromPropertyStorage","PSGetPropertyFromPropertyStorage"]}
 {"@id":"PathCchCombine","symbol_ids":["PathCchCombine"]}
 {"@id":"PerfpLookupInstance","symbol_ids":["PerfpLookupInstance"]}
 {"@id":"QueryActCtxSettingsW","symbol_ids":["QueryActCtxSettingsW"]}
+{"@id":"ReservedForLocalUse::PackageListEntry::CreatePackageEntry","symbol_ids":["ReservedForLocalUse::PackageListEntry::CreatePackageEntry"]}
 {"@id":"SetCtrlHandler","symbol_ids":["SetCtrlHandler"]}
 {"@id":"StringCchPrintfW","symbol_ids":["StringCchPrintfW"]}

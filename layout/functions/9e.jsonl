@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":634052,"/size":268,"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248648,"/size":336,"@id":"?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202764,"/size":268,"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248648,"/size":330,"@id":"?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202764,"/size":261,"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179628,"/size":400,"@id":"BaseValidateDns"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447408,"/size":96,"@id":"CheckRemoteDebuggerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208096,"/size":52,"@id":"GetPackagesByPackageFamily"}
@@ -8,5 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":486452,"/size":92,"@id":"IsGetDateFormatAWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223536,"/size":912,"@id":"MapPredefinedHandleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18048,"/size":104,"@id":"QuirkIsEnabledForPackage4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817840,"/size":10,"@id":"SafeArrayAllocDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":698096,"/size":80,"@id":"SetConsoleCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359392,"/size":48,"@id":"VirtualProtect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503299,"/size":32,"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"}

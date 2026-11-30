@@ -1,10 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":747844,"/size":444,"@id":"?GetChars@Base32Encoding@Common@@SAJPEBEKKPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733680,"/size":560,"@id":"?PackageSidFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733728,"/size":560,"@id":"?PackageSidFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362304,"/size":64,"@id":"ActivateActCtx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27156,"/size":868,"@id":"BasepCreateLowBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":788032,"/size":288,"@id":"GetOverlappedResultEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769376,"/size":160,"@id":"GetSystemFileCacheSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422672,"/size":48,"@id":"ImpersonateSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506383,"/size":29,"@id":"LocalReAlloc$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819216,"/size":18,"@id":"NdrAsyncServerCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819168,"/size":38,"@id":"NdrMesTypeAlignSize2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403248,"/size":128,"@id":"PerfpFindCounterSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":790624,"/size":208,"@id":"SetProcessDefaultCpuSets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451264,"/size":240,"@id":"SetProcessWorkingSetSizeEx"}

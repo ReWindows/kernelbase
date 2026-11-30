@@ -1,12 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":670996,"/size":208,"@id":"CreateTransientSpecificChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503090,"/size":30,"@id":"CtrlRoutine$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25712,"/size":96,"@id":"DsReadNgcKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432432,"/size":80,"@id":"FlushViewOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376308,"/size":140,"@id":"GET_CP_HASH_NODE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497760,"/size":6,"@id":"GdipAddPathArcI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791536,"/size":80,"@id":"GetCompressedFileSizeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685372,"/size":92,"@id":"IsValidDate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461636,"/size":188,"@id":"PerfpCloseCounterSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476128,"/size":96,"@id":"StmpCopyTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349104,"/size":96,"@id":"SwitchedCloseHandleNoRaiseUMException_WinBLUE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823472,"/size":17,"@id":"WerpGetStoreType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330860,"/size":164,"@id":"_StrCmpNA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489584,"/size":32,"@id":"__imp_load_AreThereVisibleLogoffScriptsInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490160,"/size":128,"@id":"__tailMerge_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}
