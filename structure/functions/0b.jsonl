@@ -1,5 +1,7 @@
+{"@id":"?CleanupContextForChildProcess@?A0x49542a05@@YAXPEAX0@Z","symbol_ids":["?CleanupContextForChildProcess@?A0x49542a05@@YAXPEAX0@Z"]}
 {"@id":"?DefaultDetectServer@URL@@AEAAHXZ","symbol_ids":["?DefaultDetectServer@URL@@AEAAHXZ"]}
 {"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"]}
+{"@id":"?Report@Remover@?A0x9d07d426@@AEAAJPEBGW4ActionType@@J@Z","symbol_ids":["?Report@Remover@?A0x9d07d426@@AEAAJPEBGW4ActionType@@J@Z"]}
 {"@id":"BasepGetComputerNameExWRtlAlloc","symbol_ids":["BasepGetComputerNameExWRtlAlloc"]}
 {"@id":"FindNextChangeNotification","symbol_ids":["FindNextChangeNotification"]}
 {"@id":"InitializeSid","symbol_ids":["InitializeSid"]}

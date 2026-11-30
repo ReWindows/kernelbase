@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":751520,"/size":44,"@id":"?CleanupContextForChildProcess@?A0xae963e24@@YAXPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750464,"/size":124,"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441936,"/size":288,"@id":"ConvertThreadToFiberEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428492,"/size":100,"@id":"DisablePredefinedHandleTableForIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485588,"/size":92,"@id":"IsQuirkIsEnabledForPackage3WorkerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396400,"/size":80,"@id":"PcwCreateQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750384,"/size":124,"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442016,"/size":288,"@id":"ConvertThreadToFiberEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428572,"/size":100,"@id":"DisablePredefinedHandleTableForIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485668,"/size":92,"@id":"IsQuirkIsEnabledForPackage3WorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396480,"/size":80,"@id":"PcwCreateQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143360,"/size":524,"@id":"RegEnumValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650304,"/size":48,"@id":"UrlCombineA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483168,"/size":20,"@id":"__imp_load_BaseRegOpenKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650224,"/size":48,"@id":"UrlCombineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483248,"/size":20,"@id":"__imp_load_BaseRegOpenKey"}

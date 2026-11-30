@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":92856,"/size":472,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275872,"/size":348,"@id":"?EnumerateContainerItems@StateContainer@@QEAAJW4tag_ENUMERATE_ITEM_TYPE@@PEAUtag_STATE_ENUM_ITEM@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275952,"/size":348,"@id":"?EnumerateContainerItems@StateContainer@@QEAAJW4tag_ENUMERATE_ITEM_TYPE@@PEAUtag_STATE_ENUM_ITEM@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95040,"/size":112,"@id":"CharLowerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266112,"/size":48,"@id":"CopySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266192,"/size":48,"@id":"CopySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55708,"/size":100,"@id":"OpenLangGroupsKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720464,"/size":96,"@id":"PathIsPrefixA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473152,"/size":80,"@id":"PerfpAddInstanceToStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448928,"/size":16,"@id":"SetComputerNameExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709952,"/size":80,"@id":"SetConsoleOutputCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341152,"/size":272,"@id":"SetFilePointerEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720384,"/size":96,"@id":"PathIsPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473232,"/size":80,"@id":"PerfpAddInstanceToStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449008,"/size":16,"@id":"SetComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709872,"/size":80,"@id":"SetConsoleOutputCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341232,"/size":272,"@id":"SetFilePointerEx"}

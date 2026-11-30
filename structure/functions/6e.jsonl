@@ -4,4 +4,5 @@
 {"@id":"GetThreadContext","symbol_ids":["GetThreadContext"]}
 {"@id":"InsertLegacyDecomposedCharacter","symbol_ids":["InsertLegacyDecomposedCharacter"]}
 {"@id":"PackageRelativeApplicationIdFromProductId","symbol_ids":["PackageRelativeApplicationIdFromProductId"]}
+{"@id":"VE_CreateApplicationInformation2","symbol_ids":["VE_CreateApplicationInformation2"]}
 {"@id":"__imp_load_RemoteRegEnumValueWrapper","symbol_ids":["__imp_load_RemoteRegEnumValueWrapper"]}

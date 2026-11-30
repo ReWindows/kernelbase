@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":74832,"/size":76,"@id":"?DetectAbsolutePath@URL@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75996,"/size":92,"@id":"?DetectServer@URL@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264816,"/size":152,"@id":"?SetCapacity@StringBuffer@Common@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264980,"/size":152,"@id":"?SetCapacity@StringBuffer@Common@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32260,"/size":132,"@id":"BasepIsLogonSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477680,"/size":80,"@id":"DsFreeDomainControllerInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659188,"/size":188,"@id":"GetLanguageName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211344,"/size":256,"@id":"IsValidCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343248,"/size":656,"@id":"LocalReAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477760,"/size":80,"@id":"DsFreeDomainControllerInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659108,"/size":188,"@id":"GetLanguageName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211376,"/size":256,"@id":"IsValidCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343328,"/size":656,"@id":"LocalReAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22848,"/size":92,"@id":"OpenStateExplicitForUserSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128848,"/size":608,"@id":"RegOpenKeyExInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795456,"/size":352,"@id":"SetClientTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795376,"/size":352,"@id":"SetClientTimeZoneInformation"}

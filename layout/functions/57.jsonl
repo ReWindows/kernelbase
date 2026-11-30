@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":716480,"/size":452,"@id":"?PathIsUNCExA@@YAHPEBDPEAPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498640,"/size":80,"@id":"GetOverlappedResult_Vista"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223808,"/size":336,"@id":"GetPackageVolumeSisPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716400,"/size":452,"@id":"?PathIsUNCExA@@YAHPEBDPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495936,"/size":16,"@id":"GetOverlappedResult_Vista"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223840,"/size":336,"@id":"GetPackageVolumeSisPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52324,"/size":172,"@id":"GetUnicodeFileInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718512,"/size":144,"@id":"PathParseIconLocationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422464,"/size":416,"@id":"RemoveDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332032,"/size":32,"@id":"VerQueryValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489984,"/size":32,"@id":"__imp_load_QueryApplicationCapabilities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718432,"/size":144,"@id":"PathParseIconLocationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422544,"/size":416,"@id":"RemoveDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332112,"/size":32,"@id":"VerQueryValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490064,"/size":32,"@id":"__imp_load_QueryApplicationCapabilities"}
