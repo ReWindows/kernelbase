@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":92980,"/size":460,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226996,"/size":348,"@id":"?EnumerateContainerItems@StateContainer@@QEAAJW4tag_ENUMERATE_ITEM_TYPE@@PEAUtag_STATE_ENUM_ITEM@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227364,"/size":348,"@id":"?EnumerateContainerItems@StateContainer@@QEAAJW4tag_ENUMERATE_ITEM_TYPE@@PEAUtag_STATE_ENUM_ITEM@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94896,"/size":112,"@id":"CharLowerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203216,"/size":48,"@id":"CopySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56652,"/size":100,"@id":"OpenLangGroupsKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706416,"/size":96,"@id":"PathIsPrefixA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473376,"/size":80,"@id":"PerfpAddInstanceToStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708752,"/size":96,"@id":"PathIsPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474720,"/size":80,"@id":"PerfpAddInstanceToStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179072,"/size":16,"@id":"SetComputerNameExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695904,"/size":80,"@id":"SetConsoleOutputCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358208,"/size":272,"@id":"SetFilePointerEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698240,"/size":80,"@id":"SetConsoleOutputCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359552,"/size":272,"@id":"SetFilePointerEx"}

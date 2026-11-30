@@ -6,6 +6,7 @@
 {"@id":"GetSidIdentifierAuthority","symbol_ids":["GetSidIdentifierAuthority"]}
 {"@id":"IsMinwinVersion","symbol_ids":["IsMinwinVersion"]}
 {"@id":"PsspThunkWin32Nt_HANDLE_ENTRY","symbol_ids":["PsspThunkWin32Nt_HANDLE_ENTRY"]}
+{"@id":"QueryFeatureOverride","symbol_ids":["QueryFeatureOverride"]}
 {"@id":"RegDeleteValueA","symbol_ids":["RegDeleteValueA"]}
 {"@id":"StmpStreamAllocateNewChunk","symbol_ids":["StmpStreamAllocateNewChunk"]}
 {"@id":"WerRegisterMemoryBlock","symbol_ids":["WerRegisterMemoryBlock"]}
