@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 2230847128U || rva >= image_size) return nullptr;
+if (live_timestamp != 1277057730U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "1b190d64169e5782484eafba0d3ccbb3254b320b3459f3430d4e43d33dd021ba"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "92bc357da3edfd40f1bc19c6c82ba6555e64198af2d36b1dcf9a574d02716bda"; }
 
 // RVA 0x1518; ?_HashData@@YAXPEBEKPEAEK@Z; PDB internal.
 inline void global__HashData(const void* p0, std::uint32_t p1, void* p2, std::uint32_t p3) {
@@ -3875,6 +3875,13 @@ inline void URL_STRING_Contract(void* self, std::int32_t p0) {
 // RVA 0x82DA0; ?MFGetRandomNumber@@YAJPEAXK@Z; PE export.
 [[nodiscard]] inline std::int32_t global_MFGetRandomNumber(void* p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x82DA0U)));
+    return target(p0, p1);
+}
+
+// RVA 0x82DA0; ?MmpcDiscoverEndpoint@@YAJPEBUMmpDiscoveryConfigurationData@@PEAUMmpDiscoveryResultsData@@@Z; PE export.
+[[nodiscard]] inline std::int32_t global_MmpcDiscoverEndpoint(const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(const void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x82DA0U)));
     return target(p0, p1);
 }

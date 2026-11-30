@@ -637,6 +637,10 @@ unsafe extern "C" {
     #[link_name = "?MFGetRandomNumber@@YAJPEAXK@Z"]
     pub fn MFGetRandomNumber(p0: *mut ::core::ffi::c_void, p1: u32) -> i32;
 
+    /// CFunc | PE Export | ABI __cdecl | ?MmpcDiscoverEndpoint@@YAJPEBUMmpDiscoveryConfigurationData@@PEAUMmpDiscoveryResultsData@@@Z
+    #[link_name = "?MmpcDiscoverEndpoint@@YAJPEBUMmpDiscoveryConfigurationData@@PEAUMmpDiscoveryResultsData@@@Z"]
+    pub fn MmpcDiscoverEndpoint(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32;
+
     /// Accessor | PE Export | ABI __cdecl | ?SetFilePathFullControlByTrustedAC@@YAJPEBG_N0@Z
     #[link_name = "?SetFilePathFullControlByTrustedAC@@YAJPEBG_N0@Z"]
     pub fn SetFilePathFullControlByTrustedAC(p0: *mut ::core::ffi::c_void, p1: bool, p2: *mut ::core::ffi::c_void) -> i32;
