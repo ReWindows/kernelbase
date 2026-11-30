@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1333196,"/size":337,"@id":"<lambda_b6b8537829e65eb9813ddf2710e15557>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505448,"/size":56,"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1074100,"/size":108,"@id":"?IsEmpty@Context_NoThrow@Cache@StateRepository@@QEAAJAEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1561156,"/size":172,"@id":"?WriteUint@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1248256,"/size":32,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAddClaimsToAdtParamsAt@@YAJPEAU_CLAIM_SECURITY_ATTRIB_INFO_FROM_TOKEN@@PEAU_SE_ADT_PARAMETER_ARRAY@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1004816,"/size":448,"@id":"ConsoleCallServerWithBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1623040,"/size":80,"@id":"FmsGetGdiLogicalFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797488,"/size":180,"@id":"GetFileAttributesExFromAppW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1353632,"/size":112,"@id":"GetIdForPackageDependencyContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1089600,"/size":16,"@id":"GetOverlappedResult_Win7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553152,"/size":672,"@id":"GetStringTableEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320112,"/size":432,"@id":"HeapWalk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1111776,"/size":64,"@id":"PerfpCompareCounterSets"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1212208,"/size":144,"@id":"QueryChpeConfiguration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1161776,"/size":96,"@id":"QueryIdleProcessorCycleTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":986160,"/size":280,"@id":"SetHandleInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1634640,"/size":48,"@id":"VidCreateExoPartition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1407696,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c2bfac048f38f734398233ac42c3cb40> >::NotifyFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1561584,"/size":12,"@id":"wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__clone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1332828,"/size":337,"@id":"<lambda_b6b8537829e65eb9813ddf2710e15557>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491272,"/size":56,"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1076452,"/size":108,"@id":"?IsEmpty@Context_NoThrow@Cache@StateRepository@@QEAAJAEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1578852,"/size":172,"@id":"?WriteUint@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1247888,"/size":32,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAddClaimsToAdtParamsAt@@YAJPEAU_CLAIM_SECURITY_ATTRIB_INFO_FROM_TOKEN@@PEAU_SE_ADT_PARAMETER_ARRAY@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1004000,"/size":448,"@id":"ConsoleCallServerWithBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659312,"/size":80,"@id":"FmsGetGdiLogicalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791456,"/size":180,"@id":"GetFileAttributesExFromAppW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1367616,"/size":112,"@id":"GetIdForPackageDependencyContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1091536,"/size":16,"@id":"GetOverlappedResult_Win7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538976,"/size":672,"@id":"GetStringTableEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320256,"/size":432,"@id":"HeapWalk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1113712,"/size":64,"@id":"PerfpCompareCounterSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1212112,"/size":144,"@id":"QueryChpeConfiguration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1163440,"/size":96,"@id":"QueryIdleProcessorCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":984800,"/size":280,"@id":"SetHandleInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1670912,"/size":48,"@id":"VidCreateExoPartition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1416816,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c2bfac048f38f734398233ac42c3cb40> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1579280,"/size":12,"@id":"wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__clone"}

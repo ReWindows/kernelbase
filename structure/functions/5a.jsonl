@@ -9,6 +9,7 @@
 {"@id":"BasepCreateBnoIsolationSymbolicLinks","symbol_ids":["BasepCreateBnoIsolationSymbolicLinks"]}
 {"@id":"CentennialActivationRemovePIIfromFilePath_Kernel","symbol_ids":["CentennialActivationRemovePIIfromFilePath_Kernel"]}
 {"@id":"CloneNameResolutionHandle","symbol_ids":["CloneNameResolutionHandle","CreateNameResolutionHandle","D3DKMTAdjustFullscreenGamma","D3DKMTEscape","D3DKMTFlushHeapTransitions","D3DKMTGetMultiPlaneOverlayCaps","D3DKMTGetPostCompositionCaps","D3DKMTMarkDeviceAsError","D3DKMTNetDispQueryMiracastDisplayDeviceSupport","D3DKMTQueryVidPnExclusiveOwnership","D3DKMTSetHwProtectionTeardownRecovery","D3DKMTSetVidPnSourceHwProtection","GetNameResolutionId","JoinHandles","SIDKeyProtect","SIDKeyUnprotect"]}
+{"@id":"CoTaskMemAlloc","symbol_ids":["CoTaskMemAlloc"]}
 {"@id":"EraBubbleSort","symbol_ids":["EraBubbleSort"]}
 {"@id":"GetSecurityDescriptorDacl","symbol_ids":["GetSecurityDescriptorDacl"]}
 {"@id":"GetUserSid","symbol_ids":["GetUserSid"]}

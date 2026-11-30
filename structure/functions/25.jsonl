@@ -3,10 +3,10 @@
 {"@id":"??1ProcessTestData@details@tip2@@QEAA@XZ","symbol_ids":["??1ProcessTestData@details@tip2@@QEAA@XZ"]}
 {"@id":"??_GStringBuffer@Common@@QEAAPEAXI@Z","symbol_ids":["??_GStringBuffer@Common@@QEAAPEAXI@Z"]}
 {"@id":"?ConvertSidToString@SidHelper@Common@@SAJQEAXPEAVStringBuffer@2@@Z","symbol_ids":["?ConvertSidToString@SidHelper@Common@@SAJQEAXPEAVStringBuffer@2@@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Bug51504345@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Bug51504345@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?NtSidToString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z","symbol_ids":["?NtSidToString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"]}
 {"@id":"?ReleaseTestHandle@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAAXAEAUStoredTestData@23@PEAUStoredProps@23@@Z","symbol_ids":["?ReleaseTestHandle@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAAXAEAUStoredTestData@23@PEAUStoredProps@23@@Z"]}
+{"@id":"?evaluate@_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@QEAAXXZ","symbol_ids":["?evaluate@_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@QEAAXXZ"]}
 {"@id":"?reserve@?$vector_nothrow@Usubscription@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@Usubscription@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N_K@Z"]}
 {"@id":"AssembleRegistryString","symbol_ids":["AssembleRegistryString"]}
 {"@id":"BasepRemotePrefetchSource","symbol_ids":["BasepRemotePrefetchSource"]}
