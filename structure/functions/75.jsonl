@@ -6,6 +6,7 @@
 {"@id":"?Open@Activation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?Open@Activation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"]}
 {"@id":"?SetValueFromString@StringBuffer@Common@@QEAAJPEBG@Z","symbol_ids":["?SetValueFromString@StringBuffer@Common@@QEAAJPEBG@Z","Common::StringBuffer::SetValueFromString"]}
 {"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z","symbol_ids":["?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPContinueOnProcessSuspend@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPContinueOnProcessSuspend@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?resume@failure_subscription_manager@details@wil@@QEAAXKPEAX@Z","symbol_ids":["?resume@failure_subscription_manager@details@wil@@QEAAXKPEAX@Z"]}
 {"@id":"ASN1BEREncFlush","symbol_ids":["ASN1BEREncFlush"]}
 {"@id":"ASN1CEREncNewBlkElement","symbol_ids":["ASN1CEREncNewBlkElement","ASN1DEREncNewBlkElement"]}
