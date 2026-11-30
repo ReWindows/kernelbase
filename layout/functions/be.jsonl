@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":485684,"/size":145,"@id":"?Encode@Guid@Common@@SAJPEBU_GUID@@PEAGKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105416,"/size":487,"@id":"?FeedHttpServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845572,"/size":248,"@id":"?Visit@DirectoryTreeWalker@Common@@AEAAJ_KPEAGPEBU_WIN32_FIND_DATAW@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554208,"/size":16,"@id":"?api_ms_win_core_winrt_errorprivate_l1_1_0_RoFailFastWithErrorContextInternal2@@YAXJKQEAPEAU_STOWED_EXCEPTION_INFORMATION_V2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":893552,"/size":96,"@id":"ContinueDebugEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47280,"/size":1152,"@id":"GetShortPathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462440,"/size":145,"@id":"?Encode@Guid@Common@@SAJPEBU_GUID@@PEAGKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211176,"/size":487,"@id":"?FeedHttpServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845636,"/size":248,"@id":"?Visit@DirectoryTreeWalker@Common@@AEAAJ_KPEAGPEBU_WIN32_FIND_DATAW@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554176,"/size":16,"@id":"?api_ms_win_core_winrt_errorprivate_l1_1_0_RoFailFastWithErrorContextInternal2@@YAXJKQEAPEAU_STOWED_EXCEPTION_INFORMATION_V2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893616,"/size":96,"@id":"ContinueDebugEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153040,"/size":1152,"@id":"GetShortPathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31456,"/size":64,"@id":"GetSystemWow64DirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32320,"/size":384,"@id":"PsmGetKeyFromToken"}
