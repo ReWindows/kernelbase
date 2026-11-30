@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":966832,"/size":12,"@id":"PSPropertyBag_ReadSHORT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":904912,"/size":96,"@id":"PerfpValidateMachineName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":966944,"/size":19,"@id":"PropVariantChangeType#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":962832,"/size":15,"@id":"RegEnumKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":962816,"/size":15,"@id":"RegEnumKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386336,"/size":300,"@id":"RegGetValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540536,"/size":6,"@id":"RtlCaptureContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385184,"/size":304,"@id":"SHRegGetUSValueW"}
