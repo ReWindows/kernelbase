@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207396,"/size":32,"@id":"??1StringBuffer@Common@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727628,"/size":28,"@id":"?Win32FromResult@@YAKJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727644,"/size":28,"@id":"?Win32FromResult@@YAKJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196112,"/size":144,"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430880,"/size":16,"@id":"GetCommandLineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95392,"/size":240,"@id":"GetConsoleOutputCP"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":629408,"/size":64,"@id":"StrCpyNXA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367952,"/size":192,"@id":"StrRStrIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496096,"/size":128,"@id":"TlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814736,"/size":144,"@id":"WebCrypto_GenerateIEKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814640,"/size":144,"@id":"WebCrypto_GenerateIEKey"}

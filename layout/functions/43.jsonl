@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":414960,"/size":160,"@id":"GetFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439792,"/size":256,"@id":"GetProcessMemoryInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91552,"/size":48,"@id":"IS_DBCS_ENABLED"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642576,"/size":288,"@id":"InternetTimeFromSystemTimeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714336,"/size":640,"@id":"RegCopyTreeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774984,"/size":160,"@id":"RemoveHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642704,"/size":288,"@id":"InternetTimeFromSystemTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714352,"/size":640,"@id":"RegCopyTreeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775000,"/size":160,"@id":"RemoveHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629552,"/size":112,"@id":"StrDupA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225168,"/size":96,"@id":"SwitchedRegCloseKeyNoRaiseUMException_WinBLUE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775424,"/size":352,"@id":"WaitForDebugEventWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775440,"/size":352,"@id":"WaitForDebugEventWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487920,"/size":128,"@id":"__tailMerge_ext_ms_win_mrmcorer_resmanager_l1_1_0_dll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330720,"/size":88,"@id":"lstrcmp"}

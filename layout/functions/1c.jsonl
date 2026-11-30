@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":251024,"/size":144,"@id":"?GetSettingInfo@StateAtom@@QEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810528,"/size":812,"@id":"BaseRegEnumKeyOld"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810544,"/size":812,"@id":"BaseRegEnumKeyOld"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30860,"/size":1224,"@id":"BasepBuildPackageSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771232,"/size":48,"@id":"BasepUnicodeStringToAnsiSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771248,"/size":48,"@id":"BasepUnicodeStringToAnsiSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429888,"/size":608,"@id":"GetTempFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461668,"/size":108,"@id":"PerfpCloseInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400720,"/size":416,"@id":"PerfpCreateInstance"}

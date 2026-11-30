@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":739940,"/size":220,"@id":"?HashThePublisher@ReservedForLocalUse@@YAJIPEBGIAEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739956,"/size":220,"@id":"?HashThePublisher@ReservedForLocalUse@@YAJIPEBGIAEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182528,"/size":536,"@id":"AppXPreCreationExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497280,"/size":64,"@id":"AreDvdCodecsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497280,"/size":272,"@id":"AreDvdCodecsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103656,"/size":424,"@id":"CheckSpecialLocales"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368144,"/size":64,"@id":"ChrCmpIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415632,"/size":80,"@id":"DuplicateStateContainerHandle"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":56032,"/size":144,"@id":"LCIDToLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459980,"/size":92,"@id":"OpenExtendedLocaleKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392816,"/size":240,"@id":"QueryFullProcessImageNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712656,"/size":48,"@id":"RegKrnGetAppKeyEventAddressInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712672,"/size":48,"@id":"RegKrnGetAppKeyEventAddressInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629376,"/size":32,"@id":"StrCpyNW"}

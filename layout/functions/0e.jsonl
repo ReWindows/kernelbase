@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":730968,"/size":280,"@id":"?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736620,"/size":116,"@id":"?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730984,"/size":280,"@id":"?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736636,"/size":116,"@id":"?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7204,"/size":140,"@id":"?LastLiveSegment@@YAPEAGPEAGKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644508,"/size":596,"@id":"CheckRestrictedLocaleList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644636,"/size":596,"@id":"CheckRestrictedLocaleList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147760,"/size":32,"@id":"GetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700624,"/size":144,"@id":"PathAddExtensionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700640,"/size":144,"@id":"PathAddExtensionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453520,"/size":96,"@id":"PerfpCompareInstances"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477192,"/size":200,"@id":"PerfpFreeQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161664,"/size":48,"@id":"ReleaseMutex"}

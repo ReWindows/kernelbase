@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":734676,"/size":128,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734692,"/size":128,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92476,"/size":68,"@id":"?Reset@ShStrW@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12744,"/size":156,"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761648,"/size":96,"@id":"AddAuditAccessAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761664,"/size":96,"@id":"AddAuditAccessAceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612000,"/size":128,"@id":"CharPrevExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655696,"/size":112,"@id":"EnumCalendarInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655824,"/size":112,"@id":"EnumCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316384,"/size":228,"@id":"EnumStateGetNextEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168368,"/size":96,"@id":"GetVolumeNameForVolumeMountPointW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402584,"/size":272,"@id":"PcwpSendIoctl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49824,"/size":64,"@id":"SetTEBLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7344,"/size":352,"@id":"UpdatePackageStatusForUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492144,"/size":32,"@id":"api_ms_win_security_accesshlpr_l1_1_0_BuildSecurityDescriptorForSharingAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492016,"/size":32,"@id":"api_ms_win_security_accesshlpr_l1_1_0_BuildSecurityDescriptorForSharingAccess"}

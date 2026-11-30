@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":618748,"/size":428,"@id":"BasepTransferEncryption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24368,"/size":48,"@id":"CancelSynchronousIo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379280,"/size":48,"@id":"CreateThreadpoolWork"}
-{"/cfg_edges":[],"/instructions":[],"/rva":788192,"/size":112,"@id":"FatalAppExitW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788208,"/size":112,"@id":"FatalAppExitW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63008,"/size":68,"@id":"FormatMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344432,"/size":16,"@id":"GetACP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452528,"/size":144,"@id":"GetXStateFeaturesMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466432,"/size":624,"@id":"Internal_EnumSystemLanguageGroups"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375920,"/size":84,"@id":"IsDBCSLeadByteEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784672,"/size":688,"@id":"SystemTimeToTzSpecificLocalTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784688,"/size":688,"@id":"SystemTimeToTzSpecificLocalTimeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609504,"/size":52,"@id":"WaitForUserPolicyForegroundProcessingInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488784,"/size":32,"@id":"__imp_load_WerpNotifyLoadStringResourceWorker"}

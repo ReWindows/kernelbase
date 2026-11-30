@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":447360,"/size":128,"@id":"DsCrackNamesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608544,"/size":112,"@id":"GetAppliedGPOListInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":696944,"/size":80,"@id":"GetLargestConsoleWindowSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":696960,"/size":80,"@id":"GetLargestConsoleWindowSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434192,"/size":464,"@id":"GetPerformanceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21216,"/size":272,"@id":"IncrementPackageStatusVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755620,"/size":380,"@id":"KSetIsUnlockSettingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755636,"/size":380,"@id":"KSetIsUnlockSettingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350800,"/size":96,"@id":"PathRemoveBlanksW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480640,"/size":96,"@id":"PcwCreateNotifier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49080,"/size":268,"@id":"RegKrnInitialize"}

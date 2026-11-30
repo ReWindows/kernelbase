@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":701492,"/size":896,"@id":"?PathCchCanonicalizeA@@YAJPEAD_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760544,"/size":176,"@id":"AccessCheckByTypeResultList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701508,"/size":896,"@id":"?PathCchCanonicalizeA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760560,"/size":176,"@id":"AccessCheckByTypeResultList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141636,"/size":92,"@id":"Basep8BitStringToDynamicUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147212,"/size":548,"@id":"BasepGetVolumeNameFromReparsePoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290336,"/size":212,"@id":"CreateEventExW"}
@@ -7,9 +7,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":112864,"/size":272,"@id":"GetLocaleInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345328,"/size":108,"@id":"PathCchFindExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483024,"/size":12,"@id":"RtlUnicodeStringToOemString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779472,"/size":240,"@id":"SetCommMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650812,"/size":128,"@id":"SetCurrentUserRegValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779488,"/size":240,"@id":"SetCommMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650940,"/size":128,"@id":"SetCurrentUserRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94992,"/size":128,"@id":"StrStrIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781328,"/size":208,"@id":"TransmitCommChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781344,"/size":208,"@id":"TransmitCommChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493408,"/size":32,"@id":"__imp_load_BasepReportFault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490256,"/size":32,"@id":"__imp_load_DsFreeNgcKeyWorker"}

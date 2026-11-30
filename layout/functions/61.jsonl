@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":738976,"/size":44,"@id":"?CleanupContextForChildProcess@?A0xb331d315@@YAXPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499568,"/size":240,"@id":"?DsAddCloneDCW@@YAKPEAXPEBG1PEAPEAG2PEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738992,"/size":44,"@id":"?CleanupContextForChildProcess@?A0xb331d315@@YAXPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499856,"/size":96,"@id":"?DsAddCloneDCW@@YAKPEAXPEBG1PEAPEAG2PEAK2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251780,"/size":144,"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445856,"/size":64,"@id":"AdjustTokenGroups"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145168,"/size":2032,"@id":"CreateFileInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398304,"/size":172,"@id":"CreatePrivateNamespaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776224,"/size":320,"@id":"EscapeCommFunction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776240,"/size":320,"@id":"EscapeCommFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452976,"/size":64,"@id":"GetThreadId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801104,"/size":16,"@id":"LocalOpenPerformanceData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801120,"/size":16,"@id":"LocalOpenPerformanceData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462896,"/size":948,"@id":"PrivCopyFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470852,"/size":524,"@id":"ReadConsoleOutputInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71164,"/size":124,"@id":"RemoveScriptFromLocaleName"}

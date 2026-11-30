@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":420848,"/size":80,"@id":"BasepIsCurDirAllowedForPlainExeNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416796,"/size":260,"@id":"BuildRootKeyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315664,"/size":100,"@id":"EnumStateClear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790208,"/size":140,"@id":"FindSymbolicLinkEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790224,"/size":140,"@id":"FindSymbolicLinkEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385664,"/size":80,"@id":"LoadLibraryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319116,"/size":284,"@id":"OpenCombinedClassesRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818656,"/size":48,"@id":"SHCreateStartModelOnSTA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818560,"/size":48,"@id":"SHCreateStartModelOnSTA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49936,"/size":208,"@id":"WriteConsoleInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492224,"/size":32,"@id":"api_ms_win_core_psm_plm_l1_1_0_PsmIsProcessInApplication"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700368,"/size":64,"@id":"wprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492048,"/size":32,"@id":"api_ms_win_core_psm_plm_l1_1_0_PsmIsProcessInApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700384,"/size":64,"@id":"wprintf"}

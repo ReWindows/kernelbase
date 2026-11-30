@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":96928,"/size":112,"@id":"CharLowerBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107952,"/size":624,"@id":"CompareStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26080,"/size":128,"@id":"DeleteStateContainer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658904,"/size":288,"@id":"FoldLigatures"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675168,"/size":144,"@id":"GetCurrencyFormatEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659032,"/size":288,"@id":"FoldLigatures"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675296,"/size":144,"@id":"GetCurrencyFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395872,"/size":240,"@id":"GetLogicalDriveStringsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691952,"/size":596,"@id":"GetLongPathNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691968,"/size":596,"@id":"GetLongPathNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490068,"/size":92,"@id":"IsDsFreeNgcKeyWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127712,"/size":160,"@id":"OpenEventA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718560,"/size":64,"@id":"PssWalkMarkerSeek"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718576,"/size":64,"@id":"PssWalkMarkerSeek"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435312,"/size":752,"@id":"RegSetValueExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495992,"/size":12,"@id":"__chkstk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486400,"/size":32,"@id":"__imp_load_GetDateFormatAWorker"}

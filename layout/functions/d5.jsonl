@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":327584,"/size":300,"@id":"GetStringTypeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337840,"/size":160,"@id":"GetTimeZoneInformationForYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426176,"/size":336,"@id":"SetPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":758256,"/size":16,"@id":"StmDeinitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736016,"/size":16,"@id":"VerifyPackageFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681400,"/size":300,"@id":"WriteRegistryFailureEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758272,"/size":16,"@id":"StmDeinitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736032,"/size":16,"@id":"VerifyPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681416,"/size":300,"@id":"WriteRegistryFailureEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40608,"/size":368,"@id":"_OpenMuiStringCache"}
