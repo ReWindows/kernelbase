@@ -7,6 +7,7 @@
 {"@id":"CallBackConvertToAscii","symbol_ids":["CallBackConvertToAscii"]}
 {"@id":"CancelIo","symbol_ids":["CancelIo"]}
 {"@id":"DiscardVirtualMemory","symbol_ids":["DiscardVirtualMemory"]}
+{"@id":"Feature_OutsideInProtection__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_OutsideInProtection__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"FindFirstFileExFromAppW","symbol_ids":["FindFirstFileExFromAppW"]}
 {"@id":"GetNumaHighestNodeNumber","symbol_ids":["GetNumaHighestNodeNumber"]}
 {"@id":"GetPackageGlobalizationProperty","symbol_ids":["GetPackageGlobalizationProperty"]}

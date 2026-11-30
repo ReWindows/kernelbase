@@ -11,7 +11,6 @@
 {"@id":"?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z","symbol_ids":["?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z"]}
 {"@id":"?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z","symbol_ids":["?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z"]}
 {"@id":"?StringCbCopyW@@YAJPEA_W_KPEB_W@Z","symbol_ids":["?StringCbCopyW@@YAJPEA_W_KPEB_W@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"FindResourceExW","symbol_ids":["FindResourceExW"]}
 {"@id":"GetStateRootFolderBase","symbol_ids":["GetStateRootFolderBase"]}
 {"@id":"GetVersion_WinBLUE","symbol_ids":["GetVersion_WinBLUE"]}

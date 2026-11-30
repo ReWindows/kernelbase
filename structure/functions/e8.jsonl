@@ -1,5 +1,6 @@
 {"@id":"?<lambda_invoker_cdecl>@<lambda_748a8e5a7e823f3a8a7df59a8f7b9957>@@CA@XZ","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_748a8e5a7e823f3a8a7df59a8f7b9957>@@CA@XZ"]}
 {"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z","symbol_ids":["??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"]}
+{"@id":"??$verify_hresult@J@wil@@YAJJ@Z","symbol_ids":["??$verify_hresult@J@wil@@YAJJ@Z","SampDeriveMostBasicDsClass","SetHandleCount"]}
 {"@id":"??1AutoNoImpersonateDuringScope@Common@@QEAA@XZ","symbol_ids":["??1AutoNoImpersonateDuringScope@Common@@QEAA@XZ"]}
 {"@id":"?SetCurrentDirectoryW@ExtendedPackagedAppContext@@QEAAJPEAG@Z","symbol_ids":["?SetCurrentDirectoryW@ExtendedPackagedAppContext@@QEAAJPEAG@Z"]}
 {"@id":"?__clone@?$__func@P6AX_K@Z$$A6AX0@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AX_K@Z@23@@Z","symbol_ids":["?__clone@?$__func@P6AX_K@Z$$A6AX0@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AX_K@Z@23@@Z","?__move@?$__func@P6AX_K@Z$$A6AX0@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AX_K@Z@23@@Z"]}

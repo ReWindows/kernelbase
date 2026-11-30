@@ -602,6 +602,9 @@ pub struct tip2_details_merged_data_struct__tip_AddDependencyToProcessPackageGra
 pub struct tip2_details_shared_data_0__0__0 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct tip2_details_test_data_interface { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tip2_test_data_control_class_tip2__details__merged_data_struct__tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest__struct__tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest { _opaque: [u8; 0] }
 
 #[repr(C)]

@@ -1,6 +1,7 @@
 {"@id":"<lambda_7b8712cd9af889a6cfc4def5be845705>::operator()","symbol_ids":["<lambda_7b8712cd9af889a6cfc4def5be845705>::operator()"]}
 {"@id":"??$?RUsize_tag@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAUsize_tag@1@@Z","symbol_ids":["??$?RUsize_tag@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAUsize_tag@1@@Z"]}
 {"@id":"??$_UIntegral_to_string@DI@std@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@I@Z","symbol_ids":["??$_UIntegral_to_string@DI@std@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@I@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UseLocalInboxApplicationsRegistryCheck@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UseLocalInboxApplicationsRegistryCheck@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z","symbol_ids":["?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z"]}
 {"@id":"?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z","symbol_ids":["?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z"]}
 {"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","symbol_ids":["?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","wil::details::ReportUsageToService"]}

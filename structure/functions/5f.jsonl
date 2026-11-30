@@ -4,6 +4,7 @@
 {"@id":"??0?$Event@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAA@PEBDE_KIEGPEBU_GUID@@2@Z","symbol_ids":["??0?$Event@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAA@PEBDE_KIEGPEBU_GUID@@2@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUex12@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUex12@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"CoInternetCreateSecurityManager","symbol_ids":["CoInternetCreateSecurityManager","CoInternetGetSecurityUrl","CoInternetGetSecurityUrlEx","CoreUICreateEx","CreateDirect3D11DeviceFromDXGIDevice","CreateDirect3D11SurfaceFromDXGISurface","CreateDispatcherQueueController","D3D12GetDebugInterface","GetAepDeviceIdFromAepServiceId","GetIUriPriv","GetIUriPriv2","MFCreateVideoOTA","MFCreateVideoSampleAllocator","MFCreateVideoSampleFromSurface","MQCreateCursor","MimeOleCreateMessage","MsgBufferShare","SHCreateThreadRef","SafeStringCopy","WSDAddFirewallCheck","WSDCreateDiscoveryProvider","WSDCreateDiscoveryPublisher"]}
+{"@id":"Feature_CreateProcessSegmentHeapEnablement__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CreateProcessSegmentHeapEnablement__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"GetFullPathNameW","symbol_ids":["GetFullPathNameW"]}
 {"@id":"GetMunResourceModuleForEnumIfExist","symbol_ids":["GetMunResourceModuleForEnumIfExist"]}
 {"@id":"GetPackageResourcesContext","symbol_ids":["GetPackageResourcesContext"]}

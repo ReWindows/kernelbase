@@ -19,4 +19,3 @@
 {"@id":"_ExtractVersionResource16WByHandle","symbol_ids":["_ExtractVersionResource16WByHandle"]}
 {"@id":"__FC_Query_Config","symbol_ids":["__FC_Query_Config"]}
 {"@id":"__imp_load_TermsrvSetValueKey","symbol_ids":["__imp_load_TermsrvSetValueKey"]}
-{"@id":"ext_ms_win_bluetooth_apis_private_l1_1_0_BthpCleanupDeviceLocalServices","symbol_ids":["ext_ms_win_bluetooth_apis_private_l1_1_0_BthpCleanupDeviceLocalServices","ext_ms_win_bluetooth_apis_private_l1_1_0_BthpCleanupDeviceRemoteServices","ext_ms_win_bluetooth_apis_private_l1_1_0_BthpFindPnpInfo"]}
