@@ -4,6 +4,7 @@
 {"@id":"?CopyStringToOutput@Common@@YAJPEBGPEAPEAG@Z","symbol_ids":["?CopyStringToOutput@Common@@YAJPEBGPEAPEAG@Z","Common::CopyStringToOutput"]}
 {"@id":"?IsProtectedProcess@@YAHPEAX@Z","symbol_ids":["?IsProtectedProcess@@YAHPEAX@Z"]}
 {"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z","symbol_ids":["?NextChar@URL@@AEAAPEBGPEBG@Z"]}
+{"@id":"?ReportUsageToService@details@wil@@YAXPEATwil_details_FeaturePropertyCache@@IPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","symbol_ids":["?ReportUsageToService@details@wil@@YAXPEATwil_details_FeaturePropertyCache@@IPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"]}
 {"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z","symbol_ids":["?SetLength@StringBufferBuilder@Common@@UEAAJK@Z","Common::StringBufferBuilder::SetLength"]}
 {"@id":"ConsoleCommitState","symbol_ids":["ConsoleCommitState"]}
 {"@id":"D3D10CreateDevice1","symbol_ids":["D3D10CreateDevice1","OleCreateFromData"]}

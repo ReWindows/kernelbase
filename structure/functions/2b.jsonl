@@ -1,4 +1,5 @@
 {"@id":"?GetSchemeTypeAndFlagsA@@YA?AW4URL_SCHEME@@PEBDKPEAK@Z","symbol_ids":["?GetSchemeTypeAndFlagsA@@YA?AW4URL_SCHEME@@PEBDKPEAK@Z"]}
+{"@id":"?lock_exclusive@rtlsrwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ","symbol_ids":["?lock_exclusive@rtlsrwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"]}
 {"@id":"BrandingLoadStringForEdition","symbol_ids":["BrandingLoadStringForEdition"]}
 {"@id":"ConvertTimeZoneMuiString","symbol_ids":["ConvertTimeZoneMuiString"]}
 {"@id":"GetEnvironmentVariableW","symbol_ids":["GetEnvironmentVariableW"]}

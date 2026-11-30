@@ -2,6 +2,7 @@
 {"@id":"?GenericMapCaseInsensitiveCompare@Common@@YA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z","symbol_ids":["?GenericMapCaseInsensitiveCompare@Common@@YA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"]}
 {"@id":"?GetChars@Base64Encoding@Common@@SAJPEBEKPEAEKPEAK@Z","symbol_ids":["?GetChars@Base64Encoding@Common@@SAJPEBEKPEAEKPEAK@Z","Common::Base64Encoding::GetChars"]}
 {"@id":"?GetDevelopmentMode@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAH@Z","symbol_ids":["?GetDevelopmentMode@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAH@Z","AppXMiniRepository::GetDevelopmentMode"]}
+{"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"]}
 {"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z","symbol_ids":["?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"]}
 {"@id":"AppXUpdatePackageCapabilities","symbol_ids":["AppXUpdatePackageCapabilities"]}
 {"@id":"BaseRegGetUserAndMachineClass","symbol_ids":["BaseRegGetUserAndMachineClass"]}
@@ -14,6 +15,7 @@
 {"@id":"SHRegGetBoolUSValueW#1","symbol_ids":["SHRegGetBoolUSValueW"]}
 {"@id":"StgConvertVariantToProperty","symbol_ids":["StgConvertVariantToProperty","StgPropertyLengthAsVariant"]}
 {"@id":"StringCchCopyExW","symbol_ids":["StringCchCopyExW"]}
+{"@id":"StringVPrintfWorkerW","symbol_ids":["StringVPrintfWorkerW"]}
 {"@id":"UnmapViewOfFile2","symbol_ids":["UnmapViewOfFile2"]}
 {"@id":"UrlCreateFromPathW","symbol_ids":["UrlCreateFromPathW"]}
 {"@id":"WerpUnregisterMemoryBlock$fin$0","symbol_ids":["WerpUnregisterMemoryBlock$fin$0"]}

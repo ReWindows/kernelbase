@@ -1,4 +1,5 @@
 {"@id":"?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z","symbol_ids":["?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"]}
+{"@id":"?reset@?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAXPEAX@Z"]}
 {"@id":"ChangeTimerQueueTimer","symbol_ids":["ChangeTimerQueueTimer"]}
 {"@id":"EnumCalendarInfoExW","symbol_ids":["EnumCalendarInfoExW"]}
 {"@id":"GdipCloneBrush","symbol_ids":["GdipCloneBrush","GdipCloneImage","GdipCreateBitmapFromFile","GdipCreateBitmapFromFileICM","GdipCreateBitmapFromHICON","GdipCreateBitmapFromStream","GdipCreateBitmapFromStreamICM","GdipCreateEffect","GdipCreateFontFromDC","GdipCreateFromHDC","GdipCreateFromHWND","GdipCreateFromHWNDICM","GdipCreateHBITMAPFromBitmap","GdipCreateHICONFromBitmap","GdipCreatePath","GdipCreatePathGradientFromPath","GdipCreateSolidFill","GdipGetDC","GdipGetImageGraphicsContext","GdipLoadImageFromStream","GdipLoadImageFromStreamICM"]}

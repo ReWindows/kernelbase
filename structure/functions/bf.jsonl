@@ -1,4 +1,5 @@
 {"@id":"?DebugBreak@details@wil@@YAXXZ","symbol_ids":["?DebugBreak@details@wil@@YAXXZ","DebugBreak"]}
+{"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ","symbol_ids":["?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"]}
 {"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z","symbol_ids":["?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z","WerpGetHeaderFromProcess"]}
 {"@id":"BigStrcat","symbol_ids":["BigStrcat","DsrWriteAutoJoinSvcAdminEvent","DsrWriteAutoJoinSvcDebugEvent"]}
 {"@id":"CheckForPackageRequiringLookaside","symbol_ids":["CheckForPackageRequiringLookaside"]}

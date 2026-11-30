@@ -1,3 +1,4 @@
+{"@id":"<lambda_960d556a4c08c5461971bfd25fcf20a5>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_960d556a4c08c5461971bfd25fcf20a5>::<lambda_invoker_cdecl>"]}
 {"@id":"?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z","symbol_ids":["?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z","StateSpace::CreateSystemAppDataRoamingSubkey"]}
 {"@id":"?PathAllocCanonicalize@@YAJPEBGW4PATHCCH_OPTIONS@@PEAPEAG@Z","symbol_ids":["?PathAllocCanonicalize@@YAJPEBGW4PATHCCH_OPTIONS@@PEAPEAG@Z","PathAllocCanonicalize"]}
 {"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z","symbol_ids":["?StringCchLengthW@@YAJPEBG_KPEA_K@Z","StringCchLengthW"]}

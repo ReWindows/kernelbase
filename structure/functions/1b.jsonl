@@ -1,5 +1,6 @@
 {"@id":"?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z","symbol_ids":["?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z"]}
 {"@id":"?ValidateSettingNodes@StateAtom@@QEBAJXZ","symbol_ids":["?ValidateSettingNodes@StateAtom@@QEBAJXZ","StateAtom::ValidateSettingNodes"]}
+{"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z","symbol_ids":["?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"]}
 {"@id":"AddAce","symbol_ids":["AddAce"]}
 {"@id":"CallNamedDateTimeEnumProc","symbol_ids":["CallNamedDateTimeEnumProc"]}
 {"@id":"CryptHashCertificate","symbol_ids":["CryptHashCertificate","CryptHashCertificate2"]}

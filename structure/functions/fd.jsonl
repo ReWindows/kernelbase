@@ -1,4 +1,5 @@
 {"@id":"<lambda_42ed7cb8e6cd03c5242b9a63c40e80d6>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_42ed7cb8e6cd03c5242b9a63c40e80d6>::<lambda_invoker_cdecl>"]}
+{"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z","symbol_ids":["?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"]}
 {"@id":"?Return_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z","symbol_ids":["?Return_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"]}
 {"@id":"CreateMemoryResourceNotification","symbol_ids":["CreateMemoryResourceNotification"]}
 {"@id":"GetCurrentPackagePath","symbol_ids":["GetCurrentPackagePath"]}
