@@ -9,10 +9,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":145856,"/size":208,"@id":"CreateStateSubcontainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":954304,"/size":184,"@id":"GetFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":801728,"/size":384,"@id":"GetProcessMemoryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1644752,"/size":23,"@id":"HostNameToPunycode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644736,"/size":23,"@id":"HostNameToPunycode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58864,"/size":64,"@id":"IS_DBCS_ENABLED"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1275248,"/size":304,"@id":"InternetTimeFromSystemTimeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1665450,"/size":59,"@id":"IsGlobalDeviceMap$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1665434,"/size":59,"@id":"IsGlobalDeviceMap$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":752528,"/size":724,"@id":"RegCopyTreeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1228160,"/size":64,"@id":"ReleasePseudoConsole"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1055388,"/size":180,"@id":"RemoveHandles"}

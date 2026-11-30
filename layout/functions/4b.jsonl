@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1391680,"/size":256,"@id":"AppXGetDevelopmentMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1084300,"/size":200,"@id":"DestroyCodePageHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796576,"/size":128,"@id":"GetConsoleScreenBufferInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1646112,"/size":32,"@id":"GetCustomAccentPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1646096,"/size":32,"@id":"GetCustomAccentPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617168,"/size":1936,"@id":"GetMacCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1009328,"/size":96,"@id":"GetVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1104128,"/size":80,"@id":"GetWindowsDirectoryA"}
@@ -27,9 +27,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1304768,"/size":64,"@id":"PathIsFileSpecA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":986192,"/size":544,"@id":"SHRegEnumUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":992416,"/size":528,"@id":"SHRegQueryInfoUSKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1616080,"/size":80,"@id":"SetProcessDynamicEHContinuationTargets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1616064,"/size":80,"@id":"SetProcessDynamicEHContinuationTargets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1061088,"/size":44,"@id":"SetProcessShutdownParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1253584,"/size":112,"@id":"StrCSpnIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1649072,"/size":16,"@id":"WTSFreeMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649056,"/size":16,"@id":"WTSFreeMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1243757,"/size":19,"@id":"__imp_load_AppxValidatePackages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1241849,"/size":18,"@id":"__imp_load_TermsrvCreateRegEntry"}

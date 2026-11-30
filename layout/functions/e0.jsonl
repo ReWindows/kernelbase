@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":214568,"/size":984,"@id":"ClassKeyCountSubKeys"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1423888,"/size":16,"@id":"GetConsoleAliasExesLengthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1081792,"/size":16,"@id":"GetEightBitStringToUnicodeStringRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632016,"/size":32,"@id":"InstantiateComponentFromPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632000,"/size":32,"@id":"InstantiateComponentFromPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1254624,"/size":48,"@id":"IsCharCntrlW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586864,"/size":164,"@id":"PerfStartProviderEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164080,"/size":912,"@id":"RegCreateKeyExInternalA"}
@@ -22,5 +22,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1231262,"/size":139,"@id":"__imp_load_RemoteRegQueryInfoKeyWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1233832,"/size":18,"@id":"__imp_load_ResourceManagerQueueIsResourceReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1244560,"/size":139,"@id":"__imp_load_SRUpdatePackageStatusForUserSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1653762,"/size":32,"@id":"`WerpValidatePebHeader'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653746,"/size":32,"@id":"`WerpValidatePebHeader'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551392,"/size":32,"@id":"atexit"}

@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":561572,"/size":873,"@id":"?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433716,"/size":144,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161120,"/size":464,"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632448,"/size":32,"@id":"FwGetProfileIndexFromProfileType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632432,"/size":32,"@id":"FwGetProfileIndexFromProfileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1021856,"/size":16,"@id":"GetCommandLineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":761952,"/size":320,"@id":"GetConsoleOutputCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1067936,"/size":24,"@id":"GetVolumePathNameW"}
@@ -20,6 +20,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1563712,"/size":96,"@id":"QueryVirtualMemoryInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1253888,"/size":64,"@id":"StrCpyNXA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":758048,"/size":272,"@id":"StrRStrIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1649696,"/size":128,"@id":"TlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633920,"/size":32,"@id":"WebCrypto_GenerateIEKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649680,"/size":128,"@id":"TlsGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633904,"/size":32,"@id":"WebCrypto_GenerateIEKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785728,"/size":64,"@id":"wil_details_GetNtDllProcedureAddress"}

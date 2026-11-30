@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":526456,"/size":320,"@id":"CreateSortVersionDllTableEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1100704,"/size":40,"@id":"GetSecurityDescriptorRMControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1561072,"/size":144,"@id":"ObjectPrivilegeAuditAlarmW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1622784,"/size":112,"@id":"QueryIdleProcessorCycleTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1622768,"/size":112,"@id":"QueryIdleProcessorCycleTimeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":936152,"/size":568,"@id":"ReadConsoleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796320,"/size":112,"@id":"SetConsoleMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":995348,"/size":172,"@id":"SetConsoleTitleInternal"}

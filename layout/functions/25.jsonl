@@ -11,10 +11,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1159964,"/size":276,"@id":"AssembleRegistryString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":882456,"/size":320,"@id":"BasepRemotePrefetchSource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290192,"/size":224,"@id":"CreateFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1639456,"/size":11,"@id":"DirNotifyRegister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1639440,"/size":11,"@id":"DirNotifyRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1247664,"/size":64,"@id":"FreeGPOListInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":800464,"/size":320,"@id":"GlobalLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1622464,"/size":208,"@id":"HeapSummary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1622448,"/size":208,"@id":"HeapSummary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58336,"/size":256,"@id":"IsCharAlphaNumericA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":817968,"/size":176,"@id":"IsValidLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162096,"/size":304,"@id":"SHRegWriteUSValueW"}

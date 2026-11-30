@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":789664,"/size":352,"@id":"BaseRegGetBestAncestor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1163268,"/size":484,"@id":"BasepTransferEncryption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1147936,"/size":64,"@id":"CancelSynchronousIo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632240,"/size":16,"@id":"CoreUIClientCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632224,"/size":16,"@id":"CoreUIClientCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":929776,"/size":80,"@id":"CreateThreadpoolWork"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1612848,"/size":148,"@id":"FatalAppExitW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1612832,"/size":148,"@id":"FatalAppExitW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745872,"/size":80,"@id":"FormatMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":996896,"/size":16,"@id":"GetACP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489472,"/size":64,"@id":"GetPackageInfo2"}

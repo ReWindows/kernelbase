@@ -16,9 +16,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215752,"/size":220,"@id":"GetSubKeyCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466240,"/size":192,"@id":"GetSystemDefaultLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":948656,"/size":128,"@id":"IdnToAscii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631520,"/size":16,"@id":"JsAddRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1660784,"/size":32,"@id":"LocalUnlock$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1640832,"/size":18,"@id":"PSPropertyBag_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631504,"/size":16,"@id":"JsAddRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1660768,"/size":32,"@id":"LocalUnlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1640816,"/size":18,"@id":"PSPropertyBag_ReadStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1120512,"/size":252,"@id":"PathCchStripPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1248864,"/size":64,"@id":"RefreshPolicyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1229440,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}

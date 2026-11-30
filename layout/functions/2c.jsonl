@@ -12,11 +12,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":953648,"/size":144,"@id":"IsDeveloperModePolicyApplied"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1298256,"/size":128,"@id":"IsValidNLSVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1077456,"/size":64,"@id":"IsWow64GuestMachineSupported"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1659056,"/size":32,"@id":"LocalReAlloc$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659040,"/size":32,"@id":"LocalReAlloc$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1138064,"/size":112,"@id":"PssWalkMarkerCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1227936,"/size":80,"@id":"RemoveDirectoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1260240,"/size":16,"@id":"SHRegDeleteUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551960,"/size":200,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152132,"/size":252,"@id":"ValStateInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":968496,"/size":896,"@id":"WriteProcessMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636144,"/size":32,"@id":"uregex_find"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1636128,"/size":32,"@id":"uregex_find"}

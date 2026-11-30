@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":55880,"/size":151,"@id":"?PathCchIsRootA@@YAHPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1557348,"/size":48,"@id":"?zInternalRelatedId@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEBAPEBU_GUID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1228064,"/size":29,"@id":"ASN1BERDecBitString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633712,"/size":17,"@id":"AutoTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633696,"/size":17,"@id":"AutoTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1158716,"/size":468,"@id":"BasepWriteRestartState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1002592,"/size":680,"@id":"CreateFiberEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1425536,"/size":48,"@id":"FillConsoleOutputAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1634496,"/size":16,"@id":"FmsGetCurrentFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1634480,"/size":16,"@id":"FmsGetCurrentFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1563024,"/size":48,"@id":"FreeUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607860,"/size":192,"@id":"GetClientDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":812752,"/size":1396,"@id":"GetNumberFormatWorker"}
@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1050960,"/size":40,"@id":"PathStripToRootW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1142720,"/size":48,"@id":"RemoveDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":990036,"/size":216,"@id":"ValStateAddValueToSortedValues"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633904,"/size":16,"@id":"glGetError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633888,"/size":16,"@id":"glGetError"}

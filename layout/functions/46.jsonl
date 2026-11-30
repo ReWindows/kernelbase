@@ -16,11 +16,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1129760,"/size":304,"@id":"EnumSystemFirmwareTables"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655744,"/size":784,"@id":"GetVolumeInformationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":817680,"/size":288,"@id":"LocalLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1641072,"/size":28,"@id":"PropVariantToBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641056,"/size":28,"@id":"PropVariantToBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":820192,"/size":56,"@id":"QuirkIsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461408,"/size":192,"@id":"SkipPathTypeIndicator_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35536,"/size":544,"@id":"UrlCanonicalizeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1136288,"/size":16,"@id":"WerRegisterRuntimeExceptionModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1653208,"/size":54,"@id":"WerpRegisterRuntimeExceptionModule$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653192,"/size":54,"@id":"WerpRegisterRuntimeExceptionModule$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1296532,"/size":108,"@id":"_FillBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1234500,"/size":18,"@id":"__imp_load_HasPolicyForegroundProcessingCompletedInternalWorker"}

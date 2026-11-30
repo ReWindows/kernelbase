@@ -9,13 +9,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1221008,"/size":196,"@id":"BasepBaseCopyStreamStartActivity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450672,"/size":2240,"@id":"BasepGetNamedObjectDirectoryForToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1127856,"/size":224,"@id":"BasepIoCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1641504,"/size":16,"@id":"CStdStubBuffer_QueryInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1599732,"/size":156,"@id":"CloseAllProcessHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641488,"/size":16,"@id":"CStdStubBuffer_QueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1599716,"/size":156,"@id":"CloseAllProcessHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1217040,"/size":10,"@id":"GetCustomAccentLoadStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":827696,"/size":368,"@id":"GetFileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1090544,"/size":16,"@id":"GetVersion_Win8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1234092,"/size":84,"@id":"IsAreThereVisibleLogoffScriptsInternalWorkerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1652240,"/size":32,"@id":"LoadResource$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1652224,"/size":32,"@id":"LoadResource$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1298864,"/size":320,"@id":"MinSortGetSortKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1077184,"/size":132,"@id":"OpenPackageInfoByFullNameForMachine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69616,"/size":1728,"@id":"RegSetKeySecurity"}
@@ -23,4 +23,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":962464,"/size":784,"@id":"SearchPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1234482,"/size":18,"@id":"__imp_load_GetPreviousFgPolicyRefreshInfoInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1236659,"/size":139,"@id":"__imp_load_SRCacheContext_Open"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645648,"/size":15,"@id":"wsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645632,"/size":15,"@id":"wsprintfA"}

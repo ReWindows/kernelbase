@@ -4,14 +4,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1184432,"/size":160,"@id":"?AddFieldInfo@?$EventMetadataBuilder@V?$vector@EV?$allocator@E@std@@@std@@@tld@@AEAAXEW4Type@2@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":787996,"/size":116,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1354796,"/size":136,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValAccTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635312,"/size":32,"@id":"?GetIslandCount@@YAKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635296,"/size":32,"@id":"?GetIslandCount@@YAKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1222344,"/size":60,"@id":"?IsOpcodeSupported@um_io_ring@ioring_impl@@QEAA_NW4IORING_OP_CODE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1128140,"/size":520,"@id":"?ReadData@TipRegistryStorage@details@tip2@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@IU_GUID@@W4TestProperties@@AEAW4TestFlags@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1556608,"/size":192,"@id":"?write_name@json_writer@details@fc_tson@@AEAAXPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1251552,"/size":64,"@id":"BaseCleanupAppcompatCacheSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1140784,"/size":960,"@id":"BasepCheckCopyChunkFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1660267,"/size":155,"@id":"FindFirstFileNameW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1614528,"/size":160,"@id":"GetProcessShutdownParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1660251,"/size":155,"@id":"FindFirstFileNameW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1614512,"/size":160,"@id":"GetProcessShutdownParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":857632,"/size":96,"@id":"GetStagedPackagePathByFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1256784,"/size":48,"@id":"GetThreadEnabledXStateFeatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":760736,"/size":736,"@id":"GetThreadUILanguage"}
@@ -21,5 +21,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":927904,"/size":304,"@id":"QueueUserAPC2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492492,"/size":452,"@id":"UnicodeToUTF7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1378384,"/size":16,"@id":"VerifyPackagePublisherA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1649648,"/size":48,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649632,"/size":48,"@id":"__security_check_cookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785444,"/size":284,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

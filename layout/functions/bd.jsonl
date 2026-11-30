@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1159876,"/size":88,"@id":"?TestClose@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAAXPEAUHTIPTEST__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1518768,"/size":200,"@id":"?reserve@?$vector_nothrow@V?$unique_ptr@UProcessTestData@details@tip2@@U?$default_delete@UProcessTestData@details@tip2@@@std@@@std@@@tip2@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1005296,"/size":144,"@id":"BasepFindPrefixAlias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1647584,"/size":32,"@id":"FreeP3PObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1647568,"/size":32,"@id":"FreeP3PObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1083108,"/size":268,"@id":"GetAppExecutionAliasInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1254672,"/size":80,"@id":"IsCharDigitW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329264,"/size":928,"@id":"PathCchStripToRoot"}

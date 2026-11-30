@@ -6,11 +6,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1509396,"/size":80,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132992,"/size":40,"@id":"?Free@GlobalHeap@Common@@SAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1134248,"/size":104,"@id":"?_Change_array@?$vector@EU?$allocator@E@details_abi@tip2@@@std@@AEAAXQEAE_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1666747,"/size":40,"@id":"BaseDllMapResourceIdA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1666731,"/size":40,"@id":"BaseDllMapResourceIdA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1228016,"/size":48,"@id":"GetIntegratedDisplaySizeWNFCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1641536,"/size":16,"@id":"MesHandleFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641520,"/size":16,"@id":"MesHandleFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":756704,"/size":992,"@id":"OfferVirtualMemoryInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1639872,"/size":11,"@id":"SafeArrayPtrOfIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1639856,"/size":11,"@id":"SafeArrayPtrOfIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795088,"/size":144,"@id":"SetConsoleCursorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1321040,"/size":192,"@id":"UnregisterStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1112484,"/size":140,"@id":"VerpCheckBlock16"}

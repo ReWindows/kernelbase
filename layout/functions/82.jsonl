@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":551808,"/size":48,"@id":"InitOnceComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1298124,"/size":84,"@id":"IsValidGroupingString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":931616,"/size":112,"@id":"PathGetDriveNumberW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1634384,"/size":14,"@id":"PredictStorageHealth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1634368,"/size":14,"@id":"PredictStorageHealth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":996912,"/size":48,"@id":"QueueUserWorkItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1311248,"/size":416,"@id":"RegUnLoadKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1229400,"/size":12,"@id":"RtlReleaseSRWLockExclusive"}

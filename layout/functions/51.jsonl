@@ -9,10 +9,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":318272,"/size":2128,"@id":"CompareStringOrdinalNullTerminated"}
 {"/cfg_edges":[],"/instructions":[],"/rva":936720,"/size":448,"@id":"ConsoleCallServerGeneric"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1071576,"/size":376,"@id":"CsrBasepDefineDosDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636464,"/size":37,"@id":"EnumExtKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1636448,"/size":37,"@id":"EnumExtKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":833968,"/size":164,"@id":"ExpandEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1032016,"/size":32,"@id":"GetCurrentThreadStackLimits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1659470,"/size":34,"@id":"GetFileVersionInfoSizeExW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659454,"/size":34,"@id":"GetFileVersionInfoSizeExW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":613648,"/size":164,"@id":"GetSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330192,"/size":256,"@id":"PathCchAppend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":930176,"/size":672,"@id":"RegOpenUserClassesRoot"}
