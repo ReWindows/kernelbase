@@ -63,4 +63,5 @@
 {"@id":"__imp_load_RsopLoggingEnabledInternalWorker","symbol_ids":["__imp_load_RsopLoggingEnabledInternalWorker"]}
 {"@id":"`anonymous namespace'::LCIEVariantPack","symbol_ids":["`anonymous namespace'::LCIEVariantPack"]}
 {"@id":"pServerDeleteDriverPackage","symbol_ids":["pServerDeleteDriverPackage"]}
+{"@id":"sqlite3_db_name","symbol_ids":["sqlite3_db_name"]}
 {"@id":"sqlite3_db_readonly","symbol_ids":["sqlite3_db_readonly","sqlite3_declare_vtab","sqlite3_txn_state","sqlite3_wal_checkpoint"]}

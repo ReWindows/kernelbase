@@ -43,5 +43,6 @@
 {"@id":"`anonymous namespace'::IsoGetProcessManagerDispatcherAndSite","symbol_ids":["`anonymous namespace'::IsoGetProcessManagerDispatcherAndSite"]}
 {"@id":"ldap_get_valuesW","symbol_ids":["ldap_get_valuesW"]}
 {"@id":"lineDevSpecific","symbol_ids":["lineDevSpecific"]}
+{"@id":"sqlite3_vtab_distinct","symbol_ids":["sqlite3_vtab_distinct"]}
 {"@id":"waveInMessage","symbol_ids":["waveInMessage"]}
 {"@id":"wprintf","symbol_ids":["wprintf"]}

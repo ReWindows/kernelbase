@@ -60,4 +60,3 @@
 {"@id":"ldap_count_values_len","symbol_ids":["ldap_count_values_len"]}
 {"@id":"lstrcpynW","symbol_ids":["lstrcpynW"]}
 {"@id":"sqlite3_exec","symbol_ids":["sqlite3_exec"]}
-{"@id":"sqlite3_last_insert_rowid","symbol_ids":["sqlite3_last_insert_rowid"]}

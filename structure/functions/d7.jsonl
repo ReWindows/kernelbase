@@ -54,3 +54,4 @@
 {"@id":"`anonymous namespace'::IsoReferenceDefaultScope","symbol_ids":["`anonymous namespace'::IsoReferenceDefaultScope"]}
 {"@id":"mySafeArrayGetElement","symbol_ids":["mySafeArrayGetElement"]}
 {"@id":"sqlite3_config","symbol_ids":["sqlite3_config","sqlite3_test_control"]}
+{"@id":"sqlite3_vtab_in_first","symbol_ids":["sqlite3_vtab_in_first","sqlite3_vtab_in_next"]}

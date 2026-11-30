@@ -67,5 +67,6 @@
 {"@id":"mouse_event","symbol_ids":["mouse_event"]}
 {"@id":"pSetupStringTableAddString","symbol_ids":["pSetupStringTableAddString"]}
 {"@id":"sqlite3_mutex_try","symbol_ids":["sqlite3_mutex_try"]}
+{"@id":"sqlite3_vtab_in","symbol_ids":["sqlite3_vtab_in"]}
 {"@id":"u_errorName","symbol_ids":["u_errorName"]}
 {"@id":"wvnsprintfW","symbol_ids":["wvnsprintfW"]}
