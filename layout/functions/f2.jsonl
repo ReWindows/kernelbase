@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":388080,"/size":276,"@id":"?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27356,"/size":484,"@id":"?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126608,"/size":240,"@id":"FindResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475072,"/size":128,"@id":"GetStateRootFolderBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452944,"/size":16,"@id":"GetVersion_WinBLUE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836704,"/size":16,"@id":"HeapCompact"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504196,"/size":92,"@id":"IsBaseCheckAppcompatCacheExWorkerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518208,"/size":16,"@id":"OleUIPromptUserA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810528,"/size":80,"@id":"RegisterBadMemoryNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512272,"/size":32,"@id":"__imp_load_PerfRegCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475424,"/size":128,"@id":"GetStateRootFolderBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453200,"/size":16,"@id":"GetVersion_WinBLUE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836688,"/size":16,"@id":"HeapCompact"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504548,"/size":92,"@id":"IsBaseCheckAppcompatCacheExWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518608,"/size":16,"@id":"OleUIPromptUserA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810512,"/size":80,"@id":"RegisterBadMemoryNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512624,"/size":32,"@id":"__imp_load_PerfRegCloseKey"}
