@@ -2,7 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25300,"/size":128,"@id":"?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79528,"/size":207,"@id":"?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251540,"/size":44,"@id":"?GetResourceId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517264,"/size":16,"@id":"?KerbClientBuildAsReqAuthenticator@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAT_LARGE_INTEGER@@PEAUKERB_PA_DATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516548,"/size":28,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429920,"/size":96,"@id":"AppPolicyGetProcessTerminationMethod"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647040,"/size":64,"@id":"DsUnBindW"}

@@ -79,7 +79,6 @@
 {"/rva":25300,"/size":128,"/vaddr":6442476244,"@id":"?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z"}
 {"/rva":79528,"/size":0,"/vaddr":6442530472,"@id":"?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
 {"/rva":251540,"/size":44,"/vaddr":6442702484,"@id":"?GetResourceId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
-{"/rva":517264,"/size":0,"/vaddr":6442968208,"@id":"?KerbClientBuildAsReqAuthenticator@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAT_LARGE_INTEGER@@PEAUKERB_PA_DATA@@@Z"}
 {"/rva":516548,"/size":28,"/vaddr":6442967492,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/rva":1067904,"/size":0,"/vaddr":6443518848,"@id":"AnnotationType_InsertionChange"}
 {"/rva":429920,"/size":96,"/vaddr":6442880864,"@id":"AppPolicyGetProcessTerminationMethod"}
