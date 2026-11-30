@@ -51,7 +51,7 @@
 {"/rva":2405760,"/size":0,"/vaddr":6444856704,"@id":"??_C@_0BN@GHFEBMBI@sqlite3_win32_set_directory8@"}
 {"/rva":2298824,"/size":0,"/vaddr":6444749768,"@id":"??_C@_0BN@IEGGMKKL@RasSrvAllowConnectionsConfig@"}
 {"/rva":2291392,"/size":0,"/vaddr":6444742336,"@id":"??_C@_0BO@HBICDBFH@PropVariantToInt16VectorAlloc@"}
-{"/rva":2444440,"/size":0,"/vaddr":6444895384,"@id":"??_C@_0BP@CILAFHAL@AntiTheftCheckProtectionStatus@"}
+{"/rva":2444496,"/size":0,"/vaddr":6444895440,"@id":"??_C@_0BP@CILAFHAL@AntiTheftCheckProtectionStatus@"}
 {"/rva":2212368,"/size":0,"/vaddr":6444663312,"@id":"??_C@_0BP@DDACELFL@FastMimeSetIsMimeFilterEnabled@"}
 {"/rva":2290704,"/size":0,"/vaddr":6444741648,"@id":"??_C@_0BP@EIDIMDGE@PropVariantToUInt32WithDefault@"}
 {"/rva":2178760,"/size":0,"/vaddr":6444629704,"@id":"??_C@_0BP@IAIDAAIO@MFCreateVideoMixerAndPresenter@"}

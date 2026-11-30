@@ -37,7 +37,7 @@
 {"/rva":2168648,"/size":0,"/vaddr":6444619592,"@id":"??_C@_0BI@IKGHABLJ@TravelLogCreateInstance@"}
 {"/rva":2376960,"/size":0,"/vaddr":6444827904,"@id":"??_C@_0BI@JENBPJAA@WcmSetOperatorCycleData@"}
 {"/rva":2292344,"/size":0,"/vaddr":6444743288,"@id":"??_C@_0BJ@EPEGAMKJ@PSRegisterPropertySchema@"}
-{"/rva":2444632,"/size":0,"/vaddr":6444895576,"@id":"??_C@_0BK@DCIDCCLM@D3DKMTDestroyDCFromMemory@"}
+{"/rva":2444744,"/size":0,"/vaddr":6444895688,"@id":"??_C@_0BK@DCIDCCLM@D3DKMTDestroyDCFromMemory@"}
 {"/rva":1983856,"/size":0,"/vaddr":6444434800,"@id":"??_C@_0BK@IGCLCIIJ@MsaUI_CreateClientContext@"}
 {"/rva":2356488,"/size":0,"/vaddr":6444807432,"@id":"??_C@_0BL@EOIEFFEK@SystemParametersInfoForDpi@"}
 {"/rva":2195400,"/size":0,"/vaddr":6444646344,"@id":"??_C@_0BL@FPHLDINN@FaxRegisterForServerEvents@"}

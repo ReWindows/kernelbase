@@ -28,7 +28,7 @@
 {"/rva":2290464,"/size":0,"/vaddr":6444741408,"@id":"??_C@_0BG@GFDPHDKG@VariantGetBooleanElem@"}
 {"/rva":2385632,"/size":0,"/vaddr":6444836576,"@id":"??_C@_0BG@IKGMDILD@WerpValidateReportKey@"}
 {"/rva":1955784,"/size":0,"/vaddr":6444406728,"@id":"??_C@_0BG@OOPHCOAM@CreateFontIndirectExA@"}
-{"/rva":2444512,"/size":0,"/vaddr":6444895456,"@id":"??_C@_0BH@EIHEGPGF@AntiTheftProtectDevice@"}
+{"/rva":2444408,"/size":0,"/vaddr":6444895352,"@id":"??_C@_0BH@EIHEGPGF@AntiTheftProtectDevice@"}
 {"/rva":2238792,"/size":0,"/vaddr":6444689736,"@id":"??_C@_0BH@FNOFAPLF@WNetDisconnectDialog1W@"}
 {"/rva":1947192,"/size":0,"/vaddr":6444398136,"@id":"??_C@_0BJ@BDGLACFA@RmUnregisterActivityHost@"}
 {"/rva":1881480,"/size":0,"/vaddr":6444332424,"@id":"??_C@_0BJ@CEHNHGLA@GetNumaNodeProcessorMask@"}

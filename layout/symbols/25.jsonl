@@ -39,7 +39,7 @@
 {"/rva":2375376,"/size":0,"/vaddr":6444826320,"@id":"??_C@_0BJ@DMLENPIE@ToplScheduleCacheDestroy@"}
 {"/rva":1871640,"/size":0,"/vaddr":6444322584,"@id":"??_C@_0BJ@IBKFICNN@BiActivateInBackgroundEx@"}
 {"/rva":2161648,"/size":0,"/vaddr":6444612592,"@id":"??_C@_0BJ@IFEGCHHD@NgcResetPinRetryAttempts@"}
-{"/rva":2444816,"/size":0,"/vaddr":6444895760,"@id":"??_C@_0BK@ILJGHCCB@WHvEmulatorCreateEmulator@"}
+{"/rva":2444880,"/size":0,"/vaddr":6444895824,"@id":"??_C@_0BK@ILJGHCCB@WHvEmulatorCreateEmulator@"}
 {"/rva":2336592,"/size":0,"/vaddr":6444787536,"@id":"??_C@_0BK@MAJLKFCK@SLLoadApplicationPolicies@"}
 {"/rva":2317968,"/size":0,"/vaddr":6444768912,"@id":"??_C@_0BL@ELALIKHI@SamIValidateNewAccountName@"}
 {"/rva":2311856,"/size":0,"/vaddr":6444762800,"@id":"??_C@_0BL@LMELJOEH@SamrQueryInformationDomain@"}

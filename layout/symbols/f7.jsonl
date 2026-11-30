@@ -66,7 +66,7 @@
 {"/rva":2420392,"/size":0,"/vaddr":6444871336,"@id":"??_C@_0CJ@ILMOGNPK@WlanProfileIpConfigurationGetAd@"}
 {"/rva":2192680,"/size":0,"/vaddr":6444643624,"@id":"??_C@_0CJ@JLKPHNHO@CalculateOpenPortOrAuthAppAddrS@"}
 {"/rva":2061872,"/size":0,"/vaddr":6444512816,"@id":"??_C@_0CO@FFALABHI@ext?9ms?9win?9rtcore?9ntuser?9syspar@"}
-{"/rva":2444768,"/size":0,"/vaddr":6444895712,"@id":"??_C@_0CP@CFIMNFEO@D3DKMTQueryRemoteVidPnSourceFro@"}
+{"/rva":2444696,"/size":0,"/vaddr":6444895640,"@id":"??_C@_0CP@CFIMNFEO@D3DKMTQueryRemoteVidPnSourceFro@"}
 {"/rva":2064328,"/size":0,"/vaddr":6444515272,"@id":"??_C@_0DA@MBLEBDGG@ext?9ms?9win?9resources?9languageov@"}
 {"/rva":1931368,"/size":0,"/vaddr":6444382312,"@id":"??_C@_0DD@MPLAFGPD@IsPbmRegisterPlaybackManagerNot@"}
 {"/rva":2470392,"/size":0,"/vaddr":6444921336,"@id":"??_C@_0M@EDBLJNBO@Allocate?5?$CFu@"}

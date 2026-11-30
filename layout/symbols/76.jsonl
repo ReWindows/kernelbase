@@ -37,7 +37,7 @@
 {"/rva":1925536,"/size":0,"/vaddr":6444376480,"@id":"??_C@_0BH@PBPDMNGC@LsaEnumeratePrivileges@"}
 {"/rva":2386976,"/size":0,"/vaddr":6444837920,"@id":"??_C@_0BI@NEEAECGD@WerpGetExtendedDiagData@"}
 {"/rva":2258712,"/size":0,"/vaddr":6444709656,"@id":"??_C@_0BI@OJFNMBLI@NlaDeletePluginRequests@"}
-{"/rva":2444704,"/size":0,"/vaddr":6444895648,"@id":"??_C@_0BJ@FJOLBEPH@D3DKMTCreateDCFromMemory@"}
+{"/rva":2444632,"/size":0,"/vaddr":6444895576,"@id":"??_C@_0BJ@FJOLBEPH@D3DKMTCreateDCFromMemory@"}
 {"/rva":2289744,"/size":0,"/vaddr":6444740688,"@id":"??_C@_0BK@LFOPJLDJ@VariantToInt32WithDefault@"}
 {"/rva":2158816,"/size":0,"/vaddr":6444609760,"@id":"??_C@_0BL@JCPHDMCG@DrtStartPartitionDetection@"}
 {"/rva":2365224,"/size":0,"/vaddr":6444816168,"@id":"??_C@_0BL@MOKCHNFO@AddClipboardFormatListener@"}
