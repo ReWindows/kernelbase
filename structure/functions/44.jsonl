@@ -1,7 +1,7 @@
 {"@id":"??$IsStringProhibited@G@ReservedForLocalUse@@YA_N_KPEBG@Z","symbol_ids":["??$IsStringProhibited@G@ReservedForLocalUse@@YA_N_KPEBG@Z","ReservedForLocalUse::IsStringProhibited<unsigned short>"]}
 {"@id":"?DetectPath@URL@@QEAAHXZ","symbol_ids":["?DetectPath@URL@@QEAAHXZ"]}
 {"@id":"?GetZoneFromUriPrivate@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@PEAKKPEAPEAG2K2@Z","symbol_ids":["?GetZoneFromUriPrivate@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@PEAKKPEAPEAG2K2@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PackageStatusInStateRepository@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PackageStatusInStateRepository@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PackageStatusInStateRepository@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PackageStatusInStateRepository@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","wil::details::FeatureImpl<__WilFeatureTraits_Feature_PackageStatusInStateRepository>::ReportUsage"]}
 {"@id":"AddPortW","symbol_ids":["AddPortW","ConfigurePortW","DeletePortW"]}
 {"@id":"CreateBufferedReadOnlyStream","symbol_ids":["CreateBufferedReadOnlyStream"]}
 {"@id":"CreateHostNameFromString","symbol_ids":["CreateHostNameFromString"]}
