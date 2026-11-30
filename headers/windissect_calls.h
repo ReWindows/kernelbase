@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3380278282U || rva >= image_size) return nullptr;
+if (live_timestamp != 1681792445U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "1c2120eddf06603dfb9d297d8ca4a191658a3bef6c102d7480e1bfd400fd6b79"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "4366064f8200303a795f70729f23ec01a349b2158ee26a0693a1a228a4fc295c"; }
 
 // RVA 0x1390; ?GetPackagePath_LocalMachine@ARI@@YAJPEBGPEAIPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t ARI_GetPackagePath_LocalMachine(void* self, const void* p0, void* p1, void* p2) {
