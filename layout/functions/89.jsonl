@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":668928,"/size":80,"@id":"IsCharSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183312,"/size":432,"@id":"LoadLibraryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177744,"/size":496,"@id":"LocalBaseRegEnumKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458896,"/size":96,"@id":"QuirkIsEnabledForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459072,"/size":96,"@id":"QuirkIsEnabledForPackage"}

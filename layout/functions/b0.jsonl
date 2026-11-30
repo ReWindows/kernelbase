@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":200032,"/size":128,"@id":"AccessCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":840400,"/size":32,"@id":"AcmEngineCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155808,"/size":48,"@id":"BaseDllFreeResourceId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468736,"/size":128,"@id":"CouldMultiUserAppsBehaviorBePossibleForPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451376,"/size":164,"@id":"CreateIoCompletionPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468912,"/size":128,"@id":"CouldMultiUserAppsBehaviorBePossibleForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451552,"/size":164,"@id":"CreateIoCompletionPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807952,"/size":16,"@id":"GetEightBitStringToUnicodeSizeRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443984,"/size":64,"@id":"GetSecurityDescriptorGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444160,"/size":64,"@id":"GetSecurityDescriptorGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":765152,"/size":64,"@id":"PackageIdFromProductId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675216,"/size":176,"@id":"ParseURLA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347744,"/size":176,"@id":"PathSearchAndQualifyW"}

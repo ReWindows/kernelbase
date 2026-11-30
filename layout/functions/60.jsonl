@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":728376,"/size":352,"@id":"ConsoleAttachOrAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502104,"/size":84,"@id":"IsWerGetFlagsWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502280,"/size":84,"@id":"IsWerGetFlagsWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":789312,"/size":208,"@id":"PerfDecrementULongCounterValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422400,"/size":64,"@id":"PrivilegeCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491472,"/size":64,"@id":"SetThreadPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422576,"/size":64,"@id":"PrivilegeCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491648,"/size":64,"@id":"SetThreadPriorityBoost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244112,"/size":112,"@id":"StrCSpnW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10288,"/size":112,"@id":"StrRChrIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498192,"/size":32,"@id":"__imp_load_BaseRegFlushKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498368,"/size":32,"@id":"__imp_load_BaseRegFlushKey"}

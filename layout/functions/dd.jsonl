@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36440,"/size":120,"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451088,"/size":32,"@id":"?NtCloseHandleHelper@Common@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451264,"/size":32,"@id":"?NtCloseHandleHelper@Common@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320432,"/size":176,"@id":"GetModuleInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291904,"/size":132,"@id":"GetNumberFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301796,"/size":212,"@id":"GetRegionName"}

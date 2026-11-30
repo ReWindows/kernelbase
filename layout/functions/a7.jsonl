@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54392,"/size":284,"@id":"?LoadHive@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240480,"/size":576,"@id":"?SHUrlUnescapeW@@YAJPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655936,"/size":1312,"@id":"BasepOpenRestartableFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450736,"/size":44,"@id":"CreateActCtxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450912,"/size":44,"@id":"CreateActCtxW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385824,"/size":80,"@id":"CreateDirectoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143056,"/size":128,"@id":"CreateProcessA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":810112,"/size":400,"@id":"GetFinalPathNameByHandleA"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":788664,"/size":200,"@id":"KSetUnlockSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741040,"/size":48,"@id":"PathCombineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391312,"/size":80,"@id":"QuerySecurityAccessMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428560,"/size":64,"@id":"SetThreadIdealProcessor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498784,"/size":32,"@id":"__imp_load_BaseRegLoadKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428736,"/size":64,"@id":"SetThreadIdealProcessor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498960,"/size":32,"@id":"__imp_load_BaseRegLoadKey"}

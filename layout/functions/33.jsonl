@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":819504,"/size":288,"@id":"SetLocalTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792808,"/size":488,"@id":"TelpReadUsersGroupPolicySetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716892,"/size":212,"@id":"_SetGlobalCacheGeneration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449856,"/size":64,"@id":"__delayLoadHelper2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503776,"/size":32,"@id":"__imp_load_FreeGPOListInternalWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497440,"/size":12,"@id":"time"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450032,"/size":64,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503952,"/size":32,"@id":"__imp_load_FreeGPOListInternalWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497616,"/size":12,"@id":"time"}

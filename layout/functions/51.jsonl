@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18752,"/size":260,"@id":"?BlendParts@@YAXPEAU_UrlParts@@00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":758928,"/size":340,"@id":"?ResetState@StateSpace@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468892,"/size":420,"@id":"BuildSubSysCommandLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469068,"/size":420,"@id":"BuildSubSysCommandLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73616,"/size":1668,"@id":"CompareStringOrdinalNullTerminated"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222660,"/size":360,"@id":"ConsoleCallServerGeneric"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466932,"/size":316,"@id":"CsrBasepDefineDosDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467108,"/size":316,"@id":"CsrBasepDefineDosDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150848,"/size":128,"@id":"ExpandEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821136,"/size":48,"@id":"GetCurrentThreadStackLimits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332256,"/size":152,"@id":"GetSystemTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434544,"/size":16,"@id":"PathCchAppend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434720,"/size":16,"@id":"PathCchAppend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387232,"/size":432,"@id":"RegOpenUserClassesRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":734944,"/size":32,"@id":"_cexit"}

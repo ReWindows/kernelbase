@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":244460,"/size":316,"@id":"?BuildPath@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852160,"/size":56,"@id":"?DtcGetTransactionManagerExW@@YAJPEAG0AEBU_GUID@@KPEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852192,"/size":28,"@id":"?DtcGetTransactionManagerExW@@YAJPEAG0AEBU_GUID@@KPEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132080,"/size":40,"@id":"?GetPublisher@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16736,"/size":432,"@id":"?MapDayMonthToDword@@YAKPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":778820,"/size":152,"@id":"?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339212,"/size":20,"@id":"BaseRegReleaseKeySemantics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19744,"/size":544,"@id":"BasepCreateTokenFromLowboxToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471552,"/size":48,"@id":"FindVolumeClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471728,"/size":48,"@id":"FindVolumeClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313760,"/size":96,"@id":"PathRemoveBackslashW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479744,"/size":144,"@id":"PerfpDereferenceInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479920,"/size":144,"@id":"PerfpDereferenceInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359424,"/size":64,"@id":"ReplaceFileW"}

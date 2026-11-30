@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":713936,"/size":108,"@id":"NlsConvertGroupingStringToUINT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":744960,"/size":48,"@id":"PathStripToRootA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390320,"/size":544,"@id":"RegLoadMUIStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411104,"/size":48,"@id":"SetSecurityDescriptorDacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411280,"/size":48,"@id":"SetSecurityDescriptorDacl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39136,"/size":96,"@id":"SharedLocalIsEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464080,"/size":64,"@id":"Wow64DisableWow64FsRedirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464256,"/size":64,"@id":"Wow64DisableWow64FsRedirection"}

@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":326048,"/size":304,"@id":"GlobalFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20432,"/size":136,"@id":"LoadPackagedLibrary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383136,"/size":48,"@id":"MapViewOfFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503296,"/size":32,"@id":"__imp_load_RefreshPolicyInternalWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505200,"/size":128,"@id":"__tailMerge_ext_ms_win_security_capauthz_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503472,"/size":32,"@id":"__imp_load_RefreshPolicyInternalWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505376,"/size":128,"@id":"__tailMerge_ext_ms_win_security_capauthz_l1_1_0_dll"}

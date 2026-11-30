@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":92328,"/size":24,"@id":"?AppendString@StringBuilder@Common@@QEAAJPEBUCOMMON_STRING@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131480,"/size":504,"@id":"?ConvertToPackageInfo@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454844,"/size":228,"@id":"?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455020,"/size":228,"@id":"?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326864,"/size":48,"@id":"CreateMutexA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85332,"/size":164,"@id":"EdpGetEdpEnforcementLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5200,"/size":116,"@id":"GetStateRootFolder"}
@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":791128,"/size":184,"@id":"PerfpAddMultiCountersBlockToStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":747360,"/size":400,"@id":"RemapPredefinedHandleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":828720,"/size":96,"@id":"SetComputerNameExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511120,"/size":480,"@id":"SwitchToFiberContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511296,"/size":480,"@id":"SwitchToFiberContext"}

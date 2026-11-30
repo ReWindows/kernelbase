@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":42312,"/size":148,"@id":"?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184464,"/size":1440,"@id":"BaseGetNamedObjectDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401468,"/size":388,"@id":"BasepSetKernelIntegrityLabel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464992,"/size":112,"@id":"CreateEventExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848960,"/size":576,"@id":"EfsDllGetUserInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465168,"/size":112,"@id":"CreateEventExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849072,"/size":1088,"@id":"EfsDllGetUserInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":830032,"/size":96,"@id":"FindFirstChangeNotificationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130272,"/size":212,"@id":"GetCurrentPackageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324944,"/size":204,"@id":"GetQueuedCompletionStatus"}
@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":303056,"/size":48,"@id":"GetTransientLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43056,"/size":416,"@id":"GetVolumeInformationW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250372,"/size":348,"@id":"IsShortName_U"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435184,"/size":40,"@id":"SwitchToFiber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435360,"/size":40,"@id":"SwitchToFiber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311776,"/size":528,"@id":"WaitForMultipleObjectsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450360,"/size":296,"@id":"_RefreshCacheForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450536,"/size":296,"@id":"_RefreshCacheForUser"}

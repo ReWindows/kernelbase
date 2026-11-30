@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":188528,"/size":128,"@id":"GetTokenInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":755680,"/size":48,"@id":"GetWsChanges"}
 {"/cfg_edges":[],"/instructions":[],"/rva":744496,"/size":128,"@id":"PathRenameExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468640,"/size":48,"@id":"UnregisterGPNotificationInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509296,"/size":32,"@id":"__imp_load_BasepCheckWebBladeHashes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468816,"/size":48,"@id":"UnregisterGPNotificationInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509472,"/size":32,"@id":"__imp_load_BasepCheckWebBladeHashes"}

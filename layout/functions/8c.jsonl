@@ -8,10 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":645120,"/size":64,"@id":"ForceSyncFgPolicyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284032,"/size":176,"@id":"GetNamedLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307872,"/size":96,"@id":"GetSystemDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446080,"/size":48,"@id":"InternalLcidToName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446256,"/size":48,"@id":"InternalLcidToName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795984,"/size":96,"@id":"ObjectDeleteAuditAlarmW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433184,"/size":32,"@id":"PerfpAllocateMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433360,"/size":32,"@id":"PerfpAllocateMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757648,"/size":128,"@id":"PublishStateChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467248,"/size":48,"@id":"SetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482912,"/size":176,"@id":"StmWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467424,"/size":48,"@id":"SetSecurityDescriptorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483088,"/size":176,"@id":"StmWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768672,"/size":96,"@id":"VerifyPackageId"}

@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":649792,"/size":128,"@id":"CharPrevExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693056,"/size":112,"@id":"EnumCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340296,"/size":228,"@id":"EnumStateGetNextEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446560,"/size":96,"@id":"GetVolumeNameForVolumeMountPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433784,"/size":272,"@id":"PcwpSendIoctl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446736,"/size":96,"@id":"GetVolumeNameForVolumeMountPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433960,"/size":272,"@id":"PcwpSendIoctl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222276,"/size":56,"@id":"SetTEBLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17712,"/size":372,"@id":"UpdatePackageStatusForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221840,"/size":132,"@id":"WilInitialize"}

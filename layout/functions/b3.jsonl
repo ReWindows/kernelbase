@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":829852,"/size":180,"@id":"BasepInitializeFindFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707624,"/size":60,"@id":"DestroyCPHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139160,"/size":504,"@id":"FindTimeZoneCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429968,"/size":48,"@id":"GetCurrentActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430144,"/size":48,"@id":"GetCurrentActCtx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320224,"/size":208,"@id":"GetModuleBaseNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161044,"/size":1180,"@id":"LocalBaseRegCreateKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824848,"/size":48,"@id":"NeedCurrentDirectoryForExePathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327904,"/size":160,"@id":"PathFindFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162608,"/size":48,"@id":"RegOpenKeyExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501680,"/size":32,"@id":"__imp_load_GetCurrentActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507488,"/size":20,"@id":"__imp_load_PerfRegQueryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501856,"/size":32,"@id":"__imp_load_GetCurrentActCtxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507664,"/size":20,"@id":"__imp_load_PerfRegQueryValue"}

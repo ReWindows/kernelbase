@@ -8,10 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":382416,"/size":256,"@id":"GetVersionExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":833440,"/size":80,"@id":"HeapSummaryWorkerRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822608,"/size":64,"@id":"InitializeEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447728,"/size":64,"@id":"InitializeInvariantSort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447904,"/size":64,"@id":"InitializeInvariantSort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387888,"/size":2080,"@id":"QueryDosDeviceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805200,"/size":16,"@id":"ResolveDelayLoadsFromDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847664,"/size":464,"@id":"SHMapIDListToSystemImageListIndexAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847872,"/size":96,"@id":"SHMapIDListToSystemImageListIndexAsync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733316,"/size":140,"@id":"ScrollConsoleScreenBufferInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132160,"/size":176,"@id":"SystemTimeToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377604,"/size":92,"@id":"Wow64DetectMachineTypeInternal"}
