@@ -6,6 +6,7 @@
 {"@id":"DuplicateKey","symbol_ids":["DuplicateKey"]}
 {"@id":"FlushConsoleInputBuffer","symbol_ids":["FlushConsoleInputBuffer"]}
 {"@id":"GetApplicationRestartSettings","symbol_ids":["GetApplicationRestartSettings"]}
+{"@id":"GetSystemGlobalData","symbol_ids":["GetSystemGlobalData"]}
 {"@id":"GetTimeFormatA","symbol_ids":["GetTimeFormatA"]}
 {"@id":"LocalFree","symbol_ids":["LocalFree"]}
 {"@id":"PrivilegedServiceAuditAlarmW","symbol_ids":["PrivilegedServiceAuditAlarmW"]}
