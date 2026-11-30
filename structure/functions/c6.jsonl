@@ -1,3 +1,4 @@
+{"@id":"?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAG_K@Z","symbol_ids":["?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAG_K@Z","StateSpace::AddRestrictedAppContainerPathIfNeccessary"]}
 {"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
 {"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z","symbol_ids":["?NextLiveSegment@@YAPEAGPEAGPEAKK@Z"]}
 {"@id":"ADsGetObject","symbol_ids":["ADsGetObject","CreateURLMonikerEx2","GetAggregateCache","MQGetSecurityContextEx","MsgBlobCreateShared","MsgStringCreateShared","NdrDllGetClassObject","WSDCreateDeviceHost","WSDCreateHttpTransport","WSDNotifyNetworkChange","WSDXMLBuildAnyForSingleElement","WSDXMLGetNameFromBuiltinNamespace"]}
