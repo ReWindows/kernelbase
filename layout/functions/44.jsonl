@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12480,"/size":224,"@id":"InternetTimeToSystemTimeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571768,"/size":84,"@id":"IsSRRepairPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528624,"/size":80,"@id":"PathSkipRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1035040,"/size":1088,"@id":"SetCommState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1035024,"/size":1088,"@id":"SetCommState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21664,"/size":208,"@id":"_OpenSubKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611826,"/size":27,"@id":"`WerpCheckOkToRegister'::`1'::fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863744,"/size":272,"@id":"hgets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611810,"/size":27,"@id":"`WerpCheckOkToRegister'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863728,"/size":272,"@id":"hgets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217856,"/size":48,"@id":"lstrlenW"}
