@@ -4,6 +4,7 @@
 {"@id":"?GetZoneFromUrlPrivateForWebPlatform@@YAJPEAUIWebPlatformSecurityManager@@PEAUIUri@@PEAKKPEAPEAG2K2@Z","symbol_ids":["?GetZoneFromUrlPrivateForWebPlatform@@YAJPEAUIWebPlatformSecurityManager@@PEAUIUri@@PEAKKPEAPEAG2K2@Z"]}
 {"@id":"?MFEnumLocalMFTRegistrations@@YAJPEAPEAX@Z","symbol_ids":["?MFEnumLocalMFTRegistrations@@YAJPEAPEAX@Z","GetMediaExtensionCommunicationFactory","XCrdOpenAdapter"]}
 {"@id":"?ReportFeatureToggleUsage@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GAEBUWilFailureCodeLocation@@@Z","symbol_ids":["?ReportFeatureToggleUsage@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GAEBUWilFailureCodeLocation@@@Z"]}
+{"@id":"AcquireConfigRefreshMutex","symbol_ids":["AcquireConfigRefreshMutex","SetCity","SetCountryName","SetPostalCode","SetState","SetStreet"]}
 {"@id":"AuthzInitializeRemoteAccessCheck","symbol_ids":["AuthzInitializeRemoteAccessCheck"]}
 {"@id":"AuthzInitializeRemoteResourceManager","symbol_ids":["AuthzInitializeRemoteResourceManager"]}
 {"@id":"CfQueryProgress","symbol_ids":["CfQueryProgress"]}

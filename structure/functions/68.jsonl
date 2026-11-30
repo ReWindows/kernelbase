@@ -31,6 +31,7 @@
 {"@id":"GetGamingDeviceModelInformation","symbol_ids":["GetGamingDeviceModelInformation"]}
 {"@id":"HidP_MaxUsageListLength","symbol_ids":["HidP_MaxUsageListLength"]}
 {"@id":"I_BrowserQueryOtherDomains","symbol_ids":["I_BrowserQueryOtherDomains"]}
+{"@id":"IsConfigRefreshSemaphoreSignaled","symbol_ids":["IsConfigRefreshSemaphoreSignaled","PathMakeSystemFolderW"]}
 {"@id":"IsValidSeparatorString","symbol_ids":["IsValidSeparatorString"]}
 {"@id":"KernelbasePostInit","symbol_ids":["KernelbasePostInit"]}
 {"@id":"LsaICLookupSidsWithCreds","symbol_ids":["LsaICLookupSidsWithCreds"]}
