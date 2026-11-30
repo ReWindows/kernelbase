@@ -1,4 +1,5 @@
 {"@id":"??$Allocate@PEAU_MRT_RESOURCES@DependencyMiniRepository@ARI@@@ARI@@YAPEAPEAU_MRT_RESOURCES@DependencyMiniRepository@0@_K@Z","symbol_ids":["??$Allocate@PEAU_MRT_RESOURCES@DependencyMiniRepository@ARI@@@ARI@@YAPEAPEAU_MRT_RESOURCES@DependencyMiniRepository@0@_K@Z"]}
+{"@id":"??1Manager_NoThrow@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1Manager_NoThrow@Cache@StateRepository@@QEAA@XZ"]}
 {"@id":"?IsInsignificantWhite@@YAHG@Z","symbol_ids":["?IsInsignificantWhite@@YAHG@Z"]}
 {"@id":"?OpenByPackageFamily@PackageIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z","symbol_ids":["?OpenByPackageFamily@PackageIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z","StateRepository::Cache::Entity::PackageIndexIterator_NoThrow::OpenByPackageFamily"]}
 {"@id":"?get@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAAPEAVStateManagerTelemetry@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAAPEAVStateManagerTelemetry@@P6AXXZ@Z"]}

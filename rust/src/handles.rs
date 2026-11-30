@@ -311,6 +311,9 @@ pub struct StateRepository_Cache_Entity_User_NoThrow { _opaque: [u8; 0] }
 pub struct StateRepository_Cache_Key_NoThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct StateRepository_Cache_Manager_NoThrow { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct StateSpace { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -437,6 +440,9 @@ pub struct ioring_impl_um_io_ring { _opaque: [u8; 0] }
 pub struct lambda_234fc6f01c94939abb1aa6f0961130da { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_4e4c124ec39f92f1d8674e3458fb02bd { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_5dce0da71e288338b5fb44c2606543f3 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -444,6 +450,9 @@ pub struct lambda_61d68d5dd73aab65049d30531303fd56 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_748a8e5a7e823f3a8a7df59a8f7b9957 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct private__static_class_tld_Provider_const_____cdecl_tip2_details_TestInProductionTelemetryDynamic_getProvider_void____2__instance { _opaque: [u8; 0] }

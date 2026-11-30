@@ -8,6 +8,7 @@
 {"@id":"?GetStringRegValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAPEAG@Z","symbol_ids":["?GetStringRegValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAPEAG@Z"]}
 {"@id":"?GetUInt32Value@RegistryKey@Common@@QEAAJPEBGPEAI@Z","symbol_ids":["?GetUInt32Value@RegistryKey@Common@@QEAAJPEBGPEAI@Z"]}
 {"@id":"?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0_N@Z","symbol_ids":["?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0_N@Z"]}
+{"@id":"?SetDependencyGraphId@ProcessPackageGraphEntry@ARI@@QEAAJPEBG@Z","symbol_ids":["?SetDependencyGraphId@ProcessPackageGraphEntry@ARI@@QEAAJPEBG@Z"]}
 {"@id":"?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z","symbol_ids":["?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z"]}
 {"@id":"CreateProcessW","symbol_ids":["CreateProcessW"]}
 {"@id":"GetExtensionProperty2","symbol_ids":["GetExtensionProperty2"]}

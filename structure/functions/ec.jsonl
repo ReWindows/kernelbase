@@ -4,6 +4,7 @@
 {"@id":"?BlendUrls@@YAJAEAVURL@@0PEAVURL_STRING@@K@Z","symbol_ids":["?BlendUrls@@YAJAEAVURL@@0PEAVURL_STRING@@K@Z","BlendUrls"]}
 {"@id":"?Create@StateSpace@@SAJPEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEAPEAV1@@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_FeatureTuningAPI@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_FeatureTuningAPI@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?IsValidRange@StateFileTime@@SA_NAEBU_FILETIME@@0@Z","symbol_ids":["?IsValidRange@StateFileTime@@SA_NAEBU_FILETIME@@0@Z"]}
 {"@id":"?LogDMRApplicationNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z","symbol_ids":["?LogDMRApplicationNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z"]}
 {"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}

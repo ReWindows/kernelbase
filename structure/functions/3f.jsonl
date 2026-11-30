@@ -6,7 +6,6 @@
 {"@id":"?CreateSubKey@RegistryKey@Common@@QEAAJPEBGKKQEAU_SECURITY_ATTRIBUTES@@AEAVAutoHandleHKEY@2@PEAK@Z","symbol_ids":["?CreateSubKey@RegistryKey@Common@@QEAAJPEBGKKQEAU_SECURITY_ATTRIBUTES@@AEAVAutoHandleHKEY@2@PEAK@Z"]}
 {"@id":"?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z","symbol_ids":["?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z"]}
 {"@id":"?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z","symbol_ids":["?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"BuildName","symbol_ids":["BuildName","CoGetStandardMarshal","CreateInfoTipFromItem2","CreateLinkFromItem","CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle","CreateXmlReaderInputWithEncodingCodePage","CreateXmlReaderInputWithEncodingName","GetRecreatableRecycleBinLocation","PSCreateDelayedMultiplexPropertyStore","PSCreatePropertyChangeArray","RandomAccessStreamCopyAsync","SHCreateDataObject","SHExtCoCreateInstance","SHRegGetCLSIDKey"]}
 {"@id":"CopyFileExW$fin$0","symbol_ids":["CopyFileExW$fin$0"]}
 {"@id":"CreateTransientLocales","symbol_ids":["CreateTransientLocales"]}

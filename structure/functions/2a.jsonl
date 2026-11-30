@@ -11,6 +11,7 @@
 {"@id":"?InternalCleanup@um_io_ring@ioring_impl@@AEAAJXZ","symbol_ids":["?InternalCleanup@um_io_ring@ioring_impl@@AEAAJXZ"]}
 {"@id":"?PackageSidFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAPEAX@Z","symbol_ids":["?PackageSidFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAPEAX@Z","PackageSidFromProductId"]}
 {"@id":"?Stop@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXJ@Z","symbol_ids":["?Stop@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXJ@Z","wil::ActivityBase<ProcessCreationTraceProvider,0,0,5,50331648,_TlgReflectorTag_Param0IsProviderType>::Stop"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DynamicDependency_LogPackageGraphChanges@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DynamicDependency_LogPackageGraphChanges@@@details@wil@@QEAA_NXZ"]}
 {"@id":"ActivateActCtx","symbol_ids":["ActivateActCtx"]}
 {"@id":"BasepCreateLowBox","symbol_ids":["BasepCreateLowBox"]}
 {"@id":"GetOverlappedResultEx","symbol_ids":["GetOverlappedResultEx"]}
