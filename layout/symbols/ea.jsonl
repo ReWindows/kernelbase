@@ -98,6 +98,7 @@
 {"/rva":2473896,"/size":0,"/vaddr":6444924840,"@id":"?ReservedBegin@StateFileTime@@0U_FILETIME@@B"}
 {"/rva":571024,"/size":0,"/vaddr":6443021968,"@id":"?TpmCertGetPreferredMaximumProtocolVersion@@YAJPEAIPEAG@Z"}
 {"/rva":571024,"/size":0,"/vaddr":6443021968,"@id":"?TpmGatherLogs@@YAJPEBG@Z"}
+{"/rva":2662256,"/size":0,"/vaddr":6445113200,"@id":"?nEncryptionKey@?1??WarbirdUmGetEncryptionKey@@9@4_KA"}
 {"/rva":571024,"/size":0,"/vaddr":6443021968,"@id":"AzureDpsDeviceStatus"}
 {"/procedure_size":7,"/rva":525888,"/size":7,"/vaddr":6442976832,"@id":"BCryptDeleteContext"}
 {"/procedure_size":7,"/rva":525920,"/size":7,"/vaddr":6442976864,"@id":"CM_Open_Class_KeyW"}

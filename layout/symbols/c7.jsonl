@@ -96,6 +96,7 @@
 {"/rva":571024,"/size":0,"/vaddr":6443021968,"@id":"?TpmCertVerifyHealthCertFromWeb@@YAJPEAEI0IPEAG0I1PEAI12@Z"}
 {"/rva":584880,"/size":0,"/vaddr":6443035824,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_DoesVolumeGroupApplyToEndpoint@@YAHPEBG0@Z"}
 {"/rva":584608,"/size":0,"/vaddr":6443035552,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_SetAudioConfig@@YAJAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@_N@Z"}
+{"/rva":2673728,"/size":0,"/vaddr":6445124672,"@id":"?g_arModuleInfo@WARBIRD@@3PAU_MODULE_INFO@1@A"}
 {"/procedure_size":29,"/rva":1107056,"/size":29,"/vaddr":6443558000,"@id":"ASN1BEREncChar16String"}
 {"/procedure_size":29,"/rva":1107056,"/size":29,"/vaddr":6443558000,"@id":"ASN1objectidentifier2_cmp"}
 {"/rva":1860368,"/size":0,"/vaddr":6444311312,"@id":"AccountDomainSids"}
