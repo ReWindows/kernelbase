@@ -48,6 +48,7 @@
 {"@id":"WerpGetFlags","symbol_ids":["WerpGetFlags"]}
 {"@id":"WerpRegisterAppLocalDumpSubpath","symbol_ids":["WerpRegisterAppLocalDumpSubpath"]}
 {"@id":"WlanConnect","symbol_ids":["WlanConnect","WlanConnectEx"]}
+{"@id":"WldpSendSmartAppControlBlockToast","symbol_ids":["WldpSendSmartAppControlBlockToast"]}
 {"@id":"WsSetFaultErrorDetail","symbol_ids":["WsSetFaultErrorDetail"]}
 {"@id":"WwanAcquireOnDemandConnection","symbol_ids":["WwanAcquireOnDemandConnection"]}
 {"@id":"sqlite3_create_collation_v2","symbol_ids":["sqlite3_create_collation_v2"]}
