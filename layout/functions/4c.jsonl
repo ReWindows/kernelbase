@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":220800,"/size":400,"@id":"GetCPHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683364,"/size":8208,"@id":"GetCharExpansion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741760,"/size":168,"@id":"GetModuleBaseNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827056,"/size":64,"@id":"HeapQueryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826608,"/size":64,"@id":"HeapQueryInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503236,"/size":84,"@id":"IsQuirkGetData2WorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272836,"/size":348,"@id":"MakeConstructedLocaleFromHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371296,"/size":96,"@id":"PathUnquoteSpacesW"}
