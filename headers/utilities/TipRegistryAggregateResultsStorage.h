@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 6 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 5 member(s).
 namespace tip2::details {
 class TipRegistryAggregateResultsStorage {
 public:
@@ -21,8 +21,5 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?_load@TipRegistryAggregateResultsStorage@details@tip2@@AEAAXXZ
     void _load();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?_report_prev_results_and_delete_tree@TipRegistryAggregateResultsStorage@details@tip2@@AEAAXXZ
-    void _report_prev_results_and_delete_tree();
 };
 } // namespace tip2::details

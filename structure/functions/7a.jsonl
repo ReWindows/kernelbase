@@ -1,5 +1,4 @@
 {"@id":"<lambda_0294065d48ea527d3448105821a0fd7f>::operator()","symbol_ids":["<lambda_0294065d48ea527d3448105821a0fd7f>::operator()"]}
-{"@id":"??$_Reallocate_grow_by@V<lambda_1>@?1??append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV34@QEBG_K@Z@PEBG_K@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_1>@?1??append@01@QEAAAEAV01@QEBG0@Z@PEBG_K@Z","symbol_ids":["??$_Reallocate_grow_by@V<lambda_1>@?1??append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV34@QEBG_K@Z@PEBG_K@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_1>@?1??append@01@QEAAAEAV01@QEBG0@Z@PEBG_K@Z"]}
 {"@id":"??$_tlgWriteActivityAutoStop@$0A@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z","symbol_ids":["??$_tlgWriteActivityAutoStop@$0A@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z"]}
 {"@id":"??$serialize@Vinput_archive@tson@@@_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@QEAAXAEAVinput_archive@tson@@@Z","symbol_ids":["??$serialize@Vinput_archive@tson@@@_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@QEAAXAEAVinput_archive@tson@@@Z"]}
 {"@id":"??1TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ","symbol_ids":["??1TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ"]}
@@ -8,6 +7,7 @@
 {"@id":"?Contract@URL_STRING@@QEAAXH@Z","symbol_ids":["?Contract@URL_STRING@@QEAAXH@Z","URL_STRING::Contract"]}
 {"@id":"?DoesDynamicPackageGraphEntryFlagMatchFilter@ReservedForLocalUse@@YA_NI_N@Z","symbol_ids":["?DoesDynamicPackageGraphEntryFlagMatchFilter@ReservedForLocalUse@@YA_NI_N@Z"]}
 {"@id":"?FeedMkServer@URL@@AEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedMkServer@URL@@AEAAXPEAVURL_STRING@@@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_4023367995@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_4023367995@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetPackageFamilyNameFromPath@PackageLocationInformation@ARI@@SAJPEBGIPEAG_N@Z","symbol_ids":["?GetPackageFamilyNameFromPath@PackageLocationInformation@ARI@@SAJPEBGIPEAG_N@Z","ARI::PackageLocationInformation::GetPackageFamilyNameFromPath"]}
 {"@id":"?SHUrlEscape@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHUrlEscape@@YAJPEBGPEAVShStrW@@K@Z"]}
 {"@id":"CreateProcessInternalA","symbol_ids":["CreateProcessInternalA"]}

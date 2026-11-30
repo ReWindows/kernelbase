@@ -1,19 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12204,"/size":456,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapSz@G@@U?$_tlgWrapperArray@$03@@U?$_tlgWrapperArray@$00@@U?$_tlgWrapperArray@$01@@U3@U3@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperArray@$03@@AEBU?$_tlgWrapperArray@$00@@AEBU?$_tlgWrapperArray@$01@@5555@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1202968,"/size":228,"@id":"??$insert_impl@UAggregateReport@tip2@@@?$vector_nothrow@UAggregateReport@tip2@@@tip2@@AEAA_NPEAUAggregateReport@1@$$QEAU21@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1408464,"/size":44,"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263064,"/size":40,"@id":"?DeleteValue@RegistryKey@Common@@QEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1552680,"/size":248,"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1654656,"/size":15,"@id":"?HGTNI_GetIslandCount@@YAKPEAUHG_THERMAL_NOTIFICATION_HANDLE__@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591540,"/size":188,"@id":"?StringIsGUIDWorker@@YA_NPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258468,"/size":924,"@id":"BaseRegDeleteKeyExInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1664464,"/size":19,"@id":"CoInternetGetSession"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1666928,"/size":32,"@id":"ConvertStrings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067056,"/size":96,"@id":"InitializeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1082496,"/size":384,"@id":"LocalOpenCurrentUserLocalSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475424,"/size":164,"@id":"LocalSystemTimeToLocalFileTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1043648,"/size":300,"@id":"SetEnvironmentVariableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668792,"/size":51,"@id":"WerpHeapLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1227164,"/size":18,"@id":"__imp_load_BaseFlushAppcompatCacheWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1670780,"/size":34,"@id":"_onexit$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1654880,"/size":32,"@id":"ubrk_getBinaryRules"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1327184,"/size":21,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_1718d205c2b86a00013b0a16c1d6c0e7> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1202008,"/size":228,"@id":"??$insert_impl@UAggregateReport@tip2@@@?$vector_nothrow@UAggregateReport@tip2@@@tip2@@AEAA_NPEAUAggregateReport@1@$$QEAU21@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1406976,"/size":44,"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262616,"/size":40,"@id":"?DeleteValue@RegistryKey@Common@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1545992,"/size":248,"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1647968,"/size":15,"@id":"?HGTNI_GetIslandCount@@YAKPEAUHG_THERMAL_NOTIFICATION_HANDLE__@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591092,"/size":188,"@id":"?StringIsGUIDWorker@@YA_NPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258020,"/size":924,"@id":"BaseRegDeleteKeyExInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1657776,"/size":19,"@id":"CoInternetGetSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1660240,"/size":32,"@id":"ConvertStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066592,"/size":96,"@id":"InitializeContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1081984,"/size":384,"@id":"LocalOpenCurrentUserLocalSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474976,"/size":164,"@id":"LocalSystemTimeToLocalFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1043184,"/size":300,"@id":"SetEnvironmentVariableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668344,"/size":51,"@id":"WerpHeapLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1226668,"/size":18,"@id":"__imp_load_BaseFlushAppcompatCacheWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1664092,"/size":34,"@id":"_onexit$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648192,"/size":32,"@id":"ubrk_getBinaryRules"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1325968,"/size":21,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_1718d205c2b86a00013b0a16c1d6c0e7> >::NotifyFailure"}
