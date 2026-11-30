@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3383030429U || rva >= image_size) return nullptr;
+if (live_timestamp != 1227782746U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "ccf292e3de9a4b6e737a6e4447fcf7af9f691c20a41b2d0e4a20207433907b56"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "bea01cd0b0b4e32372d65621948dd0845e10fa902df632fe5f067f064b098db8"; }
 
 // RVA 0x1728; ?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t StateLock_Create(void* p0, void* p1) {
@@ -3844,38 +3844,38 @@ inline void global_AutoPtrRtlHeapDeallocate_struct_tag_STATE_ENUM_ITEM(void* p0)
     return target(p0, p1, p2);
 }
 
-// RVA 0x73DE0; ?CvCreateDataSource@@YAJKGKPEA_K@Z; PDB internal.
+// RVA 0x73DD0; ?CvCreateDataSource@@YAJKGKPEA_K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_CvCreateDataSource(std::uint32_t p0, std::uint16_t p1, std::uint32_t p2, void* p3) {
     using Fn = std::int32_t (*)(std::uint32_t, std::uint16_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73DE0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73DD0U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x73E10; ?GetAutoUpdatePolicy@@YAJPEAPEAG@Z; PDB internal.
+// RVA 0x73E00; ?GetAutoUpdatePolicy@@YAJPEAPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_GetAutoUpdatePolicy(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73E10U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73E00U)));
     return target(p0);
 }
 
-// RVA 0x73E10; ?ReleaseAutoUpdatePolicy@@YAJPEAPEAG@Z; PDB internal.
+// RVA 0x73E00; ?ReleaseAutoUpdatePolicy@@YAJPEAPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ReleaseAutoUpdatePolicy(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73E10U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73E00U)));
     return target(p0);
 }
 
-// RVA 0x73E10; ?ReleaseEnterprisePolicyValue@@YAJPEAPEAUtagEnterprisePolicyValue_V1@@@Z; PDB internal.
+// RVA 0x73E00; ?ReleaseEnterprisePolicyValue@@YAJPEAPEAUtagEnterprisePolicyValue_V1@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ReleaseEnterprisePolicyValue(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73E10U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73E00U)));
     return target(p0);
 }
 
-// RVA 0x73E10; ?ReleaseUpdatePolicyValue@@YAJPEAPEAUtagUpdatePolicyValue_V1@@@Z; PDB internal.
+// RVA 0x73E00; ?ReleaseUpdatePolicyValue@@YAJPEAPEAUtagUpdatePolicyValue_V1@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ReleaseUpdatePolicyValue(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73E10U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73E00U)));
     return target(p0);
 }
 
@@ -4969,6 +4969,20 @@ inline void global_AutoPtrRtlHeapDeallocate_struct_tag_STATE_ENUM_ITEM(void* p0)
     using Fn = std::int32_t (*)(void*, const void*, const void*, const void*, std::uint32_t, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7A190U)));
     return target(self, p0, p1, p2, p3, p4);
+}
+
+// RVA 0x7A190; ?RfxVmtCloseChannel@@YAJPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_RfxVmtCloseChannel(void* p0) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7A190U)));
+    return target(p0);
+}
+
+// RVA 0x7A190; ?RfxVmtGetDataAvailableEvent@@YAJPEAXPEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_RfxVmtGetDataAvailableEvent(void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7A190U)));
+    return target(p0, p1);
 }
 
 // RVA 0x7A190; ?RsopAccessCheckByTypeInternal@@YAJPEAX00KPEAU_OBJECT_TYPE_LIST@@KPEAU_GENERIC_MAPPING@@PEAU_PRIVILEGE_SET@@PEAK4PEAH@Z; PDB internal.
