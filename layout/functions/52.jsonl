@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":176256,"/size":32,"@id":"PsmIsDynamicKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333936,"/size":192,"@id":"SetThreadLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485792,"/size":32,"@id":"__imp_load_QuirkIsEnabledForProcessWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491872,"/size":32,"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491888,"/size":32,"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW"}

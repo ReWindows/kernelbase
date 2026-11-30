@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":315072,"/size":272,"@id":"EnumTableGetNextEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766832,"/size":16,"@id":"GetLargePageMinimum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100608,"/size":344,"@id":"GetUserDefaultLCID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816288,"/size":32,"@id":"PSPropertyBag_ReadSHORT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816240,"/size":32,"@id":"PSPropertyBag_ReadSHORT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475772,"/size":100,"@id":"PerfpValidateMachineName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210288,"/size":764,"@id":"RegEnumKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381904,"/size":300,"@id":"RegGetValueA"}
