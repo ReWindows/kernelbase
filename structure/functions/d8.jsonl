@@ -5,6 +5,7 @@
 {"@id":"?GetImageTuple@TelemetryAssert@di@@CAHPEAU_IMAGE_DOS_HEADER@@PEADKPEAK2@Z","symbol_ids":["?GetImageTuple@TelemetryAssert@di@@CAHPEAU_IMAGE_DOS_HEADER@@PEADKPEAK2@Z"]}
 {"@id":"?GetSupportedBrowseTypes@@YA?AW4BrowseTypes@@XZ","symbol_ids":["?GetSupportedBrowseTypes@@YA?AW4BrowseTypes@@XZ"]}
 {"@id":"?KccExecuteTask@@YAKKPEAT__MIDL_drsuapi_0029@@@Z","symbol_ids":["?KccExecuteTask@@YAKKPEAT__MIDL_drsuapi_0029@@@Z"]}
+{"@id":"?NoiseTransportMesssageDecrypt@@YAJPEAUNOISE_HANDLE__@@QEAEKKPEAEPEAK@Z","symbol_ids":["?NoiseTransportMesssageDecrypt@@YAJPEAUNOISE_HANDLE__@@QEAEKKPEAEPEAK@Z","?NoiseTransportMesssageEncrypt@@YAJPEAUNOISE_HANDLE__@@QEAEKKPEAEPEAK@Z"]}
 {"@id":"?TpmSetInstance@@YAEPEAVCTpmCoreClass@@@Z","symbol_ids":["?TpmSetInstance@@YAEPEAVCTpmCoreClass@@@Z"]}
 {"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z","symbol_ids":["?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"]}
 {"@id":"?WerpValidateHeapSignature@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z","symbol_ids":["?WerpValidateHeapSignature@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z","WerpValidateHeapSignature"]}

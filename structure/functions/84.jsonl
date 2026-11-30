@@ -9,6 +9,7 @@
 {"@id":"DeviceCredentialMgrGetAuthenticationData","symbol_ids":["DeviceCredentialMgrGetAuthenticationData"]}
 {"@id":"FaxGetCountryListA","symbol_ids":["FaxGetCountryListA"]}
 {"@id":"FaxSetConfigWizardUsed","symbol_ids":["FaxSetConfigWizardUsed"]}
+{"@id":"Feature_FsctlProcessMitigation__private_IsEnabled","symbol_ids":["Feature_FsctlProcessMitigation__private_IsEnabled"]}
 {"@id":"FindNLSStringEx","symbol_ids":["FindNLSStringEx","SortFindString"]}
 {"@id":"FreeCryptProvFromCertEx","symbol_ids":["FreeCryptProvFromCertEx"]}
 {"@id":"FtpGetFileA","symbol_ids":["FtpGetFileA"]}

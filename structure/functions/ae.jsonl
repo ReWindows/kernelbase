@@ -4,6 +4,7 @@
 {"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"]}
 {"@id":"?KerbClientPackAsn1Buffer@@YAJPEAXKPEAU_KERB_ASN1_DATA@@@Z","symbol_ids":["?KerbClientPackAsn1Buffer@@YAJPEAXKPEAU_KERB_ASN1_DATA@@@Z"]}
 {"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"]}
+{"@id":"?NoiseOpenHandle@@YAJPEAPEAUNOISE_HANDLE__@@@Z","symbol_ids":["?NoiseOpenHandle@@YAJPEAPEAUNOISE_HANDLE__@@@Z"]}
 {"@id":"?SetHandleAccessEx@@YAJPEAXW4SE_OBJECT_TYPE@@KKKPEA_NPEBG@Z","symbol_ids":["?SetHandleAccessEx@@YAJPEAXW4SE_OBJECT_TYPE@@KKKPEA_NPEBG@Z"]}
 {"@id":"?Tbsi_Get_TCG_Logs@@YAIIPEAIPEAEI0I@Z","symbol_ids":["?Tbsi_Get_TCG_Logs@@YAIIPEAIPEAEI0I@Z"]}
 {"@id":"ASN1BERDecTag","symbol_ids":["ASN1BERDecTag","ASN1BERDecU32Val"]}

@@ -76,6 +76,7 @@
 {"@id":"WebCreateUri","symbol_ids":["WebCreateUri"]}
 {"@id":"WinStationSetAutologonPassword","symbol_ids":["WinStationSetAutologonPassword"]}
 {"@id":"WsReadBody","symbol_ids":["WsReadBody"]}
+{"@id":"WtdProcessString","symbol_ids":["WtdProcessString"]}
 {"@id":"__imp_load_BaseRegLoadKey","symbol_ids":["__imp_load_BaseRegLoadKey"]}
 {"@id":"__imp_load_GetEmbeddedImageMitigationPolicy","symbol_ids":["__imp_load_GetEmbeddedImageMitigationPolicy"]}
 {"@id":"sqlite3_blob_reopen","symbol_ids":["sqlite3_blob_reopen"]}

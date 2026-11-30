@@ -52,6 +52,7 @@
 {"@id":"TbUpdateEvent","symbol_ids":["TbUpdateEvent"]}
 {"@id":"TraceDumpExA","symbol_ids":["TraceDumpExA"]}
 {"@id":"WSCGetApplicationCategory","symbol_ids":["WSCGetApplicationCategory"]}
+{"@id":"WebAuthNCtapRpcRenderQrCode","symbol_ids":["WebAuthNCtapRpcRenderQrCode"]}
 {"@id":"WinBioSetProperty","symbol_ids":["WinBioSetProperty"]}
 {"@id":"WinStationQueryLogonCredentialsW","symbol_ids":["WinStationQueryLogonCredentialsW"]}
 {"@id":"WsSetWriterPosition","symbol_ids":["WsSetWriterPosition"]}

@@ -19,6 +19,7 @@
 {"@id":"GetCommConfig","symbol_ids":["GetCommConfig"]}
 {"@id":"GetPackageApplicationProperty","symbol_ids":["GetPackageApplicationProperty"]}
 {"@id":"GetQueuedCompletionStatusEx$fin$0","symbol_ids":["GetQueuedCompletionStatusEx$fin$0"]}
+{"@id":"GetSnapshotFeatureSettings","symbol_ids":["GetSnapshotFeatureSettings"]}
 {"@id":"IEGetSignatureInfoEx","symbol_ids":["IEGetSignatureInfoEx"]}
 {"@id":"IWICImagingFactory_CreatePalette_Proxy","symbol_ids":["IWICImagingFactory_CreatePalette_Proxy"]}
 {"@id":"K32GetModuleBaseNameA","symbol_ids":["K32GetModuleBaseNameA"]}
