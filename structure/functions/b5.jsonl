@@ -8,6 +8,7 @@
 {"@id":"ConsoleCreateConnectionObject","symbol_ids":["ConsoleCreateConnectionObject"]}
 {"@id":"DsGetDcNameW","symbol_ids":["DsGetDcNameW","WebQueryHttpResponseHeaders"]}
 {"@id":"GetProcessGroupAffinity","symbol_ids":["GetProcessGroupAffinity"]}
+{"@id":"GetProcessMemoryInfoEx","symbol_ids":["GetProcessMemoryInfoEx"]}
 {"@id":"NlsConvertStringToIntegerW","symbol_ids":["NlsConvertStringToIntegerW"]}
 {"@id":"PSApplyPropertyChangeToStore","symbol_ids":["PSApplyPropertyChangeToStore"]}
 {"@id":"PackageSidFromFamilyName","symbol_ids":["PackageSidFromFamilyName"]}

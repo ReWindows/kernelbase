@@ -1,21 +1,21 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":963904,"/size":176,"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630544,"/size":52,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578944,"/size":60,"@id":"?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707816,"/size":388,"@id":"?Record@TestReportingCache@details@tip@@QEAA?AV?$map@UAggregateReportId@details@tip@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@details_abi@3@@std@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":966860,"/size":44,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757884,"/size":33,"@id":"BasepCopyFileCallbackNew$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1198992,"/size":112,"@id":"CallEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964816,"/size":176,"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630752,"/size":52,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579008,"/size":60,"@id":"?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708712,"/size":388,"@id":"?Record@TestReportingCache@details@tip@@QEAA?AV?$map@UAggregateReportId@details@tip@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@details_abi@3@@std@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967772,"/size":44,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758852,"/size":33,"@id":"BasepCopyFileCallbackNew$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1199904,"/size":112,"@id":"CallEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394784,"/size":284,"@id":"GetDynamicTimeZoneInformationEffectiveYears"}
-{"/cfg_edges":[],"/instructions":[],"/rva":919392,"/size":128,"@id":"GetGPOListInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":920304,"/size":128,"@id":"GetGPOListInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258256,"/size":292,"@id":"GetStringTypeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733584,"/size":254,"@id":"GetSystemTimeAndBias"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734480,"/size":254,"@id":"GetSystemTimeAndBias"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387472,"/size":160,"@id":"GetTimeZoneInformationForYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97208,"/size":100,"@id":"InitializeCtrlHandling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439472,"/size":176,"@id":"IsApiSetImplemented"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566528,"/size":11,"@id":"RegisterForNetworkChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529712,"/size":380,"@id":"SetPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1101904,"/size":80,"@id":"VerifyPackageFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1196112,"/size":176,"@id":"VirtualAlloc2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439712,"/size":176,"@id":"IsApiSetImplemented"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566592,"/size":11,"@id":"RegisterForNetworkChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529776,"/size":380,"@id":"SetPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1102816,"/size":80,"@id":"VerifyPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1197024,"/size":176,"@id":"VirtualAlloc2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240800,"/size":268,"@id":"_OpenMuiStringCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1258960,"/size":21,"@id":"midiOutOpen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1130016,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_f89265d66d76923a7a5bcbf3563b9e4f> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1259872,"/size":21,"@id":"midiOutOpen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1130928,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_f89265d66d76923a7a5bcbf3563b9e4f> >::NotifyFailure"}
