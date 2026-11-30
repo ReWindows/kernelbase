@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":804848,"/size":64,"@id":"QueryOptionalDelayLoadedAPI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325216,"/size":268,"@id":"RegNotifyChangeKeyValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":847824,"/size":28,"@id":"SHRegGetBoolUSValueW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841824,"/size":31,"@id":"StgConvertVariantToProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841840,"/size":31,"@id":"StgConvertVariantToProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160020,"/size":220,"@id":"StringCchCopyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68544,"/size":176,"@id":"UrlCreateFromPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498736,"/size":32,"@id":"__imp_load_BaseRegDeleteValue"}

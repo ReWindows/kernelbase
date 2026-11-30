@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207236,"/size":708,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726864,"/size":48,"@id":"BasepTpIoCleanupCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849200,"/size":15,"@id":"CreateURLMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849264,"/size":15,"@id":"CreateURLMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799696,"/size":48,"@id":"EnumResourceTypesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16192,"/size":212,"@id":"FoldStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668656,"/size":80,"@id":"IsCharSpaceA"}
@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":143648,"/size":496,"@id":"LocalBaseRegEnumKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513024,"/size":7,"@id":"MSOOBE_DisplayUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459744,"/size":96,"@id":"QuirkIsEnabledForPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850864,"/size":20,"@id":"WerUICreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850896,"/size":20,"@id":"WerUICreate"}

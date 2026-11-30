@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":851616,"/size":20,"@id":"CoreUICreateDuplicateWindowFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707436,"/size":140,"@id":"DestroyCodePageHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193472,"/size":96,"@id":"GetConsoleScreenBufferInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849808,"/size":32,"@id":"GetCustomAccentPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849872,"/size":32,"@id":"GetCustomAccentPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706336,"/size":348,"@id":"GetMacCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448016,"/size":80,"@id":"GetVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477680,"/size":80,"@id":"GetWindowsDirectoryA"}

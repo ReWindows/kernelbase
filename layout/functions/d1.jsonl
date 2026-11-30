@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":823308,"/size":144,"@id":"BasepCpuSetMasksToIdList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306348,"/size":900,"@id":"CreateDBWinMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403120,"/size":144,"@id":"CreateFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842752,"/size":12,"@id":"DisableContainerHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842704,"/size":12,"@id":"DisableContainerHwnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472208,"/size":48,"@id":"EnumSystemLocalesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844176,"/size":23,"@id":"GetBrowserProfileDataFilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844064,"/size":23,"@id":"GetBrowserProfileDataFilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458528,"/size":176,"@id":"GetPackageResourcesProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849632,"/size":32,"@id":"IsMatchingPrefix"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849696,"/size":32,"@id":"IsMatchingPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433552,"/size":4,"@id":"LockResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413300,"/size":268,"@id":"NullTerminateRegMultiSzString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184048,"/size":100,"@id":"OpenAltSortsKey"}

@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":491808,"/size":48,"@id":"EnterCriticalPolicySectionInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646212,"/size":88,"@id":"FileInUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164592,"/size":1456,"@id":"FindFirstFileExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844864,"/size":26,"@id":"GetColorDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844752,"/size":26,"@id":"GetColorDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439712,"/size":76,"@id":"GetTimeFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402816,"/size":304,"@id":"ImpersonateLoggedOnUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649936,"/size":128,"@id":"IsCharUpperA"}

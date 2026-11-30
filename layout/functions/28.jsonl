@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":460800,"/size":128,"@id":"GetPriorityClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43524,"/size":764,"@id":"GetSpecificDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649648,"/size":160,"@id":"IsCharAlphaA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844960,"/size":14,"@id":"MsiLocateComponentA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844848,"/size":14,"@id":"MsiLocateComponentA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513616,"/size":15,"@id":"RpcAsyncCancelCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442832,"/size":96,"@id":"StringIsGUIDWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710276,"/size":136,"@id":"ValidateStringArray"}
