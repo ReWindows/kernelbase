@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":844336,"/size":64,"@id":"FmsGetGDILogFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60720,"/size":368,"@id":"GetFileVersionInfoSizeExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312160,"/size":336,"@id":"Internal_EnumDateFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850896,"/size":27,"@id":"PrivateExtractIconsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850928,"/size":27,"@id":"PrivateExtractIconsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430336,"/size":64,"@id":"StrCmpLogicalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503904,"/size":32,"@id":"__imp_load_WerRegisterRuntimeExceptionModuleWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504128,"/size":32,"@id":"__imp_load_WerpNotifyUseStringResourceWorker"}

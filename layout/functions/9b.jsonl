@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":403344,"/size":320,"@id":"SHRegGetBoolUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710404,"/size":64,"@id":"ValidateString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852864,"/size":24,"@id":"WSDUriDecode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516000,"/size":10,"@id":"WebQueryHttpResponseVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515984,"/size":10,"@id":"WebQueryHttpResponseVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504384,"/size":128,"@id":"__tailMerge_ext_ms_win_gpapi_grouppolicy_l1_1_0_dll"}

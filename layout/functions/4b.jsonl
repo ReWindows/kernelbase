@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8536,"/size":52,"@id":"?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":774304,"/size":208,"@id":"AppXGetDevelopmentMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341076,"/size":208,"@id":"BasepGetFileNameInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850576,"/size":20,"@id":"CoreUICreateDuplicateWindowFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850608,"/size":20,"@id":"CoreUICreateDuplicateWindowFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707628,"/size":140,"@id":"DestroyCodePageHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194528,"/size":96,"@id":"GetConsoleScreenBufferInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851120,"/size":32,"@id":"GetCustomAccentPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851152,"/size":32,"@id":"GetCustomAccentPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706528,"/size":348,"@id":"GetMacCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449312,"/size":80,"@id":"GetVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478976,"/size":80,"@id":"GetWindowsDirectoryA"}

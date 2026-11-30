@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265764,"/size":258,"@id":"?ValidateSettingNodes@StateAtom@@QEBAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411056,"/size":48,"@id":"AddAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313932,"/size":52,"@id":"CallNamedDateTimeEnumProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843280,"/size":30,"@id":"CryptHashCertificate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843312,"/size":30,"@id":"CryptHashCertificate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31616,"/size":240,"@id":"CtrlRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824704,"/size":112,"@id":"FatalAppExitA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398672,"/size":368,"@id":"FindFirstFileA"}
@@ -12,10 +12,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":435136,"/size":16,"@id":"GetSidLengthRequired"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490336,"/size":160,"@id":"GetWindowsAccountDomainSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473296,"/size":96,"@id":"LocalOpenCurrentConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846272,"/size":46,"@id":"NetpCreateProvisioningPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846368,"/size":46,"@id":"NetpCreateProvisioningPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481840,"/size":48,"@id":"ReadConsoleInputW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848560,"/size":16,"@id":"SHGetFolderPathW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515088,"/size":11,"@id":"SampLogPrint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848720,"/size":16,"@id":"SHGetFolderPathW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515040,"/size":11,"@id":"SampLogPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320384,"/size":208,"@id":"SetEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509712,"/size":32,"@id":"__imp_load_BasepNotifyLoadStringResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507936,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507952,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}

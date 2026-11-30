@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":751264,"/size":160,"@id":"RegLoadAppKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315952,"/size":48,"@id":"SetEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302336,"/size":76,"@id":"StrCmpICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851296,"/size":48,"@id":"VE_GetTileInfoByAppRefFastMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851328,"/size":48,"@id":"VE_GetTileInfoByAppRefFastMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344576,"/size":212,"@id":"VerLanguageNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446880,"/size":16,"@id":"WTSGetServiceSessionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511056,"/size":32,"@id":"__imp_load_BasepFreeAppCompatData"}

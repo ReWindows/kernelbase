@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":515872,"/size":3,"@id":"?PAL_IsMachineDomainJoined@Nfp@@YA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515856,"/size":3,"@id":"?PAL_IsMachineDomainJoined@Nfp@@YA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435200,"/size":80,"@id":"BasepIsCurDirAllowedForPlainExeNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442668,"/size":260,"@id":"BuildRootKeyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328920,"/size":100,"@id":"EnumStateClear"}

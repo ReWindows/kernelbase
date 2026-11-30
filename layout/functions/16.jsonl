@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":841680,"/size":35,"@id":"CryptEnumProvidersA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348268,"/size":436,"@id":"EnumProcessModulesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327904,"/size":52,"@id":"EnumStateDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847184,"/size":11,"@id":"GenerateUserModeServiceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847312,"/size":11,"@id":"GenerateUserModeServiceName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93312,"/size":656,"@id":"GetSortNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431024,"/size":48,"@id":"RegKrnGetClassesEnumTableAddressInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671248,"/size":180,"@id":"SHRegGetBoolUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516176,"/size":6,"@id":"mciSendCommandW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516160,"/size":6,"@id":"mciSendCommandW"}

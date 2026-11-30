@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":320896,"/size":48,"@id":"GetSystemDefaultLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148224,"/size":1408,"@id":"GetVolumeNameForRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408336,"/size":112,"@id":"HeapCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513968,"/size":6,"@id":"ImmGetVirtualKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513952,"/size":6,"@id":"ImmGetVirtualKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389248,"/size":1532,"@id":"Internal_EnumCalendarInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505780,"/size":84,"@id":"IsDsBindWithSpnExWWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447232,"/size":64,"@id":"PathCombineW"}
