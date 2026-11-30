@@ -269,6 +269,9 @@ pub struct StateRepository_Cache_Entity_User_NoThrow { _opaque: [u8; 0] }
 pub struct StateRepository_Cache_Key_NoThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct StateRepository_Cache_Manager_NoThrow { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct StateSpace { _opaque: [u8; 0] }
 
 #[repr(C)]

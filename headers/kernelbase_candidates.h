@@ -76,3 +76,4 @@
 #include "utilities/PathHelpers.h"
 #include "utilities/StringBufferBuilder.h"
 #include "utilities/UInt32.h"
+#include "utilities/Manager_NoThrow.h"

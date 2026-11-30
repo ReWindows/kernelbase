@@ -3941,6 +3941,7 @@ extern "C" {
 // Export: _time64 (ABI unverified)
 // Export: time (ABI unverified)
 // Export: SHExpandEnvironmentStringsA (ABI unverified)
+// Export: CheckIsMSIXPackage (ABI unverified)
 // Export: TlsGetValue (ABI unverified)
 // Export: QueryFullProcessImageNameA (ABI unverified)
 // Export: VerFindFileA (ABI unverified)
