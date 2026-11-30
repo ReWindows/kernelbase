@@ -32,6 +32,7 @@
 {"@id":"GetRawInputDeviceList","symbol_ids":["GetRawInputDeviceList"]}
 {"@id":"GetSystemTimes","symbol_ids":["GetSystemTimes"]}
 {"@id":"HttpEvaluateRequest","symbol_ids":["HttpEvaluateRequest"]}
+{"@id":"IsRunningOnLocalSystem","symbol_ids":["IsRunningOnLocalSystem"]}
 {"@id":"JetGetSessionParameter","symbol_ids":["JetGetSessionParameter"]}
 {"@id":"MFCreateASFStreamingMediaSinkActivate","symbol_ids":["MFCreateASFStreamingMediaSinkActivate"]}
 {"@id":"MoveFileWithProgressTransactedW$fin$0","symbol_ids":["MoveFileWithProgressTransactedW$fin$0"]}

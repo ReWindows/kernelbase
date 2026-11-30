@@ -8,6 +8,7 @@
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?PathCchCombineA@@YAJPEAD_KPEBD2@Z","symbol_ids":["?PathCchCombineA@@YAJPEAD_KPEBD2@Z"]}
 {"@id":"?TpmDisableAutoProvisioning@@YAJE@Z","symbol_ids":["?TpmDisableAutoProvisioning@@YAJE@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_EnsureProcessPackageGraphApisPickCorrectInboxPackage@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_EnsureProcessPackageGraphApisPickCorrectInboxPackage@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AppModelPolicy_GetProcessPolicy_ImplicitPackageBreakaway","symbol_ids":["AppModelPolicy_GetProcessPolicy_ImplicitPackageBreakaway"]}
 {"@id":"AuthzFreeHandle","symbol_ids":["AuthzFreeHandle"]}
 {"@id":"BasepGetLatestName","symbol_ids":["BasepGetLatestName"]}
