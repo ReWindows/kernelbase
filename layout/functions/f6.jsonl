@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75104,"/size":232,"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293096,"/size":324,"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737168,"/size":96,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815056,"/size":160,"@id":"CreateDirect3D11DeviceFromDXGIDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737216,"/size":96,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822208,"/size":752,"@id":"CreateDirect3D11DeviceFromDXGIDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175008,"/size":272,"@id":"CreateMutexExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246624,"/size":96,"@id":"GetModuleHandleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482580,"/size":124,"@id":"LocalBaseRegUnLoadKey"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":352868,"/size":236,"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446000,"/size":16,"@id":"ConvertThreadToFiber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314944,"/size":364,"@id":"GetModuleFileNameExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796544,"/size":368,"@id":"GetNamedPipeHandleStateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796592,"/size":368,"@id":"GetNamedPipeHandleStateW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369200,"/size":224,"@id":"GetStartupInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51612,"/size":160,"@id":"InitExeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460944,"/size":528,"@id":"IsWellKnownSid"}

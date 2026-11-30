@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":419856,"/size":32,"@id":"GetCurrentDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311376,"/size":32,"@id":"GetProcessHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22240,"/size":160,"@id":"GetSystemAppDataFolder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731760,"/size":80,"@id":"K32QueryWorkingSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654400,"/size":732,"@id":"LCMapStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780816,"/size":48,"@id":"VirtualAllocFromApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731808,"/size":80,"@id":"K32QueryWorkingSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654448,"/size":732,"@id":"LCMapStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780864,"/size":48,"@id":"VirtualAllocFromApp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250784,"/size":208,"@id":"WriteStateAtomValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491456,"/size":32,"@id":"__imp_load_GetApplicationRestartSettingsWorker"}

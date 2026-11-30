@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":299012,"/size":348,"@id":"?FormatApplicationUserModelId@Internal@ARI@@YAJPEBG0PEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762268,"/size":364,"@id":"?SetCapabilities@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762316,"/size":364,"@id":"?SetCapabilities@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355392,"/size":576,"@id":"BaseRegCreateMultipartKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625364,"/size":56,"@id":"BasepChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804608,"/size":944,"@id":"FindFirstStreamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625412,"/size":56,"@id":"BasepChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804656,"/size":944,"@id":"FindFirstStreamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413616,"/size":400,"@id":"SetFileAttributesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441872,"/size":80,"@id":"UnsubscribeStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21024,"/size":192,"@id":"UpdatePackageStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709648,"/size":48,"@id":"WriteConsoleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709696,"/size":48,"@id":"WriteConsoleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493088,"/size":32,"@id":"__imp_load_DsGetDomainControllerInfoWWorker"}
