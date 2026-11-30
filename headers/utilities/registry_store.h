@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 19 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 20 member(s).
 namespace fc {
 class registry_store {
 public:
@@ -40,8 +40,11 @@ private:
     // Symbol: ?enumerate_configs@registry_store@fc@@AEAAJPEAUHKEY__@@W4feature_flags@2@AEAV?$vector_nothrow@Uconfig@fc@@@2@@Z
     long enumerate_configs(HKEY__*, int, WindissectOpaque &);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?get_config_changes@registry_store@fc@@AEBAJAEAV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z
-    long get_config_changes(WindissectOpaque &) const;
+    // Symbol: ?get_config@registry_store@fc@@AEAAJPEAUHKEY__@@IAEAUconfig@2@@Z
+    long get_config(HKEY__*, unsigned int, ::fc::config &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?get_on_reload_change_tracking_list@registry_store@fc@@AEBAJAEAV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z
+    long get_on_reload_change_tracking_list(WindissectOpaque &) const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?get_store_id@registry_store@fc@@AEAAJPEAUHKEY__@@AEAU_GUID@@@Z
     long get_store_id(HKEY__*, _GUID &);

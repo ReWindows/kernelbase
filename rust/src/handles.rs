@@ -431,6 +431,9 @@ pub struct fc_details_FeatureTuningTelemetry { _opaque: [u8; 0] }
 pub struct fc_details_FeatureTuningTelemetryCore { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct fc_details_config_info { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct fc_experiment_report { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -500,9 +503,6 @@ pub struct lambda_057488ec2a114cea6fb77af5c8c7453a { _opaque: [u8; 0] }
 pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_1a44a8e2a2b18fb998a4453257c5485d { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct lambda_1ad7ecfab602a777ecf020873216a663 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -530,9 +530,6 @@ pub struct lambda_719c6fc4777a9aaaa6831932c9ad5532 { _opaque: [u8; 0] }
 pub struct lambda_748a8e5a7e823f3a8a7df59a8f7b9957 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_a1a8d4163120b1b2a7e8ab66443baa7d { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -540,6 +537,9 @@ pub struct lambda_db52de8bccb1c87b75426729c5edfdf4 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_f196e20f90f9019039bb051f038faab7 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_f8b326807ebffece8056853d2cbae466 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_fba3345bce85dc38c59527ce4dfd0753 { _opaque: [u8; 0] }

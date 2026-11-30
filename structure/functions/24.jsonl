@@ -10,6 +10,7 @@
 {"@id":"?ProcessGroupPolicyCompletedExInternal@@YAKPEAU_GUID@@_KKJ@Z","symbol_ids":["?ProcessGroupPolicyCompletedExInternal@@YAKPEAU_GUID@@_KKJ@Z","ProcessGroupPolicyCompletedEx"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?StartArray@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ","symbol_ids":["?StartArray@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ"]}
+{"@id":"?try_get_registry_value@fc@@YAJPEAUHKEY__@@IAEAUregistry_data_block@1@@Z","symbol_ids":["?try_get_registry_value@fc@@YAJPEAUHKEY__@@IAEAUregistry_data_block@1@@Z"]}
 {"@id":"?unsubscribe@failure_subscription_manager@details@wil@@QEAAXKPEAUHWILFAILUREWATCH__@@K@Z","symbol_ids":["?unsubscribe@failure_subscription_manager@details@wil@@QEAAXKPEAUHWILFAILUREWATCH__@@K@Z"]}
 {"@id":"CM_Get_Device_Interface_List_Size_ExW","symbol_ids":["CM_Get_Device_Interface_List_Size_ExW"]}
 {"@id":"CertGetCertificateContextProperty","symbol_ids":["CertGetCertificateContextProperty"]}

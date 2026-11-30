@@ -1,5 +1,4 @@
 {"@id":"??$Write@U?$_tlgWrapSz@G@@U1@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@3AEBU?$_tlgWrapperByVal@$03@@@Z","symbol_ids":["??$Write@U?$_tlgWrapSz@G@@U1@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@3AEBU?$_tlgWrapperByVal@$03@@@Z"]}
-{"@id":"??$for_each@PEBUchange_sequence@fc@@V<lambda_5f9ff3141084ff97050f774e0035dba1>@@@fc@@YAXPEBUchange_sequence@0@0V<lambda_5f9ff3141084ff97050f774e0035dba1>@@@Z","symbol_ids":["??$for_each@PEBUchange_sequence@fc@@V<lambda_5f9ff3141084ff97050f774e0035dba1>@@@fc@@YAXPEBUchange_sequence@0@0V<lambda_5f9ff3141084ff97050f774e0035dba1>@@@Z"]}
 {"@id":"??$parse_type@_N@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@_N@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
 {"@id":"?KerbClientUnpackKdcReplyBody@@YAJPEAUKERB_ENCRYPTED_DATA@@PEAU_KERB_ENCRYPTION_KEY@@1KKPEAKPEAPEAU2@PEAJPEAPEAUKERB_ENCRYPTED_KDC_REPLY@@@Z","symbol_ids":["?KerbClientUnpackKdcReplyBody@@YAJPEAUKERB_ENCRYPTED_DATA@@PEAU_KERB_ENCRYPTION_KEY@@1KKPEAKPEAPEAU2@PEAJPEAPEAUKERB_ENCRYPTED_KDC_REPLY@@@Z"]}
 {"@id":"?RsopResetPolicySettingStatusInternal@@YAJKPEAUIWbemServices@@PEAUIWbemClassObject@@@Z","symbol_ids":["?RsopResetPolicySettingStatusInternal@@YAJKPEAUIWbemServices@@PEAUIWbemClassObject@@@Z"]}
@@ -22,7 +21,7 @@
 {"@id":"DnsApiRealloc","symbol_ids":["DnsApiRealloc","EnclaveAttestationConfigure"]}
 {"@id":"DnsGetPolicyTableInfo","symbol_ids":["DnsGetPolicyTableInfo","DnsGetPolicyTableInfoPrivate"]}
 {"@id":"Dns_CreateSocketEx","symbol_ids":["Dns_CreateSocketEx"]}
-{"@id":"EXPERIMENTAL_WebAuthNIsUserVerifyingNativePlatformAuthenticatorAvailable","symbol_ids":["EXPERIMENTAL_WebAuthNIsUserVerifyingNativePlatformAuthenticatorAvailable","WebAuthNIsUserVerifyingPlatformAuthenticatorAvailable"]}
+{"@id":"EXPERIMENTAL_WebAuthNIsUserVerifyingNativePlatformAuthenticatorAvailable","symbol_ids":["EXPERIMENTAL_WebAuthNIsUserVerifyingNativePlatformAuthenticatorAvailable","WebAuthNIsUserVerifyingPlatformAuthenticatorAvailable","WebAuthNSyncIsProviderSupported"]}
 {"@id":"EndDialog","symbol_ids":["EndDialog"]}
 {"@id":"FWEnumDynamicKeywordAddressById0","symbol_ids":["FWEnumDynamicKeywordAddressById0"]}
 {"@id":"FastMimeGetFileExtension","symbol_ids":["FastMimeGetFileExtension"]}

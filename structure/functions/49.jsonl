@@ -68,6 +68,7 @@
 {"@id":"VidMemReserveIoSpaceConvert","symbol_ids":["VidMemReserveIoSpaceConvert"]}
 {"@id":"WFDIsWiFiDirectRunningOnWiFiAdapter","symbol_ids":["WFDIsWiFiDirectRunningOnWiFiAdapter"]}
 {"@id":"WSDCreateOutboundAttachment","symbol_ids":["WSDCreateOutboundAttachment"]}
+{"@id":"WebAuthNGetPlatformCredentialListServer","symbol_ids":["WebAuthNGetPlatformCredentialListServer"]}
 {"@id":"WerpNotifyLoadStringResource","symbol_ids":["WerpNotifyLoadStringResource"]}
 {"@id":"WlanQueryExtUIRequest","symbol_ids":["WlanQueryExtUIRequest"]}
 {"@id":"_DismCleanImage","symbol_ids":["_DismCleanImage"]}

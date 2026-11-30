@@ -7,6 +7,7 @@
 {"@id":"?Open@Protocol_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?Open@Protocol_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"]}
 {"@id":"?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","symbol_ids":["?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","StateAtom::ReadSettingFromAtom"]}
 {"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z","symbol_ids":["?StringCchCatNA@@YAJPEAD_KPEBD1@Z"]}
+{"@id":"?try_open_store_key_for_reading@fc@@YAJPEAUHKEY__@@W4store_type@1@W4store_kind@1@PEAPEAU2@@Z","symbol_ids":["?try_open_store_key_for_reading@fc@@YAJPEAUHKEY__@@W4store_type@1@W4store_kind@1@PEAPEAU2@@Z"]}
 {"@id":"ASN1ztcharstring_free","symbol_ids":["ASN1ztcharstring_free","Cab_FreeBuffer","WebAuthNFreeEncodedAccountInformation"]}
 {"@id":"AcquireReadLock","symbol_ids":["AcquireReadLock","DeleteReadWriteLock","ReleaseReadLock"]}
 {"@id":"AppXGetPackageSid","symbol_ids":["AppXGetPackageSid"]}
