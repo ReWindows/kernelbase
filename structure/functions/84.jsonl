@@ -1,4 +1,6 @@
 {"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCchPrintfA@@YAJPEAD_KPEBDZZ","StringCchPrintfA"]}
+{"@id":"?TestUnlockData@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@QEAAXPEAUHTIPTEST__@@W4TestUnlockOptions@@PEBDAEAUTestInfo@@@Z","symbol_ids":["?TestUnlockData@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@QEAAXPEAUHTIPTEST__@@W4TestUnlockOptions@@PEBDAEAUTestInfo@@@Z"]}
+{"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z","symbol_ids":["?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"]}
 {"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z","symbol_ids":["?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"]}
 {"@id":"BaseRegUnLoadKeyInternal","symbol_ids":["BaseRegUnLoadKeyInternal"]}
 {"@id":"BasepGetConsoleHost","symbol_ids":["BasepGetConsoleHost"]}
@@ -11,5 +13,6 @@
 {"@id":"MimeOleInetDateToFileTime","symbol_ids":["MimeOleInetDateToFileTime"]}
 {"@id":"PathCreateFromUrlW","symbol_ids":["PathCreateFromUrlW"]}
 {"@id":"PathFindExtensionA","symbol_ids":["PathFindExtensionA"]}
+{"@id":"RtlAcquireSRWLockExclusive","symbol_ids":["RtlAcquireSRWLockExclusive"]}
 {"@id":"SHExpandEnvironmentStringsW","symbol_ids":["SHExpandEnvironmentStringsW"]}
 {"@id":"UrlCreateFromPathA","symbol_ids":["UrlCreateFromPathA"]}

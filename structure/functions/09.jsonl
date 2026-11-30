@@ -2,6 +2,7 @@
 {"@id":"?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z","symbol_ids":["?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z"]}
 {"@id":"?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z","symbol_ids":["?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z"]}
 {"@id":"?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAIPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","symbol_ids":["?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAIPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","AppXMiniRepository::GetPackageInformationForCreateProcess"]}
+{"@id":"?GrisuRound@internal@rapidjson@@YAXPEADH_K111@Z","symbol_ids":["?GrisuRound@internal@rapidjson@@YAXPEADH_K111@Z"]}
 {"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z","symbol_ids":["?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"]}
 {"@id":"AppPolicyGetClrCompat","symbol_ids":["AppPolicyGetClrCompat"]}
 {"@id":"BaseRegMapClassOnAccessDenied","symbol_ids":["BaseRegMapClassOnAccessDenied"]}
@@ -17,5 +18,6 @@
 {"@id":"MapChineseJapanese","symbol_ids":["MapChineseJapanese"]}
 {"@id":"PathIsValidCharW","symbol_ids":["PathIsValidCharW"]}
 {"@id":"SHGetFolderPathA","symbol_ids":["SHGetFolderPathA"]}
+{"@id":"TestClose","symbol_ids":["TestClose"]}
 {"@id":"VerifyPackageFullName","symbol_ids":["VerifyPackageFullName"]}
 {"@id":"__imp_load_BasepQueryModuleChpeSettings","symbol_ids":["__imp_load_BasepQueryModuleChpeSettings"]}

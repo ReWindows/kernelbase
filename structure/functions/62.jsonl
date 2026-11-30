@@ -17,4 +17,5 @@
 {"@id":"PerfpAllocate","symbol_ids":["PerfpAllocate"]}
 {"@id":"SetSecurityDescriptorGroup","symbol_ids":["SetSecurityDescriptorGroup"]}
 {"@id":"StateObjectListFind","symbol_ids":["StateObjectListFind"]}
+{"@id":"TestQueryData","symbol_ids":["TestQueryData"]}
 {"@id":"__imp_load_TermsrvGetPreSetValue","symbol_ids":["__imp_load_TermsrvGetPreSetValue"]}

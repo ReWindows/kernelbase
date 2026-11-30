@@ -1,6 +1,9 @@
+{"@id":"??$ReportTestResult@$01$08@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$08@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?FormUrlCombineResultA@@YAJPEBD0PEADPEAKK@Z","symbol_ids":["?FormUrlCombineResultA@@YAJPEBD0PEADPEAKK@Z"]}
 {"@id":"?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","StateChangeNotification::ReadStateName"]}
+{"@id":"?SaveCachedResults@ShutdownTestReporter@details@tip@@QEAAXXZ","symbol_ids":["?SaveCachedResults@ShutdownTestReporter@details@tip@@QEAAXXZ"]}
 {"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z","symbol_ids":["?StringCchCopyNA@@YAJPEAD_KPEBD1@Z","StringCchCopyNA"]}
+{"@id":"?set_next_run_timestamp@TipRegistryAggregateResultsStorage@details@tip@@SA_N_J@Z","symbol_ids":["?set_next_run_timestamp@TipRegistryAggregateResultsStorage@details@tip@@SA_N_J@Z"]}
 {"@id":"BuildTrusteeWithObjectsAndSidA","symbol_ids":["BuildTrusteeWithObjectsAndSidA","BuildTrusteeWithObjectsAndSidW"]}
 {"@id":"EnumResourceLanguagesExA","symbol_ids":["EnumResourceLanguagesExA"]}
 {"@id":"ExistsInHiveExtKey","symbol_ids":["ExistsInHiveExtKey","SqmAddToStream"]}

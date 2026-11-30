@@ -1,3 +1,5 @@
+{"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAC@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAC@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"?GetFirstBootAggregateMetricsMinuteCadence@TipTelemetryReporter@details@tip@@SAHXZ","symbol_ids":["?GetFirstBootAggregateMetricsMinuteCadence@TipTelemetryReporter@details@tip@@SAHXZ"]}
 {"@id":"?GetIsPackageStageInPlaceFromSRCache@AppIntegrityExtensions@@CAJPEBGPEA_N@Z","symbol_ids":["?GetIsPackageStageInPlaceFromSRCache@AppIntegrityExtensions@@CAJPEBGPEA_N@Z","AppIntegrityExtensions::GetIsPackageStageInPlaceFromSRCache"]}
 {"@id":"?LogApiSetError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogApiSetError@Logging@@SAJPEBGJ@Z","Logging::LogApiSetError"]}
 {"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","symbol_ids":["?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","StringCchCopyExW"]}

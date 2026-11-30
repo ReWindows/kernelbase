@@ -1,4 +1,5 @@
 {"@id":"??RRegValueItemFetcher@@QEAAJPEAGPEAKPEAW4tag_STATE_ITEM_TYPE@@@Z","symbol_ids":["??RRegValueItemFetcher@@QEAAJPEAGPEAKPEAW4tag_STATE_ITEM_TYPE@@@Z","RegValueItemFetcher::operator()"]}
+{"@id":"??__Fempty@?1??get_reports@TipRegistryAggregateResultsStorage@details@tip@@QEAAAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@XZ@YAXXZ","symbol_ids":["??__Fempty@?1??get_reports@TipRegistryAggregateResultsStorage@details@tip@@QEAAAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@XZ@YAXXZ"]}
 {"@id":"?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z","symbol_ids":["?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z","Common::String::CaseInsensitiveStartsWith"]}
 {"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z","symbol_ids":["?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z","StateSpace::OpenSystemAppDataRoamingSubkey"]}
 {"@id":"BaseGetNamedObjectDirectory","symbol_ids":["BaseGetNamedObjectDirectory"]}

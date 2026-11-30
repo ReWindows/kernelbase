@@ -1,8 +1,10 @@
+{"@id":"??0DiyFp@internal@rapidjson@@QEAA@N@Z","symbol_ids":["??0DiyFp@internal@rapidjson@@QEAA@N@Z"]}
 {"@id":"?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEBX@Z","symbol_ids":["?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEBX@Z"]}
-{"@id":"?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z","symbol_ids":["?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"]}
+{"@id":"?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z","symbol_ids":["?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z","?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"]}
 {"@id":"?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z"]}
 {"@id":"?GetCurrentApplication@ProcessPackageGraphEntry@ARI@@QEBAPEBU_APPLICATION@DependencyMiniRepository@2@XZ","symbol_ids":["?GetCurrentApplication@ProcessPackageGraphEntry@ARI@@QEBAPEBU_APPLICATION@DependencyMiniRepository@2@XZ"]}
 {"@id":"?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","StateSpace::GetStateRootPath"]}
+{"@id":"?_Change_array@?$vector@IU?$allocator@I@details_abi@tip@@@std@@AEAAXQEAI_K1@Z","symbol_ids":["?_Change_array@?$vector@IU?$allocator@I@details_abi@tip@@@std@@AEAAXQEAI_K1@Z"]}
 {"@id":"?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z","symbol_ids":["?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z"]}
 {"@id":"ASN1DER_DecTagLength","symbol_ids":["ASN1DER_DecTagLength","CDBuildIntegrityVect","CDFindCommonCSystemWithKey","CDGetIntegrityVect","HMACwithSHA","KRBFXCF2","PBKDF2","RtlAsn1Decode","RtlAsn1DecodeAndAllocate","RtlAsn1EncodeAndAllocate","aesCTSDecryptMsg","aesCTSEncryptMsg"]}
 {"@id":"AdjustTokenPrivileges","symbol_ids":["AdjustTokenPrivileges"]}

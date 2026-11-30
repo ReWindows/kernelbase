@@ -9,5 +9,6 @@
 {"@id":"GetCustomColorSet","symbol_ids":["GetCustomColorSet"]}
 {"@id":"PerfStopProvider","symbol_ids":["PerfStopProvider"]}
 {"@id":"Shell_GetImageLists","symbol_ids":["Shell_GetImageLists"]}
+{"@id":"TestCreate","symbol_ids":["TestCreate"]}
 {"@id":"UrlHashA","symbol_ids":["UrlHashA"]}
 {"@id":"__imp_load_ActivateActCtxWorker","symbol_ids":["__imp_load_ActivateActCtxWorker"]}

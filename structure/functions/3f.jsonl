@@ -1,3 +1,5 @@
+{"@id":"??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z"]}
+{"@id":"??4key_cache@TipRegistryStorage@details@tip@@QEAAAEAV0123@$$QEAV0123@@Z","symbol_ids":["??4key_cache@TipRegistryStorage@details@tip@@QEAAAEAV0123@$$QEAV0123@@Z"]}
 {"@id":"?CreateSubKey@RegistryKey@Common@@QEAAJPEBGKKQEAU_SECURITY_ATTRIBUTES@@AEAVAutoHandleHKEY@2@PEAK@Z","symbol_ids":["?CreateSubKey@RegistryKey@Common@@QEAAJPEBGKKQEAU_SECURITY_ATTRIBUTES@@AEAVAutoHandleHKEY@2@PEAK@Z","Common::RegistryKey::CreateSubKey"]}
 {"@id":"?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z","symbol_ids":["?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z","EscapeSegmentsGetNeededSize"]}
 {"@id":"?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z","symbol_ids":["?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z"]}

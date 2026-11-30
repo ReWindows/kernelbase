@@ -308,8 +308,110 @@ pub struct lambda_1ad7ecfab602a777ecf020873216a663 { _opaque: [u8; 0] }
 pub struct lambda_5dce0da71e288338b5fb44c2606543f3 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_883d1f59d129c612ad9ca61eb9221645 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_d094db74b39ba668dfbe03edb2950c4f { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct rapidjson_PrettyWriter_class_tson__json_write_buffer__struct_rapidjson__UTF8_char___struct_rapidjson__UTF8_char___class_tson__details__json_allocator__0 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct rapidjson_Writer_class_tson__json_write_buffer__struct_rapidjson__UTF8_char___struct_rapidjson__UTF8_char___class_tson__details__json_allocator__0 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct rapidjson_internal { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct rapidjson_internal_DiyFp { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct rapidjson_internal_Stack_class_tson__details__json_allocator { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_DurableTestManager_class_tip__details__TipRegistryStorage { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_ExpiredTestContext { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_PersistedRegistryKeyPath { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_ProcessTestManager { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_ShutdownTestReporter { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_StoredTestData { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_StoredTipReportingInfo { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_TestExpirationTimer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_TestInProductionTelemetry { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_TestReportingCache { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_TipRegistryAggregateResultsStorage { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_TipRegistryStorage { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_TipRegistryStorage_key_cache { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_TipTelemetryReporter { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_abi { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_abi_allocator_struct_tip__details__AggregateReport { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_abi_allocator_unsigned_int { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip_details_abi_allocator_unsigned_short { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_details { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_details_json_allocator { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_details_json_writer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_details_stack_enum_tson__details__json_writer__node_type { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_json_write_buffer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_read_buffer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_write_buffer { _opaque: [u8; 0] }
 

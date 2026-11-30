@@ -3,6 +3,8 @@
 {"@id":"?OpenIndex@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@PEBGAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?OpenIndex@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@PEBGAEAVContext_NoThrow@34@AEA_N@Z","StateRepository::Cache::Entity::PackageExternalLocation_NoThrow::OpenIndex"]}
 {"@id":"?WerpAddRuntimeDllToPEB@@YAJPEAU_WER_RUNTIME_DLL@@PEAH@Z","symbol_ids":["?WerpAddRuntimeDllToPEB@@YAJPEAU_WER_RUNTIME_DLL@@PEAH@Z","WerpAddRuntimeDllToPEB"]}
 {"@id":"?_FindPackagesByPackageFamily@ReservedForLocalUse@@YAJPEBGIPEAIPEAPEAG1PEAG11@Z","symbol_ids":["?_FindPackagesByPackageFamily@ReservedForLocalUse@@YAJPEBGIPEAIPEAPEAG1PEAG11@Z","ReservedForLocalUse::_FindPackagesByPackageFamily"]}
+{"@id":"?_Reallocate_exactly@?$vector@EU?$allocator@E@details_abi@tip@@@std@@AEAAX_K@Z","symbol_ids":["?_Reallocate_exactly@?$vector@EU?$allocator@E@details_abi@tip@@@std@@AEAAX_K@Z"]}
+{"@id":"?parse_until@details@tson@@YAJAEAVjson_writer@12@AEAVread_buffer@2@W4archive_marker@12@@Z","symbol_ids":["?parse_until@details@tson@@YAJAEAVjson_writer@12@AEAVread_buffer@2@W4archive_marker@12@@Z"]}
 {"@id":"BaseInitAppcompatCacheSupport","symbol_ids":["BaseInitAppcompatCacheSupport"]}
 {"@id":"BasepAnsiStringToUnicodeSize","symbol_ids":["BasepAnsiStringToUnicodeSize"]}
 {"@id":"BasepFreePrefixAlias","symbol_ids":["BasepFreePrefixAlias"]}

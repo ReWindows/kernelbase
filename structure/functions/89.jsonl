@@ -1,5 +1,6 @@
 {"@id":"<lambda_4e4c124ec39f92f1d8674e3458fb02bd>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_4e4c124ec39f92f1d8674e3458fb02bd>::<lambda_invoker_cdecl>"]}
 {"@id":"<lambda_d4681cdaa059e178347204ee6d70787c>::operator()","symbol_ids":["<lambda_d4681cdaa059e178347204ee6d70787c>::operator()"]}
+{"@id":"??1json_writer@details@tson@@QEAA@XZ","symbol_ids":["??1json_writer@details@tson@@QEAA@XZ"]}
 {"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z","symbol_ids":["?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"]}
 {"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","symbol_ids":["?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","AppXMiniRepository::ReadPackageCapabilities"]}
 {"@id":"BasepTpIoCleanupCallback","symbol_ids":["BasepTpIoCleanupCallback"]}

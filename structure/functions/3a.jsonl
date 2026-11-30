@@ -1,6 +1,7 @@
 {"@id":"<lambda_a71e8fdd05cbc523fd81b3b84cc25500>::operator()","symbol_ids":["<lambda_a71e8fdd05cbc523fd81b3b84cc25500>::operator()"]}
 {"@id":"<lambda_d0443eb6809fb450b584064551bce30f>::operator()","symbol_ids":["<lambda_d0443eb6809fb450b584064551bce30f>::operator()"]}
 {"@id":"??$ParseVersionField@DPEBD@ReservedForLocalUse@@YAJDPEBDPEAGPEAI@Z","symbol_ids":["??$ParseVersionField@DPEBD@ReservedForLocalUse@@YAJDPEBDPEAGPEAI@Z"]}
+{"@id":"??$_Pop_heap_hole_by_index@PEAIIU?$less@X@std@@@std@@YAXPEAI_J1$$QEAIU?$less@X@0@@Z","symbol_ids":["??$_Pop_heap_hole_by_index@PEAIIU?$less@X@std@@@std@@YAXPEAI_J1$$QEAIU?$less@X@0@@Z"]}
 {"@id":"?ChangeThreadToken@AutoNoImpersonateDuringScope@Common@@AEAAJPEAX@Z","symbol_ids":["?ChangeThreadToken@AutoNoImpersonateDuringScope@Common@@AEAAJPEAX@Z"]}
 {"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z","symbol_ids":["?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z"]}
 {"@id":"?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z","symbol_ids":["?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z"]}
