@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":609712,"/size":32,"@id":"??$?0PEAXUprocess_heap_deleter@wil@@@?$__compressed_pair@PEAXUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAPEAX$$QEAUprocess_heap_deleter@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1105344,"/size":64,"@id":"??1json_writer@details@tson@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1360188,"/size":44,"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1290512,"/size":260,"@id":"?RecordFeatureError@FeatureStateManager@details@wil@@QEAAXIAEBUFEATURE_ERROR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1323744,"/size":48,"@id":"BasepTpIoCleanupCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1480960,"/size":7,"@id":"BuildOtlCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1481664,"/size":16,"@id":"CreateURLMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1435952,"/size":40,"@id":"EnumResourceTypesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544608,"/size":776,"@id":"FoldStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1485836,"/size":64,"@id":"HviGetHypervisorVendorAndMaxFunction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1278304,"/size":80,"@id":"IsCharSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58096,"/size":496,"@id":"LoadLibraryExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1475568,"/size":8,"@id":"MSOOBE_DisplayUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1140528,"/size":112,"@id":"QuirkIsEnabledForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1483872,"/size":21,"@id":"WerUICreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1269479,"/size":139,"@id":"__imp_load_CompletePackagedProcessCreationEx"}

@@ -1,0 +1,25 @@
+{"@id":"?<lambda_invoker_cdecl>@<lambda_748a8e5a7e823f3a8a7df59a8f7b9957>@@CA@XZ","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_748a8e5a7e823f3a8a7df59a8f7b9957>@@CA@XZ"]}
+{"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z","symbol_ids":["??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"]}
+{"@id":"??1AutoNoImpersonateDuringScope@Common@@QEAA@XZ","symbol_ids":["??1AutoNoImpersonateDuringScope@Common@@QEAA@XZ"]}
+{"@id":"?SetCurrentDirectoryW@ExtendedPackagedAppContext@@QEAAJPEAG@Z","symbol_ids":["?SetCurrentDirectoryW@ExtendedPackagedAppContext@@QEAAJPEAG@Z"]}
+{"@id":"?should_report_hash@feature_reporting_tracker@details@wil@@AEAA_NI@Z","symbol_ids":["?should_report_hash@feature_reporting_tracker@details@wil@@AEAA_NI@Z"]}
+{"@id":"AllocateUserPhysicalPagesNuma","symbol_ids":["AllocateUserPhysicalPagesNuma"]}
+{"@id":"BasePrepareReasonContext","symbol_ids":["BasePrepareReasonContext"]}
+{"@id":"BasepCopyEncryptionIfNeeded","symbol_ids":["BasepCopyEncryptionIfNeeded"]}
+{"@id":"FindLocaleHashNode","symbol_ids":["FindLocaleHashNode"]}
+{"@id":"GetFallbackLanguageName","symbol_ids":["GetFallbackLanguageName"]}
+{"@id":"GetFileMUIPath","symbol_ids":["GetFileMUIPath"]}
+{"@id":"GetProductInfo","symbol_ids":["GetProductInfo"]}
+{"@id":"GetSubKeyCount","symbol_ids":["GetSubKeyCount"]}
+{"@id":"GetSystemDefaultLocaleName","symbol_ids":["GetSystemDefaultLocaleName"]}
+{"@id":"IdnToAscii","symbol_ids":["IdnToAscii"]}
+{"@id":"JsAddRef","symbol_ids":["JsAddRef","JsBoolToBoolean","JsBooleanToBool","JsCallFunction","JsCollectGarbage","JsConstructObject","JsConvertValueToBoolean","JsConvertValueToNumber","JsConvertValueToString","JsCreateArray","JsCreateContext","JsCreateError","JsCreateExternalObject","JsCreateFunction","JsCreateNamedFunction","JsCreateObject","JsCreateRuntime","JsDeleteIndexedProperty","JsDeleteProperty","JsDisableRuntimeExecution","JsDisposeRuntime","JsEnableRuntimeExecution","JsEquals","JsGetAndClearException","JsGetContextData","JsGetContextOfObject","JsGetCurrentContext","JsGetExternalData","JsGetGlobalObject","JsGetIndexedPropertiesExternalData","JsGetIndexedProperty","JsGetProperty","JsGetPropertyIdFromName","JsGetPropertyNameFromId","JsGetRuntime","JsGetRuntimeMemoryLimit","JsGetRuntimeMemoryUsage","JsGetStringLength","JsGetValueType","JsHasExternalData","JsHasIndexedPropertiesExternalData","JsHasIndexedProperty","JsHasProperty","JsIdle","JsIntToNumber","JsNumberToInt","JsParseScript","JsPointerToString","JsRelease","JsRunScript","JsSerializeScript","JsSetContextData","JsSetCurrentContext","JsSetException","JsSetExternalData","JsSetIndexedPropertiesToExternalData","JsSetIndexedProperty","JsSetObjectBeforeCollectCallback","JsSetProperty","JsSetRuntimeMemoryLimit","JsStartDebugging","JsStringToPointer","JsValueToVariant","JsVariantToValue"]}
+{"@id":"LocalUnlock$filt$0","symbol_ids":["LocalUnlock$filt$0"]}
+{"@id":"PSPropertyBag_ReadStr","symbol_ids":["PSPropertyBag_ReadStr","SHPropertyBag_ReadStr"]}
+{"@id":"PathCchStripPrefix","symbol_ids":["PathCchStripPrefix"]}
+{"@id":"RefreshPolicyInternal","symbol_ids":["RefreshPolicyInternal"]}
+{"@id":"RtlAnsiStringToUnicodeString","symbol_ids":["RtlAnsiStringToUnicodeString"]}
+{"@id":"StringCchCatW","symbol_ids":["StringCchCatW"]}
+{"@id":"VerifyPackageName","symbol_ids":["VerifyPackageName"]}
+{"@id":"__imp_load_BasepGetPackageActivationTokenForSxS2","symbol_ids":["__imp_load_BasepGetPackageActivationTokenForSxS2"]}
+{"@id":"`anonymous namespace'::SetEntryFile","symbol_ids":["`anonymous namespace'::SetEntryFile"]}

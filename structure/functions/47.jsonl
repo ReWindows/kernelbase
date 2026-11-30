@@ -1,0 +1,15 @@
+{"@id":"?AcquireSRWLockExclusive@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z","symbol_ids":["?AcquireSRWLockExclusive@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z","?RtlAcquireSRWLockExclusive@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z"]}
+{"@id":"?AcquireSRWLockShared@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z","symbol_ids":["?AcquireSRWLockShared@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z"]}
+{"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z","symbol_ids":["?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"]}
+{"@id":"?GetPackagePath_Internal@ARI@@YAJ_NPEBGW4PackagePathType@@PEAIPEAG@Z","symbol_ids":["?GetPackagePath_Internal@ARI@@YAJ_NPEBGW4PackagePathType@@PEAIPEAG@Z"]}
+{"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"]}
+{"@id":"DebugActiveProcess","symbol_ids":["DebugActiveProcess"]}
+{"@id":"GetCurrentConsoleFont","symbol_ids":["GetCurrentConsoleFont"]}
+{"@id":"GetModuleHandleW","symbol_ids":["GetModuleHandleW"]}
+{"@id":"GetPackagePathByFullName","symbol_ids":["GetPackagePathByFullName"]}
+{"@id":"OpenFileMappingW","symbol_ids":["OpenFileMappingW"]}
+{"@id":"ReadConsoleOutputW","symbol_ids":["ReadConsoleOutputW"]}
+{"@id":"RtlEncodeUtf16LE","symbol_ids":["RtlEncodeUtf16LE","RtlEncodeUtf8"]}
+{"@id":"SetLocaleInfoHelper","symbol_ids":["SetLocaleInfoHelper"]}
+{"@id":"VerLanguageNameW","symbol_ids":["VerLanguageNameW"]}
+{"@id":"_purecall","symbol_ids":["_purecall"]}

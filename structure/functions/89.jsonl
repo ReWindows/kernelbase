@@ -1,0 +1,16 @@
+{"@id":"??$?0PEAXUprocess_heap_deleter@wil@@@?$__compressed_pair@PEAXUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAPEAX$$QEAUprocess_heap_deleter@wil@@@Z","symbol_ids":["??$?0PEAXUprocess_heap_deleter@wil@@@?$__compressed_pair@PEAXUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAPEAX$$QEAUprocess_heap_deleter@wil@@@Z"]}
+{"@id":"??1json_writer@details@tson@@QEAA@XZ","symbol_ids":["??1json_writer@details@tson@@QEAA@XZ"]}
+{"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z","symbol_ids":["?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"]}
+{"@id":"?RecordFeatureError@FeatureStateManager@details@wil@@QEAAXIAEBUFEATURE_ERROR@@@Z","symbol_ids":["?RecordFeatureError@FeatureStateManager@details@wil@@QEAAXIAEBUFEATURE_ERROR@@@Z"]}
+{"@id":"BasepTpIoCleanupCallback","symbol_ids":["BasepTpIoCleanupCallback"]}
+{"@id":"BuildOtlCache","symbol_ids":["BuildOtlCache","FreeOtlResources","GetOtlFeatureDefs","GetOtlGlyphAlternates","GetOtlLangSysList","GetOtlScriptList","GetOtlVersion","RepositionOtlSingleGlyph","SubstituteOtlSingleGlyph"]}
+{"@id":"CreateURLMoniker","symbol_ids":["CreateURLMoniker","PSCreateAdapterFromPropertyStore"]}
+{"@id":"EnumResourceTypesExA","symbol_ids":["EnumResourceTypesExA"]}
+{"@id":"FoldStringW","symbol_ids":["FoldStringW"]}
+{"@id":"HviGetHypervisorVendorAndMaxFunction","symbol_ids":["HviGetHypervisorVendorAndMaxFunction"]}
+{"@id":"IsCharSpaceA","symbol_ids":["IsCharSpaceA"]}
+{"@id":"LoadLibraryExW","symbol_ids":["LoadLibraryExW"]}
+{"@id":"MSOOBE_DisplayUI","symbol_ids":["MSOOBE_DisplayUI"]}
+{"@id":"QuirkIsEnabledForPackage","symbol_ids":["QuirkIsEnabledForPackage"]}
+{"@id":"WerUICreate","symbol_ids":["WerUICreate"]}
+{"@id":"__imp_load_CompletePackagedProcessCreationEx","symbol_ids":["__imp_load_CompletePackagedProcessCreationEx"]}

@@ -1,0 +1,24 @@
+{"@id":"??1SubscriptionList@details_abi@wil@@QEAA@XZ","symbol_ids":["??1SubscriptionList@details_abi@wil@@QEAA@XZ"]}
+{"@id":"?IsSeparator@@YAHPEBG@Z","symbol_ids":["?IsSeparator@@YAHPEBG@Z"]}
+{"@id":"?RtlStringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?RtlStringCchCatW@@YAJPEAG_KPEBG@Z"]}
+{"@id":"?make@?$string_maker@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@details@wil@@QEAAJPEBG_K@Z","symbol_ids":["?make@?$string_maker@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@details@wil@@QEAAJPEBG_K@Z"]}
+{"@id":"BasepCpuSetGroupAffinitiesToMasks","symbol_ids":["BasepCpuSetGroupAffinitiesToMasks"]}
+{"@id":"ComSvcsLogError","symbol_ids":["ComSvcsLogError"]}
+{"@id":"CreateThreadpool","symbol_ids":["CreateThreadpool"]}
+{"@id":"DsGetDcNameWithAccountW","symbol_ids":["DsGetDcNameWithAccountW","InternetConvertUrlFromWireToWideChar"]}
+{"@id":"EnumResourceLanguagesExW","symbol_ids":["EnumResourceLanguagesExW"]}
+{"@id":"EnumTimeFormatsW","symbol_ids":["EnumTimeFormatsW"]}
+{"@id":"GetClassFileOrMime","symbol_ids":["GetClassFileOrMime"]}
+{"@id":"GetCurrentPackageFullName","symbol_ids":["GetCurrentPackageFullName"]}
+{"@id":"GetPackageProperty","symbol_ids":["GetPackageProperty"]}
+{"@id":"PerfStartProvider","symbol_ids":["PerfStartProvider"]}
+{"@id":"SHLoadIndirectString","symbol_ids":["SHLoadIndirectString"]}
+{"@id":"SetPrivateObjectSecurity","symbol_ids":["SetPrivateObjectSecurity"]}
+{"@id":"TraceLoggingRegisterEx_EtwEventRegister_EtwEventSetInformation","symbol_ids":["TraceLoggingRegisterEx_EtwEventRegister_EtwEventSetInformation"]}
+{"@id":"UrlIsOpaqueA","symbol_ids":["UrlIsOpaqueA"]}
+{"@id":"VerifyScripts","symbol_ids":["VerifyScripts"]}
+{"@id":"WriteConsoleOutputW","symbol_ids":["WriteConsoleOutputW"]}
+{"@id":"__imp_load_AppxCreateSharedLocalFolder","symbol_ids":["__imp_load_AppxCreateSharedLocalFolder"]}
+{"@id":"__imp_load_MBToWCSExt","symbol_ids":["__imp_load_MBToWCSExt"]}
+{"@id":"__imp_load_QuirkGetData2Worker","symbol_ids":["__imp_load_QuirkGetData2Worker"]}
+{"@id":"`anonymous namespace'::SetEntryBuffer","symbol_ids":["`anonymous namespace'::SetEntryBuffer"]}

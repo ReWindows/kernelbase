@@ -1,0 +1,15 @@
+{"@id":"??$_Try_emplace@AEBU_GUID@@$$V@?$map@U_GUID@@UStoredTestData@details@tip2@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@@details_abi@4@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@PEAX@std@@_N@1@AEBU_GUID@@@Z","symbol_ids":["??$_Try_emplace@AEBU_GUID@@$$V@?$map@U_GUID@@UStoredTestData@details@tip2@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@@details_abi@4@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@PEAX@std@@_N@1@AEBU_GUID@@@Z"]}
+{"@id":"?CDPCreateUuid@@YA?AU_GUID@@XZ","symbol_ids":["?CDPCreateUuid@@YA?AU_GUID@@XZ"]}
+{"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z","URL::FeedQueryAndFragment"]}
+{"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","StateSpace::GetStateRootPathInternal"]}
+{"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z","wil::details_abi::FeatureStateData::RecordFeatureUsage"]}
+{"@id":"BasepCreateBnoIsolationObjectDirectories","symbol_ids":["BasepCreateBnoIsolationObjectDirectories"]}
+{"@id":"CreateMutexExW","symbol_ids":["CreateMutexExW"]}
+{"@id":"CreateStdAccessibleObject","symbol_ids":["CreateStdAccessibleObject","IUnknown_QueryService","UiaProviderForNonClient","UiaProviderFromIAccessible","WerReportCreate"]}
+{"@id":"GetModuleHandleA","symbol_ids":["GetModuleHandleA"]}
+{"@id":"GetMultiSzCompatibleTypesFromDeviceInfo","symbol_ids":["GetMultiSzCompatibleTypesFromDeviceInfo","GetMultiSzCompatibleTypesFromPnpIds"]}
+{"@id":"PSCreateItemStoresFromDelegate","symbol_ids":["PSCreateItemStoresFromDelegate"]}
+{"@id":"PathFindNextComponentW","symbol_ids":["PathFindNextComponentW"]}
+{"@id":"RsopLoggingEnabledInternal","symbol_ids":["RsopLoggingEnabledInternal"]}
+{"@id":"__imp_load_BasepReleasePackagedAppInfo","symbol_ids":["__imp_load_BasepReleasePackagedAppInfo"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_efa23a3e4e980ca79e903e96f5406cd5> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_efa23a3e4e980ca79e903e96f5406cd5> >::NotifyFailure"]}

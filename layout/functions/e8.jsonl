@@ -1,0 +1,25 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1397408,"/size":96,"@id":"?<lambda_invoker_cdecl>@<lambda_748a8e5a7e823f3a8a7df59a8f7b9957>@@CA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1368028,"/size":260,"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1231192,"/size":60,"@id":"??1AutoNoImpersonateDuringScope@Common@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361320,"/size":136,"@id":"?SetCurrentDirectoryW@ExtendedPackagedAppContext@@QEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1295872,"/size":220,"@id":"?should_report_hash@feature_reporting_tracker@details@wil@@AEAA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1436432,"/size":256,"@id":"AllocateUserPhysicalPagesNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739768,"/size":696,"@id":"BasePrepareReasonContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":883440,"/size":1360,"@id":"BasepCopyEncryptionIfNeeded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326592,"/size":64,"@id":"FindLocaleHashNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796620,"/size":84,"@id":"GetFallbackLanguageName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1150080,"/size":112,"@id":"GetFileMUIPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1040192,"/size":48,"@id":"GetProductInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721564,"/size":220,"@id":"GetSubKeyCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551040,"/size":192,"@id":"GetSystemDefaultLocaleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":959872,"/size":128,"@id":"IdnToAscii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1468320,"/size":16,"@id":"JsAddRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1492864,"/size":32,"@id":"LocalUnlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1477424,"/size":18,"@id":"PSPropertyBag_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1165440,"/size":252,"@id":"PathCchStripPrefix"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1272352,"/size":64,"@id":"RefreshPolicyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1253424,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647664,"/size":184,"@id":"StringCchCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771104,"/size":96,"@id":"VerifyPackageName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1266648,"/size":18,"@id":"__imp_load_BasepGetPackageActivationTokenForSxS2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1186408,"/size":36,"@id":"`anonymous namespace'::SetEntryFile"}

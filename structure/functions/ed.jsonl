@@ -1,0 +1,11 @@
+{"@id":"??$DeallocateArray@PEBG@Common@@YAXPEBG@Z","symbol_ids":["??$DeallocateArray@PEBG@Common@@YAXPEBG@Z"]}
+{"@id":"?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ","symbol_ids":["?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"]}
+{"@id":"?Reset@ShStrA@@QEAAXXZ","symbol_ids":["?Reset@ShStrA@@QEAAXXZ"]}
+{"@id":"BaseRegQueryMultipleClassKeyValues","symbol_ids":["BaseRegQueryMultipleClassKeyValues"]}
+{"@id":"BasepCopyAlternateDataStreams","symbol_ids":["BasepCopyAlternateDataStreams"]}
+{"@id":"InitializeSecurityDescriptor","symbol_ids":["InitializeSecurityDescriptor"]}
+{"@id":"QueryInterruptTime","symbol_ids":["QueryInterruptTime"]}
+{"@id":"SetConsoleInputExeNameW$fin$0","symbol_ids":["SetConsoleInputExeNameW$fin$0"]}
+{"@id":"SetCurrentDirectoryW","symbol_ids":["SetCurrentDirectoryW"]}
+{"@id":"WaitOnAddress","symbol_ids":["WaitOnAddress"]}
+{"@id":"WerpRegisterRestart$fin$0","symbol_ids":["WerpRegisterRestart$fin$0"]}

@@ -1,0 +1,17 @@
+{"@id":"<lambda_7eab7f6f13b6e1a981e66b8bcbaa336f>::operator()","symbol_ids":["<lambda_7eab7f6f13b6e1a981e66b8bcbaa336f>::operator()"]}
+{"@id":"?<lambda_invoker_cdecl>@<lambda_4e4c124ec39f92f1d8674e3458fb02bd>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_4e4c124ec39f92f1d8674e3458fb02bd>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
+{"@id":"??0?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAV01@@Z","symbol_ids":["??0?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAV01@@Z"]}
+{"@id":"??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z"]}
+{"@id":"?Verify@_GLOBALIZATION@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_GLOBALIZATION@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
+{"@id":"CombineKeyInfo","symbol_ids":["CombineKeyInfo"]}
+{"@id":"ConsoleAttachOrAllocate","symbol_ids":["ConsoleAttachOrAllocate"]}
+{"@id":"GlobalHandle","symbol_ids":["GlobalHandle"]}
+{"@id":"LookupAccountSidW","symbol_ids":["LookupAccountSidW"]}
+{"@id":"PerfDecrementULongCounterValue","symbol_ids":["PerfDecrementULongCounterValue"]}
+{"@id":"PrivilegeCheck","symbol_ids":["PrivilegeCheck"]}
+{"@id":"SetThreadPriorityBoost","symbol_ids":["SetThreadPriorityBoost"]}
+{"@id":"StrCSpnW","symbol_ids":["StrCSpnW"]}
+{"@id":"StrRChrIW","symbol_ids":["StrRChrIW"]}
+{"@id":"__imp_load_BaseRegFlushKey","symbol_ids":["__imp_load_BaseRegFlushKey"]}
+{"@id":"__imp_load_RemoteRegQueryMultipleValuesWrapper","symbol_ids":["__imp_load_RemoteRegQueryMultipleValuesWrapper"]}
+{"@id":"_tlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv","symbol_ids":["_tlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv","_tlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv","_tlgDefineProvider_annotation__Tlgg_hKernelBaseTraceLoggingProviderProv","_tlgDefineProvider_annotation__Tlgg_hKernelbaseFallbackProviderProv","_tlgDefineProvider_annotation__Tlgg_hStateManagerTraceProviderProv"]}

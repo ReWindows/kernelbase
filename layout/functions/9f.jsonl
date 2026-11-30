@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":237928,"/size":56,"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1093348,"/size":108,"@id":"?IsEmpty@Context_NoThrow@Cache@StateRepository@@QEAAJAEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1262576,"/size":32,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAddClaimsToAdtParamsAt@@YAJPEAU_CLAIM_SECURITY_ATTRIB_INFO_FROM_TOKEN@@PEAU_SE_ADT_PARAMETER_ARRAY@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1043472,"/size":448,"@id":"ConsoleCallServerWithBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1471424,"/size":80,"@id":"FmsGetGdiLogicalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819888,"/size":180,"@id":"GetFileAttributesExFromAppW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1358032,"/size":112,"@id":"GetIdForPackageDependencyContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1107840,"/size":16,"@id":"GetOverlappedResult_Win7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648784,"/size":672,"@id":"GetStringTableEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306864,"/size":432,"@id":"HeapWalk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1130224,"/size":64,"@id":"PerfpCompareCounterSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1085388,"/size":100,"@id":"QueryChpeConfiguration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1189568,"/size":96,"@id":"QueryIdleProcessorCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1018496,"/size":280,"@id":"SetHandleInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1482864,"/size":48,"@id":"VidCreateExoPartition"}

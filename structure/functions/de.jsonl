@@ -1,0 +1,16 @@
+{"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z","symbol_ids":["?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"]}
+{"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ","symbol_ids":["?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ","wil::details::LogStringPrintf"]}
+{"@id":"?OpenTestCaseKey@TipRegistryStorage@details@tip2@@AEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@I@Z","symbol_ids":["?OpenTestCaseKey@TipRegistryStorage@details@tip2@@AEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@I@Z"]}
+{"@id":"?_Erase_unchecked@?$_Tree@V?$_Tmap_traits@U_GUID@@UProcessTestData@details@tip2@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@@details_abi@4@$0A@@std@@@std@@AEAAPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@@std@@@std@@U_Iterator_base0@2@@2@@Z","symbol_ids":["?_Erase_unchecked@?$_Tree@V?$_Tmap_traits@U_GUID@@UProcessTestData@details@tip2@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@@details_abi@4@$0A@@std@@@std@@AEAAPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@@std@@@std@@U_Iterator_base0@2@@2@@Z"]}
+{"@id":"AppPolicyGetThreadInitializationType","symbol_ids":["AppPolicyGetThreadInitializationType"]}
+{"@id":"BasepGetLongPathAwareRegistryState","symbol_ids":["BasepGetLongPathAwareRegistryState"]}
+{"@id":"ConvertThreadToFiberEx","symbol_ids":["ConvertThreadToFiberEx"]}
+{"@id":"DisablePredefinedHandleTableForIndex","symbol_ids":["DisablePredefinedHandleTableForIndex"]}
+{"@id":"FindCurrencyLocaleHashNode","symbol_ids":["FindCurrencyLocaleHashNode"]}
+{"@id":"GetConsoleCommandHistoryLengthA","symbol_ids":["GetConsoleCommandHistoryLengthA"]}
+{"@id":"IsQuirkIsEnabledForPackage3WorkerPresent","symbol_ids":["IsQuirkIsEnabledForPackage3WorkerPresent","IsQuirkIsEnabledForPackage4WorkerPresent"]}
+{"@id":"PcwCreateQuery","symbol_ids":["PcwCreateQuery"]}
+{"@id":"RegEnumValueW","symbol_ids":["RegEnumValueW"]}
+{"@id":"UrlCombineA","symbol_ids":["UrlCombineA"]}
+{"@id":"__imp_load_BaseRegOpenKey","symbol_ids":["__imp_load_BaseRegOpenKey"]}
+{"@id":"api_ms_win_shcore_taskpool_l1_1_0_SHTaskPoolGetCurrentThreadLifetime","symbol_ids":["api_ms_win_shcore_taskpool_l1_1_0_SHTaskPoolGetCurrentThreadLifetime","api_ms_win_shcore_taskpool_l1_1_0_SHTaskPoolQueueTask","api_ms_win_shcore_thread_l1_1_0_SHCreateThreadRef","api_ms_win_shcore_thread_l1_1_0_SHGetThreadRef"]}

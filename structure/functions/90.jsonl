@@ -1,0 +1,24 @@
+{"@id":"<lambda_e8875fec378b88216aa81e8b13f5dfd4>::operator()","symbol_ids":["<lambda_e8875fec378b88216aa81e8b13f5dfd4>::operator()"]}
+{"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAN@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAN@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","tip2::details::TestInProductionTelemetry::ReportTestResult<2,70368744177677>"]}
+{"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z","symbol_ids":["?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z"]}
+{"@id":"?CheckBuiltInAccountUser@@YAJAEA_N@Z","symbol_ids":["?CheckBuiltInAccountUser@@YAJAEA_N@Z"]}
+{"@id":"?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"?GetSecureSystemAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetSecureSystemAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z"]}
+{"@id":"?IgnoreProtectedAppProcess@@YAHH@Z","symbol_ids":["?IgnoreProtectedAppProcess@@YAHH@Z"]}
+{"@id":"?LoadDependencyMiniRepository@Globals@ARI@@SAJPEAU_HEADER@DependencyMiniRepository@2@PEBGPEAVProcessPackageGraphEntry@2@@Z","symbol_ids":["?LoadDependencyMiniRepository@Globals@ARI@@SAJPEAU_HEADER@DependencyMiniRepository@2@PEBGPEAVProcessPackageGraphEntry@2@@Z"]}
+{"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z","symbol_ids":["?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"]}
+{"@id":"BaseFormatObjectAttributes","symbol_ids":["BaseFormatObjectAttributes"]}
+{"@id":"GetCurrentPackageApplicationResourcesContext","symbol_ids":["GetCurrentPackageApplicationResourcesContext"]}
+{"@id":"GetDiskFreeSpaceW","symbol_ids":["GetDiskFreeSpaceW"]}
+{"@id":"GetPackageFullNameFromToken","symbol_ids":["GetPackageFullNameFromToken"]}
+{"@id":"GetPackageSecurityProperty","symbol_ids":["GetPackageSecurityProperty"]}
+{"@id":"GetPersistedRegistryLocationW","symbol_ids":["GetPersistedRegistryLocationW"]}
+{"@id":"GetUserDefaultGeoName","symbol_ids":["GetUserDefaultGeoName"]}
+{"@id":"InitOnceBeginInitialize","symbol_ids":["InitOnceBeginInitialize"]}
+{"@id":"LocalSize$fin$1","symbol_ids":["LocalSize$fin$1"]}
+{"@id":"LsaIExtractTargetInfo","symbol_ids":["LsaIExtractTargetInfo"]}
+{"@id":"PropVariantChangeType","symbol_ids":["PropVariantChangeType"]}
+{"@id":"SetThreadPreferredUILanguages","symbol_ids":["SetThreadPreferredUILanguages"]}
+{"@id":"VerifyPackageFullNameA","symbol_ids":["VerifyPackageFullNameA"]}
+{"@id":"VerpQueryValue16","symbol_ids":["VerpQueryValue16"]}
+{"@id":"`anonymous namespace'::Remover::Report","symbol_ids":["`anonymous namespace'::Remover::Report"]}

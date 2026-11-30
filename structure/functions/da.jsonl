@@ -1,0 +1,16 @@
+{"@id":"?BuildDosPath@@YAJPEAU_UrlParts@@PEAVShStrW@@K@Z","symbol_ids":["?BuildDosPath@@YAJPEAU_UrlParts@@PEAVShStrW@@K@Z"]}
+{"@id":"?ContextToObject@User_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","symbol_ids":["?ContextToObject@User_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_REFSDV@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_REFSDV@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?GetHeap@ReservedForLocalUse@@YAPEAXXZ","symbol_ids":["?GetHeap@ReservedForLocalUse@@YAPEAXXZ"]}
+{"@id":"?ReadProps@TipRegistryStorage@details@tip2@@QEAA_NIU_GUID@@AEAUStoredProps@23@@Z","symbol_ids":["?ReadProps@TipRegistryStorage@details@tip2@@QEAA_NIU_GUID@@AEAUStoredProps@23@@Z"]}
+{"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z"]}
+{"@id":"?reserve@?$vector_nothrow@UAggregateReport@details@tip2@@@tip2@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@UAggregateReport@details@tip2@@@tip2@@QEAA_N_K@Z"]}
+{"@id":"?write_name@json_writer@details@tson@@QEAAXXZ","symbol_ids":["?write_name@json_writer@details@tson@@QEAAXXZ"]}
+{"@id":"EnumDateTime","symbol_ids":["EnumDateTime"]}
+{"@id":"EnumResourceTypesExW","symbol_ids":["EnumResourceTypesExW"]}
+{"@id":"FDSA_InsertItem","symbol_ids":["FDSA_InsertItem","GetGlyphIndicesA","GetGlyphIndicesW","SHDeleteValueW","SHGlobalCounterDecrement","SHGlobalCounterIncrement","SHUnicodeToAnsi","WSCInstallNameSpaceEx"]}
+{"@id":"GetFileVersionInfoA","symbol_ids":["GetFileVersionInfoA"]}
+{"@id":"RegisterWaitForSingleObjectEx","symbol_ids":["RegisterWaitForSingleObjectEx"]}
+{"@id":"SetCommBreak","symbol_ids":["SetCommBreak"]}
+{"@id":"_DllMainCRTStartupForGS2","symbol_ids":["_DllMainCRTStartupForGS2"]}
+{"@id":"api_ms_win_core_psm_tc_l1_1_0_PsmApplyTaskCompletion","symbol_ids":["api_ms_win_core_psm_tc_l1_1_0_PsmApplyTaskCompletion","api_ms_win_core_psm_tc_l1_1_0_PsmRegisterDynamicProcess","api_ms_win_core_psm_tc_l1_1_1_PsmApplyTaskCompletion","api_ms_win_core_psm_tc_l1_1_1_PsmGetSessionInfo","api_ms_win_core_psm_tc_l1_1_1_PsmRegisterDynamicProcess","api_ms_win_security_accesshlpr_l1_1_0_BuildSecurityDescriptorForSharingAccess","api_ms_win_security_accesshlpr_l1_1_0_BuildSecurityDescriptorForSharingAccessEx","api_ms_win_security_accesshlpr_l1_1_0_QueryTransientObjectSecurityDescriptor","api_ms_win_security_capability_l1_1_0_CapabilityCheck","api_ms_win_security_capability_l1_1_1_CapabilityCheck","api_ms_win_security_capability_l1_1_1_CapabilityCheckForSingleSessionSku","ext_ms_win_core_winsrv_l1_1_0_UserServerDllInitializationExt","ext_ms_win_core_winsrv_min_l1_1_0_UserServerDllInitializationMin"]}

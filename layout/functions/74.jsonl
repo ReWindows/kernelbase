@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":375072,"/size":124,"@id":"??$GetFinalPathNameByHandleW@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@$0BAA@@wil@@YAJPEAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@W4VolumePrefix@0@W4PathOptions@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264624,"/size":352,"@id":"?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632868,"/size":876,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1125040,"/size":176,"@id":"AddTimeZoneRule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1476016,"/size":11,"@id":"DirBind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1471072,"/size":33,"@id":"FindNextStorageTypeExAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547200,"/size":2832,"@id":"GetCalendarInfoWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557528,"/size":48,"@id":"GetLocaleNullStringFromArrayInPoolTestArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1366112,"/size":336,"@id":"GetPackagePathOnVolume"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745280,"/size":336,"@id":"GetProcAddressForCaller"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1191088,"/size":16,"@id":"GetTempPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":966656,"/size":300,"@id":"GetThreadDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692936,"/size":224,"@id":"McTemplateU0qjzqq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787792,"/size":48,"@id":"SetSecurityDescriptorOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1484560,"/size":32,"@id":"sqlite3_db_config"}

@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":969276,"/size":112,"@id":"??$_Erase_tree@U?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@@std@@@std@@QEAAXAEAU?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@PEAX@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1377632,"/size":44,"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712104,"/size":40,"@id":"?DeleteValue@RegistryKey@Common@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1472192,"/size":12,"@id":"?HGTNI_GetIslandCount@@YAKPEAUHG_THERMAL_NOTIFICATION_HANDLE__@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740864,"/size":436,"@id":"?MergeCachedResults@details@tip2@@YAXAEAV?$vector@UAggregateReport@details@tip2@@U?$allocator@UAggregateReport@details@tip2@@@details_abi@3@@std@@AEBV?$map@UAggregateReportId@details@tip2@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip2@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip2@@UAggregateReportData@23@@std@@@details_abi@3@@4@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372900,"/size":204,"@id":"?StringIsGUIDWorker@@YA_NPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460540,"/size":928,"@id":"BaseRegDeleteKeyExInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1481632,"/size":16,"@id":"CoInternetGetSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1484096,"/size":32,"@id":"ConvertStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1135840,"/size":96,"@id":"InitializeContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1148080,"/size":384,"@id":"LocalOpenCurrentUserLocalSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1177424,"/size":176,"@id":"LocalSystemTimeToLocalFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1109696,"/size":304,"@id":"SetEnvironmentVariableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490172,"/size":51,"@id":"WerpHeapLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1255824,"/size":18,"@id":"__imp_load_BaseFlushAppcompatCacheWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1500791,"/size":34,"@id":"_onexit$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1472384,"/size":32,"@id":"ubrk_getBinaryRules"}

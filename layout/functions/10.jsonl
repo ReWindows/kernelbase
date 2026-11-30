@@ -1,0 +1,25 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":479972,"/size":40,"@id":"??1TipRegistryStorage@details@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602504,"/size":191,"@id":"?AllocateAndCopyPackageId@ProcessPackageGraphEntry@ARI@@QEBAJPEAIPEAPEAUPACKAGE_ID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628096,"/size":48,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":948048,"/size":80,"@id":"?DetectSymbols@URL@@AEAAHGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":951684,"/size":100,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761536,"/size":256,"@id":"?GetStateRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1190288,"/size":7,"@id":"?MFPlatformLittleEndian@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619268,"/size":300,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1398880,"/size":848,"@id":"?ValidationThreadPoolCallback@AppIntegrityExtensions@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1126896,"/size":112,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151304,"/size":300,"@id":"?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip2@@@details@tip2@@@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip2@@@details@tip2@@@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip2@@@details@tip2@@@std@@PEAX@std@@@2@QEAU32@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151028,"/size":84,"@id":"?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip2@@@details@tip2@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip2@@@details@tip2@@@std@@PEAX@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306128,"/size":64,"@id":"BaseSetLastNTError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1189424,"/size":144,"@id":"BasepMoveFileCopyProgress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1471904,"/size":21,"@id":"GdipCreateBitmapFromScan0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1028064,"/size":64,"@id":"GetSidSubAuthorityCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781504,"/size":144,"@id":"GetTokenInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1334816,"/size":48,"@id":"GetWsChanges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1476960,"/size":21,"@id":"PSFormatDateTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30848,"/size":128,"@id":"PathRenameExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782464,"/size":128,"@id":"TryCreatePackageDependency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1146688,"/size":64,"@id":"UnregisterGPNotificationInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1362560,"/size":64,"@id":"VerifyPackageRelativeApplicationIdA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1266522,"/size":18,"@id":"__imp_load_BasepCheckWebBladeHashes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1387264,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_402004fb6f065d77793f267e525c4846> >::NotifyFailure"}

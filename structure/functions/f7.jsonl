@@ -1,0 +1,16 @@
+{"@id":"??$FailTests@VProcessTestManager@details@tip2@@@details@tip2@@YAXAEAVProcessTestManager@01@W4TestKnownFailureReason@@AEBV?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@@Z","symbol_ids":["??$FailTests@VProcessTestManager@details@tip2@@@details@tip2@@YAXAEAVProcessTestManager@01@W4TestKnownFailureReason@@AEBV?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@@Z","tip2::details::FailTests<tip2::details::ProcessTestManager>"]}
+{"@id":"?CreateMappingsRegistryKey@AppContainerRegistration@@CAJPEBU_GUID@@AEAVRegistryKey@Common@@PEBGPEAXPEAV34@PEAG@Z","symbol_ids":["?CreateMappingsRegistryKey@AppContainerRegistration@@CAJPEBU_GUID@@AEAVRegistryKey@Common@@PEBGPEAXPEAV34@PEAG@Z"]}
+{"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
+{"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"]}
+{"@id":"BasepConvertMitigationPolicyFlags","symbol_ids":["BasepConvertMitigationPolicyFlags"]}
+{"@id":"CheckAllowDecryptedRemoteDestinationPolicy","symbol_ids":["CheckAllowDecryptedRemoteDestinationPolicy"]}
+{"@id":"GetCurrentPackageInfo2","symbol_ids":["GetCurrentPackageInfo2"]}
+{"@id":"GetExeName","symbol_ids":["GetExeName"]}
+{"@id":"OpenPackageInfoByFullNameForUser","symbol_ids":["OpenPackageInfoByFullNameForUser"]}
+{"@id":"PerfDecrementULongLongCounterValue","symbol_ids":["PerfDecrementULongLongCounterValue"]}
+{"@id":"QueryStateContainerItemInfo","symbol_ids":["QueryStateContainerItemInfo"]}
+{"@id":"RegEnumValueA","symbol_ids":["RegEnumValueA"]}
+{"@id":"RtlStringCbPrintfW","symbol_ids":["RtlStringCbPrintfW"]}
+{"@id":"SizeofResource$filt$0","symbol_ids":["SizeofResource$filt$0"]}
+{"@id":"VarNeg","symbol_ids":["VarNeg"]}
+{"@id":"WebQueryHttpResponseStatusCode","symbol_ids":["WebQueryHttpResponseStatusCode"]}

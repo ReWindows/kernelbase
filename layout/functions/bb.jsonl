@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1409968,"/size":132,"@id":"??$ReportFailure_HrMsg@$02@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1102896,"/size":48,"@id":"??_E?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip2@@U?$allocator@VStoredTipReportingInfo@details@tip2@@@details_abi@3@@std@@EEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1468848,"/size":32,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624584,"/size":168,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1190836,"/size":60,"@id":"?Release@StateLock@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":970988,"/size":308,"@id":"?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@PEAX@std@@@2@QEAU32@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1227036,"/size":72,"@id":"?clear@?$vector_nothrow@UAggregateReport@details@tip2@@@tip2@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1088992,"/size":64,"@id":"CancelIoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1502134,"/size":185,"@id":"CopyNameGraftNow$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1208736,"/size":352,"@id":"GetEnvironmentStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1482832,"/size":32,"@id":"GetGroupPolicyColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43216,"/size":1488,"@id":"GetLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1281568,"/size":176,"@id":"MoveFileFromAppW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557680,"/size":444,"@id":"NlsDispatchAnsiEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1137856,"/size":232,"@id":"PopIoRingCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":966276,"/size":380,"@id":"QueryAppMemoryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1171392,"/size":112,"@id":"QuirkIsEnabledForPackage2"}

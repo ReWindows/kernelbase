@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":216192,"/size":319,"@id":"<lambda_b6af1e767201d83a35dc3b2a99fc4c0d>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1018776,"/size":120,"@id":"??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759304,"/size":264,"@id":"?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1209276,"/size":248,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249076,"/size":124,"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1193808,"/size":80,"@id":"AppContainerUnregisterSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611600,"/size":160,"@id":"AppPolicyGetWindowingModel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1483488,"/size":9,"@id":"ConstructPartialMsgIfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1362624,"/size":288,"@id":"GetAppModelVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1449680,"/size":224,"@id":"GetThreadSelectedCpuSetMasks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1472352,"/size":7,"@id":"IsWDAGEnabledForApps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364016,"/size":624,"@id":"PathRelativePathToW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1400864,"/size":80,"@id":"PcwIsNotifierAlive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1146256,"/size":64,"@id":"StrCpyNXW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1261569,"/size":18,"@id":"__imp_load_BrokeredReplaceFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1150288,"/size":16,"@id":"wil_details_EnsureSubscribedToFeatureConfigurationChanges"}

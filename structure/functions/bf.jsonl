@@ -1,0 +1,21 @@
+{"@id":"?DebugBreak@details@wil@@YAXXZ","symbol_ids":["?DebugBreak@details@wil@@YAXXZ","DebugBreak"]}
+{"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ","symbol_ids":["?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"]}
+{"@id":"?Get@ApplicationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Application_NoThrow@234@AEAV6234@AEA_N@Z","symbol_ids":["?Get@ApplicationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Application_NoThrow@234@AEAV6234@AEA_N@Z"]}
+{"@id":"?get_reports@TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ","symbol_ids":["?get_reports@TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ","tip2::details::TipRegistryAggregateResultsStorage::get_reports"]}
+{"@id":"BaseRegSetValueInternal","symbol_ids":["BaseRegSetValueInternal"]}
+{"@id":"BigStrcat","symbol_ids":["BigStrcat","DsrWriteAutoJoinSvcAdminEvent","DsrWriteAutoJoinSvcDebugEvent"]}
+{"@id":"DisconnectNamedPipe","symbol_ids":["DisconnectNamedPipe"]}
+{"@id":"GetSystemTimes","symbol_ids":["GetSystemTimes"]}
+{"@id":"MoveFileWithProgressTransactedW$fin$0","symbol_ids":["MoveFileWithProgressTransactedW$fin$0"]}
+{"@id":"ReadConsoleInputExA","symbol_ids":["ReadConsoleInputExA"]}
+{"@id":"ReadFile","symbol_ids":["ReadFile"]}
+{"@id":"SetConsoleInputExeNameW","symbol_ids":["SetConsoleInputExeNameW"]}
+{"@id":"SetPrivateObjectSecurityEx","symbol_ids":["SetPrivateObjectSecurityEx"]}
+{"@id":"WTSCreateListenerA","symbol_ids":["WTSCreateListenerA","WTSCreateListenerW","WTSEnableChildSessions","WTSEnumerateListenersA","WTSEnumerateListenersW","WTSEnumerateProcessesExA","WTSEnumerateProcessesExW","WTSFreeMemoryExA","WTSFreeMemoryExW","WTSGetChildSessionId","WTSGetListenerSecurityA","WTSGetListenerSecurityW","WTSIsChildSessionsEnabled","WTSLogoffSession","WTSOpenServerA","WTSOpenServerExA","WTSOpenServerExW","WTSOpenServerW","WTSQueryListenerConfigA","WTSQueryListenerConfigW","WTSQuerySessionInformationA","WTSQuerySessionInformationW","WTSQueryUserToken","WTSRegisterSessionNotification","WTSSendMessageA","WTSSendMessageW","WTSSetListenerSecurityA","WTSSetListenerSecurityW","WTSStopRemoteControlSession","WTSUnRegisterSessionNotification"]}
+{"@id":"WerpRegisterDumpCollection","symbol_ids":["WerpRegisterDumpCollection"]}
+{"@id":"WerpRegisterMetadata","symbol_ids":["WerpRegisterMetadata"]}
+{"@id":"_CreateHandle","symbol_ids":["_CreateHandle"]}
+{"@id":"_FindDumpCollectionByPid","symbol_ids":["_FindDumpCollectionByPid"]}
+{"@id":"__imp_load_RemoteRegEnumKeyWrapper","symbol_ids":["__imp_load_RemoteRegEnumKeyWrapper"]}
+{"@id":"ldap_search_stW","symbol_ids":["ldap_search_stW"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0d76dd3a7dc8cd1a40cad8fffeb50f13> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_0d76dd3a7dc8cd1a40cad8fffeb50f13> >::NotifyFailure"]}

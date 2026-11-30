@@ -1,0 +1,17 @@
+{"@id":"??1TestReportingCache@details@tip2@@QEAA@XZ","symbol_ids":["??1TestReportingCache@details@tip2@@QEAA@XZ"]}
+{"@id":"?IsDosDrive@@YAHPEBG@Z","symbol_ids":["?IsDosDrive@@YAHPEBG@Z"]}
+{"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z","symbol_ids":["?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z","AppIntegrityExtensions::PerformPathConsistencyChecks"]}
+{"@id":"?StartsWith@String@Common@@SAHPEBG_K01@Z","symbol_ids":["?StartsWith@String@Common@@SAHPEBG_K01@Z"]}
+{"@id":"?WerpHeapCreate@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z","symbol_ids":["?WerpHeapCreate@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z"]}
+{"@id":"BasepGetVolumeGUIDFromNTName","symbol_ids":["BasepGetVolumeGUIDFromNTName"]}
+{"@id":"BasepMoveFileDelayed","symbol_ids":["BasepMoveFileDelayed"]}
+{"@id":"CallbackMayRunLong","symbol_ids":["CallbackMayRunLong"]}
+{"@id":"CreateDUIWrapperFromResource","symbol_ids":["CreateDUIWrapperFromResource"]}
+{"@id":"CreateStateLock","symbol_ids":["CreateStateLock"]}
+{"@id":"GetFileSize","symbol_ids":["GetFileSize"]}
+{"@id":"HeapSetInformation","symbol_ids":["HeapSetInformation"]}
+{"@id":"OpenPredefinedKeyForSpecialAccess","symbol_ids":["OpenPredefinedKeyForSpecialAccess"]}
+{"@id":"SetConsoleCtrlHandler","symbol_ids":["SetConsoleCtrlHandler"]}
+{"@id":"StrTrimW","symbol_ids":["StrTrimW"]}
+{"@id":"WerpCurrentPeb","symbol_ids":["WerpCurrentPeb"]}
+{"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr","symbol_ids":["`anonymous namespace'::LCIESerializable_UnpackWStr"]}
