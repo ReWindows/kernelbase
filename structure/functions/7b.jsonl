@@ -12,6 +12,7 @@
 {"@id":"AddAccessAllowedAceEx","symbol_ids":["AddAccessAllowedAceEx"]}
 {"@id":"BasepGetNtdllRtlUserFiberStartAddress","symbol_ids":["BasepGetNtdllRtlUserFiberStartAddress"]}
 {"@id":"DelayLoadFailureHookLookup","symbol_ids":["DelayLoadFailureHookLookup"]}
+{"@id":"Feature_1952911675__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_1952911675__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"FreeGPOListInternalW","symbol_ids":["FreeGPOListInternalW"]}
 {"@id":"GetStateFolder","symbol_ids":["GetStateFolder"]}
 {"@id":"IsSyncForegroundPolicyRefresh","symbol_ids":["IsSyncForegroundPolicyRefresh"]}
