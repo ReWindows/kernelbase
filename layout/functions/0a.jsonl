@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1049664,"/size":6,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332684,"/size":171,"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332732,"/size":171,"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27600,"/size":114,"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":965560,"/size":88,"@id":"?WerpPathTail@@YAPEBGPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306528,"/size":80,"@id":"BasepQueryDeviceCharacteristics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306576,"/size":80,"@id":"BasepQueryDeviceCharacteristics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":974096,"/size":16,"@id":"ExpungeConsoleCommandHistoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":976032,"/size":32,"@id":"GetConsoleOriginalTitleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117072,"/size":64,"@id":"GetKernelObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168544,"/size":56,"@id":"PathIsURLW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117120,"/size":64,"@id":"GetKernelObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168592,"/size":56,"@id":"PathIsURLW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":856304,"/size":160,"@id":"RegDeleteKeyExInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1006672,"/size":144,"@id":"SaveThreadHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":890564,"/size":83,"@id":"SetEventDescriptor"}

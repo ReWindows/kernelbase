@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":936740,"/size":10756,"@id":"?CheckIfRepairNeeded@ZuneMusicRepairer@@CAJPEBGPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1050096,"/size":32,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501632,"/size":64,"@id":"CancelIoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501680,"/size":64,"@id":"CancelIoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":752243,"/size":185,"@id":"CopyNameGraftNow$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447248,"/size":256,"@id":"GetEnvironmentStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447296,"/size":256,"@id":"GetEnvironmentStrings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1059072,"/size":32,"@id":"GetGroupPolicyColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395216,"/size":196,"@id":"GetLocalTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230712,"/size":248,"@id":"GetSystemInfoInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395264,"/size":196,"@id":"GetLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230760,"/size":248,"@id":"GetSystemInfoInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795600,"/size":396,"@id":"NlsDispatchAnsiEnumProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":996968,"/size":344,"@id":"OpenWow64CrossProcessWorkConnection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479148,"/size":404,"@id":"QueryAppMemoryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479196,"/size":404,"@id":"QueryAppMemoryInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":762704,"/size":112,"@id":"QuirkIsEnabledForPackage2"}
