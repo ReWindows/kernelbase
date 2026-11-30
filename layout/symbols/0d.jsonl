@@ -200,7 +200,7 @@
 {"/rva":1388848,"/size":0,"/vaddr":6443839792,"@id":"c_PmapEntries_ext_ms_win_security_efswrt_l1_1_1"}
 {"/rva":1211952,"/size":0,"/vaddr":6443662896,"@id":"c_Pmap_ext_ms_win_appcompat_apphelp_l1_1_0"}
 {"/rva":1215184,"/size":0,"/vaddr":6443666128,"@id":"c_Pmap_ext_ms_win_appmodel_deployment_l1_1_1"}
-{"/rva":1239024,"/size":0,"/vaddr":6443689968,"@id":"c_Pmap_ext_ms_win_core_resourcemanager_l1_1_0"}
+{"/rva":1238800,"/size":0,"/vaddr":6443689744,"@id":"c_Pmap_ext_ms_win_core_resourcemanager_l1_1_0"}
 {"/rva":1247056,"/size":0,"/vaddr":6443698000,"@id":"c_Pmap_ext_ms_win_devmgmt_policy_l1_1_3"}
 {"/rva":1251712,"/size":0,"/vaddr":6443702656,"@id":"c_Pmap_ext_ms_win_eventing_pdh_l1_1_0"}
 {"/rva":1323456,"/size":0,"/vaddr":6443774400,"@id":"c_Pmap_ext_ms_win_mininput_systeminputhost_l1_1_0"}

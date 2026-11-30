@@ -4,7 +4,7 @@
 {"/rva":1892736,"/size":0,"/vaddr":6444343680,"@id":"??_C@_08IDEPIGBM@SetPropA@"}
 {"/rva":1957744,"/size":0,"/vaddr":6444408688,"@id":"??_C@_08KCKGDELB@ieui?4dll@"}
 {"/rva":2118472,"/size":0,"/vaddr":6444569416,"@id":"??_C@_09MOBNKCKA@LsarClose@"}
-{"/rva":1796776,"/size":0,"/vaddr":6444247720,"@id":"??_C@_09OCHJBPDJ@SHStrDupA@"}
+{"/rva":1796824,"/size":0,"/vaddr":6444247768,"@id":"??_C@_09OCHJBPDJ@SHStrDupA@"}
 {"/rva":2198584,"/size":0,"/vaddr":6444649528,"@id":"??_C@_0BA@JKMFPKGJ@TraceVprintfExW@"}
 {"/rva":1893208,"/size":0,"/vaddr":6444344152,"@id":"??_C@_0BA@OHCPFIIN@SQLGetFunctions@"}
 {"/rva":2294480,"/size":0,"/vaddr":6444745424,"@id":"??_C@_0BA@OIBJCBEE@sqlite3_open_v2@"}

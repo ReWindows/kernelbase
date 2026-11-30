@@ -26,7 +26,7 @@
 {"/rva":2251336,"/size":0,"/vaddr":6444702280,"@id":"??_C@_0BH@CKLOJF@ChangeDisplaySettingsW@"}
 {"/rva":2017104,"/size":0,"/vaddr":6444468048,"@id":"??_C@_0BH@ECPFLIPL@Bcp47GetDirectionality@"}
 {"/rva":2228432,"/size":0,"/vaddr":6444679376,"@id":"??_C@_0BH@KGLIKKOM@NetServerStatisticsGet@"}
-{"/rva":1848824,"/size":0,"/vaddr":6444299768,"@id":"??_C@_0BH@NCLJPFMC@RmReleaseResourceSetEx@"}
+{"/rva":1848792,"/size":0,"/vaddr":6444299736,"@id":"??_C@_0BH@NCLJPFMC@RmReleaseResourceSetEx@"}
 {"/rva":1829424,"/size":0,"/vaddr":6444280368,"@id":"??_C@_0BH@PPAEDH@CloseAppExecutionAlias@"}
 {"/rva":2124896,"/size":0,"/vaddr":6444575840,"@id":"??_C@_0BI@BHNPFKPM@MFCreateASFStreamConfig@"}
 {"/rva":2302272,"/size":0,"/vaddr":6444753216,"@id":"??_C@_0BI@DFAEGJP@WinStationCheckLoopBack@"}

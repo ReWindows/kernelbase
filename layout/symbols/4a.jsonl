@@ -71,7 +71,7 @@
 {"/rva":2287776,"/size":0,"/vaddr":6444738720,"@id":"??_C@_0M@LNCMILGJ@waveInClose@"}
 {"/rva":1907400,"/size":0,"/vaddr":6444358344,"@id":"??_C@_0M@MPBEBKLA@DSA_GetItem@"}
 {"/rva":1774296,"/size":0,"/vaddr":6444225240,"@id":"??_C@_0N@BCEIKNPF@GetAtomNameW@"}
-{"/rva":1796760,"/size":0,"/vaddr":6444247704,"@id":"??_C@_0N@BPMHDCAG@SHRegGetIntW@"}
+{"/rva":1796808,"/size":0,"/vaddr":6444247752,"@id":"??_C@_0N@BPMHDCAG@SHRegGetIntW@"}
 {"/rva":2112376,"/size":0,"/vaddr":6444563320,"@id":"??_C@_0N@DFILCDHK@GetBestRoute@"}
 {"/rva":1777640,"/size":0,"/vaddr":6444228584,"@id":"??_C@_0N@GCPAFFPM@CoGetPSClsid@"}
 {"/rva":1784632,"/size":0,"/vaddr":6444235576,"@id":"??_C@_0N@KIGOLBLC@Module32Next@"}

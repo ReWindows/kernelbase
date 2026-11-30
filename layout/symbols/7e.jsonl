@@ -35,7 +35,7 @@
 {"/rva":2044056,"/size":0,"/vaddr":6444495000,"@id":"??_C@_0BG@KPEDFPKK@ShaderCache_FindValue@"}
 {"/rva":1864376,"/size":0,"/vaddr":6444315320,"@id":"??_C@_0BG@NHMFMJJG@NtGdiDdGetMoCompGuids@"}
 {"/rva":2246008,"/size":0,"/vaddr":6444696952,"@id":"??_C@_0BH@BHMECBNF@RegisterWindowMessageW@"}
-{"/rva":1848776,"/size":0,"/vaddr":6444299720,"@id":"??_C@_0BH@CENCNBDK@RmAcquireResourceSetEx@"}
+{"/rva":1848744,"/size":0,"/vaddr":6444299688,"@id":"??_C@_0BH@CENCNBDK@RmAcquireResourceSetEx@"}
 {"/rva":2060376,"/size":0,"/vaddr":6444511320,"@id":"??_C@_0BH@HIJNIHOI@SetGadgetMessageFilter@"}
 {"/rva":2226624,"/size":0,"/vaddr":6444677568,"@id":"??_C@_0BH@MBGDOPJF@SLGetActiveLicenseInfo@"}
 {"/rva":2226776,"/size":0,"/vaddr":6444677720,"@id":"??_C@_0BI@BJBCJDNJ@SqmWriteSharedMachineId@"}

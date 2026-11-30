@@ -198,7 +198,7 @@
 {"/rva":1211472,"/size":0,"/vaddr":6443662416,"@id":"c_PmapEntries_ext_ms_win_advapi32_safer_l1_1_0"}
 {"/rva":1568992,"/size":0,"/vaddr":6444019936,"@id":"c_PmapEntries_mi"}
 {"/rva":1472184,"/size":0,"/vaddr":6443923128,"@id":"c_Pmap_capauthz"}
-{"/rva":1253968,"/size":0,"/vaddr":6443704912,"@id":"c_Pmap_ext_ms_win_firewallapi_webproxy_l1_1_0"}
+{"/rva":1254176,"/size":0,"/vaddr":6443705120,"@id":"c_Pmap_ext_ms_win_firewallapi_webproxy_l1_1_0"}
 {"/rva":1388752,"/size":0,"/vaddr":6443839696,"@id":"c_Pmap_ext_ms_win_security_efs_l1_1_1"}
 {"/rva":1467464,"/size":0,"/vaddr":6443918408,"@id":"c_Pmap_ondemandbrokerclient"}
 {"/rva":1465416,"/size":0,"/vaddr":6443916360,"@id":"c_Pmap_utildll"}
