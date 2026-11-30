@@ -2,8 +2,9 @@
 {"@id":"??0?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@PEBD_N@Z","symbol_ids":["??0?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@PEBD_N@Z"]}
 {"@id":"??1?$unique_storage@U?$resource_policy@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAU1@@Z$1?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAU1@@Z$1?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"]}
 {"@id":"?CommonHeapReAllocDefault@@YAJPEAX_K1PEAPEAX@Z","symbol_ids":["?CommonHeapReAllocDefault@@YAJPEAX_K1PEAPEAX@Z"]}
-{"@id":"?EnsureRootKey@TipRegistryStorage@details@tip2@@AEAA_NXZ","symbol_ids":["?EnsureRootKey@TipRegistryStorage@details@tip2@@AEAA_NXZ"]}
+{"@id":"?EnsureRootKey@TipRegistryStorage@details@tip2@@AEAA_NXZ","symbol_ids":["?EnsureRootKey@TipRegistryStorage@details@tip2@@AEAA_NXZ","tip2::details::TipRegistryStorage::EnsureRootKey"]}
 {"@id":"?GetStateVersion@StateSpace@@QEAAJPEAIPEAH@Z","symbol_ids":["?GetStateVersion@StateSpace@@QEAAJPEAIPEAH@Z"]}
+{"@id":"?UpdateEnrichedTestCaseIds@TestReportingCache@details@tip2@@QEAA_NXZ","symbol_ids":["?UpdateEnrichedTestCaseIds@TestReportingCache@details@tip2@@QEAA_NXZ"]}
 {"@id":"?UrlApplyDefaultScheme@@YAJPEBGPEAVShStrW@@@Z","symbol_ids":["?UrlApplyDefaultScheme@@YAJPEBGPEAVShStrW@@@Z"]}
 {"@id":"?ValidateSettingNameInAtom@SettingValidator@@SAJPEBG@Z","symbol_ids":["?ValidateSettingNameInAtom@SettingValidator@@SAJPEBG@Z"]}
 {"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDID@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDID@Z"]}

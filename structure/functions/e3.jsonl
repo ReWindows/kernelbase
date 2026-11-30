@@ -2,6 +2,7 @@
 {"@id":"??$ReportTestResult@$02$0EAAAAAAAAAAA@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0EAAAAAAAAAAA@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?EncodeHex@UInt32@Common@@CAKKQEAE@Z","symbol_ids":["?EncodeHex@UInt32@Common@@CAKKQEAE@Z"]}
 {"@id":"?GetAppUserModelId@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z","symbol_ids":["?GetAppUserModelId@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z"]}
+{"@id":"?ReportTraceLoggingMessage@TraceLoggingProvider@wil@@IEAAXPEBDPEAD@Z","symbol_ids":["?ReportTraceLoggingMessage@TraceLoggingProvider@wil@@IEAAXPEBDPEAD@Z"]}
 {"@id":"AddAccessDeniedObjectAce","symbol_ids":["AddAccessDeniedObjectAce"]}
 {"@id":"CoInternetCanonicalizeIUri","symbol_ids":["CoInternetCanonicalizeIUri","CoInternetCanonicalizeIUriEdge"]}
 {"@id":"ConvertPnpxToMultiSzDeviceDisplayCatagory","symbol_ids":["ConvertPnpxToMultiSzDeviceDisplayCatagory","IsoSessionEnumAgentUsers","IsoSessionResolveEnterpriseAgentUsers","StringArrayToMultiSz","WSDUriDecode","WSDUriEncode"]}

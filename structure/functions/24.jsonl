@@ -1,3 +1,4 @@
+{"@id":"??$?0_J@?$_Optimistic_temporary_buffer@UEnrichedAggregateReport@details@tip2@@@std@@QEAA@_J@Z","symbol_ids":["??$?0_J@?$_Optimistic_temporary_buffer@UEnrichedAggregateReport@details@tip2@@@std@@QEAA@_J@Z"]}
 {"@id":"??$FormatArchitecture@DPEBD@ReservedForLocalUse@@YA_NIIPEAIPEAD@Z","symbol_ids":["??$FormatArchitecture@DPEBD@ReservedForLocalUse@@YA_NIIPEAIPEAD@Z"]}
 {"@id":"??$IsPublisherValid@GPEBG@ReservedForLocalUse@@YA_NPEBGAEAI@Z","symbol_ids":["??$IsPublisherValid@GPEBG@ReservedForLocalUse@@YA_NPEBGAEAI@Z"]}
 {"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
@@ -7,6 +8,7 @@
 {"@id":"?GetIsEffectiveSupportedUsersMultiple@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N@Z","symbol_ids":["?GetIsEffectiveSupportedUsersMultiple@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N@Z"]}
 {"@id":"?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z","symbol_ids":["?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z"]}
 {"@id":"?StartArray@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ","symbol_ids":["?StartArray@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ"]}
+{"@id":"?__clone@?$__func@V<lambda_e85781d3b5209b9b69a1e97c831cfcaa>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z","symbol_ids":["?__clone@?$__func@V<lambda_e85781d3b5209b9b69a1e97c831cfcaa>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z","?__move@?$__func@V<lambda_e85781d3b5209b9b69a1e97c831cfcaa>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z"]}
 {"@id":"?unsubscribe@failure_subscription_manager@details@wil@@QEAAXKPEAUHWILFAILUREWATCH__@@K@Z","symbol_ids":["?unsubscribe@failure_subscription_manager@details@wil@@QEAAXKPEAUHWILFAILUREWATCH__@@K@Z"]}
 {"@id":"ConvertAuxiliaryCounterToPerformanceCounter","symbol_ids":["ConvertAuxiliaryCounterToPerformanceCounter"]}
 {"@id":"DnsNameCompareEx_A","symbol_ids":["DnsNameCompareEx_A","DnsNameCompareEx_UTF8","DnsNameCompareEx_W"]}
