@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":837716,"/size":128,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837700,"/size":128,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361952,"/size":176,"@id":"BaseRegTranslateToMachineClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413468,"/size":1104,"@id":"BasepConvertWin32AttributeList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678148,"/size":100,"@id":"BasepRemoteIsSMBv1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678132,"/size":100,"@id":"BasepRemoteIsSMBv1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397552,"/size":144,"@id":"CreateTimerQueueTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402192,"/size":128,"@id":"DisablePredefinedHandleTableInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848960,"/size":112,"@id":"GetCurrentTargetPlatformContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848944,"/size":112,"@id":"GetCurrentTargetPlatformContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99928,"/size":248,"@id":"GetGeoInfoWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379648,"/size":720,"@id":"GetProcessMitigationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757108,"/size":84,"@id":"NlsDestroyProcessCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836928,"/size":124,"@id":"ProductIdFromPackageFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":902864,"/size":96,"@id":"StmAllocateFlat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757092,"/size":84,"@id":"NlsDestroyProcessCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836912,"/size":124,"@id":"ProductIdFromPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":902848,"/size":96,"@id":"StmAllocateFlat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59712,"/size":44,"@id":"StrChrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507134,"/size":134,"@id":"__imp_load_GetGPOListInternalAWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502708,"/size":68,"@id":"__security_init_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863232,"/size":75,"@id":"`anonymous namespace'::Remover::DeleteFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863216,"/size":75,"@id":"`anonymous namespace'::Remover::DeleteFileW"}
