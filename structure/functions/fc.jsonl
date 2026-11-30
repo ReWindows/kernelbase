@@ -64,6 +64,7 @@
 {"@id":"VirtualAlloc2FromApp","symbol_ids":["VirtualAlloc2FromApp"]}
 {"@id":"_WinStationNotifyLogon","symbol_ids":["_WinStationNotifyLogon"]}
 {"@id":"__imp_load_LocalGetStringForCondition","symbol_ids":["__imp_load_LocalGetStringForCondition"]}
+{"@id":"__imp_load_MsixEnsurePackageIsRegistered","symbol_ids":["__imp_load_MsixEnsurePackageIsRegistered"]}
 {"@id":"bFolderGetPrinter","symbol_ids":["bFolderGetPrinter"]}
 {"@id":"lineTranslateDialogW","symbol_ids":["lineTranslateDialogW"]}
 {"@id":"myVariantCopy","symbol_ids":["myVariantCopy","myVariantCopyInd"]}

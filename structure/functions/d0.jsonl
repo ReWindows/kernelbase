@@ -4,6 +4,7 @@
 {"@id":"?Get@AppUriHandler_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@AppUriHandler_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
 {"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCchPrintfW@@YAJPEAG_KPEBGZZ","StringCchPrintfW"]}
 {"@id":"?_Xlength_error@std@@YAXPEBD@Z","symbol_ids":["?_Xlength_error@std@@YAXPEBD@Z"]}
+{"@id":"?make_hlocal_string_nothrow@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@1@PEBG_K@Z","symbol_ids":["?make_hlocal_string_nothrow@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@1@PEBG_K@Z"]}
 {"@id":"ApplyDeltaW","symbol_ids":["ApplyDeltaW"]}
 {"@id":"BCryptResolveProviders","symbol_ids":["BCryptResolveProviders"]}
 {"@id":"BaseSetDnsName","symbol_ids":["BaseSetDnsName"]}

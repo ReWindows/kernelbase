@@ -1,6 +1,7 @@
 {"@id":"??1Application_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1Application_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"]}
 {"@id":"?CDPFixAccounts@@YAJPEAUHWND__@@G@Z","symbol_ids":["?CDPFixAccounts@@YAJPEAUHWND__@@G@Z"]}
 {"@id":"?GetAppPlatformQualifier@@YAPEBGXZ","symbol_ids":["?GetAppPlatformQualifier@@YAPEBGXZ","GetUserPrivateNamespaceName"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_RegistrationRequiredPackageDependency@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_RegistrationRequiredPackageDependency@@@details@wil@@QEAA_NXZ"]}
 {"@id":"ASN1_CreateDecoderEx","symbol_ids":["ASN1_CreateDecoderEx"]}
 {"@id":"AreSecurityIdSchemesEqual","symbol_ids":["AreSecurityIdSchemesEqual"]}
 {"@id":"BaseCopyStream","symbol_ids":["BaseCopyStream"]}
