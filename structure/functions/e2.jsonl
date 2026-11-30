@@ -11,6 +11,7 @@
 {"@id":"CreateXpsRasterizationFactory","symbol_ids":["CreateXpsRasterizationFactory","GetBrowserElevationBrokerIEUserBrokerKnownObject","StiCreateInstanceW"]}
 {"@id":"DoFormatDuration","symbol_ids":["DoFormatDuration"]}
 {"@id":"EnterCriticalPolicySectionInternal","symbol_ids":["EnterCriticalPolicySectionInternal"]}
+{"@id":"Feature_3115951418__private_IsEnabledDeviceUsage","symbol_ids":["Feature_3115951418__private_IsEnabledDeviceUsage"]}
 {"@id":"FileInUse","symbol_ids":["FileInUse"]}
 {"@id":"FindFirstFileExW","symbol_ids":["FindFirstFileExW"]}
 {"@id":"GetColorDirectoryW","symbol_ids":["GetColorDirectoryW"]}
