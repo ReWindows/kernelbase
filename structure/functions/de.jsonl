@@ -1,0 +1,12 @@
+{"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z","symbol_ids":["?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"]}
+{"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ","symbol_ids":["?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"]}
+{"@id":"AppPolicyGetThreadInitializationType","symbol_ids":["AppPolicyGetThreadInitializationType"]}
+{"@id":"ConvertThreadToFiberEx","symbol_ids":["ConvertThreadToFiberEx"]}
+{"@id":"DisablePredefinedHandleTableForIndex","symbol_ids":["DisablePredefinedHandleTableForIndex"]}
+{"@id":"IsQuirkIsEnabledForPackage3WorkerPresent","symbol_ids":["IsQuirkIsEnabledForPackage3WorkerPresent","IsQuirkIsEnabledForPackage4WorkerPresent"]}
+{"@id":"McTemplateU0qjzq","symbol_ids":["McTemplateU0qjzq"]}
+{"@id":"PcwCreateQuery","symbol_ids":["PcwCreateQuery"]}
+{"@id":"RegEnumValueW","symbol_ids":["RegEnumValueW"]}
+{"@id":"SqmGetFlags","symbol_ids":["SqmGetFlags"]}
+{"@id":"UrlCombineA","symbol_ids":["UrlCombineA"]}
+{"@id":"__imp_load_BaseRegOpenKey","symbol_ids":["__imp_load_BaseRegOpenKey"]}

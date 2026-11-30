@@ -1,0 +1,23 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":325220,"/size":48,"@id":"??_GStateSpace@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14856,"/size":130,"@id":"?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307364,"/size":286,"@id":"?EnumKey@RegistryKey@Common@@QEAAJKAEAVStringBuffer@2@PEAU_FILETIME@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294428,"/size":214,"@id":"?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335204,"/size":40,"@id":"?GetResourceId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510704,"/size":16,"@id":"?KerbClientBuildAsReqAuthenticator@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAT_LARGE_INTEGER@@PEAUKERB_PA_DATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748496,"/size":24,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470336,"/size":88,"@id":"AppPolicyGetProcessTerminationMethod"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714016,"/size":64,"@id":"DsUnBindW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":949056,"/size":269,"@id":"EnumSystemFirmwareTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":952032,"/size":578,"@id":"GetVolumeInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":777888,"/size":476,"@id":"IgnoreCharacters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424112,"/size":176,"@id":"LocalLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968304,"/size":27,"@id":"PropVariantToBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395936,"/size":48,"@id":"QuirkIsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153824,"/size":64,"@id":"SkipPathTypeIndicator_U"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799112,"/size":384,"@id":"UTF7ToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389824,"/size":368,"@id":"UrlCanonicalizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412720,"/size":8,"@id":"WerRegisterRuntimeExceptionModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553759,"/size":54,"@id":"WerpRegisterRuntimeExceptionModule$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790376,"/size":120,"@id":"_FillBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539494,"/size":12,"@id":"__imp_load_HasPolicyForegroundProcessingCompletedInternalWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863236,"/size":66,"@id":"`anonymous namespace'::CleanupContextForChildProcess"}

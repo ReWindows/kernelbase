@@ -1,0 +1,20 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":277032,"/size":56,"@id":"?CaseInsensitiveStartsWith@String@Common@@SAHPEBGK0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747312,"/size":140,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813328,"/size":892,"@id":"?PathCchCanonicalizeA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840840,"/size":432,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":914960,"/size":176,"@id":"AccessCheckByTypeResultList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58364,"/size":72,"@id":"Basep8BitStringToDynamicUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267436,"/size":596,"@id":"BasepGetVolumeNameFromReparsePoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412240,"/size":224,"@id":"CreateEventExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507008,"/size":112,"@id":"GetIntegratedDisplaySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206704,"/size":304,"@id":"GetLocaleInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410928,"/size":112,"@id":"PathCchFindExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936048,"/size":240,"@id":"SetCommMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759800,"/size":124,"@id":"SetCurrentUserRegValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223712,"/size":544,"@id":"StrStrIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":937904,"/size":208,"@id":"TransmitCommChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969792,"/size":22,"@id":"UrlCombineW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714752,"/size":16,"@id":"WerRegisterAppLocalDump"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543243,"/size":13,"@id":"__imp_load_BasepReportFault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540050,"/size":12,"@id":"__imp_load_DsFreeNgcKeyWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707904,"/size":39,"@id":"wil::details::lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >::~lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >"}

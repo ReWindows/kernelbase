@@ -1,0 +1,12 @@
+{"@id":"?CheckIfProgIdExistsForUser@@YAJAEAVRegistryKey@Common@@PEAXAEA_N@Z","symbol_ids":["?CheckIfProgIdExistsForUser@@YAJAEAVRegistryKey@Common@@PEAXAEA_N@Z"]}
+{"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z","symbol_ids":["?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z","Common::SidHelper::GetCurrentUserSid"]}
+{"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"]}
+{"@id":"DebugActiveProcess","symbol_ids":["DebugActiveProcess"]}
+{"@id":"GetModuleHandleW","symbol_ids":["GetModuleHandleW"]}
+{"@id":"GetPackagePathByFullName","symbol_ids":["GetPackagePathByFullName"]}
+{"@id":"LogRuntimeDestroyPackageFamilyRegistryEnumerateError","symbol_ids":["LogRuntimeDestroyPackageFamilyRegistryEnumerateError"]}
+{"@id":"OpenFileMappingW","symbol_ids":["OpenFileMappingW"]}
+{"@id":"ReadConsoleOutputW","symbol_ids":["ReadConsoleOutputW"]}
+{"@id":"SetLocaleInfoHelper","symbol_ids":["SetLocaleInfoHelper"]}
+{"@id":"VerLanguageNameW","symbol_ids":["VerLanguageNameW"]}
+{"@id":"_purecall","symbol_ids":["_purecall"]}

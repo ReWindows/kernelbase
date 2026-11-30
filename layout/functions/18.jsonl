@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":314640,"/size":128,"@id":"?BuildQuery@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287392,"/size":143,"@id":"?FormatName@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114548,"/size":865,"@id":"?OpenAppContainerKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":970240,"/size":22,"@id":"AbortPrinter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526616,"/size":196,"@id":"BasepDisableLocalFileBuffering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87304,"/size":60,"@id":"BasepIsCopyCancelled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426640,"/size":32,"@id":"FreeEnvironmentStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189760,"/size":204,"@id":"GetConsoleInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":971264,"/size":9,"@id":"GetCustomAccentTopRatio"}
+{"/cfg_edges":[],"/instructions":[],"/rva":971280,"/size":32,"@id":"GetCustomColorSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515904,"/size":40,"@id":"PerfStopProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969248,"/size":21,"@id":"Shell_GetImageLists"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6752,"/size":80,"@id":"UrlHashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538795,"/size":12,"@id":"__imp_load_ActivateActCtxWorker"}

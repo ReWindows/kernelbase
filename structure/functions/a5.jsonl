@@ -1,0 +1,16 @@
+{"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z","BreakScheme"]}
+{"@id":"?CountSlashes@@YAKPEAPEBG@Z","symbol_ids":["?CountSlashes@@YAKPEAPEBG@Z"]}
+{"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ","symbol_ids":["?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"]}
+{"@id":"CtrlRoutine$fin$0","symbol_ids":["CtrlRoutine$fin$0"]}
+{"@id":"EnterSynchronizationBarrier","symbol_ids":["EnterSynchronizationBarrier"]}
+{"@id":"FindStringOrdinal","symbol_ids":["FindStringOrdinal"]}
+{"@id":"GetExtensionApplicationUserModelId","symbol_ids":["GetExtensionApplicationUserModelId"]}
+{"@id":"GetHashNodeIfNamedLocaleExists","symbol_ids":["GetHashNodeIfNamedLocaleExists"]}
+{"@id":"GetRoamingLastObservedChangeTime","symbol_ids":["GetRoamingLastObservedChangeTime"]}
+{"@id":"GetTempPathW","symbol_ids":["GetTempPathW"]}
+{"@id":"HeapLock","symbol_ids":["HeapLock"]}
+{"@id":"ResetWriteWatch","symbol_ids":["ResetWriteWatch"]}
+{"@id":"_ParseSourceString","symbol_ids":["_ParseSourceString"]}
+{"@id":"_TlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv","_TlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv","_TlgDefineProvider_annotation__Tlgg_hKernelBaseTraceLoggingProviderProv"]}
+{"@id":"__imp_load_QueryActCtxWWorker","symbol_ids":["__imp_load_QueryActCtxWWorker"]}
+{"@id":"`anonymous namespace'::Remover::DeleteDirectory","symbol_ids":["`anonymous namespace'::Remover::DeleteDirectory"]}

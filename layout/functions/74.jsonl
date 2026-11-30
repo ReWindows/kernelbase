@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":336412,"/size":237,"@id":"?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143108,"/size":188,"@id":"AddTimeZoneRule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511168,"/size":10,"@id":"DirBind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":965728,"/size":32,"@id":"FindNextStorageTypeExAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204416,"/size":1248,"@id":"GetCalendarInfoWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862704,"/size":272,"@id":"GetPackagePathOnVolume"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174288,"/size":224,"@id":"GetProcAddressForCaller"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520032,"/size":220,"@id":"GetTempPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":940864,"/size":288,"@id":"GetThreadDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519392,"/size":32,"@id":"McGenEventRegister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463200,"/size":48,"@id":"SetSecurityDescriptorOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512896,"/size":16,"@id":"sqlite3_db_config"}

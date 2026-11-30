@@ -1,0 +1,12 @@
+{"@id":"?IsRootValidToWalk@DirectoryTreeWalker@Common@@CAJPEBGPEA_KPEA_N22@Z","symbol_ids":["?IsRootValidToWalk@DirectoryTreeWalker@Common@@CAJPEBGPEA_KPEA_N22@Z"]}
+{"@id":"?PackageFullNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z","symbol_ids":["?PackageFullNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z","ARI::Internal::PackageFullNameFromId"]}
+{"@id":"CreateBoundaryDescriptorW","symbol_ids":["CreateBoundaryDescriptorW"]}
+{"@id":"FindNamedLocaleHashNode","symbol_ids":["FindNamedLocaleHashNode"]}
+{"@id":"FreeConsole","symbol_ids":["FreeConsole"]}
+{"@id":"GetFileInformationByHandle","symbol_ids":["GetFileInformationByHandle"]}
+{"@id":"HeapValidate","symbol_ids":["HeapValidate"]}
+{"@id":"IsSideloadingEnabled","symbol_ids":["IsSideloadingEnabled"]}
+{"@id":"OverrideRoamingDataModificationTimesInRange","symbol_ids":["OverrideRoamingDataModificationTimesInRange"]}
+{"@id":"PackageFamilyNameFromId","symbol_ids":["PackageFamilyNameFromId"]}
+{"@id":"SetKernelObjectSecurity","symbol_ids":["SetKernelObjectSecurity"]}
+{"@id":"SetThreadSelectedCpuSets","symbol_ids":["SetThreadSelectedCpuSets"]}

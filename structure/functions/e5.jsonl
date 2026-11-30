@@ -1,0 +1,13 @@
+{"@id":"?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z","symbol_ids":["?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z"]}
+{"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@StringBuffer@Common@@QEAAJK@Z","Common::StringBuffer::SetLength"]}
+{"@id":"?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH4@Z","symbol_ids":["?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH4@Z"]}
+{"@id":"CompareObjectHandles","symbol_ids":["CompareObjectHandles"]}
+{"@id":"ConvertFiberToThread","symbol_ids":["ConvertFiberToThread"]}
+{"@id":"DestroySortingGlobals","symbol_ids":["DestroySortingGlobals"]}
+{"@id":"GetFullPathNameA","symbol_ids":["GetFullPathNameA"]}
+{"@id":"GetNameHashValue","symbol_ids":["GetNameHashValue"]}
+{"@id":"LoadEnclaveData","symbol_ids":["LoadEnclaveData"]}
+{"@id":"PathAllocCanonicalize","symbol_ids":["PathAllocCanonicalize"]}
+{"@id":"ReadConsoleInputExW","symbol_ids":["ReadConsoleInputExW"]}
+{"@id":"SetLastError","symbol_ids":["SetLastError"]}
+{"@id":"exit","symbol_ids":["exit"]}

@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":853008,"/size":48,"@id":"?AppModelPolicy_GetPolicy@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318684,"/size":563,"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0AEAVStringBuffer@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298656,"/size":287,"@id":"?SetStr@ShStrW@@QEAAJPEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":956768,"/size":214,"@id":"BaseDllMapResourceIdA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719912,"/size":800,"@id":"BasepCsvCheckCopyChunkFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548126,"/size":1094,"@id":"CreateProcessInternalW$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205664,"/size":96,"@id":"GetCalendar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809632,"/size":208,"@id":"GetConsoleInputExeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145256,"/size":244,"@id":"GetCutOverTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":953440,"/size":80,"@id":"GetNumaProximityNodeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451152,"/size":40,"@id":"GetSystemDefaultLCID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251824,"/size":1024,"@id":"LocalBaseRegEnumValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":895824,"/size":96,"@id":"PcwCompleteNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930416,"/size":281,"@id":"SignalObjectAndWait"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134532,"/size":568,"@id":"ValStateUpdate"}

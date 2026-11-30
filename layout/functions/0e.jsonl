@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":18740,"/size":348,"@id":"?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860748,"/size":116,"@id":"?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21840,"/size":144,"@id":"?LastLiveSegment@@YAPEAGPEAGKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752152,"/size":1220,"@id":"CheckRestrictedLocaleList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81712,"/size":32,"@id":"GetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512288,"/size":13,"@id":"GetSafeClsidOrAlternateClsid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":966608,"/size":15,"@id":"IsoPrefixBrowserAppQualifierToName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812464,"/size":144,"@id":"PathAddExtensionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519424,"/size":80,"@id":"PerfpCompareInstances"}
+{"/cfg_edges":[],"/instructions":[],"/rva":903476,"/size":168,"@id":"PerfpFreeQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80048,"/size":40,"@id":"ReleaseMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505616,"/size":32,"@id":"StrCmpCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187772,"/size":1216,"@id":"_KernelBaseBaseDllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538590,"/size":133,"@id":"__imp_load_ReleaseActCtxWorker"}

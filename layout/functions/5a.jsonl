@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":480024,"/size":904,"@id":"BasepCreateBnoIsolationSymbolicLinks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512032,"/size":15,"@id":"CoGetStandardMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797524,"/size":164,"@id":"EraBubbleSort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968832,"/size":16,"@id":"GetScalingOverride"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409888,"/size":80,"@id":"GetSecurityDescriptorDacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510560,"/size":8,"@id":"GetUserSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510736,"/size":10,"@id":"I_NetQuerySecureChannelDCInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367744,"/size":208,"@id":"PathCchRemoveBackslashEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819840,"/size":16,"@id":"PathIsRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478768,"/size":48,"@id":"ResumeThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":971392,"/size":32,"@id":"VE_GetCurrentChangeId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712400,"/size":768,"@id":"VerFindFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":971648,"/size":15,"@id":"WdiGetParameterByIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538771,"/size":12,"@id":"__imp_load_CreateActCtxWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538283,"/size":12,"@id":"__imp_load_QuirkGetDataWorker"}

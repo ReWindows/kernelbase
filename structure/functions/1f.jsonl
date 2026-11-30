@@ -1,0 +1,12 @@
+{"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z","symbol_ids":["?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z","Common::CryptoProvider::Create"]}
+{"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z","symbol_ids":["?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"]}
+{"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetSharedLocalFolder"]}
+{"@id":"?VerifyPackageFamilyName@Internal@ARI@@YAJPEBG@Z","symbol_ids":["?VerifyPackageFamilyName@Internal@ARI@@YAJPEBG@Z"]}
+{"@id":"AppModelStateManagerCleanup","symbol_ids":["AppModelStateManagerCleanup"]}
+{"@id":"FindFirstChangeNotificationW","symbol_ids":["FindFirstChangeNotificationW"]}
+{"@id":"GetPackageFullName","symbol_ids":["GetPackageFullName"]}
+{"@id":"ObjectCloseAuditAlarmW","symbol_ids":["ObjectCloseAuditAlarmW"]}
+{"@id":"PathCanonicalizeW","symbol_ids":["PathCanonicalizeW"]}
+{"@id":"PathCommonPrefixA","symbol_ids":["PathCommonPrefixA"]}
+{"@id":"RegCloseKey","symbol_ids":["RegCloseKey"]}
+{"@id":"WriteConsoleOutputInternal","symbol_ids":["WriteConsoleOutputInternal"]}

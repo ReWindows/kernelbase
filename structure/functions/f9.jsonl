@@ -1,0 +1,15 @@
+{"@id":"?DetectAbsolutePath@URL@@QEAAHXZ","symbol_ids":["?DetectAbsolutePath@URL@@QEAAHXZ"]}
+{"@id":"?DetectServer@URL@@QEAAHXZ","symbol_ids":["?DetectServer@URL@@QEAAHXZ","URL::DetectServer"]}
+{"@id":"?SetCapacity@StringBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetCapacity@StringBuffer@Common@@QEAAJK@Z","Common::StringBuffer::SetCapacity"]}
+{"@id":"BasepIsLogonSid","symbol_ids":["BasepIsLogonSid"]}
+{"@id":"DsFreeDomainControllerInfoW","symbol_ids":["DsFreeDomainControllerInfoW"]}
+{"@id":"GetLanguageName","symbol_ids":["GetLanguageName"]}
+{"@id":"IsValidCodePage","symbol_ids":["IsValidCodePage"]}
+{"@id":"LocalReAlloc","symbol_ids":["LocalReAlloc"]}
+{"@id":"OpenStateExplicitForUserSid","symbol_ids":["OpenStateExplicitForUserSid"]}
+{"@id":"OutputDebugStringA$filt$0","symbol_ids":["OutputDebugStringA$filt$0"]}
+{"@id":"PathCanonicalizeW#1","symbol_ids":["PathCanonicalizeW"]}
+{"@id":"PropVariantCompareEx","symbol_ids":["PropVariantCompareEx","VariantCompare"]}
+{"@id":"RegOpenKeyExInternalW","symbol_ids":["RegOpenKeyExInternalW"]}
+{"@id":"SetClientTimeZoneInformation","symbol_ids":["SetClientTimeZoneInformation"]}
+{"@id":"WSAStartup","symbol_ids":["WSAStartup"]}

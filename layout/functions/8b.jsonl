@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":437104,"/size":80,"@id":"BasepCreateDefaultTimerQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420856,"/size":248,"@id":"BasepFillUEFInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":972080,"/size":17,"@id":"BrandingLoadString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554374,"/size":140,"@id":"CopyOffloadGetVolumeName$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547998,"/size":90,"@id":"CreateProcessInternalW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130236,"/size":196,"@id":"EnumTableClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449956,"/size":92,"@id":"GetKeyPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510800,"/size":10,"@id":"MFCreateProtectedEnvironmentAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757680,"/size":720,"@id":"NlsUpdateLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182260,"/size":152,"@id":"OpenRegistryInternationalKeyWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516496,"/size":320,"@id":"PerfpCreateProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":942624,"/size":88,"@id":"SetFileIoOverlappedRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52640,"/size":80,"@id":"StrPBrkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549632,"/size":36,"@id":"WaitForSingleObjectEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541808,"/size":32,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CLSIDFromProgID"}

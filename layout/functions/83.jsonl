@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":112496,"/size":49,"@id":"?zInternalStart@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_TlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714560,"/size":32,"@id":"BaseDumpAppcompatCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478024,"/size":200,"@id":"BasepSetProcessPriorities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488784,"/size":12,"@id":"CalculateAspectRatio"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218320,"/size":96,"@id":"CharUpperBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":965168,"/size":32,"@id":"CreateDUIWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342688,"/size":192,"@id":"GetApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786864,"/size":136,"@id":"GetCurrencyFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391984,"/size":48,"@id":"GetLengthSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":896464,"/size":144,"@id":"PcwSendStatelessNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508016,"/size":80,"@id":"PcwSetQueryItemUserData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239488,"/size":128,"@id":"RestrictRegType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968672,"/size":15,"@id":"RpcServerUnsubscribeForNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536626,"/size":12,"@id":"__imp_load_BaseRegDeleteKeyEx"}

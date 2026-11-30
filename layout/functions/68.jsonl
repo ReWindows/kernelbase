@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":292248,"/size":193,"@id":"?FindFragmentW@@YAPEBGPEBGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324084,"/size":231,"@id":"?OpenFamily@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234040,"/size":352,"@id":"?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718252,"/size":292,"@id":"BasepCopyEfsDescriptorProtector"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728248,"/size":108,"@id":"BasepOpenPendingRenameMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":965568,"/size":32,"@id":"EdpAuditLogSiteLearning"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530596,"/size":336,"@id":"FindParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340688,"/size":112,"@id":"GetEffectivePackageStatusForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736768,"/size":192,"@id":"GetGamingDeviceModelInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195436,"/size":84,"@id":"IsValidSeparatorString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419456,"/size":60,"@id":"KernelbasePostInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":904272,"/size":248,"@id":"PerfpNotificationCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33984,"/size":48,"@id":"PssCaptureSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412544,"/size":176,"@id":"SetEndOfFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540879,"/size":12,"@id":"__imp_load_EfsClientDecryptFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535110,"/size":6,"@id":"_wcsicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553934,"/size":24,"@id":"`WerpHeapFree'::`1'::fin$0"}

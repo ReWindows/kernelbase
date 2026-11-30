@@ -1,0 +1,17 @@
+{"@id":"?Append@ShStrW@@QEAAJPEBGK@Z","symbol_ids":["?Append@ShStrW@@QEAAJPEBGK@Z","ShStrW::Append"]}
+{"@id":"?EnumerateContainerItems@StateContainer@@QEAAJW4tag_ENUMERATE_ITEM_TYPE@@PEAUtag_STATE_ENUM_ITEM@@PEAI@Z","symbol_ids":["?EnumerateContainerItems@StateContainer@@QEAAJW4tag_ENUMERATE_ITEM_TYPE@@PEAUtag_STATE_ENUM_ITEM@@PEAI@Z","StateContainer::EnumerateContainerItems"]}
+{"@id":"BytesToDigits","symbol_ids":["BytesToDigits"]}
+{"@id":"CharLowerW","symbol_ids":["CharLowerW"]}
+{"@id":"CopySid","symbol_ids":["CopySid"]}
+{"@id":"NdrMesProcEncodeDecode2","symbol_ids":["NdrMesProcEncodeDecode2"]}
+{"@id":"OpenLangGroupsKey","symbol_ids":["OpenLangGroupsKey"]}
+{"@id":"PathIsPrefixA","symbol_ids":["PathIsPrefixA"]}
+{"@id":"PerfpAddInstanceToStream","symbol_ids":["PerfpAddInstanceToStream"]}
+{"@id":"ReadFile$filt$0","symbol_ids":["ReadFile$filt$0"]}
+{"@id":"ReservedForLocalUse::PackageListEntry::ClearPackageList","symbol_ids":["ReservedForLocalUse::PackageListEntry::ClearPackageList"]}
+{"@id":"SetComputerNameExW","symbol_ids":["SetComputerNameExW"]}
+{"@id":"SetConsoleOutputCP","symbol_ids":["SetConsoleOutputCP"]}
+{"@id":"SetFilePointerEx","symbol_ids":["SetFilePointerEx"]}
+{"@id":"StringCchPrintfA","symbol_ids":["StringCchPrintfA"]}
+{"@id":"WerpGetFlags","symbol_ids":["WerpGetFlags"]}
+{"@id":"WerpRegisterAppLocalDumpSubpath","symbol_ids":["WerpRegisterAppLocalDumpSubpath"]}

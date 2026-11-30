@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":176308,"/size":152,"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20896,"/size":192,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327912,"/size":137,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336652,"/size":60,"@id":"?VerifyPackageFamilyName@Internal@ARI@@YAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185764,"/size":92,"@id":"AppModelStateManagerCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497280,"/size":320,"@id":"FindFirstChangeNotificationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342880,"/size":208,"@id":"GetPackageFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497200,"/size":80,"@id":"ObjectCloseAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482000,"/size":80,"@id":"PathCanonicalizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818880,"/size":304,"@id":"PathCommonPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263120,"/size":512,"@id":"RegCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525072,"/size":516,"@id":"WriteConsoleOutputInternal"}

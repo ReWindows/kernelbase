@@ -1,0 +1,13 @@
+{"@id":"??1?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAA@XZ","symbol_ids":["??1?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAA@XZ","Common::Array<Common::StringBuffer,Common::ContainerOperations<Common::StringBuffer,Common::StringBuffer>,Common::NoKey,Common::ContainerOperations<Common::NoKey,Common::StringBuffer>,Common::ArrayOperations<Common::StringBuffer,Common::NoKey> >::~Array<Common::StringBuffer,Common::ContainerOperations<Common::StringBuffer,Common::StringBuffer>,Common::NoKey,Common::ContainerOperations<Common::NoKey,Common::StringBuffer>,Common::ArrayOperations<Common::StringBuffer,Common::NoKey> >"]}
+{"@id":"?CanonCombineSegs@@YAXPEAU_UrlParts@@@Z","symbol_ids":["?CanonCombineSegs@@YAXPEAU_UrlParts@@@Z","CanonCombineSegs"]}
+{"@id":"?CreateIfRepairNeeded@ZuneMusicRepairer@@SAJPEBG0PEAPEAV1@@Z","symbol_ids":["?CreateIfRepairNeeded@ZuneMusicRepairer@@SAJPEBG0PEAPEAV1@@Z","ZuneMusicRepairer::CreateIfRepairNeeded"]}
+{"@id":"?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z","symbol_ids":["?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z","Logging::LogEvent"]}
+{"@id":"?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z","symbol_ids":["?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z","ARI::Internal::PackageSidFromFamilyName"]}
+{"@id":"FindResourceExW","symbol_ids":["FindResourceExW"]}
+{"@id":"GetStateRootFolderBase","symbol_ids":["GetStateRootFolderBase"]}
+{"@id":"GetVersion_WinBLUE","symbol_ids":["GetVersion_WinBLUE"]}
+{"@id":"HeapCompact","symbol_ids":["HeapCompact"]}
+{"@id":"IsBaseCheckAppcompatCacheExWorkerPresent","symbol_ids":["IsBaseCheckAppcompatCacheExWorkerPresent","IsBaseCheckAppcompatCacheWorkerPresent","IsBaseCleanupAppcompatCacheSupportWorkerPresent","IsBaseDumpAppcompatCacheWorkerPresent","IsBaseFlushAppcompatCacheWorkerPresent","IsBaseFreeAppCompatDataForProcessWorkerPresent","IsBaseInitAppcompatCacheSupportWorkerPresent","IsBaseIsAppcompatInfrastructureDisabledWorkerPresent","IsBaseReadAppCompatDataForProcessWorkerPresent","IsBaseUpdateAppcompatCacheWorkerPresent"]}
+{"@id":"OleUIPromptUserA","symbol_ids":["OleUIPromptUserA","OleUIPromptUserW"]}
+{"@id":"RegisterBadMemoryNotification","symbol_ids":["RegisterBadMemoryNotification"]}
+{"@id":"__imp_load_PerfRegCloseKey","symbol_ids":["__imp_load_PerfRegCloseKey"]}

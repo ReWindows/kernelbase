@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17708,"/size":59,"@id":"?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847816,"/size":100,"@id":"?swap@?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAXAEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719246,"/size":27,"@id":"BasepCopyFileCallbackNew$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927568,"/size":96,"@id":"CallEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137584,"/size":276,"@id":"GetDynamicTimeZoneInformationEffectiveYears"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710912,"/size":128,"@id":"GetGPOListInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368352,"/size":304,"@id":"GetStringTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141328,"/size":144,"@id":"GetTimeZoneInformationForYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512816,"/size":10,"@id":"RegisterForNetworkChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477328,"/size":348,"@id":"SetPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":898624,"/size":16,"@id":"StmDeinitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859536,"/size":16,"@id":"VerifyPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23456,"/size":264,"@id":"WriteRegistryFailureEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156464,"/size":348,"@id":"_OpenMuiStringCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":972256,"/size":19,"@id":"midiOutOpen"}

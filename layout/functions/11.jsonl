@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":339840,"/size":8,"@id":"<lambda_de60afcaebfad0251941b14b9f500853>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320284,"/size":49,"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":864176,"/size":544,"@id":"AppXGetApplicationData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270352,"/size":8,"@id":"CreateFileDowngrade_Win7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964928,"/size":32,"@id":"DbgPrintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":917056,"/size":304,"@id":"DeriveCapabilitySidsFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132620,"/size":232,"@id":"EnumStateSetLimits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175088,"/size":92,"@id":"GetStagedPackageOrigin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379328,"/size":304,"@id":"GlobalFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511552,"/size":10,"@id":"I_RpcFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494592,"/size":144,"@id":"LoadPackagedLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137024,"/size":48,"@id":"MapViewOfFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969104,"/size":12,"@id":"SHGetDriveMedia"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928192,"/size":64,"@id":"TerminateEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539326,"/size":12,"@id":"__imp_load_RefreshPolicyInternalWorker"}

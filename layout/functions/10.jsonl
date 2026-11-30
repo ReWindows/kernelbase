@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":329948,"/size":160,"@id":"?AllocateAndCopyPackageId@ProcessPackageGraphEntry@ARI@@QEBAJPEAIPEAPEAUPACKAGE_ID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747452,"/size":36,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295540,"/size":68,"@id":"?DetectSymbols@URL@@AEAAHGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17984,"/size":115,"@id":"?GetStateRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435776,"/size":6,"@id":"?MFPlatformLittleEndian@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893904,"/size":860,"@id":"?ValidationThreadPoolCallback@AppIntegrityExtensions@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273936,"/size":32,"@id":"BaseSetLastNTError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727168,"/size":239,"@id":"BasepMoveFileCopyProgress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":966224,"/size":20,"@id":"GdipCreateBitmapFromScan0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421424,"/size":48,"@id":"GetSidSubAuthorityCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272336,"/size":128,"@id":"GetTokenInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835376,"/size":48,"@id":"GetWsChanges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967824,"/size":20,"@id":"PSFormatDateTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820736,"/size":128,"@id":"PathRenameExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494736,"/size":48,"@id":"UnregisterGPNotificationInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543906,"/size":12,"@id":"__imp_load_BasepCheckWebBladeHashes"}
