@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":775224,"/size":168,"@id":"?GetOSMinVersion@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175784,"/size":240,"@id":"BaseRegOpenClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455168,"/size":336,"@id":"GetCompressedFileSizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705104,"/size":220,"@id":"GetNTFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704976,"/size":220,"@id":"GetNTFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":761184,"/size":160,"@id":"GetPackageId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279744,"/size":320,"@id":"PsspThunkWin32Nt_PROCESS_INFORMATION"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187904,"/size":16,"@id":"RegKrnGetTermsrvRegistryExtensionFlags"}

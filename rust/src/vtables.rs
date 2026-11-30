@@ -15,7 +15,7 @@ pub static VTABLES: &[VTableInfo] = &[
 ];
 
 pub static VTABLE_SLOTS: &[VTableSlot] = &[
-    VTableSlot { table_rva: 0x107010, slot: 0, byte_offset: 0, target_rva: 0xB6B10, target_id: Some("?NotifyFailure@?$ThreadFailureCallbackFn@V<lambda_a7e2ac7161271bb339dcb3b223e76553>@@@details@wil@@UEAA_NAEBUFailureInfo@3@@Z"), target_name: Some("public: virtual bool __cdecl wil::details::ThreadFailureCallbackFn<class <lambda_a7e2ac7161271bb339dcb3b223e76553> >::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x107010, slot: 0, byte_offset: 0, target_rva: 0xB6A90, target_id: Some("?NotifyFailure@?$ThreadFailureCallbackFn@V<lambda_a7e2ac7161271bb339dcb3b223e76553>@@@details@wil@@UEAA_NAEBUFailureInfo@3@@Z"), target_name: Some("public: virtual bool __cdecl wil::details::ThreadFailureCallbackFn<class <lambda_a7e2ac7161271bb339dcb3b223e76553> >::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x147F90, slot: 0, byte_offset: 0, target_rva: 0x22520, target_id: Some("?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl Common::StringBufferBuilder::SetLength(unsigned long)"), ambiguous: false, this_adjustment: None },
 ];
 

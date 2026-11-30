@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21504,"/size":244,"@id":"GetFixedKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448496,"/size":112,"@id":"GetLogicalProcessorInformationEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338560,"/size":304,"@id":"GetSystemFirmwareTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702896,"/size":96,"@id":"IdnToNameprepUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702768,"/size":96,"@id":"IdnToNameprepUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503972,"/size":92,"@id":"IsActivateActCtxWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459580,"/size":308,"@id":"MapFullKana"}
 {"/cfg_edges":[],"/instructions":[],"/rva":756624,"/size":16,"@id":"PackageFamilyNameFromProductId"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":771568,"/size":520,"@id":"?Encode@Guid@Common@@SAJPEBU_GUID@@PEAEKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60268,"/size":161,"@id":"?RegQueryString@@YAJPEAUHKEY__@@PEBGPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214464,"/size":56,"@id":"?Setup@URL@@QEAAXPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845440,"/size":25,"@id":"CreateDXGIFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845392,"/size":25,"@id":"CreateDXGIFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423600,"/size":432,"@id":"CreateThreadpoolIo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13964,"/size":192,"@id":"FastWideCharStringToMultiByteString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668144,"/size":160,"@id":"GetLocaleInfoNativeDigits"}
