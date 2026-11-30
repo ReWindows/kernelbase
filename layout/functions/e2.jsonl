@@ -4,12 +4,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132240,"/size":260,"@id":"CLOSE_LOCAL_HANDLE_INTERNAL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66696,"/size":72,"@id":"ChrCmpA_inline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93968,"/size":880,"@id":"CompareStringEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848144,"/size":15,"@id":"CreateXpsRasterizationFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844032,"/size":15,"@id":"CreateXpsRasterizationFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22236,"/size":548,"@id":"DoFormatDuration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496336,"/size":48,"@id":"EnterCriticalPolicySectionInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644756,"/size":88,"@id":"FileInUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168672,"/size":1456,"@id":"FindFirstFileExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844336,"/size":26,"@id":"GetColorDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844752,"/size":26,"@id":"GetColorDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444240,"/size":76,"@id":"GetTimeFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407344,"/size":304,"@id":"ImpersonateLoggedOnUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648480,"/size":128,"@id":"IsCharUpperA"}

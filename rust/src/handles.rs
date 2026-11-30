@@ -62,6 +62,9 @@ pub struct AppIntegrityExtensions { _opaque: [u8; 0] }
 pub struct AppXMiniRepository { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct AutoPtrRtlHeap_struct__WIN32_FIND_DATAW { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CTLocalAllocPolicy { _opaque: [u8; 0] }
 
 #[repr(C)]

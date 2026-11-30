@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":767260,"/size":516,"@id":"?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11728,"/size":672,"@id":"ClassKeyCountSubKeys"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470896,"/size":16,"@id":"GetEightBitStringToUnicodeStringRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841472,"/size":32,"@id":"InstantiateComponentFromPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841760,"/size":32,"@id":"InstantiateComponentFromPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667008,"/size":32,"@id":"IsCharCntrlW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435584,"/size":120,"@id":"PerfStartProviderEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327568,"/size":484,"@id":"RegCreateKeyExInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447456,"/size":288,"@id":"SHRegEnumUSValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789952,"/size":136,"@id":"StmReduceSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790256,"/size":136,"@id":"StmReduceSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644640,"/size":64,"@id":"WaitForMachinePolicyForegroundProcessingInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508960,"/size":32,"@id":"__imp_load_DsFreePasswordCredentialsWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503520,"/size":32,"@id":"__imp_load_RemoteRegQueryInfoKeyWrapper"}

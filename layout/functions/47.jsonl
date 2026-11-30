@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213556,"/size":142,"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739364,"/size":252,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810352,"/size":112,"@id":"DebugActiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810656,"/size":112,"@id":"DebugActiveProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339328,"/size":128,"@id":"GetModuleHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246656,"/size":40,"@id":"GetPackagePathByFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164560,"/size":208,"@id":"OpenFileMappingW"}

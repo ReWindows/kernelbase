@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":673396,"/size":92,"@id":"?_StrCmpNMixed@@YAHPEBDPEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149872,"/size":160,"@id":"BaseRegConstructUserClassPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340664,"/size":104,"@id":"BasepGetModuleHandleExParameterValidation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794496,"/size":64,"@id":"ConvertToAutoInheritPrivateObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794800,"/size":64,"@id":"ConvertToAutoInheritPrivateObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417584,"/size":116,"@id":"CopyOffloadFreeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517920,"/size":6,"@id":"CreateStdDispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517904,"/size":6,"@id":"CreateStdDispatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485024,"/size":48,"@id":"EnumResourceNamesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842624,"/size":15,"@id":"FmsGetBestMatchInFamily"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843040,"/size":15,"@id":"FmsGetBestMatchInFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188580,"/size":108,"@id":"GetWindowsLocaleData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475088,"/size":32,"@id":"HeapUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28480,"/size":288,"@id":"InternetTimeFromSystemTimeA"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":437608,"/size":88,"@id":"PerfpRegisterEventProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667616,"/size":64,"@id":"QuirkGetData2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142432,"/size":48,"@id":"RegOpenKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518496,"/size":7,"@id":"SHUnicodeToAnsiCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824336,"/size":96,"@id":"SetProcessAffinityUpdateMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846320,"/size":16,"@id":"SettingSync_GetLocalBackupPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850176,"/size":16,"@id":"WdiGetQueuedResolutionExpirationDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518448,"/size":7,"@id":"SHUnicodeToAnsiCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824640,"/size":96,"@id":"SetProcessAffinityUpdateMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846608,"/size":16,"@id":"SettingSync_GetLocalBackupPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850544,"/size":16,"@id":"WdiGetQueuedResolutionExpirationDate"}
