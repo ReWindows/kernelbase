@@ -22,7 +22,6 @@
 {"@id":"DsrFreeDiscoveryMetadata","symbol_ids":["DsrFreeDiscoveryMetadata"]}
 {"@id":"DusmQueryCost","symbol_ids":["DusmQueryCost","DusmQueryOperatorCost","DusmQueryUserCost"]}
 {"@id":"EnumStateSetLimits","symbol_ids":["EnumStateSetLimits"]}
-{"@id":"Feature_Servicing_SparseCopyProgress_40230475__private_IsEnabled","symbol_ids":["Feature_Servicing_SparseCopyProgress_40230475__private_IsEnabled"]}
 {"@id":"FtpRenameFileW","symbol_ids":["FtpRenameFileW"]}
 {"@id":"GetAsyncKeyState","symbol_ids":["GetAsyncKeyState","GetKeyState"]}
 {"@id":"GetIpForwardTable","symbol_ids":["GetIpForwardTable"]}
