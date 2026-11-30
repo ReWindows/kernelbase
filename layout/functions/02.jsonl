@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":671680,"/size":304,"@id":"?EscapeSpaces@@YAJPEBGPEAVShStrW@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851104,"/size":32,"@id":"ARGBColorFromEnumI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851072,"/size":32,"@id":"ARGBColorFromEnumI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491760,"/size":48,"@id":"BaseInitAppcompatCacheSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807520,"/size":48,"@id":"BasepAnsiStringToUnicodeSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455416,"/size":152,"@id":"BasepFreePrefixAlias"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36432,"/size":32,"@id":"PathUnExpandEnvStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12516,"/size":76,"@id":"QueryKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405644,"/size":120,"@id":"RemoveCtrlHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848032,"/size":56,"@id":"SHRegGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847968,"/size":56,"@id":"SHRegGetValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666256,"/size":48,"@id":"StrCatBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667808,"/size":224,"@id":"StrTrimA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834368,"/size":400,"@id":"TerminateProcessOnMemoryExhaustion"}

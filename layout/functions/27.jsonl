@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":824112,"/size":80,"@id":"GetProcessHandleCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373792,"/size":80,"@id":"GetWindowsDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307568,"/size":512,"@id":"GlobalAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841392,"/size":43,"@id":"QueryBatteryData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841440,"/size":43,"@id":"QueryBatteryData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36256,"/size":64,"@id":"SetCachedSigningLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":828096,"/size":128,"@id":"SetComputerNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327584,"/size":56,"@id":"StateObjectListRemove"}

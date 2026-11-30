@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":765172,"/size":244,"@id":"?LogDMRApplicationNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680904,"/size":32,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823168,"/size":156,"@id":"BasepCpuSetIdListToMasks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842208,"/size":46,"@id":"D3D11CreateDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842352,"/size":46,"@id":"D3D11CreateDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":811008,"/size":96,"@id":"DebugActiveProcessStop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":803363,"/size":136,"@id":"EnumResourceTypesInternal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100556,"/size":100,"@id":"GetSortNodeFromToken"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":713712,"/size":108,"@id":"NlsConvertGroupingStringToUINT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":744736,"/size":48,"@id":"PathStripToRootA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50144,"/size":544,"@id":"RegLoadMUIStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513728,"/size":6,"@id":"RpcBindingFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513712,"/size":6,"@id":"RpcBindingFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514224,"/size":16,"@id":"SHGetFolderPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410144,"/size":48,"@id":"SetSecurityDescriptorDacl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283392,"/size":96,"@id":"SharedLocalIsEnabled"}

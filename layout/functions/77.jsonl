@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":122608,"/size":64,"@id":"?FreeSidsInSidArray@ReservedForLocalUse@@YAXPEAPEAXKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773960,"/size":424,"@id":"AppXLookupPerMachineValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842176,"/size":24,"@id":"AvCreateTaskIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842288,"/size":24,"@id":"AvCreateTaskIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648608,"/size":112,"@id":"DsWriteNgcKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512896,"/size":16,"@id":"GetAMSubtypeFromD3DFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343568,"/size":272,"@id":"GetCPInfoExW"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":429328,"/size":336,"@id":"SetThreadStackGuarantee"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100656,"/size":720,"@id":"SetThreadUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91376,"/size":192,"@id":"StrCmpW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851760,"/size":44,"@id":"WTSEnumerateProcessesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851728,"/size":44,"@id":"WTSEnumerateProcessesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505872,"/size":32,"@id":"__imp_load_EfsClientQueryProtectors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506528,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_OpenTraceW"}
