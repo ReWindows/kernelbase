@@ -16,7 +16,7 @@
 {"/rva":2284456,"/size":0,"/vaddr":6444735400,"@id":"??_C@_0BC@MJOJFPLJ@CDPGetDeviceCache@"}
 {"/rva":2542336,"/size":0,"/vaddr":6444993280,"@id":"??_C@_0BC@NFHPDJAM@ToplVertexDestroy@"}
 {"/rva":2450520,"/size":0,"/vaddr":6444901464,"@id":"??_C@_0BD@CCKGGKAC@GetStartAndEndDate@"}
-{"/rva":2645376,"/size":0,"/vaddr":6445096320,"@id":"??_C@_0BD@CMIEPJHM@SetStateVersion?5?$CFu@"}
+{"/rva":2645440,"/size":0,"/vaddr":6445096384,"@id":"??_C@_0BD@CMIEPJHM@SetStateVersion?5?$CFu@"}
 {"/rva":2586768,"/size":0,"/vaddr":6445037712,"@id":"??_C@_0BE@BFLHNCHJ@NetWkstaUserGetInfo@"}
 {"/rva":2366552,"/size":0,"/vaddr":6444817496,"@id":"??_C@_0BE@BHMBMDIB@GdipRestoreGraphics@"}
 {"/rva":2522192,"/size":0,"/vaddr":6444973136,"@id":"??_C@_0BE@DLHNNIKC@CreateURLMonikerEx2@"}
@@ -82,7 +82,7 @@
 {"/rva":2641336,"/size":0,"/vaddr":6445092280,"@id":"??_C@_15DKJDPHOM@?$AA7?$AAI@"}
 {"/rva":2639144,"/size":0,"/vaddr":6445090088,"@id":"??_C@_15HLKHAJLF@?$AA?$DP?$AA5@"}
 {"/rva":2638728,"/size":0,"/vaddr":6445089672,"@id":"??_C@_15JNEDBDHJ@?$AAV?$PP?$LH@"}
-{"/rva":2659648,"/size":0,"/vaddr":6445110592,"@id":"??_C@_1CA@OCPDLPLB@?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAU?$AAr?$AAi?$AAR?$AAu?$AAl?$AAe?$AAs@"}
+{"/rva":2659864,"/size":0,"/vaddr":6445110808,"@id":"??_C@_1CA@OCPDLPLB@?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAU?$AAr?$AAi?$AAR?$AAu?$AAl?$AAe?$AAs@"}
 {"/rva":2207200,"/size":0,"/vaddr":6444658144,"@id":"??_C@_1CM@GNKMAOFF@?$AAC?$AAl?$AAo?$AAs?$AAe?$AAH?$AAa?$AAn?$AAd?$AAl?$AAe?$AAM?$AAa?$AAi?$AAn@"}
 {"/rva":2637744,"/size":0,"/vaddr":6445088688,"@id":"??_C@_1M@CGIKCABA@?$AAi?$AAD?$AAa?$AAt?$AAe@"}
 {"/rva":535984,"/size":0,"/vaddr":6442986928,"@id":"?CreateReadOnlyBrowserEmulationFilter@@YAJHPEAPEAUIReadOnlyBrowserEmulationFilter@@@Z"}
@@ -93,7 +93,7 @@
 {"/rva":535984,"/size":0,"/vaddr":6442986928,"@id":"?MapUriToBrowserEmulationState@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@HPEAXPEAH@Z"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"?PAL_UnregisterConnectedStandbyNotification@Nfp@@YAXPEAX@Z"}
 {"/rva":703084,"/size":312,"/vaddr":6443154028,"@id":"?ReleaseTestHandle@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAAXAEAUStoredTestData@23@PEAUStoredProps@23@@Z"}
-{"/rva":2858960,"/size":0,"/vaddr":6445309904,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_06_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_06_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":2858880,"/size":0,"/vaddr":6445309824,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_06_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_06_NonSec@@@details@3@XZ@4V453@A"}
 {"/procedure_size":194,"/rva":250344,"/size":194,"/vaddr":6442701288,"@id":"AppXMiniRepository::GetDevelopmentMode"}
 {"/procedure_size":4,"/rva":520176,"/size":4,"/vaddr":6442971120,"@id":"AudioHIDProcessMessage"}
 {"/rva":1235368,"/size":172,"/vaddr":6443686312,"@id":"BasepGetComputerNameExWRtlAlloc"}

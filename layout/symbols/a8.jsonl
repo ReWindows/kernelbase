@@ -6,7 +6,7 @@
 {"/rva":2043712,"/size":0,"/vaddr":6444494656,"@id":"??_C@_0BA@KMIMGOAP@PathIsFileSpecA@"}
 {"/rva":2084576,"/size":0,"/vaddr":6444535520,"@id":"??_C@_0BA@MFFECFGF@GetUserTempPath@"}
 {"/rva":2378088,"/size":0,"/vaddr":6444829032,"@id":"??_C@_0BB@BPOEGBEM@ImmSetOpenStatus@"}
-{"/rva":2656632,"/size":0,"/vaddr":6445107576,"@id":"??_C@_0BB@PCFBLEAA@SizeTToUInt32?5?$CFu@"}
+{"/rva":2656520,"/size":0,"/vaddr":6445107464,"@id":"??_C@_0BB@PCFBLEAA@SizeTToUInt32?5?$CFu@"}
 {"/rva":2511320,"/size":0,"/vaddr":6444962264,"@id":"??_C@_0BC@DCIJBIHN@ShapingDrawGlyphs@"}
 {"/rva":2269048,"/size":0,"/vaddr":6444719992,"@id":"??_C@_0BC@DEDNIEJD@SdbGetMatchingExe@"}
 {"/rva":2396400,"/size":0,"/vaddr":6444847344,"@id":"??_C@_0BC@JKBBHAPJ@MFUnlockWorkQueue@"}
@@ -16,7 +16,7 @@
 {"/rva":2116352,"/size":0,"/vaddr":6444567296,"@id":"??_C@_0BD@CLJLNJLC@NtGdiCLIPOBJ_bEnum@"}
 {"/rva":2417648,"/size":0,"/vaddr":6444868592,"@id":"??_C@_0BD@GPKGMFII@SslExpandBinderKey@"}
 {"/rva":2520840,"/size":0,"/vaddr":6444971784,"@id":"??_C@_0BD@HBKEJODB@URLDownloadToFileW@"}
-{"/rva":2648480,"/size":0,"/vaddr":6445099424,"@id":"??_C@_0BD@HKLGIIPE@GetSerializedBytes@"}
+{"/rva":2648496,"/size":0,"/vaddr":6445099440,"@id":"??_C@_0BD@HKLGIIPE@GetSerializedBytes@"}
 {"/rva":2377568,"/size":0,"/vaddr":6444828512,"@id":"??_C@_0BD@JCAKOMOK@SymGetModuleBase64@"}
 {"/rva":2344576,"/size":0,"/vaddr":6444795520,"@id":"??_C@_0BD@MNDFIBNE@FwCopyMainModeRule@"}
 {"/rva":2059696,"/size":0,"/vaddr":6444510640,"@id":"??_C@_0BD@OGGIMNAD@midiStreamProperty@"}
@@ -79,7 +79,7 @@
 {"/rva":2237040,"/size":0,"/vaddr":6444687984,"@id":"??_C@_0CH@LMDOFAJA@ext?9ms?9win?9dx?9d3dkmt?9dxcore?9l1?9@"}
 {"/rva":2423064,"/size":0,"/vaddr":6444874008,"@id":"??_C@_0CK@NLFLHNNB@GetTranslationParameterInteract@"}
 {"/rva":2233208,"/size":0,"/vaddr":6444684152,"@id":"??_C@_0CN@HMMHGMMN@ext?9ms?9win?9kernel32?9errorhandli@"}
-{"/rva":2655800,"/size":0,"/vaddr":6445106744,"@id":"??_C@_0DL@OOGMCCM@RtlAllocateHeap?5?$CFws?5depth?5?$CFu?5si@"}
+{"/rva":2655592,"/size":0,"/vaddr":6445106536,"@id":"??_C@_0DL@OOGMCCM@RtlAllocateHeap?5?$CFws?5depth?5?$CFu?5si@"}
 {"/rva":2246752,"/size":0,"/vaddr":6444697696,"@id":"??_C@_0M@FIKPDHKH@edgeiso?4dll@"}
 {"/rva":2466632,"/size":0,"/vaddr":6444917576,"@id":"??_C@_0M@OEDDCMJJ@RegWdQueryW@"}
 {"/rva":2284392,"/size":0,"/vaddr":6444735336,"@id":"??_C@_0N@FNGAIGDB@CDPGetLogger@"}

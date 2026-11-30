@@ -65,7 +65,7 @@
 {"/rva":2244368,"/size":0,"/vaddr":6444695312,"@id":"??_C@_0CG@DAMHLPGD@ext?9ms?9win?9advapi32?9hwprof?9l1?91@"}
 {"/rva":2094992,"/size":0,"/vaddr":6444545936,"@id":"??_C@_0CI@HNOEKNPF@GetExtractIconForContentDirecto@"}
 {"/rva":2659592,"/size":0,"/vaddr":6445110536,"@id":"??_C@_0DG@NEAJFELN@onecore?2base?2appmodel?2runtime?2s@"}
-{"/rva":2662584,"/size":0,"/vaddr":6445113528,"@id":"??_C@_0DN@JNAEGGOI@onecore?2private?2base?2inc?2appmod@"}
+{"/rva":2662528,"/size":0,"/vaddr":6445113472,"@id":"??_C@_0DN@JNAEGGOI@onecore?2private?2base?2inc?2appmod@"}
 {"/rva":2210416,"/size":0,"/vaddr":6444661360,"@id":"??_C@_0M@HANELCHC@sspisrv?4dll@"}
 {"/rva":2475680,"/size":0,"/vaddr":6444926624,"@id":"??_C@_0N@LDIGFANI@RtwqShutdown@"}
 {"/rva":2408088,"/size":0,"/vaddr":6444859032,"@id":"??_C@_0O@NAECEBCK@MQCreateQueue@"}
@@ -80,7 +80,7 @@
 {"/rva":48524,"/size":0,"/vaddr":6442499468,"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"ASN1BERDecNotEndOfContents"}
 {"/procedure_size":7,"/rva":535968,"/size":7,"/vaddr":6442986912,"@id":"AddSecurityPackageW"}
-{"/rva":2855904,"/size":0,"/vaddr":6445306848,"@id":"BaseUsePrivateNamespaces"}
+{"/rva":2855840,"/size":0,"/vaddr":6445306784,"@id":"BaseUsePrivateNamespaces"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"CertFindChainInStore"}
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"ClassicSystemParametersInfoA"}
 {"/rva":508976,"/size":172,"/vaddr":6442959920,"@id":"ClosePrivateNamespace"}
@@ -106,7 +106,7 @@
 {"/rva":483568,"/size":116,"/vaddr":6442934512,"@id":"GetHandleInformation"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"GetInterfaceCurrentTimestampCapabilities"}
 {"/procedure_size":32,"/rva":1241184,"/size":32,"/vaddr":6443692128,"@id":"GetPrinterDataW"}
-{"/rva":2855880,"/size":0,"/vaddr":6445306824,"@id":"HotPatchSpareGlobal16"}
+{"/rva":2855816,"/size":0,"/vaddr":6445306760,"@id":"HotPatchSpareGlobal16"}
 {"/procedure_size":7,"/rva":535968,"/size":7,"/vaddr":6442986912,"@id":"I_DsUpdateReadOnlyServerDnsRecords"}
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"ImageList_DrawIndirect"}
 {"/rva":256112,"/size":48,"/vaddr":6442707056,"@id":"InitOnceComplete"}
@@ -275,4 +275,4 @@
 {"/rva":594320,"/size":0,"/vaddr":6443045264,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_Wwan2SendDeviceServiceCommand"}
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"sqlite3_serialize"}
 {"/rva":931952,"/size":104,"/vaddr":6443382896,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
-{"/rva":2756056,"/size":0,"/vaddr":6445207000,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2756080,"/size":0,"/vaddr":6445207024,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLB"}

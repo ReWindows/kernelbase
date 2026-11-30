@@ -119,7 +119,7 @@
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"GetStorageDeviceInfo"}
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"HICON_UserMarshal64"}
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"ImmGetConversionListW"}
-{"/rva":2797022,"/size":0,"/vaddr":6445247966,"@id":"InterlockedPopEntrySList"}
+{"/rva":2797038,"/size":0,"/vaddr":6445247982,"@id":"InterlockedPopEntrySList"}
 {"/rva":590692,"/size":0,"/vaddr":6443041636,"@id":"IsGetAppliedGPOListInternalWWorkerPresent"}
 {"/procedure_size":4,"/rva":535952,"/size":4,"/vaddr":6442986896,"@id":"IsUserEligibleForSNL"}
 {"/procedure_size":9,"/rva":1247248,"/size":9,"/vaddr":6443698192,"@id":"LresultFromObject"}
@@ -141,7 +141,7 @@
 {"/rva":69680,"/size":132,"/vaddr":6442520624,"@id":"RtlStringCchCopyW"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"SebSignalDeviceEvent"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"SetJobW"}
-{"/rva":2812707,"/size":0,"/vaddr":6445263651,"@id":"SetThreadpoolThreadMaximum"}
+{"/rva":2812723,"/size":0,"/vaddr":6445263667,"@id":"SetThreadpoolThreadMaximum"}
 {"/procedure_size":32,"/rva":1241184,"/size":32,"/vaddr":6443692128,"@id":"SetupDecompressOrCopyFileA"}
 {"/procedure_size":7,"/rva":535984,"/size":7,"/vaddr":6442986928,"@id":"ShouldBlockRevertInternal"}
 {"/procedure_size":4,"/rva":520176,"/size":4,"/vaddr":6442971120,"@id":"SruUnregisterRealTimeStats"}
@@ -269,7 +269,7 @@
 {"/rva":593856,"/size":0,"/vaddr":6443044800,"@id":"ext_ms_win_wer_reporting_l1_1_3_WerStoreGetReportCount"}
 {"/rva":593952,"/size":0,"/vaddr":6443044896,"@id":"ext_ms_win_wwaext_module_l1_1_0_GetExtensionHostModuleCount"}
 {"/rva":594320,"/size":0,"/vaddr":6443045264,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanRegister"}
-{"/rva":2846304,"/size":0,"/vaddr":6445297248,"@id":"lookasideKey"}
+{"/rva":2846272,"/size":0,"/vaddr":6445297216,"@id":"lookasideKey"}
 {"/procedure_size":7,"/rva":535408,"/size":7,"/vaddr":6442986352,"@id":"mixerOpen"}
 {"/procedure_size":30,"/rva":1242640,"/size":30,"/vaddr":6443693584,"@id":"recvfrom"}
 {"/rva":1653512,"/size":0,"/vaddr":6444104456,"@id":"s2359"}

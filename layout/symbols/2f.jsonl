@@ -107,8 +107,8 @@
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?ExpandCabFile@@YAJPEBG0@Z"}
 {"/rva":53772,"/size":0,"/vaddr":6442504716,"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
 {"/rva":608472,"/size":544,"/vaddr":6443059416,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
-{"/rva":2630752,"/size":0,"/vaddr":6445081696,"@id":"?_tlgEvent@?6???$ReportTestResult@$04$0EAAAAAAAAAAA@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?6???$ReportTestResult@$04$0EAAAAAAAAAAA@@123@SAX0@Z@B"}
-{"/rva":2856296,"/size":0,"/vaddr":6445307240,"@id":"?ppg@Globals@ARI@@2PEAVProcessPackageGraphEntry@2@EA"}
+{"/rva":2622560,"/size":0,"/vaddr":6445073504,"@id":"?_tlgEvent@?6???$ReportTestResult@$04$0EAAAAAAAAAAA@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?6???$ReportTestResult@$04$0EAAAAAAAAAAA@@123@SAX0@Z@B"}
+{"/rva":2856240,"/size":0,"/vaddr":6445307184,"@id":"?ppg@Globals@ARI@@2PEAVProcessPackageGraphEntry@2@EA"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"ADsFreeEnumerator"}
 {"/procedure_size":179,"/rva":22248,"/size":179,"/vaddr":6442473192,"@id":"AppIntegrityExtensions::GetWindowsAppsLocation"}
 {"/rva":166604,"/size":244,"/vaddr":6442617548,"@id":"BaseRegOpenClassKey"}
@@ -140,11 +140,11 @@
 {"/rva":1008540,"/size":364,"/vaddr":6443459484,"@id":"GetNTFileName"}
 {"/rva":489344,"/size":148,"/vaddr":6442940288,"@id":"GetPackageId"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"GetUdpStatisticsEx"}
-{"/rva":2795974,"/size":0,"/vaddr":6445246918,"@id":"HeapFree"}
+{"/rva":2795990,"/size":0,"/vaddr":6445246934,"@id":"HeapFree"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"I_CryptNetSetUrlCacheFlushInfo"}
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"ImmGetCandidateWindow"}
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"ImmSetConversionStatus"}
-{"/rva":2796566,"/size":0,"/vaddr":6445247510,"@id":"InitializeCriticalSection"}
+{"/rva":2796582,"/size":0,"/vaddr":6445247526,"@id":"InitializeCriticalSection"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"InitializeHostSettings"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"InitiateSystemShutdownA"}
 {"/rva":587496,"/size":0,"/vaddr":6443038440,"@id":"IsBaseRegUnLoadKeyPresent"}

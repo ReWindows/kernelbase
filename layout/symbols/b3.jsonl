@@ -1,6 +1,6 @@
 {"/rva":677752,"/size":248,"/vaddr":6443128696,"@id":"??0output_archive@tson@@QEAA@AEAVwrite_buffer@1@E@Z"}
 {"/rva":2271864,"/size":0,"/vaddr":6444722808,"@id":"??_C@_05BNECACAJ@IsXAP@"}
-{"/rva":2661072,"/size":0,"/vaddr":6445112016,"@id":"??_C@_05HGFNGHH@lpt6?4@"}
+{"/rva":2661032,"/size":0,"/vaddr":6445111976,"@id":"??_C@_05HGFNGHH@lpt6?4@"}
 {"/rva":2364312,"/size":0,"/vaddr":6444815256,"@id":"??_C@_06DDMBLOOL@EndDoc@"}
 {"/rva":2274144,"/size":0,"/vaddr":6444725088,"@id":"??_C@_0BA@IKMGOKLO@AuthzModifySids@"}
 {"/rva":2319424,"/size":0,"/vaddr":6444770368,"@id":"??_C@_0BB@GGDCECJM@DnsServiceBrowse@"}
@@ -77,7 +77,7 @@
 {"/rva":571784,"/size":168,"/vaddr":6443022728,"@id":"BasepInitializeFindFileHandle"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"CanonicalizedComparePropVal"}
 {"/rva":321072,"/size":68,"/vaddr":6442772016,"@id":"CharNextA#1"}
-{"/rva":2850884,"/size":0,"/vaddr":6445301828,"@id":"ConsoleIsConsoleApplication"}
+{"/rva":2850952,"/size":0,"/vaddr":6445301896,"@id":"ConsoleIsConsoleApplication"}
 {"/procedure_size":11,"/rva":539136,"/size":11,"/vaddr":6442990080,"@id":"CreateOutlookApp"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"CredUIStoreSSOCredW"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"CryptFormatObject"}

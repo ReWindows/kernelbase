@@ -1,4 +1,4 @@
-{"/rva":2186452,"/size":0,"/vaddr":6444637396,"@id":"??_C@_04PJOLNDGD@data@"}
+{"/rva":2186096,"/size":0,"/vaddr":6444637040,"@id":"??_C@_04PJOLNDGD@data@"}
 {"/rva":2365244,"/size":0,"/vaddr":6444816188,"@id":"??_C@_06KJCNECEM@BitBlt@"}
 {"/rva":2210656,"/size":0,"/vaddr":6444661600,"@id":"??_C@_07DIEEAKFO@slc?4dll@"}
 {"/rva":2038368,"/size":0,"/vaddr":6444489312,"@id":"??_C@_07MCKEIOFM@_lwrite@"}
@@ -14,7 +14,7 @@
 {"/rva":2535024,"/size":0,"/vaddr":6444985968,"@id":"??_C@_0BD@KBAFPGNC@MapiIdToEmailUdmId@"}
 {"/rva":2340816,"/size":0,"/vaddr":6444791760,"@id":"??_C@_0BD@KPIAIJOL@JetBackupInstanceA@"}
 {"/rva":2281048,"/size":0,"/vaddr":6444731992,"@id":"??_C@_0BD@MMEEILEE@BthpMapStatusToErr@"}
-{"/rva":2652296,"/size":0,"/vaddr":6445103240,"@id":"??_C@_0BE@GLHPDJEC@Persist?5?$CFu?5path?5?$CFws@"}
+{"/rva":2652224,"/size":0,"/vaddr":6445103168,"@id":"??_C@_0BE@GLHPDJEC@Persist?5?$CFu?5path?5?$CFws@"}
 {"/rva":2367160,"/size":0,"/vaddr":6444818104,"@id":"??_C@_0BE@JLBHAGMH@GdipGetPropertyItem@"}
 {"/rva":2162840,"/size":0,"/vaddr":6444613784,"@id":"??_C@_0BE@OAFOGJF@DPA_DestroyCallback@"}
 {"/rva":2322584,"/size":0,"/vaddr":6444773528,"@id":"??_C@_0BE@PHMFDCJB@DriverStorePublishW@"}
@@ -51,14 +51,14 @@
 {"/rva":2071520,"/size":0,"/vaddr":6444522464,"@id":"??_C@_0BN@IGHJCOCP@CreateLocalizationDesktopIni@"}
 {"/rva":2385776,"/size":0,"/vaddr":6444836720,"@id":"??_C@_0BN@INKKGKKL@KerbClientUnpackKdcReplyBody@"}
 {"/rva":2161536,"/size":0,"/vaddr":6444612480,"@id":"??_C@_0BN@KLHGNODE@UMgrQueryDefaultAccountToken@"}
-{"/rva":2652872,"/size":0,"/vaddr":6445103816,"@id":"??_C@_0BN@OPLLAICC@RtlGetDaclSecurityDescriptor@"}
+{"/rva":2652896,"/size":0,"/vaddr":6445103840,"@id":"??_C@_0BN@OPLLAICC@RtlGetDaclSecurityDescriptor@"}
 {"/rva":2506384,"/size":0,"/vaddr":6444957328,"@id":"??_C@_0BO@DOJFONPC@SspirAcquireCredentialsHandle@"}
 {"/rva":2261560,"/size":0,"/vaddr":6444712504,"@id":"??_C@_0BP@DDGKILCC@api?9ms?9win?9core?9job?9l2?91?91?4dll@"}
 {"/rva":2274040,"/size":0,"/vaddr":6444724984,"@id":"??_C@_0BP@DIPKPAAM@AuthzShutdownRemoteAccessCheck@"}
 {"/rva":2458544,"/size":0,"/vaddr":6444909488,"@id":"??_C@_0BP@PONEGEK@PropVariantToDoubleVectorAlloc@"}
 {"/rva":2085360,"/size":0,"/vaddr":6444536304,"@id":"??_C@_0CA@DGJPPABG@ShouldCreatePackageRootMetadata@"}
 {"/rva":2071880,"/size":0,"/vaddr":6444522824,"@id":"??_C@_0CA@LHCABDIK@GetCommandProviderForFolderType@"}
-{"/rva":2646888,"/size":0,"/vaddr":6445097832,"@id":"??_C@_0CB@KHHHJCPF@GetRoamingLastObservedChangeTim@"}
+{"/rva":2647336,"/size":0,"/vaddr":6445098280,"@id":"??_C@_0CB@KHHHJCPF@GetRoamingLastObservedChangeTim@"}
 {"/rva":2541432,"/size":0,"/vaddr":6444992376,"@id":"??_C@_0CB@NDCJBOEE@ProcessConfigurationPayloadRepl@"}
 {"/rva":2104520,"/size":0,"/vaddr":6444555464,"@id":"??_C@_0CC@HKPCFFP@ValidateRemoteVmNamedPipeEndpoi@"}
 {"/rva":2020248,"/size":0,"/vaddr":6444471192,"@id":"??_C@_0CC@JJBHJOAI@GetCurrentPackageResourcesConte@"}
@@ -84,7 +84,7 @@
 {"/rva":2633816,"/size":0,"/vaddr":6445084760,"@id":"??_C@_13CGOKJPIL@?$AA?1@"}
 {"/rva":2641064,"/size":0,"/vaddr":6445092008,"@id":"??_C@_15EOCHABEP@?$AA?$CG?$AA2@"}
 {"/rva":2204816,"/size":0,"/vaddr":6444655760,"@id":"??_C@_1GA@INIOEGOE@?$AAA?$AAl?$AAl?$AAo?$AAw?$AA?5?$AAr?$AAa?$AAc?$AAe?$AA?5?$AAc?$AAo?$AAn?$AAd@"}
-{"/rva":2653264,"/size":0,"/vaddr":6445104208,"@id":"??_C@_1O@GGMOMCPO@?$AA?2?$AAA?$AAC?$AA?2?$AA?$CD?$AA?$CB@"}
+{"/rva":2653304,"/size":0,"/vaddr":6445104248,"@id":"??_C@_1O@GGMOMCPO@?$AA?2?$AAA?$AAC?$AA?2?$AA?$CD?$AA?$CB@"}
 {"/rva":46484,"/size":0,"/vaddr":6442497428,"@id":"?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGW4ProcessPackageGraphEntryFlags@2@@Z"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?CDPGetUserActivitySettingsForUser@@YAJ_KPEAPEAPEAX@Z"}
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"?ComSvcsExceptionFilter@@YAKPEAU_EXCEPTION_POINTERS@@PEBG1@Z"}
@@ -280,7 +280,7 @@
 {"/rva":593952,"/size":0,"/vaddr":6443044896,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtOpenChannelConfig"}
 {"/rva":593856,"/size":0,"/vaddr":6443044800,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtGetTitleIdForPackage"}
 {"/rva":1979280,"/size":0,"/vaddr":6444430224,"@id":"g_pReadingLayoutFromScript"}
-{"/rva":2860200,"/size":0,"/vaddr":6445311144,"@id":"g_pszTransientRoot"}
+{"/rva":2860136,"/size":0,"/vaddr":6445311080,"@id":"g_pszTransientRoot"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"glCopySubTextureCHROMIUM"}
 {"/procedure_size":5,"/rva":536160,"/size":5,"/vaddr":6442987104,"@id":"ldap_result"}
 {"/rva":82176,"/size":0,"/vaddr":6442533120,"@id":"lstrcmpi"}

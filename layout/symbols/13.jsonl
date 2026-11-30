@@ -70,7 +70,7 @@
 {"/rva":2047720,"/size":0,"/vaddr":6444498664,"@id":"??_C@_0CJ@KJJEAPLB@RoParameterizedTypeExtraGetType@"}
 {"/rva":2462528,"/size":0,"/vaddr":6444913472,"@id":"??_C@_0DA@FBEICOFB@PAL_ServiceFreeTransientObjectS@"}
 {"/rva":2611056,"/size":0,"/vaddr":6445062000,"@id":"??_C@_0DA@OEAKBGFK@PowerRegisterForEffectivePowerM@"}
-{"/rva":2649264,"/size":0,"/vaddr":6445100208,"@id":"??_C@_0L@KIAPHAEH@Initialize@"}
+{"/rva":2649232,"/size":0,"/vaddr":6445100176,"@id":"??_C@_0L@KIAPHAEH@Initialize@"}
 {"/rva":2428408,"/size":0,"/vaddr":6444879352,"@id":"??_C@_0N@HDLEHODF@DirFindEntry@"}
 {"/rva":2214496,"/size":0,"/vaddr":6444665440,"@id":"??_C@_0N@INEALFLA@feclient?4dll@"}
 {"/rva":2530408,"/size":0,"/vaddr":6444981352,"@id":"??_C@_0N@IPGECGPG@EnableWindow@"}
@@ -91,15 +91,15 @@
 {"/rva":729700,"/size":280,"/vaddr":6443180644,"@id":"?tson_to_json@tson@@YAJPEBDAEAVjson_write_buffer@1@@Z"}
 {"/procedure_size":50,"/rva":13356,"/size":50,"/vaddr":6442464300,"@id":"ARI::GetExternalLocation"}
 {"/rva":480252,"/size":84,"/vaddr":6442931196,"@id":"AllocatePredefinedHandleUnit"}
-{"/rva":2850840,"/size":0,"/vaddr":6445301784,"@id":"BasepTimerQueueDoneFlag"}
-{"/rva":2857640,"/size":0,"/vaddr":6445308584,"@id":"BasepUEFLock"}
+{"/rva":2850796,"/size":0,"/vaddr":6445301740,"@id":"BasepTimerQueueDoneFlag"}
+{"/rva":2857568,"/size":0,"/vaddr":6445308512,"@id":"BasepUEFLock"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"CAEnumCertTypesForCAEx"}
 {"/procedure_size":32,"/rva":1242592,"/size":32,"/vaddr":6443693536,"@id":"CfEnumAppPolicy"}
 {"/procedure_size":32,"/rva":1242592,"/size":32,"/vaddr":6443693536,"@id":"CfOpenProgressEvent"}
 {"/rva":83952,"/size":128,"/vaddr":6442534896,"@id":"CharUpperW"}
 {"/procedure_size":29,"/rva":1244176,"/size":29,"/vaddr":6443695120,"@id":"ClearPushedOpacitiesFromGadgetTree"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"CryptMsgVerifyCountersignatureEncodedEx"}
-{"/rva":2672128,"/size":0,"/vaddr":6445123072,"@id":"DnsApiDllString"}
+{"/rva":2672160,"/size":0,"/vaddr":6445123104,"@id":"DnsApiDllString"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"DriverPackageGetPropertyW"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"DriverStoreSelectNodeW"}
 {"/procedure_size":7,"/rva":535968,"/size":7,"/vaddr":6442986912,"@id":"DsGetServersAndSitesForNetLogon"}
@@ -144,7 +144,7 @@
 {"/procedure_size":32,"/rva":1241008,"/size":32,"/vaddr":6443691952,"@id":"SetEntriesInAclW"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"SetupCommitFileQueueW"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"SetupGetSourceInfoW"}
-{"/rva":2850576,"/size":0,"/vaddr":6445301520,"@id":"SmbiosTotalMemory"}
+{"/rva":2850544,"/size":0,"/vaddr":6445301488,"@id":"SmbiosTotalMemory"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"SpInfGetVersionNode"}
 {"/procedure_size":14,"/rva":540320,"/size":14,"/vaddr":6442991264,"@id":"SpmpEventWrite"}
 {"/procedure_size":53,"/rva":472164,"/size":53,"/vaddr":6442923108,"@id":"StateRepository::Cache::Key_NoThrow::EnsureCapacity"}
@@ -164,7 +164,7 @@
 {"/procedure_size":32,"/rva":751728,"/size":32,"/vaddr":6443202672,"@id":"WriteFile$filt$0"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"WwanDeleteProfile"}
 {"/rva":146496,"/size":464,"/vaddr":6442597440,"@id":"_GetMUIStringFromCache"}
-{"/rva":2748304,"/size":0,"/vaddr":6445199248,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":2748328,"/size":0,"/vaddr":6445199272,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":1983936,"/size":0,"/vaddr":6444434880,"@id":"__imp__strlwr"}
 {"/rva":593824,"/size":0,"/vaddr":6443044768,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_3_GetPackageOSMaxVersionTested"}
 {"/rva":593952,"/size":0,"/vaddr":6443044896,"@id":"api_ms_win_core_atoms_l1_1_0_GlobalGetAtomNameW"}

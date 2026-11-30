@@ -61,7 +61,7 @@
 {"/rva":2591144,"/size":0,"/vaddr":6445042088,"@id":"??_C@_0CE@PJMACMJL@WFDSvcLowPrivGetProvisioningInf@"}
 {"/rva":2546808,"/size":0,"/vaddr":6444997752,"@id":"??_C@_0CG@CFLNOKPG@WebAuthNFreeEncodedAccountInfor@"}
 {"/rva":2239128,"/size":0,"/vaddr":6444690072,"@id":"??_C@_0CH@BEMEKDJ@ext?9ms?9win?9core?9psm?9service?9l1?9@"}
-{"/rva":2667128,"/size":0,"/vaddr":6445118072,"@id":"??_C@_0CL@GLMJDONN@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?5PEB?5f@"}
+{"/rva":2667304,"/size":0,"/vaddr":6445118248,"@id":"??_C@_0CL@GLMJDONN@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?5PEB?5f@"}
 {"/rva":2083688,"/size":0,"/vaddr":6444534632,"@id":"??_C@_0CM@IKLBHGIC@FreeAppExecutionAliasInfoWithLi@"}
 {"/rva":2103328,"/size":0,"/vaddr":6444554272,"@id":"??_C@_0CM@KMABACGH@ResourcePolicy_SetGlobalProcess@"}
 {"/rva":2236360,"/size":0,"/vaddr":6444687304,"@id":"??_C@_0CN@CBGJJBIE@ext?9ms?9win?9feclient?9encryptedfi@"}
@@ -91,7 +91,7 @@
 {"/rva":2640848,"/size":0,"/vaddr":6445091792,"@id":"??_C@_15EOKJEJNM@?$AAF?$AA?9@"}
 {"/rva":2639384,"/size":0,"/vaddr":6445090328,"@id":"??_C@_15IBHEJGHO@?$AAm?$AA?$BD@"}
 {"/rva":2639552,"/size":0,"/vaddr":6445090496,"@id":"??_C@_15IKPDKHPM@?$PP?$LM?$AAV@"}
-{"/rva":2644704,"/size":0,"/vaddr":6445095648,"@id":"??_C@_1BE@MCHPLFCF@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2@"}
+{"/rva":2644760,"/size":0,"/vaddr":6445095704,"@id":"??_C@_1BE@MCHPLFCF@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2@"}
 {"/rva":2006816,"/size":0,"/vaddr":6444457760,"@id":"??_C@_1CC@MFOKELJD@?$AAL?$AAo?$AAa?$AAd?$AAC?$AAH?$AAP?$AAE?$AAB?$AAi?$AAn?$AAa?$AAr?$AAi?$AAe@"}
 {"/rva":413000,"/size":0,"/vaddr":6442863944,"@id":"?DeleteSetting@StateContainer@@QEAAJPEBG@Z"}
 {"/rva":687820,"/size":200,"/vaddr":6443138764,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
@@ -105,7 +105,7 @@
 {"/procedure_size":7,"/rva":535968,"/size":7,"/vaddr":6442986912,"@id":"AddSecurityPackageA"}
 {"/procedure_size":129,"/rva":237808,"/size":129,"/vaddr":6442688752,"@id":"AppXMiniRepository::Open"}
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"AudioHIDProcessAppCommand"}
-{"/rva":2850512,"/size":0,"/vaddr":6445301456,"@id":"BaseHeap"}
+{"/rva":2850480,"/size":0,"/vaddr":6445301424,"@id":"BaseHeap"}
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"CertAutoEnrollment"}
 {"/procedure_size":29,"/rva":1244176,"/size":29,"/vaddr":6443695120,"@id":"CustomGadgetHitTestQuery"}
 {"/procedure_size":32,"/rva":1245216,"/size":32,"/vaddr":6443696160,"@id":"D3DKMTEscape"}

@@ -127,7 +127,7 @@
 {"/procedure_size":20,"/rva":1247488,"/size":20,"/vaddr":6443698432,"@id":"InitPropVariantFromResource"}
 {"/rva":535776,"/size":0,"/vaddr":6442986720,"@id":"InstallEULA"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"InternetConnectW"}
-{"/rva":2853808,"/size":0,"/vaddr":6445304752,"@id":"IoStatusRegChange"}
+{"/rva":2853744,"/size":0,"/vaddr":6445304688,"@id":"IoStatusRegChange"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"IpcfIsFileStreamEncrypted"}
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"IsNotifySuspended"}
 {"/procedure_size":7,"/rva":536624,"/size":7,"/vaddr":6442987568,"@id":"IsWDAGEnabledForEdge"}
@@ -264,4 +264,4 @@
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"sqlite3_create_filename"}
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"sqlite3_db_release_memory"}
 {"/rva":2933568,"/size":0,"/vaddr":6445384512,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2756080,"/size":0,"/vaddr":6445207024,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2756104,"/size":0,"/vaddr":6445207048,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLB"}

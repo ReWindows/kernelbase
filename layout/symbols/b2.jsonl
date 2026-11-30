@@ -83,13 +83,13 @@
 {"/rva":2601904,"/size":0,"/vaddr":6445052848,"@id":"??_C@_1BA@FJPOMCMI@?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":2637512,"/size":0,"/vaddr":6445088456,"@id":"??_C@_1BM@LKJGNIEF@?$AAs?$AAP?$AAo?$AAs?$AAi?$AAt?$AAi?$AAv?$AAe?$AAS?$AAi?$AAg?$AAn@"}
 {"/rva":2203760,"/size":0,"/vaddr":6444654704,"@id":"??_C@_1JO@HHPEHAMF@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAs?$AA?5?$AAt?$AAh?$AAe?$AA?5?$AAU?$AAs@"}
-{"/rva":2659912,"/size":0,"/vaddr":6445110856,"@id":"??_C@_1M@FOFECEPN@?$AAl?$AAi?$AAg?$AAh?$AAt@"}
+{"/rva":2660088,"/size":0,"/vaddr":6445111032,"@id":"??_C@_1M@FOFECEPN@?$AAl?$AAi?$AAg?$AAh?$AAt@"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?CDPCreateAllDevicesQuery@@YAJPEAPEAPEAX@Z"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?CDPGetActivityStoreInternal@@YAJPEAPEAPEAX@Z"}
 {"/rva":226380,"/size":0,"/vaddr":6442677324,"@id":"?InitializeCommonString@String@Common@@SAJPEAGPEAUCOMMON_STRING@2@@Z"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"?ObjectStublessClient13@@YAXXZ"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?WldpIsAppApprovedByPolicy@@YAJPEBG_K@Z"}
-{"/rva":2860088,"/size":0,"/vaddr":6445311032,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
+{"/rva":2860024,"/size":0,"/vaddr":6445310968,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"ASN1objectidentifier_cmp"}
 {"/rva":745188,"/size":996,"/vaddr":6443196132,"@id":"BaseRegEnumValueOld"}
 {"/procedure_size":32,"/rva":1241184,"/size":32,"/vaddr":6443692128,"@id":"BluetoothGetServicePnpInstance"}
@@ -153,9 +153,9 @@
 {"/procedure_size":21,"/rva":1244352,"/size":21,"/vaddr":6443695296,"@id":"WSDCreateDeviceProxyAdvanced"}
 {"/rva":1253600,"/size":0,"/vaddr":6443704544,"@id":"WTSCreateListenerW"}
 {"/rva":1253600,"/size":0,"/vaddr":6443704544,"@id":"WTSFreeMemoryExW"}
-{"/rva":2816736,"/size":0,"/vaddr":6445267680,"@id":"WaitForThreadpoolTimerCallbacks"}
+{"/rva":2816752,"/size":0,"/vaddr":6445267696,"@id":"WaitForThreadpoolTimerCallbacks"}
 {"/procedure_size":7,"/rva":538224,"/size":7,"/vaddr":6442989168,"@id":"WsAddErrorString"}
-{"/rva":2673576,"/size":0,"/vaddr":6445124520,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":2673596,"/size":0,"/vaddr":6445124540,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":2849768,"/size":0,"/vaddr":6445300712,"@id":"__hmod__ext_ms_win_kernelbase_processthread_l1_1_0_dll"}
 {"/rva":1986704,"/size":0,"/vaddr":6444437648,"@id":"__imp_NtMapViewOfSectionEx"}
 {"/rva":1984616,"/size":0,"/vaddr":6444435560,"@id":"__imp_RtlExitUserThread"}

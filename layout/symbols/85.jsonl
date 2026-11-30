@@ -1,7 +1,7 @@
 {"/rva":49740,"/size":52,"/vaddr":6442500684,"@id":"??$Allocate@G@ARI@@YAPEAG_K@Z"}
 {"/rva":648956,"/size":584,"/vaddr":6443099900,"@id":"??$ReportTestResult@$04$07@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"}
 {"/rva":678972,"/size":60,"/vaddr":6443129916,"@id":"??1TipRegistryAggregateResultsStorage@details@tip@@QEAA@XZ"}
-{"/rva":2660720,"/size":0,"/vaddr":6445111664,"@id":"??_C@_03NDFEINMN@x86@"}
+{"/rva":2660688,"/size":0,"/vaddr":6445111632,"@id":"??_C@_03NDFEINMN@x86@"}
 {"/rva":2329376,"/size":0,"/vaddr":6444780320,"@id":"??_C@_08FHMBKDEL@DusmFree@"}
 {"/rva":2248944,"/size":0,"/vaddr":6444699888,"@id":"??_C@_08JBKFIPKK@avrt?4dll@"}
 {"/rva":2523064,"/size":0,"/vaddr":6444974008,"@id":"??_C@_09FOPFMPEJ@wsprintfA@"}
@@ -67,7 +67,7 @@
 {"/rva":2506568,"/size":0,"/vaddr":6444957512,"@id":"??_C@_0CM@CFBEHNFO@AccountsMgmtSyncAccountAndWaitF@"}
 {"/rva":2253824,"/size":0,"/vaddr":6444704768,"@id":"??_C@_0CO@FDHFNGCL@api?9ms?9win?9rtcore?9ntuser?9wmpoin@"}
 {"/rva":2088608,"/size":0,"/vaddr":6444539552,"@id":"??_C@_0DM@ODLALAGJ@AudioPolicyManagerExtension_Han@"}
-{"/rva":2656136,"/size":0,"/vaddr":6445107080,"@id":"??_C@_0DO@LILGGKND@ValidateSettingPathAndSplitInCo@"}
+{"/rva":2656224,"/size":0,"/vaddr":6445107168,"@id":"??_C@_0DO@LILGGKND@ValidateSettingPathAndSplitInCo@"}
 {"/rva":2466856,"/size":0,"/vaddr":6444917800,"@id":"??_C@_0M@IAFCEBFA@RegPdQueryW@"}
 {"/rva":2246704,"/size":0,"/vaddr":6444697648,"@id":"??_C@_0M@JDJJHKJD@edputil?4dll@"}
 {"/rva":2603824,"/size":0,"/vaddr":6445054768,"@id":"??_C@_0M@KEOLPCO@RegFlushKey@"}
@@ -278,6 +278,6 @@
 {"/rva":594320,"/size":0,"/vaddr":6443045264,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanRegisterNotification"}
 {"/rva":593856,"/size":0,"/vaddr":6443044800,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetAttestation"}
 {"/rva":593856,"/size":0,"/vaddr":6443044800,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtOpenXvnMgr"}
-{"/rva":2856016,"/size":0,"/vaddr":6445306960,"@id":"g_wil_details_internalGetFeatureEnabledState"}
+{"/rva":2855952,"/size":0,"/vaddr":6445306896,"@id":"g_wil_details_internalGetFeatureEnabledState"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"ucsdet_close"}
 {"/rva":614048,"/size":48,"/vaddr":6443064992,"@id":"wil_details_FeatureDescriptors_SkipPadding"}

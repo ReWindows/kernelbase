@@ -89,10 +89,10 @@
 {"/rva":539136,"/size":0,"/vaddr":6442990080,"@id":"?ReleaseAutoUpdatePolicy@@YAJPEAPEAG@Z"}
 {"/rva":704748,"/size":536,"/vaddr":6443155692,"@id":"?ReportCachedResults@ShutdownTestReporter@details@tip@@QEAAXXZ"}
 {"/rva":610840,"/size":664,"/vaddr":6443061784,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/rva":2622074,"/size":0,"/vaddr":6445073018,"@id":"?_tlgEvent@?6???$ReportTestResult@$01$0CAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?6???$ReportTestResult@$01$0CAAAAAAAAAAJ@@123@SAX0@Z@B"}
+{"/rva":2626691,"/size":0,"/vaddr":6445077635,"@id":"?_tlgEvent@?6???$ReportTestResult@$01$0CAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?6???$ReportTestResult@$01$0CAAAAAAAAAAJ@@123@SAX0@Z@B"}
 {"/procedure_size":530,"/rva":34868,"/size":530,"/vaddr":6442485812,"@id":"ARI::DependencyMiniRepository::_PACKAGE_IDENTITY::ConvertToPackageInfo"}
 {"/rva":7668,"/size":88,"/vaddr":6442458612,"@id":"AddTimeZoneRule"}
-{"/rva":2183232,"/size":0,"/vaddr":6444634176,"@id":"AppModelRuntimeAppIntegrityAppTerminated"}
+{"/rva":2183240,"/size":0,"/vaddr":6444634184,"@id":"AppModelRuntimeAppIntegrityAppTerminated"}
 {"/rva":2016336,"/size":0,"/vaddr":6444467280,"@id":"ApplicationPackageTypeSids"}
 {"/procedure_size":7,"/rva":536592,"/size":7,"/vaddr":6442987536,"@id":"CM_Disconnect_Machine"}
 {"/procedure_size":7,"/rva":536592,"/size":7,"/vaddr":6442987536,"@id":"CM_Free_Log_Conf_Handle"}
@@ -299,4 +299,4 @@
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"sqlite3_initialize"}
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"sqlite3_is_interrupted"}
 {"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"sqlite3_total_changes"}
-{"/rva":2843288,"/size":0,"/vaddr":6445294232,"@id":"userSeparator"}
+{"/rva":2843304,"/size":0,"/vaddr":6445294248,"@id":"userSeparator"}

@@ -12,7 +12,7 @@
 {"/rva":2546232,"/size":0,"/vaddr":6444997176,"@id":"??_C@_0BB@PBCDBCNO@WdiCloseInstance@"}
 {"/rva":2276064,"/size":0,"/vaddr":6444727008,"@id":"??_C@_0BC@EMJDOIIL@PowerCapabilities@"}
 {"/rva":2303008,"/size":0,"/vaddr":6444753952,"@id":"??_C@_0BC@JEAENNKH@SystemFunction036@"}
-{"/rva":2661160,"/size":0,"/vaddr":6445112104,"@id":"??_C@_0BC@JEPMKOAG@abc_1234567890abc@"}
+{"/rva":2661264,"/size":0,"/vaddr":6445112208,"@id":"??_C@_0BC@JEPMKOAG@abc_1234567890abc@"}
 {"/rva":2169696,"/size":0,"/vaddr":6444620640,"@id":"??_C@_0BC@LDDIJFHM@SHDefExtractIconW@"}
 {"/rva":2524120,"/size":0,"/vaddr":6444975064,"@id":"??_C@_0BC@MIPHBDFH@SetWindowLongPtrA@"}
 {"/rva":2579480,"/size":0,"/vaddr":6445030424,"@id":"??_C@_0BC@NKMIKAEA@sqlite3_blob_read@"}
@@ -43,7 +43,7 @@
 {"/rva":2578816,"/size":0,"/vaddr":6445029760,"@id":"??_C@_0BL@PGICEKOD@sqlite3_column_origin_name@"}
 {"/rva":2561384,"/size":0,"/vaddr":6445012328,"@id":"??_C@_0BM@BEAABIKO@UrlCacheRetrieveEntryStream@"}
 {"/rva":2592304,"/size":0,"/vaddr":6445043248,"@id":"??_C@_0BM@NLDMJFKP@WFDLowPrivStopUsingGroupInt@"}
-{"/rva":2656104,"/size":0,"/vaddr":6445107048,"@id":"??_C@_0BO@EAJHAHIG@IsValueTypeInRange?5?$CFu?5size?5?$CFu@"}
+{"/rva":2656008,"/size":0,"/vaddr":6445106952,"@id":"??_C@_0BO@EAJHAHIG@IsValueTypeInRange?5?$CFu?5size?5?$CFu@"}
 {"/rva":2045896,"/size":0,"/vaddr":6444496840,"@id":"??_C@_0BP@EHGFHAKK@GetApplicationRecoveryCallback@"}
 {"/rva":2589712,"/size":0,"/vaddr":6445040656,"@id":"??_C@_0BP@EOGJDFLN@WlanHostedNetworkQueryProperty@"}
 {"/rva":2547072,"/size":0,"/vaddr":6444998016,"@id":"??_C@_0BP@IHGIHLA@WebAuthNCtapVerifyGetAssertion@"}
@@ -270,5 +270,5 @@
 {"/rva":593952,"/size":0,"/vaddr":6443044896,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtGetQueryInfo"}
 {"/rva":593856,"/size":0,"/vaddr":6443044800,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetTimePickerSelection"}
 {"/rva":535952,"/size":0,"/vaddr":6442986896,"@id":"u_charType"}
-{"/rva":2756392,"/size":0,"/vaddr":6445207336,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2756416,"/size":0,"/vaddr":6445207360,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":2933720,"/size":0,"/vaddr":6445384664,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLA"}

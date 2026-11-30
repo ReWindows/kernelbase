@@ -4,7 +4,7 @@
 {"/rva":2266320,"/size":0,"/vaddr":6444717264,"@id":"??_C@_08GPAHBIJI@DelNodeW@"}
 {"/rva":2147048,"/size":0,"/vaddr":6444597992,"@id":"??_C@_0BA@INBDCDPA@GetTitleBarInfo@"}
 {"/rva":2575304,"/size":0,"/vaddr":6445026248,"@id":"??_C@_0BB@CHKPCCOA@sqlite3_shutdown@"}
-{"/rva":2644352,"/size":0,"/vaddr":6445095296,"@id":"??_C@_0BB@EONIJAAF@?2?2?$CFCOMPUTERNAME?$CF@"}
+{"/rva":2644336,"/size":0,"/vaddr":6445095280,"@id":"??_C@_0BB@EONIJAAF@?2?2?$CFCOMPUTERNAME?$CF@"}
 {"/rva":2034080,"/size":0,"/vaddr":6444485024,"@id":"??_C@_0BB@GCAJGDFO@FindFirstVolumeA@"}
 {"/rva":2552352,"/size":0,"/vaddr":6445003296,"@id":"??_C@_0BC@IHMJKMOP@WsAddCustomHeader@"}
 {"/rva":2543256,"/size":0,"/vaddr":6444994200,"@id":"??_C@_0BC@JFINKPAM@ToplGraphMakeRing@"}
@@ -51,7 +51,7 @@
 {"/rva":2286008,"/size":0,"/vaddr":6444736952,"@id":"??_C@_0CC@CJEOFIKC@CDPCreateCallbackNotifierIntern@"}
 {"/rva":2352544,"/size":0,"/vaddr":6444803488,"@id":"??_C@_0CC@JEANKPIH@FwCreateSDDLStringFromPolicyApp@"}
 {"/rva":2329304,"/size":0,"/vaddr":6444780248,"@id":"??_C@_0CC@NBGKNGGE@DusmGetConnectionListNetworkUsa@"}
-{"/rva":2652104,"/size":0,"/vaddr":6445103048,"@id":"??_C@_0CD@IDLMELJB@GetStateRootSubfolderPath?5SETTI@"}
+{"/rva":2651960,"/size":0,"/vaddr":6445102904,"@id":"??_C@_0CD@IDLMELJB@GetStateRootSubfolderPath?5SETTI@"}
 {"/rva":2309568,"/size":0,"/vaddr":6444760512,"@id":"??_C@_0CD@ILJMDDNM@DavCheckAndConvertHttpUrlToUncN@"}
 {"/rva":2122112,"/size":0,"/vaddr":6444573056,"@id":"??_C@_0CE@LDBEBLFN@NtGdiGetOutlineTextMetricsInter@"}
 {"/rva":2253008,"/size":0,"/vaddr":6444703952,"@id":"??_C@_0CE@MEGAGNNI@api?9ms?9win?9security?9base?9l1?92?91@"}
@@ -91,7 +91,7 @@
 {"/rva":714156,"/size":344,"/vaddr":6443165100,"@id":"?TestQueryDataHelper@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAAHAEAUStoredTestData@23@W4TestQueryOptions@@IAEAUTestInfo@@AEAUStoredProps@23@AEA_N@Z"}
 {"/rva":720064,"/size":92,"/vaddr":6443171008,"@id":"?_Change_array@?$vector@GU?$allocator@G@details_abi@tip@@@std@@AEAAXQEAG_K1@Z"}
 {"/rva":1025072,"/size":172,"/vaddr":6443476016,"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z"}
-{"/rva":2861296,"/size":0,"/vaddr":6445312240,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ@4PAGA"}
+{"/rva":2861232,"/size":0,"/vaddr":6445312176,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ@4PAGA"}
 {"/procedure_size":419,"/rva":35500,"/size":419,"/vaddr":6442486444,"@id":"ARI::DependencyMiniRepository::_DEPENDENCY_GRAPH::SizeAsPackageInfo"}
 {"/rva":1177328,"/size":320,"/vaddr":6443628272,"@id":"AccessCheckByTypeAndAuditAlarmW"}
 {"/procedure_size":11,"/rva":538976,"/size":11,"/vaddr":6442989920,"@id":"AssocCreate"}
@@ -124,7 +124,7 @@
 {"/rva":436904,"/size":960,"/vaddr":6442887848,"@id":"GetNumberString"}
 {"/procedure_size":32,"/rva":1242592,"/size":32,"/vaddr":6443693536,"@id":"GetPrintOutputInfo"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"GetTextCharsetInfo"}
-{"/rva":2855808,"/size":0,"/vaddr":6445306752,"@id":"HotPatchSpareGlobal1"}
+{"/rva":2855744,"/size":0,"/vaddr":6445306688,"@id":"HotPatchSpareGlobal1"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"HttpIndicatePageLoadComplete"}
 {"/procedure_size":4,"/rva":520176,"/size":4,"/vaddr":6442971120,"@id":"IECompatLogDirectXFilterPrefix"}
 {"/procedure_size":7,"/rva":535408,"/size":7,"/vaddr":6442986352,"@id":"IECompatLogEvent"}
@@ -156,7 +156,7 @@
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"RegMergeOnlyMachinePolicy"}
 {"/procedure_size":29,"/rva":1241952,"/size":29,"/vaddr":6443692896,"@id":"RegQueryValueExW"}
 {"/procedure_size":4,"/rva":520176,"/size":4,"/vaddr":6442971120,"@id":"ReleaseBindInfo"}
-{"/rva":2808853,"/size":0,"/vaddr":6445259797,"@id":"RemoveVectoredExceptionHandler"}
+{"/rva":2808869,"/size":0,"/vaddr":6445259813,"@id":"RemoveVectoredExceptionHandler"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"SHPropStgReadMultiple"}
 {"/procedure_size":7,"/rva":535968,"/size":7,"/vaddr":6442986912,"@id":"SamCreateGroupInDomain"}
 {"/procedure_size":4,"/rva":535952,"/size":4,"/vaddr":6442986896,"@id":"SampGetDisableResetBadPwdCountForward"}

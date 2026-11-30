@@ -32,7 +32,7 @@
 {"/rva":2520248,"/size":0,"/vaddr":6444971192,"@id":"??_C@_0BI@BNIDLKDL@ReleaseAutoUpdatePolicy@"}
 {"/rva":2539848,"/size":0,"/vaddr":6444990792,"@id":"??_C@_0BI@FKDAHLLJ@GetFileVersionInfoSizeA@"}
 {"/rva":2325632,"/size":0,"/vaddr":6444776576,"@id":"??_C@_0BI@JJOFODB@SkipDLLUnloadInitChecks@"}
-{"/rva":2650784,"/size":0,"/vaddr":6445101728,"@id":"??_C@_0BI@MKOPKHMB@GetUserKey?5open?5?$CFws?5?$CFws@"}
+{"/rva":2650632,"/size":0,"/vaddr":6445101576,"@id":"??_C@_0BI@MKOPKHMB@GetUserKey?5open?5?$CFws?5?$CFws@"}
 {"/rva":2094616,"/size":0,"/vaddr":6444545560,"@id":"??_C@_0BI@PPDJLPLM@GetGamepadInputListener@"}
 {"/rva":2109392,"/size":0,"/vaddr":6444560336,"@id":"??_C@_0BJ@DJMGPFDE@SendWithSenseParseWorker@"}
 {"/rva":2535384,"/size":0,"/vaddr":6444986328,"@id":"??_C@_0BJ@ILMBGDJD@UnregisterGPNotification@"}
@@ -67,7 +67,7 @@
 {"/rva":2348064,"/size":0,"/vaddr":6444799008,"@id":"??_C@_0CK@HDDGBEDE@FveDeleteRecoveryPasswordsFromC@"}
 {"/rva":2231168,"/size":0,"/vaddr":6444682112,"@id":"??_C@_0CN@BGOMCAFP@ext?9ms?9win?9netprovision?9netprov@"}
 {"/rva":2150280,"/size":0,"/vaddr":6444601224,"@id":"??_C@_0DA@MDBCKPHH@DeriveAppContainerSidFromAppCon@"}
-{"/rva":2658016,"/size":0,"/vaddr":6445108960,"@id":"??_C@_0EM@CKHLKFDF@onecore?2private?2base?2inc?2appmod@"}
+{"/rva":2657920,"/size":0,"/vaddr":6445108864,"@id":"??_C@_0EM@CKHLKFDF@onecore?2private?2base?2inc?2appmod@"}
 {"/rva":2525448,"/size":0,"/vaddr":6444976392,"@id":"??_C@_0M@CMEJACFH@RemovePropW@"}
 {"/rva":2163168,"/size":0,"/vaddr":6444614112,"@id":"??_C@_0M@DHOFCFGB@DSA_SetItem@"}
 {"/rva":2246880,"/size":0,"/vaddr":6444697824,"@id":"??_C@_0M@NLLABHM@dusmapi?4dll@"}
@@ -87,7 +87,7 @@
 {"/rva":2640024,"/size":0,"/vaddr":6445090968,"@id":"??_C@_15JFEBGPHJ@?$PP?U?$PP?$LM@"}
 {"/rva":2002664,"/size":0,"/vaddr":6444453608,"@id":"??_C@_1BI@HLBCJFCO@?$AA?2?$AA?$CF?$AAs?$AA?4?$AAp?$AAc?$AAk?$AAg?$AAd?$AAe?$AAp@"}
 {"/rva":2206480,"/size":0,"/vaddr":6444657424,"@id":"??_C@_1CI@HDLOLOFB@?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AAE?$AAx?$AAW?$AAS?$AAw@"}
-{"/rva":2646184,"/size":0,"/vaddr":6445097128,"@id":"??_C@_1CI@HLJEIACA@?$AAU?$AAn?$AAr?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAS?$AAt?$AAa?$AAt?$AAe@"}
+{"/rva":2646152,"/size":0,"/vaddr":6445097096,"@id":"??_C@_1CI@HLJEIACA@?$AAU?$AAn?$AAr?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAS?$AAt?$AAa?$AAt?$AAe@"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?CDPCreateDeviceQuery@@YAJPEAPEAPEAX@Z"}
 {"/rva":470984,"/size":0,"/vaddr":6442921928,"@id":"?DeleteSettingNode@StateAtom@@IEAAJPEAUStateAtomSetting@@@Z"}
 {"/rva":683012,"/size":380,"/vaddr":6443133956,"@id":"?Enumerate@TipRegistryStorage@details@tip@@AEAAXIAEAV?$vector@UTestIdentifierAndProps@details@tip@@U?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@std@@@Z"}
@@ -96,7 +96,7 @@
 {"/rva":608204,"/size":268,"/vaddr":6443059148,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
 {"/rva":1062020,"/size":524,"/vaddr":6443512964,"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?TpmEKCertValidateAndCleanup@@YAJXZ"}
-{"/rva":2856324,"/size":0,"/vaddr":6445307268,"@id":"?packageIdSize@Globals@ARI@@2IA"}
+{"/rva":2856224,"/size":0,"/vaddr":6445307168,"@id":"?packageIdSize@Globals@ARI@@2IA"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"AddPdmPropertyEx"}
 {"/rva":2010488,"/size":0,"/vaddr":6444461432,"@id":"AppModelPackageStatusGetFailed"}
 {"/rva":535776,"/size":0,"/vaddr":6442986720,"@id":"AppXUpdatePackageCapabilities"}
@@ -105,7 +105,7 @@
 {"/rva":167272,"/size":296,"/vaddr":6442618216,"@id":"BaseRegGetUserAndMachineClass"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"CAFindCertTypeByName"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"CLSIDFromProgID"}
-{"/rva":2780160,"/size":0,"/vaddr":6445231104,"@id":"CloseThreadpoolWork"}
+{"/rva":2780176,"/size":0,"/vaddr":6445231120,"@id":"CloseThreadpoolWork"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"CmsInternalOpenContainerVmmemProcess"}
 {"/procedure_size":7,"/rva":539008,"/size":7,"/vaddr":6442989952,"@id":"CommandLineToArgvW"}
 {"/rva":538976,"/size":0,"/vaddr":6442989920,"@id":"CreateHrtfApoWithDatasetType"}
@@ -183,7 +183,7 @@
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"WcmGetProfileList"}
 {"/procedure_size":27,"/rva":751165,"/size":27,"/vaddr":6443202109,"@id":"WerpUnregisterMemoryBlock$fin$0"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"_GetFileExtensionFromUrl"}
-{"/rva":2748112,"/size":0,"/vaddr":6445199056,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_cng_rng_l1_1_1_dll"}
+{"/rva":2748136,"/size":0,"/vaddr":6445199080,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_cng_rng_l1_1_1_dll"}
 {"/rva":2933432,"/size":0,"/vaddr":6445384376,"@id":"__imp_GetAppliedGPOListInternalAWorker"}
 {"/rva":1983696,"/size":0,"/vaddr":6444434640,"@id":"__imp_RtlAcquireSRWLockExclusive"}
 {"/rva":587718,"/size":18,"/vaddr":6443038662,"@id":"__imp_load_BaseRegDeleteValue"}
@@ -268,6 +268,6 @@
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"glGetVertexAttribfv"}
 {"/rva":535952,"/size":0,"/vaddr":6442986896,"@id":"glIsProgram"}
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"glStencilOpSeparate"}
-{"/rva":2856256,"/size":0,"/vaddr":6445307200,"@id":"gpMACCPHashN"}
+{"/rva":2856192,"/size":0,"/vaddr":6445307136,"@id":"gpMACCPHashN"}
 {"/procedure_size":4,"/rva":529056,"/size":4,"/vaddr":6442980000,"@id":"pSetupStringTableStringFromId"}
 {"/rva":1653528,"/size":0,"/vaddr":6444104472,"@id":"s1159"}

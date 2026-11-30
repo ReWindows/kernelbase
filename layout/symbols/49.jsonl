@@ -1,4 +1,4 @@
-{"/rva":2661016,"/size":0,"/vaddr":6445111960,"@id":"??_C@_05DJJCHMOE@com6?4@"}
+{"/rva":2660960,"/size":0,"/vaddr":6445111904,"@id":"??_C@_05DJJCHMOE@com6?4@"}
 {"/rva":2361832,"/size":0,"/vaddr":6444812776,"@id":"??_C@_08IPMOODIF@FaxClose@"}
 {"/rva":2068200,"/size":0,"/vaddr":6444519144,"@id":"??_C@_09FEGINDGH@ILGetSize@"}
 {"/rva":2425152,"/size":0,"/vaddr":6444876096,"@id":"??_C@_0BA@GIGJKPH@SampSignalStart@"}
@@ -95,7 +95,7 @@
 {"/rva":2639648,"/size":0,"/vaddr":6445090592,"@id":"??_C@_15NPCODCMC@?$AAB?$AAq@"}
 {"/rva":2641280,"/size":0,"/vaddr":6445092224,"@id":"??_C@_15PGNBDKPK@?$AA4?$AAE@"}
 {"/rva":2637568,"/size":0,"/vaddr":6445088512,"@id":"??_C@_1BG@FDKKJJHG@?$AAs?$AAS?$AAh?$AAo?$AAr?$AAt?$AAT?$AAi?$AAm?$AAe@"}
-{"/rva":2644840,"/size":0,"/vaddr":6445095784,"@id":"??_C@_1BK@JDOKLMCN@?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4?$AA6?$AA4?$AAN?$AAo?$AAd?$AAe@"}
+{"/rva":2644728,"/size":0,"/vaddr":6445095672,"@id":"??_C@_1BK@JDOKLMCN@?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4?$AA6?$AA4?$AAN?$AAo?$AAd?$AAe@"}
 {"/rva":2635792,"/size":0,"/vaddr":6445086736,"@id":"??_C@_1BO@GCGMKMDA@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?5?$AAL?$AAo?$AAc?$AAa?$AAl?$AAe@"}
 {"/rva":2205864,"/size":0,"/vaddr":6444656808,"@id":"??_C@_1CA@KPBCKEDJ@?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA_?$AAW?$AAi?$AAn?$AA8@"}
 {"/rva":2637896,"/size":0,"/vaddr":6445088840,"@id":"??_C@_1CC@IKPEMJKB@?$AAi?$AAF?$AAi?$AAr?$AAs?$AAt?$AAW?$AAe?$AAe?$AAk?$AAO?$AAf?$AAY?$AAe?$AAa@"}
@@ -179,10 +179,10 @@
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"VpnClientPluginInstall"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"WFDIsWiFiDirectRunningOnWiFiAdapter"}
 {"/procedure_size":16,"/rva":1243072,"/size":16,"/vaddr":6443694016,"@id":"WSDCreateOutboundAttachment"}
-{"/rva":2816959,"/size":0,"/vaddr":6445267903,"@id":"WakeAllConditionVariable"}
+{"/rva":2816975,"/size":0,"/vaddr":6445267919,"@id":"WakeAllConditionVariable"}
 {"/rva":535776,"/size":0,"/vaddr":6442986720,"@id":"WerpNotifyLoadStringResource"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"WlanQueryExtUIRequest"}
-{"/rva":2861244,"/size":0,"/vaddr":6445312188,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUexzkrUoryUlyquivUznwGEUkivxlnkOlyq@vcapi"}
+{"/rva":2861180,"/size":0,"/vaddr":6445312124,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUexzkrUoryUlyquivUznwGEUkivxlnkOlyq@vcapi"}
 {"/rva":1988172,"/size":0,"/vaddr":6444439116,"@id":"__guard_fids_table"}
 {"/rva":2932784,"/size":0,"/vaddr":6445383728,"@id":"__imp_ConvertStringSidToSidW"}
 {"/rva":1985656,"/size":0,"/vaddr":6444436600,"@id":"__imp_NtResetWriteWatch"}

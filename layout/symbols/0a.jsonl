@@ -1,4 +1,4 @@
-{"/rva":2660824,"/size":0,"/vaddr":6445111768,"@id":"??_C@_04JLIFPFAM@lpt1@"}
+{"/rva":2660816,"/size":0,"/vaddr":6445111760,"@id":"??_C@_04JLIFPFAM@lpt1@"}
 {"/rva":2571880,"/size":0,"/vaddr":6445022824,"@id":"??_C@_07CDIPABEA@GetJobA@"}
 {"/rva":2527064,"/size":0,"/vaddr":6444978008,"@id":"??_C@_08NPKGCNEH@IsIconic@"}
 {"/rva":2447368,"/size":0,"/vaddr":6444898312,"@id":"??_C@_0BA@BEFCKOFM@PeerGraphListen@"}
@@ -28,7 +28,7 @@
 {"/rva":2595040,"/size":0,"/vaddr":6445045984,"@id":"??_C@_0BH@CFMBLMJM@WMCreateProfileManager@"}
 {"/rva":2086192,"/size":0,"/vaddr":6444537136,"@id":"??_C@_0BH@DCGGGJPG@UserContextExtSetToken@"}
 {"/rva":2022416,"/size":0,"/vaddr":6444473360,"@id":"??_C@_0BH@EPLLMDON@VerifyPackageFullNameA@"}
-{"/rva":2652848,"/size":0,"/vaddr":6445103792,"@id":"??_C@_0BH@EPNIPBJD@RtlQueryInformationAcl@"}
+{"/rva":2652928,"/size":0,"/vaddr":6445103872,"@id":"??_C@_0BH@EPNIPBJD@RtlQueryInformationAcl@"}
 {"/rva":2413952,"/size":0,"/vaddr":6444864896,"@id":"??_C@_0BH@LMBOAFIJ@CtfImeEnumRegisterWord@"}
 {"/rva":2493576,"/size":0,"/vaddr":6444944520,"@id":"??_C@_0BH@NOPEAHCA@SetupDiGetClassDevsExW@"}
 {"/rva":2268144,"/size":0,"/vaddr":6444719088,"@id":"??_C@_0BI@BJNODIBF@LsaSetInformationPolicy@"}
@@ -64,7 +64,7 @@
 {"/rva":2241920,"/size":0,"/vaddr":6444692864,"@id":"??_C@_0CN@MABAMLPH@ext?9ms?9win?9biometrics?9winbio?9co@"}
 {"/rva":2242896,"/size":0,"/vaddr":6444693840,"@id":"??_C@_0DB@GJDGOGPP@ext?9ms?9win?9appmodel?9deploymentv@"}
 {"/rva":2242408,"/size":0,"/vaddr":6444693352,"@id":"??_C@_0DN@HJDCLBPG@ext?9ms?9win?9appxdeploymentclient@"}
-{"/rva":2657568,"/size":0,"/vaddr":6445108512,"@id":"??_C@_0DP@FPGILKOA@onecore?2base?2AppModel?2Runtime?2S@"}
+{"/rva":2657528,"/size":0,"/vaddr":6445108472,"@id":"??_C@_0DP@FPGILKOA@onecore?2base?2AppModel?2Runtime?2S@"}
 {"/rva":2429936,"/size":0,"/vaddr":6444880880,"@id":"??_C@_0L@KEKJDBDD@DsLogEntry@"}
 {"/rva":2513336,"/size":0,"/vaddr":6444964280,"@id":"??_C@_0L@MNKALDJA@TpmIsOwned@"}
 {"/rva":2498408,"/size":0,"/vaddr":6444949352,"@id":"??_C@_0M@PINDECLF@UrlCombineW@"}

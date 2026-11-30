@@ -60,7 +60,7 @@
 {"/rva":2580464,"/size":0,"/vaddr":6445031408,"@id":"??_C@_0BO@PJOCINGI@_WinStationSessionInitialized@"}
 {"/rva":2170648,"/size":0,"/vaddr":6444621592,"@id":"??_C@_0BP@BGMCNGHG@SMHBA_GetAdapterPortAttributes@"}
 {"/rva":2488520,"/size":0,"/vaddr":6444939464,"@id":"??_C@_0BP@PBPGNAFD@SaslInitializeSecurityContextA@"}
-{"/rva":2651736,"/size":0,"/vaddr":6445102680,"@id":"??_C@_0CA@HGJKMOHC@RemoveDirectoryTree?5?$CFu?5path?5?$CFws@"}
+{"/rva":2651928,"/size":0,"/vaddr":6445102872,"@id":"??_C@_0CA@HGJKMOHC@RemoveDirectoryTree?5?$CFu?5path?5?$CFws@"}
 {"/rva":2034680,"/size":0,"/vaddr":6444485624,"@id":"??_C@_0CC@DEGMHLEN@GetFirmwareEnvironmentVariableE@"}
 {"/rva":2078408,"/size":0,"/vaddr":6444529352,"@id":"??_C@_0CC@ENOBKADH@SRCacheManager_SetProperty_UInt@"}
 {"/rva":2394464,"/size":0,"/vaddr":6444845408,"@id":"??_C@_0CC@PJJOAOHD@MFCreateSampleGrabberSinkActiva@"}
@@ -89,7 +89,7 @@
 {"/rva":2638148,"/size":0,"/vaddr":6445089092,"@id":"??_C@_15HBDAHCPF@?$AA1?$AA0@"}
 {"/rva":2641536,"/size":0,"/vaddr":6445092480,"@id":"??_C@_15JDEMDNPM@?$AA?8?$AAK@"}
 {"/rva":2008288,"/size":0,"/vaddr":6444459232,"@id":"??_C@_1FI@GAGNGNGP@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAi?$AAm?$AAm?$AAe?$AAr?$AAs?$AAi@"}
-{"/rva":2614304,"/size":0,"/vaddr":6445065248,"@id":"??_C@_1IC@EIBAHNMB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":2614352,"/size":0,"/vaddr":6445065296,"@id":"??_C@_1IC@EIBAHNMB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":2200976,"/size":0,"/vaddr":6444651920,"@id":"??_C@_1LM@EKGOIKJO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
 {"/rva":2658560,"/size":0,"/vaddr":6445109504,"@id":"??_C@_1NK@MLLNAMDE@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"?CDPCreateDirectNotificationHost@@YAJPEAPEAPEAX@Z"}
@@ -99,7 +99,7 @@
 {"/rva":61088,"/size":0,"/vaddr":6442512032,"@id":"?Open@Package_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
 {"/rva":1062544,"/size":224,"/vaddr":6443513488,"@id":"?RemoveStateNameFromList@StateChangeNotification@@CAJPEAVStateSpace@@@Z"}
 {"/rva":959120,"/size":44,"/vaddr":6443410064,"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/rva":2627593,"/size":0,"/vaddr":6445078537,"@id":"?_tlgEvent@?6???$ReportTestResult@$02$0EAAAAAAAAAAK@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?6???$ReportTestResult@$02$0EAAAAAAAAAAK@@123@SAX0@Z@B"}
+{"/rva":2632939,"/size":0,"/vaddr":6445083883,"@id":"?_tlgEvent@?6???$ReportTestResult@$02$0EAAAAAAAAAAK@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?6???$ReportTestResult@$02$0EAAAAAAAAAAK@@123@SAX0@Z@B"}
 {"/rva":724568,"/size":108,"/vaddr":6443175512,"@id":"?find@?$_Tree@V?$_Tmap_traits@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@std@@@std@@@2@AEBU_GUID@@@Z"}
 {"/rva":725380,"/size":140,"/vaddr":6443176324,"@id":"?get_reports@TipRegistryAggregateResultsStorage@details@tip@@QEAAAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@XZ"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"AzureIothubDeleteDevice"}
@@ -134,6 +134,7 @@
 {"/procedure_size":7,"/rva":535936,"/size":7,"/vaddr":6442986880,"@id":"LsaDelete"}
 {"/rva":535776,"/size":0,"/vaddr":6442986720,"@id":"MFCreateMediaSession"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"NetGroupEnum"}
+{"/rva":1243280,"/size":0,"/vaddr":6443694224,"@id":"NgcGetLogonDecryptionKeyName"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"OmaDmWaitForAllSessionsCompletion"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"OneSettingsGetResponseWideStringProperty"}
 {"/rva":535760,"/size":0,"/vaddr":6442986704,"@id":"PdhGetRawCounterArrayA"}

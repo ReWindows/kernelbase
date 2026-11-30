@@ -96,8 +96,8 @@
 {"/rva":2639752,"/size":0,"/vaddr":6445090696,"@id":"??_C@_15PIEHLOKD@?$AAl?$AAm@"}
 {"/rva":2203136,"/size":0,"/vaddr":6444654080,"@id":"??_C@_19NFOAIBGH@?$AAx?$AAn?$AA?9?$AA?9@"}
 {"/rva":2006992,"/size":0,"/vaddr":6444457936,"@id":"??_C@_1BK@NLHOOLCH@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAA?$AA?2@"}
-{"/rva":2646240,"/size":0,"/vaddr":6445097184,"@id":"??_C@_1CE@CIJMMBBF@?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAS?$AAt?$AAa?$AAt?$AAe?$AAL?$AAo@"}
-{"/rva":2613576,"/size":0,"/vaddr":6445064520,"@id":"??_C@_1CO@CGCFHCLJ@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR@"}
+{"/rva":2646096,"/size":0,"/vaddr":6445097040,"@id":"??_C@_1CE@CIJMMBBF@?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAS?$AAt?$AAa?$AAt?$AAe?$AAL?$AAo@"}
+{"/rva":2613688,"/size":0,"/vaddr":6445064632,"@id":"??_C@_1CO@CGCFHCLJ@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR@"}
 {"/rva":617284,"/size":200,"/vaddr":6443068228,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MRTResourceLoader@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":247060,"/size":204,"/vaddr":6442698004,"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"}
 {"/rva":1080272,"/size":364,"/vaddr":6443531216,"@id":"?IsPackageFamilyInGraph@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBA_NPEBGAEAI@Z"}
@@ -116,7 +116,7 @@
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"AccountsMgmtSyncAccountAndWaitForCompletion"}
 {"/procedure_size":7,"/rva":580448,"/size":7,"/vaddr":6443031392,"@id":"AddUpgradePackageToRegistryStore"}
 {"/rva":1168528,"/size":160,"/vaddr":6443619472,"@id":"AttachConsole"}
-{"/rva":2850832,"/size":0,"/vaddr":6445301776,"@id":"BasepDefaultTimerQueue"}
+{"/rva":2850800,"/size":0,"/vaddr":6445301744,"@id":"BasepDefaultTimerQueue"}
 {"/procedure_size":7,"/rva":535936,"/size":7,"/vaddr":6442986880,"@id":"BcdDeleteElement"}
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"CertFindRDNAttr"}
 {"/rva":1051440,"/size":368,"/vaddr":6443502384,"@id":"CommitStateAtom"}
@@ -151,7 +151,7 @@
 {"/procedure_size":29,"/rva":748624,"/size":29,"/vaddr":6443199568,"@id":"OpenWindowStationA"}
 {"/rva":148576,"/size":96,"/vaddr":6442599520,"@id":"PathFileExistsW"}
 {"/procedure_size":7,"/rva":535760,"/size":7,"/vaddr":6442986704,"@id":"PowerSettingUnregisterNotification"}
-{"/rva":2857320,"/size":0,"/vaddr":6445308264,"@id":"PredefinedHandleTableSRWLock"}
+{"/rva":2857248,"/size":0,"/vaddr":6445308192,"@id":"PredefinedHandleTableSRWLock"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"RIL_GetHideConnectedIdSettings"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"RIL_GetUiccAppPersoCheckState"}
 {"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"RIL_SetCellBroadcastMsgConfig"}
@@ -281,4 +281,4 @@
 {"/rva":520176,"/size":0,"/vaddr":6442971120,"@id":"sqlite3_mutex_leave"}
 {"/rva":361832,"/size":200,"/vaddr":6442812776,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
 {"/rva":362460,"/size":64,"/vaddr":6442813404,"@id":"wil_details_MapReportingKind"}
-{"/rva":2757136,"/size":0,"/vaddr":6445208080,"@id":"ext-ms-win-cng-rng-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":2757160,"/size":0,"/vaddr":6445208104,"@id":"ext-ms-win-cng-rng-l1-1-1_NULL_THUNK_DATA_DLB"}
