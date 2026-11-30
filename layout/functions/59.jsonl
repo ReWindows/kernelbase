@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":953080,"/size":396,"@id":"?IsLockdownDeveloperModeEnabled@@YAJPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148700,"/size":993,"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1273524,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_RTL_SRWLOCK@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1652025,"/size":32,"@id":"EnumResourceNamesInternal$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1652009,"/size":32,"@id":"EnumResourceNamesInternal$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1560688,"/size":64,"@id":"FindFirstFreeAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":973312,"/size":848,"@id":"FindNextVolumeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":778944,"/size":288,"@id":"GetCurrentPackageFamilyName"}
@@ -17,11 +17,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":671584,"/size":208,"@id":"GetModuleFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":980864,"/size":380,"@id":"GetSystemWow64Directory2A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398840,"/size":144,"@id":"IsValidCalendarType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1634000,"/size":32,"@id":"MappingDoAction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633984,"/size":32,"@id":"MappingDoAction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220512,"/size":224,"@id":"NlsProcessInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534720,"/size":704,"@id":"PathCchSkipRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1054016,"/size":48,"@id":"SetTokenInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215972,"/size":44,"@id":"StateObjectListAdd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648544,"/size":16,"@id":"WSCGetApplicationCategory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648528,"/size":16,"@id":"WSCGetApplicationCategory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1085456,"/size":59,"@id":"`anonymous namespace'::VerifyValidIoRingHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1642640,"/size":12,"@id":"ualstrcpynW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1642624,"/size":12,"@id":"ualstrcpynW"}

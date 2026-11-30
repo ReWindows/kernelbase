@@ -7,12 +7,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":563844,"/size":719,"@id":"?UpdateStatus@Internal@ARI@@YAJPEBGII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1516992,"/size":176,"@id":"?WriteUint64@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1073872,"/size":624,"@id":"CreatePipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1634752,"/size":17,"@id":"FwStringBuild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1634736,"/size":17,"@id":"FwStringBuild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":830352,"/size":304,"@id":"GetComputerNameExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669664,"/size":48,"@id":"GetSystemTimePreciseAsFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1243552,"/size":205,"@id":"IsAppxValidatePackagesPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1068560,"/size":224,"@id":"SHRegCreateUSKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1642112,"/size":7,"@id":"SslCopyTlsExtensions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1642096,"/size":7,"@id":"SslCopyTlsExtensions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1320848,"/size":192,"@id":"UnregisterStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1233585,"/size":18,"@id":"__imp_load_QueryActCtxSettingsWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1644080,"/size":37,"@id":"wnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644064,"/size":37,"@id":"wnsprintfW"}

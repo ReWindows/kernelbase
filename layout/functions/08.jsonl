@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1397460,"/size":512,"@id":"?Encode@Guid@Common@@SAJPEBU_GUID@@PEAEKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1537548,"/size":100,"@id":"?StartArray@?$PrettyWriter@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103384,"/size":1020,"@id":"?TestQueryData@ProcessTestManager@details@tip2@@QEAAHPEAUHTIPTEST__@@W4TestQueryOptions@@IAEAUTestInfo@TestInfo_ODR_guard@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632864,"/size":32,"@id":"CreateDXGIFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632848,"/size":32,"@id":"CreateDXGIFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":815792,"/size":560,"@id":"CreateThreadpoolIo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1274832,"/size":395,"@id":"FastWideCharStringToMultiByteString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1068096,"/size":128,"@id":"GetLocaleInfoNativeDigits"}
@@ -14,8 +14,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1560816,"/size":80,"@id":"InstallELAMCertificateInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":931408,"/size":80,"@id":"RevertToSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611092,"/size":60,"@id":"RtlpGetLastBias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1643520,"/size":9,"@id":"SHDefWindowProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1597296,"/size":64,"@id":"SetFileApisToANSI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1643504,"/size":9,"@id":"SHDefWindowProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1597280,"/size":64,"@id":"SetFileApisToANSI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1243375,"/size":18,"@id":"__imp_load_BaseDestroyVDMEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1243981,"/size":139,"@id":"__imp_load_SRGetExternalLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1239536,"/size":32,"@id":"api_ms_win_core_psm_appnotify_l1_1_0_RegisterAppStateChangeNotification"}

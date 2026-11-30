@@ -17,13 +17,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":799632,"/size":348,"@id":"CreateAndMapFileSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381600,"/size":44,"@id":"CreateAppContainerToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1061132,"/size":136,"@id":"CsrBasepSetProcessShutdownParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632720,"/size":60,"@id":"D3D11CreateDeviceAndSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632704,"/size":60,"@id":"D3D11CreateDeviceAndSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460560,"/size":288,"@id":"FindClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635136,"/size":16,"@id":"GdipCreateImageAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635120,"/size":16,"@id":"GdipCreateImageAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1247792,"/size":96,"@id":"GenerateGPNotificationInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1642128,"/size":37,"@id":"IsNetworkAlive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1642112,"/size":37,"@id":"IsNetworkAlive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1382224,"/size":32,"@id":"RemovePackageStatusForUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1618032,"/size":212,"@id":"SetComputerNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1618016,"/size":212,"@id":"SetComputerNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":800784,"/size":128,"@id":"StringCchLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695192,"/size":432,"@id":"WerpUnregisterFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":938864,"/size":396,"@id":"_LoadGlobalCacheGeneration"}

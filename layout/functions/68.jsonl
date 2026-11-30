@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1132684,"/size":152,"@id":"BasepCopyTuneThrottlingParams"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379240,"/size":152,"@id":"BasepOpenPendingRenameMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216960,"/size":119,"@id":"ConsoleRationalizeAllocationOptionsWithPeb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633952,"/size":48,"@id":"EdpAuditLogSiteLearning"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633936,"/size":48,"@id":"EdpAuditLogSiteLearning"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1137776,"/size":32,"@id":"Feature_NoTransientLocales__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":827068,"/size":420,"@id":"FindParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307952,"/size":128,"@id":"GetEffectivePackageStatusForUser"}
@@ -23,5 +23,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1007024,"/size":208,"@id":"SetEndOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1236047,"/size":18,"@id":"__imp_load_EfsClientDecryptFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1229468,"/size":12,"@id":"_wcsicmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1653390,"/size":24,"@id":"`WerpHeapFree'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653374,"/size":24,"@id":"`WerpHeapFree'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427360,"/size":80,"@id":"wil_details_InvalidateFeatureStateCaches"}

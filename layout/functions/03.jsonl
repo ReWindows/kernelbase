@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1361380,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UexTest7@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1543032,"/size":320,"@id":"?get_config@registry_store@fc@@AEBAJPEAUHKEY__@@IAEAUconfig@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1551920,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_WNF_USER_SUBSCRIPTION@@P6AJPEAU1@@Z$1?RtlUnsubscribeWnfStateChangeNotification@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_WNF_USER_SUBSCRIPTION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1663016,"/size":1169,"@id":"BaseCopyStream$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1663000,"/size":1169,"@id":"BaseCopyStream$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1256592,"/size":64,"@id":"CopyContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":980084,"/size":604,"@id":"CopyRectangle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572544,"/size":308,"@id":"GetPackageStatusForUser"}
@@ -19,10 +19,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":63552,"/size":96,"@id":"PathGetDriveNumberA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1155472,"/size":30,"@id":"PsspDefaultProcessHeapFreeRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":817488,"/size":192,"@id":"RaiseException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1630640,"/size":34,"@id":"RegCreateKeyExA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1608192,"/size":224,"@id":"SetThreadSelectedCpuSetMasks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1630624,"/size":34,"@id":"RegCreateKeyExA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1608176,"/size":224,"@id":"SetThreadSelectedCpuSetMasks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269632,"/size":112,"@id":"SleepConditionVariableSRW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":933184,"/size":176,"@id":"StrStrNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636304,"/size":17,"@id":"_GetStdLocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1636288,"/size":17,"@id":"_GetStdLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1228780,"/size":28,"@id":"__report_rangecheckfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1109120,"/size":84,"@id":"__wgetmainargs"}

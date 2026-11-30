@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1558752,"/size":384,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1251376,"/size":176,"@id":"BaseCheckAppcompatCacheEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":886900,"/size":348,"@id":"BasepCopyFileCallbackOld"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635264,"/size":19,"@id":"GdiplusStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645840,"/size":10,"@id":"GetLunarDateOfCalendar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635248,"/size":19,"@id":"GdiplusStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645824,"/size":10,"@id":"GetLunarDateOfCalendar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":857536,"/size":96,"@id":"GetPackagePathByFullName2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":819952,"/size":240,"@id":"GetVersionExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1235544,"/size":84,"@id":"IsSetSecurityInfoPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583680,"/size":64,"@id":"PerfpFindCounter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648816,"/size":17,"@id":"UnEscapeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648800,"/size":17,"@id":"UnEscapeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1234302,"/size":18,"@id":"__imp_load_LeaveCriticalPolicySectionInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1231509,"/size":139,"@id":"__imp_load_PerfRegSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633872,"/size":16,"@id":"eglGetError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633856,"/size":16,"@id":"eglGetError"}

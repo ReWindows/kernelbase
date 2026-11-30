@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":558748,"/size":100,"@id":"??$Allocate@G@State@@YAPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1629376,"/size":7,"@id":"?CancelProcessEapAuthPacket@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1629360,"/size":7,"@id":"?CancelProcessEapAuthPacket@@YAKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1040056,"/size":120,"@id":"?CopyStringToOutput@Common@@YAJPEBGPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635360,"/size":32,"@id":"?GetWorstPlatformMitigationLevel@@YAKPEAW4HgMitigationLevel@@PEAK1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635344,"/size":32,"@id":"?GetWorstPlatformMitigationLevel@@YAKPEAW4HgMitigationLevel@@PEAK1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1074800,"/size":92,"@id":"?IsProtectedProcess@@YAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52688,"/size":52,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":948176,"/size":480,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1541800,"/size":324,"@id":"?deserialize@fc@@YAJAEBV?$vector_nothrow@E@1@AEAUconfig@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217416,"/size":364,"@id":"ConsoleCommitState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1565236,"/size":25912,"@id":"GetFeatureDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1565236,"/size":25908,"@id":"GetFeatureDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1308464,"/size":384,"@id":"GetRegistryExtensionFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667200,"/size":96,"@id":"GetThreadIdealProcessorEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1237380,"/size":205,"@id":"IsBrokeredCopyFileWPresent"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":637544,"/size":72,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1629392,"/size":48,"@id":"?EfsDllDplAppKeyCachingFeatureEnabled@@YAHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1629376,"/size":48,"@id":"?EfsDllDplAppKeyCachingFeatureEnabled@@YAHPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1350868,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635344,"/size":16,"@id":"?GetPeripheralNameByMask@@YAPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635328,"/size":16,"@id":"?GetPeripheralNameByMask@@YAPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1393688,"/size":48,"@id":"?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1169536,"/size":80,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29868,"/size":340,"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z"}
@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":217088,"/size":160,"@id":"InitExeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229544,"/size":248,"@id":"InsertFullWidthFormC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293520,"/size":756,"@id":"IsWellKnownSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1638848,"/size":32,"@id":"LsFetchAppendToCurrentSubline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1638832,"/size":32,"@id":"LsFetchAppendToCurrentSubline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667088,"/size":112,"@id":"MulDiv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1212344,"/size":661,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1303504,"/size":64,"@id":"PathAddBackslashA"}

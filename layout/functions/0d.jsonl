@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1271328,"/size":80,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1361608,"/size":144,"@id":"?complete_helper@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXW4TestQueryOptions@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694056,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632336,"/size":21,"@id":"CreateUriWithFragment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1634128,"/size":48,"@id":"FaxFreeSenderInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632320,"/size":21,"@id":"CreateUriWithFragment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1634112,"/size":48,"@id":"FaxFreeSenderInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1073012,"/size":92,"@id":"GetRcConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589780,"/size":196,"@id":"McTemplateU0qjzq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387692,"/size":124,"@id":"RtlStringCchPrintfW"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1261792,"/size":352,"@id":"UrlApplySchemeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1241153,"/size":18,"@id":"__imp_load_CreateDesktopAppXActivationInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1544272,"/size":184,"@id":"on_change_subscriptions_modified"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636080,"/size":32,"@id":"unorm2_isNormalized"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1636064,"/size":32,"@id":"unorm2_isNormalized"}

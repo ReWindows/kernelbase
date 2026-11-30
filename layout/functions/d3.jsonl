@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1214700,"/size":32,"@id":"?FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1354660,"/size":136,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1197176,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_EnsureProcessPackageGraphApisPickCorrectInboxPackageAndRegisterIfNeeded@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1624988,"/size":384,"@id":"BaseSetNameInReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1642240,"/size":10,"@id":"CM_Is_Dock_Station_Present"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1637808,"/size":32,"@id":"DsGetDcNextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1624972,"/size":384,"@id":"BaseSetNameInReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1642224,"/size":10,"@id":"CM_Is_Dock_Station_Present"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1637792,"/size":32,"@id":"DsGetDcNextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411808,"/size":456,"@id":"GetLocHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1092336,"/size":16,"@id":"GetUnicodeStringToEightBitStringRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1242460,"/size":84,"@id":"IsBasepGetPackagedAppInfoForFilePresent"}
@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":588656,"/size":704,"@id":"PerfpValidateCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670560,"/size":328,"@id":"SetWaitableTimerEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":868640,"/size":80,"@id":"VirtualQueryEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1665090,"/size":84,"@id":"_PrivCopyOffloadCapable$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1665074,"/size":84,"@id":"_PrivCopyOffloadCapable$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1229600,"/size":97,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1653555,"/size":27,"@id":"`WerpGetHeapHandle'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653539,"/size":27,"@id":"`WerpGetHeapHandle'::`1'::fin$0"}

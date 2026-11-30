@@ -5,17 +5,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":437248,"/size":596,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1358228,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_RefreshPackageInfoPpgStatic@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89360,"/size":2316,"@id":"?parse@details@tson@@YAJAEAVjson_writer@12@AEAVread_buffer@2@AEAW4archive_marker@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1630976,"/size":16,"@id":"ApphelpCheckShellObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1630960,"/size":16,"@id":"ApphelpCheckShellObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":815608,"/size":68,"@id":"ConvertGroupingWordsToInt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":810064,"/size":1824,"@id":"DoFormatCurrency"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1041936,"/size":32,"@id":"GetProcessWorkingSetSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":951376,"/size":16,"@id":"KernelBaseGetGlobalData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1660064,"/size":34,"@id":"LocalLock$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1660048,"/size":34,"@id":"LocalLock$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590200,"/size":96,"@id":"McGenEventWrite_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158128,"/size":704,"@id":"SHRegGetBoolUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524564,"/size":76,"@id":"ValidateString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1646976,"/size":11,"@id":"WebQueryHttpResponseVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1646960,"/size":11,"@id":"WebQueryHttpResponseVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1245373,"/size":18,"@id":"__imp_load_BrokeredOpenCommPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1653686,"/size":32,"@id":"`WerpCurrentPeb'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1653961,"/size":68,"@id":"`WerpHeapAlloc'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653670,"/size":32,"@id":"`WerpCurrentPeb'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653945,"/size":68,"@id":"`WerpHeapAlloc'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1405872,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_6681e5bf6a01793d4979610c79c7843d> >::NotifyFailure"}

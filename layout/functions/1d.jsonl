@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1482176,"/size":596,"@id":"??$ReportTestResult@$02$0M@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1495856,"/size":1672,"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAI@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631760,"/size":16,"@id":"?GetAMSubtypeFromD3DFormat@@YA?AU_GUID@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631744,"/size":16,"@id":"?GetAMSubtypeFromD3DFormat@@YA?AU_GUID@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1349688,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Ten2Loc@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1087908,"/size":436,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1270164,"/size":360,"@id":"?ReportFeatureToggleUsageAssert@FeatureToggleTelemetry@details@wil@@SAXW4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GIAEBUWilFailureReport@@@Z"}
@@ -9,16 +9,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":832684,"/size":180,"@id":"BasepGetNameFromReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":832864,"/size":760,"@id":"BasepGetValueFromReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442528,"/size":336,"@id":"CreateSemaphoreW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1640144,"/size":20,"@id":"CreateSnippet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1640128,"/size":20,"@id":"CreateSnippet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426272,"/size":648,"@id":"GetMBCompMB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":988496,"/size":176,"@id":"GetStdHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1659632,"/size":34,"@id":"GlobalUnlock$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659616,"/size":34,"@id":"GlobalUnlock$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1045472,"/size":64,"@id":"HeapDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1219436,"/size":100,"@id":"McTemplateU0q_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1130288,"/size":52,"@id":"NeedCurrentDirectoryForExePathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":929856,"/size":224,"@id":"PathCchAddBackslash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574104,"/size":44,"@id":"PerfpFindQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650592,"/size":77,"@id":"QueryDosDeviceW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650576,"/size":77,"@id":"QueryDosDeviceW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147312,"/size":360,"@id":"ReadStateAtomValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1253952,"/size":96,"@id":"StrPBrkA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1262896,"/size":368,"@id":"UrlEscapeA#1"}

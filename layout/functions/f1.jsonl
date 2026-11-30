@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":629608,"/size":300,"@id":"?LookupStringValue@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEBGKPEAVStringBuffer@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632208,"/size":268,"@id":"?StartDigest@CryptoProvider@Common@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1056760,"/size":96,"@id":"?Verify@_ALTERNATE_PATH_FOR_FIRST_PACKAGE_FAMILY@DependencyMiniRepository@ARI@@QEBAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631168,"/size":39,"@id":"AvSetMmThreadCharacteristicsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631152,"/size":39,"@id":"AvSetMmThreadCharacteristicsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1148984,"/size":136,"@id":"BasepAddToOrUpdateAttributesList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1248016,"/size":128,"@id":"GetAppliedGPOListInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1080032,"/size":336,"@id":"GetDateFormatA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1129504,"/size":256,"@id":"LocateXStateFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1167132,"/size":176,"@id":"MinSortGetHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1651152,"/size":164,"@id":"MoveFileWithProgressTransactedW$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1651136,"/size":164,"@id":"MoveFileWithProgressTransactedW$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1377552,"/size":16,"@id":"PackageFamilyNameFromIdA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343584,"/size":128,"@id":"PathFindExtensionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586212,"/size":588,"@id":"PerfpAddCounterSet"}

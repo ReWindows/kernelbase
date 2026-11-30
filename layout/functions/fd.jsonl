@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":429928,"/size":108,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633436,"/size":36,"@id":"?Return_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1193552,"/size":52,"@id":"?clear_subscription@?$config_api@Vregistry_store@fc@@@fc@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1629488,"/size":32,"@id":"AcmEngineGetCapabilityList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1629472,"/size":32,"@id":"AcmEngineGetCapabilityList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1063040,"/size":192,"@id":"CreateMemoryResourceNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1382192,"/size":32,"@id":"GetCurrentPackagePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1154048,"/size":592,"@id":"GetPackageApplicationIds"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":671792,"/size":32,"@id":"IsThreadAFiber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524640,"/size":176,"@id":"NlsCompareLocaleNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":957104,"/size":496,"@id":"OpenFileById"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1641120,"/size":5,"@id":"PropVariantToDoubleWithDefault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641104,"/size":5,"@id":"PropVariantToDoubleWithDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796176,"/size":144,"@id":"SetConsoleCursorPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1427504,"/size":144,"@id":"SetConsoleHistoryInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1427920,"/size":128,"@id":"SetConsoleScreenBufferSize"}
