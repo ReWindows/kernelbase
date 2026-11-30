@@ -23,6 +23,7 @@
 {"@id":"MsiLocateComponentW","symbol_ids":["MsiLocateComponentW"]}
 {"@id":"PerfpIsWildcardInstance","symbol_ids":["PerfpIsWildcardInstance"]}
 {"@id":"RefreshPackageInfo","symbol_ids":["RefreshPackageInfo"]}
+{"@id":"__imp_load_BasepBrokerSandboxedCreateProcess","symbol_ids":["__imp_load_BasepBrokerSandboxedCreateProcess"]}
 {"@id":"__imp_load_DsBindWithSpnExWWorker","symbol_ids":["__imp_load_DsBindWithSpnExWWorker"]}
 {"@id":"__imp_load_GetAppliedGPOListInternalAWorker","symbol_ids":["__imp_load_GetAppliedGPOListInternalAWorker"]}
 {"@id":"pSetupConcatenatePaths","symbol_ids":["pSetupConcatenatePaths"]}
