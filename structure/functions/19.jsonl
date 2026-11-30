@@ -7,7 +7,6 @@
 {"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z","symbol_ids":["?NextChar@URL@@AEAAPEBGPEBG@Z"]}
 {"@id":"?ReportAggregateResults@TipTelemetryReporter@details@tip@@SA_NAEBV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@@Z","symbol_ids":["?ReportAggregateResults@TipTelemetryReporter@details@tip@@SA_NAEBV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@@Z"]}
 {"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z","symbol_ids":["?SetLength@StringBufferBuilder@Common@@UEAAJK@Z","Common::StringBufferBuilder::SetLength"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"ConsoleCommitState","symbol_ids":["ConsoleCommitState"]}
 {"@id":"D3D10CreateDevice1","symbol_ids":["D3D10CreateDevice1","OleCreateFromData"]}
 {"@id":"GetDateFormatInternal","symbol_ids":["GetDateFormatInternal"]}
