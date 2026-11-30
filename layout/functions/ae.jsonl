@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1090068,"/size":168,"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65716,"/size":218,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1056684,"/size":120,"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619356,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MRTResourceLoader@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619360,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MRTResourceLoader@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524976,"/size":16,"@id":"GetOEMCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":965316,"/size":92,"@id":"GetPtrCalDataByEra"}
 {"/cfg_edges":[],"/instructions":[],"/rva":951792,"/size":192,"@id":"PathCreateFromUrlAlloc"}

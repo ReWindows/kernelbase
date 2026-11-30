@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":58292,"/size":97,"@id":"?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1W4CacheFlags@1234@AEAV1234@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":697152,"/size":380,"@id":"?MergeCachedResults@details@tip@@YAXAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@AEBV?$map@UAggregateReportId@details@tip@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@details_abi@3@@4@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522244,"/size":60,"@id":"?RtlAcquireSRWLockExclusive@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620124,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_MRTDynamicPackageFix@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620128,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_MRTDynamicPackageFix@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584848,"/size":80,"@id":"AddDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":742832,"/size":76,"@id":"BaseRegFlushKeyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514784,"/size":96,"@id":"CharPrevA"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":66100,"/size":86,"@id":"?Create@StateContainer@@SAJAEBV1@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21624,"/size":126,"@id":"?GetWindowsPplTrustLabelSid@TrustLabelAceHelpers@@SAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":950400,"/size":68,"@id":"?IsEscapedOctetW@@YAHPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618472,"/size":68,"@id":"?Log_Win32Msg@in1diag3@details@wil@@YAKPEAXIPEBDK1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618476,"/size":68,"@id":"?Log_Win32Msg@in1diag3@details@wil@@YAKPEAXIPEBDK1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":958000,"/size":132,"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242680,"/size":203,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":958712,"/size":40,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
