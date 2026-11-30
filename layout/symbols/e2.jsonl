@@ -93,7 +93,6 @@
 {"/rva":3249240,"/size":0,"/vaddr":6445700184,"@id":"??_C@_19GAFKAMID@?$AAS?$AAy?$AAr?$AAn@"}
 {"/rva":1434624,"/size":16,"/vaddr":6443885568,"@id":"?CDPGetActivityStoreForStoreInfoAndUser@@YAJPEAPEAX_KPEAPEAPEAX@Z"}
 {"/rva":1201728,"/size":268,"/vaddr":6443652672,"@id":"?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z"}
-{"/rva":3461104,"/size":0,"/vaddr":6445912048,"@id":"?EncryptionCipher@?1??WarbirdUmGetEncryptionCipher@@9@4PAEA"}
 {"/rva":531136,"/size":288,"/vaddr":6442982080,"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"}
 {"/rva":640512,"/size":16,"/vaddr":6443091456,"@id":"?FormatTagFromWfx@@YAGPEBUtWAVEFORMATEX@@@Z"}
 {"/rva":1436032,"/size":0,"/vaddr":6443886976,"@id":"?TpmGatherTpmData@@YAXPEAG@Z"}

@@ -167,7 +167,6 @@
 {"/procedure_size":7,"/rva":664672,"/size":7,"/vaddr":6443115616,"@id":"NdrCStdStubBuffer_Release"}
 {"/procedure_size":7,"/rva":645856,"/size":7,"/vaddr":6443096800,"@id":"NetApiBufferAllocate"}
 {"/rva":1515600,"/size":16,"/vaddr":6443966544,"@id":"NgcCredProvEnumLogonKeys"}
-{"/rva":1453632,"/size":48,"/vaddr":6443904576,"@id":"NgcGetLogonDecryptionKeyNameForFirstLogonAfterUpgradeFromThreshold"}
 {"/procedure_size":32,"/rva":1503280,"/size":32,"/vaddr":6443954224,"@id":"OpenOrCreateAppContainerRegKey"}
 {"/rva":1526528,"/size":0,"/vaddr":6443977472,"@id":"PSPropertyBag_ReadBSTR"}
 {"/rva":1527040,"/size":16,"/vaddr":6443977984,"@id":"PSPropertyBag_WriteLONG"}

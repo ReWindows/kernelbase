@@ -115,7 +115,6 @@
 {"/rva":73096,"/size":268,"/vaddr":6442524040,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
 {"/rva":1554864,"/size":0,"/vaddr":6444005808,"@id":"?TpmCertGetPreferredMaximumProtocolVersion@@YAJPEAIPEAG@Z"}
 {"/rva":678096,"/size":0,"/vaddr":6443129040,"@id":"?TpmGatherLogs@@YAJPEBG@Z"}
-{"/rva":3461264,"/size":0,"/vaddr":6445912208,"@id":"?nEncryptionKey@?1??WarbirdUmGetEncryptionKey@@9@4_KA"}
 {"/procedure_size":7,"/rva":603216,"/size":7,"/vaddr":6443054160,"@id":"BCryptDeleteContext"}
 {"/procedure_size":7,"/rva":605728,"/size":7,"/vaddr":6443056672,"@id":"CM_Get_Class_Property_Keys_Ex"}
 {"/procedure_size":7,"/rva":600768,"/size":7,"/vaddr":6443051712,"@id":"CM_Open_Class_KeyW"}
