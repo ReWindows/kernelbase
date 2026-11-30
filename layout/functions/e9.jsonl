@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":288880,"/size":142,"@id":"?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154448,"/size":1440,"@id":"BaseGetNamedObjectDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45776,"/size":388,"@id":"BasepSetKernelIntegrityLabel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517216,"/size":4,"@id":"CMP_WaitNoPendingInstallEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517200,"/size":4,"@id":"CMP_WaitNoPendingInstallEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469600,"/size":112,"@id":"CreateEventExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848640,"/size":32,"@id":"EfsDllGetUserInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842512,"/size":32,"@id":"EfsDllGetUserInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":829680,"/size":96,"@id":"FindFirstChangeNotificationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249776,"/size":212,"@id":"GetCurrentPackageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310464,"/size":204,"@id":"GetQueuedCompletionStatus"}

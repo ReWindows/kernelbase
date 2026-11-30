@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":796116,"/size":276,"@id":"BasepTrackDataFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420160,"/size":96,"@id":"ClassesEnumTableInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275408,"/size":112,"@id":"CompareStringOrdinal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849696,"/size":25,"@id":"ConvertVariantTimeToFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849632,"/size":25,"@id":"ConvertVariantTimeToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":841888,"/size":32,"@id":"CoreUICallCreateEndpointHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520816,"/size":34,"@id":"FindNextFileW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454992,"/size":40,"@id":"GetEnabledXStateFeatures"}
@@ -18,7 +18,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":153728,"/size":48,"@id":"OpenThreadToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749104,"/size":32,"@id":"RegDeleteKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":818864,"/size":176,"@id":"SetDynamicTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519104,"/size":6,"@id":"StdTimeZoneInfoFromRen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519088,"/size":6,"@id":"StdTimeZoneInfoFromRen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487792,"/size":136,"@id":"StmReserve"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66768,"/size":128,"@id":"StrRChrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519728,"/size":15,"@id":"WSCSetApplicationCategory"}

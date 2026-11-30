@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":681352,"/size":228,"@id":"GetConstructedLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381520,"/size":32,"@id":"InitializeCriticalSectionAndSpinCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":848576,"/size":26,"@id":"TdhGetProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518976,"/size":11,"@id":"VariantToString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519520,"/size":32,"@id":"sqlite3_config"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518960,"/size":11,"@id":"VariantToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519488,"/size":32,"@id":"sqlite3_config"}

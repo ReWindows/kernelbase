@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":491280,"/size":128,"@id":"PcwSendNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394448,"/size":64,"@id":"PostQueuedCompletionStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693808,"/size":68,"@id":"QsortStringcompareFunc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517792,"/size":3,"@id":"SampDeriveMostBasicDsClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517776,"/size":3,"@id":"SampDeriveMostBasicDsClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690508,"/size":40,"@id":"SetUserInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337768,"/size":264,"@id":"_ExpandRegString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504176,"/size":32,"@id":"__imp_load_BaseCheckAppcompatCacheWorker"}

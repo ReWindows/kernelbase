@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":284496,"/size":16,"@id":"GetAcceptLanguagesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504720,"/size":96,"@id":"IsBasepCopyEncryptionPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392160,"/size":160,"@id":"LCIDToLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519072,"/size":16,"@id":"LegacyTimezoneInformationToTimezoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519056,"/size":16,"@id":"LegacyTimezoneInformationToTimezoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482052,"/size":92,"@id":"OpenExtendedLocaleKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641152,"/size":248,"@id":"QueryFullProcessImageNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746768,"/size":48,"@id":"RegKrnGetAppKeyEventAddressInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665040,"/size":32,"@id":"StrCpyNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511488,"/size":32,"@id":"ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511424,"/size":32,"@id":"ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreate"}
