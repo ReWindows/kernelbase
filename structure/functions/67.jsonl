@@ -18,3 +18,4 @@
 {"@id":"RegCreateKeyExW#1","symbol_ids":["RegCreateKeyExW"]}
 {"@id":"SetCommConfig","symbol_ids":["SetCommConfig"]}
 {"@id":"`WerpAddGatherToPEB'::`1'::fin$0","symbol_ids":["`WerpAddGatherToPEB'::`1'::fin$0"]}
+{"@id":"wil_details_StagingConfig_QueryFeatureState","symbol_ids":["wil_details_StagingConfig_QueryFeatureState"]}

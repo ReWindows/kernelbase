@@ -13,3 +13,4 @@
 {"@id":"StrChrNIW","symbol_ids":["StrChrNIW"]}
 {"@id":"UrlIsA","symbol_ids":["UrlIsA"]}
 {"@id":"WdiGetQueuedResolutionId","symbol_ids":["WdiGetQueuedResolutionId","WdiGetScenarioInstanceId"]}
+{"@id":"wil_details_NtQueryWnfStateData","symbol_ids":["wil_details_NtQueryWnfStateData"]}
