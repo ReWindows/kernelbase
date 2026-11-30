@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":260864,"/size":192,"@id":"?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":783632,"/size":240,"@id":"BasepIoCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784996,"/size":140,"@id":"CloseAllProcessHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818944,"/size":576,"@id":"GetCustomAccentLoadStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783680,"/size":240,"@id":"BasepIoCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785044,"/size":140,"@id":"CloseAllProcessHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816224,"/size":80,"@id":"GetCustomAccentLoadStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323488,"/size":208,"@id":"GetFileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426192,"/size":16,"@id":"GetVersion_Win8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491796,"/size":92,"@id":"IsAreThereVisibleLogoffScriptsInternalWorkerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700224,"/size":320,"@id":"MinSortGetSortKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700272,"/size":320,"@id":"MinSortGetSortKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56564,"/size":100,"@id":"OpenLocaleKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158736,"/size":372,"@id":"RegSetKeySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807728,"/size":752,"@id":"SearchPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807776,"/size":752,"@id":"SearchPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492144,"/size":32,"@id":"__imp_load_GetPreviousFgPolicyRefreshInfoInternalWorker"}

@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7520,"/size":168,"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441808,"/size":64,"@id":"CloseStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418464,"/size":192,"@id":"ConnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726928,"/size":304,"@id":"RegRestoreKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726976,"/size":304,"@id":"RegRestoreKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497808,"/size":32,"@id":"__imp_load_BasepReleaseAppXContext"}

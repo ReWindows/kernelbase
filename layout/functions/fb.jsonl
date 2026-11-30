@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":645400,"/size":824,"@id":"?FormUrlCombineResultA@@YAJPEBD0PEADPEAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645448,"/size":824,"@id":"?FormUrlCombineResultA@@YAJPEBD0PEADPEAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272676,"/size":156,"@id":"?GetPackagePath_CurrentUser@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302244,"/size":124,"@id":"?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308412,"/size":132,"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774016,"/size":208,"@id":"EnumResourceLanguagesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796912,"/size":208,"@id":"GetNamedPipeInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774064,"/size":208,"@id":"EnumResourceLanguagesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796960,"/size":208,"@id":"GetNamedPipeInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419616,"/size":16,"@id":"GetSecurityDescriptorLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699648,"/size":264,"@id":"MinSortFindString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818704,"/size":128,"@id":"PSPropertyBag_ReadRECTL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699696,"/size":264,"@id":"MinSortFindString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818784,"/size":32,"@id":"PSPropertyBag_ReadRECTL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478292,"/size":140,"@id":"PerfpReplyNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437376,"/size":64,"@id":"SetConsoleTextAttribute"}

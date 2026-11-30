@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268568,"/size":72,"@id":"?Alloc@GlobalHeap@Common@@SAJ_KPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391872,"/size":64,"@id":"EnsureCalendarId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620032,"/size":128,"@id":"GetGPOListInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620080,"/size":128,"@id":"GetGPOListInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331840,"/size":144,"@id":"GetProcessTimes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431856,"/size":128,"@id":"GetSystemDirectoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426112,"/size":64,"@id":"GetVersion_Current"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421988,"/size":60,"@id":"OpenRegistryInternationalKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273696,"/size":12,"@id":"ParseApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71792,"/size":184,"@id":"ResolveLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706796,"/size":148,"@id":"WriteConsoleInputInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706844,"/size":148,"@id":"WriteConsoleInputInternal"}

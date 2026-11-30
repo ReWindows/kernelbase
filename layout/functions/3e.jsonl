@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":746176,"/size":256,"@id":"?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746224,"/size":256,"@id":"?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34824,"/size":44,"@id":"?ResultFromKnownLastError@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257360,"/size":52,"@id":"?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180428,"/size":324,"@id":"BasepAddPrefixAlias"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299360,"/size":16,"@id":"FormatApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464816,"/size":144,"@id":"GetCalendarInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":788464,"/size":896,"@id":"GetCommState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748112,"/size":148,"@id":"GetPackagePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788512,"/size":896,"@id":"GetCommState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748160,"/size":148,"@id":"GetPackagePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342288,"/size":112,"@id":"GetProcessVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312784,"/size":48,"@id":"GetSystemDefaultLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221692,"/size":1396,"@id":"GetVolumeNameForRoot"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":475120,"/size":176,"@id":"PerfpEndQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250560,"/size":112,"@id":"QueryStateAtomValueInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464336,"/size":36,"@id":"SetProtectedPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617608,"/size":100,"@id":"StringCchLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617656,"/size":100,"@id":"StringCchLengthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405600,"/size":92,"@id":"UnlockFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487360,"/size":32,"@id":"__imp_load_BaseRegCloseKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493152,"/size":32,"@id":"__imp_load_DsFreeNameResultWWorker"}
