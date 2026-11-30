@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":293152,"/size":336,"@id":"FindResourceExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508032,"/size":152,"@id":"GetStateRootFolderBase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525520,"/size":16,"@id":"GetVersion_WinBLUE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1092624,"/size":32,"@id":"HeapCompact"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1092704,"/size":32,"@id":"HeapCompact"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579328,"/size":84,"@id":"IsBaseCheckAppcompatCacheExWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528272,"/size":17,"@id":"OleUIPromptUserA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1054864,"/size":96,"@id":"RegisterBadMemoryNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054944,"/size":96,"@id":"RegisterBadMemoryNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586124,"/size":18,"@id":"__imp_load_PerfRegCloseKey"}
