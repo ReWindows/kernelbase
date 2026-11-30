@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":769596,"/size":304,"@id":"?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":770176,"/size":104,"@id":"?PeekAndCloseDirectoryHandle@FindDataStack@@QEAAHPEAPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216960,"/size":259,"@id":"?_SetStr@ShStrW@@AEAAJPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844768,"/size":14,"@id":"AppCache_BrowserQuota_GetAppCacheUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844816,"/size":14,"@id":"AppCache_BrowserQuota_GetAppCacheUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":789732,"/size":276,"@id":"BasepTrackDataFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418544,"/size":96,"@id":"ClassesEnumTableInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81088,"/size":112,"@id":"CompareStringOrdinal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852336,"/size":25,"@id":"ConvertVariantTimeToFileTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844576,"/size":32,"@id":"CoreUICallCreateEndpointHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852304,"/size":25,"@id":"ConvertVariantTimeToFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844624,"/size":32,"@id":"CoreUICallCreateEndpointHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520480,"/size":34,"@id":"FindNextFileW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451888,"/size":48,"@id":"GetEnabledXStateFeatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650120,"/size":168,"@id":"GetFullPath"}

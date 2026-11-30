@@ -8,11 +8,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":510464,"/size":32,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_DoesVolumeGroupApplyToEndpoint@@YAHPEBG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197920,"/size":240,"@id":"CloseHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851776,"/size":35,"@id":"CoInternetParseIUri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846464,"/size":15,"@id":"CoInternetQueryFeatureDWORDDeprecated"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846512,"/size":15,"@id":"CoInternetQueryFeatureDWORDDeprecated"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271248,"/size":96,"@id":"EnumDateFormatsExEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657712,"/size":240,"@id":"GetAcceptLanguagesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121372,"/size":292,"@id":"InsertLocaleHashNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846992,"/size":29,"@id":"MimeOleParseMhtmlUrl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847040,"/size":29,"@id":"MimeOleParseMhtmlUrl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":835160,"/size":92,"@id":"OpenCurrentConfigInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393152,"/size":64,"@id":"QuirkIsEnabled3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271556,"/size":48,"@id":"SafeMultToUShort"}

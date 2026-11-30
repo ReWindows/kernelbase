@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":447376,"/size":48,"@id":"DestroyPrivateObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516256,"/size":16,"@id":"DsLogEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824576,"/size":176,"@id":"FindNextStreamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845840,"/size":21,"@id":"FwLicensingIsIoT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845888,"/size":21,"@id":"FwLicensingIsIoT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456224,"/size":96,"@id":"GetIsEdpEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474608,"/size":64,"@id":"IdnToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130532,"/size":212,"@id":"NlsConvertIntegerToString"}

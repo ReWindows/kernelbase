@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":74468,"/size":258,"@id":"?ValidateSettingNodes@StateAtom@@QEBAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415312,"/size":48,"@id":"AddAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269692,"/size":52,"@id":"CallNamedDateTimeEnumProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844656,"/size":30,"@id":"CryptHashCertificate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844704,"/size":30,"@id":"CryptHashCertificate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32352,"/size":240,"@id":"CtrlRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":817056,"/size":112,"@id":"FatalAppExitA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406064,"/size":368,"@id":"FindFirstFileA"}
@@ -12,10 +12,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":437840,"/size":16,"@id":"GetSidLengthRequired"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492432,"/size":160,"@id":"GetWindowsAccountDomainSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475632,"/size":16,"@id":"LocalOpenCurrentConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847552,"/size":46,"@id":"NetpCreateProvisioningPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847568,"/size":46,"@id":"NetpCreateProvisioningPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484000,"/size":48,"@id":"ReadConsoleInputW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":849904,"/size":16,"@id":"SHGetFolderPathW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518048,"/size":11,"@id":"SampLogPrint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518016,"/size":11,"@id":"SampLogPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364416,"/size":208,"@id":"SetEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511488,"/size":32,"@id":"__imp_load_BasepNotifyLoadStringResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509616,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509600,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}

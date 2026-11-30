@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":108220,"/size":44,"@id":"?ResultFromKnownLastError@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54764,"/size":52,"@id":"?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429964,"/size":324,"@id":"BasepAddPrefixAlias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845440,"/size":27,"@id":"FindNextStorageTypeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845488,"/size":27,"@id":"FindNextStorageTypeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107008,"/size":16,"@id":"FormatApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481344,"/size":132,"@id":"GetCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807520,"/size":896,"@id":"GetCommState"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":413200,"/size":112,"@id":"HeapCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515712,"/size":6,"@id":"ImmGetVirtualKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259648,"/size":1536,"@id":"Internal_EnumCalendarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507556,"/size":84,"@id":"IsDsBindWithSpnExWWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507640,"/size":88,"@id":"IsDsBindWithSpnExWWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447136,"/size":64,"@id":"PathCombineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484108,"/size":176,"@id":"PerfpEndQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70784,"/size":112,"@id":"QueryStateAtomValueInfo"}

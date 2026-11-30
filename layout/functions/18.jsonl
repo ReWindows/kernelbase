@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":309936,"/size":72,"@id":"BasepIsCopyCancelled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401808,"/size":32,"@id":"FreeEnvironmentStringsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116468,"/size":216,"@id":"GetConsoleInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852512,"/size":48,"@id":"GetCustomColorSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852480,"/size":48,"@id":"GetCustomColorSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434608,"/size":48,"@id":"PerfStopProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850016,"/size":21,"@id":"Shell_GetImageLists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4288,"/size":88,"@id":"UrlHashA"}

@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":408280,"/size":360,"@id":"BasepAllocateActivationContextActivationBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455352,"/size":312,"@id":"BasepCreateLowBoxSymbolicLinks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":842784,"/size":121,"@id":"BuildTrusteeWithObjectsAndSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846496,"/size":34,"@id":"FastMimeGetFileExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846544,"/size":34,"@id":"FastMimeGetFileExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684504,"/size":76,"@id":"GetAsciiDigit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122672,"/size":160,"@id":"GetLocaleFileInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129772,"/size":48,"@id":"GetSortVersionDllTableEntry"}
@@ -15,9 +15,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":784572,"/size":48,"@id":"PerfpGetStringSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516816,"/size":8,"@id":"SampGetHasNeverTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372320,"/size":448,"@id":"SearchPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851088,"/size":36,"@id":"SqmGetMachineId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851040,"/size":36,"@id":"SqmGetMachineId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656488,"/size":69,"@id":"StringCopyWorkerA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460736,"/size":64,"@id":"WerUnregisterMemoryBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853424,"/size":15,"@id":"WerpRestartApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853392,"/size":15,"@id":"WerpRestartApplication"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187760,"/size":144,"@id":"Wow64NtQueryValueKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433248,"/size":112,"@id":"_initterm"}

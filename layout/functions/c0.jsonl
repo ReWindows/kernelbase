@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":490604,"/size":436,"@id":"BasepMoveFileDelayed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412400,"/size":48,"@id":"CallbackMayRunLong"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514816,"/size":224,"@id":"CalloutOnFiberStackInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844912,"/size":32,"@id":"CreateDUIWrapperFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844992,"/size":32,"@id":"CreateDUIWrapperFromResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26032,"/size":80,"@id":"CreateStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380400,"/size":144,"@id":"GetFileSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433408,"/size":48,"@id":"HeapSetInformation"}

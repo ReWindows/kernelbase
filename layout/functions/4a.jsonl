@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":655920,"/size":176,"@id":"StrToInt64ExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467920,"/size":40,"@id":"_AddMUIStringToCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502592,"/size":32,"@id":"__imp_load_BaseFreeAppCompatDataForProcessWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853840,"/size":25,"@id":"waveInOpen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853808,"/size":25,"@id":"waveInOpen"}

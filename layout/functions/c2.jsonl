@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":844080,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844096,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385616,"/size":160,"@id":"AccessCheckByType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":787680,"/size":96,"@id":"AddAccessAllowedObjectAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516272,"/size":6,"@id":"CDBuildIntegrityVect"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":731536,"/size":112,"@id":"PathGetCharTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516560,"/size":16,"@id":"QueryUserConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517008,"/size":16,"@id":"SHWaitForSendMessageThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852976,"/size":15,"@id":"WdiGetParameterByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852912,"/size":15,"@id":"WdiGetParameterByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517840,"/size":14,"@id":"WerComGetAdminStores"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471712,"/size":48,"@id":"WerSetFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506640,"/size":32,"@id":"__imp_load_RefreshPolicyExInternalWorker"}

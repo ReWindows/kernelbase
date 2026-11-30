@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":745664,"/size":240,"@id":"GetSecureSystemAppDataFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112376,"/size":752,"@id":"GetSpecificDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637072,"/size":160,"@id":"IsCharAlphaA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847424,"/size":14,"@id":"MsiLocateComponentA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847472,"/size":14,"@id":"MsiLocateComponentA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516736,"/size":15,"@id":"RpcAsyncCancelCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444320,"/size":96,"@id":"StringIsGUIDWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":698724,"/size":136,"@id":"ValidateStringArray"}

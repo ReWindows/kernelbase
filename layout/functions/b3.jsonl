@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":348256,"/size":208,"@id":"GetModuleBaseNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182492,"/size":84,"@id":"LocalBaseRegCreateKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":818128,"/size":48,"@id":"NeedCurrentDirectoryForExePathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847040,"/size":19,"@id":"NetpGetLsaPrimaryDomain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847088,"/size":19,"@id":"NetpGetLsaPrimaryDomain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358800,"/size":160,"@id":"PathFindFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176080,"/size":48,"@id":"RegOpenKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":780016,"/size":21,"@id":"ReservedForLocalUse::PackageListEntry::PopPackageEntry"}

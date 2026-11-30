@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209520,"/size":128,"@id":"StrStrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339600,"/size":48,"@id":"UrlCombineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410544,"/size":80,"@id":"VirtualUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852912,"/size":20,"@id":"WdiDiagnose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853232,"/size":20,"@id":"WdiDiagnose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503392,"/size":20,"@id":"__imp_load_BasepGetComputerNameFromNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475212,"/size":36,"@id":"malloc"}
