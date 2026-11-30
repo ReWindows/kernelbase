@@ -7,6 +7,7 @@
 {"@id":"?_Destroy@?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip2@@U?$allocator@VStoredTipReportingInfo@details@tip2@@@details_abi@3@@std@@EEAAXXZ","symbol_ids":["?_Destroy@?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip2@@U?$allocator@VStoredTipReportingInfo@details@tip2@@@details_abi@3@@std@@EEAAXXZ"]}
 {"@id":"DeleteStateContainerValue","symbol_ids":["DeleteStateContainerValue"]}
 {"@id":"EapTls_SaveUserCredentials","symbol_ids":["EapTls_SaveUserCredentials","OneXCopyAuthParams","OneXCreateDefaultProfile","OneXCreateDefaultProfileWithEapMethodId","OneXCreateSupplicantPort","OneXDeInitialize","OneXDestroySupplicantPort","OneXFreeAuthParams","OneXFreeMemory","OneXIndicatePacket","OneXIndicateSessionChange","OneXInitialize","OneXQueryPendingUIRequest","OneXQueryState","OneXReasonCodeToString","OneXRestartReasonCodeToString","OneXSetRuntimeState","OneXShowUI","OneXShowUIFromEAPCreds","OneXStartAuthentication","OneXStopAuthentication","OneXUIResponse","OneXUpdatePortProfile","OneXUpdateProfilePostDiscovery","RmAddFilter","RmCancelCurrentTask","RmEndSession","RmGetFilterList","RmGetList","RmJoinSession","RmRegisterResources","RmRemoveFilter","RmRestart","RmShutdown","RmStartSession","WdipLaunchLocalHost"]}
+{"@id":"GetApiSetModuleBaseName","symbol_ids":["GetApiSetModuleBaseName"]}
 {"@id":"GetConsoleCommandHistoryLengthW","symbol_ids":["GetConsoleCommandHistoryLengthW"]}
 {"@id":"IsDebuggerPresent","symbol_ids":["IsDebuggerPresent"]}
 {"@id":"PcwRegisterCounterSet","symbol_ids":["PcwRegisterCounterSet"]}

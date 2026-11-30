@@ -12,6 +12,7 @@
 {"@id":"GetSystemTimePreciseAsFileTime","symbol_ids":["GetSystemTimePreciseAsFileTime"]}
 {"@id":"IsAppxValidatePackagesPresent","symbol_ids":["IsAppxValidatePackagesPresent"]}
 {"@id":"SHRegCreateUSKeyW","symbol_ids":["SHRegCreateUSKeyW"]}
+{"@id":"SslCopyTlsExtensions","symbol_ids":["SslCopyTlsExtensions","SslDeserializeCertificateStore","SslGetExtensions","SslGetServerIdentity"]}
 {"@id":"UnregisterStateChangeNotification","symbol_ids":["UnregisterStateChangeNotification"]}
 {"@id":"__imp_load_QueryActCtxSettingsWWorker","symbol_ids":["__imp_load_QueryActCtxSettingsWWorker"]}
 {"@id":"wnsprintfW","symbol_ids":["wnsprintfW"]}
