@@ -19,6 +19,7 @@
 {"@id":"CtfImeDispatchDefImeMessage","symbol_ids":["CtfImeDispatchDefImeMessage","DefSubclassProc","SHDefSubclassProc"]}
 {"@id":"D3DKMTQueryVidPnExclusiveOwnership","symbol_ids":["D3DKMTQueryVidPnExclusiveOwnership"]}
 {"@id":"DelayLoadHandlerGetExtValue","symbol_ids":["DelayLoadHandlerGetExtValue"]}
+{"@id":"DmGetEnrollmentTypeName","symbol_ids":["DmGetEnrollmentTypeName"]}
 {"@id":"Dns_WriteQuestionToMessage","symbol_ids":["Dns_WriteQuestionToMessage"]}
 {"@id":"Dot3RegisterNotification","symbol_ids":["Dot3RegisterNotification"]}
 {"@id":"DsGetBootOptions","symbol_ids":["DsGetBootOptions"]}

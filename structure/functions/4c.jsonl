@@ -45,7 +45,6 @@
 {"@id":"PackageFamilyNameFromId#1","symbol_ids":["PackageFamilyNameFromId"]}
 {"@id":"PathCommonPrefixW#1","symbol_ids":["PathCommonPrefixW"]}
 {"@id":"PathUnquoteSpacesW","symbol_ids":["PathUnquoteSpacesW"]}
-{"@id":"PeerIdentityCreate","symbol_ids":["PeerIdentityCreate"]}
 {"@id":"PhoneAddListener","symbol_ids":["PhoneAddListener"]}
 {"@id":"RegInstallW","symbol_ids":["RegInstallW"]}
 {"@id":"RtlpEdpEnabledStateChangedCallback","symbol_ids":["RtlpEdpEnabledStateChangedCallback","RtlpWdagEnabledStateChangedCallback"]}

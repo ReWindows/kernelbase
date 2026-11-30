@@ -11,7 +11,7 @@
 {"@id":"CM_Query_And_Remove_SubTree_ExW","symbol_ids":["CM_Query_And_Remove_SubTree_ExW"]}
 {"@id":"CertNameToStrW","symbol_ids":["CertNameToStrW"]}
 {"@id":"CoreRegisterApplicationService","symbol_ids":["CoreRegisterApplicationService","RegisterApplicationService"]}
-{"@id":"CreateSoftwareDevnode","symbol_ids":["CreateSoftwareDevnode","EdpDecontainerizeFile","GetEntryPoint","PeerCreatePeerName","PeerIdentityExport","PeerIdentityImport","PolicyManager_GetPolicyString","PrependHtmlOneCore"]}
+{"@id":"CreateSoftwareDevnode","symbol_ids":["CreateSoftwareDevnode","EdpDecontainerizeFile","FwModifySDDLStringWithPolicyAppId","FwReplacePolicyAppIdInSDDLString","GetEntryPoint","PeerCreatePeerName","PeerIdentityExport","PeerIdentityImport","PolicyManager_GetPolicyString","PrependHtmlOneCore"]}
 {"@id":"CryptVerifyMessageSignature","symbol_ids":["CryptVerifyMessageSignature"]}
 {"@id":"CtfImeCreateThreadMgr","symbol_ids":["CtfImeCreateThreadMgr","MFStartup","`anonymous namespace'::IsoChangeArtifactOwner","`anonymous namespace'::IsoMakeComponentTrustSplit","`anonymous namespace'::IsoRemoveTask","`anonymous namespace'::LCIEInSameProcess"]}
 {"@id":"DeactivateActCtx","symbol_ids":["DeactivateActCtx"]}

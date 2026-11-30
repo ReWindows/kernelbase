@@ -22,6 +22,7 @@
 {"@id":"FindResourceExW","symbol_ids":["FindResourceExW"]}
 {"@id":"FreeMSMSecConfig","symbol_ids":["FreeMSMSecConfig"]}
 {"@id":"FtpOpenFileW","symbol_ids":["FtpOpenFileW"]}
+{"@id":"FwStringBuildWithPrefix","symbol_ids":["FwStringBuildWithPrefix","PeerIdentityCreate"]}
 {"@id":"GdipCreateBitmapFromHBITMAP","symbol_ids":["GdipCreateBitmapFromHBITMAP"]}
 {"@id":"GetSecurityDescriptorGroup#1","symbol_ids":["GetSecurityDescriptorGroup"]}
 {"@id":"GetStateRootFolderBase","symbol_ids":["GetStateRootFolderBase"]}

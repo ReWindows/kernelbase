@@ -30,6 +30,7 @@
 {"@id":"EfsUtilIsSmartcardProvider","symbol_ids":["EfsUtilIsSmartcardProvider"]}
 {"@id":"ExistsExtKey","symbol_ids":["ExistsExtKey"]}
 {"@id":"FindNextUrlCacheGroup","symbol_ids":["FindNextUrlCacheGroup"]}
+{"@id":"FwStringPrefixConcat","symbol_ids":["FwStringPrefixConcat"]}
 {"@id":"GetFileVersionInfoSizeA","symbol_ids":["GetFileVersionInfoSizeA"]}
 {"@id":"GetPropA","symbol_ids":["GetPropA"]}
 {"@id":"HTTP2TestHook","symbol_ids":["HTTP2TestHook"]}

@@ -29,6 +29,7 @@
 {"@id":"FreeCryptProvFromCert","symbol_ids":["FreeCryptProvFromCert"]}
 {"@id":"FreePrinterNotifyInfo","symbol_ids":["FreePrinterNotifyInfo"]}
 {"@id":"FwGetDynamicKeywordOriginFromStoreType","symbol_ids":["FwGetDynamicKeywordOriginFromStoreType"]}
+{"@id":"FwStringPrefixCopy","symbol_ids":["FwStringPrefixCopy"]}
 {"@id":"GetApplicabilityFactory","symbol_ids":["GetApplicabilityFactory"]}
 {"@id":"GetDeviceID","symbol_ids":["GetDeviceID"]}
 {"@id":"GetEnterpriseIdForNetworkPath","symbol_ids":["GetEnterpriseIdForNetworkPath"]}
