@@ -1,7 +1,6 @@
 {"@id":"<lambda_a2e266da75d8b064821cbe5e76ac7bfa>::operator()","symbol_ids":["<lambda_a2e266da75d8b064821cbe5e76ac7bfa>::operator()"]}
 {"@id":"??$FormatResourceId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEADPEA_N@Z","symbol_ids":["??$FormatResourceId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEADPEA_N@Z"]}
 {"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAC@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0EAAAAAAAAAAC@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_BackportWin11Fixes@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_BackportWin11Fixes@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"BasepCopyIntegrity","symbol_ids":["BasepCopyIntegrity"]}
 {"@id":"DnsHostnameToComputerNameExW","symbol_ids":["DnsHostnameToComputerNameExW"]}
 {"@id":"FreeLibrary","symbol_ids":["FreeLibrary"]}

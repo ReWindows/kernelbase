@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1106928,"/size":200,"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749632,"/size":4,"@id":"??$verify_hresult@J@wil@@YAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687036,"/size":200,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1188624,"/size":240,"@id":"AllocateUserPhysicalPagesNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1105536,"/size":200,"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748240,"/size":4,"@id":"??$verify_hresult@J@wil@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686980,"/size":200,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1187232,"/size":240,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584184,"/size":216,"@id":"BasePrepareReasonContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352744,"/size":1280,"@id":"BasepCopyEncryptionIfNeeded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536416,"/size":7,"@id":"EaCreateAggregatedEvent"}
@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":525296,"/size":128,"@id":"GetSystemDefaultLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466064,"/size":112,"@id":"IdnToAscii"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536128,"/size":16,"@id":"JsAddRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":759966,"/size":32,"@id":"LocalUnlock$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1091672,"/size":261,"@id":"LogRuntimeCreatePackageFamilyRegistryError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1248800,"/size":18,"@id":"PSPropertyBag_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758574,"/size":32,"@id":"LocalUnlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1090280,"/size":261,"@id":"LogRuntimeCreatePackageFamilyRegistryError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1247408,"/size":18,"@id":"PSPropertyBag_ReadStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519120,"/size":112,"@id":"PathCchStripPrefix"}
-{"/cfg_edges":[],"/instructions":[],"/rva":915184,"/size":64,"@id":"RefreshPolicyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":913792,"/size":64,"@id":"RefreshPolicyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586080,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}

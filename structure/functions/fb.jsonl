@@ -1,4 +1,5 @@
 {"@id":"??$ReportTestResult@$01$08@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$08@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??1?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@QEAA@XZ","symbol_ids":["??1?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@QEAA@XZ"]}
 {"@id":"?FormUrlCombineResultA@@YAJPEBD0PEADPEAKK@Z","symbol_ids":["?FormUrlCombineResultA@@YAJPEBD0PEADPEAKK@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","StateChangeNotification::ReadStateName"]}
