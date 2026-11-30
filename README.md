@@ -3,7 +3,7 @@
 What `kernelbase` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-431 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+432 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -474,3 +474,4 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `156905258-218CD0DB6693D167D6E5DA9C438DAE7E-1` | Windows 10.0.22000.318 | 3 |
 | `106714490-41762F260C2182766832B0B4C68394B5-1` | Windows 10.0.22000.348 | 3 |
 | `1923544834-AF202873637A4CAABB4ACB056CE0BCCA-1` | Windows 10.0.22000.434 | 3 |
+| `1906690909-B2477FC20854831B7A57BB5D5001E3F2-1` | Windows 10.0.22000.527 | 3 |
