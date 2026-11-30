@@ -6,6 +6,7 @@
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PackageStatusInStateRepository@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PackageStatusInStateRepository@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?StringCchPrintfW@@YAJPEA_W_KPEB_WZZ","symbol_ids":["?StringCchPrintfW@@YAJPEA_W_KPEB_WZZ","StringCchPrintfW"]}
 {"@id":"AddPortW","symbol_ids":["AddPortW","ConfigurePortW","DeletePortW"]}
+{"@id":"AttestationAttest","symbol_ids":["AttestationAttest"]}
 {"@id":"BuildIoRingFlushFile","symbol_ids":["BuildIoRingFlushFile"]}
 {"@id":"CreateBufferedReadOnlyStream","symbol_ids":["CreateBufferedReadOnlyStream"]}
 {"@id":"CreateHostNameFromString","symbol_ids":["CreateHostNameFromString"]}

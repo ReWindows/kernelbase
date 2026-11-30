@@ -38,7 +38,6 @@
 {"@id":"MesEncodeIncrementalHandleCreate","symbol_ids":["MesEncodeIncrementalHandleCreate"]}
 {"@id":"NaRuleRegister","symbol_ids":["NaRuleRegister"]}
 {"@id":"NgcCredProvEnumLogonKeys","symbol_ids":["NgcCredProvEnumLogonKeys"]}
-{"@id":"NgcGetLogonDecryptionKeyNameForFirstLogonAfterUpgradeFromThreshold","symbol_ids":["NgcGetLogonDecryptionKeyNameForFirstLogonAfterUpgradeFromThreshold"]}
 {"@id":"OpenOrCreateAppContainerRegKey","symbol_ids":["OpenOrCreateAppContainerRegKey"]}
 {"@id":"PSPropertyBag_ReadBSTR","symbol_ids":["PSPropertyBag_ReadBSTR","PSPropertyBag_ReadStrAlloc"]}
 {"@id":"PSPropertyBag_WriteLONG","symbol_ids":["PSPropertyBag_WriteLONG"]}

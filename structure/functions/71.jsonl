@@ -22,6 +22,7 @@
 {"@id":"DsEnumerateDomainTrustsW","symbol_ids":["DsEnumerateDomainTrustsW"]}
 {"@id":"DsFreeSchemaGuidMapW","symbol_ids":["DsFreeSchemaGuidMapW"]}
 {"@id":"DsGetDefaultObjCategory","symbol_ids":["DsGetDefaultObjCategory","SampGetDomainObjectFromIndex"]}
+{"@id":"EnclaveAttestationGetKey","symbol_ids":["EnclaveAttestationGetKey"]}
 {"@id":"EnumerateStateContainerItems","symbol_ids":["EnumerateStateContainerItems"]}
 {"@id":"FileTimeToLocalFileTime","symbol_ids":["FileTimeToLocalFileTime"]}
 {"@id":"FindFirstUrlCacheEntryExA","symbol_ids":["FindFirstUrlCacheEntryExA"]}

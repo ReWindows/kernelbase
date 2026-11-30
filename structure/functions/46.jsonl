@@ -15,6 +15,7 @@
 {"@id":"CM_Get_Next_Log_Conf","symbol_ids":["CM_Get_Next_Log_Conf"]}
 {"@id":"CryptSetProviderA","symbol_ids":["CryptSetProviderA","DeleteUrlCacheContainerA","InternetSetPerSiteCookieDecisionA","SetupLogErrorA","UnlockUrlCacheEntryFileA"]}
 {"@id":"DeviceCredentialSetFriendlyName","symbol_ids":["DeviceCredentialSetFriendlyName","NgcRecoverPinSilent"]}
+{"@id":"DmGetTargetAik","symbol_ids":["DmGetTargetAik"]}
 {"@id":"DnsSetNrptRule","symbol_ids":["DnsSetNrptRule"]}
 {"@id":"DsUnBindW","symbol_ids":["DsUnBindW"]}
 {"@id":"EnumSystemFirmwareTables","symbol_ids":["EnumSystemFirmwareTables"]}
