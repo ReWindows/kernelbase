@@ -1,4 +1,6 @@
 {"@id":"<lambda_00da2d6245fac3de08f794a295b2f3b3>::operator()","symbol_ids":["<lambda_00da2d6245fac3de08f794a295b2f3b3>::operator()"]}
+{"@id":"??$ReportTestResult@$04$0CAAAAAAAAAAE@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0CAAAAAAAAAAE@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$emplace_back@UTestIdentifier@details@tip2@@@?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@QEAA?A_T$$QEAUTestIdentifier@details@tip2@@@Z","symbol_ids":["??$emplace_back@UTestIdentifier@details@tip2@@@?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@QEAA?A_T$$QEAUTestIdentifier@details@tip2@@@Z"]}
 {"@id":"??1?$unique_ptr@$$BY0A@EUrtl_process_heap_deleter@wil@@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@$$BY0A@EUrtl_process_heap_deleter@wil@@@wistd@@QEAA@XZ"]}
 {"@id":"?AssertTriggeredNoArgs@TelemetryAssert@di@@SAXXZ","symbol_ids":["?AssertTriggeredNoArgs@TelemetryAssert@di@@SAXXZ"]}
 {"@id":"?CStdAsyncStubBuffer_QueryInterface@@YAJPEAUIRpcStubBuffer@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CStdAsyncStubBuffer_QueryInterface@@YAJPEAUIRpcStubBuffer@@AEBU_GUID@@PEAPEAX@Z","?CStdStubBuffer2_QueryInterface@@YAJPEAUIRpcStubBuffer@@AEBU_GUID@@PEAPEAX@Z"]}
@@ -7,6 +9,7 @@
 {"@id":"?TpmCertGetWindowsAik@@YAJ_KPEA_K@Z","symbol_ids":["?TpmCertGetWindowsAik@@YAJ_KPEA_K@Z"]}
 {"@id":"?TryOpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z","symbol_ids":["?TryOpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z","AppXMiniRepository::TryOpenPackageKey"]}
 {"@id":"?VanUIManager_CreateInstance@@YAJPEAPEAUIVanUIManager@@@Z","symbol_ids":["?VanUIManager_CreateInstance@@YAJPEAPEAUIVanUIManager@@@Z"]}
+{"@id":"?finish@write_buffer@tson@@QEAAJXZ","symbol_ids":["?finish@write_buffer@tson@@QEAAJXZ"]}
 {"@id":"AddAuditAccessAce","symbol_ids":["AddAuditAccessAce"]}
 {"@id":"AdjustForBias","symbol_ids":["AdjustForBias"]}
 {"@id":"AllocateAndCopyPointerData","symbol_ids":["AllocateAndCopyPointerData"]}

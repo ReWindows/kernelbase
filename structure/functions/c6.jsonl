@@ -7,7 +7,6 @@
 {"@id":"?NcaExecuteAndCaptureLogs@@YAKPEAXPEBG@Z","symbol_ids":["?NcaExecuteAndCaptureLogs@@YAKPEAXPEBG@Z","FWDeleteConnectionSecurityRule","FWDeleteFirewallRule","HttpRemoveUrl","NetworkIsolationDeleteAppContainer","WwanActivateNotification"]}
 {"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z","symbol_ids":["?NextLiveSegment@@YAPEAGPEAGPEAKK@Z","NextLiveSegment"]}
 {"@id":"?PackageFamilyNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z","symbol_ids":["?PackageFamilyNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z"]}
-{"@id":"?TestQueryDataHelper@ProcessTestManager@details@tip@@AEAAHAEAUProcessTestData@23@W4TestQueryOptions@@IAEAUTestInfo@@@Z","symbol_ids":["?TestQueryDataHelper@ProcessTestManager@details@tip@@AEAAHAEAUProcessTestData@23@W4TestQueryOptions@@IAEAUTestInfo@@@Z"]}
 {"@id":"?TpmRetrieveHealthCertificate@@YAJPEBGHPEAIPEAG@Z","symbol_ids":["?TpmRetrieveHealthCertificate@@YAJPEBGHPEAIPEAG@Z"]}
 {"@id":"ADsGetObject","symbol_ids":["ADsGetObject"]}
 {"@id":"ASN1bitstring_free","symbol_ids":["ASN1bitstring_free"]}

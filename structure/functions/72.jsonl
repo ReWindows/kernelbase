@@ -7,6 +7,7 @@
 {"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z","CreateProcessExtensions::PreCreationExtension"]}
 {"@id":"?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ","symbol_ids":["?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"]}
 {"@id":"?StringCchCopyW@@YAJPEA_W_KPEB_W@Z","symbol_ids":["?StringCchCopyW@@YAJPEA_W_KPEB_W@Z","StringCchCopyW"]}
+{"@id":"?TestUnlockData@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAAXPEAUHTIPTEST__@@W4TestUnlockOptions@@PEBDAEAUTestInfo@TestInfo_ODR_guard@@@Z","symbol_ids":["?TestUnlockData@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAAXPEAUHTIPTEST__@@W4TestUnlockOptions@@PEBDAEAUTestInfo@TestInfo_ODR_guard@@@Z"]}
 {"@id":"?Tpm2SetWindowsNvBit@@YAJW4Tpm2WindowsNvBit@@@Z","symbol_ids":["?Tpm2SetWindowsNvBit@@YAJW4Tpm2WindowsNvBit@@@Z"]}
 {"@id":"?WldpTraceLoggingWDACBlockDialogShown@@YAXPEBGJU_GUID@@0@Z","symbol_ids":["?WldpTraceLoggingWDACBlockDialogShown@@YAXPEBGJU_GUID@@0@Z"]}
 {"@id":"?efswrt_GetEnterpriseActionForCopy@@YAJPEAX0PEBG1KHHPEAPEAGPEAK@Z","symbol_ids":["?efswrt_GetEnterpriseActionForCopy@@YAJPEAX0PEBG1KHHPEAPEAGPEAK@Z"]}

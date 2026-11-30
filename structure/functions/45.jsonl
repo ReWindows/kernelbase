@@ -1,4 +1,5 @@
 {"@id":"??0ProcessPackageGraphEntry@ARI@@QEAA@XZ","symbol_ids":["??0ProcessPackageGraphEntry@ARI@@QEAA@XZ"]}
+{"@id":"??1?$basic_string@DU?$char_traits@D@std@@U?$allocator@D@details_abi@tip2@@@std@@QEAA@XZ","symbol_ids":["??1?$basic_string@DU?$char_traits@D@std@@U?$allocator@D@details_abi@tip2@@@std@@QEAA@XZ"]}
 {"@id":"?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGPEAPEAG@Z","symbol_ids":["?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGPEAPEAG@Z","StateRepository::Cache::Context_NoThrow::GetField"]}
 {"@id":"?GetZoneAgnosticSecurityIdFromUri@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@PEAEPEAK_K@Z","symbol_ids":["?GetZoneAgnosticSecurityIdFromUri@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@PEAEPEAK_K@Z"]}
 {"@id":"?LoadJsonFromFile@@YAJPEBGPEAPEAUIJsonValue@@@Z","symbol_ids":["?LoadJsonFromFile@@YAJPEBGPEAPEAUIJsonValue@@@Z","?ParseJson@@YAJPEBGPEAPEAUIJsonValue@@@Z"]}
@@ -19,6 +20,7 @@
 {"@id":"DnsGetProxyInformation","symbol_ids":["DnsGetProxyInformation"]}
 {"@id":"DrtRegisterKey","symbol_ids":["DrtRegisterKey"]}
 {"@id":"FaxSetPortExW","symbol_ids":["FaxSetPortExW"]}
+{"@id":"Feature_Servicing_CopyFileFATFix__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_CopyFileFATFix__private_IsEnabledDeviceUsage"]}
 {"@id":"FwHyperVRuleVerify","symbol_ids":["FwHyperVRuleVerify"]}
 {"@id":"GetCurrentThreadId","symbol_ids":["GetCurrentThreadId"]}
 {"@id":"GetFileVersionInfoSizeW#1","symbol_ids":["GetFileVersionInfoSizeW"]}

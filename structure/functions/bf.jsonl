@@ -1,10 +1,9 @@
-{"@id":"??$_Emplace_reallocate@AEBG@?$vector@GU?$allocator@G@details_abi@tip@@@std@@QEAAPEAGQEAGAEBG@Z","symbol_ids":["??$_Emplace_reallocate@AEBG@?$vector@GU?$allocator@G@details_abi@tip@@@std@@QEAAPEAGQEAGAEBG@Z"]}
 {"@id":"??1?$AutoPtrAriHeap@E@ARI@@QEAA@XZ","symbol_ids":["??1?$AutoPtrAriHeap@E@ARI@@QEAA@XZ","??1?$AutoPtrAriHeap@G@ARI@@QEAA@XZ","??1?$AutoPtrAriHeap@UPACKAGE_ID@@@ARI@@QEAA@XZ","??1?$AutoPtrAriHeap@VProcessPackageGraphEntry@ARI@@@ARI@@QEAA@XZ"]}
 {"@id":"?DebugBreak@details@wil@@YAXXZ","symbol_ids":["?DebugBreak@details@wil@@YAXXZ","DebugBreak"]}
 {"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ","symbol_ids":["?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"]}
 {"@id":"?Get@ApplicationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Application_NoThrow@234@AEAV6234@AEA_N@Z","symbol_ids":["?Get@ApplicationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Application_NoThrow@234@AEAV6234@AEA_N@Z"]}
-{"@id":"?GetReportingHash@details@tip@@YAIAEBUTipReportingInfo@@@Z","symbol_ids":["?GetReportingHash@details@tip@@YAIAEBUTipReportingInfo@@@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPContinueOnProcessSuspend@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPContinueOnProcessSuspend@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?get_reports@TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ","symbol_ids":["?get_reports@TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ"]}
 {"@id":"BCryptDeriveKeyCapi","symbol_ids":["BCryptDeriveKeyCapi"]}
 {"@id":"BigStrcat","symbol_ids":["BigStrcat"]}
 {"@id":"BrandingLoadBitmap","symbol_ids":["BrandingLoadBitmap"]}

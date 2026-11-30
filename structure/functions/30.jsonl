@@ -1,3 +1,4 @@
+{"@id":"??$ReportTestResult@$02$09@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$09@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?CvGetDataSourceName@@YAJ_KPEAG0@Z","symbol_ids":["?CvGetDataSourceName@@YAJ_KPEAG0@Z"]}
 {"@id":"?DSInstanceFromNTDSAddrEx@@YAPEAU_DSA_RPC_INST@@PEAGP6APEAX_K@Z@Z","symbol_ids":["?DSInstanceFromNTDSAddrEx@@YAPEAU_DSA_RPC_INST@@PEAGP6APEAX_K@Z@Z"]}
 {"@id":"?Get@FileTypeAssociation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@FileTypeAssociation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
@@ -80,3 +81,4 @@
 {"@id":"WwanEnumerateInterfaces","symbol_ids":["WwanEnumerateInterfaces"]}
 {"@id":"sqlite3_str_new","symbol_ids":["sqlite3_str_new"]}
 {"@id":"timeGetSystemTime","symbol_ids":["timeGetSystemTime"]}
+{"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache","symbol_ids":["wil_details_FeatureReporting_IncrementOpportunityInCache"]}

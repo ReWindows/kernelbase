@@ -1,4 +1,5 @@
-{"@id":"??Mdetails@tip@@YA_NAEBUAggregateReportId@01@0@Z","symbol_ids":["??Mdetails@tip@@YA_NAEBUAggregateReportId@01@0@Z"]}
+{"@id":"??$FailTests@VProcessTestManager@details@tip2@@@details@tip2@@YAXAEAVProcessTestManager@01@GAEBV?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@@Z","symbol_ids":["??$FailTests@VProcessTestManager@details@tip2@@@details@tip2@@YAXAEAVProcessTestManager@01@GAEBV?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@@Z"]}
+{"@id":"??$ReportTestResult@$01$0N@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0N@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z","BreakScheme"]}
 {"@id":"?CountSlashes@@YAKPEAPEBG@Z","symbol_ids":["?CountSlashes@@YAKPEAPEBG@Z"]}
 {"@id":"?GetNode@_APPLICATIONS@DependencyMiniRepository@ARI@@QEBAPEBU_APPLICATION@23@I@Z","symbol_ids":["?GetNode@_APPLICATIONS@DependencyMiniRepository@ARI@@QEBAPEBU_APPLICATION@23@I@Z"]}
@@ -8,7 +9,6 @@
 {"@id":"?ProcessTraceAddBufferToBufferStreamDLOAD@@YAK_KPEBUETW_BUFFER_HEADER@@K@Z","symbol_ids":["?ProcessTraceAddBufferToBufferStreamDLOAD@@YAK_KPEBUETW_BUFFER_HEADER@@K@Z"]}
 {"@id":"?TpmCertGetEkCertFromWeb@@YAJIPEAEI0PEAIH@Z","symbol_ids":["?TpmCertGetEkCertFromWeb@@YAJIPEAEI0PEAIH@Z"]}
 {"@id":"?UpdateStatusForUserInAppxMiniRepository@Internal@ARI@@YAJPEAXPEBGII@Z","symbol_ids":["?UpdateStatusForUserInAppxMiniRepository@Internal@ARI@@YAJPEAXPEBGII@Z"]}
-{"@id":"?_Change_array@?$vector@UTestIdentifier@details@tip@@U?$allocator@UTestIdentifier@details@tip@@@details_abi@3@@std@@AEAAXQEAUTestIdentifier@details@tip@@_K1@Z","symbol_ids":["?_Change_array@?$vector@UTestIdentifier@details@tip@@U?$allocator@UTestIdentifier@details@tip@@@details_abi@3@@std@@AEAAXQEAUTestIdentifier@details@tip@@_K1@Z"]}
 {"@id":"AccountsMgmtGetNotifications","symbol_ids":["AccountsMgmtGetNotifications"]}
 {"@id":"AuthzFreeContext","symbol_ids":["AuthzFreeContext"]}
 {"@id":"CertDuplicateCTLContext","symbol_ids":["CertDuplicateCTLContext"]}
@@ -50,6 +50,7 @@
 {"@id":"SleepstudyHelperDestroyLibrary","symbol_ids":["SleepstudyHelperDestroyLibrary"]}
 {"@id":"StringStartsWith","symbol_ids":["StringStartsWith"]}
 {"@id":"SysNotifyStartServer","symbol_ids":["SysNotifyStartServer"]}
+{"@id":"TestRecoverResults","symbol_ids":["TestRecoverResults"]}
 {"@id":"UpdateWallpaperTransition","symbol_ids":["UpdateWallpaperTransition"]}
 {"@id":"WFDSvcLowPrivPublishServiceInt","symbol_ids":["WFDSvcLowPrivPublishServiceInt"]}
 {"@id":"WTSEnumerateListenersW","symbol_ids":["WTSEnumerateListenersW"]}
@@ -65,3 +66,4 @@
 {"@id":"midiOutClose","symbol_ids":["midiOutClose"]}
 {"@id":"sqlite3_result_error_code","symbol_ids":["sqlite3_result_error_code","sqlite3_result_int","sqlite3_result_zeroblob"]}
 {"@id":"sqlite3_vfs_unregister","symbol_ids":["sqlite3_vfs_unregister"]}
+{"@id":"wil_details_RecordFeatureUsageCallback","symbol_ids":["wil_details_RecordFeatureUsageCallback"]}

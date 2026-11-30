@@ -1,11 +1,12 @@
+{"@id":"?<lambda_invoker_cdecl>@<lambda_db52de8bccb1c87b75426729c5edfdf4>@@CA@XZ","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_db52de8bccb1c87b75426729c5edfdf4>@@CA@XZ"]}
 {"@id":"?ContextToObject@Protocol_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","symbol_ids":["?ContextToObject@Protocol_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"]}
 {"@id":"?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z","symbol_ids":["?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z"]}
 {"@id":"?DispBrokerTraceLogCallback@@YAXAEBUFailureInfo@wil@@@Z","symbol_ids":["?DispBrokerTraceLogCallback@@YAXAEBUFailureInfo@wil@@@Z"]}
 {"@id":"?ExtraSpaceIfNeeded@@YA_KW4PATHCCH_OPTIONS@@_K@Z","symbol_ids":["?ExtraSpaceIfNeeded@@YA_KW4PATHCCH_OPTIONS@@_K@Z"]}
 {"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z","symbol_ids":["?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z","wil::details_abi::RecordWnfUsageIndex"]}
-{"@id":"?TestClose@ProcessTestManager@details@tip@@QEAAXPEAUHTIPTEST__@@@Z","symbol_ids":["?TestClose@ProcessTestManager@details@tip@@QEAAXPEAUHTIPTEST__@@@Z"]}
+{"@id":"?_Reallocate_exactly@?$vector@GU?$allocator@G@details_abi@tip2@@@std@@AEAAX_K@Z","symbol_ids":["?_Reallocate_exactly@?$vector@GU?$allocator@G@details_abi@tip2@@@std@@AEAAX_K@Z"]}
+{"@id":"?_get_root_key@TipRegistryAggregateResultsStorage@details@tip2@@CA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@XZ","symbol_ids":["?_get_root_key@TipRegistryAggregateResultsStorage@details@tip2@@CA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@XZ"]}
 {"@id":"?parse@details@tson@@YAJAEAVjson_writer@12@AEAVread_buffer@2@AEAW4archive_marker@12@@Z","symbol_ids":["?parse@details@tson@@YAJAEAVjson_writer@12@AEAVread_buffer@2@AEAW4archive_marker@12@@Z"]}
-{"@id":"?reserve@?$vector@IU?$allocator@I@details_abi@tip@@@std@@QEAAX_K@Z","symbol_ids":["?reserve@?$vector@IU?$allocator@I@details_abi@tip@@@std@@QEAAX_K@Z"]}
 {"@id":"AcquireWriteLock","symbol_ids":["AcquireWriteLock","ReleaseWriteLock"]}
 {"@id":"ApphelpCheckShellObject","symbol_ids":["ApphelpCheckShellObject"]}
 {"@id":"BaseFormatTimeOut","symbol_ids":["BaseFormatTimeOut"]}

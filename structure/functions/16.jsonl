@@ -1,4 +1,4 @@
-{"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$ReportTestResult@$02$0EAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0EAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?DefaultBreakSegments@@YAXPEAGPEAU_UrlParts@@@Z","symbol_ids":["?DefaultBreakSegments@@YAXPEAGPEAU_UrlParts@@@Z","DefaultBreakSegments"]}
 {"@id":"?DetectAndFeedScheme@URL@@QEAAHPEAVURL_STRING@@H@Z","symbol_ids":["?DetectAndFeedScheme@URL@@QEAAHPEAVURL_STRING@@H@Z","URL::DetectAndFeedScheme"]}
 {"@id":"?EtwLogEvent@Internal@ARI@@YAXAEBU_EVENT_DESCRIPTOR@@KPEAU_EVENT_DATA_DESCRIPTOR@@@Z","symbol_ids":["?EtwLogEvent@Internal@ARI@@YAXAEBU_EVENT_DESCRIPTOR@@KPEAU_EVENT_DATA_DESCRIPTOR@@@Z"]}
@@ -69,3 +69,4 @@
 {"@id":"mciSendCommandW","symbol_ids":["mciSendCommandW"]}
 {"@id":"recv","symbol_ids":["recv"]}
 {"@id":"u_hasBinaryProperty","symbol_ids":["u_hasBinaryProperty"]}
+{"@id":"wil_details_RecordCachedUsage","symbol_ids":["wil_details_RecordCachedUsage"]}

@@ -1,8 +1,9 @@
-{"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAC@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAC@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAA@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAA@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?Get@Activation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@Activation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
 {"@id":"?GetByApplication@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByApplication@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
 {"@id":"?GetIsPackageStageInPlaceFromSRCache@AppIntegrityExtensions@@CAJPEBGPEA_N@Z","symbol_ids":["?GetIsPackageStageInPlaceFromSRCache@AppIntegrityExtensions@@CAJPEBGPEA_N@Z","AppIntegrityExtensions::GetIsPackageStageInPlaceFromSRCache"]}
 {"@id":"?LogApiSetError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogApiSetError@Logging@@SAJPEBGJ@Z","Logging::LogApiSetError"]}
+{"@id":"?RtlAllocateFastFailOnErr@details_abi@tip2@@YAPEAX_K@Z","symbol_ids":["?RtlAllocateFastFailOnErr@details_abi@tip2@@YAPEAX_K@Z"]}
 {"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","symbol_ids":["?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","StringCchCopyExW"]}
 {"@id":"?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z","symbol_ids":["?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z","StateChangeNotification::Subscribe"]}
 {"@id":"?TpmCertGetHealthStatusRequestBlob@@YAJPEAEI0I0I0PEAIPEAG1@Z","symbol_ids":["?TpmCertGetHealthStatusRequestBlob@@YAJPEAEI0I0I0PEAIPEAG1@Z"]}

@@ -1,9 +1,9 @@
+{"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAB@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAB@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?CallBlockTabForDialogUntilActive@@YAJPEAPEAUHWND__@@@Z","symbol_ids":["?CallBlockTabForDialogUntilActive@@YAJPEAPEAUHWND__@@@Z"]}
 {"@id":"?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z","symbol_ids":["?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z","EscapeString"]}
 {"@id":"?GetByToken@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByToken@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXW4CacheFlags@1234@AEAV1234@AEA_N@Z","StateRepository::Cache::Entity::User_NoThrow::GetByToken"]}
-{"@id":"?IsEnabled_@TraceLoggingProvider@wil@@IEBA_NE_K@Z","symbol_ids":["?IsEnabled_@TraceLoggingProvider@wil@@IEBA_NE_K@Z"]}
-{"@id":"?IsValid@PersistedRegistryKeyPath@details@tip@@QEBA_NXZ","symbol_ids":["?IsValid@PersistedRegistryKeyPath@details@tip@@QEBA_NXZ"]}
 {"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
+{"@id":"?_Change_array@?$vector@IU?$allocator@I@details_abi@tip2@@@std@@AEAAXQEAI_K1@Z","symbol_ids":["?_Change_array@?$vector@IU?$allocator@I@details_abi@tip2@@@std@@AEAAXQEAI_K1@Z"]}
 {"@id":"?_HashData@@YAXPEBEKPEAEK@Z","symbol_ids":["?_HashData@@YAXPEBEKPEAEK@Z"]}
 {"@id":"?get@?$static_lazy@VFeatureToggleTelemetry@details@wil@@@details@wil@@QEAAPEAVFeatureToggleTelemetry@23@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VFeatureToggleTelemetry@details@wil@@@details@wil@@QEAAPEAVFeatureToggleTelemetry@23@P6AXXZ@Z"]}
 {"@id":"AcquireStateLock","symbol_ids":["AcquireStateLock"]}
@@ -67,3 +67,4 @@
 {"@id":"common_GetAcceptLanguages","symbol_ids":["common_GetAcceptLanguages"]}
 {"@id":"glRequestExtensionANGLE","symbol_ids":["glRequestExtensionANGLE"]}
 {"@id":"ureldatefmt_format","symbol_ids":["ureldatefmt_format"]}
+{"@id":"wil_details_NtUpdateWnfStateData","symbol_ids":["wil_details_NtUpdateWnfStateData"]}

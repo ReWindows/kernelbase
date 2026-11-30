@@ -1,5 +1,3 @@
-{"@id":"??$ReportTestResult@$02$07@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$07@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
-{"@id":"??$ReportTestResult@$04$0A@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0A@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??$_tlgWriteActivityAutoStop@$0EAAAAAAAAAAA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z","symbol_ids":["??$_tlgWriteActivityAutoStop@$0EAAAAAAAAAAA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z"]}
 {"@id":"?FindFragmentW@@YAPEBGPEBGH@Z","symbol_ids":["?FindFragmentW@@YAPEBGPEBGH@Z","FindFragmentW"]}
 {"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z","symbol_ids":["?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"]}
@@ -74,3 +72,4 @@
 {"@id":"lineGetDevCapsA","symbol_ids":["lineGetDevCapsA","lineGetDevCapsW"]}
 {"@id":"sqlite3_create_module_v2","symbol_ids":["sqlite3_create_module_v2"]}
 {"@id":"sqlite3_result_double","symbol_ids":["sqlite3_result_double"]}
+{"@id":"wil_details_InvalidateFeatureStateCaches","symbol_ids":["wil_details_InvalidateFeatureStateCaches"]}

@@ -1,9 +1,12 @@
+{"@id":"??$ReportTestResult@$04$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAE@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0EAAAAAAAAAAE@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??$_Partition_by_median_guess_unchecked@PEAIU?$less@X@std@@@std@@YA?AU?$pair@PEAIPEAI@0@PEAI0U?$less@X@0@@Z","symbol_ids":["??$_Partition_by_median_guess_unchecked@PEAIU?$less@X@std@@@std@@YA?AU?$pair@PEAIPEAI@0@PEAI0U?$less@X@0@@Z"]}
 {"@id":"??1?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAA@XZ","symbol_ids":["??1?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAA@XZ"]}
 {"@id":"??1AppUriHandlerIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1AppUriHandlerIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","??1ApplicationExtensionIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","??1ApplicationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","??1DependencyGraphIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","??1FileTypeAssociationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","??1ProtocolIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"]}
 {"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z","symbol_ids":["?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"]}
 {"@id":"?LogDeleteDirectoryError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogDeleteDirectoryError@Logging@@SAJPEBGJ@Z"]}
 {"@id":"?NetpwListTraverse@@YAPEAGPEAGPEAPEAGK@Z","symbol_ids":["?NetpwListTraverse@@YAPEAGPEAGPEAPEAGK@Z"]}
+{"@id":"?ReportAggregateResults@TipTelemetryReporter@details@tip2@@SA_NAEBV?$vector@UAggregateReport@details@tip2@@U?$allocator@UAggregateReport@details@tip2@@@details_abi@3@@std@@@Z","symbol_ids":["?ReportAggregateResults@TipTelemetryReporter@details@tip2@@SA_NAEBV?$vector@UAggregateReport@details@tip2@@U?$allocator@UAggregateReport@details@tip2@@@details_abi@3@@std@@@Z"]}
 {"@id":"ASN1ztchar32string_cmp","symbol_ids":["ASN1ztchar32string_cmp"]}
 {"@id":"BaseRegTranslateToMachineClassKey","symbol_ids":["BaseRegTranslateToMachineClassKey"]}
 {"@id":"BasepConvertWin32AttributeList","symbol_ids":["BasepConvertWin32AttributeList"]}

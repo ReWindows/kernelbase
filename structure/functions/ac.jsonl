@@ -4,6 +4,7 @@
 {"@id":"?CreateQueryStringBuilder@@YAJPEAPEAUIQueryStringBuilder@@@Z","symbol_ids":["?CreateQueryStringBuilder@@YAJPEAPEAUIQueryStringBuilder@@@Z"]}
 {"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","symbol_ids":["?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","FormUrlCombineResultW"]}
 {"@id":"?KerbClientDecryptPacCredentials@@YAJPEAU_KERB_ENCRYPTION_KEY@@KKKPEAEPEAPEAU_SECPKG_SUPPLEMENTAL_CRED_ARRAY@@@Z","symbol_ids":["?KerbClientDecryptPacCredentials@@YAJPEAU_KERB_ENCRYPTION_KEY@@KKKPEAEPEAPEAU_SECPKG_SUPPLEMENTAL_CRED_ARRAY@@@Z"]}
+{"@id":"?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z","symbol_ids":["?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z"]}
 {"@id":"AppCacheCreateAndCommitFile","symbol_ids":["AppCacheCreateAndCommitFile"]}
 {"@id":"CM_Get_Device_ID_Size_Ex#1","symbol_ids":["CM_Get_Device_ID_Size_Ex","CM_Get_Parent_Ex"]}
 {"@id":"Cab_FreeFileSizeList","symbol_ids":["Cab_FreeFileSizeList"]}

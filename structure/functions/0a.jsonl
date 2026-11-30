@@ -14,7 +14,6 @@
 {"@id":"EdpGetAppLockerUniqueAppIdentifier","symbol_ids":["EdpGetAppLockerUniqueAppIdentifier","EnterprisePolicyManagerStore_FreeURIsOfProviders"]}
 {"@id":"EdpGetDataInfoFromDataObject","symbol_ids":["EdpGetDataInfoFromDataObject","EdpGetEnterpriseIdForDataObject","EdpGetFilePathsForDataObject"]}
 {"@id":"ExpungeConsoleCommandHistoryW","symbol_ids":["ExpungeConsoleCommandHistoryW"]}
-{"@id":"Feature_UseNtCopyFileChunk__private_IsEnabledPreCheck","symbol_ids":["Feature_UseNtCopyFileChunk__private_IsEnabledPreCheck"]}
 {"@id":"FmsGetFontProperty","symbol_ids":["FmsGetFontProperty"]}
 {"@id":"FwReportErrorAsNtStatus","symbol_ids":["FwReportErrorAsNtStatus"]}
 {"@id":"FwpmLayerGetByKey0","symbol_ids":["FwpmLayerGetByKey0"]}

@@ -1,6 +1,8 @@
+{"@id":"??4key_cache@TipRegistryStorage@details@tip2@@QEAAAEAV0123@$$QEAV0123@@Z","symbol_ids":["??4key_cache@TipRegistryStorage@details@tip2@@QEAAAEAV0123@$$QEAV0123@@Z"]}
 {"@id":"?GetRegKeyContainingValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAVRegistryKey@2@@Z","symbol_ids":["?GetRegKeyContainingValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAVRegistryKey@2@@Z","Common::StateSeparation::GetRegKeyContainingValue"]}
 {"@id":"?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z","symbol_ids":["?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z","ARI::Internal::GetStatusForUser"]}
 {"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z","symbol_ids":["?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"]}
+{"@id":"?Write@TipRegistryStorage@details@tip2@@QEAA_NIU_GUID@@AEBUStoredProps@23@PEBD@Z","symbol_ids":["?Write@TipRegistryStorage@details@tip2@@QEAA_NIU_GUID@@AEBUStoredProps@23@PEBD@Z"]}
 {"@id":"ASN1_GetEncoderOption","symbol_ids":["ASN1_GetEncoderOption","ASN1_SetEncoderOption"]}
 {"@id":"AutoPilotGetOobeSettingsOverride","symbol_ids":["AutoPilotGetOobeSettingsOverride"]}
 {"@id":"BaseFlushAppcompatCache","symbol_ids":["BaseFlushAppcompatCache"]}
@@ -69,3 +71,4 @@
 {"@id":"`anonymous namespace'::IsoGetTrustSplitComponent","symbol_ids":["`anonymous namespace'::IsoGetTrustSplitComponent"]}
 {"@id":"`anonymous namespace'::IsoProcessManagerMessages","symbol_ids":["`anonymous namespace'::IsoProcessManagerMessages"]}
 {"@id":"sqlite3_compileoption_get","symbol_ids":["sqlite3_compileoption_get","sqlite3_errstr","ubrk_getAvailable","ucol_getAvailable","udat_getAvailable","uloc_getAvailable","unum_getAvailable"]}
+{"@id":"wil_InitializeFeatureStaging","symbol_ids":["wil_InitializeFeatureStaging"]}

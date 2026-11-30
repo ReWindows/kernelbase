@@ -9,6 +9,7 @@
 {"@id":"?TpmSetInstance@@YAEPEAVCTpmCoreClass@@@Z","symbol_ids":["?TpmSetInstance@@YAEPEAVCTpmCoreClass@@@Z"]}
 {"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z","symbol_ids":["?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"]}
 {"@id":"?WerpValidateHeapSignature@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z","symbol_ids":["?WerpValidateHeapSignature@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z","WerpValidateHeapSignature"]}
+{"@id":"?_load@TipRegistryAggregateResultsStorage@details@tip2@@AEAAXXZ","symbol_ids":["?_load@TipRegistryAggregateResultsStorage@details@tip2@@AEAAXXZ"]}
 {"@id":"AppXIUriToFileIUri","symbol_ids":["AppXIUriToFileIUri"]}
 {"@id":"AuthziInitializeAuditParams","symbol_ids":["AuthziInitializeAuditParams"]}
 {"@id":"BaseValidateFQDnsName","symbol_ids":["BaseValidateFQDnsName"]}

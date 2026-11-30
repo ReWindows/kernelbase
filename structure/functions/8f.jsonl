@@ -1,5 +1,4 @@
 {"@id":"<lambda_2e1e288e8fa2d2452fbb1b0217708408>::operator()","symbol_ids":["<lambda_2e1e288e8fa2d2452fbb1b0217708408>::operator()"]}
-{"@id":"??$_Sort_unchecked@PEAUAggregateReport@details@tip@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@details@tip@@0_JU?$less@X@0@@Z","symbol_ids":["??$_Sort_unchecked@PEAUAggregateReport@details@tip@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@details@tip@@0_JU?$less@X@0@@Z","std::_Sort_unchecked<tip::details::AggregateReport *,std::less<void> >"]}
 {"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z","symbol_ids":["?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"]}
 {"@id":"?FindSchemeW@@YAPEBGPEBGPEAKH@Z","symbol_ids":["?FindSchemeW@@YAPEBGPEBGPEAKH@Z","FindSchemeW"]}
 {"@id":"?FormatApplicationUserModelId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBD0PEAIPEAD@Z","symbol_ids":["?FormatApplicationUserModelId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBD0PEAIPEAD@Z"]}
@@ -8,6 +7,8 @@
 {"@id":"?NcaGetEvidenceCollectorResult@@YAKPEAXW4NCA_EVCOLLECTOR_@@KKPEAH@Z","symbol_ids":["?NcaGetEvidenceCollectorResult@@YAKPEAXW4NCA_EVCOLLECTOR_@@KKPEAH@Z"]}
 {"@id":"?NormalizedBoundaries@DiyFp@internal@rapidjson@@QEBAXPEAU123@0@Z","symbol_ids":["?NormalizedBoundaries@DiyFp@internal@rapidjson@@QEBAXPEAU123@0@Z"]}
 {"@id":"?ReadPolicy@@YAJW4tagUpdatePolicy@@PEAPEAUtagUpdatePolicyValue_V1@@@Z","symbol_ids":["?ReadPolicy@@YAJW4tagUpdatePolicy@@PEAPEAUtagUpdatePolicyValue_V1@@@Z"]}
+{"@id":"?ReportTestResult@TipTelemetryReporter@details@tip2@@SAX_NAEBUTipReportingInfo@@@Z","symbol_ids":["?ReportTestResult@TipTelemetryReporter@details@tip2@@SAX_NAEBUTipReportingInfo@@@Z"]}
+{"@id":"?recover_test_data@details@tip2@@YAJQEAXPEBXAEAUTestData@12@PEBUTestRecoveryInfo@@@Z","symbol_ids":["?recover_test_data@details@tip2@@YAJQEAXPEBXAEAUTestData@12@PEBUTestRecoveryInfo@@@Z"]}
 {"@id":"AddUpgradePackageToPreinstalledVolume","symbol_ids":["AddUpgradePackageToPreinstalledVolume"]}
 {"@id":"AssocIsDangerous","symbol_ids":["AssocIsDangerous"]}
 {"@id":"BrCreateBrokeredEvent2","symbol_ids":["BrCreateBrokeredEvent2"]}
