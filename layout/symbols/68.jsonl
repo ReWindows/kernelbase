@@ -54,7 +54,7 @@
 {"/rva":1786960,"/size":0,"/vaddr":6444237904,"@id":"??_C@_0CI@OFGOKPJN@D3DKMTSubmitWaitForSyncObjectsTo@"}
 {"/rva":2168368,"/size":0,"/vaddr":6444619312,"@id":"??_C@_0CJ@EBBABOEE@HamQueryTaskCompletionsForTermin@"}
 {"/rva":2123880,"/size":0,"/vaddr":6444574824,"@id":"??_C@_0CK@HHOHPJFE@SetCrossSlideParametersInteracti@"}
-{"/rva":2336400,"/size":0,"/vaddr":6444787344,"@id":"??_C@_0EK@KNDBLBPI@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
+{"/rva":2336432,"/size":0,"/vaddr":6444787376,"@id":"??_C@_0EK@KNDBLBPI@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
 {"/rva":2115800,"/size":0,"/vaddr":6444566744,"@id":"??_C@_0L@MHHLCNNL@AlphaBlend?$AA@"}
 {"/rva":2297256,"/size":0,"/vaddr":6444748200,"@id":"??_C@_0M@ELMMIIDL@RegSaveKeyW?$AA@"}
 {"/rva":2245072,"/size":0,"/vaddr":6444696016,"@id":"??_C@_0M@HLKFNJEA@WsReadBytes?$AA@"}
@@ -67,7 +67,7 @@
 {"/rva":2319504,"/size":0,"/vaddr":6444770448,"@id":"??_C@_15FOPBKDFA@?$AFt?$AFv?$AA?$AA@"}
 {"/rva":2318688,"/size":0,"/vaddr":6444769632,"@id":"??_C@_15HHIDIEJK@?$BF?$ID?$BE?$AD?$AA?$AA@"}
 {"/rva":2320424,"/size":0,"/vaddr":6444771368,"@id":"??_C@_15KFJACHGN@?$AGD?$AGJ?$AA?$AA@"}
-{"/rva":2306176,"/size":0,"/vaddr":6444757120,"@id":"??_C@_19IGLBGNCI@?$AAl?$AAp?$AAt?$AA7?$AA?$AA@"}
+{"/rva":2306144,"/size":0,"/vaddr":6444757088,"@id":"??_C@_19IGLBGNCI@?$AAl?$AAp?$AAt?$AA7?$AA?$AA@"}
 {"/rva":1739688,"/size":0,"/vaddr":6444190632,"@id":"??_C@_1BI@JHPABFP@?$AAD?$AAy?$AAn?$AAa?$AAm?$AAi?$AAc?$AA?5?$AAD?$AAS?$AAT?$AA?$AA@"}
 {"/rva":1742128,"/size":0,"/vaddr":6444193072,"@id":"??_C@_1BM@KAKBJGDH@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAS?$AAt?$AAa?$AAt?$AAu?$AAs?$AA?$AA@"}
 {"/rva":1737336,"/size":0,"/vaddr":6444188280,"@id":"??_C@_1DE@CACOHFEC@?$AAD?$AAe?$AAl?$AAe?$AAt?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAV?$AAa?$AAl?$AAu?$AAe?$AA?$AA@"}
@@ -158,7 +158,7 @@
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"api_ms_win_core_com_l1_1_0_CoSuspendClassObjects"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_kernel32_legacy_l1_1_3_SetDllDirectoryW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_shlwapi_legacy_l1_1_0_PathGetCharTypeW"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_EventAccessControl"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_EventAccessControl"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_CreateFileMappingA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTOpenSyncObjectFromNtHandle2"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_input_ie_interactioncontext_l1_1_0_RegisterOutputCallbackInteractionContext"}
@@ -209,7 +209,7 @@
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"ext_ms_win_profile_userenv_l1_1_1_CreateDirectoryJunctionsForUserProfileWorker"}
 {"/rva":568688,"/size":0,"/vaddr":6443019632,"@id":"ext_ms_win_ras_rasapi32_l1_1_2_RasEnumConnectionsW"}
 {"/rva":568960,"/size":0,"/vaddr":6443019904,"@id":"ext_ms_win_rtcore_ntuser_synch_ext_l1_1_0_MsgWaitForMultipleObjects"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardListCardsW"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardListCardsW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_0_SetupDiDestroyDeviceInfoList"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_2_SetupDiGetDriverInfoDetailW"}
 {"/rva":568304,"/size":0,"/vaddr":6443019248,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SHCreateLocalServer"}
@@ -230,4 +230,4 @@
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_os_end"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_release_memory"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"sqlite3_result_double"}
-{"/rva":2423120,"/size":0,"/vaddr":6444874064,"@id":"ext-ms-win-kernel32-quirks-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2423136,"/size":0,"/vaddr":6444874080,"@id":"ext-ms-win-kernel32-quirks-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -105,7 +105,7 @@
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"HTTP2WinHttpDirectReceive"}
 {"/rva":538544,"/size":0,"/vaddr":6442989488,"@id":"HamConnectForServicing"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"I_BrowserQueryEmulatedDomains"}
-{"/rva":2332792,"/size":0,"/vaddr":6444783736,"@id":"InstanceCloseFail"}
+{"/rva":2332808,"/size":0,"/vaddr":6444783752,"@id":"InstanceCloseFail"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"IpcGetTemplateIssuerList"}
 {"/rva":570924,"/size":0,"/vaddr":6443021868,"@id":"IsBasepAppXExtensionPresent"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"IsPackageInUsersUpgradeKey"}

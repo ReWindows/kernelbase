@@ -45,7 +45,7 @@
 {"/rva":2180832,"/size":0,"/vaddr":6444631776,"@id":"??_C@_0BN@FACHBDLF@SampNotifyReplicatedInChange?$AA@"}
 {"/rva":2234992,"/size":0,"/vaddr":6444685936,"@id":"??_C@_0BN@FOIGGEAB@VbsSetScenarioEnableToVBSKey?$AA@"}
 {"/rva":1778792,"/size":0,"/vaddr":6444229736,"@id":"??_C@_0BN@JPBHHFJC@RoOriginateLanguageException?$AA@"}
-{"/rva":1778240,"/size":0,"/vaddr":6444229184,"@id":"??_C@_0BN@PBKPLGKJ@WerRegisterAdditionalProcess?$AA@"}
+{"/rva":1778136,"/size":0,"/vaddr":6444229080,"@id":"??_C@_0BN@PBKPLGKJ@WerRegisterAdditionalProcess?$AA@"}
 {"/rva":2067976,"/size":0,"/vaddr":6444518920,"@id":"??_C@_0BN@PHCKALCM@FaxSendDocumentForBroadcastW?$AA@"}
 {"/rva":1867616,"/size":0,"/vaddr":6444318560,"@id":"??_C@_0BO@NGCINJII@MrtIsSupportedPlatformVersion?$AA@"}
 {"/rva":1835016,"/size":0,"/vaddr":6444285960,"@id":"??_C@_0BO@PAFOBFDK@DMCSP_DevDetail_GetResolution?$AA@"}
@@ -102,7 +102,7 @@
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"DevObjCreateDeviceInfoList"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"DriverPackageEnumDriversW"}
 {"/rva":1070128,"/size":0,"/vaddr":6443521072,"@id":"EdpAuditRead"}
-{"/rva":2450150,"/size":0,"/vaddr":6444901094,"@id":"EnterCriticalSection"}
+{"/rva":2450166,"/size":0,"/vaddr":6444901110,"@id":"EnterCriticalSection"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"FlushPrinter"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"FreeWorkerProcessCapabilities"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"FwAllocCheckSize"}

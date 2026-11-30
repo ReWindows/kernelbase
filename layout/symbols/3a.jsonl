@@ -26,7 +26,7 @@
 {"/rva":1797256,"/size":0,"/vaddr":6444248200,"@id":"??_C@_0BG@CEJDMDIG@I_QueryTagInformation?$AA@"}
 {"/rva":2036080,"/size":0,"/vaddr":6444487024,"@id":"??_C@_0BG@JCFPOPKB@DsrGetCxhScenarioInfo?$AA@"}
 {"/rva":2033552,"/size":0,"/vaddr":6444484496,"@id":"??_C@_0BG@JIAIPCOG@DriverStoreUnreflectW?$AA@"}
-{"/rva":1771000,"/size":0,"/vaddr":6444221944,"@id":"??_C@_0BG@PIMNCPBA@DosPathToSessionPathW?$AA@"}
+{"/rva":1770816,"/size":0,"/vaddr":6444221760,"@id":"??_C@_0BG@PIMNCPBA@DosPathToSessionPathW?$AA@"}
 {"/rva":2024072,"/size":0,"/vaddr":6444475016,"@id":"??_C@_0BH@GFMHGGLD@DirectDrawEnumerateExA?$AA@"}
 {"/rva":2273624,"/size":0,"/vaddr":6444724568,"@id":"??_C@_0BH@JLHALIPP@sqlite3_column_bytes16?$AA@"}
 {"/rva":2291160,"/size":0,"/vaddr":6444742104,"@id":"??_C@_0BH@KBLLDNEA@RemoveDeveloperLicense?$AA@"}

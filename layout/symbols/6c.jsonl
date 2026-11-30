@@ -101,7 +101,7 @@
 {"/procedure_size":132,"/rva":504860,"/size":132,"/vaddr":6442955804,"@id":"ARI::GetPackagePath_Read"}
 {"/procedure_size":6,"/rva":538560,"/size":6,"/vaddr":6442989504,"@id":"AccessibleChildren"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"AddMonitorW"}
-{"/rva":2519440,"/size":0,"/vaddr":6444970384,"@id":"AllocatedHandlerListLength"}
+{"/rva":2519464,"/size":0,"/vaddr":6444970408,"@id":"AllocatedHandlerListLength"}
 {"/procedure_size":635,"/rva":120920,"/size":635,"/vaddr":6442571864,"@id":"AppXMiniRepository::TryOpenPackageKey"}
 {"/rva":509744,"/size":44,"/vaddr":6442960688,"@id":"AppXReleaseAppXContext"}
 {"/procedure_size":6,"/rva":538560,"/size":6,"/vaddr":6442989504,"@id":"AssocQueryKeyW"}
@@ -242,7 +242,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_ntuser_window_l1_1_4_SetForegroundWindow"}
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"ext_ms_win_profile_userenv_l1_1_0_RsopSetPolicySettingStatusWorker"}
 {"/rva":568304,"/size":0,"/vaddr":6443019248,"@id":"ext_ms_win_resources_languageoverlay_l1_1_1_IsLegacyLanguagePackInstalledForLanguage"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardBeginTransaction"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardBeginTransaction"}
 {"/rva":568528,"/size":0,"/vaddr":6443019472,"@id":"ext_ms_win_session_winsta_l1_1_2_WinStationQueryEnforcementCore"}
 {"/rva":568528,"/size":0,"/vaddr":6443019472,"@id":"ext_ms_win_session_winsta_l1_1_3_WinStationQueryEnforcementCore"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_0_SetupDiGetClassDevsW"}
@@ -253,5 +253,5 @@
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"glGetFramebufferAttachmentParameteriv"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"glGetnUniformfvEXT"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"sqlite3_set_auxdata"}
-{"/rva":2519216,"/size":0,"/vaddr":6444970160,"@id":"staticIoStatusBlock"}
-{"/rva":1717952,"/size":0,"/vaddr":6444168896,"@id":"usBeepName"}
+{"/rva":2519264,"/size":0,"/vaddr":6444970208,"@id":"staticIoStatusBlock"}
+{"/rva":1718000,"/size":0,"/vaddr":6444168944,"@id":"usBeepName"}

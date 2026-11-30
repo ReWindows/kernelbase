@@ -63,7 +63,7 @@
 {"/rva":2104896,"/size":0,"/vaddr":6444555840,"@id":"??_C@_0P@MHDJFDAB@MFCreateSample?$AA@"}
 {"/rva":2315664,"/size":0,"/vaddr":6444766608,"@id":"??_C@_15CMBHNMLL@?$AA?5?$AA?$CI?$AA?$AA@"}
 {"/rva":2317360,"/size":0,"/vaddr":6444768304,"@id":"??_C@_1BI@GBIDBDIF@?$AAs?$AAT?$AAi?$AAm?$AAe?$AAF?$AAo?$AAr?$AAm?$AAa?$AAt?$AA?$AA@"}
-{"/rva":2340960,"/size":0,"/vaddr":6444791904,"@id":"??_C@_1FC@NKCIGBJM@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?2?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs@"}
+{"/rva":2340928,"/size":0,"/vaddr":6444791872,"@id":"??_C@_1FC@NKCIGBJM@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?2?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs@"}
 {"/rva":1928064,"/size":0,"/vaddr":6444379008,"@id":"??_C@_1NE@FNHCJOMP@?$AAR?$AAe?$AAt?$AAu?$AAr?$AAn?$AA?5?$AAp?$AAa?$AAt?$AAc?$AAh?$AAe?$AAd?$AA?5?$AAv?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?5?$AAf?$AAr?$AAo?$AAm?$AA?5?$AAG?$AAe?$AAt?$AAF@"}
 {"/rva":907248,"/size":40,"/vaddr":6443358192,"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"}
 {"/rva":111264,"/size":0,"/vaddr":6442562208,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
@@ -113,7 +113,7 @@
 {"/procedure_size":6,"/rva":538960,"/size":6,"/vaddr":6442989904,"@id":"WmsgSendMessage"}
 {"/procedure_size":6,"/rva":540256,"/size":6,"/vaddr":6442991200,"@id":"WsAsyncExecute"}
 {"/rva":2527892,"/size":0,"/vaddr":6444978836,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUnfogrnvwrzUkfyorhsvwUwolzwUlyquivUznwGEUnfogrnvwrzkxsOlyq@dloadmultimedia"}
-{"/rva":2415760,"/size":0,"/vaddr":6444866704,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_ntmarta_l1_1_0_dll"}
+{"/rva":2415776,"/size":0,"/vaddr":6444866720,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_ntmarta_l1_1_0_dll"}
 {"/rva":1719608,"/size":0,"/vaddr":6444170552,"@id":"__imp_RtlLocaleNameToLcid"}
 {"/rva":1722880,"/size":0,"/vaddr":6444173824,"@id":"__imp_RtlUpdateTimer"}
 {"/rva":1907840,"/size":0,"/vaddr":6444358784,"@id":"__sz_ext_ms_onecore_appmodel_staterepository_internal_l1_1_1_dll"}

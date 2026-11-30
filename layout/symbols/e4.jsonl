@@ -1,7 +1,7 @@
 {"/procedure_size":153,"/rva":19112,"/size":153,"/vaddr":6442470056,"@id":"<lambda_993682d61fafb4f0f1e0ee1b391e6d02>::operator()"}
 {"/rva":278448,"/size":32,"/vaddr":6442729392,"@id":"??1StringBuffer@Common@@QEAA@XZ"}
 {"/rva":897028,"/size":96,"/vaddr":6443347972,"@id":"??1ThreadFailureCallbackHolder@details@wil@@QEAA@XZ"}
-{"/rva":2330440,"/size":0,"/vaddr":6444781384,"@id":"??_C@_05DCMODLNJ@com9?4?$AA@"}
+{"/rva":2330472,"/size":0,"/vaddr":6444781416,"@id":"??_C@_05DCMODLNJ@com9?4?$AA@"}
 {"/rva":2037488,"/size":0,"/vaddr":6444488432,"@id":"??_C@_07IEKOKLL@HStrDup?$AA@"}
 {"/rva":2040648,"/size":0,"/vaddr":6444491592,"@id":"??_C@_08FHMBKDEL@DusmFree?$AA@"}
 {"/rva":2250440,"/size":0,"/vaddr":6444701384,"@id":"??_C@_08HJNINAG@EvtClose?$AA@"}
@@ -43,7 +43,7 @@
 {"/rva":2262256,"/size":0,"/vaddr":6444713200,"@id":"??_C@_0BH@HIFNCBIG@CreateUrlCacheEntryExW?$AA@"}
 {"/rva":2171416,"/size":0,"/vaddr":6444622360,"@id":"??_C@_0BH@KIODFPOE@RpcStringBindingParseW?$AA@"}
 {"/rva":1808760,"/size":0,"/vaddr":6444259704,"@id":"??_C@_0BI@DPABDLJM@SRCache_DuplicateString?$AA@"}
-{"/rva":1877728,"/size":0,"/vaddr":6444328672,"@id":"??_C@_0BI@DPFNBKEG@HWND_UserUnmarshal64Ext?$AA@"}
+{"/rva":1878000,"/size":0,"/vaddr":6444328944,"@id":"??_C@_0BI@DPFNBKEG@HWND_UserUnmarshal64Ext?$AA@"}
 {"/rva":1796552,"/size":0,"/vaddr":6444247496,"@id":"??_C@_0BI@FNMOFECK@LookupAccountNameLocalW?$AA@"}
 {"/rva":1838216,"/size":0,"/vaddr":6444289160,"@id":"??_C@_0BI@GIPMECDE@XInputGetAudioDeviceIds?$AA@"}
 {"/rva":1844648,"/size":0,"/vaddr":6444295592,"@id":"??_C@_0BI@JCIJBIFA@LpkGetTextExtentExPoint?$AA@"}
@@ -65,7 +65,7 @@
 {"/rva":1821248,"/size":0,"/vaddr":6444272192,"@id":"??_C@_0BN@NMPEHMLL@WinBioNgcAuthorizeEnrollment?$AA@"}
 {"/rva":1862568,"/size":0,"/vaddr":6444313512,"@id":"??_C@_0BO@BEAFBNND@BaseCheckAppcompatCacheWorker?$AA@"}
 {"/rva":2152312,"/size":0,"/vaddr":6444603256,"@id":"??_C@_0BO@EIGHMOAO@PolicyManager_GetPolicyString?$AA@"}
-{"/rva":2331248,"/size":0,"/vaddr":6444782192,"@id":"??_C@_0BO@NHFHPFHP@GetPersistedRegistryLocationW?$AA@"}
+{"/rva":2331264,"/size":0,"/vaddr":6444782208,"@id":"??_C@_0BO@NHFHPFHP@GetPersistedRegistryLocationW?$AA@"}
 {"/rva":2257496,"/size":0,"/vaddr":6444708440,"@id":"??_C@_0BP@KEBAHJCL@InternetShowSecurityInfoByURLA?$AA@"}
 {"/rva":2128456,"/size":0,"/vaddr":6444579400,"@id":"??_C@_0CA@EHJBNFKF@DsGetServersAndSitesForNetLogon?$AA@"}
 {"/rva":1953632,"/size":0,"/vaddr":6444404576,"@id":"??_C@_0CB@HGCPCAPO@ext?9ms?9win?9msimg?9draw?9l1?91?90?4dll@"}
@@ -186,7 +186,7 @@
 {"/rva":568336,"/size":0,"/vaddr":6443019280,"@id":"api_ms_win_core_marshal_l1_1_0_HRGN_UserFree64"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_privateprofile_l1_1_1_GetProfileIntA"}
 {"/rva":568336,"/size":0,"/vaddr":6443019280,"@id":"api_ms_win_core_psm_plm_l1_1_3_PsmRegisterManagerType"}
-{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredProtectW"}
+{"/rva":568752,"/size":0,"/vaddr":6443019696,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredProtectW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_GetComputerNameA"}
 {"/rva":568864,"/size":0,"/vaddr":6443019808,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoRegisterMessageFilter"}
 {"/rva":568304,"/size":0,"/vaddr":6443019248,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_IStream_Read"}
@@ -199,7 +199,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_security_lsalookup_l1_1_2_LsaLookupFreeMemory"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_service_private_l1_1_5_I_ScRpcBindA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_service_winsvc_l1_2_0_OpenServiceA"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_shcore_registry_l1_1_1_SHEnumValueW"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_shcore_registry_l1_1_1_SHEnumValueW"}
 {"/rva":569120,"/size":0,"/vaddr":6443020064,"@id":"api_ms_win_stateseparation_helpers_l1_1_0_GetPersistedRegistryLocationW"}
 {"/rva":1228080,"/size":0,"/vaddr":6443679024,"@id":"c_OmapEntries_ext_ms_win_com_ole32_l1_1_4"}
 {"/rva":1114640,"/size":0,"/vaddr":6443565584,"@id":"c_PmapEntries_api_ms_win_core_job_l2_1_1"}

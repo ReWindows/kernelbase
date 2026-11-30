@@ -84,7 +84,7 @@
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"AccountsMgmtCreateAccount"}
 {"/rva":1909408,"/size":0,"/vaddr":6444360352,"@id":"AppModelDynamicPropertiesReadFailed"}
 {"/rva":1909472,"/size":0,"/vaddr":6444360416,"@id":"AppModelRuntimeAppIntegrityFailedToQueryDirectoryTrustState"}
-{"/rva":2519264,"/size":0,"/vaddr":6444970208,"@id":"BaseUnicodeCommandLine"}
+{"/rva":2519296,"/size":0,"/vaddr":6444970240,"@id":"BaseUnicodeCommandLine"}
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"BatMeterOnDeviceChange"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"BrUnregisterBrokeredEvent"}
 {"/procedure_size":6,"/rva":538576,"/size":6,"/vaddr":6442989520,"@id":"CM_Get_Sibling#1"}
@@ -100,7 +100,7 @@
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"GetOldestEventLogRecord"}
 {"/rva":538224,"/size":0,"/vaddr":6442989168,"@id":"GetOverlappedResult_Vista"}
 {"/rva":39952,"/size":372,"/vaddr":6442490896,"@id":"GetPackageVolumeSisPath"}
-{"/rva":2461481,"/size":0,"/vaddr":6444912425,"@id":"GetTraceEnableLevel#1"}
+{"/rva":2461497,"/size":0,"/vaddr":6444912441,"@id":"GetTraceEnableLevel#1"}
 {"/rva":118216,"/size":160,"/vaddr":6442569160,"@id":"GetUnicodeFileInfo"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"GetWindowDisplayAffinity"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"GetWindowLongW"}

@@ -37,7 +37,7 @@
 {"/rva":2181600,"/size":0,"/vaddr":6444632544,"@id":"??_C@_0BI@PAPNIIMK@SampGetServerObjectName?$AA@"}
 {"/rva":2011152,"/size":0,"/vaddr":6444462096,"@id":"??_C@_0BI@PCKAMICA@WcSetRegistryFlushState?$AA@"}
 {"/rva":2227944,"/size":0,"/vaddr":6444678888,"@id":"??_C@_0BJ@HFOHINJB@ChangeDisplaySettingsExW?$AA@"}
-{"/rva":1770728,"/size":0,"/vaddr":6444221672,"@id":"??_C@_0BJ@JELBEOKD@RegisterWaitForInputIdle?$AA@"}
+{"/rva":1770896,"/size":0,"/vaddr":6444221840,"@id":"??_C@_0BJ@JELBEOKD@RegisterWaitForInputIdle?$AA@"}
 {"/rva":2185752,"/size":0,"/vaddr":6444636696,"@id":"??_C@_0BJ@PLJLBJAM@SamIIsAttributeProtected?$AA@"}
 {"/rva":2275472,"/size":0,"/vaddr":6444726416,"@id":"??_C@_0BK@EGMKDLJE@WinStationWaitSystemEvent?$AA@"}
 {"/rva":2033520,"/size":0,"/vaddr":6444484464,"@id":"??_C@_0BK@EIDGKKNF@DriverStoreUpdateDevicesW?$AA@"}
@@ -191,7 +191,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_storage_exports_internal_l1_1_0_IsNameListedUnderKey"}
 {"/rva":1491184,"/size":0,"/vaddr":6443942128,"@id":"c_PmapEntries_d3d10_1"}
 {"/rva":1317968,"/size":0,"/vaddr":6443768912,"@id":"c_PmapEntries_ext_ms_win_mm_pehelper_l1_1_0"}
-{"/rva":1364256,"/size":0,"/vaddr":6443815200,"@id":"c_PmapEntries_ext_ms_win_printer_winspool_l1_1_2"}
+{"/rva":1364240,"/size":0,"/vaddr":6443815184,"@id":"c_PmapEntries_ext_ms_win_printer_winspool_l1_1_2"}
 {"/rva":1408320,"/size":0,"/vaddr":6443859264,"@id":"c_PmapEntries_ext_ms_win_wer_reporting_l1_1_2"}
 {"/rva":1134288,"/size":0,"/vaddr":6443585232,"@id":"c_Pmap_api_ms_win_core_textinput_client_l1_1_0"}
 {"/rva":1152176,"/size":0,"/vaddr":6443603120,"@id":"c_Pmap_api_ms_win_dx_d3dkmt_l1_1_2"}

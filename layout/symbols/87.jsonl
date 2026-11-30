@@ -1,5 +1,5 @@
 {"/procedure_size":150,"/rva":200736,"/size":150,"/vaddr":6442651680,"@id":"<lambda_f0cf216a6379c3ff80cb6abd5d583363>::operator()"}
-{"/rva":2330488,"/size":0,"/vaddr":6444781432,"@id":"??_C@_05HGFNGHH@lpt6?4?$AA@"}
+{"/rva":2330520,"/size":0,"/vaddr":6444781464,"@id":"??_C@_05HGFNGHH@lpt6?4?$AA@"}
 {"/rva":2330168,"/size":0,"/vaddr":6444781112,"@id":"??_C@_06GDAKIMJI@x86a64?$AA@"}
 {"/rva":2148864,"/size":0,"/vaddr":6444599808,"@id":"??_C@_0BA@DCPMNJCH@StmDeinitialize?$AA@"}
 {"/rva":2304600,"/size":0,"/vaddr":6444755544,"@id":"??_C@_0BA@LEDPOPB@SetSuspendState?$AA@"}
@@ -95,7 +95,7 @@
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"ClipGetAssociatedResults"}
 {"/procedure_size":17,"/rva":486272,"/size":17,"/vaddr":6442937216,"@id":"CloseDirectIoNic"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"CoInternetExtensionAllowed"}
-{"/rva":2519552,"/size":0,"/vaddr":6444970496,"@id":"ConsoleStateLock"}
+{"/rva":2519488,"/size":0,"/vaddr":6444970432,"@id":"ConsoleStateLock"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"CreateStreamOnHGlobal"}
 {"/procedure_size":6,"/rva":538336,"/size":6,"/vaddr":6442989280,"@id":"DevCreateObjectQueryFromIdsEx"}
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"DisableLocalUnistore"}
@@ -158,7 +158,7 @@
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"VariantTimeToDosDateTime"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WFDForceDisconnectInt"}
 {"/rva":1082320,"/size":0,"/vaddr":6443533264,"@id":"WTSFreeMemoryExA"}
-{"/rva":2482765,"/size":0,"/vaddr":6444933709,"@id":"WaitForThreadpoolIoCallbacks"}
+{"/rva":2482781,"/size":0,"/vaddr":6444933725,"@id":"WaitForThreadpoolIoCallbacks"}
 {"/rva":538336,"/size":0,"/vaddr":6442989280,"@id":"WerpWalkGatherBlocks"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"WinStationOpenServerA"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WlanDisconnect"}

@@ -137,7 +137,7 @@
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"SamIFree_SAMPR_ENUMERATION_BUFFER"}
 {"/procedure_size":11,"/rva":540752,"/size":11,"/vaddr":6442991696,"@id":"SampLogPrint"}
 {"/rva":413408,"/size":224,"/vaddr":6442864352,"@id":"SetEnvironmentStringsW"}
-{"/rva":2477233,"/size":0,"/vaddr":6444928177,"@id":"SetEventWhenCallbackReturns"}
+{"/rva":2477249,"/size":0,"/vaddr":6444928193,"@id":"SetEventWhenCallbackReturns"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"SpFileQueueGetFlags"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"StackWalk64"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"TraceRegisterExW"}
@@ -169,7 +169,7 @@
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"api_ms_win_core_windowserrorreporting_l1_1_1_WerUnregisterExcludedMemoryBlock"}
 {"/rva":568592,"/size":0,"/vaddr":6443019536,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsIsStringEmpty"}
 {"/rva":568896,"/size":0,"/vaddr":6443019840,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHEnumValueA"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHEnumValueA"}
 {"/rva":568304,"/size":0,"/vaddr":6443019248,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHGetThreadRef"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTLock2"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTNetDispStartMiracastDisplayDeviceEx"}
@@ -233,7 +233,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_ntuser_sysparams_ext_l1_1_1_ChangeDisplaySettingsA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_ntuser_windowclass_l1_1_1_SetWindowLongPtrA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_ntuser_windowstation_l1_1_2_CloseDesktop"}
-{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_GetConfigForceNotDomainJoined"}
+{"/rva":568752,"/size":0,"/vaddr":6443019696,"@id":"ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_GetConfigForceNotDomainJoined"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardPciT1"}
 {"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"ext_ms_win_sensors_core_private_l1_1_1_SensorGetThresholds"}
 {"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"ext_ms_win_sensors_core_private_l1_1_2_SensorGetDataCollection"}

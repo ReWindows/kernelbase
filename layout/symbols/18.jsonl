@@ -71,7 +71,7 @@
 {"/rva":1815896,"/size":0,"/vaddr":6444266840,"@id":"??_C@_0CM@PHEENDJB@AppxDoesSharedLocalFolderExistFo@"}
 {"/rva":1819112,"/size":0,"/vaddr":6444270056,"@id":"??_C@_0DC@LIOICOCF@AudioPolicyManagerExtension_OnDe@"}
 {"/rva":2152704,"/size":0,"/vaddr":6444603648,"@id":"??_C@_0DG@BBODLGFE@PolicyManager_GetExperiencePolic@"}
-{"/rva":2331736,"/size":0,"/vaddr":6444782680,"@id":"??_C@_0L@GHMJDBJK@SidType?5?$CFu?$AA@"}
+{"/rva":2331760,"/size":0,"/vaddr":6444782704,"@id":"??_C@_0L@GHMJDBJK@SidType?5?$CFu?$AA@"}
 {"/rva":2198112,"/size":0,"/vaddr":6444649056,"@id":"??_C@_0N@KPIMOJCC@StrRetToBufW?$AA@"}
 {"/rva":1876640,"/size":0,"/vaddr":6444327584,"@id":"??_C@_0N@NIIMGMEO@ScrollWindow?$AA@"}
 {"/rva":2071408,"/size":0,"/vaddr":6444522352,"@id":"??_C@_0N@OAMAKFBK@GetTextFaceW?$AA@"}
@@ -79,7 +79,7 @@
 {"/rva":2037512,"/size":0,"/vaddr":6444488456,"@id":"??_C@_0P@BFHBIFEO@GetScaleFactor?$AA@"}
 {"/rva":2235544,"/size":0,"/vaddr":6444686488,"@id":"??_C@_0P@BMNOKKJF@VerQueryValueW?$AA@"}
 {"/rva":2284592,"/size":0,"/vaddr":6444735536,"@id":"??_C@_0P@DBILPNNG@WlanDisconnect?$AA@"}
-{"/rva":1770936,"/size":0,"/vaddr":6444221880,"@id":"??_C@_0P@JHJNKHBN@CheckElevation?$AA@"}
+{"/rva":1770752,"/size":0,"/vaddr":6444221696,"@id":"??_C@_0P@JHJNKHBN@CheckElevation?$AA@"}
 {"/rva":1852976,"/size":0,"/vaddr":6444303920,"@id":"??_C@_0P@NKBEJPNK@NtGdiSelectPen?$AA@"}
 {"/rva":2318448,"/size":0,"/vaddr":6444769392,"@id":"??_C@_15JFNEDKNI@?$AP?$KB?$AP?$LH?$AA?$AA@"}
 {"/rva":2319848,"/size":0,"/vaddr":6444770792,"@id":"??_C@_15PPJPOHNK@?$AG?$CG?$AG?G?$AA?$AA@"}

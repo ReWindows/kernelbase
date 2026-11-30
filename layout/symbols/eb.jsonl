@@ -48,7 +48,7 @@
 {"/rva":2283352,"/size":0,"/vaddr":6444734296,"@id":"??_C@_0CA@IHOCGHGG@WlanInternalNonDisruptiveScanEx?$AA@"}
 {"/rva":2187008,"/size":0,"/vaddr":6444637952,"@id":"??_C@_0CE@KHAKGLJE@ServiceTriggerRetrieveSocketCont@"}
 {"/rva":2067912,"/size":0,"/vaddr":6444518856,"@id":"??_C@_0CE@NOKCIOOP@FaxSetActivityLoggingConfigurati@"}
-{"/rva":2335192,"/size":0,"/vaddr":6444786136,"@id":"??_C@_0CF@FOGAACPA@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5H@"}
+{"/rva":2335224,"/size":0,"/vaddr":6444786168,"@id":"??_C@_0CF@FOGAACPA@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5H@"}
 {"/rva":1786480,"/size":0,"/vaddr":6444237424,"@id":"??_C@_0CF@KPFOOKMB@D3DKMTCheckMultiPlaneOverlaySupp@"}
 {"/rva":2031248,"/size":0,"/vaddr":6444482192,"@id":"??_C@_0CG@BHNOJGFK@DnsRecordListUnmapV4MappedAAAAIn@"}
 {"/rva":1864904,"/size":0,"/vaddr":6444315848,"@id":"??_C@_0CG@CGIJOAHL@BasepAppContainerEnvironmentExte@"}
@@ -74,7 +74,7 @@
 {"/rva":2156784,"/size":0,"/vaddr":6444607728,"@id":"??_C@_0P@IEDCLJPI@VariantToInt32?$AA@"}
 {"/rva":1825664,"/size":0,"/vaddr":6444276608,"@id":"??_C@_0P@KAMGJBMF@AddClusterNode?$AA@"}
 {"/rva":2318252,"/size":0,"/vaddr":6444769196,"@id":"??_C@_15JPHPPDJO@?$AFe?$AF?$IC?$AA?$AA@"}
-{"/rva":2337936,"/size":0,"/vaddr":6444788880,"@id":"??_C@_1BO@MDMBDJMH@?$AA?$CF?$AAs?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
+{"/rva":2337968,"/size":0,"/vaddr":6444788912,"@id":"??_C@_1BO@MDMBDJMH@?$AA?$CF?$AAs?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
 {"/rva":125068,"/size":0,"/vaddr":6442576012,"@id":"?AppendPath@Common@@YAJPEBG0PEAPEAG@Z"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPCreateUserServiceNotificationClientForUser@@YAJ_KPEAPEAPEAX@Z"}
 {"/rva":538512,"/size":0,"/vaddr":6442989456,"@id":"?PAL_IsMachineDomainJoined@Nfp@@YA_NXZ"}
@@ -115,7 +115,7 @@
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"PeerGroupSearchRecords"}
 {"/procedure_size":6,"/rva":538560,"/size":6,"/vaddr":6442989504,"@id":"PrivateGetMimeClassID"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"RegisterPausedHostCallback"}
-{"/rva":2474621,"/size":0,"/vaddr":6444925565,"@id":"ReleaseMutexWhenCallbackReturns"}
+{"/rva":2474637,"/size":0,"/vaddr":6444925581,"@id":"ReleaseMutexWhenCallbackReturns"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"ResourceManagerQueueIsResourceReference"}
 {"/rva":1070128,"/size":0,"/vaddr":6443521072,"@id":"SHGetRestriction"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"SLSetCurrentProductKey"}
@@ -150,8 +150,8 @@
 {"/rva":568528,"/size":0,"/vaddr":6443019472,"@id":"api_ms_win_core_psm_plm_l1_1_0_PsmIsProcessInApplication"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_shlwapi_legacy_l1_1_0_IsCharXDigitW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_shlwapi_legacy_l1_1_0_PathQuoteSpacesW"}
-{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CreateServiceA"}
-{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_advapi32_l4_1_0_LookupAccountSidW"}
+{"/rva":568752,"/size":0,"/vaddr":6443019696,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CreateServiceA"}
+{"/rva":568752,"/size":0,"/vaddr":6443019696,"@id":"api_ms_win_downlevel_advapi32_l4_1_0_LookupAccountSidW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTWaitForSynchronizationObjectFromCpu"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTOutputDuplPresent"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"api_ms_win_gaming_tcui_l1_1_1_ShowGameInviteUI"}
@@ -214,7 +214,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHChangeNotifyRegister"}
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_AssocCreate"}
 {"/rva":568816,"/size":16,"/vaddr":6443019760,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_FreeMemoryExt"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_InvokeServerAuthentication"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_InvokeServerAuthentication"}
 {"/rva":568592,"/size":32,"/vaddr":6443019536,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaAllowTestMethods"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"ldap_get_valuesW"}
 {"/procedure_size":6,"/rva":541296,"/size":6,"/vaddr":6442992240,"@id":"lineDevSpecific"}

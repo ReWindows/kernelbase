@@ -1,5 +1,5 @@
 {"/rva":575632,"/size":36,"/vaddr":6443026576,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/rva":2330336,"/size":0,"/vaddr":6444781280,"@id":"??_C@_04FDFMHPAE@lpt9?$AA@"}
+{"/rva":2330360,"/size":0,"/vaddr":6444781304,"@id":"??_C@_04FDFMHPAE@lpt9?$AA@"}
 {"/rva":2198392,"/size":0,"/vaddr":6444649336,"@id":"??_C@_07CFHCDFKB@StrCatW?$AA@"}
 {"/rva":1969136,"/size":0,"/vaddr":6444420080,"@id":"??_C@_07KDLNFMHE@atl?4dll?$AA@"}
 {"/rva":2223928,"/size":0,"/vaddr":6444674872,"@id":"??_C@_08NPKGCNEH@IsIconic?$AA@"}
@@ -72,8 +72,8 @@
 {"/rva":2322000,"/size":0,"/vaddr":6444772944,"@id":"??_C@_15LBGDPCCM@?$AG?$EA?$AGN?$AA?$AA@"}
 {"/rva":2320288,"/size":0,"/vaddr":6444771232,"@id":"??_C@_15NFDIALMK@?$AGB?$AG?9?$AA?$AA@"}
 {"/rva":2320240,"/size":0,"/vaddr":6444771184,"@id":"??_C@_15OLBABOAB@?$AGA?$AG?0?$AA?$AA@"}
-{"/rva":2332808,"/size":0,"/vaddr":6444783752,"@id":"??_C@_19CIJIHAKK@?$AAN?$AAU?$AAL?$AAL?$AA?$AA@"}
-{"/rva":2331672,"/size":0,"/vaddr":6444782616,"@id":"??_C@_1BK@KCBGIOPI@?$AAO?$AAS?$AAM?$AAi?$AAn?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":2332824,"/size":0,"/vaddr":6444783768,"@id":"??_C@_19CIJIHAKK@?$AAN?$AAU?$AAL?$AAL?$AA?$AA@"}
+{"/rva":2331688,"/size":0,"/vaddr":6444782632,"@id":"??_C@_1BK@KCBGIOPI@?$AAO?$AAS?$AAM?$AAi?$AAn?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":2325528,"/size":0,"/vaddr":6444776472,"@id":"??_C@_1DO@HEHNDKAE@?$AAP?$AAu?$AAb?$AAl?$AAi?$AAs?$AAh?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAN?$AAo?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPCreateActivityAsset@@YAJPEAPEAPEAX@Z"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?DecodeWspHeaders@@YAJPEAEKPEAPEAEPEAKPEAPEAG@Z"}
@@ -101,7 +101,7 @@
 {"/procedure_size":14,"/rva":539504,"/size":14,"/vaddr":6442990448,"@id":"DsEnumerateDomainTrustsW"}
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"DsFreeSchemaGuidMapW"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"DsGetDefaultObjCategory"}
-{"/rva":2449973,"/size":0,"/vaddr":6444900917,"@id":"EncodePointer"}
+{"/rva":2449989,"/size":0,"/vaddr":6444900933,"@id":"EncodePointer"}
 {"/rva":50688,"/size":252,"/vaddr":6442501632,"@id":"EnumerateStateContainerItems"}
 {"/rva":75872,"/size":112,"/vaddr":6442526816,"@id":"FileTimeToLocalFileTime"}
 {"/rva":1070128,"/size":0,"/vaddr":6443521072,"@id":"FindFirstUrlCacheEntryExA"}

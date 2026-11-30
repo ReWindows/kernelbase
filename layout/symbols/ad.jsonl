@@ -20,7 +20,7 @@
 {"/rva":2149720,"/size":0,"/vaddr":6444600664,"@id":"??_C@_0BF@JBKALJGF@PhoneSetReminderInfo?$AA@"}
 {"/rva":1993776,"/size":0,"/vaddr":6444444720,"@id":"??_C@_0BF@KJFFLIGP@GetEndorsementKeyPub?$AA@"}
 {"/rva":2159168,"/size":0,"/vaddr":6444610112,"@id":"??_C@_0BF@MDALECDL@PropVariantCompareEx?$AA@"}
-{"/rva":1898472,"/size":0,"/vaddr":6444349416,"@id":"??_C@_0BF@OANGMHMK@SHCloneSpecialIDList?$AA@"}
+{"/rva":1898416,"/size":0,"/vaddr":6444349360,"@id":"??_C@_0BF@OANGMHMK@SHCloneSpecialIDList?$AA@"}
 {"/rva":2166000,"/size":0,"/vaddr":6444616944,"@id":"??_C@_0BG@CPANPDDC@RasIsTrustedCustomDll?$AA@"}
 {"/rva":2289496,"/size":0,"/vaddr":6444740440,"@id":"??_C@_0BG@DHJAMM@WSCInstallNameSpace32?$AA@"}
 {"/rva":2262880,"/size":0,"/vaddr":6444713824,"@id":"??_C@_0BG@GJIENEDI@AppCacheCheckManifest?$AA@"}
@@ -67,9 +67,9 @@
 {"/rva":2318180,"/size":0,"/vaddr":6444769124,"@id":"??_C@_15NJNKFDOI@?$AAd?$AAz?$AA?$AA@"}
 {"/rva":2295032,"/size":0,"/vaddr":6444745976,"@id":"??_C@_19EAPMCMHM@?$AA?4?$AAx?$AAp?$AAs?$AA?$AA@"}
 {"/rva":1751952,"/size":0,"/vaddr":6444202896,"@id":"??_C@_1EG@LBPAJCEE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa?$AAp?$AAi?$AA3?$AA2?$AA?9?$AAn?$AAt?$AAm?$AAa?$AAr?$AAt?$AAa?$AA?9?$AAl?$AA1?$AA?9?$AA1@"}
-{"/rva":2335808,"/size":0,"/vaddr":6444786752,"@id":"??_C@_1MA@BPONDEOM@?$AA?5?$AAA?$AAB?$AAC?$AAD?$AAE?$AAF?$AAG?$AAH?$AAI?$AAJ?$AAK?$AAL?$AAM?$AAN?$AAO?$AAP?$AAQ?$AAR?$AAS?$AAT?$AAU?$AAV?$AAW?$AAX?$AAY?$AAZ?$AAa?$AAb?$AAc?$AAd?$AAe@"}
+{"/rva":2335840,"/size":0,"/vaddr":6444786784,"@id":"??_C@_1MA@BPONDEOM@?$AA?5?$AAA?$AAB?$AAC?$AAD?$AAE?$AAF?$AAG?$AAH?$AAI?$AAJ?$AAK?$AAL?$AAM?$AAN?$AAO?$AAP?$AAQ?$AAR?$AAS?$AAT?$AAU?$AAV?$AAW?$AAX?$AAY?$AAZ?$AAa?$AAb?$AAc?$AAd?$AAe@"}
 {"/rva":1928848,"/size":0,"/vaddr":6444379792,"@id":"??_C@_1MG@FHAKDDDD@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAs?$AA?5?$AAr?$AAa?$AAi?$AAs?$AAi?$AAn?$AAg?$AA?5?$AAa?$AA?5?$AAu?$AAs?$AAe?$AAr?$AAm?$AAo?$AAd?$AAe?$AA?5?$AAe?$AAx?$AAc?$AAe@"}
-{"/rva":2342416,"/size":0,"/vaddr":6444793360,"@id":"??_C@_1O@HEJDOEN@?$AA?2?$AAC?$AAL?$AAS?$AAI?$AAD?$AA?$AA@"}
+{"/rva":2342552,"/size":0,"/vaddr":6444793496,"@id":"??_C@_1O@HEJDOEN@?$AA?2?$AAC?$AAL?$AAS?$AAI?$AAD?$AA?$AA@"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPCreateActivityInternal@@YAJPEAU_GUID@@PEAPEAPEAX@Z"}
 {"/rva":39712,"/size":0,"/vaddr":6442490656,"@id":"?GetSystemStorageId@TrustLabelAceHelpers@@CAJPEAK@Z"}
 {"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"?NcaStatusEventSubscribe@@YAKPEAXP6AX0PEBUNCA_STATUS_EVENT_@@@Z0PEAPEAX@Z"}
@@ -164,7 +164,7 @@
 {"/rva":568448,"/size":0,"/vaddr":6443019392,"@id":"api_ms_win_core_psm_plm_l1_1_3_PsmQueryMaxMemoryUsage2"}
 {"/rva":568448,"/size":0,"/vaddr":6443019392,"@id":"api_ms_win_core_psm_plm_l1_1_3_PsmQueryMemoryUsage"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_shlwapi_legacy_l1_1_0_PathIsRelativeW"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_ProcessTrace"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_ProcessTrace"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTDestroyOverlay"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"api_ms_win_gaming_tcui_l1_1_1_ShowTitleAchievementsUI"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_mm_misc_l1_1_0_mmioFlush"}
@@ -231,7 +231,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_2_SetupDiGetDeviceInterfacePropertyW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_shell_comctl32_da_l1_1_0_DPA_InsertPtr"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_shell_settingsync_l1_1_0_SettingSync_IsSyncAllowedOnCurrentNetwork"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"ext_ms_win_shell_shell32_l1_2_2_PathComparePaths"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"ext_ms_win_shell_shell32_l1_2_2_PathComparePaths"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_PathIsDirectoryEmptyA"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"ext_ms_win_wer_reporting_l1_1_3_WerReportSubmit"}
 {"/rva":568688,"/size":0,"/vaddr":6443019632,"@id":"ext_ms_win_wlan_scard_l1_1_0_SCardConnectW"}

@@ -189,7 +189,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_shlwapi_obsolete_l1_1_0_StrRStrIA"}
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"api_ms_win_core_winrt_error_l1_1_1_RoInspectCapturedStackBackTrace"}
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsInspectString"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_EnableTraceEx2"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_EnableTraceEx2"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTUnlock"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTGetSetSwapChainMetadata"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTMapGpuVirtualAddress"}
@@ -273,4 +273,4 @@
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"glVertexAttrib3f"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_expired"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"sqlite3_randomness"}
-{"/rva":2424208,"/size":0,"/vaddr":6444875152,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2424224,"/size":0,"/vaddr":6444875168,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLB"}

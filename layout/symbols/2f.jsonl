@@ -118,7 +118,7 @@
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"I_CryptNetSetUrlCacheFlushInfo"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"ImmGetCandidateWindow"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"ImmSetConversionStatus"}
-{"/rva":2463005,"/size":0,"/vaddr":6444913949,"@id":"InitializeCriticalSection"}
+{"/rva":2463021,"/size":0,"/vaddr":6444913965,"@id":"InitializeCriticalSection"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"InitiateSystemShutdownA"}
 {"/rva":562608,"/size":0,"/vaddr":6443013552,"@id":"IsBaseRegUnLoadKeyPresent"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"LsaOfflineSetSystemAccessAccount"}
@@ -192,7 +192,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_7_ProcessInkFeedbackCommand"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_security_base_l1_2_0_ObjectOpenAuditAlarmW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_security_base_l1_2_0_SetTokenInformation"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_security_credentials_l2_1_1_CredpConvertCredential"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_security_credentials_l2_1_1_CredpConvertCredential"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_PathFindOnPathW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_storage_exports_internal_l1_1_0_Global_WindowsStorage_tlsChangeClientProxy"}
 {"/rva":1190496,"/size":0,"/vaddr":6443641440,"@id":"c_Omap_api_ms_win_shcore_scaling_l1_1_2"}

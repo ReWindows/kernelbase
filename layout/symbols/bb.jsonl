@@ -95,7 +95,7 @@
 {"/rva":1751776,"/size":0,"/vaddr":6444202720,"@id":"??_C@_1EG@FAJDMOAA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAh?$AAe?$AAl?$AAl?$AA3?$AA2?$AA?9?$AAs?$AAh?$AAe?$AAl?$AAl?$AAc?$AAo?$AAm?$AA?9?$AAl?$AA1?$AA?9?$AA1@"}
 {"/rva":960068,"/size":10708,"/vaddr":6443411012,"@id":"?CheckIfRepairNeeded@ZuneMusicRepairer@@CAJPEBGPEA_N@Z"}
 {"/rva":1071808,"/size":32,"/vaddr":6443522752,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
-{"/rva":2443529,"/size":0,"/vaddr":6444894473,"@id":"AcquireSRWLockShared"}
+{"/rva":2443545,"/size":0,"/vaddr":6444894489,"@id":"AcquireSRWLockShared"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"AddPrintProvidorW"}
 {"/rva":2315168,"/size":0,"/vaddr":6444766112,"@id":"AppModelRuntimePackageFamilyRegistryCorruptCannotRepair"}
 {"/procedure_size":28,"/rva":1069856,"/size":28,"/vaddr":6443520800,"@id":"AuditSetPerUserPolicy"}
@@ -188,8 +188,8 @@
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"api_ms_win_core_windowserrorreporting_l1_1_0_WerUnregisterRuntimeExceptionModule"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_GetAtomNameW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_GlobalFindAtomA"}
-{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHAnsiToUnicode"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHRegGetValueW"}
+{"/rva":568752,"/size":0,"/vaddr":6443019696,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHAnsiToUnicode"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHRegGetValueW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTInvalidateCache"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTSetProcessSchedulingPriorityClass"}
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"api_ms_win_ro_typeresolution_l1_1_1_RoIsApiContractMajorVersionPresent"}
@@ -253,7 +253,7 @@
 {"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"ext_ms_win_sensors_core_private_l1_1_4_SensorGetDataDeliveryMode"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_shell_shell32_l1_2_2_ExtractIconExW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_shell_shlwapi_l1_1_1_ShellMessageBoxA"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_GetContextData"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_GetContextData"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_uiacore_l1_1_3_UiaLookupId"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_column_value"}
-{"/rva":2415312,"/size":0,"/vaddr":6444866256,"@id":"wil_details_featureDescriptors_z"}
+{"/rva":2415328,"/size":0,"/vaddr":6444866272,"@id":"wil_details_featureDescriptors_z"}

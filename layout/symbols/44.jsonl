@@ -77,7 +77,7 @@
 {"/rva":1795032,"/size":0,"/vaddr":6444245976,"@id":"??_C@_0P@IGIIDBBF@EqualPrefixSid?$AA@"}
 {"/rva":2133008,"/size":0,"/vaddr":6444583952,"@id":"??_C@_0P@KKAOJFIF@CanShareFolder?$AA@"}
 {"/rva":2318268,"/size":0,"/vaddr":6444769212,"@id":"??_C@_15JJLJGIEI@?$AF?U?$AF?Y?$AA?$AA@"}
-{"/rva":2331936,"/size":0,"/vaddr":6444782880,"@id":"??_C@_1BK@MNFLIBKK@?$AAg?$AAn?$AAs?$AAd?$AAk?$AA_?$AAf?$AAp?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":2331952,"/size":0,"/vaddr":6444782896,"@id":"??_C@_1BK@MNFLIBKK@?$AAg?$AAn?$AAs?$AAd?$AAk?$AA_?$AAf?$AAp?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":2307280,"/size":0,"/vaddr":6444758224,"@id":"??_C@_1IK@HBJLIGFJ@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAU?$AAR?$AAR?$AAE?$AAN?$AAT@"}
 {"/rva":2313920,"/size":0,"/vaddr":6444764864,"@id":"??_C@_1M@HCOOECOK@?$AAF?$AAA?$AAL?$AAS?$AAE?$AA?$AA@"}
 {"/rva":2316808,"/size":0,"/vaddr":6444767752,"@id":"??_C@_1M@PFDHHOIO@?$AAs?$AAL?$AAi?$AAs?$AAt?$AA?$AA@"}
@@ -166,9 +166,9 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_string_obsolete_l1_1_0_lstrcmpA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_string_obsolete_l1_1_1_lstrcmpW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_synch_ansi_l1_1_0_CreateWaitableTimerA"}
-{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredGetTargetInfoA"}
+{"/rva":568752,"/size":0,"/vaddr":6443019696,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredGetTargetInfoA"}
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"api_ms_win_downlevel_ole32_l1_1_0_CLSIDFromProgID"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHQueryInfoKeyA"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHQueryInfoKeyA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTSetStereoEnabled"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_input_ie_interactioncontext_l1_1_0_BufferPointerPacketsInteractionContext"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_FindWindowExW"}

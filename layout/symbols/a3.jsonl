@@ -199,8 +199,8 @@
 {"/rva":1381200,"/size":0,"/vaddr":6443832144,"@id":"c_PmapEntries_ext_ms_win_security_vaultcli_l1_1_1"}
 {"/rva":1170752,"/size":0,"/vaddr":6443621696,"@id":"c_Pmap_api_ms_win_rtcore_ntuser_winevent_l1_1_0"}
 {"/rva":1462584,"/size":0,"/vaddr":6443913528,"@id":"c_Pmap_azuredeviceprovisioningclient"}
-{"/rva":1268224,"/size":0,"/vaddr":6443719168,"@id":"c_Pmap_ext_ms_win_gdi_internal_desktop_l1_1_1"}
-{"/rva":1280432,"/size":0,"/vaddr":6443731376,"@id":"c_Pmap_ext_ms_win_gdi_internal_desktop_l1_1_2"}
+{"/rva":1280416,"/size":0,"/vaddr":6443731360,"@id":"c_Pmap_ext_ms_win_gdi_internal_desktop_l1_1_1"}
+{"/rva":1292640,"/size":0,"/vaddr":6443743584,"@id":"c_Pmap_ext_ms_win_gdi_internal_desktop_l1_1_2"}
 {"/rva":1329552,"/size":0,"/vaddr":6443780496,"@id":"c_Pmap_ext_ms_win_networking_mpssvc_l1_1_0"}
 {"/rva":1369056,"/size":0,"/vaddr":6443820000,"@id":"c_Pmap_ext_ms_win_raschapext_eap_l1_1_0"}
 {"/rva":1414768,"/size":0,"/vaddr":6443865712,"@id":"c_Pmap_ext_ms_win_xblauth_console_l1_1_0"}

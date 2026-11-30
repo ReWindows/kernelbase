@@ -36,7 +36,7 @@
 {"/rva":2203408,"/size":0,"/vaddr":6444654352,"@id":"??_C@_0BH@NFJKANDI@SLDepositMigrationBlob?$AA@"}
 {"/rva":2261000,"/size":0,"/vaddr":6444711944,"@id":"??_C@_0BH@OBAICFLB@GetUrlCacheConfigInfoW?$AA@"}
 {"/rva":2027088,"/size":0,"/vaddr":6444478032,"@id":"??_C@_0BH@PJFOACNF@DevObjGetClassProperty?$AA@"}
-{"/rva":1838872,"/size":0,"/vaddr":6444289816,"@id":"??_C@_0BI@GFMFOFEB@CreateDIBPatternBrushPt?$AA@"}
+{"/rva":1838776,"/size":0,"/vaddr":6444289720,"@id":"??_C@_0BI@GFMFOFEB@CreateDIBPatternBrushPt?$AA@"}
 {"/rva":2121240,"/size":0,"/vaddr":6444572184,"@id":"??_C@_0BJ@BOODNAPH@I_NetNotifyTrustedDomain?$AA@"}
 {"/rva":2159496,"/size":0,"/vaddr":6444610440,"@id":"??_C@_0BJ@CFCEGENO@PSPropertyBag_WriteSHORT?$AA@"}
 {"/rva":1993288,"/size":0,"/vaddr":6444444232,"@id":"??_C@_0BJ@FFBHEJGI@AutoPilotGetProfileState?$AA@"}
@@ -50,7 +50,7 @@
 {"/rva":2120624,"/size":0,"/vaddr":6444571568,"@id":"??_C@_0BO@FNNMDPLN@NdfCreateConnectivityIncident?$AA@"}
 {"/rva":2040456,"/size":0,"/vaddr":6444491400,"@id":"??_C@_0BO@LJHBNDMB@DusmQueryConnectionProperties?$AA@"}
 {"/rva":2230728,"/size":0,"/vaddr":6444681672,"@id":"??_C@_0BO@MBPJINLL@RemoveLeadingAndTrailingSpace?$AA@"}
-{"/rva":1777832,"/size":0,"/vaddr":6444228776,"@id":"??_C@_0BO@PECMODAP@GetApplicationRestartSettings?$AA@"}
+{"/rva":1777864,"/size":0,"/vaddr":6444228808,"@id":"??_C@_0BO@PECMODAP@GetApplicationRestartSettings?$AA@"}
 {"/rva":2225120,"/size":0,"/vaddr":6444676064,"@id":"??_C@_0BP@FLDEBAIO@GetProcessUIContextInformation?$AA@"}
 {"/rva":2162768,"/size":0,"/vaddr":6444613712,"@id":"??_C@_0BP@JPLGHECP@PAL_IsInteractiveApplicationId?$AA@"}
 {"/rva":1835984,"/size":0,"/vaddr":6444286928,"@id":"??_C@_0CA@LNKCCHHB@NetpCrackNamesStatus2Win32Error?$AA@"}
@@ -262,4 +262,4 @@
 {"/procedure_size":6,"/rva":542080,"/size":6,"/vaddr":6442993024,"@id":"mciSendCommandW"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"mixerGetNumDevs"}
 {"/procedure_size":29,"/rva":1071536,"/size":29,"/vaddr":6443522480,"@id":"recv"}
-{"/rva":2424160,"/size":0,"/vaddr":6444875104,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2424176,"/size":0,"/vaddr":6444875120,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLB"}

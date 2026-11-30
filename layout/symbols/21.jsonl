@@ -74,7 +74,7 @@
 {"/rva":1761664,"/size":0,"/vaddr":6444212608,"@id":"??_C@_0CM@GFEOLOGC@BiUpdateBackgroundAccessApplicat@"}
 {"/rva":2093944,"/size":0,"/vaddr":6444544888,"@id":"??_C@_0CP@JLJFEPDA@LsaIUnregisterPolicyChangeNotifi@"}
 {"/rva":1952568,"/size":0,"/vaddr":6444403512,"@id":"??_C@_0DC@CBACKCLP@ext?9ms?9win?9ntdsa?9activedirectory@"}
-{"/rva":2339040,"/size":0,"/vaddr":6444789984,"@id":"??_C@_0EE@MJNCCMHN@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5ov@"}
+{"/rva":2339184,"/size":0,"/vaddr":6444790128,"@id":"??_C@_0EE@MJNCCMHN@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5ov@"}
 {"/rva":2266816,"/size":0,"/vaddr":6444717760,"@id":"??_C@_0L@DKPJIAKK@EnumFormsW?$AA@"}
 {"/rva":2023592,"/size":0,"/vaddr":6444474536,"@id":"??_C@_0L@GDMHENGB@SymCleanup?$AA@"}
 {"/rva":1967040,"/size":0,"/vaddr":6444417984,"@id":"??_C@_0M@ECKICLIG@eappcfg?4dll?$AA@"}
@@ -174,9 +174,9 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_marshal_l1_1_0_HGLOBAL_UserSize64"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"api_ms_win_core_windowserrorreporting_l1_1_1_WerRegisterAdditionalProcess"}
 {"/rva":568864,"/size":0,"/vaddr":6443019808,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoCancelCall"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCopyKeyA"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHCopyKeyW"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHGetValueA"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCopyKeyA"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHCopyKeyW"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHGetValueA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTEscape"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTSetQueuedLimit"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_mm_misc_l1_1_0_GetDriverModuleHandle"}
@@ -200,7 +200,7 @@
 {"/rva":1377440,"/size":0,"/vaddr":6443828384,"@id":"c_PmapEntries_ext_ms_win_secur32_translatename_l1_1_0"}
 {"/rva":1096384,"/size":0,"/vaddr":6443547328,"@id":"c_Pmap_api_ms_win_appmodel_state_l1_1_2"}
 {"/rva":1129168,"/size":0,"/vaddr":6443580112,"@id":"c_Pmap_api_ms_win_core_psm_plm_l1_3_0"}
-{"/rva":1160416,"/size":0,"/vaddr":6443611360,"@id":"c_Pmap_api_ms_win_net_isolation_l1_1_1"}
+{"/rva":1160272,"/size":0,"/vaddr":6443611216,"@id":"c_Pmap_api_ms_win_net_isolation_l1_1_1"}
 {"/rva":1212560,"/size":0,"/vaddr":6443663504,"@id":"c_Pmap_ext_ms_win_audiocore_coreaudiopolicymanager_l1_1_0"}
 {"/rva":1329184,"/size":0,"/vaddr":6443780128,"@id":"c_Pmap_ext_ms_win_net_nfdapi_l1_1_0"}
 {"/rva":1366544,"/size":0,"/vaddr":6443817488,"@id":"c_Pmap_ext_ms_win_profile_userenv_l1_1_1"}

@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":620857,"/size":32,"@id":"WerpGetFlags$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":996128,"/size":338,"@id":"WerpUnregisterMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569858,"/size":18,"@id":"__imp_load_PerfRegEnumKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568784,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CloseTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568720,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CloseTrace"}

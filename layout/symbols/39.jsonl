@@ -249,7 +249,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_2_SetupDiSetClassInstallParamsA"}
 {"/rva":568336,"/size":0,"/vaddr":6443019280,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_IconCache_AboutToExtractIcons"}
 {"/rva":568304,"/size":0,"/vaddr":6443019248,"@id":"ext_ms_win_shell_shell32_l1_2_2_GetAppPathFromLink"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_GetUserCredentials"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_GetUserCredentials"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"ext_ms_win_usp10_l1_1_0_ScriptTextOut"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveColorFromColorSetEx"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtClose"}

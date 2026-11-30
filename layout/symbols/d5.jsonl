@@ -1,6 +1,6 @@
 {"/procedure_size":348,"/rva":897760,"/size":348,"/vaddr":6443348704,"@id":"<lambda_5921d625efd3ca33b512380b05209ccb>::operator()"}
 {"/rva":2330368,"/size":0,"/vaddr":6444781312,"@id":"??_C@_04EIHHGPDM@prn?4?$AA@"}
-{"/rva":2330272,"/size":0,"/vaddr":6444781216,"@id":"??_C@_04JLIFPFAM@lpt1?$AA@"}
+{"/rva":2330304,"/size":0,"/vaddr":6444781248,"@id":"??_C@_04JLIFPFAM@lpt1?$AA@"}
 {"/rva":2127016,"/size":0,"/vaddr":6444577960,"@id":"??_C@_09EPPDKAGF@SampAmIGC?$AA@"}
 {"/rva":1776960,"/size":0,"/vaddr":6444227904,"@id":"??_C@_09GIHBMKCC@StrRStrIA?$AA@"}
 {"/rva":2010328,"/size":0,"/vaddr":6444461272,"@id":"??_C@_09JLELJJGJ@PrintDlgW?$AA@"}
@@ -173,7 +173,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_security_credentials_l1_1_0_CredFindBestCredentialA"}
 {"/rva":568688,"/size":0,"/vaddr":6443019632,"@id":"api_ms_win_service_private_l1_1_4_I_ScReparseServiceDatabase"}
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"api_ms_win_shcore_comhelpers_l1_1_0_IUnknown_GetSite"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_shcore_registry_l1_1_0_SHDeleteKeyA"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_shcore_registry_l1_1_0_SHDeleteKeyA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_storage_exports_internal_l1_1_0_SHKnownFolderToCSIDL"}
 {"/rva":1458728,"/size":0,"/vaddr":6443909672,"@id":"c_Omap_mscms"}
 {"/rva":1113440,"/size":0,"/vaddr":6443564384,"@id":"c_PmapEntries_api_ms_win_core_featurestaging_l1_1_0"}

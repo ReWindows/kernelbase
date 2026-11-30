@@ -73,7 +73,7 @@
 {"/rva":2319384,"/size":0,"/vaddr":6444770328,"@id":"??_C@_15OKPCBBEN@?$AAl?$AAn?$AA?$AA@"}
 {"/rva":2316272,"/size":0,"/vaddr":6444767216,"@id":"??_C@_17PMIHKLCO@?$AAn?$AAq?$AAo?$AA?$AA@"}
 {"/rva":1926992,"/size":0,"/vaddr":6444377936,"@id":"??_C@_1CA@JDAKIDNM@?$AAA?$AAp?$AAp?$AAx?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AA?$AA@"}
-{"/rva":2342176,"/size":0,"/vaddr":6444793120,"@id":"??_C@_1FA@NFDDCOIJ@?$AA?2?$AA?$HL?$AA1?$AAB?$AAD?$AA5?$AA1?$AAF?$AA8?$AAC?$AA?9?$AA8?$AAC?$AAF?$AAC?$AA?9?$AA4?$AA7?$AA0?$AA8?$AA?9?$AAA?$AA8?$AA8?$AAD?$AA?9?$AA5?$AA6?$AA9?$AA0?$AAD?$AAE@"}
+{"/rva":2342288,"/size":0,"/vaddr":6444793232,"@id":"??_C@_1FA@NFDDCOIJ@?$AA?2?$AA?$HL?$AA1?$AAB?$AAD?$AA5?$AA1?$AAF?$AA8?$AAC?$AA?9?$AA8?$AAC?$AAF?$AAC?$AA?9?$AA4?$AA7?$AA0?$AA8?$AA?9?$AAA?$AA8?$AA8?$AAD?$AA?9?$AA5?$AA6?$AA9?$AA0?$AAD?$AAE@"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPCreateEnvironmentManagerInternal@@YAJPEAPEAPEAX@Z"}
 {"/rva":104276,"/size":44,"/vaddr":6442555220,"@id":"?Free@GlobalHeap@Common@@SAXPEAX@Z"}
 {"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"?GetSerializedAuthBuffer@@YAJPEAXHPEAKPEAPEAE@Z"}
@@ -93,7 +93,7 @@
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"DsListDomainsInSiteW"}
 {"/procedure_size":6,"/rva":538960,"/size":6,"/vaddr":6442989904,"@id":"EaDeleteAggregation"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"EapHostPeerQueryUserBlobFromCredentialInputFields"}
-{"/rva":2451267,"/size":0,"/vaddr":6444902211,"@id":"EventWrite#1"}
+{"/rva":2451283,"/size":0,"/vaddr":6444902227,"@id":"EventWrite#1"}
 {"/rva":1070128,"/size":0,"/vaddr":6443521072,"@id":"FaxConnectFaxServerW"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"GdipAlloc"}
 {"/rva":1071312,"/size":0,"/vaddr":6443522256,"@id":"GetCatalogObject"}
@@ -153,7 +153,7 @@
 {"/rva":1004400,"/size":48,"/vaddr":6443455344,"@id":"WriteConsoleOutputA"}
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"WsFreeListener"}
 {"/procedure_size":6,"/rva":540256,"/size":6,"/vaddr":6442991200,"@id":"WsReadMetadata"}
-{"/rva":2416272,"/size":0,"/vaddr":6444867216,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_isolationpolicy_l1_1_0_dll"}
+{"/rva":2416288,"/size":0,"/vaddr":6444867232,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_isolationpolicy_l1_1_0_dll"}
 {"/rva":2592800,"/size":0,"/vaddr":6445043744,"@id":"__imp_SRRepair"}
 {"/rva":1721992,"/size":0,"/vaddr":6444172936,"@id":"__imp__stricmp"}
 {"/rva":571242,"/size":18,"/vaddr":6443022186,"@id":"__imp_load_BaseCheckElevation"}
@@ -169,7 +169,7 @@
 {"/rva":568336,"/size":0,"/vaddr":6443019280,"@id":"api_ms_win_core_rtlsupport_l1_2_0_RtlGrowFunctionTable"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_synch_ansi_l1_1_0_CreateSemaphoreA"}
 {"/rva":568864,"/size":0,"/vaddr":6443019808,"@id":"api_ms_win_downlevel_ole32_l1_1_1_StringFromGUID2"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHQueryValueExW"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHQueryValueExW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTCreateDevice"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTOpenSynchronizationObject"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTDestroyOutputDupl"}
@@ -184,7 +184,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHGetShellKeyEx"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_storage_exports_internal_l1_1_0_CreateItemArrayFromItemStore"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"api_ms_win_wsl_api_l1_1_0_WslRegisterDistribution"}
-{"/rva":1165024,"/size":0,"/vaddr":6443615968,"@id":"c_OmapEntries_api_ms_win_rtcore_ntuser_private_l1_1_3"}
+{"/rva":1164800,"/size":0,"/vaddr":6443615744,"@id":"c_OmapEntries_api_ms_win_rtcore_ntuser_private_l1_1_3"}
 {"/rva":1563488,"/size":0,"/vaddr":6444014432,"@id":"c_OmapEntries_msiltcfg"}
 {"/rva":1350000,"/size":0,"/vaddr":6443800944,"@id":"c_Omap_ext_ms_win_ntuser_private_l1_3_1"}
 {"/rva":1458504,"/size":0,"/vaddr":6443909448,"@id":"c_Omap_msls31"}
