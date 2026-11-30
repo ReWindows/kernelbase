@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":447440,"/size":84,"@id":"BasepTpIoFinalizationCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":814048,"/size":64,"@id":"GetThreadErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":800016,"/size":288,"@id":"NamedPipeEventEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516080,"/size":4,"@id":"PropVariantToInt64WithDefault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516160,"/size":4,"@id":"PropVariantToInt64WithDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467888,"/size":128,"@id":"PssDuplicateSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716624,"/size":32,"@id":"ReadConsoleInputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652880,"/size":144,"@id":"StrRChrIA"}

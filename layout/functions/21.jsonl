@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":794430,"/size":32,"@id":"EnumResourceTypesInternal$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88492,"/size":84,"@id":"GetDynamicTimeZoneInformationRaw"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713200,"/size":228,"@id":"IsGlobalizationUserSettingsKeyRedirected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515296,"/size":17,"@id":"NdrMesProcEncodeDecode3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515328,"/size":17,"@id":"NdrMesProcEncodeDecode3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31280,"/size":16,"@id":"PackageNameAndPublisherIdFromFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846240,"/size":11,"@id":"PropVariantGetFileTimeElem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846224,"/size":11,"@id":"PropVariantGetFileTimeElem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351616,"/size":240,"@id":"SHRegGetUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676784,"/size":548,"@id":"SetLocaleInfoW"}

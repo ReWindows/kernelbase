@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":795920,"/size":48,"@id":"AllocateUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":838016,"/size":360,"@id":"BaseRegGetKeySecurityOldInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383456,"/size":22,"@id":"DBL_BSLASH"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514384,"/size":14,"@id":"DsEnumerateDomainTrustsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514416,"/size":14,"@id":"DsEnumerateDomainTrustsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438064,"/size":176,"@id":"EnumerateStateContainerItems"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88960,"/size":128,"@id":"FileTimeToLocalFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252512,"/size":204,"@id":"GetCurrentNlsCache"}

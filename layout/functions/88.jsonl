@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":331744,"/size":128,"@id":"IsCharAlphaW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411644,"/size":68,"@id":"MapPredefinedRegistryHandleToIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":728240,"/size":144,"@id":"PathAddExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515088,"/size":14,"@id":"VariantInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515104,"/size":14,"@id":"VariantInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824624,"/size":89,"@id":"lstrcpyn"}
