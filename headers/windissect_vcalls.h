@@ -65,30 +65,6 @@ inline void wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-inline void std___Ref_count_obj_alloc_class_tip__details__StoredTipReportingInfo__struct_ti_5b113b6b41aea33b_vslot_0_Destroy(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    function_ptr(self);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-inline void std___Ref_count_obj_alloc_class_tip__details__StoredTipReportingInfo__struct_ti_5b113b6b41aea33b_vslot_1_Delete_this(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* std___Ref_count_obj_alloc_class_tip__details__StoredTipReportingInfo__struct_ti_5b113b6b41aea33b_vslot_2_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self, p0);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline bool tip__details__TestInProductionTelemetry_vslot_0_NotifyFailure(void* self, const void* p0) {
     using Fn = bool (*)(void*, const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
@@ -109,6 +85,30 @@ inline void tip__details__TestInProductionTelemetry_vslot_2_OnErrorReported(void
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+inline void std___Ref_count_obj_alloc_class_tip__details__StoredTipReportingInfo__struct_ti_5b113b6b41aea33b_vslot_0_Destroy(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    function_ptr(self);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+inline void std___Ref_count_obj_alloc_class_tip__details__StoredTipReportingInfo__struct_ti_5b113b6b41aea33b_vslot_1_Delete_this(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* std___Ref_count_obj_alloc_class_tip__details__StoredTipReportingInfo__struct_ti_5b113b6b41aea33b_vslot_2_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
     return function_ptr(self, p0);
 }
 

@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3827717451U || rva >= image_size) return nullptr;
+if (live_timestamp != 3971846480U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "c5e318c29e2bb032b21d981d3c130f0645c37b4330f5ef9659456452b2d0f00c"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "45e93523bf1de7b2b65a8d3338a7ad1501ee656b4d7ad780a470f7e70045a168"; }
 
 // RVA 0x1518; ?_HashData@@YAXPEBEKPEAEK@Z; PDB internal.
 inline void global__HashData(const void* p0, std::uint32_t p1, void* p2, std::uint32_t p3) {
@@ -6390,6 +6390,13 @@ inline void Internal_EtwUpdatePackageStatusForUserError(void* self, const void* 
     using Fn = std::int32_t (*)(std::uint32_t, void*, void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8DB60U)));
     return target(p0, p1, p2, p3);
+}
+
+// RVA 0x8DB60; ?TpmSyncEkCertStores@@YAJXZ; PDB internal.
+[[nodiscard]] inline std::int32_t global_TpmSyncEkCertStores() {
+    using Fn = std::int32_t (*)();
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8DB60U)));
+    return target();
 }
 
 // RVA 0x8DB60; ?TpmTakeOwnership@@YAJPEBG@Z; PDB internal.
