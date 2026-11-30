@@ -39,6 +39,7 @@
 {"@id":"RIL_ManageCalls_V3","symbol_ids":["RIL_ManageCalls_V3"]}
 {"@id":"RegWinStationQueryExtendedSettingsW","symbol_ids":["RegWinStationQueryExtendedSettingsW"]}
 {"@id":"ResolveNeighbor","symbol_ids":["ResolveNeighbor"]}
+{"@id":"RetrieveFinalPathName","symbol_ids":["RetrieveFinalPathName"]}
 {"@id":"RmStartSession","symbol_ids":["RmStartSession"]}
 {"@id":"RtlAppendLUtf8StringToLUtf8String","symbol_ids":["RtlAppendLUtf8StringToLUtf8String","RtlCopyLUtf8String","RtlDuplicateLUtf8String"]}
 {"@id":"RtlCreateDefaultXmlWriter","symbol_ids":["RtlCreateDefaultXmlWriter"]}

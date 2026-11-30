@@ -13,6 +13,7 @@
 {"@id":"DSA_Sort","symbol_ids":["DSA_Sort"]}
 {"@id":"DsrGetCurrentUserNgcProvisionStatus","symbol_ids":["DsrGetCurrentUserNgcProvisionStatus"]}
 {"@id":"EfsUIUtilPromptForPinDialog","symbol_ids":["EfsUIUtilPromptForPinDialog"]}
+{"@id":"Feature_2780407098__private_IsEnabledFallback","symbol_ids":["Feature_2780407098__private_IsEnabledFallback"]}
 {"@id":"FindNextChangeNotification","symbol_ids":["FindNextChangeNotification"]}
 {"@id":"FreeGPOListInternalA#1","symbol_ids":["FreeGPOListInternalA"]}
 {"@id":"FwCompareCSRule","symbol_ids":["FwCompareCSRule"]}
