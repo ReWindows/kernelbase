@@ -20,6 +20,7 @@
 {"@id":"ChangeServiceConfigA","symbol_ids":["ChangeServiceConfigA"]}
 {"@id":"ChooseColorW","symbol_ids":["ChooseColorW"]}
 {"@id":"ClientToScreen","symbol_ids":["ClientToScreen","LogicalToPhysicalDpiPointForWindow","PhysicalToLogicalDpiPointForWindow","ScreenToClient"]}
+{"@id":"CreateAndStartPsaSessionOld","symbol_ids":["CreateAndStartPsaSessionOld"]}
 {"@id":"CreateDialogIndirectParamA","symbol_ids":["CreateDialogIndirectParamA","CreateDialogIndirectParamW"]}
 {"@id":"CreateDictationManager","symbol_ids":["CreateDictationManager","GetSettingsEnvironmentInstance"]}
 {"@id":"CreateDirectoryW","symbol_ids":["CreateDirectoryW"]}

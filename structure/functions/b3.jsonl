@@ -29,7 +29,7 @@
 {"@id":"GetWebPlatformSecurityManagerFactoryCallback","symbol_ids":["GetWebPlatformSecurityManagerFactoryCallback"]}
 {"@id":"InitVariantFromBuffer","symbol_ids":["InitVariantFromBuffer"]}
 {"@id":"InitializeContext2","symbol_ids":["InitializeContext2"]}
-{"@id":"IsPackageFamilyInUninstallBlocklist","symbol_ids":["IsPackageFamilyInUninstallBlocklist","IsPackageFamilyInUninstallBlocklistByPackageFullName","IsPackageInStagedKey"]}
+{"@id":"IsPackageFamilyInUninstallBlocklist","symbol_ids":["IsPackageFamilyInUninstallBlocklist","IsPackageFamilyInUninstallBlocklistByPackageFullName","IsPackageInStagedKey","IsPrinterConnection"]}
 {"@id":"LCIEIsCurrentProcessInPrivateOverrideSet","symbol_ids":["LCIEIsCurrentProcessInPrivateOverrideSet"]}
 {"@id":"LocalBaseRegCreateKey","symbol_ids":["LocalBaseRegCreateKey"]}
 {"@id":"LsaCreateSecret","symbol_ids":["LsaCreateSecret","LsaOpenSecret"]}

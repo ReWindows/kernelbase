@@ -11,6 +11,7 @@
 {"@id":"CoGetInterfaceAndReleaseStream","symbol_ids":["CoGetInterfaceAndReleaseStream","CoUnmarshalInterface","OleLoadFromStream"]}
 {"@id":"ComSvcsLogError","symbol_ids":["ComSvcsLogError"]}
 {"@id":"CreateAction","symbol_ids":["CreateAction"]}
+{"@id":"CreatePsaSessionForUserContextOld","symbol_ids":["CreatePsaSessionForUserContextOld"]}
 {"@id":"CreateThreadpool","symbol_ids":["CreateThreadpool"]}
 {"@id":"DeviceCreateHardwarePage","symbol_ids":["DeviceCreateHardwarePage"]}
 {"@id":"DeviceCredentialMgrBeginAuthentication","symbol_ids":["DeviceCredentialMgrBeginAuthentication"]}

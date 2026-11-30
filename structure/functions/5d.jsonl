@@ -30,7 +30,7 @@
 {"@id":"MprAdminInterfaceTransportAdd","symbol_ids":["MprAdminInterfaceTransportAdd","MprAdminInterfaceTransportSetInfo"]}
 {"@id":"MprAdminInterfaceTransportRemove","symbol_ids":["MprAdminInterfaceTransportRemove"]}
 {"@id":"NCryptSetProperty","symbol_ids":["NCryptSetProperty"]}
-{"@id":"NgcGetDefaultDecryptionKeyName","symbol_ids":["NgcGetDefaultDecryptionKeyName"]}
+{"@id":"NgcGetDefaultDecryptionKeyName","symbol_ids":["NgcGetDefaultDecryptionKeyName","NgcGetLogonDecryptionKeyName"]}
 {"@id":"OpenProcessToken#1","symbol_ids":["OpenProcessToken"]}
 {"@id":"PathFindFileNameW#1","symbol_ids":["PathFindFileNameW"]}
 {"@id":"PcaSendToService","symbol_ids":["PcaSendToService"]}
