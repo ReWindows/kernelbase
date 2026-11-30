@@ -3,6 +3,7 @@
 {"@id":"?GenericMapAllocate@?$GenericMap@PEBGPEBG@Common@@CAPEAXPEAU_RTL_AVL_TABLE@@K@Z","symbol_ids":["?GenericMapAllocate@?$GenericMap@PEBGPEBG@Common@@CAPEAXPEAU_RTL_AVL_TABLE@@K@Z"]}
 {"@id":"?GetContentUriRules@_APPLICATION@DependencyMiniRepository@ARI@@QEBAPEBGXZ","symbol_ids":["?GetContentUriRules@_APPLICATION@DependencyMiniRepository@ARI@@QEBAPEBGXZ"]}
 {"@id":"?SetSize@ShStrW@@QEAAJK@Z","symbol_ids":["?SetSize@ShStrW@@QEAAJK@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FeatureTuningAPI@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FeatureTuningAPI@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"AllocConsole","symbol_ids":["AllocConsole"]}
 {"@id":"CachedGetUserFromSid","symbol_ids":["CachedGetUserFromSid"]}
 {"@id":"CreateRemoteThread","symbol_ids":["CreateRemoteThread"]}

@@ -21,5 +21,5 @@
 {"@id":"UrlUnescapeW","symbol_ids":["UrlUnescapeW"]}
 {"@id":"__imp_load_AddRefActCtxWorker","symbol_ids":["__imp_load_AddRefActCtxWorker"]}
 {"@id":"ext_ms_win_bluetooth_apis_internal_l1_1_0_BluetoothIsTopOfServiceGroup","symbol_ids":["ext_ms_win_bluetooth_apis_internal_l1_1_0_BluetoothIsTopOfServiceGroup","ext_ms_win_sensors_utilities_private_l1_1_2_IsKeyPresentInPropertyList","ext_ms_win_sensors_utilities_private_l1_1_3_IsKeyPresentInPropertyList","ext_ms_win_sensors_utilities_private_l1_1_4_IsKeyPresentInPropertyList","ext_ms_win_sensors_utilities_private_l1_1_5_IsKeyPresentInPropertyList"]}
-{"@id":"ucal_openCountryTimeZones","symbol_ids":["ucal_openCountryTimeZones","ucurr_getDefaultFractionDigits","udatpg_open","uenum_count","unumsys_open","uplrules_getKeywords"]}
+{"@id":"ucal_openCountryTimeZones","symbol_ids":["ucal_openCountryTimeZones","ucsdet_detect","ucsdet_getName","ucurr_getDefaultFractionDigits","udatpg_open","uenum_count","unumsys_open","uplrules_getKeywords"]}
 {"@id":"ucal_setDate","symbol_ids":["ucal_setDate","unum_setTextAttribute"]}

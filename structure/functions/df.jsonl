@@ -8,6 +8,7 @@
 {"@id":"BasepTpIoFinalizationCallback","symbol_ids":["BasepTpIoFinalizationCallback"]}
 {"@id":"BuildIoRingRegisterFileHandles","symbol_ids":["BuildIoRingRegisterFileHandles"]}
 {"@id":"GetThreadErrorMode","symbol_ids":["GetThreadErrorMode"]}
+{"@id":"InitializeQuerySystemFlags","symbol_ids":["InitializeQuerySystemFlags"]}
 {"@id":"NamedPipeEventEnum","symbol_ids":["NamedPipeEventEnum"]}
 {"@id":"PropVariantToInt64WithDefault","symbol_ids":["PropVariantToInt64WithDefault","PropVariantToStringWithDefault","PropVariantToUInt64WithDefault","VariantToInt64WithDefault","VariantToStringWithDefault","VariantToUInt64WithDefault"]}
 {"@id":"PssDuplicateSnapshot","symbol_ids":["PssDuplicateSnapshot"]}

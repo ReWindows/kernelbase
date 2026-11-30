@@ -18,7 +18,6 @@
 {"@id":"GetCutOverTime","symbol_ids":["GetCutOverTime"]}
 {"@id":"GetNumaProximityNodeEx","symbol_ids":["GetNumaProximityNodeEx"]}
 {"@id":"GetSystemDefaultLCID","symbol_ids":["GetSystemDefaultLCID"]}
-{"@id":"OnFeatureTuningTrackingKeyChanged","symbol_ids":["OnFeatureTuningTrackingKeyChanged"]}
 {"@id":"PcwCompleteNotification","symbol_ids":["PcwCompleteNotification"]}
 {"@id":"SignalObjectAndWait","symbol_ids":["SignalObjectAndWait"]}
 {"@id":"ValStateUpdate","symbol_ids":["ValStateUpdate"]}
