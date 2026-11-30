@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":982592,"/size":12,"@id":"IsDWORDProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416836,"/size":72,"@id":"KIsDeveloperModeEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358668,"/size":516,"@id":"LocalBaseRegSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474784,"/size":16,"@id":"PathSeperateArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474800,"/size":16,"@id":"PathSeperateArgs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":908848,"/size":260,"@id":"PerfpReadNotificationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22544,"/size":112,"@id":"QueryProcessCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":775120,"/size":32,"@id":"SetConsoleDisplayMode"}

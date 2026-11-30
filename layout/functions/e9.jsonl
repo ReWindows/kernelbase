@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":278344,"/size":142,"@id":"?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238080,"/size":256,"@id":"BaseGetNamedObjectDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124268,"/size":380,"@id":"BasepSetKernelIntegrityLabel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474624,"/size":12,"@id":"BuildUniqueLinkName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474640,"/size":12,"@id":"BuildUniqueLinkName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473184,"/size":4,"@id":"CMP_WaitNoPendingInstallEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468064,"/size":112,"@id":"CreateEventExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":977632,"/size":32,"@id":"EfsDllGetUserInfo"}
