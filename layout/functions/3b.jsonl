@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":843848,"/size":232,"@id":"?IsRootValidToWalk@DirectoryTreeWalker@Common@@CAJPEBGPEA_KPEA_N22@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449660,"/size":419,"@id":"?PackageFullNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449280,"/size":64,"@id":"CreateBoundaryDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926512,"/size":32,"@id":"EnableScheduledDiagnostics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449692,"/size":419,"@id":"?PackageFullNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449312,"/size":64,"@id":"CreateBoundaryDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926544,"/size":32,"@id":"EnableScheduledDiagnostics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198112,"/size":380,"@id":"FindNamedLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":793712,"/size":112,"@id":"FreeConsole"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377664,"/size":288,"@id":"GetFileInformationByHandle"}

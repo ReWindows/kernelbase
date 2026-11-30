@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":851436,"/size":292,"@id":"?CreateMappingsRegistryKey@AppContainerRegistration@@CAJAEAVRegistryKey@Common@@PEBGPEAXPEAV23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":825956,"/size":152,"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95348,"/size":256,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483360,"/size":16,"@id":"GetOEMCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483392,"/size":16,"@id":"GetOEMCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745340,"/size":88,"@id":"GetPtrCalDataByEra"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17904,"/size":48,"@id":"NlsGetEtwStringByteSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":734256,"/size":192,"@id":"PathCreateFromUrlAlloc"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":725120,"/size":112,"@id":"StrChrNIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":858564,"/size":120,"@id":"Template_qjj"}
 {"/cfg_edges":[],"/instructions":[],"/rva":738048,"/size":240,"@id":"UrlIsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929616,"/size":20,"@id":"WdiGetQueuedResolutionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929584,"/size":20,"@id":"WdiGetQueuedResolutionId"}

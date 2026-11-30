@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":72440,"/size":170,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169616,"/size":1536,"@id":"CompareStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527968,"/size":10,"@id":"CreateCacheServerRpcBinding"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507296,"/size":500,"@id":"EnumStateCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507328,"/size":500,"@id":"EnumStateCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154560,"/size":64,"@id":"GetErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":817104,"/size":224,"@id":"GetMappedFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222384,"/size":8,"@id":"PathAllocCombine"}

@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":526560,"/size":16,"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526624,"/size":16,"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":732808,"/size":116,"@id":"?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822784,"/size":192,"@id":"?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146016,"/size":32,"@id":"FindResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558412,"/size":78,"@id":"IsBasepReportFaultPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558460,"/size":78,"@id":"IsBasepReportFaultPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527792,"/size":10,"@id":"NetpGetLsaHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400052,"/size":92,"@id":"ParseUIntDownTempBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56832,"/size":48,"@id":"StrCmpCW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555771,"/size":133,"@id":"__imp_load_GetSecurityInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554822,"/size":12,"@id":"__imp_load_RegisterGPNotificationInternalWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550472,"/size":152,"@id":"__security_init_cookie_ex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555819,"/size":133,"@id":"__imp_load_GetSecurityInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554870,"/size":12,"@id":"__imp_load_RegisterGPNotificationInternalWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550520,"/size":152,"@id":"__security_init_cookie_ex"}

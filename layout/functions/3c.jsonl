@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":299520,"/size":89,"@id":"?FindDosPath@@YAPEBGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95108,"/size":237,"@id":"?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":921520,"/size":16,"@id":"AcmMatchPluginExecute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567424,"/size":119,"@id":"BasepCopyAlternateDataStreams$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525472,"/size":6,"@id":"CDLocateCheckSum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567472,"/size":119,"@id":"BasepCopyAlternateDataStreams$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525536,"/size":6,"@id":"CDLocateCheckSum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739792,"/size":988,"@id":"CheckGroupPolicyEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544832,"/size":8,"@id":"GetCurrentThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544880,"/size":8,"@id":"GetCurrentThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852904,"/size":219,"@id":"IsTokenForChildAppContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":828164,"/size":193,"@id":"LogRuntimeRegOpenCurrentUserError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402928,"/size":48,"@id":"PathIsFileSpecW"}

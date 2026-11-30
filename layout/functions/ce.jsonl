@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":81872,"/size":132,"@id":"?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739472,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":869072,"/size":216,"@id":"?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483232,"/size":64,"@id":"AddMandatoryAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483264,"/size":64,"@id":"AddMandatoryAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404832,"/size":176,"@id":"CreateWaitableTimerExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311360,"/size":28,"@id":"GetSecurityDescriptorControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769816,"/size":232,"@id":"IsValidSortId"}

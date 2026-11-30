@@ -4,12 +4,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":703664,"/size":112,"@id":"GetAppliedGPOListInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796128,"/size":80,"@id":"GetLargestConsoleWindowSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442976,"/size":528,"@id":"GetPerformanceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472512,"/size":272,"@id":"IncrementPackageStatusVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472544,"/size":272,"@id":"IncrementPackageStatusVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":856272,"/size":388,"@id":"KSetIsUnlockSettingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925808,"/size":21,"@id":"PSLookupPropertyHandlerCLSIDAndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925904,"/size":21,"@id":"PSLookupPropertyHandlerCLSIDAndPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381360,"/size":96,"@id":"PathRemoveBlanksW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":857056,"/size":96,"@id":"PcwCreateNotifier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50440,"/size":252,"@id":"RegKrnInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489728,"/size":112,"@id":"SetXStateFeaturesMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489760,"/size":112,"@id":"SetXStateFeaturesMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":929744,"/size":15,"@id":"WerUIPromptUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559190,"/size":12,"@id":"__imp_load_BasepAppXExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559238,"/size":12,"@id":"__imp_load_BasepAppXExtension"}

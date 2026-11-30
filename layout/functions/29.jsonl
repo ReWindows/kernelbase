@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":120040,"/size":54,"@id":"?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":830956,"/size":196,"@id":"?LogDMRRefreshPackageInfoFailed@DependencyMiniRepository@ARI@@YAXPEBGJ0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":876640,"/size":64,"@id":"AddAuditAccessAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508100,"/size":476,"@id":"BaseRegNotifyClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508132,"/size":476,"@id":"BaseRegNotifyClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411520,"/size":32,"@id":"EnumUILanguagesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745200,"/size":48,"@id":"GetPtrCalData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360288,"/size":220,"@id":"Internal_EnumTimeFormats"}
@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":199508,"/size":92,"@id":"LocaleNameIsSafe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":804768,"/size":80,"@id":"PathIsUNCServerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22096,"/size":240,"@id":"PsmEqualApplication"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487888,"/size":48,"@id":"SetProcessPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487920,"/size":48,"@id":"SetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":903280,"/size":64,"@id":"SetThreadDescription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481952,"/size":28,"@id":"SetThreadpoolThreadMinimum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481984,"/size":28,"@id":"SetThreadpoolThreadMinimum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":901760,"/size":544,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":842488,"/size":146,"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"}
