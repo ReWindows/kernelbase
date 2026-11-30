@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":888068,"/size":156,"@id":"?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259752,"/size":88,"@id":"?wil_details_FeaturePropertyCache_ReportUsageToService@@YAXPEATwil_details_FeaturePropertyCache@@IPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":885732,"/size":156,"@id":"?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259624,"/size":88,"@id":"?wil_details_FeaturePropertyCache_ReportUsageToService@@YAXPEATwil_details_FeaturePropertyCache@@IPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9856,"/size":1048,"@id":"GetPhysicallyInstalledSystemMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800272,"/size":800,"@id":"Internal_EnumSystemCodePages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497000,"/size":24,"@id":"IsLocaleRegionEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582259,"/size":153,"@id":"PrivCopyFileExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797936,"/size":800,"@id":"Internal_EnumSystemCodePages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496872,"/size":24,"@id":"IsLocaleRegionEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582035,"/size":153,"@id":"PrivCopyFileExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9776,"/size":80,"@id":"VirtualUnlockEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1065056,"/size":35,"@id":"WdiGetProgress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1062768,"/size":35,"@id":"WdiGetProgress"}

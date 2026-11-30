@@ -10,7 +10,6 @@
 {"@id":"CharUpperA","symbol_ids":["CharUpperA"]}
 {"@id":"ClosePseudoConsole","symbol_ids":["ClosePseudoConsole"]}
 {"@id":"EqualPrefixSid","symbol_ids":["EqualPrefixSid"]}
-{"@id":"Feature_Servicing_2002c_23163150__private_IsEnabled","symbol_ids":["Feature_Servicing_2002c_23163150__private_IsEnabled"]}
 {"@id":"InitPropVariantFromFileTime","symbol_ids":["InitPropVariantFromFileTime","InitVariantFromGUIDAsString","PropVariantToVariant"]}
 {"@id":"IsProcessorFeaturePresent","symbol_ids":["IsProcessorFeaturePresent"]}
 {"@id":"MapViewOfFileNuma2","symbol_ids":["MapViewOfFileNuma2"]}

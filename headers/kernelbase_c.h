@@ -628,7 +628,6 @@ extern "C" {
 // Export: DAD_SetDragImage (ABI unverified)
 // Export: DirGetDomainHandle (ABI unverified)
 // Export: DirProtectEntry (ABI unverified)
-// Export: Feature_Servicing_2002c_23163150__private_areDependenciesEnabled (ABI unverified)
 // Export: FlushInstructionCache (ABI unverified)
 // Export: GetBatMeterIconAnimationState (ABI unverified)
 // Export: GetRDNInfoExternal (ABI unverified)
