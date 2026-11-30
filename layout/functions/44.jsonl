@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":78644,"/size":64,"@id":"?DetectPath@URL@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8864,"/size":496,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199016,"/size":280,"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8864,"/size":490,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199016,"/size":271,"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":811104,"/size":12,"@id":"DebugBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":723136,"/size":144,"@id":"GetGeoLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451232,"/size":64,"@id":"GetSystemDefaultUILanguage"}

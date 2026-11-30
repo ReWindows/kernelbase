@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268380,"/size":40,"@id":"?StateRegTypeToStateType@SettingsTypeSystem@@SA?AW4tag_STATE_VALUE_TYPE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434704,"/size":48,"@id":"GetAclInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734160,"/size":144,"@id":"GetConsoleInputExeNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734160,"/size":109,"@id":"GetConsoleInputExeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336672,"/size":864,"@id":"GetGeoInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805392,"/size":128,"@id":"GetMemoryErrorHandlingCapabilities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491376,"/size":240,"@id":"GetOsManufacturingMode"}
@@ -8,9 +8,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":309972,"/size":156,"@id":"IsValidExtensionWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61520,"/size":2032,"@id":"MultiByteToWideChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314624,"/size":48,"@id":"NlsIsUserDefaultLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845648,"/size":19,"@id":"PSGetNamedPropertyFromPropertyStorage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435904,"/size":32,"@id":"PathCchCombine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":790632,"/size":164,"@id":"PerfpLookupInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405888,"/size":128,"@id":"QueryActCtxSettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786348,"/size":286,"@id":"ReservedForLocalUse::PackageListEntry::CreatePackageEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405396,"/size":248,"@id":"SetCtrlHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713944,"/size":128,"@id":"StringCchPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506304,"/size":32,"@id":"api_ms_win_core_bicltapi_l1_1_4_BiActivateDeferredWorkItem"}

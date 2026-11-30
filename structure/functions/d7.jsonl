@@ -1,6 +1,6 @@
 {"@id":"??_GStateContainer@@QEAAPEAXI@Z","symbol_ids":["??_GStateContainer@@QEAAPEAXI@Z"]}
 {"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z","symbol_ids":["?ReleaseMutex@details@wil@@YAXPEAX@Z"]}
-{"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z","symbol_ids":["?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z"]}
+{"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z","symbol_ids":["?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z","StateChangeNotification::Unregister"]}
 {"@id":"?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
 {"@id":"BasepTpIoCallback","symbol_ids":["BasepTpIoCallback"]}
 {"@id":"CheckIfExcludedNationsListIsAllowed","symbol_ids":["CheckIfExcludedNationsListIsAllowed"]}
@@ -8,4 +8,6 @@
 {"@id":"EnumTableGetRootState","symbol_ids":["EnumTableGetRootState"]}
 {"@id":"GetConstructedLanguageName","symbol_ids":["GetConstructedLanguageName"]}
 {"@id":"InitializeCriticalSectionAndSpinCount","symbol_ids":["InitializeCriticalSectionAndSpinCount"]}
+{"@id":"TdhGetProperty","symbol_ids":["TdhGetProperty"]}
+{"@id":"VariantToString","symbol_ids":["VariantToString"]}
 {"@id":"sqlite3_config","symbol_ids":["sqlite3_config","sqlite3_mprintf","sqlite3_test_control"]}

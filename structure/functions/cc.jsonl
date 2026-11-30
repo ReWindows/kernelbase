@@ -11,6 +11,7 @@
 {"@id":"SetCurrentUserRegValue","symbol_ids":["SetCurrentUserRegValue"]}
 {"@id":"StrStrIW","symbol_ids":["StrStrIW"]}
 {"@id":"TransmitCommChar","symbol_ids":["TransmitCommChar"]}
+{"@id":"UrlCombineW#1","symbol_ids":["UrlCombineW"]}
 {"@id":"__imp_load_BasepReportFault","symbol_ids":["__imp_load_BasepReportFault"]}
 {"@id":"__imp_load_DsFreeNgcKeyWorker","symbol_ids":["__imp_load_DsFreeNgcKeyWorker"]}
 {"@id":"__imp_load_PsmAdjustActivationTokenPkgClaim","symbol_ids":["__imp_load_PsmAdjustActivationTokenPkgClaim"]}

@@ -1,7 +1,7 @@
-{"@id":"?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEAX00KPEAKPEAPEAX@Z","symbol_ids":["?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEAX00KPEAKPEAPEAX@Z"]}
+{"@id":"?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEAX00KPEAKPEAPEAX@Z","symbol_ids":["?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEAX00KPEAKPEAPEAX@Z","AppContainerRegistration::CreateAppContainerKeySecurityDescriptor"]}
 {"@id":"?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z","symbol_ids":["?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z"]}
 {"@id":"?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z","symbol_ids":["?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z"]}
-{"@id":"?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAIPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","symbol_ids":["?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAIPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"]}
+{"@id":"?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAIPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","symbol_ids":["?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAIPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","AppXMiniRepository::GetPackageInformationForCreateProcess"]}
 {"@id":"AppPolicyGetClrCompat","symbol_ids":["AppPolicyGetClrCompat"]}
 {"@id":"BaseRegMapClassOnAccessDenied","symbol_ids":["BaseRegMapClassOnAccessDenied"]}
 {"@id":"BasepGetNameNonVolatileFromReg","symbol_ids":["BasepGetNameNonVolatileFromReg"]}
@@ -14,5 +14,6 @@
 {"@id":"LocaleNameToLCID","symbol_ids":["LocaleNameToLCID"]}
 {"@id":"MapChineseJapanese","symbol_ids":["MapChineseJapanese"]}
 {"@id":"PathIsValidCharW","symbol_ids":["PathIsValidCharW"]}
+{"@id":"SHGetFolderPathA","symbol_ids":["SHGetFolderPathA"]}
 {"@id":"VerifyPackageFullName","symbol_ids":["VerifyPackageFullName"]}
 {"@id":"__imp_load_LoadAppExecutionAliasInfo","symbol_ids":["__imp_load_LoadAppExecutionAliasInfo"]}

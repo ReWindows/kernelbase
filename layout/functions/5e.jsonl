@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":254124,"/size":284,"@id":"?GetAppContainerSid@SidHelper@Common@@SAJPEAXPEAW4_APPCONTAINER_SID_TYPE@@K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786668,"/size":212,"@id":"?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254124,"/size":278,"@id":"?GetAppContainerSid@SidHelper@Common@@SAJPEAXPEAW4_APPCONTAINER_SID_TYPE@@K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786668,"/size":184,"@id":"?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522769,"/size":22,"@id":"BaseFiberStart$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192276,"/size":364,"@id":"ConsoleInitializeServerData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470304,"/size":48,"@id":"CreateWaitableTimerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466480,"/size":548,"@id":"DefineDosDeviceW"}

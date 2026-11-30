@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204920,"/size":120,"@id":"??_GCryptoProvider@Common@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679896,"/size":72,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239152,"/size":112,"@id":"?GetPackagePath_LocalMachine@ARI@@YAJPEBGPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242444,"/size":148,"@id":"?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203400,"/size":52,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242444,"/size":132,"@id":"?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203400,"/size":43,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680736,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464832,"/size":64,"@id":"AddMandatoryAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167600,"/size":192,"@id":"CreateWaitableTimerExW"}

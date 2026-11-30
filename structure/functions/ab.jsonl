@@ -1,5 +1,6 @@
-{"@id":"?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z","symbol_ids":["?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z"]}
+{"@id":"?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z","symbol_ids":["?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z","BlendPath"]}
 {"@id":"AppXPostSuccessExtension","symbol_ids":["AppXPostSuccessExtension"]}
+{"@id":"CoCreateInstance","symbol_ids":["CoCreateInstance","CoGetClassObject","CreateEndpointPairFromSockAddrs","CreateInfoTipFromItem","CreateStorageItemFromShellItem_FullTrustCaller_ForPackage","FindMatchingContactEx","FindMatchingContactEx2","PSCreateAdapterFromObjects","PSCreateMemoryPropertyStoreFromSerializedData","PSCreateSimplePropertyChange","PSGetItemPropertyHandlerWithCreateObject","SHBindToFolderIDListParentEx","SHBindToObject","SHCreateDelegatingTransfer","SHCreateFileDataObject","SHCreateItemFromRelativeName","SHCreateItemInKnownFolder","SHCreateItemWithParent","SHCreatePropertyBagOnRegKey","SHCreateShellItemArray","SHEnumClassesOfCategories","SHGetFolderLocation","SHGetKnownFolderItem","SHGetPropertyStoreFromParsingName","SHGetViewStatePropertyBag","StgMakeUniqueName"]}
 {"@id":"ConsoleParseReserved","symbol_ids":["ConsoleParseReserved"]}
 {"@id":"CreateSymbolicLinkW","symbol_ids":["CreateSymbolicLinkW"]}
 {"@id":"CreateThreadpoolTimer","symbol_ids":["CreateThreadpoolTimer"]}

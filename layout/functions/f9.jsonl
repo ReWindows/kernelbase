@@ -1,11 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":78708,"/size":84,"@id":"?DetectAbsolutePath@URL@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80008,"/size":92,"@id":"?DetectServer@URL@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208852,"/size":156,"@id":"?SetCapacity@StringBuffer@Common@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80008,"/size":83,"@id":"?DetectServer@URL@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208852,"/size":150,"@id":"?SetCapacity@StringBuffer@Common@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45648,"/size":128,"@id":"BasepIsLogonSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647968,"/size":80,"@id":"DsFreeDomainControllerInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683744,"/size":176,"@id":"GetLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337952,"/size":268,"@id":"IsValidCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352432,"/size":640,"@id":"LocalReAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32608,"/size":92,"@id":"OpenStateExplicitForUserSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517788,"/size":42,"@id":"OutputDebugStringA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847728,"/size":32,"@id":"PathCanonicalizeW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513488,"/size":6,"@id":"PropVariantCompareEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138400,"/size":704,"@id":"RegOpenKeyExInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":818752,"/size":352,"@id":"SetClientTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851600,"/size":25,"@id":"WSAStartup"}

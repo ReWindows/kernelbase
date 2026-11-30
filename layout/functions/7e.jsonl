@@ -5,8 +5,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":413220,"/size":92,"@id":"CopyOffloadIsSameVolume"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160240,"/size":240,"@id":"EnumTableRemoveKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795664,"/size":48,"@id":"IsValidRelativeSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516128,"/size":32,"@id":"LocalAlloc$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353840,"/size":1952,"@id":"MoveFileWithProgressTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846576,"/size":27,"@id":"Ndr64AsyncServerCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28960,"/size":240,"@id":"RegSaveKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850944,"/size":17,"@id":"WerUIGetUserSelection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509680,"/size":32,"@id":"__imp_load_BasepGetAppCompatData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505616,"/size":32,"@id":"__imp_load_EfsClientGetEncryptedFileVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515776,"/size":24,"@id":"lstrlenW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511148,"/size":12,"@id":"sqrt"}

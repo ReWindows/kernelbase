@@ -1,10 +1,13 @@
-{"@id":"?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z","symbol_ids":["?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z"]}
+{"@id":"?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z","symbol_ids":["?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z","StateContainer::Create"]}
 {"@id":"?DirectoryExists@Common@@YAJPEBGPEA_N@Z","symbol_ids":["?DirectoryExists@Common@@YAJPEBGPEA_N@Z"]}
 {"@id":"BasepBuildNameFromComponentsW","symbol_ids":["BasepBuildNameFromComponentsW"]}
 {"@id":"BasepIsCopyOverSMBCAWithLargeMTU","symbol_ids":["BasepIsCopyOverSMBCAWithLargeMTU"]}
+{"@id":"BasepMoveFileCopyProgress$fin$0","symbol_ids":["BasepMoveFileCopyProgress$fin$0"]}
 {"@id":"EnumerateStateAtomValues","symbol_ids":["EnumerateStateAtomValues"]}
 {"@id":"FillConsoleOutputCharacterA","symbol_ids":["FillConsoleOutputCharacterA"]}
 {"@id":"GetSidSubAuthority","symbol_ids":["GetSidSubAuthority"]}
+{"@id":"ICClose","symbol_ids":["ICClose","ICGetInfo"]}
+{"@id":"LsCreateSubline","symbol_ids":["LsCreateSubline","LsDestroyContext","LsDestroyLine","LsDestroySubline","LsDisplayLine","LsDisplaySubline","LsEnumLine","LsEnumSubline","LsForceBreakSubline","LsGetHihLsimethods","LsGetMinDurBreaks","LsGetReverseLsimethods","LsGetRubyLsimethods","LsGetSpecialEffectsSubline","LsGetTatenakayokoLsimethods","LsGetWarichuLsimethods","LsMatchPresSubline","LsQueryLineCpPpoint","LsQueryLineDup","LsQueryLinePointPcp","LsSetBreakSubline","LsSetBreaking","LsSetCompression","LsSetDoc","LsSetExpansion","LsSetModWidthPairs","LsTruncateSubline","LsdnFinishRegular","LsdnQueryObjDimRange","LsdnSubmitSublines","LssbFDonePresSubline","LssbFIsSublineEmpty","LssbGetObjDimSubline"]}
 {"@id":"PerfSetULongCounterValue","symbol_ids":["PerfSetULongCounterValue"]}
 {"@id":"SHRegWriteUSValueA","symbol_ids":["SHRegWriteUSValueA"]}
 {"@id":"TlsFree","symbol_ids":["TlsFree"]}

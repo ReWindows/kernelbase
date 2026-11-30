@@ -6,6 +6,7 @@
 {"@id":"GetAcceptLanguagesW","symbol_ids":["GetAcceptLanguagesW"]}
 {"@id":"IsBasepCopyEncryptionPresent","symbol_ids":["IsBasepCopyEncryptionPresent","IsBasepGetComputerNameFromNtPathPresent","IsBasepSetFileEncryptionCompressionPresent","IsSetVolumeMountPointWStubPresent"]}
 {"@id":"LCIDToLocaleName","symbol_ids":["LCIDToLocaleName"]}
+{"@id":"LegacyTimezoneInformationToTimezoneInformation","symbol_ids":["LegacyTimezoneInformationToTimezoneInformation"]}
 {"@id":"OpenExtendedLocaleKey","symbol_ids":["OpenExtendedLocaleKey"]}
 {"@id":"QueryFullProcessImageNameA","symbol_ids":["QueryFullProcessImageNameA"]}
 {"@id":"RegKrnGetAppKeyEventAddressInternal","symbol_ids":["RegKrnGetAppKeyEventAddressInternal"]}

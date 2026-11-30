@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":263388,"/size":112,"@id":"?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250024,"/size":228,"@id":"?RegQueryStringAlloc@@YAJPEAUHKEY__@@PEBGPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263388,"/size":106,"@id":"?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250024,"/size":220,"@id":"?RegQueryStringAlloc@@YAJPEAUHKEY__@@PEBGPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644768,"/size":64,"@id":"AreThereVisibleLogoffScriptsInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82416,"/size":64,"@id":"CharNextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513296,"/size":10,"@id":"DirAddEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415820,"/size":3908,"@id":"EnumResourceNamesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60128,"/size":592,"@id":"GetFileVersionInfoExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821504,"/size":80,"@id":"GetThreadPriorityBoost"}
@@ -9,7 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":502380,"/size":84,"@id":"IsGetApplicationRecoveryCallbackWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642992,"/size":248,"@id":"LoadVersionResource16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392816,"/size":176,"@id":"LocalUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844992,"/size":208,"@id":"MsiSetInternalUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844992,"/size":32,"@id":"MsiSetInternalUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398144,"/size":284,"@id":"OpenClassesRootInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400816,"/size":16,"@id":"PathMatchSpecW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38088,"/size":128,"@id":"RtlStringVPrintfWorkerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":790796,"/size":108,"@id":"Template_jj"}

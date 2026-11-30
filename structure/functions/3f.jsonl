@@ -1,11 +1,14 @@
 {"@id":"?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z","symbol_ids":["?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z"]}
 {"@id":"?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z","symbol_ids":["?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z"]}
+{"@id":"CopyFileExW$fin$0","symbol_ids":["CopyFileExW$fin$0"]}
 {"@id":"CreateTransientLocales","symbol_ids":["CreateTransientLocales"]}
 {"@id":"GetCommandLineA","symbol_ids":["GetCommandLineA"]}
 {"@id":"GetFileInformationByHandleEx","symbol_ids":["GetFileInformationByHandleEx"]}
 {"@id":"GetPackageContext","symbol_ids":["GetPackageContext"]}
+{"@id":"GetVolumeInformationA$fin$0","symbol_ids":["GetVolumeInformationA$fin$0"]}
 {"@id":"MapHalfKana","symbol_ids":["MapHalfKana"]}
 {"@id":"SetLastConsoleEventActive","symbol_ids":["SetLastConsoleEventActive"]}
 {"@id":"StrIsIntlEqualW","symbol_ids":["StrIsIntlEqualW"]}
 {"@id":"__imp_load_TermsrvOpenRegEntry","symbol_ids":["__imp_load_TermsrvOpenRegEntry"]}
 {"@id":"_invalid_parameter","symbol_ids":["_invalid_parameter"]}
+{"@id":"doexit","symbol_ids":["doexit"]}

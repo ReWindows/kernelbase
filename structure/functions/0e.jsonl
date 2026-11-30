@@ -1,8 +1,10 @@
-{"@id":"?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ","symbol_ids":["?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ"]}
+{"@id":"?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ","symbol_ids":["?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ","StateEnumerator<AtomSettingsItemFetcher>::EnumerateNextItem"]}
 {"@id":"?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ","symbol_ids":["?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ"]}
 {"@id":"?LastLiveSegment@@YAPEAGPEAGKH@Z","symbol_ids":["?LastLiveSegment@@YAPEAGPEAGKH@Z"]}
 {"@id":"CheckRestrictedLocaleList","symbol_ids":["CheckRestrictedLocaleList"]}
 {"@id":"GetLastError","symbol_ids":["GetLastError"]}
+{"@id":"GetSafeClsidOrAlternateClsid","symbol_ids":["GetSafeClsidOrAlternateClsid"]}
+{"@id":"IsoPrefixBrowserAppQualifierToName","symbol_ids":["IsoPrefixBrowserAppQualifierToName"]}
 {"@id":"PathAddExtensionW","symbol_ids":["PathAddExtensionW"]}
 {"@id":"PerfpCompareInstances","symbol_ids":["PerfpCompareInstances"]}
 {"@id":"PerfpFreeQuery","symbol_ids":["PerfpFreeQuery"]}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":255424,"/size":280,"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255424,"/size":273,"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":783192,"/size":168,"@id":"?GetOSMinVersion@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":838416,"/size":240,"@id":"BaseRegOpenClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453488,"/size":336,"@id":"GetCompressedFileSizeW"}
@@ -6,6 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":769456,"/size":160,"@id":"GetPackageId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236992,"/size":320,"@id":"PsspThunkWin32Nt_PROCESS_INFORMATION"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467552,"/size":16,"@id":"RegKrnGetTermsrvRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139104,"/size":592,"@id":"RegQueryValueExW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510784,"/size":104,"@id":"SHExpandEnvironmentStringsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452704,"/size":48,"@id":"SetSecurityDescriptorSacl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479544,"/size":216,"@id":"StringCbCatW"}

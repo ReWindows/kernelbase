@@ -9,4 +9,5 @@
 {"@id":"NlsWriteEtwEvent","symbol_ids":["NlsWriteEtwEvent"]}
 {"@id":"VirtualAllocExNuma","symbol_ids":["VirtualAllocExNuma"]}
 {"@id":"__imp_load_BasepProcessInvalidImage","symbol_ids":["__imp_load_BasepProcessInvalidImage"]}
+{"@id":"`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0","symbol_ids":["`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0"]}
 {"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath","symbol_ids":["ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath","ext_ms_win_shell_settingsync_l1_1_3_SettingSync_GetLocalBackupPath"]}
