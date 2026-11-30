@@ -1,8 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":504724,"/size":29,"@id":"BasepCopyFileCallbackOld$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449248,"/size":576,"@id":"CreateHardLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821008,"/size":21,"@id":"CreateIUriBuilder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397840,"/size":48,"@id":"DisableThreadLibraryCalls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":723456,"/size":240,"@id":"GetProcessImageFileNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414336,"/size":48,"@id":"GetThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502578,"/size":32,"@id":"GlobalFree$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344280,"/size":152,"@id":"InsertLegacyDecomposedCharacter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502256,"/size":32,"@id":"OutputDebugStringA$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733568,"/size":80,"@id":"PackageRelativeApplicationIdFromProductId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821920,"/size":32,"@id":"VE_CreateApplicationInformation2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484624,"/size":32,"@id":"__imp_load_RemoteRegEnumValueWrapper"}

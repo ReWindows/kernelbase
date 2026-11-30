@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":174192,"/size":224,"@id":"GetCPFileNameFromRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338000,"/size":128,"@id":"GetDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25344,"/size":64,"@id":"GetPackageOSMaxVersionTested"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818096,"/size":10,"@id":"GetStorageSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490596,"/size":92,"@id":"IsSHCoCreateInstanceWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":755392,"/size":80,"@id":"IsSideloadingPolicyApplied"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823536,"/size":96,"@id":"MFCreateDXSurfaceBuffer_Stub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102432,"/size":112,"@id":"NlsGetACPFromLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757072,"/size":208,"@id":"PerfIncrementULongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368208,"/size":64,"@id":"StrCmpIW"}

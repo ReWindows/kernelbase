@@ -1,10 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":820752,"/size":21,"@id":"CoInternetCombineUrlEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30436,"/size":224,"@id":"ConsoleCreateHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694168,"/size":76,"@id":"ConsoleIsCallerInLowbox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278284,"/size":52,"@id":"CopyOffloadIncapableStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378592,"/size":320,"@id":"EnumDeviceDrivers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395648,"/size":224,"@id":"ImpersonateNamedPipeClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500496,"/size":32,"@id":"LocalFree$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500373,"/size":34,"@id":"MergeLNFixedVerInfo$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134752,"/size":192,"@id":"OpenMutexW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461600,"/size":68,"@id":"PerfDeleteInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498448,"/size":11,"@id":"RasDialDlgW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395072,"/size":212,"@id":"RegDeleteValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":697824,"/size":96,"@id":"SetConsoleWindowInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483108,"/size":36,"@id":"__GSHandlerCheck"}
