@@ -1,17 +1,18 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7492,"/size":260,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@U3@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@53@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1373944,"/size":160,"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180784,"/size":1216,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1332324,"/size":120,"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830360,"/size":444,"@id":"BasepOpenShadowGlobalDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1490016,"/size":416,"@id":"FeatureTuningInitializeGlobals"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1135952,"/size":16,"@id":"GetOEMCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1371856,"/size":272,"@id":"GetPackageDependencyInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1225880,"/size":92,"@id":"GetPtrCalDataByEra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1172960,"/size":208,"@id":"PathCreateFromUrlAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1425504,"/size":64,"@id":"ReadConsoleOutputAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1331088,"/size":192,"@id":"RegisterStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1138864,"/size":112,"@id":"StrChrNIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1279680,"/size":272,"@id":"UrlIsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1542928,"/size":19,"@id":"WdiGetQueuedResolutionId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1272420,"/size":96,"@id":"`anonymous namespace'::ShouldBrokerFromAppApi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520008,"/size":128,"@id":"wil_details_NtQueryWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1375544,"/size":160,"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182192,"/size":1216,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1333988,"/size":120,"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796420,"/size":824,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_MuteVerboseTelemetry@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844584,"/size":444,"@id":"BasepOpenShadowGlobalDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1567604,"/size":460,"@id":"FeatureTuningInitializeGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1132816,"/size":16,"@id":"GetOEMCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1373456,"/size":272,"@id":"GetPackageDependencyInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1232760,"/size":92,"@id":"GetPtrCalDataByEra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1166208,"/size":208,"@id":"PathCreateFromUrlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1427104,"/size":64,"@id":"ReadConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1332752,"/size":192,"@id":"RegisterStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1135728,"/size":112,"@id":"StrChrNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1281328,"/size":272,"@id":"UrlIsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1620560,"/size":19,"@id":"WdiGetQueuedResolutionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1274068,"/size":96,"@id":"`anonymous namespace'::ShouldBrokerFromAppApi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471496,"/size":128,"@id":"wil_details_NtQueryWnfStateData"}

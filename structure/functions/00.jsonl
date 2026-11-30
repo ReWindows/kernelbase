@@ -1,7 +1,10 @@
+{"@id":"??$AddField@D@?$EventBuilder@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAAXPEBDW4Type@1@I@Z","symbol_ids":["??$AddField@D@?$EventBuilder@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAAXPEBDW4Type@1@I@Z"]}
+{"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
+{"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
 {"@id":"??1Activation_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1Activation_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"]}
 {"@id":"??1PackageFamily_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1PackageFamily_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"]}
-{"@id":"?ComputeSystemFlags@details@fc@@YA?AUComputeSystemFlagsResult@12@XZ","symbol_ids":["?ComputeSystemFlags@details@fc@@YA?AUComputeSystemFlagsResult@12@XZ"]}
 {"@id":"?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z"]}
+{"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","symbol_ids":["?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","wil::details::ReportUsageToServiceDirect"]}
 {"@id":"?ValidateProps@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAA_NIU_GUID@@AEBUStoredProps@23@@Z","symbol_ids":["?ValidateProps@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAA_NIU_GUID@@AEBUStoredProps@23@@Z"]}
 {"@id":"?_Log_Win32@in1diag3@details@wil@@YAXPEAXIPEBDK@Z","symbol_ids":["?_Log_Win32@in1diag3@details@wil@@YAXPEAXIPEBDK@Z"]}
 {"@id":"AppPolicyGetLifecycleManagement","symbol_ids":["AppPolicyGetLifecycleManagement"]}

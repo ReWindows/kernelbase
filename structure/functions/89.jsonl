@@ -18,3 +18,4 @@
 {"@id":"QuirkIsEnabledForPackage","symbol_ids":["QuirkIsEnabledForPackage"]}
 {"@id":"WerUICreate","symbol_ids":["WerUICreate"]}
 {"@id":"__imp_load_CompletePackagedProcessCreationEx","symbol_ids":["__imp_load_CompletePackagedProcessCreationEx"]}
+{"@id":"on_reload_change_tracking_list_changed","symbol_ids":["on_reload_change_tracking_list_changed"]}

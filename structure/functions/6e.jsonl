@@ -1,8 +1,10 @@
+{"@id":"??0registry_store@fc@@QEAA@V?$function@$$A6AJW4change_time@fc@@_KPEBX@Z@wistd@@V?$function@$$A6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z@3@V?$function@$$A6AXIW4__FC_Report_Kind@@IPEBDJPEAXV?$function@$$A6AJI@Z@wistd@@@Z@3@V?$function@$$A6AJI@Z@3@V?$function@$$A6AXXZ@3@V?$function@$$A6AJXZ@3@PEAUHKEY__@@@Z","symbol_ids":["??0registry_store@fc@@QEAA@V?$function@$$A6AJW4change_time@fc@@_KPEBX@Z@wistd@@V?$function@$$A6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z@3@V?$function@$$A6AXIW4__FC_Report_Kind@@IPEBDJPEAXV?$function@$$A6AJI@Z@wistd@@@Z@3@V?$function@$$A6AJI@Z@3@V?$function@$$A6AXXZ@3@V?$function@$$A6AJXZ@3@PEAUHKEY__@@@Z"]}
 {"@id":"?AdjustActivationToken@ExtendedPackagedAppContext@@AEAAJPEAX@Z","symbol_ids":["?AdjustActivationToken@ExtendedPackagedAppContext@@AEAAJPEAX@Z"]}
 {"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ","symbol_ids":["?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"]}
 {"@id":"?InsertGuid@StringBuilder@Common@@QEAAJKPEBU_GUID@@@Z","symbol_ids":["?InsertGuid@StringBuilder@Common@@QEAAJKPEBU_GUID@@@Z"]}
 {"@id":"?Log_HrIfMsg@in1diag3@details@wil@@YA_NPEAXIPEBDJ_N1ZZ","symbol_ids":["?Log_HrIfMsg@in1diag3@details@wil@@YA_NPEAXIPEBDJ_N1ZZ"]}
 {"@id":"?PsmStateChangeNotificationHandler@@YAXEPEAX0@Z","symbol_ids":["?PsmStateChangeNotificationHandler@@YAXEPEAX0@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AllocateUserPhysicalPages2","symbol_ids":["AllocateUserPhysicalPages2"]}
 {"@id":"BasepCopyFileCallbackOld$fin$0","symbol_ids":["BasepCopyFileCallbackOld$fin$0"]}
 {"@id":"CreateHardLinkW","symbol_ids":["CreateHardLinkW"]}

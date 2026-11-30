@@ -1,6 +1,7 @@
 {"@id":"??$ReportFailure_NtStatus@$02@details@wil@@YAJPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_NtStatus@$02@details@wil@@YAJPEAXIPEBD110J@Z"]}
 {"@id":"??$swap_wil@Uheap_buffer@details_abi@wil@@@wistd@@YAXAEAUheap_buffer@details_abi@wil@@0@Z","symbol_ids":["??$swap_wil@Uheap_buffer@details_abi@wil@@@wistd@@YAXAEAUheap_buffer@details_abi@wil@@0@Z"]}
 {"@id":"??1?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAA@XZ","symbol_ids":["??1?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAA@XZ"]}
+{"@id":"??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ","symbol_ids":["??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ"]}
 {"@id":"??1key_cache@TipRegistryStorage@details@tip2@@QEAA@XZ","symbol_ids":["??1key_cache@TipRegistryStorage@details@tip2@@QEAA@XZ"]}
 {"@id":"?CanonCombineSegs@@YAXPEAU_UrlParts@@@Z","symbol_ids":["?CanonCombineSegs@@YAXPEAU_UrlParts@@@Z"]}
 {"@id":"?Delete@TipRegistryStorage@details@tip2@@QEAAXIU_GUID@@@Z","symbol_ids":["?Delete@TipRegistryStorage@details@tip2@@QEAAXIU_GUID@@@Z"]}

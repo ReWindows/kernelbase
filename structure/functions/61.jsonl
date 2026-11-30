@@ -1,5 +1,6 @@
 {"@id":"??1config_info@details@fc@@QEAA@XZ","symbol_ids":["??1config_info@details@fc@@QEAA@XZ"]}
 {"@id":"??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z","symbol_ids":["??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z"]}
+{"@id":"??R?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEAAJXZ","symbol_ids":["??R?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEAAJXZ","??R?$__func@P6AXXZ$$A6AXXZ@__function@wistd@@UEAAXXZ"]}
 {"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","symbol_ids":["?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z","wil::details::ThreadFailureCallbackHolder::GetContextAndNotifyFailure"]}

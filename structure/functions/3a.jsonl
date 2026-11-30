@@ -15,7 +15,6 @@
 {"@id":"FindResourceW","symbol_ids":["FindResourceW"]}
 {"@id":"GetConsoleCommandHistoryLengthInternal","symbol_ids":["GetConsoleCommandHistoryLengthInternal"]}
 {"@id":"IsBasepReportFaultPresent","symbol_ids":["IsBasepReportFaultPresent","IsCheckForReadOnlyResourceFilterPresent","IsWerpGetDebuggerPresent","IsWerpLaunchAeDebugPresent"]}
-{"@id":"OnChangeSubscriptionsModified","symbol_ids":["OnChangeSubscriptionsModified"]}
 {"@id":"ParseUIntDownTempBuffer","symbol_ids":["ParseUIntDownTempBuffer"]}
 {"@id":"StrCmpCW","symbol_ids":["StrCmpCW"]}
 {"@id":"__imp_load_GetSecurityInfo","symbol_ids":["__imp_load_GetSecurityInfo"]}

@@ -1,4 +1,5 @@
 {"@id":"?<lambda_invoker_cdecl>@<lambda_5c328152646180ee288d1a9dd0b78bc9>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_5c328152646180ee288d1a9dd0b78bc9>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
+{"@id":"??0?$wnf_subscription_state@Uon_last_process_promotion_payload@fc@@@details@wil@@QEAA@$$QEAV?$function@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@wistd@@@Z","symbol_ids":["??0?$wnf_subscription_state@Uon_last_process_promotion_payload@fc@@@details@wil@@QEAA@$$QEAV?$function@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@wistd@@@Z"]}
 {"@id":"?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z","symbol_ids":["?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_SRCacheNotInitializedMeansNotFound@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_SRCacheNotInitializedMeansNotFound@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z","symbol_ids":["?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"]}
@@ -11,4 +12,5 @@
 {"@id":"SetProtocolProperty","symbol_ids":["SetProtocolProperty"]}
 {"@id":"UrlApplySchemeA","symbol_ids":["UrlApplySchemeA"]}
 {"@id":"__imp_load_CreateDesktopAppXActivationInfo","symbol_ids":["__imp_load_CreateDesktopAppXActivationInfo"]}
+{"@id":"on_change_subscriptions_modified","symbol_ids":["on_change_subscriptions_modified"]}
 {"@id":"unorm2_isNormalized","symbol_ids":["unorm2_isNormalized"]}

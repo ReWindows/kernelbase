@@ -3,7 +3,6 @@
 {"@id":"?Get@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
 {"@id":"?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z","symbol_ids":["?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"]}
 {"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"]}
-{"@id":"?enumerate_configs@registry_store@fc@@AEAAJPEAUHKEY__@@W4feature_flags@2@AEAV?$vector_nothrow@Uconfig@fc@@@2@@Z","symbol_ids":["?enumerate_configs@registry_store@fc@@AEAAJPEAUHKEY__@@W4feature_flags@2@AEAV?$vector_nothrow@Uconfig@fc@@@2@@Z"]}
 {"@id":"ConvertDefaultLocale","symbol_ids":["ConvertDefaultLocale"]}
 {"@id":"CreatePrivateObjectSecurityWithMultipleInheritance","symbol_ids":["CreatePrivateObjectSecurityWithMultipleInheritance"]}
 {"@id":"DsaDisableUpdates","symbol_ids":["DsaDisableUpdates","DsaEnableUpdates"]}

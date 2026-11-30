@@ -5,7 +5,6 @@
 {"@id":"?StopActivity@AppxIntegrityCheck@ProcessCreationTraceProvider@@MEAAXXZ","symbol_ids":["?StopActivity@AppxIntegrityCheck@ProcessCreationTraceProvider@@MEAAXXZ","ProcessCreationTraceProvider::AppxIntegrityCheck::StopActivity"]}
 {"@id":"?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z","symbol_ids":["?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z"]}
 {"@id":"?notify@failure_subscription_manager@details@wil@@QEAA?AUWilFailureReportInformation@@KAEBUWilFailureReport@@KK@Z","symbol_ids":["?notify@failure_subscription_manager@details@wil@@QEAA?AUWilFailureReportInformation@@KAEBUWilFailureReport@@KK@Z","wil::details::failure_subscription_manager::notify"]}
-{"@id":"?wIIDFromString@@YAJPEBGPEAU_GUID@@@Z","symbol_ids":["?wIIDFromString@@YAJPEBGPEAU_GUID@@@Z"]}
 {"@id":"BasepAddPrefixAlias","symbol_ids":["BasepAddPrefixAlias"]}
 {"@id":"FindNextStorageTypeEx","symbol_ids":["FindNextStorageTypeEx"]}
 {"@id":"FormatApplicationUserModelId","symbol_ids":["FormatApplicationUserModelId"]}

@@ -8,6 +8,7 @@
 {"@id":"?PathMatchSpecHelper@@YAHPEBD0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBD0K@Z"]}
 {"@id":"?RecordFeatureError@FeatureStateData@details_abi@wil@@QEAA_NIAEBUFEATURE_ERROR@@@Z","symbol_ids":["?RecordFeatureError@FeatureStateData@details_abi@wil@@QEAA_NIAEBUFEATURE_ERROR@@@Z"]}
 {"@id":"?Verify@_REDIRECTION_DLL@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_REDIRECTION_DLL@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
+{"@id":"?_Doraise@bad_alloc@stdext@@MEBAXXZ","symbol_ids":["?_Doraise@bad_alloc@stdext@@MEBAXXZ"]}
 {"@id":"AppXCheckPplSupport","symbol_ids":["AppXCheckPplSupport"]}
 {"@id":"ConstructKernelKeyPath","symbol_ids":["ConstructKernelKeyPath"]}
 {"@id":"DeletePersistedRegistryValue","symbol_ids":["DeletePersistedRegistryValue"]}

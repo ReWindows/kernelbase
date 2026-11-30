@@ -5,6 +5,7 @@
 {"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBG0K@Z"]}
 {"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"]}
 {"@id":"?SetExeLocation@ExtendedPackagedAppContext@@QEAAJPEBG@Z","symbol_ids":["?SetExeLocation@ExtendedPackagedAppContext@@QEAAJPEBG@Z"]}
+{"@id":"?get_change_tracking_list_wnf@details@fc@@YAJW4change_time@2@PEA_NPEA_KPEAPEAX@Z","symbol_ids":["?get_change_tracking_list_wnf@details@fc@@YAJW4change_time@2@PEA_NPEA_KPEAPEAX@Z"]}
 {"@id":"?set_locked_until_reboot@registry_store@fc@@QEAAXI@Z","symbol_ids":["?set_locked_until_reboot@registry_store@fc@@QEAAXI@Z"]}
 {"@id":"?u64toa@internal@rapidjson@@YAPEAD_KPEAD@Z","symbol_ids":["?u64toa@internal@rapidjson@@YAPEAD_KPEAD@Z"]}
 {"@id":"BasepGetEdpFileCopyAction","symbol_ids":["BasepGetEdpFileCopyAction"]}
@@ -15,7 +16,6 @@
 {"@id":"GetProcessInformation","symbol_ids":["GetProcessInformation"]}
 {"@id":"HviIsAnyHypervisorPresent","symbol_ids":["HviIsAnyHypervisorPresent"]}
 {"@id":"ObjectOpenAuditAlarmW","symbol_ids":["ObjectOpenAuditAlarmW"]}
-{"@id":"OnReloadFeatureTuningTrackingKeyChanged","symbol_ids":["OnReloadFeatureTuningTrackingKeyChanged"]}
 {"@id":"OpenEventW","symbol_ids":["OpenEventW"]}
 {"@id":"OpenProcessToken","symbol_ids":["OpenProcessToken"]}
 {"@id":"PathIsUNCEx","symbol_ids":["PathIsUNCEx"]}

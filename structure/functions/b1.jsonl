@@ -3,6 +3,7 @@
 {"@id":"??1?$out_param_t@V?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$out_param_t@V?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@@details@wil@@QEAA@XZ"]}
 {"@id":"?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z","symbol_ids":["?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z"]}
 {"@id":"?GetAlternatePathForLoader@ProcessPackageGraphEntry@ARI@@QEBAPEBGXZ","symbol_ids":["?GetAlternatePathForLoader@ProcessPackageGraphEntry@ARI@@QEBAPEBGXZ"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPFixCorruptData@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPFixCorruptData@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?Return_NtStatusMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ","symbol_ids":["?Return_NtStatusMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"]}
 {"@id":"AreThereVisibleLogoffScriptsInternal","symbol_ids":["AreThereVisibleLogoffScriptsInternal"]}
 {"@id":"CharNextA","symbol_ids":["CharNextA"]}
