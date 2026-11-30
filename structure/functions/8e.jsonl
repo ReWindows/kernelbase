@@ -44,6 +44,7 @@
 {"@id":"McGenEventRegister_EventRegister","symbol_ids":["McGenEventRegister_EventRegister"]}
 {"@id":"NCryptCreateClaim","symbol_ids":["NCryptCreateClaim"]}
 {"@id":"NetInfo_UpdateNetworkProperties","symbol_ids":["NetInfo_UpdateNetworkProperties"]}
+{"@id":"PpfUnlock","symbol_ids":["PpfUnlock"]}
 {"@id":"PrivateExtractIconsW","symbol_ids":["PrivateExtractIconsW"]}
 {"@id":"PropVariantToInt16","symbol_ids":["PropVariantToInt16"]}
 {"@id":"RatingAccessDeniedDialog2W","symbol_ids":["RatingAccessDeniedDialog2W"]}

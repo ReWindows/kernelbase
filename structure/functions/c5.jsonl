@@ -46,6 +46,7 @@
 {"@id":"PTOpenProviderEx","symbol_ids":["PTOpenProviderEx"]}
 {"@id":"PeerGraphStartup","symbol_ids":["PeerGraphStartup","PeerGroupStartup"]}
 {"@id":"PeerPnrpResolve","symbol_ids":["PeerPnrpResolve"]}
+{"@id":"PpfLogIteratorGetCurrent","symbol_ids":["PpfLogIteratorGetCurrent"]}
 {"@id":"QueryServiceLockStatusW","symbol_ids":["QueryServiceLockStatusW"]}
 {"@id":"RegDeleteKeyExA","symbol_ids":["RegDeleteKeyExA"]}
 {"@id":"RpcBindingServerFromClient","symbol_ids":["RpcBindingServerFromClient","RpcSsGetContextBinding"]}

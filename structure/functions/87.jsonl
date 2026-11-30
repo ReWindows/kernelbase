@@ -64,6 +64,7 @@
 {"@id":"PSPropertyBag_WriteULONGLONG","symbol_ids":["PSPropertyBag_WriteULONGLONG"]}
 {"@id":"PathGetCharTypeW","symbol_ids":["PathGetCharTypeW"]}
 {"@id":"PeerIdentityGetCryptKey","symbol_ids":["PeerIdentityGetCryptKey"]}
+{"@id":"PpfLogIteratorTryGetNext","symbol_ids":["PpfLogIteratorTryGetNext"]}
 {"@id":"PropVariantToUInt16","symbol_ids":["PropVariantToUInt16"]}
 {"@id":"RIL_GetUiccServiceState","symbol_ids":["RIL_GetUiccServiceState"]}
 {"@id":"RegConnectRegistryW","symbol_ids":["RegConnectRegistryW"]}

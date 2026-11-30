@@ -13,6 +13,7 @@
 {"@id":"EnterprisePolicyManagerStore_GetProviderContextSidAreaPolicyValue","symbol_ids":["EnterprisePolicyManagerStore_GetProviderContextSidAreaPolicyValue"]}
 {"@id":"FreeInterfaceDnsSettings","symbol_ids":["FreeInterfaceDnsSettings"]}
 {"@id":"FveCertIsValidCertInfo","symbol_ids":["FveCertIsValidCertInfo"]}
+{"@id":"FveGetAuthMethodGuids","symbol_ids":["FveGetAuthMethodGuids"]}
 {"@id":"GetPackageFamilyNameFromProgId","symbol_ids":["GetPackageFamilyNameFromProgId"]}
 {"@id":"GlobalHandle","symbol_ids":["GlobalHandle"]}
 {"@id":"InstallApplication","symbol_ids":["InstallApplication"]}

@@ -21,6 +21,7 @@
 {"@id":"DrtGetEventData","symbol_ids":["DrtGetEventData"]}
 {"@id":"DsCheckConstraint","symbol_ids":["DsCheckConstraint"]}
 {"@id":"EvtSetChannelConfigProperty","symbol_ids":["EvtSetChannelConfigProperty"]}
+{"@id":"FveGetAuthMethodInformation","symbol_ids":["FveGetAuthMethodInformation"]}
 {"@id":"FveOpenVolumeW","symbol_ids":["FveOpenVolumeW","TakeOwnershipOnFolder"]}
 {"@id":"FwBinariesFree","symbol_ids":["FwBinariesFree"]}
 {"@id":"GdipCreateBitmapFromResource","symbol_ids":["GdipCreateBitmapFromResource"]}

@@ -46,6 +46,7 @@
 {"@id":"PSGetValueAndPath","symbol_ids":["PSGetValueAndPath"]}
 {"@id":"PathCchCanonicalizeEx","symbol_ids":["PathCchCanonicalizeEx"]}
 {"@id":"PlayEnhMetaFile","symbol_ids":["PlayEnhMetaFile"]}
+{"@id":"PpfGetPredictions","symbol_ids":["PpfGetPredictions"]}
 {"@id":"QuirkIsEnabledForPackage3","symbol_ids":["QuirkIsEnabledForPackage3"]}
 {"@id":"RIL_OpenUiccLogicalChannel","symbol_ids":["RIL_OpenUiccLogicalChannel"]}
 {"@id":"ReadConsoleW","symbol_ids":["ReadConsoleW"]}

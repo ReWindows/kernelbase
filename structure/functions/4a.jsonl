@@ -48,6 +48,7 @@
 {"@id":"NdrCStdStubBuffer2_Release","symbol_ids":["NdrCStdStubBuffer2_Release","NdrCStdStubBuffer_Release"]}
 {"@id":"PdcNotificationClientRegister","symbol_ids":["PdcNotificationClientRegister"]}
 {"@id":"PeerGraphSendData","symbol_ids":["PeerGraphSendData","PeerGroupSendData"]}
+{"@id":"PpfCreatePpfEventLogFromTcgLog","symbol_ids":["PpfCreatePpfEventLogFromTcgLog"]}
 {"@id":"RtlInitializeGenericTable2","symbol_ids":["RtlInitializeGenericTable2"]}
 {"@id":"RtlReallocateUnicodeString","symbol_ids":["RtlReallocateUnicodeString"]}
 {"@id":"SHCombineMultipleConditions","symbol_ids":["SHCombineMultipleConditions"]}
