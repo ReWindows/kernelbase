@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":991496,"/size":188,"@id":"??$FormatResourceId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598696,"/size":56,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310288,"/size":157,"@id":"?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289300,"/size":366,"@id":"?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548584,"/size":192,"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":985812,"/size":1100,"@id":"?Open@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13460,"/size":60,"@id":"?WerpStringOnlyContainsChars@@YAHPEBG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519968,"/size":44,"@id":"CloseStateChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462736,"/size":188,"@id":"ConnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1129136,"/size":51,"@id":"LookupAccountSidA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929312,"/size":336,"@id":"RegRestoreKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1046870,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594465,"/size":139,"@id":"__imp_load_BasepReleaseAppXContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1009520,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":989304,"/size":188,"@id":"??$FormatResourceId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594472,"/size":56,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166544,"/size":157,"@id":"?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299028,"/size":366,"@id":"?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543016,"/size":192,"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":983620,"/size":1100,"@id":"?Open@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13828,"/size":60,"@id":"?WerpStringOnlyContainsChars@@YAHPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518752,"/size":44,"@id":"CloseStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465680,"/size":188,"@id":"ConnectNamedPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1125664,"/size":51,"@id":"LookupAccountSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927120,"/size":336,"@id":"RegRestoreKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044678,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590241,"/size":139,"@id":"__imp_load_BasepReleaseAppXContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1007328,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >::NotifyFailure"}

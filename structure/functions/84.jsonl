@@ -1,5 +1,6 @@
 {"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCchPrintfA@@YAJPEAD_KPEBDZZ","StringCchPrintfA"]}
 {"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z","symbol_ids":["?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"]}
+{"@id":"BaseRegUnLoadKeyInternal","symbol_ids":["BaseRegUnLoadKeyInternal"]}
 {"@id":"BasepGetConsoleHost","symbol_ids":["BasepGetConsoleHost"]}
 {"@id":"FindNLSStringEx","symbol_ids":["FindNLSStringEx","SortFindString"]}
 {"@id":"GetApplicationURL","symbol_ids":["GetApplicationURL","SHStrDupW","UiaHostProviderFromHwnd","WMCreateWriter"]}

@@ -15,7 +15,6 @@
 {"@id":"GetOverlappedResult","symbol_ids":["GetOverlappedResult"]}
 {"@id":"InternalGetWindowText","symbol_ids":["InternalGetWindowText"]}
 {"@id":"IsBaseCheckElevationPresent","symbol_ids":["IsBaseCheckElevationPresent","IsBaseDestroyVDMEnvironmentPresent","IsBaseElevationPostProcessingPresent","IsBaseIsDosApplicationPresent","IsBaseUpdateVDMEntryPresent","IsBaseWriteErrorElevationRequiredEventPresent","IsBasepAppContainerEnvironmentExtensionPresent","IsBasepAppXExtensionPresent","IsBasepCheckWebBladeHashesPresent","IsBasepCheckWinSaferRestrictionsPresent","IsBasepConstructSxsCreateProcessMessagePresent","IsBasepFreeAppCompatDataPresent","IsBasepGetAppCompatDataPresent","IsBasepInitAppCompatDataPresent","IsBasepIsProcessAllowedPresent","IsBasepProcessInvalidImagePresent","IsBasepQueryAppCompatPresent","IsBasepQueryModuleChpeSettingsPresent","IsBasepReleaseSxsCreateProcessUtilityStructPresent","IsNtVdm64CreateProcessInternalWPresent","IsRaiseInvalid16BitExeErrorPresent"]}
-{"@id":"LocalBaseRegGetKeySecurity","symbol_ids":["LocalBaseRegGetKeySecurity"]}
 {"@id":"NetSetupCommit","symbol_ids":["NetSetupCommit","NetSetupCreateObject","NetSetupDeleteObject","NetSetupGetObjectProperties","NetSetupGetObjectPropertyKeys","NetSetupGetObjects","NetSetupSerializeFilter","NetSetupSetObjectProperties","NetSetupValidateTransaction"]}
 {"@id":"RegCreateKeyExW","symbol_ids":["RegCreateKeyExW","RegCreateKeyTransactedW"]}
 {"@id":"StrCatBuffA","symbol_ids":["StrCatBuffA"]}

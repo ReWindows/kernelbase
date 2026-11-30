@@ -13,7 +13,6 @@
 {"@id":"DeleteFiber$fin$0","symbol_ids":["DeleteFiber$fin$0"]}
 {"@id":"GetDirOfFile","symbol_ids":["GetDirOfFile"]}
 {"@id":"HasPolicyForegroundProcessingCompletedInternal","symbol_ids":["HasPolicyForegroundProcessingCompletedInternal"]}
-{"@id":"LocalBaseRegQueryMultipleValues2","symbol_ids":["LocalBaseRegQueryMultipleValues2"]}
 {"@id":"LocalFileTimeToFileTime","symbol_ids":["LocalFileTimeToFileTime"]}
 {"@id":"McTemplateU0qj_EtwEventWriteTransfer","symbol_ids":["McTemplateU0qj_EtwEventWriteTransfer"]}
 {"@id":"SHRegCreateUSKeyA","symbol_ids":["SHRegCreateUSKeyA"]}

@@ -5,7 +5,6 @@
 {"@id":"GetThreadLocale","symbol_ids":["GetThreadLocale"]}
 {"@id":"InitPropVariantFromBuffer","symbol_ids":["InitPropVariantFromBuffer","InitVariantFromBuffer","InitVariantFromResource"]}
 {"@id":"IsCharUpperW","symbol_ids":["IsCharUpperW"]}
-{"@id":"LocalBaseRegRestoreKey","symbol_ids":["LocalBaseRegRestoreKey"]}
 {"@id":"MapViewOfFileFromApp","symbol_ids":["MapViewOfFileFromApp"]}
 {"@id":"PssQuerySnapshot","symbol_ids":["PssQuerySnapshot"]}
 {"@id":"RegSetKeyValueW","symbol_ids":["RegSetKeyValueW"]}

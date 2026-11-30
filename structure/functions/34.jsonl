@@ -12,6 +12,7 @@
 {"@id":"HeapUnlock","symbol_ids":["HeapUnlock"]}
 {"@id":"InternetTimeFromSystemTimeA","symbol_ids":["InternetTimeFromSystemTimeA"]}
 {"@id":"NlsClearUserOverrides","symbol_ids":["NlsClearUserOverrides"]}
+{"@id":"OpenPerformanceDataInternal","symbol_ids":["OpenPerformanceDataInternal"]}
 {"@id":"PerfpRegisterEventProvider","symbol_ids":["PerfpRegisterEventProvider"]}
 {"@id":"QuirkGetData2","symbol_ids":["QuirkGetData2"]}
 {"@id":"RegOpenKeyExW","symbol_ids":["RegOpenKeyExW"]}
