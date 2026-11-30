@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":97952,"/size":124,"@id":"CreateStateSubcontainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427232,"/size":160,"@id":"GetFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434864,"/size":256,"@id":"GetProcessMemoryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928256,"/size":26,"@id":"HostNameToPunycode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928288,"/size":26,"@id":"HostNameToPunycode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424352,"/size":48,"@id":"IS_DBCS_ENABLED"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25152,"/size":272,"@id":"InternetTimeFromSystemTimeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":907437,"/size":53,"@id":"IsGlobalDeviceMap$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521056,"/size":608,"@id":"RegCopyTreeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521088,"/size":608,"@id":"RegCopyTreeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":892628,"/size":156,"@id":"RemoveHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725408,"/size":112,"@id":"StrDupA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378560,"/size":96,"@id":"SwitchedRegCloseKeyNoRaiseUMException_WinBLUE"}

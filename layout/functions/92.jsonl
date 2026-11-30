@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":911248,"/size":788,"@id":"FindFirstStreamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440592,"/size":416,"@id":"SetFileAttributesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28544,"/size":60,"@id":"UnsubscribeStateChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479648,"/size":240,"@id":"UpdatePackageStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479680,"/size":240,"@id":"UpdatePackageStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":838752,"/size":64,"@id":"UpdatePackageStatusForUserSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526800,"/size":15,"@id":"UuidCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526864,"/size":15,"@id":"UuidCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":798272,"/size":40,"@id":"WriteConsoleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555159,"/size":12,"@id":"__imp_load_DsGetDomainControllerInfoWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555207,"/size":12,"@id":"__imp_load_DsGetDomainControllerInfoWWorker"}

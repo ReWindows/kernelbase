@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":835832,"/size":188,"@id":"?EtwDynamicPropertiesError@ReservedForLocalUse@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401304,"/size":199,"@id":"?_SetStr@ShStrA@@AEAAJPEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432800,"/size":48,"@id":"AddRefActCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459588,"/size":696,"@id":"CleanLocaleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459620,"/size":696,"@id":"CleanLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":893424,"/size":432,"@id":"ClearCommError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":894976,"/size":224,"@id":"GetCommModemStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490016,"/size":112,"@id":"GetDiskFreeSpaceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925936,"/size":18,"@id":"PSGetPropertyKeyFromName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925856,"/size":16,"@id":"PSPropertyBag_ReadPOINTS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490048,"/size":112,"@id":"GetDiskFreeSpaceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925824,"/size":18,"@id":"PSGetPropertyKeyFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925984,"/size":16,"@id":"PSPropertyBag_ReadPOINTS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":817472,"/size":96,"@id":"PsmGetKeyFromProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29376,"/size":80,"@id":"PssFreeSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97104,"/size":224,"@id":"ReadStateContainerValue"}

@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54368,"/size":124,"@id":"AllocTables"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146368,"/size":320,"@id":"BaseDllMapResourceIdW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":919200,"/size":76,"@id":"BasepUnInitComputerNameCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924080,"/size":25,"@id":"D3DKMTAdjustFullscreenGamma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924128,"/size":25,"@id":"D3DKMTAdjustFullscreenGamma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706784,"/size":112,"@id":"DsMakePasswordCredentialsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920616,"/size":388,"@id":"ExtractClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":794608,"/size":48,"@id":"FillConsoleOutputCharacterW"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":151424,"/size":176,"@id":"PathFindFileNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261840,"/size":80,"@id":"RegCreateKeyExW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":896848,"/size":240,"@id":"SetCommConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558387,"/size":12,"@id":"__imp_load_CompleteAppExecutionAliasProcessCreation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562999,"/size":22,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558435,"/size":12,"@id":"__imp_load_CompleteAppExecutionAliasProcessCreation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563047,"/size":22,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}

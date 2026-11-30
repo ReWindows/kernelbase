@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":915216,"/size":96,"@id":"GuardCheckLongJumpTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147552,"/size":299,"@id":"PathMatchSingleSpec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":813392,"/size":240,"@id":"RegRestoreKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544240,"/size":112,"@id":"SetCurrentDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544288,"/size":112,"@id":"SetCurrentDirectoryA"}

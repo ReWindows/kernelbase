@@ -6,11 +6,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":889447,"/size":35,"@id":"Beep$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151952,"/size":96,"@id":"ChrCmpIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920020,"/size":596,"@id":"CreateMultipartUserClassKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525376,"/size":6,"@id":"GetBatteryStatusText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525408,"/size":6,"@id":"GetBatteryStatusText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704144,"/size":80,"@id":"GetNextFgPolicyRefreshInfoInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48832,"/size":288,"@id":"KernelBaseDllInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201048,"/size":940,"@id":"NlsUpdateCacheInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805424,"/size":96,"@id":"PathRemoveFileSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927040,"/size":16,"@id":"SHGetFolderPathAndSubDirW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927072,"/size":16,"@id":"SHGetFolderPathAndSubDirW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":797536,"/size":112,"@id":"SetConsoleInputExeNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485104,"/size":112,"@id":"UrlGetLocationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485136,"/size":112,"@id":"UrlGetLocationW"}

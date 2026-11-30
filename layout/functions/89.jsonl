@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":825920,"/size":36,"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115104,"/size":856,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792000,"/size":48,"@id":"BasepTpIoCleanupCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928656,"/size":15,"@id":"CreateURLMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928624,"/size":15,"@id":"CreateURLMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":879504,"/size":48,"@id":"EnumResourceTypesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15504,"/size":208,"@id":"FoldStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":727376,"/size":80,"@id":"IsCharSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250848,"/size":464,"@id":"LoadLibraryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247232,"/size":608,"@id":"LocalBaseRegEnumKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526144,"/size":7,"@id":"MSOOBE_DisplayUI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466784,"/size":96,"@id":"QuirkIsEnabledForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526208,"/size":7,"@id":"MSOOBE_DisplayUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466816,"/size":96,"@id":"QuirkIsEnabledForPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":929808,"/size":20,"@id":"WerUICreate"}

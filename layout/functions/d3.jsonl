@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":868728,"/size":172,"@id":"?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_DUMP_COLLECTION@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":917132,"/size":228,"@id":"BaseSetNameInReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526944,"/size":9,"@id":"CM_Is_Dock_Station_Present"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526992,"/size":9,"@id":"CM_Is_Dock_Station_Present"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178160,"/size":120,"@id":"GetLocHashNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470384,"/size":16,"@id":"GetUnicodeStringToEightBitStringRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470416,"/size":16,"@id":"GetUnicodeStringToEightBitStringRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265536,"/size":32,"@id":"IsTimeZoneRedirectionEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387072,"/size":192,"@id":"LockFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":806560,"/size":96,"@id":"PathGetArgsA"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":353600,"/size":288,"@id":"SetWaitableTimerEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726892,"/size":228,"@id":"UnicodeFromAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401008,"/size":64,"@id":"VirtualQueryEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567543,"/size":69,"@id":"_PrivCopyOffloadCapable$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550936,"/size":120,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563094,"/size":22,"@id":"`WerpGetHeapHandle'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567591,"/size":69,"@id":"_PrivCopyOffloadCapable$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550984,"/size":120,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563142,"/size":22,"@id":"`WerpGetHeapHandle'::`1'::fin$0"}
