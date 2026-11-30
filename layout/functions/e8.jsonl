@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6264,"/size":116,"@id":"GetSubKeyCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442784,"/size":112,"@id":"GetSystemDefaultLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412256,"/size":64,"@id":"IdnToAscii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820384,"/size":128,"@id":"PSPropertyBag_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820416,"/size":96,"@id":"PSPropertyBag_ReadStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641216,"/size":208,"@id":"PathCchStripPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480320,"/size":48,"@id":"RefreshPolicyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481872,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213668,"/size":208,"@id":"StringCchCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819872,"/size":64,"@id":"WSDXMLBuildAnyForSingleElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826320,"/size":128,"@id":"WSDXMLBuildAnyForSingleElement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487504,"/size":32,"@id":"__imp_load_GetApplicationRecoveryCallbackWorker"}

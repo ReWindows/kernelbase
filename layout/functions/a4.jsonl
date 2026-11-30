@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":455296,"/size":16,"@id":"FindCloseChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299984,"/size":688,"@id":"FindNextFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395696,"/size":48,"@id":"GetThreadPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498656,"/size":65536,"@id":"HttpIsHostHstsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498624,"/size":64,"@id":"HttpIsHostHstsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221200,"/size":368,"@id":"PathCommonPrefixW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":771348,"/size":252,"@id":"PerfpWildcardMatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362832,"/size":208,"@id":"RegDeleteKeyExInternalW"}
