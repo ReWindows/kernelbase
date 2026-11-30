@@ -1,12 +1,11 @@
 {"@id":"??$Allocate@E@ARI@@YAPEAE_K@Z","symbol_ids":["??$Allocate@E@ARI@@YAPEAE_K@Z"]}
-{"@id":"??$save_value@G@details@tson@@YAJAEAVjson_writer@01@PEAGG@Z","symbol_ids":["??$save_value@G@details@tson@@YAJAEAVjson_writer@01@PEAGG@Z"]}
 {"@id":"?AddStateNameToList@StateChangeNotification@@CAJU_WNF_STATE_NAME@@PEAVStateSpace@@@Z","symbol_ids":["?AddStateNameToList@StateChangeNotification@@CAJU_WNF_STATE_NAME@@PEAVStateSpace@@@Z"]}
 {"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z","symbol_ids":["?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"]}
 {"@id":"?Get@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
 {"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ","symbol_ids":["?GetCurrentModuleName@details@wil@@YAPEBDXZ"]}
 {"@id":"?GetHResultFromError@Common@@YAJK@Z","symbol_ids":["?GetHResultFromError@Common@@YAJK@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z","symbol_ids":["?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z","_PrivOpenRelativeUSKeyW"]}
+{"@id":"?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","wil_details_FeatureReporting_IncrementOpportunityInCache"]}
 {"@id":"AddConsoleAliasA","symbol_ids":["AddConsoleAliasA"]}
 {"@id":"ConsoleCleanupConnectionState","symbol_ids":["ConsoleCleanupConnectionState"]}
 {"@id":"DaxLookasideOpenImpl","symbol_ids":["DaxLookasideOpenImpl"]}

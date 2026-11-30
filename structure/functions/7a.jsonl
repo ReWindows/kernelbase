@@ -1,12 +1,10 @@
-{"@id":"??1ProcessTestData@details@tip@@QEAA@XZ","symbol_ids":["??1ProcessTestData@details@tip@@QEAA@XZ"]}
 {"@id":"?CheckIfExists@StateChangeNotification@@SAJPEAVStateSpace@@PEAH@Z","symbol_ids":["?CheckIfExists@StateChangeNotification@@SAJPEAVStateSpace@@PEAH@Z","StateChangeNotification::CheckIfExists"]}
 {"@id":"?Contract@URL_STRING@@QEAAXH@Z","symbol_ids":["?Contract@URL_STRING@@QEAAXH@Z","URL_STRING::Contract"]}
 {"@id":"?DoesDynamicPackageGraphEntryFlagMatchFilter@ReservedForLocalUse@@YA_NI_N@Z","symbol_ids":["?DoesDynamicPackageGraphEntryFlagMatchFilter@ReservedForLocalUse@@YA_NI_N@Z"]}
 {"@id":"?DropImpersonation@AutoNoImpersonateDuringScope@Common@@QEAAJXZ","symbol_ids":["?DropImpersonation@AutoNoImpersonateDuringScope@Common@@QEAAJXZ"]}
 {"@id":"?FeedMkServer@URL@@AEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedMkServer@URL@@AEAAXPEAVURL_STRING@@@Z"]}
 {"@id":"?SHUrlEscape@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHUrlEscape@@YAJPEBGPEAVShStrW@@K@Z","SHUrlEscape"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TipCrashAwarenessFix@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TipCrashAwarenessFix@@@details@wil@@QEAA_NXZ"]}
-{"@id":"?_get_root_key@TipRegistryAggregateResultsStorage@details@tip@@CA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@XZ","symbol_ids":["?_get_root_key@TipRegistryAggregateResultsStorage@details@tip@@CA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@XZ"]}
+{"@id":"?wil_details_RecordFeatureUsageReporting@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_RecordFeatureUsageReporting@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z"]}
 {"@id":"CreateProcessInternalA","symbol_ids":["CreateProcessInternalA"]}
 {"@id":"DeleteFileW","symbol_ids":["DeleteFileW"]}
 {"@id":"EmptyWorkingSet","symbol_ids":["EmptyWorkingSet","K32EmptyWorkingSet"]}

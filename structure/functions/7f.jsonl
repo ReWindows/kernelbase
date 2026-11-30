@@ -1,5 +1,3 @@
-{"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAB@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAB@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"BaseCopyStream","symbol_ids":["BaseCopyStream"]}
 {"@id":"BasepIsDebugPortPresent","symbol_ids":["BasepIsDebugPortPresent"]}
 {"@id":"ConvertTimeZoneMuiStrings","symbol_ids":["ConvertTimeZoneMuiStrings"]}
@@ -12,12 +10,9 @@
 {"@id":"PackageFamilyNameFromProductId","symbol_ids":["PackageFamilyNameFromProductId"]}
 {"@id":"PathCchAddExtension","symbol_ids":["PathCchAddExtension"]}
 {"@id":"PerfSetULongLongCounterValue","symbol_ids":["PerfSetULongLongCounterValue"]}
-{"@id":"RtlSleepConditionVariableSRW","symbol_ids":["RtlSleepConditionVariableSRW"]}
-{"@id":"RunningInSystem","symbol_ids":["RunningInSystem"]}
 {"@id":"SetFileSecurityW","symbol_ids":["SetFileSecurityW"]}
 {"@id":"SetSystemTimeAdjustment","symbol_ids":["SetSystemTimeAdjustment"]}
 {"@id":"StrToIntA","symbol_ids":["StrToIntA"]}
-{"@id":"TipInitializeGlobals","symbol_ids":["TipInitializeGlobals"]}
 {"@id":"UrlEscapeW","symbol_ids":["UrlEscapeW","UrlUnescapeW"]}
 {"@id":"u_errorName","symbol_ids":["u_errorName"]}
 {"@id":"wvnsprintfW","symbol_ids":["wvnsprintfW"]}

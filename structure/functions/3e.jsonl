@@ -1,10 +1,9 @@
-{"@id":"??$_Emplace_reallocate@UTestIdentifier@details@tip@@@?$vector@UTestIdentifier@details@tip@@U?$allocator@UTestIdentifier@details@tip@@@details_abi@3@@std@@QEAAPEAUTestIdentifier@details@tip@@QEAU234@$$QEAU234@@Z","symbol_ids":["??$_Emplace_reallocate@UTestIdentifier@details@tip@@@?$vector@UTestIdentifier@details@tip@@U?$allocator@UTestIdentifier@details@tip@@@details_abi@3@@std@@QEAAPEAUTestIdentifier@details@tip@@QEAU234@$$QEAU234@@Z"]}
 {"@id":"?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z","symbol_ids":["?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z"]}
 {"@id":"?OpenMappingsRegistryKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@PEAG@Z","symbol_ids":["?OpenMappingsRegistryKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@PEAG@Z","AppContainerRegistration::OpenMappingsRegistryKey"]}
 {"@id":"?ResultFromKnownLastError@@YAJXZ","symbol_ids":["?ResultFromKnownLastError@@YAJXZ"]}
 {"@id":"?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z","symbol_ids":["?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z"]}
 {"@id":"?WerpHeapUnLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z","symbol_ids":["?WerpHeapUnLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z","WerpHeapUnLock"]}
-{"@id":"?wIIDFromString@@YAJPEBGPEAU_GUID@@@Z","symbol_ids":["?wIIDFromString@@YAJPEBGPEAU_GUID@@@Z"]}
+{"@id":"?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH2@Z","symbol_ids":["?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH2@Z"]}
 {"@id":"BasepAddPrefixAlias","symbol_ids":["BasepAddPrefixAlias"]}
 {"@id":"FindNextStorageTypeEx","symbol_ids":["FindNextStorageTypeEx"]}
 {"@id":"FormatApplicationUserModelId","symbol_ids":["FormatApplicationUserModelId"]}

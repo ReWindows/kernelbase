@@ -1,10 +1,6 @@
-{"@id":"??$recover_vector@PEAUTestData@details@tip@@@details@tip@@YA_NQEAXPEBXAEAV?$vector_nothrow@PEAUTestData@details@tip@@@1@@Z","symbol_ids":["??$recover_vector@PEAUTestData@details@tip@@@details@tip@@YA_NQEAXPEBXAEAV?$vector_nothrow@PEAUTestData@details@tip@@@1@@Z"]}
-{"@id":"?FailFast_IfMsg@in1diag3@details@wil@@YA_NPEAXIPEBD_N1ZZ","symbol_ids":["?FailFast_IfMsg@in1diag3@details@wil@@YA_NPEAXIPEBD_N1ZZ"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z","symbol_ids":["?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"]}
 {"@id":"?IsValidExtensionWorker@@YA_NPEBG@Z","symbol_ids":["?IsValidExtensionWorker@@YA_NPEBG@Z"]}
 {"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z","symbol_ids":["?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"]}
-{"@id":"?TestReport@TestReportingCache@details@tip@@QEAA_NAEBUTipReportingInfo@@@Z","symbol_ids":["?TestReport@TestReportingCache@details@tip@@QEAA_NAEBUTipReportingInfo@@@Z"]}
 {"@id":"?_FindFileByPath@@YAJPEBGPEAPEAU_WER_GATHER@@1@Z","symbol_ids":["?_FindFileByPath@@YAJPEBGPEAPEAU_WER_GATHER@@1@Z","_FindFileByPath"]}
 {"@id":"AddExtensionProgId","symbol_ids":["AddExtensionProgId"]}
 {"@id":"AppModelPolicy_GetPolicy_Internal","symbol_ids":["AppModelPolicy_GetPolicy_Internal"]}
@@ -17,6 +13,7 @@
 {"@id":"DeleteFiber$fin$0","symbol_ids":["DeleteFiber$fin$0"]}
 {"@id":"GetDirOfFile","symbol_ids":["GetDirOfFile"]}
 {"@id":"HasPolicyForegroundProcessingCompletedInternal","symbol_ids":["HasPolicyForegroundProcessingCompletedInternal"]}
+{"@id":"LocalBaseRegQueryMultipleValues2","symbol_ids":["LocalBaseRegQueryMultipleValues2"]}
 {"@id":"LocalFileTimeToFileTime","symbol_ids":["LocalFileTimeToFileTime"]}
 {"@id":"McTemplateU0qj_EtwEventWriteTransfer","symbol_ids":["McTemplateU0qj_EtwEventWriteTransfer"]}
 {"@id":"SHRegCreateUSKeyA","symbol_ids":["SHRegCreateUSKeyA"]}

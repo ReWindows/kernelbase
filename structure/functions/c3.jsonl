@@ -1,12 +1,8 @@
-{"@id":"??0?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@QEAA@_KAEBU?$allocator@UAggregateReport@details@tip@@@details_abi@tip@@@Z","symbol_ids":["??0?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@QEAA@_KAEBU?$allocator@UAggregateReport@details@tip@@@details_abi@tip@@@Z"]}
-{"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","symbol_ids":["??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ"]}
 {"@id":"?OpenIfExists@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z","symbol_ids":["?OpenIfExists@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"]}
-{"@id":"?ReleaseTestHandle@ProcessTestManager@details@tip@@AEAAXAEAUProcessTestData@23@@Z","symbol_ids":["?ReleaseTestHandle@ProcessTestManager@details@tip@@AEAAXAEAUProcessTestData@23@@Z"]}
 {"@id":"ConvertDecimalToWord","symbol_ids":["ConvertDecimalToWord"]}
 {"@id":"CsrpLocalSetupForSecureProcess","symbol_ids":["CsrpLocalSetupForSecureProcess"]}
 {"@id":"EnumResourceNamesExA","symbol_ids":["EnumResourceNamesExA"]}
 {"@id":"GetSystemWindowsDirectoryA","symbol_ids":["GetSystemWindowsDirectoryA"]}
-{"@id":"GetTempPath2W","symbol_ids":["GetTempPath2W"]}
 {"@id":"PerfQueryInstance","symbol_ids":["PerfQueryInstance"]}
 {"@id":"RegLoadAppKeyA","symbol_ids":["RegLoadAppKeyA"]}
 {"@id":"RtlpKernelSupportsTimeZoneVirtualization","symbol_ids":["RtlpKernelSupportsTimeZoneVirtualization"]}

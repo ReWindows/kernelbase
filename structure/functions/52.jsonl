@@ -1,7 +1,6 @@
 {"@id":"??1Package_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1Package_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","StateRepository::Cache::Entity::Package_NoThrow::~Package_NoThrow"]}
 {"@id":"?DetectDots@URL@@QEAAKPEAPEBG@Z","symbol_ids":["?DetectDots@URL@@QEAAKPEAPEBG@Z","URL::DetectDots"]}
 {"@id":"?PackageFamilyNameFromId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBUPACKAGE_ID@@PEAIPEAG@Z","symbol_ids":["?PackageFamilyNameFromId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBUPACKAGE_ID@@PEAIPEAG@Z","ARI::Identity::Convert<unsigned short,unsigned short *,unsigned short const *,PACKAGE_ID>::PackageFamilyNameFromId"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"AppContainerLookupMoniker","symbol_ids":["AppContainerLookupMoniker"]}
 {"@id":"BaseCheckAppcompatCache","symbol_ids":["BaseCheckAppcompatCache"]}
 {"@id":"BasepCloudFileCopy$fin$0","symbol_ids":["BasepCloudFileCopy$fin$0"]}

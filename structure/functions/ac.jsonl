@@ -3,7 +3,6 @@
 {"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z","symbol_ids":["?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z","AppIntegrityExtensions::GenerateListOfPackagesToValidate"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?ReallocateSidLocal@ReservedForLocalUse@@YAPEAXPEAX@Z","symbol_ids":["?ReallocateSidLocal@ReservedForLocalUse@@YAPEAXPEAX@Z"]}
-{"@id":"?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z","symbol_ids":["?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z"]}
 {"@id":"DestroyPrivateObjectSecurity","symbol_ids":["DestroyPrivateObjectSecurity"]}
 {"@id":"DsLogEntry","symbol_ids":["DsLogEntry","NlaAddToPluginRequests","NlaAddToTypeSet","NlaComposeNetSignature","NlaDecomposeNetSignature","TracePrintfA","TracePrintfW"]}
 {"@id":"FindNextStreamW","symbol_ids":["FindNextStreamW"]}

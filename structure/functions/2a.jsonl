@@ -1,5 +1,3 @@
-{"@id":"??$ReportTestResult@$01$00@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$00@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
-{"@id":"??1TestReportingCache@details@tip@@QEAA@XZ","symbol_ids":["??1TestReportingCache@details@tip@@QEAA@XZ"]}
 {"@id":"?AppModelPolicy_GetPolicy_Internal@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@PEAU_PS_PKG_CLAIM@@PEA_K@Z","symbol_ids":["?AppModelPolicy_GetPolicy_Internal@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@PEAU_PS_PKG_CLAIM@@PEA_K@Z","AppModelPolicy_GetPolicy_Internal"]}
 {"@id":"?GetChars@Base32Encoding@Common@@SAJPEBEKKPEAGPEAK@Z","symbol_ids":["?GetChars@Base32Encoding@Common@@SAJPEBEKKPEAGPEAK@Z","Common::Base32Encoding::GetChars"]}
 {"@id":"?PackageSidFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAPEAX@Z","symbol_ids":["?PackageSidFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAPEAX@Z","PackageSidFromProductId"]}
@@ -17,5 +15,3 @@
 {"@id":"SetProcessWorkingSetSizeEx","symbol_ids":["SetProcessWorkingSetSizeEx"]}
 {"@id":"UnsubscribeEdpEnabledStateChange","symbol_ids":["UnsubscribeEdpEnabledStateChange","UnsubscribeWdagEnabledStateChange"]}
 {"@id":"WintrustGetRegPolicyFlags","symbol_ids":["WintrustGetRegPolicyFlags"]}
-{"@id":"__imp_load_ProcessPrngGuid","symbol_ids":["__imp_load_ProcessPrngGuid"]}
-{"@id":"wil_details_InvalidateOnFeatureConfigurationChange","symbol_ids":["wil_details_InvalidateOnFeatureConfigurationChange"]}

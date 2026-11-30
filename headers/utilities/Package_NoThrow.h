@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 10 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 9 member(s).
 namespace StateRepository::Cache::Entity {
 class Package_NoThrow {
 public:
@@ -12,17 +12,14 @@ public:
     // Symbol: ?Get@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z
     static long Get(::StateRepository::Cache::Manager_NoThrow &, int64_t, int, ::StateRepository::Cache::Entity::Package_NoThrow &, bool &);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z
-    static long GetByPackageFullName(::StateRepository::Cache::Manager_NoThrow &, unsigned short const *, int, ::StateRepository::Cache::Entity::Package_NoThrow &, bool &);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z
     static long GetByPackageFullName(::StateRepository::Cache::Manager_NoThrow &, unsigned short const *, int64_t &);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z
+    static long GetByPackageFullName(::StateRepository::Cache::Manager_NoThrow &, unsigned short const *, int, ::StateRepository::Cache::Entity::Package_NoThrow &, bool &);
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetIsDevelopmentMode@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z
     static long GetIsDevelopmentMode(::StateRepository::Cache::Manager_NoThrow &, unsigned short const *, bool &, bool &);
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0Package_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ
-    Package_NoThrow();
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1Package_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ
     ~Package_NoThrow();

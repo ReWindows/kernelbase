@@ -1,10 +1,6 @@
-{"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??$get_token_information_nothrow@U_TOKEN_USER@@$0A@@wil@@YAJAEAV?$unique_ptr@U_TOKEN_USER@@U?$default_delete@U_TOKEN_USER@@@wistd@@@wistd@@PEAX@Z","symbol_ids":["??$get_token_information_nothrow@U_TOKEN_USER@@$0A@@wil@@YAJAEAV?$unique_ptr@U_TOKEN_USER@@U?$default_delete@U_TOKEN_USER@@@wistd@@@wistd@@PEAX@Z","wil::get_token_information_nothrow<_TOKEN_USER,0>"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TipCrashAwarenessFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TipCrashAwarenessFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetIsStateSeparationEnabled@StateSeparation@Common@@SAJPEA_N@Z","symbol_ids":["?GetIsStateSeparationEnabled@StateSeparation@Common@@SAJPEA_N@Z","Common::StateSeparation::GetIsStateSeparationEnabled"]}
 {"@id":"?Return_Win32Msg@in1diag3@details@wil@@YAJPEAXIPEBDK1ZZ","symbol_ids":["?Return_Win32Msg@in1diag3@details@wil@@YAJPEAXIPEBDK1ZZ"]}
-{"@id":"?TestFailExpired@ProcessTestManager@details@tip@@QEAA_NAEBUExpiredTestContext@23@@Z","symbol_ids":["?TestFailExpired@ProcessTestManager@details@tip@@QEAA_NAEBUExpiredTestContext@23@@Z"]}
-{"@id":"?tson_to_json@tson@@YAJPEBDAEAVjson_write_buffer@1@@Z","symbol_ids":["?tson_to_json@tson@@YAJPEBDAEAVjson_write_buffer@1@@Z"]}
 {"@id":"AllocatePredefinedHandleUnit","symbol_ids":["AllocatePredefinedHandleUnit"]}
 {"@id":"CharUpperW","symbol_ids":["CharUpperW"]}
 {"@id":"GetFileVersionInfoSizeW","symbol_ids":["GetFileVersionInfoSizeW"]}

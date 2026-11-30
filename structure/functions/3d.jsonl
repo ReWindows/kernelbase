@@ -1,9 +1,7 @@
-{"@id":"?GetCurrent@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@AEA_J@Z","symbol_ids":["?GetCurrent@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@AEA_J@Z"]}
 {"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z","symbol_ids":["?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"]}
 {"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ","symbol_ids":["?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"]}
 {"@id":"?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z","symbol_ids":["?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"]}
 {"@id":"?SetSize@ShStrA@@QEAAJK@Z","symbol_ids":["?SetSize@ShStrA@@QEAAJK@Z","ShStrA::SetSize"]}
-{"@id":"?WriteInt@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NH@Z","symbol_ids":["?WriteInt@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NH@Z"]}
 {"@id":"?reset@?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@QEAAXPEAUSRCacheManager@@@Z","symbol_ids":["?reset@?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@QEAAXPEAUSRCacheManager@@@Z"]}
 {"@id":"BasepUpdateProcessParametersField","symbol_ids":["BasepUpdateProcessParametersField"]}
 {"@id":"CloseStateContainer","symbol_ids":["CloseStateContainer"]}
@@ -19,6 +17,7 @@
 {"@id":"PcwSendNotification","symbol_ids":["PcwSendNotification"]}
 {"@id":"PostQueuedCompletionStatus","symbol_ids":["PostQueuedCompletionStatus"]}
 {"@id":"QsortStringcompareFunc","symbol_ids":["QsortStringcompareFunc"]}
+{"@id":"SampDeriveMostBasicDsClass","symbol_ids":["SampDeriveMostBasicDsClass","SetHandleCount"]}
 {"@id":"SetUserInfo","symbol_ids":["SetUserInfo"]}
 {"@id":"_ExpandRegString","symbol_ids":["_ExpandRegString"]}
 {"@id":"__imp_load_BaseCheckAppcompatCacheWorker","symbol_ids":["__imp_load_BaseCheckAppcompatCacheWorker"]}

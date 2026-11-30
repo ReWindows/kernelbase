@@ -1,5 +1,3 @@
-{"@id":"??$_Freenode@U?$allocator@U?$_Tree_node@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@?$_Tree_node@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@PEAX@std@@SAXAEAU?$allocator@U?$_Tree_node@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@PEAX@std@@@details_abi@tip@@PEAU01@@Z","symbol_ids":["??$_Freenode@U?$allocator@U?$_Tree_node@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@?$_Tree_node@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@PEAX@std@@SAXAEAU?$allocator@U?$_Tree_node@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@PEAX@std@@@details_abi@tip@@PEAU01@@Z"]}
-{"@id":"??$parse_type@_N@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@_N@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
 {"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
 {"@id":"?IsPackageInGraph@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBA_NPEBG@Z","symbol_ids":["?IsPackageInGraph@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBA_NPEBG@Z"]}
 {"@id":"?NtFreeUserSidString@Security@Common@@YAXPEAG@Z","symbol_ids":["?NtFreeUserSidString@Security@Common@@YAXPEAG@Z"]}
@@ -8,15 +6,12 @@
 {"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?WerpIsProtectedProcess@@YAHPEAX@Z","symbol_ids":["?WerpIsProtectedProcess@@YAHPEAX@Z"]}
 {"@id":"?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"]}
-{"@id":"?finish@json_writer@details@tson@@QEAAJXZ","symbol_ids":["?finish@json_writer@details@tson@@QEAAJXZ"]}
 {"@id":"AllocateAndInitializeSid","symbol_ids":["AllocateAndInitializeSid"]}
-{"@id":"BaseRegCreateKeyInternal","symbol_ids":["BaseRegCreateKeyInternal"]}
 {"@id":"CoInternetCombineIUri","symbol_ids":["CoInternetCombineIUri","CoInternetCombineIUriEdge"]}
 {"@id":"GdipCreateBitmapFromGdiDib","symbol_ids":["GdipCreateBitmapFromGdiDib","GdipCreateBitmapFromHBITMAP","GdipCreateBitmapFromResource","GdipCreateCachedBitmap","GdipCreateFontFamilyFromName","GdipCreateFontFromLogfontW","GdipCreateStringFormat","GdipCreateTexture"]}
 {"@id":"GetFinalPathNameByHandleW","symbol_ids":["GetFinalPathNameByHandleW"]}
 {"@id":"LoadStringA","symbol_ids":["LoadStringA"]}
 {"@id":"QueryInterruptTimePrecise","symbol_ids":["QueryInterruptTimePrecise"]}
-{"@id":"StringFromGUID2","symbol_ids":["StringFromGUID2"]}
 {"@id":"__imp_load_BaseIsDosApplication","symbol_ids":["__imp_load_BaseIsDosApplication"]}
 {"@id":"__imp_load_GetTimeFormatWWorker","symbol_ids":["__imp_load_GetTimeFormatWWorker"]}
 {"@id":"_dllonexit3_nolock","symbol_ids":["_dllonexit3_nolock"]}

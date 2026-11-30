@@ -1,14 +1,9 @@
-{"@id":"??0AutoRtlWriterLock@Common@@QEAA@AEAU_RTL_SRWLOCK@@@Z","symbol_ids":["??0AutoRtlWriterLock@Common@@QEAA@AEAU_RTL_SRWLOCK@@@Z"]}
-{"@id":"??1?$basic_string@DU?$char_traits@D@std@@U?$allocator@D@details_abi@tip@@@std@@QEAA@XZ","symbol_ids":["??1?$basic_string@DU?$char_traits@D@std@@U?$allocator@D@details_abi@tip@@@std@@QEAA@XZ"]}
 {"@id":"?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAG_K@Z","symbol_ids":["?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAG_K@Z","StateSpace::AddRestrictedAppContainerPathIfNeccessary"]}
 {"@id":"?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1AEA_J@Z","symbol_ids":["?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1AEA_J@Z","StateRepository::Cache::Entity::PackageExternalLocation_NoThrow::GetByUserAndPackage"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_08_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_08_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
 {"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z","symbol_ids":["?NextLiveSegment@@YAPEAGPEAGPEAKK@Z"]}
 {"@id":"?PackageFamilyNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z","symbol_ids":["?PackageFamilyNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z"]}
-{"@id":"?TestQueryDataHelper@ProcessTestManager@details@tip@@AEAAHAEAUProcessTestData@23@W4TestQueryOptions@@IAEAUTestInfo@@@Z","symbol_ids":["?TestQueryDataHelper@ProcessTestManager@details@tip@@AEAAHAEAUProcessTestData@23@W4TestQueryOptions@@IAEAUTestInfo@@@Z"]}
 {"@id":"ADsGetObject","symbol_ids":["ADsGetObject","CreateNavigationClientWindowAdapter","CreateURLMonikerEdge","CreateURLMonikerEx2","FixRelativeUrl","GetAggregateCache","GetMultiSzIdsWithUMBPrefix","MQGetSecurityContextEx","MsgBlobCreateShared","MsgStringCreateShared","NdrDllGetClassObject","WSDCreateDeviceHost","WSDCreateHttpTransport","WSDNotifyNetworkChange","WSDXMLBuildAnyForSingleElement","WSDXMLGetNameFromBuiltinNamespace"]}
-{"@id":"BaseRegSaveKeyExInternal","symbol_ids":["BaseRegSaveKeyExInternal"]}
 {"@id":"BasepFreeBnoIsolationParameter","symbol_ids":["BasepFreeBnoIsolationParameter"]}
 {"@id":"BasepGetObjectNTName","symbol_ids":["BasepGetObjectNTName"]}
 {"@id":"CloseState","symbol_ids":["CloseState"]}
@@ -17,6 +12,7 @@
 {"@id":"GetFileSecurityW","symbol_ids":["GetFileSecurityW"]}
 {"@id":"GetNLSVersion","symbol_ids":["GetNLSVersion"]}
 {"@id":"InsertSortHashNode","symbol_ids":["InsertSortHashNode"]}
+{"@id":"LocalBaseRegSaveKeyEx","symbol_ids":["LocalBaseRegSaveKeyEx"]}
 {"@id":"MoveFileExW","symbol_ids":["MoveFileExW"]}
 {"@id":"PathIsUNCServerShareW","symbol_ids":["PathIsUNCServerShareW"]}
 {"@id":"PropVariantToBSTR","symbol_ids":["PropVariantToBSTR"]}

@@ -1,10 +1,7 @@
 {"@id":"??_GStringBuffer@Common@@QEAAPEAXI@Z","symbol_ids":["??_GStringBuffer@Common@@QEAAPEAXI@Z"]}
 {"@id":"?ConvertSidToString@SidHelper@Common@@SAJQEAXPEAVStringBuffer@2@@Z","symbol_ids":["?ConvertSidToString@SidHelper@Common@@SAJQEAXPEAVStringBuffer@2@@Z","Common::SidHelper::ConvertSidToString"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?NtSidToString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z","symbol_ids":["?NtSidToString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"]}
 {"@id":"?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z","symbol_ids":["?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z","Common::ProcessorArchitectureParseString"]}
-{"@id":"?_FindPackagesByPackageFamilyFromSR@ReservedForLocalUse@@YAJPEBGIPEAIPEAPEAG1PEAG1@Z","symbol_ids":["?_FindPackagesByPackageFamilyFromSR@ReservedForLocalUse@@YAJPEBGIPEAIPEAPEAG1PEAG1@Z"]}
-{"@id":"AssembleRegistryString","symbol_ids":["AssembleRegistryString"]}
 {"@id":"BasepRemotePrefetchSource","symbol_ids":["BasepRemotePrefetchSource"]}
 {"@id":"CreateFileW","symbol_ids":["CreateFileW"]}
 {"@id":"DirNotifyRegister","symbol_ids":["DirNotifyRegister"]}

@@ -1,7 +1,6 @@
 {"@id":"<lambda_305db74a85ad18528e73ee4071fdf13a>::operator()","symbol_ids":["<lambda_305db74a85ad18528e73ee4071fdf13a>::operator()"]}
 {"@id":"??1PackageFamily_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1PackageFamily_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"]}
 {"@id":"?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetStateRootFolderBase"]}
-{"@id":"?ReadAndValidateProps@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAA_NIU_GUID@@AEAUStoredProps@23@@Z","symbol_ids":["?ReadAndValidateProps@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAA_NIU_GUID@@AEAUStoredProps@23@@Z"]}
 {"@id":"?_Log_Win32@in1diag3@details@wil@@YAXPEAXIPEBDK@Z","symbol_ids":["?_Log_Win32@in1diag3@details@wil@@YAXPEAXIPEBDK@Z"]}
 {"@id":"AppPolicyGetLifecycleManagement","symbol_ids":["AppPolicyGetLifecycleManagement"]}
 {"@id":"DeleteFiber","symbol_ids":["DeleteFiber"]}
@@ -10,7 +9,6 @@
 {"@id":"EnumResourceLanguagesInternal$filt$0","symbol_ids":["EnumResourceLanguagesInternal$filt$0"]}
 {"@id":"GetGeoInfoEx","symbol_ids":["GetGeoInfoEx"]}
 {"@id":"GetUpperCase","symbol_ids":["GetUpperCase"]}
-{"@id":"HexStringToDword","symbol_ids":["HexStringToDword"]}
 {"@id":"ImmGetCompositionStringA","symbol_ids":["ImmGetCompositionStringA","ImmGetCompositionStringW"]}
 {"@id":"PathFileExistsA","symbol_ids":["PathFileExistsA"]}
 {"@id":"PerfIncrementULongLongCounterValue","symbol_ids":["PerfIncrementULongLongCounterValue"]}

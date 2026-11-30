@@ -1,6 +1,4 @@
 {"@id":"<lambda_bfaad1199a28c7e97e86eca3c3d69569>::operator()","symbol_ids":["<lambda_bfaad1199a28c7e97e86eca3c3d69569>::operator()"]}
-{"@id":"??$ReportTestResult@$01$0L@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0L@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
-{"@id":"?Double@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NN@Z","symbol_ids":["?Double@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NN@Z"]}
 {"@id":"?_Log_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_Log_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"BaseCopyStream$fin$0","symbol_ids":["BaseCopyStream$fin$0"]}
 {"@id":"CopyContext","symbol_ids":["CopyContext"]}

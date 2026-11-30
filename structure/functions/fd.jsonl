@@ -1,7 +1,5 @@
-{"@id":"?MergeCachedResults@details@tip@@YAXAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@AEBV?$vector_nothrow@UAggregateReport@details@tip@@@2@@Z","symbol_ids":["?MergeCachedResults@details@tip@@YAXAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@AEBV?$vector_nothrow@UAggregateReport@details@tip@@@2@@Z"]}
 {"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z","symbol_ids":["?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"]}
 {"@id":"?Return_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z","symbol_ids":["?Return_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"]}
-{"@id":"AcmEngineGetCapabilityList","symbol_ids":["AcmEngineGetCapabilityList"]}
 {"@id":"CreateMemoryResourceNotification","symbol_ids":["CreateMemoryResourceNotification"]}
 {"@id":"GetCurrentPackagePath","symbol_ids":["GetCurrentPackagePath"]}
 {"@id":"GetPackageApplicationIds","symbol_ids":["GetPackageApplicationIds"]}
@@ -17,4 +15,3 @@
 {"@id":"__imp_load_WaitForMachinePolicyForegroundProcessingInternalWorker","symbol_ids":["__imp_load_WaitForMachinePolicyForegroundProcessingInternalWorker"]}
 {"@id":"vhwprintf_s","symbol_ids":["vhwprintf_s"]}
 {"@id":"wil::details::ThreadFailureCallbackFn<<lambda_1dbeb09656e349488b0f145383fe40f2> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_1dbeb09656e349488b0f145383fe40f2> >::NotifyFailure"]}
-{"@id":"wil_details_StagingConfigFeature_HasUniqueState","symbol_ids":["wil_details_StagingConfigFeature_HasUniqueState"]}

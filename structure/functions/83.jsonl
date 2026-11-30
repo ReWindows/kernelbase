@@ -1,8 +1,6 @@
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"BaseDumpAppcompatCache","symbol_ids":["BaseDumpAppcompatCache"]}
 {"@id":"BasepSetProcessPriorities","symbol_ids":["BasepSetProcessPriorities"]}
 {"@id":"CharUpperBuffW","symbol_ids":["CharUpperBuffW"]}
-{"@id":"CoTaskMemFree","symbol_ids":["CoTaskMemFree"]}
 {"@id":"CreateDUIWrapper","symbol_ids":["CreateDUIWrapper","GetThemeHandle","HStrDup","HrSysAllocString"]}
 {"@id":"GetApplicationUserModelId","symbol_ids":["GetApplicationUserModelId"]}
 {"@id":"GetCurrencyFormatW","symbol_ids":["GetCurrencyFormatW"]}

@@ -4,7 +4,6 @@
 {"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z","symbol_ids":["?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"]}
 {"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetSharedLocalFolder"]}
 {"@id":"?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","AppContainerRegistration::LookupDisplayName"]}
-{"@id":"?PopulateRecoveryReportingInfo@details@tip@@YAJAEAUTipReportingInfo@@AEBUTestData@12@AEAVwrite_buffer@tson@@PEBUTestRecoveryInfo@@QEAD@Z","symbol_ids":["?PopulateRecoveryReportingInfo@details@tip@@YAJAEAUTipReportingInfo@@AEBUTestData@12@AEAVwrite_buffer@tson@@PEBUTestRecoveryInfo@@QEAD@Z"]}
 {"@id":"AppModelStateManagerCleanup","symbol_ids":["AppModelStateManagerCleanup"]}
 {"@id":"FindFirstChangeNotificationW","symbol_ids":["FindFirstChangeNotificationW"]}
 {"@id":"GetPackageFullName","symbol_ids":["GetPackageFullName"]}
@@ -14,4 +13,3 @@
 {"@id":"RegCloseKey","symbol_ids":["RegCloseKey"]}
 {"@id":"WriteConsoleOutputInternal","symbol_ids":["WriteConsoleOutputInternal"]}
 {"@id":"ubrk_open","symbol_ids":["ubrk_open","ubrk_openBinaryRules","ucal_getWindowsTimeZoneID","ucal_open","ureldatefmt_open"]}
-{"@id":"wil_QueryFeatureState","symbol_ids":["wil_QueryFeatureState"]}
