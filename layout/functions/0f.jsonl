@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":508816,"/size":16,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755520,"/size":96,"@id":"AppPolicyGetCreateFileAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811984,"/size":80,"@id":"CreateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845584,"/size":8,"@id":"LresultFromObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514352,"/size":15,"@id":"LsCreateLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509200,"/size":16,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755360,"/size":96,"@id":"AppPolicyGetCreateFileAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811824,"/size":80,"@id":"CreateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845760,"/size":8,"@id":"LresultFromObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514720,"/size":15,"@id":"LsCreateLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5728,"/size":128,"@id":"RtlStringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652080,"/size":112,"@id":"StrCSpnIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652928,"/size":80,"@id":"StrIsIntlEqualA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651920,"/size":112,"@id":"StrCSpnIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652768,"/size":80,"@id":"StrIsIntlEqualA"}

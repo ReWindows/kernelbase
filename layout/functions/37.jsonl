@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":66188,"/size":96,"@id":"?GetStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67312,"/size":152,"@id":"?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":754420,"/size":148,"@id":"?PackageFamilyNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754260,"/size":148,"@id":"?PackageFamilyNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57752,"/size":190,"@id":"?RegQueryStringExpand@@YAJPEAUHKEY__@@PEBGPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785536,"/size":80,"@id":"AddAccessDeniedAceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403580,"/size":100,"@id":"BaseRegTranslateToUserClassKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295344,"/size":800,"@id":"CopyOffloadGetVolumeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492368,"/size":84,"@id":"GetFileAttributesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435152,"/size":56,"@id":"PcwCollectData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798544,"/size":128,"@id":"VirtualProtectFromApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785376,"/size":80,"@id":"AddAccessDeniedAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403804,"/size":100,"@id":"BaseRegTranslateToUserClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295504,"/size":800,"@id":"CopyOffloadGetVolumeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492752,"/size":84,"@id":"GetFileAttributesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435376,"/size":56,"@id":"PcwCollectData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798384,"/size":128,"@id":"VirtualProtectFromApp"}
