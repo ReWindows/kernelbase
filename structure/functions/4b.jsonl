@@ -12,7 +12,6 @@
 {"@id":"?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z","symbol_ids":["?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z","Common::ImpersonationContext::GetThreadImpersonationToken"]}
 {"@id":"?Insert@StringBuilder@Common@@QEAAJKK@Z","symbol_ids":["?Insert@StringBuilder@Common@@QEAAJKK@Z","Common::StringBuilder::Insert"]}
 {"@id":"?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z","symbol_ids":["?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TipCrashAwareness@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TipCrashAwareness@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"ASN1DecSetError","symbol_ids":["ASN1DecSetError"]}
 {"@id":"AcmGenerateConnectionId","symbol_ids":["AcmGenerateConnectionId"]}

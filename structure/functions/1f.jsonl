@@ -1,6 +1,5 @@
 {"@id":"??1?$unique_ptr@VStateChangeNotification@@U?$default_delete@VStateChangeNotification@@@wistd@@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@VStateChangeNotification@@U?$default_delete@VStateChangeNotification@@@wistd@@@wistd@@QEAA@XZ"]}
 {"@id":"??1last_error_context@wil@@QEAA@XZ","symbol_ids":["??1last_error_context@wil@@QEAA@XZ"]}
-{"@id":"??4StoredTestData@details@tip2@@QEAAAEAU012@$$QEAU012@@Z","symbol_ids":["??4StoredTestData@details@tip2@@QEAAAEAU012@$$QEAU012@@Z"]}
 {"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z","symbol_ids":["?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z","Common::CryptoProvider::Create"]}
 {"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z","symbol_ids":["?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"]}
 {"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"]}

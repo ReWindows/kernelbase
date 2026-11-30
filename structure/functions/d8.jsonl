@@ -3,7 +3,6 @@
 {"@id":"?Append@Key_NoThrow@Cache@StateRepository@@QEAAJPEBG@Z","symbol_ids":["?Append@Key_NoThrow@Cache@StateRepository@@QEAAJPEBG@Z","StateRepository::Cache::Key_NoThrow::Append"]}
 {"@id":"?ConnectAndAbortSession@Nfp@@YAXPEAUNFP_SESSION_INFO@@@Z","symbol_ids":["?ConnectAndAbortSession@Nfp@@YAXPEAUNFP_SESSION_INFO@@@Z"]}
 {"@id":"?DigitGen@internal@rapidjson@@YAXAEBUDiyFp@12@0_KPEADPEAH3@Z","symbol_ids":["?DigitGen@internal@rapidjson@@YAXAEBUDiyFp@12@0_KPEADPEAH3@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPFixCorruptData@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPFixCorruptData@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetImageTuple@TelemetryAssert@di@@CAHPEAU_IMAGE_DOS_HEADER@@PEADKPEAK2@Z","symbol_ids":["?GetImageTuple@TelemetryAssert@di@@CAHPEAU_IMAGE_DOS_HEADER@@PEADKPEAK2@Z"]}
 {"@id":"?GetSupportedBrowseTypes@@YA?AW4BrowseTypes@@XZ","symbol_ids":["?GetSupportedBrowseTypes@@YA?AW4BrowseTypes@@XZ"]}
 {"@id":"?KccExecuteTask@@YAKKPEAT__MIDL_drsuapi_0029@@@Z","symbol_ids":["?KccExecuteTask@@YAKKPEAT__MIDL_drsuapi_0029@@@Z"]}

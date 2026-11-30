@@ -176,6 +176,9 @@ pub struct Common_CryptoProvider { _opaque: [u8; 0] }
 pub struct Common_DirectoryTreeWalker { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Common_FirstHResult { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Common_GenericMap_unsigned_short_const____unsigned_short_const { _opaque: [u8; 0] }
 
 #[repr(C)]

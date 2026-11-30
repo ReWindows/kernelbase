@@ -4,7 +4,6 @@
 {"@id":"??8tip2@@YA_NAEBUAggregateReportId@0@0@Z","symbol_ids":["??8tip2@@YA_NAEBUAggregateReportId@0@0@Z"]}
 {"@id":"?DeleteSetting@StateContainer@@QEAAJPEBG@Z","symbol_ids":["?DeleteSetting@StateContainer@@QEAAJPEBG@Z","StateContainer::DeleteSetting"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TipCrashAwareness@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TipCrashAwareness@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetEffectiveToken@ImpersonationContext@Common@@SAJPEAPEAX@Z","symbol_ids":["?GetEffectiveToken@ImpersonationContext@Common@@SAJPEAPEAX@Z","Common::ImpersonationContext::GetEffectiveToken"]}
 {"@id":"?GetWindowsAppsLocation@AppIntegrityExtensions@@CAJPEAPEAG@Z","symbol_ids":["?GetWindowsAppsLocation@AppIntegrityExtensions@@CAJPEAPEAG@Z","AppIntegrityExtensions::GetWindowsAppsLocation"]}
 {"@id":"?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z","symbol_ids":["?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z","?HotPlugEjectDeviceEx@@YAKPEAUHWND__@@PEBGK@Z"]}

@@ -69,4 +69,3 @@
 {"@id":"__imp_load_SRTryCreatePackageDependency","symbol_ids":["__imp_load_SRTryCreatePackageDependency"]}
 {"@id":"`anonymous namespace'::IsoRetrieveAvailableMessages","symbol_ids":["`anonymous namespace'::IsoRetrieveAvailableMessages"]}
 {"@id":"caTranslateFileTimePeriodToPeriodUnits","symbol_ids":["caTranslateFileTimePeriodToPeriodUnits"]}
-{"@id":"wil::details::ScopeExitFn<<lambda_86f01d7d0b9d63c376341a2e740484bc> >::~ScopeExitFn<<lambda_86f01d7d0b9d63c376341a2e740484bc> >","symbol_ids":["wil::details::ScopeExitFn<<lambda_86f01d7d0b9d63c376341a2e740484bc> >::~ScopeExitFn<<lambda_86f01d7d0b9d63c376341a2e740484bc> >"]}

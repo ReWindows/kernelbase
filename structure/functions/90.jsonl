@@ -8,6 +8,7 @@
 {"@id":"?ReleaseUpdatePolicyValue@@YAJPEAPEAUtagUpdatePolicyValue_V1@@@Z","symbol_ids":["?ReleaseUpdatePolicyValue@@YAJPEAPEAUtagUpdatePolicyValue_V1@@@Z"]}
 {"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z","symbol_ids":["?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"]}
 {"@id":"?TpmSetPhysicalPresenceRequestEx@@YAJII@Z","symbol_ids":["?TpmSetPhysicalPresenceRequestEx@@YAJII@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_BestEffortRemoveExtensionProgIds@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_BestEffortRemoveExtensionProgIds@@@details@wil@@QEAA_NXZ"]}
 {"@id":"ASN1BERDecUTCTime","symbol_ids":["ASN1BERDecUTCTime"]}
 {"@id":"AppxValidatePackagesWithOptions","symbol_ids":["AppxValidatePackagesWithOptions"]}
 {"@id":"BaseFormatObjectAttributes","symbol_ids":["BaseFormatObjectAttributes"]}

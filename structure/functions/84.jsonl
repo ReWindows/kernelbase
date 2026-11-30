@@ -1,3 +1,4 @@
+{"@id":"??0RegistryKey@Common@@QEAA@XZ","symbol_ids":["??0RegistryKey@Common@@QEAA@XZ"]}
 {"@id":"??1?$AutoPtrStateHeap@G@State@@QEAA@XZ","symbol_ids":["??1?$AutoPtrStateHeap@G@State@@QEAA@XZ","??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_ACL@@P6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
 {"@id":"?Get@AppUriHandlerIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@AppUriHandler_NoThrow@234@AEAV6234@AEA_N@Z","symbol_ids":["?Get@AppUriHandlerIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@AppUriHandler_NoThrow@234@AEAV6234@AEA_N@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FeatureTuningAPI@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FeatureTuningAPI@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
@@ -10,7 +11,6 @@
 {"@id":"DeviceCredentialMgrGetAuthenticationData","symbol_ids":["DeviceCredentialMgrGetAuthenticationData"]}
 {"@id":"FaxGetCountryListA","symbol_ids":["FaxGetCountryListA"]}
 {"@id":"FaxSetConfigWizardUsed","symbol_ids":["FaxSetConfigWizardUsed"]}
-{"@id":"Feature_Servicing_UseEnvironmentVariableForSystemTempPath__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_UseEnvironmentVariableForSystemTempPath__private_IsEnabledDeviceUsage"]}
 {"@id":"FindNLSStringEx","symbol_ids":["FindNLSStringEx","SortFindString"]}
 {"@id":"FreeCryptProvFromCertEx","symbol_ids":["FreeCryptProvFromCertEx"]}
 {"@id":"FtpGetFileA","symbol_ids":["FtpGetFileA"]}
