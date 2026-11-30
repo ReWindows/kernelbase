@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":640960,"/size":96,"@id":"StrSpnW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473072,"/size":32,"@id":"WTSIsServerContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489168,"/size":32,"@id":"__imp_load_GetDateFormatWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495008,"/size":32,"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495872,"/size":32,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494960,"/size":32,"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495856,"/size":32,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference"}

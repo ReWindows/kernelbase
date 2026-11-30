@@ -2,13 +2,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":754512,"/size":64,"@id":"?DefaultFindFirstCallback@DirectoryTreeWalker@Common@@CAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12064,"/size":64,"@id":"?IsAppContainerToken@AppContainerRegistration@@CAJPEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385980,"/size":144,"@id":"?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752112,"/size":128,"@id":"AppXGetOSMinVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752064,"/size":128,"@id":"AppXGetOSMinVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301792,"/size":64,"@id":"CompareFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278448,"/size":176,"@id":"EnumTableGetKeyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353808,"/size":528,"@id":"ExpandEnvironmentStringsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814656,"/size":32,"@id":"GetDefaultPartitionForCurrentUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814592,"/size":32,"@id":"GetDefaultPartitionForCurrentUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151104,"/size":688,"@id":"GetOverlappedResult"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815744,"/size":32,"@id":"IsAnimationsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815616,"/size":32,"@id":"IsAnimationsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497012,"/size":92,"@id":"IsBaseCheckElevationPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155324,"/size":372,"@id":"LocalBaseRegGetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158128,"/size":88,"@id":"RegCreateKeyExW"}

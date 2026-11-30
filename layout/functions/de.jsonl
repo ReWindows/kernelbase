@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":748608,"/size":124,"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748560,"/size":124,"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446016,"/size":288,"@id":"ConvertThreadToFiberEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432572,"/size":100,"@id":"DisablePredefinedHandleTableForIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489668,"/size":92,"@id":"IsQuirkIsEnabledForPackage3WorkerPresent"}

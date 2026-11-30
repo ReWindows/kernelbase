@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10260,"/size":528,"@id":"?OpenMappingsRegistryKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753696,"/size":104,"@id":"?VisitorCallback@Remover@?A0x53f96602@@SAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753648,"/size":104,"@id":"?VisitorCallback@Remover@?A0x53f96602@@SAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622624,"/size":32,"@id":"BaseDumpAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425136,"/size":192,"@id":"BasepSetProcessPriorities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450672,"/size":32,"@id":"CalculateAspectRatio"}
