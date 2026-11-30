@@ -13,3 +13,4 @@
 {"@id":"SetConsoleTextAttribute","symbol_ids":["SetConsoleTextAttribute"]}
 {"@id":"TelpReadGroupPolicySetting","symbol_ids":["TelpReadGroupPolicySetting"]}
 {"@id":"TelpReadRegistryDword","symbol_ids":["TelpReadRegistryDword"]}
+{"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}
