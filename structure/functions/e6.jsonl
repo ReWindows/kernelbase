@@ -33,6 +33,7 @@
 {"@id":"RegKrnGetAppKeyLoaded","symbol_ids":["RegKrnGetAppKeyLoaded"]}
 {"@id":"RegStrDup","symbol_ids":["RegStrDup"]}
 {"@id":"SHLoadIndirectString#1","symbol_ids":["SHLoadIndirectString"]}
+{"@id":"SamiValidateComputerAccountReuseAttempt","symbol_ids":["SamiValidateComputerAccountReuseAttempt"]}
 {"@id":"SampMaybeBeginDsTransaction","symbol_ids":["SampMaybeBeginDsTransaction","SampMaybeEndDsTransaction"]}
 {"@id":"SetupDiGetSelectedDriverW","symbol_ids":["SetupDiGetSelectedDriverW","SetupDiSetSelectedDriverW"]}
 {"@id":"StrCmpNICW","symbol_ids":["StrCmpNICW","StrCmpNW"]}
