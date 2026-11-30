@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":315188,"/size":228,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924752,"/size":22,"@id":"AddGadgetMessageHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293968,"/size":284,"@id":"BaseRegMapClassRegistrationKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483408,"/size":144,"@id":"GetSystemTimeAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812064,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295956,"/size":228,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924768,"/size":22,"@id":"AddGadgetMessageHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505376,"/size":284,"@id":"BaseRegMapClassRegistrationKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459872,"/size":144,"@id":"GetSystemTimeAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812128,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30224,"/size":112,"@id":"StrCmpNA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485168,"/size":336,"@id":"StrToInt64ExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923616,"/size":23,"@id":"SystemFunction030"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524592,"/size":10,"@id":"WinBioGetDomainLogonSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326764,"/size":968,"@id":"_PrivCopyOffloadCapable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843168,"/size":455,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461632,"/size":336,"@id":"StrToInt64ExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923696,"/size":23,"@id":"SystemFunction030"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524688,"/size":10,"@id":"WinBioGetDomainLogonSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308412,"/size":968,"@id":"_PrivCopyOffloadCapable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843232,"/size":455,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}
