@@ -6,7 +6,6 @@
 {"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z","symbol_ids":["?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"]}
 {"@id":"?TestReport@TestReportingCache@details@tip@@QEAA_NAEBUTipReportingInfo@@@Z","symbol_ids":["?TestReport@TestReportingCache@details@tip@@QEAA_NAEBUTipReportingInfo@@@Z"]}
 {"@id":"?_FindFileByPath@@YAJPEBGPEAPEAU_WER_GATHER@@1@Z","symbol_ids":["?_FindFileByPath@@YAJPEBGPEAPEAU_WER_GATHER@@1@Z","_FindFileByPath"]}
-{"@id":"?clear@?$vector_nothrow@V?$unique_ptr@UProcessTestData@details@tip@@U?$default_delete@UProcessTestData@details@tip@@@std@@@std@@@tip@@QEAAXXZ","symbol_ids":["?clear@?$vector_nothrow@V?$unique_ptr@UProcessTestData@details@tip@@U?$default_delete@UProcessTestData@details@tip@@@std@@@std@@@tip@@QEAAXXZ"]}
 {"@id":"AddExtensionProgId","symbol_ids":["AddExtensionProgId"]}
 {"@id":"AppModelPolicy_GetPolicy_Internal","symbol_ids":["AppModelPolicy_GetPolicy_Internal"]}
 {"@id":"BasepAllowProduceDirtyPagesOnCsvFs","symbol_ids":["BasepAllowProduceDirtyPagesOnCsvFs"]}
