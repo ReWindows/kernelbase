@@ -24,7 +24,7 @@
 {"@id":"DsBindWithSpnA","symbol_ids":["DsBindWithSpnA"]}
 {"@id":"EdpDllCredentialCreate","symbol_ids":["EdpDllCredentialCreate","EdpDllCredentialQuery"]}
 {"@id":"EmptyWorkingSet","symbol_ids":["EmptyWorkingSet","K32EmptyWorkingSet"]}
-{"@id":"EnterpriseDataCopyProtection","symbol_ids":["EnterpriseDataCopyProtection","IsDomainInDelimitedList","IsPackageMetadataUnderSystemMetadata","PolicyManager_GetPolicyInt","PolicyManager_IsPolicySetByMobileDeviceManager","StringCompareWithWildcard"]}
+{"@id":"EnterpriseDataCopyProtection","symbol_ids":["EnterpriseDataCopyProtection","IsDomainInDelimitedList","IsInboxPackageAndPath","IsPackageMetadataUnderSystemMetadata","PolicyManager_GetPolicyInt","PolicyManager_IsPolicySetByMobileDeviceManager","StringCompareWithWildcard"]}
 {"@id":"EnumSystemLanguageGroupsW","symbol_ids":["EnumSystemLanguageGroupsW"]}
 {"@id":"FixRegData","symbol_ids":["FixRegData"]}
 {"@id":"FreeCMCResponse","symbol_ids":["FreeCMCResponse"]}
