@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":781740,"/size":148,"@id":"GetWCDecomposedMB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495336,"/size":456,"@id":"IsFileOwnedByTrustedInstaller"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437600,"/size":48,"@id":"IsValidAcl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964208,"/size":29,"@id":"PerfStartProviderEx#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":969776,"/size":11,"@id":"SHPackDispParams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964224,"/size":29,"@id":"PerfStartProviderEx#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969760,"/size":11,"@id":"SHPackDispParams"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551495,"/size":6,"@id":"memcpy"}

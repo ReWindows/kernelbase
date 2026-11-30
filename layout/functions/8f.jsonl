@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":964432,"/size":32,"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964448,"/size":32,"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182448,"/size":112,"@id":"?FindSchemeW@@YAPEBGPEBGPEAKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17184,"/size":524,"@id":"?GetPublisherRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513280,"/size":10,"@id":"?ReleaseEnterprisePolicyValue@@YAJPEAPEAUEnterprisePolicyValue@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513296,"/size":10,"@id":"?ReleaseEnterprisePolicyValue@@YAJPEAPEAUEnterprisePolicyValue@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419632,"/size":64,"@id":"EqualSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401648,"/size":112,"@id":"FindActCtxSectionGuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":934128,"/size":256,"@id":"GetCommProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556520,"/size":82,"@id":"GetLongPathNameW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54144,"/size":1060,"@id":"Internal_EnumUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964464,"/size":15,"@id":"LsaOpenPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964208,"/size":15,"@id":"LsaOpenPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":965872,"/size":32,"@id":"MFCreateVideoMixerAndPresenter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":759184,"/size":272,"@id":"NlsUpdateSystemLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808048,"/size":48,"@id":"PeekConsoleInputA"}

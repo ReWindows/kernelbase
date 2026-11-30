@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":544916,"/size":78,"@id":"IsBaseCheckElevationPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249436,"/size":252,"@id":"LocalBaseRegGetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512320,"/size":13,"@id":"NetSetupCommit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964288,"/size":19,"@id":"RegCreateKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964304,"/size":19,"@id":"RegCreateKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":734320,"/size":48,"@id":"StrCatBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766616,"/size":64,"@id":"StringLengthWorkerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":966960,"/size":58,"@id":"SymGetSymFromAddr64"}
