@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":478224,"/size":68,"@id":"BaseReadAppCompatDataForProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562173,"/size":64,"@id":"CopyFile2$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376720,"/size":80,"@id":"GetThreadInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521488,"/size":16,"@id":"IEGlobalCounterDecrement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521456,"/size":16,"@id":"IEGlobalCounterDecrement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192592,"/size":1168,"@id":"Internal_EnumSystemLocales"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155984,"/size":64,"@id":"IsDBCSLeadByte"}
 {"/cfg_edges":[],"/instructions":[],"/rva":786768,"/size":500,"@id":"OpenJapaneseErasKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541936,"/size":17,"@id":"PathFindExtensionA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928768,"/size":24,"@id":"SHMessageBoxCheckW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925216,"/size":24,"@id":"SelectStorageVolumeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928784,"/size":24,"@id":"SHMessageBoxCheckW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925056,"/size":24,"@id":"SelectStorageVolumeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473736,"/size":152,"@id":"TelpCeipIsOptedInImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552864,"/size":16,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552832,"/size":16,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredFree"}

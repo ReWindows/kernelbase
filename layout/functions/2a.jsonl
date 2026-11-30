@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35120,"/size":1016,"@id":"BasepCreateLowBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254816,"/size":280,"@id":"GetOverlappedResultEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":886736,"/size":160,"@id":"GetSystemFileCacheSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":932088,"/size":128,"@id":"HviGetHardwareFeatures"}
+{"/cfg_edges":[],"/instructions":[],"/rva":932084,"/size":128,"@id":"HviGetHardwareFeatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440224,"/size":48,"@id":"ImpersonateSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565590,"/size":29,"@id":"LocalReAlloc$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927888,"/size":18,"@id":"NdrAsyncServerCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927840,"/size":38,"@id":"NdrMesTypeAlignSize2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927856,"/size":18,"@id":"NdrAsyncServerCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927808,"/size":38,"@id":"NdrMesTypeAlignSize2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530000,"/size":124,"@id":"PerfpFindCounterSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":907952,"/size":208,"@id":"SetProcessDefaultCpuSets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479120,"/size":240,"@id":"SetProcessWorkingSetSizeEx"}

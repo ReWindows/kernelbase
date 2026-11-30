@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":134960,"/size":96,"@id":"?Alloc@GlobalHeap@Common@@SAJ_KPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417112,"/size":268,"@id":"?Initialize@Globals@ARI@@SAJPEBU_HEADER@DependencyMiniRepository@2@_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927744,"/size":22,"@id":"AuditComputeEffectivePolicyBySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924544,"/size":10,"@id":"DCompositionCreateSurfaceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931552,"/size":22,"@id":"AuditComputeEffectivePolicyBySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924384,"/size":10,"@id":"DCompositionCreateSurfaceHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191188,"/size":60,"@id":"EnsureCalendarId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521120,"/size":15,"@id":"GetBatteryImmersiveIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522960,"/size":15,"@id":"GetBatteryImmersiveIcon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705328,"/size":128,"@id":"GetGPOListInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380976,"/size":144,"@id":"GetProcessTimes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460288,"/size":128,"@id":"GetSystemDirectoryA"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":104640,"/size":8,"@id":"ParseApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":927728,"/size":15,"@id":"RasIsTrustedCustomDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195424,"/size":288,"@id":"ResolveLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930672,"/size":25,"@id":"ToplGraphFindEdgesForMST"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930656,"/size":25,"@id":"ToplGraphFindEdgesForMST"}
 {"/cfg_edges":[],"/instructions":[],"/rva":871880,"/size":496,"@id":"WerpIsProcessInAeDebugExclusionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796532,"/size":156,"@id":"WriteConsoleInputInternal"}

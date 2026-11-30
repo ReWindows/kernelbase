@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":465552,"/size":80,"@id":"GetNumaHighestNodeNumber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":885880,"/size":194,"@id":"IsValidInstalledLang"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512868,"/size":148,"@id":"MapSDToRpcSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521616,"/size":14,"@id":"NetEnumerateServiceAccounts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521568,"/size":14,"@id":"NetEnumerateServiceAccounts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482720,"/size":176,"@id":"SetProcessMitigationPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34840,"/size":84,"@id":"SetRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739600,"/size":16,"@id":"UrlIsNoHistoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":930976,"/size":15,"@id":"WdiGetLoggerSnapshotPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":931184,"/size":22,"@id":"WerpSubmitReportFromStore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931168,"/size":22,"@id":"WerpSubmitReportFromStore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552099,"/size":12,"@id":"__imp_load_EfsClientDuplicateEncryptionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553520,"/size":32,"@id":"api_ms_win_ntuser_sysparams_l1_1_0_ChangeDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553104,"/size":32,"@id":"api_ms_win_ntuser_sysparams_l1_1_0_ChangeDisplaySettingsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171072,"/size":688,"@id":"lstrcmpiW"}

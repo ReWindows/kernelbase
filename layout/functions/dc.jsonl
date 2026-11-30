@@ -8,11 +8,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":485888,"/size":528,"@id":"GetDiskFreeSpaceExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431568,"/size":48,"@id":"GetSidIdentifierAuthority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136404,"/size":44,"@id":"IsMinwinVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928672,"/size":17,"@id":"PathFindExtensionW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928688,"/size":17,"@id":"PathFindExtensionW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13432,"/size":524,"@id":"PsspThunkWin32Nt_HANDLE_ENTRY"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30944,"/size":176,"@id":"RegDeleteValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":861544,"/size":92,"@id":"StmpStreamAllocateNewChunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":930816,"/size":14,"@id":"WdiGetClientLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462640,"/size":16,"@id":"WerRegisterMemoryBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":931056,"/size":18,"@id":"WerReportSubmit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931040,"/size":18,"@id":"WerReportSubmit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557354,"/size":22,"@id":"wcscmp"}

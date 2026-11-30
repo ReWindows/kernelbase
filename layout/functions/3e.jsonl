@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132740,"/size":60,"@id":"?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64576,"/size":26,"@id":"?WerpHeapUnLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429892,"/size":384,"@id":"BasepAddPrefixAlias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925120,"/size":27,"@id":"FindNextStorageTypeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924960,"/size":27,"@id":"FindNextStorageTypeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431728,"/size":8,"@id":"FormatApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525744,"/size":144,"@id":"GetCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":896800,"/size":880,"@id":"GetCommState"}
@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":72400,"/size":40,"@id":"GetSystemDefaultLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247608,"/size":1448,"@id":"GetVolumeNameForRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418240,"/size":112,"@id":"HeapCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521520,"/size":6,"@id":"ImmGetVirtualKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521488,"/size":6,"@id":"ImmGetVirtualKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394192,"/size":1604,"@id":"Internal_EnumCalendarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551112,"/size":80,"@id":"IsDsBindWithSpnExWWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551192,"/size":78,"@id":"IsDsBindWithSpnExWWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451840,"/size":64,"@id":"PathCombineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863888,"/size":312,"@id":"PerfpEndQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96736,"/size":92,"@id":"QueryStateAtomValueInfo"}

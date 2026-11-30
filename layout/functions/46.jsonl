@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":119752,"/size":286,"@id":"?EnumKey@RegistryKey@Common@@QEAAJKAEAVStringBuffer@2@PEAU_FILETIME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210624,"/size":214,"@id":"?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132132,"/size":40,"@id":"?GetResourceId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521584,"/size":16,"@id":"?KerbClientBuildAsReqAuthenticator@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAT_LARGE_INTEGER@@PEAUKERB_PA_DATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521520,"/size":16,"@id":"?KerbClientBuildAsReqAuthenticator@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAT_LARGE_INTEGER@@PEAUKERB_PA_DATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":740324,"/size":24,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442704,"/size":88,"@id":"AppPolicyGetProcessTerminationMethod"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708320,"/size":64,"@id":"DsUnBindW"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":914592,"/size":578,"@id":"GetVolumeInformationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22772,"/size":388,"@id":"IgnoreCharacters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400368,"/size":176,"@id":"LocalLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927600,"/size":27,"@id":"PropVariantToBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927504,"/size":27,"@id":"PropVariantToBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376224,"/size":48,"@id":"QuirkIsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151392,"/size":56,"@id":"SkipPathTypeIndicator_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":788064,"/size":384,"@id":"UTF7ToUnicode"}

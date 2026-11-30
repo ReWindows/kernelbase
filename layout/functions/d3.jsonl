@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":870072,"/size":172,"@id":"?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_DUMP_COLLECTION@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":918476,"/size":228,"@id":"BaseSetNameInReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522752,"/size":9,"@id":"CM_Is_Dock_Station_Present"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522672,"/size":9,"@id":"CM_Is_Dock_Station_Present"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176128,"/size":120,"@id":"GetLocHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466128,"/size":16,"@id":"GetUnicodeStringToEightBitStringRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261360,"/size":32,"@id":"IsTimeZoneRedirectionEnabled"}

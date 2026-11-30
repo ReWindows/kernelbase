@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":556304,"/size":208,"@id":"GetSecureSystemAppDataFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367556,"/size":748,"@id":"GetSpecificDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":709376,"/size":160,"@id":"IsCharAlphaA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926608,"/size":14,"@id":"MsiLocateComponentA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926480,"/size":14,"@id":"MsiLocateComponentA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":907656,"/size":100,"@id":"QueryProcessActivityThrottlePolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522544,"/size":15,"@id":"RpcAsyncCancelCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522448,"/size":15,"@id":"RpcAsyncCancelCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773708,"/size":136,"@id":"ValidateStringArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548002,"/size":12,"@id":"__imp_load_BaseRegGetVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552238,"/size":133,"@id":"__imp_load_GetEnterpriseActionForCopy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553664,"/size":32,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetPlaceholderStatesFromFileAttributesAndReparsePointTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553632,"/size":32,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetPlaceholderStatesFromFileAttributesAndReparsePointTag"}

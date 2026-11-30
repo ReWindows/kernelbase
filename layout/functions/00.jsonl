@@ -3,14 +3,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":442208,"/size":96,"@id":"AppPolicyGetLifecycleManagement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451552,"/size":176,"@id":"DeleteFiber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54652,"/size":76,"@id":"DisableRegCachingForConstrainedImpersonation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522288,"/size":3,"@id":"DisplayUrlParseError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522192,"/size":3,"@id":"DisplayUrlParseError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566629,"/size":32,"@id":"EnumResourceLanguagesInternal$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521504,"/size":6,"@id":"ImmGetCompositionStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521472,"/size":6,"@id":"ImmGetCompositionStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531392,"/size":96,"@id":"PathFileExistsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542512,"/size":208,"@id":"PerfIncrementULongLongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":546608,"/size":6,"@id":"RtlUnicodeStringToAnsiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363248,"/size":432,"@id":"RtlpGetDynamicTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929024,"/size":17,"@id":"SHFormatDateTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928752,"/size":17,"@id":"SHFormatDateTimeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366288,"/size":332,"@id":"StoreTimeZoneCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406224,"/size":48,"@id":"SwitchedRegCloseKeyRaiseUMException_Current"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419712,"/size":96,"@id":"_TlgEnableCallback"}

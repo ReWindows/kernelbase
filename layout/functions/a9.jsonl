@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":930400,"/size":12,"@id":"BytesToDigits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164576,"/size":128,"@id":"CharLowerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125664,"/size":48,"@id":"CopySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522432,"/size":22,"@id":"NdrMesProcEncodeDecode2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522384,"/size":22,"@id":"NdrMesProcEncodeDecode2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426448,"/size":528,"@id":"OpenLangGroupsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808320,"/size":96,"@id":"PathIsPrefixA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":862164,"/size":232,"@id":"PerfpAddInstanceToStream"}
