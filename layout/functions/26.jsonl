@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":131600,"/size":464,"@id":"?FamilyMonikerStringToSid@PackageSid@@SAJPEBUCOMMON_STRING@Common@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78552,"/size":152,"@id":"?FormatPackageRelativeApplicationId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":748000,"/size":72,"@id":"?Log_Hr@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":764464,"/size":160,"@id":"?PackagePublisherIdFromPublisher@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":764336,"/size":160,"@id":"?PackagePublisherIdFromPublisher@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726104,"/size":184,"@id":"?PathCchRemoveFileSpecA@@YAJPEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77728,"/size":153,"@id":"?ValidateSettingNameInAtom@SettingValidator@@SA?BJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393936,"/size":48,"@id":"CancelWaitableTimer"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456816,"/size":96,"@id":"GetDriveTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691572,"/size":52,"@id":"GetHiragana"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515296,"/size":10,"@id":"NetpLoadFullJoinState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848624,"/size":10,"@id":"PSPropertyBag_ReadBOOL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848576,"/size":10,"@id":"PSPropertyBag_ReadBOOL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450672,"/size":112,"@id":"QueryMemoryResourceNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412640,"/size":64,"@id":"RemoveUnitFromList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438336,"/size":164,"@id":"SetFileInformationByHandle"}

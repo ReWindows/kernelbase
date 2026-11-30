@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":71672,"/size":287,"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35748,"/size":64,"@id":"?Unsubscribe@StateChangeNotification@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852128,"/size":26,"@id":"AcquireIAMKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852016,"/size":26,"@id":"AcquireIAMKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46064,"/size":96,"@id":"OpenState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678580,"/size":552,"@id":"SetTwoDigitYearInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398016,"/size":48,"@id":"SwitchedCloseHandleRaiseUMException_Current"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352560,"/size":192,"@id":"TlsSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810016,"/size":320,"@id":"WaitCommEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809888,"/size":320,"@id":"WaitCommEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188776,"/size":40,"@id":"Wow64pNtOpenKeyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502240,"/size":32,"@id":"__imp_load_BaseReadAppCompatDataForProcessWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508320,"/size":32,"@id":"__imp_load_EfsClientEncryptFileEx"}

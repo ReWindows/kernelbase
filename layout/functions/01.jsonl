@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75304,"/size":175,"@id":"?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637664,"/size":164,"@id":"BasepBaseCopyStreamStartActivity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801840,"/size":189,"@id":"BasepIoCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849072,"/size":15,"@id":"CStdStubBuffer_QueryInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802836,"/size":140,"@id":"CloseAllProcessHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848816,"/size":9,"@id":"GetCustomAccentLoadStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801712,"/size":189,"@id":"BasepIoCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849056,"/size":15,"@id":"CStdStubBuffer_QueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802708,"/size":140,"@id":"CloseAllProcessHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848880,"/size":9,"@id":"GetCustomAccentLoadStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349376,"/size":272,"@id":"GetFileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448976,"/size":16,"@id":"GetVersion_Win8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505776,"/size":96,"@id":"IsAreThereVisibleLogoffScriptsInternalWorkerPresent"}

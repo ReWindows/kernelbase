@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":720400,"/size":80,"@id":"GetLargestConsoleWindowSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450096,"/size":576,"@id":"GetPerformanceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32080,"/size":272,"@id":"IncrementPackageStatusVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780228,"/size":372,"@id":"KSetIsUnlockSettingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780100,"/size":372,"@id":"KSetIsUnlockSettingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371200,"/size":96,"@id":"PathRemoveBlanksW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490752,"/size":96,"@id":"PcwCreateNotifier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118332,"/size":260,"@id":"RegKrnInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473856,"/size":112,"@id":"SetXStateFeaturesMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853600,"/size":15,"@id":"WerUIPromptUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853488,"/size":15,"@id":"WerUIPromptUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511744,"/size":32,"@id":"__imp_load_BasepAppXExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505488,"/size":32,"@id":"__imp_load_WerUnregisterFileWorker"}

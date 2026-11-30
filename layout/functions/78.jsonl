@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":757540,"/size":136,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757412,"/size":136,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404584,"/size":116,"@id":"BaseRegTranslateToMachineClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141688,"/size":1144,"@id":"BasepConvertWin32AttributeList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488856,"/size":104,"@id":"BasepRemoteIsSMBv1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414864,"/size":152,"@id":"CreateTimerQueueTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411984,"/size":260,"@id":"DisablePredefinedHandleTableInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760848,"/size":64,"@id":"GetCurrentTargetPlatformContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760720,"/size":64,"@id":"GetCurrentTargetPlatformContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394768,"/size":528,"@id":"GetProcessMitigationPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705944,"/size":88,"@id":"NlsDestroyProcessCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756928,"/size":100,"@id":"ProductIdFromPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756800,"/size":100,"@id":"ProductIdFromPackageFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486928,"/size":92,"@id":"StmAllocateFlat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210048,"/size":48,"@id":"StrChrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505616,"/size":32,"@id":"__imp_load_GetGPOListInternalAWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505584,"/size":32,"@id":"__imp_load_WerGetFlagsWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499288,"/size":76,"@id":"__security_init_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766592,"/size":76,"@id":"`anonymous namespace'::Remover::DeleteFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766464,"/size":76,"@id":"`anonymous namespace'::Remover::DeleteFileW"}
