@@ -91,7 +91,7 @@
 {"/rva":2236240,"/size":0,"/vaddr":6444687184,"@id":"??_C@_0O@IKLPGPIJ@TpmGetPssSalt@"}
 {"/rva":2086048,"/size":0,"/vaddr":6444536992,"@id":"??_C@_0P@EFNJKIEK@FwStringToSids@"}
 {"/rva":2344304,"/size":0,"/vaddr":6444795248,"@id":"??_C@_15CJHECLLJ@?$AAx?$AAQ@"}
-{"/rva":2363888,"/size":0,"/vaddr":6444814832,"@id":"??_C@_1DI@KNIHPLAN@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAC?$AAo?$AAn?$AAD?$AAr?$AAv?$AA?2@"}
+{"/rva":2363936,"/size":0,"/vaddr":6444814880,"@id":"??_C@_1DI@KNIHPLAN@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAC?$AAo?$AAn?$AAD?$AAr?$AAv?$AA?2@"}
 {"/rva":2349504,"/size":0,"/vaddr":6444800448,"@id":"??_C@_1EG@EHNAOOPD@?$AAU?$AAn?$AAs?$AAu?$AAb?$AAs?$AAc?$AAr?$AAi?$AAb?$AAe?$AAS?$AAt?$AAa?$AAt@"}
 {"/rva":1948192,"/size":0,"/vaddr":6444399136,"@id":"??_C@_1M@OJHGICOH@?$AAc?$AAo?$AAm?$AA7?$AA?4@"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPCreateMicrosoftAccount@@YAJPEBDPEAPEAPEAX@Z"}
@@ -168,7 +168,7 @@
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"WintrustGetDefaultForUsage"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WlanInternalGetNetworkBssListWithFTMData"}
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsGetReaderProperty"}
-{"/rva":2437152,"/size":0,"/vaddr":6444888096,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_sidebyside_l1_1_0_dll"}
+{"/rva":2437216,"/size":0,"/vaddr":6444888160,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_sidebyside_l1_1_0_dll"}
 {"/rva":2538432,"/size":0,"/vaddr":6444989376,"@id":"__hmod__ext_ms_win_appmodel_appexecutionalias_l1_1_1_dll"}
 {"/rva":1738600,"/size":0,"/vaddr":6444189544,"@id":"__imp_NtCreateNamedPipeFile"}
 {"/rva":1738776,"/size":0,"/vaddr":6444189720,"@id":"__imp_NtCreateTimer"}
@@ -254,7 +254,7 @@
 {"/rva":572080,"/size":0,"/vaddr":6443023024,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_SHIsChildOrSelf"}
 {"/rva":572080,"/size":0,"/vaddr":6443023024,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetThemeFont"}
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"ext_ms_win_wwaext_module_l1_1_0_GetExtensionWebModuleCount"}
-{"/rva":2545032,"/size":0,"/vaddr":6444995976,"@id":"gNlsProcessCacheLock"}
+{"/rva":2545000,"/size":0,"/vaddr":6444995944,"@id":"gNlsProcessCacheLock"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"glBlendFuncSeparate"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"glFlush"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_value_bytes"}

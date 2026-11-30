@@ -35,7 +35,7 @@
 {"/rva":1876784,"/size":0,"/vaddr":6444327728,"@id":"??_C@_0BI@JNALIEPC@HcsGetServiceProperties@"}
 {"/rva":2056536,"/size":0,"/vaddr":6444507480,"@id":"??_C@_0BI@JOKAPFIO@DriverPackageEnumFilesW@"}
 {"/rva":2066296,"/size":0,"/vaddr":6444517240,"@id":"??_C@_0BI@OLLNGEEM@EdpGetPrimaryIdentities@"}
-{"/rva":2329744,"/size":0,"/vaddr":6444780688,"@id":"??_C@_0BJ@CFGOCDFE@AntiTheftUnprotectDevice@"}
+{"/rva":2329784,"/size":0,"/vaddr":6444780728,"@id":"??_C@_0BJ@CFGOCDFE@AntiTheftUnprotectDevice@"}
 {"/rva":2232880,"/size":0,"/vaddr":6444683824,"@id":"??_C@_0BJ@KNEAPJPD@TetheringGetSharingState@"}
 {"/rva":1919440,"/size":0,"/vaddr":6444370384,"@id":"??_C@_0BK@DGEOGGEG@WwanDeleteDMConfigProfile@"}
 {"/rva":1773296,"/size":0,"/vaddr":6444224240,"@id":"??_C@_0BK@JNGCIJPK@SetIsDeveloperModeEnabled@"}

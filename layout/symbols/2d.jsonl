@@ -259,4 +259,4 @@
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_str_value"}
 {"/procedure_size":9,"/rva":947920,"/size":9,"/vaddr":6443398864,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_07c576da55dd6c8cd33b88a5da5c3e0d> >::NotifyFailure"}
 {"/procedure_size":13,"/rva":146728,"/size":13,"/vaddr":6442597672,"@id":"wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_ACL *,void (__cdecl*)(void *),&wil::details::RtlFreeProcessHeap,wistd::integral_constant<unsigned __int64,0>,_ACL *,_ACL *,0,std::nullptr_t> > >::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_ACL *,void (__cdecl*)(void *),&wil::details::RtlFreeProcessHeap,wistd::integral_constant<unsigned __int64,0>,_ACL *,_ACL *,0,std::nullptr_t> > >"}
-{"/rva":2445576,"/size":0,"/vaddr":6444896520,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":2445640,"/size":0,"/vaddr":6444896584,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLB"}

@@ -254,4 +254,4 @@
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"sqlite3_thread_cleanup"}
 {"/rva":538160,"/size":0,"/vaddr":6442989104,"@id":"ubrk_getBinaryRules"}
 {"/rva":2613424,"/size":0,"/vaddr":6445064368,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2445088,"/size":0,"/vaddr":6444896032,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2445152,"/size":0,"/vaddr":6444896096,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLB"}

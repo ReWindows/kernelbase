@@ -1,5 +1,5 @@
-{"/rva":2353652,"/size":0,"/vaddr":6444804596,"@id":"??_C@_03OIPNOJMA@aux@"}
-{"/rva":2353952,"/size":0,"/vaddr":6444804896,"@id":"??_C@_05GKHLMEA@lpt7?4@"}
+{"/rva":2353660,"/size":0,"/vaddr":6444804604,"@id":"??_C@_03OIPNOJMA@aux@"}
+{"/rva":2353968,"/size":0,"/vaddr":6444804912,"@id":"??_C@_05GKHLMEA@lpt7?4@"}
 {"/rva":2113224,"/size":0,"/vaddr":6444564168,"@id":"??_C@_0BB@DDKPAFEM@CreateIpNetEntry@"}
 {"/rva":2189256,"/size":0,"/vaddr":6444640200,"@id":"??_C@_0BB@DEBAPFLG@RasPhonebookDlgW@"}
 {"/rva":2249472,"/size":0,"/vaddr":6444700416,"@id":"??_C@_0BB@GFPAKGNB@GetClassLongPtrW@"}
@@ -50,7 +50,7 @@
 {"/rva":2291496,"/size":0,"/vaddr":6444742440,"@id":"??_C@_0BN@GHFEBMBI@sqlite3_win32_set_directory8@"}
 {"/rva":2189200,"/size":0,"/vaddr":6444640144,"@id":"??_C@_0BN@IEGGMKKL@RasSrvAllowConnectionsConfig@"}
 {"/rva":2181768,"/size":0,"/vaddr":6444632712,"@id":"??_C@_0BO@HBICDBFH@PropVariantToInt16VectorAlloc@"}
-{"/rva":2329656,"/size":0,"/vaddr":6444780600,"@id":"??_C@_0BP@CILAFHAL@AntiTheftCheckProtectionStatus@"}
+{"/rva":2329688,"/size":0,"/vaddr":6444780632,"@id":"??_C@_0BP@CILAFHAL@AntiTheftCheckProtectionStatus@"}
 {"/rva":2181080,"/size":0,"/vaddr":6444632024,"@id":"??_C@_0BP@EIDIMDGE@PropVariantToUInt32WithDefault@"}
 {"/rva":2074792,"/size":0,"/vaddr":6444525736,"@id":"??_C@_0BP@IAIDAAIO@MFCreateVideoMixerAndPresenter@"}
 {"/rva":1976800,"/size":0,"/vaddr":6444427744,"@id":"??_C@_0BP@MIPGFBOJ@ext?9ms?9win?9gdi?9font?9l1?91?93?4dll@"}
@@ -234,7 +234,7 @@
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_winrt_storage_l1_1_0_CreateStorageItemFromPath_FullTrustCaller_ForPackage"}
 {"/rva":572528,"/size":0,"/vaddr":6443023472,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanSetDMConfigProfile"}
 {"/rva":572432,"/size":0,"/vaddr":6443023376,"@id":"ext_ms_win_xaudio_platform_l1_1_0_GetXAudioDefaultProcessorForCurrentPlatform"}
-{"/rva":2547528,"/size":0,"/vaddr":6444998472,"@id":"gPreferNumericInitialJapaneseEra"}
+{"/rva":2547464,"/size":0,"/vaddr":6444998408,"@id":"gPreferNumericInitialJapaneseEra"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"glBindTexture"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"ldap_get_values_lenW"}
 {"/rva":1427224,"/size":0,"/vaddr":6443878168,"@id":"sThousand"}

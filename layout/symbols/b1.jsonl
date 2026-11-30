@@ -1,6 +1,6 @@
 {"/procedure_size":1746,"/rva":585704,"/size":1746,"/vaddr":6443036648,"@id":"<lambda_3cba297c5577590c6e7ef85b41f5b6a9>::operator()"}
 {"/procedure_size":148,"/rva":589172,"/size":148,"/vaddr":6443040116,"@id":"<lambda_896d9454be5b4d82144fddfe349bd208>::operator()"}
-{"/rva":2353760,"/size":0,"/vaddr":6444804704,"@id":"??_C@_04KJLDJHIO@lpt3@"}
+{"/rva":2353744,"/size":0,"/vaddr":6444804688,"@id":"??_C@_04KJLDJHIO@lpt3@"}
 {"/rva":2098880,"/size":0,"/vaddr":6444549824,"@id":"??_C@_09EJEFPMLL@GdipGetDC@"}
 {"/rva":1858384,"/size":0,"/vaddr":6444309328,"@id":"??_C@_09MLMOFCAG@FloodFill@"}
 {"/rva":2078816,"/size":0,"/vaddr":6444529760,"@id":"??_C@_0BA@CKBLCDCI@FWFreeCryptoSet@"}
@@ -24,7 +24,7 @@
 {"/rva":1854456,"/size":0,"/vaddr":6444305400,"@id":"??_C@_0BG@IDGFDNGO@FWIndicateProxyForUrl@"}
 {"/rva":2160688,"/size":0,"/vaddr":6444611632,"@id":"??_C@_0BG@OCFGPKIA@ObjectStublessClient4@"}
 {"/rva":2206128,"/size":0,"/vaddr":6444657072,"@id":"??_C@_0BH@ONBLALPM@SampGetAccessAttribute@"}
-{"/rva":2365256,"/size":0,"/vaddr":6444816200,"@id":"??_C@_0BI@BHOJGDOO@BroadcastSystemMessageW@"}
+{"/rva":2365304,"/size":0,"/vaddr":6444816248,"@id":"??_C@_0BI@BHOJGDOO@BroadcastSystemMessageW@"}
 {"/rva":2056904,"/size":0,"/vaddr":6444507848,"@id":"??_C@_0BI@LMNLGPBC@DSCreateSharedFileToken@"}
 {"/rva":2285088,"/size":0,"/vaddr":6444736032,"@id":"??_C@_0BI@MILPPDII@FtpSetCurrentDirectoryW@"}
 {"/rva":2171048,"/size":0,"/vaddr":6444621992,"@id":"??_C@_0BJ@CGBNKAPJ@PeerCollabInviteEndpoint@"}
@@ -152,7 +152,7 @@
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"WinStationSendMessageA"}
 {"/procedure_size":31,"/rva":1064048,"/size":31,"/vaddr":6443514992,"@id":"WmiDevInstToInstanceNameW"}
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"_NWLogonSetAdmin"}
-{"/rva":2437440,"/size":0,"/vaddr":6444888384,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_efswrt_l1_1_0_dll"}
+{"/rva":2437504,"/size":0,"/vaddr":6444888448,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_efswrt_l1_1_0_dll"}
 {"/rva":1738232,"/size":0,"/vaddr":6444189176,"@id":"__imp_LdrGetFileNameFromLoadAsDataTable"}
 {"/rva":2613648,"/size":0,"/vaddr":6445064592,"@id":"__imp_RemoteRegQueryMultipleValues2Wrapper"}
 {"/rva":1737760,"/size":0,"/vaddr":6444188704,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}

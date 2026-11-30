@@ -1,6 +1,6 @@
 {"/procedure_size":174,"/rva":579260,"/size":174,"/vaddr":6443030204,"@id":"<lambda_6ac86ad87b5c56253bcf211f7b570faf>::operator()"}
 {"/procedure_size":193,"/rva":947176,"/size":193,"/vaddr":6443398120,"@id":"<lambda_fc89b60f8941b33968cefd2238982890>::operator()"}
-{"/rva":2353976,"/size":0,"/vaddr":6444804920,"@id":"??_C@_05NPLPLHN@lpt8?4@"}
+{"/rva":2353960,"/size":0,"/vaddr":6444804904,"@id":"??_C@_05NPLPLHN@lpt8?4@"}
 {"/rva":1791520,"/size":0,"/vaddr":6444242464,"@id":"??_C@_08FPDHEMBB@StrPBrkW@"}
 {"/rva":2172904,"/size":0,"/vaddr":6444623848,"@id":"??_C@_08PJHEIKK@StmWrite@"}
 {"/rva":2337864,"/size":0,"/vaddr":6444788808,"@id":"??_C@_09FBNMMHMJ@Exception@"}
@@ -115,12 +115,12 @@
 {"/procedure_size":10,"/rva":541584,"/size":10,"/vaddr":6442992528,"@id":"WSCDeinstallProvider32"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"WinHttpGetDefaultProxyConfiguration"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WinHttpPacJsWorkerMain"}
-{"/rva":2547584,"/size":0,"/vaddr":6444998528,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkknlwvoUhgzgvnzmztviUzkrhvgUoryUlyquivUznwGEUkivxlnkOlyq@StateManagerApiSetLib"}
+{"/rva":2547520,"/size":0,"/vaddr":6444998464,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkknlwvoUhgzgvnzmztviUzkrhvgUoryUlyquivUznwGEUkivxlnkOlyq@StateManagerApiSetLib"}
 {"/rva":2538248,"/size":0,"/vaddr":6444989192,"@id":"__hmod__api_ms_win_security_sddl_l1_1_0_dll"}
 {"/rva":1735304,"/size":0,"/vaddr":6444186248,"@id":"__imp_NtReleaseMutant"}
 {"/rva":1739856,"/size":0,"/vaddr":6444190800,"@id":"__imp_RtlSetCurrentDirectory_U"}
 {"/rva":1736120,"/size":0,"/vaddr":6444187064,"@id":"__imp_sqrt"}
-{"/rva":2367648,"/size":0,"/vaddr":6444818592,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":2367704,"/size":0,"/vaddr":6444818648,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":563680,"/size":36,"/vaddr":6443014624,"@id":"__security_check_cookie"}
 {"/rva":572224,"/size":0,"/vaddr":6443023168,"@id":"api_ms_win_appmodel_state_l1_2_0_UnregisterStateLock"}
 {"/rva":572288,"/size":0,"/vaddr":6443023232,"@id":"api_ms_win_core_bicltapi_l1_1_4_BiQuerySystemStateBroadcastChannels"}

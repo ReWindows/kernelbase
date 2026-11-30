@@ -65,7 +65,7 @@
 {"/rva":2033144,"/size":0,"/vaddr":6444484088,"@id":"??_C@_0CA@MJODGGGB@CreateDispatcherQueueController@"}
 {"/rva":1865328,"/size":0,"/vaddr":6444316272,"@id":"??_C@_0CA@NDICNIIC@NtGdiDvpGetVideoPortConnectInfo@"}
 {"/rva":2065792,"/size":0,"/vaddr":6444516736,"@id":"??_C@_0CB@GFMKBIPA@EdpShouldShowEnterpriseIndicato@"}
-{"/rva":2329776,"/size":0,"/vaddr":6444780720,"@id":"??_C@_0CB@HJELLJJG@AntiTheftUnprotectDeviceFromOOB@"}
+{"/rva":2329720,"/size":0,"/vaddr":6444780664,"@id":"??_C@_0CB@HJELLJJG@AntiTheftUnprotectDeviceFromOOB@"}
 {"/rva":2128544,"/size":0,"/vaddr":6444579488,"@id":"??_C@_0CC@IDNEKAJF@MFDeserializeAttributesFromStre@"}
 {"/rva":1996640,"/size":0,"/vaddr":6444447584,"@id":"??_C@_0CD@DELFBNMC@api?9ms?9win?9eventing?9tdh?9l1?91?91?4@"}
 {"/rva":2270744,"/size":0,"/vaddr":6444721688,"@id":"??_C@_0CE@NEHJDLBM@WsCreateServiceEndpointFromTemp@"}

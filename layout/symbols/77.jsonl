@@ -71,11 +71,11 @@
 {"/rva":2341772,"/size":0,"/vaddr":6444792716,"@id":"??_C@_15IPMGINBJ@?$AAN?$AAJ@"}
 {"/rva":1947592,"/size":0,"/vaddr":6444398536,"@id":"??_C@_1CE@BGEMHEPM@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":1758536,"/size":0,"/vaddr":6444209480,"@id":"??_C@_1DC@KMLDAMOK@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAA?$AAp?$AAp?$AA_?$AAc?$AAw?$AA5?$AAn@"}
-{"/rva":2366400,"/size":0,"/vaddr":6444817344,"@id":"??_C@_1HA@EPCJMEAH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":2366448,"/size":0,"/vaddr":6444817392,"@id":"??_C@_1HA@EPCJMEAH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":224972,"/size":68,"/vaddr":6442675916,"@id":"?FreeSidsInSidArray@ReservedForLocalUse@@YAXPEAPEAXKH@Z"}
 {"/rva":926700,"/size":92,"/vaddr":6443377644,"@id":"?UpdateLoaderAlternatePath@Globals@ARI@@SAJXZ"}
 {"/rva":282804,"/size":0,"/vaddr":6442733748,"@id":"?WerpHeapFree@@YAHPEAU_WER_HEAP_MAIN_HEADER@@PEAX@Z"}
-{"/rva":2547392,"/size":0,"/vaddr":6444998336,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
+{"/rva":2547328,"/size":0,"/vaddr":6444998272,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"AcquireInteractiveControlBackgroundAccess"}
 {"/rva":935896,"/size":472,"/vaddr":6443386840,"@id":"AppXLookupPerMachineValue"}
 {"/procedure_size":30,"/rva":1064448,"/size":30,"/vaddr":6443515392,"@id":"AvCreateTaskIndex"}
@@ -102,7 +102,7 @@
 {"/rva":420784,"/size":96,"/vaddr":6442871728,"@id":"GetSystemWindowsDirectoryW"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"HTTP2ProcessComplexTReceive"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"IECompatLogPopupMgr"}
-{"/rva":2485053,"/size":0,"/vaddr":6444935997,"@id":"InitOnceInitialize"}
+{"/rva":2485117,"/size":0,"/vaddr":6444936061,"@id":"InitOnceInitialize"}
 {"/procedure_size":19,"/rva":540784,"/size":19,"/vaddr":6442991728,"@id":"InitVariantFromGUIDAsString"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"IntPstValidate"}
 {"/procedure_size":386,"/rva":135328,"/size":386,"/vaddr":6442586272,"@id":"IsCBSManifestRegisteredPackage"}
@@ -238,4 +238,4 @@
 {"/rva":572144,"/size":0,"/vaddr":6443023088,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUIWaitForUserAction"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"glEnableVertexAttribArray"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"glTexImage2DRobustANGLE"}
-{"/rva":2445168,"/size":0,"/vaddr":6444896112,"@id":"ext-ms-win-kernel32-quirks-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":2445232,"/size":0,"/vaddr":6444896176,"@id":"ext-ms-win-kernel32-quirks-l1-1-1_NULL_THUNK_DATA_DLB"}

@@ -118,7 +118,7 @@
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"DrtCreateDnsBootstrapResolver"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"EnumServicesStatusExA"}
 {"/procedure_size":13,"/rva":1073552,"/size":13,"/vaddr":6443524496,"@id":"EnumWindowServices"}
-{"/rva":2473280,"/size":0,"/vaddr":6444924224,"@id":"EventSetInformation#1"}
+{"/rva":2473344,"/size":0,"/vaddr":6444924288,"@id":"EventSetInformation#1"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"ExtCreatePen"}
 {"/rva":1078112,"/size":0,"/vaddr":6443529056,"@id":"FileSystemRegKeyName"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"FwGetProfileTypeFromProfileIndex"}
@@ -135,7 +135,7 @@
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"IsBatteryBad"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"LeaveCriticalPolicySectionInternal"}
 {"/rva":206816,"/size":1264,"/vaddr":6442657760,"@id":"LocalBaseRegQueryValue"}
-{"/rva":2540000,"/size":0,"/vaddr":6444990944,"@id":"LocalIoStatusBlock"}
+{"/rva":2539984,"/size":0,"/vaddr":6444990928,"@id":"LocalIoStatusBlock"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"LsaIQueryPackageAttrInLogonSession"}
 {"/procedure_size":6,"/rva":539744,"/size":6,"/vaddr":6442990688,"@id":"MesDecodeBufferHandleCreate"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"NetJoinDomain"}
@@ -167,7 +167,7 @@
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"WinStationQueryLicense"}
 {"/rva":748196,"/size":0,"/vaddr":6443199140,"@id":"_TlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv"}
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"_WinStationNotifyLogon"}
-{"/rva":2437568,"/size":0,"/vaddr":6444888512,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_errorhandling_l1_1_0_dll"}
+{"/rva":2437632,"/size":0,"/vaddr":6444888576,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_errorhandling_l1_1_0_dll"}
 {"/rva":1739936,"/size":0,"/vaddr":6444190880,"@id":"__imp_RtlValidateHeap"}
 {"/rva":1739192,"/size":0,"/vaddr":6444190136,"@id":"__imp_TpCaptureCaller"}
 {"/rva":1737272,"/size":0,"/vaddr":6444188216,"@id":"__imp_TpStartAsyncIoOperation"}

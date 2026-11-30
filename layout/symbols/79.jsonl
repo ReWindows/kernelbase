@@ -63,9 +63,9 @@
 {"/rva":2294808,"/size":0,"/vaddr":6444745752,"@id":"??_C@_0P@ICPAEPKO@sqlite3_malloc@"}
 {"/rva":2343592,"/size":0,"/vaddr":6444794536,"@id":"??_C@_15ICMFPIBK@?$AA?$CI?$AAE@"}
 {"/rva":2344584,"/size":0,"/vaddr":6444795528,"@id":"??_C@_15NICCJJGM@?$AAw?$AAQ@"}
-{"/rva":2365304,"/size":0,"/vaddr":6444816248,"@id":"??_C@_1BE@LNIGIBEH@?$AA?2?$AAG?$AAL?$AAO?$AAB?$AAA?$AAL?$AA?$DP?$AA?$DP@"}
+{"/rva":2365352,"/size":0,"/vaddr":6444816296,"@id":"??_C@_1BE@LNIGIBEH@?$AA?2?$AAG?$AAL?$AAO?$AAB?$AAA?$AAL?$AA?$DP?$AA?$DP@"}
 {"/rva":1945184,"/size":0,"/vaddr":6444396128,"@id":"??_C@_1HM@FNDLGPLN@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":2356432,"/size":0,"/vaddr":6444807376,"@id":"??_C@_1IE@GHPKPIMO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":2356624,"/size":0,"/vaddr":6444807568,"@id":"??_C@_1IE@GHPKPIMO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":228688,"/size":0,"/vaddr":6442679632,"@id":"?BreakUrls@@YAJPEAGPEAU_UrlParts@@PEBGPEAVShStrW@@1K@Z"}
 {"/rva":938112,"/size":80,"/vaddr":6443389056,"@id":"?DefaultFindFirstCallback@DirectoryTreeWalker@Common@@CAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/rva":896800,"/size":0,"/vaddr":6443347744,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
@@ -153,7 +153,7 @@
 {"/rva":1740056,"/size":0,"/vaddr":6444191000,"@id":"__imp_NtRaiseException"}
 {"/rva":1736592,"/size":0,"/vaddr":6444187536,"@id":"__imp_RtlCheckTokenMembershipEx"}
 {"/rva":1736184,"/size":0,"/vaddr":6444187128,"@id":"__imp_RtlReleaseActivationContext"}
-{"/rva":2506478,"/size":0,"/vaddr":6444957422,"@id":"__misaligned_access"}
+{"/rva":2506542,"/size":0,"/vaddr":6444957486,"@id":"__misaligned_access"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"`anonymous namespace'::IsoDebugSetBehavior"}
 {"/rva":572160,"/size":0,"/vaddr":6443023104,"@id":"api_ms_win_appmodel_runtime_l1_1_1_ClosePackageInfo"}
 {"/rva":572288,"/size":0,"/vaddr":6443023232,"@id":"api_ms_win_core_biptcltapi_l1_1_5_BiPtSignalEvent"}

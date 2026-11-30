@@ -1,5 +1,5 @@
 {"/rva":1731744,"/size":0,"/vaddr":6444182688,"@id":"??_7StringBufferBuilder@Common@@6B@"}
-{"/rva":2353640,"/size":0,"/vaddr":6444804584,"@id":"??_C@_01LFCBOECM@?4@"}
+{"/rva":2353644,"/size":0,"/vaddr":6444804588,"@id":"??_C@_01LFCBOECM@?4@"}
 {"/rva":2318436,"/size":0,"/vaddr":6444769380,"@id":"??_C@_04PLLAMJDM@?4dot@"}
 {"/rva":2245120,"/size":0,"/vaddr":6444696064,"@id":"??_C@_08JPNHDDML@SetPropW@"}
 {"/rva":2094984,"/size":0,"/vaddr":6444545928,"@id":"??_C@_08MLDLDGNN@GdiFlush@"}
@@ -71,7 +71,7 @@
 {"/rva":1998528,"/size":0,"/vaddr":6444449472,"@id":"??_C@_0CO@LDDIDBIM@api?9ms?9win?9core?9winrt?9errorpriv@"}
 {"/rva":1996464,"/size":0,"/vaddr":6444447408,"@id":"??_C@_0CP@GMBBDOPC@api?9ms?9win?9gaming?9expandedresou@"}
 {"/rva":1962912,"/size":0,"/vaddr":6444413856,"@id":"??_C@_0DC@FNECBOEC@ext?9ms?9win?9session?9candidateacc@"}
-{"/rva":2363040,"/size":0,"/vaddr":6444813984,"@id":"??_C@_0EA@BBOJNMFD@WER?1Heap?3?$CFu?3?5ERROR?5Exception?5wh@"}
+{"/rva":2363168,"/size":0,"/vaddr":6444814112,"@id":"??_C@_0EA@BBOJNMFD@WER?1Heap?3?$CFu?3?5ERROR?5Exception?5wh@"}
 {"/rva":1852896,"/size":0,"/vaddr":6444303840,"@id":"??_C@_0EH@MPDCLKKN@PolicyManager_GetSecurityPolicy@"}
 {"/rva":2222640,"/size":0,"/vaddr":6444673584,"@id":"??_C@_0L@DNAKKCMO@PathIsURLW@"}
 {"/rva":2289536,"/size":0,"/vaddr":6444740480,"@id":"??_C@_0L@JHBKLIBG@SCardAudit@"}
@@ -117,7 +117,7 @@
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"IcfGetOperationalMode"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"ImmGetDefaultIMEWnd"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"Int_FwValidateComplianceAndReduceAuthSetToVersion"}
-{"/rva":2485859,"/size":0,"/vaddr":6444936803,"@id":"InterlockedPushListSListEx"}
+{"/rva":2485923,"/size":0,"/vaddr":6444936867,"@id":"InterlockedPushListSListEx"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"InternetCanonicalizeUrlW"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"InternetCloseHandle"}
 {"/rva":569324,"/size":0,"/vaddr":6443020268,"@id":"IsAreThereVisibleLogoffScriptsInternalWorkerPresent"}
@@ -135,7 +135,7 @@
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"PolicyManager_GetDeviceLockPolicy_AlphanumericDevicePasswordRequired"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"PowerInternalSetActiveScheme"}
 {"/procedure_size":19,"/rva":540784,"/size":19,"/vaddr":6442991728,"@id":"PropVariantToVariant"}
-{"/rva":2494235,"/size":0,"/vaddr":6444945179,"@id":"QueryPerformanceFrequency"}
+{"/rva":2494299,"/size":0,"/vaddr":6444945243,"@id":"QueryPerformanceFrequency"}
 {"/rva":56832,"/size":380,"/vaddr":6442507776,"@id":"RegSetKeySecurity"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"RmAccessCheckOnSelf"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"SCardGetReaderDeviceInstanceIdW"}
@@ -263,4 +263,4 @@
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"glUniform1f"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"udatpg_close"}
 {"/procedure_size":14,"/rva":540896,"/size":14,"/vaddr":6442991840,"@id":"wsprintfA"}
-{"/rva":2438856,"/size":0,"/vaddr":6444889800,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2438920,"/size":0,"/vaddr":6444889864,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLN"}

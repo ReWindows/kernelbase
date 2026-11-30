@@ -77,7 +77,7 @@
 {"/rva":1800808,"/size":0,"/vaddr":6444251752,"@id":"??_C@_0CK@MOBMJIOF@D3DKMTWaitForSynchronizationObj@"}
 {"/rva":2353192,"/size":0,"/vaddr":6444804136,"@id":"??_C@_0DE@GILDILLK@internal?2sdk?2inc?2wil?2opensource@"}
 {"/rva":2176072,"/size":0,"/vaddr":6444627016,"@id":"??_C@_0DI@CIEEHMJM@PolicyManager_GetSecurityPolicy@"}
-{"/rva":2361952,"/size":0,"/vaddr":6444812896,"@id":"??_C@_0FK@JPLPDOJO@WER?1CrashAPI?3?$CFu?3?5ERROR?5StringCc@"}
+{"/rva":2362112,"/size":0,"/vaddr":6444813056,"@id":"??_C@_0FK@JPLPDOJO@WER?1CrashAPI?3?$CFu?3?5ERROR?5StringCc@"}
 {"/rva":1955632,"/size":0,"/vaddr":6444406576,"@id":"??_C@_0L@DFEJKAOG@pidgen?4dll@"}
 {"/rva":2045808,"/size":0,"/vaddr":6444496752,"@id":"??_C@_0L@HMNKEIDD@DafMemFree@"}
 {"/rva":1903336,"/size":0,"/vaddr":6444354280,"@id":"??_C@_0L@PKPMCPBF@SCardPciT0@"}
@@ -274,6 +274,6 @@
 {"/rva":572528,"/size":0,"/vaddr":6443023472,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanGetProfileIstream"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsTestHookCreateLoopingSelector"}
 {"/rva":572256,"/size":32,"/vaddr":6443023200,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaIsSlotCBoot"}
-{"/rva":2544536,"/size":0,"/vaddr":6444995480,"@id":"gpSysLocHashN"}
+{"/rva":2544504,"/size":0,"/vaddr":6444995448,"@id":"gpSysLocHashN"}
 {"/rva":537392,"/size":16,"/vaddr":6442988336,"@id":"s_RequestHrtfData"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_complete"}

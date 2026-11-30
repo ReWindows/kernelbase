@@ -10,7 +10,7 @@
 {"/rva":2282440,"/size":0,"/vaddr":6444733384,"@id":"??_C@_0BC@NAEAPAMJ@InternetGoOnlineA@"}
 {"/rva":1842552,"/size":0,"/vaddr":6444293496,"@id":"??_C@_0BD@EEBHFBFK@ClusterRegSetValue@"}
 {"/rva":2073824,"/size":0,"/vaddr":6444524768,"@id":"??_C@_0BD@JDNHKIML@JetCreateDatabaseA@"}
-{"/rva":2364272,"/size":0,"/vaddr":6444815216,"@id":"??_C@_0BD@JNIFKMLK@DBWIN_BUFFER_READY@"}
+{"/rva":2364320,"/size":0,"/vaddr":6444815264,"@id":"??_C@_0BD@JNIFKMLK@DBWIN_BUFFER_READY@"}
 {"/rva":1871256,"/size":0,"/vaddr":6444322200,"@id":"??_C@_0BD@LHPDBBHJ@PlayMetaFileRecord@"}
 {"/rva":2078936,"/size":0,"/vaddr":6444529880,"@id":"??_C@_0BD@LOPEAPBA@FWCopyFirewallRule@"}
 {"/rva":2083960,"/size":0,"/vaddr":6444534904,"@id":"??_C@_0BD@MMGPNBCI@FwHashtableDestroy@"}
@@ -78,14 +78,14 @@
 {"/rva":1762720,"/size":0,"/vaddr":6444213664,"@id":"??_C@_1BA@EELBMBKA@?$AAM?$AAU?$AAI?$AA_?$AAD?$AAl?$AAt@"}
 {"/rva":2346184,"/size":0,"/vaddr":6444797128,"@id":"??_C@_1BO@OJANDDEL@?$AAI?$AAn?$AAi?$AAt?$AAi?$AAa?$AAl?$AAE?$AAr?$AAa?$AAY?$AAe?$AAa?$AAr@"}
 {"/rva":2348648,"/size":0,"/vaddr":6444799592,"@id":"??_C@_1CO@FDCALPOP@?$AAG?$AAe?$AAt?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg@"}
-{"/rva":2357664,"/size":0,"/vaddr":6444808608,"@id":"??_C@_1DA@IKIGNGLK@?$AAC?$AAo?$AAd?$AAe?$AAI?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy?$AA?4?$AAT@"}
-{"/rva":2365728,"/size":0,"/vaddr":6444816672,"@id":"??_C@_1EI@MEPMEHFB@?$AA?2?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?2@"}
+{"/rva":2357752,"/size":0,"/vaddr":6444808696,"@id":"??_C@_1DA@IKIGNGLK@?$AAC?$AAo?$AAd?$AAe?$AAI?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy?$AA?4?$AAT@"}
+{"/rva":2365776,"/size":0,"/vaddr":6444816720,"@id":"??_C@_1EI@MEPMEHFB@?$AA?2?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?2@"}
 {"/rva":906484,"/size":188,"/vaddr":6443357428,"@id":"?EnsureCapacity@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K@Z"}
 {"/rva":962524,"/size":100,"/vaddr":6443413468,"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"}
 {"/rva":151268,"/size":0,"/vaddr":6442602212,"@id":"?Open@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z"}
 {"/rva":155100,"/size":116,"/vaddr":6442606044,"@id":"?StrCopyOutW@@YAJPEBGPEAGPEAK@Z"}
-{"/rva":2547648,"/size":0,"/vaddr":6444998592,"@id":"?cachedAppModelVersion@?1??GetCachedAppModelVersionPtr@ReservedForLocalUse@@YAPEC_KXZ@4_KC"}
-{"/rva":2547400,"/size":0,"/vaddr":6444998344,"@id":"?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@ZEA"}
+{"/rva":2547584,"/size":0,"/vaddr":6444998528,"@id":"?cachedAppModelVersion@?1??GetCachedAppModelVersionPtr@ReservedForLocalUse@@YAPEC_KXZ@4_KC"}
+{"/rva":2547336,"/size":0,"/vaddr":6444998280,"@id":"?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@ZEA"}
 {"/rva":120608,"/size":312,"/vaddr":6442571552,"@id":"AppXGetOSMaxVersionTested"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"AzureDpsDeleteDevice"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"Bcp47GetNlsForm"}

@@ -100,7 +100,7 @@
 {"/rva":283164,"/size":148,"/vaddr":6442734108,"@id":"?WerpHeapGetBlockFromFreeList@@YAPEAU_WER_HEAP_BLOCK_HEADER@@PEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
 {"/rva":572080,"/size":0,"/vaddr":6443023024,"@id":"?api_ms_win_core_winrt_l1_1_0_RoActivateInstance@@YAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"}
 {"/rva":572320,"/size":0,"/vaddr":6443023264,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserSize@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
-{"/rva":2544904,"/size":0,"/vaddr":6444995848,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2544872,"/size":0,"/vaddr":6444995816,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"AllocateAndGetUdpExTableFromStack"}
 {"/rva":526608,"/size":32,"/vaddr":6442977552,"@id":"AreFileApisANSI"}
 {"/procedure_size":62,"/rva":166968,"/size":62,"/vaddr":6442617912,"@id":"BreakFragment"}
@@ -261,7 +261,7 @@
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanAllocateMemory"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_xaml_pal_l1_1_0_GetThemeServices"}
 {"/rva":572368,"/size":32,"/vaddr":6443023312,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtIsXboxPlatformCapabilityEnabled"}
-{"/rva":2547296,"/size":0,"/vaddr":6444998240,"@id":"g_wil_details_pfnFeatureLoggingHook"}
+{"/rva":2547232,"/size":0,"/vaddr":6444998176,"@id":"g_wil_details_pfnFeatureLoggingHook"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"inet_ntoa"}
 {"/rva":2534944,"/size":0,"/vaddr":6444985888,"@id":"machineSeparator"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_sourceid"}

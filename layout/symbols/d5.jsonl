@@ -44,7 +44,7 @@
 {"/rva":2329848,"/size":0,"/vaddr":6444780792,"@id":"??_C@_0BJ@FHEKHAML@FreeDeviceClaimsResponse@"}
 {"/rva":1862528,"/size":0,"/vaddr":6444313472,"@id":"??_C@_0BJ@IABIHJDF@NtGdiConvertMetafileRect@"}
 {"/rva":2086648,"/size":0,"/vaddr":6444537592,"@id":"??_C@_0BJ@JEMLFHLP@FwOpenOfflinePolicyStore@"}
-{"/rva":2330032,"/size":0,"/vaddr":6444780976,"@id":"??_C@_0BJ@LLOBBNDO@D3DKMTOpenAdapterFromHdc@"}
+{"/rva":2329912,"/size":0,"/vaddr":6444780856,"@id":"??_C@_0BJ@LLOBBNDO@D3DKMTOpenAdapterFromHdc@"}
 {"/rva":2255504,"/size":0,"/vaddr":6444706448,"@id":"??_C@_0BK@BKOLAPNB@DeleteAppContainerProfile@"}
 {"/rva":1896800,"/size":0,"/vaddr":6444347744,"@id":"??_C@_0BK@FANCBHNC@RasChapExt_InvokeConfigUI@"}
 {"/rva":2217448,"/size":0,"/vaddr":6444668392,"@id":"??_C@_0BK@GFJFBLPL@SetupDiCallClassInstaller@"}
@@ -75,7 +75,7 @@
 {"/rva":2019320,"/size":0,"/vaddr":6444470264,"@id":"??_C@_0CK@EEGNBKFK@MSCryptConvertRsaPrivateBlobToF@"}
 {"/rva":2077232,"/size":0,"/vaddr":6444528176,"@id":"??_C@_0CK@JHPIEING@NetworkIsolationSetupAppContain@"}
 {"/rva":1909968,"/size":0,"/vaddr":6444360912,"@id":"??_C@_0CM@KLHBBDJF@SHELL32_FilePlaceholder_BindToP@"}
-{"/rva":2359048,"/size":0,"/vaddr":6444809992,"@id":"??_C@_0DC@BPPIKGKN@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpHeap@"}
+{"/rva":2359168,"/size":0,"/vaddr":6444810112,"@id":"??_C@_0DC@BPPIKGKN@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpHeap@"}
 {"/rva":1835152,"/size":0,"/vaddr":6444286096,"@id":"??_C@_0DF@HIDMEEBP@AudioPolicyManagerExtension_Han@"}
 {"/rva":1928368,"/size":0,"/vaddr":6444379312,"@id":"??_C@_0EF@KHPLAKCE@onecore?2base?2appmodel?2statemana@"}
 {"/rva":1987160,"/size":0,"/vaddr":6444438104,"@id":"??_C@_0L@FHKCJEEH@edpcsp?4dll@"}
@@ -98,7 +98,7 @@
 {"/rva":2061544,"/size":0,"/vaddr":6444512488,"@id":"??_C@_0P@OJOEFPMG@DrawGadgetTree@"}
 {"/rva":2318304,"/size":0,"/vaddr":6444769248,"@id":"??_C@_19PMEOLPDO@?$AA?4?$AAp?$AAo?$AAt@"}
 {"/rva":1950088,"/size":0,"/vaddr":6444401032,"@id":"??_C@_1CC@JIFLAFLH@?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AAS?$AAw?$AAi?$AAt?$AAc@"}
-{"/rva":2357968,"/size":0,"/vaddr":6444808912,"@id":"??_C@_1DA@FFEKJCDP@?$AAD?$AAe?$AAb?$AAu?$AAg?$AAg?$AAe?$AAr?$AAP?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt@"}
+{"/rva":2358328,"/size":0,"/vaddr":6444809272,"@id":"??_C@_1DA@FFEKJCDP@?$AAD?$AAe?$AAb?$AAu?$AAg?$AAg?$AAe?$AAr?$AAP?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt@"}
 {"/rva":1912608,"/size":0,"/vaddr":6444363552,"@id":"??_C@_1DC@GNCLLOKM@?$AAP?$AAl?$AAa?$AAc?$AAe?$AAh?$AAo?$AAl?$AAd?$AAe?$AAr?$AAR?$AAe?$AAs?$AAo@"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPCreateComObjectInternal@@YAJPEBD0_NAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":32136,"/size":92,"/vaddr":6442483080,"@id":"?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
@@ -144,7 +144,7 @@
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"LPSAFEARRAY_Size"}
 {"/rva":537392,"/size":0,"/vaddr":6442988336,"@id":"MFWrapSocket"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"NetLocalGroupGetInfo"}
-{"/rva":2544696,"/size":0,"/vaddr":6444995640,"@id":"PerfEventProviderRegistered"}
+{"/rva":2544664,"/size":0,"/vaddr":6444995608,"@id":"PerfEventProviderRegistered"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"PolicyManager_GetDeviceLockPolicy_MaxInactivityTimeDeviceLock"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"RasReferenceRasman"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"RegCreateKeyW"}

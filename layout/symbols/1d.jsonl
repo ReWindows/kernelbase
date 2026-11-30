@@ -79,7 +79,7 @@
 {"/rva":2339488,"/size":0,"/vaddr":6444790432,"@id":"??_C@_19MDDGLJIK@?$AAP?$AAh?$AAa?$AAg@"}
 {"/rva":2354272,"/size":0,"/vaddr":6444805216,"@id":"??_C@_1CK@MJNIIEJ@?$AAW?$AAr?$AAi?$AAt?$AAe?$AA?3?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAV?$AAe@"}
 {"/rva":1766768,"/size":0,"/vaddr":6444217712,"@id":"??_C@_1EE@EEJOCBJK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu@"}
-{"/rva":2367312,"/size":0,"/vaddr":6444818256,"@id":"??_C@_1EO@PMMLBCDN@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":2367248,"/size":0,"/vaddr":6444818192,"@id":"??_C@_1EO@PMMLBCDN@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPGetSDKAuthorizationPolicyOfInteractiveUser@@YAJPEAE@Z"}
 {"/rva":538848,"/size":32,"/vaddr":6442989792,"@id":"?GetAMSubtypeFromD3DFormat@@YA?AU_GUID@@I@Z"}
 {"/rva":443784,"/size":216,"/vaddr":6442894728,"@id":"?GetPackageFamilyName@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z"}
@@ -118,11 +118,11 @@
 {"/rva":496736,"/size":48,"/vaddr":6442947680,"@id":"HeapDestroy"}
 {"/rva":1064096,"/size":0,"/vaddr":6443515040,"@id":"HvciGetConfigFromVBSKey"}
 {"/procedure_size":6,"/rva":537600,"/size":6,"/vaddr":6442988544,"@id":"IMAllocateStringOnResourceId"}
-{"/rva":2485470,"/size":0,"/vaddr":6444936414,"@id":"InitializeSRWLock"}
+{"/rva":2485534,"/size":0,"/vaddr":6444936478,"@id":"InitializeSRWLock"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"InitializeSecurityDescriptor#1"}
 {"/rva":537392,"/size":0,"/vaddr":6442988336,"@id":"MFCreateSampleGrabberSinkActivate"}
 {"/rva":537392,"/size":0,"/vaddr":6442988336,"@id":"MFCreateTopologyNode"}
-{"/rva":2331424,"/size":0,"/vaddr":6444782368,"@id":"Microsoft_Windows_Diagnosis_PCWKeywords"}
+{"/rva":2331416,"/size":0,"/vaddr":6444782360,"@id":"Microsoft_Windows_Diagnosis_PCWKeywords"}
 {"/rva":491232,"/size":52,"/vaddr":6442942176,"@id":"NeedCurrentDirectoryForExePathW"}
 {"/procedure_size":10,"/rva":538528,"/size":10,"/vaddr":6442989472,"@id":"NetpLsaOpenSecret"}
 {"/rva":537392,"/size":0,"/vaddr":6442988336,"@id":"NuipStreamGetNextFrame"}

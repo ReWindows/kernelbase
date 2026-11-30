@@ -87,8 +87,8 @@
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPCreateDeviceQueryForUser@@YAJ_KPEAPEAPEAX@Z"}
 {"/rva":924152,"/size":848,"/vaddr":6443375096,"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"}
 {"/rva":390132,"/size":88,"/vaddr":6442841076,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
-{"/rva":2547352,"/size":0,"/vaddr":6444998296,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXXZEA"}
-{"/rva":2545296,"/size":0,"/vaddr":6444996240,"@id":"?lock@Logging@@0U_RTL_SRWLOCK@@A"}
+{"/rva":2547288,"/size":0,"/vaddr":6444998232,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXXZEA"}
+{"/rva":2545264,"/size":0,"/vaddr":6444996208,"@id":"?lock@Logging@@0U_RTL_SRWLOCK@@A"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"AutoPilotIsLocalProfileAvailable"}
 {"/rva":2538744,"/size":0,"/vaddr":6444989688,"@id":"BaseDllHandle"}
 {"/procedure_size":6,"/rva":537600,"/size":6,"/vaddr":6442988544,"@id":"CheckDeveloperLicense"}
@@ -131,7 +131,7 @@
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"SampGetNextUnmodifiedRidFromIndex"}
 {"/procedure_size":6,"/rva":540176,"/size":6,"/vaddr":6442991120,"@id":"SceWrapperExportSecurityProfile"}
 {"/rva":991344,"/size":176,"/vaddr":6443442288,"@id":"SetConsoleNumberOfCommandsInternal"}
-{"/rva":2499901,"/size":0,"/vaddr":6444950845,"@id":"SetLastError#1"}
+{"/rva":2499965,"/size":0,"/vaddr":6444950909,"@id":"SetLastError#1"}
 {"/rva":537392,"/size":0,"/vaddr":6442988336,"@id":"SetManagedExternally"}
 {"/procedure_size":6,"/rva":537552,"/size":6,"/vaddr":6442988496,"@id":"SspirAcquireCredentialsHandle"}
 {"/rva":777152,"/size":128,"/vaddr":6443228096,"@id":"StrCatChainW"}

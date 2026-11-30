@@ -68,7 +68,7 @@
 {"/rva":1852968,"/size":0,"/vaddr":6444303912,"@id":"??_C@_0CP@INGLNFJI@PolicyManager_GetSystemPolicy_A@"}
 {"/rva":1835496,"/size":0,"/vaddr":6444286440,"@id":"??_C@_0DC@LIOICOCF@AudioPolicyManagerExtension_OnD@"}
 {"/rva":2244600,"/size":0,"/vaddr":6444695544,"@id":"??_C@_0L@BIENLPGM@ShowCursor@"}
-{"/rva":2355128,"/size":0,"/vaddr":6444806072,"@id":"??_C@_0L@GHMJDBJK@SidType?5?$CFu@"}
+{"/rva":2355136,"/size":0,"/vaddr":6444806080,"@id":"??_C@_0L@GHMJDBJK@SidType?5?$CFu@"}
 {"/rva":1907032,"/size":0,"/vaddr":6444357976,"@id":"??_C@_0L@KECBKAAD@DPA_Create@"}
 {"/rva":1957104,"/size":0,"/vaddr":6444408048,"@id":"??_C@_0L@OHPKGLLM@mfplay?4dll@"}
 {"/rva":1785872,"/size":0,"/vaddr":6444236816,"@id":"??_C@_0M@DMEJOHBC@FoldStringA@"}
@@ -83,7 +83,7 @@
 {"/rva":2343560,"/size":0,"/vaddr":6444794504,"@id":"??_C@_15OAKMIJDM@?$AA?$CG?$AAJ@"}
 {"/rva":1762912,"/size":0,"/vaddr":6444213856,"@id":"??_C@_1CE@MAMCGABG@?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2?$AAp?$AAi?$AAp@"}
 {"/rva":1949888,"/size":0,"/vaddr":6444400832,"@id":"??_C@_1EI@JNGAOMNF@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAs?$AA?5?$AAg?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AA?5@"}
-{"/rva":2365424,"/size":0,"/vaddr":6444816368,"@id":"??_C@_1FM@LABAJIGL@?$AA?$CC?$AA?1?$AA?2?$AA?$FL?$AA?$FN?$AA?3?$AA?$HM?$AA?$DM?$AA?$DO?$AA?$CL?$AA?$DN?$AA?$DL?$AA?0?$AA?$DP?$AA?$AB@"}
+{"/rva":2365472,"/size":0,"/vaddr":6444816416,"@id":"??_C@_1FM@LABAJIGL@?$AA?$CC?$AA?1?$AA?2?$AA?$FL?$AA?$FN?$AA?3?$AA?$HM?$AA?$DM?$AA?$DO?$AA?$CL?$AA?$DN?$AA?$DL?$AA?0?$AA?$DP?$AA?$AB@"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CvGetDataSourceName@@YAJ_KPEAG0@Z"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"?DSInstanceFromNTDSAddrEx@@YAPEAU_DSA_RPC_INST@@PEAGP6APEAX_K@Z@Z"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"?GetD3DFormatFromMFSubtype@@YAIAEBU_GUID@@@Z"}
@@ -125,7 +125,7 @@
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"HWND_UserSize"}
 {"/procedure_size":16,"/rva":538416,"/size":16,"/vaddr":6442989360,"@id":"IEGlobalCounterDecrement"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"IEInstallScope"}
-{"/rva":2485423,"/size":0,"/vaddr":6444936367,"@id":"InitializeSListHead"}
+{"/rva":2485487,"/size":0,"/vaddr":6444936431,"@id":"InitializeSListHead"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"Int_FwValidateAndMigrateSecurityDescriptor"}
 {"/rva":226032,"/size":1136,"/vaddr":6442676976,"@id":"Internal_EnumSystemLocales"}
 {"/rva":537376,"/size":0,"/vaddr":6442988320,"@id":"IsApplicationEligibleForPrelaunch"}

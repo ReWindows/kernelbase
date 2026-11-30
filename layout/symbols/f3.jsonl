@@ -64,7 +64,7 @@
 {"/rva":1755464,"/size":0,"/vaddr":6444206408,"@id":"??_C@_1BI@HAFGKON@?$AAm?$AAf?$AAe?$AAr?$AAr?$AAo?$AAr?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":2347232,"/size":0,"/vaddr":6444798176,"@id":"??_C@_1BO@DFHEBLHG@?$AA?$CF?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CF@"}
 {"/rva":1758176,"/size":0,"/vaddr":6444209120,"@id":"??_C@_1EA@JGHPCAGP@?$AAX?$AAb?$AAo?$AAx?$AA?4?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAU?$AAp?$AAd?$AAa@"}
-{"/rva":2366544,"/size":0,"/vaddr":6444817488,"@id":"??_C@_1FA@NFDDCOIJ@?$AA?2?$AA?$HL?$AA1?$AAB?$AAD?$AA5?$AA1?$AAF?$AA8?$AAC?$AA?9?$AA8?$AAC?$AAF?$AAC@"}
+{"/rva":2366672,"/size":0,"/vaddr":6444817616,"@id":"??_C@_1FA@NFDDCOIJ@?$AA?2?$AA?$HL?$AA1?$AAB?$AAD?$AA5?$AA1?$AAF?$AA8?$AAC?$AA?9?$AA8?$AAC?$AAF?$AAC@"}
 {"/rva":1766352,"/size":0,"/vaddr":6444217296,"@id":"??_C@_1FC@PANPJFAD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAf?$AAe?$AAc?$AAl@"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPCreateAzureActiveDirectoryAccount@@YAJPEBDPEAPEAPEAX@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPReleaseNetworkingInternal@@YAJI@Z"}
@@ -72,9 +72,9 @@
 {"/rva":170776,"/size":0,"/vaddr":6442621720,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
 {"/rva":148496,"/size":96,"/vaddr":6442599440,"@id":"?Verify@_SECURITY_CONTEXT@DependencyMiniRepository@ARI@@QEBAJI@Z"}
 {"/procedure_size":20,"/rva":1063792,"/size":20,"/vaddr":6443514736,"@id":"ADsOpenObject"}
-{"/rva":2466139,"/size":0,"/vaddr":6444917083,"@id":"AddVectoredContinueHandler"}
+{"/rva":2466203,"/size":0,"/vaddr":6444917147,"@id":"AddVectoredContinueHandler"}
 {"/rva":751120,"/size":80,"/vaddr":6443202064,"@id":"AreThereVisibleLogoffScriptsInternal#1"}
-{"/rva":2539032,"/size":0,"/vaddr":6444989976,"@id":"BasepNetMsg"}
+{"/rva":2539040,"/size":0,"/vaddr":6444989984,"@id":"BasepNetMsg"}
 {"/rva":762956,"/size":504,"/vaddr":6443213900,"@id":"BasepOpenFileForWrite"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"CheckRadioButton"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"ClipCleanUpState"}
@@ -116,7 +116,7 @@
 {"/procedure_size":6,"/rva":537600,"/size":6,"/vaddr":6442988544,"@id":"SHInvokeCommandOnContextMenu"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"SamIQueryServerRole2"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"SetDIBits"}
-{"/rva":2501239,"/size":0,"/vaddr":6444952183,"@id":"SetThreadpoolTimerEx"}
+{"/rva":2501303,"/size":0,"/vaddr":6444952247,"@id":"SetThreadpoolTimerEx"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"SetWindowTextA"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"SpInfGetLanguageId"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"URLDownloadToCacheFileW"}

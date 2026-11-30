@@ -82,7 +82,7 @@
 {"/rva":2339136,"/size":0,"/vaddr":6444790080,"@id":"??_C@_13DIBMAFH@?$AA?$CJ@"}
 {"/rva":2339816,"/size":0,"/vaddr":6444790760,"@id":"??_C@_13FNCBLAIF@?$AAa@"}
 {"/rva":2342688,"/size":0,"/vaddr":6444793632,"@id":"??_C@_15LFIPBPKI@?$AAn?$AAm@"}
-{"/rva":2367392,"/size":0,"/vaddr":6444818336,"@id":"??_C@_1EE@HDBCEPHC@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
+{"/rva":2367632,"/size":0,"/vaddr":6444818576,"@id":"??_C@_1EE@HDBCEPHC@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
 {"/rva":1923632,"/size":0,"/vaddr":6444374576,"@id":"??_C@_1HA@CKDJBFCM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9@"}
 {"/rva":1947328,"/size":0,"/vaddr":6444398272,"@id":"??_C@_1MG@FHAKDDDD@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAs?$AA?5?$AAr?$AAa?$AAi?$AAs?$AAi?$AAn@"}
 {"/rva":151756,"/size":52,"/vaddr":6442602700,"@id":"?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"}
@@ -94,7 +94,7 @@
 {"/rva":505504,"/size":112,"/vaddr":6442956448,"@id":"?IsProtectedProcess@@YAHPEAX@Z"}
 {"/rva":228068,"/size":44,"/vaddr":6442679012,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/rva":287968,"/size":0,"/vaddr":6442738912,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
-{"/rva":2365992,"/size":0,"/vaddr":6444816936,"@id":"?WerSvcTriggerGuid@?1??SignalStartWerSvc@@9@9"}
+{"/rva":2366040,"/size":0,"/vaddr":6444816984,"@id":"?WerSvcTriggerGuid@?1??SignalStartWerSvc@@9@9"}
 {"/procedure_size":417,"/rva":399048,"/size":417,"/vaddr":6442849992,"@id":"AppIntegrityExtensions::PerformPathConsistencyChecks"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"AppxDeletePackageFiles"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"BCryptImportKeyPair"}

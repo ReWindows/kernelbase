@@ -67,7 +67,7 @@
 {"/rva":1821928,"/size":0,"/vaddr":6444272872,"@id":"??_C@_0CF@NBLAKAOJ@SystemOsNotifyMediaEngineInitia@"}
 {"/rva":1917296,"/size":0,"/vaddr":6444368240,"@id":"??_C@_0CF@OAIAEGGO@EvtIntReportAuthzEventAndSource@"}
 {"/rva":2311112,"/size":0,"/vaddr":6444762056,"@id":"??_C@_0CH@HPKMEHGD@WFDAcceptGroupRequestAndOpenSes@"}
-{"/rva":2362800,"/size":0,"/vaddr":6444813744,"@id":"??_C@_0DK@COLMECK@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5r@"}
+{"/rva":2362792,"/size":0,"/vaddr":6444813736,"@id":"??_C@_0DK@COLMECK@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5r@"}
 {"/rva":2104688,"/size":0,"/vaddr":6444555632,"@id":"??_C@_0L@HJALBFBL@HttpAddUrl@"}
 {"/rva":2093584,"/size":0,"/vaddr":6444544528,"@id":"??_C@_0L@OFDPAFAH@FXSAPIFree@"}
 {"/rva":2244048,"/size":0,"/vaddr":6444694992,"@id":"??_C@_0L@PAOJMKBF@VkKeyScanW@"}

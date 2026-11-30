@@ -132,7 +132,7 @@
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"SHGetDefaultUserPicture"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"SetNetworkCategory"}
 {"/rva":926640,"/size":48,"/vaddr":6443377584,"@id":"SetProtocolProperty"}
-{"/rva":2501201,"/size":0,"/vaddr":6444952145,"@id":"SetThreadpoolTimer"}
+{"/rva":2501265,"/size":0,"/vaddr":6444952209,"@id":"SetThreadpoolTimer"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"ShellMessageBoxW#1"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"SignerFreeSignerContext"}
 {"/rva":1064096,"/size":0,"/vaddr":6443515040,"@id":"StrFromTimeIntervalW"}
@@ -147,7 +147,7 @@
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"WfpRIOCreateRequestQueue"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"WinBioGetCredentialState"}
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsGetSecurityTokenProperty"}
-{"/rva":2436896,"/size":0,"/vaddr":6444887840,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_registry_l1_1_0_dll"}
+{"/rva":2436960,"/size":0,"/vaddr":6444887904,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_registry_l1_1_0_dll"}
 {"/rva":2614536,"/size":0,"/vaddr":6445065480,"@id":"__imp_BaseElevationPostProcessing"}
 {"/rva":1736288,"/size":0,"/vaddr":6444187232,"@id":"__imp_RtlConvertSidToUnicodeString"}
 {"/rva":1739512,"/size":0,"/vaddr":6444190456,"@id":"__imp_RtlGetCurrentProcessorNumberEx"}

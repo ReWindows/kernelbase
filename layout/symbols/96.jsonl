@@ -83,7 +83,7 @@
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"DwmpAddSharedProjectedShadowCaster"}
 {"/rva":1066208,"/size":0,"/vaddr":6443517152,"@id":"EdpDllGetLockSessionWrappedKey"}
 {"/rva":537584,"/size":0,"/vaddr":6442988528,"@id":"EdpUtilGetEnterpriseContextByWindowHandle"}
-{"/rva":2473554,"/size":0,"/vaddr":6444924498,"@id":"ExitThread"}
+{"/rva":2473618,"/size":0,"/vaddr":6444924562,"@id":"ExitThread"}
 {"/rva":1064096,"/size":0,"/vaddr":6443515040,"@id":"FaxEnableRoutingMethodA"}
 {"/rva":1064096,"/size":0,"/vaddr":6443515040,"@id":"FaxRegisterForServerEvents"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"FwSortInterfaceLUIDs"}
@@ -123,13 +123,13 @@
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"SetupDiCallClassInstaller"}
 {"/procedure_size":42,"/rva":1073344,"/size":42,"/vaddr":6443524288,"@id":"SqmReadSharedUserId"}
 {"/rva":777504,"/size":32,"/vaddr":6443228448,"@id":"StrCpyNW#1"}
-{"/rva":2502413,"/size":0,"/vaddr":6444953357,"@id":"SubmitThreadpoolWork"}
+{"/rva":2502477,"/size":0,"/vaddr":6444953421,"@id":"SubmitThreadpoolWork"}
 {"/procedure_size":6,"/rva":537600,"/size":6,"/vaddr":6442988544,"@id":"UiaNodeFromHandle"}
 {"/rva":1064096,"/size":0,"/vaddr":6443515040,"@id":"VbsIsRecommended"}
 {"/procedure_size":17,"/rva":1075680,"/size":17,"/vaddr":6443526624,"@id":"WerUIStart"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WlanSetProfileCustomUserData"}
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsResetMetadata"}
-{"/rva":2548676,"/size":0,"/vaddr":6444999620,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUgvinhieUwolzwUlyquivUznwGEUgvinhiekxsOlyq@dloadtermsrv"}
+{"/rva":2548612,"/size":0,"/vaddr":6444999556,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUgvinhieUwolzwUlyquivUznwGEUgvinhiekxsOlyq@dloadtermsrv"}
 {"/rva":2613576,"/size":0,"/vaddr":6445064520,"@id":"__imp_BaseRegOpenKey"}
 {"/rva":2614408,"/size":0,"/vaddr":6445065352,"@id":"__imp_FindActCtxSectionStringWWorker"}
 {"/rva":1738760,"/size":0,"/vaddr":6444189704,"@id":"__imp_NtCreateMutant"}

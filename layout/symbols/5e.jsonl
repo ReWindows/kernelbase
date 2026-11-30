@@ -94,7 +94,7 @@
 {"/procedure_size":22,"/rva":603422,"/size":22,"/vaddr":6443054366,"@id":"BaseFiberStart$filt$0"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"BrGetBrokeredAppState"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"Cab_GetFileSizeList"}
-{"/rva":2547576,"/size":0,"/vaddr":6444998520,"@id":"CachedMachine"}
+{"/rva":2547512,"/size":0,"/vaddr":6444998456,"@id":"CachedMachine"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"CertDuplicateCertificateContext"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"ClipGatherDiagnostics"}
 {"/rva":79548,"/size":380,"/vaddr":6442530492,"@id":"ConsoleInitializeServerData"}
@@ -253,5 +253,5 @@
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_storage_sense_l1_2_0_SelectStorageVolume"}
 {"/rva":572576,"/size":0,"/vaddr":6443023520,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_InvokeNonEapMethodUI"}
 {"/rva":572080,"/size":0,"/vaddr":6443023024,"@id":"ext_ms_win_wsclient_devlicense_l1_1_1_CheckDeveloperLicense"}
-{"/rva":2544576,"/size":0,"/vaddr":6444995520,"@id":"g_pInvariantSort"}
+{"/rva":2544544,"/size":0,"/vaddr":6444995488,"@id":"g_pInvariantSort"}
 {"/rva":2534864,"/size":0,"/vaddr":6444985808,"@id":"registryUserKey"}

@@ -137,7 +137,7 @@
 {"/rva":256276,"/size":44,"/vaddr":6442707220,"@id":"GetSystemLocaleHashNode"}
 {"/procedure_size":6,"/rva":537600,"/size":6,"/vaddr":6442988544,"@id":"IEOpStateSetData"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"IndexedDB_BrowserQuota_DeleteWebsiteDatabases"}
-{"/rva":2485622,"/size":0,"/vaddr":6444936566,"@id":"InterlockedFlushSList"}
+{"/rva":2485686,"/size":0,"/vaddr":6444936630,"@id":"InterlockedFlushSList"}
 {"/rva":566128,"/size":0,"/vaddr":6443017072,"@id":"IsBaseRegLoadKeyPresent"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"IsCharSpaceW"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"IsFileInSpecialDirs"}
@@ -181,7 +181,7 @@
 {"/procedure_size":15,"/rva":541136,"/size":15,"/vaddr":6442992080,"@id":"WebQueryHttpRequestOption"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WlanGetProfileCustomUserData"}
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsReadQualifiedName"}
-{"/rva":2540032,"/size":0,"/vaddr":6444990976,"@id":"_CrtLock_Exit"}
+{"/rva":2540000,"/size":0,"/vaddr":6444990944,"@id":"_CrtLock_Exit"}
 {"/rva":2330912,"/size":0,"/vaddr":6444781856,"@id":"_GUID_00000000_0000_0000_0000_000000000000"}
 {"/rva":2614424,"/size":0,"/vaddr":6445065368,"@id":"__imp_QueryActCtxSettingsWWorker"}
 {"/rva":1738904,"/size":0,"/vaddr":6444189848,"@id":"__imp_RtlCreateTimer"}

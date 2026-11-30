@@ -48,7 +48,7 @@
 {"/rva":1806600,"/size":0,"/vaddr":6444257544,"@id":"??_C@_0CC@FFHEMAO@NgcSerializeConvenienceCredenti@"}
 {"/rva":1997632,"/size":0,"/vaddr":6444448576,"@id":"??_C@_0CE@CFEPJGBM@api?9ms?9win?9devices?9query?9l1?91?91@"}
 {"/rva":2199640,"/size":0,"/vaddr":6444650584,"@id":"??_C@_0CG@KKNKDNJP@RtwqBeginUnregisterWorkQueueWit@"}
-{"/rva":2359344,"/size":0,"/vaddr":6444810288,"@id":"??_C@_0CG@OJALEBEI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
+{"/rva":2359536,"/size":0,"/vaddr":6444810480,"@id":"??_C@_0CG@OJALEBEI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
 {"/rva":1840784,"/size":0,"/vaddr":6444291728,"@id":"??_C@_0CH@GGAHILEH@RegisterExitSilentBootModeNotif@"}
 {"/rva":1801552,"/size":0,"/vaddr":6444252496,"@id":"??_C@_0CH@MMKNILCG@D3DKMTGetProcessSchedulingPrior@"}
 {"/rva":1799048,"/size":0,"/vaddr":6444249992,"@id":"??_C@_0CI@BDKKONIP@D3DKMTSetProcessSchedulingPrior@"}
@@ -71,7 +71,7 @@
 {"/rva":794816,"/size":80,"/vaddr":6443245760,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?WldpQueryWindowsLockdownMode@@YAJPEAW4WLDP_WINDOWS_LOCKDOWN_MODE@@@Z"}
 {"/rva":980856,"/size":229,"/vaddr":6443431800,"@id":"?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z"}
-{"/rva":2547428,"/size":0,"/vaddr":6444998372,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
+{"/rva":2547364,"/size":0,"/vaddr":6444998308,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
 {"/rva":528448,"/size":64,"/vaddr":6442979392,"@id":"AddMandatoryAce"}
 {"/procedure_size":6,"/rva":537616,"/size":6,"/vaddr":6442988560,"@id":"CM_Set_DevNode_PropertyW"}
 {"/rva":2339064,"/size":0,"/vaddr":6444790008,"@id":"CVE_AUDIT_DETECT_UM"}
@@ -249,7 +249,7 @@
 {"/rva":572528,"/size":0,"/vaddr":6443023472,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanSetProfileMetaData"}
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaHasRenewableExpiredDevkitCapabilityCertInFlash"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtCloseXvnMgr"}
-{"/rva":2542240,"/size":0,"/vaddr":6444993184,"@id":"gNlsProcessLocalCache"}
+{"/rva":2542208,"/size":0,"/vaddr":6444993152,"@id":"gNlsProcessLocalCache"}
 {"/rva":1952088,"/size":0,"/vaddr":6444403032,"@id":"iFirstWeekOfYear_buffer"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"ubrk_close"}
-{"/rva":2439552,"/size":0,"/vaddr":6444890496,"@id":"ext-ms-win-security-capauthz-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":2439616,"/size":0,"/vaddr":6444890560,"@id":"ext-ms-win-security-capauthz-l1-1-1_NULL_THUNK_DATA_DLN"}

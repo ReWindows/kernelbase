@@ -1,6 +1,6 @@
 {"/procedure_size":174,"/rva":581740,"/size":174,"/vaddr":6443032684,"@id":"<lambda_e95423b135501ba47d252f966266dac2>::operator()"}
-{"/rva":2353696,"/size":0,"/vaddr":6444804640,"@id":"??_C@_04HPCPEJKO@com4@"}
-{"/rva":2353848,"/size":0,"/vaddr":6444804792,"@id":"??_C@_05DMNNGKGB@com1?4@"}
+{"/rva":2353680,"/size":0,"/vaddr":6444804624,"@id":"??_C@_04HPCPEJKO@com4@"}
+{"/rva":2353832,"/size":0,"/vaddr":6444804776,"@id":"??_C@_05DMNNGKGB@com1?4@"}
 {"/rva":1865112,"/size":0,"/vaddr":6444316056,"@id":"??_C@_0BA@CDNPDOGM@NtGdiDrawStream@"}
 {"/rva":2096640,"/size":0,"/vaddr":6444547584,"@id":"??_C@_0BA@FKFOIACL@GdipSetPageUnit@"}
 {"/rva":1897440,"/size":0,"/vaddr":6444348384,"@id":"??_C@_0BA@OFNFGANJ@CrmActivityFree@"}
@@ -162,7 +162,7 @@
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsGetHeapProperty"}
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsTrimXmlWhitespace"}
 {"/rva":24936,"/size":168,"/vaddr":6442475880,"@id":"_TlgWrite"}
-{"/rva":2437856,"/size":0,"/vaddr":6444888800,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_1_dll"}
+{"/rva":2437920,"/size":0,"/vaddr":6444888864,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_1_dll"}
 {"/rva":2613536,"/size":0,"/vaddr":6445064480,"@id":"__imp_RemoteRegEnumValueWrapper"}
 {"/rva":1735704,"/size":0,"/vaddr":6444186648,"@id":"__imp_RtlpGetNameFromLangInfoNode"}
 {"/rva":570860,"/size":18,"/vaddr":6443021804,"@id":"__imp_load_SetSecurityInfo"}

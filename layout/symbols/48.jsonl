@@ -66,7 +66,7 @@
 {"/rva":1908504,"/size":0,"/vaddr":6444359448,"@id":"??_C@_0CF@LNKNCGAO@SHELL32_CFSDropTarget_CreateIns@"}
 {"/rva":2197544,"/size":0,"/vaddr":6444648488,"@id":"??_C@_0CH@EAPGOHFI@I_RpcTransGetThreadEventThreadO@"}
 {"/rva":1979608,"/size":0,"/vaddr":6444430552,"@id":"??_C@_0CK@CGGGLMGI@ext?9ms?9win?9core?9storelicensing?9@"}
-{"/rva":2360112,"/size":0,"/vaddr":6444811056,"@id":"??_C@_0DO@LCAKHDML@WER?1CrashAPI?3?$CFu?3?5ERROR?5Final?5ga@"}
+{"/rva":2360208,"/size":0,"/vaddr":6444811152,"@id":"??_C@_0DO@LCAKHDML@WER?1CrashAPI?3?$CFu?3?5ERROR?5Final?5ga@"}
 {"/rva":2236864,"/size":0,"/vaddr":6444687808,"@id":"??_C@_0L@FFAPHFED@TpmDisable@"}
 {"/rva":2168032,"/size":0,"/vaddr":6444618976,"@id":"??_C@_0L@GEEABNMB@OleUIBusyW@"}
 {"/rva":2288512,"/size":0,"/vaddr":6444739456,"@id":"??_C@_0L@ILNJFFKD@OpenDriver@"}
@@ -86,7 +86,7 @@
 {"/rva":2344776,"/size":0,"/vaddr":6444795720,"@id":"??_C@_15IEDOFBG@?$AA4?$AA?9@"}
 {"/rva":1947632,"/size":0,"/vaddr":6444398576,"@id":"??_C@_1BO@PBBLJICK@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR@"}
 {"/rva":1922672,"/size":0,"/vaddr":6444373616,"@id":"??_C@_1EG@BNKHNFOD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAm@"}
-{"/rva":2366624,"/size":0,"/vaddr":6444817568,"@id":"??_C@_1FA@DCDCJLCC@?$AA?2?$AA?$HL?$AA9?$AA6?$AA3?$AAF?$AA9?$AAE?$AA1?$AAB?$AA?9?$AA1?$AA9?$AA7?$AAA@"}
+{"/rva":2366832,"/size":0,"/vaddr":6444817776,"@id":"??_C@_1FA@DCDCJLCC@?$AA?2?$AA?$HL?$AA9?$AA6?$AA3?$AAF?$AA9?$AAE?$AA1?$AAB?$AA?9?$AA1?$AA9?$AA7?$AAA@"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPCreateCurrentCrossPlatformAppId@@YAJPEBDPEAPEAPEAX@Z"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"?CStdStubBuffer2_Disconnect@@YAXPEAUIRpcStubBuffer@@@Z"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"?NdrProxyForwardingFunction3@@YAXXZ"}
@@ -153,7 +153,7 @@
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"SpFileQueueNodeGetSourceFilename"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"SystemFunction013"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"ToplListAddElem"}
-{"/rva":2503436,"/size":0,"/vaddr":6444954380,"@id":"UnregisterTraceGuids#1"}
+{"/rva":2503500,"/size":0,"/vaddr":6444954444,"@id":"UnregisterTraceGuids#1"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WFDOpenHandle"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"WTSSetRenderHint"}
 {"/rva":15904,"/size":12,"/vaddr":6442466848,"@id":"WerUnregisterRuntimeExceptionModule"}

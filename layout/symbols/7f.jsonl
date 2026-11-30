@@ -100,7 +100,7 @@
 {"/procedure_size":10,"/rva":540512,"/size":10,"/vaddr":6442991456,"@id":"DCompositionCreateTargetForHandle"}
 {"/procedure_size":4,"/rva":537760,"/size":4,"/vaddr":6442988704,"@id":"DocumentPropertiesWrap"}
 {"/rva":1066208,"/size":0,"/vaddr":6443517152,"@id":"EdpDllCredentialExists"}
-{"/rva":2472110,"/size":0,"/vaddr":6444923054,"@id":"EncodeRemotePointer"}
+{"/rva":2472174,"/size":0,"/vaddr":6444923118,"@id":"EncodeRemotePointer"}
 {"/rva":1064096,"/size":0,"/vaddr":6443515040,"@id":"FaxSetGlobalRoutingInfoW"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"FreeInstalledPackageInfo"}
 {"/procedure_size":15,"/rva":1068288,"/size":15,"/vaddr":6443519232,"@id":"GdipCreateHICONFromBitmap"}

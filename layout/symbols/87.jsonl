@@ -84,7 +84,7 @@
 {"/rva":45548,"/size":0,"/vaddr":6442496492,"@id":"?LookupMoniker@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?Tpm2ReadWindowsNvBit@@YAJW4Tpm2WindowsNvBit@@PEAH@Z"}
 {"/rva":163604,"/size":0,"/vaddr":6442614548,"@id":"?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SAJPEBGKPEAPEAGPEAIPEAK12@Z"}
-{"/rva":2544480,"/size":0,"/vaddr":6444995424,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2544448,"/size":0,"/vaddr":6444995392,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":522,"/rva":144192,"/size":522,"/vaddr":6442595136,"@id":"ARI::Internal::GetStatusForUser"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"AbortSystemShutdownW"}
 {"/rva":6412,"/size":456,"/vaddr":6442457356,"@id":"AddTimeZoneRules"}
@@ -161,7 +161,7 @@
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"VariantTimeToDosDateTime"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WFDForceDisconnectInt"}
 {"/rva":1076384,"/size":0,"/vaddr":6443527328,"@id":"WTSFreeMemoryExA"}
-{"/rva":2504967,"/size":0,"/vaddr":6444955911,"@id":"WaitForThreadpoolIoCallbacks"}
+{"/rva":2505031,"/size":0,"/vaddr":6444955975,"@id":"WaitForThreadpoolIoCallbacks"}
 {"/rva":537392,"/size":0,"/vaddr":6442988336,"@id":"WerpWalkGatherBlocks"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"WinStationOpenServerA"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WlanDisconnect"}

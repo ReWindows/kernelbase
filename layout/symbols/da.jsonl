@@ -1,4 +1,4 @@
-{"/rva":2363600,"/size":0,"/vaddr":6444814544,"@id":"??_C@_06LHJMGKLI@attach@"}
+{"/rva":2363648,"/size":0,"/vaddr":6444814592,"@id":"??_C@_06LHJMGKLI@attach@"}
 {"/rva":2221376,"/size":0,"/vaddr":6444672320,"@id":"??_C@_07DKEAMMOL@StrStrA@"}
 {"/rva":2236784,"/size":0,"/vaddr":6444687728,"@id":"??_C@_09FPDADPCD@TpmEnable@"}
 {"/rva":1872192,"/size":0,"/vaddr":6444323136,"@id":"??_C@_0BA@CAKBFDGN@SelectFontLocal@"}
@@ -137,8 +137,8 @@
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"WinStationReset"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WlanGetProfileKeyInfo"}
 {"/rva":572040,"/size":40,"/vaddr":6443022984,"@id":"_DllMainCRTStartupForGS2"}
-{"/rva":2506804,"/size":0,"/vaddr":6444957748,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":2506884,"/size":0,"/vaddr":6444957828,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":2506868,"/size":0,"/vaddr":6444957812,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":2506948,"/size":0,"/vaddr":6444957892,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":2538256,"/size":0,"/vaddr":6444989200,"@id":"__hmod__ext_ms_onecore_appmodel_staterepository_cache_l1_1_0_dll"}
 {"/rva":2613688,"/size":0,"/vaddr":6445064632,"@id":"__imp_CompleteAppExecutionAliasProcessCreationEx"}
 {"/procedure_size":6,"/rva":537600,"/size":6,"/vaddr":6442988544,"@id":"`anonymous namespace'::IsoAllocMessageBuffer"}

@@ -112,7 +112,7 @@
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"DsrBeginDeviceJoin"}
 {"/rva":537584,"/size":0,"/vaddr":6442988528,"@id":"EdpUtilIsAppEnlightened"}
 {"/rva":1064096,"/size":0,"/vaddr":6443515040,"@id":"FaxSetConfigurationW"}
-{"/rva":2545096,"/size":0,"/vaddr":6444996040,"@id":"Feature_LongPathsEnabled_GlobalRegKey__private_propertyCache"}
+{"/rva":2545064,"/size":0,"/vaddr":6444996008,"@id":"Feature_LongPathsEnabled_GlobalRegKey__private_propertyCache"}
 {"/rva":380608,"/size":176,"/vaddr":6442831552,"@id":"FileTimeToSystemTime"}
 {"/rva":432560,"/size":432,"/vaddr":6442883504,"@id":"FindFirstVolumeW"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"FreeResource"}

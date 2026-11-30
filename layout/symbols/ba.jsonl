@@ -1,4 +1,4 @@
-{"/rva":2353776,"/size":0,"/vaddr":6444804720,"@id":"??_C@_04PPOJDAAI@lpt5@"}
+{"/rva":2353760,"/size":0,"/vaddr":6444804704,"@id":"??_C@_04PPOJDAAI@lpt5@"}
 {"/rva":2109544,"/size":0,"/vaddr":6444560488,"@id":"??_C@_08HAJGGJPO@SetIpTTL@"}
 {"/rva":2249784,"/size":0,"/vaddr":6444700728,"@id":"??_C@_08HBDJBON@FillRect@"}
 {"/rva":1989352,"/size":0,"/vaddr":6444440296,"@id":"??_C@_09OAKOCKMM@authz?4dll@"}
@@ -287,4 +287,4 @@
 {"/procedure_size":6,"/rva":540640,"/size":6,"/vaddr":6442991584,"@id":"lineDrop"}
 {"/procedure_size":6,"/rva":537600,"/size":6,"/vaddr":6442988544,"@id":"mmdDevGetRelatedInterfaceId"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_value_dup"}
-{"/rva":2445640,"/size":0,"/vaddr":6444896584,"@id":"ext-ms-win-shell32-shellcom-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2445704,"/size":0,"/vaddr":6444896648,"@id":"ext-ms-win-shell32-shellcom-l1-1-0_NULL_THUNK_DATA_DLB"}

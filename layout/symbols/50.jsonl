@@ -76,7 +76,7 @@
 {"/rva":2177712,"/size":0,"/vaddr":6444628656,"@id":"??_C@_0CM@IKDFMEGC@PolicyManager_GetBrowserPolicy_@"}
 {"/rva":1964104,"/size":0,"/vaddr":6444415048,"@id":"??_C@_0CP@FLNDOMFD@ext?9ms?9win?9security?9developerun@"}
 {"/rva":2023056,"/size":0,"/vaddr":6444474000,"@id":"??_C@_0DE@EPINPEIH@CDPGetNearShareAuthorizationPol@"}
-{"/rva":2359384,"/size":0,"/vaddr":6444810328,"@id":"??_C@_0DG@DOLHOOMP@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpHeap@"}
+{"/rva":2359312,"/size":0,"/vaddr":6444810256,"@id":"??_C@_0DG@DOLHOOMP@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpHeap@"}
 {"/rva":2091904,"/size":0,"/vaddr":6444542848,"@id":"??_C@_0M@GFLHBIFO@FaxGetPortW@"}
 {"/rva":2087520,"/size":0,"/vaddr":6444538464,"@id":"??_C@_0N@EAKEJKKF@FwCopyMMRule@"}
 {"/rva":2227424,"/size":0,"/vaddr":6444678368,"@id":"??_C@_0O@CDHPBPF@SqmEndSession@"}
@@ -241,5 +241,5 @@
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"pServerDeleteDriverPackage"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_db_readonly"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_errcode"}
-{"/rva":2445968,"/size":0,"/vaddr":6444896912,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":2445224,"/size":0,"/vaddr":6444896168,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2446032,"/size":0,"/vaddr":6444896976,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2445288,"/size":0,"/vaddr":6444896232,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLB"}

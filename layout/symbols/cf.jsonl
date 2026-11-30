@@ -1,4 +1,4 @@
-{"/rva":2353928,"/size":0,"/vaddr":6444804872,"@id":"??_C@_05GMHOKL@lpt2?4@"}
+{"/rva":2353912,"/size":0,"/vaddr":6444804856,"@id":"??_C@_05GMHOKL@lpt2?4@"}
 {"/rva":2289800,"/size":0,"/vaddr":6444740744,"@id":"??_C@_08GEKFDOBP@SetFormW@"}
 {"/rva":2153912,"/size":0,"/vaddr":6444604856,"@id":"??_C@_09JKODLJFB@DebPrintV@"}
 {"/rva":1777048,"/size":0,"/vaddr":6444227992,"@id":"??_C@_0BA@GIMENIKD@BiPtSignalEvent@"}
@@ -60,7 +60,7 @@
 {"/rva":2032392,"/size":0,"/vaddr":6444483336,"@id":"??_C@_0CO@CIDEOJKO@WcRegisterForContainerTerminati@"}
 {"/rva":2000696,"/size":0,"/vaddr":6444451640,"@id":"??_C@_0DC@FPMFOGIA@api?9ms?9win?9core?9multipleprovide@"}
 {"/rva":1998432,"/size":0,"/vaddr":6444449376,"@id":"??_C@_0DE@BNAJHNJH@api?9ms?9win?9core?9winrt?9propertys@"}
-{"/rva":2363264,"/size":0,"/vaddr":6444814208,"@id":"??_C@_0EG@FOCNEMJA@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5page@"}
+{"/rva":2363440,"/size":0,"/vaddr":6444814384,"@id":"??_C@_0EG@FOCNEMJA@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5page@"}
 {"/rva":1807376,"/size":0,"/vaddr":6444258320,"@id":"??_C@_0M@FOFKJHKN@InflateRect@"}
 {"/rva":2249768,"/size":0,"/vaddr":6444700712,"@id":"??_C@_0M@HKFEMMNM@FindWindowA@"}
 {"/rva":1956016,"/size":0,"/vaddr":6444406960,"@id":"??_C@_0M@JKCGMMKJ@occache?4dll@"}
@@ -95,7 +95,7 @@
 {"/rva":404180,"/size":0,"/vaddr":6442855124,"@id":"?LoadDependendencyMiniRepository@Globals@ARI@@SAJPEBU_HEADER@DependencyMiniRepository@2@PEBGPEAVProcessPackageGraphEntry@2@@Z"}
 {"/rva":505708,"/size":0,"/vaddr":6442956652,"@id":"?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/rva":572080,"/size":0,"/vaddr":6443023024,"@id":"?api_ms_win_core_winrt_l1_1_0_RoUnregisterForApartmentShutdown@@YAJPEAUAPARTMENT_SHUTDOWN_REGISTRATION_COOKIE__@@@Z"}
-{"/rva":2547668,"/size":0,"/vaddr":6444998612,"@id":"?data@?1??GetFeaturePropertyCache@?$Feature@U__WilFeatureTraits_Feature_DeployCentennialAppsOnWCOSWithVAILProxy@@@wil@@CAAEATwil_details_FeaturePropertyCache@@XZ@4T4@A"}
+{"/rva":2547604,"/size":0,"/vaddr":6444998548,"@id":"?data@?1??GetFeaturePropertyCache@?$Feature@U__WilFeatureTraits_Feature_DeployCentennialAppsOnWCOSWithVAILProxy@@@wil@@CAAEATwil_details_FeaturePropertyCache@@XZ@4T4@A"}
 {"/procedure_size":6,"/rva":537600,"/size":6,"/vaddr":6442988544,"@id":"AppDataIUriToFileIUri"}
 {"/procedure_size":268,"/rva":478292,"/size":268,"/vaddr":6442929236,"@id":"AppModelPolicy_GetPolicy_Internal#1"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"AuthzAccessCheck"}

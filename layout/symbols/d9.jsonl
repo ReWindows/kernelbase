@@ -227,8 +227,8 @@
 {"/rva":572528,"/size":0,"/vaddr":6443023472,"@id":"ext_ms_win_profile_userenv_l1_1_0_ProcessGroupPolicyCompletedWorker"}
 {"/rva":572160,"/size":0,"/vaddr":6443023104,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorGetGyrData"}
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_AssocIsDangerous"}
-{"/rva":2544520,"/size":0,"/vaddr":6444995464,"@id":"gpOneCustomHashNode"}
+{"/rva":2544488,"/size":0,"/vaddr":6444995432,"@id":"gpOneCustomHashNode"}
 {"/rva":1951616,"/size":0,"/vaddr":6444402560,"@id":"sPositiveSign_buffer"}
-{"/rva":2437984,"/size":0,"/vaddr":6444888928,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":2438072,"/size":0,"/vaddr":6444889016,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":2438512,"/size":0,"/vaddr":6444889456,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2438048,"/size":0,"/vaddr":6444888992,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2438136,"/size":0,"/vaddr":6444889080,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2438576,"/size":0,"/vaddr":6444889520,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLN"}

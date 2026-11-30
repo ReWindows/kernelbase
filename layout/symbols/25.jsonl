@@ -1,6 +1,6 @@
 {"/rva":2347516,"/size":0,"/vaddr":6444798460,"@id":"??_C@_03GEDCCLKD@?3?1?2@"}
-{"/rva":2353808,"/size":0,"/vaddr":6444804752,"@id":"??_C@_04EIHHGPDM@prn?4@"}
-{"/rva":2353600,"/size":0,"/vaddr":6444804544,"@id":"??_C@_05FMAHHEAH@arm64@"}
+{"/rva":2353824,"/size":0,"/vaddr":6444804768,"@id":"??_C@_04EIHHGPDM@prn?4@"}
+{"/rva":2353592,"/size":0,"/vaddr":6444804536,"@id":"??_C@_05FMAHHEAH@arm64@"}
 {"/rva":2313192,"/size":0,"/vaddr":6444764136,"@id":"??_C@_07GONIMADJ@WSARecv@"}
 {"/rva":1988080,"/size":0,"/vaddr":6444439024,"@id":"??_C@_08NIHLGCK@d3d9?4dll@"}
 {"/rva":2094032,"/size":0,"/vaddr":6444544976,"@id":"??_C@_09FFGNONDJ@SetBkMode@"}
@@ -91,7 +91,7 @@
 {"/rva":151904,"/size":108,"/vaddr":6442602848,"@id":"?NtSidToString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"?ObjectStublessClient12@@YAXXZ"}
 {"/rva":421944,"/size":0,"/vaddr":6442872888,"@id":"?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z"}
-{"/rva":2547512,"/size":0,"/vaddr":6444998456,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2547448,"/size":0,"/vaddr":6444998392,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":117,"/rva":393052,"/size":117,"/vaddr":6442843996,"@id":"ARI::DependencyMiniRepository::BuildFilenameForPackage"}
 {"/rva":764932,"/size":324,"/vaddr":6443215876,"@id":"BasepRemotePrefetchSource"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"BthpNextRecord"}
@@ -226,6 +226,6 @@
 {"/rva":572112,"/size":0,"/vaddr":6443023056,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_VerifySaferTrust"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_EndBufferedPaint"}
 {"/rva":1077984,"/size":0,"/vaddr":6443528928,"@id":"g_SbModuleTable_KernelBase"}
-{"/rva":2367672,"/size":0,"/vaddr":6444818616,"@id":"g_ulDelayLoad_Win32Error"}
+{"/rva":2367736,"/size":0,"/vaddr":6444818680,"@id":"g_ulDelayLoad_Win32Error"}
 {"/procedure_size":6,"/rva":541472,"/size":6,"/vaddr":6442992416,"@id":"ldap_searchA"}
-{"/rva":2438408,"/size":0,"/vaddr":6444889352,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":2438472,"/size":0,"/vaddr":6444889416,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLN"}

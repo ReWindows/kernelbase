@@ -129,7 +129,7 @@
 {"/rva":446960,"/size":192,"/vaddr":6442897904,"@id":"OpenSemaphoreW"}
 {"/rva":479104,"/size":96,"/vaddr":6442930048,"@id":"OpenStateExplicit"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"QOSRemoveSocketFromFlow"}
-{"/rva":2494530,"/size":0,"/vaddr":6444945474,"@id":"QueryUnbiasedInterruptTime"}
+{"/rva":2494594,"/size":0,"/vaddr":6444945538,"@id":"QueryUnbiasedInterruptTime"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"RasSrvIsConnectionConnected"}
 {"/procedure_size":19,"/rva":1064752,"/size":19,"/vaddr":6443515696,"@id":"RegCreateKeyTransactedW"}
 {"/rva":803236,"/size":732,"/vaddr":6443254180,"@id":"ReplaceSeparators"}
@@ -249,5 +249,5 @@
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"ext_ms_win_uiacore_l1_1_3_UiaClientsAreListening"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_wer_xbox_l1_1_0_XerTpUpload"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_wwaext_misc_l1_1_0_ProcessDisplayRotation"}
-{"/rva":2540096,"/size":0,"/vaddr":6444991040,"@id":"g_pSortHash"}
+{"/rva":2540064,"/size":0,"/vaddr":6444991008,"@id":"g_pSortHash"}
 {"/rva":1427160,"/size":0,"/vaddr":6443878104,"@id":"sMonThousandSep"}

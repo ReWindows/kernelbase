@@ -122,7 +122,7 @@
 {"/procedure_size":31,"/rva":1064048,"/size":31,"/vaddr":6443514992,"@id":"PerfStartProviderEx#1"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"RasSetSubEntryPropertiesW"}
 {"/rva":537376,"/size":0,"/vaddr":6442988320,"@id":"RegWdQueryW"}
-{"/rva":2497354,"/size":0,"/vaddr":6444948298,"@id":"RemoveVectoredContinueHandler"}
+{"/rva":2497418,"/size":0,"/vaddr":6444948362,"@id":"RemoveVectoredContinueHandler"}
 {"/procedure_size":11,"/rva":1072736,"/size":11,"/vaddr":6443523680,"@id":"SHPackDispParams"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"SamDsExtAlloc"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"SamIGCLookupNames"}

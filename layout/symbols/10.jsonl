@@ -84,7 +84,7 @@
 {"/rva":2340696,"/size":0,"/vaddr":6444791640,"@id":"??_C@_1BE@MMPNDGFB@?$AAs?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAc?$AAy@"}
 {"/rva":1761040,"/size":0,"/vaddr":6444211984,"@id":"??_C@_1BK@CJEFKPCC@?$AAD?$AAB?$AAW?$AAI?$AAN?$AA_?$AAB?$AAU?$AAF?$AAF?$AAE?$AAR@"}
 {"/rva":1950288,"/size":0,"/vaddr":6444401232,"@id":"??_C@_1FM@FCOPNBBP@?$AAR?$AAe?$AAt?$AAu?$AAr?$AAn?$AA?5?$AA6?$AA?4?$AA3?$AA?5?$AAa?$AAs?$AA?5?$AAt@"}
-{"/rva":2357808,"/size":0,"/vaddr":6444808752,"@id":"??_C@_1O@DNHHMCGI@?$AA?2?$AAU?$AAs?$AAe?$AAr?$AAs@"}
+{"/rva":2357800,"/size":0,"/vaddr":6444808744,"@id":"??_C@_1O@DNHHMCGI@?$AA?2?$AAU?$AAs?$AAe?$AAr?$AAs@"}
 {"/rva":400904,"/size":168,"/vaddr":6442851848,"@id":"?AllocateAndCopyPackageId@ProcessPackageGraphEntry@ARI@@QEBAJPEAIPEAPEAUPACKAGE_ID@@@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPCreateCrossPlatformAppId@@YAJPEAPEAPEAX@Z"}
 {"/rva":793124,"/size":44,"/vaddr":6443244068,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
@@ -95,7 +95,7 @@
 {"/procedure_size":375,"/rva":148008,"/size":375,"/vaddr":6442598952,"@id":"ARI::DependencyMiniRepository::Open"}
 {"/rva":191696,"/size":48,"/vaddr":6442642640,"@id":"BaseSetLastNTError"}
 {"/rva":769584,"/size":256,"/vaddr":6443220528,"@id":"BasepMoveFileCopyProgress"}
-{"/rva":2539252,"/size":0,"/vaddr":6444990196,"@id":"BasepTimerQueueInitFlag"}
+{"/rva":2539276,"/size":0,"/vaddr":6444990220,"@id":"BasepTimerQueueInitFlag"}
 {"/rva":1726560,"/size":0,"/vaddr":6444177504,"@id":"ClusterNameVars"}
 {"/procedure_size":140,"/rva":114668,"/size":140,"/vaddr":6442565612,"@id":"Common::CryptoProvider::Create"}
 {"/rva":1065968,"/size":0,"/vaddr":6443516912,"@id":"CreateDispatcherQueueController"}
@@ -159,7 +159,7 @@
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsRequestReply"}
 {"/rva":1736176,"/size":0,"/vaddr":6444187120,"@id":"__imp_DbgPrintEx"}
 {"/rva":574928,"/size":18,"/vaddr":6443025872,"@id":"__imp_load_BasepCheckWebBladeHashes"}
-{"/rva":2367648,"/size":0,"/vaddr":6444818592,"@id":"__pfnDliFailureHook2"}
+{"/rva":2367704,"/size":0,"/vaddr":6444818648,"@id":"__pfnDliFailureHook2"}
 {"/rva":1764512,"/size":0,"/vaddr":6444215456,"@id":"__sz_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}
 {"/rva":572160,"/size":0,"/vaddr":6443023104,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetPackageSecurityContext"}
 {"/rva":572160,"/size":0,"/vaddr":6443023104,"@id":"api_ms_win_appmodel_runtime_l1_1_1_PackageFamilyNameFromId"}

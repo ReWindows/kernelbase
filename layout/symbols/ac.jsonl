@@ -72,7 +72,7 @@
 {"/rva":2176184,"/size":0,"/vaddr":6444627128,"@id":"??_C@_0DH@IGOIHAPC@PolicyManager_GetSearchPolicy_A@"}
 {"/rva":2177760,"/size":0,"/vaddr":6444628704,"@id":"??_C@_0EF@BJGBGFDE@PolicyManager_GetApplicationMan@"}
 {"/rva":2352080,"/size":0,"/vaddr":6444803024,"@id":"??_C@_0EJ@GEOPKBGD@onecore?2internal?2base?2inc?2appmo@"}
-{"/rva":2360512,"/size":0,"/vaddr":6444811456,"@id":"??_C@_0EK@KNDBLBPI@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryI@"}
+{"/rva":2360432,"/size":0,"/vaddr":6444811376,"@id":"??_C@_0EK@KNDBLBPI@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryI@"}
 {"/rva":2022216,"/size":0,"/vaddr":6444473160,"@id":"??_C@_0L@KFDPJDGG@CCGCleanup@"}
 {"/rva":2312368,"/size":0,"/vaddr":6444763312,"@id":"??_C@_0M@NNJNLPKG@getnameinfo@"}
 {"/rva":2258552,"/size":0,"/vaddr":6444709496,"@id":"??_C@_0N@EMHNHGGG@VbsGetIssues@"}
@@ -107,7 +107,7 @@
 {"/rva":537376,"/size":0,"/vaddr":6442988320,"@id":"DnsConnectionSetPolicyEntries"}
 {"/procedure_size":16,"/rva":539328,"/size":16,"/vaddr":6442990272,"@id":"DsLogEntry"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"DsReplicaSyncW"}
-{"/rva":2473394,"/size":0,"/vaddr":6444924338,"@id":"EventWriteEx#1"}
+{"/rva":2473458,"/size":0,"/vaddr":6444924402,"@id":"EventWriteEx#1"}
 {"/rva":1045616,"/size":144,"/vaddr":6443496560,"@id":"FindNextStreamW"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"FindWindowExW"}
 {"/rva":488256,"/size":0,"/vaddr":6442939200,"@id":"FreeIdentityProtectorList"}

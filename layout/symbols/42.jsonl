@@ -256,9 +256,9 @@
 {"/rva":573536,"/size":0,"/vaddr":6443024480,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_winrt_storage_l1_2_3_QueryStorageAccess_FullTrustCaller_ForToken"}
 {"/rva":572528,"/size":0,"/vaddr":6443023472,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_Wwan2CloseHandle"}
-{"/rva":2547536,"/size":0,"/vaddr":6444998480,"@id":"hLocaleKey"}
+{"/rva":2547472,"/size":0,"/vaddr":6444998416,"@id":"hLocaleKey"}
 {"/procedure_size":6,"/rva":540640,"/size":6,"/vaddr":6442991584,"@id":"lineAccept"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"pSetupGetGlobalFlags"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"wscProductInfoFree"}
 {"/rva":2613400,"/size":0,"/vaddr":6445064344,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2439576,"/size":0,"/vaddr":6444890520,"@id":"ext-ms-win-security-efswrt-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2439640,"/size":0,"/vaddr":6444890584,"@id":"ext-ms-win-security-efswrt-l1-1-0_NULL_THUNK_DATA_DLN"}

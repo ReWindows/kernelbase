@@ -76,7 +76,7 @@
 {"/rva":2342184,"/size":0,"/vaddr":6444793128,"@id":"??_C@_15FPHBLEDD@?$AAs?$AA?$AD@"}
 {"/rva":2344968,"/size":0,"/vaddr":6444795912,"@id":"??_C@_15KHEOOBCO@?$AA?$CB?$AAE@"}
 {"/rva":1925824,"/size":0,"/vaddr":6444376768,"@id":"??_C@_1BE@EADGOPOI@?$AAO?$AAp?$AAe?$AAn?$AAS?$AAt?$AAa?$AAt?$AAe@"}
-{"/rva":2356728,"/size":0,"/vaddr":6444807672,"@id":"??_C@_1CE@CPIJJION@?$AAp?$AAo?$AAl?$AAi?$AAc?$AAy?$AAm?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?4?$AAd@"}
+{"/rva":2356760,"/size":0,"/vaddr":6444807704,"@id":"??_C@_1CE@CPIJJION@?$AAp?$AAo?$AAl?$AAi?$AAc?$AAy?$AAm?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?4?$AAd@"}
 {"/rva":1922880,"/size":0,"/vaddr":6444373824,"@id":"??_C@_1FC@FGFAEMNC@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn@"}
 {"/rva":114816,"/size":0,"/vaddr":6442565760,"@id":"?Load@BcryptLibrary@Common@@SAJXZ"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?TpmSetToLegacyDictionaryAttackParameters@@YAJXZ"}
@@ -129,7 +129,7 @@
 {"/rva":425240,"/size":136,"/vaddr":6442876184,"@id":"NlsGetCodePageFromLocale"}
 {"/procedure_size":6,"/rva":1065344,"/size":6,"/vaddr":6443516288,"@id":"OleCreatePictureIndirect"}
 {"/procedure_size":372,"/rva":865728,"/size":372,"/vaddr":6443316672,"@id":"PathMatchSingleSpec"}
-{"/rva":2544640,"/size":0,"/vaddr":6444995584,"@id":"PcwDevice"}
+{"/rva":2544608,"/size":0,"/vaddr":6444995552,"@id":"PcwDevice"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"PeerIdentityGetXML"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"PowerSettingRegisterNotification"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"ReadCabinetState"}
@@ -141,7 +141,7 @@
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"StretchBlt"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"TF_SetShowFloatingStatus"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"ToplIterGetObject"}
-{"/rva":2502866,"/size":0,"/vaddr":6444953810,"@id":"TraceMessageVa#1"}
+{"/rva":2502930,"/size":0,"/vaddr":6444953874,"@id":"TraceMessageVa#1"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"VaultAddItem"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WFDDiscoverDevicesExInt"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WFDLowPrivOpenHandleInt"}

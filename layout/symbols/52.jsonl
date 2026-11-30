@@ -102,7 +102,7 @@
 {"/rva":358416,"/size":96,"/vaddr":6442809360,"@id":"IsProcessInJob"}
 {"/procedure_size":6,"/rva":537600,"/size":6,"/vaddr":6442988544,"@id":"IsUriIntranetExtended"}
 {"/procedure_size":6,"/rva":537968,"/size":6,"/vaddr":6442988912,"@id":"JetOpenFileInstanceW"}
-{"/rva":2539296,"/size":0,"/vaddr":6444990240,"@id":"LastConsoleEventActive"}
+{"/rva":2539320,"/size":0,"/vaddr":6444990264,"@id":"LastConsoleEventActive"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"LsaIFreeReturnBuffer"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"LsaIIsSuppressChannelBindingInfo"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"LsaOfflineCreateAccount"}
@@ -239,4 +239,4 @@
 {"/rva":1426968,"/size":0,"/vaddr":6443877912,"@id":"iMeasure"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"sqlite3_result_null"}
 {"/procedure_size":6,"/rva":537056,"/size":6,"/vaddr":6442988000,"@id":"waveInClose"}
-{"/rva":2439408,"/size":0,"/vaddr":6444890352,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2439472,"/size":0,"/vaddr":6444890416,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLN"}

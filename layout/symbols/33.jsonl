@@ -85,7 +85,7 @@
 {"/rva":528372,"/size":76,"/vaddr":6442979316,"@id":"?GetContentUriRules@_APPLICATION@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
 {"/rva":537376,"/size":0,"/vaddr":6442988320,"@id":"?PAL_FWResetIndicatedTupleInUse@Nfp@@YAKW4_tag_FW_TUPLE_COLLECTION_TYPE@@PEBG_K@Z"}
 {"/rva":171024,"/size":0,"/vaddr":6442621968,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
-{"/rva":2544880,"/size":0,"/vaddr":6444995824,"@id":"?g_lockUC@@3JA"}
+{"/rva":2544848,"/size":0,"/vaddr":6444995792,"@id":"?g_lockUC@@3JA"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"?sqlite3_win32_utf8_to_mbcs@@YAPEADPEBD@Z"}
 {"/rva":23568,"/size":128,"/vaddr":6442474512,"@id":"AllocConsole"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"BrCheckCallerIsAppContainer"}
@@ -125,7 +125,7 @@
 {"/rva":410480,"/size":176,"/vaddr":6442861424,"@id":"PathParseIconLocationW"}
 {"/rva":870624,"/size":64,"/vaddr":6443321568,"@id":"PathRemoveExtensionA"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"PolicyManager_GetExperiencePolicy_AllowScreenCapture"}
-{"/rva":2494176,"/size":0,"/vaddr":6444945120,"@id":"QueryPerformanceCounter"}
+{"/rva":2494240,"/size":0,"/vaddr":6444945184,"@id":"QueryPerformanceCounter"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"RIL_CloseUiccLogicalChannel"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"SHGetStockIconInfo"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"SampAcquireSamLockExclusive"}
@@ -261,4 +261,4 @@
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_vmprintf"}
 {"/rva":565120,"/size":12,"/vaddr":6443016064,"@id":"time"}
 {"/rva":538320,"/size":16,"/vaddr":6442989264,"@id":"udatpg_open"}
-{"/rva":2438088,"/size":0,"/vaddr":6444889032,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":2438152,"/size":0,"/vaddr":6444889096,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLN"}

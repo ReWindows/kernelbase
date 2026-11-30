@@ -1,6 +1,6 @@
 {"/procedure_size":141,"/rva":579700,"/size":141,"/vaddr":6443030644,"@id":"<lambda_91f38e42e5813ee9f962422834186dbe>::operator()"}
 {"/rva":42252,"/size":0,"/vaddr":6442493196,"@id":"??0?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6APEAXPEAX@Z$1?RtlFreeSid@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/rva":2353856,"/size":0,"/vaddr":6444804800,"@id":"??_C@_05DKBGKIIK@com4?4@"}
+{"/rva":2353872,"/size":0,"/vaddr":6444804816,"@id":"??_C@_05DKBGKIIK@com4?4@"}
 {"/rva":2094268,"/size":0,"/vaddr":6444545212,"@id":"??_C@_06GNOJFOAH@LineTo@"}
 {"/rva":1782448,"/size":0,"/vaddr":6444233392,"@id":"??_C@_09GPMLGOAM@LocalSize@"}
 {"/rva":2007592,"/size":0,"/vaddr":6444458536,"@id":"??_C@_0BA@BMFEPKCG@LsaLookupNames2@"}
@@ -66,7 +66,7 @@
 {"/rva":2341732,"/size":0,"/vaddr":6444792676,"@id":"??_C@_15FANGKLLO@?$AAD?$AA?$HO@"}
 {"/rva":2342776,"/size":0,"/vaddr":6444793720,"@id":"??_C@_15PFJAKDKM@?$AAm?$PP?$LD@"}
 {"/rva":1763136,"/size":0,"/vaddr":6444214080,"@id":"??_C@_1EE@BGDAGGJM@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAU?$AAs?$AAe?$AAr?$AA?2?$AAI?$AAn?$AAd@"}
-{"/rva":2367552,"/size":0,"/vaddr":6444818496,"@id":"??_C@_1FM@HBIDDIMP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
+{"/rva":2367536,"/size":0,"/vaddr":6444818480,"@id":"??_C@_1FM@HBIDDIMP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
 {"/rva":906320,"/size":164,"/vaddr":6443357264,"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"}
 {"/rva":159912,"/size":0,"/vaddr":6442610856,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
 {"/rva":538544,"/size":0,"/vaddr":6442989488,"@id":"?KerbClientPackAsn1Buffer@@YAJPEAXKPEAU_KERB_ASN1_DATA@@@Z"}
@@ -84,7 +84,7 @@
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"DevObjCreateDeviceInfoList"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"DriverPackageEnumDriversW"}
 {"/rva":1064096,"/size":0,"/vaddr":6443515040,"@id":"EdpAuditRead"}
-{"/rva":2472244,"/size":0,"/vaddr":6444923188,"@id":"EnterCriticalSection"}
+{"/rva":2472308,"/size":0,"/vaddr":6444923252,"@id":"EnterCriticalSection"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"FlushPrinter"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"FreeWorkerProcessCapabilities"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"FwAllocCheckSize"}
@@ -134,7 +134,7 @@
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WlanSetUIForwardingNetworkList"}
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsCheckMustUnderstandHeaders"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"WwanAllocateMemory"}
-{"/rva":2548628,"/size":0,"/vaddr":6444999572,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUgvovnvgibUkvinrhhrlmUkilwfxgUlyquivUznwGEUkivxlnkOlyq@TelemetryPermission"}
+{"/rva":2548564,"/size":0,"/vaddr":6444999508,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUgvovnvgibUkvinrhhrlmUkilwfxgUlyquivUznwGEUkivxlnkOlyq@TelemetryPermission"}
 {"/rva":2538176,"/size":0,"/vaddr":6444989120,"@id":"__hmod__ext_ms_win_advapi32_ntmarta_l1_1_0_dll"}
 {"/rva":2613600,"/size":0,"/vaddr":6445064544,"@id":"__imp_BaseRegSetValue"}
 {"/rva":1737528,"/size":0,"/vaddr":6444188472,"@id":"__imp_NtAccessCheckByTypeResultListAndAuditAlarm"}
@@ -244,7 +244,7 @@
 {"/rva":572080,"/size":0,"/vaddr":6443023024,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetThemeInt"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerReportCloseHandle"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_xaudio_platform_l1_1_0_GetAudioEndpointIdFromDeviceInterfaceId"}
-{"/rva":2544096,"/size":0,"/vaddr":6444995040,"@id":"gSystemInstallLang"}
+{"/rva":2544064,"/size":0,"/vaddr":6444995008,"@id":"gSystemInstallLang"}
 {"/rva":537568,"/size":0,"/vaddr":6442988512,"@id":"glIsShader"}
 {"/rva":1426984,"/size":0,"/vaddr":6443877928,"@id":"iCountry"}
 {"/procedure_size":6,"/rva":537056,"/size":6,"/vaddr":6442988000,"@id":"mmioAdvance"}

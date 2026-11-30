@@ -1,4 +1,4 @@
-{"/rva":2353904,"/size":0,"/vaddr":6444804848,"@id":"??_C@_05CCKMAPC@lpt1?4@"}
+{"/rva":2353920,"/size":0,"/vaddr":6444804864,"@id":"??_C@_05CCKMAPC@lpt1?4@"}
 {"/rva":1917536,"/size":0,"/vaddr":6444368480,"@id":"??_C@_07FPPFEPFE@EvtSeek@"}
 {"/rva":2355192,"/size":0,"/vaddr":6444806136,"@id":"??_C@_07MPLOLECB@Sid?5?$CFws@"}
 {"/rva":2265320,"/size":0,"/vaddr":6444716264,"@id":"??_C@_09BJNIHBEK@CurrentIP@"}
@@ -77,7 +77,7 @@
 {"/rva":1944032,"/size":0,"/vaddr":6444394976,"@id":"??_C@_1BG@NIEOGINE@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAC?$AAa?$AAc?$AAh?$AAe@"}
 {"/rva":2348240,"/size":0,"/vaddr":6444799184,"@id":"??_C@_1CA@BLHNEIIG@?$AAS?$AAe?$AAt?$AAS?$AAt?$AAa?$AAt?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":1759560,"/size":0,"/vaddr":6444210504,"@id":"??_C@_1DE@KNJBELOI@?$AAF?$AAi?$AAl?$AAe?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA_?$AAc?$AAw?$AA5@"}
-{"/rva":2366256,"/size":0,"/vaddr":6444817200,"@id":"??_C@_1IO@CBBKAEAH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":2366304,"/size":0,"/vaddr":6444817248,"@id":"??_C@_1IO@CBBKAEAH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1077952,"/size":0,"/vaddr":6443528896,"@id":"?AppxRoot@StateSeparation@Common@@2UStateSeparationRedirectionMapping@2@B"}
 {"/rva":784676,"/size":292,"/vaddr":6443235620,"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"}
 {"/rva":401072,"/size":0,"/vaddr":6442852016,"@id":"?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z"}
@@ -250,7 +250,7 @@
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_winrt_storage_l1_2_3_CStorageItem_GetValidatedStorageItemObject"}
 {"/rva":572528,"/size":0,"/vaddr":6443023472,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanQueryInterface"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_xaml_pal_l1_1_0_OnXamlSetCoreWindow"}
-{"/rva":2547360,"/size":0,"/vaddr":6444998304,"@id":"g_pfnThrowPlatformException"}
+{"/rva":2547296,"/size":0,"/vaddr":6444998240,"@id":"g_pfnThrowPlatformException"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"sqlite3_str_append"}
 {"/procedure_size":25,"/rva":1076000,"/size":25,"/vaddr":6443526944,"@id":"waveOutOpen"}
 {"/rva":769328,"/size":256,"/vaddr":6443220272,"@id":"wil_details_SetPropertyCacheUsageCallback"}

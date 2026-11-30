@@ -150,7 +150,7 @@
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"ScheduleSqmTasksInIdleThread"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"SebCreateCallBlockedNotificationEvent"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"ShellAboutW"}
-{"/rva":2539288,"/size":0,"/vaddr":6444990232,"@id":"SingleHandler"}
+{"/rva":2539312,"/size":0,"/vaddr":6444990256,"@id":"SingleHandler"}
 {"/procedure_size":3,"/rva":537568,"/size":3,"/vaddr":6442988512,"@id":"SspiIsPromptingNeeded"}
 {"/procedure_size":10,"/rva":538832,"/size":10,"/vaddr":6442989776,"@id":"TF_GetGlobalCompartment"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"URLSubRegQueryW"}
@@ -163,7 +163,7 @@
 {"/rva":537600,"/size":0,"/vaddr":6442988544,"@id":"WerpGetReportId"}
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsReadArray"}
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsWriteMessageStart"}
-{"/rva":2548680,"/size":0,"/vaddr":6444999624,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUmvgUkfyorhsvwUoryUwolzwvcgUlyquivUznwGEUmvgkxsOlyq@dloadnetext"}
+{"/rva":2548616,"/size":0,"/vaddr":6444999560,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUmvgUkfyorhsvwUoryUwolzwvcgUlyquivUznwGEUmvgkxsOlyq@dloadnetext"}
 {"/rva":2613560,"/size":0,"/vaddr":6445064504,"@id":"__imp_BaseRegDeleteKeyEx"}
 {"/rva":1736824,"/size":0,"/vaddr":6444187768,"@id":"__imp_NtOpenProcessTokenEx"}
 {"/rva":1734736,"/size":0,"/vaddr":6444185680,"@id":"__imp_RtlInitializeSid"}
