@@ -1,7 +1,8 @@
 {"@id":"??4?$AutoPtr@U_SID@@$1??$AutoPtrDeallocate@U_SID@@@Common@@YAXPEAU1@@Z@Common@@QEAAPEAU_SID@@PEAU2@@Z","symbol_ids":["??4?$AutoPtr@U_SID@@$1??$AutoPtrDeallocate@U_SID@@@Common@@YAXPEAU1@@Z@Common@@QEAAPEAU_SID@@PEAU2@@Z"]}
 {"@id":"?CheckForRemovableMediaEfsEncryption@TrustLabelAceHelpers@@CAJPEAXPEA_N@Z","symbol_ids":["?CheckForRemovableMediaEfsEncryption@TrustLabelAceHelpers@@CAJPEAXPEA_N@Z","TrustLabelAceHelpers::CheckForRemovableMediaEfsEncryption"]}
-{"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
+{"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z","symbol_ids":["?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"]}
 {"@id":"?_PrivCreateRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKK0@Z","symbol_ids":["?_PrivCreateRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKK0@Z"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@QEAAXPEAD@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@QEAAXPEAD@Z"]}
 {"@id":"AppXLookupMoniker","symbol_ids":["AppXLookupMoniker"]}
 {"@id":"BaseSetNetbiosName","symbol_ids":["BaseSetNetbiosName"]}
 {"@id":"BasepCopyFileExW","symbol_ids":["BasepCopyFileExW"]}

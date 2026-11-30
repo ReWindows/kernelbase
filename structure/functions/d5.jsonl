@@ -1,4 +1,7 @@
+{"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ","symbol_ids":["?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"]}
+{"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ","symbol_ids":["?GetLastErrorFailHr@details@wil@@YAJXZ"]}
 {"@id":"?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetStateSettingsFolder"]}
+{"@id":"?Record@TestReportingCache@details@tip@@QEAA?AV?$map@UAggregateReportId@details@tip@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@details_abi@3@@std@@XZ","symbol_ids":["?Record@TestReportingCache@details@tip@@QEAA?AV?$map@UAggregateReportId@details@tip@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@details_abi@3@@std@@XZ"]}
 {"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z","symbol_ids":["?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"]}
 {"@id":"BasepCopyFileCallbackNew$fin$0","symbol_ids":["BasepCopyFileCallbackNew$fin$0"]}
 {"@id":"CallEnclave","symbol_ids":["CallEnclave"]}

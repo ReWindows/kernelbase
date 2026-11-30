@@ -1,6 +1,8 @@
+{"@id":"??$_Freenode@U?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@SAXAEAU?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@PEAU01@@Z","symbol_ids":["??$_Freenode@U?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@@?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@SAXAEAU?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@std@@@details_abi@tip@@PEAU01@@Z"]}
 {"@id":"?BreakLogon@@YAXPEAGPEAU_LOGON@@@Z","symbol_ids":["?BreakLogon@@YAXPEAGPEAU_LOGON@@@Z","BreakLogon"]}
 {"@id":"?Get@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
 {"@id":"?IsValidSchemeCharW@@YAHG@Z","symbol_ids":["?IsValidSchemeCharW@@YAHG@Z"]}
+{"@id":"?ReportTestAggregateMetrics@TestInProductionTelemetry@details@tip@@SAXPEBIPEBEPEBG0000G@Z","symbol_ids":["?ReportTestAggregateMetrics@TestInProductionTelemetry@details@tip@@SAXPEBIPEBEPEBG0000G@Z"]}
 {"@id":"FmsToggleOnDesignAxis","symbol_ids":["FmsToggleOnDesignAxis"]}
 {"@id":"GetDeviceDriverFileNameA","symbol_ids":["GetDeviceDriverFileNameA","K32GetDeviceDriverFileNameA"]}
 {"@id":"GetScaleFactor","symbol_ids":["GetScaleFactor"]}

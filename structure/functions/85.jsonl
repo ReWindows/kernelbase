@@ -1,4 +1,7 @@
 {"@id":"??$Allocate@G@ARI@@YAPEAG_K@Z","symbol_ids":["??$Allocate@G@ARI@@YAPEAG_K@Z"]}
+{"@id":"??$ReportTestResult@$04$07@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$07@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??1TipRegistryAggregateResultsStorage@details@tip@@QEAA@XZ","symbol_ids":["??1TipRegistryAggregateResultsStorage@details@tip@@QEAA@XZ"]}
+{"@id":"??_ETestInProductionTelemetry@details@tip@@UEAAPEAXI@Z","symbol_ids":["??_ETestInProductionTelemetry@details@tip@@UEAAPEAXI@Z","??_GTestInProductionTelemetry@details@tip@@UEAAPEAXI@Z"]}
 {"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z","symbol_ids":["?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"]}
 {"@id":"?ResetStructuredStateLocality@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@@Z","symbol_ids":["?ResetStructuredStateLocality@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@@Z"]}
 {"@id":"AccessCheckAndAuditAlarmW","symbol_ids":["AccessCheckAndAuditAlarmW"]}
@@ -8,6 +11,7 @@
 {"@id":"CoInternetFeatureValueInternal","symbol_ids":["CoInternetFeatureValueInternal","WerUIPromptForSecondLevel","WerUIShowUpsell","WerpGetReportFlags"]}
 {"@id":"CreateProcessAsUserW","symbol_ids":["CreateProcessAsUserW"]}
 {"@id":"DefaultHandler","symbol_ids":["DefaultHandler"]}
+{"@id":"FixupPnpId","symbol_ids":["FixupPnpId","PathCombineW"]}
 {"@id":"GetCurrentPackageInfo3","symbol_ids":["GetCurrentPackageInfo3"]}
 {"@id":"GetProcAddress","symbol_ids":["GetProcAddress"]}
 {"@id":"GetStateContainerDepth","symbol_ids":["GetStateContainerDepth"]}

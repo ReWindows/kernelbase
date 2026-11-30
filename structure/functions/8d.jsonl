@@ -3,6 +3,7 @@
 {"@id":"?Create@StateContainer@@SAJAEBV1@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z","symbol_ids":["?Create@StateContainer@@SAJAEBV1@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z","StateContainer::Create"]}
 {"@id":"?GetWindowsPplTrustLabelSid@TrustLabelAceHelpers@@SAJPEAPEAX@Z","symbol_ids":["?GetWindowsPplTrustLabelSid@TrustLabelAceHelpers@@SAJPEAPEAX@Z","TrustLabelAceHelpers::GetWindowsPplTrustLabelSid"]}
 {"@id":"?IsEscapedOctetW@@YAHPEBG@Z","symbol_ids":["?IsEscapedOctetW@@YAHPEBG@Z"]}
+{"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"]}
 {"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z","symbol_ids":["?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z","wil::details::ReportFailure"]}
 {"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z","symbol_ids":["?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"]}
 {"@id":"GetFirstAndLastEntryValues","symbol_ids":["GetFirstAndLastEntryValues"]}

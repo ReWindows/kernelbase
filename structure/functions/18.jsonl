@@ -1,13 +1,14 @@
 {"@id":"?BuildQuery@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildQuery@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"]}
 {"@id":"?IsLockdownSKU@@YAJPEAH@Z","symbol_ids":["?IsLockdownSKU@@YAJPEAH@Z","IsLockdownSKU"]}
 {"@id":"?OpenAppContainerKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z","symbol_ids":["?OpenAppContainerKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z","AppContainerRegistration::OpenAppContainerKey"]}
+{"@id":"BaseRegQueryMultipleValuesOld","symbol_ids":["BaseRegQueryMultipleValuesOld"]}
 {"@id":"BasepDisableLocalFileBuffering","symbol_ids":["BasepDisableLocalFileBuffering"]}
 {"@id":"BasepIsCopyCancelled","symbol_ids":["BasepIsCopyCancelled"]}
-{"@id":"Feature_Servicing_Allow_FailFast_WER_Reports_in_Argon_Containers_32418335__private_IsEnabled","symbol_ids":["Feature_Servicing_Allow_FailFast_WER_Reports_in_Argon_Containers_32418335__private_IsEnabled"]}
 {"@id":"GetConsoleInput","symbol_ids":["GetConsoleInput"]}
 {"@id":"GetCustomAccentTopRatio","symbol_ids":["GetCustomAccentTopRatio","IsTimeZoneAutoUpdateEnabled"]}
 {"@id":"GetCustomColorSet","symbol_ids":["GetCustomColorSet"]}
 {"@id":"PerfStopProvider","symbol_ids":["PerfStopProvider"]}
 {"@id":"Shell_GetImageLists","symbol_ids":["Shell_GetImageLists"]}
+{"@id":"TestCreate","symbol_ids":["TestCreate"]}
 {"@id":"UrlHashA","symbol_ids":["UrlHashA"]}
 {"@id":"__imp_load_ActivateActCtxWorker","symbol_ids":["__imp_load_ActivateActCtxWorker"]}

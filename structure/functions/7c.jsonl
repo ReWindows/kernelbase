@@ -1,3 +1,4 @@
+{"@id":"?OnTimer@FeatureStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnTimer@FeatureStateManager@details@wil@@QEAAXXZ"]}
 {"@id":"BaseCleanupAppcompatCacheSupport","symbol_ids":["BaseCleanupAppcompatCacheSupport"]}
 {"@id":"BasepCheckCopyChunkFile","symbol_ids":["BasepCheckCopyChunkFile"]}
 {"@id":"FindFirstFileNameW$fin$0","symbol_ids":["FindFirstFileNameW$fin$0"]}
@@ -7,6 +8,7 @@
 {"@id":"McTemplateU0jx_EtwEventWriteTransfer","symbol_ids":["McTemplateU0jx_EtwEventWriteTransfer"]}
 {"@id":"PsmGetDynamicIdFromKey","symbol_ids":["PsmGetDynamicIdFromKey"]}
 {"@id":"QueryActCtxW","symbol_ids":["QueryActCtxW"]}
+{"@id":"QueueUserAPC2","symbol_ids":["QueueUserAPC2"]}
 {"@id":"UnicodeToUTF7","symbol_ids":["UnicodeToUTF7"]}
 {"@id":"VerifyPackagePublisherA","symbol_ids":["VerifyPackagePublisherA"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}

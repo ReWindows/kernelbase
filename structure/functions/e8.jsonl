@@ -1,5 +1,5 @@
 {"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z","symbol_ids":["??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"]}
-{"@id":"?wil_details_FeatureReporting_ReportUsageToService@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","symbol_ids":["?wil_details_FeatureReporting_ReportUsageToService@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","wil_details_FeatureReporting_ReportUsageToService"]}
+{"@id":"??$verify_hresult@J@wil@@YAJJ@Z","symbol_ids":["??$verify_hresult@J@wil@@YAJJ@Z","SampDeriveMostBasicDsClass","SetHandleCount"]}
 {"@id":"AllocateUserPhysicalPagesNuma","symbol_ids":["AllocateUserPhysicalPagesNuma"]}
 {"@id":"BasePrepareReasonContext","symbol_ids":["BasePrepareReasonContext"]}
 {"@id":"BasepCopyEncryptionIfNeeded","symbol_ids":["BasepCopyEncryptionIfNeeded"]}

@@ -1,3 +1,4 @@
+{"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW","symbol_ids":["AccessCheckByTypeResultListAndAuditAlarmByHandleW"]}
 {"@id":"BaseCheckAppcompatCacheEx","symbol_ids":["BaseCheckAppcompatCacheEx"]}
 {"@id":"BasepCopyFileCallbackOld","symbol_ids":["BasepCopyFileCallbackOld"]}
@@ -8,6 +9,7 @@
 {"@id":"GetVersionExW","symbol_ids":["GetVersionExW"]}
 {"@id":"IsSetSecurityInfoPresent","symbol_ids":["IsSetSecurityInfoPresent"]}
 {"@id":"PerfpFindCounter","symbol_ids":["PerfpFindCounter"]}
+{"@id":"UnEscapeString","symbol_ids":["UnEscapeString"]}
 {"@id":"__imp_load_LeaveCriticalPolicySectionInternalWorker","symbol_ids":["__imp_load_LeaveCriticalPolicySectionInternalWorker"]}
 {"@id":"__imp_load_PerfRegSetValue","symbol_ids":["__imp_load_PerfRegSetValue"]}
 {"@id":"eglGetError","symbol_ids":["eglGetError"]}

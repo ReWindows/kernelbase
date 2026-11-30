@@ -1,5 +1,7 @@
 {"@id":"<lambda_50c28b8ca753cd065d7ec9513d8c1a80>::operator()","symbol_ids":["<lambda_50c28b8ca753cd065d7ec9513d8c1a80>::operator()"]}
+{"@id":"??$_Emplace_reallocate@UTestIdentifierAndProps@details@tip@@@?$vector@UTestIdentifierAndProps@details@tip@@U?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@std@@QEAAPEAUTestIdentifierAndProps@details@tip@@QEAU234@$$QEAU234@@Z","symbol_ids":["??$_Emplace_reallocate@UTestIdentifierAndProps@details@tip@@@?$vector@UTestIdentifierAndProps@details@tip@@U?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@std@@QEAAPEAUTestIdentifierAndProps@details@tip@@QEAU234@$$QEAU234@@Z"]}
 {"@id":"?Clear@StringBuffer@Common@@QEAAXXZ","symbol_ids":["?Clear@StringBuffer@Common@@QEAAXXZ"]}
+{"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ","symbol_ids":["?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?EnableMunging@URL_STRING@@QEAAXXZ","symbol_ids":["?EnableMunging@URL_STRING@@QEAAXXZ"]}
 {"@id":"?PathCchCombineA@@YAJPEAD_KPEBD2@Z","symbol_ids":["?PathCchCombineA@@YAJPEAD_KPEBD2@Z"]}
 {"@id":"?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_METADATA@@1@Z","symbol_ids":["?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_METADATA@@1@Z"]}

@@ -1,6 +1,8 @@
 {"@id":"??0StateSpace@@AEAA@XZ","symbol_ids":["??0StateSpace@@AEAA@XZ"]}
 {"@id":"?Encode@UInt32@Common@@SAJKPEAGKPEAK@Z","symbol_ids":["?Encode@UInt32@Common@@SAJKPEAGKPEAK@Z","Common::UInt32::Encode"]}
+{"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z","symbol_ids":["?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"]}
 {"@id":"?RtlStringCchPrintfA@@YAJPEAD_KPEBDZZ","symbol_ids":["?RtlStringCchPrintfA@@YAJPEAD_KPEBDZZ"]}
+{"@id":"?_Destroy_if_node@?$_Tree@V?$_Tmap_traits@U_GUID@@UProcessTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@2@@Z","symbol_ids":["?_Destroy_if_node@?$_Tree@V?$_Tmap_traits@U_GUID@@UProcessTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@2@@Z"]}
 {"@id":"BaseIsAppcompatInfrastructureDisabled","symbol_ids":["BaseIsAppcompatInfrastructureDisabled"]}
 {"@id":"BasepCopyCheckNoBuffering","symbol_ids":["BasepCopyCheckNoBuffering"]}
 {"@id":"CopyOffloadIsSameVolume","symbol_ids":["CopyOffloadIsSameVolume"]}
@@ -12,6 +14,7 @@
 {"@id":"MoveFileWithProgressTransactedW","symbol_ids":["MoveFileWithProgressTransactedW"]}
 {"@id":"Ndr64AsyncServerCall","symbol_ids":["Ndr64AsyncServerCall","Ndr64AsyncServerCall64","Ndr64AsyncServerCallAll","NdrMesTypeDecode2","NdrMesTypeDecode3","NdrMesTypeEncode2","NdrMesTypeEncode3","NdrMesTypeFree2","NdrMesTypeFree3","NdrStubForwardingFunction"]}
 {"@id":"RegSaveKeyExW","symbol_ids":["RegSaveKeyExW"]}
+{"@id":"TestControlReporting","symbol_ids":["TestControlReporting"]}
 {"@id":"WerUIGetUserSelection","symbol_ids":["WerUIGetUserSelection","WerUIStart"]}
 {"@id":"__imp_load_BasepGetAppCompatData","symbol_ids":["__imp_load_BasepGetAppCompatData"]}
 {"@id":"__imp_load_EfsClientGetEncryptedFileVersion","symbol_ids":["__imp_load_EfsClientGetEncryptedFileVersion"]}

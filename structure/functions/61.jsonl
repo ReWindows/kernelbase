@@ -1,6 +1,10 @@
+{"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z"]}
 {"@id":"??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z","symbol_ids":["??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z","Common::AutoPtr<Common::StringBuffer,&Common::AutoPtrDeallocate<Common::StringBuffer> >::operator="]}
 {"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","symbol_ids":["?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","StateAtom::FindSetting"]}
 {"@id":"?GetStatus@Internal@ARI@@YAJPEBGPEAI@Z","symbol_ids":["?GetStatus@Internal@ARI@@YAJPEBGPEAI@Z","ARI::Internal::GetStatus"]}
+{"@id":"?Prettify@internal@rapidjson@@YAPEADPEADHHH@Z","symbol_ids":["?Prettify@internal@rapidjson@@YAPEADPEADHHH@Z"]}
+{"@id":"?ReadData@TipRegistryStorage@details@tip@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@IU_GUID@@W4TestProperties@@AEAW4TestFlags@@@Z","symbol_ids":["?ReadData@TipRegistryStorage@details@tip@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@IU_GUID@@W4TestProperties@@AEAW4TestFlags@@@Z"]}
+{"@id":"?WriteDouble@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NN@Z","symbol_ids":["?WriteDouble@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NN@Z"]}
 {"@id":"AdjustTokenGroups","symbol_ids":["AdjustTokenGroups"]}
 {"@id":"CreateFileInternal","symbol_ids":["CreateFileInternal"]}
 {"@id":"CreatePrivateNamespaceW","symbol_ids":["CreatePrivateNamespaceW"]}
@@ -17,4 +21,5 @@
 {"@id":"WSAAccept","symbol_ids":["WSAAccept"]}
 {"@id":"__imp_load_RemoteRegQueryValueWrapper","symbol_ids":["__imp_load_RemoteRegQueryValueWrapper"]}
 {"@id":"__imp_load_TermsrvRestoreKey","symbol_ids":["__imp_load_TermsrvRestoreKey"]}
+{"@id":"_invalid_parameter_noinfo","symbol_ids":["_invalid_parameter_noinfo"]}
 {"@id":"`WerpAddMetadataToPEB'::`1'::fin$0","symbol_ids":["`WerpAddMetadataToPEB'::`1'::fin$0"]}

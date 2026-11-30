@@ -1,5 +1,7 @@
 {"@id":"<lambda_b366514eb0687b86695443f0c70ce985>::operator()","symbol_ids":["<lambda_b366514eb0687b86695443f0c70ce985>::operator()"]}
 {"@id":"?ValidateType@SettingsTypeSystem@@SAJW4tag_STATE_VALUE_TYPE@@I@Z","symbol_ids":["?ValidateType@SettingsTypeSystem@@SAJW4tag_STATE_VALUE_TYPE@@I@Z","SettingsTypeSystem::ValidateType"]}
+{"@id":"?WriteUint@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NI@Z","symbol_ids":["?WriteUint@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NI@Z"]}
+{"@id":"?u32toa@internal@rapidjson@@YAPEADIPEAD@Z","symbol_ids":["?u32toa@internal@rapidjson@@YAPEADIPEAD@Z"]}
 {"@id":"BaseMarkFileForDelete","symbol_ids":["BaseMarkFileForDelete"]}
 {"@id":"CompareStringOrdinalCounted","symbol_ids":["CompareStringOrdinalCounted"]}
 {"@id":"GetApplicationUserModelIdFromToken","symbol_ids":["GetApplicationUserModelIdFromToken"]}

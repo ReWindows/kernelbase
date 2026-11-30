@@ -1,7 +1,9 @@
 {"@id":"?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z","symbol_ids":["?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"]}
+{"@id":"?Enumerate@TipRegistryStorage@details@tip@@QEAA?AV?$vector@UTestIdentifierAndProps@details@tip@@U?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@std@@I@Z","symbol_ids":["?Enumerate@TipRegistryStorage@details@tip@@QEAA?AV?$vector@UTestIdentifierAndProps@details@tip@@U?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@std@@I@Z"]}
 {"@id":"?PathAllocCanonicalize@@YAJPEBGW4PATHCCH_OPTIONS@@PEAPEAG@Z","symbol_ids":["?PathAllocCanonicalize@@YAJPEBGW4PATHCCH_OPTIONS@@PEAPEAG@Z","PathAllocCanonicalize"]}
 {"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z","symbol_ids":["?StringCchLengthW@@YAJPEBG_KPEA_K@Z","StringCchLengthW"]}
 {"@id":"?WininetCopyUrlForParse@@YAJPEAVShStrW@@PEBG@Z","symbol_ids":["?WininetCopyUrlForParse@@YAJPEAVShStrW@@PEBG@Z","WininetCopyUrlForParse"]}
+{"@id":"?_Xlen@?$basic_string@DU?$char_traits@D@std@@U?$allocator@D@details_abi@tip@@@std@@CAXXZ","symbol_ids":["?_Xlen@?$basic_string@DU?$char_traits@D@std@@U?$allocator@D@details_abi@tip@@@std@@CAXXZ","?_Xlength@?$vector@EU?$allocator@E@details_abi@tip@@@std@@CAXXZ","?_Xlength@?$vector@GU?$allocator@G@details_abi@tip@@@std@@CAXXZ","?_Xlength@?$vector@IU?$allocator@I@details_abi@tip@@@std@@CAXXZ","?_Xlength@?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@CAXXZ","?_Xlength@?$vector@UTestIdentifier@details@tip@@U?$allocator@UTestIdentifier@details@tip@@@details_abi@3@@std@@CAXXZ","?_Xlength@?$vector@UTestIdentifierAndProps@details@tip@@U?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@std@@CAXXZ"]}
 {"@id":"AppContainerRegisterInit","symbol_ids":["AppContainerRegisterInit"]}
 {"@id":"BasepSetThreadPriorities","symbol_ids":["BasepSetThreadPriorities"]}
 {"@id":"Beep$fin$0","symbol_ids":["Beep$fin$0"]}

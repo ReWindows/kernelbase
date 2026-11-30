@@ -1,6 +1,12 @@
 {"@id":"<lambda_983c1669492c078249f68257c611bade>::operator()","symbol_ids":["<lambda_983c1669492c078249f68257c611bade>::operator()"]}
+{"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z"]}
+{"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAN@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAN@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"?Uint@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NI@Z","symbol_ids":["?Uint@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NI@Z"]}
 {"@id":"?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z","symbol_ids":["?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z"]}
 {"@id":"?ValidateSettingNodes@StateAtom@@QEBAJXZ","symbol_ids":["?ValidateSettingNodes@StateAtom@@QEBAJXZ","StateAtom::ValidateSettingNodes"]}
+{"@id":"?WriteIndent@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAAXXZ","symbol_ids":["?WriteIndent@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAAXXZ"]}
+{"@id":"?_Destroy_if_node@?$_Tree@V?$_Tmap_traits@IU?$TestCase@UProcessTestData@details@tip@@@details@tip@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@@details_abi@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@PEAX@2@@Z","symbol_ids":["?_Destroy_if_node@?$_Tree@V?$_Tmap_traits@IU?$TestCase@UProcessTestData@details@tip@@@details@tip@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@@details_abi@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@PEAX@2@@Z"]}
+{"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z","symbol_ids":["?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"]}
 {"@id":"AddAce","symbol_ids":["AddAce"]}
 {"@id":"CallNamedDateTimeEnumProc","symbol_ids":["CallNamedDateTimeEnumProc"]}
 {"@id":"CryptHashCertificate","symbol_ids":["CryptHashCertificate","CryptHashCertificate2"]}
@@ -21,7 +27,7 @@
 {"@id":"ReadConsoleInputW","symbol_ids":["ReadConsoleInputW"]}
 {"@id":"RegisterApplicationRestart","symbol_ids":["RegisterApplicationRestart"]}
 {"@id":"SHGetFolderPathW#1","symbol_ids":["SHGetFolderPathW"]}
-{"@id":"SampLogPrint","symbol_ids":["SampLogPrint","sqlite3_log","sqlite3_str_appendf"]}
+{"@id":"SampLogPrint","symbol_ids":["SampLogPrint","TracePrint","sqlite3_log","sqlite3_str_appendf"]}
 {"@id":"SetEnvironmentStringsW","symbol_ids":["SetEnvironmentStringsW"]}
 {"@id":"VerifyParametersAndGetEffectivePackageMoniker","symbol_ids":["VerifyParametersAndGetEffectivePackageMoniker"]}
 {"@id":"__imp_load_BasepNotifyLoadStringResource","symbol_ids":["__imp_load_BasepNotifyLoadStringResource"]}

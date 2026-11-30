@@ -1,8 +1,11 @@
 {"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@U2@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456445@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@U2@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456445@Z"]}
 {"@id":"?AppendChar@StringBuilder@Common@@QEAAJG@Z","symbol_ids":["?AppendChar@StringBuilder@Common@@QEAAJG@Z","Common::StringBuilder::AppendChar"]}
 {"@id":"?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ","symbol_ids":["?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ","ARI::ProcessPackageGraphEntry::Free"]}
+{"@id":"?IsTestTimedOut@details@tip@@YA_NAEBUExpiredTestContext@12@_JW4TestProperties@@I@Z","symbol_ids":["?IsTestTimedOut@details@tip@@YA_NAEBUExpiredTestContext@12@_JW4TestProperties@@I@Z"]}
 {"@id":"?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z","symbol_ids":["?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z","ARI::Registry::MapErrorForInvalidPackageFullName"]}
 {"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBG0K@Z","PathMatchSpecHelper"]}
+{"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"]}
+{"@id":"?u64toa@internal@rapidjson@@YAPEAD_KPEAD@Z","symbol_ids":["?u64toa@internal@rapidjson@@YAPEAD_KPEAD@Z"]}
 {"@id":"BasepGetEdpFileCopyAction","symbol_ids":["BasepGetEdpFileCopyAction"]}
 {"@id":"EnumSubtreeStateClear","symbol_ids":["EnumSubtreeStateClear"]}
 {"@id":"GetOsSafeBootMode","symbol_ids":["GetOsSafeBootMode"]}

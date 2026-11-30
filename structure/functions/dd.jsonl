@@ -1,6 +1,8 @@
 {"@id":"<lambda_b506a142059b36b54689fb43a1167bb6>::operator()","symbol_ids":["<lambda_b506a142059b36b54689fb43a1167bb6>::operator()"]}
 {"@id":"?DispBrokerTraceLogHelper@@YAXKPEBDPEBGZZ","symbol_ids":["?DispBrokerTraceLogHelper@@YAXKPEBDPEBGZZ"]}
+{"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ","symbol_ids":["?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"]}
 {"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z","symbol_ids":["?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"]}
+{"@id":"BaseRegQueryValueInternal","symbol_ids":["BaseRegQueryValueInternal"]}
 {"@id":"GetGeoInfoFromGeoId","symbol_ids":["GetGeoInfoFromGeoId"]}
 {"@id":"GetModuleInformation","symbol_ids":["GetModuleInformation","K32GetModuleInformation"]}
 {"@id":"GetNumberFormatEx","symbol_ids":["GetNumberFormatEx"]}
