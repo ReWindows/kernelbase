@@ -2333,6 +2333,12 @@
       "first_windows": "10.0.19044.3930",
       "key": "2437020025-4359684DB461C839AD2F8E91E68301C7-1",
       "sha256": "b6aec87bf7c24c80c1fc7567d87b1fadc2cbc18696234a39e9034026eabe533b"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.19044.4046",
+      "key": "3075918335-4D43CAB87CB573B14B1F37FFEAF27473-1",
+      "sha256": "669d1e505bfb26aa415376d3db058c51cc8cb7bef32e19f3a315fa4b840d3a12"
     }
   ],
   "format": 2,
