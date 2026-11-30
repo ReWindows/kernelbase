@@ -8,6 +8,7 @@
 {"@id":"?PathCchAddBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z","symbol_ids":["?PathCchAddBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z","PathCchAddBackslashExA"]}
 {"@id":"?RecordFailFast@details@wil@@YAHJ@Z","symbol_ids":["?RecordFailFast@details@wil@@YAHJ@Z"]}
 {"@id":"?RsopAccessCheckByTypeInternal@@YAJPEAX00KPEAU_OBJECT_TYPE_LIST@@KPEAU_GENERIC_MAPPING@@PEAU_PRIVILEGE_SET@@PEAK4PEAH@Z","symbol_ids":["?RsopAccessCheckByTypeInternal@@YAJPEAX00KPEAU_OBJECT_TYPE_LIST@@KPEAU_GENERIC_MAPPING@@PEAU_PRIVILEGE_SET@@PEAK4PEAH@Z"]}
+{"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z","symbol_ids":["?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"]}
 {"@id":"?VideoDCCCreate@@YAPEAXPEAW4tagColorConvertStatus@@PEBUtagBITMAPINFOHEADER@@1HH@Z","symbol_ids":["?VideoDCCCreate@@YAPEAXPEAW4tagColorConvertStatus@@PEBUtagBITMAPINFOHEADER@@1HH@Z"]}
 {"@id":"?erase@?$_Tree@V?$_Tmap_traits@U_GUID@@UProcessTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@QEAA_KAEBU_GUID@@@Z","symbol_ids":["?erase@?$_Tree@V?$_Tmap_traits@U_GUID@@UProcessTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@QEAA_KAEBU_GUID@@@Z"]}
 {"@id":"BaseDllMapResourceIdA$filt$1","symbol_ids":["BaseDllMapResourceIdA$filt$1"]}

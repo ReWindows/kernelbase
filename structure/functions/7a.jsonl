@@ -8,6 +8,7 @@
 {"@id":"?KerbClientAlloc@@YAPEAX_K@Z","symbol_ids":["?KerbClientAlloc@@YAPEAX_K@Z","CoTaskMemAlloc","GdipAlloc","NdrOleAllocate","SAM_MIDL_user_allocate","SHAlloc","SamDsExtAlloc","THAlloc","WpAllocMemory","auMalloc","sqlite3_malloc64"]}
 {"@id":"?SHUrlEscape@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHUrlEscape@@YAJPEBGPEAVShStrW@@K@Z","SHUrlEscape"]}
 {"@id":"?_get_root_key@TipRegistryAggregateResultsStorage@details@tip@@CA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@XZ","symbol_ids":["?_get_root_key@TipRegistryAggregateResultsStorage@details@tip@@CA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@XZ","tip::details::TipRegistryAggregateResultsStorage::_get_root_key"]}
+{"@id":"?wil_details_RecordFeatureUsageReporting@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_RecordFeatureUsageReporting@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z"]}
 {"@id":"ASN1ztcharstring_cmp","symbol_ids":["ASN1ztcharstring_cmp"]}
 {"@id":"AfpAdminServerSetInfo","symbol_ids":["AfpAdminServerSetInfo"]}
 {"@id":"CM_Get_Device_Interface_List_ExW","symbol_ids":["CM_Get_Device_Interface_List_ExW"]}

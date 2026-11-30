@@ -5,6 +5,7 @@
 {"@id":"?IsTestTimedOut@details@tip@@YA_NAEBUExpiredTestContext@12@_JW4TestProperties@@I@Z","symbol_ids":["?IsTestTimedOut@details@tip@@YA_NAEBUExpiredTestContext@12@_JW4TestProperties@@I@Z"]}
 {"@id":"?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z","symbol_ids":["?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z","ARI::Registry::MapErrorForInvalidPackageFullName"]}
 {"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBG0K@Z","PathMatchSpecHelper"]}
+{"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"]}
 {"@id":"?SetExeLocation@ExtendedPackagedAppContext@@QEAAJPEBG@Z","symbol_ids":["?SetExeLocation@ExtendedPackagedAppContext@@QEAAJPEBG@Z"]}
 {"@id":"AllocateMemory","symbol_ids":["AllocateMemory"]}
 {"@id":"BasepGetEdpFileCopyAction","symbol_ids":["BasepGetEdpFileCopyAction"]}

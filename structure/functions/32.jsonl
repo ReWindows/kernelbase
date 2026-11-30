@@ -5,6 +5,7 @@
 {"@id":"?ReadProps@TipRegistryStorage@details@tip@@QEAA_NIU_GUID@@AEAUStoredProps@23@@Z","symbol_ids":["?ReadProps@TipRegistryStorage@details@tip@@QEAA_NIU_GUID@@AEAUStoredProps@23@@Z"]}
 {"@id":"?RtlFreeProcessHeap@details@wil@@YAXPEAX@Z","symbol_ids":["?RtlFreeProcessHeap@details@wil@@YAXPEAX@Z"]}
 {"@id":"?StartChangingFidoPin@@YAJPEAXPEBG1@Z","symbol_ids":["?StartChangingFidoPin@@YAJPEAXPEBG1@Z"]}
+{"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"]}
 {"@id":"BCryptOpenAlgorithmProvider","symbol_ids":["BCryptOpenAlgorithmProvider"]}
 {"@id":"BrCheckCallerCapabilities2","symbol_ids":["BrCheckCallerCapabilities2"]}
 {"@id":"CM_Delete_Class_Key_Ex","symbol_ids":["CM_Delete_Class_Key_Ex"]}

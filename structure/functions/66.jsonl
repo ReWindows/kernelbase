@@ -3,6 +3,7 @@
 {"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ","symbol_ids":["??1TraceLoggingProvider@wil@@MEAA@XZ"]}
 {"@id":"?GetByToken@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXAEA_J@Z","symbol_ids":["?GetByToken@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXAEA_J@Z","StateRepository::Cache::Entity::User_NoThrow::GetByToken"]}
 {"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBD@Z"]}
+{"@id":"?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z","symbol_ids":["?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z"]}
 {"@id":"AreShortNamesEnabled","symbol_ids":["AreShortNamesEnabled"]}
 {"@id":"AuthzComputeEffectivePermission","symbol_ids":["AuthzComputeEffectivePermission"]}
 {"@id":"CM_Get_Res_Des_Data","symbol_ids":["CM_Get_Res_Des_Data"]}

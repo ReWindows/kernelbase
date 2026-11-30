@@ -9,8 +9,10 @@
 {"@id":"?NtGetUserSidString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z","symbol_ids":["?NtGetUserSidString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"]}
 {"@id":"?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z","symbol_ids":["?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z"]}
 {"@id":"?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z","symbol_ids":["?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z","wil::StoredFailureInfo::SetFailureInfo"]}
+{"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?TpmGetPPIVersion@@YAJPEAGIPEAI1@Z","symbol_ids":["?TpmGetPPIVersion@@YAJPEAGIPEAI1@Z"]}
 {"@id":"?WerpIsProtectedProcess@@YAHPEAX@Z","symbol_ids":["?WerpIsProtectedProcess@@YAHPEAX@Z"]}
+{"@id":"?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"]}
 {"@id":"AcceptEx","symbol_ids":["AcceptEx"]}
 {"@id":"AllocateAndInitializeSid","symbol_ids":["AllocateAndInitializeSid","myAllocateAndInitializeSid"]}
 {"@id":"CancelIfTimestampConfigChange","symbol_ids":["CancelIfTimestampConfigChange","UnregisterInterfaceTimestampConfigChange"]}

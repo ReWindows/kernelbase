@@ -8,6 +8,7 @@
 {"@id":"?HvsiQueryUrlTrustedOnHost@@YAHPEBG@Z","symbol_ids":["?HvsiQueryUrlTrustedOnHost@@YAHPEBG@Z","ActivateInputProfile","CHSPinYinHelper_HasPossibleCHSPinYin","DNTEvaluateSiteException","DNTEvaluateWebException","IsElevationRequired","IsInProcTraceSessionStarted","IsRootDomainAllowed","IsUrlHttpOrHttps","LsaIEqualLogonProcessName","PathIsExe","PathIsFilePath","PathIsNetworkPathW","PathIsRelativeW","PathIsRootW","PathIsUNCW","PathIsURLW","UrlIsNoHistoryW"]}
 {"@id":"?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z","symbol_ids":["?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z","_PrivUpdateUSKeyComponent"]}
 {"@id":"?_Reallocate_exactly@?$vector@IU?$allocator@I@details_abi@tip@@@std@@AEAAX_K@Z","symbol_ids":["?_Reallocate_exactly@?$vector@IU?$allocator@I@details_abi@tip@@@std@@AEAAX_K@Z"]}
+{"@id":"?wil_HasFeatureVariantTestState@@YAHIPEAEPEAIPEAW4wil_FeatureVariantPayloadKind@@@Z","symbol_ids":["?wil_HasFeatureVariantTestState@@YAHIPEAEPEAIPEAW4wil_FeatureVariantPayloadKind@@@Z"]}
 {"@id":"BaseRegGetClassKeyValueState","symbol_ids":["BaseRegGetClassKeyValueState"]}
 {"@id":"BrSignalBrokerEvent","symbol_ids":["BrSignalBrokerEvent"]}
 {"@id":"CAEnumCertTypes","symbol_ids":["CAEnumCertTypes","GetQueryProcessHandle","GetRpcClientThreadToken","IpcGetGlobalProperty","IpcpAllocMemory","MAPIAllocateBuffer"]}

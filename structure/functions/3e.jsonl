@@ -8,6 +8,7 @@
 {"@id":"?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z","symbol_ids":["?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z"]}
 {"@id":"?WerpHeapUnLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z","symbol_ids":["?WerpHeapUnLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z","WerpHeapUnLock"]}
 {"@id":"?wIIDFromString@@YAJPEBGPEAU_GUID@@@Z","symbol_ids":["?wIIDFromString@@YAJPEBGPEAU_GUID@@@Z"]}
+{"@id":"?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH2@Z","symbol_ids":["?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH2@Z"]}
 {"@id":"BasepAddPrefixAlias","symbol_ids":["BasepAddPrefixAlias"]}
 {"@id":"CM_Get_DevNode_Custom_Property_ExA","symbol_ids":["CM_Get_DevNode_Custom_Property_ExA"]}
 {"@id":"CallNextHookEx","symbol_ids":["CallNextHookEx"]}

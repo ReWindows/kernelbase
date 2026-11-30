@@ -1,5 +1,6 @@
 {"@id":"??$_tlgWriteActivityAutoStop@$0EAAAAAAAAAAA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z","symbol_ids":["??$_tlgWriteActivityAutoStop@$0EAAAAAAAAAAA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z"]}
 {"@id":"?FindFragmentW@@YAPEBGPEBGH@Z","symbol_ids":["?FindFragmentW@@YAPEBGPEBGH@Z","FindFragmentW"]}
+{"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z","symbol_ids":["?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"]}
 {"@id":"?SetPackageFamilyName@ExtendedPackagedAppContext@@QEAAJPEBG@Z","symbol_ids":["?SetPackageFamilyName@ExtendedPackagedAppContext@@QEAAJPEBG@Z"]}
 {"@id":"?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z","symbol_ids":["?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z","StateAtom::WriteSetting"]}
 {"@id":"AuthzFreeAuditEvent","symbol_ids":["AuthzFreeAuditEvent"]}
