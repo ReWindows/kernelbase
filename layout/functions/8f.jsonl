@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":923680,"/size":32,"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923632,"/size":32,"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203204,"/size":120,"@id":"?FindSchemeW@@YAPEBGPEBGPEAKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89648,"/size":498,"@id":"?GetPublisherRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489760,"/size":64,"@id":"EqualSid"}
@@ -6,13 +6,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":896544,"/size":256,"@id":"GetCommProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559672,"/size":82,"@id":"GetLongPathNameW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407296,"/size":1104,"@id":"Internal_EnumUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923440,"/size":15,"@id":"LsaOpenPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925072,"/size":32,"@id":"MFCreateVideoMixerAndPresenter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923664,"/size":15,"@id":"LsaOpenPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924928,"/size":32,"@id":"MFCreateVideoMixerAndPresenter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749264,"/size":208,"@id":"NlsUpdateSystemLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541488,"/size":48,"@id":"PeekConsoleInputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288800,"/size":208,"@id":"QISearch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508528,"/size":960,"@id":"RegQueryInfoKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":756396,"/size":152,"@id":"StringCchCatExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930656,"/size":16,"@id":"ToplGetSpanningTreeEdgesForVtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930592,"/size":32,"@id":"VE_GetAllTilesInViewFastMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930640,"/size":16,"@id":"ToplGetSpanningTreeEdgesForVtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930576,"/size":32,"@id":"VE_GetAllTilesInViewFastMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62472,"/size":212,"@id":"WerpUnregisterMemoryBlock"}

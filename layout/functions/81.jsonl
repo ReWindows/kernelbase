@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":520864,"/size":16,"@id":"?SbFilterProcedure_GetFileVersion@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520848,"/size":16,"@id":"?SbFilterProcedure_GetFileVersion@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824824,"/size":244,"@id":"?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411984,"/size":368,"@id":"BasepAllocateActivationContextActivationBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36136,"/size":300,"@id":"BasepCreateLowBoxSymbolicLinks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925920,"/size":34,"@id":"FastMimeGetFileExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925760,"/size":34,"@id":"FastMimeGetFileExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":759992,"/size":64,"@id":"GetAsciiDigit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54212,"/size":156,"@id":"GetLocaleFileInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137268,"/size":44,"@id":"GetSortVersionDllTableEntry"}
@@ -11,10 +11,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":380736,"/size":48,"@id":"IsValidSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":779872,"/size":2096,"@id":"NotifyRedirectedStringChange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":865812,"/size":40,"@id":"PerfpGetStringSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522640,"/size":8,"@id":"SampGetHasNeverTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522576,"/size":8,"@id":"SampGetHasNeverTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377616,"/size":432,"@id":"SearchPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929424,"/size":36,"@id":"SqmGetMachineId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929344,"/size":36,"@id":"SqmGetMachineId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":728132,"/size":69,"@id":"StringCopyWorkerA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65600,"/size":8,"@id":"WerUnregisterMemoryBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":931168,"/size":15,"@id":"WerpRestartApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931152,"/size":15,"@id":"WerpRestartApplication"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425840,"/size":112,"@id":"_initterm"}

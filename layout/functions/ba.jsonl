@@ -12,10 +12,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":838816,"/size":48,"@id":"GetPackageSecurityContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480080,"/size":48,"@id":"GetProcessIdOfThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495440,"/size":48,"@id":"InitializeAcl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929776,"/size":12,"@id":"IsDWORDProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929728,"/size":12,"@id":"IsDWORDProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33476,"/size":72,"@id":"KIsDeveloperModeEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267812,"/size":460,"@id":"LocalBaseRegSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522960,"/size":16,"@id":"PathSeperateArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522944,"/size":16,"@id":"PathSeperateArgs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":866748,"/size":260,"@id":"PerfpReadNotificationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30656,"/size":108,"@id":"QueryProcessCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":931024,"/size":15,"@id":"WdiGetEvent"}

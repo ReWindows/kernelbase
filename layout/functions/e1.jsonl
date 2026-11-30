@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":65328,"/size":116,"@id":"VirtualAllocExNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555022,"/size":12,"@id":"__imp_load_BasepProcessInvalidImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566597,"/size":32,"@id":"`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553232,"/size":32,"@id":"ext_ms_win_gdi_gdiplus_l1_1_0_GdipAddPathArcI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553696,"/size":32,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553296,"/size":32,"@id":"ext_ms_win_gdi_gdiplus_l1_1_0_GdipAddPathArcI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553664,"/size":32,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath"}

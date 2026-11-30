@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19648,"/size":64,"@id":"PssWalkMarkerGetPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725872,"/size":112,"@id":"StrCSpnA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436080,"/size":48,"@id":"TrySubmitThreadpoolCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520816,"/size":3,"@id":"_TlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520896,"/size":3,"@id":"_TlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv"}

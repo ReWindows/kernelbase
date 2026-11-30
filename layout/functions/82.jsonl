@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75696,"/size":48,"@id":"InitOnceComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":790404,"/size":80,"@id":"IsValidGroupingString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383616,"/size":112,"@id":"PathGetDriveNumberW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925200,"/size":13,"@id":"PredictStorageHealth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925040,"/size":13,"@id":"PredictStorageHealth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":887400,"/size":360,"@id":"ProcessVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435232,"/size":48,"@id":"QueueUserWorkItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":814192,"/size":240,"@id":"RegUnLoadKeyA"}

@@ -2,14 +2,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":81728,"/size":144,"@id":"?GetPackagePath_CurrentUser@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34144,"/size":128,"@id":"?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397400,"/size":136,"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":922944,"/size":118,"@id":"BuildTrusteeWithObjectsAndSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":922912,"/size":118,"@id":"BuildTrusteeWithObjectsAndSidA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":880496,"/size":208,"@id":"EnumResourceLanguagesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":891600,"/size":192,"@id":"GetNamedPipeInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440208,"/size":16,"@id":"GetSecurityDescriptorLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791616,"/size":272,"@id":"MinSortFindString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927360,"/size":16,"@id":"PSPropertyBag_ReadRECTL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927296,"/size":16,"@id":"PSPropertyBag_ReadRECTL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":867008,"/size":152,"@id":"PerfpReplyNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927920,"/size":15,"@id":"RpcRaiseException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927888,"/size":15,"@id":"RpcRaiseException"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39056,"/size":64,"@id":"SetConsoleTextAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473888,"/size":544,"@id":"TelpReadGroupPolicySetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474964,"/size":79,"@id":"TelpReadRegistryDword"}

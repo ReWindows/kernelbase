@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":401888,"/size":96,"@id":"StrRChrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548339,"/size":12,"@id":"__imp_load_BaseDumpAppcompatCacheWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555130,"/size":12,"@id":"__imp_load_BasepInitAppCompatData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553328,"/size":32,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553408,"/size":32,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray"}

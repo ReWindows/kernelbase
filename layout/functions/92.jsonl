@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28544,"/size":60,"@id":"UnsubscribeStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475392,"/size":240,"@id":"UpdatePackageStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":840096,"/size":64,"@id":"UpdatePackageStatusForUserSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522592,"/size":15,"@id":"UuidCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522528,"/size":15,"@id":"UuidCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799616,"/size":40,"@id":"WriteConsoleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550919,"/size":12,"@id":"__imp_load_DsGetDomainControllerInfoWWorker"}
