@@ -5,7 +5,6 @@
 {"@id":"??1StringBuffer@Common@@QEAA@XZ","symbol_ids":["??1StringBuffer@Common@@QEAA@XZ"]}
 {"@id":"??1ThreadFailureCallbackHolder@details@wil@@QEAA@XZ","symbol_ids":["??1ThreadFailureCallbackHolder@details@wil@@QEAA@XZ"]}
 {"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z","symbol_ids":["?ERROR_HR_FROM_WIN32@@YAJK@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","symbol_ids":["?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","StateSpace::GetSecureStateRootPathInternal"]}
 {"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z","symbol_ids":["?_PrivPathAddBackslashW@@YAJPEAG_K@Z"]}

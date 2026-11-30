@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":436964,"/size":319,"@id":"<lambda_b6af1e767201d83a35dc3b2a99fc4c0d>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1448760,"/size":320,"@id":"??$CorruptDataDetected@AEAIAEAEAEAGAEAIAEAI@TestInProductionTelemetry@details@tip2@@SAXAEAIAEAEAEAG00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981612,"/size":116,"@id":"??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713592,"/size":264,"@id":"?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1177628,"/size":248,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719064,"/size":124,"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1165728,"/size":80,"@id":"AppContainerUnregisterSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475536,"/size":160,"@id":"AppPolicyGetWindowingModel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1672720,"/size":9,"@id":"ConstructPartialMsgIfA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1397968,"/size":288,"@id":"GetAppModelVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636512,"/size":224,"@id":"GetThreadSelectedCpuSetMasks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1661424,"/size":7,"@id":"IsWDAGEnabledForApps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636592,"/size":624,"@id":"PathRelativePathToW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1439920,"/size":80,"@id":"PcwIsNotifierAlive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1114400,"/size":64,"@id":"StrCpyNXW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1263361,"/size":18,"@id":"__imp_load_BrokeredReplaceFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1118832,"/size":16,"@id":"wil_details_EnsureSubscribedToFeatureConfigurationChanges"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1229744,"/size":12,"@id":"wistd::__function::__func<<lambda_5d316730fe5e9f83277248936db55d6e>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::__clone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106252,"/size":319,"@id":"<lambda_b6af1e767201d83a35dc3b2a99fc4c0d>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1437048,"/size":320,"@id":"??$CorruptDataDetected@AEAIAEAEAEAGAEAIAEAI@TestInProductionTelemetry@details@tip2@@SAXAEAIAEAEAEAG00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":966140,"/size":116,"@id":"??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21816,"/size":264,"@id":"?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1165004,"/size":248,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27288,"/size":124,"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1153280,"/size":80,"@id":"AppContainerUnregisterSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780416,"/size":160,"@id":"AppPolicyGetWindowingModel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1662288,"/size":9,"@id":"ConstructPartialMsgIfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1387568,"/size":288,"@id":"GetAppModelVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1625728,"/size":224,"@id":"GetThreadSelectedCpuSetMasks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650992,"/size":7,"@id":"IsWDAGEnabledForApps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339856,"/size":624,"@id":"PathRelativePathToW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1428336,"/size":80,"@id":"PcwIsNotifierAlive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1102768,"/size":64,"@id":"StrCpyNXW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1247441,"/size":18,"@id":"__imp_load_BrokeredReplaceFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1107200,"/size":16,"@id":"wil_details_EnsureSubscribedToFeatureConfigurationChanges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1214784,"/size":12,"@id":"wistd::__function::__func<<lambda_5d316730fe5e9f83277248936db55d6e>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::__clone"}
