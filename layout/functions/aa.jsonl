@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":411536,"/size":304,"@id":"GetNamedPipeAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448688,"/size":80,"@id":"GetProcessorSystemCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417360,"/size":80,"@id":"GetSecurityDescriptorSacl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670224,"/size":160,"@id":"GetWCDecomposedMB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685288,"/size":68,"@id":"InitJapaneseEraStruct"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670352,"/size":160,"@id":"GetWCDecomposedMB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685304,"/size":68,"@id":"InitJapaneseEraStruct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437608,"/size":460,"@id":"IsFileOwnedByTrustedInstaller"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380080,"/size":48,"@id":"IsValidAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496332,"/size":12,"@id":"memcpy"}

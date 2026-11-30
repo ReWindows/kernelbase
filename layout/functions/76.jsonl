@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":314052,"/size":420,"@id":"BaseRegOpenClassKeyRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621804,"/size":444,"@id":"CopyReparsePoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440656,"/size":48,"@id":"CreateFiber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684936,"/size":216,"@id":"FreeCalendarEraMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684952,"/size":216,"@id":"FreeCalendarEraMem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265136,"/size":32,"@id":"GetTickCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221424,"/size":640,"@id":"RegEnumKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221360,"/size":640,"@id":"RegEnumKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58240,"/size":192,"@id":"SHRegOpenUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456592,"/size":16,"@id":"UrlIsNoHistoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398272,"/size":112,"@id":"VirtualFreeEx"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":263788,"/size":400,"@id":"?EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701244,"/size":148,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701260,"/size":148,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448576,"/size":48,"@id":"ConvertDefaultLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472512,"/size":96,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722560,"/size":336,"@id":"EnumPageFilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":783568,"/size":208,"@id":"GetClientTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722576,"/size":336,"@id":"EnumPageFilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783584,"/size":208,"@id":"GetClientTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385472,"/size":144,"@id":"GetDateFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67152,"/size":44,"@id":"GetUserDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68592,"/size":312,"@id":"LoadStringBaseExW"}

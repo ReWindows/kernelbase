@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203304,"/size":88,"@id":"??$AutoPtrDeallocate@VAppXMiniRepository@@@Common@@YAXPEAVAppXMiniRepository@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703716,"/size":136,"@id":"?PathCchFindExtensionA@@YAJPEBD_KPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703732,"/size":136,"@id":"?PathCchFindExtensionA@@YAJPEBD_KPEAPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248288,"/size":212,"@id":"?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677752,"/size":72,"@id":"AltGetSystemDefaultUILanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677756,"/size":84,"@id":"AltGetSystemDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68904,"/size":56,"@id":"BasepMapModuleHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416016,"/size":48,"@id":"CreateThreadpoolWait"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111884,"/size":44,"@id":"GetSystemLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346928,"/size":128,"@id":"IsCharSpaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56404,"/size":48,"@id":"IsTransientLcid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671668,"/size":324,"@id":"LoadCodePageAsDLL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671796,"/size":324,"@id":"LoadCodePageAsDLL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202184,"/size":80,"@id":"MapSAToRpcSA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410656,"/size":176,"@id":"QueueUserAPC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446736,"/size":56,"@id":"RegisterGPNotificationInternal"}

@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":51864,"/size":300,"@id":"SetupMainNlsFiles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97056,"/size":160,"@id":"StrCmpNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97452,"/size":68,"@id":"VersionValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776176,"/size":16,"@id":"WaitForDebugEventEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776192,"/size":16,"@id":"WaitForDebugEventEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486736,"/size":32,"@id":"__imp_load_GetTimeFormatAWorker"}

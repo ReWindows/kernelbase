@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208096,"/size":52,"@id":"GetPackagesByPackageFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25248,"/size":12,"@id":"GetSystemMetadataPathForPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486452,"/size":92,"@id":"IsGetDateFormatAWorkerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223600,"/size":912,"@id":"MapPredefinedHandleInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223536,"/size":912,"@id":"MapPredefinedHandleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18048,"/size":104,"@id":"QuirkIsEnabledForPackage4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698080,"/size":80,"@id":"SetConsoleCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698096,"/size":80,"@id":"SetConsoleCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359392,"/size":48,"@id":"VirtualProtect"}

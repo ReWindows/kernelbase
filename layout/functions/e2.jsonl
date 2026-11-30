@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":419392,"/size":288,"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451840,"/size":96,"@id":"BaseFiberStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219648,"/size":144,"@id":"CLOSE_LOCAL_HANDLE_INTERNAL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219584,"/size":144,"@id":"CLOSE_LOCAL_HANDLE_INTERNAL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328692,"/size":76,"@id":"ChrCmpA_inline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105888,"/size":880,"@id":"CompareStringEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13788,"/size":548,"@id":"DoFormatDuration"}

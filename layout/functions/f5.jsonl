@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":413136,"/size":96,"@id":"CheckTokenMembershipEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387488,"/size":44,"@id":"EnumResourceNamesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358656,"/size":112,"@id":"FlsSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737632,"/size":32,"@id":"GetPackageApplicationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814448,"/size":32,"@id":"GetServerForPMP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737648,"/size":32,"@id":"GetPackageApplicationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814464,"/size":32,"@id":"GetServerForPMP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427392,"/size":112,"@id":"SetSecurityAccessMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406992,"/size":80,"@id":"UnregisterWaitEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490032,"/size":32,"@id":"__imp_load_GetGPOListInternalWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492560,"/size":48,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpLogPrintHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492464,"/size":48,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpLogPrintHelper"}

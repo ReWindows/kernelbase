@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":199264,"/size":100,"@id":"?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281764,"/size":1104,"@id":"BasepCopySecurityInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429184,"/size":96,"@id":"BasepTpIoFinalizationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":788304,"/size":64,"@id":"GetThreadErrorMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787248,"/size":288,"@id":"NamedPipeEventEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718144,"/size":128,"@id":"PssDuplicateSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788320,"/size":64,"@id":"GetThreadErrorMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787264,"/size":288,"@id":"NamedPipeEventEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718160,"/size":128,"@id":"PssDuplicateSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22816,"/size":32,"@id":"ReadConsoleInputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630608,"/size":144,"@id":"StrRChrIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630944,"/size":160,"@id":"StrSpnA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":696912,"/size":28,"@id":"WriteConsoleInputA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":696928,"/size":28,"@id":"WriteConsoleInputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489968,"/size":32,"@id":"__imp_load_UnregisterGPNotificationInternalWorker"}

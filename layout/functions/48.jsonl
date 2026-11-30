@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":744004,"/size":16,"@id":"??1?$AutoPtrRtlHeap@U_WIN32_FIND_DATAW@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744020,"/size":16,"@id":"??1?$AutoPtrRtlHeap@U_WIN32_FIND_DATAW@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231844,"/size":52,"@id":"?IsCharacterValid@ReservedForLocalUse@@YA_NG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76708,"/size":180,"@id":"?baseAccept@URL_STRING@@IEAAXG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29956,"/size":496,"@id":"ConsoleAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649040,"/size":464,"@id":"NlsSetSingleOverride"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649168,"/size":464,"@id":"NlsSetSingleOverride"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97824,"/size":208,"@id":"NlsStrLenW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400192,"/size":160,"@id":"PcwAddQueryItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483364,"/size":12,"@id":"RtlLookupFunctionEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633728,"/size":144,"@id":"SHRegDeleteUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651120,"/size":460,"@id":"SetCalendarInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651248,"/size":460,"@id":"SetCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612000,"/size":64,"@id":"WerUnregisterRuntimeExceptionModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699984,"/size":32,"@id":"_c_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700000,"/size":32,"@id":"_c_exit"}

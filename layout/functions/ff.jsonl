@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":104096,"/size":1520,"@id":"CompareStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318632,"/size":504,"@id":"EnumStateCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58160,"/size":80,"@id":"GetErrorMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724816,"/size":224,"@id":"GetMappedFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724832,"/size":224,"@id":"GetMappedFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61376,"/size":316,"@id":"PathAllocCombine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391300,"/size":32,"@id":"ULongLongMult"}

@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":431968,"/size":128,"@id":"CreateMemoryResourceNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454832,"/size":144,"@id":"GetCurrentPackagePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19136,"/size":316,"@id":"GetPackageApplicationIds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772976,"/size":96,"@id":"GetThreadIOPendingFlag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772992,"/size":96,"@id":"GetThreadIOPendingFlag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422848,"/size":32,"@id":"IsThreadAFiber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413344,"/size":336,"@id":"OpenFileById"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434960,"/size":64,"@id":"SetConsoleCursorPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698512,"/size":80,"@id":"SetConsoleScreenBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698528,"/size":80,"@id":"SetConsoleScreenBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494640,"/size":32,"@id":"__imp_load_BasepAppContainerEnvironmentExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489648,"/size":32,"@id":"__imp_load_WaitForMachinePolicyForegroundProcessingInternalWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700712,"/size":424,"@id":"vhwprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700728,"/size":424,"@id":"vhwprintf_s"}
