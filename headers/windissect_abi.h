@@ -31,8 +31,8 @@ inline constexpr std::size_t base_count = (sizeof(bases) / sizeof(bases[0])) - 1
 inline constexpr VTableLayout vtables[] = {
     {"const StateManagerTelemetry::`vftable'", 0x109020U, 8U, "msvc-??_7-plus-pe-rdata", "likely"},
     {"const wistd::_Func_base<bool, void *, uint64_t, void *, uint64_t, unsigned int, struct wistd::_Nil, struct wistd::_Nil>::`vftable'", 0x1598F0U, 7U, "msvc-??_7-plus-pe-rdata", "likely"},
-    {"const Common::StringBufferBuilder::`vftable'", 0x1A2FC0U, 1U, "msvc-??_7-plus-pe-rdata", "likely"},
-    {"const wil::TraceLoggingProvider::`vftable'", 0x1A2FE0U, 8U, "msvc-??_7-plus-pe-rdata", "likely"},
+    {"const Common::StringBufferBuilder::`vftable'", 0x1A2FD0U, 1U, "msvc-??_7-plus-pe-rdata", "likely"},
+    {"const wil::TraceLoggingProvider::`vftable'", 0x1A2FF0U, 8U, "msvc-??_7-plus-pe-rdata", "likely"},
     {nullptr, 0, 0, nullptr, nullptr},
 };
 inline constexpr std::size_t vtable_count = (sizeof(vtables) / sizeof(vtables[0])) - 1;
@@ -52,15 +52,15 @@ inline constexpr VTableSlotLayout vtable_slots[] = {
     {0x1598F0U, 4U, 0x8CA80U, nullptr, nullptr, true, 0},
     {0x1598F0U, 5U, 0x89120U, nullptr, nullptr, true, 0},
     {0x1598F0U, 6U, 0x91010U, nullptr, nullptr, true, 0},
-    {0x1A2FC0U, 0U, 0x1ECE0U, "?SetLength@StringBufferBuilder@Common@@UEAAJK@Z", "public: virtual long __cdecl Common::StringBufferBuilder::SetLength(unsigned long)", false, 0},
-    {0x1A2FE0U, 0U, 0xDAB40U, "?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z", "private: virtual bool __cdecl wil::TraceLoggingProvider::NotifyFailure(struct wil::FailureInfo const &)", false, 0},
-    {0x1A2FE0U, 1U, 0x80B80U, "?Initialize@TraceLoggingProvider@wil@@MEAAXXZ", "protected: virtual void __cdecl wil::TraceLoggingProvider::Initialize(void)", false, 0},
-    {0x1A2FE0U, 2U, 0xDAB80U, "?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z", "protected: virtual void __cdecl wil::TraceLoggingProvider::OnErrorReported(bool, struct wil::FailureInfo const &)", false, 0},
-    {0x1A2FE0U, 3U, 0xDA880U, nullptr, nullptr, true, 0},
-    {0x1A2FE0U, 4U, 0xE9960U, nullptr, nullptr, true, 0},
-    {0x1A2FE0U, 5U, 0xE99C0U, nullptr, nullptr, true, 0},
-    {0x1A2FE0U, 6U, 0xE99B0U, nullptr, nullptr, true, 0},
-    {0x1A2FE0U, 7U, 0xE9980U, nullptr, nullptr, true, 0},
+    {0x1A2FD0U, 0U, 0x1ECE0U, "?SetLength@StringBufferBuilder@Common@@UEAAJK@Z", "public: virtual long __cdecl Common::StringBufferBuilder::SetLength(unsigned long)", false, 0},
+    {0x1A2FF0U, 0U, 0xDAB40U, "?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z", "private: virtual bool __cdecl wil::TraceLoggingProvider::NotifyFailure(struct wil::FailureInfo const &)", false, 0},
+    {0x1A2FF0U, 1U, 0x80B80U, "?Initialize@TraceLoggingProvider@wil@@MEAAXXZ", "protected: virtual void __cdecl wil::TraceLoggingProvider::Initialize(void)", false, 0},
+    {0x1A2FF0U, 2U, 0xDAB80U, "?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z", "protected: virtual void __cdecl wil::TraceLoggingProvider::OnErrorReported(bool, struct wil::FailureInfo const &)", false, 0},
+    {0x1A2FF0U, 3U, 0xDA880U, nullptr, nullptr, true, 0},
+    {0x1A2FF0U, 4U, 0xE9960U, nullptr, nullptr, true, 0},
+    {0x1A2FF0U, 5U, 0xE99C0U, nullptr, nullptr, true, 0},
+    {0x1A2FF0U, 6U, 0xE99B0U, nullptr, nullptr, true, 0},
+    {0x1A2FF0U, 7U, 0xE9980U, nullptr, nullptr, true, 0},
     {0, 0, 0, nullptr, nullptr, true, 0},
 };
 inline constexpr std::size_t vtable_slot_count = (sizeof(vtable_slots) / sizeof(vtable_slots[0])) - 1;
