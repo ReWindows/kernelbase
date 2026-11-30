@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":748432,"/size":176,"@id":"?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748384,"/size":176,"@id":"?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259120,"/size":144,"@id":"?LookupStringValue@AppContainerRegistration@@CAJQEAXPEBGKPEAVStringBuffer@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283800,"/size":244,"@id":"?ValidateContainerPathAndGetDepth@SettingValidator@@SA?BJKPEBGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646820,"/size":92,"@id":"?_StrCmpNMixed@@YAHPEBDPEBGK@Z"}
@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":246816,"/size":128,"@id":"BasepGetModuleHandleExParameterValidation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772688,"/size":64,"@id":"ConvertToAutoInheritPrivateObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394524,"/size":116,"@id":"CopyOffloadFreeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816432,"/size":32,"@id":"FmsGetBestMatchInFamily"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820112,"/size":320,"@id":"FmsGetBestMatchInFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53448,"/size":108,"@id":"GetWindowsLocaleData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457472,"/size":32,"@id":"HeapUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652864,"/size":336,"@id":"InternetTimeFromSystemTimeA"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":642768,"/size":64,"@id":"QuirkGetData2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132944,"/size":48,"@id":"RegOpenKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482144,"/size":80,"@id":"SetProcessAffinityUpdateMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819824,"/size":96,"@id":"SettingSync_GetLocalBackupPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819600,"/size":64,"@id":"SettingSync_GetLocalBackupPath"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":741428,"/size":132,"@id":"?DeleteSetting@StateAtom@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741380,"/size":132,"@id":"?DeleteSetting@StateAtom@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261124,"/size":464,"@id":"?FamilyMonikerStringToSid@PackageSid@@SAJPEBUCOMMON_STRING@Common@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284192,"/size":152,"@id":"?FormatPackageRelativeApplicationId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751424,"/size":160,"@id":"?PackagePublisherIdFromPublisher@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751376,"/size":160,"@id":"?PackagePublisherIdFromPublisher@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":714020,"/size":184,"@id":"?PathCchRemoveFileSpecA@@YAJPEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271788,"/size":120,"@id":"?ValidateSettingNameInAtom@SettingValidator@@SA?BJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445680,"/size":48,"@id":"CancelWaitableTimer"}
@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":455456,"/size":32,"@id":"GetCurrentProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234896,"/size":96,"@id":"GetDriveTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678100,"/size":52,"@id":"GetHiragana"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819280,"/size":16,"@id":"PSPropertyBag_ReadBOOL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818496,"/size":240,"@id":"PSPropertyBag_ReadType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819792,"/size":16,"@id":"PSPropertyBag_ReadBOOL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818288,"/size":208,"@id":"PSPropertyBag_ReadType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427664,"/size":100,"@id":"QueryMemoryResourceNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275124,"/size":60,"@id":"RemoveUnitFromList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419968,"/size":152,"@id":"SetFileInformationByHandle"}

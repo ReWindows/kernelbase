@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":178464,"/size":1600,"@id":"BasepLoadLibraryAsDataFileInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23424,"/size":80,"@id":"GetCurrentPackageContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42128,"/size":92,"@id":"GetSortHashValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501872,"/size":32,"@id":"IStream_ReadStrLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501968,"/size":688,"@id":"IStream_ReadStrLong"}
 {"/cfg_edges":[],"/instructions":[],"/rva":687112,"/size":136,"@id":"IsValidCurrencyFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82384,"/size":448,"@id":"PathCchCombineEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":793728,"/size":76,"@id":"QueryUnbiasedInterruptTimePrecise"}

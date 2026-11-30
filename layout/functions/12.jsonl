@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":747116,"/size":192,"@id":"?EtwDynamicPropertiesError@ReservedForLocalUse@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747068,"/size":192,"@id":"?EtwDynamicPropertiesError@ReservedForLocalUse@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15708,"/size":208,"@id":"?_SetStr@ShStrA@@AEAAJPEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358288,"/size":48,"@id":"AddRefActCtx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232572,"/size":900,"@id":"CleanLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":786432,"/size":432,"@id":"ClearCommError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":787984,"/size":224,"@id":"GetCommModemStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459360,"/size":112,"@id":"GetDiskFreeSpaceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818912,"/size":64,"@id":"PSPropertyBag_ReadPOINTS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818640,"/size":64,"@id":"PSPropertyBag_ReadPOINTS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212912,"/size":112,"@id":"PsmGetKeyFromProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":728144,"/size":80,"@id":"PssFreeSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275600,"/size":244,"@id":"ReadStateContainerValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753800,"/size":80,"@id":"RemoveDirectoryTree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753752,"/size":80,"@id":"RemoveDirectoryTree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641056,"/size":176,"@id":"StrStrNIW"}

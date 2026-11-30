@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":316880,"/size":160,"@id":"GetTimeZoneInformationForYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424800,"/size":336,"@id":"SetPriorityClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768896,"/size":16,"@id":"StmDeinitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746704,"/size":16,"@id":"VerifyPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746656,"/size":16,"@id":"VerifyPackageFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692024,"/size":300,"@id":"WriteRegistryFailureEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40784,"/size":368,"@id":"_OpenMuiStringCache"}

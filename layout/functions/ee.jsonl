@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":224884,"/size":172,"@id":"?GetDependencyGraph@ReservedForLocalUse@@YAJPEAU_APPX_PROCESS_CONTEXT@@PEAPEBU_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331984,"/size":208,"@id":"?GetSchemeTypeAndFlagsSpecialW@@YA?AW4URL_SCHEME@@PEAGKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353104,"/size":144,"@id":"?InternetGetPart@@YAJKPEAU_UrlParts@@PEAVShStrW@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745492,"/size":232,"@id":"?LogDMRGetApplicationIdentityFailed@DependencyMiniRepository@ARI@@YAXPEBGJ_KPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739644,"/size":156,"@id":"?Push@Containers@WalkStructuredState@@QEAAJPEAXPEAUtag_STATE_ENUM_ITEM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745444,"/size":232,"@id":"?LogDMRGetApplicationIdentityFailed@DependencyMiniRepository@ARI@@YAXPEBGJ_KPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739600,"/size":156,"@id":"?Push@Containers@WalkStructuredState@@QEAAJPEAXPEAUtag_STATE_ENUM_ITEM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260528,"/size":192,"@id":"?ReserveBuffer@StateAtom@@IEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257500,"/size":208,"@id":"?VerifyAoWPackage@@YAJPEAUCOMMON_STRING@Common@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619328,"/size":64,"@id":"AreThereVisibleShutdownScriptsInternal"}
