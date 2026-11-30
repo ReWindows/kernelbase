@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":841968,"/size":32,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841904,"/size":32,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83220,"/size":56,"@id":"?IsSafe@@YAHGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36464,"/size":287,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425232,"/size":96,"@id":"AppPolicyGetMediaFoundationCodecLoading"}
@@ -9,13 +9,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":353232,"/size":512,"@id":"GetStringScripts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":770624,"/size":12,"@id":"GetSystemMetadataPathForPackageFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373600,"/size":192,"@id":"GetSystemWow64Directory2W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844688,"/size":10,"@id":"NetpSetLsaHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844704,"/size":10,"@id":"NetpSetLsaHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743520,"/size":192,"@id":"PathIsValidCharA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":744656,"/size":80,"@id":"PathStripPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450080,"/size":80,"@id":"PathStripPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482568,"/size":216,"@id":"PerfpAddQueryItemToStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843904,"/size":31,"@id":"URLSubstitution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514272,"/size":8,"@id":"UiaReturnRawElementProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843920,"/size":31,"@id":"URLSubstitution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514288,"/size":8,"@id":"UiaReturnRawElementProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":731824,"/size":64,"@id":"WriteConsoleOutputAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506176,"/size":24,"@id":"__imp_load_ProtectFileToIdentity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508656,"/size":32,"@id":"__imp_load_TermsrvGetWindowsDirectoryW"}
