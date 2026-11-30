@@ -3598,7 +3598,6 @@ extern "C" {
 // Export: DisableTextScalingForCurrentProcess (ABI unverified)
 // Export: DisconnectWindowsDialog (ABI unverified)
 // Export: DmCheckAik (ABI unverified)
-// Export: DmCheckAikOld (ABI unverified)
 // Export: DnsApiFree (ABI unverified)
 // Export: DnsApiHeapReset (ABI unverified)
 // Export: DnsCleanupTcpConnections (ABI unverified)

@@ -10,7 +10,6 @@
 {"@id":"?Insert@StringBuilder@Common@@QEAAJKK@Z","symbol_ids":["?Insert@StringBuilder@Common@@QEAAJKK@Z"]}
 {"@id":"?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z","symbol_ids":["?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"]}
 {"@id":"?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
-{"@id":"?insert@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_KQEBG0@Z","symbol_ids":["?insert@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_KQEBG0@Z"]}
 {"@id":"AppXGetDevelopmentMode","symbol_ids":["AppXGetDevelopmentMode"]}
 {"@id":"DestroyCodePageHashTable","symbol_ids":["DestroyCodePageHashTable"]}
 {"@id":"GetConsoleScreenBufferInfo","symbol_ids":["GetConsoleScreenBufferInfo"]}
