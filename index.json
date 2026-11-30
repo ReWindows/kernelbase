@@ -2777,6 +2777,12 @@
       "first_windows": "10.0.22000.2652",
       "key": "1142032732-DDECC1C6888E44D82B2A2BA3CF84BDA9-1",
       "sha256": "1b8d8aab3fcc293d23eed9c77ed413d9730f6a525dce2112b7e8dca696794897"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.22000.2777",
+      "key": "2628782550-F3284AA92A26762BA0692741DCC16F75-1",
+      "sha256": "e46ecfefba479bdd7d649f2aeeaa6a62cf5659349af56f1b9e85cc4f2d2b834a"
     }
   ],
   "format": 2,
