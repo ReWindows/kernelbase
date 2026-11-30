@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280248,"/size":48,"@id":"?NtFreeUserSidString@Security@Common@@YAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294380,"/size":120,"@id":"?NtGetUserSidString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748180,"/size":92,"@id":"?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748116,"/size":92,"@id":"?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345152,"/size":128,"@id":"AllocateAndInitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213616,"/size":696,"@id":"GetFinalPathNameByHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25616,"/size":96,"@id":"LoadStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746224,"/size":16,"@id":"PackageFullNameFromProductId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795472,"/size":48,"@id":"QueryInterruptTimePrecise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746160,"/size":16,"@id":"PackageFullNameFromProductId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795440,"/size":48,"@id":"QueryInterruptTimePrecise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494368,"/size":32,"@id":"__imp_load_BaseIsDosApplication"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486432,"/size":32,"@id":"__imp_load_GetTimeFormatWWorker"}

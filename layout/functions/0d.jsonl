@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":187720,"/size":220,"@id":"BasepSelectReadyChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818288,"/size":32,"@id":"FaxFreeSenderInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818320,"/size":1152,"@id":"FaxFreeSenderInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388440,"/size":68,"@id":"GetRcConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497616,"/size":16,"@id":"MFLoadSignedLibrary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41152,"/size":124,"@id":"RtlStringCchPrintfW"}

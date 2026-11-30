@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":419028,"/size":60,"@id":"OpenRegistryInternationalKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270592,"/size":12,"@id":"ParseApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71792,"/size":184,"@id":"ResolveLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708844,"/size":148,"@id":"WriteConsoleInputInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708828,"/size":148,"@id":"WriteConsoleInputInternal"}

@@ -58,16 +58,16 @@
 {"/rva":846272,"/size":0,"/vaddr":6443297216,"@id":"??_C@_1BC@HIBBLOLI@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?$AA@"}
 {"/rva":850168,"/size":0,"/vaddr":6443301112,"@id":"??_C@_1BO@FFPNCKK@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?$AA@"}
 {"/rva":1641232,"/size":0,"/vaddr":6444092176,"@id":"??_C@_1GG@FMMOKAKO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
-{"/rva":817200,"/size":0,"/vaddr":6443268144,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
+{"/rva":817312,"/size":0,"/vaddr":6443268256,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
 {"/rva":222964,"/size":1180,"/vaddr":6442673908,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z"}
 {"/rva":458512,"/size":0,"/vaddr":6442909456,"@id":"?NdrProxyForwardingFunction9@@YAXXZ"}
 {"/rva":294628,"/size":156,"/vaddr":6442745572,"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"}
 {"/rva":283304,"/size":460,"/vaddr":6442734248,"@id":"?PackageNameAndPublisherIdFromFamilyName@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"}
-{"/rva":757464,"/size":116,"/vaddr":6443208408,"@id":"?Push@FindDataStack@@QEAAJPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
+{"/rva":757432,"/size":116,"/vaddr":6443208376,"@id":"?Push@FindDataStack@@QEAAJPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/rva":83744,"/size":608,"/vaddr":6442534688,"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/rva":1627456,"/size":0,"/vaddr":6444078400,"@id":"AppModelPackageStatusUpdateFailed"}
 {"/rva":1732772,"/size":0,"/vaddr":6444183716,"@id":"CloseThreadpool"}
-{"/rva":817264,"/size":32,"/vaddr":6443268208,"@id":"CreateTouchTooltip"}
+{"/rva":817376,"/size":32,"/vaddr":6443268320,"@id":"CreateTouchTooltip"}
 {"/rva":458512,"/size":0,"/vaddr":6442909456,"@id":"FreeEapAuthPacket"}
 {"/rva":499680,"/size":0,"/vaddr":6442950624,"@id":"MFCreateSocketListener"}
 {"/rva":499680,"/size":0,"/vaddr":6442950624,"@id":"MoDeleteMediaType"}
@@ -81,7 +81,7 @@
 {"/rva":89936,"/size":208,"/vaddr":6442540880,"@id":"UrlIsW"}
 {"/rva":458512,"/size":0,"/vaddr":6442909456,"@id":"VARIANT_UserFree64"}
 {"/rva":1859768,"/size":0,"/vaddr":6444310712,"@id":"__imp_PerfRegCloseKey"}
-{"/rva":491872,"/size":0,"/vaddr":6442942816,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsDeleteString"}
+{"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsDeleteString"}
 {"/rva":492544,"/size":0,"/vaddr":6442943488,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHDeleteValueA"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"api_ms_win_rtcore_ntuser_window_l1_1_0_GetWindowLongPtrW"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHCreateWorkerWindowW"}
@@ -99,7 +99,7 @@
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"ext_ms_win_advapi32_registry_l1_1_0_BaseRegUnLoadKey"}
 {"/rva":492768,"/size":0,"/vaddr":6442943712,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_GetUserTempPath"}
 {"/rva":491760,"/size":0,"/vaddr":6442942704,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_UnregisterStateChangeNotification"}
-{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioVerify"}
+{"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioVerify"}
 {"/rva":492832,"/size":0,"/vaddr":6442943776,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterRegOpenKey"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterResourceOpenEnum"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"ext_ms_win_core_resourcemanager_l1_1_0_RmUnregisterActivityHostCallbacks"}
@@ -116,5 +116,5 @@
 {"/rva":492768,"/size":0,"/vaddr":6442943712,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CRecentDocsContextMenu_CreateInstance"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetFileNameFromBrowse"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_IsPrerelease"}
-{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_win_usp10_l1_1_0_ScriptItemize"}
-{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetConsoleCert"}
+{"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_usp10_l1_1_0_ScriptItemize"}
+{"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetConsoleCert"}

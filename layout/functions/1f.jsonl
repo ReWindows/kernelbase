@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":258484,"/size":132,"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750932,"/size":200,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750868,"/size":200,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293156,"/size":136,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270800,"/size":268,"@id":"?GetUserProfileFolderPath@@YAJW4PROFILE_FOLDER_ID@@PEBGPEAG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299040,"/size":68,"@id":"?VerifyPackageFamilyName@Internal@ARI@@YAJPEBG@Z"}
@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":248384,"/size":208,"@id":"GetPackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442576,"/size":80,"@id":"ObjectCloseAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426464,"/size":80,"@id":"PathCanonicalizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719856,"/size":304,"@id":"PathCommonPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719840,"/size":304,"@id":"PathCommonPrefixA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278080,"/size":304,"@id":"RegCloseKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471268,"/size":512,"@id":"WriteConsoleOutputInternal"}

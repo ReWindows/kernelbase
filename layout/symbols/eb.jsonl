@@ -51,9 +51,9 @@
 {"/rva":416816,"/size":80,"/vaddr":6442867760,"@id":"BasepIsCurDirAllowedForPlainExeNames"}
 {"/rva":298316,"/size":260,"/vaddr":6442749260,"@id":"BuildRootKeyName"}
 {"/rva":458512,"/size":0,"/vaddr":6442909456,"@id":"EfsClientCloseFileRaw"}
-{"/rva":817168,"/size":0,"/vaddr":6443268112,"@id":"ElementFromGadget"}
+{"/rva":817280,"/size":0,"/vaddr":6443268224,"@id":"ElementFromGadget"}
 {"/rva":269832,"/size":100,"/vaddr":6442720776,"@id":"EnumStateClear"}
-{"/rva":802640,"/size":140,"/vaddr":6443253584,"@id":"FindSymbolicLinkEntry"}
+{"/rva":802608,"/size":140,"/vaddr":6443253552,"@id":"FindSymbolicLinkEntry"}
 {"/rva":498864,"/size":0,"/vaddr":6442949808,"@id":"FveQueryDeviceEncryptionSupport"}
 {"/rva":498864,"/size":0,"/vaddr":6442949808,"@id":"IUnknown_QueryServicePropertyBag"}
 {"/rva":487204,"/size":0,"/vaddr":6442938148,"@id":"IsDeactivateActCtxWorkerPresent"}
@@ -64,8 +64,8 @@
 {"/rva":367564,"/size":268,"/vaddr":6442818508,"@id":"OpenCombinedClassesRoot"}
 {"/rva":498864,"/size":0,"/vaddr":6442949808,"@id":"RegisterPausedHostCallback"}
 {"/rva":1758134,"/size":0,"/vaddr":6444209078,"@id":"ReleaseMutexWhenCallbackReturns"}
-{"/rva":821552,"/size":48,"/vaddr":6443272496,"@id":"SHCreateStartModelOnSTA"}
-{"/rva":817168,"/size":0,"/vaddr":6443268112,"@id":"SHGetRestriction"}
+{"/rva":821520,"/size":48,"/vaddr":6443272464,"@id":"SHCreateStartModelOnSTA"}
+{"/rva":817280,"/size":0,"/vaddr":6443268224,"@id":"SHGetRestriction"}
 {"/rva":1061564,"/size":0,"/vaddr":6443512508,"@id":"UIA_IsItalicAttributeId"}
 {"/rva":50112,"/size":208,"/vaddr":6442501056,"@id":"WriteConsoleInternal"}
 {"/rva":831808,"/size":0,"/vaddr":6443282752,"@id":"__imp_LdrAppxHandleIntegrityFailure"}
@@ -89,10 +89,10 @@
 {"/rva":1016472,"/size":0,"/vaddr":6443467416,"@id":"c_Pmap_ext_ms_win_ntuser_rotationmanager_l1_1_1"}
 {"/rva":1125472,"/size":0,"/vaddr":6443576416,"@id":"c_Pmap_linkinfo"}
 {"/rva":1125088,"/size":0,"/vaddr":6443576032,"@id":"c_Pmap_mfnetcore"}
-{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_onecore_shellremindersapi_l1_1_0_Shell_ReleaseReminderData"}
-{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmExtendFrameIntoClientArea"}
+{"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_onecore_shellremindersapi_l1_1_0_Shell_ReleaseReminderData"}
+{"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmExtendFrameIntoClientArea"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"ext_ms_win_imm_l1_1_0_ImmIsIME"}
-{"/rva":491872,"/size":0,"/vaddr":6442942816,"@id":"ext_ms_win_kernel32_quirks_l1_1_0_QuirkGetData2Worker"}
+{"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_kernel32_quirks_l1_1_0_QuirkGetData2Worker"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_2_CheckDlgButton"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"ext_ms_win_ntuser_draw_l1_1_2_LockWindowUpdate"}
 {"/rva":492464,"/size":0,"/vaddr":6442943408,"@id":"ext_ms_win_ntuser_misc_l1_3_0_GetRawInputDeviceList"}
@@ -102,5 +102,5 @@
 {"/rva":492528,"/size":16,"/vaddr":6442943472,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_FreeMemoryExt"}
 {"/rva":492544,"/size":0,"/vaddr":6442943488,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_InvokeServerAuthentication"}
 {"/rva":492768,"/size":0,"/vaddr":6442943712,"@id":"ext_ms_win_winbici_l1_1_0_EndExperience"}
-{"/rva":492288,"/size":32,"/vaddr":6442943232,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaAllowTestMethods"}
-{"/rva":713040,"/size":64,"/vaddr":6443163984,"@id":"wprintf"}
+{"/rva":492272,"/size":32,"/vaddr":6442943216,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaAllowTestMethods"}
+{"/rva":713024,"/size":64,"/vaddr":6443163968,"@id":"wprintf"}

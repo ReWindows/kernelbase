@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":764548,"/size":312,"@id":"?CreateMappingsRegistryKey@AppContainerRegistration@@CAJAEAVRegistryKey@Common@@PEBGPEAXPEAV23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":764516,"/size":312,"@id":"?CreateMappingsRegistryKey@AppContainerRegistration@@CAJAEAVRegistryKey@Common@@PEBGPEAXPEAV23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270232,"/size":264,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449440,"/size":16,"@id":"GetOEMCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659520,"/size":92,"@id":"GetPtrCalDataByEra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660904,"/size":40,"@id":"NlsGetEtwStringByteSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659504,"/size":92,"@id":"GetPtrCalDataByEra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660888,"/size":40,"@id":"NlsGetEtwStringByteSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649472,"/size":192,"@id":"PathCreateFromUrlAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708480,"/size":64,"@id":"ReadConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708464,"/size":64,"@id":"ReadConsoleOutputAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22624,"/size":68,"@id":"RegisterStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26424,"/size":160,"@id":"SortGetToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641920,"/size":112,"@id":"StrChrNIW"}

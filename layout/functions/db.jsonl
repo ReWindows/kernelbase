@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":499680,"/size":80,"@id":"?MFEnumLocalMFTRegistrations@@YAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149824,"/size":996,"@id":"GetComputerNameExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721840,"/size":176,"@id":"PathSearchAndQualifyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721824,"/size":176,"@id":"PathSearchAndQualifyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360320,"/size":48,"@id":"PulseEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644864,"/size":64,"@id":"QuirkIsEnabled2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622544,"/size":64,"@id":"RefreshPolicyExInternal"}

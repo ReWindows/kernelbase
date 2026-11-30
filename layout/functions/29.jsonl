@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":481248,"/size":64,"@id":"AddAuditAccessAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361404,"/size":508,"@id":"BaseRegNotifyClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309744,"/size":32,"@id":"EnumUILanguagesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659376,"/size":48,"@id":"GetPtrCalData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659360,"/size":48,"@id":"GetPtrCalData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335152,"/size":184,"@id":"Internal_EnumTimeFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301728,"/size":144,"@id":"IsCharAlphaNumericW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71976,"/size":84,"@id":"LocaleNameIsSafe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718464,"/size":80,"@id":"PathIsUNCServerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718448,"/size":80,"@id":"PathIsUNCServerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209568,"/size":240,"@id":"PsmEqualApplication"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455520,"/size":48,"@id":"SetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454768,"/size":48,"@id":"SetThreadpoolThreadMinimum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797792,"/size":544,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797760,"/size":544,"@id":"TzSpecificLocalTimeToSystemTimeEx"}

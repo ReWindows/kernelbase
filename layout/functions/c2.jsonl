@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":757404,"/size":60,"@id":"?Pop@FindDataStack@@QEAAXPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816208,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757372,"/size":60,"@id":"?Pop@FindDataStack@@QEAAXPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816288,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352944,"/size":144,"@id":"AccessCheckByType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481072,"/size":80,"@id":"AddAccessAllowedObjectAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65648,"/size":192,"@id":"GetProcessImageFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801648,"/size":96,"@id":"IsProcessCritical"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748656,"/size":16,"@id":"PackageFullNameFromId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720336,"/size":112,"@id":"PathGetCharTypeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801616,"/size":96,"@id":"IsProcessCritical"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748592,"/size":16,"@id":"PackageFullNameFromId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720320,"/size":112,"@id":"PathGetCharTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498336,"/size":176,"@id":"QueryUserConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498800,"/size":16,"@id":"SHWaitForSendMessageThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452224,"/size":48,"@id":"WerSetFlags"}

@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":284864,"/size":160,"@id":"?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644560,"/size":16,"@id":"CeipIsOptedIn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459040,"/size":136,"@id":"EnumDynamicTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689728,"/size":1280,"@id":"GetFileMUIInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689712,"/size":1280,"@id":"GetFileMUIInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443952,"/size":128,"@id":"GetPriorityClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319272,"/size":752,"@id":"GetSpecificDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625296,"/size":160,"@id":"IsCharAlphaA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821696,"/size":32,"@id":"SHGetWindowSubclassData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821664,"/size":32,"@id":"SHGetWindowSubclassData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427476,"/size":92,"@id":"StringIsGUIDWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685876,"/size":136,"@id":"ValidateStringArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685860,"/size":136,"@id":"ValidateStringArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484464,"/size":32,"@id":"__imp_load_BaseRegGetVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492736,"/size":32,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetPlaceholderStatesFromFileAttributesAndReparsePointTag"}

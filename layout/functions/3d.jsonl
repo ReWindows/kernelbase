@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":320880,"/size":144,"@id":"PathCchRemoveExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478672,"/size":128,"@id":"PcwSendNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330432,"/size":64,"@id":"PostQueuedCompletionStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670880,"/size":68,"@id":"QsortStringcompareFunc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667484,"/size":424,"@id":"SetUserInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670864,"/size":68,"@id":"QsortStringcompareFunc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667468,"/size":424,"@id":"SetUserInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326488,"/size":264,"@id":"_ExpandRegString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485440,"/size":32,"@id":"__imp_load_BaseCheckAppcompatCacheWorker"}

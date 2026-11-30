@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":760952,"/size":1044,"@id":"?CreateSecurityDescriptorForRootKey@AppXMiniRepository@@SAJPEAXPEAKPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760920,"/size":1044,"@id":"?CreateSecurityDescriptorForRootKey@AppXMiniRepository@@SAJPEAXPEAKPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76908,"/size":64,"@id":"?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290316,"/size":60,"@id":"?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364432,"/size":256,"@id":"?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z"}
@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8880,"/size":112,"@id":"AppContainerRegisterSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339908,"/size":140,"@id":"BaseRegCloseKeyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51084,"/size":528,"@id":"ConsoleInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693052,"/size":308,"@id":"CreateAndMapFileSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693036,"/size":308,"@id":"CreateAndMapFileSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24544,"/size":36,"@id":"CreateAppContainerToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35904,"/size":256,"@id":"FindClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621616,"/size":96,"@id":"GenerateGPNotificationInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751280,"/size":32,"@id":"RemovePackageStatusForUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804016,"/size":384,"@id":"SetComputerNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751216,"/size":32,"@id":"RemovePackageStatusForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803984,"/size":384,"@id":"SetComputerNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240880,"/size":112,"@id":"StringCchLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40444,"/size":340,"@id":"_LoadGlobalCacheGeneration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492832,"/size":32,"@id":"api_ms_win_core_shutdown_l1_1_1_InitiateShutdownW"}
