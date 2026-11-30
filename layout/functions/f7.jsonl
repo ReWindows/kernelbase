@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":513728,"/size":16,"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513712,"/size":16,"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":775488,"/size":136,"@id":"?UpdateRegistryKeyAcls@AppXMiniRepository@@CAJPEAX00AEAVRegistryKey@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199804,"/size":218,"@id":"?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23444,"/size":508,"@id":"BasepConvertMitigationPolicyFlags"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":385392,"/size":2096,"@id":"RegEnumValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125320,"/size":124,"@id":"RtlStringCbPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519518,"/size":32,"@id":"SizeofResource$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845328,"/size":19,"@id":"VarNeg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516416,"/size":11,"@id":"WebQueryHttpResponseStatusCode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845408,"/size":19,"@id":"VarNeg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516400,"/size":11,"@id":"WebQueryHttpResponseStatusCode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500016,"/size":128,"@id":"__tailMerge_ext_ms_win_advapi32_registry_l1_1_0_dll"}

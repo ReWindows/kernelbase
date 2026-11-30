@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12468,"/size":52,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747332,"/size":12,"@id":"?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747460,"/size":12,"@id":"?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349608,"/size":156,"@id":"?SetSize@ShStrA@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460100,"/size":156,"@id":"BasepUpdateProcessParametersField"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393024,"/size":112,"@id":"CloseStateContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443712,"/size":712,"@id":"CreateNamedPipeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524149,"/size":66,"@id":"CreateThreadpoolIo$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192128,"/size":560,"@id":"DeviceIoControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515808,"/size":6,"@id":"DirUnBind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514976,"/size":6,"@id":"DirUnBind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262288,"/size":280,"@id":"DoFormatNumber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669144,"/size":240,"@id":"GetConstructedRegionName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436832,"/size":16,"@id":"LocalOpenCurrentUser"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":488752,"/size":128,"@id":"PcwSendNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393136,"/size":64,"@id":"PostQueuedCompletionStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681184,"/size":68,"@id":"QsortStringcompareFunc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514960,"/size":3,"@id":"SampDeriveMostBasicDsClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515008,"/size":3,"@id":"SampDeriveMostBasicDsClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":677884,"/size":40,"@id":"SetUserInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365272,"/size":264,"@id":"_ExpandRegString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501264,"/size":32,"@id":"__imp_load_BaseCheckAppcompatCacheWorker"}

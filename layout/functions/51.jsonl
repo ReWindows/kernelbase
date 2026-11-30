@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":361728,"/size":152,"@id":"GetSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162080,"/size":16,"@id":"PathCchAppend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393200,"/size":432,"@id":"RegOpenUserClassesRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720768,"/size":32,"@id":"_cexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720896,"/size":32,"@id":"_cexit"}

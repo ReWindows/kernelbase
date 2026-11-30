@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54816,"/size":96,"@id":"?Verify@_SECURITY_CONTEXT@DependencyMiniRepository@ARI@@QEBAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848896,"/size":20,"@id":"ADsOpenObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848944,"/size":20,"@id":"ADsOpenObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641100,"/size":484,"@id":"BasepOpenFileForWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669504,"/size":224,"@id":"GetEraNameCountedString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424032,"/size":352,"@id":"IsBadLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727136,"/size":96,"@id":"PathIsUNCServerShareA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727264,"/size":96,"@id":"PathIsUNCServerShareA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484848,"/size":176,"@id":"PerfpAddCounterToStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734096,"/size":32,"@id":"RegKrnResetAppKeyLoaded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740680,"/size":212,"@id":"Wow64EnumProcessModules"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734224,"/size":32,"@id":"RegKrnResetAppKeyLoaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740808,"/size":212,"@id":"Wow64EnumProcessModules"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451856,"/size":112,"@id":"lstrcpynW"}

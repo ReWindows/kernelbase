@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":62508,"/size":409,"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0PEAG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193216,"/size":336,"@id":"CreateMutexW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348016,"/size":48,"@id":"GetTickCount64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727584,"/size":128,"@id":"PathRemoveBlanksA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727712,"/size":128,"@id":"PathRemoveBlanksA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352764,"/size":228,"@id":"QueryValueInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354208,"/size":80,"@id":"StrCmpICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848192,"/size":20,"@id":"UrlEscapeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848336,"/size":20,"@id":"UrlEscapeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509760,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_errorhandling_l1_1_0_dll"}

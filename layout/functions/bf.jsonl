@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":839468,"/size":684,"@id":"BaseRegSetValueInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842448,"/size":21,"@id":"BigStrcat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842432,"/size":21,"@id":"BigStrcat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440032,"/size":240,"@id":"DisconnectNamedPipe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490048,"/size":416,"@id":"GetSystemTimes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519677,"/size":30,"@id":"MoveFileWithProgressTransactedW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716528,"/size":48,"@id":"ReadConsoleInputExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716656,"/size":48,"@id":"ReadConsoleInputExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190096,"/size":400,"@id":"ReadFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371952,"/size":128,"@id":"SetConsoleInputExeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":787136,"/size":64,"@id":"SetPrivateObjectSecurityEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851936,"/size":32,"@id":"WTSCreateListenerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500416,"/size":32,"@id":"__imp_load_RemoteRegEnumKeyWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516768,"/size":15,"@id":"ldap_search_stW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516736,"/size":15,"@id":"ldap_search_stW"}
