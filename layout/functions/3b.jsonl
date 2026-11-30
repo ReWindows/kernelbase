@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":776808,"/size":232,"@id":"?IsRootValidToWalk@DirectoryTreeWalker@Common@@CAJPEBGPEA_KPEA_N22@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772092,"/size":516,"@id":"?PackageFullNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440048,"/size":64,"@id":"CreateBoundaryDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843472,"/size":32,"@id":"EnableScheduledDiagnostics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440016,"/size":64,"@id":"CreateBoundaryDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843520,"/size":32,"@id":"EnableScheduledDiagnostics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116416,"/size":260,"@id":"FindNamedLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729088,"/size":108,"@id":"FreeConsole"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289728,"/size":276,"@id":"GetFileInformationByHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422320,"/size":32,"@id":"HeapValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422288,"/size":32,"@id":"HeapValidate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32448,"/size":76,"@id":"IsSideloadingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757312,"/size":112,"@id":"OverrideRoamingDataModificationTimesInRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768320,"/size":16,"@id":"PackageFamilyNameFromId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444736,"/size":48,"@id":"SetKernelObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444704,"/size":48,"@id":"SetKernelObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822000,"/size":208,"@id":"SetThreadSelectedCpuSets"}

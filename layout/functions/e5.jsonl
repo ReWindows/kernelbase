@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":378640,"/size":448,"@id":"GetFullPathNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183592,"/size":80,"@id":"GetNameHashValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822480,"/size":112,"@id":"LoadEnclaveData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423264,"/size":240,"@id":"PathAllocCanonicalize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423232,"/size":240,"@id":"PathAllocCanonicalize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":730528,"/size":48,"@id":"ReadConsoleInputExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63552,"/size":16,"@id":"SetLastError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":735024,"/size":16,"@id":"exit"}

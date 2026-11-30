@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":73540,"/size":490,"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446224,"/size":48,"@id":"DestroyPrivateObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513344,"/size":16,"@id":"DsLogEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446192,"/size":48,"@id":"DestroyPrivateObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513744,"/size":16,"@id":"DsLogEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":831056,"/size":144,"@id":"FindNextStreamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843376,"/size":21,"@id":"FwLicensingIsIoT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454112,"/size":96,"@id":"GetIsEdpEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471376,"/size":64,"@id":"IdnToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843424,"/size":21,"@id":"FwLicensingIsIoT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454080,"/size":96,"@id":"GetIsEdpEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471344,"/size":64,"@id":"IdnToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183736,"/size":212,"@id":"NlsConvertIntegerToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321168,"/size":656,"@id":"RegDeleteTreeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":788000,"/size":68,"@id":"SetIsSideloadingEnabled"}
