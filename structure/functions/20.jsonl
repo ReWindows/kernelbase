@@ -32,6 +32,7 @@
 {"@id":"InitVariantFromUInt16Array","symbol_ids":["InitVariantFromUInt16Array"]}
 {"@id":"IsBasepCopyEncryptionPresent","symbol_ids":["IsBasepCopyEncryptionPresent","IsBasepGetComputerNameFromNtPathPresent","IsBasepSetFileEncryptionCompressionPresent","IsSetVolumeMountPointWStubPresent"]}
 {"@id":"IsFeatureInstalled","symbol_ids":["IsFeatureInstalled"]}
+{"@id":"IsPackageHardeningAllowed","symbol_ids":["IsPackageHardeningAllowed"]}
 {"@id":"LCIDToLocaleName","symbol_ids":["LCIDToLocaleName"]}
 {"@id":"LPSAFEARRAY_UserSize","symbol_ids":["LPSAFEARRAY_UserSize","LPSAFEARRAY_UserSize64"]}
 {"@id":"LegacyTimezoneInformationToTimezoneInformation","symbol_ids":["LegacyTimezoneInformationToTimezoneInformation"]}
