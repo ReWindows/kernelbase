@@ -97,7 +97,7 @@
 {"/rva":1122704,"/size":0,"/vaddr":6443573648,"@id":"c_Pmap_onex"}
 {"/rva":1120168,"/size":0,"/vaddr":6443571112,"@id":"c_Pmap_sspicli"}
 {"/rva":699568,"/size":16,"/vaddr":6443150512,"@id":"exit"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioUnlockUnit"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioUnlockUnit"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gui_ieui_l1_1_0_EnsureGadgetTransInitialized"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gui_ieui_l1_1_0_GetGadgetSize"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gui_ieui_l1_1_0_LookupGadgetTicket"}
@@ -109,7 +109,7 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_message_l1_1_2_PostMessageA"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_misc_l1_1_0_GetClipboardFormatNameW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_uicontext_ext_l1_1_0_IsImmersiveProcess"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_rpc_ssl_l1_1_0_ProcessAndProvisionCertificate"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_rpc_ssl_l1_1_0_ProcessAndProvisionCertificate"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_WindowFromPoint"}
 {"/rva":1803696,"/size":0,"/vaddr":6444254640,"@id":"g_pSystemDefaultSort"}
 {"/rva":1092960,"/size":0,"/vaddr":6443543904,"@id":"sNegativeSign_buffer"}

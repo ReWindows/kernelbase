@@ -102,7 +102,7 @@
 {"/rva":1126184,"/size":0,"/vaddr":6443577128,"@id":"c_Pmap_iertutil"}
 {"/rva":1120072,"/size":0,"/vaddr":6443571016,"@id":"c_Pmap_synceng"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_mf_pal_l2_1_0_MFIsLegacySystemOSSubtitleEnabled"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_onecore_shellchromeapi_l1_1_1_Shell_CreateAutomation"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_onecore_shellchromeapi_l1_1_1_Shell_CreateAutomation"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_GetPublisherCacheFolder"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"ext_ms_win_core_bi_service_l1_1_0_BiEvaluateActivationAction"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_dm_l1_1_0_DMCSP_DevDetail_GetHwV"}
@@ -110,7 +110,7 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gui_ieui_l1_1_0_GetGadget"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"ext_ms_win_kernelbase_processthread_l1_1_0_BaseCheckElevation"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_mrmcorer_environment_l1_1_0_MrtIsSupportedFileMagicNumber"}
-{"/rva":492656,"/size":0,"/vaddr":6442943600,"@id":"ext_ms_win_ntdsa_activedirectoryserver_l1_1_0_GetDnsRootAlias"}
+{"/rva":492672,"/size":0,"/vaddr":6442943616,"@id":"ext_ms_win_ntdsa_activedirectoryserver_l1_1_0_GetDnsRootAlias"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_misc_l1_2_0_EnableScrollBar"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_misc_l1_2_0_OpenClipboard"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_rotationmanager_l1_1_1_SetDisplayAutoRotationPreferences"}

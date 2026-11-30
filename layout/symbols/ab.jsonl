@@ -76,7 +76,7 @@
 {"/rva":829600,"/size":0,"/vaddr":6443280544,"@id":"__imp_RtlCreateAcl"}
 {"/rva":493248,"/size":32,"/vaddr":6442944192,"@id":"__imp_load_CheckForReadOnlyResourceFilter"}
 {"/rva":486064,"/size":32,"/vaddr":6442937008,"@id":"__imp_load_SetVolumeMountPointWStub"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_InvalidateAppModelVersionCache"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_InvalidateAppModelVersionCache"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_0_InternalMarshalObjRef"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_EnableHookObject"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_downlevel_ole32_l1_1_0_CLSIDFromString"}
@@ -105,7 +105,7 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_3_EnumThreadWindows"}
 {"/rva":492560,"/size":0,"/vaddr":6442943504,"@id":"ext_ms_win_ntuser_window_l1_1_3_GetPropW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_printer_winspool_l1_1_2_GetPrinterDriverW"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorEnableIdleOperation"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorEnableIdleOperation"}
 {"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_session_winsta_l1_1_0_WinStationGetParentSessionId"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_0_SetupDiGetDevicePropertyW"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_shell_shlwapi_l1_1_0_AssocQueryStringW"}

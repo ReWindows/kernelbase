@@ -84,8 +84,8 @@
 {"/rva":915120,"/size":0,"/vaddr":6443366064,"@id":"c_Pmap_api_ms_win_service_private_l1_1_0"}
 {"/rva":1068128,"/size":0,"/vaddr":6443519072,"@id":"c_Pmap_ext_ms_win_wlan_scard_l1_1_0"}
 {"/rva":1124696,"/size":0,"/vaddr":6443575640,"@id":"c_Pmap_msdmo"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_onecore_defaultdiscovery_l1_1_0_GetSystemDefaultPackageForProtocol"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_bluetooth_apis_private_l1_1_0_BthpGATTCloseSession"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_onecore_defaultdiscovery_l1_1_0_GetSystemDefaultPackageForProtocol"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_bluetooth_apis_private_l1_1_0_BthpGATTCloseSession"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_cluster_resutils_l1_1_0_ResUtilGetCoreClusterResources"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_2_GetObjectFromRotByPath"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_policy_l1_1_0_PolicyManager_GetWiFiPolicy_AllowWiFiHotSpotReporting"}
@@ -99,8 +99,8 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_misc_l1_5_0_GetScrollInfo"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_ntuser_server_l1_1_0_NotifyWinEvent"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_rtcore_gdi_rgn_l1_1_0_SelectClipRgn"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_security_authbrokerui_l1_1_0_DirectUIInitThread"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorGetDeviceId"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_security_authbrokerui_l1_1_0_DirectUIInitThread"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorGetDeviceId"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_session_usertoken_l1_1_0_RegisterUsertokenForNoWinlogon"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetIconOverlayManager"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtExportLog"}

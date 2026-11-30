@@ -86,7 +86,7 @@
 {"/rva":996048,"/size":0,"/vaddr":6443446992,"@id":"c_Pmap_ext_ms_win_msimg_draw_l1_1_0"}
 {"/rva":1125360,"/size":0,"/vaddr":6443576304,"@id":"c_Pmap_mdmregistration"}
 {"/rva":1117024,"/size":0,"/vaddr":6443567968,"@id":"c_Pmap_xolehlp"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_DeregisterResumingTaskCallback"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_DeregisterResumingTaskCallback"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioGetLogonSetting"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_1_ClusterRegCreateKey"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_1_IsRoInitializeASTAAllowedInDesktop"}
@@ -106,7 +106,7 @@
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_shell32_shellfolders_l1_1_0_SHGetFolderPathAndSubDirW"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CDBurn_OnDeviceChange"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_IsValidLinkInfo"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUITerminate"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUITerminate"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanAuthChallenge"}
 {"/rva":855704,"/size":0,"/vaddr":6443306648,"@id":"g_DllMap"}
 {"/rva":1805424,"/size":0,"/vaddr":6444256368,"@id":"g_ProcessAppKeyEvent"}

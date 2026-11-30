@@ -121,5 +121,5 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_windowclass_l1_1_1_UnregisterClassA"}
 {"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_session_winsta_l1_1_0_WinStationFreeMemory"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_shell32_l1_2_1_ShellExecuteW"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreatePhoneMapFactory"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreatePhoneMapFactory"}
 {"/rva":1861024,"/size":0,"/vaddr":6444311968,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLA"}

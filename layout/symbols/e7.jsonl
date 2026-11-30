@@ -106,7 +106,7 @@
 {"/rva":1122216,"/size":0,"/vaddr":6443573160,"@id":"c_Pmap_policymanager"}
 {"/rva":1117264,"/size":0,"/vaddr":6443568208,"@id":"c_Pmap_ws2_32"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_authz_claimpolicies_l1_1_0_GetCentralAccessPoliciesByCapID"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioCaptureSampleWithCallback"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioCaptureSampleWithCallback"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterResourceTypeControl"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_IsFileOnClusterSharedVolume"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_3_CoAicGetTokenForCOM"}
@@ -122,11 +122,11 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_misc_l1_3_0_GetClipboardFormatNameW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_rim_l1_1_0_RIMAddInputObserver"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_profile_userenv_l1_1_0_RsopResetPolicySettingStatusWorker"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_security_capauthz_l1_1_0_QueryApplicationCapabilities"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_security_capauthz_l1_1_0_QueryApplicationCapabilities"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_session_wtsapi32_l1_1_0_WTSFreeMemoryExW"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CDBurn_GetStagingPathOrNormalPath"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_IconOverlayManagerInit"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHGetSpecialFolderLocation"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHGetSpecialFolderLocation"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_shlwapi_l1_1_1_PathIsDirectoryW"}
 {"/rva":1803232,"/size":0,"/vaddr":6444254176,"@id":"hModule"}
 {"/rva":1860992,"/size":0,"/vaddr":6444311936,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLA"}

@@ -110,14 +110,14 @@
 {"/rva":974144,"/size":0,"/vaddr":6443425088,"@id":"c_Pmap_ext_ms_win_gdi_font_l1_1_1"}
 {"/rva":1045824,"/size":0,"/vaddr":6443496768,"@id":"c_Pmap_ext_ms_win_setupapi_classinstallers_l1_1_0"}
 {"/rva":1120424,"/size":0,"/vaddr":6443571368,"@id":"c_Pmap_spinf"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_appmodel_opc_l1_1_0_CreateTempFileName"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioControlUnit"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_appmodel_opc_l1_1_0_CreateTempFileName"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioControlUnit"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothFindNextDevice"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterResourceTypeEnum"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gpapi_grouppolicy_l1_1_0_GetGPOListInternalAWorker"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_kernel32_sidebyside_l1_1_0_DeactivateActCtxWorker"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_kernelbase_processthread_l1_1_0_BasepGetAppCompatData"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMEPalUpdateCreationInfo"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMEPalUpdateCreationInfo"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_keyboard_l1_1_1_TranslateAcceleratorW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_menu_l1_1_2_GetMenuStringW"}
 {"/rva":492272,"/size":0,"/vaddr":6442943216,"@id":"ext_ms_win_ntuser_window_l1_1_3_ClientToScreen"}

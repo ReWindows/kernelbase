@@ -90,7 +90,7 @@
 {"/rva":828136,"/size":0,"/vaddr":6443279080,"@id":"__imp_RtlLocateExtendedFeature"}
 {"/rva":829848,"/size":0,"/vaddr":6443280792,"@id":"__imp_RtlLookupElementGenericTableAvl"}
 {"/rva":484752,"/size":32,"/vaddr":6442935696,"@id":"__imp_load_BaseRegLoadKey"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetCurrentPackageResourcesContext"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetCurrentPackageResourcesContext"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_0_ReadStateAtomValue"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_1_UnregisterStateChangeNotification"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_2_0_GetSerializedAtomBytes"}
@@ -128,5 +128,5 @@
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_profile_userenv_l1_1_1_DeleteAppContainerProfileWorker"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_rtcore_gdi_rgn_l1_1_0_SetRectRgn"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CSyncRootManager_CreateInstance"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_shell_shell32_l1_2_1_ILLoadFromStreamEx"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_shell_shell32_l1_2_1_ILLoadFromStreamEx"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_Wwan2OpenDeviceServiceDataSession"}

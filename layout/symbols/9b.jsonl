@@ -76,7 +76,7 @@
 {"/rva":1860776,"/size":0,"/vaddr":6444311720,"@id":"__imp_BaseUpdateVDMEntry"}
 {"/rva":830728,"/size":0,"/vaddr":6443281672,"@id":"__imp_LdrpResGetResourceDirectory"}
 {"/rva":488992,"/size":128,"/vaddr":6442939936,"@id":"__tailMerge_ext_ms_win_gpapi_grouppolicy_l1_1_0_dll"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetPackageResourcesProperty"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetPackageResourcesProperty"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_rtcore_ntuser_shell_l1_1_0_DeregisterShellHookWindow"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_shlwapi_ie_l1_1_0_SHExpandEnvironmentStringsAlloc"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_storage_exports_internal_l1_1_0_Global_WindowsStorage_dwThreadInitializing"}
@@ -114,5 +114,5 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_shell32_l1_2_1_Win32DeleteFile"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetImmersiveColorFromColorSetEx"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetThemeInt"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUIPromptUser"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUIPromptUser"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_wlan_grouppolicy_l1_1_0_WLGPAInit"}

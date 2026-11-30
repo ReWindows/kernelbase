@@ -76,14 +76,14 @@
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"SetMetaFileBitsEx"}
 {"/rva":163296,"/size":80,"/vaddr":6442614240,"@id":"StrPBrkW"}
 {"/rva":829384,"/size":0,"/vaddr":6443280328,"@id":"__imp_RtlMakeSelfRelativeSD"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetCurrentPackageApplicationContext"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetCurrentPackageApplicationContext"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_2_0_QueryStateAtomValueInfo"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_0_CoCreateInstanceFromApp"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_0_CoRegisterInitializeSpy"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_0_CoRegisterMallocSpy"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_InternalMarshalObjRef"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsCompareStringOrdinal"}
-{"/rva":492912,"/size":0,"/vaddr":6442943856,"@id":"api_ms_win_security_cpwl_l1_1_0_CreateProcessWithTokenW"}
+{"/rva":492928,"/size":0,"/vaddr":6442943872,"@id":"api_ms_win_security_cpwl_l1_1_0_CreateProcessWithTokenW"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_shell_shellfolders_l1_1_0_SHGetFolderPathA"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHGetRestriction"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_SHPathPrepareForWriteW"}
@@ -92,7 +92,7 @@
 {"/rva":940416,"/size":0,"/vaddr":6443391360,"@id":"c_PmapEntries_ext_ms_win_appmodel_deployment_l1_1_1"}
 {"/rva":976992,"/size":0,"/vaddr":6443427936,"@id":"c_PmapEntries_ext_ms_win_globalization_collation_l1_1_0"}
 {"/rva":998544,"/size":0,"/vaddr":6443449488,"@id":"c_Pmap_ext_ms_win_networking_wlanstorage_l1_1_0"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_PropBag_DeleteProperty"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_PropBag_DeleteProperty"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_advapi32_idletask_l1_1_0_ProcessIdleTasks"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_CreateStateContainer"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_bluetooth_apis_private_l1_1_0_BluetoothFindFirstProtocolEntry"}
@@ -107,7 +107,7 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_private_l1_1_1_LockWindowStation"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_0_EnumChildWindows"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_3_ScreenToClient"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_printer_prntvpt_l1_1_0_PTCloseProvider"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_printer_prntvpt_l1_1_0_PTCloseProvider"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_provisioning_platform_l1_1_0_ConfigureAppLaunch"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamIFree_SAMPR_ENUMERATION_BUFFER"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_security_vaultcli_l1_1_0_VaultOpenVault"}

@@ -107,7 +107,7 @@
 {"/rva":1122736,"/size":0,"/vaddr":6443573680,"@id":"c_Pmap_ondemandconnroutehelper"}
 {"/rva":1122488,"/size":0,"/vaddr":6443573432,"@id":"c_Pmap_pcwum"}
 {"/rva":1121176,"/size":0,"/vaddr":6443572120,"@id":"c_Pmap_scecli"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_onecore_dcomp_l1_1_0_QueryCompositionSurfaceStatistics"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_onecore_dcomp_l1_1_0_QueryCompositionSurfaceStatistics"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_CloseStateChangeNotification"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_fsutilext_ulib_l1_1_0_SetThreadUILanguageStub"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_net_httpproxyext_l1_1_0_ProxyHelperClientGetProxyForUrl"}
@@ -121,7 +121,7 @@
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_session_usermgr_l1_1_0_UMgrQueryUserContextFromSid"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_comdlg32_l1_1_0_GetOpenFileNameW"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetCommandProviderForFolderType"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUIPromptForSecondLevel"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUIPromptForSecondLevel"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_winbici_l1_1_0_GetTransactionContextMarket"}
 {"/rva":1092152,"/size":0,"/vaddr":6443543096,"@id":"iFirstWeekOfYear"}
 {"/rva":1860720,"/size":0,"/vaddr":6444311664,"@id":"ext-ms-win-kernel32-windowserrorreporting-l1-1-1_NULL_THUNK_DATA_DLA"}

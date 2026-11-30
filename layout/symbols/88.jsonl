@@ -111,7 +111,7 @@
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_dm_l1_1_0_DMCSP_DevDetail_GetRadioSwV"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_dc_l1_2_0_SetDCBrushColor"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_draw_l1_1_2_SetGraphicsMode"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_mininput_inputhost_l1_1_0_CreatePointerInputHost"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_mininput_inputhost_l1_1_0_CreatePointerInputHost"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_msa_user_l1_1_0_MsaUser_FormatUserDisplayName"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_net_httpproxyext_l1_1_0_ProxyHelperClientUninitialize"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_dc_access_ext_l1_1_0_ReleaseDC"}

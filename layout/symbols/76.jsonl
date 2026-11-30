@@ -78,7 +78,7 @@
 {"/rva":828936,"/size":0,"/vaddr":6443279880,"@id":"__imp_TpQueryPoolStackInformation"}
 {"/rva":828120,"/size":0,"/vaddr":6443279064,"@id":"__imp_iswalpha"}
 {"/rva":858112,"/size":0,"/vaddr":6443309056,"@id":"__sz_ext_ms_win_kernel32_quirks_l1_1_0_dll"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_GetPackageSecurityProperty"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_GetPackageSecurityProperty"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_core_shutdown_l1_1_0_InitiateSystemShutdownExW"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_downlevel_ole32_l1_1_0_CoGetInterfaceAndReleaseStream"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_mm_misc_l1_1_1_mmioSetBuffer"}
@@ -95,7 +95,7 @@
 {"/rva":1117216,"/size":0,"/vaddr":6443568160,"@id":"c_Pmap_wsclient"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_advapi32_eventlog_ansi_l1_1_0_ReadEventLogA"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_DeprovisionMarketplaceApplication"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioReleaseFocus"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioReleaseFocus"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_firewallapi_webproxy_l1_1_1_FWGetGlobalConfig"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_font_l1_1_2_GetKerningPairsW"}
 {"/rva":492496,"/size":0,"/vaddr":6442943440,"@id":"ext_ms_win_gdi_print_l1_1_0_StartDocA"}
@@ -110,9 +110,9 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_3_CreateWindowExW"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_profile_userenv_l1_1_0_DeriveAppContainerSidFromAppContainerNameWorker"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_profile_userenv_l1_1_1_DeleteLinkFileWorker"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_rpc_ssl_l1_1_0_IsMarshaledCredential"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_rpc_ssl_l1_1_0_IsMarshaledCredential"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_session_wininit_l1_1_0_PrimaryTerminalAndHookWorker"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_shell32_shellfolders_l1_1_0_SHGetInstanceExplorer"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetSessionPublicKey"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetSessionPublicKey"}
 {"/rva":1801152,"/size":0,"/vaddr":6444252096,"@id":"gMacCodePage"}
 {"/rva":1706152,"/size":0,"/vaddr":6444157096,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLN"}

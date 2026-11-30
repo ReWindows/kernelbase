@@ -90,10 +90,10 @@
 {"/rva":1122520,"/size":0,"/vaddr":6443573464,"@id":"c_Pmap_pcacli"}
 {"/rva":1119728,"/size":0,"/vaddr":6443570672,"@id":"c_Pmap_traffic"}
 {"/rva":1118704,"/size":0,"/vaddr":6443569648,"@id":"c_Pmap_wdscore"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_onecore_shellremindersapi_l1_1_0_Shell_DeleteReminder"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_onecore_shellremindersapi_l1_1_0_Shell_InitReminders"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_onecore_shellremindersapi_l1_1_0_Shell_DeleteReminder"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_onecore_shellremindersapi_l1_1_0_Shell_InitReminders"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_OpenStateExplicitForUserSidString"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioControlUnitPrivileged"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioControlUnitPrivileged"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_2_Ole32DllGetClassObject"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"ext_ms_win_core_resourcemanager_l1_1_0_RmAcquireResourceSet"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_dc_l1_2_1_GetStockObject"}
@@ -108,5 +108,5 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_2_GetWindowTextW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_3_WindowFromPoint"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_shell32_l1_2_1_DuplicateIcon"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_usp10_l1_1_0_ScriptSubstituteSingleGlyph"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_usp10_l1_1_0_ScriptSubstituteSingleGlyph"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_winbici_l1_1_0_SetDataPath"}

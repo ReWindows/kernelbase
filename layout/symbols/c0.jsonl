@@ -91,11 +91,11 @@
 {"/rva":857712,"/size":0,"/vaddr":6443308656,"@id":"__sz_ext_ms_win_ntuser_string_l1_1_0_dll"}
 {"/rva":458432,"/size":0,"/vaddr":6442909376,"@id":"_amsg_exit"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppXLookupDisplayName"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_PackageIdFromProductId"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_PackageIdFromProductId"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"api_ms_win_core_biptcltapi_l1_1_3_BiPtQueryWorkItem"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_0_CoGetSystemSecurityPermissions"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_winrt_error_l1_1_1_RoResolveRestrictedErrorInfoReference"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"api_ms_win_gaming_tcui_l1_1_0_ShowChangeFriendRelationshipUI"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"api_ms_win_gaming_tcui_l1_1_0_ShowChangeFriendRelationshipUI"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_ntuser_sysparams_l1_1_0_SystemParametersInfoW"}
 {"/rva":1001472,"/size":0,"/vaddr":6443452416,"@id":"c_PmapEntries_ext_ms_win_ntuser_draw_l1_1_0"}
 {"/rva":918352,"/size":0,"/vaddr":6443369296,"@id":"c_Pmap_api_ms_win_shcore_scaling_l1_1_1"}

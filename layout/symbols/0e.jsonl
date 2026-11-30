@@ -76,7 +76,7 @@
 {"/rva":829872,"/size":0,"/vaddr":6443280816,"@id":"__imp_TpCancelAsyncIoOperation"}
 {"/rva":487616,"/size":32,"/vaddr":6442938560,"@id":"__imp_load_ReleaseActCtxWorker"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerLookupMoniker"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetPackageInstallTime"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetPackageInstallTime"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_0_CoGetClassVersion"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_winrt_error_l1_1_0_RoSetErrorReportingFlags"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_mm_misc_l1_1_1_mmioRead"}
@@ -90,9 +90,9 @@
 {"/rva":960240,"/size":0,"/vaddr":6443411184,"@id":"c_Pmap_ext_ms_win_core_app_package_registration_l1_1_0"}
 {"/rva":1046864,"/size":0,"/vaddr":6443497808,"@id":"c_Pmap_ext_ms_win_shell_directory_l1_1_0"}
 {"/rva":1049184,"/size":0,"/vaddr":6443500128,"@id":"c_pszPlaceholderFileInformationKey"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_PropBag_Clear"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_PropBag_Clear"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_DestroyClusterGroup"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_els_elscore_l1_1_0_MappingGetServices"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_els_elscore_l1_1_0_MappingGetServices"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_font_l1_1_0_GetFontRealizationInfo"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_font_l1_1_1_EnumFontFamiliesA"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_path_l1_1_0_CloseFigure"}

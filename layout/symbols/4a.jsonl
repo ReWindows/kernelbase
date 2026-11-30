@@ -101,7 +101,7 @@
 {"/rva":1144096,"/size":0,"/vaddr":6443595040,"@id":"c_Pmap_dwmapi"}
 {"/rva":1016656,"/size":0,"/vaddr":6443467600,"@id":"c_Pmap_ext_ms_win_ntuser_synch_l1_1_0"}
 {"/rva":1123232,"/size":0,"/vaddr":6443574176,"@id":"c_Pmap_ntmarta"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_com_ole32_l1_1_3_OleDestroyMenuDescriptor"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_com_ole32_l1_1_3_OleDestroyMenuDescriptor"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_dm_l1_1_0_DMCSP_DevDetail_GetOSPlatform"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_dc_l1_2_1_GetLayout"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_draw_l1_1_0_SetDIBits"}

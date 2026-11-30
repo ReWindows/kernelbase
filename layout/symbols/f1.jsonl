@@ -72,7 +72,7 @@
 {"/rva":485312,"/size":32,"/vaddr":6442936256,"@id":"__imp_load_BaseIsAppcompatInfrastructureDisabledWorker"}
 {"/rva":493040,"/size":32,"/vaddr":6442943984,"@id":"__imp_load_PerfRegQueryInfoKey"}
 {"/rva":493872,"/size":32,"/vaddr":6442944816,"@id":"__imp_load_TermsrvOpenUserClasses"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_l1_1_0_GetCurrentApplicationUserModelId"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_l1_1_0_GetCurrentApplicationUserModelId"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_core_com_l1_1_1_CoIsHandlerConnected"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_CoGetModuleType"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_downlevel_ole32_l1_1_0_CoCreateInstanceEx"}
@@ -87,8 +87,8 @@
 {"/rva":948928,"/size":0,"/vaddr":6443399872,"@id":"c_PmapEntries_ext_ms_win_bluetooth_apis_private_l1_1_0"}
 {"/rva":1062792,"/size":0,"/vaddr":6443513736,"@id":"c_PmapEntries_ext_ms_win_ui_viewmanagement_l1_1_0"}
 {"/rva":1125040,"/size":0,"/vaddr":6443575984,"@id":"c_Pmap_mi"}
-{"/rva":492656,"/size":0,"/vaddr":6442943600,"@id":"ext_ms_win_advapi32_lsa_l1_1_0_LsaGetUserName"}
-{"/rva":492656,"/size":0,"/vaddr":6442943600,"@id":"ext_ms_win_advapi32_lsa_l1_1_0_LsaSetSystemAccessAccount"}
+{"/rva":492672,"/size":0,"/vaddr":6442943616,"@id":"ext_ms_win_advapi32_lsa_l1_1_0_LsaGetUserName"}
+{"/rva":492672,"/size":0,"/vaddr":6442943616,"@id":"ext_ms_win_advapi32_lsa_l1_1_0_LsaSetSystemAccessAccount"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_CreateAppxMetadataProfile"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_OnlineClusterResourceEx"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpDoDomainJoin"}

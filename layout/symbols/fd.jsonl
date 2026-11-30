@@ -76,8 +76,8 @@
 {"/rva":830240,"/size":0,"/vaddr":6443281184,"@id":"__imp_RtlFirstFreeAce"}
 {"/rva":494336,"/size":32,"/vaddr":6442945280,"@id":"__imp_load_BasepAppContainerEnvironmentExtension"}
 {"/rva":489344,"/size":32,"/vaddr":6442940288,"@id":"__imp_load_WaitForMachinePolicyForegroundProcessingInternalWorker"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetCurrentPackageContext"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_l1_1_1_GetPackagesByPackageFamily"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetCurrentPackageContext"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_l1_1_1_GetPackagesByPackageFamily"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_2_GetSystemAppDataFolder"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_2_0_DeleteStateContainer"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_1_CoResumeClassObjects"}
@@ -98,7 +98,7 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_msa_device_l1_1_0_MsaDevice_UseXTokenBasedSessionKey"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_draw_l1_1_1_LoadBitmapA"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_EnumDisplaySettingsW"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_security_authbrokerui_l1_1_0_WabCreateWebRuntimeCoreVisualViewport"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_BufferedPaintStopAllAnimations"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_security_authbrokerui_l1_1_0_WabCreateWebRuntimeCoreVisualViewport"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_BufferedPaintStopAllAnimations"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_wwan_wwapi_l1_1_0_WwanFreeMemory"}
 {"/rva":699944,"/size":424,"/vaddr":6443150888,"@id":"vhwprintf_s"}

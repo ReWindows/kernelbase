@@ -100,12 +100,12 @@
 {"/rva":986912,"/size":0,"/vaddr":6443437856,"@id":"c_PmapEntries_ext_ms_win_kernelbase_processthread_l1_1_0"}
 {"/rva":934512,"/size":0,"/vaddr":6443385456,"@id":"c_Pmap_ext_ms_onecore_appmodel_emsvcs_l1_1_0"}
 {"/rva":1011632,"/size":0,"/vaddr":6443462576,"@id":"c_Pmap_ext_ms_win_ntuser_mouse_l1_1_0"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_onecore_dcomp_l1_1_0_DCompositionRegisterVirtualDesktopVisual"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_onecore_dcomp_l1_1_0_DCompositionRegisterVirtualDesktopVisual"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_1_GetClusterInformation"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_cmd_util_l1_1_0_FindFirstStreamWStub"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_com_ole32_l1_1_3_OleQueryLinkFromData"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_com_ole32_l1_1_3_OleQueryLinkFromData"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_core_winrt_remote_l1_1_0_ValidateRemoteVmNamedPipeEndpoint"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmRenderGesture"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmRenderGesture"}
 {"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_fsutilext_ifsutil_l1_1_0_GetWidgetWorker"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_devcaps_l1_1_0_GetDeviceCaps"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gui_ieui_l1_1_0_SetGadgetRootInfo"}

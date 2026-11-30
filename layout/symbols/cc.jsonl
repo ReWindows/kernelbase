@@ -119,9 +119,9 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_touch_hittest_l1_1_0_PackTouchHitTestingProximityEvaluation"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_1_SetForegroundWindow"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_windowclass_l1_1_0_SetWindowLongA"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_rpc_firewallportuse_l1_1_0_IndicatePortInUse"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_rpc_firewallportuse_l1_1_0_IndicatePortInUse"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_shell32_l1_2_1_ILFindChild"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetThemeBackgroundContentRect"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetThemeBackgroundContentRect"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_wlan_scard_l1_1_0_SCardGetStatusChangeW"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_wsclient_devlicense_l1_1_0_WSGetEvaluatePackageAttempted"}
 {"/rva":1093056,"/size":0,"/vaddr":6443544000,"@id":"s2359_buffer"}

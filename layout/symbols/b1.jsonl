@@ -92,8 +92,8 @@
 {"/rva":1121504,"/size":0,"/vaddr":6443572448,"@id":"c_Pmap_rpcshim"}
 {"/rva":1120360,"/size":0,"/vaddr":6443571304,"@id":"c_Pmap_sppcext"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_advapi32_registry_l1_1_0_PerfRegEnumValue"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioUnregisterEventMonitor"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothGATTGetDescriptors"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioUnregisterEventMonitor"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothGATTGetDescriptors"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_cluster_clusapi_l1_1_1_CloseClusterNode"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterRegSetValueForceSync"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_draw_l1_1_2_GetWindowExtEx"}
@@ -107,11 +107,11 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_misc_l1_2_0_RegisterDeviceNotificationW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_misc_l1_3_0_IsTouchWindow"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_2_SetWindowDisplayAffinity"}
-{"/rva":492656,"/size":0,"/vaddr":6442943600,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamIGetResourceGroupMembershipsTransitive"}
+{"/rva":492672,"/size":0,"/vaddr":6442943616,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamIGetResourceGroupMembershipsTransitive"}
 {"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_session_winsta_l1_1_0_WinStationQueryInformationW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_session_wtsapi32_l1_1_0_WTSDisconnectSession"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CDrivesDropTarget_Create"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_UnRegisterFromPackageLifeCycleNotification"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHILCreateFromPath"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHILCreateFromPath"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_shlwapi_l1_1_1_SHCreateShellPalette"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetDevkitType"}

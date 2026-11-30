@@ -95,8 +95,8 @@
 {"/rva":983392,"/size":0,"/vaddr":6443434336,"@id":"c_Pmap_ext_ms_win_kernel32_package_current_l1_1_0"}
 {"/rva":1121144,"/size":0,"/vaddr":6443572088,"@id":"c_Pmap_sdiagschd"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_GetLegacyTargetPlatformInfo"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioCancel"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_casting_receiver_l1_1_0_GetPlatformSpecificUPnPMetataForDIAL"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioCancel"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_casting_receiver_l1_1_0_GetPlatformSpecificUPnPMetataForDIAL"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_1_DdeBindToObject"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_dm_l1_1_0_DMUI_SyncMLAlertGetStatusCode"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_policy_l1_1_0_PolicyManager_GetApplicationManagementPolicy_AllowStore"}
@@ -104,7 +104,7 @@
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_firewallapi_webproxy_l1_1_1_FWIndicateProxyResolverRefresh"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_draw_l1_1_1_CreateSolidBrush"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_path_l1_1_0_PathToRegion"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_mininput_inputhost_l1_1_0_ViewHitTestClientCreate"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_mininput_inputhost_l1_1_0_ViewHitTestClientCreate"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_networking_wlanapi_l1_1_0_WlanEnumInterfaces"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_draw_l1_1_1_BeginPaint"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_keyboard_l1_1_1_GetAsyncKeyState"}

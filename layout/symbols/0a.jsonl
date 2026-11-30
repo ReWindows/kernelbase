@@ -81,7 +81,7 @@
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_2_UnsubscribeStateChangeNotification"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"api_ms_win_core_com_l1_1_0_CoUninitialize"}
 {"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"api_ms_win_core_com_private_l1_1_0_InternalCallAsProxyExceptionFilter"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"api_ms_win_core_slapi_l1_1_0_SLQueryLicenseValueFromApp"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"api_ms_win_core_slapi_l1_1_0_SLQueryLicenseValueFromApp"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_IStream_Size"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_1_GetPointerDeviceProperties"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_security_lsalookup_l1_1_1_LsaLookupClose"}
@@ -97,8 +97,8 @@
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_bluetooth_apis_private_l1_1_0_BluetoothFindNextBrowseGroup"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterRegReadBatchReplyNextCommand"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_GetClusterNotifyV2"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_com_suspendresiliency_l1_1_0_RegisterForSuspendResiliencyNotificationWithState"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmIsCompositionEnabled"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_com_suspendresiliency_l1_1_0_RegisterForSuspendResiliencyNotificationWithState"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmIsCompositionEnabled"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_dc_l1_2_1_SelectObject"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_draw_l1_1_2_SetBkMode"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_font_l1_1_2_GetFontFileInfo"}
@@ -111,7 +111,7 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_rtcore_minuser_host_l1_1_0_MinUserInputInitialize"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_SetActiveWindow"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamIFree_SAMPR_GET_GROUPS_BUFFER"}
-{"/rva":492656,"/size":0,"/vaddr":6442943600,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamISetAuditingInformation"}
+{"/rva":492672,"/size":0,"/vaddr":6442943616,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamISetAuditingInformation"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_comdlg32_l1_1_0_PrintDlgW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_IsThemePartDefined"}
 {"/rva":798720,"/size":128,"/vaddr":6443249664,"@id":"lstrcpynA"}

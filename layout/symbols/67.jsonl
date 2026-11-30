@@ -79,7 +79,7 @@
 {"/rva":1060688,"/size":0,"/vaddr":6443511632,"@id":"UIA_Text_TextSelectionChangedEventId"}
 {"/rva":1797216,"/size":0,"/vaddr":6444248160,"@id":"__hmod__ext_ms_win_security_capauthz_l1_1_0_dll"}
 {"/rva":1860368,"/size":0,"/vaddr":6444311312,"@id":"__imp_QuirkIsEnabledForPackage2Worker"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetPackageApplicationResourcesContext"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetPackageApplicationResourcesContext"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_0_CoRegisterClassObject"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_AssocQueryStringW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHCreatePropertyBagOnProfileSection"}
@@ -103,7 +103,7 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_1_IsWindow"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_3_SetWindowPos"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_windowclass_l1_1_2_RegisterClassA"}
-{"/rva":492944,"/size":0,"/vaddr":6442943888,"@id":"ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_FreeMemory"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_rpc_ssl_l1_1_0_ValidatePrincipalName"}
+{"/rva":492592,"/size":0,"/vaddr":6442943536,"@id":"ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_FreeMemory"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_rpc_ssl_l1_1_0_ValidatePrincipalName"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_comctl32_l1_1_0_ComCtl32"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_embeddedmode_l1_1_0_IsEmbeddedModeAllowed"}
