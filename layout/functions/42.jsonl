@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":85136,"/size":286,"@id":"?GetEscapeStringSize@@YAHPEBGKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75308,"/size":64,"@id":"?IsDrive@@YAHPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796088,"/size":232,"@id":"ConverStringWithHeapAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796392,"/size":232,"@id":"ConverStringWithHeapAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385296,"/size":48,"@id":"DuplicateToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481520,"/size":48,"@id":"EnumSystemLocalesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641400,"/size":88,"@id":"FilterCorruptedModuleException"}
@@ -11,10 +11,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":430544,"/size":112,"@id":"OpenPrivateNamespaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741008,"/size":112,"@id":"PathAppendA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749280,"/size":96,"@id":"RegDeleteKeyValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846752,"/size":24,"@id":"SHBindToFolderIDListParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787376,"/size":80,"@id":"SetIsDeveloperModeEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847120,"/size":24,"@id":"SHBindToFolderIDListParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787680,"/size":80,"@id":"SetIsDeveloperModeEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665808,"/size":96,"@id":"StrSpnW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496208,"/size":32,"@id":"WTSIsServerContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505120,"/size":32,"@id":"__imp_load_GetDateFormatWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511216,"/size":32,"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511104,"/size":32,"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511984,"/size":32,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference"}

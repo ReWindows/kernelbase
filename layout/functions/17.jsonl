@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":745448,"/size":300,"@id":"CleanupPredefinedHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247184,"/size":48,"@id":"ClosePackageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192812,"/size":84,"@id":"ConsoleCallServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796584,"/size":2241,"@id":"EnumResourceLanguagesInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841568,"/size":32,"@id":"GetAppImport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796888,"/size":2241,"@id":"EnumResourceLanguagesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841488,"/size":32,"@id":"GetAppImport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476176,"/size":112,"@id":"GetApplicationRecoveryCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102640,"/size":592,"@id":"GetMBNoDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411472,"/size":96,"@id":"LocalOpenUsers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518448,"/size":16,"@id":"PathBuildRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518416,"/size":16,"@id":"PathBuildRootA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35632,"/size":112,"@id":"PcwEnumerateInstances"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667744,"/size":80,"@id":"QuirkIsEnabledForProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488688,"/size":72,"@id":"StmInitialize"}

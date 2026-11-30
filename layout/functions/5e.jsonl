@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":258300,"/size":278,"@id":"?GetAppContainerSid@SidHelper@Common@@SAJPEAXPEAW4_APPCONTAINER_SID_TYPE@@K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786124,"/size":184,"@id":"?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786428,"/size":184,"@id":"?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527249,"/size":22,"@id":"BaseFiberStart$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196356,"/size":364,"@id":"ConsoleInitializeServerData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474784,"/size":48,"@id":"CreateWaitableTimerW"}
@@ -7,12 +7,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":315664,"/size":96,"@id":"EnumTimeFormatsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120336,"/size":120,"@id":"GetCalendarInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":752160,"/size":160,"@id":"GetDeviceDriverFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794976,"/size":64,"@id":"GetPrivateObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795280,"/size":64,"@id":"GetPrivateObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645192,"/size":216,"@id":"MakeFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482112,"/size":96,"@id":"OpenCustomLocaleKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26224,"/size":24,"@id":"OpenPackageInfoByFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845200,"/size":48,"@id":"PSGetNamedValueAndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845616,"/size":48,"@id":"PSGetNamedValueAndPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197648,"/size":248,"@id":"QueryRegSortVersionDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136176,"/size":880,"@id":"RegQueryValueExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164768,"/size":448,"@id":"ResolveLocaleHashNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791424,"/size":120,"@id":"Template_jx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791728,"/size":120,"@id":"Template_jx"}

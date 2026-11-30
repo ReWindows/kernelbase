@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":451912,"/size":40,"@id":"??$AutoPtrNtUmapViewOfSection@U_HEADER@DependencyMiniRepository@ARI@@@ARI@@YAXPEAU_HEADER@DependencyMiniRepository@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77628,"/size":120,"@id":"?DetectDots@URL@@QEAAKPEAPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":761680,"/size":60,"@id":"?Log_Win32@in1diag3@details@wil@@YAKPEAXIPEBDK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516816,"/size":6,"@id":"?pcwum_StmCoalesceChunks@@YAJPEAPEAXPEAKPEAU_STM_STREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516800,"/size":6,"@id":"?pcwum_StmCoalesceChunks@@YAJPEAPEAXPEAKPEAU_STM_STREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38688,"/size":156,"@id":"AppContainerLookupMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647280,"/size":96,"@id":"BaseCheckAppcompatCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836692,"/size":440,"@id":"BasepGetNameNonVolatile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836996,"/size":440,"@id":"BasepGetNameNonVolatile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42344,"/size":376,"@id":"BasepOpenShadowRpcControlDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368512,"/size":64,"@id":"DeleteFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681112,"/size":240,"@id":"DeriveReadingLayout"}
@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":482548,"/size":60,"@id":"McGenEventUnregister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":735024,"/size":160,"@id":"PathIsLFNFileSpecW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466176,"/size":32,"@id":"PsmIsDynamicKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846992,"/size":30,"@id":"SHGetSetSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847392,"/size":30,"@id":"SHGetSetSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323696,"/size":224,"@id":"SetThreadLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505568,"/size":32,"@id":"__imp_load_QuirkIsEnabledForProcessWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511920,"/size":32,"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511952,"/size":32,"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW"}

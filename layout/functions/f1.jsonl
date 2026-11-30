@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":474064,"/size":3,"@id":"?BeginPanningFeedback@@YAHPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75016,"/size":88,"@id":"?BreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787152,"/size":96,"@id":"?GetUnlockPolicyValue@@YAJPEBGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787456,"/size":96,"@id":"?GetUnlockPolicyValue@@YAJPEBGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":771488,"/size":60,"@id":"?IsPublisherValid@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208528,"/size":216,"@id":"?StartDigest@CryptoProvider@Common@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840928,"/size":32,"@id":"AvSetMmThreadCharacteristicsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841248,"/size":32,"@id":"AvSetMmThreadCharacteristicsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643792,"/size":112,"@id":"GetAppliedGPOListInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483392,"/size":352,"@id":"GetDateFormatA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473072,"/size":96,"@id":"LocateXStateFeature"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":504176,"/size":32,"@id":"__imp_load_BaseIsAppcompatInfrastructureDisabledWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512128,"/size":32,"@id":"__imp_load_PerfRegQueryInfoKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513168,"/size":32,"@id":"__imp_load_TermsrvOpenUserClasses"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511456,"/size":32,"@id":"api_ms_win_core_multipleproviderrouter_l1_1_0_DoBroadcastSystemMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511424,"/size":32,"@id":"api_ms_win_core_multipleproviderrouter_l1_1_0_DoBroadcastSystemMessage"}

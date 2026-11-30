@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":271900,"/size":48,"@id":"?StringCchLengthW@CommonHelper@@SA?BJPEBG_KPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668112,"/size":716,"@id":"?_PrivCreateRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773280,"/size":136,"@id":"AppXLookupMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835624,"/size":76,"@id":"BaseSetNetbiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835928,"/size":76,"@id":"BaseSetNetbiosName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369712,"/size":6700,"@id":"BasepCopyFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364992,"/size":716,"@id":"BasepNotifyTrackingService"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425920,"/size":320,"@id":"CsrBasepNlsGetUserInfo"}

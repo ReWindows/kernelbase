@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75684,"/size":40,"@id":"?CountSlashes@@YAKPEAPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251624,"/size":28,"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519828,"/size":30,"@id":"CtrlRoutine$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809792,"/size":80,"@id":"EnterSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810096,"/size":80,"@id":"EnterSynchronizationBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58208,"/size":768,"@id":"FindStringOrdinal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122940,"/size":132,"@id":"GetHashNodeIfNamedLocaleExists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":755728,"/size":112,"@id":"GetRoamingLastObservedChangeTime"}
