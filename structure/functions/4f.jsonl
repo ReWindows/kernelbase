@@ -6,6 +6,7 @@
 {"@id":"?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?WriteStoredTestData@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAA_NAEAUStoredTestData@23@AEBUStoredProps@23@PEBD@Z","symbol_ids":["?WriteStoredTestData@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAA_NAEAUStoredTestData@23@AEBUStoredProps@23@PEBD@Z"]}
 {"@id":"?write_type@output_archive@tson@@AEAA_N_NW4archive_marker@details@2@@Z","symbol_ids":["?write_type@output_archive@tson@@AEAA_N_NW4archive_marker@details@2@@Z"]}
+{"@id":"BaseNlsThreadCleanup","symbol_ids":["BaseNlsThreadCleanup"]}
 {"@id":"CoreUICallCreateConversationHost","symbol_ids":["CoreUICallCreateConversationHost","CoreUICallCreateEndpointHostWithSendPriority","D3D12SerializeRootSignature"]}
 {"@id":"DuplicateHandle","symbol_ids":["DuplicateHandle"]}
 {"@id":"FindNextFileNameW$fin$0","symbol_ids":["FindNextFileNameW$fin$0"]}
