@@ -12,3 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1247680,"/size":16,"@id":"PSCreateItemStoresFromDelegate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527328,"/size":112,"@id":"PathFindNextComponentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575248,"/size":48,"@id":"RsopLoggingEnabledInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536912,"/size":16,"@id":"ucsdet_detect"}
