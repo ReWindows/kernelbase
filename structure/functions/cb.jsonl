@@ -20,6 +20,7 @@
 {"@id":"FWDeleteDynamicKeywordAddress_Int","symbol_ids":["FWDeleteDynamicKeywordAddress_Int"]}
 {"@id":"FaxGetOutboxConfiguration","symbol_ids":["FaxGetOutboxConfiguration"]}
 {"@id":"FaxGetPortA","symbol_ids":["FaxGetPortA"]}
+{"@id":"FwReduceHyperVRulesToVersion","symbol_ids":["FwReduceHyperVRulesToVersion"]}
 {"@id":"GdipBitmapLockBits","symbol_ids":["GdipBitmapLockBits"]}
 {"@id":"GetPackagedDataForFile","symbol_ids":["GetPackagedDataForFile"]}
 {"@id":"GetRDNInfoExternal","symbol_ids":["GetRDNInfoExternal"]}

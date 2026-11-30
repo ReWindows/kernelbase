@@ -1,6 +1,8 @@
 {"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","symbol_ids":["??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?OpenIfExists@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z","symbol_ids":["?OpenIfExists@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"]}
 {"@id":"?ReleaseTestHandle@ProcessTestManager@details@tip@@AEAAXAEAUProcessTestData@23@@Z","symbol_ids":["?ReleaseTestHandle@ProcessTestManager@details@tip@@AEAAXAEAUProcessTestData@23@@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"AppendUserLanguageInputMethods","symbol_ids":["AppendUserLanguageInputMethods","RemoveUserLanguageInputMethods","SetApplicationManifestLanguages","SetUserLanguageInputMethods"]}
 {"@id":"AttachWndProcW","symbol_ids":["AttachWndProcW","DetachWndProc"]}
 {"@id":"AuthzRegisterSecurityEventSource","symbol_ids":["AuthzRegisterSecurityEventSource"]}

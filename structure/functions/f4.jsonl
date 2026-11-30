@@ -43,6 +43,7 @@
 {"@id":"MFUnwrapMediaType","symbol_ids":["MFUnwrapMediaType"]}
 {"@id":"MSResamplerxResetRates","symbol_ids":["MSResamplerxResetRates"]}
 {"@id":"MprConfigInterfaceTransportGetInfo","symbol_ids":["MprConfigInterfaceTransportGetInfo"]}
+{"@id":"NgcRecoverPinSilentWithToken","symbol_ids":["NgcRecoverPinSilentWithToken"]}
 {"@id":"NlsGetCodePageFromLocale","symbol_ids":["NlsGetCodePageFromLocale"]}
 {"@id":"OleCreatePictureIndirect","symbol_ids":["OleCreatePictureIndirect"]}
 {"@id":"PathMatchSingleSpec","symbol_ids":["PathMatchSingleSpec"]}

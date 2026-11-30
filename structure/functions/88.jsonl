@@ -6,6 +6,7 @@
 {"@id":"?PAL_FWIndicateTupleInUse@Nfp@@YAKW4_tag_FW_TUPLE_COLLECTION_TYPE@@PEBGW4_tag_FW_DIRECTION@@GGGPEAU_tag_FW_ADDRESSES@@3PEAU_tag_FW_INTERFACE_LUIDS@@PEA_K@Z","symbol_ids":["?PAL_FWIndicateTupleInUse@Nfp@@YAKW4_tag_FW_TUPLE_COLLECTION_TYPE@@PEBGW4_tag_FW_DIRECTION@@GGGPEAU_tag_FW_ADDRESSES@@3PEAU_tag_FW_INTERFACE_LUIDS@@PEA_K@Z","FWIndicateTupleInUse"]}
 {"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z","symbol_ids":["?PathCchStripToRootA@@YAJPEAD_K@Z"]}
 {"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z","symbol_ids":["?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"]}
+{"@id":"AADTBFreeStruct","symbol_ids":["AADTBFreeStruct"]}
 {"@id":"ASN1_CloseEncoder","symbol_ids":["ASN1_CloseEncoder","ASN1_CloseEncoder2"]}
 {"@id":"ASN1intx2int32","symbol_ids":["ASN1intx2int32"]}
 {"@id":"BaseDllMapResourceIdW$fin$0","symbol_ids":["BaseDllMapResourceIdW$fin$0"]}

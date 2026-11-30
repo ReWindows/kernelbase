@@ -22,6 +22,7 @@
 {"@id":"EnumPackagesByUserSidPackageFamilyNameInternal","symbol_ids":["EnumPackagesByUserSidPackageFamilyNameInternal"]}
 {"@id":"FaxSetLoggingCategoriesW","symbol_ids":["FaxSetLoggingCategoriesW"]}
 {"@id":"FreeGPOListInternalA","symbol_ids":["FreeGPOListInternalA"]}
+{"@id":"FwUpgradeHyperVVMConfigToProfileConfig","symbol_ids":["FwUpgradeHyperVVMConfigToProfileConfig"]}
 {"@id":"GdipSetCompositingMode","symbol_ids":["GdipSetCompositingMode"]}
 {"@id":"GetFileSecurityW#1","symbol_ids":["GetFileSecurityW"]}
 {"@id":"GetMsgStoreFromMessage","symbol_ids":["GetMsgStoreFromMessage"]}

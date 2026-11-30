@@ -18,7 +18,6 @@
 {"@id":"EqualRect","symbol_ids":["EqualRect"]}
 {"@id":"FaxGetJobExA","symbol_ids":["FaxGetJobExA"]}
 {"@id":"FaxSetPortA","symbol_ids":["FaxSetPortA"]}
-{"@id":"Feature_Servicing_SlowSMBCopy_42474892__private_IsEnabled","symbol_ids":["Feature_Servicing_SlowSMBCopy_42474892__private_IsEnabled"]}
 {"@id":"FindPackageByUserSidPackageFullNameInternal","symbol_ids":["FindPackageByUserSidPackageFullNameInternal"]}
 {"@id":"FindResourceExW","symbol_ids":["FindResourceExW"]}
 {"@id":"FreeMSMSecConfig","symbol_ids":["FreeMSMSecConfig"]}

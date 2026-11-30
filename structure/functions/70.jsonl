@@ -40,6 +40,7 @@
 {"@id":"IUnknown_GetWindow","symbol_ids":["IUnknown_GetWindow"]}
 {"@id":"InitProcessPriv","symbol_ids":["InitProcessPriv"]}
 {"@id":"InvCacheEnumerateItems","symbol_ids":["InvCacheEnumerateItems"]}
+{"@id":"IsFwRuleHyperVApplicable","symbol_ids":["IsFwRuleHyperVApplicable"]}
 {"@id":"JetCreateInstance2A","symbol_ids":["JetCreateInstance2A"]}
 {"@id":"LsGetHihLsimethods","symbol_ids":["LsGetHihLsimethods","LsGetReverseLsimethods","LsGetRubyLsimethods","LsGetTatenakayokoLsimethods","LsGetWarichuLsimethods"]}
 {"@id":"LsaEnumerateAccounts","symbol_ids":["LsaEnumerateAccounts","LsaEnumerateTrustedDomains"]}

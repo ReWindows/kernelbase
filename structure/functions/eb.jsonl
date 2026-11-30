@@ -14,6 +14,7 @@
 {"@id":"EnumStateClear","symbol_ids":["EnumStateClear"]}
 {"@id":"FindSymbolicLinkEntry","symbol_ids":["FindSymbolicLinkEntry"]}
 {"@id":"FveQueryDeviceEncryptionSupport","symbol_ids":["FveQueryDeviceEncryptionSupport"]}
+{"@id":"FwGetHyperVProfileConfigFromRegistry","symbol_ids":["FwGetHyperVProfileConfigFromRegistry"]}
 {"@id":"GdipFillPieI","symbol_ids":["GdipFillPieI"]}
 {"@id":"HttpAddUrl","symbol_ids":["HttpAddUrl"]}
 {"@id":"IUnknown_QueryServicePropertyBag","symbol_ids":["IUnknown_QueryServicePropertyBag"]}

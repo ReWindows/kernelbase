@@ -20,6 +20,7 @@
 {"@id":"CtfImeConfigure","symbol_ids":["CtfImeConfigure"]}
 {"@id":"DismSetReservedStorageState","symbol_ids":["DismSetReservedStorageState","_DismInitiateOSUninstall","_DismSetOSUninstallWindow"]}
 {"@id":"DriverPackageEnumEventProvidersW","symbol_ids":["DriverPackageEnumEventProvidersW"]}
+{"@id":"FWEnumHyperVPorts1","symbol_ids":["FWEnumHyperVPorts1"]}
 {"@id":"FlsFree","symbol_ids":["FlsFree"]}
 {"@id":"FveCertCanCertificateBeAdded","symbol_ids":["FveCertCanCertificateBeAdded"]}
 {"@id":"GetIStoreForAccountGuid","symbol_ids":["GetIStoreForAccountGuid"]}

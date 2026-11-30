@@ -3,6 +3,7 @@
 {"@id":"?GetNewFilePathIfPresent@PackagedCreateProcess@@CAJPEBGAEAVManager_NoThrow@Cache@StateRepository@@AEBVPackage_NoThrow@Entity@34@_JW4PackagePathType@@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z","symbol_ids":["?GetNewFilePathIfPresent@PackagedCreateProcess@@CAJPEBGAEAVManager_NoThrow@Cache@StateRepository@@AEBVPackage_NoThrow@Entity@34@_JW4PackagePathType@@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z"]}
 {"@id":"?IsValidExtensionWorker@@YA_NPEBG@Z","symbol_ids":["?IsValidExtensionWorker@@YA_NPEBG@Z"]}
 {"@id":"?TestReport@TestReportingCache@details@tip@@QEAA_NAEBUTipReportingInfo@@@Z","symbol_ids":["?TestReport@TestReportingCache@details@tip@@QEAA_NAEBUTipReportingInfo@@@Z","tip::details::TestReportingCache::TestReport"]}
+{"@id":"AADTBFreeString","symbol_ids":["AADTBFreeString"]}
 {"@id":"ADsBuildEnumerator","symbol_ids":["ADsBuildEnumerator"]}
 {"@id":"AddExtensionProgId","symbol_ids":["AddExtensionProgId"]}
 {"@id":"AppModelPolicy_GetPolicy_Internal","symbol_ids":["AppModelPolicy_GetPolicy_Internal"]}
@@ -23,6 +24,7 @@
 {"@id":"DeleteFiber$fin$0","symbol_ids":["DeleteFiber$fin$0"]}
 {"@id":"DsChangeBootOptions","symbol_ids":["DsChangeBootOptions"]}
 {"@id":"EfsUtilGetCertDisplayInformation","symbol_ids":["EfsUtilGetCertDisplayInformation"]}
+{"@id":"FWFreeHyperVPorts1","symbol_ids":["FWFreeHyperVPorts1"]}
 {"@id":"FaxSendDocumentExA","symbol_ids":["FaxSendDocumentExA"]}
 {"@id":"FwParseAddressToken","symbol_ids":["FwParseAddressToken","FwStringToAddresses","StringToOpenPortOrAuthAppAddress"]}
 {"@id":"GetClassLongPtrA","symbol_ids":["GetClassLongPtrA","GetClassLongPtrW"]}

@@ -14,6 +14,7 @@
 {"@id":"CM_Get_First_Log_Conf#1","symbol_ids":["CM_Get_First_Log_Conf"]}
 {"@id":"CreatePen","symbol_ids":["CreatePen"]}
 {"@id":"DeviceCredentialMgrCheckIfUserSessionIsRequired","symbol_ids":["DeviceCredentialMgrCheckIfUserSessionIsRequired","DeviceCredentialMgrHasLogonSession","NgcIsAnyContainerInVsm"]}
+{"@id":"DnsQueryRawResultFree","symbol_ids":["DnsQueryRawResultFree"]}
 {"@id":"Dns_AddRecordsToMessage","symbol_ids":["Dns_AddRecordsToMessage"]}
 {"@id":"DsReplicaModifyA","symbol_ids":["DsReplicaModifyA"]}
 {"@id":"DsWriteNgcKeyW","symbol_ids":["DsWriteNgcKeyW"]}

@@ -32,6 +32,7 @@
 {"@id":"FindNextPrinterChangeNotification","symbol_ids":["FindNextPrinterChangeNotification"]}
 {"@id":"ForceSyncFgPolicyInternal","symbol_ids":["ForceSyncFgPolicyInternal","GetTeredoPort","I_NetDfsIsThisADomainName","RasGetPCscf"]}
 {"@id":"FwAdvPolicyDecodeFirewallRule","symbol_ids":["FwAdvPolicyDecodeFirewallRule"]}
+{"@id":"FwSetHyperVProfileConfigInRegistry","symbol_ids":["FwSetHyperVProfileConfigInRegistry"]}
 {"@id":"FwSidsToString","symbol_ids":["FwSidsToString"]}
 {"@id":"GdipSetPenWidth","symbol_ids":["GdipSetPenWidth"]}
 {"@id":"GetExtendedTcpTable","symbol_ids":["GetExtendedTcpTable"]}

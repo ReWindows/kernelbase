@@ -1318,6 +1318,7 @@ extern "C" {
 // Export: GetAdjustObjectAttributesForPrivateNamespaceRoutine (ABI unverified)
 // Export: GetEightBitStringToUnicodeSizeRoutine (ABI unverified)
 // Export: GetCurrentThread (ABI unverified)
+// Export: GetDeveloperDriveEnablementState (ABI unverified)
 // Export: TlsGetValue (ABI unverified)
 // Export: QueryFullProcessImageNameA (ABI unverified)
 // Export: GetApplicationRestartSettings (ABI unverified)

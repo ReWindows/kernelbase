@@ -26,6 +26,7 @@
 {"@id":"IEShowSaveFileDialog","symbol_ids":["IEShowSaveFileDialog"]}
 {"@id":"ImmGetAppCompatFlags","symbol_ids":["ImmGetAppCompatFlags"]}
 {"@id":"InitPropVariantFromUInt16Vector","symbol_ids":["InitPropVariantFromUInt16Vector"]}
+{"@id":"Int_FwValidateComplianceAndReduceHyperVRuleToVersion","symbol_ids":["Int_FwValidateComplianceAndReduceHyperVRuleToVersion"]}
 {"@id":"IsDlgButtonChecked","symbol_ids":["IsDlgButtonChecked"]}
 {"@id":"JetOpenFileInstanceA","symbol_ids":["JetOpenFileInstanceA"]}
 {"@id":"LsQueryLineCpPpoint","symbol_ids":["LsQueryLineCpPpoint"]}

@@ -29,7 +29,9 @@
 {"@id":"DsaopPrepareScript","symbol_ids":["DsaopPrepareScript"]}
 {"@id":"DwmpTransitionWindowWithRects","symbol_ids":["DwmpTransitionWindowWithRects"]}
 {"@id":"EnumServicesStatusW","symbol_ids":["EnumServicesStatusW"]}
+{"@id":"FWFreeHyperVRules1","symbol_ids":["FWFreeHyperVRules1"]}
 {"@id":"FaxEnumMessagesW","symbol_ids":["FaxEnumMessagesW"]}
+{"@id":"FeatureServicing_45644784_EnableKey","symbol_ids":["FeatureServicing_45644784_EnableKey"]}
 {"@id":"FindDiscoveryService","symbol_ids":["FindDiscoveryService"]}
 {"@id":"FveCertCreateCertInfo","symbol_ids":["FveCertCreateCertInfo"]}
 {"@id":"GetCommandLineA","symbol_ids":["GetCommandLineA"]}
