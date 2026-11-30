@@ -31,6 +31,7 @@
 {"@id":"JsSetObjectBeforeCollectCallback","symbol_ids":["JsSetObjectBeforeCollectCallback"]}
 {"@id":"LsaIEventWritePackageNoCredential","symbol_ids":["LsaIEventWritePackageNoCredential"]}
 {"@id":"LsaLookupNames","symbol_ids":["LsaLookupNames"]}
+{"@id":"LsaLookupPerfCounterAddLargeAmount","symbol_ids":["LsaLookupPerfCounterAddLargeAmount"]}
 {"@id":"MFCreateASFIndexerByteStream","symbol_ids":["MFCreateASFIndexerByteStream"]}
 {"@id":"McTemplateU0jqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0jqq_EtwEventWriteTransfer"]}
 {"@id":"MsiGetShortcutTargetW","symbol_ids":["MsiGetShortcutTargetW"]}

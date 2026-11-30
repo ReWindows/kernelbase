@@ -5,7 +5,7 @@
 {"@id":"?Reset@ShStrW@@QEAAXXZ","symbol_ids":["?Reset@ShStrW@@QEAAXXZ"]}
 {"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBG@Z"]}
 {"@id":"?TpmGetEndorsementKeyCertificateState@@YAJPEAW4TpmEKCertState@@@Z","symbol_ids":["?TpmGetEndorsementKeyCertificateState@@YAJPEAW4TpmEKCertState@@@Z"]}
-{"@id":"?sqlite3_win32_sleep@@YAXK@Z","symbol_ids":["?sqlite3_win32_sleep@@YAXK@Z","DabNotifyPowerEvent","HBA_CloseAdapter","LsaIUpdateKerbMaxTokenSize","SampSetTransactionDomain","SetThemeAppProperties","UnRegisterNetworkChangeNotification","W32TimeDcPromo","WebPageImagingServicesCancelUpdate","mmTaskBlock","pSetupSetGlobalFlags"]}
+{"@id":"?sqlite3_win32_sleep@@YAXK@Z","symbol_ids":["?sqlite3_win32_sleep@@YAXK@Z","DabNotifyPowerEvent","HBA_CloseAdapter","LsaIUpdateKerbMaxTokenSize","LsaLookupPerfCounterDecrementCount","LsaLookupPerfCounterDecrementLargeCount","LsaLookupPerfCounterIncrementCount","LsaLookupPerfCounterIncrementLargeCount","SampSetTransactionDomain","SetThemeAppProperties","UnRegisterNetworkChangeNotification","W32TimeDcPromo","WebPageImagingServicesCancelUpdate","mmTaskBlock","pSetupSetGlobalFlags"]}
 {"@id":"AddAuditAccessAceEx","symbol_ids":["AddAuditAccessAceEx"]}
 {"@id":"AddConsoleAliasInternal","symbol_ids":["AddConsoleAliasInternal"]}
 {"@id":"AuthziFreeAuditEventType","symbol_ids":["AuthziFreeAuditEventType"]}

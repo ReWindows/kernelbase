@@ -28,6 +28,7 @@
 {"@id":"InternetSetOptionA","symbol_ids":["InternetSetOptionA","InternetSetOptionW","WinHttpSetOption"]}
 {"@id":"JetGetInstanceInfoA","symbol_ids":["JetGetInstanceInfoA"]}
 {"@id":"LsGetMinDurBreaks","symbol_ids":["LsGetMinDurBreaks"]}
+{"@id":"LsaLookupPerfCounterAddAmount","symbol_ids":["LsaLookupPerfCounterAddAmount"]}
 {"@id":"MFCreateSensorProfile","symbol_ids":["MFCreateSensorProfile"]}
 {"@id":"MFGetSystemId","symbol_ids":["MFGetSystemId"]}
 {"@id":"MFGetWorkQueueMMCSSPriority","symbol_ids":["MFGetWorkQueueMMCSSPriority","RtwqGetWorkQueueMMCSSPriority"]}

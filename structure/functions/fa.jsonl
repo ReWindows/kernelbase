@@ -23,7 +23,7 @@
 {"@id":"FwCopyAuthSetListToLowerVersion","symbol_ids":["FwCopyAuthSetListToLowerVersion"]}
 {"@id":"FwMetaDataFree","symbol_ids":["FwMetaDataFree"]}
 {"@id":"GetDisplayLanguagesForAllUsers","symbol_ids":["GetDisplayLanguagesForAllUsers"]}
-{"@id":"GetEnrollmentAadResourceUrl","symbol_ids":["GetEnrollmentAadResourceUrl","GetEnrollmentCurCryptoProvider","GetEnrollmentPartnerOpaqueID","GetEnrollmentSID"]}
+{"@id":"GetEnrollmentAadResourceUrl","symbol_ids":["GetEnrollmentAadResourceUrl","GetEnrollmentCurCryptoProvider","GetEnrollmentPartnerOpaqueID","GetEnrollmentSID","GetEnrollmentTenantID"]}
 {"@id":"GetIdentityAuthority","symbol_ids":["GetIdentityAuthority"]}
 {"@id":"GetMBDefaultComp","symbol_ids":["GetMBDefaultComp"]}
 {"@id":"GetPropW","symbol_ids":["GetPropW","RemovePropW"]}
