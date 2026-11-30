@@ -36,7 +36,7 @@
 {"/rva":2172184,"/size":0,"/vaddr":6444623128,"@id":"??_C@_0BJ@HPIFPNLM@SamRemoveMemberFromAlias?$AA@"}
 {"/rva":1866392,"/size":0,"/vaddr":6444317336,"@id":"??_C@_0BJ@JKEIAPDA@CheckUSBClearOfflineMode?$AA@"}
 {"/rva":2168224,"/size":0,"/vaddr":6444619168,"@id":"??_C@_0BK@CFBMKEFA@NdrCStdStubBuffer_Release?$AA@"}
-{"/rva":2302280,"/size":0,"/vaddr":6444753224,"@id":"??_C@_0BK@ILJGHCCB@WHvEmulatorCreateEmulator?$AA@"}
+{"/rva":2302344,"/size":0,"/vaddr":6444753288,"@id":"??_C@_0BK@ILJGHCCB@WHvEmulatorCreateEmulator?$AA@"}
 {"/rva":1991176,"/size":0,"/vaddr":6444442120,"@id":"??_C@_0BK@PFOCIDB@Bcp47GetSubtagMapInternal?$AA@"}
 {"/rva":2240016,"/size":0,"/vaddr":6444690960,"@id":"??_C@_0BK@PKLIECHI@WsGetServiceProxyProperty?$AA@"}
 {"/rva":2093752,"/size":0,"/vaddr":6444544696,"@id":"??_C@_0BL@CNANGLM@MFCreateWMVEncoderActivate?$AA@"}
@@ -80,7 +80,7 @@
 {"/rva":1736936,"/size":0,"/vaddr":6444187880,"@id":"??_C@_1BC@DBLHHDCC@?$AA?2?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AA?$AA@"}
 {"/rva":1737424,"/size":0,"/vaddr":6444188368,"@id":"??_C@_1BO@NIOFPCFE@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAS?$AAi?$AAd?$AAs?$AA?$AA@"}
 {"/rva":1744760,"/size":0,"/vaddr":6444195704,"@id":"??_C@_1DA@CFBCENLF@?$AA_?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?5?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs?$AA?$AA@"}
-{"/rva":2300768,"/size":0,"/vaddr":6444751712,"@id":"??_C@_1M@GPOCPAEJ@?$AAc?$AAo?$AAm?$AA4?$AA?4?$AA?$AA@"}
+{"/rva":2300800,"/size":0,"/vaddr":6444751744,"@id":"??_C@_1M@GPOCPAEJ@?$AAc?$AAo?$AAm?$AA4?$AA?4?$AA?$AA@"}
 {"/rva":553824,"/size":0,"/vaddr":6443004768,"@id":"?CDPSetAccountProviderInternal@@YAJPEAPEAX@Z"}
 {"/rva":594700,"/size":32,"/vaddr":6443045644,"@id":"?IsFileSystemObjectTrustable@TrustLabelAceHelpers@@SAJPEBGPEAX_N22PEA_N@Z"}
 {"/rva":1734312,"/size":0,"/vaddr":6444185256,"@id":"AppModelPackageStatusVersionIncremented"}

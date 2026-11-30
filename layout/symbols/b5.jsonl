@@ -95,6 +95,7 @@
 {"/rva":97808,"/size":0,"/vaddr":6442548752,"@id":"?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z"}
 {"/rva":537184,"/size":0,"/vaddr":6442988128,"@id":"?I_RpcSNCHOption@@YAJW4HARDENING_OPTIONS@@PEAX@Z"}
 {"/rva":114980,"/size":184,"/vaddr":6442565924,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
+{"/rva":2507024,"/size":0,"/vaddr":6444957968,"@id":"?nDecryptionKey@?1??WarbirdUmGetDecryptionKey@@9@4_KA"}
 {"/rva":587304,"/size":56,"/vaddr":6443038248,"@id":"?wil_details_StagingConfigFeature_HasUniqueState@@YAHPEBUwil_details_StagingConfigFeature@@@Z"}
 {"/rva":553824,"/size":0,"/vaddr":6443004768,"@id":"AutoPilotGetOobeSettingsOverride"}
 {"/rva":759328,"/size":48,"/vaddr":6443210272,"@id":"BaseFlushAppcompatCache"}

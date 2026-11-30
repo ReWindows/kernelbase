@@ -61,6 +61,7 @@
 {"/rva":1936712,"/size":0,"/vaddr":6444387656,"@id":"??_C@_0CN@KIDKHOIA@ext?9ms?9win?9smbshare?9browserclien@"}
 {"/rva":2073488,"/size":0,"/vaddr":6444524432,"@id":"??_C@_0CP@CHEEDCGP@HasPolicyForegroundProcessingCom@"}
 {"/rva":2332808,"/size":0,"/vaddr":6444783752,"@id":"??_C@_0DN@GFDBIKIP@WER?1CrashAPI?3?$CFu?3?5TRACE?5Mapped?5pr@"}
+{"/rva":2013520,"/size":0,"/vaddr":6444464464,"@id":"??_C@_0ED@JAHELFHJ@NgcGetLogonDecryptionKeyNameForF@"}
 {"/rva":2124384,"/size":0,"/vaddr":6444575328,"@id":"??_C@_0L@FKHPFGGE@DirCompare?$AA@"}
 {"/rva":2062344,"/size":0,"/vaddr":6444513288,"@id":"??_C@_0M@FEOLAGMF@FaxSetQueue?$AA@"}
 {"/rva":2227344,"/size":0,"/vaddr":6444678288,"@id":"??_C@_0M@LCJEEKCF@ScriptBreak?$AA@"}
@@ -75,10 +76,10 @@
 {"/rva":2314760,"/size":0,"/vaddr":6444765704,"@id":"??_C@_15HDMJMEHA@?$AGB?$AGJ?$AA?$AA@"}
 {"/rva":2313144,"/size":0,"/vaddr":6444764088,"@id":"??_C@_15HEFFIGAB@?$BF?$JD?$BE?$AD?$AA?$AA@"}
 {"/rva":2310520,"/size":0,"/vaddr":6444761464,"@id":"??_C@_19JHANJKKO@?$AAP?$AAh?$AAl?$AAv?$AA?$AA@"}
-{"/rva":2301024,"/size":0,"/vaddr":6444751968,"@id":"??_C@_19NFOAIBGH@?$AAx?$AAn?$AA?9?$AA?9?$AA?$AA@"}
+{"/rva":2301008,"/size":0,"/vaddr":6444751952,"@id":"??_C@_19NFOAIBGH@?$AAx?$AAn?$AA?9?$AA?9?$AA?$AA@"}
 {"/rva":1732952,"/size":0,"/vaddr":6444183896,"@id":"??_C@_1BC@DINHPCKG@?$AAC?$AAh?$AAi?$AAl?$AAd?$AAr?$AAe?$AAn?$AA?$AA@"}
 {"/rva":2318440,"/size":0,"/vaddr":6444769384,"@id":"??_C@_1BE@LDACLHGL@?$AA?2?$AAS?$AAy?$AAs?$AAX?$AA8?$AA6?$AA6?$AA4?$AA?$AA@"}
-{"/rva":2325312,"/size":0,"/vaddr":6444776256,"@id":"??_C@_1CI@DJDCHKNF@?$AAR?$AAe?$AAa?$AAd?$AA?3?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":2325264,"/size":0,"/vaddr":6444776208,"@id":"??_C@_1CI@DJDCHKNF@?$AAR?$AAe?$AAa?$AAd?$AA?3?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":1922736,"/size":0,"/vaddr":6444373680,"@id":"??_C@_1JK@BCPKPPPG@?$AAR?$AAo?$AAu?$AAt?$AAi?$AAn?$AAe?$AA?5?$AAf?$AAo?$AAr?$AA?5?$AAc?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AA?5?$AAO?$AAS?$AA?5?$AAt?$AAh?$AAa?$AAt?$AA?5?$AAg?$AAe?$AAt?$AAs@"}
 {"/rva":2311152,"/size":0,"/vaddr":6444762096,"@id":"??_C@_1M@MAKFCFIN@?$AAs?$AAD?$AAa?$AAt?$AAe?$AA?$AA@"}
 {"/rva":553824,"/size":0,"/vaddr":6443004768,"@id":"?CDPCreateActivityStoreInfoWatcherForUser@@YAJ_KPEAPEAPEAX@Z"}

@@ -68,7 +68,7 @@
 {"/rva":2088600,"/size":0,"/vaddr":6444539544,"@id":"??_C@_0CI@EKJBKNAM@LsaLookupPerfCounterIncrementLar@"}
 {"/rva":1880840,"/size":0,"/vaddr":6444331784,"@id":"??_C@_0CL@IOHDCOMH@CredUIInternalCmdLinePromptForCr@"}
 {"/rva":1937896,"/size":0,"/vaddr":6444388840,"@id":"??_C@_0CM@PMADJNAF@ext?9ms?9win?9shell?9comctl32?9window@"}
-{"/rva":2325000,"/size":0,"/vaddr":6444775944,"@id":"??_C@_0DG@MAKJMCII@onecore?2base?2appmodel?2runtime?2sr@"}
+{"/rva":2325056,"/size":0,"/vaddr":6444776000,"@id":"??_C@_0DG@MAKJMCII@onecore?2base?2appmodel?2runtime?2sr@"}
 {"/rva":2148352,"/size":0,"/vaddr":6444599296,"@id":"??_C@_0EB@JKDJOAK@PolicyManager_GetDeviceLockPolic@"}
 {"/rva":2239392,"/size":0,"/vaddr":6444690336,"@id":"??_C@_0L@HBFKIIHO@WsReadNode?$AA@"}
 {"/rva":2259440,"/size":0,"/vaddr":6444710384,"@id":"??_C@_0L@ILNJFFKD@OpenDriver?$AA@"}

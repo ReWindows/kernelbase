@@ -1,5 +1,5 @@
 {"/rva":927024,"/size":108,"/vaddr":6443377968,"@id":"??$FormatVersion@D@ReservedForLocalUse@@YA_NAEBUPACKAGE_VERSION@@IPEAIPEAD@Z"}
-{"/rva":2324848,"/size":0,"/vaddr":6444775792,"@id":"??_C@_05DOJLNEDI@com2?4?$AA@"}
+{"/rva":2324832,"/size":0,"/vaddr":6444775776,"@id":"??_C@_05DOJLNEDI@com2?4?$AA@"}
 {"/rva":2221216,"/size":0,"/vaddr":6444672160,"@id":"??_C@_08NAIDMDDN@EndPaint?$AA@"}
 {"/rva":1824296,"/size":0,"/vaddr":6444275240,"@id":"??_C@_0BA@CGPOFBBK@DWMGhostCleanup?$AA@"}
 {"/rva":2114768,"/size":0,"/vaddr":6444565712,"@id":"??_C@_0BA@DCIOBNHG@NCryptImportKey?$AA@"}
@@ -32,7 +32,7 @@
 {"/rva":2183312,"/size":0,"/vaddr":6444634256,"@id":"??_C@_0BG@EPNOJACE@RevertSecurityContext?$AA@"}
 {"/rva":2188312,"/size":0,"/vaddr":6444639256,"@id":"??_C@_0BG@FHHGAHMJ@SetupDiEnumDeviceInfo?$AA@"}
 {"/rva":2185928,"/size":0,"/vaddr":6444636872,"@id":"??_C@_0BG@KEFCAKDN@SetupGetMultiSzFieldW?$AA@"}
-{"/rva":2302088,"/size":0,"/vaddr":6444753032,"@id":"??_C@_0BH@EIHEGPGF@AntiTheftProtectDevice?$AA@"}
+{"/rva":2302192,"/size":0,"/vaddr":6444753136,"@id":"??_C@_0BH@EIHEGPGF@AntiTheftProtectDevice?$AA@"}
 {"/rva":2040448,"/size":0,"/vaddr":6444491392,"@id":"??_C@_0BH@ELGOPOIL@EdpDllCredentialCreate?$AA@"}
 {"/rva":1834464,"/size":0,"/vaddr":6444285408,"@id":"??_C@_0BH@IMKJPKPE@GetOutlineTextMetricsA?$AA@"}
 {"/rva":2259048,"/size":0,"/vaddr":6444709992,"@id":"??_C@_0BH@KHAJOKIA@mixerSetControlDetails?$AA@"}

@@ -81,7 +81,7 @@
 {"/rva":2313456,"/size":0,"/vaddr":6444764400,"@id":"??_C@_15IBHEJGHO@?$AAm?$CB?$BD?$AA?$AA@"}
 {"/rva":2310600,"/size":0,"/vaddr":6444761544,"@id":"??_C@_19JCDANEFO@?$AAS?$AAy?$AAr?$AAc?$AA?$AA@"}
 {"/rva":2334552,"/size":0,"/vaddr":6444785496,"@id":"??_C@_1BK@EDEJHKAB@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAB?$AAe?$AAe?$AAp?$AA?$AA@"}
-{"/rva":2326048,"/size":0,"/vaddr":6444776992,"@id":"??_C@_1CC@BIMLKNED@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAS?$AAt?$AAa?$AAr?$AAt?$AAP?$AAa?$AAg?$AAe?$AA?$AA@"}
+{"/rva":2326080,"/size":0,"/vaddr":6444777024,"@id":"??_C@_1CC@BIMLKNED@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAS?$AAt?$AAa?$AAr?$AAt?$AAP?$AAa?$AAg?$AAe?$AA?$AA@"}
 {"/rva":553824,"/size":0,"/vaddr":6443004768,"@id":"?CvGetDataSourceName@@YAJ_KPEAG0@Z"}
 {"/rva":532848,"/size":0,"/vaddr":6442983792,"@id":"?DSInstanceFromNTDSAddrEx@@YAPEAU_DSA_RPC_INST@@PEAGP6APEAX_K@Z@Z"}
 {"/rva":102624,"/size":0,"/vaddr":6442553568,"@id":"?GetUserProfileFolderPath@UserProfile@Common@@YAJW4PROFILE_FOLDER_ID@12@PEBGAEAVStringBuffer@2@@Z"}

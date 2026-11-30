@@ -79,7 +79,7 @@
 {"/rva":1864992,"/size":0,"/vaddr":6444315936,"@id":"??_C@_0P@HFKAELEJ@MsiViewExecute?$AA@"}
 {"/rva":2145192,"/size":0,"/vaddr":6444596136,"@id":"??_C@_0P@MGIPOKAN@IsDefaultStore?$AA@"}
 {"/rva":2315128,"/size":0,"/vaddr":6444766072,"@id":"??_C@_15FMJCKOKB@?$AG?$CG?$AG1?$AA?$AA@"}
-{"/rva":2300480,"/size":0,"/vaddr":6444751424,"@id":"??_C@_19EOEECBBE@?$AAc?$AAo?$AAm?$AA6?$AA?$AA@"}
+{"/rva":2300448,"/size":0,"/vaddr":6444751392,"@id":"??_C@_19EOEECBBE@?$AAc?$AAo?$AAm?$AA6?$AA?$AA@"}
 {"/rva":1732096,"/size":0,"/vaddr":6444183040,"@id":"??_C@_1BA@GCHAHJJI@?$AAP?$AAr?$AAo?$AAg?$AAI?$AAD?$AAs?$AA?$AA@"}
 {"/rva":2321288,"/size":0,"/vaddr":6444772232,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ?$AA?$AA@"}
 {"/rva":576464,"/size":160,"/vaddr":6443027408,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}

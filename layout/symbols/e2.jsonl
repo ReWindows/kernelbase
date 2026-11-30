@@ -75,10 +75,11 @@
 {"/rva":2034304,"/size":0,"/vaddr":6444485248,"@id":"??_C@_0P@GBPMGLOO@GetDUserModule?$AA@"}
 {"/rva":1847912,"/size":0,"/vaddr":6444298856,"@id":"??_C@_0P@HHDGALGJ@NtGdiRestoreDC?$AA@"}
 {"/rva":2316336,"/size":0,"/vaddr":6444767280,"@id":"??_C@_15DHMEAGLN@?$PM?$KH?$AGJ?$AA?$AA@"}
-{"/rva":2300576,"/size":0,"/vaddr":6444751520,"@id":"??_C@_19JNDPKHP@?$AAl?$AAp?$AAt?$AA3?$AA?$AA@"}
+{"/rva":2300544,"/size":0,"/vaddr":6444751488,"@id":"??_C@_19JNDPKHP@?$AAl?$AAp?$AAt?$AA3?$AA?$AA@"}
 {"/rva":1733568,"/size":0,"/vaddr":6444184512,"@id":"??_C@_1BM@LPDPDEGM@?$AA?2?$AAr?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg?$AA?4?$AAl?$AAo?$AAc?$AAk?$AA?$AA@"}
 {"/rva":2312072,"/size":0,"/vaddr":6444763016,"@id":"??_C@_1M@CLNBBOPM@?$AAz?$AAh?$AA?9?$AAT?$AAW?$AA?$AA@"}
 {"/rva":553824,"/size":0,"/vaddr":6443004768,"@id":"?CDPGetActivityStoreForStoreInfoAndUser@@YAJPEAPEAX_KPEAPEAPEAX@Z"}
+{"/rva":2507040,"/size":0,"/vaddr":6444957984,"@id":"?EncryptionCipher@?1??WarbirdUmGetEncryptionCipher@@9@4PAEA"}
 {"/rva":450940,"/size":284,"/vaddr":6442901884,"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"}
 {"/rva":532848,"/size":0,"/vaddr":6442983792,"@id":"?FormatTagFromWfx@@YAGPEBUtWAVEFORMATEX@@@Z"}
 {"/rva":485104,"/size":0,"/vaddr":6442936048,"@id":"?TpmGatherTpmData@@YAXPEAG@Z"}
