@@ -1,4 +1,5 @@
 {"@id":"?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z","symbol_ids":["?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z"]}
+{"@id":"?IsLockdownDeveloperModeEnabled@@YAJPEAH@Z","symbol_ids":["?IsLockdownDeveloperModeEnabled@@YAJPEAH@Z","IsLockdownDeveloperModeEnabled"]}
 {"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","symbol_ids":["?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","StateContainer::ReadSetting"]}
 {"@id":"EnumResourceNamesInternal$filt$1","symbol_ids":["EnumResourceNamesInternal$filt$1"]}
 {"@id":"FindFirstFreeAce","symbol_ids":["FindFirstFreeAce"]}

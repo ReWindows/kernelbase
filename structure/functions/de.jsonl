@@ -3,6 +3,7 @@
 {"@id":"AppPolicyGetThreadInitializationType","symbol_ids":["AppPolicyGetThreadInitializationType"]}
 {"@id":"ConvertThreadToFiberEx","symbol_ids":["ConvertThreadToFiberEx"]}
 {"@id":"DisablePredefinedHandleTableForIndex","symbol_ids":["DisablePredefinedHandleTableForIndex"]}
+{"@id":"FindCurrencyLocaleHashNode","symbol_ids":["FindCurrencyLocaleHashNode"]}
 {"@id":"GetConsoleCommandHistoryLengthA","symbol_ids":["GetConsoleCommandHistoryLengthA"]}
 {"@id":"IsQuirkIsEnabledForPackage3WorkerPresent","symbol_ids":["IsQuirkIsEnabledForPackage3WorkerPresent","IsQuirkIsEnabledForPackage4WorkerPresent"]}
 {"@id":"McTemplateU0qjzq","symbol_ids":["McTemplateU0qjzq"]}

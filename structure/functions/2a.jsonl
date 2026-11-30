@@ -13,4 +13,4 @@
 {"@id":"PerfpFindCounterSet","symbol_ids":["PerfpFindCounterSet"]}
 {"@id":"SetProcessDefaultCpuSets","symbol_ids":["SetProcessDefaultCpuSets"]}
 {"@id":"SetProcessWorkingSetSizeEx","symbol_ids":["SetProcessWorkingSetSizeEx"]}
-{"@id":"UnsubscribeEdpEnabledStateChange","symbol_ids":["UnsubscribeEdpEnabledStateChange"]}
+{"@id":"UnsubscribeEdpEnabledStateChange","symbol_ids":["UnsubscribeEdpEnabledStateChange","UnsubscribeWdagEnabledStateChange"]}

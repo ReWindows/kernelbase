@@ -11,3 +11,4 @@
 {"@id":"VariantInit","symbol_ids":["VariantInit"]}
 {"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName","symbol_ids":["`anonymous namespace'::IsoPrefixScopeQualifierToName"]}
 {"@id":"lstrcpyn","symbol_ids":["lstrcpyn","lstrcpynA"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_99f23f91b2286eab4e8edf882d0000b1> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_99f23f91b2286eab4e8edf882d0000b1> >::NotifyFailure"]}

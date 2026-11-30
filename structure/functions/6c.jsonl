@@ -1,9 +1,10 @@
-{"@id":"??1AutoHandleHKEY@Common@@QEAA@XZ","symbol_ids":["??1AutoHandleHKEY@Common@@QEAA@XZ"]}
+{"@id":"??1AutoHandleHKEY@Common@@QEAA@XZ","symbol_ids":["??1AutoHandleHKEY@Common@@QEAA@XZ","??1RegistryKey@Common@@QEAA@XZ"]}
 {"@id":"?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z","symbol_ids":["?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z"]}
 {"@id":"?ReportFailure_Msg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z","symbol_ids":["?ReportFailure_Msg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z","wil::details::ReportFailure_Msg"]}
 {"@id":"?Return_GetLastErrorMsg@in1diag3@details@wil@@YAJPEAXIPEBD1ZZ","symbol_ids":["?Return_GetLastErrorMsg@in1diag3@details@wil@@YAJPEAXIPEBD1ZZ"]}
 {"@id":"?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@PEAEIPEBU_FILETIME@@@Z","symbol_ids":["?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@PEAEIPEBU_FILETIME@@@Z","StateContainer::WriteSetting"]}
 {"@id":"AppXReleaseAppXContext","symbol_ids":["AppXReleaseAppXContext"]}
+{"@id":"BasepReleaseDataFileHandle","symbol_ids":["BasepReleaseDataFileHandle"]}
 {"@id":"CreateMutexExA","symbol_ids":["CreateMutexExA"]}
 {"@id":"GetPackageInfo","symbol_ids":["GetPackageInfo"]}
 {"@id":"GetSystemMetadataPath","symbol_ids":["GetSystemMetadataPath"]}

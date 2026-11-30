@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":265380,"/size":386,"@id":"?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706736,"/size":84,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309664,"/size":176,"@id":"BasepSelectReadyChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":977888,"/size":32,"@id":"FaxFreeSenderInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133348,"/size":76,"@id":"GetRcConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115592,"/size":116,"@id":"RtlStringCchPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850592,"/size":48,"@id":"SetProtocolProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700528,"/size":352,"@id":"UrlApplySchemeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298776,"/size":120,"@id":"wil_details_ModifyFeatureData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307028,"/size":386,"@id":"?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779472,"/size":96,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72736,"/size":188,"@id":"BasepSelectReadyChunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054864,"/size":48,"@id":"FaxFreeSenderInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139524,"/size":92,"@id":"GetRcConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174908,"/size":132,"@id":"RtlStringCchPrintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":907696,"/size":48,"@id":"SetProtocolProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773552,"/size":352,"@id":"UrlApplySchemeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936544,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_775f83007c9fe9420d4fb29af856a389> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165540,"/size":108,"@id":"wil_details_ModifyFeatureData"}

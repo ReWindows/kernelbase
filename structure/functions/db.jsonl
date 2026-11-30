@@ -1,4 +1,4 @@
-{"@id":"?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z","symbol_ids":["?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z"]}
+{"@id":"<lambda_b016f156097499cf06449bf0fa5513f3>::operator()","symbol_ids":["<lambda_b016f156097499cf06449bf0fa5513f3>::operator()"]}
 {"@id":"GdipGetCompositingMode","symbol_ids":["GdipGetCompositingMode","GdipGetFontSize","GdipGetFontStyle","GdipGetImageEncodersSize","GdipGetImageFlags","GdipGetImageHorizontalResolution","GdipGetImageVerticalResolution","GdipGetPropertyCount","GdipGetTextContrast","GdipGetTextRenderingHint","GdipIsClipEmpty"]}
 {"@id":"GetComputerNameExW","symbol_ids":["GetComputerNameExW"]}
 {"@id":"GetRegistryValueWithFallbackW","symbol_ids":["GetRegistryValueWithFallbackW"]}

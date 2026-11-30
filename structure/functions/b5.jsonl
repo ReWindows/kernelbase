@@ -1,3 +1,4 @@
+{"@id":"?GetRegKeyContainingValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAVRegistryKey@2@@Z","symbol_ids":["?GetRegKeyContainingValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAVRegistryKey@2@@Z","Common::StateSeparation::GetRegKeyContainingValue"]}
 {"@id":"?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z","symbol_ids":["?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z","ARI::Internal::GetStatusForUser"]}
 {"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z","symbol_ids":["?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"]}
 {"@id":"BaseFlushAppcompatCache","symbol_ids":["BaseFlushAppcompatCache"]}

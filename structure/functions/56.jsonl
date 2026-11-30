@@ -11,3 +11,4 @@
 {"@id":"RegSetKeyValueA","symbol_ids":["RegSetKeyValueA"]}
 {"@id":"UTFCPInfo","symbol_ids":["UTFCPInfo"]}
 {"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}
+{"@id":"ubrk_refreshUText","symbol_ids":["ubrk_refreshUText","ubrk_setUText"]}

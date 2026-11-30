@@ -14,6 +14,9 @@ pub struct ARI_DependencyMiniRepository { _opaque: [u8; 0] }
 pub struct ARI_DependencyMiniRepository__ALTERNATE_PATH { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ARI_DependencyMiniRepository__APPLICATION { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ARI_DependencyMiniRepository__DEPENDENCY_GRAPH { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -27,6 +30,9 @@ pub struct ARI_DependencyMiniRepository__MRT_RESOURCES { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ARI_DependencyMiniRepository__PACKAGE_IDENTITY { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ARI_DependencyMiniRepository__REDIRECTION_DLL { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ARI_DependencyMiniRepository__SECURITY_CONTEXT { _opaque: [u8; 0] }
@@ -113,6 +119,9 @@ pub struct Common_CryptoProvider { _opaque: [u8; 0] }
 pub struct Common_DirectoryTreeWalker { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Common_GenericMap_unsigned_short_const____unsigned_short_const { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Common_GlobalHeap { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -129,6 +138,9 @@ pub struct Common_Security { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_SidHelper { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_StateSeparation { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_String { _opaque: [u8; 0] }
@@ -228,9 +240,6 @@ pub struct StateManagerTelemetry { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct StateSpace { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct State_AutoPtrStateHeap_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct TrustLabelAceHelpers { _opaque: [u8; 0] }

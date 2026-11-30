@@ -16,6 +16,7 @@
 {"@id":"RestrictArguments","symbol_ids":["RestrictArguments"]}
 {"@id":"WNetSetLastErrorW","symbol_ids":["WNetSetLastErrorW"]}
 {"@id":"WTGetSignatureInfo","symbol_ids":["WTGetSignatureInfo"]}
+{"@id":"WebAuthNGetErrorName","symbol_ids":["WebAuthNGetErrorName"]}
 {"@id":"WriteConsoleOutputCharacterW","symbol_ids":["WriteConsoleOutputCharacterW"]}
 {"@id":"__imp_load_BasepCheckWinSaferRestrictions","symbol_ids":["__imp_load_BasepCheckWinSaferRestrictions"]}
 {"@id":"__imp_load_NtVdm64CreateProcessInternalW","symbol_ids":["__imp_load_NtVdm64CreateProcessInternalW"]}

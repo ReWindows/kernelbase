@@ -15,3 +15,4 @@
 {"@id":"RegOpenKeyExInternalW","symbol_ids":["RegOpenKeyExInternalW"]}
 {"@id":"SetClientTimeZoneInformation","symbol_ids":["SetClientTimeZoneInformation"]}
 {"@id":"WSAStartup","symbol_ids":["WSAStartup"]}
+{"@id":"ubrk_openRules","symbol_ids":["ubrk_openRules"]}

@@ -12,4 +12,6 @@
 {"@id":"GetFileVersionInfoSizeExW","symbol_ids":["GetFileVersionInfoSizeExW"]}
 {"@id":"Internal_EnumDateFormats","symbol_ids":["Internal_EnumDateFormats"]}
 {"@id":"PrivateExtractIconsW","symbol_ids":["PrivateExtractIconsW"]}
+{"@id":"SetProcessValidCallTargetsSection","symbol_ids":["SetProcessValidCallTargetsSection"]}
 {"@id":"StrCmpLogicalW","symbol_ids":["StrCmpLogicalW"]}
+{"@id":"ubrk_setText","symbol_ids":["ubrk_setText"]}

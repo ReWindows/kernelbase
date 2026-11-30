@@ -9,10 +9,12 @@
 {"@id":"AreThereVisibleShutdownScriptsInternal","symbol_ids":["AreThereVisibleShutdownScriptsInternal"]}
 {"@id":"BasepCopyCompression","symbol_ids":["BasepCopyCompression"]}
 {"@id":"BasepGetModuleHandleExW","symbol_ids":["BasepGetModuleHandleExW"]}
+{"@id":"CalendarIdFromString","symbol_ids":["CalendarIdFromString"]}
 {"@id":"CreateProcessInternalA$filt$0","symbol_ids":["CreateProcessInternalA$filt$0"]}
 {"@id":"DestroyLocNameHashTable","symbol_ids":["DestroyLocNameHashTable"]}
 {"@id":"FreeSid","symbol_ids":["FreeSid"]}
 {"@id":"MinSortChangeCase","symbol_ids":["MinSortChangeCase"]}
 {"@id":"NlsIsDll","symbol_ids":["NlsIsDll"]}
 {"@id":"SleepEx$fin$0","symbol_ids":["SleepEx$fin$0"]}
+{"@id":"TelpReadUsersPolicySetting","symbol_ids":["TelpReadUsersPolicySetting"]}
 {"@id":"WdiGetResult","symbol_ids":["WdiGetResult"]}

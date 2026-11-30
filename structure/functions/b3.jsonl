@@ -1,4 +1,5 @@
-{"@id":"?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"]}
+{"@id":"<lambda_d8b028ba3444d213739e7cc09140c849>::operator()","symbol_ids":["<lambda_d8b028ba3444d213739e7cc09140c849>::operator()"]}
+{"@id":"?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","StateChangeNotification::WriteStateName"]}
 {"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z"]}
 {"@id":"BasepInitializeFindFileHandle","symbol_ids":["BasepInitializeFindFileHandle"]}
 {"@id":"CharNextA#1","symbol_ids":["CharNextA"]}
@@ -7,6 +8,7 @@
 {"@id":"FindTimeZoneCache","symbol_ids":["FindTimeZoneCache"]}
 {"@id":"GetCurrentActCtx","symbol_ids":["GetCurrentActCtx"]}
 {"@id":"GetModuleBaseNameW","symbol_ids":["GetModuleBaseNameW","K32GetModuleBaseNameW"]}
+{"@id":"InitializeContext2","symbol_ids":["InitializeContext2"]}
 {"@id":"LCIEIsCurrentProcessInPrivateOverrideSet","symbol_ids":["LCIEIsCurrentProcessInPrivateOverrideSet","ToplHeapIsEmpty"]}
 {"@id":"LocalBaseRegCreateKey","symbol_ids":["LocalBaseRegCreateKey"]}
 {"@id":"NeedCurrentDirectoryForExePathA","symbol_ids":["NeedCurrentDirectoryForExePathA"]}

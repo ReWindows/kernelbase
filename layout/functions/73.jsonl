@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32336,"/size":94,"@id":"??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235936,"/size":32,"@id":"CreateMutexW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336432,"/size":48,"@id":"GetTickCount64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784352,"/size":144,"@id":"PathRemoveBlanksA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347596,"/size":244,"@id":"QueryValueInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49296,"/size":68,"@id":"StrCmpICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981616,"/size":20,"@id":"UrlEscapeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509159,"/size":137,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":933896,"/size":193,"@id":"<lambda_ae51460c218626b52ce943698ed1c3cc>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160236,"/size":132,"@id":"??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224096,"/size":32,"@id":"CreateMutexW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374816,"/size":48,"@id":"GetTickCount64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850288,"/size":144,"@id":"PathRemoveBlanksA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455936,"/size":240,"@id":"QueryValueInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378960,"/size":80,"@id":"StrCmpICW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060416,"/size":20,"@id":"UrlEscapeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556985,"/size":143,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}

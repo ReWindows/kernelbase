@@ -1,3 +1,4 @@
+{"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z","symbol_ids":["?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z","wil::Feature<__WilFeatureTraits_Feature_WldpDeveloperMode>::GetCachedFeatureEnabledState"]}
 {"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z","symbol_ids":["?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z","?GetObjectContext@@YAJPEAPEAUIObjectContext@@@Z"]}
 {"@id":"?IsSafe@@YAHGG@Z","symbol_ids":["?IsSafe@@YAHGG@Z"]}
 {"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z","symbol_ids":["?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"]}
@@ -10,6 +11,7 @@
 {"@id":"GetStringScripts","symbol_ids":["GetStringScripts"]}
 {"@id":"GetSystemMetadataPathForPackageFamily","symbol_ids":["GetSystemMetadataPathForPackageFamily"]}
 {"@id":"GetSystemWow64Directory2W","symbol_ids":["GetSystemWow64Directory2W"]}
+{"@id":"KGetAppModelStateSeparatedRegKeyPath","symbol_ids":["KGetAppModelStateSeparatedRegKeyPath"]}
 {"@id":"NetpSetLsaHandle","symbol_ids":["NetpSetLsaHandle"]}
 {"@id":"PathIsValidCharA","symbol_ids":["PathIsValidCharA"]}
 {"@id":"PathStripPathA","symbol_ids":["PathStripPathA"]}

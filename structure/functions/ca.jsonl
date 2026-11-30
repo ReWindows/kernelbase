@@ -1,4 +1,4 @@
-{"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z"]}
+{"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z","StateSpace::Create"]}
 {"@id":"?RecordReturn@details@wil@@YAHJ@Z","symbol_ids":["?RecordReturn@details@wil@@YAHJ@Z"]}
 {"@id":"?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z","symbol_ids":["?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z"]}
 {"@id":"BuildTrusteeWithSidA","symbol_ids":["BuildTrusteeWithSidA","BuildTrusteeWithSidW"]}
@@ -6,8 +6,8 @@
 {"@id":"FreeLibraryAndExitThread","symbol_ids":["FreeLibraryAndExitThread"]}
 {"@id":"GetModuleHandleExW","symbol_ids":["GetModuleHandleExW"]}
 {"@id":"GetNLSVersionEx","symbol_ids":["GetNLSVersionEx"]}
+{"@id":"GetUserDefaultCalendarId","symbol_ids":["GetUserDefaultCalendarId"]}
 {"@id":"LookupRedirectionNode","symbol_ids":["LookupRedirectionNode"]}
 {"@id":"NullTerminateRegExpandSzString","symbol_ids":["NullTerminateRegExpandSzString"]}
 {"@id":"PsspMapNtPriorityToWin32","symbol_ids":["PsspMapNtPriorityToWin32"]}
 {"@id":"SampWriteEventLog","symbol_ids":["SampWriteEventLog"]}
-{"@id":"wil_details_SetPropertyFlagCallback","symbol_ids":["wil_details_SetPropertyFlagCallback"]}

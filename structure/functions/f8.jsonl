@@ -7,6 +7,7 @@
 {"@id":"EnumPageFilesW","symbol_ids":["EnumPageFilesW","K32EnumPageFilesW"]}
 {"@id":"GetClientTimeZoneInformation","symbol_ids":["GetClientTimeZoneInformation"]}
 {"@id":"GetDateFormatEx","symbol_ids":["GetDateFormatEx"]}
+{"@id":"GetDiskSpaceInformationW","symbol_ids":["GetDiskSpaceInformationW"]}
 {"@id":"GetUserDefaultUILanguage","symbol_ids":["GetUserDefaultUILanguage"]}
 {"@id":"LoadStringBaseExW","symbol_ids":["LoadStringBaseExW"]}
 {"@id":"NetpManageMachineSecret2","symbol_ids":["NetpManageMachineSecret2","NetpSetLsaPrimaryDomain"]}

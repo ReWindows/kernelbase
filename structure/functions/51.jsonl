@@ -1,4 +1,4 @@
-{"@id":"?BlendParts@@YAXPEAU_UrlParts@@00@Z","symbol_ids":["?BlendParts@@YAXPEAU_UrlParts@@00@Z"]}
+{"@id":"?BlendParts@@YAXPEAU_UrlParts@@00@Z","symbol_ids":["?BlendParts@@YAXPEAU_UrlParts@@00@Z","BlendParts"]}
 {"@id":"?ResetState@StateSpace@@QEAAJXZ","symbol_ids":["?ResetState@StateSpace@@QEAAJXZ"]}
 {"@id":"BuildSubSysCommandLine","symbol_ids":["BuildSubSysCommandLine"]}
 {"@id":"CompareStringOrdinalNullTerminated","symbol_ids":["CompareStringOrdinalNullTerminated"]}

@@ -10,6 +10,7 @@
 {"@id":"PcwEnumerateInstances","symbol_ids":["PcwEnumerateInstances"]}
 {"@id":"QuirkIsEnabledForProcess","symbol_ids":["QuirkIsEnabledForProcess"]}
 {"@id":"RegQueryMultipleValuesA","symbol_ids":["RegQueryMultipleValuesA"]}
+{"@id":"SetUserOverrideSparse","symbol_ids":["SetUserOverrideSparse"]}
 {"@id":"StmInitialize","symbol_ids":["StmInitialize"]}
 {"@id":"UrlGetPartA","symbol_ids":["UrlGetPartA"]}
 {"@id":"__imp_load_BaseWriteErrorElevationRequiredEvent","symbol_ids":["__imp_load_BaseWriteErrorElevationRequiredEvent"]}

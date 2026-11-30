@@ -12,4 +12,5 @@
 {"@id":"UpdatePackageStatusForUserSid","symbol_ids":["UpdatePackageStatusForUserSid"]}
 {"@id":"UuidCreate","symbol_ids":["UuidCreate","UuidCreateSequential"]}
 {"@id":"WriteConsoleA","symbol_ids":["WriteConsoleA"]}
+{"@id":"_ResizePseudoConsole","symbol_ids":["_ResizePseudoConsole"]}
 {"@id":"__imp_load_DsGetDomainControllerInfoWWorker","symbol_ids":["__imp_load_DsGetDomainControllerInfoWWorker"]}

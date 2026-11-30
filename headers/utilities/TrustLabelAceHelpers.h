@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 5 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 6 member(s).
 class TrustLabelAceHelpers {
 public:
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetWindowsPplTrustLabelSid@TrustLabelAceHelpers@@SAJPEAPEAX@Z
+    static long GetWindowsPplTrustLabelSid(void * *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsFileSystemObjectTrustable@TrustLabelAceHelpers@@SAJPEBGPEAX_N22PEA_N@Z
     static long IsFileSystemObjectTrustable(unsigned short const *, void *, bool, bool, bool, bool *);

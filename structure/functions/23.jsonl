@@ -7,6 +7,7 @@
 {"@id":"SetConsoleCursorInfo","symbol_ids":["SetConsoleCursorInfo"]}
 {"@id":"UnregisterStateLock","symbol_ids":["UnregisterStateLock"]}
 {"@id":"VerpCheckBlock16","symbol_ids":["VerpCheckBlock16"]}
+{"@id":"VidOpenStatisticsHandle","symbol_ids":["VidOpenStatisticsHandle"]}
 {"@id":"WriteConsoleOutputA","symbol_ids":["WriteConsoleOutputA"]}
 {"@id":"__imp_load_BaseCheckElevation","symbol_ids":["__imp_load_BaseCheckElevation"]}
 {"@id":"hwprintf","symbol_ids":["hwprintf"]}

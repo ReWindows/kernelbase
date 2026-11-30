@@ -1,6 +1,7 @@
 {"@id":"?WerpRegisterMemoryBlockInternal@@YAJPEAXKH@Z","symbol_ids":["?WerpRegisterMemoryBlockInternal@@YAJPEAXKH@Z","WerpRegisterMemoryBlockInternal"]}
 {"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
 {"@id":"AddAccessAllowedAceEx","symbol_ids":["AddAccessAllowedAceEx"]}
+{"@id":"BasepGetNtdllRtlUserFiberStartAddress","symbol_ids":["BasepGetNtdllRtlUserFiberStartAddress"]}
 {"@id":"DelayLoadFailureHookLookup","symbol_ids":["DelayLoadFailureHookLookup"]}
 {"@id":"FreeGPOListInternalW","symbol_ids":["FreeGPOListInternalW"]}
 {"@id":"GetStateFolder","symbol_ids":["GetStateFolder"]}
@@ -11,3 +12,4 @@
 {"@id":"TdhGetPropertySize","symbol_ids":["TdhGetPropertySize"]}
 {"@id":"WerpGetRecoveryRoutine","symbol_ids":["WerpGetRecoveryRoutine"]}
 {"@id":"htonl","symbol_ids":["htonl","ntohl"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_f889e8bdd24e6cca06d7007ad2fd0f0e> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_f889e8bdd24e6cca06d7007ad2fd0f0e> >::NotifyFailure"]}

@@ -6,6 +6,7 @@
 {"@id":"CheckGroupPolicyEnabled","symbol_ids":["CheckGroupPolicyEnabled"]}
 {"@id":"GetCurrentThread","symbol_ids":["GetCurrentThread"]}
 {"@id":"GetLookasidePathMachine","symbol_ids":["GetLookasidePathMachine"]}
+{"@id":"GetProposedScaleFactorForWindow","symbol_ids":["GetProposedScaleFactorForWindow"]}
 {"@id":"IsTokenForChildAppContainer","symbol_ids":["IsTokenForChildAppContainer"]}
 {"@id":"LogRuntimeRegOpenCurrentUserError","symbol_ids":["LogRuntimeRegOpenCurrentUserError"]}
 {"@id":"PathIsFileSpecW","symbol_ids":["PathIsFileSpecW"]}

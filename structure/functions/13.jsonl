@@ -1,4 +1,5 @@
 {"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_SuspendPerAppBroker@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z","symbol_ids":["?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_SuspendPerAppBroker@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z"]}
+{"@id":"?GetIsStateSeparationEnabled@StateSeparation@Common@@SAJPEA_N@Z","symbol_ids":["?GetIsStateSeparationEnabled@StateSeparation@Common@@SAJPEA_N@Z"]}
 {"@id":"?Return_Win32Msg@in1diag3@details@wil@@YAJPEAXIPEBDK1ZZ","symbol_ids":["?Return_Win32Msg@in1diag3@details@wil@@YAJPEAXIPEBDK1ZZ"]}
 {"@id":"AllocatePredefinedHandleUnit","symbol_ids":["AllocatePredefinedHandleUnit"]}
 {"@id":"CharUpperW","symbol_ids":["CharUpperW"]}

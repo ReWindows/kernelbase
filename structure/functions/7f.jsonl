@@ -7,7 +7,6 @@
 {"@id":"IdnToNameprepUnicode","symbol_ids":["IdnToNameprepUnicode"]}
 {"@id":"IsActivateActCtxWorkerPresent","symbol_ids":["IsActivateActCtxWorkerPresent","IsAddRefActCtxWorkerPresent","IsCreateActCtxWWorkerPresent","IsDeactivateActCtxWorkerPresent","IsFindActCtxSectionGuidWorkerPresent","IsFindActCtxSectionStringWWorkerPresent","IsGetCurrentActCtxWorkerPresent","IsQueryActCtxSettingsWWorkerPresent","IsQueryActCtxWWorkerPresent","IsReleaseActCtxWorkerPresent","IsZombifyActCtxWorkerPresent"]}
 {"@id":"MapFullKana","symbol_ids":["MapFullKana"]}
-{"@id":"McGenEventWriteUM","symbol_ids":["McGenEventWriteUM"]}
 {"@id":"PackageFamilyNameFromProductId","symbol_ids":["PackageFamilyNameFromProductId"]}
 {"@id":"PathCchAddExtension","symbol_ids":["PathCchAddExtension"]}
 {"@id":"PerfSetULongLongCounterValue","symbol_ids":["PerfSetULongLongCounterValue"]}

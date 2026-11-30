@@ -1,4 +1,5 @@
-{"@id":"?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z","symbol_ids":["?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z"]}
+{"@id":"<lambda_e9031a1215792be4ca9d7b82e83d34fb>::operator()","symbol_ids":["<lambda_e9031a1215792be4ca9d7b82e83d34fb>::operator()"]}
+{"@id":"?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z","symbol_ids":["?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z","AppContainerRegistration::RegisterSid"]}
 {"@id":"CanBrokerForceForeground","symbol_ids":["CanBrokerForceForeground"]}
 {"@id":"CheckTokenMembershipEx","symbol_ids":["CheckTokenMembershipEx"]}
 {"@id":"ConvertPerformanceCounterToAuxiliaryCounter","symbol_ids":["ConvertPerformanceCounterToAuxiliaryCounter"]}

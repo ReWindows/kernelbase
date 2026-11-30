@@ -1,5 +1,4 @@
-{"@id":"?GetCapacity@StringBuffer@Common@@QEBAKXZ","symbol_ids":["?GetCapacity@StringBuffer@Common@@QEBAKXZ"]}
-{"@id":"?PackageIdBasicFromFamilyName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGIPEAIPEAE@Z","symbol_ids":["?PackageIdBasicFromFamilyName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGIPEAIPEAE@Z"]}
+{"@id":"?PackageIdBasicFromFamilyName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGIPEAIPEAE@Z","symbol_ids":["?PackageIdBasicFromFamilyName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGIPEAIPEAE@Z","ARI::Identity::Convert<unsigned short,unsigned short * __ptr64,unsigned short const * __ptr64,PACKAGE_ID>::PackageIdBasicFromFamilyName"]}
 {"@id":"ApiSetQueryApiSetPresence","symbol_ids":["ApiSetQueryApiSetPresence"]}
 {"@id":"AppPolicyGetCreateFileAccess","symbol_ids":["AppPolicyGetCreateFileAccess"]}
 {"@id":"BasepIsProcessLongPathAwareByGlobalOverride","symbol_ids":["BasepIsProcessLongPathAwareByGlobalOverride"]}
@@ -7,5 +6,6 @@
 {"@id":"LocalBaseRegLoadKey","symbol_ids":["LocalBaseRegLoadKey"]}
 {"@id":"LresultFromObject","symbol_ids":["LresultFromObject"]}
 {"@id":"LsCreateLine","symbol_ids":["LsCreateLine"]}
+{"@id":"RtlStringCchCopyW","symbol_ids":["RtlStringCchCopyW"]}
 {"@id":"StrCSpnIA","symbol_ids":["StrCSpnIA"]}
 {"@id":"StrIsIntlEqualA","symbol_ids":["StrIsIntlEqualA"]}

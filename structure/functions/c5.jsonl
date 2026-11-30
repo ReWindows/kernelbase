@@ -1,6 +1,7 @@
+{"@id":"??0ThreadFailureCallbackHolder@details@wil@@QEAA@PEAUIFailureCallback@12@PEAUCallContextInfo@2@_N@Z","symbol_ids":["??0ThreadFailureCallbackHolder@details@wil@@QEAA@PEAUIFailureCallback@12@PEAUCallContextInfo@2@_N@Z"]}
 {"@id":"?ApplicationUserModelIdFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z","symbol_ids":["?ApplicationUserModelIdFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"]}
 {"@id":"?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z","symbol_ids":["?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"]}
-{"@id":"?UpdateStatusForUser@Internal@ARI@@YAJPEAXPEBGII@Z","symbol_ids":["?UpdateStatusForUser@Internal@ARI@@YAJPEAXPEBGII@Z"]}
+{"@id":"?UpdateStatusForUser@Internal@ARI@@YAJPEAXPEBGII@Z","symbol_ids":["?UpdateStatusForUser@Internal@ARI@@YAJPEAXPEBGII@Z","ARI::Internal::UpdateStatusForUser"]}
 {"@id":"?_SetStr@ShStrW@@AEAAJPEBGK@Z","symbol_ids":["?_SetStr@ShStrW@@AEAAJPEBGK@Z","ShStrW::_SetStr"]}
 {"@id":"AppCache_BrowserQuota_GetAppCacheUsage","symbol_ids":["AppCache_BrowserQuota_GetAppCacheUsage","DCompositionCreateCrossDeviceVisual"]}
 {"@id":"BasepTrackDataFileHandle","symbol_ids":["BasepTrackDataFileHandle"]}
@@ -23,3 +24,4 @@
 {"@id":"WSCSetApplicationCategory","symbol_ids":["WSCSetApplicationCategory"]}
 {"@id":"WerpRegisterMetadata$fin$0","symbol_ids":["WerpRegisterMetadata$fin$0"]}
 {"@id":"__imp_load_DsCrackNamesWWorker","symbol_ids":["__imp_load_DsCrackNamesWWorker"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_b7248510f069b4c9b93f7e8525679afb> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_b7248510f069b4c9b93f7e8525679afb> >::NotifyFailure"]}

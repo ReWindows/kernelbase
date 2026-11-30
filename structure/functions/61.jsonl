@@ -15,6 +15,7 @@
 {"@id":"RegEnumKeyExA#1","symbol_ids":["RegEnumKeyExA"]}
 {"@id":"RemoveScriptFromLocaleName","symbol_ids":["RemoveScriptFromLocaleName"]}
 {"@id":"RtlUnhandledExceptionFilter","symbol_ids":["RtlUnhandledExceptionFilter"]}
+{"@id":"ValidateNumericalRange","symbol_ids":["ValidateNumericalRange"]}
 {"@id":"WSAAccept","symbol_ids":["WSAAccept"]}
 {"@id":"__imp_load_RemoteRegQueryValueWrapper","symbol_ids":["__imp_load_RemoteRegQueryValueWrapper"]}
 {"@id":"__imp_load_TermsrvRestoreKey","symbol_ids":["__imp_load_TermsrvRestoreKey"]}

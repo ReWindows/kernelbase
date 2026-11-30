@@ -1,4 +1,3 @@
-{"@id":"<lambda_24a93adca4f78f1d8ceca287db5f9e42>::operator()","symbol_ids":["<lambda_24a93adca4f78f1d8ceca287db5f9e42>::operator()"]}
 {"@id":"?DoesPackageMeetTheFilters@ReservedForLocalUse@@YAJPEAUHKEY__@@PEBGIPEAI@Z","symbol_ids":["?DoesPackageMeetTheFilters@ReservedForLocalUse@@YAJPEAUHKEY__@@PEBGIPEAI@Z"]}
 {"@id":"?Encode@Guid@Common@@SAJPEBU_GUID@@PEAEKPEAK@Z","symbol_ids":["?Encode@Guid@Common@@SAJPEBU_GUID@@PEAEKPEAK@Z"]}
 {"@id":"?Setup@URL@@QEAAXPEBGK@Z","symbol_ids":["?Setup@URL@@QEAAXPEBGK@Z"]}
@@ -9,6 +8,7 @@
 {"@id":"GetLocaleInfoNativeDigits","symbol_ids":["GetLocaleInfoNativeDigits"]}
 {"@id":"GetUserInfoWord","symbol_ids":["GetUserInfoWord"]}
 {"@id":"InstallELAMCertificateInfo","symbol_ids":["InstallELAMCertificateInfo"]}
+{"@id":"LocalBaseRegFlushKey","symbol_ids":["LocalBaseRegFlushKey"]}
 {"@id":"RevertToSelf","symbol_ids":["RevertToSelf"]}
 {"@id":"RtlpGetLastBias","symbol_ids":["RtlpGetLastBias"]}
 {"@id":"SHDefWindowProc","symbol_ids":["SHDefWindowProc","SHSendMessageBroadcastW"]}

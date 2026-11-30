@@ -1,4 +1,5 @@
 {"@id":"?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGH@Z","symbol_ids":["?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGH@Z","ARI::ProcessPackageGraphEntry::Attach"]}
+{"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z","symbol_ids":["?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"]}
 {"@id":"?IsValidExtensionWorker@@YA_NPEBG@Z","symbol_ids":["?IsValidExtensionWorker@@YA_NPEBG@Z"]}
 {"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z","symbol_ids":["?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"]}
 {"@id":"?_FindFileByPath@@YAJPEBGPEAPEAU_WER_GATHER@@1@Z","symbol_ids":["?_FindFileByPath@@YAJPEBGPEAPEAU_WER_GATHER@@1@Z","_FindFileByPath"]}
@@ -6,6 +7,7 @@
 {"@id":"AppModelPolicy_GetPolicy_Internal","symbol_ids":["AppModelPolicy_GetPolicy_Internal"]}
 {"@id":"BasepAllowProduceDirtyPagesOnCsvFs","symbol_ids":["BasepAllowProduceDirtyPagesOnCsvFs"]}
 {"@id":"BasepCopyGetChunkInfo","symbol_ids":["BasepCopyGetChunkInfo"]}
+{"@id":"BasepCreateDispositionToWin32","symbol_ids":["BasepCreateDispositionToWin32"]}
 {"@id":"CopyOffloadUpdateCache","symbol_ids":["CopyOffloadUpdateCache"]}
 {"@id":"CreateLocaleHashNode","symbol_ids":["CreateLocaleHashNode"]}
 {"@id":"CreateTransientParentChain","symbol_ids":["CreateTransientParentChain"]}

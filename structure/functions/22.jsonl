@@ -1,7 +1,7 @@
 {"@id":"?BuildPath@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildPath@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z","BuildPath"]}
 {"@id":"?DtcGetTransactionManagerExW@@YAJPEAG0AEBU_GUID@@KPEAXPEAPEAX@Z","symbol_ids":["?DtcGetTransactionManagerExW@@YAJPEAG0AEBU_GUID@@KPEAXPEAPEAX@Z"]}
 {"@id":"?GetPublisher@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ","symbol_ids":["?GetPublisher@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"]}
-{"@id":"?MapDayMonthToDword@@YAKPEBD@Z","symbol_ids":["?MapDayMonthToDword@@YAKPEBD@Z"]}
+{"@id":"?MapDayMonthToDword@@YAKPEBD@Z","symbol_ids":["?MapDayMonthToDword@@YAKPEBD@Z","MapDayMonthToDword"]}
 {"@id":"?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z","symbol_ids":["?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z"]}
 {"@id":"BaseRegReleaseKeySemantics","symbol_ids":["BaseRegReleaseKeySemantics"]}
 {"@id":"BasepCreateTokenFromLowboxToken","symbol_ids":["BasepCreateTokenFromLowboxToken"]}

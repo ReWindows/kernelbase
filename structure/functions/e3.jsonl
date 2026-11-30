@@ -1,7 +1,7 @@
 {"@id":"?GetAppUserModelId@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z","symbol_ids":["?GetAppUserModelId@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z"]}
 {"@id":"?ReportFailure_NtStatusMsg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J1PEAD@Z","symbol_ids":["?ReportFailure_NtStatusMsg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J1PEAD@Z"]}
 {"@id":"AddAccessDeniedObjectAce","symbol_ids":["AddAccessDeniedObjectAce"]}
-{"@id":"CoInternetCanonicalizeIUri","symbol_ids":["CoInternetCanonicalizeIUri"]}
+{"@id":"CoInternetCanonicalizeIUri","symbol_ids":["CoInternetCanonicalizeIUri","CoInternetCanonicalizeIUriEdge"]}
 {"@id":"GetFileVersionInfoSizeA","symbol_ids":["GetFileVersionInfoSizeA"]}
 {"@id":"IsResourceManagerQueueIsResourceReferencePresent","symbol_ids":["IsResourceManagerQueueIsResourceReferencePresent"]}
 {"@id":"IsWow64Process2","symbol_ids":["IsWow64Process2"]}

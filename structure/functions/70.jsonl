@@ -1,4 +1,4 @@
-{"@id":"<lambda_84dc96db39092c0b5ff14f0525a70434>::operator()","symbol_ids":["<lambda_84dc96db39092c0b5ff14f0525a70434>::operator()"]}
+{"@id":"<lambda_775f83007c9fe9420d4fb29af856a389>::operator()","symbol_ids":["<lambda_775f83007c9fe9420d4fb29af856a389>::operator()"]}
 {"@id":"??$Allocate@E@ARI@@YAPEAE_K@Z","symbol_ids":["??$Allocate@E@ARI@@YAPEAE_K@Z"]}
 {"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ","symbol_ids":["?GetCurrentModuleName@details@wil@@YAPEBDXZ"]}
 {"@id":"?GetHResultFromError@Common@@YAJK@Z","symbol_ids":["?GetHResultFromError@Common@@YAJK@Z"]}
@@ -6,6 +6,7 @@
 {"@id":"AddConsoleAliasA","symbol_ids":["AddConsoleAliasA"]}
 {"@id":"ConsoleCleanupConnectionState","symbol_ids":["ConsoleCleanupConnectionState"]}
 {"@id":"DaxLookasideOpenImpl","symbol_ids":["DaxLookasideOpenImpl"]}
+{"@id":"EdpGetEdpEnforcementLevel2","symbol_ids":["EdpGetEdpEnforcementLevel2"]}
 {"@id":"GetCIMSSM","symbol_ids":["GetCIMSSM"]}
 {"@id":"GetCurrentPackageSecurityContext","symbol_ids":["GetCurrentPackageSecurityContext"]}
 {"@id":"GetMBDefault","symbol_ids":["GetMBDefault"]}

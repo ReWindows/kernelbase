@@ -1,7 +1,7 @@
-{"@id":"??1?$unique_ptr@VStateChangeNotification@@U?$default_delete@VStateChangeNotification@@@wistd@@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@VStateChangeNotification@@U?$default_delete@VStateChangeNotification@@@wistd@@@wistd@@QEAA@XZ"]}
 {"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z","symbol_ids":["?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z","Common::CryptoProvider::Create"]}
 {"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z","symbol_ids":["?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"]}
 {"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetSharedLocalFolder"]}
+{"@id":"?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","AppContainerRegistration::LookupDisplayName"]}
 {"@id":"AppModelStateManagerCleanup","symbol_ids":["AppModelStateManagerCleanup"]}
 {"@id":"FindFirstChangeNotificationW","symbol_ids":["FindFirstChangeNotificationW"]}
 {"@id":"GetPackageFullName","symbol_ids":["GetPackageFullName"]}
@@ -10,3 +10,5 @@
 {"@id":"PathCommonPrefixA","symbol_ids":["PathCommonPrefixA"]}
 {"@id":"RegCloseKey","symbol_ids":["RegCloseKey"]}
 {"@id":"WriteConsoleOutputInternal","symbol_ids":["WriteConsoleOutputInternal"]}
+{"@id":"ubrk_open","symbol_ids":["ubrk_open","ubrk_openBinaryRules"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_ed1f4c892dd41f5484e429e3085cd1c8> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_ed1f4c892dd41f5484e429e3085cd1c8> >::NotifyFailure"]}

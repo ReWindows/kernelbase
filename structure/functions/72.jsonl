@@ -1,8 +1,8 @@
 {"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z","BuildUrl"]}
-{"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z","symbol_ids":["?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z","AppContainerRegistration::IsChildAppContainerSid"]}
 {"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z","symbol_ids":["?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"]}
 {"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z","CreateProcessExtensions::PreCreationExtension"]}
 {"@id":"?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ","symbol_ids":["?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"]}
+{"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z","symbol_ids":["?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z"]}
 {"@id":"BasepCopyFileExW$fin$0","symbol_ids":["BasepCopyFileExW$fin$0"]}
 {"@id":"CheckTokenCapability","symbol_ids":["CheckTokenCapability"]}
 {"@id":"DeletePackageFullName","symbol_ids":["DeletePackageFullName"]}
@@ -18,6 +18,5 @@
 {"@id":"ShellEnableFriendlyUI","symbol_ids":["ShellEnableFriendlyUI","ShellEnableMultipleUsers","ShellEnableRemoteConnections"]}
 {"@id":"UrlFixupW","symbol_ids":["UrlFixupW"]}
 {"@id":"Wow64pNtCreateKeyInternal","symbol_ids":["Wow64pNtCreateKeyInternal"]}
-{"@id":"`anonymous namespace'::CleanupContextForChildProcess#1","symbol_ids":["`anonymous namespace'::CleanupContextForChildProcess"]}
 {"@id":"doexit$fin$0","symbol_ids":["doexit$fin$0"]}
 {"@id":"lstrlen","symbol_ids":["lstrlen","lstrlenA"]}

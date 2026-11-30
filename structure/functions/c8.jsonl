@@ -2,6 +2,7 @@
 {"@id":"ConsoleCreateHandle","symbol_ids":["ConsoleCreateHandle"]}
 {"@id":"ConsoleIsCallerInLowbox","symbol_ids":["ConsoleIsCallerInLowbox"]}
 {"@id":"CopyOffloadIncapableStatus","symbol_ids":["CopyOffloadIncapableStatus"]}
+{"@id":"D3D10CreateDeviceAndSwapChain1","symbol_ids":["D3D10CreateDeviceAndSwapChain1"]}
 {"@id":"EnumDeviceDrivers","symbol_ids":["EnumDeviceDrivers","K32EnumDeviceDrivers"]}
 {"@id":"ExpungeConsoleCommandHistoryInternal","symbol_ids":["ExpungeConsoleCommandHistoryInternal"]}
 {"@id":"ImpersonateNamedPipeClient","symbol_ids":["ImpersonateNamedPipeClient"]}

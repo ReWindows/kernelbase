@@ -16,5 +16,6 @@
 {"@id":"PostQueuedCompletionStatus","symbol_ids":["PostQueuedCompletionStatus"]}
 {"@id":"QsortStringcompareFunc","symbol_ids":["QsortStringcompareFunc"]}
 {"@id":"SampDeriveMostBasicDsClass","symbol_ids":["SampDeriveMostBasicDsClass","SetHandleCount"]}
+{"@id":"SetUserInfo","symbol_ids":["SetUserInfo"]}
 {"@id":"_ExpandRegString","symbol_ids":["_ExpandRegString"]}
 {"@id":"__imp_load_BaseCheckAppcompatCacheWorker","symbol_ids":["__imp_load_BaseCheckAppcompatCacheWorker"]}

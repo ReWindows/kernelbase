@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 15 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 16 member(s).
 class StateAtom {
 public:
     // Category: Method | Source: PDB Internal
@@ -41,6 +41,9 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z
     long FindSetting(unsigned short const *, StateAtomSetting * *) const;
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z
+    long ReadSetting(unsigned short const *, int *, unsigned int *, void const * *) const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReserveBuffer@StateAtom@@IEAAJI@Z
     long ReserveBuffer(unsigned int);

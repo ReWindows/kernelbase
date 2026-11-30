@@ -5,7 +5,6 @@
 {"@id":"FreeConsole","symbol_ids":["FreeConsole"]}
 {"@id":"GetFileInformationByHandle","symbol_ids":["GetFileInformationByHandle"]}
 {"@id":"HeapValidate","symbol_ids":["HeapValidate"]}
-{"@id":"IsGuidNull","symbol_ids":["IsGuidNull"]}
 {"@id":"IsSideloadingEnabled","symbol_ids":["IsSideloadingEnabled"]}
 {"@id":"OverrideRoamingDataModificationTimesInRange","symbol_ids":["OverrideRoamingDataModificationTimesInRange"]}
 {"@id":"PackageFamilyNameFromId","symbol_ids":["PackageFamilyNameFromId"]}

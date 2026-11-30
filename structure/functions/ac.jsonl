@@ -1,9 +1,10 @@
-{"@id":"??I?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAPEAPEAUHKEY__@@XZ","symbol_ids":["??I?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAPEAPEAUHKEY__@@XZ"]}
+{"@id":"?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEBU_GUID@@PEAX11KPEAKPEAPEAXPEAG@Z","symbol_ids":["?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEBU_GUID@@PEAX11KPEAKPEAPEAXPEAG@Z","AppContainerRegistration::CreateAppContainerKeySecurityDescriptor"]}
 {"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","symbol_ids":["?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","FormUrlCombineResultW"]}
 {"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z","symbol_ids":["?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z","AppIntegrityExtensions::GenerateListOfPackagesToValidate"]}
 {"@id":"DestroyPrivateObjectSecurity","symbol_ids":["DestroyPrivateObjectSecurity"]}
-{"@id":"DsLogEntry","symbol_ids":["DsLogEntry","NlaAddToTypeSet","TracePrintfA","TracePrintfW"]}
+{"@id":"DsLogEntry","symbol_ids":["DsLogEntry","NlaAddToPluginRequests","NlaAddToTypeSet","NlaComposeNetSignature","NlaDecomposeNetSignature","TracePrintfA","TracePrintfW"]}
 {"@id":"FindNextStreamW","symbol_ids":["FindNextStreamW"]}
+{"@id":"GetCalendarNameForId","symbol_ids":["GetCalendarNameForId"]}
 {"@id":"GetConsoleWindow","symbol_ids":["GetConsoleWindow"]}
 {"@id":"GetIsEdpEnabled","symbol_ids":["GetIsEdpEnabled"]}
 {"@id":"IdnToUnicode","symbol_ids":["IdnToUnicode"]}

@@ -1,12 +1,11 @@
 {"@id":"?EnumerateSettingNodes@StateAtom@@QEBAJPEAUtag_STATE_ENUM_ITEM@@PEAI@Z","symbol_ids":["?EnumerateSettingNodes@StateAtom@@QEBAJPEAUtag_STATE_ENUM_ITEM@@PEAI@Z","StateAtom::EnumerateSettingNodes"]}
 {"@id":"?GetPublisherCacheFolder@StateSpace@@QEAAJPEBGPEAGPEAI@Z","symbol_ids":["?GetPublisherCacheFolder@StateSpace@@QEAAJPEBGPEAGPEAI@Z"]}
-{"@id":"?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z","symbol_ids":["?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z"]}
+{"@id":"?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z","symbol_ids":["?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z","Common::ImpersonationContext::GetThreadImpersonationToken"]}
 {"@id":"?Insert@StringBuilder@Common@@QEAAJKK@Z","symbol_ids":["?Insert@StringBuilder@Common@@QEAAJKK@Z","Common::StringBuilder::Insert"]}
 {"@id":"?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z","symbol_ids":["?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"]}
 {"@id":"?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"AppXGetDevelopmentMode","symbol_ids":["AppXGetDevelopmentMode"]}
 {"@id":"BasepGetFileNameInformation","symbol_ids":["BasepGetFileNameInformation"]}
-{"@id":"CoreUICreateDuplicateWindowFactory","symbol_ids":["CoreUICreateDuplicateWindowFactory","CreateUriWithFragment","ShowModelessHTMLDialog","WSDCreateDeviceHost2","WSDCreateDeviceHostAdvanced","WSDCreateDeviceProxyAdvanced","WSDCreateMetadataAgent","WSDGenerateFaultEx"]}
 {"@id":"DestroyCodePageHashTable","symbol_ids":["DestroyCodePageHashTable"]}
 {"@id":"GetConsoleScreenBufferInfo","symbol_ids":["GetConsoleScreenBufferInfo"]}
 {"@id":"GetCustomAccentPath","symbol_ids":["GetCustomAccentPath"]}
@@ -24,3 +23,4 @@
 {"@id":"WTSFreeMemory","symbol_ids":["WTSFreeMemory"]}
 {"@id":"__imp_load_AppxValidatePackages","symbol_ids":["__imp_load_AppxValidatePackages"]}
 {"@id":"__imp_load_TermsrvCreateRegEntry","symbol_ids":["__imp_load_TermsrvCreateRegEntry"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >::~ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >::~ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >"]}

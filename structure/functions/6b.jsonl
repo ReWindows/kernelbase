@@ -1,4 +1,5 @@
 {"@id":"BuildImpersonateTrusteeA","symbol_ids":["BuildImpersonateTrusteeA","BuildImpersonateTrusteeW"]}
+{"@id":"D3D11On12CreateDevice","symbol_ids":["D3D11On12CreateDevice"]}
 {"@id":"DeleteAce","symbol_ids":["DeleteAce"]}
 {"@id":"DeleteExtValue","symbol_ids":["DeleteExtValue"]}
 {"@id":"GdipBitmapApplyEffect","symbol_ids":["GdipBitmapApplyEffect","GdipCreateFont"]}

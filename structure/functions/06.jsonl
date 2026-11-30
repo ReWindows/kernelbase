@@ -13,4 +13,4 @@
 {"@id":"PcwCompleteNotification","symbol_ids":["PcwCompleteNotification"]}
 {"@id":"SignalObjectAndWait","symbol_ids":["SignalObjectAndWait"]}
 {"@id":"ValStateUpdate","symbol_ids":["ValStateUpdate"]}
-{"@id":"ext_ms_win_resources_languageoverlay_l1_1_0_IsLanguageOverlayBlockedByPolicy","symbol_ids":["ext_ms_win_resources_languageoverlay_l1_1_0_IsLanguageOverlayBlockedByPolicy"]}
+{"@id":"ext_ms_win_resources_languageoverlay_l1_1_0_IsLanguageOverlayBlockedByPolicy","symbol_ids":["ext_ms_win_resources_languageoverlay_l1_1_0_IsLanguageOverlayBlockedByPolicy","ext_ms_win_resources_languageoverlay_l1_1_1_IsLanguageOverlayBlockedByPolicy"]}

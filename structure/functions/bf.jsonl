@@ -12,5 +12,6 @@
 {"@id":"WTSCreateListenerA","symbol_ids":["WTSCreateListenerA","WTSCreateListenerW","WTSEnableChildSessions","WTSEnumerateListenersA","WTSEnumerateListenersW","WTSEnumerateProcessesExA","WTSEnumerateProcessesExW","WTSFreeMemoryExA","WTSFreeMemoryExW","WTSGetChildSessionId","WTSGetListenerSecurityA","WTSGetListenerSecurityW","WTSIsChildSessionsEnabled","WTSLogoffSession","WTSOpenServerA","WTSOpenServerExA","WTSOpenServerExW","WTSOpenServerW","WTSQueryListenerConfigA","WTSQueryListenerConfigW","WTSQuerySessionInformationA","WTSQuerySessionInformationW","WTSQueryUserToken","WTSRegisterSessionNotification","WTSSendMessageA","WTSSendMessageW","WTSSetListenerSecurityA","WTSSetListenerSecurityW","WTSStopRemoteControlSession","WTSUnRegisterSessionNotification"]}
 {"@id":"WerpRegisterDumpCollection","symbol_ids":["WerpRegisterDumpCollection"]}
 {"@id":"WerpRegisterMetadata","symbol_ids":["WerpRegisterMetadata"]}
+{"@id":"_CreateHandle","symbol_ids":["_CreateHandle"]}
 {"@id":"__imp_load_RemoteRegEnumKeyWrapper","symbol_ids":["__imp_load_RemoteRegEnumKeyWrapper"]}
 {"@id":"ldap_search_stW","symbol_ids":["ldap_search_stW"]}

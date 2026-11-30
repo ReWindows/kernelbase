@@ -1,5 +1,6 @@
 {"@id":"??$FormatNameFromMoniker@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEAD@Z","symbol_ids":["??$FormatNameFromMoniker@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEAD@Z"]}
 {"@id":"?LogDataStoreError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogDataStoreError@Logging@@SAJPEBGJ@Z"]}
+{"@id":"BasepCheckImageVersion","symbol_ids":["BasepCheckImageVersion"]}
 {"@id":"BuildCalEraFromReg","symbol_ids":["BuildCalEraFromReg"]}
 {"@id":"BuildExplicitAccessWithNameA","symbol_ids":["BuildExplicitAccessWithNameA","BuildExplicitAccessWithNameW"]}
 {"@id":"CreateConsoleScreenBuffer","symbol_ids":["CreateConsoleScreenBuffer"]}

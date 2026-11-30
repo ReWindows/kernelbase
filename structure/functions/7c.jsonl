@@ -6,6 +6,7 @@
 {"@id":"GetStagedPackagePathByFullName","symbol_ids":["GetStagedPackagePathByFullName"]}
 {"@id":"GetThreadUILanguage","symbol_ids":["GetThreadUILanguage"]}
 {"@id":"InternetConvertUrlFromWireToWideChar","symbol_ids":["InternetConvertUrlFromWireToWideChar"]}
+{"@id":"PsmGetDynamicIdFromKey","symbol_ids":["PsmGetDynamicIdFromKey"]}
 {"@id":"QueryActCtxW","symbol_ids":["QueryActCtxW"]}
 {"@id":"UnicodeToUTF7","symbol_ids":["UnicodeToUTF7"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}

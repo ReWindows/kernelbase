@@ -1,5 +1,6 @@
-{"@id":"<lambda_7db5fce07bf941abd8aba27638a58f01>::operator()","symbol_ids":["<lambda_7db5fce07bf941abd8aba27638a58f01>::operator()"]}
 {"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z","symbol_ids":["?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"]}
+{"@id":"?LoadContextForChildProcess@CreateProcessExtensions@ARI@@YAJPEAXPEBGPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?LoadContextForChildProcess@CreateProcessExtensions@ARI@@YAJPEAXPEBGPEAU_APPX_PROCESS_CONTEXT@@@Z","ARI::CreateProcessExtensions::LoadContextForChildProcess"]}
+{"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@wil@@CAX_NW4ReportingKind@2@_K@Z","symbol_ids":["?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@wil@@CAX_NW4ReportingKind@2@_K@Z"]}
 {"@id":"GetGeoInfoFromGeoId","symbol_ids":["GetGeoInfoFromGeoId"]}
 {"@id":"GetModuleInformation","symbol_ids":["GetModuleInformation","K32GetModuleInformation"]}
 {"@id":"GetNumberFormatEx","symbol_ids":["GetNumberFormatEx"]}

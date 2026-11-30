@@ -1,6 +1,9 @@
+{"@id":"?TpmSetInstance@@YAEPEAVCTpmCoreClass@@@Z","symbol_ids":["?TpmSetInstance@@YAEPEAVCTpmCoreClass@@@Z","EfsDllGetUserInfo","IsAnimationsEnabled","IsPalette"]}
 {"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z","symbol_ids":["?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"]}
 {"@id":"BaseValidateFQDnsName","symbol_ids":["BaseValidateFQDnsName"]}
-{"@id":"CoAddRefServerProcess","symbol_ids":["CoAddRefServerProcess","GetVersionExW_WinBLUE","ImmGetGuideLineW","ShellReturnToWelcome","SwitchedGetFileVersionInfo_WinBLUE"]}
+{"@id":"CfAbortOperation","symbol_ids":["CfAbortOperation","CfDehydratePlaceholder","CfDehydratePlaceholderEx","CfEnumAppPolicy","CfGetLastSyncStatus","CfGetPlaceholderInfo","CfGetSyncRootInfoByPath","CfHydratePlaceholder","CfLockProperties","CfOpenAppPolicy","CfOpenProgressEvent","CfQueryProgress","CfRegisterSyncRoot","CfRetrieveProperties","CfSetAppPolicy","CfSetCorrelationVector","CfSetPinState","CfStoreProperties","CfUnlockProperties","CfUnregisterSyncRoot","GetPrintOutputInfo","ReportJobProcessingProgress"]}
+{"@id":"CoAddRefServerProcess","symbol_ids":["CoAddRefServerProcess","GetVersionExW_WinBLUE","HBA_GetAdapterAttributes","HBA_GetAdapterName","HBA_GetAdapterPortAttributes","ImmGetGuideLineW","ShellReturnToWelcome","SwitchedGetFileVersionInfo_WinBLUE"]}
+{"@id":"CreateNavClient","symbol_ids":["CreateNavClient","CreateUriWithFragment","ShowModelessHTMLDialog","WSDCreateDeviceHost2","WSDCreateDeviceHostAdvanced","WSDCreateDeviceProxyAdvanced","WSDCreateMetadataAgent","WSDGenerateFaultEx"]}
 {"@id":"EqualDomainSid","symbol_ids":["EqualDomainSid"]}
 {"@id":"FillConsoleOutput","symbol_ids":["FillConsoleOutput"]}
 {"@id":"FindSortHashNode","symbol_ids":["FindSortHashNode"]}

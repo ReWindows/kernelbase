@@ -1,8 +1,10 @@
+{"@id":"??$ParseVersion@GPEBG@ReservedForLocalUse@@YAJPEBGPEAUPACKAGE_VERSION@@@Z","symbol_ids":["??$ParseVersion@GPEBG@ReservedForLocalUse@@YAJPEBGPEAUPACKAGE_VERSION@@@Z"]}
 {"@id":"??_GStateChangeNotification@@QEAAPEAXI@Z","symbol_ids":["??_GStateChangeNotification@@QEAAPEAXI@Z","StateChangeNotification::`scalar deleting destructor'"]}
 {"@id":"?ConvertToPackageInfo@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z","symbol_ids":["?ConvertToPackageInfo@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z","ARI::DependencyMiniRepository::_PACKAGE_IDENTITY::ConvertToPackageInfo"]}
 {"@id":"?LoadDependendencyMiniRepository@Globals@ARI@@SAJPEBU_HEADER@DependencyMiniRepository@2@PEBGPEAVProcessPackageGraphEntry@2@@Z","symbol_ids":["?LoadDependendencyMiniRepository@Globals@ARI@@SAJPEBU_HEADER@DependencyMiniRepository@2@PEBGPEAVProcessPackageGraphEntry@2@@Z","ARI::Globals::LoadDependendencyMiniRepository"]}
 {"@id":"?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z","CreateProcessExtensions::ReleaseAppXContext"]}
 {"@id":"CreateMutexA","symbol_ids":["CreateMutexA"]}
+{"@id":"EdpGetEdpEnforcementLevel","symbol_ids":["EdpGetEdpEnforcementLevel"]}
 {"@id":"FindFirstStreamW$fin$0","symbol_ids":["FindFirstStreamW$fin$0"]}
 {"@id":"GetStateRootFolder","symbol_ids":["GetStateRootFolder"]}
 {"@id":"PathRenameExtensionW","symbol_ids":["PathRenameExtensionW"]}

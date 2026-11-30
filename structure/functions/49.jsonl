@@ -1,4 +1,4 @@
-{"@id":"?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z"]}
+{"@id":"?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z","RtlStringCchCopyNW"]}
 {"@id":"?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z","symbol_ids":["?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z","Common::StringBuffer::SetValue"]}
 {"@id":"ConsoleLaunchServerProcess","symbol_ids":["ConsoleLaunchServerProcess"]}
 {"@id":"CreateSortVersionDllTableEntry","symbol_ids":["CreateSortVersionDllTableEntry"]}

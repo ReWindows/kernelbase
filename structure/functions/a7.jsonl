@@ -15,3 +15,4 @@
 {"@id":"SampGetEnterpriseSidList","symbol_ids":["SampGetEnterpriseSidList"]}
 {"@id":"SetThreadIdealProcessor","symbol_ids":["SetThreadIdealProcessor"]}
 {"@id":"__imp_load_BaseRegLoadKey","symbol_ids":["__imp_load_BaseRegLoadKey"]}
+{"@id":"__imp_load_GetEmbeddedImageMitigationPolicy","symbol_ids":["__imp_load_GetEmbeddedImageMitigationPolicy"]}

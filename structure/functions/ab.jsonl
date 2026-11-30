@@ -1,7 +1,7 @@
-{"@id":"?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z","symbol_ids":["?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z"]}
-{"@id":"?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z","symbol_ids":["?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z"]}
+{"@id":"<lambda_3afcffc299c33b5df6a6ff9b0003b491>::operator()","symbol_ids":["<lambda_3afcffc299c33b5df6a6ff9b0003b491>::operator()"]}
+{"@id":"?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z","symbol_ids":["?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z","BlendPath"]}
 {"@id":"AppXPostSuccessExtension","symbol_ids":["AppXPostSuccessExtension"]}
-{"@id":"CoCreateInstance","symbol_ids":["CoCreateInstance","CoGetClassObject","CreateEndpointPairFromSockAddrs","CreateInfoTipFromItem","CreateStorageItemFromShellItem_FullTrustCaller_ForPackage","FindMatchingContactEx","FindMatchingContactEx2","PSCreateAdapterFromObjects","PSCreateMemoryPropertyStoreFromSerializedData","PSCreateSimplePropertyChange","PSGetItemPropertyHandlerWithCreateObject","SHBindToFolderIDListParentEx","SHBindToObject","SHCreateDelegatingTransfer","SHCreateFileDataObject","SHCreateItemFromRelativeName","SHCreateItemInKnownFolder","SHCreateItemWithParent","SHCreatePropertyBagOnRegKey","SHCreateShellItemArray","SHEnumClassesOfCategories","SHGetFolderLocation","SHGetKnownFolderItem","SHGetPropertyStoreFromParsingName","SHGetViewStatePropertyBag","StgMakeUniqueName"]}
+{"@id":"CoCreateInstance","symbol_ids":["CoCreateInstance","CoGetClassObject","CoreQueryWindowServiceEx","CreateEndpointPairFromSockAddrs","CreateInfoTipFromItem","CreateStorageItemFromShellItem_FullTrustCaller_ForPackage","FindMatchingContactEx","FindMatchingContactEx2","PSCreateAdapterFromObjects","PSCreateMemoryPropertyStoreFromSerializedData","PSCreateSimplePropertyChange","PSGetItemPropertyHandlerWithCreateObject","SHBindToFolderIDListParentEx","SHBindToObject","SHCreateDelegatingTransfer","SHCreateFileDataObject","SHCreateItemFromRelativeName","SHCreateItemInKnownFolder","SHCreateItemWithParent","SHCreatePropertyBagOnRegKey","SHCreateShellItemArray","SHEnumClassesOfCategories","SHGetFolderLocation","SHGetKnownFolderItem","SHGetPropertyStoreFromParsingName","SHGetViewStatePropertyBag","StgMakeUniqueName"]}
 {"@id":"CreateSymbolicLinkW","symbol_ids":["CreateSymbolicLinkW"]}
 {"@id":"CreateThreadpoolTimer","symbol_ids":["CreateThreadpoolTimer"]}
 {"@id":"DuplicateKey","symbol_ids":["DuplicateKey"]}
@@ -15,3 +15,4 @@
 {"@id":"Wow64FindModuleEx","symbol_ids":["Wow64FindModuleEx"]}
 {"@id":"__imp_load_CheckForReadOnlyResourceFilter","symbol_ids":["__imp_load_CheckForReadOnlyResourceFilter"]}
 {"@id":"__imp_load_SetVolumeMountPointWStub","symbol_ids":["__imp_load_SetVolumeMountPointWStub"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_d8b028ba3444d213739e7cc09140c849> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_d8b028ba3444d213739e7cc09140c849> >::NotifyFailure"]}

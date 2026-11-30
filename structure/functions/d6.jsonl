@@ -1,3 +1,4 @@
+{"@id":"<lambda_b7248510f069b4c9b93f7e8525679afb>::operator()","symbol_ids":["<lambda_b7248510f069b4c9b93f7e8525679afb>::operator()"]}
 {"@id":"??1Completer@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAA@XZ","symbol_ids":["??1Completer@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAA@XZ"]}
 {"@id":"?ValidateContainerPathAndGetDepth@SettingValidator@@SAJKPEBGPEAK@Z","symbol_ids":["?ValidateContainerPathAndGetDepth@SettingValidator@@SAJKPEBGPEAK@Z","SettingValidator::ValidateContainerPathAndGetDepth"]}
 {"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z","symbol_ids":["?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z","TrustLabelAceHelpers::VerifyTrustSidPresentOnFilesystemObject"]}
@@ -10,4 +11,5 @@
 {"@id":"GetQueuedCompletionStatusEx","symbol_ids":["GetQueuedCompletionStatusEx"]}
 {"@id":"GlobalFree$fin$2","symbol_ids":["GlobalFree$fin$2"]}
 {"@id":"PerfpDuplicateString","symbol_ids":["PerfpDuplicateString"]}
+{"@id":"ResizePseudoConsole","symbol_ids":["ResizePseudoConsole"]}
 {"@id":"wil_details_RecordUsageInPropertyCache","symbol_ids":["wil_details_RecordUsageInPropertyCache"]}

@@ -15,4 +15,5 @@
 {"@id":"RegFlushKey","symbol_ids":["RegFlushKey"]}
 {"@id":"StrChrA_MB","symbol_ids":["StrChrA_MB"]}
 {"@id":"TerminateThread","symbol_ids":["TerminateThread"]}
+{"@id":"TouchRegValue","symbol_ids":["TouchRegValue"]}
 {"@id":"mmioOpenW","symbol_ids":["mmioOpenW"]}

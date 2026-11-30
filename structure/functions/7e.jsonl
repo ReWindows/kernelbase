@@ -1,5 +1,5 @@
 {"@id":"??0StateSpace@@AEAA@XZ","symbol_ids":["??0StateSpace@@AEAA@XZ"]}
-{"@id":"?Encode@UInt32@Common@@SAJKPEAGKPEAK@Z","symbol_ids":["?Encode@UInt32@Common@@SAJKPEAGKPEAK@Z"]}
+{"@id":"?Encode@UInt32@Common@@SAJKPEAGKPEAK@Z","symbol_ids":["?Encode@UInt32@Common@@SAJKPEAGKPEAK@Z","Common::UInt32::Encode"]}
 {"@id":"?RtlStringCchPrintfA@@YAJPEAD_KPEBDZZ","symbol_ids":["?RtlStringCchPrintfA@@YAJPEAD_KPEBDZZ"]}
 {"@id":"BaseIsAppcompatInfrastructureDisabled","symbol_ids":["BaseIsAppcompatInfrastructureDisabled"]}
 {"@id":"BasepCopyCheckNoBuffering","symbol_ids":["BasepCopyCheckNoBuffering"]}
