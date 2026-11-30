@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1082988,"/size":1092,"@id":"?Open@User_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1083564,"/size":1092,"@id":"?Open@User_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561084,"/size":466,"@id":"?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723328,"/size":76,"@id":"?consume_n@read_buffer@tson@@QEAA_NPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1251504,"/size":32,"@id":"CanBrokerForceForeground"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723916,"/size":76,"@id":"?consume_n@read_buffer@tson@@QEAA_NPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1252032,"/size":32,"@id":"CanBrokerForceForeground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481152,"/size":92,"@id":"CheckTokenMembershipEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1205904,"/size":100,"@id":"ConvertPerformanceCounterToAuxiliaryCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1206432,"/size":100,"@id":"ConvertPerformanceCounterToAuxiliaryCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322624,"/size":44,"@id":"EnumResourceNamesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287616,"/size":44,"@id":"FlsSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1098928,"/size":32,"@id":"GetPackageApplicationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1099456,"/size":32,"@id":"GetPackageApplicationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523808,"/size":144,"@id":"SetSecurityAccessMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470176,"/size":80,"@id":"UnregisterWaitEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591136,"/size":18,"@id":"__imp_load_GetGPOListInternalWWorker"}

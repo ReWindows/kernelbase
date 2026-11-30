@@ -1,5 +1,6 @@
 {"@id":"??0ProcessTestManager@details@tip@@QEAA@PEAUTestRecoveryContext@12@@Z","symbol_ids":["??0ProcessTestManager@details@tip@@QEAA@PEAUTestRecoveryContext@12@@Z"]}
 {"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z","symbol_ids":["?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"]}
+{"@id":"?DeleteRegistryTreeNoFollow@TipRegistryStorage@details@tip@@AEAAJPEAUHKEY__@@PEBG@Z","symbol_ids":["?DeleteRegistryTreeNoFollow@TipRegistryStorage@details@tip@@AEAAJPEAUHKEY__@@PEBG@Z"]}
 {"@id":"?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z","symbol_ids":["?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z"]}
 {"@id":"?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z","symbol_ids":["?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z"]}
 {"@id":"?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAIPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","symbol_ids":["?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAIPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","AppXMiniRepository::GetPackageInformationForCreateProcess"]}

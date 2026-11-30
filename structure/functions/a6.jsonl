@@ -6,7 +6,6 @@
 {"@id":"?IsExtendedLengthDosDevicePath@@YA_NPEBG@Z","symbol_ids":["?IsExtendedLengthDosDevicePath@@YA_NPEBG@Z"]}
 {"@id":"?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
 {"@id":"?WriteExponent@internal@rapidjson@@YAPEADHPEAD@Z","symbol_ids":["?WriteExponent@internal@rapidjson@@YAPEADHPEAD@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_RefreshPackageInfoPpgStatic@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_RefreshPackageInfoPpgStatic@@@details@wil@@QEAA_NXZ"]}
 {"@id":"GetGeoInfoFromRegionName","symbol_ids":["GetGeoInfoFromRegionName"]}
 {"@id":"IsGetEnterpriseActionForCopyPresent","symbol_ids":["IsGetEnterpriseActionForCopyPresent"]}
 {"@id":"PSLookupPropertyHandlerCLSID","symbol_ids":["PSLookupPropertyHandlerCLSID","PropVariantToGUID","SHCLSIDFromString","SHKnownFolderFromCSIDL","VariantToGUID"]}

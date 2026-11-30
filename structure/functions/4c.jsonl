@@ -1,4 +1,5 @@
 {"@id":"?FeedPath@URL@@QEAAXPEAVURL_STRING@@H@Z","symbol_ids":["?FeedPath@URL@@QEAAXPEAVURL_STRING@@H@Z","URL::FeedPath"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_2731692345@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_2731692345@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?IsAsciiCharW@@YAHG@Z","symbol_ids":["?IsAsciiCharW@@YAHG@Z"]}
 {"@id":"BasepGetEdpFileCopyAction$fin$0","symbol_ids":["BasepGetEdpFileCopyAction$fin$0"]}
 {"@id":"Beep","symbol_ids":["Beep"]}
