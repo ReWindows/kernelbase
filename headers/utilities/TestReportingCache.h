@@ -6,7 +6,7 @@ namespace tip2::details {
 class TestReportingCache {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ConsumeReportingData@TestReportingCache@details@tip2@@QEAA_NAEAV?$vector_nothrow@UAggregateReport@tip2@@@3@@Z
+    // Symbol: ?ConsumeReportingData@TestReportingCache@details@tip2@@QEAA_NAEAV?$vector_nothrow@UAggregateReport@details@tip2@@@3@@Z
     bool ConsumeReportingData(WindissectOpaque &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TestReport@TestReportingCache@details@tip2@@QEAA_NAEBUTipReportingInfo@@@Z

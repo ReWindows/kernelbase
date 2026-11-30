@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 7 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 8 member(s).
 namespace Common {
 class StringBuffer {
 public:
@@ -23,5 +23,9 @@ public:
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1StringBuffer@Common@@QEAA@XZ
     ~StringBuffer();
+private:
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetCapacityFromLength@StringBuffer@Common@@AEAAKK@Z
+    unsigned long GetCapacityFromLength(unsigned long);
 };
 } // namespace Common

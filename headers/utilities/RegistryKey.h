@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 16 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 15 member(s).
 namespace Common {
 class RegistryKey {
 public:
@@ -24,32 +24,29 @@ public:
     // Symbol: ?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z
     long GetMultiStringValue(unsigned short const *, unsigned short *, unsigned long *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z
+    long GetStringValue(unsigned short const *, uint64_t, ::Common::StringBuffer &, unsigned long *);
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z
     long GetStringValue(unsigned short const *, unsigned long, unsigned long *, unsigned short *, unsigned long *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z
-    long GetStringValue(unsigned short const *, uint64_t, ::Common::StringBuffer &, unsigned long *);
+    // Symbol: ?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z
+    long GetValue(unsigned short const *, void *, unsigned long *, unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z
     long Open(HKEY__* const, unsigned short const *, unsigned long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?OpenIfExists@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z
-    long OpenIfExists(HKEY__* const, unsigned short const *, unsigned long);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z
     long OpenSubKey(unsigned short const *, unsigned long, ::Common::AutoHandleHKEY &);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKPEAV12@@Z
-    long OpenSubKey(unsigned short const *, unsigned long, ::Common::RegistryKey *);
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0RegistryKey@Common@@QEAA@XZ
-    RegistryKey();
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetStringValue@RegistryKey@Common@@QEAAJPEBGAEBUCOMMON_STRING@2@K@Z
-    long SetStringValue(unsigned short const *, ::Common::COMMON_STRING const &, unsigned long);
+    // Symbol: ?SetKeySecurity@RegistryKey@Common@@QEAAJKPEAX@Z
+    long SetKeySecurity(unsigned long, void *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetStringValue@RegistryKey@Common@@QEAAJPEBG0K@Z
     long SetStringValue(unsigned short const *, unsigned short const *, unsigned long);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetValue@RegistryKey@Common@@QEAAJPEBGPEBXKK@Z
+    long SetValue(unsigned short const *, void const *, unsigned long, unsigned long);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1RegistryKey@Common@@QEAA@XZ
     ~RegistryKey();

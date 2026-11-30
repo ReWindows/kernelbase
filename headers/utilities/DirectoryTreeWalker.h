@@ -1,13 +1,16 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 10 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 11 member(s).
 namespace Common {
 class DirectoryTreeWalker {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z
     long Walk(unsigned short const *, unsigned int);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1DirectoryTreeWalker@Common@@QEAA@XZ
+    ~DirectoryTreeWalker();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z

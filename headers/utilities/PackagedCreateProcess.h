@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 13 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 11 member(s).
 class PackagedCreateProcess {
 public:
     // Category: Accessor | Source: PDB Internal
@@ -14,12 +14,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckIfValidCall@PackagedCreateProcess@@CAJPEAXPEBGAEA_N@Z
     static long CheckIfValidCall(void *, unsigned short const *, bool &);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetAppType@PackagedCreateProcess@@CA?AW4_PackagedAppType@@AEBVActivation_NoThrow@Entity@Cache@StateRepository@@@Z
-    static int GetAppType(::StateRepository::Cache::Entity::Activation_NoThrow const &);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetAppType@PackagedCreateProcess@@CA?AW4_PackagedAppType@@AEBVApplication_NoThrow@Entity@Cache@StateRepository@@@Z
-    static int GetAppType(::StateRepository::Cache::Entity::Application_NoThrow const &);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetLocationInfo@PackagedCreateProcess@@CAJPEBGPEAU_FILE_ID_INFO@@AEA_N@Z
     static long GetLocationInfo(unsigned short const *, _FILE_ID_INFO *, bool &);

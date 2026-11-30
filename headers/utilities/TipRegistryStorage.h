@@ -21,8 +21,8 @@ public:
     ~TipRegistryStorage();
 private:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?DeleteRegistryTreeNoFollow@TipRegistryStorage@details@tip2@@AEAAJPEAUHKEY__@@PEBG@Z
-    long DeleteRegistryTreeNoFollow(HKEY__*, unsigned short const *);
+    // Symbol: ?CacheKey@TipRegistryStorage@details@tip2@@AEAAX$$QEAVkey_cache@123@@Z
+    void CacheKey(WindissectOpaque &&);
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnsureRootKey@TipRegistryStorage@details@tip2@@AEAA_NXZ
     bool EnsureRootKey();

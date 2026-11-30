@@ -9,7 +9,7 @@ public:
     // Symbol: ?Add@TransientContextList@PackageDependency@ARI@@QEAAJPEBGPEAUSTATEREPOSITORY_PACKAGEDEPENDENCY_TRANSIENT_CONTEXT__@@@Z
     long Add(unsigned short const *, STATEREPOSITORY_PACKAGEDEPENDENCY_TRANSIENT_CONTEXT__*);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Remove@TransientContextList@PackageDependency@ARI@@QEAAPEAVTransientContext@23@PEBG@Z
-    ::ARI::PackageDependency::TransientContext * Remove(unsigned short const *);
+    // Symbol: ?Add@TransientContextList@PackageDependency@ARI@@QEAAJPEAVTransientContext@23@@Z
+    long Add(::ARI::PackageDependency::TransientContext *);
 };
 } // namespace ARI::PackageDependency
