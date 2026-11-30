@@ -1397,6 +1397,7 @@ extern "C" {
 // Export: LsaIFree_LSAPR_TRANSLATED_SIDS (ABI unverified)
 // Export: LsaIFree_LSAPR_TRUSTED_ENUM_BUFFER_EX (ABI unverified)
 // Export: LsaIFree_LSAPR_UNICODE_STRING_BUFFER (ABI unverified)
+// Export: LsaIFree_LSA_FOREST_TRUST_INFORMATION (ABI unverified)
 // Export: LsaIModifyPerformanceCounter (ABI unverified)
 // Export: LsaINotifyGCStatusChange (ABI unverified)
 // Export: LsaINotifyNewPassword (ABI unverified)
