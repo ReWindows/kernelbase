@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":769792,"/size":64,"@id":"SetFileApisToANSI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493904,"/size":32,"@id":"__imp_load_BaseDestroyVDMEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494224,"/size":128,"@id":"__tailMerge_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490832,"/size":32,"@id":"api_ms_win_core_psm_appnotify_l1_1_0_RegisterAppStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490848,"/size":32,"@id":"api_ms_win_core_psm_appnotify_l1_1_0_RegisterAppStateChangeNotification"}

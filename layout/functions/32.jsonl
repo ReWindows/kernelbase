@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":488400,"/size":32,"@id":"__imp_load_EnterCriticalPolicySectionInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485456,"/size":32,"@id":"__imp_load_QuirkIsEnabled2Worker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488432,"/size":32,"@id":"__imp_load_WaitForUserPolicyForegroundProcessingInternalWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491504,"/size":32,"@id":"ext_ms_win_kernel32_file_l1_1_0_OpenConsoleWStub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491520,"/size":32,"@id":"ext_ms_win_kernel32_file_l1_1_0_OpenConsoleWStub"}
