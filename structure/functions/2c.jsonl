@@ -22,3 +22,4 @@
 {"@id":"WriteProcessMemory","symbol_ids":["WriteProcessMemory"]}
 {"@id":"__imp_load_BaseMarkProcessTokenForInstallers","symbol_ids":["__imp_load_BaseMarkProcessTokenForInstallers"]}
 {"@id":"uregex_find","symbol_ids":["uregex_find"]}
+{"@id":"wil_details_InitializeFeatureStagingUsageReporting","symbol_ids":["wil_details_InitializeFeatureStagingUsageReporting"]}

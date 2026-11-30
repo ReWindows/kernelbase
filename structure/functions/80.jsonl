@@ -10,6 +10,7 @@
 {"@id":"ApphelpCheckRunApp","symbol_ids":["ApphelpCheckRunApp"]}
 {"@id":"CreateRemoteThreadEx$fin$0","symbol_ids":["CreateRemoteThreadEx$fin$0"]}
 {"@id":"CryptGetHashParam","symbol_ids":["CryptGetHashParam","CryptGetKeyParam","CryptGetProvParam"]}
+{"@id":"Feature_DesktopAppOptionalIdentityForSparsePackages__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_DesktopAppOptionalIdentityForSparsePackages__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"FileTimeToSystemTime","symbol_ids":["FileTimeToSystemTime"]}
 {"@id":"FindFirstVolumeW","symbol_ids":["FindFirstVolumeW"]}
 {"@id":"GetMappedFileNameA","symbol_ids":["GetMappedFileNameA","K32GetMappedFileNameA"]}

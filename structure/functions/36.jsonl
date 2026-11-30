@@ -4,6 +4,7 @@
 {"@id":"?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z"]}
 {"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z","symbol_ids":["?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"]}
 {"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPReclassifyFailures@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPReclassifyFailures@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AppContainerUnregisterSid","symbol_ids":["AppContainerUnregisterSid"]}
 {"@id":"AppPolicyGetWindowingModel","symbol_ids":["AppPolicyGetWindowingModel"]}
 {"@id":"ConstructPartialMsgIfA","symbol_ids":["ConstructPartialMsgIfA","ConstructPartialMsgIfW","sqlite3_snprintf"]}

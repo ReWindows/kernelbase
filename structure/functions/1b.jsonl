@@ -16,7 +16,6 @@
 {"@id":"DeleteEnclave","symbol_ids":["DeleteEnclave"]}
 {"@id":"DsAddressToSiteNamesExW","symbol_ids":["DsAddressToSiteNamesExW"]}
 {"@id":"FatalAppExitA","symbol_ids":["FatalAppExitA"]}
-{"@id":"Feature_Servicing_LargeAddressAwareShim__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_Servicing_LargeAddressAwareShim__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"FindFirstFileA","symbol_ids":["FindFirstFileA"]}
 {"@id":"FindFirstFileW","symbol_ids":["FindFirstFileW"]}
 {"@id":"GetConsoleTitleW","symbol_ids":["GetConsoleTitleW"]}
