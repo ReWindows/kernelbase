@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":460960,"/size":36,"@id":"ReadConsoleInputW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350528,"/size":208,"@id":"SetEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492544,"/size":32,"@id":"__imp_load_BasepNotifyLoadStringResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491232,"/size":32,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsIsStringEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490992,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491280,"/size":32,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsIsStringEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491008,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}
