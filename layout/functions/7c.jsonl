@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":710416,"/size":48,"@id":"BaseCleanupAppcompatCacheSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712500,"/size":916,"@id":"BasepCheckCopyChunkFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564356,"/size":137,"@id":"FindFirstFileNameW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":908784,"/size":144,"@id":"GetProcessShutdownParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710400,"/size":48,"@id":"BaseCleanupAppcompatCacheSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712484,"/size":916,"@id":"BasepCheckCopyChunkFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564340,"/size":137,"@id":"FindFirstFileNameW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":908768,"/size":144,"@id":"GetProcessShutdownParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91984,"/size":32,"@id":"GetStagedPackagePathByFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186656,"/size":308,"@id":"GetThreadUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522512,"/size":16,"@id":"InternetConvertUrlFromWireToWideChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467616,"/size":128,"@id":"QueryActCtxW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790156,"/size":584,"@id":"UnicodeToUTF7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544416,"/size":32,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790140,"/size":584,"@id":"UnicodeToUTF7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544400,"/size":32,"@id":"__security_check_cookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522720,"/size":6,"@id":"ldap_add_ext_sW"}
