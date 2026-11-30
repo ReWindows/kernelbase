@@ -1,10 +1,11 @@
 {"@id":"?EnumerateSettingNodes@StateAtom@@QEBAJPEAUtag_STATE_ENUM_ITEM@@PEAI@Z","symbol_ids":["?EnumerateSettingNodes@StateAtom@@QEBAJPEAUtag_STATE_ENUM_ITEM@@PEAI@Z"]}
 {"@id":"?GetPublisherCacheFolder@StateSpace@@QEAAJPEBGPEAGPEAI@Z","symbol_ids":["?GetPublisherCacheFolder@StateSpace@@QEAAJPEBGPEAGPEAI@Z"]}
-{"@id":"?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z","symbol_ids":["?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z"]}
-{"@id":"?Insert@StringBuilder@Common@@QEAAJKK@Z","symbol_ids":["?Insert@StringBuilder@Common@@QEAAJKK@Z"]}
+{"@id":"?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z","symbol_ids":["?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z","Common::ImpersonationContext::GetThreadImpersonationToken"]}
+{"@id":"?Insert@StringBuilder@Common@@QEAAJKK@Z","symbol_ids":["?Insert@StringBuilder@Common@@QEAAJKK@Z","Common::StringBuilder::Insert"]}
 {"@id":"?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z","symbol_ids":["?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"]}
 {"@id":"AppXGetDevelopmentMode","symbol_ids":["AppXGetDevelopmentMode"]}
 {"@id":"BasepGetFileNameInformation","symbol_ids":["BasepGetFileNameInformation"]}
+{"@id":"CoreUICreateDuplicateWindowFactory","symbol_ids":["CoreUICreateDuplicateWindowFactory","CreateUriWithFragment","ShowModelessHTMLDialog","WSDCreateDeviceHost2","WSDCreateDeviceHostAdvanced","WSDCreateDeviceProxyAdvanced","WSDCreateMetadataAgent","WSDGenerateFaultEx"]}
 {"@id":"DestroyCodePageHashTable","symbol_ids":["DestroyCodePageHashTable"]}
 {"@id":"GetConsoleScreenBufferInfo","symbol_ids":["GetConsoleScreenBufferInfo"]}
 {"@id":"GetCustomAccentPath","symbol_ids":["GetCustomAccentPath"]}

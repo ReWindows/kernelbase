@@ -1,7 +1,7 @@
 {"@id":"?CreateSecurityDescriptorForRootKey@AppXMiniRepository@@SAJPEAXPEAKPEAPEAX@Z","symbol_ids":["?CreateSecurityDescriptorForRootKey@AppXMiniRepository@@SAJPEAXPEAKPEAPEAX@Z"]}
 {"@id":"?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z"]}
 {"@id":"?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"]}
-{"@id":"?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z","symbol_ids":["?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z"]}
+{"@id":"?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z","symbol_ids":["?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z","_PrivDeleteUSKeyOrValueW"]}
 {"@id":"AdjustTokenPrivileges","symbol_ids":["AdjustTokenPrivileges"]}
 {"@id":"AppContainerRegisterSid","symbol_ids":["AppContainerRegisterSid"]}
 {"@id":"BaseRegCloseKeyInternal","symbol_ids":["BaseRegCloseKeyInternal"]}
@@ -9,7 +9,9 @@
 {"@id":"CreateAndMapFileSection","symbol_ids":["CreateAndMapFileSection"]}
 {"@id":"CreateAppContainerToken","symbol_ids":["CreateAppContainerToken"]}
 {"@id":"FindClose","symbol_ids":["FindClose"]}
+{"@id":"GdipCreateImageAttributes","symbol_ids":["GdipCreateImageAttributes","GdipCreateMatrix","GdipCreateRegion","GdipGetGenericFontFamilySansSerif"]}
 {"@id":"GenerateGPNotificationInternal","symbol_ids":["GenerateGPNotificationInternal"]}
+{"@id":"IsNetworkAlive","symbol_ids":["IsNetworkAlive"]}
 {"@id":"RemovePackageStatusForUser","symbol_ids":["RemovePackageStatusForUser"]}
 {"@id":"SetComputerNameW","symbol_ids":["SetComputerNameW"]}
 {"@id":"StringCchLengthW","symbol_ids":["StringCchLengthW"]}

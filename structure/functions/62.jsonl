@@ -1,11 +1,13 @@
-{"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z","symbol_ids":["?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z"]}
+{"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z","symbol_ids":["?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z","SHUrlGetPart"]}
 {"@id":"ConvertThreadToFiber","symbol_ids":["ConvertThreadToFiber"]}
 {"@id":"GetModuleFileNameExW","symbol_ids":["GetModuleFileNameExW","K32GetModuleFileNameExW"]}
 {"@id":"GetNamedPipeHandleStateW","symbol_ids":["GetNamedPipeHandleStateW"]}
 {"@id":"GetStartupInfoW","symbol_ids":["GetStartupInfoW"]}
 {"@id":"InitExeName","symbol_ids":["InitExeName"]}
 {"@id":"IsWellKnownSid","symbol_ids":["IsWellKnownSid"]}
+{"@id":"LsFetchAppendToCurrentSubline","symbol_ids":["LsFetchAppendToCurrentSubline"]}
 {"@id":"MulDiv","symbol_ids":["MulDiv"]}
+{"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel","symbol_ids":["OpenGlobalizationUserSettingsKey_ForSingleUserModel"]}
 {"@id":"PathAddBackslashA","symbol_ids":["PathAddBackslashA"]}
 {"@id":"PerfpAllocate","symbol_ids":["PerfpAllocate"]}
 {"@id":"SetSecurityDescriptorGroup","symbol_ids":["SetSecurityDescriptorGroup"]}

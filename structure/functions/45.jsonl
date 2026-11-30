@@ -5,8 +5,10 @@
 {"@id":"GetCurrentThreadId","symbol_ids":["GetCurrentThreadId"]}
 {"@id":"GetReadingLayoutFromStringMatch","symbol_ids":["GetReadingLayoutFromStringMatch"]}
 {"@id":"GetSystemPreferredUILanguages","symbol_ids":["GetSystemPreferredUILanguages"]}
+{"@id":"LocalFree$fin$2","symbol_ids":["LocalFree$fin$2"]}
 {"@id":"PathCchRemoveFileSpec","symbol_ids":["PathCchRemoveFileSpec"]}
 {"@id":"PathMatchSpecExA","symbol_ids":["PathMatchSpecExA"]}
+{"@id":"SHAnsiToUnicodeCP","symbol_ids":["SHAnsiToUnicodeCP","VARIANT_UserUnmarshal"]}
 {"@id":"SHTruncateString","symbol_ids":["SHTruncateString"]}
 {"@id":"SetComputerNameEx2W","symbol_ids":["SetComputerNameEx2W"]}
 {"@id":"__tailMerge_ext_ms_win_kernelbase_processthread_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_kernelbase_processthread_l1_1_0_dll"]}

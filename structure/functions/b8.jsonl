@@ -1,4 +1,4 @@
-{"@id":"?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z","symbol_ids":["?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z"]}
+{"@id":"?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z","symbol_ids":["?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z","BreakFragment"]}
 {"@id":"AllocateLocallyUniqueId","symbol_ids":["AllocateLocallyUniqueId"]}
 {"@id":"BaseRegOpenClassKeyFromLocation","symbol_ids":["BaseRegOpenClassKeyFromLocation"]}
 {"@id":"EnumProcessModules","symbol_ids":["EnumProcessModules","K32EnumProcessModules"]}

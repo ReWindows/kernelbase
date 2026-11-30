@@ -1,6 +1,7 @@
 {"@id":"?IsCharacterValid@ReservedForLocalUse@@YA_NG@Z","symbol_ids":["?IsCharacterValid@ReservedForLocalUse@@YA_NG@Z"]}
-{"@id":"?baseAccept@URL_STRING@@IEAAXG@Z","symbol_ids":["?baseAccept@URL_STRING@@IEAAXG@Z"]}
+{"@id":"?baseAccept@URL_STRING@@IEAAXG@Z","symbol_ids":["?baseAccept@URL_STRING@@IEAAXG@Z","URL_STRING::baseAccept"]}
 {"@id":"ConsoleAllocate","symbol_ids":["ConsoleAllocate"]}
+{"@id":"GdipCloneBitmapAreaI","symbol_ids":["GdipCloneBitmapAreaI","GdipCreateMatrix2"]}
 {"@id":"NlsSetSingleOverride","symbol_ids":["NlsSetSingleOverride"]}
 {"@id":"NlsStrLenW","symbol_ids":["NlsStrLenW"]}
 {"@id":"PcwAddQueryItem","symbol_ids":["PcwAddQueryItem"]}
@@ -9,3 +10,4 @@
 {"@id":"SetCalendarInfoW","symbol_ids":["SetCalendarInfoW"]}
 {"@id":"WerUnregisterRuntimeExceptionModule","symbol_ids":["WerUnregisterRuntimeExceptionModule"]}
 {"@id":"_c_exit","symbol_ids":["_c_exit"]}
+{"@id":"acmStreamOpen","symbol_ids":["acmStreamOpen"]}

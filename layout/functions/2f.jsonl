@@ -1,11 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":289336,"/size":256,"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762988,"/size":120,"@id":"?GetOSMinVersion@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289336,"/size":250,"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763004,"/size":120,"@id":"?GetOSMinVersion@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149780,"/size":248,"@id":"BaseRegOpenClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433808,"/size":336,"@id":"GetCompressedFileSizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693628,"/size":236,"@id":"GetNTFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693644,"/size":236,"@id":"GetNTFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247552,"/size":148,"@id":"GetPackageId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732796,"/size":372,"@id":"PsspThunkWin32Nt_PROCESS_INFORMATION"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732812,"/size":372,"@id":"PsspThunkWin32Nt_PROCESS_INFORMATION"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446704,"/size":16,"@id":"RegKrnGetTermsrvRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129456,"/size":512,"@id":"RegQueryValueExW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494576,"/size":104,"@id":"SHExpandEnvironmentStringsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428096,"/size":48,"@id":"SetSecurityDescriptorSacl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462884,"/size":220,"@id":"StringCbCatW"}

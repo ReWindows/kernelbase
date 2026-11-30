@@ -1,10 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9244,"/size":1016,"@id":"?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9244,"/size":1008,"@id":"?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824096,"/size":25,"@id":"CanBrokerForceForeground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409072,"/size":96,"@id":"CheckTokenMembershipEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382992,"/size":44,"@id":"EnumResourceNamesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338256,"/size":112,"@id":"FlsSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749328,"/size":32,"@id":"GetPackageApplicationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816368,"/size":32,"@id":"GetServerForPMP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749344,"/size":32,"@id":"GetPackageApplicationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816400,"/size":32,"@id":"GetServerForPMP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825712,"/size":25,"@id":"IsUrlCacheEntryExpiredA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421712,"/size":112,"@id":"SetSecurityAccessMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403584,"/size":80,"@id":"UnregisterWaitEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488656,"/size":32,"@id":"__imp_load_GetGPOListInternalWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491136,"/size":48,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpLogPrintHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491152,"/size":48,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpLogPrintHelper"}

@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":74048,"/size":232,"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288952,"/size":324,"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738944,"/size":96,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826128,"/size":32,"@id":"CreateDirect3D11DeviceFromDXGIDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74048,"/size":225,"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288952,"/size":315,"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738960,"/size":96,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170864,"/size":272,"@id":"CreateMutexExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498144,"/size":10,"@id":"CreateStdAccessibleObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242480,"/size":96,"@id":"GetModuleHandleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478580,"/size":124,"@id":"LocalBaseRegUnLoadKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820000,"/size":15,"@id":"PSCreateItemStoresFromDelegate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448416,"/size":112,"@id":"PathFindNextComponentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468432,"/size":48,"@id":"RsopLoggingEnabledInternal"}

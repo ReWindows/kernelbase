@@ -1,5 +1,5 @@
 {"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z","symbol_ids":["?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"]}
-{"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z","symbol_ids":["?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"]}
+{"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z","symbol_ids":["?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z","StringCchCopyExA"]}
 {"@id":"AttachConsole","symbol_ids":["AttachConsole"]}
 {"@id":"CommitStateAtom","symbol_ids":["CommitStateAtom"]}
 {"@id":"LoadResource","symbol_ids":["LoadResource"]}

@@ -1,10 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":264324,"/size":76,"@id":"?AppendString@StringBuilder@Common@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400400,"/size":128,"@id":"?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752140,"/size":264,"@id":"?FormatVersion@ReservedForLocalUse@@YA_NAEBUPACKAGE_VERSION@@IPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752156,"/size":264,"@id":"?FormatVersion@ReservedForLocalUse@@YA_NAEBUPACKAGE_VERSION@@IPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479968,"/size":64,"@id":"AddDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425680,"/size":96,"@id":"CharPrevA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779760,"/size":32,"@id":"EnumResourceTypesInternal$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315468,"/size":84,"@id":"GetDynamicTimeZoneInformationRaw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497440,"/size":17,"@id":"NdrMesProcEncodeDecode3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452976,"/size":16,"@id":"PackageNameAndPublisherIdFromFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820432,"/size":11,"@id":"PropVariantGetFileTimeElem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466096,"/size":240,"@id":"SHRegGetUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666352,"/size":548,"@id":"SetLocaleInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491696,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCopyKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666480,"/size":548,"@id":"SetLocaleInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491536,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCopyKeyA"}

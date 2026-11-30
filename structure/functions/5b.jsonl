@@ -1,7 +1,8 @@
 {"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z","symbol_ids":["?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"]}
 {"@id":"?IsLocalDrive@URL@@AEAAHPEBG@Z","symbol_ids":["?IsLocalDrive@URL@@AEAAHPEBG@Z"]}
 {"@id":"?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z","symbol_ids":["?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z"]}
-{"@id":"?SHUrlUnescapeA@@YAJPEADK@Z","symbol_ids":["?SHUrlUnescapeA@@YAJPEADK@Z"]}
+{"@id":"?SHUrlUnescapeA@@YAJPEADK@Z","symbol_ids":["?SHUrlUnescapeA@@YAJPEADK@Z","SHUrlUnescapeA"]}
+{"@id":"BroadcastSystemMessageExW","symbol_ids":["BroadcastSystemMessageExW","DeviceCapabilitiesW","DocumentPropertiesA","DocumentPropertiesW","EndDoc","EndPage","ExtDeviceMode","FindP3PPolicySymbol","GetAddrInfoW","GetClusterNodeState","GetMenuState","GetMessageW","InetPtonW","MsgWaitForMultipleObjects","MsgWaitForMultipleObjectsEx","SpInfGetLineCount","SpInfGetLineCountFromSection","StartDocW","StartPage","WSACancelAsyncRequest","WSAConnect","WSAEnumNameSpaceProvidersA","WSAEnumNameSpaceProvidersExA","WSAEnumNameSpaceProvidersExW","WSAEnumNameSpaceProvidersW","WSAEnumProtocolsW","WSAIoctl","WSANSPIoctl","WSAPoll","WSAProviderConfigChange","WSARecv","WSARecvFrom","WSASend","WSASendMsg","WSASendTo","WSASetServiceW","WSCInstallNameSpaceEx32","bind","closesocket","connect","getsockname","getsockopt","ioctlsocket","listen","recv","recvfrom","send","sendto","setsockopt","shutdown"]}
 {"@id":"PerfpGetOrCreateQuery","symbol_ids":["PerfpGetOrCreateQuery"]}
 {"@id":"ReleaseActCtx","symbol_ids":["ReleaseActCtx"]}
 {"@id":"TransactNamedPipe","symbol_ids":["TransactNamedPipe"]}

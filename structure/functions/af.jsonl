@@ -1,5 +1,5 @@
-{"@id":"?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z","symbol_ids":["?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z"]}
-{"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBG_KAEAVByteBuffer@2@PEAK@Z","symbol_ids":["?GetValue@RegistryKey@Common@@QEAAJPEBG_KAEAVByteBuffer@2@PEAK@Z"]}
+{"@id":"?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z","symbol_ids":["?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z","Common::RegistryKey::GetStringValue"]}
+{"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBG_KAEAVByteBuffer@2@PEAK@Z","symbol_ids":["?GetValue@RegistryKey@Common@@QEAAJPEBG_KAEAVByteBuffer@2@PEAK@Z","Common::RegistryKey::GetValue"]}
 {"@id":"?MemoryFree@@YAXPEAX@Z","symbol_ids":["?MemoryFree@@YAXPEAX@Z"]}
 {"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCopyA@@YAJPEAD_KPEBD@Z"]}
 {"@id":"ConsoleCopyStringToBuffer","symbol_ids":["ConsoleCopyStringToBuffer"]}
@@ -8,8 +8,11 @@
 {"@id":"GetVolumePathNamesForVolumeNameW","symbol_ids":["GetVolumePathNamesForVolumeNameW"]}
 {"@id":"KeyStateListDestroy","symbol_ids":["KeyStateListDestroy"]}
 {"@id":"MakeAbsoluteSD2","symbol_ids":["MakeAbsoluteSD2"]}
+{"@id":"OpenOrCreateKeyWithFlags","symbol_ids":["OpenOrCreateKeyWithFlags"]}
 {"@id":"ProcessIdToSessionId","symbol_ids":["ProcessIdToSessionId"]}
 {"@id":"RestrictArguments","symbol_ids":["RestrictArguments"]}
+{"@id":"WNetSetLastErrorW","symbol_ids":["WNetSetLastErrorW"]}
+{"@id":"WTGetSignatureInfo","symbol_ids":["WTGetSignatureInfo"]}
 {"@id":"WriteConsoleOutputCharacterW","symbol_ids":["WriteConsoleOutputCharacterW"]}
 {"@id":"__imp_load_BasepCheckWinSaferRestrictions","symbol_ids":["__imp_load_BasepCheckWinSaferRestrictions"]}
 {"@id":"__imp_load_NtVdm64CreateProcessInternalW","symbol_ids":["__imp_load_NtVdm64CreateProcessInternalW"]}

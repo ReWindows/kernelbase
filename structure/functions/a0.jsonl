@@ -8,3 +8,4 @@
 {"@id":"GetConsoleScreenBufferInfoEx","symbol_ids":["GetConsoleScreenBufferInfoEx"]}
 {"@id":"InitializeProcThreadAttributeList","symbol_ids":["InitializeProcThreadAttributeList"]}
 {"@id":"UrlCanonicalizeA","symbol_ids":["UrlCanonicalizeA"]}
+{"@id":"ldap_search_sW","symbol_ids":["ldap_search_sW"]}

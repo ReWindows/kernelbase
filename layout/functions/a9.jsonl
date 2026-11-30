@@ -1,10 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":92856,"/size":472,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92856,"/size":454,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275952,"/size":348,"@id":"?EnumerateContainerItems@StateContainer@@QEAAJW4tag_ENUMERATE_ITEM_TYPE@@PEAUtag_STATE_ENUM_ITEM@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824448,"/size":12,"@id":"BytesToDigits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95040,"/size":112,"@id":"CharLowerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266192,"/size":48,"@id":"CopySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497408,"/size":22,"@id":"NdrMesProcEncodeDecode2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55708,"/size":100,"@id":"OpenLangGroupsKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720384,"/size":96,"@id":"PathIsPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720400,"/size":96,"@id":"PathIsPrefixA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473232,"/size":80,"@id":"PerfpAddInstanceToStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499840,"/size":32,"@id":"ReadFile$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220700,"/size":31,"@id":"ReservedForLocalUse::PackageListEntry::ClearPackageList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449008,"/size":16,"@id":"SetComputerNameExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709872,"/size":80,"@id":"SetConsoleOutputCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709888,"/size":80,"@id":"SetConsoleOutputCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341232,"/size":272,"@id":"SetFilePointerEx"}

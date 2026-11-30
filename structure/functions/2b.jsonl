@@ -9,5 +9,6 @@
 {"@id":"UnregisterBadMemoryNotification","symbol_ids":["UnregisterBadMemoryNotification"]}
 {"@id":"UrlCompareA","symbol_ids":["UrlCompareA"]}
 {"@id":"VirtualProtectEx","symbol_ids":["VirtualProtectEx"]}
+{"@id":"WebGetCookies","symbol_ids":["WebGetCookies"]}
 {"@id":"_TlgCreateWsz","symbol_ids":["_TlgCreateWsz"]}
 {"@id":"__imp_load_CheckDBCSEnabledExt","symbol_ids":["__imp_load_CheckDBCSEnabledExt"]}

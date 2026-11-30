@@ -1,6 +1,9 @@
+{"@id":"?CleanupContextForChildProcess@?A0x5f153963@@YAXPEAGPEAX11@Z","symbol_ids":["?CleanupContextForChildProcess@?A0x5f153963@@YAXPEAGPEAX11@Z"]}
 {"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
 {"@id":"?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z"]}
 {"@id":"AllocateUserPhysicalPages","symbol_ids":["AllocateUserPhysicalPages"]}
+{"@id":"DBL_BSLASH","symbol_ids":["DBL_BSLASH"]}
+{"@id":"DsEnumerateDomainTrustsW","symbol_ids":["DsEnumerateDomainTrustsW"]}
 {"@id":"EnumerateStateContainerItems","symbol_ids":["EnumerateStateContainerItems"]}
 {"@id":"FileTimeToLocalFileTime","symbol_ids":["FileTimeToLocalFileTime"]}
 {"@id":"GetCurrentNlsCache","symbol_ids":["GetCurrentNlsCache"]}
