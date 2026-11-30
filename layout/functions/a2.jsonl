@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":272800,"/size":36,"@id":"??$StringContains@GPEBD@ReservedForLocalUse@@YA_NPEBDG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180984,"/size":152,"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854044,"/size":476,"@id":"?PackageFullNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479996,"/size":179,"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771456,"/size":144,"@id":"AttachConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805968,"/size":336,"@id":"CommitStateAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854268,"/size":476,"@id":"?PackageFullNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480060,"/size":179,"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771680,"/size":144,"@id":"AttachConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806192,"/size":336,"@id":"CommitStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134448,"/size":96,"@id":"LoadResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110016,"/size":96,"@id":"PathFileExistsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66608,"/size":112,"@id":"VerpCheckBlock32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472880,"/size":16,"@id":"glCheckFramebufferStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472944,"/size":16,"@id":"glCheckFramebufferStatus"}
