@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 5 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 6 member(s).
 namespace Common {
 class CryptoProvider {
 public:
@@ -17,5 +17,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?StartDigest@CryptoProvider@Common@@QEAAJXZ
     long StartDigest();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CryptoProvider@Common@@QEAA@XZ
+    ~CryptoProvider();
 };
 } // namespace Common

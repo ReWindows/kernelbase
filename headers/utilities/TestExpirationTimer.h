@@ -1,13 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 3 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 2 member(s).
 namespace tip::details {
 class TestExpirationTimer {
-public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0TestExpirationTimer@details@tip@@QEAA@P6A_NI@ZI@Z
-    TestExpirationTimer(bool ( *)(unsigned int), unsigned int);
 private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCurrentSleepTime@TestExpirationTimer@details@tip@@AEBAI_J@Z

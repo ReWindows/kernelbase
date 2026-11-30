@@ -6,8 +6,8 @@ namespace tip::details {
 class TipTelemetryReporter {
 public:
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetFirstBootAggregateMetricsMinuteCadence@TipTelemetryReporter@details@tip@@SAHXZ
-    static int GetFirstBootAggregateMetricsMinuteCadence();
+    // Symbol: ?IsVerbose@TipTelemetryReporter@details@tip@@SA_NAEBUTipReportingInfo@@@Z
+    static bool IsVerbose(TipReportingInfo const &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReportTestResult@TipTelemetryReporter@details@tip@@SAX_NAEBUTipReportingInfo@@@Z
     static void ReportTestResult(bool, TipReportingInfo const &);

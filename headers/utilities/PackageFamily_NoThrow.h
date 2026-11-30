@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 6 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 5 member(s).
 namespace StateRepository::Cache::Entity {
 class PackageFamily_NoThrow {
 public:
@@ -21,8 +21,5 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Open@PackageFamily_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z
     static long Open(::StateRepository::Cache::Manager_NoThrow &, int64_t, ::StateRepository::Cache::Context_NoThrow &, bool &);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?OpenIndex@PackageFamily_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@PEBGAEAVContext_NoThrow@34@AEA_N@Z
-    static long OpenIndex(::StateRepository::Cache::Manager_NoThrow &, unsigned short const *, ::StateRepository::Cache::Context_NoThrow &, bool &);
 };
 } // namespace StateRepository::Cache::Entity

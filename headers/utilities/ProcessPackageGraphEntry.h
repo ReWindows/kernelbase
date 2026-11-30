@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 10 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 11 member(s).
 namespace ARI {
 class ProcessPackageGraphEntry {
 public:
@@ -23,9 +23,15 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0I@Z
     static long Insert(::ARI::ProcessPackageGraphEntry *, ::ARI::ProcessPackageGraphEntry *, unsigned int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Insert@ProcessPackageGraphEntry@ARI@@SAJAEAPEAV12@PEAV12@I0@Z
+    static long Insert(::ARI::ProcessPackageGraphEntry * &, ::ARI::ProcessPackageGraphEntry *, unsigned int, ::ARI::ProcessPackageGraphEntry * &);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0ProcessPackageGraphEntry@ARI@@QEAA@XZ
     ProcessPackageGraphEntry();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Remove@ProcessPackageGraphEntry@ARI@@SAJAEAPEAV12@PEAV12@1@Z
+    static long Remove(::ARI::ProcessPackageGraphEntry * &, ::ARI::ProcessPackageGraphEntry *, ::ARI::ProcessPackageGraphEntry *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetPackageNameAlias@ProcessPackageGraphEntry@ARI@@QEAAJPEBG@Z
     long SetPackageNameAlias(unsigned short const *);

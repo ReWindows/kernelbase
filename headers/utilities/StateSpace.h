@@ -5,14 +5,14 @@
 class StateSpace {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@StateSpace@@SAJPEAPEAV1@@Z
-    static long Create(StateSpace * *);
+    // Symbol: ?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z
+    static long Create(void *, unsigned short const *, StateSpace * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z
     static long Create(unsigned short const *, unsigned short const *, StateSpace * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z
-    static long Create(void *, unsigned short const *, StateSpace * *);
+    // Symbol: ?Create@StateSpace@@SAJPEAPEAV1@@Z
+    static long Create(StateSpace * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z
     long CreateSystemAppDataRoamingSubkey(HKEY__* *);
@@ -31,6 +31,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z
     long GetPublisherRootFolder(unsigned short *, unsigned int *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetSecureSystemAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z
+    long GetSecureSystemAppDataFolder(unsigned short *, unsigned int *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z
     long GetSharedLocalFolder(unsigned short *, unsigned int *);
@@ -77,9 +80,6 @@ private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z
     long GetSecureStateRootPathInternal(int, WindissectOpaque *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z
-    long GetSecureStateRootSubfolderPath(unsigned short const *, unsigned int, unsigned short *, unsigned int *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z
     long GetStateRootPath(WindissectOpaque * *);

@@ -4,6 +4,7 @@
 // Reconstructed from kernelbase.dll by Windissect. 3 member(s).
 class WalkStructuredState {
 public:
+    class Container;
     class Containers;
 public:
     // Category: Method | Source: PDB Internal

@@ -13,13 +13,13 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReadProps@TipRegistryStorage@details@tip@@QEAA_NIU_GUID@@AEAUStoredProps@23@@Z
     bool ReadProps(unsigned int, _GUID, ::tip::details::StoredProps &);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0TipRegistryStorage@details@tip@@QEAA@XZ
+    TipRegistryStorage();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Write@TipRegistryStorage@details@tip@@QEAA_NIU_GUID@@AEBUStoredProps@23@PEBD@Z
     bool Write(unsigned int, _GUID, ::tip::details::StoredProps const &, char const *);
 private:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?DeleteRegistryTreeNoFollow@TipRegistryStorage@details@tip@@AEAAJPEAUHKEY__@@PEBG@Z
-    long DeleteRegistryTreeNoFollow(HKEY__*, unsigned short const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnsureRootKey@TipRegistryStorage@details@tip@@AEAA_NXZ
     bool EnsureRootKey();

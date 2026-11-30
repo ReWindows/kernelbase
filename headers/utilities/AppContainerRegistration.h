@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 13 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 14 member(s).
 class AppContainerRegistration {
 public:
     // Category: Method | Source: PDB Internal
@@ -35,6 +35,9 @@ private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsChildAppContainerSid@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEAH@Z
     static long IsChildAppContainerSid(_GUID const *, void * const, int *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LookupStringValue@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEBGKPEAVStringBuffer@Common@@@Z
+    static long LookupStringValue(_GUID const *, void * const, unsigned short const *, unsigned long, ::Common::StringBuffer *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?OpenAppContainerKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z
     static long OpenAppContainerKey(_GUID const *, void *, ::Common::RegistryKey *);

@@ -11,8 +11,8 @@ public:
     // Symbol: ?GetDevelopmentMode@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAH@Z
     long GetDevelopmentMode(::Common::COMMON_STRING const *, int *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAIPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z
-    long GetPackageInformationForCreateProcess(::Common::COMMON_STRING const *, ::Common::COMMON_STRING *, void * *, unsigned int *, int *, _SID_AND_ATTRIBUTES * *, unsigned long *);
+    // Symbol: ?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z
+    long GetPackageInformationForCreateProcess(::Common::COMMON_STRING const *, ::Common::COMMON_STRING *, void * *, int *, _SID_AND_ATTRIBUTES * *, unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z
     static long Open(void *, bool, AppXMiniRepository * *);

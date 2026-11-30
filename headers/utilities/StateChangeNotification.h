@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 19 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 20 member(s).
 class StateChangeNotification {
 public:
     // Category: Method | Source: PDB Internal
@@ -22,6 +22,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Unsubscribe@StateChangeNotification@@QEAAJXZ
     long Unsubscribe();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1StateChangeNotification@@QEAA@XZ
+    ~StateChangeNotification();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AddStateNameToList@StateChangeNotification@@CAJU_WNF_STATE_NAME@@PEAVStateSpace@@@Z
