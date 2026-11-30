@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":661136,"/size":24,"@id":"??1?$unique_ptr@VStateChangeNotification@@U?$default_delete@VStateChangeNotification@@@wistd@@@wistd@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661392,"/size":24,"@id":"??1?$unique_ptr@VStateChangeNotification@@U?$default_delete@VStateChangeNotification@@@wistd@@@wistd@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274548,"/size":152,"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859052,"/size":200,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859308,"/size":200,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170584,"/size":137,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32264,"/size":72,"@id":"AppModelStateManagerCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465808,"/size":320,"@id":"FindFirstChangeNotificationW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158496,"/size":200,"@id":"GetPackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14256,"/size":80,"@id":"ObjectCloseAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466736,"/size":80,"@id":"PathCanonicalizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786352,"/size":320,"@id":"PathCommonPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786608,"/size":320,"@id":"PathCommonPrefixA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204064,"/size":496,"@id":"RegCloseKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493328,"/size":516,"@id":"WriteConsoleOutputInternal"}

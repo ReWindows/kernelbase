@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":696544,"/size":284,"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":696800,"/size":284,"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157192,"/size":352,"@id":"?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254612,"/size":289,"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834720,"/size":92,"@id":"?wil_HasFeatureTestState@@YAHIPEAW4wil_FeatureEnabledState@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":975380,"/size":468,"@id":"BaseRegQueryAndMergeValues"}
-{"/cfg_edges":[],"/instructions":[],"/rva":969096,"/size":468,"@id":"BaseValidateDns"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834976,"/size":92,"@id":"?wil_HasFeatureTestState@@YAHIPEAW4wil_FeatureEnabledState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":975652,"/size":468,"@id":"BaseRegQueryAndMergeValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969368,"/size":468,"@id":"BaseValidateDns"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500288,"/size":272,"@id":"CallNamedPipeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466816,"/size":96,"@id":"CheckRemoteDebuggerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150848,"/size":64,"@id":"GetPackagesByPackageFamily"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":505908,"/size":78,"@id":"IsGetDateFormatAWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199536,"/size":1104,"@id":"MapPredefinedHandleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470192,"/size":96,"@id":"QuirkIsEnabledForPackage4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":980496,"/size":10,"@id":"SafeArrayAllocDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775840,"/size":96,"@id":"SetConsoleCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":980768,"/size":10,"@id":"SafeArrayAllocDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776096,"/size":96,"@id":"SetConsoleCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379488,"/size":96,"@id":"VirtualProtect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520292,"/size":32,"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520548,"/size":32,"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"}

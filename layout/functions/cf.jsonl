@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":148332,"/size":188,"@id":"?LoadDependendencyMiniRepository@Globals@ARI@@SAJPEBU_HEADER@DependencyMiniRepository@2@PEBGPEAVProcessPackageGraphEntry@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460392,"/size":212,"@id":"?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430784,"/size":32,"@id":"CreateMutexA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":959703,"/size":139,"@id":"FindFirstStreamW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":959975,"/size":139,"@id":"FindFirstStreamW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6736,"/size":156,"@id":"GetStateRootFolder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780112,"/size":128,"@id":"PathRenameExtensionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":905396,"/size":176,"@id":"PerfpAddMultiCountersBlockToStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791440,"/size":400,"@id":"RemapPredefinedHandleInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":957504,"/size":96,"@id":"SetComputerNameExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518960,"/size":496,"@id":"SwitchToFiberContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780368,"/size":128,"@id":"PathRenameExtensionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":905668,"/size":176,"@id":"PerfpAddMultiCountersBlockToStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791696,"/size":400,"@id":"RemapPredefinedHandleInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":957776,"/size":96,"@id":"SetComputerNameExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519216,"/size":496,"@id":"SwitchToFiberContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362596,"/size":207,"@id":"TelpEvaluateWithoutLicenseCheck"}
