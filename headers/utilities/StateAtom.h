@@ -8,11 +8,11 @@ public:
     // Symbol: ?Commit@StateAtom@@QEAAJAEBVStateContainer@@PEBG@Z
     long Commit(StateContainer const &, unsigned short const *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@StateAtom@@SAJPEAPEAV1@@Z
-    static long Create(StateAtom * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z
     static long Create(StateContainer const &, unsigned short const *, StateAtom * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Create@StateAtom@@SAJPEAPEAV1@@Z
+    static long Create(StateAtom * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DeleteSetting@StateAtom@@QEAAJPEBG@Z
     long DeleteSetting(unsigned short const *);

@@ -8,6 +8,7 @@
 {"@id":"AddAuditAccessAce","symbol_ids":["AddAuditAccessAce"]}
 {"@id":"BaseRegNotifyClassKey","symbol_ids":["BaseRegNotifyClassKey"]}
 {"@id":"EnumUILanguagesW","symbol_ids":["EnumUILanguagesW"]}
+{"@id":"Feature_442138943__private_IsEnabledDeviceUsage","symbol_ids":["Feature_442138943__private_IsEnabledDeviceUsage"]}
 {"@id":"GetPtrCalData","symbol_ids":["GetPtrCalData"]}
 {"@id":"Internal_EnumTimeFormats","symbol_ids":["Internal_EnumTimeFormats"]}
 {"@id":"IsCharAlphaNumericW","symbol_ids":["IsCharAlphaNumericW"]}
