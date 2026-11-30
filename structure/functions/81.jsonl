@@ -2,8 +2,6 @@
 {"@id":"?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z","symbol_ids":["?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z"]}
 {"@id":"BasepAllocateActivationContextActivationBlock","symbol_ids":["BasepAllocateActivationContextActivationBlock"]}
 {"@id":"BasepCreateLowBoxSymbolicLinks","symbol_ids":["BasepCreateLowBoxSymbolicLinks"]}
-{"@id":"BuildTrusteeWithObjectsAndSidW","symbol_ids":["BuildTrusteeWithObjectsAndSidW"]}
-{"@id":"FastMimeGetFileExtension","symbol_ids":["FastMimeGetFileExtension"]}
 {"@id":"GetAsciiDigit","symbol_ids":["GetAsciiDigit"]}
 {"@id":"GetLocaleFileInfo","symbol_ids":["GetLocaleFileInfo"]}
 {"@id":"GetSortVersionDllTableEntry","symbol_ids":["GetSortVersionDllTableEntry"]}
@@ -12,11 +10,7 @@
 {"@id":"IsValidSid","symbol_ids":["IsValidSid"]}
 {"@id":"NotifyRedirectedStringChange","symbol_ids":["NotifyRedirectedStringChange"]}
 {"@id":"PerfpGetStringSize","symbol_ids":["PerfpGetStringSize"]}
-{"@id":"SampGetHasNeverTime","symbol_ids":["SampGetHasNeverTime","SampGetWillNeverTime"]}
 {"@id":"SearchPathW","symbol_ids":["SearchPathW"]}
-{"@id":"SqmGetMachineId","symbol_ids":["SqmGetMachineId","SqmGetUserId"]}
-{"@id":"StringCopyWorkerA#1","symbol_ids":["StringCopyWorkerA"]}
 {"@id":"WerUnregisterMemoryBlock","symbol_ids":["WerUnregisterMemoryBlock"]}
-{"@id":"WerpRestartApplication","symbol_ids":["WerpRestartApplication"]}
 {"@id":"Wow64NtQueryValueKey","symbol_ids":["Wow64NtQueryValueKey"]}
 {"@id":"_initterm","symbol_ids":["_initterm"]}
