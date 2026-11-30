@@ -1460,6 +1460,8 @@ extern "C" {
 // Export: PhoneFreeCallInfo (ABI unverified)
 // Export: PhysicalRectFromRelativeRectWithScales (ABI unverified)
 // Export: PhysicalRectFromScaledRect (ABI unverified)
+// Export: PpfFreePredictions (ABI unverified)
+// Export: PpfUnlock (ABI unverified)
 // Export: PropSysFreeString (ABI unverified)
 // Export: ProxyHelperProviderDisconnectFromServer (ABI unverified)
 // Export: ProxyHelperProviderFreeMemory (ABI unverified)
