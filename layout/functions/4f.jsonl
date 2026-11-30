@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":485196,"/size":20,"@id":"??1?$AutoPtrAriHeap@G@ARI@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147156,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1221712,"/size":252,"@id":"?GetByUserAndApplicationUserModelId@Application_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JPEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1186344,"/size":208,"@id":"?GetConditionalAce@PackageLocationInformation@ARI@@SAJAEBQEAU_ACCESS_ALLOWED_CALLBACK_ACE@@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1221728,"/size":252,"@id":"?GetByUserAndApplicationUserModelId@Application_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JPEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1186360,"/size":208,"@id":"?GetConditionalAce@PackageLocationInformation@ARI@@SAJAEBQEAU_ACCESS_ALLOWED_CALLBACK_ACE@@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660256,"/size":16,"@id":"?IECompatLogControlBlock@@YAXPEAVCLogInformation@ControlLogging@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1208276,"/size":164,"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBG0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1139280,"/size":248,"@id":"?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1350992,"/size":29,"@id":"AuditEnumerateSubCategories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1208292,"/size":164,"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBG0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1139296,"/size":248,"@id":"?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1351008,"/size":29,"@id":"AuditEnumerateSubCategories"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1366736,"/size":29,"@id":"AuthzAddSidsToContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581968,"/size":7,"@id":"BCryptRegisterProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150872,"/size":128,"@id":"BaseNlsThreadCleanup"}
@@ -40,8 +40,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1493232,"/size":16,"@id":"PSCreateAdapterFromPropertyStore#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372912,"/size":208,"@id":"PathCchAddBackslashEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1480048,"/size":48,"@id":"PathCompactPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1240752,"/size":64,"@id":"PcwReadNotificationData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1247244,"/size":788,"@id":"PerfpNotifyAndCollect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1240768,"/size":64,"@id":"PcwReadNotificationData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1247260,"/size":788,"@id":"PerfpNotifyAndCollect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1467408,"/size":16,"@id":"RIL_SetMsgInUiccStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650976,"/size":7,"@id":"RtlNsInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644640,"/size":7,"@id":"SamCreateAliasInDomain"}

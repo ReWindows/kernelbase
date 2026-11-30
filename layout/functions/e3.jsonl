@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":89620,"/size":127,"@id":"?OpenIndex@PackageUser_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@PEBGAEAVContext_NoThrow@34@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411064,"/size":72,"@id":"?RtlFreeFastFailOnErr@details_abi@tip@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1489664,"/size":16,"@id":"?TpmCertSetHealthStatusCode@@YAJIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1236192,"/size":32,"@id":"?__move@?$__func@V<lambda_a5de0fe5c96d6e22001df80c413b53c3>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1236208,"/size":32,"@id":"?__move@?$__func@V<lambda_a5de0fe5c96d6e22001df80c413b53c3>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1444944,"/size":29,"@id":"ASN1BERDotVal2Eoid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630032,"/size":16,"@id":"ASN1_FindOidInfoByEoid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1447408,"/size":17,"@id":"ASN1intx_setuint32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1285008,"/size":112,"@id":"AddAccessDeniedObjectAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1285024,"/size":112,"@id":"AddAccessDeniedObjectAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1372048,"/size":7,"@id":"CAFreeCertTypeExtensions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587584,"/size":7,"@id":"CDGetIntegrityVect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1451760,"/size":7,"@id":"CoGetCancelObject"}
@@ -66,7 +66,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":394288,"/size":80,"@id":"VirtualUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1516704,"/size":18,"@id":"WdiDiagnose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665616,"/size":16,"@id":"WebAuthNCtapRpcSelectGetAssertion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1260308,"/size":27,"@id":"WerpUnregisterDumpCollection$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1260324,"/size":27,"@id":"WerpUnregisterDumpCollection$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":677696,"/size":16,"@id":"WlanExtractPsdIEDataList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1483584,"/size":7,"@id":"ZoneCheckHostEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":722852,"/size":20,"@id":"__imp_load_BasepGetComputerNameFromNtPath"}

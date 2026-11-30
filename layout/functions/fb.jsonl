@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1013520,"/size":836,"@id":"?FormUrlCombineResultA@@YAJPEBD0PEADPEAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1013536,"/size":836,"@id":"?FormUrlCombineResultA@@YAJPEBD0PEADPEAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614608,"/size":16,"@id":"?KerbClientVerifyEncryptedChallengePaData@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAUKERB_PA_DATA@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48264,"/size":182,"@id":"?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146228,"/size":80,"@id":"?SaveCachedResults@ShutdownTestReporter@details@tip@@QEAAXXZ"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":582352,"/size":7,"@id":"BrCreateBrokeredEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582624,"/size":7,"@id":"BrQueryBrokeredEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576944,"/size":22,"@id":"BuildTrusteeWithNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1351520,"/size":121,"@id":"BuildTrusteeWithObjectsAndSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1351536,"/size":121,"@id":"BuildTrusteeWithObjectsAndSidA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578832,"/size":7,"@id":"CM_Get_DevNode_Registry_PropertyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584784,"/size":7,"@id":"CM_Set_Class_PropertyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1411264,"/size":16,"@id":"CdplIsAppDataProtectionSupported"}
@@ -18,16 +18,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1394208,"/size":48,"@id":"DeviceCredentialGetDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590464,"/size":7,"@id":"DnsGetApplicationIdentifier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1411408,"/size":16,"@id":"EnterpriseDataGetStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1287616,"/size":208,"@id":"EnumResourceLanguagesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1287632,"/size":208,"@id":"EnumResourceLanguagesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1436928,"/size":34,"@id":"ExistsInHiveExtKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578736,"/size":7,"@id":"ExtractFilesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663952,"/size":16,"@id":"ForkVirtualDisk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1419024,"/size":7,"@id":"FwOpenPolicyStore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1356912,"/size":29,"@id":"GetAce#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1356928,"/size":29,"@id":"GetAce#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1513920,"/size":7,"@id":"GetBufferedPaintBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1500464,"/size":29,"@id":"GetKeyNameTextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1457536,"/size":7,"@id":"GetMeetingNotificationFromMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1300192,"/size":224,"@id":"GetNamedPipeInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1300208,"/size":224,"@id":"GetNamedPipeInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1501808,"/size":29,"@id":"GetProcessDefaultLayout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437584,"/size":32,"@id":"GetSecurityDescriptorLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641680,"/size":7,"@id":"IUnknown_AddRef_Proxy"}
@@ -36,20 +36,20 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":617408,"/size":16,"@id":"MFCreateASFMediaSinkActivateNoInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618864,"/size":16,"@id":"MFCreateEventQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617888,"/size":16,"@id":"MFCreateTransformWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1085040,"/size":292,"@id":"MinSortFindString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1085056,"/size":292,"@id":"MinSortFindString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1468384,"/size":27,"@id":"NdrStubForwardingFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644416,"/size":7,"@id":"NetLocalGroupAddMember"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1461408,"/size":32,"@id":"PSPropertyBag_ReadRECTL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1248336,"/size":172,"@id":"PerfpReplyNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1248352,"/size":172,"@id":"PerfpReplyNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578048,"/size":7,"@id":"RegGetKeySecurity#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1468432,"/size":15,"@id":"RpcRaiseException"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647472,"/size":7,"@id":"SamIGetUserLogonInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647776,"/size":7,"@id":"SamIUPNFromUserHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647040,"/size":7,"@id":"SampStringFromGuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152352,"/size":80,"@id":"SetConsoleTextAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1295392,"/size":16,"@id":"SetProcessWorkingSetSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1251668,"/size":220,"@id":"TelpReadGroupPolicySetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1250244,"/size":120,"@id":"TelpReadRegistryDword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1295408,"/size":16,"@id":"SetProcessWorkingSetSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1251684,"/size":220,"@id":"TelpReadGroupPolicySetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1250260,"/size":120,"@id":"TelpReadRegistryDword"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1510464,"/size":29,"@id":"ToAsciiEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1464432,"/size":15,"@id":"VariantToInt32ArrayAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1520672,"/size":48,"@id":"WinHttpReadData"}
@@ -60,4 +60,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":625840,"/size":7,"@id":"`anonymous namespace'::LCIEPackCookieDataInMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607024,"/size":16,"@id":"ubrk_following"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607888,"/size":16,"@id":"ucol_setStrength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":982304,"/size":276,"@id":"wil_details_GetCurrentFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":982320,"/size":276,"@id":"wil_details_GetCurrentFeatureEnabledState"}

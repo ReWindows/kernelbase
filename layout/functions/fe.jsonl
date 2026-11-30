@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54152,"/size":64,"@id":"?Alloc@GlobalHeap@Common@@SAJ_KPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1219924,"/size":260,"@id":"?Get@DependencyGraph_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1219940,"/size":260,"@id":"?Get@DependencyGraph_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38412,"/size":1215,"@id":"?LoadContextForChildProcess@CreateProcessExtensions@ARI@@YAJPEAXPEBGHPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580752,"/size":7,"@id":"ActivateApplicationLoopback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1350848,"/size":29,"@id":"AuditComputeEffectivePolicyBySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1350864,"/size":29,"@id":"AuditComputeEffectivePolicyBySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1513776,"/size":7,"@id":"BufferedPaintSetAlpha"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1369728,"/size":7,"@id":"Cab_ExtractOneToBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1382912,"/size":29,"@id":"CertOpenStore"}
@@ -43,8 +43,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1516368,"/size":26,"@id":"ToplGraphFindEdgesForMST"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1510656,"/size":29,"@id":"TrackMouseEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643568,"/size":7,"@id":"UuidCreateNil"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1256368,"/size":532,"@id":"WerpIsProcessInAeDebugExclusionList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1256384,"/size":532,"@id":"WerpIsProcessInAeDebugExclusionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678336,"/size":7,"@id":"WlanPrivateDeleteProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1267548,"/size":180,"@id":"WriteConsoleInputInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1267564,"/size":180,"@id":"WriteConsoleInputInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674384,"/size":16,"@id":"sqlite3_create_function16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607584,"/size":32,"@id":"ucal_open"}

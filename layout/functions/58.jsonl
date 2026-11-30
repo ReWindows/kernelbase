@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":74880,"/size":92,"@id":"??_G?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60416,"/size":87,"@id":"?DeleteSettingNode@StateAtom@@IEAAJPEAUStateAtomSetting@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29544,"/size":138,"@id":"?Enumerate@TipRegistryStorage@details@tip@@AEAAXIAEAV?$vector@UTestIdentifierAndProps@details@tip@@U?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1203264,"/size":128,"@id":"?GenericMapCaseInsensitiveCompare@Common@@YA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1203280,"/size":128,"@id":"?GenericMapCaseInsensitiveCompare@Common@@YA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34704,"/size":196,"@id":"?GetDevelopmentMode@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741604,"/size":268,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1127924,"/size":512,"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1127940,"/size":512,"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1456800,"/size":7,"@id":"AddPdmPropertyEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1202992,"/size":16,"@id":"AppXUpdatePackageCapabilities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1203008,"/size":16,"@id":"AppXUpdatePackageCapabilities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346260,"/size":304,"@id":"BaseRegGetUserAndMachineClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1409456,"/size":7,"@id":"CLSIDFromProgID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652320,"/size":16,"@id":"CommandLineToArgvW"}
@@ -24,8 +24,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1521808,"/size":29,"@id":"FindFirstUrlCacheContainerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604576,"/size":7,"@id":"GdipMultiplyMatrix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1499168,"/size":29,"@id":"GetClipboardFormatNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1075828,"/size":344,"@id":"GetCodePageDLLPathName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1357440,"/size":32,"@id":"GetInheritanceSourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1075844,"/size":344,"@id":"GetCodePageDLLPathName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1357456,"/size":32,"@id":"GetInheritanceSourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":613136,"/size":7,"@id":"GetNetworkConnectivityHint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462704,"/size":64,"@id":"GetTargetPlatformContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1474912,"/size":16,"@id":"IStream_Size#1"}
@@ -45,8 +45,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1453536,"/size":7,"@id":"OleLoadPicture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1455936,"/size":7,"@id":"PeerCollabGetPresenceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401216,"/size":132,"@id":"PerfSetCounterRefValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1293520,"/size":64,"@id":"QueryOptionalDelayLoadedAPI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1360912,"/size":29,"@id":"QueryServiceConfigA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1293536,"/size":64,"@id":"QueryOptionalDelayLoadedAPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1360928,"/size":29,"@id":"QueryServiceConfigA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1466912,"/size":16,"@id":"RIL_GetUiccLockState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341888,"/size":264,"@id":"RegNotifyChangeKeyValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639552,"/size":7,"@id":"RegPdEnumerateW"}
@@ -66,7 +66,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1454320,"/size":7,"@id":"VarCyFromI4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1540624,"/size":16,"@id":"WSDCreateUdpAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664976,"/size":7,"@id":"WcmGetProfileList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769184,"/size":27,"@id":"WerpUnregisterMemoryBlock$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769200,"/size":27,"@id":"WerpUnregisterMemoryBlock$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721554,"/size":18,"@id":"__imp_load_BaseRegDeleteValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721927,"/size":18,"@id":"__imp_load_BaseRegSetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":732477,"/size":139,"@id":"__imp_load_NpGetUserName"}

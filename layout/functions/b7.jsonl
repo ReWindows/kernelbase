@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1192248,"/size":144,"@id":"??$FormatName@DPEBD@ReservedForLocalUse@@YA_NPEBDIAEAIPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1192264,"/size":144,"@id":"??$FormatName@DPEBD@ReservedForLocalUse@@YA_NPEBDIAEAIPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70572,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1217468,"/size":932,"@id":"?CheckIfValidCall@PackagedCreateProcess@@CAJPEAXPEBGAEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1152832,"/size":832,"@id":"?ContextToObject@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1217484,"/size":932,"@id":"?CheckIfValidCall@PackagedCreateProcess@@CAJPEAXPEBGAEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1152848,"/size":832,"@id":"?ContextToObject@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449072,"/size":108,"@id":"?FeedUntil@URL@@AEAAPEBGPEBGPEAVURL_STRING@@GGGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143992,"/size":72,"@id":"?GetCurrentSleepTime@TestExpirationTimer@details@tip@@AEBAI_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68596,"/size":180,"@id":"?GetStringRegValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609424,"/size":4,"@id":"?HvsiQueryUrlTrustedOnHost@@YAHPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394108,"/size":170,"@id":"?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1282236,"/size":108,"@id":"?_Reallocate_exactly@?$vector@IU?$allocator@I@details_abi@tip@@@std@@AEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1282252,"/size":108,"@id":"?_Reallocate_exactly@?$vector@IU?$allocator@I@details_abi@tip@@@std@@AEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745952,"/size":108,"@id":"?wil_HasFeatureVariantTestState@@YAHIPEAEPEAIPEAW4wil_FeatureVariantPayloadKind@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454768,"/size":100,"@id":"BaseRegGetClassKeyValueState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582704,"/size":7,"@id":"BrSignalBrokerEvent"}
@@ -27,7 +27,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":604592,"/size":7,"@id":"GdipMultiplyWorldTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1498352,"/size":29,"@id":"GetActiveWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1430032,"/size":29,"@id":"GetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1179744,"/size":640,"@id":"GetExtensionProperty2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1179760,"/size":640,"@id":"GetExtensionProperty2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581376,"/size":4,"@id":"GetIsImmersiveExpression"}
 {"/cfg_edges":[],"/instructions":[],"/rva":613328,"/size":7,"@id":"GetTcp6Table"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1369280,"/size":7,"@id":"GetUserLanguagesForAllUsers"}
@@ -50,7 +50,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":643840,"/size":7,"@id":"RmRemoveFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645200,"/size":7,"@id":"SampApplyDomainUpdatesForAllDomains"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632080,"/size":7,"@id":"SampDsControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1314624,"/size":256,"@id":"SetSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1314640,"/size":256,"@id":"SetSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628112,"/size":7,"@id":"SslGetSessionTicketProtectionHeaderSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1483344,"/size":29,"@id":"StrToIntExW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1489072,"/size":16,"@id":"TbEnumerateEvents"}
@@ -65,7 +65,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1516512,"/size":7,"@id":"WcImportLayerEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1532528,"/size":29,"@id":"WinStationEnumerateContainerSessions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1533760,"/size":29,"@id":"WinStationGetLastWinlogonNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1363984,"/size":32,"@id":"WmiSetSingleInstanceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1364000,"/size":32,"@id":"WmiSetSingleInstanceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667328,"/size":4,"@id":"WsFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454164,"/size":88,"@id":"_PrivCopyOffloadStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721626,"/size":18,"@id":"__imp_load_MIDL_user_free_Ext"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":738512,"/size":40,"@id":"?InvalidateFeatureStateCaches@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766164,"/size":220,"@id":"?IsVerbose@TipTelemetryReporter@details@tip@@SA_NAEBUTipReportingInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1127628,"/size":68,"@id":"?Log_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1127644,"/size":68,"@id":"?Log_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85176,"/size":100,"@id":"?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110888,"/size":184,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1445472,"/size":29,"@id":"ASN1BEREncObjectIdentifier"}
@@ -22,7 +22,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1425328,"/size":48,"@id":"FaxSetPortW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1429072,"/size":29,"@id":"GdiGetCharDimensions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604336,"/size":7,"@id":"GdipGetPenEndCap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1263408,"/size":32,"@id":"GetConsoleOriginalTitleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1263424,"/size":32,"@id":"GetConsoleOriginalTitleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496752,"/size":80,"@id":"GetErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459936,"/size":204,"@id":"GetMappedFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635008,"/size":4,"@id":"HACCEL_UserSize"}
@@ -36,7 +36,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":197664,"/size":12,"@id":"PathAllocCombine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1466688,"/size":16,"@id":"RIL_DeactivatePerso"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1467344,"/size":16,"@id":"RIL_SetExecutorConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1236224,"/size":48,"@id":"ReleasePackagedDataForFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1236240,"/size":48,"@id":"ReleasePackagedDataForFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644960,"/size":4,"@id":"RtlLookupElementGenericTable2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1478352,"/size":7,"@id":"SHGetUserDisplayName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1484160,"/size":7,"@id":"SLGetServerStatus"}

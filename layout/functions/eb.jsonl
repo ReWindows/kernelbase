@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":762500,"/size":408,"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1490080,"/size":16,"@id":"?TpmIsReadyInformation@@YAJPEAEPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1253272,"/size":301,"@id":"?WerpAddDumpCollectionToPEB@@YAJPEAU_WER_DUMP_COLLECTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1253288,"/size":301,"@id":"?WerpAddDumpCollectionToPEB@@YAJPEAU_WER_DUMP_COLLECTION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45336,"/size":154,"@id":"?WerpCheckOkToRegister@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452692,"/size":76,"@id":"BasepIsCurDirAllowedForPlainExeNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424996,"/size":284,"@id":"BuildRootKeyName"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":592496,"/size":4,"@id":"DnsRecordCopyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1404144,"/size":48,"@id":"ElementFromGadget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345560,"/size":104,"@id":"EnumStateClear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1325624,"/size":144,"@id":"FindSymbolicLinkEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1325640,"/size":144,"@id":"FindSymbolicLinkEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1414416,"/size":16,"@id":"FveQueryDeviceEncryptionSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603984,"/size":7,"@id":"GdipFillPieI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606080,"/size":7,"@id":"HttpAddUrl"}
@@ -25,7 +25,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":629648,"/size":7,"@id":"NetpIsRemote"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1505968,"/size":29,"@id":"OemToCharBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349816,"/size":312,"@id":"OpenCombinedClassesRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1091520,"/size":144,"@id":"PathAddExtensionW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1091536,"/size":144,"@id":"PathAddExtensionW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660832,"/size":7,"@id":"PrivateGetMimeClassID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650896,"/size":7,"@id":"RtlMicrodomUpdateRemoveChild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1481392,"/size":48,"@id":"SHGetRestriction"}
@@ -38,10 +38,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":677456,"/size":7,"@id":"WFDSvcLowPrivGetProvisioningInfoInt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1543328,"/size":29,"@id":"WTSRegisterSessionNotificationEx#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":677760,"/size":7,"@id":"WlanGetExtensibilityInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1271032,"/size":188,"@id":"WriteConsoleInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1271048,"/size":188,"@id":"WriteConsoleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666624,"/size":7,"@id":"WsAddCustomHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596816,"/size":7,"@id":"`anonymous namespace'::IsoGetProcessManagerDispatcherAndSite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679632,"/size":4,"@id":"ldap_get_valuesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657376,"/size":7,"@id":"lineDevSpecific"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672864,"/size":7,"@id":"waveInMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1091040,"/size":52,"@id":"wprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1091056,"/size":52,"@id":"wprintf"}

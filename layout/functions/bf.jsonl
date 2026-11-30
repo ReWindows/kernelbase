@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1272516,"/size":252,"@id":"??$_Emplace_reallocate@AEBG@?$vector@GU?$allocator@G@details_abi@tip@@@std@@QEAAPEAGQEAGAEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1020112,"/size":12,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1272532,"/size":252,"@id":"??$_Emplace_reallocate@AEBG@?$vector@GU?$allocator@G@details_abi@tip@@@std@@QEAAPEAGQEAGAEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1020128,"/size":12,"@id":"?DebugBreak@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":737752,"/size":148,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1219224,"/size":224,"@id":"?Get@ApplicationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Application_NoThrow@234@AEAV6234@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1219240,"/size":224,"@id":"?Get@ApplicationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Application_NoThrow@234@AEAV6234@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683448,"/size":247,"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581584,"/size":7,"@id":"BCryptDeriveKeyCapi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1398496,"/size":22,"@id":"BigStrcat"}
@@ -30,10 +30,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":606272,"/size":7,"@id":"HttpEvaluateRequest"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600288,"/size":7,"@id":"JetGetSessionParameter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617168,"/size":16,"@id":"MFCreateASFStreamingMediaSinkActivate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775676,"/size":42,"@id":"MoveFileWithProgressTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775692,"/size":42,"@id":"MoveFileWithProgressTransactedW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1412624,"/size":7,"@id":"ProvisionForAppInstall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1466992,"/size":16,"@id":"RIL_ManageCalls"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1267024,"/size":48,"@id":"ReadConsoleInputExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1267040,"/size":48,"@id":"ReadConsoleInputExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213984,"/size":432,"@id":"ReadFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662560,"/size":4,"@id":"ReplaceChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632208,"/size":7,"@id":"SampGetGroupsForToken"}
@@ -41,14 +41,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1468768,"/size":16,"@id":"SedEncFindFirstKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1507744,"/size":29,"@id":"SetClassLongA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377040,"/size":144,"@id":"SetConsoleInputExeNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1286992,"/size":68,"@id":"SetPrivateObjectSecurityEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1287008,"/size":68,"@id":"SetPrivateObjectSecurityEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1397408,"/size":7,"@id":"TelSetLocalTelemetrySetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1541776,"/size":48,"@id":"WTSCreateListenerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666432,"/size":7,"@id":"WebSetHeapExtensionInterfaces"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1259516,"/size":402,"@id":"WerpRegisterDumpCollection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1259532,"/size":402,"@id":"WerpRegisterDumpCollection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40108,"/size":444,"@id":"WerpRegisterMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1534656,"/size":7,"@id":"WinStationRedirectLogonError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1271220,"/size":172,"@id":"_CreateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1271236,"/size":172,"@id":"_CreateHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721572,"/size":18,"@id":"__imp_load_RemoteRegEnumKeyWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598224,"/size":4,"@id":"`anonymous namespace'::WebRuntimeSetting_SetBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595920,"/size":16,"@id":"glVertexAttrib1f"}

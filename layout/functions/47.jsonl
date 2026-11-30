@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":56792,"/size":40,"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1489600,"/size":16,"@id":"?TpmCertParseHealthResponse@@YAJ_KPEBGPEAEPEAI1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611648,"/size":4,"@id":"?WasDTCInstalledBySQL@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1095376,"/size":256,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1095392,"/size":256,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340876,"/size":40,"@id":"?allocate@?$allocator@UAggregateReport@details@tip@@@details_abi@tip@@QEAAPEAUAggregateReport@details@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653152,"/size":11,"@id":"CStorageItem_GetValidatedStorageItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1380496,"/size":29,"@id":"CertAddEnhancedKeyUsageIdentifier"}
@@ -11,12 +11,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":587008,"/size":7,"@id":"CredUIConfirmCredentialsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1448064,"/size":29,"@id":"CryptCATAdminAcquireContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1409296,"/size":32,"@id":"DXGIDeclareAdapterRemovalSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1302896,"/size":144,"@id":"DebugActiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1302912,"/size":144,"@id":"DebugActiveProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592736,"/size":4,"@id":"DnsServiceFreeInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1425616,"/size":48,"@id":"FaxStartMessagesEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411184,"/size":48,"@id":"FreeEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604080,"/size":7,"@id":"GdipGetImageBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1269488,"/size":112,"@id":"GetCurrentConsoleFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1269504,"/size":112,"@id":"GetCurrentConsoleFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1450576,"/size":7,"@id":"GetHoldParameterInteractionContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504848,"/size":112,"@id":"GetModuleHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27920,"/size":84,"@id":"GetPackagePathByFullName"}
@@ -41,7 +41,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":654992,"/size":7,"@id":"SHGetIconOverlayIndexW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611344,"/size":4,"@id":"SHLockShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647840,"/size":7,"@id":"SampGetPasswordMustChangeWithUF_UAC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1037784,"/size":3128,"@id":"SetLocaleInfoHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1037800,"/size":3128,"@id":"SetLocaleInfoHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1509744,"/size":29,"@id":"SetWindowPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1473488,"/size":29,"@id":"SetupInstallFromInfSectionA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1454352,"/size":7,"@id":"VarCyFromStr"}
@@ -51,7 +51,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1448688,"/size":29,"@id":"WcsAssociateColorProfileWithDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1520912,"/size":29,"@id":"WinHttpSetTimeouts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680096,"/size":16,"@id":"WldpAddDeveloperCertificateForDynamicCodeTrust"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1363696,"/size":32,"@id":"WmiQueryAllDataMultipleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1363712,"/size":32,"@id":"WmiQueryAllDataMultipleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681888,"/size":7,"@id":"WwanGetProfileHomeProviderName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":720176,"/size":32,"@id":"_purecall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595168,"/size":16,"@id":"glDepthRangef"}

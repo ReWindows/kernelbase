@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1494272,"/size":32,"@id":"CanBrokerForceForeground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1381728,"/size":29,"@id":"CertFindExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438464,"/size":96,"@id":"CheckTokenMembershipEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1312640,"/size":100,"@id":"ConvertPerformanceCounterToAuxiliaryCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1312656,"/size":100,"@id":"ConvertPerformanceCounterToAuxiliaryCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588528,"/size":7,"@id":"DavUrlEncodeNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1396816,"/size":29,"@id":"DevObjRegisterDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591760,"/size":7,"@id":"DnsDowncaseDnsNameLabel"}
@@ -27,7 +27,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":604112,"/size":7,"@id":"GdipGetImageHeight"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1513936,"/size":7,"@id":"GetBufferedPaintTargetRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580880,"/size":7,"@id":"GetCentralAccessPoliciesByDN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1184432,"/size":32,"@id":"GetPackageApplicationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1184448,"/size":32,"@id":"GetPackageApplicationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635568,"/size":4,"@id":"GetProcessHandleFromHwnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1378800,"/size":32,"@id":"GetServerForPMP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1503392,"/size":29,"@id":"GetWindowInfo"}
@@ -38,7 +38,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1527104,"/size":29,"@id":"InternetSetOptionExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1527392,"/size":32,"@id":"IsUrlCacheEntryExpiredA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658704,"/size":7,"@id":"LegacyIAccessiblePattern_SetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1359584,"/size":29,"@id":"LookupPrivilegeValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1359600,"/size":29,"@id":"LookupPrivilegeValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577360,"/size":7,"@id":"LsaEnumerateAccountRights"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634448,"/size":7,"@id":"LsaOfflineOpenPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1505680,"/size":29,"@id":"MonitorFromWindow"}

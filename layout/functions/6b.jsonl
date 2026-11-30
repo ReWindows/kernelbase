@@ -28,7 +28,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1429984,"/size":29,"@id":"GetDeviceCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438848,"/size":168,"@id":"GetNLSVersionHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62480,"/size":172,"@id":"GetPackageFamilyNameFromToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1111216,"/size":80,"@id":"GetWsChangesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1111232,"/size":80,"@id":"GetWsChangesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1378080,"/size":29,"@id":"HMETAFILE_UserSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609200,"/size":7,"@id":"IECreateFromPathCPWithBCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670672,"/size":7,"@id":"IWICBitmapFrameEncode_SetSize_Proxy"}
@@ -46,7 +46,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1455968,"/size":7,"@id":"PeerCollabInviteEndpoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621808,"/size":16,"@id":"PersistentRegPathSetDWORD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579648,"/size":7,"@id":"PowerApplySettingChanges"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1108592,"/size":30,"@id":"PsspDefaultProcessHeapAllocRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1108608,"/size":30,"@id":"PsspDefaultProcessHeapAllocRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766784,"/size":272,"@id":"QueryIgnoreLogicalMemoryDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652768,"/size":16,"@id":"SHQueryInfoKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1486496,"/size":7,"@id":"SLInstallProofOfPurchaseEx"}
@@ -64,12 +64,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":413456,"/size":240,"@id":"WriteFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667072,"/size":7,"@id":"WsCreateServiceProxyFromTemplate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486700,"/size":132,"@id":"_ExtractVersionResource16W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767807,"/size":12,"@id":"_local_unwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767823,"/size":12,"@id":"_local_unwind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404704,"/size":112,"@id":"_tlgEnableCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595472,"/size":16,"@id":"glGetVertexAttribPointerv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1539632,"/size":30,"@id":"ioctlsocket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679696,"/size":7,"@id":"ldap_modify_extW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607376,"/size":32,"@id":"ucal_getCanonicalTimeZoneID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1212912,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_a7da31559d1ff1448ab88c0cad9fa764> >::NotifyFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":982580,"/size":48,"@id":"wil_details_GetNtDllModuleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1212928,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_a7da31559d1ff1448ab88c0cad9fa764> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":982596,"/size":48,"@id":"wil_details_GetNtDllModuleHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1483616,"/size":37,"@id":"wnsprintfA"}

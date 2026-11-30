@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1141472,"/size":164,"@id":"??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1141488,"/size":164,"@id":"??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180740,"/size":236,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104268,"/size":156,"@id":"?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746920,"/size":152,"@id":"?wil_details_HasTestState@@YAHIW4wil_details_FeatureTestStateKind@@PEAUwil_details_FeatureTestState@@@Z"}
@@ -17,10 +17,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1387760,"/size":48,"@id":"FidoSignWithCredential"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1513328,"/size":29,"@id":"FreeGPOListW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1415440,"/size":7,"@id":"FwGetRemoteAdminSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1357056,"/size":32,"@id":"GetAuditedPermissionsFromAclW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1357072,"/size":32,"@id":"GetAuditedPermissionsFromAclW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1370496,"/size":7,"@id":"GetEntryIDType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1500800,"/size":29,"@id":"GetMenuItemID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1188624,"/size":80,"@id":"GetPackageFamilyNameFromFilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1188640,"/size":80,"@id":"GetPackageFamilyNameFromFilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479792,"/size":144,"@id":"GetSystemTimeAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628704,"/size":7,"@id":"I_NetLogonAddressToSiteName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1537568,"/size":30,"@id":"InetPtonW"}
@@ -34,10 +34,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":71168,"/size":64,"@id":"OpenProcessToken#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655952,"/size":5,"@id":"PathFindFileNameW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636976,"/size":4,"@id":"PcaSendToService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1101904,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1101920,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649952,"/size":7,"@id":"RtlCreateUpdatedMicrodomAsUtf8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662896,"/size":7,"@id":"ScriptStringOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793488,"/size":112,"@id":"StrCmpNA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793504,"/size":112,"@id":"StrCmpNA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464496,"/size":336,"@id":"StrToInt64ExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482748,"/size":52,"@id":"StripLocaleNameFromLastHyphenOrUnderscore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579520,"/size":7,"@id":"SwDeviceInterfaceRegister"}
@@ -45,13 +45,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1463712,"/size":13,"@id":"VariantGetInt16Elem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663776,"/size":4,"@id":"VerQueryValueA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1543040,"/size":48,"@id":"WTSQuerySessionInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1259480,"/size":29,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1259496,"/size":29,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670288,"/size":11,"@id":"WinBioGetDomainLogonSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679040,"/size":7,"@id":"WlanWfdGOSetWCNSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667936,"/size":7,"@id":"WsGetWriterProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529080,"/size":972,"@id":"_PrivCopyOffloadCapable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596768,"/size":7,"@id":"`anonymous namespace'::IsoGetProcessData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597456,"/size":7,"@id":"`anonymous namespace'::LCIECalculatePackedStringSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1203632,"/size":460,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1203648,"/size":460,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1443184,"/size":7,"@id":"mmdDevGetEndpointFormFactorFromMMDeviceId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608928,"/size":32,"@id":"ureldatefmt_combineDateAndTime"}

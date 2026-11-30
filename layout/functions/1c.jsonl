@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1143844,"/size":196,"@id":"?EnsureCapacity@?$Array@VTransientContext@PackageDependency@ARI@@V?$ContainerOperations@VTransientContext@PackageDependency@ARI@@V123@@Common@@GV?$ContainerOperations@GVTransientContext@PackageDependency@ARI@@@5@V?$ArrayOperations@VTransientContext@PackageDependency@ARI@@V123@@5@@Common@@QEAAJ_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1143860,"/size":196,"@id":"?EnsureCapacity@?$Array@VTransientContext@PackageDependency@ARI@@V?$ContainerOperations@VTransientContext@PackageDependency@ARI@@V123@@Common@@GV?$ContainerOperations@GVTransientContext@PackageDependency@ARI@@@5@V?$ArrayOperations@VTransientContext@PackageDependency@ARI@@V123@@5@@Common@@QEAAJ_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1414480,"/size":16,"@id":"?FveBackupRecoveryPasswordToCloudDomain@@YAJPEAXHHW4eFveVolumeType@@PEBU_GUID@@2PEBU_FVE_AUTH_ELEMENT@@PEBGHHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437328,"/size":52,"@id":"?GetAppModelPolicy@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78524,"/size":164,"@id":"?GetSettingInfo@StateAtom@@QEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":744296,"/size":168,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVrtlsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585520,"/size":16,"@id":"?VideoCCCreate@@YAPEAXPEAW4tagColorConvertStatus@@PEBUtagBITMAPINFOHEADER@@1H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1022536,"/size":196,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1022552,"/size":196,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592016,"/size":4,"@id":"?sqlite3_win32_mbcs_to_utf8@@YAPEADPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1446000,"/size":17,"@id":"ASN1BEREoid_free"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129924,"/size":1488,"@id":"BasepBuildPackageSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1296960,"/size":32,"@id":"BasepUnicodeStringToAnsiSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1296976,"/size":32,"@id":"BasepUnicodeStringToAnsiSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1372160,"/size":7,"@id":"CAGetCertTypePropertyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1452064,"/size":7,"@id":"CoInitializeSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661184,"/size":7,"@id":"CoInternetSetFeatureEnabled"}
@@ -37,7 +37,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1528416,"/size":16,"@id":"IpcfIsFileStreamEncrypted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621280,"/size":16,"@id":"MFCreateTranscodeTopologyFromByteStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620672,"/size":16,"@id":"MFTEnum2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1242828,"/size":196,"@id":"McTemplateU0jqzq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1242844,"/size":196,"@id":"McTemplateU0jqzq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627664,"/size":7,"@id":"NCryptVerifySignature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1458304,"/size":7,"@id":"PTCloseProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401588,"/size":140,"@id":"PerfpCloseInstance"}
