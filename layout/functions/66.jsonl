@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":709344,"/size":80,"@id":"GetLargestConsoleWindowSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429424,"/size":464,"@id":"GetPerformanceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21216,"/size":272,"@id":"IncrementPackageStatusVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767796,"/size":380,"@id":"KSetIsUnlockSettingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767812,"/size":380,"@id":"KSetIsUnlockSettingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330864,"/size":96,"@id":"PathRemoveBlanksW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479744,"/size":96,"@id":"PcwCreateNotifier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49256,"/size":268,"@id":"RegKrnInitialize"}

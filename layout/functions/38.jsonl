@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":760664,"/size":1044,"@id":"?CreateSecurityDescriptorForRootKey@AppXMiniRepository@@SAJPEAXPEAKPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760680,"/size":1044,"@id":"?CreateSecurityDescriptorForRootKey@AppXMiniRepository@@SAJPEAXPEAKPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75852,"/size":64,"@id":"?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289276,"/size":60,"@id":"?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363392,"/size":256,"@id":"?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z"}
@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24544,"/size":36,"@id":"CreateAppContainerToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35904,"/size":256,"@id":"FindClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621664,"/size":96,"@id":"GenerateGPNotificationInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750960,"/size":32,"@id":"RemovePackageStatusForUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803728,"/size":384,"@id":"SetComputerNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751008,"/size":32,"@id":"RemovePackageStatusForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803744,"/size":384,"@id":"SetComputerNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239840,"/size":112,"@id":"StringCchLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40444,"/size":340,"@id":"_LoadGlobalCacheGeneration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490944,"/size":32,"@id":"api_ms_win_core_shutdown_l1_1_1_InitiateShutdownW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491344,"/size":32,"@id":"api_ms_win_core_shutdown_l1_1_1_InitiateShutdownW"}

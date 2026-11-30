@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50712,"/size":372,"@id":"ConsoleCallServerGeneric"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17264,"/size":304,"@id":"CsrBasepDefineDosDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325712,"/size":124,"@id":"ExpandEnvironmentStringsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784240,"/size":48,"@id":"GetCurrentThreadStackLimits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784256,"/size":48,"@id":"GetCurrentThreadStackLimits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327088,"/size":160,"@id":"GetSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426928,"/size":16,"@id":"PathCchAppend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156176,"/size":432,"@id":"RegOpenUserClassesRoot"}

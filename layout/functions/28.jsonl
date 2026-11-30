@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":496352,"/size":16,"@id":"?EdpCheckIsDpapiNgEntId@@YA_NPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751388,"/size":52,"@id":"?CleanupContextForChildProcess@?A0xf45743ba@@YAXPEAX00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496416,"/size":32,"@id":"?EdpCheckIsDpapiNgEntId@@YA_NPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283824,"/size":160,"@id":"?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644608,"/size":16,"@id":"CeipIsOptedIn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458000,"/size":136,"@id":"EnumDynamicTimeZoneInformation"}
@@ -6,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":442912,"/size":128,"@id":"GetPriorityClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318232,"/size":752,"@id":"GetSpecificDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625344,"/size":160,"@id":"IsCharAlphaA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819552,"/size":64,"@id":"SHGetWindowSubclassData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821280,"/size":32,"@id":"SHGetWindowSubclassData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426436,"/size":92,"@id":"StringIsGUIDWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685820,"/size":136,"@id":"ValidateStringArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483424,"/size":32,"@id":"__imp_load_BaseRegGetVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491632,"/size":32,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetPlaceholderStatesFromFileAttributesAndReparsePointTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491664,"/size":32,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetPlaceholderStatesFromFileAttributesAndReparsePointTag"}

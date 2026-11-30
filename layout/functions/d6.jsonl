@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":751760,"/size":148,"@id":"?FormatArchitecture@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751808,"/size":148,"@id":"?FormatArchitecture@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292748,"/size":32,"@id":"?StringCchCatW@CommonHelper@@SA?BJPEAGIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223264,"/size":216,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417344,"/size":48,"@id":"AddSIDToBoundaryDescriptor"}
@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":658380,"/size":188,"@id":"GetConstructedLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314916,"/size":552,"@id":"GetDynamicTimeZoneInformationCacheForYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5296,"/size":308,"@id":"GetQueuedCompletionStatusEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771056,"/size":124,"@id":"PerfpDuplicateString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771072,"/size":124,"@id":"PerfpDuplicateString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386964,"/size":28,"@id":"ULongLongAdd"}

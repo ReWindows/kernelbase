@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":757556,"/size":1176,"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757572,"/size":1176,"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449848,"/size":144,"@id":"BaseValidateFQDnsName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480416,"/size":448,"@id":"EqualDomainSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707760,"/size":112,"@id":"FillConsoleOutput"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":709952,"/size":192,"@id":"SetConsoleScreenBufferInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493776,"/size":32,"@id":"__imp_load_BasepReleaseSxsCreateProcessUtilityStruct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486640,"/size":32,"@id":"__imp_load_FindActCtxSectionStringWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490912,"/size":32,"@id":"api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490944,"/size":32,"@id":"api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA"}

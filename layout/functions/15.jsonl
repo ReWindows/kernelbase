@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":430496,"/size":16,"@id":"DeleteBoundaryDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434512,"/size":432,"@id":"FormatMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434944,"/size":128,"@id":"GetLogicalProcessorInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801248,"/size":112,"@id":"GetSystemCpuSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801264,"/size":112,"@id":"GetSystemCpuSetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483268,"/size":92,"@id":"IsBaseRegCloseKeyPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37760,"/size":2260,"@id":"LoadStringByReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718144,"/size":48,"@id":"PathIsUNCA"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":446720,"/size":228,"@id":"RegLoadKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645632,"/size":32,"@id":"SHRegDeleteEmptyUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297680,"/size":76,"@id":"SetRoamingLastObservedChangeTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826336,"/size":64,"@id":"WTSEnumerateSessionsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826384,"/size":64,"@id":"WTSEnumerateSessionsExA"}

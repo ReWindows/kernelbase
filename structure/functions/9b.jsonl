@@ -1,4 +1,5 @@
 {"@id":"?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z","symbol_ids":["?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z"]}
+{"@id":"?FindFirstFileW@Remover@?A0x0f03ce19@@SAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?FindFirstFileW@Remover@?A0x0f03ce19@@SAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?IsStringProhibited@ReservedForLocalUse@@YA_NIPEBG@Z","symbol_ids":["?IsStringProhibited@ReservedForLocalUse@@YA_NIPEBG@Z"]}
 {"@id":"BaseFormatTimeOut","symbol_ids":["BaseFormatTimeOut"]}
 {"@id":"ConvertGroupingWordsToInt","symbol_ids":["ConvertGroupingWordsToInt"]}

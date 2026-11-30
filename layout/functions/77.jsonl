@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":64516,"/size":76,"@id":"?FreeSidsInSidArray@ReservedForLocalUse@@YAXPEAPEAXKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":754184,"/size":328,"@id":"AppXLookupPerMachineValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754232,"/size":328,"@id":"AppXLookupPerMachineValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624224,"/size":112,"@id":"DsWriteNgcKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496640,"/size":16,"@id":"GetAMSubtypeFromD3DFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496592,"/size":16,"@id":"GetAMSubtypeFromD3DFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357376,"/size":272,"@id":"GetCPInfoExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337792,"/size":124,"@id":"GetSystemInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356016,"/size":112,"@id":"GetSystemWindowsDirectoryW"}

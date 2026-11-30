@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":324428,"/size":324,"@id":"FixRegData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480400,"/size":16,"@id":"GetProcessHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101040,"/size":512,"@id":"GetUserOverrideString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802492,"/size":404,"@id":"IsGlobalDeviceMap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786956,"/size":44,"@id":"MarkThreadHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802508,"/size":404,"@id":"IsGlobalDeviceMap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786972,"/size":44,"@id":"MarkThreadHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310032,"/size":144,"@id":"SetupSystemLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417664,"/size":76,"@id":"SleepConditionVariableCS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90592,"/size":64,"@id":"StrCmpNCW"}

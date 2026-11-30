@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":750160,"/size":176,"@id":"?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750208,"/size":176,"@id":"?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254976,"/size":144,"@id":"?LookupStringValue@AppContainerRegistration@@CAJQEAXPEBGKPEAVStringBuffer@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279656,"/size":244,"@id":"?ValidateContainerPathAndGetDepth@SettingValidator@@SA?BJKPEBGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648900,"/size":92,"@id":"?_StrCmpNMixed@@YAHPEBDPEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148004,"/size":160,"@id":"BaseRegConstructUserClassPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242672,"/size":128,"@id":"BasepGetModuleHandleExParameterValidation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774224,"/size":64,"@id":"ConvertToAutoInheritPrivateObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774240,"/size":64,"@id":"ConvertToAutoInheritPrivateObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390524,"/size":116,"@id":"CopyOffloadFreeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821680,"/size":256,"@id":"FmsGetBestMatchInFamily"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821600,"/size":288,"@id":"FmsGetBestMatchInFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53448,"/size":108,"@id":"GetWindowsLocaleData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453472,"/size":32,"@id":"HeapUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654944,"/size":336,"@id":"InternetTimeFromSystemTimeA"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":644848,"/size":64,"@id":"QuirkGetData2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128800,"/size":48,"@id":"RegOpenKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478144,"/size":80,"@id":"SetProcessAffinityUpdateMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821136,"/size":96,"@id":"SettingSync_GetLocalBackupPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821040,"/size":96,"@id":"SettingSync_GetLocalBackupPath"}

@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":293792,"/size":148,"@id":"GetStateFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622512,"/size":80,"@id":"IsSyncForegroundPolicyRefresh"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391168,"/size":16,"@id":"MapGenericMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780896,"/size":48,"@id":"MapUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780912,"/size":48,"@id":"MapUserPhysicalPages"}
