@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":196260,"/size":196,"@id":"GetSortVersionHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441036,"/size":212,"@id":"GetTimeFormatInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706828,"/size":240,"@id":"GetWCDecomposedMBErr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849856,"/size":26,"@id":"IntlPercentEncodeNormalize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514144,"/size":16,"@id":"MFllMulDiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849920,"/size":26,"@id":"IntlPercentEncodeNormalize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514096,"/size":16,"@id":"MFllMulDiv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396320,"/size":32,"@id":"NlsGetCacheUpdateCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442112,"/size":64,"@id":"PathIsUNCServerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31120,"/size":32,"@id":"RemovePackageStatus"}

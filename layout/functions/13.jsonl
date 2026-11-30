@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54208,"/size":24,"@id":"GetFileVersionInfoSizeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704536,"/size":52,"@id":"GetKatakana"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769840,"/size":64,"@id":"GetPackageApplicationResourcesContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514272,"/size":14,"@id":"LsFindNextBreakSubline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514208,"/size":14,"@id":"LsFindNextBreakSubline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295380,"/size":124,"@id":"M_SeekAndRead"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848640,"/size":15,"@id":"ObjectFromLresult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846224,"/size":15,"@id":"ObjectFromLresult"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519062,"/size":95,"@id":"OutputDebugStringA$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4496,"/size":260,"@id":"PsmCreateKeyWithDynamicId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":825536,"/size":96,"@id":"QueryProcessAffinityUpdateMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847568,"/size":20,"@id":"RpcStringFreeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847600,"/size":20,"@id":"RpcStringFreeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523883,"/size":32,"@id":"TransactNamedPipe$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197732,"/size":56,"@id":"UnicodeOrASCIIFromUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516368,"/size":11,"@id":"WSCEnumProtocols"}

@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":206380,"/size":49,"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773520,"/size":496,"@id":"AppXGetApplicationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155424,"/size":16,"@id":"CreateFileDowngrade_Win7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843056,"/size":32,"@id":"DbgPrintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842992,"/size":32,"@id":"DbgPrintf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330304,"/size":232,"@id":"EnumStateSetLimits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203296,"/size":112,"@id":"GetStagedPackageOrigin"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308496,"/size":304,"@id":"GlobalFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514992,"/size":10,"@id":"I_RpcFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514768,"/size":10,"@id":"I_RpcFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20432,"/size":136,"@id":"LoadPackagedLibrary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381904,"/size":48,"@id":"MapViewOfFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":848192,"/size":12,"@id":"SHGetDriveMedia"}

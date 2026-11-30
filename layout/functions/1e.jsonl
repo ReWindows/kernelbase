@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":760300,"/size":180,"@id":"?EnsureCapacity@Containers@WalkStructuredState@@AEAAJ_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344408,"/size":120,"@id":"AllocCodePageHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":836088,"/size":208,"@id":"BaseSetDnsDomain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844688,"/size":15,"@id":"GdipGetEncoderParameterListSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844768,"/size":15,"@id":"GdipGetEncoderParameterListSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":732880,"/size":96,"@id":"GenerateConsoleCtrlEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497216,"/size":64,"@id":"GetSystemWow64DirectoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506720,"/size":96,"@id":"IsEfsClientDecryptFilePresent"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":473728,"/size":32,"@id":"OpenRegKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480592,"/size":92,"@id":"PerfpGetBufferPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":811912,"/size":128,"@id":"ProcessIdToHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847152,"/size":30,"@id":"PropVariantToStrRet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847216,"/size":30,"@id":"PropVariantToStrRet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":730832,"/size":48,"@id":"ReadConsoleOutputCharacterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333680,"/size":48,"@id":"ResetEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396576,"/size":16,"@id":"ResolveDelayLoadedAPI"}

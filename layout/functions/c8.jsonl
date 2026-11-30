@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":850064,"/size":21,"@id":"CoInternetCombineUrlEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850128,"/size":21,"@id":"CoInternetCombineUrlEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438024,"/size":224,"@id":"ConsoleCreateHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":728712,"/size":76,"@id":"ConsoleIsCallerInLowbox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412516,"/size":44,"@id":"CopyOffloadIncapableStatus"}
