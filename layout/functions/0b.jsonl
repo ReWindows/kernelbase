@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":933352,"/size":204,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@3AEBU?$_tlgWrapSz@G@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132080,"/size":112,"@id":"?DefaultDetectServer@URL@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737256,"/size":204,"@id":"?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1612156,"/size":168,"@id":"BasepGetComputerNameExWRtlAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650679,"/size":159,"@id":"CreateHardLinkW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1115776,"/size":112,"@id":"FindNextChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1422992,"/size":64,"@id":"GetConsoleAliasA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1604368,"/size":180,"@id":"GetDeveloperDriveEnablementState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1004096,"/size":48,"@id":"InitializeSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":987632,"/size":148,"@id":"MakeAbsoluteSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1243235,"/size":139,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1637414,"/size":32,"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1249760,"/size":32,"@id":"api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1239873,"/size":31,"@id":"memset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1399096,"/size":54,"@id":"wil::ThreadFailureCallback<<lambda_eb183cddec20567388a4a08f11ea14c6> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":937624,"/size":204,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@3AEBU?$_tlgWrapSz@G@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151712,"/size":112,"@id":"?DefaultDetectServer@URL@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710232,"/size":204,"@id":"?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1614828,"/size":168,"@id":"BasepGetComputerNameExWRtlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653351,"/size":159,"@id":"CreateHardLinkW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1119040,"/size":112,"@id":"FindNextChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1433424,"/size":64,"@id":"GetConsoleAliasA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1607040,"/size":180,"@id":"GetDeveloperDriveEnablementState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1008480,"/size":48,"@id":"InitializeSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":992016,"/size":148,"@id":"MakeAbsoluteSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1246787,"/size":139,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1639728,"/size":32,"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1253312,"/size":32,"@id":"api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1243425,"/size":31,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1409512,"/size":54,"@id":"wil::ThreadFailureCallback<<lambda_eb183cddec20567388a4a08f11ea14c6> >"}
