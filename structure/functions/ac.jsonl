@@ -1,9 +1,10 @@
-{"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","symbol_ids":["?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z"]}
+{"@id":"?DeleteFileW@Remover@?A0x6f68fd38@@AEAAJPEBGAEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?DeleteFileW@Remover@?A0x6f68fd38@@AEAAJPEBGAEBU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","symbol_ids":["?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","FormUrlCombineResultW"]}
 {"@id":"DestroyPrivateObjectSecurity","symbol_ids":["DestroyPrivateObjectSecurity"]}
+{"@id":"DsLogEntry","symbol_ids":["DsLogEntry","NlaAddToTypeSet","TracePrintfA","TracePrintfW"]}
 {"@id":"FindNextStreamW","symbol_ids":["FindNextStreamW"]}
 {"@id":"IdnToUnicode","symbol_ids":["IdnToUnicode"]}
 {"@id":"NlsConvertIntegerToString","symbol_ids":["NlsConvertIntegerToString"]}
 {"@id":"RegDeleteTreeW","symbol_ids":["RegDeleteTreeW"]}
-{"@id":"RpcBindingSetAuthInfoA","symbol_ids":["RpcBindingSetAuthInfoA","RpcBindingSetAuthInfoExA"]}
 {"@id":"SetIsSideloadingEnabled","symbol_ids":["SetIsSideloadingEnabled"]}
 {"@id":"VirtualQuery","symbol_ids":["VirtualQuery"]}

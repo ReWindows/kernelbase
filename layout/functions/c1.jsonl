@@ -1,12 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":448192,"/size":32,"@id":"AreAllAccessesGranted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478400,"/size":16,"@id":"GetCurrentProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478400,"/size":5,"@id":"GetCurrentProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42220,"/size":204,"@id":"GetSortVersionHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408748,"/size":212,"@id":"GetTimeFormatInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682236,"/size":240,"@id":"GetWCDecomposedMBErr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496624,"/size":16,"@id":"MFllMulDiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682364,"/size":240,"@id":"GetWCDecomposedMBErr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823872,"/size":26,"@id":"IntlPercentEncodeNormalize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496672,"/size":16,"@id":"MFllMulDiv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338224,"/size":32,"@id":"NlsGetCacheUpdateCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426528,"/size":64,"@id":"PathIsUNCServerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20992,"/size":32,"@id":"RemovePackageStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349216,"/size":96,"@id":"SetEnvironmentVariableW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444832,"/size":64,"@id":"SetFileApisToOEM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491232,"/size":32,"@id":"api_ms_win_core_bicltapi_l1_1_3_BiActivateDeferredWorkItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490816,"/size":32,"@id":"api_ms_win_core_bicltapi_l1_1_3_BiActivateDeferredWorkItem"}

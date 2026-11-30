@@ -1,5 +1,4 @@
 {"@id":"?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z","symbol_ids":["?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z"]}
-{"@id":"?CleanupContextForChildProcess@?A0xf45743ba@@YAXPEAGPEAX11@Z","symbol_ids":["?CleanupContextForChildProcess@?A0xf45743ba@@YAXPEAGPEAX11@Z"]}
 {"@id":"?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z","symbol_ids":["?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z"]}
 {"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
 {"@id":"?PathMatchSpecHelper@@YAHPEBD0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBD0K@Z"]}
@@ -7,9 +6,9 @@
 {"@id":"GetCPFileNameFromRegistry","symbol_ids":["GetCPFileNameFromRegistry"]}
 {"@id":"GetDynamicTimeZoneInformation","symbol_ids":["GetDynamicTimeZoneInformation"]}
 {"@id":"GetPackageOSMaxVersionTested","symbol_ids":["GetPackageOSMaxVersionTested"]}
+{"@id":"GetStorageSettings","symbol_ids":["GetStorageSettings","PropVariantToBooleanVector","PropVariantToDoubleVector","PropVariantToFileTimeVector","PropVariantToInt16Vector","PropVariantToInt32Vector","PropVariantToInt64Vector","PropVariantToStringVector","PropVariantToUInt16Vector","PropVariantToUInt32Vector","PropVariantToUInt64Vector","RegisterScaleChangeNotificationsForWindow","VariantToBooleanArray","VariantToDoubleArray","VariantToInt16Array","VariantToInt32Array","VariantToInt64Array","VariantToStringArray","VariantToUInt16Array","VariantToUInt32Array","VariantToUInt64Array"]}
 {"@id":"IsSHCoCreateInstanceWorkerPresent","symbol_ids":["IsSHCoCreateInstanceWorkerPresent"]}
 {"@id":"IsSideloadingPolicyApplied","symbol_ids":["IsSideloadingPolicyApplied"]}
-{"@id":"MFCreateDXSurfaceBuffer_Stub","symbol_ids":["MFCreateDXSurfaceBuffer_Stub","MFCreateVideoMixer","MFCreateVideoPresenter","MFCreateVideoPresenter2","WSDXMLGetValueFromAny"]}
 {"@id":"NlsGetACPFromLocale","symbol_ids":["NlsGetACPFromLocale"]}
 {"@id":"PerfIncrementULongCounterValue","symbol_ids":["PerfIncrementULongCounterValue"]}
 {"@id":"StrCmpIW","symbol_ids":["StrCmpIW"]}

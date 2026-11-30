@@ -1,4 +1,4 @@
-{"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","symbol_ids":["?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"]}
+{"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","symbol_ids":["?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","StateSpace::GetHive"]}
 {"@id":"?GetOSMinVersion@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEA_K@Z","symbol_ids":["?GetOSMinVersion@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEA_K@Z"]}
 {"@id":"BaseRegOpenClassKey","symbol_ids":["BaseRegOpenClassKey"]}
 {"@id":"GetCompressedFileSizeW","symbol_ids":["GetCompressedFileSizeW"]}
@@ -6,6 +6,7 @@
 {"@id":"GetPackageId","symbol_ids":["GetPackageId"]}
 {"@id":"PsspThunkWin32Nt_PROCESS_INFORMATION","symbol_ids":["PsspThunkWin32Nt_PROCESS_INFORMATION"]}
 {"@id":"RegKrnGetTermsrvRegistryExtensionFlags","symbol_ids":["RegKrnGetTermsrvRegistryExtensionFlags"]}
+{"@id":"RegQueryValueExW#1","symbol_ids":["RegQueryValueExW"]}
 {"@id":"SHExpandEnvironmentStringsA","symbol_ids":["SHExpandEnvironmentStringsA"]}
 {"@id":"SetSecurityDescriptorSacl","symbol_ids":["SetSecurityDescriptorSacl"]}
 {"@id":"StringCbCatW","symbol_ids":["StringCbCatW"]}

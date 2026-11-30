@@ -2,11 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":301936,"/size":144,"@id":"CharPrevW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367296,"/size":112,"@id":"EnumCalendarInfoExEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414784,"/size":80,"@id":"GetExitCodeThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497136,"/size":6,"@id":"MsiDatabaseIsTablePersistentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473864,"/size":100,"@id":"PerfpFindQueryItemInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398944,"/size":480,"@id":"PerfpRegisterCounterSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723264,"/size":144,"@id":"SHRegSetUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723280,"/size":144,"@id":"SHRegSetUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323536,"/size":80,"@id":"SetThreadToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304784,"/size":144,"@id":"StrStrIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785792,"/size":48,"@id":"Wow64RevertWow64FsRedirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785808,"/size":48,"@id":"Wow64RevertWow64FsRedirection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487888,"/size":32,"@id":"__imp_load_RsopLoggingEnabledInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487776,"/size":20,"@id":"__imp_load_WerSetFlagsWorker"}

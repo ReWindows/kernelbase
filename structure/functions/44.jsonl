@@ -1,5 +1,5 @@
 {"@id":"?DetectPath@URL@@QEAAHXZ","symbol_ids":["?DetectPath@URL@@QEAAHXZ"]}
-{"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K@Z","symbol_ids":["?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K@Z"]}
+{"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K@Z","symbol_ids":["?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K@Z","ReservedForLocalUse::ReallocateCapabilityArray"]}
 {"@id":"DebugBreak","symbol_ids":["DebugBreak"]}
 {"@id":"GetGeoLCID","symbol_ids":["GetGeoLCID"]}
 {"@id":"GetSystemDefaultUILanguage","symbol_ids":["GetSystemDefaultUILanguage"]}

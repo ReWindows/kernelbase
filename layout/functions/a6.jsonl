@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16132,"/size":268,"@id":"?FeedDefaultServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16132,"/size":262,"@id":"?FeedDefaultServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305672,"/size":72,"@id":"?HexToWord@@YAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":763352,"/size":152,"@id":"?IsRegistryKeyOwnedBySystem@AppXMiniRepository@@CAJPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763368,"/size":152,"@id":"?IsRegistryKeyOwnedBySystem@AppXMiniRepository@@CAJPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250340,"/size":76,"@id":"?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699036,"/size":148,"@id":"GetGeoInfoFromRegionName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692496,"/size":368,"@id":"NlsEventDataDescCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731120,"/size":1136,"@id":"PssWalkSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699052,"/size":148,"@id":"GetGeoInfoFromRegionName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692512,"/size":368,"@id":"NlsEventDataDescCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821808,"/size":15,"@id":"PSLookupPropertyHandlerCLSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731136,"/size":640,"@id":"PssWalkSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452400,"/size":32,"@id":"SetSecurityDescriptorRMControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493296,"/size":32,"@id":"__imp_load_BasepQueryAppCompat"}

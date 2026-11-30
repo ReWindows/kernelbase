@@ -1,6 +1,6 @@
 {"@id":"BasepSelectReadyChunk","symbol_ids":["BasepSelectReadyChunk"]}
+{"@id":"BuildExplicitAccessWithNameW","symbol_ids":["BuildExplicitAccessWithNameW"]}
 {"@id":"FaxFreeSenderInformation","symbol_ids":["FaxFreeSenderInformation","FaxGetSenderInformation","FaxSetSenderInformation"]}
 {"@id":"GetRcConfig","symbol_ids":["GetRcConfig"]}
-{"@id":"MFLoadSignedLibrary","symbol_ids":["MFLoadSignedLibrary"]}
 {"@id":"RtlStringCchPrintfW","symbol_ids":["RtlStringCchPrintfW"]}
 {"@id":"UrlApplySchemeA","symbol_ids":["UrlApplySchemeA"]}
