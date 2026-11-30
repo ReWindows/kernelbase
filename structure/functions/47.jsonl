@@ -1,0 +1,11 @@
+{"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z","symbol_ids":["?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"]}
+{"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"]}
+{"@id":"DebugActiveProcess","symbol_ids":["DebugActiveProcess"]}
+{"@id":"GetModuleHandleW","symbol_ids":["GetModuleHandleW"]}
+{"@id":"GetPackagePathByFullName","symbol_ids":["GetPackagePathByFullName"]}
+{"@id":"OpenFileMappingW","symbol_ids":["OpenFileMappingW"]}
+{"@id":"ReadConsoleOutputW","symbol_ids":["ReadConsoleOutputW"]}
+{"@id":"SetLocaleInfoHelper","symbol_ids":["SetLocaleInfoHelper"]}
+{"@id":"VerLanguageNameW","symbol_ids":["VerLanguageNameW"]}
+{"@id":"__tailMerge_ext_ms_win_kernel32_appcompat_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_kernel32_appcompat_l1_1_0_dll"]}
+{"@id":"_purecall","symbol_ids":["_purecall"]}

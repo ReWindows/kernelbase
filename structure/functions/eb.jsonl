@@ -1,0 +1,9 @@
+{"@id":"?PAL_IsMachineDomainJoined@Nfp@@YA_NXZ","symbol_ids":["?PAL_IsMachineDomainJoined@Nfp@@YA_NXZ","CanOverrideScaleFactor","GetIsImmersiveColorUsingHighContrast","GetIsImmersiveExpression"]}
+{"@id":"BasepIsCurDirAllowedForPlainExeNames","symbol_ids":["BasepIsCurDirAllowedForPlainExeNames"]}
+{"@id":"BuildRootKeyName","symbol_ids":["BuildRootKeyName"]}
+{"@id":"EnumStateClear","symbol_ids":["EnumStateClear"]}
+{"@id":"FindSymbolicLinkEntry","symbol_ids":["FindSymbolicLinkEntry"]}
+{"@id":"LoadLibraryA","symbol_ids":["LoadLibraryA"]}
+{"@id":"OpenCombinedClassesRoot","symbol_ids":["OpenCombinedClassesRoot"]}
+{"@id":"WriteConsoleInternal","symbol_ids":["WriteConsoleInternal"]}
+{"@id":"wprintf","symbol_ids":["wprintf"]}

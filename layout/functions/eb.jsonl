@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":514112,"/size":240,"@id":"?PAL_IsMachineDomainJoined@Nfp@@YA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434576,"/size":80,"@id":"BasepIsCurDirAllowedForPlainExeNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45148,"/size":260,"@id":"BuildRootKeyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339272,"/size":100,"@id":"EnumStateClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827040,"/size":140,"@id":"FindSymbolicLinkEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439936,"/size":80,"@id":"LoadLibraryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395452,"/size":268,"@id":"OpenCombinedClassesRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222160,"/size":196,"@id":"WriteConsoleInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737632,"/size":64,"@id":"wprintf"}

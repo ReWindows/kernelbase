@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":443096,"/size":168,"@id":"?Create@?$StateEnumerator@VRegKeyItemFetcher@@@@SAJIPEAUtag_STATE_ENUM_ITEM@@PEAVRegKeyItemFetcher@@0PEAIPEA_NPEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768812,"/size":260,"@id":"?OpenPackage@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447760,"/size":368,"@id":"BasepSetProcessBackground"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438704,"/size":76,"@id":"CreatePrivateObjectSecurityEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137244,"/size":132,"@id":"FindVersionResourceSafe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121472,"/size":60,"@id":"GetCurrentPackageApplicationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507876,"/size":92,"@id":"IsBasepNotifyLoadStringResourcePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727840,"/size":68,"@id":"MinSortIsDefinedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719916,"/size":144,"@id":"NlsCreateDataFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496772,"/size":12,"@id":"NtTerminateProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461696,"/size":176,"@id":"ReadFileScatter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471968,"/size":64,"@id":"SetProcessPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494784,"/size":208,"@id":"StrRStrIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504448,"/size":128,"@id":"__tailMerge_ext_ms_win_shell32_shellcom_l1_1_0_dll"}

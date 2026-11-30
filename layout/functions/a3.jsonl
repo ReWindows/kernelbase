@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":767908,"/size":128,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250764,"/size":68,"@id":"?Reset@ShStrW@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15580,"/size":160,"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796448,"/size":96,"@id":"AddAuditAccessAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651712,"/size":128,"@id":"CharPrevExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694640,"/size":112,"@id":"EnumCalendarInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339992,"/size":228,"@id":"EnumStateGetNextEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446256,"/size":96,"@id":"GetVolumeNameForVolumeMountPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433480,"/size":272,"@id":"PcwpSendIoctl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221972,"/size":56,"@id":"SetTEBLangID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17712,"/size":372,"@id":"UpdatePackageStatusForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221536,"/size":132,"@id":"WilInitialize"}

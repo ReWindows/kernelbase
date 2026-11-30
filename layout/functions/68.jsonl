@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":243600,"/size":208,"@id":"?FindFragmentW@@YAPEBGPEBGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58488,"/size":232,"@id":"?OpenFamily@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64388,"/size":336,"@id":"?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654928,"/size":304,"@id":"BasepCopyEfsDescriptorProtector"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662788,"/size":116,"@id":"BasepOpenPendingRenameMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492664,"/size":344,"@id":"FindParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48880,"/size":112,"@id":"GetEffectivePackageStatusForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293392,"/size":80,"@id":"IsValidSeparatorString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481376,"/size":220,"@id":"PerfpNotificationCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754704,"/size":80,"@id":"PssCaptureSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435280,"/size":176,"@id":"SetEndOfFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505344,"/size":32,"@id":"__imp_load_EfsClientDecryptFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496748,"/size":12,"@id":"_wcsicmp"}

@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":806848,"/size":224,"@id":"AllocateUserPhysicalPagesNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490676,"/size":204,"@id":"BasePrepareReasonContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83688,"/size":1644,"@id":"BasepCopyEncryptionIfNeeded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267988,"/size":56,"@id":"FindLocaleHashNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457856,"/size":96,"@id":"GetFileMUIPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463328,"/size":48,"@id":"GetProductInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10096,"/size":116,"@id":"GetSubKeyCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78560,"/size":120,"@id":"GetSystemDefaultLocaleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408864,"/size":64,"@id":"IdnToAscii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849648,"/size":1472,"@id":"PSPropertyBag_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470208,"/size":112,"@id":"PathCchStripPrefix"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648224,"/size":64,"@id":"RefreshPolicyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496720,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305472,"/size":208,"@id":"StringCchCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851120,"/size":576,"@id":"WSDXMLBuildAnyForSingleElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502192,"/size":32,"@id":"__imp_load_GetApplicationRecoveryCallbackWorker"}

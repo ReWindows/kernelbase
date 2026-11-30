@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":780900,"/size":444,"@id":"?GetChars@Base32Encoding@Common@@SAJPEBEKKPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765696,"/size":632,"@id":"?PackageSidFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394832,"/size":64,"@id":"ActivateActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398272,"/size":864,"@id":"BasepCreateLowBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824528,"/size":288,"@id":"GetOverlappedResultEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807328,"/size":160,"@id":"GetSystemFileCacheSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853804,"/size":128,"@id":"HviGetHardwareFeatures"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434960,"/size":48,"@id":"ImpersonateSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478280,"/size":136,"@id":"PerfpFindCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826672,"/size":208,"@id":"SetProcessDefaultCpuSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467168,"/size":240,"@id":"SetProcessWorkingSetSizeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467008,"/size":80,"@id":"UnsubscribeEdpEnabledStateChange"}

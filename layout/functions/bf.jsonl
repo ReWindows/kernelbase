@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":439472,"/size":240,"@id":"DisconnectNamedPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487632,"/size":416,"@id":"GetSystemTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732288,"/size":48,"@id":"ReadConsoleInputExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179856,"/size":400,"@id":"ReadFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348752,"/size":128,"@id":"SetConsoleInputExeNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798032,"/size":64,"@id":"SetPrivateObjectSecurityEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853568,"/size":96,"@id":"WTSCreateListenerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498320,"/size":32,"@id":"__imp_load_RemoteRegEnumKeyWrapper"}

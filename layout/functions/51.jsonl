@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":18752,"/size":260,"@id":"?BlendParts@@YAXPEAU_UrlParts@@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760512,"/size":340,"@id":"?ResetState@StateSpace@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468588,"/size":420,"@id":"BuildSubSysCommandLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73616,"/size":1668,"@id":"CompareStringOrdinalNullTerminated"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222356,"/size":360,"@id":"ConsoleCallServerGeneric"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466628,"/size":316,"@id":"CsrBasepDefineDosDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149984,"/size":128,"@id":"ExpandEnvironmentStringsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822720,"/size":48,"@id":"GetCurrentThreadStackLimits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331952,"/size":152,"@id":"GetSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434240,"/size":16,"@id":"PathCchAppend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386928,"/size":432,"@id":"RegOpenUserClassesRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736528,"/size":32,"@id":"_cexit"}

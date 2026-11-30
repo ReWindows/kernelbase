@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":243300,"/size":92,"@id":"?BreakQuery@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4188,"/size":84,"@id":"?IsValidOverride@StateFileTime@@SA_NAEBU_FILETIME@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505872,"/size":16,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserSize64@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430752,"/size":48,"@id":"AddAccessAllowedAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496832,"/size":12,"@id":"DbgPrint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326992,"/size":456,"@id":"EnumSystemGeoID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844864,"/size":64,"@id":"FmsGetGDILogFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141520,"/size":368,"@id":"GetFileVersionInfoSizeExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300480,"/size":336,"@id":"Internal_EnumDateFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429712,"/size":64,"@id":"StrCmpLogicalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502160,"/size":32,"@id":"__imp_load_WerRegisterRuntimeExceptionModuleWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502384,"/size":32,"@id":"__imp_load_WerpNotifyUseStringResourceWorker"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":777368,"/size":244,"@id":"??1DirectoryTreeWalker@Common@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5316,"/size":1096,"@id":"?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75480,"/size":128,"@id":"?ParseVersion@ReservedForLocalUse@@YAJPEBGPEAUPACKAGE_VERSION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93472,"/size":84,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26760,"/size":88,"@id":"?WininetCopyUrlForParse@@YAJPEAVShStrW@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349836,"/size":180,"@id":"BasepSetThreadPriorities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250480,"/size":96,"@id":"ChrCmpIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840464,"/size":612,"@id":"CreateMultipartUserClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647808,"/size":80,"@id":"GetNextFgPolicyRefreshInfoInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219728,"/size":248,"@id":"KernelBaseDllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286480,"/size":980,"@id":"NlsUpdateCacheInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743472,"/size":96,"@id":"PathRemoveFileSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736112,"/size":112,"@id":"SetConsoleInputExeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469040,"/size":112,"@id":"UrlGetLocationW"}

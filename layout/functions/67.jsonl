@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15740,"/size":212,"@id":"?GetAppContainerSidFromToken@AppContainerRegistration@@CAJPEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83612,"/size":76,"@id":"?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92352,"/size":128,"@id":"?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380184,"/size":500,"@id":"?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219120,"/size":132,"@id":"AllocTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154992,"/size":308,"@id":"BaseDllMapResourceIdW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839624,"/size":80,"@id":"BasepUnInitComputerNameCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650464,"/size":112,"@id":"DsMakePasswordCredentialsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841076,"/size":396,"@id":"ExtractClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732160,"/size":48,"@id":"FillConsoleOutputCharacterW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851696,"/size":32,"@id":"GetCurrentExpressionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409304,"/size":280,"@id":"KGetUnlockSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385136,"/size":112,"@id":"OpenThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244528,"/size":164,"@id":"PathFindFileNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817344,"/size":240,"@id":"SetCommConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507488,"/size":32,"@id":"__imp_load_CompleteAppExecutionAliasProcessCreation"}

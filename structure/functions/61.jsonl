@@ -1,0 +1,13 @@
+{"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","symbol_ids":["?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z"]}
+{"@id":"AdjustTokenGroups","symbol_ids":["AdjustTokenGroups"]}
+{"@id":"CreateFileInternal","symbol_ids":["CreateFileInternal"]}
+{"@id":"CreatePrivateNamespaceW","symbol_ids":["CreatePrivateNamespaceW"]}
+{"@id":"EscapeCommFunction","symbol_ids":["EscapeCommFunction"]}
+{"@id":"GetThreadId","symbol_ids":["GetThreadId"]}
+{"@id":"LocalOpenPerformanceData","symbol_ids":["LocalOpenPerformanceData"]}
+{"@id":"PrivCopyFileExW","symbol_ids":["PrivCopyFileExW"]}
+{"@id":"ReadConsoleOutputInternal","symbol_ids":["ReadConsoleOutputInternal"]}
+{"@id":"RemoveScriptFromLocaleName","symbol_ids":["RemoveScriptFromLocaleName"]}
+{"@id":"RtlUnhandledExceptionFilter","symbol_ids":["RtlUnhandledExceptionFilter"]}
+{"@id":"__imp_load_RemoteRegQueryValueWrapper","symbol_ids":["__imp_load_RemoteRegQueryValueWrapper"]}
+{"@id":"__imp_load_TermsrvRestoreKey","symbol_ids":["__imp_load_TermsrvRestoreKey"]}

@@ -1,0 +1,7 @@
+{"@id":"ApiSetQueryApiSetPresence","symbol_ids":["ApiSetQueryApiSetPresence"]}
+{"@id":"AppPolicyGetCreateFileAccess","symbol_ids":["AppPolicyGetCreateFileAccess"]}
+{"@id":"CreateThread","symbol_ids":["CreateThread"]}
+{"@id":"LocalBaseRegLoadKey","symbol_ids":["LocalBaseRegLoadKey"]}
+{"@id":"RtlStringCchCopyW","symbol_ids":["RtlStringCchCopyW"]}
+{"@id":"StrCSpnIA","symbol_ids":["StrCSpnIA"]}
+{"@id":"StrIsIntlEqualA","symbol_ids":["StrIsIntlEqualA"]}

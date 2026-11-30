@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":777888,"/size":32,"@id":"?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68104,"/size":104,"@id":"?IsStringProhibited@ReservedForLocalUse@@YA_NIPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428988,"/size":36,"@id":"BaseFormatTimeOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712240,"/size":60,"@id":"ConvertGroupingWordsToInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712300,"/size":1764,"@id":"DoFormatCurrency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395136,"/size":16,"@id":"KernelBaseGetGlobalData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444320,"/size":320,"@id":"SHRegGetBoolUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712044,"/size":60,"@id":"ValidateString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502640,"/size":128,"@id":"__tailMerge_ext_ms_win_gpapi_grouppolicy_l1_1_0_dll"}

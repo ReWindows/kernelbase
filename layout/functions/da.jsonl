@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":249232,"/size":28,"@id":"??1URL_STRING@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238180,"/size":252,"@id":"?BuildDosPath@@YAJPEAU_UrlParts@@PEAVShStrW@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67108,"/size":148,"@id":"?FormatPublisherId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93308,"/size":40,"@id":"?GetHeap@ReservedForLocalUse@@YAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156560,"/size":148,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722088,"/size":88,"@id":"ConvertDateStringToTokenizedWords"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298248,"/size":808,"@id":"EnumDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801568,"/size":36,"@id":"EnumResourceTypesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853440,"/size":64,"@id":"FDSA_InsertItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495312,"/size":128,"@id":"GetFileVersionInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415392,"/size":96,"@id":"RegisterWaitForSingleObjectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817328,"/size":16,"@id":"SetCommBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505704,"/size":40,"@id":"_DllMainCRTStartupForGS2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505952,"/size":32,"@id":"api_ms_win_core_psm_tc_l1_1_0_PsmApplyTaskCompletion"}

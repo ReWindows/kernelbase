@@ -1,0 +1,16 @@
+{"@id":"?SetSize@ShStrW@@QEAAJK@Z","symbol_ids":["?SetSize@ShStrW@@QEAAJK@Z"]}
+{"@id":"AllocConsole","symbol_ids":["AllocConsole"]}
+{"@id":"CloseGlobalizationUserSettingsKey","symbol_ids":["CloseGlobalizationUserSettingsKey"]}
+{"@id":"CreateRemoteThread","symbol_ids":["CreateRemoteThread"]}
+{"@id":"FindLFNorSFN_U","symbol_ids":["FindLFNorSFN_U"]}
+{"@id":"FoldDigits","symbol_ids":["FoldDigits"]}
+{"@id":"GetUserInfo","symbol_ids":["GetUserInfo"]}
+{"@id":"PathIsLFNFileSpecA","symbol_ids":["PathIsLFNFileSpecA"]}
+{"@id":"PathParseIconLocationW","symbol_ids":["PathParseIconLocationW"]}
+{"@id":"PathRemoveExtensionA","symbol_ids":["PathRemoveExtensionA"]}
+{"@id":"SetLocalTime","symbol_ids":["SetLocalTime"]}
+{"@id":"TelpReadUsersGroupPolicySetting","symbol_ids":["TelpReadUsersGroupPolicySetting"]}
+{"@id":"_SetGlobalCacheGeneration","symbol_ids":["_SetGlobalCacheGeneration"]}
+{"@id":"__delayLoadHelper2","symbol_ids":["__delayLoadHelper2"]}
+{"@id":"__imp_load_FreeGPOListInternalWWorker","symbol_ids":["__imp_load_FreeGPOListInternalWWorker"]}
+{"@id":"time","symbol_ids":["time"]}

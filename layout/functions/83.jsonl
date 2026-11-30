@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":10884,"/size":568,"@id":"?OpenMappingsRegistryKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651232,"/size":32,"@id":"BaseDumpAppcompatCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448484,"/size":204,"@id":"BasepSetProcessPriorities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459536,"/size":32,"@id":"CalculateAspectRatio"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256768,"/size":100,"@id":"CharUpperBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844256,"/size":32,"@id":"CreateDUIWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124080,"/size":192,"@id":"GetApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714208,"/size":140,"@id":"GetCurrencyFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94032,"/size":48,"@id":"GetLengthSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486560,"/size":140,"@id":"PcwSendStatelessNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34448,"/size":80,"@id":"PcwSetQueryItemUserData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157408,"/size":88,"@id":"RestrictRegType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498256,"/size":32,"@id":"__imp_load_BaseRegDeleteKeyEx"}

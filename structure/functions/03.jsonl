@@ -1,0 +1,11 @@
+{"@id":"?_Log_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_Log_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
+{"@id":"CopyContext","symbol_ids":["CopyContext"]}
+{"@id":"CopyRectangle","symbol_ids":["CopyRectangle"]}
+{"@id":"GetPackageStatusForUser","symbol_ids":["GetPackageStatusForUser"]}
+{"@id":"NlsStrEqualW","symbol_ids":["NlsStrEqualW"]}
+{"@id":"PathGetDriveNumberA","symbol_ids":["PathGetDriveNumberA"]}
+{"@id":"RaiseException","symbol_ids":["RaiseException"]}
+{"@id":"SleepConditionVariableSRW","symbol_ids":["SleepConditionVariableSRW"]}
+{"@id":"StrStrNW","symbol_ids":["StrStrNW"]}
+{"@id":"__report_rangecheckfailure","symbol_ids":["__report_rangecheckfailure"]}
+{"@id":"__wgetmainargs","symbol_ids":["__wgetmainargs"]}

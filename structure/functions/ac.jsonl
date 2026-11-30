@@ -1,0 +1,10 @@
+{"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","symbol_ids":["?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z"]}
+{"@id":"DestroyPrivateObjectSecurity","symbol_ids":["DestroyPrivateObjectSecurity"]}
+{"@id":"FindNextStreamW","symbol_ids":["FindNextStreamW"]}
+{"@id":"GetIsEdpEnabled","symbol_ids":["GetIsEdpEnabled"]}
+{"@id":"IdnToUnicode","symbol_ids":["IdnToUnicode"]}
+{"@id":"NlsConvertIntegerToString","symbol_ids":["NlsConvertIntegerToString"]}
+{"@id":"RegDeleteTreeW","symbol_ids":["RegDeleteTreeW"]}
+{"@id":"RpcBindingSetAuthInfoA","symbol_ids":["RpcBindingSetAuthInfoA","RpcBindingSetAuthInfoExA"]}
+{"@id":"SetIsSideloadingEnabled","symbol_ids":["SetIsSideloadingEnabled"]}
+{"@id":"VirtualQuery","symbol_ids":["VirtualQuery"]}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":466032,"/size":48,"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682068,"/size":56,"@id":"?GetNTDLLModuleHandle@details@wil@@YAPEAUHINSTANCE__@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219628,"/size":100,"@id":"ConsoleCallServerWithBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844928,"/size":80,"@id":"FmsGetGdiLogicalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465184,"/size":16,"@id":"GetOverlappedResult_Win7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296000,"/size":704,"@id":"GetStringTableEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393344,"/size":400,"@id":"HeapWalk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467968,"/size":64,"@id":"PerfpCompareCounterSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486080,"/size":80,"@id":"QueryIdleProcessorCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328608,"/size":176,"@id":"SetHandleInformation"}

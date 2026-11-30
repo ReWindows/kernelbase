@@ -1,0 +1,7 @@
+{"@id":"?ReadPolicy@@YAJW4UpdatePolicy@@PEAPEAUUpdatePolicyValue@@@Z","symbol_ids":["?ReadPolicy@@YAJW4UpdatePolicy@@PEAPEAUUpdatePolicyValue@@@Z","?ReadPolicyWithFallback@@YAJW4EnterprisePolicy@@PEAPEAUEnterprisePolicyValue@@@Z","IStream_ReadStrLong","IndexedDB_BrowserQuota_GetSpaceConsumption","RegisterCurrentWindowChangeListener","SHCreateAssociationRegistration"]}
+{"@id":"GetComputerNameExW","symbol_ids":["GetComputerNameExW"]}
+{"@id":"PathSearchAndQualifyA","symbol_ids":["PathSearchAndQualifyA"]}
+{"@id":"PulseEvent","symbol_ids":["PulseEvent"]}
+{"@id":"QuirkIsEnabled2","symbol_ids":["QuirkIsEnabled2"]}
+{"@id":"RefreshPolicyExInternal","symbol_ids":["RefreshPolicyExInternal"]}
+{"@id":"RetrieveTimeZoneInformation","symbol_ids":["RetrieveTimeZoneInformation"]}

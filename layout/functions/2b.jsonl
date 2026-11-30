@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":675492,"/size":144,"@id":"?GetSchemeTypeAndFlagsA@@YA?AW4URL_SCHEME@@PEBDKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138844,"/size":324,"@id":"ConvertTimeZoneMuiString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180256,"/size":144,"@id":"GetEnvironmentVariableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5008,"/size":112,"@id":"GetPublisherRootFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10400,"/size":64,"@id":"IsCharLowerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423296,"/size":64,"@id":"IsNlsSqmOptedIn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743600,"/size":96,"@id":"PathUnquoteSpacesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483020,"/size":104,"@id":"PerfpNextInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414912,"/size":72,"@id":"QueryStateContainerCreatedNew"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808944,"/size":48,"@id":"UnregisterBadMemoryNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678272,"/size":400,"@id":"UrlCompareA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809040,"/size":160,"@id":"VirtualProtectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662512,"/size":60,"@id":"_TlgCreateWsz"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499520,"/size":32,"@id":"__imp_load_CheckDBCSEnabledExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505840,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}

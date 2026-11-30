@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":134068,"/size":44,"@id":"??1ProcessPackageGraphEntry@ARI@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673792,"/size":448,"@id":"?FeedFtpServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76644,"/size":140,"@id":"?FormatNameFromMoniker@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14928,"/size":408,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814656,"/size":576,"@id":"GetCommConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469440,"/size":304,"@id":"GetPackageApplicationProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120360,"/size":392,"@id":"RtlStringCbPrintfExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393744,"/size":192,"@id":"SetProcessValidCallTargets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844368,"/size":112,"@id":"UiaOnGetObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680512,"/size":176,"@id":"UrlGetLocationA"}

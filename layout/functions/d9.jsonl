@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":465316,"/size":124,"@id":"?BreakLogon@@YAXPEAGPEAU_LOGON@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845040,"/size":144,"@id":"FmsToggleOnDesignAxis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755040,"/size":128,"@id":"GetDeviceDriverFileNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844224,"/size":32,"@id":"GetScaleFactor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424784,"/size":288,"@id":"GetUserGeoID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351440,"/size":80,"@id":"GetWriteWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17168,"/size":80,"@id":"NormalizeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380896,"/size":92,"@id":"PathIsUNCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745936,"/size":80,"@id":"PathRemoveBackslashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710476,"/size":1568,"@id":"ValidateLocaleFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161360,"/size":384,"@id":"Wow64NtCreateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498608,"/size":32,"@id":"__imp_load_BaseRegSaveKeyEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505744,"/size":32,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetAppModelVersion"}

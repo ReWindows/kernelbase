@@ -1,0 +1,15 @@
+{"@id":"??$AutoPtrDeallocate@VAppXMiniRepository@@@Common@@YAXPEAVAppXMiniRepository@@@Z","symbol_ids":["??$AutoPtrDeallocate@VAppXMiniRepository@@@Common@@YAXPEAVAppXMiniRepository@@@Z"]}
+{"@id":"?PathCchFindExtensionA@@YAJPEBD_KPEAPEBD@Z","symbol_ids":["?PathCchFindExtensionA@@YAJPEBD_KPEAPEBD@Z"]}
+{"@id":"?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAI@Z","symbol_ids":["?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAI@Z"]}
+{"@id":"AltGetSystemDefaultUILanguage","symbol_ids":["AltGetSystemDefaultUILanguage"]}
+{"@id":"BasepMapModuleHandle","symbol_ids":["BasepMapModuleHandle"]}
+{"@id":"CreateThreadpoolWait","symbol_ids":["CreateThreadpoolWait"]}
+{"@id":"GetSystemLocaleHashNode","symbol_ids":["GetSystemLocaleHashNode"]}
+{"@id":"IsCharSpaceW","symbol_ids":["IsCharSpaceW"]}
+{"@id":"IsTransientLcid","symbol_ids":["IsTransientLcid"]}
+{"@id":"LoadCodePageAsDLL","symbol_ids":["LoadCodePageAsDLL"]}
+{"@id":"MapSAToRpcSA","symbol_ids":["MapSAToRpcSA"]}
+{"@id":"QueueUserAPC","symbol_ids":["QueueUserAPC"]}
+{"@id":"RegisterGPNotificationInternal","symbol_ids":["RegisterGPNotificationInternal"]}
+{"@id":"__imp_load_CheckAppXPackageBreakaway","symbol_ids":["__imp_load_CheckAppXPackageBreakaway"]}
+{"@id":"__tailMerge_ext_ms_win_kernel32_quirks_l1_1_1_dll","symbol_ids":["__tailMerge_ext_ms_win_kernel32_quirks_l1_1_1_dll"]}

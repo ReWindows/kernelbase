@@ -1,0 +1,7 @@
+{"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"InitializeContext","symbol_ids":["InitializeContext"]}
+{"@id":"LocalOpenCurrentUserLocalSettings","symbol_ids":["LocalOpenCurrentUserLocalSettings"]}
+{"@id":"SetEnvironmentVariableA","symbol_ids":["SetEnvironmentVariableA"]}
+{"@id":"SortGetHashCode","symbol_ids":["SortGetHashCode"]}
+{"@id":"WriteErasETW","symbol_ids":["WriteErasETW"]}
+{"@id":"__imp_load_BaseFlushAppcompatCacheWorker","symbol_ids":["__imp_load_BaseFlushAppcompatCacheWorker"]}

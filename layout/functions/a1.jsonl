@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":146968,"/size":448,"@id":"?Open@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447156,"/size":124,"@id":"?StrCopyOutW@@YAJPEBGPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80720,"/size":176,"@id":"AppXGetOSMaxVersionTested"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471584,"/size":112,"@id":"CreateProcessAsUserA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649840,"/size":128,"@id":"DsBindWithSpnExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428352,"/size":48,"@id":"FlsAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714348,"/size":1036,"@id":"GetCurrencyFormatWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494992,"/size":176,"@id":"GetModuleFileNameExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510036,"/size":92,"@id":"IsPsmAdjustActivationTokenPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811184,"/size":288,"@id":"NamedPipeEventSelect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328096,"/size":32,"@id":"PathRemoveExtensionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480700,"/size":220,"@id":"PerfpAddOrRemoveCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163620,"/size":284,"@id":"Wow64NtOpenKey"}

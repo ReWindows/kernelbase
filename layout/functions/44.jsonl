@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":246132,"/size":64,"@id":"?DetectPath@URL@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14432,"/size":496,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83128,"/size":280,"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812912,"/size":12,"@id":"DebugBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724944,"/size":144,"@id":"GetGeoLCID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450960,"/size":64,"@id":"GetSystemDefaultUILanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15952,"/size":224,"@id":"InternetTimeToSystemTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382032,"/size":80,"@id":"PathSkipRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817824,"/size":1040,"@id":"SetCommState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34244,"/size":204,"@id":"_OpenSubKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736880,"/size":288,"@id":"hgets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254336,"/size":44,"@id":"lstrlenW"}

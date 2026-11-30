@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":408596,"/size":68,"@id":"AllocatePredefinedHandleUnit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257120,"/size":208,"@id":"CharUpperW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135152,"/size":24,"@id":"GetFileVersionInfoSizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706248,"/size":52,"@id":"GetKatakana"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770896,"/size":64,"@id":"GetPackageApplicationResourcesContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312628,"/size":124,"@id":"M_SeekAndRead"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7680,"/size":260,"@id":"PsmCreateKeyWithDynamicId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826480,"/size":96,"@id":"QueryProcessAffinityUpdateMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291540,"/size":60,"@id":"UnicodeOrASCIIFromUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315168,"/size":1552,"@id":"Wow64RedirectKeyPathInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226096,"/size":448,"@id":"_GetMUIStringFromCache"}

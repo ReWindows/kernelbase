@@ -1,0 +1,12 @@
+{"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z","symbol_ids":["?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z","CreateDUIWrapperEx"]}
+{"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z","symbol_ids":["?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z"]}
+{"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z","symbol_ids":["?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"]}
+{"@id":"?NtStatusToHr@details@wil@@YAJJ@Z","symbol_ids":["?NtStatusToHr@details@wil@@YAJJ@Z"]}
+{"@id":"?PackageNameAndPublisherIdFromFamilyName@Internal@ARI@@YAJPEBGPEAIPEAG12@Z","symbol_ids":["?PackageNameAndPublisherIdFromFamilyName@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"]}
+{"@id":"?Push@FindDataStack@@QEAAJPEAXPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?Push@FindDataStack@@QEAAJPEAXPEAU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z"]}
+{"@id":"CreateTouchTooltip","symbol_ids":["CreateTouchTooltip"]}
+{"@id":"PerfpEnumerateInstances","symbol_ids":["PerfpEnumerateInstances"]}
+{"@id":"RegQueryInfoKeyW","symbol_ids":["RegQueryInfoKeyW"]}
+{"@id":"UpdateProcThreadAttribute","symbol_ids":["UpdateProcThreadAttribute"]}
+{"@id":"UrlIsW","symbol_ids":["UrlIsW"]}

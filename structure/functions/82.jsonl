@@ -1,0 +1,11 @@
+{"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z","symbol_ids":["?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z"]}
+{"@id":"ClosePrivateNamespace","symbol_ids":["ClosePrivateNamespace"]}
+{"@id":"GetHandleInformation","symbol_ids":["GetHandleInformation"]}
+{"@id":"InitOnceComplete","symbol_ids":["InitOnceComplete"]}
+{"@id":"IsValidGroupingString","symbol_ids":["IsValidGroupingString"]}
+{"@id":"PathGetDriveNumberW","symbol_ids":["PathGetDriveNumberW"]}
+{"@id":"ProcessVirtualMemory","symbol_ids":["ProcessVirtualMemory"]}
+{"@id":"QueueUserWorkItem","symbol_ids":["QueueUserWorkItem"]}
+{"@id":"RegUnLoadKeyA","symbol_ids":["RegUnLoadKeyA"]}
+{"@id":"SHRegCloseUSKey","symbol_ids":["SHRegCloseUSKey"]}
+{"@id":"__imp_load_DsMakePasswordCredentialsWWorker","symbol_ids":["__imp_load_DsMakePasswordCredentialsWWorker"]}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":121596,"/size":228,"@id":"?GetDependencyGraph@ReservedForLocalUse@@YAJPEAU_APPX_PROCESS_CONTEXT@@PEAPEBU_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240820,"/size":208,"@id":"?GetSchemeTypeAndFlagsSpecialW@@YA?AW4URL_SCHEME@@PEAGKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465200,"/size":116,"@id":"?InternetGetPart@@YAJKPEAU_UrlParts@@PEAVShStrW@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768036,"/size":232,"@id":"?LogDMRGetApplicationIdentityFailed@DependencyMiniRepository@ARI@@YAXPEBGJ_KPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762412,"/size":156,"@id":"?Push@Containers@WalkStructuredState@@QEAAJPEAXPEAUtag_STATE_ENUM_ITEM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63576,"/size":192,"@id":"?ReserveBuffer@StateAtom@@IEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646976,"/size":64,"@id":"AreThereVisibleShutdownScriptsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654064,"/size":864,"@id":"BasepCopyCompression"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348448,"/size":200,"@id":"BasepGetModuleHandleExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709408,"/size":156,"@id":"DestroyLocNameHashTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390656,"/size":16,"@id":"FreeSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726416,"/size":384,"@id":"MinSortChangeCase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710124,"/size":132,"@id":"NlsIsDll"}

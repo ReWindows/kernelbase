@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":461120,"/size":576,"@id":"CreateHardLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407856,"/size":48,"@id":"DisableThreadLibraryCalls"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494528,"/size":256,"@id":"GetProcessImageFileNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452080,"/size":36,"@id":"GetThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319776,"/size":144,"@id":"InsertLegacyDecomposedCharacter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766800,"/size":80,"@id":"PackageRelativeApplicationIdFromProductId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498352,"/size":32,"@id":"__imp_load_RemoteRegEnumValueWrapper"}

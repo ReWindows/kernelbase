@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":88352,"/size":148,"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18084,"/size":200,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55744,"/size":136,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50136,"/size":268,"@id":"?GetUserProfileFolderPath@@YAJW4PROFILE_FOLDER_ID@@PEBGPEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77848,"/size":68,"@id":"?VerifyPackageFamilyName@Internal@ARI@@YAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459216,"/size":320,"@id":"FindFirstChangeNotificationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132368,"/size":208,"@id":"GetPackageFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458896,"/size":80,"@id":"ObjectCloseAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450352,"/size":80,"@id":"PathCanonicalizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744224,"/size":304,"@id":"PathCommonPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177376,"/size":400,"@id":"RegCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733792,"/size":560,"@id":"WriteConsoleOutputInternal"}

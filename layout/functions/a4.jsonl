@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":780556,"/size":152,"@id":"?InsertGuid@StringBuilder@Common@@QEAAJKPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730500,"/size":396,"@id":"ConsoleSanitizeStandardIoObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472992,"/size":16,"@id":"FindCloseChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196176,"/size":688,"@id":"FindNextFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410752,"/size":48,"@id":"GetThreadPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514352,"/size":64,"@id":"HttpIsHostHstsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381600,"/size":368,"@id":"PathCommonPrefixW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793092,"/size":252,"@id":"PerfpWildcardMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333552,"/size":208,"@id":"RegDeleteKeyExInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158304,"/size":568,"@id":"RegSetValueExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312016,"/size":316,"@id":"SleepEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499552,"/size":32,"@id":"__imp_load_BasepSetFileEncryptionCompression"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503536,"/size":32,"@id":"__imp_load_GetNextFgPolicyRefreshInfoInternalWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509824,"/size":128,"@id":"__tailMerge_ext_ms_win_appxdeploymentclient_appxdeployonecore_l1_1_0_dll"}

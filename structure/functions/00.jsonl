@@ -1,0 +1,12 @@
+{"@id":"?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z"]}
+{"@id":"AppPolicyGetLifecycleManagement","symbol_ids":["AppPolicyGetLifecycleManagement"]}
+{"@id":"DeleteFiber","symbol_ids":["DeleteFiber"]}
+{"@id":"DisableRegCachingForConstrainedImpersonation","symbol_ids":["DisableRegCachingForConstrainedImpersonation"]}
+{"@id":"PathFileExistsA","symbol_ids":["PathFileExistsA"]}
+{"@id":"PerfIncrementULongLongCounterValue","symbol_ids":["PerfIncrementULongLongCounterValue"]}
+{"@id":"RtlUnicodeStringToAnsiString","symbol_ids":["RtlUnicodeStringToAnsiString"]}
+{"@id":"RtlpGetDynamicTimeZoneInformation","symbol_ids":["RtlpGetDynamicTimeZoneInformation"]}
+{"@id":"StoreTimeZoneCache","symbol_ids":["StoreTimeZoneCache"]}
+{"@id":"SwitchedRegCloseKeyRaiseUMException_Current","symbol_ids":["SwitchedRegCloseKeyRaiseUMException_Current"]}
+{"@id":"_TlgEnableCallback","symbol_ids":["_TlgEnableCallback"]}
+{"@id":"__imp_load_BaseCheckAppcompatCacheExWorker","symbol_ids":["__imp_load_BaseCheckAppcompatCacheExWorker"]}

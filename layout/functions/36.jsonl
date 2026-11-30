@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":53292,"/size":244,"@id":"?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13784,"/size":152,"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58764,"/size":132,"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10464,"/size":24,"@id":"AppContainerUnregisterSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28272,"/size":96,"@id":"AppPolicyGetWindowingModel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4272,"/size":416,"@id":"GetAppModelVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30448,"/size":416,"@id":"PathRelativePathToW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790544,"/size":80,"@id":"PcwIsNotifierAlive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668448,"/size":80,"@id":"StrCpyNXW"}

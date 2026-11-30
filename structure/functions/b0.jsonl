@@ -1,0 +1,14 @@
+{"@id":"?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z","symbol_ids":["?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z"]}
+{"@id":"?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z","symbol_ids":["?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"]}
+{"@id":"AccessCheck","symbol_ids":["AccessCheck"]}
+{"@id":"AcmEngineCreate","symbol_ids":["AcmEngineCreate","AcmEngineGenerateMigXml"]}
+{"@id":"BaseDllFreeResourceId","symbol_ids":["BaseDllFreeResourceId"]}
+{"@id":"CouldMultiUserAppsBehaviorBePossibleForPackage","symbol_ids":["CouldMultiUserAppsBehaviorBePossibleForPackage"]}
+{"@id":"CreateIoCompletionPort","symbol_ids":["CreateIoCompletionPort"]}
+{"@id":"GetEightBitStringToUnicodeSizeRoutine","symbol_ids":["GetEightBitStringToUnicodeSizeRoutine"]}
+{"@id":"GetSecurityDescriptorGroup","symbol_ids":["GetSecurityDescriptorGroup"]}
+{"@id":"PackageIdFromProductId","symbol_ids":["PackageIdFromProductId"]}
+{"@id":"ParseURLA","symbol_ids":["ParseURLA"]}
+{"@id":"PathSearchAndQualifyW","symbol_ids":["PathSearchAndQualifyW"]}
+{"@id":"RegDeleteKeyExW","symbol_ids":["RegDeleteKeyExW"]}
+{"@id":"Template_jqq","symbol_ids":["Template_jqq"]}

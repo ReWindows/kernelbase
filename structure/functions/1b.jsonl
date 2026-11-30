@@ -1,0 +1,16 @@
+{"@id":"?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z","symbol_ids":["?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z"]}
+{"@id":"?ValidateSettingNodes@StateAtom@@QEBAJXZ","symbol_ids":["?ValidateSettingNodes@StateAtom@@QEBAJXZ"]}
+{"@id":"AddAce","symbol_ids":["AddAce"]}
+{"@id":"CallNamedDateTimeEnumProc","symbol_ids":["CallNamedDateTimeEnumProc"]}
+{"@id":"CtrlRoutine","symbol_ids":["CtrlRoutine"]}
+{"@id":"FatalAppExitA","symbol_ids":["FatalAppExitA"]}
+{"@id":"FindFirstFileA","symbol_ids":["FindFirstFileA"]}
+{"@id":"FindFirstFileW","symbol_ids":["FindFirstFileW"]}
+{"@id":"GetConsoleTitleW","symbol_ids":["GetConsoleTitleW"]}
+{"@id":"GetSidLengthRequired","symbol_ids":["GetSidLengthRequired"]}
+{"@id":"GetWindowsAccountDomainSid","symbol_ids":["GetWindowsAccountDomainSid"]}
+{"@id":"LocalOpenCurrentConfig","symbol_ids":["LocalOpenCurrentConfig"]}
+{"@id":"ReadConsoleInputW","symbol_ids":["ReadConsoleInputW"]}
+{"@id":"SetEnvironmentStringsW","symbol_ids":["SetEnvironmentStringsW"]}
+{"@id":"__imp_load_BasepNotifyLoadStringResource","symbol_ids":["__imp_load_BasepNotifyLoadStringResource"]}
+{"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef","symbol_ids":["api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef","api_ms_win_downlevel_shlwapi_l2_1_0_SHGetThreadRef","api_ms_win_shcore_thread_l1_1_0_SHCreateThreadRef","api_ms_win_shcore_thread_l1_1_0_SHGetThreadRef"]}

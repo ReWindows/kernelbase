@@ -1,0 +1,13 @@
+{"@id":"?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z","symbol_ids":["?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z"]}
+{"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"]}
+{"@id":"AllocateLocallyUniqueId","symbol_ids":["AllocateLocallyUniqueId"]}
+{"@id":"BaseRegOpenClassKeyFromLocation","symbol_ids":["BaseRegOpenClassKeyFromLocation"]}
+{"@id":"EnumProcessModules","symbol_ids":["EnumProcessModules","K32EnumProcessModules"]}
+{"@id":"GetCurrentDirectoryW","symbol_ids":["GetCurrentDirectoryW"]}
+{"@id":"GetProcessHeap","symbol_ids":["GetProcessHeap"]}
+{"@id":"GetSystemAppDataFolder","symbol_ids":["GetSystemAppDataFolder"]}
+{"@id":"K32QueryWorkingSet","symbol_ids":["K32QueryWorkingSet","QueryWorkingSet"]}
+{"@id":"LCMapStringA","symbol_ids":["LCMapStringA"]}
+{"@id":"VirtualAllocFromApp","symbol_ids":["VirtualAllocFromApp"]}
+{"@id":"WriteStateAtomValue","symbol_ids":["WriteStateAtomValue"]}
+{"@id":"__imp_load_GetApplicationRestartSettingsWorker","symbol_ids":["__imp_load_GetApplicationRestartSettingsWorker"]}

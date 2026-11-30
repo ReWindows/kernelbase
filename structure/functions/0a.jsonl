@@ -1,0 +1,10 @@
+{"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z","symbol_ids":["?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z","?CLSIDFromStringByBitness@@YAJPEBGPEAU_GUID@@W4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z","?FreezeLocalTransactionManagers@@YAJKK@Z","?ThawLocalTransactionManagers@@YAJXZ","?UpdateFromAppChange@@YAJPEAUISimpleTableDispenser@@PEAUISimpleTableWrite@@@Z","ComPlusEnablePartitions","ComPlusEnableRemoteAccess","CreateComRegDBWriter","DestroyComRegDBWriter","SysprepComplus2"]}
+{"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z","symbol_ids":["?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z"]}
+{"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"]}
+{"@id":"BasepQueryDeviceCharacteristics","symbol_ids":["BasepQueryDeviceCharacteristics"]}
+{"@id":"GetKernelObjectSecurity","symbol_ids":["GetKernelObjectSecurity"]}
+{"@id":"PathIsURLW","symbol_ids":["PathIsURLW"]}
+{"@id":"RegDeleteKeyExInternalA","symbol_ids":["RegDeleteKeyExInternalA"]}
+{"@id":"SaveThreadHandle","symbol_ids":["SaveThreadHandle"]}
+{"@id":"Template_qjzqq","symbol_ids":["Template_qjzqq"]}
+{"@id":"__tailMerge_ext_ms_win_appmodel_daxcore_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_appmodel_daxcore_l1_1_0_dll"]}
