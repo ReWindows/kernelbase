@@ -1,5 +1,6 @@
 {"@id":"?CallBlockTabForDialogUntilActive@@YAJPEAPEAUHWND__@@@Z","symbol_ids":["?CallBlockTabForDialogUntilActive@@YAJPEAPEAUHWND__@@@Z"]}
 {"@id":"?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z","symbol_ids":["?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z","EscapeString"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_RegistrationRequiredPackageDependency@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_RegistrationRequiredPackageDependency@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?Unregister@StateLock@@SAJPEAXI@Z","symbol_ids":["?Unregister@StateLock@@SAJPEAXI@Z"]}
 {"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}

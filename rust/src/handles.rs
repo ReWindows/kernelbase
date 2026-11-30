@@ -5,6 +5,9 @@
 pub struct ARI { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ARI_AutoPtrAriHeap_class_ARI__ProcessPackageGraphEntry { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ARI_AutoPtrAriHeap_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -123,6 +126,9 @@ pub struct Common_AutoPtr_class_Common__StringBuffer__void____cdecl_Common__Auto
 
 #[repr(C)]
 pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__AutoPtrDeallocate_struct__SID______struct__SID { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoRtlWriterLock { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_Base32Encoding { _opaque: [u8; 0] }
@@ -339,6 +345,9 @@ pub struct StateRepository_Cache_Entity_User_NoThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct StateRepository_Cache_Key_NoThrow { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct StateRepository_Cache_Manager_NoThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct StateSpace { _opaque: [u8; 0] }

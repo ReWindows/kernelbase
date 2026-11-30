@@ -1,5 +1,6 @@
 {"@id":"?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z","symbol_ids":["?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z"]}
 {"@id":"?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z","symbol_ids":["?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z","Common::StringBuilder::InsertChars"]}
+{"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","symbol_ids":["?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"]}
 {"@id":"?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z","symbol_ids":["?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z","SHUrlParse"]}
 {"@id":"ASN1utf8string_free","symbol_ids":["ASN1utf8string_free"]}
 {"@id":"AddConsoleAliasW","symbol_ids":["AddConsoleAliasW"]}
