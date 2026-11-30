@@ -19,5 +19,4 @@
 {"@id":"ToplGetSpanningTreeEdgesForVtx","symbol_ids":["ToplGetSpanningTreeEdgesForVtx"]}
 {"@id":"WerpUnregisterMemoryBlock","symbol_ids":["WerpUnregisterMemoryBlock"]}
 {"@id":"__imp_load_SRCacheContext_EnumerateData","symbol_ids":["__imp_load_SRCacheContext_EnumerateData"]}
-{"@id":"_tlgKeywordOn","symbol_ids":["_tlgKeywordOn"]}
 {"@id":"wil::details::ThreadFailureCallbackFn<<lambda_75ef1d168490b87b75b02ed1c1c3482c> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_75ef1d168490b87b75b02ed1c1c3482c> >::NotifyFailure"]}
