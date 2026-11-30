@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":684244,"/size":1568,"@id":"ValidateLocaleFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154148,"/size":380,"@id":"Wow64NtCreateKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484848,"/size":32,"@id":"__imp_load_BaseRegSaveKeyEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492688,"/size":32,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetAppModelVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492704,"/size":32,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetAppModelVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491936,"/size":32,"@id":"api_ms_win_http_time_l1_1_0_InternetTimeFromSystemTimeA"}
