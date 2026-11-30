@@ -47,6 +47,7 @@
 {"@id":"SHCreateLeafCondition","symbol_ids":["SHCreateLeafCondition"]}
 {"@id":"SamIIsAttributeProtected","symbol_ids":["SamIIsAttributeProtected"]}
 {"@id":"SampGetDomainSidFromIndex","symbol_ids":["SampGetDomainSidFromIndex","WwanAllocateMemory"]}
+{"@id":"SetEnrollmentResourceCache","symbol_ids":["SetEnrollmentResourceCache"]}
 {"@id":"SetThreadInformation","symbol_ids":["SetThreadInformation"]}
 {"@id":"SetThreadpoolStackInformation","symbol_ids":["SetThreadpoolStackInformation"]}
 {"@id":"TrackPopupMenuEx","symbol_ids":["TrackPopupMenuEx"]}
