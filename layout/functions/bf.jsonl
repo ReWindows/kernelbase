@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":826000,"/size":12,"@id":"?DebugBreak@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552856,"/size":251,"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1112640,"/size":22,"@id":"BigStrcat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483328,"/size":112,"@id":"CheckForPackageRequiringLookaside"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459184,"/size":256,"@id":"DisconnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441632,"/size":416,"@id":"GetSystemTimes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605360,"/size":36,"@id":"MoveFileWithProgressTransactedW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1039872,"/size":48,"@id":"ReadConsoleInputExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175536,"/size":416,"@id":"ReadFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432672,"/size":144,"@id":"SetConsoleInputExeNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1048640,"/size":68,"@id":"SetPrivateObjectSecurityEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1122624,"/size":48,"@id":"WTSCreateListenerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1031744,"/size":402,"@id":"WerpRegisterDumpCollection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826256,"/size":12,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553112,"/size":251,"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1112896,"/size":22,"@id":"BigStrcat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483584,"/size":112,"@id":"CheckForPackageRequiringLookaside"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459376,"/size":256,"@id":"DisconnectNamedPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441824,"/size":416,"@id":"GetSystemTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605616,"/size":36,"@id":"MoveFileWithProgressTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1040128,"/size":48,"@id":"ReadConsoleInputExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175728,"/size":416,"@id":"ReadFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432864,"/size":144,"@id":"SetConsoleInputExeNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1048896,"/size":68,"@id":"SetPrivateObjectSecurityEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1122880,"/size":48,"@id":"WTSCreateListenerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1032000,"/size":402,"@id":"WerpRegisterDumpCollection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12188,"/size":444,"@id":"WerpRegisterMetadata"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1044500,"/size":172,"@id":"_CreateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585896,"/size":18,"@id":"__imp_load_RemoteRegEnumKeyWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537632,"/size":16,"@id":"ldap_search_stW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":990080,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_314a2b2f28693f30d9c9ba9eb0603995> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044756,"/size":172,"@id":"_CreateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586152,"/size":18,"@id":"__imp_load_RemoteRegEnumKeyWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537888,"/size":16,"@id":"ldap_search_stW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":990336,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_314a2b2f28693f30d9c9ba9eb0603995> >::NotifyFailure"}
