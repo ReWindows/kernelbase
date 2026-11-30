@@ -1,15 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":71256,"/size":375,"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506352,"/size":172,"@id":"ClosePrivateNamespace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534720,"/size":6,"@id":"DnsNameCompareEx_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821896,"/size":168,"@id":"GetDurationFormatWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488048,"/size":128,"@id":"GetHandleInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495472,"/size":48,"@id":"InitOnceComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838188,"/size":88,"@id":"IsValidGroupingString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436416,"/size":128,"@id":"PathGetDriveNumberW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1055264,"/size":13,"@id":"PredictStorageHealth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1000592,"/size":352,"@id":"ProcessVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492752,"/size":48,"@id":"QueueUserWorkItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":860960,"/size":272,"@id":"RegUnLoadKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381872,"/size":144,"@id":"SHRegCloseUSKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562886,"/size":18,"@id":"__imp_load_DsMakePasswordCredentialsWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":936816,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_ae51460c218626b52ce943698ed1c3cc> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506832,"/size":172,"@id":"ClosePrivateNamespace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535200,"/size":6,"@id":"DnsNameCompareEx_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822472,"/size":168,"@id":"GetDurationFormatWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488528,"/size":128,"@id":"GetHandleInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495952,"/size":48,"@id":"InitOnceComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838764,"/size":88,"@id":"IsValidGroupingString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436896,"/size":128,"@id":"PathGetDriveNumberW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1055840,"/size":13,"@id":"PredictStorageHealth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1001168,"/size":352,"@id":"ProcessVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493232,"/size":48,"@id":"QueueUserWorkItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861536,"/size":272,"@id":"RegUnLoadKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382352,"/size":144,"@id":"SHRegCloseUSKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563430,"/size":18,"@id":"__imp_load_DsMakePasswordCredentialsWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":937392,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_ae51460c218626b52ce943698ed1c3cc> >::NotifyFailure"}

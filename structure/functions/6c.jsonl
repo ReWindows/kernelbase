@@ -4,6 +4,7 @@
 {"@id":"?Return_GetLastErrorMsg@in1diag3@details@wil@@YAJPEAXIPEBD1ZZ","symbol_ids":["?Return_GetLastErrorMsg@in1diag3@details@wil@@YAJPEAXIPEBD1ZZ"]}
 {"@id":"?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@PEAEIPEBU_FILETIME@@@Z","symbol_ids":["?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@PEAEIPEBU_FILETIME@@@Z","StateContainer::WriteSetting"]}
 {"@id":"AppXReleaseAppXContext","symbol_ids":["AppXReleaseAppXContext"]}
+{"@id":"BasepQueryRetryInLowFreeSpaceMode","symbol_ids":["BasepQueryRetryInLowFreeSpaceMode"]}
 {"@id":"BasepReleaseDataFileHandle","symbol_ids":["BasepReleaseDataFileHandle"]}
 {"@id":"CreateMutexExA","symbol_ids":["CreateMutexExA"]}
 {"@id":"GetPackageInfo","symbol_ids":["GetPackageInfo"]}
