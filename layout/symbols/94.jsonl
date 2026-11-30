@@ -209,7 +209,7 @@
 {"/procedure_size":7,"/rva":672352,"/size":7,"/vaddr":6443123296,"@id":"WinHttpConnectionGetProxyInfo"}
 {"/procedure_size":7,"/rva":672784,"/size":7,"/vaddr":6443123728,"@id":"WinHttpWebSocketShutdown"}
 {"/procedure_size":7,"/rva":669456,"/size":7,"/vaddr":6443120400,"@id":"WsMoveWriter"}
-{"/rva":3457648,"/size":0,"/vaddr":6445908592,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":3457628,"/size":0,"/vaddr":6445908572,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":3636576,"/size":0,"/vaddr":6446087520,"@id":"__hmod__ext_ms_win_kernel32_errorhandling_l1_1_0_dll"}
 {"/rva":2620112,"/size":0,"/vaddr":6445071056,"@id":"__imp_NtAllocateLocallyUniqueId"}
 {"/rva":2617920,"/size":0,"/vaddr":6445068864,"@id":"__imp_RtlGetPersistedStateLocation"}

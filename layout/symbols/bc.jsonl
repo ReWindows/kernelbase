@@ -97,7 +97,7 @@
 {"/rva":2702536,"/size":0,"/vaddr":6445153480,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":2708416,"/size":0,"/vaddr":6445159360,"@id":"??_C@_1BK@CEKODFHB@?$AAW?$AAn?$AAf?$AAS?$AAt?$AAa?$AAt?$AAe?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":2707520,"/size":0,"/vaddr":6445158464,"@id":"??_C@_1IE@NHFLLJPC@?$AAA?$AAB?$AAC?$AAD?$AAE?$AAF?$AAG?$AAH?$AAI?$AAJ?$AAK?$AAL?$AAM?$AAN?$AAO@"}
-{"/rva":3456608,"/size":0,"/vaddr":6445907552,"@id":"??_C@_1O@HEJDOEN@?$AA?2?$AAC?$AAL?$AAS?$AAI?$AAD@"}
+{"/rva":3456920,"/size":0,"/vaddr":6445907864,"@id":"??_C@_1O@HEJDOEN@?$AA?2?$AAC?$AAL?$AAS?$AAI?$AAD@"}
 {"/rva":1585568,"/size":0,"/vaddr":6444036512,"@id":"?CDPCreateDedupedDeviceQueryInternal@@YAJPEAPEAPEAX@Z"}
 {"/rva":635952,"/size":0,"/vaddr":6443086896,"@id":"?HMONITOR_UserFree64@@YAXPEAKPEAPEAUHMONITOR__@@@Z"}
 {"/rva":606816,"/size":16,"/vaddr":6443057760,"@id":"?HotPlugSafeRemovalDriveNotificationW@@YAXPEAUHWND__@@PEAUHINSTANCE__@@PEBGH@Z"}

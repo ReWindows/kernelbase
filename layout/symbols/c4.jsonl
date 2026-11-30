@@ -50,7 +50,7 @@
 {"/rva":3196408,"/size":0,"/vaddr":6445647352,"@id":"??_C@_0BJ@IALNGJMB@SampSetTransactionDomain@"}
 {"/rva":2755496,"/size":0,"/vaddr":6445206440,"@id":"??_C@_0BK@GDKONAKE@ShowUserSettingsUIForUser@"}
 {"/rva":3228312,"/size":0,"/vaddr":6445679256,"@id":"??_C@_0BK@KGFBCEOE@CM_Reenumerate_DevNode_Ex@"}
-{"/rva":3382592,"/size":0,"/vaddr":6445833536,"@id":"??_C@_0BK@MGMOBBLI@DdcGetDeviceClaimsForUser@"}
+{"/rva":3382624,"/size":0,"/vaddr":6445833568,"@id":"??_C@_0BK@MGMOBBLI@DdcGetDeviceClaimsForUser@"}
 {"/rva":3224760,"/size":0,"/vaddr":6445675704,"@id":"??_C@_0BK@OPFMOOAB@JetSetColumnDefaultValueW@"}
 {"/rva":3257336,"/size":0,"/vaddr":6445708280,"@id":"??_C@_0BM@LFLHMMOL@NetpMarkLastFullJoinAttempt@"}
 {"/rva":3265208,"/size":0,"/vaddr":6445716152,"@id":"??_C@_0BN@EOEBLJAM@WinHttpConnectionOnlyConvert@"}

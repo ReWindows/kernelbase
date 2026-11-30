@@ -48,11 +48,11 @@
 {"/rva":3184448,"/size":0,"/vaddr":6445635392,"@id":"??_C@_0BI@NJPIGKMI@FwTriggerUnregisterWait@"}
 {"/rva":3172304,"/size":0,"/vaddr":6445623248,"@id":"??_C@_0BI@OABJPCOL@ShutdownPlatformLibrary@"}
 {"/rva":2764144,"/size":0,"/vaddr":6445215088,"@id":"??_C@_0BJ@FGIGLEOL@LsaLookupUserAccountType@"}
-{"/rva":3382624,"/size":0,"/vaddr":6445833568,"@id":"??_C@_0BJ@FHEKHAML@FreeDeviceClaimsResponse@"}
+{"/rva":3382592,"/size":0,"/vaddr":6445833536,"@id":"??_C@_0BJ@FHEKHAML@FreeDeviceClaimsResponse@"}
 {"/rva":2818232,"/size":0,"/vaddr":6445269176,"@id":"??_C@_0BJ@IABIHJDF@NtGdiConvertMetafileRect@"}
 {"/rva":3204696,"/size":0,"/vaddr":6445655640,"@id":"??_C@_0BJ@JEMLFHLP@FwOpenOfflinePolicyStore@"}
 {"/rva":3206872,"/size":0,"/vaddr":6445657816,"@id":"??_C@_0BJ@LLCHIBFJ@_DismGetKCacheDwordValue@"}
-{"/rva":3382736,"/size":0,"/vaddr":6445833680,"@id":"??_C@_0BJ@LLOBBNDO@D3DKMTOpenAdapterFromHdc@"}
+{"/rva":3382656,"/size":0,"/vaddr":6445833600,"@id":"??_C@_0BJ@LLOBBNDO@D3DKMTOpenAdapterFromHdc@"}
 {"/rva":3213528,"/size":0,"/vaddr":6445664472,"@id":"??_C@_0BK@BKOLAPNB@DeleteAppContainerProfile@"}
 {"/rva":2857024,"/size":0,"/vaddr":6445307968,"@id":"??_C@_0BK@FANCBHNC@RasChapExt_InvokeConfigUI@"}
 {"/rva":3216344,"/size":0,"/vaddr":6445667288,"@id":"??_C@_0BK@GFJFBLPL@SetupDiCallClassInstaller@"}

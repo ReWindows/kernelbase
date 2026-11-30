@@ -102,7 +102,7 @@
 {"/rva":3422832,"/size":0,"/vaddr":6445873776,"@id":"??_C@_15IEDOFBG@?$AA4?$AA?9@"}
 {"/rva":2914560,"/size":0,"/vaddr":6445365504,"@id":"??_C@_1BO@PBBLJICK@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR@"}
 {"/rva":2891936,"/size":0,"/vaddr":6445342880,"@id":"??_C@_1EG@BNKHNFOD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAm@"}
-{"/rva":3456704,"/size":0,"/vaddr":6445907648,"@id":"??_C@_1FA@DCDCJLCC@?$AA?2?$AA?$HL?$AA9?$AA6?$AA3?$AAF?$AA9?$AAE?$AA1?$AAB?$AA?9?$AA1?$AA9?$AA7?$AAA@"}
+{"/rva":3456608,"/size":0,"/vaddr":6445907552,"@id":"??_C@_1FA@DCDCJLCC@?$AA?2?$AA?$HL?$AA9?$AA6?$AA3?$AAF?$AA9?$AAE?$AA1?$AAB?$AA?9?$AA1?$AA9?$AA7?$AAA@"}
 {"/rva":1585536,"/size":0,"/vaddr":6444036480,"@id":"?CDPCreateCurrentCrossPlatformAppId@@YAJPEBDPEAPEAPEAX@Z"}
 {"/rva":635888,"/size":0,"/vaddr":6443086832,"@id":"?CStdStubBuffer2_Disconnect@@YAXPEAUIRpcStubBuffer@@@Z"}
 {"/rva":1447060,"/size":584,"/vaddr":6443898004,"@id":"?GetMatchingPackageLocation@PackagedCreateProcess@@CAJPEBGAEBU_FILE_ID_INFO@@000_N00PEAVExtendedPackagedAppContext@@AEA_N@Z"}

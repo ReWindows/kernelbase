@@ -44,7 +44,7 @@
 {"/rva":3178064,"/size":0,"/vaddr":6445629008,"@id":"??_C@_0BI@MLNHBCE@RtlFilterLUnicodeString@"}
 {"/rva":3179024,"/size":0,"/vaddr":6445629968,"@id":"??_C@_0BI@MMAHDGGM@NdrpGetProcFormatString@"}
 {"/rva":3174704,"/size":0,"/vaddr":6445625648,"@id":"??_C@_0BI@NEEAECGD@WerpGetExtendedDiagData@"}
-{"/rva":3382656,"/size":0,"/vaddr":6445833600,"@id":"??_C@_0BJ@FJOLBEPH@D3DKMTCreateDCFromMemory@"}
+{"/rva":3382760,"/size":0,"/vaddr":6445833704,"@id":"??_C@_0BJ@FJOLBEPH@D3DKMTCreateDCFromMemory@"}
 {"/rva":3206104,"/size":0,"/vaddr":6445657048,"@id":"??_C@_0BJ@MAMAGILE@NetInfo_GetAdapterByName@"}
 {"/rva":3218776,"/size":0,"/vaddr":6445669720,"@id":"??_C@_0BK@LFOPJLDJ@VariantToInt32WithDefault@"}
 {"/rva":3244408,"/size":0,"/vaddr":6445695352,"@id":"??_C@_0BL@JCPHDMCG@DrtStartPartitionDetection@"}

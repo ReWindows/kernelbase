@@ -44,7 +44,7 @@
 {"/rva":3198328,"/size":0,"/vaddr":6445649272,"@id":"??_C@_0BJ@EPEGAMKJ@PSRegisterPropertySchema@"}
 {"/rva":3194328,"/size":0,"/vaddr":6445645272,"@id":"??_C@_0BJ@GMBKBKMA@AcquireProcessPrivileges@"}
 {"/rva":2926408,"/size":0,"/vaddr":6445377352,"@id":"??_C@_0BJ@NJDDCDOP@ime_textinputhelpers?4dll@"}
-{"/rva":3382808,"/size":0,"/vaddr":6445833752,"@id":"??_C@_0BK@DCIDCCLM@D3DKMTDestroyDCFromMemory@"}
+{"/rva":3382728,"/size":0,"/vaddr":6445833672,"@id":"??_C@_0BK@DCIDCCLM@D3DKMTDestroyDCFromMemory@"}
 {"/rva":2843336,"/size":0,"/vaddr":6445294280,"@id":"??_C@_0BK@IGCLCIIJ@MsaUI_CreateClientContext@"}
 {"/rva":3225528,"/size":0,"/vaddr":6445676472,"@id":"??_C@_0BK@LKHDNAIA@DrvSetupQueryUpdateStatus@"}
 {"/rva":3233080,"/size":0,"/vaddr":6445684024,"@id":"??_C@_0BL@EOIEFFEK@SystemParametersInfoForDpi@"}
