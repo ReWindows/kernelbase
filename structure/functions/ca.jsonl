@@ -1,8 +1,11 @@
-{"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z"]}
-{"@id":"?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z","symbol_ids":["?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z"]}
+{"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z","StateSpace::Create"]}
+{"@id":"?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z","symbol_ids":["?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z","AppContainerRegistration::UnregisterSid"]}
 {"@id":"DeleteTimerQueueEx","symbol_ids":["DeleteTimerQueueEx"]}
 {"@id":"FreeLibraryAndExitThread","symbol_ids":["FreeLibraryAndExitThread"]}
 {"@id":"GetModuleHandleExW","symbol_ids":["GetModuleHandleExW"]}
 {"@id":"GetNLSVersionEx","symbol_ids":["GetNLSVersionEx"]}
+{"@id":"LookupRedirectionNode","symbol_ids":["LookupRedirectionNode"]}
 {"@id":"NullTerminateRegExpandSzString","symbol_ids":["NullTerminateRegExpandSzString"]}
+{"@id":"PsspMapNtPriorityToWin32","symbol_ids":["PsspMapNtPriorityToWin32"]}
+{"@id":"SampWriteEventLog","symbol_ids":["SampWriteEventLog"]}
 {"@id":"__tailMerge_ext_ms_win_kernel32_quirks_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_kernel32_quirks_l1_1_0_dll"]}

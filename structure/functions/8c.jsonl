@@ -8,9 +8,12 @@
 {"@id":"GetNamedLocaleHashNode","symbol_ids":["GetNamedLocaleHashNode"]}
 {"@id":"GetSystemDirectoryW","symbol_ids":["GetSystemDirectoryW"]}
 {"@id":"InternalLcidToName","symbol_ids":["InternalLcidToName"]}
+{"@id":"NetpManageMachineSecret","symbol_ids":["NetpManageMachineSecret"]}
 {"@id":"ObjectDeleteAuditAlarmW","symbol_ids":["ObjectDeleteAuditAlarmW"]}
 {"@id":"PerfpAllocateMemory","symbol_ids":["PerfpAllocateMemory"]}
 {"@id":"PublishStateChangeNotification","symbol_ids":["PublishStateChangeNotification"]}
+{"@id":"QueryAssociations","symbol_ids":["QueryAssociations"]}
 {"@id":"SetSecurityDescriptorControl","symbol_ids":["SetSecurityDescriptorControl"]}
+{"@id":"SqmAddToStream","symbol_ids":["SqmAddToStream"]}
 {"@id":"StmWrite","symbol_ids":["StmWrite"]}
 {"@id":"VerifyPackageId","symbol_ids":["VerifyPackageId"]}

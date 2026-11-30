@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":204332,"/size":400,"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204332,"/size":392,"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769056,"/size":48,"@id":"BadMemoryWnfCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611312,"/size":48,"@id":"DsFreeNgcKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391332,"/size":144,"@id":"GetResourceDirectory"}
@@ -8,10 +8,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":818368,"/size":32,"@id":"PSPropertyBag_ReadPOINTL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455824,"/size":32,"@id":"PathCchRemoveBackslash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637232,"/size":352,"@id":"PathCreateFromUrlA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812736,"/size":976,"@id":"ProcessActionQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812736,"/size":48,"@id":"ProcessActionQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411356,"/size":84,"@id":"QueryStringValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713504,"/size":16,"@id":"RegKrnGetHKEY_ClassesRootAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467744,"/size":288,"@id":"SHRegQueryUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384176,"/size":372,"@id":"SetThreadPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435504,"/size":64,"@id":"WerUnregisterFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493104,"/size":32,"@id":"ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493136,"/size":32,"@id":"ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507090,"/size":24,"@id":"lstrcpynW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506136,"/size":24,"@id":"lstrlenA$filt$0"}

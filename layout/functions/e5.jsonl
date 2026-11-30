@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":259576,"/size":60,"@id":"?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207680,"/size":84,"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207680,"/size":75,"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":782640,"/size":44,"@id":"CompareObjectHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772608,"/size":112,"@id":"ConvertFiberToThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":688508,"/size":292,"@id":"DestroySortingGlobals"}

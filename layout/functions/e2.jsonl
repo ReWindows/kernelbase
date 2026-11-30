@@ -3,6 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":219584,"/size":144,"@id":"CLOSE_LOCAL_HANDLE_INTERNAL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328692,"/size":76,"@id":"ChrCmpA_inline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105888,"/size":880,"@id":"CompareStringEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821344,"/size":15,"@id":"CreateXpsRasterizationFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13788,"/size":548,"@id":"DoFormatDuration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470400,"/size":48,"@id":"EnterCriticalPolicySectionInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609908,"/size":88,"@id":"FileInUse"}
@@ -11,8 +12,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":397824,"/size":320,"@id":"ImpersonateLoggedOnUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612928,"/size":128,"@id":"IsCharUpperA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355788,"/size":36,"@id":"IsValidCalendar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498064,"/size":16,"@id":"MFGetLocalId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53396,"/size":124,"@id":"MergeLNFixedVerInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438816,"/size":16,"@id":"PathCchCanonicalize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367040,"/size":276,"@id":"UrlGetPartW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499952,"/size":15,"@id":"WebQueryHttpResponseHeaders"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488704,"/size":32,"@id":"__imp_load_WerUnregisterRuntimeExceptionModuleWorker"}

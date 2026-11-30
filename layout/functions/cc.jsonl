@@ -3,6 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":141652,"/size":92,"@id":"Basep8BitStringToDynamicUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147228,"/size":548,"@id":"BasepGetVolumeNameFromReparsePoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290640,"/size":212,"@id":"CreateEventExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818704,"/size":11,"@id":"GenerateUserGlobalObjectName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24016,"/size":112,"@id":"GetIntegratedDisplaySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112880,"/size":272,"@id":"GetLocaleInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345632,"/size":108,"@id":"PathCchFindExtension"}
@@ -11,5 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":651708,"/size":128,"@id":"SetCurrentUserRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95008,"/size":128,"@id":"StrStrIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":782112,"/size":208,"@id":"TransmitCommChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820880,"/size":22,"@id":"UrlCombineW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493712,"/size":32,"@id":"__imp_load_BasepReportFault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490560,"/size":32,"@id":"__imp_load_DsFreeNgcKeyWorker"}

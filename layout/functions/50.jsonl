@@ -2,6 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":327744,"/size":144,"@id":"CharPrevW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380272,"/size":112,"@id":"EnumCalendarInfoExEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420528,"/size":80,"@id":"GetExitCodeThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498144,"/size":6,"@id":"MsiDatabaseIsTablePersistentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475352,"/size":100,"@id":"PerfpFindQueryItemInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402352,"/size":480,"@id":"PerfpRegisterCounterSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":711648,"/size":144,"@id":"SHRegSetUSValueA"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":264568,"/size":40,"@id":"?StateRegTypeToStateType@SettingsTypeSystem@@SA?AW4tag_STATE_VALUE_TYPE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418992,"/size":48,"@id":"GetAclInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698912,"/size":144,"@id":"GetConsoleInputExeNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698912,"/size":109,"@id":"GetConsoleInputExeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384832,"/size":416,"@id":"GetGeoInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769200,"/size":176,"@id":"GetMemoryErrorHandlingCapabilities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470096,"/size":240,"@id":"GetOsManufacturingMode"}
@@ -8,8 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":345740,"/size":164,"@id":"IsValidExtensionWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83168,"/size":2084,"@id":"MultiByteToWideChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357808,"/size":48,"@id":"NlsIsUserDefaultLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818224,"/size":19,"@id":"PSGetNamedPropertyFromPropertyStorage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428960,"/size":32,"@id":"PathCchCombine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":759208,"/size":164,"@id":"PerfpLookupInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399232,"/size":128,"@id":"QueryActCtxSettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754732,"/size":237,"@id":"ReservedForLocalUse::PackageListEntry::CreatePackageEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392684,"/size":248,"@id":"SetCtrlHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":677628,"/size":128,"@id":"StringCchPrintfW"}

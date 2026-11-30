@@ -1,11 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":228840,"/size":48,"@id":"?NtFreeUserSidString@Security@Common@@YAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242972,"/size":120,"@id":"?NtGetUserSidString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736228,"/size":92,"@id":"?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736276,"/size":92,"@id":"?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362432,"/size":128,"@id":"AllocateAndInitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":803532,"/size":1320,"@id":"BaseRegCreateKeyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821552,"/size":38,"@id":"CoInternetCombineIUri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816400,"/size":15,"@id":"GdipCreateBitmapFromGdiDib"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172016,"/size":696,"@id":"GetFinalPathNameByHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25616,"/size":96,"@id":"LoadStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734272,"/size":16,"@id":"PackageFullNameFromProductId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734320,"/size":16,"@id":"PackageFullNameFromProductId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":783824,"/size":48,"@id":"QueryInterruptTimePrecise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494704,"/size":32,"@id":"__imp_load_BaseIsDosApplication"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486768,"/size":32,"@id":"__imp_load_GetTimeFormatWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412112,"/size":134,"@id":"_dllonexit3_nolock"}

@@ -4,12 +4,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":383828,"/size":348,"@id":"BasepSetThreadBackground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632688,"/size":160,"@id":"CreateHardLinkA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147808,"/size":80,"@id":"FlsGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816528,"/size":14,"@id":"GdipGetCompositingQuality"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141584,"/size":68,"@id":"GetFileAttributesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459936,"/size":348,"@id":"GetInstalledMUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444528,"/size":204,"@id":"McGenControlCallbackV2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231168,"/size":128,"@id":"PackageFamilyNameFromFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61136,"/size":84,"@id":"PathRemoveFileSpecW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719280,"/size":64,"@id":"PssWalkMarkerRewind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720447,"/size":139,"@id":"PsspValidateWin32WalkMarker$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416400,"/size":224,"@id":"ReadDirectoryChangesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715856,"/size":96,"@id":"RegDeleteKeyValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":819584,"/size":64,"@id":"SHGlobalCounterGetValue"}

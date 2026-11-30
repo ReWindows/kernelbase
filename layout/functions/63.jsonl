@@ -1,4 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75620,"/size":104,"@id":"?FeedLocalDrive@URL@@QEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820240,"/size":25,"@id":"AssocGetPerceivedType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501177,"/size":32,"@id":"BaseDllMapResourceIdW$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478696,"/size":216,"@id":"BasepUnicodeToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96944,"/size":112,"@id":"CharLowerBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107968,"/size":624,"@id":"CompareStringW"}
@@ -6,11 +8,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":659800,"/size":288,"@id":"FoldLigatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676064,"/size":144,"@id":"GetCurrencyFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396176,"/size":240,"@id":"GetLogicalDriveStringsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692736,"/size":596,"@id":"GetLongPathNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490288,"/size":84,"@id":"IsDsFreeNgcKeyWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692736,"/size":493,"@id":"GetLongPathNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490372,"/size":92,"@id":"IsDsFreeNgcKeyWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127728,"/size":160,"@id":"OpenEventA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719344,"/size":64,"@id":"PssWalkMarkerSeek"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435616,"/size":752,"@id":"RegSetValueExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816864,"/size":49,"@id":"SymGetModuleInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496296,"/size":12,"@id":"__chkstk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486704,"/size":32,"@id":"__imp_load_GetDateFormatAWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487392,"/size":32,"@id":"__imp_load_QuirkIsEnabledForPackage4Worker"}

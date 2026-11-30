@@ -1,5 +1,5 @@
 {"@id":"?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z","symbol_ids":["?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z"]}
-{"@id":"?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@PEAEIPEBU_FILETIME@@@Z","symbol_ids":["?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@PEAEIPEBU_FILETIME@@@Z"]}
+{"@id":"?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@PEAEIPEBU_FILETIME@@@Z","symbol_ids":["?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@PEAEIPEBU_FILETIME@@@Z","StateContainer::WriteSetting"]}
 {"@id":"AppXReleaseAppXContext","symbol_ids":["AppXReleaseAppXContext"]}
 {"@id":"CreateMutexExA","symbol_ids":["CreateMutexExA"]}
 {"@id":"DeleteRegValue","symbol_ids":["DeleteRegValue"]}
@@ -7,6 +7,7 @@
 {"@id":"GetSystemMetadataPath","symbol_ids":["GetSystemMetadataPath"]}
 {"@id":"InitSecurityAcls","symbol_ids":["InitSecurityAcls"]}
 {"@id":"K32QueryWorkingSetEx","symbol_ids":["K32QueryWorkingSetEx","QueryWorkingSetEx"]}
+{"@id":"PSPropertyBag_ReadPropertyKey","symbol_ids":["PSPropertyBag_ReadPropertyKey"]}
 {"@id":"ReleaseStateLock","symbol_ids":["ReleaseStateLock"]}
 {"@id":"SHRegEnumUSKeyA","symbol_ids":["SHRegEnumUSKeyA"]}
 {"@id":"ValStateRelease","symbol_ids":["ValStateRelease"]}

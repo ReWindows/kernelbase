@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25388,"/size":120,"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25388,"/size":111,"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432820,"/size":44,"@id":"?NtCloseHandleHelper@Common@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807832,"/size":888,"@id":"BaseRegQueryValueInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625052,"/size":140,"@id":"EvaluateCurrentStateFromRegistry"}
@@ -8,5 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":350592,"/size":272,"@id":"MapViewOfFileExNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693488,"/size":48,"@id":"QueryThreadpoolStackInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716144,"/size":112,"@id":"RegDeleteTreeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819920,"/size":19,"@id":"SHBindToParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629904,"/size":128,"@id":"StrCatChainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736928,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736976,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}

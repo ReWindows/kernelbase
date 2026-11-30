@@ -3,9 +3,12 @@
 {"@id":"?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z","symbol_ids":["?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z"]}
 {"@id":"AllocateAndInitializeSid","symbol_ids":["AllocateAndInitializeSid"]}
 {"@id":"BaseRegCreateKeyInternal","symbol_ids":["BaseRegCreateKeyInternal"]}
+{"@id":"CoInternetCombineIUri","symbol_ids":["CoInternetCombineIUri"]}
+{"@id":"GdipCreateBitmapFromGdiDib","symbol_ids":["GdipCreateBitmapFromGdiDib","GdipCreateBitmapFromHBITMAP","GdipCreateBitmapFromResource","GdipCreateCachedBitmap","GdipCreateFontFamilyFromName","GdipCreateFontFromLogfontW","GdipCreateStringFormat","GdipCreateTexture"]}
 {"@id":"GetFinalPathNameByHandleW","symbol_ids":["GetFinalPathNameByHandleW"]}
 {"@id":"LoadStringA","symbol_ids":["LoadStringA"]}
 {"@id":"PackageFullNameFromProductId","symbol_ids":["PackageFullNameFromProductId"]}
 {"@id":"QueryInterruptTimePrecise","symbol_ids":["QueryInterruptTimePrecise"]}
 {"@id":"__imp_load_BaseIsDosApplication","symbol_ids":["__imp_load_BaseIsDosApplication"]}
 {"@id":"__imp_load_GetTimeFormatWWorker","symbol_ids":["__imp_load_GetTimeFormatWWorker"]}
+{"@id":"_dllonexit3_nolock","symbol_ids":["_dllonexit3_nolock"]}

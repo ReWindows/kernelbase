@@ -7,11 +7,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":679392,"/size":96,"@id":"IdnToNameprepUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487540,"/size":92,"@id":"IsActivateActCtxWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442216,"/size":312,"@id":"MapFullKana"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734256,"/size":16,"@id":"PackageFamilyNameFromProductId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734304,"/size":16,"@id":"PackageFamilyNameFromProductId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345104,"/size":288,"@id":"PathCchAddExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477936,"/size":128,"@id":"PerfSetULongLongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427072,"/size":320,"@id":"SetFileSecurityW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785008,"/size":64,"@id":"SetSystemTimeAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422768,"/size":80,"@id":"StrToIntA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382608,"/size":172,"@id":"UrlEscapeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820944,"/size":21,"@id":"UrlEscapeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493744,"/size":32,"@id":"__imp_load_WerpGetDebugger"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821072,"/size":25,"@id":"wvnsprintfW"}
