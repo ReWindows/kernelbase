@@ -1985,6 +1985,12 @@
       "first_windows": "10.0.18363.1411",
       "key": "3951445157-CEE04301C8F251CA9E6E654BAF74F0B2-1",
       "sha256": "a5ca3e1306c0685a6d6d36cd10f88d0b4ce92c7924273ed3f2ee222faeaa70da"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.18363.1474",
+      "key": "1525133200-993F0EEA8C3C260F6D52724A7CA16660-1",
+      "sha256": "60827cb832fdc137a3f9146ae666cde3ea4b2d94cae289d4a33b6d1d363656d3"
     }
   ],
   "format": 2,
