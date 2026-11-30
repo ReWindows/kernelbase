@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1129720,"/size":160,"@id":"?ContextToObject@PackageFamily_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1139832,"/size":200,"@id":"?GetIsDevelopmentMode@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750020,"/size":164,"@id":"?dtoa@internal@rapidjson@@YAPEADNPEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1129640,"/size":160,"@id":"?ContextToObject@PackageFamily_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1139752,"/size":200,"@id":"?GetIsDevelopmentMode@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749944,"/size":164,"@id":"?dtoa@internal@rapidjson@@YAPEADNPEADH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44160,"/size":496,"@id":"AppXPreCreationExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567216,"/size":16,"@id":"AreDvdCodecsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493568,"/size":64,"@id":"ChrCmpIW"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":131152,"/size":540,"@id":"LCIDToLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570816,"/size":16,"@id":"LegacyTimezoneInformationToTimezoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560344,"/size":424,"@id":"OpenExtendedLocaleKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":937504,"/size":264,"@id":"QueryFullProcessImageNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066368,"/size":64,"@id":"RegKrnGetAppKeyEventAddressInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":970384,"/size":32,"@id":"StrCpyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":937424,"/size":264,"@id":"QueryFullProcessImageNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066288,"/size":64,"@id":"RegKrnGetAppKeyEventAddressInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":970304,"/size":32,"@id":"StrCpyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":626240,"/size":32,"@id":"ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreate"}

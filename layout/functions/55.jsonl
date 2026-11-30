@@ -1,21 +1,21 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1133336,"/size":188,"@id":"??$FormatResourceId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1133256,"/size":188,"@id":"??$FormatResourceId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633268,"/size":60,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403536,"/size":157,"@id":"?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25732,"/size":366,"@id":"?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580520,"/size":192,"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712080,"/size":204,"@id":"?FindLatestTestInStorage@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAA_NIAEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1127652,"/size":1100,"@id":"?Open@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733028,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_BackportWin11Fixes@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735644,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737636,"/size":220,"@id":"?TestCreate@ProcessTestManager@details@tip@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@W4TestProperties@@PEBDAEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738252,"/size":148,"@id":"?TestFailRemaining@ProcessTestManager@details@tip@@QEAAXW4TestKnownFailureReason@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1127572,"/size":1100,"@id":"?Open@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733012,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_BackportWin11Fixes@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735628,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737616,"/size":224,"@id":"?TestCreate@ProcessTestManager@details@tip@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@W4TestProperties@@PEBDAEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738236,"/size":148,"@id":"?TestFailRemaining@ProcessTestManager@details@tip@@QEAAXW4TestKnownFailureReason@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13684,"/size":60,"@id":"?WerpStringOnlyContainsChars@@YAHPEBG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755200,"/size":176,"@id":"?reserve@write_buffer@tson@@AEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755124,"/size":176,"@id":"?reserve@write_buffer@tson@@AEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554320,"/size":44,"@id":"CloseStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493184,"/size":188,"@id":"ConnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1269472,"/size":51,"@id":"LookupAccountSidA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1071168,"/size":336,"@id":"RegRestoreKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1188646,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1269392,"/size":51,"@id":"LookupAccountSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071088,"/size":336,"@id":"RegRestoreKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1188566,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627665,"/size":139,"@id":"__imp_load_BasepReleaseAppXContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760328,"/size":175,"@id":"memcpy_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1151360,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760248,"/size":175,"@id":"memcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1151280,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >::NotifyFailure"}
