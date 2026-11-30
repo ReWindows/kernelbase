@@ -7,6 +7,7 @@
 {"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z","symbol_ids":["?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"]}
 {"@id":"?TipHookProcessLifecycle@@YAXXZ","symbol_ids":["?TipHookProcessLifecycle@@YAXXZ"]}
 {"@id":"?Verify@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
+{"@id":"?finish@json_write_buffer@tson@@QEAAJXZ","symbol_ids":["?finish@json_write_buffer@tson@@QEAAJXZ"]}
 {"@id":"ADsBuildVarArrayStr","symbol_ids":["ADsBuildVarArrayStr"]}
 {"@id":"ActivateAudioHistoryClient","symbol_ids":["ActivateAudioHistoryClient"]}
 {"@id":"AppCacheCheckManifest","symbol_ids":["AppCacheCheckManifest"]}

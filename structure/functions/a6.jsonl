@@ -5,6 +5,7 @@
 {"@id":"?HexToWord@@YAGG@Z","symbol_ids":["?HexToWord@@YAGG@Z"]}
 {"@id":"?IsExtendedLengthDosDevicePath@@YA_NPEBG@Z","symbol_ids":["?IsExtendedLengthDosDevicePath@@YA_NPEBG@Z"]}
 {"@id":"?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
+{"@id":"?WriteExponent@internal@rapidjson@@YAPEADHPEAD@Z","symbol_ids":["?WriteExponent@internal@rapidjson@@YAPEADHPEAD@Z"]}
 {"@id":"ASN1BERDecEoid","symbol_ids":["ASN1BERDecEoid"]}
 {"@id":"ASN1BEREncBitString","symbol_ids":["ASN1BEREncBitString","ASN1BEREncCharString","ASN1BEREncOctetString","ASN1DEREncBitString","ASN1DEREncCharString","ASN1DEREncOctetString"]}
 {"@id":"BeginBufferedAnimation","symbol_ids":["BeginBufferedAnimation"]}

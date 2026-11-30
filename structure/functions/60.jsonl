@@ -1,5 +1,6 @@
 {"@id":"<lambda_7eab7f6f13b6e1a981e66b8bcbaa336f>::operator()","symbol_ids":["<lambda_7eab7f6f13b6e1a981e66b8bcbaa336f>::operator()"]}
 {"@id":"?<lambda_invoker_cdecl>@<lambda_4e4c124ec39f92f1d8674e3458fb02bd>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_4e4c124ec39f92f1d8674e3458fb02bd>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
+{"@id":"??$parse_type@I@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@I@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","??$parse_type@K@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
 {"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
 {"@id":"?Verify@_GLOBALIZATION@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_GLOBALIZATION@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
 {"@id":"CombineKeyInfo","symbol_ids":["CombineKeyInfo"]}

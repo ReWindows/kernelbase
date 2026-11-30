@@ -5,6 +5,7 @@
 {"@id":"?GetMinLayoutWidthFromCVList@@YAJPEAUIUri@@PEAI@Z","symbol_ids":["?GetMinLayoutWidthFromCVList@@YAJPEAUIUri@@PEAI@Z"]}
 {"@id":"?PAL_ConvertAppIdToPackageName@Nfp@@YAJPEAGPEAPEAG@Z","symbol_ids":["?PAL_ConvertAppIdToPackageName@Nfp@@YAJPEAGPEAPEAG@Z"]}
 {"@id":"?UpdateStatus@Internal@ARI@@YAJPEBGII@Z","symbol_ids":["?UpdateStatus@Internal@ARI@@YAJPEBGII@Z","ARI::Internal::UpdateStatus"]}
+{"@id":"?WriteUint64@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_K@Z","symbol_ids":["?WriteUint64@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_K@Z"]}
 {"@id":"BCryptQueryContextFunctionProperty","symbol_ids":["BCryptQueryContextFunctionProperty"]}
 {"@id":"BSTR_UserMarshal","symbol_ids":["BSTR_UserMarshal","BSTR_UserMarshal64","BSTR_UserUnmarshal64"]}
 {"@id":"CM_Get_Device_IDW#1","symbol_ids":["CM_Get_Device_IDW"]}

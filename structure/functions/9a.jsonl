@@ -6,7 +6,7 @@
 {"@id":"?KerbClientDecryptApReply@@YAJPEAUKERB_ENCRYPTED_DATA@@PEAU_KERB_ENCRYPTION_KEY@@PEAPEAUKERB_ENCRYPTED_AP_REPLY@@@Z","symbol_ids":["?KerbClientDecryptApReply@@YAJPEAUKERB_ENCRYPTED_DATA@@PEAU_KERB_ENCRYPTION_KEY@@PEAPEAUKERB_ENCRYPTED_AP_REPLY@@@Z"]}
 {"@id":"?LogWriteSettingError@Logging@@SAJJ@Z","symbol_ids":["?LogWriteSettingError@Logging@@SAJJ@Z"]}
 {"@id":"?OpenWithSid@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","symbol_ids":["?OpenWithSid@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","AppXMiniRepository::OpenWithSid"]}
-{"@id":"?TestQueryDataHelper@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAAHAEAUStoredTestData@23@W4TestQueryOptions@@IAEAUTestInfo@@AEAUStoredProps@23@AEA_N@Z","symbol_ids":["?TestQueryDataHelper@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAAHAEAUStoredTestData@23@W4TestQueryOptions@@IAEAUTestInfo@@AEAUStoredProps@23@AEA_N@Z","tip::details::DurableTestManager<tip::details::TipRegistryStorage>::TestQueryDataHelper"]}
+{"@id":"?TestQueryDataHelper@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAAHAEAUStoredTestData@23@W4TestQueryOptions@@IAEAUTestInfo@@AEAUStoredProps@23@AEA_N@Z","symbol_ids":["?TestQueryDataHelper@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAAHAEAUStoredTestData@23@W4TestQueryOptions@@IAEAUTestInfo@@AEAUStoredProps@23@AEA_N@Z"]}
 {"@id":"?_Change_array@?$vector@GU?$allocator@G@details_abi@tip@@@std@@AEAAXQEAG_K1@Z","symbol_ids":["?_Change_array@?$vector@GU?$allocator@G@details_abi@tip@@@std@@AEAAXQEAG_K1@Z"]}
 {"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z","symbol_ids":["?_SetStr@ShStrW@@AEAAJPEBDK@Z"]}
 {"@id":"AccessCheckByTypeAndAuditAlarmW","symbol_ids":["AccessCheckByTypeAndAuditAlarmW"]}

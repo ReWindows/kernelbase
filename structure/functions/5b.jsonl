@@ -3,6 +3,7 @@
 {"@id":"?IsLocalDrive@URL@@AEAAHPEBG@Z","symbol_ids":["?IsLocalDrive@URL@@AEAAHPEBG@Z"]}
 {"@id":"?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z","symbol_ids":["?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z"]}
 {"@id":"?SHUrlUnescapeA@@YAJPEADK@Z","symbol_ids":["?SHUrlUnescapeA@@YAJPEADK@Z","SHUrlUnescapeA"]}
+{"@id":"?advance@read_buffer@tson@@QEAAPEAEXZ","symbol_ids":["?advance@read_buffer@tson@@QEAAPEAEXZ"]}
 {"@id":"?is_match@key_cache@TipRegistryStorage@details@tip@@QEAA_NIU_GUID@@@Z","symbol_ids":["?is_match@key_cache@TipRegistryStorage@details@tip@@QEAA_NIU_GUID@@@Z"]}
 {"@id":"?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z","symbol_ids":["?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z"]}
 {"@id":"AssocQueryStringByKeyW","symbol_ids":["AssocQueryStringByKeyW"]}
@@ -27,6 +28,7 @@
 {"@id":"FreeCryptProvFromCert","symbol_ids":["FreeCryptProvFromCert"]}
 {"@id":"FreePrinterNotifyInfo","symbol_ids":["FreePrinterNotifyInfo"]}
 {"@id":"FwGetDynamicKeywordOriginFromStoreType","symbol_ids":["FwGetDynamicKeywordOriginFromStoreType"]}
+{"@id":"FwStringPrefixCopy","symbol_ids":["FwStringPrefixCopy"]}
 {"@id":"GetApplicabilityFactory","symbol_ids":["GetApplicabilityFactory"]}
 {"@id":"GetDeviceID","symbol_ids":["GetDeviceID"]}
 {"@id":"GetEnterpriseIdForNetworkPath","symbol_ids":["GetEnterpriseIdForNetworkPath"]}

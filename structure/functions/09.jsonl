@@ -1,6 +1,7 @@
 {"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z","symbol_ids":["?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"]}
 {"@id":"?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z","symbol_ids":["?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z"]}
 {"@id":"?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z","symbol_ids":["?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z"]}
+{"@id":"?GrisuRound@internal@rapidjson@@YAXPEADH_K111@Z","symbol_ids":["?GrisuRound@internal@rapidjson@@YAXPEADH_K111@Z"]}
 {"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z","symbol_ids":["?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"]}
 {"@id":"AddPrintProcessorW","symbol_ids":["AddPrintProcessorW"]}
 {"@id":"AppPolicyGetClrCompat","symbol_ids":["AppPolicyGetClrCompat"]}

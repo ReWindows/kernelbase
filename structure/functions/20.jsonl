@@ -3,6 +3,7 @@
 {"@id":"?Get@Protocol_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@Protocol_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
 {"@id":"?GetIsDevelopmentMode@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z","symbol_ids":["?GetIsDevelopmentMode@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z"]}
 {"@id":"?_Get_deleter@_Ref_count_base@std@@UEBAPEAXAEBVtype_info@@@Z","symbol_ids":["?_Get_deleter@_Ref_count_base@std@@UEBAPEAXAEBVtype_info@@@Z"]}
+{"@id":"?dtoa@internal@rapidjson@@YAPEADNPEADH@Z","symbol_ids":["?dtoa@internal@rapidjson@@YAPEADNPEADH@Z"]}
 {"@id":"AppXPreCreationExtension","symbol_ids":["AppXPreCreationExtension"]}
 {"@id":"AreDvdCodecsEnabled","symbol_ids":["AreDvdCodecsEnabled"]}
 {"@id":"AssocMakeProgid","symbol_ids":["AssocMakeProgid"]}

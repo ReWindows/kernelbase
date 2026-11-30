@@ -1,6 +1,7 @@
 {"@id":"?GetSchemeTypeAndFlagsA@@YA?AW4URL_SCHEME@@PEBDKPEAK@Z","symbol_ids":["?GetSchemeTypeAndFlagsA@@YA?AW4URL_SCHEME@@PEBDKPEAK@Z"]}
 {"@id":"?PAL_IsCallerAssignedAccessUser@Nfp@@YAJKPEA_N@Z","symbol_ids":["?PAL_IsCallerAssignedAccessUser@Nfp@@YAJKPEA_N@Z"]}
 {"@id":"?TpmConvertToOwnerAuth@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?TpmConvertToOwnerAuth@@YAJPEBGPEAIPEAG@Z"]}
+{"@id":"?duplicate_tson_string@tson@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@PEBD@Z","symbol_ids":["?duplicate_tson_string@tson@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@PEBD@Z"]}
 {"@id":"BCryptEnumContexts","symbol_ids":["BCryptEnumContexts"]}
 {"@id":"BrandingLoadStringForEdition","symbol_ids":["BrandingLoadStringForEdition"]}
 {"@id":"CfGetPlaceholderInfo","symbol_ids":["CfGetPlaceholderInfo"]}

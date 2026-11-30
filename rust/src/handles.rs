@@ -452,6 +452,21 @@ pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
 pub struct public____cdecl_tip_details_TipRegistryAggregateResultsStorage_get_reports_void____2__empty { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct rapidjson_PrettyWriter_class_tson__json_write_buffer__struct_rapidjson__UTF8_char___struct_rapidjson__UTF8_char___class_tson__details__json_allocator__0 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct rapidjson_Writer_class_tson__json_write_buffer__struct_rapidjson__UTF8_char___struct_rapidjson__UTF8_char___class_tson__details__json_allocator__0 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct rapidjson_internal { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct rapidjson_internal_DiyFp { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct rapidjson_internal_Stack_class_tson__details__json_allocator { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tip_details { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -474,9 +489,6 @@ pub struct tip_details_StoredTestData { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip_details_StoredTipReportingInfo { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct tip_details_TestData { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip_details_TestExpirationTimer { _opaque: [u8; 0] }
@@ -513,6 +525,30 @@ pub struct tip_details_abi_allocator_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tlx_unique_any_struct_tlx__file_handle_traits { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_details { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_details_json_allocator { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_details_json_writer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_details_stack_enum_tson__details__json_writer__node_type { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_json_write_buffer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_read_buffer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tson_write_buffer { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct utl_unique_ptr_class_ioring_impl__um_io_ring__struct_utl__default_delete_class_ioring_impl__um_io_ring { _opaque: [u8; 0] }

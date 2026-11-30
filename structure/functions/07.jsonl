@@ -7,6 +7,7 @@
 {"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBG0K@Z","PathMatchSpecHelper"]}
 {"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"]}
 {"@id":"?SetExeLocation@ExtendedPackagedAppContext@@QEAAJPEBG@Z","symbol_ids":["?SetExeLocation@ExtendedPackagedAppContext@@QEAAJPEBG@Z"]}
+{"@id":"?u64toa@internal@rapidjson@@YAPEAD_KPEAD@Z","symbol_ids":["?u64toa@internal@rapidjson@@YAPEAD_KPEAD@Z"]}
 {"@id":"AllocateMemory","symbol_ids":["AllocateMemory"]}
 {"@id":"BasepGetEdpFileCopyAction","symbol_ids":["BasepGetEdpFileCopyAction"]}
 {"@id":"CertCreateCertificateChainEngine","symbol_ids":["CertCreateCertificateChainEngine"]}

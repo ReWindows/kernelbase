@@ -2,6 +2,7 @@
 {"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z","symbol_ids":["?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z","StateChangeNotification::Create"]}
 {"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetPublisherRootFolder"]}
 {"@id":"?OpenByProgID@AppUriHandlerIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z","symbol_ids":["?OpenByProgID@AppUriHandlerIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z"]}
+{"@id":"?StartObject@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ","symbol_ids":["?StartObject@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ"]}
 {"@id":"?StartWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ","symbol_ids":["?StartWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ","wil::details::ThreadFailureCallbackHolder::StartWatching"]}
 {"@id":"ApplyPackageRootFolderACLs","symbol_ids":["ApplyPackageRootFolderACLs"]}
 {"@id":"BasepQueryDeviceCharacteristics","symbol_ids":["BasepQueryDeviceCharacteristics"]}

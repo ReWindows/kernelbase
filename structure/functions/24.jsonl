@@ -8,6 +8,7 @@
 {"@id":"?GetIsEffectiveSupportedUsersMultiple@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N@Z","symbol_ids":["?GetIsEffectiveSupportedUsersMultiple@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N@Z"]}
 {"@id":"?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z","symbol_ids":["?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z"]}
 {"@id":"?ProcessGroupPolicyCompletedExInternal@@YAKPEAU_GUID@@_KKJ@Z","symbol_ids":["?ProcessGroupPolicyCompletedExInternal@@YAKPEAU_GUID@@_KKJ@Z","ProcessGroupPolicyCompletedEx"]}
+{"@id":"?StartArray@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ","symbol_ids":["?StartArray@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ"]}
 {"@id":"?unsubscribe@failure_subscription_manager@details@wil@@QEAAXKPEAUHWILFAILUREWATCH__@@K@Z","symbol_ids":["?unsubscribe@failure_subscription_manager@details@wil@@QEAAXKPEAUHWILFAILUREWATCH__@@K@Z"]}
 {"@id":"CM_Get_Device_Interface_List_Size_ExW","symbol_ids":["CM_Get_Device_Interface_List_Size_ExW"]}
 {"@id":"CertGetCertificateContextProperty","symbol_ids":["CertGetCertificateContextProperty"]}
