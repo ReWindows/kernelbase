@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":112328,"/size":245,"@id":"?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":971024,"/size":25,"@id":"CanBrokerForceForeground"}
+{"/cfg_edges":[],"/instructions":[],"/rva":971104,"/size":25,"@id":"CanBrokerForceForeground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463600,"/size":96,"@id":"CheckTokenMembershipEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":938656,"/size":84,"@id":"ConvertPerformanceCounterToAuxiliaryCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":938736,"/size":84,"@id":"ConvertPerformanceCounterToAuxiliaryCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500192,"/size":48,"@id":"EnumResourceNamesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359616,"/size":112,"@id":"FlsSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":861184,"/size":32,"@id":"GetPackageApplicationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":972304,"/size":25,"@id":"IsUrlCacheEntryExpiredA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861264,"/size":32,"@id":"GetPackageApplicationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":972384,"/size":25,"@id":"IsUrlCacheEntryExpiredA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490224,"/size":128,"@id":"SetSecurityAccessMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461584,"/size":80,"@id":"UnregisterWaitEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539614,"/size":12,"@id":"__imp_load_GetGPOListInternalWWorker"}

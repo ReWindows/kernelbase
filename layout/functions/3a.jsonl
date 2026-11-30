@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":511600,"/size":16,"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741996,"/size":116,"@id":"?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845980,"/size":196,"@id":"?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742076,"/size":116,"@id":"?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846060,"/size":196,"@id":"?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162464,"/size":32,"@id":"FindResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543128,"/size":78,"@id":"IsBasepReportFaultPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510752,"/size":10,"@id":"NetpGetLsaHandle"}

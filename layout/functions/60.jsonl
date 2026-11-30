@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10832,"/size":864,"@id":"AddPackageToFamilyXref"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805864,"/size":344,"@id":"ConsoleAttachOrAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850496,"/size":648,"@id":"GetPackageFamilyNameFromProgId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964048,"/size":46,"@id":"LookupAccountSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":897504,"/size":208,"@id":"PerfDecrementULongCounterValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805944,"/size":344,"@id":"ConsoleAttachOrAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850576,"/size":648,"@id":"GetPackageFamilyNameFromProgId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964128,"/size":46,"@id":"LookupAccountSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":897584,"/size":208,"@id":"PerfDecrementULongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415056,"/size":64,"@id":"PrivilegeCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524272,"/size":64,"@id":"SetThreadPriorityBoost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292672,"/size":112,"@id":"StrCSpnW"}

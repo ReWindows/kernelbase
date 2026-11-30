@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":348976,"/size":48,"@id":"??4?$AutoPtr@U_SID@@$1??$AutoPtrDeallocate@U_SID@@@Common@@YAXPEAU1@@Z@Common@@QEAAPEAU_SID@@PEAU2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355188,"/size":142,"@id":"?CheckForRemovableMediaEfsEncryption@TrustLabelAceHelpers@@CAJPEAXPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738060,"/size":740,"@id":"?_PrivCreateRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":865504,"/size":132,"@id":"AppXLookupMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":958212,"/size":68,"@id":"BaseSetNetbiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738140,"/size":740,"@id":"?_PrivCreateRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865584,"/size":132,"@id":"AppXLookupMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":958292,"/size":68,"@id":"BaseSetNetbiosName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402208,"/size":6700,"@id":"BasepCopyFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45040,"/size":720,"@id":"BasepNotifyTrackingService"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182028,"/size":312,"@id":"CsrBasepNlsGetUserInfo"}
@@ -10,10 +10,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":450144,"/size":336,"@id":"EnumProcesses"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338384,"/size":160,"@id":"GetSharedLocalFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32116,"/size":92,"@id":"KIsSideloadingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":899996,"/size":104,"@id":"McTemplateU0jqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820272,"/size":416,"@id":"PathRelativePathToA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":900076,"/size":104,"@id":"McTemplateU0jqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820352,"/size":416,"@id":"PathRelativePathToA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189808,"/size":32,"@id":"PeekConsoleInputW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":901792,"/size":464,"@id":"PerfpCreateQueryItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":901872,"/size":464,"@id":"PerfpCreateQueryItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163136,"/size":208,"@id":"StrStrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6576,"/size":176,"@id":"UrlHashW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554711,"/size":29,"@id":"__dllonexit3$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554791,"/size":29,"@id":"__dllonexit3$fin$0"}
