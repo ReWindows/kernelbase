@@ -8,6 +8,7 @@
 {"@id":"?SetValue@RegistryKey@Common@@QEAAJPEBGPEBXKK@Z","symbol_ids":["?SetValue@RegistryKey@Common@@QEAAJPEBGPEBXKK@Z"]}
 {"@id":"?TrimEndWhiteSpace@URL_STRING@@QEAAXXZ","symbol_ids":["?TrimEndWhiteSpace@URL_STRING@@QEAAXXZ"]}
 {"@id":"?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z","symbol_ids":["?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z"]}
+{"@id":"?is_match@key_cache@TipRegistryStorage@details@tip2@@QEAA_NIU_GUID@@@Z","symbol_ids":["?is_match@key_cache@TipRegistryStorage@details@tip2@@QEAA_NIU_GUID@@@Z"]}
 {"@id":"ExpungeConsoleCommandHistoryA","symbol_ids":["ExpungeConsoleCommandHistoryA"]}
 {"@id":"FindResourceW","symbol_ids":["FindResourceW"]}
 {"@id":"GetConsoleCommandHistoryLengthInternal","symbol_ids":["GetConsoleCommandHistoryLengthInternal"]}
