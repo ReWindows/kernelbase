@@ -1,18 +1,18 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":180568,"/size":283,"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171900,"/size":40,"@id":"?CountSlashes@@YAKPEAPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42272,"/size":28,"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571984,"/size":204,"@id":"?OpenAppxKey@StateChangeNotification@@CAJPEAPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584743,"/size":36,"@id":"CtrlRoutine$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1010816,"/size":112,"@id":"EnterSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571856,"/size":204,"@id":"?OpenAppxKey@StateChangeNotification@@CAJPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584615,"/size":36,"@id":"CtrlRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1010528,"/size":112,"@id":"EnterSynchronizationBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175136,"/size":1244,"@id":"FindStringOrdinal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":902944,"/size":1632,"@id":"GetExtensionApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":902736,"/size":1632,"@id":"GetExtensionApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171440,"/size":144,"@id":"GetHashNodeIfNamedLocaleExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":874768,"/size":160,"@id":"GetRoamingLastObservedChangeTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464176,"/size":632,"@id":"GetTempPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":874560,"/size":160,"@id":"GetRoamingLastObservedChangeTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464048,"/size":632,"@id":"GetTempPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23584,"/size":32,"@id":"HeapLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387744,"/size":64,"@id":"ResetWriteWatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1052652,"/size":60,"@id":"StringStartsWith"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387616,"/size":64,"@id":"ResetWriteWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1052364,"/size":60,"@id":"StringStartsWith"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108384,"/size":268,"@id":"_ParseSourceString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735380,"/size":12,"@id":"_TlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561565,"/size":18,"@id":"__imp_load_QueryActCtxWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":921120,"/size":110,"@id":"`anonymous namespace'::Remover::DeleteDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735168,"/size":16,"@id":"_TlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561437,"/size":18,"@id":"__imp_load_QueryActCtxWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":920912,"/size":110,"@id":"`anonymous namespace'::Remover::DeleteDirectory"}

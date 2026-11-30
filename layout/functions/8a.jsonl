@@ -1,17 +1,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":49944,"/size":293,"@id":"?GetStagedPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":873668,"/size":132,"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":873460,"/size":132,"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173196,"/size":88,"@id":"?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265392,"/size":224,"@id":"DeleteStateContainerValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536496,"/size":6,"@id":"EapTls_SaveUserCredentials"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981440,"/size":16,"@id":"GetConsoleCommandHistoryLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255088,"/size":20,"@id":"IsDebuggerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":957768,"/size":128,"@id":"McTemplateU0qjj"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542992,"/size":96,"@id":"PcwRegisterCounterSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448832,"/size":80,"@id":"PssWalkMarkerFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449088,"/size":148,"@id":"PsspValidateWin32WalkMarker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":892000,"/size":2528,"@id":"RemoveExtensionProgIds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265264,"/size":224,"@id":"DeleteStateContainerValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536368,"/size":6,"@id":"EapTls_SaveUserCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981232,"/size":16,"@id":"GetConsoleCommandHistoryLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254960,"/size":20,"@id":"IsDebuggerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":957560,"/size":128,"@id":"McTemplateU0qjj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542864,"/size":96,"@id":"PcwRegisterCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448704,"/size":80,"@id":"PssWalkMarkerFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448960,"/size":148,"@id":"PsspValidateWin32WalkMarker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":891792,"/size":2528,"@id":"RemoveExtensionProgIds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105568,"/size":464,"@id":"SHLoadIndirectStringInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1012404,"/size":124,"@id":"SaveProcessHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559260,"/size":18,"@id":"__imp_load_BaseRegUnLoadKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567636,"/size":18,"@id":"__imp_load_BasepPostSuccessAppXExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":939264,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_1ede30d25075fb73de2f4c228178709f> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1012116,"/size":124,"@id":"SaveProcessHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559132,"/size":18,"@id":"__imp_load_BaseRegUnLoadKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567508,"/size":18,"@id":"__imp_load_BasepPostSuccessAppXExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":939056,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_1ede30d25075fb73de2f4c228178709f> >::NotifyFailure"}
