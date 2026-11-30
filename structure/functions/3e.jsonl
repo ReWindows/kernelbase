@@ -4,6 +4,7 @@
 {"@id":"?ResultFromKnownLastError@@YAJXZ","symbol_ids":["?ResultFromKnownLastError@@YAJXZ"]}
 {"@id":"?StopActivity@AppxIntegrityCheck@ProcessCreationTraceProvider@@MEAAXXZ","symbol_ids":["?StopActivity@AppxIntegrityCheck@ProcessCreationTraceProvider@@MEAAXXZ","ProcessCreationTraceProvider::AppxIntegrityCheck::StopActivity"]}
 {"@id":"?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z","symbol_ids":["?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z"]}
+{"@id":"?WriteWnfUsageBuffer@details_abi@wil@@YA_NPEBU__WIL__WNF_STATE_NAME@@KAEAVRawUsageIndex@12@@Z","symbol_ids":["?WriteWnfUsageBuffer@details_abi@wil@@YA_NPEBU__WIL__WNF_STATE_NAME@@KAEAVRawUsageIndex@12@@Z"]}
 {"@id":"?__clone@?$__func@P6A_NAEBUexperiment@fc@@@Z$$A6A_N0@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NAEBUexperiment@fc@@@Z@23@@Z","symbol_ids":["?__clone@?$__func@P6A_NAEBUexperiment@fc@@@Z$$A6A_N0@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NAEBUexperiment@fc@@@Z@23@@Z","?__move@?$__func@P6A_NAEBUexperiment@fc@@@Z$$A6A_N0@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NAEBUexperiment@fc@@@Z@23@@Z"]}
 {"@id":"?notify@failure_subscription_manager@details@wil@@QEAA?AUWilFailureReportInformation@@KAEBUWilFailureReport@@KK@Z","symbol_ids":["?notify@failure_subscription_manager@details@wil@@QEAA?AUWilFailureReportInformation@@KAEBUWilFailureReport@@KK@Z","wil::details::failure_subscription_manager::notify"]}
 {"@id":"?try_get_registry_value@fc@@YAJPEAUHKEY__@@PEBGAEAUregistry_data_block@1@@Z","symbol_ids":["?try_get_registry_value@fc@@YAJPEAUHKEY__@@PEBGAEAUregistry_data_block@1@@Z"]}

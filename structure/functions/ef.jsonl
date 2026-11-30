@@ -12,6 +12,7 @@
 {"@id":"BasepNotifyTrackingService","symbol_ids":["BasepNotifyTrackingService"]}
 {"@id":"EnumFindResource","symbol_ids":["EnumFindResource"]}
 {"@id":"EnumProcesses","symbol_ids":["EnumProcesses","K32EnumProcesses"]}
+{"@id":"Feature_Win32ErrorOnStopOrCancelFix__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_Win32ErrorOnStopOrCancelFix__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"GetSharedLocalFolder","symbol_ids":["GetSharedLocalFolder"]}
 {"@id":"KIsSideloadingEnabled","symbol_ids":["KIsSideloadingEnabled"]}
 {"@id":"PathRelativePathToA","symbol_ids":["PathRelativePathToA"]}

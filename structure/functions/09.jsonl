@@ -25,5 +25,4 @@
 {"@id":"VerifyPackageFullName","symbol_ids":["VerifyPackageFullName"]}
 {"@id":"Wow64EnableWow64FsRedirection","symbol_ids":["Wow64EnableWow64FsRedirection"]}
 {"@id":"__imp_load_BasepQueryModuleChpeSettings","symbol_ids":["__imp_load_BasepQueryModuleChpeSettings"]}
-{"@id":"wil::ThreadFailureCallback<<lambda_b4fe8c3f041ef704305c8b82ba7af9fb> >","symbol_ids":["wil::ThreadFailureCallback<<lambda_b4fe8c3f041ef704305c8b82ba7af9fb> >"]}
 {"@id":"wistd::__function::__func<<lambda_9cf736a19c62dd9cf4a534e9c43651c4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__clone","symbol_ids":["wistd::__function::__func<<lambda_9cf736a19c62dd9cf4a534e9c43651c4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__clone","wistd::__function::__func<<lambda_9cf736a19c62dd9cf4a534e9c43651c4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__move"]}

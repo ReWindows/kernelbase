@@ -10,6 +10,7 @@
 {"@id":"FlushConsoleInputBuffer","symbol_ids":["FlushConsoleInputBuffer"]}
 {"@id":"GetApplicationRestartSettings","symbol_ids":["GetApplicationRestartSettings"]}
 {"@id":"GetTimeFormatA","symbol_ids":["GetTimeFormatA"]}
+{"@id":"LocalFree","symbol_ids":["LocalFree"]}
 {"@id":"PrivilegedServiceAuditAlarmW","symbol_ids":["PrivilegedServiceAuditAlarmW"]}
 {"@id":"QuirkGetData","symbol_ids":["QuirkGetData"]}
 {"@id":"SetDefaultDllDirectories","symbol_ids":["SetDefaultDllDirectories"]}

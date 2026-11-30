@@ -7,9 +7,7 @@
 {"@id":"??1registry_store@fc@@QEAA@XZ","symbol_ids":["??1registry_store@fc@@QEAA@XZ"]}
 {"@id":"?CheckIfExists@StateChangeNotification@@SAJPEAVStateSpace@@PEAH@Z","symbol_ids":["?CheckIfExists@StateChangeNotification@@SAJPEAVStateSpace@@PEAH@Z"]}
 {"@id":"?Contract@URL_STRING@@QEAAXH@Z","symbol_ids":["?Contract@URL_STRING@@QEAAXH@Z","URL_STRING::Contract"]}
-{"@id":"?DoesDynamicPackageGraphEntryFlagMatchFilter@ReservedForLocalUse@@YA_NI_N@Z","symbol_ids":["?DoesDynamicPackageGraphEntryFlagMatchFilter@ReservedForLocalUse@@YA_NI_N@Z"]}
 {"@id":"?FeedMkServer@URL@@AEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedMkServer@URL@@AEAAXPEAVURL_STRING@@@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetPackageFamilyNameFromPath@PackageLocationInformation@ARI@@SAJPEBGIPEAG_N@Z","symbol_ids":["?GetPackageFamilyNameFromPath@PackageLocationInformation@ARI@@SAJPEBGIPEAG_N@Z","ARI::PackageLocationInformation::GetPackageFamilyNameFromPath"]}
 {"@id":"?SHUrlEscape@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHUrlEscape@@YAJPEBGPEAVShStrW@@K@Z"]}
 {"@id":"CreateProcessInternalA","symbol_ids":["CreateProcessInternalA"]}
@@ -23,7 +21,6 @@
 {"@id":"MapViewOfFile3FromApp","symbol_ids":["MapViewOfFile3FromApp"]}
 {"@id":"MarkThreadHandle","symbol_ids":["MarkThreadHandle"]}
 {"@id":"PackageNameAndPublisherIdFromFamilyNameA","symbol_ids":["PackageNameAndPublisherIdFromFamilyNameA"]}
-{"@id":"PcwDllMain","symbol_ids":["PcwDllMain"]}
 {"@id":"ReplaceFileExInternal$fin$0","symbol_ids":["ReplaceFileExInternal$fin$0"]}
 {"@id":"SetupSystemLocaleHashNode","symbol_ids":["SetupSystemLocaleHashNode"]}
 {"@id":"SleepConditionVariableCS","symbol_ids":["SleepConditionVariableCS"]}

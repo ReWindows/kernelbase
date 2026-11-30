@@ -22,4 +22,3 @@
 {"@id":"StrRetToBSTR","symbol_ids":["StrRetToBSTR","StrRetToStrW","WMCreateReader","WMCreateSyncReader"]}
 {"@id":"__imp_load_SafeBaseRegGetKeySecurity","symbol_ids":["__imp_load_SafeBaseRegGetKeySecurity"]}
 {"@id":"u_vformatMessage","symbol_ids":["u_vformatMessage","udatpg_getBestPatternWithOptions"]}
-{"@id":"wil::ThreadFailureCallback<<lambda_78a108696515e53b0f2602c5c93a5ace> >","symbol_ids":["wil::ThreadFailureCallback<<lambda_78a108696515e53b0f2602c5c93a5ace> >"]}

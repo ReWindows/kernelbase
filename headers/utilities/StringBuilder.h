@@ -12,11 +12,11 @@ public:
     // Symbol: ?AppendChars@StringBuilder@Common@@QEAAJPEBGK@Z
     long AppendChars(unsigned short const *, unsigned long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AppendString@StringBuilder@Common@@QEAAJPEBUCOMMON_STRING@2@@Z
-    long AppendString(::Common::COMMON_STRING const *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?AppendString@StringBuilder@Common@@QEAAJPEBG@Z
     long AppendString(unsigned short const *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AppendString@StringBuilder@Common@@QEAAJPEBUCOMMON_STRING@2@@Z
+    long AppendString(::Common::COMMON_STRING const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Insert@StringBuilder@Common@@QEAAJKK@Z
     long Insert(unsigned long, unsigned long);

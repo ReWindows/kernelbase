@@ -1,9 +1,7 @@
 {"@id":"??$_Med3_unchecked@PEAUAggregateReport@tip2@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@tip2@@00U?$less@X@0@@Z","symbol_ids":["??$_Med3_unchecked@PEAUAggregateReport@tip2@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@tip2@@00U?$less@X@0@@Z"]}
 {"@id":"??_GCryptoProvider@Common@@QEAAPEAXI@Z","symbol_ids":["??_GCryptoProvider@Common@@QEAAPEAXI@Z"]}
 {"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z","symbol_ids":["?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_CadTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_CadTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ","symbol_ids":["?RtlDllShutdownInProgress@details@wil@@YAEXZ"]}
 {"@id":"?SetResultLoggingCallback@wil@@YAXP6AXAEBUFailureInfo@1@@_E@Z","symbol_ids":["?SetResultLoggingCallback@wil@@YAXP6AXAEBUFailureInfo@1@@_E@Z"]}
 {"@id":"?WriteBool@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_N@Z","symbol_ids":["?WriteBool@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_N@Z"]}
@@ -16,4 +14,3 @@
 {"@id":"ReadSettingsCache","symbol_ids":["ReadSettingsCache"]}
 {"@id":"TzSpecificLocalTimeToSystemTime","symbol_ids":["TzSpecificLocalTimeToSystemTime"]}
 {"@id":"_GetMuiStringCacheID","symbol_ids":["_GetMuiStringCacheID"]}
-{"@id":"wil::details::lambda_call<<lambda_5b4d941d6617859bc241fa6a3f313c05> >::~lambda_call<<lambda_5b4d941d6617859bc241fa6a3f313c05> >","symbol_ids":["wil::details::lambda_call<<lambda_5b4d941d6617859bc241fa6a3f313c05> >::~lambda_call<<lambda_5b4d941d6617859bc241fa6a3f313c05> >"]}

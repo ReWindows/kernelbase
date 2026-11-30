@@ -1,13 +1,16 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 7 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 8 member(s).
 namespace tip2::details {
 class TipRegistryAggregateResultsStorage {
 public:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ
     TipRegistryAggregateResultsStorage();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?get_next_run_timestamp@TipRegistryAggregateResultsStorage@details@tip2@@SA_JXZ
+    static int64_t get_next_run_timestamp();
     // Category: Method | Source: PDB Internal
     // Symbol: ?get_reports@TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ
     get_reports();

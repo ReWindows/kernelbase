@@ -14,7 +14,7 @@
 {"@id":"DbgPrintf","symbol_ids":["DbgPrintf","DbgPrintfW","ExistsExtKey"]}
 {"@id":"DeriveCapabilitySidsFromName","symbol_ids":["DeriveCapabilitySidsFromName"]}
 {"@id":"GetStagedPackageOrigin","symbol_ids":["GetStagedPackageOrigin"]}
-{"@id":"GlobalFree","symbol_ids":["GlobalFree","LocalFree"]}
+{"@id":"GlobalFree","symbol_ids":["GlobalFree"]}
 {"@id":"I_RpcFree","symbol_ids":["I_RpcFree","I_RpcLogEvent","RpcSsDestroyClientContext"]}
 {"@id":"LoadPackagedLibrary","symbol_ids":["LoadPackagedLibrary"]}
 {"@id":"MapViewOfFileEx","symbol_ids":["MapViewOfFileEx"]}

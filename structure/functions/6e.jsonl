@@ -12,7 +12,7 @@
 {"@id":"DisableThreadLibraryCalls","symbol_ids":["DisableThreadLibraryCalls"]}
 {"@id":"GetProcessImageFileNameA","symbol_ids":["GetProcessImageFileNameA","K32GetProcessImageFileNameA"]}
 {"@id":"GetThreadContext","symbol_ids":["GetThreadContext"]}
-{"@id":"GlobalFree$filt$0","symbol_ids":["GlobalFree$filt$0","LocalFree$filt$0"]}
+{"@id":"GlobalFree$filt$0","symbol_ids":["GlobalFree$filt$0"]}
 {"@id":"InsertLegacyDecomposedCharacter","symbol_ids":["InsertLegacyDecomposedCharacter"]}
 {"@id":"IsOnDemandRegistrationSupportedForExtensionCategory","symbol_ids":["IsOnDemandRegistrationSupportedForExtensionCategory"]}
 {"@id":"OutputDebugStringA$filt$1","symbol_ids":["OutputDebugStringA$filt$1"]}

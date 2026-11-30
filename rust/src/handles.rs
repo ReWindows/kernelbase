@@ -38,9 +38,6 @@ pub struct ARI_DependencyMiniRepository__PACKAGE_IDENTITY { _opaque: [u8; 0] }
 pub struct ARI_DependencyMiniRepository__REDIRECTION_DLL { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ARI_DependencyMiniRepository__SECURITY_CONTEXT { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ARI_DependencyMiniRepository__TOC { _opaque: [u8; 0] }
 
 #[repr(C)]

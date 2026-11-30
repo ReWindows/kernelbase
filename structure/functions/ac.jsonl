@@ -17,10 +17,8 @@
 {"@id":"ParseApplicationUserModelIdA","symbol_ids":["ParseApplicationUserModelIdA"]}
 {"@id":"RegDeleteTreeW","symbol_ids":["RegDeleteTreeW"]}
 {"@id":"SetIsSideloadingEnabled","symbol_ids":["SetIsSideloadingEnabled"]}
-{"@id":"TraceLoggingUnregister_EventUnregister","symbol_ids":["TraceLoggingUnregister_EventUnregister"]}
 {"@id":"VirtualQuery","symbol_ids":["VirtualQuery"]}
 {"@id":"WilFailureWatcherSuspend","symbol_ids":["WilFailureWatcherSuspend"]}
 {"@id":"_guard_dispatch_icall","symbol_ids":["_guard_dispatch_icall"]}
 {"@id":"ucal_getType","symbol_ids":["ucal_getType"]}
-{"@id":"wil::details::ScopeExitFn<<lambda_1354b4723f1a899e9ec23260eb7fa4dd> >::~ScopeExitFn<<lambda_1354b4723f1a899e9ec23260eb7fa4dd> >","symbol_ids":["wil::details::ScopeExitFn<<lambda_1354b4723f1a899e9ec23260eb7fa4dd> >::~ScopeExitFn<<lambda_1354b4723f1a899e9ec23260eb7fa4dd> >"]}
 {"@id":"wil_details_RecordFeatureUsageCallbackUm","symbol_ids":["wil_details_RecordFeatureUsageCallbackUm"]}

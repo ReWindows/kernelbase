@@ -21,4 +21,3 @@
 {"@id":"SetThreadContext","symbol_ids":["SetThreadContext"]}
 {"@id":"StrCmpNCA","symbol_ids":["StrCmpNCA"]}
 {"@id":"WaitForDebugEvent","symbol_ids":["WaitForDebugEvent"]}
-{"@id":"wil::ThreadFailureCallback<<lambda_e1a3e8daa6d6ed307549aecd7b7d7ee8> >","symbol_ids":["wil::ThreadFailureCallback<<lambda_e1a3e8daa6d6ed307549aecd7b7d7ee8> >"]}

@@ -19,7 +19,6 @@
 {"@id":"GetSystemLocaleHashNode","symbol_ids":["GetSystemLocaleHashNode"]}
 {"@id":"IsCharSpaceW","symbol_ids":["IsCharSpaceW"]}
 {"@id":"IsIcuSortingDefaultEnabled","symbol_ids":["IsIcuSortingDefaultEnabled"]}
-{"@id":"LoadCodePageAsDLL","symbol_ids":["LoadCodePageAsDLL"]}
 {"@id":"MapSAToRpcSA","symbol_ids":["MapSAToRpcSA"]}
 {"@id":"Netbios","symbol_ids":["Netbios"]}
 {"@id":"PropVariantToBooleanVectorAlloc","symbol_ids":["PropVariantToBooleanVectorAlloc","PropVariantToDoubleVectorAlloc","PropVariantToFileTimeVectorAlloc","PropVariantToInt16VectorAlloc","PropVariantToInt32VectorAlloc","PropVariantToInt64VectorAlloc","PropVariantToStringVectorAlloc","PropVariantToUInt16VectorAlloc","PropVariantToUInt32VectorAlloc","PropVariantToUInt64VectorAlloc","StgSerializePropVariant","VariantToBooleanArrayAlloc","VariantToDoubleArrayAlloc","VariantToInt16ArrayAlloc","VariantToInt32ArrayAlloc","VariantToInt64ArrayAlloc","VariantToStringArrayAlloc","VariantToUInt16ArrayAlloc","VariantToUInt32ArrayAlloc","VariantToUInt64ArrayAlloc"]}

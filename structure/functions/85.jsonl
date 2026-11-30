@@ -19,6 +19,7 @@
 {"@id":"GetStateContainerDepth","symbol_ids":["GetStateContainerDepth"]}
 {"@id":"HlinkCreateFromMoniker","symbol_ids":["HlinkCreateFromMoniker"]}
 {"@id":"KIsUnlockSettingEnabled","symbol_ids":["KIsUnlockSettingEnabled"]}
+{"@id":"LocalFree$filt$1","symbol_ids":["LocalFree$filt$1"]}
 {"@id":"MakeSelfRelativeSD","symbol_ids":["MakeSelfRelativeSD"]}
 {"@id":"McGenEventRegister_EtwEventRegister","symbol_ids":["McGenEventRegister_EtwEventRegister"]}
 {"@id":"PathIsURLA","symbol_ids":["PathIsURLA"]}

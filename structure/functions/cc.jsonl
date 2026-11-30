@@ -25,5 +25,4 @@
 {"@id":"__imp_load_BasepReportFault","symbol_ids":["__imp_load_BasepReportFault"]}
 {"@id":"__imp_load_DsFreeNgcKeyWorker","symbol_ids":["__imp_load_DsFreeNgcKeyWorker"]}
 {"@id":"__imp_load_SRTryCreatePackageDependency2","symbol_ids":["__imp_load_SRTryCreatePackageDependency2"]}
-{"@id":"wil::ThreadFailureCallback<<lambda_6681e5bf6a01793d4979610c79c7843d> >","symbol_ids":["wil::ThreadFailureCallback<<lambda_6681e5bf6a01793d4979610c79c7843d> >"]}
 {"@id":"wil_details_SubscribeFeatureStateCacheToConfigurationChanges","symbol_ids":["wil_details_SubscribeFeatureStateCacheToConfigurationChanges"]}
