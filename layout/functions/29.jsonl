@@ -1,18 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":948420,"/size":220,"@id":"?LogDMRRefreshPackageInfoFailed@DependencyMiniRepository@ARI@@YAXPEBGJ0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251456,"/size":633,"@id":"?TryOpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1044544,"/size":64,"@id":"AddAuditAccessAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408748,"/size":484,"@id":"BaseRegNotifyClassKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262720,"/size":32,"@id":"EnumUILanguagesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831568,"/size":48,"@id":"GetPtrCalData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397952,"/size":188,"@id":"Internal_EnumTimeFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542336,"/size":96,"@id":"IsCharAlphaNumericW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589304,"/size":84,"@id":"IsLoadAppExecutionAliasInfoExPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98824,"/size":84,"@id":"LocaleNameIsSafe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":896000,"/size":80,"@id":"PathIsUNCServerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":914784,"/size":256,"@id":"PsmEqualApplication"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566032,"/size":48,"@id":"SetProcessPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437184,"/size":80,"@id":"SetThreadDescription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514352,"/size":48,"@id":"SetThreadpoolThreadMinimum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1074496,"/size":656,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589823,"/size":18,"@id":"__imp_load_FreeAppExecutionAliasInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":980084,"/size":147,"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"}
+{"/cfg_edges":[],"/instructions":[],"/rva":950196,"/size":220,"@id":"?LogDMRRefreshPackageInfoFailed@DependencyMiniRepository@ARI@@YAXPEBGJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279940,"/size":633,"@id":"?TryOpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1046320,"/size":64,"@id":"AddAuditAccessAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410124,"/size":484,"@id":"BaseRegNotifyClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281376,"/size":32,"@id":"EnumUILanguagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833344,"/size":48,"@id":"GetPtrCalData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430384,"/size":188,"@id":"Internal_EnumTimeFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548704,"/size":96,"@id":"IsCharAlphaNumericW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595112,"/size":84,"@id":"IsLoadAppExecutionAliasInfoExPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77624,"/size":84,"@id":"LocaleNameIsSafe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":897776,"/size":80,"@id":"PathIsUNCServerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":916560,"/size":256,"@id":"PsmEqualApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571840,"/size":48,"@id":"SetProcessPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441056,"/size":80,"@id":"SetThreadDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518752,"/size":48,"@id":"SetThreadpoolThreadMinimum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1076272,"/size":656,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595631,"/size":18,"@id":"__imp_load_FreeAppExecutionAliasInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981860,"/size":147,"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595788,"/size":244,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}
