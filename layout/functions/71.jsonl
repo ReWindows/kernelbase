@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":732876,"/size":280,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732828,"/size":280,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92252,"/size":240,"@id":"?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766432,"/size":48,"@id":"AllocateUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":809772,"/size":360,"@id":"BaseRegGetKeySecurityOldInternal"}

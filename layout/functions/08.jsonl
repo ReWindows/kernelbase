@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":760672,"/size":80,"@id":"InstallELAMCertificateInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345824,"/size":64,"@id":"RevertToSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":781596,"/size":52,"@id":"RtlpGetLastBias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818064,"/size":1168,"@id":"SHDefWindowProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818128,"/size":1136,"@id":"SHDefWindowProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769792,"/size":64,"@id":"SetFileApisToANSI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493904,"/size":32,"@id":"__imp_load_BaseDestroyVDMEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494224,"/size":128,"@id":"__tailMerge_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}

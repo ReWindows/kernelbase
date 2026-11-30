@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":222800,"/size":736,"@id":"RegQueryValueExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695632,"/size":48,"@id":"ScrollConsoleScreenBufferW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724448,"/size":88,"@id":"SetStateVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817264,"/size":448,"@id":"StrRetToBufW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817360,"/size":448,"@id":"StrRetToBufW"}

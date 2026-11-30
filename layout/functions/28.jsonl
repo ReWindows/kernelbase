@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":445888,"/size":128,"@id":"GetPriorityClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342328,"/size":752,"@id":"GetSpecificDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611056,"/size":160,"@id":"IsCharAlphaA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815376,"/size":192,"@id":"SHGetWindowSubclassData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815376,"/size":224,"@id":"SHGetWindowSubclassData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430468,"/size":92,"@id":"StringIsGUIDWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671748,"/size":136,"@id":"ValidateStringArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483456,"/size":32,"@id":"__imp_load_BaseRegGetVersion"}

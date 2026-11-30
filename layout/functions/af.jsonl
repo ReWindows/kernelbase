@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":742192,"/size":80,"@id":"?Close@FindFileHandle@?A0x3f6af734@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742188,"/size":84,"@id":"?Close@FindFileHandle@?A0x3f6af734@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211532,"/size":176,"@id":"?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211104,"/size":192,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBG_KAEAVByteBuffer@2@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494744,"/size":40,"@id":"?MemoryFree@@YAXPEAX@Z"}

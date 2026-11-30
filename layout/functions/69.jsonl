@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11376,"/size":128,"@id":"?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242112,"/size":268,"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740032,"/size":112,"@id":"AppXLookupDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739984,"/size":112,"@id":"AppXLookupDisplayName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6068,"/size":76,"@id":"NormalizeWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362544,"/size":96,"@id":"PathIsPrefixW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47080,"/size":224,"@id":"QueryRegDefaultSortingVersion"}

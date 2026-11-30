@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":811760,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811696,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369072,"/size":144,"@id":"AccessCheckByType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480064,"/size":80,"@id":"AddAccessAllowedObjectAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64768,"/size":192,"@id":"GetProcessImageFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":787648,"/size":96,"@id":"IsProcessCritical"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734400,"/size":16,"@id":"PackageFullNameFromId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734352,"/size":16,"@id":"PackageFullNameFromId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706096,"/size":112,"@id":"PathGetCharTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497456,"/size":224,"@id":"QueryUserConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497936,"/size":16,"@id":"SHWaitForSendMessageThread"}

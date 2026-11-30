@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":608920,"/size":216,"@id":"MakeFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459032,"/size":104,"@id":"OpenCustomLocaleKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256752,"/size":32,"@id":"OpenPackageInfoByFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815808,"/size":112,"@id":"PSGetNamedValueAndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815840,"/size":112,"@id":"PSGetNamedValueAndPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42832,"/size":256,"@id":"QueryRegSortVersionDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218432,"/size":1152,"@id":"RegQueryValueExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79372,"/size":452,"@id":"ResolveLocaleHashNode"}
