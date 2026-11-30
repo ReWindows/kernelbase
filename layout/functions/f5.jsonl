@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":416352,"/size":487,"@id":"<lambda_47a169f185ae200673139cc6cc24766c>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752444,"/size":204,"@id":"?GetPackagedDataForFile_Stop_@AppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395444,"/size":716,"@id":"?Open@User_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":938936,"/size":624,"@id":"?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1174128,"/size":17,"@id":"?ResetUpdateAPISpacesCaps@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":963336,"/size":76,"@id":"?consume_n@read_buffer@tson@@QEAA_NPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":995808,"/size":96,"@id":"CheckTokenMembershipEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1583424,"/size":112,"@id":"ConvertPerformanceCounterToAuxiliaryCounter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544304,"/size":48,"@id":"EnumResourceNamesExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616528,"/size":48,"@id":"FlsSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1379648,"/size":32,"@id":"GetPackageApplicationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1094688,"/size":144,"@id":"SetSecurityAccessMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":947936,"/size":96,"@id":"UnregisterWaitEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1251672,"/size":18,"@id":"__imp_load_GetGPOListInternalWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1256480,"/size":32,"@id":"api_ms_win_mm_joystick_l1_1_0_joyConfigChanged"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1256944,"/size":48,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpLogPrintHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1407648,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_eb183cddec20567388a4a08f11ea14c6> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416400,"/size":487,"@id":"<lambda_47a169f185ae200673139cc6cc24766c>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748316,"/size":204,"@id":"?GetPackagedDataForFile_Stop_@AppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395492,"/size":716,"@id":"?Open@User_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":934936,"/size":624,"@id":"?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1170816,"/size":17,"@id":"?ResetUpdateAPISpacesCaps@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":959336,"/size":76,"@id":"?consume_n@read_buffer@tson@@QEAA_NPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":990272,"/size":96,"@id":"CheckTokenMembershipEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1589552,"/size":112,"@id":"ConvertPerformanceCounterToAuxiliaryCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544400,"/size":48,"@id":"EnumResourceNamesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616624,"/size":48,"@id":"FlsSetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1376240,"/size":32,"@id":"GetPackageApplicationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1090448,"/size":144,"@id":"SetSecurityAccessMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":943936,"/size":96,"@id":"UnregisterWaitEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1246696,"/size":18,"@id":"__imp_load_GetGPOListInternalWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1251504,"/size":32,"@id":"api_ms_win_mm_joystick_l1_1_0_joyConfigChanged"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1251968,"/size":48,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpLogPrintHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1404320,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_eb183cddec20567388a4a08f11ea14c6> >::NotifyFailure"}

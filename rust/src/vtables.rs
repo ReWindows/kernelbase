@@ -10,154 +10,178 @@ pub struct VTableInfo { pub name: &'static str, pub rva: u32, pub first_slot: us
 pub struct VTableSlot { pub table_rva: u32, pub slot: u32, pub byte_offset: u32, pub target_rva: u32, pub target_id: Option<&'static str>, pub target_name: Option<&'static str>, pub ambiguous: bool, pub this_adjustment: Option<i32> }
 
 pub static VTABLES: &[VTableInfo] = &[
-    VTableInfo { name: "const ProcessCreationTraceProvider::AppxIntegrityCheck::`vftable'", rva: 0x1A0E10, first_slot: 0, slot_count: 3, confidence: "likely" },
-    VTableInfo { name: "const Common::StringBufferBuilder::`vftable'", rva: 0x1A0E28, first_slot: 3, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const wistd::__function::__func<class <lambda_886b3c00af32abd9391db67bbe19760d>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::`vftable'", rva: 0x1A0FA8, first_slot: 4, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const wistd::__function::__func<class <lambda_5f5f687fe09189baeef12f8a29d406bf>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::`vftable'", rva: 0x1A0FD0, first_slot: 9, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::`vftable'", rva: 0x1A0FF8, first_slot: 14, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const wil::ActivityBase<class ProcessCreationTraceProvider, 0, 0, 5, 50331648, struct _TlgReflectorTag_Param0IsProviderType>::`vftable'", rva: 0x1A1030, first_slot: 19, slot_count: 3, confidence: "likely" },
-    VTableInfo { name: "const wistd::__function::__func<class <lambda_e604a684ec9bf8443d27698fef7cb3d6>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::`vftable'", rva: 0x1A1058, first_slot: 22, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const fc::details::FeatureTuningTelemetry::`vftable'", rva: 0x1A1100, first_slot: 27, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const AppxCreateProcessExtensions::AppxCreateProcessExtensionsTelemetry::`vftable'", rva: 0x1A1120, first_slot: 31, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const std::_Ref_count_obj_alloc3<class tip2::details::StoredTipReportingInfo, struct tip2::details_abi::allocator<class tip2::details::StoredTipReportingInfo> >::`vftable'", rva: 0x1A13C0, first_slot: 35, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const wistd::__function::__base<long __cdecl (unsigned short *, uint64_t, uint64_t *)>::`vftable'", rva: 0x1A1498, first_slot: 39, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const stdext::exception::`vftable'", rva: 0x21FE28, first_slot: 44, slot_count: 3, confidence: "likely" },
-    VTableInfo { name: "const stdext::bad_array_new_length::`vftable'", rva: 0x21FE40, first_slot: 47, slot_count: 3, confidence: "likely" },
-    VTableInfo { name: "const wil::details::wnf_subscription_state_base::`vftable'", rva: 0x21FE58, first_slot: 50, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const wistd::__function::__base<long __cdecl (enum fc::change_time, bool *, uint64_t *, void * *)>::`vftable'", rva: 0x21FE60, first_slot: 51, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const fc_tson::details::json_writer::`vftable'", rva: 0x21FE88, first_slot: 56, slot_count: 24, confidence: "likely" },
-    VTableInfo { name: "const wistd::__function::__func<class <lambda_00863dc8cfaf620d27650c33f81bc808>, void __cdecl (struct fc::on_last_process_promotion_payload const &)>::`vftable'", rva: 0x21FF48, first_slot: 80, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "", rva: 0x21FF70, first_slot: 85, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const wistd::__function::__func<long (__cdecl *)(void), long __cdecl (void)>::`vftable'", rva: 0x21FF98, first_slot: 90, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const wil::details::wnf_subscription_state<struct fc::on_last_process_promotion_payload>::`vftable'", rva: 0x21FFC0, first_slot: 95, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const wil::ActivityBase<class fc::details::FeatureTuningTelemetry, 1, 0, 5, 16777216, struct _TlgReflectorTag_Param0IsProviderType>::`vftable'", rva: 0x21FFC8, first_slot: 96, slot_count: 3, confidence: "likely" },
-    VTableInfo { name: "const fc::details::FeatureTuningDockedTelemetry::OnLastProcessPromotion::`vftable'", rva: 0x21FFE0, first_slot: 99, slot_count: 3, confidence: "likely" },
-    VTableInfo { name: "const wistd::__function::__func<long (__cdecl *)(enum fc::change_time, uint64_t, void const *), long __cdecl (enum fc::change_time, uint64_t, void const *)>::`vftable'", rva: 0x21FFF8, first_slot: 102, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const wistd::__function::__func<long (__cdecl *)(enum fc::change_time, bool *, uint64_t *, void * *), long __cdecl (enum fc::change_time, bool *, uint64_t *, void * *)>::`vftable'", rva: 0x220020, first_slot: 107, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const DatabaseManagerFake::`vftable'", rva: 0x22D9D0, first_slot: 112, slot_count: 8, confidence: "likely" },
+    VTableInfo { name: "const ProcessCreationTraceProvider::AppxIntegrityCheck::`vftable'", rva: 0x1A1E10, first_slot: 0, slot_count: 3, confidence: "likely" },
+    VTableInfo { name: "const Common::StringBufferBuilder::`vftable'", rva: 0x1A1E28, first_slot: 3, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const wistd::__function::__func<class <lambda_886b3c00af32abd9391db67bbe19760d>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::`vftable'", rva: 0x1A1FA8, first_slot: 4, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const wistd::__function::__func<class <lambda_5f5f687fe09189baeef12f8a29d406bf>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::`vftable'", rva: 0x1A1FD0, first_slot: 9, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::`vftable'", rva: 0x1A1FF8, first_slot: 14, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const wil::ActivityBase<class ProcessCreationTraceProvider, 0, 0, 5, 50331648, struct _TlgReflectorTag_Param0IsProviderType>::`vftable'", rva: 0x1A2030, first_slot: 19, slot_count: 3, confidence: "likely" },
+    VTableInfo { name: "const wistd::__function::__func<class <lambda_e604a684ec9bf8443d27698fef7cb3d6>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::`vftable'", rva: 0x1A2058, first_slot: 22, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const fc::details::FeatureTuningTelemetry::`vftable'", rva: 0x1A2100, first_slot: 27, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const AppxCreateProcessExtensions::AppxCreateProcessExtensionsTelemetry::`vftable'", rva: 0x1A2120, first_slot: 31, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const std::_Ref_count_obj_alloc3<class tip2::details::StoredTipReportingInfo, struct tip2::details_abi::allocator<class tip2::details::StoredTipReportingInfo> >::`vftable'", rva: 0x1A23C0, first_slot: 35, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const wistd::__function::__base<long __cdecl (unsigned short *, uint64_t, uint64_t *)>::`vftable'", rva: 0x1A2498, first_slot: 39, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const stdext::exception::`vftable'", rva: 0x220E58, first_slot: 44, slot_count: 3, confidence: "likely" },
+    VTableInfo { name: "const stdext::bad_array_new_length::`vftable'", rva: 0x220E70, first_slot: 47, slot_count: 3, confidence: "likely" },
+    VTableInfo { name: "const wil::details::wnf_subscription_state_base::`vftable'", rva: 0x220E88, first_slot: 50, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const fc_tson::details::json_writer::`vftable'", rva: 0x220E90, first_slot: 51, slot_count: 24, confidence: "likely" },
+    VTableInfo { name: "const wistd::__function::__base<long __cdecl (class fc::vector_nothrow<unsigned int> &, uint64_t *)>::`vftable'", rva: 0x220F50, first_slot: 75, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const wistd::__function::__func<class <lambda_00863dc8cfaf620d27650c33f81bc808>, void __cdecl (struct fc::on_last_process_promotion_payload const &)>::`vftable'", rva: 0x220F78, first_slot: 80, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const wistd::__function::__func<void (__cdecl *)(uint64_t), void __cdecl (uint64_t)>::`vftable'", rva: 0x220FA0, first_slot: 85, slot_count: 10, confidence: "likely" },
+    VTableInfo { name: "const wistd::__function::__func<long (__cdecl *)(void), long __cdecl (void)>::`vftable'", rva: 0x220FF0, first_slot: 95, slot_count: 10, confidence: "likely" },
+    VTableInfo { name: "const wil::details::wnf_subscription_state<struct fc::on_last_process_promotion_payload>::`vftable'", rva: 0x221040, first_slot: 105, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const wil::ActivityBase<class fc::details::FeatureTuningTelemetry, 1, 0, 5, 16777216, struct _TlgReflectorTag_Param0IsProviderType>::`vftable'", rva: 0x221048, first_slot: 106, slot_count: 23, confidence: "likely" },
+    VTableInfo { name: "const fc::details::FeatureTuningDockedTelemetry::OnLastProcessPromotion::`vftable'", rva: 0x221100, first_slot: 129, slot_count: 3, confidence: "likely" },
+    VTableInfo { name: "", rva: 0x221118, first_slot: 132, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const DatabaseManagerFake::`vftable'", rva: 0x22EA60, first_slot: 137, slot_count: 8, confidence: "likely" },
 ];
 
 pub static VTABLE_SLOTS: &[VTableSlot] = &[
-    VTableSlot { table_rva: 0x1A0E10, slot: 0, byte_offset: 0, target_rva: 0x15A310, target_id: Some("?NotifyFailure@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("public: virtual bool __cdecl wil::ActivityBase<class ProcessCreationTraceProvider, 0, 0, 5, 50331648, struct _TlgReflectorTag_Param0IsProviderType>::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0E10, slot: 1, byte_offset: 8, target_rva: 0xE59C0, target_id: Some("?StopActivity@AppxIntegrityCheck@ProcessCreationTraceProvider@@MEAAXXZ"), target_name: Some("protected: virtual void __cdecl ProcessCreationTraceProvider::AppxIntegrityCheck::StopActivity(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0E10, slot: 2, byte_offset: 16, target_rva: 0x15ABC0, target_id: Some("?WasAlreadyReportedToTelemetry@AppxIntegrityCheck@ProcessCreationTraceProvider@@MEAA_NJ@Z"), target_name: Some("protected: virtual bool __cdecl ProcessCreationTraceProvider::AppxIntegrityCheck::WasAlreadyReportedToTelemetry(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0E28, slot: 0, byte_offset: 0, target_rva: 0xE9D80, target_id: Some("?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl Common::StringBufferBuilder::SetLength(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FA8, slot: 0, byte_offset: 0, target_rva: 0x139150, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FA8, slot: 1, byte_offset: 8, target_rva: 0x151460, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FA8, slot: 2, byte_offset: 16, target_rva: 0x151460, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FA8, slot: 3, byte_offset: 24, target_rva: 0x11CB60, target_id: Some("?destroy@?$__func@V<lambda_886b3c00af32abd9391db67bbe19760d>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_886b3c00af32abd9391db67bbe19760d>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::destroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FA8, slot: 4, byte_offset: 32, target_rva: 0x1513E0, target_id: Some("??R?$__func@V<lambda_886b3c00af32abd9391db67bbe19760d>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z"), target_name: Some("public: virtual long __cdecl wistd::__function::__func<class <lambda_886b3c00af32abd9391db67bbe19760d>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::operator()(unsigned short * &&, uint64_t &&, uint64_t * &&)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FD0, slot: 0, byte_offset: 0, target_rva: 0x139150, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FD0, slot: 1, byte_offset: 8, target_rva: 0x15A1D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FD0, slot: 2, byte_offset: 16, target_rva: 0x15A1D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FD0, slot: 3, byte_offset: 24, target_rva: 0x11CB60, target_id: Some("?destroy@?$__func@V<lambda_5f5f687fe09189baeef12f8a29d406bf>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_5f5f687fe09189baeef12f8a29d406bf>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::destroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FD0, slot: 4, byte_offset: 32, target_rva: 0xD2350, target_id: Some("??R?$__func@V<lambda_5f5f687fe09189baeef12f8a29d406bf>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z"), target_name: Some("public: virtual long __cdecl wistd::__function::__func<class <lambda_5f5f687fe09189baeef12f8a29d406bf>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::operator()(unsigned short * &&, uint64_t &&, uint64_t * &&)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FF8, slot: 0, byte_offset: 0, target_rva: 0x139150, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FF8, slot: 1, byte_offset: 8, target_rva: 0x13A680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FF8, slot: 2, byte_offset: 16, target_rva: 0x13A680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FF8, slot: 3, byte_offset: 24, target_rva: 0x11CB60, target_id: Some("?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::destroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A0FF8, slot: 4, byte_offset: 32, target_rva: 0x10E2F0, target_id: Some("??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"), target_name: Some("public: virtual bool __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::operator()(void * &&, uint64_t &&, void * &&, uint64_t &&, unsigned int &&)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1030, slot: 0, byte_offset: 0, target_rva: 0x15A310, target_id: Some("?NotifyFailure@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("public: virtual bool __cdecl wil::ActivityBase<class ProcessCreationTraceProvider, 0, 0, 5, 50331648, struct _TlgReflectorTag_Param0IsProviderType>::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1030, slot: 1, byte_offset: 8, target_rva: 0x130690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1030, slot: 2, byte_offset: 16, target_rva: 0x130690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1058, slot: 0, byte_offset: 0, target_rva: 0x139150, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1058, slot: 1, byte_offset: 8, target_rva: 0x15A1F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1058, slot: 2, byte_offset: 16, target_rva: 0x15A1F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1058, slot: 3, byte_offset: 24, target_rva: 0x11CB60, target_id: Some("?destroy@?$__func@V<lambda_e604a684ec9bf8443d27698fef7cb3d6>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_e604a684ec9bf8443d27698fef7cb3d6>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::destroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1058, slot: 4, byte_offset: 32, target_rva: 0x158000, target_id: Some("??R?$__func@V<lambda_e604a684ec9bf8443d27698fef7cb3d6>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z"), target_name: Some("public: virtual long __cdecl wistd::__function::__func<class <lambda_e604a684ec9bf8443d27698fef7cb3d6>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::operator()(unsigned short * &&, uint64_t &&, uint64_t * &&)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1100, slot: 0, byte_offset: 0, target_rva: 0x139460, target_id: Some("?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("private: virtual bool __cdecl wil::TraceLoggingProvider::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1100, slot: 1, byte_offset: 8, target_rva: 0x11CB60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1100, slot: 2, byte_offset: 16, target_rva: 0x1394A0, target_id: Some("?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::OnErrorReported(bool, struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1100, slot: 3, byte_offset: 24, target_rva: 0x171350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1120, slot: 0, byte_offset: 0, target_rva: 0x139460, target_id: Some("?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("private: virtual bool __cdecl wil::TraceLoggingProvider::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1120, slot: 1, byte_offset: 8, target_rva: 0x11CB60, target_id: Some("?Initialize@TraceLoggingProvider@wil@@MEAAXXZ"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::Initialize(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1120, slot: 2, byte_offset: 16, target_rva: 0x1394A0, target_id: Some("?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::OnErrorReported(bool, struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1120, slot: 3, byte_offset: 24, target_rva: 0x139180, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A13C0, slot: 0, byte_offset: 0, target_rva: 0x114C70, target_id: Some("?_Destroy@?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip2@@U?$allocator@VStoredTipReportingInfo@details@tip2@@@details_abi@3@@std@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl std::_Ref_count_obj_alloc3<class tip2::details::StoredTipReportingInfo, struct tip2::details_abi::allocator<class tip2::details::StoredTipReportingInfo> >::_Destroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A13C0, slot: 1, byte_offset: 8, target_rva: 0x10BB90, target_id: Some("?_Delete_this@?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip2@@U?$allocator@VStoredTipReportingInfo@details@tip2@@@details_abi@3@@std@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl std::_Ref_count_obj_alloc3<class tip2::details::StoredTipReportingInfo, struct tip2::details_abi::allocator<class tip2::details::StoredTipReportingInfo> >::_Delete_this(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A13C0, slot: 2, byte_offset: 16, target_rva: 0x10A800, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A13C0, slot: 3, byte_offset: 24, target_rva: 0x11D610, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1498, slot: 0, byte_offset: 0, target_rva: 0x139150, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1498, slot: 1, byte_offset: 8, target_rva: 0x130690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1498, slot: 2, byte_offset: 16, target_rva: 0x130690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1498, slot: 3, byte_offset: 24, target_rva: 0x130690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A1498, slot: 4, byte_offset: 32, target_rva: 0x130690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE28, slot: 0, byte_offset: 0, target_rva: 0x171390, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE28, slot: 1, byte_offset: 8, target_rva: 0x174E30, target_id: Some("?what@exception@stdext@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl stdext::exception::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE28, slot: 2, byte_offset: 16, target_rva: 0x11CB60, target_id: Some("?_Doraise@exception@stdext@@MEBAXXZ"), target_name: Some("protected: virtual void __cdecl stdext::exception::_Doraise(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE40, slot: 0, byte_offset: 0, target_rva: 0x171390, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE40, slot: 1, byte_offset: 8, target_rva: 0x174E30, target_id: Some("?what@exception@stdext@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl stdext::exception::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE40, slot: 2, byte_offset: 16, target_rva: 0x1740F0, target_id: Some("?_Doraise@bad_alloc@stdext@@MEBAXXZ"), target_name: Some("protected: virtual void __cdecl stdext::bad_alloc::_Doraise(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE58, slot: 0, byte_offset: 0, target_rva: 0x1780B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE60, slot: 0, byte_offset: 0, target_rva: 0x178000, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE60, slot: 1, byte_offset: 8, target_rva: 0x130690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE60, slot: 2, byte_offset: 16, target_rva: 0x130690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE60, slot: 3, byte_offset: 24, target_rva: 0x130690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE60, slot: 4, byte_offset: 32, target_rva: 0x130690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 0, byte_offset: 0, target_rva: 0x11D610, target_id: Some("?start_parse@json_writer@details@fc_tson@@UEAAJW4output_flags@3@I@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::start_parse(enum fc_tson::output_flags, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 1, byte_offset: 8, target_rva: 0x17DDF0, target_id: Some("?start_object@json_writer@details@fc_tson@@UEAAJPEBDI@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::start_object(char const *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 2, byte_offset: 16, target_rva: 0x17AC60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 3, byte_offset: 24, target_rva: 0x17DD70, target_id: Some("?start_array@json_writer@details@fc_tson@@UEAAJPEBDI_K@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::start_array(char const *, unsigned int, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 4, byte_offset: 32, target_rva: 0x17AC60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 5, byte_offset: 40, target_rva: 0x17E810, target_id: Some("?write_next_info@json_writer@details@fc_tson@@UEAAJPEBD0W4nvpd_flags@3@0G0G@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::write_next_info(char const *, char const *, enum fc_tson::nvpd_flags, char const *, unsigned short, char const *, unsigned short)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 6, byte_offset: 48, target_rva: 0x17D750, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI0@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, char const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 7, byte_offset: 56, target_rva: 0x17D7B0, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI0_K@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, char const *, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 8, byte_offset: 64, target_rva: 0x17D9F0, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIM@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, float)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 9, byte_offset: 72, target_rva: 0x17DA50, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIN@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, double)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 10, byte_offset: 80, target_rva: 0x17DB00, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_K@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 11, byte_offset: 88, target_rva: 0x17DAA0, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_J@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, int64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 12, byte_offset: 96, target_rva: 0x17D9A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 13, byte_offset: 104, target_rva: 0x17D950, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 14, byte_offset: 112, target_rva: 0x17D9A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 15, byte_offset: 120, target_rva: 0x17D950, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 16, byte_offset: 128, target_rva: 0x17D900, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIG@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, unsigned short)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 17, byte_offset: 136, target_rva: 0x17D8B0, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIF@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, short)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 18, byte_offset: 144, target_rva: 0x17D860, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIE@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, unsigned char)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 19, byte_offset: 152, target_rva: 0x17D810, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDID@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, char)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 20, byte_offset: 160, target_rva: 0x17DB60, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_N@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, bool)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 21, byte_offset: 168, target_rva: 0x17E5C0, target_id: Some("?write_minmax@json_writer@details@fc_tson@@UEAAJPEBDNN@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::write_minmax(char const *, double, double)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 22, byte_offset: 176, target_rva: 0x17E690, target_id: Some("?write_minmax@json_writer@details@fc_tson@@UEAAJPEBD_J1@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::write_minmax(char const *, int64_t, int64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FE88, slot: 23, byte_offset: 184, target_rva: 0x17AB90, target_id: Some("?finish@json_writer@details@fc_tson@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::finish(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF48, slot: 0, byte_offset: 0, target_rva: 0x178000, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF48, slot: 1, byte_offset: 8, target_rva: 0x17A240, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF48, slot: 2, byte_offset: 16, target_rva: 0x17A240, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF48, slot: 3, byte_offset: 24, target_rva: 0x11CB60, target_id: Some("?destroy@?$__func@V<lambda_00863dc8cfaf620d27650c33f81bc808>@@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_00863dc8cfaf620d27650c33f81bc808>, void __cdecl (struct fc::on_last_process_promotion_payload const &)>::destroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF48, slot: 4, byte_offset: 32, target_rva: 0x177ED0, target_id: Some("??R?$__func@V<lambda_00863dc8cfaf620d27650c33f81bc808>@@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@__function@wistd@@UEAAXAEBUon_last_process_promotion_payload@fc@@@Z"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_00863dc8cfaf620d27650c33f81bc808>, void __cdecl (struct fc::on_last_process_promotion_payload const &)>::operator()(struct fc::on_last_process_promotion_payload const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF70, slot: 0, byte_offset: 0, target_rva: 0x178000, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF70, slot: 1, byte_offset: 8, target_rva: 0x17A220, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF70, slot: 2, byte_offset: 16, target_rva: 0x17A220, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF70, slot: 3, byte_offset: 24, target_rva: 0x11CB60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF70, slot: 4, byte_offset: 32, target_rva: 0x177E80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF98, slot: 0, byte_offset: 0, target_rva: 0x178000, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF98, slot: 1, byte_offset: 8, target_rva: 0x17A200, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF98, slot: 2, byte_offset: 16, target_rva: 0x17A200, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF98, slot: 3, byte_offset: 24, target_rva: 0x11CB60, target_id: Some("?destroy@?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<long (__cdecl *)(void), long __cdecl (void)>::destroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FF98, slot: 4, byte_offset: 32, target_rva: 0x177E70, target_id: Some("??R?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl wistd::__function::__func<long (__cdecl *)(void), long __cdecl (void)>::operator()(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FFC0, slot: 0, byte_offset: 0, target_rva: 0x178030, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FFC8, slot: 0, byte_offset: 0, target_rva: 0x178A00, target_id: Some("?NotifyFailure@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("public: virtual bool __cdecl wil::ActivityBase<class fc::details::FeatureTuningTelemetry, 1, 0, 5, 16777216, struct _TlgReflectorTag_Param0IsProviderType>::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FFC8, slot: 1, byte_offset: 8, target_rva: 0x130690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FFC8, slot: 2, byte_offset: 16, target_rva: 0x130690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FFE0, slot: 0, byte_offset: 0, target_rva: 0x178A00, target_id: Some("?NotifyFailure@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("public: virtual bool __cdecl wil::ActivityBase<class fc::details::FeatureTuningTelemetry, 1, 0, 5, 16777216, struct _TlgReflectorTag_Param0IsProviderType>::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FFE0, slot: 1, byte_offset: 8, target_rva: 0x179790, target_id: Some("?StopActivity@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@MEAAXXZ"), target_name: Some("protected: virtual void __cdecl fc::details::FeatureTuningDockedTelemetry::OnLastProcessPromotion::StopActivity(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FFE0, slot: 2, byte_offset: 16, target_rva: 0x15ABC0, target_id: Some("?WasAlreadyReportedToTelemetry@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@MEAA_NJ@Z"), target_name: Some("protected: virtual bool __cdecl fc::details::FeatureTuningDockedTelemetry::OnLastProcessPromotion::WasAlreadyReportedToTelemetry(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FFF8, slot: 0, byte_offset: 0, target_rva: 0x178000, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FFF8, slot: 1, byte_offset: 8, target_rva: 0x17A1E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FFF8, slot: 2, byte_offset: 16, target_rva: 0x17A1E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FFF8, slot: 3, byte_offset: 24, target_rva: 0x11CB60, target_id: Some("?destroy@?$__func@P6AJW4change_time@fc@@_KPEBX@Z$$A6AJ012@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<long (__cdecl *)(enum fc::change_time, uint64_t, void const *), long __cdecl (enum fc::change_time, uint64_t, void const *)>::destroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x21FFF8, slot: 4, byte_offset: 32, target_rva: 0x177E50, target_id: Some("??R?$__func@P6AJW4change_time@fc@@_KPEBX@Z$$A6AJ012@Z@__function@wistd@@UEAAJ$$QEAW4change_time@fc@@$$QEA_K$$QEAPEBX@Z"), target_name: Some("public: virtual long __cdecl wistd::__function::__func<long (__cdecl *)(enum fc::change_time, uint64_t, void const *), long __cdecl (enum fc::change_time, uint64_t, void const *)>::operator()(enum fc::change_time &&, uint64_t &&, void const * &&)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x220020, slot: 0, byte_offset: 0, target_rva: 0x178000, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x220020, slot: 1, byte_offset: 8, target_rva: 0x17A1C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x220020, slot: 2, byte_offset: 16, target_rva: 0x17A1C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x220020, slot: 3, byte_offset: 24, target_rva: 0x11CB60, target_id: Some("?destroy@?$__func@P6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z$$A6AJ0123@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<long (__cdecl *)(enum fc::change_time, bool *, uint64_t *, void * *), long __cdecl (enum fc::change_time, bool *, uint64_t *, void * *)>::destroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x220020, slot: 4, byte_offset: 32, target_rva: 0x177E10, target_id: Some("??R?$__func@P6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z$$A6AJ0123@Z@__function@wistd@@UEAAJ$$QEAW4change_time@fc@@$$QEAPEA_N$$QEAPEA_K$$QEAPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl wistd::__function::__func<long (__cdecl *)(enum fc::change_time, bool *, uint64_t *, void * *), long __cdecl (enum fc::change_time, bool *, uint64_t *, void * *)>::operator()(enum fc::change_time &&, bool * &&, uint64_t * &&, void * * &&)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22D9D0, slot: 0, byte_offset: 0, target_rva: 0x135C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x22D9D0, slot: 1, byte_offset: 8, target_rva: 0x135C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x22D9D0, slot: 2, byte_offset: 16, target_rva: 0x135C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x22D9D0, slot: 3, byte_offset: 24, target_rva: 0x135C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x22D9D0, slot: 4, byte_offset: 32, target_rva: 0x135C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x22D9D0, slot: 5, byte_offset: 40, target_rva: 0x135C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x22D9D0, slot: 6, byte_offset: 48, target_rva: 0x135C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x22D9D0, slot: 7, byte_offset: 56, target_rva: 0x135C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1E10, slot: 0, byte_offset: 0, target_rva: 0x159610, target_id: Some("?NotifyFailure@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("public: virtual bool __cdecl wil::ActivityBase<class ProcessCreationTraceProvider, 0, 0, 5, 50331648, struct _TlgReflectorTag_Param0IsProviderType>::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1E10, slot: 1, byte_offset: 8, target_rva: 0xE4A20, target_id: Some("?StopActivity@AppxIntegrityCheck@ProcessCreationTraceProvider@@MEAAXXZ"), target_name: Some("protected: virtual void __cdecl ProcessCreationTraceProvider::AppxIntegrityCheck::StopActivity(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1E10, slot: 2, byte_offset: 16, target_rva: 0x159EC0, target_id: Some("?WasAlreadyReportedToTelemetry@AppxIntegrityCheck@ProcessCreationTraceProvider@@MEAA_NJ@Z"), target_name: Some("protected: virtual bool __cdecl ProcessCreationTraceProvider::AppxIntegrityCheck::WasAlreadyReportedToTelemetry(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1E28, slot: 0, byte_offset: 0, target_rva: 0xE8DE0, target_id: Some("?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl Common::StringBufferBuilder::SetLength(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FA8, slot: 0, byte_offset: 0, target_rva: 0x137DE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FA8, slot: 1, byte_offset: 8, target_rva: 0x150710, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FA8, slot: 2, byte_offset: 16, target_rva: 0x150710, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FA8, slot: 3, byte_offset: 24, target_rva: 0x11BE30, target_id: Some("?destroy@?$__func@V<lambda_886b3c00af32abd9391db67bbe19760d>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_886b3c00af32abd9391db67bbe19760d>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::destroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FA8, slot: 4, byte_offset: 32, target_rva: 0x150690, target_id: Some("??R?$__func@V<lambda_886b3c00af32abd9391db67bbe19760d>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z"), target_name: Some("public: virtual long __cdecl wistd::__function::__func<class <lambda_886b3c00af32abd9391db67bbe19760d>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::operator()(unsigned short * &&, uint64_t &&, uint64_t * &&)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FD0, slot: 0, byte_offset: 0, target_rva: 0x137DE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FD0, slot: 1, byte_offset: 8, target_rva: 0x1594D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FD0, slot: 2, byte_offset: 16, target_rva: 0x1594D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FD0, slot: 3, byte_offset: 24, target_rva: 0x11BE30, target_id: Some("?destroy@?$__func@V<lambda_5f5f687fe09189baeef12f8a29d406bf>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_5f5f687fe09189baeef12f8a29d406bf>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::destroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FD0, slot: 4, byte_offset: 32, target_rva: 0xD13B0, target_id: Some("??R?$__func@V<lambda_5f5f687fe09189baeef12f8a29d406bf>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z"), target_name: Some("public: virtual long __cdecl wistd::__function::__func<class <lambda_5f5f687fe09189baeef12f8a29d406bf>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::operator()(unsigned short * &&, uint64_t &&, uint64_t * &&)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FF8, slot: 0, byte_offset: 0, target_rva: 0x137DE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FF8, slot: 1, byte_offset: 8, target_rva: 0x139310, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FF8, slot: 2, byte_offset: 16, target_rva: 0x139310, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FF8, slot: 3, byte_offset: 24, target_rva: 0x11BE30, target_id: Some("?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::destroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A1FF8, slot: 4, byte_offset: 32, target_rva: 0x10D260, target_id: Some("??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"), target_name: Some("public: virtual bool __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::operator()(void * &&, uint64_t &&, void * &&, uint64_t &&, unsigned int &&)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2030, slot: 0, byte_offset: 0, target_rva: 0x159610, target_id: Some("?NotifyFailure@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("public: virtual bool __cdecl wil::ActivityBase<class ProcessCreationTraceProvider, 0, 0, 5, 50331648, struct _TlgReflectorTag_Param0IsProviderType>::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2030, slot: 1, byte_offset: 8, target_rva: 0x12F320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2030, slot: 2, byte_offset: 16, target_rva: 0x12F320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2058, slot: 0, byte_offset: 0, target_rva: 0x137DE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2058, slot: 1, byte_offset: 8, target_rva: 0x1594F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2058, slot: 2, byte_offset: 16, target_rva: 0x1594F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2058, slot: 3, byte_offset: 24, target_rva: 0x11BE30, target_id: Some("?destroy@?$__func@V<lambda_e604a684ec9bf8443d27698fef7cb3d6>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_e604a684ec9bf8443d27698fef7cb3d6>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::destroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2058, slot: 4, byte_offset: 32, target_rva: 0x157300, target_id: Some("??R?$__func@V<lambda_e604a684ec9bf8443d27698fef7cb3d6>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z"), target_name: Some("public: virtual long __cdecl wistd::__function::__func<class <lambda_e604a684ec9bf8443d27698fef7cb3d6>, long __cdecl (unsigned short *, uint64_t, uint64_t *)>::operator()(unsigned short * &&, uint64_t &&, uint64_t * &&)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2100, slot: 0, byte_offset: 0, target_rva: 0x1380F0, target_id: Some("?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("private: virtual bool __cdecl wil::TraceLoggingProvider::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2100, slot: 1, byte_offset: 8, target_rva: 0x11BE30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2100, slot: 2, byte_offset: 16, target_rva: 0x138130, target_id: Some("?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::OnErrorReported(bool, struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2100, slot: 3, byte_offset: 24, target_rva: 0x171A00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2120, slot: 0, byte_offset: 0, target_rva: 0x1380F0, target_id: Some("?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("private: virtual bool __cdecl wil::TraceLoggingProvider::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2120, slot: 1, byte_offset: 8, target_rva: 0x11BE30, target_id: Some("?Initialize@TraceLoggingProvider@wil@@MEAAXXZ"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::Initialize(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2120, slot: 2, byte_offset: 16, target_rva: 0x138130, target_id: Some("?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::OnErrorReported(bool, struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2120, slot: 3, byte_offset: 24, target_rva: 0x137E10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A23C0, slot: 0, byte_offset: 0, target_rva: 0x113F10, target_id: Some("?_Destroy@?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip2@@U?$allocator@VStoredTipReportingInfo@details@tip2@@@details_abi@3@@std@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl std::_Ref_count_obj_alloc3<class tip2::details::StoredTipReportingInfo, struct tip2::details_abi::allocator<class tip2::details::StoredTipReportingInfo> >::_Destroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A23C0, slot: 1, byte_offset: 8, target_rva: 0x10AB00, target_id: Some("?_Delete_this@?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip2@@U?$allocator@VStoredTipReportingInfo@details@tip2@@@details_abi@3@@std@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl std::_Ref_count_obj_alloc3<class tip2::details::StoredTipReportingInfo, struct tip2::details_abi::allocator<class tip2::details::StoredTipReportingInfo> >::_Delete_this(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A23C0, slot: 2, byte_offset: 16, target_rva: 0x109770, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A23C0, slot: 3, byte_offset: 24, target_rva: 0x11C8E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2498, slot: 0, byte_offset: 0, target_rva: 0x137DE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2498, slot: 1, byte_offset: 8, target_rva: 0x12F320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2498, slot: 2, byte_offset: 16, target_rva: 0x12F320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2498, slot: 3, byte_offset: 24, target_rva: 0x12F320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A2498, slot: 4, byte_offset: 32, target_rva: 0x12F320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E58, slot: 0, byte_offset: 0, target_rva: 0x171A40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E58, slot: 1, byte_offset: 8, target_rva: 0x176230, target_id: Some("?what@exception@stdext@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl stdext::exception::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E58, slot: 2, byte_offset: 16, target_rva: 0x11BE30, target_id: Some("?_Doraise@exception@stdext@@MEBAXXZ"), target_name: Some("protected: virtual void __cdecl stdext::exception::_Doraise(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E70, slot: 0, byte_offset: 0, target_rva: 0x171A40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E70, slot: 1, byte_offset: 8, target_rva: 0x176230, target_id: Some("?what@exception@stdext@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl stdext::exception::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E70, slot: 2, byte_offset: 16, target_rva: 0x1751D0, target_id: Some("?_Doraise@bad_alloc@stdext@@MEBAXXZ"), target_name: Some("protected: virtual void __cdecl stdext::bad_alloc::_Doraise(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E88, slot: 0, byte_offset: 0, target_rva: 0x179CF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 0, byte_offset: 0, target_rva: 0x11C8E0, target_id: Some("?start_parse@json_writer@details@fc_tson@@UEAAJW4output_flags@3@I@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::start_parse(enum fc_tson::output_flags, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 1, byte_offset: 8, target_rva: 0x17F2C0, target_id: Some("?start_object@json_writer@details@fc_tson@@UEAAJPEBDI@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::start_object(char const *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 2, byte_offset: 16, target_rva: 0x17C6F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 3, byte_offset: 24, target_rva: 0x17F240, target_id: Some("?start_array@json_writer@details@fc_tson@@UEAAJPEBDI_K@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::start_array(char const *, unsigned int, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 4, byte_offset: 32, target_rva: 0x17C6F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 5, byte_offset: 40, target_rva: 0x17FEF0, target_id: Some("?write_next_info@json_writer@details@fc_tson@@UEAAJPEBD0W4nvpd_flags@3@0G0G@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::write_next_info(char const *, char const *, enum fc_tson::nvpd_flags, char const *, unsigned short, char const *, unsigned short)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 6, byte_offset: 48, target_rva: 0x17ED00, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI0@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, char const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 7, byte_offset: 56, target_rva: 0x17ED60, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI0_K@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, char const *, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 8, byte_offset: 64, target_rva: 0x17EFA0, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIM@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, float)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 9, byte_offset: 72, target_rva: 0x17F000, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIN@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, double)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 10, byte_offset: 80, target_rva: 0x17F0B0, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_K@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 11, byte_offset: 88, target_rva: 0x17F050, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_J@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, int64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 12, byte_offset: 96, target_rva: 0x17EF50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 13, byte_offset: 104, target_rva: 0x17EF00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 14, byte_offset: 112, target_rva: 0x17EF50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 15, byte_offset: 120, target_rva: 0x17EF00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 16, byte_offset: 128, target_rva: 0x17EEB0, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIG@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, unsigned short)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 17, byte_offset: 136, target_rva: 0x17EE60, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIF@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, short)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 18, byte_offset: 144, target_rva: 0x17EE10, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIE@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, unsigned char)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 19, byte_offset: 152, target_rva: 0x17EDC0, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDID@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, char)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 20, byte_offset: 160, target_rva: 0x17F110, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_N@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, bool)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 21, byte_offset: 168, target_rva: 0x17FCA0, target_id: Some("?write_minmax@json_writer@details@fc_tson@@UEAAJPEBDNN@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::write_minmax(char const *, double, double)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 22, byte_offset: 176, target_rva: 0x17FD70, target_id: Some("?write_minmax@json_writer@details@fc_tson@@UEAAJPEBD_J1@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::write_minmax(char const *, int64_t, int64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220E90, slot: 23, byte_offset: 184, target_rva: 0x17C620, target_id: Some("?finish@json_writer@details@fc_tson@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::finish(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220F50, slot: 0, byte_offset: 0, target_rva: 0x179C10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220F50, slot: 1, byte_offset: 8, target_rva: 0x12F320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220F50, slot: 2, byte_offset: 16, target_rva: 0x12F320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220F50, slot: 3, byte_offset: 24, target_rva: 0x12F320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220F50, slot: 4, byte_offset: 32, target_rva: 0x12F320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220F78, slot: 0, byte_offset: 0, target_rva: 0x179C10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220F78, slot: 1, byte_offset: 8, target_rva: 0x17BF10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220F78, slot: 2, byte_offset: 16, target_rva: 0x17BF10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220F78, slot: 3, byte_offset: 24, target_rva: 0x11BE30, target_id: Some("?destroy@?$__func@V<lambda_00863dc8cfaf620d27650c33f81bc808>@@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_00863dc8cfaf620d27650c33f81bc808>, void __cdecl (struct fc::on_last_process_promotion_payload const &)>::destroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220F78, slot: 4, byte_offset: 32, target_rva: 0x1799C0, target_id: Some("??R?$__func@V<lambda_00863dc8cfaf620d27650c33f81bc808>@@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@__function@wistd@@UEAAXAEBUon_last_process_promotion_payload@fc@@@Z"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_00863dc8cfaf620d27650c33f81bc808>, void __cdecl (struct fc::on_last_process_promotion_payload const &)>::operator()(struct fc::on_last_process_promotion_payload const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FA0, slot: 0, byte_offset: 0, target_rva: 0x179C10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FA0, slot: 1, byte_offset: 8, target_rva: 0x17BEF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FA0, slot: 2, byte_offset: 16, target_rva: 0x17BEF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FA0, slot: 3, byte_offset: 24, target_rva: 0x11BE30, target_id: Some("?destroy@?$__func@P6AX_K@Z$$A6AX0@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<void (__cdecl *)(uint64_t), void __cdecl (uint64_t)>::destroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FA0, slot: 4, byte_offset: 32, target_rva: 0x1799A0, target_id: Some("??R?$__func@P6AX_K@Z$$A6AX0@Z@__function@wistd@@UEAAX$$QEA_K@Z"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<void (__cdecl *)(uint64_t), void __cdecl (uint64_t)>::operator()(uint64_t &&)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FA0, slot: 5, byte_offset: 40, target_rva: 0x179C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FA0, slot: 6, byte_offset: 48, target_rva: 0x17BFB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FA0, slot: 7, byte_offset: 56, target_rva: 0x17BFB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FA0, slot: 8, byte_offset: 64, target_rva: 0x11BE30, target_id: Some("?destroy@?$__func@P6AX_K@Z$$A6AX0@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<void (__cdecl *)(uint64_t), void __cdecl (uint64_t)>::destroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FA0, slot: 9, byte_offset: 72, target_rva: 0x179AB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FF0, slot: 0, byte_offset: 0, target_rva: 0x179C10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FF0, slot: 1, byte_offset: 8, target_rva: 0x17BEB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FF0, slot: 2, byte_offset: 16, target_rva: 0x17BEB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FF0, slot: 3, byte_offset: 24, target_rva: 0x11BE30, target_id: Some("?destroy@?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<long (__cdecl *)(void), long __cdecl (void)>::destroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FF0, slot: 4, byte_offset: 32, target_rva: 0x179920, target_id: Some("??R?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl wistd::__function::__func<long (__cdecl *)(void), long __cdecl (void)>::operator()(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FF0, slot: 5, byte_offset: 40, target_rva: 0x179C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FF0, slot: 6, byte_offset: 48, target_rva: 0x17BF30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FF0, slot: 7, byte_offset: 56, target_rva: 0x17BF30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FF0, slot: 8, byte_offset: 64, target_rva: 0x11BE30, target_id: Some("?destroy@?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<long (__cdecl *)(void), long __cdecl (void)>::destroy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x220FF0, slot: 9, byte_offset: 72, target_rva: 0x1799F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221040, slot: 0, byte_offset: 0, target_rva: 0x179C70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 0, byte_offset: 0, target_rva: 0x17A6F0, target_id: Some("?NotifyFailure@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("public: virtual bool __cdecl wil::ActivityBase<class fc::details::FeatureTuningTelemetry, 1, 0, 5, 16777216, struct _TlgReflectorTag_Param0IsProviderType>::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 1, byte_offset: 8, target_rva: 0x12F320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 2, byte_offset: 16, target_rva: 0x12F320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 3, byte_offset: 24, target_rva: 0x179C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 4, byte_offset: 32, target_rva: 0x17BFD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 5, byte_offset: 40, target_rva: 0x17BFD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 6, byte_offset: 48, target_rva: 0x11BE30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 7, byte_offset: 56, target_rva: 0x179AD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 8, byte_offset: 64, target_rva: 0x179C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 9, byte_offset: 72, target_rva: 0x17BF50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 10, byte_offset: 80, target_rva: 0x17BF50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 11, byte_offset: 88, target_rva: 0x11BE30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 12, byte_offset: 96, target_rva: 0x179A50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 13, byte_offset: 104, target_rva: 0x179C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 14, byte_offset: 112, target_rva: 0x17BF70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 15, byte_offset: 120, target_rva: 0x17BF70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 16, byte_offset: 128, target_rva: 0x11BE30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 17, byte_offset: 136, target_rva: 0x179A70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 18, byte_offset: 144, target_rva: 0x179C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 19, byte_offset: 152, target_rva: 0x17BF90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 20, byte_offset: 160, target_rva: 0x17BF90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 21, byte_offset: 168, target_rva: 0x11BE30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221048, slot: 22, byte_offset: 176, target_rva: 0x179A90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221100, slot: 0, byte_offset: 0, target_rva: 0x17A6F0, target_id: Some("?NotifyFailure@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("public: virtual bool __cdecl wil::ActivityBase<class fc::details::FeatureTuningTelemetry, 1, 0, 5, 16777216, struct _TlgReflectorTag_Param0IsProviderType>::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x221100, slot: 1, byte_offset: 8, target_rva: 0x17B480, target_id: Some("?StopActivity@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@MEAAXXZ"), target_name: Some("protected: virtual void __cdecl fc::details::FeatureTuningDockedTelemetry::OnLastProcessPromotion::StopActivity(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x221100, slot: 2, byte_offset: 16, target_rva: 0x159EC0, target_id: Some("?WasAlreadyReportedToTelemetry@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@MEAA_NJ@Z"), target_name: Some("protected: virtual bool __cdecl fc::details::FeatureTuningDockedTelemetry::OnLastProcessPromotion::WasAlreadyReportedToTelemetry(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x221118, slot: 0, byte_offset: 0, target_rva: 0x179C10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221118, slot: 1, byte_offset: 8, target_rva: 0x17BED0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221118, slot: 2, byte_offset: 16, target_rva: 0x17BED0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221118, slot: 3, byte_offset: 24, target_rva: 0x11BE30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x221118, slot: 4, byte_offset: 32, target_rva: 0x179930, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22EA60, slot: 0, byte_offset: 0, target_rva: 0x1348D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22EA60, slot: 1, byte_offset: 8, target_rva: 0x1348D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22EA60, slot: 2, byte_offset: 16, target_rva: 0x1348D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22EA60, slot: 3, byte_offset: 24, target_rva: 0x1348D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22EA60, slot: 4, byte_offset: 32, target_rva: 0x1348D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22EA60, slot: 5, byte_offset: 40, target_rva: 0x1348D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22EA60, slot: 6, byte_offset: 48, target_rva: 0x1348D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22EA60, slot: 7, byte_offset: 56, target_rva: 0x1348D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
 ];
 
 /// Reads a raw function pointer from an object's primary vftable.
@@ -594,18 +618,6 @@ pub unsafe fn wil__details__wnf_subscription_state_base_vslot_0_abi_equivalent(t
     unsafe { function(this, p0) }
 }
 
-/// Slot 0: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wistd____function____base_long___cdecl__enum_fc__change_time__bool____uint64_t____void_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
 /// Slot 1: public: virtual long __cdecl fc_tson::details::json_writer::start_object(char const *, unsigned int)
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -768,6 +780,18 @@ pub unsafe fn fc_tson__details__json_writer_vslot_23_finish(this: *mut c_void) -
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
+pub unsafe fn wistd____function____base_long___cdecl__class_fc__vector_nothrow_unsigned_int_____uint64_t_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 0: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
 pub unsafe fn wistd____function____func_class__lambda_00863dc8cfaf620d27650c33f81bc808___void___cdecl__struct_fc__on_last_process_promotion_payload_const_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
     let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
@@ -804,6 +828,54 @@ pub unsafe fn wistd____function____func_class__lambda_00863dc8cfaf620d27650c33f8
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
+pub unsafe fn wistd____function____func_void____cdecl____uint64_t___void___cdecl__uint64_t_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 3: public: virtual void __cdecl wistd::__function::__func<void (__cdecl *)(uint64_t), void __cdecl (uint64_t)>::destroy(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn wistd____function____func_void____cdecl____uint64_t___void___cdecl__uint64_t_vslot_3_destroy(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 4: public: virtual void __cdecl wistd::__function::__func<void (__cdecl *)(uint64_t), void __cdecl (uint64_t)>::operator()(uint64_t &&)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn wistd____function____func_void____cdecl____uint64_t___void___cdecl__uint64_t_vslot_4_operator(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 8: public: virtual void __cdecl wistd::__function::__func<void (__cdecl *)(uint64_t), void __cdecl (uint64_t)>::destroy(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn wistd____function____func_void____cdecl____uint64_t___void___cdecl__uint64_t_vslot_8_destroy(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 0: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
 pub unsafe fn wistd____function____func_long____cdecl____void___long___cdecl__void_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
     let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
@@ -823,7 +895,7 @@ pub unsafe fn wistd____function____func_long____cdecl____void___long___cdecl__vo
 }
 
 /// Slot 4: public: virtual long __cdecl wistd::__function::__func<long (__cdecl *)(void), long __cdecl (void)>::operator()(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: false.
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
@@ -831,6 +903,18 @@ pub unsafe fn wistd____function____func_long____cdecl____void___long___cdecl__vo
 pub unsafe fn wistd____function____func_long____cdecl____void___long___cdecl__void_vslot_4_operator(this: *mut c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 8: public: virtual void __cdecl wistd::__function::__func<long (__cdecl *)(void), long __cdecl (void)>::destroy(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn wistd____function____func_long____cdecl____void___long___cdecl__void_vslot_8_destroy(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
 }
 
@@ -892,76 +976,4 @@ pub unsafe fn fc__details__FeatureTuningDockedTelemetry__OnLastProcessPromotion_
     let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, i32) -> bool = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }
-}
-
-/// Slot 0: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wistd____function____func_long____cdecl____enum_fc__change_time__uint64_t__void_const_____long___cdecl__enum_fc__change_time__uint64_t__void_const_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 3: public: virtual void __cdecl wistd::__function::__func<long (__cdecl *)(enum fc::change_time, uint64_t, void const *), long __cdecl (enum fc::change_time, uint64_t, void const *)>::destroy(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wistd____function____func_long____cdecl____enum_fc__change_time__uint64_t__void_const_____long___cdecl__enum_fc__change_time__uint64_t__void_const_vslot_3_destroy(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 4: public: virtual long __cdecl wistd::__function::__func<long (__cdecl *)(enum fc::change_time, uint64_t, void const *), long __cdecl (enum fc::change_time, uint64_t, void const *)>::operator()(enum fc::change_time &&, uint64_t &&, void const * &&)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wistd____function____func_long____cdecl____enum_fc__change_time__uint64_t__void_const_____long___cdecl__enum_fc__change_time__uint64_t__void_const_vslot_4_operator(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 0: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wistd____function____func_long____cdecl____enum_fc__change_time__bool____uint64_t____void_______long___cdecl__enum_fc__change_time__bool____uint64_t____void_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 3: public: virtual void __cdecl wistd::__function::__func<long (__cdecl *)(enum fc::change_time, bool *, uint64_t *, void * *), long __cdecl (enum fc::change_time, bool *, uint64_t *, void * *)>::destroy(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wistd____function____func_long____cdecl____enum_fc__change_time__bool____uint64_t____void_______long___cdecl__enum_fc__change_time__bool____uint64_t____void_vslot_3_destroy(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 4: public: virtual long __cdecl wistd::__function::__func<long (__cdecl *)(enum fc::change_time, bool *, uint64_t *, void * *), long __cdecl (enum fc::change_time, bool *, uint64_t *, void * *)>::operator()(enum fc::change_time &&, bool * &&, uint64_t * &&, void * * &&)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wistd____function____func_long____cdecl____enum_fc__change_time__bool____uint64_t____void_______long___cdecl__enum_fc__change_time__bool____uint64_t____void_vslot_4_operator(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3) }
 }

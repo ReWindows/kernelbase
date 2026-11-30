@@ -5,7 +5,6 @@
 {"@id":"?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z","symbol_ids":["?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z"]}
 {"@id":"?UpdateStatus@Internal@ARI@@YAJPEBGII@Z","symbol_ids":["?UpdateStatus@Internal@ARI@@YAJPEBGII@Z","ARI::Internal::UpdateStatus"]}
 {"@id":"?WriteUint64@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_K@Z","symbol_ids":["?WriteUint64@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_K@Z"]}
-{"@id":"?report@details@fc@@YAXIW4__FC_Report_Kind@@IPEBDJPEAXV?$function@$$A6AJI@Z@wistd@@@Z","symbol_ids":["?report@details@fc@@YAXIW4__FC_Report_Kind@@IPEBDJPEAXV?$function@$$A6AJI@Z@wistd@@@Z"]}
 {"@id":"CreatePipe","symbol_ids":["CreatePipe"]}
 {"@id":"FwStringBuild","symbol_ids":["FwStringBuild","SczAllocFormatted"]}
 {"@id":"GetComputerNameExA","symbol_ids":["GetComputerNameExA"]}

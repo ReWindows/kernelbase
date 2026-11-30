@@ -1,6 +1,8 @@
 {"@id":"?AppendString@StringBuilder@Common@@QEAAJPEBG@Z","symbol_ids":["?AppendString@StringBuilder@Common@@QEAAJPEBG@Z"]}
 {"@id":"?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"]}
 {"@id":"?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1W4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1W4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
+{"@id":"?erase@?$vector_nothrow@I@fc@@QEAAXPEAI@Z","symbol_ids":["?erase@?$vector_nothrow@I@fc@@QEAAXPEAI@Z"]}
+{"@id":"?size@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@QEBA_KXZ","symbol_ids":["?size@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@QEBA_KXZ"]}
 {"@id":"AddDllDirectory","symbol_ids":["AddDllDirectory"]}
 {"@id":"CharPrevA","symbol_ids":["CharPrevA"]}
 {"@id":"EnumResourceTypesInternal$filt$1","symbol_ids":["EnumResourceTypesInternal$filt$1"]}

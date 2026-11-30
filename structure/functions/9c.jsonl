@@ -2,11 +2,11 @@
 {"@id":"??1Container@WalkStructuredState@@QEAA@XZ","symbol_ids":["??1Container@WalkStructuredState@@QEAA@XZ"]}
 {"@id":"?DirectoryExists@Common@@YAJPEBGPEA_N@Z","symbol_ids":["?DirectoryExists@Common@@YAJPEBGPEA_N@Z","Common::DirectoryExists"]}
 {"@id":"?EnumerateData@Context_NoThrow@Cache@StateRepository@@QEAAJHAEA_J@Z","symbol_ids":["?EnumerateData@Context_NoThrow@Cache@StateRepository@@QEAAJHAEA_J@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_EnsureCorrectInboxAppVersionIsRegistered@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_EnsureCorrectInboxAppVersionIsRegistered@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?NotifyFailure@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z","symbol_ids":["?NotifyFailure@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z"]}
 {"@id":"?RemoveStateNameFromList@StateChangeNotification@@CAJPEAVStateSpace@@@Z","symbol_ids":["?RemoveStateNameFromList@StateChangeNotification@@CAJPEAVStateSpace@@@Z"]}
 {"@id":"?_FailFast_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_FailFast_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z","symbol_ids":["?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z"]}
-{"@id":"?publish_change_tracking_list_wnf@details@fc@@YAJW4change_time@2@_KPEBX@Z","symbol_ids":["?publish_change_tracking_list_wnf@details@fc@@YAJW4change_time@2@_KPEBX@Z"]}
 {"@id":"BaseRegRestoreKeyInternal","symbol_ids":["BaseRegRestoreKeyInternal"]}
 {"@id":"BasepIsCopyOverSMBCAWithLargeMTU","symbol_ids":["BasepIsCopyOverSMBCAWithLargeMTU"]}
 {"@id":"BasepMoveFileCopyProgress$fin$0","symbol_ids":["BasepMoveFileCopyProgress$fin$0"]}

@@ -10,6 +10,7 @@
 {"@id":"?TipHookProcessLifecycle@@YAXXZ","symbol_ids":["?TipHookProcessLifecycle@@YAXXZ"]}
 {"@id":"?Verify@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
 {"@id":"?finish@json_write_buffer@tson@@QEAAJXZ","symbol_ids":["?finish@json_write_buffer@tson@@QEAAJXZ"]}
+{"@id":"?resize@?$vector_nothrow@UAggregateReport@tip2@@@tip2@@QEAA_N_K@Z","symbol_ids":["?resize@?$vector_nothrow@UAggregateReport@tip2@@@tip2@@QEAA_N_K@Z"]}
 {"@id":"AppPolicyGetShowDeveloperDiagnostic","symbol_ids":["AppPolicyGetShowDeveloperDiagnostic"]}
 {"@id":"ApplicationUserModelIdFromProductId","symbol_ids":["ApplicationUserModelIdFromProductId","DabInitialize","DfsrAbortDemotionW","DfsrAbortPromotionW","DfsrCommitDemotionW","DfsrCommitPromotionW","DfsrDeleteSysvolMember","DfsrPrepareForDemotionUsingCredW","DfsrPrepareForDemotionW","DfsrPrepareForPromotionW","DfsrStartDemotionW","DfsrStartPromotionW","DfsrWaitForDemotionW","DfsrWaitForPromotionW","PackageFullNameFromProductId","PackageIdFromProductId","PackageRelativeApplicationIdFromProductId","ProductIdFromPackageFamilyName","SaferiRegisterExtensionDll"]}
 {"@id":"BasepGetSecurityToPrefetchSource","symbol_ids":["BasepGetSecurityToPrefetchSource"]}

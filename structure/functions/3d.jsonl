@@ -7,7 +7,6 @@
 {"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z","symbol_ids":["?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"]}
 {"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ","symbol_ids":["?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"]}
 {"@id":"?SetSize@ShStrA@@QEAAJK@Z","symbol_ids":["?SetSize@ShStrA@@QEAAJK@Z"]}
-{"@id":"?_Tidy@?$vector@UAggregateReport@details@tip2@@U?$allocator@UAggregateReport@details@tip2@@@details_abi@3@@std@@AEAAXXZ","symbol_ids":["?_Tidy@?$vector@UAggregateReport@details@tip2@@U?$allocator@UAggregateReport@details@tip2@@@details_abi@3@@std@@AEAAXXZ"]}
 {"@id":"?reset@?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@QEAAXPEAUSRCacheManager@@@Z","symbol_ids":["?reset@?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@QEAAXPEAUSRCacheManager@@@Z"]}
 {"@id":"BasepUpdateProcessParametersField","symbol_ids":["BasepUpdateProcessParametersField"]}
 {"@id":"CloseStateContainer","symbol_ids":["CloseStateContainer"]}
@@ -24,6 +23,5 @@
 {"@id":"PcwSendNotification","symbol_ids":["PcwSendNotification"]}
 {"@id":"PostQueuedCompletionStatus","symbol_ids":["PostQueuedCompletionStatus"]}
 {"@id":"QsortStringcompareFunc","symbol_ids":["QsortStringcompareFunc"]}
-{"@id":"SampDeriveMostBasicDsClass","symbol_ids":["SampDeriveMostBasicDsClass","SetHandleCount"]}
 {"@id":"SetUserInfo","symbol_ids":["SetUserInfo"]}
 {"@id":"__imp_load_BaseCheckAppcompatCacheWorker","symbol_ids":["__imp_load_BaseCheckAppcompatCacheWorker"]}

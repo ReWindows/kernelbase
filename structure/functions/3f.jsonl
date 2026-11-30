@@ -24,3 +24,4 @@
 {"@id":"__imp_load_TermsrvOpenRegEntry","symbol_ids":["__imp_load_TermsrvOpenRegEntry"]}
 {"@id":"_invalid_parameter","symbol_ids":["_invalid_parameter"]}
 {"@id":"doexit","symbol_ids":["doexit"]}
+{"@id":"ucal_getMillis","symbol_ids":["ucal_getMillis"]}

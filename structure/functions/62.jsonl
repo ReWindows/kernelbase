@@ -5,7 +5,6 @@
 {"@id":"?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"]}
 {"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z","symbol_ids":["?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z"]}
-{"@id":"?_Alloc_sentinel_and_proxy@?$_Tree@V?$_Tmap_traits@UAggregateReportId@details@tip2@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip2@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip2@@UAggregateReportData@23@@std@@@details_abi@3@$0A@@std@@@std@@IEAAXXZ","symbol_ids":["?_Alloc_sentinel_and_proxy@?$_Tree@V?$_Tmap_traits@UAggregateReportId@details@tip2@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip2@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip2@@UAggregateReportData@23@@std@@@details_abi@3@$0A@@std@@@std@@IEAAXXZ"]}
 {"@id":"BuildIoRingReadFileScatter","symbol_ids":["BuildIoRingReadFileScatter"]}
 {"@id":"Common::IsPathSeparator","symbol_ids":["Common::IsPathSeparator"]}
 {"@id":"ConvertThreadToFiber","symbol_ids":["ConvertThreadToFiber"]}

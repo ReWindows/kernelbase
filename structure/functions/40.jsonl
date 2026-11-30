@@ -21,3 +21,4 @@
 {"@id":"__imp_load_FreeDesktopAppXActivationInfo","symbol_ids":["__imp_load_FreeDesktopAppXActivationInfo"]}
 {"@id":"__imp_load_SRCacheContext_IsEmpty","symbol_ids":["__imp_load_SRCacheContext_IsEmpty"]}
 {"@id":"`anonymous namespace'::InitOnceCapabilities::Initializer","symbol_ids":["`anonymous namespace'::InitOnceCapabilities::Initializer"]}
+{"@id":"udat_parseCalendar","symbol_ids":["udat_parseCalendar"]}

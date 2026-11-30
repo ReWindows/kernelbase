@@ -10,7 +10,6 @@
 {"@id":"?ReadProps@TipRegistryStorage@details@tip2@@QEAA_NIU_GUID@@AEAUStoredProps@23@@Z","symbol_ids":["?ReadProps@TipRegistryStorage@details@tip2@@QEAA_NIU_GUID@@AEAUStoredProps@23@@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z"]}
-{"@id":"?reserve@?$vector_nothrow@UAggregateReport@details@tip2@@@tip2@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@UAggregateReport@details@tip2@@@tip2@@QEAA_N_K@Z","?reserve@?$vector_nothrow@Uchange_subscription@fc@@@fc@@QEAA_N_K@Z"]}
 {"@id":"?write_name@json_writer@details@tson@@QEAAXXZ","symbol_ids":["?write_name@json_writer@details@tson@@QEAAXXZ"]}
 {"@id":"EnumDateTime","symbol_ids":["EnumDateTime"]}
 {"@id":"EnumResourceTypesExW","symbol_ids":["EnumResourceTypesExW"]}

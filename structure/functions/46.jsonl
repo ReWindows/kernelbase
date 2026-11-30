@@ -1,4 +1,4 @@
-{"@id":"??$_Sort_unchecked@PEAUAggregateReport@details@tip2@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@details@tip2@@0_JU?$less@X@0@@Z","symbol_ids":["??$_Sort_unchecked@PEAUAggregateReport@details@tip2@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@details@tip2@@0_JU?$less@X@0@@Z"]}
+{"@id":"??$_Guess_median_unchecked@PEAUAggregateReport@tip2@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@tip2@@00U?$less@X@0@@Z","symbol_ids":["??$_Guess_median_unchecked@PEAUAggregateReport@tip2@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@tip2@@00U?$less@X@0@@Z"]}
 {"@id":"??_GStateSpace@@QEAAPEAXI@Z","symbol_ids":["??_GStateSpace@@QEAAPEAXI@Z"]}
 {"@id":"?CanonServer@@YAXPEBU_UrlParts@@@Z","symbol_ids":["?CanonServer@@YAXPEBU_UrlParts@@@Z","CanonServer"]}
 {"@id":"?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z","symbol_ids":["?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z"]}
@@ -6,6 +6,7 @@
 {"@id":"?EnumKey@RegistryKey@Common@@QEAAJKAEAVStringBuffer@2@PEAU_FILETIME@@@Z","symbol_ids":["?EnumKey@RegistryKey@Common@@QEAAJKAEAVStringBuffer@2@PEAU_FILETIME@@@Z"]}
 {"@id":"?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z"]}
 {"@id":"?GetResourceId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ","symbol_ids":["?GetResourceId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"]}
+{"@id":"?MergeCachedResults@details@tip2@@YAXAEAV?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEBV?$vector_nothrow@UAggregateReport@tip2@@@2@@Z","symbol_ids":["?MergeCachedResults@details@tip2@@YAXAEAV?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEBV?$vector_nothrow@UAggregateReport@tip2@@@2@@Z"]}
 {"@id":"?Open@ApplicationUser_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?Open@ApplicationUser_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"]}
 {"@id":"?RecordException@details@wil@@YAHJ@Z","symbol_ids":["?RecordException@details@wil@@YAHJ@Z"]}
 {"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z","symbol_ids":["?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"]}
