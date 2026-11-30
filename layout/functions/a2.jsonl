@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":76156,"/size":132,"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478488,"/size":172,"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714304,"/size":136,"@id":"AttachConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742864,"/size":160,"@id":"CommitStateAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479800,"/size":172,"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716656,"/size":136,"@id":"AttachConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745216,"/size":160,"@id":"CommitStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206560,"/size":96,"@id":"LoadResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92128,"/size":96,"@id":"PathFileExistsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222492,"/size":212,"@id":"VerpCheckBlock32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646748,"/size":56,"@id":"_TlgKeywordOn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504752,"/size":32,"@id":"__imp_load_WerUnregisterMemoryBlockWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510064,"/size":20,"@id":"__imp_load_WerpLaunchAeDebug"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648140,"/size":56,"@id":"_TlgKeywordOn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506064,"/size":32,"@id":"__imp_load_WerUnregisterMemoryBlockWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511376,"/size":20,"@id":"__imp_load_WerpLaunchAeDebug"}
