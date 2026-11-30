@@ -19,6 +19,7 @@
 {"@id":"CtfImeEscapeEx","symbol_ids":["CtfImeEscapeEx"]}
 {"@id":"DevGetObjectProperties","symbol_ids":["DevGetObjectProperties"]}
 {"@id":"DhcpRequestParams","symbol_ids":["DhcpRequestParams"]}
+{"@id":"DmDiagnoseEkAikMissing","symbol_ids":["DmDiagnoseEkAikMissing"]}
 {"@id":"DnsSetInterfaceSettings","symbol_ids":["DnsSetInterfaceSettings"]}
 {"@id":"DoFormatDuration","symbol_ids":["DoFormatDuration"]}
 {"@id":"DriverStoreEnumW","symbol_ids":["DriverStoreEnumW"]}

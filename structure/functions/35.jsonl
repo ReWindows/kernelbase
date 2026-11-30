@@ -14,7 +14,6 @@
 {"@id":"CASetCertTypeFlagsEx","symbol_ids":["CASetCertTypeFlagsEx"]}
 {"@id":"ClusterRegCloseBatch","symbol_ids":["ClusterRegCloseBatch"]}
 {"@id":"DiscoverManagementServiceEx","symbol_ids":["DiscoverManagementServiceEx"]}
-{"@id":"DmGenerateAttestationClaimsOld","symbol_ids":["DmGenerateAttestationClaimsOld"]}
 {"@id":"DnsHostnameToComputerNameExW","symbol_ids":["DnsHostnameToComputerNameExW"]}
 {"@id":"DnsValidateServerArray_A","symbol_ids":["DnsValidateServerArray_A"]}
 {"@id":"DriverPackageEnumServicesW","symbol_ids":["DriverPackageEnumServicesW"]}

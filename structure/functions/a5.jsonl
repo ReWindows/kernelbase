@@ -21,6 +21,7 @@
 {"@id":"Dot3QueryPlapCredentials","symbol_ids":["Dot3QueryPlapCredentials","WlanQueryPlapCredentials"]}
 {"@id":"DusmGetAttributedNetworkUsage","symbol_ids":["DusmGetAttributedNetworkUsage"]}
 {"@id":"DwmpOpenGraphicsStream","symbol_ids":["DwmpOpenGraphicsStream"]}
+{"@id":"EKCliTpmEndorsementKeyGetBestAvailable","symbol_ids":["EKCliTpmEndorsementKeyGetBestAvailable"]}
 {"@id":"EnrollCreateEphemeralSignerCert","symbol_ids":["EnrollCreateEphemeralSignerCert"]}
 {"@id":"EnterSynchronizationBarrier","symbol_ids":["EnterSynchronizationBarrier"]}
 {"@id":"FindStringOrdinal","symbol_ids":["FindStringOrdinal"]}

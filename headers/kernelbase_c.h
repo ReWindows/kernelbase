@@ -1110,7 +1110,6 @@ extern "C" {
 // Export: DisableInitCallstackTracking (ABI unverified)
 // Export: DisableLocalUnistore (ABI unverified)
 // Export: DisableTextScalingForCurrentProcess (ABI unverified)
-// Export: DmCheckAikOld (ABI unverified)
 // Export: DnsNotifyProxyConfigChangePrivate (ABI unverified)
 // Export: Dns_CacheServiceStopIssued (ABI unverified)
 // Export: Dns_CleanupWinsock (ABI unverified)

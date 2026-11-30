@@ -23,6 +23,7 @@
 {"@id":"DevObjOpenDeviceInfo","symbol_ids":["DevObjOpenDeviceInfo"]}
 {"@id":"DfsrStartPromotionW","symbol_ids":["DfsrStartPromotionW"]}
 {"@id":"DirModifyEntry","symbol_ids":["DirModifyEntry"]}
+{"@id":"DmGetTargetAikWithRetry","symbol_ids":["DmGetTargetAikWithRetry"]}
 {"@id":"DpElGetNextEvent","symbol_ids":["DpElGetNextEvent"]}
 {"@id":"DsRemoveDsServerA","symbol_ids":["DsRemoveDsServerA"]}
 {"@id":"EnumChildWindows","symbol_ids":["EnumChildWindows"]}

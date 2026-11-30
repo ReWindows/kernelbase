@@ -19,6 +19,7 @@
 {"@id":"CreateWriter","symbol_ids":["CreateWriter"]}
 {"@id":"DSA_GetItemPtr","symbol_ids":["DSA_GetItemPtr"]}
 {"@id":"DisconnectNamedPipe","symbol_ids":["DisconnectNamedPipe"]}
+{"@id":"DmGetAikKeyForAlgorithm","symbol_ids":["DmGetAikKeyForAlgorithm"]}
 {"@id":"DusmSetOperatorCost","symbol_ids":["DusmSetOperatorCost","DusmSetUserCost"]}
 {"@id":"FaxSendDocumentW","symbol_ids":["FaxSendDocumentW"]}
 {"@id":"FwFreeHyperVVMCreatorsBySchemaVersion","symbol_ids":["FwFreeHyperVVMCreatorsBySchemaVersion"]}

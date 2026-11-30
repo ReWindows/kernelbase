@@ -28,7 +28,7 @@
 {"@id":"DrtCreateDerivedKey","symbol_ids":["DrtCreateDerivedKey"]}
 {"@id":"DuplicateTokenEx#1","symbol_ids":["DuplicateTokenEx"]}
 {"@id":"DwmpQueryThumbnailType","symbol_ids":["DwmpQueryThumbnailType"]}
-{"@id":"EnrollForAIKCertificate","symbol_ids":["EnrollForAIKCertificate"]}
+{"@id":"EnrollForAIKCertificate","symbol_ids":["EnrollForAIKCertificate","EnrollForAIKCertificate2"]}
 {"@id":"EnumDeviceDrivers","symbol_ids":["EnumDeviceDrivers","K32EnumDeviceDrivers"]}
 {"@id":"ExpungeConsoleCommandHistoryInternal","symbol_ids":["ExpungeConsoleCommandHistoryInternal"]}
 {"@id":"FtpPutFileEx","symbol_ids":["FtpPutFileEx"]}

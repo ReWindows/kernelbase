@@ -29,6 +29,7 @@
 {"@id":"DnsGetAdaptersInfo","symbol_ids":["DnsGetAdaptersInfo"]}
 {"@id":"DownloadToVirtualStream","symbol_ids":["DownloadToVirtualStream"]}
 {"@id":"DsReplicaGetInfo2W","symbol_ids":["DsReplicaGetInfo2W"]}
+{"@id":"EKCliTpmGetManufacturerInfo2","symbol_ids":["EKCliTpmGetManufacturerInfo2"]}
 {"@id":"EnableTraceEx2","symbol_ids":["EnableTraceEx2"]}
 {"@id":"FaxGetMessageTiffA","symbol_ids":["FaxGetMessageTiffA"]}
 {"@id":"FaxSetGlobalRoutingInfoA","symbol_ids":["FaxSetGlobalRoutingInfoA"]}

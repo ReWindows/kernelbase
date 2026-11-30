@@ -20,6 +20,7 @@
 {"@id":"DirectSoundCaptureCreate","symbol_ids":["DirectSoundCaptureCreate"]}
 {"@id":"DnsAddrBuildFromDnsRecord","symbol_ids":["DnsAddrBuildFromDnsRecord"]}
 {"@id":"DusmEnumConnectionList","symbol_ids":["DusmEnumConnectionList"]}
+{"@id":"EKCliTpmEndorsementKeyCreateAikClaim","symbol_ids":["EKCliTpmEndorsementKeyCreateAikClaim"]}
 {"@id":"EdpGetEnterpriseIdForUIEnforcement","symbol_ids":["EdpGetEnterpriseIdForUIEnforcement"]}
 {"@id":"EfsClientFileEncryptionStatus","symbol_ids":["EfsClientFileEncryptionStatus"]}
 {"@id":"EraBubbleSort","symbol_ids":["EraBubbleSort"]}
