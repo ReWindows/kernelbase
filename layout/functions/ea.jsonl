@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":813664,"/size":576,"@id":"GetCommConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470192,"/size":304,"@id":"GetPackageApplicationProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522801,"/size":36,"@id":"GetQueuedCompletionStatusEx$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847264,"/size":33,"@id":"K32GetModuleBaseNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847376,"/size":33,"@id":"K32GetModuleBaseNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37832,"/size":256,"@id":"RtlStringCbPrintfExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396544,"/size":192,"@id":"SetProcessValidCallTargets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476780,"/size":92,"@id":"StringCopyWorkerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843552,"/size":48,"@id":"UiaOnGetObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843568,"/size":48,"@id":"UiaOnGetObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678832,"/size":176,"@id":"UrlGetLocationA"}

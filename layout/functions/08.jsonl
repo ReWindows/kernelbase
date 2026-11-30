@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":780352,"/size":520,"@id":"?Encode@Guid@Common@@SAJPEBU_GUID@@PEAEKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250236,"/size":161,"@id":"?RegQueryString@@YAJPEAUHKEY__@@PEBGPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80848,"/size":56,"@id":"?Setup@URL@@QEAAXPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843776,"/size":25,"@id":"CreateDXGIFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843744,"/size":25,"@id":"CreateDXGIFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422016,"/size":432,"@id":"CreateThreadpoolIo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13772,"/size":192,"@id":"FastWideCharStringToMultiByteString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681152,"/size":160,"@id":"GetLocaleInfoNativeDigits"}
@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":796400,"/size":80,"@id":"InstallELAMCertificateInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373456,"/size":64,"@id":"RevertToSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11572,"/size":60,"@id":"RtlpGetLastBias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848912,"/size":8,"@id":"SHDefWindowProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848768,"/size":8,"@id":"SHDefWindowProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808576,"/size":64,"@id":"SetFileApisToANSI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510032,"/size":32,"@id":"__imp_load_BaseDestroyVDMEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510352,"/size":128,"@id":"__tailMerge_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506768,"/size":32,"@id":"api_ms_win_core_psm_appnotify_l1_1_0_RegisterAppStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506752,"/size":32,"@id":"api_ms_win_core_psm_appnotify_l1_1_0_RegisterAppStateChangeNotification"}

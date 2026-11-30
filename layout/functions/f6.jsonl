@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":255132,"/size":320,"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":758592,"/size":76,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308496,"/size":192,"@id":"CreateMutexExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514448,"/size":10,"@id":"CreateStdAccessibleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514432,"/size":10,"@id":"CreateStdAccessibleObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335152,"/size":96,"@id":"GetModuleHandleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487988,"/size":124,"@id":"LocalBaseRegUnLoadKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846512,"/size":15,"@id":"PSCreateItemStoresFromDelegate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846576,"/size":15,"@id":"PSCreateItemStoresFromDelegate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471072,"/size":112,"@id":"PathFindNextComponentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491808,"/size":48,"@id":"RsopLoggingEnabledInternal"}

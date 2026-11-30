@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":781156,"/size":408,"@id":"?CreateRepositoryKey@AppXMiniRepository@@CAJPEAXPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76984,"/size":56,"@id":"?FirstLiveSegment@@YAPEAGPEAGPEAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":760544,"/size":208,"@id":"?FixRoamingTimestamps@RoamingTimestampFixer@@SAJPEAXAEBU_FILETIME@@11@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513344,"/size":6,"@id":"?LsaOfflineOpenPolicyExternal@@YAJPEAG000PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513360,"/size":6,"@id":"?LsaOfflineOpenPolicyExternal@@YAJPEAG000PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6904,"/size":56,"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBGAEBUCOMMON_STRING@2@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245168,"/size":80,"@id":"?Verify@_ALTERNATE_PATH@DependencyMiniRepository@ARI@@QEBAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212560,"/size":328,"@id":"CreateEventA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514800,"/size":6,"@id":"CurrentDateTimeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514784,"/size":6,"@id":"CurrentDateTimeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415344,"/size":100,"@id":"DelayLoadFailureHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":841568,"/size":15,"@id":"ElfRegisterEventSourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693072,"/size":96,"@id":"EnumDateFormatsExW"}
