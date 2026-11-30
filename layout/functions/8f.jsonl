@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":975984,"/size":32,"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":975968,"/size":32,"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291216,"/size":112,"@id":"?FindSchemeW@@YAPEBGPEBGPEAKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852580,"/size":400,"@id":"?FormatApplicationUserModelId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBD0PEAIPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":814004,"/size":688,"@id":"?GetPublisherRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":939376,"/size":240,"@id":"GetCommProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519416,"/size":82,"@id":"GetLongPathNameW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394304,"/size":1072,"@id":"Internal_EnumUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":975744,"/size":15,"@id":"LsaOpenPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":976000,"/size":15,"@id":"LsaOpenPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":977424,"/size":32,"@id":"MFCreateVideoMixerAndPresenter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717360,"/size":264,"@id":"NlsUpdateSystemLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772320,"/size":48,"@id":"PeekConsoleInputA"}
