@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":515344,"/size":16,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515216,"/size":16,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443120,"/size":36,"@id":"DeleteAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422012,"/size":164,"@id":"GetNLSVersionHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451616,"/size":160,"@id":"GetPackageFamilyNameFromToken"}

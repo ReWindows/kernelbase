@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":435708,"/size":36,"@id":"??$AutoPtrNtUmapViewOfSection@U_HEADER@DependencyMiniRepository@ARI@@@ARI@@YAXPEAU_HEADER@DependencyMiniRepository@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147112,"/size":136,"@id":"?DetectDots@URL@@QEAAKPEAPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514640,"/size":80,"@id":"?pcwum_StmCoalesceChunks@@YAJPEAPEAXPEAKPEAU_STM_STREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514608,"/size":80,"@id":"?pcwum_StmCoalesceChunks@@YAJPEAPEAXPEAKPEAU_STM_STREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218224,"/size":128,"@id":"AppContainerLookupMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640400,"/size":96,"@id":"BaseCheckAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336592,"/size":80,"@id":"BasepGetNameNonVolatile"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":273760,"/size":32,"@id":"PsmIsDynamicKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342416,"/size":224,"@id":"SetThreadLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503024,"/size":32,"@id":"__imp_load_QuirkIsEnabledForProcessWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509200,"/size":32,"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509216,"/size":32,"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW"}

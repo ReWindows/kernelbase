@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":755260,"/size":156,"@id":"?ApplicationUserModelIdFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":767604,"/size":304,"@id":"?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153408,"/size":416,"@id":"?_SetStr@ShStrW@@AEAAJPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515264,"/size":48,"@id":"AppCache_BrowserQuota_GetAppCacheUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515296,"/size":16,"@id":"AppCache_BrowserQuota_GetAppCacheUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785700,"/size":276,"@id":"BasepTrackDataFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408384,"/size":96,"@id":"ClassesEnumTableInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201328,"/size":112,"@id":"CompareStringOrdinal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824752,"/size":128,"@id":"CoreUICallCreateEndpointHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824832,"/size":32,"@id":"CoreUICallCreateEndpointHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441712,"/size":48,"@id":"GetEnabledXStateFeatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653168,"/size":176,"@id":"GetFullPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638320,"/size":80,"@id":"GetPreviousFgPolicyRefreshInfoInternal"}

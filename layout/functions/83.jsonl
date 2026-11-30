@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":436592,"/size":192,"@id":"BasepSetProcessPriorities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455936,"/size":32,"@id":"CalculateAspectRatio"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78688,"/size":100,"@id":"CharUpperBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825312,"/size":32,"@id":"CreateDUIWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825392,"/size":32,"@id":"CreateDUIWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438704,"/size":192,"@id":"GetApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703968,"/size":140,"@id":"GetCurrencyFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227808,"/size":40,"@id":"GetLengthSid"}

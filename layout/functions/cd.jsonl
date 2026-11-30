@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":824624,"/size":32,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824240,"/size":32,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152044,"/size":44,"@id":"?IsSafe@@YAHGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456960,"/size":296,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":813564,"/size":100,"@id":"BaseFindFirstDevice"}

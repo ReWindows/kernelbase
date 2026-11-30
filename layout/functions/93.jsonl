@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":808864,"/size":112,"@id":"CreateEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28080,"/size":80,"@id":"GetCurrentPackageContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229080,"/size":92,"@id":"GetSortHashValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515312,"/size":16,"@id":"IStream_ReadStrLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515312,"/size":32,"@id":"IStream_ReadStrLong"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705144,"/size":136,"@id":"IsValidCurrencyFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100864,"/size":656,"@id":"PathCchCombineEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805552,"/size":80,"@id":"QueryUnbiasedInterruptTimePrecise"}

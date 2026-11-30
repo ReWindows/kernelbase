@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":148188,"/size":84,"@id":"?DetectAbsolutePath@URL@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149224,"/size":92,"@id":"?DetectServer@URL@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226808,"/size":152,"@id":"?SetCapacity@StringBuffer@Common@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226892,"/size":152,"@id":"?SetCapacity@StringBuffer@Common@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":132,"@id":"BasepIsLogonSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488144,"/size":80,"@id":"DsFreeDomainControllerInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675236,"/size":188,"@id":"GetLanguageName"}
