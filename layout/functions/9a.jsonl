@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":350436,"/size":346,"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K1K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":812056,"/size":164,"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":913072,"/size":304,"@id":"AccessCheckByTypeAndAuditAlarmW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517232,"/size":10,"@id":"AssocCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517248,"/size":10,"@id":"AssocCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":968560,"/size":13,"@id":"CoreEnumWindowServices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304512,"/size":352,"@id":"CreateDirectoryInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217812,"/size":241,"@id":"GetNlsTebCache"}
