@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":939076,"/size":193,"@id":"<lambda_a6de0827107e9706a45e5301b0d70901>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":939108,"/size":193,"@id":"<lambda_a6de0827107e9706a45e5301b0d70901>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506684,"/size":13,"@id":"??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":921172,"/size":52,"@id":"??$IsPublisherValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":921204,"/size":52,"@id":"??$IsPublisherValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112968,"/size":60,"@id":"?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25588,"/size":184,"@id":"?UpdateStatus@Internal@ARI@@YAJPEBGII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474256,"/size":544,"@id":"CreatePipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061184,"/size":16,"@id":"FwStringBuild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061216,"/size":16,"@id":"FwStringBuild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555136,"/size":168,"@id":"GetComputerNameExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407680,"/size":48,"@id":"GetSystemTimePreciseAsFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574600,"/size":84,"@id":"IsAppxValidatePackagesPresent"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":490496,"/size":172,"@id":"SHRegCreateUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26528,"/size":208,"@id":"UnregisterStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568097,"/size":18,"@id":"__imp_load_QueryActCtxSettingsWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066288,"/size":36,"@id":"wnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066320,"/size":36,"@id":"wnsprintfW"}

@@ -5,6 +5,7 @@
 {"@id":"DeleteVolumeNameForRoot","symbol_ids":["DeleteVolumeNameForRoot"]}
 {"@id":"EnumResourceTypesInternal","symbol_ids":["EnumResourceTypesInternal"]}
 {"@id":"GetFileVersionInfoExA","symbol_ids":["GetFileVersionInfoExA"]}
+{"@id":"Icmp6ParseReplies","symbol_ids":["Icmp6ParseReplies","IcmpParseReplies","IcmpSendEcho2","InternalGetAppliedGDIGammaRamp","InternalSetDeviceGDIGammaRamp"]}
 {"@id":"MoveFileWithProgressW","symbol_ids":["MoveFileWithProgressW"]}
 {"@id":"PathUnExpandEnvStringsA","symbol_ids":["PathUnExpandEnvStringsA"]}
 {"@id":"StateObjectListClear","symbol_ids":["StateObjectListClear"]}

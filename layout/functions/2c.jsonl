@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":894280,"/size":92,"@id":"?FixUnstructuredRoamingTimestamps@RoamingTimestampFixer@@CAJPEAXAEAUWalkFileSystemVisitorContext@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":894312,"/size":92,"@id":"?FixUnstructuredRoamingTimestamps@RoamingTimestampFixer@@CAJPEAXAEAUWalkFileSystemVisitorContext@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441860,"/size":84,"@id":"?GetPackageRelativeApplicationId@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337328,"/size":102,"@id":"?Initialize@Logging@@CAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307132,"/size":88,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DeployCentennialAppsOnWCOSWithVAILProxy@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":476480,"/size":124,"@id":"CreateFile2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502368,"/size":40,"@id":"FlsFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531424,"/size":96,"@id":"GetUILanguageInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":955792,"/size":64,"@id":"IsDeveloperModePolicyApplied"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848784,"/size":116,"@id":"IsValidNLSVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1031088,"/size":64,"@id":"IsWow64GuestMachineSupported"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595880,"/size":32,"@id":"LocalReAlloc$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":877584,"/size":112,"@id":"PssWalkMarkerCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1027600,"/size":80,"@id":"RemoveDirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778144,"/size":16,"@id":"SHRegDeleteUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":955824,"/size":64,"@id":"IsDeveloperModePolicyApplied"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848816,"/size":116,"@id":"IsValidNLSVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1031120,"/size":64,"@id":"IsWow64GuestMachineSupported"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595912,"/size":32,"@id":"LocalReAlloc$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":877616,"/size":112,"@id":"PssWalkMarkerCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1027632,"/size":80,"@id":"RemoveDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778176,"/size":16,"@id":"SHRegDeleteUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345316,"/size":220,"@id":"ValStateInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461968,"/size":292,"@id":"WriteProcessMemory"}
