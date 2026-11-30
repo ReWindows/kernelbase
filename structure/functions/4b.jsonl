@@ -85,3 +85,4 @@
 {"@id":"__imp_load_TermsrvCreateRegEntry","symbol_ids":["__imp_load_TermsrvCreateRegEntry"]}
 {"@id":"lineGetIDA","symbol_ids":["lineGetIDA"]}
 {"@id":"lineInitializeExA","symbol_ids":["lineInitializeExA"]}
+{"@id":"wistd::__function::__func<<lambda_9cf736a19c62dd9cf4a534e9c43651c4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__move","symbol_ids":["wistd::__function::__func<<lambda_9cf736a19c62dd9cf4a534e9c43651c4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__move"]}

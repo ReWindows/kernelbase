@@ -6,6 +6,7 @@
 {"@id":"?RunResetApp@@YAKW4RunResetAppFlags@@PEAW4RunResetAppDisposition@@@Z","symbol_ids":["?RunResetApp@@YAKW4RunResetAppFlags@@PEAW4RunResetAppDisposition@@@Z"]}
 {"@id":"?SetCurrentDirectoryW@ExtendedPackagedAppContext@@QEAAJPEAG@Z","symbol_ids":["?SetCurrentDirectoryW@ExtendedPackagedAppContext@@QEAAJPEAG@Z"]}
 {"@id":"?ShouldAllowFlashForImmersiveBrowser@@YAJPEAUIUri@@HPEAH@Z","symbol_ids":["?ShouldAllowFlashForImmersiveBrowser@@YAJPEAUIUri@@HPEAH@Z"]}
+{"@id":"?__clone@?$__func@P6AX_K@Z$$A6AX0@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AX_K@Z@23@@Z","symbol_ids":["?__clone@?$__func@P6AX_K@Z$$A6AX0@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AX_K@Z@23@@Z"]}
 {"@id":"?should_report_hash@feature_reporting_tracker@details@wil@@AEAA_NI@Z","symbol_ids":["?should_report_hash@feature_reporting_tracker@details@wil@@AEAA_NI@Z"]}
 {"@id":"AllocateUserPhysicalPagesNuma","symbol_ids":["AllocateUserPhysicalPagesNuma"]}
 {"@id":"BasePrepareReasonContext","symbol_ids":["BasePrepareReasonContext"]}

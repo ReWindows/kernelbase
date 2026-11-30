@@ -9,7 +9,6 @@
 {"@id":"Bcp47FromCompactTagInternal","symbol_ids":["Bcp47FromCompactTagInternal"]}
 {"@id":"CM_Delete_Device_Interface_Key_ExW","symbol_ids":["CM_Delete_Device_Interface_Key_ExW","CM_Unregister_Device_Interface_ExW"]}
 {"@id":"CM_Request_Device_EjectW","symbol_ids":["CM_Request_Device_EjectW"]}
-{"@id":"CanBrokerForceForeground","symbol_ids":["CanBrokerForceForeground"]}
 {"@id":"CertFindExtension","symbol_ids":["CertFindExtension"]}
 {"@id":"CheckTokenMembershipEx","symbol_ids":["CheckTokenMembershipEx"]}
 {"@id":"ConvertPerformanceCounterToAuxiliaryCounter","symbol_ids":["ConvertPerformanceCounterToAuxiliaryCounter"]}

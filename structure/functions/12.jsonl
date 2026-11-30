@@ -8,7 +8,7 @@
 {"@id":"?_SetStr@ShStrA@@AEAAJPEBGK@Z","symbol_ids":["?_SetStr@ShStrA@@AEAAJPEBGK@Z","ShStrA::_SetStr"]}
 {"@id":"AddRefActCtx","symbol_ids":["AddRefActCtx"]}
 {"@id":"AppModelPolicy_GetPolicy","symbol_ids":["AppModelPolicy_GetPolicy"]}
-{"@id":"AttemptToUpdateTimeZone","symbol_ids":["AttemptToUpdateTimeZone","AttemptToUpdateTimeZoneAndEnableChangeDetection","CoDisconnectContext","CoRevokeClassObject","CommitUpdate","DwmpActivateHardwareExpression","HNetCfgSetDhcpScopeAddress","PeerCollabSignout","PhoneWaitForAPIReady","RemovePsaSession","SLConsumeWindowsRight","TelIsTelemetryTypeAllowed","WaitForSamService","WcWaitForPendingFileCompressionOperations","WinBioCancel","WinBioCloseFramework","WinBioCloseSession","WinBioEnrollDiscard","WinBioImproveEnd"]}
+{"@id":"AttemptToUpdateTimeZone","symbol_ids":["AttemptToUpdateTimeZone","AttemptToUpdateTimeZoneAndEnableChangeDetection","CoDisconnectContext","CoRevokeClassObject","CommitUpdate","DwmpActivateHardwareExpression","HNetCfgSetDhcpScopeAddress","PeerCollabSignout","PhoneWaitForAPIReady","RemovePsaSession","SLConsumeWindowsRight","TelIsTelemetryTypeAllowed","TelIsTelemetryTypeAllowedWinRE","WaitForSamService","WcWaitForPendingFileCompressionOperations","WinBioCancel","WinBioCloseFramework","WinBioCloseSession","WinBioEnrollDiscard","WinBioImproveEnd"]}
 {"@id":"BCryptGetProperty","symbol_ids":["BCryptGetProperty"]}
 {"@id":"CleanLocaleName","symbol_ids":["CleanLocaleName"]}
 {"@id":"ClearCommError","symbol_ids":["ClearCommError"]}

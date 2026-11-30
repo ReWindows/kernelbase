@@ -7,7 +7,6 @@
 {"@id":"?OpenIndex@PackageUser_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@PEBGAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?OpenIndex@PackageUser_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@PEBGAEAVContext_NoThrow@34@AEA_N@Z","StateRepository::Cache::Entity::PackageUser_NoThrow::OpenIndex"]}
 {"@id":"?TpmCertSetHealthStatusCode@@YAJIPEAG@Z","symbol_ids":["?TpmCertSetHealthStatusCode@@YAJIPEAG@Z","?TpmCertSetPreferredMaximumProtocolVersion@@YAJIPEAG@Z"]}
 {"@id":"?__move@?$__func@V<lambda_a5de0fe5c96d6e22001df80c413b53c3>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z","symbol_ids":["?__move@?$__func@V<lambda_a5de0fe5c96d6e22001df80c413b53c3>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z"]}
-{"@id":"?deserialize@fc@@YAJ_KPEBEAEAV?$vector_nothrow@I@1@@Z","symbol_ids":["?deserialize@fc@@YAJ_KPEBEAEAV?$vector_nothrow@I@1@@Z"]}
 {"@id":"ASN1BERDotVal2Eoid","symbol_ids":["ASN1BERDotVal2Eoid"]}
 {"@id":"ASN1_FindOidInfoByEoid","symbol_ids":["ASN1_FindOidInfoByEoid"]}
 {"@id":"ASN1intx_setuint32","symbol_ids":["ASN1intx_setuint32"]}

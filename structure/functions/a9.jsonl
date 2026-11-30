@@ -1,7 +1,6 @@
 {"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAD@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAD@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z","symbol_ids":["??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z"]}
 {"@id":"??$parse_type@D@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@D@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
-{"@id":"??0?$function@$$A6AJI@Z@wistd@@QEAA@AEBV01@@Z","symbol_ids":["??0?$function@$$A6AJI@Z@wistd@@QEAA@AEBV01@@Z","??0?$function@$$A6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z@wistd@@QEAA@AEBV01@@Z","??0?$function@$$A6AJW4change_time@fc@@_KPEBX@Z@wistd@@QEAA@AEBV01@@Z","??0?$function@$$A6AJXZ@wistd@@QEAA@AEBV01@@Z","??0?$function@$$A6AXIW4__FC_Report_Kind@@IPEBDJPEAXV?$function@$$A6AJI@Z@wistd@@@Z@wistd@@QEAA@AEBV01@@Z","??0?$function@$$A6AXXZ@wistd@@QEAA@AEBV01@@Z"]}
 {"@id":"??0TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ","symbol_ids":["??0TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ"]}
 {"@id":"?Append@ShStrW@@QEAAJPEBGK@Z","symbol_ids":["?Append@ShStrW@@QEAAJPEBGK@Z"]}
 {"@id":"?BthProcessEventOccurrence@@YAXPEBD@Z","symbol_ids":["?BthProcessEventOccurrence@@YAXPEBD@Z","ConfigureDownlevelInput","SampSetCheckpointInfo","sqlite3_free_filename"]}

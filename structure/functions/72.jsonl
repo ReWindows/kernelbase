@@ -81,3 +81,4 @@
 {"@id":"sqlite3_filename_database","symbol_ids":["sqlite3_filename_database","sqlite3_filename_journal","sqlite3_filename_wal"]}
 {"@id":"ucal_getKeywordValuesForLocale","symbol_ids":["ucal_getKeywordValuesForLocale"]}
 {"@id":"unum_getAttribute","symbol_ids":["unum_getAttribute"]}
+{"@id":"wistd::__function::__func<<lambda_089dd9d50de037527adcc6a22fc5549e>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::__clone","symbol_ids":["wistd::__function::__func<<lambda_089dd9d50de037527adcc6a22fc5549e>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::__clone"]}

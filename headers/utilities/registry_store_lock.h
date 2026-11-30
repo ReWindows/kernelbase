@@ -2,11 +2,11 @@
 #include "../windissect_forwards.h"
 
 // Reconstructed from kernelbase.dll by Windissect. 1 member(s).
-namespace fc {
-class experiment_report {
+namespace fc::details {
+class registry_store_lock {
 public:
     // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1experiment_report@fc@@QEAA@XZ
-    ~experiment_report();
+    // Symbol: ??1registry_store_lock@details@fc@@QEAA@XZ
+    ~registry_store_lock();
 };
-} // namespace fc
+} // namespace fc::details

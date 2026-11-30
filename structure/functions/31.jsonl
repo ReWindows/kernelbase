@@ -1,4 +1,5 @@
 {"@id":"??0last_error_context@wil@@QEAA@XZ","symbol_ids":["??0last_error_context@wil@@QEAA@XZ"]}
+{"@id":"??1registry_store_lock@details@fc@@QEAA@XZ","symbol_ids":["??1registry_store_lock@details@fc@@QEAA@XZ"]}
 {"@id":"?CountEntries@_TOC@DependencyMiniRepository@ARI@@QEBAII@Z","symbol_ids":["?CountEntries@_TOC@DependencyMiniRepository@ARI@@QEBAII@Z"]}
 {"@id":"?consume_version@tson@@YAJAEAVread_buffer@1@W4archive_marker@details@1@@Z","symbol_ids":["?consume_version@tson@@YAJAEAVread_buffer@1@W4archive_marker@details@1@@Z"]}
 {"@id":"?reset@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z","wil::details::unique_storage<wil::details::resource_policy<unsigned short *,void (__cdecl*)(void *),&wil::details::RtlFreeProcessHeap,wistd::integral_constant<unsigned __int64,0>,unsigned short *,unsigned short *,0,std::nullptr_t> >::reset"]}

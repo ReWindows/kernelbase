@@ -61,7 +61,7 @@
 {"@id":"StartDeploymentImplementation","symbol_ids":["StartDeploymentImplementation"]}
 {"@id":"TF_CreateLangBarItemMgr","symbol_ids":["TF_CreateLangBarItemMgr"]}
 {"@id":"TLSGetActivexDeserialization","symbol_ids":["TLSGetActivexDeserialization"]}
-{"@id":"TelGetWerTelemetryMode","symbol_ids":["TelGetWerTelemetryMode"]}
+{"@id":"TelGetWerTelemetryMode","symbol_ids":["TelGetWerTelemetryMode","TelGetWerTelemetryModeWinRE"]}
 {"@id":"UnmapViewOfFile","symbol_ids":["UnmapViewOfFile"]}
 {"@id":"VarCyFromR4","symbol_ids":["VarCyFromR4"]}
 {"@id":"WICConvertBitmapSource","symbol_ids":["WICConvertBitmapSource"]}

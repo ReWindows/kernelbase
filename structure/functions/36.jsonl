@@ -61,3 +61,4 @@
 {"@id":"glBufferData","symbol_ids":["glBufferData"]}
 {"@id":"ldap_unbind","symbol_ids":["ldap_unbind","ldap_unbind_s"]}
 {"@id":"wil_details_EnsureSubscribedToFeatureConfigurationChanges","symbol_ids":["wil_details_EnsureSubscribedToFeatureConfigurationChanges"]}
+{"@id":"wistd::__function::__func<<lambda_5d316730fe5e9f83277248936db55d6e>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::__clone","symbol_ids":["wistd::__function::__func<<lambda_5d316730fe5e9f83277248936db55d6e>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::__clone"]}

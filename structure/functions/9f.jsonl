@@ -65,3 +65,4 @@
 {"@id":"`anonymous namespace'::IsoGetComponentData#1","symbol_ids":["`anonymous namespace'::IsoGetComponentData"]}
 {"@id":"midiInMessage","symbol_ids":["midiInMessage"]}
 {"@id":"sqlite3_wal_hook","symbol_ids":["sqlite3_wal_hook"]}
+{"@id":"wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__clone","symbol_ids":["wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__clone"]}
