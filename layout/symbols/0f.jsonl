@@ -128,7 +128,7 @@
 {"/procedure_size":7,"/rva":1441536,"/size":7,"/vaddr":6443892480,"@id":"GetStorageDeviceInfo"}
 {"/procedure_size":4,"/rva":665648,"/size":4,"/vaddr":6443116592,"@id":"HICON_UserMarshal64"}
 {"/procedure_size":29,"/rva":1468512,"/size":29,"/vaddr":6443919456,"@id":"ImmGetConversionListW"}
-{"/rva":3323752,"/size":0,"/vaddr":6445774696,"@id":"InterlockedPopEntrySList"}
+{"/rva":3323784,"/size":0,"/vaddr":6445774728,"@id":"InterlockedPopEntrySList"}
 {"/rva":755248,"/size":0,"/vaddr":6443206192,"@id":"IsGetAppliedGPOListInternalWWorkerPresent"}
 {"/procedure_size":4,"/rva":628096,"/size":4,"/vaddr":6443079040,"@id":"IsUserEligibleForSNL"}
 {"/rva":606480,"/size":0,"/vaddr":6443057424,"@id":"IsWinPE"}
@@ -155,7 +155,7 @@
 {"/rva":62340,"/size":100,"/vaddr":6442513284,"@id":"RtlStringCchCopyW"}
 {"/rva":1517392,"/size":0,"/vaddr":6443968336,"@id":"SebSignalDeviceEvent"}
 {"/procedure_size":29,"/rva":1560112,"/size":29,"/vaddr":6444011056,"@id":"SetJobW"}
-{"/rva":3339866,"/size":0,"/vaddr":6445790810,"@id":"SetThreadpoolThreadMaximum"}
+{"/rva":3339898,"/size":0,"/vaddr":6445790842,"@id":"SetThreadpoolThreadMaximum"}
 {"/procedure_size":32,"/rva":1498496,"/size":32,"/vaddr":6443949440,"@id":"SetupDecompressOrCopyFileA"}
 {"/rva":618768,"/size":0,"/vaddr":6443069712,"@id":"ShaderCache_Clear"}
 {"/procedure_size":7,"/rva":694896,"/size":7,"/vaddr":6443145840,"@id":"ShouldBlockRevertInternal"}
@@ -304,7 +304,7 @@
 {"/rva":759504,"/size":0,"/vaddr":6443210448,"@id":"ext_ms_win_wer_reporting_l1_1_3_WerStoreGetReportCount"}
 {"/rva":759600,"/size":0,"/vaddr":6443210544,"@id":"ext_ms_win_wwaext_module_l1_1_0_GetExtensionHostModuleCount"}
 {"/rva":760016,"/size":0,"/vaddr":6443210960,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanRegister"}
-{"/rva":3374880,"/size":0,"/vaddr":6445825824,"@id":"lookasideKey"}
+{"/rva":3374848,"/size":0,"/vaddr":6445825792,"@id":"lookasideKey"}
 {"/procedure_size":7,"/rva":703072,"/size":7,"/vaddr":6443154016,"@id":"mixerOpen"}
 {"/procedure_size":17,"/rva":1400672,"/size":17,"/vaddr":6443851616,"@id":"myRegisterObjectDtor"}
 {"/procedure_size":30,"/rva":1568768,"/size":30,"/vaddr":6444019712,"@id":"recvfrom"}

@@ -10,7 +10,7 @@
 {"/rva":2787416,"/size":0,"/vaddr":6445238360,"@id":"??_C@_0BB@HGGFKFAM@CAFindByIssuerDN@"}
 {"/rva":3045352,"/size":0,"/vaddr":6445496296,"@id":"??_C@_0BB@IBKCOMFO@TpmGetPPIVersion@"}
 {"/rva":2601176,"/size":0,"/vaddr":6445052120,"@id":"??_C@_0BB@KIEGLHGA@NtGdiSetPUMPDOBJ@"}
-{"/rva":3181200,"/size":0,"/vaddr":6445632144,"@id":"??_C@_0BC@FJCKBOPK@RegDeleteTreeW?5?$CFu@"}
+{"/rva":3181168,"/size":0,"/vaddr":6445632112,"@id":"??_C@_0BC@FJCKBOPK@RegDeleteTreeW?5?$CFu@"}
 {"/rva":2896184,"/size":0,"/vaddr":6445347128,"@id":"??_C@_0BC@HFPDIDIP@NotifyRouteChange@"}
 {"/rva":2547216,"/size":0,"/vaddr":6444998160,"@id":"??_C@_0BC@LINLLFOO@SetAclInformation@"}
 {"/rva":2808984,"/size":0,"/vaddr":6445259928,"@id":"??_C@_0BC@OJHDCJOC@SystemFunction033@"}
@@ -150,7 +150,7 @@
 {"/procedure_size":17,"/rva":640768,"/size":17,"/vaddr":6443091712,"@id":"IEGlobalCounterDecrement"}
 {"/procedure_size":7,"/rva":1426416,"/size":7,"/vaddr":6443877360,"@id":"IEInstallScope"}
 {"/procedure_size":17,"/rva":1469760,"/size":17,"/vaddr":6443920704,"@id":"InitializeCompartmentEntry"}
-{"/rva":3323497,"/size":0,"/vaddr":6445774441,"@id":"InitializeSListHead"}
+{"/rva":3323529,"/size":0,"/vaddr":6445774473,"@id":"InitializeSListHead"}
 {"/procedure_size":7,"/rva":633136,"/size":7,"/vaddr":6443084080,"@id":"Int_FwValidateAndMigrateSecurityDescriptor"}
 {"/rva":339552,"/size":1180,"/vaddr":6442790496,"@id":"Internal_EnumSystemLocales"}
 {"/rva":1393504,"/size":16,"/vaddr":6443844448,"@id":"InvCacheOpenItem"}
@@ -333,4 +333,4 @@
 {"/rva":706224,"/size":16,"/vaddr":6443157168,"@id":"sqlite3_str_new"}
 {"/procedure_size":7,"/rva":703264,"/size":7,"/vaddr":6443154208,"@id":"timeGetSystemTime"}
 {"/rva":1013744,"/size":232,"/vaddr":6443464688,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}
-{"/rva":3282648,"/size":0,"/vaddr":6445733592,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-2_NULL_THUNK_DATA_DLB"}
+{"/rva":3282672,"/size":0,"/vaddr":6445733616,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-2_NULL_THUNK_DATA_DLB"}

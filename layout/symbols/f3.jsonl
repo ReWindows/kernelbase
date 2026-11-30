@@ -79,7 +79,7 @@
 {"/rva":2489576,"/size":0,"/vaddr":6444940520,"@id":"??_C@_1BI@HAFGKON@?$AAm?$AAf?$AAe?$AAr?$AAr?$AAo?$AAr?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":3173768,"/size":0,"/vaddr":6445624712,"@id":"??_C@_1BO@DFHEBLHG@?$AA?$CF?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CF@"}
 {"/rva":2488400,"/size":0,"/vaddr":6444939344,"@id":"??_C@_1EA@JGHPCAGP@?$AAX?$AAb?$AAo?$AAx?$AA?4?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAU?$AAp?$AAd?$AAa@"}
-{"/rva":3206608,"/size":0,"/vaddr":6445657552,"@id":"??_C@_1FA@NFDDCOIJ@?$AA?2?$AA?$HL?$AA1?$AAB?$AAD?$AA5?$AA1?$AAF?$AA8?$AAC?$AA?9?$AA8?$AAC?$AAF?$AAC@"}
+{"/rva":3206160,"/size":0,"/vaddr":6445657104,"@id":"??_C@_1FA@NFDDCOIJ@?$AA?2?$AA?$HL?$AA1?$AAB?$AAD?$AA5?$AA1?$AAF?$AA8?$AAC?$AA?9?$AA8?$AAC?$AAF?$AAC@"}
 {"/rva":2499152,"/size":0,"/vaddr":6444950096,"@id":"??_C@_1FC@PANPJFAD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAf?$AAe?$AAc?$AAl@"}
 {"/rva":2675424,"/size":0,"/vaddr":6445126368,"@id":"??_C@_1FK@KFKCCHEL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAm@"}
 {"/rva":1175980,"/size":340,"/vaddr":6443626924,"@id":"?Add@TransientContextList@PackageDependency@ARI@@QEAAJPEBGPEAUSTATEREPOSITORY_PACKAGEDEPENDENCY_TRANSIENT_CONTEXT__@@@Z"}
@@ -91,7 +91,7 @@
 {"/rva":52348,"/size":0,"/vaddr":6442503292,"@id":"?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@QEAEIPEBU_FILETIME@@@Z"}
 {"/rva":759760,"/size":0,"/vaddr":6443210704,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAdtConstructPolicyPerUserAuditing@@YAEPEAU_LSA_AUDIT_POLICY_STORAGE@@PEAU_PER_USER_AUDITING_ELEMENT@@@Z"}
 {"/procedure_size":21,"/rva":1379456,"/size":21,"/vaddr":6443830400,"@id":"ADsOpenObject"}
-{"/rva":3303258,"/size":0,"/vaddr":6445754202,"@id":"AddVectoredContinueHandler"}
+{"/rva":3303290,"/size":0,"/vaddr":6445754234,"@id":"AddVectoredContinueHandler"}
 {"/rva":1006560,"/size":80,"/vaddr":6443457504,"@id":"AreThereVisibleLogoffScriptsInternal#1"}
 {"/rva":3379224,"/size":0,"/vaddr":6445830168,"@id":"BasepNetMsg"}
 {"/rva":1021432,"/size":496,"/vaddr":6443472376,"@id":"BasepOpenFileForWrite"}
@@ -144,7 +144,7 @@
 {"/procedure_size":7,"/rva":678128,"/size":7,"/vaddr":6443129072,"@id":"SamIQueryServerRole2"}
 {"/rva":1497760,"/size":0,"/vaddr":6443948704,"@id":"SedEncTestUnprotectDisk"}
 {"/procedure_size":29,"/rva":1461520,"/size":29,"/vaddr":6443912464,"@id":"SetDIBits"}
-{"/rva":3339976,"/size":0,"/vaddr":6445790920,"@id":"SetThreadpoolTimerEx"}
+{"/rva":3340008,"/size":0,"/vaddr":6445790952,"@id":"SetThreadpoolTimerEx"}
 {"/procedure_size":29,"/rva":1538928,"/size":29,"/vaddr":6443989872,"@id":"SetWindowTextA"}
 {"/procedure_size":4,"/rva":687040,"/size":4,"/vaddr":6443137984,"@id":"SpInfGetLanguageId"}
 {"/procedure_size":7,"/rva":811312,"/size":7,"/vaddr":6443262256,"@id":"StopSettingsMonitoring"}

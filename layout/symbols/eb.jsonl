@@ -144,7 +144,7 @@
 {"/procedure_size":4,"/rva":686384,"/size":4,"/vaddr":6443137328,"@id":"PathAddExtensionW#1"}
 {"/procedure_size":7,"/rva":1485472,"/size":7,"/vaddr":6443936416,"@id":"PeerGroupSearchRecords"}
 {"/procedure_size":7,"/rva":691296,"/size":7,"/vaddr":6443142240,"@id":"PrivateGetMimeClassID"}
-{"/rva":3335266,"/size":0,"/vaddr":6445786210,"@id":"ReleaseMutexWhenCallbackReturns"}
+{"/rva":3335298,"/size":0,"/vaddr":6445786242,"@id":"ReleaseMutexWhenCallbackReturns"}
 {"/procedure_size":7,"/rva":685776,"/size":7,"/vaddr":6443136720,"@id":"ResourceManagerQueueIsResourceReference"}
 {"/procedure_size":7,"/rva":681360,"/size":7,"/vaddr":6443132304,"@id":"RtlMicrodomUpdateRemoveChild"}
 {"/rva":1510384,"/size":48,"/vaddr":6443961328,"@id":"SHGetRestriction"}

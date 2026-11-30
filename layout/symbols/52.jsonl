@@ -125,7 +125,7 @@
 {"/procedure_size":7,"/rva":691104,"/size":7,"/vaddr":6443142048,"@id":"IsUriIntranetExtended"}
 {"/procedure_size":7,"/rva":631152,"/size":7,"/vaddr":6443082096,"@id":"JetOpenFileInstanceW"}
 {"/rva":615472,"/size":0,"/vaddr":6443066416,"@id":"JsCollectGarbage"}
-{"/rva":3379504,"/size":0,"/vaddr":6445830448,"@id":"LastConsoleEventActive"}
+{"/rva":3379520,"/size":0,"/vaddr":6445830464,"@id":"LastConsoleEventActive"}
 {"/procedure_size":4,"/rva":606800,"/size":4,"/vaddr":6443057744,"@id":"LsaIFreeReturnBuffer"}
 {"/procedure_size":4,"/rva":617136,"/size":4,"/vaddr":6443068080,"@id":"LsaIIsSuppressChannelBindingInfo"}
 {"/procedure_size":7,"/rva":664832,"/size":7,"/vaddr":6443115776,"@id":"LsaOfflineCreateAccount"}
@@ -301,5 +301,5 @@
 {"/rva":2037136,"/size":0,"/vaddr":6444488080,"@id":"iMeasure"}
 {"/rva":705792,"/size":16,"/vaddr":6443156736,"@id":"sqlite3_result_null"}
 {"/procedure_size":7,"/rva":703312,"/size":7,"/vaddr":6443154256,"@id":"waveInClose"}
-{"/rva":3281808,"/size":0,"/vaddr":6445732752,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-2_NULL_THUNK_DATA_DLB"}
-{"/rva":3274192,"/size":0,"/vaddr":6445725136,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3281832,"/size":0,"/vaddr":6445732776,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-2_NULL_THUNK_DATA_DLB"}
+{"/rva":3274216,"/size":0,"/vaddr":6445725160,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLN"}

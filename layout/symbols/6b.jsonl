@@ -17,7 +17,7 @@
 {"/rva":3162744,"/size":0,"/vaddr":6445613688,"@id":"??_C@_0BD@JDHMJNFM@EtwEventUnregister@"}
 {"/rva":2947392,"/size":0,"/vaddr":6445398336,"@id":"??_C@_0BD@LPLOGCIF@DsaExeStartRoutine@"}
 {"/rva":2530160,"/size":0,"/vaddr":6444981104,"@id":"??_C@_0BE@BNNKGHPD@WindowsConcatString@"}
-{"/rva":3182528,"/size":0,"/vaddr":6445633472,"@id":"??_C@_0BE@JLFJGPNH@NtSetSecurityObject@"}
+{"/rva":3182560,"/size":0,"/vaddr":6445633504,"@id":"??_C@_0BE@JLFJGPNH@NtSetSecurityObject@"}
 {"/rva":3076192,"/size":0,"/vaddr":6445527136,"@id":"??_C@_0BE@NDPCFMLD@ToplVertexGetInEdge@"}
 {"/rva":2977200,"/size":0,"/vaddr":6445428144,"@id":"??_C@_0BF@DJLIJBML@VariantToDosDateTime@"}
 {"/rva":2787848,"/size":0,"/vaddr":6445238792,"@id":"??_C@_0BF@DPFIEPJ@PstGetTrustAnchorsEx@"}
@@ -67,7 +67,7 @@
 {"/rva":3128880,"/size":0,"/vaddr":6445579824,"@id":"??_C@_0DD@PCBEMLOI@MSMSecGetNetworkCapabilitiesFro@"}
 {"/rva":2553888,"/size":0,"/vaddr":6445004832,"@id":"??_C@_0DH@DAHNLHDM@CShellItemArrayAsVirtualizedObj@"}
 {"/rva":3173120,"/size":0,"/vaddr":6445624064,"@id":"??_C@_0EF@OJFGACKI@SXS?3?5?$CFs?5?9?5Failure?5getting?5activ@"}
-{"/rva":2678272,"/size":0,"/vaddr":6445129216,"@id":"??_C@_0FG@FBPHFNPC@SXS?3?5?$CFs?5failing?5because?5RtlQuer@"}
+{"/rva":2678288,"/size":0,"/vaddr":6445129232,"@id":"??_C@_0FG@FBPHFNPC@SXS?3?5?$CFs?5failing?5because?5RtlQuer@"}
 {"/rva":2796624,"/size":0,"/vaddr":6445247568,"@id":"??_C@_0L@FLPKEMF@TaskDialog@"}
 {"/rva":2999808,"/size":0,"/vaddr":6445450752,"@id":"??_C@_0M@IFCHJJPP@SamRidToSid@"}
 {"/rva":2550872,"/size":0,"/vaddr":6445001816,"@id":"??_C@_0M@KLCMFJO@ILFindChild@"}
@@ -87,7 +87,7 @@
 {"/rva":3170296,"/size":0,"/vaddr":6445621240,"@id":"??_C@_15JPJKEGBN@?$AAJ?$AAJ@"}
 {"/rva":3165536,"/size":0,"/vaddr":6445616480,"@id":"??_C@_19OKPFAIBO@?$AAM?$AAo?$AAn?$AAg@"}
 {"/rva":3183984,"/size":0,"/vaddr":6445634928,"@id":"??_C@_1HA@NCDNNKHL@?$AAR?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg?$AAT?$AAi?$AAm?$AAe?$AAs?$AAt?$AAa?$AAm@"}
-{"/rva":3197920,"/size":0,"/vaddr":6445648864,"@id":"??_C@_1ME@FIFPGPIC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":3198176,"/size":0,"/vaddr":6445649120,"@id":"??_C@_1ME@FIFPGPIC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":209568,"/size":152,"/vaddr":6442660512,"@id":"?TestQueryData@ProcessTestManager@details@tip@@QEAAHPEAUHTIPTEST__@@W4TestQueryOptions@@IAEAUTestInfo@@@Z"}
 {"/rva":1565968,"/size":32,"/vaddr":6444016912,"@id":"?WldpQueryPolicySettingEnabled2@@YAJPEBGPEAH@Z"}
 {"/rva":3155505,"/size":0,"/vaddr":6445606449,"@id":"?_tlgEvent@?3???R<lambda_bd7ede06a21843ba622f3614679665d1>@@QEBA_NAEBUFailureInfo@wil@@@Z@4U<unnamed-type-_tlgEvent>@?3???R1@QEBA_N0@Z@B"}
@@ -315,4 +315,4 @@
 {"/procedure_size":105,"/rva":1245648,"/size":105,"/vaddr":6443696592,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_a7da31559d1ff1448ab88c0cad9fa764> >::NotifyFailure"}
 {"/rva":1014788,"/size":48,"/vaddr":6443465732,"@id":"wil_details_GetNtDllModuleHandle"}
 {"/procedure_size":37,"/rva":1512608,"/size":37,"/vaddr":6443963552,"@id":"wnsprintfA"}
-{"/rva":3281864,"/size":0,"/vaddr":6445732808,"@id":"api-ms-win-security-sddlparsecond-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3281888,"/size":0,"/vaddr":6445732832,"@id":"api-ms-win-security-sddlparsecond-l1-1-0_NULL_THUNK_DATA_DLB"}

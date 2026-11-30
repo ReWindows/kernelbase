@@ -26,7 +26,7 @@
 {"/rva":2701504,"/size":0,"/vaddr":6445152448,"@id":"??_C@_0BH@OBCOGIJK@windows?4networking?4dll@"}
 {"/rva":3113920,"/size":0,"/vaddr":6445564864,"@id":"??_C@_0BI@ECIPMHFO@sqlite3_bind_zeroblob64@"}
 {"/rva":3117752,"/size":0,"/vaddr":6445568696,"@id":"??_C@_0BI@FBOBBGNN@WinStationGetSessionIds@"}
-{"/rva":3180288,"/size":0,"/vaddr":6445631232,"@id":"??_C@_0BI@GKHPEMAA@GetUserSidFromToken?5?$CFws@"}
+{"/rva":3180264,"/size":0,"/vaddr":6445631208,"@id":"??_C@_0BI@GKHPEMAA@GetUserSidFromToken?5?$CFws@"}
 {"/rva":3101768,"/size":0,"/vaddr":6445552712,"@id":"??_C@_0BI@LACCEIJN@FindFirstUrlCacheEntryA@"}
 {"/rva":3079976,"/size":0,"/vaddr":6445530920,"@id":"??_C@_0BJ@DFINPBLD@WdiGetDiagnosticModuleId@"}
 {"/rva":2903528,"/size":0,"/vaddr":6445354472,"@id":"??_C@_0BJ@HGLEHOEC@CreateTransactionManager@"}
@@ -310,4 +310,4 @@
 {"/rva":2700208,"/size":0,"/vaddr":6445151152,"@id":"iDigits_buffer"}
 {"/rva":706208,"/size":16,"/vaddr":6443157152,"@id":"sqlite3_str_value"}
 {"/procedure_size":40,"/rva":542408,"/size":40,"/vaddr":6442993352,"@id":"tip::details_abi::allocator<unsigned int>::allocate"}
-{"/rva":3281512,"/size":0,"/vaddr":6445732456,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":3281536,"/size":0,"/vaddr":6445732480,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLB"}

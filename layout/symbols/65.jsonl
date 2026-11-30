@@ -27,7 +27,7 @@
 {"/rva":2975472,"/size":0,"/vaddr":6445426416,"@id":"??_C@_0BE@DKKIAKNM@IsPrinterConnection@"}
 {"/rva":2889488,"/size":0,"/vaddr":6445340432,"@id":"??_C@_0BE@KDACPEIH@unum_countAvailable@"}
 {"/rva":3132320,"/size":0,"/vaddr":6445583264,"@id":"??_C@_0BF@CFMNJDJP@wscFirewallGetStatus@"}
-{"/rva":3181336,"/size":0,"/vaddr":6445632280,"@id":"??_C@_0BF@COGIPENH@GetPublisherRootPath@"}
+{"/rva":3181360,"/size":0,"/vaddr":6445632304,"@id":"??_C@_0BF@COGIPENH@GetPublisherRootPath@"}
 {"/rva":3021944,"/size":0,"/vaddr":6445472888,"@id":"??_C@_0BF@DOPAGHBF@SetupDiLoadClassIcon@"}
 {"/rva":2849872,"/size":0,"/vaddr":6445300816,"@id":"??_C@_0BF@FKHBIDJA@JetSetCurrentIndex3W@"}
 {"/rva":2917344,"/size":0,"/vaddr":6445368288,"@id":"??_C@_0BF@KKCJGHAI@MFCreateMemoryBuffer@"}
@@ -86,7 +86,7 @@
 {"/rva":2667272,"/size":0,"/vaddr":6445118216,"@id":"??_C@_0CM@EHOKEGLP@StorageItemHelpers_IsSupportedR@"}
 {"/rva":2752024,"/size":0,"/vaddr":6445202968,"@id":"??_C@_0CM@KKMNINNO@api?9ms?9win?9rtcore?9ntuser?9privat@"}
 {"/rva":2726768,"/size":0,"/vaddr":6445177712,"@id":"??_C@_0DB@HNPCPMIH@ext?9ms?9win?9mpr?9multipleprovider@"}
-{"/rva":3202064,"/size":0,"/vaddr":6445653008,"@id":"??_C@_0DO@JBBOPJHE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
+{"/rva":3202128,"/size":0,"/vaddr":6445653072,"@id":"??_C@_0DO@JBBOPJHE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
 {"/rva":2703136,"/size":0,"/vaddr":6445154080,"@id":"??_C@_0M@CPHEJIAE@sppcext?4dll@"}
 {"/rva":3064384,"/size":0,"/vaddr":6445515328,"@id":"??_C@_0M@FNNOHNCO@DestroyIcon@"}
 {"/rva":3059264,"/size":0,"/vaddr":6445510208,"@id":"??_C@_0M@HBENDHIB@LoadCursorA@"}
@@ -104,7 +104,7 @@
 {"/rva":2840272,"/size":0,"/vaddr":6445291216,"@id":"??_C@_0P@MNKAFBIM@SetGadgetFocus@"}
 {"/rva":3170304,"/size":0,"/vaddr":6445621248,"@id":"??_C@_15KKLFHAHP@?$AA0?$AAp@"}
 {"/rva":2492152,"/size":0,"/vaddr":6444943096,"@id":"??_C@_1BA@LCOICFNN@?$AA?3?$AA?3?$AA$?$AAD?$AAA?$AAT?$AAA@"}
-{"/rva":3203512,"/size":0,"/vaddr":6445654456,"@id":"??_C@_1BG@HGEFIHHK@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAe?$AAd@"}
+{"/rva":3203496,"/size":0,"/vaddr":6445654440,"@id":"??_C@_1BG@HGEFIHHK@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAe?$AAd@"}
 {"/rva":2495224,"/size":0,"/vaddr":6444946168,"@id":"??_C@_1BI@EEKPCHLN@?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":3196808,"/size":0,"/vaddr":6445647752,"@id":"??_C@_1DI@BBGPKGAA@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAD?$AAi?$AAa?$AAg?$AAn?$AAo?$AAs?$AAt@"}
 {"/rva":3166232,"/size":0,"/vaddr":6445617176,"@id":"??_C@_1O@HJODDAIL@?$AAH?$AAe?$AAb?$AAr?$AAe?$AAw@"}
@@ -329,4 +329,4 @@
 {"/procedure_size":7,"/rva":703136,"/size":7,"/vaddr":6443154080,"@id":"mmioDescend"}
 {"/procedure_size":73,"/rva":63904,"/size":73,"/vaddr":6442514848,"@id":"std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned int const ,tip::details::TestCase<tip::details::StoredTestData> > > >::_Erase_tree<tip::details_abi::allocator<std::_Tree_node<std::pair<unsigned int const ,tip::details::TestCase<tip::details::StoredTestData> >,void *> > >"}
 {"/rva":637984,"/size":32,"/vaddr":6443088928,"@id":"ucal_getTimeZoneIDForWindowsID"}
-{"/rva":3281712,"/size":0,"/vaddr":6445732656,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3281736,"/size":0,"/vaddr":6445732680,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}

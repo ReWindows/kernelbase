@@ -166,12 +166,12 @@
 {"/procedure_size":21,"/rva":1569296,"/size":21,"/vaddr":6444020240,"@id":"WSDCreateDeviceProxyAdvanced"}
 {"/rva":1570816,"/size":48,"/vaddr":6444021760,"@id":"WTSCreateListenerW"}
 {"/rva":1571552,"/size":48,"/vaddr":6444022496,"@id":"WTSFreeMemoryExW"}
-{"/rva":3343895,"/size":0,"/vaddr":6445794839,"@id":"WaitForThreadpoolTimerCallbacks"}
+{"/rva":3343927,"/size":0,"/vaddr":6445794871,"@id":"WaitForThreadpoolTimerCallbacks"}
 {"/procedure_size":7,"/rva":697104,"/size":7,"/vaddr":6443148048,"@id":"WsAddErrorString"}
 {"/rva":1427120,"/size":16,"/vaddr":6443878064,"@id":"_DismEnableDisableFeature"}
 {"/rva":1427376,"/size":16,"/vaddr":6443878320,"@id":"_DismGetStateFromCBSSessionID"}
 {"/rva":1427264,"/size":0,"/vaddr":6443878208,"@id":"_DismGetTargetCompositionEditions"}
-{"/rva":3207088,"/size":0,"/vaddr":6445658032,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":3207100,"/size":0,"/vaddr":6445658044,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":3378416,"/size":0,"/vaddr":6445829360,"@id":"__hmod__ext_ms_win_kernelbase_processthread_l1_1_0_dll"}
 {"/rva":2409432,"/size":0,"/vaddr":6444860376,"@id":"__imp_NtMapViewOfSectionEx"}
 {"/rva":2407304,"/size":0,"/vaddr":6444858248,"@id":"__imp_RtlExitUserThread"}

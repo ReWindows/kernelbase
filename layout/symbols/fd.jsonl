@@ -145,7 +145,7 @@
 {"/procedure_size":7,"/rva":1498176,"/size":7,"/vaddr":6443949120,"@id":"GetTemporaryPath"}
 {"/rva":1349728,"/size":96,"/vaddr":6443800672,"@id":"GetThreadIOPendingFlag"}
 {"/rva":671072,"/size":0,"/vaddr":6443122016,"@id":"HamGetApplicationInterruptiveUIState"}
-{"/rva":3322816,"/size":0,"/vaddr":6445773760,"@id":"HeapSize"}
+{"/rva":3322848,"/size":0,"/vaddr":6445773792,"@id":"HeapSize"}
 {"/procedure_size":4,"/rva":702096,"/size":4,"/vaddr":6443153040,"@id":"HttpPushClose"}
 {"/rva":1508640,"/size":16,"/vaddr":6443959584,"@id":"IStream_Write"}
 {"/procedure_size":16,"/rva":1496992,"/size":16,"/vaddr":6443947936,"@id":"IUnknown_QueryInterface_Proxy"}

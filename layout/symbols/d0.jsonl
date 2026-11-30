@@ -148,7 +148,7 @@
 {"/rva":109376,"/size":104,"/vaddr":6442560320,"@id":"OpenStateExplicit"}
 {"/procedure_size":7,"/rva":1573680,"/size":7,"/vaddr":6444024624,"@id":"ProdXpsPackageToFile1"}
 {"/procedure_size":29,"/rva":1495232,"/size":29,"/vaddr":6443946176,"@id":"QOSRemoveSocketFromFlow"}
-{"/rva":3332856,"/size":0,"/vaddr":6445783800,"@id":"QueryUnbiasedInterruptTime"}
+{"/rva":3332888,"/size":0,"/vaddr":6445783832,"@id":"QueryUnbiasedInterruptTime"}
 {"/procedure_size":7,"/rva":653120,"/size":7,"/vaddr":6443104064,"@id":"RasSrvIsConnectionConnected"}
 {"/procedure_size":20,"/rva":1390672,"/size":20,"/vaddr":6443841616,"@id":"RegCreateKeyTransactedW"}
 {"/rva":1069284,"/size":668,"/vaddr":6443520228,"@id":"ReplaceSeparators"}
@@ -178,7 +178,7 @@
 {"/procedure_size":7,"/rva":620160,"/size":7,"/vaddr":6443071104,"@id":"WlanSetAllUserProfileRestricted"}
 {"/rva":683424,"/size":16,"/vaddr":6443134368,"@id":"_CreateDirectoryHelper"}
 {"/procedure_size":296,"/rva":515452,"/size":296,"/vaddr":6442966396,"@id":"_PrivCreateNonRelativeUSKeyW"}
-{"/rva":3271528,"/size":0,"/vaddr":6445722472,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_appmodel_staterepository_cache_l1_1_2_dll"}
+{"/rva":3271552,"/size":0,"/vaddr":6445722496,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_appmodel_staterepository_cache_l1_1_2_dll"}
 {"/rva":2406312,"/size":0,"/vaddr":6444857256,"@id":"__imp_RtlEncodePointer"}
 {"/rva":754831,"/size":18,"/vaddr":6443205775,"@id":"__imp_load_AddRefActCtxWorker"}
 {"/procedure_size":7,"/rva":626688,"/size":7,"/vaddr":6443077632,"@id":"`anonymous namespace'::CIESubscriptionManager_CreateInstance"}

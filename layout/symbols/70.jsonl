@@ -14,7 +14,7 @@
 {"/rva":2949720,"/size":0,"/vaddr":6445400664,"@id":"??_C@_0BB@GJECBGFF@DsReplicaModifyA@"}
 {"/rva":3095136,"/size":0,"/vaddr":6445546080,"@id":"??_C@_0BB@HLLMCJHD@WinHttpCreateUrl@"}
 {"/rva":2764656,"/size":0,"/vaddr":6445215600,"@id":"??_C@_0BB@IIAMMCBP@IsEnabledForSync@"}
-{"/rva":3181312,"/size":0,"/vaddr":6445632256,"@id":"??_C@_0BB@JCGOBIGH@GetStateRootPath@"}
+{"/rva":3181288,"/size":0,"/vaddr":6445632232,"@id":"??_C@_0BB@JCGOBIGH@GetStateRootPath@"}
 {"/rva":3055096,"/size":0,"/vaddr":6445506040,"@id":"??_C@_0BB@OPLGPCEN@UnregisterHotKey@"}
 {"/rva":2776848,"/size":0,"/vaddr":6445227792,"@id":"??_C@_0BB@PFKFILM@ResolveLanguages@"}
 {"/rva":3061600,"/size":0,"/vaddr":6445512544,"@id":"??_C@_0BC@GKJNDPKN@GetPointerPenInfo@"}
@@ -92,7 +92,7 @@
 {"/rva":2595224,"/size":0,"/vaddr":6445046168,"@id":"??_C@_0P@KDAIIEFP@XInputSetState@"}
 {"/rva":3168072,"/size":0,"/vaddr":6445619016,"@id":"??_C@_15MGHJDIMD@?$AAq?$AAr@"}
 {"/rva":3137768,"/size":0,"/vaddr":6445588712,"@id":"??_C@_19MJHBOPMJ@?$AA?4?$AAd?$AAo?$AAc@"}
-{"/rva":3203712,"/size":0,"/vaddr":6445654656,"@id":"??_C@_1BA@BFGBFLGI@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAU?$AAN?$AAC@"}
+{"/rva":3203696,"/size":0,"/vaddr":6445654640,"@id":"??_C@_1BA@BFGBFLGI@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAU?$AAN?$AAC@"}
 {"/rva":3190120,"/size":0,"/vaddr":6445641064,"@id":"??_C@_1CM@OPBBLDPB@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAa?$AAp?$AAp?$AAU?$AAr?$AAi?$AAH@"}
 {"/rva":1158280,"/size":512,"/vaddr":6443609224,"@id":"?AddStateNameToList@StateChangeNotification@@CAJU_WNF_STATE_NAME@@PEAVStateSpace@@@Z"}
 {"/rva":1399184,"/size":0,"/vaddr":6443850128,"@id":"?CDPCreateDedupedDeviceQueryParameters@@YAJPEAPEAPEAX@Z"}
@@ -330,4 +330,4 @@
 {"/rva":704160,"/size":16,"/vaddr":6443155104,"@id":"sqlite3_vtab_nochange"}
 {"/procedure_size":40,"/rva":397984,"/size":40,"/vaddr":6442848928,"@id":"tip::details_abi::allocator<tip::details::AggregateReport>::allocate"}
 {"/rva":637440,"/size":16,"/vaddr":6443088384,"@id":"u_strToUpper"}
-{"/rva":3282632,"/size":0,"/vaddr":6445733576,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3282656,"/size":0,"/vaddr":6445733600,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLB"}

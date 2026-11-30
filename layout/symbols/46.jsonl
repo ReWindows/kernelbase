@@ -181,7 +181,7 @@
 {"/procedure_size":4,"/rva":697904,"/size":4,"/vaddr":6443148848,"@id":"WsFreeServiceProxy"}
 {"/procedure_size":7,"/rva":699216,"/size":7,"/vaddr":6443150160,"@id":"WsSetInputToBuffer"}
 {"/rva":1104712,"/size":104,"/vaddr":6443555656,"@id":"_FillBuffer"}
-{"/rva":3272200,"/size":0,"/vaddr":6445723144,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_winrt_device_access_l1_1_0_dll"}
+{"/rva":3272224,"/size":0,"/vaddr":6445723168,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_winrt_device_access_l1_1_0_dll"}
 {"/rva":3378360,"/size":0,"/vaddr":6445829304,"@id":"__hmod__ext_ms_win_appmodel_daxcore_l1_1_2_dll"}
 {"/rva":3490472,"/size":0,"/vaddr":6445941416,"@id":"__imp_CheckAppXPackageBreakaway"}
 {"/rva":2405576,"/size":0,"/vaddr":6444856520,"@id":"__imp_NtEnumerateValueKey"}

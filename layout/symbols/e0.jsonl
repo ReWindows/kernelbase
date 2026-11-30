@@ -79,12 +79,12 @@
 {"/rva":3168856,"/size":0,"/vaddr":6445619800,"@id":"??_C@_15BNBPPIPA@?$PP?$LM?$AAs@"}
 {"/rva":3171696,"/size":0,"/vaddr":6445622640,"@id":"??_C@_15LBGDPCCM@?$AA?$EA?$AAN@"}
 {"/rva":2492776,"/size":0,"/vaddr":6444943720,"@id":"??_C@_17EIACCBPF@?$AAx?$AA6?$AA4@"}
-{"/rva":3207032,"/size":0,"/vaddr":6445657976,"@id":"??_C@_1BG@GLFHKKME@?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe@"}
-{"/rva":3204664,"/size":0,"/vaddr":6445655608,"@id":"??_C@_1BI@NJNFIEDN@?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu@"}
+{"/rva":3206264,"/size":0,"/vaddr":6445657208,"@id":"??_C@_1BG@GLFHKKME@?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe@"}
+{"/rva":3204648,"/size":0,"/vaddr":6445655592,"@id":"??_C@_1BI@NJNFIEDN@?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu@"}
 {"/rva":3194888,"/size":0,"/vaddr":6445645832,"@id":"??_C@_1BK@MNFLIBKK@?$AAg?$AAn?$AAs?$AAd?$AAk?$AA_?$AAf?$AAp?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":3177152,"/size":0,"/vaddr":6445628096,"@id":"??_C@_1CO@PKJIKFBH@?$AAG?$AAe?$AAt?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn@"}
-{"/rva":3149312,"/size":0,"/vaddr":6445600256,"@id":"??_C@_1DG@LCCFPJFP@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR@"}
-{"/rva":3205680,"/size":0,"/vaddr":6445656624,"@id":"??_C@_1DG@NGKIBMLA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":3149448,"/size":0,"/vaddr":6445600392,"@id":"??_C@_1DG@LCCFPJFP@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR@"}
+{"/rva":3205744,"/size":0,"/vaddr":6445656688,"@id":"??_C@_1DG@NGKIBMLA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":3195816,"/size":0,"/vaddr":6445646760,"@id":"??_C@_1O@NKAIMMPD@?$AA_?$AAT?$AAo?$AAt?$AAa?$AAl@"}
 {"/rva":109836,"/size":0,"/vaddr":6442560780,"@id":"?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z"}
 {"/rva":660624,"/size":16,"/vaddr":6443111568,"@id":"?DSInstanceFromNameEx@@YAPEAU_DSA_RPC_INST@@PEAU_DSNAME@@P6APEAX_K@Z@Z"}
@@ -155,7 +155,7 @@
 {"/procedure_size":29,"/rva":1460512,"/size":29,"/vaddr":6443911456,"@id":"SetBrushOrgEx"}
 {"/procedure_size":7,"/rva":643184,"/size":7,"/vaddr":6443094128,"@id":"SetIfEntry"}
 {"/rva":1467744,"/size":16,"/vaddr":6443918688,"@id":"ShowYouMayRollbackTsf1ImeGuidance"}
-{"/rva":3340387,"/size":0,"/vaddr":6445791331,"@id":"StartThreadpoolIo"}
+{"/rva":3340419,"/size":0,"/vaddr":6445791363,"@id":"StartThreadpoolIo"}
 {"/rva":1282388,"/size":148,"/vaddr":6443733332,"@id":"StmReduceSize"}
 {"/rva":1284576,"/size":220,"/vaddr":6443735520,"@id":"TelpReadLocalSetting"}
 {"/procedure_size":7,"/rva":1517856,"/size":7,"/vaddr":6443968800,"@id":"TetheringSettingsSaveSettingWithIccid"}
@@ -163,7 +163,7 @@
 {"/procedure_size":29,"/rva":1381392,"/size":29,"/vaddr":6443832336,"@id":"WIMCloseHandle"}
 {"/rva":1428384,"/size":16,"/vaddr":6443879328,"@id":"WSPFreeBuffer"}
 {"/rva":1007760,"/size":64,"/vaddr":6443458704,"@id":"WaitForMachinePolicyForegroundProcessingInternal"}
-{"/rva":3344213,"/size":0,"/vaddr":6445795157,"@id":"WakeByAddressSingle"}
+{"/rva":3344245,"/size":0,"/vaddr":6445795189,"@id":"WakeByAddressSingle"}
 {"/procedure_size":29,"/rva":1562272,"/size":29,"/vaddr":6444013216,"@id":"WinStationGetAllUserSessions"}
 {"/procedure_size":7,"/rva":633392,"/size":7,"/vaddr":6443084336,"@id":"WlanStartMovementDetector"}
 {"/procedure_size":7,"/rva":699392,"/size":7,"/vaddr":6443150336,"@id":"WsWriteArray"}

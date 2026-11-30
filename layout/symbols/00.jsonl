@@ -60,7 +60,7 @@
 {"/rva":3045040,"/size":0,"/vaddr":6445495984,"@id":"??_C@_0BL@ICKDKOFI@TpmGetTaskCompletionStatus@"}
 {"/rva":2567208,"/size":0,"/vaddr":6445018152,"@id":"??_C@_0BL@IICAMOPK@CreateAppExecutionAliasEx2@"}
 {"/rva":2855320,"/size":0,"/vaddr":6445306264,"@id":"??_C@_0BL@MFJDEEAP@FindNextStorageTypeExAsync@"}
-{"/rva":3182720,"/size":0,"/vaddr":6445633664,"@id":"??_C@_0BL@NEDJBFAK@RtlStringCchCatW?5PREFIX?5?$CFu@"}
+{"/rva":3182696,"/size":0,"/vaddr":6445633640,"@id":"??_C@_0BL@NEDJBFAK@RtlStringCchCatW?5PREFIX?5?$CFu@"}
 {"/rva":2921128,"/size":0,"/vaddr":6445372072,"@id":"??_C@_0BL@PAFHFJJG@PersistentRegPathCreateKey@"}
 {"/rva":2518272,"/size":0,"/vaddr":6444969216,"@id":"??_C@_0BL@POGILIJK@DnsHostnameToComputerNameW@"}
 {"/rva":3060736,"/size":0,"/vaddr":6445511680,"@id":"??_C@_0BO@BNPBPAMO@GetWindowCompositionAttribute@"}
@@ -192,7 +192,7 @@
 {"/procedure_size":7,"/rva":669584,"/size":7,"/vaddr":6443120528,"@id":"WinStationIsBoundToCacheTerminal"}
 {"/procedure_size":7,"/rva":708976,"/size":7,"/vaddr":6443159920,"@id":"WlanQueryAutoConfigParameter"}
 {"/procedure_size":7,"/rva":697248,"/size":7,"/vaddr":6443148192,"@id":"WsCloseServiceHost"}
-{"/rva":3271080,"/size":0,"/vaddr":6445722024,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_quirks_l1_1_0_dll"}
+{"/rva":3271104,"/size":0,"/vaddr":6445722048,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_quirks_l1_1_0_dll"}
 {"/rva":2406360,"/size":0,"/vaddr":6444857304,"@id":"__imp_RtlPrefixUnicodeString"}
 {"/rva":752822,"/size":18,"/vaddr":6443203766,"@id":"__imp_load_BaseCheckAppcompatCacheExWorker"}
 {"/procedure_size":7,"/rva":627088,"/size":7,"/vaddr":6443078032,"@id":"`anonymous namespace'::IsoFreeThreadHandle"}

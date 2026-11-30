@@ -83,7 +83,7 @@
 {"/rva":2713384,"/size":0,"/vaddr":6445164328,"@id":"??_C@_0DA@IDAMPCIL@ext?9ms?9win?9sensors?9utilities?9pr@"}
 {"/rva":2740320,"/size":0,"/vaddr":6445191264,"@id":"??_C@_0DB@CHEFNPEC@ext?9ms?9win?9appmodel?9appexecutio@"}
 {"/rva":2559552,"/size":0,"/vaddr":6445010496,"@id":"??_C@_0DC@BOACCICO@DeregisterOnBeforeHostRunningIn@"}
-{"/rva":3201456,"/size":0,"/vaddr":6445652400,"@id":"??_C@_0EG@BHOBEKDL@WER?1CrashAPI?3?$CFu?3?5TRACE?5Faulting@"}
+{"/rva":3201808,"/size":0,"/vaddr":6445652752,"@id":"??_C@_0EG@BHOBEKDL@WER?1CrashAPI?3?$CFu?3?5TRACE?5Faulting@"}
 {"/rva":2705000,"/size":0,"/vaddr":6445155944,"@id":"??_C@_0L@FEMLPNBD@nrtapi?4dll@"}
 {"/rva":3144024,"/size":0,"/vaddr":6445594968,"@id":"??_C@_0L@JMEHOADM@EventWrite@"}
 {"/rva":2705568,"/size":0,"/vaddr":6445156512,"@id":"??_C@_0L@JOFDMDGN@msls31?4dll@"}
@@ -141,7 +141,7 @@
 {"/procedure_size":29,"/rva":1531040,"/size":29,"/vaddr":6443981984,"@id":"GetPropW"}
 {"/rva":224784,"/size":120,"/vaddr":6442675728,"@id":"GetUserDefaultLocaleName"}
 {"/rva":1144352,"/size":0,"/vaddr":6443595296,"@id":"GetWsChangesEx"}
-{"/rva":3322638,"/size":0,"/vaddr":6445773582,"@id":"HeapAlloc"}
+{"/rva":3322670,"/size":0,"/vaddr":6445773614,"@id":"HeapAlloc"}
 {"/procedure_size":7,"/rva":636336,"/size":7,"/vaddr":6443087280,"@id":"HidP_GetUsagesEx"}
 {"/procedure_size":4,"/rva":613792,"/size":4,"/vaddr":6443064736,"@id":"IECompatLogFileUploadNoPath"}
 {"/rva":1438576,"/size":16,"/vaddr":6443889520,"@id":"IERegisterXMLNS"}
@@ -320,4 +320,4 @@
 {"/rva":759504,"/size":0,"/vaddr":6443210448,"@id":"ext_ms_win_storage_sense_l1_2_4_DismountVolume"}
 {"/rva":606480,"/size":0,"/vaddr":6443057424,"@id":"sqlite3_global_recover"}
 {"/rva":639248,"/size":16,"/vaddr":6443090192,"@id":"unumsys_getName"}
-{"/rva":3272504,"/size":0,"/vaddr":6445723448,"@id":"api-ms-win-security-sddlparsecond-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3272528,"/size":0,"/vaddr":6445723472,"@id":"api-ms-win-security-sddlparsecond-l1-1-0_NULL_THUNK_DATA_DLN"}

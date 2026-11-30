@@ -119,7 +119,7 @@
 {"/procedure_size":7,"/rva":668688,"/size":7,"/vaddr":6443119632,"@id":"DwEnumEntryDetailsEx"}
 {"/rva":1320656,"/size":48,"/vaddr":6443771600,"@id":"EnumResourceTypesExA"}
 {"/rva":766252,"/size":52,"/vaddr":6443217196,"@id":"FeatureServicing_45644802_EnableKey"}
-{"/rva":3270744,"/size":0,"/vaddr":6445721688,"@id":"Feature_Servicing_MemoryLeakFix_CopyFile__private_descriptor"}
+{"/rva":3270768,"/size":0,"/vaddr":6445721712,"@id":"Feature_Servicing_MemoryLeakFix_CopyFile__private_descriptor"}
 {"/rva":1081616,"/size":1184,"/vaddr":6443532560,"@id":"FoldStringW"}
 {"/procedure_size":29,"/rva":1530848,"/size":29,"/vaddr":6443981792,"@id":"GetProcessDpiAwarenessInternal"}
 {"/rva":1503856,"/size":16,"/vaddr":6443954800,"@id":"GetScaleFactorForCoreWindow"}
@@ -158,7 +158,7 @@
 {"/procedure_size":7,"/rva":710592,"/size":7,"/vaddr":6443161536,"@id":"WmsgSendMessage"}
 {"/procedure_size":7,"/rva":697168,"/size":7,"/vaddr":6443148112,"@id":"WsAsyncExecute"}
 {"/rva":3388948,"/size":0,"/vaddr":6445839892,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUnfogrnvwrzUkfyorhsvwUwolzwUlyquivUznwGEUnfogrnvwrzkxsOlyq@dloadmultimedia"}
-{"/rva":3271336,"/size":0,"/vaddr":6445722280,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_ntmarta_l1_1_0_dll"}
+{"/rva":3271360,"/size":0,"/vaddr":6445722304,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_ntmarta_l1_1_0_dll"}
 {"/rva":2405528,"/size":0,"/vaddr":6444856472,"@id":"__imp_RtlLocaleNameToLcid"}
 {"/rva":2408888,"/size":0,"/vaddr":6444859832,"@id":"__imp_RtlUpdateTimer"}
 {"/rva":765554,"/size":139,"/vaddr":6443216498,"@id":"__imp_load_CompletePackagedProcessCreationEx"}
@@ -286,4 +286,4 @@
 {"/rva":759504,"/size":0,"/vaddr":6443210448,"@id":"ext_ms_win_uxtheme_themes_l1_1_2_BufferedPaintInit"}
 {"/rva":3386720,"/size":0,"/vaddr":6445837664,"@id":"g_ProcessAppKeyEventInit"}
 {"/rva":706560,"/size":16,"/vaddr":6443157504,"@id":"sqlite3_value_text"}
-{"/rva":3272744,"/size":0,"/vaddr":6445723688,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-6_NULL_THUNK_DATA_DLN"}
+{"/rva":3272768,"/size":0,"/vaddr":6445723712,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-6_NULL_THUNK_DATA_DLN"}

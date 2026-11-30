@@ -89,7 +89,7 @@
 {"/rva":3170808,"/size":0,"/vaddr":6445621752,"@id":"??_C@_15ODHKILKH@?$AA6?$AAJ@"}
 {"/rva":2490784,"/size":0,"/vaddr":6444941728,"@id":"??_C@_1CE@NPBNEBGN@?$AA?2?$AAB?$AAa?$AAs?$AAe?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc@"}
 {"/rva":2491104,"/size":0,"/vaddr":6444942048,"@id":"??_C@_1DM@ECMJIIGK@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe@"}
-{"/rva":3205984,"/size":0,"/vaddr":6445656928,"@id":"??_C@_1HG@DJPIFFNN@?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
+{"/rva":3206480,"/size":0,"/vaddr":6445657424,"@id":"??_C@_1HG@DJPIFFNN@?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
 {"/rva":710848,"/size":16,"/vaddr":6443161792,"@id":"?CallBlockTabForDialogUntilActive@@YAJPEAPEAUHWND__@@@Z"}
 {"/rva":252084,"/size":0,"/vaddr":6442703028,"@id":"?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z"}
 {"/rva":771524,"/size":108,"/vaddr":6443222468,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
@@ -141,7 +141,7 @@
 {"/procedure_size":29,"/rva":1446304,"/size":29,"/vaddr":6443897248,"@id":"PathIsPrefixW#1"}
 {"/procedure_size":373,"/rva":1127328,"/size":373,"/vaddr":6443578272,"@id":"PathMatchSingleSpec#1"}
 {"/procedure_size":7,"/rva":1486080,"/size":7,"/vaddr":6443937024,"@id":"PhoneGetBrandingText"}
-{"/rva":3335495,"/size":0,"/vaddr":6445786439,"@id":"ReleaseSemaphoreWhenCallbackReturns"}
+{"/rva":3335527,"/size":0,"/vaddr":6445786471,"@id":"ReleaseSemaphoreWhenCallbackReturns"}
 {"/rva":1182576,"/size":320,"/vaddr":6443633520,"@id":"RemovePackageDependency"}
 {"/procedure_size":7,"/rva":660544,"/size":7,"/vaddr":6443111488,"@id":"RtlAsn1EncodeAndAllocate"}
 {"/procedure_size":7,"/rva":1507024,"/size":7,"/vaddr":6443957968,"@id":"SHGetLocalizedName"}
@@ -169,7 +169,7 @@
 {"/procedure_size":7,"/rva":700160,"/size":7,"/vaddr":6443151104,"@id":"WerpSetReportApplicationIdentity"}
 {"/procedure_size":72,"/rva":182476,"/size":72,"/vaddr":6442633420,"@id":"WerpValidatePebHeader"}
 {"/procedure_size":29,"/rva":1495440,"/size":29,"/vaddr":6443946384,"@id":"WinStationRevertFromServicesSession"}
-{"/rva":3271272,"/size":0,"/vaddr":6445722216,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_1_dll"}
+{"/rva":3271296,"/size":0,"/vaddr":6445722240,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_1_dll"}
 {"/rva":758903,"/size":18,"/vaddr":6443209847,"@id":"__imp_load_BrokeredGetFileAttributesExW"}
 {"/rva":754040,"/size":139,"/vaddr":6443204984,"@id":"__imp_load_QuirkIsEnabledForPackage2Worker"}
 {"/rva":763337,"/size":0,"/vaddr":6443214281,"@id":"__tailMerge_ext_ms_win_advapi32_npusername_l1_1_0_dll"}

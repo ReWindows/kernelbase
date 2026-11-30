@@ -97,7 +97,6 @@
 {"/rva":42572,"/size":0,"/vaddr":6442493516,"@id":"?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z"}
 {"/rva":214908,"/size":116,"/vaddr":6442665852,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
 {"/rva":759472,"/size":0,"/vaddr":6443210416,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAdtLogonPerUserAuditing@@YAJPEAXPEAU_LUID@@0@Z"}
-{"/rva":3375048,"/size":0,"/vaddr":6445825992,"@id":"?nDecryptionKey@?1??WarbirdUmGetDecryptionKey@@9@4_KA"}
 {"/procedure_size":29,"/rva":1475888,"/size":29,"/vaddr":6443926832,"@id":"ASN1_GetEncoderOption"}
 {"/rva":1397648,"/size":16,"/vaddr":6443848592,"@id":"AutoPilotGetOobeSettingsOverride"}
 {"/rva":1010864,"/size":48,"/vaddr":6443461808,"@id":"BaseFlushAppcompatCache"}
@@ -187,7 +186,7 @@
 {"/rva":757797,"/size":18,"/vaddr":6443208741,"@id":"__imp_load_SRCacheManager_Open"}
 {"/rva":762199,"/size":18,"/vaddr":6443213143,"@id":"__imp_load_TermsrvDeleteKey"}
 {"/rva":2498176,"/size":0,"/vaddr":6444949120,"@id":"__sz_ext_ms_win_mrmcorer_resmanager_l1_1_0_dll"}
-{"/rva":3345615,"/size":0,"/vaddr":6445796559,"@id":"_local_unwind#1"}
+{"/rva":3345647,"/size":0,"/vaddr":6445796591,"@id":"_local_unwind#1"}
 {"/procedure_size":7,"/rva":627408,"/size":7,"/vaddr":6443078352,"@id":"`anonymous namespace'::IsoGetTrustSplitComponent"}
 {"/procedure_size":7,"/rva":627616,"/size":7,"/vaddr":6443078560,"@id":"`anonymous namespace'::IsoProcessManagerMessages"}
 {"/rva":759392,"/size":0,"/vaddr":6443210336,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_6_GetPackageContext"}

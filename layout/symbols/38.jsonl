@@ -66,7 +66,7 @@
 {"/rva":2725232,"/size":0,"/vaddr":6445176176,"@id":"??_C@_0DC@GMMKADLE@ext?9ms?9win?9ntdsa?9activedirector@"}
 {"/rva":2729232,"/size":0,"/vaddr":6445180176,"@id":"??_C@_0DC@MKNHMMDA@ext?9ms?9win?9hyperv?9devicevirtual@"}
 {"/rva":2769784,"/size":0,"/vaddr":6445220728,"@id":"??_C@_0DF@FJGACKCH@IsPackageFamilyInUninstallBlock@"}
-{"/rva":3200768,"/size":0,"/vaddr":6445651712,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryI@"}
+{"/rva":3200656,"/size":0,"/vaddr":6445651600,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryI@"}
 {"/rva":2705784,"/size":0,"/vaddr":6445156728,"@id":"??_C@_0L@CNBOKMEN@msasn1?4dll@"}
 {"/rva":2703960,"/size":0,"/vaddr":6445154904,"@id":"??_C@_0L@NDNMEOLA@rasman?4dll@"}
 {"/rva":2894040,"/size":0,"/vaddr":6445344984,"@id":"??_C@_0N@NLEGAHGJ@ImmGetHotKey@"}
@@ -287,4 +287,4 @@
 {"/procedure_size":124,"/rva":175232,"/size":124,"/vaddr":6442626176,"@id":"tip::details::DurableTestManager<tip::details::TipRegistryStorage>::FindLatestTestInStorage"}
 {"/rva":638256,"/size":16,"/vaddr":6443089200,"@id":"ucol_close"}
 {"/rva":638480,"/size":16,"/vaddr":6443089424,"@id":"udat_getCalendar"}
-{"/rva":3282080,"/size":0,"/vaddr":6445733024,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3282104,"/size":0,"/vaddr":6445733048,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLB"}

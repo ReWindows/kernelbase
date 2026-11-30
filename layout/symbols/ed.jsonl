@@ -118,7 +118,7 @@
 {"/procedure_size":29,"/rva":1404432,"/size":29,"/vaddr":6443855376,"@id":"ClusterRegCreateBatch"}
 {"/procedure_size":32,"/rva":1405056,"/size":32,"/vaddr":6443856000,"@id":"ClusterResourceControl"}
 {"/procedure_size":4,"/rva":665216,"/size":4,"/vaddr":6443116160,"@id":"CoGetSystemWow64DirectoryW"}
-{"/rva":3203464,"/size":0,"/vaddr":6445654408,"@id":"CodeGenerationCapabilitySid"}
+{"/rva":3203376,"/size":0,"/vaddr":6445654320,"@id":"CodeGenerationCapabilitySid"}
 {"/rva":1503584,"/size":32,"/vaddr":6443954528,"@id":"CreateRandomAccessStreamOnFile"}
 {"/procedure_size":29,"/rva":1456432,"/size":29,"/vaddr":6443907376,"@id":"CreateRectRgnIndirect"}
 {"/procedure_size":7,"/rva":610560,"/size":7,"/vaddr":6443061504,"@id":"CryptXmlClose"}
@@ -131,7 +131,7 @@
 {"/rva":1449664,"/size":48,"/vaddr":6443900608,"@id":"FaxEnumOutboundRulesW"}
 {"/rva":1451872,"/size":48,"/vaddr":6443902816,"@id":"FaxGetSenderInfoW"}
 {"/rva":3386656,"/size":0,"/vaddr":6445837600,"@id":"Feature_LongPathsEnabled_GlobalRegKey__private_reporting"}
-{"/rva":3270792,"/size":0,"/vaddr":6445721736,"@id":"Feature_Servicing_FsctlProcessMitigation__private_descriptor"}
+{"/rva":3270816,"/size":0,"/vaddr":6445721760,"@id":"Feature_Servicing_FsctlProcessMitigation__private_descriptor"}
 {"/procedure_size":29,"/rva":1550992,"/size":29,"/vaddr":6444001936,"@id":"FindFirstUrlCacheEntryExW"}
 {"/procedure_size":29,"/rva":1383152,"/size":29,"/vaddr":6443834096,"@id":"ForceFocusBasedMouseWheelRouting"}
 {"/procedure_size":7,"/rva":634640,"/size":7,"/vaddr":6443085584,"@id":"GdipGetImagePaletteSize"}

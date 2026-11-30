@@ -124,7 +124,7 @@
 {"/procedure_size":29,"/rva":1444800,"/size":29,"/vaddr":6443895744,"@id":"FwHashtableFind"}
 {"/procedure_size":7,"/rva":634624,"/size":7,"/vaddr":6443085568,"@id":"GdipGetImagePalette"}
 {"/rva":1339552,"/size":272,"/vaddr":6443790496,"@id":"GetCommProperties"}
-{"/rva":3314660,"/size":0,"/vaddr":6445765604,"@id":"GetCurrentProcessorNumber"}
+{"/rva":3314692,"/size":0,"/vaddr":6445765636,"@id":"GetCurrentProcessorNumber"}
 {"/procedure_size":29,"/rva":1435488,"/size":29,"/vaddr":6443886432,"@id":"GetGadgetFocus"}
 {"/procedure_size":29,"/rva":1435440,"/size":29,"/vaddr":6443886384,"@id":"GetGadgetStyle"}
 {"/procedure_size":94,"/rva":823795,"/size":94,"/vaddr":6443274739,"@id":"GetLongPathNameW$fin$0"}

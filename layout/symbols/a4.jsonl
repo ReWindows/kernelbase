@@ -318,4 +318,4 @@
 {"/rva":704336,"/size":0,"/vaddr":6443155280,"@id":"sqlite3_expired"}
 {"/rva":705664,"/size":16,"/vaddr":6443156608,"@id":"sqlite3_randomness"}
 {"/procedure_size":226,"/rva":31156,"/size":226,"/vaddr":6442482100,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_PackageStatusInStateRepository>::GetCachedFeatureEnabledState"}
-{"/rva":3282584,"/size":0,"/vaddr":6445733528,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3282608,"/size":0,"/vaddr":6445733552,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLB"}

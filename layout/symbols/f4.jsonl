@@ -161,7 +161,7 @@
 {"/procedure_size":29,"/rva":1462096,"/size":29,"/vaddr":6443913040,"@id":"StretchBlt"}
 {"/procedure_size":7,"/rva":655040,"/size":7,"/vaddr":6443105984,"@id":"TF_SetShowFloatingStatus"}
 {"/procedure_size":4,"/rva":620800,"/size":4,"/vaddr":6443071744,"@id":"ToplIterGetObject"}
-{"/rva":3341602,"/size":0,"/vaddr":6445792546,"@id":"TraceMessageVa#1"}
+{"/rva":3341634,"/size":0,"/vaddr":6445792578,"@id":"TraceMessageVa#1"}
 {"/procedure_size":7,"/rva":693888,"/size":7,"/vaddr":6443144832,"@id":"VaultAddItem"}
 {"/procedure_size":7,"/rva":707312,"/size":7,"/vaddr":6443158256,"@id":"WFDDiscoverDevicesExInt"}
 {"/procedure_size":7,"/rva":621344,"/size":7,"/vaddr":6443072288,"@id":"WFDLowPrivOpenHandleInt"}
@@ -286,7 +286,7 @@
 {"/rva":759600,"/size":0,"/vaddr":6443210544,"@id":"ext_ms_win_uxtheme_themes_l1_1_2_IsCompositionActive"}
 {"/rva":3387872,"/size":0,"/vaddr":6445838816,"@id":"g_pOrdinalSortInit"}
 {"/rva":710384,"/size":16,"/vaddr":6443161328,"@id":"ldap_search_init_pageW"}
-{"/rva":3374896,"/size":0,"/vaddr":6445825840,"@id":"registryMachineKey"}
+{"/rva":3374880,"/size":0,"/vaddr":6445825824,"@id":"registryMachineKey"}
 {"/rva":704416,"/size":16,"/vaddr":6443155360,"@id":"sqlite3_bind_text64"}
 {"/rva":704624,"/size":0,"/vaddr":6443155568,"@id":"sqlite3_column_table_name16"}
 {"/rva":705504,"/size":16,"/vaddr":6443156448,"@id":"sqlite3_open"}

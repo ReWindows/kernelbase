@@ -151,7 +151,7 @@
 {"/procedure_size":29,"/rva":1416672,"/size":29,"/vaddr":6443867616,"@id":"I_CryptNetSetUrlCacheFlushInfo"}
 {"/procedure_size":29,"/rva":1468224,"/size":29,"/vaddr":6443919168,"@id":"ImmGetCandidateWindow"}
 {"/procedure_size":29,"/rva":1469472,"/size":29,"/vaddr":6443920416,"@id":"ImmSetConversionStatus"}
-{"/rva":3323296,"/size":0,"/vaddr":6445774240,"@id":"InitializeCriticalSection"}
+{"/rva":3323328,"/size":0,"/vaddr":6445774272,"@id":"InitializeCriticalSection"}
 {"/procedure_size":7,"/rva":1408320,"/size":7,"/vaddr":6443859264,"@id":"InitializeHostSettings"}
 {"/procedure_size":29,"/rva":1388080,"/size":29,"/vaddr":6443839024,"@id":"InitiateSystemShutdownA"}
 {"/rva":752052,"/size":0,"/vaddr":6443202996,"@id":"IsBaseRegUnLoadKeyPresent"}

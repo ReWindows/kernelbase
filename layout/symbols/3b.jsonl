@@ -56,7 +56,7 @@
 {"/rva":3006080,"/size":0,"/vaddr":6445457024,"@id":"??_C@_0BK@BLMOHOOI@SampDecryptCredentialData@"}
 {"/rva":3045072,"/size":0,"/vaddr":6445496016,"@id":"??_C@_0BK@CIINAKHH@TpmGetSrkPublicKeyModulus@"}
 {"/rva":3021832,"/size":0,"/vaddr":6445472776,"@id":"??_C@_0BK@ELNMBEOH@SetupDiOpenClassRegKeyExW@"}
-{"/rva":3150392,"/size":0,"/vaddr":6445601336,"@id":"??_C@_0BK@JCFEBKAH@WHvEmulatorTryIoEmulation@"}
+{"/rva":3150328,"/size":0,"/vaddr":6445601272,"@id":"??_C@_0BK@JCFEBKAH@WHvEmulatorTryIoEmulation@"}
 {"/rva":2859024,"/size":0,"/vaddr":6445309968,"@id":"??_C@_0BK@LGPHNKLK@FWResetIndicatedPortInUse@"}
 {"/rva":2938200,"/size":0,"/vaddr":6445389144,"@id":"??_C@_0BL@HOGGDIDF@SslExpandNextGenTrafficKey@"}
 {"/rva":3118384,"/size":0,"/vaddr":6445569328,"@id":"??_C@_0BL@NENMJCKC@WinStationGetAllSessionsEx@"}
@@ -138,7 +138,7 @@
 {"/procedure_size":7,"/rva":1437328,"/size":7,"/vaddr":6443888272,"@id":"DwmGetColorizationColor"}
 {"/rva":629024,"/size":0,"/vaddr":6443079968,"@id":"EfsUtilGetPublicKeyType"}
 {"/rva":1497664,"/size":48,"/vaddr":6443948608,"@id":"EnableScheduledDiagnostics"}
-{"/rva":3270600,"/size":0,"/vaddr":6445721544,"@id":"Feature_Servicing_IncorrectParametersInNtCreateFileFix__private_descriptor"}
+{"/rva":3270624,"/size":0,"/vaddr":6445721568,"@id":"Feature_Servicing_IncorrectParametersInNtCreateFileFix__private_descriptor"}
 {"/rva":333844,"/size":332,"/vaddr":6442784788,"@id":"FindNamedLocaleHashNode"}
 {"/procedure_size":4,"/rva":710864,"/size":4,"/vaddr":6443161808,"@id":"FreeAddrInfoExW"}
 {"/rva":742128,"/size":116,"/vaddr":6443193072,"@id":"FreeConsole"}
@@ -149,7 +149,7 @@
 {"/procedure_size":7,"/rva":1398736,"/size":7,"/vaddr":6443849680,"@id":"HNetCfgStartSharing"}
 {"/rva":515232,"/size":48,"/vaddr":6442966176,"@id":"HeapValidate"}
 {"/procedure_size":29,"/rva":1386736,"/size":29,"/vaddr":6443837680,"@id":"InSendMessageEx"}
-{"/rva":3323812,"/size":0,"/vaddr":6445774756,"@id":"InterlockedPushEntrySList"}
+{"/rva":3323844,"/size":0,"/vaddr":6445774788,"@id":"InterlockedPushEntrySList"}
 {"/rva":752876,"/size":0,"/vaddr":6443203820,"@id":"IsBaseDumpAppcompatCacheWorkerPresent"}
 {"/rva":307544,"/size":120,"/vaddr":6442758488,"@id":"IsGuidNull"}
 {"/rva":1271824,"/size":96,"/vaddr":6443722768,"@id":"IsSideloadingEnabled"}

@@ -273,4 +273,4 @@
 {"/rva":625632,"/size":0,"/vaddr":6443076576,"@id":"glDeleteFramebuffers"}
 {"/procedure_size":7,"/rva":1472288,"/size":7,"/vaddr":6443923232,"@id":"mmdDevGetMMDeviceFromInterfaceId"}
 {"/procedure_size":63,"/rva":82516,"/size":63,"/vaddr":6442533460,"@id":"wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >::reset"}
-{"/rva":3273720,"/size":0,"/vaddr":6445724664,"@id":"ext-ms-win-kernel32-quirks-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":3273744,"/size":0,"/vaddr":6445724688,"@id":"ext-ms-win-kernel32-quirks-l1-1-1_NULL_THUNK_DATA_DLN"}

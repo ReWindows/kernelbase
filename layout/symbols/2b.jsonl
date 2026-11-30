@@ -70,7 +70,7 @@
 {"/rva":2749952,"/size":0,"/vaddr":6445200896,"@id":"??_C@_0CJ@EBHODJDF@api?9ms?9win?9security?9lsalookup?9l@"}
 {"/rva":2728576,"/size":0,"/vaddr":6445179520,"@id":"??_C@_0CJ@IMCKFDKG@ext?9ms?9win?9kernel32?9elevation?9l@"}
 {"/rva":2750000,"/size":0,"/vaddr":6445200944,"@id":"??_C@_0CJ@MHOKELJL@api?9ms?9win?9security?9lsalookup?9l@"}
-{"/rva":3199288,"/size":0,"/vaddr":6445650232,"@id":"??_C@_0DA@NPHPFNLD@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpInit@"}
+{"/rva":3199208,"/size":0,"/vaddr":6445650152,"@id":"??_C@_0DA@NPHPFNLD@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpInit@"}
 {"/rva":2735896,"/size":0,"/vaddr":6445186840,"@id":"??_C@_0DE@PPLGLBOO@ext?9ms?9win?9core?9app?9package?9reg@"}
 {"/rva":2718000,"/size":0,"/vaddr":6445168944,"@id":"??_C@_0DJ@CIKFFNAL@ext?9ms?9win?9rtcore?9ntuser?9contro@"}
 {"/rva":3189888,"/size":0,"/vaddr":6445640832,"@id":"??_C@_0DM@PEEIHHIN@onecore?2base?2appmodel?2runtime?2s@"}
@@ -296,7 +296,7 @@
 {"/rva":706288,"/size":0,"/vaddr":6443157232,"@id":"sqlite3_strnicmp"}
 {"/rva":639584,"/size":16,"/vaddr":6443090528,"@id":"usearch_open"}
 {"/procedure_size":551,"/rva":79736,"/size":551,"/vaddr":6442530680,"@id":"wil::details::LogFailure"}
-{"/rva":3272448,"/size":0,"/vaddr":6445723392,"@id":"api-ms-win-security-isolationpolicy-l1-2-0_NULL_THUNK_DATA_DLN"}
-{"/rva":3272520,"/size":0,"/vaddr":6445723464,"@id":"ext-ms-onecore-appmodel-deployment-internal-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":3273520,"/size":0,"/vaddr":6445724464,"@id":"ext-ms-win-kernel32-appcompat-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":3274296,"/size":0,"/vaddr":6445725240,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":3272472,"/size":0,"/vaddr":6445723416,"@id":"api-ms-win-security-isolationpolicy-l1-2-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3272544,"/size":0,"/vaddr":6445723488,"@id":"ext-ms-onecore-appmodel-deployment-internal-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3273544,"/size":0,"/vaddr":6445724488,"@id":"ext-ms-win-kernel32-appcompat-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3274320,"/size":0,"/vaddr":6445725264,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLN"}

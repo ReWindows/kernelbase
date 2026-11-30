@@ -113,7 +113,7 @@
 {"/rva":2483080,"/size":0,"/vaddr":6444934024,"@id":"??_C@_1BK@NLHOOLCH@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAA?$AA?2@"}
 {"/rva":3175744,"/size":0,"/vaddr":6445626688,"@id":"??_C@_1CE@CIJMMBBF@?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAS?$AAt?$AAa?$AAt?$AAe?$AAL?$AAo@"}
 {"/rva":2485720,"/size":0,"/vaddr":6444936664,"@id":"??_C@_1CM@DFICJNGJ@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAS?$AAM?$AA0?$AA?3?$AA?$CF?$AAl?$AAu?$AA?3?$AA?$CF@"}
-{"/rva":3149560,"/size":0,"/vaddr":6445600504,"@id":"??_C@_1CO@CGCFHCLJ@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR@"}
+{"/rva":3149360,"/size":0,"/vaddr":6445600304,"@id":"??_C@_1CO@CGCFHCLJ@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR@"}
 {"/rva":47920,"/size":192,"/vaddr":6442498864,"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"}
 {"/rva":1227500,"/size":480,"/vaddr":6443678444,"@id":"?PackageFullNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z"}
 {"/rva":713016,"/size":0,"/vaddr":6443163960,"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
@@ -126,7 +126,7 @@
 {"/procedure_size":7,"/rva":1437712,"/size":7,"/vaddr":6443888656,"@id":"AccountsMgmtSyncAccountAndWaitForCompletion"}
 {"/procedure_size":7,"/rva":1394448,"/size":7,"/vaddr":6443845392,"@id":"AddUpgradePackageToRegistryStore"}
 {"/rva":1296928,"/size":160,"/vaddr":6443747872,"@id":"AttachConsole"}
-{"/rva":3379472,"/size":0,"/vaddr":6445830416,"@id":"BasepDefaultTimerQueue"}
+{"/rva":3379480,"/size":0,"/vaddr":6445830424,"@id":"BasepDefaultTimerQueue"}
 {"/procedure_size":7,"/rva":608240,"/size":7,"/vaddr":6443059184,"@id":"BcdDeleteElement"}
 {"/procedure_size":7,"/rva":1398672,"/size":7,"/vaddr":6443849616,"@id":"BfTrackWritesFromSilo"}
 {"/procedure_size":29,"/rva":1410880,"/size":29,"/vaddr":6443861824,"@id":"CertFindRDNAttr"}
@@ -309,4 +309,4 @@
 {"/rva":705456,"/size":16,"/vaddr":6443156400,"@id":"sqlite3_mutex_leave"}
 {"/rva":421104,"/size":208,"/vaddr":6442872048,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
 {"/rva":421520,"/size":64,"/vaddr":6442872464,"@id":"wil_details_MapReportingKind"}
-{"/rva":3282616,"/size":0,"/vaddr":6445733560,"@id":"ext-ms-win-cng-rng-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":3282640,"/size":0,"/vaddr":6445733584,"@id":"ext-ms-win-cng-rng-l1-1-1_NULL_THUNK_DATA_DLB"}

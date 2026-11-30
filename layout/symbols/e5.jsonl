@@ -61,10 +61,10 @@
 {"/rva":2710312,"/size":0,"/vaddr":6445161256,"@id":"??_C@_0CE@FEOMKBOM@ext?9ms?9win?9storage?9sense?9l1?91?90@"}
 {"/rva":2748008,"/size":0,"/vaddr":6445198952,"@id":"??_C@_0CF@OOIADFKA@api?9ms?9win?9shcore?9sysinfo?9l1?91?9@"}
 {"/rva":2713032,"/size":0,"/vaddr":6445163976,"@id":"??_C@_0CG@FIELNFDA@ext?9ms?9win?9session?9usermgr?9l1?91@"}
-{"/rva":3203224,"/size":0,"/vaddr":6445654168,"@id":"??_C@_0CH@EOLLNCHB@minkernel?2console?2client?2wincon@"}
+{"/rva":3202984,"/size":0,"/vaddr":6445653928,"@id":"??_C@_0CH@EOLLNCHB@minkernel?2console?2client?2wincon@"}
 {"/rva":2749488,"/size":0,"/vaddr":6445200432,"@id":"??_C@_0CN@FDBNMCCB@api?9ms?9win?9security?9sddlparseco@"}
 {"/rva":2716480,"/size":0,"/vaddr":6445167424,"@id":"??_C@_0CO@IHFMDBIO@ext?9ms?9win?9rtcore?9ntuser?9synch?9@"}
-{"/rva":3199000,"/size":0,"/vaddr":6445649944,"@id":"??_C@_0DI@CKHFIBJF@WER?1CrashAPI?3?$CFu?3?5ERROR?5Could?5no@"}
+{"/rva":3198816,"/size":0,"/vaddr":6445649760,"@id":"??_C@_0DI@CKHFIBJF@WER?1CrashAPI?3?$CFu?3?5ERROR?5Could?5no@"}
 {"/rva":3031320,"/size":0,"/vaddr":6445482264,"@id":"??_C@_0M@GLOHFMKK@SLFireEvent@"}
 {"/rva":2604680,"/size":0,"/vaddr":6445055624,"@id":"??_C@_0M@IPGJLEII@EndPageImpl@"}
 {"/rva":3101056,"/size":0,"/vaddr":6445552000,"@id":"??_C@_0M@OKDGNDHN@FtpPutFileW@"}
@@ -149,7 +149,7 @@
 {"/procedure_size":7,"/rva":699344,"/size":7,"/vaddr":6443150288,"@id":"WsStartWriterCanonicalization"}
 {"/procedure_size":7,"/rva":697664,"/size":7,"/vaddr":6443148608,"@id":"WsWriteEndElement"}
 {"/rva":810128,"/size":16,"/vaddr":6443261072,"@id":"_DismApplyFfuImage"}
-{"/rva":3271496,"/size":0,"/vaddr":6445722440,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_appmodel_staterepository_cache_l1_1_0_dll"}
+{"/rva":3271520,"/size":0,"/vaddr":6445722464,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_appmodel_staterepository_cache_l1_1_0_dll"}
 {"/rva":2408360,"/size":0,"/vaddr":6444859304,"@id":"__imp_NtSetInformationVirtualMemory"}
 {"/rva":2409528,"/size":0,"/vaddr":6444860472,"@id":"__imp_RtlQueryProtectedPolicy"}
 {"/rva":2404656,"/size":0,"/vaddr":6444855600,"@id":"__imp_SbSelectProcedure"}

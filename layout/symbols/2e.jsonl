@@ -43,7 +43,7 @@
 {"/rva":2852728,"/size":0,"/vaddr":6445303672,"@id":"??_C@_0BI@JFHFJABN@JetEnableMultiInstanceW@"}
 {"/rva":3019432,"/size":0,"/vaddr":6445470376,"@id":"??_C@_0BI@JFODEOLC@pSetupGetRealSystemTime@"}
 {"/rva":2924576,"/size":0,"/vaddr":6445375520,"@id":"??_C@_0BJ@GGCHJLED@MprConfigInterfaceCreate@"}
-{"/rva":3182384,"/size":0,"/vaddr":6445633328,"@id":"??_C@_0BJ@NHPJHPOJ@RtlAddAccessAllowedAceEx@"}
+{"/rva":3182368,"/size":0,"/vaddr":6445633312,"@id":"??_C@_0BJ@NHPJHPOJ@RtlAddAccessAllowedAceEx@"}
 {"/rva":2919464,"/size":0,"/vaddr":6445370408,"@id":"??_C@_0BK@DOBNILJP@GetAMSubtypeFromD3DFormat@"}
 {"/rva":3128344,"/size":0,"/vaddr":6445579288,"@id":"??_C@_0BK@EAADDMG@WFDCloseOOBPairingSession@"}
 {"/rva":3094496,"/size":0,"/vaddr":6445545440,"@id":"??_C@_0BK@EMLOBLJE@WinHttpQueryDataAvailable@"}
@@ -107,14 +107,14 @@
 {"/rva":1047156,"/size":100,"/vaddr":6443498100,"@id":"?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/rva":78516,"/size":36,"/vaddr":6442529460,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/rva":1518832,"/size":16,"/vaddr":6443969776,"@id":"?TpmGetHealthCertRequest@@YAJIHPEAEPEAI@Z"}
-{"/rva":3386960,"/size":0,"/vaddr":6445837904,"@id":"?g_ptestExpirationTimer@details@tip@@3PEAVTestExpirationTimer@12@EA"}
+{"/rva":3386968,"/size":0,"/vaddr":6445837912,"@id":"?g_ptestExpirationTimer@details@tip@@3PEAVTestExpirationTimer@12@EA"}
 {"/procedure_size":7,"/rva":1507856,"/size":7,"/vaddr":6443958800,"@id":"AssocCopyVerbs"}
 {"/procedure_size":31,"/rva":1397920,"/size":31,"/vaddr":6443848864,"@id":"AvThreadOpenTaskIndex"}
 {"/procedure_size":7,"/rva":611952,"/size":7,"/vaddr":6443062896,"@id":"BCryptAddContextFunctionProvider"}
 {"/procedure_size":7,"/rva":1401152,"/size":7,"/vaddr":6443852096,"@id":"CAFreeCAProperty"}
 {"/procedure_size":7,"/rva":681936,"/size":7,"/vaddr":6443132880,"@id":"CM_Add_Res_Des"}
 {"/procedure_size":43,"/rva":11448,"/size":43,"/vaddr":6442462392,"@id":"ConvertChar"}
-{"/rva":3306784,"/size":0,"/vaddr":6445757728,"@id":"CopyMemoryNonTemporal"}
+{"/rva":3306816,"/size":0,"/vaddr":6445757760,"@id":"CopyMemoryNonTemporal"}
 {"/rva":1503648,"/size":32,"/vaddr":6443954592,"@id":"CreateRandomAccessStreamOnPlaceholderFile"}
 {"/rva":736304,"/size":188,"/vaddr":6443187248,"@id":"DeleteVolumeMountPointW"}
 {"/procedure_size":29,"/rva":1425488,"/size":29,"/vaddr":6443876432,"@id":"DevObjGetDeviceProperty"}
@@ -311,4 +311,4 @@
 {"/rva":704576,"/size":0,"/vaddr":6443155520,"@id":"sqlite3_db_cacheflush"}
 {"/rva":705792,"/size":0,"/vaddr":6443156736,"@id":"sqlite3_result_error_toobig"}
 {"/procedure_size":307,"/rva":203788,"/size":307,"/vaddr":6442654732,"@id":"tip::details::ProcessTestManager::TestUnlockData"}
-{"/rva":3274168,"/size":0,"/vaddr":6445725112,"@id":"ext-ms-win-kernelbase-processthread-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":3274192,"/size":0,"/vaddr":6445725136,"@id":"ext-ms-win-kernelbase-processthread-l1-1-2_NULL_THUNK_DATA_DLN"}

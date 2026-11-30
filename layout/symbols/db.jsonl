@@ -100,7 +100,7 @@
 {"/rva":810896,"/size":0,"/vaddr":6443261840,"@id":"AcquireConfigRefreshMutex"}
 {"/procedure_size":29,"/rva":1396496,"/size":29,"/vaddr":6443847440,"@id":"AuthzInitializeRemoteAccessCheck"}
 {"/procedure_size":29,"/rva":1396544,"/size":29,"/vaddr":6443847488,"@id":"AuthzInitializeRemoteResourceManager"}
-{"/rva":2403904,"/size":0,"/vaddr":6444854848,"@id":"BaseUserProfileVariableName"}
+{"/rva":2403872,"/size":0,"/vaddr":6444854816,"@id":"BaseUserProfileVariableName"}
 {"/procedure_size":7,"/rva":612880,"/size":7,"/vaddr":6443063824,"@id":"BrIncQuota"}
 {"/procedure_size":32,"/rva":1402704,"/size":32,"/vaddr":6443853648,"@id":"CfQueryProgress"}
 {"/procedure_size":11,"/rva":1481008,"/size":11,"/vaddr":6443931952,"@id":"CoGetObjectContext"}

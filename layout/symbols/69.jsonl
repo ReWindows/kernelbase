@@ -9,7 +9,7 @@
 {"/rva":2525960,"/size":0,"/vaddr":6444976904,"@id":"??_C@_0BA@NKPIEENO@PathFileExistsA@"}
 {"/rva":2803392,"/size":0,"/vaddr":6445254336,"@id":"??_C@_0BB@COKEJEO@CryptEnumOIDInfo@"}
 {"/rva":3062736,"/size":0,"/vaddr":6445513680,"@id":"??_C@_0BB@EHAGBCIE@GetDesktopWindow@"}
-{"/rva":3180392,"/size":0,"/vaddr":6445631336,"@id":"??_C@_0BB@HLLGOKJK@StringCchLengthW@"}
+{"/rva":3180368,"/size":0,"/vaddr":6445631312,"@id":"??_C@_0BB@HLLGOKJK@StringCchLengthW@"}
 {"/rva":2540840,"/size":0,"/vaddr":6444991784,"@id":"??_C@_0BB@IMDFAHAK@mciSetDriverData@"}
 {"/rva":2975616,"/size":0,"/vaddr":6445426560,"@id":"??_C@_0BC@EELIFCGB@GetAppUserModelId@"}
 {"/rva":2795104,"/size":0,"/vaddr":6445246048,"@id":"??_C@_0BC@FGGDCBG@ClusterRegOpenKey@"}
@@ -57,7 +57,7 @@
 {"/rva":3088232,"/size":0,"/vaddr":6445539176,"@id":"??_C@_0BO@GJELGDGE@WerpGetPathOfWERTempDirectory@"}
 {"/rva":2981104,"/size":0,"/vaddr":6445432048,"@id":"??_C@_0BP@FOOJHPCJ@PSCreateMultiplexPropertyStore@"}
 {"/rva":3146264,"/size":0,"/vaddr":6445597208,"@id":"??_C@_0BP@ILBGGFJN@BuildTrusteeWithObjectsAndSidA@"}
-{"/rva":3183104,"/size":0,"/vaddr":6445634048,"@id":"??_C@_0CA@HDJJGJEC@GetSecureStateRootSubfolderPath@"}
+{"/rva":3183128,"/size":0,"/vaddr":6445634072,"@id":"??_C@_0CA@HDJJGJEC@GetSecureStateRootSubfolderPath@"}
 {"/rva":2981864,"/size":0,"/vaddr":6445432808,"@id":"??_C@_0CA@PJIKDKAI@InitPropVariantFromUInt16Vector@"}
 {"/rva":2925184,"/size":0,"/vaddr":6445376128,"@id":"??_C@_0CB@FKPFMMC@MprAdminRoutingDomainSetConfigE@"}
 {"/rva":2800080,"/size":0,"/vaddr":6445251024,"@id":"??_C@_0CE@HICLAODL@CoreUICallComputeMaximumMessage@"}

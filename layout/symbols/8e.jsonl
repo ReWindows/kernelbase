@@ -101,7 +101,7 @@
 {"/rva":610544,"/size":0,"/vaddr":6443061488,"@id":"?NcaEngineClose@@YAKPEAX@Z"}
 {"/rva":611328,"/size":0,"/vaddr":6443062272,"@id":"?ObjectStublessClient18@@YAXXZ"}
 {"/rva":759712,"/size":0,"/vaddr":6443210656,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserSize64@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
-{"/rva":3386952,"/size":0,"/vaddr":6445837896,"@id":"?g_ptestsProcess@details@tip@@3PEAVProcessTestManager@12@EA"}
+{"/rva":3386960,"/size":0,"/vaddr":6445837904,"@id":"?g_ptestsProcess@details@tip@@3PEAVProcessTestManager@12@EA"}
 {"/rva":485760,"/size":48,"/vaddr":6442936704,"@id":"AddAccessAllowedAce"}
 {"/procedure_size":7,"/rva":689920,"/size":7,"/vaddr":6443140864,"@id":"AppxProcessUrlAction"}
 {"/procedure_size":7,"/rva":612128,"/size":7,"/vaddr":6443063072,"@id":"BCryptEnumAlgorithms"}
@@ -170,7 +170,7 @@
 {"/procedure_size":29,"/rva":1515328,"/size":29,"/vaddr":6443966272,"@id":"SpInfSourcePathFromHandle"}
 {"/procedure_size":5,"/rva":686880,"/size":5,"/vaddr":6443137824,"@id":"StrCmpLogicalW"}
 {"/procedure_size":7,"/rva":1398704,"/size":7,"/vaddr":6443849648,"@id":"TetheringStartSharingAsync"}
-{"/rva":3341529,"/size":0,"/vaddr":6445792473,"@id":"TraceEvent#1"}
+{"/rva":3341561,"/size":0,"/vaddr":6445792505,"@id":"TraceEvent#1"}
 {"/procedure_size":29,"/rva":810080,"/size":29,"/vaddr":6443261024,"@id":"UnadviseHook"}
 {"/procedure_size":7,"/rva":685776,"/size":7,"/vaddr":6443136720,"@id":"UpdatePdcRegenerationRegKey"}
 {"/procedure_size":7,"/rva":707232,"/size":7,"/vaddr":6443158176,"@id":"WFDAcceptConnectRequestAndOpenSessionInt"}
@@ -301,4 +301,4 @@
 {"/rva":2036992,"/size":0,"/vaddr":6444487936,"@id":"iFirstDayOfWeek"}
 {"/rva":637840,"/size":32,"/vaddr":6443088784,"@id":"ubrk_setText"}
 {"/procedure_size":4,"/rva":668032,"/size":4,"/vaddr":6443118976,"@id":"vPrinterPropPages"}
-{"/rva":3281472,"/size":0,"/vaddr":6445732416,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3281496,"/size":0,"/vaddr":6445732440,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLB"}

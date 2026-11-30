@@ -33,7 +33,7 @@
 {"/rva":3045680,"/size":0,"/vaddr":6445496624,"@id":"??_C@_0BI@HKCMJEOF@TpmGetDeviceInformation@"}
 {"/rva":2999224,"/size":0,"/vaddr":6445450168,"@id":"??_C@_0BI@MELLFDL@NetLocalGroupAddMembers@"}
 {"/rva":2897104,"/size":0,"/vaddr":6445348048,"@id":"??_C@_0BJ@DEMAEHBM@GetUnicastIpAddressEntry@"}
-{"/rva":3182768,"/size":0,"/vaddr":6445633712,"@id":"??_C@_0BJ@DINPLKHG@GetStateRootPathInternal@"}
+{"/rva":3182752,"/size":0,"/vaddr":6445633696,"@id":"??_C@_0BJ@DINPLKHG@GetStateRootPathInternal@"}
 {"/rva":2789376,"/size":0,"/vaddr":6445240320,"@id":"??_C@_0BJ@GFIBIBAI@CM_Get_HW_Prof_Flags_ExW@"}
 {"/rva":2504424,"/size":0,"/vaddr":6444955368,"@id":"??_C@_0BJ@IDNJBAAH@GetPackageApplicationIds@"}
 {"/rva":2951416,"/size":0,"/vaddr":6445402360,"@id":"??_C@_0BJ@IIFOHOEC@UnRegisterBackupServices@"}
@@ -310,4 +310,4 @@
 {"/procedure_size":7,"/rva":1400896,"/size":7,"/vaddr":6443851840,"@id":"myVariantClear"}
 {"/rva":638192,"/size":32,"/vaddr":6443089136,"@id":"ucal_setGregorianChange"}
 {"/procedure_size":7,"/rva":703296,"/size":7,"/vaddr":6443154240,"@id":"waveInPrepareHeader"}
-{"/rva":3273112,"/size":0,"/vaddr":6445724056,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3273136,"/size":0,"/vaddr":6445724080,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLN"}

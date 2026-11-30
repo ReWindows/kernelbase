@@ -90,7 +90,7 @@
 {"/rva":2739568,"/size":0,"/vaddr":6445190512,"@id":"??_C@_0CM@KBMFDEGH@ext?9ms?9win?9appmodel?9shellexecut@"}
 {"/rva":3082152,"/size":0,"/vaddr":6445533096,"@id":"??_C@_0CN@DDLAJACJ@WebAuthNCtapChangeClientPinForS@"}
 {"/rva":2715928,"/size":0,"/vaddr":6445166872,"@id":"??_C@_0DB@MMNIEDFN@ext?9ms?9win?9rtcore?9ntuser?9wmpoin@"}
-{"/rva":3200016,"/size":0,"/vaddr":6445650960,"@id":"??_C@_0FF@NKEODFOC@WER?1CrashAPI?3?$CFu?3?5ERROR?5ReadProc@"}
+{"/rva":3200304,"/size":0,"/vaddr":6445651248,"@id":"??_C@_0FF@NKEODFOC@WER?1CrashAPI?3?$CFu?3?5ERROR?5ReadProc@"}
 {"/rva":2706360,"/size":0,"/vaddr":6445157304,"@id":"??_C@_0L@INGGGJMA@keymgr?4dll@"}
 {"/rva":2892992,"/size":0,"/vaddr":6445343936,"@id":"??_C@_0L@LMAOAOCI@SymUnDName@"}
 {"/rva":2596704,"/size":0,"/vaddr":6445047648,"@id":"??_C@_0N@IABJKKOD@NtGdiEndPage@"}
@@ -334,4 +334,4 @@
 {"/rva":760016,"/size":0,"/vaddr":6443210960,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanGetDMConfigProfile"}
 {"/rva":625360,"/size":16,"/vaddr":6443076304,"@id":"glValidateProgram"}
 {"/procedure_size":30,"/rva":1568912,"/size":30,"/vaddr":6444019856,"@id":"setsockopt"}
-{"/rva":3273136,"/size":0,"/vaddr":6445724080,"@id":"ext-ms-win-appmodel-daxcore-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":3273160,"/size":0,"/vaddr":6445724104,"@id":"ext-ms-win-appmodel-daxcore-l1-1-2_NULL_THUNK_DATA_DLN"}

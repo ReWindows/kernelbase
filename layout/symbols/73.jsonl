@@ -262,4 +262,4 @@
 {"/procedure_size":168,"/rva":200884,"/size":168,"/vaddr":6442651828,"@id":"tip::details::ProcessTestManager::TestOpen"}
 {"/rva":637456,"/size":16,"/vaddr":6443088400,"@id":"u_strlen"}
 {"/rva":3490432,"/size":0,"/vaddr":6445941376,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLA"}
-{"/rva":3274392,"/size":0,"/vaddr":6445725336,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3274416,"/size":0,"/vaddr":6445725360,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}

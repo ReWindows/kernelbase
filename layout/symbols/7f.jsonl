@@ -96,7 +96,7 @@
 {"/rva":3105944,"/size":0,"/vaddr":6445556888,"@id":"??_C@_0M@PGMBJKIK@ScheduleJob@"}
 {"/rva":3009160,"/size":0,"/vaddr":6445460104,"@id":"??_C@_0N@FMFJAPJF@SamDsExtFree@"}
 {"/rva":3074664,"/size":0,"/vaddr":6445525608,"@id":"??_C@_0O@DIBKNCEC@GrantVmAccess@"}
-{"/rva":2678360,"/size":0,"/vaddr":6445129304,"@id":"??_C@_0O@IPJNANKI@QueueUserAPC2@"}
+{"/rva":2678272,"/size":0,"/vaddr":6445129216,"@id":"??_C@_0O@IPJNANKI@QueueUserAPC2@"}
 {"/rva":3178824,"/size":0,"/vaddr":6445629768,"@id":"??_C@_0O@MJPOMPOC@EtwEventWrite@"}
 {"/rva":3086312,"/size":0,"/vaddr":6445537256,"@id":"??_C@_0P@JIBILBCB@WsAsyncExecute@"}
 {"/rva":2916848,"/size":0,"/vaddr":6445367792,"@id":"??_C@_0P@JJBDEEBB@MFCreateSocket@"}
@@ -105,7 +105,7 @@
 {"/rva":2929040,"/size":0,"/vaddr":6445379984,"@id":"??_C@_0P@NBFMGAAL@ASN1DecRealloc@"}
 {"/rva":3165788,"/size":0,"/vaddr":6445616732,"@id":"??_C@_15EMKDOKLE@?$AAa?$AAr@"}
 {"/rva":3168832,"/size":0,"/vaddr":6445619776,"@id":"??_C@_17EGNHOBAD@?$AAk?$PP?$LM?$AA?$BD@"}
-{"/rva":3149472,"/size":0,"/vaddr":6445600416,"@id":"??_C@_1CG@LGNOMKJP@?$AAE?$AAD?$AAJ?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":3149560,"/size":0,"/vaddr":6445600504,"@id":"??_C@_1CG@LGNOMKJP@?$AAE?$AAD?$AAJ?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":2496160,"/size":0,"/vaddr":6444947104,"@id":"??_C@_1IK@FBEHNJAF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":2490280,"/size":0,"/vaddr":6444941224,"@id":"??_C@_1O@JGOCFHCM@?$AA?$DM?$AAn?$AAu?$AAl?$AAl?$AA?$DO@"}
 {"/rva":1399408,"/size":16,"/vaddr":6443850352,"@id":"?CDPFixAccounts@@YAJPEAUHWND__@@G@Z"}
@@ -128,7 +128,7 @@
 {"/procedure_size":5,"/rva":667936,"/size":5,"/vaddr":6443118880,"@id":"DocumentPropertiesWrap"}
 {"/procedure_size":4,"/rva":702800,"/size":4,"/vaddr":6443153744,"@id":"DrvGetModuleHandle"}
 {"/rva":1439840,"/size":48,"/vaddr":6443890784,"@id":"EdpDllCredentialExists"}
-{"/rva":3309624,"/size":0,"/vaddr":6445760568,"@id":"EncodeRemotePointer"}
+{"/rva":3309656,"/size":0,"/vaddr":6445760600,"@id":"EncodeRemotePointer"}
 {"/rva":1453792,"/size":48,"/vaddr":6443904736,"@id":"FaxSetGlobalRoutingInfoW"}
 {"/procedure_size":7,"/rva":1520352,"/size":7,"/vaddr":6443971296,"@id":"FreeInstalledPackageInfo"}
 {"/procedure_size":16,"/rva":1462976,"/size":16,"/vaddr":6443913920,"@id":"GdipCreateHICONFromBitmap"}

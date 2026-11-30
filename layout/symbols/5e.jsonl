@@ -316,5 +316,5 @@
 {"/rva":759360,"/size":0,"/vaddr":6443210304,"@id":"ext_ms_win_wsclient_devlicense_l1_1_1_CheckDeveloperLicense"}
 {"/rva":3384968,"/size":0,"/vaddr":6445835912,"@id":"g_pInvariantSort"}
 {"/rva":3384432,"/size":0,"/vaddr":6445835376,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}
-{"/rva":3374848,"/size":0,"/vaddr":6445825792,"@id":"registryUserKey"}
+{"/rva":3374832,"/size":0,"/vaddr":6445825776,"@id":"registryUserKey"}
 {"/procedure_size":105,"/rva":1246160,"/size":105,"/vaddr":6443697104,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_d4c77733b30bd7fcbe0b73416ac93806> >::NotifyFailure"}

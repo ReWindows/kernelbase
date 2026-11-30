@@ -82,7 +82,7 @@
 {"/rva":3168824,"/size":0,"/vaddr":6445619768,"@id":"??_C@_15PFJAKDKM@?$AAm?$PP?$LD@"}
 {"/rva":3188872,"/size":0,"/vaddr":6445639816,"@id":"??_C@_1BE@CKKDHEH@?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":2484896,"/size":0,"/vaddr":6444935840,"@id":"??_C@_1EE@BGDAGGJM@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAU?$AAs?$AAe?$AAr?$AA?2?$AAI?$AAn?$AAd@"}
-{"/rva":3206368,"/size":0,"/vaddr":6445657312,"@id":"??_C@_1FM@HBIDDIMP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
+{"/rva":3207008,"/size":0,"/vaddr":6445657952,"@id":"??_C@_1FM@HBIDDIMP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
 {"/rva":1188240,"/size":168,"/vaddr":6443639184,"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"}
 {"/rva":54496,"/size":0,"/vaddr":6442505440,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
 {"/rva":644976,"/size":16,"/vaddr":6443095920,"@id":"?KerbClientPackAsn1Buffer@@YAJPEAXKPEAU_KERB_ASN1_DATA@@@Z"}
@@ -102,7 +102,7 @@
 {"/procedure_size":31,"/rva":1424432,"/size":31,"/vaddr":6443875376,"@id":"DevObjCreateDeviceInfoList"}
 {"/procedure_size":29,"/rva":1430832,"/size":29,"/vaddr":6443881776,"@id":"DriverPackageEnumDriversW"}
 {"/rva":1439232,"/size":48,"/vaddr":6443890176,"@id":"EdpAuditRead"}
-{"/rva":3309758,"/size":0,"/vaddr":6445760702,"@id":"EnterCriticalSection"}
+{"/rva":3309790,"/size":0,"/vaddr":6445760734,"@id":"EnterCriticalSection"}
 {"/procedure_size":29,"/rva":1559344,"/size":29,"/vaddr":6444010288,"@id":"FlushPrinter"}
 {"/rva":1545280,"/size":16,"/vaddr":6443996224,"@id":"FreeWorkerProcessCapabilities"}
 {"/procedure_size":7,"/rva":1442464,"/size":7,"/vaddr":6443893408,"@id":"FwAllocCheckSize"}

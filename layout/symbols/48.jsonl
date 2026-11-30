@@ -78,7 +78,7 @@
 {"/rva":2734544,"/size":0,"/vaddr":6445185488,"@id":"??_C@_0CK@CGGGLMGI@ext?9ms?9win?9core?9storelicensing?9@"}
 {"/rva":2921160,"/size":0,"/vaddr":6445372104,"@id":"??_C@_0CO@FNCNBALD@NetworkAccountBindingAccessChec@"}
 {"/rva":2868776,"/size":0,"/vaddr":6445319720,"@id":"??_C@_0CP@DHIPKCMJ@FwFreeDynamicKeywordAddressData@"}
-{"/rva":3199424,"/size":0,"/vaddr":6445650368,"@id":"??_C@_0DO@LCAKHDML@WER?1CrashAPI?3?$CFu?3?5ERROR?5Final?5ga@"}
+{"/rva":3199584,"/size":0,"/vaddr":6445650528,"@id":"??_C@_0DO@LCAKHDML@WER?1CrashAPI?3?$CFu?3?5ERROR?5Final?5ga@"}
 {"/rva":3045936,"/size":0,"/vaddr":6445496880,"@id":"??_C@_0L@FFAPHFED@TpmDisable@"}
 {"/rva":2962960,"/size":0,"/vaddr":6445413904,"@id":"??_C@_0L@GEEABNMB@OleUIBusyW@"}
 {"/rva":3174472,"/size":0,"/vaddr":6445625416,"@id":"??_C@_0L@HPOMIEGK@Acquire?5?$CFu@"}
@@ -97,9 +97,9 @@
 {"/rva":3163844,"/size":0,"/vaddr":6445614788,"@id":"??_C@_13COJANIEC@?$AA0@"}
 {"/rva":3169000,"/size":0,"/vaddr":6445619944,"@id":"??_C@_15HEBJEDPM@?$AAc?$AAd@"}
 {"/rva":3170824,"/size":0,"/vaddr":6445621768,"@id":"??_C@_15IEDOFBG@?$AA4?$AA?9@"}
-{"/rva":3149832,"/size":0,"/vaddr":6445600776,"@id":"??_C@_1BO@PBBLJICK@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR@"}
+{"/rva":3149688,"/size":0,"/vaddr":6445600632,"@id":"??_C@_1BO@PBBLJICK@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR@"}
 {"/rva":2672128,"/size":0,"/vaddr":6445123072,"@id":"??_C@_1EG@BNKHNFOD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAm@"}
-{"/rva":3206864,"/size":0,"/vaddr":6445657808,"@id":"??_C@_1FA@DCDCJLCC@?$AA?2?$AA?$HL?$AA9?$AA6?$AA3?$AAF?$AA9?$AAE?$AA1?$AAB?$AA?9?$AA1?$AA9?$AA7?$AAA@"}
+{"/rva":3206080,"/size":0,"/vaddr":6445657024,"@id":"??_C@_1FA@DCDCJLCC@?$AA?2?$AA?$HL?$AA9?$AA6?$AA3?$AAF?$AA9?$AAE?$AA1?$AAB?$AA?9?$AA1?$AA9?$AA7?$AAA@"}
 {"/rva":1399152,"/size":0,"/vaddr":6443850096,"@id":"?CDPCreateCurrentCrossPlatformAppId@@YAJPEBDPEAPEAPEAX@Z"}
 {"/rva":665184,"/size":0,"/vaddr":6443116128,"@id":"?CStdStubBuffer2_Disconnect@@YAXPEAUIRpcStubBuffer@@@Z"}
 {"/rva":1257868,"/size":584,"/vaddr":6443708812,"@id":"?GetMatchingPackageLocation@PackagedCreateProcess@@CAJPEBGAEBU_FILE_ID_INFO@@000_N00PEAVExtendedPackagedAppContext@@AEA_N@Z"}
@@ -174,7 +174,7 @@
 {"/procedure_size":7,"/rva":811104,"/size":7,"/vaddr":6443262048,"@id":"SspiSetChannelBindingFlags"}
 {"/procedure_size":7,"/rva":609056,"/size":7,"/vaddr":6443060000,"@id":"SystemFunction013"}
 {"/procedure_size":4,"/rva":658736,"/size":4,"/vaddr":6443109680,"@id":"ToplListAddElem"}
-{"/rva":3342228,"/size":0,"/vaddr":6445793172,"@id":"UnregisterTraceGuids#1"}
+{"/rva":3342260,"/size":0,"/vaddr":6445793204,"@id":"UnregisterTraceGuids#1"}
 {"/procedure_size":7,"/rva":674048,"/size":7,"/vaddr":6443124992,"@id":"UuidEqual"}
 {"/procedure_size":7,"/rva":621344,"/size":7,"/vaddr":6443072288,"@id":"WFDOpenHandle"}
 {"/procedure_size":7,"/rva":1564112,"/size":7,"/vaddr":6444015056,"@id":"WTSSetRenderHint"}

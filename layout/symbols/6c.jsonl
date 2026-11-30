@@ -41,7 +41,7 @@
 {"/rva":2556872,"/size":0,"/vaddr":6445007816,"@id":"??_C@_0BH@OLDCKIJH@CreateResultSetFactory@"}
 {"/rva":2650632,"/size":0,"/vaddr":6445101576,"@id":"??_C@_0BH@PLHONEBC@SensorSetBarThresholds@"}
 {"/rva":2631080,"/size":0,"/vaddr":6445082024,"@id":"??_C@_0BI@CBLKONJL@RegisterRawInputDevices@"}
-{"/rva":3180440,"/size":0,"/vaddr":6445631384,"@id":"??_C@_0BI@CLGACNMC@Package?5?$CFws?5userSid?5?$CFws@"}
+{"/rva":3180416,"/size":0,"/vaddr":6445631360,"@id":"??_C@_0BI@CLGACNMC@Package?5?$CFws?5userSid?5?$CFws@"}
 {"/rva":2985952,"/size":0,"/vaddr":6445436896,"@id":"??_C@_0BI@DBLNBJGI@RasUserEnableManualDial@"}
 {"/rva":2610520,"/size":0,"/vaddr":6445061464,"@id":"??_C@_0BI@KCPKIJBM@NtGdiDdCanCreateSurface@"}
 {"/rva":2798704,"/size":0,"/vaddr":6445249648,"@id":"??_C@_0BI@NEFPGBP@UnregisterComputeSystem@"}
@@ -118,7 +118,7 @@
 {"/rva":3389984,"/size":0,"/vaddr":6445840928,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ@4PAGA"}
 {"/procedure_size":7,"/rva":665936,"/size":7,"/vaddr":6443116880,"@id":"AccessibleChildren"}
 {"/procedure_size":29,"/rva":1558240,"/size":29,"/vaddr":6444009184,"@id":"AddMonitorW"}
-{"/rva":3379524,"/size":0,"/vaddr":6445830468,"@id":"AllocatedHandlerListLength"}
+{"/rva":3379516,"/size":0,"/vaddr":6445830460,"@id":"AllocatedHandlerListLength"}
 {"/procedure_size":633,"/rva":108636,"/size":633,"/vaddr":6442559580,"@id":"AppXMiniRepository::TryOpenPackageKey"}
 {"/rva":532560,"/size":44,"/vaddr":6442983504,"@id":"AppXReleaseAppXContext"}
 {"/procedure_size":7,"/rva":686160,"/size":7,"/vaddr":6443137104,"@id":"AssocQueryKeyW"}
@@ -315,4 +315,4 @@
 {"/rva":625984,"/size":16,"/vaddr":6443076928,"@id":"glGetnUniformfvEXT"}
 {"/rva":706000,"/size":16,"/vaddr":6443156944,"@id":"sqlite3_set_auxdata"}
 {"/rva":3379296,"/size":0,"/vaddr":6445830240,"@id":"staticIoStatusBlock"}
-{"/rva":2403776,"/size":0,"/vaddr":6444854720,"@id":"usBeepName"}
+{"/rva":2403824,"/size":0,"/vaddr":6444854768,"@id":"usBeepName"}

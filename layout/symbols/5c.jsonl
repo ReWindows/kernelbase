@@ -307,6 +307,6 @@
 {"/rva":611328,"/size":16,"/vaddr":6443062272,"@id":"sqlite3_thread_cleanup"}
 {"/procedure_size":29,"/rva":24116,"/size":29,"/vaddr":6442475060,"@id":"std::_Tree_temp_node<tip::details_abi::allocator<std::_Tree_node<std::pair<_GUID const ,tip::details::StoredTestData>,void *> > >::~_Tree_temp_node<tip::details_abi::allocator<std::_Tree_node<std::pair<_GUID const ,tip::details::StoredTestData>,void *> > >"}
 {"/rva":637552,"/size":32,"/vaddr":6443088496,"@id":"ubrk_getBinaryRules"}
-{"/rva":3272432,"/size":0,"/vaddr":6445723376,"@id":"api-ms-win-core-psm-app-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3272456,"/size":0,"/vaddr":6445723400,"@id":"api-ms-win-core-psm-app-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":3490152,"/size":0,"/vaddr":6445941096,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":3281024,"/size":0,"/vaddr":6445731968,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3281048,"/size":0,"/vaddr":6445731992,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLB"}

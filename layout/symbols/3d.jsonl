@@ -84,7 +84,7 @@
 {"/rva":3171864,"/size":0,"/vaddr":6445622808,"@id":"??_C@_19JMIJHJNO@?$AA?4?$AAn?$AAl?$AAp@"}
 {"/rva":3177680,"/size":0,"/vaddr":6445628624,"@id":"??_C@_1BO@MGCBKADD@?$AAC?$AAl?$AAo?$AAs?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAA?$AAt?$AAo?$AAm@"}
 {"/rva":2488824,"/size":0,"/vaddr":6444939768,"@id":"??_C@_1DE@EOABMCPF@?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs?$AAA?$AAp?$AAp?$AA_?$AAc?$AAw?$AA5@"}
-{"/rva":3180736,"/size":0,"/vaddr":6445631680,"@id":"??_C@_1DI@HMJHCNLD@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAG?$AAe?$AAt@"}
+{"/rva":3180712,"/size":0,"/vaddr":6445631656,"@id":"??_C@_1DI@HMJHCNLD@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAG?$AAe?$AAt@"}
 {"/rva":78272,"/size":0,"/vaddr":6442529216,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/rva":843654,"/size":644,"/vaddr":6443294598,"@id":"?GetStatusForUserInAppxMiniRepository@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z"}
 {"/rva":772388,"/size":116,"/vaddr":6443223332,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
@@ -186,7 +186,7 @@
 {"/rva":2409248,"/size":0,"/vaddr":6444860192,"@id":"__imp_RtlAcquirePebLock"}
 {"/rva":753014,"/size":18,"/vaddr":6443203958,"@id":"__imp_load_BaseCheckAppcompatCacheWorker"}
 {"/rva":2500032,"/size":0,"/vaddr":6444950976,"@id":"__sz_ext_ms_onecore_appmodel_staterepository_cache_l1_1_4_dll"}
-{"/rva":3209112,"/size":0,"/vaddr":6445660056,"@id":"_tls_end"}
+{"/rva":3209136,"/size":0,"/vaddr":6445660080,"@id":"_tls_end"}
 {"/rva":759504,"/size":0,"/vaddr":6443210448,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_5_EnumerateExtensionNames"}
 {"/rva":759392,"/size":0,"/vaddr":6443210336,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_7_VerifyPackagePublisherA"}
 {"/rva":759504,"/size":0,"/vaddr":6443210448,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_9_AddExtensionProgId"}

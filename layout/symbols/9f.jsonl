@@ -133,7 +133,7 @@
 {"/procedure_size":29,"/rva":1387648,"/size":29,"/vaddr":6443838592,"@id":"GetProfilesDirectoryW"}
 {"/rva":584976,"/size":704,"/vaddr":6443035920,"@id":"GetStringTableEntry"}
 {"/procedure_size":7,"/rva":1543312,"/size":7,"/vaddr":6443994256,"@id":"GetThemeDocumentationProperty"}
-{"/rva":3321723,"/size":0,"/vaddr":6445772667,"@id":"GetTraceEnableFlags#1"}
+{"/rva":3321755,"/size":0,"/vaddr":6445772699,"@id":"GetTraceEnableFlags#1"}
 {"/procedure_size":7,"/rva":1426416,"/size":7,"/vaddr":6443877360,"@id":"HNetCfgGetPrivateIndex"}
 {"/rva":670880,"/size":0,"/vaddr":6443121824,"@id":"HamConnectForDebugging"}
 {"/rva":610560,"/size":0,"/vaddr":6443061504,"@id":"HamDisconnectForSessionState"}

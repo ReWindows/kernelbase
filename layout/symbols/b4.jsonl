@@ -40,7 +40,7 @@
 {"/rva":2844496,"/size":0,"/vaddr":6445295440,"@id":"??_C@_0BI@IKGHABLJ@TravelLogCreateInstance@"}
 {"/rva":2979448,"/size":0,"/vaddr":6445430392,"@id":"??_C@_0BJ@EPEGAMKJ@PSRegisterPropertySchema@"}
 {"/rva":2706672,"/size":0,"/vaddr":6445157616,"@id":"??_C@_0BJ@NJDDCDOP@ime_textinputhelpers?4dll@"}
-{"/rva":3150192,"/size":0,"/vaddr":6445601136,"@id":"??_C@_0BK@DCIDCCLM@D3DKMTDestroyDCFromMemory@"}
+{"/rva":3150120,"/size":0,"/vaddr":6445601064,"@id":"??_C@_0BK@DCIDCCLM@D3DKMTDestroyDCFromMemory@"}
 {"/rva":2625552,"/size":0,"/vaddr":6445076496,"@id":"??_C@_0BK@IGCLCIIJ@MsaUI_CreateClientContext@"}
 {"/rva":2835096,"/size":0,"/vaddr":6445286040,"@id":"??_C@_0BK@LKHDNAIA@DrvSetupQueryUpdateStatus@"}
 {"/rva":3055488,"/size":0,"/vaddr":6445506432,"@id":"??_C@_0BL@EOIEFFEK@SystemParametersInfoForDpi@"}
@@ -86,7 +86,7 @@
 {"/rva":3170336,"/size":0,"/vaddr":6445621280,"@id":"??_C@_15FOLGOLMC@?$AAt?$AAQ@"}
 {"/rva":2494792,"/size":0,"/vaddr":6444945736,"@id":"??_C@_19LKKOIHJI@?$AA?4?$AAt?$AAm?$AAp@"}
 {"/rva":2487008,"/size":0,"/vaddr":6444937952,"@id":"??_C@_1BC@MGDJOIFE@?$AA?2?$AAA?$AAp?$AAp?$AAD?$AAa?$AAt?$AAa@"}
-{"/rva":3198392,"/size":0,"/vaddr":6445649336,"@id":"??_C@_1CE@IKJIFPFF@?$AAP?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAe?$AAd?$AAD?$AAe?$AAb?$AAu?$AAg?$AAg@"}
+{"/rva":3197936,"/size":0,"/vaddr":6445648880,"@id":"??_C@_1CE@IKJIFPFF@?$AAP?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAe?$AAd?$AAD?$AAe?$AAb?$AAu?$AAg?$AAg@"}
 {"/rva":3138288,"/size":0,"/vaddr":6445589232,"@id":"??_C@_1M@HNJDKPAA@?$AAL?$AAo?$AAc?$AAa?$AAl@"}
 {"/rva":1399520,"/size":16,"/vaddr":6443850464,"@id":"?CDPSetExtendedLocalDeviceStatus@@YAJEE@Z"}
 {"/rva":114832,"/size":64,"/vaddr":6442565776,"@id":"?Close@AutoSysAppId@ProcessToken@ARI@@QEAAJXZ"}
@@ -105,7 +105,7 @@
 {"/procedure_size":7,"/rva":1398128,"/size":7,"/vaddr":6443849072,"@id":"Bcp47GetMuiForm"}
 {"/procedure_size":7,"/rva":1401152,"/size":7,"/vaddr":6443852096,"@id":"CAFreeCertTypeProperty"}
 {"/procedure_size":4,"/rva":617072,"/size":4,"/vaddr":6443068016,"@id":"ChooseColorA"}
-{"/rva":3306269,"/size":0,"/vaddr":6445757213,"@id":"CloseThreadpoolWait"}
+{"/rva":3306301,"/size":0,"/vaddr":6445757245,"@id":"CloseThreadpoolWait"}
 {"/procedure_size":4,"/rva":711936,"/size":4,"/vaddr":6443162880,"@id":"ConvertHex"}
 {"/rva":123152,"/size":384,"/vaddr":6442574096,"@id":"CreateEventA"}
 {"/procedure_size":11,"/rva":1496736,"/size":11,"/vaddr":6443947680,"@id":"CreateResourceManagerClientProxy"}

@@ -29,7 +29,7 @@
 {"/rva":3147624,"/size":0,"/vaddr":6445598568,"@id":"??_C@_0BF@JGMJBNOE@PowerSetActiveScheme@"}
 {"/rva":2875152,"/size":0,"/vaddr":6445326096,"@id":"??_C@_0BF@JPEJIEOG@FaxConnectFaxServerW@"}
 {"/rva":2703632,"/size":0,"/vaddr":6445154576,"@id":"??_C@_0BF@KIJAMMAL@sbservicetrigger?4dll@"}
-{"/rva":3203960,"/size":0,"/vaddr":6445654904,"@id":"??_C@_0BF@PHKBGNNA@CreateRemoteThreadEx@"}
+{"/rva":3204152,"/size":0,"/vaddr":6445655096,"@id":"??_C@_0BF@PHKBGNNA@CreateRemoteThreadEx@"}
 {"/rva":2928696,"/size":0,"/vaddr":6445379640,"@id":"??_C@_0BG@OMHOILGO@ASN1_GetDecoderOption@"}
 {"/rva":2851552,"/size":0,"/vaddr":6445302496,"@id":"??_C@_0BH@CHOGOGEJ@JetGetTableColumnInfoW@"}
 {"/rva":2805648,"/size":0,"/vaddr":6445256592,"@id":"??_C@_0BH@FMDGMGGP@CertCompareIntegerBlob@"}
@@ -83,7 +83,7 @@
 {"/rva":2655184,"/size":0,"/vaddr":6445106128,"@id":"??_C@_0CK@MBAHKLJD@SHELL32_CDBurn_GetStagingPathOr@"}
 {"/rva":2557664,"/size":0,"/vaddr":6445008608,"@id":"??_C@_0CL@NAFOEEHO@MFGetDefaultPositionForSeekable@"}
 {"/rva":2651352,"/size":0,"/vaddr":6445102296,"@id":"??_C@_0DE@JEBBBILL@SensorsQueryDeviceCompatFlagsUs@"}
-{"/rva":3202688,"/size":0,"/vaddr":6445653632,"@id":"??_C@_0EE@MJNCCMHN@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5o@"}
+{"/rva":3202448,"/size":0,"/vaddr":6445653392,"@id":"??_C@_0EE@MJNCCMHN@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5o@"}
 {"/rva":2744416,"/size":0,"/vaddr":6445195360,"@id":"??_C@_0L@OIIKJDNA@dsrole?4dll@"}
 {"/rva":3083824,"/size":0,"/vaddr":6445534768,"@id":"??_C@_0M@CGGBCMFJ@WsReadValue@"}
 {"/rva":2823056,"/size":0,"/vaddr":6445274000,"@id":"??_C@_0M@GGPDOLMK@GetPhoneUID@"}
@@ -122,14 +122,14 @@
 {"/procedure_size":7,"/rva":1440352,"/size":7,"/vaddr":6443891296,"@id":"CoInternetCompareUrl"}
 {"/rva":198896,"/size":96,"/vaddr":6442649840,"@id":"ConsoleCopyStringToBuffer"}
 {"/procedure_size":29,"/rva":1413120,"/size":29,"/vaddr":6443864064,"@id":"CryptDecryptAndVerifyMessageSignature"}
-{"/rva":3308398,"/size":0,"/vaddr":6445759342,"@id":"DecodeRemotePointer"}
+{"/rva":3308430,"/size":0,"/vaddr":6445759374,"@id":"DecodeRemotePointer"}
 {"/procedure_size":7,"/rva":1394608,"/size":7,"/vaddr":6443845552,"@id":"DeleteAllPackagesFromPackageArray"}
 {"/procedure_size":7,"/rva":1427760,"/size":7,"/vaddr":6443878704,"@id":"DmGetFileSize"}
 {"/procedure_size":4,"/rva":621808,"/size":4,"/vaddr":6443072752,"@id":"DnsAddrArrayCreate"}
 {"/procedure_size":7,"/rva":668672,"/size":7,"/vaddr":6443119616,"@id":"DwEnumEntryDetails"}
 {"/rva":1440288,"/size":0,"/vaddr":6443891232,"@id":"EfsUtilSmartcardCredsNeededError"}
 {"/procedure_size":7,"/rva":1542608,"/size":7,"/vaddr":6443993552,"@id":"EnumThemeSizes"}
-{"/rva":3310683,"/size":0,"/vaddr":6445761627,"@id":"EventEnabled#1"}
+{"/rva":3310715,"/size":0,"/vaddr":6445761659,"@id":"EventEnabled#1"}
 {"/rva":1453888,"/size":48,"/vaddr":6443904832,"@id":"FaxSetJobW"}
 {"/rva":1454080,"/size":48,"/vaddr":6443905024,"@id":"FaxSetOutboundGroupW"}
 {"/procedure_size":29,"/rva":1527104,"/size":29,"/vaddr":6443978048,"@id":"FrameRect"}
@@ -326,5 +326,5 @@
 {"/rva":2037312,"/size":0,"/vaddr":6444488256,"@id":"sMonGrouping"}
 {"/rva":704464,"/size":0,"/vaddr":6443155408,"@id":"sqlite3_blob_bytes"}
 {"/rva":638816,"/size":32,"/vaddr":6443089760,"@id":"uldn_localeDisplayName"}
-{"/rva":3374832,"/size":0,"/vaddr":6445825776,"@id":"underscoreClasses"}
+{"/rva":3374864,"/size":0,"/vaddr":6445825808,"@id":"underscoreClasses"}
 {"/rva":3491760,"/size":0,"/vaddr":6445942704,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLA"}

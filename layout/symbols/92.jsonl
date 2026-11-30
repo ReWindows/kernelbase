@@ -63,7 +63,7 @@
 {"/rva":2737760,"/size":0,"/vaddr":6445188704,"@id":"??_C@_0CE@IFMAHGPP@ext?9ms?9win?9ci?9management?9l1?91?92@"}
 {"/rva":2641544,"/size":0,"/vaddr":6445092488,"@id":"??_C@_0CH@EMDNLMPH@RegisterClosestInteractiveBound@"}
 {"/rva":2944072,"/size":0,"/vaddr":6445395016,"@id":"??_C@_0CJ@OOJLGEJA@GetMouseWheelParameterInteracti@"}
-{"/rva":3200384,"/size":0,"/vaddr":6445651328,"@id":"??_C@_0FK@CMACMGGE@WER?1CrashAPI?3?$CFu?3?5ERROR?5ReadProc@"}
+{"/rva":3200560,"/size":0,"/vaddr":6445651504,"@id":"??_C@_0FK@CMACMGGE@WER?1CrashAPI?3?$CFu?3?5ERROR?5ReadProc@"}
 {"/rva":2781424,"/size":0,"/vaddr":6445232368,"@id":"??_C@_0L@GIIEEGGD@BrGetQuota@"}
 {"/rva":2745992,"/size":0,"/vaddr":6445196936,"@id":"??_C@_0L@KPIEDDO@cldapi?4dll@"}
 {"/rva":3019984,"/size":0,"/vaddr":6445470928,"@id":"??_C@_0N@IABJJEPF@SetupOpenLog@"}
@@ -110,7 +110,7 @@
 {"/procedure_size":7,"/rva":1478944,"/size":7,"/vaddr":6443929888,"@id":"NdfCreateWinSockIncident"}
 {"/procedure_size":7,"/rva":674928,"/size":7,"/vaddr":6443125872,"@id":"NetUserEnum"}
 {"/procedure_size":16,"/rva":1470608,"/size":16,"/vaddr":6443921552,"@id":"NetpSetLsaPrimaryDomain"}
-{"/rva":1418208,"/size":48,"/vaddr":6443869152,"@id":"NgcGetKeyImplType"}
+{"/rva":1418208,"/size":96,"/vaddr":6443869152,"@id":"NgcGetKeyImplType"}
 {"/procedure_size":4,"/rva":608256,"/size":4,"/vaddr":6443059200,"@id":"NotifyServiceStatusChangeW"}
 {"/procedure_size":7,"/rva":811312,"/size":7,"/vaddr":6443262256,"@id":"OleFlushClipboard"}
 {"/procedure_size":4,"/rva":635840,"/size":4,"/vaddr":6443086784,"@id":"OshPvAlloc"}

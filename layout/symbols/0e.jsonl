@@ -89,7 +89,7 @@
 {"/rva":2639592,"/size":0,"/vaddr":6445090536,"@id":"??_C@_0CL@KIPPHGGB@RmGameModeReenableForRegistered@"}
 {"/rva":2627160,"/size":0,"/vaddr":6445078104,"@id":"??_C@_0CN@KKALAMCC@ProxyHelperClientUnregisterEven@"}
 {"/rva":2756456,"/size":0,"/vaddr":6445207400,"@id":"??_C@_0CO@LJOKCEDK@api?9ms?9win?9core?9winrt?9registrat@"}
-{"/rva":3203984,"/size":0,"/vaddr":6445654928,"@id":"??_C@_0GD@KCIDLACL@SXS?3?5?$CFs?5?9?5Failing?5thread?5create@"}
+{"/rva":3204192,"/size":0,"/vaddr":6445655136,"@id":"??_C@_0GD@KCIDLACL@SXS?3?5?$CFs?5?9?5Failing?5thread?5create@"}
 {"/rva":2634184,"/size":0,"/vaddr":6445085128,"@id":"??_C@_0L@BBFMBELK@SQLFreeEnv@"}
 {"/rva":2602296,"/size":0,"/vaddr":6445053240,"@id":"??_C@_0L@GICNPOEN@SaveDCImpl@"}
 {"/rva":2858584,"/size":0,"/vaddr":6445309528,"@id":"??_C@_0L@KADLMDIP@FwActivate@"}
@@ -103,7 +103,7 @@
 {"/rva":2601408,"/size":0,"/vaddr":6445052352,"@id":"??_C@_0P@NKKGFHPP@NtGdiStartPage@"}
 {"/rva":3167932,"/size":0,"/vaddr":6445618876,"@id":"??_C@_15DFIJNBIF@?$AAl?$AAz@"}
 {"/rva":3167348,"/size":0,"/vaddr":6445618292,"@id":"??_C@_15DGELOCF@?$AA1?$AAt@"}
-{"/rva":3198376,"/size":0,"/vaddr":6445649320,"@id":"??_C@_19HKELMMGB@?$AAA?$AAu?$AAt?$AAo@"}
+{"/rva":3198456,"/size":0,"/vaddr":6445649400,"@id":"??_C@_19HKELMMGB@?$AAA?$AAu?$AAt?$AAo@"}
 {"/rva":2494832,"/size":0,"/vaddr":6444945776,"@id":"??_C@_1IG@FLEJHJI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1184712,"/size":360,"/vaddr":6443635656,"@id":"?CheckIfExtensionExistsForUser@@YAJAEAVManager_NoThrow@Cache@StateRepository@@_JPEAXAEA_N@Z"}
 {"/rva":1434912,"/size":48,"/vaddr":6443885856,"@id":"?DrawGadgetTree@@YAHPEAUHGADGET__@@PEAUHDC__@@PEBUtagRECT@@I@Z"}

@@ -39,7 +39,7 @@
 {"/rva":3114752,"/size":0,"/vaddr":6445565696,"@id":"??_C@_0BJ@JADMEMOL@_WinStationShadowTarget2@"}
 {"/rva":2792776,"/size":0,"/vaddr":6445243720,"@id":"??_C@_0BJ@PFEICLA@ComPlusPartitionsEnabled@"}
 {"/rva":2574648,"/size":0,"/vaddr":6445025592,"@id":"??_C@_0BK@FMLAACDA@WinBioGetProtectionPolicy@"}
-{"/rva":3181256,"/size":0,"/vaddr":6445632200,"@id":"??_C@_0BK@MJDEBANA@GetStateFolder?5?$CFu?5size?5?$CFu@"}
+{"/rva":3181224,"/size":0,"/vaddr":6445632168,"@id":"??_C@_0BK@MJDEBANA@GetStateFolder?5?$CFu?5size?5?$CFu@"}
 {"/rva":2622080,"/size":0,"/vaddr":6445073024,"@id":"??_C@_0BK@NEINELHK@BaseDestroyVDMEnvironment@"}
 {"/rva":2940808,"/size":0,"/vaddr":6445391752,"@id":"??_C@_0BL@LDMKDBAL@I_NetNotifyNtdsDsaDeletion@"}
 {"/rva":2655008,"/size":0,"/vaddr":6445105952,"@id":"??_C@_0BM@KHPCJOCI@SHELL32_CDBurn_CloseSession@"}
@@ -324,5 +324,5 @@
 {"/rva":638448,"/size":0,"/vaddr":6443089392,"@id":"udat_formatForFields"}
 {"/rva":638640,"/size":32,"/vaddr":6443089584,"@id":"uenum_count"}
 {"/rva":638944,"/size":32,"/vaddr":6443089888,"@id":"uloc_toLanguageTag"}
-{"/rva":3273432,"/size":0,"/vaddr":6445724376,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":3274112,"/size":0,"/vaddr":6445725056,"@id":"ext-ms-win-kernelbase-processthread-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3273456,"/size":0,"/vaddr":6445724400,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3274136,"/size":0,"/vaddr":6445725080,"@id":"ext-ms-win-kernelbase-processthread-l1-1-0_NULL_THUNK_DATA_DLN"}

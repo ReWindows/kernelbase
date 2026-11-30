@@ -118,9 +118,9 @@
 {"/procedure_size":355,"/rva":45588,"/size":355,"/vaddr":6442496532,"@id":"ARI::DependencyMiniRepository::Open"}
 {"/rva":277488,"/size":64,"/vaddr":6442728432,"@id":"BaseSetLastNTError"}
 {"/rva":1028096,"/size":267,"/vaddr":6443479040,"@id":"BasepMoveFileCopyProgress"}
-{"/rva":3379480,"/size":0,"/vaddr":6445830424,"@id":"BasepTimerQueueInitFlag"}
+{"/rva":3379472,"/size":0,"/vaddr":6445830416,"@id":"BasepTimerQueueInitFlag"}
 {"/procedure_size":7,"/rva":614512,"/size":7,"/vaddr":6443065456,"@id":"CM_Free_Resource_Conflict_Handle"}
-{"/rva":2386656,"/size":0,"/vaddr":6444837600,"@id":"ClusterNameVars"}
+{"/rva":2386632,"/size":0,"/vaddr":6444837576,"@id":"ClusterNameVars"}
 {"/procedure_size":32,"/rva":1403248,"/size":32,"/vaddr":6443854192,"@id":"ClusterSharedVolumeClearBackupState"}
 {"/procedure_size":131,"/rva":577648,"/size":131,"/vaddr":6443028592,"@id":"Common::CryptoProvider::Create"}
 {"/rva":1408752,"/size":32,"/vaddr":6443859696,"@id":"CreateDispatcherQueueController"}
@@ -193,7 +193,7 @@
 {"/procedure_size":7,"/rva":698976,"/size":7,"/vaddr":6443149920,"@id":"WsRequestReply"}
 {"/rva":2406088,"/size":0,"/vaddr":6444857032,"@id":"__imp_DbgPrintEx"}
 {"/rva":762934,"/size":18,"/vaddr":6443213878,"@id":"__imp_load_BasepCheckWebBladeHashes"}
-{"/rva":3207080,"/size":0,"/vaddr":6445658024,"@id":"__pfnDliFailureHook2"}
+{"/rva":3207104,"/size":0,"/vaddr":6445658048,"@id":"__pfnDliFailureHook2"}
 {"/rva":2497312,"/size":0,"/vaddr":6444948256,"@id":"__sz_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}
 {"/rva":759392,"/size":0,"/vaddr":6443210336,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetPackageSecurityContext"}
 {"/rva":759392,"/size":0,"/vaddr":6443210336,"@id":"api_ms_win_appmodel_runtime_l1_1_1_PackageFamilyNameFromId"}

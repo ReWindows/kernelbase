@@ -15,7 +15,7 @@
 {"/rva":2809368,"/size":0,"/vaddr":6445260312,"@id":"??_C@_0BC@NIMBJPAO@SystemFunction011@"}
 {"/rva":3026000,"/size":0,"/vaddr":6445476944,"@id":"??_C@_0BD@BPHLHBNF@SHGetStockIconInfo@"}
 {"/rva":3027496,"/size":0,"/vaddr":6445478440,"@id":"??_C@_0BD@EJIHLEAI@SHCreateDataObject@"}
-{"/rva":3181664,"/size":0,"/vaddr":6445632608,"@id":"??_C@_0BD@JAKIBIBB@Persist?5?$CFu?5size?5?$CFu@"}
+{"/rva":3181696,"/size":0,"/vaddr":6445632640,"@id":"??_C@_0BD@JAKIBIBB@Persist?5?$CFu?5size?5?$CFu@"}
 {"/rva":2958728,"/size":0,"/vaddr":6445409672,"@id":"??_C@_0BD@KGDPHBCH@HBITMAP_UserSize64@"}
 {"/rva":2511280,"/size":0,"/vaddr":6444962224,"@id":"??_C@_0BE@DCINIFME@BiPtDisableWorkItem@"}
 {"/rva":2849776,"/size":0,"/vaddr":6445300720,"@id":"??_C@_0BE@IAMCOBAK@JetSetCurrentIndexW@"}
@@ -110,7 +110,7 @@
 {"/rva":759456,"/size":0,"/vaddr":6443210400,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAdtLogonIncrementPerUserAuditing@@YAXPEAU_TOKEN_AUDIT_POLICY@@PEAJ1@Z"}
 {"/rva":759456,"/size":0,"/vaddr":6443210400,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapReportClaimsAtLogonEvent@@YAXPEAX0PEAU_UNICODE_STRING@@1PEAU_LUID@@W4_SECURITY_LOGON_TYPE@@@Z"}
 {"/procedure_size":29,"/rva":1474304,"/size":29,"/vaddr":6443925248,"@id":"ASN1BEREncEoid"}
-{"/rva":3302741,"/size":0,"/vaddr":6445753685,"@id":"AcquireSRWLockShared"}
+{"/rva":3302773,"/size":0,"/vaddr":6445753717,"@id":"AcquireSRWLockShared"}
 {"/procedure_size":29,"/rva":1558240,"/size":29,"/vaddr":6444009184,"@id":"AddPrintProvidorW"}
 {"/procedure_size":29,"/rva":1380576,"/size":29,"/vaddr":6443831520,"@id":"AuditSetPerUserPolicy"}
 {"/procedure_size":29,"/rva":1396208,"/size":29,"/vaddr":6443847152,"@id":"AuthzGetInformationFromContext"}
@@ -339,4 +339,4 @@
 {"/rva":759360,"/size":0,"/vaddr":6443210304,"@id":"ext_ms_win_uxtheme_themes_l1_1_3_CloseThemeData"}
 {"/rva":704672,"/size":16,"/vaddr":6443155616,"@id":"sqlite3_column_value"}
 {"/rva":1517968,"/size":48,"/vaddr":6443968912,"@id":"tsfGetKeyState"}
-{"/rva":3270888,"/size":0,"/vaddr":6445721832,"@id":"wil_details_featureDescriptors_z"}
+{"/rva":3270912,"/size":0,"/vaddr":6445721856,"@id":"wil_details_featureDescriptors_z"}

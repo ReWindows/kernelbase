@@ -50,7 +50,7 @@
 {"/rva":2837208,"/size":0,"/vaddr":6445288152,"@id":"??_C@_0BJ@IFEGCHHD@NgcResetPinRetryAttempts@"}
 {"/rva":3128752,"/size":0,"/vaddr":6445579696,"@id":"??_C@_0BK@BBHIFJOE@MSMSecValidateL2UIRequest@"}
 {"/rva":3012360,"/size":0,"/vaddr":6445463304,"@id":"??_C@_0BK@GLLBJHG@SedEncUnlockProtectedDisk@"}
-{"/rva":3150328,"/size":0,"/vaddr":6445601272,"@id":"??_C@_0BK@ILJGHCCB@WHvEmulatorCreateEmulator@"}
+{"/rva":3150392,"/size":0,"/vaddr":6445601336,"@id":"??_C@_0BK@ILJGHCCB@WHvEmulatorCreateEmulator@"}
 {"/rva":3033592,"/size":0,"/vaddr":6445484536,"@id":"??_C@_0BK@MAJLKFCK@SLLoadApplicationPolicies@"}
 {"/rva":3007368,"/size":0,"/vaddr":6445458312,"@id":"??_C@_0BL@ELALIKHI@SamIValidateNewAccountName@"}
 {"/rva":3001152,"/size":0,"/vaddr":6445452096,"@id":"??_C@_0BL@LMELJOEH@SamrQueryInformationDomain@"}
@@ -62,7 +62,6 @@
 {"/rva":2824720,"/size":0,"/vaddr":6445275664,"@id":"??_C@_0BN@FHJABNEK@GetEnrollmentPartnerOpaqueID@"}
 {"/rva":3033560,"/size":0,"/vaddr":6445484504,"@id":"??_C@_0BN@FNBDJEBO@SLPersistApplicationPolicies@"}
 {"/rva":3060968,"/size":0,"/vaddr":6445511912,"@id":"??_C@_0BN@GCALCJJM@GetThreadDpiAwarenessContext@"}
-{"/rva":2807960,"/size":0,"/vaddr":6445258904,"@id":"??_C@_0BN@IGNLKJFL@NgcGetLogonDecryptionKeyName@"}
 {"/rva":2575536,"/size":0,"/vaddr":6445026480,"@id":"??_C@_0BO@DDFFOKPE@BluetoothFindBrowseGroupClose@"}
 {"/rva":2825032,"/size":0,"/vaddr":6445275976,"@id":"??_C@_0BO@DKNLPFAH@GatherAutoLogEventsFromMobile@"}
 {"/rva":3128528,"/size":0,"/vaddr":6445579472,"@id":"??_C@_0BO@HOGJPLGD@WFDCancelConnectorPairWithOOB@"}
@@ -285,7 +284,7 @@
 {"/rva":759504,"/size":0,"/vaddr":6443210448,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_EndBufferedPaint"}
 {"/rva":759504,"/size":0,"/vaddr":6443210448,"@id":"ext_ms_win_uxtheme_themes_l1_1_3_BufferedPaintUnInit"}
 {"/rva":1577992,"/size":0,"/vaddr":6444028936,"@id":"g_SbModuleTable_KernelBase"}
-{"/rva":3207092,"/size":0,"/vaddr":6445658036,"@id":"g_ulDelayLoad_Win32Error"}
+{"/rva":3207112,"/size":0,"/vaddr":6445658056,"@id":"g_ulDelayLoad_Win32Error"}
 {"/procedure_size":7,"/rva":710304,"/size":7,"/vaddr":6443161248,"@id":"ldap_searchA"}
 {"/rva":3489888,"/size":0,"/vaddr":6445940832,"@id":"ext-ms-onecore-appmodel-deployment-internal-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":3273064,"/size":0,"/vaddr":6445724008,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":3273088,"/size":0,"/vaddr":6445724032,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLN"}

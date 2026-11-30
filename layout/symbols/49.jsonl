@@ -190,13 +190,13 @@
 {"/procedure_size":7,"/rva":674880,"/size":7,"/vaddr":6443125824,"@id":"VpnClientPluginInstall"}
 {"/procedure_size":7,"/rva":707504,"/size":7,"/vaddr":6443158448,"@id":"WFDIsWiFiDirectRunningOnWiFiAdapter"}
 {"/procedure_size":16,"/rva":1569584,"/size":16,"/vaddr":6444020528,"@id":"WSDCreateOutboundAttachment"}
-{"/rva":3344118,"/size":0,"/vaddr":6445795062,"@id":"WakeAllConditionVariable"}
+{"/rva":3344150,"/size":0,"/vaddr":6445795094,"@id":"WakeAllConditionVariable"}
 {"/rva":1011600,"/size":16,"/vaddr":6443462544,"@id":"WerpNotifyLoadStringResource"}
 {"/procedure_size":7,"/rva":709008,"/size":7,"/vaddr":6443159952,"@id":"WlanQueryExtUIRequest"}
 {"/rva":1427104,"/size":16,"/vaddr":6443878048,"@id":"_DismCleanImage"}
 {"/rva":1427168,"/size":0,"/vaddr":6443878112,"@id":"_DismGetLastCBSSessionID"}
 {"/rva":3388912,"/size":0,"/vaddr":6445839856,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUexzkrUoryUlyquivUznwGEUkivxlnkOlyq@vcapi"}
-{"/rva":3271848,"/size":0,"/vaddr":6445722792,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernelbase_processthread_l1_1_2_dll"}
+{"/rva":3271872,"/size":0,"/vaddr":6445722816,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernelbase_processthread_l1_1_2_dll"}
 {"/rva":2410924,"/size":0,"/vaddr":6444861868,"@id":"__guard_fids_table"}
 {"/rva":3489840,"/size":0,"/vaddr":6445940784,"@id":"__imp_ConvertStringSidToSidW"}
 {"/rva":2408352,"/size":0,"/vaddr":6444859296,"@id":"__imp_NtResetWriteWatch"}
