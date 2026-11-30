@@ -8,6 +8,7 @@
 {"@id":"?EtwDynamicPropertiesError@ReservedForLocalUse@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG@Z","symbol_ids":["?EtwDynamicPropertiesError@ReservedForLocalUse@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG@Z"]}
 {"@id":"?GetAppContainerSidFromToken@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAPEAX@Z","symbol_ids":["?GetAppContainerSidFromToken@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAPEAX@Z"]}
 {"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ","symbol_ids":["?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DynamicDependency_LogPackageGraphChanges@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DynamicDependency_LogPackageGraphChanges@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?_SetStr@ShStrA@@AEAAJPEBGK@Z","symbol_ids":["?_SetStr@ShStrA@@AEAAJPEBGK@Z"]}
 {"@id":"AddRefActCtx","symbol_ids":["AddRefActCtx"]}
 {"@id":"CleanLocaleName","symbol_ids":["CleanLocaleName"]}

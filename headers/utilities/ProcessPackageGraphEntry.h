@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 15 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 16 member(s).
 namespace ARI {
 class ProcessPackageGraphEntry {
 public:
@@ -44,6 +44,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetAlternatePathForLoaderIsFirstPackageFamily@ProcessPackageGraphEntry@ARI@@QEAAX_N@Z
     void SetAlternatePathForLoaderIsFirstPackageFamily(bool);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetDependencyGraphId@ProcessPackageGraphEntry@ARI@@QEAAJPEBG@Z
+    long SetDependencyGraphId(unsigned short const *);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1ProcessPackageGraphEntry@ARI@@QEAA@XZ
     ~ProcessPackageGraphEntry();
