@@ -2,7 +2,7 @@
 {"@id":"?GetChars@Base64Encoding@Common@@SAJPEBEKPEAEKPEAK@Z","symbol_ids":["?GetChars@Base64Encoding@Common@@SAJPEBEKPEAEKPEAK@Z","Common::Base64Encoding::GetChars"]}
 {"@id":"?GetDevelopmentMode@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAH@Z","symbol_ids":["?GetDevelopmentMode@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAH@Z","AppXMiniRepository::GetDevelopmentMode"]}
 {"@id":"?PackageIdBasicFromFamilyName@Internal@ARI@@YAJPEBGIPEAIPEAE@Z","symbol_ids":["?PackageIdBasicFromFamilyName@Internal@ARI@@YAJPEBGIPEAIPEAE@Z","ARI::Internal::PackageIdBasicFromFamilyName"]}
-{"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z","symbol_ids":["?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z","StateChangeNotification::Register"]}
+{"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z","symbol_ids":["?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"]}
 {"@id":"AppXUpdatePackageCapabilities","symbol_ids":["AppXUpdatePackageCapabilities"]}
 {"@id":"BaseRegGetUserAndMachineClass","symbol_ids":["BaseRegGetUserAndMachineClass"]}
 {"@id":"CommandLineToArgvW","symbol_ids":["CommandLineToArgvW","GetLeapMonthOfLunarYear","IsDomainSandboxNeutral"]}

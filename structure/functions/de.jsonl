@@ -1,5 +1,5 @@
 {"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z","symbol_ids":["?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"]}
-{"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ","symbol_ids":["?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ","wil::details::LogStringPrintf"]}
+{"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ","symbol_ids":["?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"]}
 {"@id":"AppPolicyGetThreadInitializationType","symbol_ids":["AppPolicyGetThreadInitializationType"]}
 {"@id":"ConvertThreadToFiberEx","symbol_ids":["ConvertThreadToFiberEx"]}
 {"@id":"DisablePredefinedHandleTableForIndex","symbol_ids":["DisablePredefinedHandleTableForIndex"]}
