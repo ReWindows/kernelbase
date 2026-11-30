@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":506608,"/size":128,"@id":"__tailMerge_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437520,"/size":64,"@id":"_initterm_e"}
 {"/cfg_edges":[],"/instructions":[],"/rva":767436,"/size":5,"@id":"`anonymous namespace'::FindFileHandle::~FindFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509600,"/size":32,"@id":"ext_ms_onecore_comp_dwmmonitor_l1_1_0_DwmMonitorExtInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509664,"/size":32,"@id":"ext_ms_onecore_comp_dwmmonitor_l1_1_0_DwmMonitorExtInitialize"}

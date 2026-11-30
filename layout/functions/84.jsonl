@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":836432,"/size":120,"@id":"BaseRegUnLoadKeyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":815628,"/size":84,"@id":"BasepGetConsoleHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223456,"/size":752,"@id":"FindNLSStringEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517856,"/size":10,"@id":"GetApplicationURL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516800,"/size":10,"@id":"GetApplicationURL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475392,"/size":80,"@id":"GetCachedSigningLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823840,"/size":128,"@id":"GetDiskFreeSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172708,"/size":1084,"@id":"GetVolumePathNameInternalW"}

@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":663184,"/size":192,"@id":"UrlApplySchemeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286340,"/size":168,"@id":"_ExtractVersionResource16WByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511424,"/size":32,"@id":"__imp_load_TermsrvSetValueKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509920,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_ChangeServiceConfig2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509104,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_ChangeServiceConfig2A"}
