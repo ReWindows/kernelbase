@@ -15,4 +15,3 @@
 {"@id":"InstallPrinterDriverFromPackageW","symbol_ids":["InstallPrinterDriverFromPackageW","IsUrlCacheEntryExpiredA","IsUrlCacheEntryExpiredW"]}
 {"@id":"ReadSettingsCache","symbol_ids":["ReadSettingsCache"]}
 {"@id":"TzSpecificLocalTimeToSystemTime","symbol_ids":["TzSpecificLocalTimeToSystemTime"]}
-{"@id":"_GetMuiStringCacheID","symbol_ids":["_GetMuiStringCacheID"]}
