@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":772144,"/size":148,"@id":"?FormatArchitecture@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772128,"/size":148,"@id":"?FormatArchitecture@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258812,"/size":32,"@id":"?StringCchCatW@CommonHelper@@SA?BJPEAGIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288944,"/size":209,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447424,"/size":48,"@id":"AddSIDToBoundaryDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514592,"/size":7,"@id":"BSTR_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514640,"/size":7,"@id":"BSTR_UserUnmarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214156,"/size":68,"@id":"BasepRemoteFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683148,"/size":188,"@id":"GetConstructedLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54232,"/size":552,"@id":"GetDynamicTimeZoneInformationCacheForYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429024,"/size":352,"@id":"GetQueuedCompletionStatusEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520873,"/size":29,"@id":"GlobalFree$fin$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792128,"/size":108,"@id":"PerfpDuplicateString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792112,"/size":108,"@id":"PerfpDuplicateString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420976,"/size":28,"@id":"ULongLongAdd"}

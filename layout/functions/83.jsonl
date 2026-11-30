@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":450308,"/size":204,"@id":"BasepSetProcessPriorities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461776,"/size":12,"@id":"CalculateAspectRatio"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89280,"/size":100,"@id":"CharUpperBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723328,"/size":36,"@id":"CompareStringsCaseInsensitive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843728,"/size":32,"@id":"CreateDUIWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723312,"/size":36,"@id":"CompareStringsCaseInsensitive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843712,"/size":32,"@id":"CreateDUIWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242992,"/size":192,"@id":"GetApplicationUserModelId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712576,"/size":140,"@id":"GetCurrencyFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712560,"/size":140,"@id":"GetCurrencyFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211008,"/size":48,"@id":"GetLengthSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488304,"/size":140,"@id":"PcwSendStatelessNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33936,"/size":80,"@id":"PcwSetQueryItemUserData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125536,"/size":88,"@id":"RestrictRegType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847968,"/size":15,"@id":"RpcServerUnsubscribeForNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847824,"/size":15,"@id":"RpcServerUnsubscribeForNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500000,"/size":32,"@id":"__imp_load_BaseRegDeleteKeyEx"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":85136,"/size":286,"@id":"?GetEscapeStringSize@@YAHPEBGKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75308,"/size":64,"@id":"?IsDrive@@YAHPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797672,"/size":232,"@id":"ConverStringWithHeapAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797656,"/size":232,"@id":"ConverStringWithHeapAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382272,"/size":48,"@id":"DuplicateToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478288,"/size":48,"@id":"EnumSystemLocalesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642968,"/size":88,"@id":"FilterCorruptedModuleException"}
@@ -9,12 +9,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":449084,"/size":148,"@id":"GetTwoDigitYearInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458192,"/size":320,"@id":"IsTIFileDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427312,"/size":112,"@id":"OpenPrivateNamespaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742592,"/size":112,"@id":"PathAppendA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750864,"/size":96,"@id":"RegDeleteKeyValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848480,"/size":24,"@id":"SHBindToFolderIDListParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":788960,"/size":80,"@id":"SetIsDeveloperModeEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742576,"/size":112,"@id":"PathAppendA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750848,"/size":96,"@id":"RegDeleteKeyValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848320,"/size":24,"@id":"SHBindToFolderIDListParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788944,"/size":80,"@id":"SetIsDeveloperModeEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667376,"/size":96,"@id":"StrSpnW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492976,"/size":32,"@id":"WTSIsServerContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501888,"/size":32,"@id":"__imp_load_GetDateFormatWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507856,"/size":32,"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507888,"/size":32,"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508720,"/size":32,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference"}

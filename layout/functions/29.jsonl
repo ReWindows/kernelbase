@@ -1,15 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204508,"/size":54,"@id":"?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795616,"/size":64,"@id":"AddAuditAccessAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795600,"/size":64,"@id":"AddAuditAccessAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326780,"/size":500,"@id":"BaseRegNotifyClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320944,"/size":32,"@id":"EnumUILanguagesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684112,"/size":48,"@id":"GetPtrCalData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684096,"/size":48,"@id":"GetPtrCalData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312736,"/size":184,"@id":"Internal_EnumTimeFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477936,"/size":96,"@id":"IsCharAlphaNumericW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168228,"/size":92,"@id":"LocaleNameIsSafe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741392,"/size":80,"@id":"PathIsUNCServerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741376,"/size":80,"@id":"PathIsUNCServerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21824,"/size":240,"@id":"PsmEqualApplication"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473888,"/size":48,"@id":"SetProcessPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822896,"/size":64,"@id":"SetThreadDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822880,"/size":64,"@id":"SetThreadDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472240,"/size":48,"@id":"SetThreadpoolThreadMinimum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821248,"/size":544,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776692,"/size":146,"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821232,"/size":544,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776676,"/size":146,"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"}

@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":266784,"/size":196,"@id":"?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24380,"/size":208,"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199264,"/size":240,"@id":"AppXGetPackageSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707216,"/size":68,"@id":"CheckAndGetTheString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707200,"/size":68,"@id":"CheckAndGetTheString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323656,"/size":232,"@id":"DeleteAllKeyValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61360,"/size":160,"@id":"GetDeviceDriverBaseNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185352,"/size":204,"@id":"MakeLocHashNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718800,"/size":104,"@id":"NlsClearAndSpinCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741568,"/size":16,"@id":"PathMatchSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789680,"/size":96,"@id":"PcwClearCounterSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718784,"/size":104,"@id":"NlsClearAndSpinCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741552,"/size":16,"@id":"PathMatchSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789664,"/size":96,"@id":"PcwClearCounterSetSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403200,"/size":144,"@id":"SHRegOpenUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404640,"/size":96,"@id":"StrRChrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500672,"/size":32,"@id":"__imp_load_BaseDumpAppcompatCacheWorker"}

@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":785752,"/size":336,"@id":"?CreateMappingsRegistryKey@AppContainerRegistration@@CAJAEAVRegistryKey@Common@@PEBGPEAXPEAV23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785736,"/size":336,"@id":"?CreateMappingsRegistryKey@AppContainerRegistration@@CAJAEAVRegistryKey@Common@@PEBGPEAXPEAV23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259832,"/size":256,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470816,"/size":16,"@id":"GetOEMCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684256,"/size":92,"@id":"GetPtrCalDataByEra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684240,"/size":92,"@id":"GetPtrCalDataByEra"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24008,"/size":40,"@id":"NlsGetEtwStringByteSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675584,"/size":192,"@id":"PathCreateFromUrlAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731008,"/size":64,"@id":"ReadConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730992,"/size":64,"@id":"ReadConsoleOutputAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24608,"/size":68,"@id":"RegisterStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439724,"/size":160,"@id":"SortGetToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666496,"/size":112,"@id":"StrChrNIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35800,"/size":128,"@id":"Template_qjj"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679312,"/size":240,"@id":"UrlIsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851920,"/size":20,"@id":"WdiGetQueuedResolutionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851872,"/size":20,"@id":"WdiGetQueuedResolutionId"}

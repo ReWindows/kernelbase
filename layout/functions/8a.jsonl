@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":254152,"/size":325,"@id":"?GetStagedPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":765560,"/size":120,"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765544,"/size":120,"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75724,"/size":88,"@id":"?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240304,"/size":144,"@id":"DeleteStateContainerValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516016,"/size":6,"@id":"EapTls_SaveUserCredentials"}
@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":316656,"/size":80,"@id":"PssWalkMarkerFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316920,"/size":252,"@id":"PsspValidateWin32WalkMarker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67280,"/size":432,"@id":"SHLoadIndirectStringInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812488,"/size":116,"@id":"SaveProcessHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812472,"/size":116,"@id":"SaveProcessHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500256,"/size":32,"@id":"__imp_load_BaseRegUnLoadKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510992,"/size":32,"@id":"__imp_load_BasepPostSuccessAppXExtension"}

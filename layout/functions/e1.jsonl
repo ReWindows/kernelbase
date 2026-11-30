@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":719220,"/size":1312,"@id":"BuildCalEraFromReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730080,"/size":608,"@id":"CreateConsoleScreenBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719204,"/size":1312,"@id":"BuildCalEraFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730064,"/size":608,"@id":"CreateConsoleScreenBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351248,"/size":1272,"@id":"CreateRemoteThreadEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":754112,"/size":80,"@id":"EnumPageFilesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754096,"/size":80,"@id":"EnumPageFilesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331160,"/size":148,"@id":"EnumSubtreeStateCopyKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64064,"/size":180,"@id":"GetTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96656,"/size":352,"@id":"LCMapStringW"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":397952,"/size":128,"@id":"VirtualAllocExNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510704,"/size":32,"@id":"__imp_load_BasepProcessInvalidImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520364,"/size":32,"@id":"`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508592,"/size":32,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508624,"/size":32,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath"}
