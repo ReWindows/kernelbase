@@ -28,6 +28,7 @@
 {"@id":"DxcCreateInstance","symbol_ids":["DxcCreateInstance"]}
 {"@id":"EventWriteString","symbol_ids":["EventWriteString"]}
 {"@id":"FaxSetRoutingInfoA","symbol_ids":["FaxSetRoutingInfoA"]}
+{"@id":"Feature_2087129403__private_IsEnabledDeviceUsage","symbol_ids":["Feature_2087129403__private_IsEnabledDeviceUsage"]}
 {"@id":"FreeGameConfigStoreClient","symbol_ids":["FreeGameConfigStoreClient"]}
 {"@id":"GetDebug","symbol_ids":["GetDebug"]}
 {"@id":"GetFileAttributesExA","symbol_ids":["GetFileAttributesExA"]}

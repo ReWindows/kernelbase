@@ -52,7 +52,6 @@
 {"@id":"SHGetViewStatePropertyBag","symbol_ids":["SHGetViewStatePropertyBag"]}
 {"@id":"SHSetFolderPathW","symbol_ids":["SHSetFolderPathW"]}
 {"@id":"SamEnumerateUsersInDomain2","symbol_ids":["SamEnumerateUsersInDomain2"]}
-{"@id":"SidKeyDebugTraceError","symbol_ids":["SidKeyDebugTraceError"]}
 {"@id":"StringCchCatExW","symbol_ids":["StringCchCatExW"]}
 {"@id":"TetheringSettingsResetSettingToDefaultGlobal","symbol_ids":["TetheringSettingsResetSettingToDefaultGlobal"]}
 {"@id":"ToplGetSpanningTreeEdgesForVtx","symbol_ids":["ToplGetSpanningTreeEdgesForVtx"]}
@@ -65,6 +64,7 @@
 {"@id":"eglCreatePbufferFromClientBuffer","symbol_ids":["eglCreatePbufferFromClientBuffer"]}
 {"@id":"memcpy_s#1","symbol_ids":["memcpy_s"]}
 {"@id":"myNetLogonUser","symbol_ids":["myNetLogonUser"]}
+{"@id":"sqlite3_set_clientdata","symbol_ids":["sqlite3_set_clientdata"]}
 {"@id":"u_strToLower","symbol_ids":["u_strToLower","u_strToUpper"]}
 {"@id":"ubrk_openBinaryRules","symbol_ids":["ubrk_openBinaryRules"]}
 {"@id":"ufieldpositer_open","symbol_ids":["ufieldpositer_open"]}

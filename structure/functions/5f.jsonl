@@ -35,6 +35,7 @@
 {"@id":"MsiMessageBoxW","symbol_ids":["MsiMessageBoxW"]}
 {"@id":"OpenStateAtom","symbol_ids":["OpenStateAtom"]}
 {"@id":"PSPropertyBag_ReadDWORD","symbol_ids":["PSPropertyBag_ReadDWORD"]}
+{"@id":"ParseResourceStringInfo","symbol_ids":["ParseResourceStringInfo"]}
 {"@id":"PathFindNextComponentA","symbol_ids":["PathFindNextComponentA"]}
 {"@id":"PcwDisconnectCounterSet","symbol_ids":["PcwDisconnectCounterSet"]}
 {"@id":"PhoneFreeCallInfo","symbol_ids":["PhoneFreeCallInfo"]}

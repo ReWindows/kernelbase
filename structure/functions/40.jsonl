@@ -60,6 +60,6 @@
 {"@id":"glGetProgramInfoLog","symbol_ids":["glGetProgramInfoLog","glGetShaderInfoLog","glGetShaderSource"]}
 {"@id":"glUniform2f","symbol_ids":["glUniform2f"]}
 {"@id":"ldap_value_freeW","symbol_ids":["ldap_value_freeW"]}
-{"@id":"sqlite3_limit","symbol_ids":["sqlite3_limit"]}
+{"@id":"sqlite3_limit","symbol_ids":["sqlite3_limit","sqlite3_setlk_timeout"]}
 {"@id":"timeSetEvent","symbol_ids":["timeSetEvent"]}
 {"@id":"ucurr_getName","symbol_ids":["ucurr_getName"]}
