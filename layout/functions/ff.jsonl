@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":281868,"/size":128,"@id":"?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224144,"/size":160,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284972,"/size":128,"@id":"?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227248,"/size":160,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105040,"/size":1520,"@id":"CompareStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271468,"/size":504,"@id":"EnumStateCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274572,"/size":504,"@id":"EnumStateCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58272,"/size":72,"@id":"GetErrorMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736720,"/size":224,"@id":"GetMappedFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734912,"/size":224,"@id":"GetMappedFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62256,"/size":316,"@id":"PathAllocCombine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388032,"/size":32,"@id":"ULongLongMult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391136,"/size":32,"@id":"ULongLongMult"}

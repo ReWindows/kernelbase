@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":415280,"/size":224,"@id":"DisconnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470272,"/size":400,"@id":"GetSystemTimes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708320,"/size":48,"@id":"ReadConsoleInputExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125728,"/size":416,"@id":"ReadFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343664,"/size":120,"@id":"SetConsoleInputExeNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479376,"/size":64,"@id":"SetPrivateObjectSecurityEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826656,"/size":64,"@id":"WTSCreateListenerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484560,"/size":32,"@id":"__imp_load_RemoteRegEnumKeyWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418384,"/size":224,"@id":"DisconnectNamedPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473376,"/size":400,"@id":"GetSystemTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706512,"/size":48,"@id":"ReadConsoleInputExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128832,"/size":416,"@id":"ReadFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346768,"/size":120,"@id":"SetConsoleInputExeNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482480,"/size":64,"@id":"SetPrivateObjectSecurityEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825136,"/size":32,"@id":"WTSCreateListenerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487664,"/size":32,"@id":"__imp_load_RemoteRegEnumKeyWrapper"}
