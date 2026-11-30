@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":974616,"/size":192,"@id":"?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_METADATA@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585608,"/size":40,"@id":"?zInternalRelatedId@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_TlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEBAPEBU_GUID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494876,"/size":72,"@id":"AppModelPolicy_GetProcessPolicy_ImplicitPackageBreakaway"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1050860,"/size":76,"@id":"BasepGetLatestName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1051116,"/size":76,"@id":"BasepGetLatestName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206128,"/size":256,"@id":"CharLowerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518784,"/size":192,"@id":"CreateStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557024,"/size":112,"@id":"GetConsoleCursorInfo"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":97712,"/size":386,"@id":"?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":789536,"/size":96,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263788,"/size":188,"@id":"BasepSelectReadyChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061216,"/size":48,"@id":"FaxFreeSenderInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061472,"/size":48,"@id":"FaxFreeSenderInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87624,"/size":88,"@id":"GetRcConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56236,"/size":128,"@id":"RtlStringCchPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920064,"/size":48,"@id":"SetProtocolProperty"}

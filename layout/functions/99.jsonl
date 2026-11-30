@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":124296,"/size":464,"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528832,"/size":59,"@id":"?Unsubscribe@StateChangeNotification@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1068000,"/size":32,"@id":"AcquireIAMKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1068256,"/size":32,"@id":"AcquireIAMKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":985728,"/size":16,"@id":"BaseGetConsoleReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":983840,"/size":160,"@id":"GetConsoleAliasesLengthInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522304,"/size":144,"@id":"OpenState"}

@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":492560,"/size":32,"@id":"MapGenericMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1005616,"/size":48,"@id":"MapUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1032716,"/size":172,"@id":"StringCbCopyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067280,"/size":19,"@id":"TdhGetPropertySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067536,"/size":19,"@id":"TdhGetPropertySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":976616,"/size":329,"@id":"WerpGetRecoveryRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540464,"/size":5,"@id":"htonl"}

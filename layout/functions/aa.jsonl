@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":844144,"/size":68,"@id":"InitJapaneseEraStruct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519316,"/size":508,"@id":"IsFileOwnedByTrustedInstaller"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437664,"/size":48,"@id":"IsValidAcl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1058416,"/size":35,"@id":"PerfStartProviderEx#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066496,"/size":11,"@id":"SHPackDispParams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061264,"/size":48,"@id":"ext_ms_win_dx_d3dkmt_dxcore_l1_1_0_D3DKMTAbandonSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1058672,"/size":35,"@id":"PerfStartProviderEx#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066752,"/size":11,"@id":"SHPackDispParams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061520,"/size":48,"@id":"ext_ms_win_dx_d3dkmt_dxcore_l1_1_0_D3DKMTAbandonSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586295,"/size":12,"@id":"memcpy"}

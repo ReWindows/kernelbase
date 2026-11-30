@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":80780,"/size":52,"@id":"?EnsureCapacity@Key_NoThrow@Cache@StateRepository@@QEAAJ_K_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":974424,"/size":192,"@id":"?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_DUMP_COLLECTION@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1049348,"/size":268,"@id":"BaseSetNameInReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1049604,"/size":268,"@id":"BaseSetNameInReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538896,"/size":9,"@id":"CM_Is_Dock_Station_Present"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1063168,"/size":31,"@id":"DsGetDcNextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063424,"/size":31,"@id":"DsGetDcNextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235160,"/size":136,"@id":"GetLocHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517600,"/size":16,"@id":"GetUnicodeStringToEightBitStringRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70288,"/size":28,"@id":"IsTimeZoneRedirectionEnabled"}

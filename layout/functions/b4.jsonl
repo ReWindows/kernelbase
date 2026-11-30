@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":262928,"/size":304,"@id":"CreateEventA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539808,"/size":6,"@id":"CurrentDateTimeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447280,"/size":100,"@id":"DelayLoadFailureHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1058128,"/size":15,"@id":"ElfRegisterEventSourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1058384,"/size":15,"@id":"ElfRegisterEventSourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807088,"/size":96,"@id":"EnumDateFormatsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597589,"/size":34,"@id":"GetFileVersionInfoByHandle$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586048,"/size":21,"@id":"InternalGetAppliedGDIGammaRamp"}

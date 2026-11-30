@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":241712,"/size":304,"@id":"GetStringTypeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81600,"/size":152,"@id":"GetTimeZoneInformationForYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48312,"/size":100,"@id":"InitializeCtrlHandling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1044560,"/size":176,"@id":"IsApiSetImplemented"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044816,"/size":176,"@id":"IsApiSetImplemented"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540048,"/size":10,"@id":"RegisterForNetworkChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502240,"/size":380,"@id":"SetPriorityClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":961120,"/size":16,"@id":"StmDeinitialize"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1007328,"/size":176,"@id":"VirtualAlloc2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":840520,"/size":304,"@id":"WriteRegistryFailureEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55872,"/size":364,"@id":"_OpenMuiStringCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069696,"/size":19,"@id":"midiOutOpen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069952,"/size":19,"@id":"midiOutOpen"}

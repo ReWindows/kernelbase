@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":935184,"/size":28,"@id":"??$DeallocateArray@PEBG@Common@@YAXPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":885252,"/size":68,"@id":"?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12012,"/size":52,"@id":"?Reset@ShStrA@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1056772,"/size":276,"@id":"BaseRegQueryMultipleClassKeyValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1057028,"/size":276,"@id":"BaseRegQueryMultipleClassKeyValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363556,"/size":1480,"@id":"BasepCopyAlternateDataStreams"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462544,"/size":48,"@id":"InitializeSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1023888,"/size":32,"@id":"QueryInterruptTime"}

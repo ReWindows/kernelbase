@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":424480,"/size":352,"@id":"MapViewOfFileExNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852704,"/size":64,"@id":"QueryThreadpoolStackInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":872160,"/size":112,"@id":"RegDeleteTreeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1065856,"/size":19,"@id":"SHBindToParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066112,"/size":19,"@id":"SHBindToParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":985296,"/size":176,"@id":"SetConsoleNumberOfCommandsInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":771792,"/size":128,"@id":"StrCatChainW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":917216,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}

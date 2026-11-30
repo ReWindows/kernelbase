@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":446640,"/size":640,"@id":"GetTempPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525648,"/size":32,"@id":"HeapLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403600,"/size":64,"@id":"ResetWriteWatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1056224,"/size":60,"@id":"StringStartsWith"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1056480,"/size":60,"@id":"StringStartsWith"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55596,"/size":276,"@id":"_ParseSourceString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":742832,"/size":16,"@id":"_TlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567485,"/size":18,"@id":"__imp_load_QueryActCtxWWorker"}

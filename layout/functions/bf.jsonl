@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":940856,"/size":193,"@id":"<lambda_e5ff25e01e0041ec71627f397b1b62de>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":787808,"/size":12,"@id":"?DebugBreak@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":972860,"/size":524,"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1060480,"/size":21,"@id":"BigStrcat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060736,"/size":21,"@id":"BigStrcat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478152,"/size":104,"@id":"CheckForPackageRequiringLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465872,"/size":256,"@id":"DisconnectNamedPipe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438368,"/size":416,"@id":"GetSystemTimes"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":151984,"/size":400,"@id":"ReadFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427984,"/size":144,"@id":"SetConsoleInputExeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":998064,"/size":68,"@id":"SetPrivateObjectSecurityEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1070144,"/size":48,"@id":"WTSCreateListenerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1070400,"/size":48,"@id":"WTSCreateListenerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":980472,"/size":400,"@id":"WerpRegisterDumpCollection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":980924,"/size":574,"@id":"WerpRegisterMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":994140,"/size":164,"@id":"_CreateHandle"}

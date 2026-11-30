@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":899700,"/size":40,"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95200,"/size":918,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852656,"/size":48,"@id":"BasepTpIoCleanupCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067872,"/size":15,"@id":"CreateURLMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1068128,"/size":15,"@id":"CreateURLMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":999088,"/size":48,"@id":"EnumResourceTypesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":811952,"/size":1184,"@id":"FoldStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":774480,"/size":80,"@id":"IsCharSpaceA"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173600,"/size":672,"@id":"LocalBaseRegEnumKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537872,"/size":7,"@id":"MSOOBE_DisplayUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514416,"/size":112,"@id":"QuirkIsEnabledForPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069408,"/size":20,"@id":"WerUICreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069664,"/size":20,"@id":"WerUICreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571440,"/size":32,"@id":"api_ms_win_ham_apphistory_l1_1_0_HamQueryApplicationUsageInfo"}

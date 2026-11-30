@@ -12,8 +12,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":373504,"/size":80,"@id":"GetWindowsDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362944,"/size":560,"@id":"GlobalAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69988,"/size":172,"@id":"LocalFileTimeToLocalSystemTimeInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1058944,"/size":43,"@id":"QueryBatteryData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059200,"/size":43,"@id":"QueryBatteryData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":997920,"/size":80,"@id":"SetCachedSigningLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1036400,"/size":160,"@id":"SetComputerNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036656,"/size":160,"@id":"SetComputerNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347096,"/size":56,"@id":"StateObjectListRemove"}
 {"/cfg_edges":[],"/instructions":[],"/rva":750432,"/size":16,"@id":"WerGetFlags"}

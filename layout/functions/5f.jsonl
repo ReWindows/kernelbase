@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1059728,"/size":15,"@id":"CoInternetCreateSecurityManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059984,"/size":15,"@id":"CoInternetCreateSecurityManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129104,"/size":64,"@id":"GetFullPathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87392,"/size":232,"@id":"GetMunResourceModuleForEnumIfExist"}
 {"/cfg_edges":[],"/instructions":[],"/rva":918976,"/size":64,"@id":"GetPackageResourcesContext"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":165328,"/size":1648,"@id":"RegGetValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416848,"/size":160,"@id":"SetThreadInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852768,"/size":56,"@id":"SetThreadpoolStackInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066784,"/size":21,"@id":"UrlCombineA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067040,"/size":21,"@id":"UrlCombineA#1"}

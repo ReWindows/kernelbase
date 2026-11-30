@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":355104,"/size":160,"@id":"AppContainerLookupDisplayNameMrtReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407920,"/size":320,"@id":"BasepAdjustObjectAttributesForPrivateNamespace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513456,"/size":48,"@id":"CreateTimerQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1057984,"/size":41,"@id":"CryptEnumProvidersA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1058240,"/size":41,"@id":"CryptEnumProvidersA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408716,"/size":484,"@id":"EnumProcessModulesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345680,"/size":56,"@id":"EnumStateDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":916336,"/size":16,"@id":"FormatApplicationUserModelIdA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1064752,"/size":11,"@id":"GenerateUserModeServiceName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1055744,"/size":44,"@id":"GetLookasidePathBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1065008,"/size":11,"@id":"GenerateUserModeServiceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1056000,"/size":44,"@id":"GetLookasidePathBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208240,"/size":752,"@id":"GetSortNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483232,"/size":64,"@id":"RegKrnGetClassesEnumTableAddressInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":779136,"/size":180,"@id":"SHRegGetBoolUSValueA"}

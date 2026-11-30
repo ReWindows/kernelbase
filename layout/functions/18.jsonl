@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":130156,"/size":132,"@id":"?BuildQuery@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308496,"/size":134,"@id":"?IsLockdownSKU@@YAJPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327428,"/size":1007,"@id":"?OpenAppContainerKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1057360,"/size":28,"@id":"AbortPrinter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1057616,"/size":28,"@id":"AbortPrinter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":756136,"/size":236,"@id":"BasepDisableLocalFileBuffering"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263720,"/size":68,"@id":"BasepIsCopyCancelled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43332,"/size":164,"@id":"GetConsoleInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067344,"/size":9,"@id":"GetCustomAccentTopRatio"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1068528,"/size":48,"@id":"GetCustomColorSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067600,"/size":9,"@id":"GetCustomAccentTopRatio"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1068784,"/size":48,"@id":"GetCustomColorSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543232,"/size":48,"@id":"PerfStopProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066144,"/size":21,"@id":"Shell_GetImageLists"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066400,"/size":21,"@id":"Shell_GetImageLists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4288,"/size":88,"@id":"UrlHashA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567575,"/size":18,"@id":"__imp_load_ActivateActCtxWorker"}

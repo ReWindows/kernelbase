@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":536832,"/size":6,"@id":"?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303460,"/size":127,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411744,"/size":176,"@id":"FlushInstructionCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059344,"/size":32,"@id":"GetDefaultPartitionForSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059600,"/size":32,"@id":"GetDefaultPartitionForSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20816,"/size":112,"@id":"GetPackagePropertyString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489184,"/size":80,"@id":"GetTimeFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592048,"/size":32,"@id":"GlobalFree$filt$1"}

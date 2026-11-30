@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":935012,"/size":172,"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBG0K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":896192,"/size":188,"@id":"?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45668,"/size":128,"@id":"BaseNlsThreadCleanup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059632,"/size":24,"@id":"CoreUICallCreateConversationHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059888,"/size":24,"@id":"CoreUICallCreateConversationHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365280,"/size":112,"@id":"DuplicateHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1008144,"/size":16,"@id":"GetAdjustObjectAttributesForPrivateNamespaceRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574696,"/size":84,"@id":"IsBrokeredOpenCommPortPresent"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":533696,"/size":80,"@id":"VerifyApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562828,"/size":140,"@id":"__report_securityfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571072,"/size":32,"@id":"api_ms_win_core_file_ansi_l2_1_0_CreateSymbolicLinkA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069664,"/size":11,"@id":"mciGetErrorStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069920,"/size":11,"@id":"mciGetErrorStringW"}

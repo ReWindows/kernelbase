@@ -7,11 +7,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":788980,"/size":28,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483696,"/size":96,"@id":"AppPolicyGetProcessTerminationMethod"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749472,"/size":80,"@id":"DsUnBindW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1037408,"/size":287,"@id":"EnumSystemFirmwareTables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1041728,"/size":624,"@id":"GetVolumeInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1037664,"/size":287,"@id":"EnumSystemFirmwareTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1041984,"/size":624,"@id":"GetVolumeInformationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821500,"/size":480,"@id":"IgnoreCharacters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436528,"/size":208,"@id":"LocalLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1064880,"/size":27,"@id":"PropVariantToBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1065136,"/size":27,"@id":"PropVariantToBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413792,"/size":64,"@id":"QuirkIsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52664,"/size":72,"@id":"SkipPathTypeIndicator_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":845792,"/size":388,"@id":"UTF7ToUnicode"}

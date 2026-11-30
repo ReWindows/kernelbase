@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":546560,"/size":128,"@id":"PerfSetCounterRefValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1004752,"/size":64,"@id":"QueryOptionalDelayLoadedAPI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337984,"/size":280,"@id":"RegNotifyChangeKeyValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066528,"/size":34,"@id":"SHRegGetBoolUSValueW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059376,"/size":31,"@id":"StgConvertVariantToProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066784,"/size":34,"@id":"SHRegGetBoolUSValueW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059632,"/size":31,"@id":"StgConvertVariantToProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61512,"/size":196,"@id":"StringCchCopyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431680,"/size":96,"@id":"UnmapViewOfFile2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129744,"/size":176,"@id":"UrlCreateFromPathW"}

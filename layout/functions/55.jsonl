@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":974364,"/size":60,"@id":"?WerpStringOnlyContainsChars@@YAHPEBG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525888,"/size":128,"@id":"CloseStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466128,"/size":192,"@id":"ConnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1058256,"/size":50,"@id":"LookupAccountSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1058512,"/size":50,"@id":"LookupAccountSidA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":876160,"/size":336,"@id":"RegRestoreKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":976945,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573265,"/size":139,"@id":"__imp_load_BasepReleaseAppXContext"}

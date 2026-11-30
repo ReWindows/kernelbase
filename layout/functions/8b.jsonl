@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":445356,"/size":84,"@id":"BasepCreateDefaultTimerQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422828,"/size":260,"@id":"BasepFillUEFInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069472,"/size":17,"@id":"BrandingLoadString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069728,"/size":17,"@id":"BrandingLoadString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595912,"/size":158,"@id":"CopyOffloadGetVolumeName$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593259,"/size":102,"@id":"CreateProcessInternalW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346344,"/size":240,"@id":"EnumTableClear"}

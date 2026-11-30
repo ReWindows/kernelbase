@@ -13,10 +13,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":856688,"/size":32,"@id":"PathUnExpandEnvStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350120,"/size":80,"@id":"QueryKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464912,"/size":112,"@id":"RemoveCtrlHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066576,"/size":56,"@id":"SHRegGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066832,"/size":56,"@id":"SHRegGetValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":771744,"/size":48,"@id":"StrCatBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773648,"/size":228,"@id":"StrTrimA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1045888,"/size":432,"@id":"TerminateProcessOnMemoryExhaustion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1046144,"/size":432,"@id":"TerminateProcessOnMemoryExhaustion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402448,"/size":112,"@id":"VirtualAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586120,"/size":139,"@id":"__GSHandlerCheck_SEH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564813,"/size":19,"@id":"__imp_load_BaseRegCreateKey"}

@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":813208,"/size":8196,"@id":"GetCharExpansion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":882896,"/size":176,"@id":"GetModuleBaseNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920000,"/size":64,"@id":"GetProtocolProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1064048,"/size":19,"@id":"GetSFGAOFlagsStringsFromAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1043568,"/size":64,"@id":"HeapQueryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1064304,"/size":19,"@id":"GetSFGAOFlagsStringsFromAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1043824,"/size":64,"@id":"HeapQueryInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566652,"/size":84,"@id":"IsQuirkGetData2WorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497016,"/size":356,"@id":"MakeConstructedLocaleFromHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409488,"/size":96,"@id":"PathUnquoteSpacesW"}

@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":321360,"/size":52,"@id":"?GetFullName@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540564,"/size":174,"@id":"?PathCchAddBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535808,"/size":32,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1048446,"/size":32,"@id":"BaseDllMapResourceIdA$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1048702,"/size":32,"@id":"BaseDllMapResourceIdA$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851796,"/size":124,"@id":"BasepIsRealtimeAllowed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144736,"/size":968,"@id":"GetDriveTypeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527388,"/size":276,"@id":"GetLCIDFromTransientLanguageKey"}

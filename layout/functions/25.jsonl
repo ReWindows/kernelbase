@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":148080,"/size":128,"@id":"CreateFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538096,"/size":10,"@id":"DirNotifyRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746000,"/size":64,"@id":"FreeGPOListInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1043632,"/size":208,"@id":"HeapSummary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1043888,"/size":208,"@id":"HeapSummary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":751152,"/size":160,"@id":"IsCharAlphaNumericA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60544,"/size":208,"@id":"IsValidLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472848,"/size":240,"@id":"SHRegWriteUSValueW"}

@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22060,"/size":261,"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJPEBU_GUID@@QEAX1PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14592,"/size":32,"@id":"AreAllAccessesGranted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059968,"/size":48,"@id":"DeviceCredentialAbortAuthentication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060224,"/size":48,"@id":"DeviceCredentialAbortAuthentication"}
 {"/cfg_edges":[],"/instructions":[],"/rva":991136,"/size":128,"@id":"GetConsoleHistoryInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412208,"/size":5,"@id":"GetCurrentProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510048,"/size":112,"@id":"GetEffectivePackageStatusForUserSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74020,"/size":240,"@id":"GetSortVersionHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489340,"/size":212,"@id":"GetTimeFormatInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823900,"/size":248,"@id":"GetWCDecomposedMBErr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067648,"/size":26,"@id":"IntlPercentEncodeNormalize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067904,"/size":26,"@id":"IntlPercentEncodeNormalize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1010752,"/size":80,"@id":"LoadEnclaveImageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537584,"/size":32,"@id":"MFllMulDiv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444288,"/size":32,"@id":"NlsGetCacheUpdateCount"}

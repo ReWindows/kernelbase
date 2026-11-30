@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":931552,"/size":32,"@id":"?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139236,"/size":27,"@id":"?ExtraSpaceIfNeeded@@YA_KW4PATHCCH_OPTIONS@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1058752,"/size":15,"@id":"ApphelpCheckShellObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059008,"/size":15,"@id":"ApphelpCheckShellObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508144,"/size":48,"@id":"BaseFormatTimeOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":828164,"/size":68,"@id":"ConvertGroupingWordsToInt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":828232,"/size":1848,"@id":"DoFormatCurrency"}
@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":595616,"/size":34,"@id":"LocalLock$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399328,"/size":512,"@id":"SHRegGetBoolUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":827960,"/size":64,"@id":"ValidateString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1070064,"/size":24,"@id":"WSDUriDecode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1070320,"/size":24,"@id":"WSDUriDecode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539936,"/size":10,"@id":"WebQueryHttpResponseVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574780,"/size":140,"@id":"__imp_load_BrokeredOpenCommPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589049,"/size":32,"@id":"`WerpCurrentPeb'::`1'::filt$0"}

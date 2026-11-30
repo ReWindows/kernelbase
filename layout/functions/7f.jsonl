@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":263976,"/size":24920,"@id":"BaseCopyStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1045088,"/size":76,"@id":"BasepIsDebugPortPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1045344,"/size":76,"@id":"BasepIsDebugPortPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67360,"/size":500,"@id":"ConvertTimeZoneMuiStrings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350804,"/size":256,"@id":"GetFixedKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496912,"/size":104,"@id":"GetLogicalProcessorInformationEx"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":512208,"/size":352,"@id":"SetFileSecurityW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1025136,"/size":80,"@id":"SetSystemTimeAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8176,"/size":96,"@id":"StrToIntA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066880,"/size":21,"@id":"UrlEscapeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067136,"/size":21,"@id":"UrlEscapeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536848,"/size":16,"@id":"u_errorName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067008,"/size":31,"@id":"wvnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067264,"/size":31,"@id":"wvnsprintfW"}

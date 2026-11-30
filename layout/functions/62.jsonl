@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1057856,"/size":48,"@id":"?EfsDllDplAppKeyCachingFeatureEnabled@@YAHPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930916,"/size":36,"@id":"?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1058112,"/size":48,"@id":"?EfsDllDplAppKeyCachingFeatureEnabled@@YAHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930916,"/size":44,"@id":"?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132180,"/size":220,"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423280,"/size":288,"@id":"ConvertThreadToFiber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400608,"/size":432,"@id":"GetModuleFileNameExW"}
@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":48152,"/size":160,"@id":"InitExeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507204,"/size":28,"@id":"IsNeutralLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535184,"/size":576,"@id":"IsWellKnownSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1053632,"/size":56,"@id":"LocalBaseRegQueryMultipleValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1053888,"/size":56,"@id":"LocalBaseRegQueryMultipleValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":906184,"/size":215,"@id":"LogRuntimePackageFamilyRegistryCorruptCannotRepair"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537744,"/size":31,"@id":"LsFetchAppendToCurrentSubline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":958828,"/size":108,"@id":"McTemplateU0qj"}

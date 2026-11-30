@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":521008,"/size":96,"@id":"FlushViewOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295340,"/size":148,"@id":"GET_CP_HASH_NODE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536752,"/size":6,"@id":"GdipAddPathArcI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1033728,"/size":80,"@id":"GetCompressedFileSizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033984,"/size":80,"@id":"GetCompressedFileSizeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844212,"/size":96,"@id":"IsValidDate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543484,"/size":228,"@id":"PerfpCloseCounterSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":961696,"/size":84,"@id":"StmpCopyTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511696,"/size":208,"@id":"SubscribeWdagEnabledStateChange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408576,"/size":112,"@id":"SwitchedCloseHandleNoRaiseUMException_WinBLUE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069280,"/size":17,"@id":"WerpGetStoreType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069536,"/size":17,"@id":"WerpGetStoreType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11164,"/size":164,"@id":"_StrCmpNA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568310,"/size":18,"@id":"__imp_load_AreThereVisibleLogoffScriptsInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469440,"/size":64,"@id":"_initterm_e"}

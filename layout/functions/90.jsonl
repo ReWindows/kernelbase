@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":448992,"/size":112,"@id":"SetThreadPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":916832,"/size":128,"@id":"VerifyPackageFullNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743916,"/size":764,"@id":"VerpQueryValue16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930952,"/size":52,"@id":"`anonymous namespace'::Remover::Report"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930960,"/size":52,"@id":"`anonymous namespace'::Remover::Report"}

@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":450192,"/size":112,"@id":"IdnToAscii"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595512,"/size":32,"@id":"LocalUnlock$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":905160,"/size":260,"@id":"LogRuntimeCreatePackageFamilyRegistryError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1064656,"/size":17,"@id":"PSPropertyBag_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1064912,"/size":17,"@id":"PSPropertyBag_ReadStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526464,"/size":112,"@id":"PathCchStripPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":747008,"/size":64,"@id":"RefreshPolicyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563424,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}

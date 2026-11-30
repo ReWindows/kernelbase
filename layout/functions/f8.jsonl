@@ -7,11 +7,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":882176,"/size":352,"@id":"EnumPageFilesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1023044,"/size":204,"@id":"GetClientTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447824,"/size":144,"@id":"GetDateFormatEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1040496,"/size":432,"@id":"GetDiskSpaceInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1040752,"/size":432,"@id":"GetDiskSpaceInformationW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70816,"/size":52,"@id":"GetUserDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67008,"/size":352,"@id":"LoadStringBaseExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1063088,"/size":15,"@id":"NetpManageMachineSecret2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063344,"/size":15,"@id":"NetpManageMachineSecret2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822312,"/size":136,"@id":"ReverseBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440992,"/size":324,"@id":"TlsAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1046320,"/size":1648,"@id":"UnhandledExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1046576,"/size":1648,"@id":"UnhandledExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538176,"/size":6,"@id":"showInAddressBookArrayV1"}

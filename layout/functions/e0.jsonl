@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":344568,"/size":700,"@id":"ClassKeyCountSubKeys"}
 {"/cfg_edges":[],"/instructions":[],"/rva":983152,"/size":16,"@id":"GetConsoleAliasExesLengthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528768,"/size":16,"@id":"GetEightBitStringToUnicodeStringRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059504,"/size":32,"@id":"InstantiateComponentFromPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059760,"/size":32,"@id":"InstantiateComponentFromPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":774288,"/size":32,"@id":"IsCharCntrlW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":959260,"/size":212,"@id":"McTemplateU0qjzqq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544144,"/size":120,"@id":"PerfStartProviderEx"}

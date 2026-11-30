@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":309428,"/size":162,"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059008,"/size":32,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059264,"/size":32,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197344,"/size":44,"@id":"?IsSafe@@YAHGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":855956,"/size":300,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483392,"/size":96,"@id":"AppPolicyGetMediaFoundationCodecLoading"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1037764,"/size":108,"@id":"BaseFindFirstDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1038020,"/size":108,"@id":"BaseFindFirstDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1007892,"/size":156,"@id":"BasepConvertBnoIsolationAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335648,"/size":256,"@id":"DeleteStateAtomValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361120,"/size":208,"@id":"GetEnvironmentStringsW"}
@@ -12,12 +12,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":488256,"/size":12,"@id":"GetSystemMetadataPathForPackageFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373296,"/size":208,"@id":"GetSystemWow64Directory2W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456984,"/size":280,"@id":"KGetAppModelStateSeparatedRegKeyPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1063152,"/size":10,"@id":"NetpSetLsaHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063408,"/size":10,"@id":"NetpSetLsaHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":864560,"/size":192,"@id":"PathIsValidCharA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":865712,"/size":80,"@id":"PathStripPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518336,"/size":80,"@id":"PathStripPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":963888,"/size":528,"@id":"PerfpAddQueryItemToStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1062336,"/size":31,"@id":"URLSubstitution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1062592,"/size":31,"@id":"URLSubstitution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539408,"/size":8,"@id":"UiaReturnRawElementProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":990400,"/size":64,"@id":"WriteConsoleOutputAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570263,"/size":18,"@id":"__imp_load_ProtectFileToIdentity"}

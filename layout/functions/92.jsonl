@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":928512,"/size":48,"@id":"?wil_details_SetHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145704,"/size":600,"@id":"BaseRegCreateMultipartKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":753800,"/size":56,"@id":"BasepChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1038368,"/size":842,"@id":"FindFirstStreamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1038624,"/size":842,"@id":"FindFirstStreamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":990928,"/size":112,"@id":"GetConsoleDisplayMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485488,"/size":448,"@id":"SetFileAttributesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525680,"/size":208,"@id":"UnsubscribeStateChangeNotification"}
