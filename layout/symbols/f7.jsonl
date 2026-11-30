@@ -76,10 +76,10 @@
 {"/rva":3117080,"/size":0,"/vaddr":6445568024,"@id":"??_C@_0CJ@ILMOGNPK@WlanProfileIpConfigurationGetAd@"}
 {"/rva":2865064,"/size":0,"/vaddr":6445316008,"@id":"??_C@_0CJ@JLKPHNHO@CalculateOpenPortOrAuthAppAddrS@"}
 {"/rva":2711472,"/size":0,"/vaddr":6445162416,"@id":"??_C@_0CO@FFALABHI@ext?9ms?9win?9rtcore?9ntuser?9syspar@"}
-{"/rva":3144176,"/size":0,"/vaddr":6445595120,"@id":"??_C@_0CP@CFIMNFEO@D3DKMTQueryRemoteVidPnSourceFro@"}
+{"/rva":3144088,"/size":0,"/vaddr":6445595032,"@id":"??_C@_0CP@CFIMNFEO@D3DKMTQueryRemoteVidPnSourceFro@"}
 {"/rva":2714424,"/size":0,"/vaddr":6445165368,"@id":"??_C@_0DA@MBLEBDGG@ext?9ms?9win?9resources?9languageov@"}
 {"/rva":2565200,"/size":0,"/vaddr":6445016144,"@id":"??_C@_0DD@MPLAFGPD@IsPbmRegisterPlaybackManagerNot@"}
-{"/rva":3176872,"/size":0,"/vaddr":6445627816,"@id":"??_C@_0M@EDBLJNBO@Allocate?5?$CFu@"}
+{"/rva":3176856,"/size":0,"/vaddr":6445627800,"@id":"??_C@_0M@EDBLJNBO@Allocate?5?$CFu@"}
 {"/rva":2600632,"/size":0,"/vaddr":6445051576,"@id":"??_C@_0N@BPIHFHFN@GdiConvertDC@"}
 {"/rva":2658624,"/size":0,"/vaddr":6445109568,"@id":"??_C@_0N@FMMMEKLE@PfsVaMgrFree@"}
 {"/rva":3020184,"/size":0,"/vaddr":6445471128,"@id":"??_C@_0N@IGLAIBJK@SHLoadInProc@"}
@@ -88,9 +88,9 @@
 {"/rva":2639136,"/size":0,"/vaddr":6445090080,"@id":"??_C@_0P@FPHLHFMP@DeprovisionRac@"}
 {"/rva":3065496,"/size":0,"/vaddr":6445516440,"@id":"??_C@_0P@LDACBGGM@GetThemeSysInt@"}
 {"/rva":2506552,"/size":0,"/vaddr":6444957496,"@id":"??_C@_0P@NCCIIHCC@BiPtFreeMemory@"}
-{"/rva":3182464,"/size":0,"/vaddr":6445633408,"@id":"??_C@_1BA@LJEMMLBI@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe@"}
+{"/rva":3182448,"/size":0,"/vaddr":6445633392,"@id":"??_C@_1BA@LJEMMLBI@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe@"}
 {"/rva":2687592,"/size":0,"/vaddr":6445138536,"@id":"??_C@_1BI@DBBKDEHN@?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AAC?$AAa?$AAc?$AAh?$AAe@"}
-{"/rva":3169440,"/size":0,"/vaddr":6445620384,"@id":"??_C@_1CC@CGHDJPLM@?$AAG?$AAe?$AAt?$AAA?$AAp?$AAp?$AAD?$AAa?$AAt?$AAa?$AAF?$AAo?$AAl?$AAd?$AAe@"}
+{"/rva":3169424,"/size":0,"/vaddr":6445620368,"@id":"??_C@_1CC@CGHDJPLM@?$AAG?$AAe?$AAt?$AAA?$AAp?$AAp?$AAD?$AAa?$AAt?$AAa?$AAF?$AAo?$AAl?$AAd?$AAe@"}
 {"/rva":2693664,"/size":0,"/vaddr":6445144608,"@id":"??_C@_1CM@BAFLMGEE@?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AAE?$AAx?$AAW?$AA_?$AAC@"}
 {"/rva":766816,"/size":0,"/vaddr":6443217760,"@id":"??_G?$__func@V<lambda_7c31f4b771a944a04be3eb69c7761320>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":1397824,"/size":16,"/vaddr":6443848768,"@id":"?CDPCreateAppId@@YAJIPEBDG0PEAPEAPEAX@Z"}
@@ -105,7 +105,7 @@
 {"/rva":605008,"/size":32,"/vaddr":6443055952,"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"}
 {"/rva":605248,"/size":0,"/vaddr":6443056192,"@id":"?StartSigningFidoClientData@@YAJPEAXPEBG@Z"}
 {"/rva":254372,"/size":0,"/vaddr":6442705316,"@id":"?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z"}
-{"/rva":3151274,"/size":0,"/vaddr":6445602218,"@id":"?_tlgEvent@?3???$ReportTestResult@$04$01@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?3???$ReportTestResult@$04$01@123@SAX0@Z@B"}
+{"/rva":3151258,"/size":0,"/vaddr":6445602202,"@id":"?_tlgEvent@?3???$ReportTestResult@$04$01@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?3???$ReportTestResult@$04$01@123@SAX0@Z@B"}
 {"/rva":757616,"/size":0,"/vaddr":6443208560,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAdtEnumeratePerUserAuditing@@YAJPEAPEAU_POLICY_AUDIT_SID_ARRAY@@@Z"}
 {"/procedure_size":7,"/rva":700112,"/size":7,"/vaddr":6443151056,"@id":"AppCacheGetInfo"}
 {"/procedure_size":29,"/rva":1379904,"/size":29,"/vaddr":6443830848,"@id":"AvRevertMmThreadCharacteristics"}
@@ -312,5 +312,5 @@
 {"/procedure_size":7,"/rva":701248,"/size":7,"/vaddr":6443152192,"@id":"mmioAscend"}
 {"/procedure_size":4,"/rva":666176,"/size":4,"/vaddr":6443117120,"@id":"vServerPropPages"}
 {"/procedure_size":23,"/rva":536248,"/size":23,"/vaddr":6442987192,"@id":"wil::details::CloseHandle"}
-{"/rva":3275752,"/size":0,"/vaddr":6445726696,"@id":"api-ms-win-security-provider-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":3275856,"/size":0,"/vaddr":6445726800,"@id":"ext-ms-onecore-appmodel-deployment-internal-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3275696,"/size":0,"/vaddr":6445726640,"@id":"api-ms-win-security-provider-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3275800,"/size":0,"/vaddr":6445726744,"@id":"ext-ms-onecore-appmodel-deployment-internal-l1-1-0_NULL_THUNK_DATA_DLB"}

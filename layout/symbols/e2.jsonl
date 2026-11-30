@@ -80,7 +80,7 @@
 {"/rva":2641248,"/size":0,"/vaddr":6445092192,"@id":"??_C@_0CK@INLFLJNL@LsapAdtGenerateLsaAuditSystemAc@"}
 {"/rva":2735720,"/size":0,"/vaddr":6445186664,"@id":"??_C@_0CK@JFDFALC@ext?9ms?9win?9appmodel?9activation?9@"}
 {"/rva":2637664,"/size":0,"/vaddr":6445088608,"@id":"??_C@_0CK@JONGPJAN@SamIGetResourceGroupMemberships@"}
-{"/rva":3187192,"/size":0,"/vaddr":6445638136,"@id":"??_C@_0CN@PFAMCHBO@onecore?2base?2appmodel?2common?2pa@"}
+{"/rva":3187176,"/size":0,"/vaddr":6445638120,"@id":"??_C@_0CN@PFAMCHBO@onecore?2base?2appmodel?2common?2pa@"}
 {"/rva":3038400,"/size":0,"/vaddr":6445489344,"@id":"??_C@_0DC@KBDFFNAF@TpmIsUseLegacyDictionaryAttackP@"}
 {"/rva":3119120,"/size":0,"/vaddr":6445570064,"@id":"??_C@_0L@OGHAPGFA@WlanDoPlap@"}
 {"/rva":3024520,"/size":0,"/vaddr":6445475464,"@id":"??_C@_0M@DGAODMB@PathAppendW@"}
@@ -90,9 +90,10 @@
 {"/rva":2958664,"/size":0,"/vaddr":6445409608,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
 {"/rva":3115544,"/size":0,"/vaddr":6445566488,"@id":"??_C@_0P@GADEEJMI@WlanWfdStartGO@"}
 {"/rva":3133720,"/size":0,"/vaddr":6445584664,"@id":"??_C@_0P@JDDLNNIL@RegRestoreKeyW@"}
-{"/rva":3159680,"/size":0,"/vaddr":6445610624,"@id":"??_C@_19GAFKAMID@?$AAS?$AAy?$AAr?$AAn@"}
+{"/rva":3159664,"/size":0,"/vaddr":6445610608,"@id":"??_C@_19GAFKAMID@?$AAS?$AAy?$AAr?$AAn@"}
 {"/rva":1397984,"/size":16,"/vaddr":6443848928,"@id":"?CDPGetActivityStoreForStoreInfoAndUser@@YAJPEAPEAX_KPEAPEAPEAX@Z"}
 {"/rva":1174752,"/size":268,"/vaddr":6443625696,"@id":"?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z"}
+{"/rva":3370960,"/size":0,"/vaddr":6445821904,"@id":"?EncryptionCipher@?1??WarbirdUmGetEncryptionCipher@@9@4PAEA"}
 {"/rva":506736,"/size":288,"/vaddr":6442957680,"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"}
 {"/rva":646704,"/size":16,"/vaddr":6443097648,"@id":"?FormatTagFromWfx@@YAGPEBUtWAVEFORMATEX@@@Z"}
 {"/rva":779332,"/size":436,"/vaddr":6443230276,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}

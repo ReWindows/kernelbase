@@ -64,10 +64,10 @@
 {"/rva":2823288,"/size":0,"/vaddr":6445274232,"@id":"??_C@_0P@HOJMAPKG@DnsSetNrptRule@"}
 {"/rva":2934640,"/size":0,"/vaddr":6445385584,"@id":"??_C@_0P@ICLEKOGD@NetServiceEnum@"}
 {"/rva":2943968,"/size":0,"/vaddr":6445394912,"@id":"??_C@_0P@ILFEEKHM@DsReplicaSyncW@"}
-{"/rva":3165480,"/size":0,"/vaddr":6445616424,"@id":"??_C@_15CBODDLME@?$PP?P?$AAJ@"}
+{"/rva":3165464,"/size":0,"/vaddr":6445616408,"@id":"??_C@_15CBODDLME@?$PP?P?$AAJ@"}
 {"/rva":2668352,"/size":0,"/vaddr":6445119296,"@id":"??_C@_1GE@HAHGIOFD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAx@"}
-{"/rva":3178032,"/size":0,"/vaddr":6445628976,"@id":"??_C@_1GM@KFBDAAFI@?$AAR?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg?$AAT?$AAi?$AAm?$AAe?$AAs?$AAt?$AAa?$AAm@"}
-{"/rva":3185368,"/size":0,"/vaddr":6445636312,"@id":"??_C@_1O@DBJBLCKN@?$AAx?$AA8?$AA6?$AAa?$AA6?$AA4@"}
+{"/rva":3178016,"/size":0,"/vaddr":6445628960,"@id":"??_C@_1GM@KFBDAAFI@?$AAR?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg?$AAT?$AAi?$AAm?$AAe?$AAs?$AAt?$AAa?$AAm@"}
+{"/rva":3185352,"/size":0,"/vaddr":6445636296,"@id":"??_C@_1O@DBJBLCKN@?$AAx?$AA8?$AA6?$AAa?$AA6?$AA4@"}
 {"/rva":82084,"/size":0,"/vaddr":6442533028,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/rva":72520,"/size":0,"/vaddr":6442523464,"@id":"?GetByUserSidAsString@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z"}
 {"/rva":1123296,"/size":120,"/vaddr":6443574240,"@id":"?MbsChrWorker@@YAPEADPEBDD@Z"}
@@ -108,7 +108,7 @@
 {"/procedure_size":29,"/rva":1446864,"/size":29,"/vaddr":6443897808,"@id":"GetOpenPortOrAuthAppAddrScope"}
 {"/rva":1354128,"/size":128,"/vaddr":6443805072,"@id":"GetSystemCpuSetInformation"}
 {"/procedure_size":29,"/rva":1379904,"/size":29,"/vaddr":6443830848,"@id":"ImpersonateLoggedOnUser#1"}
-{"/rva":3189528,"/size":0,"/vaddr":6445640472,"@id":"InstanceCreateFail"}
+{"/rva":3189496,"/size":0,"/vaddr":6445640440,"@id":"InstanceCreateFail"}
 {"/rva":750196,"/size":0,"/vaddr":6443201140,"@id":"IsBaseRegCloseKeyPresent"}
 {"/procedure_size":4,"/rva":638064,"/size":4,"/vaddr":6443089008,"@id":"IsInProcTraceSessionStarted"}
 {"/rva":750280,"/size":0,"/vaddr":6443201224,"@id":"IsRemoteRegQueryMultipleValues2WrapperPresent"}

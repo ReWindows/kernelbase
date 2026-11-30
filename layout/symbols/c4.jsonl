@@ -45,7 +45,7 @@
 {"/rva":2996384,"/size":0,"/vaddr":6445447328,"@id":"??_C@_0BJ@IALNGJMB@SampSetTransactionDomain@"}
 {"/rva":2535248,"/size":0,"/vaddr":6444986192,"@id":"??_C@_0BK@GDKONAKE@ShowUserSettingsUIForUser@"}
 {"/rva":2783368,"/size":0,"/vaddr":6445234312,"@id":"??_C@_0BK@KGFBCEOE@CM_Reenumerate_DevNode_Ex@"}
-{"/rva":3144008,"/size":0,"/vaddr":6445594952,"@id":"??_C@_0BK@MGMOBBLI@DdcGetDeviceClaimsForUser@"}
+{"/rva":3143960,"/size":0,"/vaddr":6445594904,"@id":"??_C@_0BK@MGMOBBLI@DdcGetDeviceClaimsForUser@"}
 {"/rva":2844568,"/size":0,"/vaddr":6445295512,"@id":"??_C@_0BK@OPFMOOAB@JetSetColumnDefaultValueW@"}
 {"/rva":2896048,"/size":0,"/vaddr":6445346992,"@id":"??_C@_0BM@LFLHMMOL@NetpMarkLastFullJoinAttempt@"}
 {"/rva":3037464,"/size":0,"/vaddr":6445488408,"@id":"??_C@_0BN@FEPPBGA@TokenBindingGenerateIDForUri@"}
@@ -79,9 +79,9 @@
 {"/rva":3046016,"/size":0,"/vaddr":6445496960,"@id":"??_C@_0O@IEJDJHKO@BfGetScenario@"}
 {"/rva":2552272,"/size":0,"/vaddr":6445003216,"@id":"??_C@_0O@IFOHGFFC@SHCreateScope@"}
 {"/rva":2598536,"/size":0,"/vaddr":6445049480,"@id":"??_C@_0P@KJPAPODL@cGetTTFFromFOT@"}
-{"/rva":3163472,"/size":0,"/vaddr":6445614416,"@id":"??_C@_15EHCDIALP@?$AA?$CG?$PP?F@"}
-{"/rva":3163200,"/size":0,"/vaddr":6445614144,"@id":"??_C@_15IDABIANC@?$AAI?$PP?B@"}
-{"/rva":3163704,"/size":0,"/vaddr":6445614648,"@id":"??_C@_15KKAOMEOL@?$AA?4?$AA?9@"}
+{"/rva":3163456,"/size":0,"/vaddr":6445614400,"@id":"??_C@_15EHCDIALP@?$AA?$CG?$PP?F@"}
+{"/rva":3163184,"/size":0,"/vaddr":6445614128,"@id":"??_C@_15IDABIANC@?$AAI?$PP?B@"}
+{"/rva":3163688,"/size":0,"/vaddr":6445614632,"@id":"??_C@_15KKAOMEOL@?$AA?4?$AA?9@"}
 {"/rva":2487848,"/size":0,"/vaddr":6444938792,"@id":"??_C@_17FGJJPDOI@?$AAY?$AAE?$AAS@"}
 {"/rva":3131456,"/size":0,"/vaddr":6445582400,"@id":"??_C@_19EAPMCMHM@?$AA?4?$AAx?$AAp?$AAs@"}
 {"/rva":2489600,"/size":0,"/vaddr":6444940544,"@id":"??_C@_1CC@DMMMEHOM@?$AAH?$AAa?$AAs?$AAh?$AAD?$AAi?$AAg?$AAe?$AAs?$AAt?$AAL?$AAe?$AAn?$AAg?$AAt@"}
@@ -273,4 +273,4 @@
 {"/rva":623776,"/size":0,"/vaddr":6443074720,"@id":"glDeleteFramebuffers"}
 {"/procedure_size":7,"/rva":1470832,"/size":7,"/vaddr":6443921776,"@id":"mmdDevGetMMDeviceFromInterfaceId"}
 {"/procedure_size":63,"/rva":82420,"/size":63,"/vaddr":6442533364,"@id":"wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >::reset"}
-{"/rva":3267592,"/size":0,"/vaddr":6445718536,"@id":"ext-ms-win-kernel32-quirks-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":3267536,"/size":0,"/vaddr":6445718480,"@id":"ext-ms-win-kernel32-quirks-l1-1-1_NULL_THUNK_DATA_DLN"}

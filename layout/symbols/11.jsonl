@@ -1,4 +1,4 @@
-{"/rva":3185440,"/size":0,"/vaddr":6445636384,"@id":"??_C@_07JAOEMGIL@neutral@"}
+{"/rva":3185424,"/size":0,"/vaddr":6445636368,"@id":"??_C@_07JAOEMGIL@neutral@"}
 {"/rva":2831576,"/size":0,"/vaddr":6445282520,"@id":"??_C@_09GJELPJGE@DsGetRdnW@"}
 {"/rva":3129760,"/size":0,"/vaddr":6445580704,"@id":"??_C@_0BA@BDFPMDHC@WwanValidateApn@"}
 {"/rva":2941600,"/size":0,"/vaddr":6445392544,"@id":"??_C@_0BA@LJINKBDK@GetConfigParamW@"}
@@ -84,7 +84,7 @@
 {"/rva":2527264,"/size":0,"/vaddr":6444978208,"@id":"??_C@_0P@HEFJDBGD@SHDeleteValueA@"}
 {"/rva":2971288,"/size":0,"/vaddr":6445422232,"@id":"??_C@_0P@IEDCLJPI@VariantToInt32@"}
 {"/rva":2991672,"/size":0,"/vaddr":6445442616,"@id":"??_C@_0P@KPIHPOEA@RmRemoveFilter@"}
-{"/rva":3160536,"/size":0,"/vaddr":6445611480,"@id":"??_C@_1BC@DHBCKFIL@?$AAN?$AAu?$AAm?$AAS?$AAh?$AAa?$AAp?$AAe@"}
+{"/rva":3160520,"/size":0,"/vaddr":6445611464,"@id":"??_C@_1BC@DHBCKFIL@?$AAN?$AAu?$AAm?$AAS?$AAh?$AAa?$AAp?$AAe@"}
 {"/rva":1573600,"/size":0,"/vaddr":6444024544,"@id":"?AppxMiniRepository@StateSeparation@Common@@2UStateSeparationRedirectionMapping@2@B"}
 {"/rva":103080,"/size":0,"/vaddr":6442554024,"@id":"?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z"}
 {"/rva":1492752,"/size":16,"/vaddr":6443943696,"@id":"?PAL_BluetoothOpenFirewall@Nfp@@YAJ_NK_KGPEAPEAUIBluetoothBrokeredSession@@@Z"}
@@ -146,7 +146,7 @@
 {"/procedure_size":10,"/rva":1489984,"/size":10,"/vaddr":6443940928,"@id":"PropVariantToBoolean"}
 {"/procedure_size":15,"/rva":1490512,"/size":15,"/vaddr":6443941456,"@id":"PropVariantToInt32VectorAlloc"}
 {"/procedure_size":7,"/rva":808624,"/size":7,"/vaddr":6443259568,"@id":"RatingEnabledQuery"}
-{"/rva":3329284,"/size":0,"/vaddr":6445780228,"@id":"ReleaseSRWLockShared"}
+{"/rva":3329236,"/size":0,"/vaddr":6445780180,"@id":"ReleaseSRWLockShared"}
 {"/procedure_size":58,"/rva":544896,"/size":58,"/vaddr":6442995840,"@id":"ReservedForLocalUse::GetPackageApplicationContextFromPackageGraph"}
 {"/procedure_size":13,"/rva":1505152,"/size":13,"/vaddr":6443956096,"@id":"SHGetDriveMedia"}
 {"/procedure_size":7,"/rva":610416,"/size":7,"/vaddr":6443061360,"@id":"SamISameSite"}

@@ -73,7 +73,7 @@
 {"/rva":2745624,"/size":0,"/vaddr":6445196568,"@id":"??_C@_0CJ@HPJIBNOF@api?9ms?9win?9security?9cryptoapi?9l@"}
 {"/rva":2735624,"/size":0,"/vaddr":6445186568,"@id":"??_C@_0CK@EEJLPBLJ@ext?9ms?9win?9appmodel?9activation?9@"}
 {"/rva":2744480,"/size":0,"/vaddr":6445195424,"@id":"??_C@_0CN@JIEBBBIE@api?9ms?9win?9security?9sddlparseco@"}
-{"/rva":3184808,"/size":0,"/vaddr":6445635752,"@id":"??_C@_0CP@DIBACFHJ@onecore?2base?2appmodel?2runtime?2s@"}
+{"/rva":3184792,"/size":0,"/vaddr":6445635736,"@id":"??_C@_0CP@DIBACFHJ@onecore?2base?2appmodel?2runtime?2s@"}
 {"/rva":2758024,"/size":0,"/vaddr":6445208968,"@id":"??_C@_0DA@JNJMDEHH@api?9ms?9win?9appmodel?9runtime?9int@"}
 {"/rva":2967272,"/size":0,"/vaddr":6445418216,"@id":"??_C@_0DI@DLMJKMGM@PolicyManager_GetDeviceLockPoli@"}
 {"/rva":2607664,"/size":0,"/vaddr":6445058608,"@id":"??_C@_0L@GHLAFBCK@SetMetaRgn@"}
@@ -88,9 +88,9 @@
 {"/rva":3067656,"/size":0,"/vaddr":6445518600,"@id":"??_C@_0O@GODDPBMD@CreateICalGen@"}
 {"/rva":2603304,"/size":0,"/vaddr":6445054248,"@id":"??_C@_0O@OMHHBFJN@LpkDrawTextEx@"}
 {"/rva":2514744,"/size":0,"/vaddr":6444965688,"@id":"??_C@_0P@FMJDPGFB@GetBinaryTypeW@"}
-{"/rva":3162760,"/size":0,"/vaddr":6445613704,"@id":"??_C@_15MBCJMGMN@?$AAP?$AAa@"}
-{"/rva":3168768,"/size":0,"/vaddr":6445619712,"@id":"??_C@_1CA@HHKODMEF@?$AAG?$AAe?$AAt?$AAS?$AAt?$AAa?$AAt?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
-{"/rva":3170720,"/size":0,"/vaddr":6445621664,"@id":"??_C@_1EC@KFKJCKIC@?$AAS?$AAe?$AAt?$AAR?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg?$AAL?$AAa?$AAs?$AAt?$AAO@"}
+{"/rva":3162744,"/size":0,"/vaddr":6445613688,"@id":"??_C@_15MBCJMGMN@?$AAP?$AAa@"}
+{"/rva":3168752,"/size":0,"/vaddr":6445619696,"@id":"??_C@_1CA@HHKODMEF@?$AAG?$AAe?$AAt?$AAS?$AAt?$AAa?$AAt?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":3170704,"/size":0,"/vaddr":6445621648,"@id":"??_C@_1EC@KFKJCKIC@?$AAS?$AAe?$AAt?$AAR?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg?$AAL?$AAa?$AAs?$AAt?$AAO@"}
 {"/rva":1398048,"/size":0,"/vaddr":6443848992,"@id":"?CDPInitializeSGPowerOnPacket@@YAJPEBD@Z"}
 {"/rva":1236048,"/size":44,"/vaddr":6443686992,"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
 {"/rva":1442160,"/size":16,"/vaddr":6443893104,"@id":"?FveGetAllRecoveryPasswordsFromCloudDomain@@YAJPEAKPEAPEAPEAU_FVE_AAD_GET_RESPONSE@@PEA_N@Z"}
@@ -307,6 +307,6 @@
 {"/rva":609472,"/size":16,"/vaddr":6443060416,"@id":"sqlite3_thread_cleanup"}
 {"/procedure_size":29,"/rva":24020,"/size":29,"/vaddr":6442474964,"@id":"std::_Tree_temp_node<tip::details_abi::allocator<std::_Tree_node<std::pair<_GUID const ,tip::details::StoredTestData>,void *> > >::~_Tree_temp_node<tip::details_abi::allocator<std::_Tree_node<std::pair<_GUID const ,tip::details::StoredTestData>,void *> > >"}
 {"/rva":635696,"/size":32,"/vaddr":6443086640,"@id":"ubrk_getBinaryRules"}
-{"/rva":3266304,"/size":0,"/vaddr":6445717248,"@id":"api-ms-win-core-psm-app-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3266248,"/size":0,"/vaddr":6445717192,"@id":"api-ms-win-core-psm-app-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":3486056,"/size":0,"/vaddr":6445937000,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":3274896,"/size":0,"/vaddr":6445725840,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3274840,"/size":0,"/vaddr":6445725784,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLB"}

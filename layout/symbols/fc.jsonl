@@ -5,10 +5,10 @@
 {"/rva":2993672,"/size":0,"/vaddr":6445444616,"@id":"??_C@_0BA@GBDLGOA@NetGroupSetInfo@"}
 {"/rva":2848160,"/size":0,"/vaddr":6445299104,"@id":"??_C@_0BA@JJIAHLOG@JetCreateIndexA@"}
 {"/rva":3071016,"/size":0,"/vaddr":6445521960,"@id":"??_C@_0BA@LJECFPKF@ToplListSetIter@"}
-{"/rva":3172680,"/size":0,"/vaddr":6445623624,"@id":"??_C@_0BB@DHHHEAKO@EtwEventRegister@"}
+{"/rva":3172664,"/size":0,"/vaddr":6445623608,"@id":"??_C@_0BB@DHHHEAKO@EtwEventRegister@"}
 {"/rva":2934912,"/size":0,"/vaddr":6445385856,"@id":"??_C@_0BB@DOGJECBO@NetpDoDomainJoin@"}
 {"/rva":2792776,"/size":0,"/vaddr":6445243720,"@id":"??_C@_0BB@HAAOBEAE@GetObjectContext@"}
-{"/rva":3177024,"/size":0,"/vaddr":6445627968,"@id":"??_C@_0BB@KIJGDDAB@Path?5?$CFws?5size?5?$CFu@"}
+{"/rva":3177008,"/size":0,"/vaddr":6445627952,"@id":"??_C@_0BB@KIJGDDAB@Path?5?$CFws?5size?5?$CFu@"}
 {"/rva":2628656,"/size":0,"/vaddr":6445079600,"@id":"??_C@_0BB@PCEIGOOH@AdjustWindowRect@"}
 {"/rva":2860048,"/size":0,"/vaddr":6445310992,"@id":"??_C@_0BC@FFKAGBEE@FwGetServiceTypes@"}
 {"/rva":2823432,"/size":0,"/vaddr":6445274376,"@id":"??_C@_0BC@NAJKFOH@DnsServiceResolve@"}
@@ -37,7 +37,7 @@
 {"/rva":2979216,"/size":0,"/vaddr":6445430160,"@id":"??_C@_0BG@BPPEBBIA@RasGetProjectionInfoW@"}
 {"/rva":3124864,"/size":0,"/vaddr":6445575808,"@id":"??_C@_0BG@FKNNCDKB@WSCInstallNameSpaceEx@"}
 {"/rva":2976056,"/size":0,"/vaddr":6445427000,"@id":"??_C@_0BG@NCDPINHJ@InitVariantFromBuffer@"}
-{"/rva":3176152,"/size":0,"/vaddr":6445627096,"@id":"??_C@_0BG@PMGMABN@NtQuerySecurityObject@"}
+{"/rva":3176136,"/size":0,"/vaddr":6445627080,"@id":"??_C@_0BG@PMGMABN@NtQuerySecurityObject@"}
 {"/rva":3102424,"/size":0,"/vaddr":6445553368,"@id":"??_C@_0BH@CCEBKIFL@sqlite3_value_text16le@"}
 {"/rva":3127144,"/size":0,"/vaddr":6445578088,"@id":"??_C@_0BH@JHJOBBLJ@WSDGenerateRandomDelay@"}
 {"/rva":2951968,"/size":0,"/vaddr":6445402912,"@id":"??_C@_0BH@KEIADKEE@HPALETTE_UserUnmarshal@"}
@@ -93,8 +93,8 @@
 {"/rva":2618496,"/size":0,"/vaddr":6445069440,"@id":"??_C@_0P@LKNLKEDF@AVIFileRelease@"}
 {"/rva":2832384,"/size":0,"/vaddr":6445283328,"@id":"??_C@_0P@PAFFNKNA@DsrGetJoinInfo@"}
 {"/rva":2740920,"/size":0,"/vaddr":6445191864,"@id":"??_C@_0P@PGAJBBHA@comppkgsup?4dll@"}
-{"/rva":3163840,"/size":0,"/vaddr":6445614784,"@id":"??_C@_15IKPFODAD@?$AA?3?$AA?0@"}
-{"/rva":3164208,"/size":0,"/vaddr":6445615152,"@id":"??_C@_15INCPOJPD@?$AAJ?$AAI@"}
+{"/rva":3163824,"/size":0,"/vaddr":6445614768,"@id":"??_C@_15IKPFODAD@?$AA?3?$AA?0@"}
+{"/rva":3164192,"/size":0,"/vaddr":6445615136,"@id":"??_C@_15INCPOJPD@?$AAJ?$AAI@"}
 {"/rva":2687616,"/size":0,"/vaddr":6445138560,"@id":"??_C@_1BE@IGOBBEOJ@?$AAT?$AAe?$AAm?$AAp?$AAS?$AAt?$AAa?$AAt?$AAe@"}
 {"/rva":618880,"/size":16,"/vaddr":6443069824,"@id":"?BreakRecordsIntoBlob@@YAXPEAXPEAU_DnsRecordW@@G@Z"}
 {"/rva":1397712,"/size":0,"/vaddr":6443848656,"@id":"?CDPCreateAFSUserSettingsInternal@@YAJPEBDPEAPEAPEAX@Z"}
@@ -137,7 +137,7 @@
 {"/procedure_size":7,"/rva":1428976,"/size":7,"/vaddr":6443879920,"@id":"DrtCreateDnsBootstrapResolver"}
 {"/procedure_size":29,"/rva":1384048,"/size":29,"/vaddr":6443834992,"@id":"EnumServicesStatusExA"}
 {"/procedure_size":14,"/rva":1517936,"/size":14,"/vaddr":6443968880,"@id":"EnumWindowServices"}
-{"/rva":3304685,"/size":0,"/vaddr":6445755629,"@id":"EventSetInformation#1"}
+{"/rva":3304637,"/size":0,"/vaddr":6445755581,"@id":"EventSetInformation#1"}
 {"/procedure_size":29,"/rva":1456224,"/size":29,"/vaddr":6443907168,"@id":"ExtCreatePen"}
 {"/procedure_size":4,"/rva":619424,"/size":4,"/vaddr":6443070368,"@id":"Faz_AreServerListsInSameNameSpace"}
 {"/rva":1574024,"/size":0,"/vaddr":6444024968,"@id":"FileSystemRegKeyName"}
@@ -191,7 +191,7 @@
 {"/rva":1326960,"/size":64,"/vaddr":6443777904,"@id":"VirtualAlloc2FromApp"}
 {"/procedure_size":29,"/rva":1462816,"/size":29,"/vaddr":6443913760,"@id":"WinStationQueryLicense"}
 {"/procedure_size":29,"/rva":1563296,"/size":29,"/vaddr":6444014240,"@id":"_WinStationNotifyLogon"}
-{"/rva":3265656,"/size":0,"/vaddr":6445716600,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_errorhandling_l1_1_0_dll"}
+{"/rva":3265600,"/size":0,"/vaddr":6445716544,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_errorhandling_l1_1_0_dll"}
 {"/rva":2405104,"/size":0,"/vaddr":6444856048,"@id":"__imp_RtlValidateHeap"}
 {"/rva":2404320,"/size":0,"/vaddr":6444855264,"@id":"__imp_TpCaptureCaller"}
 {"/rva":2402360,"/size":0,"/vaddr":6444853304,"@id":"__imp_TpStartAsyncIoOperation"}

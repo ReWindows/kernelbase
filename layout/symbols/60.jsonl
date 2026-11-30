@@ -26,7 +26,7 @@
 {"/rva":2788088,"/size":0,"/vaddr":6445239032,"@id":"??_C@_0BF@MPFMBJHJ@CfGetPlaceholderInfo@"}
 {"/rva":2997184,"/size":0,"/vaddr":6445448128,"@id":"??_C@_0BF@OOABNLII@SampReleaseWriteLock@"}
 {"/rva":2946336,"/size":0,"/vaddr":6445397280,"@id":"??_C@_0BG@DECPAHOF@SetNamedSecurityInfoW@"}
-{"/rva":3174560,"/size":0,"/vaddr":6445625504,"@id":"??_C@_0BG@LOBAAGNP@GetAppContainerSid?5?$CFu@"}
+{"/rva":3174544,"/size":0,"/vaddr":6445625488,"@id":"??_C@_0BG@LOBAAGNP@GetAppContainerSid?5?$CFu@"}
 {"/rva":3025872,"/size":0,"/vaddr":6445476816,"@id":"??_C@_0BH@BFNHAHJN@SLAcquireGenuineTicket@"}
 {"/rva":3068424,"/size":0,"/vaddr":6445519368,"@id":"??_C@_0BH@FEGAHKAJ@VidGetCpuGroupProperty@"}
 {"/rva":2812160,"/size":0,"/vaddr":6445263104,"@id":"??_C@_0BH@ILCPBPOM@DevObjDeleteDeviceInfo@"}
@@ -49,7 +49,7 @@
 {"/rva":2619096,"/size":0,"/vaddr":6445070040,"@id":"??_C@_0BL@LAMOIBJF@CreateDragOperationPrivate@"}
 {"/rva":2587192,"/size":0,"/vaddr":6445038136,"@id":"??_C@_0BL@NPCOIEIL@DMUI_GetUserEditFieldInput@"}
 {"/rva":2552592,"/size":0,"/vaddr":6445003536,"@id":"??_C@_0BM@BJEDFMNO@WslIsDistributionRegistered@"}
-{"/rva":3173160,"/size":0,"/vaddr":6445624104,"@id":"??_C@_0BM@LINCIIPC@NtQueryWnfStateData?5?$CFlu?3?$CFlu@"}
+{"/rva":3173144,"/size":0,"/vaddr":6445624088,"@id":"??_C@_0BM@LINCIIPC@NtQueryWnfStateData?5?$CFlu?3?$CFlu@"}
 {"/rva":2825104,"/size":0,"/vaddr":6445276048,"@id":"??_C@_0BM@PPMFCJEO@DnsIp6AddressToReverseNameW@"}
 {"/rva":2865936,"/size":0,"/vaddr":6445316880,"@id":"??_C@_0BN@GIEIHONG@FwpmFilterDestroyEnumHandle0@"}
 {"/rva":2529360,"/size":0,"/vaddr":6444980304,"@id":"??_C@_0BN@KPNNOOOA@D3DKMTOutputDuplReleaseFrame@"}
@@ -79,14 +79,14 @@
 {"/rva":2942024,"/size":0,"/vaddr":6445392968,"@id":"??_C@_0P@EABEBIHA@DsIsDCReadOnly@"}
 {"/rva":2971392,"/size":0,"/vaddr":6445422336,"@id":"??_C@_0P@ODNKKIJC@VariantToInt16@"}
 {"/rva":2484160,"/size":0,"/vaddr":6444935104,"@id":"??_C@_13BGNNJOKC@?$AA0@"}
-{"/rva":3165248,"/size":0,"/vaddr":6445616192,"@id":"??_C@_15HBCOKKHH@?$PP?U?$AAJ@"}
-{"/rva":3162024,"/size":0,"/vaddr":6445612968,"@id":"??_C@_15LGDGFJFA@?$PP?$LD?$PP?$IA@"}
-{"/rva":3161684,"/size":0,"/vaddr":6445612628,"@id":"??_C@_15LLGHOEOC@?$AAo?$AAe@"}
+{"/rva":3165232,"/size":0,"/vaddr":6445616176,"@id":"??_C@_15HBCOKKHH@?$PP?U?$AAJ@"}
+{"/rva":3162008,"/size":0,"/vaddr":6445612952,"@id":"??_C@_15LGDGFJFA@?$PP?$LD?$PP?$IA@"}
+{"/rva":3161668,"/size":0,"/vaddr":6445612612,"@id":"??_C@_15LLGHOEOC@?$AAo?$AAe@"}
 {"/rva":2690416,"/size":0,"/vaddr":6445141360,"@id":"??_C@_19KDNKDCPE@?$AAl?$AAp?$AAt?$AA1@"}
-{"/rva":3159696,"/size":0,"/vaddr":6445610640,"@id":"??_C@_19OPLGEGCM@?$AAT?$AAh?$AAa?$AAa@"}
-{"/rva":3174728,"/size":0,"/vaddr":6445625672,"@id":"??_C@_1DI@BAEEFJHA@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAS?$AAe?$AAt@"}
+{"/rva":3159680,"/size":0,"/vaddr":6445610624,"@id":"??_C@_19OPLGEGCM@?$AAT?$AAh?$AAa?$AAa@"}
+{"/rva":3174712,"/size":0,"/vaddr":6445625656,"@id":"??_C@_1DI@BAEEFJHA@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAS?$AAe?$AAt@"}
 {"/rva":109232,"/size":48,"/vaddr":6442560176,"@id":"?Verify@_GLOBALIZATION@DependencyMiniRepository@ARI@@QEBAJI@Z"}
-{"/rva":3158512,"/size":0,"/vaddr":6445609456,"@id":"AppModelProcessStartFailureCheckpointPreCreationExtension"}
+{"/rva":3158496,"/size":0,"/vaddr":6445609440,"@id":"AppModelProcessStartFailureCheckpointPreCreationExtension"}
 {"/procedure_size":4,"/rva":604944,"/size":4,"/vaddr":6443055888,"@id":"CommitTakeOwnershipSession"}
 {"/rva":1295536,"/size":360,"/vaddr":6443746480,"@id":"ConsoleAttachOrAllocate"}
 {"/procedure_size":29,"/rva":1427728,"/size":29,"/vaddr":6443878672,"@id":"DnsCreateStringCopy"}
@@ -110,7 +110,7 @@
 {"/procedure_size":4,"/rva":604624,"/size":4,"/vaddr":6443055568,"@id":"IsNeedEdgeBrowserInstalled"}
 {"/rva":753392,"/size":0,"/vaddr":6443204336,"@id":"IsRefreshPolicyInternalWorkerPresent"}
 {"/rva":753392,"/size":0,"/vaddr":6443204336,"@id":"IsRsopLoggingEnabledInternalWorkerPresent"}
-{"/rva":3318915,"/size":0,"/vaddr":6445769859,"@id":"IsThreadpoolTimerSet"}
+{"/rva":3318867,"/size":0,"/vaddr":6445769811,"@id":"IsThreadpoolTimerSet"}
 {"/rva":370272,"/size":192,"/vaddr":6442821216,"@id":"K32GetModuleInformation"}
 {"/procedure_size":53,"/rva":1387184,"/size":53,"/vaddr":6443838128,"@id":"LookupAccountSidW"}
 {"/procedure_size":7,"/rva":645376,"/size":7,"/vaddr":6443096320,"@id":"LsarLookupSids"}

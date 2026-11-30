@@ -89,7 +89,7 @@
 {"/rva":2634696,"/size":0,"/vaddr":6445085640,"@id":"??_C@_0CL@KIPPHGGB@RmGameModeReenableForRegistered@"}
 {"/rva":2622264,"/size":0,"/vaddr":6445073208,"@id":"??_C@_0CN@KKALAMCC@ProxyHelperClientUnregisterEven@"}
 {"/rva":2751496,"/size":0,"/vaddr":6445202440,"@id":"??_C@_0CO@LJOKCEDK@api?9ms?9win?9core?9winrt?9registrat@"}
-{"/rva":3197984,"/size":0,"/vaddr":6445648928,"@id":"??_C@_0GD@KCIDLACL@SXS?3?5?$CFs?5?9?5Failing?5thread?5create@"}
+{"/rva":3197872,"/size":0,"/vaddr":6445648816,"@id":"??_C@_0GD@KCIDLACL@SXS?3?5?$CFs?5?9?5Failing?5thread?5create@"}
 {"/rva":2629288,"/size":0,"/vaddr":6445080232,"@id":"??_C@_0L@BBFMBELK@SQLFreeEnv@"}
 {"/rva":2597240,"/size":0,"/vaddr":6445048184,"@id":"??_C@_0L@GICNPOEN@SaveDCImpl@"}
 {"/rva":2853168,"/size":0,"/vaddr":6445304112,"@id":"??_C@_0L@KADLMDIP@FwActivate@"}
@@ -101,9 +101,9 @@
 {"/rva":2903488,"/size":0,"/vaddr":6445354432,"@id":"??_C@_0P@FDDPKPON@LuiCloseHandle@"}
 {"/rva":2885432,"/size":0,"/vaddr":6445336376,"@id":"??_C@_0P@GNIOOGIB@ubrk_safeClone@"}
 {"/rva":2596352,"/size":0,"/vaddr":6445047296,"@id":"??_C@_0P@NKKGFHPP@NtGdiStartPage@"}
-{"/rva":3161852,"/size":0,"/vaddr":6445612796,"@id":"??_C@_15DFIJNBIF@?$AAl?$AAz@"}
-{"/rva":3161268,"/size":0,"/vaddr":6445612212,"@id":"??_C@_15DGELOCF@?$AA1?$AAt@"}
-{"/rva":3192272,"/size":0,"/vaddr":6445643216,"@id":"??_C@_19HKELMMGB@?$AAA?$AAu?$AAt?$AAo@"}
+{"/rva":3161836,"/size":0,"/vaddr":6445612780,"@id":"??_C@_15DFIJNBIF@?$AAl?$AAz@"}
+{"/rva":3161252,"/size":0,"/vaddr":6445612196,"@id":"??_C@_15DGELOCF@?$AA1?$AAt@"}
+{"/rva":3192256,"/size":0,"/vaddr":6445643200,"@id":"??_C@_19HKELMMGB@?$AAA?$AAu?$AAt?$AAo@"}
 {"/rva":2489888,"/size":0,"/vaddr":6444940832,"@id":"??_C@_1IG@FLEJHJI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1183144,"/size":360,"/vaddr":6443634088,"@id":"?CheckIfExtensionExistsForUser@@YAJAEAVManager_NoThrow@Cache@StateRepository@@_JPEAXAEA_N@Z"}
 {"/rva":1433456,"/size":48,"/vaddr":6443884400,"@id":"?DrawGadgetTree@@YAHPEAUHGADGET__@@PEAUHDC__@@PEBUtagRECT@@I@Z"}

@@ -74,8 +74,8 @@
 {"/rva":2748144,"/size":0,"/vaddr":6445199088,"@id":"??_C@_0CN@CFHBKMMN@api?9ms?9win?9power?9limitsmanageme@"}
 {"/rva":2879144,"/size":0,"/vaddr":6445330088,"@id":"??_C@_0DB@EHDGHBFH@WaitForMachinePolicyForegroundP@"}
 {"/rva":3009352,"/size":0,"/vaddr":6445460296,"@id":"??_C@_0DE@CNDBOFG@RtlMatchLUnicodeStringAgainstLU@"}
-{"/rva":3179080,"/size":0,"/vaddr":6445630024,"@id":"??_C@_0DG@BJILDLKC@RegSetValueExW?5?$CFws?5type?5?$CFu?5dept@"}
-{"/rva":3194808,"/size":0,"/vaddr":6445645752,"@id":"??_C@_0DJ@PKNOBDIF@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
+{"/rva":3179064,"/size":0,"/vaddr":6445630008,"@id":"??_C@_0DG@BJILDLKC@RegSetValueExW?5?$CFws?5type?5?$CFu?5dept@"}
+{"/rva":3194792,"/size":0,"/vaddr":6445645736,"@id":"??_C@_0DJ@PKNOBDIF@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
 {"/rva":3062808,"/size":0,"/vaddr":6445513752,"@id":"??_C@_0L@MDOFNBFO@SafeLPWSTR@"}
 {"/rva":2741464,"/size":0,"/vaddr":6445192408,"@id":"??_C@_0M@ODJKBBCG@biwinrt?4dll@"}
 {"/rva":3095328,"/size":0,"/vaddr":6445546272,"@id":"??_C@_0N@NGBKLPLC@FtpPutFileEx@"}
@@ -85,13 +85,13 @@
 {"/rva":3010440,"/size":0,"/vaddr":6445461384,"@id":"??_C@_0O@NDILLKIN@RtlEncodeUtf8@"}
 {"/rva":2899488,"/size":0,"/vaddr":6445350432,"@id":"??_C@_0P@HAIMPHPJ@DsGetSiteNameW@"}
 {"/rva":2524848,"/size":0,"/vaddr":6444975792,"@id":"??_C@_0P@LLFHBIJD@RoUninitialize@"}
-{"/rva":3160136,"/size":0,"/vaddr":6445611080,"@id":"??_C@_19CKACGOMD@?$AAT?$AAh?$AAa?$AAi@"}
+{"/rva":3160120,"/size":0,"/vaddr":6445611064,"@id":"??_C@_19CKACGOMD@?$AAT?$AAh?$AAa?$AAi@"}
 {"/rva":2690400,"/size":0,"/vaddr":6445141344,"@id":"??_C@_19LBGPJNBK@?$AAl?$AAp?$AAt?$AA2@"}
 {"/rva":2481024,"/size":0,"/vaddr":6444931968,"@id":"??_C@_1BA@BGCGOBGJ@?$AAM?$AAo?$AAn?$AAi?$AAk?$AAe?$AAr@"}
 {"/rva":2489544,"/size":0,"/vaddr":6444940488,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":2478200,"/size":0,"/vaddr":6444929144,"@id":"??_C@_1BK@CEKODFHB@?$AAW?$AAn?$AAf?$AAS?$AAt?$AAa?$AAt?$AAe?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":2484944,"/size":0,"/vaddr":6444935888,"@id":"??_C@_1IE@NHFLLJPC@?$AAA?$AAB?$AAC?$AAD?$AAE?$AAF?$AAG?$AAH?$AAI?$AAJ?$AAK?$AAL?$AAM?$AAN?$AAO@"}
-{"/rva":3200112,"/size":0,"/vaddr":6445651056,"@id":"??_C@_1O@HEJDOEN@?$AA?2?$AAC?$AAL?$AAS?$AAI?$AAD@"}
+{"/rva":3200256,"/size":0,"/vaddr":6445651200,"@id":"??_C@_1O@HEJDOEN@?$AA?2?$AAC?$AAL?$AAS?$AAI?$AAD@"}
 {"/rva":1397744,"/size":0,"/vaddr":6443848688,"@id":"?CDPCreateDedupedDeviceQueryInternal@@YAJPEAPEAPEAX@Z"}
 {"/rva":663392,"/size":0,"/vaddr":6443114336,"@id":"?HMONITOR_UserFree64@@YAXPEAKPEAPEAUHMONITOR__@@@Z"}
 {"/rva":634672,"/size":16,"/vaddr":6443085616,"@id":"?HotPlugSafeRemovalDriveNotificationW@@YAXPEAUHWND__@@PEAUHINSTANCE__@@PEBGH@Z"}

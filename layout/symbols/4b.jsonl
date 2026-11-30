@@ -90,8 +90,8 @@
 {"/rva":3098520,"/size":0,"/vaddr":6445549464,"@id":"??_C@_0P@DJNMMILD@mciSendStringW@"}
 {"/rva":2927544,"/size":0,"/vaddr":6445378488,"@id":"??_C@_0P@EIKEMDM@CtfImeEscapeEx@"}
 {"/rva":2962584,"/size":0,"/vaddr":6445413528,"@id":"??_C@_0P@NPMOJMEE@PeerGraphClose@"}
-{"/rva":3165664,"/size":0,"/vaddr":6445616608,"@id":"??_C@_15LJBJLFOF@?$AA?$EA?$AAQ@"}
-{"/rva":3171008,"/size":0,"/vaddr":6445621952,"@id":"??_C@_1CK@CMFHGOOC@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAo?$AAn?$AAt@"}
+{"/rva":3165648,"/size":0,"/vaddr":6445616592,"@id":"??_C@_15LJBJLFOF@?$AA?$EA?$AAQ@"}
+{"/rva":3170992,"/size":0,"/vaddr":6445621936,"@id":"??_C@_1CK@CMFHGOOC@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAo?$AAn?$AAt@"}
 {"/rva":83060,"/size":0,"/vaddr":6442534004,"@id":"?EnumerateSettingNodes@StateAtom@@QEBAJPEAUtag_STATE_ENUM_ITEM@@PEAI@Z"}
 {"/rva":31292,"/size":0,"/vaddr":6442482236,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PackageStatusInStateRepository@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":89624,"/size":0,"/vaddr":6442540568,"@id":"?GetPackageAliases@@YAJIPEAIPEAX0@Z"}
@@ -105,7 +105,7 @@
 {"/rva":1233120,"/size":288,"/vaddr":6443684064,"@id":"AppXGetDevelopmentMode"}
 {"/procedure_size":7,"/rva":610464,"/size":7,"/vaddr":6443061408,"@id":"BCryptImportKey"}
 {"/procedure_size":4,"/rva":664304,"/size":4,"/vaddr":6443115248,"@id":"BSTR_UserFree"}
-{"/rva":2399024,"/size":0,"/vaddr":6444849968,"@id":"BaseOsSystemTempVariableName"}
+{"/rva":2399040,"/size":0,"/vaddr":6444849984,"@id":"BaseOsSystemTempVariableName"}
 {"/rva":599460,"/size":216,"/vaddr":6443050404,"@id":"BasepGetFileNameInformation"}
 {"/procedure_size":4,"/rva":698992,"/size":4,"/vaddr":6443149936,"@id":"BrandingLoadImage"}
 {"/procedure_size":7,"/rva":607792,"/size":7,"/vaddr":6443058736,"@id":"CM_Open_Device_Interface_KeyW"}
@@ -114,7 +114,7 @@
 {"/procedure_size":103,"/rva":122112,"/size":103,"/vaddr":6442573056,"@id":"Common::StringBuffer::SetLength"}
 {"/procedure_size":21,"/rva":1407552,"/size":21,"/vaddr":6443858496,"@id":"CoreUICreateDuplicateWindowFactory"}
 {"/procedure_size":29,"/rva":1411520,"/size":29,"/vaddr":6443862464,"@id":"CryptBinaryToStringW"}
-{"/rva":3302319,"/size":0,"/vaddr":6445753263,"@id":"DecodeSystemPointer"}
+{"/rva":3302271,"/size":0,"/vaddr":6445753215,"@id":"DecodeSystemPointer"}
 {"/procedure_size":29,"/rva":1523872,"/size":29,"/vaddr":6443974816,"@id":"DeferWindowPosAndBand"}
 {"/rva":1093516,"/size":248,"/vaddr":6443544460,"@id":"DestroyCodePageHashTable"}
 {"/procedure_size":7,"/rva":618176,"/size":7,"/vaddr":6443069120,"@id":"DfsrDeleteSysvolMember"}
@@ -144,7 +144,7 @@
 {"/procedure_size":7,"/rva":604640,"/size":7,"/vaddr":6443055584,"@id":"IsIEDefaultBrowser"}
 {"/procedure_size":7,"/rva":628256,"/size":7,"/vaddr":6443079200,"@id":"JetDeleteTableA"}
 {"/procedure_size":7,"/rva":628528,"/size":7,"/vaddr":6443079472,"@id":"JetGetTruncateLogInfoInstanceA"}
-{"/rva":3320101,"/size":0,"/vaddr":6445771045,"@id":"LeaveCriticalSectionWhenCallbackReturns"}
+{"/rva":3320053,"/size":0,"/vaddr":6445770997,"@id":"LeaveCriticalSectionWhenCallbackReturns"}
 {"/procedure_size":7,"/rva":677536,"/size":7,"/vaddr":6443128480,"@id":"LsaUnregisterPolicyChangeNotification"}
 {"/procedure_size":7,"/rva":608688,"/size":7,"/vaddr":6443059632,"@id":"MprSetupIpInIpInterfaceFriendlyNameFree"}
 {"/procedure_size":4,"/rva":670720,"/size":4,"/vaddr":6443121664,"@id":"NdrGetSimpleTypeBufferSize"}
@@ -322,4 +322,4 @@
 {"/rva":704336,"/size":16,"/vaddr":6443155280,"@id":"sqlite3_str_length"}
 {"/procedure_size":382,"/rva":392592,"/size":382,"/vaddr":6442843536,"@id":"tip::details::TipRegistryAggregateResultsStorage::_load"}
 {"/rva":3486512,"/size":0,"/vaddr":6445937456,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":3268192,"/size":0,"/vaddr":6445719136,"@id":"ext-ms-win-ntuser-string-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3268136,"/size":0,"/vaddr":6445719080,"@id":"ext-ms-win-ntuser-string-l1-1-0_NULL_THUNK_DATA_DLN"}
