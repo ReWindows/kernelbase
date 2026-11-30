@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":845136,"/size":32,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845648,"/size":32,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83972,"/size":56,"@id":"?IsSafe@@YAHGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37216,"/size":287,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429920,"/size":96,"@id":"AppPolicyGetMediaFoundationCodecLoading"}
@@ -9,13 +9,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":358016,"/size":512,"@id":"GetStringScripts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773904,"/size":12,"@id":"GetSystemMetadataPathForPackageFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378384,"/size":192,"@id":"GetSystemWow64Directory2W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848336,"/size":10,"@id":"NetpSetLsaHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742224,"/size":192,"@id":"PathIsValidCharA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743360,"/size":80,"@id":"PathStripPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848384,"/size":10,"@id":"NetpSetLsaHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742352,"/size":192,"@id":"PathIsValidCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743488,"/size":80,"@id":"PathStripPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454800,"/size":80,"@id":"PathStripPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487288,"/size":216,"@id":"PerfpAddQueryItemToStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847552,"/size":31,"@id":"URLSubstitution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519056,"/size":8,"@id":"UiaReturnRawElementProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730528,"/size":64,"@id":"WriteConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847568,"/size":31,"@id":"URLSubstitution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519040,"/size":8,"@id":"UiaReturnRawElementProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730656,"/size":64,"@id":"WriteConsoleOutputAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510896,"/size":24,"@id":"__imp_load_ProtectFileToIdentity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513376,"/size":32,"@id":"__imp_load_TermsrvGetWindowsDirectoryW"}

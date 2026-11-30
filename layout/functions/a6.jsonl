@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":67336,"/size":72,"@id":"?HexToWord@@YAGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":787188,"/size":192,"@id":"?IsRegistryKeyOwnedBySystem@AppXMiniRepository@@CAJPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254668,"/size":76,"@id":"?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721692,"/size":148,"@id":"GetGeoInfoFromRegionName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721820,"/size":148,"@id":"GetGeoInfoFromRegionName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129724,"/size":62,"@id":"GetGlobalizationUserSettingsKind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510644,"/size":92,"@id":"IsGetEnterpriseActionForCopyPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715376,"/size":368,"@id":"NlsEventDataDescCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849888,"/size":15,"@id":"PSLookupPropertyHandlerCLSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715504,"/size":368,"@id":"NlsEventDataDescCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850976,"/size":15,"@id":"PSLookupPropertyHandlerCLSID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242128,"/size":648,"@id":"PssWalkSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476736,"/size":32,"@id":"SetSecurityDescriptorRMControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514016,"/size":32,"@id":"__imp_load_BasepQueryAppCompat"}

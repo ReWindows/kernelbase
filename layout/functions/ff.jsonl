@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":519584,"/size":10,"@id":"CreateCacheServerRpcBinding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334812,"/size":504,"@id":"EnumStateCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62032,"/size":80,"@id":"GetErrorMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":754512,"/size":224,"@id":"GetMappedFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754640,"/size":224,"@id":"GetMappedFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389024,"/size":320,"@id":"PathAllocCombine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424768,"/size":32,"@id":"ULongLongMult"}

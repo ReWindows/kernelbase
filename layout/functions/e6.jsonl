@@ -5,14 +5,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":682948,"/size":204,"@id":"GetScriptName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648384,"/size":128,"@id":"IsCharLowerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504640,"/size":96,"@id":"IsCheckDBCSEnabledExtPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734592,"/size":44,"@id":"PathMatchSpecExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734720,"/size":44,"@id":"PathMatchSpecExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792400,"/size":96,"@id":"PcwQueryCounterSetSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50448,"/size":320,"@id":"RTL_DTZItoDTZI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746720,"/size":16,"@id":"RegKrnGetAppKeyLoaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746848,"/size":16,"@id":"RegKrnGetAppKeyLoaded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86192,"/size":84,"@id":"StrCmpNICW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401568,"/size":48,"@id":"VirtualAllocEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510624,"/size":20,"@id":"__imp_load_EfsClientFreeProtectorList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507632,"/size":32,"@id":"__imp_load_WerRegisterFileWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":774016,"/size":37,"@id":"`anonymous namespace'::CleanupContextForChildProcess#2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511984,"/size":32,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerDeriveSidFromMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512016,"/size":32,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerDeriveSidFromMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520016,"/size":15,"@id":"htons"}

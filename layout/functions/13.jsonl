@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":760576,"/size":52,"@id":"?Return_Win32Msg@in1diag3@details@wil@@YAJPEAXIPEBDK1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760704,"/size":52,"@id":"?Return_Win32Msg@in1diag3@details@wil@@YAJPEAXIPEBDK1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412900,"/size":68,"@id":"AllocatePredefinedHandleUnit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90384,"/size":208,"@id":"CharUpperW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54960,"/size":24,"@id":"GetFileVersionInfoSizeW"}
@@ -6,11 +6,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":772368,"/size":64,"@id":"GetPackageApplicationResourcesContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517856,"/size":14,"@id":"LsFindNextBreakSubline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298932,"/size":124,"@id":"M_SeekAndRead"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851344,"/size":15,"@id":"ObjectFromLresult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851504,"/size":15,"@id":"ObjectFromLresult"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522582,"/size":95,"@id":"OutputDebugStringA$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4496,"/size":260,"@id":"PsmCreateKeyWithDynamicId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":828384,"/size":96,"@id":"QueryProcessAffinityUpdateMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850256,"/size":20,"@id":"RpcStringFreeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850352,"/size":20,"@id":"RpcStringFreeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527403,"/size":32,"@id":"TransactNamedPipe$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201556,"/size":56,"@id":"UnicodeOrASCIIFromUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519888,"/size":11,"@id":"WSCEnumProtocols"}

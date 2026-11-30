@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":717540,"/size":1312,"@id":"BuildCalEraFromReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728400,"/size":608,"@id":"CreateConsoleScreenBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717668,"/size":1312,"@id":"BuildCalEraFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728528,"/size":608,"@id":"CreateConsoleScreenBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354752,"/size":1272,"@id":"CreateRemoteThreadEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752432,"/size":80,"@id":"EnumPageFilesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752560,"/size":80,"@id":"EnumPageFilesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334664,"/size":148,"@id":"EnumSubtreeStateCopyKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64816,"/size":180,"@id":"GetTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97408,"/size":352,"@id":"LCMapStringW"}

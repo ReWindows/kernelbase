@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":290740,"/size":52,"@id":"?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":788632,"/size":448,"@id":"?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768696,"/size":268,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738440,"/size":172,"@id":"?PathMatchSpecHelper@@YAHPEBD0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738568,"/size":172,"@id":"?PathMatchSpecHelper@@YAHPEBD0K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147904,"/size":576,"@id":"ConstructKernelKeyPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346752,"/size":232,"@id":"GetCPFileNameFromRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50768,"/size":128,"@id":"GetDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36496,"/size":56,"@id":"GetPackageOSMaxVersionTested"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849760,"/size":10,"@id":"GetStorageSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849936,"/size":10,"@id":"GetStorageSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509540,"/size":92,"@id":"IsSHCoCreateInstanceWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791440,"/size":64,"@id":"IsSideloadingPolicyApplied"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88336,"/size":112,"@id":"NlsGetACPFromLocale"}

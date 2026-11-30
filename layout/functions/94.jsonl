@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":327160,"/size":232,"@id":"DeleteAllKeyValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62112,"/size":160,"@id":"GetDeviceDriverBaseNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189128,"/size":204,"@id":"MakeLocHashNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717120,"/size":104,"@id":"NlsClearAndSpinCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739888,"/size":16,"@id":"PathMatchSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717248,"/size":104,"@id":"NlsClearAndSpinCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740016,"/size":16,"@id":"PathMatchSpecA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792224,"/size":96,"@id":"PcwClearCounterSetSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406864,"/size":144,"@id":"SHRegOpenUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408352,"/size":96,"@id":"StrRChrW"}
