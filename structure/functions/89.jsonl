@@ -13,7 +13,6 @@
 {"@id":"Dot3EnumInterfaces","symbol_ids":["Dot3EnumInterfaces"]}
 {"@id":"DwEnumEntryDetailsEx","symbol_ids":["DwEnumEntryDetailsEx"]}
 {"@id":"EnumResourceTypesExA","symbol_ids":["EnumResourceTypesExA"]}
-{"@id":"FeatureServicing_45644802_EnableKey","symbol_ids":["FeatureServicing_45644802_EnableKey"]}
 {"@id":"FoldStringW","symbol_ids":["FoldStringW"]}
 {"@id":"GetProcessDpiAwarenessInternal","symbol_ids":["GetProcessDpiAwarenessInternal"]}
 {"@id":"GetScaleFactorForCoreWindow","symbol_ids":["GetScaleFactorForCoreWindow"]}
