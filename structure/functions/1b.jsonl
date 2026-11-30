@@ -18,7 +18,7 @@
 {"@id":"NetpCreateProvisioningPackage","symbol_ids":["NetpCreateProvisioningPackage"]}
 {"@id":"ReadConsoleInputW","symbol_ids":["ReadConsoleInputW"]}
 {"@id":"SHGetFolderPathW#1","symbol_ids":["SHGetFolderPathW"]}
-{"@id":"SampLogPrint","symbol_ids":["SampLogPrint","TracePrint","sqlite3_log"]}
+{"@id":"SampLogPrint","symbol_ids":["SampLogPrint","TracePrint","sqlite3_log","sqlite3_str_appendf"]}
 {"@id":"SetEnvironmentStringsW","symbol_ids":["SetEnvironmentStringsW"]}
 {"@id":"VerifyParametersAndGetEffectivePackageMoniker","symbol_ids":["VerifyParametersAndGetEffectivePackageMoniker"]}
 {"@id":"__imp_load_BasepNotifyLoadStringResource","symbol_ids":["__imp_load_BasepNotifyLoadStringResource"]}
