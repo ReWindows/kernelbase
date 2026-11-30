@@ -20,7 +20,6 @@
 {"@id":"RegLoadKeyW","symbol_ids":["RegLoadKeyW"]}
 {"@id":"SHAnsiToUnicode","symbol_ids":["SHAnsiToUnicode"]}
 {"@id":"SHRegDeleteEmptyUSKeyW","symbol_ids":["SHRegDeleteEmptyUSKeyW"]}
-{"@id":"SetProcessDynamicEnforcedCetCompatibleRanges","symbol_ids":["SetProcessDynamicEnforcedCetCompatibleRanges"]}
 {"@id":"SetRoamingLastObservedChangeTime","symbol_ids":["SetRoamingLastObservedChangeTime"]}
 {"@id":"UiaIAccessibleFromProvider","symbol_ids":["UiaIAccessibleFromProvider"]}
 {"@id":"WTSEnumerateSessionsExA","symbol_ids":["WTSEnumerateSessionsExA","WTSEnumerateSessionsExW","WTSEnumerateSessionsW"]}

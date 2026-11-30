@@ -1,7 +1,6 @@
 {"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z","symbol_ids":["?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"]}
 {"@id":"?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z","symbol_ids":["?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"]}
 {"@id":"?SetSize@ShStrA@@QEAAJK@Z","symbol_ids":["?SetSize@ShStrA@@QEAAJK@Z","ShStrA::SetSize"]}
-{"@id":"?reset@?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@QEAAXPEAUSRCacheManager@@@Z","symbol_ids":["?reset@?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@QEAAXPEAUSRCacheManager@@@Z"]}
 {"@id":"BasepUpdateProcessParametersField","symbol_ids":["BasepUpdateProcessParametersField"]}
 {"@id":"CloseStateContainer","symbol_ids":["CloseStateContainer"]}
 {"@id":"CreateNamedPipeW","symbol_ids":["CreateNamedPipeW"]}
