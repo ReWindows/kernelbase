@@ -18,6 +18,7 @@
 {"@id":"CompositionInputSinkLuidFromPoint","symbol_ids":["CompositionInputSinkLuidFromPoint"]}
 {"@id":"CryptHashCertificate","symbol_ids":["CryptHashCertificate"]}
 {"@id":"CtrlRoutine","symbol_ids":["CtrlRoutine"]}
+{"@id":"DafCreateAssociationSetContexts","symbol_ids":["DafCreateAssociationSetContexts"]}
 {"@id":"DeleteEnclave","symbol_ids":["DeleteEnclave"]}
 {"@id":"DevObjGetClassPropertyKeys","symbol_ids":["DevObjGetClassPropertyKeys","SetupDiGetClassPropertyKeysExW"]}
 {"@id":"DevObjOpenDeviceInterfaceRegKey","symbol_ids":["DevObjOpenDeviceInterfaceRegKey"]}
