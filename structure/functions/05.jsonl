@@ -1,16 +1,13 @@
-{"@id":"?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z","symbol_ids":["?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z","EscapeString"]}
+{"@id":"?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z","symbol_ids":["?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z"]}
 {"@id":"?IsKeyOwnedByUser@RegistryKey@Common@@SAJQEAUHKEY__@@PEAXPEA_N@Z","symbol_ids":["?IsKeyOwnedByUser@RegistryKey@Common@@SAJQEAUHKEY__@@PEAXPEA_N@Z"]}
 {"@id":"?Unregister@StateLock@@SAJPEAXI@Z","symbol_ids":["?Unregister@StateLock@@SAJPEAXI@Z"]}
 {"@id":"?_HashData@@YAXPEBEKPEAEK@Z","symbol_ids":["?_HashData@@YAXPEBEKPEAEK@Z"]}
 {"@id":"AcquireStateLock","symbol_ids":["AcquireStateLock"]}
 {"@id":"BaseValidateNetbiosName","symbol_ids":["BaseValidateNetbiosName"]}
-{"@id":"BasepIoCompletion$fin$0","symbol_ids":["BasepIoCompletion$fin$0"]}
 {"@id":"DeactivateActCtx","symbol_ids":["DeactivateActCtx"]}
-{"@id":"EnumResourceNamesInternal$fin$0","symbol_ids":["EnumResourceNamesInternal$fin$0"]}
 {"@id":"FlushFileBuffers","symbol_ids":["FlushFileBuffers"]}
 {"@id":"GetFileVersionInfoW","symbol_ids":["GetFileVersionInfoW"]}
 {"@id":"LoadLibraryExA","symbol_ids":["LoadLibraryExA"]}
-{"@id":"PathMatchSingleSpec#1","symbol_ids":["PathMatchSingleSpec"]}
 {"@id":"SHRegQueryUSValueW","symbol_ids":["SHRegQueryUSValueW"]}
 {"@id":"ValidateLocaleRegistryKey","symbol_ids":["ValidateLocaleRegistryKey"]}
 {"@id":"__imp_load_QuirkIsEnabledForPackage2Worker","symbol_ids":["__imp_load_QuirkIsEnabledForPackage2Worker"]}

@@ -1,12 +1,11 @@
 {"@id":"?EraseMarkedText@URL_STRING@@QEAAXXZ","symbol_ids":["?EraseMarkedText@URL_STRING@@QEAAXXZ"]}
 {"@id":"?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z","symbol_ids":["?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z"]}
-{"@id":"?PackageFamilyNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z","symbol_ids":["?PackageFamilyNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z","ARI::Internal::PackageFamilyNameFromId"]}
+{"@id":"?PackageFamilyNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z","symbol_ids":["?PackageFamilyNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z"]}
 {"@id":"?PathCchIsRootA@@YAHPEBD@Z","symbol_ids":["?PathCchIsRootA@@YAHPEBD@Z"]}
-{"@id":"AutoTrace","symbol_ids":["AutoTrace"]}
 {"@id":"BasepWriteRestartState","symbol_ids":["BasepWriteRestartState"]}
 {"@id":"CreateFiberEx","symbol_ids":["CreateFiberEx"]}
 {"@id":"FillConsoleOutputAttribute","symbol_ids":["FillConsoleOutputAttribute"]}
-{"@id":"FmsGetCurrentFilter","symbol_ids":["FmsGetCurrentFilter","FmsMapGdiLogicalFont","NetAccessWizard"]}
+{"@id":"FmsGetCurrentFilter","symbol_ids":["FmsGetCurrentFilter","FmsMapGdiLogicalFont"]}
 {"@id":"FreeUserPhysicalPages","symbol_ids":["FreeUserPhysicalPages"]}
 {"@id":"GetClientDynamicTimeZoneInformation","symbol_ids":["GetClientDynamicTimeZoneInformation"]}
 {"@id":"GetNumberFormatWorker","symbol_ids":["GetNumberFormatWorker"]}

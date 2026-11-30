@@ -1,7 +1,7 @@
-{"@id":"?AppendChar@StringBuilder@Common@@QEAAJG@Z","symbol_ids":["?AppendChar@StringBuilder@Common@@QEAAJG@Z","Common::StringBuilder::AppendChar"]}
+{"@id":"?AppendChar@StringBuilder@Common@@QEAAJG@Z","symbol_ids":["?AppendChar@StringBuilder@Common@@QEAAJG@Z"]}
 {"@id":"?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ","symbol_ids":["?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ"]}
 {"@id":"?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z","symbol_ids":["?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z"]}
-{"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBG0K@Z","PathMatchSpecHelper"]}
+{"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBG0K@Z"]}
 {"@id":"EnumSubtreeStateClear","symbol_ids":["EnumSubtreeStateClear"]}
 {"@id":"GetOsSafeBootMode","symbol_ids":["GetOsSafeBootMode"]}
 {"@id":"GetPreferredFont","symbol_ids":["GetPreferredFont"]}
@@ -13,5 +13,4 @@
 {"@id":"QueryValueInternalW","symbol_ids":["QueryValueInternalW"]}
 {"@id":"SetNamedPipeHandleState","symbol_ids":["SetNamedPipeHandleState"]}
 {"@id":"SetThreadIdealProcessorEx","symbol_ids":["SetThreadIdealProcessorEx"]}
-{"@id":"SymUnDName","symbol_ids":["SymUnDName","SymUnDName64","UnDecorateSymbolName"]}
 {"@id":"ValStateSetPhysicalIndexFromLogical","symbol_ids":["ValStateSetPhysicalIndexFromLogical"]}
