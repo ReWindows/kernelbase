@@ -1,4 +1,3 @@
-{"@id":"<lambda_57523d1ba1d8eee2179bbd3da35eeddb>::operator()","symbol_ids":["<lambda_57523d1ba1d8eee2179bbd3da35eeddb>::operator()"]}
 {"@id":"?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z","ARI::Internal::GetSystemMetadataPathForPackageFamily"]}
 {"@id":"AddTimeZoneRule","symbol_ids":["AddTimeZoneRule"]}
 {"@id":"DirBind","symbol_ids":["DirBind","DirCompare","DirList"]}

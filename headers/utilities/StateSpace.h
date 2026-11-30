@@ -1,18 +1,18 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 33 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 36 member(s).
 class StateSpace {
 public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@StateSpace@@SAJPEAPEAV1@@Z
-    static long Create(StateSpace * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z
     static long Create(void *, unsigned short const *, StateSpace * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z
     static long Create(unsigned short const *, unsigned short const *, StateSpace * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Create@StateSpace@@SAJPEAPEAV1@@Z
+    static long Create(StateSpace * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z
     long CreateSystemAppDataRoamingSubkey(HKEY__* *);
@@ -71,9 +71,18 @@ public:
     // Symbol: ??1StateSpace@@QEAA@XZ
     ~StateSpace();
 private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAG_K@Z
+    long AddRestrictedAppContainerPathIfNeccessary(unsigned short *, uint64_t);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetPublisherRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z
     long GetPublisherRootPath(WindissectOpaque * *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z
+    long GetSecureStateRootPathInternal(int, WindissectOpaque *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z
+    long GetSecureStateRootSubfolderPath(unsigned short const *, unsigned int, unsigned short *, unsigned int *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z
     long GetStateRootPath(WindissectOpaque * *);

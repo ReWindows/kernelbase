@@ -2,6 +2,7 @@
 {"@id":"?ReportRegWriteErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z","symbol_ids":["?ReportRegWriteErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z"]}
 {"@id":"CalcClientTimeZoneIdAndBias","symbol_ids":["CalcClientTimeZoneIdAndBias"]}
 {"@id":"ConsoleCloseIfConsoleHandle","symbol_ids":["ConsoleCloseIfConsoleHandle"]}
+{"@id":"CreateAppContainerTokenForUser","symbol_ids":["CreateAppContainerTokenForUser"]}
 {"@id":"CreateFileMappingNumaW","symbol_ids":["CreateFileMappingNumaW"]}
 {"@id":"CreateProcessInternalA$fin$2","symbol_ids":["CreateProcessInternalA$fin$2"]}
 {"@id":"DebugCreate","symbol_ids":["DebugCreate","MFLoadSignedLibrary","NetSetupInitialize","SHCreateOplockProvider","TF_GetInputScope"]}

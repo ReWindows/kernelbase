@@ -1,4 +1,4 @@
-{"@id":"<lambda_b7e1e54651930d25a9f2db3101eda44d>::operator()","symbol_ids":["<lambda_b7e1e54651930d25a9f2db3101eda44d>::operator()"]}
+{"@id":"?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAG_K@Z","symbol_ids":["?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAG_K@Z","StateSpace::AddRestrictedAppContainerPathIfNeccessary"]}
 {"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
 {"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z","symbol_ids":["?NextLiveSegment@@YAPEAGPEAGPEAKK@Z","NextLiveSegment"]}
 {"@id":"?PackageFamilyNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z","symbol_ids":["?PackageFamilyNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z"]}

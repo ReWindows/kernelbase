@@ -7,5 +7,4 @@
 {"@id":"LoadResource","symbol_ids":["LoadResource"]}
 {"@id":"PathFileExistsW","symbol_ids":["PathFileExistsW"]}
 {"@id":"VerpCheckBlock32","symbol_ids":["VerpCheckBlock32"]}
-{"@id":"_TlgKeywordOn","symbol_ids":["_TlgKeywordOn"]}
 {"@id":"glCheckFramebufferStatus","symbol_ids":["glCheckFramebufferStatus"]}
