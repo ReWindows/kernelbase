@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":514288,"/size":10,"@id":"?CvCreateDataSource@@YAJKGKPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514320,"/size":10,"@id":"?CvCreateDataSource@@YAJKGKPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254944,"/size":180,"@id":"?GetSystemMetadataPathForPackageFamily@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39172,"/size":188,"@id":"?LogInformationWithErrorCode@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":759456,"/size":64,"@id":"?LogResetError@@YAJPEBGW4ActionType@@JPEAX@Z"}
@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":512576,"/size":6,"@id":"CMP_DeleteServiceDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386064,"/size":80,"@id":"CharUpperA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471824,"/size":64,"@id":"EqualPrefixSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514576,"/size":19,"@id":"InitPropVariantFromFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514624,"/size":19,"@id":"InitPropVariantFromFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422544,"/size":32,"@id":"IsProcessorFeaturePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99872,"/size":504,"@id":"NlsValidateLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377504,"/size":64,"@id":"PathIsRelativeW"}

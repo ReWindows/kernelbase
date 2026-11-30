@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":673812,"/size":144,"@id":"?GetSchemeTypeAndFlagsA@@YA?AW4URL_SCHEME@@PEBDKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851984,"/size":18,"@id":"BrandingLoadStringForEdition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851920,"/size":18,"@id":"BrandingLoadStringForEdition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65532,"/size":324,"@id":"ConvertTimeZoneMuiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147024,"/size":144,"@id":"GetEnvironmentVariableW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18064,"/size":112,"@id":"GetPublisherRootFolder"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":514848,"/size":23,"@id":"WebGetCookies"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660832,"/size":60,"@id":"_TlgCreateWsz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500208,"/size":32,"@id":"__imp_load_CheckDBCSEnabledExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506496,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506528,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}

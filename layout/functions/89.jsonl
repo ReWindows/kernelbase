@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":143648,"/size":496,"@id":"LocalBaseRegEnumKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513264,"/size":7,"@id":"MSOOBE_DisplayUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459984,"/size":96,"@id":"QuirkIsEnabledForPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851824,"/size":20,"@id":"WerUICreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851792,"/size":20,"@id":"WerUICreate"}

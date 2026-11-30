@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":125648,"/size":576,"@id":"RegSetValueExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293760,"/size":316,"@id":"SleepEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379968,"/size":26,"@id":"StrSlash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513968,"/size":11,"@id":"TracePrintfExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513952,"/size":11,"@id":"TracePrintfExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500240,"/size":32,"@id":"__imp_load_BasepSetFileEncryptionCompression"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504224,"/size":32,"@id":"__imp_load_GetNextFgPolicyRefreshInfoInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510512,"/size":128,"@id":"__tailMerge_ext_ms_win_appxdeploymentclient_appxdeployonecore_l1_1_0_dll"}
