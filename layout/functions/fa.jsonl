@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":816636,"/size":236,"@id":"?SetRoamingLastObservedChangeTime@StateSpace@@QEAAJPEBU_FILETIME@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816620,"/size":236,"@id":"?SetRoamingLastObservedChangeTime@StateSpace@@QEAAJPEBU_FILETIME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163968,"/size":112,"@id":"CreateStateContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135484,"/size":404,"@id":"DTZItoRTL_DTZI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472880,"/size":10,"@id":"DebugCreateEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741136,"/size":468,"@id":"GetMBDefaultComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741120,"/size":468,"@id":"GetMBDefaultComp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264624,"/size":144,"@id":"GetUserDefaultLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803008,"/size":48,"@id":"GetWsChangesEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802992,"/size":48,"@id":"GetWsChangesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344496,"/size":48,"@id":"InitOnceExecuteOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416720,"/size":68,"@id":"IsDeveloperModeEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":982576,"/size":11,"@id":"SHUnicodeToAnsi"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":55060,"/size":373,"@id":"?Accept@URL_STRING@@QEAAXG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726320,"/size":32,"@id":"EnumSystemCodePagesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526185,"/size":42,"@id":"GetTempPathW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981104,"/size":19,"@id":"PSStrFormatByteSizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726304,"/size":32,"@id":"EnumSystemCodePagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526169,"/size":42,"@id":"GetTempPathW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981088,"/size":19,"@id":"PSStrFormatByteSizeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474512,"/size":9,"@id":"PathBuildRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773664,"/size":48,"@id":"ReadConsoleOutputCharacterA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792320,"/size":8,"@id":"RegKrnSetTermsrvRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773648,"/size":48,"@id":"ReadConsoleOutputCharacterA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792304,"/size":8,"@id":"RegKrnSetTermsrvRegistryExtensionFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28336,"/size":105,"@id":"StringCopyWorkerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405344,"/size":72,"@id":"__dllonexit3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511934,"/size":12,"@id":"__imp_load_BasepIsProcessAllowed"}
