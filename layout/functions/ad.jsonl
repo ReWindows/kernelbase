@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":42248,"/size":232,"@id":"?GetSystemStorageId@TrustLabelAceHelpers@@CAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":751104,"/size":144,"@id":"?SetStateVersion@StateSpace@@QEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509920,"/size":32,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserMarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509888,"/size":32,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserMarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":786096,"/size":368,"@id":"AccessCheckByTypeResultListAndAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189536,"/size":672,"@id":"BaseRegGetKeySemantics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446704,"/size":128,"@id":"CreateStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33696,"/size":144,"@id":"FindNLSString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655568,"/size":64,"@id":"IsCharBlankW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847200,"/size":15,"@id":"NetpHandleJoinedStateInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847168,"/size":15,"@id":"NetpHandleJoinedStateInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492812,"/size":60,"@id":"RtlSetClientDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216096,"/size":100,"@id":"StrChrIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850736,"/size":26,"@id":"StrToInt64ExW#1"}

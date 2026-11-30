@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":695200,"/size":324,"@id":"LoadCodePageAsDLL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390212,"/size":92,"@id":"MapSAToRpcSA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515760,"/size":3,"@id":"Netbios"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848720,"/size":14,"@id":"PropVariantToBooleanVectorAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848768,"/size":14,"@id":"PropVariantToBooleanVectorAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440768,"/size":192,"@id":"QueueUserAPC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462480,"/size":64,"@id":"RegisterGPNotificationInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852896,"/size":12,"@id":"ToplScheduleMerge"}

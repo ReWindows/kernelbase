@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":815612,"/size":144,"@id":"BasepCpuSetMasksToIdList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355756,"/size":900,"@id":"CreateDBWinMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157152,"/size":144,"@id":"CreateFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845264,"/size":12,"@id":"DisableContainerHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845328,"/size":12,"@id":"DisableContainerHwnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270864,"/size":48,"@id":"EnumSystemLocalesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":846704,"/size":23,"@id":"GetBrowserProfileDataFilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460288,"/size":176,"@id":"GetPackageResourcesProperty"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":757028,"/size":244,"@id":"?LogDMRApplicationNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668024,"/size":32,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":815456,"/size":156,"@id":"BasepCpuSetIdListToMasks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844816,"/size":46,"@id":"D3D11CreateDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844880,"/size":46,"@id":"D3D11CreateDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":803184,"/size":96,"@id":"DebugActiveProcessStop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795542,"/size":136,"@id":"EnumResourceTypesInternal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234172,"/size":100,"@id":"GetSortNodeFromToken"}

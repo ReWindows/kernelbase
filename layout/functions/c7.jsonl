@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39280,"/size":156,"@id":"?LogInformation@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60708,"/size":71,"@id":"?OpenProcessIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137424,"/size":116,"@id":"?SetCapacity@ByteBuffer@Common@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509264,"/size":32,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_DoesVolumeGroupApplyToEndpoint@@YAHPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509200,"/size":32,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_DoesVolumeGroupApplyToEndpoint@@YAHPEBG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197920,"/size":240,"@id":"CloseHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851888,"/size":35,"@id":"CoInternetParseIUri"}
 {"/cfg_edges":[],"/instructions":[],"/rva":846592,"/size":15,"@id":"CoInternetQueryFeatureDWORDDeprecated"}

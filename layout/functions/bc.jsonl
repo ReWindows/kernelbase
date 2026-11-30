@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":411600,"/size":128,"@id":"QueryActCtxSettingsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":778508,"/size":286,"@id":"ReservedForLocalUse::PackageListEntry::CreatePackageEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411108,"/size":248,"@id":"SetCtrlHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509456,"/size":32,"@id":"api_ms_win_core_bicltapi_l1_1_4_BiActivateDeferredWorkItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508848,"/size":32,"@id":"api_ms_win_core_bicltapi_l1_1_4_BiActivateDeferredWorkItem"}

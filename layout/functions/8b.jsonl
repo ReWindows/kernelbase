@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":815360,"/size":96,"@id":"SetFileIoOverlappedRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371952,"/size":80,"@id":"StrPBrkW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519600,"/size":36,"@id":"WaitForSingleObjectEx$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508976,"/size":32,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CLSIDFromProgID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508944,"/size":32,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CLSIDFromProgID"}

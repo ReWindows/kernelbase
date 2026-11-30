@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":850672,"/size":11,"@id":"SHUnicodeToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501456,"/size":32,"@id":"__imp_load_BaseRegSetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506256,"/size":32,"@id":"__imp_load_GenerateGPNotificationInternalWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509552,"/size":48,"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509584,"/size":48,"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet"}
