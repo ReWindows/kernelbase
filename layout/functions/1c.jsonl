@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":514868,"/size":204,"@id":"?ReportWNFSubscribeErrorIfNeeded@StateChangeNotification@@CAJJPEAU_WNF_STATE_NAME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124648,"/size":1220,"@id":"BasepBuildPackageSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":930608,"/size":32,"@id":"BasepUnicodeStringToAnsiSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474704,"/size":10,"@id":"GUIDFromStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474720,"/size":10,"@id":"GUIDFromStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440688,"/size":608,"@id":"GetTempFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486092,"/size":104,"@id":"PerfpCloseInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486620,"/size":400,"@id":"PerfpCreateInstance"}

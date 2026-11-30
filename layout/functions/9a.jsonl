@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":147156,"/size":346,"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K1K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":779464,"/size":164,"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":916880,"/size":304,"@id":"AccessCheckByTypeAndAuditAlarmW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474640,"/size":10,"@id":"AssocCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474656,"/size":10,"@id":"AssocCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":982336,"/size":13,"@id":"CoreEnumWindowServices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":761024,"/size":224,"@id":"EnumSystemGeoNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39072,"/size":241,"@id":"GetNlsTebCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40056,"/size":976,"@id":"GetNumberString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981008,"/size":11,"@id":"ILGetDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981024,"/size":11,"@id":"ILGetDisplayName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690672,"/size":96,"@id":"IsCharXDigitW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32868,"/size":104,"@id":"KernelBaseBaseDllInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470576,"/size":16,"@id":"LocalOpenPerformanceText"}
