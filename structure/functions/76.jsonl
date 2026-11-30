@@ -1,6 +1,7 @@
 {"@id":"?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z","symbol_ids":["?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z","BuildSegments"]}
 {"@id":"?FormatApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBG0PEAIPEAG@Z","symbol_ids":["?FormatApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBG0PEAIPEAG@Z"]}
 {"@id":"BaseRegOpenClassKeyRoot","symbol_ids":["BaseRegOpenClassKeyRoot"]}
+{"@id":"BasepConvertMitigationAuditPolicyFlags","symbol_ids":["BasepConvertMitigationAuditPolicyFlags"]}
 {"@id":"CopyReparsePoint","symbol_ids":["CopyReparsePoint"]}
 {"@id":"CreateFiber","symbol_ids":["CreateFiber"]}
 {"@id":"CreateUri","symbol_ids":["CreateUri","D3D12CreateDevice","D3D12CreateRootSignatureDeserializer","GetMarkOfTheWeb","MFCreateDXSurfaceBuffer_Stub","MFCreateVideoMixer","MFCreateVideoPresenter","MFCreateVideoPresenter2","MQOpenQueue","MsgBlobCreateStack","MsgStringCreateStack","WSDCreateDeviceProxy","WSDCreateDiscoveryProvider2","WSDCreateDiscoveryPublisher2","WSDXMLGetValueFromAny"]}

@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":995296,"/size":9168,"@id":"?CheckIfRepairNeeded@ZuneMusicRepairer@@CAJPEBGPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376392,"/size":228,"@id":"?ConvertToPackageInfo@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAJPEBU_PACKAGE_MUTABLE_PATH@23@W4PackagePathType@@AEAUPACKAGE_INFO@@AEAIAEAPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1109920,"/size":32,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281908,"/size":92,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500320,"/size":64,"@id":"CancelIoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801140,"/size":185,"@id":"CopyNameGraftNow$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426496,"/size":256,"@id":"GetEnvironmentStrings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1119232,"/size":32,"@id":"GetGroupPolicyColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70464,"/size":196,"@id":"GetLocalTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143624,"/size":228,"@id":"GetSystemInfoInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844720,"/size":400,"@id":"NlsDispatchAnsiEnumProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453720,"/size":112,"@id":"OpenWow64CrossProcessWorkConnection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472044,"/size":372,"@id":"QueryAppMemoryInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548256,"/size":112,"@id":"QuirkIsEnabledForPackage2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":989152,"/size":106,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_ab819a3c8402e2fc2023a8ddc05fe8a8> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":997072,"/size":9168,"@id":"?CheckIfRepairNeeded@ZuneMusicRepairer@@CAJPEBGPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231736,"/size":228,"@id":"?ConvertToPackageInfo@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAJPEBU_PACKAGE_MUTABLE_PATH@23@W4PackagePathType@@AEAUPACKAGE_INFO@@AEAIAEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1111712,"/size":32,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300920,"/size":88,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504832,"/size":64,"@id":"CancelIoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800724,"/size":185,"@id":"CopyNameGraftNow$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428320,"/size":256,"@id":"GetEnvironmentStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1121024,"/size":32,"@id":"GetGroupPolicyColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51136,"/size":196,"@id":"GetLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185832,"/size":232,"@id":"GetSystemInfoInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846496,"/size":400,"@id":"NlsDispatchAnsiEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459288,"/size":120,"@id":"OpenWow64CrossProcessWorkConnection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479804,"/size":372,"@id":"QueryAppMemoryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553792,"/size":112,"@id":"QuirkIsEnabledForPackage2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":990928,"/size":106,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_ab819a3c8402e2fc2023a8ddc05fe8a8> >::NotifyFailure"}
