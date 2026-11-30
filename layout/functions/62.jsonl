@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":766992,"/size":40,"@id":"?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767120,"/size":40,"@id":"?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342244,"/size":257,"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414512,"/size":16,"@id":"ConvertThreadToFiber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348352,"/size":432,"@id":"GetModuleFileNameExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800560,"/size":368,"@id":"GetNamedPipeHandleStateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800688,"/size":368,"@id":"GetNamedPipeHandleStateW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401888,"/size":224,"@id":"GetStartupInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120300,"/size":160,"@id":"InitExeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477648,"/size":432,"@id":"IsWellKnownSid"}

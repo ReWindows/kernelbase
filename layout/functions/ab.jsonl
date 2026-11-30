@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35472,"/size":96,"@id":"GetApplicationRestartSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497248,"/size":288,"@id":"GetTimeFormatA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204656,"/size":304,"@id":"LocalFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":788016,"/size":128,"@id":"PrivilegedServiceAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788144,"/size":128,"@id":"PrivilegedServiceAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656176,"/size":64,"@id":"QuirkGetData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37600,"/size":48,"@id":"SetDefaultDllDirectories"}
 {"/cfg_edges":[],"/instructions":[],"/rva":742140,"/size":168,"@id":"Wow64FindModuleEx"}
