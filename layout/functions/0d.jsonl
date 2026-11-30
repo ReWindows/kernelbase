@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":186680,"/size":220,"@id":"BasepSelectReadyChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818080,"/size":1312,"@id":"FaxFreeSenderInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818000,"/size":1184,"@id":"FaxFreeSenderInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387400,"/size":68,"@id":"GetRcConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496256,"/size":16,"@id":"MFLoadSignedLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496992,"/size":80,"@id":"MFLoadSignedLibrary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41152,"/size":124,"@id":"RtlStringCchPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649712,"/size":352,"@id":"UrlApplySchemeA"}

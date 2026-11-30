@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":404300,"/size":68,"@id":"IsNlsSqmOptedIn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718960,"/size":96,"@id":"PathUnquoteSpacesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473964,"/size":104,"@id":"PerfpNextInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782288,"/size":48,"@id":"UnregisterBadMemoryNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782272,"/size":48,"@id":"UnregisterBadMemoryNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650272,"/size":400,"@id":"UrlCompareA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341120,"/size":112,"@id":"VirtualProtectEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635112,"/size":60,"@id":"_TlgCreateWsz"}

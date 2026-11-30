@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":257444,"/size":132,"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750660,"/size":200,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750612,"/size":200,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292116,"/size":136,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269760,"/size":268,"@id":"?GetUserProfileFolderPath@@YAJW4PROFILE_FOLDER_ID@@PEBGPEAG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298000,"/size":68,"@id":"?VerifyPackageFamilyName@Internal@ARI@@YAJPEBG@Z"}

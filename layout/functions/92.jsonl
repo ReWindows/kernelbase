@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":294868,"/size":348,"@id":"?FormatApplicationUserModelId@Internal@ARI@@YAJPEBG0PEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":763816,"/size":364,"@id":"?SetCapabilities@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763800,"/size":364,"@id":"?SetCapabilities@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351216,"/size":576,"@id":"BaseRegCreateMultipartKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627444,"/size":56,"@id":"BasepChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806128,"/size":944,"@id":"FindFirstStreamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806112,"/size":944,"@id":"FindFirstStreamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409616,"/size":400,"@id":"SetFileAttributesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437872,"/size":80,"@id":"UnsubscribeStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21024,"/size":192,"@id":"UpdatePackageStatus"}

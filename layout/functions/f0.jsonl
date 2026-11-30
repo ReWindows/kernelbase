@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":730912,"/size":64,"@id":"PssWalkMarkerRewind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411968,"/size":224,"@id":"ReadDirectoryChangesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":727488,"/size":96,"@id":"RegDeleteKeyValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821440,"/size":64,"@id":"SHGlobalCounterGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821376,"/size":64,"@id":"SHGlobalCounterGetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416120,"/size":344,"@id":"Win32Rename"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489440,"/size":32,"@id":"__imp_load_DsWriteNgcKeyWWorker"}

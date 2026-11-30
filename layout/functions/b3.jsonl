@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":351856,"/size":48,"@id":"GetCurrentActCtx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310528,"/size":208,"@id":"GetModuleBaseNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151904,"/size":1204,"@id":"LocalBaseRegCreateKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801472,"/size":48,"@id":"NeedCurrentDirectoryForExePathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801456,"/size":48,"@id":"NeedCurrentDirectoryForExePathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323248,"/size":160,"@id":"PathFindFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136608,"/size":36,"@id":"RegOpenKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486576,"/size":32,"@id":"__imp_load_GetCurrentActCtxWorker"}

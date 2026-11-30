@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":444640,"/size":48,"@id":"ConvertDefaultLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471024,"/size":96,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":734208,"/size":336,"@id":"EnumPageFilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794960,"/size":208,"@id":"GetClientTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794944,"/size":208,"@id":"GetClientTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381136,"/size":144,"@id":"GetDateFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66976,"/size":44,"@id":"GetUserDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68416,"/size":312,"@id":"LoadStringBaseExW"}

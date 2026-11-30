@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":744660,"/size":200,"@id":"?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744612,"/size":200,"@id":"?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275296,"/size":400,"@id":"?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@PEAEIPEBU_FILETIME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431760,"/size":44,"@id":"AppXReleaseAppXContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175920,"/size":144,"@id":"CreateMutexExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":699928,"/size":48,"@id":"DeleteRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443552,"/size":192,"@id":"GetPackageInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751312,"/size":16,"@id":"GetSystemMetadataPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751264,"/size":16,"@id":"GetSystemMetadataPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366792,"/size":472,"@id":"InitSecurityAcls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419344,"/size":64,"@id":"K32QueryWorkingSetEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296304,"/size":68,"@id":"ReleaseStateLock"}
