@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":272740,"/size":416,"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0PEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171856,"/size":48,"@id":"CreateMutexW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309056,"/size":48,"@id":"GetTickCount64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718960,"/size":128,"@id":"PathRemoveBlanksA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325016,"/size":220,"@id":"QueryValueInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275844,"/size":416,"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0PEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174960,"/size":48,"@id":"CreateMutexW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312160,"/size":48,"@id":"GetTickCount64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717152,"/size":128,"@id":"PathRemoveBlanksA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328120,"/size":220,"@id":"QueryValueInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88224,"/size":72,"@id":"StrCmpICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651376,"/size":368,"@id":"UrlEscapeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493248,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_errorhandling_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649568,"/size":368,"@id":"UrlEscapeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496352,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_errorhandling_l1_1_0_dll"}
