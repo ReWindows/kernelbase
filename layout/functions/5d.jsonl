@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":520008,"/size":336,"@id":"<lambda_153c375de5f33f17a56417359c7fbf3b>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371760,"/size":236,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722564,"/size":92,"@id":"?ensure@?$vector_nothrow@UAggregateReport@details@tip@@@tip@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1241904,"/size":29,"@id":"AddGadgetMessageHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504780,"/size":280,"@id":"BaseRegMapClassRegistrationKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506736,"/size":144,"@id":"GetSystemTimeAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1035312,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":940240,"/size":112,"@id":"StrCmpNA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508256,"/size":320,"@id":"StrToInt64ExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472904,"/size":56,"@id":"StripLocaleNameFromLastHyphenOrUnderscore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1239728,"/size":24,"@id":"SystemFunction030"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1162112,"/size":29,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540496,"/size":11,"@id":"WinBioGetDomainLogonSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457940,"/size":1000,"@id":"_PrivCopyOffloadCapable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1112256,"/size":460,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519832,"/size":336,"@id":"<lambda_153c375de5f33f17a56417359c7fbf3b>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369872,"/size":236,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724004,"/size":92,"@id":"?ensure@?$vector_nothrow@UAggregateReport@details@tip@@@tip@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1243280,"/size":29,"@id":"AddGadgetMessageHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503804,"/size":280,"@id":"BaseRegMapClassRegistrationKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505760,"/size":144,"@id":"GetSystemTimeAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036640,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":941568,"/size":112,"@id":"StrCmpNA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507280,"/size":320,"@id":"StrToInt64ExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470680,"/size":56,"@id":"StripLocaleNameFromLastHyphenOrUnderscore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1241104,"/size":24,"@id":"SystemFunction030"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1163488,"/size":29,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540320,"/size":11,"@id":"WinBioGetDomainLogonSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455716,"/size":1000,"@id":"_PrivCopyOffloadCapable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1113632,"/size":460,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}
