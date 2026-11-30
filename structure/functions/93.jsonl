@@ -7,7 +7,6 @@
 {"@id":"CreateEnclave","symbol_ids":["CreateEnclave"]}
 {"@id":"GetCurrentPackageContext","symbol_ids":["GetCurrentPackageContext"]}
 {"@id":"GetSortHashValue","symbol_ids":["GetSortHashValue"]}
-{"@id":"IStream_ReadStrLong","symbol_ids":["IStream_ReadStrLong","IndexedDB_BrowserQuota_GetSpaceConsumption","RegisterCurrentWindowChangeListener","SHCreateAssociationRegistration","SHCreateStartModelWithStockFactory","SHCreateViewPinUnpinControllerWithStockFactory"]}
 {"@id":"IsValidCurrencyFormat","symbol_ids":["IsValidCurrencyFormat"]}
 {"@id":"PathCchCombineEx","symbol_ids":["PathCchCombineEx"]}
 {"@id":"QueryUnbiasedInterruptTimePrecise","symbol_ids":["QueryUnbiasedInterruptTimePrecise"]}

@@ -1,4 +1,3 @@
-{"@id":"?AddAowDLLDirectory@@YAJPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?AddAowDLLDirectory@@YAJPEAU_APPX_PROCESS_CONTEXT@@@Z"]}
 {"@id":"?ConvertSidToString@SidHelper@Common@@SAJQEAXPEAVStringBuffer@2@@Z","symbol_ids":["?ConvertSidToString@SidHelper@Common@@SAJQEAXPEAVStringBuffer@2@@Z"]}
 {"@id":"?NtSidToString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z","symbol_ids":["?NtSidToString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"]}
 {"@id":"?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z","symbol_ids":["?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z"]}

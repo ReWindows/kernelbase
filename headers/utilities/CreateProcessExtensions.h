@@ -20,6 +20,6 @@ public:
     static void ReleaseAppXContext(_APPX_PROCESS_CONTEXT *);
 private:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH@Z
-    static long VerifyParametersAndGetEffectivePackageMoniker(void *, ::Common::COMMON_STRING *, _SECURITY_CAPABILITIES *, ::Common::StringBuffer *, int *);
+    // Symbol: ?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH4@Z
+    static long VerifyParametersAndGetEffectivePackageMoniker(void *, ::Common::COMMON_STRING *, _SECURITY_CAPABILITIES *, ::Common::StringBuffer *, int *, int *);
 };

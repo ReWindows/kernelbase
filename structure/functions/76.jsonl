@@ -8,3 +8,4 @@
 {"@id":"SHRegOpenUSKeyW","symbol_ids":["SHRegOpenUSKeyW"]}
 {"@id":"UrlIsNoHistoryW","symbol_ids":["UrlIsNoHistoryW"]}
 {"@id":"VirtualFreeEx","symbol_ids":["VirtualFreeEx"]}
+{"@id":"sqlite3_column_double","symbol_ids":["sqlite3_column_double","sqlite3_value_double"]}

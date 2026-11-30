@@ -9,3 +9,4 @@
 {"@id":"PSPropertyBag_ReadRECTL","symbol_ids":["PSPropertyBag_ReadRECTL"]}
 {"@id":"PerfpReplyNotification","symbol_ids":["PerfpReplyNotification"]}
 {"@id":"SetConsoleTextAttribute","symbol_ids":["SetConsoleTextAttribute"]}
+{"@id":"TelpReadGroupPolicySetting","symbol_ids":["TelpReadGroupPolicySetting"]}

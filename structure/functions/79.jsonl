@@ -8,7 +8,6 @@
 {"@id":"ExpandEnvironmentStringsA","symbol_ids":["ExpandEnvironmentStringsA"]}
 {"@id":"GetDefaultPartitionForCurrentUser","symbol_ids":["GetDefaultPartitionForCurrentUser"]}
 {"@id":"GetOverlappedResult","symbol_ids":["GetOverlappedResult"]}
-{"@id":"IsAnimationsEnabled","symbol_ids":["IsAnimationsEnabled","IsPalette"]}
 {"@id":"IsBaseCheckElevationPresent","symbol_ids":["IsBaseCheckElevationPresent","IsBaseDestroyVDMEnvironmentPresent","IsBaseElevationPostProcessingPresent","IsBaseIsDosApplicationPresent","IsBaseUpdateVDMEntryPresent","IsBaseWriteErrorElevationRequiredEventPresent","IsBasepAppContainerEnvironmentExtensionPresent","IsBasepAppXExtensionPresent","IsBasepCheckWebBladeHashesPresent","IsBasepCheckWinSaferRestrictionsPresent","IsBasepConstructSxsCreateProcessMessagePresent","IsBasepFreeAppCompatDataPresent","IsBasepGetAppCompatDataPresent","IsBasepIsProcessAllowedPresent","IsBasepProcessInvalidImagePresent","IsBasepQueryAppCompatPresent","IsBasepReleaseSxsCreateProcessUtilityStructPresent","IsNtVdm64CreateProcessInternalWPresent","IsRaiseInvalid16BitExeErrorPresent"]}
 {"@id":"LocalBaseRegGetKeySecurity","symbol_ids":["LocalBaseRegGetKeySecurity"]}
 {"@id":"RegCreateKeyExW","symbol_ids":["RegCreateKeyExW"]}

@@ -7,7 +7,6 @@
 {"@id":"GetFileAttributesA","symbol_ids":["GetFileAttributesA"]}
 {"@id":"GetInstalledMUILanguages","symbol_ids":["GetInstalledMUILanguages"]}
 {"@id":"McGenControlCallbackV2","symbol_ids":["McGenControlCallbackV2"]}
-{"@id":"PackageFamilyNameFromFullName","symbol_ids":["PackageFamilyNameFromFullName"]}
 {"@id":"PathRemoveFileSpecW","symbol_ids":["PathRemoveFileSpecW"]}
 {"@id":"PssWalkMarkerRewind","symbol_ids":["PssWalkMarkerRewind","PssWalkMarkerSeekToBeginning"]}
 {"@id":"ReadDirectoryChangesW","symbol_ids":["ReadDirectoryChangesW"]}

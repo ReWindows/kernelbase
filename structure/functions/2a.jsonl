@@ -4,7 +4,9 @@
 {"@id":"BasepCreateLowBox","symbol_ids":["BasepCreateLowBox"]}
 {"@id":"GetOverlappedResultEx","symbol_ids":["GetOverlappedResultEx"]}
 {"@id":"GetSystemFileCacheSize","symbol_ids":["GetSystemFileCacheSize"]}
+{"@id":"HviGetHardwareFeatures","symbol_ids":["HviGetHardwareFeatures"]}
 {"@id":"ImpersonateSelf","symbol_ids":["ImpersonateSelf"]}
 {"@id":"PerfpFindCounterSet","symbol_ids":["PerfpFindCounterSet"]}
 {"@id":"SetProcessDefaultCpuSets","symbol_ids":["SetProcessDefaultCpuSets"]}
 {"@id":"SetProcessWorkingSetSizeEx","symbol_ids":["SetProcessWorkingSetSizeEx"]}
+{"@id":"UnsubscribeEdpEnabledStateChange","symbol_ids":["UnsubscribeEdpEnabledStateChange"]}

@@ -12,3 +12,4 @@
 {"@id":"SetThreadUILanguage","symbol_ids":["SetThreadUILanguage"]}
 {"@id":"StrCmpW","symbol_ids":["StrCmpW"]}
 {"@id":"__imp_load_EfsClientQueryProtectors","symbol_ids":["__imp_load_EfsClientQueryProtectors"]}
+{"@id":"api_ms_win_downlevel_advapi32_l2_1_1_OpenTraceW","symbol_ids":["api_ms_win_downlevel_advapi32_l2_1_1_OpenTraceW"]}

@@ -5,3 +5,4 @@
 {"@id":"Internal_EnumSystemLocales","symbol_ids":["Internal_EnumSystemLocales"]}
 {"@id":"IsDBCSLeadByte","symbol_ids":["IsDBCSLeadByte"]}
 {"@id":"TelpCeipIsOptedInImpl","symbol_ids":["TelpCeipIsOptedInImpl"]}
+{"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredFree","symbol_ids":["api_ms_win_downlevel_advapi32_l2_1_1_CredFree","api_ms_win_downlevel_ole32_l1_1_1_CoFreeUnusedLibraries","api_ms_win_downlevel_ole32_l1_1_1_CoFreeUnusedLibrariesEx","api_ms_win_downlevel_ole32_l1_1_1_CoTaskMemFree","api_ms_win_downlevel_ole32_l1_1_1_CoUninitialize","api_ms_win_downlevel_shlwapi_l2_1_1_IUnknown_AtomicRelease","api_ms_win_downlevel_shlwapi_l2_1_1_IUnknown_Set","ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_FreeMemory","ext_ms_win_rastlsext_eap_l1_1_0_RasTlsExt_FreeMemory","ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_FreeMemoryExt"]}

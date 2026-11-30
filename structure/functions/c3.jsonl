@@ -5,6 +5,7 @@
 {"@id":"RegLoadAppKeyA","symbol_ids":["RegLoadAppKeyA"]}
 {"@id":"SetEvent","symbol_ids":["SetEvent"]}
 {"@id":"StrCmpICA","symbol_ids":["StrCmpICA"]}
+{"@id":"VE_GetTileInfoByAppRefFastMarshal","symbol_ids":["VE_GetTileInfoByAppRefFastMarshal"]}
 {"@id":"VerLanguageNameA","symbol_ids":["VerLanguageNameA"]}
 {"@id":"WTSGetServiceSessionId","symbol_ids":["WTSGetServiceSessionId"]}
 {"@id":"__imp_load_BasepFreeAppCompatData","symbol_ids":["__imp_load_BasepFreeAppCompatData"]}

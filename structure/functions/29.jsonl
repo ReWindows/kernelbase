@@ -9,5 +9,6 @@
 {"@id":"PathIsUNCServerA","symbol_ids":["PathIsUNCServerA"]}
 {"@id":"PsmEqualApplication","symbol_ids":["PsmEqualApplication"]}
 {"@id":"SetProcessPreferredUILanguages","symbol_ids":["SetProcessPreferredUILanguages"]}
+{"@id":"SetThreadDescription","symbol_ids":["SetThreadDescription"]}
 {"@id":"SetThreadpoolThreadMinimum","symbol_ids":["SetThreadpoolThreadMinimum"]}
 {"@id":"TzSpecificLocalTimeToSystemTimeEx","symbol_ids":["TzSpecificLocalTimeToSystemTimeEx"]}

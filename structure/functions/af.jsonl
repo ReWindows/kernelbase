@@ -1,6 +1,6 @@
-{"@id":"?Close@FindFileHandle@?A0x3f6af734@@QEAAXXZ","symbol_ids":["?Close@FindFileHandle@?A0x3f6af734@@QEAAXXZ"]}
 {"@id":"?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z","symbol_ids":["?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z"]}
 {"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBG_KAEAVByteBuffer@2@PEAK@Z","symbol_ids":["?GetValue@RegistryKey@Common@@QEAAJPEBG_KAEAVByteBuffer@2@PEAK@Z"]}
+{"@id":"?IsDirAndShouldBeWalked@DirectoryTreeWalker@Common@@AEBA_NAEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?IsDirAndShouldBeWalked@DirectoryTreeWalker@Common@@AEBA_NAEBU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCopyA@@YAJPEAD_KPEBD@Z"]}
 {"@id":"ConsoleCopyStringToBuffer","symbol_ids":["ConsoleCopyStringToBuffer"]}
 {"@id":"GetAlternatePackageRoots","symbol_ids":["GetAlternatePackageRoots","GetSystemStateRootFolder","SaveAlternatePackageRootPath","SaveStateRootFolderPath"]}

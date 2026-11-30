@@ -1,5 +1,7 @@
+{"@id":"?DefaultBreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?DefaultBreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z"]}
 {"@id":"?SerializeCapabilitiesAndAttributes@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z","symbol_ids":["?SerializeCapabilitiesAndAttributes@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z"]}
 {"@id":"?Verify@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
+{"@id":"AppPolicyGetShowDeveloperDiagnostic","symbol_ids":["AppPolicyGetShowDeveloperDiagnostic"]}
 {"@id":"ApplicationUserModelIdFromProductId","symbol_ids":["ApplicationUserModelIdFromProductId"]}
 {"@id":"BasepGetVolumeDosLetterNameFromNTName","symbol_ids":["BasepGetVolumeDosLetterNameFromNTName"]}
 {"@id":"CreateSemaphoreExW","symbol_ids":["CreateSemaphoreExW"]}

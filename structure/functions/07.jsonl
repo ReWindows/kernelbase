@@ -1,4 +1,5 @@
 {"@id":"?AppendChar@StringBuilder@Common@@QEAAJG@Z","symbol_ids":["?AppendChar@StringBuilder@Common@@QEAAJG@Z"]}
+{"@id":"?BuildFragment@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildFragment@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"]}
 {"@id":"?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ","symbol_ids":["?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ"]}
 {"@id":"?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z","symbol_ids":["?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z"]}
 {"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBG0K@Z"]}
@@ -10,6 +11,7 @@
 {"@id":"OpenEventW","symbol_ids":["OpenEventW"]}
 {"@id":"OpenProcessToken","symbol_ids":["OpenProcessToken"]}
 {"@id":"PathIsUNCEx","symbol_ids":["PathIsUNCEx"]}
+{"@id":"QueryValueInternalW","symbol_ids":["QueryValueInternalW"]}
 {"@id":"SetNamedPipeHandleState","symbol_ids":["SetNamedPipeHandleState"]}
 {"@id":"SetThreadIdealProcessorEx","symbol_ids":["SetThreadIdealProcessorEx"]}
 {"@id":"ValStateSetPhysicalIndexFromLogical","symbol_ids":["ValStateSetPhysicalIndexFromLogical"]}

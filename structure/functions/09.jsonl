@@ -2,6 +2,7 @@
 {"@id":"?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z","symbol_ids":["?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z"]}
 {"@id":"?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z","symbol_ids":["?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z"]}
 {"@id":"?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAIPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","symbol_ids":["?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAIPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"]}
+{"@id":"AppPolicyGetClrCompat","symbol_ids":["AppPolicyGetClrCompat"]}
 {"@id":"BaseRegMapClassOnAccessDenied","symbol_ids":["BaseRegMapClassOnAccessDenied"]}
 {"@id":"BasepGetNameNonVolatileFromReg","symbol_ids":["BasepGetNameNonVolatileFromReg"]}
 {"@id":"BasepOpenBaseObjectDirectory","symbol_ids":["BasepOpenBaseObjectDirectory"]}
@@ -14,3 +15,4 @@
 {"@id":"MapChineseJapanese","symbol_ids":["MapChineseJapanese"]}
 {"@id":"PathIsValidCharW","symbol_ids":["PathIsValidCharW"]}
 {"@id":"VerifyPackageFullName","symbol_ids":["VerifyPackageFullName"]}
+{"@id":"__imp_load_LoadAppExecutionAliasInfo","symbol_ids":["__imp_load_LoadAppExecutionAliasInfo"]}

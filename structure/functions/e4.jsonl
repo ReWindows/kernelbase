@@ -8,6 +8,7 @@
 {"@id":"LockFile","symbol_ids":["LockFile"]}
 {"@id":"PathAppendW","symbol_ids":["PathAppendW"]}
 {"@id":"PeekNamedPipe","symbol_ids":["PeekNamedPipe"]}
+{"@id":"QueryVirtualMemoryInformation","symbol_ids":["QueryVirtualMemoryInformation"]}
 {"@id":"StrCpyNXA","symbol_ids":["StrCpyNXA"]}
 {"@id":"StrRStrIW","symbol_ids":["StrRStrIW"]}
 {"@id":"TlsGetValue","symbol_ids":["TlsGetValue"]}

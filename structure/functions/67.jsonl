@@ -13,4 +13,4 @@
 {"@id":"OpenThread","symbol_ids":["OpenThread"]}
 {"@id":"PathFindFileNameA","symbol_ids":["PathFindFileNameA"]}
 {"@id":"SetCommConfig","symbol_ids":["SetCommConfig"]}
-{"@id":"ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_FreeMemory","symbol_ids":["ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_FreeMemory","ext_ms_win_rastlsext_eap_l1_1_0_RasTlsExt_FreeMemory","ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_FreeMemoryExt"]}
+{"@id":"__imp_load_CompleteAppExecutionAliasProcessCreation","symbol_ids":["__imp_load_CompleteAppExecutionAliasProcessCreation"]}

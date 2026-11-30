@@ -1,4 +1,5 @@
 {"@id":"?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z","symbol_ids":["?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z"]}
+{"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z","symbol_ids":["?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"]}
 {"@id":"BasepCopySecurityInformation","symbol_ids":["BasepCopySecurityInformation"]}
 {"@id":"BasepTpIoFinalizationCallback","symbol_ids":["BasepTpIoFinalizationCallback"]}
 {"@id":"GetThreadErrorMode","symbol_ids":["GetThreadErrorMode"]}
@@ -9,3 +10,4 @@
 {"@id":"StrSpnA","symbol_ids":["StrSpnA"]}
 {"@id":"WriteConsoleInputA","symbol_ids":["WriteConsoleInputA"]}
 {"@id":"__imp_load_UnregisterGPNotificationInternalWorker","symbol_ids":["__imp_load_UnregisterGPNotificationInternalWorker"]}
+{"@id":"__tailMerge_ext_ms_win_com_psmregister_l1_2_1_dll","symbol_ids":["__tailMerge_ext_ms_win_com_psmregister_l1_2_1_dll"]}

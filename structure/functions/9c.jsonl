@@ -6,7 +6,6 @@
 {"@id":"FillConsoleOutputCharacterA","symbol_ids":["FillConsoleOutputCharacterA"]}
 {"@id":"GetSidSubAuthority","symbol_ids":["GetSidSubAuthority"]}
 {"@id":"PerfSetULongCounterValue","symbol_ids":["PerfSetULongCounterValue"]}
-{"@id":"ResetThreadUIPreferredLanguage","symbol_ids":["ResetThreadUIPreferredLanguage"]}
 {"@id":"SHRegWriteUSValueA","symbol_ids":["SHRegWriteUSValueA"]}
 {"@id":"TlsFree","symbol_ids":["TlsFree"]}
 {"@id":"__imp_load_DsReadNgcKeyWWorker","symbol_ids":["__imp_load_DsReadNgcKeyWWorker"]}

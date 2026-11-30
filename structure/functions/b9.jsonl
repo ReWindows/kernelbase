@@ -11,4 +11,5 @@
 {"@id":"MapSAToRpcSA","symbol_ids":["MapSAToRpcSA"]}
 {"@id":"QueueUserAPC","symbol_ids":["QueueUserAPC"]}
 {"@id":"RegisterGPNotificationInternal","symbol_ids":["RegisterGPNotificationInternal"]}
+{"@id":"__imp_load_CheckAppXPackageBreakaway","symbol_ids":["__imp_load_CheckAppXPackageBreakaway"]}
 {"@id":"__tailMerge_ext_ms_win_kernel32_quirks_l1_1_1_dll","symbol_ids":["__tailMerge_ext_ms_win_kernel32_quirks_l1_1_1_dll"]}

@@ -1,4 +1,3 @@
-{"@id":"?GetContentUriRules@_APPLICATION@DependencyMiniRepository@ARI@@QEBAPEBGXZ","symbol_ids":["?GetContentUriRules@_APPLICATION@DependencyMiniRepository@ARI@@QEBAPEBGXZ"]}
 {"@id":"?SetSize@ShStrW@@QEAAJK@Z","symbol_ids":["?SetSize@ShStrW@@QEAAJK@Z"]}
 {"@id":"AllocConsole","symbol_ids":["AllocConsole"]}
 {"@id":"CloseGlobalizationUserSettingsKey","symbol_ids":["CloseGlobalizationUserSettingsKey"]}
@@ -10,6 +9,7 @@
 {"@id":"PathParseIconLocationW","symbol_ids":["PathParseIconLocationW"]}
 {"@id":"PathRemoveExtensionA","symbol_ids":["PathRemoveExtensionA"]}
 {"@id":"SetLocalTime","symbol_ids":["SetLocalTime"]}
+{"@id":"TelpReadUsersGroupPolicySetting","symbol_ids":["TelpReadUsersGroupPolicySetting"]}
 {"@id":"_SetGlobalCacheGeneration","symbol_ids":["_SetGlobalCacheGeneration"]}
 {"@id":"__delayLoadHelper2","symbol_ids":["__delayLoadHelper2"]}
 {"@id":"__imp_load_FreeGPOListInternalWWorker","symbol_ids":["__imp_load_FreeGPOListInternalWWorker"]}

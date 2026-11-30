@@ -3,6 +3,7 @@
 {"@id":"AccessCheck","symbol_ids":["AccessCheck"]}
 {"@id":"AcmEngineCreate","symbol_ids":["AcmEngineCreate","AcmEngineGenerateMigXml"]}
 {"@id":"BaseDllFreeResourceId","symbol_ids":["BaseDllFreeResourceId"]}
+{"@id":"CouldMultiUserAppsBehaviorBePossibleForPackage","symbol_ids":["CouldMultiUserAppsBehaviorBePossibleForPackage"]}
 {"@id":"CreateIoCompletionPort","symbol_ids":["CreateIoCompletionPort"]}
 {"@id":"GetEightBitStringToUnicodeSizeRoutine","symbol_ids":["GetEightBitStringToUnicodeSizeRoutine"]}
 {"@id":"GetSecurityDescriptorGroup","symbol_ids":["GetSecurityDescriptorGroup"]}

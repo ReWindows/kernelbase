@@ -2,6 +2,7 @@
 {"@id":"AddAccessDeniedObjectAce","symbol_ids":["AddAccessDeniedObjectAce"]}
 {"@id":"GetFileVersionInfoSizeA","symbol_ids":["GetFileVersionInfoSizeA"]}
 {"@id":"IsResourceManagerQueueIsResourceReferencePresent","symbol_ids":["IsResourceManagerQueueIsResourceReferencePresent"]}
+{"@id":"IsWow64Process2","symbol_ids":["IsWow64Process2"]}
 {"@id":"PerfpCloseProvider","symbol_ids":["PerfpCloseProvider"]}
 {"@id":"StrStrW","symbol_ids":["StrStrW"]}
 {"@id":"UrlCombineW","symbol_ids":["UrlCombineW"]}

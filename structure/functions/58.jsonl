@@ -5,7 +5,7 @@
 {"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z","symbol_ids":["?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"]}
 {"@id":"AppXUpdatePackageCapabilities","symbol_ids":["AppXUpdatePackageCapabilities"]}
 {"@id":"BaseRegGetUserAndMachineClass","symbol_ids":["BaseRegGetUserAndMachineClass"]}
-{"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage","symbol_ids":["CreateStorageItemFromShellItem_FullTrustCaller_ForPackage","SHCreateStartTileGridMetricsCalculator","StgMakeUniqueName"]}
+{"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage","symbol_ids":["CreateStorageItemFromShellItem_FullTrustCaller_ForPackage","StgMakeUniqueName"]}
 {"@id":"GetCodePageDLLPathName","symbol_ids":["GetCodePageDLLPathName"]}
 {"@id":"GetTargetPlatformContext","symbol_ids":["GetTargetPlatformContext"]}
 {"@id":"PerfSetCounterRefValue","symbol_ids":["PerfSetCounterRefValue"]}

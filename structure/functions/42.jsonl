@@ -15,5 +15,5 @@
 {"@id":"StrSpnW","symbol_ids":["StrSpnW"]}
 {"@id":"WTSIsServerContainer","symbol_ids":["WTSIsServerContainer"]}
 {"@id":"__imp_load_GetDateFormatWWorker","symbol_ids":["__imp_load_GetDateFormatWWorker"]}
-{"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob","symbol_ids":["api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob","api_ms_win_security_credentials_l2_1_0_CredParseUserNameWithType","api_ms_win_security_credentials_l2_1_0_CredpEncodeSecret","ext_ms_onecore_dcomp_l1_1_0_DCompositionEnableDDASupport"]}
+{"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob","symbol_ids":["api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob","api_ms_win_security_credentials_l2_1_0_CredParseUserNameWithType","api_ms_win_security_credentials_l2_1_0_CredpEncodeSecret"]}
 {"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference","symbol_ids":["ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference","ext_ms_win_uxtheme_themes_l1_1_1_GetImmersiveUserColorSetPreference"]}

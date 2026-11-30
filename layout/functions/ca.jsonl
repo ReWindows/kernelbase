@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":194780,"/size":612,"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12216,"/size":232,"@id":"?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447280,"/size":80,"@id":"DeleteTimerQueueEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429728,"/size":80,"@id":"FreeLibraryAndExitThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355040,"/size":96,"@id":"GetModuleHandleExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421952,"/size":76,"@id":"GetNLSVersionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162988,"/size":612,"@id":"NullTerminateRegExpandSzString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502736,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_quirks_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58908,"/size":580,"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472960,"/size":32,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10488,"/size":264,"@id":"?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461872,"/size":80,"@id":"DeleteTimerQueueEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436320,"/size":80,"@id":"FreeLibraryAndExitThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348352,"/size":96,"@id":"GetModuleHandleExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294896,"/size":76,"@id":"GetNLSVersionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149116,"/size":612,"@id":"NullTerminateRegExpandSzString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500432,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_quirks_l1_1_0_dll"}

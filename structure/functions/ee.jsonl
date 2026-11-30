@@ -4,7 +4,6 @@
 {"@id":"?LogDMRGetApplicationIdentityFailed@DependencyMiniRepository@ARI@@YAXPEBGJ_KPEBX@Z","symbol_ids":["?LogDMRGetApplicationIdentityFailed@DependencyMiniRepository@ARI@@YAXPEBGJ_KPEBX@Z"]}
 {"@id":"?Push@Containers@WalkStructuredState@@QEAAJPEAXPEAUtag_STATE_ENUM_ITEM@@@Z","symbol_ids":["?Push@Containers@WalkStructuredState@@QEAAJPEAXPEAUtag_STATE_ENUM_ITEM@@@Z"]}
 {"@id":"?ReserveBuffer@StateAtom@@IEAAJI@Z","symbol_ids":["?ReserveBuffer@StateAtom@@IEAAJI@Z"]}
-{"@id":"?VerifyAoWPackage@@YAJPEAUCOMMON_STRING@Common@@PEAH@Z","symbol_ids":["?VerifyAoWPackage@@YAJPEAUCOMMON_STRING@Common@@PEAH@Z"]}
 {"@id":"AreThereVisibleShutdownScriptsInternal","symbol_ids":["AreThereVisibleShutdownScriptsInternal"]}
 {"@id":"BasepCopyCompression","symbol_ids":["BasepCopyCompression"]}
 {"@id":"BasepGetModuleHandleExW","symbol_ids":["BasepGetModuleHandleExW"]}

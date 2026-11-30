@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 3 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 2 member(s).
 namespace Common {
 class GlobalHeap {
 public:
@@ -11,8 +11,5 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Free@GlobalHeap@Common@@SAXPEAX@Z
     static void Free(void *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ReAlloc@GlobalHeap@Common@@SAJPEAX_KPEAPEAX@Z
-    static long ReAlloc(void *, uint64_t, void * *);
 };
 } // namespace Common

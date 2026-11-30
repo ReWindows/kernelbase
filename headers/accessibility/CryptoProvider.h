@@ -17,8 +17,5 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?StartDigest@CryptoProvider@Common@@QEAAJXZ
     long StartDigest();
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1CryptoProvider@Common@@QEAA@XZ
-    ~CryptoProvider();
 };
 } // namespace Common

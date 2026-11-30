@@ -3,6 +3,7 @@
 {"@id":"?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z","symbol_ids":["?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z"]}
 {"@id":"?Insert@StringBuilder@Common@@QEAAJKK@Z","symbol_ids":["?Insert@StringBuilder@Common@@QEAAJKK@Z"]}
 {"@id":"?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z","symbol_ids":["?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"]}
+{"@id":"?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"AppXGetDevelopmentMode","symbol_ids":["AppXGetDevelopmentMode"]}
 {"@id":"BasepGetFileNameInformation","symbol_ids":["BasepGetFileNameInformation"]}
 {"@id":"DestroyCodePageHashTable","symbol_ids":["DestroyCodePageHashTable"]}

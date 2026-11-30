@@ -1,6 +1,7 @@
 {"@id":"?EtwDynamicPropertiesError@ReservedForLocalUse@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG@Z","symbol_ids":["?EtwDynamicPropertiesError@ReservedForLocalUse@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG@Z"]}
 {"@id":"?_SetStr@ShStrA@@AEAAJPEBGK@Z","symbol_ids":["?_SetStr@ShStrA@@AEAAJPEBGK@Z"]}
 {"@id":"AddRefActCtx","symbol_ids":["AddRefActCtx"]}
+{"@id":"AppModelPolicy_GetPolicy","symbol_ids":["AppModelPolicy_GetPolicy"]}
 {"@id":"CleanLocaleName","symbol_ids":["CleanLocaleName"]}
 {"@id":"ClearCommError","symbol_ids":["ClearCommError"]}
 {"@id":"GetCommModemStatus","symbol_ids":["GetCommModemStatus"]}

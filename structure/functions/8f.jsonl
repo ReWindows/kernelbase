@@ -11,4 +11,4 @@
 {"@id":"QISearch","symbol_ids":["QISearch"]}
 {"@id":"RegQueryInfoKeyA","symbol_ids":["RegQueryInfoKeyA"]}
 {"@id":"StringCchCatExW","symbol_ids":["StringCchCatExW"]}
-{"@id":"VE_GetAllTilesInViewFastMarshal","symbol_ids":["VE_GetAllTilesInViewFastMarshal"]}
+{"@id":"VE_GetAllTilesInViewFastMarshal","symbol_ids":["VE_GetAllTilesInViewFastMarshal","VE_GetTileInfoFastMarshal","VE_GetTileViewFastMarshal"]}

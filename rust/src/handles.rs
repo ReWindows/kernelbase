@@ -14,9 +14,6 @@ pub struct ARI_DependencyMiniRepository { _opaque: [u8; 0] }
 pub struct ARI_DependencyMiniRepository__ALTERNATE_PATH { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ARI_DependencyMiniRepository__APPLICATION { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ARI_DependencyMiniRepository__DEPENDENCY_GRAPH { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -216,16 +213,4 @@ pub struct WalkStructuredState { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct WalkStructuredState_Containers { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct anonymous_namespace { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct anonymous_namespace__FindFileHandle { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct anonymous_namespace__Remover { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct anonymous_namespace__TemporarilyAppendFileNameToPath { _opaque: [u8; 0] }
 

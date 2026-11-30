@@ -6,6 +6,7 @@
 {"@id":"BasepGetModuleHandleExParameterValidation","symbol_ids":["BasepGetModuleHandleExParameterValidation"]}
 {"@id":"ConvertToAutoInheritPrivateObjectSecurity","symbol_ids":["ConvertToAutoInheritPrivateObjectSecurity"]}
 {"@id":"CopyOffloadFreeContext","symbol_ids":["CopyOffloadFreeContext"]}
+{"@id":"EnumResourceNamesW","symbol_ids":["EnumResourceNamesW"]}
 {"@id":"FmsGetBestMatchInFamily","symbol_ids":["FmsGetBestMatchInFamily","FmsGetFilteredPropertyList","FmsGetFontProperty"]}
 {"@id":"GetWindowsLocaleData","symbol_ids":["GetWindowsLocaleData"]}
 {"@id":"HeapUnlock","symbol_ids":["HeapUnlock"]}

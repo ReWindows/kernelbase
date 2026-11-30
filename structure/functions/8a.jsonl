@@ -1,6 +1,7 @@
 {"@id":"?GetStagedPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetStagedPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"]}
+{"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z","symbol_ids":["?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"]}
 {"@id":"?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z","symbol_ids":["?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z"]}
-{"@id":"CreateWritableSharedMemoryStream","symbol_ids":["CreateWritableSharedMemoryStream","DWriteCreateFactory","PSPropertyBag_ReadBSTR","PSPropertyBag_ReadStrAlloc","PSPropertyBag_ReadStream","PSPropertyBag_ReadULONGLONG","RegisterWindowMonitorChangeListener","SHAnsiToUnicodeCPAlloc","SHCreateDefaultStartLayoutManager","SHCreateIconImageList","SHCreateMemoryStreamOnSharedBuffer","SHUnicodeToAnsiCPAlloc"]}
+{"@id":"CreateWritableSharedMemoryStream","symbol_ids":["CreateWritableSharedMemoryStream","DWriteCreateFactory","PSPropertyBag_ReadBSTR","PSPropertyBag_ReadStrAlloc","PSPropertyBag_ReadStream","PSPropertyBag_ReadULONGLONG","RegisterWindowMonitorChangeListener","SHAnsiToUnicodeCPAlloc","SHCreateIconImageList","SHCreateMemoryStreamOnSharedBuffer","SHUnicodeToAnsiCPAlloc"]}
 {"@id":"DeleteStateContainerValue","symbol_ids":["DeleteStateContainerValue"]}
 {"@id":"IsDebuggerPresent","symbol_ids":["IsDebuggerPresent"]}
 {"@id":"PcwRegisterCounterSet","symbol_ids":["PcwRegisterCounterSet"]}

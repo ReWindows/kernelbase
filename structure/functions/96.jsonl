@@ -1,5 +1,6 @@
 {"@id":"?GetNext@Containers@WalkStructuredState@@QEAAJPEAPEAX@Z","symbol_ids":["?GetNext@Containers@WalkStructuredState@@QEAAJPEAPEAX@Z"]}
 {"@id":"?PathCchSkipRootA@@YAJPEBDPEAPEBD@Z","symbol_ids":["?PathCchSkipRootA@@YAJPEBDPEAPEBD@Z"]}
+{"@id":"?RecordLog@details@wil@@YAHJ@Z","symbol_ids":["?RecordLog@details@wil@@YAHJ@Z"]}
 {"@id":"BasepCopyFileCallbackNew","symbol_ids":["BasepCopyFileCallbackNew"]}
 {"@id":"BasepRunningInAppContainer","symbol_ids":["BasepRunningInAppContainer"]}
 {"@id":"ConsoleCreateStandardIoObjects","symbol_ids":["ConsoleCreateStandardIoObjects"]}

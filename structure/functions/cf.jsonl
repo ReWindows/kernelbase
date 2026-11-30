@@ -2,6 +2,7 @@
 {"@id":"?ConvertToPackageInfo@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z","symbol_ids":["?ConvertToPackageInfo@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z"]}
 {"@id":"?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z"]}
 {"@id":"CreateMutexA","symbol_ids":["CreateMutexA"]}
+{"@id":"EdpGetEdpEnforcementLevel","symbol_ids":["EdpGetEdpEnforcementLevel"]}
 {"@id":"GetStateRootFolder","symbol_ids":["GetStateRootFolder"]}
 {"@id":"PathRenameExtensionW","symbol_ids":["PathRenameExtensionW"]}
 {"@id":"PerfpAddMultiCountersBlockToStream","symbol_ids":["PerfpAddMultiCountersBlockToStream"]}

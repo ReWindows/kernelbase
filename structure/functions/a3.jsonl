@@ -9,3 +9,4 @@
 {"@id":"PcwpSendIoctl","symbol_ids":["PcwpSendIoctl"]}
 {"@id":"SetTEBLangID","symbol_ids":["SetTEBLangID"]}
 {"@id":"UpdatePackageStatusForUser","symbol_ids":["UpdatePackageStatusForUser"]}
+{"@id":"WilInitialize","symbol_ids":["WilInitialize"]}

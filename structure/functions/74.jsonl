@@ -4,5 +4,7 @@
 {"@id":"GetPackagePathOnVolume","symbol_ids":["GetPackagePathOnVolume"]}
 {"@id":"GetProcAddressForCaller","symbol_ids":["GetProcAddressForCaller"]}
 {"@id":"GetTempPathA","symbol_ids":["GetTempPathA"]}
+{"@id":"GetThreadDescription","symbol_ids":["GetThreadDescription"]}
 {"@id":"McGenEventRegister","symbol_ids":["McGenEventRegister"]}
 {"@id":"SetSecurityDescriptorOwner","symbol_ids":["SetSecurityDescriptorOwner"]}
+{"@id":"sqlite3_db_config","symbol_ids":["sqlite3_db_config","sqlite3_vtab_config"]}

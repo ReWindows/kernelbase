@@ -2,7 +2,7 @@
 {"@id":"?IsAsciiCharW@@YAHG@Z","symbol_ids":["?IsAsciiCharW@@YAHG@Z"]}
 {"@id":"Beep","symbol_ids":["Beep"]}
 {"@id":"CopyFileW","symbol_ids":["CopyFileW"]}
-{"@id":"FmsFreeEnumerator","symbol_ids":["FmsFreeEnumerator","FmsInitializeEnumerator","GetCurrentWindow","SHCreateGroupsStartLayoutResolver","SHCreatePortraitStartLayoutResolver"]}
+{"@id":"FmsFreeEnumerator","symbol_ids":["FmsFreeEnumerator","FmsInitializeEnumerator","GetCurrentWindow"]}
 {"@id":"GetAppContainerAce","symbol_ids":["GetAppContainerAce"]}
 {"@id":"GetCPHashNode","symbol_ids":["GetCPHashNode"]}
 {"@id":"GetCharExpansion","symbol_ids":["GetCharExpansion"]}
@@ -11,6 +11,7 @@
 {"@id":"IsQuirkGetData2WorkerPresent","symbol_ids":["IsQuirkGetData2WorkerPresent","IsQuirkGetDataWorkerPresent","IsQuirkIsEnabled2WorkerPresent","IsQuirkIsEnabled3WorkerPresent","IsQuirkIsEnabledForPackage2WorkerPresent","IsQuirkIsEnabledForPackageWorkerPresent","IsQuirkIsEnabledForProcessWorkerPresent","IsQuirkIsEnabledWorkerPresent"]}
 {"@id":"MakeConstructedLocaleFromHashNode","symbol_ids":["MakeConstructedLocaleFromHashNode"]}
 {"@id":"PathUnquoteSpacesW","symbol_ids":["PathUnquoteSpacesW"]}
+{"@id":"RtlpEdpEnabledStateChangedCallback","symbol_ids":["RtlpEdpEnabledStateChangedCallback"]}
 {"@id":"ScrollConsoleScreenBufferA","symbol_ids":["ScrollConsoleScreenBufferA"]}
 {"@id":"StrToIntExA","symbol_ids":["StrToIntExA"]}
 {"@id":"Template_qjzq","symbol_ids":["Template_qjzq"]}

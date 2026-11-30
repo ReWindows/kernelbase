@@ -5,6 +5,7 @@
 {"@id":"GetWsChangesInternal","symbol_ids":["GetWsChangesInternal"]}
 {"@id":"OpenStateExplicitForUserSidString","symbol_ids":["OpenStateExplicitForUserSidString"]}
 {"@id":"StringCchCopyW","symbol_ids":["StringCchCopyW"]}
+{"@id":"Wow64SetThreadDefaultGuestMachine","symbol_ids":["Wow64SetThreadDefaultGuestMachine"]}
 {"@id":"WriteFileEx","symbol_ids":["WriteFileEx"]}
 {"@id":"_ExtractVersionResource16W","symbol_ids":["_ExtractVersionResource16W"]}
 {"@id":"_local_unwind","symbol_ids":["_local_unwind"]}

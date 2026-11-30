@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 10 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 11 member(s).
 namespace Common {
 class DirectoryTreeWalker {
 public:
@@ -30,6 +30,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z
     long InitializePath(unsigned short const *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsDirAndShouldBeWalked@DirectoryTreeWalker@Common@@AEBA_NAEBU_WIN32_FIND_DATAW@@@Z
+    bool IsDirAndShouldBeWalked(_WIN32_FIND_DATAW const &) const;
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsRootValidToWalk@DirectoryTreeWalker@Common@@CAJPEBGPEA_KPEA_N22@Z
     static long IsRootValidToWalk(unsigned short const *, uint64_t *, bool *, bool *, bool *);

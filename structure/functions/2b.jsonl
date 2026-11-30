@@ -6,8 +6,10 @@
 {"@id":"IsNlsSqmOptedIn","symbol_ids":["IsNlsSqmOptedIn"]}
 {"@id":"PathUnquoteSpacesA","symbol_ids":["PathUnquoteSpacesA"]}
 {"@id":"PerfpNextInstance","symbol_ids":["PerfpNextInstance"]}
+{"@id":"QueryStateContainerCreatedNew","symbol_ids":["QueryStateContainerCreatedNew"]}
 {"@id":"UnregisterBadMemoryNotification","symbol_ids":["UnregisterBadMemoryNotification"]}
 {"@id":"UrlCompareA","symbol_ids":["UrlCompareA"]}
 {"@id":"VirtualProtectEx","symbol_ids":["VirtualProtectEx"]}
 {"@id":"_TlgCreateWsz","symbol_ids":["_TlgCreateWsz"]}
 {"@id":"__imp_load_CheckDBCSEnabledExt","symbol_ids":["__imp_load_CheckDBCSEnabledExt"]}
+{"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect","symbol_ids":["api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect","api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer_Connect","api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer_Invoke","api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer_QueryInterface","api_ms_win_core_com_midlproxystub_l1_1_0_CStdStubBuffer2_Connect","api_ms_win_core_com_midlproxystub_l1_1_0_CStdStubBuffer2_QueryInterface"]}

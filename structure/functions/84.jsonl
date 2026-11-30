@@ -1,5 +1,5 @@
 {"@id":"?GetPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"]}
-{"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCchPrintfA@@YAJPEAD_KPEBDZZ","StringCchPrintfA"]}
+{"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCchPrintfA@@YAJPEAD_KPEBDZZ"]}
 {"@id":"BasepGetConsoleHost","symbol_ids":["BasepGetConsoleHost"]}
 {"@id":"FindNLSStringEx","symbol_ids":["FindNLSStringEx","SortFindString"]}
 {"@id":"GetCachedSigningLevel","symbol_ids":["GetCachedSigningLevel"]}

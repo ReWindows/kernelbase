@@ -1,9 +1,9 @@
+{"@id":"?BuildQuery@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildQuery@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"]}
 {"@id":"?FormatName@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z","symbol_ids":["?FormatName@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z"]}
 {"@id":"BasepDisableLocalFileBuffering","symbol_ids":["BasepDisableLocalFileBuffering"]}
 {"@id":"BasepIsCopyCancelled","symbol_ids":["BasepIsCopyCancelled"]}
 {"@id":"FreeEnvironmentStringsA","symbol_ids":["FreeEnvironmentStringsA","FreeEnvironmentStringsW","PerfpFree"]}
 {"@id":"GetConsoleInput","symbol_ids":["GetConsoleInput"]}
-{"@id":"GetCustomAccentTopRatio","symbol_ids":["GetCustomAccentTopRatio"]}
 {"@id":"GetCustomColorSet","symbol_ids":["GetCustomColorSet"]}
 {"@id":"GetImmersiveColorTypeFromName","symbol_ids":["GetImmersiveColorTypeFromName","GetInstanceOfHttpSession"]}
 {"@id":"PerfStopProvider","symbol_ids":["PerfStopProvider"]}

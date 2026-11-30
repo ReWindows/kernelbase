@@ -1,4 +1,6 @@
 {"@id":"?IsCharacterValid@ReservedForLocalUse@@YA_NG@Z","symbol_ids":["?IsCharacterValid@ReservedForLocalUse@@YA_NG@Z"]}
+{"@id":"?IsStringProhibitedEquals@ReservedForLocalUse@@YA_NIPEBG@Z","symbol_ids":["?IsStringProhibitedEquals@ReservedForLocalUse@@YA_NIPEBG@Z"]}
+{"@id":"?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z","symbol_ids":["?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z"]}
 {"@id":"?baseAccept@URL_STRING@@IEAAXG@Z","symbol_ids":["?baseAccept@URL_STRING@@IEAAXG@Z"]}
 {"@id":"ConsoleAllocate","symbol_ids":["ConsoleAllocate"]}
 {"@id":"NlsSetSingleOverride","symbol_ids":["NlsSetSingleOverride"]}
