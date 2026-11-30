@@ -59,7 +59,7 @@
 {"/rva":1921016,"/size":0,"/vaddr":6444371960,"@id":"??_C@_0BN@HPJIPFBL@CheckGamingPrivilegeSilently@"}
 {"/rva":2182224,"/size":0,"/vaddr":6444633168,"@id":"??_C@_0BN@JGDDDMMN@DriverPackageEnumInterfacesW@"}
 {"/rva":1885720,"/size":0,"/vaddr":6444336664,"@id":"??_C@_0BO@CEAOJNLE@FormatApplicationUserModelIdA@"}
-{"/rva":2490992,"/size":0,"/vaddr":6444941936,"@id":"??_C@_0BP@GJLHOEDO@RtlPublishWnfStateData?5?$CFlu?3?$CFlu@"}
+{"/rva":2490984,"/size":0,"/vaddr":6444941928,"@id":"??_C@_0BP@GJLHOEDO@RtlPublishWnfStateData?5?$CFlu?3?$CFlu@"}
 {"/rva":2450416,"/size":0,"/vaddr":6444901360,"@id":"??_C@_0CA@BOLHIPJG@WmiQuerySingleInstanceMultipleW@"}
 {"/rva":2192304,"/size":0,"/vaddr":6444643248,"@id":"??_C@_0CA@FKEMPMPN@EdpGetClipboardAccessDeniedData@"}
 {"/rva":2375360,"/size":0,"/vaddr":6444826304,"@id":"??_C@_0CA@KAHJGCBN@PdcNotificationClientUnregister@"}

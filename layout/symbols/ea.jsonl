@@ -34,7 +34,7 @@
 {"/rva":2353088,"/size":0,"/vaddr":6444804032,"@id":"??_C@_0BG@EDPOEAAO@SHGetInstanceExplorer@"}
 {"/rva":2370344,"/size":0,"/vaddr":6444821288,"@id":"??_C@_0BG@FGCCBKPG@TpmGet_IsTpmVersion20@"}
 {"/rva":2267416,"/size":0,"/vaddr":6444718360,"@id":"??_C@_0BG@HJHPKHGP@ASN1char32string_free@"}
-{"/rva":2491864,"/size":0,"/vaddr":6444942808,"@id":"??_C@_0BG@HJJGHIGM@StringCchCopyW?5?$CFws?5?$CFu@"}
+{"/rva":2491872,"/size":0,"/vaddr":6444942816,"@id":"??_C@_0BG@HJJGHIGM@StringCchCopyW?5?$CFws?5?$CFu@"}
 {"/rva":1891464,"/size":0,"/vaddr":6444342408,"@id":"??_C@_0BH@CNFHPBJG@BiSignalMultipleEvents@"}
 {"/rva":2237312,"/size":0,"/vaddr":6444688256,"@id":"??_C@_0BH@ECAJDEJF@StopInProcTraceSession@"}
 {"/rva":2164048,"/size":0,"/vaddr":6444614992,"@id":"??_C@_0BH@GNLPCNBN@NgcRenewKeyAttestation@"}
@@ -51,7 +51,7 @@
 {"/rva":2006280,"/size":0,"/vaddr":6444457224,"@id":"??_C@_0BL@OLPDFOGH@WnfMonitor_GetIsEraRunning@"}
 {"/rva":2171240,"/size":0,"/vaddr":6444622184,"@id":"??_C@_0BM@ONPBPEJK@DafCloseImportExportContext@"}
 {"/rva":2011792,"/size":0,"/vaddr":6444462736,"@id":"??_C@_0BM@OPDKPCKE@OleCreatePictureIndirectExt@"}
-{"/rva":2492904,"/size":0,"/vaddr":6444943848,"@id":"??_C@_0BN@CPJKEHKH@GetStateRootSubfolderPath?5?$CFu@"}
+{"/rva":2492912,"/size":0,"/vaddr":6444943856,"@id":"??_C@_0BN@CPJKEHKH@GetStateRootSubfolderPath?5?$CFu@"}
 {"/rva":2187024,"/size":0,"/vaddr":6444637968,"@id":"??_C@_0BN@HAJGDOLM@EnsureGadgetTransInitialized@"}
 {"/rva":2024360,"/size":0,"/vaddr":6444475304,"@id":"??_C@_0BP@BMOHPMIJ@UMgrOpenProcessHandleForAccess@"}
 {"/rva":2039816,"/size":0,"/vaddr":6444490760,"@id":"??_C@_0BP@NEPMMIEH@XblaAllowUpdateManagerOverride@"}
@@ -98,6 +98,7 @@
 {"/rva":2497856,"/size":0,"/vaddr":6444948800,"@id":"?ReservedBegin@StateFileTime@@0U_FILETIME@@B"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmCertGetPreferredMaximumProtocolVersion@@YAJPEAIPEAG@Z"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmGatherLogs@@YAJPEBG@Z"}
+{"/rva":2686832,"/size":0,"/vaddr":6445137776,"@id":"?nEncryptionKey@?1??WarbirdUmGetEncryptionKey@@9@4_KA"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"AzureDpsDeviceStatus"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"BCryptDeleteContext"}
 {"/procedure_size":7,"/rva":533232,"/size":7,"/vaddr":6442984176,"@id":"CM_Open_Class_KeyW"}

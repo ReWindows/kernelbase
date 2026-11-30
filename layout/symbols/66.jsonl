@@ -54,7 +54,7 @@
 {"/rva":2351728,"/size":0,"/vaddr":6444802672,"@id":"??_C@_0BL@PJCEPFCL@SHTaskPoolAllowThreadReuse@"}
 {"/rva":2437464,"/size":0,"/vaddr":6444888408,"@id":"??_C@_0BM@CAMCOEIE@WinStationSendWindowMessage@"}
 {"/rva":2429672,"/size":0,"/vaddr":6444880616,"@id":"??_C@_0BM@KBFEGMAF@sqlite3_win32_set_directory@"}
-{"/rva":2493528,"/size":0,"/vaddr":6444944472,"@id":"??_C@_0BM@OEEPFJID@statusNtQuerySecutiryObject@"}
+{"/rva":2493536,"/size":0,"/vaddr":6444944480,"@id":"??_C@_0BM@OEEPFJID@statusNtQuerySecutiryObject@"}
 {"/rva":2275664,"/size":0,"/vaddr":6444726608,"@id":"??_C@_0BN@DLDPHHIN@SslExpandResumptionMasterKey@"}
 {"/rva":2395608,"/size":0,"/vaddr":6444846552,"@id":"??_C@_0BN@FOIGGEAB@VbsSetScenarioEnableToVBSKey@"}
 {"/rva":2156392,"/size":0,"/vaddr":6444607336,"@id":"??_C@_0BN@JFCPNHHF@GetSupportedDisplayLanguages@"}
@@ -99,8 +99,8 @@
 {"/rva":2044528,"/size":0,"/vaddr":6444495472,"@id":"??_C@_1FK@JCHMNHHJ@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAm@"}
 {"/rva":225780,"/size":0,"/vaddr":6442676724,"@id":"?GetByToken@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXAEA_J@Z"}
 {"/rva":607840,"/size":76,"/vaddr":6443058784,"@id":"?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z"}
-{"/rva":2696224,"/size":0,"/vaddr":6445147168,"@id":"?g_wil_details_pfnNtQueryWnfStateData@@3P6AJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@ZEA"}
-{"/rva":2697096,"/size":0,"/vaddr":6445148040,"@id":"?s_processLocalData@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
+{"/rva":2696256,"/size":0,"/vaddr":6445147200,"@id":"?g_wil_details_pfnNtQueryWnfStateData@@3P6AJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@ZEA"}
+{"/rva":2697128,"/size":0,"/vaddr":6445148072,"@id":"?s_processLocalData@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
 {"/procedure_size":553,"/rva":252256,"/size":553,"/vaddr":6442703200,"@id":"ARI::Identity::Convert<unsigned short,unsigned short *,unsigned short const *,PACKAGE_ID>::ParseApplicationUserModelId"}
 {"/procedure_size":4,"/rva":514640,"/size":4,"/vaddr":6442965584,"@id":"AuditFree"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"AuthzComputeEffectivePermission"}

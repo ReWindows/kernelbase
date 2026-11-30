@@ -274,7 +274,7 @@
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_shell_shell32_l1_2_3_SHSimpleIDListFromPath"}
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_shell_shell32_l1_3_0_ILSaveToStream"}
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_shell_shell32_l1_3_0_SHILCreateFromPath"}
-{"/rva":2696048,"/size":0,"/vaddr":6445146992,"@id":"g_wil_details_featureUsageSubscription"}
+{"/rva":2696080,"/size":0,"/vaddr":6445147024,"@id":"g_wil_details_featureUsageSubscription"}
 {"/rva":2068472,"/size":0,"/vaddr":6444519416,"@id":"iNegCurr_buffer"}
 {"/rva":2067904,"/size":0,"/vaddr":6444518848,"@id":"sGrouping_buffer"}
 {"/rva":524432,"/size":0,"/vaddr":6442975376,"@id":"sqlite3_keyword_count"}

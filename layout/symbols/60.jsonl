@@ -25,7 +25,7 @@
 {"/rva":2152320,"/size":0,"/vaddr":6444603264,"@id":"??_C@_0BF@MPFMBJHJ@CfGetPlaceholderInfo@"}
 {"/rva":2337136,"/size":0,"/vaddr":6444788080,"@id":"??_C@_0BF@OOABNLII@SampReleaseWriteLock@"}
 {"/rva":2289800,"/size":0,"/vaddr":6444740744,"@id":"??_C@_0BG@DECPAHOF@SetNamedSecurityInfoW@"}
-{"/rva":2491968,"/size":0,"/vaddr":6444942912,"@id":"??_C@_0BG@LOBAAGNP@GetAppContainerSid?5?$CFu@"}
+{"/rva":2491976,"/size":0,"/vaddr":6444942920,"@id":"??_C@_0BG@LOBAAGNP@GetAppContainerSid?5?$CFu@"}
 {"/rva":2358296,"/size":0,"/vaddr":6444809240,"@id":"??_C@_0BH@BFNHAHJN@SLAcquireGenuineTicket@"}
 {"/rva":2396760,"/size":0,"/vaddr":6444847704,"@id":"??_C@_0BH@FEGAHKAJ@VidGetCpuGroupProperty@"}
 {"/rva":2173800,"/size":0,"/vaddr":6444624744,"@id":"??_C@_0BH@ILCPBPOM@DevObjDeleteDeviceInfo@"}
@@ -47,7 +47,7 @@
 {"/rva":2001568,"/size":0,"/vaddr":6444452512,"@id":"??_C@_0BL@LAMOIBJF@CreateDragOperationPrivate@"}
 {"/rva":1970504,"/size":0,"/vaddr":6444421448,"@id":"??_C@_0BL@NPCOIEIL@DMUI_GetUserEditFieldInput@"}
 {"/rva":1938336,"/size":0,"/vaddr":6444389280,"@id":"??_C@_0BM@BJEDFMNO@WslIsDistributionRegistered@"}
-{"/rva":2490664,"/size":0,"/vaddr":6444941608,"@id":"??_C@_0BM@LINCIIPC@NtQueryWnfStateData?5?$CFlu?3?$CFlu@"}
+{"/rva":2490696,"/size":0,"/vaddr":6444941640,"@id":"??_C@_0BM@LINCIIPC@NtQueryWnfStateData?5?$CFlu?3?$CFlu@"}
 {"/rva":2216432,"/size":0,"/vaddr":6444667376,"@id":"??_C@_0BN@GIEIHONG@FwpmFilterDestroyEnumHandle0@"}
 {"/rva":1915832,"/size":0,"/vaddr":6444366776,"@id":"??_C@_0BN@KPNNOOOA@D3DKMTOutputDuplReleaseFrame@"}
 {"/rva":2441880,"/size":0,"/vaddr":6444892824,"@id":"??_C@_0BP@BBMCBEAG@WTHelperGetProvSignerFromChain@"}
@@ -79,7 +79,7 @@
 {"/rva":2479276,"/size":0,"/vaddr":6444930220,"@id":"??_C@_15LLGHOEOC@?$AAo?$AAe@"}
 {"/rva":2064168,"/size":0,"/vaddr":6444515112,"@id":"??_C@_19KDNKDCPE@?$AAl?$AAp?$AAt?$AA1@"}
 {"/rva":2477240,"/size":0,"/vaddr":6444928184,"@id":"??_C@_19OPLGEGCM@?$AAT?$AAh?$AAa?$AAa@"}
-{"/rva":2492184,"/size":0,"/vaddr":6444943128,"@id":"??_C@_1DI@BAEEFJHA@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAS?$AAe?$AAt@"}
+{"/rva":2492192,"/size":0,"/vaddr":6444943136,"@id":"??_C@_1DI@BAEEFJHA@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAS?$AAe?$AAt@"}
 {"/rva":241948,"/size":36,"/vaddr":6442692892,"@id":"?Verify@_GLOBALIZATION@DependencyMiniRepository@ARI@@QEBAJI@Z"}
 {"/rva":591728,"/size":0,"/vaddr":6443042672,"@id":"?api_ms_win_core_winrt_l1_1_0_RoRevokeActivationFactories@@YAXPEAU<unnamed-type-RO_REGISTRATION_COOKIE>@@@Z"}
 {"/rva":540176,"/size":872,"/vaddr":6442991120,"@id":"AddPackageToFamilyXref"}

@@ -274,5 +274,5 @@
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtIntAssertConfig"}
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_winlogon_mincreds_l1_1_0_MinCredGetLogonCredentials"}
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaIsSecurityProcessorPresent"}
-{"/rva":2696344,"/size":0,"/vaddr":6445147288,"@id":"hWinnlsResModule"}
+{"/rva":2696376,"/size":0,"/vaddr":6445147320,"@id":"hWinnlsResModule"}
 {"/rva":524432,"/size":0,"/vaddr":6442975376,"@id":"sqlite3_realloc64"}

@@ -65,7 +65,7 @@
 {"/rva":2093224,"/size":0,"/vaddr":6444544168,"@id":"??_C@_0CG@EDCECPAA@ext?9ms?9win?9kernel32?9quirks?9l1?91@"}
 {"/rva":1936304,"/size":0,"/vaddr":6444387248,"@id":"??_C@_0CG@HDGIOPOI@Global_WindowsStorage_fEndIniti@"}
 {"/rva":2341960,"/size":0,"/vaddr":6444792904,"@id":"??_C@_0CH@CEBLBDJ@SamIRetrieveMultiplePrimaryCred@"}
-{"/rva":2493464,"/size":0,"/vaddr":6444944408,"@id":"??_C@_0CH@JKJENIGN@CreateSystemAppDataRoamingSubke@"}
+{"/rva":2493472,"/size":0,"/vaddr":6444944416,"@id":"??_C@_0CH@JKJENIGN@CreateSystemAppDataRoamingSubke@"}
 {"/rva":2085640,"/size":0,"/vaddr":6444536584,"@id":"??_C@_0CK@CJHKFNJH@ext?9ms?9win?9remotewipe?9platform?9@"}
 {"/rva":2390632,"/size":0,"/vaddr":6444841576,"@id":"??_C@_0CP@FLINOGDI@LegacyTimezoneInformationToTime@"}
 {"/rva":2118520,"/size":0,"/vaddr":6444569464,"@id":"??_C@_0DE@NGFFKODC@api?9ms?9win?9core?9winrt?9propertys@"}
@@ -93,14 +93,14 @@
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?CDPCreateActivityAssetInternal@@YAJPEAPEAPEAX@Z"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?CvSetDataSourceName@@YAJ_KPEAG@Z"}
 {"/rva":532992,"/size":0,"/vaddr":6442983936,"@id":"?RegWinStationQueryExW@@YAJPEAGPEAU_WINSTATIONCONFIG2W@@K@Z"}
-{"/rva":2696432,"/size":0,"/vaddr":6445147376,"@id":"?registeredTraceLogging@AppContainerRegistration@@2_NA"}
-{"/rva":2697648,"/size":0,"/vaddr":6445148592,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ@4PAGA"}
+{"/rva":2696464,"/size":0,"/vaddr":6445147408,"@id":"?registeredTraceLogging@AppContainerRegistration@@2_NA"}
+{"/rva":2697680,"/size":0,"/vaddr":6445148624,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ@4PAGA"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ASN1BERDecChar16String"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ASN1intx2uint32"}
 {"/rva":533008,"/size":0,"/vaddr":6442983952,"@id":"AcmEngineApply"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"AssocMakeApplicationByKeyW"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"AvTaskIndexYield"}
-{"/rva":2696512,"/size":0,"/vaddr":6445147456,"@id":"BasePrivatenamespaceLock"}
+{"/rva":2696544,"/size":0,"/vaddr":6445147488,"@id":"BasePrivatenamespaceLock"}
 {"/rva":2510944,"/size":0,"/vaddr":6444961888,"@id":"BasepMmHighMemoryConditionEventName"}
 {"/rva":814536,"/size":176,"/vaddr":6443265480,"@id":"BasepRequestCompressedTrafficForFile"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"CharUpperA#1"}

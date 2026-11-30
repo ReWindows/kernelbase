@@ -52,7 +52,7 @@
 {"/rva":2084952,"/size":0,"/vaddr":6444535896,"@id":"??_C@_0BO@OCPHPMBO@ext?9ms?9win?9rpc?9ssl?9l1?91?90?4dll@"}
 {"/rva":2167688,"/size":0,"/vaddr":6444618632,"@id":"??_C@_0BP@DLFCMNEL@CertSelectionGetSerializedBlob@"}
 {"/rva":2095048,"/size":0,"/vaddr":6444545992,"@id":"??_C@_0CC@ENDDEJKI@ext?9ms?9win?9gdi?9private?9l1?91?90?4d@"}
-{"/rva":2494424,"/size":0,"/vaddr":6444945368,"@id":"??_C@_0CC@OJKKOLBM@RtlStringCchCatW?5PUBLISHER_SUBD@"}
+{"/rva":2494432,"/size":0,"/vaddr":6444945376,"@id":"??_C@_0CC@OJKKOLBM@RtlStringCchCatW?5PUBLISHER_SUBD@"}
 {"/rva":2270600,"/size":0,"/vaddr":6444721544,"@id":"??_C@_0CD@BFALPHA@WcsAssociateColorProfileWithDev@"}
 {"/rva":2308800,"/size":0,"/vaddr":6444759744,"@id":"??_C@_0CE@FDEBGIFG@PolicyManager_PublishPolicyWNFC@"}
 {"/rva":2171400,"/size":0,"/vaddr":6444622344,"@id":"??_C@_0CE@HLNDBBHL@DeviceCredentialUpdatePresenceS@"}

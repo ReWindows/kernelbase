@@ -91,7 +91,7 @@
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"?PAL_RegisterConsoleDisplayStateNotifications@Nfp@@YAXPEAUIConsoleDisplayStateNotification@1@@Z"}
 {"/rva":532992,"/size":0,"/vaddr":6442983936,"@id":"?RasRpcConnectServer@@YAKPEAGPEAPEAX@Z"}
 {"/rva":440232,"/size":52,"/vaddr":6442891176,"@id":"?Reset@ShStrA@@QEAAXXZ"}
-{"/rva":2697116,"/size":0,"/vaddr":6445148060,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@3@@Z@4JC"}
+{"/rva":2697148,"/size":0,"/vaddr":6445148092,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@3@@Z@4JC"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ASN1BEREncUTCTime"}
 {"/procedure_size":7,"/rva":532992,"/size":7,"/vaddr":6442983936,"@id":"AppCacheFinalize"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"AuthzInitializeContextFromAuthzContext"}
@@ -115,7 +115,7 @@
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"EnumPrinterDriversW"}
 {"/rva":1125616,"/size":0,"/vaddr":6443576560,"@id":"FaxEnumOutboundRulesW"}
 {"/rva":1125616,"/size":0,"/vaddr":6443576560,"@id":"FaxGetSenderInfoW"}
-{"/rva":2697312,"/size":0,"/vaddr":6445148256,"@id":"Feature_LongPathsEnabled_GlobalRegKey__private_reporting"}
+{"/rva":2697344,"/size":0,"/vaddr":6445148288,"@id":"Feature_LongPathsEnabled_GlobalRegKey__private_reporting"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"FindFirstUrlCacheEntryExW"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ForceFocusBasedMouseWheelRouting"}
 {"/procedure_size":7,"/rva":533744,"/size":7,"/vaddr":6442984688,"@id":"GdipGetImagePaletteSize"}

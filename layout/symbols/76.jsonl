@@ -102,7 +102,7 @@
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmSetPhysicalPresenceRequest@@YAJI@Z"}
 {"/rva":591664,"/size":0,"/vaddr":6443042608,"@id":"?api_ms_win_core_winrt_registration_l1_1_0_RoGetActivatableClassRegistration@@YAJPEAUHSTRING__@@PEAPEAUIActivatableClassRegistration@Foundation@Windows@ABI@@@Z"}
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"?feclient_EdpFree@@YAXPEAX@Z"}
-{"/rva":2696088,"/size":0,"/vaddr":6445147032,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
+{"/rva":2696120,"/size":0,"/vaddr":6445147064,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"BCryptRemoveContextFunctionProvider"}
 {"/rva":415936,"/size":396,"/vaddr":6442866880,"@id":"BaseRegOpenClassKeyRoot"}
 {"/rva":616052,"/size":364,"/vaddr":6443066996,"@id":"BasepConvertMitigationAuditPolicyFlags"}

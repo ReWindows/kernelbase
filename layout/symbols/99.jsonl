@@ -111,7 +111,7 @@
 {"/rva":533008,"/size":0,"/vaddr":6442983952,"@id":"?SetFilePathFullControlByTrustedAC@@YAJPEBG_N0@Z"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmRemoveBlockedCommand@@YAJI@Z"}
 {"/rva":521284,"/size":0,"/vaddr":6442972228,"@id":"?Unsubscribe@StateChangeNotification@@QEAAJXZ"}
-{"/rva":2696248,"/size":0,"/vaddr":6445147192,"@id":"?g_wil_details_pfnNtUpdateWnfStateData@@3P6AJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@ZEA"}
+{"/rva":2696280,"/size":0,"/vaddr":6445147224,"@id":"?g_wil_details_pfnNtUpdateWnfStateData@@3P6AJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@ZEA"}
 {"/procedure_size":33,"/rva":1135968,"/size":33,"/vaddr":6443586912,"@id":"AcquireIAMKey"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"AllowSetForegroundWindow"}
 {"/rva":2045784,"/size":0,"/vaddr":6444496728,"@id":"AppModelRuntimeAppIntegrityPackageModified"}

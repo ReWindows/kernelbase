@@ -48,7 +48,7 @@
 {"/rva":2417864,"/size":0,"/vaddr":6444868808,"@id":"??_C@_0BK@LJOOFCCI@UrlCacheRetrieveEntryFile@"}
 {"/rva":1975656,"/size":0,"/vaddr":6444426600,"@id":"??_C@_0BK@MNPOELBP@EngGetPrinterDataFileName@"}
 {"/rva":2163560,"/size":0,"/vaddr":6444614504,"@id":"??_C@_0BL@DDILONJJ@CDFindCommonCSystemWithKey@"}
-{"/rva":2494392,"/size":0,"/vaddr":6444945336,"@id":"??_C@_0BL@DFEMIENL@RtlStringCchCatW?5publisher@"}
+{"/rva":2494400,"/size":0,"/vaddr":6444945344,"@id":"??_C@_0BL@DFEMIENL@RtlStringCchCatW?5publisher@"}
 {"/rva":2131568,"/size":0,"/vaddr":6444582512,"@id":"??_C@_0BL@MIJALJFF@CommitTakeOwnershipSession@"}
 {"/rva":1990888,"/size":0,"/vaddr":6444441832,"@id":"??_C@_0BM@LIJAAOGA@NtGdiGetBitmapDpiScaleValue@"}
 {"/rva":1987192,"/size":0,"/vaddr":6444438136,"@id":"??_C@_0BN@FOEEAHMH@NtGdiRemoveFontMemResourceEx@"}

@@ -82,6 +82,7 @@
 {"/rva":1892056,"/size":0,"/vaddr":6444343000,"@id":"??_C@_0CJ@HMGNPLDK@BiChangeApplicationStateForPsmK@"}
 {"/rva":2076808,"/size":0,"/vaddr":6444527752,"@id":"??_C@_0CJ@PCGOPKDP@ext?9ms?9win?9uwf?9servicing?9apis?9l@"}
 {"/rva":2102944,"/size":0,"/vaddr":6444553888,"@id":"??_C@_0CP@KDDMBJIP@ext?9ms?9win?9appmodel?9viewscalefa@"}
+{"/rva":2164736,"/size":0,"/vaddr":6444615680,"@id":"??_C@_0ED@JAHELFHJ@NgcGetLogonDecryptionKeyNameFor@"}
 {"/rva":2072944,"/size":0,"/vaddr":6444523888,"@id":"??_C@_0L@CHLCFGAE@newdev?4dll@"}
 {"/rva":2385800,"/size":0,"/vaddr":6444836744,"@id":"??_C@_0L@CKELNLCE@GetDlgItem@"}
 {"/rva":1926648,"/size":0,"/vaddr":6444377592,"@id":"??_C@_0L@LLLMOEGK@EnumPropsW@"}
@@ -91,7 +92,7 @@
 {"/rva":2161048,"/size":0,"/vaddr":6444611992,"@id":"??_C@_0O@IGLCKIGD@CertSaveStore@"}
 {"/rva":2068912,"/size":0,"/vaddr":6444519856,"@id":"??_C@_0P@FHGELCBN@wpaxholder?4dll@"}
 {"/rva":1898856,"/size":0,"/vaddr":6444349800,"@id":"??_C@_0P@HDKJJMCM@OpenJobObjectW@"}
-{"/rva":2493560,"/size":0,"/vaddr":6444944504,"@id":"??_C@_0P@KKPBONGB@RegCreateKeyEx@"}
+{"/rva":2493568,"/size":0,"/vaddr":6444944512,"@id":"??_C@_0P@KKPBONGB@RegCreateKeyEx@"}
 {"/rva":2479592,"/size":0,"/vaddr":6444930536,"@id":"??_C@_15ODBCGHBP@?$AAq?$AAt@"}
 {"/rva":1872704,"/size":0,"/vaddr":6444323648,"@id":"??_C@_1FC@GCPDABOO@?$AAX?$AAb?$AAo?$AAx?$AA?4?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AAT?$AAr?$AAo@"}
 {"/rva":2501536,"/size":0,"/vaddr":6444952480,"@id":"??_C@_1M@CDOFHCHO@?$AAa?$AAr?$AAm?$AA6?$AA4@"}
@@ -103,7 +104,7 @@
 {"/rva":224708,"/size":148,"/vaddr":6442675652,"@id":"?WerpHeapGetBlockFromFreeList@@YAPEAU_WER_HEAP_BLOCK_HEADER@@PEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
 {"/rva":591664,"/size":0,"/vaddr":6443042608,"@id":"?api_ms_win_core_winrt_l1_1_0_RoActivateInstance@@YAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"}
 {"/rva":591936,"/size":0,"/vaddr":6443042880,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserSize@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
-{"/rva":2697112,"/size":0,"/vaddr":6445148056,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2697144,"/size":0,"/vaddr":6445148088,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"AdjustWindowRectExForDpi"}
 {"/procedure_size":7,"/rva":532992,"/size":7,"/vaddr":6442983936,"@id":"AllocateAndGetUdpExTableFromStack"}
 {"/rva":523648,"/size":32,"/vaddr":6442974592,"@id":"AreFileApisANSI"}

@@ -30,7 +30,7 @@
 {"/rva":2337240,"/size":0,"/vaddr":6444788184,"@id":"??_C@_0BF@KNBDLJGN@SampReferenceContext@"}
 {"/rva":2359384,"/size":0,"/vaddr":6444810328,"@id":"??_C@_0BG@GEFNJIOL@SpInfGetPathFromDirId@"}
 {"/rva":2149608,"/size":0,"/vaddr":6444600552,"@id":"??_C@_0BG@GODMHALB@CM_Delete_DevNode_Key@"}
-{"/rva":2490808,"/size":0,"/vaddr":6444941752,"@id":"??_C@_0BG@IKFMPFGP@ReadStateName?5?$CFws?5?$CFws@"}
+{"/rva":2490776,"/size":0,"/vaddr":6444941720,"@id":"??_C@_0BG@IKFMPFGP@ReadStateName?5?$CFws?5?$CFws@"}
 {"/rva":2206608,"/size":0,"/vaddr":6444657552,"@id":"??_C@_0BH@IEOFJBBA@FveCertIsValidCertInfo@"}
 {"/rva":2320920,"/size":0,"/vaddr":6444771864,"@id":"??_C@_0BH@OJLBKJMK@RasSetEntryDialParamsW@"}
 {"/rva":2280888,"/size":0,"/vaddr":6444731832,"@id":"??_C@_0BI@IJGAMONN@ResetInteractionContext@"}

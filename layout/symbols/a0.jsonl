@@ -8,7 +8,7 @@
 {"/rva":2394168,"/size":0,"/vaddr":6444845112,"@id":"??_C@_0BB@PPCKKHF@GetThemePartSize@"}
 {"/rva":1906696,"/size":0,"/vaddr":6444357640,"@id":"??_C@_0BC@DAJMIJHM@RtlPcToFileHeader@"}
 {"/rva":2233328,"/size":0,"/vaddr":6444684272,"@id":"??_C@_0BC@HCHOPJNB@ureldatefmt_close@"}
-{"/rva":2491888,"/size":0,"/vaddr":6444942832,"@id":"??_C@_0BC@INBJIPFK@StringCchCopyW?5?$CFu@"}
+{"/rva":2491896,"/size":0,"/vaddr":6444942840,"@id":"??_C@_0BC@INBJIPFK@StringCchCopyW?5?$CFu@"}
 {"/rva":2230744,"/size":0,"/vaddr":6444681688,"@id":"??_C@_0BC@JHEBHFAG@HMKDGetHmacStatus@"}
 {"/rva":2183368,"/size":0,"/vaddr":6444634312,"@id":"??_C@_0BC@LJGHCPPP@FidoDeregisterKey@"}
 {"/rva":2178120,"/size":0,"/vaddr":6444629064,"@id":"??_C@_0BC@PNAMFDP@DnsSetConfigDword@"}
@@ -34,7 +34,7 @@
 {"/rva":1988520,"/size":0,"/vaddr":6444439464,"@id":"??_C@_0BJ@LCMHBEIN@NtGdiUnloadPrinterDriver@"}
 {"/rva":1916056,"/size":0,"/vaddr":6444367000,"@id":"??_C@_0BJ@OLGCIBFB@D3DKMTReclaimAllocations@"}
 {"/rva":2407280,"/size":0,"/vaddr":6444858224,"@id":"??_C@_0BJ@OLKCOCNF@WsGetNamespaceFromPrefix@"}
-{"/rva":2494592,"/size":0,"/vaddr":6444945536,"@id":"??_C@_0BJ@PJFOFKFG@GetUserProfileFolderPath@"}
+{"/rva":2494600,"/size":0,"/vaddr":6444945544,"@id":"??_C@_0BJ@PJFOFKFG@GetUserProfileFolderPath@"}
 {"/rva":2296936,"/size":0,"/vaddr":6444747880,"@id":"??_C@_0BJ@POIDIDCK@GetHGlobalFromILockBytes@"}
 {"/rva":2316288,"/size":0,"/vaddr":6444767232,"@id":"??_C@_0BK@EJLKOCIC@PSPropertyBag_WritePOINTS@"}
 {"/rva":2141688,"/size":0,"/vaddr":6444592632,"@id":"??_C@_0BK@FBCAOMFL@BrSetBrokeredAppStateName@"}

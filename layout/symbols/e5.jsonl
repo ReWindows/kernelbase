@@ -79,7 +79,7 @@
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"?ObjectStublessClient27@@YAXXZ"}
 {"/rva":237888,"/size":0,"/vaddr":6442688832,"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z"}
 {"/rva":609468,"/size":68,"/vaddr":6443060412,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
-{"/rva":2696200,"/size":0,"/vaddr":6445147144,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2696232,"/size":0,"/vaddr":6445147176,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"AdjustWindowRectEx"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"AnimateWindow"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"BCryptDeriveKey"}

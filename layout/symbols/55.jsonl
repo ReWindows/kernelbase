@@ -56,7 +56,7 @@
 {"/rva":2160232,"/size":0,"/vaddr":6444611176,"@id":"??_C@_0BM@DGIAFBHJ@CryptFreeOIDFunctionAddress@"}
 {"/rva":1890416,"/size":0,"/vaddr":6444341360,"@id":"??_C@_0BM@OKOLBHHA@ApiSetQueryApiSetPresenceEx@"}
 {"/rva":2294168,"/size":0,"/vaddr":6444745112,"@id":"??_C@_0BM@PJBCMKIC@NdrProxyForwardingFunction4@"}
-{"/rva":2492968,"/size":0,"/vaddr":6444943912,"@id":"??_C@_0BN@BDKOANHO@GetStateRootPath?5?$CFws?5size?5?$CFu@"}
+{"/rva":2492976,"/size":0,"/vaddr":6444943920,"@id":"??_C@_0BN@BDKOANHO@GetStateRootPath?5?$CFws?5size?5?$CFu@"}
 {"/rva":2342888,"/size":0,"/vaddr":6444793832,"@id":"??_C@_0BN@LCDCGAFP@SamIFreeSidAndAttributesList@"}
 {"/rva":2347024,"/size":0,"/vaddr":6444797968,"@id":"??_C@_0BO@DDMKHKGD@SetupTermDefaultQueueCallback@"}
 {"/rva":2415144,"/size":0,"/vaddr":6444866088,"@id":"??_C@_0BO@EDALACM@WICCreateImagingFactory_Proxy@"}
@@ -149,6 +149,7 @@
 {"/procedure_size":7,"/rva":532640,"/size":7,"/vaddr":6442983584,"@id":"NdrCStdStubBuffer_Release"}
 {"/procedure_size":7,"/rva":532992,"/size":7,"/vaddr":6442983936,"@id":"NetApiBufferAllocate"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"NgcCredProvEnumLogonKeys"}
+{"/rva":1127696,"/size":0,"/vaddr":6443578640,"@id":"NgcGetLogonDecryptionKeyNameForFirstLogonAfterUpgradeFromThreshold"}
 {"/rva":536208,"/size":0,"/vaddr":6442987152,"@id":"PSPropertyBag_ReadBSTR"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"PSPropertyBag_WriteLONG"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"PimIMClient_LoadAggregateCache"}

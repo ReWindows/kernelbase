@@ -37,7 +37,7 @@
 {"/rva":2012032,"/size":0,"/vaddr":6444462976,"@id":"??_C@_0BI@FADIELA@RegisterActiveObjectExt@"}
 {"/rva":2347168,"/size":0,"/vaddr":6444798112,"@id":"??_C@_0BI@HKJNODNA@SetupQueueCopyIndirectW@"}
 {"/rva":2184024,"/size":0,"/vaddr":6444634968,"@id":"??_C@_0BI@INPPAAHB@DsrBeginWorkplaceUnjoin@"}
-{"/rva":2494056,"/size":0,"/vaddr":6444945000,"@id":"??_C@_0BI@MHBENKNK@RtlStringCchCatW?5RAC?5?$CFu@"}
+{"/rva":2494064,"/size":0,"/vaddr":6444945008,"@id":"??_C@_0BI@MHBENKNK@RtlStringCchCatW?5RAC?5?$CFu@"}
 {"/rva":2208216,"/size":0,"/vaddr":6444659160,"@id":"??_C@_0BI@NJPIGKMI@FwTriggerUnregisterWait@"}
 {"/rva":2455992,"/size":0,"/vaddr":6444906936,"@id":"??_C@_0BI@OABJPCOL@ShutdownPlatformLibrary@"}
 {"/rva":1930312,"/size":0,"/vaddr":6444381256,"@id":"??_C@_0BJ@FGIGLEOL@LsaLookupUserAccountType@"}
@@ -51,7 +51,7 @@
 {"/rva":1992568,"/size":0,"/vaddr":6444443512,"@id":"??_C@_0BK@JGNAKJIJ@GetGPOListInternalWWorker@"}
 {"/rva":2036632,"/size":0,"/vaddr":6444487576,"@id":"??_C@_0BL@EPEICHDE@MinCredGetLogonCredentials@"}
 {"/rva":2007872,"/size":0,"/vaddr":6444458816,"@id":"??_C@_0BL@FONPMPPJ@ShutdownBlockReasonDestroy@"}
-{"/rva":2492560,"/size":0,"/vaddr":6444943504,"@id":"??_C@_0BL@HDLNACGN@RtlAllocateHeap?5?$CFu?5size?5?$CFu@"}
+{"/rva":2492568,"/size":0,"/vaddr":6444943512,"@id":"??_C@_0BL@HDLNACGN@RtlAllocateHeap?5?$CFu?5size?5?$CFu@"}
 {"/rva":1911360,"/size":0,"/vaddr":6444362304,"@id":"??_C@_0BM@IBNMMMAA@WindowsCompareStringOrdinal@"}
 {"/rva":2468800,"/size":0,"/vaddr":6444919744,"@id":"??_C@_0BM@IDINEFHB@WHvEmulatorTryMmioEmulation@"}
 {"/rva":1885608,"/size":0,"/vaddr":6444336552,"@id":"??_C@_0BM@KGHJNNIA@RemovePackageFromFamilyXref@"}
@@ -157,7 +157,7 @@
 {"/procedure_size":4,"/rva":524432,"/size":4,"/vaddr":6442975376,"@id":"LPSAFEARRAY_Size"}
 {"/rva":533008,"/size":0,"/vaddr":6442983952,"@id":"MFWrapSocket"}
 {"/procedure_size":7,"/rva":532992,"/size":7,"/vaddr":6442983936,"@id":"NetLocalGroupGetInfo"}
-{"/rva":2696496,"/size":0,"/vaddr":6445147440,"@id":"PerfEventProviderRegistered"}
+{"/rva":2696528,"/size":0,"/vaddr":6445147472,"@id":"PerfEventProviderRegistered"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"PolicyManager_GetDeviceLockPolicy_MaxInactivityTimeDeviceLock"}
 {"/procedure_size":7,"/rva":532992,"/size":7,"/vaddr":6442983936,"@id":"RasReferenceRasman"}
 {"/procedure_size":7,"/rva":532992,"/size":7,"/vaddr":6442983936,"@id":"RegCreateKeyW"}

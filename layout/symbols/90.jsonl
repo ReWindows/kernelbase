@@ -36,7 +36,7 @@
 {"/rva":2428896,"/size":0,"/vaddr":6444879840,"@id":"??_C@_0BF@MLHOAGOF@DeletePrinterDriverW@"}
 {"/rva":2410056,"/size":0,"/vaddr":6444861000,"@id":"??_C@_0BF@MOMHINBH@WerpSetExitListeners@"}
 {"/rva":2420912,"/size":0,"/vaddr":6444871856,"@id":"??_C@_0BG@BCKJOHN@InternetFindNextFileW@"}
-{"/rva":2490696,"/size":0,"/vaddr":6444941640,"@id":"??_C@_0BG@FFKFLKHC@ReadStateName?5?$CFlu?3?$CFlu@"}
+{"/rva":2490672,"/size":0,"/vaddr":6444941616,"@id":"??_C@_0BG@FFKFLKHC@ReadStateName?5?$CFlu?3?$CFlu@"}
 {"/rva":2231328,"/size":0,"/vaddr":6444682272,"@id":"??_C@_0BG@HNDKOJMP@HotPlugDriverBlockedW@"}
 {"/rva":2151016,"/size":0,"/vaddr":6444601960,"@id":"??_C@_0BG@LKICMINC@JsCreateNamedFunction@"}
 {"/rva":2380176,"/size":0,"/vaddr":6444831120,"@id":"??_C@_0BG@MBJCIDC@SystemParametersInfoW@"}
@@ -87,7 +87,7 @@
 {"/rva":1883440,"/size":0,"/vaddr":6444334384,"@id":"??_C@_0P@KFPEPDPL@AppXFreeMemory@"}
 {"/rva":2483176,"/size":0,"/vaddr":6444934120,"@id":"??_C@_15IGLNACBO@?$AA?$EA?$AAK@"}
 {"/rva":1867968,"/size":0,"/vaddr":6444318912,"@id":"??_C@_1BE@BELCAPND@?$AAF?$AAu?$AAl?$AAl?$AAT?$AAr?$AAu?$AAs?$AAt@"}
-{"/rva":2493400,"/size":0,"/vaddr":6444944344,"@id":"??_C@_1CI@LIGNMDMK@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAG?$AAe?$AAt@"}
+{"/rva":2493408,"/size":0,"/vaddr":6444944352,"@id":"??_C@_1CI@LIGNMDMK@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAG?$AAe?$AAt@"}
 {"/rva":246912,"/size":0,"/vaddr":6442697856,"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?CDPInitializeUserServicePhase2@@YAJXZ"}
 {"/rva":19528,"/size":0,"/vaddr":6442470472,"@id":"?CheckBuiltInAccountUser@@YAJAEA_N@Z"}

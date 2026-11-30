@@ -46,7 +46,7 @@
 {"/rva":2264656,"/size":0,"/vaddr":6444715600,"@id":"??_C@_0BN@LHLKLDGB@MprAdminIsServiceInitialized@"}
 {"/rva":2368376,"/size":0,"/vaddr":6444819320,"@id":"??_C@_0BN@NLKMOBGJ@GetUsableMacAddressForDioNic@"}
 {"/rva":2251960,"/size":0,"/vaddr":6444702904,"@id":"??_C@_0BO@BKKMNEKI@MFRequireProtectedEnvironment@"}
-{"/rva":2494520,"/size":0,"/vaddr":6444945464,"@id":"??_C@_0BP@KKLHNLMK@GetSecureStateRootPathInternal@"}
+{"/rva":2494528,"/size":0,"/vaddr":6444945472,"@id":"??_C@_0BP@KKLHNLMK@GetSecureStateRootPathInternal@"}
 {"/rva":2319008,"/size":0,"/vaddr":6444769952,"@id":"??_C@_0BP@LPLDGNLD@OpenProvisioningPackageForRead@"}
 {"/rva":2020944,"/size":0,"/vaddr":6444471888,"@id":"??_C@_0CA@GJHDEAPH@ProtectFileToEnterpriseIdentity@"}
 {"/rva":1990624,"/size":0,"/vaddr":6444441568,"@id":"??_C@_0CA@NFAHOLCE@bInitSystemAndFontsDirectoriesW@"}
@@ -94,7 +94,7 @@
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"?NdrProxyForwardingFunction22@@YAXXZ"}
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"?ObjectStublessClient5@@YAXXZ"}
 {"/rva":533216,"/size":0,"/vaddr":6442984160,"@id":"?ShouldEnableUTF8QueryString@@YAJPEAUIUri@@PEAH@Z"}
-{"/rva":2696096,"/size":0,"/vaddr":6445147040,"@id":"?g_wil_details_kernelbaseModuleHandle@@3PEAUHINSTANCE__@@EA"}
+{"/rva":2696128,"/size":0,"/vaddr":6445147072,"@id":"?g_wil_details_kernelbaseModuleHandle@@3PEAUHINSTANCE__@@EA"}
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"?sqlite3_win32_write_debug@@YAXPEBDH@Z"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ASN1BERDecMultibyteString"}
 {"/procedure_size":466,"/rva":558636,"/size":466,"/vaddr":6443009580,"@id":"AppContainerRegistration::RegisterSid"}

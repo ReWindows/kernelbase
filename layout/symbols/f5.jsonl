@@ -60,7 +60,7 @@
 {"/rva":2030536,"/size":0,"/vaddr":6444481480,"@id":"??_C@_0CG@EPGEDDLG@SHELL32_SimpleRatingToFilterCon@"}
 {"/rva":2081176,"/size":0,"/vaddr":6444532120,"@id":"??_C@_0CG@IELMKAFL@ext?9ms?9win?9security?9efswrt?9l1?91@"}
 {"/rva":2347232,"/size":0,"/vaddr":6444798176,"@id":"??_C@_0CG@LFCKACPB@SetupQueryInfOriginalFileInform@"}
-{"/rva":2492496,"/size":0,"/vaddr":6444943440,"@id":"??_C@_0CG@OANELLJO@GetSystemMetadataPathForPackage@"}
+{"/rva":2492504,"/size":0,"/vaddr":6444943448,"@id":"??_C@_0CG@OANELLJO@GetSystemMetadataPathForPackage@"}
 {"/rva":2339248,"/size":0,"/vaddr":6444790192,"@id":"??_C@_0CG@PBEAPBDM@SampGetDisableResetBadPwdCountF@"}
 {"/rva":2111576,"/size":0,"/vaddr":6444562520,"@id":"??_C@_0CI@KHLANFOC@api?9ms?9win?9service?9core?9ansi?9l1@"}
 {"/rva":2374024,"/size":0,"/vaddr":6444824968,"@id":"??_C@_0CI@PPLMNJL@SynchronizedInputPattern_StartL@"}

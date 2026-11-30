@@ -28,7 +28,7 @@
 {"/rva":2040024,"/size":0,"/vaddr":6444490968,"@id":"??_C@_0BH@OKCKJJBP@XblaGetCallerProcessEx@"}
 {"/rva":2003160,"/size":0,"/vaddr":6444454104,"@id":"??_C@_0BI@JDCOIMIN@MsaUI_LaunchWebAuthFlow@"}
 {"/rva":1912544,"/size":0,"/vaddr":6444363488,"@id":"??_C@_0BI@MEFALKBK@CredFindBestCredentialA@"}
-{"/rva":2493968,"/size":0,"/vaddr":6444944912,"@id":"??_C@_0BI@NHIHCBDM@RtlStringCchCatW?5family@"}
+{"/rva":2493976,"/size":0,"/vaddr":6444944920,"@id":"??_C@_0BI@NHIHCBDM@RtlStringCchCatW?5family@"}
 {"/rva":1896768,"/size":0,"/vaddr":6444347712,"@id":"??_C@_0BI@OCBCOIBD@InternalUnmarshalObjRef@"}
 {"/rva":1988696,"/size":0,"/vaddr":6444439640,"@id":"??_C@_0BI@OIPBAHOL@NtGdiXFORMOBJ_iGetXform@"}
 {"/rva":2264624,"/size":0,"/vaddr":6444715568,"@id":"??_C@_0BJ@DFJCKAOI@MprAdminIsServiceRunning@"}

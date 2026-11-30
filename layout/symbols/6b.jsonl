@@ -16,7 +16,7 @@
 {"/rva":2489528,"/size":0,"/vaddr":6444940472,"@id":"??_C@_0BD@JDHMJNFM@EtwEventUnregister@"}
 {"/rva":2285208,"/size":0,"/vaddr":6444736152,"@id":"??_C@_0BD@LPLOGCIF@DsaExeStartRoutine@"}
 {"/rva":1911392,"/size":0,"/vaddr":6444362336,"@id":"??_C@_0BE@BNNKGHPD@WindowsConcatString@"}
-{"/rva":2493888,"/size":0,"/vaddr":6444944832,"@id":"??_C@_0BE@JLFJGPNH@NtSetSecurityObject@"}
+{"/rva":2493896,"/size":0,"/vaddr":6444944840,"@id":"??_C@_0BE@JLFJGPNH@NtSetSecurityObject@"}
 {"/rva":2398728,"/size":0,"/vaddr":6444849672,"@id":"??_C@_0BE@NDPCFMLD@ToplVertexGetInEdge@"}
 {"/rva":2313744,"/size":0,"/vaddr":6444764688,"@id":"??_C@_0BF@DJLIJBML@VariantToDosDateTime@"}
 {"/rva":2148392,"/size":0,"/vaddr":6444599336,"@id":"??_C@_0BF@DPFIEPJ@PstGetTrustAnchorsEx@"}
@@ -160,7 +160,7 @@
 {"/procedure_size":7,"/rva":535456,"/size":7,"/vaddr":6442986400,"@id":"WsReadNode"}
 {"/rva":798956,"/size":128,"/vaddr":6443249900,"@id":"_ExtractVersionResource16W"}
 {"/procedure_size":29,"/rva":1125344,"/size":29,"/vaddr":6443576288,"@id":"_WinStationNotifyLogoff"}
-{"/rva":2698272,"/size":0,"/vaddr":6445149216,"@id":"__argc"}
+{"/rva":2698304,"/size":0,"/vaddr":6445149248,"@id":"__argc"}
 {"/rva":1849136,"/size":0,"/vaddr":6444300080,"@id":"__imp_LdrpResGetMappingSize"}
 {"/rva":1848856,"/size":0,"/vaddr":6444299800,"@id":"__imp_RtlImageNtHeaderEx"}
 {"/rva":617615,"/size":12,"/vaddr":6443068559,"@id":"_local_unwind"}

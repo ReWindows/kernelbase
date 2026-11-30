@@ -74,7 +74,7 @@
 {"/rva":1878312,"/size":0,"/vaddr":6444329256,"@id":"??_C@_0DH@LMKMDMJC@onecore?2base?2appmodel?2identity?2@"}
 {"/rva":1898784,"/size":0,"/vaddr":6444349728,"@id":"??_C@_0M@DEOPCMEJ@LocalUnlock@"}
 {"/rva":2406584,"/size":0,"/vaddr":6444857528,"@id":"??_C@_0M@JDNHKGIP@WsReadChars@"}
-{"/rva":2493336,"/size":0,"/vaddr":6444944280,"@id":"??_C@_0M@OJMGHOPA@LoadHive?5?$CFu@"}
+{"/rva":2493344,"/size":0,"/vaddr":6444944288,"@id":"??_C@_0M@OJMGHOPA@LoadHive?5?$CFu@"}
 {"/rva":2511960,"/size":0,"/vaddr":6444962904,"@id":"??_C@_0N@DAEEAGFM@QueueUserAPC@"}
 {"/rva":2241224,"/size":0,"/vaddr":6444692168,"@id":"??_C@_0N@DMMMGKND@EnableRouter@"}
 {"/rva":2273736,"/size":0,"/vaddr":6444724680,"@id":"??_C@_0N@EPNLBOFI@RatingEnable@"}

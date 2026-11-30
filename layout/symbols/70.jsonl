@@ -10,7 +10,7 @@
 {"/rva":2287536,"/size":0,"/vaddr":6444738480,"@id":"??_C@_0BB@GJECBGFF@DsReplicaModifyA@"}
 {"/rva":2417168,"/size":0,"/vaddr":6444868112,"@id":"??_C@_0BB@HLLMCJHD@WinHttpCreateUrl@"}
 {"/rva":2125896,"/size":0,"/vaddr":6444576840,"@id":"??_C@_0BB@IIAMMCBP@IsEnabledForSync@"}
-{"/rva":2492704,"/size":0,"/vaddr":6444943648,"@id":"??_C@_0BB@JCGOBIGH@GetStateRootPath@"}
+{"/rva":2492712,"/size":0,"/vaddr":6444943656,"@id":"??_C@_0BB@JCGOBIGH@GetStateRootPath@"}
 {"/rva":2379872,"/size":0,"/vaddr":6444830816,"@id":"??_C@_0BB@OPLGPCEN@UnregisterHotKey@"}
 {"/rva":1926896,"/size":0,"/vaddr":6444377840,"@id":"??_C@_0BC@GKJNDPKN@GetPointerPenInfo@"}
 {"/rva":2165880,"/size":0,"/vaddr":6444616824,"@id":"??_C@_0BC@NLEFELGA@SystemFunction031@"}
@@ -90,8 +90,8 @@
 {"/rva":534416,"/size":0,"/vaddr":6442985360,"@id":"?KerbClientBuildExplicitArmorKey@@YAJPEAU_KERB_ENCRYPTION_KEY@@0000@Z"}
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"?KerbClientFreeSupplementalCredentials@@YAXPEAPEAU_SECPKG_SUPPLEMENTAL_CRED_ARRAY@@@Z"}
 {"/rva":449136,"/size":0,"/vaddr":6442900080,"@id":"?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z"}
-{"/rva":2698176,"/size":0,"/vaddr":6445149120,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@details@3@XZ@4V453@A"}
-{"/rva":2696408,"/size":0,"/vaddr":6445147352,"@id":"?packageId@Globals@ARI@@2PEAUPACKAGE_ID@@EA"}
+{"/rva":2698208,"/size":0,"/vaddr":6445149152,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@details@3@XZ@4V453@A"}
+{"/rva":2696440,"/size":0,"/vaddr":6445147384,"@id":"?packageId@Globals@ARI@@2PEAUPACKAGE_ID@@EA"}
 {"/rva":818492,"/size":0,"/vaddr":6443269436,"@id":"?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ASN1BERDecLength"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ASN1BERDecObjectIdentifier2"}

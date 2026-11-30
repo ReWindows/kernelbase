@@ -56,7 +56,7 @@
 {"/rva":1967760,"/size":0,"/vaddr":6444418704,"@id":"??_C@_0CG@DFFGOPGG@PrecacheStoreLicenseForPackageR@"}
 {"/rva":2449696,"/size":0,"/vaddr":6444900640,"@id":"??_C@_0CJ@DLDBCKJ@WFDAcceptConnectRequestAndOpenS@"}
 {"/rva":2171736,"/size":0,"/vaddr":6444622680,"@id":"??_C@_0CL@DLAJGECH@DeviceCredentialRegisterPresenc@"}
-{"/rva":2493280,"/size":0,"/vaddr":6444944224,"@id":"??_C@_0DI@IPJFAEBB@GetWindowsDirectory?5?$CFu?5path?5?$CFws@"}
+{"/rva":2493288,"/size":0,"/vaddr":6444944232,"@id":"??_C@_0DI@IPJFAEBB@GetWindowsDirectory?5?$CFu?5path?5?$CFws@"}
 {"/rva":2072344,"/size":0,"/vaddr":6444523288,"@id":"??_C@_0L@CCKABACA@onexui?4dll@"}
 {"/rva":2486920,"/size":0,"/vaddr":6444937864,"@id":"??_C@_0L@HELELHPD@Persist?5?$CFu@"}
 {"/rva":2382408,"/size":0,"/vaddr":6444833352,"@id":"??_C@_0N@BPNBPMKA@PeekMessageW@"}

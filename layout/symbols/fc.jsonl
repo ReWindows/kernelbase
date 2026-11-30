@@ -8,7 +8,7 @@
 {"/rva":2490168,"/size":0,"/vaddr":6444941112,"@id":"??_C@_0BB@DHHHEAKO@EtwEventRegister@"}
 {"/rva":2277992,"/size":0,"/vaddr":6444728936,"@id":"??_C@_0BB@DOGJECBO@NetpDoDomainJoin@"}
 {"/rva":2155248,"/size":0,"/vaddr":6444606192,"@id":"??_C@_0BB@HAAOBEAE@GetObjectContext@"}
-{"/rva":2494496,"/size":0,"/vaddr":6444945440,"@id":"??_C@_0BB@KIJGDDAB@Path?5?$CFws?5size?5?$CFu@"}
+{"/rva":2494504,"/size":0,"/vaddr":6444945448,"@id":"??_C@_0BB@KIJGDDAB@Path?5?$CFws?5size?5?$CFu@"}
 {"/rva":2010392,"/size":0,"/vaddr":6444461336,"@id":"??_C@_0BB@PCEIGOOH@AdjustWindowRect@"}
 {"/rva":2210448,"/size":0,"/vaddr":6444661392,"@id":"??_C@_0BC@FFKAGBEE@FwGetServiceTypes@"}
 {"/rva":2178168,"/size":0,"/vaddr":6444629112,"@id":"??_C@_0BC@NAJKFOH@DnsServiceResolve@"}
@@ -36,7 +36,7 @@
 {"/rva":2321336,"/size":0,"/vaddr":6444772280,"@id":"??_C@_0BG@BPPEBBIA@RasGetProjectionInfoW@"}
 {"/rva":2451272,"/size":0,"/vaddr":6444902216,"@id":"??_C@_0BG@FKNNCDKB@WSCInstallNameSpaceEx@"}
 {"/rva":2318248,"/size":0,"/vaddr":6444769192,"@id":"??_C@_0BG@NCDPINHJ@InitVariantFromBuffer@"}
-{"/rva":2493576,"/size":0,"/vaddr":6444944520,"@id":"??_C@_0BG@PMGMABN@NtQuerySecurityObject@"}
+{"/rva":2493584,"/size":0,"/vaddr":6444944528,"@id":"??_C@_0BG@PMGMABN@NtQuerySecurityObject@"}
 {"/rva":2430152,"/size":0,"/vaddr":6444881096,"@id":"??_C@_0BH@CCEBKIFL@sqlite3_value_text16le@"}
 {"/rva":2453552,"/size":0,"/vaddr":6444904496,"@id":"??_C@_0BH@JHJOBBLJ@WSDGenerateRandomDelay@"}
 {"/rva":2295432,"/size":0,"/vaddr":6444746376,"@id":"??_C@_0BH@KEIADKEE@HPALETTE_UserUnmarshal@"}

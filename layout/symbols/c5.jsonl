@@ -55,7 +55,7 @@
 {"/rva":2008928,"/size":0,"/vaddr":6444459872,"@id":"??_C@_0BP@GONHHJOI@InitializeInputDeviceInjection@"}
 {"/rva":2388144,"/size":0,"/vaddr":6444839088,"@id":"??_C@_0BP@ICLBOFON@CheckProcessForClipboardAccess@"}
 {"/rva":2337480,"/size":0,"/vaddr":6444788424,"@id":"??_C@_0BP@LCIBBHLM@SampPasswordChangeNotifyWorker@"}
-{"/rva":2492936,"/size":0,"/vaddr":6444943880,"@id":"??_C@_0BP@NGPEBBKC@GetStructuredSystemAppDataPath@"}
+{"/rva":2492944,"/size":0,"/vaddr":6444943888,"@id":"??_C@_0BP@NGPEBBKC@GetStructuredSystemAppDataPath@"}
 {"/rva":2123968,"/size":0,"/vaddr":6444574912,"@id":"??_C@_0CA@DIKFADP@api?9ms?9win?9base?9util?9l1?91?90?4dll@"}
 {"/rva":1984384,"/size":0,"/vaddr":6444435328,"@id":"??_C@_0CB@HJKKKFGM@NtGdiFONTOBJ_cGetAllGlyphHandle@"}
 {"/rva":2019936,"/size":0,"/vaddr":6444470880,"@id":"??_C@_0CC@OKIHCLBM@CredUIInternalConfirmCredential@"}

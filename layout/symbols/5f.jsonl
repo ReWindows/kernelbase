@@ -88,7 +88,7 @@
 {"/rva":2265016,"/size":0,"/vaddr":6444715960,"@id":"??_C@_0CC@FFFIGEDA@MprAdminInterfaceSetCredentials@"}
 {"/rva":2262880,"/size":0,"/vaddr":6444713824,"@id":"??_C@_0CC@IENHDLIK@MprConfigRoutingDomainGetConfig@"}
 {"/rva":2127056,"/size":0,"/vaddr":6444578000,"@id":"??_C@_0CC@MLMKHJIK@CM_Get_DevNode_Registry_Propert@"}
-{"/rva":2492824,"/size":0,"/vaddr":6444943768,"@id":"??_C@_0CC@OPPKKPDN@GetStateRootSubfolderPath?5APPDA@"}
+{"/rva":2492832,"/size":0,"/vaddr":6444943776,"@id":"??_C@_0CC@OPPKKPDN@GetStateRootSubfolderPath?5APPDA@"}
 {"/rva":1904608,"/size":0,"/vaddr":6444355552,"@id":"??_C@_0CD@GJAMEKFA@RegisterAppStateChangeNotificat@"}
 {"/rva":2270288,"/size":0,"/vaddr":6444721232,"@id":"??_C@_0CE@EELEACHK@CryptCATAdminCalcHashFromFileHa@"}
 {"/rva":2498112,"/size":0,"/vaddr":6444949056,"@id":"??_C@_0CE@LBMMENPI@RtlAllocateHeap?5?$CFws?5depth?5?$CFu?5le@"}

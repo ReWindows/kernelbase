@@ -182,7 +182,7 @@
 {"/rva":1473888,"/size":0,"/vaddr":6443924832,"@id":"c_Pmap_ext_ms_win_security_deviceid_l1_1_0"}
 {"/rva":1483040,"/size":0,"/vaddr":6443933984,"@id":"c_Pmap_ext_ms_win_session_winlogon_l1_1_0"}
 {"/rva":1512544,"/size":0,"/vaddr":6443963488,"@id":"c_Pmap_ext_ms_win_wlan_grouppolicy_l1_1_0"}
-{"/rva":2696488,"/size":0,"/vaddr":6445147432,"@id":"checkedForPackageRequiringLookaside"}
+{"/rva":2696520,"/size":0,"/vaddr":6445147464,"@id":"checkedForPackageRequiringLookaside"}
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_appmodel_activation_l1_1_0_RegisterAppXPackageIfNecessary"}
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_com_ole32_l1_1_2_CoGetSystemWow64DirectoryW"}
 {"/rva":591904,"/size":0,"/vaddr":6443042848,"@id":"ext_ms_win_com_psmregister_l1_2_2_PsmRegisterServiceProcess"}

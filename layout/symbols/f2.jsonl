@@ -11,7 +11,7 @@
 {"/rva":2023136,"/size":0,"/vaddr":6444474080,"@id":"??_C@_0BC@GNNMLEBC@UninstallFeatures@"}
 {"/rva":2292992,"/size":0,"/vaddr":6444743936,"@id":"??_C@_0BC@IEKPODEG@OleGetAutoConvert@"}
 {"/rva":1990392,"/size":0,"/vaddr":6444441336,"@id":"??_C@_0BC@KIIFBBB@StrokeAndFillPath@"}
-{"/rva":2494816,"/size":0,"/vaddr":6444945760,"@id":"??_C@_0BC@OIAJGHHO@RegGetValueW1?5?$CFws@"}
+{"/rva":2494824,"/size":0,"/vaddr":6444945768,"@id":"??_C@_0BC@OIAJGHHO@RegGetValueW1?5?$CFws@"}
 {"/rva":2297344,"/size":0,"/vaddr":6444748288,"@id":"??_C@_0BD@CNLEPMMB@CreateClassMoniker@"}
 {"/rva":2212776,"/size":0,"/vaddr":6444663720,"@id":"??_C@_0BD@HOGKPNEJ@FwSddlStringVerify@"}
 {"/rva":2260608,"/size":0,"/vaddr":6444711552,"@id":"??_C@_0BD@MIPCOMOO@MFAppendCollection@"}
@@ -91,7 +91,7 @@
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"?ObjectStublessClient10@@YAXXZ"}
 {"/rva":52076,"/size":0,"/vaddr":6442503020,"@id":"?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z"}
 {"/rva":2685680,"/size":0,"/vaddr":6445136624,"@id":"?g_SbTableEntry_CreateFileDowngradeSwitch_KernelBase@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
-{"/rva":2696808,"/size":0,"/vaddr":6445147752,"@id":"?g_featureStateManager@details@wil@@3V?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@2@A"}
+{"/rva":2696840,"/size":0,"/vaddr":6445147784,"@id":"?g_featureStateManager@details@wil@@3V?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@2@A"}
 {"/procedure_size":7,"/rva":533216,"/size":7,"/vaddr":6442984160,"@id":"AddDNTExceptionToCache"}
 {"/procedure_size":29,"/rva":1125344,"/size":29,"/vaddr":6443576288,"@id":"AuditLookupCategoryNameW"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"BCryptSetAuditingInterface"}

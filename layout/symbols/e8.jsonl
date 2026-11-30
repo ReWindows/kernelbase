@@ -25,7 +25,7 @@
 {"/rva":1901704,"/size":0,"/vaddr":6444352648,"@id":"??_C@_0BG@PIMNCPBA@DosPathToSessionPathW@"}
 {"/rva":2040344,"/size":0,"/vaddr":6444491288,"@id":"??_C@_0BH@BCLJMGJ@XblaGetXboxLiveTitleId@"}
 {"/rva":2410816,"/size":0,"/vaddr":6444861760,"@id":"??_C@_0BH@GCOHHMAP@WerpExtractReportFiles@"}
-{"/rva":2491248,"/size":0,"/vaddr":6444942192,"@id":"??_C@_0BH@GFKFPNDM@GetPersistedRegKeyPath@"}
+{"/rva":2491280,"/size":0,"/vaddr":6444942224,"@id":"??_C@_0BH@GFKFPNDM@GetPersistedRegKeyPath@"}
 {"/rva":2194864,"/size":0,"/vaddr":6444645808,"@id":"??_C@_0BH@MHNCLEGN@JetTruncateLogInstance@"}
 {"/rva":2318008,"/size":0,"/vaddr":6444768952,"@id":"??_C@_0BI@JNJNADPP@InitVariantFromResource@"}
 {"/rva":2185624,"/size":0,"/vaddr":6444636568,"@id":"??_C@_0BI@KCIOBPAE@AllowAllScalingPlateaus@"}
@@ -86,7 +86,7 @@
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"?ObjectStublessClient6@@YAXXZ"}
 {"/rva":533216,"/size":0,"/vaddr":6442984160,"@id":"?ShouldAllowFlashForImmersiveBrowser@@YAJPEAUIUri@@HPEAH@Z"}
 {"/rva":2683616,"/size":0,"/vaddr":6445134560,"@id":"?g_SbTableEntry_GetFileVersionInfoSwitch_GetFileVersion@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
-{"/rva":2696552,"/size":0,"/vaddr":6445147496,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
+{"/rva":2696584,"/size":0,"/vaddr":6445147528,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
 {"/rva":1070960,"/size":240,"/vaddr":6443521904,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/rva":2045832,"/size":0,"/vaddr":6444496776,"@id":"AppModelRuntimeAppIntegrityCheckTimedOut"}
 {"/rva":582360,"/size":216,"/vaddr":6443033304,"@id":"BasePrepareReasonContext"}
@@ -117,7 +117,7 @@
 {"/rva":7744,"/size":116,"/vaddr":6442458688,"@id":"GetSubKeyCount"}
 {"/rva":520288,"/size":128,"/vaddr":6442971232,"@id":"GetSystemDefaultLocaleName"}
 {"/rva":533200,"/size":0,"/vaddr":6442984144,"@id":"HamRemoveHostDependency"}
-{"/rva":2695920,"/size":0,"/vaddr":6445146864,"@id":"HotPatchSpareGlobal13"}
+{"/rva":2695952,"/size":0,"/vaddr":6445146896,"@id":"HotPatchSpareGlobal13"}
 {"/procedure_size":7,"/rva":533216,"/size":7,"/vaddr":6442984160,"@id":"HrLanConnectionNameFromGuidOrPath"}
 {"/rva":1125616,"/size":0,"/vaddr":6443576560,"@id":"HvciIncompatibilityScanCancel"}
 {"/procedure_size":4,"/rva":524432,"/size":4,"/vaddr":6442975376,"@id":"IEGetUserPrivateNamespaceName"}

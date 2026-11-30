@@ -49,7 +49,7 @@
 {"/rva":2289352,"/size":0,"/vaddr":6444740296,"@id":"??_C@_0BN@OPHICOBN@NtdsSetReplicaMachineAccount@"}
 {"/rva":2495624,"/size":0,"/vaddr":6444946568,"@id":"??_C@_0BP@CNDFMIII@FixStructuredRoamingTimestamps@"}
 {"/rva":1931576,"/size":0,"/vaddr":6444382520,"@id":"??_C@_0CA@DFKBCAHI@SHTaskPoolSetThreadReuseAllowed@"}
-{"/rva":2493912,"/size":0,"/vaddr":6444944856,"@id":"??_C@_0CA@ODCJBCPM@RtlSetControlSecurityDescriptor@"}
+{"/rva":2493920,"/size":0,"/vaddr":6444944864,"@id":"??_C@_0CA@ODCJBCPM@RtlSetControlSecurityDescriptor@"}
 {"/rva":2090152,"/size":0,"/vaddr":6444541096,"@id":"??_C@_0CB@CAKONDHF@ext?9ms?9win?9ntuser?9gui?9l1?92?90?4dl@"}
 {"/rva":1964088,"/size":0,"/vaddr":6444415032,"@id":"??_C@_0CC@EIGGOCGK@CpmcGetContainerPolicyInfoForUs@"}
 {"/rva":2364432,"/size":0,"/vaddr":6444815376,"@id":"??_C@_0CC@KLBAODA@SebCreateKnownFoldersChangedEve@"}
@@ -60,7 +60,7 @@
 {"/rva":2317712,"/size":0,"/vaddr":6444768656,"@id":"??_C@_0CG@IFBINNIE@PSCreateDelayedMultiplexPropert@"}
 {"/rva":1904440,"/size":0,"/vaddr":6444355384,"@id":"??_C@_0CG@KONGGGPL@PsmRegisterAppStateChangeNotifi@"}
 {"/rva":2089912,"/size":0,"/vaddr":6444540856,"@id":"??_C@_0CG@LHADLJNB@ext?9ms?9win?9ntuser?9keyboard?9l1?93@"}
-{"/rva":2494312,"/size":0,"/vaddr":6444945256,"@id":"??_C@_0CJ@LNPOFCCC@GetSystemMetadataPathForPackage@"}
+{"/rva":2494320,"/size":0,"/vaddr":6444945264,"@id":"??_C@_0CJ@LNPOFCCC@GetSystemMetadataPathForPackage@"}
 {"/rva":2506176,"/size":0,"/vaddr":6444957120,"@id":"??_C@_0DC@HKMADDFG@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpAcqu@"}
 {"/rva":2069744,"/size":0,"/vaddr":6444520688,"@id":"??_C@_0L@HOMBKNEE@weretw?4dll@"}
 {"/rva":2342848,"/size":0,"/vaddr":6444793792,"@id":"??_C@_0N@FOBIKHAJ@SamIFreeVoid@"}

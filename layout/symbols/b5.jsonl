@@ -96,6 +96,7 @@
 {"/rva":243844,"/size":0,"/vaddr":6442694788,"@id":"?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z"}
 {"/rva":532992,"/size":0,"/vaddr":6442983936,"@id":"?I_RpcSNCHOption@@YAJW4HARDENING_OPTIONS@@PEAX@Z"}
 {"/rva":69744,"/size":192,"/vaddr":6442520688,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
+{"/rva":2686656,"/size":0,"/vaddr":6445137600,"@id":"?nDecryptionKey@?1??WarbirdUmGetDecryptionKey@@9@4_KA"}
 {"/rva":611760,"/size":60,"/vaddr":6443062704,"@id":"?wil_details_StagingConfigFeature_HasUniqueState@@YAHPEBUwil_details_StagingConfigFeature@@@Z"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ASN1_GetEncoderOption"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"AutoPilotGetOobeSettingsOverride"}

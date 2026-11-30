@@ -134,7 +134,7 @@
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"GetThemeTextMetrics"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"GetUpdateResultsEx"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"GetVersionFromFileW"}
-{"/rva":2695856,"/size":0,"/vaddr":6445146800,"@id":"HotPatchSpareGlobal14"}
+{"/rva":2695888,"/size":0,"/vaddr":6445146832,"@id":"HotPatchSpareGlobal14"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"IntPstGetNameIdentifierForCertificate"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"IpcfEncryptFile"}
 {"/rva":589800,"/size":84,"/vaddr":6443040744,"@id":"IsDsWriteNgcKeyWWorkerPresent"}

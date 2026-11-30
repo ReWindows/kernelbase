@@ -23,7 +23,7 @@
 {"/rva":2403016,"/size":0,"/vaddr":6444853960,"@id":"??_C@_0BF@MLCHFCNC@WebAuthNGetErrorName@"}
 {"/rva":2420936,"/size":0,"/vaddr":6444871880,"@id":"??_C@_0BG@BNLCCLKK@InternetFindNextFileA@"}
 {"/rva":2295632,"/size":0,"/vaddr":6444746576,"@id":"??_C@_0BH@LPHAIABC@HMONITOR_UserUnmarshal@"}
-{"/rva":2494552,"/size":0,"/vaddr":6444945496,"@id":"??_C@_0BI@DCFDCCMO@GetSubfolderPath?5?$CFws?5?$CFu@"}
+{"/rva":2494560,"/size":0,"/vaddr":6444945504,"@id":"??_C@_0BI@DCFDCCMO@GetSubfolderPath?5?$CFws?5?$CFu@"}
 {"/rva":2011688,"/size":0,"/vaddr":6444462632,"@id":"??_C@_0BI@DPFNBKEG@HWND_UserUnmarshal64Ext@"}
 {"/rva":2280464,"/size":0,"/vaddr":6444731408,"@id":"??_C@_0BI@EIOICIKJ@NgcIsPinRecoveryEnabled@"}
 {"/rva":2459848,"/size":0,"/vaddr":6444910792,"@id":"??_C@_0BI@HAKLOOGP@RegDeleteKeyTransactedW@"}

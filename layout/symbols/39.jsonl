@@ -52,7 +52,7 @@
 {"/rva":1983240,"/size":0,"/vaddr":6444434184,"@id":"??_C@_0BN@KGDDEKFE@NtGdiDvpWaitForVideoPortSync@"}
 {"/rva":2131600,"/size":0,"/vaddr":6444582544,"@id":"??_C@_0BN@PPDIPOLF@CheckPackagePreinstallPolicy@"}
 {"/rva":2331256,"/size":0,"/vaddr":6444782200,"@id":"??_C@_0BO@DGEGCHNC@CStdStubBuffer_QueryInterface@"}
-{"/rva":2490872,"/size":0,"/vaddr":6444941816,"@id":"??_C@_0BO@NOEEPKPJ@DeleteStateName?5?$CFI64u?5?$CFws?5?$CFws@"}
+{"/rva":2490840,"/size":0,"/vaddr":6444941784,"@id":"??_C@_0BO@NOEEPKPJ@DeleteStateName?5?$CFI64u?5?$CFws?5?$CFws@"}
 {"/rva":1966080,"/size":0,"/vaddr":6444417024,"@id":"??_C@_0BP@IEJLGPMD@RmActivityImportanceInitialize@"}
 {"/rva":2194248,"/size":0,"/vaddr":6444645192,"@id":"??_C@_0CB@KCJHHIDF@CdplProtectFileToLevelWithResul@"}
 {"/rva":2400864,"/size":0,"/vaddr":6444851808,"@id":"??_C@_0CB@OJCGPMEJ@WcmQueryOnDemandRequestStateInf@"}

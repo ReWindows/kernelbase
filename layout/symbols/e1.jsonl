@@ -97,7 +97,7 @@
 {"/rva":2483312,"/size":0,"/vaddr":6444934256,"@id":"??_C@_1M@LOENFBHO@?$AAM?$AAA?$AAC?$AAC?$AAP@"}
 {"/rva":524432,"/size":0,"/vaddr":6442975376,"@id":"?GetEdgeBrowsingEnvironment@@YAPEAUIEdgeBrowsingEnvironment@@XZ"}
 {"/rva":941460,"/size":120,"/vaddr":6443392404,"@id":"?LogDataStoreError@Logging@@SAJPEBGJ@Z"}
-{"/rva":2698248,"/size":0,"/vaddr":6445149192,"@id":"?g_pfnRtlDisownModuleHeapAllocation@details@wil@@3P6AJPEAX0@ZEA"}
+{"/rva":2698280,"/size":0,"/vaddr":6445149224,"@id":"?g_pfnRtlDisownModuleHeapAllocation@details@wil@@3P6AJPEAX0@ZEA"}
 {"/rva":844280,"/size":104,"/vaddr":6443295224,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
 {"/rva":524432,"/size":0,"/vaddr":6442975376,"@id":"?sqlite3_win32_is_nt@@YAHXZ"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ASN1BEREncBool"}

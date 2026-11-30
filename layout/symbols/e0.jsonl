@@ -91,7 +91,7 @@
 {"/procedure_size":29,"/rva":1125344,"/size":29,"/vaddr":6443576288,"@id":"AuditEnumerateCategories"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"BCryptEnumContextFunctionProviders"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"BCryptSecretAgreement"}
-{"/rva":2698304,"/size":0,"/vaddr":6445149248,"@id":"BaseDataFileHandleTable"}
+{"/rva":2698336,"/size":0,"/vaddr":6445149280,"@id":"BaseDataFileHandleTable"}
 {"/procedure_size":4,"/rva":524432,"/size":4,"/vaddr":6442975376,"@id":"CACountCertTypes"}
 {"/procedure_size":7,"/rva":533232,"/size":7,"/vaddr":6442984176,"@id":"CM_Delete_Class_Key"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"CertEnumCRLsInStore"}

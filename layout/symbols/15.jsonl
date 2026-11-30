@@ -71,7 +71,7 @@
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmCertPostHealthXmlData@@YAJPEAEIIIPEBG10PEAIPEAG22@Z"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmCertSetPreferredMaximumProtocolVersion@@YAJIPEAG@Z"}
 {"/rva":1517568,"/size":0,"/vaddr":6443968512,"@id":"?childrenKeyNameString@AppContainerRegistration@@0UCOMMON_STRING@Common@@B"}
-{"/rva":2696120,"/size":0,"/vaddr":6445147064,"@id":"?g_iScheme@@3HA"}
+{"/rva":2696152,"/size":0,"/vaddr":6445147096,"@id":"?g_iScheme@@3HA"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ASN1BERDecOctetString"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"AccountsMgmtUnadviseAccount"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"Cab_FreeFileList"}

@@ -77,7 +77,7 @@
 {"/rva":163696,"/size":0,"/vaddr":6442614640,"@id":"?PathCchCanonicalizeEx@@YAJPEAG_KPEBGW4PATHCCH_OPTIONS@@@Z"}
 {"/rva":12632,"/size":0,"/vaddr":6442463576,"@id":"?WerpAddMetadataToPEB@@YAJPEAU_WER_METADATA@@@Z"}
 {"/rva":591664,"/size":0,"/vaddr":6443042608,"@id":"?api_ms_win_core_winrt_l1_1_0_RoRegisterActivationFactories@@YAJPEAPEAUHSTRING__@@PEAP6AJPEAU1@PEAPEAUIActivationFactory@@@ZIPEAPEAU<unnamed-type-RO_REGISTRATION_COOKIE>@@@Z"}
-{"/rva":2696192,"/size":0,"/vaddr":6445147136,"@id":"?g_wil_details_internalRecordFeatureUsage@@3P6AXIIIPEBD@ZEA"}
+{"/rva":2696224,"/size":0,"/vaddr":6445147168,"@id":"?g_wil_details_internalRecordFeatureUsage@@3P6AXIIIPEBD@ZEA"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"ADsBuildVarArrayInt"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"AccountsMgmtConvertWebAccountIdFromAppSpecificId"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"AddPrinterA"}

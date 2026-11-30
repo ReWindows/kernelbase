@@ -14,7 +14,7 @@
 {"/rva":2166216,"/size":0,"/vaddr":6444617160,"@id":"??_C@_0BC@NIMBJPAO@SystemFunction011@"}
 {"/rva":2352608,"/size":0,"/vaddr":6444803552,"@id":"??_C@_0BD@BPHLHBNF@SHGetStockIconInfo@"}
 {"/rva":2354104,"/size":0,"/vaddr":6444805048,"@id":"??_C@_0BD@EJIHLEAI@SHCreateDataObject@"}
-{"/rva":2493032,"/size":0,"/vaddr":6444943976,"@id":"??_C@_0BD@JAKIBIBB@Persist?5?$CFu?5size?5?$CFu@"}
+{"/rva":2493040,"/size":0,"/vaddr":6444943984,"@id":"??_C@_0BD@JAKIBIBB@Persist?5?$CFu?5size?5?$CFu@"}
 {"/rva":2296544,"/size":0,"/vaddr":6444747488,"@id":"??_C@_0BD@KGDPHBCH@HBITMAP_UserSize64@"}
 {"/rva":1892936,"/size":0,"/vaddr":6444343880,"@id":"??_C@_0BE@DCINIFME@BiPtDisableWorkItem@"}
 {"/rva":2195264,"/size":0,"/vaddr":6444646208,"@id":"??_C@_0BE@IAMCOBAK@JetSetCurrentIndexW@"}
@@ -62,7 +62,7 @@
 {"/rva":2465768,"/size":0,"/vaddr":6444916712,"@id":"??_C@_0BN@NFPBIILI@BuildExplicitAccessWithNameA@"}
 {"/rva":2440448,"/size":0,"/vaddr":6444891392,"@id":"??_C@_0BO@EDABMDIJ@WinStationConsumeCacheSession@"}
 {"/rva":2460200,"/size":0,"/vaddr":6444911144,"@id":"??_C@_0BP@MGMEFBEF@QueryUserServiceNameForContext@"}
-{"/rva":2494784,"/size":0,"/vaddr":6444945728,"@id":"??_C@_0CA@JDPJKMND@EnumerateStateContainerItems?5?$CFu@"}
+{"/rva":2494792,"/size":0,"/vaddr":6444945736,"@id":"??_C@_0CA@JDPJKMND@EnumerateStateContainerItems?5?$CFu@"}
 {"/rva":2307216,"/size":0,"/vaddr":6444758160,"@id":"??_C@_0CA@PDBFLCLF@PhoneGetProviderLineServiceInfo@"}
 {"/rva":2164104,"/size":0,"/vaddr":6444615048,"@id":"??_C@_0CC@NDGKGMIM@NgcRemoveCompanionDeviceProtect@"}
 {"/rva":2363200,"/size":0,"/vaddr":6444814144,"@id":"??_C@_0CD@POFAOFHH@AccountsMgmtQueryAccountPropert@"}

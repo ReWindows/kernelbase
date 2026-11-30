@@ -20,11 +20,11 @@
 {"/rva":2276120,"/size":0,"/vaddr":6444727064,"@id":"??_C@_0BG@PFIFHEJH@SslComputeEapKeyBlock@"}
 {"/rva":2127488,"/size":0,"/vaddr":6444578432,"@id":"??_C@_0BH@BELBCGBF@DevSetObjectProperties@"}
 {"/rva":1892544,"/size":0,"/vaddr":6444343488,"@id":"??_C@_0BH@GHOCLAJG@BiQueryWorkItemForUser@"}
-{"/rva":1928928,"/size":0,"/vaddr":6444379872,"@id":"??_C@_0BH@HOLENOGK@CheckTokenMembershipEx@"}
+{"/rva":1928952,"/size":0,"/vaddr":6444379896,"@id":"??_C@_0BH@HOLENOGK@CheckTokenMembershipEx@"}
 {"/rva":2345176,"/size":0,"/vaddr":6444796120,"@id":"??_C@_0BH@MPCFBEKL@SaslGetProfilePackageA@"}
 {"/rva":2435368,"/size":0,"/vaddr":6444886312,"@id":"??_C@_0BI@ECIPMHFO@sqlite3_bind_zeroblob64@"}
 {"/rva":2439168,"/size":0,"/vaddr":6444890112,"@id":"??_C@_0BI@FBOBBGNN@WinStationGetSessionIds@"}
-{"/rva":2491688,"/size":0,"/vaddr":6444942632,"@id":"??_C@_0BI@GKHPEMAA@GetUserSidFromToken?5?$CFws@"}
+{"/rva":2491696,"/size":0,"/vaddr":6444942640,"@id":"??_C@_0BI@GKHPEMAA@GetUserSidFromToken?5?$CFws@"}
 {"/rva":2423800,"/size":0,"/vaddr":6444874744,"@id":"??_C@_0BI@LACCEIJN@FindFirstUrlCacheEntryA@"}
 {"/rva":2402528,"/size":0,"/vaddr":6444853472,"@id":"??_C@_0BJ@DFINPBLD@WdiGetDiagnosticModuleId@"}
 {"/rva":2245208,"/size":0,"/vaddr":6444696152,"@id":"??_C@_0BJ@HGLEHOEC@CreateTransactionManager@"}
@@ -38,7 +38,7 @@
 {"/rva":2235704,"/size":0,"/vaddr":6444686648,"@id":"??_C@_0BM@FEOPJFHA@IEShims_AdminCheckAndLaunch@"}
 {"/rva":2447168,"/size":0,"/vaddr":6444898112,"@id":"??_C@_0BM@HEACJHMH@WFDStopDiscoverDevicesExInt@"}
 {"/rva":2323760,"/size":0,"/vaddr":6444774704,"@id":"??_C@_0BM@OOELEGOB@RegIsMachinePolicyAllowHelp@"}
-{"/rva":2492304,"/size":0,"/vaddr":6444943248,"@id":"??_C@_0BN@DHIPMECF@RtlStringCchCopyW?5?$CFu?5size?5?$CFu@"}
+{"/rva":2492312,"/size":0,"/vaddr":6444943256,"@id":"??_C@_0BN@DHIPMECF@RtlStringCchCopyW?5?$CFu?5size?5?$CFu@"}
 {"/rva":1942184,"/size":0,"/vaddr":6444393128,"@id":"??_C@_0BN@FCACHHAG@SRCache_GetDefaultAccountSid@"}
 {"/rva":1941096,"/size":0,"/vaddr":6444392040,"@id":"??_C@_0BN@HBOOPKBL@RegisterResumingHostCallback@"}
 {"/rva":2283952,"/size":0,"/vaddr":6444734896,"@id":"??_C@_0BN@KKMCOKLD@SampDsClassFromSamObjectType@"}
@@ -107,7 +107,7 @@
 {"/rva":1088996,"/size":192,"/vaddr":6443539940,"@id":"GetClientDynamicTimeZoneInformation"}
 {"/rva":429876,"/size":316,"/vaddr":6442880820,"@id":"GetNumberFormatWorker"}
 {"/rva":937264,"/size":224,"/vaddr":6443388208,"@id":"GetStateVersion"}
-{"/rva":2695952,"/size":0,"/vaddr":6445146896,"@id":"HotPatchSpareGlobal11"}
+{"/rva":2695984,"/size":0,"/vaddr":6445146928,"@id":"HotPatchSpareGlobal11"}
 {"/procedure_size":4,"/rva":514640,"/size":4,"/vaddr":6442965584,"@id":"IECompatLogCodepageDisabled"}
 {"/procedure_size":7,"/rva":532992,"/size":7,"/vaddr":6442983936,"@id":"I_BrowserSetNetlogonState"}
 {"/procedure_size":4,"/rva":524432,"/size":4,"/vaddr":6442975376,"@id":"IsProtectedModeEnabledForIE"}

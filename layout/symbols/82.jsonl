@@ -80,7 +80,7 @@
 {"/rva":242428,"/size":0,"/vaddr":6442693372,"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ASN1BERDecNotEndOfContents"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"AddSecurityPackageW"}
-{"/rva":2695968,"/size":0,"/vaddr":6445146912,"@id":"BaseUsePrivateNamespaces"}
+{"/rva":2696000,"/size":0,"/vaddr":6445146944,"@id":"BaseUsePrivateNamespaces"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"CertFindChainInStore"}
 {"/procedure_size":4,"/rva":524432,"/size":4,"/vaddr":6442975376,"@id":"ClassicSystemParametersInfoA"}
 {"/rva":502672,"/size":172,"/vaddr":6442953616,"@id":"ClosePrivateNamespace"}
@@ -106,7 +106,7 @@
 {"/rva":476192,"/size":128,"/vaddr":6442927136,"@id":"GetHandleInformation"}
 {"/procedure_size":7,"/rva":532992,"/size":7,"/vaddr":6442983936,"@id":"GetInterfaceCurrentTimestampCapabilities"}
 {"/procedure_size":32,"/rva":1125568,"/size":32,"/vaddr":6443576512,"@id":"GetPrinterDataW"}
-{"/rva":2695944,"/size":0,"/vaddr":6445146888,"@id":"HotPatchSpareGlobal16"}
+{"/rva":2695976,"/size":0,"/vaddr":6445146920,"@id":"HotPatchSpareGlobal16"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"I_DsUpdateReadOnlyServerDnsRecords"}
 {"/procedure_size":4,"/rva":524432,"/size":4,"/vaddr":6442975376,"@id":"ImageList_DrawIndirect"}
 {"/rva":298976,"/size":48,"/vaddr":6442749920,"@id":"InitOnceComplete"}

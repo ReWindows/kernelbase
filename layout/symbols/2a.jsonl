@@ -259,5 +259,5 @@
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_winrt_storage_l1_2_0_CreateStorageItemFromPath_FullTrustCaller"}
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_wpn_phoneext_l1_1_0_DeliverPhoneLegacyTileNotification"}
 {"/rva":592240,"/size":0,"/vaddr":6443043184,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanQueryInterfaceEx"}
-{"/rva":2693892,"/size":0,"/vaddr":6445144836,"@id":"gOemCodePage"}
+{"/rva":2693888,"/size":0,"/vaddr":6445144832,"@id":"gOemCodePage"}
 {"/procedure_size":7,"/rva":533168,"/size":7,"/vaddr":6442984112,"@id":"wscAutoUpdatesGetStatus"}

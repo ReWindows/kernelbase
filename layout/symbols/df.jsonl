@@ -66,7 +66,7 @@
 {"/rva":2075992,"/size":0,"/vaddr":6444526936,"@id":"??_C@_0CE@LHAGIJL@ext?9ms?9win?9winrt?9storage?9l1?92?90@"}
 {"/rva":2444528,"/size":0,"/vaddr":6444895472,"@id":"??_C@_0CF@NLCOFAAG@WlanPrivateEnableAnqpOsuRegistr@"}
 {"/rva":2367232,"/size":0,"/vaddr":6444818176,"@id":"??_C@_0CI@HIJAPIFE@TetheringStationRegisterForNoti@"}
-{"/rva":2491024,"/size":0,"/vaddr":6444941968,"@id":"??_C@_0CP@FONALLJD@RtlSubscribeWnfStateChangeNotif@"}
+{"/rva":2491088,"/size":0,"/vaddr":6444942032,"@id":"??_C@_0CP@FONALLJD@RtlSubscribeWnfStateChangeNotif@"}
 {"/rva":2309280,"/size":0,"/vaddr":6444760224,"@id":"??_C@_0DE@EPKPAKHH@PolicyManager_GetSearchPolicy_S@"}
 {"/rva":2071544,"/size":0,"/vaddr":6444522488,"@id":"??_C@_0L@BPAIELNJ@samcli?4dll@"}
 {"/rva":2169976,"/size":0,"/vaddr":6444620920,"@id":"??_C@_0L@GDMHENGB@SymCleanup@"}

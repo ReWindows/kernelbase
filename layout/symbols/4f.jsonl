@@ -39,7 +39,7 @@
 {"/rva":2152208,"/size":0,"/vaddr":6444603152,"@id":"??_C@_0BK@KIOJCCFC@CfGetSyncRootInfoByHandle@"}
 {"/rva":2321280,"/size":0,"/vaddr":6444772224,"@id":"??_C@_0BK@OMDMJPBO@RasGetSubEntryPropertiesW@"}
 {"/rva":2038808,"/size":0,"/vaddr":6444489752,"@id":"??_C@_0BK@ONNLDACF@CreateApplicationBarProxy@"}
-{"/rva":2494720,"/size":0,"/vaddr":6444945664,"@id":"??_C@_0BL@CEKJJAF@RtlStringCchCatW?5Family?5?$CFd@"}
+{"/rva":2494728,"/size":0,"/vaddr":6444945672,"@id":"??_C@_0BL@CEKJJAF@RtlStringCchCatW?5Family?5?$CFd@"}
 {"/rva":2329336,"/size":0,"/vaddr":6444780280,"@id":"??_C@_0BL@IOLAGOBE@RpcBindingToStringBindingA@"}
 {"/rva":1960816,"/size":0,"/vaddr":6444411760,"@id":"??_C@_0BL@OEAJJEMN@ClusterResourceCloseEnumEx@"}
 {"/rva":2393664,"/size":0,"/vaddr":6444844608,"@id":"??_C@_0BM@CIHBPBCL@IsThemeDialogTextureEnabled@"}

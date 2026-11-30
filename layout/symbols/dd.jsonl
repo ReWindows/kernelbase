@@ -94,7 +94,7 @@
 {"/rva":600788,"/size":60,"/vaddr":6443051732,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
 {"/rva":980472,"/size":848,"/vaddr":6443431416,"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"}
 {"/rva":2698464,"/size":0,"/vaddr":6445149408,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXXZEA"}
-{"/rva":2697520,"/size":0,"/vaddr":6445148464,"@id":"?lock@Logging@@0U_RTL_SRWLOCK@@A"}
+{"/rva":2697552,"/size":0,"/vaddr":6445148496,"@id":"?lock@Logging@@0U_RTL_SRWLOCK@@A"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"AutoPilotIsLocalProfileAvailable"}
 {"/rva":2690392,"/size":0,"/vaddr":6445141336,"@id":"BaseDllHandle"}
 {"/procedure_size":7,"/rva":533216,"/size":7,"/vaddr":6442984160,"@id":"CheckDeveloperLicense"}
