@@ -9,5 +9,6 @@
 {"@id":"ParseURLW","symbol_ids":["ParseURLW"]}
 {"@id":"QueryClsidAssociation","symbol_ids":["QueryClsidAssociation"]}
 {"@id":"QueryThreadCycleTime","symbol_ids":["QueryThreadCycleTime"]}
+{"@id":"RtlStringCchCatNW","symbol_ids":["RtlStringCchCatNW"]}
 {"@id":"StrCmpNICA","symbol_ids":["StrCmpNICA"]}
 {"@id":"__imp_load_TermsrvDeleteKey","symbol_ids":["__imp_load_TermsrvDeleteKey"]}
