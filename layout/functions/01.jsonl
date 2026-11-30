@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":246416,"/size":200,"@id":"?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761360,"/size":216,"@id":"BasepBaseCopyStreamStartActivity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47536,"/size":1908,"@id":"BasepGetNamedObjectDirectoryForToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1024144,"/size":207,"@id":"BasepIoCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1074272,"/size":15,"@id":"CStdStubBuffer_QueryInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1025708,"/size":148,"@id":"CloseAllProcessHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549760,"/size":9,"@id":"GetCustomAccentLoadStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387968,"/size":224,"@id":"GetFileType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535184,"/size":16,"@id":"GetVersion_Win8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563052,"/size":84,"@id":"IsAreThereVisibleLogoffScriptsInternalWorkerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605822,"/size":32,"@id":"LoadResource$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858080,"/size":336,"@id":"MinSortGetSortKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818220,"/size":500,"@id":"OpenLocaleKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354752,"/size":640,"@id":"RegSetKeySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1054592,"/size":800,"@id":"SearchPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563442,"/size":18,"@id":"__imp_load_GetPreviousFgPolicyRefreshInfoInternalWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583424,"/size":95,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538560,"/size":14,"@id":"wsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196376,"/size":200,"@id":"?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761552,"/size":216,"@id":"BasepBaseCopyStreamStartActivity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70944,"/size":1920,"@id":"BasepGetNamedObjectDirectoryForToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1024272,"/size":207,"@id":"BasepIoCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1074400,"/size":15,"@id":"CStdStubBuffer_QueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1025836,"/size":148,"@id":"CloseAllProcessHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551280,"/size":9,"@id":"GetCustomAccentLoadStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378912,"/size":224,"@id":"GetFileType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536704,"/size":16,"@id":"GetVersion_Win8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564572,"/size":84,"@id":"IsAreThereVisibleLogoffScriptsInternalWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608014,"/size":32,"@id":"LoadResource$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":858272,"/size":336,"@id":"MinSortGetSortKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818412,"/size":500,"@id":"OpenLocaleKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63376,"/size":640,"@id":"RegSetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054720,"/size":800,"@id":"SearchPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564962,"/size":18,"@id":"__imp_load_GetPreviousFgPolicyRefreshInfoInternalWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584944,"/size":95,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540080,"/size":14,"@id":"wsprintfA"}
