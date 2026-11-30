@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":815072,"/size":32,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815120,"/size":32,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259636,"/size":1180,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243220,"/size":156,"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231896,"/size":460,"@id":"?PackageNameAndPublisherIdFromFamilyName@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82560,"/size":608,"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815136,"/size":32,"@id":"CreateTouchTooltip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815184,"/size":32,"@id":"CreateTouchTooltip"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472784,"/size":328,"@id":"PerfpEnumerateInstances"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216800,"/size":656,"@id":"RegQueryInfoKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216736,"/size":656,"@id":"RegQueryInfoKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408080,"/size":528,"@id":"UpdateProcThreadAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88752,"/size":208,"@id":"UrlIsW"}

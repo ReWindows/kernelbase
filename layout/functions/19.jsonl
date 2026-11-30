@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207280,"/size":132,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46044,"/size":404,"@id":"ConsoleCommitState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385716,"/size":252,"@id":"GetDateFormatInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712992,"/size":304,"@id":"GetRegistryExtensionFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773072,"/size":96,"@id":"GetThreadIdealProcessorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713008,"/size":304,"@id":"GetRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773088,"/size":96,"@id":"GetThreadIdealProcessorEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64528,"/size":164,"@id":"IsTokenRestricted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108944,"/size":2512,"@id":"LCMapStringEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14336,"/size":304,"@id":"NlsPadInt64ToUnicodeStr"}

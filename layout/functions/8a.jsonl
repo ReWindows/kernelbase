@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":259312,"/size":136,"@id":"DeleteStateContainerValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412000,"/size":32,"@id":"IsDebuggerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401440,"/size":96,"@id":"PcwRegisterCounterSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719152,"/size":112,"@id":"PssWalkMarkerFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719168,"/size":112,"@id":"PssWalkMarkerFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37184,"/size":416,"@id":"SHLoadIndirectStringInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775912,"/size":116,"@id":"SaveProcessHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775928,"/size":116,"@id":"SaveProcessHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485088,"/size":32,"@id":"__imp_load_BaseRegUnLoadKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495120,"/size":32,"@id":"__imp_load_BasepPostSuccessAppXExtension"}

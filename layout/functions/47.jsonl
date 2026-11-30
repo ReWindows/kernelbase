@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":499408,"/size":208,"@id":"?CStdAsyncStubBuffer2_Connect@@YAJPEAUIRpcStubBuffer@@PEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202616,"/size":148,"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706048,"/size":240,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775360,"/size":112,"@id":"DebugActiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706064,"/size":240,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775376,"/size":112,"@id":"DebugActiveProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148208,"/size":64,"@id":"GetModuleHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200224,"/size":40,"@id":"GetPackagePathByFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141904,"/size":208,"@id":"OpenFileMappingW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471120,"/size":36,"@id":"ReadConsoleOutputW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651708,"/size":2772,"@id":"SetLocaleInfoHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651836,"/size":2772,"@id":"SetLocaleInfoHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375056,"/size":192,"@id":"VerLanguageNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485344,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483568,"/size":32,"@id":"_purecall"}

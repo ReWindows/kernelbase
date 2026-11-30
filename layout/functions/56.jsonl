@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":405884,"/size":124,"@id":"?CanonParts@@YAXPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196796,"/size":132,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243644,"/size":92,"@id":"?VerifyPackageFullName@Internal@ARI@@YAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814032,"/size":32,"@id":"CGMIsAdministrator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814048,"/size":32,"@id":"CGMIsAdministrator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368016,"/size":240,"@id":"CharUpperBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625856,"/size":3408,"@id":"CreateDirectoryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346272,"/size":368,"@id":"CreateEventW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779776,"/size":208,"@id":"PurgeComm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715936,"/size":192,"@id":"RegSetKeyValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686700,"/size":116,"@id":"UTFCPInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779792,"/size":208,"@id":"PurgeComm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715952,"/size":192,"@id":"RegSetKeyValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686716,"/size":116,"@id":"UTFCPInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481648,"/size":64,"@id":"WerpNotifyUseStringResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497232,"/size":32,"@id":"_guard_dispatch_icall_nop"}
