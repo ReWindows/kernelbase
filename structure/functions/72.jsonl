@@ -1,3 +1,4 @@
+{"@id":"<lambda_635b933a382168a75c0c1dba196922c4>::operator()","symbol_ids":["<lambda_635b933a382168a75c0c1dba196922c4>::operator()"]}
 {"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z","BuildUrl"]}
 {"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z","symbol_ids":["?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"]}
 {"@id":"?GetZoneFromFileUri@@YAJPEAUIUri@@PEAK@Z","symbol_ids":["?GetZoneFromFileUri@@YAJPEAUIUri@@PEAK@Z","GetSecMgrCacheSeed"]}
