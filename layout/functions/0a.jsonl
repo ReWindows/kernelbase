@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":925600,"/size":6,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925504,"/size":6,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34012,"/size":130,"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89072,"/size":112,"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":868192,"/size":84,"@id":"?WerpPathTail@@YAPEBGPEBG@Z"}

@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":294464,"/size":128,"@id":"IsCharAlphaW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413260,"/size":64,"@id":"MapPredefinedRegistryHandleToIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805824,"/size":144,"@id":"PathAddExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526464,"/size":14,"@id":"VariantInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925296,"/size":16,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526432,"/size":14,"@id":"VariantInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925168,"/size":16,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":915312,"/size":89,"@id":"lstrcpyn"}

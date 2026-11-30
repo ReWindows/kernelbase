@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":493864,"/size":60,"@id":"?VerifyApplicationUserModelId@Internal@ARI@@YAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61308,"/size":227,"@id":"?WerpHeapFree@@YAHPEAU_WER_HEAP_MAIN_HEADER@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":840820,"/size":476,"@id":"AppXLookupPerMachineValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923120,"/size":24,"@id":"AvCreateTaskIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926592,"/size":24,"@id":"AvCreateTaskIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707072,"/size":112,"@id":"DsWriteNgcKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525904,"/size":16,"@id":"GetAMSubtypeFromD3DFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147104,"/size":272,"@id":"GetCPInfoExW"}

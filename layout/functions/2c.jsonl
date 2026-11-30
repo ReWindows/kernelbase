@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":824572,"/size":248,"@id":"?HashThePackageFamilyName@ReservedForLocalUse@@YAJPEBGPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391520,"/size":96,"@id":"?Initialize@Logging@@CAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80264,"/size":844,"@id":"?LoadContextForChildProcess@CreateProcessExtensions@ARI@@YAJPEAXPEAU_APPX_PROCESS_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526224,"/size":8,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526256,"/size":8,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405008,"/size":176,"@id":"CreateFile2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447232,"/size":48,"@id":"FlsFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":777584,"/size":104,"@id":"GetUILanguageInfo"}

@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":528224,"/size":6,"@id":"WSAGetLastError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559406,"/size":12,"@id":"__imp_load_BasepReleaseSxsCreateProcessUtilityStruct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554291,"/size":12,"@id":"__imp_load_FindActCtxSectionStringWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557216,"/size":32,"@id":"api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557136,"/size":32,"@id":"api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA"}

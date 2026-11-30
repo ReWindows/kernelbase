@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":451200,"/size":248,"@id":"?HashThePublisher@ReservedForLocalUse@@YAJIPEBGIAEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76880,"/size":504,"@id":"AppXPreCreationExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525440,"/size":16,"@id":"AreDvdCodecsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525424,"/size":16,"@id":"AreDvdCodecsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162720,"/size":64,"@id":"ChrCmpIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94928,"/size":80,"@id":"DuplicateStateContainerHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426448,"/size":8,"@id":"GetAcceptLanguagesW"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":701040,"/size":244,"@id":"QueryFullProcessImageNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":811584,"/size":48,"@id":"RegKrnGetAppKeyEventAddressInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725232,"/size":32,"@id":"StrCpyNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557472,"/size":32,"@id":"ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557392,"/size":32,"@id":"ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreate"}

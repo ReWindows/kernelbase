@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":553556,"/size":78,"@id":"IsQuirkIsEnabledForPackage3WorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490656,"/size":80,"@id":"PcwCreateQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235072,"/size":528,"@id":"RegEnumValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927984,"/size":30,"@id":"SqmGetFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927920,"/size":30,"@id":"SqmGetFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":735152,"/size":48,"@id":"UrlCombineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552230,"/size":12,"@id":"__imp_load_BaseRegOpenKey"}

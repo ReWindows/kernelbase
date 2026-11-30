@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":922992,"/size":32,"@id":"?NgcShellGetPasswordTimeout@@YAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":922912,"/size":32,"@id":"?NgcShellGetPasswordTimeout@@YAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558096,"/size":6,"@id":"ApiSetQueryApiSetPresence"}
 {"/cfg_edges":[],"/instructions":[],"/rva":829088,"/size":96,"@id":"AppPolicyGetCreateFileAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292816,"/size":80,"@id":"CreateThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536940,"/size":388,"@id":"LocalBaseRegLoadKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925472,"/size":8,"@id":"LresultFromObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526016,"/size":15,"@id":"LsCreateLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925376,"/size":8,"@id":"LresultFromObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526032,"/size":15,"@id":"LsCreateLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41324,"/size":132,"@id":"RtlStringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724672,"/size":112,"@id":"StrCSpnIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725520,"/size":64,"@id":"StrIsIntlEqualA"}
