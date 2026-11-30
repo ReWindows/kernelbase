@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":380096,"/size":304,"@id":"MapViewOfFileExNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791840,"/size":48,"@id":"QueryThreadpoolStackInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":811984,"/size":112,"@id":"RegDeleteTreeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926544,"/size":19,"@id":"SHBindToParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926720,"/size":19,"@id":"SHBindToParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724784,"/size":128,"@id":"StrCatChainW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":835344,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29544,"/size":152,"@id":"WerpGetRestartCommandLine"}

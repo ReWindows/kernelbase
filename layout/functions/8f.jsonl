@@ -7,12 +7,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":564072,"/size":82,"@id":"GetLongPathNameW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411392,"/size":1104,"@id":"Internal_EnumUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":921984,"/size":15,"@id":"LsaOpenPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923216,"/size":32,"@id":"MFCreateVideoMixerAndPresenter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923328,"/size":32,"@id":"MFCreateVideoMixerAndPresenter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":747696,"/size":208,"@id":"NlsUpdateSystemLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545616,"/size":48,"@id":"PeekConsoleInputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292848,"/size":208,"@id":"QISearch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512640,"/size":960,"@id":"RegQueryInfoKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":754828,"/size":152,"@id":"StringCchCatExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928880,"/size":16,"@id":"ToplGetSpanningTreeEdgesForVtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928784,"/size":32,"@id":"VE_GetAllTilesInViewFastMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928976,"/size":16,"@id":"ToplGetSpanningTreeEdgesForVtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928880,"/size":32,"@id":"VE_GetAllTilesInViewFastMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62472,"/size":212,"@id":"WerpUnregisterMemoryBlock"}

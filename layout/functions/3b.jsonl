@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":843640,"/size":232,"@id":"?IsRootValidToWalk@DirectoryTreeWalker@Common@@CAJPEBGPEA_KPEA_N22@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449532,"/size":419,"@id":"?PackageFullNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449152,"/size":64,"@id":"CreateBoundaryDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926176,"/size":32,"@id":"EnableScheduledDiagnostics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926256,"/size":32,"@id":"EnableScheduledDiagnostics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197952,"/size":380,"@id":"FindNamedLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":793504,"/size":112,"@id":"FreeConsole"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377504,"/size":288,"@id":"GetFileInformationByHandle"}

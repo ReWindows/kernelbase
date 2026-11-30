@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":524992,"/size":16,"@id":"?SbFilterProcedure_Registry@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524976,"/size":16,"@id":"?SbFilterProcedure_Registry@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259112,"/size":472,"@id":"BasepGetVolumeNameForVolumeMountPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":883088,"/size":156,"@id":"EnumUILanguagesProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396560,"/size":32,"@id":"GetThreadLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527312,"/size":19,"@id":"InitPropVariantFromBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527296,"/size":19,"@id":"InitPropVariantFromBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707632,"/size":96,"@id":"IsCharUpperW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920668,"/size":448,"@id":"LocalBaseRegRestoreKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379936,"/size":112,"@id":"MapViewOfFileFromApp"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":569695,"/size":32,"@id":"WerpGetFlags$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":874188,"/size":314,"@id":"WerpUnregisterMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558002,"/size":12,"@id":"__imp_load_PerfRegEnumKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557088,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CloseTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557632,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CloseTrace"}

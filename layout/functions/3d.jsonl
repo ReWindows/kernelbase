@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":491912,"/size":52,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401344,"/size":152,"@id":"?SetSize@ShStrA@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472908,"/size":132,"@id":"BasepUpdateProcessParametersField"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929760,"/size":25,"@id":"CfDehydratePlaceholder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929856,"/size":25,"@id":"CfDehydratePlaceholder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263376,"/size":96,"@id":"CloseStateContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444384,"/size":720,"@id":"CreateNamedPipeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570280,"/size":66,"@id":"CreateThreadpoolIo$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250224,"/size":464,"@id":"DeviceIoControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526224,"/size":6,"@id":"DirUnBind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526240,"/size":6,"@id":"DirUnBind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361876,"/size":276,"@id":"DoFormatNumber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":744012,"/size":516,"@id":"GetConstructedRegionName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444256,"/size":48,"@id":"LocalOpenCurrentUser"}
@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":857264,"/size":128,"@id":"PcwSendNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420320,"/size":64,"@id":"PostQueuedCompletionStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757664,"/size":44,"@id":"QsortStringcompareFunc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526256,"/size":3,"@id":"SampDeriveMostBasicDsClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526272,"/size":3,"@id":"SampDeriveMostBasicDsClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219660,"/size":260,"@id":"_ExpandRegString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552606,"/size":12,"@id":"__imp_load_BaseCheckAppcompatCacheWorker"}

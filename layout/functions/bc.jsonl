@@ -7,11 +7,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":455456,"/size":144,"@id":"GetSerializedAtomBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157136,"/size":2064,"@id":"MultiByteToWideChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363264,"/size":48,"@id":"NlsIsUserDefaultLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925456,"/size":19,"@id":"PSGetNamedPropertyFromPropertyStorage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925440,"/size":19,"@id":"PSGetNamedPropertyFromPropertyStorage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446992,"/size":32,"@id":"PathCchCombine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":860084,"/size":160,"@id":"PerfpLookupInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419552,"/size":128,"@id":"QueryActCtxSettingsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":853716,"/size":291,"@id":"ReservedForLocalUse::PackageListEntry::CreatePackageEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421968,"/size":240,"@id":"SetCtrlHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":775756,"/size":120,"@id":"StringCchPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556880,"/size":32,"@id":"api_ms_win_core_bicltapi_l1_1_4_BiActivateDeferredWorkItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557216,"/size":32,"@id":"api_ms_win_core_bicltapi_l1_1_4_BiActivateDeferredWorkItem"}

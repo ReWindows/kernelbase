@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":560312,"/size":104,"@id":"GetCurrentJaEraIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":777312,"/size":64,"@id":"GetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419232,"/size":48,"@id":"IsValidSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525056,"/size":16,"@id":"LocalOpenPerformanceNlsText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525040,"/size":16,"@id":"LocalOpenPerformanceNlsText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136148,"/size":256,"@id":"MakeSortHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375792,"/size":240,"@id":"MapViewOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757452,"/size":212,"@id":"NlsEnumUnicodeToAnsi"}

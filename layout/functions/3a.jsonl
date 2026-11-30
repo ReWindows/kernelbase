@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":822576,"/size":192,"@id":"?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145856,"/size":32,"@id":"FindResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558300,"/size":78,"@id":"IsBasepReportFaultPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527648,"/size":10,"@id":"NetpGetLsaHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525648,"/size":10,"@id":"NetpGetLsaHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399892,"/size":92,"@id":"ParseUIntDownTempBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56832,"/size":48,"@id":"StrCmpCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555659,"/size":133,"@id":"__imp_load_GetSecurityInfo"}
