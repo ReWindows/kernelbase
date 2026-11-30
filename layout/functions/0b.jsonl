@@ -1,15 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":678968,"/size":204,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@3AEBU?$_tlgWrapSz@G@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133744,"/size":112,"@id":"?DefaultDetectServer@URL@@AEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":742296,"/size":204,"@id":"?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1663356,"/size":168,"@id":"BasepGetComputerNameExWRtlAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1701895,"/size":159,"@id":"CreateHardLinkW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1116416,"/size":112,"@id":"FindNextChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1456672,"/size":64,"@id":"GetConsoleAliasA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1655584,"/size":168,"@id":"GetDeveloperDriveEnablementState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1004688,"/size":48,"@id":"InitializeSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":988224,"/size":148,"@id":"MakeAbsoluteSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1243971,"/size":139,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1688614,"/size":32,"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1250496,"/size":32,"@id":"api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1240609,"/size":31,"@id":"memset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1434052,"/size":54,"@id":"wil::ThreadFailureCallback<<lambda_eb183cddec20567388a4a08f11ea14c6> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1668828,"/size":168,"@id":"BasepGetComputerNameExWRtlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1707367,"/size":159,"@id":"CreateHardLinkW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1115328,"/size":112,"@id":"FindNextChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1459200,"/size":64,"@id":"GetConsoleAliasA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1661056,"/size":168,"@id":"GetDeveloperDriveEnablementState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1003552,"/size":48,"@id":"InitializeSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":987088,"/size":148,"@id":"MakeAbsoluteSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1244147,"/size":139,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1694086,"/size":32,"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1250672,"/size":32,"@id":"api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1240785,"/size":31,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1434132,"/size":54,"@id":"wil::ThreadFailureCallback<<lambda_eb183cddec20567388a4a08f11ea14c6> >"}

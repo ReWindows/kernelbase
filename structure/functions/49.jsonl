@@ -1,5 +1,6 @@
 {"@id":"<lambda_ef87e12da5830a79f28e5790f58b7139>::operator()","symbol_ids":["<lambda_ef87e12da5830a79f28e5790f58b7139>::operator()"]}
 {"@id":"?Append@Key_NoThrow@Cache@StateRepository@@QEAAJG@Z","symbol_ids":["?Append@Key_NoThrow@Cache@StateRepository@@QEAAJG@Z","StateRepository::Cache::Key_NoThrow::Append"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UseAEAForUnsupportedPackagedCreateProcessScenario@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UseAEAForUnsupportedPackagedCreateProcessScenario@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_WOSFixes@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_WOSFixes@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z"]}
 {"@id":"?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z","symbol_ids":["?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z"]}
