@@ -1,21 +1,21 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":189656,"/size":184,"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268644,"/size":88,"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":862016,"/size":144,"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862288,"/size":144,"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232048,"/size":1944,"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558341,"/size":211,"@id":"BasepCopyFileExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558613,"/size":211,"@id":"BasepCopyFileExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426976,"/size":96,"@id":"CheckTokenCapability"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35928,"/size":253,"@id":"DeletePackageFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964112,"/size":32,"@id":"DrawGadgetTree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":948272,"/size":384,"@id":"FindFirstFileExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964416,"/size":32,"@id":"DrawGadgetTree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":948576,"/size":384,"@id":"FindFirstFileExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15536,"/size":116,"@id":"GetAppDataFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190080,"/size":160,"@id":"GetDeviceDriverBaseNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321280,"/size":1136,"@id":"GetLongPathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548180,"/size":78,"@id":"IsCheckAppXPackageBreakawayPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491408,"/size":64,"@id":"PrefetchVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799688,"/size":980,"@id":"SetUserGeoNameAndIdHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":965904,"/size":22,"@id":"ShellEnableFriendlyUI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744832,"/size":752,"@id":"UrlFixupW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":962088,"/size":40,"@id":"Wow64pNtCreateKeyInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":861976,"/size":37,"@id":"`anonymous namespace'::CleanupContextForChildProcess#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810526,"/size":36,"@id":"doexit$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799960,"/size":980,"@id":"SetUserGeoNameAndIdHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":966208,"/size":22,"@id":"ShellEnableFriendlyUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745104,"/size":752,"@id":"UrlFixupW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":962392,"/size":40,"@id":"Wow64pNtCreateKeyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862248,"/size":37,"@id":"`anonymous namespace'::CleanupContextForChildProcess#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810798,"/size":36,"@id":"doexit$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330352,"/size":48,"@id":"lstrlen"}

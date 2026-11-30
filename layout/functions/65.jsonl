@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":517552,"/size":10,"@id":"?CvCreateDataSource@@YAJKGKPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517568,"/size":10,"@id":"?CvCreateDataSource@@YAJKGKPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208280,"/size":220,"@id":"?GetSystemMetadataPathForPackageFamily@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41324,"/size":180,"@id":"?LogInformationWithErrorCode@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841392,"/size":104,"@id":"?LogResetError@@YAJPEBGW4ActionType@@JPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841664,"/size":104,"@id":"?LogResetError@@YAJPEBGW4ActionType@@JPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194876,"/size":115,"@id":"?TrimAndStripInsignificantWhite@@YAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285440,"/size":193,"@id":"?WerpAddGatherToPEB@@YAJPEAU_WER_GATHER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286552,"/size":79,"@id":"?WerpValidateHeapSignature@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9712,"/size":160,"@id":"MapViewOfFileNuma2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112976,"/size":496,"@id":"NlsValidateLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426800,"/size":64,"@id":"PathIsRelativeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806904,"/size":184,"@id":"ReadConsoleOutputString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807176,"/size":184,"@id":"ReadConsoleOutputString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461040,"/size":424,"@id":"RegLoadAppKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424224,"/size":96,"@id":"UnlockFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99424,"/size":852,"@id":"VerpQueryValue"}

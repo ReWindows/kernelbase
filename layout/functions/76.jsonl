@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":179728,"/size":1131,"@id":"?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245764,"/size":396,"@id":"BaseRegOpenClassKeyRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725988,"/size":444,"@id":"CopyReparsePoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726260,"/size":444,"@id":"CopyReparsePoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456320,"/size":48,"@id":"CreateFiber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":969088,"/size":15,"@id":"CreateUri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797048,"/size":288,"@id":"FreeCalendarEraMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969392,"/size":15,"@id":"CreateUri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797320,"/size":288,"@id":"FreeCalendarEraMem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385952,"/size":32,"@id":"GetTickCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":966720,"/size":15,"@id":"PSPropertyBag_ReadGUID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967024,"/size":15,"@id":"PSPropertyBag_ReadGUID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136160,"/size":528,"@id":"RegEnumKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183344,"/size":188,"@id":"SHRegOpenUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514016,"/size":16,"@id":"UrlIsNoHistoryW"}
