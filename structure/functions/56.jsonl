@@ -1,10 +1,11 @@
-{"@id":"?CanonParts@@YAXPEAU_UrlParts@@@Z","symbol_ids":["?CanonParts@@YAXPEAU_UrlParts@@@Z"]}
+{"@id":"?CanonParts@@YAXPEAU_UrlParts@@@Z","symbol_ids":["?CanonParts@@YAXPEAU_UrlParts@@@Z","CanonParts"]}
 {"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCatW@@YAJPEAG_KPEBG@Z"]}
 {"@id":"?VerifyPackageFullName@Internal@ARI@@YAJPEBG@Z","symbol_ids":["?VerifyPackageFullName@Internal@ARI@@YAJPEBG@Z"]}
 {"@id":"CGMIsAdministrator","symbol_ids":["CGMIsAdministrator","ComPlusPartitionsEnabled","ComPlusRemoteAccessEnabled"]}
 {"@id":"CharUpperBuffA","symbol_ids":["CharUpperBuffA"]}
 {"@id":"CreateDirectoryExW","symbol_ids":["CreateDirectoryExW"]}
 {"@id":"CreateEventW","symbol_ids":["CreateEventW"]}
+{"@id":"FindResourceExW$filt$1","symbol_ids":["FindResourceExW$filt$1"]}
 {"@id":"LocalBaseRegSetKeySecurity","symbol_ids":["LocalBaseRegSetKeySecurity"]}
 {"@id":"PurgeComm","symbol_ids":["PurgeComm"]}
 {"@id":"RegSetKeyValueA","symbol_ids":["RegSetKeyValueA"]}

@@ -1,10 +1,11 @@
-{"@id":"?GetAppContainerSidFromToken@AppContainerRegistration@@CAJPEAXPEAPEAX@Z","symbol_ids":["?GetAppContainerSidFromToken@AppContainerRegistration@@CAJPEAXPEAPEAX@Z"]}
+{"@id":"?GetAppContainerSidFromToken@AppContainerRegistration@@CAJPEAXPEAPEAX@Z","symbol_ids":["?GetAppContainerSidFromToken@AppContainerRegistration@@CAJPEAXPEAPEAX@Z","AppContainerRegistration::GetAppContainerSidFromToken"]}
 {"@id":"?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z","symbol_ids":["?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z"]}
 {"@id":"?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z","symbol_ids":["?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z"]}
-{"@id":"?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z","symbol_ids":["?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z"]}
+{"@id":"?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z","symbol_ids":["?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z","SHUrlParse"]}
 {"@id":"AllocTables","symbol_ids":["AllocTables"]}
 {"@id":"BaseDllMapResourceIdW","symbol_ids":["BaseDllMapResourceIdW"]}
 {"@id":"BasepUnInitComputerNameCache","symbol_ids":["BasepUnInitComputerNameCache"]}
+{"@id":"D3DKMTAdjustFullscreenGamma","symbol_ids":["D3DKMTAdjustFullscreenGamma","D3DKMTEscape","D3DKMTMarkDeviceAsError","D3DKMTNetDispQueryMiracastDisplayDeviceSupport","D3DKMTQueryVidPnExclusiveOwnership","D3DKMTSetVidPnSourceHwProtection","SIDKeyProtect","SIDKeyUnprotect"]}
 {"@id":"DsMakePasswordCredentialsW","symbol_ids":["DsMakePasswordCredentialsW"]}
 {"@id":"ExtractClassKey","symbol_ids":["ExtractClassKey"]}
 {"@id":"FillConsoleOutputCharacterW","symbol_ids":["FillConsoleOutputCharacterW"]}
@@ -12,5 +13,6 @@
 {"@id":"KGetUnlockSetting","symbol_ids":["KGetUnlockSetting"]}
 {"@id":"OpenThread","symbol_ids":["OpenThread"]}
 {"@id":"PathFindFileNameA","symbol_ids":["PathFindFileNameA"]}
+{"@id":"RegCreateKeyExW#1","symbol_ids":["RegCreateKeyExW"]}
 {"@id":"SetCommConfig","symbol_ids":["SetCommConfig"]}
 {"@id":"ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_FreeMemory","symbol_ids":["ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_FreeMemory","ext_ms_win_rastlsext_eap_l1_1_0_RasTlsExt_FreeMemory","ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_FreeMemoryExt"]}

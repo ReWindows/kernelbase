@@ -1,6 +1,7 @@
 {"@id":"?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z","RtlStringCchCopyW"]}
-{"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z","symbol_ids":["?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z"]}
+{"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z","symbol_ids":["?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z","TrustLabelAceHelpers::VerifyTrustSidPresentOnFilesystemObject"]}
 {"@id":"CompareStringA","symbol_ids":["CompareStringA"]}
+{"@id":"CreateCacheServerRpcBinding","symbol_ids":["CreateCacheServerRpcBinding"]}
 {"@id":"EnumStateCopy","symbol_ids":["EnumStateCopy"]}
 {"@id":"GetErrorMode","symbol_ids":["GetErrorMode"]}
 {"@id":"GetMappedFileNameW","symbol_ids":["GetMappedFileNameW","K32GetMappedFileNameW"]}

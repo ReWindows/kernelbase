@@ -5,4 +5,6 @@
 {"@id":"GetFileVersionInfoExA","symbol_ids":["GetFileVersionInfoExA"]}
 {"@id":"MoveFileWithProgressW","symbol_ids":["MoveFileWithProgressW"]}
 {"@id":"PathUnExpandEnvStringsA","symbol_ids":["PathUnExpandEnvStringsA"]}
+{"@id":"QueryCompositionSurfaceStatistics","symbol_ids":["QueryCompositionSurfaceStatistics"]}
+{"@id":"SetUserObjectInformationA","symbol_ids":["SetUserObjectInformationA","SetUserObjectInformationW"]}
 {"@id":"StateObjectListClear","symbol_ids":["StateObjectListClear"]}

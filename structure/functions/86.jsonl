@@ -1,4 +1,4 @@
-{"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","symbol_ids":["?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z"]}
+{"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","symbol_ids":["?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","AppXMiniRepository::Open"]}
 {"@id":"BadMemoryWnfCallback","symbol_ids":["BadMemoryWnfCallback"]}
 {"@id":"DsFreeNgcKey","symbol_ids":["DsFreeNgcKey"]}
 {"@id":"GetResourceDirectory","symbol_ids":["GetResourceDirectory"]}
@@ -16,3 +16,5 @@
 {"@id":"SetThreadPriority","symbol_ids":["SetThreadPriority"]}
 {"@id":"WerUnregisterFile","symbol_ids":["WerUnregisterFile"]}
 {"@id":"ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv","symbol_ids":["ext_ms_win_smbshare_browser_l1_1_0_I_BrowserServerEnumForXactsrv"]}
+{"@id":"lstrcpynW$filt$0","symbol_ids":["lstrcpynW$filt$0"]}
+{"@id":"lstrlenA$filt$0","symbol_ids":["lstrlenA$filt$0"]}

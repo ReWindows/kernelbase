@@ -1,12 +1,15 @@
 {"@id":"?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","symbol_ids":["?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z"]}
 {"@id":"?GetRoamingLastObservedChangeTime@StateSpace@@QEAAJPEAU_FILETIME@@@Z","symbol_ids":["?GetRoamingLastObservedChangeTime@StateSpace@@QEAAJPEAU_FILETIME@@@Z"]}
-{"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@ByteBuffer@Common@@QEAAJK@Z"]}
+{"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@ByteBuffer@Common@@QEAAJK@Z","Common::ByteBuffer::SetLength"]}
 {"@id":"AppXGetApplicationData","symbol_ids":["AppXGetApplicationData"]}
 {"@id":"CreateFileDowngrade_Win7","symbol_ids":["CreateFileDowngrade_Win7"]}
+{"@id":"DbgPrintf","symbol_ids":["DbgPrintf"]}
 {"@id":"EnumStateSetLimits","symbol_ids":["EnumStateSetLimits"]}
 {"@id":"GetStagedPackageOrigin","symbol_ids":["GetStagedPackageOrigin"]}
 {"@id":"GlobalFree","symbol_ids":["GlobalFree"]}
+{"@id":"I_RpcFree","symbol_ids":["I_RpcFree","I_RpcLogEvent","RpcSsDestroyClientContext"]}
 {"@id":"LoadPackagedLibrary","symbol_ids":["LoadPackagedLibrary"]}
 {"@id":"MapViewOfFileEx","symbol_ids":["MapViewOfFileEx"]}
+{"@id":"SHGetDriveMedia","symbol_ids":["SHGetDriveMedia"]}
 {"@id":"__imp_load_RefreshPolicyInternalWorker","symbol_ids":["__imp_load_RefreshPolicyInternalWorker"]}
 {"@id":"__tailMerge_ext_ms_win_security_capauthz_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_security_capauthz_l1_1_0_dll"]}
