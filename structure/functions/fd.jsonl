@@ -13,4 +13,3 @@
 {"@id":"__imp_load_BasepAppContainerEnvironmentExtension","symbol_ids":["__imp_load_BasepAppContainerEnvironmentExtension"]}
 {"@id":"__imp_load_WaitForMachinePolicyForegroundProcessingInternalWorker","symbol_ids":["__imp_load_WaitForMachinePolicyForegroundProcessingInternalWorker"]}
 {"@id":"vhwprintf_s","symbol_ids":["vhwprintf_s"]}
-{"@id":"wil_details_StagingConfigFeature_HasUniqueState","symbol_ids":["wil_details_StagingConfigFeature_HasUniqueState"]}
