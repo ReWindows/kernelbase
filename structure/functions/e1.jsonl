@@ -13,7 +13,6 @@
 {"@id":"GetStringSecurityDescriptor","symbol_ids":["GetStringSecurityDescriptor"]}
 {"@id":"GetTimeZoneInformation","symbol_ids":["GetTimeZoneInformation"]}
 {"@id":"LCMapStringW","symbol_ids":["LCMapStringW"]}
-{"@id":"LocalBaseRegQueryInfoKey","symbol_ids":["LocalBaseRegQueryInfoKey"]}
 {"@id":"NlsWriteEtwEvent","symbol_ids":["NlsWriteEtwEvent"]}
 {"@id":"VirtualAllocExNuma","symbol_ids":["VirtualAllocExNuma"]}
 {"@id":"__imp_load_BasepProcessInvalidImage","symbol_ids":["__imp_load_BasepProcessInvalidImage"]}
