@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":482292,"/size":53,"@id":"??1?$thread_storage@Uthread_data@details@wil@@@details@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483208,"/size":331,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1290416,"/size":96,"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748852,"/size":60,"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746576,"/size":1552,"@id":"BaseDllFormatMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1638960,"/size":32,"@id":"CheckMemoryGates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":933500,"/size":356,"@id":"ClosePredefinedHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1643648,"/size":16,"@id":"CoCreateUserBroker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":908304,"/size":560,"@id":"GetModuleFileNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653596,"/size":276,"@id":"TZItoRTL_TZI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1665462,"/size":27,"@id":"WerpSetMaxProcessHoldMilliseconds$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1209280,"/size":18,"@id":"__imp_load_FreeGPOListInternalAWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822152,"/size":88,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1539792,"/size":12,"@id":"wistd::__function::__func<<lambda_6357837327afab38b027ae83b2b41896>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::__clone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1290608,"/size":96,"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746884,"/size":60,"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744608,"/size":1552,"@id":"BaseDllFormatMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1640240,"/size":32,"@id":"CheckMemoryGates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931564,"/size":356,"@id":"ClosePredefinedHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644928,"/size":16,"@id":"CoCreateUserBroker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":906336,"/size":560,"@id":"GetModuleFileNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651628,"/size":276,"@id":"TZItoRTL_TZI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1666742,"/size":27,"@id":"WerpSetMaxProcessHoldMilliseconds$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1209472,"/size":18,"@id":"__imp_load_FreeGPOListInternalAWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820184,"/size":88,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1541072,"/size":12,"@id":"wistd::__function::__func<<lambda_6357837327afab38b027ae83b2b41896>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::__clone"}
