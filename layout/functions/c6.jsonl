@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209120,"/size":35,"@id":"?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853804,"/size":276,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854076,"/size":276,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177416,"/size":152,"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":971264,"/size":15,"@id":"ADsGetObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925852,"/size":116,"@id":"BasepFreeBnoIsolationParameter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":971568,"/size":15,"@id":"ADsGetObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926156,"/size":116,"@id":"BasepFreeBnoIsolationParameter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76012,"/size":196,"@id":"BasepGetObjectNTName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207792,"/size":68,"@id":"CloseState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":962464,"/size":35,"@id":"CryptGetDefaultProviderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":765456,"/size":96,"@id":"EnumDateFormatsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":962768,"/size":35,"@id":"CryptGetDefaultProviderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765728,"/size":96,"@id":"EnumDateFormatsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440672,"/size":336,"@id":"GetFileSecurityW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483168,"/size":80,"@id":"GetNLSVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56684,"/size":520,"@id":"InsertSortHashNode"}
