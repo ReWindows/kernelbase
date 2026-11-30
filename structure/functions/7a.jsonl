@@ -1,6 +1,5 @@
 {"@id":"<lambda_0294065d48ea527d3448105821a0fd7f>::operator()","symbol_ids":["<lambda_0294065d48ea527d3448105821a0fd7f>::operator()"]}
 {"@id":"??$_tlgWriteActivityAutoStop@$0A@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z","symbol_ids":["??$_tlgWriteActivityAutoStop@$0A@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z"]}
-{"@id":"??$process@V?$nvp@AEA_N@tson@@V12@V12@V12@V12@V?$nvp@AEAJ@2@V12@V12@V12@V12@V12@V?$nvp@AEA_K@2@V32@V42@V32@V?$nvp@AEAI@2@V42@V32@V32@V52@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEA_N@1@0000$$QEAV?$nvp@AEAJ@1@00000$$QEAV?$nvp@AEA_K@1@121$$QEAV?$nvp@AEAI@1@2113@Z","symbol_ids":["??$process@V?$nvp@AEA_N@tson@@V12@V12@V12@V12@V?$nvp@AEAJ@2@V12@V12@V12@V12@V12@V?$nvp@AEA_K@2@V32@V42@V32@V?$nvp@AEAI@2@V42@V32@V32@V52@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEA_N@1@0000$$QEAV?$nvp@AEAJ@1@00000$$QEAV?$nvp@AEA_K@1@121$$QEAV?$nvp@AEAI@1@2113@Z"]}
 {"@id":"??$serialize@Vinput_archive@tson@@@_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@QEAAXAEAVinput_archive@tson@@@Z","symbol_ids":["??$serialize@Vinput_archive@tson@@@_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@QEAAXAEAVinput_archive@tson@@@Z"]}
 {"@id":"??1TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ","symbol_ids":["??1TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ"]}
 {"@id":"??1registry_store@fc@@QEAA@XZ","symbol_ids":["??1registry_store@fc@@QEAA@XZ"]}
@@ -34,4 +33,5 @@
 {"@id":"WaitForMultipleObjectsEx$fin$0","symbol_ids":["WaitForMultipleObjectsEx$fin$0"]}
 {"@id":"_ClosePseudoConsole","symbol_ids":["_ClosePseudoConsole"]}
 {"@id":"__imp_load_BasepCopyEncryption","symbol_ids":["__imp_load_BasepCopyEncryption"]}
+{"@id":"__imp_load_BasepSandboxEngineCreateProcessHooks_IsSandboxedLaunchSignaled","symbol_ids":["__imp_load_BasepSandboxEngineCreateProcessHooks_IsSandboxedLaunchSignaled"]}
 {"@id":"__imp_load_SRGetResolvedPackageFullNameForPackageDependency","symbol_ids":["__imp_load_SRGetResolvedPackageFullNameForPackageDependency"]}

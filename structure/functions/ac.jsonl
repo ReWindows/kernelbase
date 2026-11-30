@@ -14,6 +14,7 @@
 {"@id":"GetConsoleWindow","symbol_ids":["GetConsoleWindow"]}
 {"@id":"GetIsEdpEnabled","symbol_ids":["GetIsEdpEnabled"]}
 {"@id":"IdnToUnicode","symbol_ids":["IdnToUnicode"]}
+{"@id":"IsoSessionGetAgentUserInfo","symbol_ids":["IsoSessionGetAgentUserInfo"]}
 {"@id":"NlsConvertIntegerToString","symbol_ids":["NlsConvertIntegerToString"]}
 {"@id":"ParseApplicationUserModelIdA","symbol_ids":["ParseApplicationUserModelIdA"]}
 {"@id":"RegDeleteTreeW","symbol_ids":["RegDeleteTreeW"]}

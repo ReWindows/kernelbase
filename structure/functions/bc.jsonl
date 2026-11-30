@@ -8,6 +8,7 @@
 {"@id":"?HvsiPostEncodedVectorBuffer@@YAJAEBU_GUID@@KPEAEAEA_N22AEA_K33@Z","symbol_ids":["?HvsiPostEncodedVectorBuffer@@YAJAEBU_GUID@@KPEAEAEA_N22AEA_K33@Z"]}
 {"@id":"?StateRegTypeToStateType@SettingsTypeSystem@@SA?AW4tag_STATE_VALUE_TYPE@@K@Z","symbol_ids":["?StateRegTypeToStateType@SettingsTypeSystem@@SA?AW4tag_STATE_VALUE_TYPE@@K@Z"]}
 {"@id":"CreatePseudoConsole","symbol_ids":["CreatePseudoConsole"]}
+{"@id":"Feature_ProjectTessera_BrokerCreateProcess__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_ProjectTessera_BrokerCreateProcess__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"GetAclInformation","symbol_ids":["GetAclInformation"]}
 {"@id":"GetConsoleAliasesW","symbol_ids":["GetConsoleAliasesW"]}
 {"@id":"GetConsoleInputExeNameW","symbol_ids":["GetConsoleInputExeNameW"]}
