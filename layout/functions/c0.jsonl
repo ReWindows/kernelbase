@@ -1,22 +1,22 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1315760,"/size":396,"@id":"<lambda_3b46470e118fe2a59f60358384c1f122>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1516668,"/size":200,"@id":"??1TestReportingCache@details@tip2@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":936040,"/size":72,"@id":"?IsDosDrive@@YAHPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729204,"/size":676,"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1557624,"/size":260,"@id":"?StartActivity@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1202976,"/size":44,"@id":"?StartsWith@String@Common@@SAHPEBG_K01@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1559452,"/size":180,"@id":"?TsonToJson@details@fc@@YAXPEBDW4__FC_Report_Kind@@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431892,"/size":172,"@id":"?WerpHeapCreate@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1352484,"/size":96,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPLimitErrorWatcherAccumulation@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981720,"/size":984,"@id":"BasepGetVolumeGUIDFromNTName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359792,"/size":1008,"@id":"BasepMoveFileDelayed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":903536,"/size":64,"@id":"CallbackMayRunLong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1662400,"/size":48,"@id":"CreateDUIWrapperFromResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1109232,"/size":144,"@id":"CreateStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436528,"/size":208,"@id":"GetFileSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1033200,"/size":48,"@id":"HeapSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":917376,"/size":128,"@id":"OpenPredefinedKeyForSpecialAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1029648,"/size":188,"@id":"SetConsoleCtrlHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776528,"/size":272,"@id":"StrTrimW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569628,"/size":84,"@id":"WerpCurrentPeb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1667920,"/size":8,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1553440,"/size":15,"@id":"wistd::__function::__func<<lambda_c4c8e3dbd374e89d25a3ea6fa09019ce>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1315792,"/size":396,"@id":"<lambda_3b46470e118fe2a59f60358384c1f122>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1515448,"/size":200,"@id":"??1TestReportingCache@details@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936088,"/size":72,"@id":"?IsDosDrive@@YAHPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729236,"/size":676,"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1555544,"/size":260,"@id":"?StartActivity@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1203008,"/size":44,"@id":"?StartsWith@String@Common@@SAHPEBG_K01@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1557372,"/size":180,"@id":"?TsonToJson@details@fc@@YAXPEBDW4__FC_Report_Kind@@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431908,"/size":172,"@id":"?WerpHeapCreate@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1351364,"/size":96,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPLimitErrorWatcherAccumulation@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981768,"/size":984,"@id":"BasepGetVolumeGUIDFromNTName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359808,"/size":1008,"@id":"BasepMoveFileDelayed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":903584,"/size":64,"@id":"CallbackMayRunLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659856,"/size":48,"@id":"CreateDUIWrapperFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1109264,"/size":144,"@id":"CreateStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436544,"/size":208,"@id":"GetFileSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033248,"/size":48,"@id":"HeapSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":917424,"/size":128,"@id":"OpenPredefinedKeyForSpecialAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1029696,"/size":188,"@id":"SetConsoleCtrlHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776576,"/size":272,"@id":"StrTrimW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569660,"/size":84,"@id":"WerpCurrentPeb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1665376,"/size":8,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1551360,"/size":15,"@id":"wistd::__function::__func<<lambda_c4c8e3dbd374e89d25a3ea6fa09019ce>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()"}

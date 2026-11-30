@@ -4,6 +4,7 @@
 {"@id":"?CommonHeapReAllocDefault@@YAJPEAX_K1PEAPEAX@Z","symbol_ids":["?CommonHeapReAllocDefault@@YAJPEAX_K1PEAPEAX@Z"]}
 {"@id":"?EnsureRootKey@TipRegistryStorage@details@tip2@@AEAA_NXZ","symbol_ids":["?EnsureRootKey@TipRegistryStorage@details@tip2@@AEAA_NXZ","tip2::details::TipRegistryStorage::EnsureRootKey"]}
 {"@id":"?GetStateVersion@StateSpace@@QEAAJPEAIPEAH@Z","symbol_ids":["?GetStateVersion@StateSpace@@QEAAJPEAIPEAH@Z"]}
+{"@id":"?LoadHourBin@TipRegistryEnrichedAggregateResultsStorage@details@tip2@@AEBAJPEBGAEAV?$vector_nothrow@V?$unique_ptr@UAppSessionEnrichedAggregate@details@tip2@@U?$default_delete@UAppSessionEnrichedAggregate@details@tip2@@@wistd@@@wistd@@@3@@Z","symbol_ids":["?LoadHourBin@TipRegistryEnrichedAggregateResultsStorage@details@tip2@@AEBAJPEBGAEAV?$vector_nothrow@V?$unique_ptr@UAppSessionEnrichedAggregate@details@tip2@@U?$default_delete@UAppSessionEnrichedAggregate@details@tip2@@@wistd@@@wistd@@@3@@Z"]}
 {"@id":"?UpdateEnrichedTestCaseIds@TestReportingCache@details@tip2@@QEAA_NXZ","symbol_ids":["?UpdateEnrichedTestCaseIds@TestReportingCache@details@tip2@@QEAA_NXZ"]}
 {"@id":"?UrlApplyDefaultScheme@@YAJPEBGPEAVShStrW@@@Z","symbol_ids":["?UrlApplyDefaultScheme@@YAJPEBGPEAVShStrW@@@Z"]}
 {"@id":"?ValidateSettingNameInAtom@SettingValidator@@SAJPEBG@Z","symbol_ids":["?ValidateSettingNameInAtom@SettingValidator@@SAJPEBG@Z"]}
