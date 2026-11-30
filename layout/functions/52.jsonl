@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":435708,"/size":36,"@id":"??$AutoPtrNtUmapViewOfSection@U_HEADER@DependencyMiniRepository@ARI@@@ARI@@YAXPEAU_HEADER@DependencyMiniRepository@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147112,"/size":136,"@id":"?DetectDots@URL@@QEAAKPEAPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513440,"/size":64,"@id":"?pcwum_StmCoalesceChunks@@YAJPEAPEAXPEAKPEAU_STM_STREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147112,"/size":120,"@id":"?DetectDots@URL@@QEAAKPEAPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513472,"/size":6,"@id":"?pcwum_StmCoalesceChunks@@YAJPEAPEAXPEAKPEAU_STM_STREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218224,"/size":128,"@id":"AppContainerLookupMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640400,"/size":96,"@id":"BaseCheckAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336592,"/size":80,"@id":"BasepGetNameNonVolatile"}
@@ -12,8 +12,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":67840,"/size":8960,"@id":"GetLocaleInfoHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262544,"/size":96,"@id":"IsProcessInJob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470420,"/size":60,"@id":"McGenEventUnregister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514320,"/size":8,"@id":"NetSetupClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":727952,"/size":160,"@id":"PathIsLFNFileSpecW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273760,"/size":32,"@id":"PsmIsDynamicKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830208,"/size":30,"@id":"SHGetSetSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342416,"/size":224,"@id":"SetThreadLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503024,"/size":32,"@id":"__imp_load_QuirkIsEnabledForProcessWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509232,"/size":32,"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW"}

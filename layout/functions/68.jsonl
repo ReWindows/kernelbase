@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":156576,"/size":208,"@id":"?FindFragmentW@@YAPEBGPEBGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184332,"/size":228,"@id":"?OpenFamily@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196764,"/size":336,"@id":"?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156576,"/size":193,"@id":"?FindFragmentW@@YAPEBGPEBGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184332,"/size":211,"@id":"?OpenFamily@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196764,"/size":329,"@id":"?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643408,"/size":304,"@id":"BasepCopyEfsDescriptorProtector"}
 {"/cfg_edges":[],"/instructions":[],"/rva":651852,"/size":116,"@id":"BasepOpenPendingRenameMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493864,"/size":344,"@id":"FindParent"}

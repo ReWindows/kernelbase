@@ -1,7 +1,9 @@
 {"@id":"?FindFragmentA@@YAPEBDPEBDHH@Z","symbol_ids":["?FindFragmentA@@YAPEBDPEBDHH@Z"]}
+{"@id":"BasepCopyEncryptionIfNeeded$fin$0","symbol_ids":["BasepCopyEncryptionIfNeeded$fin$0"]}
 {"@id":"CharPrevW","symbol_ids":["CharPrevW"]}
 {"@id":"EnumCalendarInfoExEx","symbol_ids":["EnumCalendarInfoExEx"]}
 {"@id":"GetExitCodeThread","symbol_ids":["GetExitCodeThread"]}
+{"@id":"MsiDatabaseIsTablePersistentW","symbol_ids":["MsiDatabaseIsTablePersistentW","_DelayLoadHandler_VarCmp"]}
 {"@id":"PerfpFindQueryItemInstance","symbol_ids":["PerfpFindQueryItemInstance"]}
 {"@id":"PerfpRegisterCounterSet","symbol_ids":["PerfpRegisterCounterSet"]}
 {"@id":"SHRegSetUSValueA","symbol_ids":["SHRegSetUSValueA"]}

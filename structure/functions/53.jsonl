@@ -1,4 +1,5 @@
 {"@id":"BasepCopyGetSMBCAChunkInfo","symbol_ids":["BasepCopyGetSMBCAChunkInfo"]}
+{"@id":"GetPortFromUrlScheme","symbol_ids":["GetPortFromUrlScheme"]}
 {"@id":"GetWCDecomposedSBErr","symbol_ids":["GetWCDecomposedSBErr"]}
 {"@id":"GlobalMemoryStatusEx","symbol_ids":["GlobalMemoryStatusEx"]}
 {"@id":"MultiByteToUnicode","symbol_ids":["MultiByteToUnicode","UnicodeToMultiByte"]}
@@ -6,5 +7,8 @@
 {"@id":"OpenWaitableTimerW","symbol_ids":["OpenWaitableTimerW"]}
 {"@id":"PathReplaceGreedy","symbol_ids":["PathReplaceGreedy"]}
 {"@id":"RaiseFailFastException","symbol_ids":["RaiseFailFastException"]}
+{"@id":"SceCloseProfile","symbol_ids":["SceCloseProfile","SceFreeProfileMemory","SceGetSecurityProfileInfo","SceOpenProfile","SceSvcConvertSDToText","SceSvcConvertTextToSD"]}
 {"@id":"SetConsoleTitleW","symbol_ids":["SetConsoleTitleW"]}
 {"@id":"SignalStartWerSvc","symbol_ids":["SignalStartWerSvc"]}
+{"@id":"StgConvertPropertyToVariant","symbol_ids":["StgConvertPropertyToVariant"]}
+{"@id":"WSCInstallProviderAndChains64_32","symbol_ids":["WSCInstallProviderAndChains64_32"]}

@@ -1,4 +1,4 @@
-{"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z","symbol_ids":["?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z"]}
+{"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z","symbol_ids":["?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z","ARI::DependencyMiniRepository::BuildFilenameForPackageForUserSid"]}
 {"@id":"?CleanupContextForChildProcess@?A0xb331d315@@YAXPEAGPEAX11@Z","symbol_ids":["?CleanupContextForChildProcess@?A0xb331d315@@YAXPEAGPEAX11@Z"]}
 {"@id":"?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"BaseFormatObjectAttributes","symbol_ids":["BaseFormatObjectAttributes"]}
@@ -8,5 +8,6 @@
 {"@id":"GetPackageSecurityProperty","symbol_ids":["GetPackageSecurityProperty"]}
 {"@id":"InitOnceBeginInitialize","symbol_ids":["InitOnceBeginInitialize"]}
 {"@id":"OpenSortingKey","symbol_ids":["OpenSortingKey"]}
+{"@id":"PropVariantChangeType","symbol_ids":["PropVariantChangeType"]}
 {"@id":"SetThreadPreferredUILanguages","symbol_ids":["SetThreadPreferredUILanguages"]}
 {"@id":"VerpQueryValue16","symbol_ids":["VerpQueryValue16"]}

@@ -1,12 +1,13 @@
 {"@id":"??_GStateSpace@@QEAAPEAXI@Z","symbol_ids":["??_GStateSpace@@QEAAPEAXI@Z"]}
 {"@id":"?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z","symbol_ids":["?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z"]}
-{"@id":"?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z"]}
+{"@id":"?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z","URL::FeedFileServer"]}
 {"@id":"?GetResourceId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ","symbol_ids":["?GetResourceId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"]}
 {"@id":"DsUnBindW","symbol_ids":["DsUnBindW"]}
 {"@id":"EnumSystemFirmwareTables","symbol_ids":["EnumSystemFirmwareTables"]}
 {"@id":"GetVolumeInformationA","symbol_ids":["GetVolumeInformationA"]}
 {"@id":"IgnoreCharacters","symbol_ids":["IgnoreCharacters"]}
 {"@id":"LocalLock","symbol_ids":["LocalLock"]}
+{"@id":"PropVariantToBuffer","symbol_ids":["PropVariantToBuffer","VariantToBuffer"]}
 {"@id":"QuirkIsEnabled","symbol_ids":["QuirkIsEnabled"]}
 {"@id":"SkipPathTypeIndicator_U","symbol_ids":["SkipPathTypeIndicator_U"]}
 {"@id":"UTF7ToUnicode","symbol_ids":["UTF7ToUnicode"]}

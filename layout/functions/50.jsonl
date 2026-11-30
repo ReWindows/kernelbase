@@ -1,7 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":663364,"/size":200,"@id":"?FindFragmentA@@YAPEBDPEBDHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520258,"/size":540,"@id":"BasepCopyEncryptionIfNeeded$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325840,"/size":144,"@id":"CharPrevW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383136,"/size":112,"@id":"EnumCalendarInfoExEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426176,"/size":80,"@id":"GetExitCodeThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514080,"/size":6,"@id":"MsiDatabaseIsTablePersistentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480584,"/size":100,"@id":"PerfpFindQueryItemInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414064,"/size":480,"@id":"PerfpRegisterCounterSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":737808,"/size":144,"@id":"SHRegSetUSValueA"}

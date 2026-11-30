@@ -1,5 +1,5 @@
-{"@id":"?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z"]}
-{"@id":"?CopySegment@URL@@QEAAPEBGPEBGPEAVURL_STRING@@PEAH@Z","symbol_ids":["?CopySegment@URL@@QEAAPEBGPEBGPEAVURL_STRING@@PEAH@Z"]}
+{"@id":"?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z","AppIntegrityExtensions::AppxIntegrityCheck"]}
+{"@id":"?CopySegment@URL@@QEAAPEBGPEBGPEAVURL_STRING@@PEAH@Z","symbol_ids":["?CopySegment@URL@@QEAAPEBGPEBGPEAVURL_STRING@@PEAH@Z","URL::CopySegment"]}
 {"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ","symbol_ids":["?NotifyFragment@URL_STRING@@QEAAXXZ"]}
 {"@id":"BaseFreeAppCompatDataForProcess","symbol_ids":["BaseFreeAppCompatDataForProcess"]}
 {"@id":"BasepCsvEnableDirectIO","symbol_ids":["BasepCsvEnableDirectIO"]}
@@ -7,8 +7,8 @@
 {"@id":"CreateEnclave","symbol_ids":["CreateEnclave"]}
 {"@id":"GetCurrentPackageContext","symbol_ids":["GetCurrentPackageContext"]}
 {"@id":"GetSortHashValue","symbol_ids":["GetSortHashValue"]}
-{"@id":"IStream_ReadStrLong","symbol_ids":["IStream_ReadStrLong","IndexedDB_BrowserQuota_GetSpaceConsumption","RegisterCurrentWindowChangeListener","SHCreateAssociationRegistration","SHCreateStartModelWithStockFactory","SHCreateViewPinUnpinControllerWithStockFactory"]}
 {"@id":"IsValidCurrencyFormat","symbol_ids":["IsValidCurrencyFormat"]}
+{"@id":"LsCreateContext","symbol_ids":["LsCreateContext","LsFinishCurrentSubline"]}
 {"@id":"PathCchCombineEx","symbol_ids":["PathCchCombineEx"]}
 {"@id":"QueryUnbiasedInterruptTimePrecise","symbol_ids":["QueryUnbiasedInterruptTimePrecise"]}
 {"@id":"ReclaimVirtualMemory","symbol_ids":["ReclaimVirtualMemory"]}

@@ -1,5 +1,5 @@
 {"@id":"?GetPackagePath_LocalMachine@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetPackagePath_LocalMachine@ARI@@YAJPEBGPEAIPEAG@Z"]}
-{"@id":"?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z","symbol_ids":["?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z"]}
+{"@id":"?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z","symbol_ids":["?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z","ARI::GetPackagePath_Read"]}
 {"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z","symbol_ids":["?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z"]}
 {"@id":"AddMandatoryAce","symbol_ids":["AddMandatoryAce"]}
 {"@id":"CreateWaitableTimerExW","symbol_ids":["CreateWaitableTimerExW"]}

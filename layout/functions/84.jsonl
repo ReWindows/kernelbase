@@ -1,11 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":217368,"/size":200,"@id":"?GetPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217368,"/size":180,"@id":"?GetPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671548,"/size":132,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":810060,"/size":84,"@id":"BasepGetConsoleHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80544,"/size":720,"@id":"FindNLSStringEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515392,"/size":10,"@id":"GetApplicationURL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464400,"/size":64,"@id":"GetCachedSigningLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":815616,"/size":128,"@id":"GetDiskFreeSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264516,"/size":1316,"@id":"GetVolumePathNameInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271676,"/size":76,"@id":"IsCPHashNodeLoaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827280,"/size":23,"@id":"MimeOleInetDateToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159936,"/size":184,"@id":"PathCreateFromUrlW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464464,"/size":80,"@id":"PathFindExtensionA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175280,"/size":96,"@id":"SHExpandEnvironmentStringsW"}

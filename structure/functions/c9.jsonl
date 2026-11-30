@@ -1,8 +1,11 @@
 {"@id":"?GetSubfolderPath@StateSpace@@AEAAJPEAUBucketRootPath@1@PEBGIPEAGPEAI@Z","symbol_ids":["?GetSubfolderPath@StateSpace@@AEAAJPEAUBucketRootPath@1@PEBGIPEAGPEAI@Z"]}
+{"@id":"CDLocateCSystem","symbol_ids":["CDLocateCSystem"]}
 {"@id":"CloseStateLock","symbol_ids":["CloseStateLock"]}
 {"@id":"DeleteVolumeNameForRoot","symbol_ids":["DeleteVolumeNameForRoot"]}
 {"@id":"EnumResourceTypesInternal","symbol_ids":["EnumResourceTypesInternal"]}
 {"@id":"GetFileVersionInfoExA","symbol_ids":["GetFileVersionInfoExA"]}
 {"@id":"MoveFileWithProgressW","symbol_ids":["MoveFileWithProgressW"]}
 {"@id":"PathUnExpandEnvStringsA","symbol_ids":["PathUnExpandEnvStringsA"]}
+{"@id":"QueryCompositionSurfaceStatistics","symbol_ids":["QueryCompositionSurfaceStatistics"]}
+{"@id":"SetUserObjectInformationA","symbol_ids":["SetUserObjectInformationA","SetUserObjectInformationW"]}
 {"@id":"StateObjectListClear","symbol_ids":["StateObjectListClear"]}

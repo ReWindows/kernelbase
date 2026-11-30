@@ -1,7 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":226352,"/size":32,"@id":"?AppendString@StringBuilder@Common@@QEAAJPEBUCOMMON_STRING@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214100,"/size":504,"@id":"?ConvertToPackageInfo@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442636,"/size":228,"@id":"?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214100,"/size":498,"@id":"?ConvertToPackageInfo@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442636,"/size":212,"@id":"?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468480,"/size":48,"@id":"CreateMutexA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814937,"/size":139,"@id":"FindFirstStreamW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18656,"/size":116,"@id":"GetStateRootFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":728112,"/size":128,"@id":"PathRenameExtensionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":781640,"/size":184,"@id":"PerfpAddMultiCountersBlockToStream"}

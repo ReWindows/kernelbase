@@ -1,7 +1,7 @@
-{"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z","symbol_ids":["?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z"]}
+{"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z","symbol_ids":["?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z","ReservedForLocalUse::GetPackageApplicationContextFromPackageGraph"]}
 {"@id":"?GetPackageSignatureOriginFromRegistry@Common@@YAJPEBGPEAW4_tagWS_APPX_SIGNATURE_ORIGIN@@@Z","symbol_ids":["?GetPackageSignatureOriginFromRegistry@Common@@YAJPEBGPEAW4_tagWS_APPX_SIGNATURE_ORIGIN@@@Z"]}
 {"@id":"?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","symbol_ids":["?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"]}
-{"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z","symbol_ids":["?StringCchCatNA@@YAJPEAD_KPEBD1@Z"]}
+{"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z","symbol_ids":["?StringCchCatNA@@YAJPEAD_KPEBD1@Z","StringCchCatNA"]}
 {"@id":"AppXGetPackageSid","symbol_ids":["AppXGetPackageSid"]}
 {"@id":"CheckAndGetTheString","symbol_ids":["CheckAndGetTheString"]}
 {"@id":"DeleteAllKeyValues","symbol_ids":["DeleteAllKeyValues"]}

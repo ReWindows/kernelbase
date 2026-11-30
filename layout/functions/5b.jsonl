@@ -2,8 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":824240,"/size":32,"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149976,"/size":84,"@id":"?IsLocalDrive@URL@@AEAAHPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418292,"/size":144,"@id":"?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376292,"/size":200,"@id":"?SHUrlUnescapeA@@YAJPEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376292,"/size":192,"@id":"?SHUrlUnescapeA@@YAJPEADK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644180,"/size":180,"@id":"BasepCopyIsServerSku"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834336,"/size":23,"@id":"BroadcastSystemMessageExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481528,"/size":436,"@id":"PerfpGetOrCreateQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405776,"/size":48,"@id":"ReleaseActCtx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409168,"/size":192,"@id":"TransactNamedPipe"}

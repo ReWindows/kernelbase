@@ -1,5 +1,6 @@
-{"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z","symbol_ids":["?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z"]}
+{"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z","symbol_ids":["?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z","StateContainer::CreateContainerKey"]}
 {"@id":"?Unsubscribe@StateChangeNotification@@QEAAJXZ","symbol_ids":["?Unsubscribe@StateChangeNotification@@QEAAJXZ"]}
+{"@id":"AcquireIAMKey","symbol_ids":["AcquireIAMKey"]}
 {"@id":"OpenState","symbol_ids":["OpenState"]}
 {"@id":"SetTwoDigitYearInfo","symbol_ids":["SetTwoDigitYearInfo"]}
 {"@id":"SwitchedCloseHandleRaiseUMException_Current","symbol_ids":["SwitchedCloseHandleRaiseUMException_Current"]}

@@ -1,9 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":149128,"/size":96,"@id":"?DefaultDetectServer@URL@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156832,"/size":200,"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156832,"/size":193,"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":820424,"/size":160,"@id":"BasepGetComputerNameExWRtlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523155,"/size":135,"@id":"CreateHardLinkW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451136,"/size":112,"@id":"FindNextChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424512,"/size":48,"@id":"InitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407152,"/size":144,"@id":"MakeAbsoluteSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830432,"/size":11,"@id":"PathCombineW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275412,"/size":140,"@id":"RtlStringCbCopyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503376,"/size":32,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517615,"/size":32,"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512336,"/size":12,"@id":"memset"}

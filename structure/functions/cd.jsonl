@@ -1,6 +1,6 @@
 {"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z","symbol_ids":["?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z","?GetObjectContext@@YAJPEAPEAUIObjectContext@@@Z"]}
 {"@id":"?IsSafe@@YAHGG@Z","symbol_ids":["?IsSafe@@YAHGG@Z"]}
-{"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z","symbol_ids":["?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"]}
+{"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z","symbol_ids":["?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z","_PathUnExpandEnvStrings"]}
 {"@id":"BaseFindFirstDevice","symbol_ids":["BaseFindFirstDevice"]}
 {"@id":"DeleteStateAtomValue","symbol_ids":["DeleteStateAtomValue"]}
 {"@id":"GetEnvironmentStringsW","symbol_ids":["GetEnvironmentStringsW"]}
@@ -8,10 +8,13 @@
 {"@id":"GetStringScripts","symbol_ids":["GetStringScripts"]}
 {"@id":"GetSystemMetadataPathForPackageFamily","symbol_ids":["GetSystemMetadataPathForPackageFamily"]}
 {"@id":"GetSystemWow64Directory2W","symbol_ids":["GetSystemWow64Directory2W"]}
+{"@id":"NetpSetLsaHandle","symbol_ids":["NetpSetLsaHandle"]}
 {"@id":"PathIsValidCharA","symbol_ids":["PathIsValidCharA"]}
 {"@id":"PathStripPathA","symbol_ids":["PathStripPathA"]}
 {"@id":"PathStripPathW","symbol_ids":["PathStripPathW"]}
 {"@id":"PerfpAddQueryItemToStream","symbol_ids":["PerfpAddQueryItemToStream"]}
+{"@id":"URLSubstitution","symbol_ids":["URLSubstitution"]}
+{"@id":"UiaReturnRawElementProvider","symbol_ids":["UiaReturnRawElementProvider"]}
 {"@id":"WriteConsoleOutputAttribute","symbol_ids":["WriteConsoleOutputAttribute"]}
 {"@id":"__imp_load_ProtectFileToIdentity","symbol_ids":["__imp_load_ProtectFileToIdentity"]}
 {"@id":"__imp_load_TermsrvGetWindowsDirectoryW","symbol_ids":["__imp_load_TermsrvGetWindowsDirectoryW"]}

@@ -1,5 +1,6 @@
 {"@id":"?GetAppContainerSid@SidHelper@Common@@SAJPEAXPEAW4_APPCONTAINER_SID_TYPE@@K0@Z","symbol_ids":["?GetAppContainerSid@SidHelper@Common@@SAJPEAXPEAW4_APPCONTAINER_SID_TYPE@@K0@Z"]}
 {"@id":"?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z","symbol_ids":["?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z"]}
+{"@id":"BaseFiberStart$filt$0","symbol_ids":["BaseFiberStart$filt$0"]}
 {"@id":"ConsoleInitializeServerData","symbol_ids":["ConsoleInitializeServerData"]}
 {"@id":"CreateWaitableTimerW","symbol_ids":["CreateWaitableTimerW"]}
 {"@id":"DefineDosDeviceW","symbol_ids":["DefineDosDeviceW"]}

@@ -1,7 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":758620,"/size":280,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159564,"/size":148,"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831760,"/size":15,"@id":"ADsGetObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270212,"/size":204,"@id":"BasepGetObjectNTName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186016,"/size":56,"@id":"CloseState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823280,"/size":35,"@id":"CryptGetDefaultProviderW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684544,"/size":96,"@id":"EnumDateFormatsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375584,"/size":336,"@id":"GetFileSecurityW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421856,"/size":80,"@id":"GetNLSVersion"}
@@ -9,5 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23200,"/size":416,"@id":"LocalBaseRegSaveKeyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277616,"/size":48,"@id":"MoveFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434080,"/size":64,"@id":"PathIsUNCServerShareW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515616,"/size":10,"@id":"PropVariantToBSTR"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460544,"/size":80,"@id":"VirtualLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506880,"/size":32,"@id":"__imp_load_SHCoCreateInstanceWorker"}

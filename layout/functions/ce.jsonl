@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":457624,"/size":120,"@id":"?GetPackagePath_LocalMachine@ARI@@YAJPEBGPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217184,"/size":144,"@id":"?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217184,"/size":132,"@id":"?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635164,"/size":68,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455872,"/size":64,"@id":"AddMandatoryAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387040,"/size":192,"@id":"CreateWaitableTimerExW"}

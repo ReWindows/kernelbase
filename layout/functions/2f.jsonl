@@ -4,8 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23840,"/size":336,"@id":"GetCompressedFileSizeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":709360,"/size":236,"@id":"GetNTFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":761168,"/size":160,"@id":"GetPackageId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486528,"/size":352,"@id":"PsspThunkWin32Nt_PROCESS_INFORMATION"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486528,"/size":320,"@id":"PsspThunkWin32Nt_PROCESS_INFORMATION"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461792,"/size":16,"@id":"RegKrnGetTermsrvRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128576,"/size":592,"@id":"RegQueryValueExW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511984,"/size":104,"@id":"SHExpandEnvironmentStringsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443072,"/size":48,"@id":"SetSecurityDescriptorSacl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472468,"/size":220,"@id":"StringCbCatW"}

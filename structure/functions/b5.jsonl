@@ -1,10 +1,13 @@
-{"@id":"?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z","symbol_ids":["?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z"]}
+{"@id":"?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z","symbol_ids":["?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z","ARI::Internal::GetStatusForUser"]}
 {"@id":"BaseFlushAppcompatCache","symbol_ids":["BaseFlushAppcompatCache"]}
 {"@id":"ConsoleCreateConnectionObject","symbol_ids":["ConsoleCreateConnectionObject"]}
+{"@id":"CoreUICreate","symbol_ids":["CoreUICreate","CoreUICreateAnonymousStream","CoreUICreateClientWindowIDManager","CoreUICreateSystemWindowIDManager","CoreUIFactoryCreate","CoreUIOpenExisting","GetDeviceJoinInfo","GetWorkplaceJoinInfo","MQBeginTransaction","MimeOleCreateVirtualStream","SHGetThreadRef","WSDCopyNameList","WSDCreateHttpAddress","WSDCreateHttpMessageParameters","WSDCreateOutboundAttachment","WSDCreateUdpAddress","WSDCreateUdpMessageParameters","WSDCreateUdpTransport"]}
 {"@id":"GetProcessGroupAffinity","symbol_ids":["GetProcessGroupAffinity"]}
 {"@id":"NlsConvertStringToIntegerW","symbol_ids":["NlsConvertStringToIntegerW"]}
+{"@id":"PSApplyPropertyChangeToStore","symbol_ids":["PSApplyPropertyChangeToStore"]}
 {"@id":"PackageSidFromFamilyName","symbol_ids":["PackageSidFromFamilyName"]}
 {"@id":"ParseURLW","symbol_ids":["ParseURLW"]}
+{"@id":"QueryClsidAssociation","symbol_ids":["QueryClsidAssociation"]}
 {"@id":"QueryThreadCycleTime","symbol_ids":["QueryThreadCycleTime"]}
 {"@id":"StrCmpNICA","symbol_ids":["StrCmpNICA"]}
 {"@id":"__imp_load_TermsrvDeleteKey","symbol_ids":["__imp_load_TermsrvDeleteKey"]}

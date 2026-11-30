@@ -1,8 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":512088,"/size":30,"@id":"?IsFileSystemObjectTrustable@TrustLabelAceHelpers@@SAJPEBGPEAX_N22PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648207,"/size":64,"@id":"BasepWriteRestartState$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209760,"/size":56,"@id":"CloseStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369184,"/size":464,"@id":"GetEnvironmentVariableA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77472,"/size":336,"@id":"GetLocaleInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516566,"/size":91,"@id":"GetShortPathNameW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345888,"/size":144,"@id":"GetThreadTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514880,"/size":15,"@id":"RpcEpRegisterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356576,"/size":412,"@id":"SetUnhandledExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177564,"/size":300,"@id":"SetupMainNlsFiles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78944,"/size":208,"@id":"StrCmpNW"}

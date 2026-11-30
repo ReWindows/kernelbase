@@ -1,11 +1,13 @@
-{"@id":"?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z","symbol_ids":["?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z"]}
+{"@id":"?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z","symbol_ids":["?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z","ReservedForLocalUse::IsStringProhibitedContains"]}
+{"@id":"BuildImpersonateTrusteeW","symbol_ids":["BuildImpersonateTrusteeW"]}
 {"@id":"CeipIsOptedIn","symbol_ids":["CeipIsOptedIn"]}
 {"@id":"EnumDynamicTimeZoneInformation","symbol_ids":["EnumDynamicTimeZoneInformation"]}
 {"@id":"GetFileMUIInfo","symbol_ids":["GetFileMUIInfo"]}
 {"@id":"GetPriorityClass","symbol_ids":["GetPriorityClass"]}
 {"@id":"GetSpecificDynamicTimeZoneInformation","symbol_ids":["GetSpecificDynamicTimeZoneInformation"]}
 {"@id":"IsCharAlphaA","symbol_ids":["IsCharAlphaA"]}
-{"@id":"SHGetWindowSubclassData","symbol_ids":["SHGetWindowSubclassData"]}
+{"@id":"MsiLocateComponentA","symbol_ids":["MsiLocateComponentA"]}
+{"@id":"RpcAsyncCancelCall","symbol_ids":["RpcAsyncCancelCall","RpcAsyncCompleteCall","RpcBindingVectorFree","RpcEpResolveBinding"]}
 {"@id":"StringIsGUIDWorker","symbol_ids":["StringIsGUIDWorker"]}
 {"@id":"ValidateStringArray","symbol_ids":["ValidateStringArray"]}
 {"@id":"__imp_load_BaseRegGetVersion","symbol_ids":["__imp_load_BaseRegGetVersion"]}

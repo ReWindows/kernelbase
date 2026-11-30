@@ -5,6 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":809312,"/size":288,"@id":"GetOverlappedResultEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792512,"/size":160,"@id":"GetSystemFileCacheSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424160,"/size":48,"@id":"ImpersonateSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522335,"/size":29,"@id":"LocalReAlloc$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829360,"/size":18,"@id":"NdrAsyncServerCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829312,"/size":38,"@id":"NdrMesTypeAlignSize2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414960,"/size":128,"@id":"PerfpFindCounterSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":811248,"/size":208,"@id":"SetProcessDefaultCpuSets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459264,"/size":240,"@id":"SetProcessWorkingSetSizeEx"}

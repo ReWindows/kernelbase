@@ -3,6 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":396496,"/size":48,"@id":"InitializeSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245036,"/size":72,"@id":"PathIsVolumeGUIDWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805472,"/size":32,"@id":"QueryInterruptTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522220,"/size":29,"@id":"SetConsoleInputExeNameW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245888,"/size":96,"@id":"SetCurrentDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712572,"/size":224,"@id":"StringCchCatNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421120,"/size":80,"@id":"WaitOnAddress"}
