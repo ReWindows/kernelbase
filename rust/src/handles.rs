@@ -89,9 +89,6 @@ pub struct AppXMiniRepository { _opaque: [u8; 0] }
 pub struct AppxCreateProcessExtensions_AppxCreateProcessExtensionsTelemetry { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct AtomSettingsItemFetcher { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Common { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -326,9 +323,6 @@ pub struct StateRepository_Cache_Entity_User_NoThrow { _opaque: [u8; 0] }
 pub struct StateRepository_Cache_Key_NoThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct StateRepository_Cache_Manager_NoThrow { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct StateSpace { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -407,9 +401,6 @@ pub struct fc_tson { _opaque: [u8; 0] }
 pub struct fc_tson_callback_parser { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct fc_tson_details_json_allocator { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct fc_tson_details_json_writer { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -446,6 +437,9 @@ pub struct fc_vector_nothrow_unsigned_char { _opaque: [u8; 0] }
 pub struct fc_vector_nothrow_unsigned_int { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct gshandler_internal__GsFailureOnError { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ioring_impl { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -461,13 +455,13 @@ pub struct lambda_4e4c124ec39f92f1d8674e3458fb02bd { _opaque: [u8; 0] }
 pub struct lambda_5dce0da71e288338b5fb44c2606543f3 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_61d68d5dd73aab65049d30531303fd56 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct lambda_748a8e5a7e823f3a8a7df59a8f7b9957 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_e3705d4fa12eef038cb198190c4373d1 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct private__static_class_tld_Provider_const_____cdecl_tip2_details_TestInProductionTelemetryDynamic_getProvider_void____2__instance { _opaque: [u8; 0] }
@@ -669,7 +663,4 @@ pub struct utl_unique_ptr_struct__KEY_VALUE_PARTIAL_INFORMATION__struct_tlx__gen
 
 #[repr(C)]
 pub struct utl_vector_unsigned_int__class_utl__allocator_unsigned_int { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct wer_ProcessInformation { _opaque: [u8; 0] }
 

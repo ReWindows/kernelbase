@@ -1,4 +1,3 @@
-{"@id":"<lambda_c20d5f9eb9d563ceaede324434901258>::operator()","symbol_ids":["<lambda_c20d5f9eb9d563ceaede324434901258>::operator()"]}
 {"@id":"??$?RV?$nvp@AEAE@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAE@1@@Z","symbol_ids":["??$?RV?$nvp@AEAE@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAE@1@@Z"]}
 {"@id":"??$Begin@G@?$ProviderMetadataBuilder@VByteArrayWrapper@tld@@@tld@@QEAAXPEBG@Z","symbol_ids":["??$Begin@G@?$ProviderMetadataBuilder@VByteArrayWrapper@tld@@@tld@@QEAAXPEBG@Z"]}
 {"@id":"??1AppXMiniRepository@@QEAA@XZ","symbol_ids":["??1AppXMiniRepository@@QEAA@XZ"]}
@@ -17,5 +16,6 @@
 {"@id":"InitializeProcThreadAttributeList","symbol_ids":["InitializeProcThreadAttributeList"]}
 {"@id":"UrlCanonicalizeA","symbol_ids":["UrlCanonicalizeA"]}
 {"@id":"__imp_load_SRCacheContext_GetField_String","symbol_ids":["__imp_load_SRCacheContext_GetField_String"]}
+{"@id":"`anonymous namespace'::CallUnbrokered<`GetFileAttributesExFromAppW'::`1'::<lambda_1> >","symbol_ids":["`anonymous namespace'::CallUnbrokered<`GetFileAttributesExFromAppW'::`1'::<lambda_1> >"]}
 {"@id":"ldap_search_sW","symbol_ids":["ldap_search_sW"]}
 {"@id":"wil::details::ThreadFailureCallbackFn<<lambda_96644efa6dfc71f0d52161c93ee425fc> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_96644efa6dfc71f0d52161c93ee425fc> >::NotifyFailure"]}

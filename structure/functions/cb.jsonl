@@ -7,6 +7,7 @@
 {"@id":"?HrToNtStatus@details@wil@@YAJJ@Z","symbol_ids":["?HrToNtStatus@details@wil@@YAJJ@Z","wil::details::HrToNtStatus"]}
 {"@id":"?LookupMonikerFromRegistry@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupMonikerFromRegistry@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_08_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_08_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?_Buy_raw@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAX_K@Z","symbol_ids":["?_Buy_raw@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAX_K@Z"]}
 {"@id":"?find_last_path_segment@wil@@YAPEBGPEBG@Z","symbol_ids":["?find_last_path_segment@wil@@YAPEBGPEBG@Z"]}
 {"@id":"ConsoleShouldAllocateConsole","symbol_ids":["ConsoleShouldAllocateConsole"]}
 {"@id":"EnumSystemCodePagesW","symbol_ids":["EnumSystemCodePagesW"]}

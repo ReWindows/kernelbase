@@ -25,4 +25,3 @@
 {"@id":"StrToIntW","symbol_ids":["StrToIntW"]}
 {"@id":"__imp_load_BaseUpdateVDMEntry","symbol_ids":["__imp_load_BaseUpdateVDMEntry"]}
 {"@id":"__imp_load_SRAddPackageDependency","symbol_ids":["__imp_load_SRAddPackageDependency"]}
-{"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_6>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::operator()","symbol_ids":["wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_6>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::operator()"]}

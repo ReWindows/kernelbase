@@ -17,4 +17,5 @@
 {"@id":"__imp_load_SRCacheContext_Close","symbol_ids":["__imp_load_SRCacheContext_Close"]}
 {"@id":"__imp_load_SRCacheManager_Open","symbol_ids":["__imp_load_SRCacheManager_Open"]}
 {"@id":"__imp_load_TermsrvDeleteKey","symbol_ids":["__imp_load_TermsrvDeleteKey"]}
+{"@id":"`anonymous namespace'::CallUnbrokered<`DeleteFileFromAppW'::`1'::<lambda_1> >","symbol_ids":["`anonymous namespace'::CallUnbrokered<`DeleteFileFromAppW'::`1'::<lambda_1> >"]}
 {"@id":"wil_InitializeFeatureStaging","symbol_ids":["wil_InitializeFeatureStaging"]}

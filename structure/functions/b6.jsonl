@@ -15,4 +15,3 @@
 {"@id":"SetIoRingCompletionEvent","symbol_ids":["SetIoRingCompletionEvent"]}
 {"@id":"UpdateNlsInfoCache","symbol_ids":["UpdateNlsInfoCache"]}
 {"@id":"UrlIsOpaqueW","symbol_ids":["UrlIsOpaqueW"]}
-{"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__clone","symbol_ids":["wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__clone","wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__move"]}

@@ -32,4 +32,3 @@
 {"@id":"__imp_load_BaseRegCloseKey","symbol_ids":["__imp_load_BaseRegCloseKey"]}
 {"@id":"__imp_load_DsFreeNameResultWWorker","symbol_ids":["__imp_load_DsFreeNameResultWWorker"]}
 {"@id":"__imp_load_ForceSyncFgPolicyInternalWorker","symbol_ids":["__imp_load_ForceSyncFgPolicyInternalWorker"]}
-{"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_5>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::__clone","symbol_ids":["wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_5>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::__clone","wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_5>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::__move"]}

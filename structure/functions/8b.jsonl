@@ -1,4 +1,3 @@
-{"@id":"<lambda_4288533bccd23d9c78acf48ad12695e9>::operator()","symbol_ids":["<lambda_4288533bccd23d9c78acf48ad12695e9>::operator()"]}
 {"@id":"??1?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAA@XZ","symbol_ids":["??1?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAA@XZ"]}
 {"@id":"?GetByPackageFamilyName@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z","symbol_ids":["?GetByPackageFamilyName@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z"]}
 {"@id":"?LogWriteSettingInAtomStart@Logging@@SAJXZ","symbol_ids":["?LogWriteSettingInAtomStart@Logging@@SAJXZ"]}
@@ -18,3 +17,4 @@
 {"@id":"StrPBrkW","symbol_ids":["StrPBrkW"]}
 {"@id":"WaitForSingleObjectEx$fin$0","symbol_ids":["WaitForSingleObjectEx$fin$0"]}
 {"@id":"__imp_load_BrokeredCopyFileW","symbol_ids":["__imp_load_BrokeredCopyFileW"]}
+{"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`2'::<lambda_3>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()","symbol_ids":["wistd::__function::__func<`FeatureTuningInitializeGlobals'::`2'::<lambda_3>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()"]}

@@ -1,9 +1,9 @@
-{"@id":"<lambda_a32fc35436e1192eebd5b6f695006044>::operator()","symbol_ids":["<lambda_a32fc35436e1192eebd5b6f695006044>::operator()"]}
 {"@id":"??$_Freenode@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@SAXAEAU?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@PEAU01@@Z","symbol_ids":["??$_Freenode@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@SAXAEAU?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@PEAU01@@Z"]}
 {"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z","symbol_ids":["?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z"]}
 {"@id":"?Equals@String@Common@@SAHPEBGK0K@Z","symbol_ids":["?Equals@String@Common@@SAHPEBGK0K@Z"]}
 {"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z","symbol_ids":["?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"]}
 {"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z","symbol_ids":["?PathCchStripToRootA@@YAJPEAD_K@Z"]}
+{"@id":"?SetStr@ShStrW@@QEAAJPEBDK@Z","symbol_ids":["?SetStr@ShStrW@@QEAAJPEBDK@Z"]}
 {"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z","symbol_ids":["?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"]}
 {"@id":"?WriteInt@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NH@Z","symbol_ids":["?WriteInt@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NH@Z"]}
 {"@id":"?find_flags_match@details@tip2@@YAPEBUtest_requirement@2@AEBVtest_state@2@PEBU32@_N@Z","symbol_ids":["?find_flags_match@details@tip2@@YAPEBUtest_requirement@2@AEBVtest_state@2@PEBU32@_N@Z"]}
@@ -16,4 +16,6 @@
 {"@id":"MapPredefinedRegistryHandleToIndex","symbol_ids":["MapPredefinedRegistryHandleToIndex"]}
 {"@id":"PathAddExtensionA","symbol_ids":["PathAddExtensionA"]}
 {"@id":"VariantInit","symbol_ids":["VariantInit"]}
+{"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName","symbol_ids":["`anonymous namespace'::IsoPrefixScopeQualifierToName"]}
 {"@id":"lstrcpyn","symbol_ids":["lstrcpyn","lstrcpynA"]}
+{"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`2'::<lambda_2>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__clone","symbol_ids":["wistd::__function::__func<`FeatureTuningInitializeGlobals'::`2'::<lambda_2>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__clone","wistd::__function::__func<`FeatureTuningInitializeGlobals'::`2'::<lambda_2>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__move"]}

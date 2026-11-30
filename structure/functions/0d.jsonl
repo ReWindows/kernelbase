@@ -12,5 +12,6 @@
 {"@id":"SetProtocolProperty","symbol_ids":["SetProtocolProperty"]}
 {"@id":"UrlApplySchemeA","symbol_ids":["UrlApplySchemeA"]}
 {"@id":"__imp_load_CreateDesktopAppXActivationInfo","symbol_ids":["__imp_load_CreateDesktopAppXActivationInfo"]}
+{"@id":"`anonymous namespace'::CallUnbrokered<`RemoveDirectoryFromAppW'::`1'::<lambda_1> >","symbol_ids":["`anonymous namespace'::CallUnbrokered<`RemoveDirectoryFromAppW'::`1'::<lambda_1> >"]}
 {"@id":"on_change_subscriptions_modified","symbol_ids":["on_change_subscriptions_modified"]}
 {"@id":"unorm2_isNormalized","symbol_ids":["unorm2_isNormalized"]}

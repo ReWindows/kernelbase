@@ -7,7 +7,8 @@
 {"@id":"?IsDirAndShouldBeWalked@DirectoryTreeWalker@Common@@AEBA_NAEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?IsDirAndShouldBeWalked@DirectoryTreeWalker@Common@@AEBA_NAEBU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?KeyExists@RegistryKey@Common@@SAJQEAUHKEY__@@PEBGPEA_N@Z","symbol_ids":["?KeyExists@RegistryKey@Common@@SAJQEAUHKEY__@@PEBGPEA_N@Z"]}
 {"@id":"?PackageNameAndPublisherIdFromFamilyName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z","symbol_ids":["?PackageNameAndPublisherIdFromFamilyName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z"]}
-{"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCopyA@@YAJPEAD_KPEBD@Z"]}
+{"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCopyA@@YAJPEAD_KPEBD@Z","StringCchCopyA"]}
+{"@id":"?ULongLongToUInt@@YAJ_KPEAI@Z","symbol_ids":["?ULongLongToUInt@@YAJ_KPEAI@Z"]}
 {"@id":"?reserve@?$vector_nothrow@V?$unique_ptr@UStoredTestData@details@tip2@@U?$default_delete@UStoredTestData@details@tip2@@@std@@@std@@@tip2@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@V?$unique_ptr@UStoredTestData@details@tip2@@U?$default_delete@UStoredTestData@details@tip2@@@std@@@std@@@tip2@@QEAA_N_K@Z"]}
 {"@id":"?tson_size_to_marker@tson@@YAI_K@Z","symbol_ids":["?tson_size_to_marker@tson@@YAI_K@Z"]}
 {"@id":"ConsoleCopyStringToBuffer","symbol_ids":["ConsoleCopyStringToBuffer"]}

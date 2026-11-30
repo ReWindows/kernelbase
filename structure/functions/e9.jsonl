@@ -1,3 +1,4 @@
+{"@id":"<lambda_a9b46eedc14d56c89682d937a244c581>::operator()","symbol_ids":["<lambda_a9b46eedc14d56c89682d937a244c581>::operator()"]}
 {"@id":"??0ScopedDisableBrokering@FileAPIs@Win32@@QEAA@XZ","symbol_ids":["??0ScopedDisableBrokering@FileAPIs@Win32@@QEAA@XZ"]}
 {"@id":"??1StateChangeNotification@@QEAA@XZ","symbol_ids":["??1StateChangeNotification@@QEAA@XZ"]}
 {"@id":"?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z","symbol_ids":["?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z"]}
@@ -24,4 +25,3 @@
 {"@id":"__imp_load_BasepFreeActivationTokenInfo","symbol_ids":["__imp_load_BasepFreeActivationTokenInfo"]}
 {"@id":"__imp_load_ConvertSidToStringSidW","symbol_ids":["__imp_load_ConvertSidToStringSidW"]}
 {"@id":"__imp_load_SRDeletePackageDependency","symbol_ids":["__imp_load_SRDeletePackageDependency"]}
-{"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_6>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__clone","symbol_ids":["wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_6>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__clone","wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_6>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__move"]}

@@ -1,8 +1,10 @@
+{"@id":"<lambda_354844259878772fedb0c46f3cd226fb>::operator()","symbol_ids":["<lambda_354844259878772fedb0c46f3cd226fb>::operator()"]}
 {"@id":"??0?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@QEAA@XZ","symbol_ids":["??0?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@QEAA@XZ"]}
 {"@id":"?TestFailExpired@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAA_NAEBUExpiredTestContext@23@@Z","symbol_ids":["?TestFailExpired@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAA_NAEBUExpiredTestContext@23@@Z"]}
 {"@id":"?fnv_update@details@wil@@YAXAEAIPEBD@Z","symbol_ids":["?fnv_update@details@wil@@YAXAEAIPEBD@Z"]}
 {"@id":"BasepCopyGetSMBCAChunkInfo","symbol_ids":["BasepCopyGetSMBCAChunkInfo"]}
 {"@id":"BasepIsKernelDebuggerPresent","symbol_ids":["BasepIsKernelDebuggerPresent"]}
+{"@id":"Feature_DelayJobAssignmentForOptionalIdentity__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_DelayJobAssignmentForOptionalIdentity__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"GetConsoleAliasExesW","symbol_ids":["GetConsoleAliasExesW"]}
 {"@id":"GlobalFlags$fin$1","symbol_ids":["GlobalFlags$fin$1"]}
 {"@id":"GlobalMemoryStatusEx","symbol_ids":["GlobalMemoryStatusEx"]}
