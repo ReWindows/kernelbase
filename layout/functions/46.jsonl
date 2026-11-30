@@ -9,13 +9,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":825440,"/size":579,"@id":"GetVolumeInformationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691676,"/size":488,"@id":"IgnoreCharacters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397552,"/size":176,"@id":"LocalLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848656,"/size":27,"@id":"PropVariantToBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848880,"/size":27,"@id":"PropVariantToBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380256,"/size":48,"@id":"QuirkIsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98480,"/size":64,"@id":"SkipPathTypeIndicator_U"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709192,"/size":388,"@id":"UTF7ToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709320,"/size":388,"@id":"UTF7ToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338944,"/size":368,"@id":"UrlCanonicalizeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462544,"/size":64,"@id":"WerRegisterRuntimeExceptionModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702668,"/size":100,"@id":"_FillBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702796,"/size":100,"@id":"_FillBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510528,"/size":20,"@id":"__imp_load_FreeAppExecutionAliasInfoWithLicenseRundown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506448,"/size":32,"@id":"__imp_load_HasPolicyForegroundProcessingCompletedInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":762364,"/size":42,"@id":"`anonymous namespace'::CleanupContextForChildProcess"}

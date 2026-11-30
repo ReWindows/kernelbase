@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50712,"/size":779,"@id":"?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH4@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":810208,"/size":44,"@id":"CompareObjectHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7104,"/size":96,"@id":"ConvertFiberToThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711360,"/size":272,"@id":"DestroySortingGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711488,"/size":272,"@id":"DestroySortingGlobals"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159712,"/size":448,"@id":"GetFullPathNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121664,"/size":80,"@id":"GetNameHashValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":814640,"/size":112,"@id":"LoadEnclaveData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425552,"/size":240,"@id":"PathAllocCanonicalize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717824,"/size":48,"@id":"ReadConsoleInputExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717952,"/size":48,"@id":"ReadConsoleInputExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94592,"/size":16,"@id":"SetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722320,"/size":16,"@id":"exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722448,"/size":16,"@id":"exit"}

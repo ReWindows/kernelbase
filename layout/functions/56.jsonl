@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":80720,"/size":147,"@id":"?IsStringProhibitedStartsWith@ReservedForLocalUse@@YA_NIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44848,"/size":128,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78704,"/size":92,"@id":"?VerifyPackageFullName@Internal@ARI@@YAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844160,"/size":32,"@id":"CGMIsAdministrator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844256,"/size":32,"@id":"CGMIsAdministrator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393488,"/size":240,"@id":"CharUpperBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649600,"/size":3392,"@id":"CreateDirectoryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360064,"/size":336,"@id":"CreateEventW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520268,"/size":32,"@id":"FindResourceExW$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807360,"/size":208,"@id":"PurgeComm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737856,"/size":192,"@id":"RegSetKeyValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709580,"/size":116,"@id":"UTFCPInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737984,"/size":192,"@id":"RegSetKeyValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709708,"/size":116,"@id":"UTFCPInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636016,"/size":64,"@id":"WerpNotifyUseStringResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514528,"/size":16,"@id":"_guard_dispatch_icall_nop"}

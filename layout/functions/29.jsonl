@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":269792,"/size":192,"@id":"Internal_EnumTimeFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479760,"/size":96,"@id":"IsCharAlphaNumericW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164600,"/size":84,"@id":"LocaleNameIsSafe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728304,"/size":80,"@id":"PathIsUNCServerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728432,"/size":80,"@id":"PathIsUNCServerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22192,"/size":240,"@id":"PsmEqualApplication"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475472,"/size":48,"@id":"SetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":813904,"/size":64,"@id":"SetThreadDescription"}
