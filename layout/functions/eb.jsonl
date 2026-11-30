@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1448920,"/size":52,"@id":"AddToOrUpdateAttributesList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1157580,"/size":84,"@id":"BasepIsCurDirAllowedForPlainExeNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":950484,"/size":292,"@id":"BuildRootKeyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184884,"/size":108,"@id":"EnumStateClear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1012384,"/size":368,"@id":"LoadLibraryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":918720,"/size":608,"@id":"OpenCombinedClassesRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1076376,"/size":376,"@id":"WriteConsoleInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1321312,"/size":52,"@id":"wprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1448344,"/size":52,"@id":"AddToOrUpdateAttributesList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1156272,"/size":80,"@id":"BasepIsCurDirAllowedForPlainExeNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":951140,"/size":292,"@id":"BuildRootKeyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185076,"/size":108,"@id":"EnumStateClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1037280,"/size":240,"@id":"LoadLibraryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":907600,"/size":608,"@id":"OpenCombinedClassesRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1074936,"/size":376,"@id":"WriteConsoleInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1320624,"/size":52,"@id":"wprintf"}

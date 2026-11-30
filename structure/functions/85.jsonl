@@ -13,7 +13,6 @@
 {"@id":"CoInternetFeatureValueInternal","symbol_ids":["CoInternetFeatureValueInternal","WerUIPromptForSecondLevel","WerUIShowUpsell","WerpGetReportFlags"]}
 {"@id":"CreateProcessAsUserW","symbol_ids":["CreateProcessAsUserW"]}
 {"@id":"DefaultHandler","symbol_ids":["DefaultHandler"]}
-{"@id":"Feature_Servicing_HotpatchDisableChpe__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_HotpatchDisableChpe__private_IsEnabledDeviceUsage"]}
 {"@id":"FixupPnpId","symbol_ids":["FixupPnpId","PathCombineW"]}
 {"@id":"GetCurrentPackageInfo3","symbol_ids":["GetCurrentPackageInfo3"]}
 {"@id":"GetProcAddress","symbol_ids":["GetProcAddress"]}

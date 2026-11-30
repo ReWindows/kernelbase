@@ -6,7 +6,6 @@
 {"@id":"ApphelpCheckShellObject","symbol_ids":["ApphelpCheckShellObject"]}
 {"@id":"ConvertGroupingWordsToInt","symbol_ids":["ConvertGroupingWordsToInt"]}
 {"@id":"DoFormatCurrency","symbol_ids":["DoFormatCurrency"]}
-{"@id":"Feature_Copy_CompletedPausedEOF__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Copy_CompletedPausedEOF__private_IsEnabledDeviceUsage"]}
 {"@id":"GetProcessWorkingSetSize","symbol_ids":["GetProcessWorkingSetSize"]}
 {"@id":"KernelBaseGetGlobalData","symbol_ids":["KernelBaseGetGlobalData"]}
 {"@id":"LocalLock$fin$1","symbol_ids":["LocalLock$fin$1"]}

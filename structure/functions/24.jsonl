@@ -10,6 +10,7 @@
 {"@id":"?unsubscribe@failure_subscription_manager@details@wil@@QEAAXKPEAUHWILFAILUREWATCH__@@K@Z","symbol_ids":["?unsubscribe@failure_subscription_manager@details@wil@@QEAAXKPEAUHWILFAILUREWATCH__@@K@Z"]}
 {"@id":"ConvertAuxiliaryCounterToPerformanceCounter","symbol_ids":["ConvertAuxiliaryCounterToPerformanceCounter"]}
 {"@id":"DnsNameCompareEx_A","symbol_ids":["DnsNameCompareEx_A","DnsNameCompareEx_UTF8","DnsNameCompareEx_W"]}
+{"@id":"Feature_442138943__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_442138943__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"FindNextFileA","symbol_ids":["FindNextFileA"]}
 {"@id":"GetAppContainerNamedObjectPath","symbol_ids":["GetAppContainerNamedObjectPath"]}
 {"@id":"GetNetworkName","symbol_ids":["GetNetworkName","MultiSzToStringArray","StringVectorVariantToMultiSz"]}
