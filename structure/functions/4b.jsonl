@@ -24,4 +24,3 @@
 {"@id":"WTSFreeMemory","symbol_ids":["WTSFreeMemory"]}
 {"@id":"__imp_load_AppxValidatePackages","symbol_ids":["__imp_load_AppxValidatePackages"]}
 {"@id":"__imp_load_TermsrvCreateRegEntry","symbol_ids":["__imp_load_TermsrvCreateRegEntry"]}
-{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_23a077f151e7c589e035e46abda44251> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_23a077f151e7c589e035e46abda44251> >::NotifyFailure"]}

@@ -1,5 +1,6 @@
 {"@id":"??$FormatArchitecture@GPEBG@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z","symbol_ids":["??$FormatArchitecture@GPEBG@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z"]}
 {"@id":"?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z","symbol_ids":["?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z"]}
+{"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z","symbol_ids":["?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"]}
 {"@id":"AppXLookupDisplayName","symbol_ids":["AppXLookupDisplayName"]}
 {"@id":"CveEventWrite","symbol_ids":["CveEventWrite"]}
 {"@id":"GetBrowserElevationBrokerData","symbol_ids":["GetBrowserElevationBrokerData"]}

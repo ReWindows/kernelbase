@@ -1,4 +1,3 @@
-{"@id":"?DeleteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?DeleteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"]}
 {"@id":"?GetPackageFamilyName@Logging@@CA?BJIPEAG@Z","symbol_ids":["?GetPackageFamilyName@Logging@@CA?BJIPEAG@Z"]}
 {"@id":"?ReportRegReadErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z","symbol_ids":["?ReportRegReadErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z","StateChangeNotification::ReportRegReadErrorIfNeeded"]}
 {"@id":"?StringCchCatA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCatA@@YAJPEAD_KPEBD@Z"]}

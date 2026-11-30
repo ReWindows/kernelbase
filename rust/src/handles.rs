@@ -5,9 +5,6 @@
 pub struct ARI { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ARI_AutoPtrAriHeap_unsigned_short { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ARI_CreateProcessExtensions { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -110,16 +107,10 @@ pub struct Common_AutoHandle { _opaque: [u8; 0] }
 pub struct Common_AutoHandleHKEY { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Common_AutoNoImpersonateDuringScope { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Common_AutoPtr_class_Common__StringBuffer__void____cdecl_Common__AutoPtrDeallocate_class_Common__StringBuffer______class_Common__StringBuffer { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__AutoPtrDeallocate_struct__SID______struct__SID { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Common_AutoPtr_unsigned_short__void____cdecl_ARI__AutoPtrAriHeapDeallocate_unsigned_short______unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_AutoRtlReaderLock { _opaque: [u8; 0] }
@@ -269,9 +260,6 @@ pub struct StateManagerTelemetry { _opaque: [u8; 0] }
 pub struct StateRepository_Cache_Context_NoThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct StateRepository_Cache_Entity_PackageFamily_NoThrow { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct StateRepository_Cache_Entity_PackageUser_NoThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -282,9 +270,6 @@ pub struct StateRepository_Cache_Entity_User_NoThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct StateRepository_Cache_Key_NoThrow { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct StateRepository_Cache_Manager_NoThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct StateSpace { _opaque: [u8; 0] }

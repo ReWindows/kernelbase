@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 4 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 3 member(s).
 namespace StateRepository::Cache {
 class Context_NoThrow {
 public:
@@ -14,8 +14,5 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGAEAI@Z
     long GetField(unsigned short const *, unsigned int &);
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1Context_NoThrow@Cache@StateRepository@@QEAA@XZ
-    ~Context_NoThrow();
 };
 } // namespace StateRepository::Cache

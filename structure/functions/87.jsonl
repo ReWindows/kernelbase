@@ -1,5 +1,4 @@
 {"@id":"?GetPersistedRegKeyPath@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEAG@Z","symbol_ids":["?GetPersistedRegKeyPath@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEAG@Z","Common::StateSeparation::GetPersistedRegKeyPath"]}
-{"@id":"?GetUserKey@StateChangeNotification@@CAJPEBG_NPEAPEAUHKEY__@@@Z","symbol_ids":["?GetUserKey@StateChangeNotification@@CAJPEBG_NPEAPEAUHKEY__@@@Z"]}
 {"@id":"?LookupMoniker@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupMoniker@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","AppContainerRegistration::LookupMoniker"]}
 {"@id":"?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SAJPEBGKPEAPEAGPEAIPEAK12@Z","symbol_ids":["?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SAJPEBGKPEAPEAGPEAIPEAK12@Z","SettingValidator::ValidateSettingPathAndSplitInContainerPathAndValueName"]}
 {"@id":"AddTimeZoneRules","symbol_ids":["AddTimeZoneRules"]}
