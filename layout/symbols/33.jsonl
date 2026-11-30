@@ -86,7 +86,7 @@
 {"/rva":2160224,"/size":0,"/vaddr":6444611168,"@id":"??_C@_1CO@DOOLGFJJ@?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
 {"/rva":473824,"/size":0,"/vaddr":6442924768,"@id":"?PAL_FWResetIndicatedTupleInUse@Nfp@@YAKW4_tag_FW_TUPLE_COLLECTION_TYPE@@PEBG_K@Z"}
 {"/rva":63212,"/size":164,"/vaddr":6442514156,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
-{"/rva":2357200,"/size":0,"/vaddr":6444808144,"@id":"?g_lockUC@@3JA"}
+{"/rva":2357232,"/size":0,"/vaddr":6444808176,"@id":"?g_lockUC@@3JA"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"?sqlite3_win32_utf8_to_mbcs@@YAPEADPEBD@Z"}
 {"/rva":771328,"/size":128,"/vaddr":6443222272,"@id":"AllocConsole"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"BrCheckCallerIsAppContainer"}
@@ -126,7 +126,7 @@
 {"/rva":344512,"/size":176,"/vaddr":6442795456,"@id":"PathParseIconLocationW"}
 {"/rva":787872,"/size":64,"/vaddr":6443238816,"@id":"PathRemoveExtensionA"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"PolicyManager_GetExperiencePolicy_AllowScreenCapture"}
-{"/rva":2306945,"/size":0,"/vaddr":6444757889,"@id":"QueryPerformanceCounter"}
+{"/rva":2307009,"/size":0,"/vaddr":6444757953,"@id":"QueryPerformanceCounter"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"RIL_CloseUiccLogicalChannel"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"SHGetStockIconInfo"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"SampAcquireSamLockExclusive"}
@@ -251,4 +251,4 @@
 {"/procedure_size":6,"/rva":474800,"/size":6,"/vaddr":6442925744,"@id":"mmdDevGetInterfaceIdFromMMDevice"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_vmprintf"}
 {"/rva":503440,"/size":8,"/vaddr":6442954384,"@id":"time"}
-{"/rva":2251960,"/size":0,"/vaddr":6444702904,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":2252024,"/size":0,"/vaddr":6444702968,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLN"}

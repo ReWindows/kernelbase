@@ -91,7 +91,7 @@
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"?PAL_ServiceFreeTransientObjectSecurityAttribute@Nfp@@YAJPEAPEAU_SECURITY_ATTRIBUTES@@@Z"}
 {"/rva":509616,"/size":0,"/vaddr":6442960560,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserFree64@@YAXPEAKPEAPEAUHSTRING__@@@Z"}
 {"/rva":1605448,"/size":0,"/vaddr":6444056392,"@id":"AppIntegrityProcessCreationStop"}
-{"/rva":2357792,"/size":0,"/vaddr":6444808736,"@id":"BasepPriorityStateLock"}
+{"/rva":2357824,"/size":0,"/vaddr":6444808768,"@id":"BasepPriorityStateLock"}
 {"/procedure_size":6,"/rva":472672,"/size":6,"/vaddr":6442923616,"@id":"CM_Unregister_Notification"}
 {"/rva":473664,"/size":0,"/vaddr":6442924608,"@id":"CallNtPowerInformation"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"ConvertInterfaceIndexToLuid"}
@@ -142,7 +142,7 @@
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"TpmDisableAutoProvisioning"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"TpmResetAuthLockOut"}
 {"/procedure_size":6,"/rva":474800,"/size":6,"/vaddr":6442925744,"@id":"UiaDisconnectAllProviders"}
-{"/procedure_size":20,"/rva":982496,"/size":20,"/vaddr":6443433440,"@id":"UrlEscapeA"}
+{"/procedure_size":20,"/rva":982480,"/size":20,"/vaddr":6443433424,"@id":"UrlEscapeA"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WNetUseConnectionW"}
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"WinStationNameFromLogonIdA"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WlanSaveTemporaryProfile"}
@@ -216,7 +216,7 @@
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_ShellMessageBoxA"}
 {"/rva":509616,"/size":0,"/vaddr":6442960560,"@id":"ext_ms_win_wer_reporting_l1_1_1_WerStoreClose"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"glUniform1iv"}
-{"/rva":2354384,"/size":0,"/vaddr":6444805328,"@id":"gpServerNlsUserInfo"}
+{"/rva":2354416,"/size":0,"/vaddr":6444805360,"@id":"gpServerNlsUserInfo"}
 {"/procedure_size":6,"/rva":474736,"/size":6,"/vaddr":6442925680,"@id":"lineOpenA"}
 {"/rva":2425176,"/size":0,"/vaddr":6444876120,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLA"}
-{"/rva":2253480,"/size":0,"/vaddr":6444704424,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2253544,"/size":0,"/vaddr":6444704488,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}

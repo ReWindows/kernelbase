@@ -81,7 +81,7 @@
 {"/rva":845208,"/size":116,"/vaddr":6443296152,"@id":"?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIPEBX@Z"}
 {"/rva":475792,"/size":0,"/vaddr":6442926736,"@id":"?PackageFullNameFromId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBUPACKAGE_ID@@PEAIPEAG@Z"}
 {"/rva":281948,"/size":0,"/vaddr":6442732892,"@id":"?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_GATHER@@1@Z"}
-{"/rva":2356744,"/size":0,"/vaddr":6444807688,"@id":"?functions@BcryptLibrary@Common@@0PAP6A_JXZA"}
+{"/rva":2356776,"/size":0,"/vaddr":6444807720,"@id":"?functions@BcryptLibrary@Common@@0PAP6A_JXZA"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"AuthBrokerFreeClientContext"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"BackupEventLogA"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"CAIsCertTypeValid"}
@@ -123,7 +123,7 @@
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"SetupDiSetSelectedDriverW"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"SwDeviceClose"}
 {"/procedure_size":6,"/rva":474800,"/size":6,"/vaddr":6442925744,"@id":"UiaGetPatternProvider"}
-{"/procedure_size":21,"/rva":982528,"/size":21,"/vaddr":6443433472,"@id":"UrlUnescapeW#1"}
+{"/procedure_size":21,"/rva":982512,"/size":21,"/vaddr":6443433456,"@id":"UrlUnescapeW#1"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"WIMGetMountedImageInfo"}
 {"/rva":985184,"/size":0,"/vaddr":6443436128,"@id":"WTSLogoffSession"}
 {"/procedure_size":22,"/rva":985152,"/size":22,"/vaddr":6443436096,"@id":"WTSQueryUserConfigW"}
@@ -131,7 +131,7 @@
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WlanVMgrQueryCurrentScenariosInt"}
 {"/procedure_size":6,"/rva":475136,"/size":6,"/vaddr":6442926080,"@id":"WsCreateListener"}
 {"/rva":2350604,"/size":0,"/vaddr":6444801548,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUhwpgllohUwolzwUlyquivUznwGEUhwpgllohkxsOlyq@dloadsdktools"}
-{"/rva":2251456,"/size":0,"/vaddr":6444702400,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_feclient_encryptedfile_l1_1_0_dll"}
+{"/rva":2251520,"/size":0,"/vaddr":6444702464,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_feclient_encryptedfile_l1_1_0_dll"}
 {"/rva":1583088,"/size":0,"/vaddr":6444034032,"@id":"__imp_PssNtQuerySnapshot"}
 {"/rva":507282,"/size":12,"/vaddr":6442958226,"@id":"__imp_load_AreThereVisibleShutdownScriptsInternalWorker"}
 {"/rva":1770672,"/size":0,"/vaddr":6444221616,"@id":"adwData"}
@@ -213,4 +213,4 @@
 {"/procedure_size":6,"/rva":475456,"/size":6,"/vaddr":6442926400,"@id":"ldap_value_freeW"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_limit"}
 {"/procedure_size":6,"/rva":386208,"/size":6,"/vaddr":6442837152,"@id":"timeSetEvent"}
-{"/rva":2258480,"/size":0,"/vaddr":6444709424,"@id":"ext-ms-win-kernel32-appcompat-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2258544,"/size":0,"/vaddr":6444709488,"@id":"ext-ms-win-kernel32-appcompat-l1-1-0_NULL_THUNK_DATA_DLB"}

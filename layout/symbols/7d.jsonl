@@ -83,7 +83,7 @@
 {"/rva":2145424,"/size":0,"/vaddr":6444596368,"@id":"??_C@_19HHEIMCIC@?$AAU?$AAN?$AAC?$AA?2?$AA?$AA@"}
 {"/rva":1764200,"/size":0,"/vaddr":6444215144,"@id":"??_C@_1BO@PHKIBPOE@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAA?$AAp?$AAp?$AAD?$AAa?$AAt?$AAa?$AA?$AA@"}
 {"/rva":1613440,"/size":0,"/vaddr":6444064384,"@id":"??_C@_1EE@EEJOCBJK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?9?$AAe?$AAf?$AAs?$AAw?$AAr?$AAt?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9@"}
-{"/rva":2171216,"/size":0,"/vaddr":6444622160,"@id":"??_C@_1IE@NHFLLJPC@?$AAA?$AAB?$AAC?$AAD?$AAE?$AAF?$AAG?$AAH?$AAI?$AAJ?$AAK?$AAL?$AAM?$AAN?$AAO?$AAP?$AAQ?$AAR?$AAS?$AAT?$AAU?$AAV?$AAW?$AAX?$AAY?$AAZ?$AAa?$AAb?$AAc?$AAd?$AAe?$AAf@"}
+{"/rva":2171344,"/size":0,"/vaddr":6444622288,"@id":"??_C@_1IE@NHFLLJPC@?$AAA?$AAB?$AAC?$AAD?$AAE?$AAF?$AAG?$AAH?$AAI?$AAJ?$AAK?$AAL?$AAM?$AAN?$AAO?$AAP?$AAQ?$AAR?$AAS?$AAT?$AAU?$AAV?$AAW?$AAX?$AAY?$AAZ?$AAa?$AAb?$AAc?$AAd?$AAe?$AAf@"}
 {"/rva":819984,"/size":676,"/vaddr":6443270928,"@id":"?Commit@StateAtom@@QEAAJAEBVStateContainer@@PEBG@Z"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"?PAL_GetConsoleSessionInfo@Nfp@@YAXPEAKPEA_N@Z"}
 {"/rva":473824,"/size":0,"/vaddr":6442924768,"@id":"?RasSetPerConnectionProxy@@YAKPEAGPEAXKK@Z"}
@@ -101,7 +101,7 @@
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"EdpConsumerCredentialCreate"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"EfsReprotectFile"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"EnterprisePolicyManagerStore_DeleteVirtuallyDeletedHive"}
-{"/rva":2286277,"/size":0,"/vaddr":6444737221,"@id":"EventActivityIdControl#1"}
+{"/rva":2286341,"/size":0,"/vaddr":6444737285,"@id":"EventActivityIdControl#1"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"ExpandEnvironmentStringsForUserA"}
 {"/procedure_size":15,"/rva":978944,"/size":15,"/vaddr":6443429888,"@id":"GdipCreatePen1"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"GetClassNameW"}
@@ -133,7 +133,7 @@
 {"/procedure_size":6,"/rva":474800,"/size":6,"/vaddr":6442925744,"@id":"RegisterFormatEnumerator"}
 {"/rva":927200,"/size":16,"/vaddr":6443378144,"@id":"ResolveDelayLoadsFromDll"}
 {"/procedure_size":15,"/rva":980640,"/size":15,"/vaddr":6443431584,"@id":"SHKnownFolderFromCSIDL"}
-{"/rva":981888,"/size":32,"/vaddr":6443432832,"@id":"SHMapIDListToSystemImageListIndexAsync"}
+{"/rva":981872,"/size":32,"/vaddr":6443432816,"@id":"SHMapIDListToSystemImageListIndexAsync"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"SLDepositOfflineConfirmationId"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"SampDeReferenceContext"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"SampImpersonateClient"}

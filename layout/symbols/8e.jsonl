@@ -70,7 +70,7 @@
 {"/rva":1968760,"/size":0,"/vaddr":6444419704,"@id":"??_C@_0P@ONBNIPNM@DsWriteNgcKeyA?$AA@"}
 {"/rva":2152960,"/size":0,"/vaddr":6444603904,"@id":"??_C@_15LAPPICHD@?$AG4?$AG?0?$AA?$AA@"}
 {"/rva":1606680,"/size":0,"/vaddr":6444057624,"@id":"??_C@_19BGFLPPJ@?$AA?2?$AAP?$AAS?$AAR?$AA?$AA@"}
-{"/rva":2175432,"/size":0,"/vaddr":6444626376,"@id":"??_C@_1BG@HGEFIHHK@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAe?$AAd?$AA?$AA@"}
+{"/rva":2175464,"/size":0,"/vaddr":6444626408,"@id":"??_C@_1BG@HGEFIHHK@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAe?$AAd?$AA?$AA@"}
 {"/rva":1773328,"/size":0,"/vaddr":6444224272,"@id":"??_C@_1BI@DBBKDEHN@?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AAC?$AAa?$AAc?$AAh?$AAe?$AA?$AA@"}
 {"/rva":1599544,"/size":0,"/vaddr":6444050488,"@id":"??_C@_1CM@MDIPPOKJ@?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAC?$AAa?$AAc?$AAh?$AAe?$AAG?$AAe?$AAn?$AAe?$AAr?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":809440,"/size":0,"/vaddr":6443260384,"@id":"??_EStateManagerTelemetry@@UEAAPEAXI@Z"}
@@ -142,7 +142,7 @@
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"SpInfSourcePathFromHandle"}
 {"/procedure_size":4,"/rva":473072,"/size":4,"/vaddr":6442924016,"@id":"StrCmpLogicalW"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"TetheringStartSharingAsync"}
-{"/rva":2315470,"/size":0,"/vaddr":6444766414,"@id":"TraceEvent#1"}
+{"/rva":2315534,"/size":0,"/vaddr":6444766478,"@id":"TraceEvent#1"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"UnadviseHook"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WFDAcceptConnectRequestAndOpenSessionInt"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WFDGetVisibleDevicesInt"}
@@ -233,4 +233,4 @@
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"glCopyTextureCHROMIUM"}
 {"/rva":1290376,"/size":0,"/vaddr":6443741320,"@id":"iFirstDayOfWeek"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"vPrinterPropPages"}
-{"/rva":2259080,"/size":0,"/vaddr":6444710024,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259144,"/size":0,"/vaddr":6444710088,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLB"}

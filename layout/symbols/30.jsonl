@@ -79,8 +79,8 @@
 {"/rva":2123888,"/size":0,"/vaddr":6444574832,"@id":"??_C@_0P@HBKJCDFD@GetAddrInfoExA?$AA@"}
 {"/rva":2150848,"/size":0,"/vaddr":6444601792,"@id":"??_C@_15IBHEJGHO@?$AAm?$CB?$BD?$AA?$AA@"}
 {"/rva":2148240,"/size":0,"/vaddr":6444599184,"@id":"??_C@_19JCDANEFO@?$AAS?$AAy?$AAr?$AAc?$AA?$AA@"}
-{"/rva":2175512,"/size":0,"/vaddr":6444626456,"@id":"??_C@_1BK@EDEJHKAB@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAB?$AAe?$AAe?$AAp?$AA?$AA@"}
-{"/rva":2168584,"/size":0,"/vaddr":6444619528,"@id":"??_C@_1CC@BIMLKNED@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAS?$AAt?$AAa?$AAr?$AAt?$AAP?$AAa?$AAg?$AAe?$AA?$AA@"}
+{"/rva":2175544,"/size":0,"/vaddr":6444626488,"@id":"??_C@_1BK@EDEJHKAB@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAB?$AAe?$AAe?$AAp?$AA?$AA@"}
+{"/rva":2168552,"/size":0,"/vaddr":6444619496,"@id":"??_C@_1CC@BIMLKNED@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAS?$AAt?$AAa?$AAr?$AAt?$AAP?$AAa?$AAg?$AAe?$AA?$AA@"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"?CvGetDataSourceName@@YAJ_KPEAG0@Z"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"?DSInstanceFromNTDSAddrEx@@YAPEAU_DSA_RPC_INST@@PEAGP6APEAX_K@Z@Z"}
 {"/rva":260256,"/size":1320,"/vaddr":6442711200,"@id":"?GetUserProfileFolderPath@UserProfile@Common@@YAJW4PROFILE_FOLDER_ID@12@PEBGAEAVStringBuffer@2@@Z"}
@@ -117,7 +117,7 @@
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"HWND_UserSize"}
 {"/procedure_size":16,"/rva":473104,"/size":16,"/vaddr":6442924048,"@id":"IEGlobalCounterDecrement"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"IEInstallScope"}
-{"/rva":2298358,"/size":0,"/vaddr":6444749302,"@id":"InitializeSListHead"}
+{"/rva":2298422,"/size":0,"/vaddr":6444749366,"@id":"InitializeSListHead"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"Int_FwValidateAndMigrateSecurityDescriptor"}
 {"/rva":65408,"/size":1104,"/vaddr":6442516352,"@id":"Internal_EnumSystemLocales"}
 {"/rva":473824,"/size":0,"/vaddr":6442924768,"@id":"IsApplicationEligibleForPrelaunch"}
@@ -142,7 +142,7 @@
 {"/procedure_size":10,"/rva":474544,"/size":10,"/vaddr":6442925488,"@id":"SHCreateShellItemArrayFromDataObject"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"SHFillRectClr"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"SHGetDataFromIDListW"}
-{"/procedure_size":24,"/rva":982208,"/size":24,"/vaddr":6443433152,"@id":"SHMessageBoxCheckW"}
+{"/procedure_size":24,"/rva":982192,"/size":24,"/vaddr":6443433136,"@id":"SHMessageBoxCheckW"}
 {"/rva":440272,"/size":0,"/vaddr":6442891216,"@id":"SHSetDefaultDialogFont"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"SamrOpenAlias"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"SaslEnumerateProfilesA"}

@@ -234,4 +234,4 @@
 {"/rva":1779776,"/size":0,"/vaddr":6444230720,"@id":"s2359_buffer"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_column_count"}
 {"/procedure_size":39,"/rva":660904,"/size":39,"/vaddr":6443111848,"@id":"wil::details::lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >::~lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >"}
-{"/rva":2259728,"/size":0,"/vaddr":6444710672,"@id":"ext-ms-win-appxdeploymentclient-appxdeploy-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259792,"/size":0,"/vaddr":6444710736,"@id":"ext-ms-win-appxdeploymentclient-appxdeploy-l1-1-0_NULL_THUNK_DATA_DLB"}

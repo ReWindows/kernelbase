@@ -59,7 +59,7 @@
 {"/rva":2131144,"/size":0,"/vaddr":6444582088,"@id":"??_C@_0P@DDFOFKCM@RegLoadAppKeyW?$AA@"}
 {"/rva":1729456,"/size":0,"/vaddr":6444180400,"@id":"??_C@_0P@LGJDOLPD@TabbedTextOutW?$AA@"}
 {"/rva":1610528,"/size":0,"/vaddr":6444061472,"@id":"??_C@_1CK@PBHKFDKA@?$AAD?$AAe?$AAl?$AAe?$AAt?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AA?$AA@"}
-{"/rva":1762448,"/size":0,"/vaddr":6444213392,"@id":"??_C@_1HA@CKDJBFCM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAa?$AAp?$AAp?$AAm?$AAo?$AAd?$AAe?$AAl?$AA?9?$AAs?$AAt?$AAa?$AAt?$AAe?$AAr?$AAe?$AAp@"}
+{"/rva":1762336,"/size":0,"/vaddr":6444213280,"@id":"??_C@_1HA@CKDJBFCM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAa?$AAp?$AAp?$AAm?$AAo?$AAd?$AAe?$AAl?$AA?9?$AAs?$AAt?$AAa?$AAt?$AAe?$AAr?$AAe?$AAp@"}
 {"/rva":2164400,"/size":0,"/vaddr":6444615344,"@id":"??_C@_1NK@MLLNAMDE@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?5?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs?$AA?2@"}
 {"/rva":858352,"/size":116,"/vaddr":6443309296,"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"?GetEnterprisePolicyName@@YAJW4tagEnterprisePolicy@@PEAPEBG@Z"}
@@ -126,7 +126,7 @@
 {"/procedure_size":220,"/rva":140188,"/size":220,"/vaddr":6442591132,"@id":"TrustLabelAceHelpers::GetSystemStorageId"}
 {"/rva":977936,"/size":32,"/vaddr":6443428880,"@id":"UnicodeToMultiByte"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"UrlCacheRetrieveEntryFile"}
-{"/procedure_size":21,"/rva":982432,"/size":21,"/vaddr":6443433376,"@id":"UrlCombineA"}
+{"/procedure_size":21,"/rva":982416,"/size":21,"/vaddr":6443433360,"@id":"UrlCombineA"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"VaultGetInformation"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WFDLowPrivConfigureFirewallForSessionInt"}
 {"/procedure_size":20,"/rva":977520,"/size":20,"/vaddr":6443428464,"@id":"WSDGenerateFaultEx"}

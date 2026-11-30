@@ -26,7 +26,7 @@
 {"/rva":1755040,"/size":0,"/vaddr":6444205984,"@id":"??_C@_0BJ@DKDEBAPH@SetStoragePolicySettings?$AA@"}
 {"/rva":1958264,"/size":0,"/vaddr":6444409208,"@id":"??_C@_0BJ@EJPLFHC@SslComputeClientAuthHash?$AA@"}
 {"/rva":1873904,"/size":0,"/vaddr":6444324848,"@id":"??_C@_0BJ@ELMFDLLF@DnsGetQueryRetryTimeouts?$AA@"}
-{"/rva":1724080,"/size":0,"/vaddr":6444175024,"@id":"??_C@_0BJ@PCMGEHNJ@MsaUI_CloseClientContext?$AA@"}
+{"/rva":1724152,"/size":0,"/vaddr":6444175096,"@id":"??_C@_0BJ@PCMGEHNJ@MsaUI_CloseClientContext?$AA@"}
 {"/rva":1946528,"/size":0,"/vaddr":6444397472,"@id":"??_C@_0BK@BBKCPKKB@GetD3DFormatFromMFSubtype?$AA@"}
 {"/rva":1842056,"/size":0,"/vaddr":6444293000,"@id":"??_C@_0BK@BMPPCKFB@GetKeyDerivationInterface?$AA@"}
 {"/rva":2030072,"/size":0,"/vaddr":6444481016,"@id":"??_C@_0BK@ELNMBEOH@SetupDiOpenClassRegKeyExW?$AA@"}
@@ -69,7 +69,7 @@
 {"/rva":2152752,"/size":0,"/vaddr":6444603696,"@id":"??_C@_15EBNNMCMJ@?$AG3?$AGG?$AA?$AA@"}
 {"/rva":2151224,"/size":0,"/vaddr":6444602168,"@id":"??_C@_15OKPCBBEN@?$AAl?$AAn?$AA?$AA@"}
 {"/rva":2148360,"/size":0,"/vaddr":6444599304,"@id":"??_C@_17PMIHKLCO@?$AAn?$AAq?$AAo?$AA?$AA@"}
-{"/rva":2178528,"/size":0,"/vaddr":6444629472,"@id":"??_C@_1FA@NFDDCOIJ@?$AA?2?$AA?$HL?$AA1?$AAB?$AAD?$AA5?$AA1?$AAF?$AA8?$AAC?$AA?9?$AA8?$AAC?$AAF?$AAC?$AA?9?$AA4?$AA7?$AA0?$AA8?$AA?9?$AAA?$AA8?$AA8?$AAD?$AA?9?$AA5?$AA6?$AA9?$AA0?$AAD?$AAE@"}
+{"/rva":2178592,"/size":0,"/vaddr":6444629536,"@id":"??_C@_1FA@NFDDCOIJ@?$AA?2?$AA?$HL?$AA1?$AAB?$AAD?$AA5?$AA1?$AAF?$AA8?$AAC?$AA?9?$AA8?$AAC?$AAF?$AAC?$AA?9?$AA4?$AA7?$AA0?$AA8?$AA?9?$AAA?$AA8?$AA8?$AAD?$AA?9?$AA5?$AA6?$AA9?$AA0?$AAD?$AAE@"}
 {"/rva":147124,"/size":32,"/vaddr":6442598068,"@id":"?Free@GlobalHeap@Common@@SAXPEAX@Z"}
 {"/rva":473824,"/size":0,"/vaddr":6442924768,"@id":"?GetSerializedAuthBuffer@@YAJPEAXHPEAKPEAPEAE@Z"}
 {"/rva":473824,"/size":0,"/vaddr":6442924768,"@id":"?NcaGetConfig@@YAKPEAXW4NCA_CONFIG_@@0PEAK@Z"}
@@ -86,7 +86,7 @@
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"DsListDomainsInSiteW"}
 {"/procedure_size":6,"/rva":472944,"/size":6,"/vaddr":6442923888,"@id":"EaDeleteAggregation"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"EapHostPeerQueryUserBlobFromCredentialInputFields"}
-{"/rva":2286533,"/size":0,"/vaddr":6444737477,"@id":"EventWrite#1"}
+{"/rva":2286597,"/size":0,"/vaddr":6444737541,"@id":"EventWrite#1"}
 {"/rva":977776,"/size":0,"/vaddr":6443428720,"@id":"FaxConnectFaxServerW"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"GdipAlloc"}
 {"/rva":977136,"/size":0,"/vaddr":6443428080,"@id":"GetCatalogObject"}
@@ -111,7 +111,7 @@
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"PathIsExe"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"PeerCollabQueryContactData"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"PeerGroupCloseDirectConnection"}
-{"/rva":2169528,"/size":0,"/vaddr":6444620472,"@id":"PreCallback"}
+{"/rva":2169544,"/size":0,"/vaddr":6444620488,"@id":"PreCallback"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"PropVariantGetElementCount"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"ProxyHelperGetProxyEventInformation"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"RIL_GetNumberOfModems"}

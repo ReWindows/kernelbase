@@ -68,12 +68,12 @@
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"?CvSetDataSourceName@@YAJ_KPEAG@Z"}
 {"/rva":473824,"/size":0,"/vaddr":6442924768,"@id":"?RegWinStationQueryExW@@YAJPEAGPEAU_WINSTATIONCONFIG2W@@K@Z"}
 {"/rva":2359392,"/size":0,"/vaddr":6444810336,"@id":"?g_wil_details_internalGetFeatureEnabledState@@3P6A?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@ZEA"}
-{"/rva":2357824,"/size":0,"/vaddr":6444808768,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ@4PAGA"}
+{"/rva":2357856,"/size":0,"/vaddr":6444808800,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ@4PAGA"}
 {"/rva":472912,"/size":0,"/vaddr":6442923856,"@id":"AcmEngineApply"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"AssocMakeApplicationByKeyW"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"AvTaskIndexYield"}
-{"/rva":2357024,"/size":0,"/vaddr":6444807968,"@id":"BasePrivatenamespaceLock"}
-{"/rva":2175360,"/size":0,"/vaddr":6444626304,"@id":"BasepMmHighMemoryConditionEventName"}
+{"/rva":2357056,"/size":0,"/vaddr":6444808000,"@id":"BasePrivatenamespaceLock"}
+{"/rva":2175344,"/size":0,"/vaddr":6444626288,"@id":"BasepMmHighMemoryConditionEventName"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"ClearTheme"}
 {"/procedure_size":21,"/rva":983344,"/size":21,"/vaddr":6443434288,"@id":"CoInternetCombineUrlEx"}
 {"/rva":27368,"/size":216,"/vaddr":6442478312,"@id":"ConsoleCreateHandle"}

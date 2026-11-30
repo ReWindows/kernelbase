@@ -61,7 +61,7 @@
 {"/rva":1683728,"/size":0,"/vaddr":6444134672,"@id":"??_C@_0CI@NDGHOHNF@ParseConstrainedModeWNFNotificat@"}
 {"/rva":1671960,"/size":0,"/vaddr":6444122904,"@id":"??_C@_0CN@DFAPCEHI@GetAppExecutionAliasApplicationU@"}
 {"/rva":1692040,"/size":0,"/vaddr":6444142984,"@id":"??_C@_0CO@KJIMJMCK@FinalizeExclusiveResourceForPack@"}
-{"/rva":1764744,"/size":0,"/vaddr":6444215688,"@id":"??_C@_0DA@LGMHGBLB@onecore?2base?2appmodel?2common?2cry@"}
+{"/rva":1764752,"/size":0,"/vaddr":6444215696,"@id":"??_C@_0DA@LGMHGBLB@onecore?2base?2appmodel?2common?2cry@"}
 {"/rva":1659600,"/size":0,"/vaddr":6444110544,"@id":"??_C@_0DF@DNEPFHKK@STORAGE_CreateStorageItemFromPat@"}
 {"/rva":1700384,"/size":0,"/vaddr":6444151328,"@id":"??_C@_0L@DEHMOCAD@GdiEntry12?$AA@"}
 {"/rva":1848768,"/size":0,"/vaddr":6444299712,"@id":"??_C@_0L@DIGJDNAO@CACountCAs?$AA@"}
@@ -109,7 +109,7 @@
 {"/procedure_size":6,"/rva":473440,"/size":6,"/vaddr":6442924384,"@id":"LsGetReverseLsimethods"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"LsaICallPackage"}
 {"/procedure_size":15,"/rva":983024,"/size":15,"/vaddr":6443433968,"@id":"MQCreateCursor"}
-{"/rva":2351400,"/size":0,"/vaddr":6444802344,"@id":"Microsoft_Windows_Diagnosis_PCWEnableBits"}
+{"/rva":2351440,"/size":0,"/vaddr":6444802384,"@id":"Microsoft_Windows_Diagnosis_PCWEnableBits"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"MsiEnumRelatedProductsW"}
 {"/rva":980064,"/size":0,"/vaddr":6443431008,"@id":"NgcGetEventInterface"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"NtdsaiUpdateKrbtgtAccounts"}
@@ -121,7 +121,7 @@
 {"/procedure_size":15,"/rva":474224,"/size":15,"/vaddr":6442925168,"@id":"RpcBindingVectorFree"}
 {"/procedure_size":6,"/rva":472720,"/size":6,"/vaddr":6442923664,"@id":"RtlAsn1DecodeAndAllocate"}
 {"/rva":15196,"/size":52,"/vaddr":6442466140,"@id":"RtlpGetLastBias"}
-{"/rva":982160,"/size":0,"/vaddr":6443433104,"@id":"SHDefWindowProc"}
+{"/rva":982144,"/size":0,"/vaddr":6443433088,"@id":"SHDefWindowProc"}
 {"/rva":931344,"/size":60,"/vaddr":6443382288,"@id":"SetFileApisToANSI"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"SetUrlCacheGroupAttributeA"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"SetWindowLongA"}
@@ -223,5 +223,5 @@
 {"/procedure_size":23,"/rva":983568,"/size":23,"/vaddr":6443434512,"@id":"shutdown"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_create_function"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"ualstrcmpiW"}
-{"/rva":2252576,"/size":0,"/vaddr":6444703520,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":2253256,"/size":0,"/vaddr":6444704200,"@id":"ext-ms-win-kernelbase-processthread-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2252640,"/size":0,"/vaddr":6444703584,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2253320,"/size":0,"/vaddr":6444704264,"@id":"ext-ms-win-kernelbase-processthread-l1-1-0_NULL_THUNK_DATA_DLN"}

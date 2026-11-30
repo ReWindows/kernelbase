@@ -69,7 +69,7 @@
 {"/rva":2150816,"/size":0,"/vaddr":6444601760,"@id":"??_C@_15FMKGINGC@?$AAm?$AAg?$AA?$AA@"}
 {"/rva":2151552,"/size":0,"/vaddr":6444602496,"@id":"??_C@_15MBPGPJGH@?$AF?$OA?$AF?$LM?$AA?$AA@"}
 {"/rva":2153568,"/size":0,"/vaddr":6444604512,"@id":"??_C@_15NECHBLIG@?$PM?$KI?$AGI?$AA?$AA@"}
-{"/rva":2176472,"/size":0,"/vaddr":6444627416,"@id":"??_C@_1DG@LEAFODHN@?$AAA?$AAp?$AAp?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAU?$AAs?$AAe?$AAr?$AAS?$AAe?$AAp?$AAa?$AAr?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":2176376,"/size":0,"/vaddr":6444627320,"@id":"??_C@_1DG@LEAFODHN@?$AAA?$AAp?$AAp?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAU?$AAs?$AAe?$AAr?$AAS?$AAe?$AAp?$AAa?$AAr?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":472656,"/size":16,"/vaddr":6442923600,"@id":"?CDPCreateUuid@@YA?AU_GUID@@XZ"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"?CStdAsyncStubBuffer_AddRef@@YAKPEAUIRpcStubBuffer@@@Z"}
 {"/rva":51808,"/size":0,"/vaddr":6442502752,"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"}
@@ -137,8 +137,8 @@
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WebCreateStaticResolverCacheEntry"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"WebSocketBeginServerHandshake"}
 {"/procedure_size":6,"/rva":475136,"/size":6,"/vaddr":6442926080,"@id":"WsSendMessage"}
-{"/rva":2251712,"/size":0,"/vaddr":6444702656,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}
-{"/rva":2319488,"/size":0,"/vaddr":6444770432,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":2251776,"/size":0,"/vaddr":6444702720,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}
+{"/rva":2319552,"/size":0,"/vaddr":6444770496,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":2350560,"/size":0,"/vaddr":6444801504,"@id":"__hmod__ext_ms_win_winrt_device_access_l1_1_0_dll"}
 {"/rva":2425984,"/size":0,"/vaddr":6444876928,"@id":"__imp_BasepReleaseSxsCreateProcessUtilityStruct"}
 {"/rva":2426168,"/size":0,"/vaddr":6444877112,"@id":"__imp_ResourceManagerQueueIsResourceReference"}

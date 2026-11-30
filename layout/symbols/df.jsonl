@@ -62,7 +62,7 @@
 {"/rva":1751200,"/size":0,"/vaddr":6444202144,"@id":"??_C@_0CG@EPGEDDLG@SHELL32_SimpleRatingToFilterCond@"}
 {"/rva":2025080,"/size":0,"/vaddr":6444476024,"@id":"??_C@_0CG@MDHPINIE@GetScheduledDiagnosticsExecution@"}
 {"/rva":1821760,"/size":0,"/vaddr":6444272704,"@id":"??_C@_0CH@DGJPHOCA@api?9ms?9win?9devices?9swdevice?9l1?91@"}
-{"/rva":1674728,"/size":0,"/vaddr":6444125672,"@id":"??_C@_0CH@GIOPFAIK@GetDeploymentVolumeFlagsForPacka@"}
+{"/rva":1674576,"/size":0,"/vaddr":6444125520,"@id":"??_C@_0CH@GIOPFAIK@GetDeploymentVolumeFlagsForPacka@"}
 {"/rva":1835528,"/size":0,"/vaddr":6444286472,"@id":"??_C@_0CI@IGLEHFMM@EnumVisibilityByPackageFullNameI@"}
 {"/rva":1867768,"/size":0,"/vaddr":6444318712,"@id":"??_C@_0CN@PGNBEJDL@DeviceCredentialMgrUpdateAuthent@"}
 {"/rva":1991872,"/size":0,"/vaddr":6444442816,"@id":"??_C@_0EF@JIDJGEJK@PolicyManager_GetDeviceLockPolic@"}
@@ -72,7 +72,7 @@
 {"/rva":1732744,"/size":0,"/vaddr":6444183688,"@id":"??_C@_0M@JAOKBFKC@CloseWindow?$AA@"}
 {"/rva":1954896,"/size":0,"/vaddr":6444405840,"@id":"??_C@_0M@LNBBMCMO@DMOGetTypes?$AA@"}
 {"/rva":1697632,"/size":0,"/vaddr":6444148576,"@id":"??_C@_0N@BDFGCEOP@SetTextAlign?$AA@"}
-{"/rva":2176232,"/size":0,"/vaddr":6444627176,"@id":"??_C@_0N@DAEEAGFM@QueueUserAPC?$AA@"}
+{"/rva":2176264,"/size":0,"/vaddr":6444627208,"@id":"??_C@_0N@DAEEAGFM@QueueUserAPC?$AA@"}
 {"/rva":1839632,"/size":0,"/vaddr":6444290576,"@id":"??_C@_0N@FEMEOBP@Bcp47IsValid?$AA@"}
 {"/rva":2045984,"/size":0,"/vaddr":6444496928,"@id":"??_C@_0N@KKNKBNPC@Tbsi_ShaHash?$AA@"}
 {"/rva":1931528,"/size":0,"/vaddr":6444382472,"@id":"??_C@_0N@KPLEABFO@KRShowKeyMgr?$AA@"}
@@ -244,4 +244,4 @@
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"glUniform2fv"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"glUniform2i"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_profile"}
-{"/rva":2259240,"/size":0,"/vaddr":6444710184,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259304,"/size":0,"/vaddr":6444710248,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}

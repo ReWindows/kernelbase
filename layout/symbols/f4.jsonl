@@ -40,7 +40,7 @@
 {"/rva":2065952,"/size":0,"/vaddr":6444516896,"@id":"??_C@_0BK@OJEFNPCM@SetPoolThreadBasePriority?$AA@"}
 {"/rva":2106672,"/size":0,"/vaddr":6444557616,"@id":"??_C@_0BL@CDPAEOID@sqlite3_compileoption_used?$AA@"}
 {"/rva":1925728,"/size":0,"/vaddr":6444376672,"@id":"??_C@_0BL@IDDKHBMP@MimeOleCreateVirtualStream?$AA@"}
-{"/rva":1652040,"/size":0,"/vaddr":6444102984,"@id":"??_C@_0BL@LEIGFGOI@DisplayConfigGetDeviceInfo?$AA@"}
+{"/rva":1651928,"/size":0,"/vaddr":6444102872,"@id":"??_C@_0BL@LEIGFGOI@DisplayConfigGetDeviceInfo?$AA@"}
 {"/rva":1905704,"/size":0,"/vaddr":6444356648,"@id":"??_C@_0BL@LIPBKMNC@FwCountGlobalOpenPortRules?$AA@"}
 {"/rva":1660680,"/size":0,"/vaddr":6444111624,"@id":"??_C@_0BL@NHELELLH@STORAGE_SHFreeNameMappings?$AA@"}
 {"/rva":2041880,"/size":0,"/vaddr":6444492824,"@id":"??_C@_0BM@MNICHCKC@SrpInheritEnterpriseContext?$AA@"}
@@ -131,7 +131,7 @@
 {"/rva":97884,"/size":116,"/vaddr":6442548828,"@id":"NlsGetCodePageFromLocale"}
 {"/procedure_size":6,"/rva":977168,"/size":6,"/vaddr":6443428112,"@id":"OleCreatePictureIndirect"}
 {"/procedure_size":403,"/rva":782888,"/size":403,"/vaddr":6443233832,"@id":"PathMatchSingleSpec"}
-{"/rva":2356976,"/size":0,"/vaddr":6444807920,"@id":"PcwDevice"}
+{"/rva":2357008,"/size":0,"/vaddr":6444807952,"@id":"PcwDevice"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"PeerIdentityGetXML"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"PowerSettingRegisterNotification"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"ReadCabinetState"}
@@ -143,7 +143,7 @@
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"StretchBlt"}
 {"/procedure_size":6,"/rva":472912,"/size":6,"/vaddr":6442923856,"@id":"TF_SetShowFloatingStatus"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"ToplIterGetObject"}
-{"/rva":2315543,"/size":0,"/vaddr":6444766487,"@id":"TraceMessageVa#1"}
+{"/rva":2315607,"/size":0,"/vaddr":6444766551,"@id":"TraceMessageVa#1"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"VaultAddItem"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WFDDiscoverDevicesExInt"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WFDLowPrivOpenHandleInt"}

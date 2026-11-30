@@ -78,8 +78,8 @@
 {"/rva":2149736,"/size":0,"/vaddr":6444600680,"@id":"??_C@_1DI@NCBGGCBD@?$AA?2?$AAN?$AAl?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AAe?$AA?2?$AAA?$AAl?$AAt?$AAe?$AAr?$AAn?$AAa?$AAt?$AAe?$AA?5?$AAS?$AAo?$AAr?$AAt?$AAs?$AA?$AA@"}
 {"/rva":2168064,"/size":0,"/vaddr":6444619008,"@id":"??_C@_1LI@CBMFGPAL@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?5?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs?$AA?2@"}
 {"/rva":472912,"/size":0,"/vaddr":6442923856,"@id":"?DiscoveryAsync@@YAJPEAXPEBG1KP6AX0J1111@Z@Z"}
-{"/rva":2356704,"/size":0,"/vaddr":6444807648,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDXZEA"}
-{"/rva":2357608,"/size":0,"/vaddr":6444808552,"@id":"?wrapper@?1??Instance@StateManagerTelemetry@@KAPEAV2@XZ@4V?$static_lazy@VStateManagerTelemetry@@@details@wil@@A"}
+{"/rva":2356736,"/size":0,"/vaddr":6444807680,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDXZEA"}
+{"/rva":2357640,"/size":0,"/vaddr":6444808584,"@id":"?wrapper@?1??Instance@StateManagerTelemetry@@KAPEAV2@XZ@4V?$static_lazy@VStateManagerTelemetry@@@details@wil@@A"}
 {"/rva":917968,"/size":384,"/vaddr":6443368912,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"AppCacheGetManifestUrl"}
 {"/rva":668272,"/size":160,"/vaddr":6443119216,"@id":"BaseCheckAppcompatCacheEx"}
@@ -137,7 +137,7 @@
 {"/rva":472912,"/size":0,"/vaddr":6442923856,"@id":"SwitchAADLinkedEnrollment"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"TakeOwnershipOnFolder"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"TetheringSetPrivateConnectionSettings"}
-{"/rva":2315506,"/size":0,"/vaddr":6444766450,"@id":"TraceMessage#1"}
+{"/rva":2315570,"/size":0,"/vaddr":6444766514,"@id":"TraceMessage#1"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"UnregisterNowPlayingSessionManagerFactory"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"WsFreeChannel"}
 {"/procedure_size":6,"/rva":475136,"/size":6,"/vaddr":6442926080,"@id":"WsWriteEnvelopeEnd"}

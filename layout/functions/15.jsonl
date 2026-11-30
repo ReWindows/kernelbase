@@ -17,7 +17,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":784576,"/size":48,"@id":"PathIsUNCA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353312,"/size":96,"@id":"RegCreateKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499488,"/size":220,"@id":"RegLoadKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":982128,"/size":32,"@id":"SHAnsiToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":982112,"/size":32,"@id":"SHAnsiToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694992,"/size":32,"@id":"SHRegDeleteEmptyUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808544,"/size":224,"@id":"SetRoamingLastObservedChangeTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474768,"/size":15,"@id":"UiaIAccessibleFromProvider"}

@@ -75,7 +75,7 @@
 {"/rva":275460,"/size":0,"/vaddr":6442726404,"@id":"?GetChars@Base64Encoding@Common@@SAJPEBEKPEAEKPEAK@Z"}
 {"/rva":258120,"/size":0,"/vaddr":6442709064,"@id":"?GetDevelopmentMode@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAH@Z"}
 {"/rva":811500,"/size":184,"/vaddr":6443262444,"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"}
-{"/rva":2356960,"/size":0,"/vaddr":6444807904,"@id":"?packageIdSize@Globals@ARI@@2IA"}
+{"/rva":2356992,"/size":0,"/vaddr":6444807936,"@id":"?packageIdSize@Globals@ARI@@2IA"}
 {"/rva":2146640,"/size":0,"/vaddr":6444597584,"@id":"AppModelPackageStatusGetFailed"}
 {"/rva":862608,"/size":288,"/vaddr":6443313552,"@id":"AppXUpdatePackageCapabilities"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"AuthBrokerSetThreadClientContext"}
@@ -83,7 +83,7 @@
 {"/rva":182808,"/size":300,"/vaddr":6442633752,"@id":"BaseRegGetUserAndMachineClass"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"CAFindCertTypeByName"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"CLSIDFromProgID"}
-{"/rva":2282190,"/size":0,"/vaddr":6444733134,"@id":"CloseThreadpoolWork"}
+{"/rva":2282254,"/size":0,"/vaddr":6444733198,"@id":"CloseThreadpoolWork"}
 {"/procedure_size":6,"/rva":474832,"/size":6,"/vaddr":6442925776,"@id":"CommandLineToArgvW"}
 {"/rva":474592,"/size":0,"/vaddr":6442925536,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CryptAcquireCertificatePrivateKey"}
@@ -212,6 +212,6 @@
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"glGetVertexAttribfv"}
 {"/rva":472736,"/size":0,"/vaddr":6442923680,"@id":"glIsProgram"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"glStencilOpSeparate"}
-{"/rva":2356896,"/size":0,"/vaddr":6444807840,"@id":"gpMACCPHashN"}
+{"/rva":2356928,"/size":0,"/vaddr":6444807872,"@id":"gpMACCPHashN"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"pSetupStringTableStringFromId"}
 {"/rva":1290632,"/size":0,"/vaddr":6443741576,"@id":"s1159"}

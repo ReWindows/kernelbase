@@ -49,7 +49,7 @@
 {"/rva":1807752,"/size":0,"/vaddr":6444258696,"@id":"??_C@_0CH@FLDHLIJG@ext?9ms?9win?9casting?9receiver?9l1?91@"}
 {"/rva":1793216,"/size":0,"/vaddr":6444244160,"@id":"??_C@_0CI@LAGOHEFF@ext?9ms?9win?9rtcore?9ntuser?9dpi?9l1?9@"}
 {"/rva":1989776,"/size":0,"/vaddr":6444440720,"@id":"??_C@_0CP@MOKLHDJB@PolicyManager_IsPolicySetByMobil@"}
-{"/rva":2173184,"/size":0,"/vaddr":6444624128,"@id":"??_C@_0DN@KBALCDPG@WER?1CrashAPI?3?$CFu?3?5ERROR?5RtlInitUn@"}
+{"/rva":2173352,"/size":0,"/vaddr":6444624296,"@id":"??_C@_0DN@KBALCDPG@WER?1CrashAPI?3?$CFu?3?5ERROR?5RtlInitUn@"}
 {"/rva":2042808,"/size":0,"/vaddr":6444493752,"@id":"??_C@_0O@EHBDMEKK@LocalAliasGet?$AA@"}
 {"/rva":2084464,"/size":0,"/vaddr":6444535408,"@id":"??_C@_0O@MEODJACP@WerpAuxmdFree?$AA@"}
 {"/rva":1960680,"/size":0,"/vaddr":6444411624,"@id":"??_C@_0P@IODKEJBL@I_NetLogonFree?$AA@"}
@@ -85,7 +85,7 @@
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"EdpGetContextForPackageFullName"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"EdpGetFilePathsForDataObject"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"EnumFontFamiliesExA"}
-{"/rva":2356916,"/size":0,"/vaddr":6444807860,"@id":"ExeNameInitialized"}
+{"/rva":2356948,"/size":0,"/vaddr":6444807892,"@id":"ExeNameInitialized"}
 {"/procedure_size":12,"/rva":440272,"/size":12,"/vaddr":6442891216,"@id":"FWFreeFirewallRule"}
 {"/procedure_size":15,"/rva":978864,"/size":15,"/vaddr":6443429808,"@id":"GdipCreateFromHDC"}
 {"/procedure_size":6,"/rva":473120,"/size":6,"/vaddr":6442924064,"@id":"GdipMultiplyWorldTransform"}
@@ -137,7 +137,7 @@
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"WsFreeHeap"}
 {"/rva":295176,"/size":88,"/vaddr":6442746120,"@id":"_PrivCopyOffloadStatus"}
 {"/rva":2350612,"/size":0,"/vaddr":6444801556,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUhsvooUkfyorhsvwUwolzwUlyquivUznwGEUhsvookxsOlyq@dloadshell"}
-{"/rva":2357408,"/size":0,"/vaddr":6444808352,"@id":"__dllonexit_data"}
+{"/rva":2357440,"/size":0,"/vaddr":6444808384,"@id":"__dllonexit_data"}
 {"/rva":1585760,"/size":0,"/vaddr":6444036704,"@id":"__imp_DbgUiGetThreadDebugObject"}
 {"/rva":1586232,"/size":0,"/vaddr":6444037176,"@id":"__imp_RtlCharToInteger"}
 {"/rva":1583992,"/size":0,"/vaddr":6444034936,"@id":"__imp_RtlGetGroupSecurityDescriptor"}

@@ -88,7 +88,7 @@
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"AuditEnumerateCategories"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"BCryptEnumContextFunctionProviders"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"BCryptSecretAgreement"}
-{"/rva":2358960,"/size":0,"/vaddr":6444809904,"@id":"BaseDataFileHandleTable"}
+{"/rva":2358992,"/size":0,"/vaddr":6444809936,"@id":"BaseDataFileHandleTable"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"CACountCertTypes"}
 {"/procedure_size":6,"/rva":472672,"/size":6,"/vaddr":6442923616,"@id":"CM_Delete_Class_Key"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CertEnumCRLsInStore"}
@@ -137,13 +137,13 @@
 {"/rva":451232,"/size":272,"/vaddr":6442902176,"@id":"SHRegEnumUSValueW"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"SHUpdateImageW"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"SampGetUserAccountControlComputed"}
-{"/rva":2314359,"/size":0,"/vaddr":6444765303,"@id":"StartThreadpoolIo"}
+{"/rva":2314423,"/size":0,"/vaddr":6444765367,"@id":"StartThreadpoolIo"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"StmReduceSize"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"TpmManufacturerId_From_TpmVersionInfo"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"WIMCloseHandle"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"WSPFreeBuffer"}
 {"/rva":665584,"/size":64,"/vaddr":6443116528,"@id":"WaitForMachinePolicyForegroundProcessingInternal"}
-{"/rva":2317988,"/size":0,"/vaddr":6444768932,"@id":"WakeByAddressSingle"}
+{"/rva":2318052,"/size":0,"/vaddr":6444768996,"@id":"WakeByAddressSingle"}
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"WinStationGetAllUserSessions"}
 {"/procedure_size":6,"/rva":475136,"/size":6,"/vaddr":6442926080,"@id":"WsWriteArray"}
 {"/rva":2426064,"/size":0,"/vaddr":6444877008,"@id":"__imp_BasepReleaseAppXContext"}

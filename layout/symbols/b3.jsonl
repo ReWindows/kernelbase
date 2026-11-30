@@ -85,7 +85,7 @@
 {"/rva":498400,"/size":160,"/vaddr":6442949344,"@id":"BasepInitializeFindFileHandle"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"CanonicalizedComparePropVal"}
 {"/rva":117184,"/size":64,"/vaddr":6442568128,"@id":"CharNextA#1"}
-{"/rva":2351656,"/size":0,"/vaddr":6444802600,"@id":"ConsoleIsConsoleApplication"}
+{"/rva":2351688,"/size":0,"/vaddr":6444802632,"@id":"ConsoleIsConsoleApplication"}
 {"/procedure_size":10,"/rva":474624,"/size":10,"/vaddr":6442925568,"@id":"CreateOutlookApp"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"CredUIStoreSSOCredW"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CryptFormatObject"}
@@ -124,7 +124,7 @@
 {"/procedure_size":28,"/rva":897152,"/size":28,"/vaddr":6443348096,"@id":"ReservedForLocalUse::PackageListEntry::PopPackageEntry"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"SCardSetAttrib"}
 {"/rva":474544,"/size":0,"/vaddr":6442925488,"@id":"SHAnsiToUnicodeCPAlloc"}
-{"/procedure_size":10,"/rva":981760,"/size":10,"/vaddr":6443432704,"@id":"SHCreateSessionKey"}
+{"/procedure_size":10,"/rva":981744,"/size":10,"/vaddr":6443432688,"@id":"SHCreateSessionKey"}
 {"/procedure_size":6,"/rva":977168,"/size":6,"/vaddr":6443428112,"@id":"SafeArrayGetLBound"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"SampReplaceUserLogonHours"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"SetState"}

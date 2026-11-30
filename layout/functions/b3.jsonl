@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":341920,"/size":192,"@id":"PathFindFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190288,"/size":48,"@id":"RegOpenKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":897152,"/size":28,"@id":"ReservedForLocalUse::PackageListEntry::PopPackageEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981760,"/size":10,"@id":"SHCreateSessionKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981744,"/size":10,"@id":"SHCreateSessionKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":763008,"/size":24,"@id":"SetUserGeoName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506787,"/size":12,"@id":"__imp_load_GetCurrentActCtxWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510758,"/size":14,"@id":"__imp_load_PerfRegQueryValue"}

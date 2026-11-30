@@ -111,7 +111,7 @@
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"HSTRING_UserUnmarshal64"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"HttpOpenRequestW"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"IECompatLogFileDownload"}
-{"/rva":2298076,"/size":0,"/vaddr":6444749020,"@id":"InitializeConditionVariable"}
+{"/rva":2298140,"/size":0,"/vaddr":6444749084,"@id":"InitializeConditionVariable"}
 {"/rva":512160,"/size":78,"/vaddr":6442963104,"@id":"IsAppxValidatePackagesPresent"}
 {"/procedure_size":6,"/rva":472928,"/size":6,"/vaddr":6442923872,"@id":"JetDefragment3A"}
 {"/procedure_size":6,"/rva":472928,"/size":6,"/vaddr":6442923872,"@id":"JetUpdate"}
@@ -125,7 +125,7 @@
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"PhysicalRectFromRelativeRectWithScales"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"PreRegisterPackageImplementation"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"QOSSetFlow"}
-{"/rva":2306663,"/size":0,"/vaddr":6444757607,"@id":"QueryDepthSList"}
+{"/rva":2306727,"/size":0,"/vaddr":6444757671,"@id":"QueryDepthSList"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"RIL_GetPSMediaConfiguration"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"RangeMapWrite"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"RegSetLicensePolicyID"}
@@ -146,7 +146,7 @@
 {"/rva":808976,"/size":208,"/vaddr":6443259920,"@id":"UnregisterStateChangeNotification"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WFDQueryPropertyInt"}
 {"/procedure_size":4,"/rva":473072,"/size":4,"/vaddr":6442924016,"@id":"WSCUnInstallNameSpace"}
-{"/rva":2251104,"/size":0,"/vaddr":6444702048,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_datetime_l1_1_0_dll"}
+{"/rva":2251168,"/size":0,"/vaddr":6444702112,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_datetime_l1_1_0_dll"}
 {"/rva":2424968,"/size":0,"/vaddr":6444875912,"@id":"__imp_BaseRegGetVersion"}
 {"/rva":1585424,"/size":0,"/vaddr":6444036368,"@id":"__imp_NtSetContextThread"}
 {"/rva":1585016,"/size":0,"/vaddr":6444035960,"@id":"__imp_NtSetTimerEx"}

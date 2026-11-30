@@ -68,7 +68,7 @@
 {"/rva":1805608,"/size":0,"/vaddr":6444256552,"@id":"??_C@_0DA@DDGBKMGK@ext?9ms?9win?9core?9resourcepolicyse@"}
 {"/rva":1865816,"/size":0,"/vaddr":6444316760,"@id":"??_C@_0DA@IDFADHFH@ForceCalDavCollectionsListRefres@"}
 {"/rva":2110024,"/size":0,"/vaddr":6444560968,"@id":"??_C@_0DC@EDAMENBF@WinStationRegisterCurrentSession@"}
-{"/rva":2170976,"/size":0,"/vaddr":6444621920,"@id":"??_C@_0DI@CKHFIBJF@WER?1CrashAPI?3?$CFu?3?5ERROR?5Could?5not@"}
+{"/rva":2170872,"/size":0,"/vaddr":6444621816,"@id":"??_C@_0DI@CKHFIBJF@WER?1CrashAPI?3?$CFu?3?5ERROR?5Could?5not@"}
 {"/rva":2166104,"/size":0,"/vaddr":6444617048,"@id":"??_C@_0DM@PEEIHHIN@onecore?2base?2appmodel?2runtime?2sr@"}
 {"/rva":1989984,"/size":0,"/vaddr":6444440928,"@id":"??_C@_0EA@JOMPBFHK@PolicyManager_GetWiFiPolicy_Allo@"}
 {"/rva":1993360,"/size":0,"/vaddr":6444444304,"@id":"??_C@_0EC@LGFBNFHC@EnterprisePolicyManagerStore_Get@"}

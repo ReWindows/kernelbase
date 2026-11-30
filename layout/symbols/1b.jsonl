@@ -120,11 +120,11 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"RegisterDefaultTheme"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"RegisterMiscControls"}
 {"/procedure_size":6,"/rva":474800,"/size":6,"/vaddr":6442925744,"@id":"RemoveDNTExceptionFromCache"}
-{"/procedure_size":16,"/rva":981840,"/size":16,"/vaddr":6443432784,"@id":"SHGetFolderPathW#1"}
+{"/procedure_size":16,"/rva":981824,"/size":16,"/vaddr":6443432768,"@id":"SHGetFolderPathW#1"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"SamIFree_SAMPR_ENUMERATION_BUFFER"}
 {"/procedure_size":11,"/rva":474336,"/size":11,"/vaddr":6442925280,"@id":"SampLogPrint"}
 {"/rva":370000,"/size":208,"/vaddr":6442820944,"@id":"SetEnvironmentStringsW"}
-{"/rva":2312240,"/size":0,"/vaddr":6444763184,"@id":"SetEventWhenCallbackReturns"}
+{"/rva":2312304,"/size":0,"/vaddr":6444763248,"@id":"SetEventWhenCallbackReturns"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"SpFileQueueGetFlags"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"StackWalk64"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"TraceRegisterExW"}

@@ -95,7 +95,7 @@
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"DevObjCreateDeviceInfoList"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"DriverPackageEnumDriversW"}
 {"/rva":977776,"/size":0,"/vaddr":6443428720,"@id":"EdpAuditRead"}
-{"/rva":2285416,"/size":0,"/vaddr":6444736360,"@id":"EnterCriticalSection"}
+{"/rva":2285480,"/size":0,"/vaddr":6444736424,"@id":"EnterCriticalSection"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"FlushPrinter"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"FwAllocCheckSize"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"FwRegDeleteAllValues"}
@@ -235,7 +235,7 @@
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_usp10_l1_1_0_ScriptFreeCache"}
 {"/rva":509632,"/size":0,"/vaddr":6442960576,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetThemeInt"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerReportCloseHandle"}
-{"/rva":2354368,"/size":0,"/vaddr":6444805312,"@id":"gSystemInstallLang"}
+{"/rva":2354400,"/size":0,"/vaddr":6444805344,"@id":"gSystemInstallLang"}
 {"/rva":472736,"/size":0,"/vaddr":6442923680,"@id":"glIsShader"}
 {"/rva":1290552,"/size":0,"/vaddr":6443741496,"@id":"iCountry"}
 {"/procedure_size":6,"/rva":386208,"/size":6,"/vaddr":6442837152,"@id":"mmioAdvance"}

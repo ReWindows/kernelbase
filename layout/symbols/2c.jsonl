@@ -239,7 +239,7 @@
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_OpenThemeData"}
 {"/rva":509632,"/size":0,"/vaddr":6442960576,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetThemeMargins"}
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtOpenSession"}
-{"/rva":2358904,"/size":0,"/vaddr":6444809848,"@id":"g_pszTransientSpecific"}
+{"/rva":2358936,"/size":0,"/vaddr":6444809880,"@id":"g_pszTransientSpecific"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"glGetTexParameteriv"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"glTexParameterf"}
 {"/procedure_size":6,"/rva":386208,"/size":6,"/vaddr":6442837152,"@id":"mixerGetLineControlsW"}

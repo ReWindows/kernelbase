@@ -133,7 +133,7 @@
 {"/rva":59216,"/size":120,"/vaddr":6442510160,"@id":"StrStrW"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"UnMapAndLoad"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"UrlCacheGetContentPaths"}
-{"/procedure_size":22,"/rva":982464,"/size":22,"/vaddr":6443433408,"@id":"UrlCombineW"}
+{"/procedure_size":22,"/rva":982448,"/size":22,"/vaddr":6443433392,"@id":"UrlCombineW"}
 {"/rva":220448,"/size":64,"/vaddr":6442671392,"@id":"VirtualUnlock"}
 {"/rva":2139024,"/size":0,"/vaddr":6444589968,"@id":"WNF_DX_INTERNAL_PANEL_DIMENSIONS"}
 {"/procedure_size":22,"/rva":985152,"/size":22,"/vaddr":6443436096,"@id":"WTSVirtualChannelPurgeOutput"}
@@ -141,7 +141,7 @@
 {"/procedure_size":22,"/rva":522414,"/size":22,"/vaddr":6442973358,"@id":"WerpUnregisterDumpCollection$fin$0"}
 {"/rva":473824,"/size":0,"/vaddr":6442924768,"@id":"WlanExtractPsdIEDataList"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"ZoneCheckHostEx"}
-{"/rva":2351408,"/size":0,"/vaddr":6444802352,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkilxhmzkUdrmDCUlyquivUznwGEUkivxlnkOlyq@psswin32"}
+{"/rva":2351448,"/size":0,"/vaddr":6444802392,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkilxhmzkUdrmDCUlyquivUznwGEUkivxlnkOlyq@psswin32"}
 {"/rva":1583232,"/size":0,"/vaddr":6444034176,"@id":"__imp_RtlAddAce"}
 {"/rva":1582072,"/size":0,"/vaddr":6444033016,"@id":"__imp_RtlGetSystemPreferredUILanguages"}
 {"/rva":1583176,"/size":0,"/vaddr":6444034120,"@id":"__imp_RtlInitializeSRWLock"}
@@ -230,4 +230,4 @@
 {"/rva":468108,"/size":28,"/vaddr":6442919052,"@id":"malloc"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"sqlite3_uri_boolean"}
 {"/procedure_size":235,"/rva":7348,"/size":235,"/vaddr":6442458292,"@id":"wil::details::ReportFailure_Msg"}
-{"/rva":2259296,"/size":0,"/vaddr":6444710240,"@id":"ext-ms-win-security-efswrt-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2259360,"/size":0,"/vaddr":6444710304,"@id":"ext-ms-win-security-efswrt-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -81,7 +81,7 @@
 {"/rva":2158360,"/size":0,"/vaddr":6444609304,"@id":"??_C@_17JCBKHJFJ@?$AAM?$AAU?$AAI?$AA?$AA@"}
 {"/rva":1778584,"/size":0,"/vaddr":6444229528,"@id":"??_C@_17OGOCLKHB@?$AAc?$AAo?$AAn?$AA?$AA@"}
 {"/rva":1606392,"/size":0,"/vaddr":6444057336,"@id":"??_C@_1BG@OJMHCGKI@?$AAn?$AAe?$AAt?$AAm?$AAs?$AAg?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":2176344,"/size":0,"/vaddr":6444627288,"@id":"??_C@_1DE@IMDDGHHD@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAa?$AAc?$AAt?$AAi?$AAv?$AAe?$AAU?$AAs?$AAe?$AAr?$AAS?$AAe?$AAp?$AAa?$AAr?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":2176432,"/size":0,"/vaddr":6444627376,"@id":"??_C@_1DE@IMDDGHHD@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAa?$AAc?$AAt?$AAi?$AAv?$AAe?$AAU?$AAs?$AAe?$AAr?$AAS?$AAe?$AAp?$AAa?$AAr?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":2161768,"/size":0,"/vaddr":6444612712,"@id":"??_C@_1DK@CFFKENGK@?$AAC?$AAl?$AAo?$AAs?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAN?$AAo?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"?CDPCreateSensorHostInternal@@YAJPEAPEAX0PEBDPEAPEAPEAX@Z"}
 {"/rva":180984,"/size":152,"/vaddr":6442631928,"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"}
@@ -92,7 +92,7 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"AccountsMgmtSyncAccountAndWaitForCompletion"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"AddUpgradePackageToRegistryStore"}
 {"/rva":771456,"/size":144,"/vaddr":6443222400,"@id":"AttachConsole"}
-{"/rva":2351376,"/size":0,"/vaddr":6444802320,"@id":"BasepDefaultTimerQueue"}
+{"/rva":2351408,"/size":0,"/vaddr":6444802352,"@id":"BasepDefaultTimerQueue"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CertFindRDNAttr"}
 {"/rva":805968,"/size":336,"/vaddr":6443256912,"@id":"CommitStateAtom"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CredProfileLoadedEx"}
@@ -121,7 +121,7 @@
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"OpenWindowStationA"}
 {"/rva":110016,"/size":96,"/vaddr":6442560960,"@id":"PathFileExistsW"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"PowerSettingUnregisterNotification"}
-{"/rva":2357472,"/size":0,"/vaddr":6444808416,"@id":"PredefinedHandleTableSRWLock"}
+{"/rva":2357504,"/size":0,"/vaddr":6444808448,"@id":"PredefinedHandleTableSRWLock"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"RIL_GetHideConnectedIdSettings"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"RIL_GetUiccAppPersoCheckState"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"RIL_SetCellBroadcastMsgConfig"}

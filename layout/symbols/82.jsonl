@@ -88,7 +88,7 @@
 {"/rva":474800,"/size":0,"/vaddr":6442925744,"@id":"?IsRedirectToBrokerNeeded@@YAJPEBGPEBX@Z"}
 {"/rva":155752,"/size":0,"/vaddr":6442606696,"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z"}
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"AddSecurityPackageW"}
-{"/rva":2356664,"/size":0,"/vaddr":6444807608,"@id":"BaseUsePrivateNamespaces"}
+{"/rva":2356696,"/size":0,"/vaddr":6444807640,"@id":"BaseUsePrivateNamespaces"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CertFindChainInStore"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"ClassicSystemParametersInfoA"}
 {"/rva":467104,"/size":140,"/vaddr":6442918048,"@id":"ClosePrivateNamespace"}
@@ -139,7 +139,7 @@
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"RedrawWindow"}
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"RegDenyTSConnectionsPolicy"}
 {"/rva":795424,"/size":240,"/vaddr":6443246368,"@id":"RegUnLoadKeyA"}
-{"/procedure_size":17,"/rva":982176,"/size":17,"/vaddr":6443433120,"@id":"SHLoadRegUIStringW"}
+{"/procedure_size":17,"/rva":982160,"/size":17,"/vaddr":6443433104,"@id":"SHLoadRegUIStringW"}
 {"/rva":347168,"/size":144,"/vaddr":6442798112,"@id":"SHRegCloseUSKey"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"SLDepositStoreToken"}
 {"/procedure_size":3,"/rva":472736,"/size":3,"/vaddr":6442923680,"@id":"SamIAmIGC"}
@@ -243,4 +243,4 @@
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_wer_wct_l1_1_0_OpenThreadWaitChainSession"}
 {"/rva":509584,"/size":0,"/vaddr":6442960528,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanScan"}
 {"/rva":509584,"/size":0,"/vaddr":6442960528,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_Wwan2SendDeviceServiceCommand"}
-{"/rva":2258864,"/size":0,"/vaddr":6444709808,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2258928,"/size":0,"/vaddr":6444709872,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLB"}

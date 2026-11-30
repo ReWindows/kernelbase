@@ -69,7 +69,7 @@
 {"/rva":1911888,"/size":0,"/vaddr":6444362832,"@id":"??_C@_0L@MIFODOBI@StretchBlt?$AA@"}
 {"/rva":2102200,"/size":0,"/vaddr":6444553144,"@id":"??_C@_0M@BJKHLAHM@AddPrinterA?$AA@"}
 {"/rva":2069488,"/size":0,"/vaddr":6444520432,"@id":"??_C@_0M@DBDPKOOB@ScriptPlace?$AA@"}
-{"/rva":2168744,"/size":0,"/vaddr":6444619688,"@id":"??_C@_0M@MEAFOCCB@Package?5?$CFws?$AA@"}
+{"/rva":2168728,"/size":0,"/vaddr":6444619672,"@id":"??_C@_0M@MEAFOCCB@Package?5?$CFws?$AA@"}
 {"/rva":2081728,"/size":0,"/vaddr":6444532672,"@id":"??_C@_0M@MEPIGBBD@WsEncodeUrl?$AA@"}
 {"/rva":2062400,"/size":0,"/vaddr":6444513344,"@id":"??_C@_0M@ONGMCNNE@GetKeyState?$AA@"}
 {"/rva":2085232,"/size":0,"/vaddr":6444536176,"@id":"??_C@_0N@GKHJLOHP@EvtSubscribe?$AA@"}
@@ -127,7 +127,7 @@
 {"/rva":980064,"/size":0,"/vaddr":6443431008,"@id":"NgcSignWithUserIdKeySilent"}
 {"/rva":980800,"/size":0,"/vaddr":6443431744,"@id":"PSPropertyBag_ReadSHORT"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"PeerCollabAsyncInviteContact"}
-{"/rva":2358880,"/size":0,"/vaddr":6444809824,"@id":"PerfProviderLock"}
+{"/rva":2358912,"/size":0,"/vaddr":6444809856,"@id":"PerfProviderLock"}
 {"/rva":910532,"/size":96,"/vaddr":6443361476,"@id":"PerfpValidateMachineName"}
 {"/procedure_size":12,"/rva":440272,"/size":12,"/vaddr":6442891216,"@id":"PostQuitMessage"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"ProcessGroupPolicyCompletedEx"}
@@ -141,7 +141,7 @@
 {"/rva":503112,"/size":6,"/vaddr":6442954056,"@id":"RtlCaptureContext"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"SCardListReadersWithDeviceInstanceIdW"}
 {"/procedure_size":15,"/rva":474592,"/size":15,"/vaddr":6442925536,"@id":"SHCreateShellItemArray"}
-{"/rva":981984,"/size":0,"/vaddr":6443432928,"@id":"SHGlobalCounterDecrement"}
+{"/rva":981968,"/size":0,"/vaddr":6443432912,"@id":"SHGlobalCounterDecrement"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"SHRegGetUSValueW"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"SHRestricted"}
 {"/procedure_size":4,"/rva":473072,"/size":4,"/vaddr":6442924016,"@id":"SQLAllocConnect"}
@@ -156,7 +156,7 @@
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WFDLowPrivUnregisterVMgrCallerInt"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WNetOpenEnumW"}
 {"/procedure_size":15,"/rva":985104,"/size":15,"/vaddr":6443436048,"@id":"WSDXMLGetNameFromBuiltinNamespace"}
-{"/rva":2318037,"/size":0,"/vaddr":6444768981,"@id":"WakeConditionVariable"}
+{"/rva":2318101,"/size":0,"/vaddr":6444769045,"@id":"WakeConditionVariable"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WebTerminate"}
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"WinStationGetMachinePolicy"}
 {"/procedure_size":6,"/rva":475136,"/size":6,"/vaddr":6442926080,"@id":"WsCopyError"}
@@ -167,7 +167,7 @@
 {"/rva":507354,"/size":12,"/vaddr":6442958298,"@id":"__imp_load_EnterCriticalPolicySectionInternalWorker"}
 {"/rva":506468,"/size":12,"/vaddr":6442957412,"@id":"__imp_load_QuirkIsEnabled2Worker"}
 {"/rva":507306,"/size":12,"/vaddr":6442958250,"@id":"__imp_load_WaitForUserPolicyForegroundProcessingInternalWorker"}
-{"/rva":2358928,"/size":0,"/vaddr":6444809872,"@id":"__wargv"}
+{"/rva":2358960,"/size":0,"/vaddr":6444809904,"@id":"__wargv"}
 {"/procedure_size":6,"/rva":472912,"/size":6,"/vaddr":6442923856,"@id":"`anonymous namespace'::IsoCreateAppContainer"}
 {"/procedure_size":6,"/rva":472912,"/size":6,"/vaddr":6442923856,"@id":"`anonymous namespace'::LCIEMakeSecurityProxyMaster"}
 {"/rva":509344,"/size":0,"/vaddr":6442960288,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_4_UpdatePackageStatusForUser"}
@@ -251,4 +251,4 @@
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_xaml_pal_l1_1_0_GetStatusBarVisibility"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetCallerProcessEx"}
 {"/rva":2425104,"/size":0,"/vaddr":6444876048,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2253064,"/size":0,"/vaddr":6444704008,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2253128,"/size":0,"/vaddr":6444704072,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLN"}

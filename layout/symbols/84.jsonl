@@ -127,7 +127,7 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"PSSetPropertyValue"}
 {"/rva":700720,"/size":176,"/vaddr":6443151664,"@id":"ParseURLA#1"}
 {"/procedure_size":6,"/rva":474800,"/size":6,"/vaddr":6442925744,"@id":"PathCreateFromUrlW"}
-{"/procedure_size":17,"/rva":982064,"/size":17,"/vaddr":6443433008,"@id":"PathFindExtensionA"}
+{"/procedure_size":17,"/rva":982048,"/size":17,"/vaddr":6443432992,"@id":"PathFindExtensionA"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"PathIsFilePath"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"PeerGraphValidateDeferredRecords"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"PolicyManager_GetExperiencePolicy_AllowVoiceRecording"}

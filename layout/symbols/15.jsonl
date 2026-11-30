@@ -74,7 +74,7 @@
 {"/rva":780236,"/size":116,"/vaddr":6443231180,"@id":"?MbsChrWorker@@YAPEADPEBDD@Z"}
 {"/rva":514324,"/size":232,"/vaddr":6442965268,"@id":"?ReportRegWriteErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z"}
 {"/rva":1287360,"/size":0,"/vaddr":6443738304,"@id":"?childrenKeyNameString@AppContainerRegistration@@0UCOMMON_STRING@Common@@B"}
-{"/rva":2356736,"/size":0,"/vaddr":6444807680,"@id":"?g_iScheme@@3HA"}
+{"/rva":2356768,"/size":0,"/vaddr":6444807712,"@id":"?g_iScheme@@3HA"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"AccountsMgmtUnadviseAccount"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"Cab_FreeFileList"}
 {"/rva":944740,"/size":380,"/vaddr":6443395684,"@id":"CalcClientTimeZoneIdAndBias"}
@@ -102,7 +102,7 @@
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"GetOpenPortOrAuthAppAddrScope"}
 {"/rva":952512,"/size":112,"/vaddr":6443403456,"@id":"GetSystemCpuSetInformation"}
 {"/rva":392928,"/size":320,"/vaddr":6442843872,"@id":"ImpersonateLoggedOnUser#1"}
-{"/rva":2169368,"/size":0,"/vaddr":6444620312,"@id":"InstanceCreateFail"}
+{"/rva":2169336,"/size":0,"/vaddr":6444620280,"@id":"InstanceCreateFail"}
 {"/rva":504448,"/size":0,"/vaddr":6442955392,"@id":"IsBaseRegCloseKeyPresent"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"IsInProcTraceSessionStarted"}
 {"/rva":504528,"/size":0,"/vaddr":6442955472,"@id":"IsRemoteRegQueryMultipleValues2WrapperPresent"}
@@ -120,7 +120,7 @@
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"RegEnumKeyW"}
 {"/rva":499488,"/size":220,"/vaddr":6442950432,"@id":"RegLoadKeyW"}
 {"/rva":474544,"/size":0,"/vaddr":6442925488,"@id":"RegisterWindowMonitorChangeListener"}
-{"/procedure_size":32,"/rva":982128,"/size":32,"/vaddr":6443433072,"@id":"SHAnsiToUnicode"}
+{"/procedure_size":32,"/rva":982112,"/size":32,"/vaddr":6443433056,"@id":"SHAnsiToUnicode"}
 {"/rva":694992,"/size":32,"/vaddr":6443145936,"@id":"SHRegDeleteEmptyUSKeyW"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"SafeMultiByteToWideChar"}
 {"/procedure_size":6,"/rva":474368,"/size":6,"/vaddr":6442925312,"@id":"SceWrapperImportSecurityProfile"}

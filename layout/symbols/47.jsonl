@@ -157,7 +157,7 @@
 {"/procedure_size":25,"/rva":981152,"/size":25,"/vaddr":6443432096,"@id":"WmiQueryAllDataMultipleW"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WwanGetProfileHomeProviderName"}
 {"/rva":2350592,"/size":0,"/vaddr":6444801536,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUvmwfhviUhjoUwolzwUlyquivUznwGEUhjokxsOlyq@dloadsql"}
-{"/rva":2250976,"/size":0,"/vaddr":6444701920,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_registry_l1_1_1_dll"}
+{"/rva":2251040,"/size":0,"/vaddr":6444701984,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_registry_l1_1_1_dll"}
 {"/rva":1581808,"/size":0,"/vaddr":6444032752,"@id":"__imp_RtlNormalizeString"}
 {"/rva":1582520,"/size":0,"/vaddr":6444033464,"@id":"__imp_TpSetPoolStackInformation"}
 {"/rva":504967,"/size":0,"/vaddr":6442955911,"@id":"__tailMerge_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}

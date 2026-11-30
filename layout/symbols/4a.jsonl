@@ -21,7 +21,7 @@
 {"/rva":2031032,"/size":0,"/vaddr":6444481976,"@id":"??_C@_0BF@GADNDGCJ@SetupDiGetClassDevsW?$AA@"}
 {"/rva":1830672,"/size":0,"/vaddr":6444281616,"@id":"??_C@_0BF@IOJDFIDB@DevCreateObjectQuery?$AA@"}
 {"/rva":1949624,"/size":0,"/vaddr":6444400568,"@id":"??_C@_0BF@PHGFONJP@MprAdminUpgradeUsers?$AA@"}
-{"/rva":1674496,"/size":0,"/vaddr":6444125440,"@id":"??_C@_0BG@FCECANLH@PrepareDeploymentPath?$AA@"}
+{"/rva":1674616,"/size":0,"/vaddr":6444125560,"@id":"??_C@_0BG@FCECANLH@PrepareDeploymentPath?$AA@"}
 {"/rva":1638640,"/size":0,"/vaddr":6444089584,"@id":"??_C@_0BG@HFOFGGH@RoCaptureErrorContext?$AA@"}
 {"/rva":1979120,"/size":0,"/vaddr":6444430064,"@id":"??_C@_0BG@ILDEHIMB@CoSuspendClassObjects?$AA@"}
 {"/rva":1617168,"/size":0,"/vaddr":6444068112,"@id":"??_C@_0BG@MMKMBIJJ@PackageIdFromFullName?$AA@"}

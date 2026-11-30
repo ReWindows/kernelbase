@@ -100,7 +100,7 @@
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"EnumChildWindows"}
 {"/procedure_size":27,"/rva":978368,"/size":27,"/vaddr":6443429312,"@id":"FindNextStorageTypeEx"}
 {"/rva":466224,"/size":16,"/vaddr":6442917168,"@id":"FormatApplicationUserModelId"}
-{"/rva":2288019,"/size":0,"/vaddr":6444738963,"@id":"FreeLibraryWhenCallbackReturns"}
+{"/rva":2288083,"/size":0,"/vaddr":6444739027,"@id":"FreeLibraryWhenCallbackReturns"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"FwpmFreeMemory0"}
 {"/procedure_size":6,"/rva":473120,"/size":6,"/vaddr":6442924064,"@id":"GdipSetStringFormatAlign"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"GetAllPackagesToBeInstalledForUser"}
@@ -132,7 +132,7 @@
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"OlObjectTypeFromOLITEMID"}
 {"/rva":473824,"/size":0,"/vaddr":6442924768,"@id":"OptimizedReverseNumberCompare"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"PSPropertyBag_WriteRECTL"}
-{"/procedure_size":11,"/rva":982048,"/size":11,"/vaddr":6443432992,"@id":"PathCombineW"}
+{"/procedure_size":11,"/rva":982032,"/size":11,"/vaddr":6443432976,"@id":"PathCombineW"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"PeerGraphSetProperties"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"PeerGroupOpen"}
 {"/rva":906588,"/size":312,"/vaddr":6443357532,"@id":"PerfpEndQuery"}

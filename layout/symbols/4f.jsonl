@@ -93,7 +93,7 @@
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"DsBindByInstanceA"}
 {"/rva":172944,"/size":100,"/vaddr":6442623888,"@id":"DuplicateHandle"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"EdpGetClipboardAccessDeniedData"}
-{"/rva":2352192,"/size":0,"/vaddr":6444803136,"@id":"ExeNameLength"}
+{"/rva":2352224,"/size":0,"/vaddr":6444803168,"@id":"ExeNameLength"}
 {"/rva":977776,"/size":0,"/vaddr":6443428720,"@id":"FaxGetLoggingCategoriesA"}
 {"/rva":977776,"/size":0,"/vaddr":6443428720,"@id":"FaxRegisterServiceProviderExW"}
 {"/procedure_size":12,"/rva":440272,"/size":12,"/vaddr":6442891216,"@id":"FwCloseHandle"}
@@ -142,7 +142,7 @@
 {"/rva":103696,"/size":352,"/vaddr":6442554640,"@id":"SystemTimeToTzSpecificLocalTime"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"TetheringDeinitApi"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"TokenBindingGenerateMessage"}
-{"/rva":2315689,"/size":0,"/vaddr":6444766633,"@id":"TryAcquireSRWLockShared"}
+{"/rva":2315753,"/size":0,"/vaddr":6444766697,"@id":"TryAcquireSRWLockShared"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"UnregisterGPNotification"}
 {"/rva":470352,"/size":80,"/vaddr":6442921296,"@id":"VerifyApplicationUserModelId"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WFDLowPrivGetSessionEndpointPairsInt"}

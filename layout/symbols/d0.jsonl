@@ -84,7 +84,7 @@
 {"/rva":2148324,"/size":0,"/vaddr":6444599268,"@id":"??_C@_15JDAMOMFA@?$AAd?$AAv?$AA?$AA@"}
 {"/rva":2150800,"/size":0,"/vaddr":6444601744,"@id":"??_C@_15NKOKPAGD@?$AD?$LM?$AAF?$AA?$AA@"}
 {"/rva":2148432,"/size":0,"/vaddr":6444599376,"@id":"??_C@_17PAACMGPA@?$AA0?$AA3?$AA7?$AA?$AA@"}
-{"/rva":1764632,"/size":0,"/vaddr":6444215576,"@id":"??_C@_1BM@HNPONCLD@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?5?$AAA?$AAp?$AAp?$AAD?$AAa?$AAt?$AAa?$AA?$AA@"}
+{"/rva":1764672,"/size":0,"/vaddr":6444215616,"@id":"??_C@_1BM@HNPONCLD@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?5?$AAA?$AAp?$AAp?$AAD?$AAa?$AAt?$AAa?$AA?$AA@"}
 {"/rva":1773784,"/size":0,"/vaddr":6444224728,"@id":"??_C@_1DE@PJEJMHBM@?$AAG?$AAe?$AAt?$AAO?$AAv?$AAe?$AAr?$AAl?$AAa?$AAp?$AAp?$AAe?$AAd?$AAR?$AAe?$AAs?$AAu?$AAl?$AAt?$AA_?$AAV?$AAi?$AAs?$AAt?$AAa?$AA?$AA@"}
 {"/rva":472912,"/size":0,"/vaddr":6442923856,"@id":"?DiscoverEndpointEx@@YAJPEBG00KKPEAKPEAW4MDMAuthPolicy@@PEAPEAG333@Z"}
 {"/rva":7708,"/size":0,"/vaddr":6442458652,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
@@ -129,7 +129,7 @@
 {"/rva":401024,"/size":208,"/vaddr":6442851968,"@id":"OpenSemaphoreW"}
 {"/rva":165104,"/size":148,"/vaddr":6442616048,"@id":"OpenStateExplicit"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"QOSRemoveSocketFromFlow"}
-{"/rva":2307299,"/size":0,"/vaddr":6444758243,"@id":"QueryUnbiasedInterruptTime"}
+{"/rva":2307363,"/size":0,"/vaddr":6444758307,"@id":"QueryUnbiasedInterruptTime"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"RasSrvIsConnectionConnected"}
 {"/procedure_size":19,"/rva":976720,"/size":19,"/vaddr":6443427664,"@id":"RegCreateKeyTransactedW"}
 {"/rva":718536,"/size":696,"/vaddr":6443169480,"@id":"ReplaceSeparators"}
@@ -228,5 +228,5 @@
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_uiacore_l1_1_3_UiaClientsAreListening"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_wer_xbox_l1_1_0_XerTpUpload"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"ext_ms_win_wwaext_misc_l1_1_0_ProcessDisplayRotation"}
-{"/rva":2352224,"/size":0,"/vaddr":6444803168,"@id":"g_pSortHash"}
+{"/rva":2352256,"/size":0,"/vaddr":6444803200,"@id":"g_pSortHash"}
 {"/rva":1290728,"/size":0,"/vaddr":6443741672,"@id":"sMonThousandSep"}

@@ -212,6 +212,6 @@
 {"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"ext_ms_win_usp10_l1_1_0_ScriptString_pLogAttr"}
 {"/rva":509584,"/size":0,"/vaddr":6442960528,"@id":"ext_ms_win_wwan_wwapi_l1_1_0_WwanOpenHandle"}
 {"/rva":458336,"/size":0,"/vaddr":6442909280,"@id":"glVertexAttrib2f"}
-{"/rva":2358864,"/size":0,"/vaddr":6444809808,"@id":"hExtendedLocaleKey"}
+{"/rva":2358896,"/size":0,"/vaddr":6444809840,"@id":"hExtendedLocaleKey"}
 {"/rva":2346280,"/size":0,"/vaddr":6444797224,"@id":"pfnUnicodeStringToEightBitString"}
 {"/rva":1290744,"/size":0,"/vaddr":6443741688,"@id":"sMonDecimalSep"}

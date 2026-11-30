@@ -141,7 +141,7 @@
 {"/rva":917144,"/size":314,"/vaddr":6443368088,"@id":"WerpUnregisterMetadata"}
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"WinStationRenameA"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"ZoneCheckUrlExCacheW"}
-{"/rva":2251264,"/size":0,"/vaddr":6444702208,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gpapi_grouppolicy_l1_1_0_dll"}
+{"/rva":2251328,"/size":0,"/vaddr":6444702272,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gpapi_grouppolicy_l1_1_0_dll"}
 {"/rva":2426216,"/size":0,"/vaddr":6444877160,"@id":"__imp_DsUnBindWWorker"}
 {"/rva":2425424,"/size":0,"/vaddr":6444876368,"@id":"__imp_ForceSyncFgPolicyInternalWorker"}
 {"/rva":1586064,"/size":0,"/vaddr":6444037008,"@id":"__imp_RtlDestroyHeap"}

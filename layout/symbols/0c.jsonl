@@ -91,7 +91,7 @@
 {"/procedure_size":6,"/rva":473664,"/size":6,"/vaddr":6442924608,"@id":"BCryptVerifySignature"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"Bcp47Normalize"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"CStdStubBuffer_Invoke"}
-{"/rva":2281896,"/size":0,"/vaddr":6444732840,"@id":"CloseThreadpool"}
+{"/rva":2281960,"/size":0,"/vaddr":6444732904,"@id":"CloseThreadpool"}
 {"/rva":977872,"/size":32,"/vaddr":6443428816,"@id":"CreateTouchTooltip"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CredGetSessionTypes"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CryptDecodeObjectEx"}

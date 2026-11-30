@@ -96,7 +96,7 @@
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"GetOldestEventLogRecord"}
 {"/rva":472384,"/size":0,"/vaddr":6442923328,"@id":"GetOverlappedResult_Vista"}
 {"/rva":140416,"/size":336,"/vaddr":6442591360,"@id":"GetPackageVolumeSisPath"}
-{"/rva":2296652,"/size":0,"/vaddr":6444747596,"@id":"GetTraceEnableLevel#1"}
+{"/rva":2296716,"/size":0,"/vaddr":6444747660,"@id":"GetTraceEnableLevel#1"}
 {"/rva":37700,"/size":156,"/vaddr":6442488644,"@id":"GetUnicodeFileInfo"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"GetWindowDisplayAffinity"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"GetWindowLongW"}
@@ -128,7 +128,7 @@
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"RegisterBackupServices"}
 {"/rva":450544,"/size":352,"/vaddr":6442901488,"@id":"RemoveDirectoryW"}
 {"/rva":472912,"/size":0,"/vaddr":6442923856,"@id":"RtwqPutWaitingWorkItem"}
-{"/procedure_size":14,"/rva":981808,"/size":14,"/vaddr":6443432752,"@id":"SHGetFolderPathAndSubDirA"}
+{"/procedure_size":14,"/rva":981792,"/size":14,"/vaddr":6443432736,"@id":"SHGetFolderPathAndSubDirA"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"SetPackageStatusBlockingForUserImplementation"}
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"ShellStatusHostPowerEvent"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"StartInProcTraceSession"}

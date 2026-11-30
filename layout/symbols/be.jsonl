@@ -34,7 +34,7 @@
 {"/rva":2041432,"/size":0,"/vaddr":6444492376,"@id":"??_C@_0BG@JECMKFNM@SqmIsNamespaceEnabled?$AA@"}
 {"/rva":1912696,"/size":0,"/vaddr":6444363640,"@id":"??_C@_0BG@LBCNMFDL@GetTextExtentExPointI?$AA@"}
 {"/rva":1872232,"/size":0,"/vaddr":6444323176,"@id":"??_C@_0BG@OBMBKPAG@DmGetUserSidFromToken?$AA@"}
-{"/rva":2176096,"/size":0,"/vaddr":6444627040,"@id":"??_C@_0BG@OHHNKDAA@CsrCreateRemoteThread?$AA@"}
+{"/rva":2176128,"/size":0,"/vaddr":6444627072,"@id":"??_C@_0BG@OHHNKDAA@CsrCreateRemoteThread?$AA@"}
 {"/rva":2077520,"/size":0,"/vaddr":6444528464,"@id":"??_C@_0BG@OMGIIJGJ@WebAuthNSignAssertion?$AA@"}
 {"/rva":2126752,"/size":0,"/vaddr":6444577696,"@id":"??_C@_0BG@PDBPNLIH@WTSEnumerateSessionsW?$AA@"}
 {"/rva":2021408,"/size":0,"/vaddr":6444472352,"@id":"??_C@_0BH@CMKHLPLM@SampCreateUserInDomain?$AA@"}
@@ -98,7 +98,7 @@
 {"/rva":509616,"/size":0,"/vaddr":6442960560,"@id":"?api_ms_win_core_winrt_errorprivate_l1_1_0_RoFailFastWithErrorContextInternal2@@YAXJKQEAPEAU_STOWED_EXCEPTION_INFORMATION_V2@@@Z"}
 {"/procedure_size":240,"/rva":156608,"/size":240,"/vaddr":6442607552,"@id":"ARI::DependencyMiniRepository::_DEPENDENCY_GRAPH::ConvertToPackageInfo"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"AutoPilotDisable"}
-{"/rva":2356672,"/size":0,"/vaddr":6444807616,"@id":"BasePrefixLastHint"}
+{"/rva":2356704,"/size":0,"/vaddr":6444807648,"@id":"BasePrefixLastHint"}
 {"/procedure_size":6,"/rva":472672,"/size":6,"/vaddr":6442923616,"@id":"CM_Get_Next_Res_Des#1"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"Cab_GetFileList"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CertSelectCertificateChains"}
@@ -111,7 +111,7 @@
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CryptQueryObject"}
 {"/procedure_size":22,"/rva":982912,"/size":22,"/vaddr":6443433856,"@id":"CryptUIDlgViewCertificateW"}
 {"/rva":980064,"/size":0,"/vaddr":6443431008,"@id":"DeviceCredentialFindFirst"}
-{"/rva":2284823,"/size":0,"/vaddr":6444735767,"@id":"DisassociateCurrentThreadFromCallback"}
+{"/rva":2284887,"/size":0,"/vaddr":6444735831,"@id":"DisassociateCurrentThreadFromCallback"}
 {"/procedure_size":12,"/rva":440272,"/size":12,"/vaddr":6442891216,"@id":"FWFreeConnectionSecurityRule"}
 {"/rva":977776,"/size":0,"/vaddr":6443428720,"@id":"FaxGetRecipientsLimit"}
 {"/procedure_size":15,"/rva":978880,"/size":15,"/vaddr":6443429824,"@id":"GdipCreateFontFromLogfontW"}

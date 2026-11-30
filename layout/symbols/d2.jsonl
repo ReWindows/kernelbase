@@ -68,8 +68,8 @@
 {"/rva":1952360,"/size":0,"/vaddr":6444403304,"@id":"??_C@_0P@IFIKILDC@acmStreamClose?$AA@"}
 {"/rva":1927704,"/size":0,"/vaddr":6444378648,"@id":"??_C@_0P@LJGJNBGL@GetIpNetEntry2?$AA@"}
 {"/rva":2152808,"/size":0,"/vaddr":6444603752,"@id":"??_C@_15CICGFIAC@?$AG7?$AGJ?$AA?$AA@"}
-{"/rva":2178096,"/size":0,"/vaddr":6444629040,"@id":"??_C@_1CE@NMBJJGCH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?$AA@"}
-{"/rva":2177328,"/size":0,"/vaddr":6444628272,"@id":"??_C@_1FM@LABAJIGL@?$AA?$CC?$AA?1?$AA?2?$AA?$FL?$AA?$FN?$AA?3?$AA?$HM?$AA?$DM?$AA?$DO?$AA?$CL?$AA?$DN?$AA?$DL?$AA?0?$AA?$DP?$AA?$AB?$AA?$AC?$AA?$AD?$AA?$AE?$AA?$AF?$AA?$AG?$AA?$AH?$AA?$AI?$AA?7?$AA?6?$AA?$AL?$AA?$AM?$AA?$AN?$AA?$AO?$AA?$AP?$AA?$BA?$AA?$BB?$AA?$BC@"}
+{"/rva":2178088,"/size":0,"/vaddr":6444629032,"@id":"??_C@_1CE@NMBJJGCH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?$AA@"}
+{"/rva":2177376,"/size":0,"/vaddr":6444628320,"@id":"??_C@_1FM@LABAJIGL@?$AA?$CC?$AA?1?$AA?2?$AA?$FL?$AA?$FN?$AA?3?$AA?$HM?$AA?$DM?$AA?$DO?$AA?$CL?$AA?$DN?$AA?$DL?$AA?0?$AA?$DP?$AA?$AB?$AA?$AC?$AA?$AD?$AA?$AE?$AA?$AF?$AA?$AG?$AA?$AH?$AA?$AI?$AA?7?$AA?6?$AA?$AL?$AA?$AM?$AA?$AN?$AA?$AO?$AA?$AP?$AA?$BA?$AA?$BB?$AA?$BC@"}
 {"/rva":812160,"/size":2060,"/vaddr":6443263104,"@id":"?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"?CvInitialize@@YAJXZ"}
 {"/rva":468752,"/size":0,"/vaddr":6442919696,"@id":"?MapSpnServiceClass@@YAPEBGPEAG@Z"}
@@ -81,7 +81,7 @@
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_GetAudioConfig@@YAJAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z"}
 {"/rva":2359584,"/size":0,"/vaddr":6444810528,"@id":"?g_pfnRtlErrorReportFunction@?A0x98913741@@3P6AXPEBU_RTL_CALL_SITE@ErrorHandling@Windows@@AEBU_GUID@@K@ZEA"}
 {"/rva":976064,"/size":16,"/vaddr":6443427008,"@id":"AcmEngineGenerateMigXml"}
-{"/rva":2279413,"/size":0,"/vaddr":6444730357,"@id":"AddVectoredExceptionHandler"}
+{"/rva":2279477,"/size":0,"/vaddr":6444730421,"@id":"AddVectoredExceptionHandler"}
 {"/rva":389612,"/size":180,"/vaddr":6442840556,"@id":"BasepSetThreadPriorities"}
 {"/procedure_size":35,"/rva":933095,"/size":35,"/vaddr":6443384039,"@id":"Beep$fin$0"}
 {"/procedure_size":6,"/rva":472672,"/size":6,"/vaddr":6442923616,"@id":"CMP_RegisterServiceNotification"}
@@ -99,7 +99,7 @@
 {"/procedure_size":3,"/rva":458336,"/size":3,"/vaddr":6442909280,"@id":"DusmFree"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"DwmSetDxFrameDuration"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"DwmpSetColorizationParameters"}
-{"/rva":2286650,"/size":0,"/vaddr":6444737594,"@id":"EventWriteTransfer#1"}
+{"/rva":2286714,"/size":0,"/vaddr":6444737658,"@id":"EventWriteTransfer#1"}
 {"/procedure_size":6,"/rva":500096,"/size":6,"/vaddr":6442951040,"@id":"ExpandEnvStringForUser"}
 {"/rva":977776,"/size":0,"/vaddr":6443428720,"@id":"FaxAddOutboundRuleA"}
 {"/procedure_size":6,"/rva":473120,"/size":6,"/vaddr":6442924064,"@id":"GdipGetTextureTransform"}
@@ -124,7 +124,7 @@
 {"/procedure_size":10,"/rva":474672,"/size":10,"/vaddr":6442925616,"@id":"PSGetPropertySystem"}
 {"/rva":785296,"/size":96,"/vaddr":6443236240,"@id":"PathRemoveFileSpecA"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"SHChangeNotifyDeregister"}
-{"/procedure_size":16,"/rva":981824,"/size":16,"/vaddr":6443432768,"@id":"SHGetFolderPathAndSubDirW"}
+{"/procedure_size":16,"/rva":981808,"/size":16,"/vaddr":6443432752,"@id":"SHGetFolderPathAndSubDirW"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"SHManagedCreateFile"}
 {"/rva":440272,"/size":0,"/vaddr":6442891216,"@id":"SHWeakReleaseInterface"}
 {"/procedure_size":3,"/rva":468752,"/size":3,"/vaddr":6442919696,"@id":"SafeArrayCreate"}
@@ -144,7 +144,7 @@
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"WinStationIsCurrentSessionRemoteable"}
 {"/procedure_size":22,"/rva":981120,"/size":22,"/vaddr":6443432064,"@id":"WinStationServerPing"}
 {"/procedure_size":6,"/rva":473824,"/size":6,"/vaddr":6442924768,"@id":"WlanSetProfilePosition"}
-{"/rva":2319073,"/size":0,"/vaddr":6444770017,"@id":"__chkstk#1"}
+{"/rva":2319137,"/size":0,"/vaddr":6444770081,"@id":"__chkstk#1"}
 {"/rva":1581232,"/size":0,"/vaddr":6444032176,"@id":"__imp_NtSetInformationFile"}
 {"/rva":1581424,"/size":0,"/vaddr":6444032368,"@id":"__imp_RtlAcquirePrivilege"}
 {"/rva":1585328,"/size":0,"/vaddr":6444036272,"@id":"__imp_RtlAllocateActivationContextStack"}

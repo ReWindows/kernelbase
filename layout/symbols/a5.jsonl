@@ -66,7 +66,7 @@
 {"/rva":1845856,"/size":0,"/vaddr":6444296800,"@id":"??_C@_0CM@GHGKKMMC@CDPCreateWebAccountProviderCallb@"}
 {"/rva":1990208,"/size":0,"/vaddr":6444441152,"@id":"??_C@_0CM@PFMFOHDF@PolicyManager_GetSystemPolicy_Al@"}
 {"/rva":1819176,"/size":0,"/vaddr":6444270120,"@id":"??_C@_0DE@KBLIMLGE@api?9ms?9win?9rtcore?9ntuser?9powerma@"}
-{"/rva":2175984,"/size":0,"/vaddr":6444626928,"@id":"??_C@_0GJ@OCJDFGCP@SXS?3?5?$CFs?5?9?5Failing?5thread?5create?5@"}
+{"/rva":2176016,"/size":0,"/vaddr":6444626960,"@id":"??_C@_0GJ@OCJDFGCP@SXS?3?5?$CFs?5?9?5Failing?5thread?5create?5@"}
 {"/rva":1781472,"/size":0,"/vaddr":6444232416,"@id":"??_C@_0M@JLPFFDKI@w32time?4dll?$AA@"}
 {"/rva":1812400,"/size":0,"/vaddr":6444263344,"@id":"??_C@_0M@JMBPPHCL@efscore?4dll?$AA@"}
 {"/rva":1903472,"/size":0,"/vaddr":6444354416,"@id":"??_C@_0O@HJLOLCLN@FwBoolIsEqual?$AA@"}
