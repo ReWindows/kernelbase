@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":121904,"/size":156,"@id":"?LogInformation@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147524,"/size":80,"@id":"?OpenProcessIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89328,"/size":124,"@id":"?SetCapacity@ByteBuffer@Common@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507456,"/size":32,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_DoesVolumeGroupApplyToEndpoint@@YAHPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506832,"/size":32,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_DoesVolumeGroupApplyToEndpoint@@YAHPEBG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188272,"/size":240,"@id":"CloseHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301120,"/size":96,"@id":"EnumDateFormatsExEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669600,"/size":240,"@id":"GetAcceptLanguagesA"}

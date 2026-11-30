@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":766044,"/size":280,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680540,"/size":228,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249956,"/size":252,"@id":"?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506800,"/size":32,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_ActivateAudioPolicyManagerExtension@@YAJPEAUIAudioPolicyManager@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506864,"/size":32,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_ActivateAudioPolicyManagerExtension@@YAJPEAUIAudioPolicyManager@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805216,"/size":48,"@id":"AllocateUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49632,"/size":168,"@id":"EnumerateStateContainerItems"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137056,"/size":128,"@id":"FileTimeToLocalFileTime"}

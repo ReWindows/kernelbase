@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":721844,"/size":272,"@id":"NlsSqmUnspecifiedLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":748304,"/size":16,"@id":"RegKrnSetDllHasThreadStateGlobal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":817280,"/size":288,"@id":"SetCommTimeouts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513968,"/size":16,"@id":"StrRetToBSTR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850304,"/size":48,"@id":"VE_CreateApplicationInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513984,"/size":16,"@id":"StrRetToBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850272,"/size":48,"@id":"VE_CreateApplicationInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498864,"/size":32,"@id":"__imp_load_SafeBaseRegGetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502736,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_windowserrorreporting_l1_1_1_dll"}

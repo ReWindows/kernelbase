@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":758060,"/size":96,"@id":"?LogReadSettingError@Logging@@SAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506320,"/size":32,"@id":"?api_ms_win_core_winrt_l1_1_0_RoActivateInstance@@YAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506672,"/size":32,"@id":"?api_ms_win_core_winrt_l1_1_0_RoActivateInstance@@YAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469040,"/size":28,"@id":"AreFileApisANSI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357216,"/size":96,"@id":"CheckTokenMembership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428800,"/size":32,"@id":"GetCurrentThreadId"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":828448,"/size":272,"@id":"SetComputerNameEx2W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508992,"/size":128,"@id":"__tailMerge_ext_ms_win_kernelbase_processthread_l1_1_0_dll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":734976,"/size":272,"@id":"_exit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507296,"/size":32,"@id":"api_ms_win_shell_shellfolders_l1_1_0_PathCleanupSpec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506736,"/size":32,"@id":"api_ms_win_shell_shellfolders_l1_1_0_PathCleanupSpec"}

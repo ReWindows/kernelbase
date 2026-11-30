@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":514112,"/size":16,"@id":"?BthTraceLocalRadioInfo@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514128,"/size":16,"@id":"?BthTraceLocalRadioInfo@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16240,"/size":496,"@id":"?FInternalParseHttpDate@@YAHPEAU_FILETIME@@PEAU_SYSTEMTIME@@PEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427776,"/size":128,"@id":"BasepFindPrefixAlias"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668768,"/size":80,"@id":"IsCharDigitW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423248,"/size":176,"@id":"PathCchStripToRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743616,"/size":128,"@id":"PathIsSameRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851920,"/size":160,"@id":"SHGetThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842368,"/size":272,"@id":"SHGetThreadRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218400,"/size":172,"@id":"SetupAnsiOemCodeHashNodes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323568,"/size":144,"@id":"StrCmpNIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453856,"/size":192,"@id":"SubscribeEdpEnabledStateChange"}
