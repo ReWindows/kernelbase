@@ -148,7 +148,7 @@
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WlanPrivateGetAnqpOsuRegistrationStatus"}
 {"/rva":1871792,"/size":0,"/vaddr":6444322736,"@id":"_GUID_00000000_0000_0000_c000_000000000046"}
 {"/rva":731536,"/size":16,"/vaddr":6443182480,"@id":"_TlgDefineProvider_annotation__Tlgg_hKernelBaseTraceLoggingProviderProv"}
-{"/rva":2482536,"/size":0,"/vaddr":6444933480,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUnvitvwUwolzwUlyquivUznwGEUkxsOlyq@dload"}
+{"/rva":2482600,"/size":0,"/vaddr":6444933544,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUnvitvwUwolzwUlyquivUznwGEUkxsOlyq@dload"}
 {"/rva":2548552,"/size":0,"/vaddr":6444999496,"@id":"__imp_BasepGetComputerNameFromNtPath"}
 {"/rva":1686592,"/size":0,"/vaddr":6444137536,"@id":"__imp_DbgUiStopDebugging"}
 {"/rva":1686248,"/size":0,"/vaddr":6444137192,"@id":"__imp_NtCancelIoFileEx"}

@@ -77,7 +77,7 @@
 {"/rva":2029880,"/size":0,"/vaddr":6444480824,"@id":"??_C@_0P@PBIOMDLF@FaxGetSecurity?$AA@"}
 {"/rva":2278792,"/size":0,"/vaddr":6444729736,"@id":"??_C@_15LMJCENAG@?$AGG?$AGp?$AA?$AA@"}
 {"/rva":2278032,"/size":0,"/vaddr":6444728976,"@id":"??_C@_15OLNEAKEC@?$AG3?$AGE?$AA?$AA@"}
-{"/rva":2299864,"/size":0,"/vaddr":6444750808,"@id":"??_C@_1BE@JPMOBOFH@?$AAN?$AAV?$AA?5?$AAD?$AAo?$AAm?$AAa?$AAi?$AAn?$AA?$AA@"}
+{"/rva":2299872,"/size":0,"/vaddr":6444750816,"@id":"??_C@_1BE@JPMOBOFH@?$AAN?$AAV?$AA?5?$AAD?$AAo?$AAm?$AAa?$AAi?$AAn?$AA?$AA@"}
 {"/rva":2284304,"/size":0,"/vaddr":6444735248,"@id":"??_C@_1CI@ELGLMENB@?$AAW?$AAr?$AAi?$AAt?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAA?$AAt?$AAo?$AAm?$AAV?$AAa?$AAl?$AAu?$AAe?$AA?$AA@"}
 {"/rva":21996,"/size":0,"/vaddr":6442472940,"@id":"?Acquire@StateLock@@QEAAJII@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?CDPCreateHttpRequestInternal@@YAJPEAPEAPEAX@Z"}
@@ -151,7 +151,7 @@
 {"/procedure_size":6,"/rva":533712,"/size":6,"/vaddr":6442984656,"@id":"SetCredentialsAttributesW"}
 {"/rva":525952,"/size":64,"/vaddr":6442976896,"@id":"SetThreadIdealProcessor"}
 {"/procedure_size":6,"/rva":1051824,"/size":6,"/vaddr":6443502768,"@id":"VarDateFromCy"}
-{"/rva":2441233,"/size":0,"/vaddr":6444892177,"@id":"WaitForThreadpoolWorkCallbacks"}
+{"/rva":2441249,"/size":0,"/vaddr":6444892193,"@id":"WaitForThreadpoolWorkCallbacks"}
 {"/procedure_size":10,"/rva":534576,"/size":10,"/vaddr":6442985520,"@id":"WebCreateUri"}
 {"/procedure_size":28,"/rva":1050304,"/size":28,"/vaddr":6443501248,"@id":"WinStationSetAutologonPassword"}
 {"/procedure_size":6,"/rva":535536,"/size":6,"/vaddr":6442986480,"@id":"WsReadBody"}
@@ -251,8 +251,8 @@
 {"/rva":563648,"/size":0,"/vaddr":6443014592,"@id":"ext_ms_win_shell_shell32_l1_2_2_SHGetImageList"}
 {"/rva":563616,"/size":0,"/vaddr":6443014560,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtGetLogInfo"}
 {"/rva":564032,"/size":0,"/vaddr":6443014976,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_Wwan2OpenDeviceServiceDataSession"}
-{"/rva":2481392,"/size":0,"/vaddr":6444932336,"@id":"g_wil_details_preventOnDemandStagingConfigReads"}
+{"/rva":2481456,"/size":0,"/vaddr":6444932400,"@id":"g_wil_details_preventOnDemandStagingConfigReads"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"glGetVertexAttribiv"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"glLinkProgram"}
 {"/rva":529616,"/size":0,"/vaddr":6442980560,"@id":"sqlite3_blob_reopen"}
-{"/rva":2382800,"/size":0,"/vaddr":6444833744,"@id":"api-ms-win-security-isolationpolicy-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2382816,"/size":0,"/vaddr":6444833760,"@id":"api-ms-win-security-isolationpolicy-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -133,7 +133,7 @@
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"SystemParametersInfoW"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"UrlCacheCreateContainer"}
 {"/rva":1040648,"/size":192,"/vaddr":6443491592,"@id":"WaitForWerSvc"}
-{"/rva":2441404,"/size":0,"/vaddr":6444892348,"@id":"WakeByAddressAll"}
+{"/rva":2441420,"/size":0,"/vaddr":6444892364,"@id":"WakeByAddressAll"}
 {"/rva":1684096,"/size":0,"/vaddr":6444135040,"@id":"__imp_RtlDeleteBoundaryDescriptor"}
 {"/procedure_size":6,"/rva":533504,"/size":6,"/vaddr":6442984448,"@id":"`anonymous namespace'::LCIEGetMarshalSizeMaxForHandle"}
 {"/rva":563696,"/size":0,"/vaddr":6443014640,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_GetPackageVolumeSisPath"}

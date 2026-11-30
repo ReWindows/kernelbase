@@ -72,7 +72,7 @@
 {"/rva":894468,"/size":96,"/vaddr":6443345412,"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_SuspendPerAppBroker@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"}
 {"/rva":533488,"/size":0,"/vaddr":6442984432,"@id":"?PAL_DeleteUnicastIpAddressEntry@Nfp@@YAKPEBU_MIB_UNICASTIPADDRESS_ROW@@@Z"}
 {"/rva":930960,"/size":432,"/vaddr":6443381904,"@id":"?SetCapabilities@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z"}
-{"/rva":2481552,"/size":0,"/vaddr":6444932496,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":2481616,"/size":0,"/vaddr":6444932560,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
 {"/rva":753824,"/size":0,"/vaddr":6443204768,"@id":"?wil_details_SetHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
 {"/procedure_size":6,"/rva":533712,"/size":6,"/vaddr":6442984656,"@id":"BCryptQueryProviderRegistration"}
 {"/rva":437460,"/size":604,"/vaddr":6442888404,"@id":"BaseRegCreateMultipartKey"}

@@ -241,6 +241,6 @@
 {"/rva":564032,"/size":0,"/vaddr":6443014976,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanGetProfileIstream"}
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsTestHookCreateLoopingSelector"}
 {"/rva":563616,"/size":32,"/vaddr":6443014560,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaIsSlotCBoot"}
-{"/rva":2479624,"/size":0,"/vaddr":6444930568,"@id":"gpSysLocHashN"}
+{"/rva":2479688,"/size":0,"/vaddr":6444930632,"@id":"gpSysLocHashN"}
 {"/rva":533504,"/size":16,"/vaddr":6442984448,"@id":"s_RequestHrtfData"}
 {"/rva":529616,"/size":0,"/vaddr":6442980560,"@id":"sqlite3_complete"}

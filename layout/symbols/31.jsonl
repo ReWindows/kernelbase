@@ -139,7 +139,7 @@
 {"/procedure_size":28,"/rva":1050304,"/size":28,"/vaddr":6443501248,"@id":"WinStationConnectCallback"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WinStationFreeUserCredentials"}
 {"/procedure_size":28,"/rva":1050304,"/size":28,"/vaddr":6443501248,"@id":"WinStationGetAllProcesses"}
-{"/rva":2481768,"/size":0,"/vaddr":6444932712,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkknlwvoUifmgrnvUhixUpvimvoyzhvzkrUlyquivUznwGEUkivxlnkOlyq@AppModelRuntime.Kernelbase"}
+{"/rva":2481832,"/size":0,"/vaddr":6444932776,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkknlwvoUifmgrnvUhixUpvimvoyzhvzkrUlyquivUznwGEUkivxlnkOlyq@AppModelRuntime.Kernelbase"}
 {"/rva":2548128,"/size":0,"/vaddr":6444999072,"@id":"__imp_EfsClientDuplicateEncryptionInfo"}
 {"/rva":1685096,"/size":0,"/vaddr":6444136040,"@id":"__imp_NtAccessCheckByTypeAndAuditAlarm"}
 {"/rva":1684184,"/size":0,"/vaddr":6444135128,"@id":"__imp_RtlDeriveCapabilitySidsFromName"}

@@ -86,12 +86,12 @@
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"AddCurrentWindowCandidate"}
 {"/rva":21248,"/size":32,"/vaddr":6442472192,"@id":"AreAllAccessesGranted"}
 {"/rva":1681680,"/size":0,"/vaddr":6444132624,"@id":"BaseTempVariableName"}
-{"/rva":2474432,"/size":0,"/vaddr":6444925376,"@id":"ConsoleConnectionState"}
+{"/rva":2474528,"/size":0,"/vaddr":6444925472,"@id":"ConsoleConnectionState"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"CreateDefaultAuthAppRule"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"CryptEnumProvidersW#1"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"DAD_DragMove"}
 {"/procedure_size":31,"/rva":1053040,"/size":31,"/vaddr":6443503984,"@id":"DXGIReportAdapterConfiguration"}
-{"/rva":2407703,"/size":0,"/vaddr":6444858647,"@id":"DeleteSynchronizationBarrier"}
+{"/rva":2407719,"/size":0,"/vaddr":6444858663,"@id":"DeleteSynchronizationBarrier"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"DevObjGetClassRegistryProperty"}
 {"/rva":1052656,"/size":0,"/vaddr":6443503600,"@id":"DeviceCredentialAbortAuthentication"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"DwmpTransitionWindow"}

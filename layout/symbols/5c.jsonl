@@ -3,7 +3,7 @@
 {"/rva":1946536,"/size":0,"/vaddr":6444397480,"@id":"??_C@_08GPAHBIJI@DelNodeW?$AA@"}
 {"/rva":2130040,"/size":0,"/vaddr":6444580984,"@id":"??_C@_09IBFEJEKN@HTTP_Send?$AA@"}
 {"/rva":2117024,"/size":0,"/vaddr":6444567968,"@id":"??_C@_0BA@EKPNPGAG@VariantToBuffer?$AA@"}
-{"/rva":2288552,"/size":0,"/vaddr":6444739496,"@id":"??_C@_0BA@ELKGOGDA@?$CFhu?4?$CFhu?4?$CFhu?4?$CFhu?$AA@"}
+{"/rva":2288520,"/size":0,"/vaddr":6444739464,"@id":"??_C@_0BA@ELKGOGDA@?$CFhu?4?$CFhu?4?$CFhu?4?$CFhu?$AA@"}
 {"/rva":1758096,"/size":0,"/vaddr":6444209040,"@id":"??_C@_0BA@IAPOPGMD@AddMandatoryAce?$AA@"}
 {"/rva":1735168,"/size":0,"/vaddr":6444186112,"@id":"??_C@_0BA@LAEAKICC@HRGN_UserSize64?$AA@"}
 {"/rva":2068464,"/size":0,"/vaddr":6444519408,"@id":"??_C@_0BA@OFNHFDJP@WNetLogonNotify?$AA@"}
@@ -68,7 +68,7 @@
 {"/rva":1869336,"/size":0,"/vaddr":6444320280,"@id":"??_C@_0CM@GHINGDFL@XboxNetApiSvcExtSetEraWiredNicRo@"}
 {"/rva":1934288,"/size":0,"/vaddr":6444385232,"@id":"??_C@_0CM@LEKMMHON@api?9ms?9win?9security?9base?9private@"}
 {"/rva":1945888,"/size":0,"/vaddr":6444396832,"@id":"??_C@_0CP@OPHHHDIC@HandleEasMeetingResponseForMeeti@"}
-{"/rva":2294112,"/size":0,"/vaddr":6444745056,"@id":"??_C@_0EN@KADABJFK@WER?1CrashAPI?3?$CFu?3?5ERROR?5Arithmeti@"}
+{"/rva":2293968,"/size":0,"/vaddr":6444744912,"@id":"??_C@_0EN@KADABJFK@WER?1CrashAPI?3?$CFu?3?5ERROR?5Arithmeti@"}
 {"/rva":1898176,"/size":0,"/vaddr":6444349120,"@id":"??_C@_0L@GECLAOPB@pcacli?4dll?$AA@"}
 {"/rva":1899624,"/size":0,"/vaddr":6444350568,"@id":"??_C@_0N@HDGAOHDN@mfnetsrc?4dll?$AA@"}
 {"/rva":1732712,"/size":0,"/vaddr":6444183656,"@id":"??_C@_0N@LOMLCOFC@LoadLibraryA?$AA@"}
@@ -240,4 +240,4 @@
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"sqlite3_thread_cleanup"}
 {"/rva":534288,"/size":0,"/vaddr":6442985232,"@id":"ubrk_getBinaryRules"}
 {"/rva":2547792,"/size":0,"/vaddr":6444998736,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2381592,"/size":0,"/vaddr":6444832536,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2381608,"/size":0,"/vaddr":6444832552,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLB"}

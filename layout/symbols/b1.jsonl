@@ -1,5 +1,5 @@
 {"/procedure_size":148,"/rva":879408,"/size":148,"/vaddr":6443330352,"@id":"<lambda_896d9454be5b4d82144fddfe349bd208>::operator()"}
-{"/rva":2288432,"/size":0,"/vaddr":6444739376,"@id":"??_C@_05CCKMAPC@lpt1?4?$AA@"}
+{"/rva":2288448,"/size":0,"/vaddr":6444739392,"@id":"??_C@_05CCKMAPC@lpt1?4?$AA@"}
 {"/rva":2033304,"/size":0,"/vaddr":6444484248,"@id":"??_C@_09INHBOKDC@ExtEscape?$AA@"}
 {"/rva":2011760,"/size":0,"/vaddr":6444462704,"@id":"??_C@_0BA@JEPBALOD@JetCreateTableW?$AA@"}
 {"/rva":2162128,"/size":0,"/vaddr":6444613072,"@id":"??_C@_0BB@KJPGOIGF@SpInfGetInfStyle?$AA@"}
@@ -160,7 +160,7 @@
 {"/procedure_size":28,"/rva":1050304,"/size":28,"/vaddr":6443501248,"@id":"WinStationSendMessageA"}
 {"/procedure_size":31,"/rva":1050528,"/size":31,"/vaddr":6443501472,"@id":"WmiDevInstToInstanceNameW"}
 {"/procedure_size":28,"/rva":1050304,"/size":28,"/vaddr":6443501248,"@id":"_NWLogonSetAdmin"}
-{"/rva":2374368,"/size":0,"/vaddr":6444825312,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_efswrt_l1_1_0_dll"}
+{"/rva":2374384,"/size":0,"/vaddr":6444825328,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_efswrt_l1_1_0_dll"}
 {"/rva":1685816,"/size":0,"/vaddr":6444136760,"@id":"__imp_LdrGetFileNameFromLoadAsDataTable"}
 {"/rva":2548008,"/size":0,"/vaddr":6444998952,"@id":"__imp_RemoteRegQueryMultipleValues2Wrapper"}
 {"/rva":1685344,"/size":0,"/vaddr":6444136288,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}

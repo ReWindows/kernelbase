@@ -55,7 +55,7 @@
 {"/rva":1904608,"/size":0,"/vaddr":6444355552,"@id":"??_C@_0CH@IOBHHBLG@ext?9ms?9win?9setupapi?9logging?9l1?91@"}
 {"/rva":2073200,"/size":0,"/vaddr":6444524144,"@id":"??_C@_0CI@FAFDABDH@ResourceManagerQueueIsResourceRe@"}
 {"/rva":1845160,"/size":0,"/vaddr":6444296104,"@id":"??_C@_0CJ@FEBBECLD@RmGameModeRegisterPairedAuxiliar@"}
-{"/rva":2293088,"/size":0,"/vaddr":6444744032,"@id":"??_C@_0CK@BIELIPLJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5P@"}
+{"/rva":2293184,"/size":0,"/vaddr":6444744128,"@id":"??_C@_0CK@BIELIPLJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5P@"}
 {"/rva":1924776,"/size":0,"/vaddr":6444375720,"@id":"??_C@_0CL@GHFEKJFM@ext?9ms?9win?9appmodel?9usercontext?9@"}
 {"/rva":1951608,"/size":0,"/vaddr":6444402552,"@id":"??_C@_0CM@OKNLEKDD@AddDownlevelInstalledPackageToRe@"}
 {"/rva":2054800,"/size":0,"/vaddr":6444505744,"@id":"??_C@_0CN@KEGLLMFG@LsaIRegisterPolicyChangeNotifica@"}
@@ -90,7 +90,7 @@
 {"/rva":777572,"/size":224,"/vaddr":6443228516,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
 {"/rva":31548,"/size":0,"/vaddr":6442482492,"@id":"?IncrementStatusVersion@Internal@ARI@@YAJXZ"}
 {"/rva":365056,"/size":0,"/vaddr":6442816000,"@id":"?PathIsVolumeGUIDWorker@@YA_NPEBG@Z"}
-{"/rva":2285752,"/size":0,"/vaddr":6444736696,"@id":"?ReservedEnd@StateFileTime@@0U_FILETIME@@B"}
+{"/rva":2285760,"/size":0,"/vaddr":6444736704,"@id":"?ReservedEnd@StateFileTime@@0U_FILETIME@@B"}
 {"/rva":533488,"/size":0,"/vaddr":6442984432,"@id":"?feclient_EfsClientEncryptFileEx@@YAKPEBG0@Z"}
 {"/rva":2468864,"/size":0,"/vaddr":6444919808,"@id":"?g_SbTableEntry_GetOverlappedResultSwitch_KernelBase@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"AddClipboardFormatListener"}
@@ -251,5 +251,5 @@
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"pSetupDiBuildInfoDataFromStrongName"}
 {"/rva":1894624,"/size":0,"/vaddr":6444345568,"@id":"sCurrency_buffer"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"sqlite3_result_text16"}
-{"/rva":2382336,"/size":0,"/vaddr":6444833280,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2382352,"/size":0,"/vaddr":6444833296,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":2548856,"/size":0,"/vaddr":6444999800,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLA"}

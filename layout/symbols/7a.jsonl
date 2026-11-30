@@ -111,7 +111,7 @@
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"EnterpriseDataCopyProtection"}
 {"/rva":795760,"/size":32,"/vaddr":6443246704,"@id":"EnumSystemLanguageGroupsW"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"FWDeleteFirewallRule"}
-{"/rva":2480176,"/size":0,"/vaddr":6444931120,"@id":"Feature_SuspendPerAppBroker__private_propertyCache"}
+{"/rva":2480240,"/size":0,"/vaddr":6444931184,"@id":"Feature_SuspendPerAppBroker__private_propertyCache"}
 {"/rva":155636,"/size":124,"/vaddr":6442606580,"@id":"FixRegData"}
 {"/procedure_size":3,"/rva":523296,"/size":3,"/vaddr":6442974240,"@id":"FreeCMCResponse"}
 {"/procedure_size":17,"/rva":491904,"/size":17,"/vaddr":6442942848,"@id":"FwHashtableDestroy"}

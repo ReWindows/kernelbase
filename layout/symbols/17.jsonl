@@ -1,4 +1,4 @@
-{"/rva":2297536,"/size":0,"/vaddr":6444748480,"@id":"??_C@_06JMAAFDKG@broker?$AA@"}
+{"/rva":2297560,"/size":0,"/vaddr":6444748504,"@id":"??_C@_06JMAAFDKG@broker?$AA@"}
 {"/rva":1971880,"/size":0,"/vaddr":6444422824,"@id":"??_C@_09IHNDCMLO@PrintDlgA?$AA@"}
 {"/rva":1731992,"/size":0,"/vaddr":6444182936,"@id":"??_C@_09LILHBHJJ@CopyFileW?$AA@"}
 {"/rva":1755808,"/size":0,"/vaddr":6444206752,"@id":"??_C@_0BA@DCDGJGOE@RoParseTypeName?$AA@"}
@@ -90,11 +90,11 @@
 {"/rva":2184312,"/size":0,"/vaddr":6444635256,"@id":"??_C@_0O@NDDJLEHM@GetUpdateRect?$AA@"}
 {"/rva":2180920,"/size":0,"/vaddr":6444631864,"@id":"??_C@_0P@FENPCPLI@SetWindowLongA?$AA@"}
 {"/rva":1752464,"/size":0,"/vaddr":6444203408,"@id":"??_C@_0P@KKLBGGBO@auxGetDevCapsA?$AA@"}
-{"/rva":2291064,"/size":0,"/vaddr":6444742008,"@id":"??_C@_13BBDEGPLJ@?$AA?$CK?$AA?$AA@"}
+{"/rva":2291080,"/size":0,"/vaddr":6444742024,"@id":"??_C@_13BBDEGPLJ@?$AA?$CK?$AA?$AA@"}
 {"/rva":2277920,"/size":0,"/vaddr":6444728864,"@id":"??_C@_15ECHPDCDN@?$AG?$CL?$AG?0?$AA?$AA@"}
 {"/rva":1703304,"/size":0,"/vaddr":6444154248,"@id":"??_C@_1DK@DOBIJCFC@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAM?$AAt?$AAc?$AAU?$AAv?$AAc?$AA_?$AAc?$AAw?$AA5?$AAn?$AA1?$AAh?$AA2?$AAt?$AAx?$AAy?$AAe?$AAw?$AAy?$AA?$AA@"}
 {"/rva":1713760,"/size":0,"/vaddr":6444164704,"@id":"??_C@_1EK@GAIAACBD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?9?$AAa?$AAp?$AAp?$AAc?$AAo?$AAm?$AAp?$AAa?$AAt?$AA?9?$AAl?$AA1@"}
-{"/rva":2297632,"/size":0,"/vaddr":6444748576,"@id":"??_C@_1LM@GNENOPIB@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AA?$CF?$AAs?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AAc?$AAo?$AAn?$AAh?$AAo?$AAs?$AAt?$AA?4?$AAe?$AAx?$AAe?$AA?5?$AA?9?$AA?9?$AAh?$AAe@"}
+{"/rva":2297584,"/size":0,"/vaddr":6444748528,"@id":"??_C@_1LM@GNENOPIB@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AA?$CF?$AAs?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AAc?$AAo?$AAn?$AAh?$AAo?$AAs?$AAt?$AA?4?$AAe?$AAx?$AAe?$AA?5?$AA?9?$AA?9?$AAh?$AAe@"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?SubmitRequestForData@@YAJPEBGK00PEAPEAG@Z"}
 {"/rva":1886944,"/size":0,"/vaddr":6444337888,"@id":"AuthenticationAuthoritySids"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"CheckSignatureInFile"}

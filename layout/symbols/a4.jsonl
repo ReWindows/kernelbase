@@ -264,4 +264,4 @@
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"glVertexAttrib3f"}
 {"/rva":529616,"/size":0,"/vaddr":6442980560,"@id":"sqlite3_expired"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"sqlite3_randomness"}
-{"/rva":2382720,"/size":0,"/vaddr":6444833664,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2382736,"/size":0,"/vaddr":6444833680,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLB"}

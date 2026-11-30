@@ -83,7 +83,7 @@
 {"/rva":2276720,"/size":0,"/vaddr":6444727664,"@id":"??_C@_15FOMCIDHG@?$AAd?$AAa?$AA?$AA@"}
 {"/rva":2277280,"/size":0,"/vaddr":6444728224,"@id":"??_C@_15PIEHLOKD@?$AAl?$AAm?$AA?$AA@"}
 {"/rva":2280072,"/size":0,"/vaddr":6444731016,"@id":"??_C@_19JMIJHJNO@?$AA?4?$AAn?$AAl?$AAp?$AA?$AA@"}
-{"/rva":2264584,"/size":0,"/vaddr":6444715528,"@id":"??_C@_1M@LJLLBDFE@?$AAc?$AAo?$AAm?$AA2?$AA?4?$AA?$AA@"}
+{"/rva":2264552,"/size":0,"/vaddr":6444715496,"@id":"??_C@_1M@LJLLBDFE@?$AAc?$AAo?$AAm?$AA2?$AA?4?$AA?$AA@"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?CDPCreateDirectNotificationHost@@YAJPEAPEAPEAX@Z"}
 {"/rva":62696,"/size":0,"/vaddr":6442513640,"@id":"?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z"}
 {"/rva":937720,"/size":104,"/vaddr":6443388664,"@id":"?DirectoryExists@Common@@YAJPEBGPEA_N@Z"}

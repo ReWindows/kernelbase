@@ -78,7 +78,7 @@
 {"/rva":777464,"/size":108,"/vaddr":6443228408,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/rva":261040,"/size":12,"/vaddr":6442711984,"@id":"?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
 {"/rva":18044,"/size":0,"/vaddr":6442468988,"@id":"?SetSize@ShStrA@@QEAAJK@Z"}
-{"/rva":2481448,"/size":0,"/vaddr":6444932392,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
+{"/rva":2481512,"/size":0,"/vaddr":6444932456,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/procedure_size":6,"/rva":1051824,"/size":6,"/vaddr":6443502768,"@id":"AccessibleObjectFromWindow"}
 {"/procedure_size":3,"/rva":523296,"/size":3,"/vaddr":6442974240,"@id":"AddItemToRecentDocs"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"AddUserLanguagesToContext"}

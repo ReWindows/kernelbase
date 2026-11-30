@@ -110,12 +110,12 @@
 {"/procedure_size":10,"/rva":537568,"/size":10,"/vaddr":6442988512,"@id":"WSCDeinstallProvider32"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"WinHttpGetDefaultProxyConfiguration"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WinHttpPacJsWorkerMain"}
-{"/rva":2481684,"/size":0,"/vaddr":6444932628,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkknlwvoUhgzgvnzmztviUzkrhvgUoryUlyquivUznwGEUkivxlnkOlyq@StateManagerApiSetLib"}
+{"/rva":2481748,"/size":0,"/vaddr":6444932692,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkknlwvoUhgzgvnzmztviUzkrhvgUoryUlyquivUznwGEUkivxlnkOlyq@StateManagerApiSetLib"}
 {"/rva":2473352,"/size":0,"/vaddr":6444924296,"@id":"__hmod__api_ms_win_security_sddl_l1_1_0_dll"}
 {"/rva":1682904,"/size":0,"/vaddr":6444133848,"@id":"__imp_NtReleaseMutant"}
 {"/rva":1687392,"/size":0,"/vaddr":6444138336,"@id":"__imp_RtlSetCurrentDirectory_U"}
 {"/rva":1683720,"/size":0,"/vaddr":6444134664,"@id":"__imp_sqrt"}
-{"/rva":2301480,"/size":0,"/vaddr":6444752424,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":2301504,"/size":0,"/vaddr":6444752448,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":555488,"/size":36,"/vaddr":6443006432,"@id":"__security_check_cookie"}
 {"/rva":563760,"/size":0,"/vaddr":6443014704,"@id":"api_ms_win_appmodel_state_l1_2_0_UnregisterStateLock"}
 {"/rva":563792,"/size":0,"/vaddr":6443014736,"@id":"api_ms_win_core_bicltapi_l1_1_4_BiQuerySystemStateBroadcastChannels"}

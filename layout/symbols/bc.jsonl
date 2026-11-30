@@ -63,7 +63,7 @@
 {"/rva":1847040,"/size":0,"/vaddr":6444297984,"@id":"??_C@_0CK@JONGPJAN@SamIGetResourceGroupMembershipsT@"}
 {"/rva":1940488,"/size":0,"/vaddr":6444391432,"@id":"??_C@_0CM@OKGLFADJ@api?9ms?9win?9core?9registry?9private@"}
 {"/rva":1842152,"/size":0,"/vaddr":6444293096,"@id":"??_C@_0CO@JFMDPCIH@RefreshSuspendFolderPolicyAndUpl@"}
-{"/rva":2295624,"/size":0,"/vaddr":6444746568,"@id":"??_C@_0DJ@GPOAPNEH@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEBU@"}
+{"/rva":2295784,"/size":0,"/vaddr":6444746728,"@id":"??_C@_0DJ@GPOAPNEH@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEBU@"}
 {"/rva":1782608,"/size":0,"/vaddr":6444233552,"@id":"??_C@_0DM@ENJEABL@AudioPolicyManagerExtension_RpcH@"}
 {"/rva":2203440,"/size":0,"/vaddr":6444654384,"@id":"??_C@_0L@NIADIAOF@WsSkipNode?$AA@"}
 {"/rva":1897920,"/size":0,"/vaddr":6444348864,"@id":"??_C@_0M@DAJLBFHJ@prntvpt?4dll?$AA@"}
@@ -155,7 +155,7 @@
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"WerpTraceUnmappedVaRangesStatistics"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"WinBioDeleteTemplate"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"WinHttpCreateUrl"}
-{"/rva":2482560,"/size":0,"/vaddr":6444933504,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUzexlivUkfyorhsvwUwolzwUlyquivUznwGEUzexlivkxsOlyq@dloadavcore"}
+{"/rva":2482624,"/size":0,"/vaddr":6444933568,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUzexlivUkfyorhsvwUwolzwUlyquivUznwGEUzexlivkxsOlyq@dloadavcore"}
 {"/rva":2548424,"/size":0,"/vaddr":6444999368,"@id":"__imp_BaseDumpAppcompatCacheWorker"}
 {"/rva":2547992,"/size":0,"/vaddr":6444998936,"@id":"__imp_BaseRegFlushKey"}
 {"/rva":1687640,"/size":0,"/vaddr":6444138584,"@id":"__imp_RtlFreeHeap"}

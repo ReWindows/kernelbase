@@ -1,4 +1,4 @@
-{"/rva":2288512,"/size":0,"/vaddr":6444739456,"@id":"??_C@_04DLDJKMIA@xn?9?9?$AA@"}
+{"/rva":2288504,"/size":0,"/vaddr":6444739448,"@id":"??_C@_04DLDJKMIA@xn?9?9?$AA@"}
 {"/rva":1802044,"/size":0,"/vaddr":6444252988,"@id":"??_C@_06HCHFPBLG@DPtoLP?$AA@"}
 {"/rva":1740368,"/size":0,"/vaddr":6444191312,"@id":"??_C@_07KABOABKI@StrSpnA?$AA@"}
 {"/rva":1754960,"/size":0,"/vaddr":6444205904,"@id":"??_C@_09BIKEDLBE@UnionRect?$AA@"}
@@ -109,7 +109,7 @@
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"HNetCfgStartSharing"}
 {"/rva":494560,"/size":32,"/vaddr":6442945504,"@id":"HeapValidate"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"InSendMessageEx"}
-{"/rva":2421902,"/size":0,"/vaddr":6444872846,"@id":"InterlockedPushEntrySList"}
+{"/rva":2421918,"/size":0,"/vaddr":6444872862,"@id":"InterlockedPushEntrySList"}
 {"/rva":558776,"/size":0,"/vaddr":6443009720,"@id":"IsBaseDumpAppcompatCacheWorkerPresent"}
 {"/rva":33264,"/size":80,"/vaddr":6442484208,"@id":"IsSideloadingEnabled"}
 {"/procedure_size":6,"/rva":534112,"/size":6,"/vaddr":6442985056,"@id":"JetAttachDatabase2A"}
@@ -243,6 +243,6 @@
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHCreateItemFromParsingName"}
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerpSetIntegratorReportId"}
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"ext_ms_win_wer_reporting_l1_1_3_WerpCreateIntegratorReportId"}
-{"/rva":2480144,"/size":0,"/vaddr":6444931088,"@id":"gSystemLocale"}
+{"/rva":2480208,"/size":0,"/vaddr":6444931152,"@id":"gSystemLocale"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"glDeleteTextures"}
 {"/rva":529616,"/size":0,"/vaddr":6442980560,"@id":"sqlite3_compileoption_used"}

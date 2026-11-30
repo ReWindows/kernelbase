@@ -1,6 +1,6 @@
 {"/procedure_size":296,"/rva":879104,"/size":296,"/vaddr":6443330048,"@id":"<lambda_005b23434ecc78b7a1babe0b05a4cb8f>::operator()"}
 {"/rva":908672,"/size":200,"/vaddr":6443359616,"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
-{"/rva":2288196,"/size":0,"/vaddr":6444739140,"@id":"??_C@_03JODACOMD@nul?$AA@"}
+{"/rva":2288184,"/size":0,"/vaddr":6444739128,"@id":"??_C@_03JODACOMD@nul?$AA@"}
 {"/rva":2032456,"/size":0,"/vaddr":6444483400,"@id":"??_C@_06COOBLDEK@PlgBlt?$AA@"}
 {"/rva":2157912,"/size":0,"/vaddr":6444608856,"@id":"??_C@_07GIKNCCMF@StrCmpW?$AA@"}
 {"/rva":1930224,"/size":0,"/vaddr":6444381168,"@id":"??_C@_07PCFCAFCH@cdp?4dll?$AA@"}
@@ -92,7 +92,7 @@
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"?ObjectStublessClient6@@YAXXZ"}
 {"/rva":533728,"/size":0,"/vaddr":6442984672,"@id":"?ShouldAllowFlashForImmersiveBrowser@@YAJPEAUIUri@@HPEAH@Z"}
 {"/rva":2466464,"/size":0,"/vaddr":6444917408,"@id":"?g_SbTableEntry_GetFileVersionInfoSwitch_GetFileVersion@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
-{"/rva":2479824,"/size":0,"/vaddr":6444930768,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
+{"/rva":2479888,"/size":0,"/vaddr":6444930832,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
 {"/rva":997920,"/size":240,"/vaddr":6443448864,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/rva":1872144,"/size":0,"/vaddr":6444323088,"@id":"AppModelRuntimeAppIntegrityCheckTimedOut"}
 {"/rva":261424,"/size":592,"/vaddr":6442712368,"@id":"BasePrepareReasonContext"}

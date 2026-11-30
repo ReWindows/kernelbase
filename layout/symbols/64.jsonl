@@ -1,5 +1,5 @@
 {"/rva":908272,"/size":108,"/vaddr":6443359216,"@id":"??$FormatVersion@D@ReservedForLocalUse@@YA_NAEBUPACKAGE_VERSION@@IPEAIPEAD@Z"}
-{"/rva":2288368,"/size":0,"/vaddr":6444739312,"@id":"??_C@_05DOJLNEDI@com2?4?$AA@"}
+{"/rva":2288384,"/size":0,"/vaddr":6444739328,"@id":"??_C@_05DOJLNEDI@com2?4?$AA@"}
 {"/rva":2186200,"/size":0,"/vaddr":6444637144,"@id":"??_C@_08NAIDMDDN@EndPaint?$AA@"}
 {"/rva":1792408,"/size":0,"/vaddr":6444243352,"@id":"??_C@_0BA@CGPOFBBK@DWMGhostCleanup?$AA@"}
 {"/rva":2080200,"/size":0,"/vaddr":6444531144,"@id":"??_C@_0BA@DCIOBNHG@NCryptImportKey?$AA@"}
@@ -32,7 +32,7 @@
 {"/rva":2148296,"/size":0,"/vaddr":6444599240,"@id":"??_C@_0BG@EPNOJACE@RevertSecurityContext?$AA@"}
 {"/rva":2153296,"/size":0,"/vaddr":6444604240,"@id":"??_C@_0BG@FHHGAHMJ@SetupDiEnumDeviceInfo?$AA@"}
 {"/rva":2150912,"/size":0,"/vaddr":6444601856,"@id":"??_C@_0BG@KEFCAKDN@SetupGetMultiSzFieldW?$AA@"}
-{"/rva":2265640,"/size":0,"/vaddr":6444716584,"@id":"??_C@_0BH@EIHEGPGF@AntiTheftProtectDevice?$AA@"}
+{"/rva":2265776,"/size":0,"/vaddr":6444716720,"@id":"??_C@_0BH@EIHEGPGF@AntiTheftProtectDevice?$AA@"}
 {"/rva":2006624,"/size":0,"/vaddr":6444457568,"@id":"??_C@_0BH@ELGOPOIL@EdpDllCredentialCreate?$AA@"}
 {"/rva":1802576,"/size":0,"/vaddr":6444253520,"@id":"??_C@_0BH@IMKJPKPE@GetOutlineTextMetricsA?$AA@"}
 {"/rva":2224024,"/size":0,"/vaddr":6444674968,"@id":"??_C@_0BH@KHAJOKIA@mixerSetControlDetails?$AA@"}
@@ -94,7 +94,7 @@
 {"/rva":537844,"/size":0,"/vaddr":6442988788,"@id":"?PathCchAddBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"}
 {"/rva":533216,"/size":32,"/vaddr":6442984160,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?RsopAccessCheckByTypeInternal@@YAJPEAX00KPEAU_OBJECT_TYPE_LIST@@KPEAU_GENERIC_MAPPING@@PEAU_PRIVILEGE_SET@@PEAK4PEAH@Z"}
-{"/rva":2481440,"/size":0,"/vaddr":6444932384,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
+{"/rva":2481504,"/size":0,"/vaddr":6444932448,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"AllocateVirtualMachineDomainSid"}
 {"/procedure_size":32,"/rva":1041122,"/size":32,"/vaddr":6443492066,"@id":"BaseDllMapResourceIdA$filt$1"}
 {"/rva":839300,"/size":124,"/vaddr":6443290244,"@id":"BasepIsRealtimeAllowed"}

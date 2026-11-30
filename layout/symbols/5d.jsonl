@@ -77,7 +77,7 @@
 {"/rva":2282880,"/size":0,"/vaddr":6444733824,"@id":"??_C@_1CI@HLJEIACA@?$AAU?$AAn?$AAr?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAS?$AAt?$AAa?$AAt?$AAe?$AAL?$AAo?$AAc?$AAk?$AA?$AA@"}
 {"/rva":368764,"/size":236,"/vaddr":6442819708,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?CDPGetDeviceCache@@YAJPEAPEAPEAX@Z"}
-{"/rva":2481456,"/size":0,"/vaddr":6444932400,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@ZEA"}
+{"/rva":2481520,"/size":0,"/vaddr":6444932464,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@ZEA"}
 {"/procedure_size":28,"/rva":1053520,"/size":28,"/vaddr":6443504464,"@id":"AddGadgetMessageHandler"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"AppCacheGetDownloadList"}
 {"/rva":278308,"/size":300,"/vaddr":6442729252,"@id":"BaseRegMapClassRegistrationKey"}
@@ -90,7 +90,7 @@
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"DwmpRegisterThumbnail"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"EdpCredentialCreate"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"EdpWriteLogSiteLearningEvents"}
-{"/rva":2409508,"/size":0,"/vaddr":6444860452,"@id":"EventProviderEnabled#1"}
+{"/rva":2409524,"/size":0,"/vaddr":6444860468,"@id":"EventProviderEnabled#1"}
 {"/rva":1052656,"/size":0,"/vaddr":6443503600,"@id":"FidoSignWithCredential"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"FreeGPOListW"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"FwGetRemoteAdminSettings"}
@@ -129,7 +129,7 @@
 {"/procedure_size":12,"/rva":1057216,"/size":12,"/vaddr":6443508160,"@id":"VariantGetInt16Elem"}
 {"/rva":514096,"/size":32,"/vaddr":6442965040,"@id":"VerQueryValueA#1"}
 {"/rva":1062800,"/size":0,"/vaddr":6443513744,"@id":"WTSQuerySessionInformationA"}
-{"/rva":2441182,"/size":0,"/vaddr":6444892126,"@id":"WaitForThreadpoolWaitCallbacks"}
+{"/rva":2441198,"/size":0,"/vaddr":6444892142,"@id":"WaitForThreadpoolWaitCallbacks"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"WerpAuxmdFreeCopyBuffer"}
 {"/procedure_size":29,"/rva":973763,"/size":29,"/vaddr":6443424707,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
 {"/procedure_size":10,"/rva":537232,"/size":10,"/vaddr":6442988176,"@id":"WinBioGetDomainLogonSetting"}

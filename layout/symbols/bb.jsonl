@@ -95,7 +95,7 @@
 {"/rva":1715152,"/size":0,"/vaddr":6444166096,"@id":"??_C@_1EG@FAJDMOAA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAh?$AAe?$AAl?$AAl?$AA3?$AA2?$AA?9?$AAs?$AAh?$AAe?$AAl?$AAl?$AAc?$AAo?$AAm?$AA?9?$AAl?$AA1?$AA?9?$AA1@"}
 {"/rva":938900,"/size":10756,"/vaddr":6443389844,"@id":"?CheckIfRepairNeeded@ZuneMusicRepairer@@CAJPEBGPEA_N@Z"}
 {"/rva":1052256,"/size":32,"/vaddr":6443503200,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
-{"/rva":2401981,"/size":0,"/vaddr":6444852925,"@id":"AcquireSRWLockShared"}
+{"/rva":2401997,"/size":0,"/vaddr":6444852941,"@id":"AcquireSRWLockShared"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"AddPrintProvidorW"}
 {"/rva":2273072,"/size":0,"/vaddr":6444724016,"@id":"AppModelRuntimePackageFamilyRegistryCorruptCannotRepair"}
 {"/procedure_size":28,"/rva":1050304,"/size":28,"/vaddr":6443501248,"@id":"AuditSetPerUserPolicy"}

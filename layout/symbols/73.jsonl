@@ -1,5 +1,5 @@
 {"/procedure_size":193,"/rva":932936,"/size":193,"/vaddr":6443383880,"@id":"<lambda_ae51460c218626b52ce943698ed1c3cc>::operator()"}
-{"/rva":2288504,"/size":0,"/vaddr":6444739448,"@id":"??_C@_05NPLPLHN@lpt8?4?$AA@"}
+{"/rva":2288488,"/size":0,"/vaddr":6444739432,"@id":"??_C@_05NPLPLHN@lpt8?4?$AA@"}
 {"/rva":1991440,"/size":0,"/vaddr":6444442384,"@id":"??_C@_09IGJNJEBD@BigStrcat?$AA@"}
 {"/rva":2178968,"/size":0,"/vaddr":6444629912,"@id":"??_C@_0BA@LOOLFCKF@GetMarkOfTheWeb?$AA@"}
 {"/rva":1735088,"/size":0,"/vaddr":6444186032,"@id":"??_C@_0BA@OAHOJEA@HRGN_UserFree64?$AA@"}
@@ -95,7 +95,7 @@
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?PAL_ServiceFreeTransientObjectSecurityAttribute@Nfp@@YAJPEAPEAU_SECURITY_ATTRIBUTES@@@Z"}
 {"/rva":563680,"/size":0,"/vaddr":6443014624,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserFree64@@YAXPEAKPEAPEAUHSTRING__@@@Z"}
 {"/rva":1706216,"/size":0,"/vaddr":6444157160,"@id":"AppIntegrityProcessCreationStop"}
-{"/rva":2480608,"/size":0,"/vaddr":6444931552,"@id":"BasepPriorityStateLock"}
+{"/rva":2480672,"/size":0,"/vaddr":6444931616,"@id":"BasepPriorityStateLock"}
 {"/procedure_size":6,"/rva":533744,"/size":6,"/vaddr":6442984688,"@id":"CM_Unregister_Notification"}
 {"/rva":533712,"/size":0,"/vaddr":6442984656,"@id":"CallNtPowerInformation"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"ConvertInterfaceIndexToLuid"}
@@ -220,7 +220,7 @@
 {"/rva":563616,"/size":0,"/vaddr":6443014560,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_ShellMessageBoxA"}
 {"/rva":563680,"/size":0,"/vaddr":6443014624,"@id":"ext_ms_win_wer_reporting_l1_1_1_WerStoreClose"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"glUniform1iv"}
-{"/rva":2479184,"/size":0,"/vaddr":6444930128,"@id":"gpServerNlsUserInfo"}
+{"/rva":2479248,"/size":0,"/vaddr":6444930192,"@id":"gpServerNlsUserInfo"}
 {"/procedure_size":6,"/rva":536560,"/size":6,"/vaddr":6442987504,"@id":"lineOpenA"}
 {"/rva":2548072,"/size":0,"/vaddr":6444999016,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLA"}
-{"/rva":2376408,"/size":0,"/vaddr":6444827352,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2376424,"/size":0,"/vaddr":6444827368,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -65,9 +65,9 @@
 {"/rva":2276148,"/size":0,"/vaddr":6444727092,"@id":"??_C@_15BIIBEOD@?$AA?$KI?$AD?$AB?$AA?$AA@"}
 {"/rva":2278608,"/size":0,"/vaddr":6444729552,"@id":"??_C@_15GGJIMPNB@?$AG?$CI?$AG1?$AA?$AA@"}
 {"/rva":2278088,"/size":0,"/vaddr":6444729032,"@id":"??_C@_15IONHJHLI@?$AG7?$AG?9?$AA?$AA@"}
-{"/rva":2264296,"/size":0,"/vaddr":6444715240,"@id":"??_C@_19KOJLFGCH@?$AAc?$AAo?$AAm?$AA8?$AA?$AA@"}
+{"/rva":2264328,"/size":0,"/vaddr":6444715272,"@id":"??_C@_19KOJLFGCH@?$AAc?$AAo?$AAm?$AA8?$AA?$AA@"}
 {"/rva":2253656,"/size":0,"/vaddr":6444704600,"@id":"??_C@_19OMOAPHA@?$AA?4?$AAp?$AAp?$AAt?$AA?$AA@"}
-{"/rva":2299912,"/size":0,"/vaddr":6444750856,"@id":"??_C@_1BC@JNJCKBJF@?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AA?$AA@"}
+{"/rva":2299944,"/size":0,"/vaddr":6444750888,"@id":"??_C@_1BC@JNJCKBJF@?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AA?$AA@"}
 {"/rva":1715456,"/size":0,"/vaddr":6444166400,"@id":"??_C@_1FC@EIGDPCGG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAf?$AAe?$AAc?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?9?$AAe?$AAn?$AAc?$AAr?$AAy?$AAp?$AAt?$AAe?$AAd?$AAf?$AAi?$AAl@"}
 {"/rva":371624,"/size":0,"/vaddr":6442822568,"@id":"?BreakLogon@@YAXPEAGPEAU_LOGON@@@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?CvGetData@@YAJ_KKPEAX@Z"}
@@ -213,7 +213,7 @@
 {"/rva":564032,"/size":0,"/vaddr":6443014976,"@id":"ext_ms_win_profile_userenv_l1_1_0_ProcessGroupPolicyCompletedWorker"}
 {"/rva":563696,"/size":0,"/vaddr":6443014640,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorGetGyrData"}
 {"/rva":563616,"/size":0,"/vaddr":6443014560,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_AssocIsDangerous"}
-{"/rva":2479608,"/size":0,"/vaddr":6444930552,"@id":"gpOneCustomHashNode"}
+{"/rva":2479672,"/size":0,"/vaddr":6444930616,"@id":"gpOneCustomHashNode"}
 {"/rva":1894112,"/size":0,"/vaddr":6444345056,"@id":"sPositiveSign_buffer"}
-{"/rva":2374872,"/size":0,"/vaddr":6444825816,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":2375312,"/size":0,"/vaddr":6444826256,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2374888,"/size":0,"/vaddr":6444825832,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2375328,"/size":0,"/vaddr":6444826272,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLN"}

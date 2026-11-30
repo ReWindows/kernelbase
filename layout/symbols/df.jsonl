@@ -76,7 +76,7 @@
 {"/rva":1839608,"/size":0,"/vaddr":6444290552,"@id":"??_C@_0M@JAOKBFKC@CloseWindow?$AA@"}
 {"/rva":2076024,"/size":0,"/vaddr":6444526968,"@id":"??_C@_0M@LNBBMCMO@DMOGetTypes?$AA@"}
 {"/rva":1802648,"/size":0,"/vaddr":6444253592,"@id":"??_C@_0N@BDFGCEOP@SetTextAlign?$AA@"}
-{"/rva":2298824,"/size":0,"/vaddr":6444749768,"@id":"??_C@_0N@DAEEAGFM@QueueUserAPC?$AA@"}
+{"/rva":2298856,"/size":0,"/vaddr":6444749800,"@id":"??_C@_0N@DAEEAGFM@QueueUserAPC?$AA@"}
 {"/rva":1957376,"/size":0,"/vaddr":6444408320,"@id":"??_C@_0N@FEMEOBP@Bcp47IsValid?$AA@"}
 {"/rva":2168168,"/size":0,"/vaddr":6444619112,"@id":"??_C@_0N@KKNKBNPC@Tbsi_ShaHash?$AA@"}
 {"/rva":2052456,"/size":0,"/vaddr":6444503400,"@id":"??_C@_0N@KPLEABFO@KRShowKeyMgr?$AA@"}
@@ -88,12 +88,12 @@
 {"/rva":2185552,"/size":0,"/vaddr":6444636496,"@id":"??_C@_0O@NGMJCAIB@GetClientRect?$AA@"}
 {"/rva":1751640,"/size":0,"/vaddr":6444202584,"@id":"??_C@_0P@BNFGPPJC@joyGetDevCapsA?$AA@"}
 {"/rva":1796792,"/size":0,"/vaddr":6444247736,"@id":"??_C@_0P@EDOPIGEG@WaitRemotePipe?$AA@"}
-{"/rva":2266272,"/size":0,"/vaddr":6444717216,"@id":"??_C@_0P@MMAHKKKJ@WHvMapGpaRange?$AA@"}
+{"/rva":2266168,"/size":0,"/vaddr":6444717112,"@id":"??_C@_0P@MMAHKKKJ@WHvMapGpaRange?$AA@"}
 {"/rva":1983064,"/size":0,"/vaddr":6444434008,"@id":"??_C@_0P@OBJOHLIE@CryptXmlEncode?$AA@"}
 {"/rva":2277664,"/size":0,"/vaddr":6444728608,"@id":"??_C@_15CNKFHLAK@?$AF?h?$AF?$LM?$AA?$AA@"}
 {"/rva":2279248,"/size":0,"/vaddr":6444730192,"@id":"??_C@_15MNDLKOHE@?$PN?$AM?$AG?4?$AA?$AA@"}
 {"/rva":2271888,"/size":0,"/vaddr":6444722832,"@id":"??_C@_19ENFJPNAJ@?$AA?3?$AA?1?$AA?1?$AA?1?$AA?$AA@"}
-{"/rva":2264536,"/size":0,"/vaddr":6444715480,"@id":"??_C@_1M@DPCPGBPK@?$AAc?$AAo?$AAm?$AA1?$AA?4?$AA?$AA@"}
+{"/rva":2264568,"/size":0,"/vaddr":6444715512,"@id":"??_C@_1M@DPCPGBPK@?$AAc?$AAo?$AAm?$AA1?$AA?4?$AA?$AA@"}
 {"/rva":243128,"/size":0,"/vaddr":6442694072,"@id":"?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z"}
 {"/rva":765616,"/size":28,"/vaddr":6443216560,"@id":"?MayNeedExtendedLengthPrefix@@YA_NW4PATHCCH_OPTIONS@@@Z"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"?NdrProxyForwardingFunction27@@YAXXZ"}
@@ -257,4 +257,4 @@
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"glUniform2fv"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"glUniform2i"}
 {"/rva":529616,"/size":0,"/vaddr":6442980560,"@id":"sqlite3_profile"}
-{"/rva":2382200,"/size":0,"/vaddr":6444833144,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2382216,"/size":0,"/vaddr":6444833160,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}

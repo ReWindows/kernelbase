@@ -68,7 +68,7 @@
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?CDPCreateAllDevicesQuery@@YAJPEAPEAPEAX@Z"}
 {"/rva":95228,"/size":0,"/vaddr":6442546172,"@id":"?InitializeCommonString@String@Common@@SAJPEAGPEAUCOMMON_STRING@2@@Z"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"?ObjectStublessClient13@@YAXXZ"}
-{"/rva":2481488,"/size":0,"/vaddr":6444932432,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
+{"/rva":2481552,"/size":0,"/vaddr":6444932496,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
 {"/procedure_size":31,"/rva":1050528,"/size":31,"/vaddr":6443501472,"@id":"BluetoothGetServicePnpInstance"}
 {"/rva":739616,"/size":64,"/vaddr":6443190560,"@id":"CharNextExA"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"ClipGetFileIdFromAssociateId"}
@@ -129,9 +129,9 @@
 {"/procedure_size":20,"/rva":1052480,"/size":20,"/vaddr":6443503424,"@id":"WSDCreateDeviceProxyAdvanced"}
 {"/rva":1062800,"/size":0,"/vaddr":6443513744,"@id":"WTSCreateListenerW"}
 {"/rva":1062800,"/size":0,"/vaddr":6443513744,"@id":"WTSFreeMemoryExW"}
-{"/rva":2441130,"/size":0,"/vaddr":6444892074,"@id":"WaitForThreadpoolTimerCallbacks"}
+{"/rva":2441146,"/size":0,"/vaddr":6444892090,"@id":"WaitForThreadpoolTimerCallbacks"}
 {"/procedure_size":6,"/rva":535536,"/size":6,"/vaddr":6442986480,"@id":"WsAddErrorString"}
-{"/rva":2301488,"/size":0,"/vaddr":6444752432,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":2301500,"/size":0,"/vaddr":6444752444,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":2473416,"/size":0,"/vaddr":6444924360,"@id":"__hmod__ext_ms_win_kernelbase_processthread_l1_1_0_dll"}
 {"/rva":1686968,"/size":0,"/vaddr":6444137912,"@id":"__imp_NtMapViewOfSectionEx"}
 {"/rva":1684968,"/size":0,"/vaddr":6444135912,"@id":"__imp_RtlExitUserThread"}

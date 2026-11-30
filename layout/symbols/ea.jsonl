@@ -63,7 +63,7 @@
 {"/rva":1855704,"/size":0,"/vaddr":6444306648,"@id":"??_C@_0CL@EMACGHFJ@SHELL32_CFillPropertiesTask_Crea@"}
 {"/rva":1821008,"/size":0,"/vaddr":6444271952,"@id":"??_C@_0CL@FBKABOOL@AreThereVisibleLogoffScriptsInte@"}
 {"/rva":1766304,"/size":0,"/vaddr":6444217248,"@id":"??_C@_0CL@NJKLODCB@Global_WindowsStorage_dwThreadIn@"}
-{"/rva":2296016,"/size":0,"/vaddr":6444746960,"@id":"??_C@_0GH@BPBBFPDN@WER?1CrashAPI?3?$CFu?3?5WARNING?5NtQuery@"}
+{"/rva":2296208,"/size":0,"/vaddr":6444747152,"@id":"??_C@_0GH@BPBBFPDN@WER?1CrashAPI?3?$CFu?3?5WARNING?5NtQuery@"}
 {"/rva":2131192,"/size":0,"/vaddr":6444582136,"@id":"??_C@_0L@IDKDBMAM@UuidCreate?$AA@"}
 {"/rva":2007904,"/size":0,"/vaddr":6444458848,"@id":"??_C@_0L@LLLGAGNM@JetUpdate2?$AA@"}
 {"/rva":1751704,"/size":0,"/vaddr":6444202648,"@id":"??_C@_0M@EKDBBOLA@joyGetPosEx?$AA@"}
@@ -80,7 +80,7 @@
 {"/rva":768816,"/size":460,"/vaddr":6443219760,"@id":"?FeedFtpServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
 {"/rva":776852,"/size":612,"/vaddr":6443227796,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
 {"/rva":533488,"/size":0,"/vaddr":6442984432,"@id":"?RasGetDeviceConfigInfo@@YAKPEAXPEAK11PEAE@Z"}
-{"/rva":2285760,"/size":0,"/vaddr":6444736704,"@id":"?ReservedBegin@StateFileTime@@0U_FILETIME@@B"}
+{"/rva":2285752,"/size":0,"/vaddr":6444736696,"@id":"?ReservedBegin@StateFileTime@@0U_FILETIME@@B"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?TpmCertGetPreferredMaximumProtocolVersion@@YAJPEAIPEAG@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?TpmGatherLogs@@YAJPEBG@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"AzureDpsDeviceStatus"}

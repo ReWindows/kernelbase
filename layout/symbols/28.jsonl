@@ -87,7 +87,7 @@
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?TpmCertGetFwLinkId@@YAJIPEAI@Z"}
 {"/rva":533728,"/size":0,"/vaddr":6442984672,"@id":"?UnregisterPermanentUrlRedirectionPolicyManager@@YAJXZ"}
 {"/rva":2270241,"/size":0,"/vaddr":6444721185,"@id":"?_TlgEvent@?3???R<lambda_d58ad5d9b3863196242caf1a600a8754>@@QEBA_NAEBUFailureInfo@wil@@@Z@4U<unnamed-type-_TlgEvent>@?3???R1@QEBA_N0@Z@B"}
-{"/rva":2481536,"/size":0,"/vaddr":6444932480,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2481600,"/size":0,"/vaddr":6444932544,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":28,"/rva":1050304,"/size":28,"/vaddr":6443501248,"@id":"AuditQuerySystemPolicy"}
 {"/procedure_size":6,"/rva":533712,"/size":6,"/vaddr":6442984656,"@id":"BCryptFinalizeKeyPair"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"BeginBufferedPaint"}
@@ -252,4 +252,4 @@
 {"/procedure_size":16,"/rva":537760,"/size":16,"/vaddr":6442988704,"@id":"ntohs"}
 {"/rva":529616,"/size":0,"/vaddr":6442980560,"@id":"sqlite3_malloc64"}
 {"/rva":529616,"/size":0,"/vaddr":6442980560,"@id":"sqlite3_mutex_alloc"}
-{"/rva":2374904,"/size":0,"/vaddr":6444825848,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2374920,"/size":0,"/vaddr":6444825864,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -76,14 +76,14 @@
 {"/rva":2277952,"/size":0,"/vaddr":6444728896,"@id":"??_C@_15OHMGGFOA@?$AG?0?$AG?9?$AA?$AA@"}
 {"/rva":1700856,"/size":0,"/vaddr":6444151800,"@id":"??_C@_1CG@MKABJPAC@?$AAO?$AAS?$AAM?$AAa?$AAx?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AAT?$AAe?$AAs?$AAt?$AAe?$AAd?$AA?$AA@"}
 {"/rva":2275896,"/size":0,"/vaddr":6444726840,"@id":"??_C@_1M@IAHIEPHJ@?$AA6?$AA5?$AA0?$AA0?$AA0?$AA?$AA@"}
-{"/rva":2264600,"/size":0,"/vaddr":6444715544,"@id":"??_C@_1M@KELOCDOM@?$AAc?$AAo?$AAm?$AA5?$AA?4?$AA?$AA@"}
+{"/rva":2264632,"/size":0,"/vaddr":6444715576,"@id":"??_C@_1M@KELOCDOM@?$AAc?$AAo?$AAm?$AA5?$AA?4?$AA?$AA@"}
 {"/rva":1051728,"/size":32,"/vaddr":6443502672,"@id":"?GetObjectContext@@YAJPEAPEAUIObjectContext@@@Z"}
 {"/rva":534624,"/size":0,"/vaddr":6442985568,"@id":"?KerbClientDecryptApReply@@YAJPEAUKERB_ENCRYPTED_DATA@@PEAU_KERB_ENCRYPTION_KEY@@PEAPEAUKERB_ENCRYPTED_AP_REPLY@@@Z"}
 {"/rva":873804,"/size":164,"/vaddr":6443324748,"@id":"?LogWriteSettingError@Logging@@SAJJ@Z"}
 {"/rva":98800,"/size":0,"/vaddr":6442549744,"@id":"?OpenWithSid@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z"}
 {"/rva":65280,"/size":0,"/vaddr":6442516224,"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K1K@Z"}
 {"/rva":844304,"/size":172,"/vaddr":6443295248,"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z"}
-{"/rva":2482576,"/size":0,"/vaddr":6444933520,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ@4PAGA"}
+{"/rva":2482640,"/size":0,"/vaddr":6444933584,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ@4PAGA"}
 {"/procedure_size":184,"/rva":39636,"/size":184,"/vaddr":6442490580,"@id":"ARI::DependencyMiniRepository::_DEPENDENCY_GRAPH::SizeAsPackageInfo"}
 {"/rva":987472,"/size":320,"/vaddr":6443438416,"@id":"AccessCheckByTypeAndAuditAlarmW"}
 {"/procedure_size":10,"/rva":536256,"/size":10,"/vaddr":6442987200,"@id":"AssocCreate"}
@@ -142,7 +142,7 @@
 {"/procedure_size":28,"/rva":1050304,"/size":28,"/vaddr":6443501248,"@id":"RegGetMachinePolicyEx"}
 {"/procedure_size":28,"/rva":1051296,"/size":28,"/vaddr":6443502240,"@id":"RegQueryValueExW"}
 {"/procedure_size":3,"/rva":523296,"/size":3,"/vaddr":6442974240,"@id":"ReleaseBindInfo"}
-{"/rva":2433527,"/size":0,"/vaddr":6444884471,"@id":"RemoveVectoredExceptionHandler"}
+{"/rva":2433543,"/size":0,"/vaddr":6444884487,"@id":"RemoveVectoredExceptionHandler"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"SHPropStgReadMultiple"}
 {"/procedure_size":6,"/rva":533712,"/size":6,"/vaddr":6442984656,"@id":"SamCreateGroupInDomain"}
 {"/procedure_size":3,"/rva":533680,"/size":3,"/vaddr":6442984624,"@id":"SampGetDisableResetBadPwdCountForward"}

@@ -86,7 +86,7 @@
 {"/rva":63052,"/size":0,"/vaddr":6442513996,"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
 {"/rva":929336,"/size":168,"/vaddr":6443380280,"@id":"?GetOSMinVersion@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEA_K@Z"}
 {"/rva":2268786,"/size":0,"/vaddr":6444719730,"@id":"?_TlgEvent@?JL@???R<lambda_7963fd5ab6aafe23cd7593b108ee510d>@@QEBA@XZ@4U<unnamed-type-_TlgEvent>@?JL@???R1@QEBA@XZ@B"}
-{"/rva":2479696,"/size":0,"/vaddr":6444930640,"@id":"?ppg@Globals@ARI@@2PEAVProcessPackageGraphEntry@2@EA"}
+{"/rva":2479760,"/size":0,"/vaddr":6444930704,"@id":"?ppg@Globals@ARI@@2PEAVProcessPackageGraphEntry@2@EA"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"ADsFreeEnumerator"}
 {"/procedure_size":178,"/rva":36328,"/size":178,"/vaddr":6442487272,"@id":"AppIntegrityExtensions::GetWindowsAppsLocation"}
 {"/rva":1045076,"/size":236,"/vaddr":6443496020,"@id":"BaseRegOpenClassKey"}
@@ -117,7 +117,7 @@
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"I_CryptNetSetUrlCacheFlushInfo"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"ImmGetCandidateWindow"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"ImmSetConversionStatus"}
-{"/rva":2421386,"/size":0,"/vaddr":6444872330,"@id":"InitializeCriticalSection"}
+{"/rva":2421402,"/size":0,"/vaddr":6444872346,"@id":"InitializeCriticalSection"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"InitiateSystemShutdownA"}
 {"/rva":557952,"/size":0,"/vaddr":6443008896,"@id":"IsBaseRegUnLoadKeyPresent"}
 {"/procedure_size":6,"/rva":533712,"/size":6,"/vaddr":6442984656,"@id":"LsaOfflineSetSystemAccessAccount"}
