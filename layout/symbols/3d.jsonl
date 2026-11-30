@@ -41,6 +41,7 @@
 {"/rva":1437784,"/size":0,"/vaddr":6443888728,"@id":"??_C@_0BK@PKNHFDGB@ClusterRegCreateReadBatch?$AA@"}
 {"/rva":1807976,"/size":0,"/vaddr":6444258920,"@id":"??_C@_0BL@OHAJOMFO@InternetSetStatusCallbackW?$AA@"}
 {"/rva":1636840,"/size":0,"/vaddr":6444087784,"@id":"??_C@_0BM@HPOEJGOP@FaxGetArchiveConfigurationW?$AA@"}
+{"/rva":1591928,"/size":0,"/vaddr":6444042872,"@id":"??_C@_0BN@IGNLKJFL@NgcGetLogonDecryptionKeyName?$AA@"}
 {"/rva":1489328,"/size":0,"/vaddr":6443940272,"@id":"??_C@_0BN@KKHICLJB@UMgrQueryUserContextFromName?$AA@"}
 {"/rva":1414936,"/size":0,"/vaddr":6443865880,"@id":"??_C@_0BO@JDGOBOHJ@GetAuditedPermissionsFromAclW?$AA@"}
 {"/rva":1822136,"/size":0,"/vaddr":6444273080,"@id":"??_C@_0BP@FEEKJINB@sqlite3_column_database_name16?$AA@"}

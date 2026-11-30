@@ -103,6 +103,7 @@
 {"/procedure_size":29,"/rva":520226,"/size":29,"/vaddr":6442971170,"@id":"LocalReAlloc$fin$1"}
 {"/procedure_size":18,"/rva":846448,"/size":18,"/vaddr":6443297392,"@id":"NdrAsyncServerCall"}
 {"/procedure_size":38,"/rva":846480,"/size":38,"/vaddr":6443297424,"@id":"NdrMesTypeAlignSize2"}
+{"/rva":842464,"/size":0,"/vaddr":6443293408,"@id":"NgcGetDeviceProtectionDecryptionKeyName"}
 {"/procedure_size":6,"/rva":513808,"/size":6,"/vaddr":6442964752,"@id":"OneXUpdatePortProfile"}
 {"/rva":478776,"/size":136,"/vaddr":6442929720,"@id":"PerfpFindCounterSet"}
 {"/procedure_size":6,"/rva":512928,"/size":6,"/vaddr":6442963872,"@id":"PowerWriteACValueIndex"}
