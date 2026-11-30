@@ -1,18 +1,18 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7492,"/size":260,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@U3@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@53@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1373952,"/size":160,"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1375216,"/size":160,"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391600,"/size":1200,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1313680,"/size":120,"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1314944,"/size":120,"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436204,"/size":452,"@id":"BasepOpenShadowGlobalDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1174356,"/size":644,"@id":"FeatureTuningInitializeGlobals"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1573404,"/size":44,"@id":"Feature_TestReadyFlag__private_IsEnabledNoReportingNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1076768,"/size":16,"@id":"GetOEMCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1369488,"/size":272,"@id":"GetPackageDependencyInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1192744,"/size":92,"@id":"GetPtrCalDataByEra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1664908,"/size":76,"@id":"LUAIsShadowAdminEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1112336,"/size":208,"@id":"PathCreateFromUrlAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1429648,"/size":64,"@id":"ReadConsoleOutputAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1312096,"/size":160,"@id":"RegisterStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1080528,"/size":112,"@id":"StrChrNIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1241968,"/size":272,"@id":"UrlIsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1662176,"/size":19,"@id":"WdiGetQueuedResolutionId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1234708,"/size":96,"@id":"`anonymous namespace'::ShouldBrokerFromAppApi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1175588,"/size":644,"@id":"FeatureTuningInitializeGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1574684,"/size":44,"@id":"Feature_TestReadyFlag__private_IsEnabledNoReportingNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1078000,"/size":16,"@id":"GetOEMCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1370752,"/size":272,"@id":"GetPackageDependencyInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1193976,"/size":92,"@id":"GetPtrCalDataByEra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1666428,"/size":76,"@id":"LUAIsShadowAdminEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1113568,"/size":208,"@id":"PathCreateFromUrlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1430928,"/size":64,"@id":"ReadConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1313360,"/size":160,"@id":"RegisterStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1081760,"/size":112,"@id":"StrChrNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1243232,"/size":272,"@id":"UrlIsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1663696,"/size":19,"@id":"WdiGetQueuedResolutionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1235972,"/size":96,"@id":"`anonymous namespace'::ShouldBrokerFromAppApi"}
