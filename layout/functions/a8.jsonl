@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":484992,"/size":112,"@id":"GetFileVersionInfoSizeExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":831728,"/size":176,"@id":"GetPackageInstallTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710608,"/size":240,"@id":"GetStringTypeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981040,"/size":9,"@id":"ILIsEqual"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981024,"/size":9,"@id":"ILIsEqual"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38164,"/size":240,"@id":"MakeCPHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":979328,"/size":16,"@id":"MsiLocateComponentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":907944,"/size":40,"@id":"PerfpIsWildcardInstance"}

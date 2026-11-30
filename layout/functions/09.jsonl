@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":383584,"/size":96,"@id":"LocaleNameToLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451616,"/size":136,"@id":"MapChineseJapanese"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370432,"/size":224,"@id":"PathIsValidCharW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981184,"/size":14,"@id":"SHGetFolderPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981168,"/size":14,"@id":"SHGetFolderPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454832,"/size":128,"@id":"VerifyPackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511898,"/size":12,"@id":"__imp_load_BasepQueryModuleChpeSettings"}
