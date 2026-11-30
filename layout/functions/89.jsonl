@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":138524,"/size":708,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713152,"/size":48,"@id":"BasepTpIoCleanupCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849696,"/size":15,"@id":"CreateURLMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790848,"/size":48,"@id":"EnumResourceTypesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712992,"/size":48,"@id":"BasepTpIoCleanupCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849952,"/size":15,"@id":"CreateURLMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790688,"/size":48,"@id":"EnumResourceTypesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16384,"/size":212,"@id":"FoldStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654800,"/size":80,"@id":"IsCharSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654640,"/size":80,"@id":"IsCharSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192688,"/size":432,"@id":"LoadLibraryExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514464,"/size":7,"@id":"MSOOBE_DisplayUI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460240,"/size":96,"@id":"QuirkIsEnabledForPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851264,"/size":20,"@id":"WerUICreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514848,"/size":7,"@id":"MSOOBE_DisplayUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460464,"/size":96,"@id":"QuirkIsEnabledForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851552,"/size":20,"@id":"WerUICreate"}
