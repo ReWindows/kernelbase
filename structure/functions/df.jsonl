@@ -66,3 +66,4 @@
 {"@id":"glUniform2i","symbol_ids":["glUniform2i"]}
 {"@id":"sqlite3_profile","symbol_ids":["sqlite3_profile"]}
 {"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0b95f1578333fd128a0fee4a8740d6a5> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_0b95f1578333fd128a0fee4a8740d6a5> >::NotifyFailure"]}
+{"@id":"wil::details::lambda_call<<lambda_0cc46ca2271cb9c4ac04f8976a4cb401> >::~lambda_call<<lambda_0cc46ca2271cb9c4ac04f8976a4cb401> >","symbol_ids":["wil::details::lambda_call<<lambda_0cc46ca2271cb9c4ac04f8976a4cb401> >::~lambda_call<<lambda_0cc46ca2271cb9c4ac04f8976a4cb401> >"]}

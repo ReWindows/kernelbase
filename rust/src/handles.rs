@@ -158,9 +158,6 @@ pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__DeleteSid_____struc
 pub struct Common_AutoRtlReaderLock { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Common_AutoRtlWriterLock { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Common_Base32Encoding { _opaque: [u8; 0] }
 
 #[repr(C)]

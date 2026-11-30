@@ -51,6 +51,7 @@
 {"@id":"RegQueryConnectionSettings","symbol_ids":["RegQueryConnectionSettings"]}
 {"@id":"ReleaseSemaphore","symbol_ids":["ReleaseSemaphore"]}
 {"@id":"ReplyMessage","symbol_ids":["ReplyMessage"]}
+{"@id":"SamILoopbackConnectEx","symbol_ids":["SamILoopbackConnectEx"]}
 {"@id":"SamOpenDomain","symbol_ids":["SamOpenDomain"]}
 {"@id":"SampGetSerialNumberDomain2","symbol_ids":["SampGetSerialNumberDomain2"]}
 {"@id":"SetRect","symbol_ids":["SetRect"]}

@@ -79,5 +79,4 @@
 {"@id":"__imp_load_RaiseInvalid16BitExeError","symbol_ids":["__imp_load_RaiseInvalid16BitExeError"]}
 {"@id":"`anonymous namespace'::IsoSaveProcessHandle","symbol_ids":["`anonymous namespace'::IsoSaveProcessHandle"]}
 {"@id":"ldap_err2stringW","symbol_ids":["ldap_err2stringW"]}
-{"@id":"wil::details::lambda_call<<lambda_c3551ce9da4339dc0e7c0b39977ab16d> >::~lambda_call<<lambda_c3551ce9da4339dc0e7c0b39977ab16d> >","symbol_ids":["wil::details::lambda_call<<lambda_c3551ce9da4339dc0e7c0b39977ab16d> >::~lambda_call<<lambda_c3551ce9da4339dc0e7c0b39977ab16d> >"]}
 {"@id":"wsprintfW","symbol_ids":["wsprintfW"]}
