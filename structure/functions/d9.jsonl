@@ -4,8 +4,8 @@
 {"@id":"?OpenByApplication@ApplicationExtensionIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z","symbol_ids":["?OpenByApplication@ApplicationExtensionIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z"]}
 {"@id":"?ProcessEapAuthPacket@@YAK_KPEAXP6AX1K1@Z1PEAPEAX@Z","symbol_ids":["?ProcessEapAuthPacket@@YAK_KPEAXP6AX1K1@Z1PEAPEAX@Z"]}
 {"@id":"?ProcessTraceDLOAD@@YAKPEA_KKPEAU_FILETIME@@1@Z","symbol_ids":["?ProcessTraceDLOAD@@YAKPEA_KKPEAU_FILETIME@@1@Z"]}
-{"@id":"?ReportTestAggregateMetrics@TestInProductionTelemetry@details@tip@@SAXPEBIPEBEPEBG0000G@Z","symbol_ids":["?ReportTestAggregateMetrics@TestInProductionTelemetry@details@tip@@SAXPEBIPEBEPEBG0000G@Z"]}
 {"@id":"?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z","symbol_ids":["?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z"]}
+{"@id":"?on_last_process_promotion_requested@details@fc@@YAJXZ","symbol_ids":["?on_last_process_promotion_requested@details@fc@@YAJXZ"]}
 {"@id":"AfpAdminConnect","symbol_ids":["AfpAdminConnect"]}
 {"@id":"ApplyThemeSections","symbol_ids":["ApplyThemeSections"]}
 {"@id":"AuthzSetAppContainerInformation","symbol_ids":["AuthzSetAppContainerInformation"]}
@@ -13,6 +13,7 @@
 {"@id":"CimCreateHardLink","symbol_ids":["CimCreateHardLink"]}
 {"@id":"CryptCATGetMemberInfo","symbol_ids":["CryptCATGetMemberInfo"]}
 {"@id":"CtfImmGenerateMessage","symbol_ids":["CtfImmGenerateMessage","ImmSetOpenStatus"]}
+{"@id":"DmGenerateMaaAttestationClaimsOld","symbol_ids":["DmGenerateMaaAttestationClaimsOld"]}
 {"@id":"DnsConnectionGetProxyList","symbol_ids":["DnsConnectionGetProxyList"]}
 {"@id":"Dns_ParsePacketRecord","symbol_ids":["Dns_ParsePacketRecord","Dns_ReadRecordStructureFromPacket"]}
 {"@id":"DrawThemeIcon","symbol_ids":["DrawThemeIcon"]}

@@ -1,5 +1,6 @@
 {"@id":"??$ReportFailure_Win32@$00@details@wil@@YAJPEAXIPEBD110K@Z","symbol_ids":["??$ReportFailure_Win32@$00@details@wil@@YAJPEAXIPEBD110K@Z"]}
-{"@id":"??$ReportTestResult@$04$01@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$01@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$_Allocate_manually_vector_aligned@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z","symbol_ids":["??$_Allocate_manually_vector_aligned@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z"]}
+{"@id":"??$recover_vector@PEAUTestData@details@tip2@@@details@tip2@@YA_NQEAXPEBXAEAV?$vector_nothrow@PEAUTestData@details@tip2@@@1@@Z","symbol_ids":["??$recover_vector@PEAUTestData@details@tip2@@@details@tip2@@YA_NQEAXPEBXAEAV?$vector_nothrow@PEAUTestData@details@tip2@@@1@@Z"]}
 {"@id":"??1?$unique_ptr@VTransientContext@PackageDependency@ARI@@U?$default_delete@VTransientContext@PackageDependency@ARI@@@wistd@@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@VTransientContext@PackageDependency@ARI@@U?$default_delete@VTransientContext@PackageDependency@ARI@@@wistd@@@wistd@@QEAA@XZ"]}
 {"@id":"?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z","symbol_ids":["?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"]}
 {"@id":"?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"]}

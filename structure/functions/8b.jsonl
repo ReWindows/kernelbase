@@ -1,6 +1,7 @@
 {"@id":"??$AutoPtrRtlHeapDeallocate@Utag_STATE_ENUM_ITEM@@@@YAXPEAUtag_STATE_ENUM_ITEM@@@Z","symbol_ids":["??$AutoPtrRtlHeapDeallocate@Utag_STATE_ENUM_ITEM@@@@YAXPEAUtag_STATE_ENUM_ITEM@@@Z"]}
-{"@id":"??$ReportTestResult@$02$01@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$01@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??1?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAA@XZ","symbol_ids":["??1?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAA@XZ"]}
 {"@id":"?GetByPackageFamilyName@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z","symbol_ids":["?GetByPackageFamilyName@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z","StateRepository::Cache::Entity::PackageFamily_NoThrow::GetByPackageFamilyName"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetTrafficSelectorsRequest@@YAK_KPEA_KPEAPEAX@Z","symbol_ids":["?GetTrafficSelectorsRequest@@YAK_KPEA_KPEAPEAX@Z"]}
 {"@id":"?sqlite3_win32_write_debug@@YAXPEBDH@Z","symbol_ids":["?sqlite3_win32_write_debug@@YAXPEBDH@Z"]}
 {"@id":"AppIDFreeAttributeString","symbol_ids":["AppIDFreeAttributeString","DSFreeString","DnsFreeProxyName","MapStringToBaseCharacters","PathRemoveArgsW","PathRemoveBlanksW","PathRemoveExtensionW","PathStripPathW","PathUndecorateW","SysFreeString","ldap_memfreeW"]}

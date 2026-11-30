@@ -1,6 +1,7 @@
-{"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
-{"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAA@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0EAAAAAAAAAAA@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$ReportTestResult@$04$0CAAAAAAAAAAC@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$04$0CAAAAAAAAAAC@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?TpmIsReadyInformation@@YAJPEAEPEAI@Z","symbol_ids":["?TpmIsReadyInformation@@YAJPEAEPEAI@Z"]}
+{"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIG@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDIG@Z"]}
 {"@id":"BasepIsCurDirAllowedForPlainExeNames","symbol_ids":["BasepIsCurDirAllowedForPlainExeNames"]}
 {"@id":"BuildRootKeyName","symbol_ids":["BuildRootKeyName"]}
 {"@id":"CBSWdsLog","symbol_ids":["CBSWdsLog"]}
@@ -43,5 +44,6 @@
 {"@id":"`anonymous namespace'::IsoGetProcessManagerDispatcherAndSite","symbol_ids":["`anonymous namespace'::IsoGetProcessManagerDispatcherAndSite"]}
 {"@id":"ldap_get_valuesW","symbol_ids":["ldap_get_valuesW"]}
 {"@id":"lineDevSpecific","symbol_ids":["lineDevSpecific"]}
+{"@id":"sqlite3_vtab_distinct","symbol_ids":["sqlite3_vtab_distinct"]}
 {"@id":"waveInMessage","symbol_ids":["waveInMessage"]}
 {"@id":"wprintf","symbol_ids":["wprintf"]}

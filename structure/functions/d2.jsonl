@@ -1,6 +1,7 @@
+{"@id":"??$ReportTestResult@$02$0EAAAAAAAAAAI@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0EAAAAAAAAAAI@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??1?$unique_ptr@VStateContainer@@U?$default_delete@VStateContainer@@@wistd@@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@VStateContainer@@U?$default_delete@VStateContainer@@@wistd@@@wistd@@QEAA@XZ"]}
 {"@id":"?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z","symbol_ids":["?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z","StateSpace::CreateSystemAppDataRoamingSubkey"]}
-{"@id":"?Enumerate@TipRegistryStorage@details@tip@@QEAA?AV?$vector@UTestIdentifierAndProps@details@tip@@U?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@std@@I@Z","symbol_ids":["?Enumerate@TipRegistryStorage@details@tip@@QEAA?AV?$vector@UTestIdentifierAndProps@details@tip@@U?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@std@@I@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?PathAllocCanonicalize@@YAJPEBGW4PATHCCH_OPTIONS@@PEAPEAG@Z","symbol_ids":["?PathAllocCanonicalize@@YAJPEBGW4PATHCCH_OPTIONS@@PEAPEAG@Z","PathAllocCanonicalize"]}
 {"@id":"?PopCompletion@um_io_ring@ioring_impl@@QEAA?AU?$pair@UIORING_CQE@@_N@utl@@XZ","symbol_ids":["?PopCompletion@um_io_ring@ioring_impl@@QEAA?AU?$pair@UIORING_CQE@@_N@utl@@XZ"]}
 {"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z","symbol_ids":["?StringCchLengthW@@YAJPEBG_KPEA_K@Z","StringCchLengthW"]}
@@ -63,8 +64,8 @@
 {"@id":"WBXMLToTextXMLGeneric","symbol_ids":["WBXMLToTextXMLGeneric"]}
 {"@id":"WerpAuxmdInitialize","symbol_ids":["WerpAuxmdInitialize"]}
 {"@id":"WlanSetProfilePosition","symbol_ids":["WlanSetProfilePosition"]}
+{"@id":"__FC_Query_System","symbol_ids":["__FC_Query_System"]}
 {"@id":"__imp_load_SRCacheContext_GetField_UInt64","symbol_ids":["__imp_load_SRCacheContext_GetField_UInt64"]}
 {"@id":"__imp_load_SRTryCreatePackageDependency","symbol_ids":["__imp_load_SRTryCreatePackageDependency"]}
 {"@id":"`anonymous namespace'::IsoRetrieveAvailableMessages","symbol_ids":["`anonymous namespace'::IsoRetrieveAvailableMessages"]}
 {"@id":"caTranslateFileTimePeriodToPeriodUnits","symbol_ids":["caTranslateFileTimePeriodToPeriodUnits"]}
-{"@id":"wil::details::ScopeExitFn<<lambda_86f01d7d0b9d63c376341a2e740484bc> >::~ScopeExitFn<<lambda_86f01d7d0b9d63c376341a2e740484bc> >","symbol_ids":["wil::details::ScopeExitFn<<lambda_86f01d7d0b9d63c376341a2e740484bc> >::~ScopeExitFn<<lambda_86f01d7d0b9d63c376341a2e740484bc> >"]}

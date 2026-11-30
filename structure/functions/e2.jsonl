@@ -1,3 +1,4 @@
+{"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?CDPGetActivityStoreForStoreInfoAndUser@@YAJPEAPEAX_KPEAPEAPEAX@Z","symbol_ids":["?CDPGetActivityStoreForStoreInfoAndUser@@YAJPEAPEAX_KPEAPEAPEAX@Z"]}
 {"@id":"?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z","symbol_ids":["?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z"]}
 {"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z","symbol_ids":["?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"]}
@@ -62,7 +63,7 @@
 {"@id":"VarBoolFromI4","symbol_ids":["VarBoolFromI4","VarI2FromI4"]}
 {"@id":"VssFreeSnapshotPropertiesInternal","symbol_ids":["VssFreeSnapshotPropertiesInternal"]}
 {"@id":"WFDConfigureFirewallForSessionInt","symbol_ids":["WFDConfigureFirewallForSessionInt","WFDLowPrivConfigureFirewallForSessionInt"]}
-{"@id":"WebAuthNGetPlatformCredentialList","symbol_ids":["WebAuthNGetPlatformCredentialList"]}
+{"@id":"WebAuthNGetPlatformCredentialList","symbol_ids":["WebAuthNGetPlatformCredentialList","WebAuthNGetPlatformCredentialListSettings"]}
 {"@id":"WebQueryHttpResponseHeaders","symbol_ids":["WebQueryHttpResponseHeaders"]}
 {"@id":"WerpAddAppCompatData","symbol_ids":["WerpAddAppCompatData"]}
 {"@id":"WinBioEnrollCommit","symbol_ids":["WinBioEnrollCommit"]}

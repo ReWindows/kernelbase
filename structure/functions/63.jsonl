@@ -1,7 +1,9 @@
+{"@id":"??$InitGlobalWithStorage@V?$vector_nothrow@I@fc@@$$V@details@wil@@YAXW4WilInitializeCommand@1@PEAXAEAPEAV?$vector_nothrow@I@fc@@@Z","symbol_ids":["??$InitGlobalWithStorage@V?$vector_nothrow@I@fc@@$$V@details@wil@@YAXW4WilInitializeCommand@1@PEAXAEAPEAV?$vector_nothrow@I@fc@@@Z"]}
+{"@id":"??$SaveLatestAggregateResults@UTipRegistryAggregateResultsStorage@details@tip2@@@details@tip2@@YAXAEBV?$vector_nothrow@UAggregateReport@tip2@@@1@@Z","symbol_ids":["??$SaveLatestAggregateResults@UTipRegistryAggregateResultsStorage@details@tip2@@@details@tip2@@YAXAEBV?$vector_nothrow@UAggregateReport@tip2@@@1@@Z"]}
 {"@id":"??$_Med3_unchecked@PEAIU?$less@X@std@@@std@@YAXPEAI00U?$less@X@0@@Z","symbol_ids":["??$_Med3_unchecked@PEAIU?$less@X@std@@@std@@YAXPEAI00U?$less@X@0@@Z"]}
+{"@id":"??_Gprocess_marker@?$config_api@Vregistry_store@fc@@@fc@@QEAAPEAXI@Z","symbol_ids":["??_Gprocess_marker@?$config_api@Vregistry_store@fc@@@fc@@QEAAPEAXI@Z"]}
 {"@id":"?FeedLocalDrive@URL@@QEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedLocalDrive@URL@@QEAAXPEAVURL_STRING@@@Z"]}
 {"@id":"?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z","StateRepository::Cache::Entity::Package_NoThrow::GetByPackageFullName"]}
-{"@id":"?OpenTestKey@TipRegistryStorage@details@tip@@AEAA?AVkey_cache@123@IU_GUID@@W4OpenMode@123@@Z","symbol_ids":["?OpenTestKey@TipRegistryStorage@details@tip@@AEAA?AVkey_cache@123@IU_GUID@@W4OpenMode@123@@Z","tip::details::TipRegistryStorage::OpenTestKey"]}
 {"@id":"?SamOfflineSetInformationUser@@YAJPEAXW4_USER_INFORMATION_CLASS@@0@Z","symbol_ids":["?SamOfflineSetInformationUser@@YAJPEAXW4_USER_INFORMATION_CLASS@@0@Z","SamSetInformationUser"]}
 {"@id":"?SetCategory@ExtendedPackagedAppContext@@QEAAJPEBG@Z","symbol_ids":["?SetCategory@ExtendedPackagedAppContext@@QEAAJPEBG@Z"]}
 {"@id":"?__clone@?$__func@V<lambda_aad62a8e118bb0a8c9416e436d84083a>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z","symbol_ids":["?__clone@?$__func@V<lambda_aad62a8e118bb0a8c9416e436d84083a>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z"]}
@@ -19,6 +21,7 @@
 {"@id":"DeleteStateContainer","symbol_ids":["DeleteStateContainer"]}
 {"@id":"DnsQuery_A","symbol_ids":["DnsQuery_A","DnsQuery_UTF8"]}
 {"@id":"DnsSetApplicationSettings","symbol_ids":["DnsSetApplicationSettings"]}
+{"@id":"FC_Initialize","symbol_ids":["FC_Initialize"]}
 {"@id":"FoldLigatures","symbol_ids":["FoldLigatures"]}
 {"@id":"FwArrayCopy","symbol_ids":["FwArrayCopy"]}
 {"@id":"GdipGetLineTransform","symbol_ids":["GdipGetLineTransform"]}

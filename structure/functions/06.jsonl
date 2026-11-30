@@ -2,8 +2,7 @@
 {"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z","symbol_ids":["?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z","wil::details_abi::SemaphoreValue::CreateFromValueInternal"]}
 {"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0AEAVStringBuffer@Common@@@Z","symbol_ids":["?GetUserProfileFolderPathFromSid@@YAJPEBG0AEAVStringBuffer@Common@@@Z","GetUserProfileFolderPathFromSid"]}
 {"@id":"?ProcessorArchitectureParseStringA@Common@@YAJPEBD_KPEAI@Z","symbol_ids":["?ProcessorArchitectureParseStringA@Common@@YAJPEBD_KPEAI@Z"]}
-{"@id":"?duplicate_string@details@tip@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@PEBDW4TestProperties@@AEAW4TestFlags@@@Z","symbol_ids":["?duplicate_string@details@tip@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@PEBDW4TestProperties@@AEAW4TestFlags@@@Z"]}
-{"@id":"?lock_exclusive_if_not_shutting_down@details@tip@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@AEAVsrwlock@4@@Z","symbol_ids":["?lock_exclusive_if_not_shutting_down@details@tip@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@AEAVsrwlock@4@@Z","tip::details::lock_exclusive_if_not_shutting_down"]}
+{"@id":"?SaveCachedResults@ShutdownTestReporter@details@tip2@@QEAAXXZ","symbol_ids":["?SaveCachedResults@ShutdownTestReporter@details@tip2@@QEAAXXZ"]}
 {"@id":"AllowDarkModeForWindow","symbol_ids":["AllowDarkModeForWindow"]}
 {"@id":"AttrTypeToKey","symbol_ids":["AttrTypeToKey"]}
 {"@id":"AuthIdentityToService","symbol_ids":["AuthIdentityToService"]}
@@ -55,6 +54,7 @@
 {"@id":"WSCWriteProviderOrder","symbol_ids":["WSCWriteProviderOrder"]}
 {"@id":"WebAuthNCtapManageAuthenticatePin","symbol_ids":["WebAuthNCtapManageAuthenticatePin"]}
 {"@id":"WebAuthNGetCredentialIdFromAuthenticatorData","symbol_ids":["WebAuthNGetCredentialIdFromAuthenticatorData"]}
+{"@id":"WebAuthNSyncGetSyncStatus","symbol_ids":["WebAuthNSyncGetSyncStatus"]}
 {"@id":"WwanSmsDelete","symbol_ids":["WwanSmsDelete"]}
 {"@id":"`anonymous namespace'::LCIEPostMessageWithDISPPARAMS","symbol_ids":["`anonymous namespace'::LCIEPostMessageWithDISPPARAMS"]}
 {"@id":"`anonymous namespace'::LCIESetComponentApplicationData","symbol_ids":["`anonymous namespace'::LCIESetComponentApplicationData"]}

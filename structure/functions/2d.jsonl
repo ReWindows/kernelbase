@@ -1,4 +1,4 @@
-{"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ","symbol_ids":["??1SemaphoreValue@details_abi@wil@@QEAA@XZ"]}
+{"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ","symbol_ids":["??1SemaphoreValue@details_abi@wil@@QEAA@XZ","wil::details_abi::SemaphoreValue::~SemaphoreValue"]}
 {"@id":"?CreateTokenAuthBufferEx@@YAJPEBG0HPEAPEAG@Z","symbol_ids":["?CreateTokenAuthBufferEx@@YAJPEBG0HPEAPEAG@Z"]}
 {"@id":"?DSInstanceCompare@@YAHPEAU_DSA_RPC_INST@@0@Z","symbol_ids":["?DSInstanceCompare@@YAHPEAU_DSA_RPC_INST@@0@Z"]}
 {"@id":"?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z","symbol_ids":["?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z"]}
@@ -17,6 +17,7 @@
 {"@id":"DnsDhcpSrvRegisterInitialize","symbol_ids":["DnsDhcpSrvRegisterInitialize"]}
 {"@id":"DnsUpdateTest_W","symbol_ids":["DnsUpdateTest_W"]}
 {"@id":"EfsClientGetKeyInfo","symbol_ids":["EfsClientGetKeyInfo"]}
+{"@id":"Feature_AlwaysUseAppxExtensionForPackagedProcesses__private_IsEnabledDeviceUsage","symbol_ids":["Feature_AlwaysUseAppxExtensionForPackagedProcesses__private_IsEnabledDeviceUsage"]}
 {"@id":"FileBearsMarkOfTheWeb","symbol_ids":["FileBearsMarkOfTheWeb"]}
 {"@id":"FillConsoleOutputAttribute","symbol_ids":["FillConsoleOutputAttribute"]}
 {"@id":"FmsGetCurrentFilter","symbol_ids":["FmsGetCurrentFilter"]}

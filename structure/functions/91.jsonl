@@ -1,4 +1,6 @@
+{"@id":"??$ReportTestResult@$01$0L@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0L@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??$parse_type@E@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@E@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?TpmCertGetFormattedHASUrl@@YAJPEAXIPEAGIPEAEPEAI13131PEAH@Z","symbol_ids":["?TpmCertGetFormattedHASUrl@@YAJPEAXIPEAGIPEAEPEAI13131PEAH@Z"]}
 {"@id":"ASN1_GetDecoderOption","symbol_ids":["ASN1_GetDecoderOption","ASN1_SetDecoderOption"]}
 {"@id":"ActivateKeyboardLayout","symbol_ids":["ActivateKeyboardLayout"]}
@@ -34,6 +36,7 @@
 {"@id":"RIL_ManageCalls_V3","symbol_ids":["RIL_ManageCalls_V3"]}
 {"@id":"RegWinStationQueryExtendedSettingsW","symbol_ids":["RegWinStationQueryExtendedSettingsW"]}
 {"@id":"ResolveNeighbor","symbol_ids":["ResolveNeighbor"]}
+{"@id":"RetrieveFinalPathName","symbol_ids":["RetrieveFinalPathName"]}
 {"@id":"RmStartSession","symbol_ids":["RmStartSession"]}
 {"@id":"RtlAppendLUtf8StringToLUtf8String","symbol_ids":["RtlAppendLUtf8StringToLUtf8String","RtlCopyLUtf8String","RtlDuplicateLUtf8String"]}
 {"@id":"RtlCreateDefaultXmlWriter","symbol_ids":["RtlCreateDefaultXmlWriter"]}
@@ -58,5 +61,5 @@
 {"@id":"acmFormatEnumW","symbol_ids":["acmFormatEnumW"]}
 {"@id":"ext_ms_win_audiocore_spatial_l1_1_0_GetHrtfMinFrameCount","symbol_ids":["ext_ms_win_audiocore_spatial_l1_1_0_GetHrtfMinFrameCount"]}
 {"@id":"glBlendFuncSeparate","symbol_ids":["glBlendFuncSeparate","glFramebufferRenderbuffer","glStencilOpSeparate"]}
-{"@id":"sqlite3_value_bytes","symbol_ids":["sqlite3_value_bytes","sqlite3_value_bytes16","sqlite3_value_frombind","sqlite3_value_int","sqlite3_value_nochange","sqlite3_value_numeric_type","sqlite3_value_type"]}
+{"@id":"sqlite3_value_bytes","symbol_ids":["sqlite3_value_bytes","sqlite3_value_bytes16","sqlite3_value_encoding","sqlite3_value_frombind","sqlite3_value_int","sqlite3_value_nochange","sqlite3_value_numeric_type","sqlite3_value_type"]}
 {"@id":"unorm2_normalize","symbol_ids":["unorm2_normalize"]}

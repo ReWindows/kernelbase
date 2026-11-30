@@ -1,6 +1,8 @@
+{"@id":"??$query_list_from_wnf@I@details@fc@@YAJU_WNF_STATE_NAME@@AEAV?$vector_nothrow@I@1@PEA_K@Z","symbol_ids":["??$query_list_from_wnf@I@details@fc@@YAJU_WNF_STATE_NAME@@AEAV?$vector_nothrow@I@1@PEA_K@Z"]}
 {"@id":"?MFGetRandomNumber@@YAJPEAXK@Z","symbol_ids":["?MFGetRandomNumber@@YAJPEAXK@Z","WerpAuxmdDumpProcessImages","WerpAuxmdHashVaRanges","WerpInitializeImageCache"]}
 {"@id":"?SetFinalPath@ExtendedPackagedAppContext@@QEAAJPEAG@Z","symbol_ids":["?SetFinalPath@ExtendedPackagedAppContext@@QEAAJPEAG@Z"]}
-{"@id":"?StartTimer@TestExpirationTimer@details@tip@@AEAAXXZ","symbol_ids":["?StartTimer@TestExpirationTimer@details@tip@@AEAAXXZ","tip::details::TestExpirationTimer::StartTimer"]}
+{"@id":"?Uint@?$PrettyWriter@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NI@Z","symbol_ids":["?Uint@?$PrettyWriter@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NI@Z"]}
+{"@id":"?_Destroy@?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip2@@U?$allocator@VStoredTipReportingInfo@details@tip2@@@details_abi@3@@std@@EEAAXXZ","symbol_ids":["?_Destroy@?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip2@@U?$allocator@VStoredTipReportingInfo@details@tip2@@@details_abi@3@@std@@EEAAXXZ"]}
 {"@id":"?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z","symbol_ids":["?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z","_ShouldBreakBase"]}
 {"@id":"CertCloseStore","symbol_ids":["CertCloseStore","CryptCATAdminReleaseContext","CryptFreeOIDFunctionAddress","EvtSaveChannelConfig","ImageRemoveCertificate","InitializeSecurityDescriptor","ResumeSuspendedDownload","ScheduleJob","UnlockUrlCacheEntryStream","WIMSetBootImage","pSetupSetQueueFlags"]}
 {"@id":"CloseServiceHandle","symbol_ids":["CloseServiceHandle","DeleteService"]}
@@ -53,7 +55,6 @@
 {"@id":"SetupDiGetDeviceInterfacePropertyW","symbol_ids":["SetupDiGetDeviceInterfacePropertyW"]}
 {"@id":"UuidToStringW","symbol_ids":["UuidToStringW"]}
 {"@id":"VariantToInt32","symbol_ids":["VariantToInt32"]}
-{"@id":"WebAuthNGetPlatformCredentials","symbol_ids":["WebAuthNGetPlatformCredentials"]}
 {"@id":"WerpSetTelemetryAppParams","symbol_ids":["WerpSetTelemetryAppParams"]}
 {"@id":"WfpRIOCloseCompletionQueue","symbol_ids":["WfpRIOCloseCompletionQueue"]}
 {"@id":"WinHttpTimeToSystemTime","symbol_ids":["WinHttpTimeToSystemTime"]}

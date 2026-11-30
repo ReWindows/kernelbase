@@ -1,7 +1,8 @@
-{"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","symbol_ids":["??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ"]}
+{"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAJ@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAJ@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
 {"@id":"?GetByUserSid@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXAEA_J@Z","symbol_ids":["?GetByUserSid@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXAEA_J@Z","StateRepository::Cache::Entity::User_NoThrow::GetByUserSid"]}
 {"@id":"?IsSeparator@@YAHPEBG@Z","symbol_ids":["?IsSeparator@@YAHPEBG@Z"]}
 {"@id":"?PAL_AllowNetworkInterface@Nfp@@YAJAEAU_GUID@@PEA_N@Z","symbol_ids":["?PAL_AllowNetworkInterface@Nfp@@YAJAEAU_GUID@@PEA_N@Z"]}
+{"@id":"?Realloc@json_allocator@details@fc_tson@@QEAAPEAXPEAX_K1@Z","symbol_ids":["?Realloc@json_allocator@details@fc_tson@@QEAAPEAXPEAX_K1@Z","?Realloc@json_allocator@details@tson@@QEAAPEAXPEAX_K1@Z"]}
 {"@id":"?RtlStringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?RtlStringCchCatW@@YAJPEAG_KPEBG@Z","RtlStringCchCatW"]}
 {"@id":"AddLayeredRef","symbol_ids":["AddLayeredRef","ClearPushedOpacitiesFromGadgetTree","ClearTopmostVisual","GadgetTransCompositionChanged","InvalidateGadget","InvalidateLayeredDescendants","ReleaseLayeredRef","ReleaseMouseCapture","RemoveClippingImmunityFromVisual","ResetDUserDevice","SetGadgetFocus","SetRestoreCachedLayeredRefFlag"]}
 {"@id":"AddRefQueryBlobEx","symbol_ids":["AddRefQueryBlobEx","DeRefQueryBlobEx"]}
@@ -25,7 +26,6 @@
 {"@id":"GetDisplayAutoRotationPreferences","symbol_ids":["GetDisplayAutoRotationPreferences"]}
 {"@id":"GetInteractionConfigurationInteractionContext","symbol_ids":["GetInteractionConfigurationInteractionContext"]}
 {"@id":"GetPackageProperty","symbol_ids":["GetPackageProperty"]}
-{"@id":"GetProcessMemoryInfoExLegacy","symbol_ids":["GetProcessMemoryInfoExLegacy"]}
 {"@id":"HttpWebSocketQueryCloseStatus","symbol_ids":["HttpWebSocketQueryCloseStatus"]}
 {"@id":"InitCustomerFeedback","symbol_ids":["InitCustomerFeedback"]}
 {"@id":"MprConfigInterfaceTransportSetInfo","symbol_ids":["MprConfigInterfaceTransportSetInfo"]}

@@ -1,7 +1,9 @@
+{"@id":"??$duplicate_tson_string@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@PEAE@fc_tson@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@PEAE1AEA_K@Z","symbol_ids":["??$duplicate_tson_string@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@PEAE@fc_tson@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@PEAE1AEA_K@Z"]}
 {"@id":"?GetNext@Containers@WalkStructuredState@@QEAAJPEAPEAX@Z","symbol_ids":["?GetNext@Containers@WalkStructuredState@@QEAAJPEAPEAX@Z"]}
 {"@id":"?PathCchSkipRootA@@YAJPEBDPEAPEBD@Z","symbol_ids":["?PathCchSkipRootA@@YAJPEBDPEAPEBD@Z"]}
 {"@id":"?RecordLog@details@wil@@YAHJ@Z","symbol_ids":["?RecordLog@details@wil@@YAHJ@Z"]}
 {"@id":"?fnv_update@details@wil@@YAXAEAIPEBUWilFailureCodeLocation@@@Z","symbol_ids":["?fnv_update@details@wil@@YAXAEAIPEBUWilFailureCodeLocation@@@Z"]}
+{"@id":"?push_back@?$vector_nothrow@Uprocess_marker@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N$$QEAUprocess_marker@?$config_api@Vregistry_store@fc@@@2@@Z","symbol_ids":["?push_back@?$vector_nothrow@Uprocess_marker@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N$$QEAUprocess_marker@?$config_api@Vregistry_store@fc@@@2@@Z"]}
 {"@id":"ASN1BEREncObjectIdentifier2","symbol_ids":["ASN1BEREncObjectIdentifier2"]}
 {"@id":"BasepCopyCompression$fin$0","symbol_ids":["BasepCopyCompression$fin$0"]}
 {"@id":"BasepCopyFileCallbackNew","symbol_ids":["BasepCopyFileCallbackNew"]}
@@ -49,6 +51,7 @@
 {"@id":"SetupDiCallClassInstaller","symbol_ids":["SetupDiCallClassInstaller"]}
 {"@id":"StrCpyNW#1","symbol_ids":["StrCpyNW"]}
 {"@id":"UiaNodeFromHandle","symbol_ids":["UiaNodeFromHandle"]}
+{"@id":"WebAuthNSyncGetTrustedDeviceList","symbol_ids":["WebAuthNSyncGetTrustedDeviceList"]}
 {"@id":"WlanSetProfileCustomUserData","symbol_ids":["WlanSetProfileCustomUserData"]}
 {"@id":"WsResetMetadata","symbol_ids":["WsResetMetadata"]}
 {"@id":"WwanScan","symbol_ids":["WwanScan"]}

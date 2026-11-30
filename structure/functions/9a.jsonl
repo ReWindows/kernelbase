@@ -1,13 +1,13 @@
 {"@id":"<lambda_6daff4191dc4b0808747a8c201609742>::operator()","symbol_ids":["<lambda_6daff4191dc4b0808747a8c201609742>::operator()"]}
 {"@id":"<lambda_ebc73b4e1dfa9b314338391670f56fb3>::operator()","symbol_ids":["<lambda_ebc73b4e1dfa9b314338391670f56fb3>::operator()"]}
 {"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
+{"@id":"??0TestReportingCache@details@tip2@@QEAA@PEAUTestRecoveryContext@12@_N@Z","symbol_ids":["??0TestReportingCache@details@tip2@@QEAA@PEAUTestRecoveryContext@12@_N@Z"]}
+{"@id":"??R?$function@$$A6AX_K@Z@wistd@@QEBAX_K@Z","symbol_ids":["??R?$function@$$A6AX_K@Z@wistd@@QEBAX_K@Z"]}
 {"@id":"?GetObjectContext@@YAJPEAPEAUIObjectContext@@@Z","symbol_ids":["?GetObjectContext@@YAJPEAPEAUIObjectContext@@@Z"]}
 {"@id":"?GetPackagePath_Internal_HRESULT@ARI@@YAJ_NPEBGW4PackagePathType@@PEAIPEAG@Z","symbol_ids":["?GetPackagePath_Internal_HRESULT@ARI@@YAJ_NPEBGW4PackagePathType@@PEAIPEAG@Z","ARI::GetPackagePath_Internal_HRESULT"]}
 {"@id":"?KerbClientDecryptApReply@@YAJPEAUKERB_ENCRYPTED_DATA@@PEAU_KERB_ENCRYPTION_KEY@@PEAPEAUKERB_ENCRYPTED_AP_REPLY@@@Z","symbol_ids":["?KerbClientDecryptApReply@@YAJPEAUKERB_ENCRYPTED_DATA@@PEAU_KERB_ENCRYPTION_KEY@@PEAPEAUKERB_ENCRYPTED_AP_REPLY@@@Z"]}
 {"@id":"?LogWriteSettingError@Logging@@SAJJ@Z","symbol_ids":["?LogWriteSettingError@Logging@@SAJJ@Z"]}
 {"@id":"?OpenWithSid@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","symbol_ids":["?OpenWithSid@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","AppXMiniRepository::OpenWithSid"]}
-{"@id":"?TestQueryDataHelper@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAAHAEAUStoredTestData@23@W4TestQueryOptions@@IAEAUTestInfo@@AEAUStoredProps@23@AEA_N@Z","symbol_ids":["?TestQueryDataHelper@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAAHAEAUStoredTestData@23@W4TestQueryOptions@@IAEAUTestInfo@@AEAUStoredProps@23@AEA_N@Z"]}
-{"@id":"?_Change_array@?$vector@GU?$allocator@G@details_abi@tip@@@std@@AEAAXQEAG_K1@Z","symbol_ids":["?_Change_array@?$vector@GU?$allocator@G@details_abi@tip@@@std@@AEAAXQEAG_K1@Z"]}
 {"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z","symbol_ids":["?_SetStr@ShStrW@@AEAAJPEBDK@Z"]}
 {"@id":"AccessCheckByTypeAndAuditAlarmW","symbol_ids":["AccessCheckByTypeAndAuditAlarmW"]}
 {"@id":"AddClusterResourceDependency","symbol_ids":["AddClusterResourceDependency"]}

@@ -1,6 +1,9 @@
 {"@id":"?PathIsUNCExA@@YAHPEBDPEAPEBD@Z","symbol_ids":["?PathIsUNCExA@@YAHPEBDPEAPEBD@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?TpmCertIsHealthCertOnBootEnabled@@YAHXZ","symbol_ids":["?TpmCertIsHealthCertOnBootEnabled@@YAHXZ","?TpmIsUseLegacyDictionaryAttackParametersPolicySet@@YAHXZ","FXSAPIInitialize","IsUIAutomationProviderEnabled"]}
+{"@id":"?load_config@registry_store@fc@@QEAAJIW4__FC_Query_Flags@@PEAU__FC_Config_Info@@@Z","symbol_ids":["?load_config@registry_store@fc@@QEAAJIW4__FC_Query_Flags@@PEAU__FC_Config_Info@@@Z"]}
 {"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"]}
+{"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_K@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_K@Z"]}
 {"@id":"ASN1BEREncS32","symbol_ids":["ASN1BEREncS32"]}
 {"@id":"AccountsMgmtCreateAccount","symbol_ids":["AccountsMgmtCreateAccount"]}
 {"@id":"BatMeterOnDeviceChange","symbol_ids":["BatMeterOnDeviceChange","SHSettingsChanged"]}

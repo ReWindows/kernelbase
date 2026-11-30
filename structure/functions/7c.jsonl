@@ -1,9 +1,15 @@
+{"@id":"??$ReportTestResult@$04$07@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$07@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$find_in_list@I@fc@@YAPEAIAEBV?$vector_nothrow@I@0@I@Z","symbol_ids":["??$find_in_list@I@fc@@YAPEAIAEBV?$vector_nothrow@I@0@I@Z"]}
+{"@id":"?AddFieldInfo@?$EventMetadataBuilder@V?$vector@EV?$allocator@E@std@@@std@@@tld@@AEAAXEW4Type@2@I@Z","symbol_ids":["?AddFieldInfo@?$EventMetadataBuilder@V?$vector@EV?$allocator@E@std@@@std@@@tld@@AEAAXEW4Type@2@I@Z"]}
 {"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z","symbol_ids":["?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z","wil::details::EnabledStateManager::EnsureSubscribedToUsageFlush"]}
 {"@id":"?FreezeLocalTransactionManagers@@YAJKK@Z","symbol_ids":["?FreezeLocalTransactionManagers@@YAJKK@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPDynamicTelemetry@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPDynamicTelemetry@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetIslandCount@@YAKPEAK@Z","symbol_ids":["?GetIslandCount@@YAKPEAK@Z"]}
 {"@id":"?IsOpcodeSupported@um_io_ring@ioring_impl@@QEAA_NW4IORING_OP_CODE@@@Z","symbol_ids":["?IsOpcodeSupported@um_io_ring@ioring_impl@@QEAA_NW4IORING_OP_CODE@@@Z"]}
 {"@id":"?KerbClientVerifyChecksum@@YAJPEAU_KERB_ENCRYPTION_KEY@@KKPEBEK1PEAH@Z","symbol_ids":["?KerbClientVerifyChecksum@@YAJPEAU_KERB_ENCRYPTION_KEY@@KKPEBEK1PEAH@Z"]}
-{"@id":"?wil_StagingConfig_LogStagedFeatureUsage@@YAXIIE@Z","symbol_ids":["?wil_StagingConfig_LogStagedFeatureUsage@@YAXIIE@Z"]}
+{"@id":"?ReadData@TipRegistryStorage@details@tip2@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@IU_GUID@@W4TestProperties@@AEAW4TestFlags@@@Z","symbol_ids":["?ReadData@TipRegistryStorage@details@tip2@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@IU_GUID@@W4TestProperties@@AEAW4TestFlags@@@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?write_name@json_writer@details@fc_tson@@AEAAXPEBD@Z","symbol_ids":["?write_name@json_writer@details@fc_tson@@AEAAXPEBD@Z"]}
 {"@id":"ASN1BEREncChar32String","symbol_ids":["ASN1BEREncChar32String","ASN1DEREncChar32String"]}
 {"@id":"BaseCleanupAppcompatCacheSupport","symbol_ids":["BaseCleanupAppcompatCacheSupport"]}
 {"@id":"BasepCheckCopyChunkFile","symbol_ids":["BasepCheckCopyChunkFile"]}
@@ -11,7 +17,6 @@
 {"@id":"CAOIDDeleteEx","symbol_ids":["CAOIDDeleteEx"]}
 {"@id":"CreateServiceEx","symbol_ids":["CreateServiceEx"]}
 {"@id":"DAD_DragEnterEx2","symbol_ids":["DAD_DragEnterEx2"]}
-{"@id":"DmGetAadDeviceToken","symbol_ids":["DmGetAadDeviceToken","DmRequestAadUserToken","EdpCredentialCreate","EdpCredentialQuery","PolicyManager_GetPolicyStringGivenEnrollmentId","ResourceManagerQueueGetString","ResourceManagerQueueGetStringDirect"]}
 {"@id":"FindFirstFileNameW$fin$0","symbol_ids":["FindFirstFileNameW$fin$0"]}
 {"@id":"FwEmptyWFAddresses","symbol_ids":["FwEmptyWFAddresses","FwFreeAddresses","FwMergeAddresses","FwNegateAddresses","FwPolioEmptyWFAddresses","FwPolioMergeAddresses","FwRemoveDuplicateAddresses"]}
 {"@id":"GatherHostSettings","symbol_ids":["GatherHostSettings"]}
@@ -50,4 +55,5 @@
 {"@id":"lineTranslateAddress","symbol_ids":["lineTranslateAddress"]}
 {"@id":"sqlite3_realloc","symbol_ids":["sqlite3_realloc"]}
 {"@id":"sqlite3_transfer_bindings","symbol_ids":["sqlite3_transfer_bindings"]}
+{"@id":"sqlite3_vtab_rhs_value","symbol_ids":["sqlite3_vtab_rhs_value"]}
 {"@id":"wil_RtlStagingConfig_QueryFeatureState","symbol_ids":["wil_RtlStagingConfig_QueryFeatureState"]}

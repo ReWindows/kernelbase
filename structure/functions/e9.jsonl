@@ -2,6 +2,8 @@
 {"@id":"?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z","symbol_ids":["?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z","Common::String::CaseInsensitiveStartsWith"]}
 {"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z","symbol_ids":["?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z","StateSpace::OpenSystemAppDataRoamingSubkey"]}
 {"@id":"?ReportFeatureToggleError@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GIPEBUWilFailureCodeLocation@@PEBUWilFailureReport@@@Z","symbol_ids":["?ReportFeatureToggleError@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GIPEBUWilFailureCodeLocation@@PEBUWilFailureReport@@@Z"]}
+{"@id":"?Stop@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@QEAAX_NI@Z","symbol_ids":["?Stop@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@QEAAX_NI@Z"]}
+{"@id":"?write_next_info@json_writer@details@fc_tson@@UEAAJPEBD0W4nvpd_flags@3@0G0G@Z","symbol_ids":["?write_next_info@json_writer@details@fc_tson@@UEAAJPEBD0W4nvpd_flags@3@0G0G@Z"]}
 {"@id":"BCryptUnregisterProvider","symbol_ids":["BCryptUnregisterProvider"]}
 {"@id":"BaseGetNamedObjectDirectory","symbol_ids":["BaseGetNamedObjectDirectory"]}
 {"@id":"BasepCpuSetMasksToGroupAffinities","symbol_ids":["BasepCpuSetMasksToGroupAffinities"]}
@@ -18,6 +20,7 @@
 {"@id":"DeleteWpadCacheForNetworks","symbol_ids":["DeleteWpadCacheForNetworks"]}
 {"@id":"DestroyInteractionContext","symbol_ids":["DestroyInteractionContext","ProcessBufferedPacketsInteractionContext","ProcessInertiaInteractionContext","ResetInteractionContext","StopInteractionContext"]}
 {"@id":"DevObjGetDeviceInterfaceDetail","symbol_ids":["DevObjGetDeviceInterfaceDetail"]}
+{"@id":"DmGetAadDeviceMdmEnrollmentResourceUrlForRecovery","symbol_ids":["DmGetAadDeviceMdmEnrollmentResourceUrlForRecovery","DmGetAadDeviceToken","DmRequestAadUserToken","EdpCredentialCreate","EdpCredentialQuery","PolicyManager_GetPolicyStringGivenEnrollmentId","ResourceManagerQueueGetString","ResourceManagerQueueGetStringDirect"]}
 {"@id":"DnsRecordBuild_W","symbol_ids":["DnsRecordBuild_W"]}
 {"@id":"EfsDllGetUserInfo","symbol_ids":["EfsDllGetUserInfo"]}
 {"@id":"FhServiceOpenPipe","symbol_ids":["FhServiceOpenPipe"]}

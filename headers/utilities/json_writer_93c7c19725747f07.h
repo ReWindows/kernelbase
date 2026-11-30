@@ -1,10 +1,13 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 5 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 6 member(s).
 namespace tson::details {
 class json_writer {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?finish@json_writer@details@tson@@QEAAJXZ
+    long finish();
     // Category: Method | Source: PDB Internal
     // Symbol: ?finish_node@json_writer@details@tson@@QEAAXXZ
     void finish_node();
