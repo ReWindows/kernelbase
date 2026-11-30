@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":162896,"/size":288,"@id":"GetLocaleInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564300,"/size":91,"@id":"GetShortPathNameW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375648,"/size":144,"@id":"GetThreadTimes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526800,"/size":15,"@id":"RpcEpRegisterW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526768,"/size":15,"@id":"RpcEpRegisterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400352,"/size":408,"@id":"SetUnhandledExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53756,"/size":300,"@id":"SetupMainNlsFiles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166800,"/size":184,"@id":"StrCmpNW"}

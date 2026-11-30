@@ -17,7 +17,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":439312,"/size":72,"@id":"SleepConditionVariableCS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212768,"/size":48,"@id":"StrCmpNCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468208,"/size":80,"@id":"TerminateProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":922688,"/size":11,"@id":"VariantClear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926304,"/size":15,"@id":"VariantToDosDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":922672,"/size":11,"@id":"VariantClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926176,"/size":15,"@id":"VariantToDosDateTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567760,"/size":36,"@id":"WaitForMultipleObjectsEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553202,"/size":12,"@id":"__imp_load_BasepCopyEncryption"}

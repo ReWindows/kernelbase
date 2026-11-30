@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":527264,"/size":10,"@id":"?ReadPolicy@@YAJW4UpdatePolicy@@PEAPEAUUpdatePolicyValue@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924336,"/size":14,"@id":"GdipGetCompositingMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527200,"/size":10,"@id":"?ReadPolicy@@YAJW4UpdatePolicy@@PEAPEAUUpdatePolicyValue@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924224,"/size":14,"@id":"GdipGetCompositingMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267152,"/size":960,"@id":"GetComputerNameExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563496,"/size":32,"@id":"GetVolumeInformationByHandleW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":827536,"/size":235,"@id":"LogRuntimeDestroyPackageFamilyRegistryError"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":727840,"/size":64,"@id":"QuirkIsEnabled2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704496,"/size":64,"@id":"RefreshPolicyExInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369916,"/size":492,"@id":"RetrieveTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526384,"/size":4,"@id":"SampGetLoopbackObjectClassId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526368,"/size":4,"@id":"SampGetLoopbackObjectClassId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805784,"/size":34,"@id":"StrSlash#1"}

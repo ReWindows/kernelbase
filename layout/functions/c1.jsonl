@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":137052,"/size":216,"@id":"GetSortVersionHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452368,"/size":208,"@id":"GetTimeFormatInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768676,"/size":236,"@id":"GetWCDecomposedMBErr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928368,"/size":26,"@id":"IntlPercentEncodeNormalize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928288,"/size":26,"@id":"IntlPercentEncodeNormalize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525920,"/size":16,"@id":"MFllMulDiv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406944,"/size":32,"@id":"NlsGetCacheUpdateCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449216,"/size":64,"@id":"PathIsUNCServerW"}

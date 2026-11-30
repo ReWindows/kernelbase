@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":220844,"/size":326,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100260,"/size":344,"@id":"?EnumerateContainerItems@StateContainer@@QEAAJW4tag_ENUMERATE_ITEM_TYPE@@PEAUtag_STATE_ENUM_ITEM@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929056,"/size":12,"@id":"BytesToDigits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929008,"/size":12,"@id":"BytesToDigits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166608,"/size":128,"@id":"CharLowerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125664,"/size":48,"@id":"CopySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526704,"/size":22,"@id":"NdrMesProcEncodeDecode2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526672,"/size":22,"@id":"NdrMesProcEncodeDecode2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430704,"/size":528,"@id":"OpenLangGroupsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":806976,"/size":96,"@id":"PathIsPrefixA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":860820,"/size":232,"@id":"PerfpAddInstanceToStream"}

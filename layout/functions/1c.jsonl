@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":102492,"/size":134,"@id":"?GetSettingInfo@StateAtom@@QEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37208,"/size":1300,"@id":"BasepBuildPackageSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":887536,"/size":48,"@id":"BasepUnicodeStringToAnsiSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527168,"/size":10,"@id":"GUIDFromStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527632,"/size":10,"@id":"GUIDFromStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447376,"/size":608,"@id":"GetTempFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531404,"/size":104,"@id":"PerfpCloseInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532236,"/size":404,"@id":"PerfpCreateInstance"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215016,"/size":96,"@id":"?FeedLocalDrive@URL@@QEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63816,"/size":88,"@id":"?WerpAcquirePebLock@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927280,"/size":25,"@id":"AssocGetPerceivedType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927184,"/size":25,"@id":"AssocGetPerceivedType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564064,"/size":32,"@id":"BaseDllMapResourceIdW$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543844,"/size":204,"@id":"BasepUnicodeToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167040,"/size":112,"@id":"CharLowerBuffW"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":423568,"/size":112,"@id":"OpenEventA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22720,"/size":52,"@id":"PssWalkMarkerSeek"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501904,"/size":508,"@id":"RegSetValueExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924672,"/size":49,"@id":"SymGetModuleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924576,"/size":49,"@id":"SymGetModuleInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561830,"/size":6,"@id":"__chkstk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553306,"/size":133,"@id":"__imp_load_GetDateFormatAWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553984,"/size":12,"@id":"__imp_load_QuirkIsEnabledForPackage4Worker"}

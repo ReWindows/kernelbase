@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":814464,"/size":80,"@id":"K32QueryWorkingSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":740928,"/size":728,"@id":"LCMapStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":887120,"/size":64,"@id":"VirtualAllocFromApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525616,"/size":6,"@id":"WfpRIORegisterBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525600,"/size":6,"@id":"WfpRIORegisterBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438320,"/size":208,"@id":"WriteStateAtomValue"}
