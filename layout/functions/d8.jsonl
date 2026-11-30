@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":769528,"/size":1228,"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830668,"/size":160,"@id":"BaseValidateFQDnsName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515264,"/size":6,"@id":"CoAddRefServerProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769400,"/size":1228,"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830684,"/size":160,"@id":"BaseValidateFQDnsName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514560,"/size":6,"@id":"CoAddRefServerProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491472,"/size":448,"@id":"EqualDomainSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36812,"/size":100,"@id":"FillConsoleOutput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233104,"/size":384,"@id":"FindSortHashNode"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":490528,"/size":224,"@id":"RegUnLoadKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":732528,"/size":448,"@id":"SHRegEnumUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":720880,"/size":192,"@id":"SetConsoleScreenBufferInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517696,"/size":6,"@id":"WSAGetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517680,"/size":6,"@id":"WSAGetLastError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512288,"/size":32,"@id":"__imp_load_BasepReleaseSxsCreateProcessUtilityStruct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504448,"/size":32,"@id":"__imp_load_FindActCtxSectionStringWWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509200,"/size":32,"@id":"api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA"}
