@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":304052,"/size":112,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192640,"/size":100,"@id":"ConsoleCopyStringToBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757648,"/size":32,"@id":"GetAlternatePackageRoots"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472704,"/size":256,"@id":"GetNormalizedBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472672,"/size":256,"@id":"GetNormalizedBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340960,"/size":1008,"@id":"GetVolumePathNamesForVolumeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822448,"/size":32,"@id":"IsEnclaveTypeSupported"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326336,"/size":68,"@id":"KeyStateListDestroy"}
@@ -12,10 +12,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":727704,"/size":171,"@id":"OpenOrCreateKeyWithFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382832,"/size":272,"@id":"ProcessIdToSessionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123780,"/size":60,"@id":"RestrictArguments"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844720,"/size":12,"@id":"WNetSetLastErrorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851328,"/size":75,"@id":"WTGetSignatureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844768,"/size":12,"@id":"WNetSetLastErrorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851296,"/size":75,"@id":"WTGetSignatureInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":731936,"/size":48,"@id":"WriteConsoleOutputCharacterW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509360,"/size":32,"@id":"__imp_load_BasepCheckWinSaferRestrictions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509392,"/size":32,"@id":"__imp_load_NtVdm64CreateProcessInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501312,"/size":32,"@id":"__imp_load_QuirkIsEnabledWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508848,"/size":32,"@id":"__imp_load_TermsrvSetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509328,"/size":32,"@id":"__imp_load_BasepCheckWinSaferRestrictions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509360,"/size":32,"@id":"__imp_load_NtVdm64CreateProcessInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501280,"/size":32,"@id":"__imp_load_QuirkIsEnabledWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508816,"/size":32,"@id":"__imp_load_TermsrvSetKeySecurity"}

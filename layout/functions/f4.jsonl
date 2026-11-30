@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":205040,"/size":199,"@id":"?Load@BcryptLibrary@Common@@SAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445356,"/size":225,"@id":"?_PrivCreateNonRelativeUSKeyW@@YAJPEBGKKPEAUtagUSKEY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445324,"/size":225,"@id":"?_PrivCreateNonRelativeUSKeyW@@YAJPEBGKKPEAUtagUSKEY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198448,"/size":568,"@id":"AppXGetPackageCapabilities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317136,"/size":48,"@id":"CreateFileMappingW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36368,"/size":64,"@id":"CreatePrivateObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693200,"/size":48,"@id":"EnumSystemLocalesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693168,"/size":48,"@id":"EnumSystemLocalesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":734269,"/size":29,"@id":"GetConsoleInputExeNameW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433760,"/size":80,"@id":"GetExitCodeProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433728,"/size":80,"@id":"GetExitCodeProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726696,"/size":96,"@id":"GetLongPathNameA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":833440,"/size":96,"@id":"GuardCheckLongJumpTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401008,"/size":302,"@id":"PathMatchSingleSpec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400976,"/size":302,"@id":"PathMatchSingleSpec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":752000,"/size":240,"@id":"RegRestoreKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":831200,"/size":176,"@id":"SetCurrentDirectoryA"}
