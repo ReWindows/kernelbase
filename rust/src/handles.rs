@@ -89,6 +89,9 @@ pub struct CTLocalAllocPolicy { _opaque: [u8; 0] }
 pub struct Common { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CommonHelper { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Common_Array_class_Common__StringBuffer__class_Common__ContainerOperations_class_Common__StringBuffer__class_Common__StringBuffer___class_Common__NoKey__class_Common__ContainerOperations_class_Common__NoKey__class_Common__StringBuffer___class_Common__ArrayOperations_class_Common__StringBuffer__class_Common__NoKey { _opaque: [u8; 0] }
 
 #[repr(C)]
