@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":514688,"/size":6,"@id":"?CleanBrowserEmulationCache@@YAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514704,"/size":6,"@id":"?CleanBrowserEmulationCache@@YAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32780,"/size":153,"@id":"?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":776624,"/size":748,"@id":"?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368120,"/size":372,"@id":"EnumStateChooseNext"}
@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":452960,"/size":176,"@id":"GetAppContainerNamedObjectPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741824,"/size":80,"@id":"InitializeProcessForWsWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383008,"/size":128,"@id":"PathIsSameRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514880,"/size":6,"@id":"RatingObtainCancel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514928,"/size":6,"@id":"RatingObtainCancel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294032,"/size":368,"@id":"SetFilePointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499356,"/size":240,"@id":"_wsetargv"}

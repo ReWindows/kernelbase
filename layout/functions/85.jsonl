@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":785888,"/size":80,"@id":"AddResourceAttributeAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785968,"/size":64,"@id":"AddScopedPolicyIDAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141652,"/size":36,"@id":"BasepValidateExtendedFlagsAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851152,"/size":14,"@id":"CoInternetFeatureValueInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851088,"/size":14,"@id":"CoInternetFeatureValueInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450944,"/size":112,"@id":"CreateProcessAsUserW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32592,"/size":32,"@id":"DefaultHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130096,"/size":188,"@id":"GetProcAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743552,"/size":96,"@id":"GetStateContainerDepth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514304,"/size":15,"@id":"HlinkCreateFromMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514320,"/size":15,"@id":"HlinkCreateFromMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412716,"/size":124,"@id":"KIsUnlockSettingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519248,"/size":32,"@id":"LocalFree$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427664,"/size":56,"@id":"MakeSelfRelativeSD"}
@@ -20,7 +20,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17936,"/size":76,"@id":"RegisterStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":722800,"/size":144,"@id":"SHRegSetUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488992,"/size":160,"@id":"SetThreadGroupAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848672,"/size":34,"@id":"SqmGetSessionStartTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848720,"/size":34,"@id":"SqmGetSessionStartTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443392,"/size":48,"@id":"StrToIntExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":782560,"/size":120,"@id":"Template_jq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850432,"/size":24,"@id":"WdiCreateInstance"}

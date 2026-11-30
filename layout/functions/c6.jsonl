@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":757180,"/size":280,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218064,"/size":140,"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851872,"/size":15,"@id":"ADsGetObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851808,"/size":15,"@id":"ADsGetObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839124,"/size":456,"@id":"BaseRegSaveKeyExInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275716,"/size":204,"@id":"BasepGetObjectNTName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63472,"/size":64,"@id":"CloseState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840720,"/size":35,"@id":"CryptGetDefaultProviderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840688,"/size":35,"@id":"CryptGetDefaultProviderW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679088,"/size":96,"@id":"EnumDateFormatsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397056,"/size":336,"@id":"GetFileSecurityW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267632,"/size":80,"@id":"GetNLSVersion"}

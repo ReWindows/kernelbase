@@ -12,8 +12,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":713992,"/size":171,"@id":"OpenOrCreateKeyWithFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387600,"/size":272,"@id":"ProcessIdToSessionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354260,"/size":60,"@id":"RestrictArguments"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844848,"/size":12,"@id":"WNetSetLastErrorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851536,"/size":75,"@id":"WTGetSignatureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844896,"/size":12,"@id":"WNetSetLastErrorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851568,"/size":75,"@id":"WTGetSignatureInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718224,"/size":48,"@id":"WriteConsoleOutputCharacterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511072,"/size":32,"@id":"__imp_load_BasepCheckWinSaferRestrictions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511104,"/size":32,"@id":"__imp_load_NtVdm64CreateProcessInternalW"}
