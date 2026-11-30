@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16384,"/size":212,"@id":"FoldStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654576,"/size":80,"@id":"IsCharSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192688,"/size":432,"@id":"LoadLibraryExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514784,"/size":7,"@id":"MSOOBE_DisplayUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514736,"/size":7,"@id":"MSOOBE_DisplayUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460432,"/size":96,"@id":"QuirkIsEnabledForPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850992,"/size":20,"@id":"WerUICreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851008,"/size":20,"@id":"WerUICreate"}

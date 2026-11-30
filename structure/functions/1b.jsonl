@@ -15,7 +15,7 @@
 {"@id":"NetpCreateProvisioningPackage","symbol_ids":["NetpCreateProvisioningPackage"]}
 {"@id":"ReadConsoleInputW","symbol_ids":["ReadConsoleInputW"]}
 {"@id":"SHGetFolderPathW#1","symbol_ids":["SHGetFolderPathW"]}
-{"@id":"SampLogPrint","symbol_ids":["SampLogPrint","TracePrint","sqlite3_log"]}
+{"@id":"SampLogPrint","symbol_ids":["SampLogPrint","TracePrint","sqlite3_log","sqlite3_str_appendf"]}
 {"@id":"SetEnvironmentStringsW","symbol_ids":["SetEnvironmentStringsW"]}
 {"@id":"__imp_load_BasepNotifyLoadStringResource","symbol_ids":["__imp_load_BasepNotifyLoadStringResource"]}
 {"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef","symbol_ids":["api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef","api_ms_win_downlevel_shlwapi_l2_1_0_SHGetThreadRef","api_ms_win_shcore_thread_l1_1_0_SHCreateThreadRef","api_ms_win_shcore_thread_l1_1_0_SHGetThreadRef"]}

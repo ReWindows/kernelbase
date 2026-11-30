@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":746824,"/size":88,"@id":"?Log_HrIfMsg@in1diag3@details@wil@@YA_NPEAXIPEBDJ_N1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521766,"/size":29,"@id":"BasepCopyFileCallbackOld$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462512,"/size":576,"@id":"CreateHardLinkW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849088,"/size":21,"@id":"CreateIUriBuilder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849344,"/size":21,"@id":"CreateIUriBuilder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411888,"/size":48,"@id":"DisableThreadLibraryCalls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496624,"/size":256,"@id":"GetProcessImageFileNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452448,"/size":36,"@id":"GetThreadContext"}

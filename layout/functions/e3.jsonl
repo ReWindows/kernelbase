@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":503812,"/size":84,"@id":"IsResourceManagerQueueIsResourceReferencePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472896,"/size":48,"@id":"IsWow64Process2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433232,"/size":176,"@id":"PerfpCloseProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515136,"/size":4,"@id":"PropVariantToInt16WithDefault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515168,"/size":4,"@id":"PropVariantToInt16WithDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209408,"/size":128,"@id":"StrStrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338176,"/size":48,"@id":"UrlCombineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409120,"/size":80,"@id":"VirtualUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850464,"/size":20,"@id":"WdiDiagnose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850784,"/size":20,"@id":"WdiDiagnose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501968,"/size":20,"@id":"__imp_load_BasepGetComputerNameFromNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473788,"/size":36,"@id":"malloc"}
