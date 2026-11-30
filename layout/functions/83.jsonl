@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":746984,"/size":72,"@id":"?Log_NtStatusMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746856,"/size":72,"@id":"?Log_NtStatusMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7796,"/size":560,"@id":"?OpenMappingsRegistryKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634960,"/size":32,"@id":"BaseDumpAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448900,"/size":204,"@id":"BasepSetProcessPriorities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461376,"/size":12,"@id":"CalculateAspectRatio"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222784,"/size":100,"@id":"CharUpperBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709120,"/size":36,"@id":"CompareStringsCaseInsensitive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842544,"/size":32,"@id":"CreateDUIWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708992,"/size":36,"@id":"CompareStringsCaseInsensitive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842608,"/size":32,"@id":"CreateDUIWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51504,"/size":192,"@id":"GetApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":698368,"/size":140,"@id":"GetCurrencyFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143424,"/size":40,"@id":"GetLengthSid"}

@@ -4,14 +4,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":749072,"/size":64,"@id":"?LogResetError@@YAJPEBGW4ActionType@@JPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344624,"/size":112,"@id":"?TrimAndStripInsignificantWhite@@YAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834920,"/size":600,"@id":"BaseRegOpenKeyInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513920,"/size":6,"@id":"CMP_DeleteServiceDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513968,"/size":6,"@id":"CMP_DeleteServiceDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392272,"/size":80,"@id":"CharUpperA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473440,"/size":64,"@id":"EqualPrefixSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516096,"/size":19,"@id":"InitPropVariantFromFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516048,"/size":19,"@id":"InitPropVariantFromFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423200,"/size":32,"@id":"IsProcessorFeaturePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233376,"/size":504,"@id":"NlsValidateLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382720,"/size":64,"@id":"PathIsRelativeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717520,"/size":176,"@id":"ReadConsoleOutputString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717392,"/size":176,"@id":"ReadConsoleOutputString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440960,"/size":472,"@id":"RegLoadAppKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400416,"/size":96,"@id":"UnlockFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221528,"/size":852,"@id":"VerpQueryValue"}

@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":441936,"/size":80,"@id":"FlushFileBuffers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98192,"/size":40,"@id":"GetFileVersionInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163344,"/size":96,"@id":"LoadLibraryExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725512,"/size":394,"@id":"PathMatchSingleSpec#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725384,"/size":394,"@id":"PathMatchSingleSpec#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353296,"/size":416,"@id":"SHRegQueryUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161944,"/size":136,"@id":"ValidateLocaleRegistryKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502496,"/size":32,"@id":"__imp_load_QuirkIsEnabledForPackage2Worker"}

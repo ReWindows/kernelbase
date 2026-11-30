@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":753948,"/size":248,"@id":"?HashThePackageFamilyName@ReservedForLocalUse@@YAJPEBGPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388408,"/size":88,"@id":"?Initialize@Logging@@CAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49596,"/size":868,"@id":"?LoadContextForChildProcess@CreateProcessExtensions@ARI@@YAJPEAXPEAU_APPX_PROCESS_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514848,"/size":8,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514864,"/size":8,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451072,"/size":48,"@id":"CreateFile2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440576,"/size":48,"@id":"FlsFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701440,"/size":108,"@id":"GetUILanguageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701312,"/size":108,"@id":"GetUILanguageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":778704,"/size":64,"@id":"IsDeveloperModePolicyApplied"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710512,"/size":128,"@id":"IsValidNLSVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710384,"/size":128,"@id":"IsValidNLSVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523359,"/size":32,"@id":"LocalReAlloc$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465024,"/size":128,"@id":"PssWalkMarkerCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":813248,"/size":64,"@id":"RemoveDirectoryA"}

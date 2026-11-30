@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21504,"/size":244,"@id":"GetFixedKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447568,"/size":112,"@id":"GetLogicalProcessorInformationEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337424,"/size":304,"@id":"GetSystemFirmwareTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701648,"/size":96,"@id":"IdnToNameprepUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701520,"/size":96,"@id":"IdnToNameprepUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503060,"/size":92,"@id":"IsActivateActCtxWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458668,"/size":308,"@id":"MapFullKana"}
 {"/cfg_edges":[],"/instructions":[],"/rva":755504,"/size":16,"@id":"PackageFamilyNameFromProductId"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":451424,"/size":320,"@id":"SetFileSecurityW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482624,"/size":60,"@id":"SetSystemTimeAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462144,"/size":80,"@id":"StrToIntA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848256,"/size":21,"@id":"UrlEscapeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848224,"/size":21,"@id":"UrlEscapeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509920,"/size":32,"@id":"__imp_load_WerpGetDebugger"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848416,"/size":25,"@id":"wvnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848384,"/size":25,"@id":"wvnsprintfW"}
