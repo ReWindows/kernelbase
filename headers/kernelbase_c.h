@@ -3976,8 +3976,6 @@ extern "C" {
 // Export: ArmFeatureUsageSubscriberFlushNotification (ABI unverified)
 // Export: SubscribeFeatureUsageFlush (ABI unverified)
 // Export: UnsubscribeFeatureUsageFlush (ABI unverified)
-// Export: GetTempPath2A (ABI unverified)
-// Export: GetTempPath2W (ABI unverified)
 // Export: SampDeriveMostBasicDsClass (ABI unverified)
 // Export: SetHandleCount (ABI unverified)
 // Export: TlsGetValue (ABI unverified)
