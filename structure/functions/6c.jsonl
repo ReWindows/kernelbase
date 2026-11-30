@@ -2,6 +2,7 @@
 {"@id":"??$parse_type@J@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@J@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
 {"@id":"??3@YAXPEAX_K@Z","symbol_ids":["??3@YAXPEAX_K@Z","AppContainerFreeMemory","AppXFreeMemory"]}
 {"@id":"?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z","symbol_ids":["?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z"]}
+{"@id":"?PopulateErrorInfoFromFailure@Logging@@SAXAEAVStringBufferBuilder@Common@@AEBUFailureInfo@wil@@@Z","symbol_ids":["?PopulateErrorInfoFromFailure@Logging@@SAXAEAVStringBufferBuilder@Common@@AEBUFailureInfo@wil@@@Z"]}
 {"@id":"?Return_GetLastErrorMsg@in1diag3@details@wil@@YAJPEAXIPEBD1ZZ","symbol_ids":["?Return_GetLastErrorMsg@in1diag3@details@wil@@YAJPEAXIPEBD1ZZ"]}
 {"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIH@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDIH@Z","?save_value@json_writer@details@fc_tson@@UEAAJPEBDIJ@Z"]}
 {"@id":"?static_change_callback@?$config_api@Vregistry_store@fc@@@fc@@CAXPEAXAEBV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z","symbol_ids":["?static_change_callback@?$config_api@Vregistry_store@fc@@@fc@@CAXPEAXAEBV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z"]}

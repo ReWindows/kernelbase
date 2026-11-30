@@ -11,6 +11,7 @@
 {"@id":"FreeP3PObject","symbol_ids":["FreeP3PObject","GetP3PPolicy","GetP3PRequestStatus","MapResourceToPolicy"]}
 {"@id":"GetAppExecutionAliasInfo","symbol_ids":["GetAppExecutionAliasInfo"]}
 {"@id":"IsCharDigitW","symbol_ids":["IsCharDigitW"]}
+{"@id":"IsPackageFeatureSupported","symbol_ids":["IsPackageFeatureSupported"]}
 {"@id":"PathCchStripToRoot","symbol_ids":["PathCchStripToRoot"]}
 {"@id":"PathIsSameRootA","symbol_ids":["PathIsSameRootA"]}
 {"@id":"SetupAnsiOemCodeHashNodes","symbol_ids":["SetupAnsiOemCodeHashNodes"]}

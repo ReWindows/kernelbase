@@ -4,6 +4,7 @@
 {"@id":"??$_Make_heap_unchecked@PEAIU?$less@X@std@@@std@@YAXPEAI0U?$less@X@0@@Z","symbol_ids":["??$_Make_heap_unchecked@PEAIU?$less@X@std@@@std@@YAXPEAI0U?$less@X@0@@Z"]}
 {"@id":"?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z","AppIntegrityExtensions::AppxIntegrityCheck"]}
 {"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ","symbol_ids":["?NotifyFragment@URL_STRING@@QEAAXXZ"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DynamicDependency_LogPackageGraphChanges2@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_DynamicDependency_LogPackageGraphChanges2@@@details@wil@@QEAA_NXZ"]}
 {"@id":"BaseFreeAppCompatDataForProcess","symbol_ids":["BaseFreeAppCompatDataForProcess"]}
 {"@id":"BasepCsvEnableDirectIO","symbol_ids":["BasepCsvEnableDirectIO"]}
 {"@id":"BasepInitializeNtCopyChunkContexts","symbol_ids":["BasepInitializeNtCopyChunkContexts"]}

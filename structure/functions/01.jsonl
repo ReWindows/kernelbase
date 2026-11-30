@@ -23,4 +23,5 @@
 {"@id":"SearchPathA","symbol_ids":["SearchPathA"]}
 {"@id":"__imp_load_GetPreviousFgPolicyRefreshInfoInternalWorker","symbol_ids":["__imp_load_GetPreviousFgPolicyRefreshInfoInternalWorker"]}
 {"@id":"__imp_load_SRCacheContext_Open","symbol_ids":["__imp_load_SRCacheContext_Open"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0589e553dbdbe3854d0b1de734ee5d2e> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_0589e553dbdbe3854d0b1de734ee5d2e> >::NotifyFailure"]}
 {"@id":"wsprintfA","symbol_ids":["wsprintfA","wsprintfW"]}

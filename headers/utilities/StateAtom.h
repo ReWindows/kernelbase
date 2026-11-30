@@ -1,15 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 18 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 17 member(s).
 class StateAtom {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Commit@StateAtom@@QEAAJAEBVStateContainer@@PEBG@Z
     long Commit(StateContainer const &, unsigned short const *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@StateAtom@@SAJPEAPEAV1@@Z
-    static long Create(StateAtom * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z
     static long Create(StateContainer const &, unsigned short const *, StateAtom * *);

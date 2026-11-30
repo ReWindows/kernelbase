@@ -15,7 +15,7 @@ namespace ARI { namespace DependencyMiniRepository { class _ALTERNATE_PATH; clas
 namespace ARI { namespace PackageDependency { class TransientContext; class TransientContextList; } } 
 namespace ARI { namespace ProcessToken { class AutoSysAppId; } } 
 namespace AppxCreateProcessExtensions { class AppxCreateProcessExtensionsTelemetry; } 
-namespace Common { class AutoHandleHKEY; class AutoNoImpersonateDuringScope; class Base32Encoding; class BcryptLibrary; class ByteBuffer; class COMMON_BYTES; class COMMON_STRING; class CryptoProvider; class DirectoryTreeWalker; class GlobalHeap; class Guid; class ImpersonationContext; class PathHelpers; class RegistryKey; class SidHelper; class StateSeparation; class StateSeparationRedirectionMapping; class String; class StringBuffer; class StringBufferBuilder; class StringBuilder; class UInt32; } 
+namespace Common { class AutoHandleHKEY; class AutoNoImpersonateDuringScope; class Base32Encoding; class BcryptLibrary; class ByteBuffer; class COMMON_BYTES; class COMMON_STRING; class CryptoProvider; class DirectoryTreeWalker; class GlobalHeap; class Guid; class ImpersonationContext; class PathHelpers; class RegistryKey; class SidHelper; class StateSeparation; class StateSeparationRedirectionMapping; class String; class StringBuffer; class StringBufferBuilder; class StringBuilder; class UInt32; class UInt64; } 
 namespace ControlLogging { class CLogInformation; } 
 namespace Nfp { class IConsoleDisplayStateNotification; class IForegroundNotification; class IForegroundNotifier; class IProviderAggregator; } 
 namespace ReservedForLocalUse { class AppIntegrityEtw; } 

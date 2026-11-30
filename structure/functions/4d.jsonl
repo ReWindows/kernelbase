@@ -1,4 +1,4 @@
-{"@id":"<lambda_a8970d43c4da0693fa97ace83bc44d07>::operator()","symbol_ids":["<lambda_a8970d43c4da0693fa97ace83bc44d07>::operator()"]}
+{"@id":"<lambda_58823134528f0d5d251fed024cf259f4>::operator()","symbol_ids":["<lambda_58823134528f0d5d251fed024cf259f4>::operator()"]}
 {"@id":"??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z"]}
 {"@id":"??1?$unique_ptr@Vum_io_ring@ioring_impl@@U?$default_delete@Vum_io_ring@ioring_impl@@@utl@@@utl@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@Vum_io_ring@ioring_impl@@U?$default_delete@Vum_io_ring@ioring_impl@@@utl@@@utl@@QEAA@XZ"]}
 {"@id":"?EnsurePackageDependencyTransientContextListIsReady@@YAJXZ","symbol_ids":["?EnsurePackageDependencyTransientContextListIsReady@@YAJXZ"]}
@@ -17,3 +17,4 @@
 {"@id":"__imp_load_LeaveCriticalPolicySectionInternalWorker","symbol_ids":["__imp_load_LeaveCriticalPolicySectionInternalWorker"]}
 {"@id":"__imp_load_PerfRegSetValue","symbol_ids":["__imp_load_PerfRegSetValue"]}
 {"@id":"eglGetError","symbol_ids":["eglGetError"]}
+{"@id":"wil_UninitializeFeatureStaging","symbol_ids":["wil_UninitializeFeatureStaging"]}

@@ -16,3 +16,4 @@
 {"@id":"SetLocaleInfoHelper","symbol_ids":["SetLocaleInfoHelper"]}
 {"@id":"VerLanguageNameW","symbol_ids":["VerLanguageNameW"]}
 {"@id":"_purecall","symbol_ids":["_purecall"]}
+{"@id":"wil::scope_exit<<lambda_36931b5dd2232a6fb03088479ef327ec> >","symbol_ids":["wil::scope_exit<<lambda_36931b5dd2232a6fb03088479ef327ec> >","wil::scope_exit<<lambda_e0ccc17917d98314fb102647f2e479e5> >"]}

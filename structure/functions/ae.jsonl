@@ -4,11 +4,11 @@
 {"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"]}
 {"@id":"BasepOpenShadowGlobalDirectory","symbol_ids":["BasepOpenShadowGlobalDirectory"]}
 {"@id":"FeatureTuningInitializeGlobals","symbol_ids":["FeatureTuningInitializeGlobals"]}
-{"@id":"Feature_SystemBasicInformation__private_IsEnabledFallback","symbol_ids":["Feature_SystemBasicInformation__private_IsEnabledFallback"]}
 {"@id":"Feature_TestReadyFlag__private_IsEnabledNoReportingNoInline","symbol_ids":["Feature_TestReadyFlag__private_IsEnabledNoReportingNoInline"]}
 {"@id":"GetOEMCP","symbol_ids":["GetOEMCP"]}
 {"@id":"GetPackageDependencyInformation","symbol_ids":["GetPackageDependencyInformation"]}
 {"@id":"GetPtrCalDataByEra","symbol_ids":["GetPtrCalDataByEra"]}
+{"@id":"LUAIsShadowAdminEnabled","symbol_ids":["LUAIsShadowAdminEnabled"]}
 {"@id":"PathCreateFromUrlAlloc","symbol_ids":["PathCreateFromUrlAlloc"]}
 {"@id":"ReadConsoleOutputAttribute","symbol_ids":["ReadConsoleOutputAttribute"]}
 {"@id":"RegisterStateLock","symbol_ids":["RegisterStateLock"]}
@@ -16,4 +16,3 @@
 {"@id":"UrlIsA","symbol_ids":["UrlIsA"]}
 {"@id":"WdiGetQueuedResolutionId","symbol_ids":["WdiGetQueuedResolutionId","WdiGetScenarioInstanceId"]}
 {"@id":"`anonymous namespace'::ShouldBrokerFromAppApi","symbol_ids":["`anonymous namespace'::ShouldBrokerFromAppApi"]}
-{"@id":"wil_details_NtQueryWnfStateData","symbol_ids":["wil_details_NtQueryWnfStateData"]}

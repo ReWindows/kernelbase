@@ -1,4 +1,4 @@
-{"@id":"<lambda_7620566fc88bb384c779899f4359886c>::operator()","symbol_ids":["<lambda_7620566fc88bb384c779899f4359886c>::operator()"]}
+{"@id":"<lambda_8f4d929abef4729ee89701b159a08f8d>::operator()","symbol_ids":["<lambda_8f4d929abef4729ee89701b159a08f8d>::operator()"]}
 {"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$00@@U2@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$01@@U4@U3@U?$_tlgWrapSz@D@@U5@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$00@@4AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$01@@65AEBU?$_tlgWrapSz@D@@7@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$00@@U2@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$01@@U4@U3@U?$_tlgWrapSz@D@@U5@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$00@@4AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$01@@65AEBU?$_tlgWrapSz@D@@7@Z"]}
 {"@id":"?GetStateRootPathBase@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStateRootPathBase@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"]}
 {"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z","symbol_ids":["?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"]}
@@ -10,6 +10,7 @@
 {"@id":"CStdStubBuffer_DebugServerQueryInterface","symbol_ids":["CStdStubBuffer_DebugServerQueryInterface"]}
 {"@id":"CharPrevExA","symbol_ids":["CharPrevExA"]}
 {"@id":"EnumCalendarInfoW","symbol_ids":["EnumCalendarInfoW"]}
+{"@id":"Feature_ShadowAdminAppCompat__private_IsEnabledFallback","symbol_ids":["Feature_ShadowAdminAppCompat__private_IsEnabledFallback"]}
 {"@id":"GetVolumeNameForVolumeMountPointW","symbol_ids":["GetVolumeNameForVolumeMountPointW"]}
 {"@id":"GlobalAlloc$filt$0","symbol_ids":["GlobalAlloc$filt$0"]}
 {"@id":"LoadAppExecutionAliasInfoForExecutable","symbol_ids":["LoadAppExecutionAliasInfoForExecutable"]}

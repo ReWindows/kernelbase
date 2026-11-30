@@ -26,6 +26,9 @@ pub struct ARI_DependencyMiniRepository__APPLICATIONS { _opaque: [u8; 0] }
 pub struct ARI_DependencyMiniRepository__DEPENDENCY_GRAPH { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ARI_DependencyMiniRepository__DEPENDENCY_GRAPH_NODE { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ARI_DependencyMiniRepository__GLOBALIZATION { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -168,6 +171,9 @@ pub struct Common_StringBuilder { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_UInt32 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_UInt64 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_UserProfile { _opaque: [u8; 0] }
