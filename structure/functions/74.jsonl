@@ -5,7 +5,6 @@
 {"@id":"?OpenByName@ProtocolIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z","symbol_ids":["?OpenByName@ProtocolIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z"]}
 {"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z","symbol_ids":["?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z","wil::details_abi::SemaphoreValue::TryGetValueInternal"]}
 {"@id":"?finish@json_writer@details@fc_tson@@UEAAJXZ","symbol_ids":["?finish@json_writer@details@fc_tson@@UEAAJXZ"]}
-{"@id":"?hash_serialized_data@fc@@YAJPEBDAEBV?$vector_nothrow@E@1@_KIAEA_KAEAV?$unique_ptr@EUprocess_heap_deleter@wil@@@wistd@@@Z","symbol_ids":["?hash_serialized_data@fc@@YAJPEBDAEBV?$vector_nothrow@E@1@_KIAEA_KAEAV?$unique_ptr@EUprocess_heap_deleter@wil@@@wistd@@@Z"]}
 {"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIM@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDIM@Z"]}
 {"@id":"AddTimeZoneRule","symbol_ids":["AddTimeZoneRule"]}
 {"@id":"CM_Disconnect_Machine","symbol_ids":["CM_Disconnect_Machine"]}

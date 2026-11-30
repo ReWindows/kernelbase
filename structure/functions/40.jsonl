@@ -9,6 +9,7 @@
 {"@id":"?PackageFullNameFromId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBUPACKAGE_ID@@PEAIPEAG@Z","symbol_ids":["?PackageFullNameFromId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBUPACKAGE_ID@@PEAIPEAG@Z"]}
 {"@id":"?TpmCertGetHealthForceRetrieve@@YAJPEAHPEAG@Z","symbol_ids":["?TpmCertGetHealthForceRetrieve@@YAJPEAHPEAG@Z"]}
 {"@id":"?TpmGetSrkADThumbprint@@YAJIPEBEPEAIPEAE@Z","symbol_ids":["?TpmGetSrkADThumbprint@@YAJIPEBEPEAIPEAE@Z"]}
+{"@id":"?query_store@fc@@YAJPEAUHKEY__@@IAEAUregistry_data_block@1@@Z","symbol_ids":["?query_store@fc@@YAJPEAUHKEY__@@IAEAUregistry_data_block@1@@Z"]}
 {"@id":"BackupEventLogA","symbol_ids":["BackupEventLogA","ClearEventLogA","FtpCreateDirectoryA","FtpDeleteFileA","FtpRemoveDirectoryA","FtpSetCurrentDirectoryA"]}
 {"@id":"CAIsCertTypeValid","symbol_ids":["CAIsCertTypeValid","CAIsValid","EdpIsValidSubjectForEncryption","EfsValidateTokenForConsumer","EfsValidateUserForConsumer","FveCanStandardUsersChangePassphraseByProxy","FveGetFveMethod","IndexedDB_App_CheckIfIndexedDBDataPresent","IsProcessInWDAGContainer"]}
 {"@id":"ConvertRemoteInterfaceLuidToIndex","symbol_ids":["ConvertRemoteInterfaceLuidToIndex"]}

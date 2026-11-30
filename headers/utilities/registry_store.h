@@ -1,10 +1,16 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 18 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 19 member(s).
 namespace fc {
 class registry_store {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?fire_change_event@registry_store@fc@@QEAAXAEBV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z
+    void fire_change_event(WindissectOpaque const &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?has_subscribers@registry_store@fc@@QEAA_NXZ
+    bool has_subscribers();
     // Category: Method | Source: PDB Internal
     // Symbol: ?load_config@registry_store@fc@@QEAAJIW4__FC_Query_Flags@@PEAU__FC_Config_Info@@@Z
     long load_config(unsigned int, int, __FC_Config_Info *);
@@ -33,9 +39,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?enumerate_configs@registry_store@fc@@AEAAJPEAUHKEY__@@W4feature_flags@2@AEAV?$vector_nothrow@Uconfig@fc@@@2@@Z
     long enumerate_configs(HKEY__*, int, WindissectOpaque &);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?fire_change_event@registry_store@fc@@AEAAXAEBV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z
-    void fire_change_event(WindissectOpaque const &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?get_config_changes@registry_store@fc@@AEBAJAEAV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z
     long get_config_changes(WindissectOpaque &) const;

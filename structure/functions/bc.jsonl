@@ -22,6 +22,7 @@
 {"@id":"DsBindByInstanceW","symbol_ids":["DsBindByInstanceW"]}
 {"@id":"DsCrackSpn2A","symbol_ids":["DsCrackSpn2A"]}
 {"@id":"DsaopExecuteScript","symbol_ids":["DsaopExecuteScript"]}
+{"@id":"EXPERIMENTAL_WebAuthNPluginAuthenticatorGetAllCredentials","symbol_ids":["EXPERIMENTAL_WebAuthNPluginAuthenticatorGetAllCredentials"]}
 {"@id":"GdipAddPathLineI","symbol_ids":["GdipAddPathLineI"]}
 {"@id":"GetAclInformation","symbol_ids":["GetAclInformation"]}
 {"@id":"GetConsoleAliasesW","symbol_ids":["GetConsoleAliasesW"]}

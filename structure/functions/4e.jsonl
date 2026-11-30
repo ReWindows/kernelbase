@@ -1,4 +1,5 @@
 {"@id":"??$Expand@ULevel@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@@?$Stack@Vjson_allocator@details@fc_tson@@@internal@rapidjson@@AEAAX_K@Z","symbol_ids":["??$Expand@ULevel@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@@?$Stack@Vjson_allocator@details@fc_tson@@@internal@rapidjson@@AEAAX_K@Z","??$Expand@ULevel@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@@?$Stack@Vjson_allocator@details@tson@@@internal@rapidjson@@AEAAX_K@Z"]}
+{"@id":"?hash_serialized_data@fc@@YAJAEBV?$vector_nothrow@E@1@_KIAEA_KAEAV?$unique_ptr@EUprocess_heap_deleter@wil@@@wistd@@@Z","symbol_ids":["?hash_serialized_data@fc@@YAJAEBV?$vector_nothrow@E@1@_KIAEA_KAEAV?$unique_ptr@EUprocess_heap_deleter@wil@@@wistd@@@Z"]}
 {"@id":"BCryptHash","symbol_ids":["BCryptHash"]}
 {"@id":"BaseNlsDllInitialize","symbol_ids":["BaseNlsDllInitialize"]}
 {"@id":"BuildIoRingReadFile","symbol_ids":["BuildIoRingReadFile"]}

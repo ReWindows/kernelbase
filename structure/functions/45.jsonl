@@ -20,7 +20,6 @@
 {"@id":"DnsGetProxyInformation","symbol_ids":["DnsGetProxyInformation"]}
 {"@id":"DrtRegisterKey","symbol_ids":["DrtRegisterKey"]}
 {"@id":"FaxSetPortExW","symbol_ids":["FaxSetPortExW"]}
-{"@id":"Feature_Servicing_CopyFileFATFix__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_CopyFileFATFix__private_IsEnabledDeviceUsage"]}
 {"@id":"FwHyperVRuleVerify","symbol_ids":["FwHyperVRuleVerify"]}
 {"@id":"GetCurrentThreadId","symbol_ids":["GetCurrentThreadId"]}
 {"@id":"GetFileVersionInfoSizeW#1","symbol_ids":["GetFileVersionInfoSizeW"]}

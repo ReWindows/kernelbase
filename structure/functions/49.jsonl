@@ -24,7 +24,6 @@
 {"@id":"EdpDllGetLockSessionUnwrappedKey","symbol_ids":["EdpDllGetLockSessionUnwrappedKey"]}
 {"@id":"EdpGetEnterpriseIdForUIEnforcementFromProcess","symbol_ids":["EdpGetEnterpriseIdForUIEnforcementFromProcess"]}
 {"@id":"FWAddFirewallRule","symbol_ids":["FWAddFirewallRule","FWFreeFirewallRulesByHandle","FWSetFirewallRule"]}
-{"@id":"Feature_3664693564__private_IsEnabledFallback","symbol_ids":["Feature_3664693564__private_IsEnabledFallback"]}
 {"@id":"GdipDeleteFontFamily","symbol_ids":["GdipDeleteFontFamily"]}
 {"@id":"GetClipRgn","symbol_ids":["GetClipRgn","InvertRgn","SelectClipRgn"]}
 {"@id":"GetProcessDeviceFamilyInfo","symbol_ids":["GetProcessDeviceFamilyInfo"]}

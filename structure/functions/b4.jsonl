@@ -6,6 +6,7 @@
 {"@id":"?FixRoamingTimestamps@RoamingTimestampFixer@@SAJPEAXAEBU_FILETIME@@11@Z","symbol_ids":["?FixRoamingTimestamps@RoamingTimestampFixer@@SAJPEAXAEBU_FILETIME@@11@Z"]}
 {"@id":"?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z","symbol_ids":["?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z","StateRepository::Cache::Entity::Package_NoThrow::GetByPackageFullName"]}
 {"@id":"?LsaOfflineOpenPolicyExternal@@YAJPEAG000PEAPEAX@Z","symbol_ids":["?LsaOfflineOpenPolicyExternal@@YAJPEAG000PEAPEAX@Z","?SamOfflineConnectExternal@@YAJPEAG000PEAPEAX@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBGAEBUCOMMON_STRING@2@K@Z","symbol_ids":["?SetStringValue@RegistryKey@Common@@QEAAJPEBGAEBUCOMMON_STRING@2@K@Z","Common::RegistryKey::SetStringValue"]}
 {"@id":"?TpmClearWithPolicyOrPPI@@YAJPEA_NPEAW4TPMClearStates@@@Z","symbol_ids":["?TpmClearWithPolicyOrPPI@@YAJPEA_NPEAW4TPMClearStates@@@Z"]}
 {"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z","symbol_ids":["?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z","wil::details_abi::SemaphoreValue::TryGetPointer"]}
@@ -68,6 +69,7 @@
 {"@id":"VidMemPartEnumerate","symbol_ids":["VidMemPartEnumerate"]}
 {"@id":"WFDDisplaySinkInit","symbol_ids":["WFDDisplaySinkInit"]}
 {"@id":"WTSVirtualChannelOpen","symbol_ids":["WTSVirtualChannelOpen"]}
+{"@id":"WebAuthNGetPlatformCredentialDetailsArray","symbol_ids":["WebAuthNGetPlatformCredentialDetailsArray"]}
 {"@id":"WsAbandonMessage","symbol_ids":["WsAbandonMessage"]}
 {"@id":"WsStartReaderCanonicalization","symbol_ids":["WsStartReaderCanonicalization"]}
 {"@id":"__imp_load_ResourceManagerQueueGetString","symbol_ids":["__imp_load_ResourceManagerQueueGetString"]}
