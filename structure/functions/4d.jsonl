@@ -2,8 +2,6 @@
 {"@id":"BaseCheckAppcompatCacheEx","symbol_ids":["BaseCheckAppcompatCacheEx"]}
 {"@id":"BasepCopyFileCallbackOld","symbol_ids":["BasepCopyFileCallbackOld"]}
 {"@id":"FindModule","symbol_ids":["FindModule"]}
-{"@id":"GdiplusStartup","symbol_ids":["GdiplusStartup"]}
-{"@id":"GetLunarDateOfCalendar","symbol_ids":["GetLunarDateOfCalendar","GetSolarDateOfCalendar"]}
 {"@id":"GetVersionExW","symbol_ids":["GetVersionExW"]}
 {"@id":"IsSetSecurityInfoPresent","symbol_ids":["IsSetSecurityInfoPresent"]}
 {"@id":"PerfpFindCounter","symbol_ids":["PerfpFindCounter"]}

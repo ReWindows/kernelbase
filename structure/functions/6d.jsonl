@@ -3,7 +3,6 @@
 {"@id":"BaseDllFormatMessage","symbol_ids":["BaseDllFormatMessage"]}
 {"@id":"CheckMemoryGates","symbol_ids":["CheckMemoryGates","PartitionAccessCheck"]}
 {"@id":"ClosePredefinedHandle","symbol_ids":["ClosePredefinedHandle"]}
-{"@id":"CoCreateUserBroker","symbol_ids":["CoCreateUserBroker"]}
 {"@id":"GetModuleFileNameA","symbol_ids":["GetModuleFileNameA"]}
 {"@id":"TZItoRTL_TZI","symbol_ids":["TZItoRTL_TZI"]}
 {"@id":"__imp_load_FreeGPOListInternalAWorker","symbol_ids":["__imp_load_FreeGPOListInternalAWorker"]}
