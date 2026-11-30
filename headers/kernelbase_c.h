@@ -2375,6 +2375,7 @@ extern "C" {
 // Export: HWND_UserSize64 (ABI unverified)
 // Export: HWND_UserUnmarshal (ABI unverified)
 // Export: HWND_UserUnmarshal64 (ABI unverified)
+// Export: HttpIsFeatureSupported (ABI unverified)
 // Export: HvciIsActive (ABI unverified)
 // Export: ICInstall (ABI unverified)
 // Export: ICOpen (ABI unverified)
