@@ -15,6 +15,7 @@
 {"@id":"DsaopBindWithSpn","symbol_ids":["DsaopBindWithSpn"]}
 {"@id":"EdpAuditLogApplicationLearning","symbol_ids":["EdpAuditLogApplicationLearning"]}
 {"@id":"FCIFlushFolder","symbol_ids":["FCIFlushFolder"]}
+{"@id":"Feature_3664693564__private_IsEnabledDeviceUsage","symbol_ids":["Feature_3664693564__private_IsEnabledDeviceUsage"]}
 {"@id":"FwCopyMMRule","symbol_ids":["FwCopyMMRule"]}
 {"@id":"FwDeleteRule","symbol_ids":["FwDeleteRule"]}
 {"@id":"GetColorPreferencePreset","symbol_ids":["GetColorPreferencePreset"]}
