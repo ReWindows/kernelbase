@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":522992,"/size":124,"@id":"PerfSetCounterRefValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":922640,"/size":64,"@id":"QueryOptionalDelayLoadedAPI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126176,"/size":272,"@id":"RegNotifyChangeKeyValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":967856,"/size":28,"@id":"SHRegGetBoolUSValueW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967872,"/size":28,"@id":"SHRegGetBoolUSValueW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":963008,"/size":31,"@id":"StgConvertVariantToProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198868,"/size":184,"@id":"StringCchCopyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139024,"/size":80,"@id":"UnmapViewOfFile2"}
