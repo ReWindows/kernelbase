@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75640,"/size":104,"@id":"?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516048,"/size":64,"@id":"ChangeTimerQueueTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794368,"/size":112,"@id":"EnumCalendarInfoExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1053840,"/size":15,"@id":"GdipCloneBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794080,"/size":112,"@id":"EnumCalendarInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1053536,"/size":15,"@id":"GdipCloneBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60048,"/size":128,"@id":"GetSystemAppDataKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1053264,"/size":14,"@id":"GetTopFolders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1052960,"/size":14,"@id":"GetTopFolders"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480016,"/size":376,"@id":"NlsInitIsInteractiveUserProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473872,"/size":48,"@id":"RegDisablePredefinedCacheEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":949532,"/size":26,"@id":"ReservedForLocalUse::PackageListEntry::TraverseToNextPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":949228,"/size":26,"@id":"ReservedForLocalUse::PackageListEntry::TraverseToNextPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220360,"/size":386,"@id":"UpdateNlsInfoCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775392,"/size":16,"@id":"UrlIsOpaqueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775104,"/size":16,"@id":"UrlIsOpaqueW"}

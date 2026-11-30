@@ -4,18 +4,18 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":510540,"/size":163,"@id":"?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280428,"/size":236,"@id":"BaseInitializeFiberContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287372,"/size":136,"@id":"BasepCsrCaptureSxsMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1031103,"/size":62,"@id":"EnumSystemFirmwareTables$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1030799,"/size":62,"@id":"EnumSystemFirmwareTables$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466800,"/size":584,"@id":"GetDiskFreeSpaceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782768,"/size":48,"@id":"GetLocaleWordFromArrayInPoolUseDefault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782480,"/size":48,"@id":"GetLocaleWordFromArrayInPoolUseDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474688,"/size":52,"@id":"GetSidIdentifierAuthority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244020,"/size":52,"@id":"IsMinwinVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1058080,"/size":17,"@id":"PathFindExtensionW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1057776,"/size":17,"@id":"PathFindExtensionW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374988,"/size":536,"@id":"PsspThunkWin32Nt_HANDLE_ENTRY"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261936,"/size":192,"@id":"RegDeleteValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":956128,"/size":96,"@id":"StmpStreamAllocateNewChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1060640,"/size":14,"@id":"WdiGetClientLCID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":955824,"/size":96,"@id":"StmpStreamAllocateNewChunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060336,"/size":14,"@id":"WdiGetClientLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494112,"/size":16,"@id":"WerRegisterMemoryBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061024,"/size":18,"@id":"WerReportSubmit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060720,"/size":18,"@id":"WerReportSubmit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564160,"/size":32,"@id":"ext_ms_onecore_security_antitheft_l1_1_0_AntiTheftDisableByLocalRecovery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568951,"/size":25,"@id":"wcscmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":934816,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_d58ad5d9b3863196242caf1a600a8754> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568663,"/size":25,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":934512,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_d58ad5d9b3863196242caf1a600a8754> >::NotifyFailure"}

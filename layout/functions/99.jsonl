@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":88944,"/size":298,"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527424,"/size":59,"@id":"?Unsubscribe@StateChangeNotification@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059808,"/size":32,"@id":"AcquireIAMKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":978208,"/size":16,"@id":"BaseGetConsoleReference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":976320,"/size":160,"@id":"GetConsoleAliasesLengthInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059504,"/size":32,"@id":"AcquireIAMKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":977904,"/size":16,"@id":"BaseGetConsoleReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":976016,"/size":160,"@id":"GetConsoleAliasesLengthInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37104,"/size":132,"@id":"OpenState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791228,"/size":1756,"@id":"SetTwoDigitYearInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790940,"/size":1756,"@id":"SetTwoDigitYearInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437808,"/size":48,"@id":"SwitchedCloseHandleRaiseUMException_Current"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380320,"/size":176,"@id":"TlsSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1015632,"/size":320,"@id":"WaitCommEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1015328,"/size":320,"@id":"WaitCommEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558550,"/size":18,"@id":"__imp_load_BaseReadAppCompatDataForProcessWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562685,"/size":18,"@id":"__imp_load_EfsClientEncryptFileEx"}

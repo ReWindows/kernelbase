@@ -1,10 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18488,"/size":153,"@id":"<lambda_993682d61fafb4f0f1e0ee1b391e6d02>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":916804,"/size":16,"@id":"??1?$AutoPtr@U_WIN32_FIND_DATAW@@$1??$AutoPtrDeallocate@U_WIN32_FIND_DATAW@@@Common@@YAXPEAU1@@Z@Common@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":874640,"/size":32,"@id":"??1StringBuffer@Common@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":966040,"/size":32,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":875540,"/size":748,"@id":"?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":874352,"/size":32,"@id":"??1StringBuffer@Common@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":965736,"/size":32,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":875252,"/size":748,"@id":"?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455920,"/size":144,"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1051760,"/size":31,"@id":"FwGetProfileIndexFromProfileType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1051456,"/size":31,"@id":"FwGetProfileIndexFromProfileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504272,"/size":16,"@id":"GetCommandLineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172656,"/size":304,"@id":"GetConsoleOutputCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498656,"/size":32,"@id":"GetVolumePathNameW"}
@@ -12,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":495824,"/size":144,"@id":"LockFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488816,"/size":64,"@id":"PathAppendW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499744,"/size":512,"@id":"PeekNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":998976,"/size":96,"@id":"QueryVirtualMemoryInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761008,"/size":64,"@id":"StrCpyNXA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":998672,"/size":96,"@id":"QueryVirtualMemoryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760720,"/size":64,"@id":"StrCpyNXA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15584,"/size":188,"@id":"StrRStrIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568976,"/size":128,"@id":"TlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1052848,"/size":32,"@id":"WebCrypto_GenerateIEKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568688,"/size":128,"@id":"TlsGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1052544,"/size":32,"@id":"WebCrypto_GenerateIEKey"}
