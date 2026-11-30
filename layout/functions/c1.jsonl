@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":42220,"/size":204,"@id":"GetSortVersionHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408732,"/size":212,"@id":"GetTimeFormatInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682400,"/size":240,"@id":"GetWCDecomposedMBErr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496672,"/size":16,"@id":"MFllMulDiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496688,"/size":16,"@id":"MFllMulDiv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338208,"/size":32,"@id":"NlsGetCacheUpdateCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426512,"/size":64,"@id":"PathIsUNCServerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20992,"/size":32,"@id":"RemovePackageStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349200,"/size":96,"@id":"SetEnvironmentVariableW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444816,"/size":64,"@id":"SetFileApisToOEM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490768,"/size":32,"@id":"api_ms_win_core_bicltapi_l1_1_3_BiActivateDeferredWorkItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491104,"/size":32,"@id":"api_ms_win_core_bicltapi_l1_1_3_BiActivateDeferredWorkItem"}

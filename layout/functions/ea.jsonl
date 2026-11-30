@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":450768,"/size":320,"@id":"GetPackageApplicationProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209592,"/size":392,"@id":"RtlStringCbPrintfExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410688,"/size":192,"@id":"SetProcessValidCallTargets"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817200,"/size":48,"@id":"UiaOnGetObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817280,"/size":48,"@id":"UiaOnGetObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652528,"/size":176,"@id":"UrlGetLocationA"}

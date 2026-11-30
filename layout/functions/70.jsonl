@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":706520,"/size":112,"@id":"ConsoleCleanupConnectionState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749264,"/size":64,"@id":"GetCurrentPackageSecurityContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100224,"/size":624,"@id":"GetMBDefault"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496160,"/size":16,"@id":"GetVersionExW_WinBLUE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495904,"/size":16,"@id":"GetVersionExW_WinBLUE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71252,"/size":208,"@id":"GetWindowsLocaleDataByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":701344,"/size":144,"@id":"MinSortCompareString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724992,"/size":128,"@id":"PoolPerAppKeyStateInternal"}

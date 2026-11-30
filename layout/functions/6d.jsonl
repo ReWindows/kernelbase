@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":477508,"/size":108,"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288372,"/size":136,"@id":"?ParseVersionField@ReservedForLocalUse@@YAJGPEBGPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62916,"/size":1028,"@id":"BaseDllFormatMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816208,"/size":208,"@id":"CheckMemoryGates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816160,"/size":32,"@id":"CheckMemoryGates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278492,"/size":168,"@id":"ClosePredefinedHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338352,"/size":304,"@id":"GetModuleFileNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317228,"/size":276,"@id":"TZItoRTL_TZI"}
