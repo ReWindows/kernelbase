@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":450656,"/size":16,"@id":"GetUnicodeStringToEightBitStringRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40944,"/size":28,"@id":"IsTimeZoneRedirectionEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390592,"/size":208,"@id":"LockFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734512,"/size":96,"@id":"PathGetArgsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735024,"/size":64,"@id":"PathIsRelativeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734496,"/size":96,"@id":"PathGetArgsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735008,"/size":64,"@id":"PathIsRelativeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478564,"/size":460,"@id":"PerfpValidateCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329264,"/size":288,"@id":"SetWaitableTimerEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659128,"/size":216,"@id":"UnicodeFromAnsi"}

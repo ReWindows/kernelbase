@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6284,"/size":164,"@id":"CheckIfExcludedNationsListIsAllowed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443728,"/size":48,"@id":"CreateThreadpoolCleanupGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351084,"/size":48,"@id":"EnumTableGetRootState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674280,"/size":228,"@id":"GetConstructedLanguageName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674152,"/size":228,"@id":"GetConstructedLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361312,"/size":32,"@id":"InitializeCriticalSectionAndSpinCount"}

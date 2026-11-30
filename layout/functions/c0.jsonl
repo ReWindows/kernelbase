@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":650944,"/size":908,"@id":"BasepMoveFileDelayed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409760,"/size":48,"@id":"CallbackMayRunLong"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512992,"/size":224,"@id":"CalloutOnFiberStackInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825296,"/size":32,"@id":"CreateDUIWrapperFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825312,"/size":32,"@id":"CreateDUIWrapperFromResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241936,"/size":80,"@id":"CreateStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360672,"/size":144,"@id":"GetFileSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418736,"/size":48,"@id":"HeapSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738660,"/size":140,"@id":"OpenPredefinedKeyForSpecialAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738644,"/size":140,"@id":"OpenPredefinedKeyForSpecialAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396896,"/size":172,"@id":"SetConsoleCtrlHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163808,"/size":256,"@id":"StrTrimW"}

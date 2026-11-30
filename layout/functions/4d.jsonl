@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":783664,"/size":384,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783648,"/size":384,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640496,"/size":160,"@id":"BaseCheckAppcompatCacheEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301716,"/size":228,"@id":"BasepCopyFileCallbackOld"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333264,"/size":384,"@id":"FindModule"}

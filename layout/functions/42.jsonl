@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":152768,"/size":288,"@id":"?GetEscapeStringSize@@YAHPEBGKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145512,"/size":56,"@id":"?IsDrive@@YAHPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785976,"/size":232,"@id":"ConverStringWithHeapAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785960,"/size":232,"@id":"ConverStringWithHeapAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368928,"/size":48,"@id":"DuplicateToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470000,"/size":48,"@id":"EnumSystemLocalesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635480,"/size":88,"@id":"FilterCorruptedModuleException"}
@@ -9,11 +9,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":440084,"/size":156,"@id":"GetTwoDigitYearInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449896,"/size":328,"@id":"IsTIFileDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416208,"/size":112,"@id":"OpenPrivateNamespaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733920,"/size":112,"@id":"PathAppendA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742048,"/size":96,"@id":"RegDeleteKeyValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778640,"/size":80,"@id":"SetIsDeveloperModeEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733904,"/size":112,"@id":"PathAppendA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742032,"/size":96,"@id":"RegDeleteKeyValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778624,"/size":80,"@id":"SetIsDeveloperModeEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658288,"/size":96,"@id":"StrSpnW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475856,"/size":32,"@id":"WTSIsServerContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502432,"/size":32,"@id":"__imp_load_GetDateFormatWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508352,"/size":32,"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509264,"/size":32,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508480,"/size":32,"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509248,"/size":32,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference"}

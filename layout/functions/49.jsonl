@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":227064,"/size":84,"@id":"?ReAlloc@GlobalHeap@Common@@SAJPEAX_KPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755124,"/size":136,"@id":"?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755108,"/size":136,"@id":"?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226648,"/size":160,"@id":"?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368056,"/size":208,"@id":"ConsoleLaunchServerProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229444,"/size":284,"@id":"CreateSortVersionDllTableEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443440,"/size":48,"@id":"GetSecurityDescriptorRMControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785344,"/size":128,"@id":"ObjectPrivilegeAuditAlarmW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817712,"/size":100,"@id":"QueryIdleProcessorCycleTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785328,"/size":128,"@id":"ObjectPrivilegeAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817696,"/size":100,"@id":"QueryIdleProcessorCycleTimeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27344,"/size":408,"@id":"ReadConsoleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344496,"/size":240,"@id":"SetConsoleMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640928,"/size":96,"@id":"WerpNotifyLoadStringResource"}

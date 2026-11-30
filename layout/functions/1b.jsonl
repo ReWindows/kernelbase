@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":405728,"/size":48,"@id":"AddAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62052,"/size":92,"@id":"CallNamedDateTimeEnumProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25984,"/size":256,"@id":"CtrlRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810144,"/size":112,"@id":"FatalAppExitA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810128,"/size":112,"@id":"FatalAppExitA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54032,"/size":368,"@id":"FindFirstFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54400,"/size":48,"@id":"FindFirstFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342816,"/size":320,"@id":"GetConsoleTitleW"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":470608,"/size":48,"@id":"ReadConsoleInputW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344912,"/size":208,"@id":"SetEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509920,"/size":32,"@id":"__imp_load_BasepNotifyLoadStringResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508672,"/size":32,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsIsStringEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508448,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509040,"/size":32,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsIsStringEmpty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508320,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}

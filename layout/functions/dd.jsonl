@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":59104,"/size":132,"@id":"GetNumberFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419836,"/size":212,"@id":"GetRegionName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358736,"/size":272,"@id":"MapViewOfFileExNuma"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720288,"/size":48,"@id":"QueryThreadpoolStackInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742336,"/size":112,"@id":"RegDeleteTreeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720272,"/size":48,"@id":"QueryThreadpoolStackInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742320,"/size":112,"@id":"RegDeleteTreeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657392,"/size":128,"@id":"StrCatChainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760256,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760240,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}

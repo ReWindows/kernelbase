@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":356988,"/size":228,"@id":"BasepFillUEFInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350324,"/size":220,"@id":"EnumTableClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395340,"/size":100,"@id":"GetKeyPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514096,"/size":16,"@id":"MFCreateProtectedEnvironmentAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677376,"/size":720,"@id":"NlsUpdateLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514112,"/size":16,"@id":"MFCreateProtectedEnvironmentAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677248,"/size":720,"@id":"NlsUpdateLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105312,"/size":160,"@id":"OpenRegistryInternationalKeyWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412264,"/size":328,"@id":"PerfpCreateProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809664,"/size":96,"@id":"SetFileIoOverlappedRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809648,"/size":96,"@id":"SetFileIoOverlappedRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249872,"/size":80,"@id":"StrPBrkW"}

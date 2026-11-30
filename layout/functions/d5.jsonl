@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":326112,"/size":300,"@id":"GetStringTypeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37952,"/size":160,"@id":"GetTimeZoneInformationForYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435872,"/size":352,"@id":"SetPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781200,"/size":16,"@id":"StmDeinitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760128,"/size":16,"@id":"VerifyPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781184,"/size":16,"@id":"StmDeinitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760112,"/size":16,"@id":"VerifyPackageFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17132,"/size":268,"@id":"WriteRegistryFailureEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45872,"/size":368,"@id":"_OpenMuiStringCache"}

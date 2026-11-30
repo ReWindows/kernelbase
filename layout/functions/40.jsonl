@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":761476,"/size":124,"@id":"?EtwGetPackageStatusError@Internal@ARI@@YAXPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761460,"/size":124,"@id":"?EtwGetPackageStatusError@Internal@ARI@@YAXPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663564,"/size":84,"@id":"?FindSchemeA@@YAPEBDPEBDPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225768,"/size":124,"@id":"?GetOSMaxVersionTested@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":759376,"/size":120,"@id":"?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815088,"/size":208,"@id":"FindNextFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759360,"/size":120,"@id":"?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815072,"/size":208,"@id":"FindNextFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15952,"/size":172,"@id":"GetDurationFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357296,"/size":128,"@id":"GetNativeSystemInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810672,"/size":80,"@id":"GetProcessPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810656,"/size":80,"@id":"GetProcessPriorityBoost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422576,"/size":160,"@id":"PsmIsValidKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505760,"/size":32,"@id":"__imp_load_AreThereVisibleShutdownScriptsInternalWorker"}
