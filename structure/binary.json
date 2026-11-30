@@ -5,8 +5,8 @@
   "file": "kernelbase.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "9E14F3E97E18441EB52F84B48DB08F8D",
+  "pdb_guid": "C1CB335438FC484B842D02CB20116D3A",
   "pdb_name": "kernelbase.pdb",
-  "sha256": "ae3fef802ccb2042b815ae72215fea4029638048ab230b856f6d97a5b6320727",
-  "timestamp": "1520312814"
+  "sha256": "0b83799eb4a89042f08bf1e9d397d6f32cea7926831a7fc6c8356c937077a64f",
+  "timestamp": "1522380128"
 }
