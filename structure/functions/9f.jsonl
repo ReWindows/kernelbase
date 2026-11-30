@@ -1,4 +1,5 @@
 {"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z","symbol_ids":["??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z","?Free@ARI@@YAXPEAX@Z"]}
+{"@id":"?CleanupContextForChildProcess@?A0xb331d315@@YAXPEAX00@Z","symbol_ids":["?CleanupContextForChildProcess@?A0xb331d315@@YAXPEAX00@Z"]}
 {"@id":"ConsoleCallServerWithBuffers","symbol_ids":["ConsoleCallServerWithBuffers"]}
 {"@id":"FmsGetGdiLogicalFont","symbol_ids":["FmsGetGdiLogicalFont"]}
 {"@id":"GetOverlappedResult_Win7","symbol_ids":["GetOverlappedResult_Win7"]}

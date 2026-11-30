@@ -3,7 +3,6 @@
 {"@id":"CreateThreadpool","symbol_ids":["CreateThreadpool"]}
 {"@id":"EnumResourceLanguagesExW","symbol_ids":["EnumResourceLanguagesExW"]}
 {"@id":"EnumTimeFormatsW","symbol_ids":["EnumTimeFormatsW"]}
-{"@id":"GetClassFileOrMime","symbol_ids":["GetClassFileOrMime"]}
 {"@id":"GetCurrentPackageFullName","symbol_ids":["GetCurrentPackageFullName"]}
 {"@id":"GetPackageProperty","symbol_ids":["GetPackageProperty"]}
 {"@id":"PerfStartProvider","symbol_ids":["PerfStartProvider"]}

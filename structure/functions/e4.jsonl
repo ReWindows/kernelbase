@@ -1,8 +1,6 @@
 {"@id":"??1StringBuffer@Common@@QEAA@XZ","symbol_ids":["??1StringBuffer@Common@@QEAA@XZ"]}
-{"@id":"?Report@Remover@?A0x6f68fd38@@AEAAJPEBGW4ActionType@@J@Z","symbol_ids":["?Report@Remover@?A0x6f68fd38@@AEAAJPEBGW4ActionType@@J@Z"]}
 {"@id":"?Win32FromResult@@YAKJ@Z","symbol_ids":["?Win32FromResult@@YAKJ@Z"]}
 {"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z","symbol_ids":["?_PrivPathAddBackslashW@@YAJPEAG_K@Z"]}
-{"@id":"FwGetProfileIndexFromProfileType","symbol_ids":["FwGetProfileIndexFromProfileType","I_CryptNetGetConnectivity"]}
 {"@id":"GetCommandLineW","symbol_ids":["GetCommandLineW"]}
 {"@id":"GetConsoleOutputCP","symbol_ids":["GetConsoleOutputCP"]}
 {"@id":"GetVolumePathNameW","symbol_ids":["GetVolumePathNameW"]}
