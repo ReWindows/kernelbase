@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":122080,"/size":288,"@id":"GetDynamicTimeZoneInformationEffectiveYears"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647552,"/size":128,"@id":"GetGPOListInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313824,"/size":304,"@id":"GetStringTypeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126320,"/size":160,"@id":"GetTimeZoneInformationForYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448128,"/size":356,"@id":"SetPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792288,"/size":16,"@id":"StmDeinitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770240,"/size":16,"@id":"VerifyPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122944,"/size":288,"@id":"GetDynamicTimeZoneInformationEffectiveYears"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645648,"/size":128,"@id":"GetGPOListInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314128,"/size":304,"@id":"GetStringTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127184,"/size":160,"@id":"GetTimeZoneInformationForYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448432,"/size":356,"@id":"SetPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790720,"/size":16,"@id":"StmDeinitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768672,"/size":16,"@id":"VerifyPackageFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23740,"/size":268,"@id":"WriteRegistryFailureEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229488,"/size":352,"@id":"_OpenMuiStringCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229792,"/size":352,"@id":"_OpenMuiStringCache"}

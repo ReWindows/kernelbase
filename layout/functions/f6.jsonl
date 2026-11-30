@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":244736,"/size":380,"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245040,"/size":380,"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53724,"/size":324,"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760000,"/size":76,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853408,"/size":32,"@id":"CreateDirect3D11DeviceFromDXGIDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326752,"/size":192,"@id":"CreateMutexExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150992,"/size":96,"@id":"GetModuleHandleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487300,"/size":124,"@id":"LocalBaseRegUnLoadKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470320,"/size":112,"@id":"PathFindNextComponentW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491120,"/size":48,"@id":"RsopLoggingEnabledInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758432,"/size":76,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851904,"/size":192,"@id":"CreateDirect3D11DeviceFromDXGIDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327056,"/size":192,"@id":"CreateMutexExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151856,"/size":96,"@id":"GetModuleHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487604,"/size":124,"@id":"LocalBaseRegUnLoadKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470624,"/size":112,"@id":"PathFindNextComponentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491424,"/size":48,"@id":"RsopLoggingEnabledInternal"}
