@@ -83,7 +83,7 @@
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"?KccUnInitializeTrigger@@YAXXZ"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"?ObjectStublessClient27@@YAXXZ"}
 {"/rva":99584,"/size":0,"/vaddr":6442550528,"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z"}
-{"/rva":2487780,"/size":0,"/vaddr":6444938724,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2487748,"/size":0,"/vaddr":6444938692,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"AdjustWindowRectEx"}
 {"/procedure_size":6,"/rva":534960,"/size":6,"/vaddr":6442985904,"@id":"BCryptDeriveKey"}
 {"/rva":1019328,"/size":48,"/vaddr":6443470272,"@id":"CompareObjectHandles"}

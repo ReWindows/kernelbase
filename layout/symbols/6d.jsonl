@@ -86,7 +86,7 @@
 {"/rva":262008,"/size":0,"/vaddr":6442712952,"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"?TpmRemoveRegisteredWindowsAIK@@YAJXZ"}
 {"/rva":2478104,"/size":0,"/vaddr":6444929048,"@id":"?perMachineSidNameMappingsRegistryLocation@@3UCOMMON_STRING@Common@@A"}
-{"/rva":2488240,"/size":0,"/vaddr":6444939184,"@id":"?s_threadFailureCallbacks@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
+{"/rva":2488208,"/size":0,"/vaddr":6444939152,"@id":"?s_threadFailureCallbacks@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
 {"/rva":246864,"/size":1612,"/vaddr":6442697808,"@id":"BaseDllFormatMessage"}
 {"/rva":2482152,"/size":0,"/vaddr":6444933096,"@id":"BasepFiberCookie"}
 {"/rva":1054432,"/size":0,"/vaddr":6443505376,"@id":"CheckMemoryGates"}

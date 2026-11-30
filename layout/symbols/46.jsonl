@@ -236,7 +236,7 @@
 {"/rva":565248,"/size":0,"/vaddr":6443016192,"@id":"ext_ms_win_smbshare_sscore_l1_1_0_SsCoreExtMiOperationOptionsDelete"}
 {"/rva":564896,"/size":0,"/vaddr":6443015840,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetThemeTimingFunction"}
 {"/rva":565344,"/size":0,"/vaddr":6443016288,"@id":"ext_ms_win_wlan_scard_l1_1_0_SCardDisconnect"}
-{"/rva":2488328,"/size":0,"/vaddr":6444939272,"@id":"gTblPtrsLock"}
+{"/rva":2488296,"/size":0,"/vaddr":6444939240,"@id":"gTblPtrsLock"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"glDepthFunc"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"glUniform4fv"}
 {"/procedure_size":6,"/rva":538704,"/size":6,"/vaddr":6442989648,"@id":"ldap_connect"}

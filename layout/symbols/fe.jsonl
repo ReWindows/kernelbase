@@ -102,7 +102,7 @@
 {"/rva":67456,"/size":64,"/vaddr":6442518400,"@id":"?Alloc@GlobalHeap@Common@@SAJ_KPEAPEAX@Z"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"?CDPCreateDedupedDeviceQuery@@YAJPEAPEAPEAX@Z"}
 {"/rva":39340,"/size":0,"/vaddr":6442490284,"@id":"?Initialize@Globals@ARI@@SAJPEBU_HEADER@DependencyMiniRepository@2@_KPEBG@Z"}
-{"/rva":2488792,"/size":0,"/vaddr":6444939736,"@id":"?bcryptModule@BcryptLibrary@Common@@0REAXEA"}
+{"/rva":2488760,"/size":0,"/vaddr":6444939704,"@id":"?bcryptModule@BcryptLibrary@Common@@0REAXEA"}
 {"/procedure_size":28,"/rva":1052832,"/size":28,"/vaddr":6443503776,"@id":"AuditComputeEffectivePolicyBySid"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"BufferedPaintSetAlpha"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"Cab_ExtractOneToBuffer"}
@@ -249,6 +249,6 @@
 {"/rva":565344,"/size":0,"/vaddr":6443016288,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanCloseHandle"}
 {"/rva":565344,"/size":0,"/vaddr":6443016288,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanAuthChallenge"}
 {"/rva":565040,"/size":0,"/vaddr":6443015984,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetListPickerSelection"}
-{"/rva":2488512,"/size":0,"/vaddr":6444939456,"@id":"gClassesEnumTable"}
+{"/rva":2488480,"/size":0,"/vaddr":6444939424,"@id":"gClassesEnumTable"}
 {"/rva":530864,"/size":0,"/vaddr":6442981808,"@id":"sqlite3_create_function16"}
 {"/rva":2555944,"/size":0,"/vaddr":6445006888,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLA"}

@@ -101,7 +101,7 @@
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"EdpDplUpgradeVerifyUser"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"EmptyClipboard"}
 {"/procedure_size":29,"/rva":1054512,"/size":29,"/vaddr":6443505456,"@id":"ExtDeviceMode"}
-{"/rva":2488032,"/size":0,"/vaddr":6444938976,"@id":"Feature_CloudFileCopyOptimization__private_propertyCache"}
+{"/rva":2488000,"/size":0,"/vaddr":6444938944,"@id":"Feature_CloudFileCopyOptimization__private_propertyCache"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"FidoRegisterKey"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"FwClosePolicyStore"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"FwIpV4SubNetDecode"}
@@ -110,7 +110,7 @@
 {"/rva":785852,"/size":180,"/vaddr":6443236796,"@id":"GetLanguageName"}
 {"/procedure_size":3,"/rva":530864,"/size":3,"/vaddr":6442981808,"@id":"HGLOBAL_UserUnmarshal"}
 {"/rva":1055184,"/size":0,"/vaddr":6443506128,"@id":"HMKDGetHmacStatus"}
-{"/rva":2487976,"/size":0,"/vaddr":6444938920,"@id":"HandlerList"}
+{"/rva":2487944,"/size":0,"/vaddr":6444938888,"@id":"HandlerList"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"HrInstallClipLicense"}
 {"/rva":1055760,"/size":32,"/vaddr":6443506704,"@id":"HrSysAllocString"}
 {"/procedure_size":3,"/rva":530864,"/size":3,"/vaddr":6442981808,"@id":"IEStubIsLuaEnabled"}

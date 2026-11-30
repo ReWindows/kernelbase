@@ -79,7 +79,7 @@
 {"/rva":14312,"/size":0,"/vaddr":6442465256,"@id":"?ReportRegWriteErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"?TpmCertSetPreferredMaximumProtocolVersion@@YAJIPEAG@Z"}
 {"/rva":1386488,"/size":0,"/vaddr":6443837432,"@id":"?childrenKeyNameString@AppContainerRegistration@@0UCOMMON_STRING@Common@@B"}
-{"/rva":2487712,"/size":0,"/vaddr":6444938656,"@id":"?g_iScheme@@3HA"}
+{"/rva":2487680,"/size":0,"/vaddr":6444938624,"@id":"?g_iScheme@@3HA"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"AccountsMgmtUnadviseAccount"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"Cab_FreeFileList"}
 {"/rva":555240,"/size":232,"/vaddr":6443006184,"@id":"CalcClientTimeZoneIdAndBias"}

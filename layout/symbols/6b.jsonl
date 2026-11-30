@@ -162,7 +162,7 @@
 {"/procedure_size":6,"/rva":536784,"/size":6,"/vaddr":6442987728,"@id":"WsReadNode"}
 {"/rva":737728,"/size":128,"/vaddr":6443188672,"@id":"_ExtractVersionResource16W"}
 {"/procedure_size":28,"/rva":1052832,"/size":28,"/vaddr":6443503776,"@id":"_WinStationNotifyLogoff"}
-{"/rva":2489464,"/size":0,"/vaddr":6444940408,"@id":"__argc"}
+{"/rva":2489432,"/size":0,"/vaddr":6444940376,"@id":"__argc"}
 {"/rva":1691056,"/size":0,"/vaddr":6444142000,"@id":"__imp_LdrpResGetMappingSize"}
 {"/rva":1690784,"/size":0,"/vaddr":6444141728,"@id":"__imp_RtlImageNtHeaderEx"}
 {"/rva":574351,"/size":12,"/vaddr":6443025295,"@id":"_local_unwind"}

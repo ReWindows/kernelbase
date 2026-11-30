@@ -101,7 +101,7 @@
 {"/procedure_size":6,"/rva":534976,"/size":6,"/vaddr":6442985920,"@id":"InitializeIMMessageBox"}
 {"/rva":534752,"/size":0,"/vaddr":6442985696,"@id":"InstallEULA"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"InternetConnectW"}
-{"/rva":2485520,"/size":0,"/vaddr":6444936464,"@id":"IoStatusRegChange"}
+{"/rva":2485488,"/size":0,"/vaddr":6444936432,"@id":"IoStatusRegChange"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"IpcfIsFileStreamEncrypted"}
 {"/rva":530864,"/size":0,"/vaddr":6442981808,"@id":"IsNotifySuspended"}
 {"/procedure_size":3,"/rva":530864,"/size":3,"/vaddr":6442981808,"@id":"IsWindow"}

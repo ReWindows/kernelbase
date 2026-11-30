@@ -115,7 +115,7 @@
 {"/procedure_size":3,"/rva":530864,"/size":3,"/vaddr":6442981808,"@id":"LPSAFEARRAY_Size"}
 {"/rva":534752,"/size":0,"/vaddr":6442985696,"@id":"MFWrapSocket"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"NetLocalGroupGetInfo"}
-{"/rva":2487968,"/size":0,"/vaddr":6444938912,"@id":"PerfEventProviderRegistered"}
+{"/rva":2487936,"/size":0,"/vaddr":6444938880,"@id":"PerfEventProviderRegistered"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"PolicyManager_GetDeviceLockPolicy_MaxInactivityTimeDeviceLock"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"RasReferenceRasman"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"RegCreateKeyW"}

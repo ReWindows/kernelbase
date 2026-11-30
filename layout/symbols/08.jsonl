@@ -113,7 +113,7 @@
 {"/procedure_size":6,"/rva":536192,"/size":6,"/vaddr":6442987136,"@id":"LsGetReverseLsimethods"}
 {"/procedure_size":6,"/rva":534960,"/size":6,"/vaddr":6442985904,"@id":"LsaICallPackage"}
 {"/procedure_size":15,"/rva":1054944,"/size":15,"/vaddr":6443505888,"@id":"MQCreateCursor"}
-{"/rva":2483272,"/size":0,"/vaddr":6444934216,"@id":"Microsoft_Windows_Diagnosis_PCWEnableBits"}
+{"/rva":2483268,"/size":0,"/vaddr":6444934212,"@id":"Microsoft_Windows_Diagnosis_PCWEnableBits"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"MsiEnumRelatedProductsW"}
 {"/rva":1055184,"/size":0,"/vaddr":6443506128,"@id":"NgcGetEventInterface"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"NlaGetCaptivePortalHosts"}

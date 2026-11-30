@@ -238,7 +238,7 @@
 {"/rva":564928,"/size":0,"/vaddr":6443015872,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_IUnknown_CPContainerInvokeIndirect"}
 {"/rva":564928,"/size":0,"/vaddr":6443015872,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_PathCompactPathExW"}
 {"/rva":565344,"/size":0,"/vaddr":6443016288,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_Wwan2QueryDeviceServiceSupportedCommands"}
-{"/rva":2489480,"/size":0,"/vaddr":6444940424,"@id":"g_DisableCachingWhileImpersonated"}
+{"/rva":2489448,"/size":0,"/vaddr":6444940392,"@id":"g_DisableCachingWhileImpersonated"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"glUniform3i"}
 {"/rva":530864,"/size":0,"/vaddr":6442981808,"@id":"sqlite3_db_filename"}
 {"/rva":530864,"/size":0,"/vaddr":6442981808,"@id":"sqlite3_value_pointer"}

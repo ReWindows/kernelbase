@@ -84,7 +84,7 @@
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"?TpmCertGetHealthForceRetrieve@@YAJPEAHPEAG@Z"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"?TpmGetSrkADThumbprint@@YAJIPEBEPEAIPEAE@Z"}
 {"/rva":227992,"/size":0,"/vaddr":6442678936,"@id":"?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_GATHER@@1@Z"}
-{"/rva":2487720,"/size":0,"/vaddr":6444938664,"@id":"?functions@BcryptLibrary@Common@@0PAP6A_JXZA"}
+{"/rva":2487688,"/size":0,"/vaddr":6444938632,"@id":"?functions@BcryptLibrary@Common@@0PAP6A_JXZA"}
 {"/procedure_size":6,"/rva":534960,"/size":6,"/vaddr":6442985904,"@id":"AuthBrokerFreeClientContext"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"BackupEventLogA"}
 {"/rva":2482432,"/size":0,"/vaddr":6444933376,"@id":"BaseNtdllRtlUserFiberStartAddress"}

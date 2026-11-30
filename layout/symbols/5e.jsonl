@@ -263,5 +263,5 @@
 {"/rva":565376,"/size":0,"/vaddr":6443016320,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_InvokeNonEapMethodUI"}
 {"/rva":564896,"/size":0,"/vaddr":6443015840,"@id":"ext_ms_win_wsclient_devlicense_l1_1_1_CheckDeveloperLicense"}
 {"/rva":564928,"/size":0,"/vaddr":6443015872,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreateWinTextBoxProxy"}
-{"/rva":2487896,"/size":0,"/vaddr":6444938840,"@id":"g_pInvariantSort"}
+{"/rva":2487864,"/size":0,"/vaddr":6444938808,"@id":"g_pInvariantSort"}
 {"/rva":2478152,"/size":0,"/vaddr":6444929096,"@id":"registryUserKey"}

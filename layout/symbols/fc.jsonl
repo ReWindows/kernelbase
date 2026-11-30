@@ -137,7 +137,7 @@
 {"/procedure_size":3,"/rva":530864,"/size":3,"/vaddr":6442981808,"@id":"IsBatteryBad"}
 {"/procedure_size":3,"/rva":530864,"/size":3,"/vaddr":6442981808,"@id":"LeaveCriticalPolicySectionInternal"}
 {"/rva":142416,"/size":1344,"/vaddr":6442593360,"@id":"LocalBaseRegQueryValue"}
-{"/rva":2483296,"/size":0,"/vaddr":6444934240,"@id":"LocalIoStatusBlock"}
+{"/rva":2483280,"/size":0,"/vaddr":6444934224,"@id":"LocalIoStatusBlock"}
 {"/procedure_size":6,"/rva":534960,"/size":6,"/vaddr":6442985904,"@id":"LsaIQueryPackageAttrInLogonSession"}
 {"/procedure_size":6,"/rva":536912,"/size":6,"/vaddr":6442987856,"@id":"MesDecodeBufferHandleCreate"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"NetJoinDomain"}

@@ -73,7 +73,7 @@
 {"/rva":535872,"/size":0,"/vaddr":6442986816,"@id":"?KerbClientBuildEncryptedAuthData@@YAJKPEAU_KERB_ENCRYPTION_KEY@@PEAUPKERB_AUTHORIZATION_DATA_s@@PEAUKERB_ENCRYPTED_DATA@@@Z"}
 {"/rva":530864,"/size":0,"/vaddr":6442981808,"@id":"?ValidateWaveFormat@@YAHPEBUtWAVEFORMATEX@@@Z"}
 {"/rva":970416,"/size":324,"/vaddr":6443421360,"@id":"?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z"}
-{"/rva":2488040,"/size":0,"/vaddr":6444938984,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
+{"/rva":2488008,"/size":0,"/vaddr":6444938952,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"AccountsMgmtDiscoverExchangeServerConfig"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"AppCacheFreeIESpace"}
 {"/procedure_size":6,"/rva":440160,"/size":6,"/vaddr":6442891104,"@id":"ApphelpCheckRunAppEx"}

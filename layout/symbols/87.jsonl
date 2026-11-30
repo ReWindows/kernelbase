@@ -81,7 +81,7 @@
 {"/rva":252096,"/size":0,"/vaddr":6442703040,"@id":"?LookupMoniker@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"?Tpm2ReadWindowsNvBit@@YAJW4Tpm2WindowsNvBit@@PEAH@Z"}
 {"/rva":93212,"/size":0,"/vaddr":6442544156,"@id":"?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SAJPEBGKPEAPEAGPEAIPEAK12@Z"}
-{"/rva":2487784,"/size":0,"/vaddr":6444938728,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2487752,"/size":0,"/vaddr":6444938696,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":493,"/rva":61072,"/size":493,"/vaddr":6442512016,"@id":"ARI::Internal::GetStatusForUser"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"AbortSystemShutdownW"}
 {"/rva":8652,"/size":456,"/vaddr":6442459596,"@id":"AddTimeZoneRules"}

@@ -89,7 +89,7 @@
 {"/rva":232400,"/size":160,"/vaddr":6442683344,"@id":"?WerpHeapGetBlockFromFreeList@@YAPEAU_WER_HEAP_BLOCK_HEADER@@PEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
 {"/rva":564896,"/size":0,"/vaddr":6443015840,"@id":"?api_ms_win_core_winrt_l1_1_0_RoActivateInstance@@YAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"}
 {"/rva":565136,"/size":0,"/vaddr":6443016080,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserSize@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
-{"/rva":2488216,"/size":0,"/vaddr":6444939160,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2488184,"/size":0,"/vaddr":6444939128,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/rva":529552,"/size":32,"/vaddr":6442980496,"@id":"AreFileApisANSI"}
 {"/procedure_size":62,"/rva":173424,"/size":62,"/vaddr":6442624368,"@id":"BreakFragment"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"CAOIDGetLdapURL"}

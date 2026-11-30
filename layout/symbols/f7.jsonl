@@ -115,7 +115,7 @@
 {"/rva":534736,"/size":0,"/vaddr":6442985680,"@id":"?StartSigningFidoClientData@@YAJPEAXPEBG@Z"}
 {"/rva":934072,"/size":136,"/vaddr":6443385016,"@id":"?UpdateRegistryKeyAcls@AppXMiniRepository@@CAJPEAX00AEAVRegistryKey@Common@@@Z"}
 {"/rva":155948,"/size":0,"/vaddr":6442606892,"@id":"?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z"}
-{"/rva":2487688,"/size":0,"/vaddr":6444938632,"@id":"?g_pfnRtlDllShutdownInProgress@details@wil@@3P6AEXZEA"}
+{"/rva":2487656,"/size":0,"/vaddr":6444938600,"@id":"?g_pfnRtlDllShutdownInProgress@details@wil@@3P6AEXZEA"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"AppCacheGetInfo"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"AvRevertMmThreadCharacteristics"}
 {"/rva":281268,"/size":1544,"/vaddr":6442732212,"@id":"BasepConvertMitigationPolicyFlags"}
@@ -129,7 +129,7 @@
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"DeleteAnycastIpAddressEntry"}
 {"/procedure_size":3,"/rva":524512,"/size":3,"/vaddr":6442975456,"@id":"EapHostPeerFreeErrorMemory"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"EnterprisePolicyManagerStore_PerformEvaluatorMerge"}
-{"/rva":2488808,"/size":0,"/vaddr":6444939752,"@id":"ExeNameLock"}
+{"/rva":2488776,"/size":0,"/vaddr":6444939720,"@id":"ExeNameLock"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"ExtCreateRegion"}
 {"/rva":1053104,"/size":0,"/vaddr":6443504048,"@id":"FaxGetConfigurationA"}
 {"/procedure_size":28,"/rva":1052608,"/size":28,"/vaddr":6443503552,"@id":"FindNextUrlCacheEntryExW"}

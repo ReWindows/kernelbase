@@ -90,7 +90,7 @@
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"?TpmSetPhysicalPresenceRequest@@YAJI@Z"}
 {"/rva":564896,"/size":0,"/vaddr":6443015840,"@id":"?api_ms_win_core_winrt_registration_l1_1_0_RoGetActivatableClassRegistration@@YAJPEAUHSTRING__@@PEAPEAUIActivatableClassRegistration@Foundation@Windows@ABI@@@Z"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"?feclient_EdpFree@@YAXPEAX@Z"}
-{"/rva":2487696,"/size":0,"/vaddr":6444938640,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
+{"/rva":2487664,"/size":0,"/vaddr":6444938608,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
 {"/procedure_size":6,"/rva":534960,"/size":6,"/vaddr":6442985904,"@id":"BCryptRemoveContextFunctionProvider"}
 {"/rva":279840,"/size":404,"/vaddr":6442730784,"@id":"BaseRegOpenClassKeyRoot"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"ConfigureRegistrationIEZoneMappings"}
@@ -239,7 +239,7 @@
 {"/rva":565184,"/size":0,"/vaddr":6443016128,"@id":"ext_ms_win_session_winsta_l1_1_1_WinStationGetChildSessionId"}
 {"/rva":564896,"/size":0,"/vaddr":6443015840,"@id":"ext_ms_win_shell32_shellfolders_l1_1_0_SHGetInstanceExplorer"}
 {"/rva":565040,"/size":0,"/vaddr":6443015984,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetSessionPublicKey"}
-{"/rva":2487396,"/size":0,"/vaddr":6444938340,"@id":"gMacCodePage"}
+{"/rva":2487364,"/size":0,"/vaddr":6444938308,"@id":"gMacCodePage"}
 {"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"glGenBuffers"}
 {"/rva":538608,"/size":0,"/vaddr":6442989552,"@id":"sqlite3_column_double"}
 {"/procedure_size":9,"/rva":938256,"/size":9,"/vaddr":6443389200,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >::NotifyFailure"}

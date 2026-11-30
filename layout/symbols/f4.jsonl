@@ -133,7 +133,7 @@
 {"/rva":434232,"/size":136,"/vaddr":6442885176,"@id":"NlsGetCodePageFromLocale"}
 {"/procedure_size":6,"/rva":1054352,"/size":6,"/vaddr":6443505296,"@id":"OleCreatePictureIndirect"}
 {"/procedure_size":372,"/rva":849568,"/size":372,"/vaddr":6443300512,"@id":"PathMatchSingleSpec"}
-{"/rva":2487960,"/size":0,"/vaddr":6444938904,"@id":"PcwDevice"}
+{"/rva":2487928,"/size":0,"/vaddr":6444938872,"@id":"PcwDevice"}
 {"/procedure_size":6,"/rva":551296,"/size":6,"/vaddr":6443002240,"@id":"PeerIdentityGetXML"}
 {"/procedure_size":6,"/rva":534736,"/size":6,"/vaddr":6442985680,"@id":"PowerSettingRegisterNotification"}
 {"/procedure_size":3,"/rva":530864,"/size":3,"/vaddr":6442981808,"@id":"ReadCabinetState"}
