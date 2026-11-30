@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":256084,"/size":108,"@id":"?GetSubfolderPath@StateSpace@@AEAAJPEAUBucketRootPath@1@PEBGIPEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512384,"/size":6,"@id":"CDLocateCSystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256068,"/size":108,"@id":"?GetSubfolderPath@StateSpace@@AEAAJPEAUBucketRootPath@1@PEBGIPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512368,"/size":6,"@id":"CDLocateCSystem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25232,"/size":68,"@id":"CloseStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826780,"/size":500,"@id":"DeleteVolumeNameForRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799796,"/size":3567,"@id":"EnumResourceTypesInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476752,"/size":144,"@id":"GetFileVersionInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353792,"/size":48,"@id":"MoveFileWithProgressW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741760,"/size":32,"@id":"PathUnExpandEnvStringsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327516,"/size":68,"@id":"StateObjectListClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826764,"/size":500,"@id":"DeleteVolumeNameForRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799780,"/size":3567,"@id":"EnumResourceTypesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476736,"/size":144,"@id":"GetFileVersionInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353776,"/size":48,"@id":"MoveFileWithProgressW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741744,"/size":32,"@id":"PathUnExpandEnvStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327500,"/size":68,"@id":"StateObjectListClear"}
