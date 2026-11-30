@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":148976,"/size":272,"@id":"RTL_TZItoTZI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":806720,"/size":48,"@id":"ReadConsoleOutputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45840,"/size":4692,"@id":"ReplaceFileExInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517568,"/size":4,"@id":"Shell_MergeMenus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517584,"/size":4,"@id":"Shell_MergeMenus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227680,"/size":208,"@id":"SpecialMBToWC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169856,"/size":120,"@id":"StrChrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544384,"/size":12,"@id":"__imp_load_ResourceManagerQueueGetString"}

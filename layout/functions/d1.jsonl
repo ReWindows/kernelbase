@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":964112,"/size":12,"@id":"DisableContainerHwnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512544,"/size":32,"@id":"EnumSystemLocalesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":965264,"/size":23,"@id":"GetBrowserProfileDataFilePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517504,"/size":32,"@id":"GetIconResourceInfoGivenILIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517520,"/size":32,"@id":"GetIconResourceInfoGivenILIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498304,"/size":176,"@id":"GetPackageResourcesProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":969792,"/size":32,"@id":"IsMatchingPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437360,"/size":4,"@id":"LockResource"}
