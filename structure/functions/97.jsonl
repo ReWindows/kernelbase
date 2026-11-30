@@ -48,7 +48,6 @@
 {"@id":"SymLoadModuleEx","symbol_ids":["SymLoadModuleEx"]}
 {"@id":"TraceDeregisterExA","symbol_ids":["TraceDeregisterExA"]}
 {"@id":"UiaRaiseAutomationPropertyChangedEvent","symbol_ids":["UiaRaiseAutomationPropertyChangedEvent"]}
-{"@id":"UnregisterInterfaceTimestampConfigChange","symbol_ids":["UnregisterInterfaceTimestampConfigChange"]}
 {"@id":"UuidToStringA","symbol_ids":["UuidToStringA"]}
 {"@id":"VmsIfDriverOpen","symbol_ids":["VmsIfDriverOpen"]}
 {"@id":"WSACancelAsyncRequest","symbol_ids":["WSACancelAsyncRequest"]}

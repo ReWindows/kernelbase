@@ -32,6 +32,7 @@
 {"@id":"Isv4Orv6AddressesEmpty","symbol_ids":["Isv4Orv6AddressesEmpty"]}
 {"@id":"JetAttachDatabaseA","symbol_ids":["JetAttachDatabaseA","JetDetachDatabase2A"]}
 {"@id":"LocalBaseRegUnLoadKey","symbol_ids":["LocalBaseRegUnLoadKey"]}
+{"@id":"LsaIFree_LSA_FOREST_TRUST_INFORMATION","symbol_ids":["LsaIFree_LSA_FOREST_TRUST_INFORMATION"]}
 {"@id":"NsiConnectToServer","symbol_ids":["NsiConnectToServer"]}
 {"@id":"OpenFlipProducer#1","symbol_ids":["OpenFlipProducer"]}
 {"@id":"PSCreateItemStoresFromDelegate","symbol_ids":["PSCreateItemStoresFromDelegate"]}

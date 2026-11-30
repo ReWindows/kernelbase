@@ -45,6 +45,7 @@
 {"@id":"MFCreateMemoryBufferFromRawBuffer","symbol_ids":["MFCreateMemoryBufferFromRawBuffer"]}
 {"@id":"NetpClearFullJoinState","symbol_ids":["NetpClearFullJoinState"]}
 {"@id":"NormSetParams","symbol_ids":["NormSetParams"]}
+{"@id":"NotifyIfTimestampConfigChange","symbol_ids":["NotifyIfTimestampConfigChange"]}
 {"@id":"OleUIChangeSourceW","symbol_ids":["OleUIChangeSourceW"]}
 {"@id":"PerfpGetOrCreateQuery","symbol_ids":["PerfpGetOrCreateQuery"]}
 {"@id":"PropVariantToVariant#1","symbol_ids":["PropVariantToVariant"]}
