@@ -48,7 +48,7 @@
 {"/rva":1588648,"/size":0,"/vaddr":6444039592,"@id":"??_C@_0CG@PNFNHOAF@InternalSetAptCallCtrlOnTlsIfReq@"}
 {"/rva":1707312,"/size":0,"/vaddr":6444158256,"@id":"??_C@_0CH@JHICBNO@SHELL32_CPL_CategoryIdArrayFromV@"}
 {"/rva":1613384,"/size":0,"/vaddr":6444064328,"@id":"??_C@_0CI@EKKMIJLP@NgcSerializeKeyPasswordChangeCre@"}
-{"/rva":1608680,"/size":0,"/vaddr":6444059624,"@id":"??_C@_0CJ@KAJNDBMN@D3DKMTNetDispStartMiracastDispla@"}
+{"/rva":1608752,"/size":0,"/vaddr":6444059696,"@id":"??_C@_0CJ@KAJNDBMN@D3DKMTNetDispStartMiracastDispla@"}
 {"/rva":1636832,"/size":0,"/vaddr":6444087776,"@id":"??_C@_0CJ@KPDFMNMK@IsPbmReportHostedAppStateChangeS@"}
 {"/rva":1624856,"/size":0,"/vaddr":6444075800,"@id":"??_C@_0CM@JIOFCNNI@Global_WindowsStorage_iLastSyste@"}
 {"/rva":1628856,"/size":0,"/vaddr":6444079800,"@id":"??_C@_0CP@BDNBJACK@RegisterOnAfterHostRunningInBack@"}
@@ -60,7 +60,7 @@
 {"/rva":1823424,"/size":0,"/vaddr":6444274368,"@id":"??_C@_0N@BEGBJPHD@DavFlushFile?$AA@"}
 {"/rva":1585936,"/size":0,"/vaddr":6444036880,"@id":"??_C@_0N@GCPAFFPM@CoGetPSClsid?$AA@"}
 {"/rva":1669296,"/size":0,"/vaddr":6444120240,"@id":"??_C@_0N@GICDJIJL@NtGdiGetPath?$AA@"}
-{"/rva":1690216,"/size":0,"/vaddr":6444141160,"@id":"??_C@_0N@MFFJMCML@GetScrollPos?$AA@"}
+{"/rva":1690232,"/size":0,"/vaddr":6444141176,"@id":"??_C@_0N@MFFJMCML@GetScrollPos?$AA@"}
 {"/rva":2044432,"/size":0,"/vaddr":6444495376,"@id":"??_C@_0N@MPPNAKCM@WIMLoadImage?$AA@"}
 {"/rva":1885336,"/size":0,"/vaddr":6444336280,"@id":"??_C@_0O@JONDBDNN@DecodeImageEx?$AA@"}
 {"/rva":1914424,"/size":0,"/vaddr":6444365368,"@id":"??_C@_0P@EIKEMDM@CtfImeEscapeEx?$AA@"}
@@ -174,7 +174,7 @@
 {"/rva":544080,"/size":0,"/vaddr":6442995024,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoInvalidateRemoteMachineBindings"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTSetGammaRamp"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTUnlock2"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_gaming_tcui_l1_1_2_CheckGamingPrivilegeSilently"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_gaming_tcui_l1_1_2_CheckGamingPrivilegeSilently"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_mm_mme_l1_1_0_waveOutGetErrorTextW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_rtcore_ntuser_window_l1_1_0_EnumWindows"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_0_GetPointerDeviceRects"}
@@ -182,7 +182,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_security_base_l1_1_0_AccessCheckByTypeResultListAndAuditAlarmW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_security_base_l1_2_0_GetSecurityDescriptorDacl"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_security_base_l1_2_0_SetSecurityDescriptorDacl"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_security_capability_l1_1_0_RpcClientCapabilityCheck"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_security_capability_l1_1_0_RpcClientCapabilityCheck"}
 {"/rva":543968,"/size":0,"/vaddr":6442994912,"@id":"api_ms_win_shcore_registry_l1_1_1_SHDeleteKeyW"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"api_ms_win_shlwapi_ie_l1_1_0_FixSlashesAndColonW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_MayQSForward"}
@@ -195,7 +195,7 @@
 {"/rva":1115008,"/size":0,"/vaddr":6443565952,"@id":"c_Pmap_ext_ms_win_dx_dinput8_l1_1_0"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_advapi32_encryptedfile_l1_1_1_QueryUsersOnEncryptedFile"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_CreateAppxInstallProfile"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_appmodel_opc_l1_1_0_CreatePackageSettingsEditor"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_appmodel_opc_l1_1_0_CreatePackageSettingsEditor"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_audiocore_coreaudiopolicymanager_l1_1_0_IsMmeServiceStartSupported"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_core_resourcepolicy_l1_1_1_FreeGameConfigStoreClient"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_0_NtGdiBRUSHOBJ_pvAllocRbrush"}

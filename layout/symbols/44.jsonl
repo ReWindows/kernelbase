@@ -140,7 +140,7 @@
 {"/rva":1544616,"/size":0,"/vaddr":6443995560,"@id":"__imp_NtSetInformationThread"}
 {"/rva":1542192,"/size":0,"/vaddr":6443993136,"@id":"__imp_RtlGetEnabledExtendedFeatures"}
 {"/procedure_size":22,"/rva":555767,"/size":22,"/vaddr":6443006711,"@id":"`WerpCheckOkToRegister'::`1'::fin$1"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_4_GetProtocolAumid"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_4_GetProtocolAumid"}
 {"/rva":543648,"/size":0,"/vaddr":6442994592,"@id":"api_ms_win_appmodel_state_l1_1_2_OpenStateExplicit"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"api_ms_win_composition_windowmanager_l1_1_0_DwmClientShutdown"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"api_ms_win_core_com_l1_1_0_CoGetPSClsid"}
@@ -182,11 +182,11 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_advapi32_hwprof_l1_1_0_GetCurrentHwProfileW"}
 {"/rva":544336,"/size":0,"/vaddr":6442995280,"@id":"ext_ms_win_advapi32_lsa_l1_1_2_LsaGetSystemAccessAccount"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_2_WinBioGetLogonSetting"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_l1_3_0_WinBioLogonIdentifiedUser"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_l1_3_0_WinBioLogonIdentifiedUser"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterResourceEnum"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_com_ole32_l1_1_1_FindExt"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_3_OleInitialize"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_ole32_l1_1_5_ReadClassStm"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_ole32_l1_1_5_ReadClassStm"}
 {"/rva":543680,"/size":0,"/vaddr":6442994624,"@id":"ext_ms_win_core_resourcemanager_l1_2_1_RmConnectToResourceManager"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_core_resourcepolicy_l1_1_1_CreateResourcePolicyEngineClient"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_devmgmt_policy_l1_1_0_PolicyManager_GetDeviceLockPolicy_MaxInactivityTimeDeviceLock"}
@@ -198,7 +198,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_SetDCPenColor"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_kernel32_appcompat_l1_1_0_BaseInitAppcompatCacheSupportWorker"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_kernel32_package_l1_1_0_AppContainerLookupMoniker"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_media_avi_l1_1_0_AVIStreamInfoW"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_media_avi_l1_1_0_AVIStreamInfoW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_1_MessageBoxIndirectW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_draw_l1_1_2_GetWindowDC"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_gui_l1_3_1_GetSysColorBrush"}
@@ -215,9 +215,9 @@
 {"/rva":544176,"/size":0,"/vaddr":6442995120,"@id":"ext_ms_win_printer_winspool_l1_1_4_DeviceCapabilitiesW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_GetClassInfoExW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_SHRemoveDataBlock"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_usp10_l1_1_0_ScriptShape"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_usp10_l1_1_0_ScriptShape"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_xaml_pal_l1_1_0_RasterizeGlyphRun"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetConsoleId"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetConsoleId"}
 {"/rva":493920,"/size":0,"/vaddr":6442944864,"@id":"glFramebufferTexture2D"}
 {"/rva":812256,"/size":304,"/vaddr":6443263200,"@id":"hgets"}
 {"/procedure_size":6,"/rva":514496,"/size":6,"/vaddr":6442965440,"@id":"lineSetCurrentLocation"}

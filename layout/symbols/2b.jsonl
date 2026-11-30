@@ -56,7 +56,7 @@
 {"/rva":1603600,"/size":0,"/vaddr":6444054544,"@id":"??_C@_0M@PCJBJLJL@StartTraceA?$AA@"}
 {"/rva":1923704,"/size":0,"/vaddr":6444374648,"@id":"??_C@_0N@IEOCIHNF@NlaOpenQuery?$AA@"}
 {"/rva":2079288,"/size":0,"/vaddr":6444530232,"@id":"??_C@_0O@NNNDDKOD@WmiCloseBlock?$AA@"}
-{"/rva":1612792,"/size":0,"/vaddr":6444063736,"@id":"??_C@_0P@DIOMOJLD@midiOutLongMsg?$AA@"}
+{"/rva":1611632,"/size":0,"/vaddr":6444062576,"@id":"??_C@_0P@DIOMOJLD@midiOutLongMsg?$AA@"}
 {"/rva":1615000,"/size":0,"/vaddr":6444065944,"@id":"??_C@_0P@EPNBELNG@InjectWinEvent?$AA@"}
 {"/rva":1934432,"/size":0,"/vaddr":6444385376,"@id":"??_C@_0P@ICHMAEMG@OleLockRunning?$AA@"}
 {"/rva":1969256,"/size":0,"/vaddr":6444420200,"@id":"??_C@_0P@ICOJEOJM@NdrOleAllocate?$AA@"}
@@ -155,7 +155,7 @@
 {"/rva":1291552,"/size":0,"/vaddr":6443742496,"@id":"c_Omap_sndvolsso"}
 {"/rva":1106720,"/size":0,"/vaddr":6443557664,"@id":"c_PmapEntries_ext_ms_win_composition_holographic_l1_1_0"}
 {"/rva":1214256,"/size":0,"/vaddr":6443665200,"@id":"c_PmapEntries_ext_ms_win_rtcore_ntuser_dpi_l1_2_0"}
-{"/rva":1220400,"/size":0,"/vaddr":6443671344,"@id":"c_PmapEntries_ext_ms_win_security_cryptui_l1_1_0"}
+{"/rva":1220384,"/size":0,"/vaddr":6443671328,"@id":"c_PmapEntries_ext_ms_win_security_cryptui_l1_1_0"}
 {"/rva":1012208,"/size":0,"/vaddr":6443463152,"@id":"c_Pmap_api_ms_win_core_psm_plm_l1_1_0"}
 {"/rva":1040672,"/size":0,"/vaddr":6443491616,"@id":"c_Pmap_api_ms_win_gaming_tcui_l1_1_2"}
 {"/rva":1296784,"/size":0,"/vaddr":6443747728,"@id":"c_Pmap_cryptnet"}
@@ -164,12 +164,12 @@
 {"/rva":1291296,"/size":0,"/vaddr":6443742240,"@id":"c_Pmap_sysntfy"}
 {"/rva":1290752,"/size":0,"/vaddr":6443741696,"@id":"c_Pmap_usp10"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_mf_pal_l2_1_0_XboxHardwareJpegDecoderIsFormatSupported"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_shellchromeapi_l1_1_1_Shell_LaunchSessionByUriEx"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_shellchromeapi_l1_1_1_Shell_LaunchSessionByUriEx"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_audiocore_coreaudiopolicymanager_l1_1_0_IsMmeNotifyDefaultDeviceChangedSupported"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_audiocore_spatial_l1_1_0_TryGetDolbyMATEncoderOffload"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_audiocore_spatial_l1_1_0_TryGetDolbyMATEncoderOffload"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_3_ClusterResourceControl"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_ole32_l1_1_5_StgCreateDocfileOnILockBytes"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_desktopappx_l1_1_2_EnsureDesktopAppXPackageShutdown"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_ole32_l1_1_5_StgCreateDocfileOnILockBytes"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_desktopappx_l1_1_2_EnsureDesktopAppXPackageShutdown"}
 {"/rva":544496,"/size":0,"/vaddr":6442995440,"@id":"ext_ms_win_eventing_pdh_l1_1_0_PdhAddEnglishCounterW"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_feclient_encryptedfile_l1_1_1_EdpSetCredServiceInfo"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_clipping_l1_1_0_RectVisible"}
@@ -186,7 +186,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_metafile_l1_1_2_GetEnhMetaFileHeader"}
 {"/rva":544176,"/size":0,"/vaddr":6442995120,"@id":"ext_ms_win_gdi_print_l1_1_0_StartDocW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gpapi_grouppolicy_l1_1_0_RefreshPolicyInternalWorker"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_hyperv_compute_l1_1_0_HcsEnumerateComputeSystems"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_hyperv_compute_l1_1_0_HcsEnumerateComputeSystems"}
 {"/rva":543904,"/size":0,"/vaddr":6442994848,"@id":"ext_ms_win_kernel32_package_l1_1_2_GetPackageFullName"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_gui_l1_1_1_SetCursorPos"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_keyboard_l1_2_0_GetKeyboardLayoutNameW"}

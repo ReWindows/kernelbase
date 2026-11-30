@@ -201,7 +201,7 @@
 {"/rva":1501280,"/size":0,"/vaddr":6443952224,"@id":"c_PmapEntries_wevtapi"}
 {"/rva":991264,"/size":0,"/vaddr":6443442208,"@id":"c_Pmap_api_ms_win_core_com_l1_1_0"}
 {"/rva":1230432,"/size":0,"/vaddr":6443681376,"@id":"c_Pmap_ext_ms_win_shell_efsadu_l1_1_0"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_DeregisterOnBeforeHostRunningInBackgroundCallback"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_DeregisterOnBeforeHostRunningInBackgroundCallback"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_advapi32_registry_l1_1_0_RemoteRegEnumKeyWrapper"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_authz_context_l1_1_0_AuthzInitializeContextFromSid"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_casting_receiver_l1_1_1_IsStartScreenVisible"}
@@ -221,7 +221,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_LpkExtTextOut"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_NtGdiDvpGetVideoPortLine"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_kernel32_datetime_l1_1_0_GetDateFormatWWorker"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_networking_wlanstorage_l1_1_0_GetCustomWfdSettingsRegPath"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_networking_wlanstorage_l1_1_0_GetCustomWfdSettingsRegPath"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_private_l1_1_1_HidePointerContactVisualization"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_window_l1_1_2_GetWindowDisplayAffinity"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_window_l1_1_3_SetProcessDefaultLayout"}
@@ -230,10 +230,10 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_security_cryptui_l1_1_1_CryptUIDlgViewCertificateW"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_session_winsta_l1_1_0_WinStationFreeUserCredentials"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CreateLinkInfoW"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_shell_shell32_l1_2_2_ShellExecCmdLine"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_storage_sense_l1_2_0_CloseFindStorage"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_shell_shell32_l1_2_2_ShellExecCmdLine"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_storage_sense_l1_2_0_CloseFindStorage"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_Wwan2WriteDeviceServiceData"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetDatePickerSelection"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetDatePickerSelection"}
 {"/procedure_size":6,"/rva":514496,"/size":6,"/vaddr":6442965440,"@id":"lineGetCallStatus"}
 {"/rva":507392,"/size":0,"/vaddr":6442958336,"@id":"sqlite3_bind_int64"}
 {"/rva":507392,"/size":0,"/vaddr":6442958336,"@id":"sqlite3_bind_value"}

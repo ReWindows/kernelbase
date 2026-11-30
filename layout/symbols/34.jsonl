@@ -57,7 +57,7 @@
 {"/rva":2114888,"/size":0,"/vaddr":6444565832,"@id":"??_C@_0CO@NCCCEOJD@BasepAllocateActivationContextAc@"}
 {"/rva":1897896,"/size":0,"/vaddr":6444348840,"@id":"??_C@_0DA@EFHHBAEI@RegisterDeviceWithManagementUsin@"}
 {"/rva":1868888,"/size":0,"/vaddr":6444319832,"@id":"??_C@_0M@JEJLALCD@FaxSetPortW?$AA@"}
-{"/rva":1612536,"/size":0,"/vaddr":6444063480,"@id":"??_C@_0M@LAIIGKMK@midiInReset?$AA@"}
+{"/rva":1612712,"/size":0,"/vaddr":6444063656,"@id":"??_C@_0M@LAIIGKMK@midiInReset?$AA@"}
 {"/rva":1884248,"/size":0,"/vaddr":6444335192,"@id":"??_C@_0M@OCENCGBK@GetIUriPriv?$AA@"}
 {"/rva":2056368,"/size":0,"/vaddr":6444507312,"@id":"??_C@_0N@KAGIFPGI@waveOutClose?$AA@"}
 {"/rva":1917336,"/size":0,"/vaddr":6444368280,"@id":"??_C@_0N@OCEKCKGJ@NcaGetConfig?$AA@"}
@@ -180,12 +180,12 @@
 {"/rva":1214688,"/size":0,"/vaddr":6443665632,"@id":"c_Pmap_ext_ms_win_rtcore_ntuser_iam_l1_1_1"}
 {"/rva":1233328,"/size":0,"/vaddr":6443684272,"@id":"c_Pmap_ext_ms_win_shell_settingsync_l1_1_2"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_advapi32_hwprof_l1_1_0_GetCurrentHwProfileA"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioAsyncOpenSession"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioAsyncOpenSession"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_cluster_clusapi_l1_1_3_CreateClusterGroupEx"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_com_ole32_l1_1_2_CleanROTForApartment"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_ole32_l1_1_5_CreateDataAdviseHolder"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_ole32_l1_1_5_CreateDataAdviseHolder"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetSetuppOpenLog"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_els_elscore_l1_1_0_MappingFreePropertyBag"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_els_elscore_l1_1_0_MappingFreePropertyBag"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_feclient_encryptedfile_l1_1_0_EfsClientEncryptFileEx"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_draw_l1_1_1_GetWorldTransform"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_font_l1_1_2_GetKerningPairsA"}
@@ -194,7 +194,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_0_NtGdiDDCCISetVCPFeature"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_0_NtGdiMakeInfoDC"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_0_Pie"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_gui_ieui_l1_1_0_DUserSendEvent"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_gui_ieui_l1_1_0_DUserSendEvent"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gui_ieui_l1_1_0_SetGadgetBufferInfo"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_networking_wcmapi_l1_1_0_WcmEnumInterfaces"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_2_SendDlgItemMessageA"}
@@ -204,7 +204,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_odbc_odbc32_l1_1_0_SQLSetPos"}
 {"/rva":543616,"/size":0,"/vaddr":6442994560,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorGetMagData"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_comdlg32_l1_1_1_FindTextA"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_shell_efsadu_l1_1_0_EfsUIUtilSelectCard"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_shell_efsadu_l1_1_0_EfsUIUtilSelectCard"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SHFormatDriveAsync"}
 {"/rva":543616,"/size":0,"/vaddr":6442994560,"@id":"ext_ms_win_storage_hbaapi_l1_1_0_HBA_GetAdapterName"}
 {"/rva":493920,"/size":0,"/vaddr":6442944864,"@id":"glGetFloatv"}

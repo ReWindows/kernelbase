@@ -70,10 +70,10 @@
 {"/rva":1797544,"/size":0,"/vaddr":6444248488,"@id":"??_C@_0CD@ODMFOGBN@GetDistanceOfClosestLanguageInLi@"}
 {"/rva":1709416,"/size":0,"/vaddr":6444160360,"@id":"??_C@_0CF@FFMKLOPG@SHELL32_LegacyEnumSpecialTasksBy@"}
 {"/rva":1784352,"/size":0,"/vaddr":6444235296,"@id":"??_C@_0CF@HOJIDOJF@api?9ms?9win?9core?9file?9ansi?9l1?91?90@"}
-{"/rva":1608248,"/size":0,"/vaddr":6444059192,"@id":"??_C@_0CF@LGEFNLIA@D3DKMTCheckMultiPlaneOverlaySupp@"}
+{"/rva":1608320,"/size":0,"/vaddr":6444059264,"@id":"??_C@_0CF@LGEFNLIA@D3DKMTCheckMultiPlaneOverlaySupp@"}
 {"/rva":1582992,"/size":0,"/vaddr":6444033936,"@id":"??_C@_0CF@OBDFLNKO@BiAssociateApplicationExtensionC@"}
 {"/rva":1751760,"/size":0,"/vaddr":6444202704,"@id":"??_C@_0CI@LPLKCMIN@ext?9ms?9win?9security?9chambers?9l1?9@"}
-{"/rva":1607872,"/size":0,"/vaddr":6444058816,"@id":"??_C@_0CJ@KHNLDFLN@D3DKMTSignalSynchronizationObjec@"}
+{"/rva":1607944,"/size":0,"/vaddr":6444058888,"@id":"??_C@_0CJ@KHNLDFLN@D3DKMTSignalSynchronizationObjec@"}
 {"/rva":2127648,"/size":0,"/vaddr":6444578592,"@id":"??_C@_0DP@EJPCFMFP@WER?1CrashAPI?3?$CFu?3?5ERROR?5UpdatePro@"}
 {"/rva":1696176,"/size":0,"/vaddr":6444147120,"@id":"??_C@_0EK@NDDDDJFE@DeriveRestrictedAppContainerSidF@"}
 {"/rva":2129312,"/size":0,"/vaddr":6444580256,"@id":"??_C@_0FG@FBPHFNPC@SXS?3?5?$CFs?5failing?5because?5RtlQuery@"}
@@ -201,7 +201,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTOpenSyncObjectNtHandleFromName"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTOutputDuplGetMetaData"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTQueryVidPnExclusiveOwnership"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_gaming_tcui_l1_1_1_ProcessPendingGameUI"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_gaming_tcui_l1_1_1_ProcessPendingGameUI"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_GetFocus"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_2_GetRawPointerDeviceData"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_security_credentials_l1_1_0_CredGetSessionTypes"}
@@ -222,11 +222,11 @@
 {"/rva":543648,"/size":0,"/vaddr":6442994592,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_GetStateContainerDepth"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_3_ClusterGetDriveInfo"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_cmd_util_l1_1_0_DoSHChangeNotify"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_ole32_l1_1_4_OleQueryCreateFromData"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_ole32_l1_1_4_OleQueryCreateFromData"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_com_ole32_l1_1_5_SetWOWThunkGlobalPtr"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_core_resourcepolicy_l1_1_1_ResourcePolicy_SetProcessAffinityMask"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmInvalidateIconicBitmaps"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmpGetColorizationParameters"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmInvalidateIconicBitmaps"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmpGetColorizationParameters"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_gaming_xinput_l1_1_0_XInputEnable"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_dc_l1_2_0_GetObjectA"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_draw_l1_1_0_CreateSolidBrush"}
@@ -253,7 +253,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_SHPinDllOfCLSID"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_DoesStringRoundTripW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtOpenEventMetadataEnum"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetCapabilityCertDates"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetCapabilityCertDates"}
 {"/rva":493920,"/size":0,"/vaddr":6442944864,"@id":"glVertexAttribPointer"}
 {"/procedure_size":6,"/rva":515216,"/size":6,"/vaddr":6442966160,"@id":"ldap_set_optionW"}
 {"/procedure_size":6,"/rva":444752,"/size":6,"/vaddr":6442895696,"@id":"midiOutShortMsg"}

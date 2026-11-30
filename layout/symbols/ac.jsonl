@@ -180,9 +180,9 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_advapi32_eventlog_l1_1_0_ReadEventLogW"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_appmodel_deploymentvolumes_l1_1_1_StartDeploymentOperationForResume"}
 {"/rva":543648,"/size":0,"/vaddr":6442994592,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_GetSystemAppDataFolder"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_casting_receiver_l1_1_1_GetEdidForCurrentDisplayDevice"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_casting_receiver_l1_1_1_GetEdidForCurrentDisplayDevice"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_3_ClusterGroupCloseEnumEx"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_ole32_l1_1_5_OleLoadFromStream"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_ole32_l1_1_5_OleLoadFromStream"}
 {"/rva":543680,"/size":0,"/vaddr":6442994624,"@id":"ext_ms_win_com_psmregister_l1_1_0_PsmRegisterApplicationProcess"}
 {"/rva":543680,"/size":0,"/vaddr":6442994624,"@id":"ext_ms_win_com_psmregister_l1_2_1_PsmQueryBackgroundActivationType"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_core_psm_service_l1_1_2_PsmRetrieveHostMemoryLimit"}
@@ -216,7 +216,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_setupapi_inf_l1_1_0_SetupGetLineTextW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_PifMgr_OpenProperties"}
 {"/rva":543968,"/size":0,"/vaddr":6442994912,"@id":"ext_ms_win_shell_settingsync_l1_1_3_SettingSync_CreateDirectory"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_wer_reporting_l1_1_1_WerStoreGetSizeOnDisk"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_wer_reporting_l1_1_1_WerStoreGetSizeOnDisk"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtClose"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanGetProfileMetaData"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_xaml_pal_l1_1_0_ShowCustomSelectionUI"}

@@ -70,7 +70,7 @@
 {"/rva":1645632,"/size":0,"/vaddr":6444096576,"@id":"??_C@_0BO@DLCPBDEG@ClusterRegReadBatchAddCommand?$AA@"}
 {"/rva":2042280,"/size":0,"/vaddr":6444493224,"@id":"??_C@_0BO@LCIFNLBC@WerpAuxmdDumpRegisteredBlocks?$AA@"}
 {"/rva":1784768,"/size":0,"/vaddr":6444235712,"@id":"??_C@_0BP@IJFPPCHL@api?9ms?9win?9core?9com?9l1?91?91?4dll?$AA@"}
-{"/rva":1608048,"/size":0,"/vaddr":6444058992,"@id":"??_C@_0BP@PCJPDKH@D3DKMTUpdateAllocationProperty?$AA@"}
+{"/rva":1608120,"/size":0,"/vaddr":6444059064,"@id":"??_C@_0BP@PCJPDKH@D3DKMTUpdateAllocationProperty?$AA@"}
 {"/rva":1919160,"/size":0,"/vaddr":6444370104,"@id":"??_C@_0CB@JCMOHHFH@NCryptCreateProtectionDescriptor@"}
 {"/rva":1652592,"/size":0,"/vaddr":6444103536,"@id":"??_C@_0CC@EEHBBIII@TryActivateDesktopAppXApplicatio@"}
 {"/rva":1903488,"/size":0,"/vaddr":6444354432,"@id":"??_C@_0CC@IDNEKAJF@MFDeserializeAttributesFromStrea@"}
@@ -82,7 +82,7 @@
 {"/rva":1774576,"/size":0,"/vaddr":6444225520,"@id":"??_C@_0CG@BLNJLGLD@api?9ms?9win?9shcore?9registry?9l1?91?9@"}
 {"/rva":1653280,"/size":0,"/vaddr":6444104224,"@id":"??_C@_0CH@DPJNCOKG@DMCSP_DevDetail_GetVoLTEServiceS@"}
 {"/rva":1755872,"/size":0,"/vaddr":6444206816,"@id":"??_C@_0CJ@BEPHHKPG@ext?9ms?9win?9ntuser?9windowclass?9l1@"}
-{"/rva":1685296,"/size":0,"/vaddr":6444136240,"@id":"??_C@_0CK@DCJAKHFO@MsaUser_GetUserRegistrySecurityD@"}
+{"/rva":1685432,"/size":0,"/vaddr":6444136376,"@id":"??_C@_0CK@DCJAKHFO@MsaUser_GetUserRegistrySecurityD@"}
 {"/rva":2009544,"/size":0,"/vaddr":6444460488,"@id":"??_C@_0CK@EOAFHJFN@TpmCertGetPreferredMaximumProtoc@"}
 {"/rva":1750104,"/size":0,"/vaddr":6444201048,"@id":"??_C@_0CP@CKHDHIFO@ext?9ms?9win?9setupapi?9classinstall@"}
 {"/rva":2046016,"/size":0,"/vaddr":6444496960,"@id":"??_C@_0DC@KHHLECHI@VpnClientGetProxyForUrlAndSingle@"}
@@ -185,7 +185,7 @@
 {"/rva":1010848,"/size":0,"/vaddr":6443461792,"@id":"c_Pmap_api_ms_win_core_marshal_l1_1_0"}
 {"/rva":1020544,"/size":0,"/vaddr":6443471488,"@id":"c_Pmap_api_ms_win_core_winrt_propertysetprivate_l1_1_0"}
 {"/rva":1109376,"/size":0,"/vaddr":6443560320,"@id":"c_Pmap_ext_ms_win_core_resourcepolicy_l1_1_2"}
-{"/rva":1158672,"/size":0,"/vaddr":6443609616,"@id":"c_Pmap_ext_ms_win_kernel32_windowserrorreporting_l1_1_1"}
+{"/rva":1158464,"/size":0,"/vaddr":6443609408,"@id":"c_Pmap_ext_ms_win_kernel32_windowserrorreporting_l1_1_1"}
 {"/rva":1203952,"/size":0,"/vaddr":6443654896,"@id":"c_Pmap_ext_ms_win_ntuser_windowstation_l1_1_0"}
 {"/rva":1204176,"/size":0,"/vaddr":6443655120,"@id":"c_Pmap_ext_ms_win_ntuser_windowstation_l1_1_1"}
 {"/rva":1211312,"/size":0,"/vaddr":6443662256,"@id":"c_Pmap_ext_ms_win_ras_tapi32_l1_1_1"}
@@ -196,13 +196,13 @@
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_2_StgCreateDocfile"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_4_CreateItemMoniker"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_com_ole32_l1_1_4_DeletePatternAndExtensionTables"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_ole32_l1_1_4_OleDestroyMenuDescriptor"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_ole32_l1_1_4_OleDestroyMenuDescriptor"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_4_OleRun"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_composition_ghost_l1_1_0_DWMGhostCleanup"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_dx_d3d9_l1_1_0_Direct3DCreate9Ex"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpRequestAccessForContext"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_dx_d3d9_l1_1_0_Direct3DCreate9Ex"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpRequestAccessForContext"}
 {"/rva":543744,"/size":0,"/vaddr":6442994688,"@id":"ext_ms_win_fsutilext_ifsutil_l1_1_0_InvalidateFveWorker"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_gaming_gamechatoverlay_l1_1_0_GcoSetDesiredPosition"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_gaming_gamechatoverlay_l1_1_0_GcoSetDesiredPosition"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_dc_create_l1_1_2_CreateCompatibleDC"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_dc_l1_2_1_RealizePalette"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_draw_l1_1_2_GdiFlush"}
@@ -211,7 +211,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_0_NtGdiCreateServerMetaFile"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_GetFontAssocStatus"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_NtGdiBRUSHOBJ_pvGetRbrush"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMCPalEndAcquireResources"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMCPalEndAcquireResources"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmGetVersion"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_msimg_draw_l1_1_0_AlphaBlend"}
 {"/rva":543616,"/size":0,"/vaddr":6442994560,"@id":"ext_ms_win_net_nfdapi_l1_1_0_NdfCloseIncident"}
@@ -233,7 +233,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_0_EvtSubscribe"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanCloseHandle"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanAuthChallenge"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetListPickerSelection"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetListPickerSelection"}
 {"/rva":2308944,"/size":0,"/vaddr":6444759888,"@id":"gClassesEnumTable"}
 {"/rva":507392,"/size":0,"/vaddr":6442958336,"@id":"sqlite3_create_function16"}
 {"/rva":2375704,"/size":0,"/vaddr":6444826648,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLA"}

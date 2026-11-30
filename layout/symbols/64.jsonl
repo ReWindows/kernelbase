@@ -67,7 +67,7 @@
 {"/rva":2003760,"/size":0,"/vaddr":6444454704,"@id":"??_C@_0L@ECMEEOEB@lineGetIDA?$AA@"}
 {"/rva":1995072,"/size":0,"/vaddr":6444446016,"@id":"??_C@_0M@EFCDJKGA@PathIsRootW?$AA@"}
 {"/rva":2059672,"/size":0,"/vaddr":6444510616,"@id":"??_C@_0M@FDPAFKL@AddPrinterW?$AA@"}
-{"/rva":1612456,"/size":0,"/vaddr":6444063400,"@id":"??_C@_0M@JAFFEICM@midiInGetID?$AA@"}
+{"/rva":1612632,"/size":0,"/vaddr":6444063576,"@id":"??_C@_0M@JAFFEICM@midiInGetID?$AA@"}
 {"/rva":1745472,"/size":0,"/vaddr":6444196416,"@id":"??_C@_0N@BBCKHBCL@iphlpapi?4dll?$AA@"}
 {"/rva":1712504,"/size":0,"/vaddr":6444163448,"@id":"??_C@_0N@NGBMECIP@DAD_DragMove?$AA@"}
 {"/rva":1715296,"/size":0,"/vaddr":6444166240,"@id":"??_C@_0O@OFIGPIGO@WerStoreClose?$AA@"}
@@ -155,7 +155,7 @@
 {"/rva":1546832,"/size":0,"/vaddr":6443997776,"@id":"__imp_memcpy"}
 {"/rva":1722400,"/size":0,"/vaddr":6444173344,"@id":"__sz_ext_ms_win_winrt_device_access_l1_1_0_dll"}
 {"/rva":543616,"/size":0,"/vaddr":6442994560,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_4_GetPackageStatusForUserSid"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_4_IsOnDemandRegistrationSupportedForExtensionCategory"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_4_IsOnDemandRegistrationSupportedForExtensionCategory"}
 {"/rva":543648,"/size":0,"/vaddr":6442994592,"@id":"api_ms_win_appmodel_state_l1_1_2_CloseStateAtom"}
 {"/rva":543680,"/size":0,"/vaddr":6442994624,"@id":"api_ms_win_core_biplmapi_l1_1_3_BiSetActiveSessionForPackage"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"api_ms_win_core_com_l1_1_2_CoCreateInstance"}
@@ -167,11 +167,11 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_core_marshal_l1_1_0_HBRUSH_UserMarshal64"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_core_multipleproviderrouter_l1_1_0_ShowReconnectDialog"}
 {"/rva":543680,"/size":0,"/vaddr":6442994624,"@id":"api_ms_win_core_psm_plm_l1_1_1_PsmQueryMaxMemoryUsage"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_coreui_secruntime_l1_1_0_OpenThreadForQuery"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_coreui_secruntime_l1_1_0_OpenThreadForQuery"}
 {"/rva":543936,"/size":0,"/vaddr":6442994880,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredEnumerateW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTPollDisplayChildren"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_gaming_tcui_l1_1_2_ShowPlayerPickerUIForUser"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_gaming_tcui_l1_1_3_CheckGamingPrivilegeSilently"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_gaming_tcui_l1_1_2_ShowPlayerPickerUIForUser"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_gaming_tcui_l1_1_3_CheckGamingPrivilegeSilently"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_mm_misc_l1_1_1_SendDriverMessage"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_mm_mme_l1_1_0_auxGetVolume"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_security_base_l1_1_0_AddAuditAccessAce"}
@@ -194,7 +194,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_font_l1_1_1_GetTextCharsetInfo"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_font_l1_1_3_GetFontFileInfo"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_0_NtGdiDdReleaseDC"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_gui_dui70_l1_1_0_DUI70_ElementSetContentString"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_gui_dui70_l1_1_0_DUI70_ElementSetContentString"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_netprovision_netprovfw_l1_1_0_NetpProvFreeLdapLsaDomainInfo"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_networking_wcmapi_l1_1_0_WcmEnterNetQuiet"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_1_CreateDialogParamW"}

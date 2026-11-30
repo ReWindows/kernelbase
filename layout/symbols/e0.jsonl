@@ -10,7 +10,7 @@
 {"/rva":1799272,"/size":0,"/vaddr":6444250216,"@id":"??_C@_0BB@KOCALGDH@BCryptFinishHash?$AA@"}
 {"/rva":1915992,"/size":0,"/vaddr":6444366936,"@id":"??_C@_0BC@EPMILGLB@RatingObtainQuery?$AA@"}
 {"/rva":1837392,"/size":0,"/vaddr":6444288336,"@id":"??_C@_0BC@FDFPHPFJ@PurgeThemeHandles?$AA@"}
-{"/rva":1611808,"/size":0,"/vaddr":6444062752,"@id":"??_C@_0BC@FFDGLLNF@waveInGetDevCapsA?$AA@"}
+{"/rva":1611984,"/size":0,"/vaddr":6444062928,"@id":"??_C@_0BC@FFDGLLNF@waveInGetDevCapsA?$AA@"}
 {"/rva":1822088,"/size":0,"/vaddr":6444273032,"@id":"??_C@_0BC@OGHOAHCJ@CryptXmlGetStatus?$AA@"}
 {"/rva":1799528,"/size":0,"/vaddr":6444250472,"@id":"??_C@_0BD@EBJOLLEK@BCryptDuplicateKey?$AA@"}
 {"/rva":1994704,"/size":0,"/vaddr":6444445648,"@id":"??_C@_0BD@KACNNLLC@PathUnquoteSpacesW?$AA@"}
@@ -179,7 +179,7 @@
 {"/rva":1292176,"/size":0,"/vaddr":6443743120,"@id":"c_Pmap_rendrdp"}
 {"/rva":1289552,"/size":0,"/vaddr":6443740496,"@id":"c_Pmap_wsdapi"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_mf_pal_l2_1_0_XboxGetAsyncComputeDDICreationFlag"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_shellchromeapi_l1_1_0_Shell_UnregisterButtonPressCallback"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_shellchromeapi_l1_1_0_Shell_UnregisterButtonPressCallback"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_IsLaunchByteCodeRpcServerImplemented"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_WPDeveloperAppAllowed"}
 {"/rva":543616,"/size":0,"/vaddr":6442994560,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothSendAuthenticationResponseEx"}
@@ -210,7 +210,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_2_SetupDiGetDriverInstallParamsW"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_shell32_shellfolders_l1_2_0_SHGetFolderPathA"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SendToMenu_InvokeTargetedCommand"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUIStart"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUIStart"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanOpenHandle"}
 {"/procedure_size":6,"/rva":514496,"/size":6,"/vaddr":6442965440,"@id":"lineConfigDialogW"}
 {"/rva":1739416,"/size":0,"/vaddr":6444190360,"@id":"sList_buffer"}

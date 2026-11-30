@@ -19,7 +19,7 @@
 {"/rva":1705856,"/size":0,"/vaddr":6444156800,"@id":"??_C@_0BF@EOFGDKK@SHSysErrorMessageBox?$AA@"}
 {"/rva":1810544,"/size":0,"/vaddr":6444261488,"@id":"??_C@_0BF@IABGBOLM@InitCommonControlsEx?$AA@"}
 {"/rva":1805720,"/size":0,"/vaddr":6444256664,"@id":"??_C@_0BF@POFHGHIH@MAPI_CompareEntryIDs?$AA@"}
-{"/rva":1689512,"/size":0,"/vaddr":6444140456,"@id":"??_C@_0BG@LFAHCLGP@CopyAcceleratorTableW?$AA@"}
+{"/rva":1689528,"/size":0,"/vaddr":6444140472,"@id":"??_C@_0BG@LFAHCLGP@CopyAcceleratorTableW?$AA@"}
 {"/rva":2010400,"/size":0,"/vaddr":6444461344,"@id":"??_C@_0BG@NOOFNMLO@TcEnumerateInterfaces?$AA@"}
 {"/rva":2079784,"/size":0,"/vaddr":6444530728,"@id":"??_C@_0BG@PLKANCO@WSCUnInstallNameSpace?$AA@"}
 {"/rva":1946528,"/size":0,"/vaddr":6444397472,"@id":"??_C@_0BH@NLGDKFKC@PeerGraphRegisterEvent?$AA@"}
@@ -58,7 +58,7 @@
 {"/rva":1605560,"/size":0,"/vaddr":6444056504,"@id":"??_C@_0CD@IEOFIGAE@D3DKMTGetContextSchedulingPriori@"}
 {"/rva":1678184,"/size":0,"/vaddr":6444129128,"@id":"??_C@_0CD@NEFGNFKJ@HcsUnregisterComputeSystemCallba@"}
 {"/rva":1756096,"/size":0,"/vaddr":6444207040,"@id":"??_C@_0CE@FDHJNFAM@ext?9ms?9win?9ntuser?9window?9l1?91?92?4@"}
-{"/rva":1703880,"/size":0,"/vaddr":6444154824,"@id":"??_C@_0CE@FHBLHGN@UMgrGetImpersonationTokenForCont@"}
+{"/rva":1704272,"/size":0,"/vaddr":6444155216,"@id":"??_C@_0CE@FHBLHGN@UMgrGetImpersonationTokenForCont@"}
 {"/rva":1706968,"/size":0,"/vaddr":6444157912,"@id":"??_C@_0CE@OHDHGBDD@SHELL32_CLocationContextMenu_Cre@"}
 {"/rva":1754976,"/size":0,"/vaddr":6444205920,"@id":"??_C@_0CH@GNGNNBMO@ext?9ms?9win?9printer?9winspool?9l1?91@"}
 {"/rva":2043840,"/size":0,"/vaddr":6444494784,"@id":"??_C@_0CI@FEPPHFAC@WFDSConMgrConfigureFirewallForIn@"}
@@ -140,7 +140,7 @@
 {"/procedure_size":22,"/rva":965712,"/size":22,"/vaddr":6443416656,"@id":"ReleaseLayeredRef"}
 {"/procedure_size":22,"/rva":970576,"/size":22,"/vaddr":6443421520,"@id":"RetrieveUrlCacheEntryFileA"}
 {"/rva":512672,"/size":0,"/vaddr":6442963616,"@id":"RtwqSetDeadline2"}
-{"/rva":969632,"/size":0,"/vaddr":6443420576,"@id":"SHGlobalCounterIncrement"}
+{"/rva":969648,"/size":0,"/vaddr":6443420592,"@id":"SHGlobalCounterIncrement"}
 {"/rva":491136,"/size":0,"/vaddr":6442942080,"@id":"SHGlobalCounterSetValue"}
 {"/rva":395664,"/size":176,"/vaddr":6442846608,"@id":"SetHandleInformation"}
 {"/rva":507392,"/size":0,"/vaddr":6442958336,"@id":"SettingSync_IsAllowedByGroupPolicy"}
@@ -187,7 +187,7 @@
 {"/rva":1232848,"/size":0,"/vaddr":6443683792,"@id":"c_Pmap_ext_ms_win_shell_ntshrui_l1_1_0"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_advapi32_registry_l1_1_0_SafeBaseRegGetKeySecurity"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_IsProvisioningAllowed"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothGATTRegisterEvent"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothGATTRegisterEvent"}
 {"/rva":543648,"/size":0,"/vaddr":6442994592,"@id":"ext_ms_win_bluetooth_apis_private_l1_1_0_BluetoothFindFirstService"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterRegBatchAddCommand"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterResourceTypeOpenEnum"}

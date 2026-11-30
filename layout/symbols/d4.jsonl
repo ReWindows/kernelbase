@@ -184,18 +184,18 @@
 {"/rva":1252064,"/size":0,"/vaddr":6443703008,"@id":"c_PmapEntries_ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0"}
 {"/rva":1065392,"/size":0,"/vaddr":6443516336,"@id":"c_Pmap_api_ms_win_security_sddl_l1_1_0"}
 {"/rva":1080080,"/size":0,"/vaddr":6443531024,"@id":"c_Pmap_ext_ms_onecore_appmodel_plm_l1_1_1"}
-{"/rva":1170584,"/size":0,"/vaddr":6443621528,"@id":"c_Pmap_ext_ms_win_mrmcorer_environment_l1_1_0"}
+{"/rva":1170600,"/size":0,"/vaddr":6443621544,"@id":"c_Pmap_ext_ms_win_mrmcorer_environment_l1_1_0"}
 {"/rva":1294400,"/size":0,"/vaddr":6443745344,"@id":"c_Pmap_l2gpstore"}
 {"/rva":1293248,"/size":0,"/vaddr":6443744192,"@id":"c_Pmap_ngcshellhelpers"}
 {"/rva":1292912,"/size":0,"/vaddr":6443743856,"@id":"c_Pmap_offlinelsa"}
 {"/rva":1291120,"/size":0,"/vaddr":6443742064,"@id":"c_Pmap_tne"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_authz_context_l1_1_0_AuthzInitializeResourceManager"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioEnumServiceProviders"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioEnumServiceProviders"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_1_ClusterResourceTypeCloseEnum"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_3_ClusterResourceCloseEnum"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_3_DragDropSetFDT"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_com_ole32_l1_1_4_OleCreateMenuDescriptor"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_ole32_l1_1_5_OleGetClipboard"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_ole32_l1_1_5_OleGetClipboard"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_core_licensemanager_l1_1_0_ShouldLicenseManagerServiceAutoStop"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_core_resourcepolicy_l1_1_2_CreateResourcePolicyStoreClient"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpGetListOfJoinableOUs"}
@@ -209,7 +209,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gpapi_grouppolicy_l1_1_0_RsopLoggingEnabledInternalWorker"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_kernel32_registry_l1_1_0_TermsrvOpenRegEntry"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_kernel32_windowserrorreporting_l1_1_1_WerSetFlagsWorker"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_mininput_extensions_l1_1_0_CreateCursorBroker"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_mininput_extensions_l1_1_0_CreateCursorBroker"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_netprovision_netprovfw_l1_1_0_NetpRequestProvisioningPackageInstallForOfflineServicing"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaDeleteDataSet"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_2_MessageBoxIndirectW"}
@@ -225,5 +225,5 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_IsWindowEnabled"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_rtcore_ntuser_wmpointer_l1_1_0_RegisterPointerDeviceNotifications"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shell32_l1_2_2_ShellAboutW"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_wer_reporting_l1_1_2_WerReportSetParameter"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_wer_reporting_l1_1_2_WerReportSetParameter"}
 {"/procedure_size":6,"/rva":444752,"/size":6,"/vaddr":6442895696,"@id":"mixerGetControlDetailsW"}

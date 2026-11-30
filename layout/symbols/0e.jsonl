@@ -165,12 +165,12 @@
 {"/rva":1294464,"/size":0,"/vaddr":6443745408,"@id":"c_Pmap_kerbclientshared"}
 {"/rva":1230528,"/size":0,"/vaddr":6443681472,"@id":"c_pszPlaceholderFileInformationKey"}
 {"/rva":507392,"/size":0,"/vaddr":6442958336,"@id":"eglTerminate"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_PropBag_Clear"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_PropBag_Clear"}
 {"/rva":544336,"/size":0,"/vaddr":6442995280,"@id":"ext_ms_win_advapi32_lsa_l1_1_2_LsaSetInformationTrustedDomain"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_DestroyClusterGroup"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_com_ole32_l1_1_5_ClipboardProcessUninitialize"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_edputil_policy_l1_1_1_EdpGetEnterpriseIdForClipboard"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_els_elscore_l1_1_0_MappingGetServices"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_edputil_policy_l1_1_1_EdpGetEnterpriseIdForClipboard"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_els_elscore_l1_1_0_MappingGetServices"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_gaming_xinput_l1_1_0_XInputGetState"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_font_l1_1_0_GetFontRealizationInfo"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_font_l1_1_1_EnumFontFamiliesA"}
@@ -197,7 +197,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_directory_l1_1_0_SHSysErrorMessageBox"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_AddToBackIconTable"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_AlwaysQuiescePackages"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_tsf_msctf_l1_1_2_TextInputClientWrapperCreate"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_tsf_msctf_l1_1_2_TextInputClientWrapperCreate"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanDeleteDMConfigProfile"}
 {"/rva":493920,"/size":0,"/vaddr":6442944864,"@id":"glHint"}
 {"/procedure_size":3,"/rva":493920,"/size":3,"/vaddr":6442944864,"@id":"vDocumentDefaults"}

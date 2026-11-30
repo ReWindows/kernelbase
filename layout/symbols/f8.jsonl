@@ -44,7 +44,7 @@
 {"/rva":1626416,"/size":0,"/vaddr":6444077360,"@id":"??_C@_0BP@ENIFBCDH@SHCreateTransientVFolderIDList?$AA@"}
 {"/rva":1636128,"/size":0,"/vaddr":6444087072,"@id":"??_C@_0CA@BDJDNJOE@IsMmeNotifyDeviceAddedSupported?$AA@"}
 {"/rva":1904800,"/size":0,"/vaddr":6444355744,"@id":"??_C@_0CA@DNBHPPOO@MFCreateMediaTypeFromProperties?$AA@"}
-{"/rva":1607600,"/size":0,"/vaddr":6444058544,"@id":"??_C@_0CA@IFMPNMBI@D3DKMTPresentMultiPlaneOverlay2?$AA@"}
+{"/rva":1607672,"/size":0,"/vaddr":6444058616,"@id":"??_C@_0CA@IFMPNMBI@D3DKMTPresentMultiPlaneOverlay2?$AA@"}
 {"/rva":2011176,"/size":0,"/vaddr":6444462120,"@id":"??_C@_0CA@NPCMJCEG@UiaGetReservedNotSupportedValue?$AA@"}
 {"/rva":2026840,"/size":0,"/vaddr":6444477784,"@id":"??_C@_0CC@MKBMGNHN@CreateAppContainerProfileInterna@"}
 {"/rva":2055528,"/size":0,"/vaddr":6444506472,"@id":"??_C@_0CD@PGIJKDIF@TransformInputMethodsForLanguage@"}
@@ -149,7 +149,7 @@
 {"/rva":544080,"/size":0,"/vaddr":6442995024,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoImpersonateClient"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTSetDisplayPrivateDriverFormat"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTSetVidPnSourceHwProtection"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_gaming_tcui_l1_1_0_ShowPlayerPickerUI"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_gaming_tcui_l1_1_0_ShowPlayerPickerUI"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_mm_misc_l1_1_0_mmioRenameA"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_ntuser_ie_message_l1_1_0_GetMessageTime"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_security_base_l1_2_0_GetKernelObjectSecurity"}
@@ -172,9 +172,9 @@
 {"/rva":544336,"/size":0,"/vaddr":6442995280,"@id":"ext_ms_win_advapi32_lsa_l1_1_1_LsaSetSystemAccessAccount"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_appmodel_usercontext_l1_1_0_GetControllerDeviceIdForLocalIndex"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_audiocore_pal_l1_2_0_MigrateEndpointBuilderRegistry"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothGATTGetDescriptorValue"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_clouddomainjoin_usermanagement_l1_1_0_CreateAndSignInAADUser"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_ole32_l1_1_5_CreateDataCache"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothGATTGetDescriptorValue"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_clouddomainjoin_usermanagement_l1_1_0_CreateAndSignInAADUser"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_ole32_l1_1_5_CreateDataCache"}
 {"/rva":543680,"/size":0,"/vaddr":6442994624,"@id":"ext_ms_win_core_resourcemanager_l1_2_1_RmAcquireResourceSetEx"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_core_storelicensing_l1_1_0_EnsureStoreLicenseForPackageActivation"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_desktopappx_l1_1_1_GetDesktopAppXComRootHandle"}
@@ -209,10 +209,10 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_PathIsDirectoryEmptyW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_SKSetValueW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_IsAppThemed"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUIUpdateStateProgress"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUIUpdateStateProgress"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanQueryInterface"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtGetCurrentEraProxyAppProcessId"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtSetEraTeredoPortProtocol"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtGetCurrentEraProxyAppProcessId"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtSetEraTeredoPortProtocol"}
 {"/procedure_size":6,"/rva":515216,"/size":6,"/vaddr":6442966160,"@id":"ldap_set_option"}
 {"/procedure_size":6,"/rva":514496,"/size":6,"/vaddr":6442965440,"@id":"lineGetDevConfigA"}
 {"/procedure_size":6,"/rva":513552,"/size":6,"/vaddr":6442964496,"@id":"showInAddressBookArrayV1"}

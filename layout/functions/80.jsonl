@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":970880,"/size":9,"@id":"IsStringProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519104,"/size":120,"@id":"PerfSetCounterSetInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6356,"/size":176,"@id":"PsspThunkWin32Nt_THREAD_ENTRY"}
-{"/cfg_edges":[],"/instructions":[],"/rva":970000,"/size":16,"@id":"SHStringFromGUIDW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":970016,"/size":16,"@id":"SHStringFromGUIDW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536032,"/size":48,"@id":"SetThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482560,"/size":48,"@id":"StrCmpNCA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":932080,"/size":16,"@id":"WaitForDebugEvent"}

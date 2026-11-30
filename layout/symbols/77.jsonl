@@ -69,7 +69,7 @@
 {"/rva":1614888,"/size":0,"/vaddr":6444065832,"@id":"??_C@_0P@DMAOOKJM@ActivateHostEx?$AA@"}
 {"/rva":1919056,"/size":0,"/vaddr":6444370000,"@id":"??_C@_0P@HHAAEIML@NCryptEnumKeys?$AA@"}
 {"/rva":1613480,"/size":0,"/vaddr":6444064424,"@id":"??_C@_0P@IJKLGIHC@GetMessageTime?$AA@"}
-{"/rva":1690312,"/size":0,"/vaddr":6444141256,"@id":"??_C@_0P@JGODEAAD@SetScrollRange?$AA@"}
+{"/rva":1690328,"/size":0,"/vaddr":6444141272,"@id":"??_C@_0P@JGODEAAD@SetScrollRange?$AA@"}
 {"/rva":1879376,"/size":0,"/vaddr":6444330320,"@id":"??_C@_0P@MFLCOHNI@GdipCloneImage?$AA@"}
 {"/rva":2108368,"/size":0,"/vaddr":6444559312,"@id":"??_C@_15KKHKDGIE@?$AG?$CG?$AGF?$AA?$AA@"}
 {"/rva":2103880,"/size":0,"/vaddr":6444554824,"@id":"??_C@_19HLLPGEDI@?$AAK?$AAh?$AAa?$AAr?$AA?$AA@"}
@@ -189,7 +189,7 @@
 {"/rva":1296224,"/size":0,"/vaddr":6443747168,"@id":"c_Pmap_dfsrapi"}
 {"/rva":1106160,"/size":0,"/vaddr":6443557104,"@id":"c_Pmap_ext_ms_win_com_psmregister_l1_2_0"}
 {"/rva":1294496,"/size":0,"/vaddr":6443745440,"@id":"c_Pmap_kdcsvc"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_PropBag_Release"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_PropBag_Release"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_appmodel_deploymentvolumes_l1_1_1_PrepareDeploymentPath"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_appmodel_viewscalefactor_l1_1_0_SetDefaultScaleFactor"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_5_GetRunningObjectTable"}
@@ -202,7 +202,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gui_ieui_l1_1_0_SetTransitionVisualProperties"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_imm_l1_1_0_ImmSetConversionStatus"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_kernel32_windowserrorreporting_l1_1_0_WerUnregisterRuntimeExceptionModuleWorker"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_mininput_inputhost_l1_1_1_SetInputDeviceIndicatorState"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_mininput_inputhost_l1_1_1_SetInputDeviceIndicatorState"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_net_cmvpn_l1_1_0_VpnCmOracleShutdown"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_newdev_config_l1_1_1_UpdateDriverForPlugAndPlayDevicesW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_keyboard_l1_1_0_BlockInput"}

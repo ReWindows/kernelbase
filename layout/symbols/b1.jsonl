@@ -6,9 +6,9 @@
 {"/rva":1681952,"/size":0,"/vaddr":6444132896,"@id":"??_C@_0BC@DMHADICH@MFMEPalResetState?$AA@"}
 {"/rva":1938880,"/size":0,"/vaddr":6444389824,"@id":"??_C@_0BC@IPPOKPMB@CreateItemMoniker?$AA@"}
 {"/rva":1923664,"/size":0,"/vaddr":6444374608,"@id":"??_C@_0BC@JOPCACAL@NlaQueryNetDataEx?$AA@"}
-{"/rva":1690232,"/size":0,"/vaddr":6444141176,"@id":"??_C@_0BC@NHGPJPFD@GetTouchInputInfo?$AA@"}
+{"/rva":1690248,"/size":0,"/vaddr":6444141192,"@id":"??_C@_0BC@NHGPJPFD@GetTouchInputInfo?$AA@"}
 {"/rva":1843384,"/size":0,"/vaddr":6444294328,"@id":"??_C@_0BD@BHDIBOMJ@glGetnUniformfvEXT?$AA@"}
-{"/rva":1608544,"/size":0,"/vaddr":6444059488,"@id":"??_C@_0BD@BIKEOMAO@D3DKMTMakeResident?$AA@"}
+{"/rva":1608616,"/size":0,"/vaddr":6444059560,"@id":"??_C@_0BD@BIKEOMAO@D3DKMTMakeResident?$AA@"}
 {"/rva":1876680,"/size":0,"/vaddr":6444327624,"@id":"??_C@_0BD@BJLPJJJE@GdipGetPenStartCap?$AA@"}
 {"/rva":1606184,"/size":0,"/vaddr":6444057128,"@id":"??_C@_0BD@FIMFKKGN@D3DKMTOpenResource?$AA@"}
 {"/rva":1969832,"/size":0,"/vaddr":6444420776,"@id":"??_C@_0BD@GKPPLOLN@NDRCContextBinding?$AA@"}
@@ -187,8 +187,8 @@
 {"/rva":1292080,"/size":0,"/vaddr":6443743024,"@id":"c_Pmap_rpcshim"}
 {"/rva":1291488,"/size":0,"/vaddr":6443742432,"@id":"c_Pmap_sppcext"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_advapi32_registry_l1_1_0_PerfRegEnumValue"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioUnregisterEventMonitor"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothGATTGetDescriptors"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioUnregisterEventMonitor"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothGATTGetDescriptors"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_cluster_clusapi_l1_1_1_CloseClusterNode"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterRegSetValueForceSync"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_4_CoInitialize"}
@@ -219,7 +219,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_comdlg32_l1_1_1_ChooseColorW"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CDrivesDropTarget_Create"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_UnRegisterFromPackageLifeCycleNotification"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHILCreateFromPath"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHILCreateFromPath"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_shell32_l1_2_2_SHEnableServiceObject"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_shell32_l1_2_2_SHExtCoCreateInstance"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_1_1_SHCreateShellPalette"}

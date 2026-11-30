@@ -42,7 +42,7 @@
 {"/rva":1592848,"/size":0,"/vaddr":6444043792,"@id":"??_C@_0BL@NPHAJMON@RemoveDirectoryTransactedW?$AA@"}
 {"/rva":1679600,"/size":0,"/vaddr":6444130544,"@id":"??_C@_0BM@LNANPNJB@TermsrvGetWindowsDirectoryW?$AA@"}
 {"/rva":1795312,"/size":0,"/vaddr":6444246256,"@id":"??_C@_0BO@GLGAAFLM@AuthzInitializeContextFromSid?$AA@"}
-{"/rva":1704024,"/size":0,"/vaddr":6444154968,"@id":"??_C@_0BO@LBPIGJKO@UMgrIsAllowedToActivateAsUser?$AA@"}
+{"/rva":1704416,"/size":0,"/vaddr":6444155360,"@id":"??_C@_0BO@LBPIGJKO@UMgrIsAllowedToActivateAsUser?$AA@"}
 {"/rva":1617760,"/size":0,"/vaddr":6444068704,"@id":"??_C@_0BP@CHEAKNPE@SetSecurityDescriptorRMControl?$AA@"}
 {"/rva":1965304,"/size":0,"/vaddr":6444416248,"@id":"??_C@_0BP@DAIOGMKA@HamStartExtendedExecutionAsync?$AA@"}
 {"/rva":1679440,"/size":0,"/vaddr":6444130384,"@id":"??_C@_0BP@PFANFLBE@TermsrvConvertSysRootToUserDir?$AA@"}
@@ -162,7 +162,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_GetProcessAffinityMask"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTCreateContext"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTCreateContext"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_gaming_tcui_l1_1_3_ShowProfileCardUIForUser"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_gaming_tcui_l1_1_3_ShowProfileCardUIForUser"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"api_ms_win_networking_interfacecontexts_l1_1_0_FreeInterfaceContextTable"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_0_CreateDCompositionHwndTarget"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_5_NavigateFocus"}
@@ -183,8 +183,8 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_cmd_util_l1_1_0_QueryFullProcessImageNameWStub"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_core_psm_service_l1_1_2_PsmHangNotification2"}
 {"/rva":543680,"/size":0,"/vaddr":6442994624,"@id":"ext_ms_win_core_resourcemanager_l1_2_1_RmUpdateResourceSetProperties"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpClearClipboardMetaData"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_edputil_policy_l1_1_1_EdpCheckAccess"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpClearClipboardMetaData"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_edputil_policy_l1_1_1_EdpCheckAccess"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_eventing_tdh_ext_l1_1_0_TdhGetWppMessage"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_draw_l1_1_2_SetViewportOrgEx"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_0_Ellipse"}
@@ -198,10 +198,10 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_NtGdiDvpGetVideoSignalStatus"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_NtGdiEngCreatePalette"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_NtGdiFontIsLinked"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_gui_dui70_l1_1_0_DUI70_ElementSetContentAlign"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_gui_dui70_l1_1_0_DUI70_ElementSetContentAlign"}
 {"/rva":544144,"/size":0,"/vaddr":6442995088,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmFilterTagDetailsW"}
 {"/rva":544144,"/size":0,"/vaddr":6442995088,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmFormatDetailsW"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_mobilecore_ie_textinput_l1_1_0_WPTextInputClientCreate"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_mobilecore_ie_textinput_l1_1_0_WPTextInputClientCreate"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_mrmcorer_environment_l1_1_0_MrtGetDefaultPlatformVersion"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_netprovision_netprovfw_l1_1_0_NetpProvCheckOfflineLsaPolicyUpdate"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_draw_l1_1_0_UpdateWindow"}
@@ -211,7 +211,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_private_l1_1_1_GetClipboardAccessToken"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_rim_l1_1_0_RIMAreSiblingDevices"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_window_l1_1_3_FindWindowW"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_ole32_ie_ext_l1_1_0_MonikerRelativePathTo"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_ole32_ie_ext_l1_1_0_MonikerRelativePathTo"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_ras_rasman_l1_1_0_RasReferenceRasman"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_rtcore_gdi_object_l1_1_0_DeleteObject"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_rtcore_ntuser_iam_l1_1_0_RegisterShellHookWindow"}
@@ -221,9 +221,9 @@
 {"/rva":543744,"/size":0,"/vaddr":6442994688,"@id":"ext_ms_win_session_winsta_l1_1_0_WinStationGetChildSessionId"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_comctl32_da_l1_1_0_DSA_Create"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SHStartNetConnectionDialogW"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_shell_shell32_l1_2_2_SHCreateItemFromParsingName"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_storage_sense_l1_2_0_CloseFindStorageSearch"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreateAppChromeProxy"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_shell_shell32_l1_2_2_SHCreateItemFromParsingName"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_storage_sense_l1_2_0_CloseFindStorageSearch"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreateAppChromeProxy"}
 {"/rva":1540808,"/size":0,"/vaddr":6443991752,"@id":"objaBeep"}
 {"/rva":507392,"/size":0,"/vaddr":6442958336,"@id":"sqlite3_bind_blob"}
 {"/rva":507392,"/size":0,"/vaddr":6442958336,"@id":"sqlite3_uri_int64"}

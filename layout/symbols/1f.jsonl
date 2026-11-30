@@ -3,7 +3,7 @@
 {"/rva":1924352,"/size":0,"/vaddr":6444375296,"@id":"??_C@_0BA@HFKONKAD@NsiGetParameter?$AA@"}
 {"/rva":2088936,"/size":0,"/vaddr":6444539880,"@id":"??_C@_0BA@MPOFGLLA@RegCreateKeyExW?$AA@"}
 {"/rva":1874656,"/size":0,"/vaddr":6444325600,"@id":"??_C@_0BA@OMKIAPCJ@GdiplusShutdown?$AA@"}
-{"/rva":1612768,"/size":0,"/vaddr":6444063712,"@id":"??_C@_0BB@JCNOJBMM@midiOutGetVolume?$AA@"}
+{"/rva":1611608,"/size":0,"/vaddr":6444062552,"@id":"??_C@_0BB@JCNOJBMM@midiOutGetVolume?$AA@"}
 {"/rva":1848600,"/size":0,"/vaddr":6444299544,"@id":"??_C@_0BB@MJGBMBFI@ehIsTraceEnabled?$AA@"}
 {"/rva":1923744,"/size":0,"/vaddr":6444374688,"@id":"??_C@_0BB@MPALDAHE@NlaDeleteTypeSet?$AA@"}
 {"/rva":1908136,"/size":0,"/vaddr":6444359080,"@id":"??_C@_0BB@ODEPGPIP@MprInfoDuplicate?$AA@"}
@@ -41,7 +41,7 @@
 {"/rva":1941544,"/size":0,"/vaddr":6444392488,"@id":"??_C@_0BJ@FCBOHCOG@GetProcessHandleFromHwnd?$AA@"}
 {"/rva":1955144,"/size":0,"/vaddr":6444406088,"@id":"??_C@_0BK@BMAEDJAM@StgDeserializePropVariant?$AA@"}
 {"/rva":1620040,"/size":0,"/vaddr":6444070984,"@id":"??_C@_0BK@CHNEFPMP@GetDpiForShellUIComponent?$AA@"}
-{"/rva":1703704,"/size":0,"/vaddr":6444154648,"@id":"??_C@_0BK@PAPIACAK@UMgrEnumerateSessionUsers?$AA@"}
+{"/rva":1704096,"/size":0,"/vaddr":6444155040,"@id":"??_C@_0BK@PAPIACAK@UMgrEnumerateSessionUsers?$AA@"}
 {"/rva":1708552,"/size":0,"/vaddr":6444159496,"@id":"??_C@_0BL@DJKACJII@SHELL32_GetDiskCleanupPath?$AA@"}
 {"/rva":1720696,"/size":0,"/vaddr":6444171640,"@id":"??_C@_0BL@IDLFOGFG@XboxNetApiSvcExtOpenXvnMgr?$AA@"}
 {"/rva":1841424,"/size":0,"/vaddr":6444292368,"@id":"??_C@_0BL@JKGFLKIM@DwmGetGraphicsStreamClient?$AA@"}
@@ -158,13 +158,13 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_security_base_l1_1_0_ImpersonateSelf"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHCreatePropertyBagOnRegKey"}
 {"/rva":1324752,"/size":0,"/vaddr":6443775696,"@id":"c_OmapEntries_d3d12"}
-{"/rva":1237840,"/size":0,"/vaddr":6443688784,"@id":"c_OmapEntries_ext_ms_win_shell_shlwapi_l1_1_2"}
+{"/rva":1238176,"/size":0,"/vaddr":6443689120,"@id":"c_OmapEntries_ext_ms_win_shell_shlwapi_l1_1_2"}
 {"/rva":1295792,"/size":0,"/vaddr":6443746736,"@id":"c_Omap_dwmapi"}
 {"/rva":1063264,"/size":0,"/vaddr":6443514208,"@id":"c_PmapEntries_api_ms_win_security_cryptoapi_l1_1_0"}
 {"/rva":1156624,"/size":0,"/vaddr":6443607568,"@id":"c_PmapEntries_ext_ms_win_kernel32_localization_l1_1_0"}
 {"/rva":980720,"/size":0,"/vaddr":6443431664,"@id":"c_Pmap_api_ms_win_appmodel_runtime_l1_1_0"}
-{"/rva":1221664,"/size":0,"/vaddr":6443672608,"@id":"c_Pmap_ext_ms_win_security_tokenbrokerui_l1_1_0"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_appmodel_veventdispatcher_l1_1_0_VE_MaterializeApplicationActivatorNoImpersonationCachedUser"}
+{"/rva":1221568,"/size":0,"/vaddr":6443672512,"@id":"c_Pmap_ext_ms_win_security_tokenbrokerui_l1_1_0"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_appmodel_veventdispatcher_l1_1_0_VE_MaterializeApplicationActivatorNoImpersonationCachedUser"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_advapi32_registry_l1_1_0_BaseRegFlushKey"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_advapi32_shutdown_l1_1_0_InitiateSystemShutdownExW"}
 {"/rva":543648,"/size":0,"/vaddr":6442994592,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_GetSharedLocalFolder"}
@@ -175,7 +175,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_com_ole32_l1_1_3_OleSetContainedObject"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_core_storelicensing_l1_2_0_PackageRundownNotificationForStoreLicense"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_devmgmt_policy_l1_1_1_PolicyManager_GetApplicationManagementPolicy_ApplicationRestrictions"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_edputil_policy_l1_1_1_EdpUtilCreateEnterpriseContextFromEnterpriseId"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_edputil_policy_l1_1_1_EdpUtilCreateEnterpriseContextFromEnterpriseId"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_feclient_encryptedfile_l1_1_1_EdpUnprotectFile"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_feclient_encryptedfile_l1_1_1_EfsClientWriteFileWithHeaderRaw"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_dc_l1_2_0_SaveDC"}

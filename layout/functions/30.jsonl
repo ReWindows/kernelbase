@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":46768,"/size":1120,"@id":"Internal_EnumSystemLocales"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313424,"/size":64,"@id":"IsDBCSLeadByte"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799200,"/size":312,"@id":"OpenJapaneseErasKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":969712,"/size":17,"@id":"PathFindExtensionA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":969856,"/size":24,"@id":"SHMessageBoxCheckW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969728,"/size":17,"@id":"PathFindExtensionA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969872,"/size":24,"@id":"SHMessageBoxCheckW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":966144,"/size":24,"@id":"SelectStorageVolumeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544000,"/size":16,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredFree"}

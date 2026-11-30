@@ -205,10 +205,10 @@
 {"/rva":1291168,"/size":0,"/vaddr":6443742112,"@id":"c_Pmap_textinputframework"}
 {"/rva":1291152,"/size":0,"/vaddr":6443742096,"@id":"c_Pmap_timebrokerclient"}
 {"/rva":543648,"/size":0,"/vaddr":6442994592,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_GetStateVersion"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_1_WinBioGetEnrolledFactors"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_1_WinBioGetEnrolledFactors"}
 {"/rva":543680,"/size":0,"/vaddr":6442994624,"@id":"ext_ms_win_com_psmregister_l1_1_0_PsmActivateApplicationByToken"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_desktopappx_l1_1_2_RegisterDesktopAppXPackageFamily"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmpSetColorizationParameters"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_desktopappx_l1_1_2_RegisterDesktopAppXPackageFamily"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmpSetColorizationParameters"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_font_l1_1_3_CreateFontIndirectW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_0_ExtEscapeImpl"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_0_NtGdiSetUMPDSandboxState"}
@@ -231,9 +231,9 @@
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_profile_userenv_l1_1_1_DeleteAppContainerProfileWorker"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_ras_tapi32_l1_1_1_lineInitialize"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_rtcore_gdi_rgn_l1_1_0_SetRectRgn"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_rtcore_ntuser_controllernavigation_l1_1_0_ControllerNavigationEnable"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_rtcore_ntuser_controllernavigation_l1_1_0_ControllerNavigationEnable"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CSyncRootManager_CreateInstance"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_shell_shell32_l1_2_1_ILLoadFromStreamEx"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_shell_shell32_l1_2_1_ILLoadFromStreamEx"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_shell32_l1_2_2_SHGetImageList"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtGetLogInfo"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_Wwan2OpenDeviceServiceDataSession"}
