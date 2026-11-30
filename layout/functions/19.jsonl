@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":925856,"/size":480,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1542720,"/size":324,"@id":"?deserialize@fc@@YAJAEBV?$vector_nothrow@E@1@AEAUconfig@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":771168,"/size":364,"@id":"ConsoleCommitState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1566168,"/size":26840,"@id":"GetFeatureDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1566168,"/size":26844,"@id":"GetFeatureDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1285536,"/size":384,"@id":"GetRegistryExtensionFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726560,"/size":96,"@id":"GetThreadIdealProcessorEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1213764,"/size":205,"@id":"IsBrokeredCopyFileWPresent"}

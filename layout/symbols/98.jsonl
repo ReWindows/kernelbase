@@ -171,7 +171,7 @@
 {"/procedure_size":7,"/rva":1638672,"/size":7,"/vaddr":6444089616,"@id":"I_NetLogonSamLogonWithFlags"}
 {"/procedure_size":20,"/rva":1648016,"/size":20,"/vaddr":6444098960,"@id":"InitPropVariantFromInt64Vector"}
 {"/procedure_size":29,"/rva":1204448,"/size":29,"/vaddr":6443655392,"@id":"InitializeAcl#1"}
-{"/rva":1593008,"/size":5792,"/vaddr":6444043952,"@id":"IsFeatureTestReady"}
+{"/rva":1593012,"/size":5788,"/vaddr":6444043956,"@id":"IsFeatureTestReady"}
 {"/procedure_size":10,"/rva":1655520,"/size":10,"/vaddr":6444106464,"@id":"IsLanConnection"}
 {"/procedure_size":4,"/rva":1638128,"/size":4,"/vaddr":6444089072,"@id":"IsModernApp"}
 {"/procedure_size":4,"/rva":1638128,"/size":4,"/vaddr":6444089072,"@id":"IsPwrShutdownAllowed"}

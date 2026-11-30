@@ -163,7 +163,7 @@
 {"/rva":2976892,"/size":0,"/vaddr":6445427836,"@id":"Feature_WOSFixes_logged_traits"}
 {"/procedure_size":7,"/rva":1637248,"/size":7,"/vaddr":6444088192,"@id":"FwpmNetEventCreateEnumHandle0"}
 {"/procedure_size":16,"/rva":1642912,"/size":16,"/vaddr":6444093856,"@id":"GdipCreateCachedBitmap"}
-{"/rva":1566168,"/size":26840,"/vaddr":6444017112,"@id":"GetFeatureDescriptor"}
+{"/rva":1566168,"/size":26844,"/vaddr":6444017112,"@id":"GetFeatureDescriptor"}
 {"/procedure_size":7,"/rva":1637248,"/size":7,"/vaddr":6444088192,"@id":"GetIfTable2"}
 {"/procedure_size":7,"/rva":1637248,"/size":7,"/vaddr":6444088192,"@id":"GetIpNetEntry2"}
 {"/procedure_size":4,"/rva":1118336,"/size":4,"/vaddr":6443569280,"@id":"GetOpenFileNameW"}

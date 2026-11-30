@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":483104,"/size":624,"@id":"GetLocaleInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1660438,"/size":103,"@id":"GetShortPathNameW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":780576,"/size":176,"@id":"GetThreadTimes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1593008,"/size":5792,"@id":"IsFeatureTestReady"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1593012,"/size":5788,"@id":"IsFeatureTestReady"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1649744,"/size":16,"@id":"RpcEpRegisterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":960512,"/size":524,"@id":"SetUnhandledExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":964176,"/size":400,"@id":"SetupMainNlsFiles"}
