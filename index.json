@@ -2723,6 +2723,12 @@
       "first_windows": "10.0.22000.2003",
       "key": "2024689266-3729740CD370363318FA03E0CAF8E07D-1",
       "sha256": "041d7c6c47c50ea70a895f44578ac177aebbc512f300aaf8ebc84f7aac4049e7"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.22000.2057",
+      "key": "1003625677-8E8131FC88751268625CC874AA26BC66-1",
+      "sha256": "6e6eadd15a5836965c2031e1a6ac5871aac5091974df569a599fb30eed37c789"
     }
   ],
   "format": 2,
