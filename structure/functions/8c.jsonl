@@ -13,6 +13,7 @@
 {"@id":"ApplicationUserModelIdFromProductId","symbol_ids":["ApplicationUserModelIdFromProductId","PackageRelativeApplicationIdFromProductId"]}
 {"@id":"ApplyControlToken","symbol_ids":["ApplyControlToken"]}
 {"@id":"BSTR_UserSize","symbol_ids":["BSTR_UserSize","BSTR_UserSize64"]}
+{"@id":"BasepGetSecurityToPrefetchSource","symbol_ids":["BasepGetSecurityToPrefetchSource"]}
 {"@id":"BasepGetVolumeDosLetterNameFromNTName","symbol_ids":["BasepGetVolumeDosLetterNameFromNTName"]}
 {"@id":"Bcp47FindClosestLanguage","symbol_ids":["Bcp47FindClosestLanguage"]}
 {"@id":"CM_Get_Device_IDW","symbol_ids":["CM_Get_Device_IDW"]}

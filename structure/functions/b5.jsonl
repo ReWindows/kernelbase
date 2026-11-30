@@ -4,6 +4,7 @@
 {"@id":"ASN1_GetEncoderOption","symbol_ids":["ASN1_GetEncoderOption","ASN1_SetEncoderOption"]}
 {"@id":"AutoPilotGetOobeSettingsOverride","symbol_ids":["AutoPilotGetOobeSettingsOverride"]}
 {"@id":"BaseFlushAppcompatCache","symbol_ids":["BaseFlushAppcompatCache"]}
+{"@id":"BasepCopySetContextAndCheckCallback","symbol_ids":["BasepCopySetContextAndCheckCallback"]}
 {"@id":"Bcp47GetAbbreviation","symbol_ids":["Bcp47GetAbbreviation","Bcp47GetEnglishName","Bcp47GetIsoLanguageCode","Bcp47GetIsoScriptCode","Bcp47GetLanguageName","Bcp47GetLocalizedName","Bcp47GetLocalizedScript","Bcp47GetMuiForm","Bcp47GetNativeName","Bcp47GetNeutralForm","Bcp47GetNlsForm","Bcp47GetUnIsoRegionCode","Bcp47Normalize"]}
 {"@id":"BrGetPackageFullNameForBrokeredEvent","symbol_ids":["BrGetPackageFullNameForBrokeredEvent"]}
 {"@id":"CM_Get_Res_Des_Data_Size#1","symbol_ids":["CM_Get_Res_Des_Data_Size"]}

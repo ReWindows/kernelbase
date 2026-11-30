@@ -4,6 +4,7 @@
 {"@id":"ASN1BEREncZeroMultibyteString","symbol_ids":["ASN1BEREncZeroMultibyteString","ASN1DEREncZeroMultibyteString"]}
 {"@id":"AddDependencyToProcessPackageGraph_IsBetterMatch","symbol_ids":["AddDependencyToProcessPackageGraph_IsBetterMatch"]}
 {"@id":"AppXGetApplicationData","symbol_ids":["AppXGetApplicationData"]}
+{"@id":"BasepCopyAdjustChunkSize","symbol_ids":["BasepCopyAdjustChunkSize"]}
 {"@id":"CMP_Register_Notification","symbol_ids":["CMP_Register_Notification"]}
 {"@id":"CM_Get_DevNode_Registry_Property_ExW#1","symbol_ids":["CM_Get_DevNode_Registry_Property_ExW"]}
 {"@id":"ClusterGroupControl","symbol_ids":["ClusterGroupControl"]}

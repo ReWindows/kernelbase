@@ -44,7 +44,6 @@
 {"@id":"RIL_AvoidCDMASystem","symbol_ids":["RIL_AvoidCDMASystem"]}
 {"@id":"SHCreateMemStream","symbol_ids":["SHCreateMemStream"]}
 {"@id":"SHDefExtractIconW","symbol_ids":["SHDefExtractIconW"]}
-{"@id":"SampCreateDefaultUPN","symbol_ids":["SampCreateDefaultUPN"]}
 {"@id":"SetInputScope","symbol_ids":["SetInputScope"]}
 {"@id":"SetPerTcp6ConnectionEStats","symbol_ids":["SetPerTcp6ConnectionEStats"]}
 {"@id":"SetupGetBinaryField","symbol_ids":["SetupGetBinaryField","SetupGetMultiSzFieldA","SetupGetStringFieldA"]}

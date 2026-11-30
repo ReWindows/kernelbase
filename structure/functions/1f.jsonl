@@ -10,7 +10,7 @@
 {"@id":"AppModelStateManagerCleanup","symbol_ids":["AppModelStateManagerCleanup"]}
 {"@id":"BindMoniker","symbol_ids":["BindMoniker"]}
 {"@id":"Cab_CreateCabSelected","symbol_ids":["Cab_CreateCabSelected"]}
-{"@id":"CanShareFolder","symbol_ids":["CanShareFolder","WerpValidateReportKey"]}
+{"@id":"CanShareFolder","symbol_ids":["CanShareFolder","LaunchEdgeWithURLUnsafe","WerpValidateReportKey"]}
 {"@id":"ColorHLSToRGB","symbol_ids":["ColorHLSToRGB"]}
 {"@id":"ConvertGuidToStringA","symbol_ids":["ConvertGuidToStringA"]}
 {"@id":"CreateWrapFileStm","symbol_ids":["CreateWrapFileStm"]}

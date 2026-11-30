@@ -13,6 +13,7 @@
 {"@id":"AppCacheFreeIESpace","symbol_ids":["AppCacheFreeIESpace","AppCacheFreeSpace"]}
 {"@id":"ApphelpCheckRunAppEx","symbol_ids":["ApphelpCheckRunAppEx"]}
 {"@id":"BCryptQueryContextFunctionConfiguration","symbol_ids":["BCryptQueryContextFunctionConfiguration"]}
+{"@id":"BasepCopyFileExW$fin$1","symbol_ids":["BasepCopyFileExW$fin$1"]}
 {"@id":"CM_Get_DevNode_Property_ExW","symbol_ids":["CM_Get_DevNode_Property_ExW"]}
 {"@id":"CM_Get_DevNode_Status_Ex#1","symbol_ids":["CM_Get_DevNode_Status_Ex"]}
 {"@id":"CertEnumCertificateContextProperties","symbol_ids":["CertEnumCertificateContextProperties"]}
