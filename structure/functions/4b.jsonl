@@ -27,6 +27,7 @@
 {"@id":"DrawIcon","symbol_ids":["DrawIcon"]}
 {"@id":"EapHostPeerQueryCredentialInputFields","symbol_ids":["EapHostPeerQueryCredentialInputFields"]}
 {"@id":"ExistsDNTExceptionInCache","symbol_ids":["ExistsDNTExceptionInCache"]}
+{"@id":"Feature_Servicing_FsctlProcessMitigation__private_IsEnabled","symbol_ids":["Feature_Servicing_FsctlProcessMitigation__private_IsEnabled"]}
 {"@id":"FillRgn","symbol_ids":["FillRgn"]}
 {"@id":"FindAllMatchingContactsEx2","symbol_ids":["FindAllMatchingContactsEx2"]}
 {"@id":"GdipGetPenFillType","symbol_ids":["GdipGetPenFillType"]}

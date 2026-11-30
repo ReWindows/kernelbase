@@ -9,7 +9,7 @@ unsafe extern "C" {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GCryptoProvider@Common@@QEAAPEAXI@Z
 pub unsafe fn Common_CryptoProvider_scalar_deleting_destructor(this: *mut Common_CryptoProvider, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x8c65c);
+    let address = crate::resolve(0x8cc1c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Common_CryptoProvider, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -17,7 +17,7 @@ pub unsafe fn Common_CryptoProvider_scalar_deleting_destructor(this: *mut Common
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CryptoProvider@Common@@QEAA@XZ
 pub unsafe fn Common_CryptoProvider_CryptoProvider(this: *mut Common_CryptoProvider) -> () {
-    let address = crate::resolve(0x8c684);
+    let address = crate::resolve(0x8cc44);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Common_CryptoProvider) -> () = ::core::mem::transmute(address);
     f(this)
@@ -25,7 +25,7 @@ pub unsafe fn Common_CryptoProvider_CryptoProvider(this: *mut Common_CryptoProvi
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetDigest@CryptoProvider@Common@@QEAAJPEAUCOMMON_BYTES@2@@Z
 pub unsafe fn Common_CryptoProvider_GetDigest(this: *mut Common_CryptoProvider, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8c704);
+    let address = crate::resolve(0x8ccc4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Common_CryptoProvider, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -33,7 +33,7 @@ pub unsafe fn Common_CryptoProvider_GetDigest(this: *mut Common_CryptoProvider, 
 
 /// Method | PDB Internal | ABI __cdecl | ?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z
 pub unsafe fn Common_CryptoProvider_DigestData(this: *mut Common_CryptoProvider, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8c7dc);
+    let address = crate::resolve(0x8cd9c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Common_CryptoProvider, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -41,7 +41,7 @@ pub unsafe fn Common_CryptoProvider_DigestData(this: *mut Common_CryptoProvider,
 
 /// Method | PDB Internal | ABI __cdecl | ?StartDigest@CryptoProvider@Common@@QEAAJXZ
 pub unsafe fn Common_CryptoProvider_StartDigest(this: *mut Common_CryptoProvider) -> i32 {
-    let address = crate::resolve(0x8c81c);
+    let address = crate::resolve(0x8cddc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Common_CryptoProvider) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -49,7 +49,7 @@ pub unsafe fn Common_CryptoProvider_StartDigest(this: *mut Common_CryptoProvider
 
 /// Method | PDB Internal | ABI __cdecl | ?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z
 pub unsafe fn Common_CryptoProvider_Create(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8c930);
+    let address = crate::resolve(0x8cef0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -57,7 +57,7 @@ pub unsafe fn Common_CryptoProvider_Create(p0: *mut ::core::ffi::c_void) -> i32 
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_EProcessCreationTraceProvider@@UEAAPEAXI@Z
 pub unsafe fn ProcessCreationTraceProvider_vector_deleting_destructor(this: *mut ProcessCreationTraceProvider, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x119a80);
+    let address = crate::resolve(0x119ca0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProcessCreationTraceProvider, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -65,7 +65,7 @@ pub unsafe fn ProcessCreationTraceProvider_vector_deleting_destructor(this: *mut
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GProcessCreationTraceProvider@@UEAAPEAXI@Z
 pub unsafe fn ProcessCreationTraceProvider_scalar_deleting_destructor(this: *mut ProcessCreationTraceProvider, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x119a80);
+    let address = crate::resolve(0x119ca0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProcessCreationTraceProvider, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
