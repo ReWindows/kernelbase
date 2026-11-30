@@ -61,3 +61,4 @@
 {"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append","symbol_ids":["`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"]}
 {"@id":"acmStreamConvert","symbol_ids":["acmStreamConvert","acmStreamPrepareHeader","acmStreamUnprepareHeader"]}
 {"@id":"waveOutSetVolume","symbol_ids":["waveOutSetVolume"]}
+{"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"]}
