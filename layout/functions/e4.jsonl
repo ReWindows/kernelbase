@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1022608,"/size":36,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1022704,"/size":36,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6208,"/size":726,"@id":"?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449144,"/size":152,"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1109424,"/size":32,"@id":"FwGetProfileIndexFromProfileType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1109520,"/size":32,"@id":"FwGetProfileIndexFromProfileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496832,"/size":16,"@id":"GetCommandLineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108704,"/size":304,"@id":"GetConsoleOutputCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487392,"/size":32,"@id":"GetVolumePathNameW"}
@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":494992,"/size":144,"@id":"LockFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477584,"/size":64,"@id":"PathAppendW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486880,"/size":512,"@id":"PeekNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1054352,"/size":96,"@id":"QueryVirtualMemoryInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808064,"/size":64,"@id":"StrCpyNXA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808736,"/size":192,"@id":"StrRStrIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599232,"/size":128,"@id":"TlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1110576,"/size":32,"@id":"WebCrypto_GenerateIEKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054448,"/size":96,"@id":"QueryVirtualMemoryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808160,"/size":64,"@id":"StrCpyNXA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808832,"/size":192,"@id":"StrRStrIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599328,"/size":128,"@id":"TlsGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1110672,"/size":32,"@id":"WebCrypto_GenerateIEKey"}
