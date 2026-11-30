@@ -59,7 +59,7 @@
 {"/rva":1634456,"/size":0,"/vaddr":6444085400,"@id":"??_C@_15BCIMANDB@?$AG4?$AG1?$AA?$AA@"}
 {"/rva":1633288,"/size":0,"/vaddr":6444084232,"@id":"??_C@_15DBJPIGPN@?$AG?$CK?$AG?9?$AA?$AA@"}
 {"/rva":1632744,"/size":0,"/vaddr":6444083688,"@id":"??_C@_15IKHDNLEF@?$AAS?$AAv?$AA?$AA@"}
-{"/rva":814880,"/size":0,"/vaddr":6443265824,"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
+{"/rva":812976,"/size":0,"/vaddr":6443263920,"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
 {"/rva":89808,"/size":144,"/vaddr":6442540752,"@id":"?FindSchemeW@@YAPEBGPEBGPEAKH@Z"}
 {"/rva":15364,"/size":312,"/vaddr":6442466308,"@id":"?GetPublisherRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/rva":499568,"/size":0,"/vaddr":6442950512,"@id":"?NcaGetEvidenceCollectorResult@@YAKPEAXW4NCA_EVCOLLECTOR_@@KKPEAH@Z"}
@@ -71,7 +71,7 @@
 {"/rva":1739946,"/size":0,"/vaddr":6444190890,"@id":"GetCurrentProcessorNumber"}
 {"/rva":333872,"/size":1104,"/vaddr":6442784816,"@id":"Internal_EnumUILanguages"}
 {"/rva":494084,"/size":0,"/vaddr":6442945028,"@id":"IsBasepFreeAppCompatDataPresent"}
-{"/rva":814832,"/size":48,"/vaddr":6443265776,"@id":"MFCreateVideoMixerAndPresenter"}
+{"/rva":814880,"/size":160,"/vaddr":6443265824,"@id":"MFCreateVideoMixerAndPresenter"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"MFInitMediaTypeFromVideoInfoHeader2"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"MFIsContentProtectionDeviceSupported"}
 {"/rva":649456,"/size":212,"/vaddr":6443100400,"@id":"NlsUpdateSystemLocale"}

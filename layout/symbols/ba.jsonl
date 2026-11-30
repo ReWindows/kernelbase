@@ -66,7 +66,7 @@
 {"/rva":198048,"/size":0,"/vaddr":6442648992,"@id":"AppContainerFreeMemory"}
 {"/rva":282564,"/size":204,"/vaddr":6442733508,"@id":"BasepProcessNameGrafting"}
 {"/rva":771280,"/size":48,"/vaddr":6443222224,"@id":"BasepUnicodeStringToOemSize"}
-{"/rva":814240,"/size":32,"/vaddr":6443265184,"@id":"CreateDUIWrapperEx"}
+{"/rva":814288,"/size":32,"/vaddr":6443265232,"@id":"CreateDUIWrapperEx"}
 {"/rva":444656,"/size":512,"/vaddr":6442895600,"@id":"CreateRestrictedToken"}
 {"/rva":370304,"/size":208,"/vaddr":6442821248,"@id":"DuplicateTokenEx"}
 {"/rva":16880,"/size":164,"/vaddr":6442467824,"@id":"GetHivePath"}

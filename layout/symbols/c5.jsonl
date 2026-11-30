@@ -63,8 +63,8 @@
 {"/rva":762868,"/size":276,"/vaddr":6443213812,"@id":"BasepTrackDataFileHandle"}
 {"/rva":406912,"/size":84,"/vaddr":6442857856,"@id":"ClassesEnumTableInitFn"}
 {"/rva":233600,"/size":112,"/vaddr":6442684544,"@id":"CompareStringOrdinal"}
-{"/rva":813808,"/size":432,"/vaddr":6443264752,"@id":"CoreUICallCreateEndpointHost"}
-{"/rva":813408,"/size":0,"/vaddr":6443264352,"@id":"GetClassInfoForCurrentUser"}
+{"/rva":813856,"/size":432,"/vaddr":6443264800,"@id":"CoreUICallCreateEndpointHost"}
+{"/rva":813456,"/size":0,"/vaddr":6443264400,"@id":"GetClassInfoForCurrentUser"}
 {"/rva":435280,"/size":32,"/vaddr":6442886224,"@id":"GetEnabledXStateFeatures"}
 {"/rva":624656,"/size":168,"/vaddr":6443075600,"@id":"GetFullPath"}
 {"/rva":609104,"/size":80,"/vaddr":6443060048,"@id":"GetPreviousFgPolicyRefreshInfoInternal"}

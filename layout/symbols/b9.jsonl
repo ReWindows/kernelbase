@@ -68,7 +68,7 @@
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"FaxGetLoggingCategoriesW"}
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"FaxGetPortExA"}
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"FaxSetLoggingCategoriesA"}
-{"/rva":813408,"/size":0,"/vaddr":6443264352,"@id":"GetSimpleTableDispenser"}
+{"/rva":813456,"/size":0,"/vaddr":6443264400,"@id":"GetSimpleTableDispenser"}
 {"/rva":111868,"/size":44,"/vaddr":6442562812,"@id":"GetSystemLocaleHashNode"}
 {"/rva":499024,"/size":0,"/vaddr":6442949968,"@id":"IndexedDB_BrowserQuota_DeleteWebsiteDatabases"}
 {"/rva":1747680,"/size":0,"/vaddr":6444198624,"@id":"InterlockedFlushSList"}

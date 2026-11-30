@@ -58,7 +58,7 @@
 {"/rva":608768,"/size":128,"/vaddr":6443059712,"@id":"GetGPOListInternalA"}
 {"/rva":327584,"/size":300,"/vaddr":6442778528,"@id":"GetStringTypeW"}
 {"/rva":337840,"/size":160,"/vaddr":6442788784,"@id":"GetTimeZoneInformationForYear"}
-{"/rva":813408,"/size":32,"/vaddr":6443264352,"@id":"GetTrkSvrObject"}
+{"/rva":813456,"/size":32,"/vaddr":6443264400,"@id":"GetTrkSvrObject"}
 {"/rva":499024,"/size":0,"/vaddr":6442949968,"@id":"IpcSetGlobalProperty"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"MFWrapSocket"}
 {"/rva":1803776,"/size":0,"/vaddr":6444254720,"@id":"PerfEventProviderRegistered"}

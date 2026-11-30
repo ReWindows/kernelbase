@@ -74,7 +74,7 @@
 {"/rva":856592,"/size":0,"/vaddr":6443307536,"@id":"KnownAuthoritiesAndDomains"}
 {"/rva":816912,"/size":0,"/vaddr":6443267856,"@id":"NgcRefreshLockData"}
 {"/rva":816912,"/size":0,"/vaddr":6443267856,"@id":"NgcSignWithUserIdKeySilent"}
-{"/rva":817920,"/size":32,"/vaddr":6443268864,"@id":"PSPropertyBag_ReadSHORT"}
+{"/rva":817872,"/size":32,"/vaddr":6443268816,"@id":"PSPropertyBag_ReadSHORT"}
 {"/rva":1804264,"/size":0,"/vaddr":6444255208,"@id":"PerfProviderLock"}
 {"/rva":476812,"/size":100,"/vaddr":6442927756,"@id":"PerfpValidateMachineName"}
 {"/rva":210272,"/size":764,"/vaddr":6442661216,"@id":"RegEnumKeyExA"}

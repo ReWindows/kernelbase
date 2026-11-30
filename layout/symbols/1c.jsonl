@@ -56,7 +56,7 @@
 {"/rva":30860,"/size":1224,"/vaddr":6442481804,"@id":"BasepBuildPackageSecurityDescriptor"}
 {"/rva":771232,"/size":48,"/vaddr":6443222176,"@id":"BasepUnicodeStringToAnsiSize"}
 {"/rva":429888,"/size":608,"/vaddr":6442880832,"@id":"GetTempFileNameW"}
-{"/rva":814368,"/size":0,"/vaddr":6443265312,"@id":"GetThemeHandle"}
+{"/rva":814416,"/size":0,"/vaddr":6443265360,"@id":"GetThemeHandle"}
 {"/rva":1801136,"/size":0,"/vaddr":6444252080,"@id":"IoStatusRegChange"}
 {"/rva":451808,"/size":0,"/vaddr":6442902752,"@id":"IsNotifySuspended"}
 {"/rva":488068,"/size":0,"/vaddr":6442939012,"@id":"IsWerUnregisterRuntimeExceptionModuleWorkerPresent"}

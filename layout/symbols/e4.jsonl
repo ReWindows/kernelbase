@@ -86,7 +86,7 @@
 {"/rva":367952,"/size":192,"/vaddr":6442818896,"@id":"StrRStrIW"}
 {"/rva":496096,"/size":128,"/vaddr":6442947040,"@id":"TlsGetValue"}
 {"/rva":1060604,"/size":0,"/vaddr":6443511548,"@id":"UIA_SpreadsheetItemPatternId"}
-{"/rva":814688,"/size":144,"/vaddr":6443265632,"@id":"WebCrypto_GenerateIEKey"}
+{"/rva":814736,"/size":144,"/vaddr":6443265680,"@id":"WebCrypto_GenerateIEKey"}
 {"/rva":832360,"/size":0,"/vaddr":6443283304,"@id":"__imp_CsrClientConnectToServer"}
 {"/rva":1859880,"/size":0,"/vaddr":6444310824,"@id":"__imp_EfsClientDecryptFile"}
 {"/rva":827512,"/size":0,"/vaddr":6443278456,"@id":"__imp_RtlCreateBoundaryDescriptor"}

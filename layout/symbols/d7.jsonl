@@ -53,7 +53,7 @@
 {"/rva":247156,"/size":112,"/vaddr":6442698100,"@id":"?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z"}
 {"/rva":1061760,"/size":0,"/vaddr":6443512704,"@id":"AnnotationType_Footnote"}
 {"/rva":361152,"/size":144,"/vaddr":6442812096,"@id":"BasepTpIoCallback"}
-{"/rva":813264,"/size":0,"/vaddr":6443264208,"@id":"ComPlusEnableRemoteAccess"}
+{"/rva":813312,"/size":0,"/vaddr":6443264256,"@id":"ComPlusEnableRemoteAccess"}
 {"/rva":434864,"/size":48,"/vaddr":6442885808,"@id":"CreateThreadpoolCleanupGroup"}
 {"/rva":458432,"/size":0,"/vaddr":6442909376,"@id":"DSFreeString"}
 {"/rva":316064,"/size":48,"/vaddr":6442767008,"@id":"EnumTableGetRootState"}

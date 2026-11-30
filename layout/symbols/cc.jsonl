@@ -77,7 +77,7 @@
 {"/rva":650812,"/size":128,"/vaddr":6443101756,"@id":"SetCurrentUserRegValue"}
 {"/rva":498880,"/size":16,"/vaddr":6442949824,"@id":"SfpInstallCatalog"}
 {"/rva":94992,"/size":128,"/vaddr":6442545936,"@id":"StrStrIW"}
-{"/rva":813264,"/size":16,"/vaddr":6443264208,"@id":"SysprepComplus2"}
+{"/rva":813312,"/size":16,"/vaddr":6443264256,"@id":"SysprepComplus2"}
 {"/rva":781328,"/size":208,"/vaddr":6443232272,"@id":"TransmitCommChar"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"UnregisterServerForPMP"}
 {"/rva":1860304,"/size":0,"/vaddr":6444311248,"@id":"__imp_BasepSetFileEncryptionCompression"}

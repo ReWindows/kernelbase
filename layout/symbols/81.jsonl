@@ -70,7 +70,7 @@
 {"/rva":412720,"/size":64,"/vaddr":6442863664,"@id":"GetUserPreferredUILanguages"}
 {"/rva":499024,"/size":0,"/vaddr":6442949968,"@id":"IpcCloseHandle"}
 {"/rva":488868,"/size":0,"/vaddr":6442939812,"@id":"IsLeaveCriticalPolicySectionInternalWorkerPresent"}
-{"/rva":814400,"/size":32,"/vaddr":6443265344,"@id":"IsPalette"}
+{"/rva":814448,"/size":32,"/vaddr":6443265392,"@id":"IsPalette"}
 {"/rva":363088,"/size":48,"/vaddr":6442814032,"@id":"IsValidSid"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"MFCreateContentProtectionDevice"}
 {"/rva":679392,"/size":284,"/vaddr":6443130336,"@id":"NotifyRedirectedStringChange"}

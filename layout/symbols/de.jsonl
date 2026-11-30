@@ -73,7 +73,7 @@
 {"/rva":1061204,"/size":0,"/vaddr":6443512148,"@id":"UIA_IsVirtualizedItemPatternAvailablePropertyId"}
 {"/rva":1060608,"/size":0,"/vaddr":6443511552,"@id":"UIA_TransformPattern2Id"}
 {"/rva":1060700,"/size":0,"/vaddr":6443511644,"@id":"UIA_Window_WindowClosedEventId"}
-{"/rva":814480,"/size":112,"/vaddr":6443265424,"@id":"UnicodeToMultiByte"}
+{"/rva":814528,"/size":112,"/vaddr":6443265472,"@id":"UnicodeToMultiByte"}
 {"/rva":637520,"/size":48,"/vaddr":6443088464,"@id":"UrlCombineA"}
 {"/rva":823632,"/size":0,"/vaddr":6443274576,"@id":"WTSOpenServerExA"}
 {"/rva":1860952,"/size":0,"/vaddr":6444311896,"@id":"__imp_DsMakePasswordCredentialsWWorker"}

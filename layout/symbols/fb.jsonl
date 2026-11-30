@@ -78,7 +78,7 @@
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"MFCreateEventQueue"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"MFCreateTransformWrapper"}
 {"/rva":689024,"/size":264,"/vaddr":6443139968,"@id":"MinSortFindString"}
-{"/rva":817632,"/size":288,"/vaddr":6443268576,"@id":"PSPropertyBag_ReadRECTL"}
+{"/rva":817632,"/size":240,"/vaddr":6443268576,"@id":"PSPropertyBag_ReadRECTL"}
 {"/rva":475476,"/size":140,"/vaddr":6442926420,"@id":"PerfpReplyNotification"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"RtwqStartup"}
 {"/rva":438096,"/size":64,"/vaddr":6442889040,"@id":"SetConsoleTextAttribute"}

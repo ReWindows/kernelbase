@@ -61,7 +61,7 @@
 {"/rva":498832,"/size":0,"/vaddr":6442949776,"@id":"?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z"}
 {"/rva":1797376,"/size":0,"/vaddr":6444248320,"@id":"BaseHeap"}
 {"/rva":393536,"/size":0,"/vaddr":6442844480,"@id":"FlushInstructionCache"}
-{"/rva":813472,"/size":176,"/vaddr":6443264416,"@id":"GetDefaultPartitionForSid"}
+{"/rva":813520,"/size":176,"/vaddr":6443264464,"@id":"GetDefaultPartitionForSid"}
 {"/rva":436064,"/size":112,"/vaddr":6442887008,"@id":"GetPackagePropertyString"}
 {"/rva":412352,"/size":80,"/vaddr":6442863296,"@id":"GetTimeFormatEx"}
 {"/rva":486656,"/size":84,"/vaddr":6442937600,"@id":"IsQuirkIsEnabledWorkerPresent"}

@@ -76,7 +76,7 @@
 {"/rva":499520,"/size":0,"/vaddr":6442950464,"@id":"GetZoneFromUriPrivate"}
 {"/rva":499520,"/size":0,"/vaddr":6442950464,"@id":"GetZoneFromUrlPrivateForWebPlatform"}
 {"/rva":451808,"/size":0,"/vaddr":6442902752,"@id":"HDC_UserMarshal"}
-{"/rva":813680,"/size":32,"/vaddr":6443264624,"@id":"InstantiateComponentFromPackage"}
+{"/rva":813728,"/size":32,"/vaddr":6443264672,"@id":"InstantiateComponentFromPackage"}
 {"/rva":631536,"/size":32,"/vaddr":6443082480,"@id":"IsCharCntrlW"}
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"PathComparePaths"}
 {"/rva":400128,"/size":120,"/vaddr":6442851072,"@id":"PerfStartProviderEx"}

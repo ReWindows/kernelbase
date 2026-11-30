@@ -62,7 +62,7 @@
 {"/rva":1795032,"/size":0,"/vaddr":6444245976,"@id":"?perMachineSidNameMappingsRegistryLocation@@3UCOMMON_STRING@Common@@A"}
 {"/rva":63076,"/size":1028,"/vaddr":6442514020,"@id":"BaseDllFormatMessage"}
 {"/rva":1797736,"/size":0,"/vaddr":6444248680,"@id":"BasepFiberCookie"}
-{"/rva":813344,"/size":0,"/vaddr":6443264288,"@id":"CheckMemoryGates"}
+{"/rva":813392,"/size":0,"/vaddr":6443264336,"@id":"CheckMemoryGates"}
 {"/rva":228136,"/size":168,"/vaddr":6442679080,"@id":"ClosePredefinedHandle"}
 {"/rva":1732888,"/size":0,"/vaddr":6444183832,"@id":"CloseThreadpoolIo"}
 {"/rva":358464,"/size":304,"/vaddr":6442809408,"@id":"GetModuleFileNameA"}

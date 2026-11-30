@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":228872,"/size":400,"@id":"?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SA?BJPEBGKPEAPEAGPEAIPEAK12@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729312,"/size":160,"@id":"?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49348,"/size":124,"@id":"BaseNlsThreadCleanup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813776,"/size":32,"@id":"CoreUICallCreateConversationHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813824,"/size":32,"@id":"CoreUICallCreateConversationHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274672,"/size":108,"@id":"DuplicateHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470032,"/size":16,"@id":"GetAdjustObjectAttributesForPrivateNamespaceRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81872,"/size":180,"@id":"PathCchAddBackslashEx"}

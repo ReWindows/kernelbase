@@ -73,7 +73,7 @@
 {"/rva":816912,"/size":0,"/vaddr":6443267856,"@id":"NgcCreateContainerSilent"}
 {"/rva":681256,"/size":144,"/vaddr":6443132200,"@id":"NlsCreateDataFile"}
 {"/rva":483036,"/size":12,"/vaddr":6442933980,"@id":"NtTerminateProcess"}
-{"/rva":813344,"/size":32,"/vaddr":6443264288,"@id":"PartitionAccessCheck"}
+{"/rva":813392,"/size":32,"/vaddr":6443264336,"@id":"PartitionAccessCheck"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"PropVariantToStream"}
 {"/rva":438160,"/size":176,"/vaddr":6442889104,"@id":"ReadFileScatter"}
 {"/rva":456000,"/size":64,"/vaddr":6442906944,"@id":"SetProcessPriorityBoost"}

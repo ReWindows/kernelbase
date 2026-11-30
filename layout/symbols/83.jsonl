@@ -64,7 +64,7 @@
 {"/rva":426512,"/size":192,"/vaddr":6442877456,"@id":"BasepSetProcessPriorities"}
 {"/rva":450096,"/size":0,"/vaddr":6442901040,"@id":"CalculateAspectRatio"}
 {"/rva":102544,"/size":112,"/vaddr":6442553488,"@id":"CharUpperBuffW"}
-{"/rva":814368,"/size":0,"/vaddr":6443265312,"@id":"CreateDUIWrapper"}
+{"/rva":814416,"/size":0,"/vaddr":6443265360,"@id":"CreateDUIWrapper"}
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"FaxGetPersonalCoverPagesOption"}
 {"/rva":815360,"/size":0,"/vaddr":6443266304,"@id":"FaxGetSenderInformation"}
 {"/rva":256800,"/size":192,"/vaddr":6442707744,"@id":"GetApplicationUserModelId"}

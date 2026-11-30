@@ -61,7 +61,7 @@
 {"/rva":1798180,"/size":0,"/vaddr":6444249124,"@id":"BaseDataFileHandleTableElementCount"}
 {"/rva":324144,"/size":248,"/vaddr":6442775088,"@id":"BaseRegGetUserPrefixLength"}
 {"/rva":268384,"/size":304,"/vaddr":6442719328,"@id":"CopyFile2"}
-{"/rva":813264,"/size":0,"/vaddr":6443264208,"@id":"DestroyComRegDBWriter"}
+{"/rva":813312,"/size":0,"/vaddr":6443264256,"@id":"DestroyComRegDBWriter"}
 {"/rva":777120,"/size":224,"/vaddr":6443228064,"@id":"GetCommMask"}
 {"/rva":489984,"/size":0,"/vaddr":6442940928,"@id":"IsDsCrackNamesWWorkerPresent"}
 {"/rva":484340,"/size":0,"/vaddr":6442935284,"@id":"IsRemoteRegEnumValueWrapperPresent"}

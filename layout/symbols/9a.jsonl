@@ -64,7 +64,7 @@
 {"/rva":850952,"/size":0,"/vaddr":6443301896,"@id":"??_C@_1CG@MKABJPAC@?$AAO?$AAS?$AAM?$AAa?$AAx?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AAT?$AAe?$AAs?$AAt?$AAe?$AAd?$AA?$AA@"}
 {"/rva":1631288,"/size":0,"/vaddr":6444082232,"@id":"??_C@_1M@IAHIEPHJ@?$AA6?$AA5?$AA0?$AA0?$AA0?$AA?$AA@"}
 {"/rva":1623832,"/size":0,"/vaddr":6444074776,"@id":"??_C@_1M@KELOCDOM@?$AAc?$AAo?$AAm?$AA5?$AA?4?$AA?$AA@"}
-{"/rva":813232,"/size":32,"/vaddr":6443264176,"@id":"?GetObjectContext@@YAJPEAPEAUIObjectContext@@@Z"}
+{"/rva":813280,"/size":32,"/vaddr":6443264224,"@id":"?GetObjectContext@@YAJPEAPEAUIObjectContext@@@Z"}
 {"/rva":726268,"/size":96,"/vaddr":6443177212,"@id":"?LogWriteSettingError@Logging@@SAJJ@Z"}
 {"/rva":701200,"/size":172,"/vaddr":6443152144,"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z"}
 {"/rva":1804320,"/size":0,"/vaddr":6444255264,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ@4PAGA"}

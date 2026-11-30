@@ -62,7 +62,7 @@
 {"/rva":387184,"/size":44,"/vaddr":6442838128,"@id":"EnumResourceNamesExW"}
 {"/rva":358352,"/size":112,"/vaddr":6442809296,"@id":"FlsSetValue"}
 {"/rva":736864,"/size":32,"/vaddr":6443187808,"@id":"GetPackageApplicationContext"}
-{"/rva":813648,"/size":32,"/vaddr":6443264592,"@id":"GetServerForPMP"}
+{"/rva":813696,"/size":32,"/vaddr":6443264640,"@id":"GetServerForPMP"}
 {"/rva":458432,"/size":0,"/vaddr":6442909376,"@id":"IndexedDB_BrowserQuota_DomainSpaceConsumptionArrayFree"}
 {"/rva":427088,"/size":112,"/vaddr":6442878032,"@id":"SetSecurityAccessMask"}
 {"/rva":1762138,"/size":0,"/vaddr":6444213082,"@id":"SetThreadpoolWait"}

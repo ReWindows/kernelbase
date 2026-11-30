@@ -55,7 +55,7 @@
 {"/rva":458432,"/size":0,"/vaddr":6442909376,"@id":"?NdrProxyForwardingFunction14@@YAXXZ"}
 {"/rva":196780,"/size":132,"/vaddr":6442647724,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/rva":243628,"/size":92,"/vaddr":6442694572,"@id":"?VerifyPackageFullName@Internal@ARI@@YAJPEBG@Z"}
-{"/rva":813376,"/size":0,"/vaddr":6443264320,"@id":"CGMIsAdministrator"}
+{"/rva":813424,"/size":0,"/vaddr":6443264368,"@id":"CGMIsAdministrator"}
 {"/rva":367712,"/size":240,"/vaddr":6442818656,"@id":"CharUpperBuffA"}
 {"/rva":499520,"/size":0,"/vaddr":6442950464,"@id":"CoInternetGetBrowserEmulationState"}
 {"/rva":625088,"/size":3408,"/vaddr":6443076032,"@id":"CreateDirectoryExW"}

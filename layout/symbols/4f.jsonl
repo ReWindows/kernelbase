@@ -67,7 +67,7 @@
 {"/rva":1791104,"/size":0,"/vaddr":6444242048,"@id":"?g_SbCachedModuleTable_GetFileVersion@@3U_SWITCHBRANCH_CACHED_MODULE_TABLE@@A"}
 {"/rva":49348,"/size":124,"/vaddr":6442500292,"@id":"BaseNlsThreadCleanup"}
 {"/rva":499520,"/size":0,"/vaddr":6442950464,"@id":"CoInternetSetBrowserUserAgentMode"}
-{"/rva":813776,"/size":32,"/vaddr":6443264720,"@id":"CoreUICallCreateConversationHost"}
+{"/rva":813824,"/size":32,"/vaddr":6443264768,"@id":"CoreUICallCreateConversationHost"}
 {"/rva":274672,"/size":108,"/vaddr":6442725616,"@id":"DuplicateHandle"}
 {"/rva":1798816,"/size":0,"/vaddr":6444249760,"@id":"ExeNameLength"}
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"FaxGetLoggingCategoriesA"}

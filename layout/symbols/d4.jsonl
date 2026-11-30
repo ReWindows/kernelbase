@@ -60,7 +60,7 @@
 {"/rva":1641344,"/size":0,"/vaddr":6444092288,"@id":"??_C@_1CE@MMAEDKDD@?$AAa?$AAb?$AAc?$AA_?$AA1?$AA2?$AA3?$AA4?$AA5?$AA6?$AA7?$AA8?$AA9?$AA0?$AAa?$AAb?$AAc?$AA?$AA@"}
 {"/rva":499568,"/size":0,"/vaddr":6442950512,"@id":"?HotPlugSafeRemovalNotificationW@@YAKPEAUHWND__@@PEAUHINSTANCE__@@PEBGH@Z"}
 {"/rva":496976,"/size":16,"/vaddr":6442947920,"@id":"?SbFilterProcedure_Registry@@YAPEAXPEAX@Z"}
-{"/rva":813264,"/size":0,"/vaddr":6443264208,"@id":"?UpdateFromAppChange@@YAJPEAUISimpleTableDispenser@@PEAUISimpleTableWrite@@@Z"}
+{"/rva":813312,"/size":0,"/vaddr":6443264256,"@id":"?UpdateFromAppChange@@YAJPEAUISimpleTableDispenser@@PEAUISimpleTableWrite@@@Z"}
 {"/rva":166568,"/size":408,"/vaddr":6442617512,"@id":"BasepGetVolumeNameForVolumeMountPoint"}
 {"/rva":499520,"/size":0,"/vaddr":6442950464,"@id":"CreateSyncMetadataStoreInstance"}
 {"/rva":461056,"/size":112,"/vaddr":6442912000,"@id":"EnumUILanguagesProcW"}

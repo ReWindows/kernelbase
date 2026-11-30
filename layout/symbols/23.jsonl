@@ -59,7 +59,7 @@
 {"/rva":499568,"/size":0,"/vaddr":6442950512,"@id":"?NcaGetConfig@@YAKPEAXW4NCA_CONFIG_@@0PEAK@Z"}
 {"/rva":1074816,"/size":0,"/vaddr":6443525760,"@id":"AppModelRuntimeAppIntegrityInfrastructureFailure"}
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"FaxConnectFaxServerW"}
-{"/rva":813408,"/size":0,"/vaddr":6443264352,"@id":"GetCatalogObject"}
+{"/rva":813456,"/size":0,"/vaddr":6443264400,"@id":"GetCatalogObject"}
 {"/rva":451808,"/size":0,"/vaddr":6442902752,"@id":"GetImmersiveColorFromColorSetEx"}
 {"/rva":24896,"/size":48,"/vaddr":6442475840,"@id":"GetIntegratedDisplaySizeWNFCallback"}
 {"/rva":493492,"/size":0,"/vaddr":6442944436,"@id":"IsTermsrvOpenRegEntryPresent"}

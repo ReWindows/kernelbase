@@ -48,7 +48,7 @@
 {"/rva":244948,"/size":124,"/vaddr":6442695892,"@id":"?ValidateSettingNameInAtom@SettingValidator@@SA?BJPEBG@Z"}
 {"/rva":445920,"/size":48,"/vaddr":6442896864,"@id":"CancelWaitableTimer"}
 {"/rva":499520,"/size":0,"/vaddr":6442950464,"@id":"ClearSessionBasedEmulationData"}
-{"/rva":813264,"/size":0,"/vaddr":6443264208,"@id":"ComPlusEnablePartitions"}
+{"/rva":813312,"/size":0,"/vaddr":6443264256,"@id":"ComPlusEnablePartitions"}
 {"/rva":499568,"/size":0,"/vaddr":6442950512,"@id":"EfsClientReadFileRaw"}
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"FaxGetJobW"}
 {"/rva":379376,"/size":112,"/vaddr":6442830320,"@id":"FindActCtxSectionStringW"}

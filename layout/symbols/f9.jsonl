@@ -72,7 +72,7 @@
 {"/rva":646516,"/size":188,"/vaddr":6443097460,"@id":"GetLanguageName"}
 {"/rva":816912,"/size":0,"/vaddr":6443267856,"@id":"HMKDGetHmacStatus"}
 {"/rva":1798840,"/size":0,"/vaddr":6444249784,"@id":"HandlerList"}
-{"/rva":814368,"/size":32,"/vaddr":6443265312,"@id":"HrSysAllocString"}
+{"/rva":814416,"/size":32,"/vaddr":6443265360,"@id":"HrSysAllocString"}
 {"/rva":173856,"/size":256,"/vaddr":6442624800,"@id":"IsValidCodePage"}
 {"/rva":361344,"/size":656,"/vaddr":6442812288,"@id":"LocalReAlloc"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"MFCopyStreamMetadata"}

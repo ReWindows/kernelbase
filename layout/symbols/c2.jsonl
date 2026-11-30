@@ -51,7 +51,7 @@
 {"/rva":1628000,"/size":0,"/vaddr":6444078944,"@id":"??_C@_17HHNFGGOB@?$AAf?$AAt?$AAp?$AA?$AA@"}
 {"/rva":847024,"/size":0,"/vaddr":6443297968,"@id":"??_C@_1IK@FBEHNJAF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":1641264,"/size":0,"/vaddr":6444092208,"@id":"??_C@_1M@CDOFHCHO@?$AAa?$AAr?$AAm?$AA6?$AA4?$AA?$AA@"}
-{"/rva":813312,"/size":32,"/vaddr":6443264256,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
+{"/rva":813360,"/size":32,"/vaddr":6443264304,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
 {"/rva":370112,"/size":144,"/vaddr":6442821056,"@id":"AccessCheckByType"}
 {"/rva":481104,"/size":80,"/vaddr":6442932048,"@id":"AddAccessAllowedObjectAce"}
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"EdpAuditHarden"}

@@ -58,7 +58,7 @@
 {"/rva":847600,"/size":0,"/vaddr":6443298544,"@id":"??_C@_1BK@IFIBOCJE@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
 {"/rva":847232,"/size":0,"/vaddr":6443298176,"@id":"??_C@_1HO@DBAHBFNF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc@"}
 {"/rva":732736,"/size":160,"/vaddr":6443183680,"@id":"?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z"}
-{"/rva":813376,"/size":32,"/vaddr":6443264320,"@id":"ComPlusRemoteAccessEnabled"}
+{"/rva":813424,"/size":32,"/vaddr":6443264368,"@id":"ComPlusRemoteAccessEnabled"}
 {"/rva":499024,"/size":0,"/vaddr":6442949968,"@id":"CreateIUrlReputationSolution2"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"FhServiceMigrationStarting"}
 {"/rva":331264,"/size":1072,"/vaddr":6442782208,"@id":"GetPhysicallyInstalledSystemMemory"}

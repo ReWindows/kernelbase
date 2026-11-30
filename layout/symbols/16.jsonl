@@ -71,7 +71,7 @@
 {"/rva":336268,"/size":436,"/vaddr":6442787212,"@id":"EnumProcessModulesInternal"}
 {"/rva":314704,"/size":52,"/vaddr":6442765648,"@id":"EnumStateDestroy"}
 {"/rva":106752,"/size":528,"/vaddr":6442557696,"@id":"GetSortNode"}
-{"/rva":814368,"/size":0,"/vaddr":6443265312,"@id":"HStrDup"}
+{"/rva":814416,"/size":0,"/vaddr":6443265360,"@id":"HStrDup"}
 {"/rva":485220,"/size":0,"/vaddr":6442936164,"@id":"IsBaseInitAppcompatCacheSupportWorkerPresent"}
 {"/rva":494084,"/size":0,"/vaddr":6442945028,"@id":"IsBaseWriteErrorElevationRequiredEventPresent"}
 {"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"MFCreateRemoteDesktopPlugin"}
