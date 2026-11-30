@@ -149,7 +149,7 @@
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"WTHelperIsChainedToMicrosoft"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WcmDeprovisionCapability"}
 {"/rva":23948,"/size":324,"/vaddr":6442474892,"@id":"WerpUnregisterRuntimeExceptionModule"}
-{"/rva":2482520,"/size":0,"/vaddr":6444933464,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUhvxfirgbUorxvmhrmtUhkxzooUoryUyfrowPxorvmgPfnUlyquivUznwGEUhgwzucOlyq@spcall_client_um"}
+{"/rva":2482584,"/size":0,"/vaddr":6444933528,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUhvxfirgbUorxvmhrmtUhkxzooUoryUyfrowPxorvmgPfnUlyquivUznwGEUhgwzucOlyq@spcall_client_um"}
 {"/rva":1687792,"/size":0,"/vaddr":6444138736,"@id":"__guard_check_icall_fptr"}
 {"/rva":2473128,"/size":0,"/vaddr":6444924072,"@id":"__hmod__ext_ms_win_ntuser_string_l1_1_0_dll"}
 {"/rva":2548296,"/size":0,"/vaddr":6444999240,"@id":"__imp_GetPreviousFgPolicyRefreshInfoInternalWorker"}
@@ -258,4 +258,4 @@
 {"/rva":1894376,"/size":0,"/vaddr":6444345320,"@id":"iPaperSize_buffer"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"midiOutGetNumDevs"}
 {"/procedure_size":6,"/rva":438944,"/size":6,"/vaddr":6442889888,"@id":"waveInPrepareHeader"}
-{"/rva":2375224,"/size":0,"/vaddr":6444826168,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2375240,"/size":0,"/vaddr":6444826184,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -1,4 +1,4 @@
-{"/rva":2288216,"/size":0,"/vaddr":6444739160,"@id":"??_C@_04GGDEHIOP@com5?$AA@"}
+{"/rva":2288232,"/size":0,"/vaddr":6444739176,"@id":"??_C@_04GGDEHIOP@com5?$AA@"}
 {"/rva":2157992,"/size":0,"/vaddr":6444608936,"@id":"??_C@_07EAGPLDEO@StrChrA?$AA@"}
 {"/rva":1740632,"/size":0,"/vaddr":6444191576,"@id":"??_C@_08CELJMBIE@lstrcatW?$AA@"}
 {"/rva":1853968,"/size":0,"/vaddr":6444304912,"@id":"??_C@_08NIBKABBB@DPA_Grow?$AA@"}
@@ -70,7 +70,7 @@
 {"/rva":2210256,"/size":0,"/vaddr":6444661200,"@id":"??_C@_0CK@OENAEPEG@WFDSConMgrNewDiscoveredEntryOver@"}
 {"/rva":2144384,"/size":0,"/vaddr":6444595328,"@id":"??_C@_0DA@BPPMIGAF@SampAddSameDomainMemberToGlobalO@"}
 {"/rva":1951840,"/size":0,"/vaddr":6444402784,"@id":"??_C@_0DD@BNKBDJGI@GetApplicablePackagesForUserWith@"}
-{"/rva":2295264,"/size":0,"/vaddr":6444746208,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
+{"/rva":2295216,"/size":0,"/vaddr":6444746160,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
 {"/rva":2136472,"/size":0,"/vaddr":6444587416,"@id":"??_C@_0L@PMENMJEC@NetUserAdd?$AA@"}
 {"/rva":1897512,"/size":0,"/vaddr":6444348456,"@id":"??_C@_0M@HAGFGAFG@rtworkq?4dll?$AA@"}
 {"/rva":1997024,"/size":0,"/vaddr":6444447968,"@id":"??_C@_0M@HIDIKAPH@NgcGetKeyId?$AA@"}

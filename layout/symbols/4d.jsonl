@@ -81,8 +81,8 @@
 {"/rva":2288960,"/size":0,"/vaddr":6444739904,"@id":"??_C@_1LI@CBMFGPAL@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?5?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs?$AA?2@"}
 {"/rva":533504,"/size":0,"/vaddr":6442984448,"@id":"?DiscoveryAsync@@YAJPEAXPEBG1KP6AX0J1111@Z@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?TpmManufacturerId_From_TpmVersionInfo@@YAJIPEAEPEAI@Z"}
-{"/rva":2479456,"/size":0,"/vaddr":6444930400,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDXZEA"}
-{"/rva":2480392,"/size":0,"/vaddr":6444931336,"@id":"?wrapper@?1??Instance@StateManagerTelemetry@@KAPEAV2@XZ@4V?$static_lazy@VStateManagerTelemetry@@@details@wil@@A"}
+{"/rva":2479520,"/size":0,"/vaddr":6444930464,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDXZEA"}
+{"/rva":2480456,"/size":0,"/vaddr":6444931400,"@id":"?wrapper@?1??Instance@StateManagerTelemetry@@KAPEAV2@XZ@4V?$static_lazy@VStateManagerTelemetry@@@details@wil@@A"}
 {"/rva":987984,"/size":416,"/vaddr":6443438928,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"AppCacheGetManifestUrl"}
 {"/rva":738832,"/size":176,"/vaddr":6443189776,"@id":"BaseCheckAppcompatCacheEx"}
@@ -140,11 +140,11 @@
 {"/rva":533504,"/size":0,"/vaddr":6442984448,"@id":"SwitchAADLinkedEnrollment"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"TakeOwnershipOnFolder"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"TetheringSetPrivateConnectionSettings"}
-{"/rva":2438932,"/size":0,"/vaddr":6444889876,"@id":"TraceMessage#1"}
+{"/rva":2438948,"/size":0,"/vaddr":6444889892,"@id":"TraceMessage#1"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"UnregisterNowPlayingSessionManagerFactory"}
 {"/procedure_size":3,"/rva":523296,"/size":3,"/vaddr":6442974240,"@id":"WsFreeChannel"}
 {"/procedure_size":6,"/rva":535536,"/size":6,"/vaddr":6442986480,"@id":"WsWriteEnvelopeEnd"}
-{"/rva":2482540,"/size":0,"/vaddr":6444933484,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUwhUkfyorhsvwUwolzwUlyquivUznwGEUwhkxsOlyq@dloadds"}
+{"/rva":2482604,"/size":0,"/vaddr":6444933548,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUwhUkfyorhsvwUwolzwUlyquivUznwGEUwhkxsOlyq@dloadds"}
 {"/rva":2271080,"/size":0,"/vaddr":6444722024,"@id":"__WIL_WNF_WIL_MACHINE_FEATURE_STORE_MODIFIED"}
 {"/rva":2547808,"/size":0,"/vaddr":6444998752,"@id":"__imp_BaseRegSetKeySecurity"}
 {"/rva":1683368,"/size":0,"/vaddr":6444134312,"@id":"__imp_NtGetNlsSectionPtr"}

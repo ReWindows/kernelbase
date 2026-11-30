@@ -1,4 +1,4 @@
-{"/rva":2288280,"/size":0,"/vaddr":6444739224,"@id":"??_C@_04OGPCABEJ@lpt4?$AA@"}
+{"/rva":2288296,"/size":0,"/vaddr":6444739240,"@id":"??_C@_04OGPCABEJ@lpt4?$AA@"}
 {"/rva":1898224,"/size":0,"/vaddr":6444349168,"@id":"??_C@_07EAGDOPGC@p2p?4dll?$AA@"}
 {"/rva":1895832,"/size":0,"/vaddr":6444346776,"@id":"??_C@_09CJGGDJCC@webio?4dll?$AA@"}
 {"/rva":2018360,"/size":0,"/vaddr":6444469304,"@id":"??_C@_0BA@DJKODLFO@FveGetFveMethod?$AA@"}
@@ -72,11 +72,11 @@
 {"/rva":1871776,"/size":0,"/vaddr":6444322720,"@id":"??_C@_13CGOKJPIL@?$AA?1?$AA?$AA@"}
 {"/rva":2279816,"/size":0,"/vaddr":6444730760,"@id":"??_C@_15OJGJOKPK@?$PM?A?$AGJ?$AA?$AA@"}
 {"/rva":1705720,"/size":0,"/vaddr":6444156664,"@id":"??_C@_1BC@NAEGMMKI@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?2?$AA?$AA@"}
-{"/rva":2298400,"/size":0,"/vaddr":6444749344,"@id":"??_C@_1BE@NFOCPKIE@?$AA?2?$AA?2?$AA?4?$AA?2?$AAC?$AAO?$AAM?$AA?$CF?$AAu?$AA?$AA@"}
+{"/rva":2298432,"/size":0,"/vaddr":6444749376,"@id":"??_C@_1BE@NFOCPKIE@?$AA?2?$AA?2?$AA?4?$AA?2?$AAC?$AAO?$AAM?$AA?$CF?$AAu?$AA?$AA@"}
 {"/rva":2291224,"/size":0,"/vaddr":6444742168,"@id":"??_C@_1BO@PNLLACDG@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAT?$AAe?$AAl?$AAe?$AAm?$AAe?$AAt?$AAr?$AAy?$AA?$AA@"}
 {"/rva":1707776,"/size":0,"/vaddr":6444158720,"@id":"??_C@_1CC@MFOKELJD@?$AAL?$AAo?$AAa?$AAd?$AAC?$AAH?$AAP?$AAE?$AAB?$AAi?$AAn?$AAa?$AAr?$AAi?$AAe?$AAs?$AA?$AA@"}
 {"/rva":1709728,"/size":0,"/vaddr":6444160672,"@id":"??_C@_1JK@MFHBEJBD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":2264840,"/size":0,"/vaddr":6444715784,"@id":"??_C@_1M@BELJIMID@?$AAl?$AAp?$AAt?$AA9?$AA?4?$AA?$AA@"}
+{"/rva":2264808,"/size":0,"/vaddr":6444715752,"@id":"??_C@_1M@BELJIMID@?$AAl?$AAp?$AAt?$AA9?$AA?4?$AA?$AA@"}
 {"/rva":180176,"/size":0,"/vaddr":6442631120,"@id":"?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?CDPCreateActivityStoreInfoInternal@@YAJPEBD_NPEAPEAPEAX@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?CDPCreateBinaryHost@@YAJPEAPEAX0PEBDPEAPEAPEAX@Z"}
@@ -90,7 +90,7 @@
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?TpmSetPhysicalPresenceRequest@@YAJI@Z"}
 {"/rva":563584,"/size":0,"/vaddr":6443014528,"@id":"?api_ms_win_core_winrt_registration_l1_1_0_RoGetActivatableClassRegistration@@YAJPEAUHSTRING__@@PEAPEAUIActivatableClassRegistration@Foundation@Windows@ABI@@@Z"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"?feclient_EdpFree@@YAXPEAX@Z"}
-{"/rva":2479472,"/size":0,"/vaddr":6444930416,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
+{"/rva":2479536,"/size":0,"/vaddr":6444930480,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
 {"/procedure_size":6,"/rva":533712,"/size":6,"/vaddr":6442984656,"@id":"BCryptRemoveContextFunctionProvider"}
 {"/rva":278608,"/size":404,"/vaddr":6442729552,"@id":"BaseRegOpenClassKeyRoot"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"ConfigureRegistrationIEZoneMappings"}
@@ -239,8 +239,8 @@
 {"/rva":563872,"/size":0,"/vaddr":6443014816,"@id":"ext_ms_win_session_winsta_l1_1_1_WinStationGetChildSessionId"}
 {"/rva":563584,"/size":0,"/vaddr":6443014528,"@id":"ext_ms_win_shell32_shellfolders_l1_1_0_SHGetInstanceExplorer"}
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetSessionPublicKey"}
-{"/rva":2479172,"/size":0,"/vaddr":6444930116,"@id":"gMacCodePage"}
+{"/rva":2479236,"/size":0,"/vaddr":6444930180,"@id":"gMacCodePage"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"glGenBuffers"}
 {"/rva":537360,"/size":0,"/vaddr":6442988304,"@id":"sqlite3_column_double"}
 {"/procedure_size":9,"/rva":935648,"/size":9,"/vaddr":6443386592,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >::NotifyFailure"}
-{"/rva":2376280,"/size":0,"/vaddr":6444827224,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2376296,"/size":0,"/vaddr":6444827240,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLN"}

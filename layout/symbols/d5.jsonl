@@ -1,6 +1,6 @@
 {"/procedure_size":358,"/rva":875584,"/size":358,"/vaddr":6443326528,"@id":"<lambda_5921d625efd3ca33b512380b05209ccb>::operator()"}
-{"/rva":2288336,"/size":0,"/vaddr":6444739280,"@id":"??_C@_04EIHHGPDM@prn?4?$AA@"}
-{"/rva":2288272,"/size":0,"/vaddr":6444739216,"@id":"??_C@_04JLIFPFAM@lpt1?$AA@"}
+{"/rva":2288352,"/size":0,"/vaddr":6444739296,"@id":"??_C@_04EIHHGPDM@prn?4?$AA@"}
+{"/rva":2288256,"/size":0,"/vaddr":6444739200,"@id":"??_C@_04JLIFPFAM@lpt1?$AA@"}
 {"/rva":2087392,"/size":0,"/vaddr":6444538336,"@id":"??_C@_09EPPDKAGF@SampAmIGC?$AA@"}
 {"/rva":1740336,"/size":0,"/vaddr":6444191280,"@id":"??_C@_09GIHBMKCC@StrRStrIA?$AA@"}
 {"/rva":1971848,"/size":0,"/vaddr":6444422792,"@id":"??_C@_09JLELJJGJ@PrintDlgW?$AA@"}
@@ -114,7 +114,7 @@
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"LPSAFEARRAY_Size"}
 {"/rva":533504,"/size":0,"/vaddr":6442984448,"@id":"MFWrapSocket"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"NetLocalGroupGetInfo"}
-{"/rva":2479744,"/size":0,"/vaddr":6444930688,"@id":"PerfEventProviderRegistered"}
+{"/rva":2479808,"/size":0,"/vaddr":6444930752,"@id":"PerfEventProviderRegistered"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"PolicyManager_GetDeviceLockPolicy_MaxInactivityTimeDeviceLock"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"RasReferenceRasman"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"RegCreateKeyW"}

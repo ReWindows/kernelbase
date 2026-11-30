@@ -82,7 +82,7 @@
 {"/rva":11356,"/size":0,"/vaddr":6442462300,"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?TpmCertGetTpmManufacturerId12@@YAJPEAI@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?TpmEKCertValidateAndCleanup@@YAJXZ"}
-{"/rva":2479712,"/size":0,"/vaddr":6444930656,"@id":"?packageIdSize@Globals@ARI@@2IA"}
+{"/rva":2479776,"/size":0,"/vaddr":6444930720,"@id":"?packageIdSize@Globals@ARI@@2IA"}
 {"/rva":2272720,"/size":0,"/vaddr":6444723664,"@id":"AppModelPackageStatusGetFailed"}
 {"/rva":916496,"/size":292,"/vaddr":6443367440,"@id":"AppXUpdatePackageCapabilities"}
 {"/procedure_size":6,"/rva":533712,"/size":6,"/vaddr":6442984656,"@id":"AuthBrokerSetThreadClientContext"}
@@ -90,7 +90,7 @@
 {"/rva":277632,"/size":312,"/vaddr":6442728576,"@id":"BaseRegGetUserAndMachineClass"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"CAFindCertTypeByName"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"CLSIDFromProgID"}
-{"/rva":2405325,"/size":0,"/vaddr":6444856269,"@id":"CloseThreadpoolWork"}
+{"/rva":2405341,"/size":0,"/vaddr":6444856285,"@id":"CloseThreadpoolWork"}
 {"/procedure_size":6,"/rva":536272,"/size":6,"/vaddr":6442987216,"@id":"CommandLineToArgvW"}
 {"/rva":536336,"/size":0,"/vaddr":6442987280,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"CryptAcquireCertificatePrivateKey"}
@@ -223,6 +223,6 @@
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"glGetVertexAttribfv"}
 {"/rva":533680,"/size":0,"/vaddr":6442984624,"@id":"glIsProgram"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"glStencilOpSeparate"}
-{"/rva":2479656,"/size":0,"/vaddr":6444930600,"@id":"gpMACCPHashN"}
+{"/rva":2479720,"/size":0,"/vaddr":6444930664,"@id":"gpMACCPHashN"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"pSetupStringTableStringFromId"}
 {"/rva":1383864,"/size":0,"/vaddr":6443834808,"@id":"s1159"}

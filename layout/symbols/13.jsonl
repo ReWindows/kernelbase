@@ -93,14 +93,14 @@
 {"/rva":930484,"/size":52,"/vaddr":6443381428,"@id":"?Return_Win32Msg@in1diag3@details@wil@@YAJPEAXIPEBDK1ZZ"}
 {"/rva":533488,"/size":0,"/vaddr":6442984432,"@id":"?feclient_EfsClientDecryptFile@@YAKPEBGK@Z"}
 {"/rva":480896,"/size":80,"/vaddr":6442931840,"@id":"AllocatePredefinedHandleUnit"}
-{"/rva":2474376,"/size":0,"/vaddr":6444925320,"@id":"BasepTimerQueueDoneFlag"}
-{"/rva":2481136,"/size":0,"/vaddr":6444932080,"@id":"BasepUEFLock"}
+{"/rva":2474400,"/size":0,"/vaddr":6444925344,"@id":"BasepTimerQueueDoneFlag"}
+{"/rva":2481200,"/size":0,"/vaddr":6444932144,"@id":"BasepUEFLock"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"CAEnumCertTypesForCAEx"}
 {"/procedure_size":31,"/rva":1051936,"/size":31,"/vaddr":6443502880,"@id":"CfEnumAppPolicy"}
 {"/procedure_size":31,"/rva":1051936,"/size":31,"/vaddr":6443502880,"@id":"CfOpenProgressEvent"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"CharUpperW"}
 {"/procedure_size":28,"/rva":1053520,"/size":28,"/vaddr":6443504464,"@id":"ClearPushedOpacitiesFromGadgetTree"}
-{"/rva":2299888,"/size":0,"/vaddr":6444750832,"@id":"DnsApiDllString"}
+{"/rva":2299920,"/size":0,"/vaddr":6444750864,"@id":"DnsApiDllString"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"DriverPackageGetPropertyW"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"DriverStoreSelectNodeW"}
 {"/procedure_size":6,"/rva":533712,"/size":6,"/vaddr":6442984656,"@id":"DsGetServersAndSitesForNetLogon"}
@@ -161,7 +161,7 @@
 {"/procedure_size":32,"/rva":570448,"/size":32,"/vaddr":6443021392,"@id":"WriteFile$filt$0"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WwanDeleteProfile"}
 {"/rva":100128,"/size":464,"/vaddr":6442551072,"@id":"_GetMUIStringFromCache"}
-{"/rva":2374816,"/size":0,"/vaddr":6444825760,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":2374832,"/size":0,"/vaddr":6444825776,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":1684320,"/size":0,"/vaddr":6444135264,"@id":"__imp__strlwr"}
 {"/rva":563696,"/size":0,"/vaddr":6443014640,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_3_GetPackageOSMaxVersionTested"}
 {"/rva":563616,"/size":0,"/vaddr":6443014560,"@id":"api_ms_win_core_atoms_l1_1_0_GlobalGetAtomNameW"}

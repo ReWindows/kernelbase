@@ -92,7 +92,7 @@
 {"/rva":1991080,"/size":0,"/vaddr":6444442024,"@id":"??_C@_0P@HCKEJLIP@DmRevertToSelf?$AA@"}
 {"/rva":1844376,"/size":0,"/vaddr":6444295320,"@id":"??_C@_0P@OHIPJDPJ@CrmUnsubscribe?$AA@"}
 {"/rva":2276376,"/size":0,"/vaddr":6444727320,"@id":"??_C@_15PAPLCGFL@?$AP?$JA?$AP?$LF?$AA?$AA@"}
-{"/rva":2264680,"/size":0,"/vaddr":6444715624,"@id":"??_C@_1M@BICADADC@?$AAc?$AAo?$AAm?$AA8?$AA?4?$AA?$AA@"}
+{"/rva":2264648,"/size":0,"/vaddr":6444715592,"@id":"??_C@_1M@BICADADC@?$AAc?$AAo?$AAm?$AA8?$AA?4?$AA?$AA@"}
 {"/rva":64224,"/size":0,"/vaddr":6442515168,"@id":"?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAG_K@Z"}
 {"/rva":897160,"/size":300,"/vaddr":6443348104,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
 {"/rva":533488,"/size":0,"/vaddr":6442984432,"@id":"?NcaExecuteAndCaptureLogs@@YAKPEAXPEBG@Z"}

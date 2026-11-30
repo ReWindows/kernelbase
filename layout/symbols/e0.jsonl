@@ -77,7 +77,7 @@
 {"/rva":2277792,"/size":0,"/vaddr":6444728736,"@id":"??_C@_15POOBCBOD@?$AG?$CG?$AG?0?$AA?$AA@"}
 {"/rva":2253584,"/size":0,"/vaddr":6444704528,"@id":"??_C@_19LLIKHJML@?$AA?4?$AAx?$AAl?$AAw?$AA?$AA@"}
 {"/rva":1702768,"/size":0,"/vaddr":6444153712,"@id":"??_C@_1FC@GCPDABOO@?$AAX?$AAb?$AAo?$AAx?$AA?4?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AAT?$AAr?$AAo?$AAu?$AAb?$AAl?$AAe?$AAs?$AAh?$AAo?$AAo?$AAt?$AAe?$AAr?$AA_?$AAc?$AAw?$AA5?$AAn?$AA1@"}
-{"/rva":2264568,"/size":0,"/vaddr":6444715512,"@id":"??_C@_1M@HCOHMAPB@?$AAc?$AAo?$AAm?$AA3?$AA?4?$AA?$AA@"}
+{"/rva":2264600,"/size":0,"/vaddr":6444715544,"@id":"??_C@_1M@HCOHMAPB@?$AAc?$AAo?$AAm?$AA3?$AA?4?$AA?$AA@"}
 {"/rva":36724,"/size":0,"/vaddr":6442487668,"@id":"?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z"}
 {"/rva":529616,"/size":0,"/vaddr":6442980560,"@id":"?DSInstanceFromNameEx@@YAPEAU_DSA_RPC_INST@@PEAU_DSNAME@@P6APEAX_K@Z@Z"}
 {"/rva":369600,"/size":0,"/vaddr":6442820544,"@id":"?EscapePath@@YAJPEAU_UrlParts@@K0PEAVShStrW@@@Z"}
@@ -90,7 +90,7 @@
 {"/procedure_size":28,"/rva":1050304,"/size":28,"/vaddr":6443501248,"@id":"AuditEnumerateCategories"}
 {"/procedure_size":6,"/rva":533712,"/size":6,"/vaddr":6442984656,"@id":"BCryptEnumContextFunctionProviders"}
 {"/procedure_size":6,"/rva":533712,"/size":6,"/vaddr":6442984656,"@id":"BCryptSecretAgreement"}
-{"/rva":2481256,"/size":0,"/vaddr":6444932200,"@id":"BaseDataFileHandleTable"}
+{"/rva":2481320,"/size":0,"/vaddr":6444932264,"@id":"BaseDataFileHandleTable"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"CACountCertTypes"}
 {"/procedure_size":6,"/rva":533744,"/size":6,"/vaddr":6442984688,"@id":"CM_Delete_Class_Key"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"CertEnumCRLsInStore"}
@@ -139,12 +139,12 @@
 {"/rva":495792,"/size":268,"/vaddr":6442946736,"@id":"SHRegEnumUSValueW"}
 {"/procedure_size":3,"/rva":523296,"/size":3,"/vaddr":6442974240,"@id":"SHUpdateImageW"}
 {"/procedure_size":6,"/rva":533712,"/size":6,"/vaddr":6442984656,"@id":"SampGetUserAccountControlComputed"}
-{"/rva":2437753,"/size":0,"/vaddr":6444888697,"@id":"StartThreadpoolIo"}
+{"/rva":2437769,"/size":0,"/vaddr":6444888713,"@id":"StartThreadpoolIo"}
 {"/procedure_size":3,"/rva":523296,"/size":3,"/vaddr":6442974240,"@id":"StmReduceSize"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"WIMCloseHandle"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"WSPFreeBuffer"}
 {"/rva":736080,"/size":64,"/vaddr":6443187024,"@id":"WaitForMachinePolicyForegroundProcessingInternal"}
-{"/rva":2441448,"/size":0,"/vaddr":6444892392,"@id":"WakeByAddressSingle"}
+{"/rva":2441464,"/size":0,"/vaddr":6444892408,"@id":"WakeByAddressSingle"}
 {"/procedure_size":28,"/rva":1050304,"/size":28,"/vaddr":6443501248,"@id":"WinStationGetAllUserSessions"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WlanStartMovementDetector"}
 {"/procedure_size":6,"/rva":535536,"/size":6,"/vaddr":6442986480,"@id":"WsWriteArray"}

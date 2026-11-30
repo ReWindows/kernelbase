@@ -133,7 +133,7 @@
 {"/rva":433016,"/size":136,"/vaddr":6442883960,"@id":"NlsGetCodePageFromLocale"}
 {"/procedure_size":6,"/rva":1051824,"/size":6,"/vaddr":6443502768,"@id":"OleCreatePictureIndirect"}
 {"/procedure_size":372,"/rva":847216,"/size":372,"/vaddr":6443298160,"@id":"PathMatchSingleSpec"}
-{"/rva":2479736,"/size":0,"/vaddr":6444930680,"@id":"PcwDevice"}
+{"/rva":2479800,"/size":0,"/vaddr":6444930744,"@id":"PcwDevice"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"PeerIdentityGetXML"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"PowerSettingRegisterNotification"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"ReadCabinetState"}
@@ -145,7 +145,7 @@
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"StretchBlt"}
 {"/procedure_size":6,"/rva":533504,"/size":6,"/vaddr":6442984448,"@id":"TF_SetShowFloatingStatus"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"ToplIterGetObject"}
-{"/rva":2438969,"/size":0,"/vaddr":6444889913,"@id":"TraceMessageVa#1"}
+{"/rva":2438985,"/size":0,"/vaddr":6444889929,"@id":"TraceMessageVa#1"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"VaultAddItem"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WFDDiscoverDevicesExInt"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WFDLowPrivOpenHandleInt"}

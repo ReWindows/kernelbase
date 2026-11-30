@@ -67,9 +67,9 @@
 {"/rva":2276028,"/size":0,"/vaddr":6444726972,"@id":"??_C@_15IPMGINBJ@?$AAN?$AAJ?$AA?$AA@"}
 {"/rva":2277048,"/size":0,"/vaddr":6444727992,"@id":"??_C@_15MBCJMGMN@?$AAP?$AAa?$AA?$AA@"}
 {"/rva":2275392,"/size":0,"/vaddr":6444726336,"@id":"??_C@_17GLINHIHD@?$AAd?$AAM?$AAy?$AA?$AA@"}
-{"/rva":2264376,"/size":0,"/vaddr":6444715320,"@id":"??_C@_19LBGPJNBK@?$AAl?$AAp?$AAt?$AA2?$AA?$AA@"}
+{"/rva":2264344,"/size":0,"/vaddr":6444715288,"@id":"??_C@_19LBGPJNBK@?$AAl?$AAp?$AAt?$AA2?$AA?$AA@"}
 {"/rva":2254240,"/size":0,"/vaddr":6444705184,"@id":"??_C@_1BA@FJPOMCMI@?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":2299328,"/size":0,"/vaddr":6444750272,"@id":"??_C@_1BK@LABJKOM@?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2?$AA?$AA@"}
+{"/rva":2299360,"/size":0,"/vaddr":6444750304,"@id":"??_C@_1BK@LABJKOM@?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2?$AA?$AA@"}
 {"/rva":1700128,"/size":0,"/vaddr":6444151072,"@id":"??_C@_1CC@OKJHPLEN@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAp?$AAr?$AAo?$AAt?$AAo?$AAc?$AAo?$AAl?$AA?$AA@"}
 {"/rva":176984,"/size":0,"/vaddr":6442627928,"@id":"?Accept@URL_STRING@@QEAAXG@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?TpmIsOwnershipAllowed@@YAJPEAE@Z"}
@@ -137,7 +137,7 @@
 {"/procedure_size":6,"/rva":533728,"/size":6,"/vaddr":6442984672,"@id":"WerReportCloseHandle"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"WriteMapiBodiesFromMimeStream"}
 {"/procedure_size":6,"/rva":534144,"/size":6,"/vaddr":6442985088,"@id":"_DelayLoadHandler_VarCmp"}
-{"/rva":2481788,"/size":0,"/vaddr":6444932732,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkknlwvoUkilxvhhxivzgrlmUhixUpvimvoyzhvoryUlyquivUznwGEUkivxlnkOlyq@AppModel.ProcessCreation.KernelBase"}
+{"/rva":2481852,"/size":0,"/vaddr":6444932796,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkknlwvoUkilxvhhxivzgrlmUhixUpvimvoyzhvoryUlyquivUznwGEUkivxlnkOlyq@AppModel.ProcessCreation.KernelBase"}
 {"/rva":454672,"/size":92,"/vaddr":6442905616,"@id":"__dllonexit3"}
 {"/rva":1685128,"/size":0,"/vaddr":6444136072,"@id":"__imp_NtPrivilegeObjectAuditAlarm"}
 {"/rva":1687432,"/size":0,"/vaddr":6444138376,"@id":"__imp_RtlAnsiCharToUnicodeChar"}

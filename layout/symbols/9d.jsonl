@@ -63,7 +63,7 @@
 {"/rva":1905648,"/size":0,"/vaddr":6444356592,"@id":"??_C@_0CL@BLPOJEEJ@ext?9ms?9win?9sensors?9core?9private?9@"}
 {"/rva":1940088,"/size":0,"/vaddr":6444391032,"@id":"??_C@_0CL@BNGEMFBE@api?9ms?9win?9core?9sidebyside?9ansi?9@"}
 {"/rva":2289456,"/size":0,"/vaddr":6444740400,"@id":"??_C@_0CM@CJCAMIOM@onecore?2base?2appmodel?2common?2byt@"}
-{"/rva":2294392,"/size":0,"/vaddr":6444745336,"@id":"??_C@_0CO@BMPNLCFK@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?532?5PEB@"}
+{"/rva":2294568,"/size":0,"/vaddr":6444745512,"@id":"??_C@_0CO@BMPNLCFK@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?532?5PEB@"}
 {"/rva":1856184,"/size":0,"/vaddr":6444307128,"@id":"??_C@_0DA@HHPMBDNN@SHELL32_CPL_IsLegacyCanonicalNam@"}
 {"/rva":1820944,"/size":0,"/vaddr":6444271888,"@id":"??_C@_0DL@HJLGFDAO@WGIGetCompatibleInputMethodsForL@"}
 {"/rva":1815424,"/size":0,"/vaddr":6444266368,"@id":"??_C@_0N@IAJNLGCK@NtGdiMaskBlt?$AA@"}
@@ -89,7 +89,7 @@
 {"/rva":60428,"/size":0,"/vaddr":6442511372,"@id":"?OpenIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?TpmGetPhysicalPresenceConfirmationStatus@@YAJIPEAI@Z"}
 {"/rva":62984,"/size":0,"/vaddr":6442513928,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAUHKEY__@@@Z"}
-{"/rva":2474400,"/size":0,"/vaddr":6444925344,"@id":"BaseDataFileHandleTableElementCount"}
+{"/rva":2474416,"/size":0,"/vaddr":6444925360,"@id":"BaseDataFileHandleTableElementCount"}
 {"/rva":152128,"/size":288,"/vaddr":6442603072,"@id":"BaseRegGetUserPrefixLength"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"CCGTeardown"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"CertCreateSelfSignCertificate"}
@@ -233,6 +233,6 @@
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"ext_ms_win_shell_shell32_l1_2_2_CreateStorageItemFromShellItem_FullTrustCaller"}
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"ext_ms_win_wer_reporting_l1_1_3_WerStoreQueryReportMetadataV1"}
 {"/rva":564032,"/size":0,"/vaddr":6443014976,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanConnect"}
-{"/rva":2481384,"/size":0,"/vaddr":6444932328,"@id":"g_wil_details_recordFeatureUsage"}
+{"/rva":2481448,"/size":0,"/vaddr":6444932392,"@id":"g_wil_details_recordFeatureUsage"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"ldap_explode_dnW"}
 {"/procedure_size":6,"/rva":537456,"/size":6,"/vaddr":6442988400,"@id":"ldap_search_extA"}

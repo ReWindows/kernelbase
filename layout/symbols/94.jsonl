@@ -64,8 +64,8 @@
 {"/rva":1841472,"/size":0,"/vaddr":6444292416,"@id":"??_C@_0CH@MAOLKFAB@WpcSetupNotifyHomeSharedAccountC@"}
 {"/rva":1944776,"/size":0,"/vaddr":6444395720,"@id":"??_C@_0DA@NDMNMLNM@api?9ms?9onecoreuap?9settingsync?9st@"}
 {"/rva":1765976,"/size":0,"/vaddr":6444216920,"@id":"??_C@_0DD@EJEIEGA@Global_WindowsStorage_Untyped_pF@"}
-{"/rva":2293720,"/size":0,"/vaddr":6444744664,"@id":"??_C@_0DG@ELJOIB@WER?1CrashAPI?3?$CFu?3?5ERROR?5Unable?5to@"}
-{"/rva":2295200,"/size":0,"/vaddr":6444746144,"@id":"??_C@_0DO@LKOEHPPP@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
+{"/rva":2293640,"/size":0,"/vaddr":6444744584,"@id":"??_C@_0DG@ELJOIB@WER?1CrashAPI?3?$CFu?3?5ERROR?5Unable?5to@"}
+{"/rva":2295352,"/size":0,"/vaddr":6444746296,"@id":"??_C@_0DO@LKOEHPPP@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
 {"/rva":1854016,"/size":0,"/vaddr":6444304960,"@id":"??_C@_0L@MNLIKLIO@DPA_SetPtr?$AA@"}
 {"/rva":1971864,"/size":0,"/vaddr":6444422808,"@id":"??_C@_0M@GIOEANCK@PrintDlgExW?$AA@"}
 {"/rva":2223376,"/size":0,"/vaddr":6444674320,"@id":"??_C@_0N@DEEPPINC@waveOutReset?$AA@"}
@@ -104,7 +104,7 @@
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"BeginDeferWindowPos"}
 {"/rva":812672,"/size":68,"/vaddr":6443263616,"@id":"CheckAndGetTheString"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"CloseFindStorageSearch"}
-{"/rva":2405079,"/size":0,"/vaddr":6444856023,"@id":"CloseThreadpoolCleanupGroup"}
+{"/rva":2405095,"/size":0,"/vaddr":6444856039,"@id":"CloseThreadpoolCleanupGroup"}
 {"/procedure_size":10,"/rva":536432,"/size":10,"/vaddr":6442987376,"@id":"CreateNetworkAdapterFromGuid"}
 {"/procedure_size":10,"/rva":536432,"/size":10,"/vaddr":6442987376,"@id":"CreateStoreManager"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"CtfImeProcessCicHotkey"}
@@ -173,7 +173,7 @@
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WinHttpConnectionGetProxyInfo"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WinHttpWebSocketShutdown"}
 {"/procedure_size":6,"/rva":535536,"/size":6,"/vaddr":6442986480,"@id":"WsMoveWriter"}
-{"/rva":2301488,"/size":0,"/vaddr":6444752432,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":2301500,"/size":0,"/vaddr":6444752444,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":2473392,"/size":0,"/vaddr":6444924336,"@id":"__hmod__ext_ms_win_kernel32_errorhandling_l1_1_0_dll"}
 {"/rva":1685008,"/size":0,"/vaddr":6444135952,"@id":"__imp_NtAllocateLocallyUniqueId"}
 {"/rva":1682968,"/size":0,"/vaddr":6444133912,"@id":"__imp_RtlGetPersistedStateLocation"}

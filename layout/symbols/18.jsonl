@@ -1,6 +1,6 @@
 {"/procedure_size":170,"/rva":90704,"/size":170,"/vaddr":6442541648,"@id":"<lambda_a80d07c893c78c85fc1524f3f27976d6>::operator()"}
 {"/procedure_size":193,"/rva":933736,"/size":193,"/vaddr":6443384680,"@id":"<lambda_d7eddaec5d31a92715ff35b71e23c418>::operator()"}
-{"/rva":2288480,"/size":0,"/vaddr":6444739424,"@id":"??_C@_05GKHLMEA@lpt7?4?$AA@"}
+{"/rva":2288496,"/size":0,"/vaddr":6444739440,"@id":"??_C@_05GKHLMEA@lpt7?4?$AA@"}
 {"/rva":1740128,"/size":0,"/vaddr":6444191072,"@id":"??_C@_09NFECFPIK@StrCmpNCA?$AA@"}
 {"/rva":2085456,"/size":0,"/vaddr":6444536400,"@id":"??_C@_0BA@FPNKLPGK@NormalizeString?$AA@"}
 {"/rva":2226176,"/size":0,"/vaddr":6444677120,"@id":"??_C@_0BA@NGCEMHKN@EnumPrinterKeyW?$AA@"}
@@ -71,7 +71,7 @@
 {"/rva":1779272,"/size":0,"/vaddr":6444230216,"@id":"??_C@_0CM@PHEENDJB@AppxDoesSharedLocalFolderExistFo@"}
 {"/rva":1782488,"/size":0,"/vaddr":6444233432,"@id":"??_C@_0DC@LIOICOCF@AudioPolicyManagerExtension_OnDe@"}
 {"/rva":2112704,"/size":0,"/vaddr":6444563648,"@id":"??_C@_0DG@BBODLGFE@PolicyManager_GetExperiencePolic@"}
-{"/rva":2289752,"/size":0,"/vaddr":6444740696,"@id":"??_C@_0L@GHMJDBJK@SidType?5?$CFu?$AA@"}
+{"/rva":2289760,"/size":0,"/vaddr":6444740704,"@id":"??_C@_0L@GHMJDBJK@SidType?5?$CFu?$AA@"}
 {"/rva":2157720,"/size":0,"/vaddr":6444608664,"@id":"??_C@_0N@KPIMOJCC@StrRetToBufW?$AA@"}
 {"/rva":1839736,"/size":0,"/vaddr":6444290680,"@id":"??_C@_0N@NIIMGMEO@ScrollWindow?$AA@"}
 {"/rva":2032592,"/size":0,"/vaddr":6444483536,"@id":"??_C@_0N@OAMAKFBK@GetTextFaceW?$AA@"}
@@ -227,7 +227,7 @@
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"ext_ms_win_wer_reporting_l1_1_1_WerReportCloseHandle"}
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"ext_ms_win_winrt_storage_l1_1_0_CreateStorageItemFromPath_FullTrustCaller_ForPackage"}
 {"/rva":564032,"/size":0,"/vaddr":6443014976,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanSetDMConfigProfile"}
-{"/rva":2479648,"/size":0,"/vaddr":6444930592,"@id":"gPreferNumericInitialJapaneseEra"}
+{"/rva":2479712,"/size":0,"/vaddr":6444930656,"@id":"gPreferNumericInitialJapaneseEra"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"glBindTexture"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"ldap_get_values_lenW"}
 {"/rva":1384024,"/size":0,"/vaddr":6443834968,"@id":"sThousand"}

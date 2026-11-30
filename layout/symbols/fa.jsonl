@@ -105,7 +105,7 @@
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"DnsScreenLocalAddrsForRegistration"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"DpmUnprotectSecret"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"DsCrackSpnA"}
-{"/rva":2480100,"/size":0,"/vaddr":6444931044,"@id":"Feature_Servicing_2002c_23163150__private_propertyCache"}
+{"/rva":2480164,"/size":0,"/vaddr":6444931108,"@id":"Feature_Servicing_2002c_23163150__private_propertyCache"}
 {"/procedure_size":6,"/rva":533504,"/size":6,"/vaddr":6442984448,"@id":"FindDomainOrHostFromUri"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"FveCertFreeCertInfo"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"FwCopyAuthSetListToLowerVersion"}
@@ -114,7 +114,7 @@
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"GetPropW"}
 {"/rva":75792,"/size":148,"/vaddr":6442526736,"@id":"GetUserDefaultLocaleName"}
 {"/rva":867312,"/size":0,"/vaddr":6443318256,"@id":"GetWsChangesEx"}
-{"/rva":2420728,"/size":0,"/vaddr":6444871672,"@id":"HeapAlloc"}
+{"/rva":2420744,"/size":0,"/vaddr":6444871688,"@id":"HeapAlloc"}
 {"/procedure_size":6,"/rva":534224,"/size":6,"/vaddr":6442985168,"@id":"HidP_GetUsagesEx"}
 {"/procedure_size":3,"/rva":523296,"/size":3,"/vaddr":6442974240,"@id":"IECompatLogFileUploadNoPath"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"IERegisterXMLNS"}

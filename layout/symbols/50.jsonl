@@ -1,4 +1,4 @@
-{"/rva":2288172,"/size":0,"/vaddr":6444739116,"@id":"??_C@_03EPNNLCDK@con?$AA@"}
+{"/rva":2288180,"/size":0,"/vaddr":6444739124,"@id":"??_C@_03EPNNLCDK@con?$AA@"}
 {"/rva":2253428,"/size":0,"/vaddr":6444704372,"@id":"??_C@_05ENDMHGHN@?4xbap?$AA@"}
 {"/rva":2000464,"/size":0,"/vaddr":6444451408,"@id":"??_C@_08PJLAHGM@GetDebug?$AA@"}
 {"/rva":1865440,"/size":0,"/vaddr":6444316384,"@id":"??_C@_09DJNNPHHE@WLGPAInit?$AA@"}
@@ -211,5 +211,5 @@
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"pServerDeleteDriverPackage"}
 {"/rva":529616,"/size":0,"/vaddr":6442980560,"@id":"sqlite3_db_readonly"}
 {"/rva":529616,"/size":0,"/vaddr":6442980560,"@id":"sqlite3_errcode"}
-{"/rva":2382376,"/size":0,"/vaddr":6444833320,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":2381728,"/size":0,"/vaddr":6444832672,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2382392,"/size":0,"/vaddr":6444833336,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2381744,"/size":0,"/vaddr":6444832688,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLB"}

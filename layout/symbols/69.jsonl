@@ -74,7 +74,7 @@
 {"/rva":2274752,"/size":0,"/vaddr":6444725696,"@id":"??_C@_1BG@ECGECKCC@?$AAi?$AAP?$AAa?$AAp?$AAe?$AAr?$AAS?$AAi?$AAz?$AAe?$AA?$AA@"}
 {"/rva":1714000,"/size":0,"/vaddr":6444164944,"@id":"??_C@_1EA@CBFHLFAK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?9?$AAf?$AAi?$AAl?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA0?$AA?$AA@"}
 {"/rva":1889328,"/size":0,"/vaddr":6444340272,"@id":"??_C@_1HI@CPOOHGC@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAs?$AA?5?$AAg?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AA?5?$AAt?$AAh?$AAe?$AA?5?$AA6?$AA?4?$AA2?$AA?5?$AAv?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?5?$AAo@"}
-{"/rva":2300080,"/size":0,"/vaddr":6444751024,"@id":"??_C@_1IO@CBBKAEAH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
+{"/rva":2300112,"/size":0,"/vaddr":6444751056,"@id":"??_C@_1IO@CBBKAEAH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?CDPInitialize@@YAJXZ"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"?CDPPreShutdown@@YAXXZ"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"?FreeTrafficSelectors@@YAXPEAX@Z"}
@@ -106,7 +106,7 @@
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"HTTP2WinHttpDirectReceive"}
 {"/rva":533712,"/size":0,"/vaddr":6442984656,"@id":"HamConnectForServicing"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"I_BrowserQueryEmulatedDomains"}
-{"/rva":2290856,"/size":0,"/vaddr":6444741800,"@id":"InstanceCloseFail"}
+{"/rva":2290840,"/size":0,"/vaddr":6444741784,"@id":"InstanceCloseFail"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"IpcGetTemplateIssuerList"}
 {"/rva":566268,"/size":0,"/vaddr":6443017212,"@id":"IsBasepAppXExtensionPresent"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"IsPackageInUsersUpgradeKey"}

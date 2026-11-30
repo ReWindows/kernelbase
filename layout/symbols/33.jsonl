@@ -91,7 +91,7 @@
 {"/rva":26192,"/size":80,"/vaddr":6442477136,"@id":"?GetContentUriRules@_APPLICATION@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
 {"/rva":533488,"/size":0,"/vaddr":6442984432,"@id":"?PAL_FWResetIndicatedTupleInUse@Nfp@@YAKW4_tag_FW_TUPLE_COLLECTION_TYPE@@PEBG_K@Z"}
 {"/rva":371740,"/size":180,"/vaddr":6442822684,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
-{"/rva":2479968,"/size":0,"/vaddr":6444930912,"@id":"?g_lockUC@@3JA"}
+{"/rva":2480032,"/size":0,"/vaddr":6444930976,"@id":"?g_lockUC@@3JA"}
 {"/rva":529616,"/size":0,"/vaddr":6442980560,"@id":"?sqlite3_win32_utf8_to_mbcs@@YAPEADPEBD@Z"}
 {"/rva":27056,"/size":128,"/vaddr":6442478000,"@id":"AllocConsole"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"BrCheckCallerIsAppContainer"}
@@ -132,7 +132,7 @@
 {"/rva":400128,"/size":176,"/vaddr":6442851072,"@id":"PathParseIconLocationW"}
 {"/rva":852112,"/size":64,"/vaddr":6443303056,"@id":"PathRemoveExtensionA"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"PolicyManager_GetExperiencePolicy_AllowScreenCapture"}
-{"/rva":2430279,"/size":0,"/vaddr":6444881223,"@id":"QueryPerformanceCounter"}
+{"/rva":2430295,"/size":0,"/vaddr":6444881239,"@id":"QueryPerformanceCounter"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"RIL_CloseUiccLogicalChannel"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"SHGetStockIconInfo"}
 {"/procedure_size":3,"/rva":523296,"/size":3,"/vaddr":6442974240,"@id":"SampAcquireSamLockExclusive"}
@@ -260,4 +260,4 @@
 {"/procedure_size":6,"/rva":533728,"/size":6,"/vaddr":6442984672,"@id":"mmdDevGetInterfaceIdFromMMDevice"}
 {"/rva":529616,"/size":0,"/vaddr":6442980560,"@id":"sqlite3_vmprintf"}
 {"/rva":556928,"/size":12,"/vaddr":6443007872,"@id":"time"}
-{"/rva":2374888,"/size":0,"/vaddr":6444825832,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":2374904,"/size":0,"/vaddr":6444825848,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLN"}

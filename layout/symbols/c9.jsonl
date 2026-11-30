@@ -37,7 +37,7 @@
 {"/rva":1849272,"/size":0,"/vaddr":6444300216,"@id":"??_C@_0BH@DBAHOMFO@EdpPlatform_ShowDialog?$AA@"}
 {"/rva":2199152,"/size":0,"/vaddr":6444650096,"@id":"??_C@_0BH@IHBAFKGM@WcmSetProxyInformation?$AA@"}
 {"/rva":2125264,"/size":0,"/vaddr":6444576208,"@id":"??_C@_0BJ@CIAIJFNM@RasCreatePhonebookEntryA?$AA@"}
-{"/rva":2265800,"/size":0,"/vaddr":6444716744,"@id":"??_C@_0BJ@FHEKHAML@FreeDeviceClaimsResponse?$AA@"}
+{"/rva":2265832,"/size":0,"/vaddr":6444716776,"@id":"??_C@_0BJ@FHEKHAML@FreeDeviceClaimsResponse?$AA@"}
 {"/rva":2120472,"/size":0,"/vaddr":6444571416,"@id":"??_C@_0BJ@FIBODEOF@PSGetPropertyDescription?$AA@"}
 {"/rva":2174784,"/size":0,"/vaddr":6444625728,"@id":"??_C@_0BJ@GJEFKENH@EnableTimeZoneAutoUpdate?$AA@"}
 {"/rva":1786936,"/size":0,"/vaddr":6444237880,"@id":"??_C@_0BJ@IKBMAPPB@BluetoothFindNextService?$AA@"}
@@ -75,7 +75,7 @@
 {"/rva":2007984,"/size":0,"/vaddr":6444458928,"@id":"??_C@_0P@OACIFCJF@JetTruncateLog?$AA@"}
 {"/rva":2275908,"/size":0,"/vaddr":6444726852,"@id":"??_C@_15CGPDCPJK@?$AAA?$AAE?$AA?$AA@"}
 {"/rva":2278416,"/size":0,"/vaddr":6444729360,"@id":"??_C@_15PKONCJII@?$AGF?$AGI?$AA?$AA@"}
-{"/rva":2299936,"/size":0,"/vaddr":6444750880,"@id":"??_C@_1DG@NGKIBMLA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?$AA@"}
+{"/rva":2299968,"/size":0,"/vaddr":6444750912,"@id":"??_C@_1DG@NGKIBMLA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?$AA@"}
 {"/rva":1704688,"/size":0,"/vaddr":6444155632,"@id":"??_C@_1JG@LGAJCCDM@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?CDPCreateResource@@YAJPEAD00PEAPEADGPEAPEAPEAX@Z"}
 {"/rva":55760,"/size":0,"/vaddr":6442506704,"@id":"?GetSubfolderPath@StateSpace@@AEAAJPEAUBucketRootPath@1@PEBGIPEAGPEAI@Z"}

@@ -1,4 +1,4 @@
-{"/rva":2288496,"/size":0,"/vaddr":6444739440,"@id":"??_C@_05MDJJBEK@lpt9?4?$AA@"}
+{"/rva":2288512,"/size":0,"/vaddr":6444739456,"@id":"??_C@_05MDJJBEK@lpt9?4?$AA@"}
 {"/rva":1841936,"/size":0,"/vaddr":6444292880,"@id":"??_C@_08GJIJABLO@XcvDataW?$AA@"}
 {"/rva":2032512,"/size":0,"/vaddr":6444483456,"@id":"??_C@_08NHAAPEGF@MoveToEx?$AA@"}
 {"/rva":2248992,"/size":0,"/vaddr":6444699936,"@id":"??_C@_09LOHNDPCG@InetPtonW?$AA@"}
@@ -57,7 +57,7 @@
 {"/rva":2126184,"/size":0,"/vaddr":6444577128,"@id":"??_C@_0CI@INLNBKGO@RegWinstationQuerySecurityConfig@"}
 {"/rva":2113456,"/size":0,"/vaddr":6444564400,"@id":"??_C@_0DL@PJAMDPFH@PolicyManager_GetDeviceLockPolic@"}
 {"/rva":2191440,"/size":0,"/vaddr":6444642384,"@id":"??_C@_0EE@JIBKJNGH@DeriveRestrictedAppContainerSidF@"}
-{"/rva":2295536,"/size":0,"/vaddr":6444746480,"@id":"??_C@_0FC@NIAIPMKI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Stringcch@"}
+{"/rva":2295424,"/size":0,"/vaddr":6444746368,"@id":"??_C@_0FC@NIAIPMKI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Stringcch@"}
 {"/rva":2154680,"/size":0,"/vaddr":6444605624,"@id":"??_C@_0M@GJMEKFNA@ShellAboutW?$AA@"}
 {"/rva":1928688,"/size":0,"/vaddr":6444379632,"@id":"??_C@_0M@NLLABHM@dusmapi?4dll?$AA@"}
 {"/rva":1866696,"/size":0,"/vaddr":6444317640,"@id":"??_C@_0N@CGKLMJKJ@WwanRegister?$AA@"}
@@ -145,10 +145,10 @@
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"VpnClientPluginInstall"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WFDIsWiFiDirectRunningOnWiFiAdapter"}
 {"/procedure_size":15,"/rva":1052384,"/size":15,"/vaddr":6443503328,"@id":"WSDCreateOutboundAttachment"}
-{"/rva":2441353,"/size":0,"/vaddr":6444892297,"@id":"WakeAllConditionVariable"}
+{"/rva":2441369,"/size":0,"/vaddr":6444892313,"@id":"WakeAllConditionVariable"}
 {"/rva":533504,"/size":0,"/vaddr":6442984448,"@id":"WerpNotifyLoadStringResource"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WlanQueryExtUIRequest"}
-{"/rva":2482532,"/size":0,"/vaddr":6444933476,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUexzkrUoryUlyquivUznwGEUkivxlnkOlyq@vcapi"}
+{"/rva":2482596,"/size":0,"/vaddr":6444933540,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUexzkrUoryUlyquivUznwGEUkivxlnkOlyq@vcapi"}
 {"/rva":1687808,"/size":0,"/vaddr":6444138752,"@id":"__guard_fids_table"}
 {"/rva":1685984,"/size":0,"/vaddr":6444136928,"@id":"__imp_NtResetWriteWatch"}
 {"/rva":1687488,"/size":0,"/vaddr":6444138432,"@id":"__imp_RtlCompactHeap"}

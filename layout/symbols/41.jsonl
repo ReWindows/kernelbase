@@ -71,7 +71,7 @@
 {"/rva":2230144,"/size":0,"/vaddr":6444681088,"@id":"??_C@_0O@ODLKFMCM@sqlite3_msize?$AA@"}
 {"/rva":2132288,"/size":0,"/vaddr":6444583232,"@id":"??_C@_0P@EBABEFIL@RpcEpRegisterW?$AA@"}
 {"/rva":2279768,"/size":0,"/vaddr":6444730712,"@id":"??_C@_15CBODDLME@?$PM?P?$AGJ?$AA?$AA@"}
-{"/rva":2480616,"/size":0,"/vaddr":6444931560,"@id":"?ErrorLargeInt@@3T_LARGE_INTEGER@@A"}
+{"/rva":2480680,"/size":0,"/vaddr":6444931624,"@id":"?ErrorLargeInt@@3T_LARGE_INTEGER@@A"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"?NdrProxyForwardingFunction4@@YAXXZ"}
 {"/rva":892312,"/size":324,"/vaddr":6443343256,"@id":"?OpenPackage@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?RsopFileAccessCheckInternal@@YAJPEAGPEAXKPEAKPEAH@Z"}
@@ -138,8 +138,8 @@
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WcmSetOperatorCycleData"}
 {"/procedure_size":6,"/rva":533728,"/size":6,"/vaddr":6442984672,"@id":"WebPageImagingServicesStartUpdate"}
 {"/procedure_size":6,"/rva":535536,"/size":6,"/vaddr":6442986480,"@id":"WsWriteXmlnsAttribute"}
-{"/rva":2481672,"/size":0,"/vaddr":6444932616,"@id":"_C_Exit_Done"}
-{"/rva":2482552,"/size":0,"/vaddr":6444933496,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUwolzwUszmwoviUlyquivUznwGEUkxsOlyq@dloadminwin"}
+{"/rva":2481736,"/size":0,"/vaddr":6444932680,"@id":"_C_Exit_Done"}
+{"/rva":2482616,"/size":0,"/vaddr":6444933560,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUwolzwUszmwoviUlyquivUznwGEUkxsOlyq@dloadminwin"}
 {"/rva":1684560,"/size":0,"/vaddr":6444135504,"@id":"__imp_NtSetSecurityObject"}
 {"/rva":2470072,"/size":0,"/vaddr":6444921016,"@id":"__security_cookie_complement"}
 {"/rva":562332,"/size":0,"/vaddr":6443013276,"@id":"__tailMerge_ext_ms_win_shell32_shellcom_l1_1_0_dll"}

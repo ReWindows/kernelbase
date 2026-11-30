@@ -77,7 +77,7 @@
 {"/rva":1832824,"/size":0,"/vaddr":6444283768,"@id":"??_C@_0P@HFKAELEJ@MsiViewExecute?$AA@"}
 {"/rva":2110624,"/size":0,"/vaddr":6444561568,"@id":"??_C@_0P@MGIPOKAN@IsDefaultStore?$AA@"}
 {"/rva":2278584,"/size":0,"/vaddr":6444729528,"@id":"??_C@_15FMJCKOKB@?$AG?$CG?$AG1?$AA?$AA@"}
-{"/rva":2264264,"/size":0,"/vaddr":6444715208,"@id":"??_C@_19EOEECBBE@?$AAc?$AAo?$AAm?$AA6?$AA?$AA@"}
+{"/rva":2264296,"/size":0,"/vaddr":6444715240,"@id":"??_C@_19EOEECBBE@?$AAc?$AAo?$AAm?$AA6?$AA?$AA@"}
 {"/rva":1700384,"/size":0,"/vaddr":6444151328,"@id":"??_C@_1BA@GCHAHJJI@?$AAP?$AAr?$AAo?$AAg?$AAI?$AAD?$AAs?$AA?$AA@"}
 {"/rva":2284792,"/size":0,"/vaddr":6444735736,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ?$AA?$AA@"}
 {"/rva":36000,"/size":228,"/vaddr":6442486944,"@id":"?GetDependencyGraph@ReservedForLocalUse@@YAJPEAU_APPX_PROCESS_CONTEXT@@PEAPEBU_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@@Z"}
@@ -90,7 +90,7 @@
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"AccountsMgmtVerifyExchangeMailBoxTokenAuth"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"AreDpiAwarenessContextsEqual"}
 {"/rva":734848,"/size":80,"/vaddr":6443185792,"@id":"AreThereVisibleShutdownScriptsInternal"}
-{"/rva":2474208,"/size":0,"/vaddr":6444925152,"@id":"BaseAnsiCommandLine"}
+{"/rva":2474224,"/size":0,"/vaddr":6444925168,"@id":"BaseAnsiCommandLine"}
 {"/rva":2466240,"/size":0,"/vaddr":6444917184,"@id":"BasePrefixList"}
 {"/rva":531764,"/size":892,"/vaddr":6442982708,"@id":"BasepCopyCompression"}
 {"/rva":482728,"/size":196,"/vaddr":6442933672,"@id":"BasepGetModuleHandleExW"}

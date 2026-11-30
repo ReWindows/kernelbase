@@ -1,6 +1,6 @@
 {"/procedure_size":8,"/rva":533200,"/size":8,"/vaddr":6442984144,"@id":"<lambda_de60afcaebfad0251941b14b9f500853>::<lambda_invoker_cdecl>"}
 {"/rva":2253668,"/size":0,"/vaddr":6444704612,"@id":"??_C@_04DDLBONLJ@?4ppt?$AA@"}
-{"/rva":2288344,"/size":0,"/vaddr":6444739288,"@id":"??_C@_04MNEEANCM@con?4?$AA@"}
+{"/rva":2288336,"/size":0,"/vaddr":6444739280,"@id":"??_C@_04MNEEANCM@con?4?$AA@"}
 {"/rva":2281464,"/size":0,"/vaddr":6444732408,"@id":"??_C@_07BCPCOLOG@?3?3$DATA?$AA@"}
 {"/rva":1740400,"/size":0,"/vaddr":6444191344,"@id":"??_C@_08MJEEPHJC@StrStrNW?$AA@"}
 {"/rva":1731280,"/size":0,"/vaddr":6444182224,"@id":"??_C@_09CFGEIEPC@LocalLock?$AA@"}
@@ -124,7 +124,7 @@
 {"/procedure_size":9,"/rva":547952,"/size":9,"/vaddr":6442998896,"@id":"PropVariantToBoolean"}
 {"/procedure_size":14,"/rva":1057440,"/size":14,"/vaddr":6443508384,"@id":"PropVariantToInt32VectorAlloc"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"RatingEnabledQuery"}
-{"/rva":2433101,"/size":0,"/vaddr":6444884045,"@id":"ReleaseSRWLockShared"}
+{"/rva":2433117,"/size":0,"/vaddr":6444884061,"@id":"ReleaseSRWLockShared"}
 {"/procedure_size":55,"/rva":32128,"/size":55,"/vaddr":6442483072,"@id":"ReservedForLocalUse::GetPackageApplicationContextFromPackageGraph"}
 {"/procedure_size":12,"/rva":1058512,"/size":12,"/vaddr":6443509456,"@id":"SHGetDriveMedia"}
 {"/procedure_size":6,"/rva":533712,"/size":6,"/vaddr":6442984656,"@id":"SamISameSite"}
@@ -220,6 +220,6 @@
 {"/rva":563584,"/size":0,"/vaddr":6443014528,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_SHIsChildOrSelf"}
 {"/rva":563616,"/size":0,"/vaddr":6443014560,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_0_EvtOpenChannelConfig"}
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaIsPegasusConsole"}
-{"/rva":2480112,"/size":0,"/vaddr":6444931056,"@id":"hCodePageKey"}
+{"/rva":2480176,"/size":0,"/vaddr":6444931120,"@id":"hCodePageKey"}
 {"/procedure_size":4,"/rva":533888,"/size":4,"/vaddr":6442984832,"@id":"inet_addr"}
 {"/procedure_size":6,"/rva":438944,"/size":6,"/vaddr":6442889888,"@id":"mixerGetLineInfoW"}

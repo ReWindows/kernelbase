@@ -61,7 +61,7 @@
 {"/rva":2015936,"/size":0,"/vaddr":6444466880,"@id":"??_C@_0CI@IDEOLDAP@NetworkIsolationDeleteUserAppCon@"}
 {"/rva":1872944,"/size":0,"/vaddr":6444323888,"@id":"??_C@_0DK@PCDKFFHO@onecore?2base?2appmodel?2statemanag@"}
 {"/rva":2288688,"/size":0,"/vaddr":6444739632,"@id":"??_C@_0DM@LLBGGANH@onecore?2base?2appmodel?2runtime?2sr@"}
-{"/rva":2298720,"/size":0,"/vaddr":6444749664,"@id":"??_C@_0GD@KCIDLACL@SXS?3?5?$CFs?5?9?5Failing?5thread?5create?5@"}
+{"/rva":2298752,"/size":0,"/vaddr":6444749696,"@id":"??_C@_0GD@KCIDLACL@SXS?3?5?$CFs?5?9?5Failing?5thread?5create?5@"}
 {"/rva":2061440,"/size":0,"/vaddr":6444512384,"@id":"??_C@_0L@CPPHFJGK@MFllMulDiv?$AA@"}
 {"/rva":2087784,"/size":0,"/vaddr":6444538728,"@id":"??_C@_0M@JOKIPFAO@NameMatched?$AA@"}
 {"/rva":2184176,"/size":0,"/vaddr":6444635120,"@id":"??_C@_0M@MOMGNEMP@GetWindowDC?$AA@"}
@@ -85,7 +85,7 @@
 {"/rva":252956,"/size":0,"/vaddr":6442703900,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
 {"/rva":869996,"/size":32,"/vaddr":6443320940,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?TpmCertGetCurrentProtocolVersion@@YAJPEAIPEAG@Z"}
-{"/rva":2481720,"/size":0,"/vaddr":6444932664,"@id":"?g_wil_details_internalSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
+{"/rva":2481784,"/size":0,"/vaddr":6444932728,"@id":"?g_wil_details_internalSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"AuthziLogAuditEvent"}
 {"/procedure_size":6,"/rva":533664,"/size":6,"/vaddr":6442984608,"@id":"BcdGetElementData"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"CAFindByIssuerDN"}
@@ -139,7 +139,7 @@
 {"/rva":955872,"/size":48,"/vaddr":6443406816,"@id":"StmAlignSize"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"SyncGetDeviceUniqueID"}
 {"/procedure_size":3,"/rva":523296,"/size":3,"/vaddr":6442974240,"@id":"ToplSTHeapCostReduced"}
-{"/rva":2439055,"/size":0,"/vaddr":6444889999,"@id":"TryAcquireSRWLockExclusive"}
+{"/rva":2439071,"/size":0,"/vaddr":6444890015,"@id":"TryAcquireSRWLockExclusive"}
 {"/procedure_size":168,"/rva":475140,"/size":168,"/vaddr":6442926084,"@id":"URL::FeedPort"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WFDSvcLowPrivConnectSessionInt"}
 {"/rva":234508,"/size":436,"/vaddr":6442685452,"@id":"WerpRegisterRuntimeExceptionModule"}

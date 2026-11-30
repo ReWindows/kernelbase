@@ -1,5 +1,5 @@
 {"/procedure_size":193,"/rva":933336,"/size":193,"/vaddr":6443384280,"@id":"<lambda_c3988caabe1adf69c9d7980cc5498ce5>::operator()"}
-{"/rva":2288124,"/size":0,"/vaddr":6444739068,"@id":"??_C@_03NKAHBJFB@arm?$AA@"}
+{"/rva":2288136,"/size":0,"/vaddr":6444739080,"@id":"??_C@_03NKAHBJFB@arm?$AA@"}
 {"/rva":2110464,"/size":0,"/vaddr":6444561408,"@id":"??_C@_09HBILKAJD@SetSortBy?$AA@"}
 {"/rva":2090272,"/size":0,"/vaddr":6444541216,"@id":"??_C@_09MOFBPFAJ@AppendRDN?$AA@"}
 {"/rva":1725168,"/size":0,"/vaddr":6444176112,"@id":"??_C@_0BA@BPFNLMCE@BiPlmFreeMemory?$AA@"}
@@ -60,7 +60,7 @@
 {"/rva":2057288,"/size":0,"/vaddr":6444508232,"@id":"??_C@_0CK@DEIGEIMH@LuiRegisterForEnterpriseEsimNoti@"}
 {"/rva":2165744,"/size":0,"/vaddr":6444616688,"@id":"??_C@_0CO@BHPNHFMM@AccountsMgmtMayIgnoreInvalidServ@"}
 {"/rva":1931008,"/size":0,"/vaddr":6444381952,"@id":"??_C@_0CP@KNIKGACG@api?9ms?9win?9storage?9exports?9inter@"}
-{"/rva":2292848,"/size":0,"/vaddr":6444743792,"@id":"??_C@_0DD@KKNFMBJB@WER?1CrashAPI?3?$CFu?3?5ERROR?5Unable?5to@"}
+{"/rva":2292976,"/size":0,"/vaddr":6444743920,"@id":"??_C@_0DD@KKNFMBJB@WER?1CrashAPI?3?$CFu?3?5ERROR?5Unable?5to@"}
 {"/rva":1862520,"/size":0,"/vaddr":6444313464,"@id":"??_C@_0M@KEBAAKIB@MountVolume?$AA@"}
 {"/rva":2220840,"/size":0,"/vaddr":6444671784,"@id":"??_C@_0N@LPKIGHFC@FtpGetFileEx?$AA@"}
 {"/rva":1839848,"/size":0,"/vaddr":6444290792,"@id":"??_C@_0O@LCGKNMD@SwitchDesktop?$AA@"}
@@ -254,7 +254,7 @@
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"ext_ms_win_wer_reporting_l1_1_2_WerStoreQueryReportMetadataV1"}
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetPlatformResourcesModuleHandle"}
 {"/rva":563616,"/size":0,"/vaddr":6443014560,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaHasRenewableDevkitCapabilityCertInFlash"}
-{"/rva":2481400,"/size":0,"/vaddr":6444932344,"@id":"g_wil_details_featurePropertyCacheChangeNotification"}
+{"/rva":2481464,"/size":0,"/vaddr":6444932408,"@id":"g_wil_details_featurePropertyCacheChangeNotification"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"glCopyTexSubImage2D"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"glGetnUniformivEXT"}
 {"/rva":1383992,"/size":0,"/vaddr":6443834936,"@id":"sNativeDigits"}

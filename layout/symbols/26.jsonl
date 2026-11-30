@@ -43,7 +43,7 @@
 {"/rva":2155296,"/size":0,"/vaddr":6444606240,"@id":"??_C@_0BN@ONICPLL@SHGetPropertyStoreFromIDList?$AA@"}
 {"/rva":2101480,"/size":0,"/vaddr":6444552424,"@id":"??_C@_0BP@JHBANKGB@CoGetInterfaceAndReleaseStream?$AA@"}
 {"/rva":1993320,"/size":0,"/vaddr":6444444264,"@id":"??_C@_0CA@IBBJDLF@DnsConnectionUpdateIfIndexTable?$AA@"}
-{"/rva":2294296,"/size":0,"/vaddr":6444745240,"@id":"??_C@_0CE@IOGMNIPL@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5a@"}
+{"/rva":2294432,"/size":0,"/vaddr":6444745376,"@id":"??_C@_0CE@IOGMNIPL@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5a@"}
 {"/rva":2213488,"/size":0,"/vaddr":6444664432,"@id":"??_C@_0CH@KDGHHJAC@IWICBitmapFrameEncode_Initialize@"}
 {"/rva":1910080,"/size":0,"/vaddr":6444361024,"@id":"??_C@_0CM@NNCGOAPA@ext?9ms?9win?9provisioning?9platform@"}
 {"/rva":1780768,"/size":0,"/vaddr":6444231712,"@id":"??_C@_0CP@GPAEPKAE@IsPbmUnregisterAppManagerNotific@"}
@@ -133,7 +133,7 @@
 {"/procedure_size":11,"/rva":1057408,"/size":11,"/vaddr":6443508352,"@id":"VariantToFileTime"}
 {"/procedure_size":3,"/rva":534416,"/size":3,"/vaddr":6442985360,"@id":"VariantToInt32WithDefault"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"VaultCreateItemType"}
-{"/rva":2440257,"/size":0,"/vaddr":6444891201,"@id":"VerSetConditionMask"}
+{"/rva":2440273,"/size":0,"/vaddr":6444891217,"@id":"VerSetConditionMask"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WFDSConMgrReadCeremonyData"}
 {"/procedure_size":29,"/rva":1051984,"/size":29,"/vaddr":6443502928,"@id":"WSASend"}
 {"/procedure_size":28,"/rva":1050304,"/size":28,"/vaddr":6443501248,"@id":"WinStationGetInitialApplication"}

@@ -61,7 +61,7 @@
 {"/rva":1721392,"/size":0,"/vaddr":6444172336,"@id":"??_C@_0CA@NHHDHAGK@RegisterStateChangeNotification?$AA@"}
 {"/rva":2224472,"/size":0,"/vaddr":6444675416,"@id":"??_C@_0CD@BAPIIHMJ@NsiRpcRegisterChangeNotification@"}
 {"/rva":1927296,"/size":0,"/vaddr":6444378240,"@id":"??_C@_0CD@KCFHDBMN@ext?9ms?9onecore?9hcap?9svf?9l1?91?90?4d@"}
-{"/rva":2293280,"/size":0,"/vaddr":6444744224,"@id":"??_C@_0CG@OJALEBEI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5s@"}
+{"/rva":2293456,"/size":0,"/vaddr":6444744400,"@id":"??_C@_0CG@OJALEBEI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5s@"}
 {"/rva":1922192,"/size":0,"/vaddr":6444373136,"@id":"??_C@_0CJ@MLNFOAAH@ext?9ms?9win?9compositor?9hosting?9l1@"}
 {"/rva":1941336,"/size":0,"/vaddr":6444392280,"@id":"??_C@_0CK@PFHJMMDN@api?9ms?9win?9core?9privateprofile?9l@"}
 {"/rva":1939824,"/size":0,"/vaddr":6444390768,"@id":"??_C@_0CM@CNAHGCDL@api?9ms?9win?9core?9textinput?9client@"}
@@ -125,7 +125,7 @@
 {"/procedure_size":286,"/rva":458048,"/size":286,"/vaddr":6442908992,"@id":"PathMatchSingleSpec#1"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"PhoneGetBrandingText"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"RegisterResumingHostCallback"}
-{"/rva":2433184,"/size":0,"/vaddr":6444884128,"@id":"ReleaseSemaphoreWhenCallbackReturns"}
+{"/rva":2433200,"/size":0,"/vaddr":6444884144,"@id":"ReleaseSemaphoreWhenCallbackReturns"}
 {"/procedure_size":6,"/rva":533936,"/size":6,"/vaddr":6442984880,"@id":"RtlAsn1EncodeAndAllocate"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"SHGetLocalizedName"}
 {"/rva":155760,"/size":416,"/vaddr":6442606704,"@id":"SHRegQueryUSValueW"}
@@ -149,7 +149,7 @@
 {"/procedure_size":6,"/rva":533504,"/size":6,"/vaddr":6442984448,"@id":"WerpSetReportApplicationIdentity"}
 {"/procedure_size":71,"/rva":229128,"/size":71,"/vaddr":6442680072,"@id":"WerpValidatePebHeader"}
 {"/procedure_size":28,"/rva":1050304,"/size":28,"/vaddr":6443501248,"@id":"WinStationRevertFromServicesSession"}
-{"/rva":2374208,"/size":0,"/vaddr":6444825152,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_1_dll"}
+{"/rva":2374224,"/size":0,"/vaddr":6444825168,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_1_dll"}
 {"/rva":559940,"/size":139,"/vaddr":6443010884,"@id":"__imp_load_QuirkIsEnabledForPackage2Worker"}
 {"/rva":566760,"/size":0,"/vaddr":6443017704,"@id":"__tailMerge_ext_ms_win_advapi32_npusername_l1_1_0_dll"}
 {"/procedure_size":6,"/rva":533504,"/size":6,"/vaddr":6442984448,"@id":"`anonymous namespace'::IsoGetProcessAndManagerFromPid"}

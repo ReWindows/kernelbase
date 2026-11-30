@@ -78,11 +78,11 @@
 {"/rva":2218720,"/size":0,"/vaddr":6444669664,"@id":"??_C@_0O@POJOAMMC@InternetDialA?$AA@"}
 {"/rva":2277168,"/size":0,"/vaddr":6444728112,"@id":"??_C@_15KLCBHAPF@?$AAM?$AAW?$AA?$AA@"}
 {"/rva":2277808,"/size":0,"/vaddr":6444728752,"@id":"??_C@_15LIMPJJGK@?$AG?$CG?$AGE?$AA?$AA@"}
-{"/rva":2264504,"/size":0,"/vaddr":6444715448,"@id":"??_C@_19GBHMDAJC@?$AAa?$AAu?$AAx?$AA?4?$AA?$AA@"}
+{"/rva":2264536,"/size":0,"/vaddr":6444715480,"@id":"??_C@_19GBHMDAJC@?$AAa?$AAu?$AAx?$AA?4?$AA?$AA@"}
 {"/rva":2271728,"/size":0,"/vaddr":6444722672,"@id":"??_C@_19HHEIMCIC@?$AAU?$AAN?$AAC?$AA?2?$AA?$AA@"}
 {"/rva":1709048,"/size":0,"/vaddr":6444159992,"@id":"??_C@_1BO@PHKIBPOE@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAA?$AAp?$AAp?$AAD?$AAa?$AAt?$AAa?$AA?$AA@"}
 {"/rva":1715872,"/size":0,"/vaddr":6444166816,"@id":"??_C@_1EE@EEJOCBJK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?9?$AAe?$AAf?$AAs?$AAw?$AAr?$AAt?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9@"}
-{"/rva":2293376,"/size":0,"/vaddr":6444744320,"@id":"??_C@_1IE@NHFLLJPC@?$AAA?$AAB?$AAC?$AAD?$AAE?$AAF?$AAG?$AAH?$AAI?$AAJ?$AAK?$AAL?$AAM?$AAN?$AAO?$AAP?$AAQ?$AAR?$AAS?$AAT?$AAU?$AAV?$AAW?$AAX?$AAY?$AAZ?$AAa?$AAb?$AAc?$AAd?$AAe?$AAf@"}
+{"/rva":2293504,"/size":0,"/vaddr":6444744448,"@id":"??_C@_1IE@NHFLLJPC@?$AAA?$AAB?$AAC?$AAD?$AAE?$AAF?$AAG?$AAH?$AAI?$AAJ?$AAK?$AAL?$AAM?$AAN?$AAO?$AAP?$AAQ?$AAR?$AAS?$AAT?$AAU?$AAV?$AAW?$AAX?$AAY?$AAZ?$AAa?$AAb?$AAc?$AAd?$AAe?$AAf@"}
 {"/rva":882340,"/size":720,"/vaddr":6443333284,"@id":"?Commit@StateAtom@@QEAAJAEBVStateContainer@@PEBG@Z"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"?PAL_GetConsoleSessionInfo@Nfp@@YAXPEAKPEA_N@Z"}
 {"/rva":533488,"/size":0,"/vaddr":6442984432,"@id":"?RasSetPerConnectionProxy@@YAKPEAGPEAXKK@Z"}
@@ -101,7 +101,7 @@
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"DrainThreadCoreMessagingCompletions"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"EfsReprotectFile"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"EnterprisePolicyManagerStore_DeleteVirtuallyDeletedHive"}
-{"/rva":2409420,"/size":0,"/vaddr":6444860364,"@id":"EventActivityIdControl#1"}
+{"/rva":2409436,"/size":0,"/vaddr":6444860380,"@id":"EventActivityIdControl#1"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"ExpandEnvironmentStringsForUserA"}
 {"/procedure_size":15,"/rva":1054816,"/size":15,"/vaddr":6443505760,"@id":"GdipCreatePen1"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"GetClassNameW"}

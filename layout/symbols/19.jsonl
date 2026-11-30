@@ -92,7 +92,7 @@
 {"/rva":506348,"/size":100,"/vaddr":6442957292,"@id":"?IsProtectedProcess@@YAHPEAX@Z"}
 {"/rva":170600,"/size":44,"/vaddr":6442621544,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/rva":97936,"/size":0,"/vaddr":6442548880,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
-{"/rva":2299824,"/size":0,"/vaddr":6444750768,"@id":"?WerSvcTriggerGuid@?1??SignalStartWerSvc@@9@9"}
+{"/rva":2299856,"/size":0,"/vaddr":6444750800,"@id":"?WerSvcTriggerGuid@?1??SignalStartWerSvc@@9@9"}
 {"/rva":2270063,"/size":0,"/vaddr":6444721007,"@id":"?_TlgEvent@?3???R<lambda_1ede30d25075fb73de2f4c228178709f>@@QEBA_NAEBUFailureInfo@wil@@@Z@4U<unnamed-type-_TlgEvent>@?3???R1@QEBA_N0@Z@B"}
 {"/procedure_size":417,"/rva":47176,"/size":417,"/vaddr":6442498120,"@id":"AppIntegrityExtensions::PerformPathConsistencyChecks"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"AppxDeletePackageFiles"}

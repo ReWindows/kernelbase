@@ -83,7 +83,7 @@
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"?PAL_RegisterConsoleDisplayStateNotifications@Nfp@@YAXPEAUIConsoleDisplayStateNotification@1@@Z"}
 {"/rva":533488,"/size":0,"/vaddr":6442984432,"@id":"?RasRpcConnectServer@@YAKPEAGPEAPEAX@Z"}
 {"/rva":18200,"/size":52,"/vaddr":6442469144,"@id":"?Reset@ShStrA@@QEAAXXZ"}
-{"/rva":2479996,"/size":0,"/vaddr":6444930940,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@3@@Z@4JC"}
+{"/rva":2480060,"/size":0,"/vaddr":6444931004,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@3@@Z@4JC"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"AppCacheFinalize"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"AuthzInitializeContextFromAuthzContext"}
 {"/rva":1049504,"/size":276,"/vaddr":6443500448,"@id":"BaseRegQueryMultipleClassKeyValues"}
@@ -96,7 +96,7 @@
 {"/procedure_size":31,"/rva":1051936,"/size":31,"/vaddr":6443502880,"@id":"CfSetPinState"}
 {"/procedure_size":31,"/rva":1050528,"/size":31,"/vaddr":6443501472,"@id":"ClusterResourceControl"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"CoGetSystemWow64DirectoryW"}
-{"/rva":2297904,"/size":0,"/vaddr":6444748848,"@id":"CodeGenerationCapabilitySid"}
+{"/rva":2298008,"/size":0,"/vaddr":6444748952,"@id":"CodeGenerationCapabilitySid"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"CreateRectRgnIndirect"}
 {"/procedure_size":6,"/rva":533712,"/size":6,"/vaddr":6442984656,"@id":"CryptXmlClose"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"DrtCreatePnrpBootstrapResolver"}

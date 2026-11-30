@@ -88,10 +88,10 @@
 {"/rva":2277984,"/size":0,"/vaddr":6444728928,"@id":"??_C@_15BCLCKDIO@?$AG?4?$AG?0?$AA?$AA@"}
 {"/rva":2279520,"/size":0,"/vaddr":6444730464,"@id":"??_C@_15DEEIIKJJ@?$PM?R?$AGE?$AA?$AA@"}
 {"/rva":2276052,"/size":0,"/vaddr":6444726996,"@id":"??_C@_15IIIPICMP@?$AB?$AA?$AB?$BC?$AA?$AA@"}
-{"/rva":2297448,"/size":0,"/vaddr":6444748392,"@id":"??_C@_1BO@DDCIOKNA@?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AA?5?$AAP?$AAr?$AAo?$AAm?$AAp?$AAt?$AA?$AA@"}
+{"/rva":2297480,"/size":0,"/vaddr":6444748424,"@id":"??_C@_1BO@DDCIOKNA@?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AA?5?$AAP?$AAr?$AAo?$AAm?$AAp?$AAt?$AA?$AA@"}
 {"/rva":1891768,"/size":0,"/vaddr":6444342712,"@id":"??_C@_1DE@LPIDIJL@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAF?$AAi?$AAl?$AAe?$AAD?$AAo?$AAw?$AAn?$AAg?$AAr?$AAa?$AAd?$AAe?$AA_?$AAV?$AAi?$AAs?$AAt?$AAa?$AA?$AA@"}
 {"/rva":1703632,"/size":0,"/vaddr":6444154576,"@id":"??_C@_1EM@FHJDCJIA@?$AAS?$AAo?$AAn?$AAi?$AAc?$AAW?$AAA?$AAL?$AAL?$AA?4?$AAM?$AAo?$AAb?$AAi?$AAl?$AAe?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AA_?$AAc?$AAw?$AA5?$AAn?$AA1?$AAh?$AA2?$AAt@"}
-{"/rva":2298304,"/size":0,"/vaddr":6444749248,"@id":"??_C@_1GA@IINLKMOD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAH?$AAa?$AAr?$AAd?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc@"}
+{"/rva":2298336,"/size":0,"/vaddr":6444749280,"@id":"??_C@_1GA@IINLKMOD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAH?$AAa?$AAr?$AAd?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc@"}
 {"/rva":873264,"/size":56,"/vaddr":6443324208,"@id":"??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"}
 {"/rva":48520,"/size":0,"/vaddr":6442499464,"@id":"?GetStagedPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/rva":533504,"/size":0,"/vaddr":6442984448,"@id":"?MFGetRandomNumber@@YAJPEAXK@Z"}
@@ -99,9 +99,9 @@
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?TpmAddBlockedCommand@@YAJI@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?TpmOwnerAuthEscrowed@@YAJPEBG@Z"}
 {"/rva":171772,"/size":88,"/vaddr":6442622716,"@id":"?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z"}
-{"/rva":2481480,"/size":0,"/vaddr":6444932424,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
+{"/rva":2481544,"/size":0,"/vaddr":6444932488,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/procedure_size":1554,"/rva":41144,"/size":1554,"/vaddr":6442492088,"@id":"AppIntegrityExtensions::GenerateListOfPackagesToValidate"}
-{"/rva":2481168,"/size":0,"/vaddr":6444932112,"@id":"AppcontainerUserNameSpaceSeparation"}
+{"/rva":2481232,"/size":0,"/vaddr":6444932176,"@id":"AppcontainerUserNameSpaceSeparation"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"CertCloseStore"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"CloseServiceHandle"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"CmpST"}

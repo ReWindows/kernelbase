@@ -102,7 +102,7 @@
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"DevObjCreateDeviceInfoList"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"DriverPackageEnumDriversW"}
 {"/rva":1050576,"/size":0,"/vaddr":6443501520,"@id":"EdpAuditRead"}
-{"/rva":2408559,"/size":0,"/vaddr":6444859503,"@id":"EnterCriticalSection"}
+{"/rva":2408575,"/size":0,"/vaddr":6444859519,"@id":"EnterCriticalSection"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"FlushPrinter"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"FreeWorkerProcessCapabilities"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"FwAllocCheckSize"}
@@ -152,7 +152,7 @@
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"WlanSetUIForwardingNetworkList"}
 {"/procedure_size":6,"/rva":535536,"/size":6,"/vaddr":6442986480,"@id":"WsCheckMustUnderstandHeaders"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"WwanAllocateMemory"}
-{"/rva":2482524,"/size":0,"/vaddr":6444933468,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUgvovnvgibUkvinrhhrlmUkilwfxgUlyquivUznwGEUkivxlnkOlyq@TelemetryPermission"}
+{"/rva":2482588,"/size":0,"/vaddr":6444933532,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUgvovnvgibUkvinrhhrlmUkilwfxgUlyquivUznwGEUkivxlnkOlyq@TelemetryPermission"}
 {"/rva":2473280,"/size":0,"/vaddr":6444924224,"@id":"__hmod__ext_ms_win_advapi32_ntmarta_l1_1_0_dll"}
 {"/rva":2547888,"/size":0,"/vaddr":6444998832,"@id":"__imp_BaseRegSetValue"}
 {"/rva":1685104,"/size":0,"/vaddr":6444136048,"@id":"__imp_NtAccessCheckByTypeResultListAndAuditAlarm"}
@@ -246,7 +246,7 @@
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"ext_ms_win_usp10_l1_1_0_ScriptFreeCache"}
 {"/rva":563584,"/size":0,"/vaddr":6443014528,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetThemeInt"}
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerReportCloseHandle"}
-{"/rva":2479168,"/size":0,"/vaddr":6444930112,"@id":"gSystemInstallLang"}
+{"/rva":2479232,"/size":0,"/vaddr":6444930176,"@id":"gSystemInstallLang"}
 {"/rva":533680,"/size":0,"/vaddr":6442984624,"@id":"glIsShader"}
 {"/rva":1383784,"/size":0,"/vaddr":6443834728,"@id":"iCountry"}
 {"/procedure_size":6,"/rva":438944,"/size":6,"/vaddr":6442889888,"@id":"mmioAdvance"}

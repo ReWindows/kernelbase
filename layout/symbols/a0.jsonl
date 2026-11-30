@@ -111,12 +111,12 @@
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"DragQueryFileA"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"DsIsMangledDnA"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"EdpSetCredServiceInfo"}
-{"/rva":2408474,"/size":0,"/vaddr":6444859418,"@id":"EncodeSystemPointer"}
+{"/rva":2408490,"/size":0,"/vaddr":6444859434,"@id":"EncodeSystemPointer"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"EvtOpenChannelConfig"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"FWVerifyFirewallRuleQuery"}
 {"/rva":1050576,"/size":0,"/vaddr":6443501520,"@id":"FaxPrintCoverPageA"}
 {"/rva":1050576,"/size":0,"/vaddr":6443501520,"@id":"FaxUnregisterServiceProviderExA"}
-{"/rva":2480096,"/size":0,"/vaddr":6444931040,"@id":"Feature_UTF8Allowed__private_propertyCache"}
+{"/rva":2480160,"/size":0,"/vaddr":6444931104,"@id":"Feature_UTF8Allowed__private_propertyCache"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"FindFirstUrlCacheEntryA"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"FtpCommandW"}
 {"/procedure_size":6,"/rva":533488,"/size":6,"/vaddr":6442984432,"@id":"FwTriggerUnregisterWait"}

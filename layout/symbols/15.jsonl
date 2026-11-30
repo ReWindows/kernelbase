@@ -1,4 +1,4 @@
-{"/rva":2288408,"/size":0,"/vaddr":6444739352,"@id":"??_C@_05DLNEMCLN@com5?4?$AA@"}
+{"/rva":2288392,"/size":0,"/vaddr":6444739336,"@id":"??_C@_05DLNEMCLN@com5?4?$AA@"}
 {"/rva":2185960,"/size":0,"/vaddr":6444636904,"@id":"??_C@_09HKJAMJGO@EqualRect?$AA@"}
 {"/rva":1949288,"/size":0,"/vaddr":6444400232,"@id":"??_C@_0BA@IEFIPLEH@ApphelpCheckExe?$AA@"}
 {"/rva":1953960,"/size":0,"/vaddr":6444404904,"@id":"??_C@_0BA@IKMGOKLO@AuthzModifySids?$AA@"}
@@ -79,7 +79,7 @@
 {"/rva":11544,"/size":0,"/vaddr":6442462488,"@id":"?ReportRegWriteErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z"}
 {"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"?TpmCertSetPreferredMaximumProtocolVersion@@YAJIPEAG@Z"}
 {"/rva":1381360,"/size":0,"/vaddr":6443832304,"@id":"?childrenKeyNameString@AppContainerRegistration@@0UCOMMON_STRING@Common@@B"}
-{"/rva":2479488,"/size":0,"/vaddr":6444930432,"@id":"?g_iScheme@@3HA"}
+{"/rva":2479552,"/size":0,"/vaddr":6444930496,"@id":"?g_iScheme@@3HA"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"AccountsMgmtUnadviseAccount"}
 {"/procedure_size":6,"/rva":549984,"/size":6,"/vaddr":6443000928,"@id":"Cab_FreeFileList"}
 {"/rva":553928,"/size":232,"/vaddr":6443004872,"@id":"CalcClientTimeZoneIdAndBias"}
@@ -106,7 +106,7 @@
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"GetOpenPortOrAuthAppAddrScope"}
 {"/rva":1026064,"/size":112,"/vaddr":6443477008,"@id":"GetSystemCpuSetInformation"}
 {"/procedure_size":28,"/rva":1050080,"/size":28,"/vaddr":6443501024,"@id":"ImpersonateLoggedOnUser#1"}
-{"/rva":2290840,"/size":0,"/vaddr":6444741784,"@id":"InstanceCreateFail"}
+{"/rva":2290856,"/size":0,"/vaddr":6444741800,"@id":"InstanceCreateFail"}
 {"/rva":557952,"/size":0,"/vaddr":6443008896,"@id":"IsBaseRegCloseKeyPresent"}
 {"/procedure_size":3,"/rva":529616,"/size":3,"/vaddr":6442980560,"@id":"IsInProcTraceSessionStarted"}
 {"/rva":558036,"/size":0,"/vaddr":6443008980,"@id":"IsRemoteRegQueryMultipleValues2WrapperPresent"}
