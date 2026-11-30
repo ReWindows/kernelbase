@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11504,"/size":24,"@id":"?Clear@StringBuffer@Common@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76888,"/size":104,"@id":"?EnableMunging@URL_STRING@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700820,"/size":560,"@id":"?PathCchCombineA@@YAJPEAD_KPEBD2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703156,"/size":560,"@id":"?PathCchCombineA@@YAJPEAD_KPEBD2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179316,"/size":56,"@id":"BasepGetLatestName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417200,"/size":208,"@id":"CharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418544,"/size":208,"@id":"CharLowerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178384,"/size":80,"@id":"CreateStateChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695280,"/size":96,"@id":"GetConsoleCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697616,"/size":96,"@id":"GetConsoleCursorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43184,"/size":224,"@id":"GetConsoleScreenBufferInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417024,"/size":128,"@id":"InitializeProcThreadAttributeList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635776,"/size":160,"@id":"UrlCanonicalizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418368,"/size":128,"@id":"InitializeProcThreadAttributeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638128,"/size":160,"@id":"UrlCanonicalizeA"}
