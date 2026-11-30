@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":205760,"/size":511,"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70664,"/size":1554,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437792,"/size":48,"@id":"DestroyPrivateObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523200,"/size":16,"@id":"DsLogEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523664,"/size":16,"@id":"DsLogEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":913696,"/size":132,"@id":"FindNextStreamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461488,"/size":96,"@id":"GetIsEdpEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469952,"/size":64,"@id":"IdnToUnicode"}

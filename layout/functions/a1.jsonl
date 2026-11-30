@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":266536,"/size":458,"@id":"?Open@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57416,"/size":100,"@id":"?StrCopyOutW@@YAJPEBGPEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491552,"/size":228,"@id":"AppXGetOSMaxVersionTested"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928368,"/size":15,"@id":"CDefFolderMenu_Create2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928400,"/size":15,"@id":"CDefFolderMenu_Create2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":906592,"/size":112,"@id":"CreateProcessAsUserA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707664,"/size":128,"@id":"DsBindWithSpnExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430592,"/size":48,"@id":"FlsAlloc"}

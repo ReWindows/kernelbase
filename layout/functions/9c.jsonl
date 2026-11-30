@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":474000,"/size":144,"@id":"EnumerateStateAtomValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796064,"/size":48,"@id":"FillConsoleOutputCharacterA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78464,"/size":48,"@id":"GetSidSubAuthority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522976,"/size":8,"@id":"ICClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522928,"/size":6,"@id":"LsCreateSubline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523008,"/size":8,"@id":"ICClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522960,"/size":6,"@id":"LsCreateSubline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541168,"/size":128,"@id":"PerfSetULongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":811376,"/size":404,"@id":"SHRegWriteUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406464,"/size":176,"@id":"TlsFree"}

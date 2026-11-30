@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":859104,"/size":144,"@id":"PcwSendStatelessNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30336,"/size":80,"@id":"PcwSetQueryItemUserData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60216,"/size":84,"@id":"RestrictRegType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928016,"/size":15,"@id":"RpcServerUnsubscribeForNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928064,"/size":15,"@id":"RpcServerUnsubscribeForNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549070,"/size":12,"@id":"__imp_load_BaseRegDeleteKeyEx"}

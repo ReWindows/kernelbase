@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":813808,"/size":128,"@id":"RegLoadAppKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363904,"/size":48,"@id":"SetEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290080,"/size":80,"@id":"StrCmpICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930736,"/size":32,"@id":"VE_GetTileInfoByAppRefFastMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930688,"/size":32,"@id":"VE_GetTileInfoByAppRefFastMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476672,"/size":204,"@id":"VerLanguageNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441312,"/size":16,"@id":"WTSGetServiceSessionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60680,"/size":516,"@id":"WerpRegisterFile"}

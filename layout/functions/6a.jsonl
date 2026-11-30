@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":391264,"/size":224,"@id":"GetCPFileNameFromRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365024,"/size":120,"@id":"GetDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":838832,"/size":64,"@id":"GetPackageOSMaxVersionTested"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927728,"/size":10,"@id":"GetStorageSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925312,"/size":10,"@id":"GetStorageSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552376,"/size":78,"@id":"IsSHCoCreateInstanceWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":857568,"/size":64,"@id":"IsSideloadingPolicyApplied"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161568,"/size":112,"@id":"NlsGetACPFromLocale"}

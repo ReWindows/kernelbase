@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":381120,"/size":656,"@id":"LocalReAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26080,"/size":84,"@id":"OpenStateExplicitForUserSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561520,"/size":53,"@id":"OutputDebugStringA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928784,"/size":32,"@id":"PathCanonicalizeW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523328,"/size":6,"@id":"PropVariantCompareEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928816,"/size":32,"@id":"PathCanonicalizeW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523376,"/size":6,"@id":"PropVariantCompareEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239264,"/size":736,"@id":"RegOpenKeyExInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":901808,"/size":352,"@id":"SetClientTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":931920,"/size":25,"@id":"WSAStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931888,"/size":25,"@id":"WSAStartup"}

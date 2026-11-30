@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":714100,"/size":637,"@id":"BasepGetEdpFileCopyAction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503912,"/size":40,"@id":"EnumSubtreeStateClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465728,"/size":208,"@id":"GetOsSafeBootMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":931520,"/size":16,"@id":"GetPreferredFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931488,"/size":16,"@id":"GetPreferredFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437920,"/size":72,"@id":"GetProcessInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460304,"/size":224,"@id":"ObjectOpenAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222336,"/size":192,"@id":"OpenEventW"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":59996,"/size":220,"@id":"QueryValueInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431488,"/size":160,"@id":"SetNamedPipeHandleState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":904848,"/size":80,"@id":"SetThreadIdealProcessorEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926352,"/size":16,"@id":"SymUnDName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926384,"/size":16,"@id":"SymUnDName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488268,"/size":100,"@id":"ValStateSetPhysicalIndexFromLogical"}

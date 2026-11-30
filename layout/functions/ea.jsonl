@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":895680,"/size":576,"@id":"GetCommConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483360,"/size":192,"@id":"GetPackageApplicationProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568122,"/size":36,"@id":"GetQueuedCompletionStatusEx$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927792,"/size":33,"@id":"K32GetModuleBaseNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927840,"/size":33,"@id":"K32GetModuleBaseNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32852,"/size":256,"@id":"RtlStringCbPrintfExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406640,"/size":192,"@id":"SetProcessValidCallTargets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525592,"/size":92,"@id":"StringCopyWorkerA"}

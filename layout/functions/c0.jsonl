@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":812072,"/size":104,"@id":"OpenPredefinedKeyForSpecialAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418768,"/size":144,"@id":"SetConsoleCtrlHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208096,"/size":288,"@id":"StrTrimW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522800,"/size":7,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522832,"/size":7,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr"}

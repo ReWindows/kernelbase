@@ -2,16 +2,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":105152,"/size":116,"@id":"?PackageFamilyNameFromFullName@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465936,"/size":80,"@id":"BaseFiberStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54728,"/size":212,"@id":"BasepIsProcessLongPathAwareByPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923728,"/size":25,"@id":"BuildSecurityDescriptorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923696,"/size":25,"@id":"BuildSecurityDescriptorA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513456,"/size":204,"@id":"CLOSE_LOCAL_HANDLE_INTERNAL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152344,"/size":56,"@id":"ChrCmpA_inline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169952,"/size":1120,"@id":"CompareStringEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926080,"/size":15,"@id":"CreateXpsRasterizationFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":932240,"/size":15,"@id":"CreateXpsRasterizationFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20340,"/size":572,"@id":"DoFormatDuration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535424,"/size":48,"@id":"EnterCriticalPolicySectionInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706236,"/size":84,"@id":"FileInUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229264,"/size":1504,"@id":"FindFirstFileExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926624,"/size":26,"@id":"GetColorDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926656,"/size":26,"@id":"GetColorDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449008,"/size":80,"@id":"GetTimeFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384768,"/size":304,"@id":"ImpersonateLoggedOnUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":709856,"/size":112,"@id":"IsCharUpperA"}
@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":152400,"/size":128,"@id":"MergeLNFixedVerInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452768,"/size":16,"@id":"PathCchCanonicalize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403760,"/size":276,"@id":"UrlGetPartW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524608,"/size":15,"@id":"WebQueryHttpResponseHeaders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524624,"/size":15,"@id":"WebQueryHttpResponseHeaders"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129744,"/size":220,"@id":"?RegQueryStringAlloc@@YAJPEAUHKEY__@@PEBGPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704752,"/size":64,"@id":"AreThereVisibleLogoffScriptsInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152288,"/size":56,"@id":"CharNextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523088,"/size":10,"@id":"DirAddEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523136,"/size":10,"@id":"DirAddEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140816,"/size":3748,"@id":"EnumResourceNamesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154192,"/size":592,"@id":"GetFileVersionInfoExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490724,"/size":56,"@id":"GetNormalizedExtensionCategory"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":556948,"/size":80,"@id":"IsAppxCreateSharedLocalFolderPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702872,"/size":244,"@id":"LoadVersionResource16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401232,"/size":176,"@id":"LocalUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926720,"/size":32,"@id":"MsiSetInternalUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926752,"/size":32,"@id":"MsiSetInternalUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514840,"/size":276,"@id":"OpenClassesRootInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147376,"/size":8,"@id":"PathMatchSpecW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33108,"/size":126,"@id":"RtlStringVPrintfWorkerW"}
