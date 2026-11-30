@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1681792445U || rva >= image_size) return nullptr;
+if (live_timestamp != 918362665U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "4366064f8200303a795f70729f23ec01a349b2158ee26a0693a1a228a4fc295c"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "72a4030fd018e9a9c8df4120d5498cd0ec43ab066121b9361589d2e539f95e63"; }
 
 // RVA 0x1390; ?GetPackagePath_LocalMachine@ARI@@YAJPEBGPEAIPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t ARI_GetPackagePath_LocalMachine(void* self, const void* p0, void* p1, void* p2) {
@@ -5382,6 +5382,20 @@ inline void URL_STRING_Contract(void* self, std::int32_t p0) {
     using Fn = std::int32_t (*)(void*, const void*, const void*, const void*, std::uint32_t, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86940U)));
     return target(self, p0, p1, p2, p3, p4);
+}
+
+// RVA 0x86940; ?RfxVmtCloseChannel@@YAJPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_RfxVmtCloseChannel(void* p0) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86940U)));
+    return target(p0);
+}
+
+// RVA 0x86940; ?RfxVmtGetDataAvailableEvent@@YAJPEAXPEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_RfxVmtGetDataAvailableEvent(void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86940U)));
+    return target(p0, p1);
 }
 
 // RVA 0x86940; ?RsopAccessCheckByTypeInternal@@YAJPEAX00KPEAU_OBJECT_TYPE_LIST@@KPEAU_GENERIC_MAPPING@@PEAU_PRIVILEGE_SET@@PEAK4PEAH@Z; PDB internal.

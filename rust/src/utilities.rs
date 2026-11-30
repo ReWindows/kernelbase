@@ -5499,6 +5499,22 @@ pub unsafe fn NetWPHelper_PlayEventSound(this: *mut NetWPHelper, p0: *mut ::core
     f(this, p0, p1, p2, p3, p4)
 }
 
+/// CFunc | PDB Internal | ABI __cdecl | ?RfxVmtCloseChannel@@YAJPEAX@Z
+pub unsafe fn RfxVmtCloseChannel(p0: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x86940);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(p0)
+}
+
+/// CFunc | PDB Internal | ABI __cdecl | ?RfxVmtGetDataAvailableEvent@@YAJPEAXPEAPEAX@Z
+pub unsafe fn RfxVmtGetDataAvailableEvent(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x86940);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(p0, p1)
+}
+
 /// CFunc | PDB Internal | ABI __cdecl | ?RsopAccessCheckByTypeInternal@@YAJPEAX00KPEAU_OBJECT_TYPE_LIST@@KPEAU_GENERIC_MAPPING@@PEAU_PRIVILEGE_SET@@PEAK4PEAH@Z
 pub unsafe fn RsopAccessCheckByTypeInternal(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: *mut ::core::ffi::c_void, p5: u32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void) -> i32 {
     let address = crate::resolve(0x86940);
