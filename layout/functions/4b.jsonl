@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11016,"/size":52,"@id":"?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":764992,"/size":208,"@id":"AppXGetDevelopmentMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275508,"/size":208,"@id":"BasepGetFileNameInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845920,"/size":20,"@id":"CoreUICreateDuplicateWindowFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852336,"/size":20,"@id":"CoreUICreateDuplicateWindowFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694668,"/size":140,"@id":"DestroyCodePageHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115712,"/size":96,"@id":"GetConsoleScreenBufferInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852944,"/size":32,"@id":"GetCustomAccentPath"}
@@ -21,6 +21,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":454320,"/size":320,"@id":"SHRegQueryInfoUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462368,"/size":112,"@id":"SetProcessShutdownParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653216,"/size":112,"@id":"StrCSpnIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854912,"/size":16,"@id":"WTSFreeMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854960,"/size":16,"@id":"WTSFreeMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512640,"/size":32,"@id":"__imp_load_AppxValidatePackages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511232,"/size":32,"@id":"__imp_load_TermsrvCreateRegEntry"}

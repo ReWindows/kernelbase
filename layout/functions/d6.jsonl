@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":67520,"/size":32,"@id":"?StringCchCatW@CommonHelper@@SA?BJPEAGIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41884,"/size":209,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446832,"/size":48,"@id":"AddSIDToBoundaryDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515952,"/size":7,"@id":"BSTR_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515936,"/size":7,"@id":"BSTR_UserUnmarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":838528,"/size":336,"@id":"BaseRegDeleteValueInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309420,"/size":68,"@id":"BasepRemoteFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670204,"/size":188,"@id":"GetConstructedLocaleName"}

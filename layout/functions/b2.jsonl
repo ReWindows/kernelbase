@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":840056,"/size":968,"@id":"BaseRegEnumValueOld"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488592,"/size":60,"@id":"CharNextExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144000,"/size":11956,"@id":"CreateProcessInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517568,"/size":6,"@id":"CtfImeDestroyThreadMgr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517616,"/size":6,"@id":"CtfImeDestroyThreadMgr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634656,"/size":48,"@id":"DsFreeNameResultW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273944,"/size":72,"@id":"FindCodePageHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238560,"/size":240,"@id":"GetLocaleInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436752,"/size":192,"@id":"GetPackageTargetPlatformProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849888,"/size":32,"@id":"GetScaleFactorForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849872,"/size":32,"@id":"GetScaleFactorForWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518050,"/size":81,"@id":"GetVolumeInformationByHandleW$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79376,"/size":24,"@id":"PackageIdFromFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474624,"/size":76,"@id":"PathQuoteSpacesW"}
