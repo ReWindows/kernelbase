@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":782148,"/size":408,"@id":"?CreateRepositoryKey@AppXMiniRepository@@CAJPEAXPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244472,"/size":56,"@id":"?FirstLiveSegment@@YAPEAGPEAGPEAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":761536,"/size":208,"@id":"?FixRoamingTimestamps@RoamingTimestampFixer@@SAJPEAXAEBU_FILETIME@@11@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513680,"/size":112,"@id":"?LsaOfflineOpenPolicyExternal@@YAJPEAG000PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513664,"/size":464,"@id":"?LsaOfflineOpenPolicyExternal@@YAJPEAG000PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12472,"/size":56,"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBGAEBUCOMMON_STRING@2@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128888,"/size":72,"@id":"?Verify@_ALTERNATE_PATH@DependencyMiniRepository@ARI@@QEBAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96640,"/size":328,"@id":"CreateEventA"}

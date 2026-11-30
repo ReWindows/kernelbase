@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":511600,"/size":16,"@id":"?SbFilterProcedure_GetFileVersion@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511584,"/size":16,"@id":"?SbFilterProcedure_GetFileVersion@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":763264,"/size":252,"@id":"?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396664,"/size":360,"@id":"BasepAllocateActivationContextActivationBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402904,"/size":304,"@id":"BasepCreateLowBoxSymbolicLinks"}

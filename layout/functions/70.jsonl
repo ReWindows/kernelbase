@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":730312,"/size":112,"@id":"ConsoleCleanupConnectionState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":770736,"/size":64,"@id":"GetCurrentPackageSecurityContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270720,"/size":896,"@id":"GetMBDefault"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511552,"/size":8,"@id":"GetVersionExW_WinBLUE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512192,"/size":48,"@id":"GetVersionExW_WinBLUE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216188,"/size":324,"@id":"GetWindowsLocaleDataByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726800,"/size":144,"@id":"MinSortCompareString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749648,"/size":128,"@id":"PoolPerAppKeyStateInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195488,"/size":96,"@id":"StrIsEqualWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222112,"/size":48,"@id":"WriteConsoleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498640,"/size":32,"@id":"__imp_load_BaseRegRestoreKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514496,"/size":32,"@id":"sqlite3_snprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514464,"/size":16,"@id":"sqlite3_snprintf"}

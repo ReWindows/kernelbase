@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":681344,"/size":172,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511904,"/size":80,"@id":"?DiscoverEndpointEx@@YAJPEBG00KKPEAKPEAW4MDMAuthPolicy@@PEAPEAG333@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511952,"/size":128,"@id":"?DiscoverEndpointEx@@YAJPEBG00KKPEAKPEAW4MDMAuthPolicy@@PEAPEAG333@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":837240,"/size":392,"@id":"BaseSetDnsName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440576,"/size":64,"@id":"GetSecurityDescriptorOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139168,"/size":32,"@id":"LoadStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513408,"/size":16,"@id":"LocalOpenDynData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513376,"/size":16,"@id":"LocalOpenDynData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429072,"/size":208,"@id":"OpenSemaphoreW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52096,"/size":116,"@id":"OpenStateExplicit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":688612,"/size":684,"@id":"ReplaceSeparators"}

@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":321936,"/size":292,"@id":"UrlUnescapeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95584,"/size":16,"@id":"WaitForSingleObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498736,"/size":32,"@id":"__imp_load_BaseUpdateAppcompatCacheWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506048,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l4_1_0_LsaEnumerateTrustedDomains"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506128,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l4_1_0_LsaEnumerateTrustedDomains"}

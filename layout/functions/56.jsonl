@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":69424,"/size":160,"@id":"?IsStringProhibitedStartsWith@ReservedForLocalUse@@YA_NIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46308,"/size":128,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67408,"/size":92,"@id":"?VerifyPackageFullName@Internal@ARI@@YAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843264,"/size":32,"@id":"CGMIsAdministrator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843408,"/size":32,"@id":"CGMIsAdministrator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386080,"/size":240,"@id":"CharUpperBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664288,"/size":3392,"@id":"CreateDirectoryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329152,"/size":336,"@id":"CreateEventW"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":752384,"/size":192,"@id":"RegSetKeyValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724088,"/size":116,"@id":"UTFCPInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":651552,"/size":64,"@id":"WerpNotifyUseStringResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511520,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511520,"/size":20,"@id":"_guard_dispatch_icall_nop"}
