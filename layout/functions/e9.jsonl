@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":46528,"/size":388,"@id":"BasepSetKernelIntegrityLabel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518144,"/size":4,"@id":"CMP_WaitNoPendingInstallEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469808,"/size":112,"@id":"CreateEventExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846272,"/size":32,"@id":"EfsDllGetUserInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846288,"/size":32,"@id":"EfsDllGetUserInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":833520,"/size":96,"@id":"FindFirstChangeNotificationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250528,"/size":212,"@id":"GetCurrentPackageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310944,"/size":204,"@id":"GetQueuedCompletionStatus"}

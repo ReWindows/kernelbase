@@ -5,13 +5,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":400304,"/size":240,"@id":"GetAppContainerAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87936,"/size":400,"@id":"GetCPHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694772,"/size":8208,"@id":"GetCharExpansion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753184,"/size":168,"@id":"GetModuleBaseNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753312,"/size":168,"@id":"GetModuleBaseNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":836672,"/size":64,"@id":"HeapQueryInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505444,"/size":84,"@id":"IsQuirkGetData2WorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296196,"/size":348,"@id":"MakeConstructedLocaleFromHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339232,"/size":96,"@id":"PathUnquoteSpacesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648640,"/size":64,"@id":"RtlpEdpEnabledStateChangedCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731760,"/size":36,"@id":"ScrollConsoleScreenBufferA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731888,"/size":36,"@id":"ScrollConsoleScreenBufferA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666288,"/size":48,"@id":"StrToIntExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482076,"/size":184,"@id":"Template_qjzq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659348,"/size":160,"@id":"_TlgWrite"}

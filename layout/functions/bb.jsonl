@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":452496,"/size":60,"@id":"CancelIoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658618,"/size":161,"@id":"CopyNameGraftNow$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353968,"/size":224,"@id":"GetEnvironmentStrings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853696,"/size":32,"@id":"GetGroupPolicyColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853760,"/size":32,"@id":"GetGroupPolicyColors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55616,"/size":208,"@id":"GetLocalTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354444,"/size":196,"@id":"GetSystemInfoInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693248,"/size":384,"@id":"NlsDispatchAnsiEnumProc"}

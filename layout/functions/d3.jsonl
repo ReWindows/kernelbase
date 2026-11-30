@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32516,"/size":24,"@id":"?DropFragment@URL_STRING@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839536,"/size":232,"@id":"BaseSetNameInReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518672,"/size":9,"@id":"CM_Is_Dock_Station_Present"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518656,"/size":9,"@id":"CM_Is_Dock_Station_Present"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101128,"/size":124,"@id":"GetLocHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458816,"/size":16,"@id":"GetUnicodeStringToEightBitStringRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56128,"/size":32,"@id":"IsTimeZoneRedirectionEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392432,"/size":208,"@id":"LockFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741504,"/size":96,"@id":"PathGetArgsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742016,"/size":64,"@id":"PathIsRelativeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741632,"/size":96,"@id":"PathGetArgsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742144,"/size":64,"@id":"PathIsRelativeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486136,"/size":456,"@id":"PerfpValidateCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303808,"/size":288,"@id":"SetWaitableTimerEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666756,"/size":220,"@id":"UnicodeFromAnsi"}

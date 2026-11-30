@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":787736,"/size":424,"@id":"?SetCapabilities@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389508,"/size":572,"@id":"BaseRegCreateMultipartKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650628,"/size":56,"@id":"BasepChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848832,"/size":25,"@id":"BuildSecurityDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848912,"/size":25,"@id":"BuildSecurityDescriptorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":833616,"/size":788,"@id":"FindFirstStreamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428192,"/size":416,"@id":"SetFileAttributesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34976,"/size":68,"@id":"UnsubscribeStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31424,"/size":192,"@id":"UpdatePackageStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518544,"/size":15,"@id":"UuidCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733200,"/size":48,"@id":"WriteConsoleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733328,"/size":48,"@id":"WriteConsoleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508944,"/size":32,"@id":"__imp_load_DsGetDomainControllerInfoWWorker"}
