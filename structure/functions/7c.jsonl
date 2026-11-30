@@ -11,3 +11,4 @@
 {"@id":"VerifyPackagePublisherA","symbol_ids":["VerifyPackagePublisherA"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
 {"@id":"ldap_add_ext_sW","symbol_ids":["ldap_add_ext_sW","ldap_add_sW","ldap_bind_s","ldap_bind_sW","ldap_check_filterW","ldap_compare_sW","ldap_connect","ldap_control_freeW","ldap_delete_ext_sW","ldap_delete_sW","ldap_escape_filter_elementA","ldap_escape_filter_elementW","ldap_get_next_page_s","ldap_get_optionW","ldap_modify_extW","ldap_modify_ext_sW","ldap_modify_sW","ldap_modrdn_sW","ldap_msgfree","ldap_rename_ext_sW","ldap_searchA","ldap_search_abandon_page","ldap_search_extA","ldap_search_ext_sW","ldap_set_option","ldap_set_optionW","ldap_unbind","ldap_unbind_s","ldap_value_freeW","ldap_value_free_len"]}
+{"@id":"wil_RtlStagingConfig_QueryFeatureState","symbol_ids":["wil_RtlStagingConfig_QueryFeatureState"]}

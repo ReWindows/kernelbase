@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":326364,"/size":173,"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381120,"/size":52,"@id":"?Equals@String@Common@@SAHPEBGK0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470608,"/size":193,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243520,"/size":210,"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":893236,"/size":168,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381172,"/size":128,"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602554,"/size":55,"@id":"BaseDllMapResourceIdW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830400,"/size":68,"@id":"GetFallbackDisplayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435264,"/size":240,"@id":"GetUserOverrideWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303312,"/size":128,"@id":"IsCharAlphaW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464644,"/size":72,"@id":"MapPredefinedRegistryHandleToIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":896208,"/size":144,"@id":"PathAddExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534016,"/size":14,"@id":"VariantInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1110560,"/size":17,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1093488,"/size":90,"@id":"lstrcpyn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327932,"/size":173,"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382688,"/size":52,"@id":"?Equals@String@Common@@SAHPEBGK0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472176,"/size":193,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244608,"/size":210,"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":896116,"/size":168,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382740,"/size":128,"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605146,"/size":55,"@id":"BaseDllMapResourceIdW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833280,"/size":68,"@id":"GetFallbackDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436832,"/size":240,"@id":"GetUserOverrideWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304848,"/size":128,"@id":"IsCharAlphaW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466212,"/size":72,"@id":"MapPredefinedRegistryHandleToIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":899088,"/size":144,"@id":"PathAddExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535632,"/size":14,"@id":"VariantInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1113504,"/size":17,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1096384,"/size":90,"@id":"lstrcpyn"}

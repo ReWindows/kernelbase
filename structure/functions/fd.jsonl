@@ -14,3 +14,4 @@
 {"@id":"__imp_load_WaitForMachinePolicyForegroundProcessingInternalWorker","symbol_ids":["__imp_load_WaitForMachinePolicyForegroundProcessingInternalWorker"]}
 {"@id":"vhwprintf_s","symbol_ids":["vhwprintf_s"]}
 {"@id":"wil::details::ThreadFailureCallbackFn<<lambda_1dbeb09656e349488b0f145383fe40f2> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_1dbeb09656e349488b0f145383fe40f2> >::NotifyFailure"]}
+{"@id":"wil_details_StagingConfigFeature_HasUniqueState","symbol_ids":["wil_details_StagingConfigFeature_HasUniqueState"]}
