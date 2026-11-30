@@ -31,4 +31,4 @@
 {"@id":"SetEnvironmentStringsW","symbol_ids":["SetEnvironmentStringsW"]}
 {"@id":"VerifyParametersAndGetEffectivePackageMoniker","symbol_ids":["VerifyParametersAndGetEffectivePackageMoniker"]}
 {"@id":"__imp_load_BasepNotifyLoadStringResource","symbol_ids":["__imp_load_BasepNotifyLoadStringResource"]}
-{"@id":"ubrk_getLocaleByType","symbol_ids":["ubrk_getLocaleByType","ucal_getDefaultTimeZone","uenum_next","uenum_unext","uplrules_openForType","uregex_end64","uregex_start64","utext_setup","utmscale_fromInt64","utmscale_toInt64"]}
+{"@id":"ubrk_getLocaleByType","symbol_ids":["ubrk_getLocaleByType","ucal_get","ucal_getDefaultTimeZone","uenum_next","uenum_unext","uplrules_openForType","uregex_end64","uregex_start64","ures_open","ures_openDirect","utext_setup","utmscale_fromInt64","utmscale_toInt64"]}

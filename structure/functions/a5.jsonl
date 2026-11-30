@@ -17,3 +17,4 @@
 {"@id":"ResetWriteWatch","symbol_ids":["ResetWriteWatch"]}
 {"@id":"TestRecoverResults","symbol_ids":["TestRecoverResults"]}
 {"@id":"__imp_load_QueryActCtxWWorker","symbol_ids":["__imp_load_QueryActCtxWWorker"]}
+{"@id":"ures_getUTF8StringByIndex","symbol_ids":["ures_getUTF8StringByIndex"]}

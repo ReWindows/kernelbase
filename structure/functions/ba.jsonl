@@ -1,5 +1,5 @@
 {"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAF@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAF@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
-{"@id":"??$_Insertion_sort_unchecked@PEAUAggregateReport@details@tip2@@U?$less@X@std@@@std@@YAPEAUAggregateReport@details@tip2@@QEAU123@0U?$less@X@0@@Z","symbol_ids":["??$_Insertion_sort_unchecked@PEAUAggregateReport@details@tip2@@U?$less@X@std@@@std@@YAPEAUAggregateReport@details@tip2@@QEAU123@0U?$less@X@0@@Z"]}
+{"@id":"??$lower_bound@PEAUAggregateReport@tip2@@UAggregateReportId@2@@std@@YAPEAUAggregateReport@tip2@@PEAU12@0AEBUAggregateReportId@2@@Z","symbol_ids":["??$lower_bound@PEAUAggregateReport@tip2@@UAggregateReportId@2@@std@@YAPEAUAggregateReport@tip2@@PEAU12@0AEBUAggregateReportId@2@@Z"]}
 {"@id":"??$parse_type@I@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@I@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
 {"@id":"?Close@StateLock@@SAJPEAU_HSTATE_LOCK@@@Z","symbol_ids":["?Close@StateLock@@SAJPEAU_HSTATE_LOCK@@@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
@@ -23,3 +23,4 @@
 {"@id":"SetConsoleDisplayMode","symbol_ids":["SetConsoleDisplayMode"]}
 {"@id":"WdiGetEvent","symbol_ids":["WdiGetEvent","WdiGetInstanceFilePath","WdiGetParameterName","WdiGetQueuedResolutionPriority","WdiGetScenarioInstances","WdiIsQueuedResolutionAdmin"]}
 {"@id":"__imp_load_QuirkIsEnabled3Worker","symbol_ids":["__imp_load_QuirkIsEnabled3Worker"]}
+{"@id":"wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::operator()","symbol_ids":["wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::operator()"]}

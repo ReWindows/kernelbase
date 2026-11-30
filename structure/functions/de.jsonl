@@ -16,3 +16,4 @@
 {"@id":"UrlCombineA","symbol_ids":["UrlCombineA"]}
 {"@id":"__imp_load_BaseRegOpenKey","symbol_ids":["__imp_load_BaseRegOpenKey"]}
 {"@id":"api_ms_win_shcore_taskpool_l1_1_0_SHTaskPoolGetCurrentThreadLifetime","symbol_ids":["api_ms_win_shcore_taskpool_l1_1_0_SHTaskPoolGetCurrentThreadLifetime","api_ms_win_shcore_taskpool_l1_1_0_SHTaskPoolQueueTask","api_ms_win_shcore_thread_l1_1_0_SHCreateThreadRef","api_ms_win_shcore_thread_l1_1_0_SHGetThreadRef"]}
+{"@id":"ucal_setDateTime","symbol_ids":["ucal_setDateTime"]}

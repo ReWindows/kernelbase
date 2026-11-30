@@ -2,7 +2,6 @@
 {"@id":"??$parse_type@E@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@E@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
-{"@id":"?find_in_list@fc@@YAPEAIAEBV?$vector_nothrow@I@1@_K@Z","symbol_ids":["?find_in_list@fc@@YAPEAIAEBV?$vector_nothrow@I@1@_K@Z"]}
 {"@id":"GetPhysicallyInstalledSystemMemory","symbol_ids":["GetPhysicallyInstalledSystemMemory"]}
 {"@id":"Internal_EnumSystemCodePages","symbol_ids":["Internal_EnumSystemCodePages"]}
 {"@id":"PrivCopyFileExW$fin$0","symbol_ids":["PrivCopyFileExW$fin$0"]}

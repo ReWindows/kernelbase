@@ -11,5 +11,4 @@
 {"@id":"TZItoRTL_TZI","symbol_ids":["TZItoRTL_TZI"]}
 {"@id":"WerpSetMaxProcessHoldMilliseconds$fin$0","symbol_ids":["WerpSetMaxProcessHoldMilliseconds$fin$0"]}
 {"@id":"__imp_load_FreeGPOListInternalAWorker","symbol_ids":["__imp_load_FreeGPOListInternalAWorker"]}
-{"@id":"uenum_reset","symbol_ids":["uenum_reset","ulocdata_getCLDRVersion"]}
 {"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath","symbol_ids":["wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"]}

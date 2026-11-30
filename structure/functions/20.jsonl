@@ -5,7 +5,7 @@
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestValidate@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestValidate@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetIsDevelopmentMode@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z","symbol_ids":["?GetIsDevelopmentMode@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z"]}
 {"@id":"?PreCreationExtension_Start_@AppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@QEAAXXZ","symbol_ids":["?PreCreationExtension_Start_@AppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@QEAAXXZ"]}
-{"@id":"?__clone@?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEBAXPEAV?$__base@$$A6AJXZ@23@@Z","symbol_ids":["?__clone@?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEBAXPEAV?$__base@$$A6AJXZ@23@@Z","?__clone@?$__func@P6AXXZ$$A6AXXZ@__function@wistd@@UEBAXPEAV?$__base@$$A6AXXZ@23@@Z","?__move@?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEAAXPEAV?$__base@$$A6AJXZ@23@@Z","?__move@?$__func@P6AXXZ$$A6AXXZ@__function@wistd@@UEAAXPEAV?$__base@$$A6AXXZ@23@@Z"]}
+{"@id":"?__clone@?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEBAXPEAV?$__base@$$A6AJXZ@23@@Z","symbol_ids":["?__clone@?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEBAXPEAV?$__base@$$A6AJXZ@23@@Z","?__move@?$__func@P6AJXZ$$A6AJXZ@__function@wistd@@UEAAXPEAV?$__base@$$A6AJXZ@23@@Z"]}
 {"@id":"?dtoa@internal@rapidjson@@YAPEADNPEADH@Z","symbol_ids":["?dtoa@internal@rapidjson@@YAPEADNPEADH@Z"]}
 {"@id":"AppXPreCreationExtension","symbol_ids":["AppXPreCreationExtension"]}
 {"@id":"AreDvdCodecsEnabled","symbol_ids":["AreDvdCodecsEnabled"]}

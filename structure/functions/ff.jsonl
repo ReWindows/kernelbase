@@ -5,7 +5,6 @@
 {"@id":"?RecoverResults@details@tip2@@YAJPEBUTestRecoveryInfo@@PEBUTestRecoveryContext@12@@Z","symbol_ids":["?RecoverResults@details@tip2@@YAJPEBUTestRecoveryInfo@@PEBUTestRecoveryContext@12@@Z"]}
 {"@id":"?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z"]}
 {"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z","symbol_ids":["?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"AddPackageNameAliasesByPackageDependency","symbol_ids":["AddPackageNameAliasesByPackageDependency"]}
 {"@id":"CompareStringA","symbol_ids":["CompareStringA"]}
 {"@id":"CreateCacheServerRpcBinding","symbol_ids":["CreateCacheServerRpcBinding","GetDefaultContentDecryptionModuleFactory","GetServerForPMP"]}

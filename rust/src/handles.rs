@@ -380,7 +380,7 @@ pub struct fc_details_FeatureTuningTelemetryCore { _opaque: [u8; 0] }
 pub struct fc_details_config_info { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct fc_experiment_report { _opaque: [u8; 0] }
+pub struct fc_details_registry_store_lock { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct fc_registry_store { _opaque: [u8; 0] }
@@ -527,6 +527,9 @@ pub struct stdext_bad_array_new_length { _opaque: [u8; 0] }
 pub struct stdext_exception { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct tip2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tip2_details { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -581,7 +584,7 @@ pub struct tip2_details_TipTelemetryReporter { _opaque: [u8; 0] }
 pub struct tip2_details_abi { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip2_vector_nothrow_struct_tip2__details__AggregateReport { _opaque: [u8; 0] }
+pub struct tip2_vector_nothrow_struct_tip2__AggregateReport { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip2_vector_nothrow_struct_tip2__details__TestData { _opaque: [u8; 0] }

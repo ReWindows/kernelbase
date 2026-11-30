@@ -20,3 +20,4 @@
 {"@id":"TelpReadGroupPolicySetting","symbol_ids":["TelpReadGroupPolicySetting"]}
 {"@id":"TelpReadRegistryDword","symbol_ids":["TelpReadRegistryDword"]}
 {"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}
+{"@id":"wistd::__function::__func<<lambda_73cdd6e38ae30543435789b791915d04>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__clone","symbol_ids":["wistd::__function::__func<<lambda_73cdd6e38ae30543435789b791915d04>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__clone","wistd::__function::__func<<lambda_73cdd6e38ae30543435789b791915d04>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__move"]}

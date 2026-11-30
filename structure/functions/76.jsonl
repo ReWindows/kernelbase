@@ -3,6 +3,7 @@
 {"@id":"?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z","symbol_ids":["?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z"]}
 {"@id":"?DeleteSubKeyTree@RegistryKey@Common@@QEAAJPEBG@Z","symbol_ids":["?DeleteSubKeyTree@RegistryKey@Common@@QEAAJPEBG@Z"]}
 {"@id":"?FormatApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBG0PEAIPEAG@Z","symbol_ids":["?FormatApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBG0PEAIPEAG@Z"]}
+{"@id":"?Record@TestReportingCache@details@tip2@@QEAA?AV?$map@UAggregateReportId@tip2@@UAggregateReportData@2@U?$less@UAggregateReportId@tip2@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@tip2@@UAggregateReportData@2@@std@@@details_abi@2@@std@@XZ","symbol_ids":["?Record@TestReportingCache@details@tip2@@QEAA?AV?$map@UAggregateReportId@tip2@@UAggregateReportData@2@U?$less@UAggregateReportId@tip2@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@tip2@@UAggregateReportData@2@@std@@@details_abi@2@@std@@XZ"]}
 {"@id":"?get_keypath_for_store@fc@@YAXW4store_type@1@W4store_kind@1@_KPEAG@Z","symbol_ids":["?get_keypath_for_store@fc@@YAXW4store_type@1@W4store_kind@1@_KPEAG@Z"]}
 {"@id":"?is_tson@tson@@YA_NPEAX_K@Z","symbol_ids":["?is_tson@tson@@YA_NPEAX_K@Z"]}
 {"@id":"BaseRegOpenClassKeyRoot","symbol_ids":["BaseRegOpenClassKeyRoot"]}
@@ -17,4 +18,4 @@
 {"@id":"UrlIsNoHistoryW","symbol_ids":["UrlIsNoHistoryW"]}
 {"@id":"VirtualFreeEx","symbol_ids":["VirtualFreeEx"]}
 {"@id":"api_ms_win_appmodel_runtime_internal_l1_1_10_GetCurrentPackageInfo3","symbol_ids":["api_ms_win_appmodel_runtime_internal_l1_1_10_GetCurrentPackageInfo3","api_ms_win_appmodel_runtime_internal_l1_1_10_GetCurrentPackageInfo_PackageNameAliases","api_ms_win_appmodel_runtime_internal_l1_1_10_GetPackageInfo3","api_ms_win_appmodel_runtime_internal_l1_1_10_GetPackageNameAliasesByPackageFullName","api_ms_win_appmodel_runtime_internal_l1_1_11_GetCurrentPackageInfo3","api_ms_win_appmodel_runtime_internal_l1_1_11_GetCurrentPackageInfo_PackageNameAliases","api_ms_win_appmodel_runtime_internal_l1_1_11_GetPackageInfo3","api_ms_win_appmodel_runtime_internal_l1_1_11_GetPackageNameAliasesByPackageFullName","api_ms_win_appmodel_runtime_internal_l1_1_7_GetCurrentPackageInfo3","api_ms_win_appmodel_runtime_internal_l1_1_7_GetPackageInfo3","api_ms_win_appmodel_runtime_internal_l1_1_8_GetCurrentPackageInfo3","api_ms_win_appmodel_runtime_internal_l1_1_8_GetPackageInfo3","api_ms_win_appmodel_runtime_internal_l1_1_9_GetCurrentPackageInfo3","api_ms_win_appmodel_runtime_internal_l1_1_9_GetPackageInfo3"]}
-{"@id":"sqlite3_column_double","symbol_ids":["sqlite3_column_double","sqlite3_value_double"]}
+{"@id":"sqlite3_column_double","symbol_ids":["sqlite3_column_double","sqlite3_value_double","ucal_getNow"]}
