@@ -20,7 +20,7 @@
 {"@id":"DnsApiRealloc","symbol_ids":["DnsApiRealloc","EnclaveAttestationConfigure"]}
 {"@id":"DnsGetPolicyTableInfo","symbol_ids":["DnsGetPolicyTableInfo","DnsGetPolicyTableInfoPrivate"]}
 {"@id":"Dns_CreateSocketEx","symbol_ids":["Dns_CreateSocketEx"]}
-{"@id":"EXPERIMENTAL_WebAuthNIsUserVerifyingNativePlatformAuthenticatorAvailable","symbol_ids":["EXPERIMENTAL_WebAuthNIsUserVerifyingNativePlatformAuthenticatorAvailable","WebAuthNIsUserVerifyingPlatformAuthenticatorAvailable","WebAuthNSyncIsFirstPartyProviderSupported","WebAuthNSyncIsProviderSupported","WebAuthNSyncIsThirdPartyProviderSupported"]}
+{"@id":"EXPERIMENTAL_WebAuthNIsUserVerifyingNativePlatformAuthenticatorAvailable","symbol_ids":["EXPERIMENTAL_WebAuthNIsUserVerifyingNativePlatformAuthenticatorAvailable","WebAuthNIsUserVerifyingPlatformAuthenticatorAvailable","WebAuthNSyncIsFirstPartyProviderSupported","WebAuthNSyncIsThirdPartyProviderSupported"]}
 {"@id":"EndDialog","symbol_ids":["EndDialog"]}
 {"@id":"FWEnumDynamicKeywordAddressById0","symbol_ids":["FWEnumDynamicKeywordAddressById0"]}
 {"@id":"FastMimeGetFileExtension","symbol_ids":["FastMimeGetFileExtension"]}

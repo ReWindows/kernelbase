@@ -5,7 +5,6 @@
 {"@id":"?InitUserAgentGlobals@@YAXPEAD@Z","symbol_ids":["?InitUserAgentGlobals@@YAXPEAD@Z","DsFreeNgcKey","EapHostPeerFreeMemory","PathStripPathA","ldap_memfree","ldap_memfreeA"]}
 {"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
 {"@id":"?PathMatchSpecHelper@@YAHPEBD0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBD0K@Z"]}
-{"@id":"?Provider@FeatureTuningTelemetryCore@details@fc@@SAQEBU_tlgProvider_t@@XZ","symbol_ids":["?Provider@FeatureTuningTelemetryCore@details@fc@@SAQEBU_tlgProvider_t@@XZ"]}
 {"@id":"?RecordFeatureError@FeatureStateData@details_abi@wil@@QEAA_NIAEBUFEATURE_ERROR@@@Z","symbol_ids":["?RecordFeatureError@FeatureStateData@details_abi@wil@@QEAA_NIAEBUFEATURE_ERROR@@@Z"]}
 {"@id":"?Verify@_REDIRECTION_DLL@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_REDIRECTION_DLL@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
 {"@id":"?_Doraise@bad_alloc@stdext@@MEBAXXZ","symbol_ids":["?_Doraise@bad_alloc@stdext@@MEBAXXZ"]}
