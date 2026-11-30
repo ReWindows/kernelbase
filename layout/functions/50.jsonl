@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":294432,"/size":144,"@id":"CharPrevW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398176,"/size":112,"@id":"EnumCalendarInfoExEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449216,"/size":80,"@id":"GetExitCodeThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525888,"/size":6,"@id":"MsiDatabaseIsTablePersistentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526320,"/size":6,"@id":"MsiDatabaseIsTablePersistentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863376,"/size":172,"@id":"PerfpFindQueryItemInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533212,"/size":468,"@id":"PerfpRegisterCounterSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":809520,"/size":144,"@id":"SHRegSetUSValueA"}

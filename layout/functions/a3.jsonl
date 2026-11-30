@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":51108,"/size":60,"@id":"SetTEBLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67860,"/size":108,"@id":"StringCopyWorkerW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456544,"/size":160,"@id":"UpdatePackageStatusForUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925104,"/size":10,"@id":"VarBstrFromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925088,"/size":10,"@id":"VarBstrFromBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50692,"/size":124,"@id":"WilInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563090,"/size":32,"@id":"`WerpAcquirePebLock'::`1'::filt$0"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":730168,"/size":332,"@id":"?EscapeSpaces@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66492,"/size":339,"@id":"?WerpAddRuntimeDllToPEB@@YAJPEAU_WER_RUNTIME_DLL@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126184,"/size":660,"@id":"?_FindPackagesByPackageFamily@ReservedForLocalUse@@YAJPEBGIPEAIPEAPEAG1PEAG11@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923216,"/size":32,"@id":"ARGBColorFromEnumI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927744,"/size":32,"@id":"ARGBColorFromEnumI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538544,"/size":48,"@id":"BaseInitAppcompatCacheSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":886976,"/size":44,"@id":"BasepAnsiStringToUnicodeSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463824,"/size":144,"@id":"BasepFreePrefixAlias"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18832,"/size":28,"@id":"PathUnExpandEnvStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500672,"/size":68,"@id":"QueryKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422208,"/size":128,"@id":"RemoveCtrlHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927152,"/size":56,"@id":"SHRegGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927040,"/size":56,"@id":"SHRegGetValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724736,"/size":48,"@id":"StrCatBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726272,"/size":216,"@id":"StrTrimA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":915280,"/size":396,"@id":"TerminateProcessOnMemoryExhaustion"}

@@ -3,14 +3,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":799652,"/size":140,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477520,"/size":48,"@id":"ConvertDefaultLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":876960,"/size":112,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526256,"/size":6,"@id":"DsaDisableUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526240,"/size":6,"@id":"DsaDisableUpdates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":814912,"/size":320,"@id":"EnumPageFilesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":899536,"/size":208,"@id":"GetClientTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422608,"/size":144,"@id":"GetDateFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268768,"/size":48,"@id":"GetUserDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264528,"/size":336,"@id":"LoadStringBaseExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924512,"/size":15,"@id":"NetpManageMachineSecret2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924560,"/size":15,"@id":"NetpManageMachineSecret2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22472,"/size":120,"@id":"ReverseBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406080,"/size":272,"@id":"TlsAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26560,"/size":876,"@id":"UnhandledExceptionFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526304,"/size":6,"@id":"showInAddressBookArrayV1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526288,"/size":6,"@id":"showInAddressBookArrayV1"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25708,"/size":111,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":904676,"/size":76,"@id":"BasepGetConsoleHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168048,"/size":752,"@id":"FindNLSStringEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527216,"/size":10,"@id":"GetApplicationURL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527232,"/size":10,"@id":"GetApplicationURL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30576,"/size":80,"@id":"GetCachedSigningLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":912128,"/size":128,"@id":"GetDiskFreeSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260480,"/size":1200,"@id":"GetVolumePathNameInternalW"}

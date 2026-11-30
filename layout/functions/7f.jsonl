@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":470272,"/size":320,"@id":"SetFileSecurityW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538992,"/size":56,"@id":"SetSystemTimeAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468736,"/size":80,"@id":"StrToIntA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927472,"/size":21,"@id":"UrlEscapeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927568,"/size":25,"@id":"wvnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927328,"/size":21,"@id":"UrlEscapeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927456,"/size":25,"@id":"wvnsprintfW"}

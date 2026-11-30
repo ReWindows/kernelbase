@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":97952,"/size":124,"@id":"CreateStateSubcontainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427072,"/size":160,"@id":"GetFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434704,"/size":256,"@id":"GetProcessMemoryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927968,"/size":26,"@id":"HostNameToPunycode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927872,"/size":26,"@id":"HostNameToPunycode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424192,"/size":48,"@id":"IS_DBCS_ENABLED"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25152,"/size":272,"@id":"InternetTimeFromSystemTimeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":907101,"/size":53,"@id":"IsGlobalDeviceMap$fin$0"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213076,"/size":58,"@id":"?DetectDots@URL@@QEAAKPEAPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824032,"/size":52,"@id":"?Log_Win32@in1diag3@details@wil@@YAKPEAXIPEBDK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526400,"/size":6,"@id":"?pcwum_StmCoalesceChunks@@YAJPEAPEAXPEAKPEAU_STM_STREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525296,"/size":6,"@id":"?pcwum_StmCoalesceChunks@@YAJPEAPEAXPEAKPEAU_STM_STREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140096,"/size":160,"@id":"AppContainerLookupMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707040,"/size":96,"@id":"BaseCheckAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":918188,"/size":432,"@id":"BasepGetNameNonVolatile"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":530412,"/size":52,"@id":"McGenEventUnregister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799936,"/size":176,"@id":"PathIsLFNFileSpecW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476832,"/size":32,"@id":"PsmIsDynamicKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926816,"/size":30,"@id":"SHGetSetSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926672,"/size":30,"@id":"SHGetSetSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166576,"/size":64,"@id":"SetThreadLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553667,"/size":12,"@id":"__imp_load_QuirkIsEnabledForProcessWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557888,"/size":32,"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW"}
