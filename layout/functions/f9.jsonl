@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":46856,"/size":269,"@id":"<lambda_d00cdc3738baea3befa35bfbc13d8c91>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1458212,"/size":1672,"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAN@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1554452,"/size":140,"@id":"??$Status@AEAIAEAY0M@D@FeatureTuningClientTelemetryCore@details@fc@@SAXAEAIAEAY0M@D@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1458196,"/size":1672,"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAN@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1554436,"/size":140,"@id":"??$Status@AEAIAEAY0M@D@FeatureTuningClientTelemetryCore@details@fc@@SAXAEAIAEAY0M@D@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":932512,"/size":120,"@id":"?DetectAbsolutePath@URL@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459856,"/size":90,"@id":"?DetectServer@URL@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55216,"/size":80,"@id":"?LogDeleteSettingStart@Logging@@SAJXZ"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27084,"/size":100,"@id":"?replace@?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@IEAAX$$QEAV123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367960,"/size":144,"@id":"BasepIsLogonSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":736332,"/size":239,"@id":"DaxLookasideGetCurrentUserSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1258816,"/size":80,"@id":"DsFreeDomainControllerInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1258800,"/size":80,"@id":"DsFreeDomainControllerInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":954840,"/size":180,"@id":"GetLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540832,"/size":444,"@id":"IsValidCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":747504,"/size":724,"@id":"LocalReAlloc"}
@@ -22,6 +22,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1632816,"/size":384,"@id":"SetClientTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1674448,"/size":32,"@id":"WSAStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1153616,"/size":48,"@id":"Wow64GetThreadContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1245903,"/size":18,"@id":"__imp_load_BrokeredRemoveDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1245887,"/size":18,"@id":"__imp_load_BrokeredRemoveDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1676496,"/size":16,"@id":"_guard_xfg_dispatch_icall_nop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1661776,"/size":32,"@id":"ubrk_openRules"}

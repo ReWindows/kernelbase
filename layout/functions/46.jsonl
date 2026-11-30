@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1535416,"/size":192,"@id":"??$_Guess_median_unchecked@PEAUAggregateReport@tip2@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@tip2@@00U?$less@X@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1210524,"/size":64,"@id":"??$tip_make_shared_nothrow@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@$$V@details@tip2@@YA?AV?$com_ptr_t@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1535400,"/size":192,"@id":"??$_Guess_median_unchecked@PEAUAggregateReport@tip2@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@tip2@@00U?$less@X@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1210508,"/size":64,"@id":"??$tip_make_shared_nothrow@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@$$V@details@tip2@@YA?AV?$com_ptr_t@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":945436,"/size":60,"@id":"??_GStateSpace@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423404,"/size":83,"@id":"?CanonServer@@YAXPEBU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29200,"/size":188,"@id":"?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z"}
@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":143968,"/size":352,"@id":"?EnumKey@RegistryKey@Common@@QEAAJKAEAVStringBuffer@2@PEAU_FILETIME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451536,"/size":624,"@id":"?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791096,"/size":48,"@id":"?GetResourceId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1210168,"/size":356,"@id":"?MergeCachedResults@details@tip2@@YAXAEAV?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEBV?$vector_nothrow@UAggregateReport@tip2@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1430052,"/size":476,"@id":"?Open@ApplicationUser_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1282128,"/size":32,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1210152,"/size":356,"@id":"?MergeCachedResults@details@tip2@@YAXAEAV?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEBV?$vector_nothrow@UAggregateReport@tip2@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1430036,"/size":476,"@id":"?Open@ApplicationUser_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1282112,"/size":32,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1087136,"/size":32,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1288912,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1288896,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":782016,"/size":144,"@id":"AppPolicyGetProcessTerminationMethod"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1259344,"/size":80,"@id":"DsUnBindW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1259328,"/size":80,"@id":"DsUnBindW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1127344,"/size":304,"@id":"EnumSystemFirmwareTables"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676432,"/size":784,"@id":"GetVolumeInformationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":819472,"/size":288,"@id":"LocalLock"}
@@ -23,5 +23,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":442544,"/size":544,"@id":"UrlCanonicalizeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1138304,"/size":16,"@id":"WerRegisterRuntimeExceptionModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1677511,"/size":54,"@id":"WerpRegisterRuntimeExceptionModule$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1313236,"/size":108,"@id":"_FillBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1242692,"/size":18,"@id":"__imp_load_HasPolicyForegroundProcessingCompletedInternalWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1313220,"/size":108,"@id":"_FillBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1242676,"/size":18,"@id":"__imp_load_HasPolicyForegroundProcessingCompletedInternalWorker"}

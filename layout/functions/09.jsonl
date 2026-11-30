@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1539952,"/size":232,"@id":"??$recover_vector@UAggregateReport@tip2@@@details@tip2@@YA_NQEAXPEBXAEAV?$vector_nothrow@UAggregateReport@tip2@@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1539936,"/size":232,"@id":"??$recover_vector@UAggregateReport@tip2@@@details@tip2@@YA_NQEAXPEBXAEAV?$vector_nothrow@UAggregateReport@tip2@@@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38132,"/size":20,"@id":"?AutoReleaseAppXContext@ReservedForLocalUse@@YAXPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1036044,"/size":52,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1352396,"/size":368,"@id":"?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1414412,"/size":940,"@id":"?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1230428,"/size":108,"@id":"?GrisuRound@internal@rapidjson@@YAXPEADH_K111@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1567024,"/size":144,"@id":"?LockExclusive@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@AEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1352380,"/size":368,"@id":"?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1414396,"/size":940,"@id":"?GetApplicationData@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@0PEAU23@111PEAPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1230412,"/size":108,"@id":"?GrisuRound@internal@rapidjson@@YAXPEADH_K111@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1567008,"/size":144,"@id":"?LockExclusive@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@AEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1116980,"/size":116,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1571668,"/size":208,"@id":"?WriteInt64@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1581296,"/size":920,"@id":"?report@details@fc@@YAXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@wistd@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1571652,"/size":208,"@id":"?WriteInt64@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1581280,"/size":920,"@id":"?report@details@fc@@YAXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@wistd@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":779696,"/size":160,"@id":"AppPolicyGetClrCompat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1140708,"/size":572,"@id":"BaseRegMapClassOnAccessDenied"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1653088,"/size":304,"@id":"BasepGetNameNonVolatileFromReg"}
@@ -24,5 +24,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1056208,"/size":128,"@id":"TestClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297152,"/size":128,"@id":"VerifyPackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1142544,"/size":48,"@id":"Wow64EnableWow64FsRedirection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1251087,"/size":139,"@id":"__imp_load_BasepQueryModuleChpeSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1213328,"/size":12,"@id":"wistd::__function::__func<<lambda_9cf736a19c62dd9cf4a534e9c43651c4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__clone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1251071,"/size":139,"@id":"__imp_load_BasepQueryModuleChpeSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1213312,"/size":12,"@id":"wistd::__function::__func<<lambda_9cf736a19c62dd9cf4a534e9c43651c4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::__clone"}

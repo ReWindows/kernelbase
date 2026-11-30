@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1561208,"/size":324,"@id":"??$parse_type@_N@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1357064,"/size":304,"@id":"??$process@V?$nvp@AEA_N@tson@@V12@V12@V12@V12@V12@V?$nvp@AEAJ@2@V12@V12@V12@V12@V12@V?$nvp@AEA_K@2@V32@V42@V32@V?$nvp@AEAI@2@V42@V32@V32@@input_archive@tson@@AEAAX$$QEAV?$nvp@AEA_N@1@00000$$QEAV?$nvp@AEAJ@1@00000$$QEAV?$nvp@AEA_K@1@121$$QEAV?$nvp@AEAI@1@211@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1387052,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_BestEffortRemoveExtensionProgIds@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1561192,"/size":324,"@id":"??$parse_type@_N@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1357048,"/size":304,"@id":"??$process@V?$nvp@AEA_N@tson@@V12@V12@V12@V12@V12@V?$nvp@AEAJ@2@V12@V12@V12@V12@V12@V?$nvp@AEA_K@2@V32@V42@V32@V?$nvp@AEAI@2@V42@V32@V32@@input_archive@tson@@AEAAX$$QEAV?$nvp@AEA_N@1@00000$$QEAV?$nvp@AEAJ@1@00000$$QEAV?$nvp@AEA_K@1@121$$QEAV?$nvp@AEAI@1@211@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1387036,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_BestEffortRemoveExtensionProgIds@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39472,"/size":32,"@id":"?Provider@StateManagerTelemetry@@SAPEBU_tlgProvider_t@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1292512,"/size":16,"@id":"?SbFilterProcedure_GetFileVersion@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1292496,"/size":16,"@id":"?SbFilterProcedure_GetFileVersion@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663664,"/size":104,"@id":"?StopWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318024,"/size":136,"@id":"?TranslateEscapedOctetW@@YAEPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1350476,"/size":388,"@id":"?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1350460,"/size":388,"@id":"?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647156,"/size":40,"@id":"?zInternalRelatedId@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0A@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0A@$04@@QEBAPEBU_GUID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":859980,"/size":408,"@id":"BasepAllocateActivationContextActivationBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365176,"/size":272,"@id":"BasepCreateLowBoxSymbolicLinks"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1444560,"/size":84,"@id":"?<lambda_invoker_cdecl>@<lambda_db52de8bccb1c87b75426729c5edfdf4>@@CA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1553892,"/size":172,"@id":"??$FC_ReportSchema@AEAIAEAY0EA@DPEAD@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0EA@D$$QEAPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1559860,"/size":344,"@id":"??$parse_type@M@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1410256,"/size":32,"@id":"?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1444544,"/size":84,"@id":"?<lambda_invoker_cdecl>@<lambda_db52de8bccb1c87b75426729c5edfdf4>@@CA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1553876,"/size":172,"@id":"??$FC_ReportSchema@AEAIAEAY0EA@DPEAD@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0EA@D$$QEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1559844,"/size":344,"@id":"??$parse_type@M@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1410240,"/size":32,"@id":"?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581648,"/size":596,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1372424,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_RefreshPackageInfoPpgStatic@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1372408,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_RefreshPackageInfoPpgStatic@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71104,"/size":2316,"@id":"?parse@details@tson@@YAJAEAVjson_writer@12@AEAVread_buffer@2@AEAW4archive_marker@12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1657040,"/size":16,"@id":"ApphelpCheckShellObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":817400,"/size":68,"@id":"ConvertGroupingWordsToInt"}
@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":145120,"/size":704,"@id":"SHRegGetBoolUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638884,"/size":76,"@id":"ValidateString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1673040,"/size":11,"@id":"WebQueryHttpResponseVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1253705,"/size":18,"@id":"__imp_load_BrokeredOpenCommPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1253689,"/size":18,"@id":"__imp_load_BrokeredOpenCommPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1677989,"/size":32,"@id":"`WerpCurrentPeb'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1678265,"/size":68,"@id":"`WerpHeapAlloc'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1421936,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_6681e5bf6a01793d4979610c79c7843d> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1421920,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_6681e5bf6a01793d4979610c79c7843d> >::NotifyFailure"}

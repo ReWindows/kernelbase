@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1293980,"/size":100,"@id":"??$ReportFailure_NtStatus@$02@details@wil@@YAJPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1293964,"/size":100,"@id":"??$ReportFailure_NtStatus@$02@details@wil@@YAJPEAXIPEBD110J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573888,"/size":160,"@id":"??$swap_wil@Uheap_buffer@details_abi@wil@@@wistd@@YAXAEAUheap_buffer@details_abi@wil@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1171404,"/size":88,"@id":"??1?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1183368,"/size":60,"@id":"??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":42048,"/size":200,"@id":"GetStateRootFolderBase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1167840,"/size":16,"@id":"GetVersion_WinBLUE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1148352,"/size":20,"@id":"HeapCompact"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1239912,"/size":84,"@id":"IsBaseCheckAppcompatCacheExWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1239896,"/size":84,"@id":"IsBaseCheckAppcompatCacheExWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1666160,"/size":17,"@id":"OleUIPromptUserA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1595872,"/size":96,"@id":"RegisterBadMemoryNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1249001,"/size":18,"@id":"__imp_load_PerfRegCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1595856,"/size":96,"@id":"RegisterBadMemoryNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1248985,"/size":18,"@id":"__imp_load_PerfRegCloseKey"}

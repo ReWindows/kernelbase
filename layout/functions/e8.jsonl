@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1433280,"/size":96,"@id":"?<lambda_invoker_cdecl>@<lambda_748a8e5a7e823f3a8a7df59a8f7b9957>@@CA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1400764,"/size":260,"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1358568,"/size":288,"@id":"??$process@V?$nvp@AEA_N@tson@@V12@V12@V?$nvp@AEAJ@2@V12@V12@V12@V12@V12@V?$nvp@AEA_K@2@V32@V42@V32@V?$nvp@AEAI@2@V42@V32@V32@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEA_N@1@00$$QEAV?$nvp@AEAJ@1@00000$$QEAV?$nvp@AEA_K@1@121$$QEAV?$nvp@AEAI@1@211@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1220476,"/size":60,"@id":"??1AutoNoImpersonateDuringScope@Common@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1433264,"/size":96,"@id":"?<lambda_invoker_cdecl>@<lambda_748a8e5a7e823f3a8a7df59a8f7b9957>@@CA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1400748,"/size":260,"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1358552,"/size":288,"@id":"??$process@V?$nvp@AEA_N@tson@@V12@V12@V?$nvp@AEAJ@2@V12@V12@V12@V12@V12@V?$nvp@AEA_K@2@V32@V42@V32@V?$nvp@AEAI@2@V42@V32@V32@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEA_N@1@00$$QEAV?$nvp@AEAJ@1@00000$$QEAV?$nvp@AEA_K@1@121$$QEAV?$nvp@AEAI@1@211@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1220460,"/size":60,"@id":"??1AutoNoImpersonateDuringScope@Common@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14256,"/size":132,"@id":"?SetCurrentDirectoryW@ExtendedPackagedAppContext@@QEAAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1211152,"/size":28,"@id":"?__clone@?$__func@P6AX_K@Z$$A6AX0@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AX_K@Z@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1374048,"/size":52,"@id":"?deserialize@?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@EEAAXAEAVinput_archive@tson@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1290548,"/size":224,"@id":"?should_report_hash@feature_reporting_tracker@details@wil@@AEAA_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1594448,"/size":256,"@id":"AllocateUserPhysicalPagesNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1211136,"/size":28,"@id":"?__clone@?$__func@P6AX_K@Z$$A6AX0@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AX_K@Z@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1374032,"/size":52,"@id":"?deserialize@?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@EEAAXAEAVinput_archive@tson@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1290532,"/size":224,"@id":"?should_report_hash@feature_reporting_tracker@details@wil@@AEAA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1594432,"/size":256,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":737960,"/size":696,"@id":"BasePrepareReasonContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":869232,"/size":1360,"@id":"BasepCopyEncryptionIfNeeded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391616,"/size":64,"@id":"FindLocaleHashNode"}
@@ -20,9 +20,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1686400,"/size":32,"@id":"LocalUnlock$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1666896,"/size":18,"@id":"PSPropertyBag_ReadStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1117696,"/size":252,"@id":"PathCchStripPrefix"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1257200,"/size":64,"@id":"RefreshPolicyInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1237632,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1257184,"/size":64,"@id":"RefreshPolicyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1237616,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511104,"/size":184,"@id":"StringCchCatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49856,"/size":100,"@id":"VerifyPackageName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1251478,"/size":18,"@id":"__imp_load_BasepGetPackageActivationTokenForSxS2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1251462,"/size":18,"@id":"__imp_load_BasepGetPackageActivationTokenForSxS2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1142136,"/size":36,"@id":"`anonymous namespace'::SetEntryFile"}

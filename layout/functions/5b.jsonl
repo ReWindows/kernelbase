@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1115088,"/size":120,"@id":"??$FailTests@V?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@@details@tip2@@YAXAEAV?$DurableTestManager@VTipRegistryStorage@details@tip2@@@01@W4TestKnownFailureReason@@AEBV?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9252,"/size":200,"@id":"??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$07@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12452,"/size":384,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U1@U1@U1@U2@U2@U2@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@333444AEBU?$_tlgWrapperByVal@$07@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1560204,"/size":364,"@id":"??$parse_type@N@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1560188,"/size":364,"@id":"??$parse_type@N@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":978748,"/size":84,"@id":"??R?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEBAJPEAG_KPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1657632,"/size":32,"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":927360,"/size":144,"@id":"?IsLocalDrive@URL@@AEAAHPEBG@Z"}
@@ -14,9 +14,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1640936,"/size":216,"@id":"GetEAAumidIfPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683980,"/size":616,"@id":"PerfpGetOrCreateQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":984960,"/size":48,"@id":"ReleaseActCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1440976,"/size":64,"@id":"SetConsoleTitleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1440960,"/size":64,"@id":"SetConsoleTitleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":996208,"/size":416,"@id":"TransactNamedPipe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729744,"/size":512,"@id":"WriteFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1242620,"/size":18,"@id":"__imp_load_GetAppliedGPOListInternalWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1237672,"/size":12,"@id":"wcsrchr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1213296,"/size":12,"@id":"wistd::__function::__func<<lambda_24719cf07ebb5e7f60c58a2f9f5be2fb>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::__clone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1242604,"/size":18,"@id":"__imp_load_GetAppliedGPOListInternalWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1237656,"/size":12,"@id":"wcsrchr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1213280,"/size":12,"@id":"wistd::__function::__func<<lambda_24719cf07ebb5e7f60c58a2f9f5be2fb>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::__clone"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":454112,"/size":2307,"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45424,"/size":368,"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581184,"/size":183,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1380784,"/size":308,"@id":"?write_name@output_archive@tson@@AEAA_N_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1380768,"/size":308,"@id":"?write_name@output_archive@tson@@AEAA_N_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1625072,"/size":488,"@id":"BasepCreateBnoIsolationObjectDirectories"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592736,"/size":388,"@id":"CreateMutexExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1665808,"/size":11,"@id":"CreateStdAccessibleObject"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1666400,"/size":16,"@id":"PSCreateItemStoresFromDelegate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16672,"/size":100,"@id":"PathFindNextComponentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1149312,"/size":44,"@id":"RsopLoggingEnabledInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1251725,"/size":139,"@id":"__imp_load_BasepReleasePackagedAppInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1251709,"/size":139,"@id":"__imp_load_BasepReleasePackagedAppInfo"}

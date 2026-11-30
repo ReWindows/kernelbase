@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1115912,"/size":84,"@id":"??1StateChangeNotification@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680024,"/size":280,"@id":"?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39712,"/size":496,"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1282904,"/size":1280,"@id":"?ReportFeatureToggleError@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GIPEBUWilFailureCodeLocation@@PEBUWilFailureReport@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1569460,"/size":748,"@id":"?Stop@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@QEAAX_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1588512,"/size":548,"@id":"?write_next_info@json_writer@details@fc_tson@@UEAAJPEBD0W4nvpd_flags@3@0G0G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1282888,"/size":1280,"@id":"?ReportFeatureToggleError@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GIPEBUWilFailureCodeLocation@@PEBUWilFailureReport@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1569444,"/size":748,"@id":"?Stop@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@QEAAX_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1588496,"/size":548,"@id":"?write_next_info@json_writer@details@fc_tson@@UEAAJPEBD0W4nvpd_flags@3@0G0G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594624,"/size":448,"@id":"BaseGetNamedObjectDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1639092,"/size":156,"@id":"BasepCpuSetMasksToGroupAffinities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365448,"/size":448,"@id":"BasepSetKernelIntegrityLabel"}
@@ -19,8 +19,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":677216,"/size":896,"@id":"GetVolumeInformationW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":938144,"/size":80,"@id":"SwitchToFiber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255648,"/size":544,"@id":"WaitForMultipleObjectsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1219096,"/size":219,"@id":"_DeleteElement#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1219080,"/size":219,"@id":"_DeleteElement#2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385456,"/size":912,"@id":"_RefreshCacheForUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1250464,"/size":139,"@id":"__imp_load_BasepFreeActivationTokenInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1244658,"/size":18,"@id":"__imp_load_ConvertSidToStringSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1252591,"/size":18,"@id":"__imp_load_SRDeletePackageDependency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1250448,"/size":139,"@id":"__imp_load_BasepFreeActivationTokenInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1244642,"/size":18,"@id":"__imp_load_ConvertSidToStringSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1252575,"/size":18,"@id":"__imp_load_SRDeletePackageDependency"}

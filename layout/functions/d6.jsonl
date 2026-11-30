@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1361628,"/size":61,"@id":"<lambda_1c29e9e58206595792f1a6866cb7323f>::<lambda_1c29e9e58206595792f1a6866cb7323f>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1361612,"/size":61,"@id":"<lambda_1c29e9e58206595792f1a6866cb7323f>::<lambda_1c29e9e58206595792f1a6866cb7323f>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1692944,"/size":32,"@id":"??__Fs_osVer@?4??GetOSVersion@PersistedRegistryKeyPath@details@tip2@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130324,"/size":220,"@id":"?ValidateContainerPathAndGetDepth@SettingValidator@@SAJKPEBGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675076,"/size":296,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z"}
@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1665888,"/size":8,"@id":"BSTR_UserUnmarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":932080,"/size":416,"@id":"BaseRegDeleteValueInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1071280,"/size":96,"@id":"BasepRemoteFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1209864,"/size":48,"@id":"Feature_AlwaysUseAppxExtensionForPackagedProcesses__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1440112,"/size":16,"@id":"GetConsoleAliasExesLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1209848,"/size":48,"@id":"Feature_AlwaysUseAppxExtensionForPackagedProcesses__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1440096,"/size":16,"@id":"GetConsoleAliasExesLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511288,"/size":376,"@id":"GetConstructedLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716256,"/size":824,"@id":"GetDynamicTimeZoneInformationCacheForYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808720,"/size":416,"@id":"GetQueuedCompletionStatusEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1647472,"/size":20,"@id":"GetTempPath2A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1679504,"/size":34,"@id":"GlobalFree$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680544,"/size":140,"@id":"PerfpDuplicateString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1441328,"/size":24,"@id":"ResizePseudoConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1253862,"/size":139,"@id":"__imp_load_GetAppExecutionAliasPathEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1441312,"/size":24,"@id":"ResizePseudoConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1253846,"/size":139,"@id":"__imp_load_GetAppExecutionAliasPathEx"}

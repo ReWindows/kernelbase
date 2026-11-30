@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1563456,"/size":56,"@id":"??1?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1428596,"/size":584,"@id":"?GetMatchingPackageLocation@PackagedCreateProcess@@CAJPEBGAEBU_FILE_ID_INFO@@000_N00PEAVExtendedPackagedAppContext@@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1563440,"/size":56,"@id":"??1?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1428580,"/size":584,"@id":"?GetMatchingPackageLocation@PackagedCreateProcess@@CAJPEBGAEBU_FILE_ID_INFO@@000_N00PEAVExtendedPackagedAppContext@@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285276,"/size":36,"@id":"?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459264,"/size":208,"@id":"?baseAccept@URL_STRING@@IEAAXG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1002736,"/size":984,"@id":"ConsoleAllocate"}
@@ -8,10 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":822168,"/size":280,"@id":"NlsSetSingleOverride"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544848,"/size":208,"@id":"NlsStrLenW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692208,"/size":160,"@id":"PcwAddQueryItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1237708,"/size":12,"@id":"RtlLookupFunctionEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1268496,"/size":144,"@id":"SHRegDeleteUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1298480,"/size":360,"@id":"SetCalendarInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1237692,"/size":12,"@id":"RtlLookupFunctionEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1268480,"/size":144,"@id":"SHRegDeleteUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1298464,"/size":360,"@id":"SetCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1151136,"/size":16,"@id":"WerUnregisterRuntimeExceptionModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484152,"/size":332,"@id":"_FindFileByPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1318752,"/size":32,"@id":"_c_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1318736,"/size":32,"@id":"_c_exit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1664368,"/size":16,"@id":"acmStreamOpen"}
