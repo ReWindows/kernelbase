@@ -7,7 +7,6 @@
 {"@id":"?GetEffectiveToken@CommonHelper@@SAJPEAPEAX@Z","symbol_ids":["?GetEffectiveToken@CommonHelper@@SAJPEAPEAX@Z","CommonHelper::GetEffectiveToken"]}
 {"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z","symbol_ids":["?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z"]}
 {"@id":"?RegisterPermanentUrlRedirectionPolicyManager@@YAJPEAUIUrlRedirectionPolicyManager@@@Z","symbol_ids":["?RegisterPermanentUrlRedirectionPolicyManager@@YAJPEAUIUrlRedirectionPolicyManager@@@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Fix_Regression_ProcessPackageGraph@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Fix_Regression_ProcessPackageGraph@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z","symbol_ids":["?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z"]}
 {"@id":"?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z","symbol_ids":["?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z"]}
 {"@id":"CM_Get_Device_ID_Size_Ex","symbol_ids":["CM_Get_Device_ID_Size_Ex","CM_Get_Parent_Ex"]}

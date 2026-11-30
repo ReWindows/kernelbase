@@ -67,3 +67,4 @@
 {"@id":"WlanInternalScan","symbol_ids":["WlanInternalScan"]}
 {"@id":"mixerClose","symbol_ids":["mixerClose"]}
 {"@id":"sqlite3_blob_write","symbol_ids":["sqlite3_blob_write"]}
+{"@id":"wil_details_RecordFeatureUsageCallbackUm","symbol_ids":["wil_details_RecordFeatureUsageCallbackUm"]}

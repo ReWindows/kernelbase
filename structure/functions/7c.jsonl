@@ -17,7 +17,6 @@
 {"@id":"CAOIDDeleteEx","symbol_ids":["CAOIDDeleteEx"]}
 {"@id":"CreateServiceEx","symbol_ids":["CreateServiceEx"]}
 {"@id":"DAD_DragEnterEx2","symbol_ids":["DAD_DragEnterEx2"]}
-{"@id":"DmGetAadDeviceToken","symbol_ids":["DmGetAadDeviceToken","DmRequestAadUserToken","EdpCredentialCreate","EdpCredentialQuery","PolicyManager_GetPolicyStringGivenEnrollmentId","ResourceManagerQueueGetString","ResourceManagerQueueGetStringDirect"]}
 {"@id":"FindFirstFileNameW$fin$0","symbol_ids":["FindFirstFileNameW$fin$0"]}
 {"@id":"FwEmptyWFAddresses","symbol_ids":["FwEmptyWFAddresses","FwFreeAddresses","FwMergeAddresses","FwNegateAddresses","FwPolioEmptyWFAddresses","FwPolioMergeAddresses","FwRemoveDuplicateAddresses"]}
 {"@id":"GatherHostSettings","symbol_ids":["GatherHostSettings"]}

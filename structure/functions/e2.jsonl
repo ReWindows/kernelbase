@@ -64,7 +64,7 @@
 {"@id":"VarBoolFromI4","symbol_ids":["VarBoolFromI4","VarI2FromI4"]}
 {"@id":"VssFreeSnapshotPropertiesInternal","symbol_ids":["VssFreeSnapshotPropertiesInternal"]}
 {"@id":"WFDConfigureFirewallForSessionInt","symbol_ids":["WFDConfigureFirewallForSessionInt","WFDLowPrivConfigureFirewallForSessionInt"]}
-{"@id":"WebAuthNGetPlatformCredentialList","symbol_ids":["WebAuthNGetPlatformCredentialList"]}
+{"@id":"WebAuthNGetPlatformCredentialList","symbol_ids":["WebAuthNGetPlatformCredentialList","WebAuthNGetPlatformCredentialListSettings"]}
 {"@id":"WebQueryHttpResponseHeaders","symbol_ids":["WebQueryHttpResponseHeaders"]}
 {"@id":"WerpAddAppCompatData","symbol_ids":["WerpAddAppCompatData"]}
 {"@id":"WinBioEnrollCommit","symbol_ids":["WinBioEnrollCommit"]}

@@ -71,4 +71,3 @@
 {"@id":"WebQueryHttpResponseStatusCode","symbol_ids":["WebQueryHttpResponseStatusCode"]}
 {"@id":"WriteInputStreamToNetworkStream","symbol_ids":["WriteInputStreamToNetworkStream"]}
 {"@id":"mmioAscend","symbol_ids":["mmioAscend","mmioCreateChunk"]}
-{"@id":"wil_details_RecordFeatureUsageReporting","symbol_ids":["wil_details_RecordFeatureUsageReporting"]}
