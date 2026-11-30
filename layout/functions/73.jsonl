@@ -9,11 +9,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1271712,"/size":156,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98428,"/size":64,"@id":"?RtlFreeFastFailOnErr@details_abi@tip2@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1546504,"/size":272,"@id":"?parse@callback_parser@fc_tson@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1606992,"/size":512,"@id":"CreateAppSiloToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1607056,"/size":512,"@id":"CreateAppSiloToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457440,"/size":352,"@id":"CreateMutexW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745344,"/size":48,"@id":"GetTickCount64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1133856,"/size":144,"@id":"PathRemoveBlanksA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71948,"/size":836,"@id":"QueryValueInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675600,"/size":80,"@id":"StrCmpICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1641888,"/size":21,"@id":"UrlEscapeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641952,"/size":21,"@id":"UrlEscapeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1240287,"/size":139,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}

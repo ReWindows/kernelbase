@@ -31,8 +31,8 @@ pub static VTABLES: &[VTableInfo] = &[
     VTableInfo { name: "const tip2::details::test_data_interface::`vftable'", rva: 0x1A76C0, first_slot: 80, slot_count: 4, confidence: "likely" },
     VTableInfo { name: "const stdext::exception::`vftable'", rva: 0x22AD10, first_slot: 84, slot_count: 3, confidence: "likely" },
     VTableInfo { name: "const stdext::bad_array_new_length::`vftable'", rva: 0x22AD28, first_slot: 87, slot_count: 3, confidence: "likely" },
-    VTableInfo { name: "const fc_tson::details::json_writer::`vftable'", rva: 0x22AD40, first_slot: 90, slot_count: 24, confidence: "likely" },
-    VTableInfo { name: "const wil::details::wnf_subscription_state_base::`vftable'", rva: 0x22AE00, first_slot: 114, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const wil::details::wnf_subscription_state_base::`vftable'", rva: 0x22AD40, first_slot: 90, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const fc_tson::details::json_writer::`vftable'", rva: 0x22AD48, first_slot: 91, slot_count: 24, confidence: "likely" },
     VTableInfo { name: "const wistd::__function::__func<class <lambda_00863dc8cfaf620d27650c33f81bc808>, void __cdecl (struct fc::on_last_process_promotion_payload const &)>::`vftable'", rva: 0x22AE08, first_slot: 115, slot_count: 5, confidence: "likely" },
     VTableInfo { name: "const wil::details::wnf_subscription_state<struct fc::on_last_process_promotion_payload>::`vftable'", rva: 0x22AE30, first_slot: 120, slot_count: 1, confidence: "likely" },
     VTableInfo { name: "const wil::ActivityBase<class fc::details::FeatureTuningTelemetry, 1, 0, 5, 16777216, struct _TlgReflectorTag_Param0IsProviderType>::`vftable'", rva: 0x22AE38, first_slot: 121, slot_count: 3, confidence: "likely" },
@@ -131,31 +131,31 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0x22AD28, slot: 0, byte_offset: 0, target_rva: 0x170850, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x22AD28, slot: 1, byte_offset: 8, target_rva: 0x172FF0, target_id: Some("?what@exception@stdext@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl stdext::exception::what(void) const"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x22AD28, slot: 2, byte_offset: 16, target_rva: 0x172430, target_id: Some("?_Doraise@bad_alloc@stdext@@MEBAXXZ"), target_name: Some("protected: virtual void __cdecl stdext::bad_alloc::_Doraise(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 0, byte_offset: 0, target_rva: 0x116E60, target_id: Some("?start_parse@json_writer@details@fc_tson@@UEAAJW4output_flags@3@I@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::start_parse(enum fc_tson::output_flags, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 1, byte_offset: 8, target_rva: 0x17B3D0, target_id: Some("?start_object@json_writer@details@fc_tson@@UEAAJPEBDI@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::start_object(char const *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 2, byte_offset: 16, target_rva: 0x1786F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 3, byte_offset: 24, target_rva: 0x17B350, target_id: Some("?start_array@json_writer@details@fc_tson@@UEAAJPEBDI_K@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::start_array(char const *, unsigned int, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 4, byte_offset: 32, target_rva: 0x1786F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 5, byte_offset: 40, target_rva: 0x17BEC0, target_id: Some("?write_next_info@json_writer@details@fc_tson@@UEAAJPEBD0W4nvpd_flags@3@0G0G@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::write_next_info(char const *, char const *, enum fc_tson::nvpd_flags, char const *, unsigned short, char const *, unsigned short)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 6, byte_offset: 48, target_rva: 0x17AD70, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI0@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, char const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 7, byte_offset: 56, target_rva: 0x17ADD0, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI0_K@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, char const *, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 8, byte_offset: 64, target_rva: 0x17B010, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIM@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, float)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 9, byte_offset: 72, target_rva: 0x17B070, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIN@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, double)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 10, byte_offset: 80, target_rva: 0x17B120, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_K@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 11, byte_offset: 88, target_rva: 0x17B0C0, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_J@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, int64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 12, byte_offset: 96, target_rva: 0x17AFC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 13, byte_offset: 104, target_rva: 0x17AF70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 14, byte_offset: 112, target_rva: 0x17AFC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 15, byte_offset: 120, target_rva: 0x17AF70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 16, byte_offset: 128, target_rva: 0x17AF20, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIG@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, unsigned short)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 17, byte_offset: 136, target_rva: 0x17AED0, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIF@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, short)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 18, byte_offset: 144, target_rva: 0x17AE80, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIE@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, unsigned char)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 19, byte_offset: 152, target_rva: 0x17AE30, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDID@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, char)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 20, byte_offset: 160, target_rva: 0x17B180, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_N@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, bool)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 21, byte_offset: 168, target_rva: 0x17BC70, target_id: Some("?write_minmax@json_writer@details@fc_tson@@UEAAJPEBDNN@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::write_minmax(char const *, double, double)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 22, byte_offset: 176, target_rva: 0x17BD40, target_id: Some("?write_minmax@json_writer@details@fc_tson@@UEAAJPEBD_J1@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::write_minmax(char const *, int64_t, int64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AD40, slot: 23, byte_offset: 184, target_rva: 0x1785B0, target_id: Some("?finish@json_writer@details@fc_tson@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::finish(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x22AE00, slot: 0, byte_offset: 0, target_rva: 0x176480, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD40, slot: 0, byte_offset: 0, target_rva: 0x176480, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 0, byte_offset: 0, target_rva: 0x116E60, target_id: Some("?start_parse@json_writer@details@fc_tson@@UEAAJW4output_flags@3@I@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::start_parse(enum fc_tson::output_flags, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 1, byte_offset: 8, target_rva: 0x17B3D0, target_id: Some("?start_object@json_writer@details@fc_tson@@UEAAJPEBDI@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::start_object(char const *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 2, byte_offset: 16, target_rva: 0x1786F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 3, byte_offset: 24, target_rva: 0x17B350, target_id: Some("?start_array@json_writer@details@fc_tson@@UEAAJPEBDI_K@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::start_array(char const *, unsigned int, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 4, byte_offset: 32, target_rva: 0x1786F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 5, byte_offset: 40, target_rva: 0x17BEC0, target_id: Some("?write_next_info@json_writer@details@fc_tson@@UEAAJPEBD0W4nvpd_flags@3@0G0G@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::write_next_info(char const *, char const *, enum fc_tson::nvpd_flags, char const *, unsigned short, char const *, unsigned short)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 6, byte_offset: 48, target_rva: 0x17AD70, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI0@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, char const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 7, byte_offset: 56, target_rva: 0x17ADD0, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI0_K@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, char const *, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 8, byte_offset: 64, target_rva: 0x17B010, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIM@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, float)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 9, byte_offset: 72, target_rva: 0x17B070, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIN@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, double)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 10, byte_offset: 80, target_rva: 0x17B120, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_K@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 11, byte_offset: 88, target_rva: 0x17B0C0, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_J@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, int64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 12, byte_offset: 96, target_rva: 0x17AFC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 13, byte_offset: 104, target_rva: 0x17AF70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 14, byte_offset: 112, target_rva: 0x17AFC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 15, byte_offset: 120, target_rva: 0x17AF70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 16, byte_offset: 128, target_rva: 0x17AF20, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIG@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, unsigned short)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 17, byte_offset: 136, target_rva: 0x17AED0, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIF@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, short)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 18, byte_offset: 144, target_rva: 0x17AE80, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDIE@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, unsigned char)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 19, byte_offset: 152, target_rva: 0x17AE30, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDID@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, char)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 20, byte_offset: 160, target_rva: 0x17B180, target_id: Some("?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_N@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::save_value(char const *, unsigned int, bool)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 21, byte_offset: 168, target_rva: 0x17BC70, target_id: Some("?write_minmax@json_writer@details@fc_tson@@UEAAJPEBDNN@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::write_minmax(char const *, double, double)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 22, byte_offset: 176, target_rva: 0x17BD40, target_id: Some("?write_minmax@json_writer@details@fc_tson@@UEAAJPEBD_J1@Z"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::write_minmax(char const *, int64_t, int64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x22AD48, slot: 23, byte_offset: 184, target_rva: 0x1785B0, target_id: Some("?finish@json_writer@details@fc_tson@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl fc_tson::details::json_writer::finish(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x22AE08, slot: 0, byte_offset: 0, target_rva: 0x1763A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x22AE08, slot: 1, byte_offset: 8, target_rva: 0x178170, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x22AE08, slot: 2, byte_offset: 16, target_rva: 0x178170, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
@@ -780,6 +780,18 @@ pub unsafe fn stdext__bad_array_new_length_vslot_2_Doraise(this: *const c_void) 
     unsafe { function(this) }
 }
 
+/// Slot 0: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn wil__details__wnf_subscription_state_base_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
 /// Slot 1: public: virtual long __cdecl fc_tson::details::json_writer::start_object(char const *, unsigned int)
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -934,18 +946,6 @@ pub unsafe fn fc_tson__details__json_writer_vslot_23_finish(this: *mut c_void) -
     let target = unsafe { raw_object_slot(this.cast(), 23) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
-}
-
-/// Slot 0: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wil__details__wnf_subscription_state_base_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
 }
 
 /// Slot 0: multiple names share this proven ABI signature

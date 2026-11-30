@@ -10,17 +10,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1059256,"/size":376,"@id":"BasepInitializeNtCopyChunkContexts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":816512,"/size":2096,"@id":"BasepLoadLibraryAsDataFileInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1149616,"/size":128,"@id":"CreateEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1611388,"/size":48,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1611452,"/size":48,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1158640,"/size":140,"@id":"GetCurrentPackageContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534176,"/size":104,"@id":"GetSortHashValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821612,"/size":200,"@id":"IsValidCurrencyFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636688,"/size":11,"@id":"LsCreateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1636752,"/size":11,"@id":"LsCreateContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336832,"/size":1792,"@id":"PathCchCombineEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":800288,"/size":96,"@id":"QueryUnbiasedInterruptTimePrecise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1563168,"/size":352,"@id":"ReclaimVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1154608,"/size":212,"@id":"RtlStringCchCatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":931872,"/size":112,"@id":"SHCoCreateInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1602336,"/size":304,"@id":"SetupComm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1602400,"/size":304,"@id":"SetupComm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1082336,"/size":172,"@id":"SubscribeStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1099320,"/size":184,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1405248,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_b4fe8c3f041ef704305c8b82ba7af9fb> >::NotifyFailure"}

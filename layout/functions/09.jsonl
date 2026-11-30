@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1548944,"/size":920,"@id":"?report@details@fc@@YAXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@wistd@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785712,"/size":160,"@id":"AppPolicyGetClrCompat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1138372,"/size":572,"@id":"BaseRegMapClassOnAccessDenied"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1624944,"/size":304,"@id":"BasepGetNameNonVolatileFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1625008,"/size":304,"@id":"BasepGetNameNonVolatileFromReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392776,"/size":476,"@id":"BasepOpenBaseObjectDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1072816,"/size":416,"@id":"CheckIsMSIXPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1156128,"/size":1776,"@id":"CopyNameGraftNow"}
@@ -20,7 +20,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1126384,"/size":180,"@id":"IsInternetESCEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":849904,"/size":144,"@id":"LocaleNameToLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749952,"/size":320,"@id":"PathIsValidCharW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1640912,"/size":15,"@id":"SHGetFolderPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1640976,"/size":15,"@id":"SHGetFolderPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1060336,"/size":128,"@id":"TestClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312816,"/size":128,"@id":"VerifyPackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1140208,"/size":48,"@id":"Wow64EnableWow64FsRedirection"}

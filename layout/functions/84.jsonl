@@ -8,19 +8,19 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1552576,"/size":96,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1213760,"/size":88,"@id":"BasepGetConsoleHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672656,"/size":448,"@id":"FindNLSStringEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1641648,"/size":11,"@id":"GetApplicationURL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641712,"/size":11,"@id":"GetApplicationURL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1132080,"/size":96,"@id":"GetCachedSigningLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636368,"/size":38,"@id":"GetColorProfileHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1636432,"/size":38,"@id":"GetColorProfileHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1048160,"/size":144,"@id":"GetDiskFreeSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645440,"/size":18,"@id":"GetStringsFromFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645504,"/size":18,"@id":"GetStringsFromFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288976,"/size":2352,"@id":"GetVolumePathNameInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471612,"/size":132,"@id":"IsCPHashNodeLoaded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635120,"/size":24,"@id":"MimeOleInetDateToFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635184,"/size":24,"@id":"MimeOleInetDateToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22112,"/size":352,"@id":"PathCreateFromUrlW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54688,"/size":76,"@id":"PathFindExtensionA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1224308,"/size":12,"@id":"RtlAcquireSRWLockExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":937696,"/size":224,"@id":"SHExpandEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1257504,"/size":352,"@id":"UrlCreateFromPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1644576,"/size":17,"@id":"WdiGetQueuedResolutionAudience"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644640,"/size":17,"@id":"WdiGetQueuedResolutionAudience"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1239281,"/size":18,"@id":"__imp_load_SRGetPackageDependencyInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1324336,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_3d8ca75d6a2d765c8fddc6f6b71d757e> >::NotifyFailure"}

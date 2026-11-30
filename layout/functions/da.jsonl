@@ -11,9 +11,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":92736,"/size":1504,"@id":"?write_name@json_writer@details@tson@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684248,"/size":1380,"@id":"EnumDateTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524512,"/size":36,"@id":"EnumResourceTypesExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632800,"/size":48,"@id":"FDSA_InsertItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632864,"/size":48,"@id":"FDSA_InsertItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":929680,"/size":176,"@id":"GetFileVersionInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1033968,"/size":160,"@id":"RegisterWaitForSingleObjectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1600944,"/size":16,"@id":"SetCommBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1601008,"/size":16,"@id":"SetCommBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1233544,"/size":32,"@id":"_DllMainCRTStartupForGS2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1234464,"/size":32,"@id":"api_ms_win_core_psm_tc_l1_1_0_PsmApplyTaskCompletion"}

@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":110672,"/size":2564,"@id":"?_FindPackagesByPackageFamily@ReservedForLocalUse@@YAJPEBGIPEAIPEAPEAG1PEAG1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538944,"/size":160,"@id":"AppContainerLookupMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1246160,"/size":112,"@id":"BaseCheckAppcompatCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1663344,"/size":40,"@id":"BasepCloudFileCopy$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1624432,"/size":512,"@id":"BasepGetNameNonVolatile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1663408,"/size":40,"@id":"BasepCloudFileCopy$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1624496,"/size":512,"@id":"BasepGetNameNonVolatile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390600,"/size":444,"@id":"BasepOpenShadowRpcControlDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":888624,"/size":80,"@id":"DeleteFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":961696,"/size":244,"@id":"DeriveReadingLayout"}
@@ -18,7 +18,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":956928,"/size":104,"@id":"IsProcessInJob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1097744,"/size":160,"@id":"PathIsLFNFileSpecW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1090272,"/size":48,"@id":"PsmIsDynamicKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1641072,"/size":22,"@id":"SHGetSetSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641136,"/size":22,"@id":"SHGetSetSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229520,"/size":244,"@id":"SetThreadLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1227937,"/size":18,"@id":"__imp_load_QuirkIsEnabledForProcessWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1235536,"/size":32,"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW"}

@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1548592,"/size":352,"@id":"?read_storage_value@fc@@YAJ_KPEBEAEAUregistry_data_block@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1361680,"/size":36,"@id":"?reset@?$com_ptr_t@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1054480,"/size":92,"@id":"ContinueDebugEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1607504,"/size":128,"@id":"CreateDirectory2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1607568,"/size":128,"@id":"CreateDirectory2A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1222604,"/size":20,"@id":"Feature_PackagedComElevationSupport__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463072,"/size":1216,"@id":"GetShortPathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":835200,"/size":64,"@id":"GetSystemWow64DirectoryW"}

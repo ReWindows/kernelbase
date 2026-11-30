@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1541552,"/size":156,"@id":"?finish@json_writer@details@fc_tson@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1552400,"/size":96,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659380,"/size":188,"@id":"AddTimeZoneRule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1637344,"/size":11,"@id":"DirBind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632192,"/size":33,"@id":"FindNextStorageTypeExAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1637408,"/size":11,"@id":"DirBind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632256,"/size":33,"@id":"FindNextStorageTypeExAsync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475536,"/size":2832,"@id":"GetCalendarInfoWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682528,"/size":48,"@id":"GetLocaleNullStringFromArrayInPoolTestArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1382112,"/size":336,"@id":"GetPackagePathOnVolume"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":943264,"/size":300,"@id":"GetThreadDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636472,"/size":224,"@id":"McTemplateU0qjzqq_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639696,"/size":48,"@id":"SetSecurityDescriptorOwner"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645824,"/size":32,"@id":"sqlite3_db_config"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645888,"/size":32,"@id":"sqlite3_db_config"}

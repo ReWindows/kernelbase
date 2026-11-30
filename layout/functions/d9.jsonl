@@ -8,13 +8,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1132660,"/size":626,"@id":"?OpenByApplication@ApplicationExtensionIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1085300,"/size":253,"@id":"?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1543824,"/size":184,"@id":"?on_last_process_promotion_requested@details@fc@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632624,"/size":48,"@id":"FmsToggleOnDesignAxis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632688,"/size":48,"@id":"FmsToggleOnDesignAxis"}
 {"/cfg_edges":[],"/instructions":[],"/rva":978400,"/size":160,"@id":"GetDeviceDriverFileNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631392,"/size":48,"@id":"GetScaleFactor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631456,"/size":48,"@id":"GetScaleFactor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692864,"/size":112,"@id":"GetUserGeoID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":958720,"/size":96,"@id":"GetWriteWatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633392,"/size":7,"@id":"HidP_GetUsages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631968,"/size":7,"@id":"JetAddColumnA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633456,"/size":7,"@id":"HidP_GetUsages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632032,"/size":7,"@id":"JetAddColumnA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242224,"/size":2426,"@id":"NlsCheckStaleCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":935312,"/size":160,"@id":"NormalizeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20992,"/size":216,"@id":"PathIsUNCW"}

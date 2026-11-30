@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1546932,"/size":100,"@id":"?push_back@?$vector_nothrow@Usubscription@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_NAEBUsubscription@?$config_api@Vregistry_store@fc@@@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1553640,"/size":356,"@id":"?try_get_registry_value@fc@@YAJPEAUHKEY__@@PEBGAEAUregistry_data_block@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":992344,"/size":488,"@id":"BasepAddPrefixAlias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1632144,"/size":28,"@id":"FindNextStorageTypeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632208,"/size":28,"@id":"FindNextStorageTypeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1103968,"/size":16,"@id":"FormatApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1131632,"/size":144,"@id":"GetCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1126944,"/size":624,"@id":"GetCommState"}
@@ -19,7 +19,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":689168,"/size":48,"@id":"GetSystemDefaultLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281072,"/size":1936,"@id":"GetVolumeNameForRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":987504,"/size":128,"@id":"HeapCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635072,"/size":32,"@id":"ImmGetVirtualKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635136,"/size":32,"@id":"ImmGetVirtualKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678512,"/size":4016,"@id":"Internal_EnumCalendarInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1229836,"/size":84,"@id":"IsDsBindWithSpnExWWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1044064,"/size":80,"@id":"PathCombineW"}

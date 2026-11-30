@@ -18,4 +18,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1230979,"/size":21,"@id":"__imp_load_EfsClientFreeProtectorList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1233904,"/size":32,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerDeriveSidFromMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1235088,"/size":32,"@id":"ext_ms_win_bluetooth_apis_internal_l1_1_0_BluetoothIsSwiftPairEnabledByDefault"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1646608,"/size":9,"@id":"htons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1646672,"/size":9,"@id":"htons"}

@@ -13,10 +13,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":814192,"/size":144,"@id":"?_HashData@@YAXPEBEKPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1273980,"/size":204,"@id":"?get@?$static_lazy@VFeatureToggleTelemetry@details@wil@@@details@wil@@QEAAPEAVFeatureToggleTelemetry@23@P6AXXZ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1133296,"/size":176,"@id":"AcquireStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1624024,"/size":164,"@id":"BaseValidateNetbiosName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1663597,"/size":33,"@id":"BasepIoCompletion$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1624088,"/size":164,"@id":"BaseValidateNetbiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1663661,"/size":33,"@id":"BasepIoCompletion$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":919264,"/size":80,"@id":"DeactivateActCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1649712,"/size":233,"@id":"EnumResourceNamesInternal$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649776,"/size":233,"@id":"EnumResourceNamesInternal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":979312,"/size":144,"@id":"FlushFileBuffers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":929856,"/size":48,"@id":"GetFileVersionInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":951616,"/size":192,"@id":"LoadLibraryExA"}

@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1226297,"/size":18,"@id":"__imp_load_RemoteRegQueryMultipleValues2Wrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1231838,"/size":139,"@id":"__imp_load_SRCacheManager_Close"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1228589,"/size":139,"@id":"__imp_load_ZombifyActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1647483,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1647547,"/size":12,"@id":"memcmp"}
