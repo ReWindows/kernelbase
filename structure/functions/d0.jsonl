@@ -66,3 +66,4 @@
 {"@id":"ext_ms_win_bluetooth_apis_internal_l1_1_0_BluetoothIsTopOfServiceGroup","symbol_ids":["ext_ms_win_bluetooth_apis_internal_l1_1_0_BluetoothIsTopOfServiceGroup","ext_ms_win_sensors_utilities_private_l1_1_2_IsKeyPresentInPropertyList","ext_ms_win_sensors_utilities_private_l1_1_3_IsKeyPresentInPropertyList","ext_ms_win_sensors_utilities_private_l1_1_4_IsKeyPresentInPropertyList"]}
 {"@id":"ucal_openCountryTimeZones","symbol_ids":["ucal_openCountryTimeZones"]}
 {"@id":"ucal_setDate","symbol_ids":["ucal_setDate"]}
+{"@id":"ucsdet_getName","symbol_ids":["ucsdet_getName"]}
