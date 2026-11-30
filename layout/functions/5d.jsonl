@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":188080,"/size":777,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964064,"/size":22,"@id":"AddGadgetMessageHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245480,"/size":284,"@id":"BaseRegMapClassRegistrationKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493424,"/size":144,"@id":"GetSystemTimeAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822880,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733136,"/size":112,"@id":"StrCmpNA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498048,"/size":336,"@id":"StrToInt64ExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307712,"/size":777,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964080,"/size":22,"@id":"AddGadgetMessageHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119816,"/size":284,"@id":"BaseRegMapClassRegistrationKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492896,"/size":128,"@id":"GetSystemTimeAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822896,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733152,"/size":112,"@id":"StrCmpNA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497872,"/size":336,"@id":"StrToInt64ExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":962864,"/size":23,"@id":"SystemFunction030"}
-{"/cfg_edges":[],"/instructions":[],"/rva":911607,"/size":23,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518256,"/size":10,"@id":"WinBioGetDomainLogonSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355756,"/size":968,"@id":"_PrivCopyOffloadCapable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":865168,"/size":455,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":911623,"/size":23,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518144,"/size":10,"@id":"WinBioGetDomainLogonSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448512,"/size":968,"@id":"_PrivCopyOffloadCapable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865184,"/size":455,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}
