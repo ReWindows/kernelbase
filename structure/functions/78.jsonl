@@ -13,6 +13,7 @@
 {"@id":"CtfImeGetGuidAtom","symbol_ids":["CtfImeGetGuidAtom"]}
 {"@id":"D2D1CreateFactory","symbol_ids":["D2D1CreateFactory"]}
 {"@id":"DisablePredefinedHandleTableInternal","symbol_ids":["DisablePredefinedHandleTableInternal"]}
+{"@id":"DoesAppProtocolRequireLegacyDecode","symbol_ids":["DoesAppProtocolRequireLegacyDecode","GetIsImmersiveExpression","IsValidTag","IsValidUnIsoRegionTag","IsWellFormedTag"]}
 {"@id":"FaxEnumOutboundRulesA","symbol_ids":["FaxEnumOutboundRulesA"]}
 {"@id":"FwUpdateDynamicKeywordAddressInRegistry","symbol_ids":["FwUpdateDynamicKeywordAddressInRegistry"]}
 {"@id":"FwWfProtocolToICFProtocol","symbol_ids":["FwWfProtocolToICFProtocol"]}

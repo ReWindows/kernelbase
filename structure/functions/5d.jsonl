@@ -34,6 +34,7 @@
 {"@id":"OpenProcessToken#1","symbol_ids":["OpenProcessToken"]}
 {"@id":"PathFindFileNameW#1","symbol_ids":["PathFindFileNameW"]}
 {"@id":"PcaSendToService","symbol_ids":["PcaSendToService"]}
+{"@id":"PrepareURLForExternalApp","symbol_ids":["PrepareURLForExternalApp"]}
 {"@id":"ProcessAppKeyEventInitFn","symbol_ids":["ProcessAppKeyEventInitFn"]}
 {"@id":"RtlCreateUpdatedMicrodomAsUtf8","symbol_ids":["RtlCreateUpdatedMicrodomAsUtf8"]}
 {"@id":"ScriptStringOut","symbol_ids":["ScriptStringOut"]}
