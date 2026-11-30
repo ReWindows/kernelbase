@@ -59,6 +59,7 @@
 {"@id":"WNetSetLastErrorW","symbol_ids":["WNetSetLastErrorW"]}
 {"@id":"WTGetSignatureInfo","symbol_ids":["WTGetSignatureInfo"]}
 {"@id":"WebAuthNGetErrorName","symbol_ids":["WebAuthNGetErrorName"]}
+{"@id":"WebAuthNPluginAuthenticatorRemoveAllCredentials","symbol_ids":["WebAuthNPluginAuthenticatorRemoveAllCredentials"]}
 {"@id":"WebQueryHttpResponseReasonPhrase","symbol_ids":["WebQueryHttpResponseReasonPhrase"]}
 {"@id":"WebQueryHttpResponseTrailers","symbol_ids":["WebQueryHttpResponseTrailers"]}
 {"@id":"WriteConsoleOutputCharacterW","symbol_ids":["WriteConsoleOutputCharacterW"]}

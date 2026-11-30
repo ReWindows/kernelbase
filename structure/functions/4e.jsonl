@@ -53,6 +53,7 @@
 {"@id":"UrlIsNoHistoryA","symbol_ids":["UrlIsNoHistoryA"]}
 {"@id":"WcInitializeSandboxEx","symbol_ids":["WcInitializeSandboxEx"]}
 {"@id":"WdiGetLoggerSnapshotPath","symbol_ids":["WdiGetLoggerSnapshotPath"]}
+{"@id":"WebAuthNPluginSetAuthenticatorState","symbol_ids":["WebAuthNPluginSetAuthenticatorState"]}
 {"@id":"WerpSetReportOption","symbol_ids":["WerpSetReportOption"]}
 {"@id":"WerpSubmitReportFromStore","symbol_ids":["WerpSubmitReportFromStore"]}
 {"@id":"WsGetPolicyProperty","symbol_ids":["WsGetPolicyProperty"]}

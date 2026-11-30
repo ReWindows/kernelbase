@@ -68,6 +68,7 @@
 {"@id":"VirtualUnlock","symbol_ids":["VirtualUnlock"]}
 {"@id":"WdiDiagnose","symbol_ids":["WdiDiagnose"]}
 {"@id":"WebAuthNCtapRpcSelectGetAssertion","symbol_ids":["WebAuthNCtapRpcSelectGetAssertion"]}
+{"@id":"WebAuthNSyncResetAccount","symbol_ids":["WebAuthNSyncResetAccount"]}
 {"@id":"WerpUnregisterDumpCollection$fin$0","symbol_ids":["WerpUnregisterDumpCollection$fin$0"]}
 {"@id":"WlanExtractPsdIEDataList","symbol_ids":["WlanExtractPsdIEDataList"]}
 {"@id":"ZoneCheckHostEx","symbol_ids":["ZoneCheckHostEx"]}

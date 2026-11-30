@@ -64,6 +64,7 @@
 {"@id":"VARIANT_UserSize","symbol_ids":["VARIANT_UserSize","VARIANT_UserSize64"]}
 {"@id":"VarCyFromDate","symbol_ids":["VarCyFromDate","VarCyFromR8"]}
 {"@id":"VirtualAlloc2FromApp","symbol_ids":["VirtualAlloc2FromApp"]}
+{"@id":"WebAuthNDecodeGetAssertionRequest","symbol_ids":["WebAuthNDecodeGetAssertionRequest"]}
 {"@id":"_WinStationNotifyLogon","symbol_ids":["_WinStationNotifyLogon"]}
 {"@id":"__imp_load_LocalGetStringForCondition","symbol_ids":["__imp_load_LocalGetStringForCondition"]}
 {"@id":"__imp_load_MsixEnsurePackageIsRegistered","symbol_ids":["__imp_load_MsixEnsurePackageIsRegistered"]}

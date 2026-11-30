@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 10 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 9 member(s).
 namespace ARI {
 class ProcessPackageGraphEntry {
 public:

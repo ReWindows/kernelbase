@@ -49,6 +49,7 @@
 {"@id":"TraceEvent","symbol_ids":["TraceEvent"]}
 {"@id":"VARIANT_UserUnmarshal","symbol_ids":["VARIANT_UserUnmarshal"]}
 {"@id":"VidUnmapMemoryBlockPageRange","symbol_ids":["VidUnmapMemoryBlockPageRange"]}
+{"@id":"WebAuthNSyncFreeSyncStatus","symbol_ids":["WebAuthNSyncFreeSyncStatus"]}
 {"@id":"WerpAddTerminationReason","symbol_ids":["WerpAddTerminationReason"]}
 {"@id":"WerpHeapLock","symbol_ids":["WerpHeapLock"]}
 {"@id":"__imp_load_BaseFlushAppcompatCacheWorker","symbol_ids":["__imp_load_BaseFlushAppcompatCacheWorker"]}

@@ -51,7 +51,7 @@
 {"@id":"ScriptLayout","symbol_ids":["ScriptLayout"]}
 {"@id":"SetLocaleInfoW","symbol_ids":["SetLocaleInfoW"]}
 {"@id":"SetSystemVisualStyle","symbol_ids":["SetSystemVisualStyle"]}
-{"@id":"Socket_InitWinsock","symbol_ids":["Socket_InitWinsock"]}
+{"@id":"Socket_InitWinsock","symbol_ids":["Socket_InitWinsock","WebAuthNSyncToggleSaveLocalDevice","WebAuthNSyncToggleSync"]}
 {"@id":"SyncGetMessageStore","symbol_ids":["SyncGetMessageStore"]}
 {"@id":"UnregisterMediaCallback","symbol_ids":["UnregisterMediaCallback"]}
 {"@id":"WFDDiscoverDeviceServiceInformationInt","symbol_ids":["WFDDiscoverDeviceServiceInformationInt"]}
