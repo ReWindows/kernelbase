@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":218752,"/size":286,"@id":"?GetEscapeStringSize@@YAHPEBGKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208924,"/size":64,"@id":"?IsDrive@@YAHPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":748976,"/size":116,"@id":"?ReportFailure_Win32Msg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":788792,"/size":232,"@id":"ConverStringWithHeapAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788664,"/size":232,"@id":"ConverStringWithHeapAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385808,"/size":48,"@id":"DuplicateToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480112,"/size":48,"@id":"EnumSystemLocalesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629512,"/size":88,"@id":"FilterCorruptedModuleException"}
@@ -12,10 +12,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":429184,"/size":112,"@id":"OpenPrivateNamespaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729504,"/size":112,"@id":"PathAppendA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":737760,"/size":96,"@id":"RegDeleteKeyValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850192,"/size":24,"@id":"SHBindToFolderIDListParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780080,"/size":80,"@id":"SetIsDeveloperModeEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850208,"/size":24,"@id":"SHBindToFolderIDListParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779952,"/size":80,"@id":"SetIsDeveloperModeEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654432,"/size":96,"@id":"StrSpnW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494240,"/size":32,"@id":"WTSIsServerContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503152,"/size":32,"@id":"__imp_load_GetDateFormatWWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509168,"/size":32,"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509952,"/size":32,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509984,"/size":32,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference"}
