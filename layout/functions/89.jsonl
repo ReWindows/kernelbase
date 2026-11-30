@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":91316,"/size":716,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727120,"/size":48,"@id":"BasepTpIoCleanupCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799952,"/size":48,"@id":"EnumResourceTypesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727104,"/size":48,"@id":"BasepTpIoCleanupCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799936,"/size":48,"@id":"EnumResourceTypesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19376,"/size":212,"@id":"FoldStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668944,"/size":80,"@id":"IsCharSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668928,"/size":80,"@id":"IsCharSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183312,"/size":432,"@id":"LoadLibraryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177744,"/size":496,"@id":"LocalBaseRegEnumKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458896,"/size":96,"@id":"QuirkIsEnabledForPackage"}

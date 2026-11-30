@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":763268,"/size":224,"@id":"?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763252,"/size":224,"@id":"?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61412,"/size":400,"@id":"?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@PEAEIPEBU_FILETIME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454800,"/size":44,"@id":"AppXReleaseAppXContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326912,"/size":144,"@id":"CreateMutexExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724108,"/size":48,"@id":"DeleteRegValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724092,"/size":48,"@id":"DeleteRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30864,"/size":192,"@id":"GetPackageInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770848,"/size":16,"@id":"GetSystemMetadataPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770832,"/size":16,"@id":"GetSystemMetadataPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396024,"/size":472,"@id":"InitSecurityAcls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440704,"/size":64,"@id":"K32QueryWorkingSetEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25504,"/size":80,"@id":"ReleaseStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745088,"/size":384,"@id":"SHRegEnumUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745072,"/size":384,"@id":"SHRegEnumUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28148,"/size":124,"@id":"ValStateRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499408,"/size":32,"@id":"__imp_load_BaseInitAppcompatCacheSupportWorker"}

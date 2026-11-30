@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":337720,"/size":328,"@id":"BaseRegGetBestAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657580,"/size":432,"@id":"BasepTransferEncryption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657564,"/size":432,"@id":"BasepTransferEncryption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34624,"/size":48,"@id":"CancelSynchronousIo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392768,"/size":48,"@id":"CreateThreadpoolWork"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823904,"/size":112,"@id":"FatalAppExitW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823888,"/size":112,"@id":"FatalAppExitW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154336,"/size":68,"@id":"FormatMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349392,"/size":16,"@id":"GetACP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461136,"/size":144,"@id":"GetXStateFeaturesMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489088,"/size":624,"@id":"Internal_EnumSystemLanguageGroups"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300224,"/size":100,"@id":"IsDBCSLeadByteEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8080,"/size":660,"@id":"SystemTimeToTzSpecificLocalTimeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646448,"/size":52,"@id":"WaitForUserPolicyForegroundProcessingInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646432,"/size":52,"@id":"WaitForUserPolicyForegroundProcessingInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502432,"/size":32,"@id":"__imp_load_WerpNotifyLoadStringResourceWorker"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":242644,"/size":164,"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243476,"/size":40,"@id":"?CountSlashes@@YAKPEAPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132120,"/size":40,"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810576,"/size":80,"@id":"EnterSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810560,"/size":80,"@id":"EnterSynchronizationBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137344,"/size":764,"@id":"FindStringOrdinal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286652,"/size":132,"@id":"GetHashNodeIfNamedLocaleExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757168,"/size":112,"@id":"GetRoamingLastObservedChangeTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757152,"/size":112,"@id":"GetRoamingLastObservedChangeTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392080,"/size":688,"@id":"GetTempPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470384,"/size":32,"@id":"HeapLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346624,"/size":48,"@id":"ResetWriteWatch"}

@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":437432,"/size":224,"@id":"ConsoleCreateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728856,"/size":76,"@id":"ConsoleIsCallerInLowbox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728840,"/size":76,"@id":"ConsoleIsCallerInLowbox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412276,"/size":44,"@id":"CopyOffloadIncapableStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397392,"/size":320,"@id":"EnumDeviceDrivers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415424,"/size":224,"@id":"ImpersonateNamedPipeClient"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421904,"/size":208,"@id":"OpenMutexW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479568,"/size":68,"@id":"PerfDeleteInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334704,"/size":160,"@id":"RegDeleteValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734096,"/size":96,"@id":"SetConsoleWindowInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734080,"/size":96,"@id":"SetConsoleWindowInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497148,"/size":36,"@id":"__GSHandlerCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501520,"/size":32,"@id":"__imp_load_FindActCtxSectionGuidWorker"}

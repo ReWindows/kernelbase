@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":243824,"/size":80,"@id":"?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680276,"/size":224,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680260,"/size":224,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465744,"/size":48,"@id":"AllocateLocallyUniqueId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169232,"/size":1072,"@id":"BaseRegOpenClassKeyFromLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351104,"/size":28,"@id":"EnumProcessModules"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436544,"/size":32,"@id":"GetCurrentDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319504,"/size":32,"@id":"GetProcessHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32400,"/size":156,"@id":"GetSystemAppDataFolder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753392,"/size":80,"@id":"K32QueryWorkingSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681424,"/size":732,"@id":"LCMapStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807424,"/size":48,"@id":"VirtualAllocFromApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753376,"/size":80,"@id":"K32QueryWorkingSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681408,"/size":732,"@id":"LCMapStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807408,"/size":48,"@id":"VirtualAllocFromApp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50480,"/size":208,"@id":"WriteStateAtomValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502752,"/size":32,"@id":"__imp_load_GetApplicationRestartSettingsWorker"}

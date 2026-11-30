@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":219556,"/size":124,"@id":"BaseNlsDllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753760,"/size":208,"@id":"CallBackConvertToAscii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753744,"/size":208,"@id":"CallBackConvertToAscii"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468688,"/size":48,"@id":"CancelIo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805536,"/size":32,"@id":"DiscardVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805520,"/size":32,"@id":"DiscardVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457216,"/size":80,"@id":"GetNumaHighestNodeNumber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337068,"/size":152,"@id":"MapSDToRpcSD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462720,"/size":192,"@id":"SetProcessMitigationPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464632,"/size":104,"@id":"SetRegValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679728,"/size":16,"@id":"UrlIsNoHistoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679712,"/size":16,"@id":"UrlIsNoHistoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505584,"/size":32,"@id":"__imp_load_EfsClientDuplicateEncryptionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506784,"/size":32,"@id":"api_ms_win_ntuser_sysparams_l1_1_0_ChangeDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506704,"/size":32,"@id":"api_ms_win_ntuser_sysparams_l1_1_0_ChangeDisplaySettingsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263776,"/size":672,"@id":"lstrcmpiW"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":93232,"/size":76,"@id":"?CommonHeapReAllocDefault@@YAJPEAX_K1PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6724,"/size":212,"@id":"?GetStateVersion@StateSpace@@QEAAJPEAIPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674468,"/size":228,"@id":"?UrlApplyDefaultScheme@@YAJPEBGPEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674452,"/size":228,"@id":"?UrlApplyDefaultScheme@@YAJPEBGPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81904,"/size":320,"@id":"GetNamedPipeAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463088,"/size":80,"@id":"GetProcessorSystemCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430176,"/size":80,"@id":"GetSecurityDescriptorSacl"}
