@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":226892,"/size":152,"@id":"?SetCapacity@StringBuffer@Common@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":132,"@id":"BasepIsLogonSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488144,"/size":80,"@id":"DsFreeDomainControllerInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675108,"/size":188,"@id":"GetLanguageName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675236,"/size":188,"@id":"GetLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271408,"/size":268,"@id":"IsValidCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358032,"/size":656,"@id":"LocalReAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26912,"/size":92,"@id":"OpenStateExplicitForUserSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127872,"/size":704,"@id":"RegOpenKeyExInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805616,"/size":352,"@id":"SetClientTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805632,"/size":352,"@id":"SetClientTimeZoneInformation"}

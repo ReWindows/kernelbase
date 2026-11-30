@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":758604,"/size":280,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758620,"/size":280,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159564,"/size":148,"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270212,"/size":204,"@id":"BasepGetObjectNTName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186016,"/size":56,"@id":"CloseState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684416,"/size":96,"@id":"EnumDateFormatsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684544,"/size":96,"@id":"EnumDateFormatsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375584,"/size":336,"@id":"GetFileSecurityW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421856,"/size":80,"@id":"GetNLSVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228564,"/size":516,"@id":"InsertSortHashNode"}

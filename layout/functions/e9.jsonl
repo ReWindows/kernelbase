@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":118032,"/size":1456,"@id":"BaseGetNamedObjectDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34516,"/size":392,"@id":"BasepSetKernelIntegrityLabel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377120,"/size":112,"@id":"CreateEventExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814032,"/size":96,"@id":"FindFirstChangeNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814048,"/size":96,"@id":"FindFirstChangeNotificationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213552,"/size":212,"@id":"GetCurrentPackageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333648,"/size":240,"@id":"GetQueuedCompletionStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334560,"/size":32,"@id":"GetSystemTimeAsFileTime"}

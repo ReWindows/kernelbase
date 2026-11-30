@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":78224,"/size":128,"@id":"CharLowerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227760,"/size":48,"@id":"CopySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169768,"/size":100,"@id":"OpenLangGroupsKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734912,"/size":96,"@id":"PathIsPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734928,"/size":96,"@id":"PathIsPrefixA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479952,"/size":80,"@id":"PerfpAddInstanceToStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334592,"/size":16,"@id":"SetComputerNameExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725200,"/size":80,"@id":"SetConsoleOutputCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725216,"/size":80,"@id":"SetConsoleOutputCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360400,"/size":272,"@id":"SetFilePointerEx"}

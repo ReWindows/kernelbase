@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":515296,"/size":32,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515360,"/size":496,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443120,"/size":36,"@id":"DeleteAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422012,"/size":164,"@id":"GetNLSVersionHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451616,"/size":160,"@id":"GetPackageFamilyNameFromToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747900,"/size":68,"@id":"GetWsChangesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747916,"/size":68,"@id":"GetWsChangesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452768,"/size":96,"@id":"OpenStateExplicitForUserSidString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159808,"/size":128,"@id":"StringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384944,"/size":240,"@id":"WriteFileEx"}

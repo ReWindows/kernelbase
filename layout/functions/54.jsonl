@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":376560,"/size":104,"@id":"?CopyOutA@@YAJPEAVShStrA@@PEADPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462496,"/size":48,"@id":"AddAccessDeniedAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405440,"/size":240,"@id":"CharLowerBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748960,"/size":112,"@id":"CheckIfStateChangeNotificationExists"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748976,"/size":112,"@id":"CheckIfStateChangeNotificationExists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419556,"/size":280,"@id":"CopyLocaleNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827600,"/size":128,"@id":"DRMIsWindowProtected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673808,"/size":104,"@id":"DeleteCurrentUserRegValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676016,"/size":268,"@id":"IsValidLanguageGroup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710288,"/size":228,"@id":"NlsSetUserLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826032,"/size":32,"@id":"DRMIsWindowProtected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673936,"/size":104,"@id":"DeleteCurrentUserRegValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676144,"/size":268,"@id":"IsValidLanguageGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710304,"/size":228,"@id":"NlsSetUserLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636752,"/size":592,"@id":"VerFindFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343136,"/size":112,"@id":"VirtualFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416944,"/size":176,"@id":"WriteFileGather"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":242940,"/size":36,"@id":"?CloseHandleHelper@Common@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353912,"/size":288,"@id":"BaseRegMapClassRegistrationKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396544,"/size":144,"@id":"GetSystemTimeAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738784,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738800,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28400,"/size":112,"@id":"StrCmpNA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435328,"/size":336,"@id":"StrToInt64ExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289552,"/size":936,"@id":"_PrivCopyOffloadCapable"}

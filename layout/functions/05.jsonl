@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":146312,"/size":376,"@id":"?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774048,"/size":244,"@id":"?IsKeyOwnedByUser@RegistryKey@Common@@SAJQEAUHKEY__@@PEAXPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774064,"/size":244,"@id":"?IsKeyOwnedByUser@RegistryKey@Common@@SAJQEAUHKEY__@@PEAXPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25860,"/size":124,"@id":"?Unregister@StateLock@@SAJPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4376,"/size":120,"@id":"?_HashData@@YAXPEBEKPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242864,"/size":76,"@id":"AcquireStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820260,"/size":148,"@id":"BaseValidateNetbiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820276,"/size":148,"@id":"BaseValidateNetbiosName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393104,"/size":64,"@id":"DeactivateActCtx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438064,"/size":80,"@id":"FlushFileBuffers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47568,"/size":48,"@id":"GetFileVersionInfoW"}
