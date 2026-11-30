@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":765712,"/size":96,"@id":"AppPolicyGetCreateFileAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821856,"/size":80,"@id":"CreateThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491940,"/size":396,"@id":"LocalBaseRegLoadKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846480,"/size":8,"@id":"LresultFromObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846352,"/size":8,"@id":"LresultFromObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514240,"/size":15,"@id":"LsCreateLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4756,"/size":140,"@id":"RtlStringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666048,"/size":112,"@id":"StrCSpnIA"}

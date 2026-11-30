@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213616,"/size":328,"@id":"CreateEventA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515856,"/size":6,"@id":"CurrentDateTimeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416400,"/size":100,"@id":"DelayLoadFailureHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841776,"/size":15,"@id":"ElfRegisterEventSourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841840,"/size":15,"@id":"ElfRegisterEventSourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693072,"/size":96,"@id":"EnumDateFormatsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521124,"/size":34,"@id":"GetFileVersionInfoByHandle$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":790016,"/size":96,"@id":"PcwSetCounterSetSecurity"}

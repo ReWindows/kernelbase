@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":514768,"/size":16,"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514800,"/size":16,"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674168,"/size":124,"@id":"?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7088,"/size":43,"@id":"?SetValue@RegistryKey@Common@@QEAAJPEBGPEBXKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81112,"/size":24,"@id":"?TrimEndWhiteSpace@URL_STRING@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":761784,"/size":200,"@id":"?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443872,"/size":32,"@id":"FindResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509284,"/size":92,"@id":"IsBasepReportFaultPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514000,"/size":10,"@id":"NetpGetLsaHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514032,"/size":10,"@id":"NetpGetLsaHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390780,"/size":100,"@id":"ParseUIntDownTempBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66656,"/size":40,"@id":"StrCmpCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506320,"/size":32,"@id":"__imp_load_GetSecurityInfo"}

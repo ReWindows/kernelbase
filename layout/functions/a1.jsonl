@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":496736,"/size":176,"@id":"GetModuleFileNameExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511780,"/size":92,"@id":"IsPsmAdjustActivationTokenPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":810400,"/size":288,"@id":"NamedPipeEventSelect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846336,"/size":32,"@id":"NetCaptureProvisioningPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846240,"/size":32,"@id":"NetCaptureProvisioningPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310896,"/size":32,"@id":"PathRemoveExtensionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482444,"/size":220,"@id":"PerfpAddOrRemoveCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132868,"/size":284,"@id":"Wow64NtOpenKey"}

@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":488880,"/size":164,"@id":"RegUnLoadKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745600,"/size":448,"@id":"SHRegEnumUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733952,"/size":192,"@id":"SetConsoleScreenBufferInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516384,"/size":6,"@id":"WSAGetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516368,"/size":6,"@id":"WSAGetLastError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511024,"/size":32,"@id":"__imp_load_BasepReleaseSxsCreateProcessUtilityStruct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503184,"/size":32,"@id":"__imp_load_FindActCtxSectionStringWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507920,"/size":32,"@id":"api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507936,"/size":32,"@id":"api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA"}
