@@ -46,7 +46,7 @@
 {"/rva":2209504,"/size":0,"/vaddr":6444660448,"@id":"??_C@_0BK@BLMOHOOI@SampDecryptCredentialData@"}
 {"/rva":2238624,"/size":0,"/vaddr":6444689568,"@id":"??_C@_0BK@CIINAKHH@TpmGetSrkPublicKeyModulus@"}
 {"/rva":2218288,"/size":0,"/vaddr":6444669232,"@id":"??_C@_0BK@ELNMBEOH@SetupDiOpenClassRegKeyExW@"}
-{"/rva":2332656,"/size":0,"/vaddr":6444783600,"@id":"??_C@_0BK@JCFEBKAH@WHvEmulatorTryIoEmulation@"}
+{"/rva":2332592,"/size":0,"/vaddr":6444783536,"@id":"??_C@_0BK@JCFEBKAH@WHvEmulatorTryIoEmulation@"}
 {"/rva":2080248,"/size":0,"/vaddr":6444531192,"@id":"??_C@_0BK@LGPHNKLK@FWResetIndicatedPortInUse@"}
 {"/rva":2303936,"/size":0,"/vaddr":6444754880,"@id":"??_C@_0BL@NENMJCKC@WinStationGetAllSessionsEx@"}
 {"/rva":2294256,"/size":0,"/vaddr":6444745200,"@id":"??_C@_0BL@PMMELFMJ@sqlite3_wal_autocheckpoint@"}

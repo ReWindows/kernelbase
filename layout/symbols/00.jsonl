@@ -45,7 +45,7 @@
 {"/rva":1892688,"/size":0,"/vaddr":6444343632,"@id":"??_C@_0BJ@GJHPDIEG@ChangeDisplaySettingsExA@"}
 {"/rva":2140208,"/size":0,"/vaddr":6444591152,"@id":"??_C@_0BJ@HJCGNJFP@WcsGetUsePerUserProfiles@"}
 {"/rva":2177776,"/size":0,"/vaddr":6444628720,"@id":"??_C@_0BK@HPEEOIF@FindAllMatchingContactsEx@"}
-{"/rva":2332848,"/size":0,"/vaddr":6444783792,"@id":"??_C@_0BK@KHKCPIJD@WHvDeleteVirtualProcessor@"}
+{"/rva":2332744,"/size":0,"/vaddr":6444783688,"@id":"??_C@_0BK@KHKCPIJD@WHvDeleteVirtualProcessor@"}
 {"/rva":1840160,"/size":0,"/vaddr":6444291104,"@id":"??_C@_0BK@NJFENPOF@BluetoothFindClassIdClose@"}
 {"/rva":1891968,"/size":0,"/vaddr":6444342912,"@id":"??_C@_0BK@OFDGMMHI@RIMGetDevicePreparsedData@"}
 {"/rva":2077192,"/size":0,"/vaddr":6444528136,"@id":"??_C@_0BL@EDJCDAFA@EfsValidateUserForConsumer@"}

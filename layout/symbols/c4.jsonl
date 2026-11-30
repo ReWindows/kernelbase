@@ -37,7 +37,7 @@
 {"/rva":2047888,"/size":0,"/vaddr":6444498832,"@id":"??_C@_0BJ@CKPDCCOF@DafCloseChallengeContext@"}
 {"/rva":1821688,"/size":0,"/vaddr":6444272632,"@id":"??_C@_0BJ@GEHONBKI@WslConfigureDistribution@"}
 {"/rva":2205528,"/size":0,"/vaddr":6444656472,"@id":"??_C@_0BJ@IALNGJMB@SampSetTransactionDomain@"}
-{"/rva":2332344,"/size":0,"/vaddr":6444783288,"@id":"??_C@_0BK@MGMOBBLI@DdcGetDeviceClaimsForUser@"}
+{"/rva":2332312,"/size":0,"/vaddr":6444783256,"@id":"??_C@_0BK@MGMOBBLI@DdcGetDeviceClaimsForUser@"}
 {"/rva":2071776,"/size":0,"/vaddr":6444522720,"@id":"??_C@_0BK@OPFMOOAB@JetSetColumnDefaultValueW@"}
 {"/rva":2116416,"/size":0,"/vaddr":6444567360,"@id":"??_C@_0BM@LFLHMMOL@NetpMarkLastFullJoinAttempt@"}
 {"/rva":2236792,"/size":0,"/vaddr":6444687736,"@id":"??_C@_0BN@FEPPBGA@TokenBindingGenerateIDForUri@"}

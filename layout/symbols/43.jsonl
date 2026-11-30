@@ -29,7 +29,7 @@
 {"/rva":2236136,"/size":0,"/vaddr":6444687080,"@id":"??_C@_0BI@CEGGMCGC@TetheringStationConnect@"}
 {"/rva":1915952,"/size":0,"/vaddr":6444366896,"@id":"??_C@_0BJ@DKDEBAPH@SetStoragePolicySettings@"}
 {"/rva":2177840,"/size":0,"/vaddr":6444628784,"@id":"??_C@_0BJ@LPGEGJHP@CreateRecurrenceFromData@"}
-{"/rva":2332624,"/size":0,"/vaddr":6444783568,"@id":"??_C@_0BL@NIDNDABA@WHvEmulatorDestroyEmulator@"}
+{"/rva":2332560,"/size":0,"/vaddr":6444783504,"@id":"??_C@_0BL@NIDNDABA@WHvEmulatorDestroyEmulator@"}
 {"/rva":1854568,"/size":0,"/vaddr":6444305512,"@id":"??_C@_0BL@PFLAGDKI@DXCoreCreateAdapterFactory@"}
 {"/rva":2022704,"/size":0,"/vaddr":6444473648,"@id":"??_C@_0BM@BANEOMBF@BrCheckCallerIsAppContainer@"}
 {"/rva":2228888,"/size":0,"/vaddr":6444679832,"@id":"??_C@_0BM@DLJJBMMC@SLPersistRTSPayloadOverride@"}

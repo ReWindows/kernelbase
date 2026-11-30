@@ -7,7 +7,7 @@
 {"/rva":2095472,"/size":0,"/vaddr":6444546416,"@id":"??_C@_09GFEBLBNN@StartDocW@"}
 {"/rva":2233992,"/size":0,"/vaddr":6444684936,"@id":"??_C@_0BA@BKJCHNEB@lineGetDevCapsA@"}
 {"/rva":2289048,"/size":0,"/vaddr":6444739992,"@id":"??_C@_0BA@JLGDIKOP@AppCacheGetInfo@"}
-{"/rva":2332976,"/size":0,"/vaddr":6444783920,"@id":"??_C@_0BA@OGJOGANK@WHvTranslateGva@"}
+{"/rva":2333032,"/size":0,"/vaddr":6444783976,"@id":"??_C@_0BA@OGJOGANK@WHvTranslateGva@"}
 {"/rva":2135584,"/size":0,"/vaddr":6444586528,"@id":"??_C@_0BB@DEBGIGPL@MprInfoBlockFind@"}
 {"/rva":2221056,"/size":0,"/vaddr":6444672000,"@id":"??_C@_0BB@EJNKBHJP@SHSetFolderPathA@"}
 {"/rva":2221864,"/size":0,"/vaddr":6444672808,"@id":"??_C@_0BB@JLFMFIGE@SHGetFolderPathW@"}
@@ -38,7 +38,7 @@
 {"/rva":2264048,"/size":0,"/vaddr":6444714992,"@id":"??_C@_0BJ@DMLENPIE@ToplScheduleCacheDestroy@"}
 {"/rva":1775224,"/size":0,"/vaddr":6444226168,"@id":"??_C@_0BJ@IBKFICNN@BiActivateInBackgroundEx@"}
 {"/rva":2059080,"/size":0,"/vaddr":6444510024,"@id":"??_C@_0BJ@IFEGCHHD@NgcResetPinRetryAttempts@"}
-{"/rva":2332560,"/size":0,"/vaddr":6444783504,"@id":"??_C@_0BK@ILJGHCCB@WHvEmulatorCreateEmulator@"}
+{"/rva":2332624,"/size":0,"/vaddr":6444783568,"@id":"??_C@_0BK@ILJGHCCB@WHvEmulatorCreateEmulator@"}
 {"/rva":2228952,"/size":0,"/vaddr":6444679896,"@id":"??_C@_0BK@MAJLKFCK@SLLoadApplicationPolicies@"}
 {"/rva":2210792,"/size":0,"/vaddr":6444661736,"@id":"??_C@_0BL@ELALIKHI@SamIValidateNewAccountName@"}
 {"/rva":2204648,"/size":0,"/vaddr":6444655592,"@id":"??_C@_0BL@LMELJOEH@SamrQueryInformationDomain@"}

@@ -248,7 +248,7 @@
 {"/rva":574416,"/size":0,"/vaddr":6443025360,"@id":"ext_ms_win_shell_shell32_l1_2_2_SHSetInstanceExplorer"}
 {"/rva":574464,"/size":0,"/vaddr":6443025408,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_SetWindowThemeAttribute"}
 {"/rva":574464,"/size":0,"/vaddr":6443025408,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtGetEraTeredoPortProtocol"}
-{"/rva":2547488,"/size":0,"/vaddr":6444998432,"@id":"hAltSortsKey"}
+{"/rva":2547480,"/size":0,"/vaddr":6444998424,"@id":"hAltSortsKey"}
 {"/procedure_size":6,"/rva":542912,"/size":6,"/vaddr":6442993856,"@id":"lineGetAddressCapsA"}
 {"/rva":531136,"/size":0,"/vaddr":6442982080,"@id":"sqlite3_column_blob"}
 {"/rva":567020,"/size":12,"/vaddr":6443017964,"@id":"wcsrchr"}

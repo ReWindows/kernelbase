@@ -48,7 +48,7 @@
 {"/rva":2239432,"/size":0,"/vaddr":6444690376,"@id":"??_C@_0CA@DFILAOHF@TpmCreateHealthAttestationClaim@"}
 {"/rva":2301336,"/size":0,"/vaddr":6444752280,"@id":"??_C@_0CA@JHEHMGEM@WinStationSystemShutdownStarted@"}
 {"/rva":2226464,"/size":0,"/vaddr":6444677408,"@id":"??_C@_0CA@KFLNGOOI@SLGetLicensingStatusInformation@"}
-{"/rva":2333264,"/size":0,"/vaddr":6444784208,"@id":"??_C@_0CB@CPCFLIAE@WHvSetVirtualProcessorXsaveStat@"}
+{"/rva":2333320,"/size":0,"/vaddr":6444784264,"@id":"??_C@_0CB@CPCFLIAE@WHvSetVirtualProcessorXsaveStat@"}
 {"/rva":1878136,"/size":0,"/vaddr":6444329080,"@id":"??_C@_0CB@DLJPIEJ@HcsGetComputeSystemFromOperatio@"}
 {"/rva":1809824,"/size":0,"/vaddr":6444260768,"@id":"??_C@_0CB@JNKGDKCE@GetExtendedPointerDevicePropert@"}
 {"/rva":2170464,"/size":0,"/vaddr":6444621408,"@id":"??_C@_0CC@FEAIJPKG@OneSettingsSetConfigDwordProper@"}

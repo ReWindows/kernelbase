@@ -35,7 +35,7 @@
 {"/rva":2014704,"/size":0,"/vaddr":6444465648,"@id":"??_C@_0BJ@MLHNCIID@AuthziFreeAuditEventType@"}
 {"/rva":1989312,"/size":0,"/vaddr":6444440256,"@id":"??_C@_0BJ@NDGAHBGB@dmprocessxmlfiltered?4dll@"}
 {"/rva":2131760,"/size":0,"/vaddr":6444582704,"@id":"??_C@_0BL@JNDCDJGI@MFCreateMuxStreamMediaType@"}
-{"/rva":2333304,"/size":0,"/vaddr":6444784248,"@id":"??_C@_0BM@CCEHKLGK@WHvQueryGpaRangeDirtyBitmap@"}
+{"/rva":2333128,"/size":0,"/vaddr":6444784072,"@id":"??_C@_0BM@CCEHKLGK@WHvQueryGpaRangeDirtyBitmap@"}
 {"/rva":2116088,"/size":0,"/vaddr":6444567032,"@id":"??_C@_0BM@GCKKFIHH@IpNatHlpGetConnectedDevices@"}
 {"/rva":1847608,"/size":0,"/vaddr":6444298552,"@id":"??_C@_0BN@NBICFAAL@GetERAPackageFullNameByAumid@"}
 {"/rva":2117752,"/size":0,"/vaddr":6444568696,"@id":"??_C@_0BO@DFAGFFJD@KerbClientBuildTicketArmorKey@"}

@@ -12,7 +12,7 @@
 {"/rva":2027656,"/size":0,"/vaddr":6444478600,"@id":"??_C@_0BB@PHKFMJLL@MAPIUninitialize@"}
 {"/rva":2041768,"/size":0,"/vaddr":6444492712,"@id":"??_C@_0BC@FKPIKNL@NgcEnumUserIdKeys@"}
 {"/rva":2294928,"/size":0,"/vaddr":6444745872,"@id":"??_C@_0BC@JNIFFHNM@sqlite3_user_data@"}
-{"/rva":2332688,"/size":0,"/vaddr":6444783632,"@id":"??_C@_0BD@PCELJNOP@WHvCreatePartition@"}
+{"/rva":2332776,"/size":0,"/vaddr":6444783720,"@id":"??_C@_0BD@PCELJNOP@WHvCreatePartition@"}
 {"/rva":2320336,"/size":0,"/vaddr":6444771280,"@id":"??_C@_0BD@PLDPDOPA@WwanAllocateMemory@"}
 {"/rva":2096152,"/size":0,"/vaddr":6444547096,"@id":"??_C@_0BE@IHIFKDBN@GetTextExtentPointW@"}
 {"/rva":1921024,"/size":0,"/vaddr":6444371968,"@id":"??_C@_0BF@BCCKMKDD@CreateXAudioAcpState@"}

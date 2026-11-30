@@ -55,7 +55,7 @@
 {"/rva":1849792,"/size":0,"/vaddr":6444300736,"@id":"??_C@_0CJ@NPGLLPCP@ResourcePolicy_RevertProcessAff@"}
 {"/rva":2126848,"/size":0,"/vaddr":6444577792,"@id":"??_C@_0CM@DBNNDDHP@MFCreateASFStreamingMediaSinkAc@"}
 {"/rva":1999656,"/size":0,"/vaddr":6444450600,"@id":"??_C@_0CN@FNAIIAAD@api?9ms?9win?9deprecated?9apis?9adva@"}
-{"/rva":2333072,"/size":0,"/vaddr":6444784016,"@id":"??_C@_0CP@FHOELBBB@WHvGetVirtualProcessorInterrupt@"}
+{"/rva":2333184,"/size":0,"/vaddr":6444784128,"@id":"??_C@_0CP@FHOELBBB@WHvGetVirtualProcessorInterrupt@"}
 {"/rva":1902840,"/size":0,"/vaddr":6444353784,"@id":"??_C@_0DA@EANJIIOD@CredUIInternalPromptForWindowsC@"}
 {"/rva":2323256,"/size":0,"/vaddr":6444774200,"@id":"??_C@_0M@INNIHOHL@RegOpenKeyW@"}
 {"/rva":1990328,"/size":0,"/vaddr":6444441272,"@id":"??_C@_0M@OKBKMDJI@comsvcs?4dll@"}

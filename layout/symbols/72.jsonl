@@ -259,5 +259,5 @@
 {"/rva":574528,"/size":0,"/vaddr":6443025472,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_BeginBufferedPaint"}
 {"/rva":574800,"/size":0,"/vaddr":6443025744,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanGetProfileList"}
 {"/rva":574432,"/size":0,"/vaddr":6443025376,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtGetProcessXboxLiveInfo"}
-{"/rva":2547464,"/size":0,"/vaddr":6444998408,"@id":"hLangGroupsKey"}
+{"/rva":2547488,"/size":0,"/vaddr":6444998432,"@id":"hLangGroupsKey"}
 {"/rva":332736,"/size":0,"/vaddr":6442783680,"@id":"lstrlen"}
