@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":754784,"/size":120,"@id":"?DeleteDirectory@Remover@?A0x53f96602@@AEAAJPEBGAEBU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816064,"/size":32,"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816016,"/size":32,"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76696,"/size":84,"@id":"?IsLocalDrive@URL@@AEAAHPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414080,"/size":144,"@id":"?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303604,"/size":192,"@id":"?SHUrlUnescapeA@@YAJPEADK@Z"}

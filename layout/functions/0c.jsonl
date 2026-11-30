@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":817056,"/size":32,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817008,"/size":32,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221908,"/size":1180,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293572,"/size":156,"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282248,"/size":460,"@id":"?PackageNameAndPublisherIdFromFamilyName@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757256,"/size":116,"@id":"?Push@FindDataStack@@QEAAJPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82688,"/size":608,"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817120,"/size":32,"@id":"CreateTouchTooltip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817072,"/size":32,"@id":"CreateTouchTooltip"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471280,"/size":328,"@id":"PerfpEnumerateInstances"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144944,"/size":648,"@id":"RegQueryInfoKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404656,"/size":528,"@id":"UpdateProcThreadAttribute"}

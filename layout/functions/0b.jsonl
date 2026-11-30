@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":400016,"/size":144,"@id":"MakeAbsoluteSD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210132,"/size":140,"@id":"RtlStringCbCopyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486096,"/size":32,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491072,"/size":32,"@id":"ext_ms_win_advapi32_lsa_l1_1_0_LsaAddPrivilegesToAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491104,"/size":32,"@id":"ext_ms_win_advapi32_lsa_l1_1_0_LsaAddPrivilegesToAccount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494952,"/size":12,"@id":"memset"}

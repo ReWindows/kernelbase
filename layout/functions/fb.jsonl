@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":798496,"/size":208,"@id":"GetNamedPipeInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415600,"/size":16,"@id":"GetSecurityDescriptorLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":701488,"/size":264,"@id":"MinSortFindString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820544,"/size":32,"@id":"PSPropertyBag_ReadRECTL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820320,"/size":32,"@id":"PSPropertyBag_ReadRECTL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474276,"/size":140,"@id":"PerfpReplyNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433360,"/size":64,"@id":"SetConsoleTextAttribute"}

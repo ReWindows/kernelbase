@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":399464,"/size":272,"@id":"PcwpSendIoctl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50000,"/size":64,"@id":"SetTEBLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7168,"/size":352,"@id":"UpdatePackageStatusForUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491040,"/size":32,"@id":"api_ms_win_security_accesshlpr_l1_1_0_BuildSecurityDescriptorForSharingAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491072,"/size":32,"@id":"api_ms_win_security_accesshlpr_l1_1_0_BuildSecurityDescriptorForSharingAccess"}

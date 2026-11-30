@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":58256,"/size":560,"@id":"IsValidLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415584,"/size":16,"@id":"LoadLibraryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364016,"/size":304,"@id":"LocalBaseRegDeleteValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820448,"/size":32,"@id":"PSPropertyBag_ReadPOINTL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820224,"/size":32,"@id":"PSPropertyBag_ReadPOINTL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454400,"/size":32,"@id":"PathCchRemoveBackslash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649184,"/size":352,"@id":"PathCreateFromUrlA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814768,"/size":800,"@id":"ProcessActionQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814768,"/size":944,"@id":"ProcessActionQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407276,"/size":84,"@id":"QueryStringValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725184,"/size":16,"@id":"RegKrnGetHKEY_ClassesRootAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466464,"/size":288,"@id":"SHRegQueryUSValueA"}

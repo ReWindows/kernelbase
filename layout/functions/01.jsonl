@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":256704,"/size":192,"@id":"?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785216,"/size":240,"@id":"BasepIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":786580,"/size":140,"@id":"CloseAllProcessHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820784,"/size":16,"@id":"GetCustomAccentLoadStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820624,"/size":128,"@id":"GetCustomAccentLoadStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319296,"/size":208,"@id":"GetFileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422176,"/size":16,"@id":"GetVersion_Win8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487780,"/size":92,"@id":"IsAreThereVisibleLogoffScriptsInternalWorkerPresent"}

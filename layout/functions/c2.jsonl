@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":757196,"/size":60,"@id":"?Pop@FindDataStack@@QEAAXPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816096,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816048,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351888,"/size":144,"@id":"AccessCheckByType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480016,"/size":80,"@id":"AddAccessAllowedObjectAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64592,"/size":192,"@id":"GetProcessImageFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":801440,"/size":96,"@id":"IsProcessCritical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":748448,"/size":16,"@id":"PackageFullNameFromId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":720128,"/size":112,"@id":"PathGetCharTypeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497312,"/size":176,"@id":"QueryUserConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497792,"/size":16,"@id":"SHWaitForSendMessageThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497328,"/size":192,"@id":"QueryUserConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497808,"/size":16,"@id":"SHWaitForSendMessageThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451168,"/size":48,"@id":"WerSetFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488224,"/size":32,"@id":"__imp_load_RefreshPolicyExInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480884,"/size":44,"@id":"__raise_securityfailure"}
