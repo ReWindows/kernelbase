@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":569648,"/size":188,"@id":"??$swap_wil@Uheap_buffer@details_abi@wil@@@wistd@@YAXAEAUheap_buffer@details_abi@wil@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":905104,"/size":92,"@id":"??1?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569488,"/size":188,"@id":"??$swap_wil@Uheap_buffer@details_abi@wil@@@wistd@@YAXAEAUheap_buffer@details_abi@wil@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":902752,"/size":92,"@id":"??1?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15148,"/size":143,"@id":"?CanonCombineSegs@@YAXPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286028,"/size":94,"@id":"?CreateIfRepairNeeded@ZuneMusicRepairer@@SAJPEBG0PEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292372,"/size":191,"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEAH@Z"}
@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":178864,"/size":352,"@id":"FindResourceExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28640,"/size":152,"@id":"GetStateRootFolderBase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534240,"/size":16,"@id":"GetVersion_WinBLUE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1056608,"/size":32,"@id":"HeapCompact"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559880,"/size":84,"@id":"IsBaseCheckAppcompatCacheExWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054256,"/size":32,"@id":"HeapCompact"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559720,"/size":84,"@id":"IsBaseCheckAppcompatCacheExWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536272,"/size":16,"@id":"OleUIPromptUserA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1019024,"/size":96,"@id":"RegisterBadMemoryNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566288,"/size":18,"@id":"__imp_load_PerfRegCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1016672,"/size":96,"@id":"RegisterBadMemoryNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566128,"/size":18,"@id":"__imp_load_PerfRegCloseKey"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":228852,"/size":112,"@id":"??$FormatPackageRelativeApplicationId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927864,"/size":84,"@id":"??$IsPublisherIdValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925512,"/size":84,"@id":"??$IsPublisherIdValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464632,"/size":393,"@id":"??1StateSpace@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523136,"/size":3,"@id":"?AfpAdminDisconnect@@YAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469268,"/size":64,"@id":"?CompareMarkWith@URL_STRING@@QEAAKPEBG@Z"}
@@ -8,12 +8,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5912,"/size":116,"@id":"EnumClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438592,"/size":48,"@id":"GetAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537360,"/size":9,"@id":"GetMetroMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1044496,"/size":80,"@id":"GetProcessHandleCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1042144,"/size":80,"@id":"GetProcessHandleCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403536,"/size":80,"@id":"GetWindowsDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380624,"/size":560,"@id":"GlobalAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394536,"/size":184,"@id":"LocalFileTimeToLocalSystemTimeInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069184,"/size":43,"@id":"QueryBatteryData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066832,"/size":43,"@id":"QueryBatteryData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36576,"/size":64,"@id":"SetCachedSigningLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1049392,"/size":160,"@id":"SetComputerNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1047040,"/size":160,"@id":"SetComputerNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293044,"/size":60,"@id":"StateObjectListRemove"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551424,"/size":12,"@id":"WerGetFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551264,"/size":12,"@id":"WerGetFlags"}
