@@ -1,20 +1,20 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":334628,"/size":92,"@id":"?GetHivePath@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530320,"/size":55,"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530624,"/size":55,"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75264,"/size":230,"@id":"?GetPackageSignatureOriginFromRegistry@Common@@YAJPEBGPEAW4_tagWS_APPX_SIGNATURE_ORIGIN@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127156,"/size":284,"@id":"?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":867972,"/size":228,"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":866932,"/size":228,"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94048,"/size":280,"@id":"AppXGetPackageSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824600,"/size":68,"@id":"CheckAndGetTheString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823560,"/size":68,"@id":"CheckAndGetTheString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311160,"/size":232,"@id":"DeleteAllKeyValues"}
-{"/cfg_edges":[],"/instructions":[],"/rva":984432,"/size":192,"@id":"GetConsoleCommandHistoryInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410960,"/size":160,"@id":"GetDeviceDriverBaseNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":983392,"/size":192,"@id":"GetConsoleCommandHistoryInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410352,"/size":160,"@id":"GetDeviceDriverBaseNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48736,"/size":148,"@id":"MakeLocHashNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841600,"/size":112,"@id":"NlsClearAndSpinCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":862528,"/size":16,"@id":"PathMatchSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":958144,"/size":96,"@id":"PcwClearCounterSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840560,"/size":112,"@id":"NlsClearAndSpinCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861488,"/size":16,"@id":"PathMatchSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":957104,"/size":96,"@id":"PcwClearCounterSetSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12576,"/size":144,"@id":"SHRegOpenUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435504,"/size":96,"@id":"StrRChrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565844,"/size":18,"@id":"__imp_load_BaseDumpAppcompatCacheWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574000,"/size":18,"@id":"__imp_load_BasepInitAppCompatData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571920,"/size":32,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":942304,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_6127a19f1fa6fa22414a3558465356bf> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435808,"/size":96,"@id":"StrRChrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566148,"/size":18,"@id":"__imp_load_BaseDumpAppcompatCacheWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574304,"/size":18,"@id":"__imp_load_BasepInitAppCompatData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572224,"/size":32,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":941264,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_6127a19f1fa6fa22414a3558465356bf> >::NotifyFailure"}
