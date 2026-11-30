@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":304748,"/size":48,"@id":"?IsDosDrive@@YAHPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305228,"/size":48,"@id":"?IsDosDrive@@YAHPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112736,"/size":690,"@id":"?ParseApplicationUserModelId@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80932,"/size":404,"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407560,"/size":792,"@id":"BasepGetVolumeGUIDFromNTName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720548,"/size":896,"@id":"BasepMoveFileDelayed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437632,"/size":48,"@id":"CallbackMayRunLong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924928,"/size":32,"@id":"CreateDUIWrapperFromResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482944,"/size":76,"@id":"CreateStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399568,"/size":128,"@id":"GetFileSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450544,"/size":36,"@id":"HeapSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812424,"/size":104,"@id":"OpenPredefinedKeyForSpecialAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434976,"/size":144,"@id":"SetConsoleCtrlHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216832,"/size":288,"@id":"StrTrimW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520416,"/size":7,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408040,"/size":792,"@id":"BasepGetVolumeGUIDFromNTName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720260,"/size":896,"@id":"BasepMoveFileDelayed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438096,"/size":48,"@id":"CallbackMayRunLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924736,"/size":32,"@id":"CreateDUIWrapperFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483408,"/size":76,"@id":"CreateStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400048,"/size":128,"@id":"GetFileSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451008,"/size":36,"@id":"HeapSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812136,"/size":104,"@id":"OpenPredefinedKeyForSpecialAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435440,"/size":144,"@id":"SetConsoleCtrlHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216816,"/size":288,"@id":"StrTrimW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520928,"/size":7,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr"}
