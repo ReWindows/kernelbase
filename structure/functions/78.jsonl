@@ -9,7 +9,6 @@
 {"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z","symbol_ids":["?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"]}
 {"@id":"?LogDeleteDirectoryError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogDeleteDirectoryError@Logging@@SAJPEBGJ@Z"]}
 {"@id":"?NetpwListTraverse@@YAPEAGPEAGPEAPEAGK@Z","symbol_ids":["?NetpwListTraverse@@YAPEAGPEAGPEAPEAGK@Z"]}
-{"@id":"?ReportAggregateResults@TipTelemetryReporter@details@tip2@@SA_NAEBV?$vector@UAggregateReport@details@tip2@@U?$allocator@UAggregateReport@details@tip2@@@details_abi@3@@std@@@Z","symbol_ids":["?ReportAggregateResults@TipTelemetryReporter@details@tip2@@SA_NAEBV?$vector@UAggregateReport@details@tip2@@U?$allocator@UAggregateReport@details@tip2@@@details_abi@3@@std@@@Z"]}
 {"@id":"ASN1ztchar32string_cmp","symbol_ids":["ASN1ztchar32string_cmp"]}
 {"@id":"BaseRegTranslateToMachineClassKey","symbol_ids":["BaseRegTranslateToMachineClassKey"]}
 {"@id":"BasepConvertWin32AttributeList","symbol_ids":["BasepConvertWin32AttributeList"]}

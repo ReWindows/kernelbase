@@ -1,6 +1,6 @@
 {"@id":"<lambda_a122d692990b4d13c625190cd13e268a>::operator()","symbol_ids":["<lambda_a122d692990b4d13c625190cd13e268a>::operator()"]}
 {"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAF@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAF@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
-{"@id":"??$_Insertion_sort_unchecked@PEAUAggregateReport@details@tip2@@U?$less@X@std@@@std@@YAPEAUAggregateReport@details@tip2@@QEAU123@0U?$less@X@0@@Z","symbol_ids":["??$_Insertion_sort_unchecked@PEAUAggregateReport@details@tip2@@U?$less@X@std@@@std@@YAPEAUAggregateReport@details@tip2@@QEAU123@0U?$less@X@0@@Z"]}
+{"@id":"??$lower_bound@PEAUAggregateReport@tip2@@UAggregateReportId@2@@std@@YAPEAUAggregateReport@tip2@@PEAU12@0AEBUAggregateReportId@2@@Z","symbol_ids":["??$lower_bound@PEAUAggregateReport@tip2@@UAggregateReportId@2@@std@@YAPEAUAggregateReport@tip2@@PEAU12@0AEBUAggregateReportId@2@@Z"]}
 {"@id":"??$parse_type@I@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@I@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
 {"@id":"?Close@StateLock@@SAJPEAU_HSTATE_LOCK@@@Z","symbol_ids":["?Close@StateLock@@SAJPEAU_HSTATE_LOCK@@@Z"]}
 {"@id":"?FindDiscoveryServiceAsync@@YAJPEAXPEBGP6AX0J1H@Z@Z","symbol_ids":["?FindDiscoveryServiceAsync@@YAJPEAXPEBGP6AX0J1H@Z@Z"]}

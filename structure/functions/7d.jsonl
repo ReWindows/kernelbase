@@ -15,6 +15,7 @@
 {"@id":"CreateEnvironmentBlock","symbol_ids":["CreateEnvironmentBlock"]}
 {"@id":"CreateIoRing","symbol_ids":["CreateIoRing"]}
 {"@id":"CreateUriPriv","symbol_ids":["CreateUriPriv"]}
+{"@id":"DmGetTargetAikWithRetryOld","symbol_ids":["DmGetTargetAikWithRetryOld"]}
 {"@id":"ExpandEnvironmentStringsForUserA","symbol_ids":["ExpandEnvironmentStringsForUserA"]}
 {"@id":"GdipCreatePen1","symbol_ids":["GdipCreatePen1"]}
 {"@id":"GetAdapterOrderMap","symbol_ids":["GetAdapterOrderMap"]}

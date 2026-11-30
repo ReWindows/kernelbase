@@ -3053,6 +3053,12 @@
       "first_windows": "10.0.22621.5039",
       "key": "2728015376-569248E828480DB22F86436D0C477032-1",
       "sha256": "bb26280dfdc12281396cc597c8bb67f430bde012ba5748ab62b7179f47f0edf9"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.22621.5126",
+      "key": "1173999798-7EB615205CC57F4034C4710CB158B9B2-1",
+      "sha256": "b3b6e8663c7982a6e71527220ec69b0e91fbfc297548af1eb8f3ab1a63ec4012"
     }
   ],
   "format": 2,

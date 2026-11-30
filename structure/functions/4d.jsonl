@@ -6,7 +6,6 @@
 {"@id":"?TpmManufacturerId_From_TpmVersionInfo@@YAJIPEAEPEAI@Z","symbol_ids":["?TpmManufacturerId_From_TpmVersionInfo@@YAJIPEAEPEAI@Z"]}
 {"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Fix_Regression_ProcessPackageGraph@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Fix_Regression_ProcessPackageGraph@@@details@wil@@QEAA_NXZ"]}
-{"@id":"?resize@?$vector_nothrow@UAggregateReport@details@tip2@@@tip2@@QEAA_N_K@Z","symbol_ids":["?resize@?$vector_nothrow@UAggregateReport@details@tip2@@@tip2@@QEAA_N_K@Z"]}
 {"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW","symbol_ids":["AccessCheckByTypeResultListAndAuditAlarmByHandleW"]}
 {"@id":"AppCacheGetManifestUrl","symbol_ids":["AppCacheGetManifestUrl","FwpiVpnTriggerInitializeNrptTriggering"]}
 {"@id":"BaseCheckAppcompatCacheEx","symbol_ids":["BaseCheckAppcompatCacheEx"]}

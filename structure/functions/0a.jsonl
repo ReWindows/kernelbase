@@ -11,6 +11,7 @@
 {"@id":"ClipRefreshLicense","symbol_ids":["ClipRefreshLicense","ClipUninstallLicense","PeerGroupDeleteRecord","SLUninstallLicense","SLUninstallProofOfPurchase"]}
 {"@id":"DevObjCreateDevRegKey","symbol_ids":["DevObjCreateDevRegKey"]}
 {"@id":"DoesPsaHavePdcUpdatePolicyForPrinter","symbol_ids":["DoesPsaHavePdcUpdatePolicyForPrinter","IsPackageFamilyInUninstallBlocklist","IsPackageFamilyInUninstallBlocklistByPackageFullName","IsPackageInStagedKey","IsPdcRegneratedForPrinterWithAppByPrinterName","IsPrinterConnection","ShoudPdcBeUpdatedNow"]}
+{"@id":"EXPERIMENTAL2_WebAuthNPluginUpdateAuthenticatorDetails","symbol_ids":["EXPERIMENTAL2_WebAuthNPluginUpdateAuthenticatorDetails"]}
 {"@id":"EapHostPeerQueryInteractiveUIInputFields","symbol_ids":["EapHostPeerQueryInteractiveUIInputFields"]}
 {"@id":"EdpGetAppLockerUniqueAppIdentifier","symbol_ids":["EdpGetAppLockerUniqueAppIdentifier","EnterprisePolicyManagerStore_FreeURIsOfProviders"]}
 {"@id":"EdpGetDataInfoFromDataObject","symbol_ids":["EdpGetDataInfoFromDataObject","EdpGetEnterpriseIdForDataObject","EdpGetFilePathsForDataObject"]}
