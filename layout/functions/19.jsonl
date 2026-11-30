@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":148280,"/size":52,"@id":"?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512544,"/size":160,"@id":"?CancelProcessEapAuthPacket@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512560,"/size":96,"@id":"?CancelProcessEapAuthPacket@@YAKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80628,"/size":92,"@id":"?IsProtectedProcess@@YAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244996,"/size":44,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92480,"/size":144,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}

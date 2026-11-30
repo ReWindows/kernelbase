@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":841808,"/size":32,"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841712,"/size":32,"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248556,"/size":84,"@id":"?IsLocalDrive@URL@@AEAAHPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416388,"/size":144,"@id":"?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322532,"/size":200,"@id":"?SHUrlUnescapeA@@YAJPEADK@Z"}

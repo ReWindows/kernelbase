@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":812320,"/size":432,"@id":"ClearCommError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":813872,"/size":224,"@id":"GetCommModemStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473504,"/size":112,"@id":"GetDiskFreeSpaceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846016,"/size":64,"@id":"PSPropertyBag_ReadPOINTS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845984,"/size":64,"@id":"PSPropertyBag_ReadPOINTS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":756400,"/size":304,"@id":"PsmGetKeyFromProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467568,"/size":80,"@id":"PssFreeSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60144,"/size":232,"@id":"ReadStateContainerValue"}

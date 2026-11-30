@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":776028,"/size":276,"@id":"?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674052,"/size":100,"@id":"?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847120,"/size":32,"@id":"CreateRandomAccessStreamOnPlaceholderFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847296,"/size":416,"@id":"CreateRandomAccessStreamOnPlaceholderFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":826080,"/size":924,"@id":"DeleteVolumeMountPointW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338612,"/size":560,"@id":"EnumTableAddKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668848,"/size":80,"@id":"IsCharPunctW"}
