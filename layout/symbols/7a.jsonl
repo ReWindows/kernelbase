@@ -1,7 +1,7 @@
 {"/rva":1185064,"/size":88,"/vaddr":6443636008,"@id":"??$_tlgWriteActivityAutoStop@$0A@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z"}
 {"/rva":2898512,"/size":0,"/vaddr":6445349456,"@id":"??_C@_07NIDIFJPD@THAlloc@"}
 {"/rva":2719864,"/size":0,"/vaddr":6445170808,"@id":"??_C@_09HIJDEMBJ@SetStreet@"}
-{"/rva":3135816,"/size":0,"/vaddr":6445586760,"@id":"??_C@_0BA@EIFIHFPI@CreateFileW?5?$CFws@"}
+{"/rva":3135832,"/size":0,"/vaddr":6445586776,"@id":"??_C@_0BA@EIFIHFPI@CreateFileW?5?$CFws@"}
 {"/rva":2533960,"/size":0,"/vaddr":6444984904,"@id":"??_C@_0BA@KMENPNNP@BthpInnerRecord@"}
 {"/rva":2746536,"/size":0,"/vaddr":6445197480,"@id":"??_C@_0BB@EIBFOJAA@JsCreateFunction@"}
 {"/rva":2883616,"/size":0,"/vaddr":6445334560,"@id":"??_C@_0BB@GIKDNENJ@ASN1BERDecU16Val@"}
@@ -83,11 +83,11 @@
 {"/rva":2829432,"/size":0,"/vaddr":6445280376,"@id":"??_C@_0O@FHMOCECB@SetBrushOrgEx@"}
 {"/rva":2537064,"/size":0,"/vaddr":6444988008,"@id":"??_C@_0P@CDNEKIEE@DestroyCluster@"}
 {"/rva":2555408,"/size":0,"/vaddr":6445006352,"@id":"??_C@_0P@DBAHNGEC@SetICMProfileA@"}
-{"/rva":3126000,"/size":0,"/vaddr":6445576944,"@id":"??_C@_0P@FJPAPOPH@?$CFProgramFiles?$CF@"}
+{"/rva":3126016,"/size":0,"/vaddr":6445576960,"@id":"??_C@_0P@FJPAPOPH@?$CFProgramFiles?$CF@"}
 {"/rva":3044944,"/size":0,"/vaddr":6445495888,"@id":"??_C@_0P@JMNILJG@EulaFreeBuffer@"}
 {"/rva":2830352,"/size":0,"/vaddr":6445281296,"@id":"??_C@_0P@OPLPICEC@GetStockObject@"}
 {"/rva":2994696,"/size":0,"/vaddr":6445445640,"@id":"??_C@_0P@PFFCMEIO@tsfGetKeyState@"}
-{"/rva":3121768,"/size":0,"/vaddr":6445572712,"@id":"??_C@_15BJFELKAM@?$AA?0?$AAE@"}
+{"/rva":3121784,"/size":0,"/vaddr":6445572728,"@id":"??_C@_15BJFELKAM@?$AA?0?$AAE@"}
 {"/rva":2447432,"/size":0,"/vaddr":6444898376,"@id":"??_C@_1BC@NAEGMMKI@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?2@"}
 {"/rva":2443192,"/size":0,"/vaddr":6444894136,"@id":"??_C@_1BM@GGPAHFEJ@?$AAp?$AAw?$AAa?$AAh?$AAe?$AAl?$AAp?$AAe?$AAr?$AA?4?$AAe?$AAx?$AAe@"}
 {"/rva":2445192,"/size":0,"/vaddr":6444896136,"@id":"??_C@_1CA@LMNNHBEN@?$AAM?$AAu?$AAt?$AAa?$AAb?$AAl?$AAe?$AAL?$AAo?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn@"}

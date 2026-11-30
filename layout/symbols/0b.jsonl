@@ -16,7 +16,7 @@
 {"/rva":2738480,"/size":0,"/vaddr":6445189424,"@id":"??_C@_0BC@MJOJFPLJ@CDPGetDeviceCache@"}
 {"/rva":3029000,"/size":0,"/vaddr":6445479944,"@id":"??_C@_0BC@NFHPDJAM@ToplVertexDestroy@"}
 {"/rva":2923656,"/size":0,"/vaddr":6445374600,"@id":"??_C@_0BD@CCKGGKAC@GetStartAndEndDate@"}
-{"/rva":3126896,"/size":0,"/vaddr":6445577840,"@id":"??_C@_0BD@CMIEPJHM@SetStateVersion?5?$CFu@"}
+{"/rva":3126912,"/size":0,"/vaddr":6445577856,"@id":"??_C@_0BD@CMIEPJHM@SetStateVersion?5?$CFu@"}
 {"/rva":3073656,"/size":0,"/vaddr":6445524600,"@id":"??_C@_0BE@BFLHNCHJ@NetWkstaUserGetInfo@"}
 {"/rva":2834080,"/size":0,"/vaddr":6445285024,"@id":"??_C@_0BE@BHMBMDIB@GdipRestoreGraphics@"}
 {"/rva":3006536,"/size":0,"/vaddr":6445457480,"@id":"??_C@_0BE@DLHNNIKC@CreateURLMonikerEx2@"}
@@ -63,7 +63,7 @@
 {"/rva":2535000,"/size":0,"/vaddr":6444985944,"@id":"??_C@_0CK@LGOJBDL@CreateViewObjectForContentDirec@"}
 {"/rva":2668672,"/size":0,"/vaddr":6445119616,"@id":"??_C@_0CL@GPLKEPB@ext?9ms?9win?9sensors?9core?9private@"}
 {"/rva":2677800,"/size":0,"/vaddr":6445128744,"@id":"??_C@_0CN@OMKEAHFA@ext?9ms?9win?9ntuser?9rotationmanag@"}
-{"/rva":3148248,"/size":0,"/vaddr":6445599192,"@id":"??_C@_0DO@KKJIFDAO@onecore?2base?2telemetry?2permissi@"}
+{"/rva":3148112,"/size":0,"/vaddr":6445599056,"@id":"??_C@_0DO@KKJIFDAO@onecore?2base?2telemetry?2permissi@"}
 {"/rva":3035984,"/size":0,"/vaddr":6445486928,"@id":"??_C@_0L@GPHDLLCG@WsSetInput@"}
 {"/rva":2912312,"/size":0,"/vaddr":6445363256,"@id":"??_C@_0L@IHMPKEKD@DoDragDrop@"}
 {"/rva":2700080,"/size":0,"/vaddr":6445151024,"@id":"??_C@_0L@KFCHKEIH@dabapi?4dll@"}
@@ -82,12 +82,12 @@
 {"/rva":3058248,"/size":0,"/vaddr":6445509192,"@id":"??_C@_0P@JMOHPIKD@SCardGetAttrib@"}
 {"/rva":2885184,"/size":0,"/vaddr":6445336128,"@id":"??_C@_0P@JOAHPJEC@TF_RunInputCPL@"}
 {"/rva":2911672,"/size":0,"/vaddr":6445362616,"@id":"??_C@_0P@MOGFCONJ@HDC_UserSize64@"}
-{"/rva":3122672,"/size":0,"/vaddr":6445573616,"@id":"??_C@_15DKJDPHOM@?$AA7?$AAI@"}
-{"/rva":3120480,"/size":0,"/vaddr":6445571424,"@id":"??_C@_15HLKHAJLF@?$AA?$DP?$AA5@"}
-{"/rva":3120064,"/size":0,"/vaddr":6445571008,"@id":"??_C@_15JNEDBDHJ@?$AAV?$PP?$LH@"}
-{"/rva":3142872,"/size":0,"/vaddr":6445593816,"@id":"??_C@_1CA@OCPDLPLB@?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAU?$AAr?$AAi?$AAR?$AAu?$AAl?$AAe?$AAs@"}
+{"/rva":3122688,"/size":0,"/vaddr":6445573632,"@id":"??_C@_15DKJDPHOM@?$AA7?$AAI@"}
+{"/rva":3120496,"/size":0,"/vaddr":6445571440,"@id":"??_C@_15HLKHAJLF@?$AA?$DP?$AA5@"}
+{"/rva":3120080,"/size":0,"/vaddr":6445571024,"@id":"??_C@_15JNEDBDHJ@?$AAV?$PP?$LH@"}
+{"/rva":3142888,"/size":0,"/vaddr":6445593832,"@id":"??_C@_1CA@OCPDLPLB@?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAU?$AAr?$AAi?$AAR?$AAu?$AAl?$AAe?$AAs@"}
 {"/rva":2654720,"/size":0,"/vaddr":6445105664,"@id":"??_C@_1CM@GNKMAOFF@?$AAC?$AAl?$AAo?$AAs?$AAe?$AAH?$AAa?$AAn?$AAd?$AAl?$AAe?$AAM?$AAa?$AAi?$AAn@"}
-{"/rva":3119120,"/size":0,"/vaddr":6445570064,"@id":"??_C@_1M@CGIKCABA@?$AAi?$AAD?$AAa?$AAt?$AAe@"}
+{"/rva":3119136,"/size":0,"/vaddr":6445570080,"@id":"??_C@_1M@CGIKCABA@?$AAi?$AAD?$AAa?$AAt?$AAe@"}
 {"/rva":659776,"/size":16,"/vaddr":6443110720,"@id":"?CreateReadOnlyBrowserEmulationFilter@@YAJHPEAPEAUIReadOnlyBrowserEmulationFilter@@@Z"}
 {"/rva":173652,"/size":108,"/vaddr":6442624596,"@id":"?DefaultDetectServer@URL@@AEAAHXZ"}
 {"/rva":191156,"/size":0,"/vaddr":6442642100,"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
@@ -289,4 +289,4 @@
 {"/procedure_size":148,"/rva":479004,"/size":148,"/vaddr":6442929948,"@id":"std::_Sort_unchecked<unsigned int *,std::less<void> >"}
 {"/procedure_size":70,"/rva":105640,"/size":70,"/vaddr":6442556584,"@id":"wil::details::ThreadFailureCallbackHolder::StopWatching"}
 {"/rva":3444912,"/size":0,"/vaddr":6445895856,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":3235752,"/size":0,"/vaddr":6445686696,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-3_NULL_THUNK_DATA_DLB"}
+{"/rva":3235736,"/size":0,"/vaddr":6445686680,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-3_NULL_THUNK_DATA_DLB"}

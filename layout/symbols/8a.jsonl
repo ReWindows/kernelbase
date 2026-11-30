@@ -40,7 +40,7 @@
 {"/rva":2525112,"/size":0,"/vaddr":6444976056,"@id":"??_C@_0BJ@HFKIDDJJ@UserContextExtInitialize@"}
 {"/rva":2856640,"/size":0,"/vaddr":6445307584,"@id":"??_C@_0BJ@JLCDLIJD@PRShowRestoreFromMsginaW@"}
 {"/rva":3013288,"/size":0,"/vaddr":6445464232,"@id":"??_C@_0BJ@KACEAPKB@GetWindowFeedbackSetting@"}
-{"/rva":3138320,"/size":0,"/vaddr":6445589264,"@id":"??_C@_0BK@HFCMGOGB@RegSetValueExW?5?$CFws?5?$CFws?5?$CFu@"}
+{"/rva":3138336,"/size":0,"/vaddr":6445589280,"@id":"??_C@_0BK@HFCMGOGB@RegSetValueExW?5?$CFws?5?$CFws?5?$CFu@"}
 {"/rva":2962568,"/size":0,"/vaddr":6445413512,"@id":"??_C@_0BL@DCGJFLFF@SceSetupUnwindSecurityFile@"}
 {"/rva":2469368,"/size":0,"/vaddr":6444920312,"@id":"??_C@_0BL@DGPELBNH@FreePropVariantArrayWorker@"}
 {"/rva":2819368,"/size":0,"/vaddr":6445270312,"@id":"??_C@_0BL@IMEPGLEH@FwExpandEnvironmentStrings@"}
@@ -72,12 +72,12 @@
 {"/rva":2670928,"/size":0,"/vaddr":6445121872,"@id":"??_C@_0CM@LGJEHNAD@ext?9ms?9win?9rtcore?9ole32?9dragdro@"}
 {"/rva":2896560,"/size":0,"/vaddr":6445347504,"@id":"??_C@_0CO@FLFIEIGA@SetInteractionConfigurationInte@"}
 {"/rva":2690976,"/size":0,"/vaddr":6445141920,"@id":"??_C@_0DC@CBLMBJHN@ext?9ms?9win?9containers?9policyman@"}
-{"/rva":3141744,"/size":0,"/vaddr":6445592688,"@id":"??_C@_0DH@PBODDDCF@onecore?2base?2appmodel?2runtime?2s@"}
+{"/rva":3141760,"/size":0,"/vaddr":6445592704,"@id":"??_C@_0DH@PBODDDCF@onecore?2base?2appmodel?2runtime?2s@"}
 {"/rva":2507856,"/size":0,"/vaddr":6444958800,"@id":"??_C@_0DN@CLMNNBID@STORAGE_CreateStorageItemFromPa@"}
 {"/rva":2655888,"/size":0,"/vaddr":6445106832,"@id":"??_C@_0L@EANHMAHB@ws2_32?4dll@"}
 {"/rva":3090976,"/size":0,"/vaddr":6445541920,"@id":"??_C@_0L@EOLEDHLE@TraceEvent@"}
 {"/rva":2830440,"/size":0,"/vaddr":6445281384,"@id":"??_C@_0L@GKDCBFOM@GetObjectW@"}
-{"/rva":3128568,"/size":0,"/vaddr":6445579512,"@id":"??_C@_0M@NCNBIKLN@Unsubscribe@"}
+{"/rva":3128584,"/size":0,"/vaddr":6445579528,"@id":"??_C@_0M@NCNBIKLN@Unsubscribe@"}
 {"/rva":2498152,"/size":0,"/vaddr":6444949096,"@id":"??_C@_0N@BEJCNKDE@waveOutGetID@"}
 {"/rva":2822520,"/size":0,"/vaddr":6445273464,"@id":"??_C@_0N@MJFJONDE@FwDeleteRule@"}
 {"/rva":2890808,"/size":0,"/vaddr":6445341752,"@id":"??_C@_0N@OFLAKMLB@SslImportKey@"}
@@ -91,7 +91,7 @@
 {"/rva":2447920,"/size":0,"/vaddr":6444898864,"@id":"??_C@_1CC@CGGEMEEI@?$AAA?$AAg?$AAg?$AAr?$AAe?$AAg?$AAa?$AAt?$AAe?$AAR?$AAe?$AAs?$AAu?$AAl?$AAt@"}
 {"/rva":2450824,"/size":0,"/vaddr":6444901768,"@id":"??_C@_1CI@LBPBPHLM@?$AA?2?$AAP?$AAe?$AAn?$AAd?$AAi?$AAn?$AAg?$AAR?$AAe?$AAn?$AAa?$AAm?$AAe?$AAM@"}
 {"/rva":2453472,"/size":0,"/vaddr":6444904416,"@id":"??_C@_1EA@CBFHLFAK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn@"}
-{"/rva":3147280,"/size":0,"/vaddr":6445598224,"@id":"??_C@_1IK@OFKPKBK@?$AAO?$AAS?$AAB?$AAO?$AAO?$AAT?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC@"}
+{"/rva":3147296,"/size":0,"/vaddr":6445598240,"@id":"??_C@_1IK@OFKPKBK@?$AAO?$AAS?$AAB?$AAO?$AAO?$AAT?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC@"}
 {"/rva":1122480,"/size":56,"/vaddr":6443573424,"@id":"??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"}
 {"/rva":618160,"/size":0,"/vaddr":6443069104,"@id":"?MFGetRandomNumber@@YAJPEAXK@Z"}
 {"/rva":1235788,"/size":148,"/vaddr":6443686732,"@id":"?SetFinalPath@ExtendedPackagedAppContext@@QEAAJPEAG@Z"}
@@ -100,7 +100,7 @@
 {"/rva":655312,"/size":0,"/vaddr":6443106256,"@id":"?TpmOwnerAuthEscrowed@@YAJPEBG@Z"}
 {"/rva":188572,"/size":88,"/vaddr":6442639516,"@id":"?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z"}
 {"/procedure_size":1600,"/rva":109280,"/size":1600,"/vaddr":6442560224,"@id":"AppIntegrityExtensions::GenerateListOfPackagesToValidate"}
-{"/rva":3342224,"/size":0,"/vaddr":6445793168,"@id":"AppcontainerUserNameSpaceSeparation"}
+{"/rva":3342192,"/size":0,"/vaddr":6445793136,"@id":"AppcontainerUserNameSpaceSeparation"}
 {"/procedure_size":29,"/rva":1358672,"/size":29,"/vaddr":6443809616,"@id":"CertCloseStore"}
 {"/procedure_size":17,"/rva":1363504,"/size":17,"/vaddr":6443814448,"@id":"CloseNameResolutionHandle"}
 {"/procedure_size":29,"/rva":1352128,"/size":29,"/vaddr":6443803072,"@id":"CloseServiceHandle"}

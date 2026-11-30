@@ -48,7 +48,7 @@
 {"/rva":2588128,"/size":0,"/vaddr":6445039072,"@id":"??_C@_0BO@PEBGMGKK@InitializeGenericHidInjection@"}
 {"/rva":2930952,"/size":0,"/vaddr":6445381896,"@id":"??_C@_0BP@LJFOJHKG@PropVariantToUInt16VectorAlloc@"}
 {"/rva":2600200,"/size":0,"/vaddr":6445051144,"@id":"??_C@_0CA@ODCDJLHE@CredUnPackAuthenticationBufferA@"}
-{"/rva":3136064,"/size":0,"/vaddr":6445587008,"@id":"??_C@_0CB@HPHNDMLF@CreateStateContainer?5?$CFu?3?$CFu?5?$CFu?3?$CF@"}
+{"/rva":3136080,"/size":0,"/vaddr":6445587024,"@id":"??_C@_0CB@HPHNDMLF@CreateStateContainer?5?$CFu?3?$CFu?5?$CFu?3?$CF@"}
 {"/rva":2874304,"/size":0,"/vaddr":6445325248,"@id":"??_C@_0CB@KFLPNKPE@NetworkAccountBindingAccessChec@"}
 {"/rva":3068112,"/size":0,"/vaddr":6445519056,"@id":"??_C@_0CC@GAAGNFKA@WinStationSwitchToServicesSessi@"}
 {"/rva":2687232,"/size":0,"/vaddr":6445138176,"@id":"??_C@_0CD@BHLCIHAI@ext?9ms?9win?9eventing?9pdh?9l1?91?92?4@"}
@@ -81,11 +81,11 @@
 {"/rva":2587064,"/size":0,"/vaddr":6445038008,"@id":"??_C@_0P@GAPMENBD@CancelShutdown@"}
 {"/rva":2559232,"/size":0,"/vaddr":6445010176,"@id":"??_C@_0P@HFBDPOGA@GdiSwapBuffers@"}
 {"/rva":2873848,"/size":0,"/vaddr":6445324792,"@id":"??_C@_0P@IJBCILOB@RegisterObject@"}
-{"/rva":3123928,"/size":0,"/vaddr":6445574872,"@id":"??_C@_0P@PLMNPDMB@?$CF02d?3?$CF02d?3?$CF02d@"}
-{"/rva":3121256,"/size":0,"/vaddr":6445572200,"@id":"??_C@_15CHDHIHON@?$PP?Y?$PP?$LE@"}
-{"/rva":3123728,"/size":0,"/vaddr":6445574672,"@id":"??_C@_15JNPJFEJ@?$AA?$EA?$AAO@"}
-{"/rva":3121024,"/size":0,"/vaddr":6445571968,"@id":"??_C@_15OMEFIDKG@?$AAd?$AAB@"}
-{"/rva":3120520,"/size":0,"/vaddr":6445571464,"@id":"??_C@_15PIGCJAML@?$AAe?$AAV@"}
+{"/rva":3123944,"/size":0,"/vaddr":6445574888,"@id":"??_C@_0P@PLMNPDMB@?$CF02d?3?$CF02d?3?$CF02d@"}
+{"/rva":3121272,"/size":0,"/vaddr":6445572216,"@id":"??_C@_15CHDHIHON@?$PP?Y?$PP?$LE@"}
+{"/rva":3123744,"/size":0,"/vaddr":6445574688,"@id":"??_C@_15JNPJFEJ@?$AA?$EA?$AAO@"}
+{"/rva":3121040,"/size":0,"/vaddr":6445571984,"@id":"??_C@_15OMEFIDKG@?$AAd?$AAB@"}
+{"/rva":3120536,"/size":0,"/vaddr":6445571480,"@id":"??_C@_15PIGCJAML@?$AAe?$AAV@"}
 {"/rva":2453536,"/size":0,"/vaddr":6444904480,"@id":"??_C@_1EI@EMONCJAJ@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn@"}
 {"/rva":1370064,"/size":0,"/vaddr":6443821008,"@id":"?CDPGetCoreInitializer@@YAJPEAPEAPEAX@Z"}
 {"/rva":1409008,"/size":0,"/vaddr":6443859952,"@id":"?TpmCertGetMaximumSupportedProtocolVersion@@YAJPEAI@Z"}
@@ -100,7 +100,7 @@
 {"/procedure_size":29,"/rva":1366800,"/size":29,"/vaddr":6443817744,"@id":"AuthzEvaluateSacl"}
 {"/procedure_size":8,"/rva":635744,"/size":8,"/vaddr":6443086688,"@id":"BSTR_UserUnmarshal"}
 {"/rva":543448,"/size":76,"/vaddr":6442994392,"@id":"BasepRemoteFile"}
-{"/rva":3333920,"/size":0,"/vaddr":6445784864,"@id":"BasepSavedPriorityState"}
+{"/rva":3333888,"/size":0,"/vaddr":6445784832,"@id":"BasepSavedPriorityState"}
 {"/procedure_size":29,"/rva":1493936,"/size":29,"/vaddr":6443944880,"@id":"BeginPaint"}
 {"/procedure_size":7,"/rva":1372064,"/size":7,"/vaddr":6443823008,"@id":"CAGetCertTypeFlagsEx"}
 {"/procedure_size":7,"/rva":651840,"/size":7,"/vaddr":6443102784,"@id":"CM_Locate_DevNode_ExW"}
@@ -156,7 +156,7 @@
 {"/procedure_size":7,"/rva":613856,"/size":7,"/vaddr":6443064800,"@id":"SetNetworkInformation"}
 {"/procedure_size":4,"/rva":664720,"/size":4,"/vaddr":6443115664,"@id":"ToplGraphAddVertex"}
 {"/procedure_size":29,"/rva":1353840,"/size":29,"/vaddr":6443804784,"@id":"WaitMessageEx"}
-{"/rva":3343808,"/size":0,"/vaddr":6445794752,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUwolzwUlyquivUznwGEUyzhvkxsOlyq@dloadbase"}
+{"/rva":3343744,"/size":0,"/vaddr":6445794688,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUwolzwUlyquivUznwGEUyzhvkxsOlyq@dloadbase"}
 {"/rva":3446400,"/size":0,"/vaddr":6445897344,"@id":"__imp_BasepConstructSxsCreateProcessMessage"}
 {"/rva":3446584,"/size":0,"/vaddr":6445897528,"@id":"__imp_DsReadNgcKeyWWorker"}
 {"/rva":2361168,"/size":0,"/vaddr":6444812112,"@id":"__imp_NtCreateKeyTransacted"}
@@ -200,7 +200,7 @@
 {"/rva":1931360,"/size":0,"/vaddr":6444382304,"@id":"c_Pmap_ext_ms_win_security_deviceid_l1_1_0"}
 {"/rva":1943936,"/size":0,"/vaddr":6444394880,"@id":"c_Pmap_ext_ms_win_session_winlogon_l1_1_0"}
 {"/rva":1986304,"/size":0,"/vaddr":6444437248,"@id":"c_Pmap_ext_ms_win_wlan_grouppolicy_l1_1_0"}
-{"/rva":3340040,"/size":0,"/vaddr":6445790984,"@id":"checkedForPackageRequiringLookaside"}
+{"/rva":3340008,"/size":0,"/vaddr":6445790952,"@id":"checkedForPackageRequiringLookaside"}
 {"/rva":728656,"/size":0,"/vaddr":6443179600,"@id":"ext_ms_win_appmodel_activation_l1_1_0_RegisterAppXPackageIfNecessary"}
 {"/rva":728544,"/size":0,"/vaddr":6443179488,"@id":"ext_ms_win_bluetooth_apis_internal_l1_1_0_BluetoothAddressToString"}
 {"/rva":728544,"/size":0,"/vaddr":6443179488,"@id":"ext_ms_win_bluetooth_apis_internal_l1_1_0_BluetoothGetServicePnpInstance"}

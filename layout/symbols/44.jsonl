@@ -1,6 +1,6 @@
 {"/rva":164164,"/size":0,"/vaddr":6442615108,"@id":"??$IsStringProhibited@G@ReservedForLocalUse@@YA_N_KPEBG@Z"}
 {"/rva":2898424,"/size":0,"/vaddr":6445349368,"@id":"??_C@_07GPMFCLOJ@THQuery@"}
-{"/rva":3132552,"/size":0,"/vaddr":6445583496,"@id":"??_C@_07JBLLMPMP@size?5?$CFu@"}
+{"/rva":3132568,"/size":0,"/vaddr":6445583512,"@id":"??_C@_07JBLLMPMP@size?5?$CFu@"}
 {"/rva":2923328,"/size":0,"/vaddr":6445374272,"@id":"??_C@_07JELACFDE@PidGenX@"}
 {"/rva":2551048,"/size":0,"/vaddr":6445001992,"@id":"??_C@_09EMMOBMKK@CreateDCA@"}
 {"/rva":2472048,"/size":0,"/vaddr":6444922992,"@id":"??_C@_0BA@BHCFKLMB@QueryDosDeviceA@"}
@@ -106,12 +106,12 @@
 {"/rva":2660240,"/size":0,"/vaddr":6445111184,"@id":"??_C@_0P@DEMIBMGN@ngckeyenum?4dll@"}
 {"/rva":2850312,"/size":0,"/vaddr":6445301256,"@id":"??_C@_0P@DGOLJNLO@IcmpCreateFile@"}
 {"/rva":2487288,"/size":0,"/vaddr":6444938232,"@id":"??_C@_0P@DHKENJJA@CredUnprotectA@"}
-{"/rva":3120072,"/size":0,"/vaddr":6445571016,"@id":"??_C@_15CBNNAAKH@?$AA?$FL?$PP?$LH@"}
-{"/rva":3119844,"/size":0,"/vaddr":6445570788,"@id":"??_C@_15CPPECCCH@?$AAN?$AAj@"}
-{"/rva":3120288,"/size":0,"/vaddr":6445571232,"@id":"??_C@_15NOCKOFFA@?$PP?G?$AA?$AD@"}
+{"/rva":3120088,"/size":0,"/vaddr":6445571032,"@id":"??_C@_15CBNNAAKH@?$AA?$FL?$PP?$LH@"}
+{"/rva":3119860,"/size":0,"/vaddr":6445570804,"@id":"??_C@_15CPPECCCH@?$AAN?$AAj@"}
+{"/rva":3120304,"/size":0,"/vaddr":6445571248,"@id":"??_C@_15NOCKOFFA@?$PP?G?$AA?$AD@"}
 {"/rva":2633112,"/size":0,"/vaddr":6445084056,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
-{"/rva":3126824,"/size":0,"/vaddr":6445577768,"@id":"??_C@_1BG@IDPLMCCE@?$AAC?$AAl?$AAo?$AAs?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe@"}
-{"/rva":3146256,"/size":0,"/vaddr":6445597200,"@id":"??_C@_1BI@ODPHEJKD@?$AAR?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe?$AAT?$AAy?$AAp?$AAe@"}
+{"/rva":3126840,"/size":0,"/vaddr":6445577784,"@id":"??_C@_1BG@IDPLMCCE@?$AAC?$AAl?$AAo?$AAs?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe@"}
+{"/rva":3146272,"/size":0,"/vaddr":6445597216,"@id":"??_C@_1BI@ODPHEJKD@?$AAR?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe?$AAT?$AAy?$AAp?$AAe@"}
 {"/rva":2654048,"/size":0,"/vaddr":6445104992,"@id":"??_C@_1IA@JDFHEGFP@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAs?$AA?5?$AAt?$AAh?$AAe?$AA?5?$AAp?$AAo?$AAs@"}
 {"/rva":179088,"/size":64,"/vaddr":6442630032,"@id":"?DetectPath@URL@@QEAAHXZ"}
 {"/rva":660176,"/size":16,"/vaddr":6443111120,"@id":"?GetZoneFromUriPrivate@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@PEAKKPEAPEAG2K2@Z"}

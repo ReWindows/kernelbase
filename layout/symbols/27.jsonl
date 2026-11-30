@@ -76,12 +76,12 @@
 {"/rva":2836264,"/size":0,"/vaddr":6445287208,"@id":"??_C@_0O@GMFEFHNL@GdipDrawImage@"}
 {"/rva":2892656,"/size":0,"/vaddr":6445343600,"@id":"??_C@_0O@MCKLDKO@NCryptEncrypt@"}
 {"/rva":2626328,"/size":0,"/vaddr":6445077272,"@id":"??_C@_0P@LHENNPPP@XblaSignDigest@"}
-{"/rva":3122712,"/size":0,"/vaddr":6445573656,"@id":"??_C@_15JELIELNM@?$AA?3?$AAJ@"}
+{"/rva":3122728,"/size":0,"/vaddr":6445573672,"@id":"??_C@_15JELIELNM@?$AA?3?$AAJ@"}
 {"/rva":2451000,"/size":0,"/vaddr":6444901944,"@id":"??_C@_1BC@DINHPCKG@?$AAC?$AAh?$AAi?$AAl?$AAd?$AAr?$AAe?$AAn@"}
 {"/rva":2633256,"/size":0,"/vaddr":6445084200,"@id":"??_C@_1BC@MLJJDKHA@?$AAD?$AAe?$AAb?$AAu?$AAg?$AAg?$AAe?$AAr@"}
 {"/rva":2633184,"/size":0,"/vaddr":6445084128,"@id":"??_C@_1CI@JLCEHGIB@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAA?$AAl?$AAl?$AAT?$AAr?$AAu?$AAs?$AAt?$AAe?$AAd@"}
 {"/rva":2633776,"/size":0,"/vaddr":6445084720,"@id":"??_C@_1DE@JAFLGFGF@?$AAA?$AAp?$AAp?$AAE?$AAx?$AAe?$AAc?$AAu?$AAt?$AAi?$AAo?$AAn?$AAA?$AAl?$AAi@"}
-{"/rva":3156080,"/size":0,"/vaddr":6445607024,"@id":"??_C@_1GA@IINLKMOD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":3156112,"/size":0,"/vaddr":6445607056,"@id":"??_C@_1GA@IINLKMOD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":589360,"/size":0,"/vaddr":6443040304,"@id":"?AfpAdminDisconnect@@YAX_K@Z"}
 {"/rva":1370064,"/size":0,"/vaddr":6443821008,"@id":"?CDPCreateBinaryClient@@YAJPEAPEAPEAX@Z"}
 {"/rva":1370064,"/size":0,"/vaddr":6443821008,"@id":"?CDPCreateTelemetryTask@@YAJPEAPEAPEAX@Z"}
@@ -92,7 +92,7 @@
 {"/rva":624752,"/size":0,"/vaddr":6443075696,"@id":"?UrlmonCreateInstance@@YAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z"}
 {"/rva":596288,"/size":0,"/vaddr":6443047232,"@id":"?Urlmon_CleanIETldListCache@@YAJXZ"}
 {"/rva":8044,"/size":60,"/vaddr":6442458988,"@id":"?WininetFixFileSlashes@@YAXPEAG@Z"}
-{"/rva":3108448,"/size":0,"/vaddr":6445559392,"@id":"?_tlgEvent@?3???$_tlgWriteActivityAutoStop@$0EAAAAAAAAAAA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z@4U<unnamed-type-_tlgEvent>@?3???$_tlgWriteActivityAutoStop@$0EAAAAAAAAAAA@$04@@YAX01@Z@B"}
+{"/rva":3108374,"/size":0,"/vaddr":6445559318,"@id":"?_tlgEvent@?3???$_tlgWriteActivityAutoStop@$0EAAAAAAAAAAA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z@4U<unnamed-type-_tlgEvent>@?3???$_tlgWriteActivityAutoStop@$0EAAAAAAAAAAA@$04@@YAX01@Z@B"}
 {"/rva":125428,"/size":52,"/vaddr":6442576372,"@id":"?zInternalStop@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXXZ"}
 {"/procedure_size":1539,"/rva":62652,"/size":1539,"/vaddr":6442513596,"@id":"ARI::ProcessPackageGraphEntry::Attach"}
 {"/rva":2440712,"/size":0,"/vaddr":6444891656,"@id":"AppIntegrityDependencyGraphCheckStop"}
@@ -171,8 +171,8 @@
 {"/procedure_size":7,"/rva":677744,"/size":7,"/vaddr":6443128688,"@id":"WlanGetAvailableNetworkList2"}
 {"/procedure_size":7,"/rva":678048,"/size":7,"/vaddr":6443128992,"@id":"WlanHostedNetworkQueryProperty"}
 {"/procedure_size":7,"/rva":680112,"/size":7,"/vaddr":6443131056,"@id":"WmiNotificationRegistrationW#1"}
-{"/rva":3334476,"/size":0,"/vaddr":6445785420,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUxlmhlovUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@conclnt"}
-{"/rva":3224240,"/size":0,"/vaddr":6445675184,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}
+{"/rva":3334444,"/size":0,"/vaddr":6445785388,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUxlmhlovUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@conclnt"}
+{"/rva":3224224,"/size":0,"/vaddr":6445675168,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}
 {"/rva":2361864,"/size":0,"/vaddr":6444812808,"@id":"__imp_RtlAppendUnicodeStringToString"}
 {"/rva":2366048,"/size":0,"/vaddr":6444816992,"@id":"__imp_RtlCreateTagHeap"}
 {"/rva":2365096,"/size":0,"/vaddr":6444816040,"@id":"__imp_RtlpTimeFieldsToTime"}
@@ -287,4 +287,4 @@
 {"/rva":674096,"/size":0,"/vaddr":6443125040,"@id":"sqlite3_extended_result_codes"}
 {"/rva":673872,"/size":16,"/vaddr":6443124816,"@id":"sqlite3_stmt_readonly"}
 {"/procedure_size":167,"/rva":29688,"/size":167,"/vaddr":6442480632,"@id":"tip::details::TipRegistryStorage::OpenTestCaseKey"}
-{"/rva":3227064,"/size":0,"/vaddr":6445678008,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3227048,"/size":0,"/vaddr":6445677992,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLN"}

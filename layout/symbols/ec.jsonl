@@ -88,9 +88,9 @@
 {"/rva":3015864,"/size":0,"/vaddr":6445466808,"@id":"??_C@_0O@OPFOGHA@GetClassLongW@"}
 {"/rva":2625136,"/size":0,"/vaddr":6445076080,"@id":"??_C@_0P@KJMBLLAN@XAudioHeapFree@"}
 {"/rva":2805976,"/size":0,"/vaddr":6445256920,"@id":"??_C@_0P@LIBHDLAJ@JetGetBookmark@"}
-{"/rva":3118360,"/size":0,"/vaddr":6445569304,"@id":"??_C@_1BE@KPLIOOPI@?$AAs?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe@"}
+{"/rva":3118376,"/size":0,"/vaddr":6445569320,"@id":"??_C@_1BE@KPLIOOPI@?$AAs?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe@"}
 {"/rva":2455600,"/size":0,"/vaddr":6444906544,"@id":"??_C@_1EE@OOJHOJBB@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu@"}
-{"/rva":3128064,"/size":0,"/vaddr":6445579008,"@id":"??_C@_1EK@MFDPDCMD@?$AAC?$AAh?$AAe?$AAc?$AAk?$AAI?$AAf?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa@"}
+{"/rva":3128080,"/size":0,"/vaddr":6445579024,"@id":"??_C@_1EK@MFDPDCMD@?$AAC?$AAh?$AAe?$AAc?$AAk?$AAI?$AAf?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa@"}
 {"/rva":2653552,"/size":0,"/vaddr":6445104496,"@id":"??_C@_1GM@FIELMNO@?$AAR?$AAo?$AAu?$AAt?$AAi?$AAn?$AAe?$AA?5?$AAf?$AAo?$AAr?$AA?5?$AAc?$AAu?$AAr@"}
 {"/rva":177768,"/size":0,"/vaddr":6442628712,"@id":"?BlendUrls@@YAJAEAVURL@@0PEAVURL_STRING@@K@Z"}
 {"/rva":1370112,"/size":0,"/vaddr":6443821056,"@id":"?CDPGetActivityStoreForUser@@YAJ_KPEAPEAPEAX@Z"}
@@ -106,7 +106,7 @@
 {"/rva":2632416,"/size":0,"/vaddr":6445083360,"@id":"AppModelRuntimeGetIsPackageStageInPlaceFailed"}
 {"/procedure_size":7,"/rva":580064,"/size":7,"/vaddr":6443031008,"@id":"AuthBrokerClearThreadClientContext"}
 {"/rva":1320412,"/size":164,"/vaddr":6443771356,"@id":"BasepCpuSetIdListToMasks"}
-{"/rva":3333632,"/size":0,"/vaddr":6445784576,"@id":"BasepCurrentTopLevelFilter"}
+{"/rva":3333624,"/size":0,"/vaddr":6445784568,"@id":"BasepCurrentTopLevelFilter"}
 {"/procedure_size":29,"/rva":1405296,"/size":29,"/vaddr":6443856240,"@id":"BuildDropTarget"}
 {"/procedure_size":7,"/rva":767536,"/size":7,"/vaddr":6443218480,"@id":"ColorCplInitialize"}
 {"/procedure_size":29,"/rva":1352272,"/size":29,"/vaddr":6443803216,"@id":"ControlService"}

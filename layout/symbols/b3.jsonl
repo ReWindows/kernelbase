@@ -1,5 +1,5 @@
 {"/rva":2726336,"/size":0,"/vaddr":6445177280,"@id":"??_C@_05BNECACAJ@IsXAP@"}
-{"/rva":3144056,"/size":0,"/vaddr":6445595000,"@id":"??_C@_05HGFNGHH@lpt6?4@"}
+{"/rva":3144072,"/size":0,"/vaddr":6445595016,"@id":"??_C@_05HGFNGHH@lpt6?4@"}
 {"/rva":2831640,"/size":0,"/vaddr":6445282584,"@id":"??_C@_06DDMBLOOL@EndDoc@"}
 {"/rva":2728784,"/size":0,"/vaddr":6445179728,"@id":"??_C@_0BA@IKMGOKLO@AuthzModifySids@"}
 {"/rva":3009152,"/size":0,"/vaddr":6445460096,"@id":"??_C@_0BB@CDJNHDMK@SetShellWindowEx@"}
@@ -62,11 +62,11 @@
 {"/rva":2900592,"/size":0,"/vaddr":6445351536,"@id":"??_C@_0O@PGNDBLFP@DsUpdateOnPDC@"}
 {"/rva":2839168,"/size":0,"/vaddr":6445290112,"@id":"??_C@_0P@MOJJJFKB@HidP_SetUsages@"}
 {"/rva":2902472,"/size":0,"/vaddr":6445353416,"@id":"??_C@_0P@ONBNIPNM@DsWriteNgcKeyA@"}
-{"/rva":3123280,"/size":0,"/vaddr":6445574224,"@id":"??_C@_15HJIACLJC@?$PP?P?$AAE@"}
-{"/rva":3122464,"/size":0,"/vaddr":6445573408,"@id":"??_C@_15OAAMLNHP@?$AA?$CL?$AA1@"}
-{"/rva":3122656,"/size":0,"/vaddr":6445573600,"@id":"??_C@_15OCCIPIBM@?$AAy?$AAQ@"}
+{"/rva":3123296,"/size":0,"/vaddr":6445574240,"@id":"??_C@_15HJIACLJC@?$PP?P?$AAE@"}
+{"/rva":3122480,"/size":0,"/vaddr":6445573424,"@id":"??_C@_15OAAMLNHP@?$AA?$CL?$AA1@"}
+{"/rva":3122672,"/size":0,"/vaddr":6445573616,"@id":"??_C@_15OCCIPIBM@?$AAy?$AAQ@"}
 {"/rva":2451464,"/size":0,"/vaddr":6444902408,"@id":"??_C@_1BI@MJHOLPBB@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAM?$AAU?$AAP@"}
-{"/rva":3114912,"/size":0,"/vaddr":6445565856,"@id":"??_C@_1DC@HCLBMGIA@?$AA?2?$AAV?$AAa?$AAr?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AAT?$AAr@"}
+{"/rva":3114928,"/size":0,"/vaddr":6445565872,"@id":"??_C@_1DC@HCLBMGIA@?$AA?2?$AAV?$AAa?$AAr?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AAT?$AAr@"}
 {"/rva":1370160,"/size":0,"/vaddr":6443821104,"@id":"?CDPCreateMessagingHost@@YAJPEAPEAX0PEBDPEAPEAPEAX@Z"}
 {"/rva":1364368,"/size":48,"/vaddr":6443815312,"@id":"?CloseTraceDLOAD@@YAK_K@Z"}
 {"/rva":767520,"/size":0,"/vaddr":6443218464,"@id":"?WldpIsWcosProductionConfiguration@@YAJPEAH@Z"}
@@ -78,13 +78,13 @@
 {"/rva":728656,"/size":0,"/vaddr":6443179600,"@id":"?ext_ms_win_containers_policymanagercli_l1_1_1_CpmcGetContainerPolicyInfoForUser@@YAJQEAXPEAU_GUID@@PEAPEAG2@Z"}
 {"/rva":728624,"/size":0,"/vaddr":6443179568,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAdtSubCategoryPolicyChange@@YAJGKGPEAX0U_LUID@@GGK@Z"}
 {"/rva":747372,"/size":356,"/vaddr":6443198316,"@id":"?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z"}
-{"/rva":3117088,"/size":0,"/vaddr":6445568032,"@id":"APPMODELSTATE_COMMIT_ATOM_START"}
-{"/rva":3116912,"/size":0,"/vaddr":6445567856,"@id":"AppModelProcessStartFailureCheckpointIsAppContainer"}
+{"/rva":3117104,"/size":0,"/vaddr":6445568048,"@id":"APPMODELSTATE_COMMIT_ATOM_START"}
+{"/rva":3116928,"/size":0,"/vaddr":6445567872,"@id":"AppModelProcessStartFailureCheckpointIsAppContainer"}
 {"/rva":241492,"/size":172,"/vaddr":6442692436,"@id":"BasepInitializeFindFileHandle"}
 {"/procedure_size":7,"/rva":584384,"/size":7,"/vaddr":6443035328,"@id":"CM_Get_HW_Prof_Flags_ExW"}
 {"/procedure_size":7,"/rva":1457232,"/size":7,"/vaddr":6443908176,"@id":"CanonicalizedComparePropVal"}
 {"/rva":332880,"/size":80,"/vaddr":6442783824,"@id":"CharNextA#1"}
-{"/rva":3334584,"/size":0,"/vaddr":6445785528,"@id":"ConsoleIsConsoleApplication"}
+{"/rva":3334552,"/size":0,"/vaddr":6445785496,"@id":"ConsoleIsConsoleApplication"}
 {"/rva":621440,"/size":16,"/vaddr":6443072384,"@id":"ConvertSDDLToValidSecurityDescriptor"}
 {"/procedure_size":29,"/rva":1427104,"/size":29,"/vaddr":6443878048,"@id":"CreateMetaFileW"}
 {"/procedure_size":11,"/rva":1457280,"/size":11,"/vaddr":6443908224,"@id":"CreateOutlookApp"}
@@ -280,4 +280,4 @@
 {"/rva":609056,"/size":16,"/vaddr":6443060000,"@id":"usearch_getCollator"}
 {"/procedure_size":4,"/rva":576304,"/size":4,"/vaddr":6443027248,"@id":"winmmbaseFreeMMEHandles"}
 {"/procedure_size":73,"/rva":100800,"/size":73,"/vaddr":6442551744,"@id":"wistd::function<long __cdecl(unsigned short *,unsigned __int64,unsigned __int64 *)>::operator()"}
-{"/rva":3235872,"/size":0,"/vaddr":6445686816,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-3_NULL_THUNK_DATA_DLB"}
+{"/rva":3235856,"/size":0,"/vaddr":6445686800,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-3_NULL_THUNK_DATA_DLB"}

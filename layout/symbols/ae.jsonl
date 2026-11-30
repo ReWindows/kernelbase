@@ -1,6 +1,6 @@
 {"/rva":1125032,"/size":272,"/vaddr":6443575976,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@U3@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@53@Z"}
 {"/rva":1277060,"/size":64,"/vaddr":6443728004,"@id":"??4?$shared_ptr@VStoredTipReportingInfo@details@tip@@@std@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/rva":3143984,"/size":0,"/vaddr":6445594928,"@id":"??_C@_05DKBGKIIK@com4?4@"}
+{"/rva":3144000,"/size":0,"/vaddr":6445594944,"@id":"??_C@_05DKBGKIIK@com4?4@"}
 {"/rva":2829976,"/size":0,"/vaddr":6445280920,"@id":"??_C@_06GNOJFOAH@LineTo@"}
 {"/rva":2472976,"/size":0,"/vaddr":6444923920,"@id":"??_C@_09GPMLGOAM@LocalSize@"}
 {"/rva":2722360,"/size":0,"/vaddr":6445173304,"@id":"??_C@_0BA@BMFEPKCG@LsaLookupNames2@"}
@@ -77,11 +77,11 @@
 {"/rva":3011720,"/size":0,"/vaddr":6445462664,"@id":"??_C@_0O@IPPBLHIG@MapDialogRect@"}
 {"/rva":2828776,"/size":0,"/vaddr":6445279720,"@id":"??_C@_0P@GAGNDKLA@FaxAccessCheck@"}
 {"/rva":2738928,"/size":0,"/vaddr":6445189872,"@id":"??_C@_0P@NKDMIDJL@CDPFixAccounts@"}
-{"/rva":3119796,"/size":0,"/vaddr":6445570740,"@id":"??_C@_15FANGKLLO@?$AAD?$AA?$HO@"}
-{"/rva":3120840,"/size":0,"/vaddr":6445571784,"@id":"??_C@_15PFJAKDKM@?$AAm?$PP?$LD@"}
-{"/rva":3141080,"/size":0,"/vaddr":6445592024,"@id":"??_C@_1BE@CKKDHEH@?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":3119812,"/size":0,"/vaddr":6445570756,"@id":"??_C@_15FANGKLLO@?$AAD?$AA?$HO@"}
+{"/rva":3120856,"/size":0,"/vaddr":6445571800,"@id":"??_C@_15PFJAKDKM@?$AAm?$PP?$LD@"}
+{"/rva":3141096,"/size":0,"/vaddr":6445592040,"@id":"??_C@_1BE@CKKDHEH@?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":2444480,"/size":0,"/vaddr":6444895424,"@id":"??_C@_1EE@BGDAGGJM@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAU?$AAs?$AAe?$AAr?$AA?2?$AAI?$AAn?$AAd@"}
-{"/rva":3159392,"/size":0,"/vaddr":6445610336,"@id":"??_C@_1FM@HBIDDIMP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
+{"/rva":3159376,"/size":0,"/vaddr":6445610320,"@id":"??_C@_1FM@HBIDDIMP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
 {"/rva":1155488,"/size":168,"/vaddr":6443606432,"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"}
 {"/rva":77392,"/size":0,"/vaddr":6442528336,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
 {"/rva":614512,"/size":16,"/vaddr":6443065456,"@id":"?KerbClientPackAsn1Buffer@@YAJPEAXKPEAU_KERB_ASN1_DATA@@@Z"}
@@ -101,7 +101,7 @@
 {"/procedure_size":31,"/rva":1395328,"/size":31,"/vaddr":6443846272,"@id":"DevObjCreateDeviceInfoList"}
 {"/procedure_size":29,"/rva":1401728,"/size":29,"/vaddr":6443852672,"@id":"DriverPackageEnumDriversW"}
 {"/rva":1410128,"/size":48,"/vaddr":6443861072,"@id":"EdpAuditRead"}
-{"/rva":3262958,"/size":0,"/vaddr":6445713902,"@id":"EnterCriticalSection"}
+{"/rva":3262942,"/size":0,"/vaddr":6445713886,"@id":"EnterCriticalSection"}
 {"/procedure_size":29,"/rva":1530352,"/size":29,"/vaddr":6443981296,"@id":"FlushPrinter"}
 {"/rva":1516288,"/size":16,"/vaddr":6443967232,"@id":"FreeWorkerProcessCapabilities"}
 {"/procedure_size":7,"/rva":1413376,"/size":7,"/vaddr":6443864320,"@id":"FwAllocCheckSize"}
@@ -307,7 +307,7 @@
 {"/rva":728512,"/size":0,"/vaddr":6443179456,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetThemeInt"}
 {"/rva":728656,"/size":0,"/vaddr":6443179600,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerReportCloseHandle"}
 {"/rva":728656,"/size":0,"/vaddr":6443179600,"@id":"ext_ms_win_xaudio_platform_l1_1_0_GetAudioEndpointIdFromDeviceInterfaceId"}
-{"/rva":3339128,"/size":0,"/vaddr":6445790072,"@id":"gSystemInstallLang"}
+{"/rva":3339096,"/size":0,"/vaddr":6445790040,"@id":"gSystemInstallLang"}
 {"/rva":595520,"/size":0,"/vaddr":6443046464,"@id":"glIsShader"}
 {"/rva":1994832,"/size":0,"/vaddr":6444445776,"@id":"iCountry"}
 {"/procedure_size":7,"/rva":672624,"/size":7,"/vaddr":6443123568,"@id":"mmioAdvance"}

@@ -1,6 +1,6 @@
 {"/procedure_size":301,"/rva":60544,"/size":301,"/vaddr":6442511488,"@id":"<lambda_d6966e8120efd0735825259ec0420f29>::operator()"}
 {"/rva":124748,"/size":64,"/vaddr":6442575692,"@id":"??1?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ"}
-{"/rva":3127888,"/size":0,"/vaddr":6445578832,"@id":"??_C@_05LGELBCGM@Close@"}
+{"/rva":3127904,"/size":0,"/vaddr":6445578848,"@id":"??_C@_05LGELBCGM@Close@"}
 {"/rva":3060120,"/size":0,"/vaddr":6445511064,"@id":"??_C@_08ILJPLBMB@AddPortW@"}
 {"/rva":2560240,"/size":0,"/vaddr":6445011184,"@id":"??_C@_09ICKFCGMJ@GetRelAbs@"}
 {"/rva":2552648,"/size":0,"/vaddr":6445003592,"@id":"??_C@_0BA@KIAMFIPG@NtGdiQueryFonts@"}
@@ -95,9 +95,9 @@
 {"/rva":3082896,"/size":0,"/vaddr":6445533840,"@id":"??_C@_0P@ICIILJKK@WMCreateEditor@"}
 {"/rva":3075952,"/size":0,"/vaddr":6445526896,"@id":"??_C@_0P@JGLLEIBF@WlanOpenHandle@"}
 {"/rva":2851560,"/size":0,"/vaddr":6445302504,"@id":"??_C@_0P@PMIJPFPM@GetIpAddrTable@"}
-{"/rva":3122544,"/size":0,"/vaddr":6445573488,"@id":"??_C@_15FEOIOJGI@?$AA?$CG?$AA?4@"}
+{"/rva":3122560,"/size":0,"/vaddr":6445573504,"@id":"??_C@_15FEOIOJGI@?$AA?$CG?$AA?4@"}
 {"/rva":2442480,"/size":0,"/vaddr":6444893424,"@id":"??_C@_19BGFLPPJ@?$AA?2?$AAP?$AAS?$AAR@"}
-{"/rva":3140936,"/size":0,"/vaddr":6445591880,"@id":"??_C@_1CK@GIMOMBEL@?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAo?$AAr@"}
+{"/rva":3140952,"/size":0,"/vaddr":6445591896,"@id":"??_C@_1CK@GIMOMBEL@?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAo?$AAr@"}
 {"/rva":2615784,"/size":0,"/vaddr":6445066728,"@id":"??_C@_1DI@FBLHHFJJ@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAM?$AAa?$AAk?$AAe?$AAA?$AAv?$AAa?$AAi@"}
 {"/rva":1216544,"/size":596,"/vaddr":6443667488,"@id":"?AdjustActivationToken@ExtendedPackagedAppContext@@AEAAJPEAX@Z"}
 {"/rva":1370032,"/size":0,"/vaddr":6443820976,"@id":"?CDPCreateActivityStoreReaderInternal@@YAJPEBDPEAPEAPEAX@Z"}
@@ -133,7 +133,7 @@
 {"/rva":589232,"/size":16,"/vaddr":6443040176,"@id":"DiscoverRegistrationService"}
 {"/procedure_size":4,"/rva":575984,"/size":4,"/vaddr":6443026928,"@id":"DnsFlushResolverCache"}
 {"/procedure_size":7,"/rva":592896,"/size":7,"/vaddr":6443043840,"@id":"DnsSetWellKnownServerProperty"}
-{"/rva":3224128,"/size":0,"/vaddr":6445675072,"@id":"Feature_Servicing_GetPhysicallyInstalledSystemMemoryRegistryWorkaround_37586135__private_descriptor"}
+{"/rva":3224112,"/size":0,"/vaddr":6445675056,"@id":"Feature_Servicing_GetPhysicallyInstalledSystemMemoryRegistryWorkaround_37586135__private_descriptor"}
 {"/rva":1413728,"/size":16,"/vaddr":6443864672,"@id":"FmsSetFilter"}
 {"/rva":1379040,"/size":0,"/vaddr":6443829984,"@id":"FveSysOpenVolumeW"}
 {"/procedure_size":7,"/rva":604064,"/size":7,"/vaddr":6443055008,"@id":"GdipGetEncoderParameterList"}
