@@ -6,7 +6,6 @@
 {"@id":"?Accept@URL_STRING@@QEAAXG@Z","symbol_ids":["?Accept@URL_STRING@@QEAAXG@Z","URL_STRING::Accept"]}
 {"@id":"?HrToNtStatus@details@wil@@YAJJ@Z","symbol_ids":["?HrToNtStatus@details@wil@@YAJJ@Z","wil::details::HrToNtStatus"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?erase@?$_Tree@V?$_Tmap_traits@U_GUID@@UStoredTestData@details@tip2@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@@details_abi@4@$0A@@std@@@std@@QEAA_KAEBU_GUID@@@Z","symbol_ids":["?erase@?$_Tree@V?$_Tmap_traits@U_GUID@@UStoredTestData@details@tip2@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@@details_abi@4@$0A@@std@@@std@@QEAA_KAEBU_GUID@@@Z"]}
 {"@id":"ASN1charstring_cmp","symbol_ids":["ASN1charstring_cmp"]}
 {"@id":"BrFindBrokeredEvent","symbol_ids":["BrFindBrokeredEvent"]}
 {"@id":"CfRegisterSyncRoot","symbol_ids":["CfRegisterSyncRoot"]}

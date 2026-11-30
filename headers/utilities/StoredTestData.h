@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 2 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 1 member(s).
 namespace tip2::details {
 class StoredTestData {
 public:
