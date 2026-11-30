@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":267452,"/size":134,"@id":"?GetSettingInfo@StateAtom@@QEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44424,"/size":1224,"@id":"BasepBuildPackageSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808656,"/size":48,"@id":"BasepUnicodeStringToAnsiSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515776,"/size":10,"@id":"GUIDFromStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515760,"/size":10,"@id":"GUIDFromStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443248,"/size":624,"@id":"GetTempFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481076,"/size":108,"@id":"PerfpCloseInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479620,"/size":404,"@id":"PerfpCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37504,"/size":176,"@id":"PsmGetApplicationNameFromKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38224,"/size":148,"@id":"PsmGetPackageFullNameFromKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128720,"/size":496,"@id":"RegCreateKeyExInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515392,"/size":10,"@id":"SHGetInstanceExplorer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515360,"/size":10,"@id":"SHGetInstanceExplorer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300208,"/size":96,"@id":"SetWaitableTimer"}

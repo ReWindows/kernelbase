@@ -2,14 +2,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":680032,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286436,"/size":459,"@id":"?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":728888,"/size":112,"@id":"ConsoleCleanupConnectionState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850816,"/size":25,"@id":"GetCIMSSM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850848,"/size":25,"@id":"GetCIMSSM"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769968,"/size":64,"@id":"GetCurrentPackageSecurityContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103232,"/size":896,"@id":"GetMBDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183740,"/size":324,"@id":"GetWindowsLocaleDataByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725376,"/size":144,"@id":"MinSortCompareString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":748224,"/size":128,"@id":"PoolPerAppKeyStateInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162752,"/size":96,"@id":"StrIsEqualWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851520,"/size":6,"@id":"WdiAddFileToInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851552,"/size":6,"@id":"WdiAddFileToInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189872,"/size":48,"@id":"WriteConsoleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500384,"/size":32,"@id":"__imp_load_BaseRegRestoreKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516272,"/size":16,"@id":"sqlite3_snprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516256,"/size":16,"@id":"sqlite3_snprintf"}

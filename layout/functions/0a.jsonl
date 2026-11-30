@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20104,"/size":108,"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213540,"/size":76,"@id":"BasepQueryDeviceCharacteristics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409136,"/size":52,"@id":"GetKernelObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846784,"/size":12,"@id":"PSFormatForDisplay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846944,"/size":12,"@id":"PSFormatForDisplay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74112,"/size":64,"@id":"PathIsURLW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":750720,"/size":144,"@id":"RegDeleteKeyExInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":812604,"/size":132,"@id":"SaveThreadHandle"}

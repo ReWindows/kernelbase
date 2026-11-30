@@ -8,10 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":518998,"/size":32,"@id":"OutputDebugStringW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769376,"/size":16,"@id":"PackageFullNameFromId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743280,"/size":112,"@id":"PathGetCharTypeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514800,"/size":16,"@id":"QueryUserConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515232,"/size":16,"@id":"SHWaitForSendMessageThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514736,"/size":16,"@id":"QueryUserConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515216,"/size":16,"@id":"SHWaitForSendMessageThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851600,"/size":15,"@id":"WdiGetParameterByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516048,"/size":14,"@id":"WerComGetAdminStores"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516032,"/size":14,"@id":"WerComGetAdminStores"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470016,"/size":48,"@id":"WerSetFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504864,"/size":32,"@id":"__imp_load_RefreshPolicyExInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497476,"/size":44,"@id":"__raise_securityfailure"}

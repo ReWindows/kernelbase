@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":795904,"/size":80,"@id":"AddResourceAttributeAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795984,"/size":64,"@id":"AddScopedPolicyIDAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353664,"/size":48,"@id":"BasepValidateExtendedFlagsAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851984,"/size":14,"@id":"CoInternetFeatureValueInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845248,"/size":14,"@id":"CoInternetFeatureValueInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452192,"/size":112,"@id":"CreateProcessAsUserW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31856,"/size":32,"@id":"DefaultHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195152,"/size":188,"@id":"GetProcAddress"}
@@ -20,8 +20,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17744,"/size":76,"@id":"RegisterStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":736896,"/size":144,"@id":"SHRegSetUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488144,"/size":160,"@id":"SetThreadGroupAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849776,"/size":34,"@id":"SqmGetSessionStartTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849840,"/size":34,"@id":"SqmGetSessionStartTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444512,"/size":48,"@id":"StrToIntExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792576,"/size":120,"@id":"Template_jq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851488,"/size":24,"@id":"WdiCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851520,"/size":24,"@id":"WdiCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279952,"/size":204,"@id":"WriteStateContainerValue"}

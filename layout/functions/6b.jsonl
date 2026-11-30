@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":455456,"/size":36,"@id":"DeleteAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513872,"/size":11,"@id":"DeleteExtValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844752,"/size":20,"@id":"GdipBitmapApplyEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513856,"/size":11,"@id":"DeleteExtValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844784,"/size":20,"@id":"GdipBitmapApplyEffect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435660,"/size":164,"@id":"GetNLSVersionHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21568,"/size":160,"@id":"GetPackageFamilyNameFromToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":755772,"/size":68,"@id":"GetWsChangesInternal"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":400416,"/size":240,"@id":"WriteFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295132,"/size":128,"@id":"_ExtractVersionResource16W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512348,"/size":12,"@id":"_local_unwind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849504,"/size":30,"@id":"wnsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849568,"/size":30,"@id":"wnsprintfA"}

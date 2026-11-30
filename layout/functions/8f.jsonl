@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":293280,"/size":208,"@id":"QISearch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438688,"/size":960,"@id":"RegQueryInfoKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692520,"/size":156,"@id":"StringCchCatExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851392,"/size":16,"@id":"ToplGetSpanningTreeEdgesForVtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851248,"/size":48,"@id":"VE_GetAllTilesInViewFastMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851424,"/size":16,"@id":"ToplGetSpanningTreeEdgesForVtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851280,"/size":48,"@id":"VE_GetAllTilesInViewFastMarshal"}
