@@ -1,4 +1,4 @@
-{"/rva":2330304,"/size":0,"/vaddr":6444781248,"@id":"??_C@_04PPOJDAAI@lpt5?$AA@"}
+{"/rva":2330336,"/size":0,"/vaddr":6444781280,"@id":"??_C@_04PPOJDAAI@lpt5?$AA@"}
 {"/rva":2302672,"/size":0,"/vaddr":6444753616,"@id":"??_C@_08BKGEDPKH@CredFree?$AA@"}
 {"/rva":1872824,"/size":0,"/vaddr":6444323768,"@id":"??_C@_08ILJOPNHO@DrawIcon?$AA@"}
 {"/rva":2130120,"/size":0,"/vaddr":6444581064,"@id":"??_C@_09DDCKJDFN@DsUnBindW?$AA@"}
@@ -74,7 +74,7 @@
 {"/rva":2116128,"/size":0,"/vaddr":6444567072,"@id":"??_C@_0P@LMKFOOPK@LsQueryLineDup?$AA@"}
 {"/rva":2321592,"/size":0,"/vaddr":6444772536,"@id":"??_C@_15CKPIJOEB@?$PMR?$AGE?$AA?$AA@"}
 {"/rva":1748360,"/size":0,"/vaddr":6444199304,"@id":"??_C@_1BE@OCEKOCCF@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
-{"/rva":2332560,"/size":0,"/vaddr":6444783504,"@id":"??_C@_1FC@BDDNFIKJ@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
+{"/rva":2332576,"/size":0,"/vaddr":6444783520,"@id":"??_C@_1FC@BDDNFIKJ@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
 {"/rva":1749920,"/size":0,"/vaddr":6444200864,"@id":"??_C@_1FK@HHLNEGEI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?9?$AAe?$AAr?$AAr?$AAo?$AAr?$AAh?$AAa?$AAn?$AAd?$AAl?$AAi?$AAn@"}
 {"/rva":215516,"/size":188,"/vaddr":6442666460,"@id":"?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"?IECompatLogApplicationProtocolDialog@@YAXPEBG0I@Z"}
@@ -236,7 +236,7 @@
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"ext_ms_win_shell_shell32_l1_2_2_SHCreateItemFromParsingName"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"ext_ms_win_storage_sense_l1_2_0_CloseFindStorageSearch"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreateAppChromeProxy"}
-{"/rva":1717968,"/size":0,"/vaddr":6444168912,"@id":"objaBeep"}
+{"/rva":1717952,"/size":0,"/vaddr":6444168896,"@id":"objaBeep"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_bind_blob"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_uri_int64"}
-{"/rva":2423040,"/size":0,"/vaddr":6444873984,"@id":"ext-ms-win-kernel32-file-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2423056,"/size":0,"/vaddr":6444874000,"@id":"ext-ms-win-kernel32-file-l1-1-0_NULL_THUNK_DATA_DLB"}

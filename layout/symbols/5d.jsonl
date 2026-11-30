@@ -21,7 +21,7 @@
 {"/rva":1826056,"/size":0,"/vaddr":6444277000,"@id":"??_C@_0BE@MFJNELDK@ClusterGetDriveInfo?$AA@"}
 {"/rva":1989144,"/size":0,"/vaddr":6444440088,"@id":"??_C@_0BF@JDDGPKPG@GetPackageSetupPhase?$AA@"}
 {"/rva":2292048,"/size":0,"/vaddr":6444742992,"@id":"??_C@_0BF@KNNOIFBO@WSDCreateHttpAddress?$AA@"}
-{"/rva":2333520,"/size":0,"/vaddr":6444784464,"@id":"??_C@_0BG@FCPGALLB@NtQuerySecurityPolicy?$AA@"}
+{"/rva":2333712,"/size":0,"/vaddr":6444784656,"@id":"??_C@_0BG@FCPGALLB@NtQuerySecurityPolicy?$AA@"}
 {"/rva":2103160,"/size":0,"/vaddr":6444554104,"@id":"??_C@_0BG@OMMDNAGB@MFGetTimerPeriodicity?$AA@"}
 {"/rva":2001896,"/size":0,"/vaddr":6444452840,"@id":"??_C@_0BH@BDJIHHGN@CDPGetRelayInitializer?$AA@"}
 {"/rva":1828184,"/size":0,"/vaddr":6444279128,"@id":"??_C@_0BH@BNNBBKJD@Coml2DllGetClassObject?$AA@"}
@@ -92,7 +92,7 @@
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"DwmpRegisterThumbnail"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"EdpCredentialCreate"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"EdpWriteLogSiteLearningEvents"}
-{"/rva":2451099,"/size":0,"/vaddr":6444902043,"@id":"EventProviderEnabled#1"}
+{"/rva":2451115,"/size":0,"/vaddr":6444902059,"@id":"EventProviderEnabled#1"}
 {"/rva":1072208,"/size":0,"/vaddr":6443523152,"@id":"FidoSignWithCredential"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"FreeGPOListW"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"FwGetRemoteAdminSettings"}
@@ -132,7 +132,7 @@
 {"/procedure_size":12,"/rva":1076736,"/size":12,"/vaddr":6443527680,"@id":"VariantGetInt16Elem"}
 {"/rva":518336,"/size":32,"/vaddr":6442969280,"@id":"VerQueryValueA#1"}
 {"/rva":1082320,"/size":0,"/vaddr":6443533264,"@id":"WTSQuerySessionInformationA"}
-{"/rva":2482877,"/size":0,"/vaddr":6444933821,"@id":"WaitForThreadpoolWaitCallbacks"}
+{"/rva":2482893,"/size":0,"/vaddr":6444933837,"@id":"WaitForThreadpoolWaitCallbacks"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"WerpAuxmdFreeCopyBuffer"}
 {"/procedure_size":29,"/rva":994643,"/size":29,"/vaddr":6443445587,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
 {"/procedure_size":10,"/rva":541968,"/size":10,"/vaddr":6442992912,"@id":"WinBioGetDomainLogonSetting"}
@@ -162,7 +162,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_psm_info_l1_1_0_PsmQueryQuotaInformation"}
 {"/rva":568448,"/size":0,"/vaddr":6443019392,"@id":"api_ms_win_core_psm_plm_l1_1_2_PsmResetMaxMemoryUsage"}
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"api_ms_win_core_winrt_propertysetprivate_l1_1_1_RoCreatePropertySetSerializer"}
-{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_EnumServicesStatusExW"}
+{"/rva":568752,"/size":0,"/vaddr":6443019696,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_EnumServicesStatusExW"}
 {"/rva":568864,"/size":0,"/vaddr":6443019808,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoGetCurrentLogicalThreadId"}
 {"/rva":568864,"/size":0,"/vaddr":6443019808,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoQueryAuthenticationServices"}
 {"/rva":568816,"/size":0,"/vaddr":6443019760,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoTaskMemFree"}

@@ -97,7 +97,7 @@
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"DosDateTimeToVariantTime"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"EnumDisplaySettingsW"}
 {"/rva":274944,"/size":44,"/vaddr":6442725888,"@id":"EnumResourceNamesExW"}
-{"/rva":2451339,"/size":0,"/vaddr":6444902283,"@id":"EventWriteString#1"}
+{"/rva":2451355,"/size":0,"/vaddr":6444902299,"@id":"EventWriteString#1"}
 {"/procedure_size":3,"/rva":538512,"/size":3,"/vaddr":6442989456,"@id":"ExecuteSecurityActionHandlerById"}
 {"/procedure_size":17,"/rva":486272,"/size":17,"/vaddr":6442937216,"@id":"FWFreeAuthenticationSet"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"FindExistingVersionInRegistryStore"}
@@ -134,7 +134,7 @@
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"ReadPrinter"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"RegSaveKeyA"}
 {"/rva":509600,"/size":144,"/vaddr":6442960544,"@id":"SetSecurityAccessMask"}
-{"/rva":2479018,"/size":0,"/vaddr":6444929962,"@id":"SetThreadpoolWait"}
+{"/rva":2479034,"/size":0,"/vaddr":6444929978,"@id":"SetThreadpoolWait"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"SetupDiGetClassPropertyExW"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"SetupEnumInfSectionsW"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"SfcConnectToServer"}

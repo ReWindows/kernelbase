@@ -23,7 +23,7 @@
 {"/rva":1779008,"/size":0,"/vaddr":6444229952,"@id":"??_C@_0BH@ELDDNMMN@RoGetActivationFactory?$AA@"}
 {"/rva":1768256,"/size":0,"/vaddr":6444219200,"@id":"??_C@_0BH@ELNDLBEL@CreateFileMappingNumaA?$AA@"}
 {"/rva":2219424,"/size":0,"/vaddr":6444670368,"@id":"??_C@_0BH@FOPOJLF@GetLabelsFromNamedHost?$AA@"}
-{"/rva":1878248,"/size":0,"/vaddr":6444329192,"@id":"??_C@_0BH@HOGPGDPJ@StdTypesGetClassObject?$AA@"}
+{"/rva":1877544,"/size":0,"/vaddr":6444328488,"@id":"??_C@_0BH@HOGPGDPJ@StdTypesGetClassObject?$AA@"}
 {"/rva":2252472,"/size":0,"/vaddr":6444703416,"@id":"??_C@_0BH@IANCBBAL@WinBioAsyncOpenSession?$AA@"}
 {"/rva":1887600,"/size":0,"/vaddr":6444338544,"@id":"??_C@_0BH@IEOGKANL@SensorSetReportLatency?$AA@"}
 {"/rva":2119144,"/size":0,"/vaddr":6444570088,"@id":"??_C@_0BH@INALACEK@SslComputeFinishedHash?$AA@"}
@@ -69,7 +69,7 @@
 {"/rva":1897048,"/size":0,"/vaddr":6444347992,"@id":"??_C@_0CP@JBODBIAA@SettingSync_IsAppDataConsistency@"}
 {"/rva":1943864,"/size":0,"/vaddr":6444394808,"@id":"??_C@_0DA@MOMEFDIA@ext?9ms?9win?9sensors?9utilities?9pri@"}
 {"/rva":1982928,"/size":0,"/vaddr":6444433872,"@id":"??_C@_0DA@OKFOPEAM@api?9ms?9win?9appmodel?9runtime?9inte@"}
-{"/rva":2331192,"/size":0,"/vaddr":6444782136,"@id":"??_C@_0DB@DFFEBCDD@onecore?2base?2appmodel?2common?2sta@"}
+{"/rva":2331208,"/size":0,"/vaddr":6444782152,"@id":"??_C@_0DB@DFFEBCDD@onecore?2base?2appmodel?2common?2sta@"}
 {"/rva":1966184,"/size":0,"/vaddr":6444417128,"@id":"??_C@_0DJ@DICNJIAL@ext?9ms?9onecore?9appmodel?9staterep@"}
 {"/rva":2176632,"/size":0,"/vaddr":6444627576,"@id":"??_C@_0L@CIINJEP@NetUserDel?$AA@"}
 {"/rva":2227872,"/size":0,"/vaddr":6444678816,"@id":"??_C@_0L@DPJLCNGF@CharLowerA?$AA@"}
@@ -161,7 +161,7 @@
 {"/procedure_size":28,"/rva":1069856,"/size":28,"/vaddr":6443520800,"@id":"WinStationSendMessageA"}
 {"/procedure_size":31,"/rva":1070080,"/size":31,"/vaddr":6443521024,"@id":"WmiDevInstToInstanceNameW"}
 {"/procedure_size":28,"/rva":1069856,"/size":28,"/vaddr":6443520800,"@id":"_NWLogonSetAdmin"}
-{"/rva":2415856,"/size":0,"/vaddr":6444866800,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_efswrt_l1_1_0_dll"}
+{"/rva":2415872,"/size":0,"/vaddr":6444866816,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_efswrt_l1_1_0_dll"}
 {"/rva":1722208,"/size":0,"/vaddr":6444173152,"@id":"__imp_LdrGetFileNameFromLoadAsDataTable"}
 {"/rva":2593064,"/size":0,"/vaddr":6445044008,"@id":"__imp_RemoteRegQueryMultipleValues2Wrapper"}
 {"/rva":1721736,"/size":0,"/vaddr":6444172680,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}

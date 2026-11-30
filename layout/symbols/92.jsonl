@@ -149,7 +149,7 @@
 {"/rva":568448,"/size":0,"/vaddr":6443019392,"@id":"api_ms_win_core_psm_plm_l1_1_3_PsmQueryApplicationProperties2"}
 {"/rva":568448,"/size":0,"/vaddr":6443019392,"@id":"api_ms_win_core_psm_plm_l1_1_3_PsmQueryApplicationResourceUsage"}
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"api_ms_win_downlevel_ole32_l1_1_0_CoInitializeSecurity"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHQueryInfoKeyW"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHQueryInfoKeyW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTAcquireKeyedMutex2"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_mm_mci_l1_1_0_mciFreeCommandResource"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_mm_mme_l1_1_0_midiInReset"}

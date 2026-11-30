@@ -1,7 +1,7 @@
 {"/procedure_size":289,"/rva":901024,"/size":289,"/vaddr":6443351968,"@id":"<lambda_005b23434ecc78b7a1babe0b05a4cb8f>::operator()"}
 {"/rva":929968,"/size":200,"/vaddr":6443380912,"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
 {"/rva":591832,"/size":56,"/vaddr":6443042776,"@id":"??1AutoNoImpersonateDuringScope@Common@@QEAA@XZ"}
-{"/rva":2330200,"/size":0,"/vaddr":6444781144,"@id":"??_C@_03JODACOMD@nul?$AA@"}
+{"/rva":2330228,"/size":0,"/vaddr":6444781172,"@id":"??_C@_03JODACOMD@nul?$AA@"}
 {"/rva":2071272,"/size":0,"/vaddr":6444522216,"@id":"??_C@_06COOBLDEK@PlgBlt?$AA@"}
 {"/rva":2198304,"/size":0,"/vaddr":6444649248,"@id":"??_C@_07GIKNCCMF@StrCmpW?$AA@"}
 {"/rva":1968656,"/size":0,"/vaddr":6444419600,"@id":"??_C@_07PCFCAFCH@cdp?4dll?$AA@"}
@@ -196,7 +196,7 @@
 {"/rva":568448,"/size":0,"/vaddr":6443019392,"@id":"api_ms_win_core_psm_plm_l1_2_0_PsmSetApplicationProperties"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_shlwapi_obsolete_l1_2_0_StrCmpNA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_toolhelp_l1_1_1_CreateToolhelp32Snapshot"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_EnumerateTraceGuidsEx"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_EnumerateTraceGuidsEx"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_SetHandleCount"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_WaitForMultipleObjects"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_mm_mme_l1_1_0_midiInMessage"}

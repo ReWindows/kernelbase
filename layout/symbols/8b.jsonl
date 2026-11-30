@@ -167,13 +167,13 @@
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsCompareStringOrdinal"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_LocalAlloc"}
 {"/rva":568864,"/size":0,"/vaddr":6443019808,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CLSIDFromProgID"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHDeleteKeyW"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHDeleteKeyW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTDestroyDCFromMemory"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_mm_mci_l1_1_0_mciGetYieldProc"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_5_InternalEnumThreadWindows"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_6_GetInteractiveControlInfo"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_security_base_l1_1_0_CreateRestrictedToken"}
-{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_security_cpwl_l1_1_0_CreateProcessWithTokenW"}
+{"/rva":568752,"/size":0,"/vaddr":6443019696,"@id":"api_ms_win_security_cpwl_l1_1_0_CreateProcessWithTokenW"}
 {"/rva":568688,"/size":0,"/vaddr":6443019632,"@id":"api_ms_win_service_private_l1_1_2_I_ScQueryServiceConfig"}
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"api_ms_win_shell_shellfolders_l1_1_0_SHGetFolderPathA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHGetRestriction"}
@@ -232,4 +232,4 @@
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"glGetProgramiv"}
 {"/rva":2511488,"/size":0,"/vaddr":6444962432,"@id":"lookasidePackagesKey"}
 {"/procedure_size":62,"/rva":99864,"/size":62,"/vaddr":6442550808,"@id":"wil::details::unique_storage<wil::details::resource_policy<HKEY__ * __ptr64,long (__cdecl*)(HKEY__ * __ptr64),&RegCloseKey,wistd::integral_constant<unsigned __int64,0>,HKEY__ * __ptr64,0,std::nullptr_t> >::reset"}
-{"/rva":2416624,"/size":0,"/vaddr":6444867568,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2416640,"/size":0,"/vaddr":6444867584,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLN"}

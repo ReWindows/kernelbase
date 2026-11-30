@@ -1,5 +1,5 @@
-{"/rva":2330288,"/size":0,"/vaddr":6444781232,"@id":"??_C@_04KJLDJHIO@lpt3?$AA@"}
-{"/rva":2339480,"/size":0,"/vaddr":6444790424,"@id":"??_C@_06LHJMGKLI@attach?$AA@"}
+{"/rva":2330320,"/size":0,"/vaddr":6444781264,"@id":"??_C@_04KJLDJHIO@lpt3?$AA@"}
+{"/rva":2339520,"/size":0,"/vaddr":6444790464,"@id":"??_C@_06LHJMGKLI@attach?$AA@"}
 {"/rva":1776608,"/size":0,"/vaddr":6444227552,"@id":"??_C@_08HGFFCMNI@StrChrIA?$AA@"}
 {"/rva":1771520,"/size":0,"/vaddr":6444222464,"@id":"??_C@_0BA@FEIIDPCH@HBRUSH_UserFree?$AA@"}
 {"/rva":1843800,"/size":0,"/vaddr":6444294744,"@id":"??_C@_0BA@LNLBNLDE@GetFontDataImpl?$AA@"}
@@ -165,7 +165,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_marshal_l1_1_0_HMENU_UserMarshal"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_marshal_l1_1_0_HPALETTE_UserSize"}
 {"/rva":568448,"/size":0,"/vaddr":6443019392,"@id":"api_ms_win_core_psm_plm_l1_1_2_PsmInitializeExtension"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHRegGetValueW"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHRegGetValueW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTWaitForSynchronizationObject2"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTOutputDuplGetPointerShapeData"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTMarkDeviceAsError"}
@@ -180,7 +180,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_security_base_l1_2_0_CreateWellKnownSid"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_security_base_l1_2_1_AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_security_base_l1_2_2_FreeSid"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_security_lsalookup_l1_1_1_GetIdentityProviderInfoByGUID"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_security_lsalookup_l1_1_1_GetIdentityProviderInfoByGUID"}
 {"/rva":568896,"/size":0,"/vaddr":6443019840,"@id":"api_ms_win_shcore_taskpool_l1_1_0_SHTaskPoolGetCurrentThreadLifetime"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHGetIniStringW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_IUnknown_OnFocusChangeIS"}

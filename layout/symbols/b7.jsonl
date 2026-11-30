@@ -49,7 +49,7 @@
 {"/rva":1961800,"/size":0,"/vaddr":6444412744,"@id":"??_C@_0CH@FLDHLIJG@ext?9ms?9win?9casting?9receiver?9l1?91@"}
 {"/rva":1946392,"/size":0,"/vaddr":6444397336,"@id":"??_C@_0CI@LAGOHEFF@ext?9ms?9win?9rtcore?9ntuser?9dpi?9l1?9@"}
 {"/rva":2151416,"/size":0,"/vaddr":6444602360,"@id":"??_C@_0CP@MOKLHDJB@PolicyManager_IsPolicySetByMobil@"}
-{"/rva":2337296,"/size":0,"/vaddr":6444788240,"@id":"??_C@_0DN@KBALCDPG@WER?1CrashAPI?3?$CFu?3?5ERROR?5RtlInitUn@"}
+{"/rva":2337328,"/size":0,"/vaddr":6444788272,"@id":"??_C@_0DN@KBALCDPG@WER?1CrashAPI?3?$CFu?3?5ERROR?5RtlInitUn@"}
 {"/rva":2030176,"/size":0,"/vaddr":6444481120,"@id":"??_C@_0M@DJDIAIHJ@StopAutoLog?$AA@"}
 {"/rva":2205360,"/size":0,"/vaddr":6444656304,"@id":"??_C@_0O@EHBDMEKK@LocalAliasGet?$AA@"}
 {"/rva":2249344,"/size":0,"/vaddr":6444700288,"@id":"??_C@_0O@MEODJACP@WerpAuxmdFree?$AA@"}
@@ -61,7 +61,7 @@
 {"/rva":2315784,"/size":0,"/vaddr":6444766728,"@id":"??_C@_19GONJCLKE@?$AAA?$AAv?$AAs?$AAt?$AA?$AA@"}
 {"/rva":2317080,"/size":0,"/vaddr":6444768024,"@id":"??_C@_1BE@MMPNDGFB@?$AAs?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAc?$AAy?$AA?$AA@"}
 {"/rva":2317416,"/size":0,"/vaddr":6444768360,"@id":"??_C@_1BI@CHIELMND@?$AAi?$AAT?$AAi?$AAm?$AAe?$AAP?$AAr?$AAe?$AAf?$AAi?$AAx?$AA?$AA@"}
-{"/rva":2333424,"/size":0,"/vaddr":6444784368,"@id":"??_C@_1DA@IKIGNGLK@?$AAC?$AAo?$AAd?$AAe?$AAI?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy?$AA?4?$AAT?$AAe?$AAl?$AAe?$AAm?$AAe?$AAt?$AAr?$AAy?$AA?$AA@"}
+{"/rva":2333512,"/size":0,"/vaddr":6444784456,"@id":"??_C@_1DA@IKIGNGLK@?$AAC?$AAo?$AAd?$AAe?$AAI?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy?$AA?4?$AAT?$AAe?$AAl?$AAe?$AAm?$AAe?$AAt?$AAr?$AAy?$AA?$AA@"}
 {"/rva":2333568,"/size":0,"/vaddr":6444784512,"@id":"??_C@_1JA@KGMKDJEK@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe@"}
 {"/rva":466980,"/size":108,"/vaddr":6442917924,"@id":"?FeedUntil@URL@@AEAAPEBGPEBGPEAVURL_STRING@@GGGG@Z"}
 {"/rva":124064,"/size":188,"/vaddr":6442575008,"@id":"?GetStringRegValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAPEAG@Z"}
@@ -85,7 +85,7 @@
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"DsFreeDomainControllerInfoA"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"DwmpCloseGraphicsStream"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"DwmpDxUpdateWindowSharedSurface"}
-{"/rva":1715560,"/size":0,"/vaddr":6444166504,"@id":"EDJRegistryValues"}
+{"/rva":1715528,"/size":0,"/vaddr":6444166472,"@id":"EDJRegistryValues"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"EdpGetContextForPackageFullName"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"EdpGetFilePathsForDataObject"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"EnumFontFamiliesExA"}

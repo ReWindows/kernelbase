@@ -42,7 +42,7 @@
 {"/rva":1987472,"/size":0,"/vaddr":6444438416,"@id":"??_C@_0BL@JKBEJGPN@SdbFindFirstGUIDIndexedTag?$AA@"}
 {"/rva":1989808,"/size":0,"/vaddr":6444440752,"@id":"??_C@_0BL@KPKFFIBN@ApplyPackageRootFolderACLs?$AA@"}
 {"/rva":1757080,"/size":0,"/vaddr":6444208024,"@id":"??_C@_0BL@ODDJNEDA@AppPolicyGetWindowingModel?$AA@"}
-{"/rva":1778168,"/size":0,"/vaddr":6444229112,"@id":"??_C@_0BM@MIFCCFMK@WerUnregisterCustomMetadata?$AA@"}
+{"/rva":1778264,"/size":0,"/vaddr":6444229208,"@id":"??_C@_0BM@MIFCCFMK@WerUnregisterCustomMetadata?$AA@"}
 {"/rva":2048248,"/size":0,"/vaddr":6444499192,"@id":"??_C@_0BM@OGJEMEFJ@JetOSSnapshotGetFreezeInfoA?$AA@"}
 {"/rva":2011072,"/size":0,"/vaddr":6444462016,"@id":"??_C@_0BN@EFAPNFCE@DeserializeContactFromString?$AA@"}
 {"/rva":1895520,"/size":0,"/vaddr":6444346464,"@id":"??_C@_0BN@KPODFIHE@SHELL32_RefreshOverlayImages?$AA@"}
@@ -84,7 +84,7 @@
 {"/rva":2318816,"/size":0,"/vaddr":6444769760,"@id":"??_C@_15FOMCIDHG@?$AAd?$AAa?$AA?$AA@"}
 {"/rva":2319376,"/size":0,"/vaddr":6444770320,"@id":"??_C@_15PIEHLOKD@?$AAl?$AAm?$AA?$AA@"}
 {"/rva":2322168,"/size":0,"/vaddr":6444773112,"@id":"??_C@_19JMIJHJNO@?$AA?4?$AAn?$AAl?$AAp?$AA?$AA@"}
-{"/rva":2306272,"/size":0,"/vaddr":6444757216,"@id":"??_C@_1M@LJLLBDFE@?$AAc?$AAo?$AAm?$AA2?$AA?4?$AA?$AA@"}
+{"/rva":2306304,"/size":0,"/vaddr":6444757248,"@id":"??_C@_1M@LJLLBDFE@?$AAc?$AAo?$AAm?$AA2?$AA?4?$AA?$AA@"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPCreateDirectNotificationHost@@YAJPEAPEAPEAX@Z"}
 {"/rva":99576,"/size":0,"/vaddr":6442550520,"@id":"?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z"}
 {"/rva":958888,"/size":104,"/vaddr":6443409832,"@id":"?DirectoryExists@Common@@YAJPEBGPEA_N@Z"}

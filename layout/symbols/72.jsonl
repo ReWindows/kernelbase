@@ -55,7 +55,7 @@
 {"/rva":1822432,"/size":0,"/vaddr":6444273376,"@id":"??_C@_0CE@GOJANMLE@BluetoothGATTSetCharacteristicVa@"}
 {"/rva":2211984,"/size":0,"/vaddr":6444662928,"@id":"??_C@_0CF@CHENNNKA@TpmIsPhysicalPresenceHardwareEna@"}
 {"/rva":2104992,"/size":0,"/vaddr":6444555936,"@id":"??_C@_0CF@GJMBBJHD@MFCreatePropertiesFromMediaType_@"}
-{"/rva":2334552,"/size":0,"/vaddr":6444785496,"@id":"??_C@_0CH@IKLOINBE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5p@"}
+{"/rva":2334584,"/size":0,"/vaddr":6444785528,"@id":"??_C@_0CH@IKLOINBE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5p@"}
 {"/rva":2259504,"/size":0,"/vaddr":6444710448,"@id":"??_C@_0CH@MAFPMBCJ@InternetClearAllPerSiteCookieDec@"}
 {"/rva":1774496,"/size":0,"/vaddr":6444225440,"@id":"??_C@_0CJ@BGNLEJHI@PsmQueryApplicationResourceUsage@"}
 {"/rva":1753024,"/size":0,"/vaddr":6444203968,"@id":"??_C@_0CK@NIOODECG@AppContainerLookupDisplayNameMrt@"}
@@ -80,7 +80,7 @@
 {"/rva":2320392,"/size":0,"/vaddr":6444771336,"@id":"??_C@_15DGBOINH@?$AGD?$AG?9?$AA?$AA@"}
 {"/rva":2320280,"/size":0,"/vaddr":6444771224,"@id":"??_C@_15PFFNLGNO@?$AGA?$AGJ?$AA?$AA@"}
 {"/rva":2320408,"/size":0,"/vaddr":6444771352,"@id":"??_C@_15PNPDDHDL@?$AGD?$AGE?$AA?$AA@"}
-{"/rva":2306032,"/size":0,"/vaddr":6444756976,"@id":"??_C@_19BGCHDBEC@?$AAc?$AAo?$AAm?$AA9?$AA?$AA@"}
+{"/rva":2306064,"/size":0,"/vaddr":6444757008,"@id":"??_C@_19BGCHDBEC@?$AAc?$AAo?$AAm?$AA9?$AA?$AA@"}
 {"/rva":2316040,"/size":0,"/vaddr":6444766984,"@id":"??_C@_19JPHHNNGH@?$AAP?$AAh?$AAl?$AAi?$AA?$AA@"}
 {"/rva":1930584,"/size":0,"/vaddr":6444381528,"@id":"??_C@_1CG@OBDGBJMC@?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA_?$AAW?$AAi?$AAn?$AAB?$AAL?$AAU?$AAE?$AA?$AA@"}
 {"/rva":359192,"/size":0,"/vaddr":6442810136,"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
@@ -143,7 +143,7 @@
 {"/rva":502176,"/size":80,"/vaddr":6442953120,"@id":"PrefetchVirtualMemory"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"PrintUIDownloadAndInstallLegacyDriver"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"RasSrvAddPropPages"}
-{"/rva":2474686,"/size":0,"/vaddr":6444925630,"@id":"ReleaseSRWLockExclusive"}
+{"/rva":2474702,"/size":0,"/vaddr":6444925646,"@id":"ReleaseSRWLockExclusive"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"ReportCoreHang"}
 {"/procedure_size":6,"/rva":540384,"/size":6,"/vaddr":6442991328,"@id":"RpcServerUnregisterIfEx"}
 {"/procedure_size":6,"/rva":540384,"/size":6,"/vaddr":6442991328,"@id":"RpcStringBindingParseA"}
@@ -197,7 +197,7 @@
 {"/rva":568688,"/size":0,"/vaddr":6443019632,"@id":"api_ms_win_service_private_l1_1_5_I_ScRegisterPreshutdownRestart"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_shlwapi_ie_l1_1_0_PathFindOnPathW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_storage_exports_internal_l1_1_0_SHKnownFolderFromCSIDL"}
-{"/rva":1102144,"/size":0,"/vaddr":6443553088,"@id":"c_PmapEntries_api_ms_win_core_biptcltapi_l1_1_7"}
+{"/rva":1102160,"/size":0,"/vaddr":6443553104,"@id":"c_PmapEntries_api_ms_win_core_biptcltapi_l1_1_7"}
 {"/rva":1114800,"/size":0,"/vaddr":6443565744,"@id":"c_PmapEntries_api_ms_win_core_kernel32_legacy_ansi_l1_1_0"}
 {"/rva":1465760,"/size":0,"/vaddr":6443916704,"@id":"c_PmapEntries_api_ms_win_devices_swdevice_l1_1_0"}
 {"/rva":1155600,"/size":0,"/vaddr":6443606544,"@id":"c_PmapEntries_api_ms_win_gaming_tcui_l1_1_1"}

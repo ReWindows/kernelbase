@@ -1,4 +1,4 @@
-{"/rva":2330224,"/size":0,"/vaddr":6444781168,"@id":"??_C@_04HPCPEJKO@com4?$AA@"}
+{"/rva":2330256,"/size":0,"/vaddr":6444781200,"@id":"??_C@_04HPCPEJKO@com4?$AA@"}
 {"/rva":1856960,"/size":0,"/vaddr":6444307904,"@id":"??_C@_07JPBHOLAC@FillRgn?$AA@"}
 {"/rva":1808928,"/size":0,"/vaddr":6444259872,"@id":"??_C@_08IJBOJPFM@SRRepair?$AA@"}
 {"/rva":2133952,"/size":0,"/vaddr":6444584896,"@id":"??_C@_0BA@KGJKNAOF@LsaOfflineClose?$AA@"}
@@ -159,7 +159,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_5_UndelegateInput"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_0_GetPointerPenInfo"}
 {"/rva":568336,"/size":0,"/vaddr":6443019280,"@id":"api_ms_win_security_base_l1_2_2_QuerySecurityAccessMask"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_shlwapi_ie_l1_1_0_SHRegGetValueW"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_shlwapi_ie_l1_1_0_SHRegGetValueW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_CStorageItem_GetValidatedStorageItem"}
 {"/rva":1189104,"/size":0,"/vaddr":6443640048,"@id":"c_PmapEntries_api_ms_win_shcore_registry_l1_1_0"}
 {"/rva":1206528,"/size":0,"/vaddr":6443657472,"@id":"c_PmapEntries_ext_ms_win_appcompat_aepic_l1_1_0"}

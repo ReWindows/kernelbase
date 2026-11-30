@@ -2,7 +2,7 @@
 {"/rva":2330448,"/size":0,"/vaddr":6444781392,"@id":"??_C@_05DDAMFBOO@com8?4?$AA@"}
 {"/rva":1937528,"/size":0,"/vaddr":6444388472,"@id":"??_C@_07GBHIOGAG@msi?4dll?$AA@"}
 {"/rva":2071048,"/size":0,"/vaddr":6444521992,"@id":"??_C@_09NLFMKCJE@SetDIBits?$AA@"}
-{"/rva":1838896,"/size":0,"/vaddr":6444289840,"@id":"??_C@_0BA@FBDKGNGG@GdiGradientFill?$AA@"}
+{"/rva":1838800,"/size":0,"/vaddr":6444289744,"@id":"??_C@_0BA@FBDKGNGG@GdiGradientFill?$AA@"}
 {"/rva":2143456,"/size":0,"/vaddr":6444594400,"@id":"??_C@_0BA@GHPLHNDD@OleUIEditLinksW?$AA@"}
 {"/rva":2087000,"/size":0,"/vaddr":6444537944,"@id":"??_C@_0BB@CHMPCPLG@GetUdpStatistics?$AA@"}
 {"/rva":2038736,"/size":0,"/vaddr":6444489680,"@id":"??_C@_0BB@GBIBELIO@InvalidateGadget?$AA@"}
@@ -202,7 +202,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_rtcore_session_l1_2_0_UnregisterNavigationWindowHandle"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_security_base_l1_2_0_PrivilegeCheck"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_security_base_l1_2_2_AccessCheckByTypeResultListAndAuditAlarmW"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_shcore_registry_l1_1_1_SHGetValueA"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_shcore_registry_l1_1_1_SHGetValueA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_shlwapi_ie_l1_1_0_IUnknown_HasFocusIO"}
 {"/rva":1456728,"/size":0,"/vaddr":6443907672,"@id":"c_Omap_scarddlg"}
 {"/rva":1715696,"/size":0,"/vaddr":6444166640,"@id":"c_PmapEntries_ext_ms_onecore_service_devicedirectory_claims_l1_1_0"}
@@ -249,7 +249,7 @@
 {"/rva":568304,"/size":0,"/vaddr":6443019248,"@id":"ext_ms_win_resources_languageoverlay_l1_1_0_GetLanguageOverlayPackageFamilyName"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_CallWindowProcW"}
 {"/rva":568336,"/size":0,"/vaddr":6443019280,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamIFree_SAMPR_ULONG_ARRAY"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardListReadersW"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardListReadersW"}
 {"/rva":568416,"/size":0,"/vaddr":6443019360,"@id":"ext_ms_win_sensors_core_private_l1_1_2_SensorClose"}
 {"/rva":568304,"/size":0,"/vaddr":6443019248,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CDBurn_OnMediaChange"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_shell_shell32_l1_2_2_ShellExecuteExW"}

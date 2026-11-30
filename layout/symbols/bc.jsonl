@@ -63,7 +63,7 @@
 {"/rva":1883952,"/size":0,"/vaddr":6444334896,"@id":"??_C@_0CK@JONGPJAN@SamIGetResourceGroupMembershipsT@"}
 {"/rva":1978920,"/size":0,"/vaddr":6444429864,"@id":"??_C@_0CM@OKGLFADJ@api?9ms?9win?9core?9registry?9private@"}
 {"/rva":1879056,"/size":0,"/vaddr":6444330000,"@id":"??_C@_0CO@JFMDPCIH@RefreshSuspendFolderPolicyAndUpl@"}
-{"/rva":2337576,"/size":0,"/vaddr":6444788520,"@id":"??_C@_0DJ@GPOAPNEH@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEBU@"}
+{"/rva":2337608,"/size":0,"/vaddr":6444788552,"@id":"??_C@_0DJ@GPOAPNEH@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEBU@"}
 {"/rva":1819232,"/size":0,"/vaddr":6444270176,"@id":"??_C@_0DM@ENJEABL@AudioPolicyManagerExtension_RpcH@"}
 {"/rva":2243888,"/size":0,"/vaddr":6444694832,"@id":"??_C@_0L@NIADIAOF@WsSkipNode?$AA@"}
 {"/rva":1936176,"/size":0,"/vaddr":6444387120,"@id":"??_C@_0M@DAJLBFHJ@prntvpt?4dll?$AA@"}
@@ -174,7 +174,7 @@
 {"/rva":568448,"/size":0,"/vaddr":6443019392,"@id":"api_ms_win_core_psm_plm_l1_3_0_PsmSetApplicationPropertiesByUser"}
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"api_ms_win_core_winrt_error_l1_1_1_SetRestrictedErrorInfo"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_lstrcmpiW"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHRegGetValueA"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHRegGetValueA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTLock"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_mm_misc_l1_1_0_mmioOpenW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_4_InternalEnumWindows"}

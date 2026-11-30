@@ -37,7 +37,7 @@
 {"/rva":2277224,"/size":0,"/vaddr":6444728168,"@id":"??_C@_0BI@PCFBMCHI@WinStationOpenServerExW?$AA@"}
 {"/rva":2157992,"/size":0,"/vaddr":6444608936,"@id":"??_C@_0BJ@BPELIOLE@PropVariantToStringAlloc?$AA@"}
 {"/rva":2216536,"/size":0,"/vaddr":6444667480,"@id":"??_C@_0BJ@JJLBNJLI@UirStartRecordingSession?$AA@"}
-{"/rva":1878144,"/size":0,"/vaddr":6444329088,"@id":"??_C@_0BJ@OGCENCBA@STGMEDIUM_UserMarshalExt?$AA@"}
+{"/rva":1877440,"/size":0,"/vaddr":6444328384,"@id":"??_C@_0BJ@OGCENCBA@STGMEDIUM_UserMarshalExt?$AA@"}
 {"/rva":2147440,"/size":0,"/vaddr":6444598384,"@id":"??_C@_0BJ@OJEHMFGG@PeerGraphUnregisterEvent?$AA@"}
 {"/rva":2038448,"/size":0,"/vaddr":6444489392,"@id":"??_C@_0BK@LBNKFLCJ@ScheduleGadgetTransitions?$AA@"}
 {"/rva":2086584,"/size":0,"/vaddr":6444537528,"@id":"??_C@_0BL@JCMDFNLD@NhGetInterfaceNameFromGuid?$AA@"}
@@ -50,7 +50,7 @@
 {"/rva":2065104,"/size":0,"/vaddr":6444516048,"@id":"??_C@_0BO@FOKFJIOI@FwAdvPolicyDecodeFirewallRule?$AA@"}
 {"/rva":2301080,"/size":0,"/vaddr":6444752024,"@id":"??_C@_0BO@IPPGKLKO@GetAuditedPermissionsFromAclA?$AA@"}
 {"/rva":1995160,"/size":0,"/vaddr":6444446104,"@id":"??_C@_0BP@DDDENCBJ@RemoveUserLanguageInputMethods?$AA@"}
-{"/rva":1778136,"/size":0,"/vaddr":6444229080,"@id":"??_C@_0BP@NDNCGCFK@WerUnregisterAdditionalProcess?$AA@"}
+{"/rva":1778232,"/size":0,"/vaddr":6444229176,"@id":"??_C@_0BP@NDNCGCFK@WerUnregisterAdditionalProcess?$AA@"}
 {"/rva":1961192,"/size":0,"/vaddr":6444412136,"@id":"??_C@_0CA@CIKAHAKH@ext?9ms?9win?9com?9ole32?9l1?91?92?4dll?$AA@"}
 {"/rva":1879880,"/size":0,"/vaddr":6444330824,"@id":"??_C@_0CB@CKKPBDD@RsopSetPolicySettingStatusWorker@"}
 {"/rva":2150008,"/size":0,"/vaddr":6444600952,"@id":"??_C@_0CB@EHNPOHP@PhoneGetCellularApiComponentInfo@"}
@@ -63,7 +63,7 @@
 {"/rva":1892648,"/size":0,"/vaddr":6444343592,"@id":"??_C@_0CL@EMACGHFJ@SHELL32_CFillPropertiesTask_Crea@"}
 {"/rva":1857680,"/size":0,"/vaddr":6444308624,"@id":"??_C@_0CL@FBKABOOL@AreThereVisibleLogoffScriptsInte@"}
 {"/rva":1802928,"/size":0,"/vaddr":6444253872,"@id":"??_C@_0CL@NJKLODCB@Global_WindowsStorage_dwThreadIn@"}
-{"/rva":2337968,"/size":0,"/vaddr":6444788912,"@id":"??_C@_0GH@BPBBFPDN@WER?1CrashAPI?3?$CFu?3?5WARNING?5NtQuery@"}
+{"/rva":2338000,"/size":0,"/vaddr":6444788944,"@id":"??_C@_0GH@BPBBFPDN@WER?1CrashAPI?3?$CFu?3?5WARNING?5NtQuery@"}
 {"/rva":2171368,"/size":0,"/vaddr":6444622312,"@id":"??_C@_0L@IDKDBMAM@UuidCreate?$AA@"}
 {"/rva":2046560,"/size":0,"/vaddr":6444497504,"@id":"??_C@_0L@LLLGAGNM@JetUpdate2?$AA@"}
 {"/rva":1788328,"/size":0,"/vaddr":6444239272,"@id":"??_C@_0M@EKDBBOLA@joyGetPosEx?$AA@"}
@@ -80,7 +80,7 @@
 {"/rva":789552,"/size":460,"/vaddr":6443240496,"@id":"?FeedFtpServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
 {"/rva":797908,"/size":612,"/vaddr":6443248852,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
 {"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"?RasGetDeviceConfigInfo@@YAKPEAXPEAK11PEAE@Z"}
-{"/rva":2327768,"/size":0,"/vaddr":6444778712,"@id":"?ReservedBegin@StateFileTime@@0U_FILETIME@@B"}
+{"/rva":2327776,"/size":0,"/vaddr":6444778720,"@id":"?ReservedBegin@StateFileTime@@0U_FILETIME@@B"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?TpmCertGetPreferredMaximumProtocolVersion@@YAJPEAIPEAG@Z"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?TpmGatherLogs@@YAJPEBG@Z"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"AzureDpsDeviceStatus"}
@@ -210,7 +210,7 @@
 {"/rva":568688,"/size":0,"/vaddr":6443019632,"@id":"ext_ms_win_ras_rasapi32_l1_1_1_RasGetConnectionStatistics"}
 {"/rva":569184,"/size":0,"/vaddr":6443020128,"@id":"ext_ms_win_resourcemanager_crm_l1_2_0_CrmActivityRequestAndWait"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_rtcore_ntuser_iam_l1_1_1_ClearForeground"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardEstablishContext"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardEstablishContext"}
 {"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"ext_ms_win_sensors_core_private_l1_1_2_SensorStartCollection"}
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"ext_ms_win_session_usermgr_l1_2_0_UMgrLaunchShell"}
 {"/rva":568304,"/size":0,"/vaddr":6443019248,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_RegisterForPackageLifeCycleNotification"}

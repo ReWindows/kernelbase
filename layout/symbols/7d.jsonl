@@ -79,11 +79,11 @@
 {"/rva":2259168,"/size":0,"/vaddr":6444710112,"@id":"??_C@_0O@POJOAMMC@InternetDialA?$AA@"}
 {"/rva":2319264,"/size":0,"/vaddr":6444770208,"@id":"??_C@_15KLCBHAPF@?$AAM?$AAW?$AA?$AA@"}
 {"/rva":2319904,"/size":0,"/vaddr":6444770848,"@id":"??_C@_15LIMPJJGK@?$AG?$CG?$AGE?$AA?$AA@"}
-{"/rva":2306256,"/size":0,"/vaddr":6444757200,"@id":"??_C@_19GBHMDAJC@?$AAa?$AAu?$AAx?$AA?4?$AA?$AA@"}
+{"/rva":2306224,"/size":0,"/vaddr":6444757168,"@id":"??_C@_19GBHMDAJC@?$AAa?$AAu?$AAx?$AA?4?$AA?$AA@"}
 {"/rva":2313824,"/size":0,"/vaddr":6444764768,"@id":"??_C@_19HHEIMCIC@?$AAU?$AAN?$AAC?$AA?2?$AA?$AA@"}
 {"/rva":1738936,"/size":0,"/vaddr":6444189880,"@id":"??_C@_1BO@PHKIBPOE@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAA?$AAp?$AAp?$AAD?$AAa?$AAt?$AAa?$AA?$AA@"}
 {"/rva":1752496,"/size":0,"/vaddr":6444203440,"@id":"??_C@_1EE@EEJOCBJK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?9?$AAe?$AAf?$AAs?$AAw?$AAr?$AAt?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9@"}
-{"/rva":2335328,"/size":0,"/vaddr":6444786272,"@id":"??_C@_1IE@NHFLLJPC@?$AAA?$AAB?$AAC?$AAD?$AAE?$AAF?$AAG?$AAH?$AAI?$AAJ?$AAK?$AAL?$AAM?$AAN?$AAO?$AAP?$AAQ?$AAR?$AAS?$AAT?$AAU?$AAV?$AAW?$AAX?$AAY?$AAZ?$AAa?$AAb?$AAc?$AAd?$AAe?$AAf@"}
+{"/rva":2335360,"/size":0,"/vaddr":6444786304,"@id":"??_C@_1IE@NHFLLJPC@?$AAA?$AAB?$AAC?$AAD?$AAE?$AAF?$AAG?$AAH?$AAI?$AAJ?$AAK?$AAL?$AAM?$AAN?$AAO?$AAP?$AAQ?$AAR?$AAS?$AAT?$AAU?$AAV?$AAW?$AAX?$AAY?$AAZ?$AAa?$AAb?$AAc?$AAd?$AAe?$AAf@"}
 {"/rva":904260,"/size":720,"/vaddr":6443355204,"@id":"?Commit@StateAtom@@QEAAJAEBVStateContainer@@PEBG@Z"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"?PAL_GetConsoleSessionInfo@Nfp@@YAXPEAKPEA_N@Z"}
 {"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"?RasSetPerConnectionProxy@@YAKPEAGPEAXKK@Z"}
@@ -102,7 +102,7 @@
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"DrainThreadCoreMessagingCompletions"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"EfsReprotectFile"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"EnterprisePolicyManagerStore_DeleteVirtuallyDeletedHive"}
-{"/rva":2451011,"/size":0,"/vaddr":6444901955,"@id":"EventActivityIdControl#1"}
+{"/rva":2451027,"/size":0,"/vaddr":6444901971,"@id":"EventActivityIdControl#1"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"ExpandEnvironmentStringsForUserA"}
 {"/procedure_size":15,"/rva":1074368,"/size":15,"/vaddr":6443525312,"@id":"GdipCreatePen1"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"GetClassNameW"}
@@ -180,12 +180,12 @@
 {"/rva":569056,"/size":0,"/vaddr":6443020000,"@id":"api_ms_win_security_provider_l1_1_0_GetExplicitEntriesFromAclW"}
 {"/rva":568336,"/size":0,"/vaddr":6443019280,"@id":"api_ms_win_service_private_l1_2_0_I_ScIsSecurityProcess"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_service_private_l1_2_0_I_ScRpcBindA"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_shcore_registry_l1_1_0_SHEnumValueA"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_shcore_registry_l1_1_0_SHEnumValueA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SKGetValueW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_storage_exports_internal_l1_1_0_CheckSmartScreenWithAltFile"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_storage_exports_internal_l1_1_0_Global_WindowsStorage_Untyped_rgshil"}
 {"/rva":1511536,"/size":0,"/vaddr":6443962480,"@id":"c_PmapEntries_efsadu"}
-{"/rva":1326336,"/size":0,"/vaddr":6443777280,"@id":"c_PmapEntries_ext_ms_win_mrmcorer_environment_l1_1_0"}
+{"/rva":1326368,"/size":0,"/vaddr":6443777312,"@id":"c_PmapEntries_ext_ms_win_mrmcorer_environment_l1_1_0"}
 {"/rva":1368288,"/size":0,"/vaddr":6443819232,"@id":"c_PmapEntries_ext_ms_win_ras_tapi32_l1_1_0"}
 {"/rva":1378592,"/size":0,"/vaddr":6443829536,"@id":"c_PmapEntries_ext_ms_win_security_chambers_l1_1_1"}
 {"/rva":1230192,"/size":0,"/vaddr":6443681136,"@id":"c_Pmap_ext_ms_win_com_psmregister_l1_2_2"}

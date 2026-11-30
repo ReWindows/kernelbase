@@ -103,7 +103,7 @@
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"Cab_ExtractSelected"}
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"CertFreeCertificateChain"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"CloseCompressor"}
-{"/rva":2446733,"/size":0,"/vaddr":6444897677,"@id":"CloseThreadpoolCleanupGroupMembers"}
+{"/rva":2446749,"/size":0,"/vaddr":6444897693,"@id":"CloseThreadpoolCleanupGroupMembers"}
 {"/procedure_size":38,"/rva":1079584,"/size":38,"/vaddr":6443530528,"@id":"CoInternetCombineIUriEdge"}
 {"/procedure_size":66,"/rva":60324,"/size":66,"/vaddr":6442511268,"@id":"Common::RegistryKey::SetStringValue"}
 {"/procedure_size":28,"/rva":1073072,"/size":28,"/vaddr":6443524016,"@id":"CreateGadget"}
@@ -201,7 +201,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_service_core_l1_1_4_SetServiceStatus"}
 {"/rva":568336,"/size":0,"/vaddr":6443019280,"@id":"api_ms_win_service_private_l1_1_1_UnsubscribeServiceChangeNotifications"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_service_winsvc_l1_2_0_OpenSCManagerA"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_shcore_registry_l1_1_1_SHRegSetPathA"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_shcore_registry_l1_1_1_SHRegSetPathA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_ZoneCheckUrlExW"}
 {"/rva":1457944,"/size":0,"/vaddr":6443908888,"@id":"c_Omap_ntasn1"}
 {"/rva":1457224,"/size":0,"/vaddr":6443908168,"@id":"c_Omap_prntvpt"}

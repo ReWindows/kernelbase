@@ -35,7 +35,7 @@
 {"/rva":2073480,"/size":0,"/vaddr":6444524424,"@id":"??_C@_0BH@ENAJPDGC@GdipSetPixelOffsetMode?$AA@"}
 {"/rva":2033656,"/size":0,"/vaddr":6444484600,"@id":"??_C@_0BI@EEIOPGMG@DriverStoreUnconfigureW?$AA@"}
 {"/rva":2261072,"/size":0,"/vaddr":6444712016,"@id":"??_C@_0BI@NECHEGFP@FtpSetCurrentDirectoryA?$AA@"}
-{"/rva":1876408,"/size":0,"/vaddr":6444327352,"@id":"??_C@_0BI@NOLPMKOB@SetProcessDefaultLayout?$AA@"}
+{"/rva":1876424,"/size":0,"/vaddr":6444327368,"@id":"??_C@_0BI@NOLPMKOB@SetProcessDefaultLayout?$AA@"}
 {"/rva":2030800,"/size":0,"/vaddr":6444481744,"@id":"??_C@_0BI@PINIOILP@DnsServiceResolveCancel?$AA@"}
 {"/rva":1852552,"/size":0,"/vaddr":6444303496,"@id":"??_C@_0BJ@CHMLLJGA@NtGdiRemoveFontResourceW?$AA@"}
 {"/rva":1780424,"/size":0,"/vaddr":6444231368,"@id":"??_C@_0BJ@CILKMDEN@OpenProcessTokenForQuery?$AA@"}
@@ -186,7 +186,7 @@
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"api_ms_win_rtcore_ole32_clipboard_l1_1_0_OleGetClipboard"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_security_base_l1_2_0_ObjectCloseAuditAlarmW"}
 {"/rva":568336,"/size":0,"/vaddr":6443019280,"@id":"api_ms_win_security_base_l1_2_0_SetSecurityAccessMask"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_shcore_registry_l1_1_0_SHEnumValueW"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_shcore_registry_l1_1_0_SHEnumValueW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_storage_exports_internal_l1_1_0_Global_WindowsStorage_csSCN"}
 {"/rva":1188592,"/size":0,"/vaddr":6443639536,"@id":"c_PmapEntries_api_ms_win_service_winsvc_l1_2_0"}
 {"/rva":1201904,"/size":0,"/vaddr":6443652848,"@id":"c_PmapEntries_ext_ms_onecore_comp_dwmmonitor_l1_1_0"}
@@ -263,4 +263,4 @@
 {"/rva":1932616,"/size":0,"/vaddr":6444383560,"@id":"iPaperSize_buffer"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"midiOutGetNumDevs"}
 {"/procedure_size":6,"/rva":426384,"/size":6,"/vaddr":6442877328,"@id":"waveInPrepareHeader"}
-{"/rva":2416712,"/size":0,"/vaddr":6444867656,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2416728,"/size":0,"/vaddr":6444867672,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -119,7 +119,7 @@
 {"/procedure_size":257,"/rva":913012,"/size":257,"/vaddr":6443363956,"@id":"LogRuntimeDestroyPackageFamilyRegistryEnumerateError"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"LsaIAdjustTokenObjectIntegrity"}
 {"/rva":538336,"/size":0,"/vaddr":6442989280,"@id":"MFRegisterLocalByteStreamHandler"}
-{"/rva":1326330,"/size":0,"/vaddr":6443777274,"@id":"MRMFILE_MAP_VALUE_LOCATOR_FILE_ITEM"}
+{"/rva":1326362,"/size":0,"/vaddr":6443777306,"@id":"MRMFILE_MAP_VALUE_LOCATOR_FILE_ITEM"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"MatchDomainDnByDnsName"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"MprAdminConnectionEnumEx"}
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"MprAdminMIBServerDisconnect"}
@@ -163,7 +163,7 @@
 {"/procedure_size":31,"/rva":1070080,"/size":31,"/vaddr":6443521024,"@id":"WmiQueryAllDataMultipleW"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WwanGetProfileHomeProviderName"}
 {"/rva":2518600,"/size":0,"/vaddr":6444969544,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUvmwfhviUhjoUwolzwUlyquivUznwGEUhjokxsOlyq@dloadsql"}
-{"/rva":2415344,"/size":0,"/vaddr":6444866288,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_registry_l1_1_1_dll"}
+{"/rva":2415360,"/size":0,"/vaddr":6444866304,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_registry_l1_1_1_dll"}
 {"/rva":1719544,"/size":0,"/vaddr":6444170488,"@id":"__imp_RtlNormalizeString"}
 {"/rva":1720264,"/size":0,"/vaddr":6444171208,"@id":"__imp_TpSetPoolStackInformation"}
 {"/rva":563251,"/size":0,"/vaddr":6443014195,"@id":"__tailMerge_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}
@@ -177,7 +177,7 @@
 {"/rva":568448,"/size":0,"/vaddr":6443019392,"@id":"api_ms_win_core_psm_app_l1_1_0_PsmRegisterAppStateChangeNotification"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_shlwapi_legacy_l1_1_0_PathGetArgsW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_toolhelp_l1_1_0_Thread32Next"}
-{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_ControlServiceExW"}
+{"/rva":568752,"/size":0,"/vaddr":6443019696,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_ControlServiceExW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_DnsHostnameToComputerNameW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTPollDisplayChildren"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTRegisterTrimNotification"}

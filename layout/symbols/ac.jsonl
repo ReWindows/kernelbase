@@ -53,7 +53,7 @@
 {"/rva":1895264,"/size":0,"/vaddr":6444346208,"@id":"??_C@_0CI@NAFGIBMF@SHELL32_NotifyLinkTrackingServic@"}
 {"/rva":1800688,"/size":0,"/vaddr":6444251632,"@id":"??_C@_0CK@DJJAJDHA@STORAGE_SHCreateShellItemArrayFr@"}
 {"/rva":1801248,"/size":0,"/vaddr":6444252192,"@id":"??_C@_0CK@INFPJEDA@CFreeThreadedItemContainer_Creat@"}
-{"/rva":2336728,"/size":0,"/vaddr":6444787672,"@id":"??_C@_0CL@GLMJDONN@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?5PEB?5fo@"}
+{"/rva":2336760,"/size":0,"/vaddr":6444787704,"@id":"??_C@_0CL@GLMJDONN@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?5PEB?5fo@"}
 {"/rva":2058368,"/size":0,"/vaddr":6444509312,"@id":"??_C@_0CL@NKCGFCPF@Int_FwValidateAndMigrateSecurity@"}
 {"/rva":2217216,"/size":0,"/vaddr":6444668160,"@id":"??_C@_0CN@MNMAAOAK@GetCurrentProcessRundownProtecti@"}
 {"/rva":2162568,"/size":0,"/vaddr":6444613512,"@id":"??_C@_0DA@FBEICOFB@PAL_ServiceFreeTransientObjectSe@"}
@@ -89,7 +89,7 @@
 {"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"DnsConnectionSetPolicyEntries"}
 {"/procedure_size":16,"/rva":540080,"/size":16,"/vaddr":6442991024,"@id":"DsLogEntry"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"DsReplicaSyncW"}
-{"/rva":2451300,"/size":0,"/vaddr":6444902244,"@id":"EventWriteEx#1"}
+{"/rva":2451316,"/size":0,"/vaddr":6444902260,"@id":"EventWriteEx#1"}
 {"/rva":1054432,"/size":176,"/vaddr":6443505376,"@id":"FindNextStreamW"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"FindWindowExW"}
 {"/rva":486272,"/size":0,"/vaddr":6442937216,"@id":"FreeIdentityProtectorList"}
@@ -159,7 +159,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_kernel32_legacy_l1_1_4_GetSystemWow64DirectoryW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_shlwapi_obsolete_l1_1_0_StrStrNIW"}
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"api_ms_win_core_winrt_string_l1_1_1_WindowsDuplicateString"}
-{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_EnumDependentServicesW"}
+{"/rva":568752,"/size":0,"/vaddr":6443019696,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_EnumDependentServicesW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTSignalSynchronizationObject2"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTWaitForIdle"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTGetDeviceState"}
@@ -233,7 +233,7 @@
 {"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"ext_ms_win_sensors_utilities_private_l1_1_1_PropKeyFindKeyGetPropVariant"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_setupapi_inf_l1_1_0_SetupGetLineTextW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_PifMgr_OpenProperties"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"ext_ms_win_shell_settingsync_l1_1_3_SettingSync_CreateDirectory"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"ext_ms_win_shell_settingsync_l1_1_3_SettingSync_CreateDirectory"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"ext_ms_win_wer_reporting_l1_1_1_WerStoreGetSizeOnDisk"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtClose"}
 {"/rva":568688,"/size":0,"/vaddr":6443019632,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanGetProfileMetaData"}

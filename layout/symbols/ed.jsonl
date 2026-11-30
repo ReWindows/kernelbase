@@ -3,7 +3,7 @@
 {"/rva":2127440,"/size":0,"/vaddr":6444578384,"@id":"??_C@_07HDLPGONC@MtxSame?$AA@"}
 {"/rva":2126064,"/size":0,"/vaddr":6444577008,"@id":"??_C@_08GGADNGGI@THCreate?$AA@"}
 {"/rva":2225208,"/size":0,"/vaddr":6444676152,"@id":"??_C@_09DIHAALNP@GetParent?$AA@"}
-{"/rva":1876456,"/size":0,"/vaddr":6444327400,"@id":"??_C@_0BA@FFJOJHPP@ShowOwnedPopups?$AA@"}
+{"/rva":1876472,"/size":0,"/vaddr":6444327416,"@id":"??_C@_0BA@FFJOJHPP@ShowOwnedPopups?$AA@"}
 {"/rva":2107440,"/size":0,"/vaddr":6444558384,"@id":"??_C@_0BA@HJPAFGLL@CopyPropVariant?$AA@"}
 {"/rva":2124544,"/size":0,"/vaddr":6444575488,"@id":"??_C@_0BA@JILGDMCN@NlaQueryNetData?$AA@"}
 {"/rva":2223392,"/size":0,"/vaddr":6444674336,"@id":"??_C@_0BA@NJHPKOLC@MapWindowPoints?$AA@"}
@@ -97,7 +97,7 @@
 {"/procedure_size":31,"/rva":1071488,"/size":31,"/vaddr":6443522432,"@id":"CfSetPinState"}
 {"/procedure_size":31,"/rva":1070080,"/size":31,"/vaddr":6443521024,"@id":"ClusterResourceControl"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"CoGetSystemWow64DirectoryW"}
-{"/rva":2339856,"/size":0,"/vaddr":6444790800,"@id":"CodeGenerationCapabilitySid"}
+{"/rva":2339960,"/size":0,"/vaddr":6444790904,"@id":"CodeGenerationCapabilitySid"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"CreateRectRgnIndirect"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"CryptXmlClose"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"DrtCreatePnrpBootstrapResolver"}
@@ -212,7 +212,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_ntuser_window_l1_1_4_WindowFromPoint"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_printer_winspool_l1_1_2_GetPrinterDriverDirectoryW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_printer_winspool_l1_1_3_EnumPrinterDriversW"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"ext_ms_win_rastlsext_eap_l1_1_0_RasTlsExt_SelectCertificate"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"ext_ms_win_rastlsext_eap_l1_1_0_RasTlsExt_SelectCertificate"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_rtcore_gdi_rgn_l1_1_0_CreatePolygonRgn"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardAccessStartedEvent"}
 {"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorGetPrxData"}

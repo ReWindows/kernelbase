@@ -122,7 +122,7 @@
 {"/procedure_size":15,"/rva":1071936,"/size":15,"/vaddr":6443522880,"@id":"MQBeginTransaction"}
 {"/procedure_size":6,"/rva":540384,"/size":6,"/vaddr":6442991328,"@id":"MesBufferHandleReset"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"PeerCollabEnumObjects"}
-{"/rva":2332952,"/size":0,"/vaddr":6444783896,"@id":"QueryCollected"}
+{"/rva":2332968,"/size":0,"/vaddr":6444783912,"@id":"QueryCollected"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"RasSetAutodialParamW"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"RemoveControlByHandle2"}
 {"/procedure_size":6,"/rva":540384,"/size":6,"/vaddr":6442991328,"@id":"RpcBindingFromStringBindingA"}

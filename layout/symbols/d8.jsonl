@@ -73,7 +73,7 @@
 {"/rva":2326488,"/size":0,"/vaddr":6444777432,"@id":"??_C@_1CO@GAAFCMOH@?$AAG?$AAe?$AAt?$AAS?$AAe?$AAr?$AAi?$AAa?$AAl?$AAi?$AAz?$AAe?$AAd?$AAA?$AAt?$AAo?$AAm?$AAB?$AAy?$AAt?$AAe?$AAs?$AA?$AA@"}
 {"/rva":1737128,"/size":0,"/vaddr":6444188072,"@id":"??_C@_1DC@MCADJDG@?$AAE?$AAn?$AAu?$AAm?$AAe?$AAr?$AAa?$AAt?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAA?$AAt?$AAo?$AAm?$AAV?$AAa?$AAl?$AAu?$AAe?$AAs?$AA?$AA@"}
 {"/rva":1907072,"/size":0,"/vaddr":6444358016,"@id":"??_C@_1FG@DEJDBHDJ@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?9?$AAp?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAt?$AAh?$AAr@"}
-{"/rva":2306416,"/size":0,"/vaddr":6444757360,"@id":"??_C@_1M@NDHMODJH@?$AAc?$AAo?$AAm?$AA9?$AA?4?$AA?$AA@"}
+{"/rva":2306384,"/size":0,"/vaddr":6444757328,"@id":"??_C@_1M@NDHMODJH@?$AAc?$AAo?$AAm?$AA9?$AA?4?$AA?$AA@"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"?ConnectAndAbortSession@Nfp@@YAXPEAUNFP_SESSION_INFO@@@Z"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"?GetSupportedBrowseTypes@@YA?AW4BrowseTypes@@XZ"}
 {"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"?KccExecuteTask@@YAKKPEAT__MIDL_drsuapi_0029@@@Z"}
@@ -146,8 +146,8 @@
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"WlanAllocateMemory"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WlanGetInterfaceCapability"}
 {"/rva":2520136,"/size":0,"/vaddr":6444971080,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkxdUwooUoryUlyquivUznwGEUkxdkOlyq@pcwum_lib"}
-{"/rva":2415888,"/size":0,"/vaddr":6444866832,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
-{"/rva":2416208,"/size":0,"/vaddr":6444867152,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_0_dll"}
+{"/rva":2415904,"/size":0,"/vaddr":6444866848,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/rva":2416224,"/size":0,"/vaddr":6444867168,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_0_dll"}
 {"/rva":1718648,"/size":0,"/vaddr":6444169592,"@id":"__imp_EventSetInformation"}
 {"/rva":1720728,"/size":0,"/vaddr":6444171672,"@id":"__imp_PssNtCaptureSnapshot"}
 {"/rva":1720736,"/size":0,"/vaddr":6444171680,"@id":"__imp_PssNtValidateDescriptor"}

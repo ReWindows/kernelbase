@@ -156,7 +156,7 @@
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WlanPrivateDeleteProfile"}
 {"/rva":1004188,"/size":180,"/vaddr":6443455132,"@id":"WriteConsoleInputInternal"}
 {"/procedure_size":6,"/rva":540256,"/size":6,"/vaddr":6442991200,"@id":"WsReadMessageStart"}
-{"/rva":2415440,"/size":0,"/vaddr":6444866384,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_file_l1_1_0_dll"}
+{"/rva":2415456,"/size":0,"/vaddr":6444866400,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_file_l1_1_0_dll"}
 {"/rva":1719616,"/size":0,"/vaddr":6444170560,"@id":"__imp_EtwEventUnregister"}
 {"/rva":1720416,"/size":0,"/vaddr":6444171360,"@id":"__imp_NtDeletePrivateNamespace"}
 {"/rva":1720600,"/size":0,"/vaddr":6444171544,"@id":"__imp_NtSetInformationProcess"}
@@ -186,7 +186,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_security_base_l1_2_1_AccessCheck"}
 {"/rva":568336,"/size":0,"/vaddr":6443019280,"@id":"api_ms_win_service_private_l1_1_5_UnsubscribeServiceChangeNotifications"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_service_winsvc_l1_2_0_QueryServiceConfigA"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_shcore_registry_l1_1_0_SHQueryValueExA"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_shcore_registry_l1_1_0_SHQueryValueExA"}
 {"/rva":568896,"/size":0,"/vaddr":6443019840,"@id":"api_ms_win_shcore_taskpool_l1_1_0_SHTaskPoolQueueTask"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_PathFileExistsDefExtW"}
 {"/rva":1163600,"/size":0,"/vaddr":6443614544,"@id":"c_PmapEntries_api_ms_win_rtcore_ntuser_clipboard_l1_1_0"}

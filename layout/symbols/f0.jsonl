@@ -3,7 +3,7 @@
 {"/rva":1828016,"/size":0,"/vaddr":6444278960,"@id":"??_C@_0BA@NPDNLMO@MessageBeepStub?$AA@"}
 {"/rva":2263040,"/size":0,"/vaddr":6444713984,"@id":"??_C@_0BB@FCAJPGB@SetUserLanguages?$AA@"}
 {"/rva":2202048,"/size":0,"/vaddr":6444652992,"@id":"??_C@_0BB@JHOBDEPI@SpInfLoadInfFile?$AA@"}
-{"/rva":2340160,"/size":0,"/vaddr":6444791104,"@id":"??_C@_0BB@KEJJOLCH@DBWIN_DATA_READY?$AA@"}
+{"/rva":2340216,"/size":0,"/vaddr":6444791160,"@id":"??_C@_0BB@KEJJOLCH@DBWIN_DATA_READY?$AA@"}
 {"/rva":2219088,"/size":0,"/vaddr":6444670032,"@id":"??_C@_0BC@DKNBNNMA@IEZoneCheckHostEx?$AA@"}
 {"/rva":2150096,"/size":0,"/vaddr":6444601040,"@id":"??_C@_0BC@KCKIPKMD@PhoneFreeCallInfo?$AA@"}
 {"/rva":2016512,"/size":0,"/vaddr":6444467456,"@id":"??_C@_0BC@MHBBGMKE@SystemFunction040?$AA@"}
@@ -26,7 +26,7 @@
 {"/rva":2063720,"/size":0,"/vaddr":6444514664,"@id":"??_C@_0BJ@JEMLFHLP@FwOpenOfflinePolicyStore?$AA@"}
 {"/rva":2037280,"/size":0,"/vaddr":6444488224,"@id":"??_C@_0BJ@MMGOADEK@NotifyAccessibilityEvent?$AA@"}
 {"/rva":2019096,"/size":0,"/vaddr":6444470040,"@id":"??_C@_0BK@CNIHGMN@NgcCancelPendingUIRequest?$AA@"}
-{"/rva":1877552,"/size":0,"/vaddr":6444328496,"@id":"??_C@_0BK@CPJFFPE@HPALETTE_UserUnmarshalExt?$AA@"}
+{"/rva":1877824,"/size":0,"/vaddr":6444328768,"@id":"??_C@_0BK@CPJFFPE@HPALETTE_UserUnmarshalExt?$AA@"}
 {"/rva":2278368,"/size":0,"/vaddr":6444729312,"@id":"??_C@_0BK@EBIIMJLO@WinStationGetAllSessionsW?$AA@"}
 {"/rva":1849368,"/size":0,"/vaddr":6444300312,"@id":"??_C@_0BK@FGHKOFBE@NtGdiEngStrokeAndFillPath?$AA@"}
 {"/rva":2087280,"/size":0,"/vaddr":6444538224,"@id":"??_C@_0BL@JBEPPLLH@GetMulticastIpAddressTable?$AA@"}
@@ -49,7 +49,7 @@
 {"/rva":1958824,"/size":0,"/vaddr":6444409768,"@id":"??_C@_0CF@KIIMCBCD@ext?9ms?9win?9devmgmt?9policy?9l1?91?91@"}
 {"/rva":1885528,"/size":0,"/vaddr":6444336472,"@id":"??_C@_0CL@JCOLJLBA@CredUIInternalCmdLinePromptForCr@"}
 {"/rva":2253552,"/size":0,"/vaddr":6444704496,"@id":"??_C@_0DB@FIKIIMB@IWICImagingFactory_CreateDecoder@"}
-{"/rva":2332048,"/size":0,"/vaddr":6444782992,"@id":"??_C@_0DG@IFMHAFA@onecore?2base?2appmodel?2trust?2trus@"}
+{"/rva":2332064,"/size":0,"/vaddr":6444783008,"@id":"??_C@_0DG@IFMHAFA@onecore?2base?2appmodel?2trust?2trus@"}
 {"/rva":2081808,"/size":0,"/vaddr":6444532752,"@id":"??_C@_0L@HJALBFBL@HttpAddUrl?$AA@"}
 {"/rva":1968704,"/size":0,"/vaddr":6444419648,"@id":"??_C@_0L@IEHBNMO@catsrv?4dll?$AA@"}
 {"/rva":2303384,"/size":0,"/vaddr":6444754328,"@id":"??_C@_0L@KNAOONPE@CloseTrace?$AA@"}
@@ -66,7 +66,7 @@
 {"/rva":2039448,"/size":0,"/vaddr":6444490392,"@id":"??_C@_0P@OJOEFPMG@DrawGadgetTree?$AA@"}
 {"/rva":2318512,"/size":0,"/vaddr":6444769456,"@id":"??_C@_15IOIEFCBI@?$BEU?$BE?$AD?$AA?$AA@"}
 {"/rva":1907216,"/size":0,"/vaddr":6444358160,"@id":"??_C@_1GE@MIMKOJDG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAx?$AAd?$AAe?$AAp?$AAl?$AAo?$AAy?$AAm?$AAe?$AAn?$AAt?$AAc?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?9@"}
-{"/rva":2306496,"/size":0,"/vaddr":6444757440,"@id":"??_C@_1M@COLDONPD@?$AAl?$AAp?$AAt?$AA7?$AA?4?$AA?$AA@"}
+{"/rva":2306528,"/size":0,"/vaddr":6444757472,"@id":"??_C@_1M@COLDONPD@?$AAl?$AAp?$AAt?$AA7?$AA?4?$AA?$AA@"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPCreateUserInternal@@YAJPEAPEAXPEAPEAPEAX@Z"}
 {"/rva":869956,"/size":220,"/vaddr":6443320900,"@id":"?StringCchCopyNExA@@YAJPEAD_KPEBD1PEAPEADPEA_KK@Z"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?TpmCertSetHealthForceRetrieve@@YAJHPEAG@Z"}
@@ -152,7 +152,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_kernel32_legacy_l1_1_3_PowerSetRequest"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_kernel32_legacy_l1_1_4_SetTermsrvAppInstallMode"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_kernel32_private_l1_1_1_EnumerateLocalComputerNamesW"}
-{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredReadDomainCredentialsA"}
+{"/rva":568752,"/size":0,"/vaddr":6443019696,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredReadDomainCredentialsA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_GlobalUnlock"}
 {"/rva":568816,"/size":0,"/vaddr":6443019760,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoFreeUnusedLibraries"}
 {"/rva":568816,"/size":0,"/vaddr":6443019760,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_IUnknown_AtomicRelease"}

@@ -62,9 +62,9 @@
 {"/rva":2318360,"/size":0,"/vaddr":6444769304,"@id":"??_C@_15CBNNAAKH@?$AP?$FL?$AP?$LH?$AA?$AA@"}
 {"/rva":2318832,"/size":0,"/vaddr":6444769776,"@id":"??_C@_15FJPJLDKN@?$AAo?$AAV?$AA?$AA@"}
 {"/rva":1909528,"/size":0,"/vaddr":6444360472,"@id":"??_C@_1BM@HIGCCDAK@?$AAk?$AA0?$AA?9?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?9?$AAU?$AAS?$AA?$AA@"}
-{"/rva":2330608,"/size":0,"/vaddr":6444781552,"@id":"??_C@_1CA@EEKMHEGJ@?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?$AA@"}
+{"/rva":2330552,"/size":0,"/vaddr":6444781496,"@id":"??_C@_1CA@EEKMHEGJ@?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?$AA@"}
 {"/rva":1744376,"/size":0,"/vaddr":6444195320,"@id":"??_C@_1CI@LGLPIKNJ@?$AA?2?$AAN?$AAl?$AAs?$AA?2?$AAE?$AAx?$AAt?$AAe?$AAn?$AAd?$AAe?$AAd?$AAL?$AAo?$AAc?$AAa?$AAl?$AAe?$AA?$AA@"}
-{"/rva":2306544,"/size":0,"/vaddr":6444757488,"@id":"??_C@_1M@NPOFFPCG@?$AAl?$AAp?$AAt?$AA8?$AA?4?$AA?$AA@"}
+{"/rva":2306512,"/size":0,"/vaddr":6444757456,"@id":"??_C@_1M@NPOFFPCG@?$AAl?$AAp?$AAt?$AA8?$AA?4?$AA?$AA@"}
 {"/rva":907752,"/size":200,"/vaddr":6443358696,"@id":"?EnsureCapacity@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K@Z"}
 {"/rva":139488,"/size":0,"/vaddr":6442590432,"@id":"?Open@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z"}
 {"/rva":120164,"/size":104,"/vaddr":6442571108,"@id":"?StrCopyOutW@@YAJPEBGPEAGPEAK@Z"}
@@ -155,7 +155,7 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_kernel32_legacy_l1_1_2_BackupRead"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_kernel32_legacy_l1_1_5_AddLocalAlternateComputerNameW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_core_shlwapi_obsolete_l1_2_0_StrCmpNCW"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHDeleteKeyA"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHDeleteKeyA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTQueryAdapterInfo"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTSharedPrimaryLockNotification"}
 {"/rva":568928,"/size":0,"/vaddr":6443019872,"@id":"api_ms_win_mm_joystick_l1_1_0_joyGetDevCapsA"}

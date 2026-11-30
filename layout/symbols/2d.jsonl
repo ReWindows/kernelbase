@@ -55,7 +55,7 @@
 {"/rva":1970728,"/size":0,"/vaddr":6444421672,"@id":"??_C@_0CG@JNBGIHCJ@api?9ms?9win?9service?9private?9l1?92?9@"}
 {"/rva":1971872,"/size":0,"/vaddr":6444422816,"@id":"??_C@_0CJ@CMNNPAJI@api?9ms?9win?9security?9lsalookup?9l2@"}
 {"/rva":2104144,"/size":0,"/vaddr":6444555088,"@id":"??_C@_0CL@JBAAOBCN@MFCreateVideoMediaTypeFromVideoI@"}
-{"/rva":2338688,"/size":0,"/vaddr":6444789632,"@id":"??_C@_0DK@COLMECK@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5re@"}
+{"/rva":2338720,"/size":0,"/vaddr":6444789664,"@id":"??_C@_0DK@COLMECK@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5re@"}
 {"/rva":2327696,"/size":0,"/vaddr":6444778640,"@id":"??_C@_0EF@KHPLAKCE@onecore?2base?2appmodel?2statemanag@"}
 {"/rva":1986488,"/size":0,"/vaddr":6444437432,"@id":"??_C@_0L@FDEDPFOG@OpenTraceW?$AA@"}
 {"/rva":2125136,"/size":0,"/vaddr":6444576080,"@id":"??_C@_0L@HJJOGNAP@IdnToAscii?$AA@"}
@@ -168,7 +168,7 @@
 {"/rva":568448,"/size":0,"/vaddr":6443019392,"@id":"api_ms_win_core_psm_plm_l1_2_0_PsmQueryTaskCompletionInformation"}
 {"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsConcatString"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_deprecated_apis_advapi_l1_1_0_RegDeleteKeyW"}
-{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredProtectA"}
+{"/rva":568752,"/size":0,"/vaddr":6443019696,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredProtectA"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_GetComputerNameW"}
 {"/rva":568304,"/size":0,"/vaddr":6443019248,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_IStream_WriteStr"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTSetQueuedLimit"}
@@ -254,4 +254,4 @@
 {"/rva":1932568,"/size":0,"/vaddr":6444383512,"@id":"iCountry_buffer"}
 {"/rva":1932640,"/size":0,"/vaddr":6444383584,"@id":"iDigits_buffer"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_str_value"}
-{"/rva":2423568,"/size":0,"/vaddr":6444874512,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":2423584,"/size":0,"/vaddr":6444874528,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLB"}

@@ -62,7 +62,7 @@
 {"/rva":2069632,"/size":0,"/vaddr":6444520576,"@id":"??_C@_0CE@MADLHLEG@FaxGetActivityLoggingConfigurati@"}
 {"/rva":2286048,"/size":0,"/vaddr":6444736992,"@id":"??_C@_0CF@EJIEFCFH@WFDPairWithDeviceAndOpenSessionE@"}
 {"/rva":2003280,"/size":0,"/vaddr":6444454224,"@id":"??_C@_0CG@LIPJNICI@CDPCreateDedupedDeviceQueryParam@"}
-{"/rva":2339496,"/size":0,"/vaddr":6444790440,"@id":"??_C@_0CH@EOLLNCHB@minkernel?2console?2client?2winconp@"}
+{"/rva":2339728,"/size":0,"/vaddr":6444790672,"@id":"??_C@_0CH@EOLLNCHB@minkernel?2console?2client?2winconp@"}
 {"/rva":1944192,"/size":0,"/vaddr":6444395136,"@id":"??_C@_0CI@ILBJHNFK@ext?9ms?9win?9security?9winscard?9l1?9@"}
 {"/rva":2090584,"/size":0,"/vaddr":6444541528,"@id":"??_C@_0CJ@CJHBHDLP@KerbClientVerifyEncryptedChallen@"}
 {"/rva":1970024,"/size":0,"/vaddr":6444420968,"@id":"??_C@_0CJ@LNDIOEEF@api?9ms?9win?9shell?9associations?9l1@"}
@@ -112,7 +112,7 @@
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"IsAccelerator"}
 {"/rva":565804,"/size":0,"/vaddr":6443016748,"@id":"IsRefreshPolicyInternalWorkerPresent"}
 {"/rva":565804,"/size":0,"/vaddr":6443016748,"@id":"IsRsopLoggingEnabledInternalWorkerPresent"}
-{"/rva":2464741,"/size":0,"/vaddr":6444915685,"@id":"IsThreadpoolTimerSet"}
+{"/rva":2464757,"/size":0,"/vaddr":6444915701,"@id":"IsThreadpoolTimerSet"}
 {"/rva":367536,"/size":192,"/vaddr":6442818480,"@id":"K32GetModuleInformation"}
 {"/procedure_size":52,"/rva":1070592,"/size":52,"/vaddr":6443521536,"@id":"LookupAccountSidW"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"LsarLookupSids"}
@@ -233,4 +233,4 @@
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetSessionPublicKeyParameters"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaHasInternalDevkitCapabilityCert"}
 {"/rva":1932256,"/size":0,"/vaddr":6444383200,"@id":"sMonDecimalSep_buffer"}
-{"/rva":2424192,"/size":0,"/vaddr":6444875136,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":2424208,"/size":0,"/vaddr":6444875152,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLB"}

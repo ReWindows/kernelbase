@@ -9,7 +9,7 @@
 {"/rva":2221936,"/size":0,"/vaddr":6444672880,"@id":"??_C@_0BB@EFKILFBP@SetGestureConfig?$AA@"}
 {"/rva":1877304,"/size":0,"/vaddr":6444328248,"@id":"??_C@_0BB@HJHIEEBO@SQLSetStmtOption?$AA@"}
 {"/rva":1866920,"/size":0,"/vaddr":6444317864,"@id":"??_C@_0BB@LJGMMLEC@acmStreamMessage?$AA@"}
-{"/rva":1877608,"/size":0,"/vaddr":6444328552,"@id":"??_C@_0BB@ODJHJBLP@HWND_UserFreeExt?$AA@"}
+{"/rva":1877880,"/size":0,"/vaddr":6444328824,"@id":"??_C@_0BB@ODJHJBLP@HWND_UserFreeExt?$AA@"}
 {"/rva":2132000,"/size":0,"/vaddr":6444582944,"@id":"??_C@_0BB@ONOIFAJP@DsAddSidHistoryW?$AA@"}
 {"/rva":2055008,"/size":0,"/vaddr":6444505952,"@id":"??_C@_0BB@PNPJPCNK@FwMergeAddresses?$AA@"}
 {"/rva":2208656,"/size":0,"/vaddr":6444659600,"@id":"??_C@_0BC@CGDJNHHK@Tbsi_Get_TCG_Logs?$AA@"}
@@ -37,7 +37,7 @@
 {"/rva":1886184,"/size":0,"/vaddr":6444337128,"@id":"??_C@_0BH@DBAHOMFO@EdpPlatform_ShowDialog?$AA@"}
 {"/rva":2239600,"/size":0,"/vaddr":6444690544,"@id":"??_C@_0BH@IHBAFKGM@WcmSetProxyInformation?$AA@"}
 {"/rva":2165312,"/size":0,"/vaddr":6444616256,"@id":"??_C@_0BJ@CIAIJFNM@RasCreatePhonebookEntryA?$AA@"}
-{"/rva":2307768,"/size":0,"/vaddr":6444758712,"@id":"??_C@_0BJ@FHEKHAML@FreeDeviceClaimsResponse?$AA@"}
+{"/rva":2307800,"/size":0,"/vaddr":6444758744,"@id":"??_C@_0BJ@FHEKHAML@FreeDeviceClaimsResponse?$AA@"}
 {"/rva":2160520,"/size":0,"/vaddr":6444611464,"@id":"??_C@_0BJ@FIBODEOF@PSGetPropertyDescription?$AA@"}
 {"/rva":2215224,"/size":0,"/vaddr":6444666168,"@id":"??_C@_0BJ@GJEFKENH@EnableTimeZoneAutoUpdate?$AA@"}
 {"/rva":1823560,"/size":0,"/vaddr":6444274504,"@id":"??_C@_0BJ@IKBMAPPB@BluetoothFindNextService?$AA@"}
@@ -76,7 +76,7 @@
 {"/rva":2046640,"/size":0,"/vaddr":6444497584,"@id":"??_C@_0P@OACIFCJF@JetTruncateLog?$AA@"}
 {"/rva":2318004,"/size":0,"/vaddr":6444768948,"@id":"??_C@_15CGPDCPJK@?$AAA?$AAE?$AA?$AA@"}
 {"/rva":2320512,"/size":0,"/vaddr":6444771456,"@id":"??_C@_15PKONCJII@?$AGF?$AGI?$AA?$AA@"}
-{"/rva":2341888,"/size":0,"/vaddr":6444792832,"@id":"??_C@_1DG@NGKIBMLA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?$AA@"}
+{"/rva":2341920,"/size":0,"/vaddr":6444792864,"@id":"??_C@_1DG@NGKIBMLA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?$AA@"}
 {"/rva":1740560,"/size":0,"/vaddr":6444191504,"@id":"??_C@_1JG@LGAJCCDM@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPCreateResource@@YAJPEAD00PEAPEADGPEAPEAPEAX@Z"}
 {"/rva":95468,"/size":0,"/vaddr":6442546412,"@id":"?GetSubfolderPath@StateSpace@@AEAAJPEAUBucketRootPath@1@PEBGIPEAGPEAI@Z"}
@@ -185,7 +185,7 @@
 {"/rva":1155408,"/size":0,"/vaddr":6443606352,"@id":"c_PmapEntries_api_ms_win_gaming_expandedresources_l1_1_0"}
 {"/rva":1241456,"/size":0,"/vaddr":6443692400,"@id":"c_PmapEntries_ext_ms_win_domainjoin_netjoin_l1_1_0"}
 {"/rva":1250864,"/size":0,"/vaddr":6443701808,"@id":"c_PmapEntries_ext_ms_win_gdi_draw_l1_1_2"}
-{"/rva":1134816,"/size":0,"/vaddr":6443585760,"@id":"c_Pmap_api_ms_win_core_windowserrorreporting_l1_1_0"}
+{"/rva":1134624,"/size":0,"/vaddr":6443585568,"@id":"c_Pmap_api_ms_win_core_windowserrorreporting_l1_1_0"}
 {"/rva":1460040,"/size":0,"/vaddr":6443910984,"@id":"c_Pmap_fwbase"}
 {"/rva":1456184,"/size":0,"/vaddr":6443907128,"@id":"c_Pmap_srvcli"}
 {"/rva":568688,"/size":0,"/vaddr":6443019632,"@id":"ext_ms_net_vpn_soh_l1_1_0_VpnWscFreeProductInfo"}

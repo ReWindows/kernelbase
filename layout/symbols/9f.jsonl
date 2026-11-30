@@ -120,7 +120,7 @@
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"GetProfilesDirectoryW"}
 {"/rva":258496,"/size":688,"/vaddr":6442709440,"@id":"GetStringTableEntry"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"GetThemeDocumentationProperty"}
-{"/rva":2461432,"/size":0,"/vaddr":6444912376,"@id":"GetTraceEnableFlags#1"}
+{"/rva":2461448,"/size":0,"/vaddr":6444912392,"@id":"GetTraceEnableFlags#1"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"HNetCfgGetPrivateIndex"}
 {"/rva":538544,"/size":0,"/vaddr":6442989488,"@id":"HamConnectForDebugging"}
 {"/rva":538544,"/size":0,"/vaddr":6442989488,"@id":"HamDisconnectForSessionState"}
@@ -195,11 +195,11 @@
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_service_core_l1_1_3_GetServiceKeyNameW"}
 {"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"api_ms_win_service_management_l1_1_0_ControlServiceExW"}
 {"/rva":568336,"/size":0,"/vaddr":6443019280,"@id":"api_ms_win_service_private_l1_2_0_UnsubscribeServiceChangeNotifications"}
-{"/rva":568784,"/size":0,"/vaddr":6443019728,"@id":"api_ms_win_shcore_registry_l1_1_1_SHSetValueW"}
+{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"api_ms_win_shcore_registry_l1_1_1_SHSetValueW"}
 {"/rva":1093184,"/size":0,"/vaddr":6443544128,"@id":"c_PmapEntries_api_ms_win_appmodel_runtime_l1_1_2"}
 {"/rva":1231024,"/size":0,"/vaddr":6443681968,"@id":"c_PmapEntries_ext_ms_win_core_app_package_registration_l1_1_1"}
 {"/rva":1234240,"/size":0,"/vaddr":6443685184,"@id":"c_PmapEntries_ext_ms_win_core_stateseparationext_l1_1_0"}
-{"/rva":1234560,"/size":0,"/vaddr":6443685504,"@id":"c_PmapEntries_ext_ms_win_core_winrt_remote_l1_1_0"}
+{"/rva":1234544,"/size":0,"/vaddr":6443685488,"@id":"c_PmapEntries_ext_ms_win_core_winrt_remote_l1_1_0"}
 {"/rva":1381360,"/size":0,"/vaddr":6443832304,"@id":"c_PmapEntries_ext_ms_win_security_winscard_l1_1_0"}
 {"/rva":1595520,"/size":0,"/vaddr":6444046464,"@id":"c_PmapEntries_policymanagerprecheck"}
 {"/rva":1378976,"/size":0,"/vaddr":6443829920,"@id":"c_Pmap_ext_ms_win_security_credui_internal_l1_1_0"}
