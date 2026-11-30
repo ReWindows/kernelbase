@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":474608,"/size":10,"@id":"?GetAutoUpdatePolicy@@YAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474624,"/size":10,"@id":"?GetAutoUpdatePolicy@@YAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161328,"/size":140,"@id":"?OpenProcess@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":855600,"/size":364,"@id":"?PackageNameAndPublisherIdFromFamilyName@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":875652,"/size":152,"@id":"?ReportFailure_GetLastErrorHrMsg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@1PEAD@Z"}
