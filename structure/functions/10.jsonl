@@ -18,6 +18,7 @@
 {"@id":"GetWsChanges","symbol_ids":["GetWsChanges","K32GetWsChanges"]}
 {"@id":"PSFormatDateTimeW","symbol_ids":["PSFormatDateTimeW"]}
 {"@id":"PathRenameExtensionA","symbol_ids":["PathRenameExtensionA"]}
+{"@id":"RtlStringCchLengthW","symbol_ids":["RtlStringCchLengthW"]}
 {"@id":"TryCreatePackageDependency","symbol_ids":["TryCreatePackageDependency"]}
 {"@id":"UnregisterGPNotificationInternal","symbol_ids":["UnregisterGPNotificationInternal"]}
 {"@id":"VerifyPackageRelativeApplicationIdA","symbol_ids":["VerifyPackageRelativeApplicationIdA"]}

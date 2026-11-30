@@ -13,6 +13,7 @@
 {"@id":"?subscribe_changes@registry_store@fc@@QEAAPEAU__FC_CHANGES_SUBSCRIPTION__@2@P6AXPEAXAEBV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z0@Z","symbol_ids":["?subscribe_changes@registry_store@fc@@QEAAPEAU__FC_CHANGES_SUBSCRIPTION__@2@P6AXPEAXAEBV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z0@Z"]}
 {"@id":"AppContainerLookupDisplayNameMrtReference","symbol_ids":["AppContainerLookupDisplayNameMrtReference"]}
 {"@id":"BasepAdjustObjectAttributesForPrivateNamespace","symbol_ids":["BasepAdjustObjectAttributesForPrivateNamespace"]}
+{"@id":"BasepOpenParentDirectoryNoRedirection","symbol_ids":["BasepOpenParentDirectoryNoRedirection"]}
 {"@id":"CreateTimerQueue","symbol_ids":["CreateTimerQueue"]}
 {"@id":"CryptEnumProvidersA","symbol_ids":["CryptEnumProvidersA","CryptEnumProvidersW"]}
 {"@id":"EnumProcessModulesInternal","symbol_ids":["EnumProcessModulesInternal"]}

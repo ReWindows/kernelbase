@@ -10,12 +10,14 @@
 {"@id":"?write_minmax@json_writer@details@fc_tson@@UEAAJPEBDNN@Z","symbol_ids":["?write_minmax@json_writer@details@fc_tson@@UEAAJPEBDNN@Z"]}
 {"@id":"BasepCopyEncryptionIfNeeded$fin$0","symbol_ids":["BasepCopyEncryptionIfNeeded$fin$0"]}
 {"@id":"CharPrevW","symbol_ids":["CharPrevW"]}
+{"@id":"CreateFile3","symbol_ids":["CreateFile3"]}
 {"@id":"EnumCalendarInfoExEx","symbol_ids":["EnumCalendarInfoExEx"]}
 {"@id":"GetExitCodeThread","symbol_ids":["GetExitCodeThread"]}
 {"@id":"MsiDatabaseIsTablePersistentW","symbol_ids":["MsiDatabaseIsTablePersistentW","ReportFault","_DelayLoadHandler_VarCmp"]}
 {"@id":"PerfpFindQueryItemInstance","symbol_ids":["PerfpFindQueryItemInstance"]}
 {"@id":"PerfpRegisterCounterSet","symbol_ids":["PerfpRegisterCounterSet"]}
 {"@id":"RasGetErrorStringEx","symbol_ids":["RasGetErrorStringEx","TracePrintfExA"]}
+{"@id":"RtlUnicodeStringValidateSrcWorker","symbol_ids":["RtlUnicodeStringValidateSrcWorker"]}
 {"@id":"SHRegSetUSValueA","symbol_ids":["SHRegSetUSValueA"]}
 {"@id":"SetThreadToken","symbol_ids":["SetThreadToken"]}
 {"@id":"StrStrIA","symbol_ids":["StrStrIA"]}

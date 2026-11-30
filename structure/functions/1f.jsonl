@@ -3,6 +3,7 @@
 {"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z","symbol_ids":["?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z"]}
 {"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z","symbol_ids":["?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"]}
 {"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"]}
 {"@id":"?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z","AppContainerRegistration::LookupDisplayName"]}
 {"@id":"DnsGetNetworkServers","symbol_ids":["DnsGetNetworkServers","DnsGetZtTrustedCa","DnsSetZtSettings","DnsSetZtTrustedCa","LocalOpenDynData","RegLoadMUIStringA","SfpDeleteCatalog","SfpInstallCatalog"]}

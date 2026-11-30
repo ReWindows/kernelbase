@@ -7,6 +7,7 @@
 {"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@ByteBuffer@Common@@QEAAJK@Z"]}
 {"@id":"?WilApiImpl_RecordFeatureError@details@wil@@YAXIPEBUFEATURE_ERROR@@@Z","symbol_ids":["?WilApiImpl_RecordFeatureError@details@wil@@YAXIPEBUFEATURE_ERROR@@@Z"]}
 {"@id":"?query_config@?$config_api@Vregistry_store@fc@@@fc@@QEAAJIW4__FC_Query_Flags@@PEAU__FC_Config_Info@@@Z","symbol_ids":["?query_config@?$config_api@Vregistry_store@fc@@@fc@@QEAAJIW4__FC_Query_Flags@@PEAU__FC_Config_Info@@@Z"]}
+{"@id":"AddDependencyToProcessPackageGraph_IsBetterMatch","symbol_ids":["AddDependencyToProcessPackageGraph_IsBetterMatch"]}
 {"@id":"AppXGetApplicationData","symbol_ids":["AppXGetApplicationData"]}
 {"@id":"CreateFileDowngrade_Win7","symbol_ids":["CreateFileDowngrade_Win7"]}
 {"@id":"DbgPrintf","symbol_ids":["DbgPrintf","DbgPrintfW","ExistsExtKey"]}

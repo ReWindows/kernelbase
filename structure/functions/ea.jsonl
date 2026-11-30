@@ -12,6 +12,7 @@
 {"@id":"GetPackageApplicationProperty","symbol_ids":["GetPackageApplicationProperty"]}
 {"@id":"GetQueuedCompletionStatusEx$fin$0","symbol_ids":["GetQueuedCompletionStatusEx$fin$0"]}
 {"@id":"K32GetModuleBaseNameA","symbol_ids":["K32GetModuleBaseNameA"]}
+{"@id":"RemoveDirectory2W","symbol_ids":["RemoveDirectory2W"]}
 {"@id":"RtlStringCbPrintfExW","symbol_ids":["RtlStringCbPrintfExW"]}
 {"@id":"SetProcessValidCallTargets","symbol_ids":["SetProcessValidCallTargets"]}
 {"@id":"StringCopyWorkerA","symbol_ids":["StringCopyWorkerA"]}

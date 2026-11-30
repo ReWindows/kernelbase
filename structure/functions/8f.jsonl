@@ -28,3 +28,4 @@
 {"@id":"_tlgKeywordOn","symbol_ids":["_tlgKeywordOn"]}
 {"@id":"memcpy_s#1","symbol_ids":["memcpy_s"]}
 {"@id":"wil::ThreadFailureCallback<<lambda_2c555f67b35a0321c4dde4c05a171693> >","symbol_ids":["wil::ThreadFailureCallback<<lambda_2c555f67b35a0321c4dde4c05a171693> >"]}
+{"@id":"wil::details::lambda_call<<lambda_41f027b03946f98a4e73c8489a48a37b> >::~lambda_call<<lambda_41f027b03946f98a4e73c8489a48a37b> >","symbol_ids":["wil::details::lambda_call<<lambda_41f027b03946f98a4e73c8489a48a37b> >::~lambda_call<<lambda_41f027b03946f98a4e73c8489a48a37b> >"]}

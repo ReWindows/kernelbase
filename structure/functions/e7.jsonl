@@ -20,3 +20,4 @@
 {"@id":"ReleaseSemaphore","symbol_ids":["ReleaseSemaphore"]}
 {"@id":"UnmapViewOfFile","symbol_ids":["UnmapViewOfFile"]}
 {"@id":"WerRegisterCustomMetadata","symbol_ids":["WerRegisterCustomMetadata"]}
+{"@id":"__imp_load_MsixAppxAllUserStoreIsInboxPackage","symbol_ids":["__imp_load_MsixAppxAllUserStoreIsInboxPackage"]}

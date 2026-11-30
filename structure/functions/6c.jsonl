@@ -21,6 +21,7 @@
 {"@id":"PSPropertyBag_ReadPropertyKey","symbol_ids":["PSPropertyBag_ReadPropertyKey"]}
 {"@id":"PsspMapNtProcessPriorityClassToWin32","symbol_ids":["PsspMapNtProcessPriorityClassToWin32"]}
 {"@id":"ReleaseStateLock","symbol_ids":["ReleaseStateLock"]}
+{"@id":"RtlStringCbCopyUnicodeString","symbol_ids":["RtlStringCbCopyUnicodeString"]}
 {"@id":"SHRegEnumUSKeyA","symbol_ids":["SHRegEnumUSKeyA"]}
 {"@id":"ValStateRelease","symbol_ids":["ValStateRelease"]}
 {"@id":"__imp_load_BaseInitAppcompatCacheSupportWorker","symbol_ids":["__imp_load_BaseInitAppcompatCacheSupportWorker"]}
