@@ -3,14 +3,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":382108,"/size":92,"@id":"BasepGetNameFromReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382200,"/size":456,"@id":"BasepGetValueFromReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445088,"/size":48,"@id":"CreateSemaphoreW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845616,"/size":19,"@id":"CreateSnippet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845520,"/size":19,"@id":"CreateSnippet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368900,"/size":272,"@id":"EnumStateCompareSubtrees"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516288,"/size":10,"@id":"FwpmSystemPortsGet0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514128,"/size":10,"@id":"FwpmSystemPortsGet0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691072,"/size":912,"@id":"GetMBCompMB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390704,"/size":176,"@id":"GetStdHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455024,"/size":48,"@id":"HeapDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436432,"/size":48,"@id":"NeedCurrentDirectoryForExePathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516384,"/size":10,"@id":"NetpLsaOpenSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514320,"/size":10,"@id":"NetpLsaOpenSecret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453712,"/size":32,"@id":"PathCchAddBackslash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486672,"/size":44,"@id":"PerfpFindQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523583,"/size":65,"@id":"QueryDosDeviceW$fin$0"}

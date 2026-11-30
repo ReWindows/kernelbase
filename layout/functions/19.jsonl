@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":60436,"/size":60,"@id":"?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514560,"/size":6,"@id":"?CancelProcessEapAuthPacket@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514608,"/size":6,"@id":"?CancelProcessEapAuthPacket@@YAKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455268,"/size":92,"@id":"?IsProtectedProcess@@YAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210708,"/size":44,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140576,"/size":135,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116032,"/size":400,"@id":"ConsoleCommitState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841872,"/size":15,"@id":"D3D10CreateDevice1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841856,"/size":15,"@id":"D3D10CreateDevice1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267172,"/size":252,"@id":"GetDateFormatInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733712,"/size":304,"@id":"GetRegistryExtensionFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":812336,"/size":96,"@id":"GetThreadIdealProcessorEx"}

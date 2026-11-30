@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":414088,"/size":88,"@id":"BasepCreateDefaultTimerQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375804,"/size":228,"@id":"BasepFillUEFInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851104,"/size":17,"@id":"BrandingLoadString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851200,"/size":17,"@id":"BrandingLoadString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520736,"/size":140,"@id":"CopyOffloadGetVolumeName$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517647,"/size":90,"@id":"CreateProcessInternalW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366716,"/size":220,"@id":"EnumTableClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409548,"/size":100,"@id":"GetKeyPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514576,"/size":10,"@id":"MFCreateProtectedEnvironmentAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514624,"/size":10,"@id":"MFCreateProtectedEnvironmentAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671808,"/size":720,"@id":"NlsUpdateLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257556,"/size":172,"@id":"OpenRegistryInternationalKeyWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433768,"/size":312,"@id":"PerfpCreateProvider"}

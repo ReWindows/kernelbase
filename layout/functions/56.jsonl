@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":80720,"/size":147,"@id":"?IsStringProhibitedStartsWith@ReservedForLocalUse@@YA_NIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44848,"/size":128,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78704,"/size":92,"@id":"?VerifyPackageFullName@Internal@ARI@@YAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841600,"/size":32,"@id":"CGMIsAdministrator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841648,"/size":32,"@id":"CGMIsAdministrator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392352,"/size":240,"@id":"CharUpperBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648352,"/size":3392,"@id":"CreateDirectoryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358928,"/size":336,"@id":"CreateEventW"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":757068,"/size":280,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217952,"/size":140,"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842192,"/size":15,"@id":"ADsGetObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842208,"/size":15,"@id":"ADsGetObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839012,"/size":456,"@id":"BaseRegSaveKeyExInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275604,"/size":204,"@id":"BasepGetObjectNTName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63472,"/size":64,"@id":"CloseState"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":128960,"/size":524,"@id":"InsertSortHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282592,"/size":48,"@id":"MoveFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439776,"/size":64,"@id":"PathIsUNCServerShareW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516064,"/size":10,"@id":"PropVariantToBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516144,"/size":10,"@id":"PropVariantToBSTR"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465648,"/size":80,"@id":"VirtualLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506512,"/size":32,"@id":"__imp_load_SHCoCreateInstanceWorker"}
