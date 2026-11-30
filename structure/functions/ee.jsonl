@@ -37,6 +37,7 @@
 {"@id":"DnsQueryConfigAllocEx","symbol_ids":["DnsQueryConfigAllocEx"]}
 {"@id":"DriverStoreFindW","symbol_ids":["DriverStoreFindW"]}
 {"@id":"DwmpCreateSharedMultiWindowVisual","symbol_ids":["DwmpCreateSharedMultiWindowVisual"]}
+{"@id":"EXPERIMENTAL_WebAuthNPluginAddAuthenticator","symbol_ids":["EXPERIMENTAL_WebAuthNPluginAddAuthenticator"]}
 {"@id":"EapHostPeerGetMethods","symbol_ids":["EapHostPeerGetMethods"]}
 {"@id":"EventAccessControl","symbol_ids":["EventAccessControl"]}
 {"@id":"FaxEnumJobsA","symbol_ids":["FaxEnumJobsA"]}

@@ -50,8 +50,6 @@
 {"@id":"WNetFormatNetworkNameW","symbol_ids":["WNetFormatNetworkNameW"]}
 {"@id":"WNetGetResourceInformationW","symbol_ids":["WNetGetResourceInformationW"]}
 {"@id":"WTSGetChildSessionId","symbol_ids":["WTSGetChildSessionId"]}
-{"@id":"WebAuthNFreeDecodedGetAssertionRequest","symbol_ids":["WebAuthNFreeDecodedGetAssertionRequest"]}
-{"@id":"WebAuthNPluginFreeAddCredentialsResponse","symbol_ids":["WebAuthNPluginFreeAddCredentialsResponse"]}
 {"@id":"WinHttpSetStatusCallback","symbol_ids":["WinHttpSetStatusCallback"]}
 {"@id":"_WinStationFUSCanRemoteUserDisconnect","symbol_ids":["_WinStationFUSCanRemoteUserDisconnect"]}
 {"@id":"glIsBuffer","symbol_ids":["glIsBuffer","glIsEnabled","glIsFramebuffer","glIsProgram","glIsRenderbuffer","glIsShader","glIsTexture","glIsVertexArrayOES"]}

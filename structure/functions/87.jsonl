@@ -24,6 +24,7 @@
 {"@id":"DismGetProvisionedAppxPackages","symbol_ids":["DismGetProvisionedAppxPackages"]}
 {"@id":"DriverPackageOpenW","symbol_ids":["DriverPackageOpenW"]}
 {"@id":"DusmResetNetworkUsage","symbol_ids":["DusmResetNetworkUsage"]}
+{"@id":"EXPERIMENTAL_WebAuthNEncodeMakeCredentialResponse","symbol_ids":["EXPERIMENTAL_WebAuthNEncodeMakeCredentialResponse"]}
 {"@id":"EfsUtilReleaseUserKey","symbol_ids":["EfsUtilReleaseUserKey"]}
 {"@id":"FWFreeCryptoSet","symbol_ids":["FWFreeCryptoSet","FwCryptoSetFree"]}
 {"@id":"FaxGetVersion","symbol_ids":["FaxGetVersion"]}

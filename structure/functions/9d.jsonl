@@ -47,6 +47,8 @@
 {"@id":"WebAuthNSyncRemoveTrustedDevice","symbol_ids":["WebAuthNSyncRemoveTrustedDevice"]}
 {"@id":"WinHttpCrackUrl","symbol_ids":["WinHttpCrackUrl"]}
 {"@id":"WindowFromDC","symbol_ids":["WindowFromDC"]}
+{"@id":"__FC_Report","symbol_ids":["__FC_Report"]}
+{"@id":"__FC_Unsubscribe","symbol_ids":["__FC_Unsubscribe"]}
 {"@id":"`WerpInitPEBStore'::`1'::fin$0","symbol_ids":["`WerpInitPEBStore'::`1'::fin$0"]}
 {"@id":"ldap_explode_dnW","symbol_ids":["ldap_explode_dnW"]}
 {"@id":"ldap_search_extA","symbol_ids":["ldap_search_extA"]}

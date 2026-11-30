@@ -45,7 +45,6 @@
 {"@id":"UnicodeToUTF7","symbol_ids":["UnicodeToUTF7"]}
 {"@id":"VarBstrFromI8","symbol_ids":["VarBstrFromI8"]}
 {"@id":"VerifyPackagePublisherA","symbol_ids":["VerifyPackagePublisherA"]}
-{"@id":"WebAuthNPluginFreeUpdateAuthenticatorDetailsResponse","symbol_ids":["WebAuthNPluginFreeUpdateAuthenticatorDetailsResponse"]}
 {"@id":"WinHttpGetDefaultProxyConfiguration","symbol_ids":["WinHttpGetDefaultProxyConfiguration"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
 {"@id":"ldap_add_ext_sW","symbol_ids":["ldap_add_ext_sW","ldap_modify_ext_sW"]}

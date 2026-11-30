@@ -58,7 +58,6 @@
 {"@id":"UnregisterWindowMonitorChangeListener","symbol_ids":["UnregisterWindowMonitorChangeListener"]}
 {"@id":"VidMemPartGetNameFromIndex","symbol_ids":["VidMemPartGetNameFromIndex"]}
 {"@id":"WMIsContentProtected","symbol_ids":["WMIsContentProtected"]}
-{"@id":"WebAuthNPluginAddAuthenticator","symbol_ids":["WebAuthNPluginAddAuthenticator"]}
 {"@id":"WerReportAddDump","symbol_ids":["WerReportAddDump"]}
 {"@id":"WmiQuerySingleInstanceMultipleW","symbol_ids":["WmiQuerySingleInstanceMultipleW"]}
 {"@id":"glGetString","symbol_ids":["glGetString"]}

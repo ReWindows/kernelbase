@@ -15,6 +15,7 @@
 {"@id":"DPA_SaveStream","symbol_ids":["DPA_SaveStream"]}
 {"@id":"DiscardVirtualMemory","symbol_ids":["DiscardVirtualMemory"]}
 {"@id":"DnsGetCacheDataTable","symbol_ids":["DnsGetCacheDataTable"]}
+{"@id":"EXPERIMENTAL_WebAuthNDecodeMakeCredentialRequest","symbol_ids":["EXPERIMENTAL_WebAuthNDecodeMakeCredentialRequest"]}
 {"@id":"EnrollEngineInitialize","symbol_ids":["EnrollEngineInitialize"]}
 {"@id":"FindFirstFileExFromAppW","symbol_ids":["FindFirstFileExFromAppW"]}
 {"@id":"FmsAddFilter","symbol_ids":["FmsAddFilter","FmsSetFilter"]}

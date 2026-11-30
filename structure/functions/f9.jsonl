@@ -54,7 +54,6 @@
 {"@id":"VarCyFromBool","symbol_ids":["VarCyFromBool","VarCyFromI2"]}
 {"@id":"WSAStartup","symbol_ids":["WSAStartup"]}
 {"@id":"WTSGetListenerSecurityA","symbol_ids":["WTSGetListenerSecurityA"]}
-{"@id":"WebAuthNPluginFreeRemoveCredentialsResponse","symbol_ids":["WebAuthNPluginFreeRemoveCredentialsResponse"]}
 {"@id":"WlanInternalRequestFTM","symbol_ids":["WlanInternalRequestFTM"]}
 {"@id":"Wow64GetThreadContext","symbol_ids":["Wow64GetThreadContext"]}
 {"@id":"WsGetErrorString","symbol_ids":["WsGetErrorString"]}

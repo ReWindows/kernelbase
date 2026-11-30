@@ -18,6 +18,7 @@
 {"@id":"DetachGadgetVisuals","symbol_ids":["DetachGadgetVisuals"]}
 {"@id":"DriverStoreEnumDeviceDriversW","symbol_ids":["DriverStoreEnumDeviceDriversW"]}
 {"@id":"DsListDomainsInSiteW","symbol_ids":["DsListDomainsInSiteW","DsListInfoForServerW","DsListServersInSiteW"]}
+{"@id":"EXPERIMENTAL_WebAuthNFreeDecodedGetAssertionRequest","symbol_ids":["EXPERIMENTAL_WebAuthNFreeDecodedGetAssertionRequest"]}
 {"@id":"EaDeleteAggregation","symbol_ids":["EaDeleteAggregation","EaDisableAggregatedEvent","EaEnableAggregatedEvent"]}
 {"@id":"EapHostPeerQueryUserBlobFromCredentialInputFields","symbol_ids":["EapHostPeerQueryUserBlobFromCredentialInputFields"]}
 {"@id":"FaxConnectFaxServerW","symbol_ids":["FaxConnectFaxServerW"]}

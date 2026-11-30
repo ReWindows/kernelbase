@@ -24,6 +24,7 @@
 {"@id":"DnsGetProxyInformationEx","symbol_ids":["DnsGetProxyInformationEx"]}
 {"@id":"DnsStringToAddress","symbol_ids":["DnsStringToAddress"]}
 {"@id":"DwCloneEntry","symbol_ids":["DwCloneEntry","NetGroupAddUser","NetGroupDelUser","RasRenameEntryW","WcmDeprovisionCapability"]}
+{"@id":"EXPERIMENTAL_WebAuthNPluginPerformUv","symbol_ids":["EXPERIMENTAL_WebAuthNPluginPerformUv"]}
 {"@id":"FreeGPOListInternalW#1","symbol_ids":["FreeGPOListInternalW"]}
 {"@id":"FwHashtableInsert","symbol_ids":["FwHashtableInsert"]}
 {"@id":"FwSortAddresses","symbol_ids":["FwSortAddresses"]}

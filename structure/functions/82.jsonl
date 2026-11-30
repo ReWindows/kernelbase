@@ -68,7 +68,6 @@
 {"@id":"VaultEnumerateVaults","symbol_ids":["VaultEnumerateVaults"]}
 {"@id":"WFDSConMgrNewDiscoveredEntryOverwritesOld","symbol_ids":["WFDSConMgrNewDiscoveredEntryOverwritesOld"]}
 {"@id":"WNetEnumResourceW","symbol_ids":["WNetEnumResourceW"]}
-{"@id":"WebAuthNEncodeGetAssertionResponse","symbol_ids":["WebAuthNEncodeGetAssertionResponse"]}
 {"@id":"WerpSetMaxProcessHoldMilliseconds","symbol_ids":["WerpSetMaxProcessHoldMilliseconds"]}
 {"@id":"WlanHostedNetworkSetWCNSettings","symbol_ids":["WlanHostedNetworkSetWCNSettings"]}
 {"@id":"WwanProfileGetPath","symbol_ids":["WwanProfileGetPath"]}

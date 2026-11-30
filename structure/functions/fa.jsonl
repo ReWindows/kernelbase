@@ -22,6 +22,7 @@
 {"@id":"DnsScreenLocalAddrsForRegistration","symbol_ids":["DnsScreenLocalAddrsForRegistration"]}
 {"@id":"DpmUnprotectSecret","symbol_ids":["DpmUnprotectSecret"]}
 {"@id":"DsCrackSpnA","symbol_ids":["DsCrackSpnA"]}
+{"@id":"EXPERIMENTAL_WebAuthNPluginUpdateAuthenticatorDetails","symbol_ids":["EXPERIMENTAL_WebAuthNPluginUpdateAuthenticatorDetails"]}
 {"@id":"FindDomainOrHostFromUri","symbol_ids":["FindDomainOrHostFromUri"]}
 {"@id":"FveCertFreeCertInfo","symbol_ids":["FveCertFreeCertInfo"]}
 {"@id":"FwCopyAuthSetListToLowerVersion","symbol_ids":["FwCopyAuthSetListToLowerVersion"]}

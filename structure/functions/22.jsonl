@@ -26,6 +26,7 @@
 {"@id":"DsGetBootOptions","symbol_ids":["DsGetBootOptions"]}
 {"@id":"DsrBeginWorkplaceUpdate","symbol_ids":["DsrBeginWorkplaceUpdate"]}
 {"@id":"DsrGetCxhScenarioInfo","symbol_ids":["DsrGetCxhScenarioInfo"]}
+{"@id":"EXPERIMENTAL_WebAuthNFreeDecodedMakeCredentialRequest","symbol_ids":["EXPERIMENTAL_WebAuthNFreeDecodedMakeCredentialRequest"]}
 {"@id":"EdpQueryRevokedPolicyOwnerIds","symbol_ids":["EdpQueryRevokedPolicyOwnerIds"]}
 {"@id":"FaxGetSecurityEx","symbol_ids":["FaxGetSecurityEx"]}
 {"@id":"FaxGetServicePrintersW","symbol_ids":["FaxGetServicePrintersW"]}

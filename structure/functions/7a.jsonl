@@ -77,6 +77,7 @@
 {"@id":"VariantToDosDateTime","symbol_ids":["VariantToDosDateTime"]}
 {"@id":"WTSOpenServerExW","symbol_ids":["WTSOpenServerExW","WTSOpenServerW"]}
 {"@id":"WaitForMultipleObjectsEx$fin$0","symbol_ids":["WaitForMultipleObjectsEx$fin$0"]}
+{"@id":"WebAuthNSyncIsProviderSupported","symbol_ids":["WebAuthNSyncIsProviderSupported"]}
 {"@id":"_ClosePseudoConsole","symbol_ids":["_ClosePseudoConsole"]}
 {"@id":"__imp_load_BasepCopyEncryption","symbol_ids":["__imp_load_BasepCopyEncryption"]}
 {"@id":"__imp_load_SRGetResolvedPackageFullNameForPackageDependency","symbol_ids":["__imp_load_SRGetResolvedPackageFullNameForPackageDependency"]}

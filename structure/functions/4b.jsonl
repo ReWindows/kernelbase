@@ -30,6 +30,7 @@
 {"@id":"DfsrPrepareForDemotionUsingCredW","symbol_ids":["DfsrPrepareForDemotionUsingCredW"]}
 {"@id":"DismAddProvisionedAppxPackage","symbol_ids":["DismAddProvisionedAppxPackage"]}
 {"@id":"DrawIcon","symbol_ids":["DrawIcon"]}
+{"@id":"EXPERIMENTAL_WebAuthNPluginFreePerformUvResponse","symbol_ids":["EXPERIMENTAL_WebAuthNPluginFreePerformUvResponse"]}
 {"@id":"EapHostPeerQueryCredentialInputFields","symbol_ids":["EapHostPeerQueryCredentialInputFields"]}
 {"@id":"ExistsDNTExceptionInCache","symbol_ids":["ExistsDNTExceptionInCache"]}
 {"@id":"FillRgn","symbol_ids":["FillRgn"]}

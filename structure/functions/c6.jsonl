@@ -22,6 +22,7 @@
 {"@id":"DnsIpv6AddressToString","symbol_ids":["DnsIpv6AddressToString"]}
 {"@id":"Dns_BuildPacket","symbol_ids":["Dns_BuildPacket"]}
 {"@id":"DrtUpdateKey","symbol_ids":["DrtUpdateKey"]}
+{"@id":"EXPERIMENTAL_WebAuthNPluginFreeRemoveCredentialsResponse","symbol_ids":["EXPERIMENTAL_WebAuthNPluginFreeRemoveCredentialsResponse"]}
 {"@id":"EnumDateFormatsW","symbol_ids":["EnumDateFormatsW"]}
 {"@id":"FaxGetJobA","symbol_ids":["FaxGetJobA"]}
 {"@id":"GetActiveObject","symbol_ids":["GetActiveObject"]}
