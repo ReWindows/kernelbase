@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":708708,"/size":309,"@id":"<lambda_92d3eda86f3eda8b2a28cb176f520442>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1161052,"/size":144,"@id":"??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708500,"/size":309,"@id":"<lambda_92d3eda86f3eda8b2a28cb176f520442>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1160844,"/size":144,"@id":"??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23600,"/size":576,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800964,"/size":24,"@id":"?CloseHandleHelper@Common@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1406044,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SRCacheNotInitializedMeansNotFound@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525636,"/size":176,"@id":"?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1524992,"/size":29,"@id":"AddGadgetMessageHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1181984,"/size":64,"@id":"GetPackageFamilyNameFromFilePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1101744,"/size":160,"@id":"GetSystemTimeAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1124180,"/size":60,"@id":"McGenEventUnregister_EventUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1321904,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800756,"/size":24,"@id":"?CloseHandleHelper@Common@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1405452,"/size":236,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SRCacheNotInitializedMeansNotFound@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525428,"/size":176,"@id":"?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1527728,"/size":29,"@id":"AddGadgetMessageHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1181776,"/size":64,"@id":"GetPackageFamilyNameFromFilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1101536,"/size":160,"@id":"GetSystemTimeAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1123972,"/size":60,"@id":"McGenEventUnregister_EventUnregister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1321536,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137008,"/size":124,"@id":"StrCmpNA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1027936,"/size":368,"@id":"StrToInt64ExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1522144,"/size":24,"@id":"SystemFunction030"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1557454,"/size":29,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1538416,"/size":11,"@id":"WinBioGetDomainLogonSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1071296,"/size":1072,"@id":"_PrivCopyOffloadCapable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1613840,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1391552,"/size":479,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1027728,"/size":368,"@id":"StrToInt64ExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1524880,"/size":24,"@id":"SystemFunction030"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1560190,"/size":29,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1541152,"/size":11,"@id":"WinBioGetDomainLogonSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071088,"/size":1072,"@id":"_PrivCopyOffloadCapable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1617936,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1390976,"/size":479,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}

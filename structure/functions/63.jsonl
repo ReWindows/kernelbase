@@ -5,6 +5,7 @@
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_EnsureCorrectInboxAppVersionIsRegistered@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_EnsureCorrectInboxAppVersionIsRegistered@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetCategory@ExtendedPackagedAppContext@@QEAAJPEBG@Z","symbol_ids":["?SetCategory@ExtendedPackagedAppContext@@QEAAJPEBG@Z"]}
 {"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z","symbol_ids":["?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"]}
+{"@id":"?fire_change_event@registry_store@fc@@QEAAXAEBV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z","symbol_ids":["?fire_change_event@registry_store@fc@@QEAAXAEBV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z"]}
 {"@id":"AssocGetPerceivedType","symbol_ids":["AssocGetPerceivedType"]}
 {"@id":"BaseDllMapResourceIdW$filt$1","symbol_ids":["BaseDllMapResourceIdW$filt$1"]}
 {"@id":"BasepUnicodeToAnsi","symbol_ids":["BasepUnicodeToAnsi"]}

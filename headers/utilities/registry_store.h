@@ -1,10 +1,16 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 17 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 19 member(s).
 namespace fc {
 class registry_store {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?fire_change_event@registry_store@fc@@QEAAXAEBV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z
+    void fire_change_event(WindissectOpaque const &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?has_subscribers@registry_store@fc@@QEAA_NXZ
+    bool has_subscribers();
     // Category: Method | Source: PDB Internal
     // Symbol: ?load_config@registry_store@fc@@QEAAJIW4__FC_Query_Flags@@PEAU__FC_Config_Info@@@Z
     long load_config(unsigned int, int, __FC_Config_Info *);

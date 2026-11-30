@@ -2,7 +2,6 @@
 {"@id":"?IsSeparator@@YAHPEBG@Z","symbol_ids":["?IsSeparator@@YAHPEBG@Z"]}
 {"@id":"?Realloc@json_allocator@details@fc_tson@@QEAAPEAXPEAX_K1@Z","symbol_ids":["?Realloc@json_allocator@details@fc_tson@@QEAAPEAXPEAX_K1@Z"]}
 {"@id":"?RtlStringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?RtlStringCchCatW@@YAJPEAG_KPEBG@Z"]}
-{"@id":"?__clone@?$__func@P6AXIW4__FC_Report_Kind@@IPEBDJPEAX@_E$$A6AXI0I1J2@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AXIW4__FC_Report_Kind@@IPEBDJPEAX@Z@23@@Z","symbol_ids":["?__clone@?$__func@P6AXIW4__FC_Report_Kind@@IPEBDJPEAX@_E$$A6AXI0I1J2@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AXIW4__FC_Report_Kind@@IPEBDJPEAX@Z@23@@Z","?__move@?$__func@P6AXIW4__FC_Report_Kind@@IPEBDJPEAX@_E$$A6AXI0I1J2@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AXIW4__FC_Report_Kind@@IPEBDJPEAX@Z@23@@Z"]}
 {"@id":"BasepCpuSetGroupAffinitiesToMasks","symbol_ids":["BasepCpuSetGroupAffinitiesToMasks"]}
 {"@id":"ComSvcsLogError","symbol_ids":["ComSvcsLogError"]}
 {"@id":"CreateThreadpool","symbol_ids":["CreateThreadpool"]}
