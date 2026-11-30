@@ -7,7 +7,7 @@
 {"/rva":3068152,"/size":0,"/vaddr":6445519096,"@id":"??_C@_0BA@DCPFICL@timeBeginPeriod@"}
 {"/rva":2492120,"/size":0,"/vaddr":6444943064,"@id":"??_C@_0BA@EFEBAAEC@PathIsSameRootA@"}
 {"/rva":3105792,"/size":0,"/vaddr":6445556736,"@id":"??_C@_0BA@JJHIMLLA@MakeAbsoluteSD2@"}
-{"/rva":3149544,"/size":0,"/vaddr":6445600488,"@id":"??_C@_0BA@PLGAJANH@Name?5?$CFws?5len?5?$CFu@"}
+{"/rva":3149560,"/size":0,"/vaddr":6445600504,"@id":"??_C@_0BA@PLGAJANH@Name?5?$CFws?5len?5?$CFu@"}
 {"/rva":2989352,"/size":0,"/vaddr":6445440296,"@id":"??_C@_0BB@CPDMEBIE@IUnknown_SetSite@"}
 {"/rva":2871512,"/size":0,"/vaddr":6445322456,"@id":"??_C@_0BB@EAOJOHAI@LsaIGetLogonGuid@"}
 {"/rva":2479504,"/size":0,"/vaddr":6444930448,"@id":"??_C@_0BB@FENFEJA@GetCatalogHelper@"}
@@ -62,7 +62,7 @@
 {"/rva":2505544,"/size":0,"/vaddr":6444956488,"@id":"??_C@_0BN@HPJIPFBL@CheckGamingPrivilegeSilently@"}
 {"/rva":2801360,"/size":0,"/vaddr":6445252304,"@id":"??_C@_0BN@JGDDDMMN@DriverPackageEnumInterfacesW@"}
 {"/rva":2468896,"/size":0,"/vaddr":6444919840,"@id":"??_C@_0BO@CEAOJNLE@FormatApplicationUserModelIdA@"}
-{"/rva":3143312,"/size":0,"/vaddr":6445594256,"@id":"??_C@_0BP@GJLHOEDO@RtlPublishWnfStateData?5?$CFlu?3?$CFlu@"}
+{"/rva":3143328,"/size":0,"/vaddr":6445594272,"@id":"??_C@_0BP@GJLHOEDO@RtlPublishWnfStateData?5?$CFlu?3?$CFlu@"}
 {"/rva":3094136,"/size":0,"/vaddr":6445545080,"@id":"??_C@_0CA@BOLHIPJG@WmiQuerySingleInstanceMultipleW@"}
 {"/rva":2811888,"/size":0,"/vaddr":6445262832,"@id":"??_C@_0CA@FKEMPMPN@EdpGetClipboardAccessDeniedData@"}
 {"/rva":3014736,"/size":0,"/vaddr":6445465680,"@id":"??_C@_0CA@KAHJGCBN@PdcNotificationClientUnregister@"}
@@ -91,9 +91,9 @@
 {"/rva":3068168,"/size":0,"/vaddr":6445519112,"@id":"??_C@_0O@JHBJLOPM@sndPlaySoundW@"}
 {"/rva":2732600,"/size":0,"/vaddr":6445183544,"@id":"??_C@_0O@NEEEOOFN@SwDeviceClose@"}
 {"/rva":2507168,"/size":0,"/vaddr":6444958112,"@id":"??_C@_0P@HHDHBFOA@midiDisconnect@"}
-{"/rva":3134144,"/size":0,"/vaddr":6445585088,"@id":"??_C@_15GGJIMPNB@?$AA?$CI?$AA1@"}
-{"/rva":3129576,"/size":0,"/vaddr":6445580520,"@id":"??_C@_17PMIHKLCO@?$AAn?$AAq?$AAo@"}
-{"/rva":3129744,"/size":0,"/vaddr":6445580688,"@id":"??_C@_19EJJGGCFF@?$AAd?$AAf?$AAl?$AAt@"}
+{"/rva":3134160,"/size":0,"/vaddr":6445585104,"@id":"??_C@_15GGJIMPNB@?$AA?$CI?$AA1@"}
+{"/rva":3129592,"/size":0,"/vaddr":6445580536,"@id":"??_C@_17PMIHKLCO@?$AAn?$AAq?$AAo@"}
+{"/rva":3129760,"/size":0,"/vaddr":6445580704,"@id":"??_C@_19EJJGGCFF@?$AAd?$AAf?$AAl?$AAt@"}
 {"/rva":2456408,"/size":0,"/vaddr":6444907352,"@id":"??_C@_1BG@HMDDJCDP@?$AAT?$AAi?$AAp?$AAR?$AAo?$AAo?$AAt?$AAK?$AAe?$AAy@"}
 {"/rva":1155020,"/size":216,"/vaddr":6443605964,"@id":"?Get@AppUriHandler_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"}
 {"/rva":108452,"/size":0,"/vaddr":6442559396,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
@@ -148,7 +148,7 @@
 {"/rva":66096,"/size":104,"/vaddr":6442517040,"@id":"OpenStateExplicit"}
 {"/procedure_size":7,"/rva":1540112,"/size":7,"/vaddr":6443991056,"@id":"ProdXpsPackageToFile1"}
 {"/procedure_size":29,"/rva":1461600,"/size":29,"/vaddr":6443912544,"@id":"QOSRemoveSocketFromFlow"}
-{"/rva":3296520,"/size":0,"/vaddr":6445747464,"@id":"QueryUnbiasedInterruptTime"}
+{"/rva":3296600,"/size":0,"/vaddr":6445747544,"@id":"QueryUnbiasedInterruptTime"}
 {"/procedure_size":7,"/rva":618704,"/size":7,"/vaddr":6443069648,"@id":"RasSrvIsConnectionConnected"}
 {"/procedure_size":20,"/rva":1356960,"/size":20,"/vaddr":6443807904,"@id":"RegCreateKeyTransactedW"}
 {"/rva":1035588,"/size":668,"/vaddr":6443486532,"@id":"ReplaceSeparators"}
@@ -178,7 +178,7 @@
 {"/procedure_size":7,"/rva":585712,"/size":7,"/vaddr":6443036656,"@id":"WlanSetAllUserProfileRestricted"}
 {"/rva":649008,"/size":16,"/vaddr":6443099952,"@id":"_CreateDirectoryHelper"}
 {"/procedure_size":296,"/rva":441820,"/size":296,"/vaddr":6442892764,"@id":"_PrivCreateNonRelativeUSKeyW"}
-{"/rva":3235184,"/size":0,"/vaddr":6445686128,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_appmodel_staterepository_cache_l1_1_2_dll"}
+{"/rva":3235264,"/size":0,"/vaddr":6445686208,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_appmodel_staterepository_cache_l1_1_2_dll"}
 {"/rva":2372352,"/size":0,"/vaddr":6444823296,"@id":"__imp_RtlEncodePointer"}
 {"/rva":720591,"/size":18,"/vaddr":6443171535,"@id":"__imp_load_AddRefActCtxWorker"}
 {"/procedure_size":7,"/rva":592240,"/size":7,"/vaddr":6443043184,"@id":"`anonymous namespace'::CIESubscriptionManager_CreateInstance"}

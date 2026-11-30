@@ -1,7 +1,7 @@
 {"/procedure_size":256,"/rva":83996,"/size":256,"/vaddr":6442534940,"@id":"<lambda_7403c5f8f4deec35af43d4d572d2ee66>::operator()"}
 {"/rva":3155552,"/size":0,"/vaddr":6445606496,"@id":"??_C@_05CCKMAPC@lpt1?4@"}
 {"/rva":2632416,"/size":0,"/vaddr":6445083360,"@id":"??_C@_07FPPFEPFE@EvtSeek@"}
-{"/rva":3157376,"/size":0,"/vaddr":6445608320,"@id":"??_C@_07MPLOLECB@Sid?5?$CFws@"}
+{"/rva":3157392,"/size":0,"/vaddr":6445608336,"@id":"??_C@_07MPLOLECB@Sid?5?$CFws@"}
 {"/rva":3044792,"/size":0,"/vaddr":6445495736,"@id":"??_C@_09BJNIHBEK@CurrentIP@"}
 {"/rva":2841048,"/size":0,"/vaddr":6445291992,"@id":"??_C@_09FHBHFHJH@RestoreDC@"}
 {"/rva":2793504,"/size":0,"/vaddr":6445244448,"@id":"??_C@_09ODMPCJEC@DnsUpdate@"}
@@ -70,9 +70,9 @@
 {"/rva":2707680,"/size":0,"/vaddr":6445158624,"@id":"??_C@_0CJ@LPELGHFB@ext?9ms?9onecore?9shellchromeapi?9l@"}
 {"/rva":2696208,"/size":0,"/vaddr":6445147152,"@id":"??_C@_0CL@PDKIJIOK@ext?9ms?9win?9gdi?9internal?9desktop@"}
 {"/rva":2536016,"/size":0,"/vaddr":6444986960,"@id":"??_C@_0CN@DKKNBBCC@IsPbmRegisterAppManagerNotifica@"}
-{"/rva":3148960,"/size":0,"/vaddr":6445599904,"@id":"??_C@_0DA@MKJGOFL@Name?5?$CFws?5depth?5?$CFu?5size?5?$CFu?5keyNa@"}
+{"/rva":3148976,"/size":0,"/vaddr":6445599920,"@id":"??_C@_0DA@MKJGOFL@Name?5?$CFws?5depth?5?$CFu?5size?5?$CFu?5keyNa@"}
 {"/rva":2579664,"/size":0,"/vaddr":6445030608,"@id":"??_C@_0DF@CIMHHCMC@HasPolicyForegroundProcessingCo@"}
-{"/rva":3163144,"/size":0,"/vaddr":6445614088,"@id":"??_C@_0DN@LLJCBOJL@WER?1CrashAPI?3?$CFu?3?5ERROR?5Too?5long@"}
+{"/rva":3163424,"/size":0,"/vaddr":6445614368,"@id":"??_C@_0DN@LLJCBOJL@WER?1CrashAPI?3?$CFu?3?5ERROR?5Too?5long@"}
 {"/rva":2454128,"/size":0,"/vaddr":6444905072,"@id":"??_C@_0EB@GNJMCEFG@onecore?2base?2appmodel?2statemana@"}
 {"/rva":2948544,"/size":0,"/vaddr":6445399488,"@id":"??_C@_0L@BOAEDDKH@QOSSetFlow@"}
 {"/rva":3003632,"/size":0,"/vaddr":6445454576,"@id":"??_C@_0L@EODKEMII@lineAccept@"}
@@ -88,12 +88,12 @@
 {"/rva":3052336,"/size":0,"/vaddr":6445503280,"@id":"??_C@_0P@ENADJJEA@WerpPruneStore@"}
 {"/rva":2841136,"/size":0,"/vaddr":6445292080,"@id":"??_C@_0P@NNFKPIIE@RealizePalette@"}
 {"/rva":3108584,"/size":0,"/vaddr":6445559528,"@id":"??_C@_0P@OPDGIJLP@DuplicateToken@"}
-{"/rva":3127704,"/size":0,"/vaddr":6445578648,"@id":"??_C@_17HHNFGGOB@?$AAf?$AAt?$AAp@"}
+{"/rva":3127720,"/size":0,"/vaddr":6445578664,"@id":"??_C@_17HHNFGGOB@?$AAf?$AAt?$AAp@"}
 {"/rva":2664152,"/size":0,"/vaddr":6445115096,"@id":"??_C@_19HGFKDCNL@?$AAp?$AAr?$AAn?$AA?4@"}
 {"/rva":3112816,"/size":0,"/vaddr":6445563760,"@id":"??_C@_19MJCDBCKE@?$AA?2?$AA?2?$AA?$DP?$AA?2@"}
-{"/rva":3169032,"/size":0,"/vaddr":6445619976,"@id":"??_C@_1BE@EGNNELBK@?$AAD?$AAa?$AAt?$AAa?$AAD?$AAr?$AAi?$AAv?$AAe@"}
+{"/rva":3169120,"/size":0,"/vaddr":6445620064,"@id":"??_C@_1BE@EGNNELBK@?$AAD?$AAa?$AAt?$AAa?$AAD?$AAr?$AAi?$AAv?$AAe@"}
 {"/rva":2658192,"/size":0,"/vaddr":6445109136,"@id":"??_C@_1BG@NIEOGINE@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAC?$AAa?$AAc?$AAh?$AAe@"}
-{"/rva":3138648,"/size":0,"/vaddr":6445589592,"@id":"??_C@_1CA@BLHNEIIG@?$AAS?$AAe?$AAt?$AAS?$AAt?$AAa?$AAt?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":3138664,"/size":0,"/vaddr":6445589608,"@id":"??_C@_1CA@BLHNEIIG@?$AAS?$AAe?$AAt?$AAS?$AAt?$AAa?$AAt?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":2450032,"/size":0,"/vaddr":6444900976,"@id":"??_C@_1DE@KNJBELOI@?$AAF?$AAi?$AAl?$AAe?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA_?$AAc?$AAw?$AA5@"}
 {"/rva":2644592,"/size":0,"/vaddr":6445095536,"@id":"??_C@_1IO@CBBKAEAH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1544944,"/size":0,"/vaddr":6443995888,"@id":"?AppxRoot@StateSeparation@Common@@2UStateSeparationRedirectionMapping@2@B"}
@@ -108,7 +108,7 @@
 {"/rva":1460624,"/size":16,"/vaddr":6443911568,"@id":"?PAL_GetCallingApplicationInfo@Nfp@@YAJPEAPEAGPEAPEAXPEAK2@Z"}
 {"/rva":1485232,"/size":16,"/vaddr":6443936176,"@id":"?TpmGetDictionaryAttackParameters@@YAJPEAI00@Z"}
 {"/rva":725360,"/size":0,"/vaddr":6443176304,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_IsEndpointExemptFromStreamClassPolicy@@YAHPEBG@Z"}
-{"/rva":3128288,"/size":0,"/vaddr":6445579232,"@id":"AppModelRuntimeDMRCorrupt"}
+{"/rva":3128304,"/size":0,"/vaddr":6445579248,"@id":"AppModelRuntimeDMRCorrupt"}
 {"/rva":1342580,"/size":488,"/vaddr":6443793524,"@id":"BaseRegQueryAndMergeValues"}
 {"/rva":1338852,"/size":492,"/vaddr":6443789796,"@id":"BaseValidateDns"}
 {"/rva":987916,"/size":128,"/vaddr":6443438860,"@id":"BasepIsCopyOverSMB311OrNewer"}

@@ -1,4 +1,4 @@
-{"/rva":3155424,"/size":0,"/vaddr":6445606368,"@id":"??_C@_04FDFMHPAE@lpt9@"}
+{"/rva":3155448,"/size":0,"/vaddr":6445606392,"@id":"??_C@_04FDFMHPAE@lpt9@"}
 {"/rva":2671408,"/size":0,"/vaddr":6445122352,"@id":"??_C@_09PEBADOGM@msdmo?4dll@"}
 {"/rva":2513976,"/size":0,"/vaddr":6444964920,"@id":"??_C@_0BA@BANHGMLP@CredUnprotectEx@"}
 {"/rva":2961000,"/size":0,"/vaddr":6445411944,"@id":"??_C@_0BA@COKNPACC@I_RpcSNCHOption@"}
@@ -65,7 +65,7 @@
 {"/rva":2688360,"/size":0,"/vaddr":6445139304,"@id":"??_C@_0CN@KBGMKGFL@ext?9ms?9win?9ntuser?9rotationmanag@"}
 {"/rva":2682472,"/size":0,"/vaddr":6445133416,"@id":"??_C@_0DE@BHFMKCGJ@ext?9ms?9win?9rtcore?9ntuser?9powerm@"}
 {"/rva":2448504,"/size":0,"/vaddr":6444899448,"@id":"??_C@_0DN@NLJPECCG@onecore?2base?2appmodel?2statemana@"}
-{"/rva":3144536,"/size":0,"/vaddr":6445595480,"@id":"??_C@_0L@FFIJHPJL@GetHive?5?$CFu@"}
+{"/rva":3144552,"/size":0,"/vaddr":6445595496,"@id":"??_C@_0L@FFIJHPJL@GetHive?5?$CFu@"}
 {"/rva":3106600,"/size":0,"/vaddr":6445557544,"@id":"??_C@_0L@JGCEAIDP@IsValidAcl@"}
 {"/rva":2831488,"/size":0,"/vaddr":6445282432,"@id":"??_C@_0M@BKMDAJKL@FwArrayCopy@"}
 {"/rva":3025536,"/size":0,"/vaddr":6445476480,"@id":"??_C@_0M@IGGMACEF@GetSysColor@"}
@@ -77,12 +77,12 @@
 {"/rva":2570512,"/size":0,"/vaddr":6445021456,"@id":"??_C@_0P@CHKLNELA@GdiPlayJournal@"}
 {"/rva":2904112,"/size":0,"/vaddr":6445355056,"@id":"??_C@_0P@HHAAEIML@NCryptEnumKeys@"}
 {"/rva":2797904,"/size":0,"/vaddr":6445248848,"@id":"??_C@_0P@NDDJMIKM@DnsCancelQuery@"}
-{"/rva":3134432,"/size":0,"/vaddr":6445585376,"@id":"??_C@_15IGANOEDC@?$AA?3?$AAI@"}
+{"/rva":3134448,"/size":0,"/vaddr":6445585392,"@id":"??_C@_15IGANOEDC@?$AA?3?$AAI@"}
 {"/rva":2458792,"/size":0,"/vaddr":6444909736,"@id":"??_C@_1BE@OCEKOCCF@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc?$AA?$CF?$AAw?$AAs@"}
-{"/rva":3135920,"/size":0,"/vaddr":6445586864,"@id":"??_C@_1DA@HFHHAMNA@?$AA?2?$AAN?$AAl?$AAs?$AA?2?$AAC?$AAa?$AAl?$AAe?$AAn?$AAd?$AAa?$AAr?$AAs?$AA?2@"}
+{"/rva":3135936,"/size":0,"/vaddr":6445586880,"@id":"??_C@_1DA@HFHHAMNA@?$AA?2?$AAN?$AAl?$AAs?$AA?2?$AAC?$AAa?$AAl?$AAe?$AAn?$AAd?$AAa?$AAr?$AAs?$AA?2@"}
 {"/rva":2637808,"/size":0,"/vaddr":6445088752,"@id":"??_C@_1EG@PBCHKAN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAm@"}
 {"/rva":2449184,"/size":0,"/vaddr":6444900128,"@id":"??_C@_1EM@FHJDCJIA@?$AAS?$AAo?$AAn?$AAi?$AAc?$AAW?$AAA?$AAL?$AAL?$AA?4?$AAM?$AAo?$AAb?$AAi?$AAl@"}
-{"/rva":3136544,"/size":0,"/vaddr":6445587488,"@id":"??_C@_1GI@EMBKIOJE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":3136560,"/size":0,"/vaddr":6445587504,"@id":"??_C@_1GI@EMBKIOJE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":59052,"/size":108,"/vaddr":6442509996,"@id":"?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z"}
 {"/rva":67204,"/size":0,"/vaddr":6442518148,"@id":"?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z"}
 {"/rva":746832,"/size":148,"/vaddr":6443197776,"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
@@ -158,7 +158,7 @@
 {"/procedure_size":7,"/rva":634320,"/size":7,"/vaddr":6443085264,"@id":"RasConnectionNotificationW"}
 {"/procedure_size":20,"/rva":1356928,"/size":20,"/vaddr":6443807872,"@id":"RegCreateKeyExW#1"}
 {"/procedure_size":7,"/rva":677456,"/size":7,"/vaddr":6443128400,"@id":"RemoveDeveloperLicense"}
-{"/rva":3299757,"/size":0,"/vaddr":6445750701,"@id":"RestoreLastError"}
+{"/rva":3299837,"/size":0,"/vaddr":6445750781,"@id":"RestoreLastError"}
 {"/procedure_size":7,"/rva":640640,"/size":7,"/vaddr":6443091584,"@id":"SamChangePasswordUser"}
 {"/procedure_size":7,"/rva":641824,"/size":7,"/vaddr":6443092768,"@id":"SampDuplicateUnicodeString"}
 {"/rva":648016,"/size":16,"/vaddr":6443098960,"@id":"SclAcquireRequiredPrivileges"}
@@ -167,7 +167,7 @@
 {"/procedure_size":29,"/rva":1503504,"/size":29,"/vaddr":6443954448,"@id":"SetDlgItemTextA"}
 {"/procedure_size":18,"/rva":1478688,"/size":18,"/vaddr":6443929632,"@id":"StrRetToBufW#1"}
 {"/procedure_size":7,"/rva":776352,"/size":7,"/vaddr":6443227296,"@id":"TetheringSettingsGenerateDefaultPublicConnectionSettings"}
-{"/rva":3305496,"/size":0,"/vaddr":6445756440,"@id":"TryEnterCriticalSection"}
+{"/rva":3305576,"/size":0,"/vaddr":6445756520,"@id":"TryEnterCriticalSection"}
 {"/procedure_size":7,"/rva":629776,"/size":7,"/vaddr":6443080720,"@id":"UpdateBackupExclusionKey"}
 {"/procedure_size":7,"/rva":575872,"/size":7,"/vaddr":6443026816,"@id":"WFDDisplaySinkDeInit"}
 {"/rva":659904,"/size":16,"/vaddr":6443110848,"@id":"WMOldCloseResizer"}

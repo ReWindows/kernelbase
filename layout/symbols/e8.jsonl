@@ -1,7 +1,7 @@
 {"/rva":1192364,"/size":200,"/vaddr":6443643308,"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
 {"/rva":24668,"/size":80,"/vaddr":6442475612,"@id":"??$_Find_lower_bound@I@?$_Tree@V?$_Tmap_traits@IU?$TestCase@UStoredTestData@details@tip@@@details@tip@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@@details_abi@3@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip@@@details@tip@@@std@@PEAX@std@@@1@AEBI@Z"}
 {"/rva":2571592,"/size":0,"/vaddr":6445022536,"@id":"??_C@_08HADFIKGB@GetHFONT@"}
-{"/rva":3150256,"/size":0,"/vaddr":6445601200,"@id":"??_C@_08IIOEFHOF@Path?5?$CFws@"}
+{"/rva":3150272,"/size":0,"/vaddr":6445601216,"@id":"??_C@_08IIOEFHOF@Path?5?$CFws@"}
 {"/rva":2855752,"/size":0,"/vaddr":6445306696,"@id":"??_C@_09CBKDELEF@ubrk_open@"}
 {"/rva":2835168,"/size":0,"/vaddr":6445286112,"@id":"??_C@_0BA@HGHMEDJH@CopyIcmpV6Rules@"}
 {"/rva":2861072,"/size":0,"/vaddr":6445312016,"@id":"??_C@_0BB@LPEKFCOE@NotifyAddrChange@"}
@@ -29,7 +29,7 @@
 {"/rva":2636032,"/size":0,"/vaddr":6445086976,"@id":"??_C@_0BH@BCLJMGJ@XblaGetXboxLiveTitleId@"}
 {"/rva":2960288,"/size":0,"/vaddr":6445411232,"@id":"??_C@_0BH@BKFDNCHG@NdrClientInitializeNew@"}
 {"/rva":3052824,"/size":0,"/vaddr":6445503768,"@id":"??_C@_0BH@GCOHHMAP@WerpExtractReportFiles@"}
-{"/rva":3143568,"/size":0,"/vaddr":6445594512,"@id":"??_C@_0BH@GFKFPNDM@GetPersistedRegKeyPath@"}
+{"/rva":3143584,"/size":0,"/vaddr":6445594528,"@id":"??_C@_0BH@GFKFPNDM@GetPersistedRegKeyPath@"}
 {"/rva":2814448,"/size":0,"/vaddr":6445265392,"@id":"??_C@_0BH@MHNCLEGN@JetTruncateLogInstance@"}
 {"/rva":2796728,"/size":0,"/vaddr":6445247672,"@id":"??_C@_0BH@MKHJPDGK@DnsDhcpSrvRegisterTerm@"}
 {"/rva":2552032,"/size":0,"/vaddr":6445002976,"@id":"??_C@_0BI@IIBJEPOG@STGMEDIUM_UserUnmarshal@"}
@@ -92,7 +92,7 @@
 {"/rva":2455688,"/size":0,"/vaddr":6444906632,"@id":"??_C@_1CK@IPCJAMFK@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAN?$AAa?$AAm?$AAe?$AAd?$AAP?$AAi@"}
 {"/rva":2453872,"/size":0,"/vaddr":6444904816,"@id":"??_C@_1CM@NBDBJMHM@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAR?$AAe?$AAp?$AAo?$AAs?$AAi?$AAt?$AAo@"}
 {"/rva":2659656,"/size":0,"/vaddr":6445110600,"@id":"??_C@_1DE@IMDDGHHD@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAa?$AAc?$AAt?$AAi?$AAv?$AAe?$AAU?$AAs?$AAe?$AAr@"}
-{"/rva":3168496,"/size":0,"/vaddr":6445619440,"@id":"??_C@_1EE@CBDMNNKJ@?$AAA?$AAp?$AAp?$AAE?$AAx?$AAe?$AAc?$AAu?$AAt?$AAi?$AAo?$AAn?$AAA?$AAl?$AAi@"}
+{"/rva":3168560,"/size":0,"/vaddr":6445619504,"@id":"??_C@_1EE@CBDMNNKJ@?$AAA?$AAp?$AAp?$AAE?$AAx?$AAe?$AAc?$AAu?$AAt?$AAi?$AAo?$AAn?$AAA?$AAl?$AAi@"}
 {"/rva":1365600,"/size":16,"/vaddr":6443816544,"@id":"?CDPCreateActivityStoreReaderForUser@@YAJPEBD_KPEAPEAPEAX@Z"}
 {"/rva":775600,"/size":0,"/vaddr":6443226544,"@id":"?CDPIsEnabled@@YAJPEAH@Z"}
 {"/rva":630768,"/size":0,"/vaddr":6443081712,"@id":"?CStdAsyncStubBuffer_Disconnect@@YAXPEAUIRpcStubBuffer@@@Z"}
@@ -102,7 +102,7 @@
 {"/rva":1234428,"/size":148,"/vaddr":6443685372,"@id":"?SetCurrentDirectoryW@ExtendedPackagedAppContext@@QEAAJPEAG@Z"}
 {"/rva":657040,"/size":16,"/vaddr":6443107984,"@id":"?ShouldAllowFlashForImmersiveBrowser@@YAJPEAUIUri@@HPEAH@Z"}
 {"/rva":475080,"/size":88,"/vaddr":6442926024,"@id":"?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@PEAX@2@@Z"}
-{"/rva":3116997,"/size":0,"/vaddr":6445567941,"@id":"?_tlgEvent@?BE@??AssertTriggeredNoArgs@TelemetryAssert@di@@SAXXZ@4U<unnamed-type-_tlgEvent>@?BE@??123@SAXXZ@B"}
+{"/rva":3117013,"/size":0,"/vaddr":6445567957,"@id":"?_tlgEvent@?BE@??AssertTriggeredNoArgs@TelemetryAssert@di@@SAXXZ@4U<unnamed-type-_tlgEvent>@?BE@??123@SAXXZ@B"}
 {"/rva":3336816,"/size":0,"/vaddr":6445787760,"@id":"?g_SbTableEntry_GetFileVersionInfoSwitch_GetFileVersion@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
 {"/rva":3348936,"/size":0,"/vaddr":6445799880,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
 {"/rva":1292704,"/size":240,"/vaddr":6443743648,"@id":"AllocateUserPhysicalPagesNuma"}

@@ -55,7 +55,7 @@
 {"/rva":2969432,"/size":0,"/vaddr":6445420376,"@id":"??_C@_0BO@NCKEACIO@SampGetDnsDomainNameFromIndex@"}
 {"/rva":2761472,"/size":0,"/vaddr":6445212416,"@id":"??_C@_0BP@OMEDHENP@CmsInternalGetGlobalDebugFlags@"}
 {"/rva":2535560,"/size":0,"/vaddr":6444986504,"@id":"??_C@_0BP@PDAOOBDF@IsApmDuckingGainForIdSupported@"}
-{"/rva":3166120,"/size":0,"/vaddr":6445617064,"@id":"??_C@_0CB@NBDCFMGO@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5args@"}
+{"/rva":3166264,"/size":0,"/vaddr":6445617208,"@id":"??_C@_0CB@NBDCFMGO@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5args@"}
 {"/rva":2515384,"/size":0,"/vaddr":6444966328,"@id":"??_C@_0CD@BDJFGEO@LocalGetStringForRelativeAttrib@"}
 {"/rva":2806760,"/size":0,"/vaddr":6445257704,"@id":"??_C@_0CD@HJCJPANP@ClearPushedOpacitiesFromGadgetT@"}
 {"/rva":2488304,"/size":0,"/vaddr":6444939248,"@id":"??_C@_0CD@HPCEPNP@PerfIncrementULongLongCounterVa@"}
@@ -73,7 +73,7 @@
 {"/rva":2669040,"/size":0,"/vaddr":6445119984,"@id":"??_C@_0L@BPIPKBGH@sfmapi?4dll@"}
 {"/rva":3048624,"/size":0,"/vaddr":6445499568,"@id":"??_C@_0L@FCNNDICC@WsReadBody@"}
 {"/rva":2667744,"/size":0,"/vaddr":6445118688,"@id":"??_C@_0L@GAJPFICF@vmprox?4dll@"}
-{"/rva":3138920,"/size":0,"/vaddr":6445589864,"@id":"??_C@_0L@IEMGLDGL@ResetState@"}
+{"/rva":3138936,"/size":0,"/vaddr":6445589880,"@id":"??_C@_0L@IEMGLDGL@ResetState@"}
 {"/rva":2801952,"/size":0,"/vaddr":6445252896,"@id":"??_C@_0L@KOLMOAFI@DsMakeSpnW@"}
 {"/rva":2709840,"/size":0,"/vaddr":6445160784,"@id":"??_C@_0L@NKELEMDB@efsadu?4dll@"}
 {"/rva":2666784,"/size":0,"/vaddr":6445117728,"@id":"??_C@_0M@FNKHBFKM@winsync?4dll@"}
@@ -82,11 +82,11 @@
 {"/rva":2901024,"/size":0,"/vaddr":6445351968,"@id":"??_C@_0N@ODOKGLCF@SignerSignEx@"}
 {"/rva":3001736,"/size":0,"/vaddr":6445452680,"@id":"??_C@_0P@GKENMMJB@SebSignalEvent@"}
 {"/rva":2815552,"/size":0,"/vaddr":6445266496,"@id":"??_C@_0P@NOADCLDN@JetPrereadKeys@"}
-{"/rva":3133568,"/size":0,"/vaddr":6445584512,"@id":"??_C@_15OLNEAKEC@?$AA3?$AAE@"}
-{"/rva":3153344,"/size":0,"/vaddr":6445604288,"@id":"??_C@_1BA@GCHAHJJI@?$AAP?$AAr?$AAo?$AAg?$AAI?$AAD?$AAs@"}
-{"/rva":3145216,"/size":0,"/vaddr":6445596160,"@id":"??_C@_1BE@JLPFNIFH@?$AA?2?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs@"}
+{"/rva":3133584,"/size":0,"/vaddr":6445584528,"@id":"??_C@_15OLNEAKEC@?$AA3?$AAE@"}
+{"/rva":3153360,"/size":0,"/vaddr":6445604304,"@id":"??_C@_1BA@GCHAHJJI@?$AAP?$AAr?$AAo?$AAg?$AAI?$AAD?$AAs@"}
+{"/rva":3145232,"/size":0,"/vaddr":6445596176,"@id":"??_C@_1BE@JLPFNIFH@?$AA?2?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs@"}
 {"/rva":3101504,"/size":0,"/vaddr":6445552448,"@id":"??_C@_1M@IEAGNCOM@?$AA?4?$AAd?$AAo?$AAc?$AAx@"}
-{"/rva":3143952,"/size":0,"/vaddr":6445594896,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ@"}
+{"/rva":3143968,"/size":0,"/vaddr":6445594912,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ@"}
 {"/rva":733808,"/size":0,"/vaddr":6443184752,"@id":"??_G?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":1446736,"/size":0,"/vaddr":6443897680,"@id":"?CStdAsyncStubBuffer2_Connect@@YAJPEAUIRpcStubBuffer@@PEAUIUnknown@@@Z"}
 {"/rva":61800,"/size":0,"/vaddr":6442512744,"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"}
@@ -167,7 +167,7 @@
 {"/procedure_size":32,"/rva":1359232,"/size":32,"/vaddr":6443810176,"@id":"WmiQueryAllDataMultipleW"}
 {"/procedure_size":7,"/rva":677936,"/size":7,"/vaddr":6443128880,"@id":"WwanGetProfileHomeProviderName"}
 {"/rva":3341784,"/size":0,"/vaddr":6445792728,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUvmwfhviUhjoUwolzwUlyquivUznwGEUhjokxsOlyq@dloadsql"}
-{"/rva":3234576,"/size":0,"/vaddr":6445685520,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_registry_l1_1_1_dll"}
+{"/rva":3234656,"/size":0,"/vaddr":6445685600,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_registry_l1_1_1_dll"}
 {"/rva":3454624,"/size":0,"/vaddr":6445905568,"@id":"__imp_BasepGetPackageActivationTokenForSxS"}
 {"/rva":2371512,"/size":0,"/vaddr":6444822456,"@id":"__imp_RtlNormalizeString"}
 {"/rva":2372224,"/size":0,"/vaddr":6444823168,"@id":"__imp_TpSetPoolStackInformation"}

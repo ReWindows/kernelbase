@@ -19,7 +19,7 @@
 {"/rva":2774544,"/size":0,"/vaddr":6445225488,"@id":"??_C@_0BC@KFLGGLEL@SystemFunction014@"}
 {"/rva":2495128,"/size":0,"/vaddr":6444946072,"@id":"??_C@_0BC@KHOPJPAF@RoTransformErrorW@"}
 {"/rva":2961816,"/size":0,"/vaddr":6445412760,"@id":"??_C@_0BC@ODHODGNL@InitializeRpcShim@"}
-{"/rva":3138400,"/size":0,"/vaddr":6445589344,"@id":"??_C@_0BC@OKFNBFK@CreateWithSid?5?$CFws@"}
+{"/rva":3138416,"/size":0,"/vaddr":6445589360,"@id":"??_C@_0BC@OKFNBFK@CreateWithSid?5?$CFws@"}
 {"/rva":2512472,"/size":0,"/vaddr":6444963416,"@id":"??_C@_0BC@PFJMKPA@AdjustTokenGroups@"}
 {"/rva":2547208,"/size":0,"/vaddr":6444998152,"@id":"??_C@_0BD@ONIBAGGE@CreateClusterGroup@"}
 {"/rva":3058616,"/size":0,"/vaddr":6445509560,"@id":"??_C@_0BD@OOKJOHJ@WinHttpSendRequest@"}
@@ -90,7 +90,7 @@
 {"/rva":2579104,"/size":0,"/vaddr":6445030048,"@id":"??_C@_0CL@FBKABOOL@AreThereVisibleLogoffScriptsInt@"}
 {"/rva":2679472,"/size":0,"/vaddr":6445130416,"@id":"??_C@_0CL@FGDGDFEC@ext?9ms?9win?9sensors?9core?9private@"}
 {"/rva":2511400,"/size":0,"/vaddr":6444962344,"@id":"??_C@_0CM@CAGIMNAL@SetForegroundRedirectionForActi@"}
-{"/rva":3165904,"/size":0,"/vaddr":6445616848,"@id":"??_C@_0CM@GHDKILGC@WER?1CrashAPI?3?$CFu?3?5ERROR?5StringCb@"}
+{"/rva":3165808,"/size":0,"/vaddr":6445616752,"@id":"??_C@_0CM@GHDKILGC@WER?1CrashAPI?3?$CFu?3?5ERROR?5StringCb@"}
 {"/rva":2709032,"/size":0,"/vaddr":6445159976,"@id":"??_C@_0DJ@DICNJIAL@ext?9ms?9onecore?9appmodel?9statere@"}
 {"/rva":3029208,"/size":0,"/vaddr":6445480152,"@id":"??_C@_0L@KHEAMCKG@CreateIcon@"}
 {"/rva":3068480,"/size":0,"/vaddr":6445519424,"@id":"??_C@_0L@MGMBHNOK@mixerGetID@"}
@@ -103,7 +103,7 @@
 {"/rva":3040296,"/size":0,"/vaddr":6445491240,"@id":"??_C@_0P@FGDNONNH@CreateWriterEx@"}
 {"/rva":2861288,"/size":0,"/vaddr":6445312232,"@id":"??_C@_0P@NCKHMJBA@IpRenewAddress@"}
 {"/rva":2976264,"/size":0,"/vaddr":6445427208,"@id":"??_C@_0P@NGNKGLOD@GetUserNameExW@"}
-{"/rva":3129440,"/size":0,"/vaddr":6445580384,"@id":"??_C@_19IFNCJJKF@?$AAS?$AAa?$AAr?$AAb@"}
+{"/rva":3129456,"/size":0,"/vaddr":6445580400,"@id":"??_C@_19IFNCJJKF@?$AAS?$AAa?$AAr?$AAb@"}
 {"/rva":2455904,"/size":0,"/vaddr":6444906848,"@id":"??_C@_1BA@HJNPPCGK@?$AAh?$AAo?$AAt?$AAk?$AAe?$AAy?$AA?4@"}
 {"/rva":2458760,"/size":0,"/vaddr":6444909704,"@id":"??_C@_1BK@IFIBOCJE@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs@"}
 {"/rva":2454840,"/size":0,"/vaddr":6444905784,"@id":"??_C@_1BM@ICAKOLCA@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AA?2?$AAD?$AAa?$AAt?$AAa?$AA?2@"}
@@ -155,7 +155,7 @@
 {"/procedure_size":7,"/rva":637856,"/size":7,"/vaddr":6443088800,"@id":"MesBufferHandleReset"}
 {"/procedure_size":7,"/rva":609664,"/size":7,"/vaddr":6443060608,"@id":"NhpAllocateAndGetInterfaceInfoFromStack"}
 {"/procedure_size":7,"/rva":1451264,"/size":7,"/vaddr":6443902208,"@id":"PeerCollabEnumObjects"}
-{"/rva":3159480,"/size":0,"/vaddr":6445610424,"@id":"QueryCollected"}
+{"/rva":3159496,"/size":0,"/vaddr":6445610440,"@id":"QueryCollected"}
 {"/procedure_size":7,"/rva":586672,"/size":7,"/vaddr":6443037616,"@id":"RasSetAutodialParamW"}
 {"/procedure_size":7,"/rva":1446704,"/size":7,"/vaddr":6443897648,"@id":"RemoveControlByHandle2"}
 {"/procedure_size":7,"/rva":638528,"/size":7,"/vaddr":6443089472,"@id":"RpcBindingFromStringBindingA"}

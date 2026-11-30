@@ -32,7 +32,7 @@
 {"/rva":2922080,"/size":0,"/vaddr":6445373024,"@id":"??_C@_0BG@NNOIKMI@HSTRING_UserMarshal64@"}
 {"/rva":3107944,"/size":0,"/vaddr":6445558888,"@id":"??_C@_0BG@PIDEBDBL@FileEncryptionStatusW@"}
 {"/rva":2785104,"/size":0,"/vaddr":6445236048,"@id":"??_C@_0BH@GBJHMEFJ@_DismSetTemplateString@"}
-{"/rva":3144888,"/size":0,"/vaddr":6445595832,"@id":"??_C@_0BH@ONKPLDPG@RtlStringCchPrintfW?5?$CFu@"}
+{"/rva":3144904,"/size":0,"/vaddr":6445595848,"@id":"??_C@_0BH@ONKPLDPG@RtlStringCchPrintfW?5?$CFu@"}
 {"/rva":3015088,"/size":0,"/vaddr":6445466032,"@id":"??_C@_0BI@ILNAFMMD@USObjectTypeToEventMask@"}
 {"/rva":3096488,"/size":0,"/vaddr":6445547432,"@id":"??_C@_0BI@MHCODCDO@wscAntiSpywareGetStatus@"}
 {"/rva":2486224,"/size":0,"/vaddr":6444937168,"@id":"??_C@_0BI@POECEIM@SetThreadExecutionState@"}
@@ -87,8 +87,8 @@
 {"/rva":2804928,"/size":0,"/vaddr":6445255872,"@id":"??_C@_0P@LFNBAHBG@BrushFromEnumI@"}
 {"/rva":2712232,"/size":0,"/vaddr":6445163176,"@id":"??_C@_0P@MADNBDEN@authbroker?4dll@"}
 {"/rva":2455612,"/size":0,"/vaddr":6444906556,"@id":"??_C@_13CACJPPAP@?$AAh@"}
-{"/rva":3133696,"/size":0,"/vaddr":6445584640,"@id":"??_C@_15EBBJNGIK@?$AAA?$AA?4@"}
-{"/rva":3134840,"/size":0,"/vaddr":6445585784,"@id":"??_C@_15ELBNGDED@?$AA?$CJ?$AAE@"}
+{"/rva":3133712,"/size":0,"/vaddr":6445584656,"@id":"??_C@_15EBBJNGIK@?$AAA?$AA?4@"}
+{"/rva":3134856,"/size":0,"/vaddr":6445585800,"@id":"??_C@_15ELBNGDED@?$AA?$CJ?$AAE@"}
 {"/rva":469088,"/size":0,"/vaddr":6442920032,"@id":"?BreakLogon@@YAXPEAGPEAU_LOGON@@@Z"}
 {"/rva":1368144,"/size":0,"/vaddr":6443819088,"@id":"?CvGetData@@YAJ_KKPEAX@Z"}
 {"/rva":1188408,"/size":220,"/vaddr":6443639352,"@id":"?Get@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"}
@@ -294,6 +294,6 @@
 {"/rva":726016,"/size":32,"/vaddr":6443176960,"@id":"ext_ms_win_uxtheme_themes_l1_1_3_GetImmersiveColorTypeFromName"}
 {"/rva":3347848,"/size":0,"/vaddr":6445798792,"@id":"gpOneCustomHashNode"}
 {"/rva":2665624,"/size":0,"/vaddr":6445116568,"@id":"sPositiveSign_buffer"}
-{"/rva":3236144,"/size":0,"/vaddr":6445687088,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":3236272,"/size":0,"/vaddr":6445687216,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":3236896,"/size":0,"/vaddr":6445687840,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3236224,"/size":0,"/vaddr":6445687168,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3236352,"/size":0,"/vaddr":6445687296,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3236976,"/size":0,"/vaddr":6445687920,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLN"}

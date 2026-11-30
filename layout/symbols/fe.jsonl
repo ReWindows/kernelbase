@@ -1,4 +1,4 @@
-{"/rva":3141256,"/size":0,"/vaddr":6445592200,"@id":"??_C@_07KEENBLCI@Type?5?$CFu@"}
+{"/rva":3141272,"/size":0,"/vaddr":6445592216,"@id":"??_C@_07KEENBLCI@Type?5?$CFu@"}
 {"/rva":2729272,"/size":0,"/vaddr":6445180216,"@id":"??_C@_09LPMCLJAG@aeinv?4dll@"}
 {"/rva":3073512,"/size":0,"/vaddr":6445524456,"@id":"??_C@_0BA@GOCJLLIL@sqlite3_str_new@"}
 {"/rva":3053712,"/size":0,"/vaddr":6445504656,"@id":"??_C@_0BA@KDNAGIHF@WerUIShowUpsell@"}
@@ -14,7 +14,7 @@
 {"/rva":2481800,"/size":0,"/vaddr":6444932744,"@id":"??_C@_0BD@NKFAFIPH@RecordFeatureUsage@"}
 {"/rva":2854368,"/size":0,"/vaddr":6445305312,"@id":"??_C@_0BD@PPLOELCL@unorm2_getInstance@"}
 {"/rva":2808472,"/size":0,"/vaddr":6445259416,"@id":"??_C@_0BE@KLLHOIIL@DwmDetachMilContent@"}
-{"/rva":3144136,"/size":0,"/vaddr":6445595080,"@id":"??_C@_0BE@LKOLJGAE@StringCchLengthW?5?$CFu@"}
+{"/rva":3144152,"/size":0,"/vaddr":6445595096,"@id":"??_C@_0BE@LKOLJGAE@StringCchLengthW?5?$CFu@"}
 {"/rva":2991144,"/size":0,"/vaddr":6445442088,"@id":"??_C@_0BE@PNNDNOFC@SHGetFolderLocation@"}
 {"/rva":2829352,"/size":0,"/vaddr":6445280296,"@id":"??_C@_0BF@EEKKLIKE@FwLoadIndirectString@"}
 {"/rva":3110192,"/size":0,"/vaddr":6445561136,"@id":"??_C@_0BF@EMHADHPM@ChangeServiceConfigA@"}
@@ -70,8 +70,8 @@
 {"/rva":2713272,"/size":0,"/vaddr":6445164216,"@id":"??_C@_0CJ@POBNAFPD@api?9ms?9win?9shell?9changenotify?9l@"}
 {"/rva":2693056,"/size":0,"/vaddr":6445144000,"@id":"??_C@_0CK@GFNMMEGC@ext?9ms?9win?9mininput?9extensions?9@"}
 {"/rva":2936712,"/size":0,"/vaddr":6445387656,"@id":"??_C@_0CM@HCOCGJJA@PolicyManager_GetPolicyIntGiven@"}
-{"/rva":3164976,"/size":0,"/vaddr":6445615920,"@id":"??_C@_0DJ@GPOAPNEH@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
-{"/rva":3150864,"/size":0,"/vaddr":6445601808,"@id":"??_C@_0EM@OFBOEDHN@onecore?2private?2base?2inc?2appmod@"}
+{"/rva":3164736,"/size":0,"/vaddr":6445615680,"@id":"??_C@_0DJ@GPOAPNEH@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
+{"/rva":3150880,"/size":0,"/vaddr":6445601824,"@id":"??_C@_0EM@OFBOEDHN@onecore?2private?2base?2inc?2appmod@"}
 {"/rva":2710832,"/size":0,"/vaddr":6445161776,"@id":"??_C@_0L@INCGNCNC@dbgeng?4dll@"}
 {"/rva":2710680,"/size":0,"/vaddr":6445161624,"@id":"??_C@_0L@MBCHFCNH@devmgr?4dll@"}
 {"/rva":2667432,"/size":0,"/vaddr":6445118376,"@id":"??_C@_0M@DOIBMFNF@wevtapi?4dll@"}
@@ -86,11 +86,11 @@
 {"/rva":3020872,"/size":0,"/vaddr":6445471816,"@id":"??_C@_0P@JGODEAAD@SetScrollRange@"}
 {"/rva":2807816,"/size":0,"/vaddr":6445258760,"@id":"??_C@_0P@NNBCMHAJ@DwmShowContact@"}
 {"/rva":2642768,"/size":0,"/vaddr":6445093712,"@id":"??_C@_13NOLLCAOD@?$AA?$AA@"}
-{"/rva":3132272,"/size":0,"/vaddr":6445583216,"@id":"??_C@_15FJPJLDKN@?$AAo?$AAV@"}
-{"/rva":3133504,"/size":0,"/vaddr":6445584448,"@id":"??_C@_15JECGNBCA@?$AA?9?$AA?0@"}
+{"/rva":3132288,"/size":0,"/vaddr":6445583232,"@id":"??_C@_15FJPJLDKN@?$AAo?$AAV@"}
+{"/rva":3133520,"/size":0,"/vaddr":6445584464,"@id":"??_C@_15JECGNBCA@?$AA?9?$AA?0@"}
 {"/rva":2460176,"/size":0,"/vaddr":6444911120,"@id":"??_C@_1BE@EDJJEBO@?$AAL?$AAa?$AAs?$AAt?$AAE?$AAn?$AAt?$AAr?$AAy@"}
-{"/rva":3165240,"/size":0,"/vaddr":6445616184,"@id":"??_C@_1BO@MDMBDJMH@?$AA?$CF?$AAs?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AA?$CF?$AAs@"}
-{"/rva":3167264,"/size":0,"/vaddr":6445618208,"@id":"??_C@_1DC@JGKFLOCH@?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAN?$AAa?$AAm@"}
+{"/rva":3165256,"/size":0,"/vaddr":6445616200,"@id":"??_C@_1BO@MDMBDJMH@?$AA?$CF?$AAs?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AA?$CF?$AAs@"}
+{"/rva":3167296,"/size":0,"/vaddr":6445618240,"@id":"??_C@_1DC@JGKFLOCH@?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAN?$AAa?$AAm@"}
 {"/rva":2659440,"/size":0,"/vaddr":6445110384,"@id":"??_C@_1HO@HJMDBJKN@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":59160,"/size":64,"/vaddr":6442510104,"@id":"?Alloc@GlobalHeap@Common@@SAJ_KPEAPEAX@Z"}
 {"/rva":1365536,"/size":0,"/vaddr":6443816480,"@id":"?CDPCreateDedupedDeviceQuery@@YAJPEAPEAPEAX@Z"}
@@ -166,7 +166,7 @@
 {"/procedure_size":7,"/rva":674384,"/size":7,"/vaddr":6443125328,"@id":"WlanPrivateDeleteProfile"}
 {"/rva":1266444,"/size":180,"/vaddr":6443717388,"@id":"WriteConsoleInputInternal"}
 {"/procedure_size":7,"/rva":664320,"/size":7,"/vaddr":6443115264,"@id":"WsReadMessageStart"}
-{"/rva":3234672,"/size":0,"/vaddr":6445685616,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_file_l1_1_0_dll"}
+{"/rva":3234752,"/size":0,"/vaddr":6445685696,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_file_l1_1_0_dll"}
 {"/rva":2372784,"/size":0,"/vaddr":6444823728,"@id":"__imp_EtwEventUnregister"}
 {"/rva":2371440,"/size":0,"/vaddr":6444822384,"@id":"__imp_NtDeletePrivateNamespace"}
 {"/rva":2371288,"/size":0,"/vaddr":6444822232,"@id":"__imp_NtSetInformationProcess"}

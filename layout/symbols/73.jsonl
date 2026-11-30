@@ -77,12 +77,12 @@
 {"/rva":2666816,"/size":0,"/vaddr":6445117760,"@id":"??_C@_0P@FMGOMOK@winsqlite3?4dll@"}
 {"/rva":2474912,"/size":0,"/vaddr":6444925856,"@id":"??_C@_0P@JEMCPMAB@GlobalAddAtomW@"}
 {"/rva":2828112,"/size":0,"/vaddr":6445279056,"@id":"??_C@_0P@JJLJFEOJ@FwTriggerRearm@"}
-{"/rva":3132640,"/size":0,"/vaddr":6445583584,"@id":"??_C@_15BEDBBCKG@?$AAm?$AAV@"}
-{"/rva":3135312,"/size":0,"/vaddr":6445586256,"@id":"??_C@_15FNFJHIMB@?$PP?I?$AAE@"}
-{"/rva":3133632,"/size":0,"/vaddr":6445584576,"@id":"??_C@_15HAEFEIFE@?$AA7?$AAE@"}
-{"/rva":3129424,"/size":0,"/vaddr":6445580368,"@id":"??_C@_19CHELHOHE@?$AAS?$AAa?$AAm?$AAr@"}
+{"/rva":3132656,"/size":0,"/vaddr":6445583600,"@id":"??_C@_15BEDBBCKG@?$AAm?$AAV@"}
+{"/rva":3135328,"/size":0,"/vaddr":6445586272,"@id":"??_C@_15FNFJHIMB@?$PP?I?$AAE@"}
+{"/rva":3133648,"/size":0,"/vaddr":6445584592,"@id":"??_C@_15HAEFEIFE@?$AA7?$AAE@"}
+{"/rva":3129440,"/size":0,"/vaddr":6445580384,"@id":"??_C@_19CHELHOHE@?$AAS?$AAa?$AAm?$AAr@"}
 {"/rva":2460616,"/size":0,"/vaddr":6444911560,"@id":"??_C@_1BM@CGDIAPDH@?$AAw?$AAi?$AAn?$AAn?$AAl?$AAs?$AAr?$AAe?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":3152088,"/size":0,"/vaddr":6445603032,"@id":"??_C@_1O@KPBFAGIH@?$AAH?$AAo?$AAs?$AAt?$AAI?$AAd@"}
+{"/rva":3152104,"/size":0,"/vaddr":6445603048,"@id":"??_C@_1O@KPBFAGIH@?$AAH?$AAo?$AAs?$AAt?$AAI?$AAd@"}
 {"/rva":59516,"/size":0,"/vaddr":6442510460,"@id":"?GetPackageInformationForCreateProcess@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAU23@PEAPEAXPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
 {"/rva":475664,"/size":0,"/vaddr":6442926608,"@id":"?PAL_BluetoothFindRadioClose@Nfp@@YAHPEAX@Z"}
 {"/rva":1460688,"/size":16,"/vaddr":6443911632,"@id":"?PAL_ServiceFreeTransientObjectSecurityAttribute@Nfp@@YAJPEAPEAU_SECURITY_ATTRIBUTES@@@Z"}
@@ -263,4 +263,4 @@
 {"/procedure_size":168,"/rva":140372,"/size":168,"/vaddr":6442591316,"@id":"tip::details::ProcessTestManager::TestOpen"}
 {"/rva":603008,"/size":16,"/vaddr":6443053952,"@id":"u_strlen"}
 {"/rva":3453568,"/size":0,"/vaddr":6445904512,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLA"}
-{"/rva":3238048,"/size":0,"/vaddr":6445688992,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3238128,"/size":0,"/vaddr":6445689072,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}

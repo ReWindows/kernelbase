@@ -81,11 +81,11 @@
 {"/rva":3100440,"/size":0,"/vaddr":6445551384,"@id":"??_C@_0P@LPDBEPJE@WwanOpenHandle@"}
 {"/rva":2935096,"/size":0,"/vaddr":6445386040,"@id":"??_C@_0P@MGIPOKAN@IsDefaultStore@"}
 {"/rva":2470040,"/size":0,"/vaddr":6444920984,"@id":"??_C@_0P@NBOPOPO@GetPackagePath@"}
-{"/rva":3131276,"/size":0,"/vaddr":6445582220,"@id":"??_C@_15MJIMBFJA@?$AA1?$AA1@"}
-{"/rva":3131808,"/size":0,"/vaddr":6445582752,"@id":"??_C@_15OCMFDKHE@?$AA?$EA?$PP?$LF@"}
-{"/rva":3132560,"/size":0,"/vaddr":6445583504,"@id":"??_C@_17HPBEHKDO@?$AAc?$AAm?$PP?$LD@"}
-{"/rva":3135624,"/size":0,"/vaddr":6445586568,"@id":"??_C@_19FJDNFBDB@?$AA?4?$AAn?$AAl?$AAx@"}
-{"/rva":3129184,"/size":0,"/vaddr":6445580128,"@id":"??_C@_19HLLPGEDI@?$AAK?$AAh?$AAa?$AAr@"}
+{"/rva":3131292,"/size":0,"/vaddr":6445582236,"@id":"??_C@_15MJIMBFJA@?$AA1?$AA1@"}
+{"/rva":3131824,"/size":0,"/vaddr":6445582768,"@id":"??_C@_15OCMFDKHE@?$AA?$EA?$PP?$LF@"}
+{"/rva":3132576,"/size":0,"/vaddr":6445583520,"@id":"??_C@_17HPBEHKDO@?$AAc?$AAm?$PP?$LD@"}
+{"/rva":3135640,"/size":0,"/vaddr":6445586584,"@id":"??_C@_19FJDNFBDB@?$AA?4?$AAn?$AAl?$AAx@"}
+{"/rva":3129200,"/size":0,"/vaddr":6445580144,"@id":"??_C@_19HLLPGEDI@?$AAK?$AAh?$AAa?$AAr@"}
 {"/rva":2641712,"/size":0,"/vaddr":6445092656,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
 {"/rva":2455288,"/size":0,"/vaddr":6444906232,"@id":"??_C@_1CG@MKABJPAC@?$AAO?$AAS?$AAM?$AAa?$AAx?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AAT?$AAe?$AAs@"}
 {"/rva":2455176,"/size":0,"/vaddr":6444906120,"@id":"??_C@_1M@OAJFFPML@?$AAF?$AAl?$AAa?$AAg?$AAs@"}
@@ -99,7 +99,7 @@
 {"/procedure_size":29,"/rva":1440800,"/size":29,"/vaddr":6443891744,"@id":"ASN1CEREncGeneralizedTime"}
 {"/procedure_size":29,"/rva":1362800,"/size":29,"/vaddr":6443813744,"@id":"AuthzInitializeRemoteAccessCheck"}
 {"/procedure_size":29,"/rva":1362848,"/size":29,"/vaddr":6443813792,"@id":"AuthzInitializeRemoteResourceManager"}
-{"/rva":2369952,"/size":0,"/vaddr":6444820896,"@id":"BaseUserProfileVariableName"}
+{"/rva":2369936,"/size":0,"/vaddr":6444820880,"@id":"BaseUserProfileVariableName"}
 {"/procedure_size":7,"/rva":578432,"/size":7,"/vaddr":6443029376,"@id":"BrIncQuota"}
 {"/procedure_size":32,"/rva":1369056,"/size":32,"/vaddr":6443820000,"@id":"CfQueryProgress"}
 {"/procedure_size":11,"/rva":1447360,"/size":11,"/vaddr":6443898304,"@id":"CoGetObjectContext"}

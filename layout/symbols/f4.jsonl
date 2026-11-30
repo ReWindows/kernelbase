@@ -83,10 +83,10 @@
 {"/rva":2892256,"/size":0,"/vaddr":6445343200,"@id":"??_C@_0P@IFIKILDC@acmStreamClose@"}
 {"/rva":2765008,"/size":0,"/vaddr":6445215952,"@id":"??_C@_0P@KKKNLCGB@CoreUICreateEx@"}
 {"/rva":3109944,"/size":0,"/vaddr":6445560888,"@id":"??_C@_0P@OACFAAAJ@ControlService@"}
-{"/rva":3131976,"/size":0,"/vaddr":6445582920,"@id":"??_C@_15FPHBLEDD@?$AAs?$AA?$AD@"}
-{"/rva":3134760,"/size":0,"/vaddr":6445585704,"@id":"??_C@_15KHEOOBCO@?$AA?$CB?$AAE@"}
+{"/rva":3131992,"/size":0,"/vaddr":6445582936,"@id":"??_C@_15FPHBLEDD@?$AAs?$AA?$AD@"}
+{"/rva":3134776,"/size":0,"/vaddr":6445585720,"@id":"??_C@_15KHEOOBCO@?$AA?$CB?$AAE@"}
 {"/rva":2459896,"/size":0,"/vaddr":6444910840,"@id":"??_C@_1BE@EADGOPOI@?$AAO?$AAp?$AAe?$AAn?$AAS?$AAt?$AAa?$AAt?$AAe@"}
-{"/rva":3159960,"/size":0,"/vaddr":6445610904,"@id":"??_C@_1CE@CPIJJION@?$AAp?$AAo?$AAl?$AAi?$AAc?$AAy?$AAm?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?4?$AAd@"}
+{"/rva":3159976,"/size":0,"/vaddr":6445610920,"@id":"??_C@_1CE@CPIJJION@?$AAp?$AAo?$AAl?$AAi?$AAc?$AAy?$AAm?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?4?$AAd@"}
 {"/rva":2638144,"/size":0,"/vaddr":6445089088,"@id":"??_C@_1FC@FGFAEMNC@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn@"}
 {"/rva":511640,"/size":0,"/vaddr":6442962584,"@id":"?Load@BcryptLibrary@Common@@SAJXZ"}
 {"/rva":136544,"/size":460,"/vaddr":6442587488,"@id":"?NotifyFailure@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z"}
@@ -161,7 +161,7 @@
 {"/procedure_size":29,"/rva":1428448,"/size":29,"/vaddr":6443879392,"@id":"StretchBlt"}
 {"/procedure_size":7,"/rva":620624,"/size":7,"/vaddr":6443071568,"@id":"TF_SetShowFloatingStatus"}
 {"/procedure_size":4,"/rva":586352,"/size":4,"/vaddr":6443037296,"@id":"ToplIterGetObject"}
-{"/rva":3305266,"/size":0,"/vaddr":6445756210,"@id":"TraceMessageVa#1"}
+{"/rva":3305346,"/size":0,"/vaddr":6445756290,"@id":"TraceMessageVa#1"}
 {"/procedure_size":7,"/rva":659472,"/size":7,"/vaddr":6443110416,"@id":"VaultAddItem"}
 {"/procedure_size":7,"/rva":672896,"/size":7,"/vaddr":6443123840,"@id":"WFDDiscoverDevicesExInt"}
 {"/procedure_size":7,"/rva":586896,"/size":7,"/vaddr":6443037840,"@id":"WFDLowPrivOpenHandleInt"}

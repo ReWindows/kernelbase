@@ -9,7 +9,7 @@
 {"/rva":2607080,"/size":0,"/vaddr":6445058024,"@id":"??_C@_0BA@PMBNAOMO@FreeCertificate@"}
 {"/rva":2729896,"/size":0,"/vaddr":6445180840,"@id":"??_C@_0BB@CJONFONK@AcmEngineCollect@"}
 {"/rva":2897600,"/size":0,"/vaddr":6445348544,"@id":"??_C@_0BB@EJMAEOC@CtfImeProcessKey@"}
-{"/rva":3149888,"/size":0,"/vaddr":6445600832,"@id":"??_C@_0BB@GKIDIJKB@Len?5?$CFu?5maxLen?5?$CFu@"}
+{"/rva":3149904,"/size":0,"/vaddr":6445600848,"@id":"??_C@_0BB@GKIDIJKB@Len?5?$CFu?5maxLen?5?$CFu@"}
 {"/rva":2993600,"/size":0,"/vaddr":6445444544,"@id":"??_C@_0BB@MFPAJIMI@SHGetInverseCMAP@"}
 {"/rva":2932024,"/size":0,"/vaddr":6445382968,"@id":"??_C@_0BB@NHOMMCFF@PeerGraphStartup@"}
 {"/rva":2905488,"/size":0,"/vaddr":6445356432,"@id":"??_C@_0BB@PIHFJODE@I_NetNotifyDelta@"}
@@ -17,7 +17,7 @@
 {"/rva":2885504,"/size":0,"/vaddr":6445336448,"@id":"??_C@_0BC@FCLOBHLE@RaCheckRpcAllowed@"}
 {"/rva":2593416,"/size":0,"/vaddr":6445044360,"@id":"??_C@_0BC@FPFOPDNN@RadioDeviceCreate@"}
 {"/rva":2507216,"/size":0,"/vaddr":6444958160,"@id":"??_C@_0BC@KLHCNPMF@midiInGetDevCapsA@"}
-{"/rva":3147496,"/size":0,"/vaddr":6445598440,"@id":"??_C@_0BC@KMMLAKMC@EnsureCapacity?5?$CFu@"}
+{"/rva":3147512,"/size":0,"/vaddr":6445598456,"@id":"??_C@_0BC@KMMLAKMC@EnsureCapacity?5?$CFu@"}
 {"/rva":2905312,"/size":0,"/vaddr":6445356256,"@id":"??_C@_0BC@NJNFBPOO@NetILogonSamLogon@"}
 {"/rva":2526008,"/size":0,"/vaddr":6444976952,"@id":"??_C@_0BC@OFKPAEKI@PropBag_Serialize@"}
 {"/rva":2531384,"/size":0,"/vaddr":6444982328,"@id":"??_C@_0BC@PCDIGFCC@LsaProfileDeleted@"}
@@ -108,12 +108,12 @@
 {"/rva":2806896,"/size":0,"/vaddr":6445257840,"@id":"??_C@_0P@JBJDLHAJ@BuildAnimation@"}
 {"/rva":2599784,"/size":0,"/vaddr":6445050728,"@id":"??_C@_0P@KHFKNDDF@SQLDescribeCol@"}
 {"/rva":2474208,"/size":0,"/vaddr":6444925152,"@id":"??_C@_0P@LPLPDBEI@CmsOpenStorage@"}
-{"/rva":3134728,"/size":0,"/vaddr":6445585672,"@id":"??_C@_15IPOGPLCE@?$PP?$LA?$AA?9@"}
-{"/rva":3132904,"/size":0,"/vaddr":6445583848,"@id":"??_C@_15OBGAPKKA@?$AAf?$AAl@"}
-{"/rva":3133144,"/size":0,"/vaddr":6445584088,"@id":"??_C@_15PPIGJPLK@?$PP?$NO?$PP?$LM@"}
+{"/rva":3134744,"/size":0,"/vaddr":6445585688,"@id":"??_C@_15IPOGPLCE@?$PP?$LA?$AA?9@"}
+{"/rva":3132920,"/size":0,"/vaddr":6445583864,"@id":"??_C@_15OBGAPKKA@?$AAf?$AAl@"}
+{"/rva":3133160,"/size":0,"/vaddr":6445584104,"@id":"??_C@_15PPIGJPLK@?$PP?$NO?$PP?$LM@"}
 {"/rva":2455576,"/size":0,"/vaddr":6444906520,"@id":"??_C@_1BA@EIPOFNAH@?$AAS?$AAi?$AAs?$AAP?$AAa?$AAt?$AAh@"}
-{"/rva":3141480,"/size":0,"/vaddr":6445592424,"@id":"??_C@_1CG@MLNJJBMF@?$AAR?$AAe?$AAa?$AAd?$AAS?$AAt?$AAa?$AAt?$AAe?$AAA?$AAt?$AAo?$AAm?$AAV?$AAa@"}
-{"/rva":3136360,"/size":0,"/vaddr":6445587304,"@id":"??_C@_1O@IGBEALDG@?$AAR?$AAe?$AAg?$AAi?$AAo?$AAn@"}
+{"/rva":3141496,"/size":0,"/vaddr":6445592440,"@id":"??_C@_1CG@MLNJJBMF@?$AAR?$AAe?$AAa?$AAd?$AAS?$AAt?$AAa?$AAt?$AAe?$AAA?$AAt?$AAo?$AAm?$AAV?$AAa@"}
+{"/rva":3136376,"/size":0,"/vaddr":6445587320,"@id":"??_C@_1O@IGBEALDG@?$AAR?$AAe?$AAg?$AAi?$AAo?$AAn@"}
 {"/rva":1121440,"/size":0,"/vaddr":6443572384,"@id":"??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z"}
 {"/rva":89632,"/size":0,"/vaddr":6442540576,"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z"}
 {"/rva":97760,"/size":0,"/vaddr":6442548704,"@id":"?GetEffectiveLocationByUserAndPackage@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1AEAV?$unique_ptr@$$BY0A@GU?$default_delete@$$BY0A@G@wistd@@@wistd@@@Z"}
@@ -136,7 +136,7 @@
 {"/procedure_size":4,"/rva":581968,"/size":4,"/vaddr":6443032912,"@id":"DSA_DeleteItem"}
 {"/procedure_size":29,"/rva":1392688,"/size":29,"/vaddr":6443843632,"@id":"DevRtlCreateTextLogSectionW"}
 {"/rva":1390032,"/size":48,"/vaddr":6443840976,"@id":"DeviceCredentialMgrUpdateAuthenticationStage"}
-{"/rva":3159464,"/size":0,"/vaddr":6445610408,"@id":"DeviceMissing"}
+{"/rva":3159480,"/size":0,"/vaddr":6445610424,"@id":"DeviceMissing"}
 {"/rva":576880,"/size":0,"/vaddr":6443027824,"@id":"EnableAnimations"}
 {"/procedure_size":29,"/rva":1351728,"/size":29,"/vaddr":6443802672,"@id":"EnumDependentServicesW"}
 {"/procedure_size":29,"/rva":1347680,"/size":29,"/vaddr":6443798624,"@id":"EvtClose"}

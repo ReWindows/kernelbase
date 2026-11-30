@@ -29,7 +29,7 @@
 {"/rva":2466536,"/size":0,"/vaddr":6444917480,"@id":"??_C@_0BH@CAKPNFME@AppContainerFreeMemory@"}
 {"/rva":3100136,"/size":0,"/vaddr":6445551080,"@id":"??_C@_0BH@IHKHCLFE@WwanProfileCopyProfile@"}
 {"/rva":2546024,"/size":0,"/vaddr":6444996968,"@id":"??_C@_0BH@JPHJNNII@ManageCI_ValidateState@"}
-{"/rva":3141456,"/size":0,"/vaddr":6445592400,"@id":"??_C@_0BI@CFNLKLCH@ReadSettingFromAtom?5?$CFws@"}
+{"/rva":3141472,"/size":0,"/vaddr":6445592416,"@id":"??_C@_0BI@CFNLKLCH@ReadSettingFromAtom?5?$CFws@"}
 {"/rva":3025840,"/size":0,"/vaddr":6445476784,"@id":"??_C@_0BI@DFKBFLJE@GetProcessWindowStation@"}
 {"/rva":2566536,"/size":0,"/vaddr":6445017480,"@id":"??_C@_0BI@OJMFBBLL@ScriptGetFontScriptTags@"}
 {"/rva":2581000,"/size":0,"/vaddr":6445031944,"@id":"??_C@_0BJ@GKDOMFNP@HamHostIdCreateSingleUse@"}
@@ -66,7 +66,7 @@
 {"/rva":2690936,"/size":0,"/vaddr":6445141880,"@id":"??_C@_0DC@GMMKADLE@ext?9ms?9win?9ntdsa?9activedirector@"}
 {"/rva":2694904,"/size":0,"/vaddr":6445145848,"@id":"??_C@_0DC@MKNHMMDA@ext?9ms?9win?9hyperv?9devicevirtual@"}
 {"/rva":2735416,"/size":0,"/vaddr":6445186360,"@id":"??_C@_0DF@FJGACKCH@IsPackageFamilyInUninstallBlock@"}
-{"/rva":3164368,"/size":0,"/vaddr":6445615312,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryI@"}
+{"/rva":3164384,"/size":0,"/vaddr":6445615328,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryI@"}
 {"/rva":2671488,"/size":0,"/vaddr":6445122432,"@id":"??_C@_0L@CNBOKMEN@msasn1?4dll@"}
 {"/rva":2669664,"/size":0,"/vaddr":6445120608,"@id":"??_C@_0L@NDNMEOLA@rasman?4dll@"}
 {"/rva":2858808,"/size":0,"/vaddr":6445309752,"@id":"??_C@_0N@NLEGAHGJ@ImmGetHotKey@"}
@@ -76,7 +76,7 @@
 {"/rva":3035400,"/size":0,"/vaddr":6445486344,"@id":"??_C@_0O@HPIAPJGK@IsThemeActive@"}
 {"/rva":2590032,"/size":0,"/vaddr":6445040976,"@id":"??_C@_0O@JCHJNBIG@SetInputFocus@"}
 {"/rva":2903568,"/size":0,"/vaddr":6445354512,"@id":"??_C@_0P@LIKJCGKL@NCryptSignHash@"}
-{"/rva":3137608,"/size":0,"/vaddr":6445588552,"@id":"??_C@_1CC@MOHCPBPG@?$AA?2?$AA?2?$AA?$CF?$AAC?$AAO?$AAM?$AAP?$AAU?$AAT?$AAE?$AAR?$AAN?$AAA?$AAM?$AAE@"}
+{"/rva":3137624,"/size":0,"/vaddr":6445588568,"@id":"??_C@_1CC@MOHCPBPG@?$AA?2?$AA?2?$AA?$CF?$AAC?$AAO?$AAM?$AAP?$AAU?$AAT?$AAE?$AAR?$AAN?$AAA?$AAM?$AAE@"}
 {"/rva":429376,"/size":160,"/vaddr":6442880320,"@id":"?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEBX@Z"}
 {"/rva":478592,"/size":0,"/vaddr":6442929536,"@id":"?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
 {"/rva":171876,"/size":64,"/vaddr":6442622820,"@id":"?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z"}
@@ -94,10 +94,10 @@
 {"/procedure_size":17,"/rva":1443088,"/size":17,"/vaddr":6443894032,"@id":"ASN1octetstring_free"}
 {"/rva":418448,"/size":68,"/vaddr":6442869392,"@id":"AdjustTokenPrivileges"}
 {"/rva":685552,"/size":208,"/vaddr":6443136496,"@id":"AppContainerRegisterSid"}
-{"/rva":3128592,"/size":0,"/vaddr":6445579536,"@id":"AppModelProcessStartFailureCheckpointAppDataCreation"}
+{"/rva":3128608,"/size":0,"/vaddr":6445579552,"@id":"AppModelProcessStartFailureCheckpointAppDataCreation"}
 {"/procedure_size":7,"/rva":577936,"/size":7,"/vaddr":6443028880,"@id":"BCryptQueryContextConfiguration"}
 {"/rva":386768,"/size":144,"/vaddr":6442837712,"@id":"BaseRegCloseKeyInternal"}
-{"/rva":3342376,"/size":0,"/vaddr":6445793320,"@id":"BasepMfErrorMsg"}
+{"/rva":3342368,"/size":0,"/vaddr":6445793312,"@id":"BasepMfErrorMsg"}
 {"/procedure_size":7,"/rva":575168,"/size":7,"/vaddr":6443026112,"@id":"CM_Open_DevNode_Key#1"}
 {"/procedure_size":7,"/rva":580784,"/size":7,"/vaddr":6443031728,"@id":"CM_Register_Device_Interface_ExW"}
 {"/procedure_size":29,"/rva":1376976,"/size":29,"/vaddr":6443827920,"@id":"CertFindAttribute"}
@@ -285,4 +285,4 @@
 {"/procedure_size":124,"/rva":30864,"/size":124,"/vaddr":6442481808,"@id":"tip::details::DurableTestManager<tip::details::TipRegistryStorage>::FindLatestTestInStorage"}
 {"/rva":603808,"/size":16,"/vaddr":6443054752,"@id":"ucol_close"}
 {"/rva":604032,"/size":16,"/vaddr":6443054976,"@id":"udat_getCalendar"}
-{"/rva":3245736,"/size":0,"/vaddr":6445696680,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3245816,"/size":0,"/vaddr":6445696760,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLB"}

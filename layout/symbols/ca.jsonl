@@ -39,7 +39,7 @@
 {"/rva":3108272,"/size":0,"/vaddr":6445559216,"@id":"??_C@_0BG@FNODJM@EnumServicesStatusExW@"}
 {"/rva":2981144,"/size":0,"/vaddr":6445432088,"@id":"??_C@_0BG@JPGNMJFH@RtlDestroyGrowingList@"}
 {"/rva":2626872,"/size":0,"/vaddr":6445077816,"@id":"??_C@_0BG@ONNFAAHC@SHSetInstanceExplorer@"}
-{"/rva":3139096,"/size":0,"/vaddr":6445590040,"@id":"??_C@_0BH@DPOPCHF@GetPublisherRootFolder@"}
+{"/rva":3139112,"/size":0,"/vaddr":6445590056,"@id":"??_C@_0BH@DPOPCHF@GetPublisherRootFolder@"}
 {"/rva":2920712,"/size":0,"/vaddr":6445371656,"@id":"??_C@_0BH@GOBEDEA@ObjectStublessClient12@"}
 {"/rva":3079056,"/size":0,"/vaddr":6445530000,"@id":"??_C@_0BH@MLDGFIFF@_WinStationNotifyLogon@"}
 {"/rva":2998264,"/size":0,"/vaddr":6445449208,"@id":"??_C@_0BH@NFJKANDI@SLDepositMigrationBlob@"}
@@ -84,7 +84,7 @@
 {"/rva":2544368,"/size":0,"/vaddr":6444995312,"@id":"??_C@_0CE@DBGMBCPF@GetPlatformSpecificDeviceContro@"}
 {"/rva":2593592,"/size":0,"/vaddr":6445044536,"@id":"??_C@_0CF@CKOFBKDA@TeredoExtReleaseTeredoConsumerH@"}
 {"/rva":2501800,"/size":0,"/vaddr":6444952744,"@id":"??_C@_0CH@MCJHKDFD@D3DKMTNetDispStopMiracastDispla@"}
-{"/rva":3150464,"/size":0,"/vaddr":6445601408,"@id":"??_C@_0CH@PKCADIIE@RtlStringCchCopyNW?5?$CFws?5depth?5?$CFu@"}
+{"/rva":3150480,"/size":0,"/vaddr":6445601424,"@id":"??_C@_0CH@PKCADIIE@RtlStringCchCopyNW?5?$CFws?5depth?5?$CFu@"}
 {"/rva":2719184,"/size":0,"/vaddr":6445170128,"@id":"??_C@_0CI@CANKKALP@api?9ms?9win?9ngc?9serialization?9l1@"}
 {"/rva":2533488,"/size":0,"/vaddr":6444984432,"@id":"??_C@_0CJ@PABNHMBI@CompleteAppExecutionAliasProces@"}
 {"/rva":2677208,"/size":0,"/vaddr":6445128152,"@id":"??_C@_0CM@EBJLMPFG@ext?9ms?9win?9shell?9fileplaceholde@"}
@@ -105,11 +105,11 @@
 {"/rva":3018328,"/size":0,"/vaddr":6445469272,"@id":"??_C@_0O@GLGIOMMO@CopyStgMedium@"}
 {"/rva":2805008,"/size":0,"/vaddr":6445255952,"@id":"??_C@_0O@LDPNELCO@WaitMessageEx@"}
 {"/rva":2924760,"/size":0,"/vaddr":6445375704,"@id":"??_C@_0P@KHOCNDJK@CoInitializeEx@"}
-{"/rva":3133032,"/size":0,"/vaddr":6445583976,"@id":"??_C@_15BCINHJML@?$PP?P?$PP?$LH@"}
-{"/rva":3133872,"/size":0,"/vaddr":6445584816,"@id":"??_C@_15HAIBFMBH@?$AAE?$AA?0@"}
-{"/rva":3132264,"/size":0,"/vaddr":6445583208,"@id":"??_C@_15HGOKHIAF@?$AAA?$AAU@"}
-{"/rva":3134464,"/size":0,"/vaddr":6445585408,"@id":"??_C@_15LMAHIFEC@?$AA4?$AAI@"}
-{"/rva":3129296,"/size":0,"/vaddr":6445580240,"@id":"??_C@_19ILGAEGKN@?$AAN?$AAk?$AAo?$AAo@"}
+{"/rva":3133048,"/size":0,"/vaddr":6445583992,"@id":"??_C@_15BCINHJML@?$PP?P?$PP?$LH@"}
+{"/rva":3133888,"/size":0,"/vaddr":6445584832,"@id":"??_C@_15HAIBFMBH@?$AAE?$AA?0@"}
+{"/rva":3132280,"/size":0,"/vaddr":6445583224,"@id":"??_C@_15HGOKHIAF@?$AAA?$AAU@"}
+{"/rva":3134480,"/size":0,"/vaddr":6445585424,"@id":"??_C@_15LMAHIFEC@?$AA4?$AAI@"}
+{"/rva":3129312,"/size":0,"/vaddr":6445580256,"@id":"??_C@_19ILGAEGKN@?$AAN?$AAk?$AAo?$AAo@"}
 {"/rva":2457352,"/size":0,"/vaddr":6444908296,"@id":"??_C@_1BI@BNFKGMFK@?$AAs?$AAh?$AAe?$AAl?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":775744,"/size":0,"/vaddr":6443226688,"@id":"?CDPSetAppControlHostCallback@@YAJPEAPEAX@Z"}
 {"/rva":70768,"/size":0,"/vaddr":6442521712,"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z"}
@@ -163,7 +163,7 @@
 {"/procedure_size":7,"/rva":1460528,"/size":7,"/vaddr":6443911472,"@id":"OpenProvisioningPackage"}
 {"/procedure_size":25,"/rva":682780,"/size":25,"/vaddr":6443133724,"@id":"PsspMapNtPriorityToWin32"}
 {"/rva":226816,"/size":1680,"/vaddr":6442677760,"@id":"RegGetValueW#1"}
-{"/rva":3299022,"/size":0,"/vaddr":6445749966,"@id":"ReleaseSRWLockExclusive#1"}
+{"/rva":3299102,"/size":0,"/vaddr":6445750046,"@id":"ReleaseSRWLockExclusive#1"}
 {"/procedure_size":32,"/rva":1357296,"/size":32,"/vaddr":6443808240,"@id":"RemoveTraceCallback"}
 {"/procedure_size":16,"/rva":1473344,"/size":16,"/vaddr":6443924288,"@id":"SHGetKnownFolderItem"}
 {"/procedure_size":7,"/rva":1394512,"/size":7,"/vaddr":6443845456,"@id":"SafeStringToDword"}
@@ -317,4 +317,4 @@
 {"/rva":725360,"/size":0,"/vaddr":6443176304,"@id":"ext_ms_win_xaudio_platform_l1_1_0_XAudioHeapFree"}
 {"/rva":3349680,"/size":0,"/vaddr":6445800624,"@id":"gpACPHashN"}
 {"/procedure_size":193,"/rva":390892,"/size":193,"/vaddr":6442841836,"@id":"tip::details::TestExpirationTimer::StartTimer"}
-{"/rva":3245392,"/size":0,"/vaddr":6445696336,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3245472,"/size":0,"/vaddr":6445696416,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-0_NULL_THUNK_DATA_DLB"}

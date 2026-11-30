@@ -1,5 +1,5 @@
 {"/rva":50552,"/size":124,"/vaddr":6442501496,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
-{"/rva":3138228,"/size":0,"/vaddr":6445589172,"@id":"??_C@_03CLCAEGCJ@new@"}
+{"/rva":3138244,"/size":0,"/vaddr":6445589188,"@id":"??_C@_03CLCAEGCJ@new@"}
 {"/rva":3101636,"/size":0,"/vaddr":6445552580,"@id":"??_C@_04FAGKJGMG@?4pdf@"}
 {"/rva":3111048,"/size":0,"/vaddr":6445561992,"@id":"??_C@_06OILBHEO@AddAce@"}
 {"/rva":3032576,"/size":0,"/vaddr":6445483520,"@id":"??_C@_09BCOPEBIJ@ExpandRtm@"}
@@ -98,11 +98,11 @@
 {"/rva":2860584,"/size":0,"/vaddr":6445311528,"@id":"??_C@_0P@LEFDIADA@SetDnsSettings@"}
 {"/rva":3049840,"/size":0,"/vaddr":6445500784,"@id":"??_C@_0P@LOBIBKN@WsFreeListener@"}
 {"/rva":2928520,"/size":0,"/vaddr":6445379464,"@id":"??_C@_0P@LODDKDHG@OneXQueryState@"}
-{"/rva":3135432,"/size":0,"/vaddr":6445586376,"@id":"??_C@_15DGNHAING@?$AA?5?$AAN@"}
-{"/rva":3129072,"/size":0,"/vaddr":6445580016,"@id":"??_C@_19HBDMMJPH@?$AAA?$AAr?$AAm?$AAi@"}
-{"/rva":3135832,"/size":0,"/vaddr":6445586776,"@id":"??_C@_1BG@IDPMNIFP@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAe?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":3170128,"/size":0,"/vaddr":6445621072,"@id":"??_C@_1BI@IHAIEPGC@?$AA?2?$AAM?$AAe?$AAd?$AAi?$AAa?$AA?5?$AAT?$AAy?$AAp?$AAe@"}
-{"/rva":3114784,"/size":0,"/vaddr":6445565728,"@id":"??_C@_1BK@LABJKOM@?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2@"}
+{"/rva":3135448,"/size":0,"/vaddr":6445586392,"@id":"??_C@_15DGNHAING@?$AA?5?$AAN@"}
+{"/rva":3129088,"/size":0,"/vaddr":6445580032,"@id":"??_C@_19HBDMMJPH@?$AAA?$AAr?$AAm?$AAi@"}
+{"/rva":3135848,"/size":0,"/vaddr":6445586792,"@id":"??_C@_1BG@IDPMNIFP@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAe?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":3170216,"/size":0,"/vaddr":6445621160,"@id":"??_C@_1BI@IHAIEPGC@?$AA?2?$AAM?$AAe?$AAd?$AAi?$AAa?$AA?5?$AAT?$AAy?$AAp?$AAe@"}
+{"/rva":3114800,"/size":0,"/vaddr":6445565744,"@id":"??_C@_1BK@LABJKOM@?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2@"}
 {"/rva":2659568,"/size":0,"/vaddr":6445110512,"@id":"??_C@_1CA@JDAKIDNM@?$AAA?$AAp?$AAp?$AAx?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe@"}
 {"/rva":76620,"/size":0,"/vaddr":6442527564,"@id":"?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAG_K@Z"}
 {"/rva":98428,"/size":0,"/vaddr":6442549372,"@id":"?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1AEA_J@Z"}

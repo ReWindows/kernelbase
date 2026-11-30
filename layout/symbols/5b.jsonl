@@ -86,8 +86,8 @@
 {"/rva":2555576,"/size":0,"/vaddr":6445006520,"@id":"??_C@_0P@EDOPIGEG@WaitRemotePipe@"}
 {"/rva":2901376,"/size":0,"/vaddr":6445352320,"@id":"??_C@_0P@HMPHLAAF@NaRuleValidate@"}
 {"/rva":2848232,"/size":0,"/vaddr":6445299176,"@id":"??_C@_0P@PDGDIDNF@GdipCreatePath@"}
-{"/rva":3134520,"/size":0,"/vaddr":6445585464,"@id":"??_C@_15MPPALFB@?$AA?4?$AAJ@"}
-{"/rva":3132968,"/size":0,"/vaddr":6445583912,"@id":"??_C@_15PPGKIADG@?$AA?$HO?$AAv@"}
+{"/rva":3134536,"/size":0,"/vaddr":6445585480,"@id":"??_C@_15MPPALFB@?$AA?4?$AAJ@"}
+{"/rva":3132984,"/size":0,"/vaddr":6445583928,"@id":"??_C@_15PPGKIADG@?$AA?$HO?$AAv@"}
 {"/rva":2455592,"/size":0,"/vaddr":6444906536,"@id":"??_C@_17ONNCDEJM@?$AA_?$AAp?$AA0@"}
 {"/rva":1365584,"/size":0,"/vaddr":6443816528,"@id":"?CDPCreateAllDevicesQueryForUser@@YAJ_KPEAPEAPEAX@Z"}
 {"/rva":1368224,"/size":32,"/vaddr":6443819168,"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"}
