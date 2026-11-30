@@ -11,7 +11,6 @@
 {"@id":"DwmTetherContact","symbol_ids":["DwmTetherContact"]}
 {"@id":"FWUpdateDynamicKeywordAddress0","symbol_ids":["FWUpdateDynamicKeywordAddress0"]}
 {"@id":"FaxSetExtensionDataA","symbol_ids":["FaxSetExtensionDataA"]}
-{"@id":"Feature_2087129403__private_IsEnabledFallback","symbol_ids":["Feature_2087129403__private_IsEnabledFallback"]}
 {"@id":"GdipGetPenColor","symbol_ids":["GdipGetPenColor"]}
 {"@id":"GetActivePwrScheme","symbol_ids":["GetActivePwrScheme"]}
 {"@id":"GetGeoInfoFromGeoId","symbol_ids":["GetGeoInfoFromGeoId"]}
