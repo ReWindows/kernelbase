@@ -2,6 +2,7 @@
 {"@id":"??$_Reallocate@$0A@@?$vector@GU?$allocator@G@details_abi@tip2@@@std@@AEAAXAEA_K@Z","symbol_ids":["??$_Reallocate@$0A@@?$vector@GU?$allocator@G@details_abi@tip2@@@std@@AEAAXAEA_K@Z"]}
 {"@id":"??$parse_type@D@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@D@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
 {"@id":"??0TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ","symbol_ids":["??0TipRegistryAggregateResultsStorage@details@tip2@@QEAA@XZ"]}
+{"@id":"??R?$__func@P6AXIW4__FC_Report_Kind@@IPEBDJPEAX@_E$$A6AXI0I1J2@Z@__function@wistd@@UEAAX$$QEAI$$QEAW4__FC_Report_Kind@@0$$QEAPEBD$$QEAJ$$QEAPEAX@Z","symbol_ids":["??R?$__func@P6AXIW4__FC_Report_Kind@@IPEBDJPEAX@_E$$A6AXI0I1J2@Z@__function@wistd@@UEAAX$$QEAI$$QEAW4__FC_Report_Kind@@0$$QEAPEBD$$QEAJ$$QEAPEAX@Z"]}
 {"@id":"?Append@ShStrW@@QEAAJPEBGK@Z","symbol_ids":["?Append@ShStrW@@QEAAJPEBGK@Z"]}
 {"@id":"?EnumerateContainerItems@StateContainer@@QEAAJW4tag_ENUMERATE_ITEM_TYPE@@PEAUtag_STATE_ENUM_ITEM@@PEAI@Z","symbol_ids":["?EnumerateContainerItems@StateContainer@@QEAAJW4tag_ENUMERATE_ITEM_TYPE@@PEAUtag_STATE_ENUM_ITEM@@PEAI@Z"]}
 {"@id":"BytesToDigits","symbol_ids":["BytesToDigits"]}

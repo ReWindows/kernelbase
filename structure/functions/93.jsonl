@@ -1,7 +1,7 @@
+{"@id":"<lambda_ab847ca6ef09e7e9991c2922a5556920>::operator()","symbol_ids":["<lambda_ab847ca6ef09e7e9991c2922a5556920>::operator()"]}
 {"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z","symbol_ids":["??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"]}
 {"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","tip2::details::TestInProductionTelemetry::ReportTestResult<3,35184372088844>"]}
 {"@id":"??$_Make_heap_unchecked@PEAIU?$less@X@std@@@std@@YAXPEAI0U?$less@X@0@@Z","symbol_ids":["??$_Make_heap_unchecked@PEAIU?$less@X@std@@@std@@YAXPEAI0U?$less@X@0@@Z"]}
-{"@id":"??_ETestInProductionTelemetry@details@tip2@@UEAAPEAXI@Z","symbol_ids":["??_ETestInProductionTelemetry@details@tip2@@UEAAPEAXI@Z","??_GTestInProductionTelemetry@details@tip2@@UEAAPEAXI@Z"]}
 {"@id":"?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z","AppIntegrityExtensions::AppxIntegrityCheck"]}
 {"@id":"?GetReportingHash@details@tip2@@YAIAEBUTipReportingInfo@@@Z","symbol_ids":["?GetReportingHash@details@tip2@@YAIAEBUTipReportingInfo@@@Z"]}
 {"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ","symbol_ids":["?NotifyFragment@URL_STRING@@QEAAXXZ"]}
@@ -22,3 +22,4 @@
 {"@id":"SetupComm","symbol_ids":["SetupComm"]}
 {"@id":"SubscribeStateChangeNotification","symbol_ids":["SubscribeStateChangeNotification"]}
 {"@id":"_tlgWriteTransfer_EtwEventWriteTransfer","symbol_ids":["_tlgWriteTransfer_EtwEventWriteTransfer"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_b4fe8c3f041ef704305c8b82ba7af9fb> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_b4fe8c3f041ef704305c8b82ba7af9fb> >::NotifyFailure"]}

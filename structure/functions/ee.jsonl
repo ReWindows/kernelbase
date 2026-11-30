@@ -1,5 +1,5 @@
-{"@id":"<lambda_2689d73685ab76f2fc580fb19da1ea33>::operator()","symbol_ids":["<lambda_2689d73685ab76f2fc580fb19da1ea33>::operator()"]}
 {"@id":"??$HashThePublisher@GPEBG@ReservedForLocalUse@@YAJIPEBGIAEAIPEAG@Z","symbol_ids":["??$HashThePublisher@GPEBG@ReservedForLocalUse@@YAJIPEBGIAEAIPEAG@Z"]}
+{"@id":"??$parse_type@F@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@F@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
 {"@id":"?GetDependencyGraph@ReservedForLocalUse@@YAJPEAU_APPX_PROCESS_CONTEXT@@PEAPEBU_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@@Z","symbol_ids":["?GetDependencyGraph@ReservedForLocalUse@@YAJPEAU_APPX_PROCESS_CONTEXT@@PEAPEBU_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@@Z"]}
 {"@id":"?GetSchemeTypeAndFlagsSpecialW@@YA?AW4URL_SCHEME@@PEAGKPEAK@Z","symbol_ids":["?GetSchemeTypeAndFlagsSpecialW@@YA?AW4URL_SCHEME@@PEAGKPEAK@Z"]}
 {"@id":"?InternetGetPart@@YAJKPEAU_UrlParts@@PEAVShStrW@@K@Z","symbol_ids":["?InternetGetPart@@YAJKPEAU_UrlParts@@PEAVShStrW@@K@Z"]}
@@ -8,6 +8,7 @@
 {"@id":"?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z","symbol_ids":["?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"]}
 {"@id":"?Push@Containers@WalkStructuredState@@QEAAJPEAXPEAUtag_STATE_ENUM_ITEM@@@Z","symbol_ids":["?Push@Containers@WalkStructuredState@@QEAAJPEAXPEAUtag_STATE_ENUM_ITEM@@@Z"]}
 {"@id":"?ReserveBuffer@StateAtom@@IEAAJI@Z","symbol_ids":["?ReserveBuffer@StateAtom@@IEAAJI@Z"]}
+{"@id":"?StringStartsWith@ReservedForLocalUse@@YA_NPEBG0@Z","symbol_ids":["?StringStartsWith@ReservedForLocalUse@@YA_NPEBG0@Z"]}
 {"@id":"?subscribe@failure_subscription_manager@details@wil@@QEAAPEAUHWILFAILUREWATCH__@@KP6AXPEAXPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z0PEBUWilFailureSubscriptionInfo@@@Z","symbol_ids":["?subscribe@failure_subscription_manager@details@wil@@QEAAPEAUHWILFAILUREWATCH__@@KP6AXPEAXPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z0PEBUWilFailureSubscriptionInfo@@@Z","wil::details::failure_subscription_manager::subscribe"]}
 {"@id":"AddSortVersionDllTableEntry","symbol_ids":["AddSortVersionDllTableEntry"]}
 {"@id":"AreThereVisibleShutdownScriptsInternal","symbol_ids":["AreThereVisibleShutdownScriptsInternal"]}

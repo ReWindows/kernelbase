@@ -1,6 +1,8 @@
+{"@id":"??$parse_string@G@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_string@G@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
 {"@id":"?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEBU_GUID@@PEAX11KPEAKPEAPEAXPEAG@Z","symbol_ids":["?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEBU_GUID@@PEAX11KPEAKPEAPEAXPEAG@Z","AppContainerRegistration::CreateAppContainerKeySecurityDescriptor"]}
 {"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","symbol_ids":["?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z"]}
 {"@id":"?OpenByPackageSIDAsString@PackageFamilyIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z","symbol_ids":["?OpenByPackageSIDAsString@PackageFamilyIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z"]}
+{"@id":"?assign@?$vector_nothrow@Uchange_sequence@fc@@@fc@@QEAA_NAEBV12@@Z","symbol_ids":["?assign@?$vector_nothrow@Uchange_sequence@fc@@@fc@@QEAA_NAEBV12@@Z"]}
 {"@id":"?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z","symbol_ids":["?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z"]}
 {"@id":"DestroyPrivateObjectSecurity","symbol_ids":["DestroyPrivateObjectSecurity"]}
 {"@id":"DsLogEntry","symbol_ids":["DsLogEntry","TracePrintfA","TracePrintfW"]}

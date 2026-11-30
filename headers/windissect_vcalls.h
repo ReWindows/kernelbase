@@ -9,39 +9,7 @@
 namespace windissect_vcalls {
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline bool AppxCreateProcessExtensions__AppxCreateProcessExtensionsTelemetry_vslot_0_NotifyFailure(void* self, const void* p0) {
-    using Fn = bool (*)(void*, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-inline void AppxCreateProcessExtensions__AppxCreateProcessExtensionsTelemetry_vslot_1_Initialize(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-inline void AppxCreateProcessExtensions__AppxCreateProcessExtensionsTelemetry_vslot_2_OnErrorReported(void* self, bool p0, const void* p1) {
-    using Fn = void (*)(void*, bool, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    function_ptr(self, p0, p1);
-}
-
-// Slot 3; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* AppxCreateProcessExtensions__AppxCreateProcessExtensionsTelemetry_vslot_3_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline bool tip2__details__TestInProductionTelemetry_vslot_0_NotifyFailure(void* self, const void* p0) {
+[[nodiscard]] inline bool fc__details__FeatureTuningTelemetry_vslot_0_NotifyFailure(void* self, const void* p0) {
     using Fn = bool (*)(void*, const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -49,7 +17,7 @@ inline void AppxCreateProcessExtensions__AppxCreateProcessExtensionsTelemetry_vs
 }
 
 // Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-inline void tip2__details__TestInProductionTelemetry_vslot_2_OnErrorReported(void* self, bool p0, const void* p1) {
+inline void fc__details__FeatureTuningTelemetry_vslot_2_OnErrorReported(void* self, bool p0, const void* p1) {
     using Fn = void (*)(void*, bool, const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
@@ -57,7 +25,7 @@ inline void tip2__details__TestInProductionTelemetry_vslot_2_OnErrorReported(voi
 }
 
 // Slot 3; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* tip2__details__TestInProductionTelemetry_vslot_3_abi_equivalent(void* self, std::uint32_t p0) {
+[[nodiscard]] inline void* fc__details__FeatureTuningTelemetry_vslot_3_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -201,6 +169,38 @@ inline void wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7c
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline bool AppxCreateProcessExtensions__AppxCreateProcessExtensionsTelemetry_vslot_0_NotifyFailure(void* self, const void* p0) {
+    using Fn = bool (*)(void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+inline void AppxCreateProcessExtensions__AppxCreateProcessExtensionsTelemetry_vslot_1_Initialize(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+inline void AppxCreateProcessExtensions__AppxCreateProcessExtensionsTelemetry_vslot_2_OnErrorReported(void* self, bool p0, const void* p1) {
+    using Fn = void (*)(void*, bool, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    function_ptr(self, p0, p1);
+}
+
+// Slot 3; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* AppxCreateProcessExtensions__AppxCreateProcessExtensionsTelemetry_vslot_3_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 inline void std___Ref_count_obj_alloc3_class_tip2__details__StoredTipReportingInfo__struct__4484b34a725c9c42_vslot_0_Destroy(void* self) {
     using Fn = void (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
@@ -226,6 +226,118 @@ inline void std___Ref_count_obj_alloc3_class_tip2__details__StoredTipReportingIn
 
 // Slot 0; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* wistd____function____base_long___cdecl__unsigned_short____uint64_t__uint64_t_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t fc_tson__details__json_writer_vslot_1_start_object(void* self, const void* p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 2; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t fc_tson__details__json_writer_vslot_2_abi_equivalent(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t fc_tson__details__json_writer_vslot_4_abi_equivalent(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self);
+}
+
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t fc_tson__details__json_writer_vslot_6_save_value(void* self, const void* p0, std::uint32_t p1, const void* p2) {
+    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t fc_tson__details__json_writer_vslot_8_save_value(void* self, const void* p0, std::uint32_t p1, float p2) {
+    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, float);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 9; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t fc_tson__details__json_writer_vslot_9_save_value(void* self, const void* p0, std::uint32_t p1, double p2) {
+    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, double);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[9]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t fc_tson__details__json_writer_vslot_16_save_value(void* self, const void* p0, std::uint32_t p1, std::uint16_t p2) {
+    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, std::uint16_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 17; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t fc_tson__details__json_writer_vslot_17_save_value(void* self, const void* p0, std::uint32_t p1, std::int16_t p2) {
+    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, std::int16_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[17]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 18; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t fc_tson__details__json_writer_vslot_18_save_value(void* self, const void* p0, std::uint32_t p1, std::uint8_t p2) {
+    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, std::uint8_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[18]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 19; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t fc_tson__details__json_writer_vslot_19_save_value(void* self, const void* p0, std::uint32_t p1, std::int8_t p2) {
+    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, std::int8_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[19]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 20; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t fc_tson__details__json_writer_vslot_20_save_value(void* self, const void* p0, std::uint32_t p1, bool p2) {
+    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, bool);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[20]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 21; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t fc_tson__details__json_writer_vslot_21_write_minmax(void* self, const void* p0, double p1, double p2) {
+    using Fn = std::int32_t (*)(void*, const void*, double, double);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[21]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 23; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t fc_tson__details__json_writer_vslot_23_finish(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[23]));
+    return function_ptr(self);
+}
+
+// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* wistd____function____base_void___cdecl__unsigned_int__enum___FC_Report_Kind__un_c07816b367df2617_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));

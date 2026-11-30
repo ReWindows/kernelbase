@@ -1,9 +1,11 @@
-{"@id":"??1Completer@?$static_lazy@VFeatureToggleTelemetry@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1Completer@?$static_lazy@VFeatureToggleTelemetry@details@wil@@@details@wil@@QEAA@XZ"]}
+{"@id":"<lambda_1aedbf3cb6fd5dfc1b62186a84a54815>::<lambda_1aedbf3cb6fd5dfc1b62186a84a54815>","symbol_ids":["<lambda_1aedbf3cb6fd5dfc1b62186a84a54815>::<lambda_1aedbf3cb6fd5dfc1b62186a84a54815>"]}
+{"@id":"??1Completer@?$static_lazy@VFeatureToggleTelemetry@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1Completer@?$static_lazy@VFeatureToggleTelemetry@details@wil@@@details@wil@@QEAA@XZ","??1Completer@?$static_lazy@VFeatureTuningTelemetry@details@fc@@@details@wil@@QEAA@XZ"]}
 {"@id":"??1ProcessPackageGraphEntry@ARI@@QEAA@XZ","symbol_ids":["??1ProcessPackageGraphEntry@ARI@@QEAA@XZ"]}
 {"@id":"??1feature_reporting_tracker@details@wil@@QEAA@XZ","symbol_ids":["??1feature_reporting_tracker@details@wil@@QEAA@XZ"]}
 {"@id":"?Add@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJPEAVStringBuffer@2@@Z","symbol_ids":["?Add@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJPEAVStringBuffer@2@@Z"]}
 {"@id":"?FeedFtpServer@URL@@AEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedFtpServer@URL@@AEAAXPEAVURL_STRING@@@Z"]}
 {"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z","symbol_ids":["?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z","wil::GetFailureLogString"]}
+{"@id":"?PrettyPrefix@?$PrettyWriter@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAAXW4Type@2@@Z","symbol_ids":["?PrettyPrefix@?$PrettyWriter@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAAXW4Type@2@@Z"]}
 {"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z","symbol_ids":["?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"]}
 {"@id":"BaseRegQueryMultipleValues2Old","symbol_ids":["BaseRegQueryMultipleValues2Old"]}
 {"@id":"GetCommConfig","symbol_ids":["GetCommConfig"]}

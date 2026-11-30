@@ -1,3 +1,4 @@
+{"@id":"??$for_each_binary_registry_value@V<lambda_3d324ed279477794ffeb04b16fbfcb0c>@@@fc@@YAJPEAUHKEY__@@V<lambda_3d324ed279477794ffeb04b16fbfcb0c>@@@Z","symbol_ids":["??$for_each_binary_registry_value@V<lambda_3d324ed279477794ffeb04b16fbfcb0c>@@@fc@@YAJPEAUHKEY__@@V<lambda_3d324ed279477794ffeb04b16fbfcb0c>@@@Z"]}
 {"@id":"??0SubscriptionList@details_abi@wil@@QEAA@XZ","symbol_ids":["??0SubscriptionList@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?GetEscapeStringSize@@YAHPEBGKPEAK@Z","symbol_ids":["?GetEscapeStringSize@@YAHPEBGKPEAK@Z"]}
 {"@id":"?IsDrive@@YAHPEBG@Z","symbol_ids":["?IsDrive@@YAHPEBG@Z"]}
@@ -5,6 +6,7 @@
 {"@id":"?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z","symbol_ids":["?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"]}
 {"@id":"?TestFailExpired@ProcessTestManager@details@tip2@@QEAA_NAEBUExpiredTestContext@23@@Z","symbol_ids":["?TestFailExpired@ProcessTestManager@details@tip2@@QEAA_NAEBUExpiredTestContext@23@@Z"]}
 {"@id":"?TestReport@TestReportingCache@details@tip2@@QEAA_NAEBUTipReportingInfo@@@Z","symbol_ids":["?TestReport@TestReportingCache@details@tip2@@QEAA_NAEBUTipReportingInfo@@@Z","tip2::details::TestReportingCache::TestReport"]}
+{"@id":"?push_back@?$vector_nothrow@Ufeature_storage@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N$$QEAUfeature_storage@?$config_api@Vregistry_store@fc@@@2@@Z","symbol_ids":["?push_back@?$vector_nothrow@Ufeature_storage@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N$$QEAUfeature_storage@?$config_api@Vregistry_store@fc@@@2@@Z"]}
 {"@id":"ConverStringWithHeapAlloc","symbol_ids":["ConverStringWithHeapAlloc"]}
 {"@id":"DuplicateToken","symbol_ids":["DuplicateToken"]}
 {"@id":"EnumSystemLocalesEx","symbol_ids":["EnumSystemLocalesEx"]}

@@ -1,10 +1,13 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 14 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 15 member(s).
 namespace ARI {
 class ProcessPackageGraphEntry {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AddPackageNameAlias@ProcessPackageGraphEntry@ARI@@QEAAJPEBG@Z
+    long AddPackageNameAlias(unsigned short const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?AddPackageNameAliases@ProcessPackageGraphEntry@ARI@@QEAAJIPEAPEBG@Z
     long AddPackageNameAliases(unsigned int, unsigned short const * *);

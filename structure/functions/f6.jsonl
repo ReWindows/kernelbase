@@ -1,6 +1,7 @@
 {"@id":"??$_Try_emplace@AEBU_GUID@@$$V@?$map@U_GUID@@UStoredTestData@details@tip2@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@@details_abi@4@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@PEAX@std@@_N@1@AEBU_GUID@@@Z","symbol_ids":["??$_Try_emplace@AEBU_GUID@@$$V@?$map@U_GUID@@UStoredTestData@details@tip2@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@@details_abi@4@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip2@@@std@@PEAX@std@@_N@1@AEBU_GUID@@@Z"]}
 {"@id":"?CDPCreateUuid@@YA?AU_GUID@@XZ","symbol_ids":["?CDPCreateUuid@@YA?AU_GUID@@XZ"]}
 {"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z","URL::FeedQueryAndFragment"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","StateSpace::GetStateRootPathInternal"]}
 {"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z","wil::details_abi::FeatureStateData::RecordFeatureUsage"]}
 {"@id":"BasepCreateBnoIsolationObjectDirectories","symbol_ids":["BasepCreateBnoIsolationObjectDirectories"]}
@@ -13,4 +14,4 @@
 {"@id":"PathFindNextComponentW","symbol_ids":["PathFindNextComponentW"]}
 {"@id":"RsopLoggingEnabledInternal","symbol_ids":["RsopLoggingEnabledInternal"]}
 {"@id":"__imp_load_BasepReleasePackagedAppInfo","symbol_ids":["__imp_load_BasepReleasePackagedAppInfo"]}
-{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_efa23a3e4e980ca79e903e96f5406cd5> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_efa23a3e4e980ca79e903e96f5406cd5> >::NotifyFailure"]}
+{"@id":"wil::ThreadFailureCallback<<lambda_c2bfac048f38f734398233ac42c3cb40> >","symbol_ids":["wil::ThreadFailureCallback<<lambda_c2bfac048f38f734398233ac42c3cb40> >"]}

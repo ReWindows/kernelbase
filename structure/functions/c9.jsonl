@@ -17,4 +17,3 @@
 {"@id":"MoveFileWithProgressW","symbol_ids":["MoveFileWithProgressW"]}
 {"@id":"PathUnExpandEnvStringsA","symbol_ids":["PathUnExpandEnvStringsA"]}
 {"@id":"StateObjectListClear","symbol_ids":["StateObjectListClear"]}
-{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_a671d83c5b327bf1c77f82e120b41bb6> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_a671d83c5b327bf1c77f82e120b41bb6> >::NotifyFailure"]}

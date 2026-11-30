@@ -22,4 +22,3 @@
 {"@id":"UnregisterGPNotificationInternal","symbol_ids":["UnregisterGPNotificationInternal"]}
 {"@id":"VerifyPackageRelativeApplicationIdA","symbol_ids":["VerifyPackageRelativeApplicationIdA"]}
 {"@id":"__imp_load_BasepCheckWebBladeHashes","symbol_ids":["__imp_load_BasepCheckWebBladeHashes"]}
-{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_402004fb6f065d77793f267e525c4846> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_402004fb6f065d77793f267e525c4846> >::NotifyFailure"]}

@@ -1,6 +1,7 @@
 {"@id":"??$ReportTestResult@$02$03@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$03@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?TestFailRemaining@ProcessTestManager@details@tip2@@QEAAXW4TestKnownFailureReason@@@Z","symbol_ids":["?TestFailRemaining@ProcessTestManager@details@tip2@@QEAAXW4TestKnownFailureReason@@@Z"]}
 {"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
+{"@id":"?tson_size_to_marker@fc_tson@@YAI_K@Z","symbol_ids":["?tson_size_to_marker@fc_tson@@YAI_K@Z"]}
 {"@id":"CsrBasepSetClientTimeZoneInformation","symbol_ids":["CsrBasepSetClientTimeZoneInformation"]}
 {"@id":"DsGetDomainControllerInfoW","symbol_ids":["DsGetDomainControllerInfoW"]}
 {"@id":"GetConsoleFontSize","symbol_ids":["GetConsoleFontSize"]}
