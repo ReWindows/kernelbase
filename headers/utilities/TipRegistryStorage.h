@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 6 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 7 member(s).
 namespace tip2::details {
 class TipRegistryStorage {
 public:
@@ -20,6 +20,9 @@ public:
     // Symbol: ??1TipRegistryStorage@details@tip2@@QEAA@XZ
     ~TipRegistryStorage();
 private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?DeleteRegistryTreeNoFollow@TipRegistryStorage@details@tip2@@AEAAJPEAUHKEY__@@PEBG@Z
+    long DeleteRegistryTreeNoFollow(HKEY__*, unsigned short const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnsureRootKey@TipRegistryStorage@details@tip2@@AEAA_NXZ
     bool EnsureRootKey();

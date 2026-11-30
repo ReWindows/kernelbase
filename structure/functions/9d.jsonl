@@ -34,6 +34,7 @@
 {"@id":"IsTextUnicode","symbol_ids":["IsTextUnicode"]}
 {"@id":"JetCreateInstanceW","symbol_ids":["JetCreateInstanceW"]}
 {"@id":"JetResizeDatabase","symbol_ids":["JetResizeDatabase"]}
+{"@id":"LocalShareGetInfo","symbol_ids":["LocalShareGetInfo"]}
 {"@id":"LsaIGetNameFromLuid","symbol_ids":["LsaIGetNameFromLuid"]}
 {"@id":"MFCreateTempFile","symbol_ids":["MFCreateTempFile"]}
 {"@id":"NameMatchedStringNameOnly","symbol_ids":["NameMatchedStringNameOnly"]}
