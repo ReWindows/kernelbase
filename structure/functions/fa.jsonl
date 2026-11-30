@@ -11,3 +11,4 @@
 {"@id":"__imp_load_BaseRegSetKeySecurity","symbol_ids":["__imp_load_BaseRegSetKeySecurity"]}
 {"@id":"__imp_load_GenerateGPNotificationInternalWorker","symbol_ids":["__imp_load_GenerateGPNotificationInternalWorker"]}
 {"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet","symbol_ids":["ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet"]}
+{"@id":"wil_details_SetEnabledAndHasNotificationStateCallback","symbol_ids":["wil_details_SetEnabledAndHasNotificationStateCallback"]}
