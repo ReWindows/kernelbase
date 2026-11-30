@@ -21,7 +21,6 @@
 {"@id":"DeviceCredentialFindNext","symbol_ids":["DeviceCredentialFindNext"]}
 {"@id":"DriverPackageEnumPropertiesW","symbol_ids":["DriverPackageEnumPropertiesW"]}
 {"@id":"DwmpCreateSharedThumbnailVisual","symbol_ids":["DwmpCreateSharedThumbnailVisual"]}
-{"@id":"EXPERIMENTAL_WebAuthNPluginAuthenticatorRemoveCredentials","symbol_ids":["EXPERIMENTAL_WebAuthNPluginAuthenticatorRemoveCredentials"]}
 {"@id":"EdpUtilGetEnterpriseContextForView","symbol_ids":["EdpUtilGetEnterpriseContextForView"]}
 {"@id":"FWIndicatePortInUse","symbol_ids":["FWIndicatePortInUse"]}
 {"@id":"FwIOWritePortUseIndications","symbol_ids":["FwIOWritePortUseIndications"]}

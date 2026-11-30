@@ -48,6 +48,7 @@
 {"@id":"VerpCheckBlock32","symbol_ids":["VerpCheckBlock32"]}
 {"@id":"WFDSvcLowPrivOpenAdvertiserSessionInt","symbol_ids":["WFDSvcLowPrivOpenAdvertiserSessionInt"]}
 {"@id":"WMCreateReader","symbol_ids":["WMCreateReader"]}
+{"@id":"WebAuthNAuthenticatorDBFreeInfo","symbol_ids":["WebAuthNAuthenticatorDBFreeInfo"]}
 {"@id":"WebAuthNSyncRenameTrustedDevice","symbol_ids":["WebAuthNSyncRenameTrustedDevice"]}
 {"@id":"WebSocketCompleteAction","symbol_ids":["WebSocketCompleteAction"]}
 {"@id":"WerUIUpdateUIForState","symbol_ids":["WerUIUpdateUIForState"]}
