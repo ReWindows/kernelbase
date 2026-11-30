@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":323300,"/size":44,"@id":"??1ProcessPackageGraphEntry@ARI@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886208,"/size":68,"@id":"?Add@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJPEAVStringBuffer@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769856,"/size":460,"@id":"?FeedFtpServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":777892,"/size":612,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1011312,"/size":608,"@id":"GetCommConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25968,"/size":224,"@id":"GetPackageApplicationProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1025351,"/size":42,"@id":"GetQueuedCompletionStatusEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1058560,"/size":45,"@id":"K32GetModuleBaseNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442296,"/size":264,"@id":"RtlStringCbPrintfExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424176,"/size":44,"@id":"SetProcessValidCallTargets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358248,"/size":74,"@id":"StringCopyWorkerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054432,"/size":48,"@id":"UiaOnGetObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776528,"/size":176,"@id":"UrlGetLocationA"}

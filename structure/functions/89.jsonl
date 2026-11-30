@@ -1,0 +1,13 @@
+{"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z","symbol_ids":["?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"]}
+{"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","symbol_ids":["?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z","AppXMiniRepository::ReadPackageCapabilities"]}
+{"@id":"BasepTpIoCleanupCallback","symbol_ids":["BasepTpIoCleanupCallback"]}
+{"@id":"CreateURLMoniker","symbol_ids":["CreateURLMoniker","PSCreateAdapterFromPropertyStore"]}
+{"@id":"EnumResourceTypesExA","symbol_ids":["EnumResourceTypesExA"]}
+{"@id":"FoldStringW","symbol_ids":["FoldStringW"]}
+{"@id":"IsCharSpaceA","symbol_ids":["IsCharSpaceA"]}
+{"@id":"IsLocaleLanguageEmpty","symbol_ids":["IsLocaleLanguageEmpty"]}
+{"@id":"LoadLibraryExW","symbol_ids":["LoadLibraryExW"]}
+{"@id":"LocalBaseRegEnumKey","symbol_ids":["LocalBaseRegEnumKey"]}
+{"@id":"MSOOBE_DisplayUI","symbol_ids":["MSOOBE_DisplayUI"]}
+{"@id":"QuirkIsEnabledForPackage","symbol_ids":["QuirkIsEnabledForPackage"]}
+{"@id":"WerUICreate","symbol_ids":["WerUICreate"]}

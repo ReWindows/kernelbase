@@ -1,0 +1,15 @@
+{"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z","symbol_ids":["?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"]}
+{"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z","ARI::Internal::GetSystemMetadataPath"]}
+{"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"]}
+{"@id":"?RtlAcquireSRWLockExclusive@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z","symbol_ids":["?RtlAcquireSRWLockExclusive@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z"]}
+{"@id":"?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
+{"@id":"GetOEMCP","symbol_ids":["GetOEMCP"]}
+{"@id":"GetPtrCalDataByEra","symbol_ids":["GetPtrCalDataByEra"]}
+{"@id":"NlsGetEtwStringByteSize","symbol_ids":["NlsGetEtwStringByteSize"]}
+{"@id":"PathCreateFromUrlAlloc","symbol_ids":["PathCreateFromUrlAlloc"]}
+{"@id":"ReadConsoleOutputAttribute","symbol_ids":["ReadConsoleOutputAttribute"]}
+{"@id":"RegisterStateLock","symbol_ids":["RegisterStateLock"]}
+{"@id":"SortGetToken","symbol_ids":["SortGetToken"]}
+{"@id":"StrChrNIW","symbol_ids":["StrChrNIW"]}
+{"@id":"UrlIsA","symbol_ids":["UrlIsA"]}
+{"@id":"WdiGetQueuedResolutionId","symbol_ids":["WdiGetQueuedResolutionId","WdiGetScenarioInstanceId"]}

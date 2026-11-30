@@ -1,0 +1,26 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":110648,"/size":327,"@id":"?EnumerateSettingNodes@StateAtom@@QEBAJPEAUtag_STATE_ENUM_ITEM@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":877108,"/size":256,"@id":"?GetPublisherCacheFolder@StateSpace@@QEAAJPEBGPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522732,"/size":73,"@id":"?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302816,"/size":154,"@id":"?Insert@StringBuilder@Common@@QEAAJKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301772,"/size":128,"@id":"?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332184,"/size":56,"@id":"?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":916160,"/size":272,"@id":"AppXGetDevelopmentMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192368,"/size":216,"@id":"BasepGetFileNameInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814260,"/size":148,"@id":"DestroyCodePageHashTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155760,"/size":96,"@id":"GetConsoleScreenBufferInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1062112,"/size":32,"@id":"GetCustomAccentPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812860,"/size":372,"@id":"GetMacCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511856,"/size":96,"@id":"GetVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532208,"/size":80,"@id":"GetWindowsDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":905024,"/size":20,"@id":"InvalidateAppModelVersionCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780460,"/size":356,"@id":"NlsAnsiToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444544,"/size":64,"@id":"PathAddBackslashW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851808,"/size":64,"@id":"PathIsFileSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456288,"/size":256,"@id":"SHRegEnumUSKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498064,"/size":264,"@id":"SHRegQueryInfoUSKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511728,"/size":128,"@id":"SetProcessShutdownParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762368,"/size":112,"@id":"StrCSpnIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063936,"/size":16,"@id":"WTSFreeMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560556,"/size":140,"@id":"__imp_load_AppxValidatePackages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559569,"/size":18,"@id":"__imp_load_TermsrvCreateRegEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":932604,"/size":90,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >::~ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >"}

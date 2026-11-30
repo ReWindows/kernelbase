@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":922112,"/size":28,"@id":"??$DeallocateArray@PEBG@Common@@YAXPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":870476,"/size":68,"@id":"?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18200,"/size":52,"@id":"?Reset@ShStrA@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1050464,"/size":276,"@id":"BaseRegQueryMultipleClassKeyValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411184,"/size":1488,"@id":"BasepCopyAlternateDataStreams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467024,"/size":48,"@id":"InitializeSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1018944,"/size":32,"@id":"QueryInterruptTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571824,"/size":34,"@id":"SetConsoleInputExeNameW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114784,"/size":96,"@id":"SetCurrentDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833740,"/size":244,"@id":"StringCchCatNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505168,"/size":80,"@id":"WaitOnAddress"}

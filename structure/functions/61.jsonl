@@ -1,0 +1,22 @@
+{"@id":"??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z","symbol_ids":["??4?$AutoPtr@VStringBuffer@Common@@$1??$AutoPtrDeallocate@VStringBuffer@Common@@@2@YAXPEAV12@@Z@Common@@QEAAPEAVStringBuffer@1@PEAV21@@Z","Common::AutoPtr<Common::StringBuffer,&Common::AutoPtrDeallocate<Common::StringBuffer> >::operator="]}
+{"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","symbol_ids":["?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z","StateAtom::FindSetting"]}
+{"@id":"?GetStatus@Internal@ARI@@YAJPEBGPEAI@Z","symbol_ids":["?GetStatus@Internal@ARI@@YAJPEBGPEAI@Z","ARI::Internal::GetStatus"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z","wil::details::unique_storage<wil::details::resource_policy<unsigned short * __ptr64,void (__cdecl*)(void * __ptr64),&wil::details::RtlFreeProcessHeap,wistd::integral_constant<unsigned __int64,0>,unsigned short * __ptr64,0,std::nullptr_t> >::reset"]}
+{"@id":"AdjustTokenGroups","symbol_ids":["AdjustTokenGroups"]}
+{"@id":"CreateFileInternal","symbol_ids":["CreateFileInternal"]}
+{"@id":"CreatePrivateNamespaceW","symbol_ids":["CreatePrivateNamespaceW"]}
+{"@id":"CreateProcessInternalW$filt$1","symbol_ids":["CreateProcessInternalW$filt$1"]}
+{"@id":"EscapeCommFunction","symbol_ids":["EscapeCommFunction"]}
+{"@id":"GetThreadId","symbol_ids":["GetThreadId"]}
+{"@id":"LocalOpenPerformanceData","symbol_ids":["LocalOpenPerformanceData"]}
+{"@id":"LsFetchAppendToCurrentSublineResume","symbol_ids":["LsFetchAppendToCurrentSublineResume"]}
+{"@id":"PrivCopyFileExW","symbol_ids":["PrivCopyFileExW"]}
+{"@id":"ReadConsoleOutputInternal","symbol_ids":["ReadConsoleOutputInternal"]}
+{"@id":"RegEnumKeyExA#1","symbol_ids":["RegEnumKeyExA"]}
+{"@id":"RemoveScriptFromLocaleName","symbol_ids":["RemoveScriptFromLocaleName"]}
+{"@id":"RtlUnhandledExceptionFilter","symbol_ids":["RtlUnhandledExceptionFilter"]}
+{"@id":"ValidateNumericalRange","symbol_ids":["ValidateNumericalRange"]}
+{"@id":"WSAAccept","symbol_ids":["WSAAccept"]}
+{"@id":"__imp_load_RemoteRegQueryValueWrapper","symbol_ids":["__imp_load_RemoteRegQueryValueWrapper"]}
+{"@id":"__imp_load_TermsrvRestoreKey","symbol_ids":["__imp_load_TermsrvRestoreKey"]}
+{"@id":"`WerpAddMetadataToPEB'::`1'::fin$0","symbol_ids":["`WerpAddMetadataToPEB'::`1'::fin$0"]}

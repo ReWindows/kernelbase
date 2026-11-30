@@ -1,0 +1,16 @@
+{"@id":"?Free@ARI@@YAXPEAX@Z","symbol_ids":["?Free@ARI@@YAXPEAX@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_SuspendPerAppBroker@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_SuspendPerAppBroker@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"]}
+{"@id":"?SetCapabilities@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z","symbol_ids":["?SetCapabilities@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z"]}
+{"@id":"?wil_details_SetHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"]}
+{"@id":"BaseRegCreateMultipartKey","symbol_ids":["BaseRegCreateMultipartKey"]}
+{"@id":"BasepChecksum","symbol_ids":["BasepChecksum"]}
+{"@id":"FindFirstStreamW","symbol_ids":["FindFirstStreamW"]}
+{"@id":"GetConsoleDisplayMode","symbol_ids":["GetConsoleDisplayMode"]}
+{"@id":"SetFileAttributesW","symbol_ids":["SetFileAttributesW"]}
+{"@id":"UnsubscribeStateChangeNotification","symbol_ids":["UnsubscribeStateChangeNotification"]}
+{"@id":"UpdatePackageStatus","symbol_ids":["UpdatePackageStatus"]}
+{"@id":"UpdatePackageStatusForUserSid","symbol_ids":["UpdatePackageStatusForUserSid"]}
+{"@id":"UuidCreate","symbol_ids":["UuidCreate","UuidCreateSequential"]}
+{"@id":"WriteConsoleA","symbol_ids":["WriteConsoleA"]}
+{"@id":"_ResizePseudoConsole","symbol_ids":["_ResizePseudoConsole"]}
+{"@id":"__imp_load_DsGetDomainControllerInfoWWorker","symbol_ids":["__imp_load_DsGetDomainControllerInfoWWorker"]}

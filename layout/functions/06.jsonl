@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":315416,"/size":569,"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0AEAVStringBuffer@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":914076,"/size":352,"@id":"?ProcessorArchitectureParseStringA@Common@@YAJPEBD_KPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1041800,"/size":242,"@id":"BaseDllMapResourceIdA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747732,"/size":836,"@id":"BasepCsvCheckCopyChunkFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563405,"/size":1730,"@id":"CreateProcessInternalW$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292080,"/size":96,"@id":"GetCalendar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":978288,"/size":16,"@id":"GetConsoleAliasesLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":978736,"/size":240,"@id":"GetConsoleInputExeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390624,"/size":268,"@id":"GetCutOverTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1038656,"/size":96,"@id":"GetNumaProximityNodeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437040,"/size":48,"@id":"GetSystemDefaultLCID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204188,"/size":1140,"@id":"LocalBaseRegEnumValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":953952,"/size":96,"@id":"PcwCompleteNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1008480,"/size":299,"@id":"SignalObjectAndWait"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19324,"/size":608,"@id":"ValStateUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558464,"/size":32,"@id":"ext_ms_win_resources_languageoverlay_l1_1_0_IsLanguageOverlayBlockedByPolicy"}

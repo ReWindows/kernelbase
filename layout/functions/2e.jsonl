@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":918780,"/size":220,"@id":"?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771792,"/size":100,"@id":"?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329972,"/size":52,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11072,"/size":42,"@id":"ConvertChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1029200,"/size":972,"@id":"DeleteVolumeMountPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123320,"/size":548,"@id":"EnumTableAddKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765184,"/size":80,"@id":"IsCharPunctW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298424,"/size":272,"@id":"MakeLocHashNodeFromSystemLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560152,"/size":18,"@id":"__imp_load_BasepConstructSxsCreateProcessMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551920,"/size":139,"@id":"__imp_load_RemoteRegQueryMultipleValues2Wrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554333,"/size":18,"@id":"__imp_load_ZombifyActCtxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562315,"/size":12,"@id":"memcmp"}

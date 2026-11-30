@@ -1,0 +1,12 @@
+{"@id":"<lambda_d58ad5d9b3863196242caf1a600a8754>::operator()","symbol_ids":["<lambda_d58ad5d9b3863196242caf1a600a8754>::operator()"]}
+{"@id":"AddPackageToFamilyXref","symbol_ids":["AddPackageToFamilyXref"]}
+{"@id":"ConsoleAttachOrAllocate","symbol_ids":["ConsoleAttachOrAllocate"]}
+{"@id":"GetPackageFamilyNameFromProgId","symbol_ids":["GetPackageFamilyNameFromProgId"]}
+{"@id":"LookupAccountSidW","symbol_ids":["LookupAccountSidW"]}
+{"@id":"PerfDecrementULongCounterValue","symbol_ids":["PerfDecrementULongCounterValue"]}
+{"@id":"PrivilegeCheck","symbol_ids":["PrivilegeCheck"]}
+{"@id":"SetThreadPriorityBoost","symbol_ids":["SetThreadPriorityBoost"]}
+{"@id":"StrCSpnW","symbol_ids":["StrCSpnW"]}
+{"@id":"StrRChrIW","symbol_ids":["StrRChrIW"]}
+{"@id":"__imp_load_BaseRegFlushKey","symbol_ids":["__imp_load_BaseRegFlushKey"]}
+{"@id":"__imp_load_RemoteRegQueryMultipleValuesWrapper","symbol_ids":["__imp_load_RemoteRegQueryMultipleValuesWrapper"]}

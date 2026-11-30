@@ -1,0 +1,12 @@
+{"@id":"?CheckIfRepairNeeded@ZuneMusicRepairer@@CAJPEBGPEA_N@Z","symbol_ids":["?CheckIfRepairNeeded@ZuneMusicRepairer@@CAJPEBGPEA_N@Z"]}
+{"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z","symbol_ids":["?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"]}
+{"@id":"CancelIoEx","symbol_ids":["CancelIoEx"]}
+{"@id":"CopyNameGraftNow$fin$0","symbol_ids":["CopyNameGraftNow$fin$0"]}
+{"@id":"GetEnvironmentStrings","symbol_ids":["GetEnvironmentStrings","GetEnvironmentStringsA"]}
+{"@id":"GetGroupPolicyColors","symbol_ids":["GetGroupPolicyColors"]}
+{"@id":"GetLocalTime","symbol_ids":["GetLocalTime"]}
+{"@id":"GetSystemInfoInternal","symbol_ids":["GetSystemInfoInternal"]}
+{"@id":"NlsDispatchAnsiEnumProc","symbol_ids":["NlsDispatchAnsiEnumProc"]}
+{"@id":"OpenWow64CrossProcessWorkConnection","symbol_ids":["OpenWow64CrossProcessWorkConnection"]}
+{"@id":"QueryAppMemoryInformation","symbol_ids":["QueryAppMemoryInformation"]}
+{"@id":"QuirkIsEnabledForPackage2","symbol_ids":["QuirkIsEnabledForPackage2"]}

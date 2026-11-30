@@ -1,0 +1,19 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":777536,"/size":164,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845508,"/size":916,"@id":"?PathCchCanonicalizeA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":875404,"/size":440,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":988752,"/size":192,"@id":"AccessCheckByTypeResultList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225416,"/size":84,"@id":"Basep8BitStringToDynamicUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193612,"/size":628,"@id":"BasepGetVolumeNameFromReparsePoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435440,"/size":224,"@id":"CreateEventExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526272,"/size":112,"@id":"GetIntegratedDisplaySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252496,"/size":304,"@id":"GetLocaleInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400592,"/size":112,"@id":"PathCchFindExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1015280,"/size":256,"@id":"SetCommMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788904,"/size":136,"@id":"SetCurrentUserRegValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256688,"/size":560,"@id":"StrStrIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1017216,"/size":224,"@id":"TransmitCommChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060384,"/size":22,"@id":"UrlCombineW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742432,"/size":16,"@id":"WerRegisterAppLocalDump"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559271,"/size":21,"@id":"__imp_load_BasepReportFault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555784,"/size":18,"@id":"__imp_load_DsFreeNgcKeyWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":874060,"/size":45,"@id":"wil::details::lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >::~lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >"}

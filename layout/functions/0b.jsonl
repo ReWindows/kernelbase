@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":299852,"/size":733,"@id":"<lambda_7963fd5ab6aafe23cd7593b108ee510d>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452508,"/size":96,"@id":"?DefaultDetectServer@URL@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239984,"/size":307,"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":878112,"/size":204,"@id":"?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044380,"/size":172,"@id":"BasepGetComputerNameExWRtlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573082,"/size":159,"@id":"CreateHardLinkW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511952,"/size":112,"@id":"FindNextChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":977232,"/size":64,"@id":"GetConsoleAliasA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487424,"/size":40,"@id":"InitializeSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182944,"/size":160,"@id":"MakeAbsoluteSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059824,"/size":11,"@id":"PathCombineW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386424,"/size":152,"@id":"RtlStringCbCopyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553699,"/size":18,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568958,"/size":32,"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557952,"/size":32,"@id":"api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562351,"/size":12,"@id":"memset"}

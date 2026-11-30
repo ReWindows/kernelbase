@@ -1,0 +1,17 @@
+{"@id":"?BuildPath@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildPath@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z","BuildPath"]}
+{"@id":"?DtcGetTransactionManagerExW@@YAJPEAG0AEBU_GUID@@KPEAXPEAPEAX@Z","symbol_ids":["?DtcGetTransactionManagerExW@@YAJPEAG0AEBU_GUID@@KPEAXPEAPEAX@Z"]}
+{"@id":"?GetPublisher@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ","symbol_ids":["?GetPublisher@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"]}
+{"@id":"?MapDayMonthToDword@@YAKPEBD@Z","symbol_ids":["?MapDayMonthToDword@@YAKPEBD@Z","MapDayMonthToDword"]}
+{"@id":"?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z","symbol_ids":["?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z"]}
+{"@id":"BaseRegReleaseKeySemantics","symbol_ids":["BaseRegReleaseKeySemantics"]}
+{"@id":"BasepCreateTokenFromLowboxToken","symbol_ids":["BasepCreateTokenFromLowboxToken"]}
+{"@id":"FileTimeToLocalFileTimeEx","symbol_ids":["FileTimeToLocalFileTimeEx","LocalFileTimeToFileTimeEx"]}
+{"@id":"FindStdColor","symbol_ids":["FindStdColor"]}
+{"@id":"FindVolumeClose","symbol_ids":["FindVolumeClose"]}
+{"@id":"PathRemoveBackslashW","symbol_ids":["PathRemoveBackslashW"]}
+{"@id":"PerfpDereferenceInstance","symbol_ids":["PerfpDereferenceInstance"]}
+{"@id":"ReplaceFileW","symbol_ids":["ReplaceFileW"]}
+{"@id":"VerifyPackageFamilyNameA","symbol_ids":["VerifyPackageFamilyNameA"]}
+{"@id":"WSCInstallProvider","symbol_ids":["WSCInstallProvider","WSCInstallProvider64_32"]}
+{"@id":"WTSConnectSessionA","symbol_ids":["WTSConnectSessionA","WTSConnectSessionW","WTSDisconnectSession","WTSQueryUserConfigA","WTSQueryUserConfigW","WTSRegisterSessionNotificationEx","WTSSetUserConfigA","WTSSetUserConfigW","WTSShutdownSystem","WTSStartRemoteControlSessionA","WTSStartRemoteControlSessionW","WTSTerminateProcess","WTSUnRegisterSessionNotificationEx","WTSVirtualChannelClose","WTSVirtualChannelOpen","WTSVirtualChannelOpenEx","WTSVirtualChannelPurgeInput","WTSVirtualChannelPurgeOutput","WTSVirtualChannelQuery","WTSVirtualChannelRead","WTSVirtualChannelWrite","WTSWaitSystemEvent"]}
+{"@id":"`WerpRegisterMemoryBlockInternal'::`1'::fin$0","symbol_ids":["`WerpRegisterMemoryBlockInternal'::`1'::fin$0"]}

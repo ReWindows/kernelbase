@@ -1,0 +1,14 @@
+{"@id":"??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z","symbol_ids":["??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z","AutoPtrRtlHeapDeallocate<unsigned char>"]}
+{"@id":"??$IsPublisherValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z","symbol_ids":["??$IsPublisherValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z"]}
+{"@id":"?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z","symbol_ids":["?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z"]}
+{"@id":"?UpdateStatus@Internal@ARI@@YAJPEBGII@Z","symbol_ids":["?UpdateStatus@Internal@ARI@@YAJPEBGII@Z","ARI::Internal::UpdateStatus"]}
+{"@id":"CreatePipe","symbol_ids":["CreatePipe"]}
+{"@id":"FwStringBuild","symbol_ids":["FwStringBuild"]}
+{"@id":"GetComputerNameExA","symbol_ids":["GetComputerNameExA"]}
+{"@id":"GetSystemTimePreciseAsFileTime","symbol_ids":["GetSystemTimePreciseAsFileTime"]}
+{"@id":"IsAppxValidatePackagesPresent","symbol_ids":["IsAppxValidatePackagesPresent"]}
+{"@id":"MapKanaWidth","symbol_ids":["MapKanaWidth"]}
+{"@id":"SHRegCreateUSKeyW","symbol_ids":["SHRegCreateUSKeyW"]}
+{"@id":"UnregisterStateChangeNotification","symbol_ids":["UnregisterStateChangeNotification"]}
+{"@id":"__imp_load_QueryActCtxSettingsWWorker","symbol_ids":["__imp_load_QueryActCtxSettingsWWorker"]}
+{"@id":"wnsprintfW","symbol_ids":["wnsprintfW"]}

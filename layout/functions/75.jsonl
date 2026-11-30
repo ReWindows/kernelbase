@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":302976,"/size":117,"@id":"?SetValueFromString@StringBuffer@Common@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849040,"/size":304,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487888,"/size":80,"@id":"BasepIoCompletionSimple"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571304,"/size":16,"@id":"BasepNotifyTrackingService$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20800,"/size":140,"@id":"GetNumberFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":958680,"/size":196,"@id":"McTemplateU0jqzq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338576,"/size":256,"@id":"OutputDebugStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507552,"/size":144,"@id":"PerfCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1020384,"/size":432,"@id":"SetTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27184,"/size":168,"@id":"UrlApplySchemeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736544,"/size":384,"@id":"_ExtractVersionResource16WByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559677,"/size":18,"@id":"__imp_load_TermsrvSetValueKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557648,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_ChangeServiceConfig2A"}

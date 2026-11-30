@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":527440,"/size":32,"@id":"?CDPCreateUuid@@YA?AU_GUID@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385032,"/size":601,"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320976,"/size":523,"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":876368,"/size":96,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1003408,"/size":492,"@id":"BasepCreateBnoIsolationObjectDirectories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224128,"/size":208,"@id":"CreateMutexExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528992,"/size":10,"@id":"CreateStdAccessibleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237296,"/size":96,"@id":"GetModuleHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524440,"/size":136,"@id":"LocalBaseRegUnLoadKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1057760,"/size":15,"@id":"PSCreateItemStoresFromDelegate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521584,"/size":112,"@id":"PathFindNextComponentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548544,"/size":48,"@id":"RsopLoggingEnabledInternal"}

@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":919056,"/size":32,"@id":"?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236584,"/size":25,"@id":"?ExtraSpaceIfNeeded@@YA_KW4PATHCCH_OPTIONS@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1052432,"/size":15,"@id":"ApphelpCheckShellObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505336,"/size":36,"@id":"BaseFormatTimeOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817288,"/size":68,"@id":"ConvertGroupingWordsToInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817356,"/size":1844,"@id":"DoFormatCurrency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446912,"/size":16,"@id":"KernelBaseGetGlobalData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572022,"/size":34,"@id":"LocalLock$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378448,"/size":512,"@id":"SHRegGetBoolUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817076,"/size":64,"@id":"ValidateString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063680,"/size":24,"@id":"WSDUriDecode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530768,"/size":10,"@id":"WebQueryHttpResponseVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561228,"/size":140,"@id":"__imp_load_BrokeredOpenCommPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569865,"/size":32,"@id":"`WerpCurrentPeb'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569941,"/size":68,"@id":"`WerpHeapAlloc'::`1'::fin$0"}

@@ -1,0 +1,13 @@
+{"@id":"<lambda_5dce0da71e288338b5fb44c2606543f3>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_5dce0da71e288338b5fb44c2606543f3>::<lambda_invoker_cdecl>"]}
+{"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW","symbol_ids":["AccessCheckByTypeResultListAndAuditAlarmByHandleW"]}
+{"@id":"BaseCheckAppcompatCacheEx","symbol_ids":["BaseCheckAppcompatCacheEx"]}
+{"@id":"BasepCopyFileCallbackOld","symbol_ids":["BasepCopyFileCallbackOld"]}
+{"@id":"FindModule","symbol_ids":["FindModule"]}
+{"@id":"GdiplusStartup","symbol_ids":["GdiplusStartup"]}
+{"@id":"GetLunarDateOfCalendar","symbol_ids":["GetLunarDateOfCalendar","GetSolarDateOfCalendar"]}
+{"@id":"GetVersionExW","symbol_ids":["GetVersionExW"]}
+{"@id":"IsSetSecurityInfoPresent","symbol_ids":["IsSetSecurityInfoPresent"]}
+{"@id":"PerfpFindCounter","symbol_ids":["PerfpFindCounter"]}
+{"@id":"__imp_load_LeaveCriticalPolicySectionInternalWorker","symbol_ids":["__imp_load_LeaveCriticalPolicySectionInternalWorker"]}
+{"@id":"__imp_load_PerfRegSetValue","symbol_ids":["__imp_load_PerfRegSetValue"]}
+{"@id":"eglGetError","symbol_ids":["eglGetError"]}

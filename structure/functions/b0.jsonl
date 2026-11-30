@@ -1,0 +1,19 @@
+{"@id":"?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z","symbol_ids":["?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z"]}
+{"@id":"?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z","symbol_ids":["?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"]}
+{"@id":"AccessCheck","symbol_ids":["AccessCheck"]}
+{"@id":"AcmEngineCreate","symbol_ids":["AcmEngineCreate","AcmEngineGenerateMigXml"]}
+{"@id":"BaseDllFreeResourceId","symbol_ids":["BaseDllFreeResourceId"]}
+{"@id":"BluetoothAddressToString","symbol_ids":["BluetoothAddressToString","BluetoothEnumerateInstalledServicesEx","BluetoothEnumerateLocalServices","BluetoothGetLocalServiceInfo","BluetoothGetServicePnpInstance","BluetoothSetServiceStateEx","BthpMapStatusToErr","BthpRegisterForAuthentication","CloseTrace","ClusterCloseEnum","ClusterEnum","ClusterGetFaultDomainState","ClusterResourceControl","ClusterResourceTypeCloseEnum","ClusterResourceTypeEnum","CommandLineFromMsiDescriptor","CveEventWrite","DeletePrinterKeyW","DuplicateEncryptionInfoFile","EnableTrace","EnableTraceEx","EnableTraceEx2","EncryptedFileKeyInfo","EnumerateTraceGuidsEx","EventRegister","EventSetInformation","EventUnregister","EventWrite","EventWriteEx","FindNextOpenVCOMPort","FlushTraceW","GetClusterInformation","GetNodeClusterState","GetPrinterDataW","I_ScRegisterPreshutdownRestart","I_ScReparseServiceDatabase","InstallApplication","InstallIncomingComPort","OpenEncryptedFileRawW","PerfDecrementULongCounterValue","PerfDecrementULongLongCounterValue","PerfDeleteInstance","PerfIncrementULongCounterValue","PerfIncrementULongLongCounterValue","PerfSetCounterRefValue","PerfSetCounterSetInfo","PerfSetULongCounterValue","PerfSetULongLongCounterValue","PerfStartProvider","PerfStartProviderEx","PerfStopProvider","ProcessTrace","QueryLocalUserServiceName","QueryRecoveryAgentsOnEncryptedFile","QueryTraceW","QueryUserServiceName","QueryUserServiceNameForContext","QueryUsersOnEncryptedFile","ReadEncryptedFileRaw","RegisterIdleTask","RegisterTraceGuidsA","RegisterTraceGuidsW","RemoveTraceCallback","ResUtilGetCoreClusterResources","SetupDecompressOrCopyFileA","SetupDecompressOrCopyFileW","SetupGetFileCompressionInfoW","StartTraceW","StopTraceW","TraceDeregisterExA","TraceEvent","TraceMessageVa","UnregisterIdleTask","UnregisterTraceGuids","UpdateTraceW","WSAWaitForMultipleEvents","WmiCloseBlock","WmiDevInstToInstanceNameW","WmiExecuteMethodW","WmiMofEnumerateResourcesW","WmiNotificationRegistrationW","WmiOpenBlock","WmiQueryAllDataMultipleW","WmiQueryAllDataW","WmiQueryGuidInformation","WmiQuerySingleInstanceMultipleW","WmiQuerySingleInstanceW","WmiReceiveNotificationsW","WmiSetSingleInstanceW","WmiSetSingleItemW","WriteEncryptedFileRaw"]}
+{"@id":"CouldMultiUserAppsBehaviorBePossibleForPackage","symbol_ids":["CouldMultiUserAppsBehaviorBePossibleForPackage"]}
+{"@id":"CreateIoCompletionPort","symbol_ids":["CreateIoCompletionPort"]}
+{"@id":"GetEightBitStringToUnicodeSizeRoutine","symbol_ids":["GetEightBitStringToUnicodeSizeRoutine"]}
+{"@id":"GetSecurityDescriptorGroup","symbol_ids":["GetSecurityDescriptorGroup"]}
+{"@id":"PackageFamilyNameFromFullNameA","symbol_ids":["PackageFamilyNameFromFullNameA"]}
+{"@id":"PackageIdFromProductId","symbol_ids":["PackageIdFromProductId"]}
+{"@id":"ParseURLA","symbol_ids":["ParseURLA"]}
+{"@id":"PathSearchAndQualifyW","symbol_ids":["PathSearchAndQualifyW"]}
+{"@id":"RegDeleteKeyExW","symbol_ids":["RegDeleteKeyExW"]}
+{"@id":"RegQueryMultipleValuesW","symbol_ids":["RegQueryMultipleValuesW"]}
+{"@id":"SignalObjectAndWait$fin$0","symbol_ids":["SignalObjectAndWait$fin$0"]}
+{"@id":"`anonymous namespace'::FindFileHandle::Close","symbol_ids":["`anonymous namespace'::FindFileHandle::Close"]}
+{"@id":"ext_ms_win_sensors_utilities_private_l1_1_2_IsKeyPresentInPropertyList","symbol_ids":["ext_ms_win_sensors_utilities_private_l1_1_2_IsKeyPresentInPropertyList","ext_ms_win_sensors_utilities_private_l1_1_3_IsKeyPresentInPropertyList"]}

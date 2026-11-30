@@ -1,0 +1,9 @@
+{"@id":"<lambda_ae51460c218626b52ce943698ed1c3cc>::operator()","symbol_ids":["<lambda_ae51460c218626b52ce943698ed1c3cc>::operator()"]}
+{"@id":"??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z","symbol_ids":["??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z"]}
+{"@id":"CreateMutexW","symbol_ids":["CreateMutexW"]}
+{"@id":"GetTickCount64","symbol_ids":["GetTickCount64"]}
+{"@id":"PathRemoveBlanksA","symbol_ids":["PathRemoveBlanksA"]}
+{"@id":"QueryValueInternalA","symbol_ids":["QueryValueInternalA"]}
+{"@id":"StrCmpICW","symbol_ids":["StrCmpICW"]}
+{"@id":"UrlEscapeA","symbol_ids":["UrlEscapeA","UrlUnescapeA"]}
+{"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW","symbol_ids":["__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"]}

@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":881536,"/size":244,"@id":"?GetNext@Containers@WalkStructuredState@@QEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847648,"/size":260,"@id":"?PathCchSkipRootA@@YAJPEBDPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332156,"/size":28,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573287,"/size":16,"@id":"BasepCopyCompression$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746184,"/size":744,"@id":"BasepCopyFileCallbackNew"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479292,"/size":100,"@id":"BasepRunningInAppContainer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481976,"/size":200,"@id":"ConsoleCreateStandardIoObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202384,"/size":368,"@id":"GetFileAttributesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276376,"/size":120,"@id":"GetIDATE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359472,"/size":152,"@id":"GetMBCompSB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25856,"/size":112,"@id":"GetPackageApplicationPropertyString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447384,"/size":72,"@id":"IsDefaultVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1057296,"/size":12,"@id":"IsFolderPrivateForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768736,"/size":144,"@id":"SHRegDeleteEmptyUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060272,"/size":14,"@id":"StrCpyNW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561730,"/size":18,"@id":"__imp_load_PerformAppxLicenseRundownEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558400,"/size":32,"@id":"ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime"}

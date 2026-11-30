@@ -1,0 +1,17 @@
+{"@id":"?DebugBreak@details@wil@@YAXXZ","symbol_ids":["?DebugBreak@details@wil@@YAXXZ","DebugBreak"]}
+{"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z","symbol_ids":["?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z","WerpGetHeaderFromProcess"]}
+{"@id":"BigStrcat","symbol_ids":["BigStrcat","DsrWriteAutoJoinSvcAdminEvent","DsrWriteAutoJoinSvcDebugEvent"]}
+{"@id":"CheckForPackageRequiringLookaside","symbol_ids":["CheckForPackageRequiringLookaside"]}
+{"@id":"DisconnectNamedPipe","symbol_ids":["DisconnectNamedPipe"]}
+{"@id":"GetSystemTimes","symbol_ids":["GetSystemTimes"]}
+{"@id":"MoveFileWithProgressTransactedW$fin$0","symbol_ids":["MoveFileWithProgressTransactedW$fin$0"]}
+{"@id":"ReadConsoleInputExA","symbol_ids":["ReadConsoleInputExA"]}
+{"@id":"ReadFile","symbol_ids":["ReadFile"]}
+{"@id":"SetConsoleInputExeNameW","symbol_ids":["SetConsoleInputExeNameW"]}
+{"@id":"SetPrivateObjectSecurityEx","symbol_ids":["SetPrivateObjectSecurityEx"]}
+{"@id":"WTSCreateListenerA","symbol_ids":["WTSCreateListenerA","WTSCreateListenerW","WTSEnableChildSessions","WTSEnumerateListenersA","WTSEnumerateListenersW","WTSEnumerateProcessesExA","WTSEnumerateProcessesExW","WTSFreeMemoryExA","WTSFreeMemoryExW","WTSGetChildSessionId","WTSGetListenerSecurityA","WTSGetListenerSecurityW","WTSIsChildSessionsEnabled","WTSLogoffSession","WTSOpenServerA","WTSOpenServerExA","WTSOpenServerExW","WTSOpenServerW","WTSQueryListenerConfigA","WTSQueryListenerConfigW","WTSQuerySessionInformationA","WTSQuerySessionInformationW","WTSQueryUserToken","WTSRegisterSessionNotification","WTSSendMessageA","WTSSendMessageW","WTSSetListenerSecurityA","WTSSetListenerSecurityW","WTSStopRemoteControlSession","WTSUnRegisterSessionNotification"]}
+{"@id":"WerpRegisterDumpCollection","symbol_ids":["WerpRegisterDumpCollection"]}
+{"@id":"WerpRegisterMetadata","symbol_ids":["WerpRegisterMetadata"]}
+{"@id":"_CreateHandle","symbol_ids":["_CreateHandle"]}
+{"@id":"__imp_load_RemoteRegEnumKeyWrapper","symbol_ids":["__imp_load_RemoteRegEnumKeyWrapper"]}
+{"@id":"ldap_search_stW","symbol_ids":["ldap_search_stW"]}

@@ -1,0 +1,21 @@
+{"@id":"?ConvertToPackageInfo@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z","symbol_ids":["?ConvertToPackageInfo@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z"]}
+{"@id":"?LogApiSetError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogApiSetError@Logging@@SAJPEBGJ@Z","Logging::LogApiSetError"]}
+{"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","symbol_ids":["?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","StringCchCopyExW"]}
+{"@id":"?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z","symbol_ids":["?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z","StateChangeNotification::Subscribe"]}
+{"@id":"BaseInitializeFiberContext","symbol_ids":["BaseInitializeFiberContext"]}
+{"@id":"BasepCsrCaptureSxsMessage","symbol_ids":["BasepCsrCaptureSxsMessage"]}
+{"@id":"EnumSystemFirmwareTables$fin$0","symbol_ids":["EnumSystemFirmwareTables$fin$0"]}
+{"@id":"GetDiskFreeSpaceExW","symbol_ids":["GetDiskFreeSpaceExW"]}
+{"@id":"GetLocaleWordFromArrayInPoolUseDefault","symbol_ids":["GetLocaleWordFromArrayInPoolUseDefault"]}
+{"@id":"GetSidIdentifierAuthority","symbol_ids":["GetSidIdentifierAuthority"]}
+{"@id":"IsMinwinVersion","symbol_ids":["IsMinwinVersion"]}
+{"@id":"PathFindExtensionW#1","symbol_ids":["PathFindExtensionW"]}
+{"@id":"PsspThunkWin32Nt_HANDLE_ENTRY","symbol_ids":["PsspThunkWin32Nt_HANDLE_ENTRY"]}
+{"@id":"RegDeleteValueA","symbol_ids":["RegDeleteValueA"]}
+{"@id":"StmpStreamAllocateNewChunk","symbol_ids":["StmpStreamAllocateNewChunk"]}
+{"@id":"WdiGetClientLCID","symbol_ids":["WdiGetClientLCID","WdiGetParameterCount","WdiGetParameterDataLength","WdiGetParameterFlags"]}
+{"@id":"WerRegisterMemoryBlock","symbol_ids":["WerRegisterMemoryBlock"]}
+{"@id":"WerReportSubmit","symbol_ids":["WerReportSubmit"]}
+{"@id":"ext_ms_onecore_security_antitheft_l1_1_0_AntiTheftDisableByLocalRecovery","symbol_ids":["ext_ms_onecore_security_antitheft_l1_1_0_AntiTheftDisableByLocalRecovery","ext_ms_onecore_security_antitheft_l1_1_0_AntiTheftDisableByRemoteAuth","ext_ms_onecore_security_antitheft_l1_1_0_AntiTheftEnable","ext_ms_onecore_security_antitheft_l1_1_0_AntiTheftGetObfuscatedAccount","ext_ms_onecore_security_antitheft_l1_1_0_AntiTheftGetState","ext_ms_onecore_security_antitheft_l1_1_0_AntiTheftIsDeviceCapable","ext_ms_win_security_authz_helper_l1_1_0_AuthzGetAccountType","ext_ms_win_security_authz_helper_l1_1_0_AuthzRequestTicketWithWindow","ext_ms_win_security_authz_helper_l1_1_0_AuthzRequestTicketWithoutWindow"]}
+{"@id":"wcscmp","symbol_ids":["wcscmp"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_d58ad5d9b3863196242caf1a600a8754> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_d58ad5d9b3863196242caf1a600a8754> >::NotifyFailure"]}

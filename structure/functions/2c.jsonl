@@ -1,0 +1,16 @@
+{"@id":"?GetPackageRelativeApplicationId@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z","symbol_ids":["?GetPackageRelativeApplicationId@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z"]}
+{"@id":"?HashThePackageFamilyName@ReservedForLocalUse@@YAJPEBGPEAU_GUID@@@Z","symbol_ids":["?HashThePackageFamilyName@ReservedForLocalUse@@YAJPEBGPEAU_GUID@@@Z"]}
+{"@id":"?Initialize@Logging@@CAJXZ","symbol_ids":["?Initialize@Logging@@CAJXZ","Logging::Initialize"]}
+{"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","symbol_ids":["?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","NetSetupClose","NetSetupFreeObjectProperties","NetSetupFreeObjects","NetSetupFreeSerializedFilter","NetSetupRollback"]}
+{"@id":"CreateFile2","symbol_ids":["CreateFile2"]}
+{"@id":"FlsFree","symbol_ids":["FlsFree"]}
+{"@id":"GetUILanguageInfo","symbol_ids":["GetUILanguageInfo"]}
+{"@id":"IsDeveloperModePolicyApplied","symbol_ids":["IsDeveloperModePolicyApplied"]}
+{"@id":"IsValidNLSVersion","symbol_ids":["IsValidNLSVersion"]}
+{"@id":"IsWow64GuestMachineSupported","symbol_ids":["IsWow64GuestMachineSupported"]}
+{"@id":"LocalReAlloc$filt$0","symbol_ids":["LocalReAlloc$filt$0"]}
+{"@id":"PssWalkMarkerCreate","symbol_ids":["PssWalkMarkerCreate"]}
+{"@id":"RemoveDirectoryA","symbol_ids":["RemoveDirectoryA"]}
+{"@id":"SHRegDeleteUSValueW","symbol_ids":["SHRegDeleteUSValueW"]}
+{"@id":"ValStateInitialize","symbol_ids":["ValStateInitialize"]}
+{"@id":"WriteProcessMemory","symbol_ids":["WriteProcessMemory"]}

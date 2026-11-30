@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":33108,"/size":141,"@id":"?CreateSubKey@RegistryKey@Common@@QEAAJPEBGKKQEAU_SECURITY_ATTRIBUTES@@AEAVAutoHandleHKEY@2@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":915396,"/size":140,"@id":"?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968768,"/size":324,"@id":"?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572944,"/size":64,"@id":"CopyFileExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151264,"/size":640,"@id":"CreateTransientLocales"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503920,"/size":16,"@id":"GetCommandLineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184288,"/size":480,"@id":"GetFileInformationByHandleEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":906560,"/size":32,"@id":"GetPackageContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1037584,"/size":111,"@id":"GetVolumeInformationA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504304,"/size":236,"@id":"MapHalfKana"}
+{"/cfg_edges":[],"/instructions":[],"/rva":984864,"/size":48,"@id":"SetLastConsoleEventActive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426624,"/size":64,"@id":"StrIsIntlEqualW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351876,"/size":172,"@id":"WerpSetFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559587,"/size":18,"@id":"__imp_load_TermsrvOpenRegEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549888,"/size":197,"@id":"_invalid_parameter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842532,"/size":243,"@id":"doexit"}

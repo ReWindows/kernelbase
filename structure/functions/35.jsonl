@@ -1,0 +1,12 @@
+{"@id":"??$FormatResourceId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEADPEA_N@Z","symbol_ids":["??$FormatResourceId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEADPEA_N@Z"]}
+{"@id":"BasepCopyIntegrity","symbol_ids":["BasepCopyIntegrity"]}
+{"@id":"DnsHostnameToComputerNameExW","symbol_ids":["DnsHostnameToComputerNameExW"]}
+{"@id":"FreeLibrary","symbol_ids":["FreeLibrary"]}
+{"@id":"GetStringTypeExW","symbol_ids":["GetStringTypeExW"]}
+{"@id":"InternetTimeToSystemTimeA","symbol_ids":["InternetTimeToSystemTimeA"]}
+{"@id":"MakeNamedLocaleHashNode","symbol_ids":["MakeNamedLocaleHashNode"]}
+{"@id":"OpenRegKeyForUser","symbol_ids":["OpenRegKeyForUser"]}
+{"@id":"OutputDebugStringA","symbol_ids":["OutputDebugStringA"]}
+{"@id":"PackageFullNameFromIdA","symbol_ids":["PackageFullNameFromIdA"]}
+{"@id":"SetSystemTimeAdjustmentPrecise","symbol_ids":["SetSystemTimeAdjustmentPrecise"]}
+{"@id":"ext_ms_win_security_credui_l1_1_1_SspiGetCredUIContext","symbol_ids":["ext_ms_win_security_credui_l1_1_1_SspiGetCredUIContext","ext_ms_win_security_credui_l1_1_1_SspiUnmarshalCredUIContext","ext_ms_win_security_credui_l1_1_1_SspiUpdateCredentials"]}

@@ -1,0 +1,15 @@
+{"@id":"?FindDosPath@@YAPEBGPEBG@Z","symbol_ids":["?FindDosPath@@YAPEBGPEBG@Z","FindDosPath"]}
+{"@id":"?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z","ARI::Internal::GetSystemMetadataPathForPackage"]}
+{"@id":"AcmMatchPluginExecute","symbol_ids":["AcmMatchPluginExecute"]}
+{"@id":"BasepCopyAlternateDataStreams$fin$0","symbol_ids":["BasepCopyAlternateDataStreams$fin$0"]}
+{"@id":"CDLocateCheckSum","symbol_ids":["CDLocateCheckSum"]}
+{"@id":"CheckGroupPolicyEnabled","symbol_ids":["CheckGroupPolicyEnabled"]}
+{"@id":"GetCurrentThread","symbol_ids":["GetCurrentThread"]}
+{"@id":"GetLookasidePathMachine","symbol_ids":["GetLookasidePathMachine"]}
+{"@id":"GetProposedScaleFactorForWindow","symbol_ids":["GetProposedScaleFactorForWindow"]}
+{"@id":"IsTokenForChildAppContainer","symbol_ids":["IsTokenForChildAppContainer"]}
+{"@id":"LogRuntimeRegOpenCurrentUserError","symbol_ids":["LogRuntimeRegOpenCurrentUserError"]}
+{"@id":"PathIsFileSpecW","symbol_ids":["PathIsFileSpecW"]}
+{"@id":"PcwRemoveQueryItem","symbol_ids":["PcwRemoveQueryItem"]}
+{"@id":"SetStdHandle","symbol_ids":["SetStdHandle"]}
+{"@id":"ZombifyActCtx","symbol_ids":["ZombifyActCtx"]}

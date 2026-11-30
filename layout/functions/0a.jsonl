@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1052784,"/size":6,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128508,"/size":171,"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27600,"/size":114,"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968680,"/size":88,"@id":"?WerpPathTail@@YAPEBGPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71816,"/size":88,"@id":"BasepQueryDeviceCharacteristics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":977216,"/size":16,"@id":"ExpungeConsoleCommandHistoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":979152,"/size":32,"@id":"GetConsoleOriginalTitleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188064,"/size":64,"@id":"GetKernelObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238592,"/size":56,"@id":"PathIsURLW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859424,"/size":160,"@id":"RegDeleteKeyExInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1009792,"/size":144,"@id":"SaveThreadHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893684,"/size":83,"@id":"SetEventDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":976546,"/size":27,"@id":"WerpUnregisterMetadata$fin$0"}

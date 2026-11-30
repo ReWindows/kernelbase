@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":109772,"/size":143,"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331140,"/size":28,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936892,"/size":688,"@id":"?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527216,"/size":17,"@id":"BuildTrusteeWithSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518752,"/size":80,"@id":"DeleteTimerQueueEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488000,"/size":88,"@id":"FreeLibraryAndExitThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388432,"/size":400,"@id":"GetModuleHandleExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491120,"/size":76,"@id":"GetNLSVersionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275152,"/size":144,"@id":"GetUserDefaultCalendarId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373468,"/size":480,"@id":"LookupRedirectionNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386964,"/size":624,"@id":"NullTerminateRegExpandSzString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372356,"/size":23,"@id":"PsspMapNtPriorityToWin32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529648,"/size":16,"@id":"SampWriteEventLog"}

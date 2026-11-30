@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":326792,"/size":56,"@id":"?Free@ARI@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":895380,"/size":96,"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_SuspendPerAppBroker@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931920,"/size":432,"@id":"?SetCapabilities@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":895824,"/size":48,"@id":"?wil_details_SetHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423380,"/size":604,"@id":"BaseRegCreateMultipartKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745784,"/size":56,"@id":"BasepChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033584,"/size":847,"@id":"FindFirstStreamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":985056,"/size":112,"@id":"GetConsoleDisplayMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486608,"/size":448,"@id":"SetFileAttributesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520976,"/size":64,"@id":"UnsubscribeStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35232,"/size":64,"@id":"UpdatePackageStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":907184,"/size":64,"@id":"UpdatePackageStatusForUserSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529520,"/size":15,"@id":"UuidCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":988032,"/size":52,"@id":"WriteConsoleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":982528,"/size":144,"@id":"_ResizePseudoConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555351,"/size":18,"@id":"__imp_load_DsGetDomainControllerInfoWWorker"}
