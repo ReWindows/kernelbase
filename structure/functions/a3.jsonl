@@ -18,3 +18,4 @@
 {"@id":"VarBstrFromBool","symbol_ids":["VarBstrFromBool","VarBstrFromCy","VarBstrFromDate","VarBstrFromI2","VarBstrFromI4","VarBstrFromR4","VarBstrFromR8","VarBstrFromUI1","VarBstrFromUI2","VarBstrFromUI4"]}
 {"@id":"WilInitialize","symbol_ids":["WilInitialize"]}
 {"@id":"`WerpAcquirePebLock'::`1'::filt$0","symbol_ids":["`WerpAcquirePebLock'::`1'::filt$0"]}
+{"@id":"wil_details_FlushFeatureUsageCache","symbol_ids":["wil_details_FlushFeatureUsageCache"]}

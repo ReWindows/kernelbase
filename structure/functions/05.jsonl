@@ -18,3 +18,4 @@
 {"@id":"ValidateLocaleRegistryKey","symbol_ids":["ValidateLocaleRegistryKey"]}
 {"@id":"__imp_load_QuirkIsEnabledForPackage2Worker","symbol_ids":["__imp_load_QuirkIsEnabledForPackage2Worker"]}
 {"@id":"common_GetAcceptLanguages","symbol_ids":["common_GetAcceptLanguages"]}
+{"@id":"wil_details_NtUpdateWnfStateData","symbol_ids":["wil_details_NtUpdateWnfStateData"]}

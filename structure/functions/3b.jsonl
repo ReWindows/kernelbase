@@ -5,7 +5,6 @@
 {"@id":"?IsRootValidToWalk@DirectoryTreeWalker@Common@@CAJPEBGPEA_KPEA_N22@Z","symbol_ids":["?IsRootValidToWalk@DirectoryTreeWalker@Common@@CAJPEBGPEA_KPEA_N22@Z"]}
 {"@id":"?OpenIndex@PackageFamily_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@PEBGAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?OpenIndex@PackageFamily_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@PEBGAEAVContext_NoThrow@34@AEA_N@Z"]}
 {"@id":"?ParseApplicationUserModelId@?$Convert@DPEADPEBDUPACKAGE_ID@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z","symbol_ids":["?ParseApplicationUserModelId@?$Convert@DPEADPEBDUPACKAGE_ID@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z"]}
-{"@id":"?wil_InitializeFeatureStagingUsageReporting@@YAXXZ","symbol_ids":["?wil_InitializeFeatureStagingUsageReporting@@YAXXZ"]}
 {"@id":"CreateBoundaryDescriptorW","symbol_ids":["CreateBoundaryDescriptorW"]}
 {"@id":"FindNamedLocaleHashNode","symbol_ids":["FindNamedLocaleHashNode"]}
 {"@id":"FreeConsole","symbol_ids":["FreeConsole"]}

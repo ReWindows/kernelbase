@@ -6,6 +6,7 @@
 {"@id":"?PackageNameAndPublisherIdFromFamilyName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z","symbol_ids":["?PackageNameAndPublisherIdFromFamilyName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z","ARI::Identity::Convert<unsigned short,unsigned short *,unsigned short const *,PACKAGE_ID>::PackageNameAndPublisherIdFromFamilyName"]}
 {"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCopyA@@YAJPEAD_KPEBD@Z","StringCchCopyA"]}
 {"@id":"ConsoleCopyStringToBuffer","symbol_ids":["ConsoleCopyStringToBuffer"]}
+{"@id":"Feature_Servicing_IncorrectParametersInNtCreateFileFix__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_IncorrectParametersInNtCreateFileFix__private_IsEnabledFallback"]}
 {"@id":"GetAlternatePackageRoots","symbol_ids":["GetAlternatePackageRoots","GetSystemStateRootFolder","SaveAlternatePackageRootPath","SaveStateRootFolderPath"]}
 {"@id":"GetConsoleAliasExesA","symbol_ids":["GetConsoleAliasExesA"]}
 {"@id":"GetNormalizedBuffer","symbol_ids":["GetNormalizedBuffer"]}
