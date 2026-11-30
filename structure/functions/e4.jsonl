@@ -1,3 +1,5 @@
+{"@id":"<lambda_2efe8631d2033129b93e2b56a5f6cc38>::operator()","symbol_ids":["<lambda_2efe8631d2033129b93e2b56a5f6cc38>::operator()"]}
+{"@id":"<lambda_3d429bfe6edfdba1d4659792ddc2ceee>::operator()","symbol_ids":["<lambda_3d429bfe6edfdba1d4659792ddc2ceee>::operator()"]}
 {"@id":"??$ReportFailure_GetLastErrorHrMsg@$00@details@wil@@YAJPEAXIPEBD1101PEAD@Z","symbol_ids":["??$ReportFailure_GetLastErrorHrMsg@$00@details@wil@@YAJPEAXIPEBD1101PEAD@Z"]}
 {"@id":"??$ReportFailure_Win32Msg@$01@details@wil@@YAJPEAXIPEBD110K1PEAD@Z","symbol_ids":["??$ReportFailure_Win32Msg@$01@details@wil@@YAJPEAXIPEBD110K1PEAD@Z"]}
 {"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAB@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAB@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
@@ -6,6 +8,7 @@
 {"@id":"??1StringBuffer@Common@@QEAA@XZ","symbol_ids":["??1StringBuffer@Common@@QEAA@XZ"]}
 {"@id":"??1ThreadFailureCallbackHolder@details@wil@@QEAA@XZ","symbol_ids":["??1ThreadFailureCallbackHolder@details@wil@@QEAA@XZ"]}
 {"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z","symbol_ids":["?ERROR_HR_FROM_WIN32@@YAJK@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPMitigateMachineScopeLockCrash@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPMitigateMachineScopeLockCrash@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","symbol_ids":["?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","StateSpace::GetSecureStateRootPathInternal"]}
 {"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z","symbol_ids":["?_PrivPathAddBackslashW@@YAJPEAG_K@Z"]}

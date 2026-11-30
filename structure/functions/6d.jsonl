@@ -1,4 +1,3 @@
-{"@id":"<lambda_0e664a5989fa3c19aa7234b808578ea8>::operator()","symbol_ids":["<lambda_0e664a5989fa3c19aa7234b808578ea8>::operator()"]}
 {"@id":"??1?$thread_storage@Uthread_data@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$thread_storage@Uthread_data@details@wil@@@details@wil@@QEAA@XZ","wil::details::thread_storage<wil::details::thread_data>::~thread_storage<wil::details::thread_data>"]}
 {"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z","symbol_ids":["?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z","wil::details_abi::RawUsageIndex::FindInsertionPointOrIncrement"]}
 {"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z","symbol_ids":["?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"]}

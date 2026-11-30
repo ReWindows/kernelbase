@@ -1,6 +1,6 @@
+{"@id":"<lambda_26b07d8f029d26a1a0aefbea01d6dfa2>::operator()","symbol_ids":["<lambda_26b07d8f029d26a1a0aefbea01d6dfa2>::operator()"]}
 {"@id":"??0ProcessPackageGraphEntry@ARI@@QEAA@XZ","symbol_ids":["??0ProcessPackageGraphEntry@ARI@@QEAA@XZ"]}
 {"@id":"??1?$basic_string@DU?$char_traits@D@std@@U?$allocator@D@details_abi@tip2@@@std@@QEAA@XZ","symbol_ids":["??1?$basic_string@DU?$char_traits@D@std@@U?$allocator@D@details_abi@tip2@@@std@@QEAA@XZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGPEAPEAG@Z","symbol_ids":["?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGPEAPEAG@Z"]}
 {"@id":"?LogReadSettingError@Logging@@SAJJ@Z","symbol_ids":["?LogReadSettingError@Logging@@SAJJ@Z"]}
 {"@id":"?PropVariantClear@details@tip2@@YAJPEAUtagPROPVARIANT@@@Z","symbol_ids":["?PropVariantClear@details@tip2@@YAJPEAUtagPROPVARIANT@@@Z"]}

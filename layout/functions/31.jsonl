@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1539544,"/size":32,"@id":"??1registry_store_lock@details@fc@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91296,"/size":116,"@id":"?consume_version@tson@@YAJAEAVread_buffer@1@W4archive_marker@details@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":941688,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761120,"/size":352,"@id":"BaseRegGetBestAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1149988,"/size":484,"@id":"BasepTransferEncryption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1134160,"/size":64,"@id":"CancelSynchronousIo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1639680,"/size":16,"@id":"CoreUIClientCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":901744,"/size":80,"@id":"CreateThreadpoolWork"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1620160,"/size":148,"@id":"FatalAppExitW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740592,"/size":80,"@id":"FormatMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":973616,"/size":16,"@id":"GetACP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586624,"/size":64,"@id":"GetPackageInfo2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1246208,"/size":208,"@id":"GetXStateFeaturesMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1274512,"/size":356,"@id":"Internal_EnumSystemLanguageGroups"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716256,"/size":1520,"@id":"IsDBCSLeadByteEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613056,"/size":740,"@id":"SystemTimeToTzSpecificLocalTimeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1238288,"/size":56,"@id":"WaitForUserPolicyForegroundProcessingInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1399792,"/size":221,"@id":"`anonymous namespace'::Remover::Delete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1538760,"/size":32,"@id":"??1registry_store_lock@details@fc@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243792,"/size":116,"@id":"?consume_version@tson@@YAJAEAVread_buffer@1@W4archive_marker@details@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":948424,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759136,"/size":352,"@id":"BaseRegGetBestAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1140756,"/size":484,"@id":"BasepTransferEncryption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1124512,"/size":64,"@id":"CancelSynchronousIo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644432,"/size":16,"@id":"CoreUIClientCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":907120,"/size":80,"@id":"CreateThreadpoolWork"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1624912,"/size":148,"@id":"FatalAppExitW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739104,"/size":80,"@id":"FormatMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":980880,"/size":16,"@id":"GetACP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562656,"/size":64,"@id":"GetPackageInfo2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1235472,"/size":208,"@id":"GetXStateFeaturesMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1263776,"/size":356,"@id":"Internal_EnumSystemLanguageGroups"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712528,"/size":1520,"@id":"IsDBCSLeadByteEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695664,"/size":740,"@id":"SystemTimeToTzSpecificLocalTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1227552,"/size":56,"@id":"WaitForUserPolicyForegroundProcessingInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1394304,"/size":221,"@id":"`anonymous namespace'::Remover::Delete"}

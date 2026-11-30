@@ -7,6 +7,7 @@
 {"@id":"?PathCchAddBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z","symbol_ids":["?PathCchAddBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"]}
 {"@id":"?RecordFailFast@details@wil@@YAHJ@Z","symbol_ids":["?RecordFailFast@details@wil@@YAHJ@Z"]}
 {"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z","symbol_ids":["?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z","wil::details_abi::RawUsageIndex::SkipValues"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_PackagedComElevationSupport_v2@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_PackagedComElevationSupport_v2@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"BaseDllMapResourceIdA$filt$1","symbol_ids":["BaseDllMapResourceIdA$filt$1"]}
 {"@id":"BasepIsRealtimeAllowed","symbol_ids":["BasepIsRealtimeAllowed"]}
 {"@id":"GetDriveTypeW","symbol_ids":["GetDriveTypeW"]}

@@ -9,7 +9,6 @@
 {"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z","symbol_ids":["?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"]}
 {"@id":"?TestUnlockData@ProcessTestManager@details@tip2@@QEAAXPEAUHTIPTEST__@@W4TestUnlockOptions@@PEBDAEAUTestInfo@TestInfo_ODR_guard@@@Z","symbol_ids":["?TestUnlockData@ProcessTestManager@details@tip2@@QEAAXPEAUHTIPTEST__@@W4TestUnlockOptions@@PEBDAEAUTestInfo@TestInfo_ODR_guard@@@Z"]}
 {"@id":"?ensure@?$vector_nothrow@UAggregateReport@tip2@@@tip2@@AEAA_NXZ","symbol_ids":["?ensure@?$vector_nothrow@UAggregateReport@tip2@@@tip2@@AEAA_NXZ"]}
-{"@id":"BasepCreateLowBoxObjectDirectories","symbol_ids":["BasepCreateLowBoxObjectDirectories"]}
 {"@id":"GetCurrencyPrototype","symbol_ids":["GetCurrencyPrototype"]}
 {"@id":"GetProtocolAumid","symbol_ids":["GetProtocolAumid"]}
 {"@id":"GetStringFromArrayInPool","symbol_ids":["GetStringFromArrayInPool"]}

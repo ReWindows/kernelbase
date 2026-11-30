@@ -8,6 +8,7 @@
 {"@id":"?WriteDouble@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NN@Z","symbol_ids":["?WriteDouble@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NN@Z"]}
 {"@id":"?update_published_features@registry_store@fc@@QEAAJAEBV?$vector_nothrow@I@2@0V?$function@$$A6AJAEAV?$vector_nothrow@I@fc@@PEA_K@Z@wistd@@V?$function@$$A6AJAEBV?$vector_nothrow@I@fc@@_K@Z@5@@Z","symbol_ids":["?update_published_features@registry_store@fc@@QEAAJAEBV?$vector_nothrow@I@2@0V?$function@$$A6AJAEAV?$vector_nothrow@I@fc@@PEA_K@Z@wistd@@V?$function@$$A6AJAEBV?$vector_nothrow@I@fc@@_K@Z@5@@Z"]}
 {"@id":"AdjustTokenGroups","symbol_ids":["AdjustTokenGroups"]}
+{"@id":"BasepCreateAppContainerSymbolicLinks","symbol_ids":["BasepCreateAppContainerSymbolicLinks"]}
 {"@id":"CreateFileFromAppW","symbol_ids":["CreateFileFromAppW"]}
 {"@id":"CreateFileInternal","symbol_ids":["CreateFileInternal"]}
 {"@id":"CreatePrivateNamespaceW","symbol_ids":["CreatePrivateNamespaceW"]}
