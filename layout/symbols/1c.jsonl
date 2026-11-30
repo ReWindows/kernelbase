@@ -118,4 +118,4 @@
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_0_SetupDiCallClassInstaller"}
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_0_SetupDiSetClassInstallParamsW"}
 {"/rva":1901064,"/size":0,"/vaddr":6444352008,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":1752928,"/size":0,"/vaddr":6444203872,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1752920,"/size":0,"/vaddr":6444203864,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLB"}

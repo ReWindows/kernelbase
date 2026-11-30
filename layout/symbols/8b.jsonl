@@ -119,4 +119,4 @@
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_IsPrerelease"}
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHSimpleIDListFromPath"}
 {"/rva":508896,"/size":32,"/vaddr":6442959840,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetImmersiveColorTypeFromName"}
-{"/rva":1746120,"/size":0,"/vaddr":6444197064,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1746112,"/size":0,"/vaddr":6444197056,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLN"}

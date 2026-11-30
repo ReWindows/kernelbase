@@ -132,4 +132,4 @@
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_AlwaysQuiescePackages"}
 {"/rva":509088,"/size":0,"/vaddr":6442960032,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_StopQuiescing"}
 {"/rva":508672,"/size":0,"/vaddr":6442959616,"@id":"ext_ms_win_smbshare_sscore_l1_1_0_SsCoreExtMiOperationClose"}
-{"/rva":1753224,"/size":0,"/vaddr":6444204168,"@id":"ext-ms-win-shell32-shellcom-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1753216,"/size":0,"/vaddr":6444204160,"@id":"ext-ms-win-shell32-shellcom-l1-1-0_NULL_THUNK_DATA_DLB"}

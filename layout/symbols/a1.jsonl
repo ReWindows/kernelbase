@@ -70,7 +70,7 @@
 {"/rva":489440,"/size":0,"/vaddr":6442940384,"@id":"RIL_SendUiccToolkitCmdResponse"}
 {"/rva":514048,"/size":0,"/vaddr":6442964992,"@id":"WerpAuxmdDumpProcessImages"}
 {"/rva":136044,"/size":280,"/vaddr":6442586988,"@id":"Wow64NtOpenKey"}
-{"/rva":1745624,"/size":0,"/vaddr":6444196568,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_efswrt_l1_1_1_dll"}
+{"/rva":1745616,"/size":0,"/vaddr":6444196560,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_efswrt_l1_1_1_dll"}
 {"/rva":1901136,"/size":0,"/vaddr":6444352080,"@id":"__imp_BaseIsAppcompatInfrastructureDisabledWorker"}
 {"/rva":838176,"/size":0,"/vaddr":6443289120,"@id":"__imp_NtAccessCheckByTypeResultList"}
 {"/rva":836184,"/size":0,"/vaddr":6443287128,"@id":"__imp_RtlDosPathNameToNtPathName_U_WithStatus"}

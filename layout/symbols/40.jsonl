@@ -75,7 +75,7 @@
 {"/rva":515280,"/size":0,"/vaddr":6442966224,"@id":"SHCreateGroupsStartLayoutResolver"}
 {"/rva":1076916,"/size":0,"/vaddr":6443527860,"@id":"UIA_ControlTypePropertyId"}
 {"/rva":834592,"/size":0,"/vaddr":6443285536,"@id":"WTSLogoffSession"}
-{"/rva":1745592,"/size":0,"/vaddr":6444196536,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_feclient_encryptedfile_l1_1_0_dll"}
+{"/rva":1745584,"/size":0,"/vaddr":6444196528,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_feclient_encryptedfile_l1_1_0_dll"}
 {"/rva":837648,"/size":0,"/vaddr":6443288592,"@id":"__imp_PssNtQuerySnapshot"}
 {"/rva":505760,"/size":32,"/vaddr":6442956704,"@id":"__imp_load_AreThereVisibleShutdownScriptsInternalWorker"}
 {"/rva":1659216,"/size":0,"/vaddr":6444110160,"@id":"adwData"}
@@ -116,4 +116,4 @@
 {"/rva":509088,"/size":0,"/vaddr":6442960032,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SimpleRatingToFilterCondition"}
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_shell_shlwapi_l1_1_1_SHPinDllOfCLSID"}
 {"/rva":1661720,"/size":0,"/vaddr":6444112664,"@id":"iCurrency_buffer"}
-{"/rva":1752408,"/size":0,"/vaddr":6444203352,"@id":"ext-ms-win-kernel32-appcompat-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1752400,"/size":0,"/vaddr":6444203344,"@id":"ext-ms-win-kernel32-appcompat-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -85,7 +85,7 @@
 {"/rva":176608,"/size":56,"/vaddr":6442627552,"@id":"UnicodeOrASCIIFromUnicode"}
 {"/rva":326620,"/size":1492,"/vaddr":6442777564,"@id":"Wow64RedirectKeyPathInternal"}
 {"/rva":55920,"/size":444,"/vaddr":6442506864,"@id":"_GetMUIStringFromCache"}
-{"/rva":1745848,"/size":0,"/vaddr":6444196792,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":1745840,"/size":0,"/vaddr":6444196784,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":837608,"/size":0,"/vaddr":6443288552,"@id":"__imp__strlwr"}
 {"/rva":508224,"/size":0,"/vaddr":6442959168,"@id":"api_ms_win_core_com_private_l1_1_0_CoReactivateObject"}
 {"/rva":508224,"/size":0,"/vaddr":6442959168,"@id":"api_ms_win_core_com_private_l1_1_1_CoVrfCheckThreadState"}

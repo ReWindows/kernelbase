@@ -128,4 +128,4 @@
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_shell_shlwapi_l1_1_0_SHCreateWorkerWindowW"}
 {"/rva":508960,"/size":0,"/vaddr":6442959904,"@id":"ext_ms_win_uiacore_l1_1_2_UiaHostProviderFromHwnd"}
 {"/rva":508224,"/size":0,"/vaddr":6442959168,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetThemeBitmap"}
-{"/rva":1753400,"/size":0,"/vaddr":6444204344,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1753392,"/size":0,"/vaddr":6444204336,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLB"}

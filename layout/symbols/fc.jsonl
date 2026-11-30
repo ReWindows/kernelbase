@@ -92,7 +92,7 @@
 {"/rva":514048,"/size":0,"/vaddr":6442964992,"@id":"UnregisterDeviceWithManagement"}
 {"/rva":1846308,"/size":0,"/vaddr":6444297252,"@id":"__@@_PchSym_@00@nrmrlUhvxfirgbUorxvmhrmtUhkxzooUoryUyfrowPxorvmgPfnUlyquivUznwGEUhgwzucOlyq@spcall_client_um"}
 {"/rva":1846324,"/size":0,"/vaddr":6444297268,"@id":"__@@_PchSym_@00@whUkfyorhsvwUwolzwUlyquivUznwGEUwhkxsOlyq@dloadds"}
-{"/rva":1745656,"/size":0,"/vaddr":6444196600,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_errorhandling_l1_1_0_dll"}
+{"/rva":1745648,"/size":0,"/vaddr":6444196592,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_errorhandling_l1_1_0_dll"}
 {"/rva":840512,"/size":0,"/vaddr":6443291456,"@id":"__imp_RtlValidateHeap"}
 {"/rva":839824,"/size":0,"/vaddr":6443290768,"@id":"__imp_TpCaptureCaller"}
 {"/rva":838128,"/size":0,"/vaddr":6443289072,"@id":"__imp_TpStartAsyncIoOperation"}

@@ -138,4 +138,4 @@
 {"/rva":508960,"/size":0,"/vaddr":6442959904,"@id":"ext_ms_win_xaml_pal_l1_1_0_GetStatusBarVisibility"}
 {"/rva":508960,"/size":0,"/vaddr":6442959904,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetCallerProcessEx"}
 {"/rva":1900784,"/size":0,"/vaddr":6444351728,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":1746904,"/size":0,"/vaddr":6444197848,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1746896,"/size":0,"/vaddr":6444197840,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLN"}

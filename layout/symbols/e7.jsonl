@@ -134,4 +134,4 @@
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_shell_shlwapi_l1_1_1_PathIsDirectoryW"}
 {"/rva":1843936,"/size":0,"/vaddr":6444294880,"@id":"hModule"}
 {"/rva":1901952,"/size":0,"/vaddr":6444352896,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":1753336,"/size":0,"/vaddr":6444204280,"@id":"ext-ms-win-security-efswrt-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":1753328,"/size":0,"/vaddr":6444204272,"@id":"ext-ms-win-security-efswrt-l1-1-1_NULL_THUNK_DATA_DLB"}

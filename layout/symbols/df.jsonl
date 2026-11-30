@@ -138,4 +138,4 @@
 {"/rva":509088,"/size":0,"/vaddr":6442960032,"@id":"ext_ms_win_shell_shell32_l1_2_0_SHQueryUserNotificationState"}
 {"/rva":508224,"/size":0,"/vaddr":6442959168,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetThemeColor"}
 {"/rva":509088,"/size":0,"/vaddr":6442960032,"@id":"ext_ms_win_winbici_l1_1_0_SetUserCid"}
-{"/rva":1753280,"/size":0,"/vaddr":6444204224,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1753272,"/size":0,"/vaddr":6444204216,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}

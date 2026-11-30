@@ -96,7 +96,7 @@
 {"/rva":459840,"/size":0,"/vaddr":6442910784,"@id":"VARIANT_UserSize64"}
 {"/rva":459840,"/size":0,"/vaddr":6442910784,"@id":"WerpFlushImageCache"}
 {"/rva":57092,"/size":156,"/vaddr":6442508036,"@id":"_StrCmpNA"}
-{"/rva":1745496,"/size":0,"/vaddr":6444196440,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell32_shellcom_l1_1_0_dll"}
+{"/rva":1745488,"/size":0,"/vaddr":6444196432,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell32_shellcom_l1_1_0_dll"}
 {"/rva":836272,"/size":0,"/vaddr":6443287216,"@id":"__imp_NtCreateKey"}
 {"/rva":505472,"/size":32,"/vaddr":6442956416,"@id":"__imp_load_AreThereVisibleLogoffScriptsInternalWorker"}
 {"/rva":506048,"/size":128,"/vaddr":6442956992,"@id":"__tailMerge_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}

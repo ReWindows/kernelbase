@@ -84,7 +84,7 @@
 {"/rva":371600,"/size":416,"/vaddr":6442822544,"@id":"SHRegQueryUSValueW"}
 {"/rva":489440,"/size":0,"/vaddr":6442940384,"@id":"SebEnumerateEventsByType"}
 {"/rva":168524,"/size":148,"/vaddr":6442619468,"@id":"ValidateLocaleRegistryKey"}
-{"/rva":1745464,"/size":0,"/vaddr":6444196408,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_1_dll"}
+{"/rva":1745456,"/size":0,"/vaddr":6444196400,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_1_dll"}
 {"/rva":1901216,"/size":0,"/vaddr":6444352160,"@id":"__imp_WerpGetDebugger"}
 {"/rva":503056,"/size":32,"/vaddr":6442954000,"@id":"__imp_load_QuirkIsEnabledForPackage2Worker"}
 {"/rva":511344,"/size":128,"/vaddr":6442962288,"@id":"__tailMerge_ext_ms_win_advapi32_npusername_l1_1_0_dll"}
@@ -129,4 +129,4 @@
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_shell32_shellfolders_l1_1_1_SHGetSpecialFolderPathW"}
 {"/rva":509088,"/size":0,"/vaddr":6442960032,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_EncryptDirectory"}
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtQuery"}
-{"/rva":1752816,"/size":0,"/vaddr":6444203760,"@id":"ext-ms-win-kernel32-windowserrorreporting-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1752808,"/size":0,"/vaddr":6444203752,"@id":"ext-ms-win-kernel32-windowserrorreporting-l1-1-0_NULL_THUNK_DATA_DLB"}

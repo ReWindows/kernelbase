@@ -115,4 +115,4 @@
 {"/rva":864024,"/size":0,"/vaddr":6443314968,"@id":"g_DllMap"}
 {"/rva":1846112,"/size":0,"/vaddr":6444297056,"@id":"g_ProcessAppKeyEvent"}
 {"/rva":1841760,"/size":0,"/vaddr":6444292704,"@id":"g_pSortVersionDlls"}
-{"/rva":1747016,"/size":0,"/vaddr":6444197960,"@id":"ext-ms-win-kernel32-windowserrorreporting-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":1747008,"/size":0,"/vaddr":6444197952,"@id":"ext-ms-win-kernel32-windowserrorreporting-l1-1-1_NULL_THUNK_DATA_DLN"}

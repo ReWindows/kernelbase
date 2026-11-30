@@ -76,7 +76,7 @@
 {"/rva":1803640,"/size":0,"/vaddr":6444254584,"@id":"SetThreadpoolTimer"}
 {"/rva":824992,"/size":0,"/vaddr":6443275936,"@id":"StrFromTimeIntervalW"}
 {"/rva":666320,"/size":352,"/vaddr":6443117264,"@id":"UrlApplySchemeA"}
-{"/rva":1745048,"/size":0,"/vaddr":6444195992,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_registry_l1_1_0_dll"}
+{"/rva":1745040,"/size":0,"/vaddr":6444195984,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_registry_l1_1_0_dll"}
 {"/rva":1837776,"/size":0,"/vaddr":6444288720,"@id":"__hmod__ext_ms_win_kernel32_windowserrorreporting_l1_1_1_dll"}
 {"/rva":1901792,"/size":0,"/vaddr":6444352736,"@id":"__imp_BaseElevationPostProcessing"}
 {"/rva":837224,"/size":0,"/vaddr":6443288168,"@id":"__imp_RtlConvertSidToUnicodeString"}

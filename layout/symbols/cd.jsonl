@@ -98,7 +98,7 @@
 {"/rva":479736,"/size":216,"/vaddr":6442930680,"@id":"PerfpAddQueryItemToStream"}
 {"/rva":513936,"/size":0,"/vaddr":6442964880,"@id":"SspiDecryptAuthIdentityEx"}
 {"/rva":724144,"/size":64,"/vaddr":6443175088,"@id":"WriteConsoleOutputAttribute"}
-{"/rva":1745336,"/size":0,"/vaddr":6444196280,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_windowserrorreporting_l1_1_0_dll"}
+{"/rva":1745328,"/size":0,"/vaddr":6444196272,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_windowserrorreporting_l1_1_0_dll"}
 {"/rva":838040,"/size":0,"/vaddr":6443288984,"@id":"__imp_ZwQueryLicenseValue"}
 {"/rva":507904,"/size":32,"/vaddr":6442958848,"@id":"__imp_load_ProtectFileToIdentity"}
 {"/rva":510112,"/size":32,"/vaddr":6442961056,"@id":"__imp_load_TermsrvGetWindowsDirectoryW"}

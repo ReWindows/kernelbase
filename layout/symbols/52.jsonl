@@ -115,4 +115,4 @@
 {"/rva":508896,"/size":0,"/vaddr":6442959840,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveColorTypeFromName"}
 {"/rva":508544,"/size":0,"/vaddr":6442959488,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanGetDMConfigProfile"}
 {"/rva":1661568,"/size":0,"/vaddr":6444112512,"@id":"iMeasure"}
-{"/rva":1747216,"/size":0,"/vaddr":6444198160,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1747208,"/size":0,"/vaddr":6444198152,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLN"}

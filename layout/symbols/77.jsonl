@@ -118,5 +118,5 @@
 {"/rva":509088,"/size":0,"/vaddr":6442960032,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_EnumCommonTasks"}
 {"/rva":508768,"/size":0,"/vaddr":6442959712,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHChangeNotify"}
 {"/rva":508768,"/size":0,"/vaddr":6442959712,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUIWaitForUserAction"}
-{"/rva":1752632,"/size":0,"/vaddr":6444203576,"@id":"ext-ms-win-kernel32-quirks-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":1752624,"/size":0,"/vaddr":6444203568,"@id":"ext-ms-win-kernel32-quirks-l1-1-1_NULL_THUNK_DATA_DLB"}
 {"/rva":1902048,"/size":0,"/vaddr":6444352992,"@id":"ext-ms-win-security-efswrt-l1-1-1_NULL_THUNK_DATA_DLA"}

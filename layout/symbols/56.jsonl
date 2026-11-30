@@ -118,5 +118,5 @@
 {"/rva":509088,"/size":0,"/vaddr":6442960032,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHCreateItemInKnownFolder"}
 {"/rva":508960,"/size":0,"/vaddr":6442959904,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHDefExtractIconW"}
 {"/rva":508544,"/size":0,"/vaddr":6442959488,"@id":"ext_ms_win_wlan_scard_l1_1_0_SCardFreeMemory"}
-{"/rva":1746608,"/size":0,"/vaddr":6444197552,"@id":"ext-ms-win-kernel32-file-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1746600,"/size":0,"/vaddr":6444197544,"@id":"ext-ms-win-kernel32-file-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":1901656,"/size":0,"/vaddr":6444352600,"@id":"ext-ms-win-kernel32-windowserrorreporting-l1-1-0_NULL_THUNK_DATA_DLA"}

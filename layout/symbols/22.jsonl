@@ -133,4 +133,4 @@
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_shell_shell32_l1_2_1_ILRemoveLastID"}
 {"/rva":509088,"/size":0,"/vaddr":6442960032,"@id":"ext_ms_win_winbici_l1_1_0_AddStringToDatapointValueList"}
 {"/rva":508960,"/size":0,"/vaddr":6442959904,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetCapabilityCertDates"}
-{"/rva":1746680,"/size":0,"/vaddr":6444197624,"@id":"ext-ms-win-kernel32-quirks-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1746672,"/size":0,"/vaddr":6444197616,"@id":"ext-ms-win-kernel32-quirks-l1-1-0_NULL_THUNK_DATA_DLN"}

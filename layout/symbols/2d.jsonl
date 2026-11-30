@@ -128,4 +128,4 @@
 {"/rva":1831412,"/size":0,"/vaddr":6444282356,"@id":"gInteractiveLogonUserProcess"}
 {"/rva":1660176,"/size":0,"/vaddr":6444111120,"@id":"iCountry_buffer"}
 {"/rva":1661480,"/size":0,"/vaddr":6444112424,"@id":"iDigits_buffer"}
-{"/rva":1753160,"/size":0,"/vaddr":6444204104,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":1753152,"/size":0,"/vaddr":6444204096,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLB"}

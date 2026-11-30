@@ -128,4 +128,4 @@
 {"/rva":508320,"/size":0,"/vaddr":6442959264,"@id":"ext_ms_win_session_winsta_l1_1_0_WinStationGetChildSessionId"}
 {"/rva":508960,"/size":0,"/vaddr":6442959904,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreateAppChromeProxy"}
 {"/rva":1681824,"/size":0,"/vaddr":6444132768,"@id":"objaBeep"}
-{"/rva":1752520,"/size":0,"/vaddr":6444203464,"@id":"ext-ms-win-kernel32-file-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1752512,"/size":0,"/vaddr":6444203456,"@id":"ext-ms-win-kernel32-file-l1-1-0_NULL_THUNK_DATA_DLB"}
