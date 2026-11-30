@@ -1,13 +1,16 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 8 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 9 member(s).
 namespace tip2::details {
 class ProcessTestManager {
 public:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0ProcessTestManager@details@tip2@@QEAA@PEAUTestRecoveryContext@12@@Z
     ProcessTestManager(::tip2::details::TestRecoveryContext *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?TestCreate@ProcessTestManager@details@tip2@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@W4TestProperties@@PEBDAEAU_GUID@@@Z
+    HTIPTEST__* TestCreate(unsigned int, int, int, char const *, _GUID &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TestFailExpired@ProcessTestManager@details@tip2@@QEAA_NAEBUExpiredTestContext@23@@Z
     bool TestFailExpired(::tip2::details::ExpiredTestContext const &);

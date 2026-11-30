@@ -6,8 +6,6 @@
 {"@id":"?PathCchRemoveBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z","symbol_ids":["?PathCchRemoveBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_BestEffortRemoveExtensionProgIds@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_BestEffortRemoveExtensionProgIds@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z","symbol_ids":["?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z"]}
-{"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUAggregateReportId@tip2@@UAggregateReportData@2@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBUAggregateReportId@tip2@@UAggregateReportData@2@@std@@PEAX@2@@Z","symbol_ids":["?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUAggregateReportId@tip2@@UAggregateReportData@2@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBUAggregateReportId@tip2@@UAggregateReportData@2@@std@@PEAX@2@@Z"]}
-{"@id":"?allocate@?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@PEAX@std@@_K@Z","symbol_ids":["?allocate@?$allocator@U?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@QEAAPEAU?$_Tree_node@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip2@@@std@@PEAX@std@@_K@Z"]}
 {"@id":"?release@unique_hmodule@ScopedDisableBrokering@FileAPIs@Win32@@QEAAXXZ","symbol_ids":["?release@unique_hmodule@ScopedDisableBrokering@FileAPIs@Win32@@QEAAXXZ"]}
 {"@id":"BaseReadAppCompatDataForProcess","symbol_ids":["BaseReadAppCompatDataForProcess"]}
 {"@id":"CopyFile2$fin$0","symbol_ids":["CopyFile2$fin$0"]}
