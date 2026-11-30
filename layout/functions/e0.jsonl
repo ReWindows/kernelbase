@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":739532,"/size":52,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503852,"/size":684,"@id":"ClassKeyCountSubKeys"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482112,"/size":8,"@id":"GetEightBitStringToUnicodeStringRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":922448,"/size":16,"@id":"InstantiateComponentFromPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":922464,"/size":16,"@id":"InstantiateComponentFromPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726976,"/size":32,"@id":"IsCharCntrlW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531552,"/size":112,"@id":"PerfStartProviderEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510256,"/size":560,"@id":"RegCreateKeyExInternalA"}

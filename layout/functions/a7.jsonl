@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":856452,"/size":204,"@id":"KSetUnlockSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":804464,"/size":48,"@id":"PathCombineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410224,"/size":96,"@id":"QuerySecurityAccessMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924960,"/size":13,"@id":"SampGetEnterpriseSidList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925008,"/size":13,"@id":"SampGetEnterpriseSidList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439264,"/size":64,"@id":"SetThreadIdealProcessor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552226,"/size":12,"@id":"__imp_load_BaseRegLoadKey"}

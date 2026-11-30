@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":553116,"/size":78,"@id":"IsGetDateFormatAWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242976,"/size":1296,"@id":"MapPredefinedHandleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484800,"/size":112,"@id":"QuirkIsEnabledForPackage4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925056,"/size":10,"@id":"SafeArrayAllocDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925104,"/size":10,"@id":"SafeArrayAllocDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796304,"/size":80,"@id":"SetConsoleCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384960,"/size":112,"@id":"VirtualProtect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563330,"/size":32,"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"}

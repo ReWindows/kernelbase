@@ -5,12 +5,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":402528,"/size":48,"@id":"CreateSemaphoreW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":925232,"/size":19,"@id":"CreateSnippet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506716,"/size":268,"@id":"EnumStateCompareSubtrees"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527632,"/size":10,"@id":"FwpmSystemPortsGet0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527648,"/size":10,"@id":"FwpmSystemPortsGet0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766920,"/size":880,"@id":"GetMBCompMB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402816,"/size":176,"@id":"GetStdHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466832,"/size":48,"@id":"HeapDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441968,"/size":40,"@id":"NeedCurrentDirectoryForExePathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525664,"/size":10,"@id":"NetpLsaOpenSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525632,"/size":10,"@id":"NetpLsaOpenSecret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67456,"/size":32,"@id":"PathCchAddBackslash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863340,"/size":36,"@id":"PerfpFindQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570051,"/size":65,"@id":"QueryDosDeviceW$fin$0"}

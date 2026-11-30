@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":523408,"/size":864,"@id":"AddPackageToFamilyXref"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530140,"/size":148,"@id":"ConsoleAttachOrAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":826208,"/size":648,"@id":"GetPackageFamilyNameFromProgId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":921680,"/size":46,"@id":"LookupAccountSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":921648,"/size":46,"@id":"LookupAccountSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":857632,"/size":208,"@id":"PerfDecrementULongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396496,"/size":64,"@id":"PrivilegeCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538432,"/size":64,"@id":"SetThreadPriorityBoost"}

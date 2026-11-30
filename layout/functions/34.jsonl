@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":378044,"/size":112,"@id":"BasepGetModuleHandleExParameterValidation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":876896,"/size":64,"@id":"ConvertToAutoInheritPrivateObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311308,"/size":112,"@id":"CopyOffloadFreeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525312,"/size":6,"@id":"CreateStdDispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525856,"/size":6,"@id":"CreateStdDispatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489456,"/size":48,"@id":"EnumResourceNamesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923392,"/size":15,"@id":"FmsGetBestMatchInFamily"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926752,"/size":15,"@id":"FmsGetBestMatchInFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53272,"/size":104,"@id":"GetWindowsLocaleData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487808,"/size":32,"@id":"HeapUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25424,"/size":284,"@id":"InternetTimeFromSystemTimeA"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":534044,"/size":84,"@id":"PerfpRegisterEventProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":727568,"/size":64,"@id":"QuirkGetData2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241600,"/size":48,"@id":"RegOpenKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526912,"/size":7,"@id":"SHUnicodeToAnsiCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526928,"/size":7,"@id":"SHUnicodeToAnsiCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541200,"/size":80,"@id":"SetProcessAffinityUpdateMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926240,"/size":16,"@id":"SettingSync_GetLocalBackupPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929088,"/size":16,"@id":"WdiGetQueuedResolutionExpirationDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926320,"/size":16,"@id":"SettingSync_GetLocalBackupPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929248,"/size":16,"@id":"WdiGetQueuedResolutionExpirationDate"}

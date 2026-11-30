@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":835232,"/size":16,"@id":"VerifyPackageFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17640,"/size":264,"@id":"WriteRegistryFailureEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47200,"/size":348,"@id":"_OpenMuiStringCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929680,"/size":19,"@id":"midiOutOpen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929776,"/size":19,"@id":"midiOutOpen"}

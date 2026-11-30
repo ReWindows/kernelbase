@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28668,"/size":53,"@id":"??_GStateChangeNotification@@AEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467472,"/size":3,"@id":"?AfpAdminDisconnect@@YAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216232,"/size":56,"@id":"?CompareMarkWith@URL_STRING@@QEAAKPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525856,"/size":6,"@id":"?UrlmonCreateInstance@@YAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527280,"/size":6,"@id":"?UrlmonCreateInstance@@YAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16120,"/size":52,"@id":"?WininetFixFileSlashes@@YAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506132,"/size":104,"@id":"EnumClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405856,"/size":48,"@id":"GetAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527216,"/size":9,"@id":"GetMetroMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527200,"/size":9,"@id":"GetMetroMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":905424,"/size":80,"@id":"GetProcessHandleCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31712,"/size":80,"@id":"GetWindowsDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365760,"/size":512,"@id":"GlobalAlloc"}

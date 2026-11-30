@@ -10,13 +10,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":386368,"/size":544,"@id":"GetStringScripts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839008,"/size":8,"@id":"GetSystemMetadataPathForPackageFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31520,"/size":192,"@id":"GetSystemWow64Directory2W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924544,"/size":10,"@id":"NetpSetLsaHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924576,"/size":10,"@id":"NetpSetLsaHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807072,"/size":192,"@id":"PathIsValidCharA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808208,"/size":80,"@id":"PathStripPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29696,"/size":80,"@id":"PathStripPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":861284,"/size":484,"@id":"PerfpAddQueryItemToStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923936,"/size":31,"@id":"URLSubstitution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527280,"/size":8,"@id":"UiaReturnRawElementProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923984,"/size":31,"@id":"URLSubstitution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527248,"/size":8,"@id":"UiaReturnRawElementProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795216,"/size":64,"@id":"WriteConsoleOutputAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556499,"/size":12,"@id":"__imp_load_ProtectFileToIdentity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558747,"/size":12,"@id":"__imp_load_TermsrvGetWindowsDirectoryW"}

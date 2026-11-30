@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":916268,"/size":528,"@id":"BaseSetDnsName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453104,"/size":64,"@id":"GetSecurityDescriptorOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264496,"/size":32,"@id":"LoadStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525040,"/size":16,"@id":"LocalOpenDynData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526880,"/size":16,"@id":"LocalOpenDynData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415168,"/size":192,"@id":"OpenSemaphoreW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86560,"/size":112,"@id":"OpenStateExplicit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":747904,"/size":688,"@id":"ReplaceSeparators"}

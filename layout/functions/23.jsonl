@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":489408,"/size":48,"@id":"GetIntegratedDisplaySizeWNFCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526496,"/size":15,"@id":"MesHandleFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":885288,"/size":432,"@id":"OfferVirtualMemoryInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925072,"/size":10,"@id":"SafeArrayPtrOfIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925120,"/size":10,"@id":"SafeArrayPtrOfIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796384,"/size":96,"@id":"SetConsoleCursorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24704,"/size":60,"@id":"UnregisterStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":701612,"/size":116,"@id":"VerpCheckBlock16"}
