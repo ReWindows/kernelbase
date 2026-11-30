@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1108352,"/size":88,"@id":"CombineKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1000752,"/size":512,"@id":"ConsoleAttachOrAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":848624,"/size":208,"@id":"GlobalHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1630128,"/size":53,"@id":"LookupAccountSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1629632,"/size":53,"@id":"LookupAccountSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":688624,"/size":256,"@id":"PerfDecrementULongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":926784,"/size":72,"@id":"PrivilegeCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":956032,"/size":76,"@id":"SetThreadPriorityBoost"}
@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1029648,"/size":112,"@id":"StrRChrIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1226663,"/size":18,"@id":"__imp_load_BaseRegFlushKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1227243,"/size":18,"@id":"__imp_load_RemoteRegQueryMultipleValuesWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1242276,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1242136,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1235088,"/size":32,"@id":"api_ms_win_core_bicltapi_l1_1_0_BiActivateWorkItem"}

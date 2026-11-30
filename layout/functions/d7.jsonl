@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1341964,"/size":220,"@id":"??$process@AEAU_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@@input_archive@tson@@AEAAXAEAU_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1341820,"/size":220,"@id":"??$process@AEAU_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@@input_archive@tson@@AEAAXAEAU_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":961376,"/size":80,"@id":"??_GStateContainer@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1211748,"/size":176,"@id":"?CreateCacheMapIfNeeded@Common@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482700,"/size":44,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1326892,"/size":1092,"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1326748,"/size":1092,"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":784428,"/size":140,"@id":"?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1190400,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FTConfigurationAllowed@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920128,"/size":128,"@id":"BasepTpIoCallback"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":998292,"/size":104,"@id":"EnumTableGetRootState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508100,"/size":396,"@id":"GetConstructedLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":843744,"/size":48,"@id":"InitializeCriticalSectionAndSpinCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1644032,"/size":27,"@id":"TdhGetProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645072,"/size":12,"@id":"VariantToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1643536,"/size":27,"@id":"TdhGetProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644576,"/size":12,"@id":"VariantToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1169840,"/size":16,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}

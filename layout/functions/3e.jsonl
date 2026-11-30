@@ -7,10 +7,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":572896,"/size":120,"@id":"?WriteWnfUsageBuffer@details_abi@wil@@YA_NPEBU__WIL__WNF_STATE_NAME@@KAEAVRawUsageIndex@12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1198864,"/size":32,"@id":"?__clone@?$__func@P6A_NAEBUexperiment@fc@@@Z$$A6A_N0@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NAEBUexperiment@fc@@@Z@23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657456,"/size":739,"@id":"?notify@failure_subscription_manager@details@wil@@QEAA?AUWilFailureReportInformation@@KAEBUWilFailureReport@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1550660,"/size":100,"@id":"?push_back@?$vector_nothrow@Usubscription@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_NAEBUsubscription@?$config_api@Vregistry_store@fc@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1557368,"/size":356,"@id":"?try_get_registry_value@fc@@YAJPEAUHKEY__@@PEBGAEAUregistry_data_block@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1550516,"/size":100,"@id":"?push_back@?$vector_nothrow@Usubscription@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_NAEBUsubscription@?$config_api@Vregistry_store@fc@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1557224,"/size":356,"@id":"?try_get_registry_value@fc@@YAJPEAUHKEY__@@PEBGAEAUregistry_data_block@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":989288,"/size":488,"@id":"BasepAddPrefixAlias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633968,"/size":28,"@id":"FindNextStorageTypeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633472,"/size":28,"@id":"FindNextStorageTypeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1100000,"/size":16,"@id":"FormatApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1128064,"/size":144,"@id":"GetCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1122592,"/size":624,"@id":"GetCommState"}
@@ -19,7 +19,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1041264,"/size":48,"@id":"GetSystemDefaultLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263232,"/size":1936,"@id":"GetVolumeNameForRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":985072,"/size":128,"@id":"HeapCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636896,"/size":32,"@id":"ImmGetVirtualKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1636400,"/size":32,"@id":"ImmGetVirtualKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529984,"/size":4016,"@id":"Internal_EnumCalendarInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1230764,"/size":84,"@id":"IsDsBindWithSpnExWWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1038416,"/size":80,"@id":"PathCombineW"}

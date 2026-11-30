@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1448532,"/size":1672,"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAD@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1448388,"/size":1672,"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAD@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1177444,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1261620,"/size":196,"@id":"??R<lambda_057488ec2a114cea6fb77af5c8c7453a>@@QEBA@PEBDAEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1261476,"/size":196,"@id":"??R<lambda_057488ec2a114cea6fb77af5c8c7453a>@@QEBA@PEBDAEAGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437280,"/size":400,"@id":"?EscapeSegments@@YAJPEAGKKPEAU_UrlParts@@PEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656168,"/size":96,"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33444,"/size":104,"@id":"?GetSystemAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":59040,"/size":460,"@id":"?TestUnlockData@ProcessTestManager@details@tip2@@QEAAXPEAUHTIPTEST__@@W4TestUnlockOptions@@PEBDAEAUTestInfo@TestInfo_ODR_guard@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1196424,"/size":40,"@id":"?ensure@?$vector_nothrow@UAggregateReport@tip2@@@tip2@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366324,"/size":2976,"@id":"BasepCreateLowBoxObjectDirectories"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1284020,"/size":108,"@id":"GetCurrencyPrototype"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1386176,"/size":48,"@id":"GetProtocolAumid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1283876,"/size":108,"@id":"GetCurrencyPrototype"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1386032,"/size":48,"@id":"GetProtocolAumid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":856096,"/size":48,"@id":"GetStringFromArrayInPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258832,"/size":128,"@id":"OpenProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1087024,"/size":48,"@id":"QueryProtectedPolicy"}
