@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":329456,"/size":59,"@id":"?GetHivePath@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329276,"/size":59,"@id":"?GetHivePath@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507200,"/size":55,"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176228,"/size":259,"@id":"?GetPackageSignatureOriginFromRegistry@Common@@YAJPEBGPEAW4_tagWS_APPX_SIGNATURE_ORIGIN@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234552,"/size":365,"@id":"?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}

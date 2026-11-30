@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":304568,"/size":988,"@id":"<lambda_0b42df88a0e01a1d49d4c67ce793bbb2>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240992,"/size":214,"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287088,"/size":48,"@id":"?Equals@String@Common@@SAHPEBGK0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328932,"/size":209,"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328792,"/size":209,"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":814784,"/size":164,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350504,"/size":120,"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552836,"/size":49,"@id":"BaseDllMapResourceIdW$fin$0"}

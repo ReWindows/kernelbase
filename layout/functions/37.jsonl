@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":327956,"/size":126,"@id":"?GetStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329276,"/size":179,"@id":"?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329336,"/size":179,"@id":"?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":848180,"/size":144,"@id":"?PackageFamilyNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":915136,"/size":80,"@id":"AddAccessDeniedAceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117400,"/size":160,"@id":"BaseRegTranslateToUserClassKey"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":177172,"/size":152,"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20896,"/size":192,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328792,"/size":137,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329004,"/size":137,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337532,"/size":60,"@id":"?VerifyPackageFamilyName@Internal@ARI@@YAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186628,"/size":92,"@id":"AppModelStateManagerCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498160,"/size":320,"@id":"FindFirstChangeNotificationW"}

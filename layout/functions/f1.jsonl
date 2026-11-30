@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":893916,"/size":100,"@id":"?GetUnlockPolicyValue@@YAJPEBGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863096,"/size":48,"@id":"?IsPublisherValid@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115260,"/size":149,"@id":"?LookupStringValue@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEBGKPEAVStringBuffer@Common@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177324,"/size":210,"@id":"?StartDigest@CryptoProvider@Common@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177372,"/size":210,"@id":"?StartDigest@CryptoProvider@Common@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":963568,"/size":32,"@id":"AvSetMmThreadCharacteristicsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":709936,"/size":112,"@id":"GetAppliedGPOListInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514544,"/size":224,"@id":"GetDateFormatA"}
