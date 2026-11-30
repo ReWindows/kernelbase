@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":812112,"/size":32,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812064,"/size":32,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183080,"/size":72,"@id":"?IsDefaultBrowserCreation@CreateProcessExtensions@@SAHPEAUCOMMON_STRING@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254180,"/size":40,"@id":"?Release@StateLock@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429600,"/size":64,"@id":"CancelIoEx"}

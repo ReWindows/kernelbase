@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":279048,"/size":824,"@id":"CopyOffloadGetVolumeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":789264,"/size":80,"@id":"GetFileAttributesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401488,"/size":56,"@id":"PcwCollectData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811216,"/size":128,"@id":"SHRegGetValueFromHKCUHKLM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817312,"/size":48,"@id":"SHRegGetValueFromHKCUHKLM"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768656,"/size":144,"@id":"VirtualProtectFromApp"}

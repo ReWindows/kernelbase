@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":405072,"/size":48,"@id":"InitializeAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475872,"/size":224,"@id":"PerfpReadNotificationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411888,"/size":112,"@id":"QueryProcessCycleTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816352,"/size":608,"@id":"RegisterScaleChangeNotificationsForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816304,"/size":608,"@id":"RegisterScaleChangeNotificationsForWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486112,"/size":32,"@id":"__imp_load_QuirkIsEnabled3Worker"}
