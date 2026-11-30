@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":916892,"/size":236,"@id":"?IsRootValidToWalk@DirectoryTreeWalker@Common@@CAJPEBGPEA_KPEA_N22@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":910052,"/size":440,"@id":"?ParseApplicationUserModelId@?$Convert@DPEADPEBDUPACKAGE_ID@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508848,"/size":80,"@id":"CreateBoundaryDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182080,"/size":432,"@id":"FindNamedLocaleHashNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508896,"/size":80,"@id":"CreateBoundaryDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182128,"/size":432,"@id":"FindNamedLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":977504,"/size":120,"@id":"FreeConsole"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43248,"/size":288,"@id":"GetFileInformationByHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494480,"/size":32,"@id":"HeapValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494528,"/size":32,"@id":"HeapValidate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33264,"/size":80,"@id":"IsSideloadingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":869648,"/size":224,"@id":"OverrideRoamingDataModificationTimesInRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35888,"/size":16,"@id":"PackageFamilyNameFromId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500592,"/size":48,"@id":"SetKernelObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500640,"/size":48,"@id":"SetKernelObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1019936,"/size":224,"@id":"SetThreadSelectedCpuSets"}

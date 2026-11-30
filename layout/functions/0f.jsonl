@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":512492,"/size":183,"@id":"?PackageIdBasicFromFamilyName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGIPEAIPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565056,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512540,"/size":183,"@id":"?PackageIdBasicFromFamilyName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGIPEAIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565104,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
 {"/cfg_edges":[],"/instructions":[],"/rva":892752,"/size":96,"@id":"AppPolicyGetCreateFileAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1031992,"/size":236,"@id":"BasepIsProcessLongPathAwareByGlobalOverride"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1018752,"/size":80,"@id":"CreateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528660,"/size":428,"@id":"LocalBaseRegLoadKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528708,"/size":428,"@id":"LocalBaseRegLoadKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1054256,"/size":8,"@id":"LresultFromObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534832,"/size":15,"@id":"LsCreateLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353452,"/size":132,"@id":"RtlStringCchCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534880,"/size":15,"@id":"LsCreateLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353500,"/size":132,"@id":"RtlStringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":759008,"/size":112,"@id":"StrCSpnIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":759856,"/size":64,"@id":"StrIsIntlEqualA"}
