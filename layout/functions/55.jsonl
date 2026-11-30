@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1111096,"/size":188,"@id":"??$FormatResourceId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628984,"/size":56,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166640,"/size":157,"@id":"?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26916,"/size":366,"@id":"?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576296,"/size":192,"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":704600,"/size":204,"@id":"?FindLatestTestInStorage@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAA_NIAEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1105412,"/size":1100,"@id":"?Open@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713524,"/size":204,"@id":"?TestCreate@ProcessTestManager@details@tip@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@W4TestProperties@@PEBDAEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714004,"/size":120,"@id":"?TestFailRemaining@ProcessTestManager@details@tip@@QEAAXW4TestKnownFailureReason@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1111944,"/size":188,"@id":"??$FormatResourceId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628392,"/size":56,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157536,"/size":157,"@id":"?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40004,"/size":366,"@id":"?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575704,"/size":192,"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705848,"/size":204,"@id":"?FindLatestTestInStorage@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAA_NIAEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1106260,"/size":1100,"@id":"?Open@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714772,"/size":204,"@id":"?TestCreate@ProcessTestManager@details@tip@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@W4TestProperties@@PEBDAEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715252,"/size":120,"@id":"?TestFailRemaining@ProcessTestManager@details@tip@@QEAAXW4TestKnownFailureReason@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14852,"/size":60,"@id":"?WerpStringOnlyContainsChars@@YAHPEBG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728036,"/size":176,"@id":"?reserve@write_buffer@tson@@AEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550688,"/size":44,"@id":"CloseStateChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492832,"/size":188,"@id":"ConnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1247360,"/size":51,"@id":"LookupAccountSidA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1048960,"/size":336,"@id":"RegRestoreKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1166470,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623697,"/size":139,"@id":"__imp_load_BasepReleaseAppXContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732688,"/size":175,"@id":"memcpy_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1129120,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729284,"/size":176,"@id":"?reserve@write_buffer@tson@@AEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551216,"/size":44,"@id":"CloseStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496864,"/size":188,"@id":"ConnectNamedPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1248208,"/size":51,"@id":"LookupAccountSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1049776,"/size":336,"@id":"RegRestoreKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1167318,"/size":48,"@id":"WerpGetRecoveryRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623105,"/size":139,"@id":"__imp_load_BasepReleaseAppXContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733936,"/size":175,"@id":"memcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1129968,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >::NotifyFailure"}

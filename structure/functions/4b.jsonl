@@ -11,7 +11,6 @@
 {"@id":"AppXGetDevelopmentMode","symbol_ids":["AppXGetDevelopmentMode"]}
 {"@id":"BasepGetFileNameInformation","symbol_ids":["BasepGetFileNameInformation"]}
 {"@id":"DestroyCodePageHashTable","symbol_ids":["DestroyCodePageHashTable"]}
-{"@id":"Feature_Servicing_FsctlProcessMitigation__private_IsEnabled","symbol_ids":["Feature_Servicing_FsctlProcessMitigation__private_IsEnabled"]}
 {"@id":"GetConsoleScreenBufferInfo","symbol_ids":["GetConsoleScreenBufferInfo"]}
 {"@id":"GetCustomAccentPath","symbol_ids":["GetCustomAccentPath"]}
 {"@id":"GetMacCodePage","symbol_ids":["GetMacCodePage"]}
