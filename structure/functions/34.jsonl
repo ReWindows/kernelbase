@@ -1,0 +1,25 @@
+{"@id":"<lambda_014a6352901e75734e31507ef9411272>::<lambda_014a6352901e75734e31507ef9411272>","symbol_ids":["<lambda_014a6352901e75734e31507ef9411272>::<lambda_014a6352901e75734e31507ef9411272>","<lambda_0f06d05a665d2e5e8bf1e1965651c69c>::<lambda_0f06d05a665d2e5e8bf1e1965651c69c>","<lambda_1d3dd5288b00af0f4e09bff4eb7e439b>::<lambda_1d3dd5288b00af0f4e09bff4eb7e439b>","<lambda_285a010f9e80a91ad37f30f1bee8a5ef>::<lambda_285a010f9e80a91ad37f30f1bee8a5ef>","<lambda_2d2d99d07462886260c774614ead2742>::<lambda_2d2d99d07462886260c774614ead2742>","<lambda_4a9c5ad31b9871a9b261c13f52c48ee4>::<lambda_4a9c5ad31b9871a9b261c13f52c48ee4>","<lambda_a9b46eedc14d56c89682d937a244c581>::<lambda_a9b46eedc14d56c89682d937a244c581>","<lambda_dbced4c15dafe7052edd556e69d9a153>::<lambda_dbced4c15dafe7052edd556e69d9a153>"]}
+{"@id":"??$make_unique_string_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@PEBG_K@Z","symbol_ids":["??$make_unique_string_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@PEBG_K@Z","wil::make_unique_string_nothrow<wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<unsigned short *,void (__cdecl*)(void *),&wil::details::FreeProcessHeap,wistd::integral_constant<unsigned __int64,0>,unsigned short *,unsigned short *,0,std::nullptr_t> > > >"]}
+{"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ","symbol_ids":["??0FeatureStateManager@details@wil@@QEAA@XZ"]}
+{"@id":"??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z"]}
+{"@id":"?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z","symbol_ids":["?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z"]}
+{"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z","symbol_ids":["?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"]}
+{"@id":"?_StrCmpNMixed@@YAHPEBDPEBGK@Z","symbol_ids":["?_StrCmpNMixed@@YAHPEBDPEBGK@Z","_StrCmpNMixed"]}
+{"@id":"ConvertToAutoInheritPrivateObjectSecurity","symbol_ids":["ConvertToAutoInheritPrivateObjectSecurity"]}
+{"@id":"CopyOffloadFreeContext","symbol_ids":["CopyOffloadFreeContext"]}
+{"@id":"CreateStdDispatch","symbol_ids":["CreateStdDispatch","CtfImeInquireExW","CtfImeSelectEx","CtfImeSetFocus","DispGetIDsOfNames","DispGetParam","DispInvoke","GetActiveObject","PropVariantToFileTime","PropVariantToString","RegisterBindStatusCallback","SafeArrayGetElement","URLDownloadToFileA","URLDownloadToFileW","VariantCopy","VariantCopyInd","VariantToFileTime","VariantToGUID","VariantToPropVariant","VariantToStrRet"]}
+{"@id":"EnumResourceNamesW","symbol_ids":["EnumResourceNamesW"]}
+{"@id":"FmsGetBestMatchInFamily","symbol_ids":["FmsGetBestMatchInFamily","FmsGetFilteredPropertyList","FmsGetFontProperty","SHCompareIDsFull"]}
+{"@id":"GetWindowsLocaleData","symbol_ids":["GetWindowsLocaleData"]}
+{"@id":"GlobalHandle$filt$0","symbol_ids":["GlobalHandle$filt$0"]}
+{"@id":"HeapUnlock","symbol_ids":["HeapUnlock"]}
+{"@id":"InternetTimeFromSystemTimeA","symbol_ids":["InternetTimeFromSystemTimeA"]}
+{"@id":"NlsClearUserOverrides","symbol_ids":["NlsClearUserOverrides"]}
+{"@id":"PerfpRegisterEventProvider","symbol_ids":["PerfpRegisterEventProvider"]}
+{"@id":"QuirkGetData2","symbol_ids":["QuirkGetData2"]}
+{"@id":"RegOpenKeyExW","symbol_ids":["RegOpenKeyExW"]}
+{"@id":"SHUnicodeToAnsiCP","symbol_ids":["SHUnicodeToAnsiCP"]}
+{"@id":"SetProcessAffinityUpdateMode","symbol_ids":["SetProcessAffinityUpdateMode"]}
+{"@id":"ValidateAppXAliasFallback","symbol_ids":["ValidateAppXAliasFallback"]}
+{"@id":"WdiGetQueuedResolutionExpirationDate","symbol_ids":["WdiGetQueuedResolutionExpirationDate","WdiGetScenarioInstanceCreatedDate"]}
+{"@id":"__imp_load_PsmRegisterAppStateChangeNotification","symbol_ids":["__imp_load_PsmRegisterAppStateChangeNotification"]}

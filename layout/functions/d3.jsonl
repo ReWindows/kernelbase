@@ -1,0 +1,22 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1196792,"/size":40,"@id":"??1?$test_watcher@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1199612,"/size":24,"@id":"?DropFragment@URL_STRING@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1190156,"/size":32,"@id":"?FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1316896,"/size":136,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632300,"/size":384,"@id":"BaseSetNameInReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649712,"/size":10,"@id":"CM_Is_Dock_Station_Present"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645280,"/size":32,"@id":"DsGetDcNextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341376,"/size":456,"@id":"GetLocHashNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1374720,"/size":480,"@id":"GetStagedPackageOrigin2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071056,"/size":16,"@id":"GetUnicodeStringToEightBitStringRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1217624,"/size":84,"@id":"IsBasepGetPackagedAppInfoForFilePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794656,"/size":32,"@id":"IsTimeZoneRedirectionEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146304,"/size":224,"@id":"LockFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1110512,"/size":96,"@id":"PathGetArgsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1107312,"/size":52,"@id":"PathIsRelativeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630448,"/size":704,"@id":"PerfpValidateCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738256,"/size":328,"@id":"SetWaitableTimerEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841440,"/size":80,"@id":"VirtualQueryEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1672710,"/size":84,"@id":"_PrivCopyOffloadCapable$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1204416,"/size":97,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1664713,"/size":27,"@id":"`WerpGetHeapHandle'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1306728,"/size":67,"@id":"wil::ThreadFailureCallback<<lambda_0589e553dbdbe3854d0b1de734ee5d2e> >"}

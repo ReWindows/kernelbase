@@ -1,0 +1,23 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1328372,"/size":108,"@id":"??$?RV?$nvp@AEAN@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAN@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676016,"/size":52,"@id":"??$IsCharacterValid@G@ReservedForLocalUse@@YA_NG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1252880,"/size":52,"@id":"??0um_io_ring@ioring_impl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21500,"/size":348,"@id":"?CheckPolicyChildAppContainer@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAHPEAPEAU_SID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210004,"/size":680,"@id":"?GetPersistedRegKeyPath@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677012,"/size":192,"@id":"?GetStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677436,"/size":320,"@id":"?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1326788,"/size":156,"@id":"?PackageFamilyNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1558928,"/size":96,"@id":"AddAccessDeniedAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1139344,"/size":236,"@id":"AllocConsoleWithOptions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771008,"/size":352,"@id":"BaseRegTranslateToUserClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1618940,"/size":364,"@id":"BuildAppExecutionAliasCommandLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1008992,"/size":924,"@id":"CopyOffloadGetVolumeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1359616,"/size":224,"@id":"GetCurrentPackageInfo_PackageNameAliases"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505392,"/size":100,"@id":"GetFileAttributesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1671888,"/size":36,"@id":"GlobalSize$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644592,"/size":7,"@id":"InternalCreateIpForwardEntry2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":988640,"/size":336,"@id":"PcwCollectData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1563984,"/size":160,"@id":"VirtualProtectFromApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1664662,"/size":45,"@id":"WerpRegisterFile$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1122512,"/size":219,"@id":"_DeleteElement#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1518896,"/size":36,"@id":"_invalid_parameter_noinfo_noreturn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1309992,"/size":73,"@id":"wil::details::lambda_call<<lambda_7fe577f9b04e2cee25f82b8e2ce634de> >::~lambda_call<<lambda_7fe577f9b04e2cee25f82b8e2ce634de> >"}

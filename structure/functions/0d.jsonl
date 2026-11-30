@@ -1,0 +1,17 @@
+{"@id":"?<lambda_invoker_cdecl>@<lambda_5c328152646180ee288d1a9dd0b78bc9>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_5c328152646180ee288d1a9dd0b78bc9>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z","symbol_ids":["?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPReclassifyFailures@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPReclassifyFailures@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z","symbol_ids":["?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"]}
+{"@id":"?complete_helper@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXW4TestQueryOptions@@@Z","symbol_ids":["?complete_helper@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXW4TestQueryOptions@@@Z"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"]}
+{"@id":"CreateUriWithFragment","symbol_ids":["CreateUriWithFragment","RegisterNavigationClientWindowAdapter","ShowModelessHTMLDialog","WSDCreateDeviceHost2","WSDCreateDeviceHostAdvanced","WSDCreateDeviceProxyAdvanced","WSDCreateMetadataAgent","WSDGenerateFaultEx"]}
+{"@id":"FaxFreeSenderInformation","symbol_ids":["FaxFreeSenderInformation","FaxGetSenderInformation","FaxSetSenderInformation","ext_ms_onecore_service_devicedirectory_claims_l1_1_0_DdcGetDeviceClaimsForUser"]}
+{"@id":"GetRcConfig","symbol_ids":["GetRcConfig"]}
+{"@id":"McTemplateU0qjzq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0qjzq_EtwEventWriteTransfer"]}
+{"@id":"RtlStringCchPrintfW","symbol_ids":["RtlStringCchPrintfW"]}
+{"@id":"SetProtocolProperty","symbol_ids":["SetProtocolProperty"]}
+{"@id":"UrlApplySchemeA","symbol_ids":["UrlApplySchemeA"]}
+{"@id":"__imp_load_CreateDesktopAppXActivationInfo","symbol_ids":["__imp_load_CreateDesktopAppXActivationInfo"]}
+{"@id":"on_change_subscriptions_modified","symbol_ids":["on_change_subscriptions_modified"]}
+{"@id":"unorm2_isNormalized","symbol_ids":["unorm2_isNormalized"]}

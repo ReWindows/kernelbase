@@ -1,0 +1,22 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1312380,"/size":396,"@id":"<lambda_3b46470e118fe2a59f60358384c1f122>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1507164,"/size":180,"@id":"??1TestReportingCache@details@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":937336,"/size":72,"@id":"?IsDosDrive@@YAHPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721428,"/size":676,"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1535880,"/size":260,"@id":"?StartActivity@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1199568,"/size":44,"@id":"?StartsWith@String@Common@@SAHPEBG_K01@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1537708,"/size":180,"@id":"?TsonToJson@details@fc@@YAXPEBDW4__FC_Report_Kind@@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505492,"/size":172,"@id":"?WerpHeapCreate@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1350436,"/size":96,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPLimitErrorWatcherAccumulation@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172712,"/size":980,"@id":"BasepGetVolumeGUIDFromNTName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433504,"/size":1008,"@id":"BasepMoveFileDelayed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":906640,"/size":64,"@id":"CallbackMayRunLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1640704,"/size":48,"@id":"CreateDUIWrapperFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1109168,"/size":144,"@id":"CreateStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510128,"/size":208,"@id":"GetFileSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033280,"/size":48,"@id":"HeapSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358672,"/size":120,"@id":"OpenPredefinedKeyForSpecialAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1029504,"/size":188,"@id":"SetConsoleCtrlHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772848,"/size":272,"@id":"StrTrimW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566764,"/size":84,"@id":"WerpCurrentPeb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1646224,"/size":8,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1531696,"/size":15,"@id":"wistd::__function::__func<<lambda_c4c8e3dbd374e89d25a3ea6fa09019ce>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()"}

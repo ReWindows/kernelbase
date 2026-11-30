@@ -1,0 +1,20 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1477968,"/size":1612,"@id":"??$ReportTestResult@$04$0CAAAAAAAAAAA@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10348,"/size":328,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U?$_tlgWrapSz@G@@U1@U2@U2@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@3AEBU?$_tlgWrapSz@G@@344AEBU?$_tlgWrapperByVal@$07@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":947808,"/size":56,"@id":"?AcquireSRWLockExclusive@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841184,"/size":64,"@id":"?AcquireSRWLockShared@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1085556,"/size":76,"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722688,"/size":64,"@id":"?GetPackagePath_Internal@ARI@@YAJ_NPEBGW4PackagePathType@@PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1348584,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPAddUsedFeatureStates@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1278996,"/size":252,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1543584,"/size":576,"@id":"?on_last_process_promotion_requested_impl@details@fc@@YA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1601456,"/size":144,"@id":"DebugActiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1421344,"/size":144,"@id":"GetCurrentConsoleFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72416,"/size":144,"@id":"GetModuleHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721344,"/size":84,"@id":"GetPackagePathByFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499392,"/size":368,"@id":"OpenFileMappingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":953664,"/size":36,"@id":"ReadConsoleOutputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649680,"/size":21,"@id":"RtlEncodeUtf16LE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429916,"/size":1296,"@id":"SetLocaleInfoHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590000,"/size":256,"@id":"VerLanguageNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1204544,"/size":32,"@id":"_purecall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1305860,"/size":15,"@id":"wil::scope_exit<<lambda_36931b5dd2232a6fb03088479ef327ec> >"}

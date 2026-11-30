@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":40536,"/size":52,"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1025328,"/size":112,"@id":"?IsEmpty@Context_NoThrow@Cache@StateRepository@@QEAAJAEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1539484,"/size":172,"@id":"?WriteUint@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1213872,"/size":32,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAddClaimsToAdtParamsAt@@YAJPEAU_CLAIM_SECURITY_ATTRIB_INFO_FROM_TOKEN@@PEAU_SE_ADT_PARAMETER_ARRAY@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981936,"/size":448,"@id":"ConsoleCallServerWithBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1641936,"/size":80,"@id":"FmsGetGdiLogicalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1074176,"/size":180,"@id":"GetFileAttributesExFromAppW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1359840,"/size":112,"@id":"GetIdForPackageDependencyContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1039552,"/size":16,"@id":"GetOverlappedResult_Win7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591376,"/size":672,"@id":"GetStringTableEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141424,"/size":432,"@id":"HeapWalk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061328,"/size":64,"@id":"PerfpCompareCounterSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1167436,"/size":132,"@id":"QueryChpeConfiguration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1118208,"/size":96,"@id":"QueryIdleProcessorCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":958128,"/size":288,"@id":"SetHandleInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653696,"/size":48,"@id":"VidCreateExoPartition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1400240,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c2bfac048f38f734398233ac42c3cb40> >::NotifyFailure"}

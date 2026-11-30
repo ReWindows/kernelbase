@@ -1,0 +1,18 @@
+{"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@U3@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@53@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@U3@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@53@Z"]}
+{"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z","symbol_ids":["?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"]}
+{"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"]}
+{"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"]}
+{"@id":"BasepOpenShadowGlobalDirectory","symbol_ids":["BasepOpenShadowGlobalDirectory"]}
+{"@id":"FeatureTuningInitializeGlobals","symbol_ids":["FeatureTuningInitializeGlobals"]}
+{"@id":"Feature_TestReadyFlag__private_IsEnabledNoReportingNoInline","symbol_ids":["Feature_TestReadyFlag__private_IsEnabledNoReportingNoInline"]}
+{"@id":"GetOEMCP","symbol_ids":["GetOEMCP"]}
+{"@id":"GetPackageDependencyInformation","symbol_ids":["GetPackageDependencyInformation"]}
+{"@id":"GetPtrCalDataByEra","symbol_ids":["GetPtrCalDataByEra"]}
+{"@id":"LUAIsShadowAdminEnabled","symbol_ids":["LUAIsShadowAdminEnabled"]}
+{"@id":"PathCreateFromUrlAlloc","symbol_ids":["PathCreateFromUrlAlloc"]}
+{"@id":"ReadConsoleOutputAttribute","symbol_ids":["ReadConsoleOutputAttribute"]}
+{"@id":"RegisterStateLock","symbol_ids":["RegisterStateLock"]}
+{"@id":"StrChrNIW","symbol_ids":["StrChrNIW"]}
+{"@id":"UrlIsA","symbol_ids":["UrlIsA"]}
+{"@id":"WdiGetQueuedResolutionId","symbol_ids":["WdiGetQueuedResolutionId","WdiGetScenarioInstanceId"]}
+{"@id":"`anonymous namespace'::ShouldBrokerFromAppApi","symbol_ids":["`anonymous namespace'::ShouldBrokerFromAppApi"]}

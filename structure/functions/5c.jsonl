@@ -1,0 +1,17 @@
+{"@id":"??$insert_impl@UAggregateReport@tip2@@@?$vector_nothrow@UAggregateReport@tip2@@@tip2@@AEAA_NPEAUAggregateReport@1@$$QEAU21@@Z","symbol_ids":["??$insert_impl@UAggregateReport@tip2@@@?$vector_nothrow@UAggregateReport@tip2@@@tip2@@AEAA_NPEAUAggregateReport@1@$$QEAU21@@Z"]}
+{"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"?DeleteValue@RegistryKey@Common@@QEAAJPEBG@Z","symbol_ids":["?DeleteValue@RegistryKey@Common@@QEAAJPEBG@Z"]}
+{"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?HGTNI_GetIslandCount@@YAKPEAUHG_THERMAL_NOTIFICATION_HANDLE__@@PEAK@Z","symbol_ids":["?HGTNI_GetIslandCount@@YAKPEAUHG_THERMAL_NOTIFICATION_HANDLE__@@PEAK@Z","GetPortFromUrlScheme","MFIsWindowsStudioEffectAvailable"]}
+{"@id":"?StringIsGUIDWorker@@YA_NPEBG@Z","symbol_ids":["?StringIsGUIDWorker@@YA_NPEBG@Z"]}
+{"@id":"BaseRegDeleteKeyExInternal","symbol_ids":["BaseRegDeleteKeyExInternal"]}
+{"@id":"CoInternetGetSession","symbol_ids":["CoInternetGetSession","PSCreateMemoryPropertyStore","PropVariantToStringAlloc"]}
+{"@id":"ConvertStrings","symbol_ids":["ConvertStrings","sqlite3_config","sqlite3_mprintf","sqlite3_test_control"]}
+{"@id":"InitializeContext","symbol_ids":["InitializeContext"]}
+{"@id":"LocalOpenCurrentUserLocalSettings","symbol_ids":["LocalOpenCurrentUserLocalSettings"]}
+{"@id":"LocalSystemTimeToLocalFileTime","symbol_ids":["LocalSystemTimeToLocalFileTime"]}
+{"@id":"SetEnvironmentVariableA","symbol_ids":["SetEnvironmentVariableA"]}
+{"@id":"WerpHeapLock","symbol_ids":["WerpHeapLock"]}
+{"@id":"__imp_load_BaseFlushAppcompatCacheWorker","symbol_ids":["__imp_load_BaseFlushAppcompatCacheWorker"]}
+{"@id":"_onexit$fin$0","symbol_ids":["_onexit$fin$0"]}
+{"@id":"ubrk_getBinaryRules","symbol_ids":["ubrk_getBinaryRules","ubrk_getRuleStatusVec","ubrk_safeClone","ucol_getKeywordValuesForLocale","uldn_openForContext","uloc_addLikelySubtags","uloc_getBaseName","uloc_getName","uloc_getParent","unorm2_getInstance","ures_getByKey","ures_getNextString","ures_getStringByIndex"]}

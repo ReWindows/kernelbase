@@ -1,0 +1,17 @@
+{"@id":"<lambda_d4535266de1057aad428bfce4043930c>::operator()","symbol_ids":["<lambda_d4535266de1057aad428bfce4043930c>::operator()"]}
+{"@id":"??$DeallocateArray@PEBG@Common@@YAXPEBG@Z","symbol_ids":["??$DeallocateArray@PEBG@Common@@YAXPEBG@Z"]}
+{"@id":"??R?$__func@P6A_NAEBUexperiment@fc@@@Z$$A6A_N0@Z@__function@wistd@@UEAA_NAEBUexperiment@fc@@@Z","symbol_ids":["??R?$__func@P6A_NAEBUexperiment@fc@@@Z$$A6A_N0@Z@__function@wistd@@UEAA_NAEBUexperiment@fc@@@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ApplicationData_StateSpace_Create_Unpackaged_NotAnError@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ApplicationData_StateSpace_Create_Unpackaged_NotAnError@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ","symbol_ids":["?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"]}
+{"@id":"?Reset@ShStrA@@QEAAXXZ","symbol_ids":["?Reset@ShStrA@@QEAAXXZ"]}
+{"@id":"?begin_update@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA_NXZ","symbol_ids":["?begin_update@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA_NXZ"]}
+{"@id":"BaseRegQueryMultipleClassKeyValues","symbol_ids":["BaseRegQueryMultipleClassKeyValues"]}
+{"@id":"BasepCopyAlternateDataStreams","symbol_ids":["BasepCopyAlternateDataStreams"]}
+{"@id":"GetRuntimeAttestationReport","symbol_ids":["GetRuntimeAttestationReport"]}
+{"@id":"InitializeSecurityDescriptor","symbol_ids":["InitializeSecurityDescriptor"]}
+{"@id":"QueryInterruptTime","symbol_ids":["QueryInterruptTime"]}
+{"@id":"SetConsoleInputExeNameW$fin$0","symbol_ids":["SetConsoleInputExeNameW$fin$0"]}
+{"@id":"SetCurrentDirectoryW","symbol_ids":["SetCurrentDirectoryW"]}
+{"@id":"WTSActiveSessionExists","symbol_ids":["WTSActiveSessionExists","WTSCloudAuthConvertAssertionToSerializedUserCredential","WTSCloudAuthDuplicateSerializedUserCredential","WTSCloudAuthGetServerNonce","WTSCloudAuthNetworkLogonWithSerializedCredential","WTSCloudAuthOpen","WTSCreateListenerA","WTSCreateListenerW","WTSEnableChildSessions","WTSEnumerateListenersA","WTSEnumerateListenersW","WTSEnumerateProcessesExA","WTSEnumerateProcessesExW","WTSFreeMemoryExA","WTSFreeMemoryExW","WTSGetChildSessionId","WTSGetListenerSecurityA","WTSGetListenerSecurityW","WTSIsChildSessionsEnabled","WTSLogoffSession","WTSOpenServerA","WTSOpenServerExA","WTSOpenServerExW","WTSOpenServerW","WTSQueryListenerConfigA","WTSQueryListenerConfigW","WTSQuerySessionInformationA","WTSQuerySessionInformationW","WTSQueryUserToken","WTSRegisterSessionNotification","WTSSendMessageA","WTSSendMessageW","WTSSetListenerSecurityA","WTSSetListenerSecurityW","WTSStopRemoteControlSession","WTSUnRegisterSessionNotification"]}
+{"@id":"WaitOnAddress","symbol_ids":["WaitOnAddress"]}
+{"@id":"WerpRegisterRestart$fin$0","symbol_ids":["WerpRegisterRestart$fin$0"]}

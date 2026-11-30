@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1300076,"/size":229,"@id":"<lambda_e0018aa6991928190e5b84fd7d506650>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1055668,"/size":44,"@id":"??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1377660,"/size":52,"@id":"??$IsPublisherValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184988,"/size":76,"@id":"?FindByPackageFamily@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JAEAVPackageIndexIterator_NoThrow@234@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30620,"/size":72,"@id":"?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681012,"/size":719,"@id":"?UpdateStatus@Internal@ARI@@YAJPEBGII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1515904,"/size":176,"@id":"?WriteUint64@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1050608,"/size":624,"@id":"CreatePipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1642064,"/size":17,"@id":"FwStringBuild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815968,"/size":304,"@id":"GetComputerNameExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737360,"/size":48,"@id":"GetSystemTimePreciseAsFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1218788,"/size":205,"@id":"IsAppxValidatePackagesPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682992,"/size":224,"@id":"SHRegCreateUSKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649584,"/size":7,"@id":"SslCopyTlsExtensions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1305440,"/size":160,"@id":"UnregisterStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1208401,"/size":18,"@id":"__imp_load_QueryActCtxSettingsWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1651552,"/size":37,"@id":"wnsprintfW"}

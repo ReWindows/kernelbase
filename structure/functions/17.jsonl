@@ -1,0 +1,21 @@
+{"@id":"<lambda_253722370fa1676df8533048e1f6d38c>::operator()","symbol_ids":["<lambda_253722370fa1676df8533048e1f6d38c>::operator()"]}
+{"@id":"<lambda_590c8220c665c333fe882ceedfc6ee6b>::operator()","symbol_ids":["<lambda_590c8220c665c333fe882ceedfc6ee6b>::operator()"]}
+{"@id":"?_Change_array@?$vector@EV?$allocator@E@std@@@std@@AEAAXQEAE_K1@Z","symbol_ids":["?_Change_array@?$vector@EV?$allocator@E@std@@@std@@AEAAXQEAE_K1@Z"]}
+{"@id":"?ensure_data@?$tip_test@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@AEBAAEAV?$com_ptr_t@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ","symbol_ids":["?ensure_data@?$tip_test@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@AEBAAEAV?$com_ptr_t@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ"]}
+{"@id":"?set_value@test_flag@tip2@@QEAAXPEBG@Z","symbol_ids":["?set_value@test_flag@tip2@@QEAAXPEBG@Z"]}
+{"@id":"CleanupPredefinedHandles","symbol_ids":["CleanupPredefinedHandles"]}
+{"@id":"ClosePackageInfo","symbol_ids":["ClosePackageInfo"]}
+{"@id":"ConsoleCallServer","symbol_ids":["ConsoleCallServer"]}
+{"@id":"EnumResourceLanguagesInternal","symbol_ids":["EnumResourceLanguagesInternal"]}
+{"@id":"GetAppImport","symbol_ids":["GetAppImport","GetCatalogObject","GetCatalogObject2","GetClassInfoForCurrentUser","GetComputerObject","GetSimpleTableDispenser","GetTrkSvrObject"]}
+{"@id":"GetApplicationRecoveryCallback","symbol_ids":["GetApplicationRecoveryCallback"]}
+{"@id":"GetMBNoDefault","symbol_ids":["GetMBNoDefault"]}
+{"@id":"LocalOpenUsers","symbol_ids":["LocalOpenUsers"]}
+{"@id":"PathBuildRootA","symbol_ids":["PathBuildRootA"]}
+{"@id":"PcwEnumerateInstances","symbol_ids":["PcwEnumerateInstances"]}
+{"@id":"QuirkIsEnabledForProcess","symbol_ids":["QuirkIsEnabledForProcess"]}
+{"@id":"RegQueryMultipleValuesA","symbol_ids":["RegQueryMultipleValuesA"]}
+{"@id":"SetUserOverrideSparse","symbol_ids":["SetUserOverrideSparse"]}
+{"@id":"UrlGetPartA","symbol_ids":["UrlGetPartA"]}
+{"@id":"__imp_load_BaseWriteErrorElevationRequiredEvent","symbol_ids":["__imp_load_BaseWriteErrorElevationRequiredEvent"]}
+{"@id":"wil::details::lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >::~lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >","symbol_ids":["wil::details::lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >::~lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >"]}

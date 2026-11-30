@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1507344,"/size":64,"@id":"??_EFeatureTuningTelemetry@details@fc@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1399604,"/size":492,"@id":"?LookupMonikerFromSRCache@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1618028,"/size":100,"@id":"AssignProcessToJobList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1226864,"/size":48,"@id":"BaseDumpAppcompatCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1024272,"/size":260,"@id":"BasepSetProcessPriorities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822240,"/size":144,"@id":"CharUpperBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1079968,"/size":16,"@id":"CoTaskMemFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1640672,"/size":32,"@id":"CreateDUIWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30752,"/size":188,"@id":"GetApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1270144,"/size":144,"@id":"GetCurrencyFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230256,"/size":52,"@id":"GetLengthSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626800,"/size":144,"@id":"PcwSendStatelessNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626608,"/size":80,"@id":"PcwSetQueryItemUserData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649408,"/size":16,"@id":"RpcServerUnsubscribeForNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807544,"/size":376,"@id":"UnicodeOnlyLocalesAreUTF8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1205916,"/size":18,"@id":"__imp_load_BaseRegDeleteKeyEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1214992,"/size":32,"@id":"ext_ms_win_advapi32_registry_l1_1_0_BaseRegCloseKey"}

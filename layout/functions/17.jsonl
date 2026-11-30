@@ -1,0 +1,21 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1293752,"/size":260,"@id":"<lambda_253722370fa1676df8533048e1f6d38c>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1362568,"/size":397,"@id":"<lambda_590c8220c665c333fe882ceedfc6ee6b>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1172308,"/size":100,"@id":"?_Change_array@?$vector@EV?$allocator@E@std@@@std@@AEAAXQEAE_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1351416,"/size":76,"@id":"?ensure_data@?$tip_test@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@AEBAAEAV?$com_ptr_t@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1357812,"/size":108,"@id":"?set_value@test_flag@tip2@@QEAAXPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1283548,"/size":180,"@id":"CleanupPredefinedHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22272,"/size":36,"@id":"ClosePackageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782352,"/size":288,"@id":"ConsoleCallServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600000,"/size":2888,"@id":"EnumResourceLanguagesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1638688,"/size":32,"@id":"GetAppImport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1227056,"/size":192,"@id":"GetApplicationRecoveryCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353168,"/size":976,"@id":"GetMBNoDefault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923280,"/size":368,"@id":"LocalOpenUsers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649920,"/size":16,"@id":"PathBuildRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626688,"/size":112,"@id":"PcwEnumerateInstances"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1119824,"/size":96,"@id":"QuirkIsEnabledForProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1287424,"/size":1872,"@id":"RegQueryMultipleValuesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1140236,"/size":360,"@id":"SetUserOverrideSparse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306208,"/size":584,"@id":"UrlGetPartA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1218346,"/size":18,"@id":"__imp_load_BaseWriteErrorElevationRequiredEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1292964,"/size":73,"@id":"wil::details::lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >::~lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >"}

@@ -1,0 +1,27 @@
+{"@id":"?<lambda_invoker_cdecl>@<lambda_ce6547426454ee43d95c3abfdec4c011>@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_ce6547426454ee43d95c3abfdec4c011>@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"]}
+{"@id":"??$FC_ReportConfig@AEAIAEAY0EA@DPEAD@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0EA@D$$QEAPEAD@Z","symbol_ids":["??$FC_ReportConfig@AEAIAEAY0EA@DPEAD@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0EA@D$$QEAPEAD@Z"]}
+{"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAA@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAA@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U3@U1@U1@U2@U3@U3@U3@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@533455544@Z","symbol_ids":["??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U3@U1@U1@U2@U3@U3@U3@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@533455544@Z"]}
+{"@id":"??R?$function@$$A6AXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@wistd@@@Z@wistd@@QEBAXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@1@@Z","symbol_ids":["??R?$function@$$A6AXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@wistd@@@Z@wistd@@QEBAXIW4__FC_Report_Kind@@IPEBDJI11PEAXV?$function@$$A6AJI@Z@1@@Z"]}
+{"@id":"?Get@Activation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@Activation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
+{"@id":"?GetIsPackageStageInPlaceFromSRCache@AppIntegrityExtensions@@CAJPEBGPEA_N@Z","symbol_ids":["?GetIsPackageStageInPlaceFromSRCache@AppIntegrityExtensions@@CAJPEBGPEA_N@Z"]}
+{"@id":"?LogApiSetError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogApiSetError@Logging@@SAJPEBGJ@Z"]}
+{"@id":"?Provider@AppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@SAPEBU_tlgProvider_t@@XZ","symbol_ids":["?Provider@AppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@SAPEBU_tlgProvider_t@@XZ"]}
+{"@id":"?RtlAllocateFastFailOnErr@details_abi@tip2@@YAPEAX_K@Z","symbol_ids":["?RtlAllocateFastFailOnErr@details_abi@tip2@@YAPEAX_K@Z"]}
+{"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","symbol_ids":["?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","StringCchCopyExW"]}
+{"@id":"?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z","symbol_ids":["?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z"]}
+{"@id":"BaseInitializeFiberContext","symbol_ids":["BaseInitializeFiberContext"]}
+{"@id":"BasepCsrCaptureSxsMessage","symbol_ids":["BasepCsrCaptureSxsMessage"]}
+{"@id":"EnumSystemFirmwareTables$fin$0","symbol_ids":["EnumSystemFirmwareTables$fin$0"]}
+{"@id":"GetDiskFreeSpaceExW","symbol_ids":["GetDiskFreeSpaceExW"]}
+{"@id":"GetSidIdentifierAuthority","symbol_ids":["GetSidIdentifierAuthority"]}
+{"@id":"MFIsCameraDShowBridged","symbol_ids":["MFIsCameraDShowBridged"]}
+{"@id":"PathFindExtensionW#1","symbol_ids":["PathFindExtensionW"]}
+{"@id":"PsspThunkWin32Nt_HANDLE_ENTRY","symbol_ids":["PsspThunkWin32Nt_HANDLE_ENTRY"]}
+{"@id":"RegDeleteValueA","symbol_ids":["RegDeleteValueA"]}
+{"@id":"StmpStreamAllocateNewChunk","symbol_ids":["StmpStreamAllocateNewChunk"]}
+{"@id":"WdiGetClientLCID","symbol_ids":["WdiGetClientLCID","WdiGetParameterCount","WdiGetParameterDataLength","WdiGetParameterFlags"]}
+{"@id":"WerRegisterMemoryBlock","symbol_ids":["WerRegisterMemoryBlock"]}
+{"@id":"WerReportSubmit","symbol_ids":["WerReportSubmit"]}
+{"@id":"wcscmp","symbol_ids":["wcscmp"]}
+{"@id":"wistd::__function::__func<<lambda_6357837327afab38b027ae83b2b41896>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::operator()","symbol_ids":["wistd::__function::__func<<lambda_6357837327afab38b027ae83b2b41896>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::operator()"]}

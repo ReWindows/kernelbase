@@ -1,0 +1,18 @@
+{"@id":"<lambda_289659d6286f51cdad0570fc9f7fae54>::operator()","symbol_ids":["<lambda_289659d6286f51cdad0570fc9f7fae54>::operator()"]}
+{"@id":"??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z"]}
+{"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"]}
+{"@id":"?CloseHandleHelper@Common@@YAXPEAX@Z","symbol_ids":["?CloseHandleHelper@Common@@YAXPEAX@Z"]}
+{"@id":"?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z","symbol_ids":["?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z"]}
+{"@id":"AddGadgetMessageHandler","symbol_ids":["AddGadgetMessageHandler","AddLayeredRef","AdjustClipInsideRef","AttachWndProcW","BeginHideInputPaneAnimation","BeginShowInputPaneAnimation","BuildAnimation","BuildDropTarget","BuildInterpolation","CacheDWriteRenderTarget","ChangeCurrentAnimationScenario","ClearPushedOpacitiesFromGadgetTree","ClearTopmostVisual","CreateAction","CreateGadget","CustomGadgetHitTestQuery","DUserStopPVLAnimation","DeleteHandle","DestroyPendingDCVisuals","DetachGadgetVisuals","DetachWndProc","EndInputPaneAnimation","EnsureAnimationsEnabled","EnsureGadgetTransInitialized","FindGadgetFromPoint","FindGadgetMessages","ForwardGadgetMessage","FreeGdiDxInteropStagingBuffer","GadgetTransCompositionChanged","GadgetTransSettingChanged","GetCachedDWriteRenderTarget","GetFinalAnimatingPosition","GetGadget","GetGadgetBitmap","GetGadgetBufferInfo","GetGadgetFlags","GetGadgetFocus","GetGadgetLayerInfo","GetGadgetRect","GetGadgetRgn","GetGadgetRootInfo","GetGadgetSize","GetGadgetStyle","GetGadgetTicket","GetGadgetVisual","GetStdColorBrushI","GetStdColorI","InitGadgets","InvalidateGadget","InvalidateLayeredDescendants","LookupGadgetTicket","MapGadgetPoints","ReleaseDetachedObjects","ReleaseLayeredRef","ReleaseMouseCapture","RemoveClippingImmunityFromVisual","RemoveGadgetMessageHandler","ResetDUserDevice","ScheduleGadgetTransitions","SetAtlasingHints","SetGadgetBufferInfo","SetGadgetFillI","SetGadgetFlags","SetGadgetFocus","SetGadgetFocusEx","SetGadgetLayerInfo","SetGadgetMessageFilter","SetGadgetOrder","SetGadgetParent","SetGadgetRect","SetGadgetRootInfo","SetGadgetStyle","SetHardwareDeviceUsage","SetMinimumDCompVersion","SetRestoreCachedLayeredRefFlag","SetTransitionVisualProperties","SetWindowResizeFlag","UtilDrawBlendRect"]}
+{"@id":"GetPackageFamilyNameFromFilePath","symbol_ids":["GetPackageFamilyNameFromFilePath"]}
+{"@id":"GetSystemTimeAdjustment","symbol_ids":["GetSystemTimeAdjustment"]}
+{"@id":"McGenEventUnregister_EventUnregister","symbol_ids":["McGenEventUnregister_EventUnregister"]}
+{"@id":"ProcessAppKeyEventInitFn","symbol_ids":["ProcessAppKeyEventInitFn"]}
+{"@id":"StrCmpNA","symbol_ids":["StrCmpNA"]}
+{"@id":"StrToInt64ExW","symbol_ids":["StrToInt64ExW"]}
+{"@id":"SystemFunction030","symbol_ids":["SystemFunction030","SystemFunction031"]}
+{"@id":"WerpRegisterAppLocalDumpSubpath$fin$0","symbol_ids":["WerpRegisterAppLocalDumpSubpath$fin$0"]}
+{"@id":"WinBioGetDomainLogonSetting","symbol_ids":["WinBioGetDomainLogonSetting"]}
+{"@id":"_PrivCopyOffloadCapable","symbol_ids":["_PrivCopyOffloadCapable"]}
+{"@id":"_guard_dispatch_icall$thunk$10345483385596137414","symbol_ids":["_guard_dispatch_icall$thunk$10345483385596137414"]}
+{"@id":"`anonymous namespace'::Remover::FindFirstFileW","symbol_ids":["`anonymous namespace'::Remover::FindFirstFileW"]}

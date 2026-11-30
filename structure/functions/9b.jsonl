@@ -1,0 +1,21 @@
+{"@id":"<lambda_756cf2e32c01711b145fc07fcf4d8dbb>::operator()","symbol_ids":["<lambda_756cf2e32c01711b145fc07fcf4d8dbb>::operator()"]}
+{"@id":"?<lambda_invoker_cdecl>@<lambda_db52de8bccb1c87b75426729c5edfdf4>@@CA@XZ","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_db52de8bccb1c87b75426729c5edfdf4>@@CA@XZ"]}
+{"@id":"??$FC_ReportSchema@AEAIAEAY0EA@DPEAD@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0EA@D$$QEAPEAD@Z","symbol_ids":["??$FC_ReportSchema@AEAIAEAY0EA@DPEAD@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0EA@D$$QEAPEAD@Z"]}
+{"@id":"??$parse_type@M@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@M@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
+{"@id":"?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z","symbol_ids":["?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z"]}
+{"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z","symbol_ids":["?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"]}
+{"@id":"?parse@details@tson@@YAJAEAVjson_writer@12@AEAVread_buffer@2@AEAW4archive_marker@12@@Z","symbol_ids":["?parse@details@tson@@YAJAEAVjson_writer@12@AEAVread_buffer@2@AEAW4archive_marker@12@@Z"]}
+{"@id":"ApphelpCheckShellObject","symbol_ids":["ApphelpCheckShellObject"]}
+{"@id":"ConvertGroupingWordsToInt","symbol_ids":["ConvertGroupingWordsToInt"]}
+{"@id":"DoFormatCurrency","symbol_ids":["DoFormatCurrency"]}
+{"@id":"GetProcessWorkingSetSize","symbol_ids":["GetProcessWorkingSetSize"]}
+{"@id":"KernelBaseGetGlobalData","symbol_ids":["KernelBaseGetGlobalData"]}
+{"@id":"LocalLock$fin$1","symbol_ids":["LocalLock$fin$1"]}
+{"@id":"McGenEventWrite_EtwEventWriteTransfer","symbol_ids":["McGenEventWrite_EtwEventWriteTransfer"]}
+{"@id":"SHRegGetBoolUSValueW","symbol_ids":["SHRegGetBoolUSValueW"]}
+{"@id":"ValidateString","symbol_ids":["ValidateString"]}
+{"@id":"WebQueryHttpResponseVersion","symbol_ids":["WebQueryHttpResponseVersion"]}
+{"@id":"__imp_load_BrokeredOpenCommPort","symbol_ids":["__imp_load_BrokeredOpenCommPort"]}
+{"@id":"`WerpCurrentPeb'::`1'::filt$0","symbol_ids":["`WerpCurrentPeb'::`1'::filt$0"]}
+{"@id":"`WerpHeapAlloc'::`1'::fin$0","symbol_ids":["`WerpHeapAlloc'::`1'::fin$0"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_6681e5bf6a01793d4979610c79c7843d> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_6681e5bf6a01793d4979610c79c7843d> >::NotifyFailure"]}

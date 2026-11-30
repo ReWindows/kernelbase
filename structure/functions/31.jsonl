@@ -1,0 +1,19 @@
+{"@id":"<lambda_9c0d55d6918eabbb51ab026504452cfb>::operator()","symbol_ids":["<lambda_9c0d55d6918eabbb51ab026504452cfb>::operator()"]}
+{"@id":"??1registry_store_lock@details@fc@@QEAA@XZ","symbol_ids":["??1registry_store_lock@details@fc@@QEAA@XZ"]}
+{"@id":"?consume_version@tson@@YAJAEAVread_buffer@1@W4archive_marker@details@1@@Z","symbol_ids":["?consume_version@tson@@YAJAEAVread_buffer@1@W4archive_marker@details@1@@Z"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z"]}
+{"@id":"BaseRegGetBestAncestor","symbol_ids":["BaseRegGetBestAncestor"]}
+{"@id":"BasepTransferEncryption","symbol_ids":["BasepTransferEncryption"]}
+{"@id":"CancelSynchronousIo","symbol_ids":["CancelSynchronousIo"]}
+{"@id":"CoreUIClientCreate","symbol_ids":["CoreUIClientCreate","CoreUICreate","CoreUICreateAnonymousStream","CoreUIFactoryCreate","CoreUIOpenExisting","CoreUIServerCreate","CreateDispatcherQueueForCurrentThread","GetCacheServerConnection","GetDispatcherQueueForCurrentThread","MQBeginTransaction","MimeOleCreateVirtualStream","SHGetThreadRef","WSDCopyNameList","WSDCreateHttpAddress","WSDCreateHttpMessageParameters","WSDCreateOutboundAttachment","WSDCreateUdpAddress","WSDCreateUdpMessageParameters","WSDCreateUdpTransport"]}
+{"@id":"CreateThreadpoolWork","symbol_ids":["CreateThreadpoolWork"]}
+{"@id":"FatalAppExitW","symbol_ids":["FatalAppExitW"]}
+{"@id":"FormatMessageW","symbol_ids":["FormatMessageW"]}
+{"@id":"GetACP","symbol_ids":["GetACP"]}
+{"@id":"GetPackageInfo2","symbol_ids":["GetPackageInfo2"]}
+{"@id":"GetXStateFeaturesMask","symbol_ids":["GetXStateFeaturesMask"]}
+{"@id":"Internal_EnumSystemLanguageGroups","symbol_ids":["Internal_EnumSystemLanguageGroups"]}
+{"@id":"IsDBCSLeadByteEx","symbol_ids":["IsDBCSLeadByteEx"]}
+{"@id":"SystemTimeToTzSpecificLocalTimeEx","symbol_ids":["SystemTimeToTzSpecificLocalTimeEx"]}
+{"@id":"WaitForUserPolicyForegroundProcessingInternal","symbol_ids":["WaitForUserPolicyForegroundProcessingInternal"]}
+{"@id":"`anonymous namespace'::Remover::Delete","symbol_ids":["`anonymous namespace'::Remover::Delete"]}

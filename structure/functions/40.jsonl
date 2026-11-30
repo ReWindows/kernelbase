@@ -1,0 +1,24 @@
+{"@id":"?EtwGetPackageStatusError@Internal@ARI@@YAXPEBGJ@Z","symbol_ids":["?EtwGetPackageStatusError@Internal@ARI@@YAXPEBGJ@Z"]}
+{"@id":"?FindSchemeA@@YAPEBDPEBDPEAK@Z","symbol_ids":["?FindSchemeA@@YAPEBDPEBDPEAK@Z"]}
+{"@id":"?Get@ApplicationExtensionIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@ApplicationExtension_NoThrow@234@AEAV6234@AEA_N@Z","symbol_ids":["?Get@ApplicationExtensionIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@ApplicationExtension_NoThrow@234@AEAV6234@AEA_N@Z"]}
+{"@id":"?GetAreMrtResourcesRedirected@Package_NoThrow@Entity@Cache@StateRepository@@QEBA_NXZ","symbol_ids":["?GetAreMrtResourcesRedirected@Package_NoThrow@Entity@Cache@StateRepository@@QEBA_NXZ"]}
+{"@id":"?GetIsSupportedUsersMultiple@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z","symbol_ids":["?GetIsSupportedUsersMultiple@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z"]}
+{"@id":"?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIPEBX@Z","symbol_ids":["?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIPEBX@Z"]}
+{"@id":"?PackageFullNameFromId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBUPACKAGE_ID@@PEAIPEAG@Z","symbol_ids":["?PackageFullNameFromId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBUPACKAGE_ID@@PEAIPEAG@Z","ARI::Identity::Convert<unsigned short,unsigned short *,unsigned short const *,PACKAGE_ID>::PackageFullNameFromId"]}
+{"@id":"ExpandRtm","symbol_ids":["ExpandRtm"]}
+{"@id":"FindNextFileNameW","symbol_ids":["FindNextFileNameW"]}
+{"@id":"GetDeviceMemoryKb","symbol_ids":["GetDeviceMemoryKb"]}
+{"@id":"GetDurationFormatEx","symbol_ids":["GetDurationFormatEx"]}
+{"@id":"GetNativeSystemInfo","symbol_ids":["GetNativeSystemInfo"]}
+{"@id":"GetProcessPriorityBoost","symbol_ids":["GetProcessPriorityBoost"]}
+{"@id":"GetSystemFirmwareTable$fin$0","symbol_ids":["GetSystemFirmwareTable$fin$0"]}
+{"@id":"IsMrtResourceRedirectionEnabled","symbol_ids":["IsMrtResourceRedirectionEnabled"]}
+{"@id":"OleUIBusyA","symbol_ids":["OleUIBusyA","OleUIBusyW","OleUIChangeIconA","OleUIChangeIconW","OleUIChangeSourceA","OleUIChangeSourceW","OleUIConvertA","OleUIConvertW","OleUIEditLinksA","OleUIEditLinksW","OleUIInsertObjectA","OleUIInsertObjectW","OleUIObjectPropertiesA","OleUIObjectPropertiesW","OleUIPasteSpecialA","OleUIPasteSpecialW"]}
+{"@id":"PSCreatePropertyStoreFromObject","symbol_ids":["PSCreatePropertyStoreFromObject"]}
+{"@id":"PsmIsValidKey","symbol_ids":["PsmIsValidKey"]}
+{"@id":"WerpGetStoreLocation","symbol_ids":["WerpGetStoreLocation"]}
+{"@id":"__imp_load_AreThereVisibleShutdownScriptsInternalWorker","symbol_ids":["__imp_load_AreThereVisibleShutdownScriptsInternalWorker"]}
+{"@id":"__imp_load_FreeDesktopAppXActivationInfo","symbol_ids":["__imp_load_FreeDesktopAppXActivationInfo"]}
+{"@id":"__imp_load_SRCacheContext_IsEmpty","symbol_ids":["__imp_load_SRCacheContext_IsEmpty"]}
+{"@id":"`anonymous namespace'::InitOnceCapabilities::Initializer","symbol_ids":["`anonymous namespace'::InitOnceCapabilities::Initializer"]}
+{"@id":"udat_parseCalendar","symbol_ids":["udat_parseCalendar"]}
