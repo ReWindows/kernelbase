@@ -7,6 +7,7 @@
 {"@id":"AppModelFreeUnicodeString","symbol_ids":["AppModelFreeUnicodeString"]}
 {"@id":"BasepCreateProcessParameters","symbol_ids":["BasepCreateProcessParameters"]}
 {"@id":"DeleteTimerQueueTimer","symbol_ids":["DeleteTimerQueueTimer"]}
+{"@id":"Feature_4134455612__private_IsEnabledFallback","symbol_ids":["Feature_4134455612__private_IsEnabledFallback"]}
 {"@id":"GetInvariantSort","symbol_ids":["GetInvariantSort"]}
 {"@id":"GetModuleFileNameA$fin$0","symbol_ids":["GetModuleFileNameA$fin$0"]}
 {"@id":"GetPublisherCacheFolder","symbol_ids":["GetPublisherCacheFolder"]}
