@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":409980,"/size":187,"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62300,"/size":209,"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846564,"/size":168,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846548,"/size":168,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51064,"/size":136,"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569213,"/size":55,"@id":"BaseDllMapResourceIdW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35648,"/size":80,"@id":"GetFallbackDisplayName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216272,"/size":240,"@id":"GetUserOverrideWord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362624,"/size":112,"@id":"IsCharAlphaW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473184,"/size":68,"@id":"MapPredefinedRegistryHandleToIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849504,"/size":144,"@id":"PathAddExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849488,"/size":144,"@id":"PathAddExtensionA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533856,"/size":14,"@id":"VariantInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1053344,"/size":16,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1038640,"/size":89,"@id":"lstrcpyn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":935216,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_99f23f91b2286eab4e8edf882d0000b1> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1053328,"/size":16,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1038624,"/size":89,"@id":"lstrcpyn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":935200,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_99f23f91b2286eab4e8edf882d0000b1> >::NotifyFailure"}

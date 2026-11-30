@@ -78,28 +78,28 @@
 {"/rva":368860,"/size":236,"/vaddr":6442819804,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/rva":548384,"/size":0,"/vaddr":6442999328,"@id":"?CDPGetDeviceCache@@YAJPEAPEAPEAX@Z"}
 {"/rva":2481424,"/size":0,"/vaddr":6444932368,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@ZEA"}
-{"/procedure_size":28,"/rva":1053136,"/size":28,"/vaddr":6443504080,"@id":"AddGadgetMessageHandler"}
+{"/procedure_size":28,"/rva":1053120,"/size":28,"/vaddr":6443504064,"@id":"AddGadgetMessageHandler"}
 {"/procedure_size":6,"/rva":531888,"/size":6,"/vaddr":6442982832,"@id":"AppCacheGetDownloadList"}
 {"/rva":278228,"/size":300,"/vaddr":6442729172,"@id":"BaseRegMapClassRegistrationKey"}
 {"/rva":531904,"/size":0,"/vaddr":6442982848,"@id":"CreatePropertyStore"}
 {"/rva":548384,"/size":0,"/vaddr":6442999328,"@id":"CreateUrlBlockClient"}
-{"/rva":1050192,"/size":0,"/vaddr":6443501136,"@id":"CryptUIDlgSelectCertificateFromStore"}
-{"/procedure_size":28,"/rva":1049696,"/size":28,"/vaddr":6443500640,"@id":"DrvSetupInstallWuDriver"}
+{"/rva":1050176,"/size":0,"/vaddr":6443501120,"@id":"CryptUIDlgSelectCertificateFromStore"}
+{"/procedure_size":28,"/rva":1049680,"/size":28,"/vaddr":6443500624,"@id":"DrvSetupInstallWuDriver"}
 {"/procedure_size":6,"/rva":531888,"/size":6,"/vaddr":6442982832,"@id":"DsClientMakeSpnForTargetServerA"}
 {"/procedure_size":6,"/rva":548384,"/size":6,"/vaddr":6442999328,"@id":"DwmSetWindowAttribute"}
 {"/procedure_size":6,"/rva":548384,"/size":6,"/vaddr":6442999328,"@id":"DwmpRegisterThumbnail"}
 {"/rva":548384,"/size":0,"/vaddr":6442999328,"@id":"EdpCredentialCreate"}
 {"/rva":548384,"/size":0,"/vaddr":6442999328,"@id":"EdpWriteLogSiteLearningEvents"}
 {"/rva":2409172,"/size":0,"/vaddr":6444860116,"@id":"EventProviderEnabled#1"}
-{"/rva":1052272,"/size":0,"/vaddr":6443503216,"@id":"FidoSignWithCredential"}
-{"/procedure_size":28,"/rva":1049696,"/size":28,"/vaddr":6443500640,"@id":"FreeGPOListW"}
+{"/rva":1052256,"/size":0,"/vaddr":6443503200,"@id":"FidoSignWithCredential"}
+{"/procedure_size":28,"/rva":1049680,"/size":28,"/vaddr":6443500624,"@id":"FreeGPOListW"}
 {"/procedure_size":6,"/rva":548384,"/size":6,"/vaddr":6442999328,"@id":"FwGetRemoteAdminSettings"}
-{"/procedure_size":31,"/rva":1049968,"/size":31,"/vaddr":6443500912,"@id":"GetAuditedPermissionsFromAclW"}
+{"/procedure_size":31,"/rva":1049952,"/size":31,"/vaddr":6443500896,"@id":"GetAuditedPermissionsFromAclW"}
 {"/procedure_size":6,"/rva":548384,"/size":6,"/vaddr":6442999328,"@id":"GetEntryIDType"}
 {"/procedure_size":6,"/rva":548384,"/size":6,"/vaddr":6442999328,"@id":"GetQueryProcessHandle"}
 {"/rva":502032,"/size":144,"/vaddr":6442952976,"@id":"GetSystemTimeAdjustment"}
 {"/procedure_size":6,"/rva":531888,"/size":6,"/vaddr":6442982832,"@id":"I_NetLogonAddressToSiteName"}
-{"/procedure_size":29,"/rva":1051600,"/size":29,"/vaddr":6443502544,"@id":"InetPtonW"}
+{"/procedure_size":29,"/rva":1051584,"/size":29,"/vaddr":6443502528,"@id":"InetPtonW"}
 {"/rva":2473632,"/size":0,"/vaddr":6444924576,"@id":"KernelBaseGlobalData"}
 {"/procedure_size":3,"/rva":528016,"/size":3,"/vaddr":6442978960,"@id":"LPSAFEARRAY_Marshal"}
 {"/procedure_size":3,"/rva":528016,"/size":3,"/vaddr":6442978960,"@id":"LinkWindow_RegisterClass"}
@@ -110,13 +110,13 @@
 {"/procedure_size":6,"/rva":531888,"/size":6,"/vaddr":6442982832,"@id":"MprAdminInterfaceTransportRemove"}
 {"/procedure_size":6,"/rva":532112,"/size":6,"/vaddr":6442983056,"@id":"NCryptSetProperty"}
 {"/procedure_size":6,"/rva":531888,"/size":6,"/vaddr":6442982832,"@id":"NetDfsGetInfo"}
-{"/rva":1052272,"/size":0,"/vaddr":6443503216,"@id":"NgcGetDefaultDecryptionKeyName"}
-{"/procedure_size":28,"/rva":1049696,"/size":28,"/vaddr":6443500640,"@id":"OpenProcessToken#1"}
+{"/rva":1052256,"/size":0,"/vaddr":6443503200,"@id":"NgcGetDefaultDecryptionKeyName"}
+{"/procedure_size":28,"/rva":1049680,"/size":28,"/vaddr":6443500624,"@id":"OpenProcessToken#1"}
 {"/rva":158032,"/size":16,"/vaddr":6442608976,"@id":"PathCchCanonicalizeEx#1"}
 {"/procedure_size":4,"/rva":451056,"/size":4,"/vaddr":6442902000,"@id":"PathFindFileNameW#1"}
 {"/procedure_size":3,"/rva":528016,"/size":3,"/vaddr":6442978960,"@id":"PcaSendToService"}
 {"/procedure_size":6,"/rva":548384,"/size":6,"/vaddr":6442999328,"@id":"PolicyManager_GetWiFiPolicy_AllowWiFi"}
-{"/rva":854528,"/size":80,"/vaddr":6443305472,"@id":"ProcessAppKeyEventInitFn"}
+{"/rva":854512,"/size":80,"/vaddr":6443305456,"@id":"ProcessAppKeyEventInitFn"}
 {"/procedure_size":6,"/rva":532112,"/size":6,"/vaddr":6442983056,"@id":"SamOfflineOpenUser"}
 {"/procedure_size":6,"/rva":532128,"/size":6,"/vaddr":6442983072,"@id":"ScriptStringOut"}
 {"/procedure_size":445,"/rva":460748,"/size":445,"/vaddr":6442911692,"@id":"StateContainer::WriteSetting"}
@@ -125,13 +125,13 @@
 {"/procedure_size":134,"/rva":17604,"/size":134,"/vaddr":6442468548,"@id":"StringCchCopyNA"}
 {"/procedure_size":6,"/rva":531904,"/size":6,"/vaddr":6442982848,"@id":"SwDeviceInterfaceRegister"}
 {"/procedure_size":3,"/rva":532080,"/size":3,"/vaddr":6442983024,"@id":"SystemFunction030"}
-{"/procedure_size":28,"/rva":1049696,"/size":28,"/vaddr":6443500640,"@id":"UnloadUserProfile"}
-{"/procedure_size":12,"/rva":1056832,"/size":12,"/vaddr":6443507776,"@id":"VariantGetInt16Elem"}
+{"/procedure_size":28,"/rva":1049680,"/size":28,"/vaddr":6443500624,"@id":"UnloadUserProfile"}
+{"/procedure_size":12,"/rva":1056816,"/size":12,"/vaddr":6443507760,"@id":"VariantGetInt16Elem"}
 {"/rva":512496,"/size":32,"/vaddr":6442963440,"@id":"VerQueryValueA#1"}
-{"/rva":1062416,"/size":0,"/vaddr":6443513360,"@id":"WTSQuerySessionInformationA"}
+{"/rva":1062400,"/size":0,"/vaddr":6443513344,"@id":"WTSQuerySessionInformationA"}
 {"/rva":2440846,"/size":0,"/vaddr":6444891790,"@id":"WaitForThreadpoolWaitCallbacks"}
 {"/rva":521696,"/size":0,"/vaddr":6442972640,"@id":"WerpAuxmdFreeCopyBuffer"}
-{"/procedure_size":29,"/rva":973379,"/size":29,"/vaddr":6443424323,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
+{"/procedure_size":29,"/rva":973363,"/size":29,"/vaddr":6443424307,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
 {"/procedure_size":10,"/rva":535632,"/size":10,"/vaddr":6442986576,"@id":"WinBioGetDomainLogonSetting"}
 {"/procedure_size":6,"/rva":531888,"/size":6,"/vaddr":6442982832,"@id":"WlanWfdGOSetWCNSettings"}
 {"/procedure_size":6,"/rva":533936,"/size":6,"/vaddr":6442984880,"@id":"WsGetWriterProperty"}
@@ -144,7 +144,7 @@
 {"/rva":558860,"/size":0,"/vaddr":6443009804,"@id":"__tailMerge_ext_ms_win_kernel32_sidebyside_l1_1_0_dll"}
 {"/procedure_size":6,"/rva":531904,"/size":6,"/vaddr":6442982848,"@id":"`anonymous namespace'::IsoGetProcessData"}
 {"/procedure_size":6,"/rva":531904,"/size":6,"/vaddr":6442982848,"@id":"`anonymous namespace'::LCIECalculatePackedStringSize"}
-{"/procedure_size":459,"/rva":916608,"/size":459,"/vaddr":6443367552,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}
+{"/procedure_size":459,"/rva":916592,"/size":459,"/vaddr":6443367536,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}
 {"/rva":562096,"/size":0,"/vaddr":6443013040,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetPackageResourcesContext"}
 {"/rva":562160,"/size":0,"/vaddr":6443013104,"@id":"api_ms_win_appmodel_state_l1_1_0_CloseState"}
 {"/rva":562160,"/size":0,"/vaddr":6443013104,"@id":"api_ms_win_appmodel_state_l1_2_0_DeleteStateContainerValue"}

@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":123488,"/size":128,"@id":"CreateFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533712,"/size":10,"@id":"DirNotifyRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":736672,"/size":64,"@id":"FreeGPOListInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1037536,"/size":208,"@id":"HeapSummary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1037520,"/size":208,"@id":"HeapSummary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741632,"/size":160,"@id":"IsCharAlphaNumericA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463328,"/size":172,"@id":"IsValidLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485456,"/size":240,"@id":"SHRegWriteUSValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835376,"/size":32,"@id":"SetUserGeoID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835360,"/size":32,"@id":"SetUserGeoID"}

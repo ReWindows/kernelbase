@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":868312,"/size":193,"@id":"<lambda_0882bd4eda7f1c235aae315055deb4f7>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868296,"/size":193,"@id":"<lambda_0882bd4eda7f1c235aae315055deb4f7>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":777016,"/size":108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260960,"/size":12,"@id":"?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18044,"/size":148,"@id":"?SetSize@ShStrA@@QEAAJK@Z"}
@@ -12,10 +12,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":781944,"/size":464,"@id":"GetConstructedRegionName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500320,"/size":48,"@id":"LocalOpenCurrentUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457520,"/size":144,"@id":"PathCchRemoveExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":953120,"/size":128,"@id":"PcwSendNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":953104,"/size":128,"@id":"PcwSendNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456000,"/size":80,"@id":"PostQueuedCompletionStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798976,"/size":48,"@id":"QsortStringcompareFunc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798960,"/size":48,"@id":"QsortStringcompareFunc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533760,"/size":3,"@id":"SampDeriveMostBasicDsClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793464,"/size":60,"@id":"SetUserInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793448,"/size":60,"@id":"SetUserInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389796,"/size":172,"@id":"_ExpandRegString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557314,"/size":18,"@id":"__imp_load_BaseCheckAppcompatCacheWorker"}
