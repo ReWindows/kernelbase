@@ -1,3 +1,4 @@
+{"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ","symbol_ids":["??1FeatureStateManager@details@wil@@QEAA@XZ"]}
 {"@id":"?Acquire@StateLock@@QEAAJII@Z","symbol_ids":["?Acquire@StateLock@@QEAAJII@Z","StateLock::Acquire"]}
 {"@id":"?LoadHive@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","symbol_ids":["?LoadHive@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","StateSpace::LoadHive"]}
 {"@id":"?SHUrlUnescapeW@@YAJPEAGK@Z","symbol_ids":["?SHUrlUnescapeW@@YAJPEAGK@Z","SHUrlUnescapeW"]}

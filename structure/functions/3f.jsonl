@@ -2,6 +2,7 @@
 {"@id":"?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z","symbol_ids":["?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z","EscapeSegmentsGetNeededSize"]}
 {"@id":"?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z","symbol_ids":["?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z"]}
 {"@id":"?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z","symbol_ids":["?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z"]}
+{"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z","symbol_ids":["?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z","?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"]}
 {"@id":"CopyFileExW$fin$0","symbol_ids":["CopyFileExW$fin$0"]}
 {"@id":"CreateTransientLocales","symbol_ids":["CreateTransientLocales"]}
 {"@id":"DsGetDcOpenW","symbol_ids":["DsGetDcOpenW"]}

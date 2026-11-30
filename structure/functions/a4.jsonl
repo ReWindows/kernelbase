@@ -1,4 +1,5 @@
 {"@id":"?PackageSidToPackageCapabilitySid@PackageSid@@SAJQEAXPEAPEAX@Z","symbol_ids":["?PackageSidToPackageCapabilitySid@PackageSid@@SAJQEAXPEAPEAX@Z"]}
+{"@id":"?wil_UninitializeFeatureStagingUsageReporting@@YAXXZ","symbol_ids":["?wil_UninitializeFeatureStagingUsageReporting@@YAXXZ"]}
 {"@id":"ConsoleSanitizeStandardIoObjects","symbol_ids":["ConsoleSanitizeStandardIoObjects"]}
 {"@id":"FindCloseChangeNotification","symbol_ids":["FindCloseChangeNotification"]}
 {"@id":"FindNextFileW","symbol_ids":["FindNextFileW"]}

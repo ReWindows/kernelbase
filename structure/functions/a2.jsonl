@@ -2,6 +2,7 @@
 {"@id":"??$StringContains@GPEBD@ReservedForLocalUse@@YA_NPEBDG@Z","symbol_ids":["??$StringContains@GPEBD@ReservedForLocalUse@@YA_NPEBDG@Z"]}
 {"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z","symbol_ids":["?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"]}
 {"@id":"?IsPackageFamilyInGraph@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBA_NPEBGAEAI@Z","symbol_ids":["?IsPackageFamilyInGraph@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBA_NPEBGAEAI@Z"]}
+{"@id":"?OnSRUMTimer@FeatureStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnSRUMTimer@FeatureStateManager@details@wil@@QEAAXXZ"]}
 {"@id":"?PackageFullNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z","symbol_ids":["?PackageFullNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z"]}
 {"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z","symbol_ids":["?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z","StringCchCopyExA"]}
 {"@id":"AttachConsole","symbol_ids":["AttachConsole"]}

@@ -1,5 +1,6 @@
 {"@id":"?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z","symbol_ids":["?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z"]}
 {"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@StringBuffer@Common@@QEAAJK@Z","Common::StringBuffer::SetLength"]}
+{"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"]}
 {"@id":"CompareObjectHandles","symbol_ids":["CompareObjectHandles"]}
 {"@id":"ConvertFiberToThread","symbol_ids":["ConvertFiberToThread"]}
 {"@id":"DestroySortingGlobals","symbol_ids":["DestroySortingGlobals"]}

@@ -1,5 +1,6 @@
 {"@id":"?FindDosPath@@YAPEBGPEBG@Z","symbol_ids":["?FindDosPath@@YAPEBGPEBG@Z","FindDosPath"]}
 {"@id":"?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z","ARI::Internal::GetSystemMetadataPathForPackage"]}
+{"@id":"?wil_details_ArmFeatureUsageSubscriberFlushNotification@@YAXXZ","symbol_ids":["?wil_details_ArmFeatureUsageSubscriberFlushNotification@@YAXXZ"]}
 {"@id":"AcmMatchPluginExecute","symbol_ids":["AcmMatchPluginExecute"]}
 {"@id":"BasepCopyAlternateDataStreams$fin$0","symbol_ids":["BasepCopyAlternateDataStreams$fin$0"]}
 {"@id":"CDLocateCheckSum","symbol_ids":["CDLocateCheckSum"]}

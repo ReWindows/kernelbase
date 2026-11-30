@@ -10,6 +10,7 @@
 {"@id":"QueryUserConfig","symbol_ids":["QueryUserConfig"]}
 {"@id":"ReadDirectoryChangesExW","symbol_ids":["ReadDirectoryChangesExW"]}
 {"@id":"SHWaitForSendMessageThread","symbol_ids":["SHWaitForSendMessageThread","SHWaitForThreadWithWakeMask"]}
+{"@id":"SubscribeFeatureUsageFlush","symbol_ids":["SubscribeFeatureUsageFlush"]}
 {"@id":"WdiGetParameterByName","symbol_ids":["WdiGetParameterByName"]}
 {"@id":"WerComGetAdminStores","symbol_ids":["WerComGetAdminStores"]}
 {"@id":"WerSetFlags","symbol_ids":["WerSetFlags"]}

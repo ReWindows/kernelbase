@@ -2,6 +2,7 @@
 {"@id":"?GetContentUriRules@_APPLICATION@DependencyMiniRepository@ARI@@QEBAPEBGXZ","symbol_ids":["?GetContentUriRules@_APPLICATION@DependencyMiniRepository@ARI@@QEBAPEBGXZ"]}
 {"@id":"?GetExternalLocation@ARI@@YAJAEAVManager_NoThrow@Cache@StateRepository@@_J1AEAVPackageExternalLocation_NoThrow@Entity@34@@Z","symbol_ids":["?GetExternalLocation@ARI@@YAJAEAVManager_NoThrow@Cache@StateRepository@@_J1AEAVPackageExternalLocation_NoThrow@Entity@34@@Z","ARI::GetExternalLocation"]}
 {"@id":"?SetSize@ShStrW@@QEAAJK@Z","symbol_ids":["?SetSize@ShStrW@@QEAAJK@Z","ShStrW::SetSize"]}
+{"@id":"?UnsubscribeWilWnf@details@wil@@YAXPEAU__WIL__WNF_USER_SUBSCRIPTION@@@Z","symbol_ids":["?UnsubscribeWilWnf@details@wil@@YAXPEAU__WIL__WNF_USER_SUBSCRIPTION@@@Z"]}
 {"@id":"AllocConsole","symbol_ids":["AllocConsole"]}
 {"@id":"CachedGetUserFromSid","symbol_ids":["CachedGetUserFromSid"]}
 {"@id":"CreateRemoteThread","symbol_ids":["CreateRemoteThread"]}
