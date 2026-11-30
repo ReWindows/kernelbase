@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173656,"/size":80,"@id":"?DefaultDetectServer@URL@@AEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227760,"/size":298,"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":896628,"/size":204,"@id":"?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1055392,"/size":172,"@id":"BasepGetComputerNameExWRtlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":896596,"/size":204,"@id":"?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1055424,"/size":172,"@id":"BasepGetComputerNameExWRtlAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605869,"/size":159,"@id":"CreateHardLinkW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519152,"/size":112,"@id":"FindNextChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":987456,"/size":64,"@id":"GetConsoleAliasA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":987424,"/size":64,"@id":"GetConsoleAliasA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486976,"/size":48,"@id":"InitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450160,"/size":160,"@id":"MakeAbsoluteSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1070928,"/size":11,"@id":"PathCombineW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1070960,"/size":11,"@id":"PathCombineW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407272,"/size":152,"@id":"RtlStringCbCopyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570563,"/size":18,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603970,"/size":32,"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"}

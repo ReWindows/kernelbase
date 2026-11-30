@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":583804,"/size":202,"@id":"<lambda_e9031a1215792be4ca9d7b82e83d34fb>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65052,"/size":464,"@id":"?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1072720,"/size":31,"@id":"CanBrokerForceForeground"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1072752,"/size":31,"@id":"CanBrokerForceForeground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472464,"/size":96,"@id":"CheckTokenMembershipEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1027200,"/size":100,"@id":"ConvertPerformanceCounterToAuxiliaryCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1027168,"/size":100,"@id":"ConvertPerformanceCounterToAuxiliaryCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127264,"/size":44,"@id":"EnumResourceNamesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326912,"/size":48,"@id":"FlsSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923312,"/size":32,"@id":"GetPackageApplicationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923280,"/size":32,"@id":"GetPackageApplicationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516672,"/size":132,"@id":"SetSecurityAccessMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458128,"/size":80,"@id":"UnregisterWaitEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572040,"/size":18,"@id":"__imp_load_GetGPOListInternalWWorker"}

@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":145952,"/size":71,"@id":"?OpenIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215744,"/size":288,"@id":"BaseRegGetUserPrefixLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532224,"/size":336,"@id":"CopyFile2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1021216,"/size":224,"@id":"GetCommMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":888816,"/size":144,"@id":"PsmEqualPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1021184,"/size":224,"@id":"GetCommMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":888784,"/size":144,"@id":"PsmEqualPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598150,"/size":79,"@id":"`WerpInitPEBStore'::`1'::fin$0"}

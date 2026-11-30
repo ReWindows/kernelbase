@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":925276,"/size":180,"@id":"??$FormatArchitecture@GPEBG@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925244,"/size":180,"@id":"??$FormatArchitecture@GPEBG@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31040,"/size":128,"@id":"?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":934016,"/size":144,"@id":"AppXLookupDisplayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1001152,"/size":272,"@id":"CveEventWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067264,"/size":17,"@id":"GetBrowserElevationBrokerData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1045088,"/size":112,"@id":"GetDiskSpaceInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826216,"/size":176,"@id":"NormalizeWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":933984,"/size":144,"@id":"AppXLookupDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1001120,"/size":272,"@id":"CveEventWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067296,"/size":17,"@id":"GetBrowserElevationBrokerData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1045120,"/size":112,"@id":"GetDiskSpaceInformationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826184,"/size":176,"@id":"NormalizeWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432496,"/size":96,"@id":"PathIsPrefixW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101556,"/size":232,"@id":"QueryRegDefaultSortingVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382304,"/size":80,"@id":"ReadProcessMemory"}

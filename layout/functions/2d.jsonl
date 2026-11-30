@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":939648,"/size":220,"@id":"?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863464,"/size":160,"@id":"?PathCchIsRootA@@YAHPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":939616,"/size":220,"@id":"?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863432,"/size":160,"@id":"?PathCchIsRootA@@YAHPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271740,"/size":47,"@id":"?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540256,"/size":16,"@id":"AutoTrace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":764632,"/size":480,"@id":"BasepWriteRestartState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":764600,"/size":480,"@id":"BasepWriteRestartState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421664,"/size":432,"@id":"CreateFiberEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":993840,"/size":48,"@id":"FillConsoleOutputAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066304,"/size":15,"@id":"FmsGetCurrentFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1009648,"/size":48,"@id":"FreeUserPhysicalPages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1027300,"/size":192,"@id":"GetClientDynamicTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":993808,"/size":48,"@id":"FillConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066336,"/size":15,"@id":"FmsGetCurrentFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1009616,"/size":48,"@id":"FreeUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1027268,"/size":192,"@id":"GetClientDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474244,"/size":316,"@id":"GetNumberFormatWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":891408,"/size":208,"@id":"GetStateVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":891376,"/size":208,"@id":"GetStateVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166240,"/size":256,"@id":"PathCchIsRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458208,"/size":112,"@id":"PathGetArgsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155696,"/size":12,"@id":"PathIsRootW"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":565888,"/size":64,"@id":"RemoveDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64868,"/size":184,"@id":"ValStateAddValueToSortedValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540320,"/size":16,"@id":"glGetError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":946320,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_07c576da55dd6c8cd33b88a5da5c3e0d> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":946288,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_07c576da55dd6c8cd33b88a5da5c3e0d> >::NotifyFailure"}
