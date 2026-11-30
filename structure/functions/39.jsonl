@@ -10,7 +10,6 @@
 {"@id":"GetClassFileOrMime","symbol_ids":["GetClassFileOrMime"]}
 {"@id":"GetCurrentPackageFullName","symbol_ids":["GetCurrentPackageFullName"]}
 {"@id":"GetPackageProperty","symbol_ids":["GetPackageProperty"]}
-{"@id":"GetProcessMemoryInfoExLegacy","symbol_ids":["GetProcessMemoryInfoExLegacy"]}
 {"@id":"PerfStartProvider","symbol_ids":["PerfStartProvider"]}
 {"@id":"SHLoadIndirectString","symbol_ids":["SHLoadIndirectString"]}
 {"@id":"SetPrivateObjectSecurity","symbol_ids":["SetPrivateObjectSecurity"]}
