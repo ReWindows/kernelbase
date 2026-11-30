@@ -14,3 +14,4 @@
 {"@id":"UrlCanonicalizeA","symbol_ids":["UrlCanonicalizeA"]}
 {"@id":"__imp_load_SRCacheContext_GetField_String","symbol_ids":["__imp_load_SRCacheContext_GetField_String"]}
 {"@id":"ldap_search_sW","symbol_ids":["ldap_search_sW"]}
+{"@id":"wil_details_RtlUnregisterFeatureConfigurationChangeNotification","symbol_ids":["wil_details_RtlUnregisterFeatureConfigurationChangeNotification"]}

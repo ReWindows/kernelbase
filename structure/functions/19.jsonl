@@ -15,6 +15,7 @@
 {"@id":"IsTokenRestricted","symbol_ids":["IsTokenRestricted"]}
 {"@id":"LCMapStringEx","symbol_ids":["LCMapStringEx"]}
 {"@id":"NlsPadInt64ToUnicodeStr","symbol_ids":["NlsPadInt64ToUnicodeStr"]}
+{"@id":"RecordFeatureUsage2","symbol_ids":["RecordFeatureUsage2","wil_details_RecordFeatureUsageCallback"]}
 {"@id":"SetFileTime","symbol_ids":["SetFileTime"]}
 {"@id":"StrChrIW","symbol_ids":["StrChrIW"]}
 {"@id":"TelpReadEnterpriseGovSetting","symbol_ids":["TelpReadEnterpriseGovSetting"]}

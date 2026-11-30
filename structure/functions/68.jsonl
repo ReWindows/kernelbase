@@ -18,3 +18,4 @@
 {"@id":"SetEndOfFile","symbol_ids":["SetEndOfFile"]}
 {"@id":"__imp_load_EfsClientDecryptFile","symbol_ids":["__imp_load_EfsClientDecryptFile"]}
 {"@id":"`WerpHeapFree'::`1'::fin$0","symbol_ids":["`WerpHeapFree'::`1'::fin$0"]}
+{"@id":"wil_details_InvalidateFeatureStateCaches","symbol_ids":["wil_details_InvalidateFeatureStateCaches"]}

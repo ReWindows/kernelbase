@@ -12,6 +12,7 @@
 {"@id":"CharLowerBuffW","symbol_ids":["CharLowerBuffW"]}
 {"@id":"CompareStringW","symbol_ids":["CompareStringW"]}
 {"@id":"DeleteStateContainer","symbol_ids":["DeleteStateContainer"]}
+{"@id":"Feature_Servicing_CopyFileFATFix__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_CopyFileFATFix__private_IsEnabledFallback"]}
 {"@id":"FoldLigatures","symbol_ids":["FoldLigatures"]}
 {"@id":"GetConsoleProcessList","symbol_ids":["GetConsoleProcessList"]}
 {"@id":"GetConsoleTitleInternal2","symbol_ids":["GetConsoleTitleInternal2"]}

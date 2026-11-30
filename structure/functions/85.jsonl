@@ -28,3 +28,4 @@
 {"@id":"StrToIntExW","symbol_ids":["StrToIntExW"]}
 {"@id":"WdiCreateInstance","symbol_ids":["WdiCreateInstance"]}
 {"@id":"WriteStateContainerValue","symbol_ids":["WriteStateContainerValue"]}
+{"@id":"wil_details_FeatureDescriptors_SkipPadding","symbol_ids":["wil_details_FeatureDescriptors_SkipPadding"]}

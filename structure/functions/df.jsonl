@@ -3,7 +3,6 @@
 {"@id":"?MayNeedExtendedLengthPrefix@@YA_NW4PATHCCH_OPTIONS@@@Z","symbol_ids":["?MayNeedExtendedLengthPrefix@@YA_NW4PATHCCH_OPTIONS@@@Z"]}
 {"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z","symbol_ids":["?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z","symbol_ids":["?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"]}
 {"@id":"BasepCopySecurityInformation","symbol_ids":["BasepCopySecurityInformation"]}
 {"@id":"BasepTpIoFinalizationCallback","symbol_ids":["BasepTpIoFinalizationCallback"]}
 {"@id":"GetThreadErrorMode","symbol_ids":["GetThreadErrorMode"]}

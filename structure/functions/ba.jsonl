@@ -1,6 +1,5 @@
 {"@id":"?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z","symbol_ids":["?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z","Common::RegistryKey::GetStringValue"]}
 {"@id":"?RepairFamilyFullNameXrefCorruption@ReservedForLocalUse@@YAXPEBGPEAI@Z","symbol_ids":["?RepairFamilyFullNameXrefCorruption@ReservedForLocalUse@@YAXPEBGPEAI@Z"]}
-{"@id":"?wil_details_FlushFeatureUsageCache@@YAXPEAX@Z","symbol_ids":["?wil_details_FlushFeatureUsageCache@@YAXPEAX@Z"]}
 {"@id":"AppContainerDeriveSidFromMoniker","symbol_ids":["AppContainerDeriveSidFromMoniker"]}
 {"@id":"BasepProcessNameGrafting","symbol_ids":["BasepProcessNameGrafting"]}
 {"@id":"BasepUnicodeStringToOemSize","symbol_ids":["BasepUnicodeStringToOemSize"]}

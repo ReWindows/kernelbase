@@ -20,3 +20,4 @@
 {"@id":"RegKrnGetClassesEnumTableAddressInternal","symbol_ids":["RegKrnGetClassesEnumTableAddressInternal"]}
 {"@id":"SHRegGetBoolUSValueA","symbol_ids":["SHRegGetBoolUSValueA"]}
 {"@id":"mciSendCommandW","symbol_ids":["mciSendCommandW","mciSendStringW"]}
+{"@id":"wil_details_RecordCachedUsage","symbol_ids":["wil_details_RecordCachedUsage"]}
