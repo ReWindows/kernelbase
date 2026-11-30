@@ -1,4 +1,3 @@
-{"@id":"<lambda_848742a2543669f382060b00af432b19>::operator()","symbol_ids":["<lambda_848742a2543669f382060b00af432b19>::operator()"]}
 {"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAA@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$04$0EAAAAAAAAAAA@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
 {"@id":"??1?$unique_ptr@U_KEY_VALUE_PARTIAL_INFORMATION@@U?$generic_delete@U_KEY_VALUE_PARTIAL_INFORMATION@@Uvirtualfree_release@@@tlx@@@utl@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@U_KEY_VALUE_PARTIAL_INFORMATION@@U?$generic_delete@U_KEY_VALUE_PARTIAL_INFORMATION@@Uvirtualfree_release@@@tlx@@@utl@@QEAA@XZ"]}
 {"@id":"?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","symbol_ids":["?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","StateSpace::CreateWithSid"]}
@@ -22,3 +21,4 @@
 {"@id":"SHGetDriveMedia","symbol_ids":["SHGetDriveMedia"]}
 {"@id":"TerminateEnclave","symbol_ids":["TerminateEnclave"]}
 {"@id":"__imp_load_RefreshPolicyInternalWorker","symbol_ids":["__imp_load_RefreshPolicyInternalWorker"]}
+{"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`2'::<lambda_6>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__clone","symbol_ids":["wistd::__function::__func<`FeatureTuningInitializeGlobals'::`2'::<lambda_6>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__clone","wistd::__function::__func<`FeatureTuningInitializeGlobals'::`2'::<lambda_6>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__move"]}

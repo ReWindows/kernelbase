@@ -1,4 +1,3 @@
-{"@id":"<lambda_88adbaa2497f004cc71229a8ce78517f>::operator()","symbol_ids":["<lambda_88adbaa2497f004cc71229a8ce78517f>::operator()"]}
 {"@id":"?<lambda_invoker_cdecl>@<lambda_234fc6f01c94939abb1aa6f0961130da>@@CA@XZ","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_234fc6f01c94939abb1aa6f0961130da>@@CA@XZ"]}
 {"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapSz@G@@U2@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapSz@G@@4AEBU?$_tlgWrapperByVal@$03@@@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapSz@G@@U2@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapSz@G@@4AEBU?$_tlgWrapperByVal@$03@@@Z"]}
 {"@id":"?AppXPreCreationExtension_Start_@AppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@QEAAXXZ","symbol_ids":["?AppXPreCreationExtension_Start_@AppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@QEAAXXZ"]}
@@ -7,8 +6,9 @@
 {"@id":"?Get@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
 {"@id":"?IsValidSchemeCharW@@YAHG@Z","symbol_ids":["?IsValidSchemeCharW@@YAHG@Z"]}
 {"@id":"?OpenByApplication@ApplicationExtensionIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z","symbol_ids":["?OpenByApplication@ApplicationExtensionIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z","StateRepository::Cache::Entity::ApplicationExtensionIndexIterator_NoThrow::OpenByApplication"]}
-{"@id":"?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z","symbol_ids":["?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z","ioring_impl::um_io_ring::Submit"]}
+{"@id":"?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z","symbol_ids":["?Submit@um_io_ring@ioring_impl@@QEAAJW4_NT_IORING_SUBMIT_FLAGS@@IIPEAI@Z"]}
 {"@id":"?on_last_process_promotion_requested@details@fc@@YAJXZ","symbol_ids":["?on_last_process_promotion_requested@details@fc@@YAJXZ"]}
+{"@id":"Feature_DelayJobAssignmentForOptionalIdentity__private_IsEnabledFallback","symbol_ids":["Feature_DelayJobAssignmentForOptionalIdentity__private_IsEnabledFallback"]}
 {"@id":"FmsToggleOnDesignAxis","symbol_ids":["FmsToggleOnDesignAxis"]}
 {"@id":"GetDeviceDriverFileNameA","symbol_ids":["GetDeviceDriverFileNameA","K32GetDeviceDriverFileNameA"]}
 {"@id":"GetScaleFactor","symbol_ids":["GetScaleFactor"]}

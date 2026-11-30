@@ -15,6 +15,7 @@
 {"@id":"IsNormalizedString","symbol_ids":["IsNormalizedString"]}
 {"@id":"LookupHandlerInStateRepository","symbol_ids":["LookupHandlerInStateRepository"]}
 {"@id":"OpenRegKey","symbol_ids":["OpenRegKey"]}
+{"@id":"PerfpGetBufferPointer","symbol_ids":["PerfpGetBufferPointer"]}
 {"@id":"ProcessIdToHandle","symbol_ids":["ProcessIdToHandle"]}
 {"@id":"PropVariantToStrRet","symbol_ids":["PropVariantToStrRet","VariantToStrRet"]}
 {"@id":"QueryChpeGlobalOptions","symbol_ids":["QueryChpeGlobalOptions"]}

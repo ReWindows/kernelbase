@@ -22,3 +22,4 @@
 {"@id":"ReadStateContainerValue","symbol_ids":["ReadStateContainerValue"]}
 {"@id":"StrStrNIW","symbol_ids":["StrStrNIW"]}
 {"@id":"__imp_load_SRGetPackageStatusForUserSid","symbol_ids":["__imp_load_SRGetPackageStatusForUserSid"]}
+{"@id":"wcsncmp","symbol_ids":["wcsncmp"]}

@@ -1,4 +1,3 @@
-{"@id":"??$?0V<lambda_61d68d5dd73aab65049d30531303fd56>@@X@?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEAA@V<lambda_61d68d5dd73aab65049d30531303fd56>@@@Z","symbol_ids":["??$?0V<lambda_61d68d5dd73aab65049d30531303fd56>@@X@?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEAA@V<lambda_61d68d5dd73aab65049d30531303fd56>@@@Z"]}
 {"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"]}
 {"@id":"??1?$unique_ptr@UProcessTestData@details@tip2@@U?$default_delete@UProcessTestData@details@tip2@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@UProcessTestData@details@tip2@@U?$default_delete@UProcessTestData@details@tip2@@@std@@@std@@QEAA@XZ"]}
 {"@id":"?FormUrlCombineResultA@@YAJPEBD0PEADPEAKK@Z","symbol_ids":["?FormUrlCombineResultA@@YAJPEBD0PEADPEAKK@Z","FormUrlCombineResultA"]}
@@ -22,4 +21,3 @@
 {"@id":"TelpReadGroupPolicySetting","symbol_ids":["TelpReadGroupPolicySetting"]}
 {"@id":"TelpReadRegistryDword","symbol_ids":["TelpReadRegistryDword"]}
 {"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}
-{"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_3>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()","symbol_ids":["wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_3>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()"]}

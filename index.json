@@ -3545,6 +3545,12 @@
       "first_windows": "10.0.28000.3231",
       "key": "1003264-2A3DD25B16BE25F1BB57D3FA44BB85EF-1",
       "sha256": "7de983cc136c7ee50cab09cf03c4d7a0b37a5d6b52e120056137e5b28f59f9f3"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.28000.3501",
+      "key": "3363329804-31B77E89E404F773188C0F019F3DE229-1",
+      "sha256": "128c2d0cd8f6de6437d70563775e5c00dc8a96d08d9e8fc4ff51552626f97478"
     }
   ],
   "format": 2,

@@ -1,7 +1,6 @@
+{"@id":"<lambda_3d5144982d816277ce7ee1449ed25796>::operator()","symbol_ids":["<lambda_3d5144982d816277ce7ee1449ed25796>::operator()"]}
 {"@id":"??$ReportTestResult@$04$0CAAAAAAAAAAC@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$04$0CAAAAAAAAAAC@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValAccTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ValAccTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDIG@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDIG@Z"]}
-{"@id":"AddToOrUpdateAttributesList","symbol_ids":["AddToOrUpdateAttributesList"]}
 {"@id":"BasepIsCurDirAllowedForPlainExeNames","symbol_ids":["BasepIsCurDirAllowedForPlainExeNames"]}
 {"@id":"BuildRootKeyName","symbol_ids":["BuildRootKeyName"]}
 {"@id":"EnumStateClear","symbol_ids":["EnumStateClear"]}

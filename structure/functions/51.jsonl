@@ -1,3 +1,4 @@
+{"@id":"<lambda_7fefb8fffe26604a62b93522a67951a7>::<lambda_7fefb8fffe26604a62b93522a67951a7>","symbol_ids":["<lambda_7fefb8fffe26604a62b93522a67951a7>::<lambda_7fefb8fffe26604a62b93522a67951a7>","<lambda_f8ea6686f021c3d6896bb9c6d40305e8>::<lambda_f8ea6686f021c3d6896bb9c6d40305e8>","`ReplaceFileFromAppW'::`1'::<lambda_1>::<lambda_1>"]}
 {"@id":"??$ReportTestResult@$04$09@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$09@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?Get@PackageIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Package_NoThrow@234@AEAV6234@AEA_N@Z","symbol_ids":["?Get@PackageIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Package_NoThrow@234@AEAV6234@AEA_N@Z"]}
 {"@id":"?ResetState@StateSpace@@QEAAJXZ","symbol_ids":["?ResetState@StateSpace@@QEAAJXZ"]}
@@ -17,3 +18,4 @@
 {"@id":"RegOpenUserClassesRoot","symbol_ids":["RegOpenUserClassesRoot"]}
 {"@id":"WerpUnregisterRuntimeExceptionModule","symbol_ids":["WerpUnregisterRuntimeExceptionModule"]}
 {"@id":"_cexit","symbol_ids":["_cexit"]}
+{"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`2'::<lambda_5>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::operator()","symbol_ids":["wistd::__function::__func<`FeatureTuningInitializeGlobals'::`2'::<lambda_5>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::operator()"]}

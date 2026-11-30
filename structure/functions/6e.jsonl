@@ -21,3 +21,4 @@
 {"@id":"SetConsoleNumberOfCommandsA","symbol_ids":["SetConsoleNumberOfCommandsA"]}
 {"@id":"SetProcessValidCallTargetsForMappedView","symbol_ids":["SetProcessValidCallTargetsForMappedView"]}
 {"@id":"__imp_load_RemoteRegEnumValueWrapper","symbol_ids":["__imp_load_RemoteRegEnumValueWrapper"]}
+{"@id":"`anonymous namespace'::CallUnbrokered<`SetFileAttributesFromAppW'::`1'::<lambda_1> >","symbol_ids":["`anonymous namespace'::CallUnbrokered<`SetFileAttributesFromAppW'::`1'::<lambda_1> >"]}

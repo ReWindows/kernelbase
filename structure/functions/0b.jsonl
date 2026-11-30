@@ -1,6 +1,9 @@
+{"@id":"<lambda_517c424dcb7f303d1cc832cfff1b3d9f>::operator()","symbol_ids":["<lambda_517c424dcb7f303d1cc832cfff1b3d9f>::operator()"]}
+{"@id":"<lambda_cb16bad1d80489b6a7452927edf917a9>::operator()","symbol_ids":["<lambda_cb16bad1d80489b6a7452927edf917a9>::operator()"]}
 {"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@3AEBU?$_tlgWrapSz@G@@@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$03@@U1@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@3AEBU?$_tlgWrapSz@G@@@Z"]}
 {"@id":"?DefaultDetectServer@URL@@AEAAHXZ","symbol_ids":["?DefaultDetectServer@URL@@AEAAHXZ"]}
 {"@id":"?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z","symbol_ids":["?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z"]}
+{"@id":"?__clone@?$__func@V<lambda_e3705d4fa12eef038cb198190c4373d1>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z","symbol_ids":["?__clone@?$__func@V<lambda_e3705d4fa12eef038cb198190c4373d1>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z","?__move@?$__func@V<lambda_e3705d4fa12eef038cb198190c4373d1>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z"]}
 {"@id":"BasepGetComputerNameExWRtlAlloc","symbol_ids":["BasepGetComputerNameExWRtlAlloc"]}
 {"@id":"CreateHardLinkW$fin$0","symbol_ids":["CreateHardLinkW$fin$0"]}
 {"@id":"FindNextChangeNotification","symbol_ids":["FindNextChangeNotification"]}
@@ -8,6 +11,7 @@
 {"@id":"GetDeveloperDriveEnablementState","symbol_ids":["GetDeveloperDriveEnablementState"]}
 {"@id":"InitializeSid","symbol_ids":["InitializeSid"]}
 {"@id":"MakeAbsoluteSD","symbol_ids":["MakeAbsoluteSD"]}
+{"@id":"PathCombineW#1","symbol_ids":["PathCombineW"]}
 {"@id":"__imp_load_QuirkIsEnabledForPackageWorker","symbol_ids":["__imp_load_QuirkIsEnabledForPackageWorker"]}
 {"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0","symbol_ids":["`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"]}
 {"@id":"api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess","symbol_ids":["api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess","api_ms_win_security_isolationapi_l1_1_0_CreateIsolationContainer","api_ms_win_security_isolationapi_l1_1_0_DeleteIsolationContainer","api_ms_win_security_isolationapi_l1_2_0_CreateIsolatedProcess","api_ms_win_security_isolationapi_l1_2_0_CreateIsolationContainer","api_ms_win_security_isolationapi_l1_2_0_DeleteIsolationContainer"]}

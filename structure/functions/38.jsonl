@@ -13,6 +13,7 @@
 {"@id":"AdjustTokenPrivileges","symbol_ids":["AdjustTokenPrivileges"]}
 {"@id":"AppContainerRegisterSid","symbol_ids":["AppContainerRegisterSid"]}
 {"@id":"BaseRegCloseKeyInternal","symbol_ids":["BaseRegCloseKeyInternal"]}
+{"@id":"BasepGetFiberAllocSize","symbol_ids":["BasepGetFiberAllocSize"]}
 {"@id":"ConsoleInitialize","symbol_ids":["ConsoleInitialize"]}
 {"@id":"CreateAndMapFileSection","symbol_ids":["CreateAndMapFileSection"]}
 {"@id":"CreateAppContainerToken","symbol_ids":["CreateAppContainerToken"]}
