@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":830348,"/size":128,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830076,"/size":128,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519652,"/size":172,"@id":"BaseRegTranslateToMachineClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288252,"/size":1212,"@id":"BasepConvertWin32AttributeList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539384,"/size":104,"@id":"BasepRemoteIsSMBv1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419808,"/size":144,"@id":"CreateTimerQueueTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412656,"/size":256,"@id":"DisablePredefinedHandleTableInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837216,"/size":112,"@id":"GetCurrentTargetPlatformContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836944,"/size":112,"@id":"GetCurrentTargetPlatformContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395872,"/size":288,"@id":"GetProcessMitigationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782920,"/size":84,"@id":"NlsDestroyProcessCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829600,"/size":92,"@id":"ProductIdFromPackageFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859296,"/size":96,"@id":"StmAllocateFlat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782648,"/size":84,"@id":"NlsDestroyProcessCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829328,"/size":92,"@id":"ProductIdFromPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859008,"/size":96,"@id":"StmAllocateFlat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212720,"/size":48,"@id":"StrChrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554518,"/size":134,"@id":"__imp_load_GetGPOListInternalAWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550372,"/size":68,"@id":"__security_init_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841840,"/size":76,"@id":"`anonymous namespace'::Remover::DeleteFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841568,"/size":76,"@id":"`anonymous namespace'::Remover::DeleteFileW"}

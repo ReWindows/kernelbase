@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":102628,"/size":128,"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528572,"/size":172,"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530096,"/size":124,"@id":"AttachConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817904,"/size":160,"@id":"CommitStateAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817632,"/size":160,"@id":"CommitStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145920,"/size":96,"@id":"LoadResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152256,"/size":96,"@id":"PathFileExistsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166016,"/size":208,"@id":"VerpCheckBlock32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718828,"/size":40,"@id":"_TlgKeywordOn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718556,"/size":40,"@id":"_TlgKeywordOn"}
