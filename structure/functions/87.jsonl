@@ -4,6 +4,7 @@
 {"@id":"CharNextW","symbol_ids":["CharNextW"]}
 {"@id":"CleanupSortVersionDllTableEntry","symbol_ids":["CleanupSortVersionDllTableEntry"]}
 {"@id":"GetConsoleMode","symbol_ids":["GetConsoleMode"]}
+{"@id":"GetCurrentJaEraIndex","symbol_ids":["GetCurrentJaEraIndex"]}
 {"@id":"GetProcessPreferredUILanguages","symbol_ids":["GetProcessPreferredUILanguages"]}
 {"@id":"IsValidSecurityDescriptor","symbol_ids":["IsValidSecurityDescriptor"]}
 {"@id":"LocalOpenPerformanceNlsText","symbol_ids":["LocalOpenPerformanceNlsText"]}

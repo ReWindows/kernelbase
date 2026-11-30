@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":116528,"/size":214,"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162672,"/size":52,"@id":"?Equals@String@Common@@SAHPEBGK0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206612,"/size":209,"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816432,"/size":164,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230232,"/size":120,"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552544,"/size":49,"@id":"BaseDllMapResourceIdW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756192,"/size":60,"@id":"GetFallbackDisplayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93456,"/size":224,"@id":"GetUserOverrideWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381776,"/size":128,"@id":"IsCharAlphaW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437188,"/size":64,"@id":"MapPredefinedRegistryHandleToIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819328,"/size":144,"@id":"PathAddExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512592,"/size":14,"@id":"VariantInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":965760,"/size":16,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":954672,"/size":89,"@id":"lstrcpyn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117552,"/size":214,"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163696,"/size":52,"@id":"?Equals@String@Common@@SAHPEBGK0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207636,"/size":209,"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816416,"/size":164,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231256,"/size":120,"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553744,"/size":49,"@id":"BaseDllMapResourceIdW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756224,"/size":60,"@id":"GetFallbackDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94480,"/size":224,"@id":"GetUserOverrideWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382800,"/size":128,"@id":"IsCharAlphaW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438212,"/size":64,"@id":"MapPredefinedRegistryHandleToIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819312,"/size":144,"@id":"PathAddExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513616,"/size":14,"@id":"VariantInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":965744,"/size":16,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":954656,"/size":89,"@id":"lstrcpyn"}
