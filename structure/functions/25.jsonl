@@ -10,6 +10,7 @@
 {"@id":"?ReleaseTestHandle@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAAXAEAUStoredTestData@23@PEAUStoredProps@23@@Z","symbol_ids":["?ReleaseTestHandle@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAAXAEAUStoredTestData@23@PEAUStoredProps@23@@Z"]}
 {"@id":"?reserve@?$vector_nothrow@Usubscription@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@Usubscription@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N_K@Z"]}
 {"@id":"ASN1BEREncRemoveZeroBits","symbol_ids":["ASN1BEREncRemoveZeroBits"]}
+{"@id":"AssembleRegistryString","symbol_ids":["AssembleRegistryString"]}
 {"@id":"BasepRemotePrefetchSource","symbol_ids":["BasepRemotePrefetchSource"]}
 {"@id":"CM_Disconnect_Machine#1","symbol_ids":["CM_Disconnect_Machine"]}
 {"@id":"CM_Get_DevNode_Property_Keys_Ex","symbol_ids":["CM_Get_DevNode_Property_Keys_Ex"]}

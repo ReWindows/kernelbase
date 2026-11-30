@@ -27,6 +27,7 @@
 {"@id":"DwGetCustomAuthData","symbol_ids":["DwGetCustomAuthData"]}
 {"@id":"EqualRgn","symbol_ids":["EqualRgn"]}
 {"@id":"FWCreateHyperVPort0","symbol_ids":["FWCreateHyperVPort0","FWSetHyperVPort0"]}
+{"@id":"Feature_2780407098__private_IsEnabledDeviceUsage","symbol_ids":["Feature_2780407098__private_IsEnabledDeviceUsage"]}
 {"@id":"FormatMessageA","symbol_ids":["FormatMessageA"]}
 {"@id":"FwArrayErase","symbol_ids":["FwArrayErase"]}
 {"@id":"GetLogicalProcessorInformation","symbol_ids":["GetLogicalProcessorInformation"]}
