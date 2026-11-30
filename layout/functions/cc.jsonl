@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":778624,"/size":164,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846724,"/size":916,"@id":"?PathCchCanonicalizeA@@YAJPEAD_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":876620,"/size":440,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":989824,"/size":192,"@id":"AccessCheckByTypeResultList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780304,"/size":164,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848404,"/size":916,"@id":"?PathCchCanonicalizeA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":878300,"/size":440,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":991456,"/size":192,"@id":"AccessCheckByTypeResultList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155800,"/size":84,"@id":"Basep8BitStringToDynamicUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123996,"/size":628,"@id":"BasepGetVolumeNameFromReparsePoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450144,"/size":224,"@id":"CreateEventExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533904,"/size":112,"@id":"GetIntegratedDisplaySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188432,"/size":304,"@id":"GetLocaleInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423664,"/size":112,"@id":"PathCchFindExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1016272,"/size":256,"@id":"SetCommMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789976,"/size":136,"@id":"SetCurrentUserRegValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192624,"/size":560,"@id":"StrStrIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1018208,"/size":224,"@id":"TransmitCommChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061328,"/size":22,"@id":"UrlCombineW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743520,"/size":16,"@id":"WerRegisterAppLocalDump"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566967,"/size":21,"@id":"__imp_load_BasepReportFault"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563480,"/size":18,"@id":"__imp_load_DsFreeNgcKeyWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":875244,"/size":45,"@id":"wil::details::lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >::~lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452768,"/size":224,"@id":"CreateEventExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536384,"/size":112,"@id":"GetIntegratedDisplaySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188512,"/size":304,"@id":"GetLocaleInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426224,"/size":112,"@id":"PathCchFindExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1017904,"/size":256,"@id":"SetCommMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791656,"/size":136,"@id":"SetCurrentUserRegValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191056,"/size":560,"@id":"StrStrIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1019840,"/size":224,"@id":"TransmitCommChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1062960,"/size":22,"@id":"UrlCombineW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743088,"/size":16,"@id":"WerRegisterAppLocalDump"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569447,"/size":21,"@id":"__imp_load_BasepReportFault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565960,"/size":18,"@id":"__imp_load_DsFreeNgcKeyWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":876924,"/size":45,"@id":"wil::details::lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >::~lambda_call<<lambda_905606b90fb4cfc7eb42745b36097089> >"}

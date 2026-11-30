@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":571460,"/size":312,"@id":"?GetPackageStateKey@StateChangeNotification@@CAJ_NPEAPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228424,"/size":355,"@id":"?WerpRegisterMemoryBlockInternal@@YAJPEAXKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":896924,"/size":196,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478528,"/size":64,"@id":"AddAccessAllowedAceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425080,"/size":88,"@id":"BasepGetNtdllRtlUserFiberStartAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":866192,"/size":96,"@id":"DelayLoadFailureHookLookup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551392,"/size":64,"@id":"FreeGPOListInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574132,"/size":312,"@id":"?GetPackageStateKey@StateChangeNotification@@CAJ_NPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227560,"/size":355,"@id":"?WerpRegisterMemoryBlockInternal@@YAJPEAXKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":898604,"/size":196,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481008,"/size":64,"@id":"AddAccessAllowedAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427640,"/size":88,"@id":"BasepGetNtdllRtlUserFiberStartAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867872,"/size":96,"@id":"DelayLoadFailureHookLookup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553872,"/size":64,"@id":"FreeGPOListInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63632,"/size":140,"@id":"GetStateFolder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740080,"/size":96,"@id":"IsSyncForegroundPolicyRefresh"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499296,"/size":32,"@id":"MapGenericMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1000544,"/size":48,"@id":"MapUserPhysicalPages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1028876,"/size":172,"@id":"StringCbCopyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061840,"/size":19,"@id":"TdhGetPropertySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554328,"/size":296,"@id":"WerpGetRecoveryRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538960,"/size":5,"@id":"htonl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":937760,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_f889e8bdd24e6cca06d7007ad2fd0f0e> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739648,"/size":96,"@id":"IsSyncForegroundPolicyRefresh"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501776,"/size":32,"@id":"MapGenericMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1002176,"/size":48,"@id":"MapUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1030508,"/size":172,"@id":"StringCbCopyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063472,"/size":19,"@id":"TdhGetPropertySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556808,"/size":296,"@id":"WerpGetRecoveryRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541440,"/size":5,"@id":"htonl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":939392,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_f889e8bdd24e6cca06d7007ad2fd0f0e> >::NotifyFailure"}
