@@ -3763,6 +3763,14 @@ pub unsafe fn HvsiQueryUrlTrustedOnHost(p0: *mut ::core::ffi::c_void) -> i32 {
     f(p0)
 }
 
+/// Accessor | PDB Internal | ABI __cdecl | ?IsDriveAndNotIPv6@@YAHPEBG@Z
+pub unsafe fn IsDriveAndNotIPv6(p0: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x94a90);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(p0)
+}
+
 /// Accessor | PDB Internal | ABI __cdecl | ?GetAbsoluteAppContainerRegistryRootPath@@YAXPEAGK@Z
 pub unsafe fn GetAbsoluteAppContainerRegistryRootPath(p0: *mut ::core::ffi::c_void, p1: u32) -> () {
     let address = crate::resolve(0x94bf0);

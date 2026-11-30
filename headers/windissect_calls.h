@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1862879053U || rva >= image_size) return nullptr;
+if (live_timestamp != 2728015376U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "d549aad18678f83a393867f068b2fe737abf0f1b09bb6cc9e8f94be9a33dba63"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "bb26280dfdc12281396cc597c8bb67f430bde012ba5748ab62b7179f47f0edf9"; }
 
 // RVA 0x1CC4; ?CheckIfValidCall@PackagedCreateProcess@@CAJPEAXPEBGAEA_N@Z; PDB internal.
 [[nodiscard]] inline std::int32_t PackagedCreateProcess_CheckIfValidCall(void* p0, const void* p1, void* p2) {
@@ -3496,6 +3496,13 @@ inline void global_HotPlugSafeRemovalDriveNotificationW(void* p0, void* p1, cons
 
 // RVA 0x94A90; ?HvsiQueryUrlTrustedOnHost@@YAHPEBG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_HvsiQueryUrlTrustedOnHost(const void* p0) {
+    using Fn = std::int32_t (*)(const void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x94A90U)));
+    return target(p0);
+}
+
+// RVA 0x94A90; ?IsDriveAndNotIPv6@@YAHPEBG@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_IsDriveAndNotIPv6(const void* p0) {
     using Fn = std::int32_t (*)(const void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x94A90U)));
     return target(p0);
