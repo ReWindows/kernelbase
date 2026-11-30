@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":79792,"/size":202,"@id":"?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580240,"/size":7,"@id":"ApphelpCheckModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581984,"/size":7,"@id":"BCryptRemoveContextFunction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":983236,"/size":196,"@id":"BasepBaseCopyStreamStartActivity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":983252,"/size":196,"@id":"BasepBaseCopyStreamStartActivity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138688,"/size":1612,"@id":"BasepGetNamedObjectDirectoryForToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1301024,"/size":228,"@id":"BasepIoCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1301040,"/size":228,"@id":"BasepIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1467904,"/size":16,"@id":"CStdStubBuffer_QueryInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1302632,"/size":152,"@id":"CloseAllProcessHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1302648,"/size":152,"@id":"CloseAllProcessHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1452128,"/size":7,"@id":"CoQueryProxyBlanket"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1352800,"/size":29,"@id":"ConvertStringSidToSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1352816,"/size":29,"@id":"ConvertStringSidToSidA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664352,"/size":7,"@id":"CreateVssExamineWriterMetadataInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1396912,"/size":29,"@id":"DevObjSetClassProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631072,"/size":11,"@id":"DirFindEntry"}
@@ -35,17 +35,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":616928,"/size":16,"@id":"IsDeviceRegisteredWithManagement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585344,"/size":16,"@id":"JsSetIndexedPropertiesToExternalData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658656,"/size":7,"@id":"LegacyIAccessiblePattern_DoDefaultAction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":777225,"/size":32,"@id":"LoadResource$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":777241,"/size":32,"@id":"LoadResource$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590832,"/size":7,"@id":"Local_GetRecordsForLocalNameEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1505120,"/size":29,"@id":"MBToWCSEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1085504,"/size":320,"@id":"MinSortGetSortKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1047728,"/size":416,"@id":"OpenLocaleKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1148960,"/size":144,"@id":"OpenPackageInfoByFullNameForMachine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1085520,"/size":320,"@id":"MinSortGetSortKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1047744,"/size":416,"@id":"OpenLocaleKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1148976,"/size":144,"@id":"OpenPackageInfoByFullNameForMachine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1457856,"/size":7,"@id":"PolicyManager_GetDeviceLockPolicy_AlphanumericDevicePasswordRequired"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579856,"/size":7,"@id":"PowerInternalSetActiveScheme"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661568,"/size":19,"@id":"PropVariantToVariant"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342992,"/size":384,"@id":"RegSetKeySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1008752,"/size":208,"@id":"RemoveDirectoryFromAppW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1008768,"/size":208,"@id":"RemoveDirectoryFromAppW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1456960,"/size":7,"@id":"RetrievePdmPrinterConfigData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1467744,"/size":7,"@id":"RmAccessCheckOnSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649680,"/size":7,"@id":"RtlCalculateUtf16StringLengthFromLUtf8String"}
@@ -66,5 +66,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":595744,"/size":16,"@id":"glUniform1f"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1371344,"/size":29,"@id":"myLocalAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674592,"/size":16,"@id":"sqlite3_deserialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1213536,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_f159b0ff1914f7fe7538c3722644a39c> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1213552,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_f159b0ff1914f7fe7538c3722644a39c> >::NotifyFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662080,"/size":15,"@id":"wsprintfA"}

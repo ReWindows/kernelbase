@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":188280,"/size":72,"@id":"?IsDosDrive@@YAHPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1465184,"/size":16,"@id":"?PAL_CreateForegroundNotifier@Nfp@@YAJKPEAUIForegroundNotification@1@_NPEAPEAUIForegroundNotifier@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108516,"/size":437,"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1188416,"/size":48,"@id":"?__clone@?$__func@V<lambda_9a6078e406d4e3573af6aa9c2f697a76>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1188432,"/size":48,"@id":"?__clone@?$__func@V<lambda_9a6078e406d4e3573af6aa9c2f697a76>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1451296,"/size":7,"@id":"AddDemoAppLicense"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625568,"/size":4,"@id":"AlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1367616,"/size":29,"@id":"AuthzModifySids"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1374080,"/size":7,"@id":"ClipGetQueryResults"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1403968,"/size":48,"@id":"CreateDUIWrapperFromResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1452352,"/size":7,"@id":"CreateFileMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1117776,"/size":160,"@id":"CreateStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1117792,"/size":160,"@id":"CreateStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1427728,"/size":32,"@id":"D3DKMTMarkDeviceAsError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1399936,"/size":29,"@id":"DnsAllocateRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1407920,"/size":7,"@id":"DusmQueryBackgroundRestriction"}
@@ -36,14 +36,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":617680,"/size":16,"@id":"MFCreatePMPMediaSession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621232,"/size":16,"@id":"MFCreateSmartRemuxEngine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636704,"/size":7,"@id":"OneXCreateSupplicantPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1101760,"/size":128,"@id":"OpenPredefinedKeyForSpecialAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1101776,"/size":128,"@id":"OpenPredefinedKeyForSpecialAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1512768,"/size":7,"@id":"ParsePoomIdFromString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1462128,"/size":13,"@id":"PropVariantGetInt16Elem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621856,"/size":16,"@id":"RaCheckRpcAllowed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601424,"/size":7,"@id":"ReportFault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673200,"/size":7,"@id":"SCardConnectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652672,"/size":16,"@id":"SHGetValueGoodBootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1362320,"/size":29,"@id":"SaferiIsExecutableFileType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1362336,"/size":29,"@id":"SaferiIsExecutableFileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427312,"/size":168,"@id":"SetConsoleCtrlHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1471856,"/size":29,"@id":"SetupDiOpenDeviceInterfaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1478736,"/size":7,"@id":"ShellExecCmdLine"}

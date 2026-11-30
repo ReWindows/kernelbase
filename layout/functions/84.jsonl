@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1155844,"/size":216,"@id":"?Get@AppUriHandlerIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@AppUriHandler_NoThrow@234@AEAV6234@AEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1155860,"/size":216,"@id":"?Get@AppUriHandlerIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@AppUriHandler_NoThrow@234@AEAV6234@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506568,"/size":101,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1279832,"/size":860,"@id":"?TestUnlockData@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@QEAAXPEAUHTIPTEST__@@W4TestUnlockOptions@@PEBDAEAUTestInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1279848,"/size":860,"@id":"?TestUnlockData@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@QEAAXPEAUHTIPTEST__@@W4TestUnlockOptions@@PEBDAEAUTestInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119548,"/size":70,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1444560,"/size":29,"@id":"ASN1BERDecSXVal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1320884,"/size":80,"@id":"BasepGetConsoleHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1320900,"/size":80,"@id":"BasepGetConsoleHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1466272,"/size":17,"@id":"ClosePhonebookFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1394448,"/size":48,"@id":"DeviceCredentialMgrGetAuthenticationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1421440,"/size":48,"@id":"FaxGetCountryListA"}
@@ -13,9 +13,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1522864,"/size":29,"@id":"FtpGetFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1418352,"/size":7,"@id":"FwCopyRule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656320,"/size":11,"@id":"GetApplicationURL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1286064,"/size":96,"@id":"GetCachedSigningLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1286080,"/size":96,"@id":"GetCachedSigningLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1442896,"/size":7,"@id":"GetDefaultMessagingApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1330448,"/size":128,"@id":"GetDiskFreeSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1330464,"/size":128,"@id":"GetDiskFreeSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664016,"/size":16,"@id":"GetVirtualDiskPhysicalPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194280,"/size":1448,"@id":"GetVolumePathNameInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628736,"/size":7,"@id":"I_NetLogonGetAuthDataEx"}
@@ -32,7 +32,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1461856,"/size":7,"@id":"PSSetPropertyValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655872,"/size":7,"@id":"ParseURLA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655936,"/size":7,"@id":"PathCreateFromUrlW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1095680,"/size":80,"@id":"PathFindExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1095696,"/size":80,"@id":"PathFindExtensionA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1456768,"/size":7,"@id":"PeerGraphValidateDeferredRecords"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578128,"/size":7,"@id":"RegOpenCurrentUser#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578240,"/size":7,"@id":"RegQueryValueExA#1"}
@@ -46,7 +46,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":594864,"/size":4,"@id":"ShellStatusHostBegin"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658784,"/size":7,"@id":"UiaGetPropertyValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672240,"/size":7,"@id":"UrlCacheRetrieveEntryStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1016240,"/size":352,"@id":"UrlCreateFromPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1016256,"/size":352,"@id":"UrlCreateFromPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1511328,"/size":29,"@id":"VTagOutput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1538192,"/size":30,"@id":"WSAEnumProtocolsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1538624,"/size":30,"@id":"WSASendMsg"}

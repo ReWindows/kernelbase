@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":479744,"/size":4,"@id":"?PAL_BluetoothFindDeviceClose@Nfp@@YAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746676,"/size":104,"@id":"?wil_details_ArmFeatureUsageSubscriberFlushNotification@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1447776,"/size":29,"@id":"ASN1utctime_cmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1349888,"/size":32,"@id":"AcmMatchPluginExecute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778156,"/size":143,"@id":"BasepCopyAlternateDataStreams$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1349904,"/size":32,"@id":"AcmMatchPluginExecute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778172,"/size":143,"@id":"BasepCopyAlternateDataStreams$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587616,"/size":7,"@id":"CDLocateCheckSum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1029056,"/size":872,"@id":"CheckGroupPolicyEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1027952,"/size":128,"@id":"CloseIoRing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1029072,"/size":872,"@id":"CheckGroupPolicyEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1027968,"/size":128,"@id":"CloseIoRing"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1375616,"/size":32,"@id":"ClusterRegEnumValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1496096,"/size":29,"@id":"CreateWindowIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1390736,"/size":29,"@id":"CryptGetDefaultProviderW#1"}
@@ -24,16 +24,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":602928,"/size":7,"@id":"FwpmFilterGetById0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766656,"/size":16,"@id":"GetCurrentThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654320,"/size":4,"@id":"GetDaysForMonth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1348072,"/size":96,"@id":"GetLookasidePathMachine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1348088,"/size":96,"@id":"GetLookasidePathMachine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1474784,"/size":32,"@id":"GetProposedScaleFactorForWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1357904,"/size":29,"@id":"GetSidIdentifierAuthority#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1357920,"/size":29,"@id":"GetSidIdentifierAuthority#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605904,"/size":7,"@id":"HidP_TranslateUsagesToI8042ScanCodes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606224,"/size":7,"@id":"HttpDelegateRequest"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637296,"/size":7,"@id":"I_RpcReplyToClientWithStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611248,"/size":4,"@id":"ImageGetCertificateHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1409552,"/size":16,"@id":"IndexedDB_and_AppCache_BrowserQuota_DeleteWebsiteDatabases_with_AppCacheList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1492304,"/size":13,"@id":"IsDWORDProperty#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1214760,"/size":261,"@id":"IsTokenForChildAppContainer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1214776,"/size":261,"@id":"IsTokenForChildAppContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1504976,"/size":29,"@id":"LoadMenuW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615888,"/size":7,"@id":"LsaIAuditSamEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616656,"/size":7,"@id":"LsaISetSupplementalTokenInfo"}
@@ -42,10 +42,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":624896,"/size":7,"@id":"MsiAdvertiseProductExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656864,"/size":7,"@id":"NetConnectionEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384944,"/size":64,"@id":"PathIsFileSpecW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1240800,"/size":80,"@id":"PcwRemoveQueryItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1240816,"/size":80,"@id":"PcwRemoveQueryItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637216,"/size":16,"@id":"PdhLookupPerfNameByIndexW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1466816,"/size":16,"@id":"RIL_GetCallBarringStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":975392,"/size":80,"@id":"RefreshPolicyExInternal#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":975408,"/size":80,"@id":"RefreshPolicyExInternal#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642928,"/size":7,"@id":"RpcFreeAuthorizationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655104,"/size":4,"@id":"SHGetPathFromIDListW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1488192,"/size":16,"@id":"SebCreateContentPrefetchEvent"}
@@ -59,6 +59,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1538528,"/size":30,"@id":"WSARecvFrom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1540016,"/size":16,"@id":"WSDAddFirewallCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1544288,"/size":29,"@id":"WTSWaitSystemEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":978160,"/size":80,"@id":"ZombifyActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":978176,"/size":80,"@id":"ZombifyActCtx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596256,"/size":7,"@id":"`anonymous namespace'::IsoAddCreationDefinition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608512,"/size":32,"@id":"unorm2_getInstance"}

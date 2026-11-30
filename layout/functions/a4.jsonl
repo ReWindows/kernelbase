@@ -35,7 +35,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":615712,"/size":7,"@id":"NetRemoveServiceAccount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1537296,"/size":7,"@id":"NextIdentity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375984,"/size":308,"@id":"PathCommonPrefixW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1249296,"/size":264,"@id":"PerfpWildcardMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1249312,"/size":264,"@id":"PerfpWildcardMatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348880,"/size":220,"@id":"RegDeleteKeyExInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240272,"/size":592,"@id":"RegSetValueExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642304,"/size":16,"@id":"RpcAsyncAbortCall"}
@@ -50,7 +50,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":644016,"/size":12,"@id":"TracePrintfExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632400,"/size":7,"@id":"TrimDSNameBy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637936,"/size":5,"@id":"VariantToStringWithDefault"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1350400,"/size":7,"@id":"WriteStoreContentTypesProps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1350416,"/size":7,"@id":"WriteStoreContentTypesProps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666576,"/size":7,"@id":"WsAbortServiceHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":722590,"/size":142,"@id":"__imp_load_BasepSetFileEncryptionCompression"}
 {"/cfg_edges":[],"/instructions":[],"/rva":734845,"/size":139,"@id":"__imp_load_CompleteAppExecutionAliasProcessCreationEx"}

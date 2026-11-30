@@ -10,7 +10,7 @@
 {"@id":"AuthzInitializeResourceManager","symbol_ids":["AuthzInitializeResourceManager"]}
 {"@id":"BaseDllMapResourceIdW$filt$1","symbol_ids":["BaseDllMapResourceIdW$filt$1"]}
 {"@id":"BasepUnicodeToAnsi","symbol_ids":["BasepUnicodeToAnsi"]}
-{"@id":"BindNetworkInterfaceIdToAccountId","symbol_ids":["BindNetworkInterfaceIdToAccountId","Cab_ExtractOne","DmDisableTask","DmEnableTask","DmInvalidateAadDeviceToken","DmInvalidateAadUserToken","PeerGraphDelete","RegisterNotification","RestoreDownlevelAllUserStore","UnregisterNotification","ValidateNetworkAccountIdBinding","_DismApplyFfuImage"]}
+{"@id":"BindNetworkInterfaceIdToAccountId","symbol_ids":["BindNetworkInterfaceIdToAccountId","Cab_ExtractOne","DmDeleteTask","DmDisableTask","DmEnableTask","DmInvalidateAadDeviceToken","DmInvalidateAadUserToken","PeerGraphDelete","RegisterNotification","RestoreDownlevelAllUserStore","UnregisterNotification","ValidateNetworkAccountIdBinding","_DismApplyFfuImage"]}
 {"@id":"CSCUnpinFileW","symbol_ids":["CSCUnpinFileW"]}
 {"@id":"CharLowerBuffW","symbol_ids":["CharLowerBuffW","CharUpperBuffW","RemoveFileProtection","RemoveRegKeyProtection"]}
 {"@id":"CoInternetCreateExtension","symbol_ids":["CoInternetCreateExtension"]}

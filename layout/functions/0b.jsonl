@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":586640,"/size":4,"@id":"?MFGetPlatformFlags@@YAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660784,"/size":16,"@id":"?MapUriToBrowserEmulationState@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@HPEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11240,"/size":86,"@id":"?ReleaseTestHandle@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAAXAEAUStoredTestData@23@PEAUStoredProps@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1023176,"/size":144,"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1023192,"/size":144,"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656544,"/size":4,"@id":"AudioHIDProcessMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1340912,"/size":172,"@id":"BasepGetComputerNameExWRtlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1340928,"/size":172,"@id":"BasepGetComputerNameExWRtlAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1369520,"/size":16,"@id":"BfSetupFilterBatched"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1376432,"/size":29,"@id":"CreateClusterResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776150,"/size":159,"@id":"CreateHardLinkW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776166,"/size":159,"@id":"CreateHardLinkW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1399232,"/size":16,"@id":"DMProcessConfigXMLFiltered"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586016,"/size":4,"@id":"DSA_Sort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1403472,"/size":7,"@id":"DsrGetCurrentUserNgcProvisionStatus"}
@@ -20,7 +20,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":712752,"/size":52,"@id":"FreeGPOListInternalA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1418128,"/size":29,"@id":"FwCompareCSRule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604976,"/size":7,"@id":"GdipSetLineTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1261408,"/size":64,"@id":"GetConsoleAliasA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1261424,"/size":64,"@id":"GetConsoleAliasA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1369376,"/size":7,"@id":"GetDistanceOfClosestLanguageInList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1430368,"/size":29,"@id":"GetNearestColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606624,"/size":7,"@id":"HttpTerminate"}
@@ -54,6 +54,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":676336,"/size":7,"@id":"WinStationGetRestrictedLogonInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668496,"/size":7,"@id":"WsRemoveNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":723495,"/size":18,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768695,"/size":32,"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768711,"/size":32,"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729472,"/size":32,"@id":"api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767839,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767855,"/size":12,"@id":"memset"}

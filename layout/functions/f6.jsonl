@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":152144,"/size":124,"@id":"??$InitGlobalWithStorage@V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@AEAY0M@$$CBD@details@wil@@YAXW4WilInitializeCommand@1@PEAXAEAPEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@1@AEAY0M@$$CBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583312,"/size":32,"@id":"?CDPCreateUuid@@YA?AU_GUID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183924,"/size":238,"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1159004,"/size":256,"@id":"?GetPackageFromExtensionId@@YAJAEAVManager_NoThrow@Cache@StateRepository@@_JAEAVPackage_NoThrow@Entity@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1159020,"/size":256,"@id":"?GetPackageFromExtensionId@@YAJAEAVManager_NoThrow@Cache@StateRepository@@_JAEAVPackage_NoThrow@Entity@23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60852,"/size":226,"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":740920,"/size":192,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1489440,"/size":16,"@id":"?TpmCertGetFormattedUrl@@YAJPEAXIPEAEIPEAGPEAI232PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1236144,"/size":32,"@id":"?__move@?$__func@V<lambda_7c31f4b771a944a04be3eb69c7761320>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1236160,"/size":32,"@id":"?__move@?$__func@V<lambda_7c31f4b771a944a04be3eb69c7761320>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671408,"/size":4,"@id":"AppCacheFreeDownloadList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1297104,"/size":488,"@id":"BasepCreateBnoIsolationObjectDirectories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1297120,"/size":488,"@id":"BasepCreateBnoIsolationObjectDirectories"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1372224,"/size":7,"@id":"CASetCertTypeExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579072,"/size":7,"@id":"CM_MapCrToSpErr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1451776,"/size":16,"@id":"CoGetClassObject"}
@@ -33,7 +33,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1419296,"/size":29,"@id":"Isv4Orv6AddressesEmpty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598768,"/size":7,"@id":"JetAttachDatabaseA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703208,"/size":136,"@id":"LocalBaseRegUnLoadKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767344,"/size":4,"@id":"LsaIFree_LSA_FOREST_TRUST_INFORMATION"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767360,"/size":4,"@id":"LsaIFree_LSA_FOREST_TRUST_INFORMATION"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1529104,"/size":31,"@id":"NsiConnectToServer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1458048,"/size":15,"@id":"OpenFlipProducer#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1460224,"/size":16,"@id":"PSCreateItemStoresFromDelegate"}

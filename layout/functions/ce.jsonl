@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1114080,"/size":196,"@id":"<lambda_a700360d7b22b2e7dc2d78cf1c042e20>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1114096,"/size":196,"@id":"<lambda_a700360d7b22b2e7dc2d78cf1c042e20>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72380,"/size":163,"@id":"<lambda_d97ce2e2c158f14b0317a8cd394c3f54>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510092,"/size":40,"@id":"??_GCryptoProvider@Common@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1020316,"/size":36,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1021888,"/size":96,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1020332,"/size":36,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1021904,"/size":96,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1537040,"/size":16,"@id":"?WldpQueryWindowsLockdownMode@@YAJPEAW4WLDP_WINDOWS_LOCKDOWN_MODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1254328,"/size":230,"@id":"?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1254344,"/size":230,"@id":"?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484832,"/size":96,"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip@@@details@tip@@@std@@PEAX@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145216,"/size":96,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_RTL_SRWLOCK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1444224,"/size":29,"@id":"ASN1BERDecObjectIdentifier"}
@@ -18,7 +18,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1397568,"/size":16,"@id":"DismEnableFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1398688,"/size":7,"@id":"DmIsTaskScheduled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591824,"/size":4,"@id":"DnsFreeConfigStructure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1350208,"/size":7,"@id":"DownloadEmailBody"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1350224,"/size":7,"@id":"DownloadEmailBody"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1496768,"/size":29,"@id":"DragDetect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1497440,"/size":29,"@id":"EndPaint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605328,"/size":7,"@id":"EnterCriticalPolicySectionForUserEx"}
@@ -30,7 +30,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1512112,"/size":7,"@id":"GetUserTokenFromContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671648,"/size":7,"@id":"HttpPushEnable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1530688,"/size":32,"@id":"InstallPrinterDriverFromPackageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1365776,"/size":7,"@id":"IsPackageOnPreinstalledVolume"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1365792,"/size":7,"@id":"IsPackageOnPreinstalledVolume"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600208,"/size":7,"@id":"JetGetObjectInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616160,"/size":4,"@id":"LsaIFree_LSAPR_REFERENCED_DOMAIN_LIST"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577520,"/size":7,"@id":"LsaLookupSids2"}
@@ -52,7 +52,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1453776,"/size":7,"@id":"SafeArrayPutElement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634656,"/size":7,"@id":"SamOfflineQueryInformationAlias"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646736,"/size":7,"@id":"SampReplaceUserV1aFixed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1120496,"/size":48,"@id":"SaveStateRootFolderPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1120512,"/size":48,"@id":"SaveStateRootFolderPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1531696,"/size":17,"@id":"ServerLicensingFreePolicyInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1473344,"/size":29,"@id":"SetupInitDefaultQueueCallbackEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624864,"/size":4,"@id":"ShellSwitchWhenInteractiveReady"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1369888,"/size":32,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189768,"/size":56,"@id":"?IsSafe@@YAHGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795442,"/size":302,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795458,"/size":302,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436896,"/size":96,"@id":"AppPolicyGetMediaFoundationCodecLoading"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1328244,"/size":108,"@id":"BaseFindFirstDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1296340,"/size":148,"@id":"BasepConvertBnoIsolationAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1328260,"/size":108,"@id":"BaseFindFirstDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1296356,"/size":148,"@id":"BasepConvertBnoIsolationAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584832,"/size":7,"@id":"CM_Set_DevNode_Registry_PropertyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1391568,"/size":29,"@id":"CSCFindNextFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1370704,"/size":17,"@id":"CSPrintErrorLineFile2"}
@@ -21,7 +21,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":331296,"/size":208,"@id":"GetEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314088,"/size":304,"@id":"GetLegacyComposition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391488,"/size":560,"@id":"GetStringScripts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1189200,"/size":12,"@id":"GetSystemMetadataPathForPackageFamily"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1189216,"/size":12,"@id":"GetSystemMetadataPathForPackageFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508496,"/size":208,"@id":"GetSystemWow64Directory2W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1524336,"/size":29,"@id":"HttpAddRequestHeadersA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1439616,"/size":29,"@id":"ImmGetHotKey"}
@@ -38,11 +38,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1388576,"/size":48,"@id":"NgcDeleteContainerEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636768,"/size":7,"@id":"OneXIndicateSessionChange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1460384,"/size":11,"@id":"PSCreatePropertyStoreFromPropertySetStorage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1098560,"/size":192,"@id":"PathIsValidCharA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1099712,"/size":80,"@id":"PathStripPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1098576,"/size":192,"@id":"PathIsValidCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1099728,"/size":80,"@id":"PathStripPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471344,"/size":80,"@id":"PathStripPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1456304,"/size":7,"@id":"PeerGroupImportConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1243652,"/size":540,"@id":"PerfpAddQueryItemToStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1243668,"/size":540,"@id":"PerfpAddQueryItemToStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1466032,"/size":29,"@id":"QOSEnumerateFlows"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352304,"/size":96,"@id":"RegDeleteKeyValueW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643808,"/size":7,"@id":"RmJoinSession"}
@@ -57,7 +57,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1454992,"/size":7,"@id":"VariantChangeTypeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670800,"/size":7,"@id":"WICCreateImagingFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1533520,"/size":29,"@id":"WinStationGetCurrentSessionTerminalName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1267792,"/size":64,"@id":"WriteConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1267808,"/size":64,"@id":"WriteConsoleOutputAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667520,"/size":7,"@id":"WsGetErrorProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668352,"/size":7,"@id":"WsReadType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726763,"/size":18,"@id":"__imp_load_ProtectFileToIdentity"}

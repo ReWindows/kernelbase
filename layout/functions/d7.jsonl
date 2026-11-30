@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28484,"/size":76,"@id":"??_GStateContainer@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1203020,"/size":180,"@id":"?CreateCacheMapIfNeeded@Common@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1203036,"/size":180,"@id":"?CreateCacheMapIfNeeded@Common@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86816,"/size":198,"@id":"?GetByUserSid@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXW4CacheFlags@1234@AEAV1234@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605600,"/size":7,"@id":"?ProcessGroupPolicyCompletedInternal@@YAKPEAU_GUID@@_KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1364848,"/size":48,"@id":"?QueryAllTracesWDLOAD@@YAKPEAPEAU_EVENT_TRACE_PROPERTIES@@KPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1364864,"/size":48,"@id":"?QueryAllTracesWDLOAD@@YAKPEAPEAU_EVENT_TRACE_PROPERTIES@@KPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475164,"/size":23,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1128844,"/size":948,"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1128860,"/size":948,"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38308,"/size":104,"@id":"?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42104,"/size":132,"@id":"?WerpHeapCreate@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1444896,"/size":29,"@id":"ASN1BERDecZeroCharString"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1521152,"/size":29,"@id":"CommitUrlCacheEntryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665200,"/size":4,"@id":"ConstructPartialMsgVA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1426816,"/size":29,"@id":"CreateFontA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1346704,"/size":328,"@id":"CreateLookasidePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1346720,"/size":328,"@id":"CreateLookasidePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462288,"/size":48,"@id":"CreateThreadpoolCleanupGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587856,"/size":7,"@id":"CryptXmlEncode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39972,"/size":116,"@id":"DeepCopyString"}
@@ -26,7 +26,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1413408,"/size":7,"@id":"FwAnalyzeFirewallPolicyOnProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603712,"/size":7,"@id":"GdipDisposeImageAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630480,"/size":7,"@id":"GetConfigParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1031956,"/size":468,"@id":"GetConstructedLanguageName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1031972,"/size":468,"@id":"GetConstructedLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1524432,"/size":29,"@id":"HttpCheckDavComplianceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369680,"/size":48,"@id":"InitializeCriticalSectionAndSpinCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1504640,"/size":29,"@id":"LoadAcceleratorsW"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1276032,"/size":64,"@id":"??$_Uninitialized_move@PEAUTestIdentifierAndProps@details@tip@@U?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@std@@YAPEAUTestIdentifierAndProps@details@tip@@QEAU123@0PEAU123@AEAU?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1276048,"/size":64,"@id":"??$_Uninitialized_move@PEAUTestIdentifierAndProps@details@tip@@U?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@std@@YAPEAUTestIdentifierAndProps@details@tip@@QEAU123@0PEAU123@AEAU?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576496,"/size":16,"@id":"?CreateAuthBuffer@@YAJPEBG0PEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741304,"/size":84,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1135728,"/size":328,"@id":"?SetRoamingLastObservedChangeTime@StateSpace@@QEAAJPEBU_FILETIME@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1135744,"/size":328,"@id":"?SetRoamingLastObservedChangeTime@StateSpace@@QEAAJPEBU_FILETIME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1489584,"/size":16,"@id":"?TpmCertInstallEkCertInRegistry@@YAJPEAEI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1350032,"/size":7,"@id":"ADsEnumerateNext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1350544,"/size":29,"@id":"AccessCheck#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1350048,"/size":7,"@id":"ADsEnumerateNext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1350560,"/size":29,"@id":"AccessCheck#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580816,"/size":7,"@id":"AuthBrokerCreateClientContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1369632,"/size":16,"@id":"BiRtQueryBrokerEventId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1408832,"/size":7,"@id":"BufferedPaintClear"}
@@ -28,7 +28,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":313728,"/size":208,"@id":"GetMBDefaultComp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1502048,"/size":29,"@id":"GetPropW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161904,"/size":120,"@id":"GetUserDefaultLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1111600,"/size":48,"@id":"GetWsChangesEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1111616,"/size":48,"@id":"GetWsChangesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605840,"/size":7,"@id":"HidP_GetUsagesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1409472,"/size":16,"@id":"IERegisterXMLNS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1387104,"/size":29,"@id":"I_CryptGetDefaultCryptProv"}

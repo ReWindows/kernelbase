@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1193604,"/size":116,"@id":"??$IsStringProhibitedStartsWith@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1193620,"/size":116,"@id":"??$IsStringProhibitedStartsWith@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":763316,"/size":408,"@id":"??$ReportTestResult@$02$0EAAAAAAAAAAE@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609232,"/size":7,"@id":"?CoInternetGetBrowserUserAgentMode@@YAJPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51544,"/size":218,"@id":"?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z"}
@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":740048,"/size":216,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50056,"/size":104,"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88140,"/size":100,"@id":"?SetUserSid@User_NoThrow@Entity@Cache@StateRepository@@QEAAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1364160,"/size":7,"@id":"?WSDRemoveFirewallCheck@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1364176,"/size":7,"@id":"?WSDRemoveFirewallCheck@@YAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746780,"/size":52,"@id":"?wil_details_FeatureDescriptors_SkipPadding@@YAPEBUwil_details_FeatureDescriptor@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1446128,"/size":29,"@id":"ASN1DecAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":767072,"/size":7,"@id":"AddDeprovisionedPackageMarking"}
@@ -20,11 +20,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1384496,"/size":29,"@id":"CryptFindOIDInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589632,"/size":7,"@id":"DhcpCApiInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1416416,"/size":17,"@id":"FwMarshalledMetaDataInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1182640,"/size":304,"@id":"GetAppModelVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1182656,"/size":304,"@id":"GetAppModelVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1376624,"/size":32,"@id":"GetClusterInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631760,"/size":7,"@id":"GetConfigurationName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1519952,"/size":11,"@id":"GetSortedEndpointPairs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1317280,"/size":224,"@id":"GetThreadSelectedCpuSetMasks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1317296,"/size":224,"@id":"GetThreadSelectedCpuSetMasks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654032,"/size":4,"@id":"ILCreateFromPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1448480,"/size":29,"@id":"InternalGetChromaticAdaptationMatrixForDisplay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659312,"/size":4,"@id":"IsUSPropValPresent"}
@@ -33,10 +33,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":625296,"/size":7,"@id":"MsiOpenDatabaseW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1455120,"/size":16,"@id":"OmaDmEnumerateInitiationInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21536,"/size":416,"@id":"PathRelativePathToW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1240560,"/size":80,"@id":"PcwIsNotifierAlive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1240576,"/size":80,"@id":"PcwIsNotifierAlive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1466896,"/size":16,"@id":"RIL_GetPreferredOperatorList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1449392,"/size":7,"@id":"RatingCustomCrackData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1083988,"/size":128,"@id":"ResolveSortParadigm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1084004,"/size":128,"@id":"ResolveSortParadigm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643920,"/size":4,"@id":"RouterLogEventW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642624,"/size":7,"@id":"RpcBindingSetAuthInfoExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654576,"/size":16,"@id":"SHCoCreateInstance#1"}
@@ -50,7 +50,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1470176,"/size":29,"@id":"SetupDiEnumDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627744,"/size":7,"@id":"SslCreateClientAuthHash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437440,"/size":64,"@id":"StrCmpNCA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1001936,"/size":80,"@id":"StrCpyNXW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1001952,"/size":80,"@id":"StrCpyNXW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1515888,"/size":48,"@id":"VidMemReserveIoSpacePagesRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1517664,"/size":7,"@id":"WebSocketBeginClientHandshake"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678704,"/size":7,"@id":"WlanSetAutoConfigParameter"}
