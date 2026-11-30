@@ -55,6 +55,7 @@
 {"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation","symbol_ids":["TraceLoggingRegisterEx_EventRegister_EventSetInformation"]}
 {"@id":"WSAEnumNameSpaceProvidersW","symbol_ids":["WSAEnumNameSpaceProvidersW"]}
 {"@id":"WlanStartAP","symbol_ids":["WlanStartAP"]}
+{"@id":"WlanUtf8SsidToDisplayName","symbol_ids":["WlanUtf8SsidToDisplayName"]}
 {"@id":"WriteProcessMemory","symbol_ids":["WriteProcessMemory"]}
 {"@id":"_DismGetCurrentEdition","symbol_ids":["_DismGetCurrentEdition","_DismGetEffectiveSystemUILanguage","_DismGetInstallLanguage","_DismGetLastCBSSessionID","_DismGetTemplateString"]}
 {"@id":"cldap_openA","symbol_ids":["cldap_openA"]}

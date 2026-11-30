@@ -58,7 +58,7 @@
 {"@id":"WSCInstallNameSpace","symbol_ids":["WSCInstallNameSpace","WSCInstallNameSpace32"]}
 {"@id":"WerUIPromptUser","symbol_ids":["WerUIPromptUser","WerpPromptUser"]}
 {"@id":"WinStationFreeEXECENVDATAEX","symbol_ids":["WinStationFreeEXECENVDATAEX"]}
-{"@id":"WlanSsidToDisplayName","symbol_ids":["WlanSsidToDisplayName","WlanUtf8SsidToDisplayName"]}
+{"@id":"WlanSsidToDisplayName","symbol_ids":["WlanSsidToDisplayName"]}
 {"@id":"__imp_load_BasepAppXExtension","symbol_ids":["__imp_load_BasepAppXExtension"]}
 {"@id":"__imp_load_SRCacheContext_GetField_Binary","symbol_ids":["__imp_load_SRCacheContext_GetField_Binary"]}
 {"@id":"`anonymous namespace'::IsoPostMessageWithoutBuffer","symbol_ids":["`anonymous namespace'::IsoPostMessageWithoutBuffer"]}

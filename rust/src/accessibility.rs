@@ -57,7 +57,7 @@ pub unsafe fn Common_CryptoProvider_StartDigest(this: *mut Common_CryptoProvider
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_EProcessCreationTraceProvider@@UEAAPEAXI@Z
 pub unsafe fn ProcessCreationTraceProvider_vector_deleting_destructor(this: *mut ProcessCreationTraceProvider, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x10c0c0);
+    let address = crate::resolve(0x10c2b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProcessCreationTraceProvider, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -65,7 +65,7 @@ pub unsafe fn ProcessCreationTraceProvider_vector_deleting_destructor(this: *mut
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GProcessCreationTraceProvider@@UEAAPEAXI@Z
 pub unsafe fn ProcessCreationTraceProvider_scalar_deleting_destructor(this: *mut ProcessCreationTraceProvider, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x10c0c0);
+    let address = crate::resolve(0x10c2b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProcessCreationTraceProvider, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -73,7 +73,7 @@ pub unsafe fn ProcessCreationTraceProvider_scalar_deleting_destructor(this: *mut
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$AutoPtr@VCryptoProvider@Common@@$1??$AutoPtrDeallocate@VCryptoProvider@Common@@@2@YAXPEAV12@@Z@Common@@QEAA@XZ
 pub unsafe fn Common_AutoPtr_class_Common__CryptoProvider__void____cdecl_Common__AutoPtrDeallocate_class_Common__CryptoProvider______class_Common__CryptoProvider_AutoPtr_class_Common__CryptoProvider__void____cdecl_Common__AutoPtrDeallocate_class_Common__CryptoProvider______class_Common__CryptoProvider(this: *mut Common_AutoPtr_class_Common__CryptoProvider__void____cdecl_Common__AutoPtrDeallocate_class_Common__CryptoProvider______class_Common__CryptoProvider) -> () {
-    let address = crate::resolve(0x129424);
+    let address = crate::resolve(0x129614);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Common_AutoPtr_class_Common__CryptoProvider__void____cdecl_Common__AutoPtrDeallocate_class_Common__CryptoProvider______class_Common__CryptoProvider) -> () = ::core::mem::transmute(address);
     f(this)
