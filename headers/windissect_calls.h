@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3018187867U || rva >= image_size) return nullptr;
+if (live_timestamp != 3455881121U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "c09ad8e3a402576e10627e2b90e1e81b241a3d1fe90ee26c89327c8188311fe3"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "71dac4b38e5c9b8960f13c69f5a2a8527952fc559004daf8d688b729b6e14497"; }
 
 // RVA 0x3074; ?InternetGetPart@@YAJKPEAU_UrlParts@@PEAVShStrW@@K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InternetGetPart(std::uint32_t p0, void* p1, void* p2, std::uint32_t p3) {
@@ -4409,6 +4409,13 @@ inline void global_sqlite3_win32_write_debug(const void* p0, std::int32_t p1) {
     using Fn = std::uint32_t (*)();
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x11C8E0U)));
     return target();
+}
+
+// RVA 0x11C8E0; ?IsDriveAndNotIPv6@@YAHPEBG@Z; PE export.
+[[nodiscard]] inline std::int32_t global_IsDriveAndNotIPv6(const void* p0) {
+    using Fn = std::int32_t (*)(const void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x11C8E0U)));
+    return target(p0);
 }
 
 // RVA 0x11C8E0; ?IsLicensedComponentAC3_ENC@@YAHXZ; PE export.
