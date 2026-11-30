@@ -1,11 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":224028,"/size":449,"@id":"?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447856,"/size":64,"@id":"ChangeTimerQueueTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684224,"/size":112,"@id":"EnumCalendarInfoExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826752,"/size":15,"@id":"GdipCloneBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418784,"/size":128,"@id":"GetSystemAppDataKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825952,"/size":14,"@id":"GetTopFolders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224028,"/size":456,"@id":"?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447872,"/size":64,"@id":"ChangeTimerQueueTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684256,"/size":112,"@id":"EnumCalendarInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418800,"/size":128,"@id":"GetSystemAppDataKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62628,"/size":348,"@id":"NlsInitIsInteractiveUserProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393504,"/size":32,"@id":"RegDisablePredefinedCacheEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":777564,"/size":21,"@id":"ReservedForLocalUse::PackageListEntry::TraverseToNextPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103316,"/size":384,"@id":"UpdateNlsInfoCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":669936,"/size":16,"@id":"UrlIsOpaqueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393520,"/size":32,"@id":"RegDisablePredefinedCacheEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":669968,"/size":16,"@id":"UrlIsOpaqueW"}

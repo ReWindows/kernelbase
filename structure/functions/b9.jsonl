@@ -1,6 +1,6 @@
 {"@id":"??$AutoPtrDeallocate@VAppXMiniRepository@@@Common@@YAXPEAVAppXMiniRepository@@@Z","symbol_ids":["??$AutoPtrDeallocate@VAppXMiniRepository@@@Common@@YAXPEAVAppXMiniRepository@@@Z"]}
 {"@id":"?PathCchFindExtensionA@@YAJPEBD_KPEAPEBD@Z","symbol_ids":["?PathCchFindExtensionA@@YAJPEBD_KPEAPEBD@Z"]}
-{"@id":"?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAI@Z","symbol_ids":["?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAI@Z","ARI::DependencyMiniRepository::_DEPENDENCY_GRAPH::SizeAsPackageInfo"]}
+{"@id":"?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAI@Z","symbol_ids":["?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAI@Z"]}
 {"@id":"AltGetSystemDefaultUILanguage","symbol_ids":["AltGetSystemDefaultUILanguage"]}
 {"@id":"BasepMapModuleHandle","symbol_ids":["BasepMapModuleHandle"]}
 {"@id":"CreateThreadpoolWait","symbol_ids":["CreateThreadpoolWait"]}
@@ -9,11 +9,6 @@
 {"@id":"IsTransientLcid","symbol_ids":["IsTransientLcid"]}
 {"@id":"LoadCodePageAsDLL","symbol_ids":["LoadCodePageAsDLL"]}
 {"@id":"MapSAToRpcSA","symbol_ids":["MapSAToRpcSA"]}
-{"@id":"Netbios","symbol_ids":["Netbios"]}
-{"@id":"PropVariantToBooleanVectorAlloc","symbol_ids":["PropVariantToBooleanVectorAlloc","PropVariantToDoubleVectorAlloc","PropVariantToFileTimeVectorAlloc","PropVariantToInt16VectorAlloc","PropVariantToInt32VectorAlloc","PropVariantToInt64VectorAlloc","PropVariantToStringVectorAlloc","PropVariantToUInt16VectorAlloc","PropVariantToUInt32VectorAlloc","PropVariantToUInt64VectorAlloc","StgSerializePropVariant","VariantToBooleanArrayAlloc","VariantToDoubleArrayAlloc","VariantToInt16ArrayAlloc","VariantToInt32ArrayAlloc","VariantToInt64ArrayAlloc","VariantToStringArrayAlloc","VariantToUInt16ArrayAlloc","VariantToUInt32ArrayAlloc","VariantToUInt64ArrayAlloc"]}
 {"@id":"QueueUserAPC","symbol_ids":["QueueUserAPC"]}
 {"@id":"RegisterGPNotificationInternal","symbol_ids":["RegisterGPNotificationInternal"]}
-{"@id":"ToplScheduleMerge","symbol_ids":["ToplScheduleMerge"]}
-{"@id":"TransactNamedPipe$filt$0","symbol_ids":["TransactNamedPipe$filt$0"]}
-{"@id":"WebQueryHttpRequestOption","symbol_ids":["WebQueryHttpRequestOption","WebQueryProtocolOption","WebReceiveHttpResponseEntity","WebReceiveProtocolData"]}
 {"@id":"__tailMerge_ext_ms_win_kernel32_quirks_l1_1_1_dll","symbol_ids":["__tailMerge_ext_ms_win_kernel32_quirks_l1_1_1_dll"]}

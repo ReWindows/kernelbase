@@ -1,13 +1,11 @@
 {"@id":"?FindFirstFileW@Remover@?A0x53f96602@@SAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?FindFirstFileW@Remover@?A0x53f96602@@SAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?FormatArchitecture@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z","symbol_ids":["?FormatArchitecture@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z"]}
 {"@id":"?StringCchCatW@CommonHelper@@SA?BJPEAGIPEBG@Z","symbol_ids":["?StringCchCatW@CommonHelper@@SA?BJPEAGIPEBG@Z"]}
-{"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z","symbol_ids":["?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z","TrustLabelAceHelpers::VerifyTrustSidPresentOnFilesystemObject"]}
+{"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z","symbol_ids":["?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z"]}
 {"@id":"AddSIDToBoundaryDescriptor","symbol_ids":["AddSIDToBoundaryDescriptor"]}
-{"@id":"BSTR_UserUnmarshal","symbol_ids":["BSTR_UserUnmarshal","LPSAFEARRAY_Unmarshal","LPSAFEARRAY_UserUnmarshal"]}
 {"@id":"BasepRemoteFile","symbol_ids":["BasepRemoteFile"]}
 {"@id":"GetConstructedLocaleName","symbol_ids":["GetConstructedLocaleName"]}
 {"@id":"GetDynamicTimeZoneInformationCacheForYear","symbol_ids":["GetDynamicTimeZoneInformationCacheForYear"]}
 {"@id":"GetQueuedCompletionStatusEx","symbol_ids":["GetQueuedCompletionStatusEx"]}
-{"@id":"GlobalFree$fin$2","symbol_ids":["GlobalFree$fin$2"]}
 {"@id":"PerfpDuplicateString","symbol_ids":["PerfpDuplicateString"]}
 {"@id":"ULongLongAdd","symbol_ids":["ULongLongAdd"]}

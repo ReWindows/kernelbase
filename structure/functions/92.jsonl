@@ -1,13 +1,11 @@
-{"@id":"?FormatApplicationUserModelId@Internal@ARI@@YAJPEBG0PEAIPEAG@Z","symbol_ids":["?FormatApplicationUserModelId@Internal@ARI@@YAJPEBG0PEAIPEAG@Z","ARI::Internal::FormatApplicationUserModelId"]}
+{"@id":"?FormatApplicationUserModelId@Internal@ARI@@YAJPEBG0PEAIPEAG@Z","symbol_ids":["?FormatApplicationUserModelId@Internal@ARI@@YAJPEBG0PEAIPEAG@Z"]}
 {"@id":"?Free@ARI@@YAXPEAX@Z","symbol_ids":["?Free@ARI@@YAXPEAX@Z"]}
 {"@id":"?SetCapabilities@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z","symbol_ids":["?SetCapabilities@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z"]}
 {"@id":"BaseRegCreateMultipartKey","symbol_ids":["BaseRegCreateMultipartKey"]}
 {"@id":"BasepChecksum","symbol_ids":["BasepChecksum"]}
-{"@id":"BuildSecurityDescriptorW","symbol_ids":["BuildSecurityDescriptorW","CheckForHiberboot","ControlTraceW","GetEffectiveRightsFromAclW","GetExplicitEntriesFromAclW","GetInheritanceSourceW","GetNamedSecurityInfoW","GetSecurityInfo","InitiateShutdownW","SetEntriesInAclA","SetEntriesInAclW","SetNamedSecurityInfoA","SetNamedSecurityInfoW","SetSecurityInfo","TreeResetNamedSecurityInfoW","TreeSetNamedSecurityInfoW"]}
 {"@id":"FindFirstStreamW","symbol_ids":["FindFirstStreamW"]}
 {"@id":"SetFileAttributesW","symbol_ids":["SetFileAttributesW"]}
 {"@id":"UnsubscribeStateChangeNotification","symbol_ids":["UnsubscribeStateChangeNotification"]}
 {"@id":"UpdatePackageStatus","symbol_ids":["UpdatePackageStatus"]}
-{"@id":"UuidCreate","symbol_ids":["UuidCreate","UuidCreateSequential"]}
 {"@id":"WriteConsoleA","symbol_ids":["WriteConsoleA"]}
 {"@id":"__imp_load_DsGetDomainControllerInfoWWorker","symbol_ids":["__imp_load_DsGetDomainControllerInfoWWorker"]}

@@ -1,6 +1,5 @@
-{"@id":"?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z","ARI::Internal::GetSystemMetadataPathForPackageFamily"]}
+{"@id":"?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z"]}
 {"@id":"AddTimeZoneRule","symbol_ids":["AddTimeZoneRule"]}
-{"@id":"DirBind","symbol_ids":["DirBind","DirCompare","DirList"]}
 {"@id":"GetCalendarInfoWorker","symbol_ids":["GetCalendarInfoWorker"]}
 {"@id":"GetPackagePathOnVolume","symbol_ids":["GetPackagePathOnVolume"]}
 {"@id":"GetProcAddressForCaller","symbol_ids":["GetProcAddressForCaller"]}

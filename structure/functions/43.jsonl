@@ -1,12 +1,10 @@
-{"@id":"?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z","symbol_ids":["?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z","StateAtom::Create"]}
+{"@id":"?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z","symbol_ids":["?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z"]}
 {"@id":"CreateFileMappingFromApp","symbol_ids":["CreateFileMappingFromApp"]}
 {"@id":"CreateStateSubcontainer","symbol_ids":["CreateStateSubcontainer"]}
 {"@id":"GetFileTime","symbol_ids":["GetFileTime"]}
 {"@id":"GetProcessMemoryInfo","symbol_ids":["GetProcessMemoryInfo","K32GetProcessMemoryInfo"]}
-{"@id":"HostNameToPunycode","symbol_ids":["HostNameToPunycode"]}
 {"@id":"IS_DBCS_ENABLED","symbol_ids":["IS_DBCS_ENABLED"]}
 {"@id":"InternetTimeFromSystemTimeW","symbol_ids":["InternetTimeFromSystemTimeW"]}
-{"@id":"IsGlobalDeviceMap$fin$0","symbol_ids":["IsGlobalDeviceMap$fin$0"]}
 {"@id":"RegCopyTreeW","symbol_ids":["RegCopyTreeW"]}
 {"@id":"RemoveHandles","symbol_ids":["RemoveHandles"]}
 {"@id":"StrDupA","symbol_ids":["StrDupA"]}

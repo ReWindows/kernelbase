@@ -1,6 +1,5 @@
 {"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z","symbol_ids":["?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"]}
 {"@id":"BaseValidateFQDnsName","symbol_ids":["BaseValidateFQDnsName"]}
-{"@id":"CoAddRefServerProcess","symbol_ids":["CoAddRefServerProcess","GetVersionExW_WinBLUE","ImmGetGuideLineW","ShellReturnToWelcome","SwitchedGetFileVersionInfo_WinBLUE"]}
 {"@id":"EqualDomainSid","symbol_ids":["EqualDomainSid"]}
 {"@id":"FillConsoleOutput","symbol_ids":["FillConsoleOutput"]}
 {"@id":"FindSortHashNode","symbol_ids":["FindSortHashNode"]}
@@ -11,7 +10,6 @@
 {"@id":"RegUnLoadKeyW","symbol_ids":["RegUnLoadKeyW"]}
 {"@id":"SHRegEnumUSValueA","symbol_ids":["SHRegEnumUSValueA"]}
 {"@id":"SetConsoleScreenBufferInfoEx","symbol_ids":["SetConsoleScreenBufferInfoEx"]}
-{"@id":"WSAGetLastError","symbol_ids":["WSAGetLastError"]}
 {"@id":"__imp_load_BasepReleaseSxsCreateProcessUtilityStruct","symbol_ids":["__imp_load_BasepReleaseSxsCreateProcessUtilityStruct"]}
 {"@id":"__imp_load_FindActCtxSectionStringWWorker","symbol_ids":["__imp_load_FindActCtxSectionStringWWorker"]}
 {"@id":"api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA","symbol_ids":["api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA","api_ms_win_security_provider_ansi_l1_1_0_GetNamedSecurityInfoA","api_ms_win_security_provider_ansi_l1_1_0_SetEntriesInAclA","api_ms_win_security_provider_ansi_l1_1_0_SetNamedSecurityInfoA","api_ms_win_security_provider_l1_1_0_GetExplicitEntriesFromAclW","api_ms_win_security_provider_l1_1_0_GetNamedSecurityInfoW","api_ms_win_security_provider_l1_1_0_GetSecurityInfo","api_ms_win_security_provider_l1_1_0_SetEntriesInAclW","api_ms_win_security_provider_l1_1_0_SetNamedSecurityInfoW","api_ms_win_security_provider_l1_1_0_SetSecurityInfo"]}

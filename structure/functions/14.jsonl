@@ -1,14 +1,13 @@
-{"@id":"?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGH@Z","symbol_ids":["?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGH@Z","ARI::ProcessPackageGraphEntry::Attach"]}
+{"@id":"?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGH@Z","symbol_ids":["?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGH@Z"]}
 {"@id":"BasepCopyGetChunkInfo","symbol_ids":["BasepCopyGetChunkInfo"]}
 {"@id":"CopyOffloadUpdateCache","symbol_ids":["CopyOffloadUpdateCache"]}
 {"@id":"CreateLocaleHashNode","symbol_ids":["CreateLocaleHashNode"]}
 {"@id":"CreateTransientParentChain","symbol_ids":["CreateTransientParentChain"]}
-{"@id":"DeleteFiber$fin$0","symbol_ids":["DeleteFiber$fin$0"]}
 {"@id":"GetDirOfFile","symbol_ids":["GetDirOfFile"]}
 {"@id":"HasPolicyForegroundProcessingCompletedInternal","symbol_ids":["HasPolicyForegroundProcessingCompletedInternal"]}
 {"@id":"LocalFileTimeToFileTime","symbol_ids":["LocalFileTimeToFileTime"]}
-{"@id":"RasEntryDlgW","symbol_ids":["RasEntryDlgW"]}
 {"@id":"SHRegCreateUSKeyA","symbol_ids":["SHRegCreateUSKeyA"]}
+{"@id":"SetHandleCount","symbol_ids":["SetHandleCount"]}
 {"@id":"SetThreadErrorMode","symbol_ids":["SetThreadErrorMode"]}
 {"@id":"SizeofResource","symbol_ids":["SizeofResource"]}
 {"@id":"TestNameForScriptAndRegion","symbol_ids":["TestNameForScriptAndRegion"]}

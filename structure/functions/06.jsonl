@@ -1,7 +1,6 @@
 {"@id":"?FormatResourceId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z","symbol_ids":["?FormatResourceId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"]}
 {"@id":"BaseDllMapResourceIdA","symbol_ids":["BaseDllMapResourceIdA"]}
 {"@id":"BasepCsvCheckCopyChunkFile","symbol_ids":["BasepCsvCheckCopyChunkFile"]}
-{"@id":"CreateProcessInternalW$fin$2","symbol_ids":["CreateProcessInternalW$fin$2"]}
 {"@id":"GetCalendar","symbol_ids":["GetCalendar"]}
 {"@id":"GetConsoleInputExeNameA","symbol_ids":["GetConsoleInputExeNameA"]}
 {"@id":"GetCutOverTime","symbol_ids":["GetCutOverTime"]}

@@ -1,9 +1,8 @@
 {"@id":"?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z","symbol_ids":["?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z"]}
 {"@id":"?NotifyQuery@URL_STRING@@QEAAXXZ","symbol_ids":["?NotifyQuery@URL_STRING@@QEAAXXZ"]}
-{"@id":"?OpenAppContainerKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z","symbol_ids":["?OpenAppContainerKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z","AppContainerRegistration::OpenAppContainerKey"]}
-{"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","symbol_ids":["?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","StateContainer::ReadSetting"]}
+{"@id":"?OpenAppContainerKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z","symbol_ids":["?OpenAppContainerKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z"]}
+{"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","symbol_ids":["?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"]}
 {"@id":"?ResultFromHeapFree@@YAJPEAX@Z","symbol_ids":["?ResultFromHeapFree@@YAJPEAX@Z"]}
-{"@id":"EnumResourceNamesInternal$filt$1","symbol_ids":["EnumResourceNamesInternal$filt$1"]}
 {"@id":"FindFirstFreeAce","symbol_ids":["FindFirstFreeAce"]}
 {"@id":"FindNextVolumeW","symbol_ids":["FindNextVolumeW"]}
 {"@id":"GetCurrentPackageFamilyName","symbol_ids":["GetCurrentPackageFamilyName"]}
@@ -11,10 +10,7 @@
 {"@id":"GetModuleFileNameW","symbol_ids":["GetModuleFileNameW"]}
 {"@id":"GetSystemWow64Directory2A","symbol_ids":["GetSystemWow64Directory2A"]}
 {"@id":"IsValidCalendarType","symbol_ids":["IsValidCalendarType"]}
-{"@id":"MappingDoAction","symbol_ids":["MappingDoAction","MappingFreePropertyBag","MappingFreeServices","MappingGetServices","MappingRecognizeText"]}
 {"@id":"NlsProcessInitialize","symbol_ids":["NlsProcessInitialize"]}
 {"@id":"PathCchSkipRoot","symbol_ids":["PathCchSkipRoot"]}
 {"@id":"SetTokenInformation","symbol_ids":["SetTokenInformation"]}
 {"@id":"StateObjectListAdd","symbol_ids":["StateObjectListAdd"]}
-{"@id":"WSCGetApplicationCategory","symbol_ids":["WSCGetApplicationCategory","WSCGetProviderInfo","WSCGetProviderInfo32","WSCSetProviderInfo","WSCSetProviderInfo32"]}
-{"@id":"ualstrcpynW","symbol_ids":["ualstrcpynW"]}

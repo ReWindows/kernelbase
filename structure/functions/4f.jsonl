@@ -7,8 +7,6 @@
 {"@id":"PathCchAddBackslashEx","symbol_ids":["PathCchAddBackslashEx"]}
 {"@id":"PcwReadNotificationData","symbol_ids":["PcwReadNotificationData"]}
 {"@id":"PerfpNotifyAndCollect","symbol_ids":["PerfpNotifyAndCollect"]}
-{"@id":"SampAddDeltaTime","symbol_ids":["SampAddDeltaTime","SampIncrementNetlogonChangeLogSerialNumber"]}
 {"@id":"SystemTimeToTzSpecificLocalTime","symbol_ids":["SystemTimeToTzSpecificLocalTime"]}
 {"@id":"VerifyApplicationUserModelId","symbol_ids":["VerifyApplicationUserModelId"]}
 {"@id":"__report_securityfailure","symbol_ids":["__report_securityfailure"]}
-{"@id":"mciGetErrorStringW","symbol_ids":["mciGetErrorStringW"]}

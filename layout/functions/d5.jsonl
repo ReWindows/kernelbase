@@ -1,12 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":524346,"/size":27,"@id":"BasepCopyFileCallbackNew$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30080,"/size":280,"@id":"GetDynamicTimeZoneInformationEffectiveYears"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637984,"/size":128,"@id":"GetGPOListInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638016,"/size":128,"@id":"GetGPOListInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326112,"/size":300,"@id":"GetStringTypeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37952,"/size":160,"@id":"GetTimeZoneInformationForYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516128,"/size":10,"@id":"RegisterForNetworkChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435872,"/size":352,"@id":"SetPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781200,"/size":16,"@id":"StmDeinitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760128,"/size":16,"@id":"VerifyPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435888,"/size":352,"@id":"SetPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781264,"/size":16,"@id":"StmDeinitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760192,"/size":16,"@id":"VerifyPackageFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17132,"/size":268,"@id":"WriteRegistryFailureEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45872,"/size":368,"@id":"_OpenMuiStringCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833936,"/size":19,"@id":"midiOutOpen"}
