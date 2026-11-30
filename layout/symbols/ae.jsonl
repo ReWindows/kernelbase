@@ -86,7 +86,7 @@
 {"/rva":3420832,"/size":0,"/vaddr":6445871776,"@id":"??_C@_15PFJAKDKM@?$AAm?$PP?$LD@"}
 {"/rva":3440040,"/size":0,"/vaddr":6445890984,"@id":"??_C@_1BE@CKKDHEH@?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":2702992,"/size":0,"/vaddr":6445153936,"@id":"??_C@_1EE@BGDAGGJM@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAU?$AAs?$AAe?$AAr?$AA?2?$AAI?$AAn?$AAd@"}
-{"/rva":3457328,"/size":0,"/vaddr":6445908272,"@id":"??_C@_1FM@HBIDDIMP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
+{"/rva":3457536,"/size":0,"/vaddr":6445908480,"@id":"??_C@_1FM@HBIDDIMP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
 {"/rva":1250864,"/size":0,"/vaddr":6443701808,"@id":"??_GFeatureToggleTelemetry@details@wil@@UEAAPEAXI@Z"}
 {"/rva":1386072,"/size":160,"/vaddr":6443837016,"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"}
 {"/rva":1423828,"/size":296,"/vaddr":6443874772,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}

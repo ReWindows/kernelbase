@@ -176,7 +176,7 @@
 {"/rva":1613824,"/size":16,"/vaddr":6444064768,"@id":"_DismEnableDisableFeature"}
 {"/rva":1614080,"/size":16,"/vaddr":6444065024,"@id":"_DismGetStateFromCBSSessionID"}
 {"/rva":1613968,"/size":0,"/vaddr":6444064912,"@id":"_DismGetTargetCompositionEditions"}
-{"/rva":3457648,"/size":0,"/vaddr":6445908592,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":3457628,"/size":0,"/vaddr":6445908572,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":3636608,"/size":0,"/vaddr":6446087552,"@id":"__hmod__ext_ms_win_kernelbase_processthread_l1_1_0_dll"}
 {"/rva":2622160,"/size":0,"/vaddr":6445073104,"@id":"__imp_NtMapViewOfSectionEx"}
 {"/rva":2620016,"/size":0,"/vaddr":6445070960,"@id":"__imp_RtlExitUserThread"}

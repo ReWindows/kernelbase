@@ -73,7 +73,7 @@
 {"/rva":3316816,"/size":0,"/vaddr":6445767760,"@id":"??_C@_0CB@OOKMBPLK@StringToOpenPortOrAuthAppAddres@"}
 {"/rva":2936216,"/size":0,"/vaddr":6445387160,"@id":"??_C@_0CD@NEKGJKOH@ext?9ms?9win?9security?9cfl?9l1?91?91?4@"}
 {"/rva":2941176,"/size":0,"/vaddr":6445392120,"@id":"??_C@_0CE@CBCCLIBI@ext?9ms?9win?9casting?9shell?9l1?91?90@"}
-{"/rva":3382768,"/size":0,"/vaddr":6445833712,"@id":"??_C@_0CE@CPBPFGKP@D3DKMTOpenAdapterFromGdiDisplay@"}
+{"/rva":3382688,"/size":0,"/vaddr":6445833632,"@id":"??_C@_0CE@CPBPFGKP@D3DKMTOpenAdapterFromGdiDisplay@"}
 {"/rva":3338896,"/size":0,"/vaddr":6445789840,"@id":"??_C@_0CE@FGHBAJJN@SampAllocateNextCurrentRidFromI@"}
 {"/rva":2943256,"/size":0,"/vaddr":6445394200,"@id":"??_C@_0CF@JIKMIBCL@ext?9ms?9win?9uxtheme?9themes?9l1?91?9@"}
 {"/rva":2795096,"/size":0,"/vaddr":6445246040,"@id":"??_C@_0CF@JMACGEIL@GetXboxWirelessNetworkInterface@"}

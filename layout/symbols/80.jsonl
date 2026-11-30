@@ -229,7 +229,7 @@
 {"/rva":1913552,"/size":0,"/vaddr":6444364496,"@id":"c_PmapEntries_api_ms_win_shcore_scaling_l1_1_2"}
 {"/rva":1931456,"/size":0,"/vaddr":6444382400,"@id":"c_PmapEntries_ext_ms_onecore_appmodel_staterepository_internal_l1_1_5"}
 {"/rva":1983648,"/size":0,"/vaddr":6444434592,"@id":"c_PmapEntries_ext_ms_win_desktopappx_l1_1_3"}
-{"/rva":2613056,"/size":0,"/vaddr":6445064000,"@id":"c_PmapEntries_ext_ms_win_dx_d3dkmt_gdi_l1_1_0"}
+{"/rva":2613104,"/size":0,"/vaddr":6445064048,"@id":"c_PmapEntries_ext_ms_win_dx_d3dkmt_gdi_l1_1_0"}
 {"/rva":1996672,"/size":0,"/vaddr":6444447616,"@id":"c_PmapEntries_ext_ms_win_edputil_policy_l1_1_2"}
 {"/rva":2194112,"/size":0,"/vaddr":6444645056,"@id":"c_PmapEntries_ext_ms_win_shell_browsersettingsync_l1_1_0"}
 {"/rva":2372032,"/size":0,"/vaddr":6444822976,"@id":"c_PmapEntries_tapi32"}

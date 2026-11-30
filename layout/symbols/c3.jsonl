@@ -196,7 +196,7 @@
 {"/rva":2618064,"/size":0,"/vaddr":6445069008,"@id":"__imp_TpSetTimer"}
 {"/rva":2618976,"/size":0,"/vaddr":6445069920,"@id":"__imp_ZwOpenKey"}
 {"/rva":741632,"/size":18,"/vaddr":6443192576,"@id":"__imp_load_BasepFreeAppCompatData"}
-{"/rva":3457656,"/size":0,"/vaddr":6445908600,"@id":"__real@4039666666666666"}
+{"/rva":3457648,"/size":0,"/vaddr":6445908592,"@id":"__real@4039666666666666"}
 {"/rva":738224,"/size":0,"/vaddr":6443189168,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetPackagePathOnVolume"}
 {"/rva":738224,"/size":0,"/vaddr":6443189168,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_4_GetCurrentPackageApplicationResourcesContext"}
 {"/rva":738224,"/size":0,"/vaddr":6443189168,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_4_RemovePackageStatusForUser"}

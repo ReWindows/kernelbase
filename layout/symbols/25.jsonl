@@ -301,7 +301,7 @@
 {"/rva":738336,"/size":0,"/vaddr":6443189280,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_EndBufferedPaint"}
 {"/rva":738336,"/size":0,"/vaddr":6443189280,"@id":"ext_ms_win_uxtheme_themes_l1_1_3_BufferedPaintUnInit"}
 {"/rva":1766128,"/size":0,"/vaddr":6444217072,"@id":"g_SbModuleTable_KernelBase"}
-{"/rva":3457652,"/size":0,"/vaddr":6445908596,"@id":"g_ulDelayLoad_Win32Error"}
+{"/rva":3457640,"/size":0,"/vaddr":6445908584,"@id":"g_ulDelayLoad_Win32Error"}
 {"/rva":3648824,"/size":0,"/vaddr":6446099768,"@id":"g_wil_details_apiGetFeatureVariant"}
 {"/procedure_size":7,"/rva":681376,"/size":7,"/vaddr":6443132320,"@id":"ldap_searchA"}
 {"/rva":3764352,"/size":0,"/vaddr":6446215296,"@id":"ext-ms-onecore-appmodel-deployment-internal-l1-1-0_NULL_THUNK_DATA_DLA"}
