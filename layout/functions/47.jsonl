@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213556,"/size":142,"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739364,"/size":252,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810656,"/size":112,"@id":"DebugActiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739044,"/size":252,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810352,"/size":112,"@id":"DebugActiveProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339328,"/size":128,"@id":"GetModuleHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246656,"/size":40,"@id":"GetPackagePathByFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164560,"/size":208,"@id":"OpenFileMappingW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730320,"/size":48,"@id":"ReadConsoleOutputW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686636,"/size":2772,"@id":"SetLocaleInfoHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730000,"/size":48,"@id":"ReadConsoleOutputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686316,"/size":2772,"@id":"SetLocaleInfoHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348144,"/size":240,"@id":"VerLanguageNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503776,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502000,"/size":32,"@id":"_purecall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503504,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501728,"/size":32,"@id":"_purecall"}
