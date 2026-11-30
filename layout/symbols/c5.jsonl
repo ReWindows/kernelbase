@@ -4,7 +4,7 @@
 {"/rva":2166128,"/size":0,"/vaddr":6444617072,"@id":"??_C@_0BA@JPMNJMJH@NdrMesTypeFree2?$AA@"}
 {"/rva":1846632,"/size":0,"/vaddr":6444297576,"@id":"??_C@_0BB@FGAPBABE@NtGdiRectVisible?$AA@"}
 {"/rva":2009712,"/size":0,"/vaddr":6444460656,"@id":"??_C@_0BC@ENMGPEIH@CertCreateContext?$AA@"}
-{"/rva":1788872,"/size":0,"/vaddr":6444239816,"@id":"??_C@_0BC@HGJCLED@AccessCheckByType?$AA@"}
+{"/rva":1788808,"/size":0,"/vaddr":6444239752,"@id":"??_C@_0BC@HGJCLED@AccessCheckByType?$AA@"}
 {"/rva":2094368,"/size":0,"/vaddr":6444545312,"@id":"??_C@_0BC@JKBBHAPJ@MFUnlockWorkQueue?$AA@"}
 {"/rva":2065520,"/size":0,"/vaddr":6444516464,"@id":"??_C@_0BC@NJPOIGKN@GetCharABCWidthsW?$AA@"}
 {"/rva":1985736,"/size":0,"/vaddr":6444436680,"@id":"??_C@_0BC@OGMOAKLG@AuthziSourceAudit?$AA@"}
@@ -182,11 +182,11 @@
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_PathMakeSystemFolderW"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_SHCreateShellItemArrayFromShellItem"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_storage_exports_internal_l1_1_0_DetermineFolderDestinationParentAppID"}
-{"/rva":1457240,"/size":0,"/vaddr":6443908184,"@id":"c_Omap_d2d1"}
+{"/rva":1457224,"/size":0,"/vaddr":6443908168,"@id":"c_Omap_d2d1"}
 {"/rva":1202736,"/size":0,"/vaddr":6443653680,"@id":"c_Omap_ext_ms_win_appcompat_apphelp_l1_1_1"}
 {"/rva":1239424,"/size":0,"/vaddr":6443690368,"@id":"c_Omap_ext_ms_win_dwmapi_ext_l1_1_2"}
-{"/rva":1342368,"/size":0,"/vaddr":6443793312,"@id":"c_Pmap_ext_ms_win_ntuser_powermanagement_l1_1_0"}
-{"/rva":1452696,"/size":0,"/vaddr":6443903640,"@id":"c_Pmap_regapi"}
+{"/rva":1342352,"/size":0,"/vaddr":6443793296,"@id":"c_Pmap_ext_ms_win_ntuser_powermanagement_l1_1_0"}
+{"/rva":1452680,"/size":0,"/vaddr":6443903624,"@id":"c_Pmap_regapi"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_hnetcfg_l1_1_0_HNetCfgGetDhcpScopeAddress"}
 {"/rva":565136,"/size":0,"/vaddr":6443016080,"@id":"ext_ms_win_advapi32_lsa_l1_1_2_LsaQueryDomainInformationPolicy"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioCloseFramework"}

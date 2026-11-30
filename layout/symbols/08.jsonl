@@ -50,7 +50,7 @@
 {"/rva":2183752,"/size":0,"/vaddr":6444634696,"@id":"??_C@_0CB@FIMNMBG@SetupInstallFilesFromInfSectionW@"}
 {"/rva":1798968,"/size":0,"/vaddr":6444249912,"@id":"??_C@_0CB@MPENJJKJ@SHCreateScopeItemFromKnownFolder@"}
 {"/rva":2009000,"/size":0,"/vaddr":6444459944,"@id":"??_C@_0CC@LPOHJFGK@CertGetCertificateContextPropert@"}
-{"/rva":1897736,"/size":0,"/vaddr":6444348680,"@id":"??_C@_0CD@BFEMGFDN@XamlControlsGetDatePickerSelecti@"}
+{"/rva":1897704,"/size":0,"/vaddr":6444348648,"@id":"??_C@_0CD@BFEMGFDN@XamlControlsGetDatePickerSelecti@"}
 {"/rva":2086472,"/size":0,"/vaddr":6444537416,"@id":"??_C@_0CD@BLNPJPIF@I_DsUpdateReadOnlyServerDnsRecor@"}
 {"/rva":2274304,"/size":0,"/vaddr":6444725248,"@id":"??_C@_0CD@IGLEEOFJ@WlanPrivateGetAvailableNetworkLi@"}
 {"/rva":1951256,"/size":0,"/vaddr":6444402200,"@id":"??_C@_0CE@JLNILHIC@ext?9ms?9win?9gaming?9xinput?9l1?91?90?4@"}
@@ -179,10 +179,10 @@
 {"/rva":1221056,"/size":0,"/vaddr":6443672000,"@id":"c_Pmap_ext_ms_win_com_ole32_l1_1_0"}
 {"/rva":1228336,"/size":0,"/vaddr":6443679280,"@id":"c_Pmap_ext_ms_win_core_psm_service_l1_1_3"}
 {"/rva":1230000,"/size":0,"/vaddr":6443680944,"@id":"c_Pmap_ext_ms_win_core_resourcepolicyserver_l1_1_0"}
-{"/rva":1359040,"/size":0,"/vaddr":6443809984,"@id":"c_Pmap_ext_ms_win_oleacc_l1_1_1"}
-{"/rva":1381696,"/size":0,"/vaddr":6443832640,"@id":"c_Pmap_ext_ms_win_session_candidateaccountmgr_l1_1_0"}
-{"/rva":1453800,"/size":0,"/vaddr":6443904744,"@id":"c_Pmap_ngckeyenum"}
-{"/rva":1452952,"/size":0,"/vaddr":6443903896,"@id":"c_Pmap_printui"}
+{"/rva":1359024,"/size":0,"/vaddr":6443809968,"@id":"c_Pmap_ext_ms_win_oleacc_l1_1_1"}
+{"/rva":1381680,"/size":0,"/vaddr":6443832624,"@id":"c_Pmap_ext_ms_win_session_candidateaccountmgr_l1_1_0"}
+{"/rva":1453784,"/size":0,"/vaddr":6443904728,"@id":"c_Pmap_ngckeyenum"}
+{"/rva":1452936,"/size":0,"/vaddr":6443903880,"@id":"c_Pmap_printui"}
 {"/rva":529552,"/size":0,"/vaddr":6442980496,"@id":"eglCreateDeviceANGLE"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_RegisterResumingTaskCallback"}
 {"/rva":564608,"/size":0,"/vaddr":6443015552,"@id":"ext_ms_onecore_appmodel_plm_l1_1_1_PlmGetHostIdForDynamicProcess"}

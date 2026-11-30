@@ -193,7 +193,7 @@
 {"/rva":1195840,"/size":0,"/vaddr":6443646784,"@id":"c_PmapEntries_ext_ms_onecore_appmodel_emclient_l1_1_0"}
 {"/rva":1226688,"/size":0,"/vaddr":6443677632,"@id":"c_PmapEntries_ext_ms_win_compositor_hosting_l1_1_1"}
 {"/rva":1230256,"/size":0,"/vaddr":6443681200,"@id":"c_PmapEntries_ext_ms_win_core_storelicensing_l1_2_0"}
-{"/rva":1325312,"/size":0,"/vaddr":6443776256,"@id":"c_PmapEntries_ext_ms_win_networking_mpssvc_l1_1_0"}
+{"/rva":1325296,"/size":0,"/vaddr":6443776240,"@id":"c_PmapEntries_ext_ms_win_networking_mpssvc_l1_1_0"}
 {"/rva":1122752,"/size":0,"/vaddr":6443573696,"@id":"c_Pmap_api_ms_win_core_psm_info_l1_1_0"}
 {"/rva":1168576,"/size":0,"/vaddr":6443619520,"@id":"c_Pmap_api_ms_win_rtcore_ole32_clipboard_l1_1_0"}
 {"/rva":1206080,"/size":0,"/vaddr":6443657024,"@id":"c_Pmap_ext_ms_win_appmodel_deploymentvolumes_l1_1_1"}

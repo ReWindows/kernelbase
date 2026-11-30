@@ -200,11 +200,11 @@
 {"/rva":1226912,"/size":0,"/vaddr":6443677856,"@id":"c_PmapEntries_ext_ms_win_core_app_package_registration_l1_1_1"}
 {"/rva":1230128,"/size":0,"/vaddr":6443681072,"@id":"c_PmapEntries_ext_ms_win_core_stateseparationext_l1_1_0"}
 {"/rva":1230432,"/size":0,"/vaddr":6443681376,"@id":"c_PmapEntries_ext_ms_win_core_winrt_remote_l1_1_0"}
-{"/rva":1377136,"/size":0,"/vaddr":6443828080,"@id":"c_PmapEntries_ext_ms_win_security_winscard_l1_1_0"}
+{"/rva":1377120,"/size":0,"/vaddr":6443828064,"@id":"c_PmapEntries_ext_ms_win_security_winscard_l1_1_0"}
 {"/rva":1590640,"/size":0,"/vaddr":6444041584,"@id":"c_PmapEntries_policymanagerprecheck"}
-{"/rva":1374752,"/size":0,"/vaddr":6443825696,"@id":"c_Pmap_ext_ms_win_security_credui_internal_l1_1_0"}
-{"/rva":1387312,"/size":0,"/vaddr":6443838256,"@id":"c_Pmap_ext_ms_win_setupapi_logging_l1_1_0"}
-{"/rva":1391104,"/size":0,"/vaddr":6443842048,"@id":"c_Pmap_ext_ms_win_shell_ntshrui_l1_1_0"}
+{"/rva":1374736,"/size":0,"/vaddr":6443825680,"@id":"c_Pmap_ext_ms_win_security_credui_internal_l1_1_0"}
+{"/rva":1387296,"/size":0,"/vaddr":6443838240,"@id":"c_Pmap_ext_ms_win_setupapi_logging_l1_1_0"}
+{"/rva":1391088,"/size":0,"/vaddr":6443842032,"@id":"c_Pmap_ext_ms_win_shell_ntshrui_l1_1_0"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_registry_l1_1_0_SafeBaseRegGetKeySecurity"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_IsProvisioningAllowed"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothGATTRegisterEvent"}

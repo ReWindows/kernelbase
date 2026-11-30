@@ -171,8 +171,8 @@
 {"/rva":1125600,"/size":0,"/vaddr":6443576544,"@id":"c_Pmap_api_ms_win_core_rtlsupport_l1_1_0"}
 {"/rva":1178768,"/size":0,"/vaddr":6443629712,"@id":"c_Pmap_api_ms_win_security_lsalookup_l1_1_0"}
 {"/rva":1303888,"/size":0,"/vaddr":6443754832,"@id":"c_Pmap_ext_ms_win_gui_dui70_l1_1_0"}
-{"/rva":1328464,"/size":0,"/vaddr":6443779408,"@id":"c_Pmap_ext_ms_win_ntuser_chartranslation_l1_1_0"}
-{"/rva":1336736,"/size":0,"/vaddr":6443787680,"@id":"c_Pmap_ext_ms_win_ntuser_message_l1_1_0"}
+{"/rva":1328448,"/size":0,"/vaddr":6443779392,"@id":"c_Pmap_ext_ms_win_ntuser_chartranslation_l1_1_0"}
+{"/rva":1336720,"/size":0,"/vaddr":6443787664,"@id":"c_Pmap_ext_ms_win_ntuser_message_l1_1_0"}
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"ext_ms_win_advapi32_shutdown_l1_1_0_CheckForHiberboot"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioSetProperty"}
 {"/rva":564288,"/size":0,"/vaddr":6443015232,"@id":"ext_ms_win_core_psm_service_l1_1_2_PsmInitializeServiceExtension"}

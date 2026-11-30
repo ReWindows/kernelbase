@@ -167,14 +167,14 @@
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_security_base_l1_2_2_SetKernelObjectSecurity"}
 {"/rva":564608,"/size":0,"/vaddr":6443015552,"@id":"api_ms_win_security_capability_l1_1_1_CapabilityCheckForSingleSessionSku"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_FDSA_Initialize"}
-{"/rva":1458120,"/size":0,"/vaddr":6443909064,"@id":"c_Omap_bootux"}
+{"/rva":1458104,"/size":0,"/vaddr":6443909048,"@id":"c_Omap_bootux"}
 {"/rva":1151360,"/size":0,"/vaddr":6443602304,"@id":"c_PmapEntries_api_ms_win_gaming_tcui_l1_1_0"}
 {"/rva":1210576,"/size":0,"/vaddr":6443661520,"@id":"c_PmapEntries_ext_ms_win_biometrics_winbio_core_l1_1_1"}
 {"/rva":1228352,"/size":0,"/vaddr":6443679296,"@id":"c_PmapEntries_ext_ms_win_core_psm_service_l1_1_4"}
-{"/rva":1359472,"/size":0,"/vaddr":6443810416,"@id":"c_PmapEntries_ext_ms_win_pinenrollment_enrollment_l1_1_2"}
-{"/rva":1375504,"/size":0,"/vaddr":6443826448,"@id":"c_PmapEntries_ext_ms_win_security_efs_l1_1_0"}
+{"/rva":1359456,"/size":0,"/vaddr":6443810400,"@id":"c_PmapEntries_ext_ms_win_pinenrollment_enrollment_l1_1_2"}
+{"/rva":1375488,"/size":0,"/vaddr":6443826432,"@id":"c_PmapEntries_ext_ms_win_security_efs_l1_1_0"}
 {"/rva":1109520,"/size":0,"/vaddr":6443560464,"@id":"c_Pmap_api_ms_win_core_featurestaging_l1_1_1"}
-{"/rva":1457816,"/size":0,"/vaddr":6443908760,"@id":"c_Pmap_certpoleng"}
+{"/rva":1457800,"/size":0,"/vaddr":6443908744,"@id":"c_Pmap_certpoleng"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_hnetcfg_l1_1_0_HNetCfgSetDhcpScopeAddress"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_registry_l1_1_1_BaseRegDeleteKeyEx"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_safer_l1_1_0_SaferiSearchMatchingHashRules"}
@@ -232,7 +232,7 @@
 {"/rva":522640,"/size":0,"/vaddr":6442973584,"@id":"glVertexAttrib1f"}
 {"/rva":2517512,"/size":0,"/vaddr":6444968456,"@id":"gpOEMCPHashN"}
 {"/procedure_size":15,"/rva":537792,"/size":15,"/vaddr":6442988736,"@id":"ldap_search_stW"}
-{"/rva":1413528,"/size":0,"/vaddr":6443864472,"@id":"sCurrency"}
+{"/rva":1413512,"/size":0,"/vaddr":6443864456,"@id":"sCurrency"}
 {"/rva":529552,"/size":0,"/vaddr":6442980496,"@id":"sqlite3_finalize"}
 {"/rva":529552,"/size":0,"/vaddr":6442980496,"@id":"sqlite3_value_type"}
 {"/rva":534272,"/size":16,"/vaddr":6442985216,"@id":"ubrk_previous"}

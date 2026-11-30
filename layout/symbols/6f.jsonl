@@ -32,7 +32,7 @@
 {"/rva":2171712,"/size":0,"/vaddr":6444622656,"@id":"??_C@_0BJ@FKLJAFAL@SamrLookupNamesInDomain2?$AA@"}
 {"/rva":2106912,"/size":0,"/vaddr":6444557856,"@id":"??_C@_0BJ@KBGDDOMI@WcsEnumColorProfilesSize?$AA@"}
 {"/rva":2160752,"/size":0,"/vaddr":6444611696,"@id":"??_C@_0BJ@MAKMEFFP@HamTerminateActivityHost?$AA@"}
-{"/rva":1789096,"/size":0,"/vaddr":6444240040,"@id":"??_C@_0BJ@NJPJHOMD@AddAccessDeniedObjectAce?$AA@"}
+{"/rva":1789032,"/size":0,"/vaddr":6444239976,"@id":"??_C@_0BJ@NJPJHOMD@AddAccessDeniedObjectAce?$AA@"}
 {"/rva":1810752,"/size":0,"/vaddr":6444261696,"@id":"??_C@_0BK@ENADNBKM@IsMmeServiceStopSupported?$AA@"}
 {"/rva":2001568,"/size":0,"/vaddr":6444452512,"@id":"??_C@_0BK@HIIDJEKB@ComPlusEnableRemoteAccess?$AA@"}
 {"/rva":2292120,"/size":0,"/vaddr":6444743064,"@id":"??_C@_0BL@GECPKABA@GetSecurityDescriptorGroup?$AA@"}
@@ -179,12 +179,12 @@
 {"/rva":1187168,"/size":0,"/vaddr":6443638112,"@id":"c_PmapEntries_api_ms_win_shell_associations_l1_1_1"}
 {"/rva":1198832,"/size":0,"/vaddr":6443649776,"@id":"c_PmapEntries_ext_ms_onecore_shellchromeapi_l1_1_2"}
 {"/rva":1231344,"/size":0,"/vaddr":6443682288,"@id":"c_PmapEntries_ext_ms_win_desktopappx_l1_1_2"}
-{"/rva":1398592,"/size":0,"/vaddr":6443849536,"@id":"c_PmapEntries_ext_ms_win_shell32_shellfolders_l1_1_0"}
+{"/rva":1398576,"/size":0,"/vaddr":6443849520,"@id":"c_PmapEntries_ext_ms_win_shell32_shellfolders_l1_1_0"}
 {"/rva":1152320,"/size":0,"/vaddr":6443603264,"@id":"c_Pmap_api_ms_win_http_time_l1_1_0"}
 {"/rva":1158128,"/size":0,"/vaddr":6443609072,"@id":"c_Pmap_api_ms_win_ntuser_ie_wmpointer_l1_1_0"}
 {"/rva":1187984,"/size":0,"/vaddr":6443638928,"@id":"c_Pmap_api_ms_win_shell_shellfolders_l1_1_0"}
-{"/rva":1368032,"/size":0,"/vaddr":6443818976,"@id":"c_Pmap_ext_ms_win_rtcore_minuser_private_ext_l1_1_0"}
-{"/rva":1451256,"/size":0,"/vaddr":6443902200,"@id":"c_Pmap_userenv"}
+{"/rva":1368016,"/size":0,"/vaddr":6443818960,"@id":"c_Pmap_ext_ms_win_rtcore_minuser_private_ext_l1_1_0"}
+{"/rva":1451240,"/size":0,"/vaddr":6443902184,"@id":"c_Pmap_userenv"}
 {"/rva":564288,"/size":0,"/vaddr":6443015232,"@id":"ext_ms_win_advapi32_encryptedfile_l1_1_1_CloseEncryptedFileRaw"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_registry_l1_1_0_RemoteRegQueryValueWrapper"}
 {"/rva":564256,"/size":0,"/vaddr":6443015200,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_GetAppxDataRootPath"}

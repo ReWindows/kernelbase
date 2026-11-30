@@ -185,13 +185,13 @@
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_SHPathPrepareForWriteA"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_storage_exports_internal_l1_1_0_Global_WindowsStorage_csIconCache"}
 {"/rva":1710048,"/size":0,"/vaddr":6444160992,"@id":"c_PmapEntries_ext_ms_win_hyperv_hvplatform_l1_1_0"}
-{"/rva":1383296,"/size":0,"/vaddr":6443834240,"@id":"c_PmapEntries_ext_ms_win_session_winlogon_l1_1_0"}
-{"/rva":1387328,"/size":0,"/vaddr":6443838272,"@id":"c_PmapEntries_ext_ms_win_shell_aclui_l1_1_0"}
+{"/rva":1383280,"/size":0,"/vaddr":6443834224,"@id":"c_PmapEntries_ext_ms_win_session_winlogon_l1_1_0"}
+{"/rva":1387312,"/size":0,"/vaddr":6443838256,"@id":"c_PmapEntries_ext_ms_win_shell_aclui_l1_1_0"}
 {"/rva":1198688,"/size":0,"/vaddr":6443649632,"@id":"c_Pmap_ext_ms_onecore_shellchromeapi_l1_1_0"}
 {"/rva":1238064,"/size":0,"/vaddr":6443689008,"@id":"c_Pmap_ext_ms_win_dwmapi_ext_l1_1_0"}
 {"/rva":1305696,"/size":0,"/vaddr":6443756640,"@id":"c_Pmap_ext_ms_win_hyperv_compute_l1_1_0"}
-{"/rva":1385824,"/size":0,"/vaddr":6443836768,"@id":"c_Pmap_ext_ms_win_session_wtsapi32_l1_1_0"}
-{"/rva":1454440,"/size":0,"/vaddr":6443905384,"@id":"c_Pmap_mscms"}
+{"/rva":1385552,"/size":0,"/vaddr":6443836496,"@id":"c_Pmap_ext_ms_win_session_wtsapi32_l1_1_0"}
+{"/rva":1454424,"/size":0,"/vaddr":6443905368,"@id":"c_Pmap_mscms"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_InitializeEmClient"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_ipnathlp_l1_1_0_V2IpNatHlpDeleteStaticMapping"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_registry_l1_1_0_BaseRegDeleteValue"}

@@ -139,13 +139,13 @@
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_GetSystemPersistedStorageItemList"}
 {"/rva":1085056,"/size":0,"/vaddr":6443536000,"@id":"c_PmapEntries_api_ms_win_appmodel_runtime_internal_l1_1_3"}
 {"/rva":1198496,"/size":0,"/vaddr":6443649440,"@id":"c_PmapEntries_ext_ms_onecore_security_antitheft_l1_1_0"}
-{"/rva":1327472,"/size":0,"/vaddr":6443778416,"@id":"c_PmapEntries_ext_ms_win_newdev_config_l1_1_3"}
-{"/rva":1335824,"/size":0,"/vaddr":6443786768,"@id":"c_PmapEntries_ext_ms_win_ntuser_menu_l1_1_3"}
-{"/rva":1399952,"/size":0,"/vaddr":6443850896,"@id":"c_PmapEntries_ext_ms_win_storage_sense_l1_2_0"}
+{"/rva":1327456,"/size":0,"/vaddr":6443778400,"@id":"c_PmapEntries_ext_ms_win_newdev_config_l1_1_3"}
+{"/rva":1335808,"/size":0,"/vaddr":6443786752,"@id":"c_PmapEntries_ext_ms_win_ntuser_menu_l1_1_3"}
+{"/rva":1399936,"/size":0,"/vaddr":6443850880,"@id":"c_PmapEntries_ext_ms_win_storage_sense_l1_2_0"}
 {"/rva":1182416,"/size":0,"/vaddr":6443633360,"@id":"c_Pmap_api_ms_win_service_private_l1_1_2"}
 {"/rva":1214960,"/size":0,"/vaddr":6443665904,"@id":"c_Pmap_ext_ms_win_casting_device_l1_1_0"}
 {"/rva":1311712,"/size":0,"/vaddr":6443762656,"@id":"c_Pmap_ext_ms_win_kioskmode_config_l1_1_0"}
-{"/rva":1346240,"/size":0,"/vaddr":6443797184,"@id":"c_Pmap_ext_ms_win_ntuser_private_l1_3_2"}
+{"/rva":1346224,"/size":0,"/vaddr":6443797168,"@id":"c_Pmap_ext_ms_win_ntuser_private_l1_3_2"}
 {"/rva":564256,"/size":0,"/vaddr":6443015200,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_DeprovisionMarketplaceApplication"}
 {"/rva":564256,"/size":0,"/vaddr":6443015200,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_GetXapInstallPath"}
 {"/rva":564256,"/size":0,"/vaddr":6443015200,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_WPEnterpriseAppAllowedGetEnterpriseId"}

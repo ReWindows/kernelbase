@@ -5,6 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":266320,"/size":77,"@id":"?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785612,"/size":420,"@id":"?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581364,"/size":100,"@id":"?close_reset@?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@SAXPEAU__WIL__WNF_USER_SUBSCRIPTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534320,"/size":6,"@id":"ASN1DER_DecTagLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480864,"/size":80,"@id":"AdjustTokenPrivileges"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348816,"/size":208,"@id":"AppContainerRegisterSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451608,"/size":136,"@id":"BaseRegCloseKeyInternal"}

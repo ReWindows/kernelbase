@@ -165,9 +165,9 @@
 {"/rva":1187216,"/size":0,"/vaddr":6443638160,"@id":"c_Pmap_api_ms_win_shell_associations_l1_1_1"}
 {"/rva":1243584,"/size":0,"/vaddr":6443694528,"@id":"c_Pmap_ext_ms_win_feclient_encryptedfile_l1_1_2"}
 {"/rva":1309216,"/size":0,"/vaddr":6443760160,"@id":"c_Pmap_ext_ms_win_kernel32_localization_l1_1_0"}
-{"/rva":1325680,"/size":0,"/vaddr":6443776624,"@id":"c_Pmap_ext_ms_win_networking_radiomonitor_l1_1_0"}
-{"/rva":1383344,"/size":0,"/vaddr":6443834288,"@id":"c_Pmap_ext_ms_win_session_winlogon_l1_1_0"}
-{"/rva":1406640,"/size":0,"/vaddr":6443857584,"@id":"c_Pmap_ext_ms_win_wlan_grouppolicy_l1_1_0"}
+{"/rva":1325664,"/size":0,"/vaddr":6443776608,"@id":"c_Pmap_ext_ms_win_networking_radiomonitor_l1_1_0"}
+{"/rva":1383328,"/size":0,"/vaddr":6443834272,"@id":"c_Pmap_ext_ms_win_session_winlogon_l1_1_0"}
+{"/rva":1406624,"/size":0,"/vaddr":6443857568,"@id":"c_Pmap_ext_ms_win_wlan_grouppolicy_l1_1_0"}
 {"/rva":2516752,"/size":0,"/vaddr":6444967696,"@id":"checkedForPackageRequiringLookaside"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_appmodel_activation_l1_1_0_RegisterAppXPackageIfNecessary"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_com_ole32_l1_1_2_CoGetSystemWow64DirectoryW"}

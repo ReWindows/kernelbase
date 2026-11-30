@@ -56,7 +56,7 @@
 {"/rva":1873152,"/size":0,"/vaddr":6444324096,"@id":"??_C@_0CI@OFCODHAP@CreateDirectoryJunctionsForSyste@"}
 {"/rva":1934472,"/size":0,"/vaddr":6444385416,"@id":"??_C@_0CJ@PCGOPKDP@ext?9ms?9win?9uwf?9servicing?9apis?9l1@"}
 {"/rva":2071656,"/size":0,"/vaddr":6444522600,"@id":"??_C@_0CO@GBABHJPF@WaitForUserPolicyForegroundProce@"}
-{"/rva":1788960,"/size":0,"/vaddr":6444239904,"@id":"??_C@_0DC@NBDDLHDP@AccessCheckByTypeResultListAndAu@"}
+{"/rva":1788896,"/size":0,"/vaddr":6444239840,"@id":"??_C@_0DC@NBDDLHDP@AccessCheckByTypeResultListAndAu@"}
 {"/rva":2108256,"/size":0,"/vaddr":6444559200,"@id":"??_C@_0M@DEPBBJHN@CtfImeIsIME?$AA@"}
 {"/rva":1827968,"/size":0,"/vaddr":6444278912,"@id":"??_C@_0M@DNLBBFJM@NAVShutdown?$AA@"}
 {"/rva":2196400,"/size":0,"/vaddr":6444647344,"@id":"??_C@_0N@CDOODODN@SqmSetString?$AA@"}
@@ -182,10 +182,10 @@
 {"/rva":1161968,"/size":0,"/vaddr":6443612912,"@id":"c_OmapEntries_api_ms_win_rtcore_ntuser_private_l1_1_5"}
 {"/rva":1145440,"/size":0,"/vaddr":6443596384,"@id":"c_Omap_api_ms_win_dx_d3dkmt_l1_1_1"}
 {"/rva":1223088,"/size":0,"/vaddr":6443674032,"@id":"c_Omap_ext_ms_win_com_ole32_l1_1_3"}
-{"/rva":1357552,"/size":0,"/vaddr":6443808496,"@id":"c_PmapEntries_ext_ms_win_odbc_odbc32_l1_1_0"}
-{"/rva":1458824,"/size":0,"/vaddr":6443909768,"@id":"c_Pmap_acmigration"}
-{"/rva":1458760,"/size":0,"/vaddr":6443909704,"@id":"c_Pmap_addressparser"}
-{"/rva":1450072,"/size":0,"/vaddr":6443901016,"@id":"c_Pmap_wpcwebfilter"}
+{"/rva":1357536,"/size":0,"/vaddr":6443808480,"@id":"c_PmapEntries_ext_ms_win_odbc_odbc32_l1_1_0"}
+{"/rva":1458808,"/size":0,"/vaddr":6443909752,"@id":"c_Pmap_acmigration"}
+{"/rva":1458744,"/size":0,"/vaddr":6443909688,"@id":"c_Pmap_addressparser"}
+{"/rva":1450056,"/size":0,"/vaddr":6443901000,"@id":"c_Pmap_wpcwebfilter"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_IsEmProtocolCapable"}
 {"/rva":564256,"/size":0,"/vaddr":6443015200,"@id":"ext_ms_onecore_appmodel_staterepository_cache_l1_1_1_SRCacheContext_GetField_UInt64"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_appcompat_apphelp_l1_1_1_SE_WINRT_AddHook"}

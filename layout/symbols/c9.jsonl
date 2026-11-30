@@ -37,7 +37,7 @@
 {"/rva":1880104,"/size":0,"/vaddr":6444331048,"@id":"??_C@_0BH@DBAHOMFO@EdpPlatform_ShowDialog?$AA@"}
 {"/rva":2232224,"/size":0,"/vaddr":6444683168,"@id":"??_C@_0BH@IHBAFKGM@WcmSetProxyInformation?$AA@"}
 {"/rva":2158176,"/size":0,"/vaddr":6444609120,"@id":"??_C@_0BJ@CIAIJFNM@RasCreatePhonebookEntryA?$AA@"}
-{"/rva":2299192,"/size":0,"/vaddr":6444750136,"@id":"??_C@_0BJ@FHEKHAML@FreeDeviceClaimsResponse?$AA@"}
+{"/rva":2299224,"/size":0,"/vaddr":6444750168,"@id":"??_C@_0BJ@FHEKHAML@FreeDeviceClaimsResponse?$AA@"}
 {"/rva":2153384,"/size":0,"/vaddr":6444604328,"@id":"??_C@_0BJ@FIBODEOF@PSGetPropertyDescription?$AA@"}
 {"/rva":2207848,"/size":0,"/vaddr":6444658792,"@id":"??_C@_0BJ@GJEFKENH@EnableTimeZoneAutoUpdate?$AA@"}
 {"/rva":1817688,"/size":0,"/vaddr":6444268632,"@id":"??_C@_0BJ@IKBMAPPB@BluetoothFindNextService?$AA@"}
@@ -185,8 +185,8 @@
 {"/rva":1237344,"/size":0,"/vaddr":6443688288,"@id":"c_PmapEntries_ext_ms_win_domainjoin_netjoin_l1_1_0"}
 {"/rva":1246736,"/size":0,"/vaddr":6443697680,"@id":"c_PmapEntries_ext_ms_win_gdi_draw_l1_1_2"}
 {"/rva":1130704,"/size":0,"/vaddr":6443581648,"@id":"c_Pmap_api_ms_win_core_windowserrorreporting_l1_1_0"}
-{"/rva":1455736,"/size":0,"/vaddr":6443906680,"@id":"c_Pmap_fwbase"}
-{"/rva":1451896,"/size":0,"/vaddr":6443902840,"@id":"c_Pmap_srvcli"}
+{"/rva":1455720,"/size":0,"/vaddr":6443906664,"@id":"c_Pmap_fwbase"}
+{"/rva":1451880,"/size":0,"/vaddr":6443902824,"@id":"c_Pmap_srvcli"}
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"ext_ms_net_vpn_soh_l1_1_0_VpnWscFreeProductInfo"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_appcompat_aeinv_l1_1_0_GetAppInventory"}
 {"/rva":564368,"/size":0,"/vaddr":6443015312,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_EnumerateStateContainerItems"}
@@ -240,4 +240,4 @@
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtIntGetClassicLogDisplayName"}
 {"/rva":564192,"/size":0,"/vaddr":6443015136,"@id":"ext_ms_win_wsclient_devlicense_l1_1_0_CheckDeveloperLicense"}
 {"/procedure_size":4,"/rva":534272,"/size":4,"/vaddr":6442985216,"@id":"mmioSeek"}
-{"/rva":1413944,"/size":0,"/vaddr":6443864888,"@id":"sGrouping"}
+{"/rva":1413928,"/size":0,"/vaddr":6443864872,"@id":"sGrouping"}

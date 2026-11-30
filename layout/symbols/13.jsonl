@@ -196,14 +196,14 @@
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_GetShellItemFromStorageItem"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_storage_exports_internal_l1_1_0_SHResolveLibrary"}
 {"/rva":1162720,"/size":0,"/vaddr":6443613664,"@id":"c_OmapEntries_api_ms_win_rtcore_ntuser_private_l1_1_6"}
-{"/rva":1402768,"/size":0,"/vaddr":6443853712,"@id":"c_OmapEntries_ext_ms_win_uxtheme_themes_l1_1_0"}
-{"/rva":1452184,"/size":0,"/vaddr":6443903128,"@id":"c_Omap_shdocvw"}
-{"/rva":1373648,"/size":0,"/vaddr":6443824592,"@id":"c_PmapEntries_ext_ms_win_security_capauthz_l1_1_0"}
+{"/rva":1402752,"/size":0,"/vaddr":6443853696,"@id":"c_OmapEntries_ext_ms_win_uxtheme_themes_l1_1_0"}
+{"/rva":1452168,"/size":0,"/vaddr":6443903112,"@id":"c_Omap_shdocvw"}
+{"/rva":1373632,"/size":0,"/vaddr":6443824576,"@id":"c_PmapEntries_ext_ms_win_security_capauthz_l1_1_0"}
 {"/rva":1139488,"/size":0,"/vaddr":6443590432,"@id":"c_Pmap_api_ms_win_downlevel_ole32_l1_1_1"}
 {"/rva":1159904,"/size":0,"/vaddr":6443610848,"@id":"c_Pmap_api_ms_win_rtcore_ntuser_private_l1_1_0"}
 {"/rva":1203632,"/size":0,"/vaddr":6443654576,"@id":"c_Pmap_ext_ms_win_appmodel_daxcore_l1_1_0"}
-{"/rva":1339280,"/size":0,"/vaddr":6443790224,"@id":"c_Pmap_ext_ms_win_ntuser_misc_l1_2_0"}
-{"/rva":1451384,"/size":0,"/vaddr":6443902328,"@id":"c_Pmap_urlmon"}
+{"/rva":1339264,"/size":0,"/vaddr":6443790208,"@id":"c_Pmap_ext_ms_win_ntuser_misc_l1_2_0"}
+{"/rva":1451368,"/size":0,"/vaddr":6443902312,"@id":"c_Pmap_urlmon"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_appmodel_tdlmigration_l1_1_1_CreateTdlMigratorForUser"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_onecore_shellchromeapi_l1_1_0_Shell_IsLocked"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_3_WinBioEnumEnrollments"}
@@ -262,6 +262,6 @@
 {"/rva":522640,"/size":0,"/vaddr":6442973584,"@id":"glPolygonOffset"}
 {"/rva":522640,"/size":0,"/vaddr":6442973584,"@id":"glUniform3f"}
 {"/procedure_size":6,"/rva":537744,"/size":6,"/vaddr":6442988688,"@id":"ldap_search_abandon_page"}
-{"/rva":1414008,"/size":0,"/vaddr":6443864952,"@id":"sCountry"}
+{"/rva":1413992,"/size":0,"/vaddr":6443864936,"@id":"sCountry"}
 {"/rva":529552,"/size":0,"/vaddr":6442980496,"@id":"sqlite3_stmt_busy"}
 {"/rva":529552,"/size":0,"/vaddr":6442980496,"@id":"sqlite3_value_text16le"}

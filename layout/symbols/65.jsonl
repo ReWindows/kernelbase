@@ -190,7 +190,7 @@
 {"/rva":564704,"/size":0,"/vaddr":6443015648,"@id":"api_ms_win_shcore_registry_l1_1_0_SHSetValueA"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_shell_namespace_l1_1_0_ILGetNext"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_storage_exports_internal_l1_1_0_HideExtension"}
-{"/rva":1454184,"/size":0,"/vaddr":6443905128,"@id":"c_Omap_msoobeui"}
+{"/rva":1454168,"/size":0,"/vaddr":6443905112,"@id":"c_Omap_msoobeui"}
 {"/rva":1183632,"/size":0,"/vaddr":6443634576,"@id":"c_PmapEntries_api_ms_win_service_private_l1_2_0"}
 {"/rva":1221584,"/size":0,"/vaddr":6443672528,"@id":"c_PmapEntries_ext_ms_win_com_ole32_l1_1_2"}
 {"/rva":1166560,"/size":0,"/vaddr":6443617504,"@id":"c_Pmap_api_ms_win_rtcore_ntuser_window_l1_1_0"}

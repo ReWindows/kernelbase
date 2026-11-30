@@ -212,8 +212,8 @@
 {"/rva":1129488,"/size":0,"/vaddr":6443580432,"@id":"c_Pmap_api_ms_win_core_sidebyside_ansi_l1_1_0"}
 {"/rva":1198480,"/size":0,"/vaddr":6443649424,"@id":"c_Pmap_ext_ms_onecore_orientation_l1_1_0"}
 {"/rva":1250640,"/size":0,"/vaddr":6443701584,"@id":"c_Pmap_ext_ms_win_gdi_font_l1_1_3"}
-{"/rva":1325728,"/size":0,"/vaddr":6443776672,"@id":"c_Pmap_ext_ms_win_networking_teredo_l1_1_0"}
-{"/rva":1450456,"/size":0,"/vaddr":6443901400,"@id":"c_Pmap_winmm"}
+{"/rva":1325712,"/size":0,"/vaddr":6443776656,"@id":"c_Pmap_ext_ms_win_networking_teredo_l1_1_0"}
+{"/rva":1450440,"/size":0,"/vaddr":6443901384,"@id":"c_Pmap_winmm"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_ApplyStrongProtection"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_audiocore_coreaudiopolicymanager_l1_1_0_IsPbmLaunchBackgroundTaskSupported"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_2_WinBioProtectDataWithPolicy"}

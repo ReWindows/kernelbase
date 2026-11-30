@@ -29,7 +29,7 @@
 {"/rva":2260936,"/size":0,"/vaddr":6444711880,"@id":"??_C@_0BG@EKEFPJKC@sqlite3_value_subtype?$AA@"}
 {"/rva":1894672,"/size":0,"/vaddr":6444345616,"@id":"??_C@_0BG@HOGLEBJM@SetServicingModeState?$AA@"}
 {"/rva":2137552,"/size":0,"/vaddr":6444588496,"@id":"??_C@_0BH@DELHPIFI@OneXShowUIFromEAPCreds?$AA@"}
-{"/rva":1788536,"/size":0,"/vaddr":6444239480,"@id":"??_C@_0BH@FEPKHKLJ@ObjectCloseAuditAlarmW?$AA@"}
+{"/rva":1788472,"/size":0,"/vaddr":6444239416,"@id":"??_C@_0BH@FEPKHKLJ@ObjectCloseAuditAlarmW?$AA@"}
 {"/rva":2078624,"/size":0,"/vaddr":6444529568,"@id":"??_C@_0BH@GMNMAKPF@ImmGetConversionStatus?$AA@"}
 {"/rva":1751696,"/size":0,"/vaddr":6444202640,"@id":"??_C@_0BH@HJJMCHBJ@GetSerializedAtomBytes?$AA@"}
 {"/rva":2171304,"/size":0,"/vaddr":6444622248,"@id":"??_C@_0BH@IEFDBGII@SamChangePasswordUser2?$AA@"}
@@ -182,11 +182,11 @@
 {"/rva":564288,"/size":0,"/vaddr":6443015232,"@id":"api_ms_win_service_private_l1_1_3_UnsubscribeServiceChangeNotifications"}
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"api_ms_win_service_winsvc_l1_1_0_I_ScPnPGetServiceName"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_storage_exports_internal_l1_1_0_Global_WindowsStorage_tlsThreadFlags"}
-{"/rva":1369152,"/size":0,"/vaddr":6443820096,"@id":"c_Omap_ext_ms_win_rtcore_ntuser_dpi_l1_2_1"}
+{"/rva":1369136,"/size":0,"/vaddr":6443820080,"@id":"c_Omap_ext_ms_win_rtcore_ntuser_dpi_l1_2_1"}
 {"/rva":1248768,"/size":0,"/vaddr":6443699712,"@id":"c_PmapEntries_ext_ms_win_gdi_font_l1_1_1"}
-{"/rva":1376832,"/size":0,"/vaddr":6443827776,"@id":"c_PmapEntries_ext_ms_win_security_vaultcli_l1_1_0"}
+{"/rva":1376816,"/size":0,"/vaddr":6443827760,"@id":"c_PmapEntries_ext_ms_win_security_vaultcli_l1_1_0"}
 {"/rva":1090576,"/size":0,"/vaddr":6443541520,"@id":"c_Pmap_api_ms_win_appmodel_state_l1_1_0"}
-{"/rva":1457224,"/size":0,"/vaddr":6443908168,"@id":"c_Pmap_d3d10"}
+{"/rva":1457208,"/size":0,"/vaddr":6443908152,"@id":"c_Pmap_d3d10"}
 {"/rva":1207552,"/size":0,"/vaddr":6443658496,"@id":"c_Pmap_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_1"}
 {"/rva":564288,"/size":0,"/vaddr":6443015232,"@id":"ext_ms_onecore_appmodel_staterepository_cache_l1_1_1_SRCacheManager_Close"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_hnetcfg_l1_1_0_HNetCfgStartSharingEx"}

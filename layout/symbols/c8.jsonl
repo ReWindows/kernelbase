@@ -12,7 +12,7 @@
 {"/rva":1869128,"/size":0,"/vaddr":6444320072,"@id":"??_C@_0BD@GPEANHJB@InjectPointerInput?$AA@"}
 {"/rva":2061616,"/size":0,"/vaddr":6444512560,"@id":"??_C@_0BD@KFBBAFFO@FaxSendDocumentExA?$AA@"}
 {"/rva":1845056,"/size":0,"/vaddr":6444296000,"@id":"??_C@_0BD@NNHCLBFK@NtGdiGetMiterLimit?$AA@"}
-{"/rva":2299472,"/size":0,"/vaddr":6444750416,"@id":"??_C@_0BD@PCELJNOP@WHvCreatePartition?$AA@"}
+{"/rva":2299416,"/size":0,"/vaddr":6444750360,"@id":"??_C@_0BD@PCELJNOP@WHvCreatePartition?$AA@"}
 {"/rva":2272424,"/size":0,"/vaddr":6444723368,"@id":"??_C@_0BE@BFLHNCHJ@NetWkstaUserGetInfo?$AA@"}
 {"/rva":1780288,"/size":0,"/vaddr":6444231232,"@id":"??_C@_0BE@ILNEDMHP@D3DKMTSubmitCommand?$AA@"}
 {"/rva":1898440,"/size":0,"/vaddr":6444349384,"@id":"??_C@_0BF@MIDNNNGK@XblaAllowTestMethods?$AA@"}
@@ -186,12 +186,12 @@
 {"/rva":1160096,"/size":0,"/vaddr":6443611040,"@id":"c_OmapEntries_api_ms_win_rtcore_ntuser_private_l1_1_1"}
 {"/rva":1096528,"/size":0,"/vaddr":6443547472,"@id":"c_PmapEntries_api_ms_win_core_biplmapi_l1_1_5"}
 {"/rva":1121760,"/size":0,"/vaddr":6443572704,"@id":"c_PmapEntries_api_ms_win_core_namedpipe_ansi_l1_1_1"}
-{"/rva":1381712,"/size":0,"/vaddr":6443832656,"@id":"c_PmapEntries_ext_ms_win_session_userinit_l1_1_0"}
+{"/rva":1381696,"/size":0,"/vaddr":6443832640,"@id":"c_PmapEntries_ext_ms_win_session_userinit_l1_1_0"}
 {"/rva":1131584,"/size":0,"/vaddr":6443582528,"@id":"c_Pmap_api_ms_win_core_winrt_errorprivate_l1_1_0"}
 {"/rva":1131648,"/size":0,"/vaddr":6443582592,"@id":"c_Pmap_api_ms_win_core_winrt_errorprivate_l1_1_1"}
-{"/rva":1457800,"/size":0,"/vaddr":6443908744,"@id":"c_Pmap_cfgmgr32"}
-{"/rva":1409488,"/size":0,"/vaddr":6443860432,"@id":"c_Pmap_ext_ms_win_wwan_wwapi_l1_1_3"}
-{"/rva":1451000,"/size":0,"/vaddr":6443901944,"@id":"c_Pmap_vpnikeapi"}
+{"/rva":1457784,"/size":0,"/vaddr":6443908728,"@id":"c_Pmap_cfgmgr32"}
+{"/rva":1409472,"/size":0,"/vaddr":6443860416,"@id":"c_Pmap_ext_ms_win_wwan_wwapi_l1_1_3"}
+{"/rva":1450984,"/size":0,"/vaddr":6443901928,"@id":"c_Pmap_vpnikeapi"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_audiocore_coreaudiopolicymanager_l1_1_0_IsPbmUnregisterAppManagerNotificationSupported"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_authz_context_l1_1_0_AuthziLogAuditEvent"}
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"ext_ms_win_authz_remote_l1_1_0_AuthzrExtInitializeContextFromSid"}

@@ -155,8 +155,8 @@
 {"/rva":1083824,"/size":0,"/vaddr":6443534768,"@id":"c_PmapEntries_api_ms_win_appmodel_runtime_internal_l1_1_1"}
 {"/rva":1109536,"/size":0,"/vaddr":6443560480,"@id":"c_PmapEntries_api_ms_win_core_file_ansi_l1_1_0"}
 {"/rva":1155920,"/size":0,"/vaddr":6443606864,"@id":"c_PmapEntries_api_ms_win_mm_time_l1_1_0"}
-{"/rva":1458552,"/size":0,"/vaddr":6443909496,"@id":"c_Pmap_api_ms_win_eventing_controller_l1_1_0"}
-{"/rva":1457016,"/size":0,"/vaddr":6443907960,"@id":"c_Pmap_dbgeng"}
+{"/rva":1458536,"/size":0,"/vaddr":6443909480,"@id":"c_Pmap_api_ms_win_eventing_controller_l1_1_0"}
+{"/rva":1457000,"/size":0,"/vaddr":6443907944,"@id":"c_Pmap_dbgeng"}
 {"/rva":1226864,"/size":0,"/vaddr":6443677808,"@id":"c_Pmap_ext_ms_win_compositor_hosting_l1_2_0"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_shellremindersapi_l1_1_0_Shell_GetReminderData"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_safer_l1_1_0_SaferGetPolicyInformation"}

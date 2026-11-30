@@ -185,12 +185,12 @@
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_shcore_stream_l1_1_0_SHOpenRegStream2A"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_IUnknown_QueryServicePropertyBag"}
 {"/rva":1123744,"/size":0,"/vaddr":6443574688,"@id":"c_PmapEntries_api_ms_win_core_psm_plm_l1_2_0"}
-{"/rva":1365536,"/size":0,"/vaddr":6443816480,"@id":"c_PmapEntries_ext_ms_win_resourcemanager_gamemode_l1_1_0"}
+{"/rva":1365520,"/size":0,"/vaddr":6443816464,"@id":"c_PmapEntries_ext_ms_win_resourcemanager_gamemode_l1_1_0"}
 {"/rva":1122656,"/size":0,"/vaddr":6443573600,"@id":"c_Pmap_api_ms_win_core_psm_app_l1_1_0"}
 {"/rva":1156000,"/size":0,"/vaddr":6443606944,"@id":"c_Pmap_api_ms_win_mm_time_l1_1_0"}
-{"/rva":1351600,"/size":0,"/vaddr":6443802544,"@id":"c_Pmap_ext_ms_win_ntuser_window_l1_1_1"}
-{"/rva":1363216,"/size":0,"/vaddr":6443814160,"@id":"c_Pmap_ext_ms_win_ras_rasapi32_l1_1_0"}
-{"/rva":1373104,"/size":0,"/vaddr":6443824048,"@id":"c_Pmap_ext_ms_win_scesrv_server_l1_1_0"}
+{"/rva":1351584,"/size":0,"/vaddr":6443802528,"@id":"c_Pmap_ext_ms_win_ntuser_window_l1_1_1"}
+{"/rva":1363200,"/size":0,"/vaddr":6443814144,"@id":"c_Pmap_ext_ms_win_ras_rasapi32_l1_1_0"}
+{"/rva":1373088,"/size":0,"/vaddr":6443824032,"@id":"c_Pmap_ext_ms_win_scesrv_server_l1_1_0"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_appmodel_appexecutionalias_l1_1_0_PersistAppExecutionAliasToFileEx"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_appmodel_daxcore_l1_1_2_GetAppExecutionAliasPackageFullName"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_audiocore_spatial_l1_1_0_IsOcclusionProcessingSupportedOnCurrentPlatform"}
@@ -235,7 +235,7 @@
 {"/rva":565680,"/size":32,"/vaddr":6443016624,"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_SetIScsiInitiatorNodeNameW"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_OpenThemeDataEx"}
 {"/rva":529552,"/size":0,"/vaddr":6442980496,"@id":"glCreateShader"}
-{"/rva":1413880,"/size":0,"/vaddr":6443864824,"@id":"sMonGrouping"}
+{"/rva":1413864,"/size":0,"/vaddr":6443864808,"@id":"sMonGrouping"}
 {"/rva":529552,"/size":0,"/vaddr":6442980496,"@id":"sqlite3_blob_bytes"}
 {"/rva":2506856,"/size":0,"/vaddr":6444957800,"@id":"underscoreClasses"}
 {"/rva":2586136,"/size":0,"/vaddr":6445037080,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLA"}

@@ -191,13 +191,13 @@
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_IUnknown_SetOwner"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHInvokeCommandWithFlagsAndSite"}
 {"/rva":1184912,"/size":0,"/vaddr":6443635856,"@id":"c_OmapEntries_api_ms_win_shcore_path_l1_1_0"}
-{"/rva":1461056,"/size":0,"/vaddr":6443912000,"@id":"c_PmapEntries_api_ms_win_devices_query_l1_1_0"}
+{"/rva":1461040,"/size":0,"/vaddr":6443911984,"@id":"c_PmapEntries_api_ms_win_devices_query_l1_1_0"}
 {"/rva":1192800,"/size":0,"/vaddr":6443643744,"@id":"c_PmapEntries_api_ms_win_storage_exports_internal_l1_1_0"}
 {"/rva":1312336,"/size":0,"/vaddr":6443763280,"@id":"c_PmapEntries_ext_ms_win_mf_vfw_l1_1_0"}
-{"/rva":1457784,"/size":0,"/vaddr":6443908728,"@id":"c_Pmap_chartv"}
+{"/rva":1457768,"/size":0,"/vaddr":6443908712,"@id":"c_Pmap_chartv"}
 {"/rva":1309264,"/size":0,"/vaddr":6443760208,"@id":"c_Pmap_ext_ms_win_kernel32_package_current_l1_1_0"}
-{"/rva":1369120,"/size":0,"/vaddr":6443820064,"@id":"c_Pmap_ext_ms_win_rtcore_ntuser_dpi_l1_2_1"}
-{"/rva":1452408,"/size":0,"/vaddr":6443903352,"@id":"c_Pmap_sdiagschd"}
+{"/rva":1369104,"/size":0,"/vaddr":6443820048,"@id":"c_Pmap_ext_ms_win_rtcore_ntuser_dpi_l1_2_1"}
+{"/rva":1452392,"/size":0,"/vaddr":6443903336,"@id":"c_Pmap_sdiagschd"}
 {"/rva":564256,"/size":0,"/vaddr":6443015200,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_GetLegacyTargetPlatformInfo"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioCancel"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_casting_receiver_l1_1_0_GetPlatformSpecificUPnPMetataForDIAL"}

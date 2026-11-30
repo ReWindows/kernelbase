@@ -219,8 +219,8 @@
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_security_base_l1_2_1_GetFileSecurityW"}
 {"/rva":564704,"/size":0,"/vaddr":6443015648,"@id":"api_ms_win_shcore_registry_l1_1_0_SHQueryValueExW"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetRegDataDrivenCommand"}
-{"/rva":1458024,"/size":0,"/vaddr":6443908968,"@id":"c_Omap_cabinet"}
-{"/rva":1368640,"/size":0,"/vaddr":6443819584,"@id":"c_PmapEntries_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0"}
+{"/rva":1458008,"/size":0,"/vaddr":6443908952,"@id":"c_Omap_cabinet"}
+{"/rva":1368624,"/size":0,"/vaddr":6443819568,"@id":"c_PmapEntries_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0"}
 {"/rva":1085792,"/size":0,"/vaddr":6443536736,"@id":"c_Pmap_api_ms_win_appmodel_runtime_internal_l1_1_3"}
 {"/rva":1091392,"/size":0,"/vaddr":6443542336,"@id":"c_Pmap_api_ms_win_appmodel_state_l1_1_1"}
 {"/rva":1110864,"/size":0,"/vaddr":6443561808,"@id":"c_Pmap_api_ms_win_core_kernel32_legacy_ansi_l1_1_0"}
@@ -229,8 +229,8 @@
 {"/rva":1186704,"/size":0,"/vaddr":6443637648,"@id":"c_Pmap_api_ms_win_shcore_stream_winrt_l1_1_0"}
 {"/rva":1186880,"/size":0,"/vaddr":6443637824,"@id":"c_Pmap_api_ms_win_shcore_taskpool_l1_1_0"}
 {"/rva":1220672,"/size":0,"/vaddr":6443671616,"@id":"c_Pmap_ext_ms_win_com_coml2_l1_1_1"}
-{"/rva":1325568,"/size":0,"/vaddr":6443776512,"@id":"c_Pmap_ext_ms_win_networking_nlaapi_l1_1_0"}
-{"/rva":1391040,"/size":0,"/vaddr":6443841984,"@id":"c_Pmap_ext_ms_win_shell_knownfolderext_l1_1_0"}
+{"/rva":1325552,"/size":0,"/vaddr":6443776496,"@id":"c_Pmap_ext_ms_win_networking_nlaapi_l1_1_0"}
+{"/rva":1391024,"/size":0,"/vaddr":6443841968,"@id":"c_Pmap_ext_ms_win_shell_knownfolderext_l1_1_0"}
 {"/rva":565136,"/size":0,"/vaddr":6443016080,"@id":"ext_ms_win_advapi32_lsa_l1_1_2_LsaGetRemoteUserName"}
 {"/rva":565136,"/size":0,"/vaddr":6443016080,"@id":"ext_ms_win_advapi32_lsa_l1_1_2_LsaGetUserName"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_3_WinBioSetProperty"}
