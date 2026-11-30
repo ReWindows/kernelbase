@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":450048,"/size":120,"@id":"?IsPublisherIdValid@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":909600,"/size":400,"@id":"DnsHostnameToComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":909312,"/size":400,"@id":"DnsHostnameToComputerNameExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264416,"/size":240,"@id":"FreeLibrary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560496,"/size":48,"@id":"GetInternalJapaneseErasCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294992,"/size":624,"@id":"GetStringTypeExW"}
@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203264,"/size":412,"@id":"MakeNamedLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203808,"/size":648,"@id":"OpenRegKeyForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231216,"/size":1184,"@id":"OutputDebugStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":867216,"/size":184,"@id":"Template_jqzq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557728,"/size":32,"@id":"ext_ms_win_security_credui_l1_1_1_SspiGetCredUIContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":866928,"/size":184,"@id":"Template_jqzq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557776,"/size":32,"@id":"ext_ms_win_security_credui_l1_1_1_SspiGetCredUIContext"}
