@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":365280,"/size":48,"@id":"VirtualAllocEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490544,"/size":32,"@id":"__imp_load_EfsClientFreeProtectorList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487392,"/size":32,"@id":"__imp_load_WerRegisterFileWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491488,"/size":32,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerDeriveSidFromMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491536,"/size":32,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerDeriveSidFromMoniker"}
