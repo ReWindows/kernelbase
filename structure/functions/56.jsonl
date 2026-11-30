@@ -21,6 +21,7 @@
 {"@id":"CryptXmlCreateReference","symbol_ids":["CryptXmlCreateReference"]}
 {"@id":"D3D12SerializeRootSignature","symbol_ids":["D3D12SerializeRootSignature"]}
 {"@id":"DestroyLinkInfo","symbol_ids":["DestroyLinkInfo"]}
+{"@id":"DmCheckAik","symbol_ids":["DmCheckAik"]}
 {"@id":"Dns_ExtractRecordsFromMessage","symbol_ids":["Dns_ExtractRecordsFromMessage"]}
 {"@id":"DsrCLI","symbol_ids":["DsrCLI"]}
 {"@id":"FaxSetJobA","symbol_ids":["FaxSetJobA"]}

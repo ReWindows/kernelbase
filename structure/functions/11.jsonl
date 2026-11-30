@@ -25,6 +25,7 @@
 {"@id":"DsWriteAccountSpnW","symbol_ids":["DsWriteAccountSpnW"]}
 {"@id":"DsrFreeDiscoveryMetadata","symbol_ids":["DsrFreeDiscoveryMetadata"]}
 {"@id":"DusmQueryCost","symbol_ids":["DusmQueryCost","DusmQueryOperatorCost","DusmQueryUserCost"]}
+{"@id":"EKCliTpmEndorsementKeyGetInfo2","symbol_ids":["EKCliTpmEndorsementKeyGetInfo2"]}
 {"@id":"EnumStateSetLimits","symbol_ids":["EnumStateSetLimits"]}
 {"@id":"FtpRenameFileW","symbol_ids":["FtpRenameFileW"]}
 {"@id":"GetAsyncKeyState","symbol_ids":["GetAsyncKeyState","GetKeyState"]}

@@ -3,6 +3,7 @@
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_RefreshPackageInfoPpgStatic@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_RefreshPackageInfoPpgStatic@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z","symbol_ids":["?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z","wil::details::ThreadFailureCallbackHolder::GetThreadContext"]}
 {"@id":"?PathCchCanonicalizeEx@@YAJPEAG_KPEBGW4PATHCCH_OPTIONS@@@Z","symbol_ids":["?PathCchCanonicalizeEx@@YAJPEAG_KPEBGW4PATHCCH_OPTIONS@@@Z","PathCchCanonicalizeEx"]}
+{"@id":"?TpmTaskLogInformation@@YAXI@Z","symbol_ids":["?TpmTaskLogInformation@@YAXI@Z"]}
 {"@id":"?insert@heap_buffer@details_abi@wil@@QEAA_NPEAX0_K@Z","symbol_ids":["?insert@heap_buffer@details_abi@wil@@QEAA_NPEAX0_K@Z"]}
 {"@id":"ADsBuildVarArrayInt","symbol_ids":["ADsBuildVarArrayInt"]}
 {"@id":"AccountsMgmtConvertWebAccountIdFromAppSpecificId","symbol_ids":["AccountsMgmtConvertWebAccountIdFromAppSpecificId","AccountsMgmtConvertWebAccountIdToAppSpecificId"]}

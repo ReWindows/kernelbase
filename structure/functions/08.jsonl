@@ -21,7 +21,6 @@
 {"@id":"CreateDXGIFactory","symbol_ids":["CreateDXGIFactory","CreateDXGIFactory1"]}
 {"@id":"CreateThreadpoolIo","symbol_ids":["CreateThreadpoolIo"]}
 {"@id":"CryptDestroyHash","symbol_ids":["CryptDestroyHash","CryptDestroyKey"]}
-{"@id":"DmDiagnoseEkAikMissingOld","symbol_ids":["DmDiagnoseEkAikMissingOld"]}
 {"@id":"DnsValidateServerArray_W","symbol_ids":["DnsValidateServerArray_W"]}
 {"@id":"DsReadNgcKeyW#1","symbol_ids":["DsReadNgcKeyW"]}
 {"@id":"EfsUtilGetCurrentKey","symbol_ids":["EfsUtilGetCurrentKey"]}

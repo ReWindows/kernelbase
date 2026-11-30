@@ -60,6 +60,7 @@
 {"@id":"Streams_CreateReadableStreamFromFileHandle","symbol_ids":["Streams_CreateReadableStreamFromFileHandle"]}
 {"@id":"StringFromGUID2","symbol_ids":["StringFromGUID2"]}
 {"@id":"TF_CleanUpPrivateMessages","symbol_ids":["TF_CleanUpPrivateMessages"]}
+{"@id":"TpmCertSetEkAttestationOverride","symbol_ids":["TpmCertSetEkAttestationOverride"]}
 {"@id":"URLOpenBlockingStreamA","symbol_ids":["URLOpenBlockingStreamA"]}
 {"@id":"VarUdateFromDate","symbol_ids":["VarUdateFromDate"]}
 {"@id":"WFDLowPrivStopUsingGroupInt","symbol_ids":["WFDLowPrivStopUsingGroupInt","WFDStopUsingGroupInt"]}
