@@ -1,13 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":237520,"/size":160,"@id":"?FormatName@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":744940,"/size":136,"@id":"?Push@FindDataStack@@QEAAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813968,"/size":22,"@id":"AbortPrinter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277052,"/size":244,"@id":"BasepDisableLocalFileBuffering"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290784,"/size":72,"@id":"BasepIsCopyCancelled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379936,"/size":32,"@id":"FreeEnvironmentStringsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49508,"/size":216,"@id":"GetConsoleInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821776,"/size":16,"@id":"GetCustomAccentTopRatio"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821792,"/size":48,"@id":"GetCustomColorSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499952,"/size":65536,"@id":"GetImmersiveColorTypeFromName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399664,"/size":48,"@id":"PerfStopProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819328,"/size":21,"@id":"Shell_GetImageLists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21664,"/size":96,"@id":"UrlHashA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487520,"/size":32,"@id":"__imp_load_ActivateActCtxWorker"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":73368,"/size":483,"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73368,"/size":492,"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392752,"/size":48,"@id":"DestroyPrivateObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498736,"/size":16,"@id":"DsLogEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795136,"/size":164,"@id":"FindNextStreamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453952,"/size":64,"@id":"IdnToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56736,"/size":212,"@id":"NlsConvertIntegerToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393552,"/size":656,"@id":"RegDeleteTreeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498688,"/size":144,"@id":"RpcBindingSetAuthInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":755552,"/size":68,"@id":"SetIsSideloadingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360160,"/size":80,"@id":"VirtualQuery"}

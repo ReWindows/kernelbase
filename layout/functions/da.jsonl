@@ -1,10 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":77728,"/size":28,"@id":"??1URL_STRING@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86316,"/size":246,"@id":"?BuildDosPath@@YAJPEAU_UrlParts@@PEAVShStrW@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86316,"/size":260,"@id":"?BuildDosPath@@YAJPEAU_UrlParts@@PEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229516,"/size":148,"@id":"?FormatPublisherId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208000,"/size":40,"@id":"?GetHeap@ReservedForLocalUse@@YAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208132,"/size":58,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208132,"/size":148,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683804,"/size":88,"@id":"ConvertDateStringToTokenizedWords"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497360,"/size":6,"@id":"DabInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354392,"/size":796,"@id":"EnumDateTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":763776,"/size":36,"@id":"EnumResourceTypesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":818752,"/size":32,"@id":"FDSA_InsertItem"}

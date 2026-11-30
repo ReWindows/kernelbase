@@ -1,11 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":704000,"/size":52,"@id":"?PathIsUNCExA@@YAHPEBDPEAPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496992,"/size":4,"@id":"GetOverlappedResult_Vista"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704000,"/size":452,"@id":"?PathIsUNCExA@@YAHPEBDPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496992,"/size":16,"@id":"GetOverlappedResult_Vista"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261536,"/size":336,"@id":"GetPackageVolumeSisPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52148,"/size":172,"@id":"GetUnicodeFileInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497328,"/size":6,"@id":"PBKDF2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706032,"/size":144,"@id":"PathParseIconLocationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427968,"/size":416,"@id":"RemoveDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819152,"/size":14,"@id":"SHGetFolderPathAndSubDirA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352208,"/size":32,"@id":"VerQueryValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822464,"/size":29,"@id":"WdiGetScenarioInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491136,"/size":32,"@id":"__imp_load_QueryApplicationCapabilities"}

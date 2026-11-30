@@ -1,7 +1,6 @@
 {"@id":"?EnsureCapacity@Containers@WalkStructuredState@@AEAAJ_K@Z","symbol_ids":["?EnsureCapacity@Containers@WalkStructuredState@@AEAAJ_K@Z"]}
 {"@id":"AllocCodePageHashTable","symbol_ids":["AllocCodePageHashTable"]}
 {"@id":"BaseSetDnsDomain","symbol_ids":["BaseSetDnsDomain"]}
-{"@id":"GdipGetEncoderParameterListSize","symbol_ids":["GdipGetEncoderParameterListSize","GdipGetPropertyItemSize","GdipImageGetFrameCount"]}
 {"@id":"GenerateConsoleCtrlEvent","symbol_ids":["GenerateConsoleCtrlEvent"]}
 {"@id":"GetSystemWow64DirectoryA","symbol_ids":["GetSystemWow64DirectoryA"]}
 {"@id":"IsEfsClientDecryptFilePresent","symbol_ids":["IsEfsClientDecryptFilePresent","IsEfsClientDuplicateEncryptionInfoPresent","IsEfsClientEncryptFileExPresent","IsEfsClientGetEncryptedFileVersionPresent","IsEfsClientQueryProtectorsPresent"]}
@@ -9,7 +8,6 @@
 {"@id":"OpenRegKey","symbol_ids":["OpenRegKey"]}
 {"@id":"PerfpGetBufferPointer","symbol_ids":["PerfpGetBufferPointer"]}
 {"@id":"ProcessIdToHandle","symbol_ids":["ProcessIdToHandle"]}
-{"@id":"PropVariantToStrRet","symbol_ids":["PropVariantToStrRet","VariantToStrRet"]}
 {"@id":"ReadConsoleOutputCharacterW","symbol_ids":["ReadConsoleOutputCharacterW"]}
 {"@id":"ResetEvent","symbol_ids":["ResetEvent"]}
 {"@id":"ResolveDelayLoadedAPI","symbol_ids":["ResolveDelayLoadedAPI"]}

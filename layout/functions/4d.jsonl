@@ -2,8 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":611280,"/size":160,"@id":"BaseCheckAppcompatCacheEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289864,"/size":228,"@id":"BasepCopyFileCallbackOld"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336704,"/size":368,"@id":"FindModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815744,"/size":20,"@id":"GdiplusStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499456,"/size":9,"@id":"GetLunarDateOfCalendar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348448,"/size":240,"@id":"GetVersionExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491008,"/size":96,"@id":"IsSetSecurityInfoPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462604,"/size":68,"@id":"PerfpFindCounter"}

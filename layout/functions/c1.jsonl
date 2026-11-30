@@ -1,9 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":451200,"/size":32,"@id":"AreAllAccessesGranted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479584,"/size":5,"@id":"GetCurrentProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479584,"/size":16,"@id":"GetCurrentProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42044,"/size":204,"@id":"GetSortVersionHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412508,"/size":212,"@id":"GetTimeFormatInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669616,"/size":240,"@id":"GetWCDecomposedMBErr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821040,"/size":26,"@id":"IntlPercentEncodeNormalize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497792,"/size":16,"@id":"MFllMulDiv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358320,"/size":32,"@id":"NlsGetCacheUpdateCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431600,"/size":64,"@id":"PathIsUNCServerW"}

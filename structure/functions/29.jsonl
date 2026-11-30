@@ -1,4 +1,4 @@
-{"@id":"?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z","symbol_ids":["?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z","Common::RegistryKey::GetUInt64Value"]}
+{"@id":"?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z","symbol_ids":["?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z"]}
 {"@id":"AddAuditAccessAce","symbol_ids":["AddAuditAccessAce"]}
 {"@id":"BaseRegNotifyClassKey","symbol_ids":["BaseRegNotifyClassKey"]}
 {"@id":"EnumUILanguagesW","symbol_ids":["EnumUILanguagesW"]}

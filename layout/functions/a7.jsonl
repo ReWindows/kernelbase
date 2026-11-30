@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":254204,"/size":242,"@id":"?Acquire@StateLock@@QEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248024,"/size":241,"@id":"?ConvertToPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJIIIPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239208,"/size":278,"@id":"?LoadHive@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90928,"/size":560,"@id":"?SHUrlUnescapeW@@YAJPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254204,"/size":260,"@id":"?Acquire@StateLock@@QEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248024,"/size":248,"@id":"?ConvertToPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJIIIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239208,"/size":284,"@id":"?LoadHive@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90928,"/size":576,"@id":"?SHUrlUnescapeW@@YAJPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617536,"/size":1212,"@id":"BasepOpenRestartableFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431792,"/size":44,"@id":"CreateActCtxW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376896,"/size":80,"@id":"CreateDirectoryA"}
@@ -12,6 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":756000,"/size":208,"@id":"KSetUnlockSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705520,"/size":48,"@id":"PathCombineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362592,"/size":96,"@id":"QuerySecurityAccessMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816944,"/size":13,"@id":"SampGetEnterpriseSidList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353312,"/size":64,"@id":"SetThreadIdealProcessor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484752,"/size":32,"@id":"__imp_load_BaseRegLoadKey"}

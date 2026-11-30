@@ -7,9 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":771344,"/size":16,"@id":"GetUnicodeStringToEightBitSizeRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684440,"/size":80,"@id":"IndexEras"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65248,"/size":496,"@id":"LocalAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506133,"/size":32,"@id":"LocalLock$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":801008,"/size":96,"@id":"LocalOpenLocalMachine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497408,"/size":10,"@id":"NtDCompositionGetConnectionBatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":787120,"/size":128,"@id":"OpenFileMappingFromApp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78032,"/size":144,"@id":"PathCchAppendEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219760,"/size":736,"@id":"RegOpenKeyExInternalA"}

@@ -1,13 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":367012,"/size":228,"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367012,"/size":236,"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446128,"/size":16,"@id":"ConvertThreadToFiber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335904,"/size":364,"@id":"GetModuleFileNameExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785904,"/size":368,"@id":"GetNamedPipeHandleStateW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378368,"/size":224,"@id":"GetStartupInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51436,"/size":160,"@id":"InitExeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457904,"/size":528,"@id":"IsWellKnownSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497920,"/size":31,"@id":"LsFetchAppendToCurrentSubline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333392,"/size":112,"@id":"MulDiv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692796,"/size":446,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458448,"/size":52,"@id":"PathAddBackslashA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402016,"/size":32,"@id":"PerfpAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418192,"/size":48,"@id":"SetSecurityDescriptorGroup"}

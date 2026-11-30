@@ -1,9 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":496976,"/size":16,"@id":"?SbFilterProcedure_Registry@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166568,"/size":408,"@id":"BasepGetVolumeNameForVolumeMountPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499088,"/size":10,"@id":"BstrFromVector"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461056,"/size":112,"@id":"EnumUILanguagesProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348688,"/size":32,"@id":"GetThreadLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499312,"/size":19,"@id":"InitPropVariantFromBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611904,"/size":96,"@id":"IsCharUpperW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350096,"/size":96,"@id":"MapViewOfFileFromApp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717584,"/size":672,"@id":"PssQuerySnapshot"}

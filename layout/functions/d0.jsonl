@@ -5,8 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":422016,"/size":192,"@id":"OpenSemaphoreW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228544,"/size":128,"@id":"OpenStateExplicit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649668,"/size":684,"@id":"ReplaceSeparators"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724408,"/size":184,"@id":"RtlStringExHandleOtherFlagsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812896,"/size":31,"@id":"TraceMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90672,"/size":256,"@id":"UrlUnescapeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487488,"/size":32,"@id":"__imp_load_AddRefActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492608,"/size":32,"@id":"ext_ms_win_rometadata_dispenser_l1_1_0_MetaDataGetDispenser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492576,"/size":32,"@id":"ext_ms_win_rometadata_dispenser_l1_1_0_MetaDataGetDispenser"}

@@ -1,14 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":241868,"/size":152,"@id":"?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823072,"/size":24,"@id":"CreateEnlistment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451232,"/size":176,"@id":"DeleteFiber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498416,"/size":3,"@id":"DisplayUrlParseError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507114,"/size":32,"@id":"EnumResourceLanguagesInternal$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497584,"/size":6,"@id":"ImmGetCompositionStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705568,"/size":96,"@id":"PathFileExistsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470288,"/size":128,"@id":"PerfIncrementULongLongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482976,"/size":12,"@id":"RtlUnicodeStringToAnsiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342656,"/size":432,"@id":"RtlpGetDynamicTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819936,"/size":17,"@id":"SHFormatDateTimeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341652,"/size":336,"@id":"StoreTimeZoneCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225264,"/size":80,"@id":"SwitchedRegCloseKeyRaiseUMException_Current"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411536,"/size":160,"@id":"_TlgEnableCallback"}

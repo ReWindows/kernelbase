@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":743756,"/size":84,"@id":"?Close@FindFileHandle@?A0x3f6af734@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211516,"/size":168,"@id":"?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211088,"/size":186,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBG_KAEAVByteBuffer@2@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211516,"/size":176,"@id":"?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211088,"/size":192,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBG_KAEAVByteBuffer@2@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495784,"/size":40,"@id":"?MemoryFree@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329052,"/size":112,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44728,"/size":100,"@id":"ConsoleCopyStringToBuffer"}
@@ -9,11 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":168496,"/size":1004,"@id":"GetVolumePathNamesForVolumeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313392,"/size":68,"@id":"KeyStateListDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":762368,"/size":48,"@id":"MakeAbsoluteSD2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693248,"/size":171,"@id":"OpenOrCreateKeyWithFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369168,"/size":272,"@id":"ProcessIdToSessionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383244,"/size":60,"@id":"RestrictArguments"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816496,"/size":12,"@id":"WNetSetLastErrorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823200,"/size":75,"@id":"WTGetSignatureInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696512,"/size":48,"@id":"WriteConsoleOutputCharacterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494432,"/size":32,"@id":"__imp_load_BasepCheckWinSaferRestrictions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494464,"/size":32,"@id":"__imp_load_NtVdm64CreateProcessInternalW"}

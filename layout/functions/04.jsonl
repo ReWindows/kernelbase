@@ -3,12 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":735444,"/size":92,"@id":"?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362128,"/size":128,"@id":"AllocateAndInitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":802748,"/size":1320,"@id":"BaseRegCreateKeyInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820704,"/size":38,"@id":"CoInternetCombineIUri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815488,"/size":15,"@id":"GdipCreateBitmapFromGdiDib"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172000,"/size":696,"@id":"GetFinalPathNameByHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25776,"/size":96,"@id":"LoadStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733488,"/size":16,"@id":"PackageFullNameFromProductId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":783040,"/size":48,"@id":"QueryInterruptTimePrecise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494400,"/size":32,"@id":"__imp_load_BaseIsDosApplication"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486464,"/size":32,"@id":"__imp_load_GetTimeFormatWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411808,"/size":134,"@id":"_dllonexit3_nolock"}

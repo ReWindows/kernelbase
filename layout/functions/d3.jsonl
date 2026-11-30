@@ -1,6 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":633552,"/size":24,"@id":"?DropFragment@URL_STRING@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180012,"/size":232,"@id":"BaseSetNameInReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498848,"/size":9,"@id":"CM_Is_Dock_Station_Present"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97624,"/size":124,"@id":"GetLocHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447824,"/size":16,"@id":"GetUnicodeStringToEightBitStringRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341200,"/size":28,"@id":"IsTimeZoneRedirectionEnabled"}
@@ -11,5 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":330976,"/size":288,"@id":"SetWaitableTimerEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631252,"/size":220,"@id":"UnicodeFromAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409104,"/size":64,"@id":"VirtualQueryEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504184,"/size":69,"@id":"_PrivCopyOffloadCapable$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483144,"/size":120,"@id":"__GSHandlerCheckCommon"}

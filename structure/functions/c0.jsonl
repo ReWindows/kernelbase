@@ -1,6 +1,6 @@
 {"@id":"?IsDosDrive@@YAHPEBG@Z","symbol_ids":["?IsDosDrive@@YAHPEBG@Z"]}
-{"@id":"?ParseApplicationUserModelId@Internal@ARI@@YAJPEBGPEAIPEAG12@Z","symbol_ids":["?ParseApplicationUserModelId@Internal@ARI@@YAJPEBGPEAIPEAG12@Z","ARI::Internal::ParseApplicationUserModelId"]}
-{"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z","symbol_ids":["?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z","AppIntegrityExtensions::PerformPathConsistencyChecks"]}
+{"@id":"?ParseApplicationUserModelId@Internal@ARI@@YAJPEBGPEAIPEAG12@Z","symbol_ids":["?ParseApplicationUserModelId@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"]}
+{"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z","symbol_ids":["?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"]}
 {"@id":"?StringCchCopyW@CommonHelper@@SA?BJPEAGIPEBG@Z","symbol_ids":["?StringCchCopyW@CommonHelper@@SA?BJPEAGIPEBG@Z"]}
 {"@id":"BasepGetVolumeGUIDFromNTName","symbol_ids":["BasepGetVolumeGUIDFromNTName"]}
 {"@id":"BasepMoveFileDelayed","symbol_ids":["BasepMoveFileDelayed"]}
