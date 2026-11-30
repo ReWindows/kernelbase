@@ -2,11 +2,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":92476,"/size":68,"@id":"?Reset@ShStrW@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12744,"/size":156,"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":761648,"/size":96,"@id":"AddAuditAccessAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818224,"/size":15,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612000,"/size":128,"@id":"CharPrevExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655696,"/size":112,"@id":"EnumCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316384,"/size":228,"@id":"EnumStateGetNextEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168368,"/size":96,"@id":"GetVolumeNameForVolumeMountPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502677,"/size":32,"@id":"GlobalAlloc$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402584,"/size":272,"@id":"PcwpSendIoctl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49824,"/size":64,"@id":"SetTEBLangID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82248,"/size":108,"@id":"StringCopyWorkerW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7344,"/size":352,"@id":"UpdatePackageStatusForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817056,"/size":10,"@id":"VarBstrFromBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491952,"/size":32,"@id":"api_ms_win_security_accesshlpr_l1_1_0_BuildSecurityDescriptorForSharingAccess"}

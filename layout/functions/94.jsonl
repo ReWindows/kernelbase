@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":455292,"/size":68,"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455292,"/size":58,"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250492,"/size":196,"@id":"?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16396,"/size":216,"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16396,"/size":210,"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201936,"/size":232,"@id":"AppXGetPackageSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669956,"/size":68,"@id":"CheckAndGetTheString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394848,"/size":224,"@id":"DeleteAllKeyValues"}

@@ -1,14 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":245736,"/size":1272,"@id":"?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245736,"/size":1266,"@id":"?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281184,"/size":276,"@id":"BasepCopyGetChunkInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":771712,"/size":112,"@id":"CalloutOnFiberStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277852,"/size":432,"@id":"CopyOffloadUpdateCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62132,"/size":64,"@id":"CreateLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670024,"/size":76,"@id":"CreateTransientParentChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506909,"/size":42,"@id":"DeleteFiber$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609644,"/size":348,"@id":"GetDirOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609184,"/size":112,"@id":"HasPolicyForegroundProcessingCompletedInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337696,"/size":144,"@id":"LocalFileTimeToFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498464,"/size":14,"@id":"RasEntryDlgW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632640,"/size":144,"@id":"SHRegCreateUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498224,"/size":256,"@id":"SetHandleCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351072,"/size":176,"@id":"SetThreadErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67776,"/size":96,"@id":"SizeofResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671352,"/size":220,"@id":"TestNameForScriptAndRegion"}

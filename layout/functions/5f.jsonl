@@ -1,3 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":820896,"/size":15,"@id":"CoInternetCreateSecurityManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163376,"/size":64,"@id":"GetFullPathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":736960,"/size":64,"@id":"GetPackageResourcesContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252160,"/size":248,"@id":"GetPackageStatus"}
@@ -9,4 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":373936,"/size":232,"@id":"ReadFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220496,"/size":708,"@id":"RegGetValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346336,"/size":80,"@id":"SetThreadInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692752,"/size":688,"@id":"SetThreadpoolStackInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692752,"/size":44,"@id":"SetThreadpoolStackInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820000,"/size":21,"@id":"UrlCombineA#1"}

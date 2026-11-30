@@ -1,7 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":743236,"/size":16,"@id":"??1?$AutoPtrRtlHeap@U_WIN32_FIND_DATAW@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231828,"/size":52,"@id":"?IsCharacterValid@ReservedForLocalUse@@YA_NG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76692,"/size":180,"@id":"?baseAccept@URL_STRING@@IEAAXG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76692,"/size":171,"@id":"?baseAccept@URL_STRING@@IEAAXG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29940,"/size":496,"@id":"ConsoleAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815456,"/size":20,"@id":"GdipCloneBitmapAreaI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648272,"/size":464,"@id":"NlsSetSingleOverride"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97808,"/size":208,"@id":"NlsStrLenW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399888,"/size":160,"@id":"PcwAddQueryItem"}
@@ -10,3 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":650352,"/size":460,"@id":"SetCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611648,"/size":64,"@id":"WerUnregisterRuntimeExceptionModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":699216,"/size":32,"@id":"_c_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816576,"/size":15,"@id":"acmStreamOpen"}

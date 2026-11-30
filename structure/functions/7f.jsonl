@@ -13,5 +13,6 @@
 {"@id":"SetFileSecurityW","symbol_ids":["SetFileSecurityW"]}
 {"@id":"SetSystemTimeAdjustment","symbol_ids":["SetSystemTimeAdjustment"]}
 {"@id":"StrToIntA","symbol_ids":["StrToIntA"]}
-{"@id":"UrlEscapeW","symbol_ids":["UrlEscapeW"]}
+{"@id":"UrlEscapeW","symbol_ids":["UrlEscapeW","UrlUnescapeW"]}
 {"@id":"__imp_load_WerpGetDebugger","symbol_ids":["__imp_load_WerpGetDebugger"]}
+{"@id":"wvnsprintfW","symbol_ids":["wvnsprintfW"]}

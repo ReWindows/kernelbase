@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":227828,"/size":252,"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442668,"/size":72,"@id":"?Unsubscribe@StateChangeNotification@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227828,"/size":233,"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442668,"/size":64,"@id":"?Unsubscribe@StateChangeNotification@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821296,"/size":26,"@id":"AcquireIAMKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263568,"/size":96,"@id":"OpenState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654260,"/size":552,"@id":"SetTwoDigitYearInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132928,"/size":80,"@id":"SwitchedCloseHandleRaiseUMException_Current"}

@@ -9,5 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":770128,"/size":48,"@id":"UnregisterBadMemoryNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637568,"/size":400,"@id":"UrlCompareA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359136,"/size":112,"@id":"VirtualProtectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499632,"/size":23,"@id":"WebGetCookies"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621896,"/size":60,"@id":"_TlgCreateWsz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485792,"/size":20,"@id":"__imp_load_CheckDBCSEnabledExt"}

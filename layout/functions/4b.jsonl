@@ -1,10 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":731248,"/size":292,"@id":"?EnumerateSettingNodes@StateAtom@@QEBAJPEAUtag_STATE_ENUM_ITEM@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726624,"/size":176,"@id":"?GetPublisherCacheFolder@StateSpace@@QEAAJPEBGPEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250336,"/size":76,"@id":"?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206836,"/size":160,"@id":"?Insert@StringBuilder@Common@@QEAAJKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250336,"/size":67,"@id":"?GetThreadImpersonationToken@ImpersonationContext@Common@@SAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206836,"/size":153,"@id":"?Insert@StringBuilder@Common@@QEAAJKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211692,"/size":128,"@id":"?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741296,"/size":128,"@id":"AppXGetDevelopmentMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172696,"/size":208,"@id":"BasepGetFileNameInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813888,"/size":20,"@id":"CoreUICreateDuplicateWindowFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670368,"/size":140,"@id":"DestroyCodePageHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43072,"/size":96,"@id":"GetConsoleScreenBufferInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821744,"/size":32,"@id":"GetCustomAccentPath"}
@@ -19,6 +20,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":442896,"/size":320,"@id":"SHRegQueryInfoUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446016,"/size":112,"@id":"SetProcessShutdownParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628928,"/size":112,"@id":"StrCSpnIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823728,"/size":48,"@id":"WTSFreeMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823728,"/size":16,"@id":"WTSFreeMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495232,"/size":32,"@id":"__imp_load_AppxValidatePackages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493808,"/size":32,"@id":"__imp_load_TermsrvCreateRegEntry"}

@@ -1,9 +1,12 @@
 {"@id":"?Load@BcryptLibrary@Common@@SAJXZ","symbol_ids":["?Load@BcryptLibrary@Common@@SAJXZ"]}
-{"@id":"?_PrivCreateNonRelativeUSKeyW@@YAJPEBGKKPEAUtagUSKEY@@@Z","symbol_ids":["?_PrivCreateNonRelativeUSKeyW@@YAJPEBGKKPEAUtagUSKEY@@@Z"]}
+{"@id":"?_PrivCreateNonRelativeUSKeyW@@YAJPEBGKKPEAUtagUSKEY@@@Z","symbol_ids":["?_PrivCreateNonRelativeUSKeyW@@YAJPEBGKKPEAUtagUSKEY@@@Z","_PrivCreateNonRelativeUSKeyW"]}
 {"@id":"AppXGetPackageCapabilities","symbol_ids":["AppXGetPackageCapabilities"]}
 {"@id":"CreateFileMappingW","symbol_ids":["CreateFileMappingW"]}
 {"@id":"CreatePrivateObjectSecurity","symbol_ids":["CreatePrivateObjectSecurity"]}
 {"@id":"EnumSystemLocalesW","symbol_ids":["EnumSystemLocalesW"]}
+{"@id":"GetConsoleInputExeNameW$fin$0","symbol_ids":["GetConsoleInputExeNameW$fin$0"]}
 {"@id":"GetExitCodeProcess","symbol_ids":["GetExitCodeProcess"]}
+{"@id":"GetLongPathNameA$fin$0","symbol_ids":["GetLongPathNameA$fin$0"]}
+{"@id":"PathMatchSingleSpec","symbol_ids":["PathMatchSingleSpec"]}
 {"@id":"RegRestoreKeyW","symbol_ids":["RegRestoreKeyW"]}
 {"@id":"SetCurrentDirectoryA","symbol_ids":["SetCurrentDirectoryA"]}

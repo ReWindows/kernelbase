@@ -1,12 +1,15 @@
 {"@id":"?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z","symbol_ids":["?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z"]}
 {"@id":"BasepIoCompletion","symbol_ids":["BasepIoCompletion"]}
+{"@id":"CStdStubBuffer_QueryInterface","symbol_ids":["CStdStubBuffer_QueryInterface","IUnknown_QueryInterface_Proxy"]}
 {"@id":"CloseAllProcessHandles","symbol_ids":["CloseAllProcessHandles"]}
-{"@id":"GetCustomAccentLoadStatus","symbol_ids":["GetCustomAccentLoadStatus"]}
+{"@id":"GetCustomAccentLoadStatus","symbol_ids":["GetCustomAccentLoadStatus","GetStorageDebugInfo","GetStorageInstanceCount","PropVariantToBoolean","PropVariantToInt32","PropVariantToUInt32","VariantToBoolean","VariantToInt32","VariantToUInt32"]}
 {"@id":"GetFileType","symbol_ids":["GetFileType"]}
 {"@id":"GetVersion_Win8","symbol_ids":["GetVersion_Win8"]}
 {"@id":"IsAreThereVisibleLogoffScriptsInternalWorkerPresent","symbol_ids":["IsAreThereVisibleLogoffScriptsInternalWorkerPresent","IsAreThereVisibleShutdownScriptsInternalWorkerPresent","IsEnterCriticalPolicySectionInternalWorkerPresent","IsForceSyncFgPolicyInternalWorkerPresent","IsFreeGPOListInternalAWorkerPresent","IsFreeGPOListInternalWWorkerPresent","IsGenerateGPNotificationInternalWorkerPresent","IsGetAppliedGPOListInternalAWorkerPresent","IsGetAppliedGPOListInternalWWorkerPresent","IsGetGPOListInternalAWorkerPresent","IsGetGPOListInternalWWorkerPresent","IsGetNextFgPolicyRefreshInfoInternalWorkerPresent","IsGetPreviousFgPolicyRefreshInfoInternalWorkerPresent","IsHasPolicyForegroundProcessingCompletedInternalWorkerPresent","IsIsSyncForegroundPolicyRefreshWorkerPresent","IsLeaveCriticalPolicySectionInternalWorkerPresent","IsRefreshPolicyExInternalWorkerPresent","IsRefreshPolicyInternalWorkerPresent","IsRegisterGPNotificationInternalWorkerPresent","IsRsopLoggingEnabledInternalWorkerPresent","IsUnregisterGPNotificationInternalWorkerPresent","IsWaitForMachinePolicyForegroundProcessingInternalWorkerPresent","IsWaitForUserPolicyForegroundProcessingInternalWorkerPresent"]}
+{"@id":"LoadResource$filt$0","symbol_ids":["LoadResource$filt$0"]}
 {"@id":"MinSortGetSortKey","symbol_ids":["MinSortGetSortKey"]}
 {"@id":"OpenLocaleKey","symbol_ids":["OpenLocaleKey"]}
 {"@id":"RegSetKeySecurity","symbol_ids":["RegSetKeySecurity"]}
 {"@id":"SearchPathA","symbol_ids":["SearchPathA"]}
 {"@id":"__imp_load_GetPreviousFgPolicyRefreshInfoInternalWorker","symbol_ids":["__imp_load_GetPreviousFgPolicyRefreshInfoInternalWorker"]}
+{"@id":"wsprintfA","symbol_ids":["wsprintfA","wsprintfW"]}

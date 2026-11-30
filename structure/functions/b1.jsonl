@@ -1,7 +1,8 @@
 {"@id":"?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z","symbol_ids":["?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z"]}
-{"@id":"?RegQueryStringAlloc@@YAJPEAUHKEY__@@PEBGPEAPEAG@Z","symbol_ids":["?RegQueryStringAlloc@@YAJPEAUHKEY__@@PEBGPEAPEAG@Z"]}
+{"@id":"?RegQueryStringAlloc@@YAJPEAUHKEY__@@PEBGPEAPEAG@Z","symbol_ids":["?RegQueryStringAlloc@@YAJPEAUHKEY__@@PEBGPEAPEAG@Z","RegQueryStringAlloc"]}
 {"@id":"AreThereVisibleLogoffScriptsInternal","symbol_ids":["AreThereVisibleLogoffScriptsInternal"]}
 {"@id":"CharNextA","symbol_ids":["CharNextA"]}
+{"@id":"DirAddEntry","symbol_ids":["DirAddEntry","DirFindEntry","DirModifyDN","DirModifyEntry","DirNotifyUnRegister","DirOperationControl","DirRead","DirRemoveEntry","DirSearch"]}
 {"@id":"EnumResourceNamesInternal","symbol_ids":["EnumResourceNamesInternal"]}
 {"@id":"GetFileVersionInfoExW","symbol_ids":["GetFileVersionInfoExW"]}
 {"@id":"GetThreadPriorityBoost","symbol_ids":["GetThreadPriorityBoost"]}
@@ -12,4 +13,5 @@
 {"@id":"MsiSetInternalUI","symbol_ids":["MsiSetInternalUI"]}
 {"@id":"OpenClassesRootInternal","symbol_ids":["OpenClassesRootInternal"]}
 {"@id":"PathMatchSpecW","symbol_ids":["PathMatchSpecW"]}
+{"@id":"RtlStringVPrintfWorkerW","symbol_ids":["RtlStringVPrintfWorkerW"]}
 {"@id":"Template_jj","symbol_ids":["Template_jj"]}

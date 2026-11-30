@@ -1,10 +1,14 @@
 {"@id":"??1FindFileHandle@?A0x3f6af734@@QEAA@XZ","symbol_ids":["??1FindFileHandle@?A0x3f6af734@@QEAA@XZ"]}
 {"@id":"?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z","symbol_ids":["?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z"]}
-{"@id":"?IsStringProhibited@ReservedForLocalUse@@YA_NIPEBG@Z","symbol_ids":["?IsStringProhibited@ReservedForLocalUse@@YA_NIPEBG@Z"]}
+{"@id":"?IsStringProhibited@ReservedForLocalUse@@YA_NIPEBG@Z","symbol_ids":["?IsStringProhibited@ReservedForLocalUse@@YA_NIPEBG@Z","ReservedForLocalUse::IsStringProhibited"]}
+{"@id":"ApphelpCheckShellObject","symbol_ids":["ApphelpCheckShellObject"]}
 {"@id":"BaseFormatTimeOut","symbol_ids":["BaseFormatTimeOut"]}
 {"@id":"ConvertGroupingWordsToInt","symbol_ids":["ConvertGroupingWordsToInt"]}
 {"@id":"DoFormatCurrency","symbol_ids":["DoFormatCurrency"]}
 {"@id":"KernelBaseGetGlobalData","symbol_ids":["KernelBaseGetGlobalData"]}
+{"@id":"LocalLock$fin$1","symbol_ids":["LocalLock$fin$1"]}
 {"@id":"SHRegGetBoolUSValueW","symbol_ids":["SHRegGetBoolUSValueW"]}
 {"@id":"ValidateString","symbol_ids":["ValidateString"]}
+{"@id":"WSDUriDecode","symbol_ids":["WSDUriDecode","WSDUriEncode"]}
+{"@id":"WebQueryHttpResponseVersion","symbol_ids":["WebQueryHttpResponseVersion"]}
 {"@id":"__tailMerge_ext_ms_win_gpapi_grouppolicy_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_gpapi_grouppolicy_l1_1_0_dll"]}

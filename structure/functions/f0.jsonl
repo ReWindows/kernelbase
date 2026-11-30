@@ -4,12 +4,14 @@
 {"@id":"BasepSetThreadBackground","symbol_ids":["BasepSetThreadBackground"]}
 {"@id":"CreateHardLinkA","symbol_ids":["CreateHardLinkA"]}
 {"@id":"FlsGetValue","symbol_ids":["FlsGetValue"]}
+{"@id":"GdipGetCompositingQuality","symbol_ids":["GdipGetCompositingQuality","GdipGetInterpolationMode","GdipGetPixelOffsetMode","GdipGetSmoothingMode"]}
 {"@id":"GetFileAttributesA","symbol_ids":["GetFileAttributesA"]}
 {"@id":"GetInstalledMUILanguages","symbol_ids":["GetInstalledMUILanguages"]}
 {"@id":"McGenControlCallbackV2","symbol_ids":["McGenControlCallbackV2"]}
 {"@id":"PackageFamilyNameFromFullName","symbol_ids":["PackageFamilyNameFromFullName"]}
 {"@id":"PathRemoveFileSpecW","symbol_ids":["PathRemoveFileSpecW"]}
 {"@id":"PssWalkMarkerRewind","symbol_ids":["PssWalkMarkerRewind","PssWalkMarkerSeekToBeginning"]}
+{"@id":"PsspValidateWin32WalkMarker$filt$0","symbol_ids":["PsspValidateWin32WalkMarker$filt$0"]}
 {"@id":"ReadDirectoryChangesW","symbol_ids":["ReadDirectoryChangesW"]}
 {"@id":"RegDeleteKeyValueW","symbol_ids":["RegDeleteKeyValueW"]}
 {"@id":"SHGlobalCounterGetValue","symbol_ids":["SHGlobalCounterGetValue"]}

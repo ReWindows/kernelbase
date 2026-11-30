@@ -1,8 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":495752,"/size":32,"@id":"?IsFileSystemObjectTrustable@TrustLabelAceHelpers@@SAJPEBGPEAX_N22PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619639,"/size":64,"@id":"BasepWriteRestartState$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257904,"/size":56,"@id":"CloseStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365760,"/size":464,"@id":"GetEnvironmentVariableA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102096,"/size":336,"@id":"GetLocaleInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500276,"/size":91,"@id":"GetShortPathNameW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351248,"/size":144,"@id":"GetThreadTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498656,"/size":15,"@id":"RpcEpRegisterW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184504,"/size":8020,"@id":"SPCallGetAppPackageOrigin"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359520,"/size":412,"@id":"SetUnhandledExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51848,"/size":300,"@id":"SetupMainNlsFiles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97040,"/size":160,"@id":"StrCmpNW"}

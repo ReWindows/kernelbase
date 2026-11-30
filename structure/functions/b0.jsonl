@@ -3,6 +3,7 @@
 {"@id":"AccessCheck","symbol_ids":["AccessCheck"]}
 {"@id":"AcmEngineCreate","symbol_ids":["AcmEngineCreate","AcmEngineGenerateMigXml"]}
 {"@id":"BaseDllFreeResourceId","symbol_ids":["BaseDllFreeResourceId"]}
+{"@id":"CoGetContextToken","symbol_ids":["CoGetContextToken","CoIncrementMTAUsage","CreateOutlookApp","FmsFreeEnumerator","FmsInitializeEnumerator","GetAllHostNames","GetCurrentProcessExplicitAppUserModelID","GetCurrentWindow","GetSettingsEnvironmentInstance","SHCreateGroupsStartLayoutResolver","SHCreatePortraitStartLayoutResolver","SHCreateThreadUndoManager","SHGetDesktopFolder","SHGetMalloc","SHGetThreadUndoManager","WSDXMLCreateContext"]}
 {"@id":"CreateIoCompletionPort","symbol_ids":["CreateIoCompletionPort"]}
 {"@id":"GetEightBitStringToUnicodeSizeRoutine","symbol_ids":["GetEightBitStringToUnicodeSizeRoutine"]}
 {"@id":"GetSecurityDescriptorGroup","symbol_ids":["GetSecurityDescriptorGroup"]}
@@ -10,4 +11,5 @@
 {"@id":"ParseURLA","symbol_ids":["ParseURLA"]}
 {"@id":"PathSearchAndQualifyW","symbol_ids":["PathSearchAndQualifyW"]}
 {"@id":"RegDeleteKeyExW","symbol_ids":["RegDeleteKeyExW"]}
+{"@id":"SignalObjectAndWait$fin$0","symbol_ids":["SignalObjectAndWait$fin$0"]}
 {"@id":"Template_jqq","symbol_ids":["Template_jqq"]}

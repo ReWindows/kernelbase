@@ -1,11 +1,13 @@
-{"@id":"?DefaultBreakSegments@@YAXPEAGPEAU_UrlParts@@@Z","symbol_ids":["?DefaultBreakSegments@@YAXPEAGPEAU_UrlParts@@@Z"]}
-{"@id":"?DetectAndFeedScheme@URL@@QEAAHPEAVURL_STRING@@H@Z","symbol_ids":["?DetectAndFeedScheme@URL@@QEAAHPEAVURL_STRING@@H@Z"]}
+{"@id":"?DefaultBreakSegments@@YAXPEAGPEAU_UrlParts@@@Z","symbol_ids":["?DefaultBreakSegments@@YAXPEAGPEAU_UrlParts@@@Z","DefaultBreakSegments"]}
+{"@id":"?DetectAndFeedScheme@URL@@QEAAHPEAVURL_STRING@@H@Z","symbol_ids":["?DetectAndFeedScheme@URL@@QEAAHPEAVURL_STRING@@H@Z","URL::DetectAndFeedScheme"]}
 {"@id":"?EtwLogEvent@Internal@ARI@@YAXAEBU_EVENT_DESCRIPTOR@@KPEAU_EVENT_DATA_DESCRIPTOR@@@Z","symbol_ids":["?EtwLogEvent@Internal@ARI@@YAXAEBU_EVENT_DESCRIPTOR@@KPEAU_EVENT_DATA_DESCRIPTOR@@@Z"]}
 {"@id":"AppContainerLookupDisplayNameMrtReference","symbol_ids":["AppContainerLookupDisplayNameMrtReference"]}
 {"@id":"BasepAdjustObjectAttributesForPrivateNamespace","symbol_ids":["BasepAdjustObjectAttributesForPrivateNamespace"]}
 {"@id":"CreateTimerQueue","symbol_ids":["CreateTimerQueue"]}
+{"@id":"CryptEnumProvidersA","symbol_ids":["CryptEnumProvidersA","CryptEnumProvidersW"]}
 {"@id":"EnumProcessModulesInternal","symbol_ids":["EnumProcessModulesInternal"]}
 {"@id":"EnumStateDestroy","symbol_ids":["EnumStateDestroy"]}
 {"@id":"GetSortNode","symbol_ids":["GetSortNode"]}
 {"@id":"RegKrnGetClassesEnumTableAddressInternal","symbol_ids":["RegKrnGetClassesEnumTableAddressInternal"]}
 {"@id":"SHRegGetBoolUSValueA","symbol_ids":["SHRegGetBoolUSValueA"]}
+{"@id":"mciSendCommandW","symbol_ids":["mciSendCommandW","mciSendStringW"]}
