@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":746812,"/size":1044,"@id":"?CreateSecurityDescriptorForRootKey@AppXMiniRepository@@SAJPEAXPEAKPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75724,"/size":64,"@id":"?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241480,"/size":60,"@id":"?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393456,"/size":256,"@id":"?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239980,"/size":60,"@id":"?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393456,"/size":247,"@id":"?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412640,"/size":64,"@id":"AdjustTokenPrivileges"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9360,"/size":112,"@id":"AppContainerRegisterSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316236,"/size":140,"@id":"BaseRegCloseKeyInternal"}
@@ -9,9 +9,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":678700,"/size":308,"@id":"CreateAndMapFileSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24544,"/size":36,"@id":"CreateAppContainerToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35744,"/size":256,"@id":"FindClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813952,"/size":15,"@id":"GdipCreateImageAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607280,"/size":96,"@id":"GenerateGPNotificationInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816736,"/size":30,"@id":"IsNetworkAlive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":736912,"/size":32,"@id":"RemovePackageStatusForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":789904,"/size":384,"@id":"SetComputerNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192592,"/size":112,"@id":"StringCchLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40284,"/size":340,"@id":"_LoadGlobalCacheGeneration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491472,"/size":32,"@id":"api_ms_win_core_shutdown_l1_1_1_InitiateShutdownW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491440,"/size":32,"@id":"api_ms_win_core_shutdown_l1_1_1_InitiateShutdownW"}

@@ -1,6 +1,7 @@
 {"@id":"?CommonHeapReAllocDefault@@YAJPEAX_K1PEAPEAX@Z","symbol_ids":["?CommonHeapReAllocDefault@@YAJPEAX_K1PEAPEAX@Z"]}
-{"@id":"?GetStateVersion@StateSpace@@QEAAJPEAIPEAH@Z","symbol_ids":["?GetStateVersion@StateSpace@@QEAAJPEAIPEAH@Z"]}
+{"@id":"?GetStateVersion@StateSpace@@QEAAJPEAIPEAH@Z","symbol_ids":["?GetStateVersion@StateSpace@@QEAAJPEAIPEAH@Z","StateSpace::GetStateVersion"]}
 {"@id":"?UrlApplyDefaultScheme@@YAJPEBGPEAVShStrW@@@Z","symbol_ids":["?UrlApplyDefaultScheme@@YAJPEBGPEAVShStrW@@@Z"]}
+{"@id":"GetCurrentUserSid","symbol_ids":["GetCurrentUserSid"]}
 {"@id":"GetNamedPipeAttribute","symbol_ids":["GetNamedPipeAttribute"]}
 {"@id":"GetProcessorSystemCycleTime","symbol_ids":["GetProcessorSystemCycleTime"]}
 {"@id":"GetSecurityDescriptorSacl","symbol_ids":["GetSecurityDescriptorSacl"]}
@@ -8,4 +9,6 @@
 {"@id":"InitJapaneseEraStruct","symbol_ids":["InitJapaneseEraStruct"]}
 {"@id":"IsFileOwnedByTrustedInstaller","symbol_ids":["IsFileOwnedByTrustedInstaller"]}
 {"@id":"IsValidAcl","symbol_ids":["IsValidAcl"]}
+{"@id":"PerfStartProviderEx#1","symbol_ids":["PerfStartProviderEx"]}
+{"@id":"SHPackDispParams","symbol_ids":["SHPackDispParams"]}
 {"@id":"memcpy","symbol_ids":["memcpy"]}

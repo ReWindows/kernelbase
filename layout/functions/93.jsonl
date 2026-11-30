@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":183440,"/size":528,"@id":"?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74220,"/size":204,"@id":"?CopySegment@URL@@QEAAPEBGPEBGPEAVURL_STRING@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183440,"/size":509,"@id":"?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74220,"/size":198,"@id":"?CopySegment@URL@@QEAAPEBGPEBGPEAVURL_STRING@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24936,"/size":40,"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451680,"/size":40,"@id":"BaseFreeAppCompatDataForProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615412,"/size":328,"@id":"BasepCsvEnableDirectIO"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143456,"/size":1600,"@id":"BasepLoadLibraryAsDataFileInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23424,"/size":80,"@id":"GetCurrentPackageContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41968,"/size":92,"@id":"GetSortHashValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497952,"/size":16,"@id":"IStream_ReadStrLong"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674808,"/size":136,"@id":"IsValidCurrencyFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496736,"/size":10,"@id":"LsCreateContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81200,"/size":448,"@id":"PathCchCombineEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":781408,"/size":76,"@id":"QueryUnbiasedInterruptTimePrecise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":767920,"/size":272,"@id":"ReclaimVirtualMemory"}

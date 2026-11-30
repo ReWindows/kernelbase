@@ -1,11 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":437744,"/size":160,"@id":"?Create@?$StateEnumerator@VRegKeyItemFetcher@@@@SAJIPEAUtag_STATE_ENUM_ITEM@@PEAVRegKeyItemFetcher@@0PEAIPEA_NPEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20552,"/size":280,"@id":"?OpenPackage@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437744,"/size":148,"@id":"?Create@?$StateEnumerator@VRegKeyItemFetcher@@@@SAJIPEAUtag_STATE_ENUM_ITEM@@PEAVRegKeyItemFetcher@@0PEAIPEA_NPEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20552,"/size":268,"@id":"?OpenPackage@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424668,"/size":372,"@id":"BasepSetProcessBackground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375280,"/size":80,"@id":"CreatePrivateObjectSecurityEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501285,"/size":32,"@id":"CreateProcessInternalA$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56964,"/size":140,"@id":"FindVersionResourceSafe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454096,"/size":60,"@id":"GetCurrentPackageApplicationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492356,"/size":92,"@id":"IsBasepNotifyLoadStringResourcePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":688240,"/size":80,"@id":"MinSortIsDefinedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496576,"/size":10,"@id":"NetIsServiceAccount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679576,"/size":144,"@id":"NlsCreateDataFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481900,"/size":12,"@id":"NtTerminateProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437024,"/size":176,"@id":"ReadFileScatter"}

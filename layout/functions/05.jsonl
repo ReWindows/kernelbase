@@ -1,13 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":89208,"/size":368,"@id":"?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89208,"/size":359,"@id":"?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749240,"/size":244,"@id":"?IsKeyOwnedByUser@RegistryKey@Common@@SAJQEAUHKEY__@@PEAXPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21668,"/size":124,"@id":"?Unregister@StateLock@@SAJPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352280,"/size":120,"@id":"?_HashData@@YAXPEBEKPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263584,"/size":76,"@id":"AcquireStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":798444,"/size":148,"@id":"BaseValidateNetbiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771504,"/size":27,"@id":"BasepIoCompletion$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360928,"/size":64,"@id":"DeactivateActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505170,"/size":185,"@id":"EnumResourceNamesInternal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429360,"/size":80,"@id":"FlushFileBuffers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46448,"/size":48,"@id":"GetFileVersionInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384608,"/size":88,"@id":"LoadLibraryExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702372,"/size":394,"@id":"PathMatchSingleSpec#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212832,"/size":416,"@id":"SHRegQueryUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59400,"/size":136,"@id":"ValidateLocaleRegistryKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485728,"/size":32,"@id":"__imp_load_QuirkIsEnabledForPackage2Worker"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":750408,"/size":312,"@id":"?CreateMappingsRegistryKey@AppContainerRegistration@@CAJAEAVRegistryKey@Common@@PEBGPEAXPEAV23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243884,"/size":264,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243884,"/size":256,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450272,"/size":16,"@id":"GetOEMCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645168,"/size":92,"@id":"GetPtrCalDataByEra"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646552,"/size":40,"@id":"NlsGetEtwStringByteSize"}
@@ -10,4 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":627584,"/size":112,"@id":"StrChrNIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25260,"/size":128,"@id":"Template_qjj"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638672,"/size":240,"@id":"UrlIsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491264,"/size":32,"@id":"ext_ms_win_mpr_multipleproviderrouter_l1_1_0_DoBroadcastSystemMessageWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820704,"/size":20,"@id":"WdiGetQueuedResolutionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491232,"/size":32,"@id":"ext_ms_win_mpr_multipleproviderrouter_l1_1_0_DoBroadcastSystemMessageWorker"}

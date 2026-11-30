@@ -7,8 +7,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":141792,"/size":112,"@id":"GetLocaleInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413520,"/size":192,"@id":"GetPackageTargetPlatformProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":816928,"/size":32,"@id":"GetScaleFactorForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501929,"/size":81,"@id":"GetVolumeInformationByHandleW$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231200,"/size":24,"@id":"PackageIdFromFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454688,"/size":80,"@id":"PathQuoteSpacesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448992,"/size":224,"@id":"RegFlushKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328704,"/size":80,"@id":"StrChrA_MB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421072,"/size":160,"@id":"TerminateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821408,"/size":15,"@id":"mmioOpenW"}

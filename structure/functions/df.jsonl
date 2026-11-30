@@ -3,9 +3,11 @@
 {"@id":"BasepTpIoFinalizationCallback","symbol_ids":["BasepTpIoFinalizationCallback"]}
 {"@id":"GetThreadErrorMode","symbol_ids":["GetThreadErrorMode"]}
 {"@id":"NamedPipeEventEnum","symbol_ids":["NamedPipeEventEnum"]}
+{"@id":"PropVariantToInt64WithDefault","symbol_ids":["PropVariantToInt64WithDefault","PropVariantToStringWithDefault","PropVariantToUInt64WithDefault","VariantToInt64WithDefault","VariantToStringWithDefault","VariantToUInt64WithDefault"]}
 {"@id":"PssDuplicateSnapshot","symbol_ids":["PssDuplicateSnapshot"]}
 {"@id":"ReadConsoleInputA","symbol_ids":["ReadConsoleInputA"]}
 {"@id":"StrRChrIA","symbol_ids":["StrRChrIA"]}
 {"@id":"StrSpnA","symbol_ids":["StrSpnA"]}
+{"@id":"WSCDeinstallProvider","symbol_ids":["WSCDeinstallProvider","WSCDeinstallProvider32"]}
 {"@id":"WriteConsoleInputA","symbol_ids":["WriteConsoleInputA"]}
 {"@id":"__imp_load_UnregisterGPNotificationInternalWorker","symbol_ids":["__imp_load_UnregisterGPNotificationInternalWorker"]}

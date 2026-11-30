@@ -1,4 +1,4 @@
-{"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z","symbol_ids":["?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"]}
+{"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z","symbol_ids":["?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z","ReservedForLocalUse::GetDynamicApplicationContentUriRules"]}
 {"@id":"?NtCloseHandleHelper@Common@@YAXPEAX@Z","symbol_ids":["?NtCloseHandleHelper@Common@@YAXPEAX@Z"]}
 {"@id":"BaseRegQueryValueInternal","symbol_ids":["BaseRegQueryValueInternal"]}
 {"@id":"GetModuleInformation","symbol_ids":["GetModuleInformation","K32GetModuleInformation"]}
@@ -7,5 +7,6 @@
 {"@id":"MapViewOfFileExNuma","symbol_ids":["MapViewOfFileExNuma"]}
 {"@id":"QueryThreadpoolStackInformation","symbol_ids":["QueryThreadpoolStackInformation"]}
 {"@id":"RegDeleteTreeA","symbol_ids":["RegDeleteTreeA"]}
+{"@id":"SHBindToParent","symbol_ids":["SHBindToParent"]}
 {"@id":"StrCatChainW","symbol_ids":["StrCatChainW"]}
 {"@id":"VerifyPackageRelativeApplicationId","symbol_ids":["VerifyPackageRelativeApplicationId"]}
