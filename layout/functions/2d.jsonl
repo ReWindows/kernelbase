@@ -1,20 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":935036,"/size":220,"@id":"?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859672,"/size":160,"@id":"?PathCchIsRootA@@YAHPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":935100,"/size":220,"@id":"?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859736,"/size":160,"@id":"?PathCchIsRootA@@YAHPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234556,"/size":47,"@id":"?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536592,"/size":16,"@id":"AutoTrace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760840,"/size":480,"@id":"BasepWriteRestartState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536816,"/size":16,"@id":"AutoTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760904,"/size":480,"@id":"BasepWriteRestartState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425344,"/size":432,"@id":"CreateFiberEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":989648,"/size":48,"@id":"FillConsoleOutputAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1062176,"/size":15,"@id":"FmsGetCurrentFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1005568,"/size":48,"@id":"FreeUserPhysicalPages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1023172,"/size":192,"@id":"GetClientDynamicTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":989712,"/size":48,"@id":"FillConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1062288,"/size":15,"@id":"FmsGetCurrentFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1005632,"/size":48,"@id":"FreeUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1023284,"/size":192,"@id":"GetClientDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469924,"/size":316,"@id":"GetNumberFormatWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":887616,"/size":208,"@id":"GetStateVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887680,"/size":208,"@id":"GetStateVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128144,"/size":256,"@id":"PathCchIsRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453568,"/size":112,"@id":"PathGetArgsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117600,"/size":12,"@id":"PathIsRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515200,"/size":48,"@id":"PathStripToRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562320,"/size":64,"@id":"RemoveDllDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515424,"/size":48,"@id":"PathStripToRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562544,"/size":64,"@id":"RemoveDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351060,"/size":188,"@id":"ValStateAddValueToSortedValues"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536656,"/size":16,"@id":"glGetError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":942192,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_07c576da55dd6c8cd33b88a5da5c3e0d> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536880,"/size":16,"@id":"glGetError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":942256,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_07c576da55dd6c8cd33b88a5da5c3e0d> >::NotifyFailure"}
