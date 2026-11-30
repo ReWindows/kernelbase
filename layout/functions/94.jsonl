@@ -7,10 +7,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":400760,"/size":232,"@id":"DeleteAllKeyValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92400,"/size":160,"@id":"GetDeviceDriverBaseNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120768,"/size":204,"@id":"MakeLocHashNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705712,"/size":104,"@id":"NlsClearAndSpinCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728480,"/size":16,"@id":"PathMatchSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780672,"/size":96,"@id":"PcwClearCounterSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705840,"/size":104,"@id":"NlsClearAndSpinCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728608,"/size":16,"@id":"PathMatchSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780800,"/size":96,"@id":"PcwClearCounterSetSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352992,"/size":144,"@id":"SHRegOpenUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410128,"/size":96,"@id":"StrRChrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501936,"/size":32,"@id":"__imp_load_BaseDumpAppcompatCacheWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510016,"/size":32,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509328,"/size":32,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray"}
