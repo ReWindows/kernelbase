@@ -33,6 +33,7 @@
 {"@id":"ObtainUserAgentString","symbol_ids":["ObtainUserAgentString"]}
 {"@id":"PathIsPrefixA","symbol_ids":["PathIsPrefixA"]}
 {"@id":"PerfpAddInstanceToStream","symbol_ids":["PerfpAddInstanceToStream"]}
+{"@id":"PpfGenerateFinalPcrValuesForPpfEventLog","symbol_ids":["PpfGenerateFinalPcrValuesForPpfEventLog"]}
 {"@id":"ReadFile$filt$0","symbol_ids":["ReadFile$filt$0"]}
 {"@id":"RegOpenUserClassesRoot#1","symbol_ids":["RegOpenUserClassesRoot"]}
 {"@id":"ReservedForLocalUse::PackageListEntry::ClearPackageList","symbol_ids":["ReservedForLocalUse::PackageListEntry::ClearPackageList"]}

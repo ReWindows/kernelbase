@@ -43,6 +43,7 @@
 {"@id":"PeerFreeData","symbol_ids":["PeerFreeData"]}
 {"@id":"PeerGroupGetEventData","symbol_ids":["PeerGroupGetEventData"]}
 {"@id":"PerfpValidateCounter","symbol_ids":["PerfpValidateCounter"]}
+{"@id":"PpfCancelTransform","symbol_ids":["PpfCancelTransform"]}
 {"@id":"RegSaveKeyExW#1","symbol_ids":["RegSaveKeyExW"]}
 {"@id":"RpcServerRegisterIf3","symbol_ids":["RpcServerRegisterIf3"]}
 {"@id":"SHDoDragDropWithPreferredEffect","symbol_ids":["SHDoDragDropWithPreferredEffect"]}

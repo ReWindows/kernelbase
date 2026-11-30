@@ -45,6 +45,7 @@
 {"@id":"PerfpGetStringSize","symbol_ids":["PerfpGetStringSize"]}
 {"@id":"PostUIActions","symbol_ids":["PostUIActions"]}
 {"@id":"PowerGetOverlaySchemes","symbol_ids":["PowerGetOverlaySchemes"]}
+{"@id":"PpfLock","symbol_ids":["PpfLock"]}
 {"@id":"RegisterProtocolMonitor","symbol_ids":["RegisterProtocolMonitor"]}
 {"@id":"SHExpandEnvironmentStringsW#1","symbol_ids":["SHExpandEnvironmentStringsW"]}
 {"@id":"SampGetHasNeverTime","symbol_ids":["SampGetHasNeverTime","SampGetWillNeverTime"]}

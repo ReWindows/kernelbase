@@ -50,6 +50,8 @@
 {"@id":"OleGetClipboard","symbol_ids":["OleGetClipboard"]}
 {"@id":"OleRegGetMiscStatus","symbol_ids":["OleRegGetMiscStatus"]}
 {"@id":"PathIsRelativeW","symbol_ids":["PathIsRelativeW"]}
+{"@id":"PpfLogIteratorInitialize","symbol_ids":["PpfLogIteratorInitialize"]}
+{"@id":"PpfStageTransform","symbol_ids":["PpfStageTransform"]}
 {"@id":"PrivacyGetZonePreferenceW","symbol_ids":["PrivacyGetZonePreferenceW"]}
 {"@id":"ReadConsoleOutputString","symbol_ids":["ReadConsoleOutputString"]}
 {"@id":"RegLoadAppKeyW","symbol_ids":["RegLoadAppKeyW"]}

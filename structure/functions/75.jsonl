@@ -43,6 +43,7 @@
 {"@id":"OutputDebugStringW","symbol_ids":["OutputDebugStringW"]}
 {"@id":"PackagePublisherIdFromPublisher","symbol_ids":["PackagePublisherIdFromPublisher"]}
 {"@id":"PerfCreateInstance","symbol_ids":["PerfCreateInstance"]}
+{"@id":"PpfFreePredictions","symbol_ids":["PpfFreePredictions"]}
 {"@id":"QueryPartitionInformation","symbol_ids":["QueryPartitionInformation"]}
 {"@id":"SHGetImageList","symbol_ids":["SHGetImageList"]}
 {"@id":"SamISetPasswordForeignUser2","symbol_ids":["SamISetPasswordForeignUser2"]}
