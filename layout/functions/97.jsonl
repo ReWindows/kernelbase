@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":311424,"/size":452,"@id":"?DeleteSetting@StateContainer@@QEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111628,"/size":63,"@id":"?GetEffectiveToken@ImpersonationContext@Common@@SAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311008,"/size":178,"@id":"?GetWindowsAppsLocation@AppIntegrityExtensions@@CAJPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537616,"/size":6,"@id":"?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303492,"/size":127,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411392,"/size":176,"@id":"FlushInstructionCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061216,"/size":32,"@id":"GetDefaultPartitionForSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311232,"/size":452,"@id":"?DeleteSetting@StateContainer@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111436,"/size":63,"@id":"?GetEffectiveToken@ImpersonationContext@Common@@SAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310816,"/size":178,"@id":"?GetWindowsAppsLocation@AppIntegrityExtensions@@CAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537424,"/size":6,"@id":"?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303300,"/size":127,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411200,"/size":176,"@id":"FlushInstructionCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060832,"/size":32,"@id":"GetDefaultPartitionForSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20816,"/size":112,"@id":"GetPackagePropertyString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489968,"/size":80,"@id":"GetTimeFormatEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593312,"/size":32,"@id":"GlobalFree$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842440,"/size":80,"@id":"NlsDestroyAnsiOemCodeHashNodes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":864000,"/size":144,"@id":"PathQuoteSpacesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":886496,"/size":84,"@id":"PsmIsChildKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":994816,"/size":72,"@id":"ReadConsoleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117136,"/size":56,"@id":"RegOpenCurrentUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1034160,"/size":172,"@id":"SetProcessGroupAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":943520,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_a6de0827107e9706a45e5301b0d70901> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489776,"/size":80,"@id":"GetTimeFormatEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593120,"/size":32,"@id":"GlobalFree$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842168,"/size":80,"@id":"NlsDestroyAnsiOemCodeHashNodes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863728,"/size":144,"@id":"PathQuoteSpacesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886224,"/size":84,"@id":"PsmIsChildKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":994544,"/size":72,"@id":"ReadConsoleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116944,"/size":56,"@id":"RegOpenCurrentUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033776,"/size":172,"@id":"SetProcessGroupAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":943248,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_a6de0827107e9706a45e5301b0d70901> >::NotifyFailure"}
