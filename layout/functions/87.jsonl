@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":370608,"/size":160,"@id":"CharNextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30764,"/size":68,"@id":"CleanupSortVersionDllTableEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371296,"/size":304,"@id":"GetConsoleMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780480,"/size":64,"@id":"GetProcessPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780464,"/size":64,"@id":"GetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433392,"/size":48,"@id":"IsValidSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519680,"/size":16,"@id":"LocalOpenPerformanceNlsText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137668,"/size":256,"@id":"MakeSortHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379776,"/size":240,"@id":"MapViewOfFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760620,"/size":212,"@id":"NlsEnumUnicodeToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760604,"/size":212,"@id":"NlsEnumUnicodeToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434544,"/size":112,"@id":"PathGetCharTypeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396624,"/size":672,"@id":"RemovePackageFromFamilyXref"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377680,"/size":80,"@id":"SwitchToThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798288,"/size":32,"@id":"WriteConsoleInputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798272,"/size":32,"@id":"WriteConsoleInputW"}
