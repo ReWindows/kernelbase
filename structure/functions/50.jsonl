@@ -5,6 +5,7 @@
 {"@id":"?FindFragmentA@@YAPEBDPEBDHH@Z","symbol_ids":["?FindFragmentA@@YAPEBDPEBDHH@Z"]}
 {"@id":"?GetMatchingAppExecutionAliasIfPresent@PackagedCreateProcess@@CAJPEBGAEBU_FILE_ID_INFO@@00_N00AEBVPackage_NoThrow@Entity@Cache@StateRepository@@AEAVManager_NoThrow@56@PEAVExtendedPackagedAppContext@@@Z","symbol_ids":["?GetMatchingAppExecutionAliasIfPresent@PackagedCreateProcess@@CAJPEBGAEBU_FILE_ID_INFO@@00_N00AEBVPackage_NoThrow@Entity@Cache@StateRepository@@AEAVManager_NoThrow@56@PEAVExtendedPackagedAppContext@@@Z"]}
 {"@id":"?GetMatchingAppUserModelIdIfPresent@PackagedCreateProcess@@CAJPEBGAEBVPackage_NoThrow@Entity@Cache@StateRepository@@_JAEAVManager_NoThrow@45@PEAVExtendedPackagedAppContext@@@Z","symbol_ids":["?GetMatchingAppUserModelIdIfPresent@PackagedCreateProcess@@CAJPEBGAEBVPackage_NoThrow@Entity@Cache@StateRepository@@_JAEAVManager_NoThrow@45@PEAVExtendedPackagedAppContext@@@Z"]}
+{"@id":"?IsEnabled@TestInProductionTelemetry@details@tip2@@SA_NE_K@Z","symbol_ids":["?IsEnabled@TestInProductionTelemetry@details@tip2@@SA_NE_K@Z"]}
 {"@id":"?ValidateSettingNode@StateAtom@@AEBAJPEAUStateAtomSetting@@@Z","symbol_ids":["?ValidateSettingNode@StateAtom@@AEBAJPEAUStateAtomSetting@@@Z"]}
 {"@id":"?write_minmax@json_writer@details@fc_tson@@UEAAJPEBDNN@Z","symbol_ids":["?write_minmax@json_writer@details@fc_tson@@UEAAJPEBDNN@Z"]}
 {"@id":"BasepCopyEncryptionIfNeeded$fin$0","symbol_ids":["BasepCopyEncryptionIfNeeded$fin$0"]}

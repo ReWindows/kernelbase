@@ -2,6 +2,7 @@
 {"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z","symbol_ids":["?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"]}
 {"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"]}
 {"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_MuteVerboseTelemetry@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_MuteVerboseTelemetry@@@details@wil@@QEAA_NXZ","wil::details::FeatureImpl<__WilFeatureTraits_Feature_MuteVerboseTelemetry>::__private_IsEnabled"]}
 {"@id":"BasepOpenShadowGlobalDirectory","symbol_ids":["BasepOpenShadowGlobalDirectory"]}
 {"@id":"FeatureTuningInitializeGlobals","symbol_ids":["FeatureTuningInitializeGlobals"]}
 {"@id":"GetOEMCP","symbol_ids":["GetOEMCP"]}

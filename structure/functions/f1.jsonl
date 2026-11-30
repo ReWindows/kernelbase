@@ -14,7 +14,6 @@
 {"@id":"LocateXStateFeature","symbol_ids":["LocateXStateFeature"]}
 {"@id":"MinSortGetHandle","symbol_ids":["MinSortGetHandle"]}
 {"@id":"MoveFileWithProgressTransactedW$fin$1","symbol_ids":["MoveFileWithProgressTransactedW$fin$1"]}
-{"@id":"OnReloadFeatureTuningTrackingKeyChangedAsync","symbol_ids":["OnReloadFeatureTuningTrackingKeyChangedAsync"]}
 {"@id":"PackageFamilyNameFromIdA","symbol_ids":["PackageFamilyNameFromIdA"]}
 {"@id":"PathFindExtensionW","symbol_ids":["PathFindExtensionW"]}
 {"@id":"PerfpAddCounterSet","symbol_ids":["PerfpAddCounterSet"]}

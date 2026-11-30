@@ -5,6 +5,7 @@
 {"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z","symbol_ids":["?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"]}
 {"@id":"?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z","symbol_ids":["?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z"]}
 {"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z","symbol_ids":["?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z"]}
+{"@id":"?on_reload_change_tracking_list_changed@registry_store@fc@@QEAAXXZ","symbol_ids":["?on_reload_change_tracking_list_changed@registry_store@fc@@QEAAXXZ"]}
 {"@id":"?save_string@callback_parser@fc_tson@@AEAAJPEBDIPEAGG@Z","symbol_ids":["?save_string@callback_parser@fc_tson@@AEAAJPEBDIPEAGG@Z"]}
 {"@id":"BaseRegQueryAndMergeValues","symbol_ids":["BaseRegQueryAndMergeValues"]}
 {"@id":"BaseValidateDns","symbol_ids":["BaseValidateDns"]}

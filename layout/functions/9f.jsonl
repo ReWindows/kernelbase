@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1339212,"/size":337,"@id":"<lambda_b6b8537829e65eb9813ddf2710e15557>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501080,"/size":56,"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1085076,"/size":108,"@id":"?IsEmpty@Context_NoThrow@Cache@StateRepository@@QEAAJAEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1469500,"/size":172,"@id":"?WriteUint@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1254096,"/size":32,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAddClaimsToAdtParamsAt@@YAJPEAU_CLAIM_SECURITY_ATTRIB_INFO_FROM_TOKEN@@PEAU_SE_ADT_PARAMETER_ARRAY@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1012752,"/size":448,"@id":"ConsoleCallServerWithBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1531040,"/size":80,"@id":"FmsGetGdiLogicalFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802976,"/size":180,"@id":"GetFileAttributesExFromAppW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1371744,"/size":112,"@id":"GetIdForPackageDependencyContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1100496,"/size":16,"@id":"GetOverlappedResult_Win7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593376,"/size":672,"@id":"GetStringTableEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317744,"/size":432,"@id":"HeapWalk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1120048,"/size":64,"@id":"PerfpCompareCounterSets"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1213476,"/size":140,"@id":"QueryChpeConfiguration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1175568,"/size":96,"@id":"QueryIdleProcessorCycleTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":992576,"/size":280,"@id":"SetHandleInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1542432,"/size":48,"@id":"VidCreateExoPartition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1406016,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c2bfac048f38f734398233ac42c3cb40> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1340876,"/size":337,"@id":"<lambda_b6b8537829e65eb9813ddf2710e15557>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452568,"/size":56,"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1081988,"/size":108,"@id":"?IsEmpty@Context_NoThrow@Cache@StateRepository@@QEAAJAEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1548532,"/size":172,"@id":"?WriteUint@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1255728,"/size":32,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAddClaimsToAdtParamsAt@@YAJPEAU_CLAIM_SECURITY_ATTRIB_INFO_FROM_TOKEN@@PEAU_SE_ADT_PARAMETER_ARRAY@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1010224,"/size":448,"@id":"ConsoleCallServerWithBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1608672,"/size":80,"@id":"FmsGetGdiLogicalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817200,"/size":180,"@id":"GetFileAttributesExFromAppW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1373344,"/size":112,"@id":"GetIdForPackageDependencyContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1097200,"/size":16,"@id":"GetOverlappedResult_Win7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544864,"/size":672,"@id":"GetStringTableEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319152,"/size":432,"@id":"HeapWalk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1117984,"/size":64,"@id":"PerfpCompareCounterSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1220776,"/size":140,"@id":"QueryChpeConfiguration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1168816,"/size":96,"@id":"QueryIdleProcessorCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":991568,"/size":280,"@id":"SetHandleInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1620064,"/size":48,"@id":"VidCreateExoPartition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1407616,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c2bfac048f38f734398233ac42c3cb40> >::NotifyFailure"}

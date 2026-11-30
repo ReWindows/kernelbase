@@ -3,7 +3,6 @@
 {"@id":"?GetCapacityFromLength@StringBuffer@Common@@AEAAKK@Z","symbol_ids":["?GetCapacityFromLength@StringBuffer@Common@@AEAAKK@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?TestOpen@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@PEAU_GUID@@AEAUTestInfo@TestInfo_ODR_guard@@@Z","symbol_ids":["?TestOpen@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAAPEAUHTIPTEST__@@IW4TestRetrievalOptions@@PEAU_GUID@@AEAUTestInfo@TestInfo_ODR_guard@@@Z"]}
-{"@id":"?update_or_add_config@registry_store@fc@@AEAAJPEAUHKEY__@@AEBUconfig@2@@Z","symbol_ids":["?update_or_add_config@registry_store@fc@@AEAAJPEAUHKEY__@@AEBUconfig@2@@Z"]}
 {"@id":"BasepCopySecurityInformation","symbol_ids":["BasepCopySecurityInformation"]}
 {"@id":"BasepTpIoFinalizationCallback","symbol_ids":["BasepTpIoFinalizationCallback"]}
 {"@id":"BuildIoRingRegisterFileHandles","symbol_ids":["BuildIoRingRegisterFileHandles"]}

@@ -350,9 +350,6 @@ pub struct di_TelemetryAssert { _opaque: [u8; 0] }
 pub struct fc { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct fc_config { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct fc_config_api_class_fc__registry_store { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -369,6 +366,9 @@ pub struct fc_details_FeatureTuningClientTelemetry { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct fc_details_FeatureTuningClientTelemetryCore { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_details_FeatureTuningDockedTelemetry_OnLastProcessPromotion { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct fc_details_FeatureTuningTelemetry { _opaque: [u8; 0] }
@@ -413,9 +413,6 @@ pub struct fc_vector_nothrow_struct_fc__change_sequence { _opaque: [u8; 0] }
 pub struct fc_vector_nothrow_struct_fc__change_subscription { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct fc_vector_nothrow_struct_fc__config { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct fc_vector_nothrow_struct_fc__config_api_class_fc__registry_store___feature_storage { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -429,9 +426,6 @@ pub struct fc_vector_nothrow_unsigned_char { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct fc_vector_nothrow_unsigned_int { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct fc_vector_nothrow_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ioring_impl { _opaque: [u8; 0] }
@@ -479,19 +473,22 @@ pub struct lambda_748a8e5a7e823f3a8a7df59a8f7b9957 { _opaque: [u8; 0] }
 pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_ce6547426454ee43d95c3abfdec4c011 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_db52de8bccb1c87b75426729c5edfdf4 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_f196e20f90f9019039bb051f038faab7 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_f8b326807ebffece8056853d2cbae466 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct lambda_fba3345bce85dc38c59527ce4dfd0753 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct private__static_class_tld_Provider_const_____cdecl_tip2_details_TestInProductionTelemetryDynamic_getProvider_void____2__instance { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct public____cdecl_tip2_details_TipRegistryAggregateResultsStorage_get_reports_void____2__empty { _opaque: [u8; 0] }
@@ -519,6 +516,15 @@ pub struct rapidjson_internal_Stack_class_fc_tson__details__json_allocator { _op
 
 #[repr(C)]
 pub struct rapidjson_internal_Stack_class_tson__details__json_allocator { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct stdext_bad_alloc { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct stdext_bad_array_new_length { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct stdext_exception { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip2_details { _opaque: [u8; 0] }
@@ -554,6 +560,9 @@ pub struct tip2_details_TestExpirationTimer { _opaque: [u8; 0] }
 pub struct tip2_details_TestInProductionTelemetry { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct tip2_details_TestInProductionTelemetryDynamic { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tip2_details_TestReportingCache { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -576,6 +585,18 @@ pub struct tip2_vector_nothrow_struct_tip2__details__AggregateReport { _opaque: 
 
 #[repr(C)]
 pub struct tip2_vector_nothrow_struct_tip2__details__TestData { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tld { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tld_Provider { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tld_ProviderMetadataBuilder_class_tld__ByteArrayWrapper { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tld_detail_MetadataBuilderBase_class_tld__ByteArrayWrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tlx_unique_any_struct_tlx__file_handle_traits { _opaque: [u8; 0] }

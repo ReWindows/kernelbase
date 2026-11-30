@@ -4,6 +4,7 @@
 {"@id":"?Provider@TestInProductionTelemetry@details@tip2@@SAPEBU_tlgProvider_t@@XZ","symbol_ids":["?Provider@TestInProductionTelemetry@details@tip2@@SAPEBU_tlgProvider_t@@XZ"]}
 {"@id":"?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","StateChangeNotification::ReadStateName"]}
 {"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z","symbol_ids":["?StringCchCopyNA@@YAJPEAD_KPEBD1@Z"]}
+{"@id":"?_Throw_bad_array_new_length@std@@YAXXZ","symbol_ids":["?_Throw_bad_array_new_length@std@@YAXXZ"]}
 {"@id":"?save@TipRegistryAggregateResultsStorage@details@tip2@@QEAA_NXZ","symbol_ids":["?save@TipRegistryAggregateResultsStorage@details@tip2@@QEAA_NXZ"]}
 {"@id":"BuildTrusteeWithObjectsAndSidA","symbol_ids":["BuildTrusteeWithObjectsAndSidA","BuildTrusteeWithObjectsAndSidW"]}
 {"@id":"EnumResourceLanguagesExA","symbol_ids":["EnumResourceLanguagesExA"]}
