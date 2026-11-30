@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":446752,"/size":96,"@id":"AppPolicyGetWindowingModel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24016,"/size":416,"@id":"GetAppModelVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28000,"/size":480,"@id":"PathRelativePathToW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":857152,"/size":80,"@id":"PcwIsNotifierAlive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725328,"/size":80,"@id":"StrCpyNXW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":857136,"/size":80,"@id":"PcwIsNotifierAlive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725312,"/size":80,"@id":"StrCpyNXW"}
