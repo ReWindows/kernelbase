@@ -121,8 +121,8 @@
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"DsrBeginDiscover"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"EnumFontFamiliesExW"}
 {"/rva":1012800,"/size":144,"/vaddr":6443463744,"@id":"EnumResourceNamesExA"}
-{"/rva":2451167,"/size":0,"/vaddr":6444902111,"@id":"EventUnregister#1"}
-{"/rva":2452343,"/size":0,"/vaddr":6444903287,"@id":"FlushProcessWriteBuffers"}
+{"/rva":2451231,"/size":0,"/vaddr":6444902175,"@id":"EventUnregister#1"}
+{"/rva":2452407,"/size":0,"/vaddr":6444903351,"@id":"FlushProcessWriteBuffers"}
 {"/procedure_size":17,"/rva":486272,"/size":17,"/vaddr":6442937216,"@id":"FwCanonizeAuthorizedApps"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"GUIDFromStringW#1"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"GetAncestor"}
@@ -184,12 +184,12 @@
 {"/rva":1716928,"/size":0,"/vaddr":6444167872,"@id":"WowAmd64NodeString"}
 {"/procedure_size":6,"/rva":540256,"/size":6,"/vaddr":6442991200,"@id":"WsCall"}
 {"/procedure_size":6,"/rva":540256,"/size":6,"/vaddr":6442991200,"@id":"WsMatchPolicyAlternative"}
-{"/rva":2416088,"/size":0,"/vaddr":6444867032,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeployonecore_l1_1_0_dll"}
+{"/rva":2416144,"/size":0,"/vaddr":6444867088,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeployonecore_l1_1_0_dll"}
 {"/rva":2593624,"/size":0,"/vaddr":6445044568,"@id":"__imp_QuirkIsEnabledForPackageWorker"}
 {"/rva":1719424,"/size":0,"/vaddr":6444170368,"@id":"__imp_TpSetTimer"}
 {"/rva":1720312,"/size":0,"/vaddr":6444171256,"@id":"__imp_ZwOpenKey"}
 {"/rva":571368,"/size":18,"/vaddr":6443022312,"@id":"__imp_load_BasepFreeAppCompatData"}
-{"/rva":2343272,"/size":0,"/vaddr":6444794216,"@id":"__real@4039666666666666"}
+{"/rva":2343328,"/size":0,"/vaddr":6444794272,"@id":"__real@4039666666666666"}
 {"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetPackagePathOnVolume"}
 {"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_4_GetCurrentPackageApplicationResourcesContext"}
 {"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_4_RemovePackageStatusForUser"}

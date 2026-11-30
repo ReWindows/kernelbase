@@ -71,7 +71,7 @@
 {"/rva":2070712,"/size":0,"/vaddr":6444521656,"@id":"??_C@_0L@MIFODOBI@StretchBlt?$AA@"}
 {"/rva":2267304,"/size":0,"/vaddr":6444718248,"@id":"??_C@_0M@BJKHLAHM@AddPrinterA?$AA@"}
 {"/rva":2232528,"/size":0,"/vaddr":6444683472,"@id":"??_C@_0M@DBDPKOOB@ScriptPlace?$AA@"}
-{"/rva":2331736,"/size":0,"/vaddr":6444782680,"@id":"??_C@_0M@MEAFOCCB@Package?5?$CFws?$AA@"}
+{"/rva":2331728,"/size":0,"/vaddr":6444782672,"@id":"??_C@_0M@MEAFOCCB@Package?5?$CFws?$AA@"}
 {"/rva":2246488,"/size":0,"/vaddr":6444697432,"@id":"??_C@_0M@MEPIGBBD@WsEncodeUrl?$AA@"}
 {"/rva":2225440,"/size":0,"/vaddr":6444676384,"@id":"??_C@_0M@ONGMCNNE@GetKeyState?$AA@"}
 {"/rva":2250064,"/size":0,"/vaddr":6444701008,"@id":"??_C@_0N@GKHJLOHP@EvtSubscribe?$AA@"}
@@ -85,14 +85,14 @@
 {"/rva":1861552,"/size":0,"/vaddr":6444312496,"@id":"??_C@_0P@LKKMPBBM@HcnOpenNetwork?$AA@"}
 {"/rva":2318004,"/size":0,"/vaddr":6444768948,"@id":"??_C@_15DFFNBHKJ@?$AAi?$AAj?$AA?$AA@"}
 {"/rva":2320536,"/size":0,"/vaddr":6444771480,"@id":"??_C@_15MHPJFGEL@?$AGJ?$AGE?$AA?$AA@"}
-{"/rva":2306192,"/size":0,"/vaddr":6444757136,"@id":"??_C@_19HGFKDCNL@?$AAp?$AAr?$AAn?$AA?4?$AA?$AA@"}
+{"/rva":2306160,"/size":0,"/vaddr":6444757104,"@id":"??_C@_19HGFKDCNL@?$AAp?$AAr?$AAn?$AA?4?$AA?$AA@"}
 {"/rva":1738384,"/size":0,"/vaddr":6444189328,"@id":"??_C@_1MO@CLLCEAND@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?5?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs?$AA?2@"}
 {"/rva":31816,"/size":0,"/vaddr":6442482760,"@id":"?GetPackageContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_CONTEXT_REFERENCE@@@Z"}
 {"/rva":465424,"/size":0,"/vaddr":6442916368,"@id":"?RtlFreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"?StartChangingFidoPin@@YAJPEAXPEBG1@Z"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?TpmGet_IsActivated_InitialValue@@YAJPEAE@Z"}
 {"/rva":586576,"/size":48,"/vaddr":6443037520,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
-{"/rva":2527188,"/size":0,"/vaddr":6444978132,"@id":"?data@?1??GetFeaturePropertyCache@?$Feature@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@wil@@CAAEATwil_details_FeaturePropertyCache@@XZ@4T4@A"}
+{"/rva":2527192,"/size":0,"/vaddr":6444978136,"@id":"?data@?1??GetFeaturePropertyCache@?$Feature@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@wil@@CAAEATwil_details_FeaturePropertyCache@@XZ@4T4@A"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"BCryptOpenAlgorithmProvider"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"BrCheckCallerCapabilities2"}
 {"/rva":1030128,"/size":16,"/vaddr":6443481072,"@id":"ClearCommBreak"}
@@ -165,7 +165,7 @@
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WFDLowPrivUnregisterVMgrCallerInt"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WNetOpenEnumW"}
 {"/procedure_size":15,"/rva":1069792,"/size":15,"/vaddr":6443520736,"@id":"WSDXMLGetNameFromBuiltinNamespace"}
-{"/rva":2483128,"/size":0,"/vaddr":6444934072,"@id":"WakeConditionVariable"}
+{"/rva":2483192,"/size":0,"/vaddr":6444934136,"@id":"WakeConditionVariable"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WebTerminate"}
 {"/procedure_size":28,"/rva":1069856,"/size":28,"/vaddr":6443520800,"@id":"WinStationGetMachinePolicy"}
 {"/procedure_size":6,"/rva":540256,"/size":6,"/vaddr":6442991200,"@id":"WsCopyError"}
@@ -262,4 +262,4 @@
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"ext_ms_win_xaml_pal_l1_1_0_GetStatusBarVisibility"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetCallerProcessEx"}
 {"/rva":2593056,"/size":0,"/vaddr":6445044000,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2417424,"/size":0,"/vaddr":6444868368,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2417480,"/size":0,"/vaddr":6444868424,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLN"}

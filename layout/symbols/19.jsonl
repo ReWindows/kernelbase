@@ -83,7 +83,7 @@
 {"/rva":1844568,"/size":0,"/vaddr":6444295512,"@id":"??_C@_0O@OMHHBFJN@LpkDrawTextEx?$AA@"}
 {"/rva":1753144,"/size":0,"/vaddr":6444204088,"@id":"??_C@_0P@KFPEPDPL@AppXFreeMemory?$AA@"}
 {"/rva":2318600,"/size":0,"/vaddr":6444769544,"@id":"??_C@_15JHDNCIPL@?$BFL?$BE?$AD?$AA?$AA@"}
-{"/rva":2333272,"/size":0,"/vaddr":6444784216,"@id":"??_C@_1DK@EIDLHIAG@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAT?$AAe?$AAl?$AAe?$AAm?$AAe?$AAt?$AAr?$AAy?$AA_?$AAP?$AAo?$AAl?$AAi?$AAc?$AAy?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?$AA@"}
+{"/rva":2333360,"/size":0,"/vaddr":6444784304,"@id":"??_C@_1DK@EIDLHIAG@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAT?$AAe?$AAl?$AAe?$AAm?$AAe?$AAt?$AAr?$AAy?$AA_?$AAP?$AAo?$AAl?$AAi?$AAc?$AAy?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?$AA@"}
 {"/rva":1751360,"/size":0,"/vaddr":6444202304,"@id":"??_C@_1EI@DGIDOLDL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAp?$AAa?$AAp?$AAi?$AA?9?$AAg?$AAr?$AAo?$AAu?$AAp?$AAp?$AAo?$AAl?$AAi?$AAc?$AAy?$AA?9?$AAl?$AA1?$AA?9@"}
 {"/rva":143668,"/size":60,"/vaddr":6442594612,"@id":"?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPCreateDeviceInternal@@YAJPEAPEAXPEBDPEAPEAPEAX@Z"}
@@ -95,7 +95,7 @@
 {"/rva":207080,"/size":44,"/vaddr":6442658024,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/rva":595688,"/size":140,"/vaddr":6443046632,"@id":"?ReportUsageToService@details@wil@@YAXPEATwil_details_FeaturePropertyCache@@IPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
 {"/rva":126176,"/size":0,"/vaddr":6442577120,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
-{"/rva":2341728,"/size":0,"/vaddr":6444792672,"@id":"?WerSvcTriggerGuid@?1??SignalStartWerSvc@@9@9"}
+{"/rva":2341776,"/size":0,"/vaddr":6444792720,"@id":"?WerSvcTriggerGuid@?1??SignalStartWerSvc@@9@9"}
 {"/rva":2312170,"/size":0,"/vaddr":6444763114,"@id":"?_TlgEvent@?3???R<lambda_1ede30d25075fb73de2f4c228178709f>@@QEBA_NAEBUFailureInfo@wil@@@Z@4U<unnamed-type-_TlgEvent>@?3???R1@QEBA_N0@Z@B"}
 {"/procedure_size":417,"/rva":42352,"/size":417,"/vaddr":6442493296,"@id":"AppIntegrityExtensions::PerformPathConsistencyChecks"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"AppxDeletePackageFiles"}

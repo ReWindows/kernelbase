@@ -149,7 +149,7 @@
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WinHttpReadProxySettings"}
 {"/procedure_size":6,"/rva":540256,"/size":6,"/vaddr":6442991200,"@id":"WsCreateXmlBuffer"}
 {"/procedure_size":226,"/rva":149584,"/size":226,"/vaddr":6442600528,"@id":"_PrivOpenNonRelativeUSKeyW"}
-{"/rva":2415928,"/size":0,"/vaddr":6444866872,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_registry_l1_1_0_dll"}
+{"/rva":2415984,"/size":0,"/vaddr":6444866928,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_registry_l1_1_0_dll"}
 {"/rva":1723216,"/size":0,"/vaddr":6444174160,"@id":"__imp_NtQueueApcThread"}
 {"/rva":1719360,"/size":0,"/vaddr":6444170304,"@id":"__imp_RtlInitializeExtendedContext2"}
 {"/rva":1718888,"/size":0,"/vaddr":6444169832,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}

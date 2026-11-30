@@ -101,9 +101,9 @@
 {"/rva":2318632,"/size":0,"/vaddr":6444769576,"@id":"??_C@_15GJFALGLJ@?$BF?$JE?$BE?$AD?$AA?$AA@"}
 {"/rva":2318496,"/size":0,"/vaddr":6444769440,"@id":"??_C@_15MPKBNNBP@?$BE?$JA?$BE?$AD?$AA?$AA@"}
 {"/rva":2318272,"/size":0,"/vaddr":6444769216,"@id":"??_C@_17GLKNAGOD@?$AGB?$AGD?$AGI?$AA?$AA@"}
-{"/rva":2342576,"/size":0,"/vaddr":6444793520,"@id":"??_C@_1BC@BMEICANI@?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?$AA@"}
+{"/rva":2342640,"/size":0,"/vaddr":6444793584,"@id":"??_C@_1BC@BMEICANI@?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?$AA@"}
 {"/rva":1925112,"/size":0,"/vaddr":6444376056,"@id":"??_C@_1BK@HDENBCO@?$AAR?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg?$AAS?$AAt?$AAa?$AAt?$AAe?$AA?$AA@"}
-{"/rva":2331504,"/size":0,"/vaddr":6444782448,"@id":"??_C@_1CA@ODFDLMMK@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAL?$AAo?$AAg?$AAo?$AA?$AA@"}
+{"/rva":2331592,"/size":0,"/vaddr":6444782536,"@id":"??_C@_1CA@ODFDLMMK@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAL?$AAo?$AAg?$AAo?$AA?$AA@"}
 {"/rva":2314512,"/size":0,"/vaddr":6444765456,"@id":"??_C@_1CG@CGJKEFKG@?$AAC?$AAa?$AAl?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AA?3?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$FN?$AA?5?$AA?$AA@"}
 {"/rva":2306952,"/size":0,"/vaddr":6444757896,"@id":"??_C@_1DC@FHDCIJOD@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR?$AAK?$AA_?$AAD?$AAO?$AAM?$AAA?$AAI?$AAN?$AA_?$AA?$AA@"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPCreateUserNotificationClientInternal@@YAJPEAPEAPEAX@Z"}
@@ -162,7 +162,7 @@
 {"/rva":547168,"/size":120,"/vaddr":6442998112,"@id":"PerfStartProviderEx#1"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"RasSetSubEntryPropertiesW"}
 {"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"RegWdQueryW"}
-{"/rva":2475032,"/size":0,"/vaddr":6444925976,"@id":"RemoveVectoredContinueHandler"}
+{"/rva":2475096,"/size":0,"/vaddr":6444926040,"@id":"RemoveVectoredContinueHandler"}
 {"/procedure_size":11,"/rva":1078624,"/size":11,"/vaddr":6443529568,"@id":"SHPackDispParams"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"SamDsExtAlloc"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"SamIGCLookupNames"}
@@ -260,4 +260,4 @@
 {"/rva":1932424,"/size":0,"/vaddr":6444383368,"@id":"sShortTime_buffer"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_column_table_name"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_get_auxdata"}
-{"/rva":2415256,"/size":0,"/vaddr":6444866200,"@id":"wil_details_featureDescriptors_a"}
+{"/rva":2415312,"/size":0,"/vaddr":6444866256,"@id":"wil_details_featureDescriptors_a"}

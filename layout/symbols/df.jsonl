@@ -77,7 +77,7 @@
 {"/rva":1876496,"/size":0,"/vaddr":6444327440,"@id":"??_C@_0M@JAOKBFKC@CloseWindow?$AA@"}
 {"/rva":2115632,"/size":0,"/vaddr":6444566576,"@id":"??_C@_0M@LNBBMCMO@DMOGetTypes?$AA@"}
 {"/rva":1839256,"/size":0,"/vaddr":6444290200,"@id":"??_C@_0N@BDFGCEOP@SetTextAlign?$AA@"}
-{"/rva":2340728,"/size":0,"/vaddr":6444791672,"@id":"??_C@_0N@DAEEAGFM@QueueUserAPC?$AA@"}
+{"/rva":2340872,"/size":0,"/vaddr":6444791816,"@id":"??_C@_0N@DAEEAGFM@QueueUserAPC?$AA@"}
 {"/rva":1995816,"/size":0,"/vaddr":6444446760,"@id":"??_C@_0N@FEMEOBP@Bcp47IsValid?$AA@"}
 {"/rva":2208544,"/size":0,"/vaddr":6444659488,"@id":"??_C@_0N@KKNKBNPC@Tbsi_ShaHash?$AA@"}
 {"/rva":2091560,"/size":0,"/vaddr":6444542504,"@id":"??_C@_0N@KPLEABFO@KRShowKeyMgr?$AA@"}
@@ -89,18 +89,18 @@
 {"/rva":2225952,"/size":0,"/vaddr":6444676896,"@id":"??_C@_0O@NGMJCAIB@GetClientRect?$AA@"}
 {"/rva":1788248,"/size":0,"/vaddr":6444239192,"@id":"??_C@_0P@BNFGPPJC@joyGetDevCapsA?$AA@"}
 {"/rva":1833400,"/size":0,"/vaddr":6444284344,"@id":"??_C@_0P@EDOPIGEG@WaitRemotePipe?$AA@"}
-{"/rva":2308088,"/size":0,"/vaddr":6444759032,"@id":"??_C@_0P@MMAHKKKJ@WHvMapGpaRange?$AA@"}
+{"/rva":2308184,"/size":0,"/vaddr":6444759128,"@id":"??_C@_0P@MMAHKKKJ@WHvMapGpaRange?$AA@"}
 {"/rva":2021672,"/size":0,"/vaddr":6444472616,"@id":"??_C@_0P@OBJOHLIE@CryptXmlEncode?$AA@"}
 {"/rva":2319712,"/size":0,"/vaddr":6444770656,"@id":"??_C@_15CNKFHLAK@?$AF?h?$AF?$LM?$AA?$AA@"}
 {"/rva":2321296,"/size":0,"/vaddr":6444772240,"@id":"??_C@_15MNDLKOHE@?$PN?$AM?$AG?4?$AA?$AA@"}
 {"/rva":2313936,"/size":0,"/vaddr":6444764880,"@id":"??_C@_19ENFJPNAJ@?$AA?3?$AA?1?$AA?1?$AA?1?$AA?$AA@"}
-{"/rva":2306208,"/size":0,"/vaddr":6444757152,"@id":"??_C@_1M@DPCPGBPK@?$AAc?$AAo?$AAm?$AA1?$AA?4?$AA?$AA@"}
+{"/rva":2306240,"/size":0,"/vaddr":6444757184,"@id":"??_C@_1M@DPCPGBPK@?$AAc?$AAo?$AAm?$AA1?$AA?4?$AA?$AA@"}
 {"/rva":283480,"/size":0,"/vaddr":6442734424,"@id":"?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z"}
 {"/rva":786352,"/size":28,"/vaddr":6443237296,"@id":"?MayNeedExtendedLengthPrefix@@YA_NW4PATHCCH_OPTIONS@@@Z"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"?NdrProxyForwardingFunction27@@YAXXZ"}
 {"/rva":284692,"/size":96,"/vaddr":6442735636,"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?TpmGetIsClearPossible@@YAJPEA_N@Z"}
-{"/rva":2311696,"/size":0,"/vaddr":6444762640,"@id":"?_TlgEvent@?3???R<lambda_99f23f91b2286eab4e8edf882d0000b1>@@QEBA_NAEBUFailureInfo@wil@@@Z@4U<unnamed-type-_TlgEvent>@?3???R1@QEBA_N0@Z@B"}
+{"/rva":2311642,"/size":0,"/vaddr":6444762586,"@id":"?_TlgEvent@?3???R<lambda_99f23f91b2286eab4e8edf882d0000b1>@@QEBA_NAEBUFailureInfo@wil@@@Z@4U<unnamed-type-_TlgEvent>@?3???R1@QEBA_N0@Z@B"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_DeactivateAudioPolicyManagerExtension@@YAJXZ"}
 {"/rva":588160,"/size":148,"/vaddr":6443039104,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
 {"/rva":317188,"/size":1132,"/vaddr":6442768132,"@id":"BasepCopySecurityInformation"}
@@ -264,4 +264,4 @@
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"glUniform2fv"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"glUniform2i"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_profile"}
-{"/rva":2423632,"/size":0,"/vaddr":6444874576,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2423688,"/size":0,"/vaddr":6444874632,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}

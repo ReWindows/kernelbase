@@ -21,7 +21,7 @@
 {"/rva":1826040,"/size":0,"/vaddr":6444276984,"@id":"??_C@_0BE@MFJNELDK@ClusterGetDriveInfo?$AA@"}
 {"/rva":1989128,"/size":0,"/vaddr":6444440072,"@id":"??_C@_0BF@JDDGPKPG@GetPackageSetupPhase?$AA@"}
 {"/rva":2292000,"/size":0,"/vaddr":6444742944,"@id":"??_C@_0BF@KNNOIFBO@WSDCreateHttpAddress?$AA@"}
-{"/rva":2333472,"/size":0,"/vaddr":6444784416,"@id":"??_C@_0BG@FCPGALLB@NtQuerySecurityPolicy?$AA@"}
+{"/rva":2333648,"/size":0,"/vaddr":6444784592,"@id":"??_C@_0BG@FCPGALLB@NtQuerySecurityPolicy?$AA@"}
 {"/rva":2103144,"/size":0,"/vaddr":6444554088,"@id":"??_C@_0BG@OMMDNAGB@MFGetTimerPeriodicity?$AA@"}
 {"/rva":2001880,"/size":0,"/vaddr":6444452824,"@id":"??_C@_0BH@BDJIHHGN@CDPGetRelayInitializer?$AA@"}
 {"/rva":1828168,"/size":0,"/vaddr":6444279112,"@id":"??_C@_0BH@BNNBBKJD@Coml2DllGetClassObject?$AA@"}
@@ -92,7 +92,7 @@
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"DwmpRegisterThumbnail"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"EdpCredentialCreate"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"EdpWriteLogSiteLearningEvents"}
-{"/rva":2451035,"/size":0,"/vaddr":6444901979,"@id":"EventProviderEnabled#1"}
+{"/rva":2451099,"/size":0,"/vaddr":6444902043,"@id":"EventProviderEnabled#1"}
 {"/rva":1072208,"/size":0,"/vaddr":6443523152,"@id":"FidoSignWithCredential"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"FreeGPOListW"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"FwGetRemoteAdminSettings"}
@@ -132,7 +132,7 @@
 {"/procedure_size":12,"/rva":1076736,"/size":12,"/vaddr":6443527680,"@id":"VariantGetInt16Elem"}
 {"/rva":518336,"/size":32,"/vaddr":6442969280,"@id":"VerQueryValueA#1"}
 {"/rva":1082320,"/size":0,"/vaddr":6443533264,"@id":"WTSQuerySessionInformationA"}
-{"/rva":2482813,"/size":0,"/vaddr":6444933757,"@id":"WaitForThreadpoolWaitCallbacks"}
+{"/rva":2482877,"/size":0,"/vaddr":6444933821,"@id":"WaitForThreadpoolWaitCallbacks"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"WerpAuxmdFreeCopyBuffer"}
 {"/procedure_size":29,"/rva":994643,"/size":29,"/vaddr":6443445587,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
 {"/procedure_size":10,"/rva":541968,"/size":10,"/vaddr":6442992912,"@id":"WinBioGetDomainLogonSetting"}

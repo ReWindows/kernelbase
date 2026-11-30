@@ -1,4 +1,4 @@
-{"/rva":2330320,"/size":0,"/vaddr":6444781264,"@id":"??_C@_04JPEKKAI@nul?4?$AA@"}
+{"/rva":2330336,"/size":0,"/vaddr":6444781280,"@id":"??_C@_04JPEKKAI@nul?4?$AA@"}
 {"/rva":1782132,"/size":0,"/vaddr":6444233076,"@id":"??_C@_04PPOEPJMC@IsOS?$AA@"}
 {"/rva":2071160,"/size":0,"/vaddr":6444522104,"@id":"??_C@_09FHBHFHJH@RestoreDC?$AA@"}
 {"/rva":2165200,"/size":0,"/vaddr":6444616144,"@id":"??_C@_0BA@DBMKONIG@RasEnumDevicesW?$AA@"}
@@ -89,7 +89,7 @@
 {"/rva":2319680,"/size":0,"/vaddr":6444770624,"@id":"??_C@_15EHGCILMJ@?$AF?c?$AF?$LM?$AA?$AA@"}
 {"/rva":2322032,"/size":0,"/vaddr":6444772976,"@id":"??_C@_15ODLOJPOE@?$AGD?$AG?$CD?$AA?$AA@"}
 {"/rva":2295080,"/size":0,"/vaddr":6444746024,"@id":"??_C@_19KJDPNGCF@?$AA?4?$AAx?$AAl?$AAt?$AA?$AA@"}
-{"/rva":2342512,"/size":0,"/vaddr":6444793456,"@id":"??_C@_1CC@FEPMIPGD@?$AA?2?$AAM?$AAe?$AAd?$AAi?$AAa?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":2342600,"/size":0,"/vaddr":6444793544,"@id":"??_C@_1CC@FEPMIPGD@?$AA?2?$AAM?$AAe?$AAd?$AAi?$AAa?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":2324432,"/size":0,"/vaddr":6444775376,"@id":"??_C@_1CK@FNNPHIEK@?$AAG?$AAe?$AAt?$AAS?$AAh?$AAa?$AAr?$AAe?$AAd?$AAL?$AAo?$AAc?$AAa?$AAl?$AAF?$AAo?$AAl?$AAd?$AAe?$AAr?$AA?$AA@"}
 {"/rva":1927744,"/size":0,"/vaddr":6444378688,"@id":"??_C@_1EA@FKMMAPAF@?$AAS?$AAw?$AAi?$AAt?$AAc?$AAh?$AAe?$AAd?$AAG?$AAe?$AAt?$AAF?$AAi?$AAl?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AAI?$AAn?$AAf?$AAo?$AA_?$AAW?$AAi?$AAn?$AA8?$AA?$AA@"}
 {"/rva":2325632,"/size":0,"/vaddr":6444776576,"@id":"??_C@_1EG@EHNAOOPD@?$AAU?$AAn?$AAs?$AAu?$AAb?$AAs?$AAc?$AAr?$AAi?$AAb?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAN?$AAo?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi@"}
@@ -257,7 +257,7 @@
 {"/rva":568688,"/size":0,"/vaddr":6443019632,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_Wwan2WriteDeviceServiceData"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetDatePickerSelection"}
 {"/procedure_size":6,"/rva":541296,"/size":6,"/vaddr":6442992240,"@id":"lineGetCallStatus"}
-{"/rva":2515064,"/size":0,"/vaddr":6444966008,"@id":"slash"}
+{"/rva":2515048,"/size":0,"/vaddr":6444965992,"@id":"slash"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_bind_int64"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_bind_value"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"sqlite3_result_blob64"}

@@ -80,7 +80,7 @@
 {"/rva":2068680,"/size":0,"/vaddr":6444519624,"@id":"??_C@_0P@PBIOMDLF@FaxGetSecurity?$AA@"}
 {"/rva":2320840,"/size":0,"/vaddr":6444771784,"@id":"??_C@_15LMJCENAG@?$AGG?$AGp?$AA?$AA@"}
 {"/rva":2320080,"/size":0,"/vaddr":6444771024,"@id":"??_C@_15OLNEAKEC@?$AG3?$AGE?$AA?$AA@"}
-{"/rva":2341768,"/size":0,"/vaddr":6444792712,"@id":"??_C@_1BE@JPMOBOFH@?$AAN?$AAV?$AA?5?$AAD?$AAo?$AAm?$AAa?$AAi?$AAn?$AA?$AA@"}
+{"/rva":2341816,"/size":0,"/vaddr":6444792760,"@id":"??_C@_1BE@JPMOBOFH@?$AAN?$AAV?$AA?5?$AAD?$AAo?$AAm?$AAa?$AAi?$AAn?$AA?$AA@"}
 {"/rva":2326352,"/size":0,"/vaddr":6444777296,"@id":"??_C@_1CI@ELGLMENB@?$AAW?$AAr?$AAi?$AAt?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAA?$AAt?$AAo?$AAm?$AAV?$AAa?$AAl?$AAu?$AAe?$AA?$AA@"}
 {"/rva":22620,"/size":0,"/vaddr":6442473564,"@id":"?Acquire@StateLock@@QEAAJII@Z"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPCreateHttpRequestInternal@@YAJPEAPEAPEAX@Z"}
@@ -154,7 +154,7 @@
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"SetCredentialsAttributesW"}
 {"/rva":529824,"/size":64,"/vaddr":6442980768,"@id":"SetThreadIdealProcessor"}
 {"/procedure_size":6,"/rva":1071376,"/size":6,"/vaddr":6443522320,"@id":"VarDateFromCy"}
-{"/rva":2482864,"/size":0,"/vaddr":6444933808,"@id":"WaitForThreadpoolWorkCallbacks"}
+{"/rva":2482928,"/size":0,"/vaddr":6444933872,"@id":"WaitForThreadpoolWorkCallbacks"}
 {"/procedure_size":10,"/rva":539408,"/size":10,"/vaddr":6442990352,"@id":"WebCreateUri"}
 {"/procedure_size":28,"/rva":1069856,"/size":28,"/vaddr":6443520800,"@id":"WinStationSetAutologonPassword"}
 {"/procedure_size":6,"/rva":540256,"/size":6,"/vaddr":6442991200,"@id":"WsReadBody"}
@@ -260,4 +260,4 @@
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"glGetVertexAttribiv"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"glLinkProgram"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_blob_reopen"}
-{"/rva":2424232,"/size":0,"/vaddr":6444875176,"@id":"api-ms-win-security-isolationpolicy-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2424288,"/size":0,"/vaddr":6444875232,"@id":"api-ms-win-security-isolationpolicy-l1-1-0_NULL_THUNK_DATA_DLB"}

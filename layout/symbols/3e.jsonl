@@ -3,7 +3,7 @@
 {"/rva":1776464,"/size":0,"/vaddr":6444227408,"@id":"??_C@_08ICNIKIFN@QISearch?$AA@"}
 {"/rva":2101488,"/size":0,"/vaddr":6444552432,"@id":"??_C@_08IGEKAHJA@MFTEnum2?$AA@"}
 {"/rva":2087824,"/size":0,"/vaddr":6444538768,"@id":"??_C@_0BA@MGNIBNON@GetIfStackTable?$AA@"}
-{"/rva":2308272,"/size":0,"/vaddr":6444759216,"@id":"??_C@_0BB@PDJALGIK@WHvUnmapGpaRange?$AA@"}
+{"/rva":2308216,"/size":0,"/vaddr":6444759160,"@id":"??_C@_0BB@PDJALGIK@WHvUnmapGpaRange?$AA@"}
 {"/rva":2001744,"/size":0,"/vaddr":6444452688,"@id":"??_C@_0BC@CJNDNOJK@CDPGetSystemAppId?$AA@"}
 {"/rva":1866864,"/size":0,"/vaddr":6444317808,"@id":"??_C@_0BC@DGIJEFDK@acmFormatDetailsW?$AA@"}
 {"/rva":2146288,"/size":0,"/vaddr":6444597232,"@id":"??_C@_0BC@FDFCCJHE@PeerCollabStartup?$AA@"}
@@ -109,7 +109,7 @@
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"EnumChildWindows"}
 {"/procedure_size":27,"/rva":1073552,"/size":27,"/vaddr":6443524496,"@id":"FindNextStorageTypeEx"}
 {"/rva":524672,"/size":16,"/vaddr":6442975616,"@id":"FormatApplicationUserModelId"}
-{"/rva":2452689,"/size":0,"/vaddr":6444903633,"@id":"FreeLibraryWhenCallbackReturns"}
+{"/rva":2452753,"/size":0,"/vaddr":6444903697,"@id":"FreeLibraryWhenCallbackReturns"}
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"FwpmFreeMemory0"}
 {"/procedure_size":6,"/rva":539024,"/size":6,"/vaddr":6442989968,"@id":"GdipSetStringFormatAlign"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"GetAllPackagesToBeInstalledForUser"}

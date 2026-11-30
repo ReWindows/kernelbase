@@ -60,7 +60,7 @@
 {"/rva":1955160,"/size":0,"/vaddr":6444406104,"@id":"??_C@_0CM@DHNHDDJI@ext?9ms?9win?9kernel32?9localization@"}
 {"/rva":1906040,"/size":0,"/vaddr":6444356984,"@id":"??_C@_0DA@OIADJOFJ@XboxNetApiSvcExtIsXboxPlatformCa@"}
 {"/rva":1878464,"/size":0,"/vaddr":6444329408,"@id":"??_C@_0DE@PKHJLFPC@IsEnrollmentPermittedForLocalAcc@"}
-{"/rva":2337368,"/size":0,"/vaddr":6444788312,"@id":"??_C@_0DJ@PKNOBDIF@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEBU@"}
+{"/rva":2337560,"/size":0,"/vaddr":6444788504,"@id":"??_C@_0DJ@PKNOBDIF@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEBU@"}
 {"/rva":1770144,"/size":0,"/vaddr":6444221088,"@id":"??_C@_0L@DJANNOJJ@OpenMutexA?$AA@"}
 {"/rva":1937728,"/size":0,"/vaddr":6444388672,"@id":"??_C@_0L@LKMGDCKF@mprapi?4dll?$AA@"}
 {"/rva":1841456,"/size":0,"/vaddr":6444292400,"@id":"??_C@_0M@BEOPDOGE@FlattenPath?$AA@"}

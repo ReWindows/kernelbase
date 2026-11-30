@@ -1,4 +1,4 @@
-{"/rva":2330352,"/size":0,"/vaddr":6444781296,"@id":"??_C@_05DKBGKIIK@com4?4?$AA@"}
+{"/rva":2330368,"/size":0,"/vaddr":6444781312,"@id":"??_C@_05DKBGKIIK@com4?4?$AA@"}
 {"/rva":2039968,"/size":0,"/vaddr":6444490912,"@id":"??_C@_09EHFBFNFI@AutoTrace?$AA@"}
 {"/rva":1872296,"/size":0,"/vaddr":6444323240,"@id":"??_C@_09GAAOCONN@ShowCaret?$AA@"}
 {"/rva":1901288,"/size":0,"/vaddr":6444352232,"@id":"??_C@_0BA@FBPIPGNF@XerGetMachineId?$AA@"}
@@ -54,7 +54,7 @@
 {"/rva":1754648,"/size":0,"/vaddr":6444205592,"@id":"??_C@_0CK@GMGCBLHL@PackageRelativeApplicationIdFrom@"}
 {"/rva":1956696,"/size":0,"/vaddr":6444407640,"@id":"??_C@_0CL@PDKIJIOK@ext?9ms?9win?9gdi?9internal?9desktop?9@"}
 {"/rva":1870112,"/size":0,"/vaddr":6444321056,"@id":"??_C@_0CO@CMGIKPMF@ProxyHelperClientRegisterForEven@"}
-{"/rva":2336848,"/size":0,"/vaddr":6444787792,"@id":"??_C@_0FK@CMACMGGE@WER?1CrashAPI?3?$CFu?3?5ERROR?5ReadProce@"}
+{"/rva":2337040,"/size":0,"/vaddr":6444787984,"@id":"??_C@_0FK@CMACMGGE@WER?1CrashAPI?3?$CFu?3?5ERROR?5ReadProce@"}
 {"/rva":1932968,"/size":0,"/vaddr":6444383912,"@id":"??_C@_0M@LOGFPLPB@xolehlp?4dll?$AA@"}
 {"/rva":2064888,"/size":0,"/vaddr":6444515832,"@id":"??_C@_0N@EMJAMAHO@FwCSRuleFree?$AA@"}
 {"/rva":2243640,"/size":0,"/vaddr":6444694584,"@id":"??_C@_0N@IFLIMPKG@WsWriteChars?$AA@"}
@@ -71,7 +71,7 @@
 {"/rva":2318920,"/size":0,"/vaddr":6444769864,"@id":"??_C@_15MCGEDIDI@?$AD?$LM?$AAg?$AA?$AA@"}
 {"/rva":2320704,"/size":0,"/vaddr":6444771648,"@id":"??_C@_15OAAMLNHP@?$AG?$CL?$AG1?$AA?$AA@"}
 {"/rva":2318352,"/size":0,"/vaddr":6444769296,"@id":"??_C@_17FMGNDJBG@?$AP?$LC?$APq?$AP?$IA?$AA?$AA@"}
-{"/rva":2306160,"/size":0,"/vaddr":6444757104,"@id":"??_C@_19FNHNCMMK@?$AAc?$AAo?$AAn?$AA?4?$AA?$AA@"}
+{"/rva":2306176,"/size":0,"/vaddr":6444757120,"@id":"??_C@_19FNHNCMMK@?$AAc?$AAo?$AAn?$AA?4?$AA?$AA@"}
 {"/rva":1741280,"/size":0,"/vaddr":6444192224,"@id":"??_C@_1BM@LFINAEKG@?$AA?$CF?$AAU?$AAS?$AAE?$AAR?$AAP?$AAR?$AAO?$AAF?$AAI?$AAL?$AAE?$AA?$CF?$AA?$AA@"}
 {"/rva":2322056,"/size":0,"/vaddr":6444773000,"@id":"??_C@_1M@LOENFBHO@?$AAM?$AAA?$AAC?$AAC?$AAP?$AA?$AA@"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPGetUserActivitySettingsForUser@@YAJ_KPEAPEAPEAX@Z"}

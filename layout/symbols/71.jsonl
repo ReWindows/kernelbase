@@ -1,5 +1,5 @@
 {"/rva":575632,"/size":36,"/vaddr":6443026576,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/rva":2330296,"/size":0,"/vaddr":6444781240,"@id":"??_C@_04FDFMHPAE@lpt9?$AA@"}
+{"/rva":2330288,"/size":0,"/vaddr":6444781232,"@id":"??_C@_04FDFMHPAE@lpt9?$AA@"}
 {"/rva":2198376,"/size":0,"/vaddr":6444649320,"@id":"??_C@_07CFHCDFKB@StrCatW?$AA@"}
 {"/rva":1969120,"/size":0,"/vaddr":6444420064,"@id":"??_C@_07KDLNFMHE@atl?4dll?$AA@"}
 {"/rva":2223888,"/size":0,"/vaddr":6444674832,"@id":"??_C@_08NPKGCNEH@IsIconic?$AA@"}
@@ -72,7 +72,7 @@
 {"/rva":2321952,"/size":0,"/vaddr":6444772896,"@id":"??_C@_15LBGDPCCM@?$AG?$EA?$AGN?$AA?$AA@"}
 {"/rva":2320240,"/size":0,"/vaddr":6444771184,"@id":"??_C@_15NFDIALMK@?$AGB?$AG?9?$AA?$AA@"}
 {"/rva":2320192,"/size":0,"/vaddr":6444771136,"@id":"??_C@_15OLBABOAB@?$AGA?$AG?0?$AA?$AA@"}
-{"/rva":2332760,"/size":0,"/vaddr":6444783704,"@id":"??_C@_19CIJIHAKK@?$AAN?$AAU?$AAL?$AAL?$AA?$AA@"}
+{"/rva":2332776,"/size":0,"/vaddr":6444783720,"@id":"??_C@_19CIJIHAKK@?$AAN?$AAU?$AAL?$AAL?$AA?$AA@"}
 {"/rva":2331624,"/size":0,"/vaddr":6444782568,"@id":"??_C@_1BK@KCBGIOPI@?$AAO?$AAS?$AAM?$AAi?$AAn?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":2325480,"/size":0,"/vaddr":6444776424,"@id":"??_C@_1DO@HEHNDKAE@?$AAP?$AAu?$AAb?$AAl?$AAi?$AAs?$AAh?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAN?$AAo?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPCreateActivityAsset@@YAJPEAPEAPEAX@Z"}
@@ -101,7 +101,7 @@
 {"/procedure_size":14,"/rva":539504,"/size":14,"/vaddr":6442990448,"@id":"DsEnumerateDomainTrustsW"}
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"DsFreeSchemaGuidMapW"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"DsGetDefaultObjCategory"}
-{"/rva":2449909,"/size":0,"/vaddr":6444900853,"@id":"EncodePointer"}
+{"/rva":2449973,"/size":0,"/vaddr":6444900917,"@id":"EncodePointer"}
 {"/rva":50688,"/size":252,"/vaddr":6442501632,"@id":"EnumerateStateContainerItems"}
 {"/rva":75872,"/size":112,"/vaddr":6442526816,"@id":"FileTimeToLocalFileTime"}
 {"/rva":1070128,"/size":0,"/vaddr":6443521072,"@id":"FindFirstUrlCacheEntryExA"}

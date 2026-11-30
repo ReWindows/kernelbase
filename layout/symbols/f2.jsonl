@@ -1,6 +1,6 @@
 {"/rva":575040,"/size":188,"/vaddr":6443025984,"@id":"??$swap_wil@Uheap_buffer@details_abi@wil@@@wistd@@YAXAEAUheap_buffer@details_abi@wil@@0@Z"}
 {"/rva":907088,"/size":92,"/vaddr":6443358032,"@id":"??1?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAA@XZ"}
-{"/rva":2330168,"/size":0,"/vaddr":6444781112,"@id":"??_C@_04DAGONPGJ@com3?$AA@"}
+{"/rva":2330184,"/size":0,"/vaddr":6444781128,"@id":"??_C@_04DAGONPGJ@com3?$AA@"}
 {"/rva":2226824,"/size":0,"/vaddr":6444677768,"@id":"??_C@_08DOFOKALF@DrawEdge?$AA@"}
 {"/rva":2037656,"/size":0,"/vaddr":6444488600,"@id":"??_C@_0BA@DFEIJLDC@DuiCreateObject?$AA@"}
 {"/rva":2000928,"/size":0,"/vaddr":6444451872,"@id":"??_C@_0BA@FMJKKMH@SysprepComplus2?$AA@"}
@@ -10,7 +10,7 @@
 {"/rva":2121256,"/size":0,"/vaddr":6444572200,"@id":"??_C@_0BA@POEBKNEF@I_NetNotifyRole?$AA@"}
 {"/rva":2128640,"/size":0,"/vaddr":6444579584,"@id":"??_C@_0BC@BKPKFOJF@DsCheckConstraint?$AA@"}
 {"/rva":2087888,"/size":0,"/vaddr":6444538832,"@id":"??_C@_0BC@IEGALAEH@GetIcmpStatistics?$AA@"}
-{"/rva":2308184,"/size":0,"/vaddr":6444759128,"@id":"??_C@_0BC@KMHFCAGJ@WHvSetupPartition?$AA@"}
+{"/rva":2308272,"/size":0,"/vaddr":6444759216,"@id":"??_C@_0BC@KMHFCAGJ@WHvSetupPartition?$AA@"}
 {"/rva":2014208,"/size":0,"/vaddr":6444465152,"@id":"??_C@_0BC@LHLNNOLL@CryptEncodeObject?$AA@"}
 {"/rva":1855344,"/size":0,"/vaddr":6444306288,"@id":"??_C@_0BD@FPMHCAKK@SetFontEnumeration?$AA@"}
 {"/rva":1987000,"/size":0,"/vaddr":6444437944,"@id":"??_C@_0BE@HMFICAAD@LsaAddAccountRights?$AA@"}
@@ -54,7 +54,7 @@
 {"/rva":1864552,"/size":0,"/vaddr":6444315496,"@id":"??_C@_0CK@HKPJMHJA@WerUnregisterRuntimeExceptionMod@"}
 {"/rva":1818320,"/size":0,"/vaddr":6444269264,"@id":"??_C@_0CO@DHPCEJIL@RegisterForCategoryEndpointChang@"}
 {"/rva":1977776,"/size":0,"/vaddr":6444428720,"@id":"??_C@_0DE@BNAJHNJH@api?9ms?9win?9core?9winrt?9propertyse@"}
-{"/rva":2338272,"/size":0,"/vaddr":6444789216,"@id":"??_C@_0EA@BFEKBFKM@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5to@"}
+{"/rva":2338448,"/size":0,"/vaddr":6444789392,"@id":"??_C@_0EA@BFEKBFKM@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5to@"}
 {"/rva":1842128,"/size":0,"/vaddr":6444293072,"@id":"??_C@_0L@BPFBLBMA@GdiEntry11?$AA@"}
 {"/rva":2049176,"/size":0,"/vaddr":6444500120,"@id":"??_C@_0L@GCKFCAPM@JetGetLock?$AA@"}
 {"/rva":2071672,"/size":0,"/vaddr":6444522616,"@id":"??_C@_0L@HGKKKADL@GetObjectA?$AA@"}

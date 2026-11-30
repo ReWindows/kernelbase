@@ -61,7 +61,7 @@
 {"/rva":1974232,"/size":0,"/vaddr":6444425176,"@id":"??_C@_0CM@INMCNMBG@api?9ms?9win?9rtcore?9ntuser?9private@"}
 {"/rva":2046488,"/size":0,"/vaddr":6444497432,"@id":"??_C@_0DD@FKEMJGCL@EnterpriseResourceManagerStore_R@"}
 {"/rva":1818568,"/size":0,"/vaddr":6444269512,"@id":"??_C@_0DG@BPJCPFCI@AudioPolicyManagerExtension_Hand@"}
-{"/rva":2335952,"/size":0,"/vaddr":6444786896,"@id":"??_C@_0DO@LCAKHDML@WER?1CrashAPI?3?$CFu?3?5ERROR?5Final?5gat@"}
+{"/rva":2336048,"/size":0,"/vaddr":6444786992,"@id":"??_C@_0DO@LCAKHDML@WER?1CrashAPI?3?$CFu?3?5ERROR?5Final?5gat@"}
 {"/rva":1844552,"/size":0,"/vaddr":6444295496,"@id":"??_C@_0L@EGFMDHFO@LineToImpl?$AA@"}
 {"/rva":1984864,"/size":0,"/vaddr":6444435808,"@id":"??_C@_0M@NNCELFFF@RegInstallW?$AA@"}
 {"/rva":2301792,"/size":0,"/vaddr":6444752736,"@id":"??_C@_0M@PJLONHCH@EnableTrace?$AA@"}
@@ -94,7 +94,7 @@
 {"/rva":2315168,"/size":0,"/vaddr":6444766112,"@id":"AppModelProcessStartFailureCheckpointAppDataCreation"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"BCryptQueryContextConfiguration"}
 {"/rva":452392,"/size":136,"/vaddr":6442903336,"@id":"BaseRegCloseKeyInternal"}
-{"/rva":2519192,"/size":0,"/vaddr":6444970136,"@id":"BasepMfErrorMsg"}
+{"/rva":2519200,"/size":0,"/vaddr":6444970144,"@id":"BasepMfErrorMsg"}
 {"/procedure_size":6,"/rva":538576,"/size":6,"/vaddr":6442989520,"@id":"CM_Open_DevNode_Key#1"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"CertFindAttribute"}
 {"/rva":116876,"/size":512,"/vaddr":6442567820,"@id":"ConsoleInitialize"}
@@ -240,4 +240,4 @@
 {"/procedure_size":6,"/rva":542080,"/size":6,"/vaddr":6442993024,"@id":"mciSendStringW"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_bind_null"}
 {"/rva":540752,"/size":0,"/vaddr":6442991696,"@id":"sqlite3_log"}
-{"/rva":2423784,"/size":0,"/vaddr":6444874728,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2423840,"/size":0,"/vaddr":6444874784,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLB"}

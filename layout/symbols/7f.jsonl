@@ -1,4 +1,4 @@
-{"/rva":2330392,"/size":0,"/vaddr":6444781336,"@id":"??_C@_05DIFABGND@com7?4?$AA@"}
+{"/rva":2330376,"/size":0,"/vaddr":6444781320,"@id":"??_C@_05DIFABGND@com7?4?$AA@"}
 {"/rva":1798600,"/size":0,"/vaddr":6444249544,"@id":"??_C@_09FEGINDGH@ILGetSize?$AA@"}
 {"/rva":2227984,"/size":0,"/vaddr":6444678928,"@id":"??_C@_0BA@DDLFEAI@CallWindowProcW?$AA@"}
 {"/rva":2181976,"/size":0,"/vaddr":6444632920,"@id":"??_C@_0BA@INCNEEED@SampGetLogLevel?$AA@"}
@@ -69,7 +69,7 @@
 {"/rva":1942344,"/size":0,"/vaddr":6444393288,"@id":"??_C@_0CJ@HGNKGIGE@ext?9ms?9win?9shell?9embeddedmode?9l1@"}
 {"/rva":2170576,"/size":0,"/vaddr":6444621520,"@id":"??_C@_0CK@MAPJEKBM@HTTP2SocketTransportChannel__Sen@"}
 {"/rva":1990640,"/size":0,"/vaddr":6444441584,"@id":"??_C@_0CO@JCLMEGFL@SetPackageStatusBlockingForUserI@"}
-{"/rva":2338192,"/size":0,"/vaddr":6444789136,"@id":"??_C@_0EG@BHOBEKDL@WER?1CrashAPI?3?$CFu?3?5TRACE?5Faulting?5@"}
+{"/rva":2338048,"/size":0,"/vaddr":6444788992,"@id":"??_C@_0EG@BHOBEKDL@WER?1CrashAPI?3?$CFu?3?5TRACE?5Faulting?5@"}
 {"/rva":1933088,"/size":0,"/vaddr":6444384032,"@id":"??_C@_0L@MCHCCOBC@wsdapi?4dll?$AA@"}
 {"/rva":2266088,"/size":0,"/vaddr":6444717032,"@id":"??_C@_0M@PGMBJKIK@ScheduleJob?$AA@"}
 {"/rva":2231232,"/size":0,"/vaddr":6444682176,"@id":"??_C@_0O@BDMFIIIO@RefreshPolicy?$AA@"}
@@ -95,7 +95,7 @@
 {"/procedure_size":10,"/rva":541152,"/size":10,"/vaddr":6442992096,"@id":"DCompositionCreateTargetForHandle"}
 {"/procedure_size":4,"/rva":538720,"/size":4,"/vaddr":6442989664,"@id":"DocumentPropertiesWrap"}
 {"/rva":1072208,"/size":0,"/vaddr":6443523152,"@id":"EdpDllCredentialExists"}
-{"/rva":2449952,"/size":0,"/vaddr":6444900896,"@id":"EncodeRemotePointer"}
+{"/rva":2450016,"/size":0,"/vaddr":6444900960,"@id":"EncodeRemotePointer"}
 {"/rva":1070128,"/size":0,"/vaddr":6443521072,"@id":"FaxSetGlobalRoutingInfoW"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"FreeInstalledPackageInfo"}
 {"/procedure_size":15,"/rva":1074240,"/size":15,"/vaddr":6443525184,"@id":"GdipCreateHICONFromBitmap"}

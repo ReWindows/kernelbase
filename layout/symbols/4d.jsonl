@@ -143,7 +143,7 @@
 {"/rva":538336,"/size":0,"/vaddr":6442989280,"@id":"SwitchAADLinkedEnrollment"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"TakeOwnershipOnFolder"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"TetheringSetPrivateConnectionSettings"}
-{"/rva":2480534,"/size":0,"/vaddr":6444931478,"@id":"TraceMessage#1"}
+{"/rva":2480598,"/size":0,"/vaddr":6444931542,"@id":"TraceMessage#1"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"UnregisterNowPlayingSessionManagerFactory"}
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"WsFreeChannel"}
 {"/procedure_size":6,"/rva":540256,"/size":6,"/vaddr":6442991200,"@id":"WsWriteEnvelopeEnd"}

@@ -84,8 +84,8 @@
 {"/procedure_size":375,"/rva":107404,"/size":375,"/vaddr":6442558348,"@id":"ARI::DependencyMiniRepository::Open"}
 {"/rva":174480,"/size":48,"/vaddr":6442625424,"@id":"BaseSetLastNTError"}
 {"/rva":535776,"/size":112,"/vaddr":6442986720,"@id":"BasepMoveFileCopyProgress"}
-{"/rva":2519432,"/size":0,"/vaddr":6444970376,"@id":"BasepTimerQueueInitFlag"}
-{"/rva":1715512,"/size":0,"/vaddr":6444166456,"@id":"ClusterNameVars"}
+{"/rva":2519436,"/size":0,"/vaddr":6444970380,"@id":"BasepTimerQueueInitFlag"}
+{"/rva":1715536,"/size":0,"/vaddr":6444166480,"@id":"ClusterNameVars"}
 {"/procedure_size":152,"/rva":283748,"/size":152,"/vaddr":6442734692,"@id":"Common::CryptoProvider::Create"}
 {"/rva":1071968,"/size":0,"/vaddr":6443522912,"@id":"CreateDispatcherQueueController"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"CredProfileLoaded"}
@@ -150,7 +150,7 @@
 {"/procedure_size":6,"/rva":540256,"/size":6,"/vaddr":6442991200,"@id":"WsRequestReply"}
 {"/rva":1720152,"/size":0,"/vaddr":6444171096,"@id":"__imp_DbgPrintEx"}
 {"/rva":571152,"/size":18,"/vaddr":6443022096,"@id":"__imp_load_BasepCheckWebBladeHashes"}
-{"/rva":2343240,"/size":0,"/vaddr":6444794184,"@id":"__pfnDliFailureHook2"}
+{"/rva":2343296,"/size":0,"/vaddr":6444794240,"@id":"__pfnDliFailureHook2"}
 {"/rva":1750320,"/size":0,"/vaddr":6444201264,"@id":"__sz_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}
 {"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetPackageSecurityContext"}
 {"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"api_ms_win_appmodel_runtime_l1_1_1_PackageFamilyNameFromId"}

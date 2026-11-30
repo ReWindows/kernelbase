@@ -113,7 +113,7 @@
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"DragQueryFileA"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"DsIsMangledDnA"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"EdpSetCredServiceInfo"}
-{"/rva":2450001,"/size":0,"/vaddr":6444900945,"@id":"EncodeSystemPointer"}
+{"/rva":2450065,"/size":0,"/vaddr":6444901009,"@id":"EncodeSystemPointer"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"EvtOpenChannelConfig"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"FWVerifyFirewallRuleQuery"}
 {"/rva":1070128,"/size":0,"/vaddr":6443521072,"@id":"FaxPrintCoverPageA"}

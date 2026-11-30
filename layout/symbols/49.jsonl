@@ -1,4 +1,4 @@
-{"/rva":2330464,"/size":0,"/vaddr":6444781408,"@id":"??_C@_05MDJJBEK@lpt9?4?$AA@"}
+{"/rva":2330480,"/size":0,"/vaddr":6444781424,"@id":"??_C@_05MDJJBEK@lpt9?4?$AA@"}
 {"/rva":1878824,"/size":0,"/vaddr":6444329768,"@id":"??_C@_08GJIJABLO@XcvDataW?$AA@"}
 {"/rva":2071312,"/size":0,"/vaddr":6444522256,"@id":"??_C@_08NHAAPEGF@MoveToEx?$AA@"}
 {"/rva":2290536,"/size":0,"/vaddr":6444741480,"@id":"??_C@_09LOHNDPCG@InetPtonW?$AA@"}
@@ -58,7 +58,7 @@
 {"/rva":2166216,"/size":0,"/vaddr":6444617160,"@id":"??_C@_0CI@INLNBKGO@RegWinstationQuerySecurityConfig@"}
 {"/rva":2153440,"/size":0,"/vaddr":6444604384,"@id":"??_C@_0DL@PJAMDPFH@PolicyManager_GetDeviceLockPolic@"}
 {"/rva":2231840,"/size":0,"/vaddr":6444682784,"@id":"??_C@_0EE@JIBKJNGH@DeriveRestrictedAppContainerSidF@"}
-{"/rva":2337440,"/size":0,"/vaddr":6444788384,"@id":"??_C@_0FC@NIAIPMKI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Stringcch@"}
+{"/rva":2337344,"/size":0,"/vaddr":6444788288,"@id":"??_C@_0FC@NIAIPMKI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Stringcch@"}
 {"/rva":1935864,"/size":0,"/vaddr":6444386808,"@id":"??_C@_0L@PHGJKNOA@rfxvmt?4dll?$AA@"}
 {"/rva":2195056,"/size":0,"/vaddr":6444646000,"@id":"??_C@_0M@GJMEKFNA@ShellAboutW?$AA@"}
 {"/rva":1967104,"/size":0,"/vaddr":6444418048,"@id":"??_C@_0M@NLLABHM@dusmapi?4dll?$AA@"}
@@ -148,7 +148,7 @@
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"VpnClientPluginInstall"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WFDIsWiFiDirectRunningOnWiFiAdapter"}
 {"/procedure_size":15,"/rva":1071936,"/size":15,"/vaddr":6443522880,"@id":"WSDCreateOutboundAttachment"}
-{"/rva":2482984,"/size":0,"/vaddr":6444933928,"@id":"WakeAllConditionVariable"}
+{"/rva":2483048,"/size":0,"/vaddr":6444933992,"@id":"WakeAllConditionVariable"}
 {"/rva":538336,"/size":0,"/vaddr":6442989280,"@id":"WerpNotifyLoadStringResource"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WlanQueryExtUIRequest"}
 {"/rva":2527924,"/size":0,"/vaddr":6444978868,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUexzkrUoryUlyquivUznwGEUkivxlnkOlyq@vcapi"}

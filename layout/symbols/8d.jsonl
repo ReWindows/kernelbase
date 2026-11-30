@@ -61,7 +61,7 @@
 {"/rva":2054576,"/size":0,"/vaddr":6444505520,"@id":"??_C@_0CI@IDEOLDAP@NetworkIsolationDeleteUserAppCon@"}
 {"/rva":1910232,"/size":0,"/vaddr":6444361176,"@id":"??_C@_0DK@PCDKFFHO@onecore?2base?2appmodel?2statemanag@"}
 {"/rva":2330656,"/size":0,"/vaddr":6444781600,"@id":"??_C@_0DM@LLBGGANH@onecore?2base?2appmodel?2runtime?2sr@"}
-{"/rva":2340624,"/size":0,"/vaddr":6444791568,"@id":"??_C@_0GD@KCIDLACL@SXS?3?5?$CFs?5?9?5Failing?5thread?5create?5@"}
+{"/rva":2340528,"/size":0,"/vaddr":6444791472,"@id":"??_C@_0GD@KCIDLACL@SXS?3?5?$CFs?5?9?5Failing?5thread?5create?5@"}
 {"/rva":2101048,"/size":0,"/vaddr":6444551992,"@id":"??_C@_0L@CPPHFJGK@MFllMulDiv?$AA@"}
 {"/rva":2127392,"/size":0,"/vaddr":6444578336,"@id":"??_C@_0M@JOKIPFAO@NameMatched?$AA@"}
 {"/rva":2224576,"/size":0,"/vaddr":6444675520,"@id":"??_C@_0M@MOMGNEMP@GetWindowDC?$AA@"}
@@ -139,7 +139,7 @@
 {"/rva":976752,"/size":48,"/vaddr":6443427696,"@id":"StmAlignSize"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"SyncGetDeviceUniqueID"}
 {"/procedure_size":3,"/rva":527232,"/size":3,"/vaddr":6442978176,"@id":"ToplSTHeapCostReduced"}
-{"/rva":2480657,"/size":0,"/vaddr":6444931601,"@id":"TryAcquireSRWLockExclusive"}
+{"/rva":2480721,"/size":0,"/vaddr":6444931665,"@id":"TryAcquireSRWLockExclusive"}
 {"/procedure_size":168,"/rva":466740,"/size":168,"/vaddr":6442917684,"@id":"URL::FeedPort"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"WFDSvcLowPrivConnectSessionInt"}
 {"/rva":269772,"/size":436,"/vaddr":6442720716,"@id":"WerpRegisterRuntimeExceptionModule"}

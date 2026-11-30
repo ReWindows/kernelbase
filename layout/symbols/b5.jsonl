@@ -172,7 +172,7 @@
 {"/rva":1724096,"/size":0,"/vaddr":6444175040,"@id":"__imp___chkstk"}
 {"/rva":570695,"/size":18,"/vaddr":6443021639,"@id":"__imp_load_TermsrvDeleteKey"}
 {"/rva":1751184,"/size":0,"/vaddr":6444202128,"@id":"__sz_ext_ms_win_mrmcorer_resmanager_l1_1_0_dll"}
-{"/rva":2484340,"/size":0,"/vaddr":6444935284,"@id":"_local_unwind#1"}
+{"/rva":2484404,"/size":0,"/vaddr":6444935348,"@id":"_local_unwind#1"}
 {"/procedure_size":6,"/rva":538560,"/size":6,"/vaddr":6442989504,"@id":"`anonymous namespace'::IsoGetTrustSplitComponent"}
 {"/procedure_size":6,"/rva":538560,"/size":6,"/vaddr":6442989504,"@id":"`anonymous namespace'::IsoProcessManagerMessages"}
 {"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"api_ms_win_appmodel_runtime_l1_1_2_GetPackageApplicationIds"}

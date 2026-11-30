@@ -1,4 +1,4 @@
-{"/rva":2330272,"/size":0,"/vaddr":6444781216,"@id":"??_C@_04PPOJDAAI@lpt5?$AA@"}
+{"/rva":2330256,"/size":0,"/vaddr":6444781200,"@id":"??_C@_04PPOJDAAI@lpt5?$AA@"}
 {"/rva":2302624,"/size":0,"/vaddr":6444753568,"@id":"??_C@_08BKGEDPKH@CredFree?$AA@"}
 {"/rva":1872808,"/size":0,"/vaddr":6444323752,"@id":"??_C@_08ILJOPNHO@DrawIcon?$AA@"}
 {"/rva":2130104,"/size":0,"/vaddr":6444581048,"@id":"??_C@_09DDCKJDFN@DsUnBindW?$AA@"}
@@ -236,7 +236,7 @@
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"ext_ms_win_shell_shell32_l1_2_2_SHCreateItemFromParsingName"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"ext_ms_win_storage_sense_l1_2_0_CloseFindStorageSearch"}
 {"/rva":568384,"/size":0,"/vaddr":6443019328,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreateAppChromeProxy"}
-{"/rva":1717952,"/size":0,"/vaddr":6444168896,"@id":"objaBeep"}
+{"/rva":1717936,"/size":0,"/vaddr":6444168880,"@id":"objaBeep"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_bind_blob"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_uri_int64"}
-{"/rva":2422984,"/size":0,"/vaddr":6444873928,"@id":"ext-ms-win-kernel32-file-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2423040,"/size":0,"/vaddr":6444873984,"@id":"ext-ms-win-kernel32-file-l1-1-0_NULL_THUNK_DATA_DLB"}

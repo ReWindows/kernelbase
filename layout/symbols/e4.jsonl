@@ -1,7 +1,7 @@
 {"/procedure_size":153,"/rva":19112,"/size":153,"/vaddr":6442470056,"@id":"<lambda_993682d61fafb4f0f1e0ee1b391e6d02>::operator()"}
 {"/rva":278448,"/size":32,"/vaddr":6442729392,"@id":"??1StringBuffer@Common@@QEAA@XZ"}
 {"/rva":897028,"/size":96,"/vaddr":6443347972,"@id":"??1ThreadFailureCallbackHolder@details@wil@@QEAA@XZ"}
-{"/rva":2330408,"/size":0,"/vaddr":6444781352,"@id":"??_C@_05DCMODLNJ@com9?4?$AA@"}
+{"/rva":2330392,"/size":0,"/vaddr":6444781336,"@id":"??_C@_05DCMODLNJ@com9?4?$AA@"}
 {"/rva":2037472,"/size":0,"/vaddr":6444488416,"@id":"??_C@_07IEKOKLL@HStrDup?$AA@"}
 {"/rva":2040632,"/size":0,"/vaddr":6444491576,"@id":"??_C@_08FHMBKDEL@DusmFree?$AA@"}
 {"/rva":2250392,"/size":0,"/vaddr":6444701336,"@id":"??_C@_08HJNINAG@EvtClose?$AA@"}

@@ -112,7 +112,7 @@
 {"/procedure_size":6,"/rva":539776,"/size":6,"/vaddr":6442990720,"@id":"LsGetReverseLsimethods"}
 {"/procedure_size":6,"/rva":538544,"/size":6,"/vaddr":6442989488,"@id":"LsaICallPackage"}
 {"/procedure_size":15,"/rva":1071968,"/size":15,"/vaddr":6443522912,"@id":"MQCreateCursor"}
-{"/rva":2520164,"/size":0,"/vaddr":6444971108,"@id":"Microsoft_Windows_Diagnosis_PCWEnableBits"}
+{"/rva":2520136,"/size":0,"/vaddr":6444971080,"@id":"Microsoft_Windows_Diagnosis_PCWEnableBits"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"MsiEnumRelatedProductsW"}
 {"/rva":1072208,"/size":0,"/vaddr":6443523152,"@id":"NgcGetEventInterface"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"NlaGetCaptivePortalHosts"}
@@ -237,5 +237,5 @@
 {"/procedure_size":29,"/rva":1071536,"/size":29,"/vaddr":6443522480,"@id":"shutdown"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_create_function"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"ualstrcmpiW"}
-{"/rva":2416936,"/size":0,"/vaddr":6444867880,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":2417616,"/size":0,"/vaddr":6444868560,"@id":"ext-ms-win-kernelbase-processthread-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2416992,"/size":0,"/vaddr":6444867936,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2417672,"/size":0,"/vaddr":6444868616,"@id":"ext-ms-win-kernelbase-processthread-l1-1-0_NULL_THUNK_DATA_DLN"}

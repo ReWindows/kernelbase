@@ -79,7 +79,7 @@
 {"/rva":587196,"/size":56,"/vaddr":6443038140,"@id":"?_Tidy@?$_Func_class@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@IEAAXXZ"}
 {"/rva":2527152,"/size":0,"/vaddr":6444978096,"@id":"?packageInfoLock@Globals@ARI@@0U_RTL_SRWLOCK@@A"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"AssocQueryStringByKeyW"}
-{"/rva":2519456,"/size":0,"/vaddr":6444970400,"@id":"BaseNamedObjectDirectory"}
+{"/rva":2519448,"/size":0,"/vaddr":6444970392,"@id":"BaseNamedObjectDirectory"}
 {"/rva":767080,"/size":184,"/vaddr":6443218024,"@id":"BasepCopyIsServerSku"}
 {"/procedure_size":29,"/rva":1071536,"/size":29,"/vaddr":6443522480,"@id":"BroadcastSystemMessageExW"}
 {"/procedure_size":6,"/rva":538576,"/size":6,"/vaddr":6442989520,"@id":"CM_Get_DevNode_Status#1"}

@@ -74,10 +74,10 @@
 {"/rva":2174992,"/size":0,"/vaddr":6444625936,"@id":"??_C@_0P@KPIHPOEA@RmRemoveFilter?$AA@"}
 {"/rva":2322152,"/size":0,"/vaddr":6444773096,"@id":"??_C@_0P@MCDGMPHH@?$CF04d?9?$CF02d?9?$CF02d?$AA@"}
 {"/rva":2318992,"/size":0,"/vaddr":6444769936,"@id":"??_C@_15LFIPBPKI@?$AAn?$AAm?$AA?$AA@"}
-{"/rva":2306080,"/size":0,"/vaddr":6444757024,"@id":"??_C@_19JEAEMCMG@?$AAl?$AAp?$AAt?$AA4?$AA?$AA@"}
+{"/rva":2306048,"/size":0,"/vaddr":6444756992,"@id":"??_C@_19JEAEMCMG@?$AAl?$AAp?$AAt?$AA4?$AA?$AA@"}
 {"/rva":1739528,"/size":0,"/vaddr":6444190472,"@id":"??_C@_1BA@LIACFDLB@?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":2317192,"/size":0,"/vaddr":6444768136,"@id":"??_C@_1BK@DPHLLBEP@?$AAs?$AAM?$AAo?$AAn?$AAG?$AAr?$AAo?$AAu?$AAp?$AAi?$AAn?$AAg?$AA?$AA@"}
-{"/rva":2339952,"/size":0,"/vaddr":6444790896,"@id":"??_C@_1DC@JGKFLOCH@?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?$AA@"}
+{"/rva":2340000,"/size":0,"/vaddr":6444790944,"@id":"??_C@_1DC@JGKFLOCH@?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?$AA@"}
 {"/rva":1750880,"/size":0,"/vaddr":6444201824,"@id":"??_C@_1EE@DALEPNGC@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?9?$AAq?$AAu?$AAi?$AAr?$AAk?$AAs?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9@"}
 {"/rva":196392,"/size":0,"/vaddr":6442647336,"@id":"?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z"}
 {"/procedure_size":452,"/rva":280788,"/size":452,"/vaddr":6442731732,"@id":"AppIntegrityExtensions::AppxIntegrityCheck"}
@@ -108,7 +108,7 @@
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"IcfGetOperationalMode"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"ImmGetDefaultIMEWnd"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"Int_FwValidateComplianceAndReduceAuthSetToVersion"}
-{"/rva":2463578,"/size":0,"/vaddr":6444914522,"@id":"InterlockedPushListSListEx"}
+{"/rva":2463642,"/size":0,"/vaddr":6444914586,"@id":"InterlockedPushListSListEx"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"InternetCanonicalizeUrlW"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"InternetCloseHandle"}
 {"/rva":565804,"/size":0,"/vaddr":6443016748,"@id":"IsAreThereVisibleLogoffScriptsInternalWorkerPresent"}
@@ -124,7 +124,7 @@
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"PolicyManager_GetDeviceLockPolicy_AlphanumericDevicePasswordRequired"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"PowerInternalSetActiveScheme"}
 {"/procedure_size":19,"/rva":541440,"/size":19,"/vaddr":6442992384,"@id":"PropVariantToVariant"}
-{"/rva":2471893,"/size":0,"/vaddr":6444922837,"@id":"QueryPerformanceFrequency"}
+{"/rva":2471957,"/size":0,"/vaddr":6444922901,"@id":"QueryPerformanceFrequency"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"RegSetKeySecurity"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"RmAccessCheckOnSelf"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"SCardGetReaderDeviceInstanceIdW"}
@@ -240,4 +240,4 @@
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"sqlite3_deserialize"}
 {"/procedure_size":95,"/rva":587008,"/size":95,"/vaddr":6443037952,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}
 {"/procedure_size":14,"/rva":541552,"/size":14,"/vaddr":6442992496,"@id":"wsprintfA"}
-{"/rva":2417088,"/size":0,"/vaddr":6444868032,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2417144,"/size":0,"/vaddr":6444868088,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLN"}

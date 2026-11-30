@@ -57,7 +57,7 @@
 {"/rva":2257584,"/size":0,"/vaddr":6444708528,"@id":"??_C@_0CC@HHBACLNF@InternetSetPerSiteCookieDecision@"}
 {"/rva":1950696,"/size":0,"/vaddr":6444401640,"@id":"??_C@_0CF@JBPMKAHF@ext?9ms?9win?9ntuser?9private?9l1?93?93@"}
 {"/rva":2294728,"/size":0,"/vaddr":6444745672,"@id":"??_C@_0CF@OPEFGBKB@CreateXmlReaderInputWithEncoding@"}
-{"/rva":2338912,"/size":0,"/vaddr":6444789856,"@id":"??_C@_0CG@KGFFJJPH@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5argum@"}
+{"/rva":2338960,"/size":0,"/vaddr":6444789904,"@id":"??_C@_0CG@KGFFJJPH@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5argum@"}
 {"/rva":2078776,"/size":0,"/vaddr":6444529720,"@id":"??_C@_0CH@OBAHDGFK@AreThereVisibleShutdownScriptsIn@"}
 {"/rva":1969704,"/size":0,"/vaddr":6444420648,"@id":"??_C@_0CJ@DJDAIJIJ@api?9ms?9win?9shell?9shellfolders?9l1@"}
 {"/rva":1896856,"/size":0,"/vaddr":6444347800,"@id":"??_C@_0CK@CCJHMABO@SettingSync_IsSyncAllowedOnCurre@"}
@@ -73,7 +73,7 @@
 {"/rva":2319896,"/size":0,"/vaddr":6444770840,"@id":"??_C@_15ICMFPIBK@?$AG?$CI?$AGE?$AA?$AA@"}
 {"/rva":2321480,"/size":0,"/vaddr":6444772424,"@id":"??_C@_15ILAAJLNM@?$PM?O?$AGE?$AA?$AA@"}
 {"/rva":2318140,"/size":0,"/vaddr":6444769084,"@id":"??_C@_15JPMMDCMB@?$AA?A?$AA?I?$AA?$AA@"}
-{"/rva":2341520,"/size":0,"/vaddr":6444792464,"@id":"??_C@_19BMPPPBNO@?$AAL?$AAP?$AAG?$AAO?$AA?$AA@"}
+{"/rva":2341448,"/size":0,"/vaddr":6444792392,"@id":"??_C@_19BMPPPBNO@?$AAL?$AAP?$AAG?$AAO?$AA?$AA@"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPSetExtendedLocalDeviceStatus@@YAJEE@Z"}
 {"/rva":130100,"/size":48,"/vaddr":6442581044,"@id":"?Close@AutoSysAppId@ProcessToken@ARI@@QEAAJXZ"}
 {"/rva":944484,"/size":460,"/vaddr":6443395428,"@id":"?CreateRepositoryKey@AppXMiniRepository@@CAJPEAXPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@@Z"}
@@ -88,7 +88,7 @@
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"Bcp47GetMuiForm"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"CAFreeCertTypeProperty"}
 {"/procedure_size":3,"/rva":533984,"/size":3,"/vaddr":6442984928,"@id":"ChooseColorA"}
-{"/rva":2446812,"/size":0,"/vaddr":6444897756,"@id":"CloseThreadpoolWait"}
+{"/rva":2446876,"/size":0,"/vaddr":6444897820,"@id":"CloseThreadpoolWait"}
 {"/rva":319776,"/size":304,"/vaddr":6442770720,"@id":"CreateEventA"}
 {"/procedure_size":10,"/rva":541104,"/size":10,"/vaddr":6442992048,"@id":"CreateResourceManagerClientProxy"}
 {"/procedure_size":28,"/rva":1069632,"/size":28,"/vaddr":6443520576,"@id":"CreateUrlCacheEntryW"}

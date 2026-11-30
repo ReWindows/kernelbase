@@ -34,7 +34,7 @@
 {"/rva":2136832,"/size":0,"/vaddr":6444587776,"@id":"??_C@_0BH@DENHCBMC@ObjectStublessClient10?$AA@"}
 {"/rva":2147672,"/size":0,"/vaddr":6444598616,"@id":"??_C@_0BH@FHLAAFPN@PeerGraphSearchRecords?$AA@"}
 {"/rva":2300888,"/size":0,"/vaddr":6444751832,"@id":"??_C@_0BH@OPDOCNNK@GetEventLogInformation?$AA@"}
-{"/rva":2308232,"/size":0,"/vaddr":6444759176,"@id":"??_C@_0BI@HLKIKGML@WHvSetPartitionProperty?$AA@"}
+{"/rva":2308128,"/size":0,"/vaddr":6444759072,"@id":"??_C@_0BI@HLKIKGML@WHvSetPartitionProperty?$AA@"}
 {"/rva":2088640,"/size":0,"/vaddr":6444539584,"@id":"??_C@_0BI@ICICOKAH@ConvertLengthToIpv4Mask?$AA@"}
 {"/rva":2070288,"/size":0,"/vaddr":6444521232,"@id":"??_C@_0BI@IHCGEOGP@FaxEnableRoutingMethodA?$AA@"}
 {"/rva":2160656,"/size":0,"/vaddr":6444611600,"@id":"??_C@_0BJ@JCAHFLBA@PSGetItemPropertyHandler?$AA@"}
@@ -72,8 +72,8 @@
 {"/rva":1959560,"/size":0,"/vaddr":6444410504,"@id":"??_C@_0DA@DDGBKMGK@ext?9ms?9win?9core?9resourcepolicyse@"}
 {"/rva":2023248,"/size":0,"/vaddr":6444474192,"@id":"??_C@_0DA@IDFADHFH@ForceCalDavCollectionsListRefres@"}
 {"/rva":2276408,"/size":0,"/vaddr":6444727352,"@id":"??_C@_0DC@EDAMENBF@WinStationRegisterCurrentSession@"}
-{"/rva":2335040,"/size":0,"/vaddr":6444785984,"@id":"??_C@_0DI@CKHFIBJF@WER?1CrashAPI?3?$CFu?3?5ERROR?5Could?5not@"}
-{"/rva":2329176,"/size":0,"/vaddr":6444780120,"@id":"??_C@_0DM@PEEIHHIN@onecore?2base?2appmodel?2runtime?2sr@"}
+{"/rva":2334952,"/size":0,"/vaddr":6444785896,"@id":"??_C@_0DI@CKHFIBJF@WER?1CrashAPI?3?$CFu?3?5ERROR?5Could?5not@"}
+{"/rva":2329264,"/size":0,"/vaddr":6444780208,"@id":"??_C@_0DM@PEEIHHIN@onecore?2base?2appmodel?2runtime?2sr@"}
 {"/rva":2151616,"/size":0,"/vaddr":6444602560,"@id":"??_C@_0EA@JOMPBFHK@PolicyManager_GetWiFiPolicy_Allo@"}
 {"/rva":2155104,"/size":0,"/vaddr":6444606048,"@id":"??_C@_0EC@LGFBNFHC@EnterprisePolicyManagerStore_Get@"}
 {"/rva":2289784,"/size":0,"/vaddr":6444740728,"@id":"??_C@_0L@EEFLCHHA@WSAStartup?$AA@"}
