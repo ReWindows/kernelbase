@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":53296,"/size":112,"@id":"GetEffectivePackageStatusForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263728,"/size":80,"@id":"IsValidSeparatorString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484768,"/size":220,"@id":"PerfpNotificationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740176,"/size":48,"@id":"PssCaptureSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740304,"/size":48,"@id":"PssCaptureSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438160,"/size":176,"@id":"SetEndOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508352,"/size":32,"@id":"__imp_load_EfsClientDecryptFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499756,"/size":12,"@id":"_wcsicmp"}
