@@ -4,7 +4,6 @@
 {"@id":"?LogApiSetError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogApiSetError@Logging@@SAJPEBGJ@Z","Logging::LogApiSetError"]}
 {"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","symbol_ids":["?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","StringCchCopyExW"]}
 {"@id":"?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z","symbol_ids":["?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z","StateChangeNotification::Subscribe"]}
-{"@id":"BaseCopyStream$fin$1","symbol_ids":["BaseCopyStream$fin$1"]}
 {"@id":"BaseInitializeFiberContext","symbol_ids":["BaseInitializeFiberContext"]}
 {"@id":"BasepCsrCaptureSxsMessage","symbol_ids":["BasepCsrCaptureSxsMessage"]}
 {"@id":"EnumSystemFirmwareTables$fin$0","symbol_ids":["EnumSystemFirmwareTables$fin$0"]}

@@ -10,7 +10,6 @@
 {"@id":"?erase@?$_Tree@V?$_Tmap_traits@U_GUID@@UProcessTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@QEAA_KAEBU_GUID@@@Z","symbol_ids":["?erase@?$_Tree@V?$_Tmap_traits@U_GUID@@UProcessTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UProcessTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@QEAA_KAEBU_GUID@@@Z"]}
 {"@id":"BaseDllMapResourceIdA$filt$1","symbol_ids":["BaseDllMapResourceIdA$filt$1"]}
 {"@id":"BasepIsRealtimeAllowed","symbol_ids":["BasepIsRealtimeAllowed"]}
-{"@id":"Feature_Servicing_CopyFileImprovement__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_CopyFileImprovement__private_IsEnabledDeviceUsage"]}
 {"@id":"GetDriveTypeW","symbol_ids":["GetDriveTypeW"]}
 {"@id":"GetLCIDFromTransientLanguageKey","symbol_ids":["GetLCIDFromTransientLanguageKey"]}
 {"@id":"GetThreadPriority","symbol_ids":["GetThreadPriority"]}

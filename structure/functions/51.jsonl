@@ -3,7 +3,6 @@
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?ResetState@StateSpace@@QEAAJXZ","symbol_ids":["?ResetState@StateSpace@@QEAAJXZ"]}
 {"@id":"?construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"]}
-{"@id":"BasepWriteRestartState$fin$1","symbol_ids":["BasepWriteRestartState$fin$1"]}
 {"@id":"BuildSubSysCommandLine","symbol_ids":["BuildSubSysCommandLine"]}
 {"@id":"CompareStringOrdinalNullTerminated","symbol_ids":["CompareStringOrdinalNullTerminated"]}
 {"@id":"ConsoleCallServerGeneric","symbol_ids":["ConsoleCallServerGeneric"]}
