@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":239008,"/size":84,"@id":"LocalOpenCurrentConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":967520,"/size":46,"@id":"NetpCreateProvisioningPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521600,"/size":32,"@id":"ReadConsoleInputW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":969376,"/size":16,"@id":"SHGetFolderPathW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969360,"/size":16,"@id":"SHGetFolderPathW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513008,"/size":11,"@id":"SampLogPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402848,"/size":208,"@id":"SetEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544518,"/size":133,"@id":"__imp_load_BasepNotifyLoadStringResource"}

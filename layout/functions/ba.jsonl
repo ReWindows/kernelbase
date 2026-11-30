@@ -18,7 +18,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":970736,"/size":12,"@id":"IsDWORDProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453396,"/size":72,"@id":"KIsDeveloperModeEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248988,"/size":448,"@id":"LocalBaseRegSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513344,"/size":16,"@id":"PathSeperateArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513360,"/size":16,"@id":"PathSeperateArgs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":905340,"/size":260,"@id":"PerfpReadNotificationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33472,"/size":108,"@id":"QueryProcessCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":971824,"/size":15,"@id":"WdiGetEvent"}

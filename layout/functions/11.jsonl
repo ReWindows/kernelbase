@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":512752,"/size":10,"@id":"I_RpcFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496464,"/size":144,"@id":"LoadPackagedLibrary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419056,"/size":48,"@id":"MapViewOfFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":969312,"/size":12,"@id":"SHGetDriveMedia"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969296,"/size":12,"@id":"SHGetDriveMedia"}
 {"/cfg_edges":[],"/instructions":[],"/rva":928400,"/size":64,"@id":"TerminateEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540510,"/size":12,"@id":"__imp_load_RefreshPolicyInternalWorker"}

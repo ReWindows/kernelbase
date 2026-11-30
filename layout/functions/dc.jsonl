@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":509824,"/size":528,"@id":"GetDiskFreeSpaceExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456496,"/size":48,"@id":"GetSidIdentifierAuthority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56048,"/size":44,"@id":"IsMinwinVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":969632,"/size":17,"@id":"PathFindExtensionW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969616,"/size":17,"@id":"PathFindExtensionW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5840,"/size":516,"@id":"PsspThunkWin32Nt_HANDLE_ENTRY"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34512,"/size":176,"@id":"RegDeleteValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":899560,"/size":92,"@id":"StmpStreamAllocateNewChunk"}

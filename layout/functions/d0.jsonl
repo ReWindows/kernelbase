@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":759456,"/size":672,"@id":"ReplaceSeparators"}
 {"/cfg_edges":[],"/instructions":[],"/rva":836884,"/size":184,"@id":"RtlStringExHandleOtherFlagsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498304,"/size":532,"@id":"TelpReadMdmSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964400,"/size":31,"@id":"TraceMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964416,"/size":31,"@id":"TraceMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184352,"/size":240,"@id":"UrlUnescapeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540003,"/size":12,"@id":"__imp_load_AddRefActCtxWorker"}
