@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":837044,"/size":128,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357712,"/size":176,"@id":"BaseRegTranslateToMachineClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408988,"/size":1104,"@id":"BasepConvertWin32AttributeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676876,"/size":100,"@id":"BasepRemoteIsSMBv1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391680,"/size":144,"@id":"CreateTimerQueueTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396320,"/size":128,"@id":"DisablePredefinedHandleTableInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848304,"/size":112,"@id":"GetCurrentTargetPlatformContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100040,"/size":248,"@id":"GetGeoInfoWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374016,"/size":480,"@id":"GetProcessMitigationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755924,"/size":84,"@id":"NlsDestroyProcessCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836256,"/size":124,"@id":"ProductIdFromPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":902096,"/size":96,"@id":"StmAllocateFlat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59824,"/size":44,"@id":"StrChrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503998,"/size":134,"@id":"__imp_load_GetGPOListInternalAWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499572,"/size":68,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862576,"/size":75,"@id":"`anonymous namespace'::Remover::DeleteFileW"}

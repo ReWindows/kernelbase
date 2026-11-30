@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":158720,"/size":359,"@id":"?GetStagedPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9448,"/size":124,"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459440,"/size":224,"@id":"DeleteStateContainerValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472064,"/size":6,"@id":"EapTls_SaveUserCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769280,"/size":16,"@id":"GetConsoleCommandHistoryLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187344,"/size":32,"@id":"IsDebuggerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":900296,"/size":108,"@id":"McTemplateU0qjj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485424,"/size":80,"@id":"PcwRegisterCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476912,"/size":80,"@id":"PssWalkMarkerFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477160,"/size":148,"@id":"PsspValidateWin32WalkMarker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825328,"/size":2424,"@id":"RemoveExtensionProgIds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107104,"/size":416,"@id":"SHLoadIndirectStringInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936568,"/size":112,"@id":"SaveProcessHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501654,"/size":12,"@id":"__imp_load_BaseRegUnLoadKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508890,"/size":12,"@id":"__imp_load_BasepPostSuccessAppXExtension"}

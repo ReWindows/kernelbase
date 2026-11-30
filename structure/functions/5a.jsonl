@@ -1,0 +1,14 @@
+{"@id":"BasepCreateBnoIsolationSymbolicLinks","symbol_ids":["BasepCreateBnoIsolationSymbolicLinks"]}
+{"@id":"CoGetStandardMarshal","symbol_ids":["CoGetStandardMarshal","CreateInfoTipFromItem2","CreateLinkFromItem","CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle","CreateXmlReaderInputWithEncodingCodePage","CreateXmlReaderInputWithEncodingName","PSCreateDelayedMultiplexPropertyStore","PSCreatePropertyChangeArray","RandomAccessStreamCopyAsync","SHCreateDataObject","SHExtCoCreateInstance","SHRegGetCLSIDKey"]}
+{"@id":"EraBubbleSort","symbol_ids":["EraBubbleSort"]}
+{"@id":"GetScalingOverride","symbol_ids":["GetScalingOverride"]}
+{"@id":"GetSecurityDescriptorDacl","symbol_ids":["GetSecurityDescriptorDacl"]}
+{"@id":"GetUserSid","symbol_ids":["GetUserSid"]}
+{"@id":"I_NetQuerySecureChannelDCInfo","symbol_ids":["I_NetQuerySecureChannelDCInfo"]}
+{"@id":"PathCchRemoveBackslashEx","symbol_ids":["PathCchRemoveBackslashEx"]}
+{"@id":"PathIsRootA","symbol_ids":["PathIsRootA"]}
+{"@id":"ResumeThread","symbol_ids":["ResumeThread"]}
+{"@id":"VerFindFileW","symbol_ids":["VerFindFileW"]}
+{"@id":"WdiGetParameterByIndex","symbol_ids":["WdiGetParameterByIndex","WdiGetScenarioIcon"]}
+{"@id":"__imp_load_CreateActCtxWWorker","symbol_ids":["__imp_load_CreateActCtxWWorker"]}
+{"@id":"__imp_load_QuirkGetDataWorker","symbol_ids":["__imp_load_QuirkGetDataWorker"]}

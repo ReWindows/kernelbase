@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":851976,"/size":176,"@id":"??$FormatResourceId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEADPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833544,"/size":256,"@id":"?SubscribeFeaturePropertyCacheToEnabledStateChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeaturePropertyCache@@W4wil_FeatureChangeTime@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":955856,"/size":416,"@id":"DnsHostnameToComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113984,"/size":240,"@id":"FreeLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287872,"/size":624,"@id":"GetStringTypeExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709024,"/size":64,"@id":"InternetTimeToSystemTimeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259088,"/size":416,"@id":"MakeNamedLocaleHashNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245028,"/size":528,"@id":"OpenRegKeyForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252768,"/size":880,"@id":"OutputDebugStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845632,"/size":16,"@id":"PackageFullNameFromIdA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":946768,"/size":112,"@id":"SetSystemTimeAdjustmentPrecise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507408,"/size":32,"@id":"ext_ms_win_security_credui_l1_1_1_SspiGetCredUIContext"}

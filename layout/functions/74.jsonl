@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":811136,"/size":351,"@id":"<lambda_57523d1ba1d8eee2179bbd3da35eeddb>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445356,"/size":254,"@id":"?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14328,"/size":180,"@id":"AddTimeZoneRule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470624,"/size":10,"@id":"DirBind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":977856,"/size":32,"@id":"FindNextStorageTypeExAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333888,"/size":1432,"@id":"GetCalendarInfoWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725360,"/size":64,"@id":"GetLocaleNullStringFromArrayInPoolTestArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850528,"/size":320,"@id":"GetPackagePathOnVolume"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360880,"/size":192,"@id":"GetProcAddressForCaller"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479920,"/size":240,"@id":"GetTempPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":948192,"/size":288,"@id":"GetThreadDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485504,"/size":48,"@id":"McGenEventRegister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425472,"/size":48,"@id":"SetSecurityDescriptorOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472352,"/size":16,"@id":"sqlite3_db_config"}

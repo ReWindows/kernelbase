@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":822664,"/size":36,"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176368,"/size":891,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766352,"/size":48,"@id":"BasepTpIoCleanupCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":982896,"/size":15,"@id":"CreateURLMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":921424,"/size":48,"@id":"EnumResourceTypesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17104,"/size":208,"@id":"FoldStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690128,"/size":80,"@id":"IsCharSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227216,"/size":448,"@id":"LoadLibraryExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223680,"/size":496,"@id":"LocalBaseRegEnumKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470464,"/size":7,"@id":"MSOOBE_DisplayUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459200,"/size":96,"@id":"QuirkIsEnabledForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":983984,"/size":20,"@id":"WerUICreate"}

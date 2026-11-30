@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":386272,"/size":184,"@id":"?GetAppUserModelId@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":883288,"/size":132,"@id":"?ReportFailure_NtStatusMsg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":918352,"/size":96,"@id":"AddAccessDeniedObjectAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":982416,"/size":29,"@id":"CoInternetCanonicalizeIUri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463008,"/size":96,"@id":"GetFileVersionInfoSizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503920,"/size":78,"@id":"IsResourceManagerQueueIsResourceReferencePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405440,"/size":28,"@id":"IsWow64Process2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482680,"/size":168,"@id":"PerfpCloseProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470928,"/size":4,"@id":"PropVariantToInt16WithDefault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59328,"/size":120,"@id":"StrStrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446768,"/size":48,"@id":"UrlCombineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240560,"/size":64,"@id":"VirtualUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":983552,"/size":20,"@id":"WdiDiagnose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513031,"/size":22,"@id":"WerpUnregisterDumpCollection$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502662,"/size":14,"@id":"__imp_load_BasepGetComputerNameFromNtPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465052,"/size":28,"@id":"malloc"}

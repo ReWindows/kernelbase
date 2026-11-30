@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":852256,"/size":36,"@id":"??$IsCharacterValid@D@ReservedForLocalUse@@YA_ND@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808328,"/size":56,"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706572,"/size":80,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666128,"/size":144,"@id":"DsCrackNamesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663536,"/size":112,"@id":"GetAppliedGPOListInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498944,"/size":80,"@id":"GetLargestConsoleWindowSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435184,"/size":528,"@id":"GetPerformanceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850112,"/size":16,"@id":"IncrementPackageStatusVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":898524,"/size":388,"@id":"KSetIsUnlockSettingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":980112,"/size":26,"@id":"PSLookupPropertyHandlerCLSIDAndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340512,"/size":112,"@id":"PathRemoveBlanksW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":899312,"/size":96,"@id":"PcwCreateNotifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34348,"/size":240,"@id":"RegKrnInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481600,"/size":112,"@id":"SetXStateFeaturesMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":984048,"/size":15,"@id":"WerUIPromptUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508674,"/size":12,"@id":"__imp_load_BasepAppXExtension"}

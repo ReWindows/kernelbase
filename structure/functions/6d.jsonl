@@ -1,0 +1,11 @@
+{"@id":"<lambda_9c2a5282c82e315e9e0ce24f228e7699>::operator()","symbol_ids":["<lambda_9c2a5282c82e315e9e0ce24f228e7699>::operator()"]}
+{"@id":"<lambda_db67f683aebd65692e409abb456f5147>::operator()","symbol_ids":["<lambda_db67f683aebd65692e409abb456f5147>::operator()"]}
+{"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z","symbol_ids":["?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"]}
+{"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z","symbol_ids":["?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z","StringCchVPrintfW"]}
+{"@id":"BaseDllFormatMessage","symbol_ids":["BaseDllFormatMessage"]}
+{"@id":"CheckMemoryGates","symbol_ids":["CheckMemoryGates","PartitionAccessCheck"]}
+{"@id":"ClosePredefinedHandle","symbol_ids":["ClosePredefinedHandle"]}
+{"@id":"CoCreateUserBroker","symbol_ids":["CoCreateUserBroker"]}
+{"@id":"GetModuleFileNameA","symbol_ids":["GetModuleFileNameA"]}
+{"@id":"TZItoRTL_TZI","symbol_ids":["TZItoRTL_TZI"]}
+{"@id":"__imp_load_FreeGPOListInternalAWorker","symbol_ids":["__imp_load_FreeGPOListInternalAWorker"]}

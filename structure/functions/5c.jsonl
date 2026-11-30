@@ -1,0 +1,12 @@
+{"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"?GetPackageOriginFromRegistry@Common@@YAJPEBGPEAW4PackageOrigin@@@Z","symbol_ids":["?GetPackageOriginFromRegistry@Common@@YAJPEBGPEAW4PackageOrigin@@@Z","Common::GetPackageOriginFromRegistry"]}
+{"@id":"?StringIsGUIDWorker@@YA_NPEBG@Z","symbol_ids":["?StringIsGUIDWorker@@YA_NPEBG@Z"]}
+{"@id":"?wil_details_SetEnabledAndHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetEnabledAndHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"]}
+{"@id":"CoInternetGetSession","symbol_ids":["CoInternetGetSession","PSCreateMemoryPropertyStore","PropVariantToStringAlloc"]}
+{"@id":"InitializeContext","symbol_ids":["InitializeContext"]}
+{"@id":"LocalOpenCurrentUserLocalSettings","symbol_ids":["LocalOpenCurrentUserLocalSettings"]}
+{"@id":"SetEnvironmentVariableA","symbol_ids":["SetEnvironmentVariableA"]}
+{"@id":"SortGetHashCode","symbol_ids":["SortGetHashCode"]}
+{"@id":"WriteErasETW","symbol_ids":["WriteErasETW"]}
+{"@id":"__imp_load_BaseFlushAppcompatCacheWorker","symbol_ids":["__imp_load_BaseFlushAppcompatCacheWorker"]}
+{"@id":"_onexit$fin$0","symbol_ids":["_onexit$fin$0"]}

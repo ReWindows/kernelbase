@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":982480,"/size":15,"@id":"CoInternetCreateSecurityManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252464,"/size":64,"@id":"GetFullPathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849488,"/size":64,"@id":"GetPackageResourcesContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155872,"/size":32,"@id":"GetPackageStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":935136,"/size":64,"@id":"InitializeSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374496,"/size":8,"@id":"LocalOpenClassesRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192736,"/size":96,"@id":"OpenStateAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785312,"/size":80,"@id":"PathFindNextComponentA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484896,"/size":64,"@id":"PcwDisconnectCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414880,"/size":224,"@id":"ReadFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216624,"/size":1664,"@id":"RegGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364640,"/size":112,"@id":"SetThreadInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766448,"/size":48,"@id":"SetThreadpoolStackInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981872,"/size":21,"@id":"UrlCombineA#1"}

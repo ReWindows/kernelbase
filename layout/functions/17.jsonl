@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":789600,"/size":292,"@id":"CleanupPredefinedHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445792,"/size":48,"@id":"ClosePackageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35728,"/size":80,"@id":"ConsoleCallServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491764,"/size":2252,"@id":"EnumResourceLanguagesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":976592,"/size":16,"@id":"GetAppImport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480800,"/size":112,"@id":"GetApplicationRecoveryCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197456,"/size":368,"@id":"GetMBNoDefault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403808,"/size":96,"@id":"LocalOpenUsers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471360,"/size":16,"@id":"PathBuildRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19616,"/size":104,"@id":"PcwEnumerateInstances"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691056,"/size":80,"@id":"QuirkIsEnabledForProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794608,"/size":1728,"@id":"RegQueryMultipleValuesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":902448,"/size":80,"@id":"StmInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703376,"/size":368,"@id":"UrlGetPartA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508842,"/size":12,"@id":"__imp_load_BaseWriteErrorElevationRequiredEvent"}

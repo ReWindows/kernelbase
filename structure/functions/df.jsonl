@@ -1,0 +1,16 @@
+{"@id":"?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z","symbol_ids":["?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z","Common::CryptoProvider::DigestData"]}
+{"@id":"?MayNeedExtendedLengthPrefix@@YA_NW4PATHCCH_OPTIONS@@@Z","symbol_ids":["?MayNeedExtendedLengthPrefix@@YA_NW4PATHCCH_OPTIONS@@@Z"]}
+{"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z","symbol_ids":["?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"]}
+{"@id":"BasepCopySecurityInformation","symbol_ids":["BasepCopySecurityInformation"]}
+{"@id":"BasepTpIoFinalizationCallback","symbol_ids":["BasepTpIoFinalizationCallback"]}
+{"@id":"GetThreadErrorMode","symbol_ids":["GetThreadErrorMode"]}
+{"@id":"NamedPipeEventEnum","symbol_ids":["NamedPipeEventEnum"]}
+{"@id":"PropVariantToInt64WithDefault","symbol_ids":["PropVariantToInt64WithDefault","PropVariantToStringWithDefault","PropVariantToUInt64WithDefault","VariantToInt64WithDefault","VariantToStringWithDefault","VariantToUInt64WithDefault"]}
+{"@id":"PssDuplicateSnapshot","symbol_ids":["PssDuplicateSnapshot"]}
+{"@id":"ReadConsoleInputA","symbol_ids":["ReadConsoleInputA"]}
+{"@id":"StrRChrIA","symbol_ids":["StrRChrIA"]}
+{"@id":"StrSpnA","symbol_ids":["StrSpnA"]}
+{"@id":"VerifyExtension","symbol_ids":["VerifyExtension"]}
+{"@id":"WSCDeinstallProvider","symbol_ids":["WSCDeinstallProvider","WSCDeinstallProvider32"]}
+{"@id":"WriteConsoleInputA","symbol_ids":["WriteConsoleInputA"]}
+{"@id":"__imp_load_UnregisterGPNotificationInternalWorker","symbol_ids":["__imp_load_UnregisterGPNotificationInternalWorker"]}

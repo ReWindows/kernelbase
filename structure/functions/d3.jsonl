@@ -1,0 +1,16 @@
+{"@id":"?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_DUMP_COLLECTION@@1@Z","symbol_ids":["?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_DUMP_COLLECTION@@1@Z","_DeleteElement"]}
+{"@id":"BaseSetNameInReg","symbol_ids":["BaseSetNameInReg"]}
+{"@id":"CM_Is_Dock_Station_Present","symbol_ids":["CM_Is_Dock_Station_Present"]}
+{"@id":"GetLocHashNode","symbol_ids":["GetLocHashNode"]}
+{"@id":"GetUnicodeStringToEightBitStringRoutine","symbol_ids":["GetUnicodeStringToEightBitStringRoutine"]}
+{"@id":"IsTimeZoneRedirectionEnabled","symbol_ids":["IsTimeZoneRedirectionEnabled"]}
+{"@id":"LockFileEx","symbol_ids":["LockFileEx"]}
+{"@id":"PathGetArgsA","symbol_ids":["PathGetArgsA"]}
+{"@id":"PathIsRelativeA","symbol_ids":["PathIsRelativeA"]}
+{"@id":"PerfpValidateCounter","symbol_ids":["PerfpValidateCounter"]}
+{"@id":"SetWaitableTimerEx","symbol_ids":["SetWaitableTimerEx"]}
+{"@id":"UnicodeFromAnsi","symbol_ids":["UnicodeFromAnsi"]}
+{"@id":"VirtualQueryEx","symbol_ids":["VirtualQueryEx"]}
+{"@id":"_PrivCopyOffloadCapable$fin$0","symbol_ids":["_PrivCopyOffloadCapable$fin$0"]}
+{"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
+{"@id":"`WerpGetHeapHandle'::`1'::fin$0","symbol_ids":["`WerpGetHeapHandle'::`1'::fin$0"]}

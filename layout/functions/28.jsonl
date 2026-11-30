@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":979520,"/size":32,"@id":"?NgcIsoCtnrInitialize@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170688,"/size":1928,"@id":"?PackageIdBasicFromFullName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGIPEAIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358224,"/size":36,"@id":"CeipIsOptedIn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5296,"/size":132,"@id":"EnumDynamicTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748592,"/size":1392,"@id":"GetFileMUIInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461696,"/size":116,"@id":"GetPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136660,"/size":748,"@id":"GetSpecificDynamicTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668112,"/size":160,"@id":"IsCharAlphaA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":979376,"/size":14,"@id":"MsiLocateComponentA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471152,"/size":15,"@id":"RpcAsyncCancelCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744320,"/size":144,"@id":"ValidateStringArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501546,"/size":12,"@id":"__imp_load_BaseRegGetVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505914,"/size":133,"@id":"__imp_load_GetEnterpriseActionForCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507456,"/size":32,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetPlaceholderStatesFromFileAttributesAndReparsePointTag"}

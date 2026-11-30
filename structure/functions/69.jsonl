@@ -1,0 +1,16 @@
+{"@id":"??$FormatArchitecture@GPEBG@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z","symbol_ids":["??$FormatArchitecture@GPEBG@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z","ReservedForLocalUse::FormatArchitecture<unsigned short,unsigned short const * __ptr64>"]}
+{"@id":"?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z","symbol_ids":["?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z","Common::RegistryKey::OpenSubKey"]}
+{"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z","symbol_ids":["?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z","StateSpace::OpenSystemAppDataRoamingSubkey"]}
+{"@id":"AppXLookupDisplayName","symbol_ids":["AppXLookupDisplayName"]}
+{"@id":"CveEventWrite","symbol_ids":["CveEventWrite"]}
+{"@id":"GetBrowserElevationBrokerData","symbol_ids":["GetBrowserElevationBrokerData"]}
+{"@id":"NormalizeWrapper","symbol_ids":["NormalizeWrapper"]}
+{"@id":"PathIsPrefixW","symbol_ids":["PathIsPrefixW"]}
+{"@id":"QueryRegDefaultSortingVersion","symbol_ids":["QueryRegDefaultSortingVersion"]}
+{"@id":"ReadProcessMemory","symbol_ids":["ReadProcessMemory"]}
+{"@id":"SetClientDynamicTimeZoneInformation","symbol_ids":["SetClientDynamicTimeZoneInformation"]}
+{"@id":"StrChrNW","symbol_ids":["StrChrNW"]}
+{"@id":"WaitForMultipleObjects","symbol_ids":["WaitForMultipleObjects"]}
+{"@id":"WaitForSingleObjectEx","symbol_ids":["WaitForSingleObjectEx"]}
+{"@id":"__imp_load_BaseCleanupAppcompatCacheSupportWorker","symbol_ids":["__imp_load_BaseCleanupAppcompatCacheSupportWorker"]}
+{"@id":"__imp_load_DeactivateActCtxWorker","symbol_ids":["__imp_load_DeactivateActCtxWorker"]}

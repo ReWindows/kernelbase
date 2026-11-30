@@ -1,0 +1,11 @@
+{"@id":"??$IsCharacterValid@G@ReservedForLocalUse@@YA_NG@Z","symbol_ids":["??$IsCharacterValid@G@ReservedForLocalUse@@YA_NG@Z"]}
+{"@id":"?GetStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z","symbol_ids":["?GetStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z","StateSpace::GetStateRootSubfolderPath"]}
+{"@id":"?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z","symbol_ids":["?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z","StateSpace::GetSystemAppDataKey"]}
+{"@id":"?PackageFamilyNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z","symbol_ids":["?PackageFamilyNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"]}
+{"@id":"AddAccessDeniedAceEx","symbol_ids":["AddAccessDeniedAceEx"]}
+{"@id":"BaseRegTranslateToUserClassKey","symbol_ids":["BaseRegTranslateToUserClassKey"]}
+{"@id":"CopyOffloadGetVolumeName","symbol_ids":["CopyOffloadGetVolumeName"]}
+{"@id":"GetFileAttributesExA","symbol_ids":["GetFileAttributesExA"]}
+{"@id":"PcwCollectData","symbol_ids":["PcwCollectData"]}
+{"@id":"VirtualProtectFromApp","symbol_ids":["VirtualProtectFromApp"]}
+{"@id":"WerpRegisterFile$fin$0","symbol_ids":["WerpRegisterFile$fin$0"]}

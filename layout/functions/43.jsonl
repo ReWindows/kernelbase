@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":194092,"/size":538,"@id":"?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243152,"/size":1875,"@id":"?PathCchCanonicalizeEx@@YAJPEAG_KPEBGW4PATHCCH_OPTIONS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":910360,"/size":284,"@id":"?WerpAddMetadataToPEB@@YAJPEAU_WER_METADATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465760,"/size":128,"@id":"CreateFileMappingFromApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193600,"/size":132,"@id":"CreateStateSubcontainer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420048,"/size":144,"@id":"GetFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423680,"/size":256,"@id":"GetProcessMemoryInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":982560,"/size":21,"@id":"HostNameToPunycode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454716,"/size":36,"@id":"IS_DBCS_ENABLED"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708736,"/size":288,"@id":"InternetTimeFromSystemTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":953717,"/size":53,"@id":"IsGlobalDeviceMap$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792592,"/size":656,"@id":"RegCopyTreeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936412,"/size":156,"@id":"RemoveHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687856,"/size":112,"@id":"StrDupA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362432,"/size":96,"@id":"SwitchedRegCloseKeyNoRaiseUMException_WinBLUE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936840,"/size":360,"@id":"WaitForDebugEventWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":963248,"/size":176,"@id":"lstrcmp"}

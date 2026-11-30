@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":808384,"/size":48,"@id":"??_EStateManagerTelemetry@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59236,"/size":78,"@id":"?BreakQuery@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815132,"/size":68,"@id":"?IsValidOverride@StateFileTime@@SA_NAEBU_FILETIME@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506576,"/size":16,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserSize64@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420272,"/size":28,"@id":"AddAccessAllowedAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":979584,"/size":32,"@id":"CoFileTimeNow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516330,"/size":40,"@id":"CopyOffloadUpdateCache$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500064,"/size":8,"@id":"DbgPrint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513392,"/size":32,"@id":"DeviceIoControl$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341952,"/size":208,"@id":"EnumSystemGeoID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":978000,"/size":64,"@id":"FmsGetGDILogFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111952,"/size":368,"@id":"GetFileVersionInfoSizeExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26400,"/size":332,"@id":"Internal_EnumDateFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":983184,"/size":27,"@id":"PrivateExtractIconsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408944,"/size":44,"@id":"StrCmpLogicalW"}

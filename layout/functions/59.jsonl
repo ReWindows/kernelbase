@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":816864,"/size":336,"@id":"?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203688,"/size":607,"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512719,"/size":32,"@id":"EnumResourceNamesInternal$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":919648,"/size":48,"@id":"FindFirstFreeAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419216,"/size":784,"@id":"FindNextVolumeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138768,"/size":272,"@id":"GetCurrentPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434672,"/size":160,"@id":"GetCurrentPackageResourcesContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341760,"/size":192,"@id":"GetModuleFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":959952,"/size":336,"@id":"GetSystemWow64Directory2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44228,"/size":60,"@id":"IsValidCalendarType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":977728,"/size":25,"@id":"MappingDoAction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38516,"/size":188,"@id":"NlsProcessInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251344,"/size":176,"@id":"PathCchSkipRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457952,"/size":48,"@id":"SetTokenInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367900,"/size":32,"@id":"StateObjectListAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472512,"/size":15,"@id":"WSCGetApplicationCategory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":982000,"/size":11,"@id":"ualstrcpynW"}

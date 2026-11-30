@@ -1,0 +1,16 @@
+{"@id":"?EnsureCapacity@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K@Z","symbol_ids":["?EnsureCapacity@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K@Z"]}
+{"@id":"?Open@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z","symbol_ids":["?Open@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z","ARI::ProcessToken::SysAppId::Open"]}
+{"@id":"?StrCopyOutW@@YAJPEBGPEAGPEAK@Z","symbol_ids":["?StrCopyOutW@@YAJPEBGPEAGPEAK@Z"]}
+{"@id":"AppXGetOSMaxVersionTested","symbol_ids":["AppXGetOSMaxVersionTested"]}
+{"@id":"CDefFolderMenu_Create2","symbol_ids":["CDefFolderMenu_Create2","CreateRandomAccessStreamOnPlaceholderFile"]}
+{"@id":"CreateProcessAsUserA","symbol_ids":["CreateProcessAsUserA"]}
+{"@id":"DsBindWithSpnExW","symbol_ids":["DsBindWithSpnExW"]}
+{"@id":"FlsAlloc","symbol_ids":["FlsAlloc"]}
+{"@id":"GetConsoleCommandHistoryW","symbol_ids":["GetConsoleCommandHistoryW"]}
+{"@id":"GetCurrencyFormatWorker","symbol_ids":["GetCurrencyFormatWorker"]}
+{"@id":"GetModuleFileNameExA","symbol_ids":["GetModuleFileNameExA","K32GetModuleFileNameExA"]}
+{"@id":"NamedPipeEventSelect","symbol_ids":["NamedPipeEventSelect"]}
+{"@id":"NetCaptureProvisioningPackage","symbol_ids":["NetCaptureProvisioningPackage"]}
+{"@id":"PathRemoveExtensionW","symbol_ids":["PathRemoveExtensionW"]}
+{"@id":"PerfpAddOrRemoveCounter","symbol_ids":["PerfpAddOrRemoveCounter"]}
+{"@id":"Wow64NtOpenKey","symbol_ids":["Wow64NtOpenKey"]}

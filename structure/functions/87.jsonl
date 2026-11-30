@@ -1,0 +1,17 @@
+{"@id":"?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SAJPEBGKPEAPEAGPEAIPEAK12@Z","symbol_ids":["?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SAJPEBGKPEAPEAGPEAIPEAK12@Z","SettingValidator::ValidateSettingPathAndSplitInContainerPathAndValueName"]}
+{"@id":"AddTimeZoneRules","symbol_ids":["AddTimeZoneRules"]}
+{"@id":"BasepAdjustApplicationPath","symbol_ids":["BasepAdjustApplicationPath"]}
+{"@id":"CharNextW","symbol_ids":["CharNextW"]}
+{"@id":"CleanupSortVersionDllTableEntry","symbol_ids":["CleanupSortVersionDllTableEntry"]}
+{"@id":"GetConsoleMode","symbol_ids":["GetConsoleMode"]}
+{"@id":"GetNumberOfConsoleMouseButtons","symbol_ids":["GetNumberOfConsoleMouseButtons"]}
+{"@id":"GetProcessPreferredUILanguages","symbol_ids":["GetProcessPreferredUILanguages"]}
+{"@id":"IsValidSecurityDescriptor","symbol_ids":["IsValidSecurityDescriptor"]}
+{"@id":"LocalOpenPerformanceNlsText","symbol_ids":["LocalOpenPerformanceNlsText"]}
+{"@id":"MakeSortHashNode","symbol_ids":["MakeSortHashNode"]}
+{"@id":"MapViewOfFile","symbol_ids":["MapViewOfFile"]}
+{"@id":"NlsEnumUnicodeToAnsi","symbol_ids":["NlsEnumUnicodeToAnsi"]}
+{"@id":"PathGetCharTypeW","symbol_ids":["PathGetCharTypeW"]}
+{"@id":"RemovePackageFromFamilyXref","symbol_ids":["RemovePackageFromFamilyXref"]}
+{"@id":"SwitchToThread","symbol_ids":["SwitchToThread"]}
+{"@id":"WriteConsoleInputW","symbol_ids":["WriteConsoleInputW"]}

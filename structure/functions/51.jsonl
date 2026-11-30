@@ -1,0 +1,14 @@
+{"@id":"?BlendParts@@YAXPEAU_UrlParts@@00@Z","symbol_ids":["?BlendParts@@YAXPEAU_UrlParts@@00@Z"]}
+{"@id":"?ResetState@StateSpace@@QEAAJXZ","symbol_ids":["?ResetState@StateSpace@@QEAAJXZ"]}
+{"@id":"BuildSubSysCommandLine","symbol_ids":["BuildSubSysCommandLine"]}
+{"@id":"CompareStringOrdinalNullTerminated","symbol_ids":["CompareStringOrdinalNullTerminated"]}
+{"@id":"ConsoleCallServerGeneric","symbol_ids":["ConsoleCallServerGeneric"]}
+{"@id":"CsrBasepDefineDosDevice","symbol_ids":["CsrBasepDefineDosDevice"]}
+{"@id":"ExpandEnvironmentStringsW","symbol_ids":["ExpandEnvironmentStringsW"]}
+{"@id":"GetCurrentThreadStackLimits","symbol_ids":["GetCurrentThreadStackLimits"]}
+{"@id":"GetFileVersionInfoSizeExW$filt$0","symbol_ids":["GetFileVersionInfoSizeExW$filt$0"]}
+{"@id":"GetSystemTime","symbol_ids":["GetSystemTime"]}
+{"@id":"PathCchAppend","symbol_ids":["PathCchAppend"]}
+{"@id":"RegOpenUserClassesRoot","symbol_ids":["RegOpenUserClassesRoot"]}
+{"@id":"WerpUnregisterRuntimeExceptionModule","symbol_ids":["WerpUnregisterRuntimeExceptionModule"]}
+{"@id":"_cexit","symbol_ids":["_cexit"]}

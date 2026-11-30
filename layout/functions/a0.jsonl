@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":184188,"/size":20,"@id":"?Clear@StringBuffer@Common@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55032,"/size":92,"@id":"?EnableMunging@URL_STRING@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780196,"/size":568,"@id":"?PathCchCombineA@@YAJPEAD_KPEBD2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":911308,"/size":172,"@id":"?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_METADATA@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":884080,"/size":36,"@id":"?zInternalRelatedId@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_TlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEBAPEBU_GUID@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969300,"/size":64,"@id":"BasepGetLatestName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71248,"/size":240,"@id":"CharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449072,"/size":84,"@id":"CreateStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498832,"/size":112,"@id":"GetConsoleCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35136,"/size":256,"@id":"GetConsoleScreenBufferInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427072,"/size":128,"@id":"InitializeProcThreadAttributeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700608,"/size":160,"@id":"UrlCanonicalizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472400,"/size":15,"@id":"ldap_search_sW"}

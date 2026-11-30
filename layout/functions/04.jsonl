@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":836432,"/size":116,"@id":"?IsPackageInGraph@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBA_NPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161320,"/size":40,"@id":"?NtFreeUserSidString@Security@Common@@YAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158060,"/size":116,"@id":"?NtGetUserSidString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838388,"/size":92,"@id":"?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":910668,"/size":108,"@id":"?WerpIsProtectedProcess@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835184,"/size":240,"@id":"?wil_details_SetPropertyCacheOpportunityCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371152,"/size":128,"@id":"AllocateAndInitializeSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":982752,"/size":38,"@id":"CoInternetCombineIUri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":978336,"/size":15,"@id":"GdipCreateBitmapFromGdiDib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237376,"/size":920,"@id":"GetFinalPathNameByHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":959152,"/size":160,"@id":"LoadStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836096,"/size":16,"@id":"PackageFullNameFromProductId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":945376,"/size":48,"@id":"QueryInterruptTimePrecise"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508710,"/size":12,"@id":"__imp_load_BaseIsDosApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502899,"/size":12,"@id":"__imp_load_GetTimeFormatWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399544,"/size":287,"@id":"_dllonexit3_nolock"}

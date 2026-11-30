@@ -1,0 +1,14 @@
+{"@id":"?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z","symbol_ids":["?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z","BuildSegments"]}
+{"@id":"?FormatApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBG0PEAIPEAG@Z","symbol_ids":["?FormatApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBG0PEAIPEAG@Z"]}
+{"@id":"BaseRegOpenClassKeyRoot","symbol_ids":["BaseRegOpenClassKeyRoot"]}
+{"@id":"CopyReparsePoint","symbol_ids":["CopyReparsePoint"]}
+{"@id":"CreateFiber","symbol_ids":["CreateFiber"]}
+{"@id":"CreateUri","symbol_ids":["CreateUri","D3D12CreateDevice","GetMarkOfTheWeb","MFCreateDXSurfaceBuffer_Stub","MFCreateVideoMixer","MFCreateVideoPresenter","MFCreateVideoPresenter2","MQOpenQueue","MsgStringCreateStack","WSDCreateDeviceProxy","WSDCreateDiscoveryProvider2","WSDCreateDiscoveryPublisher2","WSDXMLGetValueFromAny"]}
+{"@id":"FreeCalendarEraMem","symbol_ids":["FreeCalendarEraMem"]}
+{"@id":"GetTickCount","symbol_ids":["GetTickCount"]}
+{"@id":"PSPropertyBag_ReadGUID","symbol_ids":["PSPropertyBag_ReadGUID","PropVariantToSystemTime"]}
+{"@id":"RegEnumKeyExW","symbol_ids":["RegEnumKeyExW"]}
+{"@id":"SHRegOpenUSKeyW","symbol_ids":["SHRegOpenUSKeyW"]}
+{"@id":"UrlIsNoHistoryW","symbol_ids":["UrlIsNoHistoryW"]}
+{"@id":"VirtualFreeEx","symbol_ids":["VirtualFreeEx"]}
+{"@id":"sqlite3_column_double","symbol_ids":["sqlite3_column_double","sqlite3_value_double"]}

@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":6564,"/size":153,"@id":"<lambda_993682d61fafb4f0f1e0ee1b391e6d02>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":910332,"/size":28,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403084,"/size":148,"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":978176,"/size":25,"@id":"FwGetProfileIndexFromProfileType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376128,"/size":16,"@id":"GetCommandLineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67824,"/size":288,"@id":"GetConsoleOutputCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429136,"/size":32,"@id":"GetVolumePathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32620,"/size":164,"@id":"KernelBaseDllInitializeMemoryManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435872,"/size":144,"@id":"LockFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429296,"/size":64,"@id":"PathAppendW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421168,"/size":480,"@id":"PeekNamedPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928560,"/size":80,"@id":"QueryVirtualMemoryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687712,"/size":64,"@id":"StrCpyNXA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404752,"/size":192,"@id":"StrRStrIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511536,"/size":128,"@id":"TlsGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":977632,"/size":16,"@id":"WebCrypto_GenerateIEKey"}

@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":811716,"/size":2060,"@id":"?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407352,"/size":262,"@id":"?PathAllocCanonicalize@@YAJPEBGW4PATHCCH_OPTIONS@@PEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185388,"/size":79,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699152,"/size":112,"@id":"?WininetCopyUrlForParse@@YAJPEAVShStrW@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383804,"/size":180,"@id":"BasepSetThreadPriorities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":932551,"/size":35,"@id":"Beep$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104272,"/size":80,"@id":"ChrCmpIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":970860,"/size":596,"@id":"CreateMultipartUserClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469568,"/size":6,"@id":"GetBatteryStatusText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663904,"/size":80,"@id":"GetNextFgPolicyRefreshInfoInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32784,"/size":196,"@id":"KernelBaseDllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42016,"/size":912,"@id":"NlsUpdateCacheInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784240,"/size":96,"@id":"PathRemoveFileSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981264,"/size":16,"@id":"SHGetFolderPathAndSubDirW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769920,"/size":112,"@id":"SetConsoleInputExeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703264,"/size":112,"@id":"UrlGetLocationW"}

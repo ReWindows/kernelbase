@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":429068,"/size":48,"@id":"??$Allocate@G@State@@YAPEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181084,"/size":44,"@id":"?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470752,"/size":6,"@id":"?CancelProcessEapAuthPacket@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154512,"/size":96,"@id":"?IsProtectedProcess@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51884,"/size":36,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183632,"/size":151,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32072,"/size":304,"@id":"ConsoleCommitState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":977072,"/size":15,"@id":"D3D10CreateDevice1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391312,"/size":256,"@id":"GetDateFormatInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790480,"/size":304,"@id":"GetRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":948640,"/size":96,"@id":"GetThreadIdealProcessorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250704,"/size":160,"@id":"IsTokenRestricted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80768,"/size":2400,"@id":"LCMapStringEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10560,"/size":288,"@id":"NlsPadInt64ToUnicodeStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495488,"/size":176,"@id":"SetFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426960,"/size":96,"@id":"StrChrIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359648,"/size":368,"@id":"TelpReadEnterpriseGovSetting"}

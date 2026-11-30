@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":452548,"/size":40,"@id":"?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54860,"/size":169,"@id":"?baseAccept@URL_STRING@@IEAAXG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27052,"/size":428,"@id":"ConsoleAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":978288,"/size":20,"@id":"GdipCloneBitmapAreaI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715996,"/size":484,"@id":"NlsSetSingleOverride"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69024,"/size":160,"@id":"NlsStrLenW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408400,"/size":160,"@id":"PcwAddQueryItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500046,"/size":6,"@id":"RtlLookupFunctionEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693840,"/size":144,"@id":"SHRegDeleteUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718160,"/size":456,"@id":"SetCalendarInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22880,"/size":8,"@id":"WerUnregisterRuntimeExceptionModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776368,"/size":32,"@id":"_c_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":979232,"/size":15,"@id":"acmStreamOpen"}

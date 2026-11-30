@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":857920,"/size":116,"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705868,"/size":72,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425696,"/size":96,"@id":"AppPolicyGetThreadInitializationType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397072,"/size":288,"@id":"ConvertThreadToFiberEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396448,"/size":60,"@id":"DisablePredefinedHandleTableForIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769136,"/size":8,"@id":"GetConsoleCommandHistoryLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503004,"/size":78,"@id":"IsQuirkIsEnabledForPackage3WorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":900404,"/size":184,"@id":"McTemplateU0qjzq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408240,"/size":80,"@id":"PcwCreateQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211280,"/size":544,"@id":"RegEnumValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":982192,"/size":30,"@id":"SqmGetFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700768,"/size":48,"@id":"UrlCombineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501534,"/size":12,"@id":"__imp_load_BaseRegOpenKey"}

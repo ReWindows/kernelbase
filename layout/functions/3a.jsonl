@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":852844,"/size":104,"@id":"??$ParseVersionField@DPEBD@ReservedForLocalUse@@YAJDPEBDPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470960,"/size":16,"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698372,"/size":116,"@id":"?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818396,"/size":196,"@id":"?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767824,"/size":8,"@id":"ExpungeConsoleCommandHistoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134656,"/size":32,"@id":"FindResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769144,"/size":136,"@id":"GetConsoleCommandHistoryLengthInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507896,"/size":78,"@id":"IsBasepReportFaultPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470112,"/size":10,"@id":"NetpGetLsaHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448500,"/size":92,"@id":"ParseUIntDownTempBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42928,"/size":64,"@id":"StrCmpCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505219,"/size":133,"@id":"__imp_load_GetSecurityInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504270,"/size":12,"@id":"__imp_load_RegisterGPNotificationInternalWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499640,"/size":152,"@id":"__security_init_cookie_ex"}

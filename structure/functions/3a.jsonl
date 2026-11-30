@@ -1,0 +1,14 @@
+{"@id":"??$ParseVersionField@DPEBD@ReservedForLocalUse@@YAJDPEBDPEAGPEAI@Z","symbol_ids":["??$ParseVersionField@DPEBD@ReservedForLocalUse@@YAJDPEBDPEAGPEAI@Z"]}
+{"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z","symbol_ids":["?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z"]}
+{"@id":"?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z","symbol_ids":["?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z"]}
+{"@id":"?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z","symbol_ids":["?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z"]}
+{"@id":"ExpungeConsoleCommandHistoryA","symbol_ids":["ExpungeConsoleCommandHistoryA"]}
+{"@id":"FindResourceW","symbol_ids":["FindResourceW"]}
+{"@id":"GetConsoleCommandHistoryLengthInternal","symbol_ids":["GetConsoleCommandHistoryLengthInternal"]}
+{"@id":"IsBasepReportFaultPresent","symbol_ids":["IsBasepReportFaultPresent","IsCheckForReadOnlyResourceFilterPresent","IsWerpGetDebuggerPresent","IsWerpLaunchAeDebugPresent"]}
+{"@id":"NetpGetLsaHandle","symbol_ids":["NetpGetLsaHandle","NetpQueryService","WebCreateSession","WebCreateUri","WebInitialize"]}
+{"@id":"ParseUIntDownTempBuffer","symbol_ids":["ParseUIntDownTempBuffer"]}
+{"@id":"StrCmpCW","symbol_ids":["StrCmpCW"]}
+{"@id":"__imp_load_GetSecurityInfo","symbol_ids":["__imp_load_GetSecurityInfo"]}
+{"@id":"__imp_load_RegisterGPNotificationInternalWorker","symbol_ids":["__imp_load_RegisterGPNotificationInternalWorker"]}
+{"@id":"__security_init_cookie_ex","symbol_ids":["__security_init_cookie_ex"]}
