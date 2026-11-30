@@ -3383,6 +3383,8 @@ extern "C" {
 // Export: DafCreateDeviceChallengeContext (ABI unverified)
 // Export: DafCreateDeviceInterfaceChallengeContext (ABI unverified)
 // Export: DafCreateImportExportContext (ABI unverified)
+// Export: DafGetInboundAssociationResultForAppActivation (ABI unverified)
+// Export: DafRegisterForInboundAssociationsAppActivation (ABI unverified)
 // Export: DafSelectCeremony (ABI unverified)
 // Export: DafStartAepExport (ABI unverified)
 // Export: DafStartAepImport (ABI unverified)
