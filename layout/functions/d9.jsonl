@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":492956,"/size":110,"@id":"?BreakLogon@@YAXPEAGPEAU_LOGON@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183496,"/size":40,"@id":"?IsValidSchemeCharW@@YAHG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":966368,"/size":32,"@id":"FmsToggleOnDesignAxis"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833696,"/size":128,"@id":"GetDeviceDriverFileNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":965616,"/size":32,"@id":"GetScaleFactor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":966352,"/size":32,"@id":"FmsToggleOnDesignAxis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833680,"/size":128,"@id":"GetDeviceDriverFileNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":965600,"/size":32,"@id":"GetScaleFactor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473120,"/size":672,"@id":"GetUserGeoID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423280,"/size":80,"@id":"GetWriteWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512752,"/size":6,"@id":"HidP_GetUsages"}
@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":285872,"/size":350,"@id":"NlsCheckStaleCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522720,"/size":80,"@id":"NormalizeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411040,"/size":152,"@id":"PathIsUNCW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821536,"/size":80,"@id":"PathRemoveBackslashA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784020,"/size":1584,"@id":"ValidateLocaleFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715728,"/size":16,"@id":"WerUnregisterCustomMetadata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821520,"/size":80,"@id":"PathRemoveBackslashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784004,"/size":1584,"@id":"ValidateLocaleFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715712,"/size":16,"@id":"WerUnregisterCustomMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126912,"/size":384,"@id":"Wow64NtCreateKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539175,"/size":12,"@id":"__imp_load_BaseRegSaveKeyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543616,"/size":32,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetAppModelVersion"}

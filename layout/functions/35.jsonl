@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":156368,"/size":112,"@id":"?IsPublisherIdValid@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":948128,"/size":400,"@id":"DnsHostnameToComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":948112,"/size":400,"@id":"DnsHostnameToComputerNameExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317040,"/size":224,"@id":"FreeLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547680,"/size":48,"@id":"GetInternalJapaneseErasCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547656,"/size":48,"@id":"GetInternalJapaneseErasCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383520,"/size":656,"@id":"GetStringTypeExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19328,"/size":60,"@id":"InternetTimeToSystemTimeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73296,"/size":416,"@id":"MakeNamedLocaleHashNode"}
