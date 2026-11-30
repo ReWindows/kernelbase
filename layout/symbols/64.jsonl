@@ -32,7 +32,7 @@
 {"/rva":2187344,"/size":0,"/vaddr":6444638288,"@id":"??_C@_0BG@EPNOJACE@RevertSecurityContext?$AA@"}
 {"/rva":2192344,"/size":0,"/vaddr":6444643288,"@id":"??_C@_0BG@FHHGAHMJ@SetupDiEnumDeviceInfo?$AA@"}
 {"/rva":2189960,"/size":0,"/vaddr":6444640904,"@id":"??_C@_0BG@KEFCAKDN@SetupGetMultiSzFieldW?$AA@"}
-{"/rva":2306104,"/size":0,"/vaddr":6444757048,"@id":"??_C@_0BH@EIHEGPGF@AntiTheftProtectDevice?$AA@"}
+{"/rva":2306208,"/size":0,"/vaddr":6444757152,"@id":"??_C@_0BH@EIHEGPGF@AntiTheftProtectDevice?$AA@"}
 {"/rva":2044448,"/size":0,"/vaddr":6444495392,"@id":"??_C@_0BH@ELGOPOIL@EdpDllCredentialCreate?$AA@"}
 {"/rva":1838576,"/size":0,"/vaddr":6444289520,"@id":"??_C@_0BH@IMKJPKPE@GetOutlineTextMetricsA?$AA@"}
 {"/rva":2263080,"/size":0,"/vaddr":6444714024,"@id":"??_C@_0BH@KHAJOKIA@mixerSetControlDetails?$AA@"}
