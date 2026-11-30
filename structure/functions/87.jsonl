@@ -44,6 +44,7 @@
 {"@id":"JetCreateIndex4A","symbol_ids":["JetCreateIndex4A"]}
 {"@id":"JetCreateTableColumnIndex4A","symbol_ids":["JetCreateTableColumnIndex4A"]}
 {"@id":"LocalOpenPerformanceNlsText","symbol_ids":["LocalOpenPerformanceNlsText"]}
+{"@id":"LsaIFilterInboundNamespace","symbol_ids":["LsaIFilterInboundNamespace"]}
 {"@id":"MFCreateCollection","symbol_ids":["MFCreateCollection"]}
 {"@id":"MFTGetInfo","symbol_ids":["MFTGetInfo"]}
 {"@id":"MSResamplerxFlush","symbol_ids":["MSResamplerxFlush"]}

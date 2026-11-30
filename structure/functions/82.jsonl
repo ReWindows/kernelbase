@@ -35,6 +35,7 @@
 {"@id":"ImageList_DrawIndirect","symbol_ids":["ImageList_DrawIndirect"]}
 {"@id":"InitOnceComplete","symbol_ids":["InitOnceComplete"]}
 {"@id":"InternetDialA","symbol_ids":["InternetDialA"]}
+{"@id":"IsTraceLevelEnabled","symbol_ids":["IsTraceLevelEnabled","SampGetDownLevelDomainControllersPresent","SampIsBuiltinDomain","SspiIsPromptingNeeded"]}
 {"@id":"IsValidGroupingString","symbol_ids":["IsValidGroupingString"]}
 {"@id":"JetSetSystemParameterW","symbol_ids":["JetSetSystemParameterW"]}
 {"@id":"JsSetProperty","symbol_ids":["JsSetProperty"]}

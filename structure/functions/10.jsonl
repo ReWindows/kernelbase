@@ -28,6 +28,7 @@
 {"@id":"HvciIncompatibilityScanFree","symbol_ids":["HvciIncompatibilityScanFree"]}
 {"@id":"IsKeyProtected","symbol_ids":["IsKeyProtected"]}
 {"@id":"JetOpenTempTable2","symbol_ids":["JetOpenTempTable2"]}
+{"@id":"LsaIFreeFilterInboundNamespaceResult","symbol_ids":["LsaIFreeFilterInboundNamespaceResult"]}
 {"@id":"LsaITransformAuthorizationData","symbol_ids":["LsaITransformAuthorizationData"]}
 {"@id":"LsaOpenPolicySce","symbol_ids":["LsaOpenPolicySce"]}
 {"@id":"MFCreateSourceReaderFromURL","symbol_ids":["MFCreateSourceReaderFromURL"]}

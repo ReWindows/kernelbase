@@ -43,7 +43,6 @@
 {"@id":"RegOpenKeyExW","symbol_ids":["RegOpenKeyExW"]}
 {"@id":"RegisterDeviceNotificationW","symbol_ids":["RegisterDeviceNotificationW"]}
 {"@id":"SHUnicodeToAnsiCP","symbol_ids":["SHUnicodeToAnsiCP"]}
-{"@id":"SampGetDownLevelDomainControllersPresent","symbol_ids":["SampGetDownLevelDomainControllersPresent","SampIsBuiltinDomain","SspiIsPromptingNeeded"]}
 {"@id":"SceSetupUpdateSecurityService","symbol_ids":["SceSetupUpdateSecurityService"]}
 {"@id":"SetProcessAffinityUpdateMode","symbol_ids":["SetProcessAffinityUpdateMode"]}
 {"@id":"Shell_NotifyIconW","symbol_ids":["Shell_NotifyIconW"]}

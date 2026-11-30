@@ -32,6 +32,7 @@
 {"@id":"IUnknown_Set","symbol_ids":["IUnknown_Set"]}
 {"@id":"JetOpenFileW","symbol_ids":["JetOpenFileW"]}
 {"@id":"LPSAFEARRAY_UserMarshal","symbol_ids":["LPSAFEARRAY_UserMarshal","LPSAFEARRAY_UserMarshal64","LPSAFEARRAY_UserUnmarshal64"]}
+{"@id":"LsaIFilterNamespace","symbol_ids":["LsaIFilterNamespace"]}
 {"@id":"MFCreateMediaExtensionActivate","symbol_ids":["MFCreateMediaExtensionActivate"]}
 {"@id":"McGenControlCallbackV2","symbol_ids":["McGenControlCallbackV2"]}
 {"@id":"MsgWaitForMultipleObjects","symbol_ids":["MsgWaitForMultipleObjects"]}
