@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1222992,"/size":188,"@id":"??1TestReportingCache@details@tip2@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964984,"/size":72,"@id":"?IsDosDrive@@YAHPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814380,"/size":676,"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1243584,"/size":44,"@id":"?StartsWith@String@Common@@SAHPEBG_K01@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615728,"/size":304,"@id":"?WerpHeapCreate@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1040540,"/size":980,"@id":"BasepGetVolumeGUIDFromNTName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1024820,"/size":1008,"@id":"BasepMoveFileDelayed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930560,"/size":64,"@id":"CallbackMayRunLong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1466656,"/size":48,"@id":"CreateDUIWrapperFromResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":759216,"/size":132,"@id":"CreateStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":876544,"/size":208,"@id":"GetFileSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1093904,"/size":48,"@id":"HeapSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":944508,"/size":132,"@id":"OpenPredefinedKeyForSpecialAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1091136,"/size":188,"@id":"SetConsoleCtrlHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805552,"/size":264,"@id":"StrTrimW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502100,"/size":84,"@id":"WerpCurrentPeb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1471808,"/size":8,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1223424,"/size":188,"@id":"??1TestReportingCache@details@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":963948,"/size":68,"@id":"?IsDosDrive@@YAHPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818108,"/size":676,"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1244016,"/size":44,"@id":"?StartsWith@String@Common@@SAHPEBG_K01@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565828,"/size":304,"@id":"?WerpHeapCreate@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1041388,"/size":980,"@id":"BasepGetVolumeGUIDFromNTName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1025140,"/size":1008,"@id":"BasepMoveFileDelayed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":920640,"/size":64,"@id":"CallbackMayRunLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1467392,"/size":48,"@id":"CreateDUIWrapperFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":945792,"/size":132,"@id":"CreateStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867056,"/size":208,"@id":"GetFileSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1091472,"/size":48,"@id":"HeapSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792940,"/size":132,"@id":"OpenPredefinedKeyForSpecialAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1088352,"/size":188,"@id":"SetConsoleCtrlHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809280,"/size":264,"@id":"StrTrimW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729672,"/size":84,"@id":"WerpCurrentPeb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1472544,"/size":8,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr"}
