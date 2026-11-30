@@ -50,8 +50,8 @@ public:
     // Symbol: ?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z
     long GetSystemAppDataKey(HKEY__* *, unsigned short *, unsigned int *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z
-    long OpenSystemAppDataRoamingSubkey(HKEY__* *);
+    // Symbol: ?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z
+    long OpenSystemAppDataRoamingSubkey(unsigned long, HKEY__* *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ResetState@StateSpace@@QEAAJXZ
     long ResetState();

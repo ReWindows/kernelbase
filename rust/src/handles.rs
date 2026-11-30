@@ -89,7 +89,13 @@ pub struct Common { _opaque: [u8; 0] }
 pub struct Common_Array_class_Common__StringBuffer__class_Common__ContainerOperations_class_Common__StringBuffer__class_Common__StringBuffer___class_Common__NoKey__class_Common__ContainerOperations_class_Common__NoKey__class_Common__StringBuffer___class_Common__ArrayOperations_class_Common__StringBuffer__class_Common__NoKey { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Common_AutoHandle { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Common_AutoHandleHKEY { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoNoImpersonateDuringScope { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_AutoPtr_class_Common__StringBuffer__void____cdecl_Common__AutoPtrDeallocate_class_Common__StringBuffer______class_Common__StringBuffer { _opaque: [u8; 0] }
