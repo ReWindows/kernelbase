@@ -1,7 +1,7 @@
 {"@id":"?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z","symbol_ids":["?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z"]}
 {"@id":"?OpenAppContainerKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z","symbol_ids":["?OpenAppContainerKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z","AppContainerRegistration::OpenAppContainerKey"]}
 {"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","symbol_ids":["?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","StateContainer::ReadSetting"]}
-{"@id":"?ResultFromHeapFree@@YAJPEAX@Z","symbol_ids":["?ResultFromHeapFree@@YAJPEAX@Z","ResultFromHeapFree"]}
+{"@id":"?ResultFromHeapFree@@YAJPEAX@Z","symbol_ids":["?ResultFromHeapFree@@YAJPEAX@Z"]}
 {"@id":"EnumResourceNamesInternal$filt$1","symbol_ids":["EnumResourceNamesInternal$filt$1"]}
 {"@id":"FindFirstFreeAce","symbol_ids":["FindFirstFreeAce"]}
 {"@id":"FindNextVolumeW","symbol_ids":["FindNextVolumeW"]}
