@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":498712,"/size":40,"@id":"?MemoryFree@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308092,"/size":112,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44904,"/size":100,"@id":"ConsoleCopyStringToBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736288,"/size":32,"@id":"GetAlternatePackageRoots"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736624,"/size":32,"@id":"GetAlternatePackageRoots"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654148,"/size":252,"@id":"GetNormalizedBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218832,"/size":1008,"@id":"GetVolumePathNamesForVolumeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447472,"/size":80,"@id":"KeyStateListDestroy"}
