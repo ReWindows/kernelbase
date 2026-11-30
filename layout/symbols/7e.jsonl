@@ -90,7 +90,7 @@
 {"/rva":1146160,"/size":0,"/vaddr":6443597104,"@id":"c_Pmap_clipc"}
 {"/rva":1146128,"/size":0,"/vaddr":6443597072,"@id":"c_Pmap_clusapi"}
 {"/rva":966144,"/size":0,"/vaddr":6443417088,"@id":"c_Pmap_ext_ms_win_devmgmt_policy_l1_1_0"}
-{"/rva":978912,"/size":0,"/vaddr":6443429856,"@id":"c_Pmap_ext_ms_win_gpapi_grouppolicy_l1_1_0"}
+{"/rva":979280,"/size":0,"/vaddr":6443430224,"@id":"c_Pmap_ext_ms_win_gpapi_grouppolicy_l1_1_0"}
 {"/rva":1126328,"/size":0,"/vaddr":6443577272,"@id":"c_Pmap_httpprxp"}
 {"/rva":1122480,"/size":0,"/vaddr":6443573424,"@id":"c_Pmap_pautoenr"}
 {"/rva":495120,"/size":0,"/vaddr":6442946064,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_ApplyAdditionalAclsOnStateRootRegistry"}

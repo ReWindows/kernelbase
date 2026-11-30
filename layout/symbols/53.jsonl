@@ -42,7 +42,7 @@
 {"/rva":1032080,"/size":0,"/vaddr":6443483024,"@id":"??_C@_0BN@NEHHNFCO@WDDMConEndUpdateDisplayBatch?$AA@"}
 {"/rva":1614280,"/size":0,"/vaddr":6444065224,"@id":"??_C@_0BP@IIDMLDAB@LsaQueryForestTrustInformation?$AA@"}
 {"/rva":1238432,"/size":0,"/vaddr":6443689376,"@id":"??_C@_0CB@KBKAGEDO@JetOSSnapshotTruncateLogInstance@"}
-{"/rva":979632,"/size":0,"/vaddr":6443430576,"@id":"??_C@_0CB@NPBCGGBB@GetAppliedGPOListInternalAWorker@"}
+{"/rva":978592,"/size":0,"/vaddr":6443429536,"@id":"??_C@_0CB@NPBCGGBB@GetAppliedGPOListInternalAWorker@"}
 {"/rva":1481728,"/size":0,"/vaddr":6443932672,"@id":"??_C@_0CC@GNOHIHGF@SspiUnmarshalAuthIdentityInterna@"}
 {"/rva":1246248,"/size":0,"/vaddr":6443697192,"@id":"??_C@_0CD@PJLNDNHB@NetworkIsolationCreateAppContain@"}
 {"/rva":950776,"/size":0,"/vaddr":6443401720,"@id":"??_C@_0CF@JMACGEIL@GetXboxWirelessNetworkInterfaceI@"}

@@ -31,7 +31,7 @@
 {"/rva":1427984,"/size":0,"/vaddr":6443878928,"@id":"??_C@_0BJ@MBOPEGNF@SamQueryInformationAlias?$AA@"}
 {"/rva":1327424,"/size":0,"/vaddr":6443778368,"@id":"??_C@_0BJ@MFPBLIBI@MprAdminTransportGetInfo?$AA@"}
 {"/rva":1188664,"/size":0,"/vaddr":6443639608,"@id":"??_C@_0BK@IJPKMPNK@CredUIFlushAllCredentials?$AA@"}
-{"/rva":978344,"/size":0,"/vaddr":6443429288,"@id":"??_C@_0BK@JGNAKJIJ@GetGPOListInternalWWorker?$AA@"}
+{"/rva":978704,"/size":0,"/vaddr":6443429648,"@id":"??_C@_0BK@JGNAKJIJ@GetGPOListInternalWWorker?$AA@"}
 {"/rva":1218864,"/size":0,"/vaddr":6443669808,"@id":"??_C@_0BK@JKFBHLNE@DsrCanUserProvisionNgcKey?$AA@"}
 {"/rva":993800,"/size":0,"/vaddr":6443444744,"@id":"??_C@_0BK@OGLOJGNA@MrtValidateQualifierValue?$AA@"}
 {"/rva":1216712,"/size":0,"/vaddr":6443667656,"@id":"??_C@_0BL@BFFLLJOG@DriverPackageEnumServicesW?$AA@"}

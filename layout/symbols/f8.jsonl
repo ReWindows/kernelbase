@@ -26,7 +26,7 @@
 {"/rva":1392568,"/size":0,"/vaddr":6443843512,"@id":"??_C@_0BJ@LPGEGJHP@CreateRecurrenceFromData?$AA@"}
 {"/rva":1319968,"/size":0,"/vaddr":6443770912,"@id":"??_C@_0BJ@MNHGANNP@MFCreateMediaEventResult?$AA@"}
 {"/rva":1159840,"/size":0,"/vaddr":6443610784,"@id":"??_C@_0BK@KAIEEKJ@LsaQueryInformationPolicy?$AA@"}
-{"/rva":979560,"/size":0,"/vaddr":6443430504,"@id":"??_C@_0BL@CLPMHCEA@FreeGPOListInternalWWorker?$AA@"}
+{"/rva":978520,"/size":0,"/vaddr":6443429464,"@id":"??_C@_0BL@CLPMHCEA@FreeGPOListInternalWWorker?$AA@"}
 {"/rva":1226080,"/size":0,"/vaddr":6443677024,"@id":"??_C@_0BM@MGAMFOCE@DwmGetCompositionTimingInfo?$AA@"}
 {"/rva":1371744,"/size":0,"/vaddr":6443822688,"@id":"??_C@_0BN@IONOBNAB@NdrProxyForwardingFunction26?$AA@"}
 {"/rva":1425792,"/size":0,"/vaddr":6443876736,"@id":"??_C@_0BO@IJDPCACA@NetValidatePasswordPolicyFree?$AA@"}

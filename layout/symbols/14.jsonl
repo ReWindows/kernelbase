@@ -28,7 +28,7 @@
 {"/rva":968944,"/size":0,"/vaddr":6443419888,"@id":"??_C@_0BM@OCLBFHFK@IsFirewallInCoExistanceMode?$AA@"}
 {"/rva":1166304,"/size":0,"/vaddr":6443617248,"@id":"??_C@_0BP@LCALCDMP@AuthziModifySecurityAttributes?$AA@"}
 {"/rva":863512,"/size":0,"/vaddr":6443314456,"@id":"??_C@_0CA@IPOLDBCI@GetCurrentTargetPlatformContext?$AA@"}
-{"/rva":978272,"/size":0,"/vaddr":6443429216,"@id":"??_C@_0CB@GFMGFOLN@GetAppliedGPOListInternalWWorker@"}
+{"/rva":978632,"/size":0,"/vaddr":6443429576,"@id":"??_C@_0CB@GFMGFOLN@GetAppliedGPOListInternalWWorker@"}
 {"/rva":1348080,"/size":0,"/vaddr":6443799024,"@id":"??_C@_0CB@JJCJJPEF@ProcessInertiaInteractionContext@"}
 {"/rva":1153536,"/size":0,"/vaddr":6443604480,"@id":"??_C@_0CG@DCDECNND@api?9ms?9win?9core?9biptcltapi?9l1?91?9@"}
 {"/rva":1397568,"/size":0,"/vaddr":6443848512,"@id":"??_C@_0CG@JAAHPHCE@PrintUIDownloadAndInstallLegacyD@"}

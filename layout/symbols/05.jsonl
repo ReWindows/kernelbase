@@ -29,7 +29,7 @@
 {"/rva":1310640,"/size":0,"/vaddr":6443761584,"@id":"??_C@_0BI@ILPGPNLK@MFCreateAggregateSource?$AA@"}
 {"/rva":1542608,"/size":0,"/vaddr":6443993552,"@id":"??_C@_0BI@NEEAECGD@WerpGetExtendedDiagData?$AA@"}
 {"/rva":1420320,"/size":0,"/vaddr":6443871264,"@id":"??_C@_0BJ@HFAHGCEM@RpcMgmtIsServerListening?$AA@"}
-{"/rva":978312,"/size":0,"/vaddr":6443429256,"@id":"??_C@_0BK@CMAEJBCF@GetGPOListInternalAWorker?$AA@"}
+{"/rva":978672,"/size":0,"/vaddr":6443429616,"@id":"??_C@_0BK@CMAEJBCF@GetGPOListInternalAWorker?$AA@"}
 {"/rva":1590832,"/size":0,"/vaddr":6444041776,"@id":"??_C@_0BK@DBDMHIED@WlanLowPrivEnumInterfaces?$AA@"}
 {"/rva":886584,"/size":0,"/vaddr":6443337528,"@id":"??_C@_0BK@GOPIGAOJ@PsmQueryMemoryUsageByUser?$AA@"}
 {"/rva":1585520,"/size":0,"/vaddr":6444036464,"@id":"??_C@_0BL@DPMBMEG@WlanHostedNetworkStopUsing?$AA@"}
