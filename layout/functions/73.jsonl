@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":88696,"/size":409,"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0PEAG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231472,"/size":256,"@id":"CreateMutexW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360688,"/size":48,"@id":"GetTickCount64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808224,"/size":128,"@id":"PathRemoveBlanksA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808240,"/size":128,"@id":"PathRemoveBlanksA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59032,"/size":248,"@id":"QueryValueInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212192,"/size":64,"@id":"StrCmpICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930608,"/size":20,"@id":"UrlEscapeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551167,"/size":145,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930560,"/size":20,"@id":"UrlEscapeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551183,"/size":145,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}

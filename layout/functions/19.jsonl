@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":91740,"/size":44,"@id":"?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522240,"/size":6,"@id":"?CancelProcessEapAuthPacket@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520928,"/size":6,"@id":"?CancelProcessEapAuthPacket@@YAKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480832,"/size":88,"@id":"?IsProtectedProcess@@YAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218208,"/size":36,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128736,"/size":186,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48440,"/size":392,"@id":"ConsoleCommitState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928208,"/size":15,"@id":"D3D10CreateDevice1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925840,"/size":15,"@id":"D3D10CreateDevice1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436112,"/size":252,"@id":"GetDateFormatInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814080,"/size":304,"@id":"GetRegistryExtensionFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":905728,"/size":96,"@id":"GetThreadIdealProcessorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814096,"/size":304,"@id":"GetRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":905744,"/size":96,"@id":"GetThreadIdealProcessorEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432480,"/size":160,"@id":"IsTokenRestricted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182272,"/size":2496,"@id":"LCMapStringEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20912,"/size":304,"@id":"NlsPadInt64ToUnicodeStr"}
