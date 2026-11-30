@@ -5,7 +5,6 @@
 {"@id":"?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z"]}
 {"@id":"?EndArray@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NI@Z","symbol_ids":["?EndArray@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NI@Z"]}
 {"@id":"?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z","symbol_ids":["?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z","ReservedForLocalUse::PackageIdFullFromFullNameInternal"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ","symbol_ids":["?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"]}
 {"@id":"ClassKeyCountSubKeys","symbol_ids":["ClassKeyCountSubKeys"]}
 {"@id":"GetConsoleAliasExesLengthA","symbol_ids":["GetConsoleAliasExesLengthA"]}

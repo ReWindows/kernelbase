@@ -9,5 +9,6 @@
 {"@id":"QueryInterruptTime","symbol_ids":["QueryInterruptTime"]}
 {"@id":"SetConsoleInputExeNameW$fin$0","symbol_ids":["SetConsoleInputExeNameW$fin$0"]}
 {"@id":"SetCurrentDirectoryW","symbol_ids":["SetCurrentDirectoryW"]}
+{"@id":"WTSActiveSessionExists","symbol_ids":["WTSActiveSessionExists","WTSCloudAuthConvertAssertionToSerializedUserCredential","WTSCloudAuthDuplicateSerializedUserCredential","WTSCloudAuthGetServerNonce","WTSCloudAuthNetworkLogonWithSerializedCredential","WTSCloudAuthOpen","WTSCreateListenerA","WTSCreateListenerW","WTSEnableChildSessions","WTSEnumerateListenersA","WTSEnumerateListenersW","WTSEnumerateProcessesExA","WTSEnumerateProcessesExW","WTSFreeMemoryExA","WTSFreeMemoryExW","WTSGetChildSessionId","WTSGetListenerSecurityA","WTSGetListenerSecurityW","WTSIsChildSessionsEnabled","WTSLogoffSession","WTSOpenServerA","WTSOpenServerExA","WTSOpenServerExW","WTSOpenServerW","WTSQueryListenerConfigA","WTSQueryListenerConfigW","WTSQuerySessionInformationA","WTSQuerySessionInformationW","WTSQueryUserToken","WTSRegisterSessionNotification","WTSSendMessageA","WTSSendMessageW","WTSSetListenerSecurityA","WTSSetListenerSecurityW","WTSStopRemoteControlSession","WTSUnRegisterSessionNotification"]}
 {"@id":"WaitOnAddress","symbol_ids":["WaitOnAddress"]}
 {"@id":"WerpRegisterRestart$fin$0","symbol_ids":["WerpRegisterRestart$fin$0"]}

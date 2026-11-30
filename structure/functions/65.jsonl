@@ -17,6 +17,7 @@
 {"@id":"CharUpperA","symbol_ids":["CharUpperA"]}
 {"@id":"ClosePseudoConsole","symbol_ids":["ClosePseudoConsole"]}
 {"@id":"EqualPrefixSid","symbol_ids":["EqualPrefixSid"]}
+{"@id":"ExtractEaAumidData","symbol_ids":["ExtractEaAumidData"]}
 {"@id":"InitPropVariantFromFileTime","symbol_ids":["InitPropVariantFromFileTime","InitVariantFromGUIDAsString","PropVariantToVariant"]}
 {"@id":"IsProcessorFeaturePresent","symbol_ids":["IsProcessorFeaturePresent"]}
 {"@id":"MapViewOfFileNuma2","symbol_ids":["MapViewOfFileNuma2"]}

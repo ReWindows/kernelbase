@@ -3,7 +3,6 @@
 {"@id":"?FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_EnsureProcessPackageGraphApisPickCorrectInboxPackageAndRegisterIfNeeded@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_EnsureProcessPackageGraphApisPickCorrectInboxPackageAndRegisterIfNeeded@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_02_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_02_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"BaseSetNameInReg","symbol_ids":["BaseSetNameInReg"]}
 {"@id":"CM_Is_Dock_Station_Present","symbol_ids":["CM_Is_Dock_Station_Present"]}
 {"@id":"DsGetDcNextW","symbol_ids":["DsGetDcNextW"]}
@@ -20,4 +19,3 @@
 {"@id":"_PrivCopyOffloadCapable$fin$0","symbol_ids":["_PrivCopyOffloadCapable$fin$0"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
 {"@id":"`WerpGetHeapHandle'::`1'::fin$0","symbol_ids":["`WerpGetHeapHandle'::`1'::fin$0"]}
-{"@id":"wil::ThreadFailureCallback<<lambda_5daaee1bf2a8c1d8e46eb1bbf8bac307> >","symbol_ids":["wil::ThreadFailureCallback<<lambda_5daaee1bf2a8c1d8e46eb1bbf8bac307> >"]}

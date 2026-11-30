@@ -2,7 +2,6 @@
 {"@id":"??$process@V?$nvp@AEA_N@tson@@V12@V12@V12@V?$nvp@AEAJ@2@V12@V12@V12@V12@V12@V?$nvp@AEA_K@2@V32@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEA_N@1@000$$QEAV?$nvp@AEAJ@1@00000$$QEAV?$nvp@AEA_K@1@1@Z","symbol_ids":["??$process@V?$nvp@AEA_N@tson@@V12@V12@V12@V?$nvp@AEAJ@2@V12@V12@V12@V12@V12@V?$nvp@AEA_K@2@V32@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEA_N@1@000$$QEAV?$nvp@AEAJ@1@00000$$QEAV?$nvp@AEA_K@1@1@Z"]}
 {"@id":"?CDPCreateUuid@@YA?AU_GUID@@XZ","symbol_ids":["?CDPCreateUuid@@YA?AU_GUID@@XZ"]}
 {"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z","URL::FeedQueryAndFragment"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","StateSpace::GetStateRootPathInternal"]}
 {"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z","wil::details_abi::FeatureStateData::RecordFeatureUsage"]}
 {"@id":"?write_name@output_archive@tson@@AEAA_N_N@Z","symbol_ids":["?write_name@output_archive@tson@@AEAA_N_N@Z"]}
@@ -15,4 +14,3 @@
 {"@id":"PathFindNextComponentW","symbol_ids":["PathFindNextComponentW"]}
 {"@id":"RsopLoggingEnabledInternal","symbol_ids":["RsopLoggingEnabledInternal"]}
 {"@id":"__imp_load_BasepReleasePackagedAppInfo","symbol_ids":["__imp_load_BasepReleasePackagedAppInfo"]}
-{"@id":"wil::ThreadFailureCallback<<lambda_c2bfac048f38f734398233ac42c3cb40> >","symbol_ids":["wil::ThreadFailureCallback<<lambda_c2bfac048f38f734398233ac42c3cb40> >"]}

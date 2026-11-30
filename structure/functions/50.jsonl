@@ -18,7 +18,6 @@
 {"@id":"PerfpFindQueryItemInstance","symbol_ids":["PerfpFindQueryItemInstance"]}
 {"@id":"PerfpRegisterCounterSet","symbol_ids":["PerfpRegisterCounterSet"]}
 {"@id":"RasGetErrorStringEx","symbol_ids":["RasGetErrorStringEx","TracePrintfExA"]}
-{"@id":"RtlUnicodeStringValidateSrcWorker","symbol_ids":["RtlUnicodeStringValidateSrcWorker"]}
 {"@id":"SHRegSetUSValueA","symbol_ids":["SHRegSetUSValueA"]}
 {"@id":"SetThreadToken","symbol_ids":["SetThreadToken"]}
 {"@id":"StrStrIA","symbol_ids":["StrStrIA"]}
