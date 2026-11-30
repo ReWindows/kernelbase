@@ -25,6 +25,7 @@
 {"@id":"GdipSetCompositingMode","symbol_ids":["GdipSetCompositingMode"]}
 {"@id":"GetFileSecurityW#1","symbol_ids":["GetFileSecurityW"]}
 {"@id":"GetMsgStoreFromMessage","symbol_ids":["GetMsgStoreFromMessage"]}
+{"@id":"GetPointerFrameTimes","symbol_ids":["GetPointerFrameTimes"]}
 {"@id":"GetTcpTable","symbol_ids":["GetTcpTable"]}
 {"@id":"GlobalLock","symbol_ids":["GlobalLock"]}
 {"@id":"HeapSummary","symbol_ids":["HeapSummary"]}

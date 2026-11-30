@@ -59,6 +59,7 @@
 {"@id":"SetServiceBits","symbol_ids":["SetServiceBits"]}
 {"@id":"ShowSecurityInfo","symbol_ids":["ShowSecurityInfo"]}
 {"@id":"SpInfFindValueInSectionList","symbol_ids":["SpInfFindValueInSectionList"]}
+{"@id":"UploadSnapshot","symbol_ids":["UploadSnapshot"]}
 {"@id":"WFDSConMgrGetTransportBitmaskFromMultistring","symbol_ids":["WFDSConMgrGetTransportBitmaskFromMultistring"]}
 {"@id":"WTSVirtualChannelClose","symbol_ids":["WTSVirtualChannelClose","WTSVirtualChannelPurgeInput","WTSVirtualChannelPurgeOutput"]}
 {"@id":"WcReleaseContainerTerminationNotification","symbol_ids":["WcReleaseContainerTerminationNotification","WcWaitForContainerTerminationNotification"]}

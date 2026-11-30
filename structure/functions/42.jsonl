@@ -4,6 +4,7 @@
 {"@id":"?GetEscapeStringSize@@YAHPEBGKPEAK@Z","symbol_ids":["?GetEscapeStringSize@@YAHPEBGKPEAK@Z","GetEscapeStringSize"]}
 {"@id":"?GetLegacyBrowsingEnvironment@@YAPEAUILegacyBrowsingEnvironment@@XZ","symbol_ids":["?GetLegacyBrowsingEnvironment@@YAPEAUILegacyBrowsingEnvironment@@XZ"]}
 {"@id":"?IsDrive@@YAHPEBG@Z","symbol_ids":["?IsDrive@@YAHPEBG@Z"]}
+{"@id":"?NoiseHandshakeInitialize@@YAJPEAUNOISE_HANDLE__@@QEBGQEAX11_NQEAEK24K4K@Z","symbol_ids":["?NoiseHandshakeInitialize@@YAJPEAUNOISE_HANDLE__@@QEBGQEAX11_NQEAEK24K4K@Z"]}
 {"@id":"?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z","symbol_ids":["?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"]}
 {"@id":"?sqlite3_win32_mbcs_to_utf8_v2@@YAPEADPEBDH@Z","symbol_ids":["?sqlite3_win32_mbcs_to_utf8_v2@@YAPEADPEBDH@Z","?sqlite3_win32_utf8_to_mbcs_v2@@YAPEADPEBDH@Z"]}
 {"@id":"BrQueryBrokeredEvents2","symbol_ids":["BrQueryBrokeredEvents2"]}

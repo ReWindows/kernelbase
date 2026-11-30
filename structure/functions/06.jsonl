@@ -43,6 +43,7 @@
 {"@id":"SetPrinterDataW","symbol_ids":["SetPrinterDataW"]}
 {"@id":"SetupDiGetClassPropertyKeys","symbol_ids":["SetupDiGetClassPropertyKeys"]}
 {"@id":"SetupDiOpenDeviceInterfaceRegKey","symbol_ids":["SetupDiOpenDeviceInterfaceRegKey"]}
+{"@id":"ShellHandwritingDelegateInput","symbol_ids":["ShellHandwritingDelegateInput"]}
 {"@id":"SignalObjectAndWait","symbol_ids":["SignalObjectAndWait"]}
 {"@id":"SpInfGetField","symbol_ids":["SpInfGetField"]}
 {"@id":"SqmEndSessionEx","symbol_ids":["SqmEndSessionEx"]}

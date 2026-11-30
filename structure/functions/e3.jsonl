@@ -29,7 +29,6 @@
 {"@id":"DrawShadowTextEx","symbol_ids":["DrawShadowTextEx"]}
 {"@id":"EfsUtilIsSmartcardProvider","symbol_ids":["EfsUtilIsSmartcardProvider"]}
 {"@id":"ExistsExtKey","symbol_ids":["ExistsExtKey"]}
-{"@id":"Feature_PackagedCreateProcess__private_IsEnabledPreCheck","symbol_ids":["Feature_PackagedCreateProcess__private_IsEnabledPreCheck"]}
 {"@id":"FindNextUrlCacheGroup","symbol_ids":["FindNextUrlCacheGroup"]}
 {"@id":"FreeInstallFeaturesResult","symbol_ids":["FreeInstallFeaturesResult"]}
 {"@id":"FwStringPrefixConcat","symbol_ids":["FwStringPrefixConcat"]}

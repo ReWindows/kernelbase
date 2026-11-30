@@ -22,7 +22,7 @@
 {"@id":"GetExtensionProgIds","symbol_ids":["GetExtensionProgIds"]}
 {"@id":"GetFileAttributesExFromAppW","symbol_ids":["GetFileAttributesExFromAppW"]}
 {"@id":"GetIdForPackageDependencyContext","symbol_ids":["GetIdForPackageDependencyContext"]}
-{"@id":"GetManagementAppHyperlink","symbol_ids":["GetManagementAppHyperlink","RegisterDeviceDualEnrollMmpcUsingAADDeviceCredentials"]}
+{"@id":"GetManagementAppHyperlink","symbol_ids":["GetManagementAppHyperlink"]}
 {"@id":"GetOverlappedResult_Win7","symbol_ids":["GetOverlappedResult_Win7"]}
 {"@id":"GetPrinterDataExW","symbol_ids":["GetPrinterDataExW"]}
 {"@id":"GetStringTableEntry","symbol_ids":["GetStringTableEntry"]}

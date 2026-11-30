@@ -59,6 +59,7 @@
 {"@id":"SamLookupNamesInDomain","symbol_ids":["SamLookupNamesInDomain","SamLookupNamesInDomain2","SamOfflineLookupNamesInDomain"]}
 {"@id":"SampChangeAliasAccountName","symbol_ids":["SampChangeAliasAccountName","SampChangeGroupAccountName","SampDsChangePasswordUser"]}
 {"@id":"SearchPathA","symbol_ids":["SearchPathA"]}
+{"@id":"ShellHandwritingUndelegateInput","symbol_ids":["ShellHandwritingUndelegateInput"]}
 {"@id":"SqmAddExtensionClsid","symbol_ids":["SqmAddExtensionClsid"]}
 {"@id":"SruUpdateStats","symbol_ids":["SruUpdateStats"]}
 {"@id":"VidCloneTemplateDestroyDetached","symbol_ids":["VidCloneTemplateDestroyDetached"]}

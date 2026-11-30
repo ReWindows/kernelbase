@@ -46,6 +46,7 @@
 {"@id":"ResetWriteWatch","symbol_ids":["ResetWriteWatch"]}
 {"@id":"SaslIdentifyPackageA","symbol_ids":["SaslIdentifyPackageA"]}
 {"@id":"SetAtlasingHints","symbol_ids":["SetAtlasingHints"]}
+{"@id":"ShellHandwritingHandleDelegatedInput","symbol_ids":["ShellHandwritingHandleDelegatedInput"]}
 {"@id":"SleepstudyHelperDestroyLibrary","symbol_ids":["SleepstudyHelperDestroyLibrary"]}
 {"@id":"StringStartsWith","symbol_ids":["StringStartsWith"]}
 {"@id":"SysNotifyStartServer","symbol_ids":["SysNotifyStartServer"]}
