@@ -10,7 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1233064,"/size":456,"@id":"AppXLookupPerMachineValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1395552,"/size":31,"@id":"AvCreateTaskIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611040,"/size":7,"@id":"BrSetBrokeredAppStateName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607264,"/size":7,"@id":"CM_Get_Device_ID_ListW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680032,"/size":7,"@id":"CM_Get_First_Log_Conf#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1454240,"/size":29,"@id":"CreatePen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1416736,"/size":48,"@id":"DeviceCredentialMgrCheckIfUserSessionIsRequired"}

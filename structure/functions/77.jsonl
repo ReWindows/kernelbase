@@ -10,7 +10,6 @@
 {"@id":"AppXLookupPerMachineValue","symbol_ids":["AppXLookupPerMachineValue"]}
 {"@id":"AvCreateTaskIndex","symbol_ids":["AvCreateTaskIndex"]}
 {"@id":"BrSetBrokeredAppStateName","symbol_ids":["BrSetBrokeredAppStateName"]}
-{"@id":"CM_Get_Device_ID_ListW","symbol_ids":["CM_Get_Device_ID_ListW"]}
 {"@id":"CM_Get_First_Log_Conf#1","symbol_ids":["CM_Get_First_Log_Conf"]}
 {"@id":"CreatePen","symbol_ids":["CreatePen"]}
 {"@id":"DeviceCredentialMgrCheckIfUserSessionIsRequired","symbol_ids":["DeviceCredentialMgrCheckIfUserSessionIsRequired","DeviceCredentialMgrHasLogonSession","NgcIsAnyContainerInVsm"]}

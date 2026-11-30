@@ -14,6 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":446220,"/size":1252,"@id":"BasepCreateProcessParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610752,"/size":7,"@id":"BrDeleteBrokerInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1399168,"/size":7,"@id":"CAGetCertTypeExtensions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607264,"/size":7,"@id":"CMP_Get_Device_ID_List"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1408592,"/size":29,"@id":"CertFindCTLInStore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1518736,"/size":31,"@id":"CoInternetCanonicalizeIUriEdge"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689440,"/size":7,"@id":"CoInternetIsFeatureEnabledForUrl"}

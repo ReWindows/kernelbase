@@ -14,6 +14,7 @@
 {"@id":"BasepCreateProcessParameters","symbol_ids":["BasepCreateProcessParameters"]}
 {"@id":"BrDeleteBrokerInstance","symbol_ids":["BrDeleteBrokerInstance","BrInitializeBrokerInstance"]}
 {"@id":"CAGetCertTypeExtensions","symbol_ids":["CAGetCertTypeExtensions"]}
+{"@id":"CMP_Get_Device_ID_List","symbol_ids":["CMP_Get_Device_ID_List","CM_Get_Device_ID_ListW"]}
 {"@id":"CertFindCTLInStore","symbol_ids":["CertFindCTLInStore"]}
 {"@id":"CoInternetCanonicalizeIUriEdge","symbol_ids":["CoInternetCanonicalizeIUriEdge"]}
 {"@id":"CoInternetIsFeatureEnabledForUrl","symbol_ids":["CoInternetIsFeatureEnabledForUrl"]}

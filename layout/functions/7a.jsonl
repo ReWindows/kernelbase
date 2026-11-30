@@ -11,6 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":776688,"/size":104,"@id":"?wil_details_RecordFeatureUsageReporting@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1474960,"/size":29,"@id":"ASN1ztcharstring_cmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680624,"/size":7,"@id":"AfpAdminServerSetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607296,"/size":7,"@id":"CMP_Get_Device_ID_List_Size"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612640,"/size":7,"@id":"CM_Get_Device_Interface_List_ExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609504,"/size":4,"@id":"ClassicGetSystemMetrics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1402864,"/size":32,"@id":"ClusterRegSetValue"}
