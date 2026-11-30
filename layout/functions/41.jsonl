@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":474080,"/size":60,"@id":"GetCurrentPackageApplicationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510084,"/size":92,"@id":"IsBasepNotifyLoadStringResourcePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712320,"/size":68,"@id":"MinSortIsDefinedString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514544,"/size":10,"@id":"NetIsServiceAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514560,"/size":10,"@id":"NetIsServiceAccount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704188,"/size":144,"@id":"NlsCreateDataFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498980,"/size":12,"@id":"NtTerminateProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463200,"/size":176,"@id":"ReadFileScatter"}

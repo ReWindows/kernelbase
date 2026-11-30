@@ -9,11 +9,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":124972,"/size":48,"@id":"IsTransientLcid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694064,"/size":324,"@id":"LoadCodePageAsDLL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389188,"/size":92,"@id":"MapSAToRpcSA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514976,"/size":3,"@id":"Netbios"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846080,"/size":14,"@id":"PropVariantToBooleanVectorAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515008,"/size":3,"@id":"Netbios"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846368,"/size":14,"@id":"PropVariantToBooleanVectorAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439952,"/size":192,"@id":"QueueUserAPC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461680,"/size":64,"@id":"RegisterGPNotificationInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850336,"/size":12,"@id":"ToplScheduleMerge"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850432,"/size":12,"@id":"ToplScheduleMerge"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524410,"/size":32,"@id":"TransactNamedPipe$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516448,"/size":15,"@id":"WebQueryHttpRequestOption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509504,"/size":32,"@id":"__imp_load_CheckAppXPackageBreakaway"}
