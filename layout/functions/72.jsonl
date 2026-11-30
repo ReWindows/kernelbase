@@ -1,20 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":341552,"/size":192,"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341664,"/size":192,"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128440,"/size":104,"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761388,"/size":148,"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761500,"/size":148,"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48036,"/size":1501,"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747972,"/size":60,"@id":"?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521498,"/size":211,"@id":"BasepCopyFileExW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440800,"/size":96,"@id":"CheckTokenCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842912,"/size":32,"@id":"DrawGadgetTree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495248,"/size":376,"@id":"FindFirstFileExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748084,"/size":60,"@id":"?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521610,"/size":211,"@id":"BasepCopyFileExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440912,"/size":96,"@id":"CheckTokenCapability"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842960,"/size":32,"@id":"DrawGadgetTree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495360,"/size":376,"@id":"FindFirstFileExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23952,"/size":156,"@id":"GetAppDataFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94608,"/size":152,"@id":"GetDeviceDriverBaseNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101664,"/size":1104,"@id":"GetLongPathNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509300,"/size":92,"@id":"IsCheckAppXPackageBreakawayPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447680,"/size":80,"@id":"PrefetchVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844976,"/size":22,"@id":"ShellEnableFriendlyUI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663856,"/size":720,"@id":"UrlFixupW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840152,"/size":56,"@id":"Wow64pNtCreateKeyInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761292,"/size":45,"@id":"`anonymous namespace'::CleanupContextForChildProcess#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721158,"/size":36,"@id":"doexit$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350800,"/size":48,"@id":"lstrlen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509412,"/size":92,"@id":"IsCheckAppXPackageBreakawayPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447792,"/size":80,"@id":"PrefetchVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844992,"/size":22,"@id":"ShellEnableFriendlyUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663968,"/size":720,"@id":"UrlFixupW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840264,"/size":56,"@id":"Wow64pNtCreateKeyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761404,"/size":45,"@id":"`anonymous namespace'::CleanupContextForChildProcess#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721270,"/size":36,"@id":"doexit$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350912,"/size":48,"@id":"lstrlen"}

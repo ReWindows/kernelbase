@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":66864,"/size":136,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61464,"/size":388,"@id":"?GetUserProfileFolderPath@@YAJW4PROFILE_FOLDER_ID@@PEBGPEAG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51940,"/size":76,"@id":"?VerifyPackageFamilyName@Internal@ARI@@YAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461056,"/size":320,"@id":"FindFirstChangeNotificationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461168,"/size":320,"@id":"FindFirstChangeNotificationW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57952,"/size":208,"@id":"GetPackageFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460736,"/size":80,"@id":"ObjectCloseAuditAlarmW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450512,"/size":80,"@id":"PathCanonicalizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728592,"/size":304,"@id":"PathCommonPrefixA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188704,"/size":400,"@id":"RegCloseKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718160,"/size":560,"@id":"WriteConsoleOutputInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460848,"/size":80,"@id":"ObjectCloseAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450624,"/size":80,"@id":"PathCanonicalizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728704,"/size":304,"@id":"PathCommonPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188816,"/size":400,"@id":"RegCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718272,"/size":560,"@id":"WriteConsoleOutputInternal"}
