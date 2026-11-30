@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 10 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 9 member(s).
 namespace tip2::details {
 class TipRegistryEnrichedAggregateResultsStorage {
 public:
@@ -25,16 +25,13 @@ public:
     ~TipRegistryEnrichedAggregateResultsStorage();
 private:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?DeleteHourBin@TipRegistryEnrichedAggregateResultsStorage@details@tip2@@AEBAJPEAUHKEY__@@I@Z
-    long DeleteHourBin(HKEY__*, unsigned int) const;
+    // Symbol: ?DeleteHourBin@TipRegistryEnrichedAggregateResultsStorage@details@tip2@@AEBAJI@Z
+    long DeleteHourBin(unsigned int) const;
     // Category: Method | Source: PDB Internal
-    // Symbol: ?EnumerateHourBins@TipRegistryEnrichedAggregateResultsStorage@details@tip2@@AEBAJPEAUHKEY__@@AEAV?$vector_nothrow@I@3@@Z
-    long EnumerateHourBins(HKEY__*, WindissectOpaque &) const;
+    // Symbol: ?EnumerateHourBins@TipRegistryEnrichedAggregateResultsStorage@details@tip2@@AEBAJAEAV?$vector_nothrow@I@3@@Z
+    long EnumerateHourBins(WindissectOpaque &) const;
     // Category: Method | Source: PDB Internal
-    // Symbol: ?MergeAndSaveHourBin@TipRegistryEnrichedAggregateResultsStorage@details@tip2@@AEBAJPEAUHKEY__@@IAEBV?$vector_nothrow@UEnrichedAggregateReport@details@tip2@@@3@_K2@Z
-    long MergeAndSaveHourBin(HKEY__*, unsigned int, WindissectOpaque const &, uint64_t, uint64_t) const;
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?WriteHourBin@TipRegistryEnrichedAggregateResultsStorage@details@tip2@@AEBAJPEAUHKEY__@@PEBGAEBV?$vector_nothrow@E@3@@Z
-    long WriteHourBin(HKEY__*, unsigned short const *, WindissectOpaque const &) const;
+    // Symbol: ?MergeAndSaveHourBin@TipRegistryEnrichedAggregateResultsStorage@details@tip2@@AEBAJIAEBV?$vector_nothrow@UEnrichedAggregateReport@details@tip2@@@3@_K1@Z
+    long MergeAndSaveHourBin(unsigned int, WindissectOpaque const &, uint64_t, uint64_t) const;
 };
 } // namespace tip2::details

@@ -23,6 +23,6 @@
 {"@id":"PsmGetApplicationNameFromKey","symbol_ids":["PsmGetApplicationNameFromKey"]}
 {"@id":"PsmGetPackageFullNameFromKey","symbol_ids":["PsmGetPackageFullNameFromKey"]}
 {"@id":"RegCreateKeyExInternalW","symbol_ids":["RegCreateKeyExInternalW"]}
-{"@id":"SHGetInstanceExplorer","symbol_ids":["SHGetInstanceExplorer","WMCreateEditor","WMCreateProfileManager","WMCreateReaderPriv"]}
+{"@id":"SHGetInstanceExplorer","symbol_ids":["SHGetInstanceExplorer","WMCreateEditor","WMCreateIndexer","WMCreateProfileManager","WMCreateReaderPriv","WMCreateWriterFileSink","WMCreateWriterNetworkSink"]}
 {"@id":"SetWaitableTimer","symbol_ids":["SetWaitableTimer"]}
 {"@id":"_tlgCreate1Sz_wchar_t","symbol_ids":["_tlgCreate1Sz_wchar_t"]}
