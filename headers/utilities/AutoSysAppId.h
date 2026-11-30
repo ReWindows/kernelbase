@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 3 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 4 member(s).
 namespace ARI::ProcessToken {
 class AutoSysAppId {
 public:
@@ -14,5 +14,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?OpenProcessIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z
     long OpenProcessIfPackaged(void *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1AutoSysAppId@ProcessToken@ARI@@QEAA@XZ
+    ~AutoSysAppId();
 };
 } // namespace ARI::ProcessToken
