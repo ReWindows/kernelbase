@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":693232,"/size":336,"@id":"GetMBCompSB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472320,"/size":112,"@id":"GetPackageApplicationPropertyString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128892,"/size":68,"@id":"IsDefaultVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847760,"/size":12,"@id":"IsFolderPrivateForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847840,"/size":12,"@id":"IsFolderPrivateForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657968,"/size":144,"@id":"SHRegDeleteEmptyUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850704,"/size":14,"@id":"StrCpyNW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509632,"/size":32,"@id":"ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850736,"/size":14,"@id":"StrCpyNW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509600,"/size":32,"@id":"ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime"}

@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":768380,"/size":304,"@id":"?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768960,"/size":104,"@id":"?PeekAndCloseDirectoryHandle@FindDataStack@@QEAAHPEAPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216960,"/size":259,"@id":"?_SetStr@ShStrW@@AEAAJPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844944,"/size":14,"@id":"AppCache_BrowserQuota_GetAppCacheUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845424,"/size":14,"@id":"AppCache_BrowserQuota_GetAppCacheUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":788516,"/size":276,"@id":"BasepTrackDataFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418048,"/size":96,"@id":"ClassesEnumTableInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81088,"/size":112,"@id":"CompareStringOrdinal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852448,"/size":25,"@id":"ConvertVariantTimeToFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852416,"/size":25,"@id":"ConvertVariantTimeToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844624,"/size":32,"@id":"CoreUICallCreateEndpointHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519968,"/size":34,"@id":"FindNextFileW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451392,"/size":48,"@id":"GetEnabledXStateFeatures"}
@@ -18,8 +18,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":193232,"/size":48,"@id":"OpenThreadToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":737712,"/size":32,"@id":"RegDeleteKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":811280,"/size":176,"@id":"SetDynamicTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517184,"/size":6,"@id":"StdTimeZoneInfoFromRen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517152,"/size":6,"@id":"StdTimeZoneInfoFromRen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486176,"/size":136,"@id":"StmReserve"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351040,"/size":116,"@id":"StrRChrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517776,"/size":15,"@id":"WSCSetApplicationCategory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517792,"/size":15,"@id":"WSCSetApplicationCategory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506800,"/size":32,"@id":"__imp_load_DsCrackNamesWWorker"}
