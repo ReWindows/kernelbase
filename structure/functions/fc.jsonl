@@ -11,6 +11,7 @@
 {"@id":"GetPublisherCacheFolder","symbol_ids":["GetPublisherCacheFolder"]}
 {"@id":"LeaveCriticalPolicySectionInternal","symbol_ids":["LeaveCriticalPolicySectionInternal"]}
 {"@id":"LocalBaseRegQueryValue","symbol_ids":["LocalBaseRegQueryValue"]}
+{"@id":"OpenJapaneseCalendarKey","symbol_ids":["OpenJapaneseCalendarKey"]}
 {"@id":"PeekNamedPipe$filt$0","symbol_ids":["PeekNamedPipe$filt$0"]}
 {"@id":"PsmCreateKey","symbol_ids":["PsmCreateKey"]}
 {"@id":"PssWalkMarkerGetPosition","symbol_ids":["PssWalkMarkerGetPosition","PssWalkMarkerTell"]}
