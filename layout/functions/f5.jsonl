@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5884,"/size":1012,"@id":"?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850768,"/size":25,"@id":"CanBrokerForceForeground"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850704,"/size":25,"@id":"CanBrokerForceForeground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431424,"/size":96,"@id":"CheckTokenMembershipEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417024,"/size":44,"@id":"EnumResourceNamesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293168,"/size":112,"@id":"FlsSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770096,"/size":32,"@id":"GetPackageApplicationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843008,"/size":32,"@id":"GetServerForPMP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852368,"/size":25,"@id":"IsUrlCacheEntryExpiredA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770080,"/size":32,"@id":"GetPackageApplicationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843040,"/size":32,"@id":"GetServerForPMP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852320,"/size":25,"@id":"IsUrlCacheEntryExpiredA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453104,"/size":112,"@id":"SetSecurityAccessMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422464,"/size":80,"@id":"UnregisterWaitEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505248,"/size":32,"@id":"__imp_load_GetGPOListInternalWWorker"}

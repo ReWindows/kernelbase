@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":446944,"/size":288,"@id":"BasepCopyGetChunkInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412132,"/size":432,"@id":"CopyOffloadUpdateCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184728,"/size":64,"@id":"CreateLocaleHashNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707284,"/size":76,"@id":"CreateTransientParentChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707268,"/size":76,"@id":"CreateTransientParentChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523969,"/size":42,"@id":"DeleteFiber$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646412,"/size":348,"@id":"GetDirOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645888,"/size":112,"@id":"HasPolicyForegroundProcessingCompletedInternal"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":670768,"/size":144,"@id":"SHRegCreateUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374640,"/size":176,"@id":"SetThreadErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346064,"/size":96,"@id":"SizeofResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708616,"/size":220,"@id":"TestNameForScriptAndRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708600,"/size":220,"@id":"TestNameForScriptAndRegion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460512,"/size":36,"@id":"ULongMult"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676928,"/size":400,"@id":"UrlCompareW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510672,"/size":32,"@id":"__imp_load_RaiseInvalid16BitExeError"}
