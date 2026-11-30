@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":927996,"/size":192,"@id":"?GetIsDevelopmentMode@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299200,"/size":484,"@id":"AppXPreCreationExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536480,"/size":16,"@id":"AreDvdCodecsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238432,"/size":64,"@id":"ChrCmpIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459920,"/size":176,"@id":"DuplicateStateContainerHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437840,"/size":12,"@id":"GetAcceptLanguagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536768,"/size":6,"@id":"HBA_FreeLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566232,"/size":84,"@id":"IsBasepCopyEncryptionPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234624,"/size":536,"@id":"LCIDToLocaleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539664,"/size":16,"@id":"LegacyTimezoneInformationToTimezoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528924,"/size":456,"@id":"OpenExtendedLocaleKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742848,"/size":264,"@id":"QueryFullProcessImageNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":869200,"/size":64,"@id":"RegKrnGetAppKeyEventAddressInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772144,"/size":32,"@id":"StrCpyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571808,"/size":32,"@id":"ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreate"}

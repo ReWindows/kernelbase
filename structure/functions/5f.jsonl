@@ -1,0 +1,15 @@
+{"@id":"CoInternetCreateSecurityManager","symbol_ids":["CoInternetCreateSecurityManager","CoInternetGetSecurityUrl","CoInternetGetSecurityUrlEx","CoreUICreateEx","CreateDirect3D11DeviceFromDXGIDevice","CreateDirect3D11SurfaceFromDXGISurface","CreateDispatcherQueueController","D3D12GetDebugInterface","GetIUriPriv","GetIUriPriv2","MFCreateVideoOTA","MFCreateVideoSampleAllocator","MFCreateVideoSampleFromSurface","MQCreateCursor","MimeOleCreateMessage","MsgBufferShare","SHCreateThreadRef","WSDAddFirewallCheck","WSDCreateDiscoveryProvider","WSDCreateDiscoveryPublisher"]}
+{"@id":"GetFullPathNameW","symbol_ids":["GetFullPathNameW"]}
+{"@id":"GetMunResourceModuleForEnumIfExist","symbol_ids":["GetMunResourceModuleForEnumIfExist"]}
+{"@id":"GetPackageResourcesContext","symbol_ids":["GetPackageResourcesContext"]}
+{"@id":"GetPackageStatus","symbol_ids":["GetPackageStatus"]}
+{"@id":"InitializeSynchronizationBarrier","symbol_ids":["InitializeSynchronizationBarrier"]}
+{"@id":"LocalOpenClassesRoot","symbol_ids":["LocalOpenClassesRoot"]}
+{"@id":"OpenStateAtom","symbol_ids":["OpenStateAtom"]}
+{"@id":"PathFindNextComponentA","symbol_ids":["PathFindNextComponentA"]}
+{"@id":"PcwDisconnectCounterSet","symbol_ids":["PcwDisconnectCounterSet"]}
+{"@id":"ReadFileEx","symbol_ids":["ReadFileEx"]}
+{"@id":"RegGetValueW","symbol_ids":["RegGetValueW"]}
+{"@id":"SetThreadInformation","symbol_ids":["SetThreadInformation"]}
+{"@id":"SetThreadpoolStackInformation","symbol_ids":["SetThreadpoolStackInformation"]}
+{"@id":"UrlCombineA#1","symbol_ids":["UrlCombineA"]}

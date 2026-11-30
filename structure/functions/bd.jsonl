@@ -1,0 +1,14 @@
+{"@id":"<lambda_c8292840f99a104fdc9a675079ad7949>::operator()","symbol_ids":["<lambda_c8292840f99a104fdc9a675079ad7949>::operator()"]}
+{"@id":"??1?$AutoPtrRtlHeap@E@@QEAA@XZ","symbol_ids":["??1?$AutoPtrRtlHeap@E@@QEAA@XZ"]}
+{"@id":"?FInternalParseHttpDate@@YAHPEAU_FILETIME@@PEAU_SYSTEMTIME@@PEBD@Z","symbol_ids":["?FInternalParseHttpDate@@YAHPEAU_FILETIME@@PEAU_SYSTEMTIME@@PEBD@Z","FInternalParseHttpDate"]}
+{"@id":"?GenericMapFree@?$GenericMap@PEBGPEBG@Common@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z","symbol_ids":["?GenericMapFree@?$GenericMap@PEBGPEBG@Common@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z"]}
+{"@id":"BasepFindPrefixAlias","symbol_ids":["BasepFindPrefixAlias"]}
+{"@id":"FreeP3PObject","symbol_ids":["FreeP3PObject","GetP3PPolicy","GetP3PRequestStatus","MapResourceToPolicy"]}
+{"@id":"IsCharDigitW","symbol_ids":["IsCharDigitW"]}
+{"@id":"PathCchStripToRoot","symbol_ids":["PathCchStripToRoot"]}
+{"@id":"PathIsSameRootA","symbol_ids":["PathIsSameRootA"]}
+{"@id":"ReplaceFileRenameHelper","symbol_ids":["ReplaceFileRenameHelper"]}
+{"@id":"SetupAnsiOemCodeHashNodes","symbol_ids":["SetupAnsiOemCodeHashNodes"]}
+{"@id":"StrCmpNIA","symbol_ids":["StrCmpNIA"]}
+{"@id":"SubscribeEdpEnabledStateChange","symbol_ids":["SubscribeEdpEnabledStateChange"]}
+{"@id":"WaitForWerSvc","symbol_ids":["WaitForWerSvc"]}

@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":909700,"/size":128,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132408,"/size":72,"@id":"?Reset@ShStrW@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":996032,"/size":112,"@id":"AddAuditAccessAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":982412,"/size":276,"@id":"AddConsoleAliasInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1065120,"/size":15,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750864,"/size":128,"@id":"CharPrevExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806992,"/size":112,"@id":"EnumCalendarInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347436,"/size":228,"@id":"EnumStateGetNextEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494560,"/size":96,"@id":"GetVolumeNameForVolumeMountPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592120,"/size":32,"@id":"GlobalAlloc$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534152,"/size":296,"@id":"PcwpSendIoctl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46212,"/size":76,"@id":"SetTEBLangID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127824,"/size":117,"@id":"StringCopyWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10208,"/size":164,"@id":"UpdatePackageStatusForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063920,"/size":10,"@id":"VarBstrFromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45796,"/size":160,"@id":"WilInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589011,"/size":32,"@id":"`WerpAcquirePebLock'::`1'::filt$0"}

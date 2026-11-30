@@ -1,0 +1,17 @@
+{"@id":"BuildImpersonateTrusteeA","symbol_ids":["BuildImpersonateTrusteeA","BuildImpersonateTrusteeW"]}
+{"@id":"D3D11On12CreateDevice","symbol_ids":["D3D11On12CreateDevice"]}
+{"@id":"DeleteAce","symbol_ids":["DeleteAce"]}
+{"@id":"DeleteExtValue","symbol_ids":["DeleteExtValue"]}
+{"@id":"GdipBitmapApplyEffect","symbol_ids":["GdipBitmapApplyEffect","GdipCreateFont"]}
+{"@id":"GetNLSVersionHelper","symbol_ids":["GetNLSVersionHelper"]}
+{"@id":"GetPackageFamilyNameFromToken","symbol_ids":["GetPackageFamilyNameFromToken"]}
+{"@id":"GetWsChangesInternal","symbol_ids":["GetWsChangesInternal"]}
+{"@id":"OpenStateExplicitForUserSidString","symbol_ids":["OpenStateExplicitForUserSidString"]}
+{"@id":"PsspDefaultProcessHeapAllocRoutine","symbol_ids":["PsspDefaultProcessHeapAllocRoutine"]}
+{"@id":"StringCchCopyW","symbol_ids":["StringCchCopyW"]}
+{"@id":"WSAEnumNetworkEvents","symbol_ids":["WSAEnumNetworkEvents"]}
+{"@id":"Wow64SetThreadDefaultGuestMachine","symbol_ids":["Wow64SetThreadDefaultGuestMachine"]}
+{"@id":"WriteFileEx","symbol_ids":["WriteFileEx"]}
+{"@id":"_ExtractVersionResource16W","symbol_ids":["_ExtractVersionResource16W"]}
+{"@id":"_local_unwind","symbol_ids":["_local_unwind"]}
+{"@id":"wnsprintfA","symbol_ids":["wnsprintfA"]}

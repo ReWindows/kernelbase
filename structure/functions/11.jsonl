@@ -1,0 +1,17 @@
+{"@id":"<lambda_de60afcaebfad0251941b14b9f500853>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_de60afcaebfad0251941b14b9f500853>::<lambda_invoker_cdecl>"]}
+{"@id":"?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z","symbol_ids":["?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z"]}
+{"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@ByteBuffer@Common@@QEAAJK@Z","Common::ByteBuffer::SetLength"]}
+{"@id":"AppXGetApplicationData","symbol_ids":["AppXGetApplicationData"]}
+{"@id":"BasepCopyAdjustChunkSize","symbol_ids":["BasepCopyAdjustChunkSize"]}
+{"@id":"CreateFileDowngrade_Win7","symbol_ids":["CreateFileDowngrade_Win7"]}
+{"@id":"DbgPrintf","symbol_ids":["DbgPrintf","NlaAnd","NlaOr"]}
+{"@id":"DeriveCapabilitySidsFromName","symbol_ids":["DeriveCapabilitySidsFromName"]}
+{"@id":"EnumStateSetLimits","symbol_ids":["EnumStateSetLimits"]}
+{"@id":"GetStagedPackageOrigin","symbol_ids":["GetStagedPackageOrigin"]}
+{"@id":"GlobalFree","symbol_ids":["GlobalFree"]}
+{"@id":"I_RpcFree","symbol_ids":["I_RpcFree","I_RpcLogEvent","RpcSsDestroyClientContext"]}
+{"@id":"LoadPackagedLibrary","symbol_ids":["LoadPackagedLibrary"]}
+{"@id":"MapViewOfFileEx","symbol_ids":["MapViewOfFileEx"]}
+{"@id":"SHGetDriveMedia","symbol_ids":["SHGetDriveMedia"]}
+{"@id":"TerminateEnclave","symbol_ids":["TerminateEnclave"]}
+{"@id":"__imp_load_RefreshPolicyInternalWorker","symbol_ids":["__imp_load_RefreshPolicyInternalWorker"]}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":248508,"/size":198,"@id":"?AppendPath@Common@@YAJPEBG0PEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":972204,"/size":300,"@id":"?WerpAddDumpCollectionToPEB@@YAJPEAU_WER_DUMP_COLLECTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238004,"/size":153,"@id":"?WerpCheckOkToRegister@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307448,"/size":205,"@id":"?wil_details_RecordUsageInPropertyCache@@YA?AUwil_details_RecordUsageResult@@PEATwil_details_FeaturePropertyCache@@W4wil_details_ServiceReportingKind@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489108,"/size":76,"@id":"BasepIsCurDirAllowedForPlainExeNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335364,"/size":284,"@id":"BuildRootKeyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346700,"/size":104,"@id":"EnumStateClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033164,"/size":140,"@id":"FindSymbolicLinkEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376720,"/size":96,"@id":"LoadLibraryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341524,"/size":316,"@id":"OpenCombinedClassesRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":993972,"/size":184,"@id":"WriteConsoleInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855920,"/size":52,"@id":"wprintf"}

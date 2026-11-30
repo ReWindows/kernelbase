@@ -1,0 +1,12 @@
+{"@id":"??$StringContains@GPEBD@ReservedForLocalUse@@YA_NPEBDG@Z","symbol_ids":["??$StringContains@GPEBD@ReservedForLocalUse@@YA_NPEBDG@Z"]}
+{"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z","symbol_ids":["?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"]}
+{"@id":"?PackageFullNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z","symbol_ids":["?PackageFullNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z"]}
+{"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z","symbol_ids":["?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z","StringCchCopyExA"]}
+{"@id":"AttachConsole","symbol_ids":["AttachConsole"]}
+{"@id":"CommitStateAtom","symbol_ids":["CommitStateAtom"]}
+{"@id":"LoadResource","symbol_ids":["LoadResource"]}
+{"@id":"PathFileExistsW","symbol_ids":["PathFileExistsW"]}
+{"@id":"TelGetNumericPolicy","symbol_ids":["TelGetNumericPolicy"]}
+{"@id":"VerpCheckBlock32","symbol_ids":["VerpCheckBlock32"]}
+{"@id":"_TlgKeywordOn","symbol_ids":["_TlgKeywordOn"]}
+{"@id":"glCheckFramebufferStatus","symbol_ids":["glCheckFramebufferStatus"]}

@@ -1,0 +1,10 @@
+{"@id":"?GetSubfolderPath@StateSpace@@AEAAJPEAUBucketRootPath@1@PEBGIPEAGPEAI@Z","symbol_ids":["?GetSubfolderPath@StateSpace@@AEAAJPEAUBucketRootPath@1@PEBGIPEAGPEAI@Z"]}
+{"@id":"?ParseApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z","symbol_ids":["?ParseApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z","ARI::Identity::Convert<unsigned short,unsigned short *,unsigned short const *,PACKAGE_ID>::ParseApplicationUserModelId"]}
+{"@id":"CDLocateCSystem","symbol_ids":["CDLocateCSystem"]}
+{"@id":"CloseStateLock","symbol_ids":["CloseStateLock"]}
+{"@id":"DeleteVolumeNameForRoot","symbol_ids":["DeleteVolumeNameForRoot"]}
+{"@id":"EnumResourceTypesInternal","symbol_ids":["EnumResourceTypesInternal"]}
+{"@id":"GetFileVersionInfoExA","symbol_ids":["GetFileVersionInfoExA"]}
+{"@id":"MoveFileWithProgressW","symbol_ids":["MoveFileWithProgressW"]}
+{"@id":"PathUnExpandEnvStringsA","symbol_ids":["PathUnExpandEnvStringsA"]}
+{"@id":"StateObjectListClear","symbol_ids":["StateObjectListClear"]}

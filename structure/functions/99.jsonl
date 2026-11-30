@@ -1,0 +1,12 @@
+{"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z","symbol_ids":["?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z"]}
+{"@id":"?Unsubscribe@StateChangeNotification@@QEAAJXZ","symbol_ids":["?Unsubscribe@StateChangeNotification@@QEAAJXZ","StateChangeNotification::Unsubscribe"]}
+{"@id":"AcquireIAMKey","symbol_ids":["AcquireIAMKey"]}
+{"@id":"BaseGetConsoleReference","symbol_ids":["BaseGetConsoleReference"]}
+{"@id":"GetConsoleAliasesLengthInternal","symbol_ids":["GetConsoleAliasesLengthInternal"]}
+{"@id":"OpenState","symbol_ids":["OpenState"]}
+{"@id":"SetTwoDigitYearInfo","symbol_ids":["SetTwoDigitYearInfo"]}
+{"@id":"SwitchedCloseHandleRaiseUMException_Current","symbol_ids":["SwitchedCloseHandleRaiseUMException_Current"]}
+{"@id":"TlsSetValue","symbol_ids":["TlsSetValue"]}
+{"@id":"WaitCommEvent","symbol_ids":["WaitCommEvent"]}
+{"@id":"__imp_load_BaseReadAppCompatDataForProcessWorker","symbol_ids":["__imp_load_BaseReadAppCompatDataForProcessWorker"]}
+{"@id":"__imp_load_EfsClientEncryptFileEx","symbol_ids":["__imp_load_EfsClientEncryptFileEx"]}

@@ -1,0 +1,22 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":1057872,"/size":48,"@id":"?EfsDllDplAppKeyCachingFeatureEnabled@@YAHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930932,"/size":36,"@id":"?IsDirectoryReparsePointOpaque@Common@@YA_NAEBU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132180,"/size":220,"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423280,"/size":288,"@id":"ConvertThreadToFiber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400608,"/size":432,"@id":"GetModuleFileNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1010912,"/size":384,"@id":"GetNamedPipeHandleStateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445600,"/size":224,"@id":"GetStartupInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48152,"/size":160,"@id":"InitExeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507204,"/size":28,"@id":"IsNeutralLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535184,"/size":576,"@id":"IsWellKnownSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1053648,"/size":56,"@id":"LocalBaseRegQueryMultipleValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":906200,"/size":215,"@id":"LogRuntimePackageFamilyRegistryCorruptCannotRepair"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537744,"/size":31,"@id":"LsFetchAppendToCurrentSubline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":958844,"/size":108,"@id":"McTemplateU0qj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402288,"/size":160,"@id":"MulDiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853564,"/size":778,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540512,"/size":52,"@id":"PathAddBackslashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547408,"/size":48,"@id":"PerfpAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487120,"/size":40,"@id":"SetSecurityDescriptorGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348556,"/size":88,"@id":"StateObjectListFind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573247,"/size":18,"@id":"__imp_load_TermsrvGetPreSetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575728,"/size":60,"@id":"wil::details::lambda_call<<lambda_d1106da00fa25cd413d292f09a85d13e> >::~lambda_call<<lambda_d1106da00fa25cd413d292f09a85d13e> >"}

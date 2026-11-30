@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":917592,"/size":848,"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307044,"/size":88,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245104,"/size":84,"@id":"GetGeoInfoFromGeoId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400416,"/size":192,"@id":"GetModuleInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469792,"/size":132,"@id":"GetNumberFormatEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497672,"/size":216,"@id":"GetRegionName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1029040,"/size":240,"@id":"MapViewOfFile3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424480,"/size":352,"@id":"MapViewOfFileExNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852720,"/size":64,"@id":"QueryThreadpoolStackInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":872176,"/size":112,"@id":"RegDeleteTreeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1065872,"/size":19,"@id":"SHBindToParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":985312,"/size":176,"@id":"SetConsoleNumberOfCommandsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771792,"/size":128,"@id":"StrCatChainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":917232,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":977016,"/size":336,"@id":"WerpGetRestartCommandLine"}

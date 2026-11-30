@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":42800,"/size":132,"@id":"??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179456,"/size":320,"@id":"CreateMutexW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359360,"/size":36,"@id":"GetTickCount64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862544,"/size":144,"@id":"PathRemoveBlanksA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449468,"/size":244,"@id":"QueryValueInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399840,"/size":80,"@id":"StrCmpICW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066864,"/size":20,"@id":"UrlEscapeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570281,"/size":139,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}

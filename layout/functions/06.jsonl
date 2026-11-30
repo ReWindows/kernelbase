@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":247364,"/size":569,"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0AEAVStringBuffer@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926664,"/size":352,"@id":"?ProcessorArchitectureParseStringA@Common@@YAJPEBD_KPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306228,"/size":92,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_AllowFullTrustUWP@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1048180,"/size":242,"@id":"BaseDllMapResourceIdA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754964,"/size":836,"@id":"BasepCsvCheckCopyChunkFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593399,"/size":1730,"@id":"CreateProcessInternalW$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241616,"/size":96,"@id":"GetCalendar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":984016,"/size":16,"@id":"GetConsoleAliasesLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":984464,"/size":240,"@id":"GetConsoleInputExeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67860,"/size":268,"@id":"GetCutOverTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1043424,"/size":96,"@id":"GetNumaProximityNodeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29376,"/size":48,"@id":"GetSystemDefaultLCID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162736,"/size":1088,"@id":"LocalBaseRegEnumValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":957872,"/size":96,"@id":"PcwCompleteNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1013344,"/size":299,"@id":"SignalObjectAndWait"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350200,"/size":604,"@id":"ValStateUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572048,"/size":32,"@id":"ext_ms_win_resources_languageoverlay_l1_1_0_IsLanguageOverlayBlockedByPolicy"}

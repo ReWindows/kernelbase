@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":891088,"/size":36,"@id":"??1?$unique_ptr@VStateChangeNotification@@U?$default_delete@VStateChangeNotification@@@wistd@@@wistd@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76860,"/size":140,"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10588,"/size":220,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494016,"/size":192,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355264,"/size":469,"@id":"?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42684,"/size":116,"@id":"AppModelStateManagerCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518976,"/size":340,"@id":"FindFirstChangeNotificationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108144,"/size":208,"@id":"GetPackageFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521104,"/size":96,"@id":"ObjectCloseAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558416,"/size":80,"@id":"PathCanonicalizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863456,"/size":320,"@id":"PathCommonPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174272,"/size":448,"@id":"RegCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549524,"/size":544,"@id":"WriteConsoleOutputInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536896,"/size":32,"@id":"ubrk_open"}

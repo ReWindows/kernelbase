@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14236,"/size":139,"@id":"?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250136,"/size":204,"@id":"?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38444,"/size":224,"@id":"ConsoleLaunchServerProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72564,"/size":284,"@id":"CreateSortVersionDllTableEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1058176,"/size":32,"@id":"ElfReportEventW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528720,"/size":48,"@id":"GetSecurityDescriptorRMControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":997584,"/size":144,"@id":"ObjectPrivilegeAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044960,"/size":112,"@id":"QueryIdleProcessorCycleTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":993336,"/size":504,"@id":"ReadConsoleInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47104,"/size":132,"@id":"SetConsoleMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29268,"/size":108,"@id":"SetConsoleTitleInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806628,"/size":115,"@id":"StringCopyWorkerW#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568665,"/size":18,"@id":"__imp_load_DsUnBindWWorker"}

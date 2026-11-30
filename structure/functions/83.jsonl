@@ -1,0 +1,15 @@
+{"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@wil@@CAX_NW4ReportingKind@2@_K@Z","symbol_ids":["?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@wil@@CAX_NW4ReportingKind@2@_K@Z"]}
+{"@id":"?zInternalStart@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_TlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEAAXXZ","symbol_ids":["?zInternalStart@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_TlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEAAXXZ","_TlgActivityBase<TraceLoggingThreadActivity<&g_hAppmodelRuntimeProvider,70368744177664,5,_TlgReflectorTag_Param0IsHProvider>,70368744177664,5>::zInternalStart"]}
+{"@id":"BaseDumpAppcompatCache","symbol_ids":["BaseDumpAppcompatCache"]}
+{"@id":"BasepSetProcessPriorities","symbol_ids":["BasepSetProcessPriorities"]}
+{"@id":"CharUpperBuffW","symbol_ids":["CharUpperBuffW"]}
+{"@id":"CreateDUIWrapper","symbol_ids":["CreateDUIWrapper","GetThemeHandle","HStrDup","HrSysAllocString"]}
+{"@id":"GetApplicationUserModelId","symbol_ids":["GetApplicationUserModelId"]}
+{"@id":"GetCurrencyFormatW","symbol_ids":["GetCurrencyFormatW"]}
+{"@id":"GetLengthSid","symbol_ids":["GetLengthSid"]}
+{"@id":"PcwSendStatelessNotification","symbol_ids":["PcwSendStatelessNotification"]}
+{"@id":"PcwSetQueryItemUserData","symbol_ids":["PcwSetQueryItemUserData"]}
+{"@id":"RestrictRegType","symbol_ids":["RestrictRegType"]}
+{"@id":"RpcServerUnsubscribeForNotification","symbol_ids":["RpcServerUnsubscribeForNotification"]}
+{"@id":"UnicodeOnlyLocalesAreUTF8","symbol_ids":["UnicodeOnlyLocalesAreUTF8"]}
+{"@id":"__imp_load_BaseRegDeleteKeyEx","symbol_ids":["__imp_load_BaseRegDeleteKeyEx"]}

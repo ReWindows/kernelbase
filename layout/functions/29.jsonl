@@ -1,0 +1,20 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":533120,"/size":13,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6APEAXPEAX@Z$1?RtlFreeSid@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":897200,"/size":56,"@id":"??1?$unique_ptr@$$BY0A@EUrtl_process_heap_deleter@wil@@@wistd@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":910076,"/size":216,"@id":"?LogDMRRefreshPackageInfoFailed@DependencyMiniRepository@ARI@@YAXPEBGJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96224,"/size":635,"@id":"?TryOpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":995968,"/size":64,"@id":"AddAuditAccessAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338264,"/size":504,"@id":"BaseRegNotifyClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30272,"/size":32,"@id":"EnumUILanguagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795248,"/size":48,"@id":"GetPtrCalData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443056,"/size":188,"@id":"Internal_EnumTimeFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525168,"/size":84,"@id":"IsCharAlphaNumericW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574920,"/size":84,"@id":"IsLoadAppExecutionAliasInfoExPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61852,"/size":84,"@id":"LocaleNameIsSafe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862016,"/size":80,"@id":"PathIsUNCServerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":884496,"/size":256,"@id":"PsmEqualApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561408,"/size":48,"@id":"SetProcessPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444688,"/size":80,"@id":"SetThreadDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523296,"/size":40,"@id":"SetThreadpoolThreadMinimum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1025776,"/size":656,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575300,"/size":18,"@id":"__imp_load_FreeAppExecutionAliasInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931140,"/size":146,"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"}

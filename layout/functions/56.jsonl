@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":75568,"/size":421,"@id":"?HashAndBase64EncodePackageFullName@Common@@YAJPEBGPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80560,"/size":220,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059088,"/size":32,"@id":"CGMIsAdministrator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448528,"/size":256,"@id":"CharUpperBuffA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059616,"/size":32,"@id":"CoreUICallComputeMaximumMessageSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767104,"/size":4256,"@id":"CreateDirectoryExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406208,"/size":336,"@id":"CreateEventW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587866,"/size":32,"@id":"FindResourceExW$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":983840,"/size":16,"@id":"GetConsoleAliasesLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343388,"/size":228,"@id":"LocalBaseRegSetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1019648,"/size":224,"@id":"PurgeComm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":871984,"/size":192,"@id":"RegSetKeyValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846196,"/size":116,"@id":"UTFCPInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587088,"/size":16,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536960,"/size":16,"@id":"ubrk_refreshUText"}

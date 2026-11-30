@@ -1,0 +1,14 @@
+{"@id":"GdipGetCompositingMode","symbol_ids":["GdipGetCompositingMode","GdipGetFontSize","GdipGetFontStyle","GdipGetImageEncodersSize","GdipGetImageFlags","GdipGetImageHorizontalResolution","GdipGetImageVerticalResolution","GdipGetPropertyCount","GdipGetTextContrast","GdipGetTextRenderingHint","GdipIsClipEmpty"]}
+{"@id":"GetComputerNameExW","symbol_ids":["GetComputerNameExW"]}
+{"@id":"GetRegistryValueWithFallbackW","symbol_ids":["GetRegistryValueWithFallbackW"]}
+{"@id":"GetVolumeInformationByHandleW$filt$0","symbol_ids":["GetVolumeInformationByHandleW$filt$0"]}
+{"@id":"LogRuntimeDestroyPackageFamilyRegistryError","symbol_ids":["LogRuntimeDestroyPackageFamilyRegistryError"]}
+{"@id":"PathSearchAndQualifyA","symbol_ids":["PathSearchAndQualifyA"]}
+{"@id":"PeekNamedPipe$fin$1","symbol_ids":["PeekNamedPipe$fin$1"]}
+{"@id":"PulseEvent","symbol_ids":["PulseEvent"]}
+{"@id":"QuirkIsEnabled2","symbol_ids":["QuirkIsEnabled2"]}
+{"@id":"RefreshPolicyExInternal","symbol_ids":["RefreshPolicyExInternal"]}
+{"@id":"RetrieveTimeZoneInformation","symbol_ids":["RetrieveTimeZoneInformation"]}
+{"@id":"SampGetLoopbackObjectClassId","symbol_ids":["SampGetLoopbackObjectClassId"]}
+{"@id":"StrSlash#1","symbol_ids":["StrSlash"]}
+{"@id":"WMIsContentProtected","symbol_ids":["WMIsContentProtected"]}

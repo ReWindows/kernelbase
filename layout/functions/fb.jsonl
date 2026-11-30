@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":938476,"/size":193,"@id":"<lambda_07c576da55dd6c8cd33b88a5da5c3e0d>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780808,"/size":836,"@id":"?FormUrlCombineResultA@@YAJPEBD0PEADPEAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322040,"/size":216,"@id":"?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11416,"/size":134,"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1057696,"/size":120,"@id":"BuildTrusteeWithObjectsAndSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":998704,"/size":208,"@id":"EnumResourceLanguagesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1011296,"/size":208,"@id":"GetNamedPipeInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484064,"/size":32,"@id":"GetSecurityDescriptorLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850800,"/size":292,"@id":"MinSortFindString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1064608,"/size":32,"@id":"PSPropertyBag_ReadRECTL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968324,"/size":172,"@id":"PerfpReplyNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1065312,"/size":15,"@id":"RpcRaiseException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46144,"/size":68,"@id":"SetConsoleTextAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":970956,"/size":168,"@id":"TelpReadGroupPolicySetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969748,"/size":79,"@id":"TelpReadRegistryDword"}

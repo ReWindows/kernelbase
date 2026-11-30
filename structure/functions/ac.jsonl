@@ -1,0 +1,15 @@
+{"@id":"?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEBU_GUID@@PEAX11KPEAKPEAPEAXPEAG@Z","symbol_ids":["?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEBU_GUID@@PEAX11KPEAKPEAPEAXPEAG@Z","AppContainerRegistration::CreateAppContainerKeySecurityDescriptor"]}
+{"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","symbol_ids":["?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","FormUrlCombineResultW"]}
+{"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z","symbol_ids":["?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z","AppIntegrityExtensions::GenerateListOfPackagesToValidate"]}
+{"@id":"DestroyPrivateObjectSecurity","symbol_ids":["DestroyPrivateObjectSecurity"]}
+{"@id":"DsLogEntry","symbol_ids":["DsLogEntry","NlaAddToPluginRequests","NlaAddToTypeSet","NlaComposeNetSignature","NlaDecomposeNetSignature","TracePrintfA","TracePrintfW"]}
+{"@id":"FindNextStreamW","symbol_ids":["FindNextStreamW"]}
+{"@id":"GetCalendarNameForId","symbol_ids":["GetCalendarNameForId"]}
+{"@id":"GetConsoleWindow","symbol_ids":["GetConsoleWindow"]}
+{"@id":"GetIsEdpEnabled","symbol_ids":["GetIsEdpEnabled"]}
+{"@id":"IdnToUnicode","symbol_ids":["IdnToUnicode"]}
+{"@id":"NlsConvertIntegerToString","symbol_ids":["NlsConvertIntegerToString"]}
+{"@id":"ParseApplicationUserModelIdA","symbol_ids":["ParseApplicationUserModelIdA"]}
+{"@id":"RegDeleteTreeW","symbol_ids":["RegDeleteTreeW"]}
+{"@id":"SetIsSideloadingEnabled","symbol_ids":["SetIsSideloadingEnabled"]}
+{"@id":"VirtualQuery","symbol_ids":["VirtualQuery"]}

@@ -1,0 +1,20 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":934736,"/size":220,"@id":"?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859400,"/size":160,"@id":"?PathCchIsRootA@@YAHPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234556,"/size":47,"@id":"?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536592,"/size":16,"@id":"AutoTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760552,"/size":480,"@id":"BasepWriteRestartState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425344,"/size":432,"@id":"CreateFiberEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":989344,"/size":48,"@id":"FillConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061616,"/size":15,"@id":"FmsGetCurrentFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1005264,"/size":48,"@id":"FreeUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1022868,"/size":192,"@id":"GetClientDynamicTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469924,"/size":316,"@id":"GetNumberFormatWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887344,"/size":208,"@id":"GetStateVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128144,"/size":256,"@id":"PathCchIsRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453568,"/size":112,"@id":"PathGetArgsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117600,"/size":12,"@id":"PathIsRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515200,"/size":48,"@id":"PathStripToRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562320,"/size":64,"@id":"RemoveDllDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351060,"/size":188,"@id":"ValStateAddValueToSortedValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536656,"/size":16,"@id":"glGetError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":941888,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_07c576da55dd6c8cd33b88a5da5c3e0d> >::NotifyFailure"}

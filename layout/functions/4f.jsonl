@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":358896,"/size":18,"@id":"??1?$unique_any_t@V?$unique_storage@U?$handle_invalid_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":935028,"/size":172,"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBG0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":896208,"/size":188,"@id":"?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45668,"/size":128,"@id":"BaseNlsThreadCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059648,"/size":24,"@id":"CoreUICallCreateConversationHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365280,"/size":112,"@id":"DuplicateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1008160,"/size":16,"@id":"GetAdjustObjectAttributesForPrivateNamespaceRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574696,"/size":84,"@id":"IsBrokeredOpenCommPortPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90432,"/size":196,"@id":"PathCchAddBackslashEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":958240,"/size":64,"@id":"PcwReadNotificationData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967420,"/size":632,"@id":"PerfpNotifyAndCollect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538784,"/size":8,"@id":"SampAddDeltaTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68128,"/size":356,"@id":"SystemTimeToTzSpecificLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533696,"/size":80,"@id":"VerifyApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562828,"/size":140,"@id":"__report_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571072,"/size":32,"@id":"api_ms_win_core_file_ansi_l2_1_0_CreateSymbolicLinkA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069680,"/size":11,"@id":"mciGetErrorStringW"}

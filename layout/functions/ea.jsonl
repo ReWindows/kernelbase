@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":938880,"/size":581,"@id":"<lambda_223aa9e089b972c4b6beca42c9dc9818>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110292,"/size":56,"@id":"??1ProcessPackageGraphEntry@ARI@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":899648,"/size":68,"@id":"?Add@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJPEAVStringBuffer@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320244,"/size":365,"@id":"?ConvertToPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJIIPEBU_PACKAGE_MUTABLE_PATHS@23@W4PackagePathType@@IPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779920,"/size":460,"@id":"?FeedFtpServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787956,"/size":612,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1016176,"/size":608,"@id":"GetCommConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526688,"/size":212,"@id":"GetPackageApplicationProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1030158,"/size":42,"@id":"GetQueuedCompletionStatusEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1065024,"/size":45,"@id":"K32GetModuleBaseNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439736,"/size":264,"@id":"RtlStringCbPrintfExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429504,"/size":44,"@id":"SetProcessValidCallTargets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294776,"/size":74,"@id":"StringCopyWorkerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060800,"/size":48,"@id":"UiaOnGetObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786592,"/size":176,"@id":"UrlGetLocationA"}

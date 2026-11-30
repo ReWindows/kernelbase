@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":436076,"/size":84,"@id":"??_GStateContainer@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":935228,"/size":180,"@id":"?CreateCacheMapIfNeeded@Common@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789256,"/size":40,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533420,"/size":244,"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309856,"/size":108,"@id":"?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493668,"/size":131,"@id":"?WerpHeapCreate@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413328,"/size":128,"@id":"BasepTpIoCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054436,"/size":328,"@id":"CreateLookasidePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503600,"/size":48,"@id":"CreateThreadpoolCleanupGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301980,"/size":115,"@id":"DeepCopyString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346652,"/size":48,"@id":"EnumTableGetRootState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792820,"/size":484,"@id":"GetConstructedLanguageName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425216,"/size":32,"@id":"InitializeCriticalSectionAndSpinCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067264,"/size":26,"@id":"TdhGetProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539568,"/size":11,"@id":"VariantToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540096,"/size":32,"@id":"sqlite3_config"}

@@ -1,0 +1,18 @@
+{"@id":"??2StateContainer@@SAPEAX_K@Z","symbol_ids":["??2StateContainer@@SAPEAX_K@Z"]}
+{"@id":"?DetectAndFeedScheme@URL@@QEAAHPEAVURL_STRING@@H@Z","symbol_ids":["?DetectAndFeedScheme@URL@@QEAAHPEAVURL_STRING@@H@Z","URL::DetectAndFeedScheme"]}
+{"@id":"?EtwLogEvent@Internal@ARI@@YAXAEBU_EVENT_DESCRIPTOR@@KPEAU_EVENT_DATA_DESCRIPTOR@@@Z","symbol_ids":["?EtwLogEvent@Internal@ARI@@YAXAEBU_EVENT_DESCRIPTOR@@KPEAU_EVENT_DATA_DESCRIPTOR@@@Z"]}
+{"@id":"?StringEqualsIgnoreCase@ReservedForLocalUse@@YA_NPEBD_K01@Z","symbol_ids":["?StringEqualsIgnoreCase@ReservedForLocalUse@@YA_NPEBD_K01@Z"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z","wil::details::unique_storage<wil::details::resource_policy<unsigned short *,void * (__cdecl*)(void *),&LocalFree,wistd::integral_constant<unsigned __int64,0>,unsigned short *,unsigned short *,0,std::nullptr_t> >::reset"]}
+{"@id":"AppContainerLookupDisplayNameMrtReference","symbol_ids":["AppContainerLookupDisplayNameMrtReference"]}
+{"@id":"BasepAdjustObjectAttributesForPrivateNamespace","symbol_ids":["BasepAdjustObjectAttributesForPrivateNamespace"]}
+{"@id":"CreateTimerQueue","symbol_ids":["CreateTimerQueue"]}
+{"@id":"CryptEnumProvidersA","symbol_ids":["CryptEnumProvidersA","CryptEnumProvidersW"]}
+{"@id":"EnumProcessModulesInternal","symbol_ids":["EnumProcessModulesInternal"]}
+{"@id":"EnumStateDestroy","symbol_ids":["EnumStateDestroy"]}
+{"@id":"FormatApplicationUserModelIdA","symbol_ids":["FormatApplicationUserModelIdA"]}
+{"@id":"GenerateUserModeServiceName","symbol_ids":["GenerateUserModeServiceName","PSStringFromPropertyKey","PropVariantToInt16","PropVariantToString","PropVariantToUInt16","VariantToInt16","VariantToString","VariantToUInt16"]}
+{"@id":"GetLookasidePathBytes","symbol_ids":["GetLookasidePathBytes"]}
+{"@id":"GetSortNode","symbol_ids":["GetSortNode"]}
+{"@id":"RegKrnGetClassesEnumTableAddressInternal","symbol_ids":["RegKrnGetClassesEnumTableAddressInternal"]}
+{"@id":"SHRegGetBoolUSValueA","symbol_ids":["SHRegGetBoolUSValueA"]}
+{"@id":"mciSendCommandW","symbol_ids":["mciSendCommandW","mciSendStringW"]}
