@@ -6,6 +6,7 @@
 {"@id":"?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z","symbol_ids":["?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z"]}
 {"@id":"AppXLookupDisplayName","symbol_ids":["AppXLookupDisplayName"]}
 {"@id":"CveEventWrite","symbol_ids":["CveEventWrite"]}
+{"@id":"Feature_EnableRunningHostedAppsWithAEA__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_EnableRunningHostedAppsWithAEA__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"GetBestMatchPackageFullNameAndStatusFallbackForInboxPackageScenario","symbol_ids":["GetBestMatchPackageFullNameAndStatusFallbackForInboxPackageScenario"]}
 {"@id":"GetBrowserElevationBrokerData","symbol_ids":["GetBrowserElevationBrokerData"]}
 {"@id":"GetDiskSpaceInformationA","symbol_ids":["GetDiskSpaceInformationA"]}

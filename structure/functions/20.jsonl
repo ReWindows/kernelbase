@@ -24,3 +24,4 @@
 {"@id":"StrCpyNW","symbol_ids":["StrCpyNW"]}
 {"@id":"WerpInitPEBStore","symbol_ids":["WerpInitPEBStore"]}
 {"@id":"ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreate","symbol_ids":["ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreate","ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreateEx","ext_ms_win_dx_ddraw_l1_1_0_DirectDrawEnumerateExA","ext_ms_win_dx_ddraw_l1_1_0_DirectDrawEnumerateExW"]}
+{"@id":"wil::scope_exit<<lambda_22a55fedbe684167380f5321c292047c> >","symbol_ids":["wil::scope_exit<<lambda_22a55fedbe684167380f5321c292047c> >"]}

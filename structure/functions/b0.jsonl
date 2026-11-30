@@ -1,3 +1,4 @@
+{"@id":"<lambda_22a55fedbe684167380f5321c292047c>::<lambda_22a55fedbe684167380f5321c292047c>","symbol_ids":["<lambda_22a55fedbe684167380f5321c292047c>::<lambda_22a55fedbe684167380f5321c292047c>"]}
 {"@id":"??_GTransientContext@PackageDependency@ARI@@QEAAPEAXI@Z","symbol_ids":["??_GTransientContext@PackageDependency@ARI@@QEAAPEAXI@Z"]}
 {"@id":"?ContextToObject@Activation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","symbol_ids":["?ContextToObject@Activation_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"]}
 {"@id":"?GetLocationInfo@PackagedCreateProcess@@CAJPEBGPEAU_FILE_ID_INFO@@AEA_N@Z","symbol_ids":["?GetLocationInfo@PackagedCreateProcess@@CAJPEBGPEAU_FILE_ID_INFO@@AEA_N@Z"]}
@@ -21,4 +22,5 @@
 {"@id":"RegQueryMultipleValuesW","symbol_ids":["RegQueryMultipleValuesW"]}
 {"@id":"SbGetProcessSwitchContext","symbol_ids":["SbGetProcessSwitchContext"]}
 {"@id":"SignalObjectAndWait$fin$0","symbol_ids":["SignalObjectAndWait$fin$0"]}
+{"@id":"__imp_load_GetExtendedAttributeAUMIDForAutoIdentity","symbol_ids":["__imp_load_GetExtendedAttributeAUMIDForAutoIdentity"]}
 {"@id":"`anonymous namespace'::FindFileHandle::Close","symbol_ids":["`anonymous namespace'::FindFileHandle::Close"]}

@@ -31,3 +31,4 @@
 {"@id":"SetRoamingLastObservedChangeTime","symbol_ids":["SetRoamingLastObservedChangeTime"]}
 {"@id":"UiaIAccessibleFromProvider","symbol_ids":["UiaIAccessibleFromProvider"]}
 {"@id":"WTSEnumerateSessionsExA","symbol_ids":["WTSEnumerateSessionsExA","WTSEnumerateSessionsExW","WTSEnumerateSessionsW"]}
+{"@id":"__imp_load_GetRestrictedErrorInfo","symbol_ids":["__imp_load_GetRestrictedErrorInfo"]}

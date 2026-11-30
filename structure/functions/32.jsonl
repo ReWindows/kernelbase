@@ -9,6 +9,7 @@
 {"@id":"EnumLanguageGroupLocalesW","symbol_ids":["EnumLanguageGroupLocalesW"]}
 {"@id":"EnumTableGetNextEnum","symbol_ids":["EnumTableGetNextEnum"]}
 {"@id":"EnumerateExtensionNames","symbol_ids":["EnumerateExtensionNames"]}
+{"@id":"ExtractJobListAttribute","symbol_ids":["ExtractJobListAttribute"]}
 {"@id":"GetConsoleAliasInternal","symbol_ids":["GetConsoleAliasInternal"]}
 {"@id":"GetLargePageMinimum","symbol_ids":["GetLargePageMinimum"]}
 {"@id":"GetUserDefaultLCID","symbol_ids":["GetUserDefaultLCID"]}

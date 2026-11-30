@@ -8,6 +8,7 @@
 {"@id":"?_ExpandEnvironmentStringSimple@@YAKPEAXPEBDPEADK@Z","symbol_ids":["?_ExpandEnvironmentStringSimple@@YAKPEAXPEBDPEADK@Z"]}
 {"@id":"BasepOemStringToUnicodeSize","symbol_ids":["BasepOemStringToUnicodeSize"]}
 {"@id":"CreateWellKnownSid","symbol_ids":["CreateWellKnownSid"]}
+{"@id":"Feature_EnableRunningHostedAppsWithAEA__private_IsEnabledFallback","symbol_ids":["Feature_EnableRunningHostedAppsWithAEA__private_IsEnabledFallback"]}
 {"@id":"GetCPInfo","symbol_ids":["GetCPInfo"]}
 {"@id":"GetModuleHandleExA","symbol_ids":["GetModuleHandleExA"]}
 {"@id":"GetUnicodeStringToEightBitSizeRoutine","symbol_ids":["GetUnicodeStringToEightBitSizeRoutine"]}

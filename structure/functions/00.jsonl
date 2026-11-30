@@ -26,3 +26,4 @@
 {"@id":"StoreTimeZoneCache","symbol_ids":["StoreTimeZoneCache"]}
 {"@id":"SwitchedRegCloseKeyRaiseUMException_Current","symbol_ids":["SwitchedRegCloseKeyRaiseUMException_Current"]}
 {"@id":"__imp_load_BaseCheckAppcompatCacheExWorker","symbol_ids":["__imp_load_BaseCheckAppcompatCacheExWorker"]}
+{"@id":"__imp_load_SetRestrictedErrorInfo","symbol_ids":["__imp_load_SetRestrictedErrorInfo"]}

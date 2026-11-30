@@ -15,6 +15,7 @@
 {"@id":"GetCompressedFileSizeA","symbol_ids":["GetCompressedFileSizeA"]}
 {"@id":"PerfpCloseCounterSet","symbol_ids":["PerfpCloseCounterSet"]}
 {"@id":"StmpCopyTo","symbol_ids":["StmpCopyTo"]}
+{"@id":"StringCbCatExW","symbol_ids":["StringCbCatExW"]}
 {"@id":"SubscribeWdagEnabledStateChange","symbol_ids":["SubscribeWdagEnabledStateChange"]}
 {"@id":"SwitchedCloseHandleNoRaiseUMException_WinBLUE","symbol_ids":["SwitchedCloseHandleNoRaiseUMException_WinBLUE"]}
 {"@id":"WerpGetStoreType","symbol_ids":["WerpGetStoreType"]}
