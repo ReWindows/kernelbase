@@ -5,6 +5,7 @@
 {"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","symbol_ids":["?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","StateSpace::GetHive"]}
 {"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z","wil::details_abi::RawUsageIndex::RecordUsageInternal"]}
 {"@id":"?Remove@TransientContextList@PackageDependency@ARI@@QEAAPEAVTransientContext@23@PEBG@Z","symbol_ids":["?Remove@TransientContextList@PackageDependency@ARI@@QEAAPEAVTransientContext@23@PEBG@Z"]}
+{"@id":"?ReportAggregateResults@TipTelemetryReporter@details@tip2@@SA_NAEBV?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@@Z","symbol_ids":["?ReportAggregateResults@TipTelemetryReporter@details@tip2@@SA_NAEBV?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@@Z"]}
 {"@id":"?write_id@json_writer@details@fc_tson@@AEAAXPEBDI@Z","symbol_ids":["?write_id@json_writer@details@fc_tson@@AEAAXPEBDI@Z"]}
 {"@id":"ADsFreeEnumerator","symbol_ids":["ADsFreeEnumerator"]}
 {"@id":"BaseRegOpenClassKey","symbol_ids":["BaseRegOpenClassKey"]}

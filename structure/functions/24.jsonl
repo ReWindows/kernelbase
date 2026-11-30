@@ -2,6 +2,7 @@
 {"@id":"??$FormatArchitecture@DPEBD@ReservedForLocalUse@@YA_NIIPEAIPEAD@Z","symbol_ids":["??$FormatArchitecture@DPEBD@ReservedForLocalUse@@YA_NIIPEAIPEAD@Z"]}
 {"@id":"??$IsPublisherValid@GPEBG@ReservedForLocalUse@@YA_NPEBGAEAI@Z","symbol_ids":["??$IsPublisherValid@GPEBG@ReservedForLocalUse@@YA_NPEBGAEAI@Z"]}
 {"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
+{"@id":"??$_Sort_unchecked@PEAUAggregateReport@tip2@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@tip2@@0_JU?$less@X@0@@Z","symbol_ids":["??$_Sort_unchecked@PEAUAggregateReport@tip2@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@tip2@@0_JU?$less@X@0@@Z"]}
 {"@id":"?CleanBrowserEmulationCache@@YAJH@Z","symbol_ids":["?CleanBrowserEmulationCache@@YAJH@Z","?CoInternetSetBrowserUserAgentMode@@YAJH@Z","CoInternetSetCVListPlatform","CoInternetSetUserAgentPlatform","RestrictHTTP2","SetEnterpriseModeBrowserEmulation","SetSQMOption"]}
 {"@id":"?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z","symbol_ids":["?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z","URL::FeedPort"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}

@@ -13,7 +13,6 @@
 {"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z","StringCchCopyW"]}
 {"@id":"?TpmGetVerificationRequest@@YAJIPEAEIPEAG0PEAI@Z","symbol_ids":["?TpmGetVerificationRequest@@YAJIPEAEIPEAG0PEAI@Z"]}
 {"@id":"?TpmSetDictionaryAttackParameters@@YAJPEBGIII@Z","symbol_ids":["?TpmSetDictionaryAttackParameters@@YAJPEBGIII@Z"]}
-{"@id":"?reserve@?$vector_nothrow@UAggregateReport@details@tip2@@@tip2@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@UAggregateReport@details@tip2@@@tip2@@QEAA_N_K@Z","?reserve@?$vector_nothrow@Uchange_subscription@fc@@@fc@@QEAA_N_K@Z"]}
 {"@id":"?sqlite3_win32_utf8_to_unicode@@YAPEAGPEBD@Z","symbol_ids":["?sqlite3_win32_utf8_to_unicode@@YAPEAGPEBD@Z"]}
 {"@id":"?write_name@json_writer@details@tson@@QEAAXXZ","symbol_ids":["?write_name@json_writer@details@tson@@QEAAXXZ"]}
 {"@id":"ASN1open_cmp","symbol_ids":["ASN1open_cmp"]}

@@ -6,6 +6,7 @@
 {"@id":"?LookupStringValue@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEBGKPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupStringValue@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEBGKPEAVStringBuffer@Common@@@Z","AppContainerRegistration::LookupStringValue"]}
 {"@id":"?OpenByFileType@FileTypeAssociationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z","symbol_ids":["?OpenByFileType@FileTypeAssociationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z"]}
 {"@id":"?StartDigest@CryptoProvider@Common@@QEAAJXZ","symbol_ids":["?StartDigest@CryptoProvider@Common@@QEAAJXZ","Common::CryptoProvider::StartDigest"]}
+{"@id":"?allocate@?$allocator@UAggregateReport@tip2@@@details_abi@tip2@@QEAAPEAUAggregateReport@3@_K@Z","symbol_ids":["?allocate@?$allocator@UAggregateReport@tip2@@@details_abi@tip2@@QEAAPEAUAggregateReport@3@_K@Z"]}
 {"@id":"AddPackageToRegistryStore","symbol_ids":["AddPackageToRegistryStore","UpdateUpgradePackageInRegistryStore"]}
 {"@id":"AppCacheFreeGroupList","symbol_ids":["AppCacheFreeGroupList"]}
 {"@id":"AppIDDecodeAttributeString","symbol_ids":["AppIDDecodeAttributeString","CredUIReadSSOCredW","FwConstructRemoteMachineSPN","VpnClientGetProxyForUrlAndSingleSessionDeviceUser"]}

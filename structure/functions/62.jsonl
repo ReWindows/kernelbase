@@ -8,7 +8,6 @@
 {"@id":"?OpenByProgID@FileTypeAssociationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z","symbol_ids":["?OpenByProgID@FileTypeAssociationIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEBG@Z"]}
 {"@id":"?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z","symbol_ids":["?SHUrlGetPart@@YAJPEAVShStrW@@0KK@Z","SHUrlGetPart"]}
 {"@id":"?TpmCertGetHealthCert@@YAJPEAIPEAEPEAG@Z","symbol_ids":["?TpmCertGetHealthCert@@YAJPEAIPEAEPEAG@Z"]}
-{"@id":"?_Alloc_sentinel_and_proxy@?$_Tree@V?$_Tmap_traits@UAggregateReportId@details@tip2@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip2@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip2@@UAggregateReportData@23@@std@@@details_abi@3@$0A@@std@@@std@@IEAAXXZ","symbol_ids":["?_Alloc_sentinel_and_proxy@?$_Tree@V?$_Tmap_traits@UAggregateReportId@details@tip2@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip2@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip2@@UAggregateReportData@23@@std@@@details_abi@3@$0A@@std@@@std@@IEAAXXZ"]}
 {"@id":"ASN1BERDecExplicitTag","symbol_ids":["ASN1BERDecExplicitTag"]}
 {"@id":"ASN1DecRealloc","symbol_ids":["ASN1DecRealloc"]}
 {"@id":"AddStringToPropVariant","symbol_ids":["AddStringToPropVariant"]}

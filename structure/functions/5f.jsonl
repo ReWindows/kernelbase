@@ -7,6 +7,7 @@
 {"@id":"CtfImeSetFocus","symbol_ids":["CtfImeSetFocus"]}
 {"@id":"DevCreateObjectQueryFromIdEx","symbol_ids":["DevCreateObjectQueryFromIdEx","DevCreateObjectQueryFromIdsEx"]}
 {"@id":"DialogBoxParamW","symbol_ids":["DialogBoxParamW"]}
+{"@id":"DmGetTargetAikOld","symbol_ids":["DmGetTargetAikOld"]}
 {"@id":"DoDragDrop","symbol_ids":["DoDragDrop"]}
 {"@id":"DsRegisterServiceStateCallback","symbol_ids":["DsRegisterServiceStateCallback"]}
 {"@id":"EnumDisplayDevicesA","symbol_ids":["EnumDisplayDevicesA"]}

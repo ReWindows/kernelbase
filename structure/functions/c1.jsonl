@@ -6,6 +6,7 @@
 {"@id":"?TpmCertGetIsActiveZeroExhaust@@YAJPEAK@Z","symbol_ids":["?TpmCertGetIsActiveZeroExhaust@@YAJPEAK@Z","CheckDataVolumeAutoUnlockKeys","CoGetCallerTID","DmStartContainerActivity","GetAggregateCacheGeneration","GetDefaultStoreId","HNetCfgGetDhcpScopeAddress","HNetCfgGetPrivateIndex","HNetCfgGetPublicIndex","IEInstallScope","PeerCollabGetSigninOptions","RIL_GetNumberOfModems","TelGetAllAllowedTelemetryTypes"]}
 {"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJPEBU_GUID@@QEAX1PEAH@Z","symbol_ids":["?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJPEBU_GUID@@QEAX1PEAH@Z"]}
 {"@id":"?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z","symbol_ids":["?WilApiImpl_GetFeatureVariant@details@wil@@YAIIW4FEATURE_CHANGE_TIME@@PEAIPEAH2@Z"]}
+{"@id":"?_Change_array@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAXQEAUAggregateReport@tip2@@_K1@Z","symbol_ids":["?_Change_array@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAXQEAUAggregateReport@tip2@@_K1@Z"]}
 {"@id":"?allocate@heap_allocator@details@wil@@SAPEAX_K@Z","symbol_ids":["?allocate@heap_allocator@details@wil@@SAPEAX_K@Z"]}
 {"@id":"AddAccessDeniedAceEx#1","symbol_ids":["AddAccessDeniedAceEx"]}
 {"@id":"AddCurrentWindowCandidate","symbol_ids":["AddCurrentWindowCandidate","BufferedPaintStopAllAnimations","CoreUnregisterAllWindowServices","DragDropSetFDT","DwmAttachMilContent","DwmDetachMilContent","DwmInvalidateIconicBitmaps","DwmpSetImmersiveIconicNotifyWindow","EfsUIUtilSelectCard","IpcProtectWindow","IpcUnprotectWindow","RevokeDragDrop","UnregisterAllWindowServices","WldpEnableDeveloperMode"]}
@@ -17,6 +18,7 @@
 {"@id":"DevObjGetClassRegistryProperty","symbol_ids":["DevObjGetClassRegistryProperty"]}
 {"@id":"DeviceCredentialAbortAuthentication","symbol_ids":["DeviceCredentialAbortAuthentication","DeviceCredentialAbortProvisioning"]}
 {"@id":"DwmpTransitionWindow","symbol_ids":["DwmpTransitionWindow"]}
+{"@id":"EXPERIMENTAL2_WebAuthNPluginAddAuthenticator","symbol_ids":["EXPERIMENTAL2_WebAuthNPluginAddAuthenticator"]}
 {"@id":"EvtQuery","symbol_ids":["EvtQuery"]}
 {"@id":"FDIIsCabinet","symbol_ids":["FDIIsCabinet"]}
 {"@id":"FaxCompleteJobParamsA","symbol_ids":["FaxCompleteJobParamsA"]}

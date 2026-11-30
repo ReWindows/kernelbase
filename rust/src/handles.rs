@@ -581,6 +581,9 @@ pub struct stdext_bad_array_new_length { _opaque: [u8; 0] }
 pub struct stdext_exception { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct tip2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tip2_details { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -635,7 +638,7 @@ pub struct tip2_details_TipTelemetryReporter { _opaque: [u8; 0] }
 pub struct tip2_details_abi { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip2_details_abi_allocator_struct_tip2__details__AggregateReport { _opaque: [u8; 0] }
+pub struct tip2_details_abi_allocator_struct_tip2__AggregateReport { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip2_details_abi_allocator_unsigned_int { _opaque: [u8; 0] }
@@ -644,7 +647,7 @@ pub struct tip2_details_abi_allocator_unsigned_int { _opaque: [u8; 0] }
 pub struct tip2_details_abi_allocator_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip2_vector_nothrow_struct_tip2__details__AggregateReport { _opaque: [u8; 0] }
+pub struct tip2_vector_nothrow_struct_tip2__AggregateReport { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip2_vector_nothrow_struct_tip2__details__TestData { _opaque: [u8; 0] }

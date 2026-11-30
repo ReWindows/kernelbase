@@ -13,6 +13,7 @@
 {"@id":"CimCreateHardLink","symbol_ids":["CimCreateHardLink"]}
 {"@id":"CryptCATGetMemberInfo","symbol_ids":["CryptCATGetMemberInfo"]}
 {"@id":"CtfImmGenerateMessage","symbol_ids":["CtfImmGenerateMessage","ImmSetOpenStatus"]}
+{"@id":"DmGenerateMaaAttestationClaimsOld","symbol_ids":["DmGenerateMaaAttestationClaimsOld"]}
 {"@id":"DnsConnectionGetProxyList","symbol_ids":["DnsConnectionGetProxyList"]}
 {"@id":"Dns_ParsePacketRecord","symbol_ids":["Dns_ParsePacketRecord","Dns_ReadRecordStructureFromPacket"]}
 {"@id":"DrawThemeIcon","symbol_ids":["DrawThemeIcon"]}
