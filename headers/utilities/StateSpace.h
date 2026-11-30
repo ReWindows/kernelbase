@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 31 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 33 member(s).
 class StateSpace {
 public:
     // Category: Method | Source: PDB Internal
@@ -65,9 +65,15 @@ public:
     // Symbol: ??1StateSpace@@QEAA@XZ
     ~StateSpace();
 private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAGI@Z
+    long AddRestrictedAppContainerPathIfNeccessary(unsigned short *, unsigned int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetPublisherRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z
     long GetPublisherRootPath(WindissectOpaque * *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetSecureStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z
+    long GetSecureStateRootPathInternal(int, WindissectOpaque *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z
     long GetStateRootPath(WindissectOpaque * *);

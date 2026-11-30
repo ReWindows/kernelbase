@@ -200,6 +200,9 @@ pub struct StateLock { _opaque: [u8; 0] }
 pub struct StateSpace { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct State_AutoPtrStateHeap_unsigned_short { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct TrustLabelAceHelpers { _opaque: [u8; 0] }
 
 #[repr(C)]
