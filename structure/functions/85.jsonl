@@ -5,7 +5,6 @@
 {"@id":"?ResetStructuredStateLocality@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@@Z","symbol_ids":["?ResetStructuredStateLocality@StateSpace@@AEAAJW4tag_STATE_PERSIST_ATTRIB@@@Z"]}
 {"@id":"?SetOutputForNoDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAI0@Z","symbol_ids":["?SetOutputForNoDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAI0@Z"]}
 {"@id":"?_Tidy@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAXXZ","symbol_ids":["?_Tidy@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAXXZ"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GetCurrentPackage3ApiShouldTreatBufferErrorAsExpected@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GetCurrentPackage3ApiShouldTreatBufferErrorAsExpected@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDI0_K@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDI0_K@Z"]}
 {"@id":"AccessCheckAndAuditAlarmW","symbol_ids":["AccessCheckAndAuditAlarmW"]}
 {"@id":"AddResourceAttributeAce","symbol_ids":["AddResourceAttributeAce"]}
