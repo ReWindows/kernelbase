@@ -4,6 +4,7 @@
 {"@id":"?RecordFeatureError@FeatureStateManager@details@wil@@QEAAXIAEBUFEATURE_ERROR@@@Z","symbol_ids":["?RecordFeatureError@FeatureStateManager@details@wil@@QEAAXIAEBUFEATURE_ERROR@@@Z"]}
 {"@id":"BasepTpIoCleanupCallback","symbol_ids":["BasepTpIoCleanupCallback"]}
 {"@id":"BuildOtlCache","symbol_ids":["BuildOtlCache","FreeOtlResources","GetOtlFeatureDefs","GetOtlGlyphAlternates","GetOtlLangSysList","GetOtlScriptList","GetOtlVersion","RepositionOtlSingleGlyph","SubstituteOtlSingleGlyph"]}
+{"@id":"ChpeHotpatchRestrictionEnabled","symbol_ids":["ChpeHotpatchRestrictionEnabled"]}
 {"@id":"CreateURLMoniker","symbol_ids":["CreateURLMoniker","PSCreateAdapterFromPropertyStore"]}
 {"@id":"EnumResourceTypesExA","symbol_ids":["EnumResourceTypesExA"]}
 {"@id":"FoldStringW","symbol_ids":["FoldStringW"]}

@@ -5,6 +5,7 @@
 {"@id":"CreateSymbolicLinkW","symbol_ids":["CreateSymbolicLinkW"]}
 {"@id":"CreateThreadpoolTimer","symbol_ids":["CreateThreadpoolTimer"]}
 {"@id":"DuplicateKey","symbol_ids":["DuplicateKey"]}
+{"@id":"Feature_Servicing_HotpatchDisableChpe__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_HotpatchDisableChpe__private_IsEnabledFallback"]}
 {"@id":"FlushConsoleInputBuffer","symbol_ids":["FlushConsoleInputBuffer"]}
 {"@id":"GetApplicationRestartSettings","symbol_ids":["GetApplicationRestartSettings"]}
 {"@id":"GetTimeFormatA","symbol_ids":["GetTimeFormatA"]}

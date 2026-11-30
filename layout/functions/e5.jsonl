@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1336920,"/size":140,"@id":"<lambda_de9d55d79e5cbb17c79eb3549afdcdb6>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204584,"/size":48,"@id":"??$str_printf_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@PEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818864,"/size":128,"@id":"?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711968,"/size":136,"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149036,"/size":116,"@id":"?is_tson_string@tson@@YA_NPEBDAEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603920,"/size":2296,"@id":"AddPackageDependency2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1141536,"/size":48,"@id":"CompareObjectHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1020224,"/size":112,"@id":"ConvertFiberToThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1141584,"/size":248,"@id":"DestroySortingGlobals"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1040288,"/size":768,"@id":"GetFullPathNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1138480,"/size":112,"@id":"LoadEnclaveData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1156096,"/size":12,"@id":"PathAllocCanonicalize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1053472,"/size":48,"@id":"ReadConsoleInputExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97788,"/size":20,"@id":"SetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1221072,"/size":16,"@id":"exit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1196416,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_feac0ec46be932d708445af50abfe0f7> >::NotifyFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616592,"/size":116,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1333064,"/size":140,"@id":"<lambda_de9d55d79e5cbb17c79eb3549afdcdb6>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183016,"/size":48,"@id":"??$str_printf_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@PEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815456,"/size":128,"@id":"?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721792,"/size":136,"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127468,"/size":116,"@id":"?is_tson_string@tson@@YA_NPEBDAEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596704,"/size":2296,"@id":"AddPackageDependency2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1133472,"/size":48,"@id":"CompareObjectHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1014912,"/size":112,"@id":"ConvertFiberToThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1133520,"/size":248,"@id":"DestroySortingGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1032784,"/size":768,"@id":"GetFullPathNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1130416,"/size":112,"@id":"LoadEnclaveData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1148736,"/size":12,"@id":"PathAllocCanonicalize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1039776,"/size":48,"@id":"ReadConsoleInputExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283784,"/size":24,"@id":"SetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1217072,"/size":16,"@id":"exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1192416,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_feac0ec46be932d708445af50abfe0f7> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609376,"/size":116,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
