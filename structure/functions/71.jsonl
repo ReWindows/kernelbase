@@ -1,4 +1,6 @@
 {"@id":"??$IsStringProhibitedStartsWith@G@ReservedForLocalUse@@YA_N_KPEBG@Z","symbol_ids":["??$IsStringProhibitedStartsWith@G@ReservedForLocalUse@@YA_N_KPEBG@Z","ReservedForLocalUse::IsStringProhibitedStartsWith<unsigned short>"]}
+{"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ","symbol_ids":["??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"]}
+{"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z","symbol_ids":["??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"]}
 {"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
 {"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ","symbol_ids":["?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z"]}
@@ -22,5 +24,6 @@
 {"@id":"SetProcessInformation","symbol_ids":["SetProcessInformation"]}
 {"@id":"SetUserInfoWord","symbol_ids":["SetUserInfoWord"]}
 {"@id":"SuspendThread","symbol_ids":["SuspendThread"]}
+{"@id":"UnsubscribeFeatureUsageFlush","symbol_ids":["UnsubscribeFeatureUsageFlush"]}
 {"@id":"Wow64SetThreadContext","symbol_ids":["Wow64SetThreadContext"]}
 {"@id":"__imp_load_IsSyncForegroundPolicyRefreshWorker","symbol_ids":["__imp_load_IsSyncForegroundPolicyRefreshWorker"]}

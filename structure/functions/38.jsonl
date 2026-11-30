@@ -1,4 +1,5 @@
 {"@id":"?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEBX@Z","symbol_ids":["?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEBX@Z"]}
+{"@id":"?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z","symbol_ids":["?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"]}
 {"@id":"?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z"]}
 {"@id":"?GetCurrentApplication@ProcessPackageGraphEntry@ARI@@QEBAPEBU_APPLICATION@DependencyMiniRepository@2@XZ","symbol_ids":["?GetCurrentApplication@ProcessPackageGraphEntry@ARI@@QEBAPEBU_APPLICATION@DependencyMiniRepository@2@XZ"]}
 {"@id":"?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","StateSpace::GetStateRootPath"]}

@@ -1,6 +1,7 @@
 {"@id":"?FeedLocalDrive@URL@@QEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedLocalDrive@URL@@QEAAXPEAVURL_STRING@@@Z"]}
 {"@id":"?Get@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
 {"@id":"?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z","StateRepository::Cache::Entity::Package_NoThrow::GetByPackageFullName"]}
+{"@id":"?OnStateChange@FeatureStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnStateChange@FeatureStateManager@details@wil@@QEAAXXZ"]}
 {"@id":"?WerpAcquirePebLock@@YAJXZ","symbol_ids":["?WerpAcquirePebLock@@YAJXZ"]}
 {"@id":"AssocGetPerceivedType","symbol_ids":["AssocGetPerceivedType"]}
 {"@id":"BaseDllMapResourceIdW$filt$1","symbol_ids":["BaseDllMapResourceIdW$filt$1"]}

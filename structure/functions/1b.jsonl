@@ -1,6 +1,8 @@
 {"@id":"<lambda_983c1669492c078249f68257c611bade>::operator()","symbol_ids":["<lambda_983c1669492c078249f68257c611bade>::operator()"]}
+{"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z"]}
 {"@id":"?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z","symbol_ids":["?UrlGuessScheme@@YAJPEBGPEAVShStrW@@@Z"]}
 {"@id":"?ValidateSettingNodes@StateAtom@@QEBAJXZ","symbol_ids":["?ValidateSettingNodes@StateAtom@@QEBAJXZ","StateAtom::ValidateSettingNodes"]}
+{"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z","symbol_ids":["?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"]}
 {"@id":"AddAce","symbol_ids":["AddAce"]}
 {"@id":"CallNamedDateTimeEnumProc","symbol_ids":["CallNamedDateTimeEnumProc"]}
 {"@id":"CryptHashCertificate","symbol_ids":["CryptHashCertificate","CryptHashCertificate2"]}

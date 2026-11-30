@@ -5,6 +5,7 @@
 {"@id":"?IsIntegrityCheckRequiredSideloadedApp@AppIntegrityExtensions@@CA_NW4PackageOrigin@@PEBG@Z","symbol_ids":["?IsIntegrityCheckRequiredSideloadedApp@AppIntegrityExtensions@@CA_NW4PackageOrigin@@PEBG@Z","AppIntegrityExtensions::IsIntegrityCheckRequiredSideloadedApp"]}
 {"@id":"?PathCchAddBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z","symbol_ids":["?PathCchAddBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z","PathCchAddBackslashExA"]}
 {"@id":"?RecordFailFast@details@wil@@YAHJ@Z","symbol_ids":["?RecordFailFast@details@wil@@YAHJ@Z"]}
+{"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z","symbol_ids":["?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"]}
 {"@id":"BaseDllMapResourceIdA$filt$1","symbol_ids":["BaseDllMapResourceIdA$filt$1"]}
 {"@id":"BasepIsRealtimeAllowed","symbol_ids":["BasepIsRealtimeAllowed"]}
 {"@id":"GetDriveTypeW","symbol_ids":["GetDriveTypeW"]}
