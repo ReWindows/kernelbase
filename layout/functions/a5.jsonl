@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":208372,"/size":155,"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209204,"/size":40,"@id":"?CountSlashes@@YAKPEAPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208356,"/size":155,"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209188,"/size":40,"@id":"?CountSlashes@@YAKPEAPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57288,"/size":28,"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517060,"/size":30,"@id":"CtrlRoutine$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801328,"/size":80,"@id":"EnterSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516996,"/size":30,"@id":"CtrlRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801264,"/size":80,"@id":"EnterSynchronizationBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89248,"/size":768,"@id":"FindStringOrdinal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256460,"/size":132,"@id":"GetHashNodeIfNamedLocaleExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743024,"/size":112,"@id":"GetRoamingLastObservedChangeTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398080,"/size":688,"@id":"GetTempPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472272,"/size":32,"@id":"HeapLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364544,"/size":48,"@id":"ResetWriteWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256444,"/size":132,"@id":"GetHashNodeIfNamedLocaleExists"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743088,"/size":112,"@id":"GetRoamingLastObservedChangeTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398048,"/size":688,"@id":"GetTempPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472208,"/size":32,"@id":"HeapLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364528,"/size":48,"@id":"ResetWriteWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101396,"/size":268,"@id":"_ParseSourceString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503408,"/size":32,"@id":"__imp_load_QueryActCtxWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":765288,"/size":112,"@id":"`anonymous namespace'::Remover::DeleteDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503344,"/size":32,"@id":"__imp_load_QueryActCtxWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765224,"/size":112,"@id":"`anonymous namespace'::Remover::DeleteDirectory"}
