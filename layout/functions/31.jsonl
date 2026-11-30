@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":403584,"/size":324,"@id":"BaseRegGetBestAncestor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643948,"/size":432,"@id":"BasepTransferEncryption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35568,"/size":48,"@id":"CancelSynchronousIo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854288,"/size":15,"@id":"CoreUIClientCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844752,"/size":15,"@id":"CoreUIClientCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399664,"/size":48,"@id":"CreateThreadpoolWork"}
 {"/cfg_edges":[],"/instructions":[],"/rva":815824,"/size":112,"@id":"FatalAppExitW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205424,"/size":68,"@id":"FormatMessageW"}

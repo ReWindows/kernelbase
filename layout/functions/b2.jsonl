@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":839608,"/size":968,"@id":"BaseRegEnumValueOld"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488592,"/size":60,"@id":"CharNextExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144000,"/size":11956,"@id":"CreateProcessInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517616,"/size":6,"@id":"CtfImeDestroyThreadMgr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517584,"/size":6,"@id":"CtfImeDestroyThreadMgr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634656,"/size":48,"@id":"DsFreeNameResultW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273944,"/size":72,"@id":"FindCodePageHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238560,"/size":240,"@id":"GetLocaleInfoEx"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":467616,"/size":176,"@id":"RegFlushKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351856,"/size":80,"@id":"StrChrA_MB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441216,"/size":160,"@id":"TerminateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853856,"/size":15,"@id":"mmioOpenW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853824,"/size":15,"@id":"mmioOpenW"}
