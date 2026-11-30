@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":852924,"/size":128,"@id":"HviGetHardwareFeatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434848,"/size":48,"@id":"ImpersonateSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520418,"/size":29,"@id":"LocalReAlloc$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847472,"/size":18,"@id":"NdrAsyncServerCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847504,"/size":38,"@id":"NdrMesTypeAlignSize2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847360,"/size":18,"@id":"NdrAsyncServerCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847392,"/size":38,"@id":"NdrMesTypeAlignSize2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478968,"/size":136,"@id":"PerfpFindCounterSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":825792,"/size":208,"@id":"SetProcessDefaultCpuSets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467920,"/size":240,"@id":"SetProcessWorkingSetSizeEx"}

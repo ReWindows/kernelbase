@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":73540,"/size":490,"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446416,"/size":48,"@id":"DestroyPrivateObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513568,"/size":16,"@id":"DsLogEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513424,"/size":16,"@id":"DsLogEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":831984,"/size":144,"@id":"FindNextStreamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844352,"/size":21,"@id":"FwLicensingIsIoT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454304,"/size":96,"@id":"GetIsEdpEnabled"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":767776,"/size":44,"@id":"?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80904,"/size":82,"@id":"?baseAccept@URL_STRING@@IEAAXG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436520,"/size":496,"@id":"ConsoleAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844544,"/size":20,"@id":"GdipCloneBitmapAreaI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844640,"/size":20,"@id":"GdipCloneBitmapAreaI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685524,"/size":476,"@id":"NlsSetSingleOverride"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104128,"/size":208,"@id":"NlsStrLenW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431136,"/size":160,"@id":"PcwAddQueryItem"}

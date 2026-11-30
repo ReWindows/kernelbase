@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":429344,"/size":96,"@id":"DeleteTimerQueueTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86892,"/size":68,"@id":"GetInvariantSort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520181,"/size":42,"@id":"GetModuleFileNameA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756944,"/size":176,"@id":"GetPublisherCacheFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756912,"/size":176,"@id":"GetPublisherCacheFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492000,"/size":48,"@id":"LeaveCriticalPolicySectionInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140784,"/size":1216,"@id":"LocalBaseRegQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522381,"/size":32,"@id":"PeekNamedPipe$filt$0"}
