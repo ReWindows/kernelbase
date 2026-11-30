@@ -3429,6 +3429,7 @@ extern "C" {
 // Export: FindDomainOrHostFromUri (ABI unverified)
 // Export: GetEULAFile (ABI unverified)
 // Export: GetEULAInCurrentUILanguage (ABI unverified)
+// Export: GetEnrollmentPartnerOpaqueID (ABI unverified)
 // Export: GetEnrollmentType (ABI unverified)
 // Export: GetIUriPriv (ABI unverified)
 // Export: GetIUriPriv2 (ABI unverified)
