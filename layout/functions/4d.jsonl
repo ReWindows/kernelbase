@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":894688,"/size":5,"@id":"<lambda_5dce0da71e288338b5fb44c2606543f3>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799688,"/size":56,"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1008576,"/size":416,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761296,"/size":176,"@id":"BaseCheckAppcompatCacheEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":894944,"/size":5,"@id":"<lambda_5dce0da71e288338b5fb44c2606543f3>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799944,"/size":56,"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1008832,"/size":416,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761552,"/size":176,"@id":"BaseCheckAppcompatCacheEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320156,"/size":228,"@id":"BasepCopyFileCallbackOld"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368160,"/size":452,"@id":"FindModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1074208,"/size":20,"@id":"GdiplusStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1074464,"/size":20,"@id":"GdiplusStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541600,"/size":9,"@id":"GetLunarDateOfCalendar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429072,"/size":224,"@id":"GetVersionExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567256,"/size":84,"@id":"IsSetSecurityInfoPresent"}

@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":928272,"/size":172,"@id":"??$FormatArchitecture@DPEBD@ReservedForLocalUse@@YA_NIIPEAIPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928528,"/size":172,"@id":"??$FormatArchitecture@DPEBD@ReservedForLocalUse@@YA_NIIPEAIPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23620,"/size":60,"@id":"??$IsPublisherValid@GPEBG@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538560,"/size":6,"@id":"?CleanBrowserEmulationCache@@YAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466740,"/size":168,"@id":"?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":958940,"/size":772,"@id":"?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1037296,"/size":112,"@id":"ConvertAuxiliaryCounterToPerformanceCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":959196,"/size":772,"@id":"?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1037552,"/size":112,"@id":"ConvertAuxiliaryCounterToPerformanceCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299552,"/size":372,"@id":"EnumStateChooseNext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353648,"/size":320,"@id":"FindNextFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69120,"/size":188,"@id":"GetAppContainerNamedObjectPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":889168,"/size":96,"@id":"InitializeProcessForWsWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":889424,"/size":96,"@id":"InitializeProcessForWsWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24992,"/size":128,"@id":"PathIsSameRootW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539936,"/size":6,"@id":"RatingObtainCancel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369872,"/size":400,"@id":"SetFilePointer"}
