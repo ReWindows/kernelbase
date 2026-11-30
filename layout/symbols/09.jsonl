@@ -15,7 +15,7 @@
 {"/rva":3105408,"/size":0,"/vaddr":6445556352,"@id":"??_C@_0BD@HMJOIFLD@PerfCreateInstance@"}
 {"/rva":2469984,"/size":0,"/vaddr":6444920928,"@id":"??_C@_0BD@KHEEFJGG@GetPackageFullName@"}
 {"/rva":3094456,"/size":0,"/vaddr":6445545400,"@id":"??_C@_0BD@KNNEHDN@WMCreateSyncReader@"}
-{"/rva":3138168,"/size":0,"/vaddr":6445589112,"@id":"??_C@_0BD@NBPCDHPE@RtlAllocateHeap?5?$CFu@"}
+{"/rva":3138184,"/size":0,"/vaddr":6445589128,"@id":"??_C@_0BD@NBPCDHPE@RtlAllocateHeap?5?$CFu@"}
 {"/rva":2578352,"/size":0,"/vaddr":6445029296,"@id":"??_C@_0BD@PLDJODKP@CreateEnhMetaFileA@"}
 {"/rva":2790984,"/size":0,"/vaddr":6445241928,"@id":"??_C@_0BE@GKHLPBL@Send_MessagePrivate@"}
 {"/rva":2570416,"/size":0,"/vaddr":6445021360,"@id":"??_C@_0BE@JBKPKLBE@GdiIsPlayMetafileDC@"}
@@ -97,11 +97,11 @@
 {"/rva":3042296,"/size":0,"/vaddr":6445493240,"@id":"??_C@_0P@KPCLOJAI@WcDestroyLayer@"}
 {"/rva":3049808,"/size":0,"/vaddr":6445500752,"@id":"??_C@_0P@MEIBJMDE@WsFreeMetadata@"}
 {"/rva":3094560,"/size":0,"/vaddr":6445545504,"@id":"??_C@_0P@NIHLHHNI@WofWimAddEntry@"}
-{"/rva":3131636,"/size":0,"/vaddr":6445582580,"@id":"??_C@_15DIFCJIMJ@?$PP?a?$PP?i@"}
-{"/rva":3135240,"/size":0,"/vaddr":6445586184,"@id":"??_C@_15JNHNCIBK@?$PP?$NN?$AAJ@"}
-{"/rva":3133816,"/size":0,"/vaddr":6445584760,"@id":"??_C@_15LIJFBHNF@?$AAC?$AAJ@"}
-{"/rva":3156272,"/size":0,"/vaddr":6445607216,"@id":"??_C@_1CI@DJDCHKNF@?$AAR?$AAe?$AAa?$AAd?$AA?3?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAV?$AAe?$AAr@"}
-{"/rva":3129680,"/size":0,"/vaddr":6445580624,"@id":"??_C@_1M@HDLJNKCD@?$AAy?$AA?1?$AAM?$AA?1?$AAd@"}
+{"/rva":3131652,"/size":0,"/vaddr":6445582596,"@id":"??_C@_15DIFCJIMJ@?$PP?a?$PP?i@"}
+{"/rva":3135256,"/size":0,"/vaddr":6445586200,"@id":"??_C@_15JNHNCIBK@?$PP?$NN?$AAJ@"}
+{"/rva":3133832,"/size":0,"/vaddr":6445584776,"@id":"??_C@_15LIJFBHNF@?$AAC?$AAJ@"}
+{"/rva":3156368,"/size":0,"/vaddr":6445607312,"@id":"??_C@_1CI@DJDCHKNF@?$AAR?$AAe?$AAa?$AAd?$AA?3?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAV?$AAe?$AAr@"}
+{"/rva":3129696,"/size":0,"/vaddr":6445580640,"@id":"??_C@_1M@HDLJNKCD@?$AAy?$AA?1?$AAM?$AA?1?$AAd@"}
 {"/rva":1365536,"/size":0,"/vaddr":6443816480,"@id":"?CDPCreateTask@@YAJPEAPEAPEAX@Z"}
 {"/rva":734208,"/size":52,"/vaddr":6443185152,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
 {"/rva":1140584,"/size":416,"/vaddr":6443591528,"@id":"?FormatPackageId@ReservedForLocalUse@@YAJPEBU_GUID@@_KPEAIPEAE@Z"}
@@ -155,7 +155,7 @@
 {"/procedure_size":7,"/rva":1394368,"/size":7,"/vaddr":6443845312,"@id":"MBToUnicode"}
 {"/rva":457256,"/size":144,"/vaddr":6442908200,"@id":"MapChineseJapanese"}
 {"/procedure_size":16,"/rva":637984,"/size":16,"/vaddr":6443088928,"@id":"MesIncrementalHandleReset"}
-{"/rva":3113092,"/size":0,"/vaddr":6445564036,"@id":"Microsoft_Windows_Diagnosis_PCWLevels"}
+{"/rva":3113152,"/size":0,"/vaddr":6445564096,"@id":"Microsoft_Windows_Diagnosis_PCWLevels"}
 {"/procedure_size":7,"/rva":598304,"/size":7,"/vaddr":6443049248,"@id":"MprConfigFreeRoutingDomainConfigEx"}
 {"/procedure_size":7,"/rva":623120,"/size":7,"/vaddr":6443074064,"@id":"NciGetConnectionName"}
 {"/procedure_size":4,"/rva":652032,"/size":4,"/vaddr":6443102976,"@id":"PathIsValidCharW"}

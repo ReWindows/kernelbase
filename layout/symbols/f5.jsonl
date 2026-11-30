@@ -1,5 +1,5 @@
 {"/rva":122272,"/size":32,"/vaddr":6442573216,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
-{"/rva":3155608,"/size":0,"/vaddr":6445606552,"@id":"??_C@_04DLDJKMIA@xn?9?9@"}
+{"/rva":3155632,"/size":0,"/vaddr":6445606576,"@id":"??_C@_04DLDJKMIA@xn?9?9@"}
 {"/rva":2905072,"/size":0,"/vaddr":6445356016,"@id":"??_C@_07NLCOGFA@Netbios@"}
 {"/rva":2826056,"/size":0,"/vaddr":6445277000,"@id":"??_C@_0BA@DJKODLFO@FveGetFveMethod@"}
 {"/rva":2857776,"/size":0,"/vaddr":6445308720,"@id":"??_C@_0BA@EEINJJDN@SymLoadModule64@"}
@@ -10,7 +10,7 @@
 {"/rva":2525144,"/size":0,"/vaddr":6444976088,"@id":"??_C@_0BB@KOPCLJIK@xbSetHdrMetaData@"}
 {"/rva":2548864,"/size":0,"/vaddr":6444999808,"@id":"??_C@_0BC@CBJOLOMM@ResUtilGetSzValue@"}
 {"/rva":2571640,"/size":0,"/vaddr":6445022584,"@id":"??_C@_0BC@HIJJIPAG@GetLogColorSpaceA@"}
-{"/rva":3150272,"/size":0,"/vaddr":6445601216,"@id":"??_C@_0BC@KCGPJFPE@Depth?5?$CFu?5path?5?$CFws@"}
+{"/rva":3150288,"/size":0,"/vaddr":6445601232,"@id":"??_C@_0BC@KCGPJFPE@Depth?5?$CFu?5path?5?$CFws@"}
 {"/rva":2990792,"/size":0,"/vaddr":6445441736,"@id":"??_C@_0BD@DLDOBAKJ@SHGetLocalizedName@"}
 {"/rva":2911720,"/size":0,"/vaddr":6445362664,"@id":"??_C@_0BD@KDPOHHNM@GetRDNInfoExternal@"}
 {"/rva":2988328,"/size":0,"/vaddr":6445439272,"@id":"??_C@_0BD@MHCFICGG@PnpIsFilePnpDriver@"}
@@ -65,7 +65,7 @@
 {"/rva":2624824,"/size":0,"/vaddr":6445075768,"@id":"??_C@_0CG@EPGEDDLG@SHELL32_SimpleRatingToFilterCon@"}
 {"/rva":2680328,"/size":0,"/vaddr":6445131272,"@id":"??_C@_0CG@IELMKAFL@ext?9ms?9win?9security?9efswrt?9l1?91@"}
 {"/rva":2984320,"/size":0,"/vaddr":6445435264,"@id":"??_C@_0CG@LFCKACPB@SetupQueryInfOriginalFileInform@"}
-{"/rva":3144848,"/size":0,"/vaddr":6445595792,"@id":"??_C@_0CG@OANELLJO@GetSystemMetadataPathForPackage@"}
+{"/rva":3144864,"/size":0,"/vaddr":6445595808,"@id":"??_C@_0CG@OANELLJO@GetSystemMetadataPathForPackage@"}
 {"/rva":2969496,"/size":0,"/vaddr":6445420440,"@id":"??_C@_0CG@PBEAPBDM@SampGetDisableResetBadPwdCountF@"}
 {"/rva":2714864,"/size":0,"/vaddr":6445165808,"@id":"??_C@_0CI@KHLANFOC@api?9ms?9win?9service?9core?9ansi?9l1@"}
 {"/rva":3013064,"/size":0,"/vaddr":6445464008,"@id":"??_C@_0CI@PPLMNJL@SynchronizedInputPattern_StartL@"}
@@ -74,7 +74,7 @@
 {"/rva":2681784,"/size":0,"/vaddr":6445132728,"@id":"??_C@_0DB@JFHCJLK@ext?9ms?9win?9rtcore?9ntuser?9wineve@"}
 {"/rva":2683640,"/size":0,"/vaddr":6445134584,"@id":"??_C@_0DJ@ODPJIOKO@ext?9ms?9win?9rtcore?9ntuser?9contro@"}
 {"/rva":2709096,"/size":0,"/vaddr":6445160040,"@id":"??_C@_0DJ@PDHBELKO@ext?9ms?9onecore?9appmodel?9statere@"}
-{"/rva":3155912,"/size":0,"/vaddr":6445606856,"@id":"??_C@_0DM@LLBGGANH@onecore?2base?2appmodel?2runtime?2s@"}
+{"/rva":3155960,"/size":0,"/vaddr":6445606904,"@id":"??_C@_0DM@LLBGGANH@onecore?2base?2appmodel?2runtime?2s@"}
 {"/rva":3024280,"/size":0,"/vaddr":6445475224,"@id":"??_C@_0L@EJEMJFPO@InvertRect@"}
 {"/rva":2916376,"/size":0,"/vaddr":6445367320,"@id":"??_C@_0L@GNFMNLIH@NtdsDemote@"}
 {"/rva":3023584,"/size":0,"/vaddr":6445474528,"@id":"??_C@_0L@KLMDNOFB@LoadImageW@"}
@@ -90,9 +90,9 @@
 {"/rva":2805856,"/size":0,"/vaddr":6445256800,"@id":"??_C@_0P@HHFOAEMI@GetGadgetStyle@"}
 {"/rva":2914272,"/size":0,"/vaddr":6445365216,"@id":"??_C@_0P@JHMMPPKL@DsReplicaSyncA@"}
 {"/rva":2471440,"/size":0,"/vaddr":6444922384,"@id":"??_C@_0P@JPLLGFGD@CloseStateLock@"}
-{"/rva":3134544,"/size":0,"/vaddr":6445585488,"@id":"??_C@_15PBMPCEEJ@?$AA6?$AAI@"}
+{"/rva":3134560,"/size":0,"/vaddr":6445585504,"@id":"??_C@_15PBMPCEEJ@?$AA6?$AAI@"}
 {"/rva":2452984,"/size":0,"/vaddr":6444903928,"@id":"??_C@_1CA@GHGGFJAF@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAC?$AAo?$AAu?$AAn?$AAt@"}
-{"/rva":3169608,"/size":0,"/vaddr":6445620552,"@id":"??_C@_1CE@BMEBBCEF@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
+{"/rva":3169560,"/size":0,"/vaddr":6445620504,"@id":"??_C@_1CE@BMEBBCEF@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
 {"/rva":2449424,"/size":0,"/vaddr":6444900368,"@id":"??_C@_1EE@KCBKMFMI@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAP?$AAr?$AAi?$AAn?$AAt?$AAD?$AAi@"}
 {"/rva":2639408,"/size":0,"/vaddr":6445090352,"@id":"??_C@_1HA@IADANNKH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAo?$AAn?$AAe?$AAc?$AAo?$AAr?$AAe?$AA?9@"}
 {"/rva":2655600,"/size":0,"/vaddr":6445106544,"@id":"?AppModelPolicy_PolicyValue_Table@?1??AppModelPolicy_GetPolicy_Internal@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@PEAU_PS_PKG_CLAIM@@PEA_K@Z@4QAY0L@$$CBW43@A"}
@@ -123,7 +123,7 @@
 {"/procedure_size":29,"/rva":1349440,"/size":29,"/vaddr":6443800384,"@id":"EnableEUDC"}
 {"/procedure_size":29,"/rva":1493296,"/size":29,"/vaddr":6443944240,"@id":"EnumDisplaySettingsW"}
 {"/rva":507008,"/size":44,"/vaddr":6442957952,"@id":"EnumResourceNamesExW"}
-{"/rva":3274630,"/size":0,"/vaddr":6445725574,"@id":"EventWriteString#1"}
+{"/rva":3274710,"/size":0,"/vaddr":6445725654,"@id":"EventWriteString#1"}
 {"/procedure_size":4,"/rva":677504,"/size":4,"/vaddr":6443128448,"@id":"ExecuteSecurityActionHandlerById"}
 {"/procedure_size":17,"/rva":1408624,"/size":17,"/vaddr":6443859568,"@id":"FWFreeAuthenticationSet"}
 {"/procedure_size":7,"/rva":1360976,"/size":7,"/vaddr":6443811920,"@id":"FindExistingVersionInRegistryStore"}
@@ -162,7 +162,7 @@
 {"/procedure_size":7,"/rva":574352,"/size":7,"/vaddr":6443025296,"@id":"RegSaveKeyA"}
 {"/procedure_size":7,"/rva":646480,"/size":7,"/vaddr":6443097424,"@id":"RtlGetHashAlgorithmHashLength"}
 {"/rva":465664,"/size":144,"/vaddr":6442916608,"@id":"SetSecurityAccessMask"}
-{"/rva":3303677,"/size":0,"/vaddr":6445754621,"@id":"SetThreadpoolWait"}
+{"/rva":3303757,"/size":0,"/vaddr":6445754701,"@id":"SetThreadpoolWait"}
 {"/procedure_size":29,"/rva":1391296,"/size":29,"/vaddr":6443842240,"@id":"SetupDiGetClassPropertyExW"}
 {"/procedure_size":29,"/rva":1467664,"/size":29,"/vaddr":6443918608,"@id":"SetupEnumInfSectionsW"}
 {"/procedure_size":4,"/rva":639984,"/size":4,"/vaddr":6443090928,"@id":"SfcConnectToServer"}

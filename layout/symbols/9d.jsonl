@@ -80,10 +80,10 @@
 {"/rva":2778768,"/size":0,"/vaddr":6445229712,"@id":"??_C@_0P@LAICNCIL@RangeMapCreate@"}
 {"/rva":2751176,"/size":0,"/vaddr":6445202120,"@id":"??_C@_0P@OGPHALDI@CDPCreateAppId@"}
 {"/rva":2457456,"/size":0,"/vaddr":6444908400,"@id":"??_C@_11LOCGONAA@@"}
-{"/rva":3131880,"/size":0,"/vaddr":6445582824,"@id":"??_C@_15CNDACOKL@?$PP?$JM?$PP?$LH@"}
-{"/rva":3132456,"/size":0,"/vaddr":6445583400,"@id":"??_C@_15KGHLMHLG@?$AAd?$AA?$BD@"}
+{"/rva":3131896,"/size":0,"/vaddr":6445582840,"@id":"??_C@_15CNDACOKL@?$PP?$JM?$PP?$LH@"}
+{"/rva":3132472,"/size":0,"/vaddr":6445583416,"@id":"??_C@_15KGHLMHLG@?$AAd?$AA?$BD@"}
 {"/rva":2664120,"/size":0,"/vaddr":6445115064,"@id":"??_C@_19IDACLJC@?$AAn?$AAu?$AAl?$AA?4@"}
-{"/rva":3127688,"/size":0,"/vaddr":6445578632,"@id":"??_C@_19NNDKDCM@?$AAh?$AAt?$AAt?$AAp@"}
+{"/rva":3127704,"/size":0,"/vaddr":6445578648,"@id":"??_C@_19NNDKDCM@?$AAh?$AAt?$AAt?$AAp@"}
 {"/rva":3102256,"/size":0,"/vaddr":6445553200,"@id":"??_C@_1CE@NBGODEHG@?$AAC?$AAo?$AAp?$AAy?$AAF?$AAi?$AAl?$AAe?$AAC?$AAh?$AAu?$AAn?$AAk?$AAS?$AAi@"}
 {"/rva":2664024,"/size":0,"/vaddr":6445114968,"@id":"??_C@_1M@CCCKFBEC@?$AAc?$AAo?$AAm?$AA6?$AA?4@"}
 {"/rva":2461592,"/size":0,"/vaddr":6444912536,"@id":"??_C@_1O@FCLMFPAD@?$AA?2?$AAI?$AAn?$AAp?$AAu?$AAt@"}
@@ -207,7 +207,7 @@
 {"/rva":1603536,"/size":0,"/vaddr":6444054480,"@id":"c_Pmap_api_ms_win_core_perfcounters_l1_1_0"}
 {"/rva":2055560,"/size":0,"/vaddr":6444506504,"@id":"c_Pmap_davsyncprovider"}
 {"/rva":1755056,"/size":0,"/vaddr":6444206000,"@id":"c_Pmap_ext_ms_win_core_stateseparationext_l1_1_0"}
-{"/rva":2367120,"/size":0,"/vaddr":6444818064,"@id":"c_Pmap_ext_ms_win_hyperv_hvemulation_l1_1_0"}
+{"/rva":2367184,"/size":0,"/vaddr":6444818128,"@id":"c_Pmap_ext_ms_win_hyperv_hvemulation_l1_1_0"}
 {"/rva":1857264,"/size":0,"/vaddr":6444308208,"@id":"c_Pmap_ext_ms_win_kernel32_sidebyside_l1_1_0"}
 {"/rva":1997328,"/size":0,"/vaddr":6444448272,"@id":"c_Pmap_ext_ms_win_wwan_wwapi_l1_1_1"}
 {"/rva":2051208,"/size":0,"/vaddr":6444502152,"@id":"c_Pmap_policymanagerprecheck"}

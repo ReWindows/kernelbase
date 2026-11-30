@@ -80,7 +80,7 @@
 {"/rva":2611904,"/size":0,"/vaddr":6445062848,"@id":"??_C@_0CK@INLFLJNL@LsapAdtGenerateLsaAuditSystemAc@"}
 {"/rva":2706304,"/size":0,"/vaddr":6445157248,"@id":"??_C@_0CK@JFDFALC@ext?9ms?9win?9appmodel?9activation?9@"}
 {"/rva":2608320,"/size":0,"/vaddr":6445059264,"@id":"??_C@_0CK@JONGPJAN@SamIGetResourceGroupMemberships@"}
-{"/rva":3157016,"/size":0,"/vaddr":6445607960,"@id":"??_C@_0CN@PFAMCHBO@onecore?2base?2appmodel?2common?2pa@"}
+{"/rva":3157032,"/size":0,"/vaddr":6445607976,"@id":"??_C@_0CN@PFAMCHBO@onecore?2base?2appmodel?2common?2pa@"}
 {"/rva":3008544,"/size":0,"/vaddr":6445459488,"@id":"??_C@_0DC@KBDFFNAF@TpmIsUseLegacyDictionaryAttackP@"}
 {"/rva":3089264,"/size":0,"/vaddr":6445540208,"@id":"??_C@_0L@OGHAPGFA@WlanDoPlap@"}
 {"/rva":2994696,"/size":0,"/vaddr":6445445640,"@id":"??_C@_0M@DGAODMB@PathAppendW@"}
@@ -90,7 +90,7 @@
 {"/rva":2928904,"/size":0,"/vaddr":6445379848,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
 {"/rva":3085688,"/size":0,"/vaddr":6445536632,"@id":"??_C@_0P@GADEEJMI@WlanWfdStartGO@"}
 {"/rva":3103864,"/size":0,"/vaddr":6445554808,"@id":"??_C@_0P@JDDLNNIL@RegRestoreKeyW@"}
-{"/rva":3129504,"/size":0,"/vaddr":6445580448,"@id":"??_C@_19GAFKAMID@?$AAS?$AAy?$AAr?$AAn@"}
+{"/rva":3129520,"/size":0,"/vaddr":6445580464,"@id":"??_C@_19GAFKAMID@?$AAS?$AAy?$AAr?$AAn@"}
 {"/rva":1365776,"/size":16,"/vaddr":6443816720,"@id":"?CDPGetActivityStoreForStoreInfoAndUser@@YAJPEAPEAX_KPEAPEAPEAX@Z"}
 {"/rva":1142528,"/size":268,"/vaddr":6443593472,"@id":"?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z"}
 {"/rva":434016,"/size":288,"/vaddr":6442884960,"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"}

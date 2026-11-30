@@ -63,7 +63,7 @@
 {"/rva":2703432,"/size":0,"/vaddr":6445154376,"@id":"??_C@_0CE@IFMAHGPP@ext?9ms?9win?9ci?9management?9l1?91?92@"}
 {"/rva":2607304,"/size":0,"/vaddr":6445058248,"@id":"??_C@_0CH@EMDNLMPH@RegisterClosestInteractiveBound@"}
 {"/rva":2908664,"/size":0,"/vaddr":6445359608,"@id":"??_C@_0CJ@OOJLGEJA@GetMouseWheelParameterInteracti@"}
-{"/rva":3164272,"/size":0,"/vaddr":6445615216,"@id":"??_C@_0FK@CMACMGGE@WER?1CrashAPI?3?$CFu?3?5ERROR?5ReadProc@"}
+{"/rva":3164048,"/size":0,"/vaddr":6445614992,"@id":"??_C@_0FK@CMACMGGE@WER?1CrashAPI?3?$CFu?3?5ERROR?5ReadProc@"}
 {"/rva":2746728,"/size":0,"/vaddr":6445197672,"@id":"??_C@_0L@GIIEEGGD@BrGetQuota@"}
 {"/rva":2711672,"/size":0,"/vaddr":6445162616,"@id":"??_C@_0L@KPIEDDO@cldapi?4dll@"}
 {"/rva":2984416,"/size":0,"/vaddr":6445435360,"@id":"??_C@_0N@IABJJEPF@SetupOpenLog@"}
@@ -71,10 +71,10 @@
 {"/rva":2932296,"/size":0,"/vaddr":6445383240,"@id":"??_C@_0O@LOGPPOJH@PeerGraphOpen@"}
 {"/rva":2510816,"/size":0,"/vaddr":6444961760,"@id":"??_C@_0P@EPNBELNG@InjectWinEvent@"}
 {"/rva":2753272,"/size":0,"/vaddr":6445204216,"@id":"??_C@_0P@NHAJOJPC@IntPstValidate@"}
-{"/rva":3132864,"/size":0,"/vaddr":6445583808,"@id":"??_C@_15CLNEJCE@?$AAs?$AAr@"}
-{"/rva":3134808,"/size":0,"/vaddr":6445585752,"@id":"??_C@_15KHCNMHNF@?$PP?$LG?$AAE@"}
-{"/rva":3153304,"/size":0,"/vaddr":6445604248,"@id":"??_C@_1CC@LHNBEDHN@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAP?$AAr?$AAo?$AAt?$AAo?$AAc?$AAo@"}
-{"/rva":3156224,"/size":0,"/vaddr":6445607168,"@id":"??_C@_1DA@COBCJGOL@?$AAO?$AAp?$AAe?$AAn?$AA?3?$AAs?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg@"}
+{"/rva":3132880,"/size":0,"/vaddr":6445583824,"@id":"??_C@_15CLNEJCE@?$AAs?$AAr@"}
+{"/rva":3134824,"/size":0,"/vaddr":6445585768,"@id":"??_C@_15KHCNMHNF@?$PP?$LG?$AAE@"}
+{"/rva":3153320,"/size":0,"/vaddr":6445604264,"@id":"??_C@_1CC@LHNBEDHN@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAP?$AAr?$AAo?$AAt?$AAo?$AAc?$AAo@"}
+{"/rva":3156272,"/size":0,"/vaddr":6445607216,"@id":"??_C@_1DA@COBCJGOL@?$AAO?$AAp?$AAe?$AAn?$AA?3?$AAs?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg@"}
 {"/rva":2663848,"/size":0,"/vaddr":6445114792,"@id":"??_C@_1M@NPOFFPCG@?$AAl?$AAp?$AAt?$AA8?$AA?4@"}
 {"/rva":62024,"/size":56,"/vaddr":6442512968,"@id":"?Free@ARI@@YAXPEAX@Z"}
 {"/rva":572352,"/size":0,"/vaddr":6443023296,"@id":"?FreeEapAuthPacket@@YAXPEAX@Z"}

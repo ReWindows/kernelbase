@@ -6,7 +6,7 @@
 {"/rva":2563864,"/size":0,"/vaddr":6445014808,"@id":"??_C@_0BA@DBFMNIJC@NtGdiMonoBitmap@"}
 {"/rva":2608192,"/size":0,"/vaddr":6445059136,"@id":"??_C@_0BA@EAGHIKBM@GetContentRects@"}
 {"/rva":3068416,"/size":0,"/vaddr":6445519360,"@id":"??_C@_0BA@LDKCFHJE@mixerGetNumDevs@"}
-{"/rva":3149464,"/size":0,"/vaddr":6445600408,"@id":"??_C@_0BA@OJDNIBMG@FindSetting?5?$CFws@"}
+{"/rva":3149480,"/size":0,"/vaddr":6445600424,"@id":"??_C@_0BA@OJDNIBMG@FindSetting?5?$CFws@"}
 {"/rva":2596320,"/size":0,"/vaddr":6445047264,"@id":"??_C@_0BB@EMFHBMBG@SetMenuItemInfoA@"}
 {"/rva":2834032,"/size":0,"/vaddr":6445284976,"@id":"??_C@_0BB@LCLINHFH@FwDeleteAllRules@"}
 {"/rva":2913016,"/size":0,"/vaddr":6445363960,"@id":"??_C@_0BB@MDGLBNB@DirReplicaDemote@"}
@@ -77,12 +77,12 @@
 {"/rva":2959240,"/size":0,"/vaddr":6445410184,"@id":"??_C@_0P@EIBMIBDE@RpcBindingBind@"}
 {"/rva":3059992,"/size":0,"/vaddr":6445510936,"@id":"??_C@_0P@FPJFCHEB@WinHttpConnect@"}
 {"/rva":3075448,"/size":0,"/vaddr":6445526392,"@id":"??_C@_0P@ICPAEPKO@sqlite3_malloc@"}
-{"/rva":3133384,"/size":0,"/vaddr":6445584328,"@id":"??_C@_15ICMFPIBK@?$AA?$CI?$AAE@"}
-{"/rva":3134376,"/size":0,"/vaddr":6445585320,"@id":"??_C@_15NICCJJGM@?$AAw?$AAQ@"}
-{"/rva":3168592,"/size":0,"/vaddr":6445619536,"@id":"??_C@_1BE@LNIGIBEH@?$AA?2?$AAG?$AAL?$AAO?$AAB?$AAA?$AAL?$AA?$DP?$AA?$DP@"}
+{"/rva":3133400,"/size":0,"/vaddr":6445584344,"@id":"??_C@_15ICMFPIBK@?$AA?$CI?$AAE@"}
+{"/rva":3134392,"/size":0,"/vaddr":6445585336,"@id":"??_C@_15NICCJJGM@?$AAw?$AAQ@"}
+{"/rva":3168656,"/size":0,"/vaddr":6445619600,"@id":"??_C@_1BE@LNIGIBEH@?$AA?2?$AAG?$AAL?$AAO?$AAB?$AAA?$AAL?$AA?$DP?$AA?$DP@"}
 {"/rva":2466112,"/size":0,"/vaddr":6444917056,"@id":"??_C@_1FI@MAINKEHM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAw?$AAi?$AAn?$AAr@"}
 {"/rva":2659264,"/size":0,"/vaddr":6445110208,"@id":"??_C@_1HM@FNDLGPLN@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":3159632,"/size":0,"/vaddr":6445610576,"@id":"??_C@_1IE@GHPKPIMO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":3159808,"/size":0,"/vaddr":6445610752,"@id":"??_C@_1IE@GHPKPIMO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":733808,"/size":0,"/vaddr":6443184752,"@id":"??_G?$__base@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":190168,"/size":300,"/vaddr":6442641112,"@id":"?BreakUrls@@YAJPEAGPEAU_UrlParts@@PEBGPEAVShStrW@@1K@Z"}
 {"/rva":1203744,"/size":80,"/vaddr":6443654688,"@id":"?DefaultFindFirstCallback@DirectoryTreeWalker@Common@@CAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
@@ -168,7 +168,7 @@
 {"/procedure_size":7,"/rva":776352,"/size":7,"/vaddr":6443227296,"@id":"UnregisterAllApplicationServices"}
 {"/rva":182352,"/size":276,"/vaddr":6442633296,"@id":"UrlGetPartW#1"}
 {"/rva":1510416,"/size":0,"/vaddr":6443961360,"@id":"VbsIsCapable"}
-{"/rva":3128872,"/size":0,"/vaddr":6445579816,"@id":"WNF_NLS_GEOID_CHANGED"}
+{"/rva":3128888,"/size":0,"/vaddr":6445579832,"@id":"WNF_NLS_GEOID_CHANGED"}
 {"/procedure_size":7,"/rva":667216,"/size":7,"/vaddr":6443118160,"@id":"WinHttpProbeConnectivity"}
 {"/procedure_size":7,"/rva":605600,"/size":7,"/vaddr":6443056544,"@id":"WinList_GetShellWindows"}
 {"/procedure_size":4,"/rva":635376,"/size":4,"/vaddr":6443086320,"@id":"WinReGetConfig"}
@@ -179,7 +179,7 @@
 {"/rva":2376128,"/size":0,"/vaddr":6444827072,"@id":"__imp_NtRaiseException"}
 {"/rva":2372528,"/size":0,"/vaddr":6444823472,"@id":"__imp_RtlCheckTokenMembershipEx"}
 {"/rva":2372136,"/size":0,"/vaddr":6444823080,"@id":"__imp_RtlReleaseActivationContext"}
-{"/rva":3309143,"/size":0,"/vaddr":6445760087,"@id":"__misaligned_access"}
+{"/rva":3309223,"/size":0,"/vaddr":6445760167,"@id":"__misaligned_access"}
 {"/procedure_size":4,"/rva":592576,"/size":4,"/vaddr":6443043520,"@id":"`anonymous namespace'::IsoDebugSetBehavior"}
 {"/rva":725152,"/size":0,"/vaddr":6443176096,"@id":"api_ms_win_appmodel_runtime_l1_1_1_ClosePackageInfo"}
 {"/rva":725440,"/size":0,"/vaddr":6443176384,"@id":"api_ms_win_core_biptcltapi_l1_1_5_BiPtSignalEvent"}

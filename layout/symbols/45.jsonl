@@ -9,7 +9,7 @@
 {"/rva":2818232,"/size":0,"/vaddr":6445269176,"@id":"??_C@_0BA@ODFHOIGF@JetDefragment2A@"}
 {"/rva":3069488,"/size":0,"/vaddr":6445520432,"@id":"??_C@_0BA@OMHFBKJK@SCardReadCacheW@"}
 {"/rva":2854488,"/size":0,"/vaddr":6445305432,"@id":"??_C@_0BB@CHDCEIAB@uloc_getBaseName@"}
-{"/rva":3139240,"/size":0,"/vaddr":6445590184,"@id":"??_C@_0BB@EKKEDBOA@GetAppDataFolder@"}
+{"/rva":3139256,"/size":0,"/vaddr":6445590200,"@id":"??_C@_0BB@EKKEDBOA@GetAppDataFolder@"}
 {"/rva":2898848,"/size":0,"/vaddr":6445349792,"@id":"??_C@_0BB@FOBANDOG@MsiOpenDatabaseW@"}
 {"/rva":2549056,"/size":0,"/vaddr":6445000000,"@id":"??_C@_0BB@IHNICBFC@DoSHChangeNotify@"}
 {"/rva":2778376,"/size":0,"/vaddr":6445229320,"@id":"??_C@_0BB@KNNMHBMN@SymLoadModuleExW@"}
@@ -101,10 +101,10 @@
 {"/rva":2769264,"/size":0,"/vaddr":6445220208,"@id":"??_C@_0O@IGLCKIGD@CertSaveStore@"}
 {"/rva":2666544,"/size":0,"/vaddr":6445117488,"@id":"??_C@_0P@FHGELCBN@wpaxholder?4dll@"}
 {"/rva":2483456,"/size":0,"/vaddr":6444934400,"@id":"??_C@_0P@HDKJJMCM@OpenJobObjectW@"}
-{"/rva":3145912,"/size":0,"/vaddr":6445596856,"@id":"??_C@_0P@KKPBONGB@RegCreateKeyEx@"}
-{"/rva":3131824,"/size":0,"/vaddr":6445582768,"@id":"??_C@_15ODBCGHBP@?$AAq?$AAt@"}
+{"/rva":3145928,"/size":0,"/vaddr":6445596872,"@id":"??_C@_0P@KKPBONGB@RegCreateKeyEx@"}
+{"/rva":3131840,"/size":0,"/vaddr":6445582784,"@id":"??_C@_15ODBCGHBP@?$AAq?$AAt@"}
 {"/rva":2449008,"/size":0,"/vaddr":6444899952,"@id":"??_C@_1FC@GCPDABOO@?$AAX?$AAb?$AAo?$AAx?$AA?4?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AAT?$AAr?$AAo@"}
-{"/rva":3155176,"/size":0,"/vaddr":6445606120,"@id":"??_C@_1M@CDOFHCHO@?$AAa?$AAr?$AAm?$AA6?$AA4@"}
+{"/rva":3155192,"/size":0,"/vaddr":6445606136,"@id":"??_C@_1M@CDOFHCHO@?$AAa?$AAr?$AAm?$AA6?$AA4@"}
 {"/rva":102160,"/size":0,"/vaddr":6442553104,"@id":"?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGPEAPEAG@Z"}
 {"/rva":656160,"/size":16,"/vaddr":6443107104,"@id":"?GetZoneAgnosticSecurityIdFromUri@@YAJPEAUIInternetSecurityManagerEx2@@PEAUIUri@@PEAEPEAK_K@Z"}
 {"/rva":1487088,"/size":0,"/vaddr":6443938032,"@id":"?LoadJsonFromFile@@YAJPEBGPEAPEAUIJsonValue@@@Z"}

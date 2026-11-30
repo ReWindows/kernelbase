@@ -81,7 +81,7 @@
 {"/rva":2788792,"/size":0,"/vaddr":6445239736,"@id":"??_C@_0O@MNAELECP@DmImpersonate@"}
 {"/rva":2989184,"/size":0,"/vaddr":6445440128,"@id":"??_C@_0P@CIMGMJJO@SHGetThreadRef@"}
 {"/rva":2862728,"/size":0,"/vaddr":6445313672,"@id":"??_C@_0P@MBGHKIMO@GetIpPathTable@"}
-{"/rva":3160800,"/size":0,"/vaddr":6445611744,"@id":"??_C@_1EA@JNKAHFPA@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":3160720,"/size":0,"/vaddr":6445611664,"@id":"??_C@_1EA@JNKAHFPA@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":3101984,"/size":0,"/vaddr":6445552928,"@id":"??_C@_1EG@LIFLNNE@?$AAN?$AAo?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn@"}
 {"/rva":1365536,"/size":0,"/vaddr":6443816480,"@id":"?CDPCreateActivityStoreInfoWatcherInternal@@YAJPEAPEAPEAX@Z"}
 {"/rva":610576,"/size":16,"/vaddr":6443061520,"@id":"?KerbClientSharedInit@@YAJPEBU_KerbClientConfiguration@@@Z"}
@@ -91,7 +91,7 @@
 {"/rva":188852,"/size":64,"/vaddr":6442639796,"@id":"?Reset@ShStrW@@QEAAXXZ"}
 {"/rva":50860,"/size":44,"/vaddr":6442501804,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/rva":1485248,"/size":16,"/vaddr":6443936192,"@id":"?TpmGetEndorsementKeyCertificateState@@YAJPEAW4TpmEKCertState@@@Z"}
-{"/rva":3123800,"/size":0,"/vaddr":6445574744,"@id":"?_tlgEvent@?3???$ReportTestResult@$04$0EAAAAAAAAAAE@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?3???$ReportTestResult@$04$0EAAAAAAAAAAE@@123@SAX0@Z@B"}
+{"/rva":3123816,"/size":0,"/vaddr":6445574760,"@id":"?_tlgEvent@?3???$ReportTestResult@$04$0EAAAAAAAAAAE@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?3???$ReportTestResult@$04$0EAAAAAAAAAAE@@123@SAX0@Z@B"}
 {"/rva":725216,"/size":0,"/vaddr":6443176160,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAdtAuditLogonProcessRegistration@@YAXPEAGPEAU_LUID@@PEAU_TOKEN_USER@@@Z"}
 {"/rva":725232,"/size":0,"/vaddr":6443176176,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAdtOpenPerUserAuditingKey@@YAJXZ"}
 {"/rva":584416,"/size":0,"/vaddr":6443035360,"@id":"?sqlite3_win32_sleep@@YAXK@Z"}
@@ -165,7 +165,7 @@
 {"/procedure_size":7,"/rva":576096,"/size":7,"/vaddr":6443027040,"@id":"TcDeleteFlow"}
 {"/rva":153368,"/size":40,"/vaddr":6442604312,"@id":"TipInitialize"}
 {"/rva":1184656,"/size":208,"/vaddr":6443635600,"@id":"UpdatePackageStatusForUser"}
-{"/rva":2000952,"/size":0,"/vaddr":6444451896,"@id":"UserStringKey"}
+{"/rva":2000968,"/size":0,"/vaddr":6444451912,"@id":"UserStringKey"}
 {"/procedure_size":11,"/rva":1449408,"/size":11,"/vaddr":6443900352,"@id":"VarBstrFromBool"}
 {"/rva":154076,"/size":320,"/vaddr":6442605020,"@id":"WilInitialize"}
 {"/procedure_size":29,"/rva":1529648,"/size":29,"/vaddr":6443980592,"@id":"WinStationNameFromLogonIdW"}

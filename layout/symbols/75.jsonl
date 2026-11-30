@@ -58,7 +58,7 @@
 {"/rva":2808192,"/size":0,"/vaddr":6445259136,"@id":"??_C@_0BK@JEKBPMLC@DwmGetTransportAttributes@"}
 {"/rva":2940888,"/size":0,"/vaddr":6445391832,"@id":"??_C@_0BK@JEKGBNEM@VariantToUInt64ArrayAlloc@"}
 {"/rva":2823456,"/size":0,"/vaddr":6445274400,"@id":"??_C@_0BK@KKANPEGK@FwCopyWFAddressesContents@"}
-{"/rva":3138232,"/size":0,"/vaddr":6445589176,"@id":"??_C@_0BK@NDKACCDN@CreateFileW?5?$CFu?5timeout?5?$CFu@"}
+{"/rva":3138248,"/size":0,"/vaddr":6445589192,"@id":"??_C@_0BK@NDKACCDN@CreateFileW?5?$CFu?5timeout?5?$CFu@"}
 {"/rva":2885560,"/size":0,"/vaddr":6445336504,"@id":"??_C@_0BL@JAFKIOBB@PersistentRegPathSetString@"}
 {"/rva":2549320,"/size":0,"/vaddr":6445000264,"@id":"??_C@_0BL@MOOHMHII@WNetCancelConnection2WStub@"}
 {"/rva":2918816,"/size":0,"/vaddr":6445369760,"@id":"??_C@_0BL@OMAAGLKL@StgOpenStorageOnILockBytes@"}
@@ -112,10 +112,10 @@
 {"/rva":2880024,"/size":0,"/vaddr":6445330968,"@id":"??_C@_0P@HNJFGGMO@MFGetPlaneSize@"}
 {"/rva":3024840,"/size":0,"/vaddr":6445475784,"@id":"??_C@_0P@IGFJGAED@GetWindowLongW@"}
 {"/rva":3019848,"/size":0,"/vaddr":6445470792,"@id":"??_C@_0P@LGJDOLPD@TabbedTextOutW@"}
-{"/rva":3132440,"/size":0,"/vaddr":6445583384,"@id":"??_C@_15BPLGCDCE@?$PP?$LM?$AA?$BD@"}
-{"/rva":3133648,"/size":0,"/vaddr":6445584592,"@id":"??_C@_15MGBJBKN@?$AA9?$AA?0@"}
+{"/rva":3132456,"/size":0,"/vaddr":6445583400,"@id":"??_C@_15BPLGCDCE@?$PP?$LM?$AA?$BD@"}
+{"/rva":3133664,"/size":0,"/vaddr":6445584608,"@id":"??_C@_15MGBJBKN@?$AA9?$AA?0@"}
 {"/rva":2462224,"/size":0,"/vaddr":6444913168,"@id":"??_C@_1BC@FICMKHCF@?$AAH?$AAo?$AAs?$AAt?$AAn?$AAa?$AAm?$AAe@"}
-{"/rva":3169968,"/size":0,"/vaddr":6445620912,"@id":"??_C@_1FA@NMDPIOEE@?$AA?2?$AA?$HL?$AA3?$AA6?$AAB?$AAB?$AAB?$AA7?$AA4?$AA5?$AA?9?$AA0?$AA9?$AA9?$AA9@"}
+{"/rva":3170112,"/size":0,"/vaddr":6445621056,"@id":"??_C@_1FA@NMDPIOEE@?$AA?2?$AA?$HL?$AA3?$AA6?$AAB?$AAB?$AAB?$AA7?$AA4?$AA5?$AA?9?$AA0?$AA9?$AA9?$AA9@"}
 {"/rva":3102064,"/size":0,"/vaddr":6445553008,"@id":"??_C@_1HK@BDCJFGLI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":2459728,"/size":0,"/vaddr":6444910672,"@id":"??_C@_1IG@HDHPCFON@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":656240,"/size":16,"/vaddr":6443107184,"@id":"?GetZoneFromUrlPrivate@@YAJPEAUIInternetSecurityManager@@PEBGPEAKKK2@Z"}
@@ -123,7 +123,7 @@
 {"/rva":74696,"/size":0,"/vaddr":6442525640,"@id":"?SetValueFromString@StringBuffer@Common@@QEAAJPEBG@Z"}
 {"/rva":1484752,"/size":0,"/vaddr":6443935696,"@id":"?TpmGetOwnerAuth@@YAJPEAIPEAG@Z"}
 {"/rva":804240,"/size":304,"/vaddr":6443255184,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z"}
-{"/rva":3126207,"/size":0,"/vaddr":6445577151,"@id":"?__hInner_Meta@?1???0StaticHandle@TestInProductionTelemetry@details@tip@@QEAA@XZ@4U<unnamed-type-__hInner_Meta>@?1???01234@QEAA@XZ@B"}
+{"/rva":3126223,"/size":0,"/vaddr":6445577167,"@id":"?__hInner_Meta@?1???0StaticHandle@TestInProductionTelemetry@details@tip@@QEAA@XZ@4U<unnamed-type-__hInner_Meta>@?1???01234@QEAA@XZ@B"}
 {"/rva":742396,"/size":52,"/vaddr":6443193340,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"}
 {"/procedure_size":29,"/rva":1440752,"/size":29,"/vaddr":6443891696,"@id":"ASN1BEREncFlush"}
 {"/procedure_size":29,"/rva":1441504,"/size":29,"/vaddr":6443892448,"@id":"ASN1CEREncNewBlkElement"}
@@ -330,6 +330,6 @@
 {"/rva":725776,"/size":0,"/vaddr":6443176720,"@id":"ext_ms_win_smbshare_browserclient_l1_1_0_NetServerEnum"}
 {"/rva":725264,"/size":0,"/vaddr":6443176208,"@id":"ext_ms_win_storage_sense_l1_2_0_GetStorageSettings"}
 {"/procedure_size":7,"/rva":676096,"/size":7,"/vaddr":6443127040,"@id":"ldap_value_free_len"}
-{"/rva":3136208,"/size":0,"/vaddr":6445587152,"@id":"nBitBase64"}
+{"/rva":3136224,"/size":0,"/vaddr":6445587168,"@id":"nBitBase64"}
 {"/procedure_size":272,"/rva":333664,"/size":272,"/vaddr":6442784608,"@id":"std::vector<tip::details::AggregateReport,tip::details_abi::allocator<tip::details::AggregateReport> >::_Emplace_reallocate<tip::details::AggregateReport const &>"}
 {"/rva":3452992,"/size":0,"/vaddr":6445903936,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLA"}

@@ -89,10 +89,10 @@
 {"/rva":3053800,"/size":0,"/vaddr":6445504744,"@id":"??_C@_0M@OCNEDFKD@WerUIDelete@"}
 {"/rva":3014720,"/size":0,"/vaddr":6445465664,"@id":"??_C@_0N@CPIJMPJK@PdcPortClose@"}
 {"/rva":2847368,"/size":0,"/vaddr":6445298312,"@id":"??_C@_0N@NCKIACPP@GdipFillPath@"}
-{"/rva":3133040,"/size":0,"/vaddr":6445583984,"@id":"??_C@_15EKOOGJJN@?$PP?P?$PP?$LI@"}
-{"/rva":3133904,"/size":0,"/vaddr":6445584848,"@id":"??_C@_15HMHJFLCG@?$AAE?$AAI@"}
-{"/rva":3132976,"/size":0,"/vaddr":6445583920,"@id":"??_C@_15NJOJHDMO@?$AAt?$AAm@"}
-{"/rva":3133256,"/size":0,"/vaddr":6445584200,"@id":"??_C@_15POKKAJMJ@?$PP?P?$PP?$NM@"}
+{"/rva":3133056,"/size":0,"/vaddr":6445584000,"@id":"??_C@_15EKOOGJJN@?$PP?P?$PP?$LI@"}
+{"/rva":3133920,"/size":0,"/vaddr":6445584864,"@id":"??_C@_15HMHJFLCG@?$AAE?$AAI@"}
+{"/rva":3132992,"/size":0,"/vaddr":6445583936,"@id":"??_C@_15NJOJHDMO@?$AAt?$AAm@"}
+{"/rva":3133272,"/size":0,"/vaddr":6445584216,"@id":"??_C@_15POKKAJMJ@?$PP?P?$PP?$NM@"}
 {"/rva":2661408,"/size":0,"/vaddr":6445112352,"@id":"??_C@_1CG@CMPNFOPM@?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AAE?$AAx?$AAW?$AA_?$AAW@"}
 {"/rva":576880,"/size":0,"/vaddr":6443027824,"@id":"?CDPShutdown@@YAXXZ"}
 {"/rva":576880,"/size":0,"/vaddr":6443027824,"@id":"?CDPUninitializeUserService@@YAXXZ"}
@@ -170,7 +170,7 @@
 {"/procedure_size":7,"/rva":644704,"/size":7,"/vaddr":6443095648,"@id":"VerifySignature"}
 {"/procedure_size":7,"/rva":666176,"/size":7,"/vaddr":6443117120,"@id":"WFDSConMgrQueryStatus"}
 {"/procedure_size":29,"/rva":1354224,"/size":29,"/vaddr":6443805168,"@id":"WIMSetBootImage"}
-{"/rva":3128896,"/size":0,"/vaddr":6445579840,"@id":"WNF_NLS_LOCALE_INFO_CHANGED"}
+{"/rva":3128912,"/size":0,"/vaddr":6445579856,"@id":"WNF_NLS_LOCALE_INFO_CHANGED"}
 {"/procedure_size":30,"/rva":1533952,"/size":30,"/vaddr":6443984896,"@id":"WSARecvFrom"}
 {"/procedure_size":16,"/rva":1535440,"/size":16,"/vaddr":6443986384,"@id":"WSDAddFirewallCheck"}
 {"/procedure_size":29,"/rva":1539712,"/size":29,"/vaddr":6443990656,"@id":"WTSWaitSystemEvent"}

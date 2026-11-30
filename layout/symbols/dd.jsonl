@@ -73,7 +73,7 @@
 {"/rva":2706512,"/size":0,"/vaddr":6445157456,"@id":"??_C@_0CG@GDFEEKPC@ext?9ms?9win?9appcompat?9aepic?9l1?91@"}
 {"/rva":2706352,"/size":0,"/vaddr":6445157296,"@id":"??_C@_0CH@FEABEKML@ext?9ms?9win?9appcompat?9pcacli?9l1?9@"}
 {"/rva":2677872,"/size":0,"/vaddr":6445128816,"@id":"??_C@_0CH@IOBHHBLG@ext?9ms?9win?9setupapi?9logging?9l1?9@"}
-{"/rva":3154584,"/size":0,"/vaddr":6445605528,"@id":"??_C@_0CL@COMGECJO@Package?5?$CFI64X?5not?5registered?5to@"}
+{"/rva":3154600,"/size":0,"/vaddr":6445605544,"@id":"??_C@_0CL@COMGECJO@Package?5?$CFI64X?5not?5registered?5to@"}
 {"/rva":3008408,"/size":0,"/vaddr":6445459352,"@id":"??_C@_0CL@CPJCODLD@TpmManufacturerVersion_From_Tpm@"}
 {"/rva":3000912,"/size":0,"/vaddr":6445451856,"@id":"??_C@_0CL@MMPMIHHM@AccountsMgmtVerifyExchangeMailB@"}
 {"/rva":2685328,"/size":0,"/vaddr":6445136272,"@id":"??_C@_0CP@CBOEMEOO@ext?9ms?9win?9resourcemanager?9game@"}
@@ -93,8 +93,8 @@
 {"/rva":3067976,"/size":0,"/vaddr":6445518920,"@id":"??_C@_0O@OACDHHHL@waveInMessage@"}
 {"/rva":3008800,"/size":0,"/vaddr":6445459744,"@id":"??_C@_0P@HLGPMKOF@TpmIsLockedOut@"}
 {"/rva":3007232,"/size":0,"/vaddr":6445458176,"@id":"??_C@_0P@PKKIABEM@TbCreateCEvent@"}
-{"/rva":3133320,"/size":0,"/vaddr":6445584264,"@id":"??_C@_15PCBJCGNC@?$AA?$CG?$AAI@"}
-{"/rva":3139376,"/size":0,"/vaddr":6445590320,"@id":"??_C@_1CI@MFPGIJOH@?$AAG?$AAe?$AAt?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAA?$AAp?$AAp?$AAD?$AAa?$AAt@"}
+{"/rva":3133336,"/size":0,"/vaddr":6445584280,"@id":"??_C@_15PCBJCGNC@?$AA?$CG?$AAI@"}
+{"/rva":3139392,"/size":0,"/vaddr":6445590336,"@id":"??_C@_1CI@MFPGIJOH@?$AAG?$AAe?$AAt?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAA?$AAp?$AAp?$AAD?$AAa?$AAt@"}
 {"/rva":1365584,"/size":0,"/vaddr":6443816528,"@id":"?CDPCreateDeviceQueryForUser@@YAJ_KPEAPEAPEAX@Z"}
 {"/rva":585984,"/size":16,"/vaddr":6443036928,"@id":"?DispBrokerTraceLogHelper@@YAXKPEBDPEBGZZ"}
 {"/rva":1360256,"/size":48,"/vaddr":6443811200,"@id":"?EventAccessControlDLOAD@@YAKPEAU_GUID@@KPEAXKE@Z"}
@@ -150,7 +150,7 @@
 {"/procedure_size":4,"/rva":592576,"/size":4,"/vaddr":6443043520,"@id":"SampGetNextUnmodifiedRidFromIndex"}
 {"/procedure_size":7,"/rva":644496,"/size":7,"/vaddr":6443095440,"@id":"SceWrapperExportSecurityProfile"}
 {"/rva":1262704,"/size":176,"/vaddr":6443713648,"@id":"SetConsoleNumberOfCommandsInternal"}
-{"/rva":3302104,"/size":0,"/vaddr":6445753048,"@id":"SetLastError#1"}
+{"/rva":3302184,"/size":0,"/vaddr":6445753128,"@id":"SetLastError#1"}
 {"/rva":613024,"/size":16,"/vaddr":6443063968,"@id":"SetManagedExternally"}
 {"/procedure_size":7,"/rva":623968,"/size":7,"/vaddr":6443074912,"@id":"SslExpandPreSharedKey"}
 {"/procedure_size":7,"/rva":653264,"/size":7,"/vaddr":6443104208,"@id":"SspirAcquireCredentialsHandle"}
