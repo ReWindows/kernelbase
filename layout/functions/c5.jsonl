@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":78336,"/size":80,"@id":"?Accept@URL_STRING@@QEAAXPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742348,"/size":156,"@id":"?ApplicationUserModelIdFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742300,"/size":156,"@id":"?ApplicationUserModelIdFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":754852,"/size":304,"@id":"?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":755388,"/size":104,"@id":"?PeekAndCloseDirectoryHandle@FindDataStack@@QEAAHPEAPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93744,"/size":248,"@id":"?_SetStr@ShStrW@@AEAAJPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502192,"/size":16,"@id":"AppCache_BrowserQuota_GetAppCacheUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502128,"/size":16,"@id":"AppCache_BrowserQuota_GetAppCacheUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773492,"/size":276,"@id":"BasepTrackDataFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407968,"/size":84,"@id":"ClassesEnumTableInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288112,"/size":112,"@id":"CompareStringOrdinal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815088,"/size":400,"@id":"CoreUICallCreateEndpointHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815072,"/size":432,"@id":"CoreUICallCreateEndpointHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434672,"/size":32,"@id":"GetEnabledXStateFeatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635520,"/size":176,"@id":"GetFullPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620224,"/size":80,"@id":"GetPreviousFgPolicyRefreshInfoInternal"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":227608,"/size":124,"@id":"?CheckForRemovableMediaEfsEncryption@TrustLabelAceHelpers@@CAJPEAXPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285084,"/size":48,"@id":"?StringCchLengthW@CommonHelper@@SA?BJPEBG_KPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462296,"/size":488,"@id":"?_PrivCreateRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752336,"/size":104,"@id":"AppXLookupMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752288,"/size":104,"@id":"AppXLookupMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":810672,"/size":76,"@id":"BaseSetNetbiosName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182720,"/size":6572,"@id":"BasepCopyFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380016,"/size":716,"@id":"BasepNotifyTrackingService"}

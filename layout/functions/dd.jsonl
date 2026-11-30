@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":703312,"/size":48,"@id":"QueryThreadpoolStackInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725984,"/size":112,"@id":"RegDeleteTreeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639744,"/size":128,"@id":"StrCatChainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746816,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746768,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}

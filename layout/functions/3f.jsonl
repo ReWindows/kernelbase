@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":90760,"/size":204,"@id":"?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749068,"/size":148,"@id":"?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749020,"/size":148,"@id":"?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332128,"/size":128,"@id":"?SchemeTypeFromStringW@@YA?AW4URL_SCHEME@@PEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428040,"/size":264,"@id":"CreateTransientLocales"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432512,"/size":16,"@id":"GetCommandLineA"}
