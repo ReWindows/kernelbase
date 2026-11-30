@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":43248,"/size":700,"@id":"GetVolumeInformationByHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160160,"/size":560,"@id":"IsValidLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445184,"/size":16,"@id":"LoadLibraryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845968,"/size":32,"@id":"PSPropertyBag_ReadPOINTL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845856,"/size":32,"@id":"PSPropertyBag_ReadPOINTL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473520,"/size":32,"@id":"PathCchRemoveBackslash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661152,"/size":352,"@id":"PathCreateFromUrlA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":840384,"/size":48,"@id":"ProcessActionQueue"}

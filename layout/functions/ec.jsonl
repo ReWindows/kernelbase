@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":755892,"/size":244,"@id":"?LogDMRApplicationNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666888,"/size":32,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":814320,"/size":156,"@id":"BasepCpuSetIdListToMasks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842416,"/size":46,"@id":"D3D11CreateDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842480,"/size":46,"@id":"D3D11CreateDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":802048,"/size":96,"@id":"DebugActiveProcessStop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":794406,"/size":136,"@id":"EnumResourceTypesInternal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234172,"/size":100,"@id":"GetSortNodeFromToken"}
@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":699792,"/size":108,"@id":"NlsConvertGroupingStringToUINT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":731024,"/size":48,"@id":"PathStripToRootA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105376,"/size":544,"@id":"RegLoadMUIStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515488,"/size":6,"@id":"RpcBindingFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515968,"/size":16,"@id":"SHGetFolderPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515520,"/size":6,"@id":"RpcBindingFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515984,"/size":16,"@id":"SHGetFolderPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414336,"/size":48,"@id":"SetSecurityDescriptorDacl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46480,"/size":96,"@id":"SharedLocalIsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465952,"/size":64,"@id":"Wow64DisableWow64FsRedirection"}

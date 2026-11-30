@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":83008,"/size":1904,"@id":"CompareStringOrdinalCounted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52016,"/size":192,"@id":"GetApplicationUserModelIdFromToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407328,"/size":64,"@id":"GetProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515408,"/size":13,"@id":"Ndr64AsyncClientCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515392,"/size":13,"@id":"Ndr64AsyncClientCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165792,"/size":140,"@id":"OpenGlobalizationUserSettingsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36288,"/size":256,"@id":"PathCchRenameExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847376,"/size":28,"@id":"PathGetPathDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847280,"/size":28,"@id":"PathGetPathDisplayName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":731968,"/size":416,"@id":"SHRegQueryInfoUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":781264,"/size":240,"@id":"StmCoalesceChunks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234992,"/size":1264,"@id":"WideCharToMultiByte"}

@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":38272,"/size":176,"@id":"PsmGetApplicationNameFromKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38992,"/size":148,"@id":"PsmGetPackageFullNameFromKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171952,"/size":496,"@id":"RegCreateKeyExInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516880,"/size":10,"@id":"SHGetInstanceExplorer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516864,"/size":10,"@id":"SHGetInstanceExplorer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335712,"/size":96,"@id":"SetWaitableTimer"}
