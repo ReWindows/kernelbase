@@ -1,6 +1,5 @@
 {"@id":"ConsoleAttachOrAllocate","symbol_ids":["ConsoleAttachOrAllocate"]}
 {"@id":"IsWerGetFlagsWorkerPresent","symbol_ids":["IsWerGetFlagsWorkerPresent","IsWerSetFlagsWorkerPresent"]}
-{"@id":"LookupAccountSidW","symbol_ids":["LookupAccountSidW"]}
 {"@id":"PerfDecrementULongCounterValue","symbol_ids":["PerfDecrementULongCounterValue"]}
 {"@id":"PrivilegeCheck","symbol_ids":["PrivilegeCheck"]}
 {"@id":"SetThreadPriorityBoost","symbol_ids":["SetThreadPriorityBoost"]}

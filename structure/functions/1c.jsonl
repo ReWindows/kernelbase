@@ -2,12 +2,10 @@
 {"@id":"BaseRegEnumKeyOld","symbol_ids":["BaseRegEnumKeyOld"]}
 {"@id":"BasepBuildPackageSecurityDescriptor","symbol_ids":["BasepBuildPackageSecurityDescriptor"]}
 {"@id":"BasepUnicodeStringToAnsiSize","symbol_ids":["BasepUnicodeStringToAnsiSize"]}
-{"@id":"GUIDFromStringA","symbol_ids":["GUIDFromStringA","GUIDFromStringW","IncrSystemTime"]}
 {"@id":"GetTempFileNameW","symbol_ids":["GetTempFileNameW"]}
 {"@id":"PerfpCloseInstance","symbol_ids":["PerfpCloseInstance"]}
 {"@id":"PerfpCreateInstance","symbol_ids":["PerfpCreateInstance"]}
 {"@id":"PsmGetApplicationNameFromKey","symbol_ids":["PsmGetApplicationNameFromKey"]}
 {"@id":"PsmGetPackageFullNameFromKey","symbol_ids":["PsmGetPackageFullNameFromKey"]}
 {"@id":"RegCreateKeyExInternalW","symbol_ids":["RegCreateKeyExInternalW"]}
-{"@id":"SHGetInstanceExplorer","symbol_ids":["SHGetInstanceExplorer","WMCreateEditor","WMCreateProfileManager","WMCreateReaderPriv"]}
 {"@id":"SetWaitableTimer","symbol_ids":["SetWaitableTimer"]}

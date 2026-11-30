@@ -1,6 +1,6 @@
 {"@id":"?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z","symbol_ids":["?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"]}
 {"@id":"?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"]}
-{"@id":"ConvertChar","symbol_ids":["ConvertChar"]}
+{"@id":"CreateRandomAccessStreamOnPlaceholderFile","symbol_ids":["CreateRandomAccessStreamOnPlaceholderFile"]}
 {"@id":"DeleteVolumeMountPointW","symbol_ids":["DeleteVolumeMountPointW"]}
 {"@id":"EnumTableAddKey","symbol_ids":["EnumTableAddKey"]}
 {"@id":"IsCharPunctW","symbol_ids":["IsCharPunctW"]}

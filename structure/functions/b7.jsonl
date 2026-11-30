@@ -1,12 +1,11 @@
 {"@id":"?FeedUntil@URL@@AEAAPEBGPEBGPEAVURL_STRING@@GGGG@Z","symbol_ids":["?FeedUntil@URL@@AEAAPEBGPEBGPEAVURL_STRING@@GGGG@Z"]}
-{"@id":"?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z","symbol_ids":["?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z","_PrivUpdateUSKeyComponent"]}
+{"@id":"?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z","symbol_ids":["?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z"]}
 {"@id":"BaseRegGetClassKeyValueState","symbol_ids":["BaseRegGetClassKeyValueState"]}
 {"@id":"CheckEnumFlags","symbol_ids":["CheckEnumFlags"]}
 {"@id":"CreateProcessW","symbol_ids":["CreateProcessW"]}
 {"@id":"NlsCompareInvariantNoCase","symbol_ids":["NlsCompareInvariantNoCase"]}
 {"@id":"QueryFullProcessImageNameW","symbol_ids":["QueryFullProcessImageNameW"]}
 {"@id":"SetSystemTime","symbol_ids":["SetSystemTime"]}
-{"@id":"SetUserLocale","symbol_ids":["SetUserLocale"]}
 {"@id":"_PrivCopyOffloadStatus","symbol_ids":["_PrivCopyOffloadStatus"]}
 {"@id":"__imp_load_MIDL_user_free_Ext","symbol_ids":["__imp_load_MIDL_user_free_Ext"]}
 {"@id":"__imp_load_TermsrvGetWindowsDirectoryA","symbol_ids":["__imp_load_TermsrvGetWindowsDirectoryA"]}

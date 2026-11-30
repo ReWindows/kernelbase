@@ -2,8 +2,6 @@
 {"@id":"?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z"]}
 {"@id":"AllocateUserPhysicalPages","symbol_ids":["AllocateUserPhysicalPages"]}
 {"@id":"BaseRegGetKeySecurityOldInternal","symbol_ids":["BaseRegGetKeySecurityOldInternal"]}
-{"@id":"DBL_BSLASH","symbol_ids":["DBL_BSLASH"]}
-{"@id":"DsEnumerateDomainTrustsW","symbol_ids":["DsEnumerateDomainTrustsW"]}
 {"@id":"EnumerateStateContainerItems","symbol_ids":["EnumerateStateContainerItems"]}
 {"@id":"FileTimeToLocalFileTime","symbol_ids":["FileTimeToLocalFileTime"]}
 {"@id":"GetCurrentNlsCache","symbol_ids":["GetCurrentNlsCache"]}

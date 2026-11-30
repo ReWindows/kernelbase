@@ -1,11 +1,8 @@
 {"@id":"?PathIsUNCExA@@YAHPEBDPEAPEBD@Z","symbol_ids":["?PathIsUNCExA@@YAHPEBDPEAPEBD@Z"]}
-{"@id":"GetOverlappedResult_Vista","symbol_ids":["GetOverlappedResult_Vista","WintrustGetRegPolicyFlags"]}
+{"@id":"GetOverlappedResult_Vista","symbol_ids":["GetOverlappedResult_Vista"]}
 {"@id":"GetPackageVolumeSisPath","symbol_ids":["GetPackageVolumeSisPath"]}
 {"@id":"GetUnicodeFileInfo","symbol_ids":["GetUnicodeFileInfo"]}
-{"@id":"PBKDF2","symbol_ids":["PBKDF2"]}
 {"@id":"PathParseIconLocationA","symbol_ids":["PathParseIconLocationA"]}
 {"@id":"RemoveDirectoryW","symbol_ids":["RemoveDirectoryW"]}
-{"@id":"SHGetFolderPathAndSubDirA","symbol_ids":["SHGetFolderPathAndSubDirA"]}
 {"@id":"VerQueryValueA","symbol_ids":["VerQueryValueA"]}
-{"@id":"WdiGetScenarioInfo","symbol_ids":["WdiGetScenarioInfo"]}
 {"@id":"__imp_load_QueryApplicationCapabilities","symbol_ids":["__imp_load_QueryApplicationCapabilities"]}

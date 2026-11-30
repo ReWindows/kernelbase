@@ -1,6 +1,5 @@
-{"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z","symbol_ids":["?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z","ARI::DependencyMiniRepository::Open"]}
+{"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z","symbol_ids":["?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z"]}
 {"@id":"ClosePrivateNamespace","symbol_ids":["ClosePrivateNamespace"]}
-{"@id":"DnsNameCompareEx_W","symbol_ids":["DnsNameCompareEx_W"]}
 {"@id":"GetHandleInformation","symbol_ids":["GetHandleInformation"]}
 {"@id":"InitOnceComplete","symbol_ids":["InitOnceComplete"]}
 {"@id":"IsValidGroupingString","symbol_ids":["IsValidGroupingString"]}

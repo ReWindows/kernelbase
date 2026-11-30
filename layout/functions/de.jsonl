@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":738752,"/size":124,"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446448,"/size":288,"@id":"ConvertThreadToFiberEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420908,"/size":88,"@id":"DisablePredefinedHandleTableForIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487044,"/size":92,"@id":"IsQuirkIsEnabledForPackage3WorkerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399888,"/size":80,"@id":"PcwCreateQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217392,"/size":1040,"@id":"RegEnumValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821152,"/size":30,"@id":"SqmGetFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638288,"/size":48,"@id":"UrlCombineA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484624,"/size":20,"@id":"__imp_load_BaseRegOpenKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737920,"/size":124,"@id":"?EtwIncrementPackageStatusVersionError@Internal@ARI@@YAXJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446144,"/size":288,"@id":"ConvertThreadToFiberEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420604,"/size":88,"@id":"DisablePredefinedHandleTableForIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486740,"/size":92,"@id":"IsQuirkIsEnabledForPackage3WorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399584,"/size":80,"@id":"PcwCreateQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217376,"/size":1040,"@id":"RegEnumValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637520,"/size":48,"@id":"UrlCombineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484320,"/size":20,"@id":"__imp_load_BaseRegOpenKey"}
