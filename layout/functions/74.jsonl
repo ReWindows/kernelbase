@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":283740,"/size":237,"@id":"?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11476,"/size":96,"@id":"AddTimeZoneRule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517728,"/size":10,"@id":"DirBind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517712,"/size":10,"@id":"DirBind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120456,"/size":2200,"@id":"GetCalendarInfoWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769792,"/size":272,"@id":"GetPackagePathOnVolume"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338928,"/size":224,"@id":"GetProcAddressForCaller"}
@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":820720,"/size":288,"@id":"GetThreadDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437696,"/size":64,"@id":"McGenEventRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438032,"/size":48,"@id":"SetSecurityDescriptorOwner"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519488,"/size":16,"@id":"sqlite3_db_config"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519520,"/size":16,"@id":"sqlite3_db_config"}

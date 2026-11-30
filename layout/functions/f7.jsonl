@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":441736,"/size":136,"@id":"RtlStringCbPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524463,"/size":32,"@id":"SizeofResource$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":845152,"/size":19,"@id":"VarNeg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519264,"/size":11,"@id":"WebQueryHttpResponseStatusCode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519280,"/size":11,"@id":"WebQueryHttpResponseStatusCode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502928,"/size":128,"@id":"__tailMerge_ext_ms_win_advapi32_registry_l1_1_0_dll"}

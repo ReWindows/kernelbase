@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":303616,"/size":1056,"@id":"GetPhysicallyInstalledSystemMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692576,"/size":640,"@id":"Internal_EnumSystemCodePages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527480,"/size":123,"@id":"PrivCopyFileExW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850368,"/size":35,"@id":"WdiGetProgress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850304,"/size":35,"@id":"WdiGetProgress"}

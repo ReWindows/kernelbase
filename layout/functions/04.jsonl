@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":257700,"/size":120,"@id":"?NtGetUserSidString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766324,"/size":92,"@id":"?SetEventDescriptor@DependencyMiniRepository@ARI@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349424,"/size":128,"@id":"AllocateAndInitializeSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849056,"/size":38,"@id":"CoInternetCombineIUri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843440,"/size":15,"@id":"GdipCreateBitmapFromGdiDib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849024,"/size":38,"@id":"CoInternetCombineIUri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843504,"/size":15,"@id":"GdipCreateBitmapFromGdiDib"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343392,"/size":708,"@id":"GetFinalPathNameByHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36160,"/size":96,"@id":"LoadStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":764368,"/size":16,"@id":"PackageFullNameFromProductId"}

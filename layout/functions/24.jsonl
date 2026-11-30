@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456912,"/size":176,"@id":"GetAppContainerNamedObjectPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":754352,"/size":80,"@id":"InitializeProcessForWsWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383520,"/size":128,"@id":"PathIsSameRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517616,"/size":6,"@id":"RatingObtainCancel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517600,"/size":6,"@id":"RatingObtainCancel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298576,"/size":368,"@id":"SetFilePointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502156,"/size":240,"@id":"_wsetargv"}

@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":786640,"/size":816,"@id":"?ValidationThreadPoolCallback@AppIntegrityExtensions@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153776,"/size":48,"@id":"BaseSetLastNTError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36080,"/size":80,"@id":"BasepMoveFileCopyProgress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843408,"/size":20,"@id":"GdipCreateBitmapFromScan0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843472,"/size":20,"@id":"GdipCreateBitmapFromScan0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519392,"/size":10,"@id":"GetCacheServerConnection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244976,"/size":48,"@id":"GetSidSubAuthorityCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158512,"/size":128,"@id":"GetTokenInformation"}

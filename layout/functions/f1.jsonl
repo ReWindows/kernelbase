@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":504208,"/size":32,"@id":"__imp_load_BaseIsAppcompatInfrastructureDisabledWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512160,"/size":32,"@id":"__imp_load_PerfRegQueryInfoKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513200,"/size":32,"@id":"__imp_load_TermsrvOpenUserClasses"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511568,"/size":32,"@id":"api_ms_win_core_multipleproviderrouter_l1_1_0_DoBroadcastSystemMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511520,"/size":32,"@id":"api_ms_win_core_multipleproviderrouter_l1_1_0_DoBroadcastSystemMessage"}

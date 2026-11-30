@@ -4,12 +4,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":465040,"/size":12,"@id":"CalculateAspectRatio"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89280,"/size":100,"@id":"CharUpperBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721744,"/size":36,"@id":"CompareStringsCaseInsensitive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842448,"/size":32,"@id":"CreateDUIWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842480,"/size":32,"@id":"CreateDUIWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246016,"/size":192,"@id":"GetApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710992,"/size":140,"@id":"GetCurrencyFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214032,"/size":48,"@id":"GetLengthSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491568,"/size":140,"@id":"PcwSendStatelessNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33936,"/size":80,"@id":"PcwSetQueryItemUserData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128560,"/size":88,"@id":"RestrictRegType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846432,"/size":15,"@id":"RpcServerUnsubscribeForNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846464,"/size":15,"@id":"RpcServerUnsubscribeForNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503264,"/size":32,"@id":"__imp_load_BaseRegDeleteKeyEx"}
