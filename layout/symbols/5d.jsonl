@@ -138,7 +138,7 @@
 {"/procedure_size":7,"/rva":645424,"/size":7,"/vaddr":6443096368,"@id":"MprAdminInterfaceTransportRemove"}
 {"/procedure_size":7,"/rva":649936,"/size":7,"/vaddr":6443100880,"@id":"NCryptSetProperty"}
 {"/procedure_size":7,"/rva":611152,"/size":7,"/vaddr":6443062096,"@id":"NetDfsGetInfo"}
-{"/rva":1453344,"/size":0,"/vaddr":6443904288,"@id":"NgcGetDefaultDecryptionKeyName"}
+{"/rva":1453344,"/size":48,"/vaddr":6443904288,"@id":"NgcGetDefaultDecryptionKeyName"}
 {"/procedure_size":29,"/rva":1423968,"/size":29,"/vaddr":6443874912,"@id":"OpenProcessToken#1"}
 {"/procedure_size":1918,"/rva":167568,"/size":1918,"/vaddr":6442618512,"@id":"PathCchCanonicalizeEx#1"}
 {"/procedure_size":5,"/rva":678736,"/size":5,"/vaddr":6443129680,"@id":"PathFindFileNameW#1"}

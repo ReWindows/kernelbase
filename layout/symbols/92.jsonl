@@ -112,7 +112,7 @@
 {"/procedure_size":7,"/rva":1515168,"/size":7,"/vaddr":6443966112,"@id":"NdfCreateWinSockIncident"}
 {"/procedure_size":7,"/rva":667104,"/size":7,"/vaddr":6443118048,"@id":"NetUserEnum"}
 {"/procedure_size":16,"/rva":1506816,"/size":16,"/vaddr":6443957760,"@id":"NetpSetLsaPrimaryDomain"}
-{"/rva":1453584,"/size":48,"/vaddr":6443904528,"@id":"NgcGetKeyImplType"}
+{"/rva":1453584,"/size":96,"/vaddr":6443904528,"@id":"NgcGetKeyImplType"}
 {"/procedure_size":4,"/rva":599408,"/size":4,"/vaddr":6443050352,"@id":"NotifyServiceStatusChangeW"}
 {"/procedure_size":7,"/rva":777296,"/size":7,"/vaddr":6443228240,"@id":"OleFlushClipboard"}
 {"/procedure_size":4,"/rva":627424,"/size":4,"/vaddr":6443078368,"@id":"OshPvAlloc"}

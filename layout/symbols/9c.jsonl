@@ -144,7 +144,6 @@
 {"/rva":640080,"/size":16,"/vaddr":6443091024,"@id":"MFCreateMediaSession"}
 {"/rva":650896,"/size":16,"/vaddr":6443101840,"@id":"NduUnregisterByteCountLimit"}
 {"/procedure_size":7,"/rva":666976,"/size":7,"/vaddr":6443117920,"@id":"NetGroupEnum"}
-{"/rva":1453344,"/size":48,"/vaddr":6443904288,"@id":"NgcGetLogonDecryptionKeyName"}
 {"/rva":1520640,"/size":16,"/vaddr":6443971584,"@id":"OmaDmWaitForAllSessionsCompletion"}
 {"/procedure_size":7,"/rva":1520816,"/size":7,"/vaddr":6443971760,"@id":"OneSettingsGetResponseWideStringProperty"}
 {"/rva":659680,"/size":16,"/vaddr":6443110624,"@id":"PdhGetRawCounterArrayA"}
