@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":733584,"/size":192,"@id":"SetConsoleScreenBufferInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509776,"/size":32,"@id":"__imp_load_BasepReleaseSxsCreateProcessUtilityStruct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501936,"/size":32,"@id":"__imp_load_FindActCtxSectionStringWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506704,"/size":32,"@id":"api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506752,"/size":32,"@id":"api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA"}

@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":82480,"/size":100,"@id":"StrChrIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191232,"/size":124,"@id":"StringCbPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316592,"/size":80,"@id":"UnmapViewOfFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506800,"/size":32,"@id":"api_ms_win_appmodel_state_l1_1_0_AcquireStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506272,"/size":32,"@id":"api_ms_win_appmodel_state_l1_1_0_AcquireStateLock"}

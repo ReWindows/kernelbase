@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":512832,"/size":16,"@id":"?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512816,"/size":16,"@id":"?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205428,"/size":416,"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805264,"/size":32,"@id":"BadMemoryWnfCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648096,"/size":48,"@id":"DsFreeNgcKey"}
@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":181184,"/size":560,"@id":"IsValidLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445056,"/size":16,"@id":"LoadLibraryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322864,"/size":304,"@id":"LocalBaseRegDeleteValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845632,"/size":32,"@id":"PSPropertyBag_ReadPOINTL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845728,"/size":32,"@id":"PSPropertyBag_ReadPOINTL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471600,"/size":32,"@id":"PathCchRemoveBackslash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675168,"/size":352,"@id":"PathCreateFromUrlA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":840240,"/size":912,"@id":"ProcessActionQueue"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":513264,"/size":80,"@id":"?CleanBrowserEmulationCache@@YAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513248,"/size":96,"@id":"?CleanBrowserEmulationCache@@YAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32044,"/size":160,"@id":"?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785600,"/size":1068,"@id":"?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328588,"/size":372,"@id":"EnumStateChooseNext"}

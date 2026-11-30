@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":464728,"/size":104,"@id":"SetRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679488,"/size":16,"@id":"UrlIsNoHistoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505776,"/size":32,"@id":"__imp_load_EfsClientDuplicateEncryptionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507120,"/size":32,"@id":"api_ms_win_ntuser_sysparams_l1_1_0_ChangeDisplaySettingsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507072,"/size":32,"@id":"api_ms_win_ntuser_sysparams_l1_1_0_ChangeDisplaySettingsExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95984,"/size":672,"@id":"lstrcmpiW"}

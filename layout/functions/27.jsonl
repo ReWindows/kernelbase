@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34364,"/size":68,"@id":"??_GStateChangeNotification@@AEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475200,"/size":16,"@id":"?AfpAdminDisconnect@@YAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32268,"/size":68,"@id":"?CompareMarkWith@URL_STRING@@QEAAKPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514336,"/size":304,"@id":"?UrlmonCreateInstance@@YAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514352,"/size":288,"@id":"?UrlmonCreateInstance@@YAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27576,"/size":60,"@id":"?WininetFixFileSlashes@@YAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328960,"/size":112,"@id":"EnumClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395632,"/size":48,"@id":"GetAce"}

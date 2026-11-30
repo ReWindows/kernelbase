@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25788,"/size":436,"@id":"?BuildFilename@StateLock@@SAJPEAXPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303948,"/size":104,"@id":"?CopyOutA@@YAJPEAVShStrA@@PEADPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512848,"/size":64,"@id":"?KerbKdcReplyContainsTgt@@YAEPEAUKERB_ENCRYPTED_KDC_REPLY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512832,"/size":64,"@id":"?KerbKdcReplyContainsTgt@@YAEPEAUKERB_ENCRYPTED_KDC_REPLY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471856,"/size":48,"@id":"AddAccessDeniedAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409264,"/size":240,"@id":"CharLowerBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":756480,"/size":112,"@id":"CheckIfStateChangeNotificationExists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290220,"/size":280,"@id":"CopyLocaleNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843088,"/size":32,"@id":"DRMIsWindowProtected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844864,"/size":128,"@id":"DRMIsWindowProtected"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682512,"/size":104,"@id":"DeleteCurrentUserRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684640,"/size":268,"@id":"IsValidLanguageGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718816,"/size":228,"@id":"NlsSetUserLocale"}
