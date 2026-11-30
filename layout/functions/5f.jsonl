@@ -1,3 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":538032,"/size":16,"@id":"?KerbClientBuildAsReqAuthenticator@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAUKERB_ADJUSTED_TIME@@PEAUKERB_PA_DATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1061600,"/size":15,"@id":"CoInternetCreateSecurityManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129136,"/size":64,"@id":"GetFullPathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87424,"/size":232,"@id":"GetMunResourceModuleForEnumIfExist"}

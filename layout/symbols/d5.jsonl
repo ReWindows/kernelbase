@@ -109,7 +109,7 @@
 {"/rva":2331720,"/size":0,"/vaddr":6444782664,"@id":"AppModelRuntimeRuntimeCreatePackageFamilyRegistryError"}
 {"/procedure_size":33,"/rva":588368,"/size":33,"/vaddr":6443039312,"@id":"BasepCopyFileCallbackNew$fin$0"}
 {"/procedure_size":6,"/rva":537104,"/size":6,"/vaddr":6442988048,"@id":"CM_Delete_DevNode_Key"}
-{"/rva":1727520,"/size":0,"/vaddr":6444178464,"@id":"Calendar"}
+{"/rva":1727536,"/size":0,"/vaddr":6444178480,"@id":"Calendar"}
 {"/rva":1011824,"/size":112,"/vaddr":6443462768,"@id":"CallEnclave"}
 {"/procedure_size":3,"/rva":528048,"/size":3,"/vaddr":6442978992,"@id":"ClassicSystemParametersInfoW"}
 {"/procedure_size":6,"/rva":536864,"/size":6,"/vaddr":6442987808,"@id":"CredUIPromptForCredentialsW"}

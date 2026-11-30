@@ -127,7 +127,7 @@
 {"/rva":992976,"/size":112,"/vaddr":6443443920,"@id":"GetConsoleSelectionInfo"}
 {"/procedure_size":6,"/rva":556800,"/size":6,"/vaddr":6443007744,"@id":"GetOpenPortorAuthAppAddrAsString"}
 {"/procedure_size":28,"/rva":1059232,"/size":28,"/vaddr":6443510176,"@id":"GetTextExtentExPointI"}
-{"/rva":1727504,"/size":0,"/vaddr":6444178448,"@id":"GregorianKey"}
+{"/rva":1727520,"/size":0,"/vaddr":6444178464,"@id":"GregorianKey"}
 {"/procedure_size":28,"/rva":1059232,"/size":28,"/vaddr":6443510176,"@id":"HttpWebSocketSend"}
 {"/procedure_size":3,"/rva":528048,"/size":3,"/vaddr":6442978992,"@id":"IESqmGetSession"}
 {"/procedure_size":6,"/rva":537072,"/size":6,"/vaddr":6442988016,"@id":"I_NetLogonReadChangeLog"}
