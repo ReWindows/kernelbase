@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54940,"/size":94,"@id":"??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88904,"/size":409,"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0PEAG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231664,"/size":256,"@id":"CreateMutexW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361056,"/size":48,"@id":"GetTickCount64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806864,"/size":128,"@id":"PathRemoveBlanksA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361632,"/size":48,"@id":"GetTickCount64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805648,"/size":128,"@id":"PathRemoveBlanksA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59032,"/size":248,"@id":"QueryValueInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212384,"/size":64,"@id":"StrCmpICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929248,"/size":20,"@id":"UrlEscapeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551519,"/size":145,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928032,"/size":20,"@id":"UrlEscapeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552111,"/size":145,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
