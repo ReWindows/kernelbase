@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":754608,"/size":44,"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456416,"/size":192,"@id":"InitializeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445200,"/size":320,"@id":"LocalOpenCurrentUserLocalSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354320,"/size":192,"@id":"SetEnvironmentVariableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698788,"/size":204,"@id":"SortGetHashCode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695624,"/size":304,"@id":"WriteErasETW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488560,"/size":32,"@id":"__imp_load_BaseFlushAppcompatCacheWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754560,"/size":44,"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456368,"/size":192,"@id":"InitializeContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445152,"/size":320,"@id":"LocalOpenCurrentUserLocalSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354272,"/size":192,"@id":"SetEnvironmentVariableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698740,"/size":204,"@id":"SortGetHashCode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695576,"/size":304,"@id":"WriteErasETW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488512,"/size":32,"@id":"__imp_load_BaseFlushAppcompatCacheWorker"}
