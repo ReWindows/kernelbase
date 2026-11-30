@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":292668,"/size":240,"@id":"?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755556,"/size":72,"@id":"?Pop@FindDataStack@@QEAAXPEAPEAX0PEAPEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282060,"/size":124,"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292652,"/size":240,"@id":"?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755540,"/size":72,"@id":"?Pop@FindDataStack@@QEAAXPEAPEAX0PEAPEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282044,"/size":124,"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8992,"/size":24,"@id":"AppContainerUnregisterSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14160,"/size":416,"@id":"GetAppModelVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229728,"/size":440,"@id":"PathRelativePathToW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766992,"/size":80,"@id":"PcwIsNotifierAlive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640144,"/size":80,"@id":"StrCpyNXW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229712,"/size":440,"@id":"PathRelativePathToW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766976,"/size":80,"@id":"PcwIsNotifierAlive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640128,"/size":80,"@id":"StrCpyNXW"}
