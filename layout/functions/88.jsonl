@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":365100,"/size":244,"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114940,"/size":272,"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":861492,"/size":168,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310088,"/size":128,"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588976,"/size":55,"@id":"BaseDllMapResourceIdW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542768,"/size":80,"@id":"GetFallbackDisplayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234160,"/size":236,"@id":"GetUserOverrideWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517584,"/size":112,"@id":"IsCharAlphaW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459136,"/size":68,"@id":"MapPredefinedRegistryHandleToIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":864432,"/size":144,"@id":"PathAddExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538832,"/size":14,"@id":"VariantInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1062528,"/size":16,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1046224,"/size":89,"@id":"lstrcpyn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364972,"/size":244,"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114812,"/size":272,"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859140,"/size":168,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309960,"/size":128,"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588752,"/size":55,"@id":"BaseDllMapResourceIdW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542640,"/size":80,"@id":"GetFallbackDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234032,"/size":236,"@id":"GetUserOverrideWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517456,"/size":112,"@id":"IsCharAlphaW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459008,"/size":68,"@id":"MapPredefinedRegistryHandleToIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862080,"/size":144,"@id":"PathAddExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538704,"/size":14,"@id":"VariantInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060224,"/size":16,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1043920,"/size":89,"@id":"lstrcpyn"}
