@@ -1,17 +1,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":48472,"/size":293,"@id":"?GetStagedPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":868664,"/size":132,"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867656,"/size":132,"@id":"?ReportFailure_NtStatus@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171692,"/size":88,"@id":"?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263888,"/size":224,"@id":"DeleteStateContainerValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535136,"/size":6,"@id":"EapTls_SaveUserCredentials"}
-{"/cfg_edges":[],"/instructions":[],"/rva":976592,"/size":16,"@id":"GetConsoleCommandHistoryLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535456,"/size":6,"@id":"EapTls_SaveUserCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":975584,"/size":16,"@id":"GetConsoleCommandHistoryLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253584,"/size":20,"@id":"IsDebuggerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":952920,"/size":128,"@id":"McTemplateU0qjj"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541632,"/size":96,"@id":"PcwRegisterCounterSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447504,"/size":80,"@id":"PssWalkMarkerFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447760,"/size":148,"@id":"PsspValidateWin32WalkMarker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":886880,"/size":2528,"@id":"RemoveExtensionProgIds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":951912,"/size":128,"@id":"McTemplateU0qjj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541952,"/size":96,"@id":"PcwRegisterCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447824,"/size":80,"@id":"PssWalkMarkerFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448080,"/size":148,"@id":"PsspValidateWin32WalkMarker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":885872,"/size":2528,"@id":"RemoveExtensionProgIds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104064,"/size":464,"@id":"SHLoadIndirectStringInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1007556,"/size":124,"@id":"SaveProcessHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557900,"/size":18,"@id":"__imp_load_BaseRegUnLoadKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566276,"/size":18,"@id":"__imp_load_BasepPostSuccessAppXExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":934416,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_1ede30d25075fb73de2f4c228178709f> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1006548,"/size":124,"@id":"SaveProcessHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558220,"/size":18,"@id":"__imp_load_BaseRegUnLoadKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566596,"/size":18,"@id":"__imp_load_BasepPostSuccessAppXExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":933408,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_1ede30d25075fb73de2f4c228178709f> >::NotifyFailure"}
