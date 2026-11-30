@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47032,"/size":56,"@id":"??4?$AutoPtr@U_SID@@$1??$AutoPtrDeallocate@U_SID@@@Common@@YAXPEAU1@@Z@Common@@QEAAPEAU_SID@@PEAU2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31124,"/size":128,"@id":"?CheckForRemovableMediaEfsEncryption@TrustLabelAceHelpers@@CAJPEAXPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645120,"/size":128,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":980308,"/size":728,"@id":"?_PrivCreateRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":759956,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@QEAAXPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1145712,"/size":136,"@id":"AppXLookupMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1266752,"/size":80,"@id":"BaseSetNetbiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":980244,"/size":728,"@id":"?_PrivCreateRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759896,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@QEAAXPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1145648,"/size":136,"@id":"AppXLookupMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1266688,"/size":80,"@id":"BaseSetNetbiosName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257568,"/size":13088,"@id":"BasepCopyFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439584,"/size":800,"@id":"BasepNotifyTrackingService"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516512,"/size":240,"@id":"CsrBasepNlsGetUserInfo"}
@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":517616,"/size":416,"@id":"EnumProcesses"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52464,"/size":132,"@id":"GetSharedLocalFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591376,"/size":192,"@id":"KIsSideloadingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066592,"/size":432,"@id":"PathRelativePathToA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066528,"/size":432,"@id":"PathRelativePathToA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366368,"/size":36,"@id":"PeekConsoleInputW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1180964,"/size":480,"@id":"PerfpCreateQueryItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1180900,"/size":480,"@id":"PerfpCreateQueryItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379536,"/size":208,"@id":"StrStrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5136,"/size":176,"@id":"UrlHashW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780280,"/size":34,"@id":"__dllonexit3$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780216,"/size":34,"@id":"__dllonexit3$fin$0"}

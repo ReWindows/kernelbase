@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":704696,"/size":120,"@id":"??$parse_type@_K@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68988,"/size":48,"@id":"?Close@AutoSysAppId@ProcessToken@ARI@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186544,"/size":52,"@id":"?FirstLiveSegment@@YAPEAGPEAGPEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1106868,"/size":156,"@id":"?FixRoamingTimestamps@RoamingTimestampFixer@@SAJPEAXAEBU_FILETIME@@11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1106804,"/size":156,"@id":"?FixRoamingTimestamps@RoamingTimestampFixer@@SAJPEAXAEBU_FILETIME@@11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110528,"/size":678,"@id":"?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568320,"/size":7,"@id":"?LsaOfflineOpenPolicyExternal@@YAJPEAG000PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596164,"/size":67,"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBGAEBUCOMMON_STRING@2@K@Z"}
@@ -9,13 +9,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":272448,"/size":304,"@id":"CreateEventA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572288,"/size":7,"@id":"CurrentDateTimeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482032,"/size":100,"@id":"DelayLoadFailureHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1273968,"/size":16,"@id":"ElfRegisterEventSourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1010208,"/size":96,"@id":"EnumDateFormatsExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792275,"/size":34,"@id":"GetFileVersionInfoByHandle$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1176384,"/size":92,"@id":"PcwSetCounterSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1273904,"/size":16,"@id":"ElfRegisterEventSourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1010144,"/size":96,"@id":"EnumDateFormatsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792211,"/size":34,"@id":"GetFileVersionInfoByHandle$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1176320,"/size":92,"@id":"PcwSetCounterSetSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238044,"/size":424,"@id":"QueryRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98340,"/size":284,"@id":"RTL_TZItoTZI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1205056,"/size":48,"@id":"ReadConsoleOutputA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1204992,"/size":48,"@id":"ReadConsoleOutputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434416,"/size":4984,"@id":"ReplaceFileExInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571664,"/size":5,"@id":"Shell_MergeMenus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377056,"/size":128,"@id":"StrChrA"}

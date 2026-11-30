@@ -6,11 +6,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":248364,"/size":305,"@id":"?GetPersistedRegKeyPath@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53528,"/size":127,"@id":"?GetStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57700,"/size":201,"@id":"?GetSystemAppDataKey@StateSpace@@QEAAJPEAPEAUHKEY__@@PEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1110804,"/size":156,"@id":"?PackageFamilyNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1211152,"/size":96,"@id":"AddAccessDeniedAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1110740,"/size":156,"@id":"?PackageFamilyNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1211088,"/size":96,"@id":"AddAccessDeniedAceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536640,"/size":236,"@id":"BaseRegTranslateToUserClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490908,"/size":844,"@id":"CopyOffloadGetVolumeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1250416,"/size":96,"@id":"GetFileAttributesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1250352,"/size":96,"@id":"GetFileAttributesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566080,"/size":56,"@id":"PcwCollectData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1223072,"/size":144,"@id":"VirtualProtectFromApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780620,"/size":45,"@id":"WerpRegisterFile$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1223008,"/size":144,"@id":"VirtualProtectFromApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780556,"/size":45,"@id":"WerpRegisterFile$fin$0"}

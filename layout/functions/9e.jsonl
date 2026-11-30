@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":982116,"/size":292,"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":982052,"/size":292,"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36124,"/size":353,"@id":"?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255084,"/size":297,"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1270584,"/size":488,"@id":"BaseRegQueryAndMergeValues"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1266832,"/size":532,"@id":"BaseValidateDns"}
-{"/cfg_edges":[],"/instructions":[],"/rva":956844,"/size":128,"@id":"BasepIsCopyOverSMB311OrNewer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1270520,"/size":488,"@id":"BaseRegQueryAndMergeValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1266768,"/size":532,"@id":"BaseValidateDns"}
+{"/cfg_edges":[],"/instructions":[],"/rva":956780,"/size":128,"@id":"BasepIsCopyOverSMB311OrNewer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18176,"/size":272,"@id":"CallNamedPipeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557360,"/size":112,"@id":"CheckRemoteDebuggerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558640,"/size":64,"@id":"GetPackagesByPackageFamily"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":621660,"/size":84,"@id":"IsGetDateFormatAWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223936,"/size":976,"@id":"MapPredefinedHandleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560720,"/size":112,"@id":"QuirkIsEnabledForPackage4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1279760,"/size":11,"@id":"SafeArrayAllocDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1207488,"/size":112,"@id":"SetConsoleCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1279696,"/size":11,"@id":"SafeArrayAllocDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1207424,"/size":112,"@id":"SetConsoleCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445664,"/size":112,"@id":"VirtualProtect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780320,"/size":32,"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780256,"/size":32,"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"}
