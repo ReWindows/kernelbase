@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":778224,"/size":1124,"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":837452,"/size":160,"@id":"BaseValidateFQDnsName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513328,"/size":6,"@id":"CoAddRefServerProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513312,"/size":6,"@id":"CoAddRefServerProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489840,"/size":448,"@id":"EqualDomainSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35532,"/size":100,"@id":"FillConsoleOutput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99488,"/size":384,"@id":"FindSortHashNode"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":516336,"/size":6,"@id":"WSAGetLastError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510976,"/size":32,"@id":"__imp_load_BasepReleaseSxsCreateProcessUtilityStruct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503136,"/size":32,"@id":"__imp_load_FindActCtxSectionStringWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507904,"/size":32,"@id":"api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507840,"/size":32,"@id":"api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA"}

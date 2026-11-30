@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":245688,"/size":332,"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456448,"/size":168,"@id":"ClosePrivateNamespace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513744,"/size":6,"@id":"DnsNameCompareEx_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513696,"/size":6,"@id":"DnsNameCompareEx_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442944,"/size":112,"@id":"GetHandleInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452496,"/size":48,"@id":"InitOnceComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724012,"/size":88,"@id":"IsValidGroupingString"}

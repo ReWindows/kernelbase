@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":842864,"/size":32,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842336,"/size":32,"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83220,"/size":56,"@id":"?IsSafe@@YAHGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36464,"/size":287,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426432,"/size":96,"@id":"AppPolicyGetMediaFoundationCodecLoading"}
@@ -9,12 +9,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":354464,"/size":512,"@id":"GetStringScripts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":771376,"/size":12,"@id":"GetSystemMetadataPathForPackageFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374832,"/size":192,"@id":"GetSystemWow64Directory2W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845536,"/size":10,"@id":"NetpSetLsaHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845648,"/size":10,"@id":"NetpSetLsaHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743616,"/size":192,"@id":"PathIsValidCharA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":744752,"/size":80,"@id":"PathStripPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451280,"/size":80,"@id":"PathStripPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483768,"/size":216,"@id":"PerfpAddQueryItemToStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844752,"/size":31,"@id":"URLSubstitution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844832,"/size":31,"@id":"URLSubstitution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515472,"/size":8,"@id":"UiaReturnRawElementProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":731920,"/size":64,"@id":"WriteConsoleOutputAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507376,"/size":24,"@id":"__imp_load_ProtectFileToIdentity"}

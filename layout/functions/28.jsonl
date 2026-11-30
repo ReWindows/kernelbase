@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":272448,"/size":139,"@id":"?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513440,"/size":11,"@id":"BuildImpersonateTrusteeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513424,"/size":11,"@id":"BuildImpersonateTrusteeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668896,"/size":16,"@id":"CeipIsOptedIn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44288,"/size":136,"@id":"EnumDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":714272,"/size":1264,"@id":"GetFileMUIInfo"}
@@ -7,10 +7,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":757136,"/size":240,"@id":"GetSecureSystemAppDataFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43524,"/size":764,"@id":"GetSpecificDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649712,"/size":160,"@id":"IsCharAlphaA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845792,"/size":14,"@id":"MsiLocateComponentA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514912,"/size":15,"@id":"RpcAsyncCancelCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845872,"/size":14,"@id":"MsiLocateComponentA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514928,"/size":15,"@id":"RpcAsyncCancelCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444080,"/size":96,"@id":"StringIsGUIDWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710420,"/size":136,"@id":"ValidateStringArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499920,"/size":32,"@id":"__imp_load_BaseRegGetVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507216,"/size":32,"@id":"__imp_load_GetEnterpriseActionForCopy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508480,"/size":32,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetPlaceholderStatesFromFileAttributesAndReparsePointTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508464,"/size":32,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetPlaceholderStatesFromFileAttributesAndReparsePointTag"}

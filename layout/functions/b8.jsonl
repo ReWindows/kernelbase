@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":753248,"/size":80,"@id":"K32QueryWorkingSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681200,"/size":732,"@id":"LCMapStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807936,"/size":48,"@id":"VirtualAllocFromApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513824,"/size":6,"@id":"WfpRIORegisterBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513744,"/size":6,"@id":"WfpRIORegisterBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252896,"/size":208,"@id":"WriteStateAtomValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504144,"/size":32,"@id":"__imp_load_GetApplicationRestartSettingsWorker"}
