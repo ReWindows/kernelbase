@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":313404,"/size":170,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211184,"/size":1888,"@id":"CompareStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1058800,"/size":15,"@id":"CreateCacheServerRpcBinding"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349188,"/size":504,"@id":"EnumStateCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349236,"/size":504,"@id":"EnumStateCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":983920,"/size":32,"@id":"GetConsoleOriginalTitleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51872,"/size":76,"@id":"GetErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":883264,"/size":240,"@id":"GetMappedFileNameW"}

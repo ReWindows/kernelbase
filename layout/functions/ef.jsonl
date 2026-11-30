@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":928656,"/size":136,"@id":"AppXLookupMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1048944,"/size":76,"@id":"BaseSetNetbiosName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251328,"/size":6956,"@id":"BasepCopyFileExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365440,"/size":800,"@id":"BasepNotifyTrackingService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478872,"/size":228,"@id":"CsrBasepNlsGetUserInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365488,"/size":800,"@id":"BasepNotifyTrackingService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478920,"/size":228,"@id":"CsrBasepNlsGetUserInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87148,"/size":212,"@id":"EnumFindResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451856,"/size":400,"@id":"EnumProcesses"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506176,"/size":96,"@id":"GetSharedLocalFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451904,"/size":400,"@id":"EnumProcesses"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506224,"/size":96,"@id":"GetSharedLocalFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23472,"/size":96,"@id":"KIsSideloadingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":961504,"/size":120,"@id":"McTemplateU0jqq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863776,"/size":432,"@id":"PathRelativePathToA"}
@@ -17,5 +17,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":963440,"/size":476,"@id":"PerfpCreateQueryItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294384,"/size":208,"@id":"StrStrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":176,"@id":"UrlHashW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592546,"/size":34,"@id":"__dllonexit3$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576120,"/size":60,"@id":"wil::details::lambda_call<<lambda_56a190c169988750062340fc23aeb958> >::~lambda_call<<lambda_56a190c169988750062340fc23aeb958> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592594,"/size":34,"@id":"__dllonexit3$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576168,"/size":60,"@id":"wil::details::lambda_call<<lambda_56a190c169988750062340fc23aeb958> >::~lambda_call<<lambda_56a190c169988750062340fc23aeb958> >"}

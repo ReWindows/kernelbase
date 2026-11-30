@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":105452,"/size":40,"@id":"??$StringContains@GPEBD@ReservedForLocalUse@@YA_NPEBDG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326212,"/size":156,"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":922460,"/size":480,"@id":"?PackageFullNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541272,"/size":179,"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541320,"/size":179,"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":984592,"/size":160,"@id":"AttachConsole"}
 {"/cfg_edges":[],"/instructions":[],"/rva":885136,"/size":272,"@id":"CommitStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88656,"/size":96,"@id":"LoadResource"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":968936,"/size":684,"@id":"TelGetNumericPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194648,"/size":232,"@id":"VerpCheckBlock32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331376,"/size":36,"@id":"_TlgKeywordOn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537168,"/size":16,"@id":"glCheckFramebufferStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537216,"/size":16,"@id":"glCheckFramebufferStatus"}

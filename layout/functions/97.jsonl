@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":311392,"/size":452,"@id":"?DeleteSetting@StateContainer@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111596,"/size":63,"@id":"?GetEffectiveToken@ImpersonationContext@Common@@SAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310976,"/size":178,"@id":"?GetWindowsAppsLocation@AppIntegrityExtensions@@CAJPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537360,"/size":6,"@id":"?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537408,"/size":6,"@id":"?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303460,"/size":127,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411136,"/size":176,"@id":"FlushInstructionCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411184,"/size":176,"@id":"FlushInstructionCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1058672,"/size":32,"@id":"GetDefaultPartitionForSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20816,"/size":112,"@id":"GetPackagePropertyString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489712,"/size":80,"@id":"GetTimeFormatEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592672,"/size":32,"@id":"GlobalFree$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489760,"/size":80,"@id":"GetTimeFormatEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592720,"/size":32,"@id":"GlobalFree$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839848,"/size":80,"@id":"NlsDestroyAnsiOemCodeHashNodes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":861408,"/size":144,"@id":"PathQuoteSpacesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":883904,"/size":84,"@id":"PsmIsChildKey"}

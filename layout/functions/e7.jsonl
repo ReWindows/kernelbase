@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129472,"/size":272,"@id":"?EscapeSegments@@YAJPEAGKKPEAU_UrlParts@@PEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533668,"/size":92,"@id":"?GetSystemAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358728,"/size":168,"@id":"?Register@StateLock@@SAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533716,"/size":92,"@id":"?GetSystemAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358776,"/size":168,"@id":"?Register@StateLock@@SAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18632,"/size":88,"@id":"?SHUrlApplyScheme@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237152,"/size":238,"@id":"?_FindMemBlockByAddress@@YAJPEAXPEAPEAU_WER_GATHER@@1H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33004,"/size":2232,"@id":"BasepCreateLowBoxObjectDirectories"}
@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":232564,"/size":36,"@id":"GetStringFromArrayInPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":911232,"/size":93,"@id":"IsProtocolNameValid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160448,"/size":128,"@id":"OpenProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497392,"/size":48,"@id":"QueryProtectedPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343616,"/size":416,"@id":"RegGetKeySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426352,"/size":48,"@id":"ReleaseSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425328,"/size":96,"@id":"UnmapViewOfFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497440,"/size":48,"@id":"QueryProtectedPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343664,"/size":416,"@id":"RegGetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426400,"/size":48,"@id":"ReleaseSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425376,"/size":96,"@id":"UnmapViewOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749504,"/size":16,"@id":"WerRegisterCustomMetadata"}
