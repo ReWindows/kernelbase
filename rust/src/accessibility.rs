@@ -65,7 +65,7 @@ pub unsafe fn Common_CryptoProvider_CryptoProvider(this: *mut Common_CryptoProvi
 
 /// Method | PDB Internal | ABI __cdecl | ?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z
 pub unsafe fn Common_CryptoProvider_DigestData(this: *mut Common_CryptoProvider, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x101a84);
+    let address = crate::resolve(0x1017e4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Common_CryptoProvider, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -73,7 +73,7 @@ pub unsafe fn Common_CryptoProvider_DigestData(this: *mut Common_CryptoProvider,
 
 /// Method | PDB Internal | ABI __cdecl | ??$Begin@G@?$ProviderMetadataBuilder@VByteArrayWrapper@tld@@@tld@@QEAAXPEBG@Z
 pub unsafe fn tld_ProviderMetadataBuilder_class_tld__ByteArrayWrapper_Begin_unsigned_short(this: *mut tld_ProviderMetadataBuilder_class_tld__ByteArrayWrapper, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x11d824);
+    let address = crate::resolve(0x11d644);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut tld_ProviderMetadataBuilder_class_tld__ByteArrayWrapper, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -81,7 +81,7 @@ pub unsafe fn tld_ProviderMetadataBuilder_class_tld__ByteArrayWrapper_Begin_unsi
 
 /// Method | PDB Internal | ABI __cdecl | ??$Init@G@Provider@tld@@AEAAXPEBGPEBU_GUID@@@Z
 pub unsafe fn tld_Provider_Init_unsigned_short(this: *mut tld_Provider, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x11d84c);
+    let address = crate::resolve(0x11d66c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut tld_Provider, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -89,7 +89,7 @@ pub unsafe fn tld_Provider_Init_unsigned_short(this: *mut tld_Provider, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?InitFail@Provider@tld@@AEAAXJ@Z
 pub unsafe fn tld_Provider_InitFail(this: *mut tld_Provider, p0: i32) -> () {
-    let address = crate::resolve(0x11dbe0);
+    let address = crate::resolve(0x11da00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut tld_Provider, i32) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -97,7 +97,7 @@ pub unsafe fn tld_Provider_InitFail(this: *mut tld_Provider, p0: i32) -> () {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1Provider@tld@@QEAA@XZ
 pub unsafe fn tld_Provider_Provider(this: *mut tld_Provider) -> () {
-    let address = crate::resolve(0x125518);
+    let address = crate::resolve(0x125368);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut tld_Provider) -> () = ::core::mem::transmute(address);
     f(this)
@@ -105,7 +105,7 @@ pub unsafe fn tld_Provider_Provider(this: *mut tld_Provider) -> () {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_EProcessCreationTraceProvider@@UEAAPEAXI@Z
 pub unsafe fn ProcessCreationTraceProvider_vector_deleting_destructor(this: *mut ProcessCreationTraceProvider, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x12feb0);
+    let address = crate::resolve(0x12fd00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProcessCreationTraceProvider, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -113,7 +113,7 @@ pub unsafe fn ProcessCreationTraceProvider_vector_deleting_destructor(this: *mut
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GProcessCreationTraceProvider@@UEAAPEAXI@Z
 pub unsafe fn ProcessCreationTraceProvider_scalar_deleting_destructor(this: *mut ProcessCreationTraceProvider, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x12feb0);
+    let address = crate::resolve(0x12fd00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ProcessCreationTraceProvider, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -121,7 +121,7 @@ pub unsafe fn ProcessCreationTraceProvider_scalar_deleting_destructor(this: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?Write@Provider@tld@@QEBAJAEBU_EVENT_DESCRIPTOR@@PEBEPEBXIPEBU_GUID@@3@Z
 pub unsafe fn tld_Provider_Write(this: *const tld_Provider, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x173bc8);
+    let address = crate::resolve(0x1739b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const tld_Provider, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)

@@ -13,6 +13,7 @@
 {"@id":"DsGetDcNameWithAccountW","symbol_ids":["DsGetDcNameWithAccountW","InternetConvertUrlFromWireToWideChar"]}
 {"@id":"EnumResourceLanguagesExW","symbol_ids":["EnumResourceLanguagesExW"]}
 {"@id":"EnumTimeFormatsW","symbol_ids":["EnumTimeFormatsW"]}
+{"@id":"Feature_ProcThreadAttributePresentFlagsExpansion__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_ProcThreadAttributePresentFlagsExpansion__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"GetClassFileOrMime","symbol_ids":["GetClassFileOrMime"]}
 {"@id":"GetCurrentPackageFullName","symbol_ids":["GetCurrentPackageFullName"]}
 {"@id":"GetPackageProperty","symbol_ids":["GetPackageProperty"]}
