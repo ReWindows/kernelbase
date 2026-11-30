@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":398272,"/size":864,"@id":"BasepCreateLowBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824528,"/size":288,"@id":"GetOverlappedResultEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807328,"/size":160,"@id":"GetSystemFileCacheSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853804,"/size":128,"@id":"HviGetHardwareFeatures"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853800,"/size":128,"@id":"HviGetHardwareFeatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434960,"/size":48,"@id":"ImpersonateSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478280,"/size":136,"@id":"PerfpFindCounterSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":826672,"/size":208,"@id":"SetProcessDefaultCpuSets"}

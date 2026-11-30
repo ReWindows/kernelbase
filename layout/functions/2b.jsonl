@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":809040,"/size":160,"@id":"VirtualProtectEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662512,"/size":60,"@id":"_TlgCreateWsz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499520,"/size":32,"@id":"__imp_load_CheckDBCSEnabledExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505840,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505872,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}

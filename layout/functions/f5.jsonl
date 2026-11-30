@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":416432,"/size":44,"@id":"EnumResourceNamesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311088,"/size":112,"@id":"FlsSetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":770864,"/size":32,"@id":"GetPackageApplicationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843632,"/size":32,"@id":"GetServerForPMP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843648,"/size":32,"@id":"GetServerForPMP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451584,"/size":112,"@id":"SetSecurityAccessMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421872,"/size":80,"@id":"UnregisterWaitEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503504,"/size":32,"@id":"__imp_load_GetGPOListInternalWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506160,"/size":32,"@id":"api_ms_win_mm_joystick_l1_1_0_joyConfigChanged"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506400,"/size":48,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpLogPrintHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506240,"/size":32,"@id":"api_ms_win_mm_joystick_l1_1_0_joyConfigChanged"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506464,"/size":48,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpLogPrintHelper"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":511616,"/size":16,"@id":"?SbFilterProcedure_Registry@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511600,"/size":16,"@id":"?SbFilterProcedure_Registry@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188260,"/size":412,"@id":"BasepGetVolumeNameForVolumeMountPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805360,"/size":160,"@id":"EnumUILanguagesProcW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379984,"/size":32,"@id":"GetThreadLocale"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":808768,"/size":176,"@id":"SetSystemFileCacheSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312000,"/size":16,"@id":"Sleep"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507088,"/size":32,"@id":"__imp_load_PerfRegEnumKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506784,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CloseTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506096,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CloseTrace"}

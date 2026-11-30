@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":830416,"/size":384,"@id":"SetComputerNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75744,"/size":104,"@id":"StringCchLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229964,"/size":340,"@id":"_LoadGlobalCacheGeneration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507008,"/size":32,"@id":"api_ms_win_core_shutdown_l1_1_1_InitiateShutdownW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514448,"/size":16,"@id":"sqlite3_log"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506432,"/size":32,"@id":"api_ms_win_core_shutdown_l1_1_1_InitiateShutdownW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513296,"/size":80,"@id":"sqlite3_log"}

@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":469328,"/size":112,"@id":"GetPackageApplicationPropertyString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227864,"/size":68,"@id":"IsDefaultVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672656,"/size":144,"@id":"SHRegDeleteEmptyUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506560,"/size":32,"@id":"ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506592,"/size":32,"@id":"ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime"}
