@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":442636,"/size":228,"@id":"?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468480,"/size":48,"@id":"CreateMutexA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18656,"/size":116,"@id":"GetStateRootFolder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728112,"/size":128,"@id":"PathRenameExtensionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781640,"/size":184,"@id":"PerfpAddMultiCountersBlockToStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738880,"/size":400,"@id":"RemapPredefinedHandleInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812752,"/size":96,"@id":"SetComputerNameExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728096,"/size":128,"@id":"PathRenameExtensionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781624,"/size":184,"@id":"PerfpAddMultiCountersBlockToStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738864,"/size":400,"@id":"RemapPredefinedHandleInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812736,"/size":96,"@id":"SetComputerNameExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512512,"/size":480,"@id":"SwitchToFiberContext"}

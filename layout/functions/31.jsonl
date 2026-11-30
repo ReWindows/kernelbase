@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":647312,"/size":432,"@id":"BasepTransferEncryption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28352,"/size":48,"@id":"CancelSynchronousIo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390320,"/size":48,"@id":"CreateThreadpoolWork"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810256,"/size":112,"@id":"FatalAppExitW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810240,"/size":112,"@id":"FatalAppExitW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164064,"/size":68,"@id":"FormatMessageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344480,"/size":16,"@id":"GetACP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485696,"/size":144,"@id":"GetXStateFeaturesMask"}
