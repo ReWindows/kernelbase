@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":787696,"/size":48,"@id":"IsValidRelativeSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520128,"/size":32,"@id":"LocalAlloc$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282800,"/size":2976,"@id":"MoveFileWithProgressTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849184,"/size":27,"@id":"Ndr64AsyncServerCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849152,"/size":27,"@id":"Ndr64AsyncServerCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29968,"/size":384,"@id":"RegSaveKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":853568,"/size":17,"@id":"WerUIGetUserSelection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512192,"/size":32,"@id":"__imp_load_BasepGetAppCompatData"}

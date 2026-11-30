@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":515232,"/size":16,"@id":"?KerbClientBuildAsReqAuthenticator@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAUKERB_ADJUSTED_TIME@@PEAUKERB_PA_DATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851472,"/size":15,"@id":"CoInternetCreateSecurityManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515216,"/size":16,"@id":"?KerbClientBuildAsReqAuthenticator@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAUKERB_ADJUSTED_TIME@@PEAUKERB_PA_DATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854224,"/size":15,"@id":"CoInternetCreateSecurityManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166080,"/size":64,"@id":"GetFullPathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":760880,"/size":64,"@id":"GetPackageResourcesContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57456,"/size":248,"@id":"GetPackageStatus"}

@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":373440,"/size":352,"@id":"BasepSetThreadBackground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656016,"/size":160,"@id":"CreateHardLinkA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207424,"/size":80,"@id":"FlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846368,"/size":14,"@id":"GdipGetCompositingQuality"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846432,"/size":14,"@id":"GdipGetCompositingQuality"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168336,"/size":68,"@id":"GetFileAttributesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795760,"/size":948,"@id":"GetInstalledMUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466816,"/size":208,"@id":"McGenControlCallbackV2"}

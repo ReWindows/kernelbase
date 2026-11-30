@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":216892,"/size":68,"@id":"?Reset@ShStrW@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12584,"/size":153,"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":786672,"/size":96,"@id":"AddAuditAccessAceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849040,"/size":15,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849008,"/size":15,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636176,"/size":128,"@id":"CharPrevExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680016,"/size":112,"@id":"EnumCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368916,"/size":228,"@id":"EnumStateGetNextEnum"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":119028,"/size":56,"@id":"SetTEBLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204112,"/size":78,"@id":"StringCopyWorkerW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14720,"/size":372,"@id":"UpdatePackageStatusForUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847872,"/size":10,"@id":"VarBstrFromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847936,"/size":10,"@id":"VarBstrFromBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118592,"/size":132,"@id":"WilInitialize"}

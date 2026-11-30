@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280712,"/size":528,"@id":"PsspThunkWin32Nt_HANDLE_ENTRY"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35152,"/size":240,"@id":"RegDeleteValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486516,"/size":96,"@id":"StmpStreamAllocateNewChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852944,"/size":14,"@id":"WdiGetClientLCID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853008,"/size":14,"@id":"WdiGetClientLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446064,"/size":64,"@id":"WerRegisterMemoryBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853344,"/size":18,"@id":"WerReportSubmit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853312,"/size":18,"@id":"WerReportSubmit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513672,"/size":24,"@id":"wcscmp"}
