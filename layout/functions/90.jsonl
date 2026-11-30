@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":769248,"/size":192,"@id":"GetPackageSecurityProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347408,"/size":64,"@id":"InitOnceBeginInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190356,"/size":100,"@id":"OpenSortingKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514352,"/size":19,"@id":"PropVariantChangeType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514320,"/size":19,"@id":"PropVariantChangeType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401280,"/size":96,"@id":"SetThreadPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643416,"/size":712,"@id":"VerpQueryValue16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":775288,"/size":52,"@id":"`anonymous namespace'::Remover::Report"}

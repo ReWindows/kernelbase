@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":512272,"/size":6,"@id":"CMP_DeleteServiceDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385824,"/size":80,"@id":"CharUpperA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471584,"/size":64,"@id":"EqualPrefixSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514320,"/size":19,"@id":"InitPropVariantFromFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514384,"/size":19,"@id":"InitPropVariantFromFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422304,"/size":32,"@id":"IsProcessorFeaturePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99872,"/size":504,"@id":"NlsValidateLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377264,"/size":64,"@id":"PathIsRelativeW"}

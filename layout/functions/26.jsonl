@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":455056,"/size":96,"@id":"GetDriveTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704340,"/size":52,"@id":"GetHiragana"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512656,"/size":10,"@id":"NetpLoadFullJoinState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846064,"/size":10,"@id":"PSPropertyBag_ReadBOOL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845888,"/size":10,"@id":"PSPropertyBag_ReadBOOL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449856,"/size":112,"@id":"QueryMemoryResourceNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406880,"/size":64,"@id":"RemoveUnitFromList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435104,"/size":164,"@id":"SetFileInformationByHandle"}

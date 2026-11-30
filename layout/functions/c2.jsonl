@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":777024,"/size":60,"@id":"?Pop@FindDataStack@@QEAAXPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841568,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841584,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380496,"/size":160,"@id":"AccessCheckByType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":794288,"/size":96,"@id":"AddAccessAllowedObjectAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513152,"/size":6,"@id":"CDBuildIntegrityVect"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":742880,"/size":112,"@id":"PathGetCharTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513472,"/size":16,"@id":"QueryUserConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513984,"/size":16,"@id":"SHWaitForSendMessageThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850288,"/size":15,"@id":"WdiGetParameterByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850384,"/size":15,"@id":"WdiGetParameterByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514720,"/size":14,"@id":"WerComGetAdminStores"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468720,"/size":48,"@id":"WerSetFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503568,"/size":32,"@id":"__imp_load_RefreshPolicyExInternalWorker"}
