@@ -55,7 +55,7 @@
 {"/rva":2097464,"/size":0,"/vaddr":6444548408,"@id":"??_C@_0BM@PAGCMEOI@DiscoverManagementServiceEx?$AA@"}
 {"/rva":2146144,"/size":0,"/vaddr":6444597088,"@id":"??_C@_0BN@EGCDGPJE@PeerCollabDeleteEndpointData?$AA@"}
 {"/rva":2184856,"/size":0,"/vaddr":6444635800,"@id":"??_C@_0BN@LCDCGAFP@SamIFreeSidAndAttributesList?$AA@"}
-{"/rva":2306512,"/size":0,"/vaddr":6444757456,"@id":"??_C@_0BN@MMKLGEJA@WHvCancelRunVirtualProcessor?$AA@"}
+{"/rva":2306456,"/size":0,"/vaddr":6444757400,"@id":"??_C@_0BN@MMKLGEJA@WHvCancelRunVirtualProcessor?$AA@"}
 {"/rva":1823056,"/size":0,"/vaddr":6444274000,"@id":"??_C@_0CA@KCHODOLP@BluetoothFindProtocolEntryClose?$AA@"}
 {"/rva":1857152,"/size":0,"/vaddr":6444308096,"@id":"??_C@_0CB@CELIAMLK@EnterCriticalPolicySectionExStub@"}
 {"/rva":1790296,"/size":0,"/vaddr":6444241240,"@id":"??_C@_0CC@OKMBLHMK@NgcSerializeMsaPasswordCredentia@"}

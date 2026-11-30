@@ -22,7 +22,7 @@
 {"/rva":1911072,"/size":0,"/vaddr":6444362016,"@id":"??_C@_0BJ@NDLOPGCH@NtQuerySystemInformation?$AA@"}
 {"/rva":2155008,"/size":0,"/vaddr":6444605952,"@id":"??_C@_0BK@FOOIFIL@VariantToUInt16ArrayAlloc?$AA@"}
 {"/rva":2204232,"/size":0,"/vaddr":6444655176,"@id":"??_C@_0BK@GIEGNAHA@SspiDecryptAuthIdentityEx?$AA@"}
-{"/rva":2306624,"/size":0,"/vaddr":6444757568,"@id":"??_C@_0BK@KHKCPIJD@WHvDeleteVirtualProcessor?$AA@"}
+{"/rva":2306512,"/size":0,"/vaddr":6444757456,"@id":"??_C@_0BK@KHKCPIJD@WHvDeleteVirtualProcessor?$AA@"}
 {"/rva":2145176,"/size":0,"/vaddr":6444596120,"@id":"??_C@_0BK@LJJKDBBE@PeerCollabUnregisterEvent?$AA@"}
 {"/rva":2173248,"/size":0,"/vaddr":6444624192,"@id":"??_C@_0BK@ODKHNEKB@CStdStubBuffer_Disconnect?$AA@"}
 {"/rva":1889160,"/size":0,"/vaddr":6444340104,"@id":"??_C@_0BL@DPMHKNHB@UMgrQueryUserTokenFromName?$AA@"}

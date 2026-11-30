@@ -121,7 +121,6 @@
 {"/procedure_size":6,"/rva":538496,"/size":6,"/vaddr":6442989440,"@id":"LsaDelete"}
 {"/rva":538336,"/size":0,"/vaddr":6442989280,"@id":"MFCreateMediaSession"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"NetGroupEnum"}
-{"/rva":1071936,"/size":0,"/vaddr":6443522880,"@id":"NgcGetLogonDecryptionKeyName"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"OmaDmWaitForAllSessionsCompletion"}
 {"/rva":976272,"/size":208,"/vaddr":6443427216,"@id":"PerfSetULongCounterValue"}
 {"/rva":208936,"/size":280,"/vaddr":6442659880,"@id":"ResetThreadUIPreferredLanguage"}

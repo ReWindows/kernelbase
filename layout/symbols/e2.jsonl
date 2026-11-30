@@ -79,7 +79,6 @@
 {"/rva":1737680,"/size":0,"/vaddr":6444188624,"@id":"??_C@_1BM@LPDPDEGM@?$AA?2?$AAr?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg?$AA?4?$AAl?$AAo?$AAc?$AAk?$AA?$AA@"}
 {"/rva":2316120,"/size":0,"/vaddr":6444767064,"@id":"??_C@_1M@CLNBBOPM@?$AAz?$AAh?$AA?9?$AAT?$AAW?$AA?$AA@"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"?CDPGetActivityStoreForStoreInfoAndUser@@YAJPEAPEAX_KPEAPEAPEAX@Z"}
-{"/rva":2511120,"/size":0,"/vaddr":6444962064,"@id":"?EncryptionCipher@?1??WarbirdUmGetEncryptionCipher@@9@4PAEA"}
 {"/rva":452108,"/size":284,"/vaddr":6442903052,"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"}
 {"/rva":533984,"/size":0,"/vaddr":6442984928,"@id":"?FormatTagFromWfx@@YAGPEBUtWAVEFORMATEX@@@Z"}
 {"/rva":486272,"/size":0,"/vaddr":6442937216,"@id":"?TpmGatherTpmData@@YAXPEAG@Z"}

@@ -129,7 +129,6 @@
 {"/procedure_size":6,"/rva":426384,"/size":6,"/vaddr":6442877328,"@id":"NdrCStdStubBuffer_Release"}
 {"/procedure_size":6,"/rva":538320,"/size":6,"/vaddr":6442989264,"@id":"NetApiBufferAllocate"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"NgcCredProvEnumLogonKeys"}
-{"/rva":1071936,"/size":0,"/vaddr":6443522880,"@id":"NgcGetLogonDecryptionKeyNameForFirstLogonAfterUpgradeFromThreshold"}
 {"/rva":540976,"/size":0,"/vaddr":6442991920,"@id":"PSPropertyBag_ReadBSTR"}
 {"/rva":554720,"/size":0,"/vaddr":6443005664,"@id":"PSPropertyBag_WriteLONG"}
 {"/procedure_size":6,"/rva":554720,"/size":6,"/vaddr":6443005664,"@id":"PimIMClient_LoadAggregateCache"}
