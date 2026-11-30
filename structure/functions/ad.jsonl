@@ -6,7 +6,6 @@
 {"@id":"AccessCheckByTypeResultListAndAuditAlarmW","symbol_ids":["AccessCheckByTypeResultListAndAuditAlarmW"]}
 {"@id":"BaseRegGetKeySemantics","symbol_ids":["BaseRegGetKeySemantics"]}
 {"@id":"CreateStateAtom","symbol_ids":["CreateStateAtom"]}
-{"@id":"EvaluateCurrentState","symbol_ids":["EvaluateCurrentState"]}
 {"@id":"FindNLSString","symbol_ids":["FindNLSString"]}
 {"@id":"GetConsoleSelectionInfo","symbol_ids":["GetConsoleSelectionInfo"]}
 {"@id":"IsCharBlankW","symbol_ids":["IsCharBlankW"]}
