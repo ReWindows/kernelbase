@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":492812,"/size":254,"@id":"?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6868,"/size":84,"@id":"AddTimeZoneRule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595184,"/size":10,"@id":"DirBind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066112,"/size":32,"@id":"FindNextStorageTypeExAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066144,"/size":32,"@id":"FindNextStorageTypeExAsync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243392,"/size":1488,"@id":"GetCalendarInfoWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924144,"/size":336,"@id":"GetPackagePathOnVolume"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924112,"/size":336,"@id":"GetPackagePathOnVolume"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110128,"/size":228,"@id":"GetProcAddressForCaller"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551152,"/size":256,"@id":"GetTempPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1031376,"/size":336,"@id":"GetThreadDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1031344,"/size":336,"@id":"GetThreadDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550516,"/size":60,"@id":"McGenEventRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482800,"/size":48,"@id":"SetSecurityDescriptorOwner"}

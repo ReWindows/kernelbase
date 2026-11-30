@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":396232,"/size":1554,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509552,"/size":48,"@id":"DestroyPrivateObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541696,"/size":16,"@id":"DsLogEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1044080,"/size":144,"@id":"FindNextStreamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796772,"/size":128,"@id":"GetCalendarNameForId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044080,"/size":176,"@id":"FindNextStreamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796740,"/size":128,"@id":"GetCalendarNameForId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77312,"/size":88,"@id":"GetConsoleWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507264,"/size":96,"@id":"GetIsEdpEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503104,"/size":72,"@id":"IdnToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109928,"/size":200,"@id":"NlsConvertIntegerToString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":921120,"/size":16,"@id":"ParseApplicationUserModelIdA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":921088,"/size":16,"@id":"ParseApplicationUserModelIdA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53664,"/size":784,"@id":"RegDeleteTreeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":961424,"/size":76,"@id":"SetIsSideloadingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":961392,"/size":76,"@id":"SetIsSideloadingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423648,"/size":96,"@id":"VirtualQuery"}

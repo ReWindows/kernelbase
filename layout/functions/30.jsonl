@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":284388,"/size":651,"@id":"?GetUserProfileFolderPath@UserProfile@Common@@YAJW4PROFILE_FOLDER_ID@12@PEBGAEAVStringBuffer@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863624,"/size":160,"@id":"?PathCchRemoveBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863592,"/size":160,"@id":"?PathCchRemoveBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164832,"/size":79,"@id":"?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564816,"/size":80,"@id":"BaseReadAppCompatDataForProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606067,"/size":70,"@id":"CopyFile2$fin$0"}
@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":540784,"/size":16,"@id":"IEGlobalCounterDecrement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226512,"/size":1136,"@id":"Internal_EnumSystemLocales"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328304,"/size":80,"@id":"IsDBCSLeadByte"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848848,"/size":460,"@id":"OpenJapaneseErasKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1070960,"/size":17,"@id":"PathFindExtensionA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1071120,"/size":30,"@id":"SHMessageBoxCheckW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066240,"/size":24,"@id":"SelectStorageVolumeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848816,"/size":460,"@id":"OpenJapaneseErasKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1070992,"/size":17,"@id":"PathFindExtensionA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071152,"/size":30,"@id":"SHMessageBoxCheckW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066272,"/size":24,"@id":"SelectStorageVolumeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574832,"/size":16,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredFree"}

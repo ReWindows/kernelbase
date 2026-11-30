@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":914212,"/size":128,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":914180,"/size":128,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170504,"/size":72,"@id":"?Reset@ShStrW@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1000528,"/size":112,"@id":"AddAuditAccessAceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":986908,"/size":276,"@id":"AddConsoleAliasInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069776,"/size":15,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":754944,"/size":128,"@id":"CharPrevExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811056,"/size":112,"@id":"EnumCalendarInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1000496,"/size":112,"@id":"AddAuditAccessAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":986876,"/size":276,"@id":"AddConsoleAliasInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069808,"/size":15,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754912,"/size":128,"@id":"CharPrevExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811024,"/size":112,"@id":"EnumCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61244,"/size":228,"@id":"EnumStateGetNextEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499008,"/size":96,"@id":"GetVolumeNameForVolumeMountPointW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600936,"/size":32,"@id":"GlobalAlloc$filt$0"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84100,"/size":76,"@id":"SetTEBLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165920,"/size":117,"@id":"StringCopyWorkerW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11440,"/size":164,"@id":"UpdatePackageStatusForUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1068576,"/size":10,"@id":"VarBstrFromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1068608,"/size":10,"@id":"VarBstrFromBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83684,"/size":160,"@id":"WilInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598371,"/size":32,"@id":"`WerpAcquirePebLock'::`1'::filt$0"}
