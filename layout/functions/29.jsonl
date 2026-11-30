@@ -1,21 +1,21 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":967600,"/size":220,"@id":"?LogDMRRefreshPackageInfoFailed@DependencyMiniRepository@ARI@@YAXPEBGJ0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611972,"/size":200,"@id":"?RecordFeatureUsageCallback@details@wil@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967312,"/size":220,"@id":"?LogDMRRefreshPackageInfoFailed@DependencyMiniRepository@ARI@@YAXPEBGJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611796,"/size":200,"@id":"?RecordFeatureUsageCallback@details@wil@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267020,"/size":633,"@id":"?TryOpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609936,"/size":436,"@id":"?wil_details_StagingConfig_QueryFeatureState@@YAHPEAUwil_details_StagingConfig@@PEAUwil_FeatureState@@IH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1062928,"/size":64,"@id":"AddAuditAccessAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609760,"/size":436,"@id":"?wil_details_StagingConfig_QueryFeatureState@@YAHPEAUwil_details_StagingConfig@@PEAUwil_FeatureState@@IH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1062640,"/size":64,"@id":"AddAuditAccessAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417004,"/size":484,"@id":"BaseRegNotifyClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264464,"/size":32,"@id":"EnumUILanguagesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850880,"/size":48,"@id":"GetPtrCalData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850592,"/size":48,"@id":"GetPtrCalData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438336,"/size":188,"@id":"Internal_EnumTimeFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":546208,"/size":96,"@id":"IsCharAlphaNumericW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592856,"/size":84,"@id":"IsLoadAppExecutionAliasInfoExPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592680,"/size":84,"@id":"IsLoadAppExecutionAliasInfoExPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113096,"/size":84,"@id":"LocaleNameIsSafe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":915312,"/size":80,"@id":"PathIsUNCServerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":934080,"/size":256,"@id":"PsmEqualApplication"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570080,"/size":48,"@id":"SetProcessPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":915024,"/size":80,"@id":"PathIsUNCServerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":933792,"/size":256,"@id":"PsmEqualApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569904,"/size":48,"@id":"SetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449728,"/size":80,"@id":"SetThreadDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520112,"/size":48,"@id":"SetThreadpoolThreadMinimum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1092832,"/size":656,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593375,"/size":18,"@id":"__imp_load_FreeAppExecutionAliasInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":998996,"/size":147,"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593532,"/size":244,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1092544,"/size":656,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593199,"/size":18,"@id":"__imp_load_FreeAppExecutionAliasInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":998708,"/size":147,"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593356,"/size":244,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}

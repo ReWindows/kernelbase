@@ -7,7 +7,6 @@
 {"@id":"CallbackMayRunLong","symbol_ids":["CallbackMayRunLong"]}
 {"@id":"CreateDUIWrapperFromResource","symbol_ids":["CreateDUIWrapperFromResource"]}
 {"@id":"CreateStateLock","symbol_ids":["CreateStateLock"]}
-{"@id":"Feature_Servicing_40232182__private_IsEnabled","symbol_ids":["Feature_Servicing_40232182__private_IsEnabled"]}
 {"@id":"GetFileSize","symbol_ids":["GetFileSize"]}
 {"@id":"HeapSetInformation","symbol_ids":["HeapSetInformation"]}
 {"@id":"OpenPredefinedKeyForSpecialAccess","symbol_ids":["OpenPredefinedKeyForSpecialAccess"]}
