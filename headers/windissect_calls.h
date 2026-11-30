@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1768408985U || rva >= image_size) return nullptr;
+if (live_timestamp != 1800267721U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "6c0287712f9cd603ec3356a866b48e644e313ccf0135bb663e8c9defaf3cf1c1"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "0fc2a2c20479c2d1a99468dd90d6b37e79cf4e9a1617f7acc3fa116eaaf1e1b3"; }
 
 // RVA 0x1518; ?_HashData@@YAXPEBEKPEAEK@Z; PDB internal.
 inline void global__HashData(const void* p0, std::uint32_t p1, void* p2, std::uint32_t p3) {
