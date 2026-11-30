@@ -4,6 +4,7 @@
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Ten2Loc@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Ten2Loc@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z","symbol_ids":["?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"]}
 {"@id":"?ReportFeatureToggleUsageAssert@FeatureToggleTelemetry@details@wil@@SAXW4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GIAEBUWilFailureReport@@@Z","symbol_ids":["?ReportFeatureToggleUsageAssert@FeatureToggleTelemetry@details@wil@@SAXW4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GIAEBUWilFailureReport@@@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_GetCurrentPackage3ApiShouldTreatBufferErrorAsExpected@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_GetCurrentPackage3ApiShouldTreatBufferErrorAsExpected@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"AreAnyAccessesGranted","symbol_ids":["AreAnyAccessesGranted"]}
 {"@id":"BasepGetNameFromReg","symbol_ids":["BasepGetNameFromReg"]}
 {"@id":"BasepGetValueFromReg","symbol_ids":["BasepGetValueFromReg"]}

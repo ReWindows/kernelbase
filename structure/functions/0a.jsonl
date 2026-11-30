@@ -4,7 +4,6 @@
 {"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z","symbol_ids":["?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z"]}
 {"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetPublisherRootFolder"]}
 {"@id":"?OpenByPackageSID@PackageFamilyIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEAX@Z","symbol_ids":["?OpenByPackageSID@PackageFamilyIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEAX@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_11_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_11_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?StartObject@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ","symbol_ids":["?StartObject@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ"]}
 {"@id":"?StartWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ","symbol_ids":["?StartWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ"]}
 {"@id":"BasepQueryDeviceCharacteristics","symbol_ids":["BasepQueryDeviceCharacteristics"]}

@@ -5,7 +5,6 @@
 {"@id":"?BuildDosPath@@YAJPEAU_UrlParts@@PEAVShStrW@@K@Z","symbol_ids":["?BuildDosPath@@YAJPEAU_UrlParts@@PEAVShStrW@@K@Z"]}
 {"@id":"?ContextToObject@User_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","symbol_ids":["?ContextToObject@User_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"]}
 {"@id":"?EnableCallback@Provider@tld@@CAXPEBU_GUID@@KE_K1PEAU_EVENT_FILTER_DESCRIPTOR@@PEAX@Z","symbol_ids":["?EnableCallback@Provider@tld@@CAXPEBU_GUID@@KE_K1PEAU_EVENT_FILTER_DESCRIPTOR@@PEAX@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetHeap@ReservedForLocalUse@@YAPEAXXZ","symbol_ids":["?GetHeap@ReservedForLocalUse@@YAPEAXXZ"]}
 {"@id":"?ReadProps@TipRegistryStorage@details@tip2@@QEAA_NIU_GUID@@AEAUStoredProps@23@@Z","symbol_ids":["?ReadProps@TipRegistryStorage@details@tip2@@QEAA_NIU_GUID@@AEAUStoredProps@23@@Z"]}
 {"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z"]}
