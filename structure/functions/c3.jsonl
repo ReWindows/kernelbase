@@ -5,6 +5,7 @@
 {"@id":"GetSystemWindowsDirectoryA","symbol_ids":["GetSystemWindowsDirectoryA"]}
 {"@id":"PerfQueryInstance","symbol_ids":["PerfQueryInstance"]}
 {"@id":"RegLoadAppKeyA","symbol_ids":["RegLoadAppKeyA"]}
+{"@id":"RtlpKernelSupportsTimeZoneVirtualization","symbol_ids":["RtlpKernelSupportsTimeZoneVirtualization"]}
 {"@id":"SetEvent","symbol_ids":["SetEvent"]}
 {"@id":"StrCmpICA","symbol_ids":["StrCmpICA"]}
 {"@id":"VerLanguageNameA","symbol_ids":["VerLanguageNameA"]}

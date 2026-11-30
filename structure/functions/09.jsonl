@@ -5,6 +5,7 @@
 {"@id":"BaseRegMapClassOnAccessDenied","symbol_ids":["BaseRegMapClassOnAccessDenied"]}
 {"@id":"BasepGetNameNonVolatileFromReg","symbol_ids":["BasepGetNameNonVolatileFromReg"]}
 {"@id":"BasepOpenBaseObjectDirectory","symbol_ids":["BasepOpenBaseObjectDirectory"]}
+{"@id":"CheckIsMSIXPackage","symbol_ids":["CheckIsMSIXPackage"]}
 {"@id":"CopyNameGraftNow","symbol_ids":["CopyNameGraftNow"]}
 {"@id":"GetCurrentDirectoryA","symbol_ids":["GetCurrentDirectoryA"]}
 {"@id":"GetFileVersionInfoByHandle","symbol_ids":["GetFileVersionInfoByHandle"]}
