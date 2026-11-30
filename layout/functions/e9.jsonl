@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":91076,"/size":180,"@id":"??RRegValueItemFetcher@@QEAAJPEAGPEAKPEAW4tag_STATE_ITEM_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47304,"/size":142,"@id":"?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575344,"/size":576,"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575248,"/size":576,"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154912,"/size":272,"@id":"BaseGetNamedObjectDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340780,"/size":444,"@id":"BasepSetKernelIntegrityLabel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539808,"/size":12,"@id":"BuildUniqueLinkName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539696,"/size":12,"@id":"BuildUniqueLinkName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537472,"/size":4,"@id":"CMP_WaitNoPendingInstallEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452544,"/size":112,"@id":"CreateEventExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1033296,"/size":96,"@id":"FindFirstChangeNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033376,"/size":96,"@id":"FindFirstChangeNotificationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40784,"/size":276,"@id":"GetCurrentPackageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113488,"/size":208,"@id":"GetQueuedCompletionStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387664,"/size":32,"@id":"GetSystemTimeAsFileTime"}
