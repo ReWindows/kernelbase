@@ -2,13 +2,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27352,"/size":88,"@id":"?SHUrlApplyScheme@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227856,"/size":238,"@id":"?_FindMemBlockByAddress@@YAJPEAXPEAPEAU_WER_GATHER@@1H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338088,"/size":2244,"@id":"BasepCreateLowBoxObjectDirectories"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781944,"/size":96,"@id":"GetCurrencyPrototype"}
-{"/cfg_edges":[],"/instructions":[],"/rva":905760,"/size":48,"@id":"GetProtocolAumid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781656,"/size":96,"@id":"GetCurrencyPrototype"}
+{"/cfg_edges":[],"/instructions":[],"/rva":905472,"/size":48,"@id":"GetProtocolAumid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214676,"/size":36,"@id":"GetStringFromArrayInPool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":898048,"/size":93,"@id":"IsProtocolNameValid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":897760,"/size":93,"@id":"IsProtocolNameValid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134336,"/size":128,"@id":"OpenProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503568,"/size":48,"@id":"QueryProtectedPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272208,"/size":416,"@id":"RegGetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434576,"/size":48,"@id":"ReleaseSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433616,"/size":96,"@id":"UnmapViewOfFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740496,"/size":16,"@id":"WerRegisterCustomMetadata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740208,"/size":16,"@id":"WerRegisterCustomMetadata"}

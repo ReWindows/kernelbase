@@ -1,15 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":227048,"/size":355,"@id":"?WerpRegisterMemoryBlockInternal@@YAJPEAXKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":893804,"/size":196,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893516,"/size":196,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476944,"/size":64,"@id":"AddAccessAllowedAceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280664,"/size":84,"@id":"BasepGetNtdllRtlUserFiberStartAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863152,"/size":96,"@id":"DelayLoadFailureHookLookup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862864,"/size":96,"@id":"DelayLoadFailureHookLookup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549712,"/size":64,"@id":"FreeGPOListInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62160,"/size":140,"@id":"GetStateFolder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737040,"/size":96,"@id":"IsSyncForegroundPolicyRefresh"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736752,"/size":96,"@id":"IsSyncForegroundPolicyRefresh"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497712,"/size":32,"@id":"MapGenericMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":997744,"/size":48,"@id":"MapUserPhysicalPages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1026124,"/size":172,"@id":"StringCbCopyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059088,"/size":19,"@id":"TdhGetPropertySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":997440,"/size":48,"@id":"MapUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1025820,"/size":172,"@id":"StringCbCopyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1058784,"/size":19,"@id":"TdhGetPropertySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552648,"/size":296,"@id":"WerpGetRecoveryRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537344,"/size":5,"@id":"htonl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":934880,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_f889e8bdd24e6cca06d7007ad2fd0f0e> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":934576,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_f889e8bdd24e6cca06d7007ad2fd0f0e> >::NotifyFailure"}
