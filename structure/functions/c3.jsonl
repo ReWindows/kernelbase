@@ -32,7 +32,7 @@
 {"@id":"GetIESqmMutex","symbol_ids":["GetIESqmMutex","`anonymous namespace'::IsoCreateScopeArtifactEvent"]}
 {"@id":"GetSystemWindowsDirectoryA","symbol_ids":["GetSystemWindowsDirectoryA"]}
 {"@id":"GetTempPath2W","symbol_ids":["GetTempPath2W"]}
-{"@id":"HamDebugQueryPackageState","symbol_ids":["HamDebugQueryPackageState"]}
+{"@id":"HamDebugQueryPackageState","symbol_ids":["HamDebugQueryPackageState","HamServicingQueryPackageState"]}
 {"@id":"IcmpSendEcho","symbol_ids":["IcmpSendEcho"]}
 {"@id":"InitVariantFromStrRet","symbol_ids":["InitVariantFromStrRet"]}
 {"@id":"IpcpBootstrapUser","symbol_ids":["IpcpBootstrapUser"]}
