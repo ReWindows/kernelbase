@@ -1,3 +1,4 @@
+{"@id":"??$_Reallocate@$0A@@?$vector@U_GUID@@U?$allocator@U_GUID@@@details_abi@tip2@@@std@@AEAAXAEA_K@Z","symbol_ids":["??$_Reallocate@$0A@@?$vector@U_GUID@@U?$allocator@U_GUID@@@details_abi@tip2@@@std@@AEAAXAEA_K@Z"]}
 {"@id":"??$parse_type@_J@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@_J@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
 {"@id":"??0ProcessTestManager@details@tip2@@QEAA@PEAUTestRecoveryContext@12@@Z","symbol_ids":["??0ProcessTestManager@details@tip2@@QEAA@PEAUTestRecoveryContext@12@@Z"]}
 {"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"]}
@@ -6,7 +7,7 @@
 {"@id":"?LogReadSettingStart@Logging@@SAJXZ","symbol_ids":["?LogReadSettingStart@Logging@@SAJXZ"]}
 {"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"]}
 {"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z","symbol_ids":["?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPAddTriggeredFlightIds@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPAddTriggeredFlightIds@@@details@wil@@QEAA_NXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_09_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_09_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"BaseRegGetUserAndMachineClass","symbol_ids":["BaseRegGetUserAndMachineClass"]}
 {"@id":"CommandLineToArgvW","symbol_ids":["CommandLineToArgvW"]}
 {"@id":"Feature_UseAEAForUnsupportedPackagedCreateProcessScenario__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_UseAEAForUnsupportedPackagedCreateProcessScenario__private_IsEnabledDeviceUsageNoInline"]}

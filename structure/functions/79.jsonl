@@ -11,6 +11,7 @@
 {"@id":"?IsTestTimedOut@details@tip2@@YA_NAEBUExpiredTestContext@12@_JW4TestProperties@@I@Z","symbol_ids":["?IsTestTimedOut@details@tip2@@YA_NAEBUExpiredTestContext@12@_JW4TestProperties@@I@Z"]}
 {"@id":"?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@@Z","symbol_ids":["?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@@Z"]}
 {"@id":"?Log_IfFailedMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ","symbol_ids":["?Log_IfFailedMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"]}
+{"@id":"?ReadEnrichedTestCaseIds@details@tip2@@YAJAEAV?$vector_nothrow@I@2@@Z","symbol_ids":["?ReadEnrichedTestCaseIds@details@tip2@@YAJAEAV?$vector_nothrow@I@2@@Z"]}
 {"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?reason_string@details@tip2@@YAPEBDPEBD@Z","symbol_ids":["?reason_string@details@tip2@@YAPEBDPEBD@Z"]}
 {"@id":"CompareFileTime","symbol_ids":["CompareFileTime"]}

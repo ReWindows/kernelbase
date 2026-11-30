@@ -1,6 +1,5 @@
 {"@id":"??1?$config_api@Vregistry_store@fc@@@fc@@QEAA@XZ","symbol_ids":["??1?$config_api@Vregistry_store@fc@@@fc@@QEAA@XZ"]}
 {"@id":"?AppxAllUserStoreIsInboxPackage@@YAJPEBG_NPEA_N@Z","symbol_ids":["?AppxAllUserStoreIsInboxPackage@@YAJPEBG_NPEA_N@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPAddTriggeredFlightIds@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPAddTriggeredFlightIds@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?Open@PackageFamily_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?Open@PackageFamily_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"]}
 {"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"]}
 {"@id":"ClearCommBreak","symbol_ids":["ClearCommBreak"]}

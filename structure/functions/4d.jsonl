@@ -2,6 +2,7 @@
 {"@id":"??1?$unique_ptr@Vum_io_ring@ioring_impl@@U?$default_delete@Vum_io_ring@ioring_impl@@@utl@@@utl@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@Vum_io_ring@ioring_impl@@U?$default_delete@Vum_io_ring@ioring_impl@@@utl@@@utl@@QEAA@XZ"]}
 {"@id":"?EnsurePackageDependencyTransientContextListIsReady@@YAJXZ","symbol_ids":["?EnsurePackageDependencyTransientContextListIsReady@@YAJXZ"]}
 {"@id":"?FindExpiredTestsInStorage@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAA?AV?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@AEBUExpiredTestContext@23@@Z","symbol_ids":["?FindExpiredTestsInStorage@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAA?AV?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@AEBUExpiredTestContext@23@@Z"]}
+{"@id":"?TipCaptureProcessTelemetryId@details@tip2@@YA_NPEAXAEAUTipProcessTelemetryId@12@@Z","symbol_ids":["?TipCaptureProcessTelemetryId@details@tip2@@YA_NPEAXAEAUTipProcessTelemetryId@12@@Z"]}
 {"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW","symbol_ids":["AccessCheckByTypeResultListAndAuditAlarmByHandleW"]}
 {"@id":"BaseCheckAppcompatCacheEx","symbol_ids":["BaseCheckAppcompatCacheEx"]}

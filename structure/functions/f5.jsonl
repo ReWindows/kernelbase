@@ -8,7 +8,6 @@
 {"@id":"CheckTokenMembershipEx","symbol_ids":["CheckTokenMembershipEx"]}
 {"@id":"ConvertPerformanceCounterToAuxiliaryCounter","symbol_ids":["ConvertPerformanceCounterToAuxiliaryCounter"]}
 {"@id":"EnumResourceNamesExW","symbol_ids":["EnumResourceNamesExW"]}
-{"@id":"Feature_Servicing_UndockedKeys_TestReady__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_Servicing_UndockedKeys_TestReady__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"FlsSetValue","symbol_ids":["FlsSetValue"]}
 {"@id":"GetPackageApplicationContext","symbol_ids":["GetPackageApplicationContext"]}
 {"@id":"SetSecurityAccessMask","symbol_ids":["SetSecurityAccessMask"]}

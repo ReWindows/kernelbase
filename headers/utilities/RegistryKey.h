@@ -24,11 +24,11 @@ public:
     // Symbol: ?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z
     long GetMultiStringValue(unsigned short const *, unsigned short *, unsigned long *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z
-    long GetStringValue(unsigned short const *, uint64_t, ::Common::StringBuffer &, unsigned long *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z
     long GetStringValue(unsigned short const *, unsigned long, unsigned long *, unsigned short *, unsigned long *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z
+    long GetStringValue(unsigned short const *, uint64_t, ::Common::StringBuffer &, unsigned long *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetUInt32Value@RegistryKey@Common@@QEAAJPEBGPEAI@Z
     long GetUInt32Value(unsigned short const *, unsigned int *);

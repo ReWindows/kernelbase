@@ -3,6 +3,7 @@
 {"@id":"?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z"]}
 {"@id":"?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z","symbol_ids":["?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z"]}
 {"@id":"?WriteBool@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_N@Z","symbol_ids":["?WriteBool@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_N@Z"]}
+{"@id":"?reserve@?$vector_nothrow@V?$unique_ptr@UAppSessionEnrichedAggregate@details@tip2@@U?$default_delete@UAppSessionEnrichedAggregate@details@tip2@@@wistd@@@wistd@@@tip2@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@V?$unique_ptr@UAppSessionEnrichedAggregate@details@tip2@@U?$default_delete@UAppSessionEnrichedAggregate@details@tip2@@@wistd@@@wistd@@@tip2@@QEAA_N_K@Z"]}
 {"@id":"?unsubscribe@?$config_api@Vregistry_store@fc@@@fc@@QEAAXPEAU__FC_CONFIGCHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?unsubscribe@?$config_api@Vregistry_store@fc@@@fc@@QEAAXPEAU__FC_CONFIGCHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"AddPackageDependency","symbol_ids":["AddPackageDependency"]}
 {"@id":"ConsoleLaunchServerProcess","symbol_ids":["ConsoleLaunchServerProcess"]}
