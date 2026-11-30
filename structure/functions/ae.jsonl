@@ -1,22 +1,19 @@
+{"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@U3@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@53@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@U3@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@53@Z"]}
+{"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z","symbol_ids":["?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"]}
+{"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"]}
+{"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"]}
+{"@id":"BasepOpenShadowGlobalDirectory","symbol_ids":["BasepOpenShadowGlobalDirectory"]}
+{"@id":"FeatureTuningInitializeGlobals","symbol_ids":["FeatureTuningInitializeGlobals"]}
+{"@id":"Feature_TestReadyFlag__private_IsEnabledNoReportingNoInline","symbol_ids":["Feature_TestReadyFlag__private_IsEnabledNoReportingNoInline"]}
 {"@id":"GetOEMCP","symbol_ids":["GetOEMCP"]}
 {"@id":"GetPackageDependencyInformation","symbol_ids":["GetPackageDependencyInformation"]}
+{"@id":"GetPtrCalDataByEra","symbol_ids":["GetPtrCalDataByEra"]}
+{"@id":"LUAIsShadowAdminEnabled","symbol_ids":["LUAIsShadowAdminEnabled"]}
 {"@id":"PathCreateFromUrlAlloc","symbol_ids":["PathCreateFromUrlAlloc"]}
 {"@id":"ReadConsoleOutputAttribute","symbol_ids":["ReadConsoleOutputAttribute"]}
 {"@id":"RegisterStateLock","symbol_ids":["RegisterStateLock"]}
 {"@id":"StrChrNIW","symbol_ids":["StrChrNIW"]}
 {"@id":"UrlIsA","symbol_ids":["UrlIsA"]}
-{"@id":"sub_000024A8","symbol_ids":["sub_000024A8"]}
-{"@id":"sub_000137F0","symbol_ids":["sub_000137F0"]}
-{"@id":"sub_0005F648","symbol_ids":["sub_0005F648"]}
-{"@id":"sub_0009F700","symbol_ids":["sub_0009F700"]}
-{"@id":"sub_000B0340","symbol_ids":["sub_000B0340"]}
-{"@id":"sub_000B88CC","symbol_ids":["sub_000B88CC"]}
-{"@id":"sub_00102054","symbol_ids":["sub_00102054"]}
-{"@id":"sub_00108430","symbol_ids":["sub_00108430"]}
-{"@id":"sub_0010C6DC","symbol_ids":["sub_0010C6DC"]}
-{"@id":"sub_00112940","symbol_ids":["sub_00112940"]}
-{"@id":"sub_00150090","symbol_ids":["sub_00150090"]}
-{"@id":"sub_001502EC","symbol_ids":["sub_001502EC"]}
-{"@id":"sub_0015DCA0","symbol_ids":["sub_0015DCA0"]}
-{"@id":"sub_00167E7C","symbol_ids":["sub_00167E7C"]}
-{"@id":"sub_0018EDC8","symbol_ids":["sub_0018EDC8"]}
+{"@id":"WdiGetQueuedResolutionId","symbol_ids":["WdiGetQueuedResolutionId","WdiGetScenarioInstanceId"]}
+{"@id":"`anonymous namespace'::ShouldBrokerFromAppApi","symbol_ids":["`anonymous namespace'::ShouldBrokerFromAppApi"]}
+{"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_3>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::__clone","symbol_ids":["wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_3>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::__clone","wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_3>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::__move"]}
