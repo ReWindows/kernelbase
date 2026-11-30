@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":459636,"/size":252,"@id":"?Create@StateContainer@@SAJAEBV1@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323844,"/size":125,"@id":"?GetWindowsPplTrustLabelSid@TrustLabelAceHelpers@@SAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":781788,"/size":68,"@id":"?IsEscapedOctetW@@YAHPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928188,"/size":152,"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928172,"/size":152,"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329228,"/size":202,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":885756,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":885740,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479752,"/size":168,"@id":"GetFirstAndLastEntryValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113264,"/size":164,"@id":"GetPackageFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1055996,"/size":244,"@id":"GetParentPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":960752,"/size":48,"@id":"StmAlignSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1055980,"/size":244,"@id":"GetParentPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":960736,"/size":48,"@id":"StmAlignSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302124,"/size":424,"@id":"WerpRegisterRuntimeExceptionModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573175,"/size":18,"@id":"__imp_load_TermsrvDeleteValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203792,"/size":216,"@id":"lstrcmpW"}
