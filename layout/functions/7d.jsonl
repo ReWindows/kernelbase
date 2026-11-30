@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":649168,"/size":80,"@id":"BaseUpdateAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363904,"/size":256,"@id":"BasepCopyCreatorOwnerACE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365136,"/size":272,"@id":"CopyFileExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843808,"/size":15,"@id":"GdipCreatePen1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843776,"/size":15,"@id":"GdipCreatePen1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":815024,"/size":288,"@id":"GetCommTimeouts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404896,"/size":100,"@id":"GetDateFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821584,"/size":224,"@id":"GetThreadSelectedCpuSets"}

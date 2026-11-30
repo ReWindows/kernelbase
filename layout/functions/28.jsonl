@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":460848,"/size":128,"@id":"GetPriorityClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43524,"/size":764,"@id":"GetSpecificDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649696,"/size":160,"@id":"IsCharAlphaA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845008,"/size":14,"@id":"MsiLocateComponentA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513696,"/size":15,"@id":"RpcAsyncCancelCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844944,"/size":14,"@id":"MsiLocateComponentA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513744,"/size":15,"@id":"RpcAsyncCancelCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442880,"/size":96,"@id":"StringIsGUIDWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710296,"/size":136,"@id":"ValidateStringArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498720,"/size":32,"@id":"__imp_load_BaseRegGetVersion"}

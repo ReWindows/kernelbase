@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":465888,"/size":96,"@id":"OpenStateExplicitForUserSidString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463696,"/size":25,"@id":"PsspDefaultProcessHeapAllocRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120416,"/size":128,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851520,"/size":37,"@id":"WSAEnumNetworkEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851552,"/size":37,"@id":"WSAEnumNetworkEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374064,"/size":92,"@id":"Wow64SetThreadDefaultGuestMachine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399168,"/size":240,"@id":"WriteFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293852,"/size":128,"@id":"_ExtractVersionResource16W"}

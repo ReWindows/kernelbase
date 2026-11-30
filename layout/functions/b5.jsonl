@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":191748,"/size":528,"@id":"ConsoleCreateConnectionObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824000,"/size":112,"@id":"GetProcessGroupAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190948,"/size":184,"@id":"NlsConvertStringToIntegerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845552,"/size":30,"@id":"PSApplyPropertyChangeToStore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845520,"/size":30,"@id":"PSApplyPropertyChangeToStore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27072,"/size":12,"@id":"PackageSidFromFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84752,"/size":384,"@id":"ParseURLW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849072,"/size":31,"@id":"QueryClsidAssociation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849168,"/size":31,"@id":"QueryClsidAssociation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464064,"/size":112,"@id":"QueryThreadCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315904,"/size":80,"@id":"StrCmpNICA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508784,"/size":32,"@id":"__imp_load_TermsrvDeleteKey"}

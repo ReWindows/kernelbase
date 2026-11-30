@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208544,"/size":32,"@id":"??1StringBuffer@Common@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202400,"/size":28,"@id":"?Win32FromResult@@YAKJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285752,"/size":152,"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843456,"/size":25,"@id":"FwGetProfileIndexFromProfileType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843360,"/size":25,"@id":"FwGetProfileIndexFromProfileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446320,"/size":16,"@id":"GetCommandLineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104336,"/size":272,"@id":"GetConsoleOutputCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430272,"/size":32,"@id":"GetVolumePathNameW"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":666576,"/size":64,"@id":"StrCpyNXA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76480,"/size":188,"@id":"StrRStrIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511184,"/size":128,"@id":"TlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842976,"/size":32,"@id":"WebCrypto_GenerateIEKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842944,"/size":32,"@id":"WebCrypto_GenerateIEKey"}
