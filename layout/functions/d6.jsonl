@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":753136,"/size":432,"@id":"?FindFirstFileW@Remover@?A0x53f96602@@SAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750016,"/size":148,"@id":"?FormatArchitecture@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753088,"/size":432,"@id":"?FindFirstFileW@Remover@?A0x53f96602@@SAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749968,"/size":148,"@id":"?FormatArchitecture@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296876,"/size":32,"@id":"?StringCchCatW@CommonHelper@@SA?BJPEAGIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227392,"/size":216,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421504,"/size":48,"@id":"AddSIDToBoundaryDescriptor"}

@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":417328,"/size":240,"@id":"CharLowerBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":735232,"/size":112,"@id":"CheckIfStateChangeNotificationExists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232064,"/size":280,"@id":"CopyLocaleNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816288,"/size":32,"@id":"DRMIsWindowProtected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816336,"/size":32,"@id":"DRMIsWindowProtected"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655712,"/size":104,"@id":"DeleteCurrentUserRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657984,"/size":272,"@id":"IsValidLanguageGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692872,"/size":228,"@id":"NlsSetUserLocale"}

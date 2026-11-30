@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":750612,"/size":220,"@id":"?HashThePublisher@ReservedForLocalUse@@YAJIPEBGIAEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750564,"/size":220,"@id":"?HashThePublisher@ReservedForLocalUse@@YAJIPEBGIAEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233456,"/size":536,"@id":"AppXPreCreationExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500400,"/size":80,"@id":"AreDvdCodecsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500416,"/size":432,"@id":"AreDvdCodecsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104600,"/size":424,"@id":"CheckSpecialLocales"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348544,"/size":64,"@id":"ChrCmpIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274368,"/size":80,"@id":"DuplicateStateContainerHandle"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":754012,"/size":152,"@id":"?Append@TemporarilyAppendFileNameToPath@?A0x3f6af734@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754008,"/size":152,"@id":"?Append@TemporarilyAppendFileNameToPath@?A0x3f6af734@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6380,"/size":152,"@id":"?CanonCombineSegs@@YAXPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753048,"/size":88,"@id":"?DeleteFileW@Remover@?A0x53f96602@@AEAAJPEBGAEBU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753000,"/size":88,"@id":"?DeleteFileW@Remover@?A0x53f96602@@AEAAJPEBGAEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385968,"/size":172,"@id":"?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16476,"/size":500,"@id":"?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68864,"/size":240,"@id":"FindResourceExW"}

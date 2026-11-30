@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":814560,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814608,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356016,"/size":144,"@id":"AccessCheckByType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484272,"/size":80,"@id":"AddAccessAllowedObjectAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65648,"/size":192,"@id":"GetProcessImageFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799840,"/size":96,"@id":"IsProcessCritical"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746592,"/size":16,"@id":"PackageFullNameFromId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746544,"/size":16,"@id":"PackageFullNameFromId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718272,"/size":112,"@id":"PathGetCharTypeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501616,"/size":144,"@id":"QueryUserConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502080,"/size":16,"@id":"SHWaitForSendMessageThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501568,"/size":192,"@id":"QueryUserConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502032,"/size":32,"@id":"SHWaitForSendMessageThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455344,"/size":48,"@id":"WerSetFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492480,"/size":32,"@id":"__imp_load_RefreshPolicyExInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485140,"/size":44,"@id":"__raise_securityfailure"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":257396,"/size":48,"@id":"??$Allocate@E@ARI@@YAPEAE_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230152,"/size":524,"@id":"?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704664,"/size":112,"@id":"ConsoleCleanupConnectionState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747408,"/size":64,"@id":"GetCurrentPackageSecurityContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747360,"/size":64,"@id":"GetCurrentPackageSecurityContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101264,"/size":624,"@id":"GetMBDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500976,"/size":384,"@id":"GetVersionExW_WinBLUE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72308,"/size":208,"@id":"GetWindowsLocaleDataByName"}

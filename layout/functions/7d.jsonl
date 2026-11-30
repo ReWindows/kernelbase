@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":740896,"/size":516,"@id":"?Commit@StateAtom@@QEAAJAEBVStateContainer@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740848,"/size":516,"@id":"?Commit@StateAtom@@QEAAJAEBVStateContainer@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622688,"/size":80,"@id":"BaseUpdateAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452856,"/size":264,"@id":"BasepCopyCreatorOwnerACE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180864,"/size":272,"@id":"CopyFileExW"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35840,"/size":64,"@id":"InitializeInvariantSort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343120,"/size":2064,"@id":"QueryDosDeviceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":778560,"/size":16,"@id":"ResolveDelayLoadsFromDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820608,"/size":528,"@id":"SHMapIDListToSystemImageListIndexAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820544,"/size":496,"@id":"SHMapIDListToSystemImageListIndexAsync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707668,"/size":140,"@id":"ScrollConsoleScreenBufferInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320464,"/size":164,"@id":"SystemTimeToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710192,"/size":32,"@id":"_unlockexit"}

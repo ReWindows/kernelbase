@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":750164,"/size":184,"@id":"?FormatResourceId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502416,"/size":160,"@id":"?GetMinLayoutWidth@@YAJPEAUIUri@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750116,"/size":184,"@id":"?FormatResourceId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502384,"/size":336,"@id":"?GetMinLayoutWidth@@YAJPEAUIUri@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":809984,"/size":288,"@id":"BaseDllMapResourceIdA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":626916,"/size":784,"@id":"BasepCsvCheckCopyChunkFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56016,"/size":92,"@id":"GetCalendar"}

@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":283384,"/size":400,"@id":"?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SA?BJPEBGKPEAPEAGPEAIPEAK12@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739984,"/size":160,"@id":"?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739936,"/size":160,"@id":"?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49524,"/size":124,"@id":"BaseNlsThreadCleanup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815056,"/size":32,"@id":"CoreUICallCreateConversationHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815040,"/size":32,"@id":"CoreUICallCreateConversationHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274448,"/size":108,"@id":"DuplicateHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473088,"/size":16,"@id":"GetAdjustObjectAttributesForPrivateNamespaceRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83072,"/size":180,"@id":"PathCchAddBackslashEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480192,"/size":56,"@id":"PcwReadNotificationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476764,"/size":492,"@id":"PerfpNotifyAndCollect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317888,"/size":336,"@id":"SystemTimeToTzSpecificLocalTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746608,"/size":80,"@id":"VerifyApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746560,"/size":80,"@id":"VerifyApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485544,"/size":140,"@id":"__report_securityfailure"}
