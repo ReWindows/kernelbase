@@ -1,15 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":89632,"/size":686,"@id":"?CheckIfProgIdExistsForUser@@YAJAEAVRegistryKey@Common@@PEAXAEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535220,"/size":40,"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1058748,"/size":244,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749332,"/size":80,"@id":"?allocate@?$allocator@UAggregateReport@details@tip@@@details_abi@tip@@QEAAPEAUAggregateReport@details@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1224768,"/size":144,"@id":"DebugActiveProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1202288,"/size":112,"@id":"GetCurrentConsoleFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1058668,"/size":244,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749256,"/size":80,"@id":"?allocate@?$allocator@UAggregateReport@details@tip@@@details_abi@tip@@QEAAPEAUAggregateReport@details@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1224688,"/size":144,"@id":"DebugActiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1202208,"/size":112,"@id":"GetCurrentConsoleFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235424,"/size":128,"@id":"GetModuleHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558080,"/size":96,"@id":"GetPackagePathByFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1119044,"/size":258,"@id":"LogRuntimeDestroyPackageFamilyRegistryEnumerateError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1118964,"/size":258,"@id":"LogRuntimeDestroyPackageFamilyRegistryEnumerateError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229680,"/size":288,"@id":"OpenFileMappingW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607392,"/size":36,"@id":"ReadConsoleOutputW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":998552,"/size":3496,"@id":"SetLocaleInfoHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":998472,"/size":3496,"@id":"SetLocaleInfoHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390960,"/size":208,"@id":"VerLanguageNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617664,"/size":32,"@id":"_purecall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1151808,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_803b47d287fb52d80ca29ddb186e5523> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1151728,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_803b47d287fb52d80ca29ddb186e5523> >::NotifyFailure"}

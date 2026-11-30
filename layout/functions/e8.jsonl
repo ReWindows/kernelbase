@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1134032,"/size":200,"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774320,"/size":4,"@id":"??$verify_hresult@J@wil@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1133952,"/size":200,"@id":"??$IsStringProhibited@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774240,"/size":4,"@id":"??$verify_hresult@J@wil@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715884,"/size":200,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1215728,"/size":240,"@id":"AllocateUserPhysicalPagesNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1215648,"/size":240,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615512,"/size":216,"@id":"BasePrepareReasonContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498276,"/size":1292,"@id":"BasepCopyEncryptionIfNeeded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567472,"/size":7,"@id":"EaCreateAggregatedEvent"}
@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":554624,"/size":128,"@id":"GetSystemDefaultLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484672,"/size":112,"@id":"IdnToAscii"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567184,"/size":16,"@id":"JsAddRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785399,"/size":32,"@id":"LocalUnlock$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1118776,"/size":261,"@id":"LogRuntimeCreatePackageFamilyRegistryError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1275984,"/size":18,"@id":"PSPropertyBag_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785319,"/size":32,"@id":"LocalUnlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1118696,"/size":261,"@id":"LogRuntimeCreatePackageFamilyRegistryError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1275904,"/size":18,"@id":"PSPropertyBag_ReadStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547520,"/size":112,"@id":"PathCchStripPrefix"}
-{"/cfg_edges":[],"/instructions":[],"/rva":941840,"/size":64,"@id":"RefreshPolicyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":941760,"/size":64,"@id":"RefreshPolicyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617408,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":69900,"/size":112,"@id":"??0ProcessPackageGraphEntry@ARI@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109808,"/size":40,"@id":"?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1086812,"/size":224,"@id":"?LogReadSettingError@Logging@@SAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726708,"/size":44,"@id":"?Provider@TestInProductionTelemetry@details@tip@@SAQEBU_tlgProvider_t@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1086732,"/size":224,"@id":"?LogReadSettingError@Logging@@SAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726704,"/size":32,"@id":"?Provider@TestInProductionTelemetry@details@tip@@SAQEBU_tlgProvider_t@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649568,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MRTDynamicPackageFix@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253456,"/size":148,"@id":"?WerpHeapGetBlockFromFreeList@@YAPEAU_WER_HEAP_BLOCK_HEADER@@PEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625056,"/size":32,"@id":"?api_ms_win_core_winrt_l1_1_0_RoActivateInstance@@YAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"}
@@ -10,11 +10,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":631088,"/size":40,"@id":"Feature_Servicing_CopyFileFATFix__private_IsEnabledDeviceUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96960,"/size":20,"@id":"GetCurrentThreadId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484944,"/size":68,"@id":"GetSystemPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776624,"/size":34,"@id":"LocalFree$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776544,"/size":34,"@id":"LocalFree$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399168,"/size":224,"@id":"PathCchRemoveFileSpec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059360,"/size":48,"@id":"PathMatchSpecExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059280,"/size":48,"@id":"PathMatchSpecExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569168,"/size":8,"@id":"SHAnsiToUnicodeCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1060064,"/size":144,"@id":"SHTruncateString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1248544,"/size":272,"@id":"SetComputerNameEx2W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1051952,"/size":20,"@id":"_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059984,"/size":144,"@id":"SHTruncateString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1248464,"/size":272,"@id":"SetComputerNameEx2W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1051872,"/size":20,"@id":"_exit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":626064,"/size":32,"@id":"api_ms_win_shell_shellfolders_l1_1_0_PathCleanupSpec"}
