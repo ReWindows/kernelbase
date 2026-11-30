@@ -18,6 +18,5 @@
 {"@id":"PathSearchAndQualifyW","symbol_ids":["PathSearchAndQualifyW"]}
 {"@id":"RegDeleteKeyExW","symbol_ids":["RegDeleteKeyExW"]}
 {"@id":"RegQueryMultipleValuesW","symbol_ids":["RegQueryMultipleValuesW"]}
-{"@id":"SbGetProcessSwitchContext","symbol_ids":["SbGetProcessSwitchContext"]}
 {"@id":"SignalObjectAndWait$fin$0","symbol_ids":["SignalObjectAndWait$fin$0"]}
 {"@id":"`anonymous namespace'::FindFileHandle::Close","symbol_ids":["`anonymous namespace'::FindFileHandle::Close"]}

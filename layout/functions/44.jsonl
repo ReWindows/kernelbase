@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197808,"/size":464,"@id":"??$IsStringProhibited@G@ReservedForLocalUse@@YA_N_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751220,"/size":188,"@id":"??$Write@$$V@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1286360,"/size":216,"@id":"?AcquireSubmissionQueueEntry@um_io_ring@ioring_impl@@QEAAJV?$span@$$CBUIORING_BUFFER_INFO@@$0?0@utl@@PEAPEAU_NT_IORING_SQE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":954288,"/size":112,"@id":"?DetectPath@URL@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701924,"/size":124,"@id":"?StringCchPrintfW@@YAJPEA_W_KPEB_WZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1288160,"/size":304,"@id":"BuildIoRingFlushFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1290640,"/size":48,"@id":"Feature_NoTransientLocales__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1107360,"/size":96,"@id":"GetSystemDefaultUILanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1285888,"/size":256,"@id":"InternetTimeToSystemTimeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575152,"/size":80,"@id":"PathSkipRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1312288,"/size":144,"@id":"QueryGlobalizationUserSettingsStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1587792,"/size":1104,"@id":"SetCommState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1141536,"/size":240,"@id":"_OpenSubKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1634010,"/size":27,"@id":"`WerpCheckOkToRegister'::`1'::fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1251472,"/size":32,"@id":"api_ms_win_downlevel_ole32_l1_1_0_CLSIDFromProgID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814464,"/size":464,"@id":"hgets"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223648,"/size":48,"@id":"lstrlenW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1397060,"/size":54,"@id":"wil::ThreadFailureCallback<<lambda_0b2c40933f802670b5633eb19ad28cc9> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197680,"/size":464,"@id":"??$IsStringProhibited@G@ReservedForLocalUse@@YA_N_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630868,"/size":188,"@id":"??$Write@$$V@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1284312,"/size":216,"@id":"?AcquireSubmissionQueueEntry@um_io_ring@ioring_impl@@QEAAJV?$span@$$CBUIORING_BUFFER_INFO@@$0?0@utl@@PEAPEAU_NT_IORING_SQE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":949376,"/size":112,"@id":"?DetectPath@URL@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721508,"/size":124,"@id":"?StringCchPrintfW@@YAJPEA_W_KPEB_WZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1286112,"/size":304,"@id":"BuildIoRingFlushFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1288592,"/size":48,"@id":"Feature_NoTransientLocales__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1102416,"/size":96,"@id":"GetSystemDefaultUILanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1283840,"/size":256,"@id":"InternetTimeToSystemTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641392,"/size":80,"@id":"PathSkipRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1310240,"/size":144,"@id":"QueryGlobalizationUserSettingsStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1590816,"/size":1104,"@id":"SetCommState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1137984,"/size":232,"@id":"_OpenSubKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1639868,"/size":27,"@id":"`WerpCheckOkToRegister'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1249632,"/size":32,"@id":"api_ms_win_downlevel_ole32_l1_1_0_CLSIDFromProgID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798432,"/size":464,"@id":"hgets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223520,"/size":48,"@id":"lstrlenW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1398436,"/size":54,"@id":"wil::ThreadFailureCallback<<lambda_0b2c40933f802670b5633eb19ad28cc9> >"}

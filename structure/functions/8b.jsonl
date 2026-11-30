@@ -12,6 +12,7 @@
 {"@id":"MFCreateProtectedEnvironmentAccess","symbol_ids":["MFCreateProtectedEnvironmentAccess","MFGetSystemId","TF_CreateCategoryMgr","TF_CreateDisplayAttributeMgr","TF_CreateInputProcessorProfiles","TF_CreateLangBarItemMgr","TF_CreateLangBarMgr","TF_CreateThreadMgr","TF_GetGlobalCompartment","TF_GetThreadMgr","WMOldOpenResizer"]}
 {"@id":"NlsUpdateLocale","symbol_ids":["NlsUpdateLocale"]}
 {"@id":"PerfpCreateProvider","symbol_ids":["PerfpCreateProvider"]}
+{"@id":"RemoveDirectory2A","symbol_ids":["RemoveDirectory2A"]}
 {"@id":"SetFileIoOverlappedRange","symbol_ids":["SetFileIoOverlappedRange"]}
 {"@id":"StrPBrkW","symbol_ids":["StrPBrkW"]}
 {"@id":"WaitForSingleObjectEx$fin$0","symbol_ids":["WaitForSingleObjectEx$fin$0"]}

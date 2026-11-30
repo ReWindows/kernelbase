@@ -1,5 +1,6 @@
 {"@id":"<lambda_0ec11499e6b6a3acd0a1217d22467592>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_0ec11499e6b6a3acd0a1217d22467592>::<lambda_invoker_cdecl>"]}
 {"@id":"??0read_buffer@tson@@QEAA@PEBD@Z","symbol_ids":["??0read_buffer@tson@@QEAA@PEBD@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_NiwTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_NiwTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?ValidateContainerPathAndGetDepth@SettingValidator@@SAJKPEBGPEAK@Z","symbol_ids":["?ValidateContainerPathAndGetDepth@SettingValidator@@SAJKPEBGPEAK@Z"]}
 {"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z","symbol_ids":["?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z"]}

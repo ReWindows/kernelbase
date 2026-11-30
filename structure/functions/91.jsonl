@@ -3,6 +3,7 @@
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"GetPhysicallyInstalledSystemMemory","symbol_ids":["GetPhysicallyInstalledSystemMemory"]}
+{"@id":"InternalCreateDirectoryW_Old","symbol_ids":["InternalCreateDirectoryW_Old"]}
 {"@id":"Internal_EnumSystemCodePages","symbol_ids":["Internal_EnumSystemCodePages"]}
 {"@id":"PrivCopyFileExW$fin$0","symbol_ids":["PrivCopyFileExW$fin$0"]}
 {"@id":"RetrieveFinalPathName","symbol_ids":["RetrieveFinalPathName"]}

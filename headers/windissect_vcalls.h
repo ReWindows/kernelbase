@@ -32,62 +32,6 @@ inline void ProcessCreationTraceProvider__AppxIntegrityCheck_vslot_1_StopActivit
     return function_ptr(self, p0);
 }
 
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Common__StringBufferBuilder_vslot_0_SetLength(void* self, std::uint32_t p0) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
-}
-
-// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* wistd____function____func_class__lambda_886b3c00af32abd9391db67bbe19760d___long_68a42dcb127aebfc_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-inline void wistd____function____func_class__lambda_886b3c00af32abd9391db67bbe19760d___long_68a42dcb127aebfc_vslot_3_destroy(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    function_ptr(self);
-}
-
-// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t wistd____function____func_class__lambda_886b3c00af32abd9391db67bbe19760d___long_68a42dcb127aebfc_vslot_4_operator(void* self, void* p0, void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* wistd____function____func_class__lambda_5f5f687fe09189baeef12f8a29d406bf___long_dd082f4d3a128e41_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-inline void wistd____function____func_class__lambda_5f5f687fe09189baeef12f8a29d406bf___long_dd082f4d3a128e41_vslot_3_destroy(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    function_ptr(self);
-}
-
-// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t wistd____function____func_class__lambda_5f5f687fe09189baeef12f8a29d406bf___long_dd082f4d3a128e41_vslot_4_operator(void* self, void* p0, void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0, p1, p2);
-}
-
 // Slot 0; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool_109e50c63b9838ef_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
@@ -121,7 +65,7 @@ inline void wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f
 }
 
 // Slot 0; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7cb3d6___long_74c6bb83d52c1704_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
+[[nodiscard]] inline void* wistd____function____func_class__lambda_886b3c00af32abd9391db67bbe19760d___long_68a42dcb127aebfc_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -129,7 +73,7 @@ inline void wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-inline void wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7cb3d6___long_74c6bb83d52c1704_vslot_3_destroy(void* self) {
+inline void wistd____function____func_class__lambda_886b3c00af32abd9391db67bbe19760d___long_68a42dcb127aebfc_vslot_3_destroy(void* self) {
     using Fn = void (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -137,7 +81,7 @@ inline void wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7c
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7cb3d6___long_74c6bb83d52c1704_vslot_4_operator(void* self, void* p0, void* p1, void* p2) {
+[[nodiscard]] inline std::int32_t wistd____function____func_class__lambda_886b3c00af32abd9391db67bbe19760d___long_68a42dcb127aebfc_vslot_4_operator(void* self, void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
@@ -197,6 +141,62 @@ inline void AppxCreateProcessExtensions__AppxCreateProcessExtensionsTelemetry_vs
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* wistd____function____func_class__lambda_5f5f687fe09189baeef12f8a29d406bf___long_dd082f4d3a128e41_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+inline void wistd____function____func_class__lambda_5f5f687fe09189baeef12f8a29d406bf___long_dd082f4d3a128e41_vslot_3_destroy(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    function_ptr(self);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t wistd____function____func_class__lambda_5f5f687fe09189baeef12f8a29d406bf___long_dd082f4d3a128e41_vslot_4_operator(void* self, void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7cb3d6___long_74c6bb83d52c1704_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+inline void wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7cb3d6___long_74c6bb83d52c1704_vslot_3_destroy(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    function_ptr(self);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t wistd____function____func_class__lambda_e604a684ec9bf8443d27698fef7cb3d6___long_74c6bb83d52c1704_vslot_4_operator(void* self, void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Common__StringBufferBuilder_vslot_0_SetLength(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
     return function_ptr(self, p0);
 }
 
@@ -448,8 +448,32 @@ inline void wistd____function____func_void____cdecl____uint64_t___void___cdecl__
     function_ptr(self, p0);
 }
 
+// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* wistd____function____func_bool____cdecl____struct_fc__experiment_const_____bool_b81eb2ad7a08a64b_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+inline void wistd____function____func_bool____cdecl____struct_fc__experiment_const_____bool_b81eb2ad7a08a64b_vslot_3_destroy(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    function_ptr(self);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline bool wistd____function____func_bool____cdecl____struct_fc__experiment_const_____bool_b81eb2ad7a08a64b_vslot_4_operator(void* self, const void* p0) {
+    using Fn = bool (*)(void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
 // Slot 8; identity_ambiguous=false; ABI-equivalent=true.
-inline void wistd____function____func_void____cdecl____uint64_t___void___cdecl__uint64_t_vslot_8_destroy(void* self) {
+inline void wistd____function____func_bool____cdecl____struct_fc__experiment_const_____bool_b81eb2ad7a08a64b_vslot_8_destroy(void* self) {
     using Fn = void (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));

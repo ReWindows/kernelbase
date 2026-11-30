@@ -12,6 +12,7 @@
 {"@id":"FileTimeToSystemTime","symbol_ids":["FileTimeToSystemTime"]}
 {"@id":"FindFirstVolumeW","symbol_ids":["FindFirstVolumeW"]}
 {"@id":"GetMappedFileNameA","symbol_ids":["GetMappedFileNameA","K32GetMappedFileNameA"]}
+{"@id":"InternalCreateDirectoryW","symbol_ids":["InternalCreateDirectoryW"]}
 {"@id":"IsStringProperty","symbol_ids":["IsStringProperty"]}
 {"@id":"PerfSetCounterSetInfo","symbol_ids":["PerfSetCounterSetInfo"]}
 {"@id":"PsspThunkWin32Nt_THREAD_ENTRY","symbol_ids":["PsspThunkWin32Nt_THREAD_ENTRY"]}

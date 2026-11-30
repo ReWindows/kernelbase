@@ -4,6 +4,7 @@
 {"@id":"?LogDeleteSettingStop@Logging@@SAJXZ","symbol_ids":["?LogDeleteSettingStop@Logging@@SAJXZ"]}
 {"@id":"?SbFilterProcedure_Registry@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_Registry@@YAPEAXPEAX@Z"]}
 {"@id":"?_SetCapacity@?$vector@IV?$allocator@I@utl@@@utl@@AEAA_N_K@Z","symbol_ids":["?_SetCapacity@?$vector@IV?$allocator@I@utl@@@utl@@AEAA_N_K@Z"]}
+{"@id":"BasepGetFileRedirectionStatus","symbol_ids":["BasepGetFileRedirectionStatus"]}
 {"@id":"EnumUILanguagesProcW","symbol_ids":["EnumUILanguagesProcW"]}
 {"@id":"GetPartialFormCChar","symbol_ids":["GetPartialFormCChar"]}
 {"@id":"GetThreadLocale","symbol_ids":["GetThreadLocale"]}

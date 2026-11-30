@@ -9,6 +9,7 @@
 {"@id":"?report@feature_reporting_tracker@details@wil@@QEAAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GPEBUWilFailureCodeLocation@@PEBUWilFailureReport@@_N@Z","symbol_ids":["?report@feature_reporting_tracker@details@wil@@QEAAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GPEBUWilFailureCodeLocation@@PEBUWilFailureReport@@_N@Z","wil::details::feature_reporting_tracker::report"]}
 {"@id":"BasepCopyFileCallbackNew$fin$0","symbol_ids":["BasepCopyFileCallbackNew$fin$0"]}
 {"@id":"CallEnclave","symbol_ids":["CallEnclave"]}
+{"@id":"CreateDirectory2W","symbol_ids":["CreateDirectory2W"]}
 {"@id":"GetDynamicTimeZoneInformationEffectiveYears","symbol_ids":["GetDynamicTimeZoneInformationEffectiveYears"]}
 {"@id":"GetFolderType","symbol_ids":["GetFolderType"]}
 {"@id":"GetGPOListInternalA","symbol_ids":["GetGPOListInternalA"]}

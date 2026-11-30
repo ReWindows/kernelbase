@@ -5,6 +5,7 @@
 {"@id":"BasepSetProcessBackground","symbol_ids":["BasepSetProcessBackground"]}
 {"@id":"CreatePrivateObjectSecurityEx","symbol_ids":["CreatePrivateObjectSecurityEx"]}
 {"@id":"CreateProcessInternalA$filt$1","symbol_ids":["CreateProcessInternalA$filt$1"]}
+{"@id":"DeleteFile2W","symbol_ids":["DeleteFile2W"]}
 {"@id":"FindVersionResourceSafe","symbol_ids":["FindVersionResourceSafe"]}
 {"@id":"GetColorProfileElement","symbol_ids":["GetColorProfileElement"]}
 {"@id":"GetCurrentPackageApplicationContext","symbol_ids":["GetCurrentPackageApplicationContext"]}
