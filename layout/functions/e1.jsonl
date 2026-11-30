@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":784464,"/size":1540,"@id":"BuildCalEraFromReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520944,"/size":36,"@id":"BuildExplicitAccessWithNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795168,"/size":584,"@id":"CreateConsoleScreenBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784480,"/size":1540,"@id":"BuildCalEraFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520928,"/size":36,"@id":"BuildExplicitAccessWithNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795184,"/size":584,"@id":"CreateConsoleScreenBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285328,"/size":1332,"@id":"CreateRemoteThreadEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816384,"/size":80,"@id":"EnumPageFilesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816400,"/size":80,"@id":"EnumPageFilesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502912,"/size":144,"@id":"EnumSubtreeStateCopyKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520344,"/size":308,"@id":"GetStringSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260912,"/size":172,"@id":"GetTimeZoneInformation"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":244976,"/size":1232,"@id":"LocalBaseRegQueryInfoKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17952,"/size":116,"@id":"NlsWriteEtwEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65328,"/size":116,"@id":"VirtualAllocExNuma"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555022,"/size":12,"@id":"__imp_load_BasepProcessInvalidImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566597,"/size":32,"@id":"`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553296,"/size":32,"@id":"ext_ms_win_gdi_gdiplus_l1_1_0_GdipAddPathArcI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553664,"/size":32,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555038,"/size":12,"@id":"__imp_load_BasepProcessInvalidImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566613,"/size":32,"@id":"`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553232,"/size":32,"@id":"ext_ms_win_gdi_gdiplus_l1_1_0_GdipAddPathArcI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553632,"/size":32,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath"}

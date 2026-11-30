@@ -1,15 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":295548,"/size":48,"@id":"?IsDosDrive@@YAHPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105680,"/size":690,"@id":"?ParseApplicationUserModelId@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81228,"/size":404,"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822744,"/size":24,"@id":"?StringCchCopyW@CommonHelper@@SA?BJPEAGIPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822760,"/size":24,"@id":"?StringCchCopyW@CommonHelper@@SA?BJPEAGIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389432,"/size":792,"@id":"BasepGetVolumeGUIDFromNTName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720036,"/size":896,"@id":"BasepMoveFileDelayed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720052,"/size":896,"@id":"BasepMoveFileDelayed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420384,"/size":48,"@id":"CallbackMayRunLong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924464,"/size":32,"@id":"CreateDUIWrapperFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924512,"/size":32,"@id":"CreateDUIWrapperFromResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463360,"/size":76,"@id":"CreateStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381440,"/size":128,"@id":"GetFileSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432752,"/size":36,"@id":"HeapSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811912,"/size":104,"@id":"OpenPredefinedKeyForSpecialAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811928,"/size":104,"@id":"OpenPredefinedKeyForSpecialAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417728,"/size":144,"@id":"SetConsoleCtrlHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207056,"/size":288,"@id":"StrTrimW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521696,"/size":7,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521712,"/size":7,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr"}

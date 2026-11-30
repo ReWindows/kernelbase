@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129356,"/size":36,"@id":"?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84336,"/size":40,"@id":"?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147384,"/size":165,"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713908,"/size":637,"@id":"BasepGetEdpFileCopyAction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713924,"/size":637,"@id":"BasepGetEdpFileCopyAction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502872,"/size":40,"@id":"EnumSubtreeStateClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464688,"/size":208,"@id":"GetOsSafeBootMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":931344,"/size":16,"@id":"GetPreferredFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931328,"/size":16,"@id":"GetPreferredFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436880,"/size":72,"@id":"GetProcessInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459264,"/size":224,"@id":"ObjectOpenAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221296,"/size":192,"@id":"OpenEventW"}
@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207568,"/size":160,"@id":"PathIsUNCEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59996,"/size":220,"@id":"QueryValueInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430448,"/size":160,"@id":"SetNamedPipeHandleState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":904688,"/size":80,"@id":"SetThreadIdealProcessorEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926112,"/size":16,"@id":"SymUnDName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":904704,"/size":80,"@id":"SetThreadIdealProcessorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926240,"/size":16,"@id":"SymUnDName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487228,"/size":100,"@id":"ValStateSetPhysicalIndexFromLogical"}
