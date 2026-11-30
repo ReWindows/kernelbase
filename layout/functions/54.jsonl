@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":424240,"/size":240,"@id":"CharLowerBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529648,"/size":72,"@id":"CheckIfStateChangeNotificationExists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458980,"/size":272,"@id":"CopyLocaleNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924704,"/size":16,"@id":"DRMIsWindowProtected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923376,"/size":16,"@id":"DRMIsWindowProtected"}
 {"/cfg_edges":[],"/instructions":[],"/rva":742740,"/size":116,"@id":"DeleteCurrentUserRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563836,"/size":35,"@id":"FindResourceExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745648,"/size":272,"@id":"IsValidLanguageGroup"}

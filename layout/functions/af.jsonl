@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":561284,"/size":44,"@id":"?MemoryFree@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402220,"/size":116,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56216,"/size":96,"@id":"ConsoleCopyStringToBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818160,"/size":32,"@id":"GetAlternatePackageRoots"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817712,"/size":32,"@id":"GetAlternatePackageRoots"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488844,"/size":260,"@id":"GetNormalizedBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414144,"/size":1024,"@id":"GetVolumePathNamesForVolumeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":903536,"/size":32,"@id":"IsEnclaveTypeSupported"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":387104,"/size":256,"@id":"ProcessIdToSessionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60416,"/size":64,"@id":"RestrictArguments"}
 {"/cfg_edges":[],"/instructions":[],"/rva":924576,"/size":12,"@id":"WNetSetLastErrorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929920,"/size":75,"@id":"WTGetSignatureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929856,"/size":75,"@id":"WTGetSignatureInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795328,"/size":40,"@id":"WriteConsoleOutputCharacterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559114,"/size":12,"@id":"__imp_load_BasepCheckWinSaferRestrictions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559126,"/size":12,"@id":"__imp_load_NtVdm64CreateProcessInternalW"}

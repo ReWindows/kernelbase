@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":481852,"/size":170,"@id":"?GetWindowsAppsLocation@AppIntegrityExtensions@@CAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526832,"/size":6,"@id":"?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65148,"/size":132,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":922304,"/size":32,"@id":"GetDefaultPartitionForSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":922320,"/size":32,"@id":"GetDefaultPartitionForSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29776,"/size":112,"@id":"GetPackagePropertyString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452176,"/size":64,"@id":"GetTimeFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569759,"/size":32,"@id":"GlobalFree$filt$1"}

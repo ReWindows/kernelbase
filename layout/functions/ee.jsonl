@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":789536,"/size":384,"@id":"MinSortChangeCase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":770156,"/size":128,"@id":"NlsIsDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569536,"/size":55,"@id":"SleepEx$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929248,"/size":44,"@id":"WdiGetResult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929104,"/size":44,"@id":"WdiGetResult"}

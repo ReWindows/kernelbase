@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":163552,"/size":1212,"@id":"FindStringOrdinal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":832112,"/size":1568,"@id":"GetExtensionApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198504,"/size":120,"@id":"GetHashNodeIfNamedLocaleExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817888,"/size":96,"@id":"GetRoamingLastObservedChangeTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817920,"/size":96,"@id":"GetRoamingLastObservedChangeTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408768,"/size":592,"@id":"GetTempPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487840,"/size":32,"@id":"HeapLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376480,"/size":64,"@id":"ResetWriteWatch"}

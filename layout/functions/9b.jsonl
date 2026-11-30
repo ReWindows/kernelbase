@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":842688,"/size":32,"@id":"?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430320,"/size":25,"@id":"?ExtraSpaceIfNeeded@@YA_KW4PATHCCH_OPTIONS@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105016,"/size":104,"@id":"?IsStringProhibited@ReservedForLocalUse@@YA_NIPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":921968,"/size":15,"@id":"ApphelpCheckShellObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":922000,"/size":15,"@id":"ApphelpCheckShellObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439224,"/size":40,"@id":"BaseFormatTimeOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772276,"/size":56,"@id":"ConvertGroupingWordsToInt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772332,"/size":1780,"@id":"DoFormatCurrency"}

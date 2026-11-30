@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":525792,"/size":6,"@id":"?CallBlockTabForDialogUntilActive@@YAJPEAPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525584,"/size":6,"@id":"?CallBlockTabForDialogUntilActive@@YAJPEAPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205248,"/size":445,"@id":"?EscapeString@@YAXPEBGKPEAGKPEAPEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":845760,"/size":240,"@id":"?IsKeyOwnedByUser@RegistryKey@Common@@SAJQEAUHKEY__@@PEAXPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24764,"/size":180,"@id":"?Unregister@StateLock@@SAJPEAXI@Z"}

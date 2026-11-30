@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":271248,"/size":580,"@id":"RegSetValueExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352144,"/size":320,"@id":"SleepEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390988,"/size":26,"@id":"StrSlash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526752,"/size":11,"@id":"TracePrintfExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526720,"/size":11,"@id":"TracePrintfExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552866,"/size":134,"@id":"__imp_load_BasepSetFileEncryptionCompression"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554902,"/size":12,"@id":"__imp_load_GetNextFgPolicyRefreshInfoInternalWorker"}
