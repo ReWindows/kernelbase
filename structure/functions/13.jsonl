@@ -48,6 +48,7 @@
 {"@id":"SetupCommitFileQueueW","symbol_ids":["SetupCommitFileQueueW"]}
 {"@id":"SetupGetSourceInfoW","symbol_ids":["SetupGetSourceInfoW"]}
 {"@id":"SpInfGetVersionNode","symbol_ids":["SpInfGetVersionNode"]}
+{"@id":"SpmpEventWrite","symbol_ids":["SpmpEventWrite"]}
 {"@id":"Tbsi_GetDeviceInfo","symbol_ids":["Tbsi_GetDeviceInfo"]}
 {"@id":"Tbsi_Get_TCG_Log_Ex","symbol_ids":["Tbsi_Get_TCG_Log_Ex"]}
 {"@id":"TransactNamedPipe$filt$1","symbol_ids":["TransactNamedPipe$filt$1"]}

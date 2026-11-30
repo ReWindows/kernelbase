@@ -51,6 +51,7 @@
 {"@id":"ShaderCache_AddValue","symbol_ids":["ShaderCache_AddValue"]}
 {"@id":"StmAllocateFlat","symbol_ids":["StmAllocateFlat"]}
 {"@id":"StrChrW","symbol_ids":["StrChrW"]}
+{"@id":"TracePrint","symbol_ids":["TracePrint"]}
 {"@id":"__imp_load_GetGPOListInternalAWorker","symbol_ids":["__imp_load_GetGPOListInternalAWorker"]}
 {"@id":"__security_init_cookie","symbol_ids":["__security_init_cookie"]}
 {"@id":"`anonymous namespace'::Remover::DeleteFileW","symbol_ids":["`anonymous namespace'::Remover::DeleteFileW"]}

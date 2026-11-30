@@ -21,7 +21,7 @@
 {"@id":"CopyOffloadGetVolumeName","symbol_ids":["CopyOffloadGetVolumeName"]}
 {"@id":"CreateAppContainerProfile","symbol_ids":["CreateAppContainerProfile"]}
 {"@id":"DnsAsyncRegisterHostAddrs","symbol_ids":["DnsAsyncRegisterHostAddrs","DnsDhcpRegisterHostAddrs"]}
-{"@id":"DnsNotifyResolver","symbol_ids":["DnsNotifyResolver"]}
+{"@id":"DnsNotifyResolver","symbol_ids":["DnsNotifyResolver","TracePrintCallerInformation"]}
 {"@id":"DsListRolesA","symbol_ids":["DsListRolesA","DsListSitesA"]}
 {"@id":"DxcCreateInstance","symbol_ids":["DxcCreateInstance"]}
 {"@id":"EventWriteString","symbol_ids":["EventWriteString"]}

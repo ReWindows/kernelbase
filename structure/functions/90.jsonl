@@ -47,6 +47,7 @@
 {"@id":"Int_FwValidateComplianceAndReduceMainModeRuleToVersion","symbol_ids":["Int_FwValidateComplianceAndReduceMainModeRuleToVersion"]}
 {"@id":"InternetGetCookieExA","symbol_ids":["InternetGetCookieExA"]}
 {"@id":"LCIERevertAllPICConfigurations","symbol_ids":["LCIERevertAllPICConfigurations"]}
+{"@id":"LsaIExtractTargetInfo","symbol_ids":["LsaIExtractTargetInfo"]}
 {"@id":"MFEndRegisterWorkQueueWithMMCSS","symbol_ids":["MFEndRegisterWorkQueueWithMMCSS"]}
 {"@id":"NgcDecryptWithUserIdKeySilent","symbol_ids":["NgcDecryptWithUserIdKeySilent","NgcSignWithUserIdKeySilent"]}
 {"@id":"OpenSortingKey","symbol_ids":["OpenSortingKey"]}
