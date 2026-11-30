@@ -57,7 +57,7 @@ inline constexpr VTableLayout vtables[] = {
     {"const wil::ActivityBase<class fc::details::FeatureTuningTelemetry, 1, 0, 5, 16777216, struct _TlgReflectorTag_Param0IsProviderType>::`vftable'", 0x22E678U, 23U, "msvc-??_7-plus-pe-rdata", "likely"},
     {"const fc::details::FeatureTuningDockedTelemetry::OnLastProcessPromotion::`vftable'", 0x22E730U, 3U, "msvc-??_7-plus-pe-rdata", "likely"},
     {"", 0x22E748U, 5U, "msvc-??_7-plus-pe-rdata", "likely"},
-    {"const DatabaseManagerFake::`vftable'", 0x23C0F0U, 8U, "msvc-??_7-plus-pe-rdata", "likely"},
+    {"const DatabaseManagerFake::`vftable'", 0x23BEF0U, 8U, "msvc-??_7-plus-pe-rdata", "likely"},
     {nullptr, 0, 0, nullptr, nullptr},
 };
 inline constexpr std::size_t vtable_count = (sizeof(vtables) / sizeof(vtables[0])) - 1;
@@ -225,14 +225,14 @@ inline constexpr VTableSlotLayout vtable_slots[] = {
     {0x22E748U, 2U, 0x184330U, nullptr, nullptr, true, 0},
     {0x22E748U, 3U, 0x11AFE0U, nullptr, nullptr, true, 0},
     {0x22E748U, 4U, 0x181D60U, nullptr, nullptr, true, 0},
-    {0x23C0F0U, 0U, 0x134480U, nullptr, nullptr, true, 0},
-    {0x23C0F0U, 1U, 0x134480U, nullptr, nullptr, true, 0},
-    {0x23C0F0U, 2U, 0x134480U, nullptr, nullptr, true, 0},
-    {0x23C0F0U, 3U, 0x134480U, nullptr, nullptr, true, 0},
-    {0x23C0F0U, 4U, 0x134480U, nullptr, nullptr, true, 0},
-    {0x23C0F0U, 5U, 0x134480U, nullptr, nullptr, true, 0},
-    {0x23C0F0U, 6U, 0x134480U, nullptr, nullptr, true, 0},
-    {0x23C0F0U, 7U, 0x134480U, nullptr, nullptr, true, 0},
+    {0x23BEF0U, 0U, 0x134480U, nullptr, nullptr, true, 0},
+    {0x23BEF0U, 1U, 0x134480U, nullptr, nullptr, true, 0},
+    {0x23BEF0U, 2U, 0x134480U, nullptr, nullptr, true, 0},
+    {0x23BEF0U, 3U, 0x134480U, nullptr, nullptr, true, 0},
+    {0x23BEF0U, 4U, 0x134480U, nullptr, nullptr, true, 0},
+    {0x23BEF0U, 5U, 0x134480U, nullptr, nullptr, true, 0},
+    {0x23BEF0U, 6U, 0x134480U, nullptr, nullptr, true, 0},
+    {0x23BEF0U, 7U, 0x134480U, nullptr, nullptr, true, 0},
     {0, 0, 0, nullptr, nullptr, true, 0},
 };
 inline constexpr std::size_t vtable_slot_count = (sizeof(vtable_slots) / sizeof(vtable_slots[0])) - 1;
