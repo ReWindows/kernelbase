@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":831548,"/size":128,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516436,"/size":172,"@id":"BaseRegTranslateToMachineClassKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285068,"/size":1212,"@id":"BasepConvertWin32AttributeList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536168,"/size":104,"@id":"BasepRemoteIsSMBv1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416576,"/size":144,"@id":"CreateTimerQueueTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409424,"/size":256,"@id":"DisablePredefinedHandleTableInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838416,"/size":112,"@id":"GetCurrentTargetPlatformContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392640,"/size":288,"@id":"GetProcessMitigationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784152,"/size":84,"@id":"NlsDestroyProcessCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830800,"/size":92,"@id":"ProductIdFromPackageFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":860480,"/size":96,"@id":"StmAllocateFlat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209536,"/size":48,"@id":"StrChrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551302,"/size":134,"@id":"__imp_load_GetGPOListInternalAWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547156,"/size":68,"@id":"__security_init_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843040,"/size":76,"@id":"`anonymous namespace'::Remover::DeleteFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831708,"/size":128,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516484,"/size":172,"@id":"BaseRegTranslateToMachineClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285116,"/size":1212,"@id":"BasepConvertWin32AttributeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536232,"/size":104,"@id":"BasepRemoteIsSMBv1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416624,"/size":144,"@id":"CreateTimerQueueTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409472,"/size":256,"@id":"DisablePredefinedHandleTableInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838576,"/size":112,"@id":"GetCurrentTargetPlatformContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392688,"/size":288,"@id":"GetProcessMitigationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784280,"/size":84,"@id":"NlsDestroyProcessCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830960,"/size":92,"@id":"ProductIdFromPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860640,"/size":96,"@id":"StmAllocateFlat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209584,"/size":48,"@id":"StrChrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551366,"/size":134,"@id":"__imp_load_GetGPOListInternalAWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547220,"/size":68,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843200,"/size":76,"@id":"`anonymous namespace'::Remover::DeleteFileW"}
