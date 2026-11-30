@@ -85,7 +85,7 @@
 {"/rva":139392,"/size":0,"/vaddr":6442590336,"@id":"?PackageIdBasicFromFullName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGIPEAIPEAE@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?TpmCertGetFwLinkId@@YAJIPEAI@Z"}
 {"/rva":537600,"/size":0,"/vaddr":6442988544,"@id":"?UnregisterPermanentUrlRedirectionPolicyManager@@YAJXZ"}
-{"/rva":2547424,"/size":0,"/vaddr":6444998368,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2547360,"/size":0,"/vaddr":6444998304,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"AuditQuerySystemPolicy"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"BCryptFinalizeKeyPair"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"BeginBufferedPaint"}
@@ -258,4 +258,4 @@
 {"/procedure_size":16,"/rva":541776,"/size":16,"/vaddr":6442992720,"@id":"ntohs"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_malloc64"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_mutex_alloc"}
-{"/rva":2438104,"/size":0,"/vaddr":6444889048,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2438168,"/size":0,"/vaddr":6444889112,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -97,7 +97,7 @@
 {"/rva":48108,"/size":0,"/vaddr":6442499052,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
 {"/rva":891100,"/size":32,"/vaddr":6443342044,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?TpmCertGetCurrentProtocolVersion@@YAJPEAIPEAG@Z"}
-{"/rva":2547600,"/size":0,"/vaddr":6444998544,"@id":"?g_wil_details_internalSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
+{"/rva":2547536,"/size":0,"/vaddr":6444998480,"@id":"?g_wil_details_internalSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"AuthziLogAuditEvent"}
 {"/procedure_size":6,"/rva":537552,"/size":6,"/vaddr":6442988496,"@id":"BcdGetElementData"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"CAFindByIssuerDN"}
@@ -149,7 +149,7 @@
 {"/rva":966784,"/size":48,"/vaddr":6443417728,"@id":"StmAlignSize"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"SyncGetDeviceUniqueID"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"ToplSTHeapCostReduced"}
-{"/rva":2502952,"/size":0,"/vaddr":6444953896,"@id":"TryAcquireSRWLockExclusive"}
+{"/rva":2503016,"/size":0,"/vaddr":6444953960,"@id":"TryAcquireSRWLockExclusive"}
 {"/procedure_size":168,"/rva":463160,"/size":168,"/vaddr":6442914104,"@id":"URL::FeedPort"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WFDSvcLowPrivConnectSessionInt"}
 {"/rva":385212,"/size":424,"/vaddr":6442836156,"@id":"WerpRegisterRuntimeExceptionModule"}

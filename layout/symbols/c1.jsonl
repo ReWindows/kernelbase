@@ -84,7 +84,7 @@
 {"/rva":2341868,"/size":0,"/vaddr":6444792812,"@id":"??_C@_15ELGJDCCL@?$AAf?$AAn@"}
 {"/rva":2341820,"/size":0,"/vaddr":6444792764,"@id":"??_C@_15NOHGFGNO@?$AAD?$AAz@"}
 {"/rva":1763488,"/size":0,"/vaddr":6444214432,"@id":"??_C@_1CA@MGKIOLHJ@?$AAT?$AAr?$AAa?$AAn?$AAs?$AAi?$AAe?$AAn?$AAt?$AAL?$AAa?$AAn?$AAg?$AAI?$AAd@"}
-{"/rva":2355096,"/size":0,"/vaddr":6444806040,"@id":"??_C@_1CA@ODFDLMMK@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAL?$AAo?$AAg?$AAo@"}
+{"/rva":2355008,"/size":0,"/vaddr":6444805952,"@id":"??_C@_1CA@ODFDLMMK@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAL?$AAo?$AAg?$AAo@"}
 {"/rva":1761392,"/size":0,"/vaddr":6444212336,"@id":"??_C@_1EE@BPAKLPIP@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAD?$AAe?$AAv?$AAe?$AAl?$AAo?$AAp?$AAm?$AAe?$AAn@"}
 {"/rva":2355952,"/size":0,"/vaddr":6444806896,"@id":"??_C@_1FC@BDDNFIKJ@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPGetUserActivitySettingsInternal@@YAJPEAPEAPEAX@Z"}
@@ -100,7 +100,7 @@
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"CryptEnumProvidersW#1"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"DAD_DragMove"}
 {"/procedure_size":31,"/rva":1066592,"/size":31,"/vaddr":6443517536,"@id":"DXGIReportAdapterConfiguration"}
-{"/rva":2471388,"/size":0,"/vaddr":6444922332,"@id":"DeleteSynchronizationBarrier"}
+{"/rva":2471452,"/size":0,"/vaddr":6444922396,"@id":"DeleteSynchronizationBarrier"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"DevObjGetClassRegistryProperty"}
 {"/rva":1066208,"/size":0,"/vaddr":6443517152,"@id":"DeviceCredentialAbortAuthentication"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"DwmpTransitionWindow"}

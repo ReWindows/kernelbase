@@ -68,7 +68,7 @@
 {"/rva":1829808,"/size":0,"/vaddr":6444280752,"@id":"??_C@_0CG@BLGMBNEI@GetAppExecutionAliasPackageFami@"}
 {"/rva":2115240,"/size":0,"/vaddr":6444566184,"@id":"??_C@_0CI@MNNBCKFN@KerbPackKdcReplyWithEncryptedSe@"}
 {"/rva":1977824,"/size":0,"/vaddr":6444428768,"@id":"??_C@_0CN@GMKBDAIP@ext?9ms?9win?9feclient?9encryptedfi@"}
-{"/rva":2362432,"/size":0,"/vaddr":6444813376,"@id":"??_C@_0EA@BFEKBFKM@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5t@"}
+{"/rva":2362608,"/size":0,"/vaddr":6444813552,"@id":"??_C@_0EA@BFEKBFKM@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5t@"}
 {"/rva":1913264,"/size":0,"/vaddr":6444364208,"@id":"??_C@_0EK@HGNEEAPM@CreateStorageItemFromShellItem_@"}
 {"/rva":1956144,"/size":0,"/vaddr":6444407088,"@id":"??_C@_0M@IHHCDFKP@ntdsapi?4dll@"}
 {"/rva":2051056,"/size":0,"/vaddr":6444502000,"@id":"??_C@_0N@MFKFJMJE@DmWnfPublish@"}
@@ -91,7 +91,7 @@
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"AccountsMgmtSaveAccountProperties"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"AuthBrokerClearThreadClientContext"}
 {"/rva":1036364,"/size":160,"/vaddr":6443487308,"@id":"BasepCpuSetIdListToMasks"}
-{"/rva":2538496,"/size":0,"/vaddr":6444989440,"@id":"BasepCurrentTopLevelFilter"}
+{"/rva":2538488,"/size":0,"/vaddr":6444989432,"@id":"BasepCurrentTopLevelFilter"}
 {"/procedure_size":28,"/rva":1067072,"/size":28,"/vaddr":6443518016,"@id":"BuildDropTarget"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"ColorCplInitialize"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"ControlService"}

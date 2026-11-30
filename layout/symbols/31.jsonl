@@ -93,7 +93,7 @@
 {"/rva":2344992,"/size":0,"/vaddr":6444795936,"@id":"??_C@_15MNDLKOHE@?$AA?$AM?$AA?4@"}
 {"/rva":1757648,"/size":0,"/vaddr":6444208592,"@id":"??_C@_1BI@DDOHOE@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAT?$AAy?$AAp?$AAe@"}
 {"/rva":1754936,"/size":0,"/vaddr":6444205880,"@id":"??_C@_1BO@FFPNCKK@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu@"}
-{"/rva":2365568,"/size":0,"/vaddr":6444816512,"@id":"??_C@_1GM@EFHCHLHD@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
+{"/rva":2365616,"/size":0,"/vaddr":6444816560,"@id":"??_C@_1GM@EFHCHLHD@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":150644,"/size":44,"/vaddr":6442601588,"@id":"?CountEntries@_TOC@DependencyMiniRepository@ARI@@QEBAII@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?FveDeleteRecoveryPasswordsFromCloudDomain@@YAJPEBGPEAU_FVE_AAD_DELETE_REQUEST@@KPEA_N@Z"}
 {"/rva":161844,"/size":0,"/vaddr":6442612788,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?RtlFreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z"}
@@ -165,7 +165,7 @@
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"WinStationConnectCallback"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WinStationFreeUserCredentials"}
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"WinStationGetAllProcesses"}
-{"/rva":2547664,"/size":0,"/vaddr":6444998608,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkknlwvoUifmgrnvUhixUpvimvoyzhvzkrUlyquivUznwGEUkivxlnkOlyq@AppModelRuntime.Kernelbase"}
+{"/rva":2547600,"/size":0,"/vaddr":6444998544,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkknlwvoUifmgrnvUhixUpvimvoyzhvzkrUlyquivUznwGEUkivxlnkOlyq@AppModelRuntime.Kernelbase"}
 {"/rva":2613792,"/size":0,"/vaddr":6445064736,"@id":"__imp_EfsClientDuplicateEncryptionInfo"}
 {"/rva":1737520,"/size":0,"/vaddr":6444188464,"@id":"__imp_NtAccessCheckByTypeAndAuditAlarm"}
 {"/rva":1736600,"/size":0,"/vaddr":6444187544,"@id":"__imp_RtlDeriveCapabilitySidsFromName"}

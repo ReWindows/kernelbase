@@ -1,4 +1,4 @@
-{"/rva":2353824,"/size":0,"/vaddr":6444804768,"@id":"??_C@_04JPEKKAI@nul?4@"}
+{"/rva":2353840,"/size":0,"/vaddr":6444804784,"@id":"??_C@_04JPEKKAI@nul?4@"}
 {"/rva":2094256,"/size":0,"/vaddr":6444545200,"@id":"??_C@_08NHAAPEGF@MoveToEx@"}
 {"/rva":2280560,"/size":0,"/vaddr":6444731504,"@id":"??_C@_0BB@CEOCFIDO@ShowSecurityInfo@"}
 {"/rva":1921368,"/size":0,"/vaddr":6444372312,"@id":"??_C@_0BB@FFOPKEOA@XblaIsMteBoosted@"}
@@ -265,4 +265,4 @@
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"glVertexAttrib3f"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_expired"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"sqlite3_randomness"}
-{"/rva":2446312,"/size":0,"/vaddr":6444897256,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2446376,"/size":0,"/vaddr":6444897320,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLB"}

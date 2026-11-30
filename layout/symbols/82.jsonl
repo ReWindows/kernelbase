@@ -75,7 +75,7 @@
 {"/rva":537600,"/size":0,"/vaddr":6442988544,"@id":"?IsRedirectToBrokerNeeded@@YAJPEBGPEBX@Z"}
 {"/rva":148008,"/size":0,"/vaddr":6442598952,"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"AddSecurityPackageW"}
-{"/rva":2544336,"/size":0,"/vaddr":6444995280,"@id":"BaseUsePrivateNamespaces"}
+{"/rva":2544304,"/size":0,"/vaddr":6444995248,"@id":"BaseUsePrivateNamespaces"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"CertFindChainInStore"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"ClassicSystemParametersInfoA"}
 {"/rva":504976,"/size":152,"/vaddr":6442955920,"@id":"ClosePrivateNamespace"}
@@ -247,4 +247,4 @@
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"ext_ms_win_wer_wct_l1_1_0_OpenThreadWaitChainSession"}
 {"/rva":572528,"/size":0,"/vaddr":6443023472,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanScan"}
 {"/rva":572528,"/size":0,"/vaddr":6443023472,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_Wwan2SendDeviceServiceCommand"}
-{"/rva":2445320,"/size":0,"/vaddr":6444896264,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2445384,"/size":0,"/vaddr":6444896328,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLB"}

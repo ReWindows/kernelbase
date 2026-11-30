@@ -10,7 +10,7 @@
 {"/rva":2265144,"/size":0,"/vaddr":6444716088,"@id":"??_C@_0BB@PBCDBCNO@WdiCloseInstance@"}
 {"/rva":2015080,"/size":0,"/vaddr":6444466024,"@id":"??_C@_0BC@EMJDOIIL@PowerCapabilities@"}
 {"/rva":2038008,"/size":0,"/vaddr":6444488952,"@id":"??_C@_0BC@JEAENNKH@SystemFunction036@"}
-{"/rva":2354040,"/size":0,"/vaddr":6444804984,"@id":"??_C@_0BC@JEPMKOAG@abc_1234567890abc@"}
+{"/rva":2354136,"/size":0,"/vaddr":6444805080,"@id":"??_C@_0BC@JEPMKOAG@abc_1234567890abc@"}
 {"/rva":1913760,"/size":0,"/vaddr":6444364704,"@id":"??_C@_0BC@LDDIJFHM@SHDefExtractIconW@"}
 {"/rva":2244752,"/size":0,"/vaddr":6444695696,"@id":"??_C@_0BC@MIPHBDFH@SetWindowLongPtrA@"}
 {"/rva":2297064,"/size":0,"/vaddr":6444748008,"@id":"??_C@_0BC@NKMIKAEA@sqlite3_blob_read@"}
@@ -248,5 +248,5 @@
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_ZoneCheckUrlExW"}
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtGetQueryInfo"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetTimePickerSelection"}
-{"/rva":2445656,"/size":0,"/vaddr":6444896600,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2445720,"/size":0,"/vaddr":6444896664,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":2614152,"/size":0,"/vaddr":6445065096,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLA"}

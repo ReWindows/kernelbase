@@ -76,7 +76,7 @@
 {"/rva":2342464,"/size":0,"/vaddr":6444793408,"@id":"??_C@_15FOMCIDHG@?$AAd?$AAa@"}
 {"/rva":2344064,"/size":0,"/vaddr":6444795008,"@id":"??_C@_15LHCFIIID@?$AAD?$AAI@"}
 {"/rva":1948064,"/size":0,"/vaddr":6444399008,"@id":"??_C@_1M@OFOPDOFG@?$AAl?$AAp?$AAt?$AA6?$AA?4@"}
-{"/rva":2359920,"/size":0,"/vaddr":6444810864,"@id":"??_C@_1MA@BPONDEOM@?$AA?5?$AAA?$AAB?$AAC?$AAD?$AAE?$AAF?$AAG?$AAH?$AAI?$AAJ?$AAK?$AAL?$AAM?$AAN@"}
+{"/rva":2359824,"/size":0,"/vaddr":6444810768,"@id":"??_C@_1MA@BPONDEOM@?$AA?5?$AAA?$AAB?$AAC?$AAD?$AAE?$AAF?$AAG?$AAH?$AAI?$AAJ?$AAK?$AAL?$AAM?$AAN@"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPCreateActivityAsset@@YAJPEAPEAPEAX@Z"}
 {"/rva":500928,"/size":152,"/vaddr":6442951872,"@id":"?Create@StateAtom@@SAJPEAPEAV1@@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?DecodeWspHeaders@@YAJPEAEKPEAPEAEPEAKPEAPEAG@Z"}
@@ -105,7 +105,7 @@
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"DsFreeSchemaGuidMapW"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"DsGetDefaultObjCategory"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"DsrTriggerDeviceUpdateTaskIfNeeded"}
-{"/rva":2472067,"/size":0,"/vaddr":6444923011,"@id":"EncodePointer"}
+{"/rva":2472131,"/size":0,"/vaddr":6444923075,"@id":"EncodePointer"}
 {"/rva":43088,"/size":224,"/vaddr":6442494032,"@id":"EnumerateStateContainerItems"}
 {"/rva":107968,"/size":128,"/vaddr":6442558912,"@id":"FileTimeToLocalFileTime"}
 {"/rva":1064096,"/size":0,"/vaddr":6443515040,"@id":"FindFirstUrlCacheEntryExA"}

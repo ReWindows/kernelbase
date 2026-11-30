@@ -76,7 +76,7 @@
 {"/rva":1898104,"/size":0,"/vaddr":6444349048,"@id":"??_C@_0CL@KIPPHGGB@RmGameModeReenableForRegistered@"}
 {"/rva":1886568,"/size":0,"/vaddr":6444337512,"@id":"??_C@_0CN@KKALAMCC@ProxyHelperClientUnregisterEven@"}
 {"/rva":1998328,"/size":0,"/vaddr":6444449272,"@id":"??_C@_0CO@LJOKCEDK@api?9ms?9win?9core?9winrt?9registrat@"}
-{"/rva":2364640,"/size":0,"/vaddr":6444815584,"@id":"??_C@_0GD@KCIDLACL@SXS?3?5?$CFs?5?9?5Failing?5thread?5create@"}
+{"/rva":2364832,"/size":0,"/vaddr":6444815776,"@id":"??_C@_0GD@KCIDLACL@SXS?3?5?$CFs?5?9?5Failing?5thread?5create@"}
 {"/rva":1893136,"/size":0,"/vaddr":6444344080,"@id":"??_C@_0L@BBFMBELK@SQLFreeEnv@"}
 {"/rva":1871688,"/size":0,"/vaddr":6444322632,"@id":"??_C@_0L@GICNPOEN@SaveDCImpl@"}
 {"/rva":2078152,"/size":0,"/vaddr":6444529096,"@id":"??_C@_0L@KADLMDIP@FwActivate@"}
@@ -89,7 +89,7 @@
 {"/rva":1870704,"/size":0,"/vaddr":6444321648,"@id":"??_C@_0P@NKKGFHPP@NtGdiStartPage@"}
 {"/rva":2341884,"/size":0,"/vaddr":6444792828,"@id":"??_C@_15DFIJNBIF@?$AAl?$AAz@"}
 {"/rva":2341252,"/size":0,"/vaddr":6444792196,"@id":"??_C@_15DGELOCF@?$AA1?$AAt@"}
-{"/rva":2358608,"/size":0,"/vaddr":6444809552,"@id":"??_C@_19HKELMMGB@?$AAA?$AAu?$AAt?$AAo@"}
+{"/rva":2358704,"/size":0,"/vaddr":6444809648,"@id":"??_C@_19HKELMMGB@?$AAA?$AAu?$AAt?$AAo@"}
 {"/rva":2336624,"/size":0,"/vaddr":6444787568,"@id":"??_C@_1IG@FLEJHJI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":487004,"/size":484,"/vaddr":6442937948,"@id":"?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ"}
 {"/rva":537600,"/size":0,"/vaddr":6442988544,"@id":"?GetActiveXCompatFlags@@YAJPEAUIUri@@PEAHPEAU_GUID@@1@Z"}
@@ -120,7 +120,7 @@
 {"/rva":1064096,"/size":0,"/vaddr":6443515040,"@id":"HvciIncompatibilityScanGetResult"}
 {"/procedure_size":6,"/rva":539744,"/size":6,"/vaddr":6442990688,"@id":"I_RpcBindingIsServerLocal"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"InitializePlatformLibrary"}
-{"/rva":2544568,"/size":0,"/vaddr":6444995512,"@id":"IsNlsProcessInitialized"}
+{"/rva":2544536,"/size":0,"/vaddr":6444995480,"@id":"IsNlsProcessInitialized"}
 {"/procedure_size":15,"/rva":1068928,"/size":15,"/vaddr":6443519872,"@id":"IsoPrefixBrowserAppQualifierToName"}
 {"/procedure_size":6,"/rva":537968,"/size":6,"/vaddr":6442988912,"@id":"JetReadFileInstance"}
 {"/rva":537392,"/size":0,"/vaddr":6442988336,"@id":"MFCallStackTracingTakeSnapshot"}

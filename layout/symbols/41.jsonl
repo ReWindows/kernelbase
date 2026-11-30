@@ -80,13 +80,13 @@
 {"/rva":2202232,"/size":0,"/vaddr":6444653176,"@id":"??_C@_0O@OFGHFGIN@SamrOpenGroup@"}
 {"/rva":2105672,"/size":0,"/vaddr":6444556616,"@id":"??_C@_0P@IHDIBFL@ubrk_preceding@"}
 {"/rva":2341892,"/size":0,"/vaddr":6444792836,"@id":"??_C@_15BIIBEOD@?$PP?$KI?$AA?$AB@"}
-{"/rva":2364392,"/size":0,"/vaddr":6444815336,"@id":"??_C@_17KKLPNNMB@?$AAC?$AAO?$AAM@"}
+{"/rva":2364536,"/size":0,"/vaddr":6444815480,"@id":"??_C@_17KKLPNNMB@?$AAC?$AAO?$AAM@"}
 {"/rva":2337536,"/size":0,"/vaddr":6444788480,"@id":"??_C@_19BPFGMKAL@?$AA?3?$AA4?$AA4?$AA3@"}
 {"/rva":2350224,"/size":0,"/vaddr":6444801168,"@id":"??_C@_1CI@ELGLMENB@?$AAW?$AAr?$AAi?$AAt?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAA?$AAt?$AAo?$AAm?$AAV@"}
 {"/rva":2349744,"/size":0,"/vaddr":6444800688,"@id":"??_C@_1FI@JGJNJMJL@?$AAO?$AAv?$AAe?$AAr?$AAr?$AAi?$AAd?$AAe?$AAR?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg@"}
 {"/rva":1755008,"/size":0,"/vaddr":6444205952,"@id":"??_C@_1HA@BNEPOLGC@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
 {"/rva":2329608,"/size":0,"/vaddr":6444780552,"@id":"??_C@_1O@NNBHKGPI@?$AA?2?$AAu?$AAs?$AAe?$AAr?$AA?2@"}
-{"/rva":2545544,"/size":0,"/vaddr":6444996488,"@id":"?ErrorLargeInt@@3T_LARGE_INTEGER@@A"}
+{"/rva":2545512,"/size":0,"/vaddr":6444996456,"@id":"?ErrorLargeInt@@3T_LARGE_INTEGER@@A"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"?NdrProxyForwardingFunction4@@YAXXZ"}
 {"/rva":912920,"/size":324,"/vaddr":6443363864,"@id":"?OpenPackage@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?RsopFileAccessCheckInternal@@YAJPEAGPEAXKPEAKPEAH@Z"}
@@ -157,8 +157,8 @@
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WcmSetOperatorCycleData"}
 {"/procedure_size":6,"/rva":537600,"/size":6,"/vaddr":6442988544,"@id":"WebPageImagingServicesStartUpdate"}
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsWriteXmlnsAttribute"}
-{"/rva":2547572,"/size":0,"/vaddr":6444998516,"@id":"_C_Exit_Done"}
-{"/rva":2548660,"/size":0,"/vaddr":6444999604,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUwolzwUszmwoviUlyquivUznwGEUkxsOlyq@dloadminwin"}
+{"/rva":2547508,"/size":0,"/vaddr":6444998452,"@id":"_C_Exit_Done"}
+{"/rva":2548596,"/size":0,"/vaddr":6444999540,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUwolzwUszmwoviUlyquivUznwGEUkxsOlyq@dloadminwin"}
 {"/rva":1736976,"/size":0,"/vaddr":6444187920,"@id":"__imp_NtSetSecurityObject"}
 {"/rva":2534968,"/size":0,"/vaddr":6444985912,"@id":"__security_cookie_complement"}
 {"/rva":1767024,"/size":0,"/vaddr":6444217968,"@id":"__sz_ext_ms_onecore_appmodel_staterepository_cache_l1_1_0_dll"}

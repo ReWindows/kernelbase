@@ -93,11 +93,11 @@
 {"/rva":1927160,"/size":0,"/vaddr":6444378104,"@id":"??_C@_19LJDFFCJJ@?$AA?$CF?$AAs?$AA?$CF?$AAs@"}
 {"/rva":1755160,"/size":0,"/vaddr":6444206104,"@id":"??_C@_1BA@LIACFDLB@?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":2347840,"/size":0,"/vaddr":6444798784,"@id":"??_C@_1BE@NGMBNGJA@?$AA?2?$AAS?$AAy?$AAs?$AAA?$AAr?$AAm?$AA3?$AA2@"}
-{"/rva":2365280,"/size":0,"/vaddr":6444816224,"@id":"??_C@_1BG@GOEBHBDC@?$AAU?$AAS?$AAE?$AAR?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL@"}
+{"/rva":2365328,"/size":0,"/vaddr":6444816272,"@id":"??_C@_1BG@GOEBHBDC@?$AAU?$AAS?$AAE?$AAR?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL@"}
 {"/rva":1760968,"/size":0,"/vaddr":6444211912,"@id":"??_C@_1BM@MKPHKNOG@?$AAP?$AAE?$AAB?$AA_?$AAS?$AAI?$AAG?$AAN?$AAA?$AAT?$AAU?$AAR?$AAE@"}
 {"/rva":1761000,"/size":0,"/vaddr":6444211944,"@id":"??_C@_1BO@PKMNPBKH@?$AAH?$AAE?$AAA?$AAP?$AA_?$AAS?$AAI?$AAG?$AAN?$AAA?$AAT?$AAU?$AAR?$AAE@"}
-{"/rva":2357088,"/size":0,"/vaddr":6444808032,"@id":"??_C@_1EA@COGLMPOO@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAT?$AAe?$AAl?$AAe?$AAm?$AAe?$AAt?$AAr@"}
-{"/rva":2356992,"/size":0,"/vaddr":6444807936,"@id":"??_C@_1FE@PKHLLMGH@?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AAu?$AAr?$AAe?$AAT?$AAe?$AAl?$AAe?$AAm?$AAe@"}
+{"/rva":2357216,"/size":0,"/vaddr":6444808160,"@id":"??_C@_1EA@COGLMPOO@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAT?$AAe?$AAl?$AAe?$AAm?$AAe?$AAt?$AAr@"}
+{"/rva":2356816,"/size":0,"/vaddr":6444807760,"@id":"??_C@_1FE@PKHLLMGH@?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AAu?$AAr?$AAe?$AAT?$AAe?$AAl?$AAe?$AAm?$AAe@"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPCreateAppControlClientInternal@@YAJPEAPEAPEAX@Z"}
 {"/rva":144720,"/size":0,"/vaddr":6442595664,"@id":"?CanonSegments@@YAXPEAGKH@Z"}
 {"/rva":934008,"/size":152,"/vaddr":6443384952,"@id":"?EtwUpdatePackageStatusError@Internal@ARI@@YAXPEBGJII@Z"}
@@ -105,7 +105,7 @@
 {"/rva":541860,"/size":0,"/vaddr":6442992804,"@id":"?PathCchAddBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"}
 {"/rva":537104,"/size":32,"/vaddr":6442988048,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?RsopAccessCheckByTypeInternal@@YAJPEAX00KPEAU_OBJECT_TYPE_LIST@@KPEAU_GENERIC_MAPPING@@PEAU_PRIVILEGE_SET@@PEAK4PEAH@Z"}
-{"/rva":2547328,"/size":0,"/vaddr":6444998272,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
+{"/rva":2547264,"/size":0,"/vaddr":6444998208,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
 {"/procedure_size":32,"/rva":1054686,"/size":32,"/vaddr":6443505630,"@id":"BaseDllMapResourceIdA$filt$1"}
 {"/rva":857156,"/size":124,"/vaddr":6443308100,"@id":"BasepIsRealtimeAllowed"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"BatMeterIconTestHook"}

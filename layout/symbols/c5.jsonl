@@ -151,8 +151,8 @@
 {"/rva":537376,"/size":0,"/vaddr":6442988320,"@id":"WebAuthNGetCancellationId"}
 {"/procedure_size":45,"/rva":987546,"/size":45,"/vaddr":6443438490,"@id":"WerpRegisterMetadata$fin$0"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WlanPrivateSetInterface"}
-{"/rva":2437632,"/size":0,"/vaddr":6444888576,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernelbase_processthread_l1_1_0_dll"}
-{"/rva":2436992,"/size":0,"/vaddr":6444887936,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_string_l1_1_0_dll"}
+{"/rva":2437696,"/size":0,"/vaddr":6444888640,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernelbase_processthread_l1_1_0_dll"}
+{"/rva":2437056,"/size":0,"/vaddr":6444888000,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_string_l1_1_0_dll"}
 {"/rva":2614784,"/size":0,"/vaddr":6445065728,"@id":"__imp_DsWriteNgcKeyWWorker"}
 {"/rva":1735872,"/size":0,"/vaddr":6444186816,"@id":"__imp_LdrAccessResource"}
 {"/rva":1739480,"/size":0,"/vaddr":6444190424,"@id":"__imp_NtSetIoCompletion"}

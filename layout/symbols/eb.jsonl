@@ -121,7 +121,7 @@
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"PeerGroupSearchRecords"}
 {"/procedure_size":6,"/rva":537600,"/size":6,"/vaddr":6442988544,"@id":"PrivateGetMimeClassID"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"RegisterPausedHostCallback"}
-{"/rva":2496879,"/size":0,"/vaddr":6444947823,"@id":"ReleaseMutexWhenCallbackReturns"}
+{"/rva":2496943,"/size":0,"/vaddr":6444947887,"@id":"ReleaseMutexWhenCallbackReturns"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"ResourceManagerQueueIsResourceReference"}
 {"/rva":1064096,"/size":0,"/vaddr":6443515040,"@id":"SHGetRestriction"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"SLSetCurrentProductKey"}

@@ -76,14 +76,14 @@
 {"/rva":1796664,"/size":0,"/vaddr":6444247608,"@id":"??_C@_0O@GEBENMMG@SHRegSetPathW@"}
 {"/rva":2109616,"/size":0,"/vaddr":6444560560,"@id":"??_C@_0O@LIMMIAIB@SetIpNetEntry@"}
 {"/rva":2246096,"/size":0,"/vaddr":6444697040,"@id":"??_C@_0P@NODFFFKA@RegisterHotKey@"}
-{"/rva":2364216,"/size":0,"/vaddr":6444815160,"@id":"??_C@_1CC@EIHGKOOD@?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2?$AAU?$AAN?$AAC@"}
+{"/rva":2364264,"/size":0,"/vaddr":6444815208,"@id":"??_C@_1CC@EIHGKOOD@?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2?$AAU?$AAN?$AAC@"}
 {"/rva":865676,"/size":52,"/vaddr":6443316620,"@id":"?PathIsUNCExA@@YAHPEBDPEAPEBD@Z"}
 {"/rva":1064096,"/size":0,"/vaddr":6443515040,"@id":"?TpmCertIsHealthCertOnBootEnabled@@YAHXZ"}
 {"/rva":275012,"/size":0,"/vaddr":6442725956,"@id":"?WerpInitPEBStore@@YAJXZ"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"AccountsMgmtCreateAccount"}
 {"/rva":1925248,"/size":0,"/vaddr":6444376192,"@id":"AppModelDynamicPropertiesReadFailed"}
 {"/rva":1925440,"/size":0,"/vaddr":6444376384,"@id":"AppModelRuntimeAppIntegrityFailedToQueryDirectoryTrustState"}
-{"/rva":2539104,"/size":0,"/vaddr":6444990048,"@id":"BaseUnicodeCommandLine"}
+{"/rva":2539136,"/size":0,"/vaddr":6444990080,"@id":"BaseUnicodeCommandLine"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"BatMeterOnDeviceChange"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"BrUnregisterBrokeredEvent"}
 {"/procedure_size":6,"/rva":537616,"/size":6,"/vaddr":6442988560,"@id":"CM_Get_Sibling#1"}
@@ -99,7 +99,7 @@
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"GetOldestEventLogRecord"}
 {"/rva":537280,"/size":0,"/vaddr":6442988224,"@id":"GetOverlappedResult_Vista"}
 {"/rva":396960,"/size":372,"/vaddr":6442847904,"@id":"GetPackageVolumeSisPath"}
-{"/rva":2483698,"/size":0,"/vaddr":6444934642,"@id":"GetTraceEnableLevel#1"}
+{"/rva":2483762,"/size":0,"/vaddr":6444934706,"@id":"GetTraceEnableLevel#1"}
 {"/rva":101108,"/size":160,"/vaddr":6442552052,"@id":"GetUnicodeFileInfo"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"GetWindowDisplayAffinity"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"GetWindowLongW"}

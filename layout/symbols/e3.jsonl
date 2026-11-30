@@ -149,7 +149,7 @@
 {"/procedure_size":27,"/rva":987935,"/size":27,"/vaddr":6443438879,"@id":"WerpUnregisterDumpCollection$fin$0"}
 {"/rva":537376,"/size":0,"/vaddr":6442988320,"@id":"WlanExtractPsdIEDataList"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"ZoneCheckHostEx"}
-{"/rva":2539984,"/size":0,"/vaddr":6444990928,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkilxhmzkUdrmDCUlyquivUznwGEUkivxlnkOlyq@psswin32"}
+{"/rva":2539980,"/size":0,"/vaddr":6444990924,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkilxhmzkUdrmDCUlyquivUznwGEUkivxlnkOlyq@psswin32"}
 {"/rva":1736936,"/size":0,"/vaddr":6444187880,"@id":"__imp_RtlAddAce"}
 {"/rva":1735824,"/size":0,"/vaddr":6444186768,"@id":"__imp_RtlGetSystemPreferredUILanguages"}
 {"/rva":1736880,"/size":0,"/vaddr":6444187824,"@id":"__imp_RtlInitializeSRWLock"}
@@ -255,4 +255,4 @@
 {"/rva":526360,"/size":40,"/vaddr":6442977304,"@id":"malloc"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_uri_boolean"}
 {"/procedure_size":235,"/rva":47600,"/size":235,"/vaddr":6442498544,"@id":"wil::details::ReportFailure_Msg"}
-{"/rva":2445752,"/size":0,"/vaddr":6444896696,"@id":"ext-ms-win-security-efswrt-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2445816,"/size":0,"/vaddr":6444896760,"@id":"ext-ms-win-security-efswrt-l1-1-0_NULL_THUNK_DATA_DLB"}

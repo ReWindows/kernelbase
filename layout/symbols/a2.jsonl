@@ -105,7 +105,7 @@
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"AccountsMgmtSyncAccountAndWaitForCompletion"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"AddUpgradePackageToRegistryStore"}
 {"/rva":991616,"/size":160,"/vaddr":6443442560,"@id":"AttachConsole"}
-{"/rva":2539256,"/size":0,"/vaddr":6444990200,"@id":"BasepDefaultTimerQueue"}
+{"/rva":2539280,"/size":0,"/vaddr":6444990224,"@id":"BasepDefaultTimerQueue"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"CertFindRDNAttr"}
 {"/rva":891472,"/size":272,"/vaddr":6443342416,"@id":"CommitStateAtom"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"CredProfileLoadedEx"}
@@ -136,7 +136,7 @@
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"OpenWindowStationA"}
 {"/rva":88416,"/size":96,"/vaddr":6442539360,"@id":"PathFileExistsW"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"PowerSettingUnregisterNotification"}
-{"/rva":2545168,"/size":0,"/vaddr":6444996112,"@id":"PredefinedHandleTableSRWLock"}
+{"/rva":2545136,"/size":0,"/vaddr":6444996080,"@id":"PredefinedHandleTableSRWLock"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"RIL_GetHideConnectedIdSettings"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"RIL_GetUiccAppPersoCheckState"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"RIL_SetCellBroadcastMsgConfig"}

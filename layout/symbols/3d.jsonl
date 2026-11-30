@@ -1,5 +1,5 @@
 {"/procedure_size":193,"/rva":577092,"/size":193,"/vaddr":6443028036,"@id":"<lambda_0882bd4eda7f1c235aae315055deb4f7>::operator()"}
-{"/rva":2353912,"/size":0,"/vaddr":6444804856,"@id":"??_C@_05DCMODLNJ@com9?4@"}
+{"/rva":2353896,"/size":0,"/vaddr":6444804840,"@id":"??_C@_05DCMODLNJ@com9?4@"}
 {"/rva":1791280,"/size":0,"/vaddr":6444242224,"@id":"??_C@_08BJCLOOPF@StrCmpCA@"}
 {"/rva":2288072,"/size":0,"/vaddr":6444739016,"@id":"??_C@_09NPGMLFBG@mmioClose@"}
 {"/rva":2022488,"/size":0,"/vaddr":6444473432,"@id":"??_C@_09OJMFOBLA@CDPResume@"}
@@ -74,7 +74,7 @@
 {"/rva":793928,"/size":108,"/vaddr":6443244872,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/rva":44976,"/size":12,"/vaddr":6442495920,"@id":"?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
 {"/rva":13088,"/size":0,"/vaddr":6442464032,"@id":"?SetSize@ShStrA@@QEAAJK@Z"}
-{"/rva":2547336,"/size":0,"/vaddr":6444998280,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
+{"/rva":2547272,"/size":0,"/vaddr":6444998216,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":915072,"/size":44,"/vaddr":6443366016,"@id":"?reset@?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@QEAAXPEAUSRCacheManager@@@Z"}
 {"/procedure_size":6,"/rva":1065344,"/size":6,"/vaddr":6443516288,"@id":"AccessibleObjectFromWindow"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"AddItemToRecentDocs"}

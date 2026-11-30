@@ -102,14 +102,14 @@
 {"/rva":1046736,"/size":432,"/vaddr":6443497680,"@id":"GetDiskSpaceInformationW"}
 {"/rva":108624,"/size":52,"/vaddr":6442559568,"@id":"GetUserDefaultUILanguage"}
 {"/procedure_size":569,"/rva":284980,"/size":569,"/vaddr":6442735924,"@id":"GetUserProfileFolderPathFromSid"}
-{"/rva":2539280,"/size":0,"/vaddr":6444990224,"@id":"HandlerListLength"}
+{"/rva":2539308,"/size":0,"/vaddr":6444990252,"@id":"HandlerListLength"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"I_BrowserServerEnum"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"IntPstMapUserCredsToProvider"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"Int_FwValidateSecurityDescriptor"}
 {"/rva":569324,"/size":0,"/vaddr":6443020268,"@id":"IsRefreshPolicyExInternalWorkerPresent"}
 {"/procedure_size":6,"/rva":537968,"/size":6,"/vaddr":6442988912,"@id":"JetResetSessionContext"}
 {"/procedure_size":7,"/rva":539504,"/size":7,"/vaddr":6442990448,"@id":"LPSAFEARRAY_Unmarshal"}
-{"/rva":2488001,"/size":0,"/vaddr":6444938945,"@id":"LeaveCriticalSection"}
+{"/rva":2488065,"/size":0,"/vaddr":6444939009,"@id":"LeaveCriticalSection"}
 {"/rva":104816,"/size":352,"/vaddr":6442555760,"@id":"LoadStringBaseExW"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"LogSqmIfMax"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"LsaIRegisterNotification"}

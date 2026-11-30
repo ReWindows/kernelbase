@@ -154,7 +154,7 @@
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"WinBioEnumBiometricUnits"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WmiNotificationRegistrationA"}
 {"/rva":12396,"/size":164,"/vaddr":6442463340,"@id":"_StrCmpNA"}
-{"/rva":2437312,"/size":0,"/vaddr":6444888256,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell32_shellcom_l1_1_0_dll"}
+{"/rva":2437376,"/size":0,"/vaddr":6444888320,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell32_shellcom_l1_1_0_dll"}
 {"/rva":1735336,"/size":0,"/vaddr":6444186280,"@id":"__imp_NtCreateKey"}
 {"/rva":569606,"/size":18,"/vaddr":6443020550,"@id":"__imp_load_AreThereVisibleLogoffScriptsInternalWorker"}
 {"/rva":569816,"/size":0,"/vaddr":6443020760,"@id":"__tailMerge_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}

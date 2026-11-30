@@ -54,7 +54,7 @@
 {"/rva":1977968,"/size":0,"/vaddr":6444428912,"@id":"??_C@_0DA@KKAHJCHP@ext?9ms?9win?9familysafety?9childac@"}
 {"/rva":2003840,"/size":0,"/vaddr":6444454784,"@id":"??_C@_0DA@PHFLMELE@api?9ms?9win?9appmodel?9runtime?9int@"}
 {"/rva":1974416,"/size":0,"/vaddr":6444425360,"@id":"??_C@_0DF@INJMAAM@ext?9ms?9win?9kernel32?9windowserro@"}
-{"/rva":2361816,"/size":0,"/vaddr":6444812760,"@id":"??_C@_0DI@MBLEPHJK@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
+{"/rva":2361960,"/size":0,"/vaddr":6444812904,"@id":"??_C@_0DI@MBLEPHJK@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
 {"/rva":1893064,"/size":0,"/vaddr":6444344008,"@id":"??_C@_0L@DEJGCGCC@SQLExecute@"}
 {"/rva":2152664,"/size":0,"/vaddr":6444603608,"@id":"??_C@_0N@EKHGIOD@DsTraceEvent@"}
 {"/rva":2248688,"/size":0,"/vaddr":6444699632,"@id":"??_C@_0N@IGFOOCEH@GetMenuState@"}
@@ -71,7 +71,7 @@
 {"/rva":2345544,"/size":0,"/vaddr":6444796488,"@id":"??_C@_15NMOGHMN@?$PP?$KJ?$AAJ@"}
 {"/rva":1929824,"/size":0,"/vaddr":6444380768,"@id":"??_C@_17LMMCKNMO@?$AA?5?$AA?1?$AAc@"}
 {"/rva":1755576,"/size":0,"/vaddr":6444206520,"@id":"??_C@_1BA@DLLLAFCO@?$AA?2?$AAO?$AAu?$AAt?$AAp?$AAu?$AAt@"}
-{"/rva":1928816,"/size":0,"/vaddr":6444379760,"@id":"??_C@_1BE@CCMLAJPM@?$AAP?$AAu?$AAb?$AAl?$AAi?$AAs?$AAh?$AAe?$AAr@"}
+{"/rva":1928760,"/size":0,"/vaddr":6444379704,"@id":"??_C@_1BE@CCMLAJPM@?$AAP?$AAu?$AAb?$AAl?$AAi?$AAs?$AAh?$AAe?$AAr@"}
 {"/rva":1758376,"/size":0,"/vaddr":6444209320,"@id":"??_C@_1DO@ILIHHND@?$AAX?$AAb?$AAo?$AAx?$AA?4?$AAK?$AAi?$AAn?$AAe?$AAc?$AAt?$AAT?$AAu?$AAn?$AAe@"}
 {"/rva":1948144,"/size":0,"/vaddr":6444399088,"@id":"??_C@_1M@PIOKAOOO@?$AAl?$AAp?$AAt?$AA1?$AA?4@"}
 {"/rva":537600,"/size":0,"/vaddr":6442988544,"@id":"?ClearSessionBasedEmulationData@@YAJHPEBU_GUID@@@Z"}
@@ -148,7 +148,7 @@
 {"/procedure_size":11,"/rva":1071056,"/size":11,"/vaddr":6443522000,"@id":"VariantToFileTime"}
 {"/procedure_size":3,"/rva":538336,"/size":3,"/vaddr":6442989280,"@id":"VariantToInt32WithDefault"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"VaultCreateItemType"}
-{"/rva":2504154,"/size":0,"/vaddr":6444955098,"@id":"VerSetConditionMask"}
+{"/rva":2504218,"/size":0,"/vaddr":6444955162,"@id":"VerSetConditionMask"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WFDSConMgrReadCeremonyData"}
 {"/procedure_size":29,"/rva":1065504,"/size":29,"/vaddr":6443516448,"@id":"WSASend"}
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"WinStationGetInitialApplication"}

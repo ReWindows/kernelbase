@@ -44,7 +44,7 @@
 {"/rva":2271552,"/size":0,"/vaddr":6444722496,"@id":"??_C@_0BM@MHBJDCEB@WebSocketEndClientHandshake@"}
 {"/rva":2300744,"/size":0,"/vaddr":6444751688,"@id":"??_C@_0BN@GNDFOCBF@WinStationGetUserCredentials@"}
 {"/rva":1878664,"/size":0,"/vaddr":6444329608,"@id":"??_C@_0BN@KAJIENP@HcnUnregisterServiceCallback@"}
-{"/rva":2329712,"/size":0,"/vaddr":6444780656,"@id":"??_C@_0BO@CMCJPHKE@AntiTheftAckProtectionEnabled@"}
+{"/rva":2329656,"/size":0,"/vaddr":6444780600,"@id":"??_C@_0BO@CMCJPHKE@AntiTheftAckProtectionEnabled@"}
 {"/rva":2194168,"/size":0,"/vaddr":6444645112,"@id":"??_C@_0BP@OCDOLFEH@HTTP2ProcessRuntimePostedEvent@"}
 {"/rva":1891040,"/size":0,"/vaddr":6444341984,"@id":"??_C@_0CB@GFNAJNAP@InitializePointerDeviceInjectio@"}
 {"/rva":1802656,"/size":0,"/vaddr":6444253600,"@id":"??_C@_0CB@HBKKKJEC@D3DKMTRemoveSurfaceFromSwapChai@"}
@@ -137,7 +137,7 @@
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"WinStationConnectW"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WlanStoreRadioStateOnEnteringAirPlaneMode"}
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsRemoveMappedHeader"}
-{"/rva":2437248,"/size":0,"/vaddr":6444888192,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}
+{"/rva":2437312,"/size":0,"/vaddr":6444888256,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}
 {"/rva":2613960,"/size":0,"/vaddr":6445064904,"@id":"__imp_GetAppliedGPOListInternalWWorker"}
 {"/rva":1738416,"/size":0,"/vaddr":6444189360,"@id":"__imp_NtAllocateUserPhysicalPages"}
 {"/rva":2613888,"/size":0,"/vaddr":6445064832,"@id":"__imp_RegisterGPNotificationInternalWorker"}

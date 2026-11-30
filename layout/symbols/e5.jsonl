@@ -1,4 +1,4 @@
-{"/rva":2353680,"/size":0,"/vaddr":6444804624,"@id":"??_C@_04CJHFOOCI@com2@"}
+{"/rva":2353664,"/size":0,"/vaddr":6444804608,"@id":"??_C@_04CJHFOOCI@com2@"}
 {"/rva":1856828,"/size":0,"/vaddr":6444307772,"@id":"??_C@_05FLBCOPNK@Chord@"}
 {"/rva":1807392,"/size":0,"/vaddr":6444258336,"@id":"??_C@_08OPDKDJNM@PtInRect@"}
 {"/rva":2146384,"/size":0,"/vaddr":6444597328,"@id":"??_C@_0BA@BKIJCAEL@NetAccessWizard@"}
@@ -54,10 +54,10 @@
 {"/rva":1960600,"/size":0,"/vaddr":6444411544,"@id":"??_C@_0CE@FEOMKBOM@ext?9ms?9win?9storage?9sense?9l1?91?90@"}
 {"/rva":1990448,"/size":0,"/vaddr":6444441392,"@id":"??_C@_0CF@OOIADFKA@api?9ms?9win?9shcore?9sysinfo?9l1?91?9@"}
 {"/rva":1962832,"/size":0,"/vaddr":6444413776,"@id":"??_C@_0CG@FIELNFDA@ext?9ms?9win?9session?9usermgr?9l1?91@"}
-{"/rva":2363608,"/size":0,"/vaddr":6444814552,"@id":"??_C@_0CH@EOLLNCHB@minkernel?2console?2client?2wincon@"}
+{"/rva":2363656,"/size":0,"/vaddr":6444814600,"@id":"??_C@_0CH@EOLLNCHB@minkernel?2console?2client?2wincon@"}
 {"/rva":1991800,"/size":0,"/vaddr":6444442744,"@id":"??_C@_0CN@FDBNMCCB@api?9ms?9win?9security?9sddlparseco@"}
 {"/rva":1965456,"/size":0,"/vaddr":6444416400,"@id":"??_C@_0CO@IHFMDBIO@ext?9ms?9win?9rtcore?9ntuser?9synch?9@"}
-{"/rva":2359200,"/size":0,"/vaddr":6444810144,"@id":"??_C@_0DI@CKHFIBJF@WER?1CrashAPI?3?$CFu?3?5ERROR?5Could?5no@"}
+{"/rva":2359112,"/size":0,"/vaddr":6444810056,"@id":"??_C@_0DI@CKHFIBJF@WER?1CrashAPI?3?$CFu?3?5ERROR?5Could?5no@"}
 {"/rva":2224184,"/size":0,"/vaddr":6444675128,"@id":"??_C@_0M@GLOHFMKK@SLFireEvent@"}
 {"/rva":1857704,"/size":0,"/vaddr":6444308648,"@id":"??_C@_0M@IPGJLEII@EndPageImpl@"}
 {"/rva":2285216,"/size":0,"/vaddr":6444736160,"@id":"??_C@_0M@OKDGNDHN@FtpPutFileW@"}
@@ -78,7 +78,7 @@
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"?KccUnInitializeTrigger@@YAXXZ"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"?ObjectStublessClient27@@YAXXZ"}
 {"/rva":288128,"/size":0,"/vaddr":6442739072,"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z"}
-{"/rva":2544476,"/size":0,"/vaddr":6444995420,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2544444,"/size":0,"/vaddr":6444995388,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"AdjustWindowRectEx"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"BCryptDeriveKey"}
 {"/rva":1028576,"/size":48,"/vaddr":6443479520,"@id":"CompareObjectHandles"}
@@ -131,7 +131,7 @@
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WlanSetProtectedScenario"}
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsStartWriterCanonicalization"}
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsWriteEndElement"}
-{"/rva":2437504,"/size":0,"/vaddr":6444888448,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_appmodel_staterepository_cache_l1_1_0_dll"}
+{"/rva":2437568,"/size":0,"/vaddr":6444888512,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_appmodel_staterepository_cache_l1_1_0_dll"}
 {"/rva":1738408,"/size":0,"/vaddr":6444189352,"@id":"__imp_NtSetInformationVirtualMemory"}
 {"/rva":1739528,"/size":0,"/vaddr":6444190472,"@id":"__imp_RtlQueryProtectedPolicy"}
 {"/rva":1734848,"/size":0,"/vaddr":6444185792,"@id":"__imp_SbSelectProcedure"}
@@ -225,7 +225,7 @@
 {"/rva":572736,"/size":0,"/vaddr":6443023680,"@id":"ext_ms_win_samsrv_accountstore_l1_1_1_SamIUpdateLogonStatistics"}
 {"/rva":572736,"/size":0,"/vaddr":6443023680,"@id":"ext_ms_win_samsrv_accountstore_l1_1_1_SamrQueryInformationUser"}
 {"/rva":572144,"/size":0,"/vaddr":6443023088,"@id":"ext_ms_win_shell_shell32_l1_2_2_DragFinish"}
-{"/rva":2547560,"/size":0,"/vaddr":6444998504,"@id":"g_pSystemDefaultSort"}
+{"/rva":2547496,"/size":0,"/vaddr":6444998440,"@id":"g_pSystemDefaultSort"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"glGetBufferParameteriv"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"pDrvSetupUninstallDriver"}
 {"/rva":1951648,"/size":0,"/vaddr":6444402592,"@id":"sNegativeSign_buffer"}

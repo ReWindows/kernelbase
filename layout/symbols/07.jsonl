@@ -236,7 +236,7 @@
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"ext_ms_win_usp10_l1_1_0_ScriptString_pLogAttr"}
 {"/rva":572528,"/size":0,"/vaddr":6443023472,"@id":"ext_ms_win_wwan_wwapi_l1_1_0_WwanOpenHandle"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"glVertexAttrib2f"}
-{"/rva":2545048,"/size":0,"/vaddr":6444995992,"@id":"hExtendedLocaleKey"}
-{"/rva":2534744,"/size":0,"/vaddr":6444985688,"@id":"pfnUnicodeStringToEightBitString"}
+{"/rva":2545016,"/size":0,"/vaddr":6444995960,"@id":"hExtendedLocaleKey"}
+{"/rva":2534728,"/size":0,"/vaddr":6444985672,"@id":"pfnUnicodeStringToEightBitString"}
 {"/rva":1427176,"/size":0,"/vaddr":6443878120,"@id":"sMonDecimalSep"}
 {"/procedure_size":9,"/rva":947984,"/size":9,"/vaddr":6443398928,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_9f5d275f42b0c25e6f6854e2f256b3cc> >::NotifyFailure"}

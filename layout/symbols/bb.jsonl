@@ -93,7 +93,7 @@
 {"/rva":403272,"/size":0,"/vaddr":6442854216,"@id":"?ConvertToPackageInfo@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAJPEBU_PACKAGE_MUTABLE_PATH@23@W4PackagePathType@@AEAUPACKAGE_INFO@@AEAIAEAPEAE@Z"}
 {"/rva":1065776,"/size":32,"/vaddr":6443516720,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
 {"/rva":890772,"/size":48,"/vaddr":6443341716,"@id":"?Release@StateLock@@QEAAJXZ"}
-{"/rva":2465655,"/size":0,"/vaddr":6444916599,"@id":"AcquireSRWLockShared"}
+{"/rva":2465719,"/size":0,"/vaddr":6444916663,"@id":"AcquireSRWLockShared"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"AddPrintProvidorW"}
 {"/rva":2338696,"/size":0,"/vaddr":6444789640,"@id":"AppModelRuntimePackageFamilyRegistryCorruptCannotRepair"}
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"AuditSetPerUserPolicy"}

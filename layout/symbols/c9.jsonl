@@ -1,4 +1,4 @@
-{"/rva":2353832,"/size":0,"/vaddr":6444804776,"@id":"??_C@_04JAILDGHF@aux?4@"}
+{"/rva":2353816,"/size":0,"/vaddr":6444804760,"@id":"??_C@_04JAILDGHF@aux?4@"}
 {"/rva":2258144,"/size":0,"/vaddr":6444709088,"@id":"??_C@_07ENPIJAIL@HideVAN@"}
 {"/rva":1859008,"/size":0,"/vaddr":6444309952,"@id":"??_C@_09NKOMKOOJ@GdiEntry1@"}
 {"/rva":2156304,"/size":0,"/vaddr":6444607248,"@id":"??_C@_0BA@HBLMFEFB@DsBindWithCredW@"}
@@ -17,7 +17,7 @@
 {"/rva":1895504,"/size":0,"/vaddr":6444346448,"@id":"??_C@_0BF@JCEOOODI@DeleteLinkFileWorker@"}
 {"/rva":1875768,"/size":0,"/vaddr":6444326712,"@id":"??_C@_0BF@OIPMMAML@DUI70_ElementDestroy@"}
 {"/rva":1773880,"/size":0,"/vaddr":6444224824,"@id":"??_C@_0BG@EJPFJPDA@CmsStartActivityAsync@"}
-{"/rva":2355216,"/size":0,"/vaddr":6444806160,"@id":"??_C@_0BG@IAMJHDMI@RepairPackageFileAcls@"}
+{"/rva":2355304,"/size":0,"/vaddr":6444806248,"@id":"??_C@_0BG@IAMJHDMI@RepairPackageFileAcls@"}
 {"/rva":2032728,"/size":0,"/vaddr":6444483672,"@id":"??_C@_0BG@NFPKEFBI@RegisterComputeSystem@"}
 {"/rva":1772104,"/size":0,"/vaddr":6444223048,"@id":"??_C@_0BH@BGHIBGCG@GetSystemAppDataFolder@"}
 {"/rva":2195096,"/size":0,"/vaddr":6444646040,"@id":"??_C@_0BH@CDGAALBC@RpcServerUseProtseqEpW@"}
@@ -87,7 +87,7 @@
 {"/rva":1955952,"/size":0,"/vaddr":6444406896,"@id":"??_C@_0P@MCMMOIBO@offlinesam?4dll@"}
 {"/rva":1870032,"/size":0,"/vaddr":6444320976,"@id":"??_C@_0P@NKBEJPNK@NtGdiSelectPen@"}
 {"/rva":2343536,"/size":0,"/vaddr":6444794480,"@id":"??_C@_15POOBCBOD@?$AA?$CG?$AA?0@"}
-{"/rva":2366928,"/size":0,"/vaddr":6444817872,"@id":"??_C@_1CC@FEPMIPGD@?$AA?2?$AAM?$AAe?$AAd?$AAi?$AAa?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt?$AAi?$AAo@"}
+{"/rva":2367000,"/size":0,"/vaddr":6444817944,"@id":"??_C@_1CC@FEPMIPGD@?$AA?2?$AAM?$AAe?$AAd?$AAi?$AAa?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt?$AAi?$AAo@"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPCreateResource@@YAJPEAD00PEAPEADGPEAPEAPEAX@Z"}
 {"/rva":588160,"/size":160,"/vaddr":6443039104,"@id":"?GetSubfolderPath@StateSpace@@AEAAJPEAUBucketRootPath@1@PEBGIPEAGPEAI@Z"}
 {"/rva":135728,"/size":0,"/vaddr":6442586672,"@id":"?ParseApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z"}

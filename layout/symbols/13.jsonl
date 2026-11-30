@@ -1,5 +1,5 @@
 {"/rva":515216,"/size":0,"/vaddr":6442966160,"@id":"??$get_token_information_nothrow@U_TOKEN_USER@@$0A@@wil@@YAJAEAV?$unique_ptr@U_TOKEN_USER@@U?$default_delete@U_TOKEN_USER@@@wistd@@@wistd@@PEAX@Z"}
-{"/rva":2353816,"/size":0,"/vaddr":6444804760,"@id":"??_C@_04MNEEANCM@con?4@"}
+{"/rva":2353808,"/size":0,"/vaddr":6444804752,"@id":"??_C@_04MNEEANCM@con?4@"}
 {"/rva":2174216,"/size":0,"/vaddr":6444625160,"@id":"??_C@_0BA@EGPIKJCG@PhoneGetLinesEx@"}
 {"/rva":1795512,"/size":0,"/vaddr":6444246456,"@id":"??_C@_0BA@EJFNAINH@QueryAllTracesA@"}
 {"/rva":2026600,"/size":0,"/vaddr":6444477544,"@id":"??_C@_0BB@CKOGGJDN@CAFindByCertType@"}
@@ -79,14 +79,14 @@
 {"/rva":45248,"/size":52,"/vaddr":6442496192,"@id":"?Return_Win32Msg@in1diag3@details@wil@@YAJPEAXIPEBDK1ZZ"}
 {"/rva":537376,"/size":0,"/vaddr":6442988320,"@id":"?feclient_EfsClientDecryptFile@@YAKPEBGK@Z"}
 {"/rva":467164,"/size":84,"/vaddr":6442918108,"@id":"AllocatePredefinedHandleUnit"}
-{"/rva":2539248,"/size":0,"/vaddr":6444990192,"@id":"BasepTimerQueueDoneFlag"}
-{"/rva":2545536,"/size":0,"/vaddr":6444996480,"@id":"BasepUEFLock"}
+{"/rva":2539272,"/size":0,"/vaddr":6444990216,"@id":"BasepTimerQueueDoneFlag"}
+{"/rva":2545504,"/size":0,"/vaddr":6444996448,"@id":"BasepUEFLock"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"CAEnumCertTypesForCAEx"}
 {"/procedure_size":31,"/rva":1065456,"/size":31,"/vaddr":6443516400,"@id":"CfEnumAppPolicy"}
 {"/procedure_size":31,"/rva":1065456,"/size":31,"/vaddr":6443516400,"@id":"CfOpenProgressEvent"}
 {"/rva":244400,"/size":128,"/vaddr":6442695344,"@id":"CharUpperW"}
 {"/procedure_size":28,"/rva":1067072,"/size":28,"/vaddr":6443518016,"@id":"ClearPushedOpacitiesFromGadgetTree"}
-{"/rva":2366056,"/size":0,"/vaddr":6444817000,"@id":"DnsApiDllString"}
+{"/rva":2366104,"/size":0,"/vaddr":6444817048,"@id":"DnsApiDllString"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"DriverPackageGetPropertyW"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"DriverStoreSelectNodeW"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"DsGetServersAndSitesForNetLogon"}
@@ -148,7 +148,7 @@
 {"/procedure_size":32,"/rva":595440,"/size":32,"/vaddr":6443046384,"@id":"WriteFile$filt$0"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WwanDeleteProfile"}
 {"/rva":96592,"/size":464,"/vaddr":6442547536,"@id":"_GetMUIStringFromCache"}
-{"/rva":2437920,"/size":0,"/vaddr":6444888864,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":2437984,"/size":0,"/vaddr":6444888928,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":1736736,"/size":0,"/vaddr":6444187680,"@id":"__imp__strlwr"}
 {"/rva":572160,"/size":0,"/vaddr":6443023104,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_3_GetPackageOSMaxVersionTested"}
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"api_ms_win_core_atoms_l1_1_0_GlobalGetAtomNameW"}

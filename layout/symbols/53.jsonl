@@ -65,7 +65,7 @@
 {"/rva":2146144,"/size":0,"/vaddr":6444597088,"@id":"??_C@_0P@IODKEJBL@I_NetLogonFree@"}
 {"/rva":1760232,"/size":0,"/vaddr":6444211176,"@id":"??_C@_1BE@BDEKEKBI@?$AAW?$AAI?$AAN?$AA?3?$AA?1?$AA?1?$AAP?$AAK?$AAG@"}
 {"/rva":1765424,"/size":0,"/vaddr":6444216368,"@id":"??_C@_1EM@JOIJKCBO@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAm?$AAr?$AAm?$AAc@"}
-{"/rva":2365008,"/size":0,"/vaddr":6444815952,"@id":"??_C@_1FC@NKCIGBJM@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?2?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt@"}
+{"/rva":2365056,"/size":0,"/vaddr":6444816000,"@id":"??_C@_1FC@NKCIGBJM@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?2?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt@"}
 {"/rva":488256,"/size":0,"/vaddr":6442939200,"@id":"?TpmUnattendedSetup@@YAXPEAUHWND__@@PEAUHINSTANCE__@@PEBGH@Z"}
 {"/rva":759712,"/size":360,"/vaddr":6443210656,"@id":"BasepCopyGetSMBCAChunkInfo"}
 {"/rva":1051404,"/size":84,"/vaddr":6443502348,"@id":"BasepIsKernelDebuggerPresent"}

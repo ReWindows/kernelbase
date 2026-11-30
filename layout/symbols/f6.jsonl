@@ -79,7 +79,7 @@
 {"/rva":146344,"/size":384,"/vaddr":6442597288,"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
 {"/rva":585504,"/size":92,"/vaddr":6443036448,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserUnmarshal@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
-{"/rva":2547632,"/size":0,"/vaddr":6444998576,"@id":"?g_wil_details_pfnFeatureLoggingHook@@3P6AXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@ZEA"}
+{"/rva":2547568,"/size":0,"/vaddr":6444998512,"@id":"?g_wil_details_pfnFeatureLoggingHook@@3P6AXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@ZEA"}
 {"/rva":1925472,"/size":0,"/vaddr":6444376416,"@id":"APPMODELSTATE_LOAD_APPHIVE_START"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"AppCacheFreeDownloadList"}
 {"/rva":1014240,"/size":492,"/vaddr":6443465184,"@id":"BasepCreateBnoIsolationObjectDirectories"}
@@ -140,8 +140,8 @@
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WebCreateStaticResolverCacheEntry"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"WebSocketBeginServerHandshake"}
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsSendMessage"}
-{"/rva":2437696,"/size":0,"/vaddr":6444888640,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}
-{"/rva":2506844,"/size":0,"/vaddr":6444957788,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":2437760,"/size":0,"/vaddr":6444888704,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}
+{"/rva":2506908,"/size":0,"/vaddr":6444957852,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":2538408,"/size":0,"/vaddr":6444989352,"@id":"__hmod__ext_ms_win_winrt_device_access_l1_1_0_dll"}
 {"/rva":2614520,"/size":0,"/vaddr":6445065464,"@id":"__imp_BasepReleaseSxsCreateProcessUtilityStruct"}
 {"/rva":2614688,"/size":0,"/vaddr":6445065632,"@id":"__imp_ResourceManagerQueueIsResourceReference"}

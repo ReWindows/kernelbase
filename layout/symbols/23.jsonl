@@ -64,7 +64,7 @@
 {"/rva":1834432,"/size":0,"/vaddr":6444285376,"@id":"??_C@_0CH@BKCGEDJN@IsEndpointDefaultVolumeOverride@"}
 {"/rva":2011696,"/size":0,"/vaddr":6444462640,"@id":"??_C@_0CH@NNKGOHCH@MergeSystemResourceFilesImpleme@"}
 {"/rva":1836272,"/size":0,"/vaddr":6444287216,"@id":"??_C@_0CI@JMCGJBIE@IsVirtualSurroundSoundAllowedTo@"}
-{"/rva":2363416,"/size":0,"/vaddr":6444814360,"@id":"??_C@_0CJ@PBABKOJK@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5bloc@"}
+{"/rva":2363512,"/size":0,"/vaddr":6444814456,"@id":"??_C@_0CJ@PBABKOJK@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5bloc@"}
 {"/rva":2022536,"/size":0,"/vaddr":6444473480,"@id":"??_C@_0CM@OBBDJINE@CDPRegisterActivityConflictReso@"}
 {"/rva":1980632,"/size":0,"/vaddr":6444431576,"@id":"??_C@_0CO@MDOKNLLF@ext?9ms?9win?9core?9app?9package?9vol@"}
 {"/rva":2177832,"/size":0,"/vaddr":6444628776,"@id":"??_C@_0DI@KOFLPJCI@PolicyManager_GetApplicationMan@"}
@@ -113,7 +113,7 @@
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"DsListDomainsInSiteW"}
 {"/procedure_size":6,"/rva":537984,"/size":6,"/vaddr":6442988928,"@id":"EaDeleteAggregation"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"EapHostPeerQueryUserBlobFromCredentialInputFields"}
-{"/rva":2473361,"/size":0,"/vaddr":6444924305,"@id":"EventWrite#1"}
+{"/rva":2473425,"/size":0,"/vaddr":6444924369,"@id":"EventWrite#1"}
 {"/rva":1064096,"/size":0,"/vaddr":6443515040,"@id":"FaxConnectFaxServerW"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"GdipAlloc"}
 {"/rva":1065280,"/size":0,"/vaddr":6443516224,"@id":"GetCatalogObject"}

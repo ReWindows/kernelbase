@@ -60,7 +60,7 @@
 {"/rva":2009000,"/size":0,"/vaddr":6444459944,"@id":"??_C@_0CF@IGCKFFNH@RemoveStatusOfMainPackageForAll@"}
 {"/rva":2144112,"/size":0,"/vaddr":6444595056,"@id":"??_C@_0CH@HJNHJNHA@NCryptRegisterProtectionDescrip@"}
 {"/rva":1991936,"/size":0,"/vaddr":6444442880,"@id":"??_C@_0CI@FAMNHII@api?9ms?9win?9security?9provider?9l1@"}
-{"/rva":2364320,"/size":0,"/vaddr":6444815264,"@id":"??_C@_0CK@LHJMFFGI@?6OutputDebugString?5faulted?5duri@"}
+{"/rva":2364368,"/size":0,"/vaddr":6444815312,"@id":"??_C@_0CK@LHJMFFGI@?6OutputDebugString?5faulted?5duri@"}
 {"/rva":1829600,"/size":0,"/vaddr":6444280544,"@id":"??_C@_0CL@FKACJIJD@GetAppExecutionAliasApplication@"}
 {"/rva":2354824,"/size":0,"/vaddr":6444805768,"@id":"??_C@_0CN@KOMLGBMB@onecore?2base?2appmodel?2common?2re@"}
 {"/rva":1957528,"/size":0,"/vaddr":6444408472,"@id":"??_C@_0L@DLFIKPEM@kdcsvc?4dll@"}
@@ -68,7 +68,7 @@
 {"/rva":2051768,"/size":0,"/vaddr":6444502712,"@id":"??_C@_0M@DJDIAIHJ@StopAutoLog@"}
 {"/rva":2254160,"/size":0,"/vaddr":6444705104,"@id":"??_C@_0M@HCAMBPPD@ReplaceChar@"}
 {"/rva":1955184,"/size":0,"/vaddr":6444406128,"@id":"??_C@_0M@HLOHOMOO@rendrdp?4dll@"}
-{"/rva":2354632,"/size":0,"/vaddr":6444805576,"@id":"??_C@_0M@MHEALJMB@Moniker?5?$CFws@"}
+{"/rva":2354616,"/size":0,"/vaddr":6444805560,"@id":"??_C@_0M@MHEALJMB@Moniker?5?$CFws@"}
 {"/rva":1954584,"/size":0,"/vaddr":6444405528,"@id":"??_C@_0M@NJGBJEKD@spfileq?4dll@"}
 {"/rva":2267696,"/size":0,"/vaddr":6444718640,"@id":"??_C@_0N@GNMKLAGJ@WsWriteBytes@"}
 {"/rva":2042720,"/size":0,"/vaddr":6444493664,"@id":"??_C@_0N@HKDLLMCN@CryptXmlSign@"}
@@ -140,7 +140,7 @@
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"SystemParametersInfoW"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"UrlCacheCreateContainer"}
 {"/rva":1054208,"/size":196,"/vaddr":6443505152,"@id":"WaitForWerSvc"}
-{"/rva":2505301,"/size":0,"/vaddr":6444956245,"@id":"WakeByAddressAll"}
+{"/rva":2505365,"/size":0,"/vaddr":6444956309,"@id":"WakeByAddressAll"}
 {"/rva":1736512,"/size":0,"/vaddr":6444187456,"@id":"__imp_RtlDeleteBoundaryDescriptor"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"`anonymous namespace'::LCIEGetMarshalSizeMaxForHandle"}
 {"/rva":572160,"/size":0,"/vaddr":6443023104,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_GetPackageVolumeSisPath"}

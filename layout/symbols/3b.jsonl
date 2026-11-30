@@ -123,7 +123,7 @@
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"HNetCfgStartSharing"}
 {"/rva":484576,"/size":32,"/vaddr":6442935520,"@id":"HeapValidate"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"InSendMessageEx"}
-{"/rva":2485738,"/size":0,"/vaddr":6444936682,"@id":"InterlockedPushEntrySList"}
+{"/rva":2485802,"/size":0,"/vaddr":6444936746,"@id":"InterlockedPushEntrySList"}
 {"/rva":566952,"/size":0,"/vaddr":6443017896,"@id":"IsBaseDumpAppcompatCacheWorkerPresent"}
 {"/rva":24624,"/size":80,"/vaddr":6442475568,"@id":"IsSideloadingEnabled"}
 {"/procedure_size":6,"/rva":537968,"/size":6,"/vaddr":6442988912,"@id":"JetAttachDatabase2A"}
@@ -267,7 +267,7 @@
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHCreateItemFromParsingName"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerpSetIntegratorReportId"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_wer_reporting_l1_1_3_WerpCreateIntegratorReportId"}
-{"/rva":2545064,"/size":0,"/vaddr":6444996008,"@id":"gSystemLocale"}
+{"/rva":2545032,"/size":0,"/vaddr":6444995976,"@id":"gSystemLocale"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"glDeleteTextures"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_compileoption_used"}
 {"/rva":538224,"/size":0,"/vaddr":6442989168,"@id":"udat_format"}

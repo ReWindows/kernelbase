@@ -1,4 +1,4 @@
-{"/rva":2353968,"/size":0,"/vaddr":6444804912,"@id":"??_C@_05MDJJBEK@lpt9?4@"}
+{"/rva":2353984,"/size":0,"/vaddr":6444804928,"@id":"??_C@_05MDJJBEK@lpt9?4@"}
 {"/rva":2239440,"/size":0,"/vaddr":6444690384,"@id":"??_C@_07IINIFFBE@UiaFind@"}
 {"/rva":2247016,"/size":0,"/vaddr":6444697960,"@id":"??_C@_09EGDKNPAD@LoadIconA@"}
 {"/rva":2054784,"/size":0,"/vaddr":6444505728,"@id":"??_C@_0BA@KDAKKAKA@DrtGetEventData@"}
@@ -133,7 +133,7 @@
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"MBToUnicode"}
 {"/rva":508432,"/size":140,"/vaddr":6442959376,"@id":"MapChineseJapanese"}
 {"/procedure_size":15,"/rva":539776,"/size":15,"/vaddr":6442990720,"@id":"MesIncrementalHandleReset"}
-{"/rva":2331416,"/size":0,"/vaddr":6444782360,"@id":"Microsoft_Windows_Diagnosis_PCWLevels"}
+{"/rva":2331464,"/size":0,"/vaddr":6444782408,"@id":"Microsoft_Windows_Diagnosis_PCWLevels"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"MprConfigFreeRoutingDomainConfigEx"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"NciGetConnectionName"}
 {"/rva":413504,"/size":224,"/vaddr":6442864448,"@id":"PathIsValidCharW"}

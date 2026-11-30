@@ -62,8 +62,8 @@
 {"/rva":1832512,"/size":0,"/vaddr":6444283456,"@id":"??_C@_0CI@LPLOBDEJ@IsHdAudioProtocolNotifyRundownS@"}
 {"/rva":2065584,"/size":0,"/vaddr":6444516528,"@id":"??_C@_0CK@EGGDPMFH@EdpUtilGetEnterpriseContextByWi@"}
 {"/rva":2001680,"/size":0,"/vaddr":6444452624,"@id":"??_C@_0CK@MCEKFDIK@api?9ms?9win?9core?9featurestaging?9@"}
-{"/rva":2363464,"/size":0,"/vaddr":6444814408,"@id":"??_C@_0CM@MFJJEGOP@WER?1Heap?3?$CFu?3?5ERROR?5Failed?5to?5lo@"}
-{"/rva":2355496,"/size":0,"/vaddr":6444806440,"@id":"??_C@_0CN@INDGKFLL@minkernel?2appmodel?2unlock?2appmo@"}
+{"/rva":2363384,"/size":0,"/vaddr":6444814328,"@id":"??_C@_0CM@MFJJEGOP@WER?1Heap?3?$CFu?3?5ERROR?5Failed?5to?5lo@"}
+{"/rva":2355648,"/size":0,"/vaddr":6444806592,"@id":"??_C@_0CN@INDGKFLL@minkernel?2appmodel?2unlock?2appmo@"}
 {"/rva":1989784,"/size":0,"/vaddr":6444440728,"@id":"??_C@_0CO@MDEGEGHK@api?9ms?9win?9stateseparation?9help@"}
 {"/rva":1819104,"/size":0,"/vaddr":6444270048,"@id":"??_C@_0DL@FHBIFMDA@Global_WindowsStorage_fIconCach@"}
 {"/rva":2050928,"/size":0,"/vaddr":6444501872,"@id":"??_C@_0L@IHJKOFLG@InvStrCmpW@"}
@@ -163,7 +163,7 @@
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"SetTcpEntry"}
 {"/rva":510480,"/size":64,"/vaddr":6442961424,"@id":"SetThreadIdealProcessor"}
 {"/procedure_size":6,"/rva":1065344,"/size":6,"/vaddr":6443516288,"@id":"VarDateFromCy"}
-{"/rva":2505130,"/size":0,"/vaddr":6444956074,"@id":"WaitForThreadpoolWorkCallbacks"}
+{"/rva":2505194,"/size":0,"/vaddr":6444956138,"@id":"WaitForThreadpoolWorkCallbacks"}
 {"/procedure_size":10,"/rva":538496,"/size":10,"/vaddr":6442989440,"@id":"WebCreateUri"}
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"WinStationSetAutologonPassword"}
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsReadBody"}

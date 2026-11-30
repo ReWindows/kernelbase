@@ -75,7 +75,7 @@
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?PAL_ServiceFreeTransientObjectSecurityAttribute@Nfp@@YAJPEAPEAU_SECURITY_ATTRIBUTES@@@Z"}
 {"/rva":572144,"/size":0,"/vaddr":6443023088,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserFree64@@YAXPEAKPEAPEAUHSTRING__@@@Z"}
 {"/rva":1762024,"/size":0,"/vaddr":6444212968,"@id":"AppIntegrityProcessCreationStop"}
-{"/rva":2545528,"/size":0,"/vaddr":6444996472,"@id":"BasepPriorityStateLock"}
+{"/rva":2545496,"/size":0,"/vaddr":6444996440,"@id":"BasepPriorityStateLock"}
 {"/procedure_size":6,"/rva":537616,"/size":6,"/vaddr":6442988560,"@id":"CM_Unregister_Notification"}
 {"/rva":537584,"/size":0,"/vaddr":6442988528,"@id":"CallNtPowerInformation"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"ConvertInterfaceIndexToLuid"}
@@ -208,8 +208,8 @@
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_ShellMessageBoxA"}
 {"/rva":572144,"/size":0,"/vaddr":6443023088,"@id":"ext_ms_win_wer_reporting_l1_1_1_WerStoreClose"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"glUniform1iv"}
-{"/rva":2544112,"/size":0,"/vaddr":6444995056,"@id":"gpServerNlsUserInfo"}
+{"/rva":2544080,"/size":0,"/vaddr":6444995024,"@id":"gpServerNlsUserInfo"}
 {"/procedure_size":6,"/rva":540640,"/size":6,"/vaddr":6442991584,"@id":"lineOpenA"}
 {"/procedure_size":18,"/rva":29388,"/size":18,"/vaddr":6442480332,"@id":"wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (__cdecl*)(void *),&CloseHandle> > >::~unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (__cdecl*)(void *),&CloseHandle> > >"}
 {"/rva":2613704,"/size":0,"/vaddr":6445064648,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLA"}
-{"/rva":2439608,"/size":0,"/vaddr":6444890552,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2439672,"/size":0,"/vaddr":6444890616,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}

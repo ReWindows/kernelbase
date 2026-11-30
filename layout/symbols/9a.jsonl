@@ -78,7 +78,7 @@
 {"/rva":143244,"/size":0,"/vaddr":6442594188,"@id":"?OpenWithSid@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z"}
 {"/rva":391724,"/size":0,"/vaddr":6442842668,"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K1K@Z"}
 {"/rva":862816,"/size":172,"/vaddr":6443313760,"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z"}
-{"/rva":2546064,"/size":0,"/vaddr":6444997008,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ@4PAGA"}
+{"/rva":2546032,"/size":0,"/vaddr":6444996976,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ@4PAGA"}
 {"/procedure_size":296,"/rva":402596,"/size":296,"/vaddr":6442853540,"@id":"ARI::DependencyMiniRepository::_DEPENDENCY_GRAPH::SizeAsPackageInfo"}
 {"/rva":1000352,"/size":320,"/vaddr":6443451296,"@id":"AccessCheckByTypeAndAuditAlarmW"}
 {"/procedure_size":10,"/rva":540336,"/size":10,"/vaddr":6442991280,"@id":"AssocCreate"}
@@ -138,7 +138,7 @@
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"RegGetMachinePolicyEx"}
 {"/procedure_size":28,"/rva":1064816,"/size":28,"/vaddr":6443515760,"@id":"RegQueryValueExW"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"ReleaseBindInfo"}
-{"/rva":2497424,"/size":0,"/vaddr":6444948368,"@id":"RemoveVectoredExceptionHandler"}
+{"/rva":2497488,"/size":0,"/vaddr":6444948432,"@id":"RemoveVectoredExceptionHandler"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"SHPropStgReadMultiple"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"SamCreateGroupInDomain"}
 {"/procedure_size":3,"/rva":537568,"/size":3,"/vaddr":6442988512,"@id":"SampGetDisableResetBadPwdCountForward"}

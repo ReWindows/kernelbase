@@ -252,7 +252,7 @@
 {"/rva":572080,"/size":0,"/vaddr":6443023024,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetThemeBackgroundExtent"}
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtOpenChannelConfig"}
 {"/rva":1732144,"/size":0,"/vaddr":6444183088,"@id":"g_pReadingLayoutFromScript"}
-{"/rva":2547520,"/size":0,"/vaddr":6444998464,"@id":"g_pszTransientRoot"}
+{"/rva":2547456,"/size":0,"/vaddr":6444998400,"@id":"g_pszTransientRoot"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"glCopySubTextureCHROMIUM"}
 {"/procedure_size":4,"/rva":537760,"/size":4,"/vaddr":6442988704,"@id":"ldap_result"}
 {"/rva":328160,"/size":0,"/vaddr":6442779104,"@id":"lstrcmpi"}

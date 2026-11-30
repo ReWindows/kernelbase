@@ -1,5 +1,5 @@
 {"/rva":897696,"/size":24,"/vaddr":6443348640,"@id":"??1AutoRtlWriterLock@Common@@QEAA@XZ"}
-{"/rva":2353672,"/size":0,"/vaddr":6444804616,"@id":"??_C@_04DAGONPGJ@com3@"}
+{"/rva":2353688,"/size":0,"/vaddr":6444804632,"@id":"??_C@_04DAGONPGJ@com3@"}
 {"/rva":2271184,"/size":0,"/vaddr":6444722128,"@id":"??_C@_07PMNDKPLI@WsAlloc@"}
 {"/rva":1867480,"/size":0,"/vaddr":6444318424,"@id":"??_C@_0BA@CLEDEIBM@NtGdiGetDCPoint@"}
 {"/rva":2245648,"/size":0,"/vaddr":6444696592,"@id":"??_C@_0BA@EPPJKAGI@SetActiveWindow@"}
@@ -82,7 +82,7 @@
 {"/rva":1949072,"/size":0,"/vaddr":6444400016,"@id":"??_C@_1IO@CDCHLHDH@?$AAP?$AAe?$AAr?$AAf?$AAo?$AAr?$AAm?$AA?5?$AAf?$AAi?$AAx?$AAe?$AAd?$AA?5?$AAu@"}
 {"/rva":170540,"/size":236,"/vaddr":6442621484,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPGetDeviceCache@@YAJPEAPEAPEAX@Z"}
-{"/rva":2547344,"/size":0,"/vaddr":6444998288,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@ZEA"}
+{"/rva":2547280,"/size":0,"/vaddr":6444998224,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@ZEA"}
 {"/procedure_size":28,"/rva":1067072,"/size":28,"/vaddr":6443518016,"@id":"AddGadgetMessageHandler"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"AppCacheGetDownloadList"}
 {"/rva":52936,"/size":300,"/vaddr":6442503880,"@id":"BaseRegMapClassRegistrationKey"}
@@ -96,7 +96,7 @@
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"DwmpRegisterThumbnail"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"EdpCredentialCreate"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"EdpWriteLogSiteLearningEvents"}
-{"/rva":2473193,"/size":0,"/vaddr":6444924137,"@id":"EventProviderEnabled#1"}
+{"/rva":2473257,"/size":0,"/vaddr":6444924201,"@id":"EventProviderEnabled#1"}
 {"/rva":1066208,"/size":0,"/vaddr":6443517152,"@id":"FidoSignWithCredential"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"FreeGPOListW"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"FwGetRemoteAdminSettings"}
@@ -135,7 +135,7 @@
 {"/procedure_size":12,"/rva":1070864,"/size":12,"/vaddr":6443521808,"@id":"VariantGetInt16Elem"}
 {"/rva":528832,"/size":28,"/vaddr":6442979776,"@id":"VerQueryValueA#1"}
 {"/rva":1076384,"/size":0,"/vaddr":6443527328,"@id":"WTSQuerySessionInformationA"}
-{"/rva":2505079,"/size":0,"/vaddr":6444956023,"@id":"WaitForThreadpoolWaitCallbacks"}
+{"/rva":2505143,"/size":0,"/vaddr":6444956087,"@id":"WaitForThreadpoolWaitCallbacks"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"WerpAuxmdFreeCopyBuffer"}
 {"/procedure_size":29,"/rva":986484,"/size":29,"/vaddr":6443437428,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
 {"/procedure_size":10,"/rva":541280,"/size":10,"/vaddr":6442992224,"@id":"WinBioGetDomainLogonSetting"}

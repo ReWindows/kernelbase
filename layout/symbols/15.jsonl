@@ -67,7 +67,7 @@
 {"/rva":29304,"/size":0,"/vaddr":6442480248,"@id":"?ReportRegWriteErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?TpmCertSetPreferredMaximumProtocolVersion@@YAJIPEAG@Z"}
 {"/rva":1423800,"/size":0,"/vaddr":6443874744,"@id":"?childrenKeyNameString@AppContainerRegistration@@0UCOMMON_STRING@Common@@B"}
-{"/rva":2544408,"/size":0,"/vaddr":6444995352,"@id":"?g_iScheme@@3HA"}
+{"/rva":2544376,"/size":0,"/vaddr":6444995320,"@id":"?g_iScheme@@3HA"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"AccountsMgmtUnadviseAccount"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"Cab_FreeFileList"}
 {"/rva":561352,"/size":232,"/vaddr":6443012296,"@id":"CalcClientTimeZoneIdAndBias"}
@@ -95,7 +95,7 @@
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"GetOpenPortOrAuthAppAddrScope"}
 {"/rva":1037792,"/size":112,"/vaddr":6443488736,"@id":"GetSystemCpuSetInformation"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"ImpersonateLoggedOnUser#1"}
-{"/rva":2356216,"/size":0,"/vaddr":6444807160,"@id":"InstanceCreateFail"}
+{"/rva":2356200,"/size":0,"/vaddr":6444807144,"@id":"InstanceCreateFail"}
 {"/rva":566128,"/size":0,"/vaddr":6443017072,"@id":"IsBaseRegCloseKeyPresent"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"IsInProcTraceSessionStarted"}
 {"/rva":566212,"/size":0,"/vaddr":6443017156,"@id":"IsRemoteRegQueryMultipleValues2WrapperPresent"}

@@ -60,7 +60,7 @@
 {"/rva":1912088,"/size":0,"/vaddr":6444363032,"@id":"??_C@_0CJ@PJLKBJDI@SHELL32_SendToMenu_InvokeTarget@"}
 {"/rva":1975536,"/size":0,"/vaddr":6444426480,"@id":"??_C@_0DC@MKNHMMDA@ext?9ms?9win?9hyperv?9devicevirtual@"}
 {"/rva":2009600,"/size":0,"/vaddr":6444460544,"@id":"??_C@_0DF@FJGACKCH@IsPackageFamilyInUninstallBlock@"}
-{"/rva":2361328,"/size":0,"/vaddr":6444812272,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryI@"}
+{"/rva":2361296,"/size":0,"/vaddr":6444812240,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryI@"}
 {"/rva":1955248,"/size":0,"/vaddr":6444406192,"@id":"??_C@_0L@NDNMEOLA@rasman?4dll@"}
 {"/rva":1814664,"/size":0,"/vaddr":6444265608,"@id":"??_C@_0N@NNIHICEG@ILFindLastID@"}
 {"/rva":1858216,"/size":0,"/vaddr":6444309160,"@id":"??_C@_0O@EMDKKGLM@EudcLoadLinkW@"}
@@ -79,7 +79,7 @@
 {"/rva":2338728,"/size":0,"/vaddr":6444789672,"@id":"AppModelProcessStartFailureCheckpointAppDataCreation"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"BCryptQueryContextConfiguration"}
 {"/rva":447152,"/size":144,"/vaddr":6442898096,"@id":"BaseRegCloseKeyInternal"}
-{"/rva":2539040,"/size":0,"/vaddr":6444989984,"@id":"BasepMfErrorMsg"}
+{"/rva":2539032,"/size":0,"/vaddr":6444989976,"@id":"BasepMfErrorMsg"}
 {"/procedure_size":6,"/rva":537616,"/size":6,"/vaddr":6442988560,"@id":"CM_Open_DevNode_Key#1"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"CertFindAttribute"}
 {"/rva":85608,"/size":448,"/vaddr":6442536552,"@id":"ConsoleInitialize"}
@@ -235,4 +235,4 @@
 {"/procedure_size":6,"/rva":541360,"/size":6,"/vaddr":6442992304,"@id":"mciSendStringW"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_bind_null"}
 {"/rva":540112,"/size":0,"/vaddr":6442991056,"@id":"sqlite3_log"}
-{"/rva":2445944,"/size":0,"/vaddr":6444896888,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2446008,"/size":0,"/vaddr":6444896952,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLB"}

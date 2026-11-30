@@ -94,7 +94,7 @@
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"Cab_ExtractSelected"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"CertFreeCertificateChain"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"CloseCompressor"}
-{"/rva":2468801,"/size":0,"/vaddr":6444919745,"@id":"CloseThreadpoolCleanupGroupMembers"}
+{"/rva":2468865,"/size":0,"/vaddr":6444919809,"@id":"CloseThreadpoolCleanupGroupMembers"}
 {"/procedure_size":38,"/rva":1073648,"/size":38,"/vaddr":6443524592,"@id":"CoInternetCombineIUriEdge"}
 {"/procedure_size":66,"/rva":34696,"/size":66,"/vaddr":6442485640,"@id":"Common::RegistryKey::SetStringValue"}
 {"/procedure_size":28,"/rva":1067072,"/size":28,"/vaddr":6443518016,"@id":"CreateGadget"}

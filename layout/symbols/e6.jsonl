@@ -1,5 +1,5 @@
 {"/rva":1871228,"/size":0,"/vaddr":6444322172,"@id":"??_C@_03EKDKEAAM@Pie@"}
-{"/rva":2353608,"/size":0,"/vaddr":6444804552,"@id":"??_C@_06GDAKIMJI@x86a64@"}
+{"/rva":2353624,"/size":0,"/vaddr":6444804568,"@id":"??_C@_06GDAKIMJI@x86a64@"}
 {"/rva":2221568,"/size":0,"/vaddr":6444672512,"@id":"??_C@_07FDLIDEHC@StrDupA@"}
 {"/rva":2247000,"/size":0,"/vaddr":6444697944,"@id":"??_C@_09FKKCGKNE@LoadIconW@"}
 {"/rva":2051656,"/size":0,"/vaddr":6444502600,"@id":"??_C@_09IGJNJEBD@BigStrcat@"}
@@ -81,12 +81,12 @@
 {"/rva":1947528,"/size":0,"/vaddr":6444398472,"@id":"??_C@_1CM@BONGMPPC@?$AAR?$AAe?$AAg?$AAC?$AAl?$AAo?$AAs?$AAe?$AAK?$AAe?$AAy?$AAM?$AAa?$AAi?$AAn@"}
 {"/rva":2318952,"/size":0,"/vaddr":6444769896,"@id":"??_C@_1DA@PGMMFDEF@?$AAC?$AAo?$AAp?$AAy?$AAF?$AAi?$AAl?$AAe?$AAO?$AAv?$AAe?$AAr?$AAl?$AAa?$AAp@"}
 {"/rva":2337424,"/size":0,"/vaddr":6444788368,"@id":"??_C@_1EO@NFBNALDE@?$AA?$HL?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA?9?$AA0?$AA0?$AA0?$AA0?$AA?9@"}
-{"/rva":2365168,"/size":0,"/vaddr":6444816112,"@id":"??_C@_1FC@DMIDJHCI@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?2?$AAB?$AAa?$AAs?$AAe?$AAN?$AAa?$AAm@"}
+{"/rva":2365216,"/size":0,"/vaddr":6444816160,"@id":"??_C@_1FC@DMIDJHCI@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?2?$AAB?$AAa?$AAs?$AAe?$AAN?$AAa?$AAm@"}
 {"/rva":2318208,"/size":0,"/vaddr":6444769152,"@id":"??_C@_1M@DEMNLGPC@?$AA?4?$AAx?$AAl?$AAs?$AAx@"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"?ObjectStublessClient23@@YAXXZ"}
 {"/rva":572432,"/size":0,"/vaddr":6443023376,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_IsEndpointExemptFromLayoutPolicy@@YAHPEBG@Z"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"BCryptHashData"}
-{"/rva":2538488,"/size":0,"/vaddr":6444989432,"@id":"BasepFilterInfo"}
+{"/rva":2538496,"/size":0,"/vaddr":6444989440,"@id":"BasepFilterInfo"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"CStdStubBuffer_DebugServerRelease"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"CloseEventLog"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"CredUnPackAuthenticationBufferW"}
@@ -242,4 +242,4 @@
 {"/procedure_size":16,"/rva":541776,"/size":16,"/vaddr":6442992720,"@id":"htons"}
 {"/procedure_size":6,"/rva":541472,"/size":6,"/vaddr":6442992416,"@id":"ldap_search_ext_sW"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"sqlite3_result_text"}
-{"/rva":2446360,"/size":0,"/vaddr":6444897304,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":2446424,"/size":0,"/vaddr":6444897368,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLB"}

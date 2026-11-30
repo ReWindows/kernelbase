@@ -1,4 +1,4 @@
-{"/rva":2353864,"/size":0,"/vaddr":6444804808,"@id":"??_C@_05DPFJLOAP@com3?4@"}
+{"/rva":2353848,"/size":0,"/vaddr":6444804792,"@id":"??_C@_05DPFJLOAP@com3?4@"}
 {"/rva":2325864,"/size":0,"/vaddr":6444776808,"@id":"??_C@_08BKGEDPKH@CredFree@"}
 {"/rva":2257008,"/size":0,"/vaddr":6444707952,"@id":"??_C@_0BA@EEGOKIDP@GetThemeMargins@"}
 {"/rva":2179832,"/size":0,"/vaddr":6444630776,"@id":"??_C@_0BA@KOPMELCI@VariantToUInt16@"}
@@ -79,7 +79,7 @@
 {"/rva":2342304,"/size":0,"/vaddr":6444793248,"@id":"??_C@_15MECGLLND@?$AAY?$AA?$AD@"}
 {"/rva":2342352,"/size":0,"/vaddr":6444793296,"@id":"??_C@_15NOEGCNHO@?$AA?$AF?$AA5@"}
 {"/rva":1754720,"/size":0,"/vaddr":6444205664,"@id":"??_C@_1BO@BFCMHECJ@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
-{"/rva":2357328,"/size":0,"/vaddr":6444808272,"@id":"??_C@_1GG@FMMOKAKO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
+{"/rva":2357472,"/size":0,"/vaddr":6444808416,"@id":"??_C@_1GG@FMMOKAKO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
 {"/rva":2341072,"/size":0,"/vaddr":6444792016,"@id":"??_C@_1M@MADMPBEE@?$AAs?$AA1?$AA1?$AA5?$AA9@"}
 {"/rva":286684,"/size":0,"/vaddr":6442737628,"@id":"?GetRegKeyContainingValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAVRegistryKey@2@@Z"}
 {"/rva":144192,"/size":0,"/vaddr":6442595136,"@id":"?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z"}
@@ -161,7 +161,7 @@
 {"/rva":571873,"/size":18,"/vaddr":6443022817,"@id":"__imp_load_SRCacheManager_Open"}
 {"/rva":574453,"/size":18,"/vaddr":6443025397,"@id":"__imp_load_TermsrvDeleteKey"}
 {"/rva":1765376,"/size":0,"/vaddr":6444216320,"@id":"__sz_ext_ms_win_mrmcorer_resmanager_l1_1_0_dll"}
-{"/rva":2506606,"/size":0,"/vaddr":6444957550,"@id":"_local_unwind#1"}
+{"/rva":2506670,"/size":0,"/vaddr":6444957614,"@id":"_local_unwind#1"}
 {"/procedure_size":6,"/rva":537600,"/size":6,"/vaddr":6442988544,"@id":"`anonymous namespace'::IsoGetTrustSplitComponent"}
 {"/procedure_size":6,"/rva":537600,"/size":6,"/vaddr":6442988544,"@id":"`anonymous namespace'::IsoProcessManagerMessages"}
 {"/rva":572160,"/size":0,"/vaddr":6443023104,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_6_GetPackageContext"}

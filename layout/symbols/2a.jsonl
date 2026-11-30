@@ -83,7 +83,7 @@
 {"/rva":1757960,"/size":0,"/vaddr":6444208904,"@id":"??_C@_1BO@NIOFPCFE@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAS?$AAi?$AAd?$AAs@"}
 {"/rva":2348464,"/size":0,"/vaddr":6444799408,"@id":"??_C@_1CO@JJEENDPP@?$AAG?$AAe?$AAt?$AAS?$AAt?$AAa?$AAt?$AAe?$AAR?$AAo?$AAo?$AAt?$AAF?$AAo?$AAl@"}
 {"/rva":1759392,"/size":0,"/vaddr":6444210336,"@id":"??_C@_1EC@LOANPMGJ@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAM?$AAo?$AAC?$AAa?$AAm@"}
-{"/rva":2357824,"/size":0,"/vaddr":6444808768,"@id":"??_C@_1IO@DBBAANCO@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":2358000,"/size":0,"/vaddr":6444808944,"@id":"??_C@_1IO@DBBAANCO@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":478292,"/size":0,"/vaddr":6442929236,"@id":"?AppModelPolicy_GetPolicy_Internal@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@PEAU_PS_PKG_CLAIM@@PEA_K@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPGetActivityStoreForAccount@@YAJPEAPEAXPEAPEAPEAX@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPGetActivityStoreForUser@@YAJG_KPEAPEAPEAX@Z"}
@@ -237,5 +237,5 @@
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_winrt_storage_l1_2_0_CreateStorageItemFromPath_FullTrustCaller"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_wpn_phoneext_l1_1_0_DeliverPhoneLegacyTileNotification"}
 {"/rva":572528,"/size":0,"/vaddr":6443023472,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanQueryInterfaceEx"}
-{"/rva":2544108,"/size":0,"/vaddr":6444995052,"@id":"gOemCodePage"}
+{"/rva":2544076,"/size":0,"/vaddr":6444995020,"@id":"gOemCodePage"}
 {"/procedure_size":6,"/rva":537552,"/size":6,"/vaddr":6442988496,"@id":"wscAutoUpdatesGetStatus"}

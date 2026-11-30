@@ -64,8 +64,8 @@
 {"/rva":2341940,"/size":0,"/vaddr":6444792884,"@id":"??_C@_15MCKGGIIE@?$AAH?$AAt@"}
 {"/rva":2344800,"/size":0,"/vaddr":6444795744,"@id":"??_C@_15PIJDNIJ@?$AA3?$AA1@"}
 {"/rva":2347264,"/size":0,"/vaddr":6444798208,"@id":"??_C@_1BK@HCAHJHON@?$AA?$CF?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?$CF@"}
-{"/rva":2363512,"/size":0,"/vaddr":6444814456,"@id":"??_C@_1BO@DDCIOKNA@?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AA?5?$AAP?$AAr?$AAo?$AAm?$AAp?$AAt@"}
-{"/rva":2357432,"/size":0,"/vaddr":6444808376,"@id":"??_C@_1DI@MPKCBDIO@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAC?$AAo?$AAm?$AAm?$AAe?$AAr?$AAc?$AAi?$AAa?$AAl@"}
+{"/rva":2363560,"/size":0,"/vaddr":6444814504,"@id":"??_C@_1BO@DDCIOKNA@?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AA?5?$AAP?$AAr?$AAo?$AAm?$AAp?$AAt@"}
+{"/rva":2357280,"/size":0,"/vaddr":6444808224,"@id":"??_C@_1DI@MPKCBDIO@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAC?$AAo?$AAm?$AAm?$AAe?$AAr?$AAc?$AAi?$AAa?$AAl@"}
 {"/rva":1948112,"/size":0,"/vaddr":6444399056,"@id":"??_C@_1M@LFCCKPOF@?$AAl?$AAp?$AAt?$AA3?$AA?4@"}
 {"/rva":31660,"/size":476,"/vaddr":6442482604,"@id":"?BuildFilename@StateLock@@SAJPEAXPEAPEAG@Z"}
 {"/rva":12788,"/size":92,"/vaddr":6442463732,"@id":"?CopyOutA@@YAJPEAVShStrA@@PEADPEAK@Z"}
@@ -118,7 +118,7 @@
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"SHTestTokenMembership"}
 {"/procedure_size":6,"/rva":557312,"/size":6,"/vaddr":6443008256,"@id":"SLOpen"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"SeciFreeCallContext"}
-{"/rva":2501312,"/size":0,"/vaddr":6444952256,"@id":"SetThreadpoolWaitEx"}
+{"/rva":2501376,"/size":0,"/vaddr":6444952320,"@id":"SetThreadpoolWaitEx"}
 {"/procedure_size":28,"/rva":1067072,"/size":28,"/vaddr":6443518016,"@id":"SetWindowResizeFlag"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"SfcGetNextProtectedFile"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"SspiMarshalAuthIdentity"}
@@ -242,5 +242,5 @@
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"glDebugMessageCallbackKHR"}
 {"/procedure_size":24,"/rva":1051065,"/size":24,"/vaddr":6443502009,"@id":"lstrcpynA$filt$0"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_trace_v2"}
-{"/rva":2444744,"/size":0,"/vaddr":6444895688,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":2446072,"/size":0,"/vaddr":6444897016,"@id":"ext-ms-win-kernelbase-processthread-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2444808,"/size":0,"/vaddr":6444895752,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2446136,"/size":0,"/vaddr":6444897080,"@id":"ext-ms-win-kernelbase-processthread-l1-1-0_NULL_THUNK_DATA_DLB"}

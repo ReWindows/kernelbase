@@ -69,7 +69,7 @@
 {"/rva":1994408,"/size":0,"/vaddr":6444445352,"@id":"??_C@_0CM@JAMHOMKO@api?9ms?9win?9rtcore?9ntuser?9privat@"}
 {"/rva":1833256,"/size":0,"/vaddr":6444284200,"@id":"??_C@_0CN@CPIALJFF@IsPbmRegisterAppClosureNotifica@"}
 {"/rva":1975480,"/size":0,"/vaddr":6444426424,"@id":"??_C@_0DC@BILBPJF@ext?9ms?9win?9hyperv?9devicevirtual@"}
-{"/rva":2363344,"/size":0,"/vaddr":6444814288,"@id":"??_C@_0EB@MOPGNPPE@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5o@"}
+{"/rva":2363232,"/size":0,"/vaddr":6444814176,"@id":"??_C@_0EB@MOPGNPPE@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5o@"}
 {"/rva":1956776,"/size":0,"/vaddr":6444407720,"@id":"??_C@_0L@KIABCLL@mshtml?4dll@"}
 {"/rva":1848288,"/size":0,"/vaddr":6444299232,"@id":"??_C@_0M@BHHPAFI@PsmCrmStart@"}
 {"/rva":1952512,"/size":0,"/vaddr":6444403456,"@id":"??_C@_0M@HKCLHPBL@wofutil?4dll@"}
@@ -155,7 +155,7 @@
 {"/procedure_size":6,"/rva":539616,"/size":6,"/vaddr":6442990560,"@id":"WsWriteNode"}
 {"/procedure_size":6,"/rva":537376,"/size":6,"/vaddr":6442988320,"@id":"WwanOpenHandle"}
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"_WinStationReInitializeSecurity"}
-{"/rva":2540072,"/size":0,"/vaddr":6444991016,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUpvimvoyzhvUwzbglmzfgroUlyquivUznwGEUpvimvoyzhvOlyq@kernelbaseutil"}
+{"/rva":2540040,"/size":0,"/vaddr":6444990984,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUpvimvoyzhvUwzbglmzfgroUlyquivUznwGEUpvimvoyzhvOlyq@kernelbaseutil"}
 {"/rva":1739256,"/size":0,"/vaddr":6444190200,"@id":"__imp_RtlFindClearBitsAndSet"}
 {"/rva":1737632,"/size":0,"/vaddr":6444188576,"@id":"__imp_RtlSetInformationAcl"}
 {"/rva":2614320,"/size":0,"/vaddr":6445065264,"@id":"__imp_TermsrvOpenUserClasses"}

@@ -98,7 +98,7 @@
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"IsAccelerator"}
 {"/rva":569324,"/size":0,"/vaddr":6443020268,"@id":"IsRefreshPolicyInternalWorkerPresent"}
 {"/rva":569324,"/size":0,"/vaddr":6443020268,"@id":"IsRsopLoggingEnabledInternalWorkerPresent"}
-{"/rva":2486917,"/size":0,"/vaddr":6444937861,"@id":"IsThreadpoolTimerSet"}
+{"/rva":2486981,"/size":0,"/vaddr":6444937925,"@id":"IsThreadpoolTimerSet"}
 {"/rva":378032,"/size":192,"/vaddr":6442828976,"@id":"K32GetModuleInformation"}
 {"/procedure_size":52,"/rva":1064560,"/size":52,"/vaddr":6443515504,"@id":"LookupAccountSidW"}
 {"/procedure_size":6,"/rva":537584,"/size":6,"/vaddr":6442988528,"@id":"LsarLookupSids"}
@@ -221,4 +221,4 @@
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetSessionPublicKeyParameters"}
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaHasInternalDevkitCapabilityCert"}
 {"/rva":1951520,"/size":0,"/vaddr":6444402464,"@id":"sMonDecimalSep_buffer"}
-{"/rva":2446296,"/size":0,"/vaddr":6444897240,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":2446360,"/size":0,"/vaddr":6444897304,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-1_NULL_THUNK_DATA_DLB"}

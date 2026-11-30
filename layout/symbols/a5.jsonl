@@ -1,5 +1,5 @@
-{"/rva":2353896,"/size":0,"/vaddr":6444804840,"@id":"??_C@_05DIFABGND@com7?4@"}
-{"/rva":2353944,"/size":0,"/vaddr":6444804888,"@id":"??_C@_05EOBACBJ@lpt4?4@"}
+{"/rva":2353880,"/size":0,"/vaddr":6444804824,"@id":"??_C@_05DIFABGND@com7?4@"}
+{"/rva":2353928,"/size":0,"/vaddr":6444804872,"@id":"??_C@_05EOBACBJ@lpt4?4@"}
 {"/rva":2156336,"/size":0,"/vaddr":6444607280,"@id":"??_C@_07FNOFLADD@DsBindW@"}
 {"/rva":2066360,"/size":0,"/vaddr":6444517304,"@id":"??_C@_0BA@BALCLKAL@EdpGetIsManaged@"}
 {"/rva":1870432,"/size":0,"/vaddr":6444321376,"@id":"??_C@_0BA@DNJFKPGN@NtGdiSetMetaRgn@"}
@@ -47,7 +47,7 @@
 {"/rva":1811512,"/size":0,"/vaddr":6444262456,"@id":"??_C@_0BL@MICGKPGJ@SetPrivateObjectSecurityEx@"}
 {"/rva":1881672,"/size":0,"/vaddr":6444332616,"@id":"??_C@_0BL@PGAJLCMF@RegisterApplicationRestart@"}
 {"/rva":2277288,"/size":0,"/vaddr":6444728232,"@id":"??_C@_0BM@OILCLAEA@VpnClientPluginManifestFind@"}
-{"/rva":2359752,"/size":0,"/vaddr":6444810696,"@id":"??_C@_0BM@PBPNPNOH@WER?1CrashAPI?3?$CFu?3?5ERROR?5OOM?6@"}
+{"/rva":2360016,"/size":0,"/vaddr":6444810960,"@id":"??_C@_0BM@PBPNPNOH@WER?1CrashAPI?3?$CFu?3?5ERROR?5OOM?6@"}
 {"/rva":2190408,"/size":0,"/vaddr":6444641352,"@id":"??_C@_0BN@EAKMPGFD@RegIsSrcAcceptingConnections@"}
 {"/rva":2119616,"/size":0,"/vaddr":6444570560,"@id":"??_C@_0BN@KILPIHFI@LsaIGetSupplementalTokenInfo@"}
 {"/rva":2056280,"/size":0,"/vaddr":6444507224,"@id":"??_C@_0BN@MPFAPIDP@DriverPackageGetVersionInfoW@"}

@@ -62,7 +62,7 @@
 {"/rva":1958864,"/size":0,"/vaddr":6444409808,"@id":"??_C@_0CC@MONBBILF@ext?9ms?9win?9wwaext?9misc?9l1?91?90?4d@"}
 {"/rva":2136536,"/size":0,"/vaddr":6444587480,"@id":"??_C@_0CD@IBGODCHN@MprAdminInterfaceClearStatistic@"}
 {"/rva":2142904,"/size":0,"/vaddr":6444593848,"@id":"??_C@_0CD@PDPFDCDF@SslIncrementProviderReferenceCo@"}
-{"/rva":2358760,"/size":0,"/vaddr":6444809704,"@id":"??_C@_0CF@ILCOPMBJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
+{"/rva":2358720,"/size":0,"/vaddr":6444809664,"@id":"??_C@_0CF@ILCOPMBJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
 {"/rva":1959600,"/size":0,"/vaddr":6444410544,"@id":"??_C@_0CH@GJOKKLPD@ext?9ms?9win?9wevtapi?9eventlog?9l1?9@"}
 {"/rva":1963520,"/size":0,"/vaddr":6444414464,"@id":"??_C@_0CI@LMCFKAKP@ext?9ms?9win?9security?9vaultcli?9l1@"}
 {"/rva":1979296,"/size":0,"/vaddr":6444430240,"@id":"??_C@_0CJ@GMJAABMF@ext?9ms?9win?9coreui?9navshutdown?9l@"}
@@ -85,8 +85,8 @@
 {"/rva":12236,"/size":160,"/vaddr":6442463180,"@id":"?EtwLogEvent@Internal@ARI@@YAXAEBU_EVENT_DESCRIPTOR@@KPEAU_EVENT_DATA_DESCRIPTOR@@@Z"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"?FlushUrlmonZonesCache@@YAXXZ"}
 {"/rva":933704,"/size":56,"/vaddr":6443384648,"@id":"?StringEqualsIgnoreCase@ReservedForLocalUse@@YA_NPEBD_K01@Z"}
-{"/rva":2544412,"/size":0,"/vaddr":6444995356,"@id":"?g_dwUCFlags@@3KA"}
-{"/rva":2547592,"/size":0,"/vaddr":6444998536,"@id":"?g_wil_details_apiSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
+{"/rva":2544380,"/size":0,"/vaddr":6444995324,"@id":"?g_dwUCFlags@@3KA"}
+{"/rva":2547528,"/size":0,"/vaddr":6444998472,"@id":"?g_wil_details_apiSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
 {"/rva":396236,"/size":0,"/vaddr":6442847180,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z"}
 {"/rva":30896,"/size":160,"/vaddr":6442481840,"@id":"AppContainerLookupDisplayNameMrtReference"}
 {"/rva":1925280,"/size":0,"/vaddr":6444376224,"@id":"AppModelDynamicPropertiesInvalid"}
@@ -249,8 +249,8 @@
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_winrt_storage_l1_2_2_GrantWorkingDirectoryAccess_FullTrustCaller_ForPackage"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetXboxLiveTitleId"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtGetCloudSettingBlockCrossPlatform"}
-{"/rva":2545040,"/size":0,"/vaddr":6444995984,"@id":"hCustomLocaleKey"}
+{"/rva":2545008,"/size":0,"/vaddr":6444995952,"@id":"hCustomLocaleKey"}
 {"/procedure_size":6,"/rva":541360,"/size":6,"/vaddr":6442992304,"@id":"mciSendCommandW"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"mixerGetNumDevs"}
 {"/procedure_size":29,"/rva":1065504,"/size":29,"/vaddr":6443516448,"@id":"recv"}
-{"/rva":2446264,"/size":0,"/vaddr":6444897208,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2446328,"/size":0,"/vaddr":6444897272,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLB"}

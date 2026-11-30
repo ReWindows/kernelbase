@@ -72,7 +72,7 @@
 {"/rva":2179040,"/size":0,"/vaddr":6444629984,"@id":"??_C@_0CN@CKLJEDJF@PolicyManagerTranslationProxy_S@"}
 {"/rva":1963016,"/size":0,"/vaddr":6444413960,"@id":"??_C@_0DA@IDAMPCIL@ext?9ms?9win?9sensors?9utilities?9pr@"}
 {"/rva":1823024,"/size":0,"/vaddr":6444273968,"@id":"??_C@_0DC@BOACCICO@DeregisterOnBeforeHostRunningIn@"}
-{"/rva":2362352,"/size":0,"/vaddr":6444813296,"@id":"??_C@_0EG@BHOBEKDL@WER?1CrashAPI?3?$CFu?3?5TRACE?5Faulting@"}
+{"/rva":2362208,"/size":0,"/vaddr":6444813152,"@id":"??_C@_0EG@BHOBEKDL@WER?1CrashAPI?3?$CFu?3?5TRACE?5Faulting@"}
 {"/rva":2324568,"/size":0,"/vaddr":6444775512,"@id":"??_C@_0L@JMEHOADM@EventWrite@"}
 {"/rva":1956704,"/size":0,"/vaddr":6444407648,"@id":"??_C@_0L@JOFDMDGN@msls31?4dll@"}
 {"/rva":2070528,"/size":0,"/vaddr":6444521472,"@id":"??_C@_0M@DCIOAMGN@JetReadFile@"}
@@ -120,7 +120,7 @@
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"GetPropW"}
 {"/rva":134848,"/size":120,"/vaddr":6442585792,"@id":"GetUserDefaultLocaleName"}
 {"/rva":889264,"/size":0,"/vaddr":6443340208,"@id":"GetWsChangesEx"}
-{"/rva":2484564,"/size":0,"/vaddr":6444935508,"@id":"HeapAlloc"}
+{"/rva":2484628,"/size":0,"/vaddr":6444935572,"@id":"HeapAlloc"}
 {"/procedure_size":6,"/rva":538080,"/size":6,"/vaddr":6442989024,"@id":"HidP_GetUsagesEx"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"IECompatLogFileUploadNoPath"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"IERegisterXMLNS"}

@@ -1,4 +1,4 @@
-{"/rva":2355140,"/size":0,"/vaddr":6444806084,"@id":"??_C@_06JMECPHFD@len?5?$CFu@"}
+{"/rva":2355124,"/size":0,"/vaddr":6444806068,"@id":"??_C@_06JMECPHFD@len?5?$CFu@"}
 {"/rva":2076328,"/size":0,"/vaddr":6444527272,"@id":"??_C@_07MPGINKPP@EdpFree@"}
 {"/rva":1872592,"/size":0,"/vaddr":6444323536,"@id":"??_C@_09KMOAAHFL@SetRelAbs@"}
 {"/rva":1873808,"/size":0,"/vaddr":6444324752,"@id":"??_C@_0BA@DMLEGLCO@PlayEnhMetaFile@"}
@@ -85,7 +85,7 @@
 {"/rva":584028,"/size":104,"/vaddr":6443034972,"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_Servicing_2008c_27529029@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"}
 {"/rva":145968,"/size":0,"/vaddr":6442596912,"@id":"?OpenIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?TpmGetPhysicalPresenceConfirmationStatus@@YAJIPEAI@Z"}
-{"/rva":2539272,"/size":0,"/vaddr":6444990216,"@id":"BaseDataFileHandleTableElementCount"}
+{"/rva":2539296,"/size":0,"/vaddr":6444990240,"@id":"BaseDataFileHandleTableElementCount"}
 {"/rva":215264,"/size":288,"/vaddr":6442666208,"@id":"BaseRegGetUserPrefixLength"}
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"CCGTeardown"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"CertCreateSelfSignCertificate"}
@@ -238,6 +238,6 @@
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_wer_reporting_l1_1_3_WerStoreQueryReportMetadataV1"}
 {"/rva":572192,"/size":0,"/vaddr":6443023136,"@id":"ext_ms_win_winrt_storage_l1_2_2_StorageItemHelpers_IsSupportedRemovablePath"}
 {"/rva":572528,"/size":0,"/vaddr":6443023472,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanConnect"}
-{"/rva":2547288,"/size":0,"/vaddr":6444998232,"@id":"g_wil_details_recordFeatureUsage"}
+{"/rva":2547224,"/size":0,"/vaddr":6444998168,"@id":"g_wil_details_recordFeatureUsage"}
 {"/procedure_size":3,"/rva":528736,"/size":3,"/vaddr":6442979680,"@id":"ldap_explode_dnW"}
 {"/procedure_size":6,"/rva":541472,"/size":6,"/vaddr":6442992416,"@id":"ldap_search_extA"}

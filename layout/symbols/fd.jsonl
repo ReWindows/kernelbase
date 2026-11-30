@@ -1,5 +1,5 @@
 {"/procedure_size":5,"/rva":582544,"/size":5,"/vaddr":6443033488,"@id":"<lambda_42ed7cb8e6cd03c5242b9a63c40e80d6>::<lambda_invoker_cdecl>"}
-{"/rva":2353688,"/size":0,"/vaddr":6444804632,"@id":"??_C@_04GGDEHIOP@com5@"}
+{"/rva":2353704,"/size":0,"/vaddr":6444804648,"@id":"??_C@_04GGDEHIOP@com5@"}
 {"/rva":1871672,"/size":0,"/vaddr":6444322616,"@id":"??_C@_09MBPLDIJI@RoundRect@"}
 {"/rva":2093672,"/size":0,"/vaddr":6444544616,"@id":"??_C@_09PKIHALAB@StartPage@"}
 {"/rva":1892752,"/size":0,"/vaddr":6444343696,"@id":"??_C@_0BA@BNHCCEIK@GetClassInfoExA@"}
@@ -123,7 +123,7 @@
 {"/rva":486272,"/size":32,"/vaddr":6442937216,"@id":"GetSidLengthRequired#1"}
 {"/rva":1033328,"/size":96,"/vaddr":6443484272,"@id":"GetThreadIOPendingFlag"}
 {"/rva":537584,"/size":0,"/vaddr":6442988528,"@id":"HamGetApplicationInterruptiveUIState"}
-{"/rva":2484742,"/size":0,"/vaddr":6444935686,"@id":"HeapSize"}
+{"/rva":2484806,"/size":0,"/vaddr":6444935750,"@id":"HeapSize"}
 {"/procedure_size":3,"/rva":520192,"/size":3,"/vaddr":6442971136,"@id":"HttpPushClose"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"IStream_Write"}
 {"/procedure_size":15,"/rva":1071376,"/size":15,"/vaddr":6443522320,"@id":"IUnknown_QueryInterface_Proxy"}

@@ -77,7 +77,7 @@
 {"/rva":1972120,"/size":0,"/vaddr":6444423064,"@id":"??_C@_0CL@CJFAGKBG@ext?9ms?9win?9ntuser?9dc?9access?9ext@"}
 {"/rva":2064680,"/size":0,"/vaddr":6444515624,"@id":"??_C@_0CL@CKLEMEBD@Streams_CreateReadableStreamFro@"}
 {"/rva":2267008,"/size":0,"/vaddr":6444717952,"@id":"??_C@_0CN@DDLAJACJ@WebAuthNCtapChangeClientPinForS@"}
-{"/rva":2360752,"/size":0,"/vaddr":6444811696,"@id":"??_C@_0FF@NKEODFOC@WER?1CrashAPI?3?$CFu?3?5ERROR?5ReadProc@"}
+{"/rva":2360864,"/size":0,"/vaddr":6444811808,"@id":"??_C@_0FF@NKEODFOC@WER?1CrashAPI?3?$CFu?3?5ERROR?5ReadProc@"}
 {"/rva":1957456,"/size":0,"/vaddr":6444408400,"@id":"??_C@_0L@INGGGJMA@keymgr?4dll@"}
 {"/rva":2107392,"/size":0,"/vaddr":6444558336,"@id":"??_C@_0L@LMAOAOCI@SymUnDName@"}
 {"/rva":1865792,"/size":0,"/vaddr":6444316736,"@id":"??_C@_0N@IABJKKOD@NtGdiEndPage@"}
@@ -101,7 +101,7 @@
 {"/rva":900280,"/size":252,"/vaddr":6443351224,"@id":"?SetStateVersion@StateSpace@@QEAAJI@Z"}
 {"/rva":979972,"/size":304,"/vaddr":6443430916,"@id":"?WerpReadPebFromProcess@@YAJPEAX0KK@Z"}
 {"/rva":572256,"/size":0,"/vaddr":6443023200,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserMarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
-{"/rva":2544592,"/size":0,"/vaddr":6444995536,"@id":"?eventRegisteredHandle@Logging@@0_KA"}
+{"/rva":2544560,"/size":0,"/vaddr":6444995504,"@id":"?eventRegisteredHandle@Logging@@0_KA"}
 {"/rva":1001280,"/size":400,"/vaddr":6443452224,"@id":"AccessCheckByTypeResultListAndAuditAlarmW"}
 {"/rva":212336,"/size":704,"/vaddr":6442663280,"@id":"BaseRegGetKeySemantics"}
 {"/procedure_size":28,"/rva":1063824,"/size":28,"/vaddr":6443514768,"@id":"BthpIsTopOfServiceGroup"}

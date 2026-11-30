@@ -1,6 +1,6 @@
 {"/rva":150816,"/size":64,"/vaddr":6442601760,"@id":"??$Allocate@E@ARI@@YAPEAE_K@Z"}
 {"/rva":1731776,"/size":0,"/vaddr":6444182720,"@id":"??_7TraceLoggingProvider@wil@@6B@"}
-{"/rva":2353888,"/size":0,"/vaddr":6444804832,"@id":"??_C@_05DDAMFBOO@com8?4@"}
+{"/rva":2353904,"/size":0,"/vaddr":6444804848,"@id":"??_C@_05DDAMFBOO@com8?4@"}
 {"/rva":2347384,"/size":0,"/vaddr":6444798328,"@id":"??_C@_07BCPCOLOG@?3?3$DATA@"}
 {"/rva":2153272,"/size":0,"/vaddr":6444604216,"@id":"??_C@_09PBEHMCFC@DirUnBind@"}
 {"/rva":1804592,"/size":0,"/vaddr":6444255536,"@id":"??_C@_0BA@BOAKAJIL@mciSetYieldProc@"}
@@ -71,7 +71,7 @@
 {"/rva":1855368,"/size":0,"/vaddr":6444306312,"@id":"??_C@_0P@KDAIIEFP@XInputSetState@"}
 {"/rva":2342024,"/size":0,"/vaddr":6444792968,"@id":"??_C@_15MGHJDIMD@?$AAq?$AAr@"}
 {"/rva":2318520,"/size":0,"/vaddr":6444769464,"@id":"??_C@_19MJHBOPMJ@?$AA?4?$AAd?$AAo?$AAc@"}
-{"/rva":2364256,"/size":0,"/vaddr":6444815200,"@id":"??_C@_1BA@BFGBFLGI@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAU?$AAN?$AAC@"}
+{"/rva":2364304,"/size":0,"/vaddr":6444815248,"@id":"??_C@_1BA@BFGBFLGI@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAU?$AAN?$AAC@"}
 {"/rva":2352608,"/size":0,"/vaddr":6444803552,"@id":"??_C@_1CM@OPBBLDPB@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAa?$AAp?$AAp?$AAU?$AAr?$AAi?$AAH@"}
 {"/rva":582896,"/size":504,"/vaddr":6443033840,"@id":"?AddStateNameToList@StateChangeNotification@@CAJU_WNF_STATE_NAME@@PEAVStateSpace@@@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?CDPCreateDedupedDeviceQueryParameters@@YAJPEAPEAPEAX@Z"}
@@ -82,7 +82,7 @@
 {"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"?KerbClientFreeSupplementalCredentials@@YAXPEAPEAU_SECPKG_SUPPLEMENTAL_CRED_ARRAY@@@Z"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"?TpmCertGetHealthStatusRequestBlob@@YAJPEAEI0I0IPEAPEAEPEAIPEAG2@Z"}
 {"/rva":127324,"/size":0,"/vaddr":6442578268,"@id":"?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z"}
-{"/rva":2544608,"/size":0,"/vaddr":6444995552,"@id":"?packageId@Globals@ARI@@2PEAUPACKAGE_ID@@EA"}
+{"/rva":2544576,"/size":0,"/vaddr":6444995520,"@id":"?packageId@Globals@ARI@@2PEAUPACKAGE_ID@@EA"}
 {"/rva":988352,"/size":92,"/vaddr":6443439296,"@id":"AddConsoleAliasA"}
 {"/procedure_size":28,"/rva":1063600,"/size":28,"/vaddr":6443514544,"@id":"AuthziSourceAudit"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"AutoPilotRetrieveSettings"}
@@ -263,4 +263,4 @@
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_backup_finish"}
 {"/rva":541456,"/size":16,"/vaddr":6442992400,"@id":"sqlite3_snprintf"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"sqlite3_vtab_nochange"}
-{"/rva":2446328,"/size":0,"/vaddr":6444897272,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2446392,"/size":0,"/vaddr":6444897336,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLB"}
