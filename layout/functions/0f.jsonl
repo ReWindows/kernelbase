@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":614128,"/size":88,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1264281,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1360592,"/size":112,"@id":"AppPolicyGetCreateFileAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1449600,"/size":80,"@id":"CreateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1449664,"/size":80,"@id":"CreateThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1060688,"/size":300,"@id":"LocalFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1476368,"/size":9,"@id":"LresultFromObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1475392,"/size":16,"@id":"LsCreateLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1476432,"/size":9,"@id":"LresultFromObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1475456,"/size":16,"@id":"LsCreateLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":828144,"/size":112,"@id":"RtlStringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1276960,"/size":96,"@id":"StrCSpnIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1185360,"/size":64,"@id":"StrIsIntlEqualA"}

@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29360,"/size":84,"@id":"??1?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@IEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1061712,"/size":64,"@id":"??1?$out_param_t@V?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1117264,"/size":304,"@id":"?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1117808,"/size":304,"@id":"?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601060,"/size":32,"@id":"?GetAlternatePathForLoader@ProcessPackageGraphEntry@ARI@@QEBAPEBGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403876,"/size":60,"@id":"?Return_NtStatusMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1270912,"/size":80,"@id":"AreThereVisibleLogoffScriptsInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322032,"/size":160,"@id":"CharNextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1475984,"/size":11,"@id":"DirAddEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1476048,"/size":11,"@id":"DirAddEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649456,"/size":6656,"@id":"EnumResourceNamesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":954576,"/size":788,"@id":"GetFileVersionInfoExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706312,"/size":68,"@id":"GetNormalizedExtensionCategory"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1268220,"/size":205,"@id":"IsAppxCreateSharedLocalFolderPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1269896,"/size":280,"@id":"LoadVersionResource16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":871536,"/size":224,"@id":"LocalUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1475296,"/size":48,"@id":"MsiSetInternalUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1475360,"/size":48,"@id":"MsiSetInternalUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":934292,"/size":332,"@id":"OpenClassesRootInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":871888,"/size":304,"@id":"PathMatchSpecW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1132896,"/size":128,"@id":"SubmitIoRing"}

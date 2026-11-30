@@ -15,9 +15,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":956156,"/size":388,"@id":"IsTIFileDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1056960,"/size":152,"@id":"OpenPrivateNamespaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32688,"/size":92,"@id":"PathAppendA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1447024,"/size":80,"@id":"QueryAuxiliaryCounterFrequency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1447088,"/size":80,"@id":"QueryAuxiliaryCounterFrequency"}
 {"/cfg_edges":[],"/instructions":[],"/rva":961376,"/size":112,"@id":"RegDeleteKeyValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1479456,"/size":25,"@id":"SHBindToFolderIDListParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1479520,"/size":25,"@id":"SHBindToFolderIDListParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1399920,"/size":80,"@id":"SetIsDeveloperModeEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1277952,"/size":80,"@id":"StrSpnW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1099360,"/size":48,"@id":"WTSIsServerContainer"}

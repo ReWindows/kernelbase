@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24756,"/size":40,"@id":"?zInternalRelatedId@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0A@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0A@$04@@QEBAPEBU_GUID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":932236,"/size":408,"@id":"BasepAllocateActivationContextActivationBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18964,"/size":284,"@id":"BasepCreateLowBoxSymbolicLinks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1473152,"/size":35,"@id":"FastMimeGetFileExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1473216,"/size":35,"@id":"FastMimeGetFileExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544280,"/size":72,"@id":"GetAsciiDigit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1025992,"/size":164,"@id":"GetLocaleFileInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":804368,"/size":60,"@id":"GetSortVersionDllTableEntry"}
@@ -16,11 +16,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1102656,"/size":96,"@id":"GetUserPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":853696,"/size":64,"@id":"IsValidSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":946224,"/size":304,"@id":"NotifyRedirectedStringChange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1478640,"/size":9,"@id":"SampGetHasNeverTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1478704,"/size":9,"@id":"SampGetHasNeverTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":976224,"/size":592,"@id":"SearchPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1480816,"/size":40,"@id":"SqmGetMachineId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1480880,"/size":40,"@id":"SqmGetMachineId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":979052,"/size":100,"@id":"StringCopyWorkerA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1148848,"/size":16,"@id":"WerUnregisterMemoryBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1483776,"/size":16,"@id":"WerpRestartApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1483840,"/size":16,"@id":"WerpRestartApplication"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772048,"/size":172,"@id":"Wow64NtQueryValueKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1070112,"/size":64,"@id":"_initterm"}

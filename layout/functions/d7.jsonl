@@ -1,17 +1,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":753380,"/size":72,"@id":"??_GStateContainer@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1235340,"/size":176,"@id":"?CreateCacheMapIfNeeded@Common@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1130508,"/size":240,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxTest12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1107200,"/size":240,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxTest12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483384,"/size":44,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1342572,"/size":1092,"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608992,"/size":140,"@id":"?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1429524,"/size":40,"@id":"?ensure@?$vector_nothrow@UAggregateReport@details@tip2@@@tip2@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1429584,"/size":40,"@id":"?ensure@?$vector_nothrow@UAggregateReport@details@tip2@@@tip2@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":948128,"/size":128,"@id":"BasepTpIoCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1108544,"/size":80,"@id":"CreateThreadpoolCleanupGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1110192,"/size":80,"@id":"CreateThreadpoolCleanupGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791044,"/size":125,"@id":"DeepCopyString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":840744,"/size":104,"@id":"EnumTableGetRootState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1122192,"/size":384,"@id":"GetConstructedLanguageName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1122736,"/size":384,"@id":"GetConstructedLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":867392,"/size":48,"@id":"InitializeCriticalSectionAndSpinCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1480880,"/size":27,"@id":"TdhGetProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1481920,"/size":12,"@id":"VariantToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1480944,"/size":27,"@id":"TdhGetProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1481984,"/size":12,"@id":"VariantToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1387296,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_7dee2ddea4d448cfa07867f482954223> >::NotifyFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1246928,"/size":16,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}

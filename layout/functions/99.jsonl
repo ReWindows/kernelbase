@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1234620,"/size":292,"@id":"?ReportTestAggregateMetrics@TestInProductionTelemetry@details@tip2@@SAXPEBIPEBEPEBG0000G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1150380,"/size":116,"@id":"?Unsubscribe@StateChangeNotification@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172364,"/size":60,"@id":"?start_node@json_writer@details@tson@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1481952,"/size":33,"@id":"AcquireIAMKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1482016,"/size":33,"@id":"AcquireIAMKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1247088,"/size":16,"@id":"BaseGetConsoleReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1405312,"/size":208,"@id":"GetConsoleAliasesLengthInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541632,"/size":560,"@id":"GetPackageInfo3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1501113,"/size":32,"@id":"LocalFlags$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1501177,"/size":32,"@id":"LocalFlags$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577360,"/size":124,"@id":"OpenState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1304152,"/size":548,"@id":"SetTwoDigitYearInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":856976,"/size":96,"@id":"SwitchedCloseHandleRaiseUMException_Current"}

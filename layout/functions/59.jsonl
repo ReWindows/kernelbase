@@ -9,20 +9,20 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212908,"/size":993,"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1295556,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_RTL_SRWLOCK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":973416,"/size":32,"@id":"?top@?$stack@W4node_type@json_writer@details@tson@@@details@tson@@QEAAAEAW4node_type@json_writer@23@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1490153,"/size":32,"@id":"EnumResourceNamesInternal$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1434384,"/size":64,"@id":"FindFirstFreeAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1490217,"/size":32,"@id":"EnumResourceNamesInternal$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1434448,"/size":64,"@id":"FindFirstFreeAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1012320,"/size":848,"@id":"FindNextVolumeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578064,"/size":288,"@id":"GetCurrentPackageFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1121952,"/size":240,"@id":"GetCurrentPackageResourcesContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1122496,"/size":240,"@id":"GetCurrentPackageResourcesContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":740464,"/size":204,"@id":"GetModuleFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1016848,"/size":380,"@id":"GetSystemWow64Directory2A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330184,"/size":144,"@id":"IsValidCalendarType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1470800,"/size":32,"@id":"MappingDoAction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1470864,"/size":32,"@id":"MappingDoAction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1025180,"/size":224,"@id":"NlsProcessInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370272,"/size":704,"@id":"PathCchSkipRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1102064,"/size":48,"@id":"SetTokenInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":841524,"/size":44,"@id":"StateObjectListAdd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1485152,"/size":16,"@id":"WSCGetApplicationCategory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1485216,"/size":16,"@id":"WSCGetApplicationCategory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1133648,"/size":59,"@id":"`anonymous namespace'::VerifyValidIoRingHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1479232,"/size":12,"@id":"ualstrcpynW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1479296,"/size":12,"@id":"ualstrcpynW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1387232,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_28e683806926aca7c771c655bc4f5685> >::NotifyFailure"}

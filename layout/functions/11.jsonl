@@ -6,13 +6,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1294336,"/size":24,"@id":"?WilApiImpl_RecordFeatureError@details@wil@@YAXIPEBUFEATURE_ERROR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1374496,"/size":512,"@id":"AppXGetApplicationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1058080,"/size":16,"@id":"CreateFileDowngrade_Win7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1468272,"/size":39,"@id":"DbgPrintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1468336,"/size":39,"@id":"DbgPrintf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1137280,"/size":304,"@id":"DeriveCapabilitySidsFromName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391696,"/size":128,"@id":"GetStagedPackageOrigin"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281200,"/size":368,"@id":"GlobalFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1478032,"/size":11,"@id":"I_RpcFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1478096,"/size":11,"@id":"I_RpcFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1185664,"/size":168,"@id":"LoadPackagedLibrary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":804928,"/size":448,"@id":"MapViewOfFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1479552,"/size":13,"@id":"SHGetDriveMedia"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1441376,"/size":64,"@id":"TerminateEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1479616,"/size":13,"@id":"SHGetDriveMedia"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1441440,"/size":64,"@id":"TerminateEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1258232,"/size":18,"@id":"__imp_load_RefreshPolicyInternalWorker"}

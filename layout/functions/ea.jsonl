@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":772220,"/size":668,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385160,"/size":184,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":960640,"/size":224,"@id":"BaseRegQueryMultipleValues2Old"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1442368,"/size":624,"@id":"GetCommConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1442432,"/size":624,"@id":"GetCommConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1212144,"/size":928,"@id":"GetPackageApplicationProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1491776,"/size":42,"@id":"GetQueuedCompletionStatusEx$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1477856,"/size":46,"@id":"K32GetModuleBaseNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1491840,"/size":42,"@id":"GetQueuedCompletionStatusEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1477920,"/size":46,"@id":"K32GetModuleBaseNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":980476,"/size":548,"@id":"RtlStringCbPrintfExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1041984,"/size":320,"@id":"SetProcessValidCallTargets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":825804,"/size":75,"@id":"StringCopyWorkerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1470416,"/size":48,"@id":"UiaOnGetObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1470480,"/size":48,"@id":"UiaOnGetObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1287616,"/size":208,"@id":"UrlGetLocationA"}

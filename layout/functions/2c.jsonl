@@ -10,13 +10,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1137136,"/size":144,"@id":"GetUILanguageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":964432,"/size":144,"@id":"IsDeveloperModePolicyApplied"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1320208,"/size":128,"@id":"IsValidNLSVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1124960,"/size":64,"@id":"IsWow64GuestMachineSupported"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1491056,"/size":32,"@id":"LocalReAlloc$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1125504,"/size":64,"@id":"IsWow64GuestMachineSupported"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1491120,"/size":32,"@id":"LocalReAlloc$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1183728,"/size":112,"@id":"PssWalkMarkerCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1251920,"/size":80,"@id":"RemoveDirectoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1283712,"/size":16,"@id":"SHRegDeleteUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615728,"/size":192,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472228,"/size":252,"@id":"ValStateInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499936,"/size":896,"@id":"WriteProcessMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1472800,"/size":32,"@id":"uregex_find"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1472864,"/size":32,"@id":"uregex_find"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616132,"/size":92,"@id":"wil_details_InitializeFeatureStagingUsageReporting"}

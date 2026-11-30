@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1023840,"/size":96,"@id":"GetSystemPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371104,"/size":928,"@id":"PathCchRemoveFileSpec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824016,"/size":48,"@id":"PathMatchSpecExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1476496,"/size":8,"@id":"SHAnsiToUnicodeCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1476560,"/size":8,"@id":"SHAnsiToUnicodeCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1326224,"/size":144,"@id":"SHTruncateString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1455264,"/size":288,"@id":"SetComputerNameEx2W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1455328,"/size":288,"@id":"SetComputerNameEx2W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1324128,"/size":32,"@id":"_exit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1263552,"/size":32,"@id":"api_ms_win_shell_shellfolders_l1_1_0_PathCleanupSpec"}

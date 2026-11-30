@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1376048,"/size":128,"@id":"?GenericMapCaseInsensitiveCompare@Common@@YA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212828,"/size":80,"@id":"?LogReadSettingStart@Logging@@SAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618068,"/size":296,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1121424,"/size":528,"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1121968,"/size":528,"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453568,"/size":336,"@id":"BaseRegGetUserAndMachineClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745648,"/size":432,"@id":"CommandLineToArgvW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1235928,"/size":344,"@id":"GetCodePageDLLPathName"}
@@ -15,13 +15,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":685792,"/size":224,"@id":"PerfSetCounterRefValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1205312,"/size":64,"@id":"QueryOptionalDelayLoadedAPI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410384,"/size":1520,"@id":"RegNotifyChangeKeyValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1480208,"/size":35,"@id":"SHRegGetBoolUSValueW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1468672,"/size":32,"@id":"StgConvertVariantToProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1480272,"/size":35,"@id":"SHRegGetBoolUSValueW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1468736,"/size":32,"@id":"StgConvertVariantToProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852192,"/size":176,"@id":"StringCchCopyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":776080,"/size":96,"@id":"StringVPrintfWorkerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733824,"/size":192,"@id":"UnmapViewOfFile2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505168,"/size":208,"@id":"UrlCreateFromPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1488169,"/size":27,"@id":"WerpUnregisterMemoryBlock$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1488233,"/size":27,"@id":"WerpUnregisterMemoryBlock$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1255102,"/size":18,"@id":"__imp_load_BaseRegDeleteValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1255475,"/size":18,"@id":"__imp_load_BaseRegSetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1267034,"/size":18,"@id":"__imp_load_NpGetUserName"}

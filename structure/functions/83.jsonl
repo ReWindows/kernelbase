@@ -5,7 +5,6 @@
 {"@id":"BasepSetProcessPriorities","symbol_ids":["BasepSetProcessPriorities"]}
 {"@id":"CharUpperBuffW","symbol_ids":["CharUpperBuffW"]}
 {"@id":"CreateDUIWrapper","symbol_ids":["CreateDUIWrapper","GetThemeHandle","HStrDup","HrSysAllocString"]}
-{"@id":"DnsGetZtTrustedCa","symbol_ids":["DnsGetZtTrustedCa","DnsSetZtSettings","DnsSetZtTrustedCa","LocalOpenDynData","RegLoadMUIStringA","SfpDeleteCatalog","SfpInstallCatalog"]}
 {"@id":"Feature_RestrictKernelAddressLeaks__private_IsEnabledDeviceUsage","symbol_ids":["Feature_RestrictKernelAddressLeaks__private_IsEnabledDeviceUsage"]}
 {"@id":"GetApplicationUserModelId","symbol_ids":["GetApplicationUserModelId"]}
 {"@id":"GetCurrencyFormatW","symbol_ids":["GetCurrencyFormatW"]}

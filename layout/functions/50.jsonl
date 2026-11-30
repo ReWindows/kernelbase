@@ -5,14 +5,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1390528,"/size":472,"@id":"?GetMatchingAppExecutionAliasIfPresent@PackagedCreateProcess@@CAJPEBGAEBU_FILE_ID_INFO@@00_N00AEBVPackage_NoThrow@Entity@Cache@StateRepository@@AEAVManager_NoThrow@56@PEAVExtendedPackagedAppContext@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369428,"/size":428,"@id":"?GetMatchingAppUserModelIdIfPresent@PackagedCreateProcess@@CAJPEBGAEBVPackage_NoThrow@Entity@Cache@StateRepository@@_JAEAVManager_NoThrow@45@PEAVExtendedPackagedAppContext@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218000,"/size":608,"@id":"?ValidateSettingNode@StateAtom@@AEBAJPEAUStateAtomSetting@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1493177,"/size":331,"@id":"BasepCopyEncryptionIfNeeded$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1493241,"/size":331,"@id":"BasepCopyEncryptionIfNeeded$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365584,"/size":200,"@id":"CharPrevW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553376,"/size":128,"@id":"EnumCalendarInfoExEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":804544,"/size":112,"@id":"GetExitCodeThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1471248,"/size":7,"@id":"MsiDatabaseIsTablePersistentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1471312,"/size":7,"@id":"MsiDatabaseIsTablePersistentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":677272,"/size":280,"@id":"PerfpFindQueryItemInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693648,"/size":640,"@id":"PerfpRegisterCounterSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1477920,"/size":12,"@id":"RasGetErrorStringEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1477984,"/size":12,"@id":"RasGetErrorStringEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1329184,"/size":160,"@id":"SHRegSetUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834976,"/size":96,"@id":"SetThreadToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320608,"/size":228,"@id":"StrStrIA"}

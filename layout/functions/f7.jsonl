@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":137092,"/size":102,"@id":"??$FailTests@VProcessTestManager@details@tip2@@@details@tip2@@YAXAEAVProcessTestManager@01@W4TestKnownFailureReason@@AEBV?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1385396,"/size":436,"@id":"?CreateMappingsRegistryKey@AppContainerRegistration@@CAJPEBU_GUID@@AEAVRegistryKey@Common@@PEBGPEAXPEAV34@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162852,"/size":60,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1460304,"/size":16,"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1460368,"/size":16,"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":876920,"/size":3384,"@id":"BasepConvertMitigationPolicyFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1276416,"/size":224,"@id":"CheckAllowDecryptedRemoteDestinationPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391168,"/size":72,"@id":"GetCurrentPackageInfo2"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":465488,"/size":152,"@id":"QueryStateContainerItemInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463616,"/size":1296,"@id":"RegEnumValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1048668,"/size":124,"@id":"RtlStringCbPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1495680,"/size":32,"@id":"SizeofResource$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1476576,"/size":19,"@id":"VarNeg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1483584,"/size":12,"@id":"WebQueryHttpResponseStatusCode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1495744,"/size":32,"@id":"SizeofResource$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1476640,"/size":19,"@id":"VarNeg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1483648,"/size":12,"@id":"WebQueryHttpResponseStatusCode"}

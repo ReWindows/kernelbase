@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1017228,"/size":372,"@id":"GetNTFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603648,"/size":272,"@id":"GetPackageId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":723912,"/size":312,"@id":"PsspThunkWin32Nt_PROCESS_INFORMATION"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1125024,"/size":16,"@id":"RegKrnGetTermsrvRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1125568,"/size":16,"@id":"RegKrnGetTermsrvRegistryExtensionFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416528,"/size":1024,"@id":"RegQueryValueExW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1326128,"/size":96,"@id":"SHExpandEnvironmentStringsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704736,"/size":704,"@id":"SetExtensionProperty"}

@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":937296,"/size":192,"@id":"?Open@Context_NoThrow@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@23@PEBGW4SRCacheFlags@@AEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509712,"/size":1216,"@id":"?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1262608,"/size":32,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_ActivateAudioPolicyManagerExtension@@YAJPEAUIAudioPolicyManager@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1436256,"/size":48,"@id":"AllocateUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1436320,"/size":48,"@id":"AllocateUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":953376,"/size":428,"@id":"BaseRegGetKeySecurityOldInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365252,"/size":24,"@id":"DBL_BSLASH"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1474304,"/size":15,"@id":"DsEnumerateDomainTrustsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1474368,"/size":15,"@id":"DsEnumerateDomainTrustsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463104,"/size":224,"@id":"EnumerateStateContainerItems"}
 {"/cfg_edges":[],"/instructions":[],"/rva":942896,"/size":192,"@id":"FileTimeToLocalFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1405680,"/size":32,"@id":"GetConsoleTitleA"}
@@ -19,7 +19,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1338544,"/size":208,"@id":"GetStateSettingsFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1302832,"/size":80,"@id":"NlsCheckPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1076416,"/size":12,"@id":"PathCchCanonicalizeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1117696,"/size":112,"@id":"QuirkIsEnabledForPackage3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1118240,"/size":112,"@id":"QuirkIsEnabledForPackage3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1205840,"/size":92,"@id":"ReadConsoleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1007740,"/size":128,"@id":"RtlStringCchCopyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1408080,"/size":112,"@id":"SetConsoleActiveScreenBuffer"}
@@ -27,6 +27,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1304700,"/size":108,"@id":"SetUserInfoWord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1066416,"/size":60,"@id":"SuspendThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1195232,"/size":16,"@id":"UnsubscribeFeatureUsageFlush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1450576,"/size":48,"@id":"Wow64SetThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1450640,"/size":48,"@id":"Wow64SetThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1258340,"/size":18,"@id":"__imp_load_IsSyncForegroundPolicyRefreshWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1264224,"/size":32,"@id":"ext_ms_win_wer_xbox_l1_2_0_XerShouldWerManageRootDirectory"}

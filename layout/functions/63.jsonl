@@ -4,12 +4,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1193948,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_EnsureCorrectInboxAppVersionIsRegistered@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1396936,"/size":128,"@id":"?SetCategory@ExtendedPackagedAppContext@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1172112,"/size":68,"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1479888,"/size":26,"@id":"AssocGetPerceivedType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1490327,"/size":32,"@id":"BaseDllMapResourceIdW$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1479952,"/size":26,"@id":"AssocGetPerceivedType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1490391,"/size":32,"@id":"BaseDllMapResourceIdW$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":866456,"/size":216,"@id":"BasepUnicodeToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":936416,"/size":144,"@id":"CharLowerBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93872,"/size":3916,"@id":"CompareStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1116896,"/size":168,"@id":"DeleteStateContainer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1117440,"/size":168,"@id":"DeleteStateContainer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1307492,"/size":272,"@id":"FoldLigatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1214336,"/size":208,"@id":"GetConsoleProcessList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1250644,"/size":204,"@id":"GetConsoleTitleInternal2"}
@@ -21,8 +21,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":822784,"/size":208,"@id":"OpenEventA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":974704,"/size":80,"@id":"PssWalkMarkerSeek"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437328,"/size":800,"@id":"RegSetValueExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1473440,"/size":50,"@id":"SymGetModuleInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1486147,"/size":12,"@id":"__chkstk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1473504,"/size":50,"@id":"SymGetModuleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1486211,"/size":12,"@id":"__chkstk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1256625,"/size":18,"@id":"__imp_load_GetDateFormatAWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1257272,"/size":20,"@id":"__imp_load_QuirkIsEnabledForPackage4Worker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":951296,"/size":160,"@id":"wil_details_RecordFeatureUsageReportingUm"}
