@@ -15,3 +15,4 @@
 {"@id":"VerpCheckBlock32","symbol_ids":["VerpCheckBlock32"]}
 {"@id":"glCheckFramebufferStatus","symbol_ids":["glCheckFramebufferStatus"]}
 {"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect","symbol_ids":["wil_details_FeatureReporting_ReportUsageToServiceDirect"]}
+{"@id":"wil_details_MapReportingKind","symbol_ids":["wil_details_MapReportingKind"]}

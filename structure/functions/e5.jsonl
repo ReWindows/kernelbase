@@ -14,3 +14,4 @@
 {"@id":"ReadConsoleInputExW","symbol_ids":["ReadConsoleInputExW"]}
 {"@id":"SetLastError","symbol_ids":["SetLastError"]}
 {"@id":"exit","symbol_ids":["exit"]}
+{"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification","symbol_ids":["wil_details_RtlRegisterFeatureConfigurationChangeNotification"]}

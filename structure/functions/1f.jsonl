@@ -13,3 +13,4 @@
 {"@id":"RegCloseKey","symbol_ids":["RegCloseKey"]}
 {"@id":"WriteConsoleOutputInternal","symbol_ids":["WriteConsoleOutputInternal"]}
 {"@id":"ubrk_open","symbol_ids":["ubrk_open","ubrk_openBinaryRules","ucal_getWindowsTimeZoneID","ucal_open","ureldatefmt_open"]}
+{"@id":"wil_QueryFeatureState","symbol_ids":["wil_QueryFeatureState"]}

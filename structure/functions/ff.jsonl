@@ -9,3 +9,4 @@
 {"@id":"GetMappedFileNameW","symbol_ids":["GetMappedFileNameW","K32GetMappedFileNameW"]}
 {"@id":"PathAllocCombine","symbol_ids":["PathAllocCombine"]}
 {"@id":"ULongLongMult","symbol_ids":["ULongLongMult"]}
+{"@id":"wil_details_StagingConfig_FireNotification","symbol_ids":["wil_details_StagingConfig_FireNotification"]}

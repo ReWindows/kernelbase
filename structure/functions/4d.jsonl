@@ -13,3 +13,4 @@
 {"@id":"__imp_load_LeaveCriticalPolicySectionInternalWorker","symbol_ids":["__imp_load_LeaveCriticalPolicySectionInternalWorker"]}
 {"@id":"__imp_load_PerfRegSetValue","symbol_ids":["__imp_load_PerfRegSetValue"]}
 {"@id":"eglGetError","symbol_ids":["eglGetError"]}
+{"@id":"wil_UninitializeFeatureStaging","symbol_ids":["wil_UninitializeFeatureStaging"]}

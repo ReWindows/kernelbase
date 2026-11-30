@@ -20,3 +20,4 @@
 {"@id":"StrCmpW","symbol_ids":["StrCmpW"]}
 {"@id":"WTSEnumerateProcessesA","symbol_ids":["WTSEnumerateProcessesA","WTSEnumerateProcessesW","WTSEnumerateSessionsA"]}
 {"@id":"__imp_load_EfsClientQueryProtectors","symbol_ids":["__imp_load_EfsClientQueryProtectors"]}
+{"@id":"wil_details_StagingConfig_Free","symbol_ids":["wil_details_StagingConfig_Free"]}

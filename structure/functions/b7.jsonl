@@ -15,3 +15,4 @@
 {"@id":"_PrivCopyOffloadStatus","symbol_ids":["_PrivCopyOffloadStatus"]}
 {"@id":"__imp_load_MIDL_user_free_Ext","symbol_ids":["__imp_load_MIDL_user_free_Ext"]}
 {"@id":"__imp_load_TermsrvGetWindowsDirectoryA","symbol_ids":["__imp_load_TermsrvGetWindowsDirectoryA"]}
+{"@id":"wil_StagingConfig_RecordFeatureUsage","symbol_ids":["wil_StagingConfig_RecordFeatureUsage"]}
