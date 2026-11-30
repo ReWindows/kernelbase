@@ -5504,8 +5504,8 @@ extern "C" {
 // Export: __chkstk (ABI unverified)
 // Export: __misaligned_access (ABI unverified)
 // Export: _local_unwind (ABI unverified)
-// Export: __argc (ABI unverified)
 // Export: __wargv (ABI unverified)
+// Export: __argc (ABI unverified)
 
 #ifdef __cplusplus
 } // extern "C"
