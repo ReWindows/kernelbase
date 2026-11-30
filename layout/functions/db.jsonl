@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1278716,"/size":28,"@id":"??0?$vector@IV?$allocator@I@utl@@@utl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1270408,"/size":284,"@id":"?ReportFeatureToggleUsage@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GAEBUWilFailureCodeLocation@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1277228,"/size":28,"@id":"??0?$vector@IV?$allocator@I@utl@@@utl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1269288,"/size":284,"@id":"?ReportFeatureToggleUsage@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GAEBUWilFailureCodeLocation@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596860,"/size":348,"@id":"?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633760,"/size":15,"@id":"GdipGetCompositingMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633088,"/size":15,"@id":"GdipGetCompositingMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":843584,"/size":2028,"@id":"GetComputerNameExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1033936,"/size":240,"@id":"GetRegistryValueWithFallbackW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1651488,"/size":32,"@id":"GetVolumeInformationByHandleW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033040,"/size":240,"@id":"GetRegistryValueWithFallbackW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650816,"/size":32,"@id":"GetVolumeInformationByHandleW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638028,"/size":120,"@id":"McTemplateU0qq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1308528,"/size":176,"@id":"PathSearchAndQualifyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1657952,"/size":64,"@id":"PeekNamedPipe$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1307040,"/size":176,"@id":"PathSearchAndQualifyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1657280,"/size":64,"@id":"PeekNamedPipe$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":929312,"/size":64,"@id":"PulseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1251664,"/size":64,"@id":"QuirkIsEnabled2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1243856,"/size":80,"@id":"RefreshPolicyExInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1251488,"/size":64,"@id":"QuirkIsEnabled2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1243680,"/size":80,"@id":"RefreshPolicyExInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649568,"/size":1392,"@id":"RetrieveTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1638144,"/size":5,"@id":"SampGetLoopbackObjectClassId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1642976,"/size":7,"@id":"ShapingCreateFontCacheData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1646864,"/size":10,"@id":"WMIsContentProtected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1097188,"/size":91,"@id":"`anonymous namespace'::CallUnbrokered<<lambda_e9a94c9576924eee4859b4e3461a257c> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1637472,"/size":5,"@id":"SampGetLoopbackObjectClassId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1642304,"/size":7,"@id":"ShapingCreateFontCacheData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1646192,"/size":10,"@id":"WMIsContentProtected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1096516,"/size":91,"@id":"`anonymous namespace'::CallUnbrokered<<lambda_e9a94c9576924eee4859b4e3461a257c> >"}

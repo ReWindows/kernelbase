@@ -7,7 +7,6 @@
 {"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ","symbol_ids":["?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"]}
 {"@id":"?SetSize@ShStrA@@QEAAJK@Z","symbol_ids":["?SetSize@ShStrA@@QEAAJK@Z"]}
 {"@id":"?VerifyPackagePublisher@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDPEAW4PackagePublisherNamespace@@@Z","symbol_ids":["?VerifyPackagePublisher@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDPEAW4PackagePublisherNamespace@@@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AddPreRegisterInfoToRegistryAndReportFromAddDependencyToProcessPackageGraph@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AddPreRegisterInfoToRegistryAndReportFromAddDependencyToProcessPackageGraph@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?reset@?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@QEAAXPEAUSRCacheManager@@@Z","symbol_ids":["?reset@?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@QEAAXPEAUSRCacheManager@@@Z"]}
 {"@id":"BasepUpdateProcessParametersField","symbol_ids":["BasepUpdateProcessParametersField"]}
 {"@id":"CloseStateContainer","symbol_ids":["CloseStateContainer"]}

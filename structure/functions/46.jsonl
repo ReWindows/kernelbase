@@ -11,7 +11,6 @@
 {"@id":"?Open@ApplicationUser_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z","symbol_ids":["?Open@ApplicationUser_NoThrow@Entity@Cache@StateRepository@@CAJAEAVManager_NoThrow@34@_JAEAVContext_NoThrow@34@AEA_N@Z"]}
 {"@id":"?RecordException@details@wil@@YAHJ@Z","symbol_ids":["?RecordException@details@wil@@YAHJ@Z"]}
 {"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z","symbol_ids":["?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"AppPolicyGetProcessTerminationMethod","symbol_ids":["AppPolicyGetProcessTerminationMethod"]}
 {"@id":"DsUnBindW","symbol_ids":["DsUnBindW"]}
 {"@id":"EnumSystemFirmwareTables","symbol_ids":["EnumSystemFirmwareTables"]}

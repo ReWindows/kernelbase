@@ -3,7 +3,6 @@
 {"@id":"?DrawGadgetTree@@YAHPEAUHGADGET__@@PEAUHDC__@@PEBUtagRECT@@I@Z","symbol_ids":["?DrawGadgetTree@@YAHPEAUHGADGET__@@PEAUHDC__@@PEBUtagRECT@@I@Z"]}
 {"@id":"?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ","symbol_ids":["?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ","StateEnumerator<AtomSettingsItemFetcher>::EnumerateNextItem"]}
 {"@id":"?LastLiveSegment@@YAPEAGPEAGKH@Z","symbol_ids":["?LastLiveSegment@@YAPEAGPEAGKH@Z"]}
-{"@id":"Feature_Servicing_UseEnvironmentVariableForSystemTempPath__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_UseEnvironmentVariableForSystemTempPath__private_IsEnabledFallback"]}
 {"@id":"GetLastError","symbol_ids":["GetLastError"]}
 {"@id":"GetSafeClsidOrAlternateClsid","symbol_ids":["GetSafeClsidOrAlternateClsid"]}
 {"@id":"IsoPrefixBrowserAppQualifierToName","symbol_ids":["IsoPrefixBrowserAppQualifierToName"]}
