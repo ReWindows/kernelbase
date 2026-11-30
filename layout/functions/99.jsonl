@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":240308,"/size":362,"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30812,"/size":53,"@id":"?Unsubscribe@StateChangeNotification@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":969568,"/size":26,"@id":"AcquireIAMKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805056,"/size":8,"@id":"BaseGetConsoleReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969552,"/size":26,"@id":"AcquireIAMKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805040,"/size":8,"@id":"BaseGetConsoleReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426048,"/size":128,"@id":"OpenState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762720,"/size":1712,"@id":"SetTwoDigitYearInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762704,"/size":1712,"@id":"SetTwoDigitYearInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428624,"/size":48,"@id":"SwitchedCloseHandleRaiseUMException_Current"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376464,"/size":160,"@id":"TlsSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":936816,"/size":304,"@id":"WaitCommEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542666,"/size":12,"@id":"__imp_load_BaseReadAppCompatDataForProcessWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546275,"/size":12,"@id":"__imp_load_EfsClientEncryptFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936800,"/size":304,"@id":"WaitCommEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542698,"/size":12,"@id":"__imp_load_BaseReadAppCompatDataForProcessWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546307,"/size":12,"@id":"__imp_load_EfsClientEncryptFileEx"}
