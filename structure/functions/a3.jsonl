@@ -1,5 +1,4 @@
 {"@id":"<lambda_f947657dc610234bf10fda1c76359a04>::operator()","symbol_ids":["<lambda_f947657dc610234bf10fda1c76359a04>::operator()"]}
-{"@id":"??$InitGlobalWithStorage@VShutdownTestReporter@details@tip@@$$V@details@wil@@YAXW4WilInitializeCommand@1@PEAXAEAPEAVShutdownTestReporter@0tip@@@Z","symbol_ids":["??$InitGlobalWithStorage@VShutdownTestReporter@details@tip@@$$V@details@wil@@YAXW4WilInitializeCommand@1@PEAXAEAPEAVShutdownTestReporter@0tip@@@Z"]}
 {"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z","symbol_ids":["?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"]}
 {"@id":"?Reset@ShStrW@@QEAAXXZ","symbol_ids":["?Reset@ShStrW@@QEAAXXZ"]}
 {"@id":"AddAuditAccessAceEx","symbol_ids":["AddAuditAccessAceEx"]}
@@ -13,7 +12,6 @@
 {"@id":"PcwpSendIoctl","symbol_ids":["PcwpSendIoctl"]}
 {"@id":"SetTEBLangID","symbol_ids":["SetTEBLangID"]}
 {"@id":"StringCopyWorkerW#1","symbol_ids":["StringCopyWorkerW"]}
-{"@id":"TipInitialize","symbol_ids":["TipInitialize"]}
 {"@id":"UpdatePackageStatusForUser","symbol_ids":["UpdatePackageStatusForUser"]}
 {"@id":"VarBstrFromBool","symbol_ids":["VarBstrFromBool","VarBstrFromCy","VarBstrFromDate","VarBstrFromI2","VarBstrFromI4","VarBstrFromR4","VarBstrFromR8","VarBstrFromUI1","VarBstrFromUI2","VarBstrFromUI4"]}
 {"@id":"WilInitialize","symbol_ids":["WilInitialize"]}

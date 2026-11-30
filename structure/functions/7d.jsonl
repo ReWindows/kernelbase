@@ -14,7 +14,6 @@
 {"@id":"InitializeEnclave","symbol_ids":["InitializeEnclave"]}
 {"@id":"InitializeInvariantSort","symbol_ids":["InitializeInvariantSort"]}
 {"@id":"IsAppCompatBadLocaleName","symbol_ids":["IsAppCompatBadLocaleName"]}
-{"@id":"OpenUsersInternal","symbol_ids":["OpenUsersInternal"]}
 {"@id":"QueryDosDeviceW","symbol_ids":["QueryDosDeviceW"]}
 {"@id":"ResolveDelayLoadsFromDll","symbol_ids":["ResolveDelayLoadsFromDll"]}
 {"@id":"SHMapIDListToSystemImageListIndexAsync","symbol_ids":["SHMapIDListToSystemImageListIndexAsync"]}

@@ -12,7 +12,6 @@
 {"@id":"ProcessVirtualMemory","symbol_ids":["ProcessVirtualMemory"]}
 {"@id":"QueueUserWorkItem","symbol_ids":["QueueUserWorkItem"]}
 {"@id":"RegUnLoadKeyA","symbol_ids":["RegUnLoadKeyA"]}
-{"@id":"RtlReleaseSRWLockExclusive","symbol_ids":["RtlReleaseSRWLockExclusive"]}
 {"@id":"SHRegCloseUSKey","symbol_ids":["SHRegCloseUSKey"]}
 {"@id":"WerpSetMaxProcessHoldMilliseconds","symbol_ids":["WerpSetMaxProcessHoldMilliseconds"]}
 {"@id":"__imp_load_DsMakePasswordCredentialsWWorker","symbol_ids":["__imp_load_DsMakePasswordCredentialsWWorker"]}

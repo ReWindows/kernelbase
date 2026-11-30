@@ -1,8 +1,6 @@
 {"@id":"??$IsCharacterValid@D@ReservedForLocalUse@@YA_ND@Z","symbol_ids":["??$IsCharacterValid@D@ReservedForLocalUse@@YA_ND@Z"]}
-{"@id":"??$allocate_shared@VStoredTipReportingInfo@details@tip@@U?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@3@AEBUTipReportingInfo@@HAEBI@std@@YA?AV?$shared_ptr@VStoredTipReportingInfo@details@tip@@@0@AEBU?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@tip@@AEBUTipReportingInfo@@$$QEAHAEBI@Z","symbol_ids":["??$allocate_shared@VStoredTipReportingInfo@details@tip@@U?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@3@AEBUTipReportingInfo@@HAEBI@std@@YA?AV?$shared_ptr@VStoredTipReportingInfo@details@tip@@@0@AEBU?$allocator@VStoredTipReportingInfo@details@tip@@@details_abi@tip@@AEBUTipReportingInfo@@$$QEAHAEBI@Z"]}
 {"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ","symbol_ids":["??1TraceLoggingProvider@wil@@MEAA@XZ"]}
 {"@id":"?GetByToken@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXAEA_J@Z","symbol_ids":["?GetByToken@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXAEA_J@Z","StateRepository::Cache::Entity::User_NoThrow::GetByToken"]}
-{"@id":"?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z","symbol_ids":["?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z"]}
 {"@id":"DsCrackNamesW","symbol_ids":["DsCrackNamesW"]}
 {"@id":"GetAppliedGPOListInternalA","symbol_ids":["GetAppliedGPOListInternalA"]}
 {"@id":"GetIsWdagEnabled","symbol_ids":["GetIsWdagEnabled"]}

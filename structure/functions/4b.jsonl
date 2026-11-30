@@ -1,6 +1,3 @@
-{"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAB@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAB@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
-{"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAI@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0EAAAAAAAAAAI@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
-{"@id":"??A?$map@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@@std@@QEAAAEAUStoredTestData@details@tip@@AEBU_GUID@@@Z","symbol_ids":["??A?$map@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@@std@@QEAAAEAUStoredTestData@details@tip@@AEBU_GUID@@@Z"]}
 {"@id":"?EnumerateSettingNodes@StateAtom@@QEBAJPEAUtag_STATE_ENUM_ITEM@@PEAI@Z","symbol_ids":["?EnumerateSettingNodes@StateAtom@@QEBAJPEAUtag_STATE_ENUM_ITEM@@PEAI@Z","StateAtom::EnumerateSettingNodes"]}
 {"@id":"?GetPackageAliases@@YAJIPEAIPEAX0@Z","symbol_ids":["?GetPackageAliases@@YAJIPEAIPEAX0@Z","GetPackageAliases"]}
 {"@id":"?GetPublisherCacheFolder@StateSpace@@QEAAJPEBGPEAGPEAI@Z","symbol_ids":["?GetPublisherCacheFolder@StateSpace@@QEAAJPEBGPEAGPEAI@Z"]}

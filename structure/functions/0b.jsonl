@@ -1,9 +1,7 @@
 {"@id":"<lambda_7319efc9afbe57916d5d89d3049e8ded>::operator()","symbol_ids":["<lambda_7319efc9afbe57916d5d89d3049e8ded>::operator()"]}
-{"@id":"??$_Emplace_reallocate@AEBUAggregateReport@details@tip@@@?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@QEAAPEAUAggregateReport@details@tip@@QEAU234@AEBU234@@Z","symbol_ids":["??$_Emplace_reallocate@AEBUAggregateReport@details@tip@@@?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@QEAAPEAUAggregateReport@details@tip@@QEAU234@AEBU234@@Z"]}
 {"@id":"?DefaultDetectServer@URL@@AEAAHXZ","symbol_ids":["?DefaultDetectServer@URL@@AEAAHXZ"]}
 {"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","FileBreakServer"]}
 {"@id":"?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z","symbol_ids":["?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z","StateSpace::GetSecureStateRootSubfolderPath"]}
-{"@id":"?ReleaseTestHandle@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAAXAEAUStoredTestData@23@PEAUStoredProps@23@@Z","symbol_ids":["?ReleaseTestHandle@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAAXAEAUStoredTestData@23@PEAUStoredProps@23@@Z"]}
 {"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z","symbol_ids":["?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"]}
 {"@id":"BasepGetComputerNameExWRtlAlloc","symbol_ids":["BasepGetComputerNameExWRtlAlloc"]}
 {"@id":"CreateHardLinkW$fin$0","symbol_ids":["CreateHardLinkW$fin$0"]}
@@ -11,6 +9,7 @@
 {"@id":"GetConsoleAliasA","symbol_ids":["GetConsoleAliasA"]}
 {"@id":"InitializeSid","symbol_ids":["InitializeSid"]}
 {"@id":"MakeAbsoluteSD","symbol_ids":["MakeAbsoluteSD"]}
+{"@id":"PathCombineW#1","symbol_ids":["PathCombineW"]}
 {"@id":"RtlStringCbCopyNW","symbol_ids":["RtlStringCbCopyNW"]}
 {"@id":"__imp_load_QuirkIsEnabledForPackageWorker","symbol_ids":["__imp_load_QuirkIsEnabledForPackageWorker"]}
 {"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0","symbol_ids":["`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"]}

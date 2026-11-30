@@ -33,9 +33,9 @@ private:
     // Symbol: ?Initialize@Logging@@CAJXZ
     static long Initialize();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z
-    static long LogEvent(_EVENT_DESCRIPTOR const *, unsigned short const *, long);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@@Z
     static long LogEvent(_EVENT_DESCRIPTOR const *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z
+    static long LogEvent(_EVENT_DESCRIPTOR const *, unsigned short const *, long);
 };

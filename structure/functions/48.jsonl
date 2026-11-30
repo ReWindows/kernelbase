@@ -8,6 +8,7 @@
 {"@id":"RtlLookupFunctionEntry","symbol_ids":["RtlLookupFunctionEntry"]}
 {"@id":"SHRegDeleteUSValueA","symbol_ids":["SHRegDeleteUSValueA"]}
 {"@id":"SetCalendarInfoW","symbol_ids":["SetCalendarInfoW"]}
+{"@id":"StringVPrintfWorkerW#1","symbol_ids":["StringVPrintfWorkerW"]}
 {"@id":"WerUnregisterRuntimeExceptionModule","symbol_ids":["WerUnregisterRuntimeExceptionModule"]}
 {"@id":"_c_exit","symbol_ids":["_c_exit"]}
 {"@id":"acmStreamOpen","symbol_ids":["acmStreamOpen"]}

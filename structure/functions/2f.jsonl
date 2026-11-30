@@ -1,12 +1,10 @@
 {"@id":"<lambda_f46cf218f6db0a6b0dfa4589ae179672>::operator()","symbol_ids":["<lambda_f46cf218f6db0a6b0dfa4589ae179672>::operator()"]}
 {"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","symbol_ids":["?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","StateSpace::GetHive"]}
-{"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"]}
 {"@id":"BaseRegOpenClassKey","symbol_ids":["BaseRegOpenClassKey"]}
 {"@id":"BasepIsProcessLongPathAwareByManifest","symbol_ids":["BasepIsProcessLongPathAwareByManifest"]}
 {"@id":"GetCompressedFileSizeW","symbol_ids":["GetCompressedFileSizeW"]}
 {"@id":"GetNTFileName","symbol_ids":["GetNTFileName"]}
 {"@id":"GetPackageId","symbol_ids":["GetPackageId"]}
-{"@id":"HeapFree","symbol_ids":["HeapFree"]}
 {"@id":"PsspThunkWin32Nt_PROCESS_INFORMATION","symbol_ids":["PsspThunkWin32Nt_PROCESS_INFORMATION"]}
 {"@id":"RegKrnGetTermsrvRegistryExtensionFlags","symbol_ids":["RegKrnGetTermsrvRegistryExtensionFlags"]}
 {"@id":"RegQueryValueExW#1","symbol_ids":["RegQueryValueExW"]}

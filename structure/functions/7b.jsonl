@@ -13,4 +13,3 @@
 {"@id":"TdhGetPropertySize","symbol_ids":["TdhGetPropertySize"]}
 {"@id":"WerpGetRecoveryRoutine","symbol_ids":["WerpGetRecoveryRoutine"]}
 {"@id":"htonl","symbol_ids":["htonl","ntohl"]}
-{"@id":"wil_StagingConfig_QueryFeatureState","symbol_ids":["wil_StagingConfig_QueryFeatureState"]}

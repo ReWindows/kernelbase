@@ -3,7 +3,6 @@
 {"@id":"?Log_Hr@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z","symbol_ids":["?Log_Hr@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"]}
 {"@id":"?PackagePublisherIdFromPublisher@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?PackagePublisherIdFromPublisher@Internal@ARI@@YAJPEBGPEAIPEAG@Z"]}
 {"@id":"?PathCchRemoveFileSpecA@@YAJPEAD_K@Z","symbol_ids":["?PathCchRemoveFileSpecA@@YAJPEAD_K@Z"]}
-{"@id":"?Register@TraceLoggingProvider@wil@@IEAAXQEBU_tlgProvider_t@@P6AXPEBU_GUID@@KE_K2PEAU_EVENT_FILTER_DESCRIPTOR@@PEAX@Z@Z","symbol_ids":["?Register@TraceLoggingProvider@wil@@IEAAXQEBU_tlgProvider_t@@P6AXPEBU_GUID@@KE_K2PEAU_EVENT_FILTER_DESCRIPTOR@@PEAX@Z@Z"]}
 {"@id":"CancelWaitableTimer","symbol_ids":["CancelWaitableTimer"]}
 {"@id":"FindActCtxSectionStringW","symbol_ids":["FindActCtxSectionStringW"]}
 {"@id":"FindDeviceDriver","symbol_ids":["FindDeviceDriver"]}

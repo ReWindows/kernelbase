@@ -1,7 +1,4 @@
-{"@id":"??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z"]}
 {"@id":"?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z","symbol_ids":["?EtwGetPackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJ@Z"]}
-{"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ","symbol_ids":["?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"]}
-{"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z","symbol_ids":["?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"]}
 {"@id":"?_StrCmpNMixed@@YAHPEBDPEBGK@Z","symbol_ids":["?_StrCmpNMixed@@YAHPEBDPEBGK@Z"]}
 {"@id":"BasepGetModuleHandleExParameterValidation","symbol_ids":["BasepGetModuleHandleExParameterValidation"]}
 {"@id":"ConvertToAutoInheritPrivateObjectSecurity","symbol_ids":["ConvertToAutoInheritPrivateObjectSecurity"]}
@@ -13,7 +10,6 @@
 {"@id":"HeapUnlock","symbol_ids":["HeapUnlock"]}
 {"@id":"InternetTimeFromSystemTimeA","symbol_ids":["InternetTimeFromSystemTimeA"]}
 {"@id":"NlsClearUserOverrides","symbol_ids":["NlsClearUserOverrides"]}
-{"@id":"OpenPerformanceDataInternal","symbol_ids":["OpenPerformanceDataInternal"]}
 {"@id":"PerfpRegisterEventProvider","symbol_ids":["PerfpRegisterEventProvider"]}
 {"@id":"QuirkGetData2","symbol_ids":["QuirkGetData2"]}
 {"@id":"RegOpenKeyExW","symbol_ids":["RegOpenKeyExW"]}
@@ -21,4 +17,3 @@
 {"@id":"SetProcessAffinityUpdateMode","symbol_ids":["SetProcessAffinityUpdateMode"]}
 {"@id":"ValidateAppXAliasFallback","symbol_ids":["ValidateAppXAliasFallback"]}
 {"@id":"WdiGetQueuedResolutionExpirationDate","symbol_ids":["WdiGetQueuedResolutionExpirationDate","WdiGetScenarioInstanceCreatedDate"]}
-{"@id":"__imp_load_PsmRegisterAppStateChangeNotification","symbol_ids":["__imp_load_PsmRegisterAppStateChangeNotification"]}

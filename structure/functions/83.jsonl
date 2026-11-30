@@ -1,8 +1,6 @@
-{"@id":"??0?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@QEAA@XZ","symbol_ids":["??0?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@QEAA@XZ"]}
 {"@id":"BaseDumpAppcompatCache","symbol_ids":["BaseDumpAppcompatCache"]}
 {"@id":"BasepSetProcessPriorities","symbol_ids":["BasepSetProcessPriorities"]}
 {"@id":"CharUpperBuffW","symbol_ids":["CharUpperBuffW"]}
-{"@id":"CoTaskMemFree","symbol_ids":["CoTaskMemFree"]}
 {"@id":"CreateDUIWrapper","symbol_ids":["CreateDUIWrapper","GetThemeHandle","HStrDup","HrSysAllocString"]}
 {"@id":"GetApplicationUserModelId","symbol_ids":["GetApplicationUserModelId"]}
 {"@id":"GetCurrencyFormatW","symbol_ids":["GetCurrencyFormatW"]}
