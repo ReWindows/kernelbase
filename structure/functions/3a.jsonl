@@ -60,3 +60,4 @@
 {"@id":"__imp_load_RegisterGPNotificationInternalWorker","symbol_ids":["__imp_load_RegisterGPNotificationInternalWorker"]}
 {"@id":"__security_init_cookie_ex","symbol_ids":["__security_init_cookie_ex"]}
 {"@id":"`anonymous namespace'::IsoGetMessageBufferAddress","symbol_ids":["`anonymous namespace'::IsoGetMessageBufferAddress"]}
+{"@id":"sqlite3_get_clientdata","symbol_ids":["sqlite3_get_clientdata"]}

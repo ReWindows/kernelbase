@@ -67,4 +67,5 @@
 {"@id":"`anonymous namespace'::GlobalThreadState","symbol_ids":["`anonymous namespace'::GlobalThreadState"]}
 {"@id":"glTexParameteri","symbol_ids":["glTexParameteri"]}
 {"@id":"lineClose","symbol_ids":["lineClose","lineDeallocateCall","lineShutdown"]}
+{"@id":"sqlite3_db_status64","symbol_ids":["sqlite3_db_status64"]}
 {"@id":"wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__move","symbol_ids":["wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__move"]}
