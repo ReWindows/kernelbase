@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":401656,"/size":60,"@id":"?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288192,"/size":102,"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1026960,"/size":48,"@id":"CompareObjectHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1027040,"/size":48,"@id":"CompareObjectHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441792,"/size":112,"@id":"ConvertFiberToThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853480,"/size":280,"@id":"DestroySortingGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853560,"/size":280,"@id":"DestroySortingGlobals"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356864,"/size":496,"@id":"GetFullPathNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243296,"/size":96,"@id":"GetNameHashValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1014928,"/size":112,"@id":"LoadEnclaveData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1015008,"/size":112,"@id":"LoadEnclaveData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166496,"/size":12,"@id":"PathAllocCanonicalize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":994032,"/size":48,"@id":"ReadConsoleInputExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":994112,"/size":48,"@id":"ReadConsoleInputExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233040,"/size":20,"@id":"SetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859088,"/size":16,"@id":"exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859168,"/size":16,"@id":"exit"}

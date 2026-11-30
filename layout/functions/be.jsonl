@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":579872,"/size":228,"@id":"<lambda_18d61ace97ecef559ce8d7a2065c5090>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":940532,"/size":180,"@id":"?Encode@Guid@Common@@SAJPEBU_GUID@@PEAGKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579776,"/size":228,"@id":"<lambda_18d61ace97ecef559ce8d7a2065c5090>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":940612,"/size":180,"@id":"?Encode@Guid@Common@@SAJPEBU_GUID@@PEAGKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231868,"/size":513,"@id":"?FeedHttpServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928944,"/size":704,"@id":"?PackageIdBasicFromFullName@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDIPEAIPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":937660,"/size":256,"@id":"?Visit@DirectoryTreeWalker@Common@@AEAAJ_KPEAGPEBU_WIN32_FIND_DATAW@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574512,"/size":16,"@id":"?api_ms_win_core_winrt_errorprivate_l1_1_0_RoFailFastWithErrorContextInternal2@@YAXJKQEAPEAU_STOWED_EXCEPTION_INFORMATION_V2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1018192,"/size":96,"@id":"ContinueDebugEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929024,"/size":704,"@id":"?PackageIdBasicFromFullName@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDIPEAIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":937740,"/size":256,"@id":"?Visit@DirectoryTreeWalker@Common@@AEAAJ_KPEAGPEBU_WIN32_FIND_DATAW@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574416,"/size":16,"@id":"?api_ms_win_core_winrt_errorprivate_l1_1_0_RoFailFastWithErrorContextInternal2@@YAXJKQEAPEAU_STOWED_EXCEPTION_INFORMATION_V2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1018272,"/size":96,"@id":"ContinueDebugEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88496,"/size":1152,"@id":"GetShortPathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422416,"/size":64,"@id":"GetSystemWow64DirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443904,"/size":400,"@id":"PsmGetKeyFromToken"}

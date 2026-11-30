@@ -4,14 +4,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":540496,"/size":6,"@id":"?HotPlugEjectDevice@@YAKPEAUHWND__@@PEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388532,"/size":127,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415008,"/size":176,"@id":"FlushInstructionCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1063968,"/size":32,"@id":"GetDefaultPartitionForSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1064048,"/size":32,"@id":"GetDefaultPartitionForSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22048,"/size":112,"@id":"GetPackagePropertyString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493728,"/size":80,"@id":"GetTimeFormatEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600784,"/size":32,"@id":"GlobalFree$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844824,"/size":80,"@id":"NlsDestroyAnsiOemCodeHashNodes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":866384,"/size":144,"@id":"PathQuoteSpacesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":888880,"/size":84,"@id":"PsmIsChildKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":997680,"/size":72,"@id":"ReadConsoleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600864,"/size":32,"@id":"GlobalFree$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844904,"/size":80,"@id":"NlsDestroyAnsiOemCodeHashNodes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":866464,"/size":144,"@id":"PathQuoteSpacesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":888960,"/size":84,"@id":"PsmIsChildKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":997760,"/size":72,"@id":"ReadConsoleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155200,"/size":56,"@id":"RegOpenCurrentUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1036912,"/size":172,"@id":"SetProcessGroupAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":946320,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_a6de0827107e9706a45e5301b0d70901> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036992,"/size":172,"@id":"SetProcessGroupAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":946400,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_a6de0827107e9706a45e5301b0d70901> >::NotifyFailure"}

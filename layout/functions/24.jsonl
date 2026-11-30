@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":925024,"/size":172,"@id":"??$FormatArchitecture@DPEBD@ReservedForLocalUse@@YA_NIIPEAIPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925104,"/size":172,"@id":"??$FormatArchitecture@DPEBD@ReservedForLocalUse@@YA_NIIPEAIPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464724,"/size":60,"@id":"??$IsPublisherValid@GPEBG@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539968,"/size":6,"@id":"?CleanBrowserEmulationCache@@YAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465608,"/size":168,"@id":"?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":948348,"/size":772,"@id":"?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1027008,"/size":112,"@id":"ConvertAuxiliaryCounterToPerformanceCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":948428,"/size":772,"@id":"?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1027088,"/size":112,"@id":"ConvertAuxiliaryCounterToPerformanceCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61472,"/size":372,"@id":"EnumStateChooseNext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335200,"/size":320,"@id":"FindNextFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437440,"/size":192,"@id":"GetAppContainerNamedObjectPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":887952,"/size":96,"@id":"InitializeProcessForWsWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":888032,"/size":96,"@id":"InitializeProcessForWsWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432368,"/size":128,"@id":"PathIsSameRootW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541552,"/size":6,"@id":"RatingObtainCancel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340928,"/size":400,"@id":"SetFilePointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567500,"/size":240,"@id":"_wsetargv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":946336,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_db062242c5255c27003c93c20b7a2aa8> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567404,"/size":240,"@id":"_wsetargv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":946416,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_db062242c5255c27003c93c20b7a2aa8> >::NotifyFailure"}

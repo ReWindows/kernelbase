@@ -2,19 +2,19 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":533968,"/size":55,"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113056,"/size":230,"@id":"?GetPackageSignatureOriginFromRegistry@Common@@YAJPEBGPEAW4_tagWS_APPX_SIGNATURE_ORIGIN@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165252,"/size":284,"@id":"?ReadSettingFromAtom@StateAtom@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":871620,"/size":228,"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":871700,"/size":228,"@id":"?StringCchCatNA@@YAJPEAD_KPEBD1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131648,"/size":280,"@id":"AppXGetPackageSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828248,"/size":68,"@id":"CheckAndGetTheString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828328,"/size":68,"@id":"CheckAndGetTheString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40668,"/size":232,"@id":"DeleteAllKeyValues"}
-{"/cfg_edges":[],"/instructions":[],"/rva":988480,"/size":192,"@id":"GetConsoleCommandHistoryInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":988560,"/size":192,"@id":"GetConsoleCommandHistoryInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414224,"/size":160,"@id":"GetDeviceDriverBaseNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86624,"/size":148,"@id":"MakeLocHashNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845248,"/size":112,"@id":"NlsClearAndSpinCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":866176,"/size":16,"@id":"PathMatchSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":962128,"/size":96,"@id":"PcwClearCounterSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845328,"/size":112,"@id":"NlsClearAndSpinCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":866256,"/size":16,"@id":"PathMatchSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":962208,"/size":96,"@id":"PcwClearCounterSetSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13808,"/size":144,"@id":"SHRegOpenUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440224,"/size":96,"@id":"StrRChrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569284,"/size":18,"@id":"__imp_load_BaseDumpAppcompatCacheWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577440,"/size":18,"@id":"__imp_load_BasepInitAppCompatData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575360,"/size":32,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":946288,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_6127a19f1fa6fa22414a3558465356bf> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569188,"/size":18,"@id":"__imp_load_BaseDumpAppcompatCacheWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577344,"/size":18,"@id":"__imp_load_BasepInitAppCompatData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575264,"/size":32,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":946368,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_6127a19f1fa6fa22414a3558465356bf> >::NotifyFailure"}

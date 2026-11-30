@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":113788,"/size":120,"@id":"??_GCryptoProvider@Common@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791820,"/size":68,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793456,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":979240,"/size":229,"@id":"?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791900,"/size":68,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793536,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":979320,"/size":229,"@id":"?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530848,"/size":64,"@id":"AddMandatoryAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439632,"/size":256,"@id":"CreateWaitableTimerExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461584,"/size":40,"@id":"GetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1074240,"/size":31,"@id":"InstallPrinterDriverFromPackageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":910120,"/size":218,"@id":"LogRuntimePackageFamilyRegistryCorrupt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1074288,"/size":31,"@id":"InstallPrinterDriverFromPackageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":910200,"/size":218,"@id":"LogRuntimePackageFamilyRegistryCorrupt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497580,"/size":180,"@id":"ReadSettingsCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112576,"/size":192,"@id":"TzSpecificLocalTimeToSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526560,"/size":224,"@id":"_GetMuiStringCacheID"}

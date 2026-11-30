@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":895512,"/size":64,"@id":"?Log_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":895592,"/size":64,"@id":"?Log_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165080,"/size":132,"@id":"?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404580,"/size":296,"@id":"?SizeAsPackageInfo@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAIIAEAIPEBU_PACKAGE_MUTABLE_PATHS@23@W4PackagePathType@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397792,"/size":170,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248224,"/size":1888,"@id":"CompareStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1064096,"/size":15,"@id":"CreateCacheServerRpcBinding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1064176,"/size":15,"@id":"CreateCacheServerRpcBinding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62996,"/size":504,"@id":"EnumStateCopy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":989328,"/size":32,"@id":"GetConsoleOriginalTitleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":989408,"/size":32,"@id":"GetConsoleOriginalTitleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89760,"/size":76,"@id":"GetErrorMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":888240,"/size":240,"@id":"GetMappedFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":888320,"/size":240,"@id":"GetMappedFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177120,"/size":12,"@id":"PathAllocCombine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124960,"/size":32,"@id":"ULongLongMult"}
