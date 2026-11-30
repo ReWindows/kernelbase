@@ -67,3 +67,4 @@
 {"@id":"WinHttpProbeConnectivity","symbol_ids":["WinHttpProbeConnectivity"]}
 {"@id":"WinList_GetShellWindows","symbol_ids":["WinList_GetShellWindows"]}
 {"@id":"WinReGetConfig","symbol_ids":["WinReGetConfig"]}
+{"@id":"sqlite3_autovacuum_pages","symbol_ids":["sqlite3_autovacuum_pages"]}

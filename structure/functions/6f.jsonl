@@ -64,5 +64,5 @@
 {"@id":"WinHttpConnectionSetProxyInfo","symbol_ids":["WinHttpConnectionSetProxyInfo"]}
 {"@id":"WwanProfileGenerateXml","symbol_ids":["WwanProfileGenerateXml"]}
 {"@id":"listen","symbol_ids":["listen","shutdown"]}
-{"@id":"sqlite3_changes","symbol_ids":["sqlite3_changes","sqlite3_close","sqlite3_close_v2","sqlite3_db_cacheflush","sqlite3_db_release_memory","sqlite3_errcode","sqlite3_extended_errcode","sqlite3_get_autocommit","sqlite3_system_errno","sqlite3_total_changes","sqlite3_vtab_on_conflict"]}
+{"@id":"sqlite3_changes","symbol_ids":["sqlite3_changes","sqlite3_close","sqlite3_close_v2","sqlite3_db_cacheflush","sqlite3_db_release_memory","sqlite3_errcode","sqlite3_error_offset","sqlite3_extended_errcode","sqlite3_get_autocommit","sqlite3_is_interrupted","sqlite3_system_errno","sqlite3_total_changes","sqlite3_vtab_on_conflict"]}
 {"@id":"wil::details::ThreadFailureCallbackFn<<lambda_6fe7205874ac273a67bd8584f313d4d6> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_6fe7205874ac273a67bd8584f313d4d6> >::NotifyFailure"]}

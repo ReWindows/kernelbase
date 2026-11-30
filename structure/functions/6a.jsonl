@@ -2,7 +2,7 @@
 {"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ","symbol_ids":["??1EnabledStateManager@details@wil@@QEAA@XZ"]}
 {"@id":"?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z","symbol_ids":["?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z","Common::String::CaseInsensitiveEquals"]}
 {"@id":"?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z","symbol_ids":["?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z"]}
-{"@id":"?InitUserAgentGlobals@@YAXPEAD@Z","symbol_ids":["?InitUserAgentGlobals@@YAXPEAD@Z","DsFreeNgcKey","EapHostPeerFreeMemory","PathStripPathA","ldap_memfree","ldap_memfreeA","sqlite3_free_filename"]}
+{"@id":"?InitUserAgentGlobals@@YAXPEAD@Z","symbol_ids":["?InitUserAgentGlobals@@YAXPEAD@Z","DsFreeNgcKey","EapHostPeerFreeMemory","PathStripPathA","ldap_memfree","ldap_memfreeA"]}
 {"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
 {"@id":"?PathMatchSpecHelper@@YAHPEBD0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBD0K@Z"]}
 {"@id":"?Verify@_REDIRECTION_DLL@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_REDIRECTION_DLL@DependencyMiniRepository@ARI@@QEBAJI@Z"]}

@@ -58,5 +58,5 @@
 {"@id":"acmFormatEnumW","symbol_ids":["acmFormatEnumW"]}
 {"@id":"ext_ms_win_audiocore_spatial_l1_1_0_GetHrtfMinFrameCount","symbol_ids":["ext_ms_win_audiocore_spatial_l1_1_0_GetHrtfMinFrameCount"]}
 {"@id":"glBlendFuncSeparate","symbol_ids":["glBlendFuncSeparate","glFramebufferRenderbuffer","glStencilOpSeparate"]}
-{"@id":"sqlite3_value_bytes","symbol_ids":["sqlite3_value_bytes","sqlite3_value_bytes16","sqlite3_value_frombind","sqlite3_value_int","sqlite3_value_nochange","sqlite3_value_numeric_type","sqlite3_value_type"]}
+{"@id":"sqlite3_value_bytes","symbol_ids":["sqlite3_value_bytes","sqlite3_value_bytes16","sqlite3_value_encoding","sqlite3_value_frombind","sqlite3_value_int","sqlite3_value_nochange","sqlite3_value_numeric_type","sqlite3_value_type"]}
 {"@id":"unorm2_normalize","symbol_ids":["unorm2_normalize"]}

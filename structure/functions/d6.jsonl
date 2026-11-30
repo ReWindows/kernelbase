@@ -46,6 +46,7 @@
 {"@id":"RoGetAgileReference","symbol_ids":["RoGetAgileReference"]}
 {"@id":"SHCreateThreadWithHandle#1","symbol_ids":["SHCreateThreadWithHandle"]}
 {"@id":"SHLoadFilterFromStream","symbol_ids":["SHLoadFilterFromStream"]}
+{"@id":"SamIFreeAuthzSecurityAttributesInfo","symbol_ids":["SamIFreeAuthzSecurityAttributesInfo"]}
 {"@id":"SampExamineSid","symbol_ids":["SampExamineSid"]}
 {"@id":"SampExistsDsLoopback","symbol_ids":["SampExistsDsLoopback"]}
 {"@id":"ServiceTriggerEnumerateTransferredSockets","symbol_ids":["ServiceTriggerEnumerateTransferredSockets"]}

@@ -47,6 +47,7 @@
 {"@id":"RpcServerRegisterAuthInfoA","symbol_ids":["RpcServerRegisterAuthInfoA"]}
 {"@id":"RtlCommitSmartLBlobWritingContext","symbol_ids":["RtlCommitSmartLBlobWritingContext"]}
 {"@id":"SaferGetPolicyInformation","symbol_ids":["SaferGetPolicyInformation"]}
+{"@id":"SamIDecodeClaimsBlobToAuthz","symbol_ids":["SamIDecodeClaimsBlobToAuthz"]}
 {"@id":"ServerLicensingOpenA","symbol_ids":["ServerLicensingOpenA","WinStationOpenServerA","WinStationOpenServerExA"]}
 {"@id":"SetProcessPreferredUILanguages","symbol_ids":["SetProcessPreferredUILanguages"]}
 {"@id":"SetThreadDescription","symbol_ids":["SetThreadDescription"]}
