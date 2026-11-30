@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":223604,"/size":236,"@id":"?GetSystemStorageId@TrustLabelAceHelpers@@CAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739900,"/size":144,"@id":"?SetStateVersion@StateSpace@@QEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490848,"/size":32,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserMarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491280,"/size":32,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserMarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773296,"/size":368,"@id":"AccessCheckByTypeResultListAndAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150028,"/size":668,"@id":"BaseRegGetKeySemantics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436352,"/size":128,"@id":"CreateStateAtom"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":91744,"/size":112,"@id":"StrChrIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47116,"/size":124,"@id":"StringCbPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330080,"/size":80,"@id":"UnmapViewOfFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491600,"/size":32,"@id":"api_ms_win_appmodel_state_l1_1_0_AcquireStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490752,"/size":32,"@id":"api_ms_win_appmodel_state_l1_1_0_AcquireStateLock"}

@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":754928,"/size":432,"@id":"?FindFirstFileW@Remover@?A0x9d07d426@@SAJPEAXPEAGPEAPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271348,"/size":44,"@id":"?StateRegTypeToStateType@SettingsTypeSystem@@SA?AW4tag_STATE_VALUE_TYPE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413408,"/size":48,"@id":"GetAclInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710528,"/size":144,"@id":"GetConsoleInputExeNameW"}

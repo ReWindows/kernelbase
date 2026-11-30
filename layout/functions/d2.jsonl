@@ -1,5 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":755656,"/size":92,"@id":"??1DirectoryTreeWalker@Common@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756120,"/size":88,"@id":"?Close@FindFileHandle@?A0xd6352572@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290484,"/size":1096,"@id":"?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288260,"/size":128,"@id":"?ParseVersion@ReservedForLocalUse@@YAJPEBGPEAUPACKAGE_VERSION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265380,"/size":84,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
@@ -13,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":718832,"/size":96,"@id":"PathRemoveFileSpecA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710672,"/size":112,"@id":"SetConsoleInputExeNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451824,"/size":112,"@id":"UrlGetLocationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496672,"/size":224,"@id":"UrlmonCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496672,"/size":240,"@id":"UrlmonCreateInstance"}

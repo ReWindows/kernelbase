@@ -2,9 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":255120,"/size":88,"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":751484,"/size":148,"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243864,"/size":1376,"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755472,"/size":104,"@id":"?VisitorCallback@Remover@?A0x9d07d426@@SAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422208,"/size":96,"@id":"CheckTokenCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817344,"/size":64,"@id":"DrawGadgetTree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817376,"/size":64,"@id":"DrawGadgetTree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":804768,"/size":400,"@id":"FindFirstFileExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24256,"/size":160,"@id":"GetAppDataFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60512,"/size":160,"@id":"GetDeviceDriverBaseNameA"}

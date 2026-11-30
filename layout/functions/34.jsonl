@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":242672,"/size":128,"@id":"BasepGetModuleHandleExParameterValidation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":774240,"/size":64,"@id":"ConvertToAutoInheritPrivateObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390524,"/size":116,"@id":"CopyOffloadFreeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817760,"/size":32,"@id":"FmsGetBestMatchInFamily"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821728,"/size":288,"@id":"FmsGetBestMatchInFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53448,"/size":108,"@id":"GetWindowsLocaleData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453472,"/size":32,"@id":"HeapUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654944,"/size":336,"@id":"InternetTimeFromSystemTimeA"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":644848,"/size":64,"@id":"QuirkGetData2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128800,"/size":48,"@id":"RegOpenKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478144,"/size":80,"@id":"SetProcessAffinityUpdateMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821360,"/size":64,"@id":"SettingSync_GetLocalBackupPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821184,"/size":96,"@id":"SettingSync_GetLocalBackupPath"}

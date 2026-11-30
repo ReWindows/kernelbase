@@ -1,4 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":248632,"/size":176,"@id":"?AllocateAndCopyPackageId@ProcessPackageGraphEntry@ARI@@QEBAJPEAIPEAPEAUPACKAGE_ID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755748,"/size":152,"@id":"?Append@TemporarilyAppendFileNameToPath@?A0x492fecb9@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76636,"/size":60,"@id":"?DetectSymbols@URL@@AEAAHGGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15408,"/size":108,"@id":"?GetStateRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391984,"/size":12,"@id":"?MFPlatformLittleEndian@@YAHXZ"}

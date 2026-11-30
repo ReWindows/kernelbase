@@ -1,6 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":645988,"/size":268,"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251704,"/size":336,"@id":"?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265612,"/size":276,"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755472,"/size":104,"@id":"?VisitorCallback@Remover@?A0x57b13fad@@SAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449252,"/size":400,"@id":"BaseValidateDns"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443088,"/size":96,"@id":"CheckRemoteDebuggerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271392,"/size":64,"@id":"GetPackagesByPackageFamily"}

@@ -1,6 +1,7 @@
 {"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z","symbol_ids":["?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"]}
 {"@id":"?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z","symbol_ids":["?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z"]}
 {"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z","symbol_ids":["?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z"]}
+{"@id":"?VisitorCallback@Remover@?A0x57b13fad@@SAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?VisitorCallback@Remover@?A0x57b13fad@@SAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"BaseValidateDns","symbol_ids":["BaseValidateDns"]}
 {"@id":"CheckRemoteDebuggerPresent","symbol_ids":["CheckRemoteDebuggerPresent"]}
 {"@id":"GetPackagesByPackageFamily","symbol_ids":["GetPackagesByPackageFamily"]}

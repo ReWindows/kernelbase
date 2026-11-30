@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":395544,"/size":56,"@id":"UnicodeOrASCIIFromUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320312,"/size":1220,"@id":"Wow64RedirectKeyPathInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46688,"/size":428,"@id":"_GetMUIStringFromCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491456,"/size":32,"@id":"ext_ms_win_ntuser_mouse_l1_1_0_GetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491520,"/size":32,"@id":"ext_ms_win_ntuser_mouse_l1_1_0_GetDoubleClickTime"}

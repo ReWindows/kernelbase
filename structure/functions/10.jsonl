@@ -1,4 +1,5 @@
 {"@id":"?AllocateAndCopyPackageId@ProcessPackageGraphEntry@ARI@@QEBAJPEAIPEAPEAUPACKAGE_ID@@@Z","symbol_ids":["?AllocateAndCopyPackageId@ProcessPackageGraphEntry@ARI@@QEBAJPEAIPEAPEAUPACKAGE_ID@@@Z"]}
+{"@id":"?Append@TemporarilyAppendFileNameToPath@?A0x492fecb9@@QEAAJPEBG@Z","symbol_ids":["?Append@TemporarilyAppendFileNameToPath@?A0x492fecb9@@QEAAJPEBG@Z"]}
 {"@id":"?DetectSymbols@URL@@AEAAHGGG@Z","symbol_ids":["?DetectSymbols@URL@@AEAAHGGG@Z"]}
 {"@id":"?GetStateRootFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"]}
 {"@id":"?MFPlatformLittleEndian@@YAHXZ","symbol_ids":["?MFPlatformLittleEndian@@YAHXZ","FlushInstructionCache","GetVersionExW_Win8","SettingSync_IsCollectionPermittedToUploadOrDownload","SettingSync_ShouldInlineBlobsOnFindChanges","SwitchedGetFileVersionInfo_Win8","mixerGetID"]}
