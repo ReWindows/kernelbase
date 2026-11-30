@@ -5,7 +5,7 @@
 {"@id":"CharLowerBuffA","symbol_ids":["CharLowerBuffA"]}
 {"@id":"CheckIfStateChangeNotificationExists","symbol_ids":["CheckIfStateChangeNotificationExists"]}
 {"@id":"CopyLocaleNames","symbol_ids":["CopyLocaleNames"]}
-{"@id":"DRMIsWindowProtected","symbol_ids":["DRMIsWindowProtected","FmsGetFilteredFontList"]}
+{"@id":"DRMIsWindowProtected","symbol_ids":["DRMIsWindowProtected","FmsGetFilteredFontList","GetIsNetworkInterfacePublic"]}
 {"@id":"DeleteCurrentUserRegValue","symbol_ids":["DeleteCurrentUserRegValue"]}
 {"@id":"FindResourceExW$fin$0","symbol_ids":["FindResourceExW$fin$0"]}
 {"@id":"GetConsoleCommandHistoryA","symbol_ids":["GetConsoleCommandHistoryA"]}

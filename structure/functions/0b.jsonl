@@ -9,7 +9,6 @@
 {"@id":"GetConsoleAliasA","symbol_ids":["GetConsoleAliasA"]}
 {"@id":"InitializeSid","symbol_ids":["InitializeSid"]}
 {"@id":"MakeAbsoluteSD","symbol_ids":["MakeAbsoluteSD"]}
-{"@id":"PathCombineW#1","symbol_ids":["PathCombineW"]}
 {"@id":"RtlStringCbCopyNW","symbol_ids":["RtlStringCbCopyNW"]}
 {"@id":"__imp_load_QuirkIsEnabledForPackageWorker","symbol_ids":["__imp_load_QuirkIsEnabledForPackageWorker"]}
 {"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0","symbol_ids":["`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"]}

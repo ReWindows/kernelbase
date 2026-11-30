@@ -9,6 +9,7 @@
 {"@id":"GetVersionExW","symbol_ids":["GetVersionExW"]}
 {"@id":"IsSetSecurityInfoPresent","symbol_ids":["IsSetSecurityInfoPresent"]}
 {"@id":"PerfpFindCounter","symbol_ids":["PerfpFindCounter"]}
+{"@id":"UnEscapeString","symbol_ids":["UnEscapeString"]}
 {"@id":"__imp_load_LeaveCriticalPolicySectionInternalWorker","symbol_ids":["__imp_load_LeaveCriticalPolicySectionInternalWorker"]}
 {"@id":"__imp_load_PerfRegSetValue","symbol_ids":["__imp_load_PerfRegSetValue"]}
 {"@id":"eglGetError","symbol_ids":["eglGetError"]}

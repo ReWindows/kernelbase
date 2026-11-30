@@ -8,7 +8,7 @@
 {"@id":"BasepWriteRestartState","symbol_ids":["BasepWriteRestartState"]}
 {"@id":"CreateFiberEx","symbol_ids":["CreateFiberEx"]}
 {"@id":"FillConsoleOutputAttribute","symbol_ids":["FillConsoleOutputAttribute"]}
-{"@id":"FmsGetCurrentFilter","symbol_ids":["FmsGetCurrentFilter","FmsMapGdiLogicalFont","NetAccessWizard"]}
+{"@id":"FmsGetCurrentFilter","symbol_ids":["FmsGetCurrentFilter","FmsMapGdiLogicalFont","GetMACAddress","NetAccessWizard"]}
 {"@id":"FreeUserPhysicalPages","symbol_ids":["FreeUserPhysicalPages"]}
 {"@id":"GetClientDynamicTimeZoneInformation","symbol_ids":["GetClientDynamicTimeZoneInformation"]}
 {"@id":"GetNumberFormatWorker","symbol_ids":["GetNumberFormatWorker"]}
