@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":805280,"/size":160,"@id":"GetSystemFileCacheSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851868,"/size":128,"@id":"HviGetHardwareFeatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439136,"/size":48,"@id":"ImpersonateSelf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524706,"/size":29,"@id":"LocalReAlloc$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846624,"/size":18,"@id":"NdrAsyncServerCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846528,"/size":38,"@id":"NdrMesTypeAlignSize2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483256,"/size":136,"@id":"PerfpFindCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524738,"/size":29,"@id":"LocalReAlloc$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846320,"/size":18,"@id":"NdrAsyncServerCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846352,"/size":38,"@id":"NdrMesTypeAlignSize2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483288,"/size":136,"@id":"PerfpFindCounterSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824736,"/size":208,"@id":"SetProcessDefaultCpuSets"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472208,"/size":240,"@id":"SetProcessWorkingSetSizeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472048,"/size":80,"@id":"UnsubscribeEdpEnabledStateChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472240,"/size":240,"@id":"SetProcessWorkingSetSizeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472080,"/size":80,"@id":"UnsubscribeEdpEnabledStateChange"}

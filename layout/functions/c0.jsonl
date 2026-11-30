@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":289028,"/size":426,"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268676,"/size":32,"@id":"?StringCchCopyW@CommonHelper@@SA?BJPEAGIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342600,"/size":792,"@id":"BasepGetVolumeGUIDFromNTName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491676,"/size":436,"@id":"BasepMoveFileDelayed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491708,"/size":436,"@id":"BasepMoveFileDelayed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410672,"/size":48,"@id":"CallbackMayRunLong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516272,"/size":224,"@id":"CalloutOnFiberStackInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842432,"/size":32,"@id":"CreateDUIWrapperFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516304,"/size":224,"@id":"CalloutOnFiberStackInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842352,"/size":32,"@id":"CreateDUIWrapperFromResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25152,"/size":80,"@id":"CreateStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377248,"/size":144,"@id":"GetFileSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434304,"/size":48,"@id":"HeapSetInformation"}

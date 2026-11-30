@@ -5,12 +5,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":263328,"/size":572,"@id":"FindPackagesByPackageFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394064,"/size":48,"@id":"GetLocaleNullStringFromArrayInPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823648,"/size":224,"@id":"GetProcessDefaultCpuSets"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524176,"/size":29,"@id":"GlobalAlloc$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524208,"/size":29,"@id":"GlobalAlloc$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340160,"/size":48,"@id":"InitializeCriticalSectionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691888,"/size":688,"@id":"Internal_EnumLanguageGroupLocales"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318744,"/size":104,"@id":"IsValidNumberFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520640,"/size":29,"@id":"LocalAlloc$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520672,"/size":29,"@id":"LocalAlloc$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666080,"/size":176,"@id":"StrToInt64ExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469168,"/size":40,"@id":"_AddMUIStringToCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504048,"/size":32,"@id":"__imp_load_BaseFreeAppCompatDataForProcessWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851120,"/size":25,"@id":"waveInOpen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469200,"/size":40,"@id":"_AddMUIStringToCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504080,"/size":32,"@id":"__imp_load_BaseFreeAppCompatDataForProcessWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851232,"/size":25,"@id":"waveInOpen"}

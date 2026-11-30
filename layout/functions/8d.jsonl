@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8184,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39804,"/size":164,"@id":"GetFirstAndLastEntryValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254544,"/size":164,"@id":"GetPackageFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487520,"/size":64,"@id":"StmAlignSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513296,"/size":32,"@id":"__imp_load_TermsrvDeleteValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487552,"/size":64,"@id":"StmAlignSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513328,"/size":32,"@id":"__imp_load_TermsrvDeleteValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90704,"/size":672,"@id":"lstrcmpW"}

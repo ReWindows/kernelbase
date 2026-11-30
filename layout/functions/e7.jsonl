@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":328704,"/size":412,"@id":"RegGetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378704,"/size":48,"@id":"ReleaseSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340896,"/size":80,"@id":"UnmapViewOfFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504560,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_file_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504592,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_file_l1_1_0_dll"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203096,"/size":271,"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":810864,"/size":12,"@id":"DebugBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721936,"/size":144,"@id":"GetGeoLCID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455712,"/size":64,"@id":"GetSystemDefaultUILanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455744,"/size":64,"@id":"GetSystemDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12768,"/size":224,"@id":"InternetTimeToSystemTimeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384176,"/size":80,"@id":"PathSkipRootW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":815776,"/size":1040,"@id":"SetCommState"}

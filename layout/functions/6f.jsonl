@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":756808,"/size":68,"@id":"?GetPackageFamilyName@Logging@@CA?BJIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":738708,"/size":132,"@id":"?StringCchCatA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807328,"/size":48,"@id":"BasepOemStringToUnicodeSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478576,"/size":672,"@id":"CreateWellKnownSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478608,"/size":672,"@id":"CreateWellKnownSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309568,"/size":312,"@id":"GetCPInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340208,"/size":160,"@id":"GetModuleHandleExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807504,"/size":16,"@id":"GetUnicodeStringToEightBitSizeRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719592,"/size":80,"@id":"IndexEras"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127248,"/size":464,"@id":"LocalAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526287,"/size":32,"@id":"LocalLock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526319,"/size":32,"@id":"LocalLock$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138992,"/size":224,"@id":"LocalOpenLocalMachine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822464,"/size":128,"@id":"OpenFileMappingFromApp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165216,"/size":144,"@id":"PathCchAppendEx"}
