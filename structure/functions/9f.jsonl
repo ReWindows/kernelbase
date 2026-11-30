@@ -1,3 +1,4 @@
+{"@id":"<lambda_376d76f3355ad876546de8cc8eb0eb91>::operator()","symbol_ids":["<lambda_376d76f3355ad876546de8cc8eb0eb91>::operator()"]}
 {"@id":"<lambda_b6b8537829e65eb9813ddf2710e15557>::operator()","symbol_ids":["<lambda_b6b8537829e65eb9813ddf2710e15557>::operator()"]}
 {"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z","symbol_ids":["??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z","??$AutoPtrRtlHeapDeallocate@Utag_STATE_ENUM_ITEM@@@@YAXPEAUtag_STATE_ENUM_ITEM@@@Z","?Free@ARI@@YAXPEAX@Z","?MemFree@?$ArrayOperations@VTransientContext@PackageDependency@ARI@@V123@@Common@@SAXPEAPEAVTransientContext@PackageDependency@ARI@@@Z","?MetadataFree@Provider@tld@@CAXPEAE@Z"]}
 {"@id":"?IsEmpty@Context_NoThrow@Cache@StateRepository@@QEAAJAEA_N@Z","symbol_ids":["?IsEmpty@Context_NoThrow@Cache@StateRepository@@QEAAJAEA_N@Z"]}

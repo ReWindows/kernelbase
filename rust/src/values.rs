@@ -9,7 +9,7 @@ unsafe extern "C" {
 
 /// Method | PDB Internal | ABI __cdecl | ?EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ
 pub unsafe fn StateEnumerator_class_RegValueItemFetcher_EnumerateNextItem(this: *mut StateEnumerator_class_RegValueItemFetcher) -> i32 {
-    let address = crate::resolve(0x8e2a4);
+    let address = crate::resolve(0x8dbf4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut StateEnumerator_class_RegValueItemFetcher) -> i32 = ::core::mem::transmute(address);
     f(this)
