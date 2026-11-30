@@ -27,7 +27,7 @@
 {"/rva":2387600,"/size":0,"/vaddr":6444838544,"@id":"??_C@_0BF@KGEFEENI@CreateWindowInBandEx@"}
 {"/rva":2211424,"/size":0,"/vaddr":6444662368,"@id":"??_C@_0BF@KPACOHEF@FwBaseAllocCheckSize@"}
 {"/rva":2360680,"/size":0,"/vaddr":6444811624,"@id":"??_C@_0BF@LEMPKMKF@SqmTimerAddToAverage@"}
-{"/rva":2492752,"/size":0,"/vaddr":6444943696,"@id":"??_C@_0BF@LOCPFLJH@GetStateRootPathBase@"}
+{"/rva":2492760,"/size":0,"/vaddr":6444943704,"@id":"??_C@_0BF@LOCPFLJH@GetStateRootPathBase@"}
 {"/rva":2426496,"/size":0,"/vaddr":6444877440,"@id":"??_C@_0BG@BFAFLAMK@winmmbaseGetWOWHandle@"}
 {"/rva":2434048,"/size":0,"/vaddr":6444884992,"@id":"??_C@_0BG@CIBAIILF@sqlite3_create_module@"}
 {"/rva":1942752,"/size":0,"/vaddr":6444393696,"@id":"??_C@_0BG@GALADGDF@SRUpdatePackageStatus@"}

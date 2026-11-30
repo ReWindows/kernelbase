@@ -273,7 +273,7 @@
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_storage_sense_l1_2_1_GetStorageSettings"}
 {"/rva":592304,"/size":0,"/vaddr":6443043248,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_InvokeNonEapMethodUI"}
 {"/rva":591664,"/size":0,"/vaddr":6443042608,"@id":"ext_ms_win_wsclient_devlicense_l1_1_1_CheckDeveloperLicense"}
-{"/rva":2696368,"/size":0,"/vaddr":6445147312,"@id":"g_pInvariantSort"}
-{"/rva":2696064,"/size":0,"/vaddr":6445147008,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}
+{"/rva":2696400,"/size":0,"/vaddr":6445147344,"@id":"g_pInvariantSort"}
+{"/rva":2696096,"/size":0,"/vaddr":6445147040,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}
 {"/rva":2686480,"/size":0,"/vaddr":6445137424,"@id":"registryUserKey"}
 {"/procedure_size":226,"/rva":470848,"/size":226,"/vaddr":6442921792,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_WldpDeveloperMode>::GetCachedFeatureEnabledState"}

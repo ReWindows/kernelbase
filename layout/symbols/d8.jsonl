@@ -92,8 +92,8 @@
 {"/rva":532992,"/size":0,"/vaddr":6442983936,"@id":"?KccExecuteTask@@YAKKPEAT__MIDL_drsuapi_0029@@@Z"}
 {"/rva":1128448,"/size":0,"/vaddr":6443579392,"@id":"?TpmSetInstance@@YAEPEAVCTpmCoreClass@@@Z"}
 {"/rva":999916,"/size":1128,"/vaddr":6443450860,"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"}
-{"/rva":2696104,"/size":0,"/vaddr":6445147048,"@id":"?s_pfnRtlAreLongPathsEnabled@?1??RtlAreLongPathsEnabled@@9@4P6AEXZEA"}
-{"/rva":2696232,"/size":0,"/vaddr":6445147176,"@id":"?s_pfnRtlDisownModuleHeapAllocation@?1??RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z@4P6AJ00@ZEA"}
+{"/rva":2696136,"/size":0,"/vaddr":6445147080,"@id":"?s_pfnRtlAreLongPathsEnabled@?1??RtlAreLongPathsEnabled@@9@4P6AEXZEA"}
+{"/rva":2696264,"/size":0,"/vaddr":6445147208,"@id":"?s_pfnRtlDisownModuleHeapAllocation@?1??RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z@4P6AJ00@ZEA"}
 {"/procedure_size":7,"/rva":533216,"/size":7,"/vaddr":6442984160,"@id":"AppXIUriToFileIUri"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"AuthziInitializeAuditParams"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"AzureDpsRegisterDevice"}

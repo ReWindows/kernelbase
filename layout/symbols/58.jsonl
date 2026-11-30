@@ -31,7 +31,7 @@
 {"/rva":2376696,"/size":0,"/vaddr":6444827640,"@id":"??_C@_0BI@BNIDLKDL@ReleaseAutoUpdatePolicy@"}
 {"/rva":2396296,"/size":0,"/vaddr":6444847240,"@id":"??_C@_0BI@FKDAHLLJ@GetFileVersionInfoSizeA@"}
 {"/rva":2184560,"/size":0,"/vaddr":6444635504,"@id":"??_C@_0BI@JJOFODB@SkipDLLUnloadInitChecks@"}
-{"/rva":2491568,"/size":0,"/vaddr":6444942512,"@id":"??_C@_0BI@MKOPKHMB@GetUserKey?5open?5?$CFws?5?$CFws@"}
+{"/rva":2491544,"/size":0,"/vaddr":6444942488,"@id":"??_C@_0BI@MKOPKHMB@GetUserKey?5open?5?$CFws?5?$CFws@"}
 {"/rva":1958224,"/size":0,"/vaddr":6444409168,"@id":"??_C@_0BI@PPDJLPLM@GetGamepadInputListener@"}
 {"/rva":1973008,"/size":0,"/vaddr":6444423952,"@id":"??_C@_0BJ@DJMGPFDE@SendWithSenseParseWorker@"}
 {"/rva":2391832,"/size":0,"/vaddr":6444842776,"@id":"??_C@_0BJ@ILMBGDJD@UnregisterGPNotification@"}
@@ -94,7 +94,7 @@
 {"/rva":604540,"/size":268,"/vaddr":6443055484,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
 {"/rva":946676,"/size":524,"/vaddr":6443397620,"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmEKCertValidateAndCleanup@@YAJXZ"}
-{"/rva":2696416,"/size":0,"/vaddr":6445147360,"@id":"?packageIdSize@Globals@ARI@@2IA"}
+{"/rva":2696448,"/size":0,"/vaddr":6445147392,"@id":"?packageIdSize@Globals@ARI@@2IA"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"AddPdmPropertyEx"}
 {"/rva":1867544,"/size":0,"/vaddr":6444318488,"@id":"AppModelPackageStatusGetFailed"}
 {"/rva":533008,"/size":0,"/vaddr":6442983952,"@id":"AppXUpdatePackageCapabilities"}
@@ -261,6 +261,6 @@
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"glGetVertexAttribfv"}
 {"/rva":533184,"/size":0,"/vaddr":6442984128,"@id":"glIsProgram"}
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"glStencilOpSeparate"}
-{"/rva":2696360,"/size":0,"/vaddr":6445147304,"@id":"gpMACCPHashN"}
+{"/rva":2696392,"/size":0,"/vaddr":6445147336,"@id":"gpMACCPHashN"}
 {"/procedure_size":4,"/rva":524432,"/size":4,"/vaddr":6442975376,"@id":"pSetupStringTableStringFromId"}
 {"/rva":1520808,"/size":0,"/vaddr":6443971752,"@id":"s1159"}

@@ -254,7 +254,7 @@
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_wwaext_module_l1_1_0_GetExtensionWebModuleFactory"}
 {"/rva":592240,"/size":0,"/vaddr":6443043184,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_Wwan2QueryDeviceServiceSupportedCommands"}
 {"/rva":592240,"/size":0,"/vaddr":6443043184,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanGetProfile"}
-{"/rva":2698324,"/size":0,"/vaddr":6445149268,"@id":"g_Win64Registry"}
+{"/rva":2698356,"/size":0,"/vaddr":6445149300,"@id":"g_Win64Registry"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"pSetupLoadIndirectString"}
 {"/rva":2686368,"/size":0,"/vaddr":6445137312,"@id":"pfnUnicodeStringToEightBitSize"}
 {"/rva":524432,"/size":0,"/vaddr":6442975376,"@id":"sqlite3_column_origin_name"}

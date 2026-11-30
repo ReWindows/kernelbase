@@ -38,7 +38,7 @@
 {"/rva":2436168,"/size":0,"/vaddr":6444887112,"@id":"??_C@_0BJ@JADMEMOL@_WinStationShadowTarget2@"}
 {"/rva":2151720,"/size":0,"/vaddr":6444602664,"@id":"??_C@_0BJ@PFEICLA@ComPlusPartitionsEnabled@"}
 {"/rva":1954880,"/size":0,"/vaddr":6444405824,"@id":"??_C@_0BK@FMLAACDA@WinBioGetProtectionPolicy@"}
-{"/rva":2492648,"/size":0,"/vaddr":6444943592,"@id":"??_C@_0BK@MJDEBANA@GetStateFolder?5?$CFu?5size?5?$CFu@"}
+{"/rva":2492656,"/size":0,"/vaddr":6444943600,"@id":"??_C@_0BK@MJDEBANA@GetStateFolder?5?$CFu?5size?5?$CFu@"}
 {"/rva":2000208,"/size":0,"/vaddr":6444451152,"@id":"??_C@_0BK@NEINELHK@BaseDestroyVDMEnvironment@"}
 {"/rva":2278240,"/size":0,"/vaddr":6444729184,"@id":"??_C@_0BL@LDMKDBAL@I_NetNotifyNtdsDsaDeletion@"}
 {"/rva":2026480,"/size":0,"/vaddr":6444477424,"@id":"??_C@_0BM@KHPCJOCI@SHELL32_CDBurn_CloseSession@"}
@@ -72,7 +72,7 @@
 {"/rva":2084448,"/size":0,"/vaddr":6444535392,"@id":"??_C@_0CL@NFIGKFPN@ext?9ms?9win?9rtcore?9minuser?9input@"}
 {"/rva":2079024,"/size":0,"/vaddr":6444529968,"@id":"??_C@_0CP@FFKPALIE@ext?9ms?9win?9shell?9browsersetting@"}
 {"/rva":2041064,"/size":0,"/vaddr":6444492008,"@id":"??_C@_0DC@DJBHDJPE@XboxNetApiSvcExtGetCloudSetting@"}
-{"/rva":2491072,"/size":0,"/vaddr":6444942016,"@id":"??_C@_0DH@FCMMLENJ@RtlUnsubscribeWnfNotificationWa@"}
+{"/rva":2491032,"/size":0,"/vaddr":6444941976,"@id":"??_C@_0DH@FCMMLENJ@RtlUnsubscribeWnfNotificationWa@"}
 {"/rva":2498616,"/size":0,"/vaddr":6444949560,"@id":"??_C@_0DM@MDFILFKN@onecore?2internal?2sdk?2inc?2wil?2op@"}
 {"/rva":2036960,"/size":0,"/vaddr":6444487904,"@id":"??_C@_0EA@LBAHPAD@PathContainedByManifestedKnownF@"}
 {"/rva":1922760,"/size":0,"/vaddr":6444373704,"@id":"??_C@_0M@JAFFEICM@midiInGetID@"}

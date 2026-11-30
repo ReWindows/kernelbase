@@ -87,7 +87,7 @@
 {"/procedure_size":50,"/rva":11964,"/size":50,"/vaddr":6442462908,"@id":"ARI::GetExternalLocation"}
 {"/rva":472956,"/size":84,"/vaddr":6442923900,"@id":"AllocatePredefinedHandleUnit"}
 {"/rva":2690936,"/size":0,"/vaddr":6445141880,"@id":"BasepTimerQueueDoneFlag"}
-{"/rva":2697624,"/size":0,"/vaddr":6445148568,"@id":"BasepUEFLock"}
+{"/rva":2697656,"/size":0,"/vaddr":6445148600,"@id":"BasepUEFLock"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"CAEnumCertTypesForCAEx"}
 {"/procedure_size":32,"/rva":1126976,"/size":32,"/vaddr":6443577920,"@id":"CfEnumAppPolicy"}
 {"/procedure_size":32,"/rva":1126976,"/size":32,"/vaddr":6443577920,"@id":"CfOpenProgressEvent"}

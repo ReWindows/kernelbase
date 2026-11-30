@@ -105,7 +105,7 @@
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?ExpandCabFile@@YAJPEBG0@Z"}
 {"/rva":245576,"/size":0,"/vaddr":6442696520,"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z"}
 {"/rva":604808,"/size":544,"/vaddr":6443055752,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
-{"/rva":2696392,"/size":0,"/vaddr":6445147336,"@id":"?ppg@Globals@ARI@@2PEAVProcessPackageGraphEntry@2@EA"}
+{"/rva":2696424,"/size":0,"/vaddr":6445147368,"@id":"?ppg@Globals@ARI@@2PEAVProcessPackageGraphEntry@2@EA"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"ADsFreeEnumerator"}
 {"/procedure_size":179,"/rva":383920,"/size":179,"/vaddr":6442834864,"@id":"AppIntegrityExtensions::GetWindowsAppsLocation"}
 {"/rva":1120144,"/size":236,"/vaddr":6443571088,"@id":"BaseRegOpenClassKey"}

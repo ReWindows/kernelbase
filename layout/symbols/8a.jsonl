@@ -97,7 +97,7 @@
 {"/rva":153788,"/size":88,"/vaddr":6442604732,"@id":"?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z"}
 {"/rva":2698480,"/size":0,"/vaddr":6445149424,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/procedure_size":1583,"/rva":384108,"/size":1583,"/vaddr":6442835052,"@id":"AppIntegrityExtensions::GenerateListOfPackagesToValidate"}
-{"/rva":2698224,"/size":0,"/vaddr":6445149168,"@id":"AppcontainerUserNameSpaceSeparation"}
+{"/rva":2698256,"/size":0,"/vaddr":6445149200,"@id":"AppcontainerUserNameSpaceSeparation"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"CertCloseStore"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"CloseServiceHandle"}
 {"/procedure_size":4,"/rva":524432,"/size":4,"/vaddr":6442975376,"@id":"CmpST"}

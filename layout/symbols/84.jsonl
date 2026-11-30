@@ -104,7 +104,7 @@
 {"/rva":532992,"/size":0,"/vaddr":6442983936,"@id":"GetVirtualDiskPhysicalPath"}
 {"/rva":167452,"/size":1452,"/vaddr":6442618396,"@id":"GetVolumePathNameInternalW"}
 {"/rva":533200,"/size":0,"/vaddr":6442984144,"@id":"HamFullTrustClosePackageHandle"}
-{"/rva":2695864,"/size":0,"/vaddr":6445146808,"@id":"HotPatchSpareGlobal12"}
+{"/rva":2695896,"/size":0,"/vaddr":6445146840,"@id":"HotPatchSpareGlobal12"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"I_NetLogonGetAuthDataEx"}
 {"/procedure_size":20,"/rva":1131968,"/size":20,"/vaddr":6443582912,"@id":"InitPropVariantFromPropVariantVectorElem"}
 {"/rva":278188,"/size":84,"/vaddr":6442729132,"@id":"IsCPHashNodeLoaded"}

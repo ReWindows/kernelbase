@@ -126,7 +126,7 @@
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"GopherFindFirstFileA"}
 {"/rva":533200,"/size":0,"/vaddr":6442984144,"@id":"HamConnectForFullTrust"}
 {"/rva":533200,"/size":0,"/vaddr":6442984144,"@id":"HamSessionStateLogoffUser"}
-{"/rva":2695960,"/size":0,"/vaddr":6445146904,"@id":"HotPatchSpareGlobal7"}
+{"/rva":2695992,"/size":0,"/vaddr":6445146936,"@id":"HotPatchSpareGlobal7"}
 {"/procedure_size":4,"/rva":533184,"/size":4,"/vaddr":6442984128,"@id":"IEConfiguration_GetBool"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"IcmpSendEcho2"}
 {"/rva":586496,"/size":0,"/vaddr":6443037440,"@id":"IsBaseCheckAppcompatCacheWorkerPresent"}
@@ -279,7 +279,7 @@
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerpCreateIntegratorReportId"}
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_1_EvtExportLog"}
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtSaveChannelConfig"}
-{"/rva":2697296,"/size":0,"/vaddr":6445148240,"@id":"g_definedDefaultSortVersion"}
+{"/rva":2697328,"/size":0,"/vaddr":6445148272,"@id":"g_definedDefaultSortVersion"}
 {"/procedure_size":24,"/rva":628034,"/size":24,"/vaddr":6443078978,"@id":"lstrcpynW$filt$0"}
 {"/procedure_size":24,"/rva":622582,"/size":24,"/vaddr":6443073526,"@id":"lstrlenA$filt$0"}
 {"/procedure_size":4,"/rva":524432,"/size":4,"/vaddr":6442975376,"@id":"ualstrlenW"}

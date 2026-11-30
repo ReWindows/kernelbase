@@ -109,7 +109,7 @@
 {"/rva":271204,"/size":32,"/vaddr":6442722148,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/rva":1007376,"/size":664,"/vaddr":6443458320,"@id":"?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z"}
 {"/rva":591728,"/size":0,"/vaddr":6443042672,"@id":"?api_ms_win_core_winrt_l1_1_0_RoUninitialize@@YAXXZ"}
-{"/rva":2696696,"/size":0,"/vaddr":6445147640,"@id":"?g_enabledStateManager@details@wil@@3V?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@2@A"}
+{"/rva":2696728,"/size":0,"/vaddr":6445147672,"@id":"?g_enabledStateManager@details@wil@@3V?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@2@A"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"BCryptDeriveKeyPBKDF2"}
 {"/procedure_size":18,"/rva":533136,"/size":18,"/vaddr":6442984080,"@id":"BuildTrusteeWithSidA"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"CreateDefaultOpenPortRule"}
@@ -272,5 +272,5 @@
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetIsImmersiveColorUsingHighContrast"}
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_0_EvtCreateRenderContext"}
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_xaudio_platform_l1_1_0_XAudioHeapFree"}
-{"/rva":2697256,"/size":0,"/vaddr":6445148200,"@id":"gpACPHashN"}
+{"/rva":2697288,"/size":0,"/vaddr":6445148232,"@id":"gpACPHashN"}
 {"/rva":2596640,"/size":0,"/vaddr":6445047584,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-0_NULL_THUNK_DATA_DLB"}

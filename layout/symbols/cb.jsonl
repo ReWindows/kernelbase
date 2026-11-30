@@ -33,7 +33,7 @@
 {"/rva":2285160,"/size":0,"/vaddr":6444736104,"@id":"??_C@_0BG@PILECCDJ@FindNetbiosDomainName@"}
 {"/rva":2353040,"/size":0,"/vaddr":6444803984,"@id":"??_C@_0BH@CCHECGGA@SHGetKnownFolderIDList@"}
 {"/rva":2296888,"/size":0,"/vaddr":6444747832,"@id":"??_C@_0BH@HLCLICPB@GetObjectFromRotByPath@"}
-{"/rva":2491712,"/size":0,"/vaddr":6444942656,"@id":"??_C@_0BH@JBMBAGMN@Create?5?$CFws?5userSid?5?$CFws@"}
+{"/rva":2491720,"/size":0,"/vaddr":6444942664,"@id":"??_C@_0BH@JBMBAGMN@Create?5?$CFws?5userSid?5?$CFws@"}
 {"/rva":2430808,"/size":0,"/vaddr":6444881752,"@id":"??_C@_0BH@MJJKEBCG@sqlite3_thread_cleanup@"}
 {"/rva":2401296,"/size":0,"/vaddr":6444852240,"@id":"??_C@_0BI@LGCJPPAB@WcmEndIgnoreProfileList@"}
 {"/rva":2448944,"/size":0,"/vaddr":6444899888,"@id":"??_C@_0BI@OOJPJBLN@WFDGetProfileKeyInfoInt@"}
@@ -123,7 +123,7 @@
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"GetThemeBackgroundContentRect"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"GetWindowTextW"}
 {"/procedure_size":4,"/rva":514640,"/size":4,"/vaddr":6442965584,"@id":"HPALETTE_UserFree64"}
-{"/rva":2695880,"/size":0,"/vaddr":6445146824,"@id":"HotPatchSpareGlobal3"}
+{"/rva":2695912,"/size":0,"/vaddr":6445146856,"@id":"HotPatchSpareGlobal3"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"IConnectionPoint_InvokeWithCancel"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"I_NetLogonSamLogoff"}
 {"/procedure_size":19,"/rva":536800,"/size":19,"/vaddr":6442987744,"@id":"InitVariantFromGUIDAsString#1"}

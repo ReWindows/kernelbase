@@ -33,7 +33,7 @@
 {"/rva":1928080,"/size":0,"/vaddr":6444379024,"@id":"??_C@_0BG@MPCNPNLP@AreAnyAccessesGranted@"}
 {"/rva":2422216,"/size":0,"/vaddr":6444873160,"@id":"??_C@_0BG@PGMGHFPC@HttpIsHostHstsEnabled@"}
 {"/rva":2141720,"/size":0,"/vaddr":6444592664,"@id":"??_C@_0BH@KBKBBCKE@BrSendActivatorControl@"}
-{"/rva":2491512,"/size":0,"/vaddr":6444942456,"@id":"??_C@_0BH@OPAHBMK@RegCreateKeyEx?5?$CFws?5?$CFws@"}
+{"/rva":2491488,"/size":0,"/vaddr":6444942432,"@id":"??_C@_0BH@OPAHBMK@RegCreateKeyEx?5?$CFws?5?$CFws@"}
 {"/rva":2330176,"/size":0,"/vaddr":6444781120,"@id":"??_C@_0BI@BFMAJJKJ@NdrMesProcEncodeDecode3@"}
 {"/rva":1905576,"/size":0,"/vaddr":6444356520,"@id":"??_C@_0BI@FJOAHCLD@PsmQueryMaxMemoryUsage2@"}
 {"/rva":1997936,"/size":0,"/vaddr":6444448880,"@id":"??_C@_0BI@GMHFIKNP@WPTextInputClientCreate@"}

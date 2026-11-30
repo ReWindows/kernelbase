@@ -86,7 +86,7 @@
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmSpecVersion_From_TpmVersionInfo@@YAJIPEAEPEAIPEAG@Z"}
 {"/rva":471284,"/size":44,"/vaddr":6442922228,"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
 {"/rva":2687128,"/size":0,"/vaddr":6445138072,"@id":"?g_SbCachedModuleTable_Registry@@3U_SWITCHBRANCH_CACHED_MODULE_TABLE@@A"}
-{"/rva":2696280,"/size":0,"/vaddr":6445147224,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
+{"/rva":2696312,"/size":0,"/vaddr":6445147256,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":7,"/rva":532992,"/size":7,"/vaddr":6442983936,"@id":"AccTreeResetNamedSecurityInfo"}
 {"/rva":456864,"/size":64,"/vaddr":6442907808,"@id":"AddAce#1"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"AuthzModifyClaims"}

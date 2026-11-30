@@ -43,7 +43,7 @@
 {"/rva":2394464,"/size":0,"/vaddr":6444845408,"@id":"??_C@_0BO@LGILCFAC@GetThemeBackgroundContentRect@"}
 {"/rva":2259128,"/size":0,"/vaddr":6444710072,"@id":"??_C@_0BP@ILIHHJCN@MFCreateMFByteStreamOnStreamEx@"}
 {"/rva":2031288,"/size":0,"/vaddr":6444482232,"@id":"??_C@_0BP@KGFMHMEN@FECommon_CreatePlaceholderFile@"}
-{"/rva":2492072,"/size":0,"/vaddr":6444943016,"@id":"??_C@_0CA@BGLOJEDI@AppContainerLookupMoniker?5?$CFu?5?$CFu@"}
+{"/rva":2492080,"/size":0,"/vaddr":6444943024,"@id":"??_C@_0CA@BGLOJEDI@AppContainerLookupMoniker?5?$CFu?5?$CFu@"}
 {"/rva":1949416,"/size":0,"/vaddr":6444400360,"@id":"??_C@_0CC@MPMHAMHB@StartDeploymentOperationForRemo@"}
 {"/rva":2441128,"/size":0,"/vaddr":6444892072,"@id":"??_C@_0CF@BGKLHFCB@ServerLicensingGetPolicyInforma@"}
 {"/rva":2134176,"/size":0,"/vaddr":6444585120,"@id":"??_C@_0CF@DPEBCNGN@AuthzUnregisterCapChangeNotific@"}
@@ -76,7 +76,7 @@
 {"/rva":2511984,"/size":0,"/vaddr":6444962928,"@id":"??_C@_1FC@NKCIGBJM@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?2?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt@"}
 {"/rva":1871104,"/size":0,"/vaddr":6444322048,"@id":"??_C@_1FM@GIJBIGC@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAE?$AAx?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl@"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"?TpmUnattendedSetup@@YAXPEAUHWND__@@PEAUHINSTANCE__@@PEBGH@Z"}
-{"/rva":2696240,"/size":0,"/vaddr":6445147184,"@id":"?g_wil_details_pfnRtlUnsubscribeWnfNotificationWaitForCompletion@@3P6AJPEAU__WIL__WNF_USER_SUBSCRIPTION@@@ZEA"}
+{"/rva":2696272,"/size":0,"/vaddr":6445147216,"@id":"?g_wil_details_pfnRtlUnsubscribeWnfNotificationWaitForCompletion@@3P6AJPEAU__WIL__WNF_USER_SUBSCRIPTION@@@ZEA"}
 {"/rva":844636,"/size":88,"/vaddr":6443295580,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
 {"/rva":808868,"/size":360,"/vaddr":6443259812,"@id":"BasepCopyGetSMBCAChunkInfo"}
 {"/rva":1112208,"/size":80,"/vaddr":6443563152,"@id":"BasepIsKernelDebuggerPresent"}

@@ -251,7 +251,7 @@
 {"/rva":592240,"/size":0,"/vaddr":6443043184,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanAuthChallenge"}
 {"/rva":592240,"/size":0,"/vaddr":6443043184,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanScan"}
 {"/rva":1139656,"/size":0,"/vaddr":6443590600,"@id":"g_DllMap"}
-{"/rva":2698280,"/size":0,"/vaddr":6445149224,"@id":"g_ProcessAppKeyEvent"}
+{"/rva":2698312,"/size":0,"/vaddr":6445149256,"@id":"g_ProcessAppKeyEvent"}
 {"/rva":2693792,"/size":0,"/vaddr":6445144736,"@id":"g_pSortVersionDlls"}
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"glBufferData"}
 {"/procedure_size":7,"/rva":537600,"/size":7,"/vaddr":6442988544,"@id":"ldap_unbind"}

@@ -43,7 +43,7 @@
 {"/rva":2108432,"/size":0,"/vaddr":6444559376,"@id":"??_C@_0BO@HHDGMENP@containerdevicemanagement?4dll@"}
 {"/rva":2181832,"/size":0,"/vaddr":6444632776,"@id":"??_C@_0BO@OAGLEOGP@DriverStoreEnumDeviceDriversW@"}
 {"/rva":2187464,"/size":0,"/vaddr":6444638408,"@id":"??_C@_0BP@OGOEIDAM@ChangeCurrentAnimationScenario@"}
-{"/rva":2493824,"/size":0,"/vaddr":6444944768,"@id":"??_C@_0CA@DCIPPNCI@RtlGetControlSecurityDescriptor@"}
+{"/rva":2493832,"/size":0,"/vaddr":6444944776,"@id":"??_C@_0CA@DCIPPNCI@RtlGetControlSecurityDescriptor@"}
 {"/rva":2157232,"/size":0,"/vaddr":6444608176,"@id":"??_C@_0CB@EOIGCCGP@CoreUICallCreateConversationHos@"}
 {"/rva":2238408,"/size":0,"/vaddr":6444689352,"@id":"??_C@_0CC@KDENFEIM@NotifyStableUnicastIpAddressTab@"}
 {"/rva":1925208,"/size":0,"/vaddr":6444376152,"@id":"??_C@_0CE@MKIBGBPB@PerfQueryCounterSetRegistration@"}

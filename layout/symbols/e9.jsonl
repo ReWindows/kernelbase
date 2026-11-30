@@ -66,7 +66,7 @@
 {"/rva":2092880,"/size":0,"/vaddr":6444543824,"@id":"??_C@_0CP@MCJMJBBJ@ext?9ms?9win?9kernelbase?9processth@"}
 {"/rva":2311848,"/size":0,"/vaddr":6444762792,"@id":"??_C@_0DD@DMFKODEG@EnterprisePolicyManagerStore_Ge@"}
 {"/rva":2069664,"/size":0,"/vaddr":6444520608,"@id":"??_C@_0M@HOJIFDLJ@wimgapi?4dll@"}
-{"/rva":2491296,"/size":0,"/vaddr":6444942240,"@id":"??_C@_0M@KMLLHGDP@OpenAppxKey@"}
+{"/rva":2491336,"/size":0,"/vaddr":6444942280,"@id":"??_C@_0M@KMLLHGDP@OpenAppxKey@"}
 {"/rva":2502680,"/size":0,"/vaddr":6444953624,"@id":"??_C@_0N@BCAFEKCH@DispName?5?$CFws@"}
 {"/rva":1900104,"/size":0,"/vaddr":6444351048,"@id":"??_C@_0N@CMNFBGGC@GetTempPathA@"}
 {"/rva":2431336,"/size":0,"/vaddr":6444882280,"@id":"??_C@_0N@FFHNKLOL@sqlite3_step@"}
@@ -84,7 +84,7 @@
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"?ObjectStublessClient14@@YAXXZ"}
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"?ObjectStublessClient24@@YAXXZ"}
 {"/rva":495384,"/size":0,"/vaddr":6442946328,"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z"}
-{"/rva":2696560,"/size":0,"/vaddr":6445147504,"@id":"?g_szUCCanon@@3PAGA"}
+{"/rva":2696592,"/size":0,"/vaddr":6445147536,"@id":"?g_szUCCanon@@3PAGA"}
 {"/rva":2698520,"/size":0,"/vaddr":6445149464,"@id":"?s_pfnRtlDllShutdownInProgress@?1??RtlDllShutdownInProgress@details@wil@@YAEXZ@4P6AEXZEA"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ASN1BERDecZeroMultibyteString"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"BCryptUnregisterProvider"}
@@ -256,6 +256,6 @@
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_tsf_inputsetting_l1_1_0_SaveDefaultUserInputSettings"}
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtCreateRenderContext"}
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtNotifyEraNetworkStateSynchronized"}
-{"/rva":2698312,"/size":0,"/vaddr":6445149256,"@id":"pfnAdjustObjectAttributesForPrivateNamespace"}
+{"/rva":2698344,"/size":0,"/vaddr":6445149288,"@id":"pfnAdjustObjectAttributesForPrivateNamespace"}
 {"/rva":524432,"/size":0,"/vaddr":6442975376,"@id":"sqlite3_keyword_name"}
 {"/rva":524432,"/size":0,"/vaddr":6442975376,"@id":"sqlite3_value_numeric_type"}

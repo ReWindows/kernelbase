@@ -30,7 +30,7 @@
 {"/rva":2371096,"/size":0,"/vaddr":6444822040,"@id":"??_C@_0BI@HKCMJEOF@TpmGetDeviceInformation@"}
 {"/rva":2333640,"/size":0,"/vaddr":6444784584,"@id":"??_C@_0BI@MELLFDL@NetLocalGroupAddMembers@"}
 {"/rva":2239216,"/size":0,"/vaddr":6444690160,"@id":"??_C@_0BJ@DEMAEHBM@GetUnicastIpAddressEntry@"}
-{"/rva":2494128,"/size":0,"/vaddr":6444945072,"@id":"??_C@_0BJ@DINPLKHG@GetStateRootPathInternal@"}
+{"/rva":2494136,"/size":0,"/vaddr":6444945080,"@id":"??_C@_0BJ@DINPLKHG@GetStateRootPathInternal@"}
 {"/rva":1887048,"/size":0,"/vaddr":6444337992,"@id":"??_C@_0BJ@IDNJBAAH@GetPackageApplicationIds@"}
 {"/rva":2289232,"/size":0,"/vaddr":6444740176,"@id":"??_C@_0BJ@IIFOHOEC@UnRegisterBackupServices@"}
 {"/rva":2388880,"/size":0,"/vaddr":6444839824,"@id":"??_C@_0BJ@MBAAGFCG@AdjustWindowRectExForDpi@"}

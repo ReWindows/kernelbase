@@ -291,5 +291,5 @@
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_uxtheme_themes_l1_1_2_DrawThemeParentBackground"}
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_wer_reporting_l1_1_3_WerStoreUploadReport"}
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_winrt_storage_l1_2_0_PathContainedByManifestedKnownFolder_FullTrustCaller_ForPackage"}
-{"/rva":2696008,"/size":0,"/vaddr":6445146952,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}
+{"/rva":2696040,"/size":0,"/vaddr":6445146984,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}
 {"/rva":533184,"/size":0,"/vaddr":6442984128,"@id":"glIsVertexArrayOES"}

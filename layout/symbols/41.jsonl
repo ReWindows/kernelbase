@@ -89,7 +89,7 @@
 {"/rva":2488192,"/size":0,"/vaddr":6444939136,"@id":"??_C@_1FI@JGJNJMJL@?$AAO?$AAv?$AAe?$AAr?$AAr?$AAi?$AAd?$AAe?$AAR?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg@"}
 {"/rva":1867568,"/size":0,"/vaddr":6444318512,"@id":"??_C@_1HA@BNEPOLGC@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
 {"/rva":2468312,"/size":0,"/vaddr":6444919256,"@id":"??_C@_1O@NNBHKGPI@?$AA?2?$AAu?$AAs?$AAe?$AAr?$AA?2@"}
-{"/rva":2697632,"/size":0,"/vaddr":6445148576,"@id":"?ErrorLargeInt@@3T_LARGE_INTEGER@@A"}
+{"/rva":2697664,"/size":0,"/vaddr":6445148608,"@id":"?ErrorLargeInt@@3T_LARGE_INTEGER@@A"}
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"?NdrProxyForwardingFunction4@@YAXXZ"}
 {"/rva":975200,"/size":328,"/vaddr":6443426144,"@id":"?OpenPackage@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?RsopFileAccessCheckInternal@@YAJPEAGPEAXKPEAKPEAH@Z"}

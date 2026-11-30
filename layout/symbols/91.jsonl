@@ -9,7 +9,7 @@
 {"/rva":2222024,"/size":0,"/vaddr":6444672968,"@id":"??_C@_0BB@CHEFENKC@GetGlyphIndicesW@"}
 {"/rva":1898136,"/size":0,"/vaddr":6444349080,"@id":"??_C@_0BB@CMGKAGJ@MoveFileFromAppW@"}
 {"/rva":1982456,"/size":0,"/vaddr":6444433400,"@id":"??_C@_0BB@EIEKBKKA@NtGdiDdUnlockD3D@"}
-{"/rva":2493504,"/size":0,"/vaddr":6444944448,"@id":"??_C@_0BB@FCGEEBBI@RtlStringCchCatW@"}
+{"/rva":2493512,"/size":0,"/vaddr":6444944456,"@id":"??_C@_0BB@FCGEEBBI@RtlStringCchCatW@"}
 {"/rva":2143720,"/size":0,"/vaddr":6444594664,"@id":"??_C@_0BB@NBOIJPJ@CDPSetServicePid@"}
 {"/rva":1999200,"/size":0,"/vaddr":6444450144,"@id":"??_C@_0BB@OCMIJAGO@TermsrvDeleteKey@"}
 {"/rva":2297736,"/size":0,"/vaddr":6444748680,"@id":"??_C@_0BC@HKACPPFF@CoRegisterPSClsid@"}
@@ -83,7 +83,7 @@
 {"/rva":2191192,"/size":0,"/vaddr":6444642136,"@id":"??_C@_0CF@EECEPAIK@EdpUtilGetEnterpriseContextByPr@"}
 {"/rva":2080552,"/size":0,"/vaddr":6444531496,"@id":"??_C@_0CI@EAEFKOPP@ext?9ms?9win?9security?9winscard?9l1@"}
 {"/rva":2013328,"/size":0,"/vaddr":6444464272,"@id":"??_C@_0CI@OFCODHAP@CreateDirectoryJunctionsForSyst@"}
-{"/rva":2492776,"/size":0,"/vaddr":6444943720,"@id":"??_C@_0CJ@JHAGHEBO@GetStateRootSubfolderPath?5SYSTE@"}
+{"/rva":2492784,"/size":0,"/vaddr":6444943728,"@id":"??_C@_0CJ@JHAGHEBO@GetStateRootSubfolderPath?5SYSTE@"}
 {"/rva":2103840,"/size":0,"/vaddr":6444554784,"@id":"??_C@_0CK@MCAPIDBH@ext?9ms?9win?9appmodel?9activation?9@"}
 {"/rva":2258168,"/size":0,"/vaddr":6444709112,"@id":"??_C@_0CN@HKMNBLIH@MFCreateSharedMemoryMediaBuffer@"}
 {"/rva":2369504,"/size":0,"/vaddr":6444820448,"@id":"??_C@_0CP@GAPJCEBG@TpmManufacturerVersionInfo_From@"}
@@ -270,7 +270,7 @@
 {"/rva":591664,"/size":0,"/vaddr":6443042608,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_SHIsChildOrSelf"}
 {"/rva":591664,"/size":0,"/vaddr":6443042608,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetThemeFont"}
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_wwaext_module_l1_1_0_GetExtensionWebModuleCount"}
-{"/rva":2697264,"/size":0,"/vaddr":6445148208,"@id":"gNlsProcessCacheLock"}
+{"/rva":2697296,"/size":0,"/vaddr":6445148240,"@id":"gNlsProcessCacheLock"}
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"glBlendFuncSeparate"}
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"glFlush"}
 {"/rva":524432,"/size":0,"/vaddr":6442975376,"@id":"sqlite3_value_bytes"}

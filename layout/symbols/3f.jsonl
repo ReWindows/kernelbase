@@ -98,7 +98,7 @@
 {"/rva":524432,"/size":0,"/vaddr":6442975376,"@id":"?ValidateWaveFormat@@YAHPEBUtWAVEFORMATEX@@@Z"}
 {"/rva":1041372,"/size":328,"/vaddr":6443492316,"@id":"?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z"}
 {"/rva":609072,"/size":0,"/vaddr":6443060016,"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
-{"/rva":2696544,"/size":0,"/vaddr":6445147488,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
+{"/rva":2696576,"/size":0,"/vaddr":6445147520,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"AccountsMgmtDiscoverExchangeServerConfig"}
 {"/procedure_size":7,"/rva":532992,"/size":7,"/vaddr":6442983936,"@id":"AppCacheFreeIESpace"}
 {"/procedure_size":7,"/rva":532640,"/size":7,"/vaddr":6442983584,"@id":"ApphelpCheckRunAppEx"}
@@ -261,7 +261,7 @@
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_security_efswrt_l1_1_2_CdplProtectSecretToLevel"}
 {"/rva":591664,"/size":0,"/vaddr":6443042608,"@id":"ext_ms_win_session_usermgr_l1_1_0_UMgrFreeUserCredentials"}
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_xaudio_platform_l1_1_0_CreateXmaBufferEngine"}
-{"/rva":2695824,"/size":0,"/vaddr":6445146768,"@id":"g_deviceModelInformationPopulated"}
+{"/rva":2695856,"/size":0,"/vaddr":6445146800,"@id":"g_deviceModelInformationPopulated"}
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"glScissor"}
 {"/procedure_size":7,"/rva":537600,"/size":7,"/vaddr":6442988544,"@id":"ldap_unbind_s"}
 {"/rva":2068224,"/size":0,"/vaddr":6444519168,"@id":"sYearMonth_buffer"}

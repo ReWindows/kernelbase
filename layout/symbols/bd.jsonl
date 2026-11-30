@@ -93,7 +93,7 @@
 {"/rva":941700,"/size":120,"/vaddr":6443392644,"@id":"?LogDeleteFileError@Logging@@SAJPEBGJ@Z"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmCertGetHealthStatusCode@@YAJPEAIPEAG@Z"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmIsCommandBlocked@@YAJIPEAI@Z"}
-{"/rva":2471123,"/size":0,"/vaddr":6444922067,"@id":"?_tlgEvent@?3??ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
+{"/rva":2471398,"/size":0,"/vaddr":6444922342,"@id":"?_tlgEvent@?3??ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ASN1DEREncChar16String"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"BCryptRegisterConfigChangeNotify"}
 {"/procedure_size":4,"/rva":524432,"/size":4,"/vaddr":6442975376,"@id":"BSTR_UserSize64"}

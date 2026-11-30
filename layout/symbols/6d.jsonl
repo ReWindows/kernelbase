@@ -2,7 +2,7 @@
 {"/rva":2069016,"/size":0,"/vaddr":6444519960,"@id":"??_C@_08DMJLHCFA@wldp?4dll@"}
 {"/rva":2255368,"/size":0,"/vaddr":6444706312,"@id":"??_C@_0BA@BBFJMFKI@MFPutWorkItemEx@"}
 {"/rva":1906272,"/size":0,"/vaddr":6444357216,"@id":"??_C@_0BA@EIJLLHLJ@PsmTimerCleanup@"}
-{"/rva":2493712,"/size":0,"/vaddr":6444944656,"@id":"??_C@_0BA@GIEDEMKJ@RtlCreateAcl?5?$CFu@"}
+{"/rva":2493720,"/size":0,"/vaddr":6444944664,"@id":"??_C@_0BA@GIEDEMKJ@RtlCreateAcl?5?$CFu@"}
 {"/rva":2185080,"/size":0,"/vaddr":6444636024,"@id":"??_C@_0BA@MHIGLGME@InitProcessPriv@"}
 {"/rva":1907600,"/size":0,"/vaddr":6444358544,"@id":"??_C@_0BB@BEPJHCDA@PathIsValidCharW@"}
 {"/rva":1977152,"/size":0,"/vaddr":6444428096,"@id":"??_C@_0BB@BLMDBJGB@GdiGetPageHandle@"}
@@ -72,7 +72,7 @@
 {"/rva":2383928,"/size":0,"/vaddr":6444834872,"@id":"??_C@_0M@HGGHLJPA@GrayStringW@"}
 {"/rva":2074560,"/size":0,"/vaddr":6444525504,"@id":"??_C@_0M@IIMDFOL@hotplug?4dll@"}
 {"/rva":2408080,"/size":0,"/vaddr":6444859024,"@id":"??_C@_0M@KJGPJEPA@WsDecodeUrl@"}
-{"/rva":2494376,"/size":0,"/vaddr":6444945320,"@id":"??_C@_0M@MEAFOCCB@Package?5?$CFws@"}
+{"/rva":2494384,"/size":0,"/vaddr":6444945328,"@id":"??_C@_0M@MEAFOCCB@Package?5?$CFws@"}
 {"/rva":2074928,"/size":0,"/vaddr":6444525872,"@id":"??_C@_0N@PCPPKBNL@fhsvcctl?4dll@"}
 {"/rva":2240528,"/size":0,"/vaddr":6444691472,"@id":"??_C@_0O@IFPLANOC@GetIfTable2Ex@"}
 {"/rva":2387840,"/size":0,"/vaddr":6444838784,"@id":"??_C@_0P@FHPHEDCO@CreateDesktopA@"}
@@ -97,7 +97,7 @@
 {"/rva":269848,"/size":0,"/vaddr":6442720792,"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmRemoveRegisteredWindowsAIK@@YAJXZ"}
 {"/rva":2686432,"/size":0,"/vaddr":6445137376,"@id":"?perMachineSidNameMappingsRegistryLocation@@3UCOMMON_STRING@Common@@A"}
-{"/rva":2697136,"/size":0,"/vaddr":6445148080,"@id":"?s_threadFailureCallbacks@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
+{"/rva":2697168,"/size":0,"/vaddr":6445148112,"@id":"?s_threadFailureCallbacks@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
 {"/rva":158004,"/size":1716,"/vaddr":6442608948,"@id":"BaseDllFormatMessage"}
 {"/rva":2690504,"/size":0,"/vaddr":6445141448,"@id":"BasepFiberCookie"}
 {"/rva":1126944,"/size":0,"/vaddr":6443577888,"@id":"CheckMemoryGates"}

@@ -48,7 +48,7 @@
 {"/rva":2460496,"/size":0,"/vaddr":6444911440,"@id":"??_C@_0CB@ECKOHDFE@PsmQueryBackgroundActivationTyp@"}
 {"/rva":2146080,"/size":0,"/vaddr":6444597024,"@id":"??_C@_0CC@CJEOFIKC@CDPCreateCallbackNotifierIntern@"}
 {"/rva":2188232,"/size":0,"/vaddr":6444639176,"@id":"??_C@_0CC@NBGKNGGE@DusmGetConnectionListNetworkUsa@"}
-{"/rva":2492864,"/size":0,"/vaddr":6444943808,"@id":"??_C@_0CD@IDLMELJB@GetStateRootSubfolderPath?5SETTI@"}
+{"/rva":2492872,"/size":0,"/vaddr":6444943816,"@id":"??_C@_0CD@IDLMELJB@GetStateRootSubfolderPath?5SETTI@"}
 {"/rva":2169440,"/size":0,"/vaddr":6444620384,"@id":"??_C@_0CD@ILJMDDNM@DavCheckAndConvertHttpUrlToUncN@"}
 {"/rva":1985752,"/size":0,"/vaddr":6444436696,"@id":"??_C@_0CE@LDBEBLFN@NtGdiGetOutlineTextMetricsInter@"}
 {"/rva":2113288,"/size":0,"/vaddr":6444564232,"@id":"??_C@_0CE@MEGAGNNI@api?9ms?9win?9security?9base?9l1?92?91@"}
@@ -118,7 +118,7 @@
 {"/rva":430472,"/size":960,"/vaddr":6442881416,"@id":"GetNumberString"}
 {"/procedure_size":32,"/rva":1126976,"/size":32,"/vaddr":6443577920,"@id":"GetPrintOutputInfo"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"GetTextCharsetInfo"}
-{"/rva":2695872,"/size":0,"/vaddr":6445146816,"@id":"HotPatchSpareGlobal1"}
+{"/rva":2695904,"/size":0,"/vaddr":6445146848,"@id":"HotPatchSpareGlobal1"}
 {"/procedure_size":7,"/rva":532992,"/size":7,"/vaddr":6442983936,"@id":"HttpIndicatePageLoadComplete"}
 {"/procedure_size":4,"/rva":514640,"/size":4,"/vaddr":6442965584,"@id":"IECompatLogDirectXFilterPrefix"}
 {"/procedure_size":7,"/rva":532640,"/size":7,"/vaddr":6442983584,"@id":"IECompatLogEvent"}

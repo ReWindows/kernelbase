@@ -53,7 +53,7 @@
 {"/rva":2120272,"/size":0,"/vaddr":6444571216,"@id":"??_C@_0CD@GKJHPKEP@api?9ms?9win?9core?9psm?9plm?9l1?91?93?4@"}
 {"/rva":2146848,"/size":0,"/vaddr":6444597792,"@id":"??_C@_0CD@GOGOIPBF@CDPCreateActivityStoreInfoInter@"}
 {"/rva":2069376,"/size":0,"/vaddr":6444520320,"@id":"??_C@_0CG@PBBKHKFG@windowsperformancerecordercontr@"}
-{"/rva":2490936,"/size":0,"/vaddr":6444941880,"@id":"??_C@_0CG@PPKEFKIA@RemoveStateNameFromList?5?$CFws?5?$CFws@"}
+{"/rva":2490912,"/size":0,"/vaddr":6444941856,"@id":"??_C@_0CG@PPKEFKIA@RemoveStateNameFromList?5?$CFws?5?$CFws@"}
 {"/rva":2115024,"/size":0,"/vaddr":6444565968,"@id":"??_C@_0CI@EPIAACCA@api?9ms?9win?9rtcore?9navigation?9l1@"}
 {"/rva":2081688,"/size":0,"/vaddr":6444532632,"@id":"??_C@_0CI@HEOGPPCI@ext?9ms?9win?9security?9chambers?9l1@"}
 {"/rva":2436896,"/size":0,"/vaddr":6444887840,"@id":"??_C@_0CI@OJABPKJK@WinStationUnRegisterConsoleNoti@"}
@@ -113,7 +113,7 @@
 {"/rva":849808,"/size":48,"/vaddr":6443300752,"@id":"GetPtrCalData"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"GetUrlCacheConfigInfoW"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"HNetCfgStopSharing"}
-{"/rva":2695904,"/size":0,"/vaddr":6445146848,"@id":"HotPatchSpareGlobal9"}
+{"/rva":2695936,"/size":0,"/vaddr":6445146880,"@id":"HotPatchSpareGlobal9"}
 {"/procedure_size":4,"/rva":514640,"/size":4,"/vaddr":6442965584,"@id":"IEShims_Uninitialize"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"IUnknown_EnableModeless"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"I_NetLogonNewChangeLog"}

@@ -10,7 +10,7 @@
 {"/rva":2194664,"/size":0,"/vaddr":6444645608,"@id":"??_C@_0BA@PGMHCPK@MappingDoAction@"}
 {"/rva":2220008,"/size":0,"/vaddr":6444670952,"@id":"??_C@_0BB@EBNIMNBN@FaxEnumMessagesW@"}
 {"/rva":2222728,"/size":0,"/vaddr":6444673672,"@id":"??_C@_0BC@DJOAGEOM@EnumFontFamiliesW@"}
-{"/rva":2492680,"/size":0,"/vaddr":6444943624,"@id":"??_C@_0BC@OEEFHFFI@RtlStringCchCopyW@"}
+{"/rva":2492688,"/size":0,"/vaddr":6444943632,"@id":"??_C@_0BC@OEEFHFFI@RtlStringCchCopyW@"}
 {"/rva":2168648,"/size":0,"/vaddr":6444619592,"@id":"??_C@_0BD@BGDCHDKF@D3D10CreateDevice1@"}
 {"/rva":2207040,"/size":0,"/vaddr":6444657984,"@id":"??_C@_0BD@FMEEEBCD@Isv6AddressesEmpty@"}
 {"/rva":2455736,"/size":0,"/vaddr":6444906680,"@id":"??_C@_0BD@FNMCOIBC@WTSCreateListenerW@"}
@@ -36,7 +36,7 @@
 {"/rva":2391064,"/size":0,"/vaddr":6444842008,"@id":"??_C@_0BI@OKJCHABA@ConvertSchedPlusToRenTz@"}
 {"/rva":2243192,"/size":0,"/vaddr":6444694136,"@id":"??_C@_0BJ@DDLBHLAG@NetpManageMachineSecret2@"}
 {"/rva":1884952,"/size":0,"/vaddr":6444335896,"@id":"??_C@_0BJ@LLPCGDIE@PackageSidFromFamilyName@"}
-{"/rva":2494160,"/size":0,"/vaddr":6444945104,"@id":"??_C@_0BJ@MECGMBEM@RtlStringCchCatW?5PROFILE@"}
+{"/rva":2494168,"/size":0,"/vaddr":6444945112,"@id":"??_C@_0BJ@MECGMBEM@RtlStringCchCatW?5PROFILE@"}
 {"/rva":2196352,"/size":0,"/vaddr":6444647296,"@id":"??_C@_0BJ@NAACHCLJ@JetOSSnapshotTruncateLog@"}
 {"/rva":1911496,"/size":0,"/vaddr":6444362440,"@id":"??_C@_0BK@GFBMCCKC@WindowsDeleteStringBuffer@"}
 {"/rva":2413168,"/size":0,"/vaddr":6444864112,"@id":"??_C@_0BK@ICLILCNH@IsMiracastSupportedByWlan@"}

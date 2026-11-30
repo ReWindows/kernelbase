@@ -106,8 +106,8 @@
 {"/rva":280832,"/size":0,"/vaddr":6442731776,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmCreateHealthAttestationClaim@@YAJ_KKPEAEPEAK1PEAGPEAI@Z"}
 {"/rva":608800,"/size":272,"/vaddr":6443059744,"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"}
-{"/rva":2696264,"/size":0,"/vaddr":6445147208,"@id":"?g_wil_details_internalGetFeatureEnabledState@@3P6A?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@ZEA"}
-{"/rva":2696112,"/size":0,"/vaddr":6445147056,"@id":"?g_wil_details_ntdllModuleHandle@@3PEAUHINSTANCE__@@EA"}
+{"/rva":2696296,"/size":0,"/vaddr":6445147240,"@id":"?g_wil_details_internalGetFeatureEnabledState@@3P6A?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@ZEA"}
+{"/rva":2696144,"/size":0,"/vaddr":6445147088,"@id":"?g_wil_details_ntdllModuleHandle@@3PEAUHINSTANCE__@@EA"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"AcquireCredentialsHandleA"}
 {"/procedure_size":7,"/rva":533216,"/size":7,"/vaddr":6442984160,"@id":"AppxOnSecurityProblem"}
 {"/rva":1126832,"/size":0,"/vaddr":6443577776,"@id":"CGMIsAdministrator"}

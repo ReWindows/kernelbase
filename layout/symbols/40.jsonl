@@ -1,7 +1,7 @@
 {"/rva":2221424,"/size":0,"/vaddr":6444672368,"@id":"??_C@_06LFDPENMG@PatBlt@"}
 {"/rva":2463044,"/size":0,"/vaddr":6444913988,"@id":"??_C@_06MGOHGGFD@GetAce@"}
 {"/rva":2194920,"/size":0,"/vaddr":6444645864,"@id":"??_C@_07CNPABFMI@JetTerm@"}
-{"/rva":2494112,"/size":0,"/vaddr":6444945056,"@id":"??_C@_08PEJFBAGK@Allocate@"}
+{"/rva":2494120,"/size":0,"/vaddr":6444945064,"@id":"??_C@_08PEJFBAGK@Allocate@"}
 {"/rva":2107240,"/size":0,"/vaddr":6444558184,"@id":"??_C@_09GNGNOBAA@dsreg?4dll@"}
 {"/rva":1945360,"/size":0,"/vaddr":6444396304,"@id":"??_C@_0BA@EKOJIAFF@BaseRegFlushKey@"}
 {"/rva":2198632,"/size":0,"/vaddr":6444649576,"@id":"??_C@_0BA@PPMPFNLC@JetDefragment2W@"}
@@ -87,7 +87,7 @@
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmCertGetHealthForceRetrieve@@YAJPEAHPEAG@Z"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmGetSrkADThumbprint@@YAJIPEBEPEAIPEAE@Z"}
 {"/rva":224472,"/size":0,"/vaddr":6442675416,"@id":"?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_GATHER@@1@Z"}
-{"/rva":2696128,"/size":0,"/vaddr":6445147072,"@id":"?functions@BcryptLibrary@Common@@0PAP6A_JXZA"}
+{"/rva":2696160,"/size":0,"/vaddr":6445147104,"@id":"?functions@BcryptLibrary@Common@@0PAP6A_JXZA"}
 {"/procedure_size":7,"/rva":533200,"/size":7,"/vaddr":6442984144,"@id":"AuthBrokerFreeClientContext"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"BackupEventLogA"}
 {"/rva":2690784,"/size":0,"/vaddr":6445141728,"@id":"BaseNtdllRtlUserFiberStartAddress"}

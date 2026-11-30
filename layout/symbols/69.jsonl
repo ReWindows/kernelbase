@@ -9,7 +9,7 @@
 {"/rva":1907176,"/size":0,"/vaddr":6444358120,"@id":"??_C@_0BA@NKPIEENO@PathFileExistsA@"}
 {"/rva":2160424,"/size":0,"/vaddr":6444611368,"@id":"??_C@_0BB@COKEJEO@CryptEnumOIDInfo@"}
 {"/rva":2385872,"/size":0,"/vaddr":6444836816,"@id":"??_C@_0BB@EHAGBCIE@GetDesktopWindow@"}
-{"/rva":2491760,"/size":0,"/vaddr":6444942704,"@id":"??_C@_0BB@HLLGOKJK@StringCchLengthW@"}
+{"/rva":2491768,"/size":0,"/vaddr":6444942712,"@id":"??_C@_0BB@HLLGOKJK@StringCchLengthW@"}
 {"/rva":1922208,"/size":0,"/vaddr":6444373152,"@id":"??_C@_0BB@IMDFAHAK@mciSetDriverData@"}
 {"/rva":1959816,"/size":0,"/vaddr":6444410760,"@id":"??_C@_0BC@FGGDCBG@ClusterRegOpenKey@"}
 {"/rva":2333544,"/size":0,"/vaddr":6444784488,"@id":"??_C@_0BC@GPBGDCIB@NetLocalGroupEnum@"}
@@ -54,7 +54,7 @@
 {"/rva":2410624,"/size":0,"/vaddr":6444861568,"@id":"??_C@_0BO@GJELGDGE@WerpGetPathOfWERTempDirectory@"}
 {"/rva":2317648,"/size":0,"/vaddr":6444768592,"@id":"??_C@_0BP@FOOJHPCJ@PSCreateMultiplexPropertyStore@"}
 {"/rva":2465528,"/size":0,"/vaddr":6444916472,"@id":"??_C@_0BP@ILBGGFJN@BuildTrusteeWithObjectsAndSidA@"}
-{"/rva":2494464,"/size":0,"/vaddr":6444945408,"@id":"??_C@_0CA@HDJJGJEC@GetSecureStateRootSubfolderPath@"}
+{"/rva":2494472,"/size":0,"/vaddr":6444945416,"@id":"??_C@_0CA@HDJJGJEC@GetSecureStateRootSubfolderPath@"}
 {"/rva":2318408,"/size":0,"/vaddr":6444769352,"@id":"??_C@_0CA@PJIKDKAI@InitPropVariantFromUInt16Vector@"}
 {"/rva":2264176,"/size":0,"/vaddr":6444715120,"@id":"??_C@_0CB@FKPFMMC@MprAdminRoutingDomainSetConfigE@"}
 {"/rva":2157272,"/size":0,"/vaddr":6444608216,"@id":"??_C@_0CE@HICLAODL@CoreUICallComputeMaximumMessage@"}
@@ -87,7 +87,7 @@
 {"/rva":479332,"/size":140,"/vaddr":6442930276,"@id":"?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z"}
 {"/rva":969452,"/size":240,"/vaddr":6443420396,"@id":"?SetPackageNameAlias@ProcessPackageGraphEntry@ARI@@QEAAJPEBG@Z"}
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_RpcHandleProxyProcessCreated@@YAJPEAUIAudioProcess@@@Z"}
-{"/rva":2698160,"/size":0,"/vaddr":6445149104,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@details@3@XZ@4V453@A"}
+{"/rva":2698192,"/size":0,"/vaddr":6445149136,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_WCOSDeveloperMode@@@details@3@XZ@4V453@A"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"ADsGetLastError"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ASN1_Encode"}
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"AddPackageToPreinstalledAppsVolume"}

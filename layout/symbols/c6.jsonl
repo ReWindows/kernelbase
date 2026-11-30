@@ -125,7 +125,7 @@
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"GetNotificationPayload"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"GetServiceKeyNameW"}
 {"/rva":533200,"/size":0,"/vaddr":6442984144,"@id":"HamDebugOpenPackageHandle"}
-{"/rva":2695840,"/size":0,"/vaddr":6445146784,"@id":"HotPatchSpareGlobal2"}
+{"/rva":2695872,"/size":0,"/vaddr":6445146816,"@id":"HotPatchSpareGlobal2"}
 {"/rva":263260,"/size":512,"/vaddr":6442714204,"@id":"InsertSortHashNode"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"InternetQueryDataAvailable"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"InternetShowSecurityInfoByURLW"}

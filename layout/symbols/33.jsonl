@@ -92,7 +92,7 @@
 {"/rva":532992,"/size":0,"/vaddr":6442983936,"@id":"?PAL_FWResetIndicatedTupleInUse@Nfp@@YAKW4_tag_FW_TUPLE_COLLECTION_TYPE@@PEBG_K@Z"}
 {"/rva":311220,"/size":0,"/vaddr":6442762164,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
 {"/rva":608092,"/size":76,"/vaddr":6443059036,"@id":"?UnsubscribeWilWnf@details@wil@@YAXPEAU__WIL__WNF_USER_SUBSCRIPTION@@@Z"}
-{"/rva":2696688,"/size":0,"/vaddr":6445147632,"@id":"?g_lockUC@@3JA"}
+{"/rva":2696720,"/size":0,"/vaddr":6445147664,"@id":"?g_lockUC@@3JA"}
 {"/rva":524432,"/size":0,"/vaddr":6442975376,"@id":"?sqlite3_win32_utf8_to_mbcs@@YAPEADPEBD@Z"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"ASN1BERDecUTF8String"}
 {"/rva":16208,"/size":128,"/vaddr":6442467152,"@id":"AllocConsole"}

@@ -1,4 +1,4 @@
-{"/rva":2494048,"/size":0,"/vaddr":6444944992,"@id":"??_C@_07GIMNKNJJ@Size?5?$CFu@"}
+{"/rva":2494056,"/size":0,"/vaddr":6444945000,"@id":"??_C@_07GIMNKNJJ@Size?5?$CFu@"}
 {"/rva":2295096,"/size":0,"/vaddr":6444746040,"@id":"??_C@_0BA@BHMOIPMP@HWND_UserSize64@"}
 {"/rva":2239112,"/size":0,"/vaddr":6444690056,"@id":"??_C@_0BA@CBGGGMBA@IcmpCloseHandle@"}
 {"/rva":2338504,"/size":0,"/vaddr":6444789448,"@id":"??_C@_0BA@DGCDFCMK@SampGetObjectSD@"}
@@ -34,7 +34,7 @@
 {"/rva":2413944,"/size":0,"/vaddr":6444864888,"@id":"??_C@_0BG@IINMHEPE@WinBioEnumEnrollments@"}
 {"/rva":1939624,"/size":0,"/vaddr":6444390568,"@id":"??_C@_0BG@KODLIIDA@XboxH265CodecH265Init@"}
 {"/rva":2224944,"/size":0,"/vaddr":6444675888,"@id":"??_C@_0BG@LIPDAPJN@GdipSaveImageToStream@"}
-{"/rva":2491344,"/size":0,"/vaddr":6444942288,"@id":"??_C@_0BG@NAMDLKAM@RegCreateKeyEx?5?$CFws?5?$CFu@"}
+{"/rva":2491400,"/size":0,"/vaddr":6444942344,"@id":"??_C@_0BG@NAMDLKAM@RegCreateKeyEx?5?$CFws?5?$CFu@"}
 {"/rva":2352456,"/size":0,"/vaddr":6444803400,"@id":"??_C@_0BH@DOMPBGME@SHPathPrepareForWriteW@"}
 {"/rva":2293816,"/size":0,"/vaddr":6444744760,"@id":"??_C@_0BH@HLJGLHAF@ObjectStublessClient17@"}
 {"/rva":1953632,"/size":0,"/vaddr":6444404576,"@id":"??_C@_0BH@KLNIEJBH@TryGetCustomModelPaths@"}
@@ -64,7 +64,7 @@
 {"/rva":2318376,"/size":0,"/vaddr":6444769320,"@id":"??_C@_0CA@FDDGBMHE@InitPropVariantFromUInt32Vector@"}
 {"/rva":1988752,"/size":0,"/vaddr":6444439696,"@id":"??_C@_0CB@GBJHOBDH@NtGdiXLATEOBJ_hGetColorTransfor@"}
 {"/rva":2366728,"/size":0,"/vaddr":6444817672,"@id":"??_C@_0CD@FBHOFHGN@TetheringGetSharedInterfaceIndi@"}
-{"/rva":2490832,"/size":0,"/vaddr":6444941776,"@id":"??_C@_0CD@LDIJLHJC@NtDeleteWnfStateName?5?$CFws?5?$CFws?5?$CFI@"}
+{"/rva":2490872,"/size":0,"/vaddr":6444941816,"@id":"??_C@_0CD@LDIJLHJC@NtDeleteWnfStateName?5?$CFws?5?$CFws?5?$CFI@"}
 {"/rva":1967104,"/size":0,"/vaddr":6444418048,"@id":"??_C@_0CE@JGHMCPCI@QueryApplicationInterruptiveUIS@"}
 {"/rva":2256272,"/size":0,"/vaddr":6444707216,"@id":"??_C@_0CF@DGIKHIFC@MFHasLocallyRegisteredSchemeHan@"}
 {"/rva":1888840,"/size":0,"/vaddr":6444339784,"@id":"??_C@_0CF@OLKOPLEK@CheckIfStateChangeNotificationE@"}

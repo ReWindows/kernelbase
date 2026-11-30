@@ -44,7 +44,7 @@
 {"/rva":2317952,"/size":0,"/vaddr":6444768896,"@id":"??_C@_0BL@IJEDLHJO@InitVariantFromStringArray@"}
 {"/rva":2464016,"/size":0,"/vaddr":6444914960,"@id":"??_C@_0BM@DJOHMJOB@CredWriteDomainCredentialsW@"}
 {"/rva":1896456,"/size":0,"/vaddr":6444347400,"@id":"??_C@_0BM@FAICCLGO@InternalNotifyDDStartOrStop@"}
-{"/rva":2493056,"/size":0,"/vaddr":6444944000,"@id":"??_C@_0BN@NLDEIJHA@GetSubfolderPath?5?$CFws?5size?5?$CFu@"}
+{"/rva":2493064,"/size":0,"/vaddr":6444944008,"@id":"??_C@_0BN@NLDEIJHA@GetSubfolderPath?5?$CFws?5size?5?$CFu@"}
 {"/rva":2012744,"/size":0,"/vaddr":6444463688,"@id":"??_C@_0BO@DGOFCAC@PTConvertPrintTicketToDevMode@"}
 {"/rva":2132560,"/size":0,"/vaddr":6444583504,"@id":"??_C@_0BO@OOIEIKBM@StartDeploymentImplementation@"}
 {"/rva":2133416,"/size":0,"/vaddr":6444584360,"@id":"??_C@_0BP@OMOGAAHM@CancelDeploymentImplementation@"}

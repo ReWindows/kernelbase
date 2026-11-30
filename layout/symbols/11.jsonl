@@ -247,6 +247,6 @@
 {"/rva":591664,"/size":0,"/vaddr":6443042608,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_SHIsChildOrSelf"}
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_0_EvtOpenChannelConfig"}
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaIsPegasusConsole"}
-{"/rva":2697248,"/size":0,"/vaddr":6445148192,"@id":"hCodePageKey"}
+{"/rva":2697280,"/size":0,"/vaddr":6445148224,"@id":"hCodePageKey"}
 {"/procedure_size":5,"/rva":533392,"/size":5,"/vaddr":6442984336,"@id":"inet_addr"}
 {"/procedure_size":7,"/rva":532640,"/size":7,"/vaddr":6442983584,"@id":"mixerGetLineInfoW"}

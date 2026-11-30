@@ -285,5 +285,5 @@
 {"/rva":591664,"/size":0,"/vaddr":6443042608,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetThemeTimingFunction"}
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtCreateRenderContext"}
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"ext_ms_win_wwaext_module_l1_1_0_GetExtensionWebMultiThreadedModuleFactory"}
-{"/rva":2697392,"/size":0,"/vaddr":6445148336,"@id":"g_RegKrnGlobalState"}
+{"/rva":2697424,"/size":0,"/vaddr":6445148368,"@id":"g_RegKrnGlobalState"}
 {"/rva":524432,"/size":0,"/vaddr":6442975376,"@id":"sqlite3_busy_timeout"}

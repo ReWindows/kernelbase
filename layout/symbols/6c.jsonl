@@ -40,7 +40,7 @@
 {"/rva":1937720,"/size":0,"/vaddr":6444388664,"@id":"??_C@_0BH@OLDCKIJH@CreateResultSetFactory@"}
 {"/rva":2022496,"/size":0,"/vaddr":6444473440,"@id":"??_C@_0BH@PLHONEBC@SensorSetBarThresholds@"}
 {"/rva":2008048,"/size":0,"/vaddr":6444458992,"@id":"??_C@_0BI@CBLKONJL@RegisterRawInputDevices@"}
-{"/rva":2491816,"/size":0,"/vaddr":6444942760,"@id":"??_C@_0BI@CLGACNMC@Package?5?$CFws?5userSid?5?$CFws@"}
+{"/rva":2491824,"/size":0,"/vaddr":6444942768,"@id":"??_C@_0BI@CLGACNMC@Package?5?$CFws?5userSid?5?$CFws@"}
 {"/rva":2322296,"/size":0,"/vaddr":6444773240,"@id":"??_C@_0BI@DBLNBJGI@RasUserEnableManualDial@"}
 {"/rva":1981264,"/size":0,"/vaddr":6444432208,"@id":"??_C@_0BI@KCPKIJBM@NtGdiDdCanCreateSurface@"}
 {"/rva":2155856,"/size":0,"/vaddr":6444606800,"@id":"??_C@_0BI@NEFPGBP@UnregisterComputeSystem@"}
@@ -103,7 +103,7 @@
 {"/rva":960956,"/size":236,"/vaddr":6443411900,"@id":"?FormatProductId@ReservedForLocalUse@@YA_NPEBU_GUID@@PEAIPEAG@Z"}
 {"/rva":269592,"/size":0,"/vaddr":6442720536,"@id":"?ReportFailure_Msg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
 {"/rva":935656,"/size":52,"/vaddr":6443386600,"@id":"?Return_GetLastErrorMsg@in1diag3@details@wil@@YAJPEAXIPEBD1ZZ"}
-{"/rva":2471433,"/size":0,"/vaddr":6444922377,"@id":"?_tlgEvent@?3??ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
+{"/rva":2471123,"/size":0,"/vaddr":6444922067,"@id":"?_tlgEvent@?3??ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
 {"/rva":2700272,"/size":0,"/vaddr":6445151216,"@id":"?tempNameBuffer@?1??EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ@4PAGA"}
 {"/procedure_size":7,"/rva":533216,"/size":7,"/vaddr":6442984160,"@id":"AccessibleChildren"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"AddMonitorW"}

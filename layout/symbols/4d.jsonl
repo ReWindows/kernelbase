@@ -67,9 +67,9 @@
 {"/rva":1873312,"/size":0,"/vaddr":6444324256,"@id":"??_C@_1EG@PELBCFBM@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAM?$AAi?$AAr?$AAa?$AAc?$AAa?$AAs@"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmManufacturerId_From_TpmVersionInfo@@YAJIPEAEPEAI@Z"}
 {"/rva":843708,"/size":52,"/vaddr":6443294652,"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/rva":2696080,"/size":0,"/vaddr":6445147024,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDXZEA"}
+{"/rva":2696112,"/size":0,"/vaddr":6445147056,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDXZEA"}
 {"/rva":2698656,"/size":0,"/vaddr":6445149600,"@id":"?g_wil_details_apiUnsubscribeFeatureStateChangeNotification@@3P6AXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@ZEA"}
-{"/rva":2697528,"/size":0,"/vaddr":6445148472,"@id":"?wrapper@?1??Instance@StateManagerTelemetry@@KAPEAV2@XZ@4V?$static_lazy@VStateManagerTelemetry@@@details@wil@@A"}
+{"/rva":2697560,"/size":0,"/vaddr":6445148504,"@id":"?wrapper@?1??Instance@StateManagerTelemetry@@KAPEAV2@XZ@4V?$static_lazy@VStateManagerTelemetry@@@details@wil@@A"}
 {"/rva":1060768,"/size":416,"/vaddr":6443511712,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
 {"/procedure_size":7,"/rva":532992,"/size":7,"/vaddr":6442983936,"@id":"AppCacheGetManifestUrl"}
 {"/rva":804304,"/size":176,"/vaddr":6443255248,"@id":"BaseCheckAppcompatCacheEx"}

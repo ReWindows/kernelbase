@@ -23,7 +23,7 @@
 {"/rva":2430424,"/size":0,"/vaddr":6444881368,"@id":"??_C@_0BD@HJEBCKLO@sqlite3_value_free@"}
 {"/rva":2212456,"/size":0,"/vaddr":6444663400,"@id":"??_C@_0BE@OMEPKHLH@FwSubtractAddresses@"}
 {"/rva":1894072,"/size":0,"/vaddr":6444345016,"@id":"??_C@_0BF@BNOCHPCL@CoQueryClientBlanket@"}
-{"/rva":1928904,"/size":0,"/vaddr":6444379848,"@id":"??_C@_0BF@BPCNKCJD@CheckTokenCapability@"}
+{"/rva":1928928,"/size":0,"/vaddr":6444379872,"@id":"??_C@_0BF@BPCNKCJD@CheckTokenCapability@"}
 {"/rva":2350104,"/size":0,"/vaddr":6444801048,"@id":"??_C@_0BF@GADNDGCJ@SetupDiGetClassDevsW@"}
 {"/rva":2345104,"/size":0,"/vaddr":6444796048,"@id":"??_C@_0BF@IFOGBCPD@SaslIdentifyPackageW@"}
 {"/rva":1899312,"/size":0,"/vaddr":6444350256,"@id":"??_C@_0BF@KNLDBDLB@SetVolumeMountPointA@"}
@@ -298,6 +298,6 @@
 {"/rva":592240,"/size":0,"/vaddr":6443043184,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanGetProfileIstream"}
 {"/rva":591776,"/size":0,"/vaddr":6443042720,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsTestHookCreateLoopingSelector"}
 {"/rva":591872,"/size":32,"/vaddr":6443042816,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaIsSlotCBoot"}
-{"/rva":2696336,"/size":0,"/vaddr":6445147280,"@id":"gpSysLocHashN"}
+{"/rva":2696368,"/size":0,"/vaddr":6445147312,"@id":"gpSysLocHashN"}
 {"/rva":533008,"/size":16,"/vaddr":6442983952,"@id":"s_RequestHrtfData"}
 {"/rva":524432,"/size":0,"/vaddr":6442975376,"@id":"sqlite3_complete"}

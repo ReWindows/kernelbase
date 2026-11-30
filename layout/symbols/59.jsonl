@@ -79,7 +79,7 @@
 {"/rva":97916,"/size":0,"/vaddr":6442548860,"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"?TpmGetPhysicalPresenceResponse@@YAJPEAI0@Z"}
 {"/rva":591872,"/size":0,"/vaddr":6443042816,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserMarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
-{"/rva":2696424,"/size":0,"/vaddr":6445147368,"@id":"?heap@ReservedForLocalUse@@3PEAXEA"}
+{"/rva":2696456,"/size":0,"/vaddr":6445147400,"@id":"?heap@ReservedForLocalUse@@3PEAXEA"}
 {"/procedure_size":17,"/rva":491792,"/size":17,"/vaddr":6442942736,"@id":"ASN1_CloseModule"}
 {"/procedure_size":29,"/rva":617136,"/size":29,"/vaddr":6443068080,"@id":"AddPrinterConnectionW"}
 {"/procedure_size":7,"/rva":532992,"/size":7,"/vaddr":6442983936,"@id":"AppCacheGetIEGroupList"}

@@ -53,7 +53,7 @@
 {"/rva":2235328,"/size":0,"/vaddr":6444686272,"@id":"??_C@_0BP@DCCMGMIE@FastMimeGetIsMimeFilterEnabled@"}
 {"/rva":2290008,"/size":0,"/vaddr":6444740952,"@id":"??_C@_0BP@NGMEMJPJ@SetFolderPermissionsForSharing@"}
 {"/rva":1969216,"/size":0,"/vaddr":6444420160,"@id":"??_C@_0CB@JEKCEBML@RegisterDesktopAppXPackageFamil@"}
-{"/rva":2493672,"/size":0,"/vaddr":6444944616,"@id":"??_C@_0CB@OJOABOML@AppContainerDeriveSidFromMonike@"}
+{"/rva":2493680,"/size":0,"/vaddr":6444944624,"@id":"??_C@_0CB@OJOABOML@AppContainerDeriveSidFromMonike@"}
 {"/rva":2402264,"/size":0,"/vaddr":6444853208,"@id":"??_C@_0CC@DCGHCDIM@WdiGetParameterDiagnosticModule@"}
 {"/rva":1911144,"/size":0,"/vaddr":6444362088,"@id":"??_C@_0CC@JHJKNMDH@RoGetActivatableClassRegistrati@"}
 {"/rva":1885280,"/size":0,"/vaddr":6444336224,"@id":"??_C@_0CD@JHNBIKEP@GetExtensionApplicationUserMode@"}
@@ -128,7 +128,7 @@
 {"/procedure_size":7,"/rva":578192,"/size":7,"/vaddr":6443029136,"@id":"GetDomainFromAccountName"}
 {"/rva":73044,"/size":116,"/vaddr":6442523988,"@id":"GetWindowsLocaleData"}
 {"/rva":522592,"/size":32,"/vaddr":6442973536,"@id":"HeapUnlock"}
-{"/rva":2695928,"/size":0,"/vaddr":6445146872,"@id":"HotPatchSpareGlobal10"}
+{"/rva":2695960,"/size":0,"/vaddr":6445146904,"@id":"HotPatchSpareGlobal10"}
 {"/procedure_size":7,"/rva":532992,"/size":7,"/vaddr":6442983936,"@id":"HttpReceiveHttpRequest"}
 {"/procedure_size":7,"/rva":533216,"/size":7,"/vaddr":6442984160,"@id":"IAS_Open"}
 {"/procedure_size":4,"/rva":524432,"/size":4,"/vaddr":6442975376,"@id":"IECompatLoggingEnabledInternal"}
