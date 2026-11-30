@@ -9,7 +9,6 @@
 {"@id":"GetConstructedLocaleName","symbol_ids":["GetConstructedLocaleName"]}
 {"@id":"GetDynamicTimeZoneInformationCacheForYear","symbol_ids":["GetDynamicTimeZoneInformationCacheForYear"]}
 {"@id":"GetQueuedCompletionStatusEx","symbol_ids":["GetQueuedCompletionStatusEx"]}
-{"@id":"GetTempPath2A","symbol_ids":["GetTempPath2A"]}
 {"@id":"GlobalFree$fin$2","symbol_ids":["GlobalFree$fin$2"]}
 {"@id":"PerfpDuplicateString","symbol_ids":["PerfpDuplicateString"]}
 {"@id":"ResizePseudoConsole","symbol_ids":["ResizePseudoConsole"]}
