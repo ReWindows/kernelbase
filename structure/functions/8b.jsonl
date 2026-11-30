@@ -1,6 +1,7 @@
 {"@id":"<lambda_4288533bccd23d9c78acf48ad12695e9>::operator()","symbol_ids":["<lambda_4288533bccd23d9c78acf48ad12695e9>::operator()"]}
 {"@id":"??1?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAA@XZ","symbol_ids":["??1?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAA@XZ"]}
 {"@id":"?GetByPackageFamilyName@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z","symbol_ids":["?GetByPackageFamilyName@PackageFamily_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?LogWriteSettingInAtomStart@Logging@@SAJXZ","symbol_ids":["?LogWriteSettingInAtomStart@Logging@@SAJXZ"]}
 {"@id":"?set_position@write_buffer@tson@@QEAAX_K@Z","symbol_ids":["?set_position@write_buffer@tson@@QEAAX_K@Z"]}
 {"@id":"BasepCreateDefaultTimerQueue","symbol_ids":["BasepCreateDefaultTimerQueue"]}

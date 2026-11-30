@@ -7,7 +7,6 @@
 {"@id":"AutoTrace","symbol_ids":["AutoTrace"]}
 {"@id":"BasepWriteRestartState","symbol_ids":["BasepWriteRestartState"]}
 {"@id":"CreateFiberEx","symbol_ids":["CreateFiberEx"]}
-{"@id":"Feature_ProcThreadAttributePresentFlagsExpansion__private_IsEnabledFallback","symbol_ids":["Feature_ProcThreadAttributePresentFlagsExpansion__private_IsEnabledFallback"]}
 {"@id":"FillConsoleOutputAttribute","symbol_ids":["FillConsoleOutputAttribute"]}
 {"@id":"FmsGetCurrentFilter","symbol_ids":["FmsGetCurrentFilter","FmsMapGdiLogicalFont","GetMACAddress","NetAccessWizard"]}
 {"@id":"FreeUserPhysicalPages","symbol_ids":["FreeUserPhysicalPages"]}

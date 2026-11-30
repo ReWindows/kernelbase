@@ -26,4 +26,4 @@
 {"@id":"VerQueryValueW","symbol_ids":["VerQueryValueW"]}
 {"@id":"WriteConsoleOutputString","symbol_ids":["WriteConsoleOutputString"]}
 {"@id":"`anonymous namespace'::Remover::VisitorCallback","symbol_ids":["`anonymous namespace'::Remover::VisitorCallback"]}
-{"@id":"ucal_openTimeZones","symbol_ids":["ucal_openTimeZones","ucsdet_open","ufieldpositer_open"]}
+{"@id":"ucal_openTimeZones","symbol_ids":["ucal_openTimeZones","ucsdet_open","ufieldpositer_open","unorm2_getNFDInstance"]}
