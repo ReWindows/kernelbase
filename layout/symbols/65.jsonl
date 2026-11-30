@@ -35,7 +35,7 @@
 {"/rva":1817040,"/size":0,"/vaddr":6444267984,"@id":"??_C@_0BH@HPLOIMDE@GetFriendlyNameOfCertW?$AA@"}
 {"/rva":1993232,"/size":0,"/vaddr":6444444176,"@id":"??_C@_0BH@NCDMBOMM@ExtractAssociatedIconW?$AA@"}
 {"/rva":1859744,"/size":0,"/vaddr":6444310688,"@id":"??_C@_0BI@NPEEIBAI@IsRuleOpenPortOrAuthApp?$AA@"}
-{"/rva":1611712,"/size":0,"/vaddr":6444062656,"@id":"??_C@_0BI@POFHMCGG@mixerGetControlDetailsA?$AA@"}
+{"/rva":1611888,"/size":0,"/vaddr":6444062832,"@id":"??_C@_0BI@POFHMCGG@mixerGetControlDetailsA?$AA@"}
 {"/rva":1828456,"/size":0,"/vaddr":6444279400,"@id":"??_C@_0BJ@DEOPLBPP@DevObjBuildClassInfoList?$AA@"}
 {"/rva":2092640,"/size":0,"/vaddr":6444543584,"@id":"??_C@_0BJ@JCGMGEJP@ElfDeregisterEventSource?$AA@"}
 {"/rva":1814408,"/size":0,"/vaddr":6444265352,"@id":"??_C@_0BJ@JKMBDKCN@CryptExportPublicKeyInfo?$AA@"}
@@ -88,7 +88,7 @@
 {"/rva":283128,"/size":0,"/vaddr":6442734072,"@id":"?WerpValidateHeapSignature@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserMarshal@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
 {"/rva":534304,"/size":0,"/vaddr":6442985248,"@id":"?efswrt_ProtectFileToIdentity@@YAJPEBG0K@Z"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_HandleProxyProcessVolumeUpdates@@YAJPEAUIAudioProcess@@@Z"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_HandleProxyProcessVolumeUpdates@@YAJPEAUIAudioProcess@@@Z"}
 {"/rva":1562664,"/size":0,"/vaddr":6444013608,"@id":"APPMODELSTATE_READ_SETTING_IN_ATOM_START"}
 {"/procedure_size":6,"/rva":534304,"/size":6,"/vaddr":6442985248,"@id":"AccountsMgmtMayIgnoreInvalidServerCertificate"}
 {"/procedure_size":6,"/rva":513584,"/size":6,"/vaddr":6442964528,"@id":"AllocateAndGetIpAddrTableFromStack"}
@@ -222,7 +222,7 @@
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_shell32_l1_2_2_SHGetNameFromIDList"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_SHCreatePropertyBagOnRegKey"}
 {"/rva":543968,"/size":32,"/vaddr":6442994912,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_ShowHelp"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_wer_reporting_l1_1_2_WerStoreGetReportCount"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_wer_reporting_l1_1_2_WerStoreGetReportCount"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtOpenLog"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wlan_scard_l1_1_0_SCardListReadersW"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_Wwan2CloseDeviceServiceCommandSession"}

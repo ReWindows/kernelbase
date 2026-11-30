@@ -105,7 +105,7 @@
 {"/procedure_size":6,"/rva":513584,"/size":6,"/vaddr":6442964528,"@id":"DsReplicaDemotionW"}
 {"/rva":442636,"/size":804,"/vaddr":6442893580,"@id":"EnumDateTime"}
 {"/rva":919520,"/size":32,"/vaddr":6443370464,"@id":"EnumResourceTypesExW"}
-{"/rva":969632,"/size":0,"/vaddr":6443420576,"@id":"FDSA_InsertItem"}
+{"/rva":969648,"/size":0,"/vaddr":6443420592,"@id":"FDSA_InsertItem"}
 {"/rva":965472,"/size":0,"/vaddr":6443416416,"@id":"FaxAddOutboundRuleW"}
 {"/rva":534304,"/size":0,"/vaddr":6442985248,"@id":"FveEscrowEncryptedRecoveryKeyForRetailUnlock"}
 {"/procedure_size":10,"/rva":514384,"/size":10,"/vaddr":6442965328,"@id":"GetAllHostNames"}
@@ -176,7 +176,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHRestrictionLookup"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHGetPerScreenResName"}
 {"/rva":1042976,"/size":0,"/vaddr":6443493920,"@id":"c_PmapEntries_api_ms_win_mm_mme_l1_1_0"}
-{"/rva":1174464,"/size":0,"/vaddr":6443625408,"@id":"c_PmapEntries_ext_ms_win_networking_wlanapi_l1_1_0"}
+{"/rva":1174448,"/size":0,"/vaddr":6443625392,"@id":"c_PmapEntries_ext_ms_win_networking_wlanapi_l1_1_0"}
 {"/rva":986080,"/size":0,"/vaddr":6443437024,"@id":"c_Pmap_api_ms_win_core_atoms_l1_1_0"}
 {"/rva":1013088,"/size":0,"/vaddr":6443464032,"@id":"c_Pmap_api_ms_win_core_psm_plm_l1_1_3"}
 {"/rva":1053424,"/size":0,"/vaddr":6443504368,"@id":"c_Pmap_api_ms_win_rtcore_ntuser_wmpointer_l1_1_1"}
@@ -191,7 +191,7 @@
 {"/rva":1289392,"/size":0,"/vaddr":6443740336,"@id":"c_Pmap_xpsprint"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_mf_pal_l2_1_0_MFSVROutputColorRangeIsLimitedRGB"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_appmodel_deploymentvolumes_l1_1_1_GetDeploymentVolumeFlagsForPackageRoot"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_2_WinBioControlUnit"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_2_WinBioControlUnit"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_2_WinBioGetEnabledSetting"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_AddClusterNode"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_3_ClusterRegSetValue"}
@@ -219,7 +219,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_rtcore_gdi_rgn_l1_1_1_SetRectRgn"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_rtcore_minuser_private_ext_l1_1_0_InjectInput"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamIFreeSidAndAttributesList"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_security_cryptui_l1_1_0_CertSelectionGetSerializedBlob"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_security_cryptui_l1_1_0_CertSelectionGetSerializedBlob"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_security_cryptui_l1_1_1_CryptUIDlgSelectCertificateFromStore"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SHLaunchPropSheet"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_PathCompactPathW"}

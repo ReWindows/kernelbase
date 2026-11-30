@@ -78,7 +78,7 @@
 {"/rva":493920,"/size":0,"/vaddr":6442944864,"@id":"?IECompatLogProxyContentManaged@@YAXPEBGPEBDHHJK@Z"}
 {"/rva":195560,"/size":124,"/vaddr":6442646504,"@id":"?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z"}
 {"/rva":207056,"/size":0,"/vaddr":6442658000,"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_RpcHandleProxyProcessCreated@@YAJPEAUIAudioProcess@@@Z"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_RpcHandleProxyProcessCreated@@YAJPEAUIAudioProcess@@@Z"}
 {"/procedure_size":6,"/rva":534304,"/size":6,"/vaddr":6442985248,"@id":"ADsGetLastError"}
 {"/rva":2102456,"/size":0,"/vaddr":6444553400,"@id":"AppModelRuntimePackageFamilyRegistryCorrupt"}
 {"/rva":865584,"/size":144,"/vaddr":6443316528,"@id":"AppXLookupDisplayName"}
@@ -183,7 +183,7 @@
 {"/rva":1083616,"/size":0,"/vaddr":6443534560,"@id":"c_Pmap_ext_ms_win_advapi32_npusername_l1_1_0"}
 {"/rva":1291440,"/size":0,"/vaddr":6443742384,"@id":"c_Pmap_srpapi"}
 {"/rva":1289504,"/size":0,"/vaddr":6443740448,"@id":"c_Pmap_wuceffects"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_appmodel_daxcore_l1_1_1_PersistAppExecutionAliasToFile"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_appmodel_daxcore_l1_1_1_PersistAppExecutionAliasToFile"}
 {"/rva":543616,"/size":0,"/vaddr":6442994560,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothSdpGetElementData"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_1_ClusterRegCreateKeyForceSync"}
 {"/rva":544176,"/size":0,"/vaddr":6442995120,"@id":"ext_ms_win_cluster_clusapi_l1_1_1_GetClusterNodeState"}
@@ -199,7 +199,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_CombineTransform"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_GdiTrackHCreate"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_NtGdiEngEraseSurface"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_hyperv_compute_l1_1_0_HcsRegisterComputeSystemCallback"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_hyperv_compute_l1_1_0_HcsRegisterComputeSystemCallback"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_kernel32_package_l1_1_0_AppContainerFreeMemory"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_kernelbase_processthread_l1_1_0_BasepQueryAppCompat"}
 {"/rva":543744,"/size":0,"/vaddr":6442994688,"@id":"ext_ms_win_net_netbios_l1_1_0_Netbios"}

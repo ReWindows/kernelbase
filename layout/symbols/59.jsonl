@@ -208,10 +208,10 @@
 {"/rva":1123152,"/size":0,"/vaddr":6443574096,"@id":"c_Pmap_ext_ms_win_gdi_font_l1_1_0"}
 {"/rva":1175616,"/size":0,"/vaddr":6443626560,"@id":"c_Pmap_ext_ms_win_newdev_config_l1_1_3"}
 {"/rva":1223600,"/size":0,"/vaddr":6443674544,"@id":"c_Pmap_ext_ms_win_sensors_core_private_l1_1_2"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_RunBackgroundWorkerFramework"}
-{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_audiocore_coreaudiopolicymanager_l1_1_0_IsDataRangeForEndpointSupported"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_2_WinBioGetProtectionPolicy"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_l1_3_0_WinBioLocateSensorWithCallback"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_RunBackgroundWorkerFramework"}
+{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_audiocore_coreaudiopolicymanager_l1_1_0_IsDataRangeForEndpointSupported"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_2_WinBioGetProtectionPolicy"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_l1_3_0_WinBioLocateSensorWithCallback"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_3_ClusterRegCreateKey"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_core_psm_service_l1_1_0_PsmApplicationStateNotification"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_devmgmt_policy_l1_1_0_PolicyManager_GetConnectivityPolicy_AllowVPNOverCellular"}
@@ -222,7 +222,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_NtGdiDdRenderMoComp"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_private_l1_1_0_DwmHLSurfOpenCompositorRef"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gui_ieui_l1_1_0_SetGadgetRect"}
-{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_mf_pal_l1_1_0_MFTEPalSupportSoftwareTranscoding"}
+{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_mf_pal_l1_1_0_MFTEPalSupportSoftwareTranscoding"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_draw_l1_1_0_InvalidateRect"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_keyboard_l1_2_0_MapVirtualKeyW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_menu_l1_1_0_SetMenuItemInfoW"}
@@ -244,7 +244,7 @@
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CMountPoint_DoAutorunPrompt"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_shell_shell32_l1_2_1_ILFree"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_SHExpandEnvironmentStringsAlloc"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_uiacore_l1_1_1_UiaRaiseAutomationPropertyChangedEvent"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_uiacore_l1_1_1_UiaRaiseAutomationPropertyChangedEvent"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_winrt_networking_connectivity_l1_1_0_IsCurrentNetworkOffTrack"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_wwaext_module_l1_1_0_StaticExtensionUnInitialization"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanCloseHandle"}
@@ -252,5 +252,5 @@
 {"/procedure_size":6,"/rva":515216,"/size":6,"/vaddr":6442966160,"@id":"ldap_check_filterW"}
 {"/procedure_size":6,"/rva":514496,"/size":6,"/vaddr":6442965440,"@id":"lineTranslateAddressW"}
 {"/rva":507392,"/size":0,"/vaddr":6442958336,"@id":"sqlite3_column_decltype"}
-{"/procedure_size":11,"/rva":970208,"/size":11,"/vaddr":6443421152,"@id":"ualstrcpynW"}
+{"/procedure_size":11,"/rva":969264,"/size":11,"/vaddr":6443420208,"@id":"ualstrcpynW"}
 {"/rva":2211952,"/size":0,"/vaddr":6444662896,"@id":"ext-ms-win-advapi32-registry-l1-1-1_NULL_THUNK_DATA_DLB"}

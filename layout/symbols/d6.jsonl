@@ -185,7 +185,7 @@
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CopyExtrinsicPropertyStore"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_shell_shell32_l1_2_2_CDefFolderMenu_MergeMenu"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_SHStripMneumonicW"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_uiacore_l1_1_1_UiaDisconnectProvider"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreateWordBreakerProxy"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_uiacore_l1_1_1_UiaDisconnectProvider"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreateWordBreakerProxy"}
 {"/rva":507392,"/size":0,"/vaddr":6442958336,"@id":"sqlite3_busy_handler"}
 {"/rva":128496,"/size":176,"/vaddr":6442579440,"@id":"wil_details_RecordUsageInPropertyCache"}

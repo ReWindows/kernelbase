@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":854636,"/size":276,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749432,"/size":236,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183972,"/size":236,"@id":"?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544400,"/size":32,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_ActivateAudioPolicyManagerExtension@@YAJPEAUIAudioPolicyManager@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544368,"/size":32,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_ActivateAudioPolicyManagerExtension@@YAJPEAUIAudioPolicyManager@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":924816,"/size":48,"@id":"AllocateUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409608,"/size":22,"@id":"DBL_BSLASH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513040,"/size":14,"@id":"DsEnumerateDomainTrustsW"}

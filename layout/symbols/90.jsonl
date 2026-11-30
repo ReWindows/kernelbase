@@ -168,7 +168,7 @@
 {"/rva":544080,"/size":0,"/vaddr":6442995024,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoGetCancelObject"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTCreateKeyedMutex"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTUpdateAllocationProperty"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_gaming_tcui_l1_1_3_ShowGameInviteUIWithContextForUser"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_gaming_tcui_l1_1_3_ShowGameInviteUIWithContextForUser"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_mm_mme_l1_1_0_midiOutGetID"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_mm_mme_l1_1_0_waveInPrepareHeader"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_rtcore_ntuser_shell_l1_1_0_GetShellWindow"}
@@ -192,8 +192,8 @@
 {"/rva":1292832,"/size":0,"/vaddr":6443743776,"@id":"c_Pmap_oleaut32"}
 {"/rva":544336,"/size":0,"/vaddr":6442995280,"@id":"ext_ms_win_advapi32_lsa_l1_1_2_LsaSetSecurityObject"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_advapi32_registry_l1_1_1_BaseRegFlushKey"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioFree"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_casting_receiver_l1_1_0_PlatformSpecificLaunchOfAppUsingProtocolActivation"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioFree"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_casting_receiver_l1_1_0_PlatformSpecificLaunchOfAppUsingProtocolActivation"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_core_resourcepolicy_l1_1_2_QueryPackageInterruptiveUIState"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_devmgmt_policy_l1_1_1_PolicyManager_GetExperiencePolicy_AllowTaskSwitcher"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_dc_create_l1_1_0_CreateCompatibleDC"}

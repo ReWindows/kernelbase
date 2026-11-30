@@ -109,7 +109,7 @@
 {"/rva":2122776,"/size":0,"/vaddr":6444573720,"@id":"PostNotification"}
 {"/rva":965472,"/size":0,"/vaddr":6443416416,"@id":"ProcessAlphaBitmapI"}
 {"/rva":6356,"/size":176,"/vaddr":6442457300,"@id":"PsspThunkWin32Nt_THREAD_ENTRY"}
-{"/procedure_size":16,"/rva":970000,"/size":16,"/vaddr":6443420944,"@id":"SHStringFromGUIDW"}
+{"/procedure_size":16,"/rva":970016,"/size":16,"/vaddr":6443420960,"@id":"SHStringFromGUIDW"}
 {"/procedure_size":3,"/rva":512496,"/size":3,"/vaddr":6442963440,"@id":"SampNetLogonNotificationRequired"}
 {"/procedure_size":6,"/rva":513424,"/size":6,"/vaddr":6442964368,"@id":"SampRenameKrbtgtAccount"}
 {"/procedure_size":6,"/rva":513424,"/size":6,"/vaddr":6442964368,"@id":"SampSplitSid"}
@@ -147,7 +147,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_core_xstate_l1_1_0_RtlLocateExtendedFeature"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_SetVolumeLabelW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTOutputDuplPresent"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_gaming_tcui_l1_1_2_TryCancelPendingGameUI"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_gaming_tcui_l1_1_2_TryCancelPendingGameUI"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"api_ms_win_net_isolation_l1_1_1_NetworkIsolationDiagnoseConnectFailureAndGetInfo"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_ntuser_ie_wmpointer_l1_1_0_GetPointerInfoHistory"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_5_DwmKernelStartup"}
@@ -185,7 +185,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_NtGdiEngCreateDeviceSurface"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_SetTextAlignImpl"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_path_l1_1_0_FillPath"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_mapi_mapi32_l1_1_0_WrapCompressedRTFStream"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_mapi_mapi32_l1_1_0_WrapCompressedRTFStream"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_keyboard_l1_1_1_GetKeyboardType"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_keyboard_l1_2_0_SetKeyboardState"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_misc_l1_3_0_SetScrollPos"}
@@ -200,11 +200,11 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_setupapi_inf_l1_1_1_SetupGetFieldCount"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_SHCreateShellPalette"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_SHGetViewStatePropertyBag"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_storage_sense_l1_2_0_SetStoragePolicySettings"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_uiacore_l1_1_1_UiaRaiseAutomationEvent"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_storage_sense_l1_2_0_SetStoragePolicySettings"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_uiacore_l1_1_1_UiaRaiseAutomationEvent"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_umpoext_umpo_l1_1_0_ExtensionInit"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_wer_reporting_l1_1_1_WerReportCreate"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_wer_reporting_l1_1_2_WerpSetIntegratorReportId"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_wer_reporting_l1_1_1_WerReportCreate"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_wer_reporting_l1_1_2_WerpSetIntegratorReportId"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtNextChannelPath"}
 {"/rva":493920,"/size":0,"/vaddr":6442944864,"@id":"glGetShaderInfoLog"}
 {"/procedure_size":3,"/rva":507392,"/size":3,"/vaddr":6442958336,"@id":"ldap_first_attributeA"}

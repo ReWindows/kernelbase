@@ -12,7 +12,7 @@
 {"/rva":2040504,"/size":0,"/vaddr":6444491448,"@id":"??_C@_0BB@COIDBIJO@WebSocketReceive?$AA@"}
 {"/rva":1813608,"/size":0,"/vaddr":6444264552,"@id":"??_C@_0BB@MJLKCIIN@CryptSignMessage?$AA@"}
 {"/rva":1619488,"/size":0,"/vaddr":6444070432,"@id":"??_C@_0BC@PIIPMBGG@I_ScSendTSMessage?$AA@"}
-{"/rva":1611624,"/size":0,"/vaddr":6444062568,"@id":"??_C@_0BD@EKBJOKLL@midiStreamPosition?$AA@"}
+{"/rva":1611800,"/size":0,"/vaddr":6444062744,"@id":"??_C@_0BD@EKBJOKLL@midiStreamPosition?$AA@"}
 {"/rva":1611136,"/size":0,"/vaddr":6444062080,"@id":"??_C@_0BD@GJNCMLLO@mciGetErrorStringA?$AA@"}
 {"/rva":2051840,"/size":0,"/vaddr":6444502784,"@id":"??_C@_0BD@LDLNLDOM@InternetCreateUrlW?$AA@"}
 {"/rva":1616864,"/size":0,"/vaddr":6444067808,"@id":"??_C@_0BE@BHDLLCKC@AddAuditAccessAceEx?$AA@"}
@@ -43,7 +43,7 @@
 {"/rva":1596664,"/size":0,"/vaddr":6444047608,"@id":"??_C@_0BL@IHLEJALJ@PsmRegisterKeyNotification?$AA@"}
 {"/rva":2036160,"/size":0,"/vaddr":6444487104,"@id":"??_C@_0BL@JGPGHDJA@WebAuthNCtapMakeCredential?$AA@"}
 {"/rva":1956704,"/size":0,"/vaddr":6444407648,"@id":"??_C@_0BL@OIPCFNML@PropVariantGetFileTimeElem?$AA@"}
-{"/rva":1608424,"/size":0,"/vaddr":6444059368,"@id":"??_C@_0BM@CEEDHKI@D3DKMTFreeGpuVirtualAddress?$AA@"}
+{"/rva":1608496,"/size":0,"/vaddr":6444059440,"@id":"??_C@_0BM@CEEDHKI@D3DKMTFreeGpuVirtualAddress?$AA@"}
 {"/rva":1617072,"/size":0,"/vaddr":6444068016,"@id":"??_C@_0BM@CNBDECGJ@CreatePrivateObjectSecurity?$AA@"}
 {"/rva":1984056,"/size":0,"/vaddr":6444435000,"@id":"??_C@_0BM@EECADFHB@SeciAllocateAndSetIPAddress?$AA@"}
 {"/rva":2069496,"/size":0,"/vaddr":6444520440,"@id":"??_C@_0BO@FCAIKHPL@WinStationFreeUserCredentials?$AA@"}
@@ -202,7 +202,7 @@
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_com_ole32_l1_1_0_CoCheckElevationEnabled"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_core_psm_service_l1_1_3_PsmApplicationStateNotification"}
 {"/rva":543680,"/size":0,"/vaddr":6442994624,"@id":"ext_ms_win_core_resourcemanager_l1_1_0_RmSetHostLimit"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpAddAppClipboardConsentInCache"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpAddAppClipboardConsentInCache"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_gaming_xinput_l1_1_0_XInputGetBatteryInformation"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_draw_l1_1_0_MoveToEx"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_font_l1_1_2_SetTextColor"}
@@ -224,7 +224,7 @@
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_ras_tapi32_l1_1_1_lineTranslateAddressW"}
 {"/rva":544336,"/size":0,"/vaddr":6442995280,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamIQueryRealmList"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_2_SetupDiEnumDriverInfoW"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_uiacore_l1_1_2_UiaDisconnectAllProviders"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_uiacore_l1_1_2_UiaDisconnectAllProviders"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanFreeMemory"}
 {"/procedure_size":6,"/rva":514496,"/size":6,"/vaddr":6442965440,"@id":"lineGetCallInfoA"}
 {"/rva":493920,"/size":0,"/vaddr":6442944864,"@id":"sqlite3_result_blob"}

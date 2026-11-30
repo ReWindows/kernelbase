@@ -194,8 +194,8 @@
 {"/rva":1291792,"/size":0,"/vaddr":6443742736,"@id":"c_Pmap_sfc"}
 {"/rva":544336,"/size":0,"/vaddr":6442995280,"@id":"ext_ms_win_advapi32_lsa_l1_1_0_LsaCreateAccount"}
 {"/rva":544336,"/size":0,"/vaddr":6442995280,"@id":"ext_ms_win_advapi32_lsa_l1_1_1_LsaCreateAccount"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_audiocore_pal_l1_2_0_CreateCameraSoundPlaybackWrapper"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioWait"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_audiocore_pal_l1_2_0_CreateCameraSoundPlaybackWrapper"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioWait"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterRegQueryValue"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_0_DdeBindToObject"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_3_MkParseDisplayName"}
@@ -212,7 +212,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_imm_l1_1_1_ImmGetDefaultIMEWnd"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_imm_l1_1_1_ImmReleaseContext"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_kernel32_windowserrorreporting_l1_1_1_WerUnregisterMemoryBlockWorker"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_mininput_inputhost_l1_1_0_CreateGenericInputHost"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_mininput_inputhost_l1_1_0_CreateGenericInputHost"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_newdev_config_l1_1_3_DiUninstallDriverW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_2_DialogBoxParamW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_draw_l1_1_1_GetWindowDC"}

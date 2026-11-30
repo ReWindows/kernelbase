@@ -56,7 +56,7 @@
 {"/rva":2046984,"/size":0,"/vaddr":6444497928,"@id":"??_C@_0CA@EALLGAHK@WinHttpWebSocketCompleteUpgrade?$AA@"}
 {"/rva":1707088,"/size":0,"/vaddr":6444158032,"@id":"??_C@_0CE@BIPBDJKN@SHELL32_CMountPoint_DoAutorunPro@"}
 {"/rva":1808248,"/size":0,"/vaddr":6444259192,"@id":"??_C@_0CE@IJFIEKCK@CMP_GetServerSideDeviceInstallFl@"}
-{"/rva":1681168,"/size":0,"/vaddr":6444132112,"@id":"??_C@_0CF@OHCLBDJI@BaseWriteErrorElevationRequiredE@"}
+{"/rva":1680648,"/size":0,"/vaddr":6444131592,"@id":"??_C@_0CF@OHCLBDJI@BaseWriteErrorElevationRequiredE@"}
 {"/rva":1895192,"/size":0,"/vaddr":6444346136,"@id":"??_C@_0CG@FCJELPFC@LsaIFree_LSAPR_REFERENCED_DOMAIN@"}
 {"/rva":1590368,"/size":0,"/vaddr":6444041312,"@id":"??_C@_0CH@EDKHEAOD@QueryIoRateControlInformationJob@"}
 {"/rva":1636496,"/size":0,"/vaddr":6444087440,"@id":"??_C@_0CH@NLJOLFIP@IsPbmPlayToStreamStateChangedSup@"}
@@ -161,7 +161,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTUpdateOverlay"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTGetSetSwapChainMetadata"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTWaitForSynchronizationObjectFromGpu"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_gaming_tcui_l1_1_3_CheckGamingPrivilegeWithUI"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_gaming_tcui_l1_1_3_CheckGamingPrivilegeWithUI"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_mm_mci_l1_1_0_mciSendStringA"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_mm_mme_l1_1_0_mixerGetLineControlsA"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_GetActiveWindow"}
@@ -189,13 +189,13 @@
 {"/rva":1233936,"/size":0,"/vaddr":6443684880,"@id":"c_Pmap_ext_ms_win_shell_settingsync_l1_1_3"}
 {"/rva":1295216,"/size":0,"/vaddr":6443746160,"@id":"c_Pmap_fveapi"}
 {"/rva":1294192,"/size":0,"/vaddr":6443745136,"@id":"c_Pmap_mfcore"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_orientation_l1_1_0_DeviceOrientationStart"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_orientation_l1_1_0_DeviceOrientationStart"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_audiocore_coreaudiopolicymanager_l1_1_0_IsPbmSmtcSubscriptionStateSupported"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterRegDeleteKeyForceSync"}
 {"/rva":543680,"/size":0,"/vaddr":6442994624,"@id":"ext_ms_win_com_psmregister_l1_2_0_PsmCreateMatchToken"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_devmgmt_policy_l1_1_1_PolicyManager_GetDeviceLockPolicy_MinDevicePasswordLength"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_dwmapidxgi_ext_l1_1_0_DwmpDxUnbindSwapChain"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpGetWindowFromThreadId"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_dwmapidxgi_ext_l1_1_0_DwmpDxUnbindSwapChain"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpGetWindowFromThreadId"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_feclient_encryptedfile_l1_1_1_EfsClientOpenFileRaw"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_dc_create_l1_1_1_CreateDCW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_dc_create_l1_1_2_CreateDCW"}
@@ -218,8 +218,8 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_window_l1_1_3_GetGUIThreadInfo"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_windowclass_l1_1_1_GetClassInfoExA"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_printer_winspool_l1_1_4_GetJobW"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_security_efs_l1_1_1_EdpPlatform_ShowDialog"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_security_tokenbrokerui_l1_1_0_TokenBrokerActivateApp"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_security_efs_l1_1_1_EdpPlatform_ShowDialog"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_security_tokenbrokerui_l1_1_0_TokenBrokerActivateApp"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_security_vaultcli_l1_1_0_VaultCreateItemType"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_session_usermgr_l1_1_0_UMgrConnectLocalUser"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_2_SetupDiGetDeviceRegistryPropertyW"}

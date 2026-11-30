@@ -31,7 +31,7 @@
 {"/rva":2010760,"/size":0,"/vaddr":6444461704,"@id":"??_C@_0BK@JDPDIMKN@UiaRaiseNotificationEvent?$AA@"}
 {"/rva":1958856,"/size":0,"/vaddr":6444409800,"@id":"??_C@_0BL@FKFDPACC@InitVariantFromUInt32Array?$AA@"}
 {"/rva":1878936,"/size":0,"/vaddr":6444329880,"@id":"??_C@_0BL@LFBOMNDA@GdipCreateFontFromLogfontW?$AA@"}
-{"/rva":1681088,"/size":0,"/vaddr":6444132032,"@id":"??_C@_0BM@LGNJOLPD@BaseElevationPostProcessing?$AA@"}
+{"/rva":1680568,"/size":0,"/vaddr":6444131512,"@id":"??_C@_0BM@LGNJOLPD@BaseElevationPostProcessing?$AA@"}
 {"/rva":1936168,"/size":0,"/vaddr":6444387112,"@id":"??_C@_0BN@LMOIHPID@NdrProxyForwardingFunction24?$AA@"}
 {"/rva":2069304,"/size":0,"/vaddr":6444520248,"@id":"??_C@_0BN@MLADMABO@WinStationGetAllUserSessions?$AA@"}
 {"/rva":1845896,"/size":0,"/vaddr":6444296840,"@id":"??_C@_0BN@NCLMNLCJ@EdpAuditLogProtectionRemoved?$AA@"}
@@ -170,7 +170,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_cluster_resutils_l1_1_1_ResUtilGetCoreClusterResources"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_3_CreatePointerMoniker"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_com_ole32_l1_1_3_FindExt"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_ole32_l1_1_5_StgOpenStorage"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_ole32_l1_1_5_StgOpenStorage"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_core_psm_service_l1_1_0_PsmMemoryLimitNotification"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_core_winrt_remote_l1_1_0_GetRemoteVmAliasName"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_devmgmt_dm_l1_1_0_DMUI_DismissNotification"}
@@ -183,7 +183,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gui_ieui_l1_1_0_BuildAnimation"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_imm_l1_1_0_ImmEscapeW"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_kernel32_package_l1_1_0_AppXLookupMoniker"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_mininput_inputhost_l1_1_0_TouchInputHostCreate"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_mininput_inputhost_l1_1_0_TouchInputHostCreate"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_networking_wlanapi_l1_1_0_WlanGetAvailableNetworkList"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_keyboard_l1_3_0_ToUnicodeEx"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_menu_l1_1_2_TrackPopupMenu"}
@@ -195,7 +195,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_private_l1_3_2_IsShellFrameWindow"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_window_l1_1_2_GetWindowInfo"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_printer_winspool_l1_1_4_SetPrinterDataExW"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_rpc_ssl_l1_1_0_FreeCertificate"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_rpc_ssl_l1_1_0_FreeCertificate"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_IsGUIThread"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_security_vaultcli_l1_1_1_VaultGetItemType"}
 {"/rva":543616,"/size":0,"/vaddr":6442994560,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorStartCollection"}
@@ -203,5 +203,5 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_2_SetupVerifyInfFileW"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_shell32_l1_2_2_AssocCreateForClasses"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_SHFindDataBlock"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_storage_sense_l1_2_0_FindNextStorageTypeExAsync"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_storage_sense_l1_2_0_FindNextStorageTypeExAsync"}
 {"/rva":507392,"/size":0,"/vaddr":6442958336,"@id":"sqlite3_collation_needed16"}

@@ -170,10 +170,10 @@
 {"/rva":1292848,"/size":0,"/vaddr":6443743792,"@id":"c_Pmap_oleacc"}
 {"/rva":1290480,"/size":0,"/vaddr":6443741424,"@id":"c_Pmap_wdi"}
 {"/rva":1289760,"/size":0,"/vaddr":6443740704,"@id":"c_Pmap_wmiclnt"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioRemoveCredential"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_1_WinBioUnlockUnit"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioOpenSession"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_ole32_l1_1_4_OleRegGetUserType"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioRemoveCredential"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_1_WinBioUnlockUnit"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioOpenSession"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_ole32_l1_1_4_OleRegGetUserType"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_core_licensemanager_l1_1_0_CompareContentId"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_devmgmt_dm_l1_1_1_DMCSP_DevDetail_GetDeviceType"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_devmgmt_policy_l1_1_1_PolicyManager_GetSystemPolicy_AllowLocation"}
@@ -207,7 +207,7 @@
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_shell32_l1_2_2_GetSettingsEnvironmentInstance"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_PathIsNetworkPathW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_IUnknown_QueryServiceForWebBrowserApp"}
-{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_smbshare_sscore_l1_1_0_SsCoreExtMiApplicationClose"}
-{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_smbshare_sscore_l1_1_0_SsCoreExtMiApplicationNewOperationOptions"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerReportAddFile"}
+{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_smbshare_sscore_l1_1_0_SsCoreExtMiApplicationClose"}
+{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_smbshare_sscore_l1_1_0_SsCoreExtMiApplicationNewOperationOptions"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerReportAddFile"}
 {"/rva":507392,"/size":0,"/vaddr":6442958336,"@id":"sqlite3_column_text16"}

@@ -184,7 +184,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_mm_mme_l1_1_0_waveOutGetPosition"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_ntuser_ie_message_l1_1_0_WaitMessage"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_3_SkipPointerFrameMessages"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_rtcore_ole32_clipboard_l1_1_1_OleSetClipboard"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_rtcore_ole32_clipboard_l1_1_1_OleSetClipboard"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_security_credentials_l1_1_0_CredWriteDomainCredentialsA"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_shell_shellfolders_l1_1_0_PathIsExe"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"api_ms_win_shlwapi_ie_l1_1_0_SHSetParentHwnd"}
@@ -197,11 +197,11 @@
 {"/rva":1387216,"/size":0,"/vaddr":6443838160,"@id":"c_PmapEntries_mi"}
 {"/rva":1297312,"/size":0,"/vaddr":6443748256,"@id":"c_Pmap_capauthz"}
 {"/rva":1118208,"/size":0,"/vaddr":6443569152,"@id":"c_Pmap_ext_ms_win_firewallapi_webproxy_l1_1_0"}
-{"/rva":1220832,"/size":0,"/vaddr":6443671776,"@id":"c_Pmap_ext_ms_win_security_efs_l1_1_1"}
+{"/rva":1221024,"/size":0,"/vaddr":6443671968,"@id":"c_Pmap_ext_ms_win_security_efs_l1_1_1"}
 {"/rva":1292752,"/size":0,"/vaddr":6443743696,"@id":"c_Pmap_ondemandbrokerclient"}
 {"/rva":1290736,"/size":0,"/vaddr":6443741680,"@id":"c_Pmap_utildll"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_hnetcfg_l1_1_0_HNetCfgGetPrivateIndex"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_appmodel_daxcore_l1_1_0_GetAppExecutionAliasApplicationUserModelId"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_hnetcfg_l1_1_0_HNetCfgGetPrivateIndex"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_appmodel_daxcore_l1_1_0_GetAppExecutionAliasApplicationUserModelId"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_IsWPWellKnownDeviceCapability"}
 {"/rva":543648,"/size":0,"/vaddr":6442994592,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_QueryStateContainerItemInfo"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_compositor_hosting_l1_1_1_Unregister3DCompositor"}

@@ -21,7 +21,7 @@
 {"/rva":1799368,"/size":0,"/vaddr":6444250312,"@id":"??_C@_0BE@JAPICHEL@BCryptEnumProviders?$AA@"}
 {"/rva":1866000,"/size":0,"/vaddr":6444316944,"@id":"??_C@_0BE@KBNFIDFF@FwDoNothingOnObject?$AA@"}
 {"/rva":1716032,"/size":0,"/vaddr":6444166976,"@id":"??_C@_0BF@CHFFNAKD@EvtNextEventMetadata?$AA@"}
-{"/rva":1612808,"/size":0,"/vaddr":6444063752,"@id":"??_C@_0BF@CKJJOJPP@midiOutPrepareHeader?$AA@"}
+{"/rva":1611648,"/size":0,"/vaddr":6444062592,"@id":"??_C@_0BF@CKJJOJPP@midiOutPrepareHeader?$AA@"}
 {"/rva":2093584,"/size":0,"/vaddr":6444544528,"@id":"??_C@_0BF@EPMGKKHC@CreateProcessAsUserW?$AA@"}
 {"/rva":2032032,"/size":0,"/vaddr":6444482976,"@id":"??_C@_0BF@HNBGGOIN@ToplScheduleDuration?$AA@"}
 {"/rva":1772080,"/size":0,"/vaddr":6444223024,"@id":"??_C@_0BF@KOFDHOHB@devicecredential?4dll?$AA@"}
@@ -178,7 +178,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTLock2"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTDestroyDCFromMemory"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_eventing_obsolete_l1_1_0_RemoveTraceCallback"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_gaming_tcui_l1_1_2_ShowProfileCardUI"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_gaming_tcui_l1_1_2_ShowProfileCardUI"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_1_DelegateInput"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_3_GetPointerCursorId"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_security_base_l1_2_1_AccessCheckByTypeResultList"}
@@ -195,15 +195,15 @@
 {"/rva":1296720,"/size":0,"/vaddr":6443747664,"@id":"c_Pmap_cryptui"}
 {"/rva":1080128,"/size":0,"/vaddr":6443531072,"@id":"c_Pmap_ext_ms_onecore_appmodel_staterepository_internal_l1_1_0"}
 {"/rva":1095424,"/size":0,"/vaddr":6443546368,"@id":"c_Pmap_ext_ms_win_casting_lockscreen_l1_1_0"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_shellchromeapi_l1_1_0_Shell_LaunchSessionByUriEx"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_shellchromeapi_l1_1_0_Shell_LaunchSessionByUriEx"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_advapi32_encryptedfile_l1_1_0_ReadEncryptedFileRaw"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_appmodel_daxcore_l1_1_2_FreeAppExecutionAliasInfo"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioLockUnit"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioLockUnit"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_3_CoInitialize"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_ole32_l1_1_5_OleDraw"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_ole32_l1_1_5_OleDraw"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_core_storelicensing_l1_2_0_BeginAcquireStoreLicenseForPackageActivation"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_devmgmt_policy_l1_1_1_PolicyManager_GetUpdatePolicy_PhoneUpdateRestrictions"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_edputil_policy_l1_1_1_EdpGetSourceAppIdForClipboard"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_edputil_policy_l1_1_1_EdpGetSourceAppIdForClipboard"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_font_l1_1_3_EnumFontsW"}
 {"/rva":544528,"/size":0,"/vaddr":6442995472,"@id":"ext_ms_win_gdi_gdiplus_l1_1_0_GdipCreateMatrix2"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_0_NtGdiDDCCIGetCapabilitiesStringLength"}
@@ -215,7 +215,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_SetRelAbs"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gui_ieui_l1_1_0_AttachWndProcW"}
 {"/rva":543904,"/size":0,"/vaddr":6442994848,"@id":"ext_ms_win_kernel32_elevation_l1_1_0_CheckElevationEnabled"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_mf_pal_l1_1_0_MFTEPalBeginAcquireResource"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_mf_pal_l1_1_0_MFTEPalBeginAcquireResource"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_mf_vfw_l1_1_0_IsVFWDecompressorAvailable"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_mpr_multipleproviderrouter_l1_1_0_WNetConnectionDialog1WWorker"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaCloseQuery"}
@@ -231,7 +231,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_setupapi_inf_l1_1_1_SetupGetMultiSzFieldW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHGetPathFromIDListW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shell32_l1_2_2_ILFindChild"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_tsf_msctf_l1_1_2_SetInputScope"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_tsf_msctf_l1_1_2_SetInputScope"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanSetProfile"}
 {"/procedure_size":6,"/rva":444752,"/size":6,"/vaddr":6442895696,"@id":"mmioClose"}
 {"/procedure_size":6,"/rva":534304,"/size":6,"/vaddr":6442985248,"@id":"myCopyPropertiesFromCollection"}

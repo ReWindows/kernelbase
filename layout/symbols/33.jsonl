@@ -58,7 +58,7 @@
 {"/rva":1665576,"/size":0,"/vaddr":6444116520,"@id":"??_C@_0CE@JNKPFCJK@NtGdiDdNotifyFullscreenSpriteUpd@"}
 {"/rva":2002992,"/size":0,"/vaddr":6444453936,"@id":"??_C@_0CG@BJANCLIF@SebCreateInfrastructureCondition@"}
 {"/rva":1765328,"/size":0,"/vaddr":6444216272,"@id":"??_C@_0CH@BEMEKDJ@ext?9ms?9win?9core?9psm?9service?9l1?91@"}
-{"/rva":1607824,"/size":0,"/vaddr":6444058768,"@id":"??_C@_0CJ@CILJKCOK@D3DKMTSignalSynchronizationObjec@"}
+{"/rva":1607896,"/size":0,"/vaddr":6444058840,"@id":"??_C@_0CJ@CILJKCOK@D3DKMTSignalSynchronizationObjec@"}
 {"/rva":1805264,"/size":0,"/vaddr":6444256208,"@id":"??_C@_0CK@IJALJJKI@CDPCreateActivityStoreInfoWatche@"}
 {"/rva":1960176,"/size":0,"/vaddr":6444411120,"@id":"??_C@_0DB@BDOMHOIN@PAL_ServiceQueryTransientObjectS@"}
 {"/rva":2093912,"/size":0,"/vaddr":6444544856,"@id":"??_C@_0DF@KMLANAPN@ConvertSecurityDescriptorToStrin@"}
@@ -214,8 +214,8 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_NtGdiGetTransform"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_SetMapperFlags"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_rgn_l1_1_0_FillRgn"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMEPalResetState"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_mf_pal_l1_1_0_MFNetPalGetProxy"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMEPalResetState"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_mf_pal_l1_1_0_MFNetPalGetProxy"}
 {"/rva":544144,"/size":0,"/vaddr":6442995088,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmDriverPriority"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_networking_wcmapi_l1_1_0_WcmExitNetQuiet"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_keyboard_l1_1_0_IsWindowEnabled"}
@@ -230,7 +230,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_window_l1_1_1_ShowWindow"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_window_l1_1_4_SetWindowsHookExW"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_profile_userenv_l1_1_0_DeriveRestrictedAppContainerSidFromAppContainerSidAndRestrictedNameWorker"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_security_chambers_l1_1_1_CreateProcessInChamberAsUser"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_security_chambers_l1_1_1_CreateProcessInChamberAsUser"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_security_chambers_l1_1_1_UndoConvertLocalAccountToAADAccount"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_session_usermgr_l1_1_0_UMgrGetSessionActiveShellUserToken"}
 {"/rva":543744,"/size":0,"/vaddr":6442994688,"@id":"ext_ms_win_session_winsta_l1_1_1_WinStationQueryInformationW"}

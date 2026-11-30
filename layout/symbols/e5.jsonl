@@ -172,9 +172,9 @@
 {"/rva":1292720,"/size":0,"/vaddr":6443743664,"@id":"c_Pmap_onex"}
 {"/rva":1291376,"/size":0,"/vaddr":6443742320,"@id":"c_Pmap_sspicli"}
 {"/rva":812224,"/size":12,"/vaddr":6443263168,"@id":"exit"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_hnetcfg_l1_1_0_HNetCfgUpdateSharingSettingsFromStorage"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioUnlockUnit"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_ole32_l1_1_5_OleCreateDragOperationInternal"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_hnetcfg_l1_1_0_HNetCfgUpdateSharingSettingsFromStorage"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioUnlockUnit"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_ole32_l1_1_5_OleCreateDragOperationInternal"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_5_StgOpenStorageEx"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_desktopappx_l1_1_2_TryActivateDesktopAppXApplication"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_devmgmt_policy_l1_1_1_PolicyManager_GetConnectivityPolicy_AllowBluetooth"}
@@ -203,7 +203,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_misc_l1_5_1_SetScrollPos"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_misc_l1_5_1_WinHelpW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_uicontext_ext_l1_1_0_IsImmersiveProcess"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_rpc_ssl_l1_1_0_ProcessAndProvisionCertificate"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_rpc_ssl_l1_1_0_ProcessAndProvisionCertificate"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_WindowFromPoint"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_shell_shell32_l1_2_2_DragFinish"}
 {"/rva":2308312,"/size":0,"/vaddr":6444759256,"@id":"g_pSystemDefaultSort"}

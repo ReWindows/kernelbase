@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":414880,"/size":624,"@id":"LocalReAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30944,"/size":84,"@id":"OpenStateExplicitForUserSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555917,"/size":42,"@id":"OutputDebugStringA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":969664,"/size":32,"@id":"PathCanonicalizeW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969680,"/size":32,"@id":"PathCanonicalizeW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513728,"/size":6,"@id":"PropVariantCompareEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135152,"/size":736,"@id":"RegOpenKeyExInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":939600,"/size":352,"@id":"SetClientTimeZoneInformation"}

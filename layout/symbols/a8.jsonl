@@ -109,7 +109,7 @@
 {"/rva":751920,"/size":256,"/vaddr":6443202864,"@id":"GetStringTypeA"}
 {"/procedure_size":3,"/rva":507392,"/size":3,"/vaddr":6442958336,"@id":"HGLOBAL_UserMarshal64"}
 {"/procedure_size":3,"/rva":507392,"/size":3,"/vaddr":6442958336,"@id":"HMONITOR_UserSize"}
-{"/procedure_size":9,"/rva":969296,"/size":9,"/vaddr":6443420240,"@id":"ILIsEqual"}
+{"/procedure_size":9,"/rva":969312,"/size":9,"/vaddr":6443420256,"@id":"ILIsEqual"}
 {"/procedure_size":6,"/rva":513584,"/size":6,"/vaddr":6442964528,"@id":"InternetAttemptConnect"}
 {"/procedure_size":22,"/rva":970576,"/size":22,"/vaddr":6443421520,"@id":"InternetEnumPerSiteCookieDecisionW"}
 {"/procedure_size":22,"/rva":970576,"/size":22,"/vaddr":6443421520,"@id":"InternetShowSecurityInfoByURLA"}
@@ -202,11 +202,11 @@
 {"/rva":1045120,"/size":0,"/vaddr":6443496064,"@id":"c_Pmap_api_ms_win_networking_interfacecontexts_l1_1_0"}
 {"/rva":1110032,"/size":0,"/vaddr":6443560976,"@id":"c_Pmap_ext_ms_win_core_winsrv_l1_1_0"}
 {"/rva":1293632,"/size":0,"/vaddr":6443744576,"@id":"c_Pmap_mssign32"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioAcquireFocus"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioAcquireFocus"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_CluGetDriveInfo"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_0_OleInitialize"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_ole32_l1_1_3_OleQueryCreateFromData"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_suspendresiliency_l1_1_0_GetSuspendResiliencyState"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_ole32_l1_1_3_OleQueryCreateFromData"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_suspendresiliency_l1_1_0_GetSuspendResiliencyState"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_composition_init_l1_1_0_DwmpIsInitialSessionInteractive"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_compositor_hosting_l1_2_0_StopAndEndInertia"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_feclient_encryptedfile_l1_1_1_EfsClientFileEncryptionStatus"}
@@ -220,7 +220,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_ScriptApplyDigitSubstitution"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_SetICMProfileW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_globalization_input_l1_1_0_WGITransformInputMethodsForLanguage"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_hyperv_compute_l1_1_0_HcsGetProcessInfo"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_hyperv_compute_l1_1_0_HcsGetProcessInfo"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_msa_user_l1_1_1_MsaUser_GetUserRegistrySecurityDescriptor"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_newdev_config_l1_1_1_DiInstallDriverW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_newdev_config_l1_1_1_InstallWindowsUpdateDriverEx"}
@@ -244,7 +244,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_winrt_networking_connectivity_l1_1_0_IsCurrentNetworkNotTracked"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_wsclient_devlicense_l1_1_1_GetApplicationURL"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanAllocateMemory"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtGetCloudSettingSelectIpv6AddressesForConsoleApps"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_xboxlive_xboxnetapisvc_l1_1_0_XboxNetApiSvcExtGetCloudSettingSelectIpv6AddressesForConsoleApps"}
 {"/rva":493920,"/size":0,"/vaddr":6442944864,"@id":"glFramebufferRenderbuffer"}
 {"/rva":1739952,"/size":0,"/vaddr":6444190896,"@id":"iNegNumber_buffer"}
 {"/procedure_size":6,"/rva":515216,"/size":6,"/vaddr":6442966160,"@id":"ldap_control_freeW"}

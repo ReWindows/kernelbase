@@ -1,5 +1,5 @@
 {"/rva":1740440,"/size":0,"/vaddr":6444191384,"@id":"??_C@_09MENKHFEN@wscui?4cpl?$AA@"}
-{"/rva":1612328,"/size":0,"/vaddr":6444063272,"@id":"??_C@_0BA@FDHLBLPL@midiInAddBuffer?$AA@"}
+{"/rva":1612504,"/size":0,"/vaddr":6444063448,"@id":"??_C@_0BA@FDHLBLPL@midiInAddBuffer?$AA@"}
 {"/rva":1580744,"/size":0,"/vaddr":6444031688,"@id":"??_C@_0BA@PGBBAPJP@CreateStateLock?$AA@"}
 {"/rva":2063656,"/size":0,"/vaddr":6444514600,"@id":"??_C@_0BB@OIHIIIHE@sqlite3_db_mutex?$AA@"}
 {"/rva":1934696,"/size":0,"/vaddr":6444385640,"@id":"??_C@_0BC@EGPELIIP@OleFlushClipboard?$AA@"}
@@ -19,7 +19,7 @@
 {"/rva":1602456,"/size":0,"/vaddr":6444053400,"@id":"??_C@_0BH@GKDHNLKP@RtlCopyExtendedContext?$AA@"}
 {"/rva":1646568,"/size":0,"/vaddr":6444097512,"@id":"??_C@_0BH@LEJPNPDI@OfflineClusterResource?$AA@"}
 {"/rva":1964208,"/size":0,"/vaddr":6444415152,"@id":"??_C@_0BI@MKNIOMHN@RegWinStationQueryExNew?$AA@"}
-{"/rva":1612608,"/size":0,"/vaddr":6444063552,"@id":"??_C@_0BI@OELOIFEP@midiOutCacheDrumPatches?$AA@"}
+{"/rva":1612784,"/size":0,"/vaddr":6444063728,"@id":"??_C@_0BI@OELOIFEP@midiOutCacheDrumPatches?$AA@"}
 {"/rva":1956656,"/size":0,"/vaddr":6444407600,"@id":"??_C@_0BI@OPIKCAPJ@PropVariantGetInt32Elem?$AA@"}
 {"/rva":1592456,"/size":0,"/vaddr":6444043400,"@id":"??_C@_0BJ@OGDGPEEF@SetTermsrvAppInstallMode?$AA@"}
 {"/rva":1702928,"/size":0,"/vaddr":6444153872,"@id":"??_C@_0BK@FNPGPJAB@PropKeyFindKeyGetFileTime?$AA@"}
@@ -168,7 +168,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_windowstation_l1_1_0_CreateDesktopW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_odbc_odbc32_l1_1_0_SQLFreeStmt"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_printer_winspool_l1_1_1_GetPrinterDriverDirectoryW"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_security_slc_l1_1_0_SLOpen"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_security_slc_l1_1_0_SLOpen"}
 {"/rva":543968,"/size":0,"/vaddr":6442994912,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardDisconnect"}
 {"/rva":544560,"/size":0,"/vaddr":6442995504,"@id":"ext_ms_win_sensors_core_private_l1_1_2_SensorOpenByInterface"}
 {"/rva":543744,"/size":0,"/vaddr":6442994688,"@id":"ext_ms_win_session_winsta_l1_1_1_WinStationGetTermSrvCountersValue"}
@@ -177,7 +177,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shell32_l1_2_2_ILCloneFirst"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_SHWeakReleaseInterface"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_smbshare_browserclient_l1_1_0_NetServerEnumEx"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_winrt_storage_l1_2_0_CreateStorageItemFromPath_PartialTrustCaller"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_winrt_storage_l1_2_0_CreateStorageItemFromPath_PartialTrustCaller"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_wsclient_devlicense_l1_1_0_WSEvaluatePackage"}
 {"/rva":2297776,"/size":0,"/vaddr":6444748720,"@id":"g_pReadingLayoutFromLanguage"}
 {"/procedure_size":6,"/rva":515216,"/size":6,"/vaddr":6442966160,"@id":"ldap_add_ext_sW"}

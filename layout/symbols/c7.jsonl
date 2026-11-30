@@ -82,7 +82,7 @@
 {"/rva":493920,"/size":0,"/vaddr":6442944864,"@id":"?ObjectStublessClient20@@YAXXZ"}
 {"/rva":222940,"/size":0,"/vaddr":6442673884,"@id":"?OpenProcessIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
 {"/rva":199824,"/size":0,"/vaddr":6442650768,"@id":"?SetCapacity@ByteBuffer@Common@@QEAAJK@Z"}
-{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_DoesVolumeGroupApplyToEndpoint@@YAHPEBG0@Z"}
+{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_DoesVolumeGroupApplyToEndpoint@@YAHPEBG0@Z"}
 {"/procedure_size":359,"/rva":212368,"/size":359,"/vaddr":6442663312,"@id":"ARI::GetStagedPackagePathForFullName"}
 {"/rva":1558512,"/size":0,"/vaddr":6444009456,"@id":"AccountDomainSids"}
 {"/rva":147616,"/size":240,"/vaddr":6442598560,"@id":"CloseHandle"}
@@ -181,13 +181,13 @@
 {"/rva":1290272,"/size":0,"/vaddr":6443741216,"@id":"c_Pmap_winbio"}
 {"/rva":1289600,"/size":0,"/vaddr":6443740544,"@id":"c_Pmap_wscapi"}
 {"/rva":1230520,"/size":0,"/vaddr":6443681464,"@id":"c_pszAllocatedChunksBitmapKey"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_hnetcfg_l1_1_0_HNetCfgStartSharing"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_shellremindersapi_l1_1_0_Shell_FindFirstReminder"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_hnetcfg_l1_1_0_HNetCfgStartSharing"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_shellremindersapi_l1_1_0_Shell_FindFirstReminder"}
 {"/rva":543648,"/size":0,"/vaddr":6442994592,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_ReadStateAtomValue"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_audiocore_coreaudiopolicymanager_l1_1_0_IsHdAudioProtocolNotifyRundownSupported"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_audiocore_coreaudiopolicymanager_l1_1_0_IsMmeAudioInterfaceRemoveSupported"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_audiocore_coreaudiopolicymanager_l1_1_0_IsPbmPlayingSupported"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_2_WinBioAsyncOpenFramework"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_2_WinBioAsyncOpenFramework"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterResourceControl"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_resutils_l1_1_1_ResUtilPropertyListFromParameterBlock"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_4_CoGetInterceptorForOle32"}
@@ -201,7 +201,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_NtGdiGetUFI"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_metafile_l1_1_2_SetMetaFileBitsEx"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gui_dui70_l1_1_0_DUI70_IsTouchButtonClickEqual"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_mininput_inputhost_l1_1_1_CreateInputDeviceWatcher"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_mininput_inputhost_l1_1_1_CreateInputDeviceWatcher"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_draw_l1_1_0_RedrawWindow"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_menu_l1_1_1_GetMenuDefaultItem"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_misc_l1_3_0_GetTouchInputInfo"}
@@ -222,7 +222,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shell32_l1_2_2_ShellExecuteW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_SHSimulateDrop"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_uiacore_l1_1_2_UiaClientsAreListening"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_uiacore_l1_1_2_UiaRaiseTextEditTextChangedEvent"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_uiacore_l1_1_2_UiaRaiseTextEditTextChangedEvent"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wlan_scard_l1_1_0_SCardReleaseContext"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanGetProfile"}
 {"/rva":493920,"/size":0,"/vaddr":6442944864,"@id":"glUniform1fv"}

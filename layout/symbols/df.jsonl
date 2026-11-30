@@ -19,7 +19,7 @@
 {"/rva":1856040,"/size":0,"/vaddr":6444306984,"@id":"??_C@_0BE@CBOMJJLL@EdpCredentialExists?$AA@"}
 {"/rva":2052112,"/size":0,"/vaddr":6444503056,"@id":"??_C@_0BE@FIPDGDN@InternetCombineUrlA?$AA@"}
 {"/rva":1976440,"/size":0,"/vaddr":6444427384,"@id":"??_C@_0BE@GGJPBDJK@SampReleaseReadLock?$AA@"}
-{"/rva":1704000,"/size":0,"/vaddr":6444154944,"@id":"??_C@_0BE@JICGAHBP@UMgrInformUserLogon?$AA@"}
+{"/rva":1704392,"/size":0,"/vaddr":6444155336,"@id":"??_C@_0BE@JICGAHBP@UMgrInformUserLogon?$AA@"}
 {"/rva":1654576,"/size":0,"/vaddr":6444105520,"@id":"??_C@_0BE@NLPKFIGP@DwmpDxBindSwapChain?$AA@"}
 {"/rva":2008704,"/size":0,"/vaddr":6444459648,"@id":"??_C@_0BF@DCNDENBF@TpmGetCapLockoutInfo?$AA@"}
 {"/rva":1986008,"/size":0,"/vaddr":6444436952,"@id":"??_C@_0BF@EEBKHOHH@pSetupGetGlobalFlags?$AA@"}
@@ -66,7 +66,7 @@
 {"/rva":1825600,"/size":0,"/vaddr":6444276544,"@id":"??_C@_0CN@PGNBEJDL@DeviceCredentialMgrUpdateAuthent@"}
 {"/rva":1951984,"/size":0,"/vaddr":6444402928,"@id":"??_C@_0EF@JIDJGEJK@PolicyManager_GetDeviceLockPolic@"}
 {"/rva":2118880,"/size":0,"/vaddr":6444569824,"@id":"??_C@_0EG@OBNKJFJA@onecore?2base?2appmodel?2statemanag@"}
-{"/rva":1612568,"/size":0,"/vaddr":6444063512,"@id":"??_C@_0L@PINGPIBF@midiInStop?$AA@"}
+{"/rva":1612744,"/size":0,"/vaddr":6444063688,"@id":"??_C@_0L@PINGPIBF@midiInStop?$AA@"}
 {"/rva":1741280,"/size":0,"/vaddr":6444192224,"@id":"??_C@_0M@DOIBMFNF@wevtapi?4dll?$AA@"}
 {"/rva":1693192,"/size":0,"/vaddr":6444144136,"@id":"??_C@_0M@JAOKBFKC@CloseWindow?$AA@"}
 {"/rva":1914856,"/size":0,"/vaddr":6444365800,"@id":"??_C@_0M@LNBBMCMO@DMOGetTypes?$AA@"}
@@ -93,7 +93,7 @@
 {"/rva":738108,"/size":20,"/vaddr":6443189052,"@id":"?MayNeedExtendedLengthPrefix@@YA_NW4PATHCCH_OPTIONS@@@Z"}
 {"/rva":493920,"/size":0,"/vaddr":6442944864,"@id":"?NdrProxyForwardingFunction27@@YAXXZ"}
 {"/rva":218340,"/size":0,"/vaddr":6442669284,"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_DeactivateAudioPolicyManagerExtension@@YAJXZ"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_DeactivateAudioPolicyManagerExtension@@YAJXZ"}
 {"/rva":354948,"/size":1108,"/vaddr":6442805892,"@id":"BasepCopySecurityInformation"}
 {"/rva":472928,"/size":96,"/vaddr":6442923872,"@id":"BasepTpIoFinalizationCallback"}
 {"/procedure_size":6,"/rva":513584,"/size":6,"/vaddr":6442964528,"@id":"BrSignalBrokerEvent2Ex"}
@@ -193,11 +193,11 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_audiocore_coreaudiopolicymanager_l1_1_0_IsPbmRegisterAppClosureNotificationSupported"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_audiocore_coreaudiopolicymanager_l1_1_0_IsTSSessionIdRegisterVolumeTrackerForSessionSupported"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_authz_remote_l1_1_0_AuthzrExtInitializeCompoundContext"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_casting_receiver_l1_1_0_LaunchWindowsStore"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_casting_receiver_l1_1_0_LaunchWindowsStore"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterRegCreateBatch"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_cluster_clusapi_l1_1_3_ClusterRegSetValueForceSync"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_com_ole32_l1_1_0_CoGetSystemWow64DirectoryW"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_com_ole32_l1_1_4_OleStartDragOperationInternal"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_com_ole32_l1_1_4_OleStartDragOperationInternal"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"ext_ms_win_com_ole32_l1_1_5_DdeBindToObject"}
 {"/rva":543680,"/size":0,"/vaddr":6442994624,"@id":"ext_ms_win_com_psmregister_l1_2_1_PsmRegisterDesktopProcess"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_composition_init_l1_1_0_DwmpTerminateSessionProcess"}
@@ -215,8 +215,8 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_NtGdiDvpFlipVideoPort"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_NtGdiEngBitBlt"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_gdi_internal_desktop_l1_1_1_NtGdiGetETM"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_mapi_mapi32_l1_1_0_ScCountProps"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMCPalRegisterForResourceNotifications"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_mapi_mapi32_l1_1_0_ScCountProps"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMCPalRegisterForResourceNotifications"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_networking_ncsiuserprobe_l1_1_0_NcsiUserProbeInitialize"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_networking_wlanapi_l1_1_0_WlanQueryInterface"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_gui_l1_3_0_FrameRect"}

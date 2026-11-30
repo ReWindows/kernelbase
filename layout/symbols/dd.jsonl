@@ -25,7 +25,7 @@
 {"/rva":1676992,"/size":0,"/vaddr":6444127936,"@id":"??_C@_0BF@CCCKNMDL@DUI70_ElementGetRoot?$AA@"}
 {"/rva":1963384,"/size":0,"/vaddr":6444414328,"@id":"??_C@_0BF@CPJIPHEO@RasSrvCleanupService?$AA@"}
 {"/rva":1992024,"/size":0,"/vaddr":6444442968,"@id":"??_C@_0BF@KBCCDOHD@SHGetDataFromIDListW?$AA@"}
-{"/rva":1612704,"/size":0,"/vaddr":6444063648,"@id":"??_C@_0BF@LGLOHDLL@midiOutGetErrorTextA?$AA@"}
+{"/rva":1612880,"/size":0,"/vaddr":6444063824,"@id":"??_C@_0BF@LGLOHDLL@midiOutGetErrorTextA?$AA@"}
 {"/rva":2075368,"/size":0,"/vaddr":6444526312,"@id":"??_C@_0BF@MCHMFIDH@WlanConnectWithInput?$AA@"}
 {"/rva":1869352,"/size":0,"/vaddr":6444320296,"@id":"??_C@_0BF@PGGPPFOF@FaxSetConfigurationW?$AA@"}
 {"/rva":1991056,"/size":0,"/vaddr":6444442000,"@id":"??_C@_0BG@DGFOLJKN@SHRemoveLocalizedName?$AA@"}
@@ -128,7 +128,7 @@
 {"/rva":805456,"/size":48,"/vaddr":6443256400,"@id":"QueryThreadpoolStackInformation"}
 {"/rva":828240,"/size":92,"/vaddr":6443279184,"@id":"RegDeleteTreeA"}
 {"/procedure_size":6,"/rva":513824,"/size":6,"/vaddr":6442964768,"@id":"RpcMgmtIsServerListening"}
-{"/procedure_size":19,"/rva":969376,"/size":19,"/vaddr":6443420320,"@id":"SHBindToParent"}
+{"/procedure_size":19,"/rva":969392,"/size":19,"/vaddr":6443420336,"@id":"SHBindToParent"}
 {"/procedure_size":10,"/rva":514336,"/size":10,"/vaddr":6442965280,"@id":"SHCreateFileExtractIconW"}
 {"/rva":534304,"/size":0,"/vaddr":6442985248,"@id":"SafeStrDup"}
 {"/procedure_size":3,"/rva":507392,"/size":3,"/vaddr":6442958336,"@id":"SampGetNextUnmodifiedRidFromIndex"}
@@ -174,7 +174,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTMarkDeviceAsError"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTOpenSyncObjectFromNtHandle2"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTOpenAdapterFromGdiDisplayName"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_gaming_expandedresources_l1_1_0_HasExpandedResources"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_gaming_expandedresources_l1_1_0_HasExpandedResources"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_DeferWindowPos"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_rtcore_ntuser_window_l1_1_0_IsChild"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_service_management_l2_1_0_QueryServiceStatusEx"}
@@ -210,7 +210,7 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_menu_l1_1_1_GetMenuItemInfoW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_private_l1_3_0_SetWindowStationUser"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_ntuser_private_l1_3_1_SetWindowBand"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_rtcore_ntuser_controllernavigation_l1_1_0_ControllerNavigationSetOnCrossedBoundsCallback"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_rtcore_ntuser_controllernavigation_l1_1_0_ControllerNavigationSetOnCrossedBoundsCallback"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_EnumDisplayMonitors"}
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_security_cfl_l1_1_0_CflSecureFreeBuffer"}
 {"/rva":544336,"/size":0,"/vaddr":6442995280,"@id":"ext_ms_win_security_chambers_l1_1_0_GetCapabilitySidsEx"}
@@ -218,8 +218,8 @@
 {"/rva":543584,"/size":0,"/vaddr":6442994528,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_TryVirtualDiscImageDriveEject"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shell32_l1_2_1_ExtractIconW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_ShellMessageBoxA"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_storage_sense_l1_2_0_GetStorageStateName"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_win_usp10_l1_1_0_ScriptStringAnalyse"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_storage_sense_l1_2_0_GetStorageStateName"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_win_usp10_l1_1_0_ScriptStringAnalyse"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_Wwan2QueryInterfaces"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanActivateNotification"}
 {"/procedure_size":6,"/rva":514496,"/size":6,"/vaddr":6442965440,"@id":"lineGetMessage"}

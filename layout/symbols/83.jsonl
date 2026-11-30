@@ -4,7 +4,7 @@
 {"/rva":2018256,"/size":0,"/vaddr":6444469200,"@id":"??_C@_0BA@MAMCKLBI@LockWorkStation?$AA@"}
 {"/rva":1690088,"/size":0,"/vaddr":6444141032,"@id":"??_C@_0BA@NCNCHGHN@UnpackDDElParam?$AA@"}
 {"/rva":1610920,"/size":0,"/vaddr":6444061864,"@id":"??_C@_0BA@NKMAPHLF@mciDriverNotify?$AA@"}
-{"/rva":1690192,"/size":0,"/vaddr":6444141136,"@id":"??_C@_0BB@DGMIBPFH@GetScrollBarInfo?$AA@"}
+{"/rva":1690208,"/size":0,"/vaddr":6444141152,"@id":"??_C@_0BB@DGMIBPFH@GetScrollBarInfo?$AA@"}
 {"/rva":1841808,"/size":0,"/vaddr":6444292752,"@id":"??_C@_0BC@FFCGGPPC@CreateDXGIFactory?$AA@"}
 {"/rva":2051888,"/size":0,"/vaddr":6444502832,"@id":"??_C@_0BC@HJFNOHHB@InternetCrackUrlW?$AA@"}
 {"/rva":1934672,"/size":0,"/vaddr":6444385616,"@id":"??_C@_0BC@IEKPODEG@OleGetAutoConvert?$AA@"}
@@ -35,7 +35,7 @@
 {"/rva":1877016,"/size":0,"/vaddr":6444327960,"@id":"??_C@_0BJ@JBEMKAEK@GdipGetInterpolationMode?$AA@"}
 {"/rva":1682200,"/size":0,"/vaddr":6444133144,"@id":"??_C@_0BK@DKGMDHHP@MFNetPalUseWinINetCaching?$AA@"}
 {"/rva":1982976,"/size":0,"/vaddr":6444433920,"@id":"??_C@_0BK@HPCKPMCE@SceSetupUpdateSecurityKey?$AA@"}
-{"/rva":1608816,"/size":0,"/vaddr":6444059760,"@id":"??_C@_0BK@NAPJEBPJ@D3DKMTOpenAdapterFromLuid?$AA@"}
+{"/rva":1607560,"/size":0,"/vaddr":6444058504,"@id":"??_C@_0BK@NAPJEBPJ@D3DKMTOpenAdapterFromLuid?$AA@"}
 {"/rva":2071024,"/size":0,"/vaddr":6444521968,"@id":"??_C@_0BL@IIEFNNKO@LogonIdFromWinStationNameA?$AA@"}
 {"/rva":1716288,"/size":0,"/vaddr":6444167232,"@id":"??_C@_0BL@KIBLIBGE@IsCurrentNetworkNotTracked?$AA@"}
 {"/rva":2013608,"/size":0,"/vaddr":6444464552,"@id":"??_C@_0BL@LHMKJCDA@RegisterBindStatusCallback?$AA@"}
@@ -178,12 +178,12 @@
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_core_kernel32_legacy_l1_1_2_FindNextVolumeMountPointW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_core_kernel32_private_l1_1_0_SetLocalPrimaryComputerNameW"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_core_shlwapi_legacy_l1_1_0_PathQuoteSpacesA"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_core_textinput_client_l1_1_0_TextInputClientCreate"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_core_textinput_client_l1_1_0_TextInputClientCreate"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_PulseEvent"}
 {"/rva":544080,"/size":0,"/vaddr":6442995024,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CreateStreamOnHGlobal"}
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_IUnknown_SetSite"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTCheckMultiPlaneOverlaySupport2"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"api_ms_win_gaming_tcui_l1_1_2_CheckGamingPrivilegeSilentlyForUser"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"api_ms_win_gaming_tcui_l1_1_2_CheckGamingPrivilegeSilentlyForUser"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_mm_mme_l1_1_0_mixerGetDevCapsA"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_security_base_l1_1_0_GetSidSubAuthorityCount"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"api_ms_win_security_base_l1_2_0_DuplicateTokenEx"}
@@ -201,8 +201,8 @@
 {"/rva":1196864,"/size":0,"/vaddr":6443647808,"@id":"c_Pmap_ext_ms_win_ntuser_touch_hittest_l1_1_0"}
 {"/rva":1206192,"/size":0,"/vaddr":6443657136,"@id":"c_Pmap_ext_ms_win_parentalcontrols_setup_l1_1_0"}
 {"/rva":1210672,"/size":0,"/vaddr":6443661616,"@id":"c_Pmap_ext_ms_win_ras_rasman_l1_1_0"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_PropBag_Deserialize"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"ext_ms_onecore_appmodel_veventdispatcher_l1_1_0_VE_CreateApplicationInformation2"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_PropBag_Deserialize"}
+{"/rva":544368,"/size":0,"/vaddr":6442995312,"@id":"ext_ms_onecore_appmodel_veventdispatcher_l1_1_0_VE_CreateApplicationInformation2"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_advapi32_encryptedfile_l1_1_1_DecryptFileW"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"ext_ms_win_advapi32_encryptedfile_l1_1_1_WriteEncryptedFileRaw"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"ext_ms_win_advapi32_registry_l1_1_0_BaseRegCloseKey"}
