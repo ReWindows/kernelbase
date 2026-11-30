@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":927820,"/size":44,"@id":"??$IsCharacterValid@D@ReservedForLocalUse@@YA_ND@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":893024,"/size":64,"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798896,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756464,"/size":144,"@id":"DsCrackNamesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753872,"/size":128,"@id":"GetAppliedGPOListInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925468,"/size":44,"@id":"??$IsCharacterValid@D@ReservedForLocalUse@@YA_ND@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":890672,"/size":64,"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796496,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756208,"/size":144,"@id":"DsCrackNamesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753616,"/size":128,"@id":"GetAppliedGPOListInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509344,"/size":96,"@id":"GetIsWdagEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551360,"/size":64,"@id":"GetLargestConsoleWindowSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551200,"/size":64,"@id":"GetLargestConsoleWindowSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500368,"/size":560,"@id":"GetPerformanceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31680,"/size":12,"@id":"IncrementPackageStatusVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":971036,"/size":504,"@id":"KSetIsUnlockSettingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1074496,"/size":26,"@id":"PSLookupPropertyHandlerCLSIDAndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968684,"/size":504,"@id":"KSetIsUnlockSettingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1072144,"/size":26,"@id":"PSLookupPropertyHandlerCLSIDAndPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399360,"/size":112,"@id":"PathRemoveBlanksW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":971952,"/size":96,"@id":"PcwCreateNotifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969600,"/size":96,"@id":"PcwCreateNotifier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53372,"/size":272,"@id":"RegKrnInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554528,"/size":112,"@id":"SetXStateFeaturesMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1079456,"/size":15,"@id":"WerUIPromptUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567456,"/size":18,"@id":"__imp_load_BasepAppXExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":954784,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_d7eddaec5d31a92715ff35b71e23c418> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554368,"/size":112,"@id":"SetXStateFeaturesMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1077104,"/size":15,"@id":"WerUIPromptUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567296,"/size":18,"@id":"__imp_load_BasepAppXExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":952432,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_d7eddaec5d31a92715ff35b71e23c418> >::NotifyFailure"}
