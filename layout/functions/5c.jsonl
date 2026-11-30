@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1201736,"/size":228,"@id":"??$insert_impl@UAggregateReport@tip2@@@?$vector_nothrow@UAggregateReport@tip2@@@tip2@@AEAA_NPEAUAggregateReport@1@$$QEAU21@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1406224,"/size":44,"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262616,"/size":40,"@id":"?DeleteValue@RegistryKey@Common@@QEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1546008,"/size":248,"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648928,"/size":15,"@id":"?HGTNI_GetIslandCount@@YAKPEAUHG_THERMAL_NOTIFICATION_HANDLE__@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591012,"/size":188,"@id":"?StringIsGUIDWorker@@YA_NPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258020,"/size":924,"@id":"BaseRegDeleteKeyExInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1658736,"/size":19,"@id":"CoInternetGetSession"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1661200,"/size":32,"@id":"ConvertStrings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066368,"/size":96,"@id":"InitializeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1081760,"/size":384,"@id":"LocalOpenCurrentUserLocalSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474896,"/size":164,"@id":"LocalSystemTimeToLocalFileTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1042960,"/size":300,"@id":"SetEnvironmentVariableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668264,"/size":51,"@id":"WerpHeapLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1226492,"/size":18,"@id":"__imp_load_BaseFlushAppcompatCacheWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1665052,"/size":34,"@id":"_onexit$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1649152,"/size":32,"@id":"ubrk_getBinaryRules"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1324544,"/size":21,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_1718d205c2b86a00013b0a16c1d6c0e7> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1202232,"/size":228,"@id":"??$insert_impl@UAggregateReport@tip2@@@?$vector_nothrow@UAggregateReport@tip2@@@tip2@@AEAA_NPEAUAggregateReport@1@$$QEAU21@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1407200,"/size":44,"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263928,"/size":40,"@id":"?DeleteValue@RegistryKey@Common@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1546984,"/size":248,"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650432,"/size":15,"@id":"?HGTNI_GetIslandCount@@YAKPEAUHG_THERMAL_NOTIFICATION_HANDLE__@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571076,"/size":188,"@id":"?StringIsGUIDWorker@@YA_NPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259332,"/size":924,"@id":"BaseRegDeleteKeyExInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1660240,"/size":19,"@id":"CoInternetGetSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1662704,"/size":32,"@id":"ConvertStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069840,"/size":96,"@id":"InitializeContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1085232,"/size":384,"@id":"LocalOpenCurrentUserLocalSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634576,"/size":164,"@id":"LocalSystemTimeToLocalFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1046432,"/size":300,"@id":"SetEnvironmentVariableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672424,"/size":51,"@id":"WerpHeapLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1226780,"/size":18,"@id":"__imp_load_BaseFlushAppcompatCacheWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1666556,"/size":34,"@id":"_onexit$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650656,"/size":32,"@id":"ubrk_getBinaryRules"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1324768,"/size":21,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_1718d205c2b86a00013b0a16c1d6c0e7> >::NotifyFailure"}
