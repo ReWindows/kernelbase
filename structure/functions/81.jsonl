@@ -19,4 +19,5 @@
 {"@id":"StringCopyWorkerA#1","symbol_ids":["StringCopyWorkerA"]}
 {"@id":"WerUnregisterMemoryBlock","symbol_ids":["WerUnregisterMemoryBlock"]}
 {"@id":"WerpRestartApplication","symbol_ids":["WerpRestartApplication"]}
+{"@id":"Wow64NtQueryValueKey","symbol_ids":["Wow64NtQueryValueKey"]}
 {"@id":"_initterm","symbol_ids":["_initterm"]}
