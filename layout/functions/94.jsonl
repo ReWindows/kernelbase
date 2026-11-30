@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":401952,"/size":144,"@id":"SHRegOpenUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403392,"/size":96,"@id":"StrRChrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499424,"/size":32,"@id":"__imp_load_BaseDumpAppcompatCacheWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507504,"/size":32,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506752,"/size":32,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetSelectionStateFromItemArray"}

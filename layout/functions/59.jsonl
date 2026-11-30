@@ -11,10 +11,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":346480,"/size":208,"@id":"GetModuleFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":831504,"/size":336,"@id":"GetSystemWow64Directory2A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118668,"/size":52,"@id":"IsValidCalendarType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842976,"/size":25,"@id":"MappingDoAction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842880,"/size":25,"@id":"MappingDoAction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184608,"/size":196,"@id":"NlsProcessInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166048,"/size":224,"@id":"PathCchSkipRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461584,"/size":48,"@id":"SetTokenInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327236,"/size":40,"@id":"StateObjectListAdd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515216,"/size":15,"@id":"WSCGetApplicationCategory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848304,"/size":11,"@id":"ualstrcpynW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515152,"/size":15,"@id":"WSCGetApplicationCategory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846992,"/size":11,"@id":"ualstrcpynW"}

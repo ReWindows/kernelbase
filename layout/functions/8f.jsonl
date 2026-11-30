@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":841168,"/size":48,"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841120,"/size":48,"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84588,"/size":156,"@id":"?FindSchemeW@@YAPEBGPEBGPEAKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19468,"/size":306,"@id":"?GetPublisherRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373296,"/size":64,"@id":"EqualSid"}
@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":813872,"/size":256,"@id":"GetCommProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515420,"/size":82,"@id":"GetLongPathNameW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319696,"/size":1088,"@id":"Internal_EnumUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841216,"/size":15,"@id":"LsaOpenPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843008,"/size":48,"@id":"MFCreateVideoMixerAndPresenter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840848,"/size":15,"@id":"LsaOpenPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842912,"/size":48,"@id":"MFCreateVideoMixerAndPresenter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686592,"/size":212,"@id":"NlsUpdateSystemLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":730400,"/size":48,"@id":"PeekConsoleInputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292000,"/size":208,"@id":"QISearch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437440,"/size":960,"@id":"RegQueryInfoKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692376,"/size":156,"@id":"StringCchCatExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850192,"/size":16,"@id":"ToplGetSpanningTreeEdgesForVtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850096,"/size":48,"@id":"VE_GetAllTilesInViewFastMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850128,"/size":16,"@id":"ToplGetSpanningTreeEdgesForVtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850080,"/size":48,"@id":"VE_GetAllTilesInViewFastMarshal"}

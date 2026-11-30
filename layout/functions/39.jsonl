@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":257560,"/size":216,"@id":"?RtlStringCchCatW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842000,"/size":32,"@id":"ComSvcsLogError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841936,"/size":32,"@id":"ComSvcsLogError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455200,"/size":48,"@id":"CreateThreadpool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":797072,"/size":56,"@id":"EnumResourceLanguagesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693248,"/size":80,"@id":"EnumTimeFormatsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849408,"/size":25,"@id":"GetClassFileOrMime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849312,"/size":25,"@id":"GetClassFileOrMime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242976,"/size":144,"@id":"GetCurrentPackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14176,"/size":176,"@id":"GetPackageProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488544,"/size":96,"@id":"PerfStartProvider"}
