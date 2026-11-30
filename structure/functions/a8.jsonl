@@ -9,7 +9,6 @@
 {"@id":"BasepOpenLowBoxRootDirectory","symbol_ids":["BasepOpenLowBoxRootDirectory"]}
 {"@id":"CreateDirectoryW","symbol_ids":["CreateDirectoryW"]}
 {"@id":"EnumStateInit","symbol_ids":["EnumStateInit"]}
-{"@id":"Feature_4134455612__private_IsEnabledDeviceUsage","symbol_ids":["Feature_4134455612__private_IsEnabledDeviceUsage"]}
 {"@id":"GetConsoleAliasExesInternal","symbol_ids":["GetConsoleAliasExesInternal"]}
 {"@id":"GetFileAttributesW","symbol_ids":["GetFileAttributesW"]}
 {"@id":"GetFileVersionInfoSizeExA","symbol_ids":["GetFileVersionInfoSizeExA"]}
