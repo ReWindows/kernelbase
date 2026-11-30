@@ -1,6 +1,7 @@
 {"@id":"??$parse_type@N@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@N@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
 {"@id":"??4StoredTestData@details@tip@@QEAAAEAU012@$$QEAU012@@Z","symbol_ids":["??4StoredTestData@details@tip@@QEAAAEAU012@$$QEAU012@@Z"]}
 {"@id":"?EnsureRootKey@TipRegistryStorage@details@tip@@AEAA_NXZ","symbol_ids":["?EnsureRootKey@TipRegistryStorage@details@tip@@AEAA_NXZ"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MRTDynamicPackageFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MRTDynamicPackageFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?PackageIdBasicFromFullName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGIPEAIPEAE@Z","symbol_ids":["?PackageIdBasicFromFullName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGIPEAIPEAE@Z","ARI::Identity::Convert<unsigned short,unsigned short *,unsigned short const *,PACKAGE_ID>::PackageIdBasicFromFullName"]}
 {"@id":"?wUUIDFromString@@YAHPEBGPEAU_GUID@@@Z","symbol_ids":["?wUUIDFromString@@YAHPEBGPEAU_GUID@@@Z"]}
 {"@id":"CeipIsOptedIn","symbol_ids":["CeipIsOptedIn"]}
