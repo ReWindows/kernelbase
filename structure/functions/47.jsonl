@@ -1,4 +1,4 @@
-{"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z","symbol_ids":["?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z","Common::SidHelper::GetCurrentUserSid"]}
+{"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z","symbol_ids":["?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"]}
 {"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"]}
 {"@id":"DebugActiveProcess","symbol_ids":["DebugActiveProcess"]}
 {"@id":"GetModuleHandleW","symbol_ids":["GetModuleHandleW"]}

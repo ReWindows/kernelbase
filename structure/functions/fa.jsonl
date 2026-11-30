@@ -1,14 +1,12 @@
 {"@id":"?SetRoamingLastObservedChangeTime@StateSpace@@QEAAJPEBU_FILETIME@@@Z","symbol_ids":["?SetRoamingLastObservedChangeTime@StateSpace@@QEAAJPEBU_FILETIME@@@Z"]}
 {"@id":"CreateStateContainer","symbol_ids":["CreateStateContainer"]}
 {"@id":"DTZItoRTL_DTZI","symbol_ids":["DTZItoRTL_DTZI"]}
-{"@id":"DebugCreateEx","symbol_ids":["DebugCreateEx","MFGetLocalId"]}
 {"@id":"GetMBDefaultComp","symbol_ids":["GetMBDefaultComp"]}
 {"@id":"GetUserDefaultLocaleName","symbol_ids":["GetUserDefaultLocaleName"]}
 {"@id":"GetWsChangesEx","symbol_ids":["GetWsChangesEx","K32GetWsChangesEx"]}
 {"@id":"InitOnceExecuteOnce","symbol_ids":["InitOnceExecuteOnce"]}
 {"@id":"IsDeveloperModeEnabled","symbol_ids":["IsDeveloperModeEnabled"]}
 {"@id":"KeySemanticsRemovePrefix","symbol_ids":["KeySemanticsRemovePrefix"]}
-{"@id":"SHUnicodeToAnsi","symbol_ids":["SHUnicodeToAnsi"]}
 {"@id":"__imp_load_BaseRegSetKeySecurity","symbol_ids":["__imp_load_BaseRegSetKeySecurity"]}
 {"@id":"__imp_load_GenerateGPNotificationInternalWorker","symbol_ids":["__imp_load_GenerateGPNotificationInternalWorker"]}
 {"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet","symbol_ids":["ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet"]}

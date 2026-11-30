@@ -1,4 +1,4 @@
-{"@id":"?GetPackageFamilyName@Logging@@CA?BJIPEAG@Z","symbol_ids":["?GetPackageFamilyName@Logging@@CA?BJIPEAG@Z","Logging::GetPackageFamilyName"]}
+{"@id":"?GetPackageFamilyName@Logging@@CA?BJIPEAG@Z","symbol_ids":["?GetPackageFamilyName@Logging@@CA?BJIPEAG@Z"]}
 {"@id":"?StringCchCatA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCatA@@YAJPEAD_KPEBD@Z"]}
 {"@id":"BasepOemStringToUnicodeSize","symbol_ids":["BasepOemStringToUnicodeSize"]}
 {"@id":"CreateWellKnownSid","symbol_ids":["CreateWellKnownSid"]}
@@ -7,9 +7,7 @@
 {"@id":"GetUnicodeStringToEightBitSizeRoutine","symbol_ids":["GetUnicodeStringToEightBitSizeRoutine"]}
 {"@id":"IndexEras","symbol_ids":["IndexEras"]}
 {"@id":"LocalAlloc","symbol_ids":["LocalAlloc"]}
-{"@id":"LocalLock$filt$0","symbol_ids":["LocalLock$filt$0"]}
 {"@id":"LocalOpenLocalMachine","symbol_ids":["LocalOpenLocalMachine"]}
-{"@id":"NtDCompositionGetConnectionBatch","symbol_ids":["NtDCompositionGetConnectionBatch"]}
 {"@id":"OpenFileMappingFromApp","symbol_ids":["OpenFileMappingFromApp"]}
 {"@id":"PathCchAppendEx","symbol_ids":["PathCchAppendEx"]}
 {"@id":"RegOpenKeyExInternalA","symbol_ids":["RegOpenKeyExInternalA"]}

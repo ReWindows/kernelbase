@@ -1,6 +1,6 @@
 {"@id":"??$AutoPtrNtUmapViewOfSection@U_HEADER@DependencyMiniRepository@ARI@@@ARI@@YAXPEAU_HEADER@DependencyMiniRepository@0@@Z","symbol_ids":["??$AutoPtrNtUmapViewOfSection@U_HEADER@DependencyMiniRepository@ARI@@@ARI@@YAXPEAU_HEADER@DependencyMiniRepository@0@@Z"]}
-{"@id":"?DetectDots@URL@@QEAAKPEAPEBG@Z","symbol_ids":["?DetectDots@URL@@QEAAKPEAPEBG@Z","URL::DetectDots"]}
-{"@id":"?pcwum_StmCoalesceChunks@@YAJPEAPEAXPEAKPEAU_STM_STREAM@@@Z","symbol_ids":["?pcwum_StmCoalesceChunks@@YAJPEAPEAXPEAKPEAU_STM_STREAM@@@Z","BcdCloseStore","BcdEnumerateAndUnpackElements","BcdGetElementData","BcdImportStoreWithFlags","BcdOpenObject","BcdOpenSystemStore","BcdQueryObject","BcdSetElementData","BcdSetSystemStoreDevice","ElfDeregisterEventSource","ElfFlushEventLog","LsaAddAccountRights","LsaClose","LsaCreateAccount","LsaCreateSecret","LsaDelete","LsaEnumerateAccountRights","LsaEnumerateAccounts","LsaEnumerateAccountsWithUserRight","LsaEnumerateTrustedDomains","LsaFreeMemory","LsaGetDeviceRegistrationInfo","LsaGetSystemAccessAccount","LsaGetUserName","LsaICLookupNames","LsaICLookupNamesWithCreds","LsaICLookupSids","LsaICLookupSidsWithCreds","LsaLookupNames","LsaLookupNames2","LsaLookupPrivilegeValue","LsaLookupSids","LsaLookupSids2","LsaManageSidNameMapping","LsaOpenAccount","LsaOpenPolicySce","LsaOpenSecret","LsaQueryDomainInformationPolicy","LsaQueryForestTrustInformation","LsaQueryInformationPolicy","LsaQuerySecret","LsaQuerySecurityObject","LsaRemoveAccountRights","LsaRetrievePrivateData","LsaSetDomainInformationPolicy","LsaSetInformationPolicy","LsaSetSecret","LsaSetSecurityObject","LsaSetSystemAccessAccount","LsaStorePrivateData","PcwAddQueryItem","PcwCollectData","PcwCreateNotifier","PcwCreateQuery","PcwEnumerateInstances","PcwRemoveQueryItem","PcwSendNotification","PcwSendStatelessNotification","PcwSetQueryItemUserData","PsmQueryBackgroundActivationType","SspiSrvClientCallback","SspiSrvInitialize","SspirAcquireCredentialsHandle","SspirDeleteSecurityContext","SspirProcessSecurityContext","StmAlignSize","StmReserve","StmWrite","SyspartGetSystemPartition","wscAntiSpywareGetStatus","wscAntiVirusGetStatus","wscAutoUpdatesGetStatus","wscFirewallGetStatus","wscGeneralSecurityGetStatus","wscGetAlertStatus"]}
+{"@id":"?DetectDots@URL@@QEAAKPEAPEBG@Z","symbol_ids":["?DetectDots@URL@@QEAAKPEAPEBG@Z"]}
+{"@id":"?pcwum_StmCoalesceChunks@@YAJPEAPEAXPEAKPEAU_STM_STREAM@@@Z","symbol_ids":["?pcwum_StmCoalesceChunks@@YAJPEAPEAXPEAKPEAU_STM_STREAM@@@Z"]}
 {"@id":"AppContainerLookupMoniker","symbol_ids":["AppContainerLookupMoniker"]}
 {"@id":"BaseCheckAppcompatCache","symbol_ids":["BaseCheckAppcompatCache"]}
 {"@id":"BasepGetNameNonVolatile","symbol_ids":["BasepGetNameNonVolatile"]}
@@ -12,10 +12,8 @@
 {"@id":"GetLocaleInfoHelper","symbol_ids":["GetLocaleInfoHelper"]}
 {"@id":"IsProcessInJob","symbol_ids":["IsProcessInJob"]}
 {"@id":"McGenEventUnregister","symbol_ids":["McGenEventUnregister"]}
-{"@id":"NetSetupClose","symbol_ids":["NetSetupClose","NetSetupFreeObjectProperties","NetSetupFreeObjects","NetSetupFreeSerializedFilter","NetSetupRollback"]}
 {"@id":"PathIsLFNFileSpecW","symbol_ids":["PathIsLFNFileSpecW"]}
 {"@id":"PsmIsDynamicKey","symbol_ids":["PsmIsDynamicKey"]}
-{"@id":"SHGetSetSettings","symbol_ids":["SHGetSetSettings"]}
 {"@id":"SetThreadLocale","symbol_ids":["SetThreadLocale"]}
 {"@id":"__imp_load_QuirkIsEnabledForProcessWorker","symbol_ids":["__imp_load_QuirkIsEnabledForProcessWorker"]}
 {"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW","symbol_ids":["ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW","ext_ms_win_storage_iscsidsc_l1_1_0_SetIScsiInitiatorNodeNameW"]}

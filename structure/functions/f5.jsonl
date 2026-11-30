@@ -1,11 +1,9 @@
-{"@id":"?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z","symbol_ids":["?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z","AppContainerRegistration::RegisterSid"]}
-{"@id":"CanBrokerForceForeground","symbol_ids":["CanBrokerForceForeground"]}
+{"@id":"?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z","symbol_ids":["?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z"]}
 {"@id":"CheckTokenMembershipEx","symbol_ids":["CheckTokenMembershipEx"]}
 {"@id":"EnumResourceNamesExW","symbol_ids":["EnumResourceNamesExW"]}
 {"@id":"FlsSetValue","symbol_ids":["FlsSetValue"]}
 {"@id":"GetPackageApplicationContext","symbol_ids":["GetPackageApplicationContext"]}
 {"@id":"GetServerForPMP","symbol_ids":["GetServerForPMP"]}
-{"@id":"IsUrlCacheEntryExpiredA","symbol_ids":["IsUrlCacheEntryExpiredA","IsUrlCacheEntryExpiredW"]}
 {"@id":"SetSecurityAccessMask","symbol_ids":["SetSecurityAccessMask"]}
 {"@id":"UnregisterWaitEx","symbol_ids":["UnregisterWaitEx"]}
 {"@id":"__imp_load_GetGPOListInternalWWorker","symbol_ids":["__imp_load_GetGPOListInternalWWorker"]}
