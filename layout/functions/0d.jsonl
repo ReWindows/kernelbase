@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":323112,"/size":372,"@id":"?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748320,"/size":84,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322904,"/size":372,"@id":"?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748048,"/size":84,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87508,"/size":212,"@id":"BasepSelectReadyChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964784,"/size":32,"@id":"FaxFreeSenderInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174268,"/size":68,"@id":"GetRcConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964384,"/size":32,"@id":"FaxFreeSenderInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174052,"/size":76,"@id":"GetRcConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158428,"/size":116,"@id":"RtlStringCchPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":861760,"/size":48,"@id":"SetProtocolProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742768,"/size":352,"@id":"UrlApplySchemeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457964,"/size":116,"@id":"wil_details_ModifyFeatureData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861488,"/size":48,"@id":"SetProtocolProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742496,"/size":352,"@id":"UrlApplySchemeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457756,"/size":116,"@id":"wil_details_ModifyFeatureData"}
