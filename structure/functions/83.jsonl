@@ -13,4 +13,3 @@
 {"@id":"RpcServerUnsubscribeForNotification","symbol_ids":["RpcServerUnsubscribeForNotification"]}
 {"@id":"UnicodeOnlyLocalesAreUTF8","symbol_ids":["UnicodeOnlyLocalesAreUTF8"]}
 {"@id":"__imp_load_BaseRegDeleteKeyEx","symbol_ids":["__imp_load_BaseRegDeleteKeyEx"]}
-{"@id":"wil_details_FeaturePropertyCache_GetCachedFeatureEnabledState","symbol_ids":["wil_details_FeaturePropertyCache_GetCachedFeatureEnabledState"]}
