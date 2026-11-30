@@ -4,6 +4,7 @@
 {"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","symbol_ids":["?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z","StateContainer::ReadSetting"]}
 {"@id":"?top@?$stack@W4node_type@json_writer@details@tson@@@details@tson@@QEAAAEAW4node_type@json_writer@23@XZ","symbol_ids":["?top@?$stack@W4node_type@json_writer@details@tson@@@details@tson@@QEAAAEAW4node_type@json_writer@23@XZ"]}
 {"@id":"EnumResourceNamesInternal$filt$1","symbol_ids":["EnumResourceNamesInternal$filt$1"]}
+{"@id":"Feature_Servicing_CopyFileFATFix__private_IsEnabled","symbol_ids":["Feature_Servicing_CopyFileFATFix__private_IsEnabled"]}
 {"@id":"FindFirstFreeAce","symbol_ids":["FindFirstFreeAce"]}
 {"@id":"FindNextVolumeW","symbol_ids":["FindNextVolumeW"]}
 {"@id":"GetCurrentPackageFamilyName","symbol_ids":["GetCurrentPackageFamilyName"]}

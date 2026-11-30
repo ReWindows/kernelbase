@@ -6,6 +6,7 @@
 {"@id":"?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z","symbol_ids":["?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z","StateChangeNotification::Subscribe"]}
 {"@id":"BaseCopyStream$fin$1","symbol_ids":["BaseCopyStream$fin$1"]}
 {"@id":"BaseInitializeFiberContext","symbol_ids":["BaseInitializeFiberContext"]}
+{"@id":"BasepCsrCaptureSxsMessage","symbol_ids":["BasepCsrCaptureSxsMessage"]}
 {"@id":"EnumSystemFirmwareTables$fin$0","symbol_ids":["EnumSystemFirmwareTables$fin$0"]}
 {"@id":"GetDiskFreeSpaceExW","symbol_ids":["GetDiskFreeSpaceExW"]}
 {"@id":"GetSidIdentifierAuthority","symbol_ids":["GetSidIdentifierAuthority"]}
