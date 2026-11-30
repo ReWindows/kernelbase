@@ -1,9 +1,8 @@
-{"@id":"<lambda_756cf2e32c01711b145fc07fcf4d8dbb>::operator()","symbol_ids":["<lambda_756cf2e32c01711b145fc07fcf4d8dbb>::operator()"]}
-{"@id":"?<lambda_invoker_cdecl>@<lambda_db52de8bccb1c87b75426729c5edfdf4>@@CA@XZ","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_db52de8bccb1c87b75426729c5edfdf4>@@CA@XZ"]}
 {"@id":"??$FC_ReportSchema@AEAIAEAY0EA@DPEAD@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0EA@D$$QEAPEAD@Z","symbol_ids":["??$FC_ReportSchema@AEAIAEAY0EA@DPEAD@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0EA@D$$QEAPEAD@Z"]}
 {"@id":"??$parse_type@M@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@M@callback_parser@fc_tson@@AEAAJPEBDAEAVread_buffer@1@@Z"]}
 {"@id":"?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z","symbol_ids":["?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z"]}
 {"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z","symbol_ids":["?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_RefreshPackageInfoPpgStatic@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_RefreshPackageInfoPpgStatic@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?parse@details@tson@@YAJAEAVjson_writer@12@AEAVread_buffer@2@AEAW4archive_marker@12@@Z","symbol_ids":["?parse@details@tson@@YAJAEAVjson_writer@12@AEAVread_buffer@2@AEAW4archive_marker@12@@Z"]}
 {"@id":"ApphelpCheckShellObject","symbol_ids":["ApphelpCheckShellObject"]}
 {"@id":"ConvertGroupingWordsToInt","symbol_ids":["ConvertGroupingWordsToInt"]}

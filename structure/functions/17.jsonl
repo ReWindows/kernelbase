@@ -1,5 +1,5 @@
-{"@id":"<lambda_253722370fa1676df8533048e1f6d38c>::operator()","symbol_ids":["<lambda_253722370fa1676df8533048e1f6d38c>::operator()"]}
-{"@id":"<lambda_590c8220c665c333fe882ceedfc6ee6b>::operator()","symbol_ids":["<lambda_590c8220c665c333fe882ceedfc6ee6b>::operator()"]}
+{"@id":"??$_Construct_n@$$V@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAX_K@Z","symbol_ids":["??$_Construct_n@$$V@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAX_K@Z"]}
+{"@id":"?GetShared@?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAPEAVFeatureStateData@23@XZ","symbol_ids":["?GetShared@?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAPEAVFeatureStateData@23@XZ"]}
 {"@id":"?_Change_array@?$vector@EV?$allocator@E@std@@@std@@AEAAXQEAE_K1@Z","symbol_ids":["?_Change_array@?$vector@EV?$allocator@E@std@@@std@@AEAAXQEAE_K1@Z"]}
 {"@id":"?ensure_data@?$tip_test@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@AEBAAEAV?$com_ptr_t@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ","symbol_ids":["?ensure_data@?$tip_test@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@AEBAAEAV?$com_ptr_t@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ"]}
 {"@id":"?set_value@test_flag@tip2@@QEAAXPEBG@Z","symbol_ids":["?set_value@test_flag@tip2@@QEAAXPEBG@Z"]}
@@ -18,4 +18,4 @@
 {"@id":"SetUserOverrideSparse","symbol_ids":["SetUserOverrideSparse"]}
 {"@id":"UrlGetPartA","symbol_ids":["UrlGetPartA"]}
 {"@id":"__imp_load_BaseWriteErrorElevationRequiredEvent","symbol_ids":["__imp_load_BaseWriteErrorElevationRequiredEvent"]}
-{"@id":"wil::details::lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >::~lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >","symbol_ids":["wil::details::lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >::~lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >"]}
+{"@id":"`WilInitialize'::`5'::<lambda_2>::operator()","symbol_ids":["`WilInitialize'::`5'::<lambda_2>::operator()"]}

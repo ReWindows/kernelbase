@@ -1,7 +1,8 @@
-{"@id":"<lambda_285a010f9e80a91ad37f30f1bee8a5ef>::operator()","symbol_ids":["<lambda_285a010f9e80a91ad37f30f1bee8a5ef>::operator()"]}
+{"@id":"<lambda_7ef2f8a7aae4f6c97e2bf003dfbd3f8b>::operator()","symbol_ids":["<lambda_7ef2f8a7aae4f6c97e2bf003dfbd3f8b>::operator()"]}
 {"@id":"??$ReportTestResult@$01$00@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$00@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??$process@V?$nvp@AEAG@tson@@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAG@1@@Z","symbol_ids":["??$process@V?$nvp@AEAG@tson@@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAG@1@@Z"]}
 {"@id":"??1Application_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1Application_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"]}
+{"@id":"??R<lambda_1>@?4??GetOSVersion@PersistedRegistryKeyPath@details@tip2@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ@QEBA@XZ","symbol_ids":["??R<lambda_1>@?4??GetOSVersion@PersistedRegistryKeyPath@details@tip2@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ@QEBA@XZ"]}
 {"@id":"?Enumerate@TipRegistryStorage@details@tip2@@QEAA?AV?$vector@UTestIdentifierAndProps@details@tip2@@U?$allocator@UTestIdentifierAndProps@details@tip2@@@details_abi@3@@std@@XZ","symbol_ids":["?Enumerate@TipRegistryStorage@details@tip2@@QEAA?AV?$vector@UTestIdentifierAndProps@details@tip2@@U?$allocator@UTestIdentifierAndProps@details@tip2@@@details_abi@3@@std@@XZ"]}
 {"@id":"?getProvider@TestInProductionTelemetryDynamic@details@tip2@@CAAEBVProvider@tld@@XZ","symbol_ids":["?getProvider@TestInProductionTelemetryDynamic@details@tip2@@CAAEBVProvider@tld@@XZ"]}
 {"@id":"BaseCopyStream","symbol_ids":["BaseCopyStream"]}

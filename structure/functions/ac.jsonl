@@ -8,12 +8,12 @@
 {"@id":"DestroyPrivateObjectSecurity","symbol_ids":["DestroyPrivateObjectSecurity"]}
 {"@id":"DsLogEntry","symbol_ids":["DsLogEntry","TracePrintfA","TracePrintfW"]}
 {"@id":"EnumResourceNamesA","symbol_ids":["EnumResourceNamesA"]}
+{"@id":"Feature_Copy_Test_BlockCloningFallback_EnabledAndVariant","symbol_ids":["Feature_Copy_Test_BlockCloningFallback_EnabledAndVariant"]}
 {"@id":"FindNextStreamW","symbol_ids":["FindNextStreamW"]}
 {"@id":"GetCalendarNameForId","symbol_ids":["GetCalendarNameForId"]}
 {"@id":"GetConsoleWindow","symbol_ids":["GetConsoleWindow"]}
 {"@id":"GetIsEdpEnabled","symbol_ids":["GetIsEdpEnabled"]}
 {"@id":"IdnToUnicode","symbol_ids":["IdnToUnicode"]}
-{"@id":"IsoSessionGetAgentUserInfo","symbol_ids":["IsoSessionGetAgentUserInfo"]}
 {"@id":"NlsConvertIntegerToString","symbol_ids":["NlsConvertIntegerToString"]}
 {"@id":"ParseApplicationUserModelIdA","symbol_ids":["ParseApplicationUserModelIdA"]}
 {"@id":"RegDeleteTreeW","symbol_ids":["RegDeleteTreeW"]}
@@ -22,4 +22,5 @@
 {"@id":"WilFailureWatcherSuspend","symbol_ids":["WilFailureWatcherSuspend"]}
 {"@id":"_guard_dispatch_icall","symbol_ids":["_guard_dispatch_icall"]}
 {"@id":"ucal_getType","symbol_ids":["ucal_getType"]}
+{"@id":"wil::details::ScopeExitFn<<lambda_1354b4723f1a899e9ec23260eb7fa4dd> >::~ScopeExitFn<<lambda_1354b4723f1a899e9ec23260eb7fa4dd> >","symbol_ids":["wil::details::ScopeExitFn<<lambda_1354b4723f1a899e9ec23260eb7fa4dd> >::~ScopeExitFn<<lambda_1354b4723f1a899e9ec23260eb7fa4dd> >"]}
 {"@id":"wil_details_RecordFeatureUsageCallbackUm","symbol_ids":["wil_details_RecordFeatureUsageCallbackUm"]}

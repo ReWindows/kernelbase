@@ -1,9 +1,7 @@
-{"@id":"<lambda_3645dd680643f59919036ce523b33a05>::operator()","symbol_ids":["<lambda_3645dd680643f59919036ce523b33a05>::operator()"]}
 {"@id":"??$push_back@D@write_buffer@fc_tson@@QEAA_NAEBD@Z","symbol_ids":["??$push_back@D@write_buffer@fc_tson@@QEAA_NAEBD@Z"]}
 {"@id":"??1?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@IEAA@XZ","symbol_ids":["??1?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@IEAA@XZ"]}
 {"@id":"??1?$out_param_t@V?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$out_param_t@V?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@@details@wil@@QEAA@XZ"]}
 {"@id":"?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z","symbol_ids":["?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z"]}
-{"@id":"?GetAlternatePathForLoader@ProcessPackageGraphEntry@ARI@@QEBAPEBGXZ","symbol_ids":["?GetAlternatePathForLoader@ProcessPackageGraphEntry@ARI@@QEBAPEBGXZ"]}
 {"@id":"?Return_NtStatusMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ","symbol_ids":["?Return_NtStatusMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"]}
 {"@id":"AreThereVisibleLogoffScriptsInternal","symbol_ids":["AreThereVisibleLogoffScriptsInternal"]}
 {"@id":"CharNextA","symbol_ids":["CharNextA"]}

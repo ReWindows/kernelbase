@@ -1,3 +1,5 @@
+{"@id":"<lambda_5ad4b384d2fd9002e12540cef75ab094>::<lambda_5ad4b384d2fd9002e12540cef75ab094>","symbol_ids":["<lambda_5ad4b384d2fd9002e12540cef75ab094>::<lambda_5ad4b384d2fd9002e12540cef75ab094>","<lambda_7ef2f8a7aae4f6c97e2bf003dfbd3f8b>::<lambda_7ef2f8a7aae4f6c97e2bf003dfbd3f8b>"]}
+{"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"]}
 {"@id":"??0?$vector@IV?$allocator@I@utl@@@utl@@QEAA@XZ","symbol_ids":["??0?$vector@IV?$allocator@I@utl@@@utl@@QEAA@XZ"]}
 {"@id":"?ReportFeatureToggleUsage@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GAEBUWilFailureCodeLocation@@@Z","symbol_ids":["?ReportFeatureToggleUsage@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GAEBUWilFailureCodeLocation@@@Z"]}
 {"@id":"?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z","symbol_ids":["?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z"]}
@@ -15,4 +17,3 @@
 {"@id":"SampGetLoopbackObjectClassId","symbol_ids":["SampGetLoopbackObjectClassId"]}
 {"@id":"ShapingCreateFontCacheData","symbol_ids":["ShapingCreateFontCacheData","ShapingDrawGlyphs","ShapingGetBreakingProperties","ShapingGetGlyphPositions","ShapingGetGlyphs","ShapingLoadScriptEngine"]}
 {"@id":"WMIsContentProtected","symbol_ids":["WMIsContentProtected"]}
-{"@id":"`anonymous namespace'::CallUnbrokered<<lambda_e9a94c9576924eee4859b4e3461a257c> >","symbol_ids":["`anonymous namespace'::CallUnbrokered<<lambda_e9a94c9576924eee4859b4e3461a257c> >"]}

@@ -1,12 +1,14 @@
+{"@id":"<lambda_d00cdc3738baea3befa35bfbc13d8c91>::operator()","symbol_ids":["<lambda_d00cdc3738baea3befa35bfbc13d8c91>::operator()"]}
+{"@id":"??$ParseVersion@DPEBD@ReservedForLocalUse@@YAJPEBDPEAUPACKAGE_VERSION@@@Z","symbol_ids":["??$ParseVersion@DPEBD@ReservedForLocalUse@@YAJPEBDPEAUPACKAGE_VERSION@@@Z"]}
 {"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAN@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAN@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
 {"@id":"??$Status@AEAIAEAY0M@D@FeatureTuningClientTelemetryCore@details@fc@@SAXAEAIAEAY0M@D@Z","symbol_ids":["??$Status@AEAIAEAY0M@D@FeatureTuningClientTelemetryCore@details@fc@@SAXAEAIAEAY0M@D@Z"]}
 {"@id":"?DetectAbsolutePath@URL@@QEAAHXZ","symbol_ids":["?DetectAbsolutePath@URL@@QEAAHXZ"]}
 {"@id":"?DetectServer@URL@@QEAAHXZ","symbol_ids":["?DetectServer@URL@@QEAAHXZ","URL::DetectServer"]}
+{"@id":"?LogDeleteSettingStart@Logging@@SAJXZ","symbol_ids":["?LogDeleteSettingStart@Logging@@SAJXZ"]}
 {"@id":"?LogLoadAppHiveStart@Logging@@SAJXZ","symbol_ids":["?LogLoadAppHiveStart@Logging@@SAJXZ"]}
 {"@id":"?OpenPackageInfoByFile@ReservedForLocalUse@@YAJAEAV?$AutoPtrAriHeap@G@ARI@@PEAPEAU_PACKAGE_INFO_REFERENCE@@@Z","symbol_ids":["?OpenPackageInfoByFile@ReservedForLocalUse@@YAJAEAV?$AutoPtrAriHeap@G@ARI@@PEAPEAU_PACKAGE_INFO_REFERENCE@@@Z"]}
 {"@id":"?SetCapacity@StringBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetCapacity@StringBuffer@Common@@QEAAJK@Z"]}
 {"@id":"?replace@?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@IEAAX$$QEAV123@@Z","symbol_ids":["?replace@?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@IEAAX$$QEAV123@@Z"]}
-{"@id":"BasepIsLogonSid","symbol_ids":["BasepIsLogonSid"]}
 {"@id":"DaxLookasideGetCurrentUserSid","symbol_ids":["DaxLookasideGetCurrentUserSid"]}
 {"@id":"DsFreeDomainControllerInfoW","symbol_ids":["DsFreeDomainControllerInfoW"]}
 {"@id":"GetLanguageName","symbol_ids":["GetLanguageName"]}

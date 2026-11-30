@@ -1,6 +1,6 @@
-{"@id":"??4key_cache@TipRegistryStorage@details@tip2@@QEAAAEAV0123@$$QEAV0123@@Z","symbol_ids":["??4key_cache@TipRegistryStorage@details@tip2@@QEAAAEAV0123@$$QEAV0123@@Z"]}
+{"@id":"<lambda_d113f928ea7a0cfe7adf742d3b09d6dc>::operator()","symbol_ids":["<lambda_d113f928ea7a0cfe7adf742d3b09d6dc>::operator()"]}
 {"@id":"?EndArray@?$PrettyWriter@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NI@Z","symbol_ids":["?EndArray@?$PrettyWriter@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NI@Z"]}
-{"@id":"?GetRegKeyContainingValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAVRegistryKey@2@@Z","symbol_ids":["?GetRegKeyContainingValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAVRegistryKey@2@@Z","Common::StateSeparation::GetRegKeyContainingValue"]}
+{"@id":"?GetRegKeyContainingValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAVRegistryKey@2@@Z","symbol_ids":["?GetRegKeyContainingValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAVRegistryKey@2@@Z"]}
 {"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z","symbol_ids":["?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"]}
 {"@id":"?Write@TipRegistryStorage@details@tip2@@QEAA_NIU_GUID@@AEBUStoredProps@23@PEBD@Z","symbol_ids":["?Write@TipRegistryStorage@details@tip2@@QEAA_NIU_GUID@@AEBUStoredProps@23@PEBD@Z"]}
 {"@id":"BaseFlushAppcompatCache","symbol_ids":["BaseFlushAppcompatCache"]}
@@ -14,7 +14,6 @@
 {"@id":"ParseURLW","symbol_ids":["ParseURLW"]}
 {"@id":"QueryClsidAssociation","symbol_ids":["QueryClsidAssociation"]}
 {"@id":"QueryThreadCycleTime","symbol_ids":["QueryThreadCycleTime"]}
-{"@id":"RtlStringCchCatNW","symbol_ids":["RtlStringCchCatNW"]}
 {"@id":"StrCmpNICA","symbol_ids":["StrCmpNICA"]}
 {"@id":"__imp_load_SRCacheContext_Close","symbol_ids":["__imp_load_SRCacheContext_Close"]}
 {"@id":"__imp_load_SRCacheManager_Open","symbol_ids":["__imp_load_SRCacheManager_Open"]}

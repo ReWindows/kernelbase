@@ -1,14 +1,13 @@
-{"@id":"<lambda_e52d146f58bd7f7358297cf859ffcdf8>::operator()","symbol_ids":["<lambda_e52d146f58bd7f7358297cf859ffcdf8>::operator()"]}
 {"@id":"??$FormatName@DPEBD@ReservedForLocalUse@@YA_NPEBDIAEAIPEAD@Z","symbol_ids":["??$FormatName@DPEBD@ReservedForLocalUse@@YA_NPEBDIAEAIPEAD@Z"]}
 {"@id":"??1?$unique_any@Ufile_handle_traits@tlx@@@tlx@@QEAA@XZ","symbol_ids":["??1?$unique_any@Ufile_handle_traits@tlx@@@tlx@@QEAA@XZ"]}
+{"@id":"??R?$__func@V<lambda_82b9516bb6b0df29ecdb3e3e92346fd4>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z","symbol_ids":["??R?$__func@V<lambda_82b9516bb6b0df29ecdb3e3e92346fd4>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z"]}
 {"@id":"?AddToCache@Context_NoThrow@Cache@StateRepository@@QEAAJPEBG@Z","symbol_ids":["?AddToCache@Context_NoThrow@Cache@StateRepository@@QEAAJPEBG@Z"]}
 {"@id":"?CheckIfValidCall@PackagedCreateProcess@@CAJPEAXPEBGAEA_N@Z","symbol_ids":["?CheckIfValidCall@PackagedCreateProcess@@CAJPEAXPEBGAEA_N@Z"]}
 {"@id":"?ContextToObject@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","symbol_ids":["?ContextToObject@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"]}
 {"@id":"?FeedUntil@URL@@AEAAPEBGPEBGPEAVURL_STRING@@GGGG@Z","symbol_ids":["?FeedUntil@URL@@AEAAPEBGPEBGPEAVURL_STRING@@GGGG@Z"]}
 {"@id":"?GetStringRegValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAPEAG@Z","symbol_ids":["?GetStringRegValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAPEAG@Z"]}
 {"@id":"?GetUInt32Value@RegistryKey@Common@@QEAAJPEBGPEAI@Z","symbol_ids":["?GetUInt32Value@RegistryKey@Common@@QEAAJPEBGPEAI@Z"]}
-{"@id":"?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0_N@Z","symbol_ids":["?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0_N@Z","ARI::ProcessPackageGraphEntry::Insert"]}
-{"@id":"?SetDependencyGraphId@ProcessPackageGraphEntry@ARI@@QEAAJPEBG@Z","symbol_ids":["?SetDependencyGraphId@ProcessPackageGraphEntry@ARI@@QEAAJPEBG@Z"]}
+{"@id":"?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0_N@Z","symbol_ids":["?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0_N@Z"]}
 {"@id":"?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z","symbol_ids":["?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z"]}
 {"@id":"CreateProcessW","symbol_ids":["CreateProcessW"]}
 {"@id":"GetExtensionProperty2","symbol_ids":["GetExtensionProperty2"]}

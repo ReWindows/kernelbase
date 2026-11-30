@@ -1,6 +1,5 @@
 {"@id":"??$?RUsize_tag@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAUsize_tag@1@@Z","symbol_ids":["??$?RUsize_tag@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAUsize_tag@1@@Z"]}
-{"@id":"??$_UIntegral_to_string@DI@std@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@I@Z","symbol_ids":["??$_UIntegral_to_string@DI@std@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@I@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UseLocalInboxApplicationsRegistryCheck@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UseLocalInboxApplicationsRegistryCheck@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"??$emplace_back@UTestIdentifierAndProps@details@tip2@@@?$vector@UTestIdentifierAndProps@details@tip2@@U?$allocator@UTestIdentifierAndProps@details@tip2@@@details_abi@3@@std@@QEAAAEAUTestIdentifierAndProps@details@tip2@@$$QEAU234@@Z","symbol_ids":["??$emplace_back@UTestIdentifierAndProps@details@tip2@@@?$vector@UTestIdentifierAndProps@details@tip2@@U?$allocator@UTestIdentifierAndProps@details@tip2@@@details_abi@3@@std@@QEAAAEAUTestIdentifierAndProps@details@tip2@@$$QEAU234@@Z"]}
 {"@id":"?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z","symbol_ids":["?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z"]}
 {"@id":"?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z","symbol_ids":["?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z"]}
 {"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","symbol_ids":["?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","wil::details::ReportUsageToService"]}
@@ -13,7 +12,6 @@
 {"@id":"ExtractClassKey","symbol_ids":["ExtractClassKey"]}
 {"@id":"FillConsoleOutputCharacterW","symbol_ids":["FillConsoleOutputCharacterW"]}
 {"@id":"GetCurrentExpressionId","symbol_ids":["GetCurrentExpressionId"]}
-{"@id":"GetFallbackRegionDisplayName","symbol_ids":["GetFallbackRegionDisplayName"]}
 {"@id":"GetSystemLeapSecondInformation","symbol_ids":["GetSystemLeapSecondInformation"]}
 {"@id":"GetTzSpecificTimeBias","symbol_ids":["GetTzSpecificTimeBias"]}
 {"@id":"KGetUnlockSetting","symbol_ids":["KGetUnlockSetting"]}

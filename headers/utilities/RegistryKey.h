@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 20 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 19 member(s).
 namespace Common {
 class RegistryKey {
 public:
@@ -24,11 +24,11 @@ public:
     // Symbol: ?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z
     long GetMultiStringValue(unsigned short const *, unsigned short *, unsigned long *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z
-    long GetStringValue(unsigned short const *, unsigned long, unsigned long *, unsigned short *, unsigned long *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z
     long GetStringValue(unsigned short const *, uint64_t, ::Common::StringBuffer &, unsigned long *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z
+    long GetStringValue(unsigned short const *, unsigned long, unsigned long *, unsigned short *, unsigned long *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetUInt32Value@RegistryKey@Common@@QEAAJPEBGPEAI@Z
     long GetUInt32Value(unsigned short const *, unsigned int *);
@@ -38,9 +38,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z
     long GetValue(unsigned short const *, void *, unsigned long *, unsigned long *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?KeyExists@RegistryKey@Common@@SAJQEAUHKEY__@@PEBGPEA_N@Z
-    static long KeyExists(HKEY__* const, unsigned short const *, bool *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Open@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z
     long Open(HKEY__* const, unsigned short const *, unsigned long);
@@ -54,11 +51,11 @@ public:
     // Symbol: ?SetKeySecurity@RegistryKey@Common@@QEAAJKPEAX@Z
     long SetKeySecurity(unsigned long, void *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetStringValue@RegistryKey@Common@@QEAAJPEBGAEBUCOMMON_STRING@2@K@Z
-    long SetStringValue(unsigned short const *, ::Common::COMMON_STRING const &, unsigned long);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetStringValue@RegistryKey@Common@@QEAAJPEBG0K@Z
     long SetStringValue(unsigned short const *, unsigned short const *, unsigned long);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetStringValue@RegistryKey@Common@@QEAAJPEBGAEBUCOMMON_STRING@2@K@Z
+    long SetStringValue(unsigned short const *, ::Common::COMMON_STRING const &, unsigned long);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetValue@RegistryKey@Common@@QEAAJPEBGPEBXKK@Z
     long SetValue(unsigned short const *, void const *, unsigned long, unsigned long);

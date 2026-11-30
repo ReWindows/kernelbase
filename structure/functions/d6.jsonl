@@ -1,7 +1,8 @@
+{"@id":"<lambda_1c29e9e58206595792f1a6866cb7323f>::<lambda_1c29e9e58206595792f1a6866cb7323f>","symbol_ids":["<lambda_1c29e9e58206595792f1a6866cb7323f>::<lambda_1c29e9e58206595792f1a6866cb7323f>"]}
+{"@id":"??__Fs_osVer@?4??GetOSVersion@PersistedRegistryKeyPath@details@tip2@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ@YAXXZ","symbol_ids":["??__Fs_osVer@?4??GetOSVersion@PersistedRegistryKeyPath@details@tip2@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ@YAXXZ"]}
 {"@id":"?ValidateContainerPathAndGetDepth@SettingValidator@@SAJKPEBGPEAK@Z","symbol_ids":["?ValidateContainerPathAndGetDepth@SettingValidator@@SAJKPEBGPEAK@Z"]}
 {"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z","symbol_ids":["?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z"]}
 {"@id":"?WriteString@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NPEBDI@Z","symbol_ids":["?WriteString@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NPEBDI@Z","rapidjson::Writer<tson::json_write_buffer,rapidjson::UTF8<char>,rapidjson::UTF8<char>,tson::details::json_allocator,0>::WriteString"]}
-{"@id":"?reserve@?$vector@GU?$allocator@G@details_abi@tip2@@@std@@QEAAX_K@Z","symbol_ids":["?reserve@?$vector@GU?$allocator@G@details_abi@tip2@@@std@@QEAAX_K@Z"]}
 {"@id":"AddSIDToBoundaryDescriptor","symbol_ids":["AddSIDToBoundaryDescriptor"]}
 {"@id":"BSTR_UserUnmarshal","symbol_ids":["BSTR_UserUnmarshal","LPSAFEARRAY_Unmarshal","LPSAFEARRAY_UserUnmarshal"]}
 {"@id":"BaseRegDeleteValueInternal","symbol_ids":["BaseRegDeleteValueInternal"]}

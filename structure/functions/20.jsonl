@@ -1,4 +1,7 @@
-{"@id":"??$rotate@PEAUEnrichedAggregateReport@details@tip2@@@std@@YAPEAUEnrichedAggregateReport@details@tip2@@PEAU123@00@Z","symbol_ids":["??$rotate@PEAUEnrichedAggregateReport@details@tip2@@@std@@YAPEAUEnrichedAggregateReport@details@tip2@@PEAU123@00@Z"]}
+{"@id":"<lambda_1e4108f246e874ea96f9b71703393437>::<lambda_1e4108f246e874ea96f9b71703393437>","symbol_ids":["<lambda_1e4108f246e874ea96f9b71703393437>::<lambda_1e4108f246e874ea96f9b71703393437>","<lambda_b95fa0269bb9ed510bb77a41c6de7a7b>::<lambda_b95fa0269bb9ed510bb77a41c6de7a7b>"]}
+{"@id":"<lambda_5cb78bfb034e292edb1b82ae04d23736>::operator()","symbol_ids":["<lambda_5cb78bfb034e292edb1b82ae04d23736>::operator()"]}
+{"@id":"<lambda_9b60472e57de93d83a555a3f415b5171>::operator()","symbol_ids":["<lambda_9b60472e57de93d83a555a3f415b5171>::operator()"]}
+{"@id":"<lambda_a3e5043eb9858fcb6d617e22ca8a3f3e>::operator()","symbol_ids":["<lambda_a3e5043eb9858fcb6d617e22ca8a3f3e>::operator()"]}
 {"@id":"?ContextToObject@PackageFamily_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","symbol_ids":["?ContextToObject@PackageFamily_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"]}
 {"@id":"?GetIsDevelopmentMode@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z","symbol_ids":["?GetIsDevelopmentMode@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z"]}
 {"@id":"?PreCreationExtension_Start_@AppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@QEAAXXZ","symbol_ids":["?PreCreationExtension_Start_@AppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@QEAAXXZ"]}
@@ -21,3 +24,4 @@
 {"@id":"StrCpyNW","symbol_ids":["StrCpyNW"]}
 {"@id":"WerpInitPEBStore","symbol_ids":["WerpInitPEBStore"]}
 {"@id":"ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreate","symbol_ids":["ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreate","ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreateEx","ext_ms_win_dx_ddraw_l1_1_0_DirectDrawEnumerateExA","ext_ms_win_dx_ddraw_l1_1_0_DirectDrawEnumerateExW"]}
+{"@id":"wil::scope_exit<<lambda_22a55fedbe684167380f5321c292047c> >","symbol_ids":["wil::scope_exit<<lambda_22a55fedbe684167380f5321c292047c> >"]}

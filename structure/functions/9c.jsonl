@@ -1,9 +1,7 @@
 {"@id":"??$RemoveTestFromVector@UStoredTestData@details@tip2@@@details@tip2@@YAXPEAUStoredTestData@01@AEAV?$vector_nothrow@V?$unique_ptr@UStoredTestData@details@tip2@@U?$default_delete@UStoredTestData@details@tip2@@@std@@@std@@@1@@Z","symbol_ids":["??$RemoveTestFromVector@UStoredTestData@details@tip2@@@details@tip2@@YAXPEAUStoredTestData@01@AEAV?$vector_nothrow@V?$unique_ptr@UStoredTestData@details@tip2@@U?$default_delete@UStoredTestData@details@tip2@@@std@@@std@@@1@@Z"]}
 {"@id":"??$process@V?$nvp@AEAJ@tson@@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAJ@1@@Z","symbol_ids":["??$process@V?$nvp@AEAJ@tson@@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAJ@1@@Z"]}
 {"@id":"??0?$test_data_control@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@IEAA@AEBV?$com_ptr_t@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@@Z","symbol_ids":["??0?$test_data_control@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@IEAA@AEBV?$com_ptr_t@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@@Z"]}
-{"@id":"??1?$_Optional_destruct_base@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@$0A@@std@@QEAA@XZ","symbol_ids":["??1?$_Optional_destruct_base@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@$0A@@std@@QEAA@XZ"]}
 {"@id":"??1Container@WalkStructuredState@@QEAA@XZ","symbol_ids":["??1Container@WalkStructuredState@@QEAA@XZ"]}
-{"@id":"?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z","symbol_ids":["?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z"]}
 {"@id":"?DirectoryExists@Common@@YAJPEBGPEA_N@Z","symbol_ids":["?DirectoryExists@Common@@YAJPEBGPEA_N@Z","Common::DirectoryExists"]}
 {"@id":"?EnumerateData@Context_NoThrow@Cache@StateRepository@@QEAAJHAEA_J@Z","symbol_ids":["?EnumerateData@Context_NoThrow@Cache@StateRepository@@QEAAJHAEA_J@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
@@ -25,6 +23,7 @@
 {"@id":"PsmGetAumidFromKey","symbol_ids":["PsmGetAumidFromKey"]}
 {"@id":"ResetThreadUIPreferredLanguage","symbol_ids":["ResetThreadUIPreferredLanguage"]}
 {"@id":"SHRegWriteUSValueA","symbol_ids":["SHRegWriteUSValueA"]}
+{"@id":"SslDeserializeCertificateStore","symbol_ids":["SslDeserializeCertificateStore","SslGetExtensions","SslGetServerIdentity"]}
 {"@id":"TlsFree","symbol_ids":["TlsFree"]}
 {"@id":"WerUnregisterAdditionalProcess","symbol_ids":["WerUnregisterAdditionalProcess"]}
 {"@id":"__imp_load_DsReadNgcKeyWWorker","symbol_ids":["__imp_load_DsReadNgcKeyWWorker"]}

@@ -7,7 +7,6 @@
 {"@id":"?ParseApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z","symbol_ids":["?ParseApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z"]}
 {"@id":"?get@?$static_lazy@VProcessCreationTraceProvider@@@details@wil@@QEAAPEAVProcessCreationTraceProvider@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VProcessCreationTraceProvider@@@details@wil@@QEAAPEAVProcessCreationTraceProvider@@P6AXXZ@Z"]}
 {"@id":"?get_report_properties@failure_subscription_manager@details@wil@@AEAA?AW4ReportProperties@23@W4WilFailureProperties@@AEA_N1@Z","symbol_ids":["?get_report_properties@failure_subscription_manager@details@wil@@AEAA?AW4ReportProperties@23@W4WilFailureProperties@@AEA_N1@Z"]}
-{"@id":"BasepCreateAppContainer","symbol_ids":["BasepCreateAppContainer"]}
 {"@id":"CDLocateCSystem","symbol_ids":["CDLocateCSystem"]}
 {"@id":"CloseStateLock","symbol_ids":["CloseStateLock"]}
 {"@id":"DeleteVolumeNameForRoot","symbol_ids":["DeleteVolumeNameForRoot"]}

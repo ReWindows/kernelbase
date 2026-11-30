@@ -1,7 +1,6 @@
 {"@id":"??0read_buffer@tson@@QEAA@PEAX_K@Z","symbol_ids":["??0read_buffer@tson@@QEAA@PEAX_K@Z"]}
 {"@id":"?EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ","symbol_ids":["?EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ","StateEnumerator<RegValueItemFetcher>::EnumerateNextItem"]}
 {"@id":"?Get@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
-{"@id":"?Log_IfFailedWithExpected@in1diag3@details@wil@@YAJPEAXIPEBDJIZZ","symbol_ids":["?Log_IfFailedWithExpected@in1diag3@details@wil@@YAJPEAXIPEBDJIZZ"]}
 {"@id":"?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z","symbol_ids":["?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"]}
 {"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"]}
 {"@id":"ConvertDefaultLocale","symbol_ids":["ConvertDefaultLocale"]}

@@ -1,12 +1,11 @@
-{"@id":"<lambda_3b46470e118fe2a59f60358384c1f122>::operator()","symbol_ids":["<lambda_3b46470e118fe2a59f60358384c1f122>::operator()"]}
 {"@id":"??1TestReportingCache@details@tip2@@QEAA@XZ","symbol_ids":["??1TestReportingCache@details@tip2@@QEAA@XZ"]}
 {"@id":"?IsDosDrive@@YAHPEBG@Z","symbol_ids":["?IsDosDrive@@YAHPEBG@Z"]}
 {"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z","symbol_ids":["?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z","AppIntegrityExtensions::PerformPathConsistencyChecks"]}
 {"@id":"?StartActivity@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@QEAAXXZ","symbol_ids":["?StartActivity@OnLastProcessPromotion@FeatureTuningDockedTelemetry@details@fc@@QEAAXXZ"]}
 {"@id":"?StartsWith@String@Common@@SAHPEBG_K01@Z","symbol_ids":["?StartsWith@String@Common@@SAHPEBG_K01@Z"]}
 {"@id":"?TsonToJson@details@fc@@YAXPEBDW4__FC_Report_Kind@@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@Z","symbol_ids":["?TsonToJson@details@fc@@YAXPEBDW4__FC_Report_Kind@@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@Z"]}
+{"@id":"?UnregisterTraceLoggingIfNeeded@AppContainerRegistration@@SAXXZ","symbol_ids":["?UnregisterTraceLoggingIfNeeded@AppContainerRegistration@@SAXXZ"]}
 {"@id":"?WerpHeapCreate@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z","symbol_ids":["?WerpHeapCreate@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPLimitErrorWatcherAccumulation@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPLimitErrorWatcherAccumulation@@@details@wil@@QEAA_NXZ"]}
 {"@id":"BasepGetVolumeGUIDFromNTName","symbol_ids":["BasepGetVolumeGUIDFromNTName"]}
 {"@id":"BasepMoveFileDelayed","symbol_ids":["BasepMoveFileDelayed"]}
 {"@id":"CallbackMayRunLong","symbol_ids":["CallbackMayRunLong"]}
@@ -19,4 +18,3 @@
 {"@id":"StrTrimW","symbol_ids":["StrTrimW"]}
 {"@id":"WerpCurrentPeb","symbol_ids":["WerpCurrentPeb"]}
 {"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr","symbol_ids":["`anonymous namespace'::LCIESerializable_UnpackWStr"]}
-{"@id":"wistd::__function::__func<<lambda_c4c8e3dbd374e89d25a3ea6fa09019ce>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()","symbol_ids":["wistd::__function::__func<<lambda_c4c8e3dbd374e89d25a3ea6fa09019ce>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()"]}

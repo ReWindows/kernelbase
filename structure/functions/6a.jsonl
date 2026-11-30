@@ -13,7 +13,6 @@
 {"@id":"ConstructKernelKeyPath","symbol_ids":["ConstructKernelKeyPath"]}
 {"@id":"DeletePersistedRegistryValue","symbol_ids":["DeletePersistedRegistryValue"]}
 {"@id":"DsGetSiteNameW","symbol_ids":["DsGetSiteNameW","FwpmSystemPortsGet0","WebCompleteProtocolUpgrade"]}
-{"@id":"Feature_BlockCloningInCopy__private_ReportDeviceUsage","symbol_ids":["Feature_BlockCloningInCopy__private_ReportDeviceUsage"]}
 {"@id":"GetCPFileNameFromRegistry","symbol_ids":["GetCPFileNameFromRegistry"]}
 {"@id":"GetDynamicTimeZoneInformation","symbol_ids":["GetDynamicTimeZoneInformation"]}
 {"@id":"GetPackageOSMaxVersionTested","symbol_ids":["GetPackageOSMaxVersionTested"]}

@@ -1,6 +1,8 @@
 {"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??_Ewnf_subscription_state_base@details@wil@@UEAAPEAXI@Z","symbol_ids":["??_Ewnf_subscription_state_base@details@wil@@UEAAPEAXI@Z","??_Gwnf_subscription_state_base@details@wil@@UEAAPEAXI@Z"]}
 {"@id":"?Get@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?Get@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JW4CacheFlags@1234@AEAV1234@AEA_N@Z","StateRepository::Cache::Entity::Package_NoThrow::Get"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AddPreRegisterInfoToRegistryAndReportFromAddDependencyToProcessPackageGraph@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AddPreRegisterInfoToRegistryAndReportFromAddDependencyToProcessPackageGraph@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?LogDeleteSettingStop@Logging@@SAJXZ","symbol_ids":["?LogDeleteSettingStop@Logging@@SAJXZ"]}
 {"@id":"?SbFilterProcedure_Registry@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_Registry@@YAPEAXPEAX@Z"]}
 {"@id":"?_SetCapacity@?$vector@IV?$allocator@I@utl@@@utl@@AEAA_N_K@Z","symbol_ids":["?_SetCapacity@?$vector@IV?$allocator@I@utl@@@utl@@AEAA_N_K@Z"]}
 {"@id":"BasepGetFileRedirectionStatus","symbol_ids":["BasepGetFileRedirectionStatus"]}
@@ -19,4 +21,5 @@
 {"@id":"WerpGetFlags$filt$0","symbol_ids":["WerpGetFlags$filt$0"]}
 {"@id":"WerpUnregisterMetadata","symbol_ids":["WerpUnregisterMetadata"]}
 {"@id":"__imp_load_PerfRegEnumKey","symbol_ids":["__imp_load_PerfRegEnumKey"]}
+{"@id":"`WilInitialize'::`5'::<lambda_2>::<lambda_invoker_cdecl>","symbol_ids":["`WilInitialize'::`5'::<lambda_2>::<lambda_invoker_cdecl>"]}
 {"@id":"wil_details_AreDependenciesEnabled","symbol_ids":["wil_details_AreDependenciesEnabled"]}

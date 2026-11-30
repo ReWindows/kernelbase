@@ -12,11 +12,11 @@ public:
     // Symbol: ?EnumerateData@Context_NoThrow@Cache@StateRepository@@QEAAJHAEA_J@Z
     long EnumerateData(int, int64_t &);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGAEAI@Z
-    long GetField(unsigned short const *, unsigned int &);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGPEAPEAG@Z
     long GetField(unsigned short const *, unsigned short * *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGAEAI@Z
+    long GetField(unsigned short const *, unsigned int &);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsEmpty@Context_NoThrow@Cache@StateRepository@@QEAAJAEA_N@Z
     long IsEmpty(bool &);

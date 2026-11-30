@@ -1,13 +1,13 @@
 {"@id":"?CDPCreateUuid@@YA?AU_GUID@@XZ","symbol_ids":["?CDPCreateUuid@@YA?AU_GUID@@XZ"]}
-{"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z","URL::FeedQueryAndFragment"]}
+{"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"]}
 {"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","StateSpace::GetStateRootPathInternal"]}
-{"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z","wil::details_abi::FeatureStateData::RecordFeatureUsage"]}
+{"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"]}
 {"@id":"?write_name@output_archive@tson@@AEAA_N_N@Z","symbol_ids":["?write_name@output_archive@tson@@AEAA_N_N@Z"]}
 {"@id":"BasepCreateBnoIsolationObjectDirectories","symbol_ids":["BasepCreateBnoIsolationObjectDirectories"]}
 {"@id":"CreateMutexExW","symbol_ids":["CreateMutexExW"]}
 {"@id":"CreateStdAccessibleObject","symbol_ids":["CreateStdAccessibleObject","IUnknown_QueryService","UiaProviderForNonClient","UiaProviderFromIAccessible","WerReportCreate"]}
 {"@id":"GetModuleHandleA","symbol_ids":["GetModuleHandleA"]}
-{"@id":"GetMultiSzCompatibleTypesFromDeviceInfo","symbol_ids":["GetMultiSzCompatibleTypesFromDeviceInfo","GetMultiSzCompatibleTypesFromPnpIds","IsoSessionResolveEnterpriseAgentUsersForOwner"]}
+{"@id":"GetMultiSzCompatibleTypesFromDeviceInfo","symbol_ids":["GetMultiSzCompatibleTypesFromDeviceInfo","GetMultiSzCompatibleTypesFromPnpIds"]}
 {"@id":"PSCreateItemStoresFromDelegate","symbol_ids":["PSCreateItemStoresFromDelegate"]}
 {"@id":"PathFindNextComponentW","symbol_ids":["PathFindNextComponentW"]}
 {"@id":"RsopLoggingEnabledInternal","symbol_ids":["RsopLoggingEnabledInternal"]}

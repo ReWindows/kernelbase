@@ -14,9 +14,6 @@ pub struct ARI_DependencyMiniRepository { _opaque: [u8; 0] }
 pub struct ARI_DependencyMiniRepository__ALTERNATE_PATH { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ARI_DependencyMiniRepository__ALTERNATE_PATH_FOR_FIRST_PACKAGE_FAMILY { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ARI_DependencyMiniRepository__APPLICATION { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -24,9 +21,6 @@ pub struct ARI_DependencyMiniRepository__APPLICATIONS { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ARI_DependencyMiniRepository__DEPENDENCY_GRAPH { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ARI_DependencyMiniRepository__DEPENDENCY_GRAPH_NODE { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ARI_DependencyMiniRepository__GLOBALIZATION { _opaque: [u8; 0] }
@@ -39,9 +33,6 @@ pub struct ARI_DependencyMiniRepository__PACKAGE_IDENTITY { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ARI_DependencyMiniRepository__REDIRECTION_DLL { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ARI_DependencyMiniRepository__SECURITY_CONTEXT { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ARI_DependencyMiniRepository__TOC { _opaque: [u8; 0] }
@@ -90,6 +81,9 @@ pub struct AppXMiniRepository { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct AppxCreateProcessExtensions_AppxCreateProcessExtensionsTelemetry { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AtomSettingsItemFetcher { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common { _opaque: [u8; 0] }
@@ -176,9 +170,6 @@ pub struct Common_StringBuilder { _opaque: [u8; 0] }
 pub struct Common_UInt32 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Common_UInt64 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Common_UserProfile { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -192,12 +183,6 @@ pub struct DatabaseManagerFake { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ExtendedPackagedAppContext { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct FeatureStaging { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct FindDataStack { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Logging { _opaque: [u8; 0] }
@@ -413,6 +398,9 @@ pub struct fc_tson_details_json_writer { _opaque: [u8; 0] }
 pub struct fc_tson_details_stack_enum_fc_tson__details__json_writer__node_type { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct fc_tson_json_write_buffer { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct fc_tson_read_buffer { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -446,70 +434,37 @@ pub struct ioring_impl { _opaque: [u8; 0] }
 pub struct ioring_impl_um_io_ring { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_057488ec2a114cea6fb77af5c8c7453a { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_1ad7ecfab602a777ecf020873216a663 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct lambda_234fc6f01c94939abb1aa6f0961130da { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_2dc8c16b065ff3f125398c2fa221b2b5 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_2eddc1d14d27224349aec1e49e480929 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_4e4c124ec39f92f1d8674e3458fb02bd { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_5c328152646180ee288d1a9dd0b78bc9 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_5dce0da71e288338b5fb44c2606543f3 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_5e3aa3aa4777f6bf422e7db3437dea2f { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_719c6fc4777a9aaaa6831932c9ad5532 { _opaque: [u8; 0] }
+pub struct lambda_61d68d5dd73aab65049d30531303fd56 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_748a8e5a7e823f3a8a7df59a8f7b9957 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_7ebd78b2285e536b77fc09a556478e61 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_a5d7ff6ad3d46e606dd670f87494c292 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_ce6547426454ee43d95c3abfdec4c011 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_db52de8bccb1c87b75426729c5edfdf4 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_f196e20f90f9019039bb051f038faab7 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_fba3345bce85dc38c59527ce4dfd0753 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct private__static_class_tld_Provider_const_____cdecl_tip2_details_TestInProductionTelemetryDynamic_getProvider_void____2__instance { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct private__void___cdecl_tip2_details_TestExpirationTimer_StartTimer_void____5___lambda_1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct protected__static_class_fc_details_FeatureTuningTelemetryCore_____cdecl_fc_details_FeatureTuningTelemetryCore_Instance_void____2___lambda_1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct protected__static_class_fc_details_FeatureTuningTelemetry_____cdecl_fc_details_FeatureTuningTelemetry_Instance_void____2___lambda_1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct protected__static_class_tip2_details_TestInProductionTelemetry_____cdecl_tip2_details_TestInProductionTelemetry_Instance_void____2___lambda_1 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct public____cdecl_tip2_details_TipRegistryAggregateResultsStorage_get_reports_void____2__empty { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct public__virtual_long___cdecl_fc_tson_details_json_writer_write_next_info_char_const____char_const____enum_fc_tson_nvpd_flags__char_const____unsigned_short__char_const____unsigned_short____2___lambda_1 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct rapidjson_PrettyWriter_class_fc_tson__json_write_buffer__struct_rapidjson__UTF8_char___struct_rapidjson__UTF8_char___class_fc_tson__details__json_allocator__0 { _opaque: [u8; 0] }
@@ -578,9 +533,6 @@ pub struct tip2_details_StoredTipReportingInfo { _opaque: [u8; 0] }
 pub struct tip2_details_TestExpirationTimer { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip2_details_TestInProductionEnrichedTelemetry { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct tip2_details_TestInProductionTelemetry { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -590,13 +542,7 @@ pub struct tip2_details_TestInProductionTelemetryDynamic { _opaque: [u8; 0] }
 pub struct tip2_details_TestReportingCache { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip2_details_TipProcessIdentityProvider { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct tip2_details_TipRegistryAggregateResultsStorage { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct tip2_details_TipRegistryEnrichedAggregateResultsStorage { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip2_details_TipRegistryStorage { _opaque: [u8; 0] }
@@ -617,9 +563,6 @@ pub struct tip2_details_merged_data_struct__tip_AddDependencyToProcessPackageGra
 pub struct tip2_details_shared_data_0__0__0 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip2_details_test_data_interface { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct tip2_test_data_control_class_tip2__details__merged_data_struct__tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest__struct__tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -638,19 +581,10 @@ pub struct tip2_tip_test_class_tip2__details__merged_data_struct__tip_AddDepende
 pub struct tip2_vector_nothrow_struct_tip2__AggregateReport { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip2_vector_nothrow_struct_tip2__details__EnrichedAggregateReport { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct tip2_vector_nothrow_struct_tip2__details__TestData { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip2_vector_nothrow_struct_tip2__test_flag { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct tip2_vector_nothrow_unsigned_char { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct tip2_vector_nothrow_unsigned_int { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest { _opaque: [u8; 0] }

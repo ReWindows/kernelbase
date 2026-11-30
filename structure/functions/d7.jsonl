@@ -1,5 +1,3 @@
-{"@id":"<lambda_a0c45b57733a06d1a24b812e863410ec>::operator()","symbol_ids":["<lambda_a0c45b57733a06d1a24b812e863410ec>::operator()"]}
-{"@id":"??$process@AEAU_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@@input_archive@tson@@AEAAXAEAU_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@@Z","symbol_ids":["??$process@AEAU_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@@input_archive@tson@@AEAAXAEAU_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@@Z"]}
 {"@id":"??_GStateContainer@@QEAAPEAXI@Z","symbol_ids":["??_GStateContainer@@QEAAPEAXI@Z"]}
 {"@id":"?CreateCacheMapIfNeeded@Common@@YAJXZ","symbol_ids":["?CreateCacheMapIfNeeded@Common@@YAJXZ"]}
 {"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z","symbol_ids":["?ReleaseMutex@details@wil@@YAXPEAX@Z"]}
@@ -10,7 +8,6 @@
 {"@id":"CreateThreadpoolCleanupGroup","symbol_ids":["CreateThreadpoolCleanupGroup"]}
 {"@id":"DeepCopyString","symbol_ids":["DeepCopyString"]}
 {"@id":"EnumTableGetRootState","symbol_ids":["EnumTableGetRootState"]}
-{"@id":"Feature_DecoupleAppContainerAndIntegrityLevel__private_IsEnabledFallback","symbol_ids":["Feature_DecoupleAppContainerAndIntegrityLevel__private_IsEnabledFallback"]}
 {"@id":"GetConstructedLanguageName","symbol_ids":["GetConstructedLanguageName"]}
 {"@id":"InitializeCriticalSectionAndSpinCount","symbol_ids":["InitializeCriticalSectionAndSpinCount"]}
 {"@id":"TdhGetProperty","symbol_ids":["TdhGetProperty"]}

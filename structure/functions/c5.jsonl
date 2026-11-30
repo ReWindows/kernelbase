@@ -1,7 +1,6 @@
-{"@id":"<lambda_a89f440f4642a2ad9d6e418bd68553bc>::operator()","symbol_ids":["<lambda_a89f440f4642a2ad9d6e418bd68553bc>::operator()"]}
 {"@id":"??$ReportTestResult@$01$04@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$04@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??0ThreadFailureCallbackHolder@details@wil@@QEAA@PEAUIFailureCallback@12@PEAUCallContextInfo@2@_N@Z","symbol_ids":["??0ThreadFailureCallbackHolder@details@wil@@QEAA@PEAUIFailureCallback@12@PEAUCallContextInfo@2@_N@Z"]}
-{"@id":"?GetPackagedDataForFileInternal@PackagedCreateProcess@@CAJPEBGPEAX0PEAVExtendedPackagedAppContext@@@Z","symbol_ids":["?GetPackagedDataForFileInternal@PackagedCreateProcess@@CAJPEBGPEAX0PEAVExtendedPackagedAppContext@@@Z","PackagedCreateProcess::GetPackagedDataForFileInternal"]}
+{"@id":"?GetPackagedDataForFileInternal@PackagedCreateProcess@@CAJPEBGPEAX0PEAVExtendedPackagedAppContext@@@Z","symbol_ids":["?GetPackagedDataForFileInternal@PackagedCreateProcess@@CAJPEBGPEAX0PEAVExtendedPackagedAppContext@@@Z"]}
 {"@id":"?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z","symbol_ids":["?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"]}
 {"@id":"?UpdateStatusForUser@Internal@ARI@@YAJPEAXPEBGII@Z","symbol_ids":["?UpdateStatusForUser@Internal@ARI@@YAJPEAXPEBGII@Z"]}
 {"@id":"?compute_system_flags@details@fc@@YA?AUComputeSystemFlagsResult@12@XZ","symbol_ids":["?compute_system_flags@details@fc@@YA?AUComputeSystemFlagsResult@12@XZ"]}

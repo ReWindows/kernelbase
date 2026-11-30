@@ -9,6 +9,8 @@
 {"@id":"CreateStateContainer","symbol_ids":["CreateStateContainer"]}
 {"@id":"DTZItoRTL_DTZI","symbol_ids":["DTZItoRTL_DTZI"]}
 {"@id":"DebugCreateEx","symbol_ids":["DebugCreateEx","MFGetLocalId"]}
+{"@id":"Feature_1483149627__private_IsEnabledFallback","symbol_ids":["Feature_1483149627__private_IsEnabledFallback"]}
+{"@id":"Feature_DiscountProcessFreezeTimeFromUnbiasedInterruptTimePrecise__private_IsEnabledFallback","symbol_ids":["Feature_DiscountProcessFreezeTimeFromUnbiasedInterruptTimePrecise__private_IsEnabledFallback"]}
 {"@id":"GetUserDefaultLocaleName","symbol_ids":["GetUserDefaultLocaleName"]}
 {"@id":"GetWsChangesEx","symbol_ids":["GetWsChangesEx","K32GetWsChangesEx"]}
 {"@id":"InitOnceExecuteOnce","symbol_ids":["InitOnceExecuteOnce"]}

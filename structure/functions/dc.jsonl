@@ -1,4 +1,4 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_ce6547426454ee43d95c3abfdec4c011>@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_ce6547426454ee43d95c3abfdec4c011>@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"]}
+{"@id":"<lambda_5ad4b384d2fd9002e12540cef75ab094>::operator()","symbol_ids":["<lambda_5ad4b384d2fd9002e12540cef75ab094>::operator()"]}
 {"@id":"??$FC_ReportConfig@AEAIAEAY0EA@DPEAD@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0EA@D$$QEAPEAD@Z","symbol_ids":["??$FC_ReportConfig@AEAIAEAY0EA@DPEAD@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0EA@D$$QEAPEAD@Z"]}
 {"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAA@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAA@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U3@U1@U1@U2@U3@U3@U3@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@533455544@Z","symbol_ids":["??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U3@U1@U1@U2@U3@U3@U3@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@533455544@Z"]}
@@ -10,6 +10,7 @@
 {"@id":"?RtlAllocateFastFailOnErr@details_abi@tip2@@YAPEAX_K@Z","symbol_ids":["?RtlAllocateFastFailOnErr@details_abi@tip2@@YAPEAX_K@Z"]}
 {"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","symbol_ids":["?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","StringCchCopyExW"]}
 {"@id":"?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z","symbol_ids":["?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z"]}
+{"@id":"?_report_prev_results_and_delete_tree@TipRegistryAggregateResultsStorage@details@tip2@@AEAAXXZ","symbol_ids":["?_report_prev_results_and_delete_tree@TipRegistryAggregateResultsStorage@details@tip2@@AEAAXXZ"]}
 {"@id":"BaseInitializeFiberContext","symbol_ids":["BaseInitializeFiberContext"]}
 {"@id":"BasepCsrCaptureSxsMessage","symbol_ids":["BasepCsrCaptureSxsMessage"]}
 {"@id":"EnumSystemFirmwareTables$fin$0","symbol_ids":["EnumSystemFirmwareTables$fin$0"]}
@@ -24,4 +25,3 @@
 {"@id":"WerRegisterMemoryBlock","symbol_ids":["WerRegisterMemoryBlock"]}
 {"@id":"WerReportSubmit","symbol_ids":["WerReportSubmit"]}
 {"@id":"wcscmp","symbol_ids":["wcscmp"]}
-{"@id":"wistd::__function::__func<<lambda_6357837327afab38b027ae83b2b41896>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::operator()","symbol_ids":["wistd::__function::__func<<lambda_6357837327afab38b027ae83b2b41896>,long __cdecl(fc::vector_nothrow<fc::change_sequence> const &,unsigned __int64)>::operator()"]}

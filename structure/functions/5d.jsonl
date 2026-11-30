@@ -1,5 +1,6 @@
-{"@id":"<lambda_289659d6286f51cdad0570fc9f7fae54>::operator()","symbol_ids":["<lambda_289659d6286f51cdad0570fc9f7fae54>::operator()"]}
+{"@id":"<lambda_92d3eda86f3eda8b2a28cb176f520442>::operator()","symbol_ids":["<lambda_92d3eda86f3eda8b2a28cb176f520442>::operator()"]}
 {"@id":"??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z"]}
+{"@id":"??$_Deallocate@$0BA@@std@@YAXPEAX_K@Z","symbol_ids":["??$_Deallocate@$0BA@@std@@YAXPEAX_K@Z"]}
 {"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"]}
 {"@id":"?CloseHandleHelper@Common@@YAXPEAX@Z","symbol_ids":["?CloseHandleHelper@Common@@YAXPEAX@Z"]}
 {"@id":"?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z","symbol_ids":["?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z"]}

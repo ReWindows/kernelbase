@@ -24,3 +24,4 @@
 {"@id":"RegQueryValueExA","symbol_ids":["RegQueryValueExA"]}
 {"@id":"ResolveLocaleHashNode","symbol_ids":["ResolveLocaleHashNode"]}
 {"@id":"WerpRegisterDumpCollection$fin$0","symbol_ids":["WerpRegisterDumpCollection$fin$0"]}
+{"@id":"__imp_load_BasepQueryModuleChpeSettings2","symbol_ids":["__imp_load_BasepQueryModuleChpeSettings2"]}

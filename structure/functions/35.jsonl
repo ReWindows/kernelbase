@@ -1,5 +1,3 @@
-{"@id":"<lambda_7fefb8fffe26604a62b93522a67951a7>::operator()","symbol_ids":["<lambda_7fefb8fffe26604a62b93522a67951a7>::operator()"]}
-{"@id":"??$AddValue@I@?$EventBuilder@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAAXAEBI@Z","symbol_ids":["??$AddValue@I@?$EventBuilder@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAAXAEBI@Z"]}
 {"@id":"??$FormatResourceId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEADPEA_N@Z","symbol_ids":["??$FormatResourceId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEADPEA_N@Z"]}
 {"@id":"??$ReportTestResult@$01$08@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$08@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAB@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$01$0CAAAAAAAAAAB@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
@@ -9,7 +7,6 @@
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?push_back@?$vector_nothrow@I@fc@@QEAA_NAEBI@Z","symbol_ids":["?push_back@?$vector_nothrow@I@fc@@QEAA_NAEBI@Z"]}
 {"@id":"?start_node@json_writer@details@fc_tson@@AEAAXXZ","symbol_ids":["?start_node@json_writer@details@fc_tson@@AEAAXXZ"]}
-{"@id":"?zInternalRelatedId@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEBAPEBU_GUID@@XZ","symbol_ids":["?zInternalRelatedId@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEBAPEBU_GUID@@XZ"]}
 {"@id":"BasepCopyIntegrity","symbol_ids":["BasepCopyIntegrity"]}
 {"@id":"DnsHostnameToComputerNameExW","symbol_ids":["DnsHostnameToComputerNameExW"]}
 {"@id":"FreeLibrary","symbol_ids":["FreeLibrary"]}
@@ -19,6 +16,7 @@
 {"@id":"LocalSize","symbol_ids":["LocalSize"]}
 {"@id":"MakeNamedLocaleHashNode","symbol_ids":["MakeNamedLocaleHashNode"]}
 {"@id":"NcsiGetWebProbeConfig","symbol_ids":["NcsiGetWebProbeConfig"]}
+{"@id":"OpenRegKeyForUser","symbol_ids":["OpenRegKeyForUser"]}
 {"@id":"OutputDebugStringA","symbol_ids":["OutputDebugStringA"]}
 {"@id":"PackageFullNameFromIdA","symbol_ids":["PackageFullNameFromIdA"]}
 {"@id":"SetSystemTimeAdjustmentPrecise","symbol_ids":["SetSystemTimeAdjustmentPrecise"]}
