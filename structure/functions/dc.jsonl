@@ -7,6 +7,7 @@
 {"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","symbol_ids":["?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","StringCchCopyExW"]}
 {"@id":"?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z","symbol_ids":["?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z","StateChangeNotification::Subscribe"]}
 {"@id":"?TpmCertGetHealthStatusRequestBlob@@YAJPEAEI0I0I0PEAIPEAG1@Z","symbol_ids":["?TpmCertGetHealthStatusRequestBlob@@YAJPEAEI0I0I0PEAIPEAG1@Z"]}
+{"@id":"BaseCopyStream$fin$1","symbol_ids":["BaseCopyStream$fin$1"]}
 {"@id":"BaseInitializeFiberContext","symbol_ids":["BaseInitializeFiberContext"]}
 {"@id":"CopyIcon","symbol_ids":["CopyIcon"]}
 {"@id":"CreateAsyncBindCtxEx","symbol_ids":["CreateAsyncBindCtxEx"]}

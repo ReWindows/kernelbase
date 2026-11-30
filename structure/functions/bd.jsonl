@@ -39,6 +39,7 @@
 {"@id":"ReplaceFileRenameHelper","symbol_ids":["ReplaceFileRenameHelper"]}
 {"@id":"SCardFreeMemory","symbol_ids":["SCardFreeMemory"]}
 {"@id":"SHGetThreadRef","symbol_ids":["SHGetThreadRef"]}
+{"@id":"SamiSetDSRMPassword","symbol_ids":["SamiSetDSRMPassword","SampCreateDefaultUPN"]}
 {"@id":"SceSvcConvertSDToText","symbol_ids":["SceSvcConvertSDToText"]}
 {"@id":"SetWindowsHandleIntegrityLevel","symbol_ids":["SetWindowsHandleIntegrityLevel"]}
 {"@id":"SetupAnsiOemCodeHashNodes","symbol_ids":["SetupAnsiOemCodeHashNodes"]}

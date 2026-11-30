@@ -30,6 +30,7 @@
 {"@id":"GetNTFileName","symbol_ids":["GetNTFileName"]}
 {"@id":"GetPackageId","symbol_ids":["GetPackageId"]}
 {"@id":"GetUdpStatisticsEx","symbol_ids":["GetUdpStatisticsEx"]}
+{"@id":"HeapFree","symbol_ids":["HeapFree"]}
 {"@id":"I_CryptNetSetUrlCacheFlushInfo","symbol_ids":["I_CryptNetSetUrlCacheFlushInfo"]}
 {"@id":"ImmGetCandidateWindow","symbol_ids":["ImmGetCandidateWindow"]}
 {"@id":"ImmSetConversionStatus","symbol_ids":["ImmSetConversionStatus"]}

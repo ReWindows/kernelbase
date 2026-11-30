@@ -20,6 +20,7 @@
 {"@id":"DsrBeginDeviceAndResourceAccountJoinEx","symbol_ids":["DsrBeginDeviceAndResourceAccountJoinEx"]}
 {"@id":"DsrIsDeviceJoinedEx","symbol_ids":["DsrIsDeviceJoinedEx"]}
 {"@id":"EKCliAuthorityKeyGetInfo","symbol_ids":["EKCliAuthorityKeyGetInfo"]}
+{"@id":"EdpGetEdpEnforcementLevel","symbol_ids":["EdpGetEdpEnforcementLevel"]}
 {"@id":"EnterCriticalPolicySection","symbol_ids":["EnterCriticalPolicySection","EnterCriticalPolicySectionInternal","OshPvAlloc","sqlite3_malloc"]}
 {"@id":"FaxClose","symbol_ids":["FaxClose","FaxEndMessagesEnum","FaxRelease","FaxUnregisterForServerEvents","VidCloseStatisticsHandle"]}
 {"@id":"FindFirstStreamW$fin$0","symbol_ids":["FindFirstStreamW$fin$0"]}

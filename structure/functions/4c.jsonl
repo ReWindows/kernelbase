@@ -16,6 +16,7 @@
 {"@id":"DsaSetInstallCallback","symbol_ids":["DsaSetInstallCallback"]}
 {"@id":"DsrGetJoinInfo","symbol_ids":["DsrGetJoinInfo","NetGetAadJoinInformation"]}
 {"@id":"DwmpFreeSecurityDescriptor","symbol_ids":["DwmpFreeSecurityDescriptor"]}
+{"@id":"FeatureServicing_40851744_EnableKey","symbol_ids":["FeatureServicing_40851744_EnableKey"]}
 {"@id":"GetAppContainerAce","symbol_ids":["GetAppContainerAce"]}
 {"@id":"GetCPHashNode","symbol_ids":["GetCPHashNode"]}
 {"@id":"GetCharExpansion","symbol_ids":["GetCharExpansion"]}
