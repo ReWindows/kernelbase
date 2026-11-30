@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209632,"/size":176,"@id":"?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438296,"/size":208,"@id":"ConsoleLaunchServerProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194872,"/size":280,"@id":"CreateSortVersionDllTableEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841808,"/size":32,"@id":"ElfReportEventW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841872,"/size":32,"@id":"ElfReportEventW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471728,"/size":48,"@id":"GetSecurityDescriptorRMControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796880,"/size":128,"@id":"ObjectPrivilegeAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834800,"/size":112,"@id":"QueryIdleProcessorCycleTimeEx"}

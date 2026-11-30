@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":673748,"/size":144,"@id":"?GetSchemeTypeAndFlagsA@@YA?AW4URL_SCHEME@@PEBDKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852224,"/size":18,"@id":"BrandingLoadStringForEdition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852160,"/size":18,"@id":"BrandingLoadStringForEdition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65532,"/size":324,"@id":"ConvertTimeZoneMuiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148080,"/size":144,"@id":"GetEnvironmentVariableW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18064,"/size":112,"@id":"GetPublisherRootFolder"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":808160,"/size":48,"@id":"UnregisterBadMemoryNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676528,"/size":400,"@id":"UrlCompareA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808256,"/size":160,"@id":"VirtualProtectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515936,"/size":23,"@id":"WebGetCookies"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515904,"/size":23,"@id":"WebGetCookies"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660768,"/size":60,"@id":"_TlgCreateWsz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501264,"/size":32,"@id":"__imp_load_CheckDBCSEnabledExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507552,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507584,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}

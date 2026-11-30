@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":771632,"/size":16,"@id":"GetSystemMetadataPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399944,"/size":472,"@id":"InitSecurityAcls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442928,"/size":64,"@id":"K32QueryWorkingSetEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847088,"/size":19,"@id":"PSPropertyBag_ReadPropertyKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846928,"/size":19,"@id":"PSPropertyBag_ReadPropertyKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24992,"/size":80,"@id":"ReleaseStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745216,"/size":384,"@id":"SHRegEnumUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27636,"/size":124,"@id":"ValStateRelease"}

@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":350688,"/size":128,"@id":"GetNativeSystemInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":825328,"/size":80,"@id":"GetProcessPriorityBoost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520717,"/size":56,"@id":"GetSystemFirmwareTable$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514688,"/size":6,"@id":"OleUIBusyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850608,"/size":15,"@id":"PSCreatePropertyStoreFromObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514720,"/size":6,"@id":"OleUIBusyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850544,"/size":15,"@id":"PSCreatePropertyStoreFromObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431120,"/size":160,"@id":"PsmIsValidKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851968,"/size":24,"@id":"WerpGetStoreLocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851872,"/size":24,"@id":"WerpGetStoreLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504608,"/size":32,"@id":"__imp_load_AreThereVisibleShutdownScriptsInternalWorker"}
