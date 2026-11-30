@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":888864,"/size":5,"@id":"<lambda_5dce0da71e288338b5fb44c2606543f3>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":994816,"/size":416,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749824,"/size":176,"@id":"BaseCheckAppcompatCacheEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":889152,"/size":5,"@id":"<lambda_5dce0da71e288338b5fb44c2606543f3>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":995136,"/size":416,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750112,"/size":176,"@id":"BaseCheckAppcompatCacheEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263308,"/size":228,"@id":"BasepCopyFileCallbackOld"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401040,"/size":452,"@id":"FindModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1062560,"/size":20,"@id":"GdiplusStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1062880,"/size":20,"@id":"GdiplusStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539648,"/size":9,"@id":"GetLunarDateOfCalendar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518640,"/size":88,"@id":"GetPackagePathByFullName2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430048,"/size":224,"@id":"GetVersionExW"}

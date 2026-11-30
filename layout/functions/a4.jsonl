@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":297424,"/size":700,"@id":"FindNextFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461984,"/size":48,"@id":"GetThreadPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540016,"/size":16,"@id":"HttpIsHostHstsEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1064384,"/size":19,"@id":"MakeTreeValueCanonical"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1064704,"/size":19,"@id":"MakeTreeValueCanonical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428416,"/size":304,"@id":"PathCommonPrefixW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":969272,"/size":260,"@id":"PerfpWildcardMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969592,"/size":260,"@id":"PerfpWildcardMatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340640,"/size":220,"@id":"RegDeleteKeyExInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185744,"/size":588,"@id":"RegSetValueExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288912,"/size":320,"@id":"SleepEx"}

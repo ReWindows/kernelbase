@@ -1,25 +1,25 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":897388,"/size":24,"@id":"??1AutoRtlReaderLock@Common@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":897676,"/size":24,"@id":"??1AutoRtlReaderLock@Common@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249620,"/size":199,"@id":"?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":932424,"/size":44,"@id":"?IsDirAndShouldBeWalked@DirectoryTreeWalker@Common@@AEBA_NAEBU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":932744,"/size":44,"@id":"?IsDirAndShouldBeWalked@DirectoryTreeWalker@Common@@AEBA_NAEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98716,"/size":396,"@id":"?PackageNameAndPublisherIdFromFamilyName@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBGPEAIPEAG12@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12064,"/size":108,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42024,"/size":96,"@id":"ConsoleCopyStringToBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":886384,"/size":48,"@id":"GetAlternatePackageRoots"}
-{"/cfg_edges":[],"/instructions":[],"/rva":983008,"/size":16,"@id":"GetConsoleAliasExesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790244,"/size":280,"@id":"GetNormalizedBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886672,"/size":48,"@id":"GetAlternatePackageRoots"}
+{"/cfg_edges":[],"/instructions":[],"/rva":983328,"/size":16,"@id":"GetConsoleAliasExesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790532,"/size":280,"@id":"GetNormalizedBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431776,"/size":1072,"@id":"GetVolumePathNamesForVolumeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533232,"/size":48,"@id":"IsEnclaveTypeSupported"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342928,"/size":80,"@id":"KeyStateListDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1010672,"/size":80,"@id":"LoadEnclaveImageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":997424,"/size":48,"@id":"MakeAbsoluteSD2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1010992,"/size":80,"@id":"LoadEnclaveImageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":997744,"/size":48,"@id":"MakeAbsoluteSD2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435696,"/size":272,"@id":"ProcessIdToSessionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449408,"/size":60,"@id":"RestrictArguments"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1063472,"/size":17,"@id":"WNetSetLastErrorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1070048,"/size":75,"@id":"WTGetSignatureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063792,"/size":17,"@id":"WNetSetLastErrorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1070368,"/size":75,"@id":"WTGetSignatureInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539824,"/size":16,"@id":"WebAuthNGetErrorName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":990512,"/size":48,"@id":"WriteConsoleOutputCharacterW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":990832,"/size":48,"@id":"WriteConsoleOutputCharacterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573560,"/size":18,"@id":"__imp_load_BasepCheckWinSaferRestrictions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573578,"/size":18,"@id":"__imp_load_NtVdm64CreateProcessInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567152,"/size":18,"@id":"__imp_load_QuirkIsEnabledWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573193,"/size":18,"@id":"__imp_load_TermsrvSetKeySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":941904,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_57f03e5ac0869053c80906f17364ab35> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":942224,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_57f03e5ac0869053c80906f17364ab35> >::NotifyFailure"}
