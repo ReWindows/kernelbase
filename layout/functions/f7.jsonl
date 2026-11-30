@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":497008,"/size":16,"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751992,"/size":96,"@id":"?UpdateRegistryKeyAcls@AppXMiniRepository@@CAJPEAX00AEAVRegistryKey@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752008,"/size":96,"@id":"?UpdateRegistryKeyAcls@AppXMiniRepository@@CAJPEAX00AEAVRegistryKey@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209768,"/size":232,"@id":"?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770416,"/size":768,"@id":"BasepConvertMitigationPolicyFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668044,"/size":152,"@id":"MapTraditionalSimplified"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770432,"/size":768,"@id":"BasepConvertMitigationPolicyFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668172,"/size":152,"@id":"MapTraditionalSimplified"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224432,"/size":208,"@id":"NullTerminateRegSzString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245184,"/size":376,"@id":"OpenPackageInfoByFullNameForUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756864,"/size":208,"@id":"PerfDecrementULongLongCounterValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756880,"/size":208,"@id":"PerfDecrementULongLongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253568,"/size":104,"@id":"QueryStateContainerItemInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370512,"/size":2096,"@id":"RegEnumValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29412,"/size":124,"@id":"RtlStringCbPrintfW"}

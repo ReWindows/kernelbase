@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":175936,"/size":112,"@id":"CreateProcessAsUserA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448160,"/size":112,"@id":"DsBindWithSpnExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414848,"/size":48,"@id":"FlsAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675452,"/size":1036,"@id":"GetCurrencyFormatWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722480,"/size":172,"@id":"GetModuleFileNameExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786768,"/size":288,"@id":"NamedPipeEventSelect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675580,"/size":1036,"@id":"GetCurrencyFormatWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722496,"/size":172,"@id":"GetModuleFileNameExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786784,"/size":288,"@id":"NamedPipeEventSelect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345088,"/size":32,"@id":"PathRemoveExtensionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472808,"/size":220,"@id":"PerfpAddOrRemoveCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322320,"/size":288,"@id":"Wow64NtOpenKey"}

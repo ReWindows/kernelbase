@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":420224,"/size":80,"@id":"GetExitCodeThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475048,"/size":100,"@id":"PerfpFindQueryItemInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402048,"/size":480,"@id":"PerfpRegisterCounterSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710864,"/size":144,"@id":"SHRegSetUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710880,"/size":144,"@id":"SHRegSetUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345888,"/size":80,"@id":"SetThreadToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329920,"/size":144,"@id":"StrStrIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773632,"/size":48,"@id":"Wow64RevertWow64FsRedirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773648,"/size":48,"@id":"Wow64RevertWow64FsRedirection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488960,"/size":32,"@id":"__imp_load_RsopLoggingEnabledInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488848,"/size":20,"@id":"__imp_load_WerSetFlagsWorker"}

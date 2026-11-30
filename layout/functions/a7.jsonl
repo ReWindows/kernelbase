@@ -6,11 +6,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":431792,"/size":44,"@id":"CreateActCtxW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376896,"/size":80,"@id":"CreateDirectoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165136,"/size":116,"@id":"CreateProcessA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773232,"/size":400,"@id":"GetFinalPathNameByHandleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688336,"/size":160,"@id":"IsNLSDefinedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773248,"/size":400,"@id":"GetFinalPathNameByHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688352,"/size":160,"@id":"IsNLSDefinedString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262984,"/size":296,"@id":"IsThisARootDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756000,"/size":208,"@id":"KSetUnlockSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705520,"/size":48,"@id":"PathCombineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756016,"/size":208,"@id":"KSetUnlockSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705536,"/size":48,"@id":"PathCombineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362592,"/size":96,"@id":"QuerySecurityAccessMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353312,"/size":64,"@id":"SetThreadIdealProcessor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484752,"/size":32,"@id":"__imp_load_BaseRegLoadKey"}
