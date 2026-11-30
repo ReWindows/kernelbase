@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":750820,"/size":220,"@id":"?HashThePublisher@ReservedForLocalUse@@YAJIPEBGIAEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233472,"/size":536,"@id":"AppXPreCreationExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500352,"/size":80,"@id":"AreDvdCodecsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500336,"/size":80,"@id":"AreDvdCodecsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104616,"/size":424,"@id":"CheckSpecialLocales"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348608,"/size":64,"@id":"ChrCmpIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274384,"/size":80,"@id":"DuplicateStateContainerHandle"}

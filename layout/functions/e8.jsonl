@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6264,"/size":116,"@id":"GetSubKeyCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446976,"/size":112,"@id":"GetSystemDefaultLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416448,"/size":64,"@id":"IdnToAscii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819056,"/size":160,"@id":"PSPropertyBag_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818928,"/size":160,"@id":"PSPropertyBag_ReadStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639344,"/size":208,"@id":"PathCchStripPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484512,"/size":48,"@id":"RefreshPolicyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486064,"/size":16,"@id":"RtlAnsiStringToUnicodeString"}

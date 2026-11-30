@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26196,"/size":140,"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":752976,"/size":160,"@id":"AppXUpdatePackageCapabilities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155712,"/size":336,"@id":"BaseRegGetUserAndMachineClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502192,"/size":112,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502128,"/size":16,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691552,"/size":332,"@id":"GetCodePageDLLPathName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430272,"/size":48,"@id":"GetTargetPlatformContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465600,"/size":128,"@id":"PerfSetCounterRefValue"}

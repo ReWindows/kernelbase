@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":420656,"/size":464,"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282456,"/size":48,"@id":"EnumSubtreeStateClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440656,"/size":208,"@id":"GetOsSafeBootMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824288,"/size":624,"@id":"GetPreferredFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824272,"/size":624,"@id":"GetPreferredFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799568,"/size":160,"@id":"GetProcessInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434368,"/size":240,"@id":"ObjectOpenAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132528,"/size":192,"@id":"OpenEventW"}

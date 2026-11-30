@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":500112,"/size":16,"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500112,"/size":144,"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":762872,"/size":96,"@id":"?UpdateRegistryKeyAcls@AppXMiniRepository@@CAJPEAX00AEAVRegistryKey@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58344,"/size":224,"@id":"?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":781264,"/size":768,"@id":"BasepConvertMitigationPolicyFlags"}
