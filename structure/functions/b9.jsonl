@@ -20,7 +20,7 @@
 {"@id":"RegisterGPNotificationInternal","symbol_ids":["RegisterGPNotificationInternal"]}
 {"@id":"ToplScheduleMerge","symbol_ids":["ToplScheduleMerge"]}
 {"@id":"TransactNamedPipe$filt$0","symbol_ids":["TransactNamedPipe$filt$0"]}
-{"@id":"WebQueryHttpRequestOption","symbol_ids":["WebQueryHttpRequestOption","WebQueryHttpResponseTrailers","WebQueryProtocolOption","WebReceiveHttpResponseEntity","WebReceiveProtocolData"]}
+{"@id":"WebQueryHttpRequestOption","symbol_ids":["WebQueryHttpRequestOption","WebQueryProtocolOption","WebReceiveHttpResponseEntity","WebReceiveProtocolData"]}
 {"@id":"__imp_load_CheckAppXPackageBreakaway","symbol_ids":["__imp_load_CheckAppXPackageBreakaway"]}
 {"@id":"`_FindMetadataByKey'::`1'::fin$0","symbol_ids":["`_FindMetadataByKey'::`1'::fin$0"]}
 {"@id":"api_ms_win_core_perfcounters_l1_1_0_PerfCreateInstance","symbol_ids":["api_ms_win_core_perfcounters_l1_1_0_PerfCreateInstance","api_ms_win_core_perfcounters_l1_1_0_PerfQueryInstance","api_ms_win_core_perfcounters_l1_2_0_PerfCreateInstance","api_ms_win_core_perfcounters_l1_2_0_PerfQueryInstance"]}
