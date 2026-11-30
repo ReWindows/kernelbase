@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":362096,"/size":64,"@id":"CompareFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352336,"/size":172,"@id":"EnumTableGetKeyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372016,"/size":528,"@id":"ExpandEnvironmentStringsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824288,"/size":32,"@id":"GetDefaultPartitionForCurrentUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824432,"/size":32,"@id":"GetDefaultPartitionForCurrentUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106400,"/size":336,"@id":"GetOverlappedResult"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825344,"/size":32,"@id":"IsAnimationsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825424,"/size":32,"@id":"IsAnimationsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510420,"/size":92,"@id":"IsBaseCheckElevationPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139344,"/size":368,"@id":"LocalBaseRegGetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114272,"/size":96,"@id":"RegCreateKeyExW"}

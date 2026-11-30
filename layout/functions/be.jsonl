@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":148272,"/size":472,"@id":"?FeedHttpServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768316,"/size":264,"@id":"?Visit@DirectoryTreeWalker@Common@@AEAAJ_KPEAGPEBU_WIN32_FIND_DATAW@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508576,"/size":16,"@id":"?api_ms_win_core_winrt_errorprivate_l1_1_0_RoFailFastWithErrorContextInternal2@@YAXJKQEAPEAU_STOWED_EXCEPTION_INFORMATION_V2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508768,"/size":16,"@id":"?api_ms_win_core_winrt_errorprivate_l1_1_0_RoFailFastWithErrorContextInternal2@@YAXJKQEAPEAU_STOWED_EXCEPTION_INFORMATION_V2@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":797728,"/size":96,"@id":"ContinueDebugEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47776,"/size":1152,"@id":"GetShortPathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361488,"/size":64,"@id":"GetSystemWow64DirectoryW"}

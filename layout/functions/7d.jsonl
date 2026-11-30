@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":228208,"/size":64,"@id":"InitializeInvariantSort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372624,"/size":2064,"@id":"QueryDosDeviceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791856,"/size":16,"@id":"ResolveDelayLoadsFromDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830208,"/size":384,"@id":"SHMapIDListToSystemImageListIndexAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830272,"/size":352,"@id":"SHMapIDListToSystemImageListIndexAsync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724804,"/size":140,"@id":"ScrollConsoleScreenBufferInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41440,"/size":176,"@id":"SystemTimeToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361844,"/size":172,"@id":"Wow64DetectMachineTypeInternal"}

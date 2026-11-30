@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":514720,"/size":48,"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514688,"/size":48,"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664716,"/size":124,"@id":"?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14300,"/size":52,"@id":"?SetValue@RegistryKey@Common@@QEAAJPEBGPEBXKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150424,"/size":24,"@id":"?TrimEndWhiteSpace@URL_STRING@@QEAAXXZ"}

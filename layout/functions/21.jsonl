@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":463184,"/size":16,"@id":"PackageNameAndPublisherIdFromFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454960,"/size":240,"@id":"SHRegGetUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682352,"/size":548,"@id":"SetLocaleInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508368,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCopyKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508384,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCopyKeyA"}

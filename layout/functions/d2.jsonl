@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":766664,"/size":92,"@id":"??1DirectoryTreeWalker@Common@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189872,"/size":1096,"@id":"?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190140,"/size":1096,"@id":"?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206976,"/size":128,"@id":"?ParseVersion@ReservedForLocalUse@@YAJPEBGPEAUPACKAGE_VERSION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227256,"/size":84,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20196,"/size":84,"@id":"?WininetCopyUrlForParse@@YAJPEAVShStrW@@PEBG@Z"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":733376,"/size":96,"@id":"PathRemoveFileSpecA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726016,"/size":112,"@id":"SetConsoleInputExeNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461984,"/size":112,"@id":"UrlGetLocationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514128,"/size":368,"@id":"UrlmonCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514112,"/size":352,"@id":"UrlmonCreateInstance"}
