@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":995744,"/size":96,"@id":"AddAccessDeniedAceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337388,"/size":160,"@id":"BaseRegTranslateToUserClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455404,"/size":840,"@id":"CopyOffloadGetVolumeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1033808,"/size":96,"@id":"GetFileAttributesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1034064,"/size":96,"@id":"GetFileAttributesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534096,"/size":56,"@id":"PcwCollectData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1007648,"/size":140,"@id":"VirtualProtectFromApp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591553,"/size":45,"@id":"WerpRegisterFile$fin$0"}

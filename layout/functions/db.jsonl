@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1062208,"/size":14,"@id":"GdipGetCompositingMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1062464,"/size":14,"@id":"GdipGetCompositingMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414976,"/size":1312,"@id":"GetComputerNameExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514816,"/size":224,"@id":"GetRegistryValueWithFallbackW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591713,"/size":32,"@id":"GetVolumeInformationByHandleW$filt$0"}

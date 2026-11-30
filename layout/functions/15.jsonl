@@ -13,12 +13,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":564832,"/size":84,"@id":"IsBaseRegCloseKeyPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564916,"/size":84,"@id":"IsRemoteRegQueryMultipleValues2WrapperPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53216,"/size":2192,"@id":"LoadStringByReference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1063248,"/size":36,"@id":"MQGetQueueProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063504,"/size":36,"@id":"MQGetQueueProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":861952,"/size":48,"@id":"PathIsUNCA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351248,"/size":96,"@id":"RegCreateKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558672,"/size":244,"@id":"RegLoadKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066352,"/size":38,"@id":"SHAnsiToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066608,"/size":38,"@id":"SHAnsiToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":778944,"/size":32,"@id":"SHRegDeleteEmptyUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":888432,"/size":224,"@id":"SetRoamingLastObservedChangeTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539376,"/size":15,"@id":"UiaIAccessibleFromProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1070256,"/size":64,"@id":"WTSEnumerateSessionsExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1070512,"/size":64,"@id":"WTSEnumerateSessionsExA"}

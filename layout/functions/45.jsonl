@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":862192,"/size":48,"@id":"PathMatchSpecExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538224,"/size":7,"@id":"SHAnsiToUnicodeCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":862896,"/size":140,"@id":"SHTruncateString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1036560,"/size":272,"@id":"SetComputerNameEx2W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036816,"/size":272,"@id":"SetComputerNameEx2W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":854768,"/size":20,"@id":"_exit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571632,"/size":32,"@id":"api_ms_win_shell_shellfolders_l1_1_0_PathCleanupSpec"}

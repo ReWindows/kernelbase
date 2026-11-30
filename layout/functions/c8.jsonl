@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":759896,"/size":180,"@id":"BasepRequestCompressedTrafficForFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067808,"/size":21,"@id":"CoInternetCombineUrlEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1068064,"/size":21,"@id":"CoInternetCombineUrlEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39192,"/size":232,"@id":"ConsoleCreateHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":986244,"/size":92,"@id":"ConsoleIsCallerInLowbox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454372,"/size":52,"@id":"CopyOffloadIncapableStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1060096,"/size":34,"@id":"D3D10CreateDeviceAndSwapChain1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060352,"/size":34,"@id":"D3D10CreateDeviceAndSwapChain1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440144,"/size":352,"@id":"EnumDeviceDrivers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":982800,"/size":128,"@id":"ExpungeConsoleCommandHistoryInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449712,"/size":248,"@id":"ImpersonateNamedPipeClient"}

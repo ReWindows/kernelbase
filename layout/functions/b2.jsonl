@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":748976,"/size":48,"@id":"DsFreeNameResultW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295896,"/size":68,"@id":"FindCodePageHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220000,"/size":704,"@id":"GetLocaleInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1055884,"/size":96,"@id":"GetLookasidePathUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1056140,"/size":96,"@id":"GetLookasidePathUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465296,"/size":192,"@id":"GetPackageTargetPlatformProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1065552,"/size":32,"@id":"GetScaleFactorForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1065808,"/size":32,"@id":"GetScaleFactorForWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591745,"/size":93,"@id":"GetVolumeInformationByHandleW$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459888,"/size":32,"@id":"PackageIdFromFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":856544,"/size":144,"@id":"PathQuoteSpacesW"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":294592,"/size":80,"@id":"StrChrA_MB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1028208,"/size":272,"@id":"TerminateThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":806808,"/size":56,"@id":"TouchRegValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069728,"/size":15,"@id":"mmioOpenW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069984,"/size":15,"@id":"mmioOpenW"}

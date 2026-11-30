@@ -7,12 +7,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":202064,"/size":592,"@id":"GetNamedLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435600,"/size":96,"@id":"GetSystemDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524432,"/size":48,"@id":"InternalLcidToName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1063120,"/size":20,"@id":"NetpManageMachineSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063376,"/size":20,"@id":"NetpManageMachineSecret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":997472,"/size":96,"@id":"ObjectDeleteAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547456,"/size":32,"@id":"PerfpAllocateMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":887760,"/size":256,"@id":"PublishStateChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067728,"/size":26,"@id":"QueryAssociations"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067984,"/size":26,"@id":"QueryAssociations"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524048,"/size":48,"@id":"SetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067056,"/size":33,"@id":"SqmAddToStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067312,"/size":33,"@id":"SqmAddToStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":961520,"/size":176,"@id":"StmWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":916960,"/size":128,"@id":"VerifyPackageId"}

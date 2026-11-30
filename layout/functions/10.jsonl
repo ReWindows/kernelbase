@@ -6,11 +6,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":955136,"/size":896,"@id":"?ValidationThreadPoolCallback@AppIntegrityExtensions@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154080,"/size":48,"@id":"BaseSetLastNTError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":764224,"/size":256,"@id":"BasepMoveFileCopyProgress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1062112,"/size":20,"@id":"GdipCreateBitmapFromScan0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1062368,"/size":20,"@id":"GdipCreateBitmapFromScan0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440928,"/size":64,"@id":"GetSidSubAuthorityCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152544,"/size":128,"@id":"GetTokenInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":883856,"/size":48,"@id":"GetWsChanges"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1064240,"/size":20,"@id":"PSFormatDateTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1064496,"/size":20,"@id":"PSFormatDateTimeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":865328,"/size":128,"@id":"PathRenameExtensionA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501728,"/size":64,"@id":"UnregisterGPNotificationInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":917280,"/size":64,"@id":"VerifyPackageRelativeApplicationIdA"}

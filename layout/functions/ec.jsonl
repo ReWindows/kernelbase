@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":908704,"/size":260,"@id":"?LogDMRApplicationNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":789928,"/size":32,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1030380,"/size":160,"@id":"BasepCpuSetIdListToMasks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1060144,"/size":46,"@id":"D3D11CreateDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060400,"/size":46,"@id":"D3D11CreateDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1014048,"/size":116,"@id":"DebugActiveProcessStop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1002873,"/size":154,"@id":"EnumResourceTypesInternal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":983552,"/size":80,"@id":"GetConsoleAliasW"}

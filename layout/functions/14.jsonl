@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":595656,"/size":38,"@id":"DeleteFiber$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":747280,"/size":348,"@id":"GetDirOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746704,"/size":128,"@id":"HasPolicyForegroundProcessingCompletedInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1053688,"/size":220,"@id":"LocalBaseRegQueryMultipleValues2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1053944,"/size":220,"@id":"LocalBaseRegQueryMultipleValues2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521440,"/size":144,"@id":"LocalFileTimeToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":778656,"/size":144,"@id":"SHRegCreateUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412736,"/size":160,"@id":"SetThreadErrorMode"}

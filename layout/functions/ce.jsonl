@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":526976,"/size":64,"@id":"AddMandatoryAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434912,"/size":256,"@id":"CreateWaitableTimerExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456944,"/size":40,"@id":"GetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069616,"/size":31,"@id":"InstallPrinterDriverFromPackageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069872,"/size":31,"@id":"InstallPrinterDriverFromPackageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":905960,"/size":218,"@id":"LogRuntimePackageFamilyRegistryCorrupt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493132,"/size":180,"@id":"ReadSettingsCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74784,"/size":192,"@id":"TzSpecificLocalTimeToSystemTime"}

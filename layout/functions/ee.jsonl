@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":825972,"/size":132,"@id":"NlsIsDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591264,"/size":69,"@id":"SleepEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":971348,"/size":808,"@id":"TelpReadUsersPolicySetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069104,"/size":44,"@id":"WdiGetResult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069360,"/size":44,"@id":"WdiGetResult"}

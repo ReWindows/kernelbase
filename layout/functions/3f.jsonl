@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":505792,"/size":16,"@id":"GetCommandLineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259616,"/size":520,"@id":"GetFileInformationByHandleEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":918880,"/size":32,"@id":"GetPackageContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1042352,"/size":111,"@id":"GetVolumeInformationA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1042608,"/size":111,"@id":"GetVolumeInformationA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506676,"/size":236,"@id":"MapHalfKana"}
 {"/cfg_edges":[],"/instructions":[],"/rva":990736,"/size":48,"@id":"SetLastConsoleEventActive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428784,"/size":64,"@id":"StrIsIntlEqualW"}

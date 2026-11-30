@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":109648,"/size":48,"@id":"ClosePackageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46644,"/size":76,"@id":"ConsoleCallServer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550520,"/size":2296,"@id":"EnumResourceLanguagesInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059040,"/size":32,"@id":"GetAppImport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059296,"/size":32,"@id":"GetAppImport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":750240,"/size":176,"@id":"GetApplicationRecoveryCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293120,"/size":608,"@id":"GetMBNoDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341840,"/size":96,"@id":"LocalOpenUsers"}

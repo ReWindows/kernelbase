@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75072,"/size":184,"@id":"?GetPackageOriginFromRegistry@Common@@YAJPEBGPEAW4PackageOrigin@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":776988,"/size":212,"@id":"?StringIsGUIDWorker@@YA_NPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492592,"/size":93,"@id":"?wil_details_SetEnabledAndHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067840,"/size":15,"@id":"CoInternetGetSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1068096,"/size":15,"@id":"CoInternetGetSession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":775552,"/size":96,"@id":"InitializeContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521952,"/size":352,"@id":"LocalOpenCurrentUserLocalSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1023632,"/size":176,"@id":"LocalSystemTimeToLocalFileTime"}

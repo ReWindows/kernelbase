@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":124760,"/size":155,"@id":"?ValidateSettingNodes@StateAtom@@QEBAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453680,"/size":48,"@id":"AddAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444228,"/size":60,"@id":"CallNamedDateTimeEnumProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059872,"/size":36,"@id":"CryptHashCertificate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060128,"/size":36,"@id":"CryptHashCertificate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548048,"/size":272,"@id":"CtrlRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1010448,"/size":48,"@id":"DeleteEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537296,"/size":19,"@id":"DsAddressToSiteNamesExW"}
@@ -15,9 +15,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":484096,"/size":32,"@id":"GetSidLengthRequired"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557264,"/size":176,"@id":"GetWindowsAccountDomainSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562144,"/size":96,"@id":"LocalOpenCurrentConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1063600,"/size":46,"@id":"NetpCreateProvisioningPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063856,"/size":46,"@id":"NetpCreateProvisioningPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":989648,"/size":32,"@id":"ReadConsoleInputW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066032,"/size":16,"@id":"SHGetFolderPathW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066288,"/size":16,"@id":"SHGetFolderPathW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538816,"/size":11,"@id":"SampLogPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418032,"/size":224,"@id":"SetEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301004,"/size":968,"@id":"VerifyParametersAndGetEffectivePackageMoniker"}

@@ -18,4 +18,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":565740,"/size":18,"@id":"__imp_load_BaseFreeAppCompatDataForProcessWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575004,"/size":139,"@id":"__imp_load_LoadAppExecutionAliasInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":975037,"/size":16,"@id":"`_FindDumpCollectionByPid'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069760,"/size":25,"@id":"waveInOpen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1070016,"/size":25,"@id":"waveInOpen"}

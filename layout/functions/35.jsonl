@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":940656,"/size":193,"@id":"<lambda_e3677b78524259525a7355671269c01a>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":921340,"/size":180,"@id":"??$FormatResourceId@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEADPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262736,"/size":104,"@id":"BasepCopyIntegrity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1035984,"/size":416,"@id":"DnsHostnameToComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036240,"/size":416,"@id":"DnsHostnameToComputerNameExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56736,"/size":228,"@id":"FreeLibrary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233040,"/size":628,"@id":"GetStringTypeExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8496,"/size":64,"@id":"InternetTimeToSystemTimeA"}

@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":482120,"/size":24,"@id":"IsLocaleRegionEmpty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596916,"/size":153,"@id":"PrivCopyFileExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480000,"/size":80,"@id":"VirtualUnlockEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1068992,"/size":35,"@id":"WdiGetProgress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069248,"/size":35,"@id":"WdiGetProgress"}

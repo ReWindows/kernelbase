@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":117612,"/size":596,"@id":"?WriteSetting@StateAtom@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":753856,"/size":352,"@id":"BasepCopyEfsDescriptorProtector"}
 {"/cfg_edges":[],"/instructions":[],"/rva":765436,"/size":128,"@id":"BasepOpenPendingRenameMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061072,"/size":48,"@id":"EdpAuditLogSiteLearning"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061328,"/size":48,"@id":"EdpAuditLogSiteLearning"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554176,"/size":384,"@id":"FindParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93808,"/size":112,"@id":"GetEffectivePackageStatusForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":776304,"/size":192,"@id":"GetGamingDeviceModelInformation"}

@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61708,"/size":144,"@id":"RemoveScriptFromLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563512,"/size":12,"@id":"RtlUnhandledExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463216,"/size":28,"@id":"ValidateNumericalRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069888,"/size":56,"@id":"WSAAccept"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1070144,"/size":56,"@id":"WSAAccept"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565373,"/size":18,"@id":"__imp_load_RemoteRegQueryValueWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573211,"/size":18,"@id":"__imp_load_TermsrvRestoreKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":972824,"/size":27,"@id":"`WerpAddMetadataToPEB'::`1'::fin$0"}

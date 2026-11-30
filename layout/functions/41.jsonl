@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":493808,"/size":96,"@id":"CreatePrivateObjectSecurityEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593066,"/size":32,"@id":"CreateProcessInternalA$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57040,"/size":160,"@id":"FindVersionResourceSafe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1063376,"/size":50,"@id":"GetColorProfileElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063632,"/size":50,"@id":"GetColorProfileElement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529968,"/size":128,"@id":"GetCurrentPackageApplicationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80896,"/size":88,"@id":"GetStagedPackagePathByFullName2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572844,"/size":84,"@id":"IsBasepNotifyLoadStringResourcePresent"}

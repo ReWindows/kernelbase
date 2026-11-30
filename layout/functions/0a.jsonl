@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":939452,"/size":193,"@id":"<lambda_57f03e5ac0869053c80906f17364ab35>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059104,"/size":6,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059360,"/size":6,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321748,"/size":208,"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531064,"/size":168,"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":973512,"/size":88,"@id":"?WerpPathTail@@YAPEBGPEBG@Z"}

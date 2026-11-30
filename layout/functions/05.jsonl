@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":358920,"/size":208,"@id":"?Unregister@StateLock@@SAJPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4376,"/size":120,"@id":"?_HashData@@YAXPEBEKPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25248,"/size":288,"@id":"AcquireStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1050520,"/size":168,"@id":"BaseValidateNetbiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1050776,"/size":168,"@id":"BaseValidateNetbiosName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1012319,"/size":33,"@id":"BasepIoCompletion$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464400,"/size":80,"@id":"DeactivateActCtx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587546,"/size":209,"@id":"EnumResourceNamesInternal$fin$0"}

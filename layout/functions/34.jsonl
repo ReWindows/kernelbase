@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456244,"/size":132,"@id":"CopyOffloadFreeContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537632,"/size":6,"@id":"CreateStdDispatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":999040,"/size":48,"@id":"EnumResourceNamesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061568,"/size":15,"@id":"FmsGetBestMatchInFamily"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061824,"/size":15,"@id":"FmsGetBestMatchInFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48884,"/size":124,"@id":"GetWindowsLocaleData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525616,"/size":32,"@id":"HeapUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18176,"/size":288,"@id":"InternetTimeFromSystemTimeA"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":166976,"/size":48,"@id":"RegOpenKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538960,"/size":7,"@id":"SHUnicodeToAnsiCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555312,"/size":80,"@id":"SetProcessAffinityUpdateMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1032888,"/size":260,"@id":"ValidateAppXAliasFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069040,"/size":16,"@id":"WdiGetQueuedResolutionExpirationDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1032888,"/size":512,"@id":"ValidateAppXAliasFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069296,"/size":16,"@id":"WdiGetQueuedResolutionExpirationDate"}

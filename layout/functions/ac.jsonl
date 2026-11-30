@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":311844,"/size":1554,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAIPEAPEAVZuneMusicRepairer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505136,"/size":48,"@id":"DestroyPrivateObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538032,"/size":16,"@id":"DsLogEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1039376,"/size":144,"@id":"FindNextStreamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1039632,"/size":144,"@id":"FindNextStreamW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792692,"/size":128,"@id":"GetCalendarNameForId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39424,"/size":88,"@id":"GetConsoleWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502848,"/size":96,"@id":"GetIsEdpEnabled"}

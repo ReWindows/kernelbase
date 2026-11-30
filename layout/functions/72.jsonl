@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":589338,"/size":236,"@id":"BasepCopyFileExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462128,"/size":96,"@id":"CheckTokenCapability"}
 {"/cfg_edges":[],"/instructions":[],"/rva":899740,"/size":286,"@id":"DeletePackageFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1060912,"/size":48,"@id":"DrawGadgetTree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1037968,"/size":400,"@id":"FindFirstFileExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061168,"/size":48,"@id":"DrawGadgetTree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1038224,"/size":400,"@id":"FindFirstFileExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13280,"/size":128,"@id":"GetAppDataFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1017216,"/size":656,"@id":"GetCommPorts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411120,"/size":156,"@id":"GetDeviceDriverBaseNameA"}
@@ -15,8 +15,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":572376,"/size":84,"@id":"IsCheckAppXPackageBreakawayPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520864,"/size":80,"@id":"PrefetchVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":848316,"/size":1076,"@id":"SetUserGeoNameAndIdHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1063440,"/size":28,"@id":"ShellEnableFriendlyUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063696,"/size":28,"@id":"ShellEnableFriendlyUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785696,"/size":896,"@id":"UrlFixupW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1057292,"/size":68,"@id":"Wow64pNtCreateKeyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1057548,"/size":68,"@id":"Wow64pNtCreateKeyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":855031,"/size":42,"@id":"doexit$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294864,"/size":32,"@id":"lstrlen"}

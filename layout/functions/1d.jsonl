@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":416288,"/size":92,"@id":"BasepGetNameFromReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416380,"/size":468,"@id":"BasepGetValueFromReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496656,"/size":48,"@id":"CreateSemaphoreW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1064016,"/size":19,"@id":"CreateSnippet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1064272,"/size":19,"@id":"CreateSnippet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348644,"/size":332,"@id":"EnumStateCompareSubtrees"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822448,"/size":932,"@id":"GetMBCompMB"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437184,"/size":176,"@id":"GetStdHandle"}

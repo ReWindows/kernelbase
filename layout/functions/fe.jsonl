@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":309324,"/size":64,"@id":"?Alloc@GlobalHeap@Common@@SAJ_KPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317960,"/size":288,"@id":"?Initialize@Globals@ARI@@SAJPEBU_HEADER@DependencyMiniRepository@2@_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299684,"/size":1313,"@id":"?LoadContextForChildProcess@CreateProcessExtensions@ARI@@YAJPEAXPEBGHPEAU_APPX_PROCESS_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1057584,"/size":28,"@id":"AuditComputeEffectivePolicyBySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1060464,"/size":10,"@id":"DCompositionCreateSurfaceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1057840,"/size":28,"@id":"AuditComputeEffectivePolicyBySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060720,"/size":10,"@id":"DCompositionCreateSurfaceHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536384,"/size":15,"@id":"GetBatteryImmersiveIcon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746416,"/size":128,"@id":"GetGPOListInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418352,"/size":160,"@id":"GetProcessTimes"}
@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":535872,"/size":64,"@id":"GetVersion_Current"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243744,"/size":532,"@id":"OpenRegistryInternationalKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502944,"/size":16,"@id":"ParseApplicationUserModelId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1065072,"/size":15,"@id":"RasIsTrustedCustomDll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1065328,"/size":15,"@id":"RasIsTrustedCustomDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60752,"/size":392,"@id":"ResolveLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1068688,"/size":25,"@id":"ToplGraphFindEdgesForMST"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1068944,"/size":25,"@id":"ToplGraphFindEdgesForMST"}
 {"/cfg_edges":[],"/instructions":[],"/rva":977336,"/size":532,"@id":"WerpIsProcessInAeDebugExclusionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":990140,"/size":180,"@id":"WriteConsoleInputInternal"}

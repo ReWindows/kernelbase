@@ -14,8 +14,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":997424,"/size":48,"@id":"MakeAbsoluteSD2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435696,"/size":272,"@id":"ProcessIdToSessionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449408,"/size":60,"@id":"RestrictArguments"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1063216,"/size":17,"@id":"WNetSetLastErrorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069792,"/size":75,"@id":"WTGetSignatureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063472,"/size":17,"@id":"WNetSetLastErrorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1070048,"/size":75,"@id":"WTGetSignatureInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539824,"/size":16,"@id":"WebAuthNGetErrorName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":990512,"/size":48,"@id":"WriteConsoleOutputCharacterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573560,"/size":18,"@id":"__imp_load_BasepCheckWinSaferRestrictions"}

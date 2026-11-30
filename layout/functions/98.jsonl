@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":585648,"/size":32,"@id":"?IsFileSystemObjectTrustable@TrustLabelAceHelpers@@SAJPEBGPEAX_N22PEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":761032,"/size":70,"@id":"BasepWriteRestartState$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465088,"/size":124,"@id":"CloseStateAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1060016,"/size":34,"@id":"D3D10CreateDeviceAndSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060272,"/size":34,"@id":"D3D10CreateDeviceAndSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434368,"/size":512,"@id":"GetEnvironmentVariableA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421968,"/size":280,"@id":"GetLocaleInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587399,"/size":103,"@id":"GetShortPathNameW$fin$0"}
