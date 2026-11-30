@@ -61,6 +61,7 @@
 {"@id":"TzSpecificLocalTimeToSystemTime","symbol_ids":["TzSpecificLocalTimeToSystemTime"]}
 {"@id":"VariantToInt32Array","symbol_ids":["VariantToInt32Array"]}
 {"@id":"WFDGetVisibleDevicesExInt","symbol_ids":["WFDGetVisibleDevicesExInt"]}
+{"@id":"WebAuthNDeletePlatformSyncedCredential","symbol_ids":["WebAuthNDeletePlatformSyncedCredential"]}
 {"@id":"WebAuthNFreeAssertion","symbol_ids":["WebAuthNFreeAssertion"]}
 {"@id":"WebSendHttpRequest","symbol_ids":["WebSendHttpRequest"]}
 {"@id":"WinStationUserLoginAccessCheck","symbol_ids":["WinStationUserLoginAccessCheck"]}

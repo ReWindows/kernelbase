@@ -42,6 +42,7 @@
 {"@id":"MFScheduleWorkItemEx","symbol_ids":["MFScheduleWorkItemEx"]}
 {"@id":"McTemplateU0jq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0jq_EtwEventWriteTransfer"]}
 {"@id":"NetpHandleJoinedStateInfo","symbol_ids":["NetpHandleJoinedStateInfo"]}
+{"@id":"OnQuerySystemFlagsChanged","symbol_ids":["OnQuerySystemFlagsChanged"]}
 {"@id":"PSCreateAdapterFromObjects","symbol_ids":["PSCreateAdapterFromObjects"]}
 {"@id":"PowerDeterminePlatformRoleEx","symbol_ids":["PowerDeterminePlatformRoleEx"]}
 {"@id":"RatingCheckUserAccess","symbol_ids":["RatingCheckUserAccess"]}

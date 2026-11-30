@@ -69,7 +69,6 @@
 {"@id":"VidMemPartEnumerate","symbol_ids":["VidMemPartEnumerate"]}
 {"@id":"WFDDisplaySinkInit","symbol_ids":["WFDDisplaySinkInit"]}
 {"@id":"WTSVirtualChannelOpen","symbol_ids":["WTSVirtualChannelOpen"]}
-{"@id":"WebAuthNGetPlatformCredentialDetailsArray","symbol_ids":["WebAuthNGetPlatformCredentialDetailsArray"]}
 {"@id":"WsAbandonMessage","symbol_ids":["WsAbandonMessage"]}
 {"@id":"WsStartReaderCanonicalization","symbol_ids":["WsStartReaderCanonicalization"]}
 {"@id":"__imp_load_ResourceManagerQueueGetString","symbol_ids":["__imp_load_ResourceManagerQueueGetString"]}

@@ -31,7 +31,6 @@
 {"@id":"LocalBaseRegEnumValue","symbol_ids":["LocalBaseRegEnumValue"]}
 {"@id":"MonitorFromRect","symbol_ids":["MonitorFromRect"]}
 {"@id":"OmaDmRegistryGetString","symbol_ids":["OmaDmRegistryGetString"]}
-{"@id":"OnFeatureTuningTrackingKeyChanged","symbol_ids":["OnFeatureTuningTrackingKeyChanged"]}
 {"@id":"OverrideColorCurrentUser","symbol_ids":["OverrideColorCurrentUser"]}
 {"@id":"PcwCompleteNotification","symbol_ids":["PcwCompleteNotification"]}
 {"@id":"QueryLayoutOrTipStringUserReg","symbol_ids":["QueryLayoutOrTipStringUserReg"]}

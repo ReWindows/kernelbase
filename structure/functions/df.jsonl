@@ -31,6 +31,7 @@
 {"@id":"GetThreadErrorMode","symbol_ids":["GetThreadErrorMode"]}
 {"@id":"I_CryptInstallAsn1Module","symbol_ids":["I_CryptInstallAsn1Module"]}
 {"@id":"InitVariantFromDoubleArray","symbol_ids":["InitVariantFromDoubleArray"]}
+{"@id":"InitializeQuerySystemFlags","symbol_ids":["InitializeQuerySystemFlags"]}
 {"@id":"InternetSecurityProtocolToStringA","symbol_ids":["InternetSecurityProtocolToStringA"]}
 {"@id":"IsDefaultStore","symbol_ids":["IsDefaultStore"]}
 {"@id":"LoadImeString","symbol_ids":["LoadImeString"]}

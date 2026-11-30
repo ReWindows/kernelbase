@@ -10,6 +10,7 @@
 {"@id":"?wStringFromUUID@@YAJAEBU_GUID@@PEAG@Z","symbol_ids":["?wStringFromUUID@@YAJAEBU_GUID@@PEAG@Z"]}
 {"@id":"BCryptDeriveKeyPBKDF2","symbol_ids":["BCryptDeriveKeyPBKDF2"]}
 {"@id":"BuildTrusteeWithSidA","symbol_ids":["BuildTrusteeWithSidA"]}
+{"@id":"CoSetOutgoingCallState","symbol_ids":["CoSetOutgoingCallState"]}
 {"@id":"CreateDispatcherQueueForCurrentThread","symbol_ids":["CreateDispatcherQueueForCurrentThread","GetDispatcherQueueForCurrentThread"]}
 {"@id":"CredMarshalCredentialW","symbol_ids":["CredMarshalCredentialW"]}
 {"@id":"DafStartEnumCeremonies","symbol_ids":["DafStartEnumCeremonies"]}

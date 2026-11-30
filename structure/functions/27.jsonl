@@ -3,7 +3,6 @@
 {"@id":"??1StateSpace@@QEAA@XZ","symbol_ids":["??1StateSpace@@QEAA@XZ","StateSpace::~StateSpace"]}
 {"@id":"?AfpAdminDisconnect@@YAX_K@Z","symbol_ids":["?AfpAdminDisconnect@@YAX_K@Z","DevRtlSetThreadLogToken","Dns_CloseConnection","Dns_CloseSocket","FlushThemeHandles","GdiplusShutdown","ReleaseUnistoreJetInstance","SetupSetThreadLogToken"]}
 {"@id":"?CompareMarkWith@URL_STRING@@QEAAKPEBG@Z","symbol_ids":["?CompareMarkWith@URL_STRING@@QEAAKPEBG@Z"]}
-{"@id":"?GetStateName@@YA?AU_WNF_STATE_NAME@@W4change_time@fc@@@Z","symbol_ids":["?GetStateName@@YA?AU_WNF_STATE_NAME@@W4change_time@fc@@@Z"]}
 {"@id":"?KerbDHGetLittleEndianPublicKey@@YAJPEAXPEAU_CRYPTOAPI_BLOB@@@Z","symbol_ids":["?KerbDHGetLittleEndianPublicKey@@YAJPEAXPEAU_CRYPTOAPI_BLOB@@@Z"]}
 {"@id":"?SetStopResult@?$ActivityData@VProcessCreationTraceProvider@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA_NJPEAJ@Z","symbol_ids":["?SetStopResult@?$ActivityData@VProcessCreationTraceProvider@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA_NJPEAJ@Z","wil::ActivityBase<ProcessCreationTraceProvider,0,0,5,50331648,_TlgReflectorTag_Param0IsProviderType>::ActivityData<ProcessCreationTraceProvider,_TlgReflectorTag_Param0IsProviderType>::SetStopResult"]}
 {"@id":"?TpmChangeOwnerAuth@@YAJPEBG0EE@Z","symbol_ids":["?TpmChangeOwnerAuth@@YAJPEBG0EE@Z"]}

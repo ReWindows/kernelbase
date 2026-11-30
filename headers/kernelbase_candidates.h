@@ -123,6 +123,7 @@
 #include "utilities/UInt32.h"
 #include "utilities/AutoHandleContainer.h"
 #include "utilities/experiment_report.h"
+#include "utilities/config_info.h"
 #include "utilities/json_write_buffer.h"
 #include "utilities/json_allocator_b96de423a9fd8d9b.h"
 #include "utilities/ExpiredTestContext.h"

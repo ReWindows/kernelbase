@@ -63,6 +63,7 @@
 {"@id":"TreeSetNamedSecurityInfoW","symbol_ids":["TreeSetNamedSecurityInfoW"]}
 {"@id":"UrlCanonicalizeA","symbol_ids":["UrlCanonicalizeA"]}
 {"@id":"WMAPCMAccPutPCMMultiD","symbol_ids":["WMAPCMAccPutPCMMultiD"]}
+{"@id":"WebAuthNDeletePlatformCredentialServer","symbol_ids":["WebAuthNDeletePlatformCredentialServer"]}
 {"@id":"WebCreateSession","symbol_ids":["WebCreateSession","WebInitialize"]}
 {"@id":"WebReceiveHttpResponse","symbol_ids":["WebReceiveHttpResponse"]}
 {"@id":"WerpAddMemoryBlock","symbol_ids":["WerpAddMemoryBlock"]}

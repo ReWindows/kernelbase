@@ -10,7 +10,6 @@
 {"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z","symbol_ids":["?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"]}
 {"@id":"?TpmCertQueryEkPub@@YAJPEAEPEAIH@Z","symbol_ids":["?TpmCertQueryEkPub@@YAJPEAEPEAIH@Z"]}
 {"@id":"?TraceSetInformationDLOAD@@YAK_KW4_TRACE_QUERY_INFO_CLASS@@PEAXK@Z","symbol_ids":["?TraceSetInformationDLOAD@@YAK_KW4_TRACE_QUERY_INFO_CLASS@@PEAXK@Z"]}
-{"@id":"?open_store_key_for_reading@fc@@YAJPEAUHKEY__@@W4store_type@1@W4store_kind@1@PEAPEAU2@@Z","symbol_ids":["?open_store_key_for_reading@fc@@YAJPEAUHKEY__@@W4store_type@1@W4store_kind@1@PEAPEAU2@@Z"]}
 {"@id":"AppPolicyGetProcessTerminationMethod","symbol_ids":["AppPolicyGetProcessTerminationMethod"]}
 {"@id":"BiRtEnumerateBrokeredEvents","symbol_ids":["BiRtEnumerateBrokeredEvents"]}
 {"@id":"CM_Connect_MachineW#1","symbol_ids":["CM_Connect_MachineW"]}
