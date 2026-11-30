@@ -52,12 +52,12 @@
 {"/rva":260864,"/size":192,"/vaddr":6442711808,"@id":"?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z"}
 {"/rva":783632,"/size":240,"/vaddr":6443234576,"@id":"BasepIoCompletion"}
 {"/rva":784996,"/size":140,"/vaddr":6443235940,"@id":"CloseAllProcessHandles"}
-{"/rva":819168,"/size":80,"/vaddr":6443270112,"@id":"GetCustomAccentLoadStatus"}
+{"/rva":819104,"/size":176,"/vaddr":6443270048,"@id":"GetCustomAccentLoadStatus"}
 {"/rva":323488,"/size":208,"/vaddr":6442774432,"@id":"GetFileType"}
 {"/rva":426192,"/size":16,"/vaddr":6442877136,"@id":"GetVersion_Win8"}
 {"/rva":1748189,"/size":0,"/vaddr":6444199133,"@id":"InterlockedPushListSListEx"}
 {"/rva":491796,"/size":0,"/vaddr":6442942740,"@id":"IsAreThereVisibleLogoffScriptsInternalWorkerPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"IsDeviceRegisteredWithManagement"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"IsDeviceRegisteredWithManagement"}
 {"/rva":492912,"/size":0,"/vaddr":6442943856,"@id":"IsDsFreePasswordCredentialsWorkerPresent"}
 {"/rva":700224,"/size":320,"/vaddr":6443151168,"@id":"MinSortGetSortKey"}
 {"/rva":56564,"/size":100,"/vaddr":6442507508,"@id":"OpenLocaleKey"}

@@ -64,7 +64,7 @@
 {"/rva":28488,"/size":416,"/vaddr":6442479432,"@id":"BasepOpenBaseObjectDirectory"}
 {"/rva":630848,"/size":1740,"/vaddr":6443081792,"@id":"CopyNameGraftNow"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"EfsClientWriteFileWithHeaderRaw"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxEnumGlobalRoutingInfoW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxEnumGlobalRoutingInfoW"}
 {"/rva":439408,"/size":304,"/vaddr":6442890352,"@id":"GetCurrentDirectoryA"}
 {"/rva":333632,"/size":608,"/vaddr":6442784576,"@id":"GetFileVersionInfoByHandle"}
 {"/rva":457872,"/size":144,"/vaddr":6442908816,"@id":"GetProcessWorkingSetSizeEx"}
@@ -73,7 +73,7 @@
 {"/rva":339600,"/size":112,"/vaddr":6442790544,"@id":"LocaleNameToLCID"}
 {"/rva":440752,"/size":140,"/vaddr":6442891696,"@id":"MapChineseJapanese"}
 {"/rva":1624296,"/size":0,"/vaddr":6444075240,"@id":"Microsoft_Windows_Diagnosis_PCWLevels"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"NgcLocalAddDefaultUserCredential"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"NgcLocalAddDefaultUserCredential"}
 {"/rva":341632,"/size":208,"/vaddr":6442792576,"@id":"PathIsValidCharW"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"SKAllocValueW"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"SuspendSHNotify"}

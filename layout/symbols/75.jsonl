@@ -9,7 +9,7 @@
 {"/rva":1486056,"/size":0,"/vaddr":6443937000,"@id":"??_C@_0BC@OCKEEEGO@lineInitializeExA?$AA@"}
 {"/rva":1224344,"/size":0,"/vaddr":6443675288,"@id":"??_C@_0BD@JGJOBCIO@FindGadgetMessages?$AA@"}
 {"/rva":1594848,"/size":0,"/vaddr":6444045792,"@id":"??_C@_0BD@MALMINMM@WSCSetProviderInfo?$AA@"}
-{"/rva":879680,"/size":0,"/vaddr":6443330624,"@id":"??_C@_0BD@NGOJDPAH@UpdateDCOMSettings?$AA@"}
+{"/rva":879712,"/size":0,"/vaddr":6443330656,"@id":"??_C@_0BD@NGOJDPAH@UpdateDCOMSettings?$AA@"}
 {"/rva":1224768,"/size":0,"/vaddr":6443675712,"@id":"??_C@_0BD@OKOFMCFB@ClearTopmostVisual?$AA@"}
 {"/rva":985688,"/size":0,"/vaddr":6443436632,"@id":"??_C@_0BD@OMGHCPNL@AddRefActCtxWorker?$AA@"}
 {"/rva":1612504,"/size":0,"/vaddr":6444063448,"@id":"??_C@_0BE@FKJMGMF@RegisterTraceGuidsW?$AA@"}
@@ -57,12 +57,12 @@
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"EulaFreeBuffer"}
 {"/rva":337616,"/size":144,"/vaddr":6442788560,"@id":"GetNumberFormatW"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"IndexedDB_Spartan_DeleteAllDatabases"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateDXGISurfaceBuffer"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateTopology"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateDXGISurfaceBuffer"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateTopology"}
 {"/rva":70016,"/size":240,"/vaddr":6442520960,"@id":"OutputDebugStringW"}
 {"/rva":401472,"/size":144,"/vaddr":6442852416,"@id":"PerfCreateInstance"}
 {"/rva":794928,"/size":384,"/vaddr":6443245872,"@id":"SetTimeZoneInformation"}
-{"/rva":502592,"/size":0,"/vaddr":6442953536,"@id":"ShouldAllowNaturalTextMetrics"}
+{"/rva":502624,"/size":0,"/vaddr":6442953568,"@id":"ShouldAllowNaturalTextMetrics"}
 {"/rva":1061256,"/size":0,"/vaddr":6443512200,"@id":"UIA_IsLegacyIAccessiblePatternAvailablePropertyId"}
 {"/rva":451344,"/size":168,"/vaddr":6442902288,"@id":"UrlApplySchemeW"}
 {"/rva":23736,"/size":164,"/vaddr":6442474680,"@id":"_ExtractVersionResource16WByHandle"}

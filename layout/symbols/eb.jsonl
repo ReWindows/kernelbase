@@ -51,7 +51,7 @@
 {"/rva":419776,"/size":80,"/vaddr":6442870720,"@id":"BasepIsCurDirAllowedForPlainExeNames"}
 {"/rva":301452,"/size":260,"/vaddr":6442752396,"@id":"BuildRootKeyName"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"EfsClientCloseFileRaw"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"ElementFromGadget"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"ElementFromGadget"}
 {"/rva":272936,"/size":100,"/vaddr":6442723880,"@id":"EnumStateClear"}
 {"/rva":800848,"/size":140,"/vaddr":6443251792,"@id":"FindSymbolicLinkEntry"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"FveQueryDeviceEncryptionSupport"}
@@ -59,13 +59,13 @@
 {"/rva":490164,"/size":0,"/vaddr":6442941108,"@id":"IsDeactivateActCtxWorkerPresent"}
 {"/rva":489076,"/size":92,"/vaddr":6442940020,"@id":"IsGetTimeFormatWWorkerPresent"}
 {"/rva":235440,"/size":80,"/vaddr":6442686384,"@id":"LoadLibraryA"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateVideoMediaTypeFromVideoInfoHeader2"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateWMPMDEOpCenter"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateVideoMediaTypeFromVideoInfoHeader2"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateWMPMDEOpCenter"}
 {"/rva":370700,"/size":268,"/vaddr":6442821644,"@id":"OpenCombinedClassesRoot"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"RegisterPausedHostCallback"}
 {"/rva":1758358,"/size":0,"/vaddr":6444209302,"@id":"ReleaseMutexWhenCallbackReturns"}
-{"/rva":819808,"/size":48,"/vaddr":6443270752,"@id":"SHCreateStartModelOnSTA"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"SHGetRestriction"}
+{"/rva":819920,"/size":48,"/vaddr":6443270864,"@id":"SHCreateStartModelOnSTA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"SHGetRestriction"}
 {"/rva":1061580,"/size":0,"/vaddr":6443512524,"@id":"UIA_IsItalicAttributeId"}
 {"/rva":50112,"/size":208,"/vaddr":6442501056,"@id":"WriteConsoleInternal"}
 {"/rva":831808,"/size":0,"/vaddr":6443282752,"@id":"__imp_LdrAppxHandleIntegrityFailure"}

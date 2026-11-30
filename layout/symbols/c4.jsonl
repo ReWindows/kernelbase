@@ -47,13 +47,13 @@
 {"/rva":251196,"/size":292,"/vaddr":6442702140,"@id":"?ValidateType@SettingsTypeSystem@@SAJW4tag_STATE_VALUE_TYPE@@I@Z"}
 {"/rva":624288,"/size":196,"/vaddr":6443075232,"@id":"BaseMarkFileForDelete"}
 {"/rva":290176,"/size":1872,"/vaddr":6442741120,"@id":"CompareStringOrdinalCounted"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetRecipientInfoW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetRecipientInfoW"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"FmsMapLogicalFont"}
 {"/rva":746928,"/size":188,"/vaddr":6443197872,"@id":"GetApplicationUserModelIdFromToken"}
 {"/rva":399760,"/size":64,"/vaddr":6442850704,"@id":"GetProcessId"}
 {"/rva":488148,"/size":92,"/vaddr":6442939092,"@id":"IsBaseUpdateAppcompatCacheWorkerPresent"}
 {"/rva":497012,"/size":0,"/vaddr":6442947956,"@id":"IsBasepQueryAppCompatPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFFrameRateToAverageTimePerFrame"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFFrameRateToAverageTimePerFrame"}
 {"/rva":1603504,"/size":0,"/vaddr":6444054448,"@id":"NlsCurrencyData_buffer"}
 {"/rva":140080,"/size":192,"/vaddr":6442591024,"@id":"OpenGlobalizationUserSettingsKey"}
 {"/rva":17920,"/size":256,"/vaddr":6442468864,"@id":"PathCchRenameExtension"}

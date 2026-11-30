@@ -32,7 +32,7 @@
 {"/rva":1577336,"/size":0,"/vaddr":6444028280,"@id":"??_C@_0BL@BIGBBAIP@WinStationGetLoggedOnCount?$AA@"}
 {"/rva":1517136,"/size":0,"/vaddr":6443968080,"@id":"??_C@_0BL@KPNFDAFA@GetNextFgPolicyRefreshInfo?$AA@"}
 {"/rva":1571176,"/size":0,"/vaddr":6444022120,"@id":"??_C@_0BM@BPHHFGNF@AdvancedDocumentPropertiesW?$AA@"}
-{"/rva":879232,"/size":0,"/vaddr":6443330176,"@id":"??_C@_0BM@EEBJPIIL@InternalOleModalLoopBlockFn?$AA@"}
+{"/rva":879264,"/size":0,"/vaddr":6443330208,"@id":"??_C@_0BM@EEBJPIIL@InternalOleModalLoopBlockFn?$AA@"}
 {"/rva":903824,"/size":0,"/vaddr":6443354768,"@id":"??_C@_0BN@LNCPKJNI@GetCurrentInputMessageSource?$AA@"}
 {"/rva":984784,"/size":0,"/vaddr":6443435728,"@id":"??_C@_0CA@DFHPDDJH@QuirkIsEnabledForPackage3Worker?$AA@"}
 {"/rva":1320568,"/size":0,"/vaddr":6443771512,"@id":"??_C@_0CA@DHIDBKCH@MFCreateContentDecryptorContext?$AA@"}
@@ -65,15 +65,15 @@
 {"/rva":630312,"/size":536,"/vaddr":6443081256,"@id":"BasepWriteRestartState"}
 {"/rva":439760,"/size":360,"/vaddr":6442890704,"@id":"CreateFiberEx"}
 {"/rva":706096,"/size":48,"/vaddr":6443157040,"@id":"FillConsoleOutputAttribute"}
-{"/rva":816480,"/size":0,"/vaddr":6443267424,"@id":"FmsGetCurrentFilter"}
+{"/rva":818096,"/size":0,"/vaddr":6443269040,"@id":"FmsGetCurrentFilter"}
 {"/rva":778992,"/size":48,"/vaddr":6443229936,"@id":"FreeUserPhysicalPages"}
 {"/rva":793248,"/size":192,"/vaddr":6443244192,"@id":"GetClientDynamicTimeZoneInformation"}
 {"/rva":339844,"/size":332,"/vaddr":6442790788,"@id":"GetNumberFormatWorker"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"GetStartTilesScaleFactorForLauncherWindow"}
 {"/rva":14576,"/size":80,"/vaddr":6442465520,"@id":"GetStateVersion"}
 {"/rva":491796,"/size":0,"/vaddr":6442942740,"@id":"IsWaitForMachinePolicyForegroundProcessingInternalWorkerPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateTrackedSample"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"NgcUnlockDevice"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateTrackedSample"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"NgcUnlockDevice"}
 {"/rva":81040,"/size":224,"/vaddr":6442531984,"@id":"PathCchIsRoot"}
 {"/rva":399952,"/size":96,"/vaddr":6442850896,"@id":"PathGetArgsW"}
 {"/rva":444688,"/size":12,"/vaddr":6442895632,"@id":"PathIsRootW"}

@@ -64,7 +64,7 @@
 {"/rva":771360,"/size":384,"/vaddr":6443222304,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
 {"/rva":622416,"/size":160,"/vaddr":6443073360,"@id":"BaseCheckAppcompatCacheEx"}
 {"/rva":189832,"/size":228,"/vaddr":6442640776,"@id":"BasepCopyFileCallbackOld"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxEnumJobsExW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxEnumJobsExW"}
 {"/rva":315744,"/size":368,"/vaddr":6442766688,"@id":"FindModule"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"GUIDFromStringW"}
 {"/rva":332688,"/size":240,"/vaddr":6442783632,"@id":"GetVersionExW"}

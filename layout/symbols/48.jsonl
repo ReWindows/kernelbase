@@ -19,7 +19,7 @@
 {"/rva":1548032,"/size":0,"/vaddr":6443998976,"@id":"??_C@_0BD@LDCBIEIB@BrandingLoadString?$AA@"}
 {"/rva":875272,"/size":0,"/vaddr":6443326216,"@id":"??_C@_0BE@CGBKEEHH@CoGetCurrentProcess?$AA@"}
 {"/rva":1328072,"/size":0,"/vaddr":6443779016,"@id":"??_C@_0BE@CGNFBPPK@MprAdminMIBEntrySet?$AA@"}
-{"/rva":881640,"/size":0,"/vaddr":6443332584,"@id":"??_C@_0BE@GMKEEAHJ@CoPushServiceDomain?$AA@"}
+{"/rva":881672,"/size":0,"/vaddr":6443332616,"@id":"??_C@_0BE@GMKEEAHJ@CoPushServiceDomain?$AA@"}
 {"/rva":1323600,"/size":0,"/vaddr":6443774544,"@id":"??_C@_0BE@KDFIAENA@WNetGetConnection3W?$AA@"}
 {"/rva":961984,"/size":0,"/vaddr":6443412928,"@id":"??_C@_0BF@HCBBIMLN@RmAcquireResourceSet?$AA@"}
 {"/rva":1536296,"/size":0,"/vaddr":6443987240,"@id":"??_C@_0BF@PHPJLDHF@WsWriteQualifiedName?$AA@"}
@@ -76,9 +76,9 @@
 {"/rva":77892,"/size":180,"/vaddr":6442528836,"@id":"?baseAccept@URL_STRING@@IEAAXG@Z"}
 {"/rva":30116,"/size":496,"/vaddr":6442481060,"@id":"ConsoleAllocate"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"DpElReleaseObjects"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetPageData"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateDXSurfaceBuffer"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateMediaBufferFromMediaType"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetPageData"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateDXSurfaceBuffer"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateMediaBufferFromMediaType"}
 {"/rva":658896,"/size":464,"/vaddr":6443109840,"@id":"NlsSetSingleOverride"}
 {"/rva":98768,"/size":208,"/vaddr":6442549712,"@id":"NlsStrLenW"}
 {"/rva":400784,"/size":160,"/vaddr":6442851728,"@id":"PcwAddQueryItem"}
@@ -126,4 +126,4 @@
 {"/rva":494720,"/size":0,"/vaddr":6442945664,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorGetAlsData"}
 {"/rva":495904,"/size":0,"/vaddr":6442946848,"@id":"ext_ms_win_shell_directory_l1_1_0_SHChangeNotify"}
 {"/rva":495040,"/size":0,"/vaddr":6442945984,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SHCreateShellFolderView"}
-{"/rva":501632,"/size":16,"/vaddr":6442952576,"@id":"iCryptIdentifyProtection"}
+{"/rva":501632,"/size":32,"/vaddr":6442952576,"@id":"iCryptIdentifyProtection"}

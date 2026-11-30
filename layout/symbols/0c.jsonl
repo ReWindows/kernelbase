@@ -58,7 +58,7 @@
 {"/rva":846272,"/size":0,"/vaddr":6443297216,"@id":"??_C@_1BC@HIBBLOLI@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?$AA@"}
 {"/rva":850152,"/size":0,"/vaddr":6443301096,"@id":"??_C@_1BO@FFPNCKK@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?$AA@"}
 {"/rva":1641520,"/size":0,"/vaddr":6444092464,"@id":"??_C@_1GG@FMMOKAKO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
-{"/rva":815552,"/size":0,"/vaddr":6443266496,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
+{"/rva":815616,"/size":0,"/vaddr":6443266560,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
 {"/rva":226068,"/size":1180,"/vaddr":6442677012,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"?NdrProxyForwardingFunction9@@YAXXZ"}
 {"/rva":297732,"/size":156,"/vaddr":6442748676,"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"}
@@ -66,14 +66,14 @@
 {"/rva":83744,"/size":608,"/vaddr":6442534688,"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/rva":1627792,"/size":0,"/vaddr":6444078736,"@id":"AppModelPackageStatusUpdateFailed"}
 {"/rva":1732996,"/size":0,"/vaddr":6444183940,"@id":"CloseThreadpool"}
-{"/rva":815616,"/size":32,"/vaddr":6443266560,"@id":"CreateTouchTooltip"}
+{"/rva":815680,"/size":32,"/vaddr":6443266624,"@id":"CreateTouchTooltip"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"FreeEapAuthPacket"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateSocketListener"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MoDeleteMediaType"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateSocketListener"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MoDeleteMediaType"}
 {"/rva":475296,"/size":328,"/vaddr":6442926240,"@id":"PerfpEnumerateInstances"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"RegGetMachinePolicyNew"}
 {"/rva":149104,"/size":648,"/vaddr":6442600048,"@id":"RegQueryInfoKeyW"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"RtwqRegisterPlatformWithMMCSS"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"RtwqRegisterPlatformWithMMCSS"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"TbQueryEventData"}
 {"/rva":1061380,"/size":0,"/vaddr":6443512324,"@id":"UIA_StylesStyleNamePropertyId"}
 {"/rva":408672,"/size":528,"/vaddr":6442859616,"@id":"UpdateProcThreadAttribute"}

@@ -69,13 +69,13 @@
 {"/rva":857248,"/size":0,"/vaddr":6443308192,"@id":"BuiltinDomainSids"}
 {"/rva":277744,"/size":360,"/vaddr":6442728688,"@id":"EnumStateChooseNext"}
 {"/rva":1737281,"/size":0,"/vaddr":6444188225,"@id":"EventWrite"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetSecurity"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetServerActivity"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetSecurity"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetServerActivity"}
 {"/rva":303872,"/size":304,"/vaddr":6442754816,"@id":"FindNextFileA"}
 {"/rva":355200,"/size":192,"/vaddr":6442806144,"@id":"GetAppContainerNamedObjectPath"}
 {"/rva":734432,"/size":0,"/vaddr":6443185376,"@id":"InitializeProcessForWsWatch"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"IpcGetKeyProperty"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFTRegister"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFTRegister"}
 {"/rva":24416,"/size":128,"/vaddr":6442475360,"@id":"PathIsSameRootW"}
 {"/rva":306768,"/size":368,"/vaddr":6442757712,"@id":"SetFilePointer"}
 {"/rva":1061412,"/size":0,"/vaddr":6443512356,"@id":"UIA_SpreadsheetItemFormulaPropertyId"}
@@ -129,4 +129,4 @@
 {"/rva":494784,"/size":0,"/vaddr":6442945728,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetThemeTimingFunction"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtCreateRenderContext"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_wwaext_module_l1_1_0_GetExtensionWebMultiThreadedModuleFactory"}
-{"/rva":1804120,"/size":0,"/vaddr":6444255064,"@id":"g_RegKrnGlobalState"}
+{"/rva":1804088,"/size":0,"/vaddr":6444255032,"@id":"g_RegKrnGlobalState"}

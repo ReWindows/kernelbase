@@ -109,6 +109,6 @@
 {"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUITerminate"}
 {"/rva":495104,"/size":0,"/vaddr":6442946048,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanAuthChallenge"}
 {"/rva":855544,"/size":0,"/vaddr":6443306488,"@id":"g_DllMap"}
-{"/rva":1805440,"/size":0,"/vaddr":6444256384,"@id":"g_ProcessAppKeyEvent"}
-{"/rva":1801088,"/size":0,"/vaddr":6444252032,"@id":"g_pSortVersionDlls"}
+{"/rva":1805408,"/size":0,"/vaddr":6444256352,"@id":"g_ProcessAppKeyEvent"}
+{"/rva":1801056,"/size":0,"/vaddr":6444252000,"@id":"g_pSortVersionDlls"}
 {"/rva":1706152,"/size":0,"/vaddr":6444157096,"@id":"ext-ms-win-kernel32-windowserrorreporting-l1-1-1_NULL_THUNK_DATA_DLN"}

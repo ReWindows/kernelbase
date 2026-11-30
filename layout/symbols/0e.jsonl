@@ -61,7 +61,7 @@
 {"/rva":655132,"/size":596,"/vaddr":6443106076,"@id":"CheckRestrictedLocaleList"}
 {"/rva":450672,"/size":0,"/vaddr":6442901616,"@id":"DpmStreamClose"}
 {"/rva":75040,"/size":20,"/vaddr":6442525984,"@id":"GetLastError"}
-{"/rva":1803660,"/size":0,"/vaddr":6444254604,"@id":"IsNlsProcessInitialized"}
+{"/rva":1803628,"/size":0,"/vaddr":6444254572,"@id":"IsNlsProcessInitialized"}
 {"/rva":711248,"/size":144,"/vaddr":6443162192,"@id":"PathAddExtensionW"}
 {"/rva":456000,"/size":96,"/vaddr":6442906944,"@id":"PerfpCompareInstances"}
 {"/rva":480008,"/size":200,"/vaddr":6442930952,"@id":"PerfpFreeQuery"}

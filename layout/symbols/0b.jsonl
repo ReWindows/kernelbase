@@ -22,7 +22,7 @@
 {"/rva":1239200,"/size":0,"/vaddr":6443690144,"@id":"??_C@_0BG@EGGKOIBA@JetGetTableIndexInfoA?$AA@"}
 {"/rva":1541912,"/size":0,"/vaddr":6443992856,"@id":"??_C@_0BG@IKGMDILD@WerpValidateReportKey?$AA@"}
 {"/rva":1213920,"/size":0,"/vaddr":6443664864,"@id":"??_C@_0BH@GJLFNEBM@CryptUnprotectDataNoUI?$AA@"}
-{"/rva":878888,"/size":0,"/vaddr":6443329832,"@id":"??_C@_0BH@HKKGBMNL@InternalIrotGetObject3?$AA@"}
+{"/rva":878920,"/size":0,"/vaddr":6443329864,"@id":"??_C@_0BH@HKKGBMNL@InternalIrotGetObject3?$AA@"}
 {"/rva":955712,"/size":0,"/vaddr":6443406656,"@id":"??_C@_0BH@LDALEGDL@ResUtilEnumResourcesEx?$AA@"}
 {"/rva":1601288,"/size":0,"/vaddr":6444052232,"@id":"??_C@_0BJ@GEIDLLMG@WTSEnumerateProcessesExW?$AA@"}
 {"/rva":1550840,"/size":0,"/vaddr":6444001784,"@id":"??_C@_0BJ@HGMDNJGD@WinHttpSetStatusCallback?$AA@"}
@@ -70,7 +70,7 @@
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"MayQSForward"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"RegisterXControls"}
 {"/rva":214292,"/size":140,"/vaddr":6442665236,"@id":"RtlStringCbCopyNW"}
-{"/rva":501840,"/size":0,"/vaddr":6442952784,"@id":"SHCreateDefaultStartLayoutManager"}
+{"/rva":501824,"/size":0,"/vaddr":6442952768,"@id":"SHCreateDefaultStartLayoutManager"}
 {"/rva":1061180,"/size":0,"/vaddr":6443512124,"@id":"UIA_MultipleViewCurrentViewPropertyId"}
 {"/rva":1060664,"/size":0,"/vaddr":6443511608,"@id":"UIA_SelectionItemPatternId"}
 {"/rva":824800,"/size":0,"/vaddr":6443275744,"@id":"WTSSetListenerSecurityW"}

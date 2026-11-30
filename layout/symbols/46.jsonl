@@ -49,7 +49,7 @@
 {"/rva":1328328,"/size":0,"/vaddr":6443779272,"@id":"??_C@_0CC@GCNKAIO@MprAdminInterfaceTransportSetInf@"}
 {"/rva":1341160,"/size":0,"/vaddr":6443792104,"@id":"??_C@_0CC@KHHOLGGO@SslGetCipherSuitePRFHashAlgorith@"}
 {"/rva":1576120,"/size":0,"/vaddr":6444027064,"@id":"??_C@_0CF@DJDPNDO@WinStationRedirectLogonBeginPain@"}
-{"/rva":882416,"/size":0,"/vaddr":6443333360,"@id":"??_C@_0CF@NBHEOAJI@InternalCoRegisterDisconnectCall@"}
+{"/rva":882448,"/size":0,"/vaddr":6443333392,"@id":"??_C@_0CF@NBHEOAJI@InternalCoRegisterDisconnectCall@"}
 {"/rva":1349032,"/size":0,"/vaddr":6443799976,"@id":"??_C@_0CI@GIAAOJAK@ShutdownNotificationControllerCo@"}
 {"/rva":989896,"/size":0,"/vaddr":6443440840,"@id":"??_C@_0CI@GLEDCNCF@MFTEPalRegisterForResourceNotifi@"}
 {"/rva":1137048,"/size":0,"/vaddr":6443587992,"@id":"??_C@_0CK@CEHEMGHA@ext?9ms?9win?9kernel32?9sidebyside?9l@"}
@@ -73,7 +73,7 @@
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"BiRtEnumerateBrokeredEvents"}
 {"/rva":451776,"/size":48,"/vaddr":6442902720,"@id":"DsUnBindW"}
 {"/rva":802608,"/size":332,"/vaddr":6443253552,"@id":"EnumSystemFirmwareTables"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxRegisterRoutingExtensionW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxRegisterRoutingExtensionW"}
 {"/rva":807024,"/size":704,"/vaddr":6443257968,"@id":"GetVolumeInformationA"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"HACCEL_UserFree64"}
 {"/rva":678204,"/size":464,"/vaddr":6443129148,"@id":"IgnoreCharacters"}
@@ -123,4 +123,4 @@
 {"/rva":495280,"/size":0,"/vaddr":6442946224,"@id":"ext_ms_win_smbshare_sscore_l1_1_0_SsCoreExtMiOperationOptionsDelete"}
 {"/rva":494784,"/size":0,"/vaddr":6442945728,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetThemeTimingFunction"}
 {"/rva":495104,"/size":0,"/vaddr":6442946048,"@id":"ext_ms_win_wlan_scard_l1_1_0_SCardDisconnect"}
-{"/rva":1804016,"/size":0,"/vaddr":6444254960,"@id":"gTblPtrsLock"}
+{"/rva":1803984,"/size":0,"/vaddr":6444254928,"@id":"gTblPtrsLock"}

@@ -60,8 +60,8 @@
 {"/rva":10896,"/size":128,"/vaddr":6442461840,"@id":"?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z"}
 {"/rva":294360,"/size":268,"/vaddr":6442745304,"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"}
 {"/rva":752240,"/size":112,"/vaddr":6443203184,"@id":"AppXLookupDisplayName"}
-{"/rva":1797744,"/size":0,"/vaddr":6444248688,"@id":"BaseStaticServerData"}
-{"/rva":502592,"/size":0,"/vaddr":6442953536,"@id":"CoInternetGetBrowserUserAgentMode"}
+{"/rva":1797712,"/size":0,"/vaddr":6444248656,"@id":"BaseStaticServerData"}
+{"/rva":502624,"/size":0,"/vaddr":6442953568,"@id":"CoInternetGetBrowserUserAgentMode"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"DSGetSharedFileName"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"DpmStreamUpdate"}
 {"/rva":1641128,"/size":0,"/vaddr":6444092072,"@id":"InstanceCloseFail"}

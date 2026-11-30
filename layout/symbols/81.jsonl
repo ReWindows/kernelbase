@@ -60,8 +60,8 @@
 {"/rva":740496,"/size":252,"/vaddr":6443191440,"@id":"?WalkSettings@WalkStructuredState@@CAJPEAXAEBU_FILETIME@@11@Z"}
 {"/rva":360776,"/size":232,"/vaddr":6442811720,"@id":"BasepAllocateActivationContextActivationBlock"}
 {"/rva":28184,"/size":304,"/vaddr":6442479128,"@id":"BasepCreateLowBoxSymbolicLinks"}
-{"/rva":502592,"/size":0,"/vaddr":6442953536,"@id":"CleanBrowserEmulationCache"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetConfigWizardUsed"}
+{"/rva":502624,"/size":0,"/vaddr":6442953568,"@id":"CleanBrowserEmulationCache"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetConfigWizardUsed"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"FmsResetEnumerator"}
 {"/rva":669816,"/size":76,"/vaddr":6443120760,"@id":"GetAsciiDigit"}
 {"/rva":52496,"/size":160,"/vaddr":6442503440,"@id":"GetLocaleFileInfo"}
@@ -70,9 +70,9 @@
 {"/rva":412960,"/size":64,"/vaddr":6442863904,"@id":"GetUserPreferredUILanguages"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"IpcCloseHandle"}
 {"/rva":491796,"/size":0,"/vaddr":6442942740,"@id":"IsLeaveCriticalPolicySectionInternalWorkerPresent"}
-{"/rva":815712,"/size":32,"/vaddr":6443266656,"@id":"IsPalette"}
+{"/rva":815744,"/size":32,"/vaddr":6443266688,"@id":"IsPalette"}
 {"/rva":349776,"/size":48,"/vaddr":6442800720,"@id":"IsValidSid"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateContentProtectionDevice"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateContentProtectionDevice"}
 {"/rva":690016,"/size":284,"/vaddr":6443140960,"@id":"NotifyRedirectedStringChange"}
 {"/rva":769644,"/size":48,"/vaddr":6443220588,"@id":"PerfpGetStringSize"}
 {"/rva":223408,"/size":448,"/vaddr":6442674352,"@id":"SearchPathW"}

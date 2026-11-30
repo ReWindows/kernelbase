@@ -49,9 +49,9 @@
 {"/rva":299624,"/size":48,"/vaddr":6442750568,"@id":"?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z"}
 {"/rva":420480,"/size":464,"/vaddr":6442871424,"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z"}
 {"/rva":282456,"/size":48,"/vaddr":6442733400,"@id":"EnumSubtreeStateClear"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetReceiptsConfigurationA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetReceiptsConfigurationA"}
 {"/rva":440480,"/size":208,"/vaddr":6442891424,"@id":"GetOsSafeBootMode"}
-{"/rva":824144,"/size":560,"/vaddr":6443275088,"@id":"GetPreferredFont"}
+{"/rva":824144,"/size":624,"/vaddr":6443275088,"@id":"GetPreferredFont"}
 {"/rva":799360,"/size":160,"/vaddr":6443250304,"@id":"GetProcessInformation"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"MatchExactGetIDsOfNames"}
 {"/rva":434192,"/size":240,"/vaddr":6442885136,"@id":"ObjectOpenAuditAlarmW"}
@@ -61,9 +61,9 @@
 {"/rva":1790576,"/size":0,"/vaddr":6444241520,"@id":"PCW_EVENT_PROVIDER_Context"}
 {"/rva":82960,"/size":112,"/vaddr":6442533904,"@id":"PathIsUNCEx"}
 {"/rva":328372,"/size":232,"/vaddr":6442779316,"@id":"QueryValueInternalW"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"SHGetMenuFromID"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"SHGetMenuFromID"}
 {"/rva":501776,"/size":16,"/vaddr":6442952720,"@id":"SHWaitForThreadWithWakeMask"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"SetEnhMetaFileBits"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"SetEnhMetaFileBits"}
 {"/rva":423184,"/size":160,"/vaddr":6442874128,"@id":"SetNamedPipeHandleState"}
 {"/rva":783344,"/size":80,"/vaddr":6443234288,"@id":"SetThreadIdealProcessorEx"}
 {"/rva":430292,"/size":108,"/vaddr":6442881236,"@id":"ValStateSetPhysicalIndexFromLogical"}
@@ -107,6 +107,6 @@
 {"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"ext_ms_win_usp10_l1_1_0_ScriptBreak"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_usp10_l1_1_0_ScriptString_pLogAttr"}
 {"/rva":495104,"/size":0,"/vaddr":6442946048,"@id":"ext_ms_win_wwan_wwapi_l1_1_0_WwanOpenHandle"}
-{"/rva":1805376,"/size":0,"/vaddr":6444256320,"@id":"hExtendedLocaleKey"}
+{"/rva":1805344,"/size":0,"/vaddr":6444256288,"@id":"hExtendedLocaleKey"}
 {"/rva":1793936,"/size":0,"/vaddr":6444244880,"@id":"pfnUnicodeStringToEightBitString"}
 {"/rva":1092520,"/size":0,"/vaddr":6443543464,"@id":"sMonDecimalSep"}

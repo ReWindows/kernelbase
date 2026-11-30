@@ -63,9 +63,9 @@
 {"/rva":1074784,"/size":0,"/vaddr":6443525728,"@id":"APPMODELSTATE_COMMIT_ATOM_START"}
 {"/rva":1627616,"/size":0,"/vaddr":6444078560,"@id":"AppModelProcessStartFailureCheckpointIsAppContainer"}
 {"/rva":147104,"/size":160,"/vaddr":6442598048,"@id":"BasepInitializeFindFileHandle"}
-{"/rva":1799016,"/size":0,"/vaddr":6444249960,"@id":"ConsoleIsConsoleApplication"}
+{"/rva":1798984,"/size":0,"/vaddr":6444249928,"@id":"ConsoleIsConsoleApplication"}
 {"/rva":680932,"/size":60,"/vaddr":6443131876,"@id":"DestroyCPHashNode"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"DeviceLockSetPin"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"DeviceLockSetPin"}
 {"/rva":67528,"/size":504,"/vaddr":6442518472,"@id":"FindTimeZoneCache"}
 {"/rva":356032,"/size":48,"/vaddr":6442806976,"@id":"GetCurrentActCtx"}
 {"/rva":314704,"/size":0,"/vaddr":6442765648,"@id":"GetModuleBaseNameW"}
@@ -75,7 +75,7 @@
 {"/rva":327424,"/size":160,"/vaddr":6442778368,"@id":"PathFindFileNameW"}
 {"/rva":140752,"/size":36,"/vaddr":6442591696,"@id":"RegOpenKeyExA"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"RegSetSrcAcceptConnections"}
-{"/rva":501840,"/size":0,"/vaddr":6442952784,"@id":"SHAnsiToUnicodeCPAlloc"}
+{"/rva":501824,"/size":0,"/vaddr":6442952768,"@id":"SHAnsiToUnicodeCPAlloc"}
 {"/rva":1061612,"/size":0,"/vaddr":6443512556,"@id":"UIA_OutlineStylesAttributeId"}
 {"/rva":1860880,"/size":0,"/vaddr":6444311824,"@id":"__imp_BasepQueryAppCompat"}
 {"/rva":828712,"/size":0,"/vaddr":6443279656,"@id":"__imp_CsrClientCallServer"}

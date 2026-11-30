@@ -23,7 +23,7 @@
 {"/rva":1438776,"/size":0,"/vaddr":6443889720,"@id":"??_C@_0BI@JDHMKNOB@SampCreateAliasInDomain?$AA@"}
 {"/rva":1278440,"/size":0,"/vaddr":6443729384,"@id":"??_C@_0BI@KGANNCJO@GdipGetImagePaletteSize?$AA@"}
 {"/rva":1376224,"/size":0,"/vaddr":6443827168,"@id":"??_C@_0BI@KLMHOMKJ@CoCheckElevationEnabled?$AA@"}
-{"/rva":879512,"/size":0,"/vaddr":6443330456,"@id":"??_C@_0BI@OCBCOIBD@InternalUnmarshalObjRef?$AA@"}
+{"/rva":879544,"/size":0,"/vaddr":6443330488,"@id":"??_C@_0BI@OCBCOIBD@InternalUnmarshalObjRef?$AA@"}
 {"/rva":1612112,"/size":0,"/vaddr":6444063056,"@id":"??_C@_0BJ@CBOPBNKK@SaferiCompareTokenLevels?$AA@"}
 {"/rva":1062008,"/size":0,"/vaddr":6443512952,"@id":"??_C@_0BJ@FGKMOIJJ@InitializeNarratorInproc?$AA@"}
 {"/rva":1195384,"/size":0,"/vaddr":6443646328,"@id":"??_C@_0BK@LHMHIMNN@I_CryptNetGetConnectivity?$AA@"}
@@ -78,13 +78,13 @@
 {"/rva":419856,"/size":32,"/vaddr":6442870800,"@id":"GetCurrentDirectoryW"}
 {"/rva":311376,"/size":32,"/vaddr":6442762320,"@id":"GetProcessHeap"}
 {"/rva":22240,"/size":160,"/vaddr":6442473184,"@id":"GetSystemAppDataFolder"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"IsRegistrationAvailable"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"IsRegistrationAvailable"}
 {"/rva":731760,"/size":0,"/vaddr":6443182704,"@id":"K32QueryWorkingSet"}
 {"/rva":654400,"/size":732,"/vaddr":6443105344,"@id":"LCMapStringA"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateStreamOnMFByteStreamEx"}
-{"/rva":824768,"/size":0,"/vaddr":6443275712,"@id":"MFCreateVideoPresenter"}
-{"/rva":501824,"/size":0,"/vaddr":6442952768,"@id":"PSPropertyBag_ReadUnknown"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"PathMakePrettyW"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateStreamOnMFByteStreamEx"}
+{"/rva":816224,"/size":0,"/vaddr":6443267168,"@id":"MFCreateVideoPresenter"}
+{"/rva":501808,"/size":0,"/vaddr":6442952752,"@id":"PSPropertyBag_ReadUnknown"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"PathMakePrettyW"}
 {"/rva":780816,"/size":48,"/vaddr":6443231760,"@id":"VirtualAllocFromApp"}
 {"/rva":250784,"/size":208,"/vaddr":6442701728,"@id":"WriteStateAtomValue"}
 {"/rva":831792,"/size":0,"/vaddr":6443282736,"@id":"__imp_RtlGetAppContainerNamedObjectPath"}

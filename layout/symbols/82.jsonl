@@ -61,13 +61,13 @@
 {"/rva":1629720,"/size":0,"/vaddr":6444080664,"@id":"??_C@_1BM@BJIIIMHC@?$AAs?$AAN?$AAe?$AAg?$AAa?$AAt?$AAi?$AAv?$AAe?$AAS?$AAi?$AAg?$AAn?$AA?$AA@"}
 {"/rva":846512,"/size":0,"/vaddr":6443297456,"@id":"??_C@_1GG@KMAKALDL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":257020,"/size":340,"/vaddr":6442707964,"@id":"?Open@DependencyMiniRepository@ARI@@YAJPEBGPEA_KPEAPEAX2@Z"}
-{"/rva":1803512,"/size":0,"/vaddr":6444254456,"@id":"BaseUsePrivateNamespaces"}
+{"/rva":1803480,"/size":0,"/vaddr":6444254424,"@id":"BaseUsePrivateNamespaces"}
 {"/rva":431536,"/size":168,"/vaddr":6442882480,"@id":"ClosePrivateNamespace"}
 {"/rva":427456,"/size":128,"/vaddr":6442878400,"@id":"GetHandleInformation"}
 {"/rva":432304,"/size":48,"/vaddr":6442883248,"@id":"InitOnceComplete"}
 {"/rva":698200,"/size":88,"/vaddr":6443149144,"@id":"IsValidGroupingString"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateASFSplitter"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFLockSharedWorkQueue"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateASFSplitter"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFLockSharedWorkQueue"}
 {"/rva":349520,"/size":104,"/vaddr":6442800464,"@id":"PathGetDriveNumberW"}
 {"/rva":779888,"/size":352,"/vaddr":6443230832,"@id":"ProcessVirtualMemory"}
 {"/rva":414528,"/size":48,"/vaddr":6442865472,"@id":"QueueUserWorkItem"}

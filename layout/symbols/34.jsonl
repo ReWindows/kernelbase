@@ -64,8 +64,8 @@
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"ClearImageCacheData"}
 {"/rva":772688,"/size":64,"/vaddr":6443223632,"@id":"ConvertToAutoInheritPrivateObjectSecurity"}
 {"/rva":394524,"/size":116,"/vaddr":6442845468,"@id":"CopyOffloadFreeContext"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"EdpAuditLogDataCopied"}
-{"/rva":816304,"/size":0,"/vaddr":6443267248,"@id":"FmsGetBestMatchInFamily"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"EdpAuditLogDataCopied"}
+{"/rva":816432,"/size":0,"/vaddr":6443267376,"@id":"FmsGetBestMatchInFamily"}
 {"/rva":53448,"/size":108,"/vaddr":6442504392,"@id":"GetWindowsLocaleData"}
 {"/rva":457472,"/size":32,"/vaddr":6442908416,"@id":"HeapUnlock"}
 {"/rva":652864,"/size":336,"/vaddr":6443103808,"@id":"InternetTimeFromSystemTimeA"}
@@ -74,7 +74,7 @@
 {"/rva":642768,"/size":64,"/vaddr":6443093712,"@id":"QuirkGetData2"}
 {"/rva":132944,"/size":48,"/vaddr":6442583888,"@id":"RegOpenKeyExW"}
 {"/rva":482144,"/size":80,"/vaddr":6442933088,"@id":"SetProcessAffinityUpdateMode"}
-{"/rva":819712,"/size":96,"/vaddr":6443270656,"@id":"SettingSync_GetLocalBackupPath"}
+{"/rva":819824,"/size":96,"/vaddr":6443270768,"@id":"SettingSync_GetLocalBackupPath"}
 {"/rva":1061072,"/size":0,"/vaddr":6443512016,"@id":"UIA_IsWindowPatternAvailablePropertyId"}
 {"/rva":1061084,"/size":0,"/vaddr":6443512028,"@id":"UIA_RangeValueValuePropertyId"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"WSDCompareEndpoints"}

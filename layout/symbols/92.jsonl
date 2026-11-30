@@ -5,7 +5,7 @@
 {"/rva":1232376,"/size":0,"/vaddr":6443683320,"@id":"??_C@_0BB@JGDBFGBF@IEShowTaskDialog?$AA@"}
 {"/rva":1506144,"/size":0,"/vaddr":6443957088,"@id":"??_C@_0BB@KBABLBCC@SetClipboardData?$AA@"}
 {"/rva":1214352,"/size":0,"/vaddr":6443665296,"@id":"??_C@_0BB@KMCLEAHA@DrtUnregisterKey?$AA@"}
-{"/rva":879640,"/size":0,"/vaddr":6443330584,"@id":"??_C@_0BB@OBBJKAIO@ReleaseFuncDescs?$AA@"}
+{"/rva":879672,"/size":0,"/vaddr":6443330616,"@id":"??_C@_0BB@OBBJKAIO@ReleaseFuncDescs?$AA@"}
 {"/rva":1421192,"/size":0,"/vaddr":6443872136,"@id":"??_C@_0BC@EBBEPKML@RpcBindingCreateW?$AA@"}
 {"/rva":1547584,"/size":0,"/vaddr":6443998528,"@id":"??_C@_0BD@HBNAOLNO@WinBioCloseSession?$AA@"}
 {"/rva":1220304,"/size":0,"/vaddr":6443671248,"@id":"??_C@_0BD@MLNPBOHO@UnicodeToMultiByte?$AA@"}
@@ -64,14 +64,14 @@
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"GetImmersiveColorNamedTypeByIndex"}
 {"/rva":395984,"/size":0,"/vaddr":6442846928,"@id":"GetVersionExW_Win8"}
 {"/rva":490996,"/size":84,"/vaddr":6442941940,"@id":"IsWerpNotifyUseStringResourceWorkerPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateTranscodeTopology"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"NgcGetKeyImplType"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateTranscodeTopology"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"NgcGetKeyImplType"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"ScaleRelativePixelsForDevice"}
 {"/rva":413616,"/size":400,"/vaddr":6442864560,"@id":"SetFileAttributesW"}
 {"/rva":441872,"/size":80,"/vaddr":6442892816,"@id":"UnsubscribeStateChangeNotification"}
 {"/rva":21024,"/size":192,"/vaddr":6442471968,"@id":"UpdatePackageStatus"}
 {"/rva":709648,"/size":48,"/vaddr":6443160592,"@id":"WriteConsoleA"}
-{"/rva":1805616,"/size":0,"/vaddr":6444256560,"@id":"__@@_PchSym_@00@yzhvUzkknlwvoUifmgrnvUhixUzkrUlyquivUznwGEUkivxlnkOlyq@AppModelRuntime"}
+{"/rva":1805552,"/size":0,"/vaddr":6444256496,"@id":"__@@_PchSym_@00@yzhvUzkknlwvoUifmgrnvUhixUzkrUlyquivUznwGEUkivxlnkOlyq@AppModelRuntime"}
 {"/rva":1797040,"/size":0,"/vaddr":6444247984,"@id":"__hmod__ext_ms_win_kernel32_file_l1_1_0_dll"}
 {"/rva":830696,"/size":0,"/vaddr":6443281640,"@id":"__imp_RtlGetProductInfo"}
 {"/rva":493088,"/size":32,"/vaddr":6442944032,"@id":"__imp_load_DsGetDomainControllerInfoWWorker"}

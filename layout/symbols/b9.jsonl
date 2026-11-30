@@ -64,10 +64,10 @@
 {"/rva":1628112,"/size":0,"/vaddr":6444079056,"@id":"AppModelProcessStartFailureCheckpointLoadPackageRuntimeInformation"}
 {"/rva":69784,"/size":56,"/vaddr":6442520728,"@id":"BasepMapModuleHandle"}
 {"/rva":415872,"/size":48,"/vaddr":6442866816,"@id":"CreateThreadpoolWait"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxEnumRoutingMethodsW"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetLoggingCategoriesW"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetPortExA"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxSetLoggingCategoriesA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxEnumRoutingMethodsW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetLoggingCategoriesW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetPortExA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxSetLoggingCategoriesA"}
 {"/rva":814624,"/size":0,"/vaddr":6443265568,"@id":"GetSimpleTableDispenser"}
 {"/rva":112828,"/size":44,"/vaddr":6442563772,"@id":"GetSystemLocaleHashNode"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"IndexedDB_BrowserQuota_DeleteWebsiteDatabases"}
@@ -84,7 +84,7 @@
 {"/rva":1061056,"/size":0,"/vaddr":6443512000,"@id":"UIA_IsTextPatternAvailablePropertyId"}
 {"/rva":1061120,"/size":0,"/vaddr":6443512064,"@id":"UIA_ScrollVerticalViewSizePropertyId"}
 {"/rva":1061208,"/size":0,"/vaddr":6443512152,"@id":"UIA_WindowIsTopmostPropertyId"}
-{"/rva":1798272,"/size":0,"/vaddr":6444249216,"@id":"_CrtLock_Exit"}
+{"/rva":1798240,"/size":0,"/vaddr":6444249184,"@id":"_CrtLock_Exit"}
 {"/rva":1624304,"/size":0,"/vaddr":6444075248,"@id":"_GUID_00000000_0000_0000_0000_000000000000"}
 {"/rva":1860528,"/size":0,"/vaddr":6444311472,"@id":"__imp_QueryActCtxSettingsWWorker"}
 {"/rva":831552,"/size":0,"/vaddr":6443282496,"@id":"__imp_RtlCreateTimer"}

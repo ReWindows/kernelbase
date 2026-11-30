@@ -63,12 +63,12 @@
 {"/rva":475024,"/size":96,"/vaddr":6442925968,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"DSRemoveSharingToken"}
 {"/rva":732432,"/size":0,"/vaddr":6443183376,"@id":"EnumPageFilesW"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetExtensionDataA"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetJobExW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetExtensionDataA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetJobExW"}
 {"/rva":793440,"/size":208,"/vaddr":6443244384,"@id":"GetClientTimeZoneInformation"}
 {"/rva":385312,"/size":144,"/vaddr":6442836256,"@id":"GetDateFormatEx"}
 {"/rva":68032,"/size":44,"/vaddr":6442518976,"@id":"GetUserDefaultUILanguage"}
-{"/rva":1798864,"/size":0,"/vaddr":6444249808,"@id":"HandlerListLength"}
+{"/rva":1798832,"/size":0,"/vaddr":6444249776,"@id":"HandlerListLength"}
 {"/rva":491796,"/size":0,"/vaddr":6442942740,"@id":"IsRefreshPolicyExInternalWorkerPresent"}
 {"/rva":1750172,"/size":0,"/vaddr":6444201116,"@id":"LeaveCriticalSection"}
 {"/rva":69472,"/size":312,"/vaddr":6442520416,"@id":"LoadStringBaseExW"}

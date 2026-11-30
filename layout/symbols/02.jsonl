@@ -60,7 +60,7 @@
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"?ComSvcsExceptionFilter@@YAKPEAU_EXCEPTION_POINTERS@@PEBG1@Z"}
 {"/rva":644224,"/size":304,"/vaddr":6443095168,"@id":"?EscapeSpaces@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"?feclient_EfsClientDuplicateEncryptionInfo@@YAKPEBG0KKPEAU_SECURITY_ATTRIBUTES@@@Z"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"ARGBColorFromEnumI"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"ARGBColorFromEnumI"}
 {"/rva":1628064,"/size":0,"/vaddr":6444079008,"@id":"AppModelProcessStartFailureCheckpointPackageStatusCheckUser"}
 {"/rva":473024,"/size":48,"/vaddr":6442923968,"@id":"BaseInitAppcompatCacheSupport"}
 {"/rva":781008,"/size":48,"/vaddr":6443231952,"@id":"BasepAnsiStringToUnicodeSize"}
@@ -70,11 +70,11 @@
 {"/rva":782784,"/size":64,"/vaddr":6443233728,"@id":"GetThreadGroupAffinity"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"GetUserColorPreference"}
 {"/rva":436480,"/size":48,"/vaddr":6442887424,"@id":"ImpersonateAnonymousToken"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFConvertColorInfoFromDXVA"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFIsLocallyRegisteredMimeType"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFConvertColorInfoFromDXVA"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFIsLocallyRegisteredMimeType"}
 {"/rva":692404,"/size":292,"/vaddr":6443143348,"@id":"NlsProcessDestroy"}
 {"/rva":12624,"/size":32,"/vaddr":6442463568,"@id":"PathUnExpandEnvStringsW"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"PropVariantFromStream"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"PropVariantFromStream"}
 {"/rva":150984,"/size":72,"/vaddr":6442601928,"@id":"QueryKeyInfo"}
 {"/rva":392468,"/size":124,"/vaddr":6442843412,"@id":"RemoveCtrlHandler"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"RepGetFileReputation"}
@@ -116,5 +116,5 @@
 {"/rva":494784,"/size":0,"/vaddr":6442945728,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_GetThemeBackgroundExtent"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtOpenChannelConfig"}
 {"/rva":1794544,"/size":0,"/vaddr":6444245488,"@id":"g_pReadingLayoutFromScript"}
-{"/rva":1805520,"/size":0,"/vaddr":6444256464,"@id":"g_pszTransientRoot"}
+{"/rva":1805456,"/size":0,"/vaddr":6444256400,"@id":"g_pszTransientRoot"}
 {"/rva":93072,"/size":0,"/vaddr":6442544016,"@id":"lstrcmpi"}

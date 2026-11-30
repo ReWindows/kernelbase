@@ -67,7 +67,7 @@
 {"/rva":6532,"/size":260,"/vaddr":6442457476,"@id":"?BlendParts@@YAXPEAU_UrlParts@@00@Z"}
 {"/rva":737696,"/size":340,"/vaddr":6443188640,"@id":"?ResetState@StateSpace@@QEAAJXZ"}
 {"/rva":448896,"/size":416,"/vaddr":6442899840,"@id":"BuildSubSysCommandLine"}
-{"/rva":502592,"/size":0,"/vaddr":6442953536,"@id":"CoInternetSetBrowserEmulationState"}
+{"/rva":502624,"/size":0,"/vaddr":6442953568,"@id":"CoInternetSetBrowserEmulationState"}
 {"/rva":288240,"/size":1616,"/vaddr":6442739184,"@id":"CompareStringOrdinalNullTerminated"}
 {"/rva":50712,"/size":372,"/vaddr":6442501656,"@id":"ConsoleCallServerGeneric"}
 {"/rva":17264,"/size":304,"/vaddr":6442468208,"@id":"CsrBasepDefineDosDevice"}

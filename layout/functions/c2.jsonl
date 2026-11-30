@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":814512,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814544,"/size":32,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356080,"/size":144,"@id":"AccessCheckByType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484032,"/size":80,"@id":"AddAccessAllowedObjectAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65648,"/size":192,"@id":"GetProcessImageFileNameW"}

@@ -80,14 +80,14 @@
 {"/rva":336016,"/size":80,"/vaddr":6442786960,"@id":"GetThreadPriority"}
 {"/rva":337456,"/size":40,"/vaddr":6442788400,"@id":"HashData"}
 {"/rva":367232,"/size":320,"/vaddr":6442818176,"@id":"LocalBaseRegDeleteKeyEx"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFGetWorkQueueMMCSSTaskId"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFGetWorkQueueMMCSSTaskId"}
 {"/rva":695896,"/size":272,"/vaddr":6443146840,"@id":"NlsSqmUnspecifiedLocaleName"}
 {"/rva":723392,"/size":16,"/vaddr":6443174336,"@id":"RegKrnSetDllHasThreadStateGlobal"}
 {"/rva":791392,"/size":288,"/vaddr":6443242336,"@id":"SetCommTimeouts"}
-{"/rva":502784,"/size":0,"/vaddr":6442953728,"@id":"StrRetToBSTR"}
+{"/rva":502000,"/size":0,"/vaddr":6442952944,"@id":"StrRetToBSTR"}
 {"/rva":1061108,"/size":0,"/vaddr":6443512052,"@id":"UIA_ScrollHorizontalScrollPercentPropertyId"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"UnregisterCurrentWindowChangeListener"}
-{"/rva":823168,"/size":0,"/vaddr":6443274112,"@id":"VE_CreateApplicationInformation"}
+{"/rva":823136,"/size":0,"/vaddr":6443274080,"@id":"VE_CreateApplicationInformation"}
 {"/rva":824800,"/size":0,"/vaddr":6443275744,"@id":"WTSEnumerateProcessesExW"}
 {"/rva":824800,"/size":0,"/vaddr":6443275744,"@id":"WTSSetListenerSecurityA"}
 {"/rva":827648,"/size":0,"/vaddr":6443278592,"@id":"__imp_RtlFreeAnsiString"}

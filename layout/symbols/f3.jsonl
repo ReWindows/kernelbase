@@ -64,9 +64,9 @@
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"?CStdStubBuffer2_QueryInterface@@YAJPEAUIRpcStubBuffer@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":256924,"/size":96,"/vaddr":6442707868,"@id":"?Verify@_SECURITY_CONTEXT@DependencyMiniRepository@ARI@@QEBAJI@Z"}
 {"/rva":1730783,"/size":0,"/vaddr":6444181727,"@id":"AddVectoredContinueHandler"}
-{"/rva":1797464,"/size":0,"/vaddr":6444248408,"@id":"BasepNetMsg"}
+{"/rva":1797472,"/size":0,"/vaddr":6444248416,"@id":"BasepNetMsg"}
 {"/rva":628184,"/size":488,"/vaddr":6443079128,"@id":"BasepOpenFileForWrite"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetActivityLoggingConfigurationA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetActivityLoggingConfigurationA"}
 {"/rva":50404,"/size":172,"/vaddr":6442501348,"@id":"GetConsoleTitleInternal"}
 {"/rva":656848,"/size":224,"/vaddr":6443107792,"@id":"GetEraNameCountedString"}
 {"/rva":407892,"/size":408,"/vaddr":6442858836,"@id":"IsBadLocaleName"}
@@ -74,10 +74,10 @@
 {"/rva":1628160,"/size":0,"/vaddr":6444079104,"@id":"NLS_ETW_EVENT_SET_LOCALE_INFO"}
 {"/rva":716496,"/size":96,"/vaddr":6443167440,"@id":"PathIsUNCServerShareA"}
 {"/rva":477312,"/size":176,"/vaddr":6442928256,"@id":"PerfpAddCounterToStream"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"PreprocessBuffer"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"PreprocessBuffer"}
 {"/rva":723360,"/size":32,"/vaddr":6443174304,"@id":"RegKrnResetAppKeyLoaded"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"RegisterBaseControls"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"RtwqAllocateSerialWorkQueue"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"RtwqAllocateSerialWorkQueue"}
 {"/rva":1762373,"/size":0,"/vaddr":6444213317,"@id":"SetThreadpoolTimerEx"}
 {"/rva":1060648,"/size":0,"/vaddr":6443511592,"@id":"UIA_GridPatternId"}
 {"/rva":1060704,"/size":0,"/vaddr":6443511648,"@id":"UIA_VirtualizedItemPatternId"}

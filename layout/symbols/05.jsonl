@@ -70,12 +70,12 @@
 {"/rva":348224,"/size":64,"/vaddr":6442799168,"@id":"DeactivateActCtx"}
 {"/rva":429216,"/size":80,"/vaddr":6442880160,"@id":"FlushFileBuffers"}
 {"/rva":46608,"/size":48,"/vaddr":6442497552,"@id":"GetFileVersionInfoW"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"GetRegistrationInfo"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"GetRegistrationInfo"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"IndexedDB_App_CheckIfIndexedDBDataPresent"}
 {"/rva":496420,"/size":0,"/vaddr":6442947364,"@id":"IsTermsrvDeleteValuePresent"}
 {"/rva":245280,"/size":96,"/vaddr":6442696224,"@id":"LoadLibraryExA"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateAlignedSharedMemoryBuffer"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFGetSupportedDLNAProfileInfo"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateAlignedSharedMemoryBuffer"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFGetSupportedDLNAProfileInfo"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"OmaDmInitiateSessionEx"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"RegisterResumingHostCallback"}
 {"/rva":1758560,"/size":0,"/vaddr":6444209504,"@id":"ReleaseSemaphoreWhenCallbackReturns"}

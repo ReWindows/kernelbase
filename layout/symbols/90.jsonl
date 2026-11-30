@@ -28,7 +28,7 @@
 {"/rva":1265608,"/size":0,"/vaddr":6443716552,"@id":"??_C@_0BJ@IEAACDKE@FaxSetGlobalRoutingInfoA?$AA@"}
 {"/rva":1402120,"/size":0,"/vaddr":6443853064,"@id":"??_C@_0BJ@OGBONCAJ@VariantToInt32ArrayAlloc?$AA@"}
 {"/rva":1205664,"/size":0,"/vaddr":6443656608,"@id":"??_C@_0BK@BLPKHBKC@DafCreateChallengeContext?$AA@"}
-{"/rva":879432,"/size":0,"/vaddr":6443330376,"@id":"??_C@_0BK@FIDIGNHK@InternalSetOleThunkWowPtr?$AA@"}
+{"/rva":879464,"/size":0,"/vaddr":6443330408,"@id":"??_C@_0BK@FIDIGNHK@InternalSetOleThunkWowPtr?$AA@"}
 {"/rva":1268240,"/size":0,"/vaddr":6443719184,"@id":"??_C@_0BK@HDCHGCJB@FaxEnumGlobalRoutingInfoA?$AA@"}
 {"/rva":1437856,"/size":0,"/vaddr":6443888800,"@id":"??_C@_0BK@IEMJDNFF@SampFlagsToAccountControl?$AA@"}
 {"/rva":989840,"/size":0,"/vaddr":6443440784,"@id":"??_C@_0BK@PJDNPLEG@MFTEPalEndAcquireResource?$AA@"}
@@ -68,8 +68,8 @@
 {"/rva":1074672,"/size":0,"/vaddr":6443525616,"@id":"APPMODELSTATE_DELETE_SETTING_IN_ATOM_START"}
 {"/rva":176336,"/size":192,"/vaddr":6442627280,"@id":"BaseFormatObjectAttributes"}
 {"/rva":1733107,"/size":0,"/vaddr":6444184051,"@id":"CloseThreadpoolCleanupGroupMembers"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetMessageTiffA"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxSetGlobalRoutingInfoA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetMessageTiffA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxSetGlobalRoutingInfoA"}
 {"/rva":445312,"/size":144,"/vaddr":6442896256,"@id":"GetCurrentPackageApplicationResourcesContext"}
 {"/rva":472000,"/size":432,"/vaddr":6442922944,"@id":"GetDiskFreeSpaceW"}
 {"/rva":747952,"/size":208,"/vaddr":6443198896,"@id":"GetPackageFullNameFromToken"}
@@ -77,8 +77,8 @@
 {"/rva":351760,"/size":64,"/vaddr":6442802704,"@id":"InitOnceBeginInitialize"}
 {"/rva":489584,"/size":0,"/vaddr":6442940528,"@id":"IsQuirkIsEnabledForProcessWorkerPresent"}
 {"/rva":487268,"/size":0,"/vaddr":6442938212,"@id":"IsRemoteRegQueryValueWrapperPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFEndRegisterWorkQueueWithMMCSS"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"NgcDecryptWithUserIdKeySilent"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFEndRegisterWorkQueueWithMMCSS"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"NgcDecryptWithUserIdKeySilent"}
 {"/rva":47464,"/size":100,"/vaddr":6442498408,"@id":"OpenSortingKey"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"SHAllocShared"}
 {"/rva":384496,"/size":96,"/vaddr":6442835440,"@id":"SetThreadPreferredUILanguages"}

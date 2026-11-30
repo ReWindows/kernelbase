@@ -8,7 +8,7 @@
 {"/rva":952536,"/size":0,"/vaddr":6443403480,"@id":"??_C@_0BB@CGBIBCF@GetClusterNodeId?$AA@"}
 {"/rva":1272248,"/size":0,"/vaddr":6443723192,"@id":"??_C@_0BB@GHJHAELL@CreateSolidBrush?$AA@"}
 {"/rva":1385976,"/size":0,"/vaddr":6443836920,"@id":"??_C@_0BB@KNONNJAL@PeerGroupConnect?$AA@"}
-{"/rva":881352,"/size":0,"/vaddr":6443332296,"@id":"??_C@_0BB@MIHAPAEI@ClearCleanupFlag?$AA@"}
+{"/rva":881384,"/size":0,"/vaddr":6443332328,"@id":"??_C@_0BB@MIHAPAEI@ClearCleanupFlag?$AA@"}
 {"/rva":1343200,"/size":0,"/vaddr":6443794144,"@id":"??_C@_0BC@BDEFIECB@NdfCreateIncident?$AA@"}
 {"/rva":1575752,"/size":0,"/vaddr":6444026696,"@id":"??_C@_0BC@NHLNOHBN@WinStationRenameA?$AA@"}
 {"/rva":1212968,"/size":0,"/vaddr":6443663912,"@id":"??_C@_0BD@GLJBDKKF@DnsRecordSetDetach?$AA@"}
@@ -56,9 +56,9 @@
 {"/rva":743584,"/size":0,"/vaddr":6443194528,"@id":"?PackageSidFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAPEAX@Z"}
 {"/rva":348160,"/size":64,"/vaddr":6442799104,"@id":"ActivateActCtx"}
 {"/rva":27316,"/size":868,"/vaddr":6442478260,"@id":"BasepCreateLowBox"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxEnumPortsW"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxEnumRoutingMethodsA"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxSendDocumentForBroadcastW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxEnumPortsW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxEnumRoutingMethodsA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxSendDocumentForBroadcastW"}
 {"/rva":797888,"/size":288,"/vaddr":6443248832,"@id":"GetOverlappedResultEx"}
 {"/rva":779232,"/size":160,"/vaddr":6443230176,"@id":"GetSystemFileCacheSize"}
 {"/rva":421296,"/size":48,"/vaddr":6442872240,"@id":"ImpersonateSelf"}
@@ -112,4 +112,4 @@
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_ResolveLinkInfoW"}
 {"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"ext_ms_win_wpn_phoneext_l1_1_0_DeliverPhoneLegacyTileNotification"}
 {"/rva":495104,"/size":0,"/vaddr":6442946048,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanQueryInterfaceEx"}
-{"/rva":1801192,"/size":0,"/vaddr":6444252136,"@id":"gOemCodePage"}
+{"/rva":1801160,"/size":0,"/vaddr":6444252104,"@id":"gOemCodePage"}

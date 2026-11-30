@@ -33,7 +33,7 @@
 {"/rva":1197344,"/size":0,"/vaddr":6443648288,"@id":"??_C@_0BI@GJFMMDBF@NgcDecryptWithUserIdKey?$AA@"}
 {"/rva":940152,"/size":0,"/vaddr":6443391096,"@id":"??_C@_0BI@HEFPOFII@IsRequestRestoreAllowed?$AA@"}
 {"/rva":988904,"/size":0,"/vaddr":6443439848,"@id":"??_C@_0BI@LBDFMJOI@MFMCPalReleaseResources?$AA@"}
-{"/rva":879560,"/size":0,"/vaddr":6443330504,"@id":"??_C@_0BI@MAEFBHNH@NdrOleDllGetClassObject?$AA@"}
+{"/rva":879592,"/size":0,"/vaddr":6443330536,"@id":"??_C@_0BI@MAEFBHNH@NdrOleDllGetClassObject?$AA@"}
 {"/rva":1433752,"/size":0,"/vaddr":6443884696,"@id":"??_C@_0BJ@DGPKDFC@SamrQueryInformationUser?$AA@"}
 {"/rva":1547432,"/size":0,"/vaddr":6443998376,"@id":"??_C@_0BJ@NIFGNFEO@WinBioEnumBiometricUnits?$AA@"}
 {"/rva":1542688,"/size":0,"/vaddr":6443993632,"@id":"??_C@_0BJ@PCDBDGI@WerpInitializeImageCache?$AA@"}
@@ -87,7 +87,7 @@
 {"/rva":15196,"/size":212,"/vaddr":6442466140,"@id":"?GetStateVersion@StateSpace@@QEAAJPEAIPEAH@Z"}
 {"/rva":646592,"/size":228,"/vaddr":6443097536,"@id":"?UrlApplyDefaultScheme@@YAJPEBGPEAVShStrW@@@Z"}
 {"/rva":1061876,"/size":0,"/vaddr":6443512820,"@id":"AnnotationType_Footer"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"CryptUIDlgSelectCertificateW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"CryptUIDlgSelectCertificateW"}
 {"/rva":411472,"/size":304,"/vaddr":6442862416,"@id":"GetNamedPipeAttribute"}
 {"/rva":448752,"/size":80,"/vaddr":6442899696,"@id":"GetProcessorSystemCycleTime"}
 {"/rva":416192,"/size":80,"/vaddr":6442867136,"@id":"GetSecurityDescriptorSacl"}

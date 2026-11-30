@@ -71,12 +71,12 @@
 {"/rva":459312,"/size":16,"/vaddr":6442910256,"@id":"FindCloseChangeNotification"}
 {"/rva":304176,"/size":688,"/vaddr":6442755120,"@id":"FindNextFileW"}
 {"/rva":399712,"/size":48,"/vaddr":6442850656,"@id":"GetThreadPreferredUILanguages"}
-{"/rva":502640,"/size":144,"/vaddr":6442953584,"@id":"HttpIsHostHstsEnabled"}
+{"/rva":502656,"/size":320,"/vaddr":6442953600,"@id":"HttpIsHostHstsEnabled"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"InitializeImmersiveColorSetSharedMemory"}
 {"/rva":496084,"/size":0,"/vaddr":6442947028,"@id":"IsCheckForReadOnlyResourceFilterPresent"}
 {"/rva":491796,"/size":0,"/vaddr":6442942740,"@id":"IsHasPolicyForegroundProcessingCompletedInternalWorkerPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFPutWorkItemEx"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFTRegisterLocalByCLSID"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFPutWorkItemEx"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFTRegisterLocalByCLSID"}
 {"/rva":225360,"/size":368,"/vaddr":6442676304,"@id":"PathCommonPrefixW"}
 {"/rva":769732,"/size":252,"/vaddr":6443220676,"@id":"PerfpWildcardMatch"}
 {"/rva":367024,"/size":208,"/vaddr":6442817968,"@id":"RegDeleteKeyExInternalW"}
@@ -85,8 +85,8 @@
 {"/rva":214784,"/size":320,"/vaddr":6442665728,"@id":"SleepEx"}
 {"/rva":1061320,"/size":0,"/vaddr":6443512264,"@id":"UIA_FlowsToPropertyId"}
 {"/rva":1061036,"/size":0,"/vaddr":6443511980,"@id":"UIA_IsScrollItemPatternAvailablePropertyId"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"UnRegisterDevice"}
-{"/rva":502592,"/size":48,"/vaddr":6442953536,"@id":"Urlmon_CleanIETldListCache"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"UnRegisterDevice"}
+{"/rva":502624,"/size":32,"/vaddr":6442953568,"@id":"Urlmon_CleanIETldListCache"}
 {"/rva":831856,"/size":0,"/vaddr":6443282800,"@id":"__imp_NtCreateIoCompletion"}
 {"/rva":830824,"/size":0,"/vaddr":6443281768,"@id":"__imp_NtReadVirtualMemory"}
 {"/rva":828872,"/size":0,"/vaddr":6443279816,"@id":"__imp_RtlSetProtectedPolicy"}

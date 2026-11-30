@@ -64,7 +64,7 @@
 {"/rva":494784,"/size":0,"/vaddr":6442945728,"@id":"?api_ms_win_core_winrt_l1_1_0_RoGetActivationFactory@@YAJPEAUHSTRING__@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":851448,"/size":0,"/vaddr":6443302392,"@id":"APPMODELSTATE_WRITE_SETTING_START"}
 {"/rva":415136,"/size":64,"/vaddr":6442866080,"@id":"CreateBoundaryDescriptorW"}
-{"/rva":816656,"/size":0,"/vaddr":6443267600,"@id":"EnableScheduledDiagnostics"}
+{"/rva":816752,"/size":0,"/vaddr":6443267696,"@id":"EnableScheduledDiagnostics"}
 {"/rva":72516,"/size":128,"/vaddr":6442523460,"@id":"FindNamedLocaleHashNode"}
 {"/rva":705264,"/size":112,"/vaddr":6443156208,"@id":"FreeConsole"}
 {"/rva":225792,"/size":276,"/vaddr":6442676736,"@id":"GetFileInformationByHandle"}
@@ -73,11 +73,11 @@
 {"/rva":488148,"/size":0,"/vaddr":6442939092,"@id":"IsBaseDumpAppcompatCacheWorkerPresent"}
 {"/rva":101904,"/size":104,"/vaddr":6442552848,"@id":"IsGuidNull"}
 {"/rva":455488,"/size":112,"/vaddr":6442906432,"@id":"IsSideloadingEnabled"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFAllocateSerialWorkQueue"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFInitMediaTypeFromMPEG1VideoInfo"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFAllocateSerialWorkQueue"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFInitMediaTypeFromMPEG1VideoInfo"}
 {"/rva":736288,"/size":112,"/vaddr":6443187232,"@id":"OverrideRoamingDataModificationTimesInRange"}
 {"/rva":457456,"/size":16,"/vaddr":6442908400,"@id":"PackageFamilyNameFromId"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"RtwqGetWorkQueueMMCSSTaskId"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"RtwqGetWorkQueueMMCSSTaskId"}
 {"/rva":434144,"/size":48,"/vaddr":6442885088,"@id":"SetKernelObjectSecurity"}
 {"/rva":783424,"/size":208,"/vaddr":6443234368,"@id":"SetThreadSelectedCpuSets"}
 {"/rva":1061808,"/size":0,"/vaddr":6443512752,"@id":"UIA_SplitButtonControlTypeId"}
@@ -130,4 +130,4 @@
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_shell_shell32_l1_2_0_ShellExecuteExW"}
 {"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHCreateItemFromParsingName"}
 {"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerpSetIntegratorReportId"}
-{"/rva":1804000,"/size":0,"/vaddr":6444254944,"@id":"gSystemLocale"}
+{"/rva":1803968,"/size":0,"/vaddr":6444254912,"@id":"gSystemLocale"}

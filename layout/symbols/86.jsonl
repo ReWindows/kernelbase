@@ -75,8 +75,8 @@
 {"/rva":59312,"/size":560,"/vaddr":6442510256,"@id":"IsValidLocale"}
 {"/rva":419600,"/size":16,"/vaddr":6442870544,"@id":"LoadLibraryW"}
 {"/rva":368208,"/size":304,"/vaddr":6442819152,"@id":"LocalBaseRegDeleteValue"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateMPEG4MediaSink"}
-{"/rva":818688,"/size":32,"/vaddr":6443269632,"@id":"PSPropertyBag_ReadPOINTL"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateMPEG4MediaSink"}
+{"/rva":818880,"/size":32,"/vaddr":6443269824,"@id":"PSPropertyBag_ReadPOINTL"}
 {"/rva":941904,"/size":0,"/vaddr":6443392848,"@id":"PackageSetting_ForceZip64On"}
 {"/rva":458416,"/size":32,"/vaddr":6442909360,"@id":"PathCchRemoveBackslash"}
 {"/rva":647088,"/size":352,"/vaddr":6443098032,"@id":"PathCreateFromUrlA"}
@@ -129,5 +129,5 @@
 {"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerpCreateIntegratorReportId"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_1_EvtExportLog"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtSaveChannelConfig"}
-{"/rva":1804080,"/size":0,"/vaddr":6444255024,"@id":"g_definedDefaultSortVersion"}
+{"/rva":1804048,"/size":0,"/vaddr":6444254992,"@id":"g_definedDefaultSortVersion"}
 {"/rva":827400,"/size":0,"/vaddr":6443278344,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}

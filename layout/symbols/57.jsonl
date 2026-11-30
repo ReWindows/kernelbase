@@ -57,7 +57,7 @@
 {"/rva":714624,"/size":452,"/vaddr":6443165568,"@id":"?PathIsUNCExA@@YAHPEBDPEAPEBD@Z"}
 {"/rva":1074752,"/size":0,"/vaddr":6443525696,"@id":"AppModelDynamicPropertiesReadFailed"}
 {"/rva":1074720,"/size":0,"/vaddr":6443525664,"@id":"AppModelRuntimeAppIntegrityFailedToQueryDirectoryTrustState"}
-{"/rva":1797568,"/size":0,"/vaddr":6444248512,"@id":"BaseUnicodeCommandLine"}
+{"/rva":1797536,"/size":0,"/vaddr":6444248480,"@id":"BaseUnicodeCommandLine"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"EdpSetClipboardUsePredictor"}
 {"/rva":1737113,"/size":0,"/vaddr":6444188057,"@id":"EventProviderEnabled"}
 {"/rva":499920,"/size":16,"/vaddr":6442950864,"@id":"GetOverlappedResult_Vista"}
@@ -66,7 +66,7 @@
 {"/rva":487268,"/size":0,"/vaddr":6442938212,"@id":"IsBaseRegDeleteKeyExPresent"}
 {"/rva":716656,"/size":144,"/vaddr":6443167600,"@id":"PathParseIconLocationA"}
 {"/rva":426544,"/size":416,"/vaddr":6442877488,"@id":"RemoveDirectoryW"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"RtwqPutWaitingWorkItem"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"RtwqPutWaitingWorkItem"}
 {"/rva":1060848,"/size":0,"/vaddr":6443511792,"@id":"UIA_InputDiscardedEventId"}
 {"/rva":336288,"/size":32,"/vaddr":6442787232,"@id":"VerQueryValueA"}
 {"/rva":830704,"/size":0,"/vaddr":6443281648,"@id":"__imp_RtlGetVersion"}

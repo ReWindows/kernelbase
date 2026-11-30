@@ -55,11 +55,11 @@
 {"/rva":31036,"/size":1224,"/vaddr":6442481980,"@id":"BasepBuildPackageSecurityDescriptor"}
 {"/rva":781872,"/size":48,"/vaddr":6443232816,"@id":"BasepUnicodeStringToAnsiSize"}
 {"/rva":428384,"/size":608,"/vaddr":6442879328,"@id":"GetTempFileNameW"}
-{"/rva":815680,"/size":0,"/vaddr":6443266624,"@id":"GetThemeHandle"}
-{"/rva":1801168,"/size":0,"/vaddr":6444252112,"@id":"IoStatusRegChange"}
+{"/rva":815584,"/size":0,"/vaddr":6443266528,"@id":"GetThemeHandle"}
+{"/rva":1801136,"/size":0,"/vaddr":6444252080,"@id":"IoStatusRegChange"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"IsNotifySuspended"}
 {"/rva":490996,"/size":0,"/vaddr":6442941940,"@id":"IsWerUnregisterRuntimeExceptionModuleWorkerPresent"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateTranscodeTopologyFromByteStream"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateTranscodeTopologyFromByteStream"}
 {"/rva":1627600,"/size":0,"/vaddr":6444078544,"@id":"NLS_ETW_EVENT_POLICY_NO_USER_OVERRIDE"}
 {"/rva":464708,"/size":108,"/vaddr":6442915652,"@id":"PerfpCloseInstance"}
 {"/rva":401616,"/size":416,"/vaddr":6442852560,"@id":"PerfpCreateInstance"}

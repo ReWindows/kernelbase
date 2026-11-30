@@ -66,11 +66,11 @@
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"?IsLicensedComponentMPEG2@@YAHXZ"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"?MFIsFeatureEnabled@@YAHW4MF_DEPENDENT_FEATURE@@@Z"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserMarshal@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"DMOGetName"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"DMOGetName"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"GetColorPreferencePreset"}
 {"/rva":456208,"/size":192,"/vaddr":6442907152,"@id":"InitializeContext"}
 {"/rva":444992,"/size":320,"/vaddr":6442895936,"@id":"LocalOpenCurrentUserLocalSettings"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFBeginRegisterWorkQueueWithMMCSS"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFBeginRegisterWorkQueueWithMMCSS"}
 {"/rva":1627888,"/size":0,"/vaddr":6444078832,"@id":"NLS_ETW_EVENT_UPDATE_LOCALE"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"SHCreatePropertyStoreOnXML"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"SHInvokeCommandWithFlagsAndSite"}

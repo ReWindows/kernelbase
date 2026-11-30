@@ -58,7 +58,7 @@
 {"/rva":260388,"/size":140,"/vaddr":6442711332,"@id":"?AppendSetting@StateAtom@@IEAAJIPEBGW4tag_STATE_VALUE_TYPE@@IPEAX@Z"}
 {"/rva":298376,"/size":248,"/vaddr":6442749320,"@id":"?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJ_KPEBG1PEAPEAG@Z"}
 {"/rva":61928,"/size":88,"/vaddr":6442512872,"@id":"?OpenIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
-{"/rva":1798212,"/size":0,"/vaddr":6444249156,"@id":"BaseDataFileHandleTableElementCount"}
+{"/rva":1798180,"/size":0,"/vaddr":6444249124,"@id":"BaseDataFileHandleTableElementCount"}
 {"/rva":158216,"/size":248,"/vaddr":6442609160,"@id":"BaseRegGetUserPrefixLength"}
 {"/rva":456592,"/size":304,"/vaddr":6442907536,"@id":"CopyFile2"}
 {"/rva":814576,"/size":0,"/vaddr":6443265520,"@id":"DestroyComRegDBWriter"}
@@ -67,12 +67,12 @@
 {"/rva":487268,"/size":0,"/vaddr":6442938212,"@id":"IsRemoteRegEnumValueWrapperPresent"}
 {"/rva":490996,"/size":0,"/vaddr":6442941940,"@id":"IsWerRegisterMemoryBlockWorkerPresent"}
 {"/rva":734336,"/size":48,"/vaddr":6443185280,"@id":"K32GetWsChanges"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateTempFile"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateTempFile"}
 {"/rva":734912,"/size":336,"/vaddr":6443185856,"@id":"PsmEqualPackage"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"SrpGetProcessSha256AttributeValue"}
 {"/rva":1061952,"/size":0,"/vaddr":6443512896,"@id":"StyleId_BulletedList"}
 {"/rva":1061080,"/size":0,"/vaddr":6443512024,"@id":"UIA_ValueIsReadOnlyPropertyId"}
-{"/rva":1805688,"/size":0,"/vaddr":6444256632,"@id":"__@@_PchSym_@00@nfogrnvwrzUkfyorhsvwUwolzwUlyquivUznwGEUnfogrnvwrzkxsOlyq@dloadmultimedia"}
+{"/rva":1805624,"/size":0,"/vaddr":6444256568,"@id":"__@@_PchSym_@00@nfogrnvwrzUkfyorhsvwUwolzwUlyquivUznwGEUnfogrnvwrzkxsOlyq@dloadmultimedia"}
 {"/rva":830840,"/size":0,"/vaddr":6443281784,"@id":"__imp_NtWriteVirtualMemory"}
 {"/rva":827840,"/size":0,"/vaddr":6443278784,"@id":"__imp_RtlDosPathNameToNtPathName_U"}
 {"/rva":828232,"/size":0,"/vaddr":6443279176,"@id":"__imp_RtlLookupFunctionEntry"}

@@ -57,7 +57,7 @@
 {"/rva":417808,"/size":288,"/vaddr":6442868752,"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"}
 {"/rva":454592,"/size":0,"/vaddr":6442905536,"@id":"?FormatTagFromWfx@@YAGPEBUtWAVEFORMATEX@@@Z"}
 {"/rva":452528,"/size":96,"/vaddr":6442903472,"@id":"BaseFiberStart"}
-{"/rva":1798208,"/size":0,"/vaddr":6444249152,"@id":"BaseRCNumber"}
+{"/rva":1798176,"/size":0,"/vaddr":6444249120,"@id":"BaseRCNumber"}
 {"/rva":147264,"/size":144,"/vaddr":6442598208,"@id":"CLOSE_LOCAL_HANDLE_INTERNAL"}
 {"/rva":307428,"/size":76,"/vaddr":6442758372,"@id":"ChrCmpA_inline"}
 {"/rva":106832,"/size":0,"/vaddr":6442557776,"@id":"CompareStringEx"}
@@ -71,7 +71,7 @@
 {"/rva":399056,"/size":320,"/vaddr":6442850000,"@id":"ImpersonateLoggedOnUser"}
 {"/rva":623712,"/size":128,"/vaddr":6443074656,"@id":"IsCharUpperA"}
 {"/rva":339564,"/size":36,"/vaddr":6442790508,"@id":"IsValidCalendar"}
-{"/rva":500304,"/size":336,"/vaddr":6442951248,"@id":"MFGetLocalId"}
+{"/rva":500272,"/size":352,"/vaddr":6442951216,"@id":"MFGetLocalId"}
 {"/rva":53556,"/size":124,"/vaddr":6442504500,"@id":"MergeLNFixedVerInfo"}
 {"/rva":437792,"/size":16,"/vaddr":6442888736,"@id":"PathCchCanonicalize"}
 {"/rva":1060952,"/size":0,"/vaddr":6443511896,"@id":"UIA_ClickablePointPropertyId"}

@@ -17,7 +17,7 @@
 {"/rva":1565672,"/size":0,"/vaddr":6444016616,"@id":"??_C@_0BG@DMIOKOHF@waveInUnprepareHeader?$AA@"}
 {"/rva":1505560,"/size":0,"/vaddr":6443956504,"@id":"??_C@_0BG@OFMEHKFC@SetUserObjectSecurity?$AA@"}
 {"/rva":1491704,"/size":0,"/vaddr":6443942648,"@id":"??_C@_0BG@PGHOCMDD@CleanupAllUpdateFiles?$AA@"}
-{"/rva":878864,"/size":0,"/vaddr":6443329808,"@id":"??_C@_0BH@GDLNCNJK@InternalIrotGetObject2?$AA@"}
+{"/rva":878896,"/size":0,"/vaddr":6443329840,"@id":"??_C@_0BH@GDLNCNJK@InternalIrotGetObject2?$AA@"}
 {"/rva":1210552,"/size":0,"/vaddr":6443661496,"@id":"??_C@_0BJ@DEGHPOAF@Dhcpv6FreeLeaseInfoArray?$AA@"}
 {"/rva":1055664,"/size":0,"/vaddr":6443506608,"@id":"??_C@_0BJ@OODABJIH@SettingSync_IsPrerelease?$AA@"}
 {"/rva":1217032,"/size":0,"/vaddr":6443667976,"@id":"??_C@_0BK@CHJHMLCL@DriverPackageEnumClassesW?$AA@"}
@@ -64,15 +64,15 @@
 {"/rva":175488,"/size":48,"/vaddr":6442626432,"@id":"CreateFileMappingW"}
 {"/rva":25856,"/size":64,"/vaddr":6442476800,"@id":"CreatePrivateObjectSecurity"}
 {"/rva":666688,"/size":48,"/vaddr":6443117632,"@id":"EnumSystemLocalesW"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"FhServiceMigrationFinished"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"FhServiceMigrationFinished"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"FmsGetDirectWriteLogFont"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"GetEULAInCurrentUILanguage"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"GetEULAInCurrentUILanguage"}
 {"/rva":415424,"/size":80,"/vaddr":6442866368,"@id":"GetExitCodeProcess"}
 {"/rva":497012,"/size":0,"/vaddr":6442947956,"@id":"IsBaseElevationPostProcessingPresent"}
 {"/rva":501632,"/size":0,"/vaddr":6442952576,"@id":"LsaRegisterInterface"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateTopoLoader"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFUnwrapMediaType"}
-{"/rva":1803792,"/size":0,"/vaddr":6444254736,"@id":"PcwDevice"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateTopoLoader"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFUnwrapMediaType"}
+{"/rva":1803760,"/size":0,"/vaddr":6444254704,"@id":"PcwDevice"}
 {"/rva":727232,"/size":240,"/vaddr":6443178176,"@id":"RegRestoreKeyW"}
 {"/rva":806288,"/size":176,"/vaddr":6443257232,"@id":"SetCurrentDirectoryA"}
 {"/rva":1061148,"/size":0,"/vaddr":6443512092,"@id":"UIA_GridColumnCountPropertyId"}
@@ -104,5 +104,5 @@
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_shell_browsersettingsync_l1_1_0_DeleteIEHistoryUrlCacheEntryA"}
 {"/rva":495904,"/size":0,"/vaddr":6442946848,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CMountPoint_WantAutorunUI"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SHLogILFromFSIL"}
-{"/rva":1805528,"/size":0,"/vaddr":6444256472,"@id":"g_fNlsSqmPaused"}
+{"/rva":1805464,"/size":0,"/vaddr":6444256408,"@id":"g_fNlsSqmPaused"}
 {"/rva":454592,"/size":16,"/vaddr":6442905536,"@id":"ldap_search_init_pageW"}

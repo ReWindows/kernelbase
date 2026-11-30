@@ -59,12 +59,12 @@
 {"/rva":1626312,"/size":0,"/vaddr":6444077256,"@id":"??_C@_1DI@GJCOJBON@?$AAP?$AAe?$AAn?$AAd?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAR?$AAe?$AAn?$AAa?$AAm?$AAe?$AAO?$AAp?$AAe?$AAr?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
 {"/rva":1642800,"/size":0,"/vaddr":6444093744,"@id":"??_C@_1FC@DMIDJHCI@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?2?$AAB?$AAa?$AAs?$AAe?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?2?$AAR?$AAP?$AAC@"}
 {"/rva":852864,"/size":0,"/vaddr":6443303808,"@id":"??_C@_1IM@OHOJCPLG@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe@"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"?NgcShellRefreshLock@@YAJXZ"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"?NgcShellRefreshLock@@YAJXZ"}
 {"/rva":1635888,"/size":0,"/vaddr":6444086832,"@id":"Clock12HrKey"}
 {"/rva":418240,"/size":224,"/vaddr":6442869184,"@id":"DisconnectNamedPipe"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxSendDocumentW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxSendDocumentW"}
 {"/rva":473232,"/size":400,"/vaddr":6442924176,"@id":"GetSystemTimes"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateASFStreamingMediaSinkActivate"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateASFStreamingMediaSinkActivate"}
 {"/rva":706288,"/size":48,"/vaddr":6443157232,"@id":"ReadConsoleInputExA"}
 {"/rva":128832,"/size":416,"/vaddr":6442579776,"@id":"ReadFile"}
 {"/rva":346800,"/size":120,"/vaddr":6442797744,"@id":"SetConsoleInputExeNameW"}
@@ -105,6 +105,6 @@
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_ntuser_rim_l1_1_0_RIMReadInput"}
 {"/rva":494784,"/size":0,"/vaddr":6442945728,"@id":"ext_ms_win_sxs_oleautomation_l1_1_0_SxsOleAut32RedirectTypeLibrary"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaAllowRpsTicketAllowedAppOverride"}
-{"/rva":1803848,"/size":0,"/vaddr":6444254792,"@id":"g_OffloadCache"}
-{"/rva":1804064,"/size":0,"/vaddr":6444255008,"@id":"gpOEMCPHashN"}
+{"/rva":1803816,"/size":0,"/vaddr":6444254760,"@id":"g_OffloadCache"}
+{"/rva":1804032,"/size":0,"/vaddr":6444254976,"@id":"gpOEMCPHashN"}
 {"/rva":1092120,"/size":0,"/vaddr":6443543064,"@id":"sCurrency"}

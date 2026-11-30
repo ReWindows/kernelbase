@@ -59,7 +59,7 @@
 {"/rva":625420,"/size":296,"/vaddr":6443076364,"@id":"BasepCopyEfsDescriptorProtector"}
 {"/rva":634212,"/size":116,"/vaddr":6443085156,"@id":"BasepOpenPendingRenameMutex"}
 {"/rva":450672,"/size":0,"/vaddr":6442901616,"@id":"ColorRGBToHLS"}
-{"/rva":1798968,"/size":0,"/vaddr":6444249912,"@id":"ConsoleInitializationError"}
+{"/rva":1798936,"/size":0,"/vaddr":6444249880,"@id":"ConsoleInitializationError"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"DUIStopPVLAnimation"}
 {"/rva":805900,"/size":388,"/vaddr":6443256844,"@id":"FindParent"}
 {"/rva":250672,"/size":112,"/vaddr":6442701616,"@id":"GetEffectivePackageStatusForUser"}
@@ -67,11 +67,11 @@
 {"/rva":494384,"/size":0,"/vaddr":6442945328,"@id":"IsEfsClientDuplicateEncryptionInfoPresent"}
 {"/rva":341508,"/size":76,"/vaddr":6442792452,"@id":"IsValidSeparatorString"}
 {"/rva":733120,"/size":172,"/vaddr":6443184064,"@id":"K32GetModuleFileNameExA"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFAllocateWorkQueue"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFConvertToFP16Array"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFAllocateWorkQueue"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFConvertToFP16Array"}
 {"/rva":476304,"/size":220,"/vaddr":6442927248,"@id":"PerfpNotificationCallback"}
 {"/rva":24688,"/size":48,"/vaddr":6442475632,"@id":"PssCaptureSnapshot"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"RtwqScheduleWorkItem"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"RtwqScheduleWorkItem"}
 {"/rva":417456,"/size":176,"/vaddr":6442868400,"@id":"SetEndOfFile"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"SrpGetAllowedEnterprises"}
 {"/rva":831592,"/size":0,"/vaddr":6443282536,"@id":"__imp_DbgUiContinue"}

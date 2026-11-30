@@ -60,13 +60,13 @@
 {"/rva":177936,"/size":36,"/vaddr":6442628880,"@id":"CreateSemaphoreW"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"DeregisterPausedHostCallback"}
 {"/rva":282184,"/size":272,"/vaddr":6442733128,"@id":"EnumStateCompareSubtrees"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxSetActivityLoggingConfigurationW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxSetActivityLoggingConfigurationW"}
 {"/rva":678820,"/size":912,"/vaddr":6443129764,"@id":"GetMBCompMB"}
 {"/rva":354640,"/size":176,"/vaddr":6442805584,"@id":"GetStdHandle"}
 {"/rva":432144,"/size":48,"/vaddr":6442883088,"@id":"HeapDestroy"}
 {"/rva":1747800,"/size":0,"/vaddr":6444198744,"@id":"InitializeSRWLock"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateSampleGrabberSinkActivate"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateTopologyNode"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateSampleGrabberSinkActivate"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateTopologyNode"}
 {"/rva":1624248,"/size":0,"/vaddr":6444075192,"@id":"Microsoft_Windows_Diagnosis_PCWKeywords"}
 {"/rva":419728,"/size":48,"/vaddr":6442870672,"@id":"NeedCurrentDirectoryForExePathW"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"OmaDmGetAcctInfo"}

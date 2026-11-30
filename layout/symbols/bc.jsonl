@@ -57,7 +57,7 @@
 {"/rva":275492,"/size":44,"/vaddr":6442726436,"@id":"?StateRegTypeToStateType@SettingsTypeSystem@@SA?AW4tag_STATE_VALUE_TYPE@@K@Z"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserUnmarshal@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"BiRtDeleteEventForApp"}
-{"/rva":502592,"/size":0,"/vaddr":6442953536,"@id":"DeleteBrowserEmulationUserData"}
+{"/rva":502624,"/size":0,"/vaddr":6442953568,"@id":"DeleteBrowserEmulationUserData"}
 {"/rva":417408,"/size":48,"/vaddr":6442868352,"@id":"GetAclInformation"}
 {"/rva":708752,"/size":144,"/vaddr":6443159696,"@id":"GetConsoleInputExeNameW"}
 {"/rva":384592,"/size":416,"/vaddr":6442835536,"@id":"GetGeoInfoW"}

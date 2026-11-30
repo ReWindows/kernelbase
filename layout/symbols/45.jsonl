@@ -62,7 +62,7 @@
 {"/rva":495312,"/size":0,"/vaddr":6442946256,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserSize@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
 {"/rva":450480,"/size":32,"/vaddr":6442901424,"@id":"AreFileApisANSI"}
 {"/rva":352416,"/size":96,"/vaddr":6442803360,"@id":"CheckTokenMembership"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxSetPortExW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxSetPortExW"}
 {"/rva":442992,"/size":32,"/vaddr":6442893936,"@id":"GetCurrentThreadId"}
 {"/rva":657564,"/size":152,"/vaddr":6443108508,"@id":"GetReadingLayoutFromStringMatch"}
 {"/rva":406816,"/size":60,"/vaddr":6442857760,"@id":"GetSystemPreferredUILanguages"}

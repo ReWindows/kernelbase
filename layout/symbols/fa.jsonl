@@ -74,10 +74,10 @@
 {"/rva":496420,"/size":0,"/vaddr":6442947364,"@id":"IsTermsrvSetKeySecurityPresent"}
 {"/rva":734432,"/size":80,"/vaddr":6443185376,"@id":"K32InitializeProcessForWsWatch"}
 {"/rva":152308,"/size":88,"/vaddr":6442603252,"@id":"KeySemanticsRemovePrefix"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"NgcLockDeviceWithPin"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"NgcLockDeviceWithPin"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"PSPropertyBag_WritePOINTL"}
 {"/rva":1060644,"/size":0,"/vaddr":6443511588,"@id":"UIA_ExpandCollapsePatternId"}
-{"/rva":820592,"/size":320,"/vaddr":6443271536,"@id":"WSCInstallNameSpaceEx"}
+{"/rva":820688,"/size":224,"/vaddr":6443271632,"@id":"WSCInstallNameSpaceEx"}
 {"/rva":1860856,"/size":0,"/vaddr":6444311800,"@id":"__imp_BaseIsDosApplication"}
 {"/rva":831624,"/size":0,"/vaddr":6443282568,"@id":"__imp_CsrGetProcessId"}
 {"/rva":827632,"/size":0,"/vaddr":6443278576,"@id":"__imp_RtlDosPathNameToRelativeNtPathName_U"}

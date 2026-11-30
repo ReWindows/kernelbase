@@ -77,13 +77,13 @@
 {"/rva":694428,"/size":88,"/vaddr":6443145372,"@id":"ConvertDateStringToTokenizedWords"}
 {"/rva":338472,"/size":796,"/vaddr":6442789416,"@id":"EnumDateTime"}
 {"/rva":774416,"/size":36,"/vaddr":6443225360,"@id":"EnumResourceTypesExW"}
-{"/rva":820592,"/size":0,"/vaddr":6443271536,"@id":"FDSA_InsertItem"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxAddOutboundRuleW"}
+{"/rva":820688,"/size":0,"/vaddr":6443271632,"@id":"FDSA_InsertItem"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxAddOutboundRuleW"}
 {"/rva":618544,"/size":128,"/vaddr":6443069488,"@id":"GetFileVersionInfoA"}
-{"/rva":501888,"/size":0,"/vaddr":6442952832,"@id":"IndexedDB_BrowserQuota_GetSpaceConsumption"}
+{"/rva":501872,"/size":0,"/vaddr":6442952816,"@id":"IndexedDB_BrowserQuota_GetSpaceConsumption"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"IpcpSetKeyBits"}
 {"/rva":396976,"/size":96,"/vaddr":6442847920,"@id":"RegisterWaitForSingleObjectEx"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"RtwqUnregisterPlatformFromMMCSS"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"RtwqUnregisterPlatformFromMMCSS"}
 {"/rva":789856,"/size":16,"/vaddr":6443240800,"@id":"SetCommBreak"}
 {"/rva":1061300,"/size":0,"/vaddr":6443512244,"@id":"UIA_AriaRolePropertyId"}
 {"/rva":494632,"/size":32,"/vaddr":6442945576,"@id":"_DllMainCRTStartupForGS2"}

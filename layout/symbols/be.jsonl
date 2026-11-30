@@ -65,14 +65,14 @@
 {"/rva":76124,"/size":464,"/vaddr":6442527068,"@id":"?FeedHttpServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
 {"/rva":755716,"/size":264,"/vaddr":6443206660,"@id":"?Visit@DirectoryTreeWalker@Common@@AEAAJ_KPEAGPEBU_WIN32_FIND_DATAW@@PEAJ@Z"}
 {"/rva":495904,"/size":0,"/vaddr":6442946848,"@id":"?api_ms_win_core_winrt_errorprivate_l1_1_0_RoFailFastWithErrorContextInternal2@@YAXJKQEAPEAU_STOWED_EXCEPTION_INFORMATION_V2@@@Z"}
-{"/rva":1803520,"/size":0,"/vaddr":6444254464,"@id":"BasePrefixLastHint"}
+{"/rva":1803488,"/size":0,"/vaddr":6444254432,"@id":"BasePrefixLastHint"}
 {"/rva":785136,"/size":96,"/vaddr":6443236080,"@id":"ContinueDebugEvent"}
 {"/rva":1735633,"/size":0,"/vaddr":6444186577,"@id":"DisassociateCurrentThreadFromCallback"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetRecipientsLimit"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetRecipientsLimit"}
 {"/rva":346576,"/size":224,"/vaddr":6442797520,"@id":"GetEnvironmentStringsA"}
 {"/rva":45056,"/size":1148,"/vaddr":6442496000,"@id":"GetShortPathNameW"}
 {"/rva":360080,"/size":112,"/vaddr":6442811024,"@id":"GetSystemWow64DirectoryW"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFGetStrideForBitmapInfoHeader"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFGetStrideForBitmapInfoHeader"}
 {"/rva":213024,"/size":400,"/vaddr":6442663968,"@id":"PsmGetKeyFromToken"}
 {"/rva":1061440,"/size":0,"/vaddr":6443512384,"@id":"UIA_IsTextChildPatternAvailablePropertyId"}
 {"/rva":830064,"/size":0,"/vaddr":6443281008,"@id":"__imp_NtDeleteObjectAuditAlarm"}

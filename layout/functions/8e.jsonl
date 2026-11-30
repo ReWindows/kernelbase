@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":412192,"/size":48,"@id":"AddAccessAllowedAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486024,"/size":12,"@id":"DbgPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316192,"/size":544,"@id":"EnumSystemGeoID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816336,"/size":64,"@id":"FmsGetGDILogFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816464,"/size":64,"@id":"FmsGetGDILogFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57808,"/size":368,"@id":"GetFileVersionInfoSizeExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337856,"/size":336,"@id":"Internal_EnumDateFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410192,"/size":64,"@id":"StrCmpLogicalW"}

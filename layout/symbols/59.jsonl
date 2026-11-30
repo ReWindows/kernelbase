@@ -4,7 +4,7 @@
 {"/rva":1205464,"/size":0,"/vaddr":6443656408,"@id":"??_C@_0BC@KGAOHCLD@DafStartAepImport?$AA@"}
 {"/rva":1203824,"/size":0,"/vaddr":6443654768,"@id":"??_C@_0BC@MNIKNFKD@MiniDumpWriteDump?$AA@"}
 {"/rva":1200584,"/size":0,"/vaddr":6443651528,"@id":"??_C@_0BD@GBBJMLLI@CryptUIDlgViewCRLW?$AA@"}
-{"/rva":881616,"/size":0,"/vaddr":6443332560,"@id":"??_C@_0BD@HABMLJJM@CoPopServiceDomain?$AA@"}
+{"/rva":881648,"/size":0,"/vaddr":6443332592,"@id":"??_C@_0BD@HABMLJJM@CoPopServiceDomain?$AA@"}
 {"/rva":1267152,"/size":0,"/vaddr":6443718096,"@id":"??_C@_0BD@PCGFNDOO@FaxGetMessageTiffW?$AA@"}
 {"/rva":1037784,"/size":0,"/vaddr":6443488728,"@id":"??_C@_0BE@DGFKGFJD@GetCapabilitySidsEx?$AA@"}
 {"/rva":1278464,"/size":0,"/vaddr":6443729408,"@id":"??_C@_0BE@ENKPKNMP@GdipGetImagePalette?$AA@"}
@@ -59,7 +59,7 @@
 {"/rva":278860,"/size":580,"/vaddr":6442729804,"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
 {"/rva":274172,"/size":68,"/vaddr":6442725116,"@id":"?ResultFromHeapFree@@YAJPEAX@Z"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserMarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
-{"/rva":1803784,"/size":0,"/vaddr":6444254728,"@id":"?heap@ReservedForLocalUse@@3PEAXEA"}
+{"/rva":1803752,"/size":0,"/vaddr":6444254696,"@id":"?heap@ReservedForLocalUse@@3PEAXEA"}
 {"/rva":1627856,"/size":0,"/vaddr":6444078800,"@id":"AppModelRuntimeDMRDuplicateSectionFound"}
 {"/rva":484112,"/size":48,"/vaddr":6442935056,"@id":"FindFirstFreeAce"}
 {"/rva":223856,"/size":784,"/vaddr":6442674800,"@id":"FindNextVolumeW"}
@@ -69,9 +69,9 @@
 {"/rva":492912,"/size":84,"/vaddr":6442943856,"@id":"IsDsUnBindWWorkerPresent"}
 {"/rva":56108,"/size":52,"/vaddr":6442507052,"@id":"IsValidCalendarType"}
 {"/rva":369424,"/size":320,"/vaddr":6442820368,"@id":"K32EnumDeviceDrivers"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFAppendCollection"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateMFByteStreamOnIStreamWithFlags"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"NgcRemoveBioProtector"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFAppendCollection"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateMFByteStreamOnIStreamWithFlags"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"NgcRemoveBioProtector"}
 {"/rva":53048,"/size":196,"/vaddr":6442503992,"@id":"NlsProcessInitialize"}
 {"/rva":70256,"/size":224,"/vaddr":6442521200,"@id":"PathCchSkipRoot"}
 {"/rva":447040,"/size":48,"/vaddr":6442897984,"@id":"SetTokenInformation"}

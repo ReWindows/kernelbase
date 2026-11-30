@@ -16,7 +16,7 @@
 {"/rva":1420176,"/size":0,"/vaddr":6443871120,"@id":"??_C@_0BG@CIGOPOFE@RpcServerUnregisterIf?$AA@"}
 {"/rva":1318080,"/size":0,"/vaddr":6443769024,"@id":"??_C@_0BG@LAPNPDBD@MFGetSupportedSchemes?$AA@"}
 {"/rva":1615776,"/size":0,"/vaddr":6444066720,"@id":"??_C@_0BH@CLHIMOME@GetServiceDisplayNameA?$AA@"}
-{"/rva":881544,"/size":0,"/vaddr":6443332488,"@id":"??_C@_0BH@GGMGHHBP@CoGetProcessIdentifier?$AA@"}
+{"/rva":881576,"/size":0,"/vaddr":6443332520,"@id":"??_C@_0BH@GGMGHHBP@CoGetProcessIdentifier?$AA@"}
 {"/rva":1560072,"/size":0,"/vaddr":6444011016,"@id":"??_C@_0BH@GMAJDJLC@InternetAlgIdToStringA?$AA@"}
 {"/rva":1561264,"/size":0,"/vaddr":6444012208,"@id":"??_C@_0BH@PNJAJAGG@GetUrlCacheConfigInfoA?$AA@"}
 {"/rva":1516048,"/size":0,"/vaddr":6443966992,"@id":"??_C@_0BI@BPCDEFJH@DuplicateCEPROPVALArray?$AA@"}
@@ -64,7 +64,7 @@
 {"/rva":254484,"/size":76,"/vaddr":6442705428,"@id":"?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z"}
 {"/rva":851432,"/size":0,"/vaddr":6443302376,"@id":"APPMODELSTATE_WRITE_SETTING_STOP"}
 {"/rva":854968,"/size":0,"/vaddr":6443305912,"@id":"BaseTmpVariableName"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxEnumPortsExA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxEnumPortsExA"}
 {"/rva":697260,"/size":148,"/vaddr":6443148204,"@id":"GetGeoInfoFromRegionName"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"IStream_WritePidl"}
 {"/rva":490996,"/size":0,"/vaddr":6442941940,"@id":"IsWerUnregisterMemoryBlockWorkerPresent"}

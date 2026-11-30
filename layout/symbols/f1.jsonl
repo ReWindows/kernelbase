@@ -50,7 +50,7 @@
 {"/rva":495312,"/size":0,"/vaddr":6442946256,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserSize64@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"AppIDDecodeAttributeString"}
 {"/rva":850696,"/size":0,"/vaddr":6443301640,"@id":"AppIntegrityDependencyGraphCheckStart"}
-{"/rva":824704,"/size":0,"/vaddr":6443275648,"@id":"CreateDirect3D11SurfaceFromDXGISurface"}
+{"/rva":816256,"/size":0,"/vaddr":6443267200,"@id":"CreateDirect3D11SurfaceFromDXGISurface"}
 {"/rva":619792,"/size":112,"/vaddr":6443070736,"@id":"GetAppliedGPOListInternalW"}
 {"/rva":465712,"/size":224,"/vaddr":6442916656,"@id":"GetDateFormatA"}
 {"/rva":487268,"/size":0,"/vaddr":6442938212,"@id":"IsPerfRegSetValuePresent"}
@@ -59,7 +59,7 @@
 {"/rva":324160,"/size":64,"/vaddr":6442775104,"@id":"PathFindExtensionW"}
 {"/rva":402296,"/size":536,"/vaddr":6442853240,"@id":"PerfpAddCounterSet"}
 {"/rva":486000,"/size":12,"/vaddr":6442936944,"@id":"RtlVirtualUnwind"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"SHRegisterClassW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"SHRegisterClassW"}
 {"/rva":35152,"/size":144,"/vaddr":6442486096,"@id":"StringCbCopyW"}
 {"/rva":502976,"/size":0,"/vaddr":6442953920,"@id":"Tbsip_Context_Close"}
 {"/rva":1061584,"/size":0,"/vaddr":6443512528,"@id":"UIA_IsReadOnlyAttributeId"}

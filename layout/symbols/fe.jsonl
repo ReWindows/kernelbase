@@ -12,7 +12,7 @@
 {"/rva":1298584,"/size":0,"/vaddr":6443749528,"@id":"??_C@_0BB@JKAPBJMA@GetInterfaceInfo?$AA@"}
 {"/rva":1118096,"/size":0,"/vaddr":6443569040,"@id":"??_C@_0BC@DIOMCLJM@windowscodecs?4dll?$AA@"}
 {"/rva":1370192,"/size":0,"/vaddr":6443821136,"@id":"??_C@_0BC@EMNCPHBG@OleLoadFromStream?$AA@"}
-{"/rva":881376,"/size":0,"/vaddr":6443332320,"@id":"??_C@_0BC@FKLCOJFO@CoCreateErrorInfo?$AA@"}
+{"/rva":881408,"/size":0,"/vaddr":6443332352,"@id":"??_C@_0BC@FKLCOJFO@CoCreateErrorInfo?$AA@"}
 {"/rva":1321336,"/size":0,"/vaddr":6443772280,"@id":"??_C@_0BC@GNKFKDOP@MFBeginCreateFile?$AA@"}
 {"/rva":1321664,"/size":0,"/vaddr":6443772608,"@id":"??_C@_0BC@IMBPLLMD@CreatePropVariant?$AA@"}
 {"/rva":1266640,"/size":0,"/vaddr":6443717584,"@id":"??_C@_0BC@LGLIILJE@FaxGetSenderInfoW?$AA@"}
@@ -71,16 +71,16 @@
 {"/rva":931656,"/size":0,"/vaddr":6443382600,"@id":"??_C@_0P@PICDJADB@GetGatherAdmin?$AA@"}
 {"/rva":852656,"/size":0,"/vaddr":6443303600,"@id":"??_C@_1CC@CGAFIBB@?$AAP?$AAr?$AAo?$AAf?$AAi?$AAl?$AAe?$AAI?$AAm?$AAa?$AAg?$AAe?$AAP?$AAa?$AAt?$AAh?$AA?$AA@"}
 {"/rva":268568,"/size":72,"/vaddr":6442719512,"@id":"?Alloc@GlobalHeap@Common@@SAJ_KPEAPEAX@Z"}
-{"/rva":1804264,"/size":0,"/vaddr":6444255208,"@id":"?bcryptModule@BcryptLibrary@Common@@0REAXEA"}
+{"/rva":1804232,"/size":0,"/vaddr":6444255176,"@id":"?bcryptModule@BcryptLibrary@Common@@0REAXEA"}
 {"/rva":391872,"/size":64,"/vaddr":6442842816,"@id":"EnsureCalendarId"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetPortW"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxPrintCoverPageW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetPortW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxPrintCoverPageW"}
 {"/rva":620032,"/size":128,"/vaddr":6443070976,"@id":"GetGPOListInternalW"}
 {"/rva":331840,"/size":144,"/vaddr":6442782784,"@id":"GetProcessTimes"}
 {"/rva":431856,"/size":128,"/vaddr":6442882800,"@id":"GetSystemDirectoryA"}
 {"/rva":426112,"/size":64,"/vaddr":6442877056,"@id":"GetVersion_Current"}
 {"/rva":487268,"/size":0,"/vaddr":6442938212,"@id":"IsPerfRegQueryValuePresent"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"OmaDmIsNodePresent"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"OmaDmIsNodePresent"}
 {"/rva":421988,"/size":60,"/vaddr":6442872932,"@id":"OpenRegistryInternationalKey"}
 {"/rva":273696,"/size":12,"/vaddr":6442724640,"@id":"ParseApplicationUserModelId"}
 {"/rva":71792,"/size":184,"/vaddr":6442522736,"@id":"ResolveLocaleName"}
@@ -131,4 +131,4 @@
 {"/rva":495040,"/size":0,"/vaddr":6442945984,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_GetApplicationVersion"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_0_EvtSubscribe"}
 {"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetListPickerSelection"}
-{"/rva":1804160,"/size":0,"/vaddr":6444255104,"@id":"gClassesEnumTable"}
+{"/rva":1804128,"/size":0,"/vaddr":6444255072,"@id":"gClassesEnumTable"}

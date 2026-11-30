@@ -64,11 +64,11 @@
 {"/rva":425136,"/size":192,"/vaddr":6442876080,"@id":"BasepSetProcessPriorities"}
 {"/rva":450672,"/size":0,"/vaddr":6442901616,"@id":"CalculateAspectRatio"}
 {"/rva":103504,"/size":112,"/vaddr":6442554448,"@id":"CharUpperBuffW"}
-{"/rva":815680,"/size":0,"/vaddr":6443266624,"@id":"CreateDUIWrapper"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetPersonalCoverPagesOption"}
-{"/rva":816624,"/size":0,"/vaddr":6443267568,"@id":"FaxGetSenderInformation"}
+{"/rva":815584,"/size":0,"/vaddr":6443266528,"@id":"CreateDUIWrapper"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetPersonalCoverPagesOption"}
+{"/rva":816720,"/size":0,"/vaddr":6443267664,"@id":"FaxGetSenderInformation"}
 {"/rva":429024,"/size":192,"/vaddr":6442879968,"@id":"GetApplicationUserModelId"}
-{"/rva":502592,"/size":0,"/vaddr":6442953536,"@id":"GetColorValueFromString"}
+{"/rva":502624,"/size":0,"/vaddr":6442953568,"@id":"GetColorValueFromString"}
 {"/rva":685936,"/size":140,"/vaddr":6443136880,"@id":"GetCurrencyFormatW"}
 {"/rva":270384,"/size":40,"/vaddr":6442721328,"@id":"GetLengthSid"}
 {"/rva":497012,"/size":0,"/vaddr":6442947956,"@id":"IsBasepIsProcessAllowedPresent"}
@@ -76,8 +76,8 @@
 {"/rva":482000,"/size":144,"/vaddr":6442932944,"@id":"PcwSendStatelessNotification"}
 {"/rva":24128,"/size":80,"/vaddr":6442475072,"@id":"PcwSetQueryItemUserData"}
 {"/rva":131924,"/size":140,"/vaddr":6442582868,"@id":"RestrictRegType"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"SHIsExpandableFolder"}
-{"/rva":501840,"/size":16,"/vaddr":6442952784,"@id":"SHUnicodeToAnsiCPAlloc"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"SHIsExpandableFolder"}
+{"/rva":501824,"/size":16,"/vaddr":6442952768,"@id":"SHUnicodeToAnsiCPAlloc"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"SrpDoesPolicyAllowAppExecution"}
 {"/rva":1061012,"/size":0,"/vaddr":6443511956,"@id":"UIA_IsGridItemPatternAvailablePropertyId"}
 {"/rva":830648,"/size":0,"/vaddr":6443281592,"@id":"__imp_LdrAddDllDirectory"}

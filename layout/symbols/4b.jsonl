@@ -68,7 +68,7 @@
 {"/rva":1735054,"/size":0,"/vaddr":6444185998,"@id":"DecodeSystemPointer"}
 {"/rva":680992,"/size":140,"/vaddr":6443131936,"@id":"DestroyCodePageHashTable"}
 {"/rva":43248,"/size":96,"/vaddr":6442494192,"@id":"GetConsoleScreenBufferInfo"}
-{"/rva":823040,"/size":32,"/vaddr":6443273984,"@id":"GetCustomAccentPath"}
+{"/rva":823008,"/size":32,"/vaddr":6443273952,"@id":"GetCustomAccentPath"}
 {"/rva":679732,"/size":348,"/vaddr":6443130676,"@id":"GetMacCodePage"}
 {"/rva":426000,"/size":112,"/vaddr":6442876944,"@id":"GetVersion"}
 {"/rva":464256,"/size":80,"/vaddr":6442915200,"@id":"GetWindowsDirectoryA"}
@@ -79,7 +79,7 @@
 {"/rva":718400,"/size":64,"/vaddr":6443169344,"@id":"PathIsFileSpecA"}
 {"/rva":414240,"/size":288,"/vaddr":6442865184,"@id":"SHRegEnumUSKeyW"}
 {"/rva":442256,"/size":320,"/vaddr":6442893200,"@id":"SHRegQueryInfoUSKeyW"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"SHSkipJunction"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"SHSkipJunction"}
 {"/rva":445888,"/size":112,"/vaddr":6442896832,"@id":"SetProcessShutdownParameters"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"ShowPrintTemplateHTMLDialog"}
 {"/rva":639552,"/size":112,"/vaddr":6443090496,"@id":"StrCSpnIW"}

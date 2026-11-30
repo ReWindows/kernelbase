@@ -58,8 +58,8 @@
 {"/rva":752456,"/size":328,"/vaddr":6443203400,"@id":"AppXLookupPerMachineValue"}
 {"/rva":622144,"/size":112,"/vaddr":6443073088,"@id":"DsWriteNgcKeyW"}
 {"/rva":1737245,"/size":0,"/vaddr":6444188189,"@id":"EventUnregister"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxSendDocumentExW"}
-{"/rva":816624,"/size":32,"/vaddr":6443267568,"@id":"FaxSetSenderInformation"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxSendDocumentExW"}
+{"/rva":816720,"/size":32,"/vaddr":6443267664,"@id":"FaxSetSenderInformation"}
 {"/rva":500640,"/size":16,"/vaddr":6442951584,"@id":"GetAMSubtypeFromD3DFormat"}
 {"/rva":361552,"/size":272,"/vaddr":6442812496,"@id":"GetCPInfoExW"}
 {"/rva":341968,"/size":124,"/vaddr":6442792912,"@id":"GetSystemInfo"}

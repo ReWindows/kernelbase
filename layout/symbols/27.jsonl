@@ -37,7 +37,7 @@
 {"/rva":1589136,"/size":0,"/vaddr":6444040080,"@id":"??_C@_0BN@EHLINPKK@WFDGetDefaultGroupProfileInt?$AA@"}
 {"/rva":1053112,"/size":0,"/vaddr":6443504056,"@id":"??_C@_0BN@GABGIGGK@SHELL32_PifMgr_SetProperties?$AA@"}
 {"/rva":954096,"/size":0,"/vaddr":6443405040,"@id":"??_C@_0BN@JBEGJJFN@AddClusterResourceDependency?$AA@"}
-{"/rva":882384,"/size":0,"/vaddr":6443333328,"@id":"??_C@_0BN@NGJNHMBF@InternalCoIsSurrogateProcess?$AA@"}
+{"/rva":882416,"/size":0,"/vaddr":6443333360,"@id":"??_C@_0BN@NGJNHMBF@InternalCoIsSurrogateProcess?$AA@"}
 {"/rva":1578176,"/size":0,"/vaddr":6444029120,"@id":"??_C@_0BN@NMKBGKKK@WinStationEnumerateProcesses?$AA@"}
 {"/rva":1172824,"/size":0,"/vaddr":6443623768,"@id":"??_C@_0BN@PDBNMJLC@BCryptCloseAlgorithmProvider?$AA@"}
 {"/rva":1165288,"/size":0,"/vaddr":6443616232,"@id":"??_C@_0BO@HDMDNMOI@AuthBrokerCreateClientContext?$AA@"}
@@ -76,9 +76,9 @@
 {"/rva":78196,"/size":64,"/vaddr":6442529140,"@id":"?CompareMarkWith@URL_STRING@@QEAAKPEBG@Z"}
 {"/rva":16400,"/size":64,"/vaddr":6442467344,"@id":"?WininetFixFileSlashes@@YAXPEAG@Z"}
 {"/rva":850712,"/size":0,"/vaddr":6443301656,"@id":"AppIntegrityDependencyGraphCheckStop"}
-{"/rva":502592,"/size":0,"/vaddr":6442953536,"@id":"CreateReadOnlyBrowserEmulationFilter"}
+{"/rva":502624,"/size":0,"/vaddr":6442953568,"@id":"CreateReadOnlyBrowserEmulationFilter"}
 {"/rva":278104,"/size":112,"/vaddr":6442729048,"@id":"EnumClassKey"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetRoutingInfoW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetRoutingInfoW"}
 {"/rva":370192,"/size":48,"/vaddr":6442821136,"@id":"GetAce"}
 {"/rva":799280,"/size":80,"/vaddr":6443250224,"@id":"GetProcessHandleCount"}
 {"/rva":360000,"/size":80,"/vaddr":6442810944,"@id":"GetWindowsDirectoryW"}
@@ -88,9 +88,9 @@
 {"/rva":490164,"/size":0,"/vaddr":6442941108,"@id":"IsFindActCtxSectionGuidWorkerPresent"}
 {"/rva":496420,"/size":92,"/vaddr":6442947364,"@id":"IsTermsrvSetValueKeyPresent"}
 {"/rva":61408,"/size":160,"/vaddr":6442512352,"@id":"K32GetDeviceDriverBaseNameW"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFTEnum"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFTEnum"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"RevokeScaleChangeNotificationsForWindow"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"SHRestrictionLookup"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"SHRestrictionLookup"}
 {"/rva":457248,"/size":64,"/vaddr":6442908192,"@id":"SetCachedSigningLevel"}
 {"/rva":802000,"/size":128,"/vaddr":6443252944,"@id":"SetComputerNameA"}
 {"/rva":281872,"/size":56,"/vaddr":6442732816,"@id":"StateObjectListRemove"}

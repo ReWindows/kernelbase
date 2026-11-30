@@ -50,11 +50,11 @@
 {"/rva":645116,"/size":200,"/vaddr":6443096060,"@id":"?FindFragmentA@@YAPEBDPEBDHH@Z"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"ByteArrayToSafeArray"}
 {"/rva":306112,"/size":144,"/vaddr":6442757056,"@id":"CharPrevW"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"EdpCreateToastIfAppFirstLaunch"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"EdpCreateToastIfAppFirstLaunch"}
 {"/rva":371472,"/size":112,"/vaddr":6442822416,"@id":"EnumCalendarInfoExEx"}
-{"/rva":816480,"/size":32,"/vaddr":6443267424,"@id":"FmsMapGdiLogicalFont"}
+{"/rva":818096,"/size":176,"/vaddr":6443269040,"@id":"FmsMapGdiLogicalFont"}
 {"/rva":418784,"/size":80,"/vaddr":6442869728,"@id":"GetExitCodeThread"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFRemovePeriodicCallback"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFRemovePeriodicCallback"}
 {"/rva":477864,"/size":100,"/vaddr":6442928808,"@id":"PerfpFindQueryItemInstance"}
 {"/rva":402944,"/size":480,"/vaddr":6442853888,"@id":"PerfpRegisterCounterSet"}
 {"/rva":721488,"/size":144,"/vaddr":6443172432,"@id":"SHRegSetUSValueA"}

@@ -70,12 +70,12 @@
 {"/rva":855504,"/size":0,"/vaddr":6443306448,"@id":"Currencies"}
 {"/rva":450672,"/size":0,"/vaddr":6442901616,"@id":"DelayLoad_SetLastNtStatusAndWin32Error"}
 {"/rva":1737025,"/size":0,"/vaddr":6444187969,"@id":"EventActivityIdControl"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxEnumOutboundGroupsW"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxGetInstallType"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"FhServiceStopBackup"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxEnumOutboundGroupsW"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxGetInstallType"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"FhServiceStopBackup"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"FmsSetDefaultFilter"}
 {"/rva":415808,"/size":64,"/vaddr":6442866752,"@id":"GetSecurityDescriptorOwner"}
-{"/rva":816656,"/size":1248,"/vaddr":6443267600,"@id":"IsDeviceVirtual"}
+{"/rva":816752,"/size":1312,"/vaddr":6443267696,"@id":"IsDeviceVirtual"}
 {"/rva":68640,"/size":32,"/vaddr":6442519584,"@id":"LoadStringW"}
 {"/rva":501696,"/size":0,"/vaddr":6442952640,"@id":"LocalOpenDynData"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"NotifyAccessibilityEvent"}
@@ -90,7 +90,7 @@
 {"/rva":1061768,"/size":0,"/vaddr":6443512712,"@id":"UIA_ToolBarControlTypeId"}
 {"/rva":91872,"/size":256,"/vaddr":6442542816,"@id":"UrlUnescapeW"}
 {"/rva":824800,"/size":96,"/vaddr":6443275744,"@id":"WTSUnRegisterSessionNotification"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"WerpStitchedMinidumpVmPreReadCallback"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"WerpStitchedMinidumpVmPreReadCallback"}
 {"/rva":502976,"/size":65536,"/vaddr":6442953920,"@id":"_CreateDirectoryHelper"}
 {"/rva":829144,"/size":0,"/vaddr":6443280088,"@id":"__imp_RtlEncodePointer"}
 {"/rva":490416,"/size":32,"/vaddr":6442941360,"@id":"__imp_load_AddRefActCtxWorker"}
@@ -124,5 +124,5 @@
 {"/rva":495104,"/size":0,"/vaddr":6442946048,"@id":"ext_ms_win_shell32_shellfolders_l1_1_0_SHCreateDirectoryExW"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SHGetUserNameW"}
 {"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"ext_ms_win_wwaext_misc_l1_1_0_ProcessDisplayRotation"}
-{"/rva":1799040,"/size":0,"/vaddr":6444249984,"@id":"g_pSortHash"}
+{"/rva":1799008,"/size":0,"/vaddr":6444249952,"@id":"g_pSortHash"}
 {"/rva":1092504,"/size":0,"/vaddr":6443543448,"@id":"sMonThousandSep"}

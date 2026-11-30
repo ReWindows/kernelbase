@@ -69,7 +69,7 @@
 {"/rva":1749152,"/size":0,"/vaddr":6444200096,"@id":"IsThreadpoolTimerSet"}
 {"/rva":491080,"/size":0,"/vaddr":6442942024,"@id":"IsWerGetFlagsWorkerPresent"}
 {"/rva":314528,"/size":176,"/vaddr":6442765472,"@id":"K32GetModuleInformation"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCopyImage"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCopyImage"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"OmaDmFreeAcctInfo"}
 {"/rva":767296,"/size":208,"/vaddr":6443218240,"@id":"PerfDecrementULongCounterValue"}
 {"/rva":417632,"/size":64,"/vaddr":6442868576,"@id":"PrivilegeCheck"}
@@ -80,7 +80,7 @@
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"TbDeleteEvent"}
 {"/rva":1060860,"/size":0,"/vaddr":6443511804,"@id":"UIA_HostedFragmentRootsInvalidatedEventId"}
 {"/rva":1061460,"/size":0,"/vaddr":6443512404,"@id":"UIA_IsDropTargetPatternAvailablePropertyId"}
-{"/rva":1805664,"/size":0,"/vaddr":6444256608,"@id":"__@@_PchSym_@00@nvitvwxlnklmvmghUwolzwUlyquivUznwGEUkxsOlyq@dload"}
+{"/rva":1805600,"/size":0,"/vaddr":6444256544,"@id":"__@@_PchSym_@00@nvitvwxlnklmvmghUwolzwUlyquivUznwGEUkxsOlyq@dload"}
 {"/rva":1860088,"/size":0,"/vaddr":6444311032,"@id":"__imp_AreThereVisibleShutdownScriptsInternalWorker"}
 {"/rva":830544,"/size":0,"/vaddr":6443281488,"@id":"__imp_LdrGetDllPath"}
 {"/rva":830072,"/size":0,"/vaddr":6443281016,"@id":"__imp_NtPrivilegedServiceAuditAlarm"}

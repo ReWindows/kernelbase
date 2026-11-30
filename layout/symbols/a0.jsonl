@@ -7,7 +7,7 @@
 {"/rva":955328,"/size":0,"/vaddr":6443406272,"@id":"??_C@_0BB@PLPGAIJL@PauseClusterNode?$AA@"}
 {"/rva":938472,"/size":0,"/vaddr":6443389416,"@id":"??_C@_0BC@FHBEAAOK@PerfRegQueryValue?$AA@"}
 {"/rva":971688,"/size":0,"/vaddr":6443422632,"@id":"??_C@_0BC@GELJLBEA@SetWorldTransform?$AA@"}
-{"/rva":881424,"/size":0,"/vaddr":6443332368,"@id":"??_C@_0BD@EHLFJHJO@CoDeactivateObject?$AA@"}
+{"/rva":881456,"/size":0,"/vaddr":6443332400,"@id":"??_C@_0BD@EHLFJHJO@CoDeactivateObject?$AA@"}
 {"/rva":903984,"/size":0,"/vaddr":6443354928,"@id":"??_C@_0BE@JCNJLLLJ@GetPointerFrameInfo?$AA@"}
 {"/rva":872600,"/size":0,"/vaddr":6443323544,"@id":"??_C@_0BF@EJEOCANA@BiChangeSessionState?$AA@"}
 {"/rva":1190952,"/size":0,"/vaddr":6443641896,"@id":"??_C@_0BF@JOHNHLCF@PFXExportCertStoreEx?$AA@"}
@@ -63,14 +63,14 @@
 {"/rva":454224,"/size":56,"/vaddr":6442905168,"@id":"BasepGetLatestName"}
 {"/rva":416960,"/size":208,"/vaddr":6442867904,"@id":"CharLowerA"}
 {"/rva":302512,"/size":80,"/vaddr":6442753456,"@id":"CreateStateChangeNotification"}
-{"/rva":502592,"/size":0,"/vaddr":6442953536,"@id":"DoesSiteRequireActiveX"}
+{"/rva":502624,"/size":0,"/vaddr":6442953568,"@id":"DoesSiteRequireActiveX"}
 {"/rva":1736141,"/size":0,"/vaddr":6444187085,"@id":"EncodeSystemPointer"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxPrintCoverPageA"}
-{"/rva":815376,"/size":0,"/vaddr":6443266320,"@id":"FaxUnregisterServiceProviderExA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxPrintCoverPageA"}
+{"/rva":815408,"/size":0,"/vaddr":6443266352,"@id":"FaxUnregisterServiceProviderExA"}
 {"/rva":707472,"/size":96,"/vaddr":6443158416,"@id":"GetConsoleCursorInfo"}
 {"/rva":43344,"/size":224,"/vaddr":6442494288,"@id":"GetConsoleScreenBufferInfoEx"}
 {"/rva":416784,"/size":128,"/vaddr":6442867728,"@id":"InitializeProcThreadAttributeList"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFUnjoinWorkQueue"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFUnjoinWorkQueue"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"SrpCreateThreadNetworkContext"}
 {"/rva":1060944,"/size":0,"/vaddr":6443511888,"@id":"UIA_ClassNamePropertyId"}
 {"/rva":1060708,"/size":0,"/vaddr":6443511652,"@id":"UIA_SynchronizedInputPatternId"}

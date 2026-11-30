@@ -55,7 +55,7 @@
 {"/rva":619520,"/size":64,"/vaddr":6443070464,"@id":"FreeGPOListInternalW"}
 {"/rva":297936,"/size":148,"/vaddr":6442748880,"@id":"GetStateFolder"}
 {"/rva":620432,"/size":80,"/vaddr":6443071376,"@id":"IsSyncForegroundPolicyRefresh"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFShutdown"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFShutdown"}
 {"/rva":395168,"/size":16,"/vaddr":6442846112,"@id":"MapGenericMask"}
 {"/rva":779392,"/size":48,"/vaddr":6443230336,"@id":"MapUserPhysicalPages"}
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"StopMessagePump"}
@@ -110,4 +110,4 @@
 {"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUICreate"}
 {"/rva":495424,"/size":32,"/vaddr":6442946368,"@id":"ext_ms_win_winlogon_mincreds_l1_1_0_MinCredGetLogonType"}
 {"/rva":495328,"/size":0,"/vaddr":6442946272,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetXblSandbox"}
-{"/rva":1804144,"/size":0,"/vaddr":6444255088,"@id":"gClassesEnumTableInit"}
+{"/rva":1804112,"/size":0,"/vaddr":6444255056,"@id":"gClassesEnumTableInit"}

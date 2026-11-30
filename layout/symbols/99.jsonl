@@ -67,8 +67,8 @@
 {"/rva":461472,"/size":0,"/vaddr":6442912416,"@id":"EnableAnimations"}
 {"/rva":501072,"/size":192,"/vaddr":6442952016,"@id":"GetInstanceOfHttpSession"}
 {"/rva":501920,"/size":0,"/vaddr":6442952864,"@id":"IUnknown_ProfferService"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCalculateImageSize"}
-{"/rva":815216,"/size":0,"/vaddr":6443266160,"@id":"NgcPackAuthBuffer"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCalculateImageSize"}
+{"/rva":815248,"/size":0,"/vaddr":6443266192,"@id":"NgcPackAuthBuffer"}
 {"/rva":447936,"/size":92,"/vaddr":6442898880,"@id":"OpenState"}
 {"/rva":664884,"/size":552,"/vaddr":6443115828,"@id":"SetTwoDigitYearInfo"}
 {"/rva":144208,"/size":80,"/vaddr":6442595152,"@id":"SwitchedCloseHandleRaiseUMException_Current"}

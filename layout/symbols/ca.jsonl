@@ -8,7 +8,7 @@
 {"/rva":1223264,"/size":0,"/vaddr":6443674208,"@id":"??_C@_0BC@PONOGHJF@SetGadgetRootInfo?$AA@"}
 {"/rva":1209096,"/size":0,"/vaddr":6443660040,"@id":"??_C@_0BD@BKEONIJ@DevRtlWriteTextLog?$AA@"}
 {"/rva":1411352,"/size":0,"/vaddr":6443862296,"@id":"??_C@_0BD@MCFMGONG@RasGetCredentialsW?$AA@"}
-{"/rva":881664,"/size":0,"/vaddr":6443332608,"@id":"??_C@_0BD@PHNALJOL@CoReactivateObject?$AA@"}
+{"/rva":881696,"/size":0,"/vaddr":6443332640,"@id":"??_C@_0BD@PHNALJOL@CoReactivateObject?$AA@"}
 {"/rva":1188520,"/size":0,"/vaddr":6443639464,"@id":"??_C@_0BE@BPACEJGB@CredUIStoreSSOCredW?$AA@"}
 {"/rva":955408,"/size":0,"/vaddr":6443406352,"@id":"??_C@_0BE@GALFAEPC@SetClusterGroupName?$AA@"}
 {"/rva":1260176,"/size":0,"/vaddr":6443711120,"@id":"??_C@_0BF@MIJONLEE@FwCopyInterfaceLuids?$AA@"}
@@ -57,8 +57,8 @@
 {"/rva":421776,"/size":76,"/vaddr":6442872720,"@id":"FreeLibraryAndExitThread"}
 {"/rva":246720,"/size":96,"/vaddr":6442697664,"@id":"GetModuleHandleExW"}
 {"/rva":416416,"/size":76,"/vaddr":6442867360,"@id":"GetNLSVersionEx"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MFCreateSocket"}
-{"/rva":502544,"/size":0,"/vaddr":6442953488,"@id":"MoFreeMediaType"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MFCreateSocket"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"MoFreeMediaType"}
 {"/rva":830952,"/size":0,"/vaddr":6443281896,"@id":"NlsMbOemCodePageTag"}
 {"/rva":329012,"/size":612,"/vaddr":6442779956,"@id":"NullTerminateRegExpandSzString"}
 {"/rva":1797256,"/size":0,"/vaddr":6444248200,"@id":"__hmod__ext_ms_win_kernel32_registry_l1_1_0_dll"}
@@ -101,4 +101,4 @@
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_shell_shlwapi_l1_1_1_PathIsNetworkPathW"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetIsImmersiveColorUsingHighContrast"}
 {"/rva":495072,"/size":0,"/vaddr":6442946016,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_0_EvtCreateRenderContext"}
-{"/rva":1804008,"/size":0,"/vaddr":6444254952,"@id":"gpACPHashN"}
+{"/rva":1803976,"/size":0,"/vaddr":6444254920,"@id":"gpACPHashN"}
