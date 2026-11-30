@@ -32,6 +32,7 @@
 {"@id":"FWResetIndicatedPortInUse","symbol_ids":["FWResetIndicatedPortInUse"]}
 {"@id":"FaxRemoveMessage","symbol_ids":["FaxRemoveMessage"]}
 {"@id":"FreeDnsSettings","symbol_ids":["FreeDnsSettings"]}
+{"@id":"GetBestMatchPackageFullNameAndStatus#1","symbol_ids":["GetBestMatchPackageFullNameAndStatus"]}
 {"@id":"GetDynamicTimeZoneInformationEffectiveYears","symbol_ids":["GetDynamicTimeZoneInformationEffectiveYears"]}
 {"@id":"GetGPOListInternalA","symbol_ids":["GetGPOListInternalA"]}
 {"@id":"GetMACAddress","symbol_ids":["GetMACAddress"]}

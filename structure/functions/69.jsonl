@@ -26,6 +26,7 @@
 {"@id":"EaCreateAggregation","symbol_ids":["EaCreateAggregation"]}
 {"@id":"GUIDFromStringW#2","symbol_ids":["GUIDFromStringW"]}
 {"@id":"GdipCreateFromHWND","symbol_ids":["GdipCreateFromHWND","GdipCreateFromHWNDICM"]}
+{"@id":"GetBestMatchPackageFullNameAndStatusFallbackForInboxPackageScenario","symbol_ids":["GetBestMatchPackageFullNameAndStatusFallbackForInboxPackageScenario"]}
 {"@id":"GetBrowserElevationBrokerData","symbol_ids":["GetBrowserElevationBrokerData"]}
 {"@id":"GetBrushOrgEx","symbol_ids":["GetBrushOrgEx","GetDCOrgEx","GetWindowOrgEx"]}
 {"@id":"GetDiskSpaceInformationA","symbol_ids":["GetDiskSpaceInformationA"]}

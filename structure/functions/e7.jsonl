@@ -73,5 +73,6 @@
 {"@id":"WsWriteType","symbol_ids":["WsWriteType"]}
 {"@id":"WwanProfileLoadXml","symbol_ids":["WwanProfileLoadXml"]}
 {"@id":"_DismGetCapabilityInfoEx","symbol_ids":["_DismGetCapabilityInfoEx"]}
+{"@id":"__imp_load_MsixAppxAllUserStoreIsInboxPackage","symbol_ids":["__imp_load_MsixAppxAllUserStoreIsInboxPackage"]}
 {"@id":"`anonymous namespace'::LCIECreateAndInitThreadRef","symbol_ids":["`anonymous namespace'::LCIECreateAndInitThreadRef"]}
 {"@id":"gethostbyaddr","symbol_ids":["gethostbyaddr"]}

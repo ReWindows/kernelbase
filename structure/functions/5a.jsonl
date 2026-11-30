@@ -4,6 +4,7 @@
 {"@id":"?AddTrait@?$ProviderMetadataBuilder@VByteArrayWrapper@tld@@@tld@@QEAAXW4ProviderTraitType@2@PEBXI@Z","symbol_ids":["?AddTrait@?$ProviderMetadataBuilder@VByteArrayWrapper@tld@@@tld@@QEAAXW4ProviderTraitType@2@PEBXI@Z"]}
 {"@id":"?CPlApplet@@YAJPEAUHWND__@@G_K_J@Z","symbol_ids":["?CPlApplet@@YAJPEAUHWND__@@G_K_J@Z"]}
 {"@id":"?reserve@?$vector_nothrow@PEAUTestData@details@tip2@@@tip2@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@PEAUTestData@details@tip2@@@tip2@@QEAA_N_K@Z","?reserve@?$vector_nothrow@Uchange_sequence@fc@@@fc@@QEAA_N_K@Z"]}
+{"@id":"AddDependencyToProcessPackageGraph_IsBetterMatch#1","symbol_ids":["AddDependencyToProcessPackageGraph_IsBetterMatch"]}
 {"@id":"AppCacheGetFallbackUrl","symbol_ids":["AppCacheGetFallbackUrl"]}
 {"@id":"AuditSetGlobalSaclW","symbol_ids":["AuditSetGlobalSaclW"]}
 {"@id":"BasepCreateBnoIsolationSymbolicLinks","symbol_ids":["BasepCreateBnoIsolationSymbolicLinks"]}
