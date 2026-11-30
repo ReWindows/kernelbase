@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":649168,"/size":80,"@id":"BaseUpdateAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363904,"/size":256,"@id":"BasepCopyCreatorOwnerACE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365136,"/size":272,"@id":"CopyFileExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843632,"/size":15,"@id":"GdipCreatePen1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843808,"/size":15,"@id":"GdipCreatePen1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":815024,"/size":288,"@id":"GetCommTimeouts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404896,"/size":100,"@id":"GetDateFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821584,"/size":224,"@id":"GetThreadSelectedCpuSets"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":197168,"/size":64,"@id":"InitializeInvariantSort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390736,"/size":2080,"@id":"QueryDosDeviceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":804976,"/size":16,"@id":"ResolveDelayLoadsFromDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847632,"/size":32,"@id":"SHMapIDListToSystemImageListIndexAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847536,"/size":32,"@id":"SHMapIDListToSystemImageListIndexAsync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733092,"/size":140,"@id":"ScrollConsoleScreenBufferInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50688,"/size":176,"@id":"SystemTimeToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373972,"/size":92,"@id":"Wow64DetectMachineTypeInternal"}

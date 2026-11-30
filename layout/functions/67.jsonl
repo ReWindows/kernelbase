@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":185828,"/size":132,"@id":"AllocTables"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122064,"/size":308,"@id":"BaseDllMapResourceIdW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":837816,"/size":80,"@id":"BasepUnInitComputerNameCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843440,"/size":25,"@id":"D3DKMTAdjustFullscreenGamma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843584,"/size":25,"@id":"D3DKMTAdjustFullscreenGamma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648320,"/size":112,"@id":"DsMakePasswordCredentialsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839268,"/size":396,"@id":"ExtractClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":730352,"/size":48,"@id":"FillConsoleOutputCharacterW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849888,"/size":32,"@id":"GetCurrentExpressionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849856,"/size":32,"@id":"GetCurrentExpressionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408648,"/size":280,"@id":"KGetUnlockSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384096,"/size":112,"@id":"OpenThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77040,"/size":164,"@id":"PathFindFileNameA"}
