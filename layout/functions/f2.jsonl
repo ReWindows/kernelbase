@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":883968,"/size":92,"@id":"??1?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":884256,"/size":92,"@id":"??1?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15772,"/size":143,"@id":"?CanonCombineSegs@@YAXPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36228,"/size":94,"@id":"?CreateIfRepairNeeded@ZuneMusicRepairer@@SAJPEBG0PEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252548,"/size":191,"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEAH@Z"}
@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":223632,"/size":352,"@id":"FindResourceExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":152,"@id":"GetStateRootFolderBase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532960,"/size":16,"@id":"GetVersion_WinBLUE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1036672,"/size":32,"@id":"HeapCompact"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036976,"/size":32,"@id":"HeapCompact"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558376,"/size":84,"@id":"IsBaseCheckAppcompatCacheExWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535104,"/size":16,"@id":"OleUIPromptUserA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":999088,"/size":96,"@id":"RegisterBadMemoryNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":999392,"/size":96,"@id":"RegisterBadMemoryNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564748,"/size":18,"@id":"__imp_load_PerfRegCloseKey"}
