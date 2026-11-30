@@ -625,9 +625,9 @@ unsafe extern "C" {
     #[link_name = "?DiscoverEndpointEx@@YAJPEBG00KKPEAKPEAW4MDMAuthPolicy@@PEAPEAG333@Z"]
     pub fn DiscoverEndpointEx(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: u32, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void) -> i32;
 
-    /// CFunc | PE Export | ABI __cdecl | ?DiscoveryAsync@@YAJPEAXPEBG1KP6AX0J1111@Z@Z
-    #[link_name = "?DiscoveryAsync@@YAJPEAXPEBG1KP6AX0J1111@Z@Z"]
-    pub fn DiscoveryAsync(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: *mut ::core::ffi::c_void) -> i32;
+    /// CFunc | PE Export | ABI __cdecl | ?DiscoveryAsync@@YAJPEAXPEBG11KP6AX0J1111@Z@Z
+    #[link_name = "?DiscoveryAsync@@YAJPEAXPEBG11KP6AX0J1111@Z@Z"]
+    pub fn DiscoveryAsync(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u32, p5: *mut ::core::ffi::c_void) -> i32;
 
     /// CFunc | PE Export | ABI __cdecl | ?FindDiscoveryServiceAsync@@YAJPEAXPEBGP6AX0J1H@Z@Z
     #[link_name = "?FindDiscoveryServiceAsync@@YAJPEAXPEBGP6AX0J1H@Z@Z"]

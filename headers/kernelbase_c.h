@@ -3680,6 +3680,7 @@ extern "C" {
 // Export: RegisterDeviceWithManagement (ABI unverified)
 // Export: RegisterDeviceWithManagementUsingAADCredentials (ABI unverified)
 // Export: RegisterDeviceWithManagementUsingAADDeviceCredentials (ABI unverified)
+// Export: RegisterDeviceWithManagementUsingAADDeviceCredentials2 (ABI unverified)
 // Export: RegisterServerForPMP (ABI unverified)
 // Export: RequireNetworkDuringMediaTaskCompletion (ABI unverified)
 // Export: RtwqAddPeriodicCallback (ABI unverified)
