@@ -1,18 +1,18 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6268,"/size":260,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@U3@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@53@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1399772,"/size":136,"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364480,"/size":1248,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1346120,"/size":120,"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507116,"/size":468,"@id":"BasepOpenShadowGlobalDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1203912,"/size":636,"@id":"FeatureTuningInitializeGlobals"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1581732,"/size":48,"@id":"Feature_TestReadyFlag__private_IsEnabledNoReportingNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1087040,"/size":16,"@id":"GetOEMCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1395760,"/size":256,"@id":"GetPackageDependencyInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1210568,"/size":92,"@id":"GetPtrCalDataByEra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1671404,"/size":92,"@id":"LUAIsShadowAdminEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1133104,"/size":208,"@id":"PathCreateFromUrlAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1443824,"/size":64,"@id":"ReadConsoleOutputAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1344672,"/size":160,"@id":"RegisterStateLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1093104,"/size":84,"@id":"StrChrNIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1283152,"/size":240,"@id":"UrlIsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1668608,"/size":19,"@id":"WdiGetQueuedResolutionId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1276420,"/size":96,"@id":"`anonymous namespace'::ShouldBrokerFromAppApi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1402844,"/size":136,"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418720,"/size":1248,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1350616,"/size":120,"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309368,"/size":456,"@id":"BasepOpenShadowGlobalDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1208344,"/size":636,"@id":"FeatureTuningInitializeGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1603636,"/size":48,"@id":"Feature_TestReadyFlag__private_IsEnabledNoReportingNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1082416,"/size":16,"@id":"GetOEMCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1398832,"/size":256,"@id":"GetPackageDependencyInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1215000,"/size":92,"@id":"GetPtrCalDataByEra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1694044,"/size":92,"@id":"LUAIsShadowAdminEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1130784,"/size":208,"@id":"PathCreateFromUrlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1450432,"/size":64,"@id":"ReadConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1349168,"/size":160,"@id":"RegisterStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1087168,"/size":84,"@id":"StrChrNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1287648,"/size":240,"@id":"UrlIsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1691248,"/size":19,"@id":"WdiGetQueuedResolutionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1280916,"/size":96,"@id":"`anonymous namespace'::ShouldBrokerFromAppApi"}

@@ -476,6 +476,9 @@ pub struct protected__static_class_fc_details_FeatureTuningTelemetryCore_____cde
 pub struct protected__static_class_fc_details_FeatureTuningTelemetry_____cdecl_fc_details_FeatureTuningTelemetry_Instance_void____2___lambda_1 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct protected__static_class_tip2_details_TestInProductionEnrichedTelemetry_____cdecl_tip2_details_TestInProductionEnrichedTelemetry_Instance_void____2___lambda_1 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct protected__static_class_tip2_details_TestInProductionTelemetry_____cdecl_tip2_details_TestInProductionTelemetry_Instance_void____2___lambda_1 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -551,6 +554,9 @@ pub struct tip2_details_StoredTipReportingInfo { _opaque: [u8; 0] }
 pub struct tip2_details_TestExpirationTimer { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct tip2_details_TestInProductionEnrichedTelemetry { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tip2_details_TestInProductionTelemetry { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -560,7 +566,13 @@ pub struct tip2_details_TestInProductionTelemetryDynamic { _opaque: [u8; 0] }
 pub struct tip2_details_TestReportingCache { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct tip2_details_TipProcessIdentityProvider { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tip2_details_TipRegistryAggregateResultsStorage { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_details_TipRegistryEnrichedAggregateResultsStorage { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip2_details_TipRegistryStorage { _opaque: [u8; 0] }
@@ -602,10 +614,19 @@ pub struct tip2_tip_test_class_tip2__details__merged_data_struct__tip_AddDepende
 pub struct tip2_vector_nothrow_struct_tip2__AggregateReport { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct tip2_vector_nothrow_struct_tip2__details__EnrichedAggregateReport { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tip2_vector_nothrow_struct_tip2__details__TestData { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip2_vector_nothrow_struct_tip2__test_flag { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_vector_nothrow_unsigned_char { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tip2_vector_nothrow_unsigned_int { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest { _opaque: [u8; 0] }

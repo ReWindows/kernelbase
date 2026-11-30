@@ -7,6 +7,7 @@
 {"@id":"?GetPackageFamilyNameFromConditionalAce@PackageLocationInformation@ARI@@SAJPEBGAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z","symbol_ids":["?GetPackageFamilyNameFromConditionalAce@PackageLocationInformation@ARI@@SAJPEBGAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z"]}
 {"@id":"?IsRequiredApiSetPresent@ScopedDisableBrokering@FileAPIs@Win32@@SA_NXZ","symbol_ids":["?IsRequiredApiSetPresent@ScopedDisableBrokering@FileAPIs@Win32@@SA_NXZ","Win32::FileAPIs::ScopedDisableBrokering::IsRequiredApiSetPresent"]}
 {"@id":"?get@?$static_lazy@VAppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@@details@wil@@QEAAPEAVAppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VAppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@@details@wil@@QEAAPEAVAppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@P6AXXZ@Z"]}
+{"@id":"?resize@?$vector_nothrow@E@tip2@@QEAA_N_K@Z","symbol_ids":["?resize@?$vector_nothrow@E@tip2@@QEAA_N_K@Z"]}
 {"@id":"AddAccessDeniedAce","symbol_ids":["AddAccessDeniedAce"]}
 {"@id":"BaseRegQueryInfoKeyOldInternal","symbol_ids":["BaseRegQueryInfoKeyOldInternal"]}
 {"@id":"CharLowerBuffA","symbol_ids":["CharLowerBuffA"]}
