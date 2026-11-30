@@ -58,6 +58,7 @@
 {"@id":"Tbsi_Physical_Presence_Command","symbol_ids":["Tbsi_Physical_Presence_Command"]}
 {"@id":"TriggerStorageCleanup","symbol_ids":["TriggerStorageCleanup"]}
 {"@id":"WcsGetDefaultColorProfile","symbol_ids":["WcsGetDefaultColorProfile"]}
+{"@id":"WebAuthNPluginFreePerformUvResponse","symbol_ids":["WebAuthNPluginFreePerformUvResponse"]}
 {"@id":"WofEnumEntries","symbol_ids":["WofEnumEntries"]}
 {"@id":"`anonymous namespace'::IsoTryObtainSuspendLock","symbol_ids":["`anonymous namespace'::IsoTryObtainSuspendLock"]}
 {"@id":"mmioSeek","symbol_ids":["mmioSeek"]}

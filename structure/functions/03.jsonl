@@ -5,7 +5,6 @@
 {"@id":"?NcaNetworkOpen@@YAKPEAXPEBU_GUID@@PEAPEAX@Z","symbol_ids":["?NcaNetworkOpen@@YAKPEAXPEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?OpenTraceWDLOAD@@YA_KPEAU_EVENT_TRACE_LOGFILEW@@@Z","symbol_ids":["?OpenTraceWDLOAD@@YA_KPEAU_EVENT_TRACE_LOGFILEW@@@Z"]}
 {"@id":"?_Log_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_Log_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_TriggerEnsurePackageIsRegistered@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_TriggerEnsurePackageIsRegistered@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AuthziInitializeAuditEventType","symbol_ids":["AuthziInitializeAuditEventType"]}
 {"@id":"BaseCopyStream$fin$0","symbol_ids":["BaseCopyStream$fin$0"]}
 {"@id":"CbsLoadSssFromTargetImage","symbol_ids":["CbsLoadSssFromTargetImage","LoadUpdateReserveManager"]}

@@ -65,6 +65,7 @@
 {"@id":"SymGetModuleBase64#1","symbol_ids":["SymGetModuleBase64"]}
 {"@id":"VidGetSystemTopology","symbol_ids":["VidGetSystemTopology"]}
 {"@id":"WebAuthNCtapManageGetDisplayCredentials","symbol_ids":["WebAuthNCtapManageGetDisplayCredentials"]}
+{"@id":"WebAuthNPluginGetAuthenticatorList","symbol_ids":["WebAuthNPluginGetAuthenticatorList"]}
 {"@id":"WlanQueryAutoConfigParameter","symbol_ids":["WlanQueryAutoConfigParameter"]}
 {"@id":"WsCloseServiceHost","symbol_ids":["WsCloseServiceHost","WsOpenServiceHost"]}
 {"@id":"__imp_load_BaseCheckAppcompatCacheExWorker","symbol_ids":["__imp_load_BaseCheckAppcompatCacheExWorker"]}

@@ -54,6 +54,7 @@
 {"@id":"WSCWriteProviderOrder","symbol_ids":["WSCWriteProviderOrder"]}
 {"@id":"WebAuthNCtapManageAuthenticatePin","symbol_ids":["WebAuthNCtapManageAuthenticatePin"]}
 {"@id":"WebAuthNGetCredentialIdFromAuthenticatorData","symbol_ids":["WebAuthNGetCredentialIdFromAuthenticatorData"]}
+{"@id":"WebAuthNSyncGetSyncStatus","symbol_ids":["WebAuthNSyncGetSyncStatus"]}
 {"@id":"WwanSmsDelete","symbol_ids":["WwanSmsDelete"]}
 {"@id":"`anonymous namespace'::LCIEPostMessageWithDISPPARAMS","symbol_ids":["`anonymous namespace'::LCIEPostMessageWithDISPPARAMS"]}
 {"@id":"`anonymous namespace'::LCIESetComponentApplicationData","symbol_ids":["`anonymous namespace'::LCIESetComponentApplicationData"]}

@@ -56,7 +56,7 @@
 {"@id":"Tbsip_Context_Close","symbol_ids":["Tbsip_Context_Close"]}
 {"@id":"UiaLookupId","symbol_ids":["UiaLookupId"]}
 {"@id":"UiaRaiseStructureChangedEvent","symbol_ids":["UiaRaiseStructureChangedEvent"]}
-{"@id":"WebAuthNIsUserVerifyingPlatformAuthenticatorAvailable","symbol_ids":["WebAuthNIsUserVerifyingPlatformAuthenticatorAvailable"]}
+{"@id":"WebAuthNEncodeMakeCredentialResponse","symbol_ids":["WebAuthNEncodeMakeCredentialResponse"]}
 {"@id":"WerUnregisterAppLocalDump","symbol_ids":["WerUnregisterAppLocalDump"]}
 {"@id":"WerpAddFileCallback","symbol_ids":["WerpAddFileCallback"]}
 {"@id":"WlanProfileIpConfigurationGetAddressList","symbol_ids":["WlanProfileIpConfigurationGetAddressList"]}

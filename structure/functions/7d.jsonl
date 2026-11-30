@@ -4,7 +4,6 @@
 {"@id":"?StringCchCopyNExW@@YAJPEAG_KPEBG1PEAPEAGPEA_KK@Z","symbol_ids":["?StringCchCopyNExW@@YAJPEAG_KPEBG1PEAPEAGPEA_KK@Z"]}
 {"@id":"?TpmGetSrkPublicKeyModulus@@YAJPEAIPEAE@Z","symbol_ids":["?TpmGetSrkPublicKeyModulus@@YAJPEAIPEAE@Z","?TpmGetTcgLog@@YAJPEAIPEAE@Z","?TpmGet_TpmVersionInfo@@YAJPEAIPEAE@Z","?TpmSelfTest@@YAJPEAIPEAE@Z"]}
 {"@id":"?_Decref@_Ref_count_base@std@@QEAAXXZ","symbol_ids":["?_Decref@_Ref_count_base@std@@QEAAXXZ"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_NiwTest@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_NiwTest@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"BaseUpdateAppcompatCache","symbol_ids":["BaseUpdateAppcompatCache"]}
 {"@id":"BasepCopyCreatorOwnerACE","symbol_ids":["BasepCopyCreatorOwnerACE"]}
 {"@id":"CfGetLastSyncStatus","symbol_ids":["CfGetLastSyncStatus"]}
@@ -58,6 +57,7 @@
 {"@id":"SystemTimeToFileTime","symbol_ids":["SystemTimeToFileTime"]}
 {"@id":"UrlCacheFindFirstEntry","symbol_ids":["UrlCacheFindFirstEntry"]}
 {"@id":"VariantToUInt64WithDefault","symbol_ids":["VariantToUInt64WithDefault"]}
+{"@id":"WebAuthNPluginFreeAuthenticatorList","symbol_ids":["WebAuthNPluginFreeAuthenticatorList"]}
 {"@id":"Wow64DetectMachineTypeInternal","symbol_ids":["Wow64DetectMachineTypeInternal"]}
 {"@id":"Wow64DetermineEnvironment","symbol_ids":["Wow64DetermineEnvironment"]}
 {"@id":"`anonymous namespace'::GlobalThreadState","symbol_ids":["`anonymous namespace'::GlobalThreadState"]}

@@ -4,7 +4,6 @@
 {"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","symbol_ids":["?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","StateSpace::GetHive"]}
 {"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z","wil::details_abi::RawUsageIndex::RecordUsageInternal"]}
 {"@id":"?Remove@TransientContextList@PackageDependency@ARI@@QEAAPEAVTransientContext@23@PEBG@Z","symbol_ids":["?Remove@TransientContextList@PackageDependency@ARI@@QEAAPEAVTransientContext@23@PEBG@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_TriggerEnsurePackageIsRegistered@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_TriggerEnsurePackageIsRegistered@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"ADsFreeEnumerator","symbol_ids":["ADsFreeEnumerator"]}
 {"@id":"BaseRegOpenClassKey","symbol_ids":["BaseRegOpenClassKey"]}
 {"@id":"BasepIsProcessLongPathAwareByManifest","symbol_ids":["BasepIsProcessLongPathAwareByManifest"]}

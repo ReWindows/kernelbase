@@ -54,6 +54,7 @@
 {"@id":"ServiceTriggerEnumerateTransferredSockets","symbol_ids":["ServiceTriggerEnumerateTransferredSockets"]}
 {"@id":"SetNetworkInformation","symbol_ids":["SetNetworkInformation"]}
 {"@id":"ToplGraphAddVertex","symbol_ids":["ToplGraphAddVertex","WerpTraceSnapshotStatistics"]}
+{"@id":"WebAuthNSyncFreeTrustedDeviceList","symbol_ids":["WebAuthNSyncFreeTrustedDeviceList"]}
 {"@id":"mySysReAllocStringLen","symbol_ids":["mySysReAllocStringLen"]}
 {"@id":"sqlite3_busy_handler","symbol_ids":["sqlite3_busy_handler"]}
 {"@id":"sqlite3_result_pointer","symbol_ids":["sqlite3_result_pointer"]}

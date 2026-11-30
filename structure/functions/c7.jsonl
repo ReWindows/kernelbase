@@ -1,4 +1,3 @@
-{"@id":"??0?$unique_any_t@V?$unique_storage@U?$handle_invalid_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??0?$unique_any_t@V?$unique_storage@U?$handle_invalid_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
 {"@id":"?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z","symbol_ids":["?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z","ARI::DependencyMiniRepository::BuildFilenameForPackage"]}
 {"@id":"?GetDigest@CryptoProvider@Common@@QEAAJPEAUCOMMON_BYTES@2@@Z","symbol_ids":["?GetDigest@CryptoProvider@Common@@QEAAJPEAUCOMMON_BYTES@2@@Z","Common::CryptoProvider::GetDigest"]}
 {"@id":"?IsInRange@StateFileTime@@SA_NAEBU_FILETIME@@00@Z","symbol_ids":["?IsInRange@StateFileTime@@SA_NAEBU_FILETIME@@00@Z"]}

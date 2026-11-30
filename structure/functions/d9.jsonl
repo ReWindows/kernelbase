@@ -52,6 +52,7 @@
 {"@id":"UnhookWindowsHookEx","symbol_ids":["UnhookWindowsHookEx"]}
 {"@id":"ValidateLocaleFile","symbol_ids":["ValidateLocaleFile"]}
 {"@id":"VarBoolFromR4","symbol_ids":["VarBoolFromR4","VarI2FromR4"]}
+{"@id":"WebAuthNDecodeMakeCredentialRequest","symbol_ids":["WebAuthNDecodeMakeCredentialRequest"]}
 {"@id":"WerUnregisterCustomMetadata","symbol_ids":["WerUnregisterCustomMetadata"]}
 {"@id":"WlanEnumAllInterfaces","symbol_ids":["WlanEnumAllInterfaces"]}
 {"@id":"Wow64NtCreateKey","symbol_ids":["Wow64NtCreateKey"]}

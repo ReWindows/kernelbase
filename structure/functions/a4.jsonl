@@ -53,6 +53,7 @@
 {"@id":"TracePrintfExA","symbol_ids":["TracePrintfExA"]}
 {"@id":"TrimDSNameBy","symbol_ids":["TrimDSNameBy"]}
 {"@id":"VariantToStringWithDefault","symbol_ids":["VariantToStringWithDefault"]}
+{"@id":"WebAuthNPluginIsProviderSupported","symbol_ids":["WebAuthNPluginIsProviderSupported","WebAuthNSyncIsProviderSupported"]}
 {"@id":"WebAuthNSyncOTSApi","symbol_ids":["WebAuthNSyncOTSApi"]}
 {"@id":"WerpGetHeaderFromProcess","symbol_ids":["WerpGetHeaderFromProcess"]}
 {"@id":"WriteStoreContentTypesProps","symbol_ids":["WriteStoreContentTypesProps"]}

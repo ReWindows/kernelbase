@@ -6,7 +6,6 @@
 {"@id":"?TestClose@ProcessTestManager@details@tip2@@QEAAXPEAUHTIPTEST__@@@Z","symbol_ids":["?TestClose@ProcessTestManager@details@tip2@@QEAAXPEAUHTIPTEST__@@@Z"]}
 {"@id":"?ValidateType@SettingsTypeSystem@@SAJW4tag_STATE_VALUE_TYPE@@I@Z","symbol_ids":["?ValidateType@SettingsTypeSystem@@SAJW4tag_STATE_VALUE_TYPE@@I@Z","SettingsTypeSystem::ValidateType"]}
 {"@id":"?WriteUint@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NI@Z","symbol_ids":["?WriteUint@?$Writer@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NI@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_LoggingForAddDependencyToProcessPackageGraph@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_LoggingForAddDependencyToProcessPackageGraph@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?u32toa@internal@rapidjson@@YAPEADIPEAD@Z","symbol_ids":["?u32toa@internal@rapidjson@@YAPEADIPEAD@Z"]}
 {"@id":"ASN1BEREncU32","symbol_ids":["ASN1BEREncU32"]}
 {"@id":"AllowDarkModeForWindowWithTelemetryId","symbol_ids":["AllowDarkModeForWindowWithTelemetryId"]}

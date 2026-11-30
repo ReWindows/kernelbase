@@ -49,6 +49,7 @@
 {"@id":"SetupDiCallClassInstaller","symbol_ids":["SetupDiCallClassInstaller"]}
 {"@id":"StrCpyNW#1","symbol_ids":["StrCpyNW"]}
 {"@id":"UiaNodeFromHandle","symbol_ids":["UiaNodeFromHandle"]}
+{"@id":"WebAuthNSyncGetTrustedDeviceList","symbol_ids":["WebAuthNSyncGetTrustedDeviceList"]}
 {"@id":"WlanSetProfileCustomUserData","symbol_ids":["WlanSetProfileCustomUserData"]}
 {"@id":"WsResetMetadata","symbol_ids":["WsResetMetadata"]}
 {"@id":"WwanScan","symbol_ids":["WwanScan"]}

@@ -73,6 +73,7 @@
 {"@id":"SetThreadIdealProcessor","symbol_ids":["SetThreadIdealProcessor"]}
 {"@id":"TestUnlockData","symbol_ids":["TestUnlockData"]}
 {"@id":"VarDateFromCy","symbol_ids":["VarDateFromCy","VarR8FromCy"]}
+{"@id":"WebAuthNPluginFreeAddAuthenticatorResponse","symbol_ids":["WebAuthNPluginFreeAddAuthenticatorResponse"]}
 {"@id":"WebCreateUri","symbol_ids":["WebCreateUri"]}
 {"@id":"WinStationSetAutologonPassword","symbol_ids":["WinStationSetAutologonPassword"]}
 {"@id":"WsReadBody","symbol_ids":["WsReadBody"]}

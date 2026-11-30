@@ -56,6 +56,7 @@
 {"@id":"VarRound","symbol_ids":["VarRound"]}
 {"@id":"WFDStartBackgroundDiscoveryInt","symbol_ids":["WFDStartBackgroundDiscoveryInt"]}
 {"@id":"WebAuthNCancelCurrentOperation","symbol_ids":["WebAuthNCancelCurrentOperation"]}
+{"@id":"WebAuthNFreeDecodedMakeCredentialRequest","symbol_ids":["WebAuthNFreeDecodedMakeCredentialRequest"]}
 {"@id":"WerpStringIsValidXmlElementName","symbol_ids":["WerpStringIsValidXmlElementName"]}
 {"@id":"WlanPrivateGetAnqpVenueUrl","symbol_ids":["WlanPrivateGetAnqpVenueUrl"]}
 {"@id":"WlanPrivateGetBssInfo","symbol_ids":["WlanPrivateGetBssInfo"]}

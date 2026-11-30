@@ -51,6 +51,7 @@
 {"@id":"WSAStringToAddressA","symbol_ids":["WSAStringToAddressA"]}
 {"@id":"WSDCreateDeviceProxy","symbol_ids":["WSDCreateDeviceProxy"]}
 {"@id":"WcsAssociateColorProfileWithDevice","symbol_ids":["WcsAssociateColorProfileWithDevice"]}
+{"@id":"WebAuthNPluginAuthenticatorAddCredentials","symbol_ids":["WebAuthNPluginAuthenticatorAddCredentials"]}
 {"@id":"WinHttpSetTimeouts","symbol_ids":["WinHttpSetTimeouts"]}
 {"@id":"WldpAddDeveloperCertificateForDynamicCodeTrust","symbol_ids":["WldpAddDeveloperCertificateForDynamicCodeTrust"]}
 {"@id":"WmiQueryAllDataMultipleW","symbol_ids":["WmiQueryAllDataMultipleW"]}

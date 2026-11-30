@@ -44,6 +44,7 @@
 {"@id":"RegisterClassExW","symbol_ids":["RegisterClassExW"]}
 {"@id":"SystemFunction001","symbol_ids":["SystemFunction001"]}
 {"@id":"WdiGetClientActivityId","symbol_ids":["WdiGetClientActivityId","WdiGetDiagnosticModuleId","WdiGetInstanceId","WdiGetParameterDiagnosticModuleId","WdiOpenInstance","WdiResolve"]}
+{"@id":"WebAuthNSyncRemoveTrustedDevice","symbol_ids":["WebAuthNSyncRemoveTrustedDevice"]}
 {"@id":"WinHttpCrackUrl","symbol_ids":["WinHttpCrackUrl"]}
 {"@id":"WindowFromDC","symbol_ids":["WindowFromDC"]}
 {"@id":"`WerpInitPEBStore'::`1'::fin$0","symbol_ids":["`WerpInitPEBStore'::`1'::fin$0"]}
