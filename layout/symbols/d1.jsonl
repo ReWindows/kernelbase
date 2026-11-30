@@ -103,7 +103,7 @@
 {"/rva":829752,"/size":0,"/vaddr":6443280696,"@id":"__imp_RtlGetAppContainerSidType"}
 {"/rva":830632,"/size":0,"/vaddr":6443281576,"@id":"__imp_RtlInitString"}
 {"/rva":829392,"/size":0,"/vaddr":6443280336,"@id":"__imp_strncat"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_PackageSidFromFamilyName"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_PackageSidFromFamilyName"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l2_1_1_StgOpenStorageEx"}
 {"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"api_ms_win_core_com_private_l1_1_1_InternalCallFrameExceptionFilter"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_downlevel_ole32_l1_1_0_CoCreateFreeThreadedMarshaler"}

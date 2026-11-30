@@ -105,6 +105,6 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SHDuplicateEncryptionInfoFile"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_UsersLibrariesFolderUI_CreateInstance"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_BeginBufferedPaint"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaDeleteCapabilityCert"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaDeleteCapabilityCert"}
 {"/rva":1804040,"/size":0,"/vaddr":6444254984,"@id":"hLangGroupsKey"}
 {"/rva":330192,"/size":0,"/vaddr":6442781136,"@id":"lstrlen"}

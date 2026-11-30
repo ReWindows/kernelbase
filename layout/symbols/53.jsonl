@@ -84,7 +84,7 @@
 {"/rva":827992,"/size":0,"/vaddr":6443278936,"@id":"__imp_NtQueryValueKey"}
 {"/rva":827704,"/size":0,"/vaddr":6443278648,"@id":"__imp_RtlUnicodeToMultiByteN"}
 {"/rva":827744,"/size":0,"/vaddr":6443278688,"@id":"__imp_RtlUpcaseUnicodeChar"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetSystemMetadataPath"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetSystemMetadataPath"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_2_0_CreateStateSubcontainer"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_1_CoAllowUnmarshalerCLSID"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_0_InternalRegisterWindowPropInterface"}

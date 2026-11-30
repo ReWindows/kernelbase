@@ -82,7 +82,7 @@
 {"/rva":490480,"/size":32,"/vaddr":6442941424,"@id":"__imp_load_DsUnBindWWorker"}
 {"/rva":857920,"/size":0,"/vaddr":6443308864,"@id":"__sz_ext_ms_win_kernel32_file_l1_1_0_dll"}
 {"/rva":493616,"/size":128,"/vaddr":6442944560,"@id":"__tailMerge_ext_ms_win_kernel32_registry_l1_1_0_dll"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"api_ms_win_core_slapi_l1_1_0_SLQueryLicenseValueFromApp2"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"api_ms_win_core_slapi_l1_1_0_SLQueryLicenseValueFromApp2"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_mm_misc_l1_1_1_mmioCreateChunk"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_security_credentials_l2_1_0_CredProfileUnloaded"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_service_management_l2_1_0_ChangeServiceConfig2W"}
@@ -109,4 +109,4 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_2_SoundSentry"}
 {"/rva":491792,"/size":32,"/vaddr":6442942736,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorClose"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_session_winsta_l1_1_0_WinStationIsSessionPermitted"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHOpenFolderAndSelectItems"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHOpenFolderAndSelectItems"}

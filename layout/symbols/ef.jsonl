@@ -106,7 +106,7 @@
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_com_ole32_l1_1_0_DeletePatternAndExtensionTables"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_com_ole32_l1_1_1_ClipboardProcessUninitialize"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_policy_l1_1_0_PolicyManager_GetWiFiPolicy_AllowWiFi"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmGetColorizationColor"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmGetColorizationColor"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_draw_l1_1_2_SetStretchBltMode"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gui_ieui_l1_1_0_ClearTopmostVisual"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_kernel32_transacted_l1_1_0_RemoveDirectoryTransactedW"}
@@ -118,6 +118,6 @@
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_security_credui_l1_1_1_SspiPromptForCredentialsW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_security_vaultcli_l1_1_0_VaultGetItemType"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CDBurn_GetCDInfo"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_usp10_l1_1_0_ScriptPlace"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_usp10_l1_1_0_ScriptPlace"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtIntAssertConfig"}
 {"/rva":827448,"/size":0,"/vaddr":6443278392,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}

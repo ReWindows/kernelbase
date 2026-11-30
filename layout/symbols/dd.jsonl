@@ -95,9 +95,9 @@
 {"/rva":458432,"/size":0,"/vaddr":6442909376,"@id":"WerpResetTransientImageCacheStatistics"}
 {"/rva":1859968,"/size":0,"/vaddr":6444310912,"@id":"__imp_IsSyncForegroundPolicyRefreshWorker"}
 {"/rva":829104,"/size":0,"/vaddr":6443280048,"@id":"__imp_NtDuplicateObject"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetCurrentPackageApplicationResourcesContext"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_GetCurrentPackageApplicationResourcesContext"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_GetEffectivePackageStatusForUser"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetCurrentPackageApplicationResourcesContext"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_GetCurrentPackageApplicationResourcesContext"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_GetEffectivePackageStatusForUser"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_0_CloseStateAtom"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_1_OpenStateExplicit"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_2_SaveStateRootFolderPath"}
@@ -129,7 +129,7 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_2_IsDlgButtonChecked"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_menu_l1_1_1_GetMenuItemInfoW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_EnumDisplayMonitors"}
-{"/rva":492656,"/size":0,"/vaddr":6442943600,"@id":"ext_ms_win_security_chambers_l1_1_0_GetCapabilitySidsEx"}
+{"/rva":492672,"/size":0,"/vaddr":6442943616,"@id":"ext_ms_win_security_chambers_l1_1_0_GetCapabilitySidsEx"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_TryVirtualDiscImageDriveEject"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_shell32_l1_2_1_ExtractIconW"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_usp10_l1_1_0_ScriptStringAnalyse"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_usp10_l1_1_0_ScriptStringAnalyse"}

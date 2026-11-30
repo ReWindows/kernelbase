@@ -83,12 +83,12 @@
 {"/rva":1059072,"/size":0,"/vaddr":6443510016,"@id":"c_Pmap_ext_ms_win_shell32_shellcom_l1_1_0"}
 {"/rva":1118424,"/size":0,"/vaddr":6443569368,"@id":"c_Pmap_winbio"}
 {"/rva":1049176,"/size":0,"/vaddr":6443500120,"@id":"c_pszAllocatedChunksBitmapKey"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_onecore_shellremindersapi_l1_1_0_Shell_FindFirstReminder"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_onecore_shellremindersapi_l1_1_0_Shell_FindFirstReminder"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_ReadStateAtomValue"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_audiocore_pal_l1_1_0_GetDefaultEndpointForCategory"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_audiocore_pal_l1_1_0_GetDefaultEndpointForCategory"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterResourceControl"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_dm_l1_1_0_DMUI_SyncMLAlertGetResults"}
-{"/rva":492656,"/size":0,"/vaddr":6442943600,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpUtilQueryPolicy"}
+{"/rva":492672,"/size":0,"/vaddr":6442943616,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpUtilQueryPolicy"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_metafile_l1_1_2_SetMetaFileBitsEx"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_draw_l1_1_0_RedrawWindow"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_menu_l1_1_1_GetMenuDefaultItem"}
@@ -103,6 +103,6 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_session_wtsapi32_l1_1_0_WTSEnumerateProcessesExW"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_shell_shell32_l1_2_0_SHChangeNotify"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_uiacore_l1_1_2_UiaClientsAreListening"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_uiacore_l1_1_2_UiaRaiseTextEditTextChangedEvent"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_uiacore_l1_1_2_UiaRaiseTextEditTextChangedEvent"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_wlan_scard_l1_1_0_SCardReleaseContext"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanGetProfile"}

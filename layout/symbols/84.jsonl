@@ -104,8 +104,8 @@
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_onecore_appmodel_pacmanclient_l1_1_0_PacManClient"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_WPUnsignedAppAllowed"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_com_ole32_l1_1_3_ClipboardProcessUninitialize"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_dwmapidxgi_ext_l1_1_0_DwmpAllocateSecurityDescriptor"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpSetEnterpriseIdForClipboard"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_dwmapidxgi_ext_l1_1_0_DwmpAllocateSecurityDescriptor"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpSetEnterpriseIdForClipboard"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_dc_create_l1_1_1_DeleteDC"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_font_l1_1_1_TranslateCharsetInfo"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_font_l1_1_2_EnumFontsW"}
@@ -122,5 +122,5 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_Printjob_GetPidl"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_knownfolderext_l1_1_0_SHGetKnownFolderPath_Extension"}
 {"/rva":492272,"/size":0,"/vaddr":6442943216,"@id":"ext_ms_win_smbshare_sscore_l1_1_0_SsCoreExtMiApplicationNewSession"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_uiacore_l1_1_1_UiaHostProviderFromHwnd"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsCalculateFlyoutPlacement"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_uiacore_l1_1_1_UiaHostProviderFromHwnd"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsCalculateFlyoutPlacement"}

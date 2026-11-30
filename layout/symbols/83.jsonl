@@ -89,10 +89,10 @@
 {"/rva":831576,"/size":0,"/vaddr":6443282520,"@id":"__imp_RtlDeleteTimerQueueEx"}
 {"/rva":827600,"/size":0,"/vaddr":6443278544,"@id":"__imp_RtlInitAnsiString"}
 {"/rva":484528,"/size":32,"/vaddr":6442935472,"@id":"__imp_load_BaseRegDeleteKeyEx"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_InvalidateAppModelVersionCache"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_InvalidateAppModelVersionCache"}
 {"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"api_ms_win_core_com_l1_1_0_CoGetCurrentProcess"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_0_StringFromCLSID"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"api_ms_win_core_textinput_client_l1_1_0_TextInputClientCreate"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"api_ms_win_core_textinput_client_l1_1_0_TextInputClientCreate"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_IUnknown_SetSite"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_security_base_l1_2_0_DuplicateTokenEx"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_security_lsalookup_ansi_l2_1_0_LookupPrivilegeDisplayNameA"}
@@ -105,7 +105,7 @@
 {"/rva":946248,"/size":0,"/vaddr":6443397192,"@id":"c_Pmap_ext_ms_win_biometrics_winbio_l1_1_0"}
 {"/rva":1016736,"/size":0,"/vaddr":6443467680,"@id":"c_Pmap_ext_ms_win_ntuser_touch_hittest_l1_1_0"}
 {"/rva":1029072,"/size":0,"/vaddr":6443480016,"@id":"c_Pmap_ext_ms_win_ras_rasman_l1_1_0"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_PropBag_Deserialize"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_PropBag_Deserialize"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_advapi32_registry_l1_1_0_BaseRegCloseKey"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_CluFreeFaultDomainInfo"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_core_resourcepolicy_l1_1_0_FreeGameConfigStoreClient"}

@@ -73,8 +73,8 @@
 {"/rva":814512,"/size":48,"/vaddr":6443265456,"@id":"UiaOnGetObject"}
 {"/rva":639808,"/size":176,"/vaddr":6443090752,"@id":"UrlGetLocationA"}
 {"/rva":828296,"/size":0,"/vaddr":6443279240,"@id":"__imp_EtwEventRegister"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_l1_1_1_FindPackagesByPackageFamily"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_l1_1_1_GetPackageFamilyNameFromToken"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_l1_1_1_FindPackagesByPackageFamily"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_l1_1_1_GetPackageFamilyNameFromToken"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_2_0_SubscribeStateChangeNotification"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_1_CLSIDFromProgID"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_IsWindowEnabled"}
@@ -98,4 +98,4 @@
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_RegisterForPackageLifeCycleNotification"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_OpenThemeDataEx"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_winbici_l1_1_0_RegisterNoOptDatapoint"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreatePhoneAppBarProxy"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreatePhoneAppBarProxy"}

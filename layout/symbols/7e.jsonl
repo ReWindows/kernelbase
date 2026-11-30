@@ -96,11 +96,11 @@
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_ApplyAdditionalAclsOnStateRootRegistry"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_GetRoamingLastObservedChangeTime"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterRegDeleteValueForceSync"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_firewallapi_webproxy_l1_1_1_IsFirewallInCoExistanceMode"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_firewallapi_webproxy_l1_1_1_IsFirewallInCoExistanceMode"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_draw_l1_1_2_SetLayout"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_font_l1_1_2_GetCharABCWidthsW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_globalization_input_l1_1_0_WGIGetCurrentInputLanguage"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMEPalUpdateTopologyAttributes"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMEPalUpdateTopologyAttributes"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_mrmcorer_environment_l1_1_0_MrtValidateQualifierValue"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_networking_wcmapi_l1_1_0_WcmQueryProperty"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_1_DialogBoxIndirectParamA"}
@@ -114,7 +114,7 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_printer_winspool_l1_1_0_SetPrinterW"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_ras_rasapi32_l1_1_1_RasConnectionNotificationW"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_ras_rasapi32_l1_1_1_RasGetAutodialAddressA"}
-{"/rva":492656,"/size":0,"/vaddr":6442943600,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamrRemoveMemberFromAlias"}
+{"/rva":492672,"/size":0,"/vaddr":6442943616,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamrRemoveMemberFromAlias"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_security_tokenbrokerui_l1_1_0_TokenBrokerGetPushCookieMonikers"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_shell32_shellfolders_l1_1_1_SHGetKnownFolderPath"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CreateQosRecorder"}

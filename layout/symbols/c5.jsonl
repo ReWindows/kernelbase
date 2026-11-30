@@ -103,7 +103,7 @@
 {"/rva":1145392,"/size":0,"/vaddr":6443596336,"@id":"c_Omap_d2d1"}
 {"/rva":1011744,"/size":0,"/vaddr":6443462688,"@id":"c_Pmap_ext_ms_win_ntuser_powermanagement_l1_1_0"}
 {"/rva":1121728,"/size":0,"/vaddr":6443572672,"@id":"c_Pmap_regapi"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioCloseFramework"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioCloseFramework"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_1_ClusterRegSetValue"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_policy_l1_1_0_PolicyManager_GetSearchPolicy_SafeSearchPermissions"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_fsutilext_ulib_l1_1_0_FindNextVolumeMountPointWStub"}

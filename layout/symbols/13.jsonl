@@ -89,7 +89,7 @@
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_0_CoReactivateObject"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_CoVrfCheckThreadState"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_core_winrt_roparameterizediid_l1_1_0_RoParameterizedTypeExtraGetTypeSignature"}
-{"/rva":492912,"/size":0,"/vaddr":6442943856,"@id":"api_ms_win_http_time_l1_1_0_InternetTimeToSystemTimeW"}
+{"/rva":492928,"/size":0,"/vaddr":6442943872,"@id":"api_ms_win_http_time_l1_1_0_InternetTimeToSystemTimeW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_rtcore_ntuser_window_l1_1_0_GetWindowLongA"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_security_base_l1_2_0_InitializeAcl"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_security_cryptoapi_l1_1_0_CryptSetProviderW"}
@@ -106,7 +106,7 @@
 {"/rva":1119520,"/size":0,"/vaddr":6443570464,"@id":"c_Pmap_urlmon"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_onecore_shellchromeapi_l1_1_0_Shell_IsLocked"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_policy_l1_1_0_PolicyManager_GetSystemPolicy_AllowTelemetry"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmpRenderFlick"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmpRenderFlick"}
 {"/rva":492272,"/size":0,"/vaddr":6442943216,"@id":"ext_ms_win_mf_pal_l1_1_0_MFPalShouldCheckFullScreen"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_net_vpn_l1_1_0_VpnCmIpRuleDelete"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_keyboard_l1_1_0_GetAsyncKeyState"}

@@ -123,8 +123,8 @@
 {"/rva":975504,"/size":0,"/vaddr":6443426448,"@id":"c_Pmap_ext_ms_win_gdi_metafile_l1_1_1"}
 {"/rva":1122880,"/size":0,"/vaddr":6443573824,"@id":"c_Pmap_oledlg"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_advapi32_encryptedfile_l1_1_0_EncryptFileW"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioGetCredentialState"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothRemoveDevice"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioGetCredentialState"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothRemoveDevice"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_2_CoInitialize"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpChangeMachineName"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpQueryService"}
@@ -134,6 +134,6 @@
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_networking_wlanapi_l1_1_0_WlanSetProfile"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_keyboard_l1_1_0_GetKeyboardLayout"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_ole32_oleautomation_l1_1_0_SetOleautModule"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_rpc_ssl_l1_1_0_GeneratePrincipalName"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_rpc_ssl_l1_1_0_GeneratePrincipalName"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_security_vaultcli_l1_1_0_VaultFree"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_FilePlaceholder_CreateInstance"}

@@ -67,10 +67,10 @@
 {"/rva":831400,"/size":0,"/vaddr":6443282344,"@id":"__imp_NtReleaseSemaphore"}
 {"/rva":488960,"/size":32,"/vaddr":6442939904,"@id":"__imp_load_RsopLoggingEnabledInternalWorker"}
 {"/rva":488848,"/size":20,"/vaddr":6442939792,"@id":"__imp_load_WerSetFlagsWorker"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetPackageSecurityProperty"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetPackageSecurityProperty"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_1_CoQueryAuthenticationServices"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l2_1_1_StgOpenStorageOnILockBytes"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"api_ms_win_coreui_secruntime_l1_1_0_OpenProcessForQuery"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"api_ms_win_coreui_secruntime_l1_1_0_OpenProcessForQuery"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_security_base_l1_2_0_AdjustTokenGroups"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_service_winsvc_l1_2_0_ControlService"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_PathCompactPathExW"}

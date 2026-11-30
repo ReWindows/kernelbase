@@ -80,7 +80,7 @@
 {"/rva":1061356,"/size":0,"/vaddr":6443512300,"@id":"UIA_Transform2ZoomMaximumPropertyId"}
 {"/rva":823632,"/size":0,"/vaddr":6443274576,"@id":"WTSEnumerateProcessesExA"}
 {"/rva":829448,"/size":0,"/vaddr":6443280392,"@id":"__imp_PssNtWalkSnapshot"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_l1_1_0_GetCurrentPackagePath"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_l1_1_0_GetCurrentPackagePath"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_biplmapi_l1_1_2_BiNotifyNewSession"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"api_ms_win_core_biptcltapi_l1_1_3_BiPtQueryBrokeredEvent"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_0_InternalGetWindowPropInterface"}
@@ -93,7 +93,7 @@
 {"/rva":894704,"/size":0,"/vaddr":6443345648,"@id":"c_Pmap_api_ms_win_mm_misc_l1_1_1"}
 {"/rva":1147144,"/size":0,"/vaddr":6443598088,"@id":"c_Pmap_appxapplicabilityengine"}
 {"/rva":1067760,"/size":0,"/vaddr":6443518704,"@id":"c_Pmap_ext_ms_win_winrt_storage_removable_l1_1_0"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_RegisterOnBeforeHostRunningInBackgroundCallback"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_RegisterOnBeforeHostRunningInBackgroundCallback"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_resutils_l1_1_1_ResUtilEnumResourcesEx"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_2_IsRoInitializeASTAAllowedInDesktop"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_metafile_l1_1_2_PlayEnhMetaFile"}
@@ -109,6 +109,6 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_private_l1_1_0_SetThreadInputBlocked"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_private_l1_2_0_GetPointerFrameArrivalTimes"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_QueryDisplayConfig"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_security_authbrokerui_l1_1_0_DirectUIInitProc"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_security_authbrokerui_l1_1_0_DirectUIInitProc"}
 {"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_session_winsta_l1_1_0_WinStationConnectAndLockDesktop"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_StopQuiescing"}

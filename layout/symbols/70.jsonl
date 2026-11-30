@@ -81,8 +81,8 @@
 {"/rva":832152,"/size":0,"/vaddr":6443283096,"@id":"__imp_RtlSetEnvironmentVar"}
 {"/rva":828928,"/size":0,"/vaddr":6443279872,"@id":"__imp_TpAllocCleanupGroup"}
 {"/rva":484912,"/size":32,"/vaddr":6442935856,"@id":"__imp_load_BaseRegRestoreKey"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetCurrentPackageContext"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_l1_1_0_GetCurrentPackageInfo"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetCurrentPackageContext"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_l1_1_0_GetCurrentPackageInfo"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_2_GetAlternatePackageRoots"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"api_ms_win_core_psm_plm_l1_1_2_PsmQueryApplicationInterferenceCount"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_EnableWindow"}
@@ -98,12 +98,12 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_PropBag_GetProperty"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_MdilBindPackage"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_WPGetSignatureOriginForSL"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_audiocore_policymanager_l1_1_0_ActivateAudioPolicyManagerExtension"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_audiocore_policymanager_l1_1_0_ActivateAudioPolicyManagerExtension"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_bluetooth_apis_private_l1_1_0_BluetoothFindNextProtocolEntry"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_GetClusterNodeId"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_1_Ole32DllGetClassObject"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_com_ole32_l1_1_3_OleRegEnumVerbs"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_com_ole32_l1_1_3_OleRegGetUserType"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_com_ole32_l1_1_3_OleRegEnumVerbs"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_com_ole32_l1_1_3_OleRegGetUserType"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_font_l1_1_0_GetFontData"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_globalization_input_l1_1_0_WGIUpdateGlobalSpellerKey"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_1_CheckDlgButton"}

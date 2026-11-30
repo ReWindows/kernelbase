@@ -81,7 +81,7 @@
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"api_ms_win_core_com_private_l1_1_1_CleanupComl2StateInAllTls"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_core_debug_minidump_l1_1_0_MiniDumpReadDumpStream"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_downlevel_ole32_l1_1_0_FreePropVariantArray"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"api_ms_win_gaming_tcui_l1_1_0_ShowTitleAchievementsUI"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"api_ms_win_gaming_tcui_l1_1_0_ShowTitleAchievementsUI"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_0_GetPointerInfoHistory"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"api_ms_win_security_trustee_l1_1_0_BuildImpersonateTrusteeW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_service_winsvc_l1_1_0_QueryServiceConfig2A"}
@@ -95,7 +95,7 @@
 {"/rva":960448,"/size":0,"/vaddr":6443411392,"@id":"c_Pmap_ext_ms_win_core_bi_service_l1_1_0"}
 {"/rva":967040,"/size":0,"/vaddr":6443417984,"@id":"c_Pmap_ext_ms_win_dwmapi_ext_l1_1_0"}
 {"/rva":1045648,"/size":0,"/vaddr":6443496592,"@id":"c_Pmap_ext_ms_win_session_wtsapi32_l1_1_0"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_InitializeEmClient"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_InitializeEmClient"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_advapi32_registry_l1_1_0_BaseRegDeleteValue"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_ApplyAdditionalAclsOnStateRootRegistry"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_font_l1_1_1_GetFontRealizationInfo"}
@@ -103,7 +103,7 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_imm_l1_1_1_ImmGetCompositionStringA"}
 {"/rva":492304,"/size":16,"/vaddr":6442943248,"@id":"ext_ms_win_kernel32_package_l1_1_2_PackageFullNameFromId"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_kernel32_windowserrorreporting_l1_1_1_WerUnregisterRuntimeExceptionModuleWorker"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_msa_device_l1_1_0_MsaDevice_GenerateEcsdaP256Signature"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_msa_device_l1_1_0_MsaDevice_GenerateEcsdaP256Signature"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_keyboard_l1_1_0_GetKeyState"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_message_l1_1_1_SendMessageTimeoutW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_misc_l1_5_0_ScrollDC"}

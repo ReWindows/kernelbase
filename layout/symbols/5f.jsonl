@@ -101,7 +101,7 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_advapi32_safer_l1_1_0_SaferCreateLevel"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_DeleteAppxMetadataProfile"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_PublishStateChangeNotification"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_audiocore_pal_l1_1_0_RegisterForCategoryEndpointChangeNotification"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_audiocore_pal_l1_1_0_RegisterForCategoryEndpointChangeNotification"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpGetIsManaged"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_draw_l1_1_1_Polyline"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_private_l1_1_0_DwmGetRedirectionStyle"}
@@ -113,9 +113,9 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_1_BringWindowToTop"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_3_CreateWindowExA"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_rtcore_gdi_rgn_l1_1_1_SetPolyFillMode"}
-{"/rva":492656,"/size":0,"/vaddr":6442943600,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamrLookupNamesInDomain2"}
+{"/rva":492672,"/size":0,"/vaddr":6442943616,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamrLookupNamesInDomain2"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardReconnect"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_1_SetupDiEnumDeviceInfo"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_StartQuiescing"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_winbici_l1_1_0_RecordScenarioQos"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_wpn_phoneext_l1_1_0_GetCallingProcessPhoneAppId"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_wpn_phoneext_l1_1_0_GetCallingProcessPhoneAppId"}

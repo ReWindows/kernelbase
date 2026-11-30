@@ -80,8 +80,8 @@
 {"/rva":827568,"/size":0,"/vaddr":6443278512,"@id":"__imp_NtQuerySecurityObject"}
 {"/rva":488272,"/size":128,"/vaddr":6442939216,"@id":"__tailMerge_ext_ms_win_kernel32_windowserrorreporting_l1_1_0_dll"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerUnregisterSid"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetSystemMetadataPathForPackage"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_l1_1_1_PackageIdFromFullName"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetSystemMetadataPathForPackage"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_l1_1_1_PackageIdFromFullName"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_0_CoGetCallerTID"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_1_CoImpersonateClient"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_core_winrt_errorprivate_l1_1_1_RoReportCapabilityCheckFailure"}
@@ -110,13 +110,13 @@
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_bluetooth_apis_private_l1_1_0_BluetoothFindNextProfileDescriptor"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_cluster_clusapi_l1_1_0_ClusterOpenEnum"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_cmd_util_l1_1_0_MessageBeepStub"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_com_suspendresiliency_l1_1_0_IsPackageSuspended"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_com_suspendresiliency_l1_1_0_IsPackageSuspended"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_firewallapi_webproxy_l1_1_1_FWIndicatePortInUse"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_globalization_input_l1_1_1_WGIIsImeScript"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_globalization_input_l1_1_1_WGIUpdateGlobalSpellerKey"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_gui_uxinit_l1_1_0_ThemesOnEarlyCreateSession"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"ext_ms_win_kernelbase_processthread_l1_1_0_BasepIsProcessAllowed"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMCPalMuteBackgroundAudio"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMCPalMuteBackgroundAudio"}
 {"/rva":492320,"/size":0,"/vaddr":6442943264,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmFormatTagDetailsW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_keyboard_l1_2_0_CopyAcceleratorTableW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_menu_l1_1_0_GetMenuItemCount"}

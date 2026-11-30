@@ -102,7 +102,7 @@
 {"/rva":1144480,"/size":0,"/vaddr":6443595424,"@id":"c_Pmap_dpapi"}
 {"/rva":1121440,"/size":0,"/vaddr":6443572384,"@id":"c_Pmap_rtutils"}
 {"/rva":1118952,"/size":0,"/vaddr":6443569896,"@id":"c_Pmap_veeventdispatcher"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_appmodel_opc_l1_1_0_AppxPreprocessXmlForSax"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_appmodel_opc_l1_1_0_AppxPreprocessXmlForSax"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_GetAppDataFolder"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_2_CreateItemMoniker"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_3_DdeBindToObject"}
@@ -120,7 +120,7 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_rotationmanager_l1_1_1_GetDisplayAutoRotationPreferences"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_3_ShowOwnedPopups"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_SendMessageTimeoutW"}
-{"/rva":492656,"/size":0,"/vaddr":6442943600,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamrAddMemberToAlias"}
+{"/rva":492672,"/size":0,"/vaddr":6442943616,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamrAddMemberToAlias"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_security_credui_l1_1_0_SspiPromptForCredentialsW"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_session_usermgr_l1_1_0_UMgrSetCachedCredentials"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_uiacore_l1_1_2_UiaLookupId"}

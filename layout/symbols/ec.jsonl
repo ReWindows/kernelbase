@@ -96,11 +96,11 @@
 {"/rva":1120040,"/size":0,"/vaddr":6443570984,"@id":"c_Pmap_syssetup"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_GetXapStateRootPath"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_IsWPTestEkuSigningAllowed"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioUnprotectData"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_casting_receiver_l1_1_0_RegisterExitSilentBootModeNotification"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_com_ole32_l1_1_3_OleSave"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioUnprotectData"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_casting_receiver_l1_1_0_RegisterExitSilentBootModeNotification"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_com_ole32_l1_1_3_OleSave"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_dm_l1_1_0_DMUI_InformUser"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmSetWindowAttribute"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_dwmapi_ext_l1_1_0_DwmSetWindowAttribute"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_dc_l1_2_1_GetSystemPaletteEntries"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_draw_l1_1_2_GetBkMode"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_msa_ui_l1_1_0_MsaUI_RunWizard"}

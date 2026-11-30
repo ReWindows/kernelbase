@@ -94,7 +94,7 @@
 {"/rva":832392,"/size":0,"/vaddr":6443283336,"@id":"__imp_RtlDnsHostNameToComputerName"}
 {"/rva":1860440,"/size":0,"/vaddr":6444311384,"@id":"__imp_TermsrvCreateRegEntry"}
 {"/rva":827920,"/size":0,"/vaddr":6443278864,"@id":"__imp_TpReleaseWait"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_l1_1_1_GetPackagePath"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_l1_1_1_GetPackagePath"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_2_CloseStateChangeNotification"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_winrt_error_l1_1_1_RoReportUnhandledError"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHOpenRegStream2A"}
@@ -123,7 +123,7 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_ApplyStrongProtection"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_IsWPWellKnownDeviceCapability"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_authz_context_l1_1_0_AuthzFreeResourceManager"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothSdpGetString"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothSdpGetString"}
 {"/rva":492320,"/size":0,"/vaddr":6442943264,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmDriverOpen"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_gui_l1_1_1_LoadImageA"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_menu_l1_1_0_EndMenu"}

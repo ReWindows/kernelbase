@@ -106,13 +106,13 @@
 {"/rva":1118184,"/size":0,"/vaddr":6443569128,"@id":"c_Pmap_windows_networking_vpn"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_mf_pal_l2_1_0_SystemOsNotifyMediaEngineInitialized"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_LaunchByteCodeRpcServer"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_appmodel_opc_l1_1_0_CreateAppxPackageConsumerOnIStream"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_appmodel_opc_l1_1_0_CreateAppxPackageConsumerOnIStream"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_dm_l1_1_0_DMUI_GetUserEditFieldInput"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpCrackNamesStatus2Win32Error"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_private_l1_1_0_DwmHLSurfCloseCompositorRef"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_imm_l1_1_1_ImmGetOpenStatus"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_msa_user_l1_1_1_MsaUser_WinBioSetMSACredential"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_networking_wlanstorage_l1_1_0_GetCustomRegRootPath"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_networking_wlanstorage_l1_1_0_GetCustomRegRootPath"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_0_SetDlgItemTextW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_3_EnumWindows"}
 {"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_session_userinit_l1_1_0_ProcesRemoteSessionInitialCommand"}

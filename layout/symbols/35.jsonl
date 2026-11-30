@@ -112,7 +112,7 @@
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterControl"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_3_RegisterDragDrop"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_policy_l1_1_0_PolicyManager_GetApplicationManagementPolicy_ApplicationRestrictions"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpUtilGetEnterpriseContextForCurrentView"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpUtilGetEnterpriseContextForCurrentView"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_dc_l1_2_0_SelectObject"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gdi_draw_l1_1_1_SetBkColor"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_gui_ieui_l1_1_0_ReleaseMouseCapture"}
@@ -124,11 +124,11 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_window_l1_1_3_SetPropW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_windowclass_l1_1_1_SetWindowLongW"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_search_folder_l1_1_0_CDBFolderUI_CreateInstance"}
-{"/rva":492688,"/size":0,"/vaddr":6442943632,"@id":"ext_ms_win_security_credui_l1_1_1_SspiGetCredUIContext"}
+{"/rva":492704,"/size":0,"/vaddr":6442943648,"@id":"ext_ms_win_security_credui_l1_1_1_SspiGetCredUIContext"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_session_winsta_l1_1_0_WinStationGetRestrictedLogonInfo"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_LegacyEnumTasks"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_wer_wct_l1_1_0_RegisterWaitChainCOMCallback"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_1_EvtCreateRenderContext"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_winrt_storage_l1_1_0_CreateStorageItemFromPath_FullTrustCaller"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_wpn_phoneext_l1_1_0_PhoneLegacyAppAllowedToReceiveCallback"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_winrt_storage_l1_1_0_CreateStorageItemFromPath_FullTrustCaller"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_wpn_phoneext_l1_1_0_PhoneLegacyAppAllowedToReceiveCallback"}
 {"/rva":1861080,"/size":0,"/vaddr":6444312024,"@id":"ext-ms-win-shell32-shellcom-l1-1-0_NULL_THUNK_DATA_DLA"}

@@ -79,7 +79,7 @@
 {"/rva":827712,"/size":0,"/vaddr":6443278656,"@id":"__imp_RtlMultiByteToUnicodeN"}
 {"/rva":489792,"/size":32,"/vaddr":6442940736,"@id":"__imp_load_LeaveCriticalPolicySectionInternalWorker"}
 {"/rva":484976,"/size":32,"/vaddr":6442935920,"@id":"__imp_load_PerfRegSetValue"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"api_ms_win_appmodel_runtime_l1_1_1_GetApplicationUserModelId"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_l1_1_1_GetApplicationUserModelId"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_2_0_OverrideRoamingDataModificationTimesInRange"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_0_CoLockObjectExternal"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_InternalRegisterWindowPropInterface"}

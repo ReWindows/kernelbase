@@ -96,7 +96,7 @@
 {"/rva":901272,"/size":0,"/vaddr":6443352216,"@id":"c_Pmap_api_ms_win_rtcore_ntuser_synch_l1_1_0"}
 {"/rva":937408,"/size":0,"/vaddr":6443388352,"@id":"c_Pmap_ext_ms_win_advapi32_npusername_l1_1_0"}
 {"/rva":1120264,"/size":0,"/vaddr":6443571208,"@id":"c_Pmap_srpapi"}
-{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothSdpGetElementData"}
+{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothSdpGetElementData"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_cluster_clusapi_l1_1_1_ClusterRegCreateKeyForceSync"}
 {"/rva":492496,"/size":0,"/vaddr":6442943440,"@id":"ext_ms_win_cluster_clusapi_l1_1_1_GetClusterNodeState"}
 {"/rva":492144,"/size":0,"/vaddr":6442943088,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_CluFreeStr"}

@@ -116,8 +116,8 @@
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_branding_winbrand_l1_1_0_BrandingLoadString"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_compositor_hosting_l1_1_0_SetManipulationInputTarget"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"ext_ms_win_kernelbase_processthread_l1_1_0_BasepAppContainerEnvironmentExtension"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMCPalAcquireVideoEncoderResource"}
-{"/rva":492656,"/size":0,"/vaddr":6442943600,"@id":"ext_ms_win_ntdsa_activedirectoryserver_l1_1_0_SamISameSite"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMCPalAcquireVideoEncoderResource"}
+{"/rva":492672,"/size":0,"/vaddr":6442943616,"@id":"ext_ms_win_ntdsa_activedirectoryserver_l1_1_0_SamISameSite"}
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_ntdsapi_activedirectoryclient_l1_1_1_DsReadNgcKeyWWorker"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_gui_l1_3_0_LoadIconW"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_ntuser_keyboard_l1_1_0_GetFocus"}
@@ -128,7 +128,7 @@
 {"/rva":492208,"/size":0,"/vaddr":6442943152,"@id":"ext_ms_win_ras_rasman_l1_1_0_RasInitialize"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_rtcore_gdi_rgn_l1_1_0_FillRgn"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_DestroyWindow"}
-{"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"ext_ms_win_security_efs_l1_1_0_EfsPlatform_GetCallerID"}
+{"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_security_efs_l1_1_0_EfsPlatform_GetCallerID"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_IconCache_ExpandEnvAndSearchPath"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_StampIconForElevation"}
 {"/rva":492016,"/size":0,"/vaddr":6442942960,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_ShouldInlineBlobsOnFindChanges"}
