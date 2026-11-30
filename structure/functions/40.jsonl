@@ -5,6 +5,7 @@
 {"@id":"?GetIsSupportedUsersMultiple@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z","symbol_ids":["?GetIsSupportedUsersMultiple@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z"]}
 {"@id":"?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIPEBX@Z","symbol_ids":["?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIPEBX@Z"]}
 {"@id":"?PackageFullNameFromId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBUPACKAGE_ID@@PEAIPEAG@Z","symbol_ids":["?PackageFullNameFromId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBUPACKAGE_ID@@PEAIPEAG@Z","ARI::Identity::Convert<unsigned short,unsigned short *,unsigned short const *,PACKAGE_ID>::PackageFullNameFromId"]}
+{"@id":"?query_store@fc@@YAJPEAUHKEY__@@IAEAUregistry_data_block@1@@Z","symbol_ids":["?query_store@fc@@YAJPEAUHKEY__@@IAEAUregistry_data_block@1@@Z"]}
 {"@id":"ExpandRtm","symbol_ids":["ExpandRtm"]}
 {"@id":"FindNextFileNameW","symbol_ids":["FindNextFileNameW"]}
 {"@id":"GetDeviceMemoryKb","symbol_ids":["GetDeviceMemoryKb"]}

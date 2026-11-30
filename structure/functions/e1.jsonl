@@ -2,7 +2,6 @@
 {"@id":"?LogDataStoreError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogDataStoreError@Logging@@SAJPEBGJ@Z"]}
 {"@id":"?OpenProvider@CryptoProvider@Common@@AEAAJXZ","symbol_ids":["?OpenProvider@CryptoProvider@Common@@AEAAJXZ"]}
 {"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z","symbol_ids":["?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"]}
-{"@id":"?report@details@fc@@YAXIW4__FC_Report_Kind@@IPEBDJPEAX@Z","symbol_ids":["?report@details@fc@@YAXIW4__FC_Report_Kind@@IPEBDJPEAX@Z"]}
 {"@id":"BuildCalEraFromReg","symbol_ids":["BuildCalEraFromReg"]}
 {"@id":"BuildExplicitAccessWithNameA","symbol_ids":["BuildExplicitAccessWithNameA","BuildExplicitAccessWithNameW"]}
 {"@id":"CreateConsoleScreenBuffer","symbol_ids":["CreateConsoleScreenBuffer"]}
