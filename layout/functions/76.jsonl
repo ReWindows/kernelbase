@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":577088,"/size":44,"@id":"?AddToCount@UsageIndexProperty@details_abi@wil@@QEAA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576480,"/size":44,"@id":"?AddToCount@UsageIndexProperty@details_abi@wil@@QEAA_NI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216736,"/size":1114,"@id":"?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466696,"/size":360,"@id":"?FormatApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBG0PEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428564,"/size":404,"@id":"BaseRegOpenClassKeyRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774404,"/size":492,"@id":"CopyReparsePoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466328,"/size":360,"@id":"?FormatApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBG0PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428196,"/size":404,"@id":"BaseRegOpenClassKeyRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775012,"/size":492,"@id":"CopyReparsePoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382224,"/size":48,"@id":"CreateFiber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1071040,"/size":15,"@id":"CreateUri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853084,"/size":340,"@id":"FreeCalendarEraMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071728,"/size":15,"@id":"CreateUri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853692,"/size":340,"@id":"FreeCalendarEraMem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353616,"/size":32,"@id":"GetTickCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1075616,"/size":15,"@id":"PSPropertyBag_ReadGUID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1076304,"/size":15,"@id":"PSPropertyBag_ReadGUID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163616,"/size":664,"@id":"RegEnumKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148160,"/size":192,"@id":"SHRegOpenUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36864,"/size":16,"@id":"UrlIsNoHistoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523968,"/size":144,"@id":"VirtualFreeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542464,"/size":16,"@id":"sqlite3_column_double"}
-{"/cfg_edges":[],"/instructions":[],"/rva":955936,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523600,"/size":144,"@id":"VirtualFreeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542096,"/size":16,"@id":"sqlite3_column_double"}
+{"/cfg_edges":[],"/instructions":[],"/rva":956544,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >::NotifyFailure"}
