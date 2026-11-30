@@ -9,7 +9,7 @@ unsafe extern "C" {
 
 /// Operator | PDB Internal | ABI __cdecl | ??RRegValueItemFetcher@@QEAAJPEAGPEAKPEAW4tag_STATE_ITEM_TYPE@@@Z
 pub unsafe fn RegValueItemFetcher_operator(this: *mut RegValueItemFetcher, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc2e4);
+    let address = crate::resolve(0xc344);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut RegValueItemFetcher, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -17,7 +17,7 @@ pub unsafe fn RegValueItemFetcher_operator(this: *mut RegValueItemFetcher, p0: *
 
 /// Method | PDB Internal | ABI __cdecl | ?EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ
 pub unsafe fn StateEnumerator_class_RegValueItemFetcher_EnumerateNextItem(this: *mut StateEnumerator_class_RegValueItemFetcher) -> i32 {
-    let address = crate::resolve(0xc388);
+    let address = crate::resolve(0xc3e8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut StateEnumerator_class_RegValueItemFetcher) -> i32 = ::core::mem::transmute(address);
     f(this)

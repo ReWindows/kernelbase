@@ -16,6 +16,7 @@
 {"@id":"DnsCreateStandardDnsNameCopy","symbol_ids":["DnsCreateStandardDnsNameCopy"]}
 {"@id":"EqualSid#1","symbol_ids":["EqualSid"]}
 {"@id":"FaxAbort","symbol_ids":["FaxAbort","FaxAccessCheck","FaxAnswerCall","FaxSetQueue","FaxSetRecipientsLimit"]}
+{"@id":"Feature_3866020156__private_IsEnabled","symbol_ids":["Feature_3866020156__private_IsEnabled"]}
 {"@id":"FreePropVariantArray","symbol_ids":["FreePropVariantArray"]}
 {"@id":"FveGetSecureBootBindingState","symbol_ids":["FveGetSecureBootBindingState"]}
 {"@id":"FwCompareFWRule","symbol_ids":["FwCompareFWRule"]}
