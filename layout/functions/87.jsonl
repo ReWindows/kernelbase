@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":669496,"/size":120,"@id":"GetCurrentJaEraIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":701488,"/size":64,"@id":"GetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412352,"/size":48,"@id":"IsValidSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513856,"/size":16,"@id":"LocalOpenPerformanceNlsText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514624,"/size":10,"@id":"LsaIFilterInboundNamespace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513840,"/size":16,"@id":"LocalOpenPerformanceNlsText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514608,"/size":10,"@id":"LsaIFilterInboundNamespace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128608,"/size":232,"@id":"MakeSortHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360768,"/size":224,"@id":"MapViewOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681088,"/size":208,"@id":"NlsEnumUnicodeToAnsi"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":86580,"/size":189,"@id":"?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643008,"/size":316,"@id":"BasepRemotePrefetchSource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195744,"/size":128,"@id":"CreateFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515088,"/size":10,"@id":"DirNotifyRegister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515072,"/size":10,"@id":"DirNotifyRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630944,"/size":64,"@id":"FreeGPOListInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824224,"/size":192,"@id":"HeapSummary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497376,"/size":144,"@id":"IsCharAlphaNumericA"}
