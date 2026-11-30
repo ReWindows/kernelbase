@@ -1,5 +1,5 @@
 {"@id":"??$FormatResourceId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z","symbol_ids":["??$FormatResourceId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"]}
-{"@id":"??_EFeatureToggleTelemetry@details@wil@@UEAAPEAXI@Z","symbol_ids":["??_EFeatureToggleTelemetry@details@wil@@UEAAPEAXI@Z","??_EProcessCreationTraceProvider@@UEAAPEAXI@Z","??_EStateManagerTelemetry@@UEAAPEAXI@Z","??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z","??_GFeatureToggleTelemetry@details@wil@@UEAAPEAXI@Z","??_GProcessCreationTraceProvider@@UEAAPEAXI@Z","??_GStateManagerTelemetry@@UEAAPEAXI@Z","??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"]}
+{"@id":"??_EFeatureToggleTelemetry@details@wil@@UEAAPEAXI@Z","symbol_ids":["??_EFeatureToggleTelemetry@details@wil@@UEAAPEAXI@Z","??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z","??_GFeatureToggleTelemetry@details@wil@@UEAAPEAXI@Z","??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"]}
 {"@id":"?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z","symbol_ids":["?CopyOutW@@YAJPEAVShStrW@@PEAGPEAK@Z"]}
 {"@id":"?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ","symbol_ids":["?EnumerateNextItem@?$StateEnumerator@VRegKeyItemFetcher@@@@QEAAJXZ","StateEnumerator<RegKeyItemFetcher>::EnumerateNextItem"]}
 {"@id":"?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z","symbol_ids":["?EtwUpdatePackageStatusForUserSuccess@Internal@ARI@@YAXPEBGPEAXII@Z"]}
