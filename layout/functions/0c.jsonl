@@ -1,10 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":825232,"/size":32,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236160,"/size":1180,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825264,"/size":32,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236160,"/size":1174,"@id":"?GenerateListOfPackagesToValidate@AppIntegrityExtensions@@CAJPEAU_APPX_PROCESS_CONTEXT@@_NPEBGPEAXPEAPEAU_SINGLE_LIST_ENTRY@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186320,"/size":156,"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200400,"/size":472,"@id":"?PackageNameAndPublisherIdFromFamilyName@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200400,"/size":464,"@id":"?PackageNameAndPublisherIdFromFamilyName@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768200,"/size":116,"@id":"?Push@FindDataStack@@QEAAJPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167328,"/size":600,"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167328,"/size":593,"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":825328,"/size":32,"@id":"CreateTouchTooltip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516112,"/size":9,"@id":"IsDialUpConnection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478016,"/size":328,"@id":"PerfpEnumerateInstances"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122480,"/size":896,"@id":"RegQueryInfoKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407408,"/size":560,"@id":"UpdateProcThreadAttribute"}

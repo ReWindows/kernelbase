@@ -2,6 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":57988,"/size":44,"@id":"?ResultFromKnownLastError@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215936,"/size":52,"@id":"?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416492,"/size":324,"@id":"BasepAddPrefixAlias"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825904,"/size":27,"@id":"FindNextStorageTypeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216848,"/size":12,"@id":"FormatApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470240,"/size":144,"@id":"GetCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":801056,"/size":896,"@id":"GetCommState"}
@@ -10,6 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456880,"/size":48,"@id":"GetSystemDefaultLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266240,"/size":1408,"@id":"GetVolumeNameForRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395968,"/size":112,"@id":"HeapCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513904,"/size":6,"@id":"ImmGetVirtualKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383248,"/size":1592,"@id":"Internal_EnumCalendarInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506176,"/size":84,"@id":"IsDsBindWithSpnExWWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438144,"/size":64,"@id":"PathCombineW"}
@@ -18,6 +20,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":470560,"/size":48,"@id":"SetProtectedPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635816,"/size":100,"@id":"StringCchLengthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393328,"/size":96,"@id":"UnlockFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394704,"/size":172,"@id":"UrlEscapeW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500624,"/size":32,"@id":"__imp_load_BaseRegCloseKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506416,"/size":32,"@id":"__imp_load_DsFreeNameResultWWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505440,"/size":32,"@id":"__imp_load_ForceSyncFgPolicyInternalWorker"}

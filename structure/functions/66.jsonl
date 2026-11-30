@@ -8,5 +8,6 @@
 {"@id":"PcwCreateNotifier","symbol_ids":["PcwCreateNotifier"]}
 {"@id":"RegKrnInitialize","symbol_ids":["RegKrnInitialize"]}
 {"@id":"SetXStateFeaturesMask","symbol_ids":["SetXStateFeaturesMask"]}
+{"@id":"WerUIPromptUser","symbol_ids":["WerUIPromptUser","WerpPromptUser"]}
 {"@id":"__imp_load_BasepAppXExtension","symbol_ids":["__imp_load_BasepAppXExtension"]}
 {"@id":"__imp_load_WerUnregisterFileWorker","symbol_ids":["__imp_load_WerUnregisterFileWorker"]}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":166376,"/size":260,"@id":"?EscapeSegments@@YAJPEAGKKPEAU_UrlParts@@PEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26500,"/size":124,"@id":"?Register@StateLock@@SAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21064,"/size":312,"@id":"?SHUrlApplyScheme@@YAJPEBGPEAVShStrW@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21064,"/size":88,"@id":"?SHUrlApplyScheme@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35576,"/size":2040,"@id":"BasepCreateLowBoxObjectDirectories"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65472,"/size":48,"@id":"GetStringFromArrayInPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124944,"/size":128,"@id":"OpenProcess"}

@@ -1,7 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":514976,"/size":96,"@id":"?MFEnumLocalMFTRegistrations@@YAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515984,"/size":6,"@id":"?MFEnumLocalMFTRegistrations@@YAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826720,"/size":14,"@id":"GdipGetCompositingMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111888,"/size":1084,"@id":"GetComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517691,"/size":32,"@id":"GetVolumeInformationByHandleW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":736112,"/size":176,"@id":"PathSearchAndQualifyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522950,"/size":52,"@id":"PeekNamedPipe$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377888,"/size":48,"@id":"PulseEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660080,"/size":64,"@id":"QuirkIsEnabled2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638592,"/size":64,"@id":"RefreshPolicyExInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39172,"/size":500,"@id":"RetrieveTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514448,"/size":4,"@id":"SampGetLoopbackObjectClassId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733732,"/size":34,"@id":"StrSlash#1"}

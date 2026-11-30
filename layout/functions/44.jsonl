@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":148124,"/size":64,"@id":"?DetectPath@URL@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222720,"/size":280,"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222720,"/size":271,"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":798032,"/size":12,"@id":"DebugBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":714608,"/size":144,"@id":"GetGeoLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443264,"/size":64,"@id":"GetSystemDefaultUILanguage"}

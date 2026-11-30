@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":152088,"/size":312,"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152088,"/size":303,"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157032,"/size":40,"@id":"?CountSlashes@@YAKPEAPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214740,"/size":28,"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518884,"/size":30,"@id":"CtrlRoutine$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":797232,"/size":96,"@id":"EnterSynchronizationBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359648,"/size":752,"@id":"FindStringOrdinal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405860,"/size":124,"@id":"GetHashNodeIfNamedLocaleExists"}

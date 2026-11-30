@@ -1,4 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215500,"/size":96,"@id":"?Verify@_SECURITY_CONTEXT@DependencyMiniRepository@ARI@@QEBAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834368,"/size":20,"@id":"ADsOpenObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645612,"/size":488,"@id":"BasepOpenFileForWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674944,"/size":224,"@id":"GetEraNameCountedString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408700,"/size":400,"@id":"IsBadLocaleName"}

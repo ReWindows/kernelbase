@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":750600,"/size":164,"@id":"?CheckIfExists@StateChangeNotification@@SAJPEAVStateSpace@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150448,"/size":108,"@id":"?Contract@URL_STRING@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150448,"/size":102,"@id":"?Contract@URL_STRING@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663224,"/size":140,"@id":"?FeedMkServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394876,"/size":464,"@id":"?SHUrlEscape@@YAJPEBGPEAVShStrW@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394876,"/size":457,"@id":"?SHUrlEscape@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248448,"/size":1248,"@id":"CreateProcessInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281392,"/size":512,"@id":"DeleteFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745648,"/size":176,"@id":"EmptyWorkingSet"}
@@ -9,10 +9,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":390184,"/size":136,"@id":"FixRegData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492080,"/size":16,"@id":"GetProcessHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76800,"/size":672,"@id":"GetUserOverrideString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811756,"/size":404,"@id":"IsGlobalDeviceMap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811756,"/size":333,"@id":"IsGlobalDeviceMap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":798044,"/size":44,"@id":"MarkThreadHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519305,"/size":515,"@id":"ReplaceFileExInternal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64580,"/size":140,"@id":"SetupSystemLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113424,"/size":112,"@id":"SleepConditionVariableCS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155872,"/size":52,"@id":"StrCmpNCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451056,"/size":80,"@id":"TerminateProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828096,"/size":11,"@id":"VariantClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828928,"/size":15,"@id":"VariantToDosDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519024,"/size":36,"@id":"WaitForMultipleObjectsEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502288,"/size":32,"@id":"__imp_load_BasepCopyEncryption"}

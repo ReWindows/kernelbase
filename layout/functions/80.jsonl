@@ -1,10 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":771220,"/size":120,"@id":"?Create@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGKKQEAU_SECURITY_ATTRIBUTES@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825168,"/size":64,"@id":"?NgcShellLock@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825200,"/size":32,"@id":"?NgcShellLock@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823984,"/size":95,"@id":"ApphelpCheckRunApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516998,"/size":151,"@id":"CreateRemoteThreadEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823328,"/size":31,"@id":"CryptGetHashParam"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40768,"/size":176,"@id":"FileTimeToSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272256,"/size":416,"@id":"FindFirstVolumeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":748160,"/size":176,"@id":"GetMappedFileNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832064,"/size":9,"@id":"IsStringProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413248,"/size":168,"@id":"PerfSetCounterSetInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745452,"/size":196,"@id":"PsspThunkWin32Nt_THREAD_ENTRY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830768,"/size":16,"@id":"SHStringFromGUIDW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491904,"/size":48,"@id":"SetThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435760,"/size":48,"@id":"StrCmpNCA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":798624,"/size":16,"@id":"WaitForDebugEvent"}

@@ -1,5 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207444,"/size":280,"@id":"?GetAppContainerSid@SidHelper@Common@@SAJPEAXPEAW4_APPCONTAINER_SID_TYPE@@K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":777380,"/size":220,"@id":"?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":777380,"/size":184,"@id":"?SqmAppxIntegrityEvaluation@ReservedForLocalUse@@YAXPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523326,"/size":22,"@id":"BaseFiberStart$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367544,"/size":364,"@id":"ConsoleInitializeServerData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386992,"/size":48,"@id":"CreateWaitableTimerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461056,"/size":576,"@id":"DefineDosDeviceW"}
@@ -10,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":639208,"/size":216,"@id":"MakeFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470140,"/size":100,"@id":"OpenCustomLocaleKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456848,"/size":32,"@id":"OpenPackageInfoByFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828480,"/size":48,"@id":"PSGetNamedValueAndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828368,"/size":48,"@id":"PSGetNamedValueAndPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229960,"/size":248,"@id":"QueryRegSortVersionDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121584,"/size":896,"@id":"RegQueryValueExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99964,"/size":452,"@id":"ResolveLocaleHashNode"}

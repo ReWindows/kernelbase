@@ -6,6 +6,7 @@
 {"@id":"GetPackageId","symbol_ids":["GetPackageId"]}
 {"@id":"PsspThunkWin32Nt_PROCESS_INFORMATION","symbol_ids":["PsspThunkWin32Nt_PROCESS_INFORMATION"]}
 {"@id":"RegKrnGetTermsrvRegistryExtensionFlags","symbol_ids":["RegKrnGetTermsrvRegistryExtensionFlags"]}
+{"@id":"RegQueryValueExW#1","symbol_ids":["RegQueryValueExW"]}
 {"@id":"SHExpandEnvironmentStringsA","symbol_ids":["SHExpandEnvironmentStringsA"]}
 {"@id":"SetSecurityDescriptorSacl","symbol_ids":["SetSecurityDescriptorSacl"]}
 {"@id":"StringCbCatW","symbol_ids":["StringCbCatW"]}

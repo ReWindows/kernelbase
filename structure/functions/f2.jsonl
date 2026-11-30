@@ -1,12 +1,13 @@
 {"@id":"?Append@TemporarilyAppendFileNameToPath@?A0x3f6af734@@QEAAJPEBG@Z","symbol_ids":["?Append@TemporarilyAppendFileNameToPath@?A0x3f6af734@@QEAAJPEBG@Z"]}
-{"@id":"?CanonCombineSegs@@YAXPEAU_UrlParts@@@Z","symbol_ids":["?CanonCombineSegs@@YAXPEAU_UrlParts@@@Z"]}
+{"@id":"?CanonCombineSegs@@YAXPEAU_UrlParts@@@Z","symbol_ids":["?CanonCombineSegs@@YAXPEAU_UrlParts@@@Z","CanonCombineSegs"]}
 {"@id":"?DeleteFileW@Remover@?A0x53f96602@@AEAAJPEBGAEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?DeleteFileW@Remover@?A0x53f96602@@AEAAJPEBGAEBU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z","symbol_ids":["?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z"]}
-{"@id":"?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z","symbol_ids":["?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z"]}
+{"@id":"?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z","symbol_ids":["?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z","ARI::Internal::PackageSidFromFamilyName"]}
 {"@id":"FindResourceExW","symbol_ids":["FindResourceExW"]}
 {"@id":"GetStateRootFolderBase","symbol_ids":["GetStateRootFolderBase"]}
 {"@id":"GetVersion_WinBLUE","symbol_ids":["GetVersion_WinBLUE"]}
 {"@id":"HeapCompact","symbol_ids":["HeapCompact"]}
 {"@id":"IsBaseCheckAppcompatCacheExWorkerPresent","symbol_ids":["IsBaseCheckAppcompatCacheExWorkerPresent","IsBaseCheckAppcompatCacheWorkerPresent","IsBaseCleanupAppcompatCacheSupportWorkerPresent","IsBaseDumpAppcompatCacheWorkerPresent","IsBaseFlushAppcompatCacheWorkerPresent","IsBaseFreeAppCompatDataForProcessWorkerPresent","IsBaseInitAppcompatCacheSupportWorkerPresent","IsBaseIsAppcompatInfrastructureDisabledWorkerPresent","IsBaseReadAppCompatDataForProcessWorkerPresent","IsBaseUpdateAppcompatCacheWorkerPresent"]}
+{"@id":"OleUIPromptUserA","symbol_ids":["OleUIPromptUserA","OleUIPromptUserW"]}
 {"@id":"RegisterBadMemoryNotification","symbol_ids":["RegisterBadMemoryNotification"]}
 {"@id":"__imp_load_PerfRegCloseKey","symbol_ids":["__imp_load_PerfRegCloseKey"]}

@@ -7,6 +7,7 @@
 {"@id":"GetSystemMetadataPath","symbol_ids":["GetSystemMetadataPath"]}
 {"@id":"InitSecurityAcls","symbol_ids":["InitSecurityAcls"]}
 {"@id":"K32QueryWorkingSetEx","symbol_ids":["K32QueryWorkingSetEx","QueryWorkingSetEx"]}
+{"@id":"PSPropertyBag_ReadPropertyKey","symbol_ids":["PSPropertyBag_ReadPropertyKey"]}
 {"@id":"ReleaseStateLock","symbol_ids":["ReleaseStateLock"]}
 {"@id":"SHRegEnumUSKeyA","symbol_ids":["SHRegEnumUSKeyA"]}
 {"@id":"ValStateRelease","symbol_ids":["ValStateRelease"]}

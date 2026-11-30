@@ -1,13 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211528,"/size":1272,"@id":"?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211528,"/size":1266,"@id":"?Attach@ProcessPackageGraphEntry@ARI@@QEAAJPEBXPEBGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291552,"/size":276,"@id":"BasepCopyGetChunkInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280748,"/size":432,"@id":"CopyOffloadUpdateCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175180,"/size":68,"@id":"CreateLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":698684,"/size":76,"@id":"CreateTransientParentChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523354,"/size":42,"@id":"DeleteFiber$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638860,"/size":348,"@id":"GetDirOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638400,"/size":112,"@id":"HasPolicyForegroundProcessingCompletedInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31280,"/size":144,"@id":"LocalFileTimeToFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514672,"/size":14,"@id":"RasEntryDlgW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661520,"/size":144,"@id":"SHRegCreateUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514448,"/size":224,"@id":"SetHandleCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344736,"/size":176,"@id":"SetThreadErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165168,"/size":96,"@id":"SizeofResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":700012,"/size":220,"@id":"TestNameForScriptAndRegion"}

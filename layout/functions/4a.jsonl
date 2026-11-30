@@ -6,10 +6,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":183568,"/size":572,"@id":"FindPackagesByPackageFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24492,"/size":52,"@id":"GetLocaleNullStringFromArrayInPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":810368,"/size":224,"@id":"GetProcessDefaultCpuSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524084,"/size":29,"@id":"GlobalAlloc$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359536,"/size":48,"@id":"InitializeCriticalSectionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684832,"/size":752,"@id":"Internal_EnumLanguageGroupLocales"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60792,"/size":104,"@id":"IsValidNumberFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517344,"/size":29,"@id":"LocalAlloc$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508144,"/size":16,"@id":"RtlDispatchAPC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658560,"/size":176,"@id":"StrToInt64ExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31424,"/size":40,"@id":"_AddMUIStringToCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501568,"/size":32,"@id":"__imp_load_BaseFreeAppCompatDataForProcessWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834000,"/size":25,"@id":"waveInOpen"}

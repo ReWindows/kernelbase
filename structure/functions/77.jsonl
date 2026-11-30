@@ -1,5 +1,6 @@
 {"@id":"?FreeSidsInSidArray@ReservedForLocalUse@@YAXPEAPEAXKH@Z","symbol_ids":["?FreeSidsInSidArray@ReservedForLocalUse@@YAXPEAPEAXKH@Z"]}
 {"@id":"AppXLookupPerMachineValue","symbol_ids":["AppXLookupPerMachineValue"]}
+{"@id":"AvCreateTaskIndex","symbol_ids":["AvCreateTaskIndex","CSCFindFirstFileForSidW","CreateEnlistment","CreateResourceManager","CreateTransaction","CreateTransactionManager","CryptCATOpen","DialogBoxIndirectParamA","DialogBoxParamA","DialogBoxParamW","GetTraceLoggerHandle","IcmpCreateFile","NsiConnectToServer","OpenTraceW","SetupDiCreateDevRegKeyW","SetupDiCreateDeviceInfoList","SetupDiCreateDeviceInfoListExW","SetupDiCreateDeviceInterfaceRegKeyW","SetupDiGetClassDevsA","SetupDiGetClassDevsExW","SetupDiGetClassDevsW","SetupDiOpenClassRegKey","SetupDiOpenClassRegKeyExA","SetupDiOpenClassRegKeyExW","SetupDiOpenDevRegKey","SetupDiOpenDeviceInterfaceRegKey","SetupOpenFileQueue","SetupOpenInfFileA","SetupOpenInfFileW","SetupOpenMasterInf","WSASocketA","WSASocketW","accept"]}
 {"@id":"DsWriteNgcKeyW","symbol_ids":["DsWriteNgcKeyW"]}
 {"@id":"GetAMSubtypeFromD3DFormat","symbol_ids":["GetAMSubtypeFromD3DFormat"]}
 {"@id":"GetCPInfoExW","symbol_ids":["GetCPInfoExW"]}
@@ -7,8 +8,10 @@
 {"@id":"GetSystemWindowsDirectoryW","symbol_ids":["GetSystemWindowsDirectoryW"]}
 {"@id":"IsWow64Process","symbol_ids":["IsWow64Process"]}
 {"@id":"RegLoadKeyA","symbol_ids":["RegLoadKeyA"]}
+{"@id":"RenFromStdTimeZoneInfo","symbol_ids":["RenFromStdTimeZoneInfo"]}
 {"@id":"SetErrorMode","symbol_ids":["SetErrorMode"]}
 {"@id":"SetThreadStackGuarantee","symbol_ids":["SetThreadStackGuarantee"]}
 {"@id":"SetThreadUILanguage","symbol_ids":["SetThreadUILanguage"]}
 {"@id":"StrCmpW","symbol_ids":["StrCmpW"]}
+{"@id":"WTSEnumerateProcessesA","symbol_ids":["WTSEnumerateProcessesA","WTSEnumerateProcessesW","WTSEnumerateSessionsA"]}
 {"@id":"__imp_load_EfsClientQueryProtectors","symbol_ids":["__imp_load_EfsClientQueryProtectors"]}

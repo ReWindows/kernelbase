@@ -8,3 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":404096,"/size":224,"@id":"GetConsoleScreenBufferInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424576,"/size":128,"@id":"InitializeProcThreadAttributeList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666672,"/size":160,"@id":"UrlCanonicalizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516208,"/size":15,"@id":"ldap_search_sW"}
