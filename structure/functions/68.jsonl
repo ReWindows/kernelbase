@@ -8,6 +8,7 @@
 {"@id":"BasepOpenPendingRenameMutex","symbol_ids":["BasepOpenPendingRenameMutex"]}
 {"@id":"ConsoleRationalizeAllocationOptionsWithPeb","symbol_ids":["ConsoleRationalizeAllocationOptionsWithPeb"]}
 {"@id":"EdpAuditLogSiteLearning","symbol_ids":["EdpAuditLogSiteLearning","EnableScheduledDiagnostics","GetScheduledDiagnosticsExecutionLevel","IsDeviceVirtual"]}
+{"@id":"Feature_NoTransientLocales__private_IsEnabledFallback","symbol_ids":["Feature_NoTransientLocales__private_IsEnabledFallback"]}
 {"@id":"FindParent","symbol_ids":["FindParent"]}
 {"@id":"GetEffectivePackageStatusForUser","symbol_ids":["GetEffectivePackageStatusForUser"]}
 {"@id":"GetGamingDeviceModelInformation","symbol_ids":["GetGamingDeviceModelInformation"]}

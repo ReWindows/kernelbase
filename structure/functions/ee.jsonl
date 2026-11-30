@@ -9,6 +9,7 @@
 {"@id":"?Push@Containers@WalkStructuredState@@QEAAJPEAXPEAUtag_STATE_ENUM_ITEM@@@Z","symbol_ids":["?Push@Containers@WalkStructuredState@@QEAAJPEAXPEAUtag_STATE_ENUM_ITEM@@@Z"]}
 {"@id":"?ReserveBuffer@StateAtom@@IEAAJI@Z","symbol_ids":["?ReserveBuffer@StateAtom@@IEAAJI@Z"]}
 {"@id":"?subscribe@failure_subscription_manager@details@wil@@QEAAPEAUHWILFAILUREWATCH__@@KP6AXPEAXPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z0PEBUWilFailureSubscriptionInfo@@@Z","symbol_ids":["?subscribe@failure_subscription_manager@details@wil@@QEAAPEAUHWILFAILUREWATCH__@@KP6AXPEAXPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z0PEBUWilFailureSubscriptionInfo@@@Z","wil::details::failure_subscription_manager::subscribe"]}
+{"@id":"AddSortVersionDllTableEntry","symbol_ids":["AddSortVersionDllTableEntry"]}
 {"@id":"AreThereVisibleShutdownScriptsInternal","symbol_ids":["AreThereVisibleShutdownScriptsInternal"]}
 {"@id":"BaseCreateVolatileNameInReg","symbol_ids":["BaseCreateVolatileNameInReg"]}
 {"@id":"BasepCopyCompression","symbol_ids":["BasepCopyCompression"]}
