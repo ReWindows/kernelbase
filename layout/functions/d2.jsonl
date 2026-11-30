@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":183888,"/size":196,"@id":"KernelBaseDllInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391516,"/size":900,"@id":"NlsUpdateCacheInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":817136,"/size":96,"@id":"PathRemoveFileSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":967424,"/size":16,"@id":"SHGetFolderPathAndSubDirW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967440,"/size":16,"@id":"SHGetFolderPathAndSubDirW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808992,"/size":112,"@id":"SetConsoleInputExeNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510720,"/size":112,"@id":"UrlGetLocationW"}

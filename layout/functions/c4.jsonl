@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":516816,"/size":13,"@id":"Ndr64AsyncClientCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197456,"/size":136,"@id":"OpenGlobalizationUserSettingsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":736656,"/size":316,"@id":"PathCchRenameExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":967264,"/size":28,"@id":"PathGetPathDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967280,"/size":28,"@id":"PathGetPathDisplayName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821072,"/size":368,"@id":"SHRegQueryInfoUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":896800,"/size":240,"@id":"StmCoalesceChunks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":907100,"/size":968,"@id":"WerpGetDebugger"}

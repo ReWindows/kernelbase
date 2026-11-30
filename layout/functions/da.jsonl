@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":515488,"/size":6,"@id":"DabInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438924,"/size":804,"@id":"EnumDateTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":917600,"/size":32,"@id":"EnumResourceTypesExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":967584,"/size":32,"@id":"FDSA_InsertItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967600,"/size":32,"@id":"FDSA_InsertItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529136,"/size":128,"@id":"GetFileVersionInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458400,"/size":96,"@id":"RegisterWaitForSingleObjectEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":934080,"/size":16,"@id":"SetCommBreak"}

@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":499120,"/size":96,"@id":"FindNextChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468128,"/size":48,"@id":"InitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445920,"/size":144,"@id":"MakeAbsoluteSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":967648,"/size":11,"@id":"PathCombineW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967664,"/size":11,"@id":"PathCombineW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382688,"/size":144,"@id":"RtlStringCbCopyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543539,"/size":12,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562056,"/size":32,"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"}

@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25024,"/size":28,"@id":"PathUnExpandEnvStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136080,"/size":68,"@id":"QueryKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454772,"/size":112,"@id":"RemoveCtrlHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":967888,"/size":56,"@id":"SHRegGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967904,"/size":56,"@id":"SHRegGetValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":732576,"/size":48,"@id":"StrCatBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":734288,"/size":216,"@id":"StrTrimA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":953120,"/size":400,"@id":"TerminateProcessOnMemoryExhaustion"}

@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":822608,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":732864,"/size":112,"@id":"StrCmpNA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497696,"/size":336,"@id":"StrToInt64ExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":962448,"/size":23,"@id":"SystemFunction030"}
+{"/cfg_edges":[],"/instructions":[],"/rva":962464,"/size":23,"@id":"SystemFunction030"}
 {"/cfg_edges":[],"/instructions":[],"/rva":911335,"/size":23,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517968,"/size":10,"@id":"WinBioGetDomainLogonSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448304,"/size":968,"@id":"_PrivCopyOffloadCapable"}

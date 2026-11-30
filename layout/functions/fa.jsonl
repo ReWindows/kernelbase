@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":834432,"/size":48,"@id":"GetWsChangesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380848,"/size":48,"@id":"InitOnceExecuteOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452896,"/size":68,"@id":"IsDeveloperModeEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":967968,"/size":11,"@id":"SHUnicodeToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967984,"/size":11,"@id":"SHUnicodeToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541930,"/size":12,"@id":"__imp_load_BaseRegSetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544654,"/size":12,"@id":"__imp_load_GenerateGPNotificationInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547552,"/size":32,"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet"}

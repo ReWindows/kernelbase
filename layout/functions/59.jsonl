@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":498080,"/size":48,"@id":"SetTokenInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131804,"/size":32,"@id":"StateObjectListAdd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518272,"/size":15,"@id":"WSCGetApplicationCategory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":968160,"/size":11,"@id":"ualstrcpynW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967216,"/size":11,"@id":"ualstrcpynW"}
