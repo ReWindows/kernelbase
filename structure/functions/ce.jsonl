@@ -16,3 +16,4 @@
 {"@id":"ReadSettingsCache","symbol_ids":["ReadSettingsCache"]}
 {"@id":"TzSpecificLocalTimeToSystemTime","symbol_ids":["TzSpecificLocalTimeToSystemTime"]}
 {"@id":"_GetMuiStringCacheID","symbol_ids":["_GetMuiStringCacheID"]}
+{"@id":"wil::details::lambda_call<<lambda_5b4d941d6617859bc241fa6a3f313c05> >::~lambda_call<<lambda_5b4d941d6617859bc241fa6a3f313c05> >","symbol_ids":["wil::details::lambda_call<<lambda_5b4d941d6617859bc241fa6a3f313c05> >::~lambda_call<<lambda_5b4d941d6617859bc241fa6a3f313c05> >"]}

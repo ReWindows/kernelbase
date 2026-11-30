@@ -6,6 +6,7 @@
 {"@id":"?ContextToObject@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","symbol_ids":["?ContextToObject@ApplicationExtension_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"]}
 {"@id":"?FeedUntil@URL@@AEAAPEBGPEBGPEAVURL_STRING@@GGGG@Z","symbol_ids":["?FeedUntil@URL@@AEAAPEBGPEBGPEAVURL_STRING@@GGGG@Z"]}
 {"@id":"?GetStringRegValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAPEAG@Z","symbol_ids":["?GetStringRegValue@StateSeparation@Common@@SAJAEBUStateSeparationRedirectionMapping@2@PEAPEBG_KPEBGKPEAPEAG@Z"]}
+{"@id":"?GetUInt32Value@RegistryKey@Common@@QEAAJPEBGPEAI@Z","symbol_ids":["?GetUInt32Value@RegistryKey@Common@@QEAAJPEBGPEAI@Z"]}
 {"@id":"?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0_N@Z","symbol_ids":["?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0_N@Z"]}
 {"@id":"?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z","symbol_ids":["?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z"]}
 {"@id":"CreateProcessW","symbol_ids":["CreateProcessW"]}

@@ -13,6 +13,7 @@
 {"@id":"CreateFiber","symbol_ids":["CreateFiber"]}
 {"@id":"FreeCalendarEraMem","symbol_ids":["FreeCalendarEraMem"]}
 {"@id":"GetTickCount","symbol_ids":["GetTickCount"]}
+{"@id":"LogInboxPackagePreRegisterInfoFromRegistry","symbol_ids":["LogInboxPackagePreRegisterInfoFromRegistry"]}
 {"@id":"PSPropertyBag_ReadGUID","symbol_ids":["PSPropertyBag_ReadGUID","PropVariantToSystemTime"]}
 {"@id":"RegEnumKeyExW","symbol_ids":["RegEnumKeyExW"]}
 {"@id":"SHRegOpenUSKeyW","symbol_ids":["SHRegOpenUSKeyW"]}

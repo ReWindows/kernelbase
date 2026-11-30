@@ -26,3 +26,4 @@
 {"@id":"WSCGetApplicationCategory","symbol_ids":["WSCGetApplicationCategory","WSCGetProviderInfo","WSCGetProviderInfo32","WSCSetProviderInfo","WSCSetProviderInfo32"]}
 {"@id":"`anonymous namespace'::VerifyValidIoRingHandle","symbol_ids":["`anonymous namespace'::VerifyValidIoRingHandle"]}
 {"@id":"ualstrcpynW","symbol_ids":["ualstrcpynW"]}
+{"@id":"wil::ScopeExit<<lambda_1354b4723f1a899e9ec23260eb7fa4dd> >","symbol_ids":["wil::ScopeExit<<lambda_1354b4723f1a899e9ec23260eb7fa4dd> >"]}

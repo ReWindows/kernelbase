@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 16 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 19 member(s).
 namespace Common {
 class RegistryKey {
 public:
@@ -30,6 +30,12 @@ public:
     // Symbol: ?GetStringValue@RegistryKey@Common@@QEAAJPEBG_KAEAVStringBuffer@2@PEAK@Z
     long GetStringValue(unsigned short const *, uint64_t, ::Common::StringBuffer &, unsigned long *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetUInt32Value@RegistryKey@Common@@QEAAJPEBGPEAI@Z
+    long GetUInt32Value(unsigned short const *, unsigned int *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z
+    long GetUInt64Value(unsigned short const *, uint64_t *);
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z
     long GetValue(unsigned short const *, void *, unsigned long *, unsigned long *);
     // Category: Method | Source: PDB Internal
@@ -38,6 +44,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z
     long OpenSubKey(unsigned short const *, unsigned long, ::Common::AutoHandleHKEY &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?OpenSubKeyIfExists@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z
+    long OpenSubKeyIfExists(unsigned short const *, unsigned long, ::Common::AutoHandleHKEY &);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetKeySecurity@RegistryKey@Common@@QEAAJKPEAX@Z
     long SetKeySecurity(unsigned long, void *);
