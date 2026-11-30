@@ -16,3 +16,4 @@
 {"@id":"__imp_load_BasepReleaseAppXContext","symbol_ids":["__imp_load_BasepReleaseAppXContext"]}
 {"@id":"__imp_load_SysFreeString","symbol_ids":["__imp_load_SysFreeString"]}
 {"@id":"memcpy_s","symbol_ids":["memcpy_s"]}
+{"@id":"wcschr_safe","symbol_ids":["wcschr_safe"]}

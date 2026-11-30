@@ -19,6 +19,7 @@
 {"@id":"RegKrnSetTermsrvRegistryExtensionFlags","symbol_ids":["RegKrnSetTermsrvRegistryExtensionFlags"]}
 {"@id":"StringCopyWorkerW","symbol_ids":["StringCopyWorkerW"]}
 {"@id":"__dllonexit3","symbol_ids":["__dllonexit3"]}
+{"@id":"__imp_load_ApiSetGetImplementationHost","symbol_ids":["__imp_load_ApiSetGetImplementationHost"]}
 {"@id":"__imp_load_BasepIsProcessAllowed","symbol_ids":["__imp_load_BasepIsProcessAllowed"]}
 {"@id":"__imp_load_DsFreeDomainControllerInfoWWorker","symbol_ids":["__imp_load_DsFreeDomainControllerInfoWWorker"]}
 {"@id":"__imp_load_PerfRegEnumValue","symbol_ids":["__imp_load_PerfRegEnumValue"]}

@@ -5,6 +5,7 @@
 {"@id":"?begin_update@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA_NXZ","symbol_ids":["?begin_update@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA_NXZ"]}
 {"@id":"BaseRegQueryMultipleClassKeyValues","symbol_ids":["BaseRegQueryMultipleClassKeyValues"]}
 {"@id":"BasepCopyAlternateDataStreams","symbol_ids":["BasepCopyAlternateDataStreams"]}
+{"@id":"GetRuntimeAttestationReport","symbol_ids":["GetRuntimeAttestationReport"]}
 {"@id":"InitializeSecurityDescriptor","symbol_ids":["InitializeSecurityDescriptor"]}
 {"@id":"QueryInterruptTime","symbol_ids":["QueryInterruptTime"]}
 {"@id":"SetConsoleInputExeNameW$fin$0","symbol_ids":["SetConsoleInputExeNameW$fin$0"]}
