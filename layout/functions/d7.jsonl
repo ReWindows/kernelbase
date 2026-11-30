@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23124,"/size":104,"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254372,"/size":112,"@id":"?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347312,"/size":144,"@id":"BasepTpIoCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434272,"/size":48,"@id":"CreateThreadpoolCleanupGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434096,"/size":48,"@id":"CreateThreadpoolCleanupGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275076,"/size":48,"@id":"EnumTableGetRootState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656424,"/size":228,"@id":"GetConstructedLanguageName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656072,"/size":228,"@id":"GetConstructedLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336096,"/size":32,"@id":"InitializeCriticalSectionAndSpinCount"}

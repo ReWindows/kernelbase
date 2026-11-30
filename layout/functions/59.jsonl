@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":738536,"/size":248,"@id":"?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738340,"/size":248,"@id":"?AddContainers@Containers@WalkStructuredState@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78176,"/size":20,"@id":"?NotifyQuery@URL_STRING@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262848,"/size":624,"@id":"?OpenAppContainerKey@AppContainerRegistration@@CAJPEAXPEAVRegistryKey@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278860,"/size":580,"@id":"?ReadSetting@StateContainer@@QEAAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274172,"/size":68,"@id":"?ResultFromHeapFree@@YAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484288,"/size":48,"@id":"FindFirstFreeAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484112,"/size":48,"@id":"FindFirstFreeAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223856,"/size":784,"@id":"FindNextVolumeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254752,"/size":224,"@id":"GetCurrentPackageFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252240,"/size":112,"@id":"GetCurrentPackageResourcesContext"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":56108,"/size":52,"@id":"IsValidCalendarType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53048,"/size":196,"@id":"NlsProcessInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70256,"/size":224,"@id":"PathCchSkipRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447216,"/size":48,"@id":"SetTokenInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447040,"/size":48,"@id":"SetTokenInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271368,"/size":40,"@id":"StateObjectListAdd"}

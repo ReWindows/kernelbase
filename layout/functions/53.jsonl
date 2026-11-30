@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":626820,"/size":336,"@id":"BasepCopyGetSMBCAChunkInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680832,"/size":100,"@id":"GetWCDecomposedSBErr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626596,"/size":336,"@id":"BasepCopyGetSMBCAChunkInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680480,"/size":100,"@id":"GetWCDecomposedSBErr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311408,"/size":448,"@id":"GlobalMemoryStatusEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815824,"/size":80,"@id":"MultiByteToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815712,"/size":80,"@id":"MultiByteToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216080,"/size":100,"@id":"OpenCodePageKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784688,"/size":192,"@id":"OpenWaitableTimerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784480,"/size":192,"@id":"OpenWaitableTimerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19936,"/size":244,"@id":"RaiseFailFastException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447360,"/size":160,"@id":"SetConsoleTitleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447184,"/size":160,"@id":"SetConsoleTitleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20336,"/size":208,"@id":"SignalStartWerSvc"}

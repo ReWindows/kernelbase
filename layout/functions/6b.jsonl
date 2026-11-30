@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":501984,"/size":16,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431664,"/size":48,"@id":"DeleteAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416668,"/size":164,"@id":"GetNLSVersionHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448528,"/size":176,"@id":"GetPackageFamilyNameFromToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734272,"/size":64,"@id":"GetWsChangesInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447920,"/size":96,"@id":"OpenStateExplicitForUserSidString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501968,"/size":80,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431488,"/size":48,"@id":"DeleteAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416492,"/size":164,"@id":"GetNLSVersionHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448352,"/size":176,"@id":"GetPackageFamilyNameFromToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734032,"/size":64,"@id":"GetWsChangesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447744,"/size":96,"@id":"OpenStateExplicitForUserSidString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82832,"/size":128,"@id":"StringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360304,"/size":240,"@id":"WriteFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23608,"/size":128,"@id":"_ExtractVersionResource16W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499108,"/size":12,"@id":"_local_unwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498932,"/size":12,"@id":"_local_unwind"}

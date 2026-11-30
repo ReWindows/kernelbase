@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":386208,"/size":188,"@id":"?GetAppUserModelId@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772432,"/size":96,"@id":"AddAccessDeniedObjectAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456672,"/size":96,"@id":"GetFileVersionInfoSizeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490900,"/size":92,"@id":"IsResourceManagerQueueIsResourceReferencePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400784,"/size":176,"@id":"PerfpCloseProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772192,"/size":96,"@id":"AddAccessDeniedObjectAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456496,"/size":96,"@id":"GetFileVersionInfoSizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490724,"/size":92,"@id":"IsResourceManagerQueueIsResourceReferencePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400608,"/size":176,"@id":"PerfpCloseProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79104,"/size":128,"@id":"StrStrW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61728,"/size":48,"@id":"UrlCombineW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397072,"/size":80,"@id":"VirtualUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489232,"/size":20,"@id":"__imp_load_BasepGetComputerNameFromNtPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457108,"/size":44,"@id":"malloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396896,"/size":80,"@id":"VirtualUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489056,"/size":20,"@id":"__imp_load_BasepGetComputerNameFromNtPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456932,"/size":44,"@id":"malloc"}
