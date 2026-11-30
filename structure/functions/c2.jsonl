@@ -2,6 +2,7 @@
 {"@id":"?zInternalStart@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEAAXXZ","symbol_ids":["?zInternalStart@?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0EAAAAAAAAAAA@$04@@QEAAXXZ","_TlgActivityBase<TraceLoggingThreadActivity<&g_hAppmodelRuntimeProvider,70368744177664,5,_TlgReflectorTag_Param0IsHProvider>,70368744177664,5>::zInternalStart"]}
 {"@id":"AccessCheckByType","symbol_ids":["AccessCheckByType"]}
 {"@id":"AddAccessAllowedObjectAce","symbol_ids":["AddAccessAllowedObjectAce"]}
+{"@id":"Feature_Servicing_2106c_32331204__private_IsEnabled","symbol_ids":["Feature_Servicing_2106c_32331204__private_IsEnabled"]}
 {"@id":"GetProcessImageFileNameW","symbol_ids":["GetProcessImageFileNameW","K32GetProcessImageFileNameW"]}
 {"@id":"IsProcessCritical","symbol_ids":["IsProcessCritical"]}
 {"@id":"OutputDebugStringW$filt$0","symbol_ids":["OutputDebugStringW$filt$0"]}
