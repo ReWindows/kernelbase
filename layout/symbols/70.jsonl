@@ -105,7 +105,7 @@
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_com_ole32_l1_1_3_OleRegEnumVerbs"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_com_ole32_l1_1_3_OleRegGetUserType"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_font_l1_1_0_GetFontData"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_globalization_input_l1_1_0_WGIUpdateGlobalSpellerKey"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_globalization_input_l1_1_0_WGIUpdateGlobalSpellerKey"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_1_CheckDlgButton"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_gui_l1_1_0_ScreenToClient"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_rectangle_ext_l1_1_0_SubtractRect"}

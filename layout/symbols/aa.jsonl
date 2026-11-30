@@ -109,10 +109,10 @@
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l2_1_1_StgIsStorageFile"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_EndDeferWindowPos"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_powermanagement_l1_1_0_UnregisterPowerSettingNotification"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_security_credentials_l1_1_0_CredFree"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_security_credentials_l1_1_0_CredFree"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"api_ms_win_service_winsvc_l1_1_0_I_QueryTagInformation"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_PathCompactPathW"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_storage_exports_internal_l1_1_0_SendNotificationsForLibraryItem"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_storage_exports_internal_l1_1_0_SendNotificationsForLibraryItem"}
 {"/rva":996816,"/size":0,"/vaddr":6443447760,"@id":"c_PmapEntries_ext_ms_win_net_isoext_l1_1_0"}
 {"/rva":977040,"/size":0,"/vaddr":6443427984,"@id":"c_Pmap_ext_ms_win_globalization_collation_l1_1_0"}
 {"/rva":1124888,"/size":0,"/vaddr":6443575832,"@id":"c_Pmap_mprmsg"}
@@ -125,7 +125,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_windowclass_l1_1_1_GetClassInfoW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_minuser_input_l1_1_0_GetPointerDeviceFields"}
 {"/rva":492672,"/size":0,"/vaddr":6442943616,"@id":"ext_ms_win_security_credui_l1_1_1_SspiUnmarshalCredUIContext"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_session_winsta_l1_1_0__WinStationWaitForConnect"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_win_session_winsta_l1_1_0__WinStationWaitForConnect"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_wpn_phoneext_l1_1_0_DeliverPhoneVoipNotification"}
 {"/rva":496028,"/size":12,"/vaddr":6442946972,"@id":"memcpy"}
 {"/rva":1093016,"/size":0,"/vaddr":6443543960,"@id":"sShortTime_buffer"}

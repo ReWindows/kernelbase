@@ -96,7 +96,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_downlevel_advapi32_l2_1_0_OpenSCManagerW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_GetAncestor"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_1_GetPointerTouchInfoHistory"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_security_lsalookup_l1_1_1_ReleaseIdentityProviderEnumContext"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_security_lsalookup_l1_1_1_ReleaseIdentityProviderEnumContext"}
 {"/rva":492048,"/size":0,"/vaddr":6442942992,"@id":"api_ms_win_security_lsalookup_l1_1_2_GetIdentityProviderInfoByName"}
 {"/rva":492048,"/size":0,"/vaddr":6442942992,"@id":"api_ms_win_shcore_registry_l1_1_0_SHGetValueW"}
 {"/rva":492048,"/size":0,"/vaddr":6442942992,"@id":"api_ms_win_shcore_registry_l1_1_1_SHEnumKeyExW"}
@@ -116,7 +116,7 @@
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_GetByteCodeCachePath"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothEnableIncomingConnections"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_cluster_clusapi_l1_1_1_OpenClusterResource"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_com_ole32_l1_1_3_CleanROTForApartment"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_com_ole32_l1_1_3_CleanROTForApartment"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_core_app_package_registration_l1_1_0_EnsurePackageRegisteredForMultiUserSession"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_dc_l1_2_1_GetObjectA"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_render_l1_1_0_BeginGdiRendering"}
@@ -124,7 +124,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_misc_l1_5_0_RegisterDeviceNotificationW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_reinfo_query_l1_1_0_WinReGetConfig"}
 {"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamrOpenAlias"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_session_wininit_l1_1_0_UIStartupWorker"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_win_session_wininit_l1_1_0_UIStartupWorker"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_IsCollectionAllowedToSync"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_IsCollectionPermittedToUploadOrDownload"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_1_EvtGetChannelConfigProperty"}

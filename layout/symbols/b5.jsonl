@@ -101,7 +101,7 @@
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_2_DuplicateStateContainerHandle"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"api_ms_win_core_biptcltapi_l1_1_3_BiPtDisableWorkItem"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_InternalUnmarshalObjRef"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_core_psm_plm_l1_1_2_PsmDisconnect"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_core_psm_plm_l1_1_2_PsmDisconnect"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_core_winrt_error_l1_1_1_RoTransformErrorW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_mm_misc_l1_1_1_GetDriverModuleHandle"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"api_ms_win_net_isolation_l1_1_1_NetworkIsolationSetupAppContainerBinaries"}
@@ -123,7 +123,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_authz_context_l1_1_0_AuthzFreeAuditEvent"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioGetCredentialWithTicket"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_com_ole32_l1_1_3_CoGetSystemWow64DirectoryW"}
-{"/rva":492320,"/size":0,"/vaddr":6442943264,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmDriverMessage"}
+{"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmDriverMessage"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_networking_wlanstorage_l1_1_0_GetCustomStorageRootPath"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_draw_l1_1_1_UpdateWindow"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_message_l1_1_1_GetMessagePos"}

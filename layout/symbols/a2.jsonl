@@ -104,7 +104,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_com_ole32_l1_1_3_OleGetIconOfClass"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_policy_l1_1_0_PolicyManager_GetDeviceLockPolicy_DevicePasswordEnabled"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gui_ieui_l1_1_0_DetachWndProc"}
-{"/rva":492320,"/size":0,"/vaddr":6442943264,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmDriverID"}
+{"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmDriverID"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_keyboard_l1_1_0_MapVirtualKeyExW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_keyboard_l1_2_0_LoadAcceleratorsW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_message_l1_1_0_RegisterWindowMessageW"}

@@ -120,7 +120,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_dc_l1_2_0_GetPaletteEntries"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_draw_l1_1_2_CreateCompatibleBitmap"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_font_l1_1_1_GetTextCharsetInfo"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_netprovision_netprovfw_l1_1_0_NetpProvFreeLdapLsaDomainInfo"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_netprovision_netprovfw_l1_1_0_NetpProvFreeLdapLsaDomainInfo"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_1_CreateDialogParamW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_draw_l1_1_1_GetUpdateRect"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_window_l1_1_0_GetWindow"}

@@ -111,7 +111,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_cluster_clusapi_l1_1_0_OpenClusterResource"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_2_CreatePointerMoniker"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_2_OleSaveToStream"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_gui_ieui_l1_1_0_DisableContainerHwnd"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_gui_ieui_l1_1_0_DisableContainerHwnd"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gui_ieui_l1_1_0_GetGadgetBufferInfo"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_kernel32_windowserrorreporting_l1_1_0_GetApplicationRecoveryCallbackWorker"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_kernel32_windowserrorreporting_l1_1_1_RegisterApplicationRestart"}

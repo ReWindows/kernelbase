@@ -109,7 +109,7 @@
 {"/rva":1015680,"/size":0,"/vaddr":6443466624,"@id":"c_Pmap_ext_ms_win_ntuser_rim_l1_1_0"}
 {"/rva":1045376,"/size":0,"/vaddr":6443496320,"@id":"c_Pmap_ext_ms_win_session_winsta_l1_1_0"}
 {"/rva":1127040,"/size":0,"/vaddr":6443577984,"@id":"c_Pmap_fhsvcctl"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_advapi32_encryptedfile_l1_1_0_FreeEncryptionCertificateHashList"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_advapi32_encryptedfile_l1_1_0_FreeEncryptionCertificateHashList"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_GetStateSettingsFolder"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_WriteStateAtomValue"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_3_OleGetAutoConvert"}
@@ -119,7 +119,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_mf_pal_l1_1_0_MFPalUseMonitorsForOTA"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_keyboard_l1_1_1_GetKeyboardState"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_windowclass_l1_1_1_UnregisterClassA"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_session_winsta_l1_1_0_WinStationFreeMemory"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_win_session_winsta_l1_1_0_WinStationFreeMemory"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_shell_shell32_l1_2_1_ShellExecuteW"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreatePhoneMapFactory"}
 {"/rva":1861024,"/size":0,"/vaddr":6444311968,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-1_NULL_THUNK_DATA_DLA"}

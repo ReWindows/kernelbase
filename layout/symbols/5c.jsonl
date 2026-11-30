@@ -89,7 +89,7 @@
 {"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_GetSystemMetadataPathForPackageFamily"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_0_EnumerateStateAtomValues"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_1_UnsubscribeStateChangeNotification"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_core_com_l1_1_0_CoFreeUnusedLibrariesEx"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_core_com_l1_1_0_CoFreeUnusedLibrariesEx"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"api_ms_win_networking_interfacecontexts_l1_1_0_GetInterfaceContextTableForHostName"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_window_l1_1_0_InSendMessageEx"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_base_l1_2_0_AccessCheckAndAuditAlarmW"}
@@ -107,14 +107,14 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_cluster_clusapi_l1_1_0_CloseCluster"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_GetClusterKey"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_policy_l1_1_0_PolicyManager_GetConnectivityPolicy_AllowNFC"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_fsutilext_ifsutil_l1_1_0_DeviceInstIsRemovableWorker"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_win_fsutilext_ifsutil_l1_1_0_DeviceInstIsRemovableWorker"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_dc_l1_2_1_GetDCOrgEx"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gui_ieui_l1_1_0_GetGadgetLayerInfo"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_draw_l1_1_0_ValidateRgn"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_misc_l1_2_0_GetTouchInputInfo"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_private_l1_1_1_SetWindowStationUser"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_windowstation_l1_1_0_SetThreadDesktop"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_ole32_oleautomation_l1_1_0_CLIPFORMAT_UserFreeExt"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_ole32_oleautomation_l1_1_0_CLIPFORMAT_UserFreeExt"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_printer_winspool_l1_1_2_GetPrinterW"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_security_chambers_l1_1_0_CreateProcessInChamber"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CDBurn_GetLiveFSDiscInfo"}

@@ -74,14 +74,14 @@
 {"/rva":830328,"/size":0,"/vaddr":6443281272,"@id":"__imp_RtlSetSecurityObject"}
 {"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_GetPackageSecurityContext"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_0_GetHGlobalFromStream"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_core_com_private_l1_1_1_ClearCleanupFlag"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_core_com_private_l1_1_1_ClearCleanupFlag"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_0_GetPointerFramePenInfo"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_1_GetPointerCursorId"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_credentials_l1_1_0_CredDeleteA"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_credentials_l1_1_0_CredIsMarshaledCredentialW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_lsalookup_l1_1_0_LookupAccountNameLocalW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_service_management_l1_1_0_CloseServiceHandle"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_CalculateAspectRatio"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_CalculateAspectRatio"}
 {"/rva":909384,"/size":0,"/vaddr":6443360328,"@id":"c_PmapEntries_api_ms_win_security_base_private_l1_1_0"}
 {"/rva":909600,"/size":0,"/vaddr":6443360544,"@id":"c_PmapEntries_api_ms_win_security_cpwl_l1_1_0"}
 {"/rva":990336,"/size":0,"/vaddr":6443441280,"@id":"c_PmapEntries_ext_ms_win_mm_msacm_l1_1_0"}
@@ -91,7 +91,7 @@
 {"/rva":1121952,"/size":0,"/vaddr":6443572896,"@id":"c_Pmap_query"}
 {"/rva":1121472,"/size":0,"/vaddr":6443572416,"@id":"c_Pmap_rstrtmgr"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_onecore_appmodel_staterepository_internal_l1_1_0_SRGetStagedPackageOrigin"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioGetDomainLogonSetting"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioGetDomainLogonSetting"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioIsLegacy"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_casting_receiver_l1_1_0_IsSystemInSilentBootMode"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_fsutilext_ulib_l1_1_0_FindVolumeMountPointCloseStub"}

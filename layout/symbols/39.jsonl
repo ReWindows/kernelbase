@@ -95,7 +95,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_1_GetPointerFrameInfo"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_2_GetPointerFrameInfo"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_sddl_l1_1_0_ConvertSecurityDescriptorToStringSecurityDescriptorW"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_security_trustee_l1_1_1_BuildTrusteeWithNameW"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_security_trustee_l1_1_1_BuildTrusteeWithNameW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_ie_l1_1_0_PathIsDirectoryEmptyW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_ZoneCheckUrlExW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHReadDataBlockList"}
@@ -128,9 +128,9 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_GetMessageTime"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_PostMessageW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_SetWindowTextW"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_session_winlogon_l1_1_0_WinLogonExt"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_session_winlogon_l1_1_0_WinLogonExt"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CreateAlternateStreamFileName"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_IconCache_AboutToExtractIcons"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_IconCache_AboutToExtractIcons"}
 {"/rva":492048,"/size":0,"/vaddr":6442942992,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_GetUserCredentials"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_usp10_l1_1_0_ScriptTextOut"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveColorFromColorSetEx"}

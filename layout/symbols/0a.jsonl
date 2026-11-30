@@ -79,8 +79,8 @@
 {"/rva":1860432,"/size":0,"/vaddr":6444311376,"@id":"__imp_TermsrvGetWindowsDirectoryW"}
 {"/rva":859904,"/size":0,"/vaddr":6443310848,"@id":"__sz_ext_ms_win_feclient_encryptedfile_l1_1_0_dll"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_2_UnsubscribeStateChangeNotification"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_core_com_l1_1_0_CoUninitialize"}
-{"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"api_ms_win_core_com_private_l1_1_0_InternalCallAsProxyExceptionFilter"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_core_com_l1_1_0_CoUninitialize"}
+{"/rva":492288,"/size":0,"/vaddr":6442943232,"@id":"api_ms_win_core_com_private_l1_1_0_InternalCallAsProxyExceptionFilter"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"api_ms_win_core_slapi_l1_1_0_SLQueryLicenseValueFromApp"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_IStream_Size"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_1_GetPointerDeviceProperties"}
@@ -110,7 +110,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_windowclass_l1_1_2_GetClassLongA"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_minuser_host_l1_1_0_MinUserInputInitialize"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_SetActiveWindow"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamIFree_SAMPR_GET_GROUPS_BUFFER"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamIFree_SAMPR_GET_GROUPS_BUFFER"}
 {"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamISetAuditingInformation"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_shell_comdlg32_l1_1_0_PrintDlgW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_IsThemePartDefined"}

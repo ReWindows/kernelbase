@@ -73,7 +73,7 @@
 {"/rva":494528,"/size":32,"/vaddr":6442945472,"@id":"__imp_load_BasepProcessInvalidImage"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"api_ms_win_core_biplmapi_l1_1_3_BiChangeUserState"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_CLSIDFromOle1Class"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_core_psm_appnotify_l1_1_0_UnregisterAppStateChangeNotification"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_core_psm_appnotify_l1_1_0_UnregisterAppStateChangeNotification"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_ntuser_ie_message_l1_1_0_GetMessageW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_storage_exports_internal_l1_1_0_Global_WindowsStorage_tlsIconCache"}
 {"/rva":1143432,"/size":0,"/vaddr":6443594376,"@id":"c_Omap_explorerframe"}
@@ -96,7 +96,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_iam_l1_1_0_ChangeWindowMessageFilterEx"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_iam_l1_1_0_SetFallbackForeground"}
 {"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamIQueryServerRole"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CDefFolderMenu_MergeMenu"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CDefFolderMenu_MergeMenu"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CreateDefaultOperationDataProvider"}
 {"/rva":492800,"/size":32,"/vaddr":6442943744,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_IsAppThemed"}

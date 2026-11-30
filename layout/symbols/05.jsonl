@@ -111,7 +111,7 @@
 {"/rva":183964,"/size":308,"/vaddr":6442634908,"@id":"common_GetAcceptLanguages"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpIsUIPolicyEvaluationEnabledForThread"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpPeekIsClipboardUsePredicted"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_fsutilext_ifsutil_l1_1_0_CheckSonyMSWorker"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_win_fsutilext_ifsutil_l1_1_0_CheckSonyMSWorker"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_draw_l1_1_2_CreateSolidBrush"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_DsCrackNamesWWorker"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_0_CreateDialogIndirectParamA"}

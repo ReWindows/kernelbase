@@ -98,7 +98,7 @@
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_policy_l1_1_0_PolicyManager_FreeStringValues"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gui_ieui_l1_1_0_DUserFlushDeferredMessages"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_imm_l1_1_0_ImmGetVirtualKey"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_ntdsa_activedirectoryserver_l1_1_0_DsFreeDomainControllerInfoForNetLogon"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_ntdsa_activedirectoryserver_l1_1_0_DsFreeDomainControllerInfoForNetLogon"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_keyboard_l1_1_1_GetKeyState"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_misc_l1_3_0_CloseClipboard"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_misc_l1_5_0_GetScrollPos"}

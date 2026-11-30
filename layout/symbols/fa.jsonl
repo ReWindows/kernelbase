@@ -113,9 +113,9 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gui_ieui_l1_1_0_DetachGadgetVisuals"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gui_ieui_l1_1_0_ReleaseLayeredRef"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_kernel32_registry_l1_1_0_BasepNotifyLoadStringResource"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_kernel32_sidebyside_l1_1_0_AddRefActCtxWorker"}
-{"/rva":492416,"/size":48,"/vaddr":6442943360,"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet"}
-{"/rva":492272,"/size":0,"/vaddr":6442943216,"@id":"ext_ms_win_ntuser_gui_l1_1_0_ClientToScreen"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_kernel32_sidebyside_l1_1_0_AddRefActCtxWorker"}
+{"/rva":492400,"/size":48,"/vaddr":6442943344,"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet"}
+{"/rva":492256,"/size":0,"/vaddr":6442943200,"@id":"ext_ms_win_ntuser_gui_l1_1_0_ClientToScreen"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_message_l1_1_2_SetMessageQueue"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_windowclass_l1_1_1_GetWindowLongPtrW"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_profile_userenv_l1_1_0_GetAppContainerFolderPathWorker"}

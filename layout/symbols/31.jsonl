@@ -111,7 +111,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_font_l1_1_2_GetCharWidthA"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_private_l1_1_0_DwmHLSurfGetDirtyRgn"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_kernel32_windowserrorreporting_l1_1_0_WerpNotifyLoadStringResourceWorker"}
-{"/rva":492320,"/size":0,"/vaddr":6442943264,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmFormatSuggest"}
+{"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmFormatSuggest"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_menu_l1_1_1_GetSystemMenu"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_window_l1_1_3_IsHungAppWindow"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_oleacc_l1_1_1_AccessibleObjectFromWindow"}

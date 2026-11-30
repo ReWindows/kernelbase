@@ -86,13 +86,13 @@
 {"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_l1_1_1_VerifyPackageId"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_0_RegisterStateLock"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_0_CoGetApartmentType"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_core_com_l1_1_0_CoTaskMemFree"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_core_com_l1_1_0_CoTaskMemFree"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_CoGetCallState"}
 {"/rva":492048,"/size":0,"/vaddr":6442942992,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCopyKeyA"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_GetParent"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_clipboard_l1_1_0_SetClipboardData"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_2_CheckProcessSession"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"api_ms_win_security_audit_l1_1_1_AuditQuerySystemPolicy"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"api_ms_win_security_audit_l1_1_1_AuditQuerySystemPolicy"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_base_l1_2_0_AddAuditAccessAceEx"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_credentials_l2_1_0_CredReadByTokenHandle"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_service_winsvc_l1_1_0_ControlServiceExA"}
@@ -105,7 +105,7 @@
 {"/rva":1027920,"/size":0,"/vaddr":6443478864,"@id":"c_Pmap_ext_ms_win_profile_userenv_l1_1_1"}
 {"/rva":1029632,"/size":0,"/vaddr":6443480576,"@id":"c_Pmap_ext_ms_win_rastlsext_eap_l1_1_0"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_onecore_appmodel_staterepository_internal_l1_1_0_SRGetPackageOriginForUser"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioGetEnabledSetting"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioGetEnabledSetting"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_cmd_util_l1_1_0_WNetCancelConnection2WStub"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_2_OleGetPackageClipboardOwner"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_dm_l1_1_0_DMCSP_DevDetail_GetResolution"}

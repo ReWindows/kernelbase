@@ -76,11 +76,11 @@
 {"/rva":827824,"/size":0,"/vaddr":6443278768,"@id":"__imp_wcscat_s"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_downlevel_advapi32_l2_1_0_ConvertSidToStringSidW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_base_l1_2_0_AllocateLocallyUniqueId"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_service_private_l1_1_0_UnsubscribeServiceChangeNotifications"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_service_private_l1_1_0_UnsubscribeServiceChangeNotifications"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_shell_shellfolders_l1_1_0_SHGetKnownFolderPath"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_storage_exports_internal_l1_1_0_CMruLongList_CreateInstance"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_storage_exports_internal_l1_1_0_CViewSettings_CreateInstance"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetFileUndoText"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetFileUndoText"}
 {"/rva":1146088,"/size":0,"/vaddr":6443597032,"@id":"c_Omap_comctl32"}
 {"/rva":1184032,"/size":0,"/vaddr":6443634976,"@id":"c_PmapEntries_comctl32"}
 {"/rva":1054688,"/size":0,"/vaddr":6443505632,"@id":"c_PmapEntries_ext_ms_win_shell_settingsync_l1_1_0"}
@@ -89,11 +89,11 @@
 {"/rva":1121112,"/size":0,"/vaddr":6443572056,"@id":"c_Pmap_secur32"}
 {"/rva":1120552,"/size":0,"/vaddr":6443571496,"@id":"c_Pmap_slc"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_OverrideRoamingDataModificationTimesInRange"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_core_psm_service_l1_1_2_PsmMemoryLimitNotification2"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_core_psm_service_l1_1_2_PsmMemoryLimitNotification2"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_dm_l1_1_0_DMCSP_DevDetail_GetMobileID"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_metafile_l1_1_2_CloseEnhMetaFile"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_kernel32_quirks_l1_1_1_QuirkIsEnabledForProcessWorker"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_networking_wlanapi_l1_1_0_WlanFreeMemory"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_networking_wlanapi_l1_1_0_WlanFreeMemory"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_gui_l1_2_0_InvertRect"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_message_l1_1_0_SetMessageQueue"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_misc_l1_3_0_FreeDDElParam"}

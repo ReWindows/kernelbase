@@ -92,7 +92,7 @@
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_DestroyCluster"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_cluster_resutils_l1_1_1_ClusterIsPathOnSharedVolume"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_2_DdeBindToObject"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_core_psm_service_l1_1_1_PsmMemoryLimitNotification"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_core_psm_service_l1_1_1_PsmMemoryLimitNotification"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_firewallapi_webproxy_l1_1_1_FWOpenPolicyStore"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_font_l1_1_1_GetFontData"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_gui_l1_1_1_LoadIconW"}

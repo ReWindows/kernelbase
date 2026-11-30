@@ -59,7 +59,7 @@
 {"/rva":87360,"/size":164,"/vaddr":6442538304,"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/rva":88196,"/size":40,"/vaddr":6442539140,"@id":"?CountSlashes@@YAKPEAPEBG@Z"}
 {"/rva":249608,"/size":28,"/vaddr":6442700552,"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserFree@@YAXPEAKPEAPEAUHSTRING__@@@Z"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserFree@@YAXPEAKPEAPEAUHSTRING__@@@Z"}
 {"/rva":1791592,"/size":0,"/vaddr":6444242536,"@id":"?g_SbCachedModuleTable_KernelBase@@3U_SWITCHBRANCH_CACHED_MODULE_TABLE@@A"}
 {"/rva":1628672,"/size":0,"/vaddr":6444079616,"@id":"AppModelProcessStartFailureCheckpointPackageStatusCheckMachine"}
 {"/rva":773680,"/size":96,"/vaddr":6443224624,"@id":"EnterSynchronizationBarrier"}

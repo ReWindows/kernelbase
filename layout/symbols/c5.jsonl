@@ -96,7 +96,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_winevent_l1_1_0_IsWinEventHookInstalled"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_cryptoapi_l1_1_0_CryptContextAddRef"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_lsalookup_l2_1_0_LsaEnumerateTrustedDomains"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_service_private_l1_1_1_I_ScIsSecurityProcess"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_service_private_l1_1_1_I_ScIsSecurityProcess"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_PathMakeSystemFolderW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_SHCreateShellItemArrayFromShellItem"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_storage_exports_internal_l1_1_0_DetermineFolderDestinationParentAppID"}

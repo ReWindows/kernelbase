@@ -62,7 +62,7 @@
 {"/rva":1634848,"/size":0,"/vaddr":6444085792,"@id":"??_C@_15NDGDILIK@?$PM?O?$AGJ?$AA?$AA@"}
 {"/rva":208280,"/size":416,"/vaddr":6442659224,"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0PEAG_K@Z"}
 {"/rva":816912,"/size":0,"/vaddr":6443267856,"@id":"?NgcShellRefreshLockLassData@@YAJXZ"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserFree64@@YAXPEAKPEAPEAUHSTRING__@@@Z"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserFree64@@YAXPEAKPEAPEAUHSTRING__@@@Z"}
 {"/rva":850776,"/size":0,"/vaddr":6443301720,"@id":"AppIntegrityProcessCreationStop"}
 {"/rva":1804280,"/size":0,"/vaddr":6444255224,"@id":"BasepPriorityStateLock"}
 {"/rva":498080,"/size":0,"/vaddr":6442949024,"@id":"CallNtPowerInformation"}
@@ -101,10 +101,10 @@
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_com_ole32_l1_1_3_OleRegGetMiscStatus"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_dc_l1_2_0_RealizePalette"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMEPalEventNotify"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_net_httpproxyext_l1_1_0_ProxyHelperClientDisconnectFromServer"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_net_httpproxyext_l1_1_0_ProxyHelperClientDisconnectFromServer"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_private_l1_2_0_SendTouchFrame"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_window_l1_1_0_IsWindow"}
-{"/rva":492496,"/size":0,"/vaddr":6442943440,"@id":"ext_ms_win_printer_winspool_l1_1_2_DocumentPropertiesW"}
+{"/rva":492480,"/size":0,"/vaddr":6442943424,"@id":"ext_ms_win_printer_winspool_l1_1_2_DocumentPropertiesW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_gdi_rgn_l1_1_1_CreateRectRgn"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_minuser_private_ext_l1_1_0_EmptyDeviceList"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_security_chambers_l1_1_0_CreateProcessInChamberAsUser"}
