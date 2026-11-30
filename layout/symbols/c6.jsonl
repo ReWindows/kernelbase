@@ -101,7 +101,7 @@
 {"/procedure_size":15,"/rva":1059392,"/size":15,"/vaddr":6443510336,"@id":"ADsGetObject"}
 {"/rva":380544,"/size":56,"/vaddr":6442831488,"@id":"BasepFreeBnoIsolationParameter"}
 {"/rva":181312,"/size":224,"/vaddr":6442632256,"@id":"BasepGetObjectNTName"}
-{"/rva":1727536,"/size":0,"/vaddr":6444178480,"@id":"CalendarNames"}
+{"/rva":1727552,"/size":0,"/vaddr":6444178496,"@id":"CalendarNames"}
 {"/rva":470224,"/size":128,"/vaddr":6442921168,"@id":"CloseState"}
 {"/procedure_size":6,"/rva":536864,"/size":6,"/vaddr":6442987808,"@id":"ConvertCompartmentIdToGuid"}
 {"/procedure_size":6,"/rva":1060976,"/size":6,"/vaddr":6443511920,"@id":"CreateTypeLib"}

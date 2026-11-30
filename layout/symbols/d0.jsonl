@@ -98,7 +98,7 @@
 {"/procedure_size":6,"/rva":556800,"/size":6,"/vaddr":6443007744,"@id":"CreateAsyncBindCtx"}
 {"/rva":519264,"/size":0,"/vaddr":6442970208,"@id":"CreateFileDowngrade_Vista"}
 {"/procedure_size":3,"/rva":528048,"/size":3,"/vaddr":6442978992,"@id":"CtfImeGetRegisterWordStyle"}
-{"/rva":1727744,"/size":0,"/vaddr":6444178688,"@id":"Currencies"}
+{"/rva":1727760,"/size":0,"/vaddr":6444178704,"@id":"Currencies"}
 {"/procedure_size":15,"/rva":1061632,"/size":15,"/vaddr":6443512576,"@id":"D3D12CreateDevice"}
 {"/procedure_size":4,"/rva":537248,"/size":4,"/vaddr":6442988192,"@id":"DPA_Search"}
 {"/rva":486864,"/size":0,"/vaddr":6442937808,"@id":"DelayLoad_SetLastNtStatusAndWin32Error"}

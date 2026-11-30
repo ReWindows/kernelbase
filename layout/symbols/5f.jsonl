@@ -110,6 +110,7 @@
 {"/rva":2336464,"/size":0,"/vaddr":6444787408,"@id":"??_C@_15FOPBKDFA@?$AAt?$AAv@"}
 {"/rva":2338536,"/size":0,"/vaddr":6444789480,"@id":"??_C@_15KMHLDIHL@?$PP?N?$AA?4@"}
 {"/rva":2338872,"/size":0,"/vaddr":6444789816,"@id":"??_C@_15OJGJOKPK@?$PP?A?$AAJ@"}
+{"/rva":538032,"/size":0,"/vaddr":6442988976,"@id":"?KerbClientBuildAsReqAuthenticator@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAUKERB_ADJUSTED_TIME@@PEAUKERB_PA_DATA@@@Z"}
 {"/rva":571808,"/size":0,"/vaddr":6443022752,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserSize@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
 {"/rva":1925312,"/size":0,"/vaddr":6444376256,"@id":"?registryToApiSetTypeTable@SettingsTypeSystem@@1QBUtag_RegistryTypeToApiSetTypeTableEntry@1@B"}
 {"/procedure_size":6,"/rva":537088,"/size":6,"/vaddr":6442988032,"@id":"ActivateAudioInterfaceAsync"}

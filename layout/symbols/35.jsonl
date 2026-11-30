@@ -101,7 +101,7 @@
 {"/procedure_size":6,"/rva":537088,"/size":6,"/vaddr":6442988032,"@id":"IWICBitmapEncoder_Commit_Proxy"}
 {"/rva":8496,"/size":64,"/vaddr":6442459440,"@id":"InternetTimeToSystemTimeA"}
 {"/procedure_size":6,"/rva":537456,"/size":6,"/vaddr":6442988400,"@id":"JetBeginTransaction"}
-{"/rva":1727728,"/size":0,"/vaddr":6444178672,"@id":"LongDate"}
+{"/rva":1727744,"/size":0,"/vaddr":6444178688,"@id":"LongDate"}
 {"/rva":519264,"/size":0,"/vaddr":6442970208,"@id":"MFInvalidateMFTEnumCache"}
 {"/rva":536880,"/size":0,"/vaddr":6442987824,"@id":"MFUnregisterPlatformFromMMCSS"}
 {"/procedure_size":6,"/rva":556800,"/size":6,"/vaddr":6443007744,"@id":"MQCreateQueue"}

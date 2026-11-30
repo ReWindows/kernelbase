@@ -144,7 +144,7 @@
 {"/rva":1025664,"/size":352,"/vaddr":6443476608,"@id":"SetClientTimeZoneInformation"}
 {"/procedure_size":6,"/rva":556800,"/size":6,"/vaddr":6443007744,"@id":"SetTargetOsVersionOnPreinstalledVolume"}
 {"/procedure_size":3,"/rva":519264,"/size":3,"/vaddr":6442970208,"@id":"SfcWLEventLogon"}
-{"/rva":1727760,"/size":0,"/vaddr":6444178704,"@id":"ShortDate"}
+{"/rva":1727504,"/size":0,"/vaddr":6444178448,"@id":"ShortDate"}
 {"/procedure_size":6,"/rva":537072,"/size":6,"/vaddr":6442988016,"@id":"SslExportKey"}
 {"/procedure_size":6,"/rva":536864,"/size":6,"/vaddr":6442987808,"@id":"TokenBindingGenerateIDForUri"}
 {"/procedure_size":6,"/rva":1060976,"/size":6,"/vaddr":6443511920,"@id":"VarCyFromBool"}
