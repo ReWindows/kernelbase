@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":491672,"/size":24,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373184,"/size":160,"@id":"GetFirstAndLastEntryValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268976,"/size":160,"@id":"GetPackageFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858960,"/size":48,"@id":"StmAlignSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859248,"/size":48,"@id":"StmAlignSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66832,"/size":400,"@id":"WerpRegisterRuntimeExceptionModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558887,"/size":12,"@id":"__imp_load_TermsrvDeleteValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167360,"/size":656,"@id":"lstrcmpW"}

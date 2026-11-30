@@ -1,6 +1,7 @@
 {"@id":"?Accept@URL_STRING@@QEAAXPEBG@Z","symbol_ids":["?Accept@URL_STRING@@QEAAXPEBG@Z"]}
 {"@id":"?ApplicationUserModelIdFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z","symbol_ids":["?ApplicationUserModelIdFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAIPEAG@Z"]}
 {"@id":"?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z","symbol_ids":["?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"]}
+{"@id":"?PeekAndCloseDirectoryHandle@FindDataStack@@QEAAHPEAPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?PeekAndCloseDirectoryHandle@FindDataStack@@QEAAHPEAPEAU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?UpdateStatusForUser@Internal@ARI@@YAJPEAXPEBGII@Z","symbol_ids":["?UpdateStatusForUser@Internal@ARI@@YAJPEAXPEBGII@Z","ARI::Internal::UpdateStatusForUser"]}
 {"@id":"?_SetStr@ShStrW@@AEAAJPEBGK@Z","symbol_ids":["?_SetStr@ShStrW@@AEAAJPEBGK@Z","ShStrW::_SetStr"]}
 {"@id":"AppCache_BrowserQuota_GetAppCacheUsage","symbol_ids":["AppCache_BrowserQuota_GetAppCacheUsage","DCompositionCreateCrossDeviceVisual"]}

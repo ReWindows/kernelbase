@@ -1,18 +1,18 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":218976,"/size":184,"@id":"?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839424,"/size":176,"@id":"?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839696,"/size":176,"@id":"?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265856,"/size":128,"@id":"AccessCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":921376,"/size":16,"@id":"AcmEngineCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":921664,"/size":16,"@id":"AcmEngineCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147056,"/size":48,"@id":"BaseDllFreeResourceId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549776,"/size":25,"@id":"BluetoothAddressToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527136,"/size":10,"@id":"CoGetContextToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482944,"/size":128,"@id":"CouldMultiUserAppsBehaviorBePossibleForPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460288,"/size":176,"@id":"CreateIoCompletionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":887520,"/size":16,"@id":"GetEightBitStringToUnicodeSizeRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887808,"/size":16,"@id":"GetEightBitStringToUnicodeSizeRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455136,"/size":64,"@id":"GetSecurityDescriptorGroup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829184,"/size":64,"@id":"PackageIdFromProductId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733600,"/size":176,"@id":"ParseURLA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829456,"/size":64,"@id":"PackageIdFromProductId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733872,"/size":176,"@id":"ParseURLA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382176,"/size":240,"@id":"PathSearchAndQualifyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510912,"/size":32,"@id":"RegDeleteKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571278,"/size":36,"@id":"SignalObjectAndWait$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":866808,"/size":120,"@id":"Template_jqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842720,"/size":41,"@id":"`anonymous namespace'::FindFileHandle::Close"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571550,"/size":36,"@id":"SignalObjectAndWait$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867096,"/size":120,"@id":"Template_jqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843008,"/size":41,"@id":"`anonymous namespace'::FindFileHandle::Close"}

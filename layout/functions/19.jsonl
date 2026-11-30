@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212816,"/size":36,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121408,"/size":186,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48440,"/size":392,"@id":"ConsoleCommitState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":922848,"/size":15,"@id":"D3D10CreateDevice1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925440,"/size":15,"@id":"D3D10CreateDevice1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422976,"/size":252,"@id":"GetDateFormatInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811024,"/size":304,"@id":"GetRegistryExtensionFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":902752,"/size":96,"@id":"GetThreadIdealProcessorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811296,"/size":304,"@id":"GetRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":903040,"/size":96,"@id":"GetThreadIdealProcessorEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418448,"/size":160,"@id":"IsTokenRestricted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174736,"/size":2496,"@id":"LCMapStringEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20912,"/size":304,"@id":"NlsPadInt64ToUnicodeStr"}
