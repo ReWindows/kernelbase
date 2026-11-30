@@ -155,6 +155,9 @@ pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__AutoPtrDeallocate_s
 pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__DeleteSid_____struct__SID { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Common_AutoPtr_unsigned_short__void____cdecl_ARI__AutoPtrAriHeapDeallocate_unsigned_short______unsigned_short { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Common_AutoRtlReaderLock { _opaque: [u8; 0] }
 
 #[repr(C)]
