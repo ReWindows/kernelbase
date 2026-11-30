@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":983116,"/size":72,"@id":"?OpenIfExists@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":877600,"/size":112,"@id":"ConvertDecimalToWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1097140,"/size":588,"@id":"CsrpLocalSetupForSecureProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1046960,"/size":144,"@id":"EnumResourceNamesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550336,"/size":144,"@id":"GetSystemWindowsDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1010432,"/size":224,"@id":"PerfQueryInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":903472,"/size":144,"@id":"RegLoadAppKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390400,"/size":48,"@id":"SetEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295520,"/size":96,"@id":"StrCmpICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294848,"/size":228,"@id":"VerLanguageNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475200,"/size":32,"@id":"WTSGetServiceSessionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370492,"/size":520,"@id":"WerpRegisterFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587328,"/size":18,"@id":"__imp_load_BasepFreeAppCompatData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584848,"/size":32,"@id":"api_ms_win_core_file_fromapp_l1_1_0_CreateFile2FromAppW"}

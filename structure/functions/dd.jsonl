@@ -1,0 +1,17 @@
+{"@id":"<lambda_b506a142059b36b54689fb43a1167bb6>::operator()","symbol_ids":["<lambda_b506a142059b36b54689fb43a1167bb6>::operator()"]}
+{"@id":"?DispBrokerTraceLogHelper@@YAXKPEBDPEBGZZ","symbol_ids":["?DispBrokerTraceLogHelper@@YAXKPEBDPEBGZZ"]}
+{"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z","symbol_ids":["?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"]}
+{"@id":"GetGeoInfoFromGeoId","symbol_ids":["GetGeoInfoFromGeoId"]}
+{"@id":"GetModuleInformation","symbol_ids":["GetModuleInformation","K32GetModuleInformation"]}
+{"@id":"GetNumberFormatEx","symbol_ids":["GetNumberFormatEx"]}
+{"@id":"GetRegionName","symbol_ids":["GetRegionName"]}
+{"@id":"MapViewOfFile3","symbol_ids":["MapViewOfFile3"]}
+{"@id":"MapViewOfFileExNuma","symbol_ids":["MapViewOfFileExNuma"]}
+{"@id":"McTemplateU0jj_EtwEventWriteTransfer","symbol_ids":["McTemplateU0jj_EtwEventWriteTransfer"]}
+{"@id":"QueryThreadpoolStackInformation","symbol_ids":["QueryThreadpoolStackInformation"]}
+{"@id":"RegDeleteTreeA","symbol_ids":["RegDeleteTreeA"]}
+{"@id":"SHBindToParent","symbol_ids":["SHBindToParent"]}
+{"@id":"SetConsoleNumberOfCommandsInternal","symbol_ids":["SetConsoleNumberOfCommandsInternal"]}
+{"@id":"StrCatChainW","symbol_ids":["StrCatChainW"]}
+{"@id":"VerifyPackageRelativeApplicationId","symbol_ids":["VerifyPackageRelativeApplicationId"]}
+{"@id":"WerpGetRestartCommandLine","symbol_ids":["WerpGetRestartCommandLine"]}

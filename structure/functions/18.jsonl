@@ -1,0 +1,12 @@
+{"@id":"?BuildQuery@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z","symbol_ids":["?BuildQuery@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"]}
+{"@id":"?IsLockdownSKU@@YAJPEAH@Z","symbol_ids":["?IsLockdownSKU@@YAJPEAH@Z","IsLockdownSKU"]}
+{"@id":"?OpenAppContainerKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z","symbol_ids":["?OpenAppContainerKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z","AppContainerRegistration::OpenAppContainerKey"]}
+{"@id":"BasepDisableLocalFileBuffering","symbol_ids":["BasepDisableLocalFileBuffering"]}
+{"@id":"BasepIsCopyCancelled","symbol_ids":["BasepIsCopyCancelled"]}
+{"@id":"GetConsoleInput","symbol_ids":["GetConsoleInput"]}
+{"@id":"GetCustomAccentTopRatio","symbol_ids":["GetCustomAccentTopRatio","IsTimeZoneAutoUpdateEnabled"]}
+{"@id":"GetCustomColorSet","symbol_ids":["GetCustomColorSet"]}
+{"@id":"PerfStopProvider","symbol_ids":["PerfStopProvider"]}
+{"@id":"Shell_GetImageLists","symbol_ids":["Shell_GetImageLists"]}
+{"@id":"UrlHashA","symbol_ids":["UrlHashA"]}
+{"@id":"__imp_load_ActivateActCtxWorker","symbol_ids":["__imp_load_ActivateActCtxWorker"]}

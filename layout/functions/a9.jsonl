@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":103268,"/size":462,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243380,"/size":517,"@id":"?EnumerateContainerItems@StateContainer@@QEAAJW4tag_ENUMERATE_ITEM_TYPE@@PEAUtag_STATE_ENUM_ITEM@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1118400,"/size":13,"@id":"BytesToDigits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114400,"/size":128,"@id":"CharLowerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230688,"/size":48,"@id":"CopySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528576,"/size":23,"@id":"NdrMesProcEncodeDecode2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":897824,"/size":96,"@id":"PathIsPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1012092,"/size":244,"@id":"PerfpAddInstanceToStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594544,"/size":32,"@id":"ReadFile$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355944,"/size":32,"@id":"ReservedForLocalUse::PackageListEntry::ClearPackageList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1086112,"/size":16,"@id":"SetComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1040336,"/size":128,"@id":"SetConsoleOutputCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396928,"/size":288,"@id":"SetFilePointerEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868376,"/size":128,"@id":"StringCchPrintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545820,"/size":156,"@id":"WerpGetFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1028700,"/size":492,"@id":"WerpRegisterAppLocalDumpSubpath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329116,"/size":80,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

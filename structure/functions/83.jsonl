@@ -1,0 +1,13 @@
+{"@id":"BaseDumpAppcompatCache","symbol_ids":["BaseDumpAppcompatCache"]}
+{"@id":"BasepSetProcessPriorities","symbol_ids":["BasepSetProcessPriorities"]}
+{"@id":"CharUpperBuffW","symbol_ids":["CharUpperBuffW"]}
+{"@id":"CreateDUIWrapper","symbol_ids":["CreateDUIWrapper","GetThemeHandle","HStrDup","HrSysAllocString"]}
+{"@id":"GetApplicationUserModelId","symbol_ids":["GetApplicationUserModelId"]}
+{"@id":"GetCurrencyFormatW","symbol_ids":["GetCurrencyFormatW"]}
+{"@id":"GetLengthSid","symbol_ids":["GetLengthSid"]}
+{"@id":"PcwSendStatelessNotification","symbol_ids":["PcwSendStatelessNotification"]}
+{"@id":"PcwSetQueryItemUserData","symbol_ids":["PcwSetQueryItemUserData"]}
+{"@id":"RestrictRegType","symbol_ids":["RestrictRegType"]}
+{"@id":"RpcServerUnsubscribeForNotification","symbol_ids":["RpcServerUnsubscribeForNotification"]}
+{"@id":"UnicodeOnlyLocalesAreUTF8","symbol_ids":["UnicodeOnlyLocalesAreUTF8"]}
+{"@id":"__imp_load_BaseRegDeleteKeyEx","symbol_ids":["__imp_load_BaseRegDeleteKeyEx"]}

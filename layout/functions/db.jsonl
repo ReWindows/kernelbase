@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":378476,"/size":337,"@id":"?GetPathValue@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAJPEBU_PACKAGE_MUTABLE_PATH@23@W4PackagePathType@@AEAIAEAPEBGAEAV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929008,"/size":240,"@id":"?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1111952,"/size":15,"@id":"GdipGetCompositingMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151776,"/size":1232,"@id":"GetComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562352,"/size":240,"@id":"GetRegistryValueWithFallbackW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599302,"/size":32,"@id":"GetVolumeInformationByHandleW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":955836,"/size":261,"@id":"LogRuntimeDestroyPackageFamilyRegistryError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":899024,"/size":176,"@id":"PathSearchAndQualifyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600654,"/size":64,"@id":"PeekNamedPipe$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446560,"/size":48,"@id":"PulseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811552,"/size":64,"@id":"QuirkIsEnabled2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784416,"/size":80,"@id":"RefreshPolicyExInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69320,"/size":500,"@id":"RetrieveTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528128,"/size":5,"@id":"SampGetLoopbackObjectClassId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529488,"/size":7,"@id":"ShapingCreateFontCacheData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":896588,"/size":35,"@id":"StrSlash#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530512,"/size":10,"@id":"WMIsContentProtected"}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":99572,"/size":349,"@id":"?Accept@URL_STRING@@QEAAXG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842160,"/size":32,"@id":"EnumSystemCodePagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600440,"/size":48,"@id":"GetTempPathW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564288,"/size":64,"@id":"McGenEventUnregister_EtwEventUnregister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1114656,"/size":20,"@id":"PSStrFormatByteSizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528944,"/size":10,"@id":"PathBuildRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1037616,"/size":48,"@id":"ReadConsoleOutputCharacterA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":902864,"/size":16,"@id":"RegKrnSetTermsrvRegistryExtensionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64224,"/size":106,"@id":"StringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439008,"/size":92,"@id":"__dllonexit3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587526,"/size":18,"@id":"__imp_load_BasepIsProcessAllowed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582716,"/size":18,"@id":"__imp_load_DsFreeDomainControllerInfoWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586160,"/size":18,"@id":"__imp_load_PerfRegEnumValue"}

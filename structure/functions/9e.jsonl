@@ -1,0 +1,17 @@
+{"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z","symbol_ids":["?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"]}
+{"@id":"?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z","symbol_ids":["?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z","ARI::DependencyMiniRepository::_PACKAGE_IDENTITY::ConvertToPackageId"]}
+{"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z","symbol_ids":["?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z","Common::SidHelper::GetUserSidFromToken"]}
+{"@id":"BaseRegQueryAndMergeValues","symbol_ids":["BaseRegQueryAndMergeValues"]}
+{"@id":"BaseValidateDns","symbol_ids":["BaseValidateDns"]}
+{"@id":"BasepIsCopyOverSMB311OrNewer","symbol_ids":["BasepIsCopyOverSMB311OrNewer"]}
+{"@id":"CallNamedPipeW","symbol_ids":["CallNamedPipeW"]}
+{"@id":"CheckRemoteDebuggerPresent","symbol_ids":["CheckRemoteDebuggerPresent"]}
+{"@id":"GetPackagesByPackageFamily","symbol_ids":["GetPackagesByPackageFamily"]}
+{"@id":"GetSystemMetadataPathForPackage","symbol_ids":["GetSystemMetadataPathForPackage"]}
+{"@id":"IsGetDateFormatAWorkerPresent","symbol_ids":["IsGetDateFormatAWorkerPresent","IsGetDateFormatWWorkerPresent","IsGetTimeFormatAWorkerPresent","IsGetTimeFormatWWorkerPresent"]}
+{"@id":"MapPredefinedHandleInternal","symbol_ids":["MapPredefinedHandleInternal"]}
+{"@id":"QuirkIsEnabledForPackage4","symbol_ids":["QuirkIsEnabledForPackage4"]}
+{"@id":"SafeArrayAllocDescriptor","symbol_ids":["SafeArrayAllocDescriptor"]}
+{"@id":"SetConsoleCP","symbol_ids":["SetConsoleCP"]}
+{"@id":"VirtualProtect","symbol_ids":["VirtualProtect"]}
+{"@id":"`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0","symbol_ids":["`AppIntegrityExtensions::GenerateListOfPackagesToValidate'::`1'::filt$0"]}

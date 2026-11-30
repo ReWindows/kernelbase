@@ -1,0 +1,16 @@
+{"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z","symbol_ids":["?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"]}
+{"@id":"?LogDeleteDirectoryError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogDeleteDirectoryError@Logging@@SAJPEBGJ@Z"]}
+{"@id":"BaseRegTranslateToMachineClassKey","symbol_ids":["BaseRegTranslateToMachineClassKey"]}
+{"@id":"BasepConvertWin32AttributeList","symbol_ids":["BasepConvertWin32AttributeList"]}
+{"@id":"BasepRemoteIsSMBv1","symbol_ids":["BasepRemoteIsSMBv1"]}
+{"@id":"CreateTimerQueueTimer","symbol_ids":["CreateTimerQueueTimer"]}
+{"@id":"DisablePredefinedHandleTableInternal","symbol_ids":["DisablePredefinedHandleTableInternal"]}
+{"@id":"GetCurrentTargetPlatformContext","symbol_ids":["GetCurrentTargetPlatformContext"]}
+{"@id":"GetGeoInfoWorker","symbol_ids":["GetGeoInfoWorker"]}
+{"@id":"GetProcessMitigationPolicy","symbol_ids":["GetProcessMitigationPolicy"]}
+{"@id":"NlsDestroyProcessCache","symbol_ids":["NlsDestroyProcessCache"]}
+{"@id":"StmAllocateFlat","symbol_ids":["StmAllocateFlat"]}
+{"@id":"StrChrW","symbol_ids":["StrChrW"]}
+{"@id":"__imp_load_GetGPOListInternalAWorker","symbol_ids":["__imp_load_GetGPOListInternalAWorker"]}
+{"@id":"__security_init_cookie","symbol_ids":["__security_init_cookie"]}
+{"@id":"`anonymous namespace'::Remover::DeleteFileW","symbol_ids":["`anonymous namespace'::Remover::DeleteFileW"]}

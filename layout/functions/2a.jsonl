@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":464684,"/size":262,"@id":"?AppModelPolicy_GetPolicy_Internal@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@PEAU_PS_PKG_CLAIM@@PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260248,"/size":430,"@id":"?GetChars@Base32Encoding@Common@@SAJPEBEKKPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":942720,"/size":656,"@id":"?PackageSidFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460064,"/size":80,"@id":"ActivateActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52928,"/size":1588,"@id":"BasepCreateLowBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330416,"/size":240,"@id":"GetOverlappedResultEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1053360,"/size":176,"@id":"GetSystemFileCacheSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1120364,"/size":129,"@id":"HviGetHardwareFeatures"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477984,"/size":48,"@id":"ImpersonateSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600014,"/size":34,"@id":"LocalReAlloc$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1115152,"/size":18,"@id":"NdrAsyncServerCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1115184,"/size":39,"@id":"NdrMesTypeAlignSize2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557404,"/size":148,"@id":"PerfpFindCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1080928,"/size":224,"@id":"SetProcessDefaultCpuSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519744,"/size":272,"@id":"SetProcessWorkingSetSizeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518608,"/size":96,"@id":"UnsubscribeEdpEnabledStateChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1119856,"/size":20,"@id":"WintrustGetRegPolicyFlags"}

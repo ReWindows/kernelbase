@@ -1,0 +1,13 @@
+{"@id":"??1Completer@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAA@XZ","symbol_ids":["??1Completer@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAA@XZ"]}
+{"@id":"?ValidateContainerPathAndGetDepth@SettingValidator@@SAJKPEBGPEAK@Z","symbol_ids":["?ValidateContainerPathAndGetDepth@SettingValidator@@SAJKPEBGPEAK@Z","SettingValidator::ValidateContainerPathAndGetDepth"]}
+{"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z","symbol_ids":["?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z","TrustLabelAceHelpers::VerifyTrustSidPresentOnFilesystemObject"]}
+{"@id":"AddSIDToBoundaryDescriptor","symbol_ids":["AddSIDToBoundaryDescriptor"]}
+{"@id":"BSTR_UserUnmarshal","symbol_ids":["BSTR_UserUnmarshal","LPSAFEARRAY_Unmarshal","LPSAFEARRAY_UserUnmarshal"]}
+{"@id":"BasepRemoteFile","symbol_ids":["BasepRemoteFile"]}
+{"@id":"GetConsoleAliasExesLengthW","symbol_ids":["GetConsoleAliasExesLengthW"]}
+{"@id":"GetConstructedLocaleName","symbol_ids":["GetConstructedLocaleName"]}
+{"@id":"GetDynamicTimeZoneInformationCacheForYear","symbol_ids":["GetDynamicTimeZoneInformationCacheForYear"]}
+{"@id":"GetQueuedCompletionStatusEx","symbol_ids":["GetQueuedCompletionStatusEx"]}
+{"@id":"GlobalFree$fin$2","symbol_ids":["GlobalFree$fin$2"]}
+{"@id":"PerfpDuplicateString","symbol_ids":["PerfpDuplicateString"]}
+{"@id":"ResizePseudoConsole","symbol_ids":["ResizePseudoConsole"]}

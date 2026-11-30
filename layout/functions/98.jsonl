@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":590148,"/size":44,"@id":"?IsFileSystemObjectTrustable@TrustLabelAceHelpers@@SAJPEBGPEAX_N22PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798687,"/size":70,"@id":"BasepWriteRestartState$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467776,"/size":44,"@id":"CloseStateAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1109680,"/size":35,"@id":"D3D10CreateDeviceAndSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431120,"/size":512,"@id":"GetEnvironmentVariableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276160,"/size":280,"@id":"GetLocaleInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594964,"/size":103,"@id":"GetShortPathNameW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405344,"/size":160,"@id":"GetThreadTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528688,"/size":16,"@id":"RpcEpRegisterW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428240,"/size":444,"@id":"SetUnhandledExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78032,"/size":316,"@id":"SetupMainNlsFiles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114080,"/size":192,"@id":"StrCmpNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471792,"/size":64,"@id":"VersionValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1062800,"/size":16,"@id":"WaitForDebugEventEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1026540,"/size":2160,"@id":"WerpLaunchAeDebug"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580303,"/size":21,"@id":"__imp_load_GetTimeFormatAWorker"}

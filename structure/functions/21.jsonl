@@ -1,0 +1,16 @@
+{"@id":"?AppendString@StringBuilder@Common@@QEAAJPEBG@Z","symbol_ids":["?AppendString@StringBuilder@Common@@QEAAJPEBG@Z","Common::StringBuilder::AppendString"]}
+{"@id":"?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"]}
+{"@id":"?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1W4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1W4CacheFlags@1234@AEAV1234@AEA_N@Z","StateRepository::Cache::Entity::PackageExternalLocation_NoThrow::GetByUserAndPackage"]}
+{"@id":"?RtlAcquireSRWLockExclusive@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z","symbol_ids":["?RtlAcquireSRWLockExclusive@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z"]}
+{"@id":"AddDllDirectory","symbol_ids":["AddDllDirectory"]}
+{"@id":"CharPrevA","symbol_ids":["CharPrevA"]}
+{"@id":"EnumResourceTypesInternal$filt$1","symbol_ids":["EnumResourceTypesInternal$filt$1"]}
+{"@id":"GetDynamicTimeZoneInformationRaw","symbol_ids":["GetDynamicTimeZoneInformationRaw"]}
+{"@id":"NdrMesProcEncodeDecode3","symbol_ids":["NdrMesProcEncodeDecode3"]}
+{"@id":"PackageNameAndPublisherIdFromFamilyName","symbol_ids":["PackageNameAndPublisherIdFromFamilyName"]}
+{"@id":"PropVariantGetFileTimeElem","symbol_ids":["PropVariantGetFileTimeElem","PropVariantToFileTime","VariantToFileTime"]}
+{"@id":"RtlAreLongPathsEnabled","symbol_ids":["RtlAreLongPathsEnabled"]}
+{"@id":"SHRegGetUSValueA","symbol_ids":["SHRegGetUSValueA"]}
+{"@id":"SetLocaleInfoW","symbol_ids":["SetLocaleInfoW"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >::~ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >::~ThreadFailureCallbackFn<<lambda_32be0c4cfb360722586609531905d77b> >"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_aba55d323bf6000d1438205a8fce64d8> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_aba55d323bf6000d1438205a8fce64d8> >::NotifyFailure"]}

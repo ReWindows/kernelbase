@@ -1,0 +1,16 @@
+{"@id":"?ContextToObject@PackageFamily_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","symbol_ids":["?ContextToObject@PackageFamily_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"]}
+{"@id":"?GetIsDevelopmentMode@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z","symbol_ids":["?GetIsDevelopmentMode@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_N2@Z"]}
+{"@id":"AppXPreCreationExtension","symbol_ids":["AppXPreCreationExtension"]}
+{"@id":"AreDvdCodecsEnabled","symbol_ids":["AreDvdCodecsEnabled"]}
+{"@id":"ChrCmpIW","symbol_ids":["ChrCmpIW"]}
+{"@id":"DuplicateStateContainerHandle","symbol_ids":["DuplicateStateContainerHandle"]}
+{"@id":"GetAcceptLanguagesW","symbol_ids":["GetAcceptLanguagesW"]}
+{"@id":"HBA_FreeLibrary","symbol_ids":["HBA_FreeLibrary","HBA_LoadLibrary"]}
+{"@id":"IsBasepCopyEncryptionPresent","symbol_ids":["IsBasepCopyEncryptionPresent","IsBasepGetComputerNameFromNtPathPresent","IsBasepSetFileEncryptionCompressionPresent","IsSetVolumeMountPointWStubPresent"]}
+{"@id":"LCIDToLocaleName","symbol_ids":["LCIDToLocaleName"]}
+{"@id":"LegacyTimezoneInformationToTimezoneInformation","symbol_ids":["LegacyTimezoneInformationToTimezoneInformation"]}
+{"@id":"OpenExtendedLocaleKey","symbol_ids":["OpenExtendedLocaleKey"]}
+{"@id":"QueryFullProcessImageNameA","symbol_ids":["QueryFullProcessImageNameA"]}
+{"@id":"RegKrnGetAppKeyEventAddressInternal","symbol_ids":["RegKrnGetAppKeyEventAddressInternal"]}
+{"@id":"StrCpyNW","symbol_ids":["StrCpyNW"]}
+{"@id":"ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreate","symbol_ids":["ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreate","ext_ms_win_dx_ddraw_l1_1_0_DirectDrawCreateEx","ext_ms_win_dx_ddraw_l1_1_0_DirectDrawEnumerateExA","ext_ms_win_dx_ddraw_l1_1_0_DirectDrawEnumerateExW"]}

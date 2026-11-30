@@ -1,0 +1,20 @@
+{"@id":"??1Package_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1Package_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","StateRepository::Cache::Entity::Package_NoThrow::~Package_NoThrow"]}
+{"@id":"?DetectDots@URL@@QEAAKPEAPEBG@Z","symbol_ids":["?DetectDots@URL@@QEAAKPEAPEBG@Z","URL::DetectDots"]}
+{"@id":"?PackageFamilyNameFromId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBUPACKAGE_ID@@PEAIPEAG@Z","symbol_ids":["?PackageFamilyNameFromId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBUPACKAGE_ID@@PEAIPEAG@Z","ARI::Identity::Convert<unsigned short,unsigned short *,unsigned short const *,PACKAGE_ID>::PackageFamilyNameFromId"]}
+{"@id":"AppContainerLookupMoniker","symbol_ids":["AppContainerLookupMoniker"]}
+{"@id":"BaseCheckAppcompatCache","symbol_ids":["BaseCheckAppcompatCache"]}
+{"@id":"BasepCloudFileCopy$fin$0","symbol_ids":["BasepCloudFileCopy$fin$0"]}
+{"@id":"BasepGetNameNonVolatile","symbol_ids":["BasepGetNameNonVolatile"]}
+{"@id":"BasepOpenShadowRpcControlDirectory","symbol_ids":["BasepOpenShadowRpcControlDirectory"]}
+{"@id":"DeleteFileA","symbol_ids":["DeleteFileA"]}
+{"@id":"DeriveReadingLayout","symbol_ids":["DeriveReadingLayout"]}
+{"@id":"FindFirstFileNameW","symbol_ids":["FindFirstFileNameW"]}
+{"@id":"GetCurrentApplicationUserModelId","symbol_ids":["GetCurrentApplicationUserModelId"]}
+{"@id":"GetLocaleInfoHelper","symbol_ids":["GetLocaleInfoHelper"]}
+{"@id":"IsProcessInJob","symbol_ids":["IsProcessInJob"]}
+{"@id":"PathIsLFNFileSpecW","symbol_ids":["PathIsLFNFileSpecW"]}
+{"@id":"PsmIsDynamicKey","symbol_ids":["PsmIsDynamicKey"]}
+{"@id":"SHGetSetSettings","symbol_ids":["SHGetSetSettings"]}
+{"@id":"SetThreadLocale","symbol_ids":["SetThreadLocale"]}
+{"@id":"__imp_load_QuirkIsEnabledForProcessWorker","symbol_ids":["__imp_load_QuirkIsEnabledForProcessWorker"]}
+{"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW","symbol_ids":["ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW","ext_ms_win_storage_iscsidsc_l1_1_0_SetIScsiInitiatorNodeNameW"]}

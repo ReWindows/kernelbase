@@ -1,0 +1,17 @@
+{"@id":"<lambda_7319efc9afbe57916d5d89d3049e8ded>::operator()","symbol_ids":["<lambda_7319efc9afbe57916d5d89d3049e8ded>::operator()"]}
+{"@id":"?DefaultDetectServer@URL@@AEAAHXZ","symbol_ids":["?DefaultDetectServer@URL@@AEAAHXZ"]}
+{"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","FileBreakServer"]}
+{"@id":"?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z","symbol_ids":["?GetSecureStateRootSubfolderPath@StateSpace@@AEAAJPEBGIPEAGPEAI@Z","StateSpace::GetSecureStateRootSubfolderPath"]}
+{"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z","symbol_ids":["?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"]}
+{"@id":"BasepGetComputerNameExWRtlAlloc","symbol_ids":["BasepGetComputerNameExWRtlAlloc"]}
+{"@id":"CreateHardLinkW$fin$0","symbol_ids":["CreateHardLinkW$fin$0"]}
+{"@id":"FindNextChangeNotification","symbol_ids":["FindNextChangeNotification"]}
+{"@id":"GetConsoleAliasA","symbol_ids":["GetConsoleAliasA"]}
+{"@id":"InitializeSid","symbol_ids":["InitializeSid"]}
+{"@id":"MakeAbsoluteSD","symbol_ids":["MakeAbsoluteSD"]}
+{"@id":"PathCombineW#1","symbol_ids":["PathCombineW"]}
+{"@id":"RtlStringCbCopyNW","symbol_ids":["RtlStringCbCopyNW"]}
+{"@id":"__imp_load_QuirkIsEnabledForPackageWorker","symbol_ids":["__imp_load_QuirkIsEnabledForPackageWorker"]}
+{"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0","symbol_ids":["`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"]}
+{"@id":"api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess","symbol_ids":["api_ms_win_security_isolationapi_l1_1_0_CreateIsolatedProcess","api_ms_win_security_isolationapi_l1_1_0_CreateIsolationContainer","api_ms_win_security_isolationapi_l1_1_0_DeleteIsolationContainer","api_ms_win_security_isolationapi_l1_2_0_CreateIsolatedProcess","api_ms_win_security_isolationapi_l1_2_0_CreateIsolationContainer","api_ms_win_security_isolationapi_l1_2_0_DeleteIsolationContainer"]}
+{"@id":"memset","symbol_ids":["memset"]}

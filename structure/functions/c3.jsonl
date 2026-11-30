@@ -1,0 +1,14 @@
+{"@id":"?OpenIfExists@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z","symbol_ids":["?OpenIfExists@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGK@Z"]}
+{"@id":"ConvertDecimalToWord","symbol_ids":["ConvertDecimalToWord"]}
+{"@id":"CsrpLocalSetupForSecureProcess","symbol_ids":["CsrpLocalSetupForSecureProcess"]}
+{"@id":"EnumResourceNamesExA","symbol_ids":["EnumResourceNamesExA"]}
+{"@id":"GetSystemWindowsDirectoryA","symbol_ids":["GetSystemWindowsDirectoryA"]}
+{"@id":"PerfQueryInstance","symbol_ids":["PerfQueryInstance"]}
+{"@id":"RegLoadAppKeyA","symbol_ids":["RegLoadAppKeyA"]}
+{"@id":"SetEvent","symbol_ids":["SetEvent"]}
+{"@id":"StrCmpICA","symbol_ids":["StrCmpICA"]}
+{"@id":"VerLanguageNameA","symbol_ids":["VerLanguageNameA"]}
+{"@id":"WTSGetServiceSessionId","symbol_ids":["WTSGetServiceSessionId"]}
+{"@id":"WerpRegisterFile","symbol_ids":["WerpRegisterFile"]}
+{"@id":"__imp_load_BasepFreeAppCompatData","symbol_ids":["__imp_load_BasepFreeAppCompatData"]}
+{"@id":"api_ms_win_core_file_fromapp_l1_1_0_CreateFile2FromAppW","symbol_ids":["api_ms_win_core_file_fromapp_l1_1_0_CreateFile2FromAppW","api_ms_win_core_file_fromapp_l1_1_0_CreateFileFromAppW","api_ms_win_core_file_fromapp_l1_1_0_FindFirstFileExFromAppW"]}

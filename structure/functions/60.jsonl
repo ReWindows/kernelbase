@@ -1,0 +1,13 @@
+{"@id":"?Verify@_GLOBALIZATION@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_GLOBALIZATION@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
+{"@id":"AddPackageToFamilyXref","symbol_ids":["AddPackageToFamilyXref"]}
+{"@id":"ConsoleAttachOrAllocate","symbol_ids":["ConsoleAttachOrAllocate"]}
+{"@id":"GetPackageFamilyNameFromProgId","symbol_ids":["GetPackageFamilyNameFromProgId"]}
+{"@id":"LookupAccountSidW","symbol_ids":["LookupAccountSidW"]}
+{"@id":"PerfDecrementULongCounterValue","symbol_ids":["PerfDecrementULongCounterValue"]}
+{"@id":"PrivilegeCheck","symbol_ids":["PrivilegeCheck"]}
+{"@id":"SetThreadPriorityBoost","symbol_ids":["SetThreadPriorityBoost"]}
+{"@id":"StrCSpnW","symbol_ids":["StrCSpnW"]}
+{"@id":"StrRChrIW","symbol_ids":["StrRChrIW"]}
+{"@id":"__imp_load_BaseRegFlushKey","symbol_ids":["__imp_load_BaseRegFlushKey"]}
+{"@id":"__imp_load_RemoteRegQueryMultipleValuesWrapper","symbol_ids":["__imp_load_RemoteRegQueryMultipleValuesWrapper"]}
+{"@id":"_tlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv","symbol_ids":["_tlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv","_tlgDefineProvider_annotation__Tlgg_hCopyFileTraceLoggingProviderProv","_tlgDefineProvider_annotation__Tlgg_hKernelBaseTraceLoggingProviderProv","_tlgDefineProvider_annotation__Tlgg_hStateManagerTraceProviderProv"]}

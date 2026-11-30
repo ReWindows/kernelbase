@@ -1,0 +1,17 @@
+{"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z","symbol_ids":["?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z","ARI::DependencyMiniRepository::BuildFilenameForPackageForUserSid"]}
+{"@id":"?CheckBuiltInAccountUser@@YAJAEA_N@Z","symbol_ids":["?CheckBuiltInAccountUser@@YAJAEA_N@Z","CheckBuiltInAccountUser"]}
+{"@id":"?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"BaseFormatObjectAttributes","symbol_ids":["BaseFormatObjectAttributes"]}
+{"@id":"GetCurrentPackageApplicationResourcesContext","symbol_ids":["GetCurrentPackageApplicationResourcesContext"]}
+{"@id":"GetDiskFreeSpaceW","symbol_ids":["GetDiskFreeSpaceW"]}
+{"@id":"GetPackageFullNameFromToken","symbol_ids":["GetPackageFullNameFromToken"]}
+{"@id":"GetPackageSecurityProperty","symbol_ids":["GetPackageSecurityProperty"]}
+{"@id":"GetPersistedRegistryLocationW","symbol_ids":["GetPersistedRegistryLocationW"]}
+{"@id":"GetUserDefaultGeoName","symbol_ids":["GetUserDefaultGeoName"]}
+{"@id":"InitOnceBeginInitialize","symbol_ids":["InitOnceBeginInitialize"]}
+{"@id":"OpenSortingKey","symbol_ids":["OpenSortingKey"]}
+{"@id":"PropVariantChangeType","symbol_ids":["PropVariantChangeType"]}
+{"@id":"SetThreadPreferredUILanguages","symbol_ids":["SetThreadPreferredUILanguages"]}
+{"@id":"VerifyPackageFullNameA","symbol_ids":["VerifyPackageFullNameA"]}
+{"@id":"VerpQueryValue16","symbol_ids":["VerpQueryValue16"]}
+{"@id":"`anonymous namespace'::Remover::Report","symbol_ids":["`anonymous namespace'::Remover::Report"]}

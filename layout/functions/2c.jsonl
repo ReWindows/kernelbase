@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":915344,"/size":249,"@id":"<lambda_45d3592f36f323bb3c086a35fdf9422b>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445500,"/size":84,"@id":"?GetPackageRelativeApplicationId@SysAppId@ProcessToken@ARI@@YAJPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@IPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512448,"/size":103,"@id":"?Initialize@Logging@@CAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527904,"/size":9,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469248,"/size":124,"@id":"CreateFile2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490432,"/size":48,"@id":"FlsFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":870144,"/size":144,"@id":"GetUILanguageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1006880,"/size":64,"@id":"IsDeveloperModePolicyApplied"}
+{"/cfg_edges":[],"/instructions":[],"/rva":883088,"/size":116,"@id":"IsValidNLSVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1080704,"/size":64,"@id":"IsWow64GuestMachineSupported"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599982,"/size":32,"@id":"LocalReAlloc$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":908752,"/size":112,"@id":"PssWalkMarkerCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1076608,"/size":80,"@id":"RemoveDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815344,"/size":16,"@id":"SHRegDeleteUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450828,"/size":164,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411232,"/size":220,"@id":"ValStateInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453424,"/size":296,"@id":"WriteProcessMemory"}

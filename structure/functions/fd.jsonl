@@ -1,0 +1,16 @@
+{"@id":"?Return_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z","symbol_ids":["?Return_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"]}
+{"@id":"CreateMemoryResourceNotification","symbol_ids":["CreateMemoryResourceNotification"]}
+{"@id":"GetCurrentPackagePath","symbol_ids":["GetCurrentPackagePath"]}
+{"@id":"GetPackageApplicationIds","symbol_ids":["GetPackageApplicationIds"]}
+{"@id":"GetThreadIOPendingFlag","symbol_ids":["GetThreadIOPendingFlag"]}
+{"@id":"IsThreadAFiber","symbol_ids":["IsThreadAFiber"]}
+{"@id":"NlsCompareLocaleNames","symbol_ids":["NlsCompareLocaleNames"]}
+{"@id":"OpenFileById","symbol_ids":["OpenFileById"]}
+{"@id":"PropVariantToDoubleWithDefault","symbol_ids":["PropVariantToDoubleWithDefault","VariantToDoubleWithDefault"]}
+{"@id":"SetConsoleCursorPosition","symbol_ids":["SetConsoleCursorPosition"]}
+{"@id":"SetConsoleHistoryInfo","symbol_ids":["SetConsoleHistoryInfo"]}
+{"@id":"SetConsoleScreenBufferSize","symbol_ids":["SetConsoleScreenBufferSize"]}
+{"@id":"__imp_load_BasepAppContainerEnvironmentExtension","symbol_ids":["__imp_load_BasepAppContainerEnvironmentExtension"]}
+{"@id":"__imp_load_WaitForMachinePolicyForegroundProcessingInternalWorker","symbol_ids":["__imp_load_WaitForMachinePolicyForegroundProcessingInternalWorker"]}
+{"@id":"vhwprintf_s","symbol_ids":["vhwprintf_s"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_1dbeb09656e349488b0f145383fe40f2> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_1dbeb09656e349488b0f145383fe40f2> >::NotifyFailure"]}

@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":527104,"/size":16,"@id":"?KerbClientBuildAsReqAuthenticator@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAUKERB_ADJUSTED_TIME@@PEAUKERB_PA_DATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1109424,"/size":16,"@id":"CoInternetCreateSecurityManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28848,"/size":64,"@id":"GetFullPathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291816,"/size":232,"@id":"GetMunResourceModuleForEnumIfExist"}
+{"/cfg_edges":[],"/instructions":[],"/rva":963504,"/size":64,"@id":"GetPackageResourcesContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234464,"/size":36,"@id":"GetPackageStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061008,"/size":80,"@id":"InitializeSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426752,"/size":16,"@id":"LocalOpenClassesRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480768,"/size":112,"@id":"OpenStateAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":897312,"/size":96,"@id":"PathFindNextComponentA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556272,"/size":80,"@id":"PcwDisconnectCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456928,"/size":236,"@id":"ReadFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179952,"/size":1680,"@id":"RegGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394832,"/size":208,"@id":"SetThreadInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886176,"/size":56,"@id":"SetThreadpoolStackInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1116752,"/size":22,"@id":"UrlCombineA#1"}

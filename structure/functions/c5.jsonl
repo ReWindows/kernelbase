@@ -1,0 +1,26 @@
+{"@id":"??0ThreadFailureCallbackHolder@details@wil@@QEAA@PEAUIFailureCallback@12@PEAUCallContextInfo@2@_N@Z","symbol_ids":["??0ThreadFailureCallbackHolder@details@wil@@QEAA@PEAUIFailureCallback@12@PEAUCallContextInfo@2@_N@Z"]}
+{"@id":"?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z","symbol_ids":["?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"]}
+{"@id":"?UpdateStatusForUser@Internal@ARI@@YAJPEAXPEBGII@Z","symbol_ids":["?UpdateStatusForUser@Internal@ARI@@YAJPEAXPEBGII@Z","ARI::Internal::UpdateStatusForUser"]}
+{"@id":"?_SetStr@ShStrW@@AEAAJPEBGK@Z","symbol_ids":["?_SetStr@ShStrW@@AEAAJPEBGK@Z","ShStrW::_SetStr"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAUHKEY__@@@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAUHKEY__@@@Z","wil::details::unique_storage<wil::details::resource_policy<HKEY__ *,long (__cdecl*)(HKEY__ *),&RegCloseKey,wistd::integral_constant<unsigned __int64,0>,HKEY__ *,HKEY__ *,0,std::nullptr_t> >::reset"]}
+{"@id":"AppCache_BrowserQuota_GetAppCacheUsage","symbol_ids":["AppCache_BrowserQuota_GetAppCacheUsage","DCompositionCreateCrossDeviceVisual","OpenFlipConsumer","OpenFlipProducer"]}
+{"@id":"BasepTrackDataFileHandle","symbol_ids":["BasepTrackDataFileHandle"]}
+{"@id":"ClassesEnumTableInitFn","symbol_ids":["ClassesEnumTableInitFn"]}
+{"@id":"CompareStringOrdinal","symbol_ids":["CompareStringOrdinal"]}
+{"@id":"ConvertVariantTimeToFileTime","symbol_ids":["ConvertVariantTimeToFileTime"]}
+{"@id":"CoreUICallCreateEndpointHost","symbol_ids":["CoreUICallCreateEndpointHost","D3D12SerializeVersionedRootSignature"]}
+{"@id":"FindNextFileW$fin$0","symbol_ids":["FindNextFileW$fin$0"]}
+{"@id":"GetEnabledXStateFeatures","symbol_ids":["GetEnabledXStateFeatures"]}
+{"@id":"GetFullPath","symbol_ids":["GetFullPath"]}
+{"@id":"GetPreviousFgPolicyRefreshInfoInternal","symbol_ids":["GetPreviousFgPolicyRefreshInfoInternal"]}
+{"@id":"LOpenDialAsst","symbol_ids":["LOpenDialAsst","lineAccept","lineAnswer","lineClose","lineConfigDialogW","lineDeallocateCall","lineDevSpecific","lineDrop","lineGetAddressCapsA","lineGetCallInfoA","lineGetCallStatus","lineGetCountryW","lineGetDevCapsA","lineGetDevCapsW","lineGetDevConfigA","lineGetIDA","lineGetMessage","lineGetTranslateCapsA","lineGetTranslateCapsW","lineInitialize","lineInitializeExA","lineInitializeExW","lineMakeCallA","lineNegotiateAPIVersion","lineNegotiateExtVersion","lineOpenA","lineSetCurrentLocation","lineSetDevConfigA","lineSetStatusMessages","lineShutdown","lineTranslateAddress","lineTranslateAddressW","lineTranslateDialogW"]}
+{"@id":"NotifyMountMgr","symbol_ids":["NotifyMountMgr"]}
+{"@id":"OpenThreadToken","symbol_ids":["OpenThreadToken"]}
+{"@id":"RegDeleteKeyExA","symbol_ids":["RegDeleteKeyExA"]}
+{"@id":"SetDynamicTimeZoneInformation","symbol_ids":["SetDynamicTimeZoneInformation"]}
+{"@id":"StdTimeZoneInfoFromRen","symbol_ids":["StdTimeZoneInfoFromRen"]}
+{"@id":"StmReserve","symbol_ids":["StmReserve"]}
+{"@id":"StrRChrA","symbol_ids":["StrRChrA"]}
+{"@id":"WSCSetApplicationCategory","symbol_ids":["WSCSetApplicationCategory"]}
+{"@id":"WerpRegisterMetadata$fin$0","symbol_ids":["WerpRegisterMetadata$fin$0"]}
+{"@id":"__imp_load_DsCrackNamesWWorker","symbol_ids":["__imp_load_DsCrackNamesWWorker"]}

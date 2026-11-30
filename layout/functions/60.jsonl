@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":229932,"/size":36,"@id":"?Verify@_GLOBALIZATION@DependencyMiniRepository@ARI@@QEBAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539984,"/size":872,"@id":"AddPackageToFamilyXref"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033520,"/size":360,"@id":"ConsoleAttachOrAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":954720,"/size":584,"@id":"GetPackageFamilyNameFromProgId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1108016,"/size":53,"@id":"LookupAccountSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1009600,"/size":208,"@id":"PerfDecrementULongCounterValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457792,"/size":64,"@id":"PrivilegeCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565872,"/size":80,"@id":"SetThreadPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97728,"/size":112,"@id":"StrCSpnW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6944,"/size":108,"@id":"StrRChrIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578326,"/size":139,"@id":"__imp_load_BaseRegFlushKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579027,"/size":18,"@id":"__imp_load_RemoteRegQueryMultipleValuesWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780144,"/size":16,"@id":"_tlgDefineProvider_annotation__Tlgg_hAppmodelRuntimeProviderProv"}

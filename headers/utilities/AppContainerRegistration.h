@@ -1,0 +1,47 @@
+#pragma once
+#include "../windissect_forwards.h"
+
+// Reconstructed from kernelbase.dll by Windissect. 13 member(s).
+class AppContainerRegistration {
+public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z
+    static long LookupDisplayName(void * const, ::Common::StringBuffer *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LookupMoniker@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z
+    static long LookupMoniker(void * const, ::Common::StringBuffer *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?RegisterSid@AppContainerRegistration@@SAJQEAXPEBUCOMMON_STRING@Common@@1@Z
+    static long RegisterSid(void * const, ::Common::COMMON_STRING const *, ::Common::COMMON_STRING const *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z
+    static long UnregisterSid(void * const);
+private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CheckPolicyChildAppContainer@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAHPEAPEAU_SID@@@Z
+    static long CheckPolicyChildAppContainer(_GUID const *, void *, int *, _SID * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateAppContainerKeySecurityDescriptor@AppContainerRegistration@@CAJPEBU_GUID@@PEAX11KPEAKPEAPEAXPEAG@Z
+    static long CreateAppContainerKeySecurityDescriptor(_GUID const *, void *, void *, void *, unsigned long, unsigned long *, void * *, unsigned short *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateMappingsRegistryKey@AppContainerRegistration@@CAJPEBU_GUID@@AEAVRegistryKey@Common@@PEBGPEAXPEAV34@PEAG@Z
+    static long CreateMappingsRegistryKey(_GUID const *, ::Common::RegistryKey &, unsigned short const *, void *, ::Common::RegistryKey *, unsigned short *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetAppContainerSidFromToken@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAPEAX@Z
+    static long GetAppContainerSidFromToken(_GUID const *, void *, void * *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsAppContainerToken@AppContainerRegistration@@CAJPEAXPEAH@Z
+    static long IsAppContainerToken(void *, int *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsChildAppContainerSid@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEAH@Z
+    static long IsChildAppContainerSid(_GUID const *, void * const, int *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?OpenAppContainerKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@@Z
+    static long OpenAppContainerKey(_GUID const *, void *, ::Common::RegistryKey *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?OpenMappingsRegistryKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@PEAG@Z
+    static long OpenMappingsRegistryKey(_GUID const *, void *, ::Common::RegistryKey *, unsigned short *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJPEBU_GUID@@QEAX1PEAH@Z
+    static long VerifyChildParentAppContainerRelationship(_GUID const *, void * const, void * const, int *);
+};

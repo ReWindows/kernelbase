@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":234980,"/size":437,"@id":"<lambda_d4681cdaa059e178347204ee6d70787c>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":954308,"/size":44,"@id":"?Delete@?$ContainerOperations@VStringBuffer@Common@@V12@@Common@@SAXPEAVStringBuffer@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249024,"/size":1011,"@id":"?ReadPackageCapabilities@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@HPEAHPEAPEAU_SID_AND_ATTRIBUTES@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886064,"/size":48,"@id":"BasepTpIoCleanupCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529472,"/size":7,"@id":"BuildOtlCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1117840,"/size":16,"@id":"CreateURLMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1047152,"/size":48,"@id":"EnumResourceTypesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846784,"/size":1184,"@id":"FoldStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811008,"/size":80,"@id":"IsCharSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165920,"/size":448,"@id":"LoadLibraryExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186976,"/size":512,"@id":"LocalBaseRegEnumKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527792,"/size":8,"@id":"MSOOBE_DisplayUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504880,"/size":112,"@id":"QuirkIsEnabledForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1119360,"/size":21,"@id":"WerUICreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585280,"/size":32,"@id":"api_ms_win_ham_apphistory_l1_1_0_HamQueryApplicationUsageInfo"}

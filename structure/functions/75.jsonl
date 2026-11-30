@@ -1,0 +1,11 @@
+{"@id":"?SetValueFromString@StringBuffer@Common@@QEAAJPEBG@Z","symbol_ids":["?SetValueFromString@StringBuffer@Common@@QEAAJPEBG@Z","Common::StringBuffer::SetValueFromString"]}
+{"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z","symbol_ids":["?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z"]}
+{"@id":"BasepIoCompletionSimple","symbol_ids":["BasepIoCompletionSimple"]}
+{"@id":"BasepNotifyTrackingService$fin$0","symbol_ids":["BasepNotifyTrackingService$fin$0"]}
+{"@id":"GetNumberFormatW","symbol_ids":["GetNumberFormatW"]}
+{"@id":"OutputDebugStringW","symbol_ids":["OutputDebugStringW"]}
+{"@id":"PerfCreateInstance","symbol_ids":["PerfCreateInstance"]}
+{"@id":"SetTimeZoneInformation","symbol_ids":["SetTimeZoneInformation"]}
+{"@id":"UrlApplySchemeW","symbol_ids":["UrlApplySchemeW"]}
+{"@id":"_ExtractVersionResource16WByHandle","symbol_ids":["_ExtractVersionResource16WByHandle"]}
+{"@id":"__imp_load_TermsrvSetValueKey","symbol_ids":["__imp_load_TermsrvSetValueKey"]}

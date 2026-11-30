@@ -1,0 +1,15 @@
+{"@id":"<lambda_b366514eb0687b86695443f0c70ce985>::operator()","symbol_ids":["<lambda_b366514eb0687b86695443f0c70ce985>::operator()"]}
+{"@id":"?ValidateType@SettingsTypeSystem@@SAJW4tag_STATE_VALUE_TYPE@@I@Z","symbol_ids":["?ValidateType@SettingsTypeSystem@@SAJW4tag_STATE_VALUE_TYPE@@I@Z","SettingsTypeSystem::ValidateType"]}
+{"@id":"BaseMarkFileForDelete","symbol_ids":["BaseMarkFileForDelete"]}
+{"@id":"CompareStringOrdinalCounted","symbol_ids":["CompareStringOrdinalCounted"]}
+{"@id":"GetApplicationUserModelIdFromToken","symbol_ids":["GetApplicationUserModelIdFromToken"]}
+{"@id":"GetProcessId","symbol_ids":["GetProcessId"]}
+{"@id":"Ndr64AsyncClientCall","symbol_ids":["Ndr64AsyncClientCall","NdrClientCall3"]}
+{"@id":"OpenGlobalizationUserSettingsKey","symbol_ids":["OpenGlobalizationUserSettingsKey"]}
+{"@id":"PathCchRenameExtension","symbol_ids":["PathCchRenameExtension"]}
+{"@id":"PathGetPathDisplayName","symbol_ids":["PathGetPathDisplayName"]}
+{"@id":"SHRegQueryInfoUSKeyA","symbol_ids":["SHRegQueryInfoUSKeyA"]}
+{"@id":"WerpGetDebugger","symbol_ids":["WerpGetDebugger"]}
+{"@id":"WideCharToMultiByte","symbol_ids":["WideCharToMultiByte"]}
+{"@id":"WriteConsoleOutputCharacterA","symbol_ids":["WriteConsoleOutputCharacterA"]}
+{"@id":"_time64","symbol_ids":["_time64"]}

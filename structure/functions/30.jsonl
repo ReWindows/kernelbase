@@ -1,0 +1,13 @@
+{"@id":"?GetUserProfileFolderPath@UserProfile@Common@@YAJW4PROFILE_FOLDER_ID@12@PEBGAEAVStringBuffer@2@@Z","symbol_ids":["?GetUserProfileFolderPath@UserProfile@Common@@YAJW4PROFILE_FOLDER_ID@12@PEBGAEAVStringBuffer@2@@Z","Common::UserProfile::GetUserProfileFolderPath"]}
+{"@id":"?PathCchRemoveBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z","symbol_ids":["?PathCchRemoveBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"]}
+{"@id":"?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z","symbol_ids":["?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z","RtlStringCchLengthW"]}
+{"@id":"BaseReadAppCompatDataForProcess","symbol_ids":["BaseReadAppCompatDataForProcess"]}
+{"@id":"CopyFile2$fin$0","symbol_ids":["CopyFile2$fin$0"]}
+{"@id":"GetThreadInformation","symbol_ids":["GetThreadInformation"]}
+{"@id":"IEGlobalCounterDecrement","symbol_ids":["IEGlobalCounterDecrement","IEGlobalCounterGetValue","IEGlobalCounterIncrement"]}
+{"@id":"Internal_EnumSystemLocales","symbol_ids":["Internal_EnumSystemLocales"]}
+{"@id":"IsDBCSLeadByte","symbol_ids":["IsDBCSLeadByte"]}
+{"@id":"OpenJapaneseErasKey","symbol_ids":["OpenJapaneseErasKey"]}
+{"@id":"PathFindExtensionA#1","symbol_ids":["PathFindExtensionA"]}
+{"@id":"SHMessageBoxCheckW","symbol_ids":["SHMessageBoxCheckW"]}
+{"@id":"SelectStorageVolumeEx","symbol_ids":["SelectStorageVolumeEx"]}

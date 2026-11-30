@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":971040,"/size":108,"@id":"??$StringContains@PEBD@ReservedForLocalUse@@YA_NPEBD0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924692,"/size":164,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@3333@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1110192,"/size":32,"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247792,"/size":176,"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":916460,"/size":96,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981024,"/size":108,"@id":"?Push@FindDataStack@@QEAAJPEAXPEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88080,"/size":593,"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1110304,"/size":32,"@id":"CreateTouchTooltip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463104,"/size":272,"@id":"GetCurrentPackagePath2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530272,"/size":10,"@id":"IsDialUpConnection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1014268,"/size":900,"@id":"PerfpEnumerateInstances"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174000,"/size":832,"@id":"RegQueryInfoKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466960,"/size":624,"@id":"UpdateProcThreadAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104752,"/size":340,"@id":"UrlIsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584912,"/size":32,"@id":"api_ms_win_core_pcw_l1_1_0_PcwAddQueryItem"}

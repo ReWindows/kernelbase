@@ -1,0 +1,17 @@
+{"@id":"?GetAppModelPolicy@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@@Z","symbol_ids":["?GetAppModelPolicy@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@@Z"]}
+{"@id":"?GetSettingInfo@StateAtom@@QEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@@Z","symbol_ids":["?GetSettingInfo@StateAtom@@QEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@@Z","StateAtom::GetSettingInfo"]}
+{"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"]}
+{"@id":"BasepBuildPackageSecurityDescriptor","symbol_ids":["BasepBuildPackageSecurityDescriptor"]}
+{"@id":"BasepUnicodeStringToAnsiSize","symbol_ids":["BasepUnicodeStringToAnsiSize"]}
+{"@id":"GUIDFromStringA","symbol_ids":["GUIDFromStringA","GUIDFromStringW"]}
+{"@id":"GetTempFileNameW","symbol_ids":["GetTempFileNameW"]}
+{"@id":"McTemplateU0jqzq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0jqzq_EtwEventWriteTransfer"]}
+{"@id":"PerfpCloseInstance","symbol_ids":["PerfpCloseInstance"]}
+{"@id":"PerfpCreateInstance","symbol_ids":["PerfpCreateInstance"]}
+{"@id":"PsmGetApplicationNameFromKey","symbol_ids":["PsmGetApplicationNameFromKey"]}
+{"@id":"PsmGetPackageFullNameFromKey","symbol_ids":["PsmGetPackageFullNameFromKey"]}
+{"@id":"RegCreateKeyExInternalW","symbol_ids":["RegCreateKeyExInternalW"]}
+{"@id":"SHGetInstanceExplorer","symbol_ids":["SHGetInstanceExplorer","WMCreateEditor","WMCreateProfileManager","WMCreateReaderPriv"]}
+{"@id":"SetWaitableTimer","symbol_ids":["SetWaitableTimer"]}
+{"@id":"_tlgCreate1Sz_wchar_t","symbol_ids":["_tlgCreate1Sz_wchar_t"]}

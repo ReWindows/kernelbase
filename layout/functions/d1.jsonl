@@ -1,0 +1,24 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":933856,"/size":144,"@id":"?CaseInsensitiveGetSubString@String@Common@@SAPEBGPEBGK0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367720,"/size":477,"@id":"?Initialize@Globals@ARI@@SAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239680,"/size":673,"@id":"?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523276,"/size":52,"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1078864,"/size":152,"@id":"BasepCpuSetMasksToIdList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525792,"/size":22,"@id":"BuildTrusteeWithNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382876,"/size":1028,"@id":"CreateDBWinMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161648,"/size":240,"@id":"CreateFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1110576,"/size":17,"@id":"DisableContainerHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566000,"/size":48,"@id":"EnumSystemLocalesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1112464,"/size":24,"@id":"GetBrowserProfileDataFilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529248,"/size":32,"@id":"GetIconResourceInfoGivenILIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504704,"/size":176,"@id":"GetPackageResourcesProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1118256,"/size":33,"@id":"IsMatchingPrefix"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429360,"/size":5,"@id":"LockResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457480,"/size":312,"@id":"NullTerminateRegMultiSzString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844860,"/size":468,"@id":"OpenAltSortsKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1114624,"/size":23,"@id":"PSStrFormatByteSizeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564256,"/size":32,"@id":"PerfpFreeMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787968,"/size":16,"@id":"UnregisterApplicationRestart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485088,"/size":32,"@id":"VerQueryValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1038384,"/size":176,"@id":"WriteConsoleOutputString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":979344,"/size":92,"@id":"`anonymous namespace'::Remover::VisitorCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526752,"/size":16,"@id":"ucal_openTimeZones"}

@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":916116,"/size":200,"@id":"<lambda_c8911cbbf5b3cbbc0a8a2bd156b4d314>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89460,"/size":242,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477444,"/size":100,"@id":"?Verify@_SECURITY_CONTEXT@DependencyMiniRepository@ARI@@QEBAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247188,"/size":441,"@id":"?WriteSetting@StateContainer@@QEAAJPEBGW4tag_STATE_VALUE_TYPE@@QEAEIPEBU_FILETIME@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1107248,"/size":21,"@id":"ADsOpenObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795152,"/size":496,"@id":"BasepOpenFileForWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76100,"/size":172,"@id":"GetConsoleTitleInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830528,"/size":304,"@id":"GetEraNameCountedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441696,"/size":328,"@id":"IsBadLocaleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":895600,"/size":96,"@id":"PathIsUNCServerShareA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1011912,"/size":180,"@id":"PerfpAddCounterToStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":902816,"/size":32,"@id":"RegKrnResetAppKeyLoaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841248,"/size":448,"@id":"UpdateUserLocaleLcidRegistryKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":913056,"/size":244,"@id":"Wow64EnumProcessModules"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244712,"/size":156,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593728,"/size":16,"@id":"`_FindMemBlockByAddress'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487616,"/size":112,"@id":"lstrcpynW"}

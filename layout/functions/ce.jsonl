@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":231688,"/size":187,"@id":"<lambda_bded44322bcbf04dc8d7e953291a0fa8>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260128,"/size":120,"@id":"??_GCryptoProvider@Common@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823820,"/size":68,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825440,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1023984,"/size":230,"@id":"?_FindDumpCollectionByPid@@YAJKPEAPEAU_WER_DUMP_COLLECTION@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516944,"/size":64,"@id":"AddMandatoryAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200320,"/size":248,"@id":"CreateWaitableTimerExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314976,"/size":44,"@id":"GetSecurityDescriptorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1119568,"/size":32,"@id":"InstallPrinterDriverFromPackageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":956104,"/size":200,"@id":"LogRuntimePackageFamilyRegistryCorrupt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485576,"/size":180,"@id":"ReadSettingsCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64336,"/size":180,"@id":"TzSpecificLocalTimeToSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512632,"/size":232,"@id":"_GetMuiStringCacheID"}
