@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":944956,"/size":193,"@id":"<lambda_6127a19f1fa6fa22414a3558465356bf>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926380,"/size":120,"@id":"??$FormatName@GPEBG@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":922676,"/size":212,"@id":"?EtwDynamicPropertiesError@ReservedForLocalUse@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":946460,"/size":193,"@id":"<lambda_6127a19f1fa6fa22414a3558465356bf>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927932,"/size":120,"@id":"??$FormatName@GPEBG@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924228,"/size":212,"@id":"?EtwDynamicPropertiesError@ReservedForLocalUse@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22632,"/size":307,"@id":"?GetAppContainerSidFromToken@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12880,"/size":199,"@id":"?_SetStr@ShStrA@@AEAAJPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490816,"/size":48,"@id":"AddRefActCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1033648,"/size":48,"@id":"AppModelPolicy_GetPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499952,"/size":720,"@id":"CleanLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1020384,"/size":504,"@id":"ClearCommError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1022160,"/size":224,"@id":"GetCommModemStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493296,"/size":48,"@id":"AddRefActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1035216,"/size":48,"@id":"AppModelPolicy_GetPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502432,"/size":720,"@id":"CleanLocaleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1021952,"/size":504,"@id":"ClearCommError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1023728,"/size":224,"@id":"GetCommModemStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16240,"/size":128,"@id":"GetDiskFreeSpaceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069776,"/size":18,"@id":"PSGetPropertyKeyFromName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069952,"/size":32,"@id":"PSPropertyBag_ReadPOINTS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440960,"/size":128,"@id":"PsmGetKeyFromProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":882512,"/size":96,"@id":"PssFreeSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071344,"/size":18,"@id":"PSGetPropertyKeyFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071520,"/size":32,"@id":"PSPropertyBag_ReadPOINTS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443600,"/size":128,"@id":"PsmGetKeyFromProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":884064,"/size":96,"@id":"PssFreeSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40064,"/size":292,"@id":"ReadStateContainerValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":777936,"/size":176,"@id":"StrStrNIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":947248,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_e5ff25e01e0041ec71627f397b1b62de> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779488,"/size":176,"@id":"StrStrNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":948752,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_e5ff25e01e0041ec71627f397b1b62de> >::NotifyFailure"}

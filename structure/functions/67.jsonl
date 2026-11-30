@@ -20,3 +20,4 @@
 {"@id":"SetCommConfig","symbol_ids":["SetCommConfig"]}
 {"@id":"`WerpAddGatherToPEB'::`1'::fin$0","symbol_ids":["`WerpAddGatherToPEB'::`1'::fin$0"]}
 {"@id":"wil::details::lambda_call<<lambda_d63ffb1015535a097a2a550b8dbdc9aa> >::~lambda_call<<lambda_d63ffb1015535a097a2a550b8dbdc9aa> >","symbol_ids":["wil::details::lambda_call<<lambda_d63ffb1015535a097a2a550b8dbdc9aa> >::~lambda_call<<lambda_d63ffb1015535a097a2a550b8dbdc9aa> >"]}
+{"@id":"wil_details_StagingConfig_QueryFeatureState","symbol_ids":["wil_details_StagingConfig_QueryFeatureState"]}

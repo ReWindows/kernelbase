@@ -3,6 +3,7 @@
 {"@id":"BaseUpdateAppcompatCache","symbol_ids":["BaseUpdateAppcompatCache"]}
 {"@id":"BasepCopyCreatorOwnerACE","symbol_ids":["BasepCopyCreatorOwnerACE"]}
 {"@id":"CopyFileExW","symbol_ids":["CopyFileExW"]}
+{"@id":"Feature_Servicing_2106c_32331202__private_IsEnabled","symbol_ids":["Feature_Servicing_2106c_32331202__private_IsEnabled"]}
 {"@id":"GdipCreatePen1","symbol_ids":["GdipCreatePen1","GdipGetImageThumbnail"]}
 {"@id":"GetCommTimeouts","symbol_ids":["GetCommTimeouts"]}
 {"@id":"GetDateFormatW","symbol_ids":["GetDateFormatW"]}
