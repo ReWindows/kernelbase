@@ -3,7 +3,6 @@
 {"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","symbol_ids":["?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","StateSpace::GetHive"]}
 {"@id":"?LogWriteSettingStop@Logging@@SAJXZ","symbol_ids":["?LogWriteSettingStop@Logging@@SAJXZ"]}
 {"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"]}
-{"@id":"?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@QEBG_K@Z","symbol_ids":["?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@QEBG_K@Z"]}
 {"@id":"?make_string_tag@tson@@YA?AUstring_tag@1@PEBG@Z","symbol_ids":["?make_string_tag@tson@@YA?AUstring_tag@1@PEBG@Z"]}
 {"@id":"?write_id@json_writer@details@fc_tson@@AEAAXPEBDI@Z","symbol_ids":["?write_id@json_writer@details@fc_tson@@AEAAXPEBDI@Z"]}
 {"@id":"BaseRegOpenClassKey","symbol_ids":["BaseRegOpenClassKey"]}
