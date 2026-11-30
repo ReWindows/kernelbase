@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347468,"/size":339,"@id":"?Initialize@Globals@ARI@@SAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243028,"/size":564,"@id":"?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243496,"/size":564,"@id":"?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":942012,"/size":136,"@id":"BasepCpuSetMasksToIdList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510864,"/size":21,"@id":"BuildTrusteeWithNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379316,"/size":892,"@id":"CreateDBWinMutex"}

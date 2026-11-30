@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343232,"/size":117,"@id":"?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177536,"/size":182,"@id":"?GetDigest@CryptoProvider@Common@@QEAAJPEAUCOMMON_BYTES@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177584,"/size":182,"@id":"?GetDigest@CryptoProvider@Common@@QEAAJPEAUCOMMON_BYTES@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844752,"/size":72,"@id":"?IsInRange@StateFileTime@@SA_NAEBU_FILETIME@@00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":854560,"/size":124,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136776,"/size":148,"@id":"?LogInformation@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBG@Z"}
