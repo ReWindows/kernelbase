@@ -3,6 +3,7 @@
 {"@id":"?GetZoneFromUrlPrivateForWebPlatform@@YAJPEAUIWebPlatformSecurityManager@@PEAUIUri@@PEAKKPEAPEAG2K2@Z","symbol_ids":["?GetZoneFromUrlPrivateForWebPlatform@@YAJPEAUIWebPlatformSecurityManager@@PEAUIUri@@PEAKKPEAPEAG2K2@Z"]}
 {"@id":"?MFEnumLocalMFTRegistrations@@YAJPEAPEAX@Z","symbol_ids":["?MFEnumLocalMFTRegistrations@@YAJPEAPEAX@Z","GetMediaExtensionCommunicationFactory"]}
 {"@id":"?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z","symbol_ids":["?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z"]}
+{"@id":"AcquireConfigRefreshMutex","symbol_ids":["AcquireConfigRefreshMutex","SetCity","SetCountryName","SetPostalCode","SetState","SetStreet"]}
 {"@id":"AuthzInitializeRemoteAccessCheck","symbol_ids":["AuthzInitializeRemoteAccessCheck"]}
 {"@id":"AuthzInitializeRemoteResourceManager","symbol_ids":["AuthzInitializeRemoteResourceManager"]}
 {"@id":"CfQueryProgress","symbol_ids":["CfQueryProgress"]}

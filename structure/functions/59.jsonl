@@ -8,6 +8,7 @@
 {"@id":"ConvertNtStatusToHResult","symbol_ids":["ConvertNtStatusToHResult","DefaultMakeHresultFromJetError","MapWin32ErrorToSTG","NgcUpdateCertEnrollStatistics","NgcUpdateStatistics"]}
 {"@id":"DwmpSetColorizationColor","symbol_ids":["DwmpSetColorizationColor"]}
 {"@id":"EnumResourceNamesInternal$filt$1","symbol_ids":["EnumResourceNamesInternal$filt$1"]}
+{"@id":"Feature_Servicing_CopyFileFATFix__private_IsEnabled","symbol_ids":["Feature_Servicing_CopyFileFATFix__private_IsEnabled"]}
 {"@id":"FindFirstFreeAce","symbol_ids":["FindFirstFreeAce"]}
 {"@id":"FindNextVolumeW","symbol_ids":["FindNextVolumeW"]}
 {"@id":"FwVerifyWFRuleSemantics","symbol_ids":["FwVerifyWFRuleSemantics"]}
