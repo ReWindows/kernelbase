@@ -4,7 +4,6 @@
 {"@id":"GetConsoleHistoryInfo","symbol_ids":["GetConsoleHistoryInfo"]}
 {"@id":"GetCurrentProcess","symbol_ids":["GetCurrentProcess","MsiSetExternalUIA","PropertySheetA","PropertySheetW","WfpRIOCreateChannel","socket"]}
 {"@id":"GetEffectivePackageStatusForUserSid","symbol_ids":["GetEffectivePackageStatusForUserSid"]}
-{"@id":"GetSortVersionHandle","symbol_ids":["GetSortVersionHandle"]}
 {"@id":"GetTimeFormatInternal","symbol_ids":["GetTimeFormatInternal"]}
 {"@id":"GetWCDecomposedMBErr","symbol_ids":["GetWCDecomposedMBErr"]}
 {"@id":"IntlPercentEncodeNormalize","symbol_ids":["IntlPercentEncodeNormalize"]}
