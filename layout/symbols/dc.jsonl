@@ -117,4 +117,4 @@
 {"/rva":508544,"/size":0,"/vaddr":6442959488,"@id":"ext_ms_win_security_credui_l1_1_0_CredUIConfirmCredentialsA"}
 {"/rva":508960,"/size":0,"/vaddr":6442959904,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHBindToObject"}
 {"/rva":512360,"/size":24,"/vaddr":6442963304,"@id":"wcscmp"}
-{"/rva":1745912,"/size":0,"/vaddr":6444196856,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1745904,"/size":0,"/vaddr":6444196848,"@id":"ext-ms-win-advapi32-ntmarta-l1-1-0_NULL_THUNK_DATA_DLN"}

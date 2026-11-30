@@ -72,7 +72,7 @@
 {"/rva":22960,"/size":240,"/vaddr":6442473904,"@id":"RegSaveKeyExW"}
 {"/rva":516144,"/size":0,"/vaddr":6442967088,"@id":"RegWinStationSetExtendedSettingsW"}
 {"/rva":1077992,"/size":0,"/vaddr":6443528936,"@id":"UIA_NavigationLandmarkTypeId"}
-{"/rva":1745688,"/size":0,"/vaddr":6444196632,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_registry_l1_1_0_dll"}
+{"/rva":1745680,"/size":0,"/vaddr":6444196624,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_registry_l1_1_0_dll"}
 {"/rva":839920,"/size":0,"/vaddr":6443290864,"@id":"__imp_NtQueueApcThread"}
 {"/rva":837744,"/size":0,"/vaddr":6443288688,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
 {"/rva":511088,"/size":32,"/vaddr":6442962032,"@id":"__imp_load_BasepGetAppCompatData"}

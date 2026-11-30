@@ -84,7 +84,7 @@
 {"/rva":396896,"/size":172,"/vaddr":6442847840,"@id":"SetConsoleCtrlHandler"}
 {"/rva":515344,"/size":464,"/vaddr":6442966288,"@id":"StgMakeUniqueName"}
 {"/rva":163808,"/size":256,"/vaddr":6442614752,"@id":"StrTrimW"}
-{"/rva":1745432,"/size":0,"/vaddr":6444196376,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}
+{"/rva":1745424,"/size":0,"/vaddr":6444196368,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}
 {"/rva":1900992,"/size":0,"/vaddr":6444351936,"@id":"__imp_GetAppliedGPOListInternalWWorker"}
 {"/rva":839136,"/size":0,"/vaddr":6443290080,"@id":"__imp_NtAllocateUserPhysicalPages"}
 {"/rva":1900952,"/size":0,"/vaddr":6444351896,"@id":"__imp_RegisterGPNotificationInternalWorker"}

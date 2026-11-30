@@ -121,4 +121,4 @@
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_IsThemeActive"}
 {"/rva":508768,"/size":0,"/vaddr":6442959712,"@id":"ext_ms_win_wer_reporting_l1_1_1_WerpFreeString"}
 {"/rva":1660496,"/size":0,"/vaddr":6444111440,"@id":"sYearMonth"}
-{"/rva":1746528,"/size":0,"/vaddr":6444197472,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1746520,"/size":0,"/vaddr":6444197464,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLN"}

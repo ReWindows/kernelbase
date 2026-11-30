@@ -74,7 +74,7 @@
 {"/rva":459840,"/size":0,"/vaddr":6442910784,"@id":"WinReInitiateOfflineScanning"}
 {"/rva":409600,"/size":160,"/vaddr":6442860544,"@id":"_TlgEnableCallback"}
 {"/rva":1846300,"/size":0,"/vaddr":6444297244,"@id":"__@@_PchSym_@00@yzhvUzkknlwvoUgifhgUkilwfxgrlmUlyquivUznwGEUkivxlnkOlyq@AppModel.Trust"}
-{"/rva":1745208,"/size":0,"/vaddr":6444196152,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_quirks_l1_1_0_dll"}
+{"/rva":1745200,"/size":0,"/vaddr":6444196144,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_quirks_l1_1_0_dll"}
 {"/rva":835656,"/size":0,"/vaddr":6443286600,"@id":"__imp_RtlPrefixUnicodeString"}
 {"/rva":501600,"/size":32,"/vaddr":6442952544,"@id":"__imp_load_BaseCheckAppcompatCacheExWorker"}
 {"/rva":509024,"/size":0,"/vaddr":6442959968,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetPackageApplicationProperty"}

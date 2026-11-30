@@ -104,6 +104,6 @@
 {"/rva":508224,"/size":0,"/vaddr":6442959168,"@id":"ext_ms_win_shell32_shellfolders_l1_1_0_SHSetKnownFolderPath"}
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_shell_shell32_l1_2_1_ExtractIconExW"}
 {"/rva":57248,"/size":48,"/vaddr":6442508192,"@id":"lstrlenA"}
-{"/rva":1753440,"/size":0,"/vaddr":6444204384,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":1752696,"/size":0,"/vaddr":6444203640,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":1753264,"/size":0,"/vaddr":6444204208,"@id":"ext-ms-win-security-capauthz-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1753432,"/size":0,"/vaddr":6444204376,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1752688,"/size":0,"/vaddr":6444203632,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1753256,"/size":0,"/vaddr":6444204200,"@id":"ext-ms-win-security-capauthz-l1-1-0_NULL_THUNK_DATA_DLB"}

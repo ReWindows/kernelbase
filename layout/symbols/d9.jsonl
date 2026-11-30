@@ -112,4 +112,4 @@
 {"/rva":509024,"/size":0,"/vaddr":6442959968,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorGetGyrData"}
 {"/rva":1844328,"/size":0,"/vaddr":6444295272,"@id":"gpOneCustomHashNode"}
 {"/rva":1661648,"/size":0,"/vaddr":6444112592,"@id":"sPositiveSign_buffer"}
-{"/rva":1746208,"/size":0,"/vaddr":6444197152,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1746200,"/size":0,"/vaddr":6444197144,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLN"}

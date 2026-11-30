@@ -81,7 +81,7 @@
 {"/rva":793872,"/size":176,"/vaddr":6443244816,"@id":"SetSystemFileCacheSize"}
 {"/rva":276496,"/size":16,"/vaddr":6442727440,"@id":"Sleep"}
 {"/rva":1076892,"/size":0,"/vaddr":6443527836,"@id":"UIA_DropTarget_DroppedEventId"}
-{"/rva":1745400,"/size":0,"/vaddr":6444196344,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gpapi_grouppolicy_l1_1_0_dll"}
+{"/rva":1745392,"/size":0,"/vaddr":6444196336,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gpapi_grouppolicy_l1_1_0_dll"}
 {"/rva":1901888,"/size":0,"/vaddr":6444352832,"@id":"__imp_DsUnBindWWorker"}
 {"/rva":1900944,"/size":0,"/vaddr":6444351888,"@id":"__imp_ForceSyncFgPolicyInternalWorker"}
 {"/rva":840496,"/size":0,"/vaddr":6443291440,"@id":"__imp_RtlDestroyHeap"}

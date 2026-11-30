@@ -130,4 +130,4 @@
 {"/rva":508544,"/size":0,"/vaddr":6442959488,"@id":"ext_ms_win_wlan_scard_l1_1_0_SCardGetStatusChangeW"}
 {"/rva":508224,"/size":0,"/vaddr":6442959168,"@id":"ext_ms_win_wsclient_devlicense_l1_1_0_WSGetEvaluatePackageAttempted"}
 {"/rva":1660304,"/size":0,"/vaddr":6444111248,"@id":"s2359_buffer"}
-{"/rva":1753736,"/size":0,"/vaddr":6444204680,"@id":"ext-ms-win-appxdeploymentclient-appxdeploy-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1753728,"/size":0,"/vaddr":6444204672,"@id":"ext-ms-win-appxdeploymentclient-appxdeploy-l1-1-0_NULL_THUNK_DATA_DLB"}

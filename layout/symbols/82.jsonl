@@ -127,4 +127,4 @@
 {"/rva":508960,"/size":0,"/vaddr":6442959904,"@id":"ext_ms_win_uiacore_l1_1_1_UiaRaiseStructureChangedEvent"}
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_wer_wct_l1_1_0_OpenThreadWaitChainSession"}
 {"/rva":508544,"/size":0,"/vaddr":6442959488,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanScan"}
-{"/rva":1752792,"/size":0,"/vaddr":6444203736,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1752784,"/size":0,"/vaddr":6444203728,"@id":"ext-ms-win-mrmcorer-resmanager-l1-1-0_NULL_THUNK_DATA_DLB"}

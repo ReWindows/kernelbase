@@ -80,7 +80,7 @@
 {"/rva":1843968,"/size":0,"/vaddr":6444294912,"@id":"TblPtrs"}
 {"/rva":1076804,"/size":0,"/vaddr":6443527748,"@id":"UIA_Invoke_InvokedEventId"}
 {"/rva":668400,"/size":720,"/vaddr":6443119344,"@id":"UrlFixupW"}
-{"/rva":1745560,"/size":0,"/vaddr":6444196504,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_capauthz_l1_1_0_dll"}
+{"/rva":1745552,"/size":0,"/vaddr":6444196496,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_capauthz_l1_1_0_dll"}
 {"/rva":1901816,"/size":0,"/vaddr":6444352760,"@id":"__imp_BaseWriteErrorElevationRequiredEvent"}
 {"/rva":836008,"/size":0,"/vaddr":6443286952,"@id":"__imp_NtCreateFile"}
 {"/rva":836592,"/size":0,"/vaddr":6443287536,"@id":"__imp_RtlpIsQualifiedLanguage"}

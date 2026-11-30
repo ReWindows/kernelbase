@@ -99,4 +99,4 @@
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_PifMgr_CloseProperties"}
 {"/rva":508384,"/size":0,"/vaddr":6442959328,"@id":"ext_ms_win_shell_settingsync_l1_1_0_SettingSync_CreateDirectory"}
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_shell_shell32_l1_2_1_Shell_GetImageLists"}
-{"/rva":1746704,"/size":0,"/vaddr":6444197648,"@id":"ext-ms-win-kernel32-quirks-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":1746696,"/size":0,"/vaddr":6444197640,"@id":"ext-ms-win-kernel32-quirks-l1-1-1_NULL_THUNK_DATA_DLN"}

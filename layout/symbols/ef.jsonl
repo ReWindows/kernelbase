@@ -90,7 +90,7 @@
 {"/rva":1077780,"/size":0,"/vaddr":6443528724,"@id":"UIA_TabItemControlTypeId"}
 {"/rva":4112,"/size":176,"/vaddr":6442455056,"@id":"UrlHashW"}
 {"/rva":459840,"/size":0,"/vaddr":6442910784,"@id":"VARIANT_UserUnmarshal64"}
-{"/rva":1745304,"/size":0,"/vaddr":6444196248,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_mrmcorer_resmanager_l1_1_0_dll"}
+{"/rva":1745296,"/size":0,"/vaddr":6444196240,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_mrmcorer_resmanager_l1_1_0_dll"}
 {"/rva":839280,"/size":0,"/vaddr":6443290224,"@id":"__imp_NtReadFile"}
 {"/rva":835872,"/size":0,"/vaddr":6443286816,"@id":"__imp_RtlGetOwnerSecurityDescriptor"}
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_IsChild"}

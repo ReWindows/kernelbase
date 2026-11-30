@@ -135,4 +135,4 @@
 {"/rva":508544,"/size":0,"/vaddr":6442959488,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanGetProfileList"}
 {"/rva":1846176,"/size":0,"/vaddr":6444297120,"@id":"gpapsJapaneseEraItems"}
 {"/rva":1662280,"/size":0,"/vaddr":6444113224,"@id":"iMeasure_buffer"}
-{"/rva":1746152,"/size":0,"/vaddr":6444197096,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1746144,"/size":0,"/vaddr":6444197088,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLN"}

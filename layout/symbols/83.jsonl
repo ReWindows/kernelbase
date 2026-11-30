@@ -128,4 +128,4 @@
 {"/rva":508224,"/size":0,"/vaddr":6442959168,"@id":"ext_ms_win_shell32_shellfolders_l1_1_1_SHGetFolderPathW"}
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_LookupBackIconIndex"}
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_LookupFrontIconIndex"}
-{"/rva":1746136,"/size":0,"/vaddr":6444197080,"@id":"ext-ms-win-appxdeploymentclient-appxdeploy-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1746128,"/size":0,"/vaddr":6444197072,"@id":"ext-ms-win-appxdeploymentclient-appxdeploy-l1-1-0_NULL_THUNK_DATA_DLN"}

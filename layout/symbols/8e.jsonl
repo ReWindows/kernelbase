@@ -126,4 +126,4 @@
 {"/rva":508544,"/size":0,"/vaddr":6442959488,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanSetInterface"}
 {"/rva":1831416,"/size":0,"/vaddr":6444282360,"@id":"g_defaultSortVersion"}
 {"/rva":1660200,"/size":0,"/vaddr":6444111144,"@id":"iFirstDayOfWeek"}
-{"/rva":1753120,"/size":0,"/vaddr":6444204064,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1753112,"/size":0,"/vaddr":6444204056,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLB"}

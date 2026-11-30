@@ -73,7 +73,7 @@
 {"/rva":489440,"/size":0,"/vaddr":6442940384,"@id":"SebCreateLockScreenAppRemovedEvent"}
 {"/rva":1077076,"/size":0,"/vaddr":6443528020,"@id":"UIA_IsValuePatternAvailablePropertyId"}
 {"/rva":1077008,"/size":0,"/vaddr":6443527952,"@id":"UIA_ItemStatusPropertyId"}
-{"/rva":1745272,"/size":0,"/vaddr":6444196216,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_sidebyside_l1_1_0_dll"}
+{"/rva":1745264,"/size":0,"/vaddr":6444196208,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_sidebyside_l1_1_0_dll"}
 {"/rva":839256,"/size":0,"/vaddr":6443290200,"@id":"__imp_NtCreateNamedPipeFile"}
 {"/rva":839448,"/size":0,"/vaddr":6443290392,"@id":"__imp_NtCreateTimer"}
 {"/rva":836424,"/size":0,"/vaddr":6443287368,"@id":"__imp_NtTerminateProcess"}

@@ -66,7 +66,7 @@
 {"/rva":468848,"/size":0,"/vaddr":6442919792,"@id":"RegMergeMachinePolicy"}
 {"/rva":459840,"/size":0,"/vaddr":6442910784,"@id":"SHDefSubclassProc"}
 {"/rva":468848,"/size":0,"/vaddr":6442919792,"@id":"UiaOnDestroySink"}
-{"/rva":1745528,"/size":0,"/vaddr":6444196472,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_ntmarta_l1_1_0_dll"}
+{"/rva":1745520,"/size":0,"/vaddr":6444196464,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_ntmarta_l1_1_0_dll"}
 {"/rva":836480,"/size":0,"/vaddr":6443287424,"@id":"__imp_RtlLocaleNameToLcid"}
 {"/rva":839592,"/size":0,"/vaddr":6443290536,"@id":"__imp_RtlUpdateTimer"}
 {"/rva":509024,"/size":0,"/vaddr":6442959968,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_ApplicationUserModelIdFromProductId"}

@@ -89,7 +89,7 @@
 {"/rva":173888,"/size":184,"/vaddr":6442624832,"@id":"ResolveLocaleName"}
 {"/rva":1077004,"/size":0,"/vaddr":6443527948,"@id":"UIA_IsRequiredForFormPropertyId"}
 {"/rva":723916,"/size":148,"/vaddr":6443174860,"@id":"WriteConsoleInputInternal"}
-{"/rva":1745144,"/size":0,"/vaddr":6444196088,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_file_l1_1_0_dll"}
+{"/rva":1745136,"/size":0,"/vaddr":6444196080,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_file_l1_1_0_dll"}
 {"/rva":836512,"/size":0,"/vaddr":6443287456,"@id":"__imp_EtwEventUnregister"}
 {"/rva":837448,"/size":0,"/vaddr":6443288392,"@id":"__imp_NtDeletePrivateNamespace"}
 {"/rva":837336,"/size":0,"/vaddr":6443288280,"@id":"__imp_NtSetInformationProcess"}

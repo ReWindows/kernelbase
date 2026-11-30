@@ -85,8 +85,8 @@
 {"/rva":1077052,"/size":0,"/vaddr":6443527996,"@id":"UIA_IsSelectionPatternAvailablePropertyId"}
 {"/rva":1077756,"/size":0,"/vaddr":6443528700,"@id":"UIA_RadioButtonControlTypeId"}
 {"/rva":1076644,"/size":0,"/vaddr":6443527588,"@id":"UIA_RangeValuePatternId"}
-{"/rva":1745720,"/size":0,"/vaddr":6444196664,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernelbase_processthread_l1_1_0_dll"}
-{"/rva":1745112,"/size":0,"/vaddr":6444196056,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_string_l1_1_0_dll"}
+{"/rva":1745712,"/size":0,"/vaddr":6444196656,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernelbase_processthread_l1_1_0_dll"}
+{"/rva":1745104,"/size":0,"/vaddr":6444196048,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_string_l1_1_0_dll"}
 {"/rva":1901968,"/size":0,"/vaddr":6444352912,"@id":"__imp_DsWriteNgcKeyWWorker"}
 {"/rva":836704,"/size":0,"/vaddr":6443287648,"@id":"__imp_LdrAccessResource"}
 {"/rva":840112,"/size":0,"/vaddr":6443291056,"@id":"__imp_NtSetIoCompletion"}

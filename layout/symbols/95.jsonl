@@ -73,7 +73,7 @@
 {"/rva":489440,"/size":0,"/vaddr":6442940384,"@id":"SebCreateUserPresentEvent"}
 {"/rva":1077236,"/size":0,"/vaddr":6443528180,"@id":"UIA_TableRowOrColumnMajorPropertyId"}
 {"/rva":27120,"/size":68,"/vaddr":6442478064,"@id":"UnregisterStateChangeNotification"}
-{"/rva":1745176,"/size":0,"/vaddr":6444196120,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_datetime_l1_1_0_dll"}
+{"/rva":1745168,"/size":0,"/vaddr":6444196112,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_datetime_l1_1_0_dll"}
 {"/rva":1900584,"/size":0,"/vaddr":6444351528,"@id":"__imp_BaseRegGetVersion"}
 {"/rva":1901608,"/size":0,"/vaddr":6444352552,"@id":"__imp_GetApplicationRestartSettingsWorker"}
 {"/rva":839864,"/size":0,"/vaddr":6443290808,"@id":"__imp_NtSetContextThread"}

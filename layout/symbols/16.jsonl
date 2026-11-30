@@ -127,4 +127,4 @@
 {"/rva":509024,"/size":0,"/vaddr":6442959968,"@id":"ext_ms_win_sensors_utilities_private_l1_1_0_PropKeyFindKeySetPropVariant"}
 {"/rva":508960,"/size":0,"/vaddr":6442959904,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaGetXboxLiveTitleId"}
 {"/rva":1846048,"/size":0,"/vaddr":6444296992,"@id":"hCustomLocaleKey"}
-{"/rva":1753720,"/size":0,"/vaddr":6444204664,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1753712,"/size":0,"/vaddr":6444204656,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLB"}

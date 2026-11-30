@@ -73,7 +73,7 @@
 {"/rva":475392,"/size":48,"/vaddr":6442926336,"@id":"RsopLoggingEnabledInternal"}
 {"/rva":514048,"/size":0,"/vaddr":6442964992,"@id":"RtwqAddPeriodicCallback"}
 {"/rva":489440,"/size":0,"/vaddr":6442940384,"@id":"UnInitProcessPriv"}
-{"/rva":1745784,"/size":0,"/vaddr":6444196728,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}
+{"/rva":1745776,"/size":0,"/vaddr":6444196720,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}
 {"/rva":1808628,"/size":0,"/vaddr":6444259572,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":1901752,"/size":0,"/vaddr":6444352696,"@id":"__imp_BasepReleaseSxsCreateProcessUtilityStruct"}
 {"/rva":1901864,"/size":0,"/vaddr":6444352808,"@id":"__imp_ResourceManagerQueueIsResourceReference"}

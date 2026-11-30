@@ -135,5 +135,5 @@
 {"/rva":508672,"/size":0,"/vaddr":6442959616,"@id":"ext_ms_win_smbshare_sscore_l1_1_0_SsCoreExtMiInstanceDelete"}
 {"/rva":508960,"/size":0,"/vaddr":6442959904,"@id":"ext_ms_win_wer_xbox_l1_1_0_XerWriteMetadata"}
 {"/rva":508960,"/size":0,"/vaddr":6442959904,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaProcessChallenge"}
-{"/rva":1752240,"/size":0,"/vaddr":6444203184,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":1753544,"/size":0,"/vaddr":6444204488,"@id":"ext-ms-win-kernelbase-processthread-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1752232,"/size":0,"/vaddr":6444203176,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1753536,"/size":0,"/vaddr":6444204480,"@id":"ext-ms-win-kernelbase-processthread-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -101,8 +101,8 @@
 {"/rva":489440,"/size":0,"/vaddr":6442940384,"@id":"WSDXMLAddChild"}
 {"/rva":489440,"/size":0,"/vaddr":6442940384,"@id":"WebCrypto_DeleteIEKey"}
 {"/rva":460656,"/size":64,"/vaddr":6442911600,"@id":"WerGetFlags"}
-{"/rva":1745080,"/size":0,"/vaddr":6444196024,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}
-{"/rva":1745368,"/size":0,"/vaddr":6444196312,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_windowserrorreporting_l1_1_1_dll"}
+{"/rva":1745072,"/size":0,"/vaddr":6444196016,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}
+{"/rva":1745360,"/size":0,"/vaddr":6444196304,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_windowserrorreporting_l1_1_1_dll"}
 {"/rva":1902016,"/size":0,"/vaddr":6444352960,"@id":"__imp_QueryApplicationCapabilities"}
 {"/rva":836832,"/size":0,"/vaddr":6443287776,"@id":"__imp_RtlAppendUnicodeStringToString"}
 {"/rva":839216,"/size":0,"/vaddr":6443290160,"@id":"__imp_RtlCreateTagHeap"}
@@ -132,4 +132,4 @@
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_security_vaultcli_l1_1_1_VaultRemoveItem"}
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardEstablishContext"}
 {"/rva":508480,"/size":0,"/vaddr":6442959424,"@id":"ext_ms_win_shell_shell32_l1_2_1_ILCloneFirst"}
-{"/rva":1746808,"/size":0,"/vaddr":6444197752,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1746800,"/size":0,"/vaddr":6444197744,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -86,7 +86,7 @@
 {"/rva":1077404,"/size":0,"/vaddr":6443528348,"@id":"UIA_StylesFillPatternColorPropertyId"}
 {"/rva":1077848,"/size":0,"/vaddr":6443528792,"@id":"UIA_TableControlTypeId"}
 {"/rva":834592,"/size":0,"/vaddr":6443285536,"@id":"WTSGetListenerSecurityA"}
-{"/rva":1745240,"/size":0,"/vaddr":6444196184,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_quirks_l1_1_1_dll"}
+{"/rva":1745232,"/size":0,"/vaddr":6444196176,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_quirks_l1_1_1_dll"}
 {"/rva":838144,"/size":0,"/vaddr":6443289088,"@id":"__imp_NtDuplicateToken"}
 {"/rva":840728,"/size":0,"/vaddr":6443291672,"@id":"__imp_NtSetInformationKey"}
 {"/rva":839728,"/size":0,"/vaddr":6443290672,"@id":"__imp_NtSetSystemTime"}

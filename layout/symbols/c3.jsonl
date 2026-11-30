@@ -104,11 +104,11 @@
 {"/rva":435152,"/size":16,"/vaddr":6442886096,"@id":"WTSGetServiceSessionId"}
 {"/rva":1683632,"/size":0,"/vaddr":6444134576,"@id":"WowAmd64NodeString"}
 {"/rva":1837972,"/size":0,"/vaddr":6444288916,"@id":"__@@_PchSym_@00@vmwfhviUhjoUwolzwUlyquivUznwGEUhjokxsOlyq@dloadsql"}
-{"/rva":1745816,"/size":0,"/vaddr":6444196760,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeployonecore_l1_1_0_dll"}
+{"/rva":1745808,"/size":0,"/vaddr":6444196752,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeployonecore_l1_1_0_dll"}
 {"/rva":1901312,"/size":0,"/vaddr":6444352256,"@id":"__imp_QuirkIsEnabledForPackageWorker"}
 {"/rva":837272,"/size":0,"/vaddr":6443288216,"@id":"__imp_ZwOpenKey"}
 {"/rva":511248,"/size":32,"/vaddr":6442962192,"@id":"__imp_load_BasepFreeAppCompatData"}
-{"/rva":1685632,"/size":0,"/vaddr":6444136576,"@id":"__real@4039666666666666"}
+{"/rva":1685624,"/size":0,"/vaddr":6444136568,"@id":"__real@4039666666666666"}
 {"/rva":868080,"/size":0,"/vaddr":6443319024,"@id":"__sz_ext_ms_win_security_capauthz_l1_1_0_dll"}
 {"/rva":509024,"/size":0,"/vaddr":6442959968,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_1_GetPackagePathOnVolume"}
 {"/rva":508160,"/size":0,"/vaddr":6442959104,"@id":"api_ms_win_appmodel_state_l1_1_2_WriteStateContainerValue"}

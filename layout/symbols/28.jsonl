@@ -125,4 +125,4 @@
 {"/rva":509056,"/size":32,"/vaddr":6442960000,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetPlaceholderStatesFromFileAttributesAndReparsePointTag"}
 {"/rva":508224,"/size":0,"/vaddr":6442959168,"@id":"ext_ms_win_shell_shlwapi_l1_1_1_SHIsChildOrSelf"}
 {"/rva":1662048,"/size":0,"/vaddr":6444112992,"@id":"iNegCurr"}
-{"/rva":1745888,"/size":0,"/vaddr":6444196832,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1745880,"/size":0,"/vaddr":6444196824,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLN"}

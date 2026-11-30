@@ -129,4 +129,4 @@
 {"/rva":508224,"/size":0,"/vaddr":6442959168,"@id":"ext_ms_win_wsclient_devlicense_l1_1_1_WSLicenseClose"}
 {"/rva":1834552,"/size":0,"/vaddr":6444285496,"@id":"pfnEightBitStringToUnicodeString"}
 {"/rva":824992,"/size":208,"/vaddr":6443275936,"@id":"shlwapi_PathSearchAndQualifyW"}
-{"/rva":1752496,"/size":0,"/vaddr":6444203440,"@id":"ext-ms-win-ntuser-string-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1752488,"/size":0,"/vaddr":6444203432,"@id":"ext-ms-win-ntuser-string-l1-1-0_NULL_THUNK_DATA_DLB"}

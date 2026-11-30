@@ -87,7 +87,7 @@
 {"/rva":514944,"/size":144,"/vaddr":6442965888,"@id":"RpcBindingSetAuthInfoExA"}
 {"/rva":355456,"/size":80,"/vaddr":6442806400,"@id":"SetThreadInformation"}
 {"/rva":720336,"/size":112,"/vaddr":6443171280,"@id":"SetThreadpoolStackInformation"}
-{"/rva":1745752,"/size":0,"/vaddr":6444196696,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_npusername_l1_1_0_dll"}
+{"/rva":1745744,"/size":0,"/vaddr":6444196688,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_npusername_l1_1_0_dll"}
 {"/rva":838912,"/size":0,"/vaddr":6443289856,"@id":"__imp_LdrQueryOptionalDelayLoadedAPI"}
 {"/rva":838968,"/size":0,"/vaddr":6443289912,"@id":"__imp_LdrResFindResourceDirectory"}
 {"/rva":836768,"/size":0,"/vaddr":6443287712,"@id":"__imp_RtlGetFileMUIPath"}
