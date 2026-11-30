@@ -5,6 +5,7 @@
 {"@id":"?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z","symbol_ids":["?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z"]}
 {"@id":"BaseRegReleaseKeySemantics","symbol_ids":["BaseRegReleaseKeySemantics"]}
 {"@id":"BasepCreateTokenFromLowboxToken","symbol_ids":["BasepCreateTokenFromLowboxToken"]}
+{"@id":"Feature_Servicing_39539448__private_IsEnabled","symbol_ids":["Feature_Servicing_39539448__private_IsEnabled"]}
 {"@id":"FileTimeToLocalFileTimeEx","symbol_ids":["FileTimeToLocalFileTimeEx","LocalFileTimeToFileTimeEx"]}
 {"@id":"FindStdColor","symbol_ids":["FindStdColor"]}
 {"@id":"FindVolumeClose","symbol_ids":["FindVolumeClose"]}
