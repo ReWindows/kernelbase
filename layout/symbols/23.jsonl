@@ -34,7 +34,7 @@
 {"/rva":2751464,"/size":0,"/vaddr":6445202408,"@id":"??_C@_0BG@PHGJCEPJ@ImageList_GetIconSize@"}
 {"/rva":2841504,"/size":0,"/vaddr":6445292448,"@id":"??_C@_0BH@BGMMNKBD@HttpCreateRequestQueue@"}
 {"/rva":2883312,"/size":0,"/vaddr":6445334256,"@id":"??_C@_0BH@BLDCPPBM@ASN1BEREncChar16String@"}
-{"/rva":3126560,"/size":0,"/vaddr":6445577504,"@id":"??_C@_0BH@CLFHHPLD@GetStateSettingsFolder@"}
+{"/rva":3126576,"/size":0,"/vaddr":6445577520,"@id":"??_C@_0BH@CLFHHPLD@GetStateSettingsFolder@"}
 {"/rva":2548776,"/size":0,"/vaddr":6444999720,"@id":"??_C@_0BH@CPOJMHJN@NetpMachineValidToJoin@"}
 {"/rva":2470008,"/size":0,"/vaddr":6444920952,"@id":"??_C@_0BH@DAGGGHLB@InternalCompleteObjRef@"}
 {"/rva":2909024,"/size":0,"/vaddr":6445359968,"@id":"??_C@_0BH@DGJBJPJL@ObjectStublessClient20@"}
@@ -104,9 +104,9 @@
 {"/rva":2753880,"/size":0,"/vaddr":6445204824,"@id":"??_C@_0P@FHDLHOIE@MsgBufferShare@"}
 {"/rva":2763992,"/size":0,"/vaddr":6445214936,"@id":"??_C@_0P@IBNCFADG@CryptSignHashW@"}
 {"/rva":3091144,"/size":0,"/vaddr":6445542088,"@id":"??_C@_0P@MAKMPCGB@SetServiceBits@"}
-{"/rva":3122808,"/size":0,"/vaddr":6445573752,"@id":"??_C@_15GFOOPJAJ@?$AA5?$AAJ@"}
-{"/rva":3123016,"/size":0,"/vaddr":6445573960,"@id":"??_C@_15HBHECEMI@?$PP?$LA?$AAE@"}
-{"/rva":3121056,"/size":0,"/vaddr":6445572000,"@id":"??_C@_15LKDPIAPO@?$AAi?$AAn@"}
+{"/rva":3122824,"/size":0,"/vaddr":6445573768,"@id":"??_C@_15GFOOPJAJ@?$AA5?$AAJ@"}
+{"/rva":3123032,"/size":0,"/vaddr":6445573976,"@id":"??_C@_15HBHECEMI@?$PP?$LA?$AAE@"}
+{"/rva":3121072,"/size":0,"/vaddr":6445572016,"@id":"??_C@_15LKDPIAPO@?$AAi?$AAn@"}
 {"/rva":2446144,"/size":0,"/vaddr":6444897088,"@id":"??_C@_1BE@GBAFMKEO@?$AA?2?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn?$AAs@"}
 {"/rva":2453920,"/size":0,"/vaddr":6444904864,"@id":"??_C@_1EM@OCKKHCOO@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn@"}
 {"/rva":2448368,"/size":0,"/vaddr":6444899312,"@id":"??_C@_1HG@FBAFABN@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
@@ -136,7 +136,7 @@
 {"/procedure_size":7,"/rva":633152,"/size":7,"/vaddr":6443084096,"@id":"DsListDomainsInSiteW"}
 {"/procedure_size":7,"/rva":601392,"/size":7,"/vaddr":6443052336,"@id":"EaDeleteAggregation"}
 {"/procedure_size":7,"/rva":594672,"/size":7,"/vaddr":6443045616,"@id":"EapHostPeerQueryUserBlobFromCredentialInputFields"}
-{"/rva":3264094,"/size":0,"/vaddr":6445715038,"@id":"EventWrite#1"}
+{"/rva":3264078,"/size":0,"/vaddr":6445715022,"@id":"EventWrite#1"}
 {"/rva":1419904,"/size":48,"/vaddr":6443870848,"@id":"FaxConnectFaxServerW"}
 {"/procedure_size":7,"/rva":1417664,"/size":7,"/vaddr":6443868608,"@id":"FwEncodeDynamicKeywordAddress"}
 {"/procedure_size":4,"/rva":603408,"/size":4,"/vaddr":6443054352,"@id":"GdipAlloc"}

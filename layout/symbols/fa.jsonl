@@ -97,11 +97,11 @@
 {"/rva":2724776,"/size":0,"/vaddr":6445175720,"@id":"??_C@_0P@FEBCGOBG@IsInboxPackage@"}
 {"/rva":2758288,"/size":0,"/vaddr":6445209232,"@id":"??_C@_0P@IJKDBDNP@CertStrToNameW@"}
 {"/rva":2817280,"/size":0,"/vaddr":6445268224,"@id":"??_C@_0P@KMMNJKNA@FwRegSetString@"}
-{"/rva":3120952,"/size":0,"/vaddr":6445571896,"@id":"??_C@_15DCEPMAJJ@?$PP?$LM?$AAW@"}
-{"/rva":3121032,"/size":0,"/vaddr":6445571976,"@id":"??_C@_15EKFHILJO@?$AAG?$AAy@"}
+{"/rva":3120968,"/size":0,"/vaddr":6445571912,"@id":"??_C@_15DCEPMAJJ@?$PP?$LM?$AAW@"}
+{"/rva":3121048,"/size":0,"/vaddr":6445571992,"@id":"??_C@_15EKFHILJO@?$AAG?$AAy@"}
 {"/rva":3090264,"/size":0,"/vaddr":6445541208,"@id":"??_C@_19BHBAHPON@?$AA?4?$AAh?$AAt?$AAm@"}
-{"/rva":3117536,"/size":0,"/vaddr":6445568480,"@id":"??_C@_19MKJFPONJ@?$AAM?$AAe?$AAr?$AAo@"}
-{"/rva":3145696,"/size":0,"/vaddr":6445596640,"@id":"??_C@_1BK@JFDDAMNB@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs@"}
+{"/rva":3117552,"/size":0,"/vaddr":6445568496,"@id":"??_C@_19MKJFPONJ@?$AAM?$AAe?$AAr?$AAo@"}
+{"/rva":3145712,"/size":0,"/vaddr":6445596656,"@id":"??_C@_1BK@JFDDAMNB@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs@"}
 {"/rva":2359536,"/size":0,"/vaddr":6444810480,"@id":"?AppModelRoot@StateSeparation@Common@@2UStateSeparationRedirectionMapping@2@B"}
 {"/rva":576496,"/size":0,"/vaddr":6443027440,"@id":"?CreateAuthBuffer@@YAJPEBG0PEAPEAG@Z"}
 {"/rva":597600,"/size":0,"/vaddr":6443048544,"@id":"?HvsiPolicyManager_IsWdagInstalled@@YA_NXZ"}
@@ -139,7 +139,7 @@
 {"/procedure_size":29,"/rva":1502048,"/size":29,"/vaddr":6443952992,"@id":"GetPropW"}
 {"/rva":161904,"/size":120,"/vaddr":6442612848,"@id":"GetUserDefaultLocaleName"}
 {"/rva":1111600,"/size":0,"/vaddr":6443562544,"@id":"GetWsChangesEx"}
-{"/rva":3275838,"/size":0,"/vaddr":6445726782,"@id":"HeapAlloc"}
+{"/rva":3275822,"/size":0,"/vaddr":6445726766,"@id":"HeapAlloc"}
 {"/procedure_size":7,"/rva":605840,"/size":7,"/vaddr":6443056784,"@id":"HidP_GetUsagesEx"}
 {"/procedure_size":4,"/rva":583296,"/size":4,"/vaddr":6443034240,"@id":"IECompatLogFileUploadNoPath"}
 {"/rva":1409472,"/size":16,"/vaddr":6443860416,"@id":"IERegisterXMLNS"}
@@ -313,4 +313,4 @@
 {"/rva":728656,"/size":0,"/vaddr":6443179600,"@id":"ext_ms_win_storage_sense_l1_2_4_DismountVolume"}
 {"/rva":575984,"/size":0,"/vaddr":6443026928,"@id":"sqlite3_global_recover"}
 {"/rva":608752,"/size":16,"/vaddr":6443059696,"@id":"unumsys_getName"}
-{"/rva":3225760,"/size":0,"/vaddr":6445676704,"@id":"api-ms-win-security-sddlparsecond-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3225744,"/size":0,"/vaddr":6445676688,"@id":"api-ms-win-security-sddlparsecond-l1-1-0_NULL_THUNK_DATA_DLN"}

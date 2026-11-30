@@ -70,9 +70,9 @@
 {"/rva":2927336,"/size":0,"/vaddr":6445378280,"@id":"??_C@_0DA@OCILNPLB@EnterprisePolicyManagerStore_Is@"}
 {"/rva":3056680,"/size":0,"/vaddr":6445507624,"@id":"??_C@_0L@CMFCNMID@mmioAscend@"}
 {"/rva":2658856,"/size":0,"/vaddr":6445109800,"@id":"??_C@_0L@IKBIFNGI@rpcrt4?4dll@"}
-{"/rva":3131752,"/size":0,"/vaddr":6445582696,"@id":"??_C@_0M@DJMICEKM@RegGetValue@"}
+{"/rva":3131768,"/size":0,"/vaddr":6445582712,"@id":"??_C@_0M@DJMICEKM@RegGetValue@"}
 {"/rva":2988608,"/size":0,"/vaddr":6445439552,"@id":"??_C@_0M@DMNJNDNL@NetFileEnum@"}
-{"/rva":3126016,"/size":0,"/vaddr":6445576960,"@id":"??_C@_0N@NAGBDEPH@?$CFSystemRoot?$CF@"}
+{"/rva":3126032,"/size":0,"/vaddr":6445576976,"@id":"??_C@_0N@NAGBDEPH@?$CFSystemRoot?$CF@"}
 {"/rva":2831000,"/size":0,"/vaddr":6445281944,"@id":"??_C@_0O@FCJLIGIH@GetBoundsRect@"}
 {"/rva":2825480,"/size":0,"/vaddr":6445276424,"@id":"??_C@_0O@GAOLOCMK@FaxSetPortExA@"}
 {"/rva":3058344,"/size":0,"/vaddr":6445509288,"@id":"??_C@_0O@GBDMIFMM@SCardConnectW@"}
@@ -81,10 +81,10 @@
 {"/rva":2887480,"/size":0,"/vaddr":6445338424,"@id":"??_C@_0P@KGBLAOBC@MsiLoadStringA@"}
 {"/rva":2947624,"/size":0,"/vaddr":6445398568,"@id":"??_C@_0P@LJMDBFDO@RpcBindingCopy@"}
 {"/rva":2826872,"/size":0,"/vaddr":6445277816,"@id":"??_C@_0P@PBIOMDLF@FaxGetSecurity@"}
-{"/rva":3120560,"/size":0,"/vaddr":6445571504,"@id":"??_C@_15BEBEDMMO@?$AAd?$AAm@"}
-{"/rva":3120632,"/size":0,"/vaddr":6445571576,"@id":"??_C@_15BKLPDEEF@?$AAK?$AAB@"}
-{"/rva":3122928,"/size":0,"/vaddr":6445573872,"@id":"??_C@_15KPBNNMMM@?$PP?$KE?$AA?0@"}
-{"/rva":3123248,"/size":0,"/vaddr":6445574192,"@id":"??_C@_15NDGDILIK@?$PP?O?$AAJ@"}
+{"/rva":3120576,"/size":0,"/vaddr":6445571520,"@id":"??_C@_15BEBEDMMO@?$AAd?$AAm@"}
+{"/rva":3120648,"/size":0,"/vaddr":6445571592,"@id":"??_C@_15BKLPDEEF@?$AAK?$AAB@"}
+{"/rva":3122944,"/size":0,"/vaddr":6445573888,"@id":"??_C@_15KPBNNMMM@?$PP?$KE?$AA?0@"}
+{"/rva":3123264,"/size":0,"/vaddr":6445574208,"@id":"??_C@_15NDGDILIK@?$PP?O?$AAJ@"}
 {"/rva":3090720,"/size":0,"/vaddr":6445541664,"@id":"??_C@_1O@CHBCJGPP@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl@"}
 {"/rva":580832,"/size":0,"/vaddr":6443031776,"@id":"?CDPShutdownBluetooth@@YAXXZ"}
 {"/rva":738512,"/size":40,"/vaddr":6443189456,"@id":"?InvalidateFeatureStateCaches@details@wil@@YAXXZ"}
@@ -93,7 +93,7 @@
 {"/rva":580832,"/size":0,"/vaddr":6443031776,"@id":"?ObjectStublessClient8@@YAXXZ"}
 {"/rva":85176,"/size":0,"/vaddr":6442536120,"@id":"?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/rva":110888,"/size":0,"/vaddr":6442561832,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z"}
-{"/rva":3108983,"/size":0,"/vaddr":6445559927,"@id":"?_tlgEvent@?BO@??StopActivity@AppxIntegrityCheck@ProcessCreationTraceProvider@@MEAAXXZ@4U<unnamed-type-_tlgEvent>@?BO@??123@MEAAXXZ@B"}
+{"/rva":3108999,"/size":0,"/vaddr":6445559943,"@id":"?_tlgEvent@?BO@??StopActivity@AppxIntegrityCheck@ProcessCreationTraceProvider@@MEAAXXZ@4U<unnamed-type-_tlgEvent>@?BO@??123@MEAAXXZ@B"}
 {"/procedure_size":29,"/rva":1445472,"/size":29,"/vaddr":6443896416,"@id":"ASN1BEREncObjectIdentifier"}
 {"/procedure_size":29,"/rva":1445856,"/size":29,"/vaddr":6443896800,"@id":"ASN1DEREncUTCTime"}
 {"/procedure_size":29,"/rva":1352080,"/size":29,"/vaddr":6443803024,"@id":"AvTaskIndexYieldCancel"}
@@ -281,8 +281,8 @@
 {"/rva":728752,"/size":0,"/vaddr":6443179696,"@id":"ext_ms_win_sysmain_pfapi_l1_1_0_PfRpcSendCommand"}
 {"/rva":728656,"/size":0,"/vaddr":6443179600,"@id":"ext_ms_win_wer_reporting_l1_1_2_WerStoreQueryReportMetadataV2"}
 {"/rva":728752,"/size":0,"/vaddr":6443179696,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanAllocateMemory"}
-{"/rva":3341720,"/size":0,"/vaddr":6445792664,"@id":"g_Initialized"}
-{"/rva":3339904,"/size":0,"/vaddr":6445790848,"@id":"gpInvLocHashN"}
+{"/rva":3341688,"/size":0,"/vaddr":6445792632,"@id":"g_Initialized"}
+{"/rva":3339872,"/size":0,"/vaddr":6445790816,"@id":"gpInvLocHashN"}
 {"/procedure_size":7,"/rva":672624,"/size":7,"/vaddr":6443123568,"@id":"mmioGetInfo"}
 {"/rva":2654808,"/size":0,"/vaddr":6445105752,"@id":"sDecimal_buffer"}
 {"/rva":673728,"/size":0,"/vaddr":6443124672,"@id":"sqlite3_backup_pagecount"}

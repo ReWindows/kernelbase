@@ -94,7 +94,7 @@
 {"/rva":2748584,"/size":0,"/vaddr":6445199528,"@id":"??_C@_0O@FGMEOHOE@OpenClusterEx@"}
 {"/rva":2995296,"/size":0,"/vaddr":6445446240,"@id":"??_C@_0O@HCGBGPNP@GetOtlVersion@"}
 {"/rva":2939496,"/size":0,"/vaddr":6445390440,"@id":"??_C@_0P@KHJMAJJJ@RasPortReceive@"}
-{"/rva":3114560,"/size":0,"/vaddr":6445565504,"@id":"??_C@_1GG@NPGBDDM@?$AAO?$AAI?$AAD?$AA?4?$AA2?$AA?4?$AA2?$AA5?$AA?4?$AA3?$AA1?$AA1?$AA7?$AA2?$AA9@"}
+{"/rva":3114576,"/size":0,"/vaddr":6445565520,"@id":"??_C@_1GG@NPGBDDM@?$AAO?$AAI?$AAD?$AA?4?$AA2?$AA?4?$AA2?$AA5?$AA?4?$AA3?$AA1?$AA1?$AA7?$AA2?$AA9@"}
 {"/rva":1143828,"/size":196,"/vaddr":6443594772,"@id":"?EnsureCapacity@?$Array@VTransientContext@PackageDependency@ARI@@V?$ContainerOperations@VTransientContext@PackageDependency@ARI@@V123@@Common@@GV?$ContainerOperations@GVTransientContext@PackageDependency@ARI@@@5@V?$ArrayOperations@VTransientContext@PackageDependency@ARI@@V123@@5@@Common@@QEAAJ_K@Z"}
 {"/rva":1414480,"/size":16,"/vaddr":6443865424,"@id":"?FveBackupRecoveryPasswordToCloudDomain@@YAJPEAXHHW4eFveVolumeType@@PEBU_GUID@@2PEBU_FVE_AUTH_ELEMENT@@PEBGHHH@Z"}
 {"/rva":437328,"/size":52,"/vaddr":6442888272,"@id":"?GetAppModelPolicy@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@@Z"}
@@ -102,7 +102,7 @@
 {"/rva":744296,"/size":168,"/vaddr":6443195240,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVrtlsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/rva":585520,"/size":16,"/vaddr":6443036464,"@id":"?VideoCCCreate@@YAPEAXPEAW4tagColorConvertStatus@@PEBUtagBITMAPINFOHEADER@@1H@Z"}
 {"/rva":1022520,"/size":196,"/vaddr":6443473464,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
-{"/rva":3108893,"/size":0,"/vaddr":6445559837,"@id":"?_tlgEvent@?5??StartActivity@AppxIntegrityCheck@ProcessCreationTraceProvider@@QEAAXPEBG@Z@4U<unnamed-type-_tlgEvent>@?5??123@QEAAX0@Z@B"}
+{"/rva":3108909,"/size":0,"/vaddr":6445559853,"@id":"?_tlgEvent@?5??StartActivity@AppxIntegrityCheck@ProcessCreationTraceProvider@@QEAAXPEBG@Z@4U<unnamed-type-_tlgEvent>@?5??123@QEAAX0@Z@B"}
 {"/rva":592016,"/size":0,"/vaddr":6443042960,"@id":"?sqlite3_win32_mbcs_to_utf8@@YAPEADPEBD@Z"}
 {"/procedure_size":17,"/rva":1446000,"/size":17,"/vaddr":6443896944,"@id":"ASN1BEREoid_free"}
 {"/rva":2449568,"/size":0,"/vaddr":6444900512,"@id":"AppModelRuntimeProviderId"}
@@ -137,7 +137,7 @@
 {"/procedure_size":20,"/rva":1459136,"/size":20,"/vaddr":6443910080,"@id":"InitPropVariantFromResource"}
 {"/rva":670448,"/size":16,"/vaddr":6443121392,"@id":"InstallEULA"}
 {"/procedure_size":29,"/rva":1525520,"/size":29,"/vaddr":6443976464,"@id":"InternetConnectW"}
-{"/rva":3337392,"/size":0,"/vaddr":6445788336,"@id":"IoStatusRegChange"}
+{"/rva":3337360,"/size":0,"/vaddr":6445788304,"@id":"IoStatusRegChange"}
 {"/rva":1528416,"/size":16,"/vaddr":6443979360,"@id":"IpcfIsFileStreamEncrypted"}
 {"/rva":575984,"/size":0,"/vaddr":6443026928,"@id":"IsNotifySuspended"}
 {"/procedure_size":7,"/rva":606736,"/size":7,"/vaddr":6443057680,"@id":"IsWDAGEnabledForEdge"}
@@ -287,4 +287,4 @@
 {"/rva":674352,"/size":16,"/vaddr":6443125296,"@id":"sqlite3_create_filename"}
 {"/rva":674112,"/size":0,"/vaddr":6443125056,"@id":"sqlite3_db_release_memory"}
 {"/rva":3445728,"/size":0,"/vaddr":6445896672,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":3234488,"/size":0,"/vaddr":6445685432,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3234472,"/size":0,"/vaddr":6445685416,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLB"}

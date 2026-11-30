@@ -101,8 +101,8 @@
 {"/rva":2862232,"/size":0,"/vaddr":6445313176,"@id":"??_C@_0P@FDDPKPON@LuiCloseHandle@"}
 {"/rva":2844200,"/size":0,"/vaddr":6445295144,"@id":"??_C@_0P@GNIOOGIB@ubrk_safeClone@"}
 {"/rva":2553808,"/size":0,"/vaddr":6445004752,"@id":"??_C@_0P@NKKGFHPP@NtGdiStartPage@"}
-{"/rva":3119948,"/size":0,"/vaddr":6445570892,"@id":"??_C@_15DFIJNBIF@?$AAl?$AAz@"}
-{"/rva":3119364,"/size":0,"/vaddr":6445570308,"@id":"??_C@_15DGELOCF@?$AA1?$AAt@"}
+{"/rva":3119964,"/size":0,"/vaddr":6445570908,"@id":"??_C@_15DFIJNBIF@?$AAl?$AAz@"}
+{"/rva":3119380,"/size":0,"/vaddr":6445570324,"@id":"??_C@_15DGELOCF@?$AA1?$AAt@"}
 {"/rva":3150624,"/size":0,"/vaddr":6445601568,"@id":"??_C@_19HKELMMGB@?$AAA?$AAu?$AAt?$AAo@"}
 {"/rva":2450688,"/size":0,"/vaddr":6444901632,"@id":"??_C@_1IG@FLEJHJI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1151960,"/size":360,"/vaddr":6443602904,"@id":"?CheckIfExtensionExistsForUser@@YAJAEAVManager_NoThrow@Cache@StateRepository@@_JPEAXAEA_N@Z"}
@@ -115,7 +115,7 @@
 {"/procedure_size":29,"/rva":1367904,"/size":29,"/vaddr":6443818848,"@id":"AuthzUnregisterSecurityEventSource"}
 {"/procedure_size":7,"/rva":581472,"/size":7,"/vaddr":6443032416,"@id":"BCryptCloseAlgorithmProvider"}
 {"/procedure_size":7,"/rva":581504,"/size":7,"/vaddr":6443032448,"@id":"BCryptConfigureContextFunction"}
-{"/rva":3334144,"/size":0,"/vaddr":6445785088,"@id":"BaseHeapHandleTable"}
+{"/rva":3334112,"/size":0,"/vaddr":6445785056,"@id":"BaseHeapHandleTable"}
 {"/rva":1368496,"/size":0,"/vaddr":6443819440,"@id":"CdplGetFileProtectionLevel"}
 {"/procedure_size":7,"/rva":1448352,"/size":7,"/vaddr":6443899296,"@id":"ColorProfileGetDisplayDefault"}
 {"/procedure_size":11,"/rva":653248,"/size":11,"/vaddr":6443104192,"@id":"CreateStorageItemFromShellItem_FullTrustCaller"}
@@ -140,7 +140,7 @@
 {"/rva":1514848,"/size":0,"/vaddr":6443965792,"@id":"HvciIncompatibilityScanGetResult"}
 {"/procedure_size":7,"/rva":641728,"/size":7,"/vaddr":6443092672,"@id":"I_RpcBindingIsServerLocal"}
 {"/procedure_size":7,"/rva":1544416,"/size":7,"/vaddr":6443995360,"@id":"InitializePlatformLibrary"}
-{"/rva":3339924,"/size":0,"/vaddr":6445790868,"@id":"IsNlsProcessInitialized"}
+{"/rva":3339892,"/size":0,"/vaddr":6445790836,"@id":"IsNlsProcessInitialized"}
 {"/procedure_size":16,"/rva":1437744,"/size":16,"/vaddr":6443888688,"@id":"IsoPrefixBrowserAppQualifierToName"}
 {"/procedure_size":7,"/rva":599936,"/size":7,"/vaddr":6443050880,"@id":"JetReadFileInstance"}
 {"/rva":618448,"/size":0,"/vaddr":6443069392,"@id":"MFCallStackTracingTakeSnapshot"}

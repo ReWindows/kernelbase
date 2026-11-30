@@ -79,7 +79,7 @@
 {"/rva":2683368,"/size":0,"/vaddr":6445134312,"@id":"??_C@_0CH@MHMGAKPB@ext?9ms?9win?9kernel32?9package?9l1?9@"}
 {"/rva":2573376,"/size":0,"/vaddr":6445024320,"@id":"??_C@_0CJ@BNONCFME@HcnEnumerateGuestNetworkPortRes@"}
 {"/rva":2665720,"/size":0,"/vaddr":6445116664,"@id":"??_C@_0CL@FOMFLCBL@ext?9ms?9win?9shell32?9shellfolders@"}
-{"/rva":3143280,"/size":0,"/vaddr":6445594224,"@id":"??_C@_0DM@NMNHEEOB@onecore?2internal?2sdk?2inc?2wil?2op@"}
+{"/rva":3143296,"/size":0,"/vaddr":6445594240,"@id":"??_C@_0DM@NMNHEEOB@onecore?2internal?2sdk?2inc?2wil?2op@"}
 {"/rva":2898552,"/size":0,"/vaddr":6445349496,"@id":"??_C@_0L@EMNFFCGG@SampSetSam@"}
 {"/rva":2609800,"/size":0,"/vaddr":6445060744,"@id":"??_C@_0L@FOCJBDFD@DPA_GetPtr@"}
 {"/rva":2830768,"/size":0,"/vaddr":6445281712,"@id":"??_C@_0L@GDOEMEBI@GetDCOrgEx@"}
@@ -102,7 +102,7 @@
 {"/procedure_size":7,"/rva":1487968,"/size":7,"/vaddr":6443938912,"@id":"AccountsMgmtCreateAccount"}
 {"/rva":2632336,"/size":0,"/vaddr":6445083280,"@id":"AppModelDynamicPropertiesReadFailed"}
 {"/rva":2632432,"/size":0,"/vaddr":6445083376,"@id":"AppModelRuntimeAppIntegrityFailedToQueryDirectoryTrustState"}
-{"/rva":3334288,"/size":0,"/vaddr":6445785232,"@id":"BaseUnicodeCommandLine"}
+{"/rva":3334256,"/size":0,"/vaddr":6445785200,"@id":"BaseUnicodeCommandLine"}
 {"/procedure_size":4,"/rva":580928,"/size":4,"/vaddr":6443031872,"@id":"BatMeterOnDeviceChange"}
 {"/procedure_size":7,"/rva":582416,"/size":7,"/vaddr":6443033360,"@id":"BrUnregisterBrokeredEvent"}
 {"/procedure_size":7,"/rva":578768,"/size":7,"/vaddr":6443029712,"@id":"CM_Get_Sibling#1"}
@@ -121,7 +121,7 @@
 {"/rva":576336,"/size":16,"/vaddr":6443027280,"@id":"GetOverlappedResult_Vista"}
 {"/procedure_size":161,"/rva":113864,"/size":161,"/vaddr":6442564808,"@id":"GetPackageAliases"}
 {"/rva":112080,"/size":376,"/vaddr":6442563024,"@id":"GetPackageVolumeSisPath"}
-{"/rva":3274972,"/size":0,"/vaddr":6445725916,"@id":"GetTraceEnableLevel#1"}
+{"/rva":3274956,"/size":0,"/vaddr":6445725900,"@id":"GetTraceEnableLevel#1"}
 {"/rva":156076,"/size":164,"/vaddr":6442607020,"@id":"GetUnicodeFileInfo"}
 {"/procedure_size":29,"/rva":1493600,"/size":29,"/vaddr":6443944544,"@id":"GetWindowDPI"}
 {"/procedure_size":29,"/rva":1503200,"/size":29,"/vaddr":6443954144,"@id":"GetWindowDisplayAffinity"}
@@ -169,7 +169,7 @@
 {"/rva":1182240,"/size":128,"/vaddr":6443633184,"@id":"VerifyPackageIdA"}
 {"/procedure_size":27,"/rva":1517232,"/size":27,"/vaddr":6443968176,"@id":"WdiGetScenarioInfo"}
 {"/procedure_size":132,"/rva":42104,"/size":132,"/vaddr":6442493048,"@id":"WerpHeapCreate"}
-{"/rva":3224880,"/size":0,"/vaddr":6445675824,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddlparsecond_l1_1_0_dll"}
+{"/rva":3224864,"/size":0,"/vaddr":6445675808,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddlparsecond_l1_1_0_dll"}
 {"/rva":2365536,"/size":0,"/vaddr":6444816480,"@id":"__imp_EtwCheckCoverage"}
 {"/rva":2364152,"/size":0,"/vaddr":6444815096,"@id":"__imp_RtlGetVersion"}
 {"/rva":726082,"/size":142,"/vaddr":6443177026,"@id":"__imp_load_QueryApplicationCapabilitiesEx"}

@@ -80,7 +80,7 @@
 {"/rva":2601616,"/size":0,"/vaddr":6445052560,"@id":"??_C@_0CK@INLFLJNL@LsapAdtGenerateLsaAuditSystemAc@"}
 {"/rva":2695552,"/size":0,"/vaddr":6445146496,"@id":"??_C@_0CK@JFDFALC@ext?9ms?9win?9appmodel?9activation?9@"}
 {"/rva":2598032,"/size":0,"/vaddr":6445048976,"@id":"??_C@_0CK@JONGPJAN@SamIGetResourceGroupMemberships@"}
-{"/rva":3145544,"/size":0,"/vaddr":6445596488,"@id":"??_C@_0CN@PFAMCHBO@onecore?2base?2appmodel?2common?2pa@"}
+{"/rva":3145560,"/size":0,"/vaddr":6445596504,"@id":"??_C@_0CN@PFAMCHBO@onecore?2base?2appmodel?2common?2pa@"}
 {"/rva":2996944,"/size":0,"/vaddr":6445447888,"@id":"??_C@_0DC@KBDFFNAF@TpmIsUseLegacyDictionaryAttackP@"}
 {"/rva":3077616,"/size":0,"/vaddr":6445528560,"@id":"??_C@_0L@OGHAPGFA@WlanDoPlap@"}
 {"/rva":2983096,"/size":0,"/vaddr":6445434040,"@id":"??_C@_0M@DGAODMB@PathAppendW@"}
@@ -90,7 +90,7 @@
 {"/rva":2917408,"/size":0,"/vaddr":6445368352,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
 {"/rva":3074040,"/size":0,"/vaddr":6445524984,"@id":"??_C@_0P@GADEEJMI@WlanWfdStartGO@"}
 {"/rva":3092216,"/size":0,"/vaddr":6445543160,"@id":"??_C@_0P@JDDLNNIL@RegRestoreKeyW@"}
-{"/rva":3117776,"/size":0,"/vaddr":6445568720,"@id":"??_C@_19GAFKAMID@?$AAS?$AAy?$AAr?$AAn@"}
+{"/rva":3117792,"/size":0,"/vaddr":6445568736,"@id":"??_C@_19GAFKAMID@?$AAS?$AAy?$AAr?$AAn@"}
 {"/rva":1370304,"/size":16,"/vaddr":6443821248,"@id":"?CDPGetActivityStoreForStoreInfoAndUser@@YAJPEAPEAX_KPEAPEAPEAX@Z"}
 {"/rva":1143560,"/size":268,"/vaddr":6443594504,"@id":"?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z"}
 {"/rva":3329984,"/size":0,"/vaddr":6445780928,"@id":"?EncryptionCipher@?1??WarbirdUmGetEncryptionCipher@@9@4PAEA"}
@@ -101,10 +101,10 @@
 {"/rva":1489936,"/size":16,"/vaddr":6443940880,"@id":"?TpmSelfTest@@YAJPEAIPEAE@Z"}
 {"/rva":3329704,"/size":0,"/vaddr":6445780648,"@id":"?__hInner@?1???0StaticHandle@TestInProductionTelemetry@details@tip@@QEAA@XZ@4U_tlgProvider_t@@A"}
 {"/rva":601552,"/size":16,"/vaddr":6443052496,"@id":"?feclient_EfsClientGetEncryptedFileVersion@@YAKPEBGPEAK1@Z"}
-{"/rva":3342264,"/size":0,"/vaddr":6445793208,"@id":"?g_pfnFormatNtStatusMsg@details@wil@@3P6AXJPEAGK@ZEA"}
+{"/rva":3342232,"/size":0,"/vaddr":6445793176,"@id":"?g_pfnFormatNtStatusMsg@details@wil@@3P6AXJPEAGK@ZEA"}
 {"/procedure_size":29,"/rva":1445280,"/size":29,"/vaddr":6443896224,"@id":"ASN1BEREncExplicitTag"}
 {"/rva":459472,"/size":96,"/vaddr":6442910416,"@id":"BaseFiberStart"}
-{"/rva":3334112,"/size":0,"/vaddr":6445785056,"@id":"BaseRCNumber"}
+{"/rva":3334080,"/size":0,"/vaddr":6445785024,"@id":"BaseRCNumber"}
 {"/procedure_size":7,"/rva":582656,"/size":7,"/vaddr":6443033600,"@id":"BrRegisterBrokeredEvent"}
 {"/procedure_size":32,"/rva":1351408,"/size":32,"/vaddr":6443802352,"@id":"BuildSecurityDescriptorA"}
 {"/rva":240864,"/size":144,"/vaddr":6442691808,"@id":"CLOSE_LOCAL_HANDLE_INTERNAL"}

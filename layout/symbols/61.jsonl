@@ -3,7 +3,7 @@
 {"/rva":2656976,"/size":0,"/vaddr":6445107920,"@id":"??_C@_07COHKGJKF@wdi?4dll@"}
 {"/rva":2554320,"/size":0,"/vaddr":6445005264,"@id":"??_C@_08IAIFHHLE@PaintRgn@"}
 {"/rva":2947040,"/size":0,"/vaddr":6445397984,"@id":"??_C@_0BA@MGPMBJAE@RpcEpUnregister@"}
-{"/rva":3137544,"/size":0,"/vaddr":6445588488,"@id":"??_C@_0BA@PALMPMMJ@Type?5?$CFu?5size?5?$CFu@"}
+{"/rva":3137560,"/size":0,"/vaddr":6445588504,"@id":"??_C@_0BA@PALMPMMJ@Type?5?$CFu?5size?5?$CFu@"}
 {"/rva":2921568,"/size":0,"/vaddr":6445372512,"@id":"??_C@_0BB@EBECGLNG@PdhRemoveCounter@"}
 {"/rva":2471832,"/size":0,"/vaddr":6444922776,"@id":"??_C@_0BB@GBFDIBDB@DefineDosDeviceA@"}
 {"/rva":2485000,"/size":0,"/vaddr":6444935944,"@id":"??_C@_0BB@HNLGKALD@RoTransformError@"}
@@ -97,9 +97,9 @@
 {"/rva":3014768,"/size":0,"/vaddr":6445465712,"@id":"??_C@_0P@IDGNGOPJ@GetMenuStringW@"}
 {"/rva":2814816,"/size":0,"/vaddr":6445265760,"@id":"??_C@_0P@NCOLEONL@FveCloseHandle@"}
 {"/rva":2647464,"/size":0,"/vaddr":6445098408,"@id":"??_C@_13JOFGPIOO@?$AA?4@"}
-{"/rva":3122168,"/size":0,"/vaddr":6445573112,"@id":"??_C@_15DGKPOEJO@?$AAE?$AAE@"}
-{"/rva":3130016,"/size":0,"/vaddr":6445580960,"@id":"??_C@_1CK@IMJEPBII@?$AAS?$AAh?$AAa?$AAr?$AAe?$AAd?$AAL?$AAo?$AAc?$AAa?$AAl?$AAI?$AAs?$AAE?$AAn@"}
-{"/rva":3101184,"/size":0,"/vaddr":6445552128,"@id":"??_C@_1MK@JDPDBJPA@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
+{"/rva":3122184,"/size":0,"/vaddr":6445573128,"@id":"??_C@_15DGKPOEJO@?$AAE?$AAE@"}
+{"/rva":3130032,"/size":0,"/vaddr":6445580976,"@id":"??_C@_1CK@IMJEPBII@?$AAS?$AAh?$AAa?$AAr?$AAe?$AAd?$AAL?$AAo?$AAc?$AAa?$AAl?$AAI?$AAs?$AAE?$AAn@"}
+{"/rva":3101248,"/size":0,"/vaddr":6445552192,"@id":"??_C@_1MK@JDPDBJPA@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
 {"/rva":1372752,"/size":16,"/vaddr":6443823696,"@id":"?CLSIDFromStringByBitness@@YAJPEBGPEAU_GUID@@W4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
 {"/rva":632432,"/size":16,"/vaddr":6443083376,"@id":"?DsAddCloneDCW@@YAKPEAXPEBG1PEAPEAG2PEAK2@Z"}
 {"/rva":82424,"/size":0,"/vaddr":6442533368,"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z"}
@@ -166,7 +166,7 @@
 {"/procedure_size":4,"/rva":580832,"/size":4,"/vaddr":6443031776,"@id":"ScheduleSqmTasksInIdleThread"}
 {"/rva":1451568,"/size":0,"/vaddr":6443902512,"@id":"SebCreateCallBlockedNotificationEvent"}
 {"/procedure_size":4,"/rva":655376,"/size":4,"/vaddr":6443106320,"@id":"ShellAboutW"}
-{"/rva":3334488,"/size":0,"/vaddr":6445785432,"@id":"SingleHandler"}
+{"/rva":3334456,"/size":0,"/vaddr":6445785400,"@id":"SingleHandler"}
 {"/procedure_size":4,"/rva":587168,"/size":4,"/vaddr":6443038112,"@id":"SspiIsPromptingNeeded"}
 {"/procedure_size":368,"/rva":75680,"/size":368,"/vaddr":6442526624,"@id":"StateAtom::WriteSetting"}
 {"/procedure_size":633,"/rva":25768,"/size":633,"/vaddr":6442476712,"@id":"StateRepository::Cache::Entity::PackageExternalLocation_NoThrow::Open"}
@@ -185,8 +185,8 @@
 {"/procedure_size":7,"/rva":668128,"/size":7,"/vaddr":6443119072,"@id":"WsReadArray"}
 {"/procedure_size":7,"/rva":668272,"/size":7,"/vaddr":6443119216,"@id":"WsWriteMessageStart"}
 {"/procedure_size":7,"/rva":681792,"/size":7,"/vaddr":6443132736,"@id":"Wwan2SendDeviceServiceCommand"}
-{"/rva":3343836,"/size":0,"/vaddr":6445794780,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUmvgUkfyorhsvwUoryUwolzwvcgUlyquivUznwGEUmvgkxsOlyq@dloadnetext"}
-{"/rva":3342696,"/size":0,"/vaddr":6445793640,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmxlivUrlirmtoryUhixUlyquivUznwGEUkxOlyq@ioringimpl"}
+{"/rva":3343772,"/size":0,"/vaddr":6445794716,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUmvgUkfyorhsvwUoryUwolzwvcgUlyquivUznwGEUmvgkxsOlyq@dloadnetext"}
+{"/rva":3342632,"/size":0,"/vaddr":6445793576,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmxlivUrlirmtoryUhixUlyquivUznwGEUkxOlyq@ioringimpl"}
 {"/rva":3445216,"/size":0,"/vaddr":6445896160,"@id":"__imp_BaseRegDeleteKeyEx"}
 {"/rva":2362736,"/size":0,"/vaddr":6444813680,"@id":"__imp_NtOpenProcessTokenEx"}
 {"/rva":2360576,"/size":0,"/vaddr":6444811520,"@id":"__imp_RtlInitializeSid"}

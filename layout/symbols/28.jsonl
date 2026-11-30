@@ -83,8 +83,8 @@
 {"/rva":2451152,"/size":0,"/vaddr":6444902096,"@id":"??_C@_0P@KADFIJJA@SidKeyPath?5?$CFws@"}
 {"/rva":2856720,"/size":0,"/vaddr":6445307664,"@id":"??_C@_0P@NJCPFEDN@KsCreateClock2@"}
 {"/rva":2793816,"/size":0,"/vaddr":6445244760,"@id":"??_C@_0P@OKDFPJPP@SetGadgetOrder@"}
-{"/rva":3120608,"/size":0,"/vaddr":6445571552,"@id":"??_C@_15EHDNMINK@?$PP?$LM?$AAA@"}
-{"/rva":3120504,"/size":0,"/vaddr":6445571448,"@id":"??_C@_15OENAKEHI@?$PP?$LD?$PP?H@"}
+{"/rva":3120624,"/size":0,"/vaddr":6445571568,"@id":"??_C@_15EHDNMINK@?$PP?$LM?$AAA@"}
+{"/rva":3120520,"/size":0,"/vaddr":6445571464,"@id":"??_C@_15OENAKEHI@?$PP?$LD?$PP?H@"}
 {"/rva":2446608,"/size":0,"/vaddr":6444897552,"@id":"??_C@_1CI@LGLPIKNJ@?$AA?2?$AAN?$AAl?$AAs?$AA?2?$AAE?$AAx?$AAt?$AAe?$AAn?$AAd?$AAe?$AAd?$AAL?$AAo@"}
 {"/rva":2438848,"/size":0,"/vaddr":6444889792,"@id":"??_C@_1FC@OPBJDBKB@?$AAX?$AAb?$AAo?$AAx?$AA?4?$AAN?$AAe?$AAt?$AAw?$AAo?$AAr?$AAk?$AAT?$AAr?$AAo@"}
 {"/rva":2442960,"/size":0,"/vaddr":6444893904,"@id":"??_C@_1MO@MMLJPCND@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
@@ -96,7 +96,7 @@
 {"/rva":596288,"/size":0,"/vaddr":6443047232,"@id":"?UnregisterPermanentUrlRedirectionPolicyManager@@YAJXZ"}
 {"/rva":1238912,"/size":28,"/vaddr":6443689856,"@id":"?WasAlreadyReportedToTelemetry@AppxIntegrityCheck@ProcessCreationTraceProvider@@MEAA_NJ@Z"}
 {"/rva":728624,"/size":0,"/vaddr":6443179568,"@id":"?ext_ms_win_security_lsaauditrpc_l1_1_0_LsapGenAuditEvent@@YAJPEAXKPEAU_AUDIT_PARAMS@@0@Z"}
-{"/rva":3339588,"/size":0,"/vaddr":6445790532,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":3339556,"/size":0,"/vaddr":6445790500,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/rva":1282944,"/size":388,"/vaddr":6443733888,"@id":"?wUUIDFromString@@YAHPEBGPEAU_GUID@@@Z"}
 {"/procedure_size":29,"/rva":1445136,"/size":29,"/vaddr":6443896080,"@id":"ASN1DEREncChar32String"}
 {"/procedure_size":29,"/rva":1351168,"/size":29,"/vaddr":6443802112,"@id":"AuditQuerySystemPolicy"}
@@ -311,4 +311,4 @@
 {"/rva":603408,"/size":16,"/vaddr":6443054352,"@id":"sqlite3_malloc64"}
 {"/rva":674976,"/size":16,"/vaddr":6443125920,"@id":"sqlite3_mutex_alloc"}
 {"/procedure_size":4,"/rva":672992,"/size":4,"/vaddr":6443123936,"@id":"winmmbaseSetWOWHandle"}
-{"/rva":3226000,"/size":0,"/vaddr":6445676944,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3225984,"/size":0,"/vaddr":6445676928,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLN"}

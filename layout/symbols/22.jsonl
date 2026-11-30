@@ -88,11 +88,11 @@
 {"/rva":2850256,"/size":0,"/vaddr":6445301200,"@id":"??_C@_0O@BFGMLFBB@IcmpSendEcho2@"}
 {"/rva":3042288,"/size":0,"/vaddr":6445493232,"@id":"??_C@_0P@GJDCDINF@EvtOpenSession@"}
 {"/rva":2964856,"/size":0,"/vaddr":6445415800,"@id":"??_C@_0P@LNGNLCKE@EncryptMessage@"}
-{"/rva":3123216,"/size":0,"/vaddr":6445574160,"@id":"??_C@_15BAJBNJMK@?$PP?K?$AAE@"}
-{"/rva":3123744,"/size":0,"/vaddr":6445574688,"@id":"??_C@_15BKFNCIA@?$AA?$EA?$AAP@"}
-{"/rva":3121808,"/size":0,"/vaddr":6445572752,"@id":"??_C@_15FEJMBLAH@?$AA?4?$AAE@"}
+{"/rva":3123232,"/size":0,"/vaddr":6445574176,"@id":"??_C@_15BAJBNJMK@?$PP?K?$AAE@"}
+{"/rva":3123760,"/size":0,"/vaddr":6445574704,"@id":"??_C@_15BKFNCIA@?$AA?$EA?$AAP@"}
+{"/rva":3121824,"/size":0,"/vaddr":6445572768,"@id":"??_C@_15FEJMBLAH@?$AA?4?$AAE@"}
 {"/rva":3090408,"/size":0,"/vaddr":6445541352,"@id":"??_C@_17DDHKMLLK@?$AAT?$AAM?$AAP@"}
-{"/rva":3141144,"/size":0,"/vaddr":6445592088,"@id":"??_C@_1CG@DACCJGNH@?$AAA?$AAp?$AAp?$AAU?$AAr?$AAi?$AAH?$AAa?$AAn?$AAd?$AAl?$AAe?$AAr?$AAG?$AAr@"}
+{"/rva":3141160,"/size":0,"/vaddr":6445592104,"@id":"??_C@_1CG@DACCJGNH@?$AAA?$AAp?$AAp?$AAU?$AAr?$AAi?$AAH?$AAa?$AAn?$AAd?$AAl?$AAe?$AAr?$AAG?$AAr@"}
 {"/rva":2652192,"/size":0,"/vaddr":6445103136,"@id":"??_C@_1FC@HFMDPOKM@?$AAR?$AAo?$AAu?$AAt?$AAi?$AAn?$AAe?$AA?5?$AAf?$AAo?$AAr?$AA?5?$AAd?$AAo?$AAw@"}
 {"/rva":193912,"/size":0,"/vaddr":6442644856,"@id":"?BuildPath@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/rva":1370000,"/size":0,"/vaddr":6443820944,"@id":"?CDPCreateCrossPlatformAppIdFromAppId@@YAJPEAPEAXPEAPEAPEAX@Z"}
@@ -104,10 +104,10 @@
 {"/rva":576304,"/size":0,"/vaddr":6443027248,"@id":"?ReleaseIESqmMutex@@YAXPEAX@Z"}
 {"/rva":1207444,"/size":228,"/vaddr":6443658388,"@id":"?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z"}
 {"/rva":1129792,"/size":100,"/vaddr":6443580736,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KQEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/rva":3342481,"/size":0,"/vaddr":6445793425,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
+{"/rva":3342417,"/size":0,"/vaddr":6445793361,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
 {"/rva":580832,"/size":0,"/vaddr":6443031776,"@id":"AllowAllScalingPlateaus"}
-{"/rva":3116960,"/size":0,"/vaddr":6445567904,"@id":"AppModelPackageStatusUpdateForUserFailed"}
-{"/rva":3116640,"/size":0,"/vaddr":6445567584,"@id":"AppModelRuntimeDMRUnknownSectionFound"}
+{"/rva":3116976,"/size":0,"/vaddr":6445567920,"@id":"AppModelPackageStatusUpdateForUserFailed"}
+{"/rva":3116656,"/size":0,"/vaddr":6445567600,"@id":"AppModelRuntimeDMRUnknownSectionFound"}
 {"/procedure_size":7,"/rva":1476128,"/size":7,"/vaddr":6443927072,"@id":"AssocGetDetailsOfPropKey"}
 {"/rva":345540,"/size":20,"/vaddr":6442796484,"@id":"BaseRegReleaseKeySemantics"}
 {"/rva":20840,"/size":608,"/vaddr":6442471784,"@id":"BasepCreateTokenFromLowboxToken"}
@@ -197,7 +197,7 @@
 {"/procedure_size":7,"/rva":678272,"/size":7,"/vaddr":6443129216,"@id":"WlanLowPrivSetInterface"}
 {"/procedure_size":7,"/rva":667056,"/size":7,"/vaddr":6443118000,"@id":"WsCreateServiceProxy"}
 {"/procedure_size":7,"/rva":682096,"/size":7,"/vaddr":6443133040,"@id":"WwanSetProfileMetaData"}
-{"/rva":3114559,"/size":0,"/vaddr":6445565503,"@id":"_TraceLoggingMetadataEnd"}
+{"/rva":3114575,"/size":0,"/vaddr":6445565519,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":2363984,"/size":0,"/vaddr":6444814928,"@id":"__imp_LdrAddLoadAsDataTable"}
 {"/rva":727674,"/size":142,"/vaddr":6443178618,"@id":"__imp_load_GetNamedSecurityInfoW"}
 {"/procedure_size":45,"/rva":769117,"/size":45,"/vaddr":6443220061,"@id":"`WerpRegisterMemoryBlockInternal'::`1'::fin$0"}
@@ -330,4 +330,4 @@
 {"/procedure_size":7,"/rva":672480,"/size":7,"/vaddr":6443123424,"@id":"midiOutShortMsg"}
 {"/procedure_size":7,"/rva":1371216,"/size":7,"/vaddr":6443822160,"@id":"myCryptBinaryToString"}
 {"/rva":675088,"/size":16,"/vaddr":6443126032,"@id":"sqlite3_overload_function"}
-{"/rva":3226936,"/size":0,"/vaddr":6445677880,"@id":"ext-ms-win-kernel32-quirks-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3226920,"/size":0,"/vaddr":6445677864,"@id":"ext-ms-win-kernel32-quirks-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -58,7 +58,7 @@
 {"/rva":2571744,"/size":0,"/vaddr":6445022688,"@id":"??_C@_0BP@GPENALCP@HcsCreateEmptyRuntimeStateFile@"}
 {"/rva":2499192,"/size":0,"/vaddr":6444950136,"@id":"??_C@_0BP@HPILPIDI@RegisterWaitUntilOOBECompleted@"}
 {"/rva":2473096,"/size":0,"/vaddr":6444924040,"@id":"??_C@_0BP@OPIHIMOM@BuildIoRingRegisterFileHandles@"}
-{"/rva":3129440,"/size":0,"/vaddr":6445580384,"@id":"??_C@_0CA@PHKCHFPM@WriteSetting?5?$CFws?5type?5?$CFu?5len?5?$CFu@"}
+{"/rva":3129456,"/size":0,"/vaddr":6445580400,"@id":"??_C@_0CA@PHKCHFPM@WriteSetting?5?$CFws?5type?5?$CFu?5len?5?$CFu@"}
 {"/rva":2786360,"/size":0,"/vaddr":6445237304,"@id":"??_C@_0CB@CLCPEBCO@DnsConnectionDeletePolicyEntrie@"}
 {"/rva":2815200,"/size":0,"/vaddr":6445266144,"@id":"??_C@_0CC@NAAKJLON@SdCardDecryptAndDisableAutoUnlo@"}
 {"/rva":2667216,"/size":0,"/vaddr":6445118160,"@id":"??_C@_0CC@NOGEGIAA@ext?9ms?9win?9shell?9aclui?9l1?91?90?4d@"}
@@ -83,7 +83,7 @@
 {"/rva":2767616,"/size":0,"/vaddr":6445218560,"@id":"??_C@_0P@CICBGLGA@SymGetTypeInfo@"}
 {"/rva":2948712,"/size":0,"/vaddr":6445399656,"@id":"??_C@_0P@FCMGKDAC@NdrClientCall3@"}
 {"/rva":3016768,"/size":0,"/vaddr":6445467712,"@id":"??_C@_0P@JFJGAFHL@EmptyClipboard@"}
-{"/rva":3119988,"/size":0,"/vaddr":6445570932,"@id":"??_C@_15OOHLKIDD@?$PP?Y?$PP?Y@"}
+{"/rva":3120004,"/size":0,"/vaddr":6445570948,"@id":"??_C@_15OOHLKIDD@?$PP?Y?$PP?Y@"}
 {"/rva":2449184,"/size":0,"/vaddr":6444900128,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":583312,"/size":32,"/vaddr":6443034256,"@id":"?CDPCreateUuid@@YA?AU_GUID@@XZ"}
 {"/rva":634736,"/size":0,"/vaddr":6443085680,"@id":"?CStdAsyncStubBuffer_AddRef@@YAKPEAUIRpcStubBuffer@@@Z"}
@@ -95,7 +95,7 @@
 {"/rva":1236144,"/size":32,"/vaddr":6443687088,"@id":"?__move@?$__func@V<lambda_7c31f4b771a944a04be3eb69c7761320>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z"}
 {"/rva":728752,"/size":0,"/vaddr":6443179696,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserUnmarshal@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
 {"/rva":728624,"/size":0,"/vaddr":6443179568,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAdtOpenLog@@YAJPEAX@Z"}
-{"/rva":3342576,"/size":0,"/vaddr":6445793520,"@id":"?g_wil_details_pfnFeatureLoggingHook@@3P6AXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@ZEA"}
+{"/rva":3342512,"/size":0,"/vaddr":6445793456,"@id":"?g_wil_details_pfnFeatureLoggingHook@@3P6AXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@ZEA"}
 {"/rva":2448936,"/size":0,"/vaddr":6444899880,"@id":"APPMODELSTATE_LOAD_APPHIVE_START"}
 {"/procedure_size":4,"/rva":671408,"/size":4,"/vaddr":6443122352,"@id":"AppCacheFreeDownloadList"}
 {"/rva":1297104,"/size":488,"/vaddr":6443748048,"@id":"BasepCreateBnoIsolationObjectDirectories"}
@@ -164,8 +164,8 @@
 {"/procedure_size":7,"/rva":665984,"/size":7,"/vaddr":6443116928,"@id":"WebCreateStaticResolverCacheEntry"}
 {"/procedure_size":7,"/rva":1517680,"/size":7,"/vaddr":6443968624,"@id":"WebSocketBeginServerHandshake"}
 {"/procedure_size":7,"/rva":668624,"/size":7,"/vaddr":6443119568,"@id":"WsSendMessage"}
-{"/rva":3225232,"/size":0,"/vaddr":6445676176,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}
-{"/rva":3299052,"/size":0,"/vaddr":6445749996,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":3225216,"/size":0,"/vaddr":6445676160,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}
+{"/rva":3299036,"/size":0,"/vaddr":6445749980,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":3333512,"/size":0,"/vaddr":6445784456,"@id":"__hmod__ext_ms_win_winrt_device_access_l1_1_0_dll"}
 {"/rva":3446288,"/size":0,"/vaddr":6445897232,"@id":"__imp_BasepReleaseSxsCreateProcessUtilityStruct"}
 {"/rva":3446472,"/size":0,"/vaddr":6445897416,"@id":"__imp_ResourceManagerQueueIsResourceReference"}
@@ -286,4 +286,4 @@
 {"/procedure_size":7,"/rva":672592,"/size":7,"/vaddr":6443123536,"@id":"mixerMessage"}
 {"/procedure_size":7,"/rva":672768,"/size":7,"/vaddr":6443123712,"@id":"timeBeginPeriod"}
 {"/procedure_size":4,"/rva":586640,"/size":4,"/vaddr":6443037584,"@id":"timeGetTime"}
-{"/rva":3235680,"/size":0,"/vaddr":6445686624,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-4_NULL_THUNK_DATA_DLB"}
+{"/rva":3235664,"/size":0,"/vaddr":6445686608,"@id":"ext-ms-onecore-appmodel-staterepository-internal-l1-1-4_NULL_THUNK_DATA_DLB"}

@@ -52,7 +52,7 @@
 {"/rva":2474344,"/size":0,"/vaddr":6444925288,"@id":"??_C@_0BO@MKJHBBMD@GetMaximumProcessorGroupCount@"}
 {"/rva":2864240,"/size":0,"/vaddr":6445315184,"@id":"??_C@_0BP@PEJLFGDN@MFCreateStandardQualityManager@"}
 {"/rva":2572368,"/size":0,"/vaddr":6445023312,"@id":"??_C@_0CA@FMADKFPE@HcsOpenComputeSystemInNamespace@"}
-{"/rva":3136288,"/size":0,"/vaddr":6445587232,"@id":"??_C@_0CB@MFPCOEFJ@FixUnstructuredRoamingTimestamp@"}
+{"/rva":3136304,"/size":0,"/vaddr":6445587248,"@id":"??_C@_0CB@MFPCOEFJ@FixUnstructuredRoamingTimestamp@"}
 {"/rva":2678864,"/size":0,"/vaddr":6445129808,"@id":"??_C@_0CC@DINJKKCB@ext?9ms?9win?9ntuser?9misc?9l1?93?90?4d@"}
 {"/rva":2524632,"/size":0,"/vaddr":6444975576,"@id":"??_C@_0CC@DPMANOPI@StartDeploymentOperationForResu@"}
 {"/rva":2513568,"/size":0,"/vaddr":6444964512,"@id":"??_C@_0CC@KFLDELEL@MFIsLegacySystemOSSubtitleEnabl@"}
@@ -66,7 +66,7 @@
 {"/rva":2897216,"/size":0,"/vaddr":6445348160,"@id":"??_C@_0CO@OOFCIAFJ@GetInteractionConfigurationInte@"}
 {"/rva":2673280,"/size":0,"/vaddr":6445124224,"@id":"??_C@_0DB@HAOFBLGD@ext?9ms?9win?9rtcore?9minuser?9priva@"}
 {"/rva":2502576,"/size":0,"/vaddr":6444953520,"@id":"??_C@_0DD@KJLPDPAM@CreatePrivateObjectSecurityWith@"}
-{"/rva":3138896,"/size":0,"/vaddr":6445589840,"@id":"??_C@_0DI@MFLIJCDI@onecore?2base?2appmodel?2runtime?2s@"}
+{"/rva":3138912,"/size":0,"/vaddr":6445589856,"@id":"??_C@_0DI@MFLIJCDI@onecore?2base?2appmodel?2runtime?2s@"}
 {"/rva":2589480,"/size":0,"/vaddr":6445040424,"@id":"??_C@_0L@DDOMMEDH@SQLBindCol@"}
 {"/rva":2506952,"/size":0,"/vaddr":6444957896,"@id":"??_C@_0O@JFPMKFMB@IUnknown_Exec@"}
 {"/rva":2882824,"/size":0,"/vaddr":6445333768,"@id":"??_C@_0O@KCJMJHBN@ASN1BEREncU32@"}
@@ -74,9 +74,9 @@
 {"/rva":3033064,"/size":0,"/vaddr":6445484008,"@id":"??_C@_0O@MNGLDKPN@WdsInitialize@"}
 {"/rva":2609952,"/size":0,"/vaddr":6445060896,"@id":"??_C@_0P@BNJIDCG@DSA_DeleteItem@"}
 {"/rva":2851304,"/size":0,"/vaddr":6445302248,"@id":"??_C@_0P@OAADFEF@GetIpPathEntry@"}
-{"/rva":3120144,"/size":0,"/vaddr":6445571088,"@id":"??_C@_15BHDKEPNL@?$PP?$JC?$PP?$LH@"}
-{"/rva":3115904,"/size":0,"/vaddr":6445566848,"@id":"??_C@_17GHIEKAJH@?$AA?3?$AA7?$AA0@"}
-{"/rva":3117648,"/size":0,"/vaddr":6445568592,"@id":"??_C@_19JHANJKKO@?$AAP?$AAh?$AAl?$AAv@"}
+{"/rva":3120160,"/size":0,"/vaddr":6445571104,"@id":"??_C@_15BHDKEPNL@?$PP?$JC?$PP?$LH@"}
+{"/rva":3115920,"/size":0,"/vaddr":6445566864,"@id":"??_C@_17GHIEKAJH@?$AA?3?$AA7?$AA0@"}
+{"/rva":3117664,"/size":0,"/vaddr":6445568608,"@id":"??_C@_19JHANJKKO@?$AAP?$AAh?$AAl?$AAv@"}
 {"/rva":2654432,"/size":0,"/vaddr":6445105376,"@id":"??_C@_1FM@DIPEGDAG@?$AAS?$AAw?$AAi?$AAt?$AAc?$AAh?$AAe?$AAd?$AAC?$AAl?$AAo?$AAs?$AAe?$AAH?$AAa@"}
 {"/rva":62104,"/size":0,"/vaddr":6442513048,"@id":"?AppendString@StringBuilder@Common@@QEAAJPEBG@Z"}
 {"/rva":1370160,"/size":16,"/vaddr":6443821104,"@id":"?CDPCreateMessagingHostInternal@@YAJPEAPEAX0PEBDPEAPEAPEAX@Z"}
@@ -85,7 +85,7 @@
 {"/rva":340360,"/size":432,"/vaddr":6442791304,"@id":"?MergeCachedResults@details@tip@@YAXAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@AEBV?$map@UAggregateReportId@details@tip@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip@@UAggregateReportData@23@@std@@@details_abi@3@@4@@Z"}
 {"/rva":475044,"/size":60,"/vaddr":6442925988,"@id":"?RtlAcquireSRWLockExclusive@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_SRWLOCK@@@Z"}
 {"/rva":1490160,"/size":16,"/vaddr":6443941104,"@id":"?TpmRetrieveHealthCertOrReschedule@@YAJPEAGHH@Z"}
-{"/rva":3108581,"/size":0,"/vaddr":6445559525,"@id":"?_tlgEvent@?BN@??NotifyFailure@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?BN@??123@UEAA_N0@Z@B"}
+{"/rva":3108508,"/size":0,"/vaddr":6445559452,"@id":"?_tlgEvent@?BN@??NotifyFailure@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?BN@??123@UEAA_N0@Z@B"}
 {"/rva":485472,"/size":80,"/vaddr":6442936416,"@id":"AddDllDirectory"}
 {"/procedure_size":4,"/rva":583392,"/size":4,"/vaddr":6443034336,"@id":"CACountCAs"}
 {"/procedure_size":7,"/rva":641632,"/size":7,"/vaddr":6443092576,"@id":"CStdStubBuffer_AddRef"}
