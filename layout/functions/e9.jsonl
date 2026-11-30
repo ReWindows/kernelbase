@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":539536,"/size":12,"@id":"BuildUniqueLinkName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536992,"/size":4,"@id":"CMP_WaitNoPendingInstallEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435472,"/size":112,"@id":"CreateEventExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1037520,"/size":96,"@id":"FindFirstChangeNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1037200,"/size":96,"@id":"FindFirstChangeNotificationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319568,"/size":48,"@id":"GetCurrentPackageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361328,"/size":212,"@id":"GetQueuedCompletionStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402960,"/size":32,"@id":"GetSystemTimeAsFileTime"}

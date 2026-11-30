@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":108352,"/size":71,"@id":"?OpenIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177648,"/size":288,"@id":"BaseRegGetUserPrefixLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528880,"/size":336,"@id":"CopyFile2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1016160,"/size":224,"@id":"GetCommMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":884048,"/size":144,"@id":"PsmEqualPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589702,"/size":79,"@id":"`WerpInitPEBStore'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1015840,"/size":224,"@id":"GetCommMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":883760,"/size":144,"@id":"PsmEqualPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589414,"/size":79,"@id":"`WerpInitPEBStore'::`1'::fin$0"}
