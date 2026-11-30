@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":224164,"/size":156,"@id":"<lambda_83c76146503175b327757991ee228453>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1459552,"/size":596,"@id":"??$ReportTestResult@$02$07@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1492252,"/size":1676,"@id":"??$ReportTestResult@$04$0CAAAAAAAAAAM@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1459632,"/size":596,"@id":"??$ReportTestResult@$02$07@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1492332,"/size":1676,"@id":"??$ReportTestResult@$04$0CAAAAAAAAAAM@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1192528,"/size":108,"@id":"??R?$__func@V<lambda_1>@?3??RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@34@@Z@$$A6A_NPEAX131I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16956,"/size":132,"@id":"?CompareExtW@@YAHPEBG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516980,"/size":448,"@id":"?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z"}
@@ -8,9 +8,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":270528,"/size":728,"@id":"?PackageIdFullFromFullNameInternal@ReservedForLocalUse@@YAJPEBGPEAIPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456796,"/size":48,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425548,"/size":952,"@id":"ClassKeyCountSubKeys"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1425408,"/size":16,"@id":"GetConsoleAliasExesLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1425488,"/size":16,"@id":"GetConsoleAliasExesLengthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1078272,"/size":16,"@id":"GetEightBitStringToUnicodeStringRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1629504,"/size":32,"@id":"InstantiateComponentFromPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1629568,"/size":32,"@id":"InstantiateComponentFromPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1258368,"/size":48,"@id":"IsCharCntrlW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622352,"/size":168,"@id":"PerfStartProviderEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673952,"/size":912,"@id":"RegCreateKeyExInternalA"}
@@ -23,5 +23,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1234798,"/size":139,"@id":"__imp_load_RemoteRegQueryInfoKeyWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1237368,"/size":18,"@id":"__imp_load_ResourceManagerQueueIsResourceReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1248336,"/size":139,"@id":"__imp_load_SRUpdatePackageStatusForUserSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1650259,"/size":32,"@id":"`WerpValidatePebHeader'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650323,"/size":32,"@id":"`WerpValidatePebHeader'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186896,"/size":32,"@id":"atexit"}

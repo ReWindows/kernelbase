@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1316256,"/size":96,"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1045448,"/size":60,"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122784,"/size":1552,"@id":"BaseDllFormatMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1629120,"/size":32,"@id":"CheckMemoryGates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1629184,"/size":32,"@id":"CheckMemoryGates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693852,"/size":348,"@id":"ClosePredefinedHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633856,"/size":19,"@id":"CoCreateUserBroker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633920,"/size":19,"@id":"CoCreateUserBroker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":877392,"/size":560,"@id":"GetModuleFileNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654636,"/size":276,"@id":"TZItoRTL_TZI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1663445,"/size":27,"@id":"WerpSetMaxProcessHoldMilliseconds$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1663509,"/size":27,"@id":"WerpSetMaxProcessHoldMilliseconds$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1238000,"/size":18,"@id":"__imp_load_FreeGPOListInternalAWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443548,"/size":100,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}

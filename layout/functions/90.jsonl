@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1319316,"/size":175,"@id":"<lambda_e8875fec378b88216aa81e8b13f5dfd4>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1455228,"/size":264,"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAN@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1455308,"/size":264,"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAN@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516296,"/size":684,"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245712,"/size":244,"@id":"?CheckBuiltInAccountUser@@YAJAEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1398492,"/size":236,"@id":"?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1398572,"/size":236,"@id":"?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219052,"/size":92,"@id":"?GetSecureSystemAppDataFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1113100,"/size":100,"@id":"?IgnoreProtectedAppProcess@@YAHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247052,"/size":260,"@id":"?LoadDependencyMiniRepository@Globals@ARI@@SAJPEAU_HEADER@DependencyMiniRepository@2@PEBGPEAVProcessPackageGraphEntry@2@@Z"}
@@ -15,10 +15,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":961200,"/size":80,"@id":"GetPersistedRegistryLocationW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340896,"/size":256,"@id":"GetUserDefaultGeoName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52240,"/size":80,"@id":"InitOnceBeginInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1661446,"/size":36,"@id":"LocalSize$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635600,"/size":25,"@id":"LsaIExtractTargetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1638528,"/size":19,"@id":"PropVariantChangeType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1661510,"/size":36,"@id":"LocalSize$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635664,"/size":25,"@id":"LsaIExtractTargetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1638592,"/size":19,"@id":"PropVariantChangeType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":774464,"/size":144,"@id":"SetThreadPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1382720,"/size":128,"@id":"VerifyPackageFullNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1382800,"/size":128,"@id":"VerifyPackageFullNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1108480,"/size":440,"@id":"VerpQueryValue16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1397880,"/size":52,"@id":"`anonymous namespace'::Remover::Report"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1397960,"/size":52,"@id":"`anonymous namespace'::Remover::Report"}

@@ -4,16 +4,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1322412,"/size":120,"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473736,"/size":456,"@id":"BasepOpenShadowGlobalDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1187696,"/size":656,"@id":"FeatureTuningInitializeGlobals"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1566128,"/size":48,"@id":"Feature_TestReadyFlag__private_IsEnabledNoReportingNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1566208,"/size":48,"@id":"Feature_TestReadyFlag__private_IsEnabledNoReportingNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1096480,"/size":16,"@id":"GetOEMCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1375680,"/size":272,"@id":"GetPackageDependencyInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1209964,"/size":92,"@id":"GetPtrCalDataByEra"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1135904,"/size":208,"@id":"PathCreateFromUrlAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1427280,"/size":64,"@id":"ReadConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1427360,"/size":64,"@id":"ReadConsoleOutputAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1321168,"/size":192,"@id":"RegisterStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1101312,"/size":112,"@id":"StrChrNIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1268032,"/size":272,"@id":"UrlIsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1644432,"/size":19,"@id":"WdiGetQueuedResolutionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1644496,"/size":19,"@id":"WdiGetQueuedResolutionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1261088,"/size":96,"@id":"`anonymous namespace'::ShouldBrokerFromAppApi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450052,"/size":128,"@id":"wil_details_NtQueryWnfStateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1543840,"/size":12,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_3>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::__clone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1543920,"/size":12,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_3>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::__clone"}

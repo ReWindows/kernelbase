@@ -4,16 +4,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":119648,"/size":592,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552824,"/size":24,"@id":"?CloseHandleHelper@Common@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457520,"/size":176,"@id":"?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631200,"/size":29,"@id":"AddGadgetMessageHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631264,"/size":29,"@id":"AddGadgetMessageHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1142304,"/size":64,"@id":"GetPackageFamilyNameFromFilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1059232,"/size":160,"@id":"GetSystemTimeAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1084940,"/size":68,"@id":"McGenEventUnregister_EventUnregister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1309616,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163600,"/size":124,"@id":"StrCmpNA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1000848,"/size":352,"@id":"StrToInt64ExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1628304,"/size":24,"@id":"SystemFunction030"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1664080,"/size":29,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645024,"/size":11,"@id":"WinBioGetDomainLogonSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1628368,"/size":24,"@id":"SystemFunction030"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1664144,"/size":29,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645088,"/size":11,"@id":"WinBioGetDomainLogonSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1006976,"/size":1044,"@id":"_PrivCopyOffloadCapable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1720336,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1397344,"/size":479,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1397424,"/size":479,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}

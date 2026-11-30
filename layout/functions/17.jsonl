@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1504888,"/size":160,"@id":"??$_Construct_n@$$V@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1386624,"/size":228,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GetPackagePathNoMutableDirectoryNotAnError@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1504968,"/size":160,"@id":"??$_Construct_n@$$V@?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1386704,"/size":228,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GetPackagePathNoMutableDirectoryNotAnError@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458356,"/size":92,"@id":"?GetShared@?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAPEAVFeatureStateData@23@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1186160,"/size":100,"@id":"?_Change_array@?$vector@EV?$allocator@E@std@@@std@@AEAAXQEAE_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1367548,"/size":84,"@id":"?ensure_data@?$tip_test@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@AEBAAEAV?$com_ptr_t@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ"}
@@ -8,11 +8,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1049616,"/size":36,"@id":"ClosePackageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":800448,"/size":288,"@id":"ConsoleCallServer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607732,"/size":2812,"@id":"EnumResourceLanguagesInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1628848,"/size":32,"@id":"GetAppImport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1628912,"/size":32,"@id":"GetAppImport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1255296,"/size":192,"@id":"GetApplicationRecoveryCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69568,"/size":848,"@id":"GetMBNoDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":939424,"/size":368,"@id":"LocalOpenUsers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1640032,"/size":16,"@id":"PathBuildRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1640096,"/size":16,"@id":"PathBuildRootA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633616,"/size":112,"@id":"PcwEnumerateInstances"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1139440,"/size":96,"@id":"QuirkIsEnabledForProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1313264,"/size":1888,"@id":"RegQueryMultipleValuesA"}

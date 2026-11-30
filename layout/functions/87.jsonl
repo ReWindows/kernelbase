@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1330792,"/size":299,"@id":"<lambda_c25f74bec558ad737b6334da9110c5ca>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1477104,"/size":1676,"@id":"??$ReportTestResult@$02$0EAAAAAAAAAAE@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1477184,"/size":1676,"@id":"??$ReportTestResult@$02$0EAAAAAAAAAAE@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1003352,"/size":45,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1268680,"/size":128,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1194812,"/size":228,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_FTConfigurationAllowed@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
@@ -11,23 +11,23 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1218252,"/size":80,"@id":"?clear@?$vector_nothrow@E@fc@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1369184,"/size":264,"@id":"?finishNode@output_archive@tson@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534436,"/size":84,"@id":"?reset@?$shared_object@V?$ActivityData@VProcessCreationTraceProvider@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VProcessCreationTraceProvider@@$0A@$0A@$04$0DAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1560228,"/size":60,"@id":"?zInternalStop@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1560308,"/size":60,"@id":"?zInternalStop@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":651292,"/size":644,"@id":"AddTimeZoneRules"}
 {"/cfg_edges":[],"/instructions":[],"/rva":953364,"/size":124,"@id":"BasepAdjustApplicationPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631600,"/size":7,"@id":"BriCreateBrokeredEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631664,"/size":7,"@id":"BriCreateBrokeredEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":770528,"/size":160,"@id":"CharNextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668736,"/size":64,"@id":"CleanupSortVersionDllTableEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":998448,"/size":336,"@id":"GetConsoleMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1428592,"/size":128,"@id":"GetNumberOfConsoleMouseButtons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1428672,"/size":128,"@id":"GetNumberOfConsoleMouseButtons"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1139536,"/size":80,"@id":"GetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":959760,"/size":64,"@id":"IsValidSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1147488,"/size":20,"@id":"LocalOpenPerformanceNlsText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635632,"/size":32,"@id":"LsaIFilterInboundNamespace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635696,"/size":32,"@id":"LsaIFilterInboundNamespace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667136,"/size":1600,"@id":"MakeSortHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":700752,"/size":352,"@id":"MapViewOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335336,"/size":232,"@id":"NlsEnumUnicodeToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1051536,"/size":128,"@id":"PathGetCharTypeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690944,"/size":64,"@id":"SwitchToThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":937136,"/size":84,"@id":"WilFailureWatcherSubscribe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1427616,"/size":32,"@id":"WriteConsoleInputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1427696,"/size":32,"@id":"WriteConsoleInputW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1209412,"/size":112,"@id":"`anonymous namespace'::CallUnbrokered<`CreateFile2FromAppW'::`2'::<lambda_1> >"}

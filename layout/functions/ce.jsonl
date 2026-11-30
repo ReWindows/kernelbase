@@ -1,17 +1,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1176496,"/size":184,"@id":"??$_Med3_unchecked@PEAUAggregateReport@tip2@@U?$less@X@std@@@std@@YAXPEAUAggregateReport@tip2@@00U?$less@X@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524204,"/size":40,"@id":"??_GCryptoProvider@Common@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1190432,"/size":36,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1401400,"/size":64,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1401480,"/size":64,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1273696,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1541912,"/size":276,"@id":"?WriteBool@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1541992,"/size":276,"@id":"?WriteBool@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_N_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1366812,"/size":48,"@id":"?close@?$test_data_control@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555388,"/size":92,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_RTL_SRWLOCK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1108416,"/size":64,"@id":"AddMandatoryAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":848800,"/size":384,"@id":"CreateWaitableTimerExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1610292,"/size":52,"@id":"Feature_AllowDisableProcessTreeBreakawayFlagForWin32alacarte__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1610344,"/size":20,"@id":"Feature_AllowDisableProcessTreeBreakawayFlagForWin32alacarte__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1610356,"/size":52,"@id":"Feature_AllowDisableProcessTreeBreakawayFlagForWin32alacarte__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1610408,"/size":20,"@id":"Feature_AllowDisableProcessTreeBreakawayFlagForWin32alacarte__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":972704,"/size":48,"@id":"GetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645424,"/size":32,"@id":"InstallPrinterDriverFromPackageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645488,"/size":32,"@id":"InstallPrinterDriverFromPackageW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1017884,"/size":728,"@id":"ReadSettingsCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645552,"/size":768,"@id":"TzSpecificLocalTimeToSystemTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1535568,"/size":15,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1535648,"/size":15,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_4>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::operator()"}

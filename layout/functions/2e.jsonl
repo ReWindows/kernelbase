@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":995028,"/size":108,"@id":"??$ReportFailure_Win32@$00@details@wil@@YAJPEAXIPEBD110K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1504408,"/size":84,"@id":"??$_Allocate_manually_vector_aligned@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1504488,"/size":84,"@id":"??$_Allocate_manually_vector_aligned@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1215808,"/size":228,"@id":"??$recover_vector@PEAUTestData@details@tip2@@@details@tip2@@YA_NQEAXPEBXAEAV?$vector_nothrow@PEAUTestData@details@tip2@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1398060,"/size":216,"@id":"?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1398140,"/size":216,"@id":"?AppendNameToDirPath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1220972,"/size":100,"@id":"?MkBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388540,"/size":36,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1279876,"/size":40,"@id":"?_Uninit@?$vector@IV?$allocator@I@utl@@@utl@@AEAAXXZ"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1234937,"/size":18,"@id":"__imp_load_RemoteRegQueryMultipleValues2Wrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1240478,"/size":139,"@id":"__imp_load_SRCacheManager_Close"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1237229,"/size":139,"@id":"__imp_load_ZombifyActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1647371,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1647435,"/size":12,"@id":"memcmp"}
