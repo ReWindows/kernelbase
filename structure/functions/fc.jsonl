@@ -69,4 +69,3 @@
 {"@id":"myVariantCopy","symbol_ids":["myVariantCopy","myVariantCopyInd"]}
 {"@id":"sqlite3_vfs_register","symbol_ids":["sqlite3_vfs_register"]}
 {"@id":"usearch_close","symbol_ids":["usearch_close"]}
-{"@id":"wil_details_FeatureStateCache_GetCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_GetCachedFeatureEnabledState"]}

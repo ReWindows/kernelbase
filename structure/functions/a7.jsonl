@@ -31,7 +31,6 @@
 {"@id":"DirRemoveEntry","symbol_ids":["DirRemoveEntry"]}
 {"@id":"DpQueryUserProtectorDescriptorInfo","symbol_ids":["DpQueryUserProtectorDescriptorInfo"]}
 {"@id":"FWIndicatePortInUse_Helper","symbol_ids":["FWIndicatePortInUse_Helper"]}
-{"@id":"Feature_Servicing_GetPhysicallyInstalledSystemMemoryRegistryWorkaround_37586135__private_IsEnabled","symbol_ids":["Feature_Servicing_GetPhysicallyInstalledSystemMemoryRegistryWorkaround_37586135__private_IsEnabled"]}
 {"@id":"FwAuthSuiteEmpty","symbol_ids":["FwAuthSuiteEmpty"]}
 {"@id":"FwGetServices","symbol_ids":["FwGetServices"]}
 {"@id":"FwImageListDestroy","symbol_ids":["FwImageListDestroy"]}
