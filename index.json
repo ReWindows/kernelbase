@@ -1955,6 +1955,12 @@
       "first_windows": "10.0.18362.1110",
       "key": "2853366902-B1011D912C0CBF5C1274499C64511226-1",
       "sha256": "feba28229f1150b4ae2cbb6059123f32435e122190985537ed419bfd779ad8b3"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.18362.1139",
+      "key": "2830668277-88B73AC1A543C19D75D9FEF82843B29F-1",
+      "sha256": "6733feea211ea651b5df46d391825d7861126546ae80a42a4c1e7b1abd0e4da5"
     }
   ],
   "format": 2,
