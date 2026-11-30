@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":551072,"/size":60,"@id":"?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825564,"/size":44,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610344,"/size":33,"@id":"BasepCopyFileCallbackNew$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1058160,"/size":112,"@id":"CallEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551056,"/size":60,"@id":"?GetStateSettingsFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825516,"/size":44,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610328,"/size":33,"@id":"BasepCopyFileCallbackNew$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1058112,"/size":112,"@id":"CallEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52912,"/size":284,"@id":"GetDynamicTimeZoneInformationEffectiveYears"}
-{"/cfg_edges":[],"/instructions":[],"/rva":783472,"/size":128,"@id":"GetGPOListInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305168,"/size":304,"@id":"GetStringTypeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598704,"/size":254,"@id":"GetSystemTimeAndBias"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783424,"/size":128,"@id":"GetGPOListInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305152,"/size":304,"@id":"GetStringTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598688,"/size":254,"@id":"GetSystemTimeAndBias"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65696,"/size":152,"@id":"GetTimeZoneInformationForYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72360,"/size":100,"@id":"InitializeCtrlHandling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408048,"/size":176,"@id":"IsApiSetImplemented"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537824,"/size":11,"@id":"RegisterForNetworkChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499424,"/size":380,"@id":"SetPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":960464,"/size":80,"@id":"VerifyPackageFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1055280,"/size":176,"@id":"VirtualAlloc2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408032,"/size":176,"@id":"IsApiSetImplemented"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537808,"/size":11,"@id":"RegisterForNetworkChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499408,"/size":380,"@id":"SetPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":960416,"/size":80,"@id":"VerifyPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1055232,"/size":176,"@id":"VirtualAlloc2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89680,"/size":268,"@id":"_OpenMuiStringCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1119520,"/size":21,"@id":"midiOutOpen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":988592,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_f89265d66d76923a7a5bcbf3563b9e4f> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":988544,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_f89265d66d76923a7a5bcbf3563b9e4f> >::NotifyFailure"}

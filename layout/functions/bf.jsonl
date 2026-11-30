@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":823504,"/size":12,"@id":"?DebugBreak@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553240,"/size":251,"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823456,"/size":12,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553224,"/size":251,"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1110096,"/size":22,"@id":"BigStrcat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483776,"/size":112,"@id":"CheckForPackageRequiringLookaside"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459568,"/size":256,"@id":"DisconnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442016,"/size":416,"@id":"GetSystemTimes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605456,"/size":36,"@id":"MoveFileWithProgressTransactedW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1037376,"/size":48,"@id":"ReadConsoleInputExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483760,"/size":112,"@id":"CheckForPackageRequiringLookaside"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459552,"/size":256,"@id":"DisconnectNamedPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442000,"/size":416,"@id":"GetSystemTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605440,"/size":36,"@id":"MoveFileWithProgressTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1037328,"/size":48,"@id":"ReadConsoleInputExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175680,"/size":416,"@id":"ReadFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433056,"/size":144,"@id":"SetConsoleInputExeNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1046144,"/size":68,"@id":"SetPrivateObjectSecurityEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433040,"/size":144,"@id":"SetConsoleInputExeNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1046096,"/size":68,"@id":"SetPrivateObjectSecurityEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1120016,"/size":48,"@id":"WTSCreateListenerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1029248,"/size":402,"@id":"WerpRegisterDumpCollection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1029200,"/size":402,"@id":"WerpRegisterDumpCollection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12188,"/size":444,"@id":"WerpRegisterMetadata"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1042004,"/size":172,"@id":"_CreateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586280,"/size":18,"@id":"__imp_load_RemoteRegEnumKeyWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538016,"/size":16,"@id":"ldap_search_stW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":987584,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_314a2b2f28693f30d9c9ba9eb0603995> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1041956,"/size":172,"@id":"_CreateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586264,"/size":18,"@id":"__imp_load_RemoteRegEnumKeyWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538000,"/size":16,"@id":"ldap_search_stW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":987536,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_314a2b2f28693f30d9c9ba9eb0603995> >::NotifyFailure"}
