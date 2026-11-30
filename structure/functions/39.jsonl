@@ -25,7 +25,6 @@
 {"@id":"GetDisplayAutoRotationPreferences","symbol_ids":["GetDisplayAutoRotationPreferences"]}
 {"@id":"GetInteractionConfigurationInteractionContext","symbol_ids":["GetInteractionConfigurationInteractionContext"]}
 {"@id":"GetPackageProperty","symbol_ids":["GetPackageProperty"]}
-{"@id":"GetProcessMemoryInfoExLegacy","symbol_ids":["GetProcessMemoryInfoExLegacy"]}
 {"@id":"HttpWebSocketQueryCloseStatus","symbol_ids":["HttpWebSocketQueryCloseStatus"]}
 {"@id":"InitCustomerFeedback","symbol_ids":["InitCustomerFeedback"]}
 {"@id":"MprConfigInterfaceTransportSetInfo","symbol_ids":["MprConfigInterfaceTransportSetInfo"]}

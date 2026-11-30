@@ -108,7 +108,6 @@
 #include "utilities/AutoHandle.h"
 #include "utilities/AutoHandleModule.h"
 #include "utilities/AutoRtlReaderLock.h"
-#include "utilities/AutoRtlWriterLock.h"
 #include "utilities/Base32Encoding.h"
 #include "utilities/BcryptLibrary.h"
 #include "utilities/PathHelpers.h"
