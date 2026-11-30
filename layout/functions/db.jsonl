@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":502672,"/size":80,"@id":"?MFEnumLocalMFTRegistrations@@YAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500848,"/size":16,"@id":"?MFEnumLocalMFTRegistrations@@YAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152928,"/size":996,"@id":"GetComputerNameExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720016,"/size":176,"@id":"PathSearchAndQualifyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363424,"/size":48,"@id":"PulseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720032,"/size":176,"@id":"PathSearchAndQualifyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363456,"/size":48,"@id":"PulseEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643056,"/size":64,"@id":"QuirkIsEnabled2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620736,"/size":64,"@id":"RefreshPolicyExInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318560,"/size":500,"@id":"RetrieveTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318592,"/size":500,"@id":"RetrieveTimeZoneInformation"}

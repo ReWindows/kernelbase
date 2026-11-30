@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":694852,"/size":164,"@id":"EraBubbleSort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694868,"/size":164,"@id":"EraBubbleSort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":820112,"/size":16,"@id":"GetScalingOverride"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360976,"/size":80,"@id":"GetSecurityDescriptorDacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361008,"/size":80,"@id":"GetSecurityDescriptorDacl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80368,"/size":188,"@id":"PathCchRemoveBackslashEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718992,"/size":16,"@id":"PathIsRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408704,"/size":48,"@id":"ResumeThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719008,"/size":16,"@id":"PathIsRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408736,"/size":48,"@id":"ResumeThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621568,"/size":752,"@id":"VerFindFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490816,"/size":32,"@id":"__imp_load_CreateActCtxWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490288,"/size":20,"@id":"__imp_load_QuirkGetDataWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490848,"/size":32,"@id":"__imp_load_CreateActCtxWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490320,"/size":20,"@id":"__imp_load_QuirkGetDataWorker"}

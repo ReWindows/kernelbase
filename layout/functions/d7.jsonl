@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280880,"/size":64,"@id":"??_GStateContainer@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23124,"/size":104,"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254372,"/size":112,"@id":"?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347280,"/size":144,"@id":"BasepTpIoCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434240,"/size":48,"@id":"CreateThreadpoolCleanupGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347312,"/size":144,"@id":"BasepTpIoCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434272,"/size":48,"@id":"CreateThreadpoolCleanupGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275076,"/size":48,"@id":"EnumTableGetRootState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656296,"/size":228,"@id":"GetConstructedLanguageName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336064,"/size":32,"@id":"InitializeCriticalSectionAndSpinCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656424,"/size":228,"@id":"GetConstructedLanguageName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336096,"/size":32,"@id":"InitializeCriticalSectionAndSpinCount"}

@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":763264,"/size":288,"@id":"?AddAowDLLDirectory@@YAJPEAU_APPX_PROCESS_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763280,"/size":288,"@id":"?AddAowDLLDirectory@@YAJPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264644,"/size":104,"@id":"?ConvertSidToString@SidHelper@Common@@SAJQEAXPEAVStringBuffer@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297604,"/size":128,"@id":"?NtSidToString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292208,"/size":196,"@id":"?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480868,"/size":316,"@id":"BasepRemotePrefetchSource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480900,"/size":316,"@id":"BasepRemotePrefetchSource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142016,"/size":128,"@id":"CreateFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619680,"/size":64,"@id":"FreeGPOListInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808736,"/size":192,"@id":"HeapSummary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808752,"/size":192,"@id":"HeapSummary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":623648,"/size":160,"@id":"IsCharAlphaNumericA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69936,"/size":80,"@id":"IsValidLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426448,"/size":240,"@id":"SHRegWriteUSValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697776,"/size":600,"@id":"SetUserGeoID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426480,"/size":240,"@id":"SHRegWriteUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697792,"/size":600,"@id":"SetUserGeoID"}
