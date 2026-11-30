@@ -194,7 +194,7 @@
 {"/rva":564192,"/size":0,"/vaddr":6443015136,"@id":"api_ms_win_shlwapi_ie_l1_1_0_IUnknown_Exec"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_AssocCreate"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_storage_exports_internal_l1_1_0_SHCreateShellItemArrayWithFolderParent"}
-{"/rva":1403520,"/size":0,"/vaddr":6443854464,"@id":"c_OmapEntries_ext_ms_win_uxtheme_themes_l1_1_1"}
+{"/rva":1403504,"/size":0,"/vaddr":6443854448,"@id":"c_OmapEntries_ext_ms_win_uxtheme_themes_l1_1_1"}
 {"/rva":1133392,"/size":0,"/vaddr":6443584336,"@id":"c_PmapEntries_api_ms_win_deprecated_apis_advapi_l1_1_0"}
 {"/rva":1152256,"/size":0,"/vaddr":6443603200,"@id":"c_PmapEntries_api_ms_win_http_time_l1_1_0"}
 {"/rva":1215024,"/size":0,"/vaddr":6443665968,"@id":"c_PmapEntries_ext_ms_win_casting_receiver_l1_1_0"}
@@ -204,9 +204,9 @@
 {"/rva":1176576,"/size":0,"/vaddr":6443627520,"@id":"c_Pmap_api_ms_win_security_cpwl_l1_1_0"}
 {"/rva":1306864,"/size":0,"/vaddr":6443757808,"@id":"c_Pmap_ext_ms_win_hyperv_compute_l1_2_0"}
 {"/rva":1307808,"/size":0,"/vaddr":6443758752,"@id":"c_Pmap_ext_ms_win_hyperv_hgs_l1_1_0"}
-{"/rva":1349344,"/size":0,"/vaddr":6443800288,"@id":"c_Pmap_ext_ms_win_ntuser_server_l1_1_1"}
-{"/rva":1452744,"/size":0,"/vaddr":6443903688,"@id":"c_Pmap_rasman"}
-{"/rva":1450600,"/size":0,"/vaddr":6443901544,"@id":"c_Pmap_windows_networking_vpn"}
+{"/rva":1349328,"/size":0,"/vaddr":6443800272,"@id":"c_Pmap_ext_ms_win_ntuser_server_l1_1_1"}
+{"/rva":1452728,"/size":0,"/vaddr":6443903672,"@id":"c_Pmap_rasman"}
+{"/rva":1450584,"/size":0,"/vaddr":6443901528,"@id":"c_Pmap_windows_networking_vpn"}
 {"/rva":564288,"/size":0,"/vaddr":6443015232,"@id":"ext_ms_mf_pal_l2_1_0_SystemOsNotifyMediaEngineInitialized"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_encryptedfile_l1_1_1_RemoveUsersFromEncryptedFile"}
 {"/rva":564256,"/size":0,"/vaddr":6443015200,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_LaunchByteCodeRpcServer"}

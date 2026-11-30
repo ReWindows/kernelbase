@@ -47,7 +47,7 @@
 {"/rva":1953272,"/size":0,"/vaddr":6444404216,"@id":"??_C@_0CK@CGGGLMGI@ext?9ms?9win?9core?9storelicensing?9l@"}
 {"/rva":1941680,"/size":0,"/vaddr":6444392624,"@id":"??_C@_0CK@CJHKFNJH@ext?9ms?9win?9remotewipe?9platform?9l@"}
 {"/rva":1948144,"/size":0,"/vaddr":6444399088,"@id":"??_C@_0CK@GFNMMEGC@ext?9ms?9win?9mininput?9extensions?9l@"}
-{"/rva":1897856,"/size":0,"/vaddr":6444348800,"@id":"??_C@_0CN@NJOLCBLD@XamlControlsGetPlatformResources@"}
+{"/rva":1897824,"/size":0,"/vaddr":6444348768,"@id":"??_C@_0CN@NJOLCBLD@XamlControlsGetPlatformResources@"}
 {"/rva":1793944,"/size":0,"/vaddr":6444244888,"@id":"??_C@_0DH@MFAKKLIJ@STORAGE_CreateStorageItemFromShe@"}
 {"/rva":1904080,"/size":0,"/vaddr":6444355024,"@id":"??_C@_0DM@DMJMEDNI@onecore?2base?2appmodel?2statemanag@"}
 {"/rva":2124080,"/size":0,"/vaddr":6444575024,"@id":"??_C@_0L@KEKJDBDD@DsLogEntry?$AA@"}
@@ -166,13 +166,13 @@
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_service_private_l1_1_4_CreateServiceEx"}
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"api_ms_win_service_private_l1_2_0_I_ScRegisterPreshutdownRestart"}
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"api_ms_win_service_winsvc_l1_1_0_I_ScSendPnPMessage"}
-{"/rva":1369616,"/size":0,"/vaddr":6443820560,"@id":"c_Omap_ext_ms_win_rtcore_ntuser_inputintercept_l1_1_0"}
-{"/rva":1453288,"/size":0,"/vaddr":6443904232,"@id":"c_Omap_omadmapi"}
+{"/rva":1369600,"/size":0,"/vaddr":6443820544,"@id":"c_Omap_ext_ms_win_rtcore_ntuser_inputintercept_l1_1_0"}
+{"/rva":1453272,"/size":0,"/vaddr":6443904216,"@id":"c_Omap_omadmapi"}
 {"/rva":1159696,"/size":0,"/vaddr":6443610640,"@id":"c_PmapEntries_api_ms_win_rtcore_ntuser_powermanagement_l1_1_0"}
-{"/rva":1384976,"/size":0,"/vaddr":6443835920,"@id":"c_PmapEntries_ext_ms_win_session_winsta_l1_1_3"}
+{"/rva":1384960,"/size":0,"/vaddr":6443835904,"@id":"c_PmapEntries_ext_ms_win_session_winsta_l1_1_3"}
 {"/rva":1385568,"/size":0,"/vaddr":6443836512,"@id":"c_PmapEntries_ext_ms_win_session_wtsapi32_l1_1_0"}
-{"/rva":1456024,"/size":0,"/vaddr":6443906968,"@id":"c_Pmap_eventaggregation"}
-{"/rva":1451304,"/size":0,"/vaddr":6443902248,"@id":"c_Pmap_userdataplatformhelperutil"}
+{"/rva":1456008,"/size":0,"/vaddr":6443906952,"@id":"c_Pmap_eventaggregation"}
+{"/rva":1451288,"/size":0,"/vaddr":6443902232,"@id":"c_Pmap_userdataplatformhelperutil"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_shellchromeapi_l1_1_2_Shell_UnregisterButtonPressCallback"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_encryptedfile_l1_1_1_AddUsersToEncryptedFile"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_registry_l1_1_0_BaseRegSetValue"}

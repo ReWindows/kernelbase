@@ -191,8 +191,8 @@
 {"/rva":1201072,"/size":0,"/vaddr":6443652016,"@id":"c_Pmap_ext_ms_win_advapi32_npusername_l1_1_0"}
 {"/rva":1226272,"/size":0,"/vaddr":6443677216,"@id":"c_Pmap_ext_ms_win_com_psmregister_l1_3_0"}
 {"/rva":1306160,"/size":0,"/vaddr":6443757104,"@id":"c_Pmap_ext_ms_win_hyperv_compute_l1_1_1"}
-{"/rva":1451928,"/size":0,"/vaddr":6443902872,"@id":"c_Pmap_srpapi"}
-{"/rva":1449912,"/size":0,"/vaddr":6443900856,"@id":"c_Pmap_wuceffects"}
+{"/rva":1451912,"/size":0,"/vaddr":6443902856,"@id":"c_Pmap_srpapi"}
+{"/rva":1449896,"/size":0,"/vaddr":6443900840,"@id":"c_Pmap_wuceffects"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_appmodel_daxcore_l1_1_1_PersistAppExecutionAliasToFile"}
 {"/rva":564304,"/size":0,"/vaddr":6443015248,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothSdpGetElementData"}
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"ext_ms_win_cluster_clusapi_l1_1_1_ClusterRegCreateKeyForceSync"}

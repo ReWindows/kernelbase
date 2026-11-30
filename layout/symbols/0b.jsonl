@@ -169,11 +169,11 @@
 {"/rva":1159088,"/size":0,"/vaddr":6443610032,"@id":"c_Pmap_api_ms_win_ro_typeresolution_l1_1_0"}
 {"/rva":1227840,"/size":0,"/vaddr":6443678784,"@id":"c_Pmap_ext_ms_win_core_psm_service_l1_1_1"}
 {"/rva":1228640,"/size":0,"/vaddr":6443679584,"@id":"c_Pmap_ext_ms_win_core_psm_service_l1_1_4"}
-{"/rva":1359280,"/size":0,"/vaddr":6443810224,"@id":"c_Pmap_ext_ms_win_onecore_shutdown_l1_1_0"}
-{"/rva":1455176,"/size":0,"/vaddr":6443906120,"@id":"c_Pmap_inproclogger"}
-{"/rva":1454136,"/size":0,"/vaddr":6443905080,"@id":"c_Pmap_msvfw32"}
-{"/rva":1453048,"/size":0,"/vaddr":6443903992,"@id":"c_Pmap_pidgenx"}
-{"/rva":1451688,"/size":0,"/vaddr":6443902632,"@id":"c_Pmap_tetheringclient"}
+{"/rva":1359264,"/size":0,"/vaddr":6443810208,"@id":"c_Pmap_ext_ms_win_onecore_shutdown_l1_1_0"}
+{"/rva":1455160,"/size":0,"/vaddr":6443906104,"@id":"c_Pmap_inproclogger"}
+{"/rva":1454120,"/size":0,"/vaddr":6443905064,"@id":"c_Pmap_msvfw32"}
+{"/rva":1453032,"/size":0,"/vaddr":6443903976,"@id":"c_Pmap_pidgenx"}
+{"/rva":1451672,"/size":0,"/vaddr":6443902616,"@id":"c_Pmap_tetheringclient"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_mf_pal_l2_1_0_XboxHardwareJpegDecoderInitialize"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_onecore_shellchromeapi_l1_1_1_Shell_IsLocked"}
 {"/rva":565136,"/size":0,"/vaddr":6443016080,"@id":"ext_ms_win_advapi32_lsa_l1_1_0_LsaAddPrivilegesToAccount"}

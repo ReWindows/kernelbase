@@ -17,7 +17,7 @@
 {"/rva":2270456,"/size":0,"/vaddr":6444721400,"@id":"??_C@_0BF@EADHEBDG@WinStationDisconnect?$AA@"}
 {"/rva":2288600,"/size":0,"/vaddr":6444739544,"@id":"??_C@_0BF@EBHPDBGP@RegisterEventSourceA?$AA@"}
 {"/rva":2111784,"/size":0,"/vaddr":6444562728,"@id":"??_C@_0BF@MGIMIMJB@SslGenerateMasterKey?$AA@"}
-{"/rva":1788784,"/size":0,"/vaddr":6444239728,"@id":"??_C@_0BG@CFCCEOOO@SetSecurityAccessMask?$AA@"}
+{"/rva":1788720,"/size":0,"/vaddr":6444239664,"@id":"??_C@_0BG@CFCCEOOO@SetSecurityAccessMask?$AA@"}
 {"/rva":2277448,"/size":0,"/vaddr":6444728392,"@id":"??_C@_0BG@EOANCDPH@WFDParseProfileXmlInt?$AA@"}
 {"/rva":2079064,"/size":0,"/vaddr":6444530008,"@id":"??_C@_0BH@ECAJDEJF@StopInProcTraceSession?$AA@"}
 {"/rva":2217480,"/size":0,"/vaddr":6444668424,"@id":"??_C@_0BH@HPKNFNCE@GetSystemMetricsForDpi?$AA@"}
@@ -44,7 +44,7 @@
 {"/rva":1857968,"/size":0,"/vaddr":6444308912,"@id":"??_C@_0BM@LNANPNJB@TermsrvGetWindowsDirectoryW?$AA@"}
 {"/rva":1986544,"/size":0,"/vaddr":6444437488,"@id":"??_C@_0BO@GLGAAFLM@AuthzInitializeContextFromSid?$AA@"}
 {"/rva":1883320,"/size":0,"/vaddr":6444334264,"@id":"??_C@_0BO@LBPIGJKO@UMgrIsAllowedToActivateAsUser?$AA@"}
-{"/rva":1788808,"/size":0,"/vaddr":6444239752,"@id":"??_C@_0BP@CHEAKNPE@SetSecurityDescriptorRMControl?$AA@"}
+{"/rva":1788744,"/size":0,"/vaddr":6444239688,"@id":"??_C@_0BP@CHEAKNPE@SetSecurityDescriptorRMControl?$AA@"}
 {"/rva":2160800,"/size":0,"/vaddr":6444611744,"@id":"??_C@_0BP@DAIOGMKA@HamStartExtendedExecutionAsync?$AA@"}
 {"/rva":1857808,"/size":0,"/vaddr":6444308752,"@id":"??_C@_0BP@PFANFLBE@TermsrvConvertSysRootToUserDir?$AA@"}
 {"/rva":1841688,"/size":0,"/vaddr":6444292632,"@id":"??_C@_0CA@CEFIJALC@NtGdiDdReenableDirectDrawObject?$AA@"}
@@ -177,9 +177,9 @@
 {"/rva":1159200,"/size":0,"/vaddr":6443610144,"@id":"c_PmapEntries_api_ms_win_rtcore_minuser_private_l1_1_0"}
 {"/rva":1161136,"/size":0,"/vaddr":6443612080,"@id":"c_PmapEntries_api_ms_win_rtcore_ntuser_private_l1_1_4"}
 {"/rva":1244256,"/size":0,"/vaddr":6443695200,"@id":"c_PmapEntries_ext_ms_win_fsutilext_ifsutil_l1_1_0"}
-{"/rva":1342224,"/size":0,"/vaddr":6443793168,"@id":"c_PmapEntries_ext_ms_win_ntuser_mouse_l1_1_1"}
-{"/rva":1455272,"/size":0,"/vaddr":6443906216,"@id":"c_Pmap_ieshims"}
-{"/rva":1388808,"/size":0,"/vaddr":6443839752,"@id":"c_pszDefaultMakeAvailableOffline"}
+{"/rva":1342208,"/size":0,"/vaddr":6443793152,"@id":"c_PmapEntries_ext_ms_win_ntuser_mouse_l1_1_1"}
+{"/rva":1455256,"/size":0,"/vaddr":6443906200,"@id":"c_Pmap_ieshims"}
+{"/rva":1388792,"/size":0,"/vaddr":6443839736,"@id":"c_pszDefaultMakeAvailableOffline"}
 {"/rva":564288,"/size":0,"/vaddr":6443015232,"@id":"ext_ms_onecore_appmodel_staterepository_cache_l1_1_1_SRCache_Free"}
 {"/rva":1071168,"/size":0,"/vaddr":6443522112,"@id":"ext_ms_onecore_service_devicedirectory_antitheft_l1_1_0_AntiTheftUnprotectDevice"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_registry_l1_1_1_PerfRegEnumValue"}

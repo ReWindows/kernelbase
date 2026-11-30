@@ -30,7 +30,7 @@
 {"/rva":2140200,"/size":0,"/vaddr":6444591144,"@id":"??_C@_0BI@CNAKBMKA@PeerCollabEnumEndpoints?$AA@"}
 {"/rva":2081152,"/size":0,"/vaddr":6444532096,"@id":"??_C@_0BI@DJIKFFOB@GetInterfaceDnsSettings?$AA@"}
 {"/rva":1753392,"/size":0,"/vaddr":6444204336,"@id":"??_C@_0BI@IPMBJGJN@CmsMapFolderToContainer?$AA@"}
-{"/rva":1789240,"/size":0,"/vaddr":6444240184,"@id":"??_C@_0BI@KMFHHBON@AllocateLocallyUniqueId?$AA@"}
+{"/rva":1789176,"/size":0,"/vaddr":6444240120,"@id":"??_C@_0BI@KMFHHBON@AllocateLocallyUniqueId?$AA@"}
 {"/rva":2078280,"/size":0,"/vaddr":6444529224,"@id":"??_C@_0BI@LCGEKKLJ@ImmSetCompositionWindow?$AA@"}
 {"/rva":1850520,"/size":0,"/vaddr":6444301464,"@id":"??_C@_0BI@PJNPKOBL@NtGdiGetDCDpiScaleValue?$AA@"}
 {"/rva":2151000,"/size":0,"/vaddr":6444601944,"@id":"??_C@_0BJ@HCDCEPP@PropVariantToInt64Vector?$AA@"}
@@ -169,9 +169,9 @@
 {"/rva":1230928,"/size":0,"/vaddr":6443681872,"@id":"c_PmapEntries_ext_ms_win_desktopappx_l1_1_0"}
 {"/rva":1301440,"/size":0,"/vaddr":6443752384,"@id":"c_PmapEntries_ext_ms_win_gdi_path_l1_1_0"}
 {"/rva":1301536,"/size":0,"/vaddr":6443752480,"@id":"c_PmapEntries_ext_ms_win_gdi_print_l1_1_0"}
-{"/rva":1405248,"/size":0,"/vaddr":6443856192,"@id":"c_PmapEntries_ext_ms_win_wevtapi_eventlog_l1_1_1"}
-{"/rva":1386912,"/size":0,"/vaddr":6443837856,"@id":"c_Pmap_ext_ms_win_setupapi_classinstallers_l1_1_2"}
-{"/rva":1392480,"/size":0,"/vaddr":6443843424,"@id":"c_Pmap_ext_ms_win_shell_shell32_l1_2_0"}
+{"/rva":1405232,"/size":0,"/vaddr":6443856176,"@id":"c_PmapEntries_ext_ms_win_wevtapi_eventlog_l1_1_1"}
+{"/rva":1386896,"/size":0,"/vaddr":6443837840,"@id":"c_Pmap_ext_ms_win_setupapi_classinstallers_l1_1_2"}
+{"/rva":1392464,"/size":0,"/vaddr":6443843408,"@id":"c_Pmap_ext_ms_win_shell_shell32_l1_2_0"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_mf_pal_l2_1_0_XboxIsAsyncComputeOnlyDevice"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_dcomp_l1_1_0_DCompositionCreateDevice2"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_branding_winbrand_l1_1_1_BrandingLoadString"}

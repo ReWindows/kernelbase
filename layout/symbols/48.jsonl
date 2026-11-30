@@ -37,7 +37,7 @@
 {"/rva":2165504,"/size":0,"/vaddr":6444616448,"@id":"??_C@_0BH@DGNJGNAH@RpcBindingSetAuthInfoW?$AA@"}
 {"/rva":1990808,"/size":0,"/vaddr":6444441752,"@id":"??_C@_0BH@ENFHBBCE@BCryptRegisterProvider?$AA@"}
 {"/rva":2176960,"/size":0,"/vaddr":6444627904,"@id":"??_C@_0BH@HNCMOJPP@SampCheckGroupTypeBits?$AA@"}
-{"/rva":1789176,"/size":0,"/vaddr":6444240120,"@id":"??_C@_0BI@JFAGPPFL@AddAuditAccessObjectAce?$AA@"}
+{"/rva":1789112,"/size":0,"/vaddr":6444240056,"@id":"??_C@_0BI@JFAGPPFL@AddAuditAccessObjectAce?$AA@"}
 {"/rva":1854016,"/size":0,"/vaddr":6444304960,"@id":"??_C@_0BI@JNALIEPC@HcsGetServiceProperties?$AA@"}
 {"/rva":1774720,"/size":0,"/vaddr":6444225664,"@id":"??_C@_0BI@NIMIAPMN@CredFindBestCredentialW?$AA@"}
 {"/rva":1989752,"/size":0,"/vaddr":6444440696,"@id":"??_C@_0BI@PPAOLHCO@Bcp47GetIsoLanguageCode?$AA@"}
@@ -215,11 +215,11 @@
 {"/rva":564192,"/size":0,"/vaddr":6443015136,"@id":"api_ms_win_shcore_stream_l1_1_0_IStream_Reset"}
 {"/rva":565072,"/size":32,"/vaddr":6443016016,"@id":"api_ms_win_stateseparation_helpers_l1_1_0_GetPersistedRegistryValueW"}
 {"/rva":1133776,"/size":0,"/vaddr":6443584720,"@id":"c_PmapEntries_api_ms_win_downlevel_advapi32_l2_1_1"}
-{"/rva":1483264,"/size":0,"/vaddr":6443934208,"@id":"c_PmapEntries_cryptdlg"}
+{"/rva":1483248,"/size":0,"/vaddr":6443934192,"@id":"c_PmapEntries_cryptdlg"}
 {"/rva":1630800,"/size":0,"/vaddr":6444081744,"@id":"c_PmapEntries_sqmapi"}
-{"/rva":1458040,"/size":0,"/vaddr":6443908984,"@id":"c_Pmap_cabapi"}
-{"/rva":1456808,"/size":0,"/vaddr":6443907752,"@id":"c_Pmap_dhcpcsvc"}
-{"/rva":1454360,"/size":0,"/vaddr":6443905304,"@id":"c_Pmap_msdrm"}
+{"/rva":1458024,"/size":0,"/vaddr":6443908968,"@id":"c_Pmap_cabapi"}
+{"/rva":1456792,"/size":0,"/vaddr":6443907736,"@id":"c_Pmap_dhcpcsvc"}
+{"/rva":1454344,"/size":0,"/vaddr":6443905288,"@id":"c_Pmap_msdrm"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_Property_SetStringValue"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_registry_l1_1_0_PerfRegQueryValue"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_3_WinBioRemoveAllDomainCredentials"}

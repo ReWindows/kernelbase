@@ -203,9 +203,9 @@
 {"/rva":1301792,"/size":0,"/vaddr":6443752736,"@id":"c_Omap_ext_ms_win_gdi_private_l1_1_0"}
 {"/rva":1197632,"/size":0,"/vaddr":6443648576,"@id":"c_PmapEntries_ext_ms_onecore_appmodel_staterepository_internal_l1_1_2"}
 {"/rva":1226784,"/size":0,"/vaddr":6443677728,"@id":"c_PmapEntries_ext_ms_win_compositor_hosting_l1_2_0"}
-{"/rva":1323096,"/size":0,"/vaddr":6443774040,"@id":"c_PmapEntries_ext_ms_win_mrmcorer_resmanager_l1_1_0"}
+{"/rva":1323088,"/size":0,"/vaddr":6443774032,"@id":"c_PmapEntries_ext_ms_win_mrmcorer_resmanager_l1_1_0"}
 {"/rva":1659552,"/size":0,"/vaddr":6444110496,"@id":"c_PmapEntries_version"}
-{"/rva":1458584,"/size":0,"/vaddr":6443909528,"@id":"c_Pmap_api_ms_win_devices_swdevice_l1_1_1"}
+{"/rva":1458568,"/size":0,"/vaddr":6443909512,"@id":"c_Pmap_api_ms_win_devices_swdevice_l1_1_1"}
 {"/rva":1240064,"/size":0,"/vaddr":6443691008,"@id":"c_Pmap_ext_ms_win_dx_dinput8_l1_1_0"}
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"ext_ms_win_advapi32_encryptedfile_l1_1_1_QueryUsersOnEncryptedFile"}
 {"/rva":564256,"/size":0,"/vaddr":6443015200,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_CreateAppxInstallProfile"}
@@ -250,7 +250,7 @@
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_WwanSetInterface"}
 {"/rva":2506952,"/size":0,"/vaddr":6444957896,"@id":"g_defaultSortVersion"}
 {"/rva":522640,"/size":0,"/vaddr":6442973584,"@id":"glCopyTextureCHROMIUM"}
-{"/rva":1413560,"/size":0,"/vaddr":6443864504,"@id":"iFirstDayOfWeek"}
+{"/rva":1413544,"/size":0,"/vaddr":6443864488,"@id":"iFirstDayOfWeek"}
 {"/rva":534784,"/size":16,"/vaddr":6442985728,"@id":"ubrk_setText"}
 {"/procedure_size":3,"/rva":522640,"/size":3,"/vaddr":6442973584,"@id":"vPrinterPropPages"}
 {"/rva":2415160,"/size":0,"/vaddr":6444866104,"@id":"ext-ms-win-ntdsapi-activedirectoryclient-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -178,13 +178,13 @@
 {"/rva":564192,"/size":0,"/vaddr":6443015136,"@id":"api_ms_win_shell_shellfolders_l1_1_0_SHGetFolderPathA"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHGetRestriction"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_SHPathPrepareForWriteW"}
-{"/rva":1453384,"/size":0,"/vaddr":6443904328,"@id":"c_Omap_ole32"}
+{"/rva":1453368,"/size":0,"/vaddr":6443904312,"@id":"c_Omap_ole32"}
 {"/rva":1122864,"/size":0,"/vaddr":6443573808,"@id":"c_PmapEntries_api_ms_win_core_psm_plm_l1_1_1"}
 {"/rva":1205024,"/size":0,"/vaddr":6443655968,"@id":"c_PmapEntries_ext_ms_win_appmodel_deployment_l1_1_1"}
 {"/rva":1302048,"/size":0,"/vaddr":6443752992,"@id":"c_PmapEntries_ext_ms_win_globalization_collation_l1_1_0"}
 {"/rva":1115648,"/size":0,"/vaddr":6443566592,"@id":"c_Pmap_api_ms_win_core_kernel32_legacy_l1_1_3"}
-{"/rva":1326832,"/size":0,"/vaddr":6443777776,"@id":"c_Pmap_ext_ms_win_networking_wlanstorage_l1_1_0"}
-{"/rva":1342320,"/size":0,"/vaddr":6443793264,"@id":"c_Pmap_ext_ms_win_ntuser_mouse_l1_1_1"}
+{"/rva":1326816,"/size":0,"/vaddr":6443777760,"@id":"c_Pmap_ext_ms_win_networking_wlanstorage_l1_1_0"}
+{"/rva":1342304,"/size":0,"/vaddr":6443793248,"@id":"c_Pmap_ext_ms_win_ntuser_mouse_l1_1_1"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_PropBag_DeleteProperty"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_shellchromeapi_l1_1_2_Shell_GetCurrentLockdownProfile"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_idletask_l1_1_0_ProcessIdleTasks"}

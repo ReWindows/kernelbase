@@ -1,7 +1,6 @@
 {"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z","symbol_ids":["?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"]}
 {"@id":"AccessCheckByType","symbol_ids":["AccessCheckByType"]}
 {"@id":"AddAccessAllowedObjectAce","symbol_ids":["AddAccessAllowedObjectAce"]}
-{"@id":"CDBuildIntegrityVect","symbol_ids":["CDBuildIntegrityVect","CDFindCommonCSystemWithKey","CDGetIntegrityVect","HMACwithSHA","KRBFXCF2","PBKDF2","RtlAsn1Decode","RtlAsn1DecodeAndAllocate","RtlAsn1EncodeAndAllocate","aesCTSDecryptMsg","aesCTSEncryptMsg"]}
 {"@id":"GetProcessImageFileNameW","symbol_ids":["GetProcessImageFileNameW","K32GetProcessImageFileNameW"]}
 {"@id":"IsProcessCritical","symbol_ids":["IsProcessCritical"]}
 {"@id":"OutputDebugStringW$filt$0","symbol_ids":["OutputDebugStringW$filt$0"]}

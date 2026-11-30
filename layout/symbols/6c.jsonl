@@ -200,11 +200,11 @@
 {"/rva":564480,"/size":0,"/vaddr":6443015424,"@id":"api_ms_win_security_audit_l1_1_1_AuditSetSecurity"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_service_private_l1_2_0_QueryLocalUserServiceName"}
 {"/rva":1227024,"/size":0,"/vaddr":6443677968,"@id":"c_PmapEntries_ext_ms_win_core_dhcp6client_l1_1_0"}
-{"/rva":1529584,"/size":0,"/vaddr":6443980528,"@id":"c_PmapEntries_hbaapi"}
-{"/rva":1325392,"/size":0,"/vaddr":6443776336,"@id":"c_Pmap_ext_ms_win_networking_ncsiuserprobe_l1_1_0"}
-{"/rva":1326768,"/size":0,"/vaddr":6443777712,"@id":"c_Pmap_ext_ms_win_networking_wlanapi_l1_1_0"}
-{"/rva":1393744,"/size":0,"/vaddr":6443844688,"@id":"c_Pmap_ext_ms_win_shell_shell32_l1_2_1"}
-{"/rva":1451736,"/size":0,"/vaddr":6443902680,"@id":"c_Pmap_tapi32"}
+{"/rva":1529568,"/size":0,"/vaddr":6443980512,"@id":"c_PmapEntries_hbaapi"}
+{"/rva":1325376,"/size":0,"/vaddr":6443776320,"@id":"c_Pmap_ext_ms_win_networking_ncsiuserprobe_l1_1_0"}
+{"/rva":1326752,"/size":0,"/vaddr":6443777696,"@id":"c_Pmap_ext_ms_win_networking_wlanapi_l1_1_0"}
+{"/rva":1393728,"/size":0,"/vaddr":6443844672,"@id":"c_Pmap_ext_ms_win_shell_shell32_l1_2_1"}
+{"/rva":1451720,"/size":0,"/vaddr":6443902664,"@id":"c_Pmap_tapi32"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_idletask_l1_1_0_RegisterIdleTask"}
 {"/rva":564256,"/size":0,"/vaddr":6443015200,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_WPEnterpriseAppAllowed"}
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"ext_ms_win_authz_remote_l1_1_0_AuthzrExtAccessCheck"}

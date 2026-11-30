@@ -49,7 +49,7 @@
 {"/rva":1760544,"/size":0,"/vaddr":6444211488,"@id":"??_C@_0CA@IKJDJENN@InternalGetWindowPropInterface2?$AA@"}
 {"/rva":1759504,"/size":0,"/vaddr":6444210448,"@id":"??_C@_0CA@JAFEMMIG@InternalIrotGetTimeOfLastChange?$AA@"}
 {"/rva":1840104,"/size":0,"/vaddr":6444291048,"@id":"??_C@_0CA@JFIFCBAP@NtGdiCreatePatternBrushInternal?$AA@"}
-{"/rva":2299152,"/size":0,"/vaddr":6444750096,"@id":"??_C@_0CB@HJELLJJG@AntiTheftUnprotectDeviceFromOOBE@"}
+{"/rva":2299096,"/size":0,"/vaddr":6444750040,"@id":"??_C@_0CB@HJELLJJG@AntiTheftUnprotectDeviceFromOOBE@"}
 {"/rva":2330336,"/size":0,"/vaddr":6444781280,"@id":"??_C@_0CB@NBDCFMGO@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5args?6@"}
 {"/rva":2208608,"/size":0,"/vaddr":6444659552,"@id":"??_C@_0CC@LDJEPCK@UiaGetReservedMixedAttributeValu@"}
 {"/rva":2257688,"/size":0,"/vaddr":6444708632,"@id":"??_C@_0CD@FKIKIMPL@NsiRpcDeregisterChangeNotificati@"}
@@ -170,12 +170,12 @@
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_shcore_stream_l1_1_0_SHOpenRegStream2W"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_SHValidateMSUri"}
 {"/rva":2313984,"/size":0,"/vaddr":6444764928,"@id":"cBase64"}
-{"/rva":1453304,"/size":0,"/vaddr":6443904248,"@id":"c_Omap_oledlg"}
+{"/rva":1453288,"/size":0,"/vaddr":6443904232,"@id":"c_Omap_oledlg"}
 {"/rva":1189072,"/size":0,"/vaddr":6443640016,"@id":"c_Pmap_api_ms_win_shlwapi_winrt_storage_l1_1_0"}
-{"/rva":1457272,"/size":0,"/vaddr":6443908216,"@id":"c_Pmap_csystemeventsbrokerclient"}
+{"/rva":1457256,"/size":0,"/vaddr":6443908200,"@id":"c_Pmap_csystemeventsbrokerclient"}
 {"/rva":1242208,"/size":0,"/vaddr":6443693152,"@id":"c_Pmap_ext_ms_win_familysafety_childaccount_l1_1_0"}
-{"/rva":1455704,"/size":0,"/vaddr":6443906648,"@id":"c_Pmap_fwpuclnt"}
-{"/rva":1450968,"/size":0,"/vaddr":6443901912,"@id":"c_Pmap_w32time"}
+{"/rva":1455688,"/size":0,"/vaddr":6443906632,"@id":"c_Pmap_fwpuclnt"}
+{"/rva":1450952,"/size":0,"/vaddr":6443901896,"@id":"c_Pmap_w32time"}
 {"/rva":564544,"/size":0,"/vaddr":6443015488,"@id":"ext_ms_mf_pal_l2_1_0_MFDisableImageExport"}
 {"/rva":564256,"/size":0,"/vaddr":6443015200,"@id":"ext_ms_onecore_appmodel_staterepository_cache_l1_1_0_SRCacheContext_SetField_UInt64"}
 {"/rva":564256,"/size":0,"/vaddr":6443015200,"@id":"ext_ms_onecore_appmodel_staterepository_cache_l1_1_1_SRCacheManager_DeleteContext"}

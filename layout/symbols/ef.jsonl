@@ -56,7 +56,7 @@
 {"/rva":1755264,"/size":0,"/vaddr":6444206208,"@id":"??_C@_0CC@GBNNBAAC@BiIsApplicationTerminateSensitiv@"}
 {"/rva":1815408,"/size":0,"/vaddr":6444266352,"@id":"??_C@_0CD@MLNICDMO@WinBioNgcCloseAuthorizationSessi@"}
 {"/rva":1935808,"/size":0,"/vaddr":6444386752,"@id":"??_C@_0CE@GKLFCFDB@ext?9ms?9win?9shell?9shdocvw?9l1?91?90?4@"}
-{"/rva":1789312,"/size":0,"/vaddr":6444240256,"@id":"??_C@_0CK@GJKPAGBH@ConvertToAutoInheritPrivateObjec@"}
+{"/rva":1789248,"/size":0,"/vaddr":6444240192,"@id":"??_C@_0CK@GJKPAGBH@ConvertToAutoInheritPrivateObjec@"}
 {"/rva":1939240,"/size":0,"/vaddr":6444390184,"@id":"??_C@_0CM@GNGEBAIF@ext?9ms?9win?9security?9authz?9helper@"}
 {"/rva":1793576,"/size":0,"/vaddr":6444244520,"@id":"??_C@_0CN@ILECLAJK@STORAGE_CStorageItem_GetValidate@"}
 {"/rva":1812512,"/size":0,"/vaddr":6444263456,"@id":"??_C@_0DA@GCFHLFLA@UnregisterForCategoryEndpointCha@"}
@@ -181,9 +181,9 @@
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"api_ms_win_service_private_l1_1_4_I_QueryTagInformation"}
 {"/rva":564704,"/size":0,"/vaddr":6443015648,"@id":"api_ms_win_shcore_registry_l1_1_1_SHQueryInfoKeyW"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_shcore_registry_l1_1_1_SHRegGetIntW"}
-{"/rva":1491984,"/size":0,"/vaddr":6443942928,"@id":"c_PmapEntries_dmprocessxmlfiltered"}
+{"/rva":1491968,"/size":0,"/vaddr":6443942912,"@id":"c_PmapEntries_dmprocessxmlfiltered"}
 {"/rva":1198608,"/size":0,"/vaddr":6443649552,"@id":"c_PmapEntries_ext_ms_onecore_shellchromeapi_l1_1_0"}
-{"/rva":1398832,"/size":0,"/vaddr":6443849776,"@id":"c_PmapEntries_ext_ms_win_shell32_shellfolders_l1_1_1"}
+{"/rva":1398816,"/size":0,"/vaddr":6443849760,"@id":"c_PmapEntries_ext_ms_win_shell32_shellfolders_l1_1_1"}
 {"/rva":1216656,"/size":0,"/vaddr":6443667600,"@id":"c_Pmap_ext_ms_win_cluster_clusapi_l1_1_1"}
 {"/rva":564256,"/size":0,"/vaddr":6443015200,"@id":"ext_ms_onecore_appmodel_staterepository_internal_l1_1_2_SRGetPackageOriginForUser"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_registry_l1_1_0_BaseRegGetVersion"}

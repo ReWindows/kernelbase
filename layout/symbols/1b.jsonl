@@ -52,7 +52,7 @@
 {"/rva":1822952,"/size":0,"/vaddr":6444273896,"@id":"??_C@_0CG@OIAHNDFL@NotifyApplicationResilencyStateC@"}
 {"/rva":1936576,"/size":0,"/vaddr":6444387520,"@id":"??_C@_0CI@JFGKEEJD@ext?9ms?9win?9shell?9comctl32?9da?9l1?9@"}
 {"/rva":2155528,"/size":0,"/vaddr":6444606472,"@id":"??_C@_0CJ@CELFECK@PAL_RegisterConnectedStandbyNoti@"}
-{"/rva":1897944,"/size":0,"/vaddr":6444348888,"@id":"??_C@_0CK@IPGKEGNF@XamlControlsTestHookCreateLoopin@"}
+{"/rva":1897912,"/size":0,"/vaddr":6444348856,"@id":"??_C@_0CK@IPGKEGNF@XamlControlsTestHookCreateLoopin@"}
 {"/rva":1755840,"/size":0,"/vaddr":6444206784,"@id":"??_C@_0CK@OPDKLGEM@BiEnumerateWorkItemsForPackageNa@"}
 {"/rva":1960280,"/size":0,"/vaddr":6444411224,"@id":"??_C@_0CM@BAHCHDFK@ext?9ms?9onecore?9appmodel?9emclient@"}
 {"/rva":2288776,"/size":0,"/vaddr":6444739720,"@id":"??_C@_0M@FHFEDNOM@RegSaveKeyA?$AA@"}
@@ -188,9 +188,9 @@
 {"/rva":1589440,"/size":0,"/vaddr":6444040384,"@id":"c_PmapEntries_policymanager"}
 {"/rva":1122128,"/size":0,"/vaddr":6443573072,"@id":"c_Pmap_api_ms_win_core_privateprofile_l1_1_0"}
 {"/rva":1244064,"/size":0,"/vaddr":6443695008,"@id":"c_Pmap_ext_ms_win_firewallapi_webproxy_l1_1_1"}
-{"/rva":1342112,"/size":0,"/vaddr":6443793056,"@id":"c_Pmap_ext_ms_win_ntuser_mit_l1_1_0"}
+{"/rva":1342096,"/size":0,"/vaddr":6443793040,"@id":"c_Pmap_ext_ms_win_ntuser_mit_l1_1_0"}
 {"/rva":1700688,"/size":0,"/vaddr":6444151632,"@id":"c_Pmap_powrprof"}
-{"/rva":1451992,"/size":0,"/vaddr":6443902936,"@id":"c_Pmap_sppc"}
+{"/rva":1451976,"/size":0,"/vaddr":6443902920,"@id":"c_Pmap_sppc"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_RegisterResumingHostCallback"}
 {"/rva":564256,"/size":0,"/vaddr":6443015200,"@id":"ext_ms_onecore_appmodel_staterepository_cache_l1_1_0_SRCacheManager_GetProperty_UInt64"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_encryptedfile_l1_1_0_DecryptFileW"}

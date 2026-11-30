@@ -195,11 +195,11 @@
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"api_ms_win_service_private_l1_1_3_I_ScBroadcastServiceControlMessage"}
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"api_ms_win_service_private_l1_2_0_I_ScValidatePnPService"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_winrt_search_folder_l1_1_0_SEARCH_WriteAutoListContents"}
-{"/rva":1399104,"/size":0,"/vaddr":6443850048,"@id":"c_PmapEntries_ext_ms_win_shell32_shellfolders_l1_2_0"}
-{"/rva":1406656,"/size":0,"/vaddr":6443857600,"@id":"c_PmapEntries_ext_ms_win_wlan_onexui_l1_1_0"}
+{"/rva":1399088,"/size":0,"/vaddr":6443850032,"@id":"c_PmapEntries_ext_ms_win_shell32_shellfolders_l1_2_0"}
+{"/rva":1406640,"/size":0,"/vaddr":6443857584,"@id":"c_PmapEntries_ext_ms_win_wlan_onexui_l1_1_0"}
 {"/rva":1133088,"/size":0,"/vaddr":6443584032,"@id":"c_Pmap_api_ms_win_core_xstate_l1_1_0"}
 {"/rva":1198224,"/size":0,"/vaddr":6443649168,"@id":"c_Pmap_ext_ms_onecore_hnetcfg_l1_1_0"}
-{"/rva":1450744,"/size":0,"/vaddr":6443901688,"@id":"c_Pmap_wfdsconmgr"}
+{"/rva":1450728,"/size":0,"/vaddr":6443901672,"@id":"c_Pmap_wfdsconmgr"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_advapi32_eventlog_l1_1_0_OpenEventLogW"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_0_WinBioEnrollCommit"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_1_WinBioGetCredentialState"}

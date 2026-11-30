@@ -179,10 +179,10 @@
 {"/rva":1623824,"/size":0,"/vaddr":6444074768,"@id":"c_PmapEntries_shlwapi"}
 {"/rva":1096128,"/size":0,"/vaddr":6443547072,"@id":"c_Pmap_api_ms_win_core_biplmapi_l1_1_3"}
 {"/rva":1181760,"/size":0,"/vaddr":6443632704,"@id":"c_Pmap_api_ms_win_service_private_l1_1_0"}
-{"/rva":1376272,"/size":0,"/vaddr":6443827216,"@id":"c_Pmap_ext_ms_win_security_efswrt_l1_1_2"}
-{"/rva":1380864,"/size":0,"/vaddr":6443831808,"@id":"c_Pmap_ext_ms_win_sensors_utilities_private_l1_1_1"}
-{"/rva":1406864,"/size":0,"/vaddr":6443857808,"@id":"c_Pmap_ext_ms_win_wlan_scard_l1_1_0"}
-{"/rva":1454376,"/size":0,"/vaddr":6443905320,"@id":"c_Pmap_msdmo"}
+{"/rva":1376256,"/size":0,"/vaddr":6443827200,"@id":"c_Pmap_ext_ms_win_security_efswrt_l1_1_2"}
+{"/rva":1380848,"/size":0,"/vaddr":6443831792,"@id":"c_Pmap_ext_ms_win_sensors_utilities_private_l1_1_1"}
+{"/rva":1406848,"/size":0,"/vaddr":6443857792,"@id":"c_Pmap_ext_ms_win_wlan_scard_l1_1_0"}
+{"/rva":1454360,"/size":0,"/vaddr":6443905304,"@id":"c_Pmap_msdmo"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_mf_pal_l2_1_0_MFEnforceWhitelistITAs"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_defaultdiscovery_l1_1_0_GetSystemDefaultPackageForProtocol"}
 {"/rva":565136,"/size":0,"/vaddr":6443016080,"@id":"ext_ms_win_advapi32_lsa_l1_1_2_LsaCreateAccount"}

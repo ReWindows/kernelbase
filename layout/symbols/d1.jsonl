@@ -216,14 +216,14 @@
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"api_ms_win_service_private_l1_2_0_WaitServiceState"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHInvokeCommand"}
 {"/rva":1089792,"/size":0,"/vaddr":6443540736,"@id":"c_PmapEntries_api_ms_win_appmodel_state_l1_1_0"}
-{"/rva":1342128,"/size":0,"/vaddr":6443793072,"@id":"c_PmapEntries_ext_ms_win_ntuser_mouse_l1_1_0"}
-{"/rva":1380960,"/size":0,"/vaddr":6443831904,"@id":"c_PmapEntries_ext_ms_win_sensors_utilities_private_l1_1_2"}
+{"/rva":1342112,"/size":0,"/vaddr":6443793056,"@id":"c_PmapEntries_ext_ms_win_ntuser_mouse_l1_1_0"}
+{"/rva":1380944,"/size":0,"/vaddr":6443831888,"@id":"c_PmapEntries_ext_ms_win_sensors_utilities_private_l1_1_2"}
 {"/rva":1187744,"/size":0,"/vaddr":6443638688,"@id":"c_Pmap_api_ms_win_shell_shellcom_l1_1_0"}
 {"/rva":1302000,"/size":0,"/vaddr":6443752944,"@id":"c_Pmap_ext_ms_win_gdi_rgn_l1_1_0"}
 {"/rva":1307360,"/size":0,"/vaddr":6443758304,"@id":"c_Pmap_ext_ms_win_hyperv_computenetwork_l1_1_0"}
-{"/rva":1356272,"/size":0,"/vaddr":6443807216,"@id":"c_Pmap_ext_ms_win_ntuser_windowclass_l1_1_1"}
-{"/rva":1380432,"/size":0,"/vaddr":6443831376,"@id":"c_Pmap_ext_ms_win_sensors_core_private_l1_1_4"}
-{"/rva":1388192,"/size":0,"/vaddr":6443839136,"@id":"c_Pmap_ext_ms_win_shell_comctl32_window_l1_1_0"}
+{"/rva":1356256,"/size":0,"/vaddr":6443807200,"@id":"c_Pmap_ext_ms_win_ntuser_windowclass_l1_1_1"}
+{"/rva":1380416,"/size":0,"/vaddr":6443831360,"@id":"c_Pmap_ext_ms_win_sensors_core_private_l1_1_4"}
+{"/rva":1388176,"/size":0,"/vaddr":6443839120,"@id":"c_Pmap_ext_ms_win_shell_comctl32_window_l1_1_0"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_appmodel_daxcore_l1_1_2_GetAppExecutionAliasApplicationUserModelId"}
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"ext_ms_win_appmodel_usercontext_l1_1_0_GetDeviceIdForCurrentKeyEvent"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_biometrics_winbio_core_l1_1_1_WinBioEnrollDiscard"}
@@ -262,5 +262,5 @@
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_AssocQueryStringA"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_uiacore_l1_1_3_UiaRaiseTextEditTextChangedEvent"}
 {"/rva":564640,"/size":0,"/vaddr":6443015584,"@id":"ext_ms_win_wwan_wwapi_l1_1_1_Wwan2OpenDeviceServiceCommandSession"}
-{"/rva":1413640,"/size":0,"/vaddr":6443864584,"@id":"iNegNumber"}
+{"/rva":1413624,"/size":0,"/vaddr":6443864568,"@id":"iNegNumber"}
 {"/rva":529552,"/size":0,"/vaddr":6442980496,"@id":"sqlite3_value_blob"}

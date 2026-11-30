@@ -208,12 +208,12 @@
 {"/rva":1169120,"/size":0,"/vaddr":6443620064,"@id":"c_PmapEntries_api_ms_win_security_activedirectoryclient_l1_1_1"}
 {"/rva":1187760,"/size":0,"/vaddr":6443638704,"@id":"c_PmapEntries_api_ms_win_shell_shellfolders_l1_1_0"}
 {"/rva":1220608,"/size":0,"/vaddr":6443671552,"@id":"c_PmapEntries_ext_ms_win_com_clbcatq_l1_1_0"}
-{"/rva":1328528,"/size":0,"/vaddr":6443779472,"@id":"c_PmapEntries_ext_ms_win_ntuser_dialogbox_l1_1_0"}
+{"/rva":1328512,"/size":0,"/vaddr":6443779456,"@id":"c_PmapEntries_ext_ms_win_ntuser_dialogbox_l1_1_0"}
 {"/rva":1168672,"/size":0,"/vaddr":6443619616,"@id":"c_Pmap_api_ms_win_rtcore_ole32_clipboard_l1_1_1"}
-{"/rva":1327120,"/size":0,"/vaddr":6443778064,"@id":"c_Pmap_ext_ms_win_networking_xblconnectivity_l1_1_0"}
-{"/rva":1399344,"/size":0,"/vaddr":6443850288,"@id":"c_Pmap_ext_ms_win_shell32_shellfolders_l1_2_0"}
-{"/rva":1401456,"/size":0,"/vaddr":6443852400,"@id":"c_Pmap_ext_ms_win_uiacore_l1_1_1"}
-{"/rva":1455880,"/size":0,"/vaddr":6443906824,"@id":"c_Pmap_fhevents"}
+{"/rva":1327104,"/size":0,"/vaddr":6443778048,"@id":"c_Pmap_ext_ms_win_networking_xblconnectivity_l1_1_0"}
+{"/rva":1399328,"/size":0,"/vaddr":6443850272,"@id":"c_Pmap_ext_ms_win_shell32_shellfolders_l1_2_0"}
+{"/rva":1401440,"/size":0,"/vaddr":6443852384,"@id":"c_Pmap_ext_ms_win_uiacore_l1_1_1"}
+{"/rva":1455864,"/size":0,"/vaddr":6443906808,"@id":"c_Pmap_fhevents"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_mf_pal_l2_1_0_MFSVRPalUnregisterConstrainedStateChangeNotification"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_onecore_appmodel_emclient_l1_1_0_DeregisterResumedHostCallback"}
 {"/rva":564336,"/size":0,"/vaddr":6443015280,"@id":"ext_ms_win_appmodel_daxcore_l1_1_1_GetAppExecutionAliasApplicationUserModelId"}
