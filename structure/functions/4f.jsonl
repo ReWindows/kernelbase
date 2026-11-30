@@ -20,6 +20,7 @@
 {"@id":"DuplicateHandle","symbol_ids":["DuplicateHandle"]}
 {"@id":"FaxGetLoggingCategoriesA","symbol_ids":["FaxGetLoggingCategoriesA"]}
 {"@id":"FaxRegisterServiceProviderExW","symbol_ids":["FaxRegisterServiceProviderExW"]}
+{"@id":"FindNextFileNameW$fin$0","symbol_ids":["FindNextFileNameW$fin$0"]}
 {"@id":"FwRegNotifyDestroy","symbol_ids":["FwRegNotifyDestroy"]}
 {"@id":"GetAdjustObjectAttributesForPrivateNamespaceRoutine","symbol_ids":["GetAdjustObjectAttributesForPrivateNamespaceRoutine"]}
 {"@id":"GetFileTitleA","symbol_ids":["GetFileTitleA"]}

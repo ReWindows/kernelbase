@@ -47,3 +47,4 @@
 {"@id":"lineTranslateAddress","symbol_ids":["lineTranslateAddress"]}
 {"@id":"sqlite3_realloc","symbol_ids":["sqlite3_realloc"]}
 {"@id":"sqlite3_transfer_bindings","symbol_ids":["sqlite3_transfer_bindings"]}
+{"@id":"wil_RtlStagingConfig_QueryFeatureState","symbol_ids":["wil_RtlStagingConfig_QueryFeatureState"]}

@@ -18,6 +18,7 @@
 {"@id":"Dns_ReadPacketNameAllocate","symbol_ids":["Dns_ReadPacketNameAllocate"]}
 {"@id":"DriverStoreSetLogContext","symbol_ids":["DriverStoreSetLogContext"]}
 {"@id":"DusmSetAttributionMapping","symbol_ids":["DusmSetAttributionMapping"]}
+{"@id":"Feature_Servicing_40232177__private_IsEnabled","symbol_ids":["Feature_Servicing_40232177__private_IsEnabled"]}
 {"@id":"FileEncryptionStatusW","symbol_ids":["FileEncryptionStatusW","GopherGetLocatorTypeW","I_CryptReadTrustedPublisherDWORDValueFromRegistry","InternetGetPerSiteCookieDecisionW"]}
 {"@id":"FindFirstFileNameW","symbol_ids":["FindFirstFileNameW"]}
 {"@id":"ForwardGadgetMessage","symbol_ids":["ForwardGadgetMessage"]}

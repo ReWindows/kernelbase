@@ -1,6 +1,7 @@
 {"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"]}
 {"@id":"??4TestData@details@tip@@QEAAAEAU012@$$QEAU012@@Z","symbol_ids":["??4TestData@details@tip@@QEAAAEAU012@$$QEAU012@@Z"]}
 {"@id":"?AppendPathSegment@PathHelpers@Common@@SAJPEAVStringBufferBuilder@2@PEBG@Z","symbol_ids":["?AppendPathSegment@PathHelpers@Common@@SAJPEAVStringBufferBuilder@2@PEBG@Z","Common::PathHelpers::AppendPathSegment"]}
+{"@id":"?ConvertToStateError@CommonHelper@@SA?BJJJ@Z","symbol_ids":["?ConvertToStateError@CommonHelper@@SA?BJJJ@Z"]}
 {"@id":"?EnsureCapacity@Containers@WalkStructuredState@@AEAAJ_K@Z","symbol_ids":["?EnsureCapacity@Containers@WalkStructuredState@@AEAAJ_K@Z"]}
 {"@id":"?ParseApplicationUserModelId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z","symbol_ids":["?ParseApplicationUserModelId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z"]}
 {"@id":"?TpmCertGetHealthCorrelationId@@YAJPEAGPEAI0@Z","symbol_ids":["?TpmCertGetHealthCorrelationId@@YAJPEAGPEAI0@Z"]}

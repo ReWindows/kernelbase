@@ -6,6 +6,7 @@
 {"@id":"CmsInternalQueryInformationStorage","symbol_ids":["CmsInternalQueryInformationStorage"]}
 {"@id":"ConvertINetString","symbol_ids":["ConvertINetString"]}
 {"@id":"ConvertSchedPlusToRenTz","symbol_ids":["ConvertSchedPlusToRenTz"]}
+{"@id":"DsrDeviceHostNameUpdate","symbol_ids":["DsrDeviceHostNameUpdate"]}
 {"@id":"FilterConnectCommunicationPort","symbol_ids":["FilterConnectCommunicationPort"]}
 {"@id":"FindFirstStreamW","symbol_ids":["FindFirstStreamW"]}
 {"@id":"FwStaticFwPortEncode","symbol_ids":["FwStaticFwPortEncode"]}
@@ -45,3 +46,4 @@
 {"@id":"WsCreateWriter","symbol_ids":["WsCreateWriter"]}
 {"@id":"_ResizePseudoConsole","symbol_ids":["_ResizePseudoConsole"]}
 {"@id":"__imp_load_DsGetDomainControllerInfoWWorker","symbol_ids":["__imp_load_DsGetDomainControllerInfoWWorker"]}
+{"@id":"wil_details_HasTestState","symbol_ids":["wil_details_HasTestState"]}
