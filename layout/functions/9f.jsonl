@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1302944,"/size":249,"@id":"<lambda_b7132e9da0142bb2f39f7d0e42fb8ed9>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1303184,"/size":249,"@id":"<lambda_b7132e9da0142bb2f39f7d0e42fb8ed9>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41176,"/size":52,"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1023184,"/size":112,"@id":"?IsEmpty@Context_NoThrow@Cache@StateRepository@@QEAAJAEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1540972,"/size":172,"@id":"?WriteUint@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1215200,"/size":32,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAddClaimsToAdtParamsAt@@YAJPEAU_CLAIM_SECURITY_ATTRIB_INFO_FROM_TOKEN@@PEAU_SE_ADT_PARAMETER_ARRAY@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":979600,"/size":448,"@id":"ConsoleCallServerWithBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1641168,"/size":80,"@id":"FmsGetGdiLogicalFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1069056,"/size":180,"@id":"GetFileAttributesExFromAppW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1023200,"/size":112,"@id":"?IsEmpty@Context_NoThrow@Cache@StateRepository@@QEAAJAEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1541676,"/size":172,"@id":"?WriteUint@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1215440,"/size":32,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAddClaimsToAdtParamsAt@@YAJPEAU_CLAIM_SECURITY_ATTRIB_INFO_FROM_TOKEN@@PEAU_SE_ADT_PARAMETER_ARRAY@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":979072,"/size":448,"@id":"ConsoleCallServerWithBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1642496,"/size":80,"@id":"FmsGetGdiLogicalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069264,"/size":180,"@id":"GetFileAttributesExFromAppW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1365568,"/size":112,"@id":"GetIdForPackageDependencyContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1036592,"/size":16,"@id":"GetOverlappedResult_Win7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575744,"/size":672,"@id":"GetStringTableEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036608,"/size":16,"@id":"GetOverlappedResult_Win7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575136,"/size":672,"@id":"GetStringTableEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142064,"/size":432,"@id":"HeapWalk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1056768,"/size":64,"@id":"PerfpCompareCounterSets"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1167068,"/size":132,"@id":"QueryChpeConfiguration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1118032,"/size":96,"@id":"QueryIdleProcessorCycleTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":959120,"/size":288,"@id":"SetHandleInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1652768,"/size":48,"@id":"VidCreateExoPartition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1056976,"/size":64,"@id":"PerfpCompareCounterSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1167292,"/size":132,"@id":"QueryChpeConfiguration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1118240,"/size":96,"@id":"QueryIdleProcessorCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":958592,"/size":288,"@id":"SetHandleInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1654096,"/size":48,"@id":"VidCreateExoPartition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1405472,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c2bfac048f38f734398233ac42c3cb40> >::NotifyFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1188720,"/size":12,"@id":"wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__clone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1188960,"/size":12,"@id":"wistd::__function::__func<<lambda_45a1cd532c613e98ecd0c4af8a94cd35>,long __cdecl(fc::vector_nothrow<fc::change_sequence> &,unsigned __int64 *)>::__clone"}

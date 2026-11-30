@@ -1,20 +1,20 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1368380,"/size":397,"@id":"<lambda_590c8220c665c333fe882ceedfc6ee6b>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1172004,"/size":100,"@id":"?_Change_array@?$vector@EV?$allocator@E@std@@@std@@AEAAXQEAE_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1357320,"/size":88,"@id":"?ensure_data@?$tip_test@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@AEBAAEAV?$com_ptr_t@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1172244,"/size":100,"@id":"?_Change_array@?$vector@EV?$allocator@E@std@@@std@@AEAAXQEAE_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1356824,"/size":76,"@id":"?ensure_data@?$tip_test@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@@tip2@@AEBAAEAV?$com_ptr_t@V?$merged_data@U_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1363540,"/size":108,"@id":"?set_value@test_flag@tip2@@QEAAXPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1284636,"/size":180,"@id":"CleanupPredefinedHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1284876,"/size":180,"@id":"CleanupPredefinedHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22256,"/size":36,"@id":"ClosePackageInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770736,"/size":288,"@id":"ConsoleCallServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584368,"/size":2888,"@id":"EnumResourceLanguagesInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1637920,"/size":32,"@id":"GetAppImport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1228304,"/size":192,"@id":"GetApplicationRecoveryCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770128,"/size":288,"@id":"ConsoleCallServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583760,"/size":2888,"@id":"EnumResourceLanguagesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1639248,"/size":32,"@id":"GetAppImport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1228544,"/size":192,"@id":"GetApplicationRecoveryCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368768,"/size":976,"@id":"GetMBNoDefault"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924016,"/size":368,"@id":"LocalOpenUsers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648992,"/size":16,"@id":"PathBuildRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675904,"/size":112,"@id":"PcwEnumerateInstances"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1119296,"/size":96,"@id":"QuirkIsEnabledForProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1288512,"/size":1872,"@id":"RegQueryMultipleValuesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1139420,"/size":360,"@id":"SetUserOverrideSparse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923488,"/size":368,"@id":"LocalOpenUsers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1650320,"/size":16,"@id":"PathBuildRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675296,"/size":112,"@id":"PcwEnumerateInstances"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1119504,"/size":96,"@id":"QuirkIsEnabledForProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1288752,"/size":1872,"@id":"RegQueryMultipleValuesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1139628,"/size":360,"@id":"SetUserOverrideSparse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321808,"/size":584,"@id":"UrlGetPartA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1219605,"/size":18,"@id":"__imp_load_BaseWriteErrorElevationRequiredEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1294052,"/size":73,"@id":"wil::details::lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >::~lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1219845,"/size":18,"@id":"__imp_load_BaseWriteErrorElevationRequiredEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1294292,"/size":73,"@id":"wil::details::lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >::~lambda_call<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >"}

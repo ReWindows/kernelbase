@@ -1,20 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1295576,"/size":78,"@id":"<lambda_140c98d7e198015df79e7d9a7fc64da7>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1054568,"/size":312,"@id":"??$_Emplace_reallocate@AEBI@?$vector@IU?$allocator@I@details_abi@tip2@@@std@@AEAAPEAIQEAIAEBI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1637984,"/size":7,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1058208,"/size":228,"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601592,"/size":193,"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1104500,"/size":184,"@id":"?OpenByPackageSID@PackageFamilyIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1295816,"/size":78,"@id":"<lambda_140c98d7e198015df79e7d9a7fc64da7>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054776,"/size":312,"@id":"??$_Emplace_reallocate@AEBI@?$vector@IU?$allocator@I@details_abi@tip2@@@std@@AEAAPEAIQEAIAEBI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1639312,"/size":7,"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1058416,"/size":228,"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600984,"/size":193,"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1104708,"/size":184,"@id":"?OpenByPackageSID@PackageFamilyIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226988,"/size":148,"@id":"?StartObject@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637112,"/size":112,"@id":"?StartWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1036500,"/size":92,"@id":"BasepQueryDeviceCharacteristics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1204480,"/size":24,"@id":"ExpungeConsoleCommandHistoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636504,"/size":112,"@id":"?StartWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036516,"/size":92,"@id":"BasepQueryDeviceCharacteristics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1204720,"/size":24,"@id":"ExpungeConsoleCommandHistoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1424432,"/size":32,"@id":"GetConsoleOriginalTitleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":958688,"/size":60,"@id":"GetKernelObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1652400,"/size":8,"@id":"IncrSystemTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1671563,"/size":36,"@id":"LocalFlags$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":958160,"/size":60,"@id":"GetKernelObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653728,"/size":8,"@id":"IncrSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1672891,"/size":36,"@id":"LocalFlags$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285152,"/size":408,"@id":"PathIsURLW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614576,"/size":160,"@id":"RegDeleteKeyExInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1133972,"/size":140,"@id":"SaveThreadHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1658595,"/size":27,"@id":"WerpUnregisterMetadata$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1219093,"/size":18,"@id":"__imp_load_BasepCheckPplSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1533136,"/size":15,"@id":"wistd::__function::__func<<lambda_5d316730fe5e9f83277248936db55d6e>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613968,"/size":160,"@id":"RegDeleteKeyExInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1134180,"/size":140,"@id":"SaveThreadHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659923,"/size":27,"@id":"WerpUnregisterMetadata$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1219333,"/size":18,"@id":"__imp_load_BasepCheckPplSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1533840,"/size":15,"@id":"wistd::__function::__func<<lambda_5d316730fe5e9f83277248936db55d6e>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()"}
