@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":228236,"/size":524,"@id":"InsertSortHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29712,"/size":416,"@id":"LocalBaseRegSaveKeyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357376,"/size":48,"@id":"MoveFileExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439520,"/size":64,"@id":"PathIsUNCServerShareW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463888,"/size":80,"@id":"VirtualLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504720,"/size":32,"@id":"__imp_load_SHCoCreateInstanceWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439696,"/size":64,"@id":"PathIsUNCServerShareW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464064,"/size":80,"@id":"VirtualLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504896,"/size":32,"@id":"__imp_load_SHCoCreateInstanceWorker"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":238200,"/size":284,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435224,"/size":40,"@id":"?CloseHandleHelper@Common@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435400,"/size":40,"@id":"?CloseHandleHelper@Common@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342808,"/size":288,"@id":"BaseRegMapClassRegistrationKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397824,"/size":144,"@id":"GetSystemTimeAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":747280,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35232,"/size":112,"@id":"StrCmpNA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442304,"/size":336,"@id":"StrToInt64ExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412320,"/size":952,"@id":"_PrivCopyOffloadCapable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501392,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_sidebyside_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442480,"/size":336,"@id":"StrToInt64ExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412496,"/size":952,"@id":"_PrivCopyOffloadCapable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501568,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_sidebyside_l1_1_0_dll"}

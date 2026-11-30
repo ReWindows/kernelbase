@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":286784,"/size":980,"@id":"NlsUpdateCacheInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741888,"/size":96,"@id":"PathRemoveFileSpecA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":734528,"/size":112,"@id":"SetConsoleInputExeNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469344,"/size":112,"@id":"UrlGetLocationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469520,"/size":112,"@id":"UrlGetLocationW"}

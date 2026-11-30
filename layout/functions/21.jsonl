@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":236096,"/size":108,"@id":"?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":771660,"/size":312,"@id":"?FormatVersion@ReservedForLocalUse@@YA_NAEBUPACKAGE_VERSION@@IPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796512,"/size":68,"@id":"AddDllDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409888,"/size":96,"@id":"CharPrevA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410064,"/size":96,"@id":"CharPrevA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136592,"/size":80,"@id":"GetDynamicTimeZoneInformationRaw"}
 {"/cfg_edges":[],"/instructions":[],"/rva":727248,"/size":864,"@id":"IsGlobalizationUserSettingsKeyRedirected"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31056,"/size":16,"@id":"PackageNameAndPublisherIdFromFamilyName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460752,"/size":240,"@id":"SHRegGetUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460928,"/size":240,"@id":"SHRegGetUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691072,"/size":548,"@id":"SetLocaleInfoW"}

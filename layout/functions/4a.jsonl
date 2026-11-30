@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":693552,"/size":688,"@id":"Internal_EnumLanguageGroupLocales"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293592,"/size":104,"@id":"IsValidNumberFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667808,"/size":176,"@id":"StrToInt64ExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464592,"/size":40,"@id":"_AddMUIStringToCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499376,"/size":32,"@id":"__imp_load_BaseFreeAppCompatDataForProcessWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464768,"/size":40,"@id":"_AddMUIStringToCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499552,"/size":32,"@id":"__imp_load_BaseFreeAppCompatDataForProcessWorker"}

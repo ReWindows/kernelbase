@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":381808,"/size":96,"@id":"PathIsPrefixW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224056,"/size":232,"@id":"QueryRegDefaultSortingVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182672,"/size":80,"@id":"ReadProcessMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489712,"/size":76,"@id":"SetClientDynamicTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489888,"/size":76,"@id":"SetClientDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346928,"/size":64,"@id":"StrChrNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311744,"/size":32,"@id":"WaitForMultipleObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95600,"/size":352,"@id":"WaitForSingleObjectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499264,"/size":20,"@id":"__imp_load_BaseCleanupAppcompatCacheSupportWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501584,"/size":32,"@id":"__imp_load_DeactivateActCtxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499440,"/size":20,"@id":"__imp_load_BaseCleanupAppcompatCacheSupportWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501760,"/size":32,"@id":"__imp_load_DeactivateActCtxWorker"}

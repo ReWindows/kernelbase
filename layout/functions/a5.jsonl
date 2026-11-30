@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":286652,"/size":132,"@id":"GetHashNodeIfNamedLocaleExists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757152,"/size":112,"@id":"GetRoamingLastObservedChangeTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392080,"/size":688,"@id":"GetTempPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470384,"/size":32,"@id":"HeapLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470560,"/size":32,"@id":"HeapLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346624,"/size":48,"@id":"ResetWriteWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234116,"/size":260,"@id":"_ParseSourceString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501552,"/size":32,"@id":"__imp_load_QueryActCtxWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501728,"/size":32,"@id":"__imp_load_QueryActCtxWWorker"}

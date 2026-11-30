@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":186256,"/size":128,"@id":"CreateFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645184,"/size":64,"@id":"FreeGPOListInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":833248,"/size":192,"@id":"HeapSummary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495472,"/size":144,"@id":"IsCharAlphaNumericA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495648,"/size":144,"@id":"IsCharAlphaNumericA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213568,"/size":80,"@id":"IsValidLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428320,"/size":240,"@id":"SHRegWriteUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428496,"/size":240,"@id":"SHRegWriteUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":723504,"/size":588,"@id":"SetUserGeoID"}

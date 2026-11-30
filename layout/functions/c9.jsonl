@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25744,"/size":68,"@id":"CloseStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":827004,"/size":500,"@id":"DeleteVolumeNameForRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":800020,"/size":3756,"@id":"EnumResourceTypesInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476592,"/size":144,"@id":"GetFileVersionInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476768,"/size":144,"@id":"GetFileVersionInfoExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357424,"/size":48,"@id":"MoveFileWithProgressW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741984,"/size":32,"@id":"PathUnExpandEnvStringsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339452,"/size":68,"@id":"StateObjectListClear"}

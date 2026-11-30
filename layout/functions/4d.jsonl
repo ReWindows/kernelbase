@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":96968,"/size":212,"@id":"BasepCopyFileCallbackOld"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321040,"/size":368,"@id":"FindModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382672,"/size":208,"@id":"GetVersionExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505040,"/size":96,"@id":"IsSetSecurityInfoPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479292,"/size":60,"@id":"PerfpFindCounter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503392,"/size":32,"@id":"__imp_load_LeaveCriticalPolicySectionInternalWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499008,"/size":32,"@id":"__imp_load_PerfRegSetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505216,"/size":96,"@id":"IsSetSecurityInfoPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479468,"/size":60,"@id":"PerfpFindCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503568,"/size":32,"@id":"__imp_load_LeaveCriticalPolicySectionInternalWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499184,"/size":32,"@id":"__imp_load_PerfRegSetValue"}

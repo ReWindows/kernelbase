@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":247640,"/size":64,"@id":"?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54048,"/size":64,"@id":"?GetStateRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670556,"/size":372,"@id":"?_PrivDeleteUSKeyOrValueW@@YAJPEAXPEBGW4SHREGDEL_FLAGS@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422896,"/size":64,"@id":"AdjustTokenPrivileges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423072,"/size":64,"@id":"AdjustTokenPrivileges"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10752,"/size":132,"@id":"AppContainerRegisterSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223020,"/size":528,"@id":"ConsoleInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717472,"/size":308,"@id":"CreateAndMapFileSection"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":828832,"/size":384,"@id":"SetComputerNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75744,"/size":104,"@id":"StringCchLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230268,"/size":340,"@id":"_LoadGlobalCacheGeneration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507216,"/size":32,"@id":"api_ms_win_core_shutdown_l1_1_1_InitiateShutdownW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514784,"/size":16,"@id":"sqlite3_log"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507424,"/size":32,"@id":"api_ms_win_core_shutdown_l1_1_1_InitiateShutdownW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513840,"/size":80,"@id":"sqlite3_log"}

@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22064,"/size":172,"@id":"GetDurationFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353552,"/size":128,"@id":"GetNativeSystemInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824416,"/size":80,"@id":"GetProcessPriorityBoost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430800,"/size":160,"@id":"PsmIsValidKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503168,"/size":32,"@id":"__imp_load_AreThereVisibleShutdownScriptsInternalWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430976,"/size":160,"@id":"PsmIsValidKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503344,"/size":32,"@id":"__imp_load_AreThereVisibleShutdownScriptsInternalWorker"}

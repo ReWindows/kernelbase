@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":247704,"/size":96,"@id":"?DefaultDetectServer@URL@@AEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243276,"/size":200,"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":837120,"/size":160,"@id":"BasepGetComputerNameExWRtlAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456336,"/size":100,"@id":"FindNextChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434768,"/size":48,"@id":"InitializeSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423760,"/size":144,"@id":"MakeAbsoluteSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456512,"/size":100,"@id":"FindNextChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434944,"/size":48,"@id":"InitializeSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423936,"/size":144,"@id":"MakeAbsoluteSD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121764,"/size":140,"@id":"RtlStringCbCopyNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500928,"/size":32,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510944,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501104,"/size":32,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511120,"/size":12,"@id":"memset"}

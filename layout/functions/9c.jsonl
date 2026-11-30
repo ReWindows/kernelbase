@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":789936,"/size":200,"@id":"PerfSetULongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746464,"/size":408,"@id":"SHRegWriteUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391664,"/size":176,"@id":"TlsFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504128,"/size":32,"@id":"__imp_load_DsReadNgcKeyWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505856,"/size":128,"@id":"__tailMerge_ext_ms_win_security_efswrt_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504304,"/size":32,"@id":"__imp_load_DsReadNgcKeyWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506032,"/size":128,"@id":"__tailMerge_ext_ms_win_security_efswrt_l1_1_1_dll"}

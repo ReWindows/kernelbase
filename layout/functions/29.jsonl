@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":344608,"/size":32,"@id":"EnumUILanguagesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684144,"/size":64,"@id":"GetPtrCalData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299664,"/size":192,"@id":"Internal_EnumTimeFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476496,"/size":96,"@id":"IsCharAlphaNumericW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476672,"/size":96,"@id":"IsCharAlphaNumericW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200916,"/size":92,"@id":"LocaleNameIsSafe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741232,"/size":80,"@id":"PathIsUNCServerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21824,"/size":240,"@id":"PsmEqualApplication"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472448,"/size":64,"@id":"SetProcessPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472624,"/size":64,"@id":"SetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822080,"/size":64,"@id":"SetThreadDescription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470736,"/size":48,"@id":"SetThreadpoolThreadMinimum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470912,"/size":48,"@id":"SetThreadpoolThreadMinimum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":820432,"/size":544,"@id":"TzSpecificLocalTimeToSystemTimeEx"}

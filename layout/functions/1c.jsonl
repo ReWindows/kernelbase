@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":426464,"/size":40,"@id":"?GetAppModelPolicy@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64860,"/size":140,"@id":"?GetSettingInfo@StateAtom@@QEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426640,"/size":40,"@id":"?GetAppModelPolicy@@YAJPEAXW4AppModelPolicy_Type@@PEAW4AppModelPolicy_PolicyValue@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64992,"/size":140,"@id":"?GetSettingInfo@StateAtom@@QEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401856,"/size":1224,"@id":"BasepBuildPackageSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807840,"/size":48,"@id":"BasepUnicodeStringToAnsiSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441024,"/size":624,"@id":"GetTempFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479636,"/size":108,"@id":"PerfpCloseInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478180,"/size":404,"@id":"PerfpCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441200,"/size":624,"@id":"GetTempFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479812,"/size":108,"@id":"PerfpCloseInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478356,"/size":404,"@id":"PerfpCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120896,"/size":176,"@id":"PsmGetApplicationNameFromKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121616,"/size":148,"@id":"PsmGetPackageFullNameFromKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160288,"/size":496,"@id":"RegCreateKeyExInternalW"}

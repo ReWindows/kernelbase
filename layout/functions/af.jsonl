@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":322836,"/size":112,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226240,"/size":100,"@id":"ConsoleCopyStringToBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757872,"/size":32,"@id":"GetAlternatePackageRoots"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472512,"/size":256,"@id":"GetNormalizedBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472688,"/size":256,"@id":"GetNormalizedBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306528,"/size":1008,"@id":"GetVolumePathNamesForVolumeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822672,"/size":32,"@id":"IsEnclaveTypeSupported"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338048,"/size":68,"@id":"KeyStateListDestroy"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":384176,"/size":272,"@id":"ProcessIdToSessionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157572,"/size":60,"@id":"RestrictArguments"}
 {"/cfg_edges":[],"/instructions":[],"/rva":732160,"/size":48,"@id":"WriteConsoleOutputCharacterW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509168,"/size":32,"@id":"__imp_load_BasepCheckWinSaferRestrictions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509200,"/size":32,"@id":"__imp_load_NtVdm64CreateProcessInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501120,"/size":32,"@id":"__imp_load_QuirkIsEnabledWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508656,"/size":32,"@id":"__imp_load_TermsrvSetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509344,"/size":32,"@id":"__imp_load_BasepCheckWinSaferRestrictions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509376,"/size":32,"@id":"__imp_load_NtVdm64CreateProcessInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501296,"/size":32,"@id":"__imp_load_QuirkIsEnabledWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508832,"/size":32,"@id":"__imp_load_TermsrvSetKeySecurity"}

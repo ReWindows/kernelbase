@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":148280,"/size":52,"@id":"?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514720,"/size":16,"@id":"?CancelProcessEapAuthPacket@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512560,"/size":96,"@id":"?CancelProcessEapAuthPacket@@YAKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80628,"/size":92,"@id":"?IsProtectedProcess@@YAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244996,"/size":44,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92480,"/size":144,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":143184,"/size":176,"@id":"IsTokenRestricted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264800,"/size":2400,"@id":"LCMapStringEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22784,"/size":292,"@id":"NlsPadInt64ToUnicodeStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453136,"/size":192,"@id":"SetFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453312,"/size":192,"@id":"SetFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241968,"/size":96,"@id":"StrChrIW"}

@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":49940,"/size":196,"@id":"?RegQueryStringExpand@@YAJPEAUHKEY__@@PEBGPEAG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":794624,"/size":80,"@id":"AddAccessDeniedAceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343600,"/size":96,"@id":"BaseRegTranslateToUserClassKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413272,"/size":792,"@id":"CopyOffloadGetVolumeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490896,"/size":84,"@id":"GetFileAttributesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433728,"/size":56,"@id":"PcwCollectData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413448,"/size":792,"@id":"CopyOffloadGetVolumeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491072,"/size":84,"@id":"GetFileAttributesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433904,"/size":56,"@id":"PcwCollectData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":841264,"/size":160,"@id":"SHRegGetValueFromHKCUHKLM"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807616,"/size":128,"@id":"VirtualProtectFromApp"}

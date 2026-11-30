@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":390912,"/size":48,"@id":"SwitchedCloseHandleRaiseUMException_Current"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324624,"/size":192,"@id":"TlsSetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":818064,"/size":320,"@id":"WaitCommEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499536,"/size":32,"@id":"__imp_load_BaseReadAppCompatDataForProcessWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505616,"/size":32,"@id":"__imp_load_EfsClientEncryptFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499712,"/size":32,"@id":"__imp_load_BaseReadAppCompatDataForProcessWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505792,"/size":32,"@id":"__imp_load_EfsClientEncryptFileEx"}

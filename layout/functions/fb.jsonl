@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":323156,"/size":140,"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":797088,"/size":208,"@id":"EnumResourceLanguagesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":809104,"/size":208,"@id":"GetNamedPipeInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440016,"/size":16,"@id":"GetSecurityDescriptorLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440192,"/size":16,"@id":"GetSecurityDescriptorLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725360,"/size":264,"@id":"MinSortFindString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846112,"/size":32,"@id":"PSPropertyBag_ReadRECTL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483600,"/size":144,"@id":"PerfpReplyNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460688,"/size":64,"@id":"SetConsoleTextAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846224,"/size":32,"@id":"PSPropertyBag_ReadRECTL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483776,"/size":144,"@id":"PerfpReplyNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460864,"/size":64,"@id":"SetConsoleTextAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792656,"/size":152,"@id":"TelpReadGroupPolicySetting"}

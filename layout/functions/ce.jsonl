@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47792,"/size":144,"@id":"?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87480,"/size":52,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680960,"/size":80,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464736,"/size":64,"@id":"AddMandatoryAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464912,"/size":64,"@id":"AddMandatoryAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201344,"/size":180,"@id":"CreateWaitableTimerExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367792,"/size":48,"@id":"GetSecurityDescriptorControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707980,"/size":236,"@id":"IsValidSortId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297584,"/size":524,"@id":"ReadSettingsCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127888,"/size":304,"@id":"TzSpecificLocalTimeToSystemTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463424,"/size":208,"@id":"_GetMuiStringCacheID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463600,"/size":208,"@id":"_GetMuiStringCacheID"}

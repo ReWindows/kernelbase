@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":224548,"/size":184,"@id":"NlsConvertStringToIntegerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27584,"/size":12,"@id":"PackageSidFromFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252544,"/size":384,"@id":"ParseURLW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463968,"/size":112,"@id":"QueryThreadCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464144,"/size":112,"@id":"QueryThreadCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330320,"/size":80,"@id":"StrCmpNICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508592,"/size":32,"@id":"__imp_load_TermsrvDeleteKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508768,"/size":32,"@id":"__imp_load_TermsrvDeleteKey"}

@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36672,"/size":96,"@id":"LoadStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":765136,"/size":16,"@id":"PackageFullNameFromProductId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":818848,"/size":48,"@id":"QueryInterruptTimePrecise"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509136,"/size":32,"@id":"__imp_load_BaseIsDosApplication"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500480,"/size":32,"@id":"__imp_load_GetTimeFormatWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509312,"/size":32,"@id":"__imp_load_BaseIsDosApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500656,"/size":32,"@id":"__imp_load_GetTimeFormatWWorker"}

@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":395456,"/size":16,"@id":"LocalOpenClassesRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76848,"/size":80,"@id":"OpenStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":742944,"/size":80,"@id":"PathFindNextComponentA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480176,"/size":80,"@id":"PcwDisconnectCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480352,"/size":80,"@id":"PcwDisconnectCounterSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396736,"/size":232,"@id":"ReadFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170848,"/size":1600,"@id":"RegGetValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344256,"/size":80,"@id":"SetThreadInformation"}
