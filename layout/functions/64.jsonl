@@ -8,13 +8,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173792,"/size":896,"@id":"GetDriveTypeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473560,"/size":248,"@id":"GetLCIDFromTransientLanguageKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394080,"/size":80,"@id":"GetThreadPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516112,"/size":6,"@id":"HTTP2ProcessRuntimePostedEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516128,"/size":6,"@id":"HTTP2ProcessRuntimePostedEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37712,"/size":160,"@id":"HashData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708920,"/size":272,"@id":"NlsSqmUnspecifiedLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371008,"/size":16,"@id":"RegKrnSetDllHasThreadStateGlobal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":809104,"/size":288,"@id":"SetCommTimeouts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516448,"/size":6,"@id":"SfcInitProt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517664,"/size":10,"@id":"StrRetToBSTR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852608,"/size":48,"@id":"VE_CreateApplicationInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516464,"/size":6,"@id":"SfcInitProt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516576,"/size":10,"@id":"StrRetToBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852672,"/size":48,"@id":"VE_CreateApplicationInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501392,"/size":32,"@id":"__imp_load_SafeBaseRegGetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505264,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_windowserrorreporting_l1_1_1_dll"}

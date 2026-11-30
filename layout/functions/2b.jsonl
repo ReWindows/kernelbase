@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":660804,"/size":144,"@id":"?GetSchemeTypeAndFlagsA@@YA?AW4URL_SCHEME@@PEBDKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":748176,"/size":96,"@id":"?NotifyFailure@?$ThreadFailureCallbackFn@V<lambda_a7e2ac7161271bb339dcb3b223e76553>@@@details@wil@@UEAA_NAEBUFailureInfo@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853632,"/size":18,"@id":"BrandingLoadStringForEdition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853696,"/size":18,"@id":"BrandingLoadStringForEdition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96572,"/size":324,"@id":"ConvertTimeZoneMuiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190608,"/size":144,"@id":"GetEnvironmentVariableW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18432,"/size":112,"@id":"GetPublisherRootFolder"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":799184,"/size":48,"@id":"UnregisterBadMemoryNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663584,"/size":400,"@id":"UrlCompareA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799280,"/size":160,"@id":"VirtualProtectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517232,"/size":23,"@id":"WebGetCookies"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517248,"/size":23,"@id":"WebGetCookies"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647312,"/size":60,"@id":"_TlgCreateWsz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502528,"/size":32,"@id":"__imp_load_CheckDBCSEnabledExt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508816,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}

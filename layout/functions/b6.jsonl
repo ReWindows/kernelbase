@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":835584,"/size":400,"@id":"BaseRegLoadKeyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457584,"/size":64,"@id":"ChangeTimerQueueTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679904,"/size":112,"@id":"EnumCalendarInfoExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846208,"/size":15,"@id":"GdipCloneBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846240,"/size":15,"@id":"GdipCloneBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64608,"/size":124,"@id":"GetSystemAppDataKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":845664,"/size":14,"@id":"GetTopFolders"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261528,"/size":348,"@id":"NlsInitIsInteractiveUserProcess"}
