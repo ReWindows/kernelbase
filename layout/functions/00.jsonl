@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":123128,"/size":84,"@id":"DisableRegCachingForConstrainedImpersonation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517056,"/size":3,"@id":"DisplayUrlParseError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791529,"/size":32,"@id":"EnumResourceLanguagesInternal$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515152,"/size":6,"@id":"ImmGetCompositionStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515184,"/size":6,"@id":"ImmGetCompositionStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":728288,"/size":96,"@id":"PathFileExistsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494624,"/size":208,"@id":"PerfIncrementULongLongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499744,"/size":12,"@id":"RtlUnicodeStringToAnsiString"}
