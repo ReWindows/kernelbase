@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":821184,"/size":288,"@id":"GetThreadDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434320,"/size":64,"@id":"McGenEventRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434656,"/size":48,"@id":"SetSecurityDescriptorOwner"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515024,"/size":65536,"@id":"sqlite3_db_config"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514960,"/size":16,"@id":"sqlite3_db_config"}

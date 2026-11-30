@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":646048,"/size":112,"@id":"HasPolicyForegroundProcessingCompletedInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125808,"/size":132,"@id":"LocalFileTimeToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670928,"/size":144,"@id":"SHRegCreateUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513280,"/size":48,"@id":"SetHandleCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513296,"/size":48,"@id":"SetHandleCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376992,"/size":176,"@id":"SetThreadErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153424,"/size":96,"@id":"SizeofResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708672,"/size":220,"@id":"TestNameForScriptAndRegion"}

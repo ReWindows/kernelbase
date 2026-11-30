@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":340024,"/size":272,"@id":"EnumTableGetNextEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805600,"/size":16,"@id":"GetLargePageMinimum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291152,"/size":344,"@id":"GetUserDefaultLCID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846464,"/size":96,"@id":"PSPropertyBag_ReadSHORT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846336,"/size":80,"@id":"PSPropertyBag_ReadSHORT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485052,"/size":100,"@id":"PerfpValidateMachineName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153520,"/size":592,"@id":"RegEnumKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405392,"/size":296,"@id":"RegGetValueA"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":503536,"/size":32,"@id":"__imp_load_EnterCriticalPolicySectionInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501328,"/size":32,"@id":"__imp_load_QuirkIsEnabled2Worker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503408,"/size":32,"@id":"__imp_load_WaitForUserPolicyForegroundProcessingInternalWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507104,"/size":32,"@id":"ext_ms_win_kernel32_file_l1_1_0_OpenConsoleWStub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507168,"/size":32,"@id":"ext_ms_win_kernel32_file_l1_1_0_OpenConsoleWStub"}
