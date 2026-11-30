@@ -31,7 +31,7 @@
 {"/rva":2138216,"/size":0,"/vaddr":6444589160,"@id":"??_C@_0BI@DIDEBHDM@CryptSIPGetSealedDigest@"}
 {"/rva":2014720,"/size":0,"/vaddr":6444465664,"@id":"??_C@_0BJ@DKDEBAPH@SetStoragePolicySettings@"}
 {"/rva":2284704,"/size":0,"/vaddr":6444735648,"@id":"??_C@_0BJ@LPGEGJHP@CreateRecurrenceFromData@"}
-{"/rva":2444848,"/size":0,"/vaddr":6444895792,"@id":"??_C@_0BL@NIDNDABA@WHvEmulatorDestroyEmulator@"}
+{"/rva":2444912,"/size":0,"/vaddr":6444895856,"@id":"??_C@_0BL@NIDNDABA@WHvEmulatorDestroyEmulator@"}
 {"/rva":1952664,"/size":0,"/vaddr":6444403608,"@id":"??_C@_0BL@PFLAGDKI@DXCoreCreateAdapterFactory@"}
 {"/rva":2121368,"/size":0,"/vaddr":6444572312,"@id":"??_C@_0BM@BANEOMBF@BrCheckCallerIsAppContainer@"}
 {"/rva":2336528,"/size":0,"/vaddr":6444787472,"@id":"??_C@_0BM@DLJJBMMC@SLPersistRTSPayloadOverride@"}

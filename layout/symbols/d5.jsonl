@@ -41,10 +41,10 @@
 {"/rva":2186080,"/size":0,"/vaddr":6444637024,"@id":"??_C@_0BI@NJPIGKMI@FwTriggerUnregisterWait@"}
 {"/rva":2432144,"/size":0,"/vaddr":6444883088,"@id":"??_C@_0BI@OABJPCOL@ShutdownPlatformLibrary@"}
 {"/rva":1911112,"/size":0,"/vaddr":6444362056,"@id":"??_C@_0BJ@FGIGLEOL@LsaLookupUserAccountType@"}
-{"/rva":2444568,"/size":0,"/vaddr":6444895512,"@id":"??_C@_0BJ@FHEKHAML@FreeDeviceClaimsResponse@"}
+{"/rva":2444600,"/size":0,"/vaddr":6444895544,"@id":"??_C@_0BJ@FHEKHAML@FreeDeviceClaimsResponse@"}
 {"/rva":1960912,"/size":0,"/vaddr":6444411856,"@id":"??_C@_0BJ@IABIHJDF@NtGdiConvertMetafileRect@"}
 {"/rva":2190768,"/size":0,"/vaddr":6444641712,"@id":"??_C@_0BJ@JEMLFHLP@FwOpenOfflinePolicyStore@"}
-{"/rva":2444736,"/size":0,"/vaddr":6444895680,"@id":"??_C@_0BJ@LLOBBNDO@D3DKMTOpenAdapterFromHdc@"}
+{"/rva":2444664,"/size":0,"/vaddr":6444895608,"@id":"??_C@_0BJ@LLOBBNDO@D3DKMTOpenAdapterFromHdc@"}
 {"/rva":2368992,"/size":0,"/vaddr":6444819936,"@id":"??_C@_0BK@BKOLAPNB@DeleteAppContainerProfile@"}
 {"/rva":1995584,"/size":0,"/vaddr":6444446528,"@id":"??_C@_0BK@FANCBHNC@RasChapExt_InvokeConfigUI@"}
 {"/rva":2327120,"/size":0,"/vaddr":6444778064,"@id":"??_C@_0BK@GFJFBLPL@SetupDiCallClassInstaller@"}
@@ -53,7 +53,7 @@
 {"/rva":1988640,"/size":0,"/vaddr":6444439584,"@id":"??_C@_0BL@FONPMPPJ@ShutdownBlockReasonDestroy@"}
 {"/rva":2468664,"/size":0,"/vaddr":6444919608,"@id":"??_C@_0BL@HDLNACGN@RtlAllocateHeap?5?$CFu?5size?5?$CFu@"}
 {"/rva":1892160,"/size":0,"/vaddr":6444343104,"@id":"??_C@_0BM@IBNMMMAA@WindowsCompareStringOrdinal@"}
-{"/rva":2444912,"/size":0,"/vaddr":6444895856,"@id":"??_C@_0BM@IDINEFHB@WHvEmulatorTryMmioEmulation@"}
+{"/rva":2444848,"/size":0,"/vaddr":6444895792,"@id":"??_C@_0BM@IDINEFHB@WHvEmulatorTryMmioEmulation@"}
 {"/rva":1866408,"/size":0,"/vaddr":6444317352,"@id":"??_C@_0BM@KGHJNNIA@RemovePackageFromFamilyXref@"}
 {"/rva":1952368,"/size":0,"/vaddr":6444403312,"@id":"??_C@_0BN@BNHJFPBG@SetDriverPackageRestorePoint@"}
 {"/rva":1999984,"/size":0,"/vaddr":6444450928,"@id":"??_C@_0BN@GICAAGPL@CflGetTransitionScenarioData@"}
