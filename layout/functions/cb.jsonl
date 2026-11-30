@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":255524,"/size":59,"@id":"?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693296,"/size":32,"@id":"EnumSystemCodePagesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522066,"/size":42,"@id":"GetTempPathW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846880,"/size":19,"@id":"PSStrFormatByteSizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514368,"/size":9,"@id":"PathBuildRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846912,"/size":19,"@id":"PSStrFormatByteSizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514128,"/size":9,"@id":"PathBuildRootW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":730848,"/size":48,"@id":"ReadConsoleOutputCharacterA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":748256,"/size":16,"@id":"RegKrnSetTermsrvRegistryExtensionFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123696,"/size":78,"@id":"StringCopyWorkerW"}

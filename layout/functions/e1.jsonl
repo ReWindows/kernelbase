@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":396896,"/size":128,"@id":"VirtualAllocExNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509648,"/size":32,"@id":"__imp_load_BasepProcessInvalidImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519308,"/size":32,"@id":"`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507568,"/size":32,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507536,"/size":32,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath"}

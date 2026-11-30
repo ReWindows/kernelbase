@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":146624,"/size":400,"@id":"ReadFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336688,"/size":128,"@id":"SetConsoleInputExeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":797040,"/size":64,"@id":"SetPrivateObjectSecurityEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852816,"/size":32,"@id":"WTSCreateListenerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852704,"/size":32,"@id":"WTSCreateListenerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499008,"/size":32,"@id":"__imp_load_RemoteRegEnumKeyWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515232,"/size":15,"@id":"ldap_search_stW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515248,"/size":15,"@id":"ldap_search_stW"}

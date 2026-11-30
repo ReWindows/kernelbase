@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":83276,"/size":68,"@id":"?Reset@ShStrW@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10012,"/size":153,"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795456,"/size":96,"@id":"AddAuditAccessAceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847296,"/size":15,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847344,"/size":15,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649696,"/size":128,"@id":"CharPrevExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692960,"/size":112,"@id":"EnumCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328584,"/size":228,"@id":"EnumStateGetNextEnum"}

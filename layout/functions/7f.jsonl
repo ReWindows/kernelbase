@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":461488,"/size":80,"@id":"StrToIntA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":849184,"/size":21,"@id":"UrlEscapeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508512,"/size":32,"@id":"__imp_load_WerpGetDebugger"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849344,"/size":25,"@id":"wvnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849312,"/size":25,"@id":"wvnsprintfW"}

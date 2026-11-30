@@ -13,8 +13,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":847168,"/size":14,"@id":"PropVariantToBooleanVectorAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439168,"/size":192,"@id":"QueueUserAPC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460912,"/size":64,"@id":"RegisterGPNotificationInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851168,"/size":12,"@id":"ToplScheduleMerge"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851136,"/size":12,"@id":"ToplScheduleMerge"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522843,"/size":32,"@id":"TransactNamedPipe$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514928,"/size":15,"@id":"WebQueryHttpRequestOption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514944,"/size":15,"@id":"WebQueryHttpRequestOption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507984,"/size":32,"@id":"__imp_load_CheckAppXPackageBreakaway"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501376,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_quirks_l1_1_1_dll"}

@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":787696,"/size":816,"@id":"?ValidationThreadPoolCallback@AppIntegrityExtensions@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149696,"/size":48,"@id":"BaseSetLastNTError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36080,"/size":80,"@id":"BasepMoveFileCopyProgress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844608,"/size":20,"@id":"GdipCreateBitmapFromScan0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512976,"/size":10,"@id":"GetCacheServerConnection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844512,"/size":20,"@id":"GdipCreateBitmapFromScan0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513008,"/size":10,"@id":"GetCacheServerConnection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240896,"/size":48,"@id":"GetSidSubAuthorityCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154432,"/size":128,"@id":"GetTokenInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":755616,"/size":48,"@id":"GetWsChanges"}
