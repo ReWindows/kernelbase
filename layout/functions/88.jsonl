@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":413548,"/size":187,"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413564,"/size":187,"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63772,"/size":209,"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848468,"/size":168,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848484,"/size":168,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52536,"/size":136,"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578605,"/size":55,"@id":"BaseDllMapResourceIdW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578957,"/size":55,"@id":"BaseDllMapResourceIdW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37072,"/size":80,"@id":"GetFallbackDisplayName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216768,"/size":240,"@id":"GetUserOverrideWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364704,"/size":112,"@id":"IsCharAlphaW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478336,"/size":68,"@id":"MapPredefinedRegistryHandleToIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851408,"/size":144,"@id":"PathAddExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538928,"/size":14,"@id":"VariantInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1054976,"/size":16,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1040272,"/size":89,"@id":"lstrcpyn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":936976,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_99f23f91b2286eab4e8edf882d0000b1> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364720,"/size":112,"@id":"IsCharAlphaW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478608,"/size":68,"@id":"MapPredefinedRegistryHandleToIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851424,"/size":144,"@id":"PathAddExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539280,"/size":14,"@id":"VariantInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054992,"/size":16,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1040288,"/size":89,"@id":"lstrcpyn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936992,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_99f23f91b2286eab4e8edf882d0000b1> >::NotifyFailure"}
