@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1009272,"/size":36,"@id":"??1last_error_context@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1512564,"/size":556,"@id":"??R<lambda_9443019746813a5ed403f7443812cfad>@@QEBA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1512420,"/size":556,"@id":"??R<lambda_9443019746813a5ed403f7443812cfad>@@QEBA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839472,"/size":80,"@id":"??R?$__func@V<lambda_5f5f687fe09189baeef12f8a29d406bf>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650152,"/size":172,"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1393268,"/size":200,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1393124,"/size":200,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655472,"/size":108,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1156900,"/size":220,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641996,"/size":137,"@id":"?LookupDisplayName@AppContainerRegistration@@SAJQEAXPEAVStringBuffer@Common@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1315216,"/size":16,"@id":"DnsGetNetworkServers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1315072,"/size":16,"@id":"DnsGetNetworkServers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1033600,"/size":448,"@id":"FindFirstChangeNotificationW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284432,"/size":240,"@id":"GetPackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1041312,"/size":108,"@id":"ObjectCloseAuditAlarmW"}
@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1087248,"/size":416,"@id":"PathCommonPrefixA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172048,"/size":688,"@id":"RegCloseKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":957972,"/size":864,"@id":"WriteConsoleOutputInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1548624,"/size":25,"@id":"on_reload_change_tracking_list_changed_async"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635424,"/size":32,"@id":"ubrk_open"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1548480,"/size":25,"@id":"on_reload_change_tracking_list_changed_async"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1634928,"/size":32,"@id":"ubrk_open"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566588,"/size":240,"@id":"wil_QueryFeatureState"}

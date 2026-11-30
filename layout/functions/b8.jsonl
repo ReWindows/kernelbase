@@ -1,15 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84276,"/size":112,"@id":"??1?$_List_node_emplace_op2@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131120,"/size":72,"@id":"?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGAEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1268480,"/size":240,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1268336,"/size":240,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1076604,"/size":424,"@id":"?IncrementStatusVersion@Internal@ARI@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325360,"/size":144,"@id":"?PathIsVolumeGUIDWorker@@YA_NPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1362688,"/size":200,"@id":"?evaluate_flags@details@tip2@@YA_NAEBVtest_state@2@PEBUtest_requirement@2@11@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1556496,"/size":88,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1362544,"/size":200,"@id":"?evaluate_flags@details@tip2@@YA_NAEBVtest_state@2@PEBUtest_requirement@2@11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1556352,"/size":88,"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1049152,"/size":48,"@id":"AllocateLocallyUniqueId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185616,"/size":1696,"@id":"BaseRegOpenClassKeyFromLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1219056,"/size":6,"@id":"DiffTimeInMSec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769408,"/size":32,"@id":"EnumProcessModules"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1426992,"/size":112,"@id":"GetConsoleAliasExesLengthInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1426848,"/size":112,"@id":"GetConsoleAliasExesLengthInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":798368,"/size":208,"@id":"GetCurrentConsoleFontEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":964736,"/size":32,"@id":"GetCurrentDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746176,"/size":32,"@id":"GetProcessHeap"}
@@ -17,6 +17,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1053168,"/size":88,"@id":"K32QueryWorkingSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539296,"/size":1200,"@id":"LCMapStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1148896,"/size":80,"@id":"VirtualAllocFromApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1634560,"/size":7,"@id":"WfpRIORegisterBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1634064,"/size":7,"@id":"WfpRIORegisterBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1014800,"/size":236,"@id":"WriteStateAtomValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1235296,"/size":32,"@id":"api_ms_win_core_perfcounters_l1_1_0_PerfDecrementULongCounterValue"}

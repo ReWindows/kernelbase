@@ -1,26 +1,26 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1198956,"/size":2027,"@id":"<lambda_ab847ca6ef09e7e9991c2922a5556920>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131012,"/size":108,"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1471740,"/size":260,"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1507232,"/size":96,"@id":"??$_Make_heap_unchecked@PEAIU?$less@X@std@@@std@@YAXPEAI0U?$less@X@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1471596,"/size":260,"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1507088,"/size":96,"@id":"??$_Make_heap_unchecked@PEAIU?$less@X@std@@@std@@YAXPEAI0U?$less@X@0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659580,"/size":992,"@id":"?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1220128,"/size":48,"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1375204,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_BestEffortRemoveExtensionProgIds@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1375060,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_BestEffortRemoveExtensionProgIds@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1092000,"/size":48,"@id":"BaseFreeAppCompatDataForProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1163152,"/size":352,"@id":"BasepCsvEnableDirectIO"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1053656,"/size":376,"@id":"BasepInitializeNtCopyChunkContexts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":804256,"/size":2096,"@id":"BasepLoadLibraryAsDataFileInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1151040,"/size":128,"@id":"CreateEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1612876,"/size":48,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1612764,"/size":48,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1160064,"/size":140,"@id":"GetCurrentPackageContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638448,"/size":104,"@id":"GetSortHashValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":809356,"/size":200,"@id":"IsValidCurrencyFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1638512,"/size":11,"@id":"LsCreateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1638016,"/size":11,"@id":"LsCreateContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318944,"/size":1792,"@id":"PathCchCombineEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792048,"/size":96,"@id":"QueryUnbiasedInterruptTimePrecise"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1566896,"/size":352,"@id":"ReclaimVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1566752,"/size":352,"@id":"ReclaimVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1156032,"/size":212,"@id":"RtlStringCchCatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":923984,"/size":112,"@id":"SHCoCreateInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1603824,"/size":304,"@id":"SetupComm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1603712,"/size":304,"@id":"SetupComm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1078080,"/size":172,"@id":"SubscribeStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1095352,"/size":184,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1408976,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_b4fe8c3f041ef704305c8b82ba7af9fb> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1408832,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_b4fe8c3f041ef704305c8b82ba7af9fb> >::NotifyFailure"}

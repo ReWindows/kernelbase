@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1487648,"/size":596,"@id":"??$ReportTestResult@$04$09@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1487504,"/size":596,"@id":"??$ReportTestResult@$04$09@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1183124,"/size":216,"@id":"??$_Reallocate_grow_by@V<lambda_f3a66ab6a0570788f31503db83886f49>@@_KPEBD_K@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_f3a66ab6a0570788f31503db83886f49>@@_KPEBD2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92532,"/size":252,"@id":"?Get@PackageIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Package_NoThrow@234@AEAV6234@AEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1263384,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1332308,"/size":412,"@id":"?ResetState@StateSpace@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1263240,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1332164,"/size":412,"@id":"?ResetState@StateSpace@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576452,"/size":184,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60244,"/size":612,"@id":"?TestQueryData@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAAHPEAUHTIPTEST__@@W4TestQueryOptions@@IAEAUTestInfo@TestInfo_ODR_guard@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1147340,"/size":20,"@id":"?swap@?$unique_ptr@UProcessTestData@details@tip2@@U?$default_delete@UProcessTestData@details@tip2@@@std@@@std@@QEAAXAEAV12@@Z"}
@@ -10,13 +10,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":303168,"/size":2128,"@id":"CompareStringOrdinalNullTerminated"}
 {"/cfg_edges":[],"/instructions":[],"/rva":918144,"/size":448,"@id":"ConsoleCallServerGeneric"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1064648,"/size":376,"@id":"CsrBasepDefineDosDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636208,"/size":37,"@id":"EnumExtKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635712,"/size":37,"@id":"EnumExtKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839552,"/size":164,"@id":"ExpandEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1014448,"/size":32,"@id":"GetCurrentThreadStackLimits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1659994,"/size":34,"@id":"GetFileVersionInfoSizeExW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659498,"/size":34,"@id":"GetFileVersionInfoSizeExW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718048,"/size":164,"@id":"GetSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315088,"/size":256,"@id":"PathCchAppend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":911600,"/size":672,"@id":"RegOpenUserClassesRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493132,"/size":492,"@id":"WerpUnregisterRuntimeExceptionModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1305696,"/size":32,"@id":"_cexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1536112,"/size":15,"@id":"wistd::__function::__func<<lambda_24719cf07ebb5e7f60c58a2f9f5be2fb>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1305552,"/size":32,"@id":"_cexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1535968,"/size":15,"@id":"wistd::__function::__func<<lambda_24719cf07ebb5e7f60c58a2f9f5be2fb>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()"}

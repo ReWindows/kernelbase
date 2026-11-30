@@ -1,23 +1,23 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":117476,"/size":380,"@id":"??$get_token_information_nothrow@U_TOKEN_USER@@$0A@@wil@@YAJAEAV?$unique_ptr@U_TOKEN_USER@@Utoken_info_deleter@details@wil@@@wistd@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1187744,"/size":68,"@id":"??0?$function@$$A6AJAEAV?$vector_nothrow@I@fc@@PEA_K@Z@wistd@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81516,"/size":68,"@id":"??1ProcessTestData@details@tip2@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1373120,"/size":56,"@id":"??_GStringBuffer@Common@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1372976,"/size":56,"@id":"??_GStringBuffer@Common@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650620,"/size":144,"@id":"?ConvertSidToString@SidHelper@Common@@SAJQEAXPEAVStringBuffer@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1536852,"/size":216,"@id":"?Destroy@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1536708,"/size":216,"@id":"?Destroy@?$ActivityBase@VFeatureTuningTelemetry@details@fc@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87716,"/size":104,"@id":"?NtSidToString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1516912,"/size":260,"@id":"?ReleaseTestHandle@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAAXAEAUStoredTestData@23@PEAUStoredProps@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1361540,"/size":548,"@id":"?evaluate@_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1554380,"/size":188,"@id":"?reserve@?$vector_nothrow@Usubscription@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1516768,"/size":260,"@id":"?ReleaseTestHandle@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAAXAEAUStoredTestData@23@PEAUStoredProps@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1361396,"/size":548,"@id":"?evaluate@_tip_AddDependencyToProcessPackageGraphInboxScenarioTipTest@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1554236,"/size":188,"@id":"?reserve@?$vector_nothrow@Usubscription@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1161452,"/size":276,"@id":"AssembleRegistryString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1111200,"/size":320,"@id":"BasepRemotePrefetchSource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275072,"/size":224,"@id":"CreateFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1639200,"/size":11,"@id":"DirNotifyRegister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1243632,"/size":64,"@id":"FreeGPOListInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1638704,"/size":11,"@id":"DirNotifyRegister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1243488,"/size":64,"@id":"FreeGPOListInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":801184,"/size":320,"@id":"GlobalLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1622208,"/size":208,"@id":"HeapSummary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1621712,"/size":208,"@id":"HeapSummary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463120,"/size":256,"@id":"IsCharAlphaNumericA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":818640,"/size":176,"@id":"IsValidLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146976,"/size":304,"@id":"SHRegWriteUSValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1301648,"/size":28,"@id":"SetUserGeoID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1301504,"/size":28,"@id":"SetUserGeoID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1235456,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l2_1_0_ChangeServiceConfig2A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1408912,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_5daaee1bf2a8c1d8e46eb1bbf8bac307> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1408768,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_5daaee1bf2a8c1d8e46eb1bbf8bac307> >::NotifyFailure"}
