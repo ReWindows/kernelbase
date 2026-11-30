@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":758252,"/size":164,"@id":"?CheckIfExists@StateChangeNotification@@SAJPEAVStateSpace@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248928,"/size":108,"@id":"?Contract@URL_STRING@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672656,"/size":140,"@id":"?FeedMkServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850176,"/size":16,"@id":"?GetDeviceDebugState@@YAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842608,"/size":48,"@id":"?GetDeviceDebugState@@YAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408556,"/size":468,"@id":"?SHUrlEscape@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152080,"/size":1248,"@id":"CreateProcessInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367904,"/size":480,"@id":"DeleteFileW"}

@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":795808,"/size":80,"@id":"InstallELAMCertificateInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376864,"/size":64,"@id":"RevertToSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9268,"/size":60,"@id":"RtlpGetLastBias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848112,"/size":1344,"@id":"SHDefWindowProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848240,"/size":736,"@id":"SHDefWindowProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807984,"/size":64,"@id":"SetFileApisToANSI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509824,"/size":32,"@id":"__imp_load_BaseDestroyVDMEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510144,"/size":128,"@id":"__tailMerge_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506576,"/size":32,"@id":"api_ms_win_core_psm_appnotify_l1_1_0_RegisterAppStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506320,"/size":32,"@id":"api_ms_win_core_psm_appnotify_l1_1_0_RegisterAppStateChangeNotification"}

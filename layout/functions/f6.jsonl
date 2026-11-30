@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":245040,"/size":380,"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53724,"/size":324,"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":758416,"/size":76,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849456,"/size":656,"@id":"CreateDirect3D11DeviceFromDXGIDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851824,"/size":32,"@id":"CreateDirect3D11DeviceFromDXGIDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327056,"/size":192,"@id":"CreateMutexExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151856,"/size":96,"@id":"GetModuleHandleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487780,"/size":124,"@id":"LocalBaseRegUnLoadKey"}

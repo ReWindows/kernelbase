@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":243604,"/size":92,"@id":"?BreakQuery@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4188,"/size":84,"@id":"?IsValidOverride@StateFileTime@@SA_NAEBU_FILETIME@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507040,"/size":16,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserSize64@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506560,"/size":16,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserSize64@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431232,"/size":48,"@id":"AddAccessAllowedAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497312,"/size":12,"@id":"DbgPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327296,"/size":456,"@id":"EnumSystemGeoID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843440,"/size":64,"@id":"FmsGetGDILogFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843344,"/size":64,"@id":"FmsGetGDILogFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142384,"/size":368,"@id":"GetFileVersionInfoSizeExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300784,"/size":336,"@id":"Internal_EnumDateFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430192,"/size":64,"@id":"StrCmpLogicalW"}
