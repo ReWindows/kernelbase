@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268576,"/size":686,"@id":"?CheckIfProgIdExistsForUser@@YAJAEAVRegistryKey@Common@@PEAXAEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268020,"/size":40,"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":915084,"/size":244,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1081264,"/size":144,"@id":"DebugActiveProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1058720,"/size":112,"@id":"GetCurrentConsoleFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":914124,"/size":244,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1080304,"/size":144,"@id":"DebugActiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1057760,"/size":112,"@id":"GetCurrentConsoleFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208272,"/size":128,"@id":"GetModuleHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524080,"/size":96,"@id":"GetPackagePathByFullName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":975316,"/size":258,"@id":"LogRuntimeDestroyPackageFamilyRegistryEnumerateError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":974356,"/size":258,"@id":"LogRuntimeDestroyPackageFamilyRegistryEnumerateError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202624,"/size":288,"@id":"OpenFileMappingW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573584,"/size":36,"@id":"ReadConsoleOutputW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854888,"/size":3496,"@id":"SetLocaleInfoHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573824,"/size":36,"@id":"ReadConsoleOutputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853928,"/size":3496,"@id":"SetLocaleInfoHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296896,"/size":208,"@id":"VerLanguageNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584288,"/size":32,"@id":"_purecall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1008080,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_803b47d287fb52d80ca29ddb186e5523> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584528,"/size":32,"@id":"_purecall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1007120,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_803b47d287fb52d80ca29ddb186e5523> >::NotifyFailure"}

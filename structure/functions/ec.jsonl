@@ -9,7 +9,6 @@
 {"@id":"EnumResourceTypesInternal$fin$0","symbol_ids":["EnumResourceTypesInternal$fin$0"]}
 {"@id":"GetConsoleAliasW","symbol_ids":["GetConsoleAliasW"]}
 {"@id":"GetSortNodeFromToken","symbol_ids":["GetSortNodeFromToken"]}
-{"@id":"GetTempPathFamilyUnicodeToAnsiHelper","symbol_ids":["GetTempPathFamilyUnicodeToAnsiHelper"]}
 {"@id":"GetUserDefaultLangID","symbol_ids":["GetUserDefaultLangID"]}
 {"@id":"NetGetAnyDCName","symbol_ids":["NetGetAnyDCName","NetGetDCName","NetpGetLsaHandle","NetpQueryService","WebCreateSession","WebCreateUri","WebInitialize"]}
 {"@id":"NlsConvertGroupingStringToUINT","symbol_ids":["NlsConvertGroupingStringToUINT"]}
