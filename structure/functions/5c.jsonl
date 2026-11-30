@@ -2,8 +2,10 @@
 {"@id":"??$parse_type@G@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@G@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
 {"@id":"?CDPInitializeSGPowerOnPacket@@YAJPEBD@Z","symbol_ids":["?CDPInitializeSGPowerOnPacket@@YAJPEBD@Z","NdrpReleaseTypeFormatString"]}
 {"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentVariantState@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?MFIsFeatureEnabled@@YAHW4MF_DEPENDENT_FEATURE@@@Z","symbol_ids":["?MFIsFeatureEnabled@@YAHW4MF_DEPENDENT_FEATURE@@@Z"]}
 {"@id":"?MergeCachedResults@details@tip2@@YAXAEAV?$vector@UAggregateReport@details@tip2@@U?$allocator@UAggregateReport@details@tip2@@@details_abi@3@@std@@AEBV?$map@UAggregateReportId@details@tip2@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip2@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip2@@UAggregateReportData@23@@std@@@details_abi@3@@4@@Z","symbol_ids":["?MergeCachedResults@details@tip2@@YAXAEAV?$vector@UAggregateReport@details@tip2@@U?$allocator@UAggregateReport@details@tip2@@@details_abi@3@@std@@AEBV?$map@UAggregateReportId@details@tip2@@UAggregateReportData@23@U?$less@UAggregateReportId@details@tip2@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@details@tip2@@UAggregateReportData@23@@std@@@details_abi@3@@4@@Z"]}
+{"@id":"?MetadataFree@Provider@tld@@CAXPEAE@Z","symbol_ids":["?MetadataFree@Provider@tld@@CAXPEAE@Z"]}
 {"@id":"?StringIsGUIDWorker@@YA_NPEBG@Z","symbol_ids":["?StringIsGUIDWorker@@YA_NPEBG@Z"]}
 {"@id":"BrGetBrokeredEventInfo2","symbol_ids":["BrGetBrokeredEventInfo2"]}
 {"@id":"CoInternetGetSession","symbol_ids":["CoInternetGetSession"]}

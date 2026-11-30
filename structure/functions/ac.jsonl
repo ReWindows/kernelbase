@@ -5,7 +5,8 @@
 {"@id":"?CreateQueryStringBuilder@@YAJPEAPEAUIQueryStringBuilder@@@Z","symbol_ids":["?CreateQueryStringBuilder@@YAJPEAPEAUIQueryStringBuilder@@@Z"]}
 {"@id":"?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","symbol_ids":["?FormUrlCombineResultW@@YAJPEBG0PEAGPEAKK@Z","FormUrlCombineResultW"]}
 {"@id":"?KerbClientDecryptPacCredentials@@YAJPEAU_KERB_ENCRYPTION_KEY@@KKKPEAEPEAPEAU_SECPKG_SUPPLEMENTAL_CRED_ARRAY@@@Z","symbol_ids":["?KerbClientDecryptPacCredentials@@YAJPEAU_KERB_ENCRYPTION_KEY@@KKKPEAEPEAPEAU_SECPKG_SUPPLEMENTAL_CRED_ARRAY@@@Z"]}
-{"@id":"?assign@?$vector_nothrow@Uchange_sequence@fc@@@fc@@QEAA_NAEBV12@@Z","symbol_ids":["?assign@?$vector_nothrow@Uchange_sequence@fc@@@fc@@QEAA_NAEBV12@@Z"]}
+{"@id":"?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@QEAAX_NW4Variant_FTOnLastProcessPromotion@@W4VariantReportingKind@3@_K@Z","symbol_ids":["?ReportVariantUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FTOnLastProcessPromotion@@@details@wil@@QEAAX_NW4Variant_FTOnLastProcessPromotion@@W4VariantReportingKind@3@_K@Z"]}
+{"@id":"?SetEvent@details@wil@@YAXPEAX@Z","symbol_ids":["?SetEvent@details@wil@@YAXPEAX@Z"]}
 {"@id":"?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z","symbol_ids":["?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z"]}
 {"@id":"AppCacheCreateAndCommitFile","symbol_ids":["AppCacheCreateAndCommitFile"]}
 {"@id":"CM_Get_Device_ID_Size_Ex#1","symbol_ids":["CM_Get_Device_ID_Size_Ex","CM_Get_Parent_Ex"]}

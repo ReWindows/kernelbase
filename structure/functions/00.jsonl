@@ -1,6 +1,8 @@
+{"@id":"??$AddField@D@?$EventBuilder@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAAXPEBDW4Type@1@I@Z","symbol_ids":["??$AddField@D@?$EventBuilder@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAAXPEBDW4Type@1@I@Z"]}
+{"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAJ@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
+{"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAE@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
 {"@id":"??1Activation_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1Activation_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"]}
 {"@id":"??1PackageFamily_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ","symbol_ids":["??1PackageFamily_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ"]}
-{"@id":"?ComputeSystemFlags@details@fc@@YA?AUComputeSystemFlagsResult@12@XZ","symbol_ids":["?ComputeSystemFlags@details@fc@@YA?AUComputeSystemFlagsResult@12@XZ"]}
 {"@id":"?Get@ProtocolIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Protocol_NoThrow@234@AEAV6234@AEA_N@Z","symbol_ids":["?Get@ProtocolIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@Protocol_NoThrow@234@AEAV6234@AEA_N@Z"]}
 {"@id":"?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetStateRootFolderBase"]}
 {"@id":"?PAL_OpenProcessForQuery@Nfp@@YAJHKPEAPEAX@Z","symbol_ids":["?PAL_OpenProcessForQuery@Nfp@@YAJHKPEAPEAX@Z"]}

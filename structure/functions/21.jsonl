@@ -1,9 +1,7 @@
 {"@id":"?AppendString@StringBuilder@Common@@QEAAJPEBG@Z","symbol_ids":["?AppendString@StringBuilder@Common@@QEAAJPEBG@Z","Common::StringBuilder::AppendString"]}
 {"@id":"?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"]}
 {"@id":"?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1W4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1W4CacheFlags@1234@AEAV1234@AEA_N@Z","StateRepository::Cache::Entity::PackageExternalLocation_NoThrow::GetByUserAndPackage"]}
-{"@id":"?QueryWnfForChangeTime@details@fc@@YAJW4change_time@2@PEA_NPEA_KPEAPEAX@Z","symbol_ids":["?QueryWnfForChangeTime@details@fc@@YAJW4change_time@2@PEA_NPEA_KPEAPEAX@Z"]}
 {"@id":"?TpmRetrieveHealthCertOrReschedule@@YAJPEAGHH@Z","symbol_ids":["?TpmRetrieveHealthCertOrReschedule@@YAJPEAGHH@Z"]}
-{"@id":"?erase@?$vector_nothrow@I@fc@@QEAAXPEAI@Z","symbol_ids":["?erase@?$vector_nothrow@I@fc@@QEAAXPEAI@Z"]}
 {"@id":"AddDllDirectory","symbol_ids":["AddDllDirectory"]}
 {"@id":"CACountCAs","symbol_ids":["CACountCAs","CACountCertTypes","MAPIFreeBuffer","MSResamplerxReset","SHGetSizeShared","ToplEdgeGetWeight","ToplGraphNumberOfVertices","ToplListNumberOfElements","ToplScheduleDuration","ToplScheduleMaxUnavailable","ToplScheduleNumEntries","ToplVertexGetId","ToplVertexNumberOfInEdges","ToplVertexNumberOfOutEdges","WIMGetImageCount","WerpAuxmdDumpRegisteredBlocks","pSetupGetQueueFlags"]}
 {"@id":"CStdStubBuffer_AddRef","symbol_ids":["CStdStubBuffer_AddRef"]}

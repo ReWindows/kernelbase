@@ -10,7 +10,9 @@
 {"@id":"?TestUnlockData@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAAXPEAUHTIPTEST__@@W4TestUnlockOptions@@PEBDAEAUTestInfo@TestInfo_ODR_guard@@@Z","symbol_ids":["?TestUnlockData@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAAXPEAUHTIPTEST__@@W4TestUnlockOptions@@PEBDAEAUTestInfo@TestInfo_ODR_guard@@@Z"]}
 {"@id":"?Tpm2SetWindowsNvBit@@YAJW4Tpm2WindowsNvBit@@@Z","symbol_ids":["?Tpm2SetWindowsNvBit@@YAJW4Tpm2WindowsNvBit@@@Z"]}
 {"@id":"?WldpTraceLoggingWDACBlockDialogShown@@YAXPEBGJU_GUID@@0@Z","symbol_ids":["?WldpTraceLoggingWDACBlockDialogShown@@YAXPEBGJU_GUID@@0@Z"]}
+{"@id":"?compute_system_flags_impl@details@fc@@YA?AUComputeSystemFlagsResult@12@W4SystemEnvironmentFlags@12@@Z","symbol_ids":["?compute_system_flags_impl@details@fc@@YA?AUComputeSystemFlagsResult@12@W4SystemEnvironmentFlags@12@@Z"]}
 {"@id":"?efswrt_GetEnterpriseActionForCopy@@YAJPEAX0PEBG1KHHPEAPEAGPEAK@Z","symbol_ids":["?efswrt_GetEnterpriseActionForCopy@@YAJPEAX0PEBG1KHHPEAPEAGPEAK@Z"]}
+{"@id":"?insert@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KQEBD0@Z","symbol_ids":["?insert@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KQEBD0@Z"]}
 {"@id":"AutoEnrollWizard","symbol_ids":["AutoEnrollWizard"]}
 {"@id":"BasepCopyFileExW$fin$0","symbol_ids":["BasepCopyFileExW$fin$0"]}
 {"@id":"CdplSetIsPolicyEnabledForCurrentUser","symbol_ids":["CdplSetIsPolicyEnabledForCurrentUser","CheckInitDde","CtfImmSetCiceroStartInThread","DCompositionBoostCompositorClock","DsrWriteAutoJoinSvcTriggerEvent","DwmEnableMMCSS","DwmpBeginTransitionRequest","DwmpEnableRedirection","DwmpEndTransitionRequest","EdpSetSourceIsEnlightenedForClipboard","EnableTheming","TetheringSetIsPeerlessTimeoutEnabled","myDoesDSExist"]}

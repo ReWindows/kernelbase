@@ -7,6 +7,7 @@
 {"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"]}
 {"@id":"?StartSigningFidoClientData@@YAJPEAXPEBG@Z","symbol_ids":["?StartSigningFidoClientData@@YAJPEAXPEBG@Z","PdhUpdateLogW"]}
 {"@id":"?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z","symbol_ids":["?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z","_PrivOpenNonRelativeUSKeyW"]}
+{"@id":"?__clone@?$__func@V<lambda_00863dc8cfaf620d27650c33f81bc808>@@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@23@@Z","symbol_ids":["?__clone@?$__func@V<lambda_00863dc8cfaf620d27650c33f81bc808>@@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AXAEBUon_last_process_promotion_payload@fc@@@Z@23@@Z"]}
 {"@id":"AppCacheGetInfo","symbol_ids":["AppCacheGetInfo"]}
 {"@id":"BasepConvertMitigationPolicyFlags","symbol_ids":["BasepConvertMitigationPolicyFlags"]}
 {"@id":"CCGLaunch","symbol_ids":["CCGLaunch"]}

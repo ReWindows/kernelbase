@@ -5,6 +5,7 @@
 {"@id":"?IsError@details@fc@@YA_NW4__FC_Report_Kind@@@Z","symbol_ids":["?IsError@details@fc@@YA_NW4__FC_Report_Kind@@@Z"]}
 {"@id":"?ReportRegReadErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z","symbol_ids":["?ReportRegReadErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z","StateChangeNotification::ReportRegReadErrorIfNeeded"]}
 {"@id":"?StringCchCatA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCatA@@YAJPEAD_KPEBD@Z"]}
+{"@id":"?_Calculate_growth@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBA_K_K@Z","symbol_ids":["?_Calculate_growth@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBA_K_K@Z"]}
 {"@id":"?_ExpandEnvironmentStringSimple@@YAKPEAXPEBDPEADK@Z","symbol_ids":["?_ExpandEnvironmentStringSimple@@YAKPEAXPEBDPEADK@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Tip2@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Tip2@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AttachVirtualDisk","symbol_ids":["AttachVirtualDisk"]}

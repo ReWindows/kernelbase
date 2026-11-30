@@ -4,6 +4,7 @@
 {"@id":"?KerbClientVerifyEncryptedChallengePaData@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAUKERB_PA_DATA@@PEAE@Z","symbol_ids":["?KerbClientVerifyEncryptedChallengePaData@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAUKERB_PA_DATA@@PEAE@Z"]}
 {"@id":"?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","symbol_ids":["?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z","StateChangeNotification::ReadStateName"]}
 {"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z","symbol_ids":["?StringCchCopyNA@@YAJPEAD_KPEBD1@Z","StringCchCopyNA"]}
+{"@id":"?_Throw_bad_array_new_length@std@@YAXXZ","symbol_ids":["?_Throw_bad_array_new_length@std@@YAXXZ"]}
 {"@id":"?save@TipRegistryAggregateResultsStorage@details@tip2@@QEAA_NXZ","symbol_ids":["?save@TipRegistryAggregateResultsStorage@details@tip2@@QEAA_NXZ"]}
 {"@id":"AcmEngineSetBaseWorkingDirectory","symbol_ids":["AcmEngineSetBaseWorkingDirectory"]}
 {"@id":"BCryptCreateHash","symbol_ids":["BCryptCreateHash","BCryptGenerateSymmetricKey"]}
