@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":199644,"/size":260,"@id":"?Load@BcryptLibrary@Common@@SAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435580,"/size":244,"@id":"?_PrivCreateNonRelativeUSKeyW@@YAJPEBGKKPEAUtagUSKEY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201056,"/size":576,"@id":"AppXGetPackageCapabilities"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143712,"/size":48,"@id":"CreateFileMappingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199964,"/size":260,"@id":"?Load@BcryptLibrary@Common@@SAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435852,"/size":244,"@id":"?_PrivCreateNonRelativeUSKeyW@@YAJPEBGKKPEAUtagUSKEY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201376,"/size":576,"@id":"AppXGetPackageCapabilities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141728,"/size":48,"@id":"CreateFileMappingW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26016,"/size":64,"@id":"CreatePrivateObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654688,"/size":48,"@id":"EnumSystemLocalesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413808,"/size":80,"@id":"GetExitCodeProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715104,"/size":240,"@id":"RegRestoreKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794192,"/size":176,"@id":"SetCurrentDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654448,"/size":48,"@id":"EnumSystemLocalesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414080,"/size":80,"@id":"GetExitCodeProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714976,"/size":240,"@id":"RegRestoreKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794512,"/size":176,"@id":"SetCurrentDirectoryA"}
