@@ -55,7 +55,7 @@
 {"/rva":1907200,"/size":0,"/vaddr":6444358144,"@id":"??_C@_0CH@IOBHHBLG@ext?9ms?9win?9setupapi?9logging?9l1?91@"}
 {"/rva":2076448,"/size":0,"/vaddr":6444527392,"@id":"??_C@_0CI@FAFDABDH@ResourceManagerQueueIsResourceRe@"}
 {"/rva":1846952,"/size":0,"/vaddr":6444297896,"@id":"??_C@_0CJ@FEBBECLD@RmGameModeRegisterPairedAuxiliar@"}
-{"/rva":2296864,"/size":0,"/vaddr":6444747808,"@id":"??_C@_0CK@BIELIPLJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5P@"}
+{"/rva":2296768,"/size":0,"/vaddr":6444747712,"@id":"??_C@_0CK@BIELIPLJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5P@"}
 {"/rva":1927448,"/size":0,"/vaddr":6444378392,"@id":"??_C@_0CL@GHFEKJFM@ext?9ms?9win?9appmodel?9usercontext?9@"}
 {"/rva":1954304,"/size":0,"/vaddr":6444405248,"@id":"??_C@_0CM@OKNLEKDD@AddDownlevelInstalledPackageToRe@"}
 {"/rva":2057864,"/size":0,"/vaddr":6444508808,"@id":"??_C@_0CN@KEGLLMFG@LsaIRegisterPolicyChangeNotifica@"}
@@ -251,5 +251,5 @@
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"pSetupDiBuildInfoDataFromStrongName"}
 {"/rva":1897200,"/size":0,"/vaddr":6444348144,"@id":"sCurrency_buffer"}
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"sqlite3_result_text16"}
-{"/rva":2385600,"/size":0,"/vaddr":6444836544,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2385568,"/size":0,"/vaddr":6444836512,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":2552952,"/size":0,"/vaddr":6445003896,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLA"}

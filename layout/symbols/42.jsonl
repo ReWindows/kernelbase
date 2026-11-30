@@ -59,7 +59,7 @@
 {"/rva":2170704,"/size":0,"/vaddr":6444621648,"@id":"??_C@_0CG@KLONOMLC@SebCreateCallOriginDataRequested@"}
 {"/rva":1927760,"/size":0,"/vaddr":6444378704,"@id":"??_C@_0CK@EFMDDNMK@ext?9ms?9win?9appmodel?9deployment?9l@"}
 {"/rva":1784728,"/size":0,"/vaddr":6444235672,"@id":"??_C@_0CM@DMFGLGKM@IsDolbyLicenseCheckAllowedOnCurr@"}
-{"/rva":2300456,"/size":0,"/vaddr":6444751400,"@id":"??_C@_0CM@GHDKILGC@WER?1CrashAPI?3?$CFu?3?5ERROR?5StringCbC@"}
+{"/rva":2300304,"/size":0,"/vaddr":6444751248,"@id":"??_C@_0CM@GHDKILGC@WER?1CrashAPI?3?$CFu?3?5ERROR?5StringCbC@"}
 {"/rva":2068440,"/size":0,"/vaddr":6444519384,"@id":"??_C@_0CN@HKMNBLIH@MFCreateSharedMemoryMediaBufferF@"}
 {"/rva":2010432,"/size":0,"/vaddr":6444461376,"@id":"??_C@_0M@BPGHJEOM@GetHostInfo?$AA@"}
 {"/rva":2032976,"/size":0,"/vaddr":6444483920,"@id":"??_C@_0M@GFLHBIFO@FaxGetPortW?$AA@"}
@@ -75,7 +75,7 @@
 {"/rva":2279716,"/size":0,"/vaddr":6444730660,"@id":"??_C@_15CABMMOGH@?$AAt?$AAh?$AA?$AA@"}
 {"/rva":2282208,"/size":0,"/vaddr":6444733152,"@id":"??_C@_15DNEJPNBM@?$AGG?$AG?0?$AA?$AA@"}
 {"/rva":1715952,"/size":0,"/vaddr":6444166896,"@id":"??_C@_1EE@IIAIJKAH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?9?$AAq?$AAu?$AAi?$AAr?$AAk?$AAs?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9@"}
-{"/rva":2268152,"/size":0,"/vaddr":6444719096,"@id":"??_C@_1M@OJHGICOH@?$AAc?$AAo?$AAm?$AA7?$AA?4?$AA?$AA@"}
+{"/rva":2268120,"/size":0,"/vaddr":6444719064,"@id":"??_C@_1M@OJHGICOH@?$AAc?$AAo?$AAm?$AA7?$AA?4?$AA?$AA@"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?CDPGetResourceHandler@@YAJPEAPEAPEAX@Z"}
 {"/rva":180816,"/size":0,"/vaddr":6442631760,"@id":"?GetEscapeStringSize@@YAHPEBGKPEAK@Z"}
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"?GetLegacyBrowsingEnvironment@@YAPEAUILegacyBrowsingEnvironment@@XZ"}
@@ -256,4 +256,4 @@
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"pSetupGetGlobalFlags"}
 {"/procedure_size":3,"/rva":527168,"/size":3,"/vaddr":6442978112,"@id":"wscProductInfoFree"}
 {"/rva":2551864,"/size":0,"/vaddr":6445002808,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":2379640,"/size":0,"/vaddr":6444830584,"@id":"ext-ms-win-security-efswrt-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2379608,"/size":0,"/vaddr":6444830552,"@id":"ext-ms-win-security-efswrt-l1-1-0_NULL_THUNK_DATA_DLN"}

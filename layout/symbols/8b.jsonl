@@ -230,4 +230,4 @@
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"glGetProgramiv"}
 {"/rva":2470528,"/size":0,"/vaddr":6444921472,"@id":"lookasidePackagesKey"}
 {"/procedure_size":62,"/rva":64408,"/size":62,"/vaddr":6442515352,"@id":"wil::details::unique_storage<wil::details::resource_policy<HKEY__ * __ptr64,long (__cdecl*)(HKEY__ * __ptr64),&RegCloseKey,wistd::integral_constant<unsigned __int64,0>,HKEY__ * __ptr64,0,std::nullptr_t> >::reset"}
-{"/rva":2378400,"/size":0,"/vaddr":6444829344,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2378368,"/size":0,"/vaddr":6444829312,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLN"}

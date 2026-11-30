@@ -38,7 +38,7 @@
 {"/rva":2153072,"/size":0,"/vaddr":6444604016,"@id":"??_C@_0BI@GANMJJCF@IsDestinationReachableA?$AA@"}
 {"/rva":1954696,"/size":0,"/vaddr":6444405640,"@id":"??_C@_0BJ@ELGBEJAJ@FreeApplicabilityContext?$AA@"}
 {"/rva":1832256,"/size":0,"/vaddr":6444283200,"@id":"??_C@_0BJ@OBFKBNIB@MrtGetBuildConfiguration?$AA@"}
-{"/rva":2269504,"/size":0,"/vaddr":6444720448,"@id":"??_C@_0BK@OJPAHFIN@WHvCreateVirtualProcessor?$AA@"}
+{"/rva":2269480,"/size":0,"/vaddr":6444720424,"@id":"??_C@_0BK@OJPAHFIN@WHvCreateVirtualProcessor?$AA@"}
 {"/rva":2126624,"/size":0,"/vaddr":6444577568,"@id":"??_C@_0BK@PCANKDGB@PAL_AllowNetworkInterface?$AA@"}
 {"/rva":2220064,"/size":0,"/vaddr":6444671008,"@id":"??_C@_0BK@PNILOOFB@PrivacySetZonePreferenceW?$AA@"}
 {"/rva":1951976,"/size":0,"/vaddr":6444402920,"@id":"??_C@_0BL@BHMDNFJN@ReleaseAppCategoryInfoList?$AA@"}
@@ -77,7 +77,7 @@
 {"/rva":1760224,"/size":0,"/vaddr":6444211168,"@id":"??_C@_0P@IGIIDBBF@EqualPrefixSid?$AA@"}
 {"/rva":2096632,"/size":0,"/vaddr":6444547576,"@id":"??_C@_0P@KKAOJFIF@CanShareFolder?$AA@"}
 {"/rva":2279948,"/size":0,"/vaddr":6444730892,"@id":"??_C@_15JJLJGIEI@?$AF?U?$AF?Y?$AA?$AA@"}
-{"/rva":2293592,"/size":0,"/vaddr":6444744536,"@id":"??_C@_1BK@MNFLIBKK@?$AAg?$AAn?$AAs?$AAd?$AAk?$AA_?$AAf?$AAp?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":2293664,"/size":0,"/vaddr":6444744608,"@id":"??_C@_1BK@MNFLIBKK@?$AAg?$AAn?$AAs?$AAd?$AAk?$AA_?$AAf?$AAp?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":2269888,"/size":0,"/vaddr":6444720832,"@id":"??_C@_1IK@HBJLIGFJ@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAU?$AAR?$AAR?$AAE?$AAN?$AAT@"}
 {"/rva":2275600,"/size":0,"/vaddr":6444726544,"@id":"??_C@_1M@HCOOECOK@?$AAF?$AAA?$AAL?$AAS?$AAE?$AA?$AA@"}
 {"/rva":2278488,"/size":0,"/vaddr":6444729432,"@id":"??_C@_1M@PFDHHOIO@?$AAs?$AAL?$AAi?$AAs?$AAt?$AA?$AA@"}

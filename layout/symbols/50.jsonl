@@ -1,4 +1,4 @@
-{"/rva":2291876,"/size":0,"/vaddr":6444742820,"@id":"??_C@_03EPNNLCDK@con?$AA@"}
+{"/rva":2291884,"/size":0,"/vaddr":6444742828,"@id":"??_C@_03EPNNLCDK@con?$AA@"}
 {"/rva":2256916,"/size":0,"/vaddr":6444707860,"@id":"??_C@_05ENDMHGHN@?4xbap?$AA@"}
 {"/rva":2003200,"/size":0,"/vaddr":6444454144,"@id":"??_C@_08PJLAHGM@GetDebug?$AA@"}
 {"/rva":1867264,"/size":0,"/vaddr":6444318208,"@id":"??_C@_09DJNNPHHE@WLGPAInit?$AA@"}
@@ -53,7 +53,7 @@
 {"/rva":1726456,"/size":0,"/vaddr":6444177400,"@id":"??_C@_0CJ@HMGNPLDK@BiChangeApplicationStateForPsmKe@"}
 {"/rva":1757464,"/size":0,"/vaddr":6444208408,"@id":"??_C@_0CK@MMMLBIJN@PowerUpdateEnvironmentalMonitorT@"}
 {"/rva":1768664,"/size":0,"/vaddr":6444219608,"@id":"??_C@_0CL@MIIJAEAC@Global_WindowsStorage_tlsChangeC@"}
-{"/rva":2291608,"/size":0,"/vaddr":6444742552,"@id":"??_C@_0DC@FOGOEFHK@onecore?2base?2appmodel?2runtime?2sr@"}
+{"/rva":2291624,"/size":0,"/vaddr":6444742568,"@id":"??_C@_0DC@FOGOEFHK@onecore?2base?2appmodel?2runtime?2sr@"}
 {"/rva":1722272,"/size":0,"/vaddr":6444173216,"@id":"??_C@_0L@CGCCJNBJ@CloseState?$AA@"}
 {"/rva":1852528,"/size":0,"/vaddr":6444303472,"@id":"??_C@_0L@DINKBBLK@SensorStop?$AA@"}
 {"/rva":1995488,"/size":0,"/vaddr":6444446432,"@id":"??_C@_0L@JAKLDGOA@DnsQuery_A?$AA@"}
@@ -212,5 +212,5 @@
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"pServerDeleteDriverPackage"}
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"sqlite3_db_readonly"}
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"sqlite3_errcode"}
-{"/rva":2385640,"/size":0,"/vaddr":6444836584,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":2384992,"/size":0,"/vaddr":6444835936,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2385608,"/size":0,"/vaddr":6444836552,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2384960,"/size":0,"/vaddr":6444835904,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLB"}

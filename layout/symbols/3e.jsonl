@@ -3,7 +3,7 @@
 {"/rva":1741616,"/size":0,"/vaddr":6444192560,"@id":"??_C@_08ICNIKIFN@QISearch?$AA@"}
 {"/rva":2065128,"/size":0,"/vaddr":6444516072,"@id":"??_C@_08IGEKAHJA@MFTEnum2?$AA@"}
 {"/rva":2051720,"/size":0,"/vaddr":6444502664,"@id":"??_C@_0BA@MGNIBNON@GetIfStackTable?$AA@"}
-{"/rva":2269784,"/size":0,"/vaddr":6444720728,"@id":"??_C@_0BB@PDJALGIK@WHvUnmapGpaRange?$AA@"}
+{"/rva":2269800,"/size":0,"/vaddr":6444720744,"@id":"??_C@_0BB@PDJALGIK@WHvUnmapGpaRange?$AA@"}
 {"/rva":1965976,"/size":0,"/vaddr":6444416920,"@id":"??_C@_0BC@CJNDNOJK@CDPGetSystemAppId?$AA@"}
 {"/rva":1831768,"/size":0,"/vaddr":6444282712,"@id":"??_C@_0BC@DGIJEFDK@acmFormatDetailsW?$AA@"}
 {"/rva":2109928,"/size":0,"/vaddr":6444560872,"@id":"??_C@_0BC@FDFCCJHE@PeerCollabStartup?$AA@"}
@@ -76,7 +76,7 @@
 {"/rva":1712776,"/size":0,"/vaddr":6444163720,"@id":"??_C@_15GKAHMKIN@?$AA?3?$AA?2?$AA?$AA@"}
 {"/rva":2281464,"/size":0,"/vaddr":6444732408,"@id":"??_C@_15KCJPJPEL@?$AF?U?$AF?$LJ?$AA?$AA@"}
 {"/rva":2283064,"/size":0,"/vaddr":6444734008,"@id":"??_C@_15NEDAGLAO@?$PN3?$AGE?$AA?$AA@"}
-{"/rva":2293036,"/size":0,"/vaddr":6444743980,"@id":"??_C@_15PKPONJIK@?$AA?2?$AA?$CK?$AA?$AA@"}
+{"/rva":2293052,"/size":0,"/vaddr":6444743996,"@id":"??_C@_15PKPONJIK@?$AA?2?$AA?$CK?$AA?$AA@"}
 {"/rva":1713760,"/size":0,"/vaddr":6444164704,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":1856504,"/size":0,"/vaddr":6444307448,"@id":"??_C@_1DI@FBLHHFJJ@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAM?$AAa?$AAk?$AAe?$AAA?$AAv?$AAa?$AAi?$AAl?$AAa?$AAb?$AAl?$AAe?$AAO?$AAf?$AAf?$AAl?$AAi?$AAn?$AAe?$AA?$AA@"}
 {"/rva":1707360,"/size":0,"/vaddr":6444158304,"@id":"??_C@_1EG@FMJFMKGB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs@"}
@@ -108,7 +108,7 @@
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"EnumChildWindows"}
 {"/procedure_size":27,"/rva":1055232,"/size":27,"/vaddr":6443506176,"@id":"FindNextStorageTypeEx"}
 {"/rva":524768,"/size":16,"/vaddr":6442975712,"@id":"FormatApplicationUserModelId"}
-{"/rva":2414426,"/size":0,"/vaddr":6444865370,"@id":"FreeLibraryWhenCallbackReturns"}
+{"/rva":2414394,"/size":0,"/vaddr":6444865338,"@id":"FreeLibraryWhenCallbackReturns"}
 {"/procedure_size":3,"/rva":527168,"/size":3,"/vaddr":6442978112,"@id":"FwpmFreeMemory0"}
 {"/procedure_size":6,"/rva":538096,"/size":6,"/vaddr":6442989040,"@id":"GdipSetStringFormatAlign"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"GetAllPackagesToBeInstalledForUser"}

@@ -65,7 +65,7 @@
 {"/rva":2132800,"/size":0,"/vaddr":6444583744,"@id":"??_C@_0CG@KHJGDNMD@HamConnectForStateChangeNotifica@"}
 {"/rva":1936064,"/size":0,"/vaddr":6444387008,"@id":"??_C@_0CJ@KGEHMFHN@api?9ms?9win?9security?9lsapolicy?9l1@"}
 {"/rva":2030696,"/size":0,"/vaddr":6444481640,"@id":"??_C@_0CJ@POFBJMNA@FwpiVpnTriggerUninitializeNrptTr@"}
-{"/rva":2296968,"/size":0,"/vaddr":6444747912,"@id":"??_C@_0CP@LJPKLFCD@WER?1CrashAPI?3?$CFu?3?5ERROR?5PEB?5is?5no@"}
+{"/rva":2296872,"/size":0,"/vaddr":6444747816,"@id":"??_C@_0CP@LJPKLFCD@WER?1CrashAPI?3?$CFu?3?5ERROR?5PEB?5is?5no@"}
 {"/rva":1838184,"/size":0,"/vaddr":6444289128,"@id":"??_C@_0M@CMMHPHAB@ModifyMenuA?$AA@"}
 {"/rva":2104712,"/size":0,"/vaddr":6444555656,"@id":"??_C@_0M@IEGONHPO@CoGetMalloc?$AA@"}
 {"/rva":1749584,"/size":0,"/vaddr":6444200528,"@id":"??_C@_0N@DNFCPEFC@D3DKMTRender?$AA@"}
@@ -107,7 +107,7 @@
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"EdpSetEnterpriseIdForClipboard"}
 {"/rva":1051808,"/size":0,"/vaddr":6443502752,"@id":"FaxEnumOutboundRulesA"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"FwWfProtocolToICFProtocol"}
-{"/rva":2416638,"/size":0,"/vaddr":6444867582,"@id":"GetCurrentProcessorNumberEx"}
+{"/rva":2416606,"/size":0,"/vaddr":6444867550,"@id":"GetCurrentProcessorNumberEx"}
 {"/rva":906912,"/size":128,"/vaddr":6443357856,"@id":"GetCurrentTargetPlatformContext"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"GetDpiForMonitorInternal"}
 {"/rva":220296,"/size":248,"/vaddr":6442671240,"@id":"GetGeoInfoWorker"}
@@ -118,7 +118,7 @@
 {"/rva":1051808,"/size":0,"/vaddr":6443502752,"@id":"HvciIncompatibilityScanInitialize"}
 {"/procedure_size":6,"/rva":537632,"/size":6,"/vaddr":6442988576,"@id":"IERegSetSz"}
 {"/procedure_size":6,"/rva":537616,"/size":6,"/vaddr":6442988560,"@id":"I_NetLogonCloseChangeLog"}
-{"/rva":2294488,"/size":0,"/vaddr":6444745432,"@id":"InstanceQueryFail"}
+{"/rva":2294504,"/size":0,"/vaddr":6444745448,"@id":"InstanceQueryFail"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"InternetSetStatusCallbackW"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"IsRuleOldAuthApp"}
 {"/procedure_size":6,"/rva":538016,"/size":6,"/vaddr":6442988960,"@id":"JetEndExternalBackupInstance2"}

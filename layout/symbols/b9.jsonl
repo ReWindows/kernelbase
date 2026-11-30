@@ -59,7 +59,7 @@
 {"/rva":1925296,"/size":0,"/vaddr":6444376240,"@id":"??_C@_0CG@LIEJAHPI@ext?9ms?9win?9com?9psmregister?9l1?91?9@"}
 {"/rva":1929552,"/size":0,"/vaddr":6444380496,"@id":"??_C@_0CJ@PCIDMGFK@ext?9ms?9onecore?9shellchromeapi?9l1@"}
 {"/rva":1846856,"/size":0,"/vaddr":6444297800,"@id":"??_C@_0CK@KFFKIEHK@RmGameModeDisableForRegisteredPr@"}
-{"/rva":2301968,"/size":0,"/vaddr":6444752912,"@id":"??_C@_0CK@LHJMFFGI@?6OutputDebugString?5faulted?5durin@"}
+{"/rva":2301936,"/size":0,"/vaddr":6444752880,"@id":"??_C@_0CK@LHJMFFGI@?6OutputDebugString?5faulted?5durin@"}
 {"/rva":1909512,"/size":0,"/vaddr":6444360456,"@id":"??_C@_0CK@OOLGPOGO@ext?9ms?9win?9security?9certpoleng?9l@"}
 {"/rva":2116368,"/size":0,"/vaddr":6444567312,"@id":"??_C@_0DB@HFJFGKOP@PolicyManager_GetExperiencePolic@"}
 {"/rva":1807240,"/size":0,"/vaddr":6444258184,"@id":"??_C@_0L@FABACHAH@GdiEntry16?$AA@"}
@@ -77,8 +77,8 @@
 {"/rva":2260744,"/size":0,"/vaddr":6444711688,"@id":"??_C@_0P@LEIGFCJD@OpenSCManagerW?$AA@"}
 {"/rva":2280160,"/size":0,"/vaddr":6444731104,"@id":"??_C@_15HDFMOIDK@?$BE?6?$BE?$AD?$AA?$AA@"}
 {"/rva":2279780,"/size":0,"/vaddr":6444730724,"@id":"??_C@_15MCAOCMBC@?$AAL?$AAJ?$AA?$AA@"}
-{"/rva":2302040,"/size":0,"/vaddr":6444752984,"@id":"??_C@_17KKLPNNMB@?$AAC?$AAO?$AAM?$AA?$AA@"}
-{"/rva":2267896,"/size":0,"/vaddr":6444718840,"@id":"??_C@_19DOANAKEN@?$AAl?$AAp?$AAt?$AA6?$AA?$AA@"}
+{"/rva":2302104,"/size":0,"/vaddr":6444753048,"@id":"??_C@_17KKLPNNMB@?$AAC?$AAO?$AAM?$AA?$AA@"}
+{"/rva":2267928,"/size":0,"/vaddr":6444718872,"@id":"??_C@_19DOANAKEN@?$AAl?$AAp?$AAt?$AA6?$AA?$AA@"}
 {"/rva":1702320,"/size":0,"/vaddr":6444153264,"@id":"??_C@_1JC@EFDCBNGP@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?PAL_ServiceQueryTransientObjectSecurityAttribute@Nfp@@YAJPEBGPEAPEAU_SECURITY_ATTRIBUTES@@@Z"}
 {"/rva":847504,"/size":136,"/vaddr":6443298448,"@id":"?PathCchFindExtensionA@@YAJPEBD_KPEAPEBD@Z"}
@@ -116,7 +116,7 @@
 {"/rva":199412,"/size":44,"/vaddr":6442650356,"@id":"GetSystemLocaleHashNode"}
 {"/procedure_size":6,"/rva":537632,"/size":6,"/vaddr":6442988576,"@id":"IEOpStateSetData"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"IndexedDB_BrowserQuota_DeleteWebsiteDatabases"}
-{"/rva":2425050,"/size":0,"/vaddr":6444875994,"@id":"InterlockedFlushSList"}
+{"/rva":2425018,"/size":0,"/vaddr":6444875962,"@id":"InterlockedFlushSList"}
 {"/rva":561824,"/size":0,"/vaddr":6443012768,"@id":"IsBaseRegLoadKeyPresent"}
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"IsCharSpaceW"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"IsFileInSpecialDirs"}

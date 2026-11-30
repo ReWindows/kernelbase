@@ -87,7 +87,7 @@
 {"/rva":552008,"/size":196,"/vaddr":6443002952,"@id":"BasepUnicodeToAnsi"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"CSCUnpinFileW"}
 {"/rva":2483812,"/size":0,"/vaddr":6444934756,"@id":"CachedWow64ProcessEnvironment"}
-{"/rva":2407586,"/size":0,"/vaddr":6444858530,"@id":"CancelThreadpoolIo"}
+{"/rva":2407554,"/size":0,"/vaddr":6444858498,"@id":"CancelThreadpoolIo"}
 {"/rva":183424,"/size":112,"/vaddr":6442634368,"@id":"CharLowerBuffW"}
 {"/procedure_size":20,"/rva":1051504,"/size":20,"/vaddr":6443502448,"@id":"CoInternetCreateExtension"}
 {"/rva":196304,"/size":592,"/vaddr":6442647248,"@id":"CompareStringW"}
@@ -146,8 +146,8 @@
 {"/procedure_size":6,"/rva":539328,"/size":6,"/vaddr":6442990272,"@id":"WsCreateHeap"}
 {"/procedure_size":6,"/rva":539328,"/size":6,"/vaddr":6442990272,"@id":"WsGetXmlAttribute"}
 {"/procedure_size":6,"/rva":537616,"/size":6,"/vaddr":6442988560,"@id":"_WinStationShadowTarget"}
-{"/rva":2479172,"/size":0,"/vaddr":6444930116,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkxdUwooUkilerwviUlyquivUznwGEUkviukOlyq@provider"}
-{"/rva":2377696,"/size":0,"/vaddr":6444828640,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_daxcore_l1_1_0_dll"}
+{"/rva":2479200,"/size":0,"/vaddr":6444930144,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkxdUwooUkilerwviUlyquivUznwGEUkviukOlyq@provider"}
+{"/rva":2377664,"/size":0,"/vaddr":6444828608,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_daxcore_l1_1_0_dll"}
 {"/rva":577091,"/size":12,"/vaddr":6443028035,"@id":"__chkstk"}
 {"/rva":2477344,"/size":0,"/vaddr":6444928288,"@id":"__hmod__ext_ms_win_ntdsapi_activedirectoryclient_l1_1_1_dll"}
 {"/rva":563448,"/size":139,"/vaddr":6443014392,"@id":"__imp_load_GetDateFormatAWorker"}
@@ -242,5 +242,5 @@
 {"/rva":2484280,"/size":0,"/vaddr":6444935224,"@id":"hSortingKey"}
 {"/rva":1896992,"/size":0,"/vaddr":6444347936,"@id":"iLZero_buffer"}
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"sqlite3_vsnprintf"}
-{"/rva":2386016,"/size":0,"/vaddr":6444836960,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2385984,"/size":0,"/vaddr":6444836928,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":2552856,"/size":0,"/vaddr":6445003800,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLA"}

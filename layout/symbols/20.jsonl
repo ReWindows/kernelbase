@@ -50,7 +50,7 @@
 {"/rva":1730544,"/size":0,"/vaddr":6444181488,"@id":"??_C@_0CA@JAFEMMIG@InternalIrotGetTimeOfLastChange?$AA@"}
 {"/rva":1811144,"/size":0,"/vaddr":6444262088,"@id":"??_C@_0CA@JFIFCBAP@NtGdiCreatePatternBrushInternal?$AA@"}
 {"/rva":2269248,"/size":0,"/vaddr":6444720192,"@id":"??_C@_0CB@HJELLJJG@AntiTheftUnprotectDeviceFromOOBE@"}
-{"/rva":2300624,"/size":0,"/vaddr":6444751568,"@id":"??_C@_0CB@NBDCFMGO@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5args?6@"}
+{"/rva":2300720,"/size":0,"/vaddr":6444751664,"@id":"??_C@_0CB@NBDCFMGO@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5args?6@"}
 {"/rva":2179032,"/size":0,"/vaddr":6444629976,"@id":"??_C@_0CC@LDJEPCK@UiaGetReservedMixedAttributeValu@"}
 {"/rva":2228104,"/size":0,"/vaddr":6444679048,"@id":"??_C@_0CD@FKIKIMPL@NsiRpcDeregisterChangeNotificati@"}
 {"/rva":1989240,"/size":0,"/vaddr":6444440184,"@id":"??_C@_0CD@MEJCDIEJ@DeviceCredentialScanDeploymentDa@"}
@@ -77,7 +77,7 @@
 {"/rva":2282760,"/size":0,"/vaddr":6444733704,"@id":"??_C@_15MPPALFB@?$AG?4?$AGJ?$AA?$AA@"}
 {"/rva":2277880,"/size":0,"/vaddr":6444728824,"@id":"??_C@_19GAFKAMID@?$AAS?$AAy?$AAr?$AAn?$AA?$AA@"}
 {"/rva":1889472,"/size":0,"/vaddr":6444340416,"@id":"??_C@_1BG@CDOAAKBJ@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAS?$AAt?$AAa?$AAt?$AAe?$AA?$AA@"}
-{"/rva":2294728,"/size":0,"/vaddr":6444745672,"@id":"??_C@_1O@NKAIMMPD@?$AA_?$AAT?$AAo?$AAt?$AAa?$AAl?$AA?$AA@"}
+{"/rva":2294752,"/size":0,"/vaddr":6444745696,"@id":"??_C@_1O@NKAIMMPD@?$AA_?$AAT?$AAo?$AAt?$AAa?$AAl?$AA?$AA@"}
 {"/rva":52672,"/size":484,"/vaddr":6442503616,"@id":"AppXPreCreationExtension"}
 {"/rva":537808,"/size":16,"/vaddr":6442988752,"@id":"AreDvdCodecsEnabled"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"AssocMakeProgid"}
@@ -118,7 +118,7 @@
 {"/rva":735072,"/size":264,"/vaddr":6443186016,"@id":"QueryFullProcessImageNameA"}
 {"/rva":857392,"/size":64,"/vaddr":6443308336,"@id":"RegKrnGetAppKeyEventAddressInternal"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"RegWinstationSetSecurityConfig"}
-{"/rva":2436128,"/size":0,"/vaddr":6444887072,"@id":"RegisterTraceGuidsW#1"}
+{"/rva":2436096,"/size":0,"/vaddr":6444887040,"@id":"RegisterTraceGuidsW#1"}
 {"/rva":1051808,"/size":0,"/vaddr":6443502752,"@id":"SHGetPerScreenResName"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"SLInstallProofOfPurchase"}
 {"/procedure_size":6,"/rva":537632,"/size":6,"/vaddr":6442988576,"@id":"ScriptStringCPtoX"}

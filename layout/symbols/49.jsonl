@@ -57,7 +57,7 @@
 {"/rva":2129544,"/size":0,"/vaddr":6444580488,"@id":"??_C@_0CI@INLNBKGO@RegWinstationQuerySecurityConfig@"}
 {"/rva":2116768,"/size":0,"/vaddr":6444567712,"@id":"??_C@_0DL@PJAMDPFH@PolicyManager_GetDeviceLockPolic@"}
 {"/rva":2194928,"/size":0,"/vaddr":6444645872,"@id":"??_C@_0EE@JIBKJNGH@DeriveRestrictedAppContainerSidF@"}
-{"/rva":2299104,"/size":0,"/vaddr":6444750048,"@id":"??_C@_0FC@NIAIPMKI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Stringcch@"}
+{"/rva":2299216,"/size":0,"/vaddr":6444750160,"@id":"??_C@_0FC@NIAIPMKI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Stringcch@"}
 {"/rva":1900216,"/size":0,"/vaddr":6444351160,"@id":"??_C@_0L@PHGJKNOA@rfxvmt?4dll?$AA@"}
 {"/rva":2158200,"/size":0,"/vaddr":6444609144,"@id":"??_C@_0M@GJMEKFNA@ShellAboutW?$AA@"}
 {"/rva":1931360,"/size":0,"/vaddr":6444382304,"@id":"??_C@_0M@NLLABHM@dusmapi?4dll?$AA@"}
@@ -147,7 +147,7 @@
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"VpnClientPluginInstall"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"WFDIsWiFiDirectRunningOnWiFiAdapter"}
 {"/procedure_size":15,"/rva":1053616,"/size":15,"/vaddr":6443504560,"@id":"WSDCreateOutboundAttachment"}
-{"/rva":2444617,"/size":0,"/vaddr":6444895561,"@id":"WakeAllConditionVariable"}
+{"/rva":2444585,"/size":0,"/vaddr":6444895529,"@id":"WakeAllConditionVariable"}
 {"/rva":537408,"/size":0,"/vaddr":6442988352,"@id":"WerpNotifyLoadStringResource"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"WlanQueryExtUIRequest"}
 {"/rva":2486596,"/size":0,"/vaddr":6444937540,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUexzkrUoryUlyquivUznwGEUkivxlnkOlyq@vcapi"}

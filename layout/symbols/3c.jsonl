@@ -81,7 +81,7 @@
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"DevObjDeleteDeviceInterfaceData"}
 {"/rva":1053888,"/size":0,"/vaddr":6443504832,"@id":"EdpDllCredentialQuery"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"EqualSid#1"}
-{"/rva":2478656,"/size":0,"/vaddr":6444929600,"@id":"ExeNameBuffer"}
+{"/rva":2478688,"/size":0,"/vaddr":6444929632,"@id":"ExeNameBuffer"}
 {"/rva":1051808,"/size":0,"/vaddr":6443502752,"@id":"FaxAbort"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"FreePropVariantArray"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"FveGetSecureBootBindingState"}

@@ -112,7 +112,7 @@
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"PSCoerceToCanonicalValue"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"ParseExtrasXmlForExtensionInfo"}
 {"/procedure_size":31,"/rva":1051760,"/size":31,"/vaddr":6443502704,"@id":"PerfSetCounterSetInfo"}
-{"/rva":2294680,"/size":0,"/vaddr":6444745624,"@id":"PostNotification"}
+{"/rva":2294696,"/size":0,"/vaddr":6444745640,"@id":"PostNotification"}
 {"/rva":1051808,"/size":0,"/vaddr":6443502752,"@id":"ProcessAlphaBitmapI"}
 {"/rva":375016,"/size":184,"/vaddr":6442825960,"@id":"PsspThunkWin32Nt_THREAD_ENTRY"}
 {"/procedure_size":16,"/rva":1060448,"/size":16,"/vaddr":6443511392,"@id":"SHStringFromGUIDW"}

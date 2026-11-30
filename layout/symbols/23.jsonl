@@ -73,7 +73,7 @@
 {"/rva":2281064,"/size":0,"/vaddr":6444732008,"@id":"??_C@_15OKPCBBEN@?$AAl?$AAn?$AA?$AA@"}
 {"/rva":2277952,"/size":0,"/vaddr":6444728896,"@id":"??_C@_17PMIHKLCO@?$AAn?$AAq?$AAo?$AA?$AA@"}
 {"/rva":1891264,"/size":0,"/vaddr":6444342208,"@id":"??_C@_1CA@JDAKIDNM@?$AAA?$AAp?$AAp?$AAx?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AA?$AA@"}
-{"/rva":2304176,"/size":0,"/vaddr":6444755120,"@id":"??_C@_1FA@NFDDCOIJ@?$AA?2?$AA?$HL?$AA1?$AAB?$AAD?$AA5?$AA1?$AAF?$AA8?$AAC?$AA?9?$AA8?$AAC?$AAF?$AAC?$AA?9?$AA4?$AA7?$AA0?$AA8?$AA?9?$AAA?$AA8?$AA8?$AAD?$AA?9?$AA5?$AA6?$AA9?$AA0?$AAD?$AAE@"}
+{"/rva":2304048,"/size":0,"/vaddr":6444754992,"@id":"??_C@_1FA@NFDDCOIJ@?$AA?2?$AA?$HL?$AA1?$AAB?$AAD?$AA5?$AA1?$AAF?$AA8?$AAC?$AA?9?$AA8?$AAC?$AAF?$AAC?$AA?9?$AA4?$AA7?$AA0?$AA8?$AA?9?$AAA?$AA8?$AA8?$AAD?$AA?9?$AA5?$AA6?$AA9?$AA0?$AAD?$AAE@"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?CDPCreateEnvironmentManagerInternal@@YAJPEAPEAPEAX@Z"}
 {"/rva":66660,"/size":44,"/vaddr":6442517604,"@id":"?Free@GlobalHeap@Common@@SAXPEAX@Z"}
 {"/rva":537392,"/size":0,"/vaddr":6442988336,"@id":"?GetSerializedAuthBuffer@@YAJPEAXHPEAKPEAPEAE@Z"}
@@ -92,7 +92,7 @@
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"DsListDomainsInSiteW"}
 {"/procedure_size":6,"/rva":538032,"/size":6,"/vaddr":6442988976,"@id":"EaDeleteAggregation"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"EapHostPeerQueryUserBlobFromCredentialInputFields"}
-{"/rva":2412940,"/size":0,"/vaddr":6444863884,"@id":"EventWrite#1"}
+{"/rva":2412908,"/size":0,"/vaddr":6444863852,"@id":"EventWrite#1"}
 {"/rva":1051808,"/size":0,"/vaddr":6443502752,"@id":"FaxConnectFaxServerW"}
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"GdipAlloc"}
 {"/rva":1052992,"/size":0,"/vaddr":6443503936,"@id":"GetCatalogObject"}
@@ -117,7 +117,7 @@
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"PathIsExe"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"PeerCollabQueryContactData"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"PeerGroupCloseDirectConnection"}
-{"/rva":2294696,"/size":0,"/vaddr":6444745640,"@id":"PreCallback"}
+{"/rva":2294728,"/size":0,"/vaddr":6444745672,"@id":"PreCallback"}
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"PropVariantGetElementCount"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"ProxyHelperGetProxyEventInformation"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"RIL_GetNumberOfModems"}
@@ -152,7 +152,7 @@
 {"/rva":984832,"/size":48,"/vaddr":6443435776,"@id":"WriteConsoleOutputA"}
 {"/procedure_size":3,"/rva":527168,"/size":3,"/vaddr":6442978112,"@id":"WsFreeListener"}
 {"/procedure_size":6,"/rva":539328,"/size":6,"/vaddr":6442990272,"@id":"WsReadMetadata"}
-{"/rva":2378048,"/size":0,"/vaddr":6444828992,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_isolationpolicy_l1_1_0_dll"}
+{"/rva":2378016,"/size":0,"/vaddr":6444828960,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_isolationpolicy_l1_1_0_dll"}
 {"/rva":2551840,"/size":0,"/vaddr":6445002784,"@id":"__imp_SRRepair"}
 {"/rva":1687344,"/size":0,"/vaddr":6444138288,"@id":"__imp__stricmp"}
 {"/rva":570458,"/size":18,"/vaddr":6443021402,"@id":"__imp_load_BaseCheckElevation"}

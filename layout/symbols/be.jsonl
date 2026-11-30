@@ -36,7 +36,7 @@
 {"/rva":2167088,"/size":0,"/vaddr":6444618032,"@id":"??_C@_0BG@JECMKFNM@SqmIsNamespaceEnabled?$AA@"}
 {"/rva":2035536,"/size":0,"/vaddr":6444486480,"@id":"??_C@_0BG@LBCNMFDL@GetTextExtentExPointI?$AA@"}
 {"/rva":1993896,"/size":0,"/vaddr":6444444840,"@id":"??_C@_0BG@OBMBKPAG@DmGetUserSidFromToken?$AA@"}
-{"/rva":2302512,"/size":0,"/vaddr":6444753456,"@id":"??_C@_0BG@OHHNKDAA@CsrCreateRemoteThread?$AA@"}
+{"/rva":2302368,"/size":0,"/vaddr":6444753312,"@id":"??_C@_0BG@OHHNKDAA@CsrCreateRemoteThread?$AA@"}
 {"/rva":2204976,"/size":0,"/vaddr":6444655920,"@id":"??_C@_0BG@OMGIIJGJ@WebAuthNSignAssertion?$AA@"}
 {"/rva":2255496,"/size":0,"/vaddr":6444706440,"@id":"??_C@_0BG@PDBPNLIH@WTSEnumerateSessionsW?$AA@"}
 {"/rva":2146992,"/size":0,"/vaddr":6444597936,"@id":"??_C@_0BH@CMKHLPLM@SampCreateUserInDomain?$AA@"}
@@ -116,7 +116,7 @@
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"CryptQueryObject"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"CryptUIDlgViewCertificateW"}
 {"/rva":1053888,"/size":0,"/vaddr":6443504832,"@id":"DeviceCredentialFindFirst"}
-{"/rva":2411230,"/size":0,"/vaddr":6444862174,"@id":"DisassociateCurrentThreadFromCallback"}
+{"/rva":2411198,"/size":0,"/vaddr":6444862142,"@id":"DisassociateCurrentThreadFromCallback"}
 {"/procedure_size":17,"/rva":495696,"/size":17,"/vaddr":6442946640,"@id":"FWFreeConnectionSecurityRule"}
 {"/rva":1051808,"/size":0,"/vaddr":6443502752,"@id":"FaxGetRecipientsLimit"}
 {"/procedure_size":15,"/rva":1055952,"/size":15,"/vaddr":6443506896,"@id":"GdipCreateFontFromLogfontW"}
@@ -160,7 +160,7 @@
 {"/rva":495696,"/size":0,"/vaddr":6442946640,"@id":"WebAuthNCtapFreeSelectedDeviceInformation"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"WlanGetStoredRadioState"}
 {"/rva":2485868,"/size":0,"/vaddr":6444936812,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkknlwvoUfmolxpUfhviUlyquivUznwGEUkivxlnkOlyq@AppModel.Unlock"}
-{"/rva":2446232,"/size":0,"/vaddr":6444897176,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-1"}
+{"/rva":2446200,"/size":0,"/vaddr":6444897144,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-1"}
 {"/rva":1686888,"/size":0,"/vaddr":6444137832,"@id":"__imp_NtDeleteObjectAuditAlarm"}
 {"/procedure_size":6,"/rva":537408,"/size":6,"/vaddr":6442988352,"@id":"`anonymous namespace'::IsoRemoveComponentDependenciesWithFlag"}
 {"/rva":567568,"/size":0,"/vaddr":6443018512,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_3_GetPackageFullNameFromToken"}

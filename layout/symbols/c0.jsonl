@@ -85,7 +85,7 @@
 {"/rva":2280864,"/size":0,"/vaddr":6444731808,"@id":"??_C@_15JCKFGAAI@?$AAn?$AAV?$AA?$AA@"}
 {"/rva":2282096,"/size":0,"/vaddr":6444733040,"@id":"??_C@_15LHCFIIID@?$AGD?$AGI?$AA?$AA@"}
 {"/rva":2283912,"/size":0,"/vaddr":6444734856,"@id":"??_C@_1BO@MMOBIDBB@?$AA?$CF?$AA0?$AA4?$AAd?$AA?9?$AA?$CF?$AA0?$AA2?$AAd?$AA?9?$AA?$CF?$AA0?$AA2?$AAd?$AA?$AA@"}
-{"/rva":2291360,"/size":0,"/vaddr":6444742304,"@id":"??_C@_1LC@JJMONOKH@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe@"}
+{"/rva":2291424,"/size":0,"/vaddr":6444742368,"@id":"??_C@_1LC@JJMONOKH@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe@"}
 {"/rva":172784,"/size":64,"/vaddr":6442623728,"@id":"?IsDosDrive@@YAHPEBG@Z"}
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"?ObjectStublessClient28@@YAXXZ"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?PAL_CreateForegroundNotifier@Nfp@@YAJKPEAUIForegroundNotification@1@_NPEAPEAUIForegroundNotifier@1@@Z"}
@@ -149,7 +149,7 @@
 {"/procedure_size":28,"/rva":1051536,"/size":28,"/vaddr":6443502480,"@id":"WinStationConnectW"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"WlanStoreRadioStateOnEnteringAirPlaneMode"}
 {"/procedure_size":6,"/rva":539328,"/size":6,"/vaddr":6442990272,"@id":"WsRemoveMappedHeader"}
-{"/rva":2377440,"/size":0,"/vaddr":6444828384,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}
+{"/rva":2377408,"/size":0,"/vaddr":6444828352,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}
 {"/rva":2552336,"/size":0,"/vaddr":6445003280,"@id":"__imp_GetAppliedGPOListInternalWWorker"}
 {"/rva":1687744,"/size":0,"/vaddr":6444138688,"@id":"__imp_NtAllocateUserPhysicalPages"}
 {"/rva":2552360,"/size":0,"/vaddr":6445003304,"@id":"__imp_RegisterGPNotificationInternalWorker"}

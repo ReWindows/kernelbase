@@ -1,4 +1,4 @@
-{"/rva":2292200,"/size":0,"/vaddr":6444743144,"@id":"??_C@_04DLDJKMIA@xn?9?9?$AA@"}
+{"/rva":2292224,"/size":0,"/vaddr":6444743168,"@id":"??_C@_04DLDJKMIA@xn?9?9?$AA@"}
 {"/rva":1803836,"/size":0,"/vaddr":6444254780,"@id":"??_C@_06HCHFPBLG@DPtoLP?$AA@"}
 {"/rva":1742128,"/size":0,"/vaddr":6444193072,"@id":"??_C@_07KABOABKI@StrSpnA?$AA@"}
 {"/rva":1756720,"/size":0,"/vaddr":6444207664,"@id":"??_C@_09BIKEDLBE@UnionRect?$AA@"}
@@ -109,7 +109,7 @@
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"HNetCfgStartSharing"}
 {"/rva":498352,"/size":32,"/vaddr":6442949296,"@id":"HeapValidate"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"InSendMessageEx"}
-{"/rva":2425166,"/size":0,"/vaddr":6444876110,"@id":"InterlockedPushEntrySList"}
+{"/rva":2425134,"/size":0,"/vaddr":6444876078,"@id":"InterlockedPushEntrySList"}
 {"/rva":562648,"/size":0,"/vaddr":6443013592,"@id":"IsBaseDumpAppcompatCacheWorkerPresent"}
 {"/rva":33760,"/size":80,"/vaddr":6442484704,"@id":"IsSideloadingEnabled"}
 {"/procedure_size":6,"/rva":538016,"/size":6,"/vaddr":6442988960,"@id":"JetAttachDatabase2A"}

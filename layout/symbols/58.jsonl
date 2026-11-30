@@ -90,7 +90,7 @@
 {"/rva":279392,"/size":312,"/vaddr":6442730336,"@id":"BaseRegGetUserAndMachineClass"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"CAFindCertTypeByName"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"CLSIDFromProgID"}
-{"/rva":2408589,"/size":0,"/vaddr":6444859533,"@id":"CloseThreadpoolWork"}
+{"/rva":2408557,"/size":0,"/vaddr":6444859501,"@id":"CloseThreadpoolWork"}
 {"/procedure_size":6,"/rva":540064,"/size":6,"/vaddr":6442991008,"@id":"CommandLineToArgvW"}
 {"/rva":540128,"/size":0,"/vaddr":6442991072,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"CryptAcquireCertificatePrivateKey"}

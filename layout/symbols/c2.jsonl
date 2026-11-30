@@ -72,7 +72,7 @@
 {"/rva":2275752,"/size":0,"/vaddr":6444726696,"@id":"??_C@_17HHNFGGOB@?$AAf?$AAt?$AAp?$AA?$AA@"}
 {"/rva":1706880,"/size":0,"/vaddr":6444157824,"@id":"??_C@_1IK@FBEHNJAF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":1874056,"/size":0,"/vaddr":6444325000,"@id":"??_C@_1M@CANMCBGH@?$AAM?$AA?1?$AAd?$AA?1?$AAy?$AA?$AA@"}
-{"/rva":2291768,"/size":0,"/vaddr":6444742712,"@id":"??_C@_1M@CDOFHCHO@?$AAa?$AAr?$AAm?$AA6?$AA4?$AA?$AA@"}
+{"/rva":2291784,"/size":0,"/vaddr":6444742728,"@id":"??_C@_1M@CDOFHCHO@?$AAa?$AAr?$AAm?$AA6?$AA4?$AA?$AA@"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?CDPGetSystemAppId@@YAJPEAPEAPEAX@Z"}
 {"/rva":1053104,"/size":32,"/vaddr":6443504048,"@id":"?ServerGetApplicationType@@YAJPEAUISimpleTableDispenser@@AEBU_GUID@@PEAW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@@Z"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?TpmIsCommandPresent@@YAJIPEAE@Z"}

@@ -78,7 +78,7 @@
 {"/rva":451004,"/size":0,"/vaddr":6442901948,"@id":"?SHUrlUnescapeA@@YAJPEADK@Z"}
 {"/rva":2485824,"/size":0,"/vaddr":6444936768,"@id":"?packageInfoLock@Globals@ARI@@0U_RTL_SRWLOCK@@A"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"AssocQueryStringByKeyW"}
-{"/rva":2478488,"/size":0,"/vaddr":6444929432,"@id":"BaseNamedObjectDirectory"}
+{"/rva":2478496,"/size":0,"/vaddr":6444929440,"@id":"BaseNamedObjectDirectory"}
 {"/rva":747848,"/size":184,"/vaddr":6443198792,"@id":"BasepCopyIsServerSku"}
 {"/procedure_size":29,"/rva":1053216,"/size":29,"/vaddr":6443504160,"@id":"BroadcastSystemMessageExW"}
 {"/procedure_size":6,"/rva":537648,"/size":6,"/vaddr":6442988592,"@id":"CM_Get_DevNode_Status#1"}

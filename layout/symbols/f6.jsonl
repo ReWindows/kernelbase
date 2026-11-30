@@ -137,8 +137,8 @@
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"WebCreateStaticResolverCacheEntry"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"WebSocketBeginServerHandshake"}
 {"/procedure_size":6,"/rva":539328,"/size":6,"/vaddr":6442990272,"@id":"WsSendMessage"}
-{"/rva":2377856,"/size":0,"/vaddr":6444828800,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}
-{"/rva":2446212,"/size":0,"/vaddr":6444897156,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":2377824,"/size":0,"/vaddr":6444828768,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appxdeploymentclient_appxdeploy_l1_1_0_dll"}
+{"/rva":2446180,"/size":0,"/vaddr":6444897124,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":2477600,"/size":0,"/vaddr":6444928544,"@id":"__hmod__ext_ms_win_winrt_device_access_l1_1_0_dll"}
 {"/rva":2552992,"/size":0,"/vaddr":6445003936,"@id":"__imp_BasepReleaseSxsCreateProcessUtilityStruct"}
 {"/rva":2553160,"/size":0,"/vaddr":6445004104,"@id":"__imp_ResourceManagerQueueIsResourceReference"}

@@ -63,7 +63,7 @@
 {"/rva":1857528,"/size":0,"/vaddr":6444308472,"@id":"??_C@_0CL@EMACGHFJ@SHELL32_CFillPropertiesTask_Crea@"}
 {"/rva":1822800,"/size":0,"/vaddr":6444273744,"@id":"??_C@_0CL@FBKABOOL@AreThereVisibleLogoffScriptsInte@"}
 {"/rva":1768096,"/size":0,"/vaddr":6444219040,"@id":"??_C@_0CL@NJKLODCB@Global_WindowsStorage_dwThreadIn@"}
-{"/rva":2299888,"/size":0,"/vaddr":6444750832,"@id":"??_C@_0GH@BPBBFPDN@WER?1CrashAPI?3?$CFu?3?5WARNING?5NtQuery@"}
+{"/rva":2299696,"/size":0,"/vaddr":6444750640,"@id":"??_C@_0GH@BPBBFPDN@WER?1CrashAPI?3?$CFu?3?5WARNING?5NtQuery@"}
 {"/rva":2134680,"/size":0,"/vaddr":6444585624,"@id":"??_C@_0L@IDKDBMAM@UuidCreate?$AA@"}
 {"/rva":2010640,"/size":0,"/vaddr":6444461584,"@id":"??_C@_0L@LLLGAGNM@JetUpdate2?$AA@"}
 {"/rva":1753464,"/size":0,"/vaddr":6444204408,"@id":"??_C@_0M@EKDBBOLA@joyGetPosEx?$AA@"}

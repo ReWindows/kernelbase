@@ -1,4 +1,4 @@
-{"/rva":2291824,"/size":0,"/vaddr":6444742768,"@id":"??_C@_03NDFEINMN@x86?$AA@"}
+{"/rva":2291832,"/size":0,"/vaddr":6444742776,"@id":"??_C@_03NDFEINMN@x86?$AA@"}
 {"/rva":1901904,"/size":0,"/vaddr":6444352848,"@id":"??_C@_09CIEOHDEA@msdrm?4dll?$AA@"}
 {"/rva":1763776,"/size":0,"/vaddr":6444214720,"@id":"??_C@_09NGJDMIJC@ILGetNext?$AA@"}
 {"/rva":1950360,"/size":0,"/vaddr":6444401304,"@id":"??_C@_0BA@FLGFACLE@DevGetObjectsEx?$AA@"}
@@ -69,7 +69,7 @@
 {"/rva":1945784,"/size":0,"/vaddr":6444396728,"@id":"??_C@_0CG@OEGNMOMO@api?9ms?9win?9core?9biptcltapi?9l1?91?9@"}
 {"/rva":1919088,"/size":0,"/vaddr":6444370032,"@id":"??_C@_0CK@CEHEMGHA@ext?9ms?9win?9kernel32?9sidebyside?9l@"}
 {"/rva":1910352,"/size":0,"/vaddr":6444361296,"@id":"??_C@_0CN@PHNCJEHM@ext?9ms?9win?9rtcore?9ntuser?9rawinpu@"}
-{"/rva":2290784,"/size":0,"/vaddr":6444741728,"@id":"??_C@_0DK@KCOKEBA@onecore?2base?2appmodel?2runtime?2sr@"}
+{"/rva":2290800,"/size":0,"/vaddr":6444741744,"@id":"??_C@_0DK@KCOKEBA@onecore?2base?2appmodel?2runtime?2sr@"}
 {"/rva":2065096,"/size":0,"/vaddr":6444516040,"@id":"??_C@_0L@HPPOOAPF@MFTGetInfo?$AA@"}
 {"/rva":1900152,"/size":0,"/vaddr":6444351096,"@id":"??_C@_0L@IKBIFNGI@rpcrt4?4dll?$AA@"}
 {"/rva":2186408,"/size":0,"/vaddr":6444637352,"@id":"??_C@_0M@CHKKJDAI@MessageBoxA?$AA@"}
@@ -158,7 +158,7 @@
 {"/procedure_size":3,"/rva":527168,"/size":3,"/vaddr":6442978112,"@id":"WsFreeServiceProxy"}
 {"/procedure_size":6,"/rva":539328,"/size":6,"/vaddr":6442990272,"@id":"WsSetInputToBuffer"}
 {"/rva":824788,"/size":124,"/vaddr":6443275732,"@id":"_FillBuffer"}
-{"/rva":2377952,"/size":0,"/vaddr":6444828896,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_winrt_device_access_l1_1_0_dll"}
+{"/rva":2377920,"/size":0,"/vaddr":6444828864,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_winrt_device_access_l1_1_0_dll"}
 {"/rva":2552176,"/size":0,"/vaddr":6445003120,"@id":"__imp_CheckAppXPackageBreakaway"}
 {"/rva":1685008,"/size":0,"/vaddr":6444135952,"@id":"__imp_NtEnumerateValueKey"}
 {"/rva":1685240,"/size":0,"/vaddr":6444136184,"@id":"__imp_RtlIdnToAscii"}

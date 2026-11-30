@@ -80,8 +80,8 @@
 {"/rva":2252632,"/size":0,"/vaddr":6444703576,"@id":"??_C@_0P@HBKJCDFD@GetAddrInfoExA?$AA@"}
 {"/rva":2280688,"/size":0,"/vaddr":6444731632,"@id":"??_C@_15IBHEJGHO@?$AAm?$CB?$BD?$AA?$AA@"}
 {"/rva":2277832,"/size":0,"/vaddr":6444728776,"@id":"??_C@_19JCDANEFO@?$AAS?$AAy?$AAr?$AAc?$AA?$AA@"}
-{"/rva":2301816,"/size":0,"/vaddr":6444752760,"@id":"??_C@_1BK@EDEJHKAB@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAB?$AAe?$AAe?$AAp?$AA?$AA@"}
-{"/rva":2293312,"/size":0,"/vaddr":6444744256,"@id":"??_C@_1CC@BIMLKNED@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAS?$AAt?$AAa?$AAr?$AAt?$AAP?$AAa?$AAg?$AAe?$AA?$AA@"}
+{"/rva":2301784,"/size":0,"/vaddr":6444752728,"@id":"??_C@_1BK@EDEJHKAB@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAB?$AAe?$AAe?$AAp?$AA?$AA@"}
+{"/rva":2293296,"/size":0,"/vaddr":6444744240,"@id":"??_C@_1CC@BIMLKNED@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAS?$AAt?$AAa?$AAr?$AAt?$AAP?$AAa?$AAg?$AAe?$AA?$AA@"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"?CvGetDataSourceName@@YAJ_KPEAG0@Z"}
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"?DSInstanceFromNTDSAddrEx@@YAPEAU_DSA_RPC_INST@@PEAGP6APEAX_K@Z@Z"}
 {"/rva":62944,"/size":0,"/vaddr":6442513888,"@id":"?GetUserProfileFolderPath@UserProfile@Common@@YAJW4PROFILE_FOLDER_ID@12@PEBGAEAVStringBuffer@2@@Z"}
@@ -103,7 +103,7 @@
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"CryptGetMessageCertificates"}
 {"/rva":1051808,"/size":0,"/vaddr":6443502752,"@id":"CryptUIDlgSelectCertificateA"}
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"DSA_Destroy"}
-{"/rva":2294472,"/size":0,"/vaddr":6444745416,"@id":"DataError"}
+{"/rva":2294488,"/size":0,"/vaddr":6444745432,"@id":"DataError"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"DirReplicaDemote"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"DmGetActiveUserSid"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"DsQuoteRdnValueA"}
@@ -121,7 +121,7 @@
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"HWND_UserSize"}
 {"/procedure_size":16,"/rva":538400,"/size":16,"/vaddr":6442989344,"@id":"IEGlobalCounterDecrement"}
 {"/procedure_size":6,"/rva":553856,"/size":6,"/vaddr":6443004800,"@id":"IEInstallScope"}
-{"/rva":2424851,"/size":0,"/vaddr":6444875795,"@id":"InitializeSListHead"}
+{"/rva":2424819,"/size":0,"/vaddr":6444875763,"@id":"InitializeSListHead"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"Int_FwValidateAndMigrateSecurityDescriptor"}
 {"/rva":219104,"/size":1104,"/vaddr":6442670048,"@id":"Internal_EnumSystemLocales"}
 {"/rva":537392,"/size":0,"/vaddr":6442988336,"@id":"IsApplicationEligibleForPrelaunch"}

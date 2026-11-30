@@ -1,4 +1,4 @@
-{"/rva":2291868,"/size":0,"/vaddr":6444742812,"@id":"??_C@_01LFCBOECM@?4?$AA@"}
+{"/rva":2291880,"/size":0,"/vaddr":6444742824,"@id":"??_C@_01LFCBOECM@?4?$AA@"}
 {"/rva":2292160,"/size":0,"/vaddr":6444743104,"@id":"??_C@_05BKOBEJM@lpt3?4?$AA@"}
 {"/rva":1841560,"/size":0,"/vaddr":6444292504,"@id":"??_C@_0BA@BNHCCEIK@GetClassInfoExA?$AA@"}
 {"/rva":2002744,"/size":0,"/vaddr":6444453688,"@id":"??_C@_0BA@HJENBAGM@MapGadgetPoints?$AA@"}
@@ -112,7 +112,7 @@
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"FwHashtableFind"}
 {"/procedure_size":6,"/rva":538096,"/size":6,"/vaddr":6442989040,"@id":"GdipGetImagePalette"}
 {"/rva":1013296,"/size":256,"/vaddr":6443464240,"@id":"GetCommProperties"}
-{"/rva":2416575,"/size":0,"/vaddr":6444867519,"@id":"GetCurrentProcessorNumber"}
+{"/rva":2416543,"/size":0,"/vaddr":6444867487,"@id":"GetCurrentProcessorNumber"}
 {"/procedure_size":28,"/rva":1054752,"/size":28,"/vaddr":6443505696,"@id":"GetGadgetFocus"}
 {"/procedure_size":28,"/rva":1054752,"/size":28,"/vaddr":6443505696,"@id":"GetGadgetStyle"}
 {"/procedure_size":94,"/rva":586354,"/size":94,"/vaddr":6443037298,"@id":"GetLongPathNameW$fin$0"}

@@ -1,5 +1,5 @@
 {"/procedure_size":193,"/rva":934320,"/size":193,"/vaddr":6443385264,"@id":"<lambda_ae51460c218626b52ce943698ed1c3cc>::operator()"}
-{"/rva":2292184,"/size":0,"/vaddr":6444743128,"@id":"??_C@_05NPLPLHN@lpt8?4?$AA@"}
+{"/rva":2292216,"/size":0,"/vaddr":6444743160,"@id":"??_C@_05NPLPLHN@lpt8?4?$AA@"}
 {"/rva":1994144,"/size":0,"/vaddr":6444445088,"@id":"??_C@_09IGJNJEBD@BigStrcat?$AA@"}
 {"/rva":2182456,"/size":0,"/vaddr":6444633400,"@id":"??_C@_0BA@LOOLFCKF@GetMarkOfTheWeb?$AA@"}
 {"/rva":1736848,"/size":0,"/vaddr":6444187792,"@id":"??_C@_0BA@OAHOJEA@HRGN_UserFree64?$AA@"}
@@ -223,4 +223,4 @@
 {"/rva":2483312,"/size":0,"/vaddr":6444934256,"@id":"gpServerNlsUserInfo"}
 {"/procedure_size":6,"/rva":540368,"/size":6,"/vaddr":6442991312,"@id":"lineOpenA"}
 {"/rva":2552168,"/size":0,"/vaddr":6445003112,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-1_NULL_THUNK_DATA_DLA"}
-{"/rva":2379672,"/size":0,"/vaddr":6444830616,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":2379640,"/size":0,"/vaddr":6444830584,"@id":"ext-ms-win-winrt-device-access-l1-1-0_NULL_THUNK_DATA_DLN"}

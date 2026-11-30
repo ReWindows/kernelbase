@@ -1,4 +1,4 @@
-{"/rva":2292056,"/size":0,"/vaddr":6444743000,"@id":"??_C@_05DMNNGKGB@com1?4?$AA@"}
+{"/rva":2292088,"/size":0,"/vaddr":6444743032,"@id":"??_C@_05DMNNGKGB@com1?4?$AA@"}
 {"/rva":2191576,"/size":0,"/vaddr":6444642520,"@id":"??_C@_09DLLLKINA@IsAltChar?$AA@"}
 {"/rva":2213224,"/size":0,"/vaddr":6444664168,"@id":"??_C@_09OCGFKDOI@EvtRender?$AA@"}
 {"/rva":2014224,"/size":0,"/vaddr":6444465168,"@id":"??_C@_0BA@ODKEJHDH@JetDeleteTableW?$AA@"}
@@ -77,7 +77,7 @@
 {"/rva":1737488,"/size":0,"/vaddr":6444188432,"@id":"??_C@_0P@HBEOGOOM@GetProfileIntA?$AA@"}
 {"/rva":2127192,"/size":0,"/vaddr":6444578136,"@id":"??_C@_0P@KPJEFHII@QOSCloseHandle?$AA@"}
 {"/rva":1874464,"/size":0,"/vaddr":6444325408,"@id":"??_C@_1BC@GLIGFLDD@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
-{"/rva":2302952,"/size":0,"/vaddr":6444753896,"@id":"??_C@_1BE@LNIGIBEH@?$AA?2?$AAG?$AAL?$AAO?$AAB?$AAA?$AAL?$AA?$DP?$AA?$DP?$AA?$AA@"}
+{"/rva":2302896,"/size":0,"/vaddr":6444753840,"@id":"??_C@_1BE@LNIGIBEH@?$AA?2?$AAG?$AAL?$AAO?$AAB?$AAA?$AAL?$AA?$DP?$AA?$DP?$AA?$AA@"}
 {"/rva":1873232,"/size":0,"/vaddr":6444324176,"@id":"??_C@_1FK@CKMALABM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAm?$AAo?$AAd?$AAe?$AAl?$AA?9?$AAa?$AAp?$AAp?$AAe?$AAx?$AAe?$AAc?$AAu?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":874640,"/size":0,"/vaddr":6443325584,"@id":"??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z"}
 {"/rva":90416,"/size":0,"/vaddr":6442541360,"@id":"?CreateContainerKey@StateContainer@@QEAAJPEAUHKEY__@@PEBGKW4tag_STATE_CREATE_DISPOSITION@@@Z"}
@@ -97,7 +97,7 @@
 {"/procedure_size":3,"/rva":533520,"/size":3,"/vaddr":6442984464,"@id":"DSA_DeleteItem"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"DevRtlCreateTextLogSectionW"}
 {"/rva":1053888,"/size":0,"/vaddr":6443504832,"@id":"DeviceCredentialMgrUpdateAuthenticationStage"}
-{"/rva":2294648,"/size":0,"/vaddr":6444745592,"@id":"DeviceMissing"}
+{"/rva":2294664,"/size":0,"/vaddr":6444745608,"@id":"DeviceMissing"}
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"EnableAnimations"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"EnumDependentServicesW"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"EvtClose"}

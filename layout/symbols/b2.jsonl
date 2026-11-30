@@ -130,9 +130,9 @@
 {"/procedure_size":20,"/rva":1053712,"/size":20,"/vaddr":6443504656,"@id":"WSDCreateDeviceProxyAdvanced"}
 {"/rva":1064000,"/size":0,"/vaddr":6443514944,"@id":"WTSCreateListenerW"}
 {"/rva":1064000,"/size":0,"/vaddr":6443514944,"@id":"WTSFreeMemoryExW"}
-{"/rva":2444394,"/size":0,"/vaddr":6444895338,"@id":"WaitForThreadpoolTimerCallbacks"}
+{"/rva":2444362,"/size":0,"/vaddr":6444895306,"@id":"WaitForThreadpoolTimerCallbacks"}
 {"/procedure_size":6,"/rva":539328,"/size":6,"/vaddr":6442990272,"@id":"WsAddErrorString"}
-{"/rva":2305196,"/size":0,"/vaddr":6444756140,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":2305168,"/size":0,"/vaddr":6444756112,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":2477512,"/size":0,"/vaddr":6444928456,"@id":"__hmod__ext_ms_win_kernelbase_processthread_l1_1_0_dll"}
 {"/rva":1688712,"/size":0,"/vaddr":6444139656,"@id":"__imp_NtMapViewOfSectionEx"}
 {"/rva":1686712,"/size":0,"/vaddr":6444137656,"@id":"__imp_RtlExitUserThread"}

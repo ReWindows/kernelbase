@@ -142,7 +142,7 @@
 {"/procedure_size":35,"/rva":1062848,"/size":35,"/vaddr":6443513792,"@id":"WdiGetProgress"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"WintrustGetDefaultForUsage"}
 {"/procedure_size":6,"/rva":539328,"/size":6,"/vaddr":6442990272,"@id":"WsGetReaderProperty"}
-{"/rva":2377344,"/size":0,"/vaddr":6444828288,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_sidebyside_l1_1_0_dll"}
+{"/rva":2377312,"/size":0,"/vaddr":6444828256,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_sidebyside_l1_1_0_dll"}
 {"/rva":2477624,"/size":0,"/vaddr":6444928568,"@id":"__hmod__ext_ms_win_appmodel_appexecutionalias_l1_1_1_dll"}
 {"/rva":1687928,"/size":0,"/vaddr":6444138872,"@id":"__imp_NtCreateNamedPipeFile"}
 {"/rva":1688104,"/size":0,"/vaddr":6444139048,"@id":"__imp_NtCreateTimer"}

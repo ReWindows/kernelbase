@@ -27,7 +27,7 @@
 {"/rva":2253752,"/size":0,"/vaddr":6444704696,"@id":"??_C@_0BG@DLNAEABO@WSDCreateUdpTransport?$AA@"}
 {"/rva":1787704,"/size":0,"/vaddr":6444238648,"@id":"??_C@_0BH@BPCBICEL@BluetoothGetDeviceInfo?$AA@"}
 {"/rva":2253576,"/size":0,"/vaddr":6444704520,"@id":"??_C@_0BH@CMJHEPIG@WSDNotifyNetworkChange?$AA@"}
-{"/rva":2269672,"/size":0,"/vaddr":6444720616,"@id":"??_C@_0BH@PKIEEMGK@WHvRunVirtualProcessor?$AA@"}
+{"/rva":2269776,"/size":0,"/vaddr":6444720720,"@id":"??_C@_0BH@PKIEEMGK@WHvRunVirtualProcessor?$AA@"}
 {"/rva":2230952,"/size":0,"/vaddr":6444681896,"@id":"??_C@_0BH@PPEFBBPI@sqlite3_wal_checkpoint?$AA@"}
 {"/rva":2172904,"/size":0,"/vaddr":6444623848,"@id":"??_C@_0BJ@FFKOOBGP@TetheringGetLastApiError?$AA@"}
 {"/rva":2167784,"/size":0,"/vaddr":6444618728,"@id":"??_C@_0BJ@IADBDIPD@AppIDFreeAttributeString?$AA@"}
@@ -60,7 +60,7 @@
 {"/rva":1953144,"/size":0,"/vaddr":6444404088,"@id":"??_C@_0CI@IFEDPLAC@IsNonInboxAllUserPackageSpecific@"}
 {"/rva":1906384,"/size":0,"/vaddr":6444357328,"@id":"??_C@_0CI@JALHILPM@ext?9ms?9win?9shell?9settingsync?9l1?9@"}
 {"/rva":2216840,"/size":0,"/vaddr":6444667784,"@id":"??_C@_0CK@BMBHFNBJ@IWICBitmapFrameEncode_SetResolut@"}
-{"/rva":2291072,"/size":0,"/vaddr":6444742016,"@id":"??_C@_0DG@NEAJFELN@onecore?2base?2appmodel?2runtime?2sr@"}
+{"/rva":2291088,"/size":0,"/vaddr":6444742032,"@id":"??_C@_0DG@NEAJFELN@onecore?2base?2appmodel?2runtime?2sr@"}
 {"/rva":1897424,"/size":0,"/vaddr":6444348368,"@id":"??_C@_0L@DANKABGA@wsplib?4dll?$AA@"}
 {"/rva":1842104,"/size":0,"/vaddr":6444293048,"@id":"??_C@_0L@FIALBHAL@SQLPrepare?$AA@"}
 {"/rva":1837520,"/size":0,"/vaddr":6444288464,"@id":"??_C@_0M@JCMOFONK@ValidateRgn?$AA@"}

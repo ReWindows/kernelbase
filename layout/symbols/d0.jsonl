@@ -134,7 +134,7 @@
 {"/rva":462496,"/size":192,"/vaddr":6442913440,"@id":"OpenSemaphoreW"}
 {"/rva":38048,"/size":100,"/vaddr":6442488992,"@id":"OpenStateExplicit"}
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"QOSRemoveSocketFromFlow"}
-{"/rva":2433897,"/size":0,"/vaddr":6444884841,"@id":"QueryUnbiasedInterruptTime"}
+{"/rva":2433865,"/size":0,"/vaddr":6444884809,"@id":"QueryUnbiasedInterruptTime"}
 {"/procedure_size":6,"/rva":537392,"/size":6,"/vaddr":6442988336,"@id":"RasSrvIsConnectionConnected"}
 {"/procedure_size":19,"/rva":1052464,"/size":19,"/vaddr":6443503408,"@id":"RegCreateKeyTransactedW"}
 {"/rva":787972,"/size":732,"/vaddr":6443238916,"@id":"ReplaceSeparators"}

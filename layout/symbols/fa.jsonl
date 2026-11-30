@@ -114,7 +114,7 @@
 {"/procedure_size":28,"/rva":1051312,"/size":28,"/vaddr":6443502256,"@id":"GetPropW"}
 {"/rva":77216,"/size":148,"/vaddr":6442528160,"@id":"GetUserDefaultLocaleName"}
 {"/rva":868720,"/size":0,"/vaddr":6443319664,"@id":"GetWsChangesEx"}
-{"/rva":2423992,"/size":0,"/vaddr":6444874936,"@id":"HeapAlloc"}
+{"/rva":2423960,"/size":0,"/vaddr":6444874904,"@id":"HeapAlloc"}
 {"/procedure_size":6,"/rva":538128,"/size":6,"/vaddr":6442989072,"@id":"HidP_GetUsagesEx"}
 {"/procedure_size":3,"/rva":527168,"/size":3,"/vaddr":6442978112,"@id":"IECompatLogFileUploadNoPath"}
 {"/rva":553856,"/size":0,"/vaddr":6443004800,"@id":"IERegisterXMLNS"}

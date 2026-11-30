@@ -54,7 +54,7 @@
 {"/rva":1752096,"/size":0,"/vaddr":6444203040,"@id":"??_C@_0CI@OFGOKPJN@D3DKMTSubmitWaitForSyncObjectsTo@"}
 {"/rva":2131680,"/size":0,"/vaddr":6444582624,"@id":"??_C@_0CJ@EBBABOEE@HamQueryTaskCompletionsForTermin@"}
 {"/rva":2087504,"/size":0,"/vaddr":6444538448,"@id":"??_C@_0CK@HHOHPJFE@SetCrossSlideParametersInteracti@"}
-{"/rva":2298032,"/size":0,"/vaddr":6444748976,"@id":"??_C@_0EK@KNDBLBPI@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
+{"/rva":2298128,"/size":0,"/vaddr":6444749072,"@id":"??_C@_0EK@KNDBLBPI@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
 {"/rva":2079424,"/size":0,"/vaddr":6444530368,"@id":"??_C@_0L@MHHLCNNL@AlphaBlend?$AA@"}
 {"/rva":2259160,"/size":0,"/vaddr":6444710104,"@id":"??_C@_0M@ELMMIIDL@RegSaveKeyW?$AA@"}
 {"/rva":2208112,"/size":0,"/vaddr":6444659056,"@id":"??_C@_0M@HLKFNJEA@WsReadBytes?$AA@"}
@@ -67,7 +67,7 @@
 {"/rva":2281184,"/size":0,"/vaddr":6444732128,"@id":"??_C@_15FOPBKDFA@?$AFt?$AFv?$AA?$AA@"}
 {"/rva":2280368,"/size":0,"/vaddr":6444731312,"@id":"??_C@_15HHIDIEJK@?$BF?$ID?$BE?$AD?$AA?$AA@"}
 {"/rva":2282104,"/size":0,"/vaddr":6444733048,"@id":"??_C@_15KFJACHGN@?$AGD?$AGJ?$AA?$AA@"}
-{"/rva":2267944,"/size":0,"/vaddr":6444718888,"@id":"??_C@_19IGLBGNCI@?$AAl?$AAp?$AAt?$AA7?$AA?$AA@"}
+{"/rva":2267912,"/size":0,"/vaddr":6444718856,"@id":"??_C@_19IGLBGNCI@?$AAl?$AAp?$AAt?$AA7?$AA?$AA@"}
 {"/rva":1713400,"/size":0,"/vaddr":6444164344,"@id":"??_C@_1BI@JHPABFP@?$AAD?$AAy?$AAn?$AAa?$AAm?$AAi?$AAc?$AA?5?$AAD?$AAS?$AAT?$AA?$AA@"}
 {"/rva":1704008,"/size":0,"/vaddr":6444154952,"@id":"??_C@_1BM@KAKBJGDH@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAS?$AAt?$AAa?$AAt?$AAu?$AAs?$AA?$AA@"}
 {"/rva":1709360,"/size":0,"/vaddr":6444160304,"@id":"??_C@_1DE@CACOHFEC@?$AAD?$AAe?$AAl?$AAe?$AAt?$AAe?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAV?$AAa?$AAl?$AAu?$AAe?$AA?$AA@"}
@@ -227,4 +227,4 @@
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"sqlite3_os_end"}
 {"/rva":533520,"/size":0,"/vaddr":6442984464,"@id":"sqlite3_release_memory"}
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"sqlite3_result_double"}
-{"/rva":2384896,"/size":0,"/vaddr":6444835840,"@id":"ext-ms-win-kernel32-quirks-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":2384864,"/size":0,"/vaddr":6444835808,"@id":"ext-ms-win-kernel32-quirks-l1-1-0_NULL_THUNK_DATA_DLB"}
