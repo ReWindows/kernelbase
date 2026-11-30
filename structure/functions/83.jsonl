@@ -1,5 +1,6 @@
 {"@id":"??_EFeatureTuningTelemetry@details@fc@@UEAAPEAXI@Z","symbol_ids":["??_EFeatureTuningTelemetry@details@fc@@UEAAPEAXI@Z","??_EFeatureTuningTelemetryCore@details@fc@@UEAAPEAXI@Z","??_ETestInProductionTelemetry@details@tip2@@UEAAPEAXI@Z","??_GFeatureTuningTelemetry@details@fc@@UEAAPEAXI@Z","??_GFeatureTuningTelemetryCore@details@fc@@UEAAPEAXI@Z","??_GTestInProductionTelemetry@details@tip2@@UEAAPEAXI@Z"]}
 {"@id":"?LookupMonikerFromSRCache@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z","symbol_ids":["?LookupMonikerFromSRCache@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z"]}
+{"@id":"AssignProcessToJobList","symbol_ids":["AssignProcessToJobList"]}
 {"@id":"BaseDumpAppcompatCache","symbol_ids":["BaseDumpAppcompatCache"]}
 {"@id":"BasepSetProcessPriorities","symbol_ids":["BasepSetProcessPriorities"]}
 {"@id":"CharUpperBuffW","symbol_ids":["CharUpperBuffW"]}

@@ -1,7 +1,6 @@
 {"@id":"??$ReportTestResult@$02$0EAAAAAAAAAAA@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z","symbol_ids":["??$ReportTestResult@$02$0EAAAAAAAAAAA@@TestInProductionTelemetryDynamic@details@tip2@@SAXAEBUTipReportingInfo@@QEBD@Z"]}
 {"@id":"??1StoredTestData@details@tip2@@QEAA@XZ","symbol_ids":["??1StoredTestData@details@tip2@@QEAA@XZ"]}
 {"@id":"?ReadAndValidateProps@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAA_NIU_GUID@@AEAUStoredProps@23@@Z","symbol_ids":["?ReadAndValidateProps@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAA_NIU_GUID@@AEAUStoredProps@23@@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?TrackWhiteSpace@URL_STRING@@IEAAXG@Z","symbol_ids":["?TrackWhiteSpace@URL_STRING@@IEAAXG@Z"]}
 {"@id":"BasepRegistryAppendString","symbol_ids":["BasepRegistryAppendString"]}
 {"@id":"BasepSetThreadBackground","symbol_ids":["BasepSetThreadBackground"]}
@@ -18,6 +17,7 @@
 {"@id":"ReadDirectoryChangesW","symbol_ids":["ReadDirectoryChangesW"]}
 {"@id":"RegDeleteKeyValueW","symbol_ids":["RegDeleteKeyValueW"]}
 {"@id":"SHGlobalCounterGetValue","symbol_ids":["SHGlobalCounterGetValue"]}
+{"@id":"ShouldRelaunchWithWin32alacarteIdentity","symbol_ids":["ShouldRelaunchWithWin32alacarteIdentity"]}
 {"@id":"WerpSetFlags$fin$0","symbol_ids":["WerpSetFlags$fin$0"]}
 {"@id":"Win32Rename","symbol_ids":["Win32Rename"]}
 {"@id":"__imp_load_DsWriteNgcKeyWWorker","symbol_ids":["__imp_load_DsWriteNgcKeyWWorker"]}

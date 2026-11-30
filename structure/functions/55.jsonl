@@ -14,4 +14,5 @@
 {"@id":"RegRestoreKeyA","symbol_ids":["RegRestoreKeyA"]}
 {"@id":"WerpGetRecoveryRoutine$fin$0","symbol_ids":["WerpGetRecoveryRoutine$fin$0"]}
 {"@id":"__imp_load_BasepReleaseAppXContext","symbol_ids":["__imp_load_BasepReleaseAppXContext"]}
+{"@id":"__imp_load_SysFreeString","symbol_ids":["__imp_load_SysFreeString"]}
 {"@id":"memcpy_s","symbol_ids":["memcpy_s"]}

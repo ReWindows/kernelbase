@@ -17,3 +17,4 @@
 {"@id":"StringCopyWorkerA","symbol_ids":["StringCopyWorkerA"]}
 {"@id":"UiaOnGetObject","symbol_ids":["UiaOnGetObject"]}
 {"@id":"UrlGetLocationA","symbol_ids":["UrlGetLocationA"]}
+{"@id":"__imp_load_RoFailFastWithErrorContext","symbol_ids":["__imp_load_RoFailFastWithErrorContext"]}

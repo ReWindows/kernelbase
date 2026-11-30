@@ -8,6 +8,7 @@
 {"@id":"BasepAnsiStringToUnicodeSize","symbol_ids":["BasepAnsiStringToUnicodeSize"]}
 {"@id":"BasepFreePrefixAlias","symbol_ids":["BasepFreePrefixAlias"]}
 {"@id":"CleanupPerAppKey","symbol_ids":["CleanupPerAppKey"]}
+{"@id":"CurrentProcessFamilyNameMatches","symbol_ids":["CurrentProcessFamilyNameMatches"]}
 {"@id":"DefaultSortVersion","symbol_ids":["DefaultSortVersion"]}
 {"@id":"DmStringCchPrintfAllStrings","symbol_ids":["DmStringCchPrintfAllStrings","SHPackDispParams"]}
 {"@id":"FindParent$fin$0","symbol_ids":["FindParent$fin$0"]}

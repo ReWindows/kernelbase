@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 20 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 25 member(s).
 namespace tson {
 class output_archive {
 public:
