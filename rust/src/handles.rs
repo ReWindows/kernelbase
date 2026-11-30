@@ -5,6 +5,12 @@
 pub struct ARI { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ARI_AutoPtrAriHeap_class_ARI__ProcessPackageGraphEntry { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ARI_AutoPtrAriHeap_unsigned_short { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ARI_CreateProcessExtensions { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -107,7 +113,13 @@ pub struct Common_AutoPtr_class_Common__StringBuffer__void____cdecl_Common__Auto
 pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__AutoPtrDeallocate_struct__SID______struct__SID { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Common_AutoPtr_unsigned_short__void____cdecl_ARI__AutoPtrAriHeapDeallocate_unsigned_short______unsigned_short { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Common_AutoRtlReaderLock { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_AutoRtlWriterLock { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_Base32Encoding { _opaque: [u8; 0] }

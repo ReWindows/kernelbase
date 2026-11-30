@@ -8,7 +8,6 @@
 {"@id":"?get@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAAPEAVStateManagerTelemetry@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAAPEAVStateManagerTelemetry@@P6AXXZ@Z"]}
 {"@id":"DsFreePasswordCredentials","symbol_ids":["DsFreePasswordCredentials"]}
 {"@id":"EnumProcessModulesEx","symbol_ids":["EnumProcessModulesEx","K32EnumProcessModulesEx"]}
-{"@id":"Feature_Servicing_GetTempPath2__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_GetTempPath2__private_IsEnabledDeviceUsage"]}
 {"@id":"FindPackagesByPackageFamily","symbol_ids":["FindPackagesByPackageFamily"]}
 {"@id":"GetLocaleNullStringFromArrayInPool","symbol_ids":["GetLocaleNullStringFromArrayInPool"]}
 {"@id":"GetProcessDefaultCpuSets","symbol_ids":["GetProcessDefaultCpuSets"]}

@@ -3,6 +3,7 @@
 {"@id":"??1StoredTestData@details@tip@@QEAA@XZ","symbol_ids":["??1StoredTestData@details@tip@@QEAA@XZ"]}
 {"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCchPrintfW@@YAJPEAG_KPEBGZZ","StringCchPrintfW"]}
 {"@id":"?_Xlength_error@std@@YAXPEBD@Z","symbol_ids":["?_Xlength_error@std@@YAXPEBD@Z"]}
+{"@id":"?make_hlocal_string_nothrow@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@1@PEBG_K@Z","symbol_ids":["?make_hlocal_string_nothrow@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@1@PEBG_K@Z"]}
 {"@id":"BaseSetDnsName","symbol_ids":["BaseSetDnsName"]}
 {"@id":"DsGetDcSiteCoverageW","symbol_ids":["DsGetDcSiteCoverageW"]}
 {"@id":"GetSecurityDescriptorOwner","symbol_ids":["GetSecurityDescriptorOwner"]}
