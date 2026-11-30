@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":406484,"/size":601,"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108728,"/size":384,"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581776,"/size":92,"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1007648,"/size":492,"@id":"BasepCreateBnoIsolationObjectDirectories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1007328,"/size":492,"@id":"BasepCreateBnoIsolationObjectDirectories"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373408,"/size":208,"@id":"CreateMutexExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538720,"/size":10,"@id":"CreateStdAccessibleObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378608,"/size":96,"@id":"GetModuleHandleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556360,"/size":136,"@id":"LocalBaseRegUnLoadKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1063856,"/size":15,"@id":"PSCreateItemStoresFromDelegate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063536,"/size":15,"@id":"PSCreateItemStoresFromDelegate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526544,"/size":108,"@id":"PathFindNextComponentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561728,"/size":48,"@id":"RsopLoggingEnabledInternal"}

@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":499256,"/size":39,"@id":"?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":909588,"/size":300,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":909300,"/size":300,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107320,"/size":148,"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":922480,"/size":268,"@id":"?PackageFamilyNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1057168,"/size":15,"@id":"ADsGetObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":922192,"/size":268,"@id":"?PackageFamilyNameFromId@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBUPACKAGE_IDA@@PEAIPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1056848,"/size":15,"@id":"ADsGetObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380288,"/size":56,"@id":"BasepFreeBnoIsolationParameter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181280,"/size":224,"@id":"BasepGetObjectNTName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469968,"/size":128,"@id":"CloseState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1057680,"/size":41,"@id":"CryptGetDefaultProviderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806496,"/size":96,"@id":"EnumDateFormatsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1057360,"/size":41,"@id":"CryptGetDefaultProviderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806208,"/size":96,"@id":"EnumDateFormatsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429232,"/size":368,"@id":"GetFileSecurityW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488464,"/size":80,"@id":"GetNLSVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73400,"/size":532,"@id":"InsertSortHashNode"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":484928,"/size":64,"@id":"PathIsUNCServerShareW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540080,"/size":10,"@id":"PropVariantToBSTR"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513392,"/size":80,"@id":"VirtualLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":986480,"/size":152,"@id":"_ClosePseudoConsoleMembers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":986160,"/size":152,"@id":"_ClosePseudoConsoleMembers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569728,"/size":139,"@id":"__imp_load_SHCoCreateInstanceWorker"}
