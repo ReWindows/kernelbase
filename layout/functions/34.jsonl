@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":341096,"/size":104,"@id":"BasepGetModuleHandleExParameterValidation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":798592,"/size":64,"@id":"ConvertToAutoInheritPrivateObjectSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418272,"/size":116,"@id":"CopyOffloadFreeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518032,"/size":6,"@id":"CreateStdDispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518000,"/size":6,"@id":"CreateStdDispatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485568,"/size":48,"@id":"EnumResourceNamesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850880,"/size":15,"@id":"FmsGetBestMatchInFamily"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850992,"/size":15,"@id":"FmsGetBestMatchInFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189284,"/size":108,"@id":"GetWindowsLocaleData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475632,"/size":32,"@id":"HeapUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28752,"/size":288,"@id":"InternetTimeFromSystemTimeA"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":438024,"/size":88,"@id":"PerfpRegisterEventProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667616,"/size":64,"@id":"QuirkGetData2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143184,"/size":48,"@id":"RegOpenKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519040,"/size":7,"@id":"SHUnicodeToAnsiCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519056,"/size":7,"@id":"SHUnicodeToAnsiCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":828448,"/size":96,"@id":"SetProcessAffinityUpdateMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850336,"/size":16,"@id":"SettingSync_GetLocalBackupPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854208,"/size":16,"@id":"WdiGetQueuedResolutionExpirationDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850512,"/size":16,"@id":"SettingSync_GetLocalBackupPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854368,"/size":16,"@id":"WdiGetQueuedResolutionExpirationDate"}

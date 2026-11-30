@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":726952,"/size":352,"@id":"ConsoleAttachOrAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507320,"/size":84,"@id":"IsWerGetFlagsWorkerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844512,"/size":46,"@id":"LookupAccountSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507404,"/size":84,"@id":"IsWerGetFlagsWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844576,"/size":46,"@id":"LookupAccountSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792640,"/size":208,"@id":"PerfDecrementULongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426656,"/size":64,"@id":"PrivilegeCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496688,"/size":64,"@id":"SetThreadPriorityBoost"}

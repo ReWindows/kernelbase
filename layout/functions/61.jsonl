@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":816096,"/size":320,"@id":"EscapeCommFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454192,"/size":64,"@id":"GetThreadId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478256,"/size":16,"@id":"LocalOpenPerformanceData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518128,"/size":31,"@id":"LsFetchAppendToCurrentSublineResume"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518112,"/size":31,"@id":"LsFetchAppendToCurrentSublineResume"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480240,"/size":960,"@id":"PrivCopyFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729584,"/size":560,"@id":"ReadConsoleOutputInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379856,"/size":592,"@id":"RegEnumKeyExA#1"}

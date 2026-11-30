@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":780076,"/size":44,"@id":"?IsDirAndShouldBeWalked@DirectoryTreeWalker@Common@@AEBA_NAEBU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308788,"/size":112,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197424,"/size":100,"@id":"ConsoleCopyStringToBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756688,"/size":32,"@id":"GetAlternatePackageRoots"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755552,"/size":32,"@id":"GetAlternatePackageRoots"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477728,"/size":256,"@id":"GetNormalizedBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345696,"/size":1008,"@id":"GetVolumePathNamesForVolumeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":826128,"/size":32,"@id":"IsEnclaveTypeSupported"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":726504,"/size":171,"@id":"OpenOrCreateKeyWithFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387568,"/size":272,"@id":"ProcessIdToSessionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128612,"/size":60,"@id":"RestrictArguments"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848336,"/size":12,"@id":"WNetSetLastErrorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848496,"/size":12,"@id":"WNetSetLastErrorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":855120,"/size":75,"@id":"WTGetSignatureInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":730736,"/size":48,"@id":"WriteConsoleOutputCharacterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514384,"/size":32,"@id":"__imp_load_BasepCheckWinSaferRestrictions"}

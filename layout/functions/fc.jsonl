@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":434048,"/size":96,"@id":"DeleteTimerQueueTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87644,"/size":68,"@id":"GetInvariantSort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525061,"/size":42,"@id":"GetModuleFileNameA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755552,"/size":176,"@id":"GetPublisherCacheFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755584,"/size":176,"@id":"GetPublisherCacheFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496832,"/size":48,"@id":"LeaveCriticalPolicySectionInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145616,"/size":1216,"@id":"LocalBaseRegQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719832,"/size":64,"@id":"OpenJapaneseCalendarKey"}
