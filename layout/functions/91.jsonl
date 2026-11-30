@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":849364,"/size":156,"@id":"?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383648,"/size":1056,"@id":"GetPhysicallyInstalledSystemMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849348,"/size":156,"@id":"?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384672,"/size":1056,"@id":"GetPhysicallyInstalledSystemMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":767984,"/size":800,"@id":"Internal_EnumSystemCodePages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553612,"/size":123,"@id":"PrivCopyFileExW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551136,"/size":80,"@id":"VirtualUnlockEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":971888,"/size":35,"@id":"WdiGetProgress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554812,"/size":123,"@id":"PrivCopyFileExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552336,"/size":80,"@id":"VirtualUnlockEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":971872,"/size":35,"@id":"WdiGetProgress"}

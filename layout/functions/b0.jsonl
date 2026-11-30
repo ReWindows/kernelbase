@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176624,"/size":192,"@id":"?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863680,"/size":168,"@id":"?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421440,"/size":128,"@id":"AccessCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":963648,"/size":16,"@id":"AcmEngineCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177648,"/size":192,"@id":"?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863664,"/size":168,"@id":"?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422464,"/size":128,"@id":"AccessCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":963632,"/size":16,"@id":"AcmEngineCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43984,"/size":44,"@id":"BaseDllFreeResourceId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":968688,"/size":25,"@id":"BluetoothAddressToString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503888,"/size":128,"@id":"CouldMultiUserAppsBehaviorBePossibleForPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475888,"/size":156,"@id":"CreateIoCompletionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927280,"/size":16,"@id":"GetEightBitStringToUnicodeSizeRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484032,"/size":48,"@id":"GetSecurityDescriptorGroup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853488,"/size":64,"@id":"PackageIdFromProductId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743568,"/size":176,"@id":"ParseURLA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412800,"/size":240,"@id":"PathSearchAndQualifyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243536,"/size":32,"@id":"RegDeleteKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830928,"/size":1152,"@id":"RegQueryMultipleValuesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930905,"/size":36,"@id":"SignalObjectAndWait$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":867684,"/size":41,"@id":"`anonymous namespace'::FindFileHandle::Close"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968672,"/size":25,"@id":"BluetoothAddressToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504912,"/size":128,"@id":"CouldMultiUserAppsBehaviorBePossibleForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476912,"/size":156,"@id":"CreateIoCompletionPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927264,"/size":16,"@id":"GetEightBitStringToUnicodeSizeRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485056,"/size":48,"@id":"GetSecurityDescriptorGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853472,"/size":64,"@id":"PackageIdFromProductId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743600,"/size":176,"@id":"ParseURLA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413824,"/size":240,"@id":"PathSearchAndQualifyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244560,"/size":32,"@id":"RegDeleteKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830912,"/size":1152,"@id":"RegQueryMultipleValuesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930889,"/size":36,"@id":"SignalObjectAndWait$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867668,"/size":41,"@id":"`anonymous namespace'::FindFileHandle::Close"}
