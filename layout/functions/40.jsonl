@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212408,"/size":164,"@id":"?GetOSMaxVersionTested@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":770932,"/size":120,"@id":"?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517424,"/size":9,"@id":"CoreUIFailFastOOM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519552,"/size":6,"@id":"ExpandRtm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519536,"/size":6,"@id":"ExpandRtm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834544,"/size":208,"@id":"FindNextFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22336,"/size":172,"@id":"GetDurationFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354144,"/size":128,"@id":"GetNativeSystemInfo"}

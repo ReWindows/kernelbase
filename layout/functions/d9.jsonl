@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":470740,"/size":110,"@id":"?BreakLogon@@YAXPEAGPEAU_LOGON@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847072,"/size":48,"@id":"FmsToggleOnDesignAxis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846976,"/size":48,"@id":"FmsToggleOnDesignAxis"}
 {"/cfg_edges":[],"/instructions":[],"/rva":752032,"/size":128,"@id":"GetDeviceDriverFileNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846208,"/size":32,"@id":"GetScaleFactor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846160,"/size":32,"@id":"GetScaleFactor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201664,"/size":288,"@id":"GetUserGeoID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352336,"/size":80,"@id":"GetWriteWatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517584,"/size":6,"@id":"HidP_GetUsages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517536,"/size":6,"@id":"JetAddColumnA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517632,"/size":6,"@id":"HidP_GetUsages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517552,"/size":6,"@id":"JetAddColumnA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215920,"/size":350,"@id":"NlsCheckStaleCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14080,"/size":80,"@id":"NormalizeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382896,"/size":92,"@id":"PathIsUNCW"}

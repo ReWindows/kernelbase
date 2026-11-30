@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32516,"/size":24,"@id":"?DropFragment@URL_STRING@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839552,"/size":232,"@id":"BaseSetNameInReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518960,"/size":9,"@id":"CM_Is_Dock_Station_Present"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518976,"/size":9,"@id":"CM_Is_Dock_Station_Present"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101128,"/size":124,"@id":"GetLocHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459024,"/size":16,"@id":"GetUnicodeStringToEightBitStringRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56128,"/size":32,"@id":"IsTimeZoneRedirectionEnabled"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":275952,"/size":139,"@id":"?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517216,"/size":11,"@id":"BuildImpersonateTrusteeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517232,"/size":11,"@id":"BuildImpersonateTrusteeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667376,"/size":16,"@id":"CeipIsOptedIn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45040,"/size":136,"@id":"EnumDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712736,"/size":1264,"@id":"GetFileMUIInfo"}
@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":755840,"/size":240,"@id":"GetSecureSystemAppDataFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44276,"/size":764,"@id":"GetSpecificDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648192,"/size":160,"@id":"IsCharAlphaA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848704,"/size":14,"@id":"MsiLocateComponentA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518800,"/size":15,"@id":"RpcAsyncCancelCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848544,"/size":14,"@id":"MsiLocateComponentA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518768,"/size":15,"@id":"RpcAsyncCancelCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447808,"/size":96,"@id":"StringIsGUIDWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708884,"/size":136,"@id":"ValidateStringArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503744,"/size":32,"@id":"__imp_load_BaseRegGetVersion"}

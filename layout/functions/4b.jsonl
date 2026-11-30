@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8536,"/size":52,"@id":"?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":776512,"/size":208,"@id":"AppXGetDevelopmentMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344532,"/size":208,"@id":"BasepGetFileNameInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846528,"/size":20,"@id":"CoreUICreateDuplicateWindowFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853104,"/size":20,"@id":"CoreUICreateDuplicateWindowFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706044,"/size":140,"@id":"DestroyCodePageHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198256,"/size":96,"@id":"GetConsoleScreenBufferInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":853648,"/size":32,"@id":"GetCustomAccentPath"}

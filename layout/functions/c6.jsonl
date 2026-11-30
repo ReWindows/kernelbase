@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":769708,"/size":280,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85200,"/size":140,"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":855456,"/size":15,"@id":"ADsGetObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855392,"/size":15,"@id":"ADsGetObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344740,"/size":204,"@id":"BasepGetObjectNTName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258224,"/size":64,"@id":"CloseState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844272,"/size":35,"@id":"CryptGetDefaultProviderW"}
