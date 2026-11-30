@@ -1,5 +1,5 @@
-{"@id":"<lambda_08996afcfe73c7ef3853f1da34205b74>::operator()","symbol_ids":["<lambda_08996afcfe73c7ef3853f1da34205b74>::operator()"]}
 {"@id":"<lambda_59fa14f92ee8f3295a10b36e67501e47>::operator()","symbol_ids":["<lambda_59fa14f92ee8f3295a10b36e67501e47>::operator()"]}
+{"@id":"<lambda_a7c083a7c1a6b15f3014a08f3ad0e6d3>::operator()","symbol_ids":["<lambda_a7c083a7c1a6b15f3014a08f3ad0e6d3>::operator()"]}
 {"@id":"??$StringContains@PEBD@ReservedForLocalUse@@YA_NPEBD0@Z","symbol_ids":["??$StringContains@PEBD@ReservedForLocalUse@@YA_NPEBD0@Z"]}
 {"@id":"??4?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@QEAAAEAV01@$$QEAV01@@Z"]}
 {"@id":"?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z","symbol_ids":["?DuiCreateObject@@YAJAEBU_GUID@@0PEAPEAX@Z","CreateDUIWrapperEx"]}
@@ -9,6 +9,7 @@
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UexTest7@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UexTest7@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z","symbol_ids":["?NtGetUserSid@Security@Common@@YAJPEAXPEAK0@Z"]}
 {"@id":"?NtStatusToHr@details@wil@@YAJJ@Z","symbol_ids":["?NtStatusToHr@details@wil@@YAJJ@Z"]}
+{"@id":"?Push@FindDataStack@@QEAAJPEAXPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?Push@FindDataStack@@QEAAJPEAXPEAU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z"]}
 {"@id":"?WerpHeapAlloc@@YAPEAXPEAUWER_HEAP_MAIN_HEADER@@_K@Z","symbol_ids":["?WerpHeapAlloc@@YAPEAXPEAUWER_HEAP_MAIN_HEADER@@_K@Z"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}

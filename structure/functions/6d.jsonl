@@ -1,4 +1,4 @@
-{"@id":"<lambda_0e664a5989fa3c19aa7234b808578ea8>::operator()","symbol_ids":["<lambda_0e664a5989fa3c19aa7234b808578ea8>::operator()"]}
+{"@id":"<lambda_abdec2d4a3f1de0bfb974928caf03f2b>::operator()","symbol_ids":["<lambda_abdec2d4a3f1de0bfb974928caf03f2b>::operator()"]}
 {"@id":"??$GetProcAddress@P6AJPEAX0@_E@details@wil@@YAP6AJPEAX0@_EPEAUHINSTANCE__@@PEBD@Z","symbol_ids":["??$GetProcAddress@P6AJPEAX0@_E@details@wil@@YAP6AJPEAX0@_EPEAUHINSTANCE__@@PEBD@Z"]}
 {"@id":"??1?$thread_storage@Uthread_data@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$thread_storage@Uthread_data@details@wil@@@details@wil@@QEAA@XZ","wil::details::thread_storage<wil::details::thread_data>::~thread_storage<wil::details::thread_data>"]}
 {"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z","symbol_ids":["?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z","wil::details_abi::RawUsageIndex::FindInsertionPointOrIncrement"]}
