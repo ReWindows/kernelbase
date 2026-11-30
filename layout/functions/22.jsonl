@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":93148,"/size":288,"@id":"?BuildPath@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825024,"/size":20,"@id":"?DtcGetTransactionManagerExW@@YAJPEAG0AEBU_GUID@@KPEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824992,"/size":47,"@id":"?DtcGetTransactionManagerExW@@YAJPEAG0AEBU_GUID@@KPEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256768,"/size":40,"@id":"?GetPublisher@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652480,"/size":368,"@id":"?MapDayMonthToDword@@YAKPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757184,"/size":152,"@id":"?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z"}

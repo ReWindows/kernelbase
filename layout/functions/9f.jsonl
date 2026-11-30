@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":257444,"/size":40,"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749548,"/size":52,"@id":"?CleanupContextForChildProcess@?A0xb331d315@@YAXPEAX00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49900,"/size":100,"@id":"ConsoleCallServerWithBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816496,"/size":80,"@id":"FmsGetGdiLogicalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816432,"/size":80,"@id":"FmsGetGdiLogicalFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155680,"/size":16,"@id":"GetOverlappedResult_Win7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361760,"/size":704,"@id":"GetStringTableEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":808832,"/size":368,"@id":"HeapWalk"}
