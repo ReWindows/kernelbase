@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":772500,"/size":408,"@id":"?CreateRepositoryKey@AppXMiniRepository@@CAJPEAXPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210600,"/size":56,"@id":"?FirstLiveSegment@@YAPEAGPEAGPEAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":751676,"/size":208,"@id":"?FixRoamingTimestamps@RoamingTimestampFixer@@SAJPEAXAEBU_FILETIME@@11@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515792,"/size":6,"@id":"?LsaOfflineOpenPolicyExternal@@YAJPEAG000PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515728,"/size":6,"@id":"?LsaOfflineOpenPolicyExternal@@YAJPEAG000PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9384,"/size":56,"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBGAEBUCOMMON_STRING@2@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54912,"/size":80,"@id":"?Verify@_ALTERNATE_PATH@DependencyMiniRepository@ARI@@QEBAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308880,"/size":328,"@id":"CreateEventA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517232,"/size":6,"@id":"CurrentDateTimeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517184,"/size":6,"@id":"CurrentDateTimeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417520,"/size":100,"@id":"DelayLoadFailureHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":843216,"/size":15,"@id":"ElfRegisterEventSourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680128,"/size":96,"@id":"EnumDateFormatsExW"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":95748,"/size":276,"@id":"RTL_TZItoTZI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718000,"/size":48,"@id":"ReadConsoleOutputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287712,"/size":4832,"@id":"ReplaceFileExInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516816,"/size":4,"@id":"Shell_MergeMenus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516736,"/size":4,"@id":"Shell_MergeMenus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226656,"/size":272,"@id":"SpecialMBToWC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351232,"/size":128,"@id":"StrChrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504704,"/size":20,"@id":"__imp_load_ResourceManagerQueueGetString"}

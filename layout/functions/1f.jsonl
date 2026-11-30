@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":136448,"/size":139,"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15092,"/size":200,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67048,"/size":136,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66864,"/size":136,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61464,"/size":388,"@id":"?GetUserProfileFolderPath@@YAJW4PROFILE_FOLDER_ID@@PEBGPEAG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51940,"/size":76,"@id":"?VerifyPackageFamilyName@Internal@ARI@@YAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461968,"/size":320,"@id":"FindFirstChangeNotificationW"}
