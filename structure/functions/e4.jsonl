@@ -1,0 +1,14 @@
+{"@id":"??1StringBuffer@Common@@QEAA@XZ","symbol_ids":["??1StringBuffer@Common@@QEAA@XZ"]}
+{"@id":"?Win32FromResult@@YAKJ@Z","symbol_ids":["?Win32FromResult@@YAKJ@Z"]}
+{"@id":"?_PrivPathAddBackslashW@@YAJPEAG_K@Z","symbol_ids":["?_PrivPathAddBackslashW@@YAJPEAG_K@Z"]}
+{"@id":"GetCommandLineW","symbol_ids":["GetCommandLineW"]}
+{"@id":"GetConsoleOutputCP","symbol_ids":["GetConsoleOutputCP"]}
+{"@id":"GetVolumePathNameW","symbol_ids":["GetVolumePathNameW"]}
+{"@id":"KernelBaseDllInitializeMemoryManager","symbol_ids":["KernelBaseDllInitializeMemoryManager"]}
+{"@id":"LockFile","symbol_ids":["LockFile"]}
+{"@id":"PathAppendW","symbol_ids":["PathAppendW"]}
+{"@id":"PeekNamedPipe","symbol_ids":["PeekNamedPipe"]}
+{"@id":"StrCpyNXA","symbol_ids":["StrCpyNXA"]}
+{"@id":"StrRStrIW","symbol_ids":["StrRStrIW"]}
+{"@id":"TlsGetValue","symbol_ids":["TlsGetValue"]}
+{"@id":"WebCrypto_GenerateIEKey","symbol_ids":["WebCrypto_GenerateIEKey"]}

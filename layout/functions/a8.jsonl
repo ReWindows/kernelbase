@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":258140,"/size":144,"@id":"??1CryptoProvider@Common@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265924,"/size":188,"@id":"?CopyToLocalTarget@ReservedForLocalUse@@YAJPEAPEAXKKPEAPEAEPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774016,"/size":128,"@id":"AddAuditAccessObjectAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186416,"/size":160,"@id":"BasepCopyFileCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628624,"/size":132,"@id":"BasepCopyFileCancelEventCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705028,"/size":76,"@id":"BasepFreeActivationContextActivationBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28904,"/size":304,"@id":"BasepOpenLowBoxRootDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359328,"/size":368,"@id":"CreateDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268812,"/size":300,"@id":"EnumStateInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137392,"/size":272,"@id":"GetFileAttributesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459904,"/size":112,"@id":"GetFileVersionInfoSizeExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20544,"/size":168,"@id":"GetPackageInstallTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300752,"/size":224,"@id":"GetStringTypeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52828,"/size":220,"@id":"MakeCPHashNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771324,"/size":40,"@id":"PerfpIsWildcardInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489040,"/size":32,"@id":"__imp_load_DsBindWithSpnExWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488384,"/size":32,"@id":"__imp_load_GetAppliedGPOListInternalAWorker"}

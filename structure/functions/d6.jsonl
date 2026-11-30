@@ -1,0 +1,10 @@
+{"@id":"?FormatArchitecture@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z","symbol_ids":["?FormatArchitecture@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z"]}
+{"@id":"?StringCchCatW@CommonHelper@@SA?BJPEAGIPEBG@Z","symbol_ids":["?StringCchCatW@CommonHelper@@SA?BJPEAGIPEBG@Z"]}
+{"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z","symbol_ids":["?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z"]}
+{"@id":"AddSIDToBoundaryDescriptor","symbol_ids":["AddSIDToBoundaryDescriptor"]}
+{"@id":"BasepRemoteFile","symbol_ids":["BasepRemoteFile"]}
+{"@id":"GetConstructedLocaleName","symbol_ids":["GetConstructedLocaleName"]}
+{"@id":"GetDynamicTimeZoneInformationCacheForYear","symbol_ids":["GetDynamicTimeZoneInformationCacheForYear"]}
+{"@id":"GetQueuedCompletionStatusEx","symbol_ids":["GetQueuedCompletionStatusEx"]}
+{"@id":"PerfpDuplicateString","symbol_ids":["PerfpDuplicateString"]}
+{"@id":"ULongLongAdd","symbol_ids":["ULongLongAdd"]}

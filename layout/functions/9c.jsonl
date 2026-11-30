@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":295448,"/size":232,"@id":"?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765380,"/size":104,"@id":"?DirectoryExists@Common@@YAJPEBGPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804540,"/size":212,"@id":"BasepBuildNameFromComponentsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630204,"/size":140,"@id":"BasepIsCopyOverSMBCAWithLargeMTU"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737520,"/size":160,"@id":"EnumerateStateAtomValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708000,"/size":48,"@id":"FillConsoleOutputCharacterA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243728,"/size":64,"@id":"GetSidSubAuthority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479760,"/size":128,"@id":"PerfSetULongCounterValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95312,"/size":256,"@id":"ResetThreadUIPreferredLanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723488,"/size":408,"@id":"SHRegWriteUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354080,"/size":176,"@id":"TlsFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489296,"/size":32,"@id":"__imp_load_DsReadNgcKeyWWorker"}

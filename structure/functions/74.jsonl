@@ -1,0 +1,8 @@
+{"@id":"?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPathForPackageFamily@Internal@ARI@@YAJPEBGPEAIPEAG@Z"]}
+{"@id":"AddTimeZoneRule","symbol_ids":["AddTimeZoneRule"]}
+{"@id":"GetCalendarInfoWorker","symbol_ids":["GetCalendarInfoWorker"]}
+{"@id":"GetPackagePathOnVolume","symbol_ids":["GetPackagePathOnVolume"]}
+{"@id":"GetProcAddressForCaller","symbol_ids":["GetProcAddressForCaller"]}
+{"@id":"GetTempPathA","symbol_ids":["GetTempPathA"]}
+{"@id":"McGenEventRegister","symbol_ids":["McGenEventRegister"]}
+{"@id":"SetSecurityDescriptorOwner","symbol_ids":["SetSecurityDescriptorOwner"]}

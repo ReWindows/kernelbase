@@ -1,0 +1,13 @@
+{"@id":"??1URL_STRING@@QEAA@XZ","symbol_ids":["??1URL_STRING@@QEAA@XZ"]}
+{"@id":"?BuildDosPath@@YAJPEAU_UrlParts@@PEAVShStrW@@K@Z","symbol_ids":["?BuildDosPath@@YAJPEAU_UrlParts@@PEAVShStrW@@K@Z"]}
+{"@id":"?FormatPublisherId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z","symbol_ids":["?FormatPublisherId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"]}
+{"@id":"?GetHeap@ReservedForLocalUse@@YAPEAXXZ","symbol_ids":["?GetHeap@ReservedForLocalUse@@YAPEAXXZ"]}
+{"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z"]}
+{"@id":"ConvertDateStringToTokenizedWords","symbol_ids":["ConvertDateStringToTokenizedWords"]}
+{"@id":"EnumDateTime","symbol_ids":["EnumDateTime"]}
+{"@id":"EnumResourceTypesExW","symbol_ids":["EnumResourceTypesExW"]}
+{"@id":"FDSA_InsertItem","symbol_ids":["FDSA_InsertItem","GetGlyphIndicesW","SHGlobalCounterDecrement","SHGlobalCounterIncrement","WSCInstallNameSpaceEx"]}
+{"@id":"GetFileVersionInfoA","symbol_ids":["GetFileVersionInfoA"]}
+{"@id":"RegisterWaitForSingleObjectEx","symbol_ids":["RegisterWaitForSingleObjectEx"]}
+{"@id":"SetCommBreak","symbol_ids":["SetCommBreak"]}
+{"@id":"_DllMainCRTStartupForGS2","symbol_ids":["_DllMainCRTStartupForGS2"]}

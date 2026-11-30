@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":495840,"/size":16,"@id":"?SbFilterProcedure_Registry@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217108,"/size":408,"@id":"BasepGetVolumeNameForVolumeMountPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460016,"/size":112,"@id":"EnumUILanguagesProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328672,"/size":32,"@id":"GetThreadLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625200,"/size":96,"@id":"IsCharUpperW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814256,"/size":464,"@id":"LocalBaseRegRestoreKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330080,"/size":96,"@id":"MapViewOfFileFromApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730080,"/size":672,"@id":"PssQuerySnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428976,"/size":208,"@id":"RegSetKeyValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738384,"/size":96,"@id":"ResetState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810784,"/size":144,"@id":"SetStdHandleEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782192,"/size":176,"@id":"SetSystemFileCacheSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210592,"/size":16,"@id":"Sleep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491888,"/size":32,"@id":"__imp_load_PerfRegEnumKey"}

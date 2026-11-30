@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":764668,"/size":288,"@id":"?AddAowDLLDirectory@@YAJPEAU_APPX_PROCESS_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260420,"/size":104,"@id":"?ConvertSidToString@SidHelper@Common@@SAJQEAXPEAVStringBuffer@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293380,"/size":128,"@id":"?NtSidToString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287984,"/size":196,"@id":"?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476644,"/size":316,"@id":"BasepRemotePrefetchSource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137872,"/size":128,"@id":"CreateFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621616,"/size":64,"@id":"FreeGPOListInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810144,"/size":192,"@id":"HeapSummary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625584,"/size":160,"@id":"IsCharAlphaNumericA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68880,"/size":80,"@id":"IsValidLocaleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422224,"/size":240,"@id":"SHRegWriteUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699408,"/size":600,"@id":"SetUserGeoID"}

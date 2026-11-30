@@ -1,0 +1,14 @@
+{"@id":"?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z","symbol_ids":["?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z"]}
+{"@id":"BaseGetNamedObjectDirectory","symbol_ids":["BaseGetNamedObjectDirectory"]}
+{"@id":"BasepSetKernelIntegrityLabel","symbol_ids":["BasepSetKernelIntegrityLabel"]}
+{"@id":"CreateEventExA","symbol_ids":["CreateEventExA"]}
+{"@id":"FindFirstChangeNotificationA","symbol_ids":["FindFirstChangeNotificationA"]}
+{"@id":"GetCurrentPackageInfo","symbol_ids":["GetCurrentPackageInfo"]}
+{"@id":"GetQueuedCompletionStatus","symbol_ids":["GetQueuedCompletionStatus"]}
+{"@id":"GetSystemTimeAsFileTime","symbol_ids":["GetSystemTimeAsFileTime"]}
+{"@id":"GetTransientLCID","symbol_ids":["GetTransientLCID"]}
+{"@id":"GetVolumeInformationW","symbol_ids":["GetVolumeInformationW"]}
+{"@id":"IsShortName_U","symbol_ids":["IsShortName_U"]}
+{"@id":"SwitchToFiber","symbol_ids":["SwitchToFiber"]}
+{"@id":"WaitForMultipleObjectsEx","symbol_ids":["WaitForMultipleObjectsEx"]}
+{"@id":"_RefreshCacheForUser","symbol_ids":["_RefreshCacheForUser"]}

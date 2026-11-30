@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":495856,"/size":144,"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":764260,"/size":96,"@id":"?UpdateRegistryKeyAcls@AppXMiniRepository@@CAJPEAX00AEAVRegistryKey@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57288,"/size":224,"@id":"?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782656,"/size":768,"@id":"BasepConvertMitigationPolicyFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680764,"/size":152,"@id":"MapTraditionalSimplified"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137664,"/size":208,"@id":"NullTerminateRegSzString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248224,"/size":376,"@id":"OpenPackageInfoByFullNameForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769136,"/size":208,"@id":"PerfDecrementULongLongCounterValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268608,"/size":104,"@id":"QueryStateContainerItemInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352784,"/size":1136,"@id":"RegEnumValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29588,"/size":124,"@id":"RtlStringCbPrintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483040,"/size":128,"@id":"__tailMerge_ext_ms_win_advapi32_registry_l1_1_0_dll"}

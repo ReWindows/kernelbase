@@ -1,0 +1,13 @@
+{"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
+{"@id":"?NextLiveSegment@@YAPEAGPEAGPEAKK@Z","symbol_ids":["?NextLiveSegment@@YAPEAGPEAGPEAKK@Z"]}
+{"@id":"BasepGetObjectNTName","symbol_ids":["BasepGetObjectNTName"]}
+{"@id":"CloseState","symbol_ids":["CloseState"]}
+{"@id":"EnumDateFormatsW","symbol_ids":["EnumDateFormatsW"]}
+{"@id":"GetFileSecurityW","symbol_ids":["GetFileSecurityW"]}
+{"@id":"GetNLSVersion","symbol_ids":["GetNLSVersion"]}
+{"@id":"InsertSortHashNode","symbol_ids":["InsertSortHashNode"]}
+{"@id":"LocalBaseRegSaveKeyEx","symbol_ids":["LocalBaseRegSaveKeyEx"]}
+{"@id":"MoveFileExW","symbol_ids":["MoveFileExW"]}
+{"@id":"PathIsUNCServerShareW","symbol_ids":["PathIsUNCServerShareW"]}
+{"@id":"VirtualLock","symbol_ids":["VirtualLock"]}
+{"@id":"__imp_load_SHCoCreateInstanceWorker","symbol_ids":["__imp_load_SHCoCreateInstanceWorker"]}

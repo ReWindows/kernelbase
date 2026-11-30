@@ -1,0 +1,12 @@
+{"@id":"BuildCalEraFromReg","symbol_ids":["BuildCalEraFromReg"]}
+{"@id":"CreateConsoleScreenBuffer","symbol_ids":["CreateConsoleScreenBuffer"]}
+{"@id":"CreateRemoteThreadEx","symbol_ids":["CreateRemoteThreadEx"]}
+{"@id":"EnumPageFilesA","symbol_ids":["EnumPageFilesA","K32EnumPageFilesA"]}
+{"@id":"EnumSubtreeStateCopyKeyInfo","symbol_ids":["EnumSubtreeStateCopyKeyInfo"]}
+{"@id":"GetTimeZoneInformation","symbol_ids":["GetTimeZoneInformation"]}
+{"@id":"LCMapStringW","symbol_ids":["LCMapStringW"]}
+{"@id":"LocalBaseRegQueryInfoKey","symbol_ids":["LocalBaseRegQueryInfoKey"]}
+{"@id":"NlsWriteEtwEvent","symbol_ids":["NlsWriteEtwEvent"]}
+{"@id":"VirtualAllocExNuma","symbol_ids":["VirtualAllocExNuma"]}
+{"@id":"__imp_load_BasepProcessInvalidImage","symbol_ids":["__imp_load_BasepProcessInvalidImage"]}
+{"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath","symbol_ids":["ext_ms_win_shell_settingsync_l1_1_2_SettingSync_GetLocalBackupPath"]}

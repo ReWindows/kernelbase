@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":646068,"/size":268,"@id":"?ColonSlashSlashW@@YAJPEBG0PEAGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251672,"/size":336,"@id":"?ConvertToPackageId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_ID@@AEAIAEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265532,"/size":276,"@id":"?GetUserSidFromToken@SidHelper@Common@@SAJPEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449172,"/size":400,"@id":"BaseValidateDns"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443008,"/size":96,"@id":"CheckRemoteDebuggerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271312,"/size":64,"@id":"GetPackagesByPackageFamily"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25248,"/size":12,"@id":"GetSystemMetadataPathForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484996,"/size":92,"@id":"IsGetDateFormatAWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129968,"/size":1040,"@id":"MapPredefinedHandleInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17568,"/size":104,"@id":"QuirkIsEnabledForPackage4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709792,"/size":80,"@id":"SetConsoleCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340992,"/size":48,"@id":"VirtualProtect"}

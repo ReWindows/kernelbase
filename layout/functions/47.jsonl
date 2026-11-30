@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":497856,"/size":304,"@id":"?CStdAsyncStubBuffer2_Connect@@YAJPEAUIRpcStubBuffer@@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265384,"/size":148,"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717760,"/size":240,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786832,"/size":112,"@id":"DebugActiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242768,"/size":64,"@id":"GetModuleHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266288,"/size":40,"@id":"GetPackagePathByFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171136,"/size":208,"@id":"OpenFileMappingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469552,"/size":36,"@id":"ReadConsoleOutputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663660,"/size":2772,"@id":"SetLocaleInfoHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357104,"/size":192,"@id":"VerLanguageNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483888,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482112,"/size":32,"@id":"_purecall"}

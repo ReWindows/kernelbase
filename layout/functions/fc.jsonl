@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":61044,"/size":156,"@id":"?OpenProcess@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742016,"/size":336,"@id":"?WalkSetting@WalkStructuredState@@CAJPEAXAEBUtag_STATE_ENUM_ITEM@@AEBU_FILETIME@@22@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172528,"/size":1168,"@id":"BasepCreateProcessParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380880,"/size":84,"@id":"DeleteTimerQueueTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111832,"/size":72,"@id":"GetInvariantSort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737680,"/size":176,"@id":"GetPublisherCacheFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468784,"/size":48,"@id":"LeaveCriticalPolicySectionInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131008,"/size":1040,"@id":"LocalBaseRegQueryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209424,"/size":152,"@id":"PsmCreateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731120,"/size":80,"@id":"PssWalkMarkerGetPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641488,"/size":112,"@id":"StrCSpnA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365536,"/size":48,"@id":"TrySubmitThreadpoolCallback"}

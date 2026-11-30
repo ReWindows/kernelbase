@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":251524,"/size":148,"@id":"?ConvertToPackageInfo@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAJAEAUPACKAGE_INFO@@AEAIAEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438020,"/size":96,"@id":"?Subscribe@StateChangeNotification@@QEAAJP6AXPEAX@Z0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436040,"/size":232,"@id":"BaseInitializeFiberContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402796,"/size":132,"@id":"BasepCsrCaptureSxsMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455392,"/size":512,"@id":"GetDiskFreeSpaceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411680,"/size":48,"@id":"GetSidIdentifierAuthority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41516,"/size":52,"@id":"IsMinwinVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732336,"/size":540,"@id":"PsspThunkWin32Nt_HANDLE_ENTRY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361904,"/size":176,"@id":"RegDeleteValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473988,"/size":120,"@id":"StmpStreamAllocateNewChunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425216,"/size":64,"@id":"WerRegisterMemoryBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494912,"/size":32,"@id":"wcscmp"}

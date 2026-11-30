@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":706184,"/size":352,"@id":"ConsoleAttachOrAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487000,"/size":88,"@id":"IsWerGetFlagsWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768928,"/size":208,"@id":"PerfDecrementULongCounterValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413552,"/size":64,"@id":"PrivilegeCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468880,"/size":64,"@id":"SetThreadPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87056,"/size":112,"@id":"StrCSpnW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5184,"/size":112,"@id":"StrRChrIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483312,"/size":32,"@id":"__imp_load_BaseRegFlushKey"}

@@ -1,0 +1,7 @@
+{"@id":"?PathCchRemoveBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z","symbol_ids":["?PathCchRemoveBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"]}
+{"@id":"?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z","symbol_ids":["?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z"]}
+{"@id":"BaseReadAppCompatDataForProcess","symbol_ids":["BaseReadAppCompatDataForProcess"]}
+{"@id":"GetThreadInformation","symbol_ids":["GetThreadInformation"]}
+{"@id":"Internal_EnumSystemLocales","symbol_ids":["Internal_EnumSystemLocales"]}
+{"@id":"IsDBCSLeadByte","symbol_ids":["IsDBCSLeadByte"]}
+{"@id":"TelpCeipIsOptedInImpl","symbol_ids":["TelpCeipIsOptedInImpl"]}

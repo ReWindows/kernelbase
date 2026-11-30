@@ -1,0 +1,16 @@
+{"@id":"?DefaultBreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?DefaultBreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z"]}
+{"@id":"?SerializeCapabilitiesAndAttributes@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z","symbol_ids":["?SerializeCapabilitiesAndAttributes@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z"]}
+{"@id":"?Verify@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
+{"@id":"ApplicationUserModelIdFromProductId","symbol_ids":["ApplicationUserModelIdFromProductId"]}
+{"@id":"BasepGetVolumeDosLetterNameFromNTName","symbol_ids":["BasepGetVolumeDosLetterNameFromNTName"]}
+{"@id":"CreateSemaphoreExW","symbol_ids":["CreateSemaphoreExW"]}
+{"@id":"ForceSyncFgPolicyInternal","symbol_ids":["ForceSyncFgPolicyInternal"]}
+{"@id":"GetNamedLocaleHashNode","symbol_ids":["GetNamedLocaleHashNode"]}
+{"@id":"GetSystemDirectoryW","symbol_ids":["GetSystemDirectoryW"]}
+{"@id":"InternalLcidToName","symbol_ids":["InternalLcidToName"]}
+{"@id":"ObjectDeleteAuditAlarmW","symbol_ids":["ObjectDeleteAuditAlarmW"]}
+{"@id":"PerfpAllocateMemory","symbol_ids":["PerfpAllocateMemory"]}
+{"@id":"PublishStateChangeNotification","symbol_ids":["PublishStateChangeNotification"]}
+{"@id":"SetSecurityDescriptorControl","symbol_ids":["SetSecurityDescriptorControl"]}
+{"@id":"StmWrite","symbol_ids":["StmWrite"]}
+{"@id":"VerifyPackageId","symbol_ids":["VerifyPackageId"]}

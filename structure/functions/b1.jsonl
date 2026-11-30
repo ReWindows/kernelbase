@@ -1,0 +1,15 @@
+{"@id":"?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z","symbol_ids":["?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z"]}
+{"@id":"?RegQueryStringAlloc@@YAJPEAUHKEY__@@PEBGPEAPEAG@Z","symbol_ids":["?RegQueryStringAlloc@@YAJPEAUHKEY__@@PEBGPEAPEAG@Z"]}
+{"@id":"AreThereVisibleLogoffScriptsInternal","symbol_ids":["AreThereVisibleLogoffScriptsInternal"]}
+{"@id":"CharNextA","symbol_ids":["CharNextA"]}
+{"@id":"EnumResourceNamesInternal","symbol_ids":["EnumResourceNamesInternal"]}
+{"@id":"GetFileVersionInfoExW","symbol_ids":["GetFileVersionInfoExW"]}
+{"@id":"GetThreadPriorityBoost","symbol_ids":["GetThreadPriorityBoost"]}
+{"@id":"IsAppxCreateSharedLocalFolderPresent","symbol_ids":["IsAppxCreateSharedLocalFolderPresent"]}
+{"@id":"IsGetApplicationRecoveryCallbackWorkerPresent","symbol_ids":["IsGetApplicationRecoveryCallbackWorkerPresent","IsGetApplicationRestartSettingsWorkerPresent","IsWerRegisterFileWorkerPresent","IsWerRegisterMemoryBlockWorkerPresent","IsWerRegisterRuntimeExceptionModuleWorkerPresent","IsWerUnregisterFileWorkerPresent","IsWerUnregisterMemoryBlockWorkerPresent","IsWerUnregisterRuntimeExceptionModuleWorkerPresent","IsWerpNotifyLoadStringResourceWorkerPresent","IsWerpNotifyUseStringResourceWorkerPresent"]}
+{"@id":"LoadVersionResource16","symbol_ids":["LoadVersionResource16"]}
+{"@id":"LocalUnlock","symbol_ids":["LocalUnlock"]}
+{"@id":"MsiSetInternalUI","symbol_ids":["MsiSetInternalUI"]}
+{"@id":"OpenClassesRootInternal","symbol_ids":["OpenClassesRootInternal"]}
+{"@id":"PathMatchSpecW","symbol_ids":["PathMatchSpecW"]}
+{"@id":"Template_jj","symbol_ids":["Template_jj"]}

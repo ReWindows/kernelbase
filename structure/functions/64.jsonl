@@ -1,0 +1,17 @@
+{"@id":"?CanonSegments@@YAXPEAGKH@Z","symbol_ids":["?CanonSegments@@YAXPEAGKH@Z"]}
+{"@id":"?EtwUpdatePackageStatusError@Internal@ARI@@YAXPEBGJII@Z","symbol_ids":["?EtwUpdatePackageStatusError@Internal@ARI@@YAXPEBGJII@Z"]}
+{"@id":"?GetFullName@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ","symbol_ids":["?GetFullName@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"]}
+{"@id":"?PathCchAddBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z","symbol_ids":["?PathCchAddBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"]}
+{"@id":"BasepIsRealtimeAllowed","symbol_ids":["BasepIsRealtimeAllowed"]}
+{"@id":"GetDriveTypeW","symbol_ids":["GetDriveTypeW"]}
+{"@id":"GetLCIDFromTransientLanguageKey","symbol_ids":["GetLCIDFromTransientLanguageKey"]}
+{"@id":"GetThreadPriority","symbol_ids":["GetThreadPriority"]}
+{"@id":"HashData","symbol_ids":["HashData"]}
+{"@id":"LocalBaseRegDeleteKeyEx","symbol_ids":["LocalBaseRegDeleteKeyEx"]}
+{"@id":"NlsSqmUnspecifiedLocaleName","symbol_ids":["NlsSqmUnspecifiedLocaleName"]}
+{"@id":"RegKrnSetDllHasThreadStateGlobal","symbol_ids":["RegKrnSetDllHasThreadStateGlobal"]}
+{"@id":"SetCommTimeouts","symbol_ids":["SetCommTimeouts"]}
+{"@id":"StrRetToBSTR","symbol_ids":["StrRetToBSTR","StrRetToStrW"]}
+{"@id":"VE_CreateApplicationInformation","symbol_ids":["VE_CreateApplicationInformation","VE_MaterializeApplicationActivator"]}
+{"@id":"__imp_load_SafeBaseRegGetKeySecurity","symbol_ids":["__imp_load_SafeBaseRegGetKeySecurity"]}
+{"@id":"__tailMerge_ext_ms_win_kernel32_windowserrorreporting_l1_1_1_dll","symbol_ids":["__tailMerge_ext_ms_win_kernel32_windowserrorreporting_l1_1_1_dll"]}

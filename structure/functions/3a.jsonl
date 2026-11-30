@@ -1,0 +1,12 @@
+{"@id":"?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z","symbol_ids":["?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z"]}
+{"@id":"?SetValue@RegistryKey@Common@@QEAAJPEBGPEBXKK@Z","symbol_ids":["?SetValue@RegistryKey@Common@@QEAAJPEBGPEBXKK@Z"]}
+{"@id":"?TrimEndWhiteSpace@URL_STRING@@QEAAXXZ","symbol_ids":["?TrimEndWhiteSpace@URL_STRING@@QEAAXXZ"]}
+{"@id":"?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z","symbol_ids":["?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z"]}
+{"@id":"FindResourceW","symbol_ids":["FindResourceW"]}
+{"@id":"IsBasepReportFaultPresent","symbol_ids":["IsBasepReportFaultPresent","IsCheckForReadOnlyResourceFilterPresent","IsWerpGetDebuggerPresent","IsWerpLaunchAeDebugPresent"]}
+{"@id":"ParseUIntDownTempBuffer","symbol_ids":["ParseUIntDownTempBuffer"]}
+{"@id":"RtlOemStringToUnicodeString","symbol_ids":["RtlOemStringToUnicodeString"]}
+{"@id":"StrCmpCW","symbol_ids":["StrCmpCW"]}
+{"@id":"__imp_load_GetSecurityInfo","symbol_ids":["__imp_load_GetSecurityInfo"]}
+{"@id":"__imp_load_RegisterGPNotificationInternalWorker","symbol_ids":["__imp_load_RegisterGPNotificationInternalWorker"]}
+{"@id":"__security_init_cookie_ex","symbol_ids":["__security_init_cookie_ex"]}

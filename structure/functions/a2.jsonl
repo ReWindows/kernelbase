@@ -1,0 +1,10 @@
+{"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z","symbol_ids":["?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"]}
+{"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z","symbol_ids":["?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"]}
+{"@id":"AttachConsole","symbol_ids":["AttachConsole"]}
+{"@id":"CommitStateAtom","symbol_ids":["CommitStateAtom"]}
+{"@id":"LoadResource","symbol_ids":["LoadResource"]}
+{"@id":"PathFileExistsW","symbol_ids":["PathFileExistsW"]}
+{"@id":"VerpCheckBlock32","symbol_ids":["VerpCheckBlock32"]}
+{"@id":"_TlgKeywordOn","symbol_ids":["_TlgKeywordOn"]}
+{"@id":"__imp_load_WerUnregisterMemoryBlockWorker","symbol_ids":["__imp_load_WerUnregisterMemoryBlockWorker"]}
+{"@id":"__imp_load_WerpLaunchAeDebug","symbol_ids":["__imp_load_WerpLaunchAeDebug"]}

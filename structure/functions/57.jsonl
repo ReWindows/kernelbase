@@ -1,0 +1,8 @@
+{"@id":"?PathIsUNCExA@@YAHPEBDPEAPEBD@Z","symbol_ids":["?PathIsUNCExA@@YAHPEBDPEAPEBD@Z"]}
+{"@id":"GetOverlappedResult_Vista","symbol_ids":["GetOverlappedResult_Vista"]}
+{"@id":"GetPackageVolumeSisPath","symbol_ids":["GetPackageVolumeSisPath"]}
+{"@id":"GetUnicodeFileInfo","symbol_ids":["GetUnicodeFileInfo"]}
+{"@id":"PathParseIconLocationA","symbol_ids":["PathParseIconLocationA"]}
+{"@id":"RemoveDirectoryW","symbol_ids":["RemoveDirectoryW"]}
+{"@id":"VerQueryValueA","symbol_ids":["VerQueryValueA"]}
+{"@id":"__imp_load_QueryApplicationCapabilities","symbol_ids":["__imp_load_QueryApplicationCapabilities"]}

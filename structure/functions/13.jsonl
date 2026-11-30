@@ -1,0 +1,12 @@
+{"@id":"AllocatePredefinedHandleUnit","symbol_ids":["AllocatePredefinedHandleUnit"]}
+{"@id":"CharUpperW","symbol_ids":["CharUpperW"]}
+{"@id":"GetFileVersionInfoSizeW","symbol_ids":["GetFileVersionInfoSizeW"]}
+{"@id":"GetKatakana","symbol_ids":["GetKatakana"]}
+{"@id":"GetPackageApplicationResourcesContext","symbol_ids":["GetPackageApplicationResourcesContext"]}
+{"@id":"M_SeekAndRead","symbol_ids":["M_SeekAndRead"]}
+{"@id":"PsmCreateKeyWithDynamicId","symbol_ids":["PsmCreateKeyWithDynamicId"]}
+{"@id":"QueryProcessAffinityUpdateMode","symbol_ids":["QueryProcessAffinityUpdateMode"]}
+{"@id":"UnicodeOrASCIIFromUnicode","symbol_ids":["UnicodeOrASCIIFromUnicode"]}
+{"@id":"Wow64RedirectKeyPathInternal","symbol_ids":["Wow64RedirectKeyPathInternal"]}
+{"@id":"_GetMUIStringFromCache","symbol_ids":["_GetMUIStringFromCache"]}
+{"@id":"ext_ms_win_ntuser_mouse_l1_1_0_GetDoubleClickTime","symbol_ids":["ext_ms_win_ntuser_mouse_l1_1_0_GetDoubleClickTime"]}

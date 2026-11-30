@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":713852,"/size":120,"@id":"?MbsChrWorker@@YAPEADPEBDD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467244,"/size":208,"@id":"CalcClientTimeZoneIdAndBias"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43568,"/size":100,"@id":"ConsoleCloseIfConsoleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171392,"/size":416,"@id":"CreateFileMappingNumaW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430416,"/size":16,"@id":"DeleteBoundaryDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434432,"/size":432,"@id":"FormatMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434864,"/size":128,"@id":"GetLogicalProcessorInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801344,"/size":112,"@id":"GetSystemCpuSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483188,"/size":92,"@id":"IsBaseRegCloseKeyPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37760,"/size":2260,"@id":"LoadStringByReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718224,"/size":48,"@id":"PathIsUNCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414848,"/size":96,"@id":"RegCreateKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446640,"/size":228,"@id":"RegLoadKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645712,"/size":32,"@id":"SHRegDeleteEmptyUSKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297600,"/size":76,"@id":"SetRoamingLastObservedChangeTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826384,"/size":64,"@id":"WTSEnumerateSessionsExA"}

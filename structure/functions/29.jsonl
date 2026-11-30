@@ -1,0 +1,13 @@
+{"@id":"?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z","symbol_ids":["?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z"]}
+{"@id":"AddAuditAccessAce","symbol_ids":["AddAuditAccessAce"]}
+{"@id":"BaseRegNotifyClassKey","symbol_ids":["BaseRegNotifyClassKey"]}
+{"@id":"EnumUILanguagesW","symbol_ids":["EnumUILanguagesW"]}
+{"@id":"GetPtrCalData","symbol_ids":["GetPtrCalData"]}
+{"@id":"Internal_EnumTimeFormats","symbol_ids":["Internal_EnumTimeFormats"]}
+{"@id":"IsCharAlphaNumericW","symbol_ids":["IsCharAlphaNumericW"]}
+{"@id":"LocaleNameIsSafe","symbol_ids":["LocaleNameIsSafe"]}
+{"@id":"PathIsUNCServerA","symbol_ids":["PathIsUNCServerA"]}
+{"@id":"PsmEqualApplication","symbol_ids":["PsmEqualApplication"]}
+{"@id":"SetProcessPreferredUILanguages","symbol_ids":["SetProcessPreferredUILanguages"]}
+{"@id":"SetThreadpoolThreadMinimum","symbol_ids":["SetThreadpoolThreadMinimum"]}
+{"@id":"TzSpecificLocalTimeToSystemTimeEx","symbol_ids":["TzSpecificLocalTimeToSystemTimeEx"]}

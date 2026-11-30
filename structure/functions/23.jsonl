@@ -1,0 +1,9 @@
+{"@id":"?Free@GlobalHeap@Common@@SAXPEAX@Z","symbol_ids":["?Free@GlobalHeap@Common@@SAXPEAX@Z"]}
+{"@id":"GetIntegratedDisplaySizeWNFCallback","symbol_ids":["GetIntegratedDisplaySizeWNFCallback"]}
+{"@id":"OfferVirtualMemoryInternal","symbol_ids":["OfferVirtualMemoryInternal"]}
+{"@id":"SetConsoleCursorInfo","symbol_ids":["SetConsoleCursorInfo"]}
+{"@id":"UnregisterStateLock","symbol_ids":["UnregisterStateLock"]}
+{"@id":"VerpCheckBlock16","symbol_ids":["VerpCheckBlock16"]}
+{"@id":"WriteConsoleOutputA","symbol_ids":["WriteConsoleOutputA"]}
+{"@id":"__imp_load_BaseCheckElevation","symbol_ids":["__imp_load_BaseCheckElevation"]}
+{"@id":"hwprintf","symbol_ids":["hwprintf"]}

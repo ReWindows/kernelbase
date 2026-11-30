@@ -1,0 +1,12 @@
+{"@id":"?GetPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"]}
+{"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCchPrintfA@@YAJPEAD_KPEBDZZ","StringCchPrintfA"]}
+{"@id":"BasepGetConsoleHost","symbol_ids":["BasepGetConsoleHost"]}
+{"@id":"FindNLSStringEx","symbol_ids":["FindNLSStringEx","SortFindString"]}
+{"@id":"GetCachedSigningLevel","symbol_ids":["GetCachedSigningLevel"]}
+{"@id":"GetDiskFreeSpaceA","symbol_ids":["GetDiskFreeSpaceA"]}
+{"@id":"GetVolumePathNameInternalW","symbol_ids":["GetVolumePathNameInternalW"]}
+{"@id":"IsCPHashNodeLoaded","symbol_ids":["IsCPHashNodeLoaded"]}
+{"@id":"PathCreateFromUrlW","symbol_ids":["PathCreateFromUrlW"]}
+{"@id":"PathFindExtensionA","symbol_ids":["PathFindExtensionA"]}
+{"@id":"SHExpandEnvironmentStringsW","symbol_ids":["SHExpandEnvironmentStringsW"]}
+{"@id":"UrlCreateFromPathA","symbol_ids":["UrlCreateFromPathA"]}

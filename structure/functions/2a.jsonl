@@ -1,0 +1,10 @@
+{"@id":"?GetChars@Base32Encoding@Common@@SAJPEBEKKPEAGPEAK@Z","symbol_ids":["?GetChars@Base32Encoding@Common@@SAJPEBEKKPEAGPEAK@Z"]}
+{"@id":"?PackageSidFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAPEAX@Z","symbol_ids":["?PackageSidFromProductId@Internal@ARI@@YAJPEBU_GUID@@PEAPEAX@Z","PackageSidFromProductId"]}
+{"@id":"ActivateActCtx","symbol_ids":["ActivateActCtx"]}
+{"@id":"BasepCreateLowBox","symbol_ids":["BasepCreateLowBox"]}
+{"@id":"GetOverlappedResultEx","symbol_ids":["GetOverlappedResultEx"]}
+{"@id":"GetSystemFileCacheSize","symbol_ids":["GetSystemFileCacheSize"]}
+{"@id":"ImpersonateSelf","symbol_ids":["ImpersonateSelf"]}
+{"@id":"PerfpFindCounterSet","symbol_ids":["PerfpFindCounterSet"]}
+{"@id":"SetProcessDefaultCpuSets","symbol_ids":["SetProcessDefaultCpuSets"]}
+{"@id":"SetProcessWorkingSetSizeEx","symbol_ids":["SetProcessWorkingSetSizeEx"]}

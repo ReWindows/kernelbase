@@ -1,0 +1,10 @@
+{"@id":"?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z","symbol_ids":["?InprocServer32FromString@@YAJW4__MIDL___MIDL_itf_registrar_0000_0000_0001@@PEBGHPEAU_GUID@@PEAW41@@Z"]}
+{"@id":"?IsLocalDrive@URL@@AEAAHPEBG@Z","symbol_ids":["?IsLocalDrive@URL@@AEAAHPEBG@Z"]}
+{"@id":"?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z","symbol_ids":["?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z"]}
+{"@id":"?SHUrlUnescapeA@@YAJPEADK@Z","symbol_ids":["?SHUrlUnescapeA@@YAJPEADK@Z"]}
+{"@id":"PerfpGetOrCreateQuery","symbol_ids":["PerfpGetOrCreateQuery"]}
+{"@id":"ReleaseActCtx","symbol_ids":["ReleaseActCtx"]}
+{"@id":"TransactNamedPipe","symbol_ids":["TransactNamedPipe"]}
+{"@id":"WriteFile","symbol_ids":["WriteFile"]}
+{"@id":"__imp_load_GetAppliedGPOListInternalWWorker","symbol_ids":["__imp_load_GetAppliedGPOListInternalWWorker"]}
+{"@id":"wcsrchr","symbol_ids":["wcsrchr"]}

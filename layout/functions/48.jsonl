@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":282132,"/size":52,"@id":"?IsCharacterValid@ReservedForLocalUse@@YA_NG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76836,"/size":180,"@id":"?baseAccept@URL_STRING@@IEAAXG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30116,"/size":496,"@id":"ConsoleAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660992,"/size":464,"@id":"NlsSetSingleOverride"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97728,"/size":208,"@id":"NlsStrLenW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396704,"/size":160,"@id":"PcwAddQueryItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481908,"/size":12,"@id":"RtlLookupFunctionEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645744,"/size":144,"@id":"SHRegDeleteUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663072,"/size":460,"@id":"SetCalendarInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624944,"/size":64,"@id":"WerUnregisterRuntimeExceptionModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711696,"/size":32,"@id":"_c_exit"}

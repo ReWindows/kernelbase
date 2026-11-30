@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":757652,"/size":1176,"@id":"?Walk@DirectoryTreeWalker@Common@@QEAAJPEBGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449768,"/size":144,"@id":"BaseValidateFQDnsName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480336,"/size":448,"@id":"EqualDomainSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707840,"/size":112,"@id":"FillConsoleOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111408,"/size":380,"@id":"FindSortHashNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478144,"/size":112,"@id":"GetNumaNodeProcessorMaskEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659440,"/size":132,"@id":"GetPtrCalDataArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719568,"/size":96,"@id":"PathCanonicalizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626000,"/size":448,"@id":"ReOpenFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478336,"/size":164,"@id":"RegUnLoadKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722480,"/size":448,"@id":"SHRegEnumUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710032,"/size":192,"@id":"SetConsoleScreenBufferInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493696,"/size":32,"@id":"__imp_load_BasepReleaseSxsCreateProcessUtilityStruct"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486560,"/size":32,"@id":"__imp_load_FindActCtxSectionStringWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490800,"/size":32,"@id":"api_ms_win_security_provider_ansi_l1_1_0_GetExplicitEntriesFromAclA"}

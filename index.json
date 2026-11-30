@@ -1,0 +1,12 @@
+{
+  "binaries": [
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.0",
+      "key": "1436498115-B33F4A641F154EC4A87E31CCF30F9544-1",
+      "sha256": "632e8ce10f414153d5146750eaf9e55d5d95099b5433dbf137b92e31efd22660"
+    }
+  ],
+  "format": 2,
+  "module": "kernelbase"
+}

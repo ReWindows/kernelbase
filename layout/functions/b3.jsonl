@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":26084,"/size":112,"@id":"?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12952,"/size":184,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142960,"/size":160,"@id":"BasepInitializeFindFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683008,"/size":60,"@id":"DestroyCPHashNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66472,"/size":504,"@id":"FindTimeZoneCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351776,"/size":48,"@id":"GetCurrentActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310448,"/size":208,"@id":"GetModuleBaseNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151904,"/size":1204,"@id":"LocalBaseRegCreateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801552,"/size":48,"@id":"NeedCurrentDirectoryForExePathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323168,"/size":160,"@id":"PathFindFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136608,"/size":36,"@id":"RegOpenKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486496,"/size":32,"@id":"__imp_load_GetCurrentActCtxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491984,"/size":20,"@id":"__imp_load_PerfRegQueryValue"}

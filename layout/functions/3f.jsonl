@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":89704,"/size":204,"@id":"?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750940,"/size":148,"@id":"?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327936,"/size":128,"@id":"?SchemeTypeFromStringW@@YA?AW4URL_SCHEME@@PEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423800,"/size":264,"@id":"CreateTransientLocales"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428272,"/size":16,"@id":"GetCommandLineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352320,"/size":464,"@id":"GetFileInformationByHandleEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444208,"/size":64,"@id":"GetPackageContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436932,"/size":260,"@id":"MapHalfKana"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709184,"/size":48,"@id":"SetLastConsoleEventActive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221552,"/size":64,"@id":"StrIsIntlEqualW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492720,"/size":32,"@id":"__imp_load_TermsrvOpenRegEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481600,"/size":208,"@id":"_invalid_parameter"}

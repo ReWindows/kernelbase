@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":263860,"/size":124,"@id":"?AppendChar@StringBuilder@Common@@QEAAJG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250048,"/size":44,"@id":"?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295400,"/size":48,"@id":"?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416400,"/size":464,"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278232,"/size":48,"@id":"EnumSubtreeStateClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436400,"/size":208,"@id":"GetOsSafeBootMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825632,"/size":560,"@id":"GetPreferredFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800960,"/size":160,"@id":"GetProcessInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430112,"/size":240,"@id":"ObjectOpenAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128384,"/size":192,"@id":"OpenEventW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293664,"/size":48,"@id":"OpenProcessToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81904,"/size":112,"@id":"PathIsUNCEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324116,"/size":232,"@id":"QueryValueInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419104,"/size":160,"@id":"SetNamedPipeHandleState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784944,"/size":80,"@id":"SetThreadIdealProcessorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426212,"/size":108,"@id":"ValStateSetPhysicalIndexFromLogical"}

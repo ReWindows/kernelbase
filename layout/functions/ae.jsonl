@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":764356,"/size":312,"@id":"?CreateMappingsRegistryKey@AppContainerRegistration@@CAJAEAVRegistryKey@Common@@PEBGPEAXPEAV23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269112,"/size":264,"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448320,"/size":16,"@id":"GetOEMCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659572,"/size":80,"@id":"GetPtrCalDataByEra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660952,"/size":40,"@id":"NlsGetEtwStringByteSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649600,"/size":192,"@id":"PathCreateFromUrlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708288,"/size":64,"@id":"ReadConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22624,"/size":68,"@id":"RegisterStateLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26424,"/size":160,"@id":"SortGetToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642048,"/size":112,"@id":"StrChrNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25260,"/size":128,"@id":"Template_qjj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653136,"/size":240,"@id":"UrlIsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491360,"/size":32,"@id":"ext_ms_win_mpr_multipleproviderrouter_l1_1_0_DoBroadcastSystemMessageWorker"}

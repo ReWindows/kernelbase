@@ -1,0 +1,12 @@
+{"@id":"?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SA?BJPEBGKPEAPEAGPEAIPEAK12@Z","symbol_ids":["?ValidateSettingPathAndSplitInContainerPathAndValueName@SettingValidator@@SA?BJPEBGKPEAPEAGPEAIPEAK12@Z"]}
+{"@id":"?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?WalkFileSystemVisitor@RoamingTimestampFixer@@CAJPEAXPEBGPEBU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"BaseNlsThreadCleanup","symbol_ids":["BaseNlsThreadCleanup"]}
+{"@id":"CoreUICallCreateConversationHost","symbol_ids":["CoreUICallCreateConversationHost"]}
+{"@id":"DuplicateHandle","symbol_ids":["DuplicateHandle"]}
+{"@id":"GetAdjustObjectAttributesForPrivateNamespaceRoutine","symbol_ids":["GetAdjustObjectAttributesForPrivateNamespaceRoutine"]}
+{"@id":"PathCchAddBackslashEx","symbol_ids":["PathCchAddBackslashEx"]}
+{"@id":"PcwReadNotificationData","symbol_ids":["PcwReadNotificationData"]}
+{"@id":"PerfpNotifyAndCollect","symbol_ids":["PerfpNotifyAndCollect"]}
+{"@id":"SystemTimeToTzSpecificLocalTime","symbol_ids":["SystemTimeToTzSpecificLocalTime"]}
+{"@id":"VerifyApplicationUserModelId","symbol_ids":["VerifyApplicationUserModelId"]}
+{"@id":"__report_securityfailure","symbol_ids":["__report_securityfailure"]}

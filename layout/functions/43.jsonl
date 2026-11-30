@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":439456,"/size":496,"@id":"?Create@StateAtom@@SAJAEBVStateContainer@@PEBGPEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452960,"/size":144,"@id":"CreateFileMappingFromApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270960,"/size":136,"@id":"CreateStateSubcontainer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411120,"/size":160,"@id":"GetFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434992,"/size":256,"@id":"GetProcessMemoryInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91696,"/size":48,"@id":"IS_DBCS_ENABLED"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655360,"/size":288,"@id":"InternetTimeFromSystemTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726832,"/size":640,"@id":"RegCopyTreeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787224,"/size":160,"@id":"RemoveHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642336,"/size":112,"@id":"StrDupA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277264,"/size":96,"@id":"SwitchedRegCloseKeyNoRaiseUMException_WinBLUE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787664,"/size":352,"@id":"WaitForDebugEventWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486768,"/size":128,"@id":"__tailMerge_ext_ms_win_mrmcorer_resmanager_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305504,"/size":88,"@id":"lstrcmp"}

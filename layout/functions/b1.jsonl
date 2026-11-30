@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":22528,"/size":96,"@id":"?DeleteContainerKey@StateContainer@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57856,"/size":228,"@id":"?RegQueryStringAlloc@@YAJPEAUHKEY__@@PEBGPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621424,"/size":64,"@id":"AreThereVisibleLogoffScriptsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91648,"/size":48,"@id":"CharNextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382956,"/size":3928,"@id":"EnumResourceNamesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56160,"/size":592,"@id":"GetFileVersionInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784640,"/size":80,"@id":"GetThreadPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494400,"/size":96,"@id":"IsAppxCreateSharedLocalFolderPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486916,"/size":84,"@id":"IsGetApplicationRecoveryCallbackWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619520,"/size":248,"@id":"LoadVersionResource16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358848,"/size":176,"@id":"LocalUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819520,"/size":144,"@id":"MsiSetInternalUI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366160,"/size":284,"@id":"OpenClassesRootInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416384,"/size":16,"@id":"PathMatchSpecW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770860,"/size":108,"@id":"Template_jj"}
