@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":223464,"/size":293,"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215316,"/size":32,"@id":"?CountSlashes@@YAKPEAPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87484,"/size":24,"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557182,"/size":30,"@id":"CtrlRoutine$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":891984,"/size":96,"@id":"EnterSynchronizationBarrier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171440,"/size":1212,"@id":"FindStringOrdinal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832624,"/size":1568,"@id":"GetExtensionApplicationUserModelId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204248,"/size":120,"@id":"GetHashNodeIfNamedLocaleExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818448,"/size":96,"@id":"GetRoamingLastObservedChangeTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423856,"/size":592,"@id":"GetTempPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507728,"/size":32,"@id":"HeapLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381408,"/size":64,"@id":"ResetWriteWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213704,"/size":293,"@id":"?BreakScheme@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205556,"/size":32,"@id":"?CountSlashes@@YAKPEAPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132204,"/size":24,"@id":"?GetPublisherId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558222,"/size":30,"@id":"CtrlRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893024,"/size":96,"@id":"EnterSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161680,"/size":1212,"@id":"FindStringOrdinal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833664,"/size":1568,"@id":"GetExtensionApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194488,"/size":120,"@id":"GetHashNodeIfNamedLocaleExists"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819440,"/size":96,"@id":"GetRoamingLastObservedChangeTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404672,"/size":592,"@id":"GetTempPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483728,"/size":32,"@id":"HeapLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371728,"/size":64,"@id":"ResetWriteWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46616,"/size":248,"@id":"_ParseSourceString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549707,"/size":12,"@id":"__imp_load_QueryActCtxWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841888,"/size":112,"@id":"`anonymous namespace'::Remover::DeleteDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549979,"/size":12,"@id":"__imp_load_QueryActCtxWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842928,"/size":112,"@id":"`anonymous namespace'::Remover::DeleteDirectory"}

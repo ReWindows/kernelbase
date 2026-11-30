@@ -1,4 +1,5 @@
 {"@id":"?Accept@URL_STRING@@QEAAXG@Z","symbol_ids":["?Accept@URL_STRING@@QEAAXG@Z","URL_STRING::Accept"]}
+{"@id":"?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAGI@Z","symbol_ids":["?AddRestrictedAppContainerPathIfNeccessary@StateSpace@@AEAAJPEAGI@Z","StateSpace::AddRestrictedAppContainerPathIfNeccessary"]}
 {"@id":"EnumSystemCodePagesW","symbol_ids":["EnumSystemCodePagesW"]}
 {"@id":"GetTempPathW$fin$0","symbol_ids":["GetTempPathW$fin$0"]}
 {"@id":"PSStrFormatByteSizeW","symbol_ids":["PSStrFormatByteSizeW","PSStrFormatKBSizeW"]}

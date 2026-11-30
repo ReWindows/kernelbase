@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":109548,"/size":128,"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524092,"/size":172,"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525616,"/size":124,"@id":"AttachConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818112,"/size":160,"@id":"CommitStateAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154848,"/size":96,"@id":"LoadResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162704,"/size":96,"@id":"PathFileExistsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173744,"/size":208,"@id":"VerpCheckBlock32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719004,"/size":40,"@id":"_TlgKeywordOn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102628,"/size":128,"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524364,"/size":172,"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525888,"/size":124,"@id":"AttachConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819104,"/size":160,"@id":"CommitStateAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145920,"/size":96,"@id":"LoadResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152944,"/size":96,"@id":"PathFileExistsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163984,"/size":208,"@id":"VerpCheckBlock32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719996,"/size":40,"@id":"_TlgKeywordOn"}
