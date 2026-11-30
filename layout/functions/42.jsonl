@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":785040,"/size":112,"@id":"PathAppendA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":944944,"/size":64,"@id":"QueryAuxiliaryCounterFrequency"}
 {"/cfg_edges":[],"/instructions":[],"/rva":793680,"/size":96,"@id":"RegDeleteKeyValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":980816,"/size":24,"@id":"SHBindToFolderIDListParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":980800,"/size":24,"@id":"SHBindToFolderIDListParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":897952,"/size":80,"@id":"SetIsDeveloperModeEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":688896,"/size":96,"@id":"StrSpnW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":963216,"/size":32,"@id":"WTSIsServerContainer"}
