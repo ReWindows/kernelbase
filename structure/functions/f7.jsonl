@@ -1,6 +1,6 @@
 {"@id":"?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_KernelBase@@YAPEAXPEAX@Z"]}
 {"@id":"?UpdateRegistryKeyAcls@AppXMiniRepository@@CAJPEAX00AEAVRegistryKey@Common@@@Z","symbol_ids":["?UpdateRegistryKeyAcls@AppXMiniRepository@@CAJPEAX00AEAVRegistryKey@Common@@@Z"]}
-{"@id":"?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z","symbol_ids":["?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z"]}
+{"@id":"?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z","symbol_ids":["?_PrivOpenNonRelativeUSKeyW@@YAJPEBGKHPEAUtagUSKEY@@@Z","_PrivOpenNonRelativeUSKeyW"]}
 {"@id":"BasepConvertMitigationPolicyFlags","symbol_ids":["BasepConvertMitigationPolicyFlags"]}
 {"@id":"CheckAllowDecryptedRemoteDestinationPolicy","symbol_ids":["CheckAllowDecryptedRemoteDestinationPolicy"]}
 {"@id":"MapTraditionalSimplified","symbol_ids":["MapTraditionalSimplified"]}
@@ -10,4 +10,7 @@
 {"@id":"QueryStateContainerItemInfo","symbol_ids":["QueryStateContainerItemInfo"]}
 {"@id":"RegEnumValueA","symbol_ids":["RegEnumValueA"]}
 {"@id":"RtlStringCbPrintfW","symbol_ids":["RtlStringCbPrintfW"]}
+{"@id":"SizeofResource$filt$0","symbol_ids":["SizeofResource$filt$0"]}
+{"@id":"VarNeg","symbol_ids":["VarNeg"]}
+{"@id":"WebQueryHttpResponseStatusCode","symbol_ids":["WebQueryHttpResponseStatusCode"]}
 {"@id":"__tailMerge_ext_ms_win_advapi32_registry_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_advapi32_registry_l1_1_0_dll"]}

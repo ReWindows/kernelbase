@@ -1,4 +1,5 @@
 {"@id":"?GetSubfolderPath@StateSpace@@AEAAJPEAUBucketRootPath@1@PEBGIPEAGPEAI@Z","symbol_ids":["?GetSubfolderPath@StateSpace@@AEAAJPEAUBucketRootPath@1@PEBGIPEAGPEAI@Z"]}
+{"@id":"CDLocateCSystem","symbol_ids":["CDLocateCSystem"]}
 {"@id":"CloseStateLock","symbol_ids":["CloseStateLock"]}
 {"@id":"DeleteVolumeNameForRoot","symbol_ids":["DeleteVolumeNameForRoot"]}
 {"@id":"EnumResourceTypesInternal","symbol_ids":["EnumResourceTypesInternal"]}

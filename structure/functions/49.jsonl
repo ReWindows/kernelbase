@@ -1,12 +1,14 @@
 {"@id":"?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z"]}
-{"@id":"?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z","symbol_ids":["?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z"]}
+{"@id":"?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z","symbol_ids":["?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z","Common::StringBuffer::SetValue"]}
 {"@id":"ConsoleLaunchServerProcess","symbol_ids":["ConsoleLaunchServerProcess"]}
 {"@id":"CreateSortVersionDllTableEntry","symbol_ids":["CreateSortVersionDllTableEntry"]}
+{"@id":"ElfReportEventW","symbol_ids":["ElfReportEventW"]}
 {"@id":"GetSecurityDescriptorRMControl","symbol_ids":["GetSecurityDescriptorRMControl"]}
 {"@id":"ObjectPrivilegeAuditAlarmW","symbol_ids":["ObjectPrivilegeAuditAlarmW"]}
 {"@id":"QueryIdleProcessorCycleTimeEx","symbol_ids":["QueryIdleProcessorCycleTimeEx"]}
 {"@id":"ReadConsoleInternal","symbol_ids":["ReadConsoleInternal"]}
 {"@id":"SetConsoleMode","symbol_ids":["SetConsoleMode"]}
+{"@id":"StringCopyWorkerW#2","symbol_ids":["StringCopyWorkerW"]}
 {"@id":"WerpNotifyLoadStringResource","symbol_ids":["WerpNotifyLoadStringResource"]}
 {"@id":"__imp_load_DsUnBindWWorker","symbol_ids":["__imp_load_DsUnBindWWorker"]}
 {"@id":"__tailMerge_ext_ms_win_kernel32_registry_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_kernel32_registry_l1_1_0_dll"]}

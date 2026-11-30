@@ -1,4 +1,4 @@
-{"@id":"?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z","symbol_ids":["?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z"]}
+{"@id":"?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z","symbol_ids":["?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z","Common::RegistryKey::GetUInt64Value"]}
 {"@id":"AddAuditAccessAce","symbol_ids":["AddAuditAccessAce"]}
 {"@id":"BaseRegNotifyClassKey","symbol_ids":["BaseRegNotifyClassKey"]}
 {"@id":"EnumUILanguagesW","symbol_ids":["EnumUILanguagesW"]}
@@ -12,3 +12,4 @@
 {"@id":"SetThreadDescription","symbol_ids":["SetThreadDescription"]}
 {"@id":"SetThreadpoolThreadMinimum","symbol_ids":["SetThreadpoolThreadMinimum"]}
 {"@id":"TzSpecificLocalTimeToSystemTimeEx","symbol_ids":["TzSpecificLocalTimeToSystemTimeEx"]}
+{"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append","symbol_ids":["`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"]}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":203452,"/size":60,"@id":"?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203452,"/size":54,"@id":"?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":794576,"/size":64,"@id":"AddAuditAccessAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325500,"/size":500,"@id":"BaseRegNotifyClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319664,"/size":32,"@id":"EnumUILanguagesW"}
@@ -8,7 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":167172,"/size":92,"@id":"LocaleNameIsSafe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741008,"/size":80,"@id":"PathIsUNCServerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21824,"/size":240,"@id":"PsmEqualApplication"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472640,"/size":64,"@id":"SetProcessPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472640,"/size":48,"@id":"SetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821856,"/size":64,"@id":"SetThreadDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470992,"/size":48,"@id":"SetThreadpoolThreadMinimum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":820208,"/size":544,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775652,"/size":146,"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"}

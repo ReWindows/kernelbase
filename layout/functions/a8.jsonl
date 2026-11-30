@@ -10,7 +10,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":476928,"/size":112,"@id":"GetFileVersionInfoSizeExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":767264,"/size":164,"@id":"GetPackageInstallTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294752,"/size":224,"@id":"GetStringTypeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847184,"/size":9,"@id":"ILIsEqual"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184976,"/size":220,"@id":"MakeCPHashNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844960,"/size":16,"@id":"MsiLocateComponentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791244,"/size":40,"@id":"PerfpIsWildcardInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504064,"/size":32,"@id":"__imp_load_DsBindWithSpnExWWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503776,"/size":32,"@id":"__imp_load_GetAppliedGPOListInternalAWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846816,"/size":35,"@id":"pSetupConcatenatePaths"}

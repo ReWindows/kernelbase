@@ -1,9 +1,9 @@
-{"@id":"??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z","symbol_ids":["??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z"]}
-{"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0PEAG_K@Z","symbol_ids":["?GetUserProfileFolderPathFromSid@@YAJPEBG0PEAG_K@Z"]}
+{"@id":"??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z","symbol_ids":["??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z","wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>::`scalar deleting destructor'"]}
+{"@id":"?GetUserProfileFolderPathFromSid@@YAJPEBG0PEAG_K@Z","symbol_ids":["?GetUserProfileFolderPathFromSid@@YAJPEBG0PEAG_K@Z","GetUserProfileFolderPathFromSid"]}
 {"@id":"CreateMutexW","symbol_ids":["CreateMutexW"]}
 {"@id":"GetTickCount64","symbol_ids":["GetTickCount64"]}
 {"@id":"PathRemoveBlanksA","symbol_ids":["PathRemoveBlanksA"]}
 {"@id":"QueryValueInternalA","symbol_ids":["QueryValueInternalA"]}
 {"@id":"StrCmpICW","symbol_ids":["StrCmpICW"]}
-{"@id":"UrlEscapeA","symbol_ids":["UrlEscapeA"]}
+{"@id":"UrlEscapeA","symbol_ids":["UrlEscapeA","UrlUnescapeA"]}
 {"@id":"__tailMerge_ext_ms_win_kernel32_errorhandling_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_kernel32_errorhandling_l1_1_0_dll"]}

@@ -7,8 +7,12 @@
 {"@id":"CopyLocaleNames","symbol_ids":["CopyLocaleNames"]}
 {"@id":"DRMIsWindowProtected","symbol_ids":["DRMIsWindowProtected","FmsGetFilteredFontList"]}
 {"@id":"DeleteCurrentUserRegValue","symbol_ids":["DeleteCurrentUserRegValue"]}
+{"@id":"FindResourceExW$fin$0","symbol_ids":["FindResourceExW$fin$0"]}
 {"@id":"IsValidLanguageGroup","symbol_ids":["IsValidLanguageGroup"]}
+{"@id":"IsoPrefixScopeQualifierToName","symbol_ids":["IsoPrefixScopeQualifierToName"]}
 {"@id":"NlsSetUserLocale","symbol_ids":["NlsSetUserLocale"]}
+{"@id":"VarDiv","symbol_ids":["VarDiv","VarMul","VarPow","VarRound"]}
 {"@id":"VerFindFileA","symbol_ids":["VerFindFileA"]}
 {"@id":"VirtualFree","symbol_ids":["VirtualFree"]}
 {"@id":"WriteFileGather","symbol_ids":["WriteFileGather"]}
+{"@id":"lstrcpynA$filt$0","symbol_ids":["lstrcpynA$filt$0"]}

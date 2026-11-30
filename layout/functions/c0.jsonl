@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":378252,"/size":52,"@id":"?IsDosDrive@@YAHPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269520,"/size":588,"@id":"?ParseApplicationUserModelId@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284724,"/size":432,"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269520,"/size":580,"@id":"?ParseApplicationUserModelId@Internal@ARI@@YAJPEBGPEAIPEAG12@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284724,"/size":426,"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264372,"/size":32,"@id":"?StringCchCopyW@CommonHelper@@SA?BJPEAGIPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338296,"/size":792,"@id":"BasepGetVolumeGUIDFromNTName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487196,"/size":436,"@id":"BasepMoveFileDelayed"}

@@ -10,7 +10,10 @@
 {"@id":"GetFileVersionInfoSizeExA","symbol_ids":["GetFileVersionInfoSizeExA"]}
 {"@id":"GetPackageInstallTime","symbol_ids":["GetPackageInstallTime"]}
 {"@id":"GetStringTypeA","symbol_ids":["GetStringTypeA"]}
+{"@id":"ILIsEqual","symbol_ids":["ILIsEqual"]}
 {"@id":"MakeCPHashNode","symbol_ids":["MakeCPHashNode"]}
+{"@id":"MsiLocateComponentW","symbol_ids":["MsiLocateComponentW"]}
 {"@id":"PerfpIsWildcardInstance","symbol_ids":["PerfpIsWildcardInstance"]}
 {"@id":"__imp_load_DsBindWithSpnExWWorker","symbol_ids":["__imp_load_DsBindWithSpnExWWorker"]}
 {"@id":"__imp_load_GetAppliedGPOListInternalAWorker","symbol_ids":["__imp_load_GetAppliedGPOListInternalAWorker"]}
+{"@id":"pSetupConcatenatePaths","symbol_ids":["pSetupConcatenatePaths"]}

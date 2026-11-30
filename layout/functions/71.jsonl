@@ -3,9 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":82164,"/size":252,"@id":"?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507440,"/size":32,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_ActivateAudioPolicyManagerExtension@@YAJPEAUIAudioPolicyManager@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":804992,"/size":48,"@id":"AllocateUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379776,"/size":22,"@id":"DBL_BSLASH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512848,"/size":14,"@id":"DsEnumerateDomainTrustsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239504,"/size":176,"@id":"EnumerateStateContainerItems"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55248,"/size":128,"@id":"FileTimeToLocalFileTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115776,"/size":464,"@id":"GetCurrentNlsCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115776,"/size":204,"@id":"GetCurrentNlsCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294640,"/size":112,"@id":"GetFileSizeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415072,"/size":80,"@id":"GetLogicalDrives"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757168,"/size":176,"@id":"GetStateSettingsFolder"}

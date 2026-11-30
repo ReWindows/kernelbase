@@ -13,3 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":503104,"/size":32,"@id":"__imp_load_GetGPOListInternalAWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503072,"/size":32,"@id":"__imp_load_WerGetFlagsWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496776,"/size":76,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774736,"/size":76,"@id":"`anonymous namespace'::Remover::DeleteFileW"}

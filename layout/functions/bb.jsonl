@@ -2,6 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":283252,"/size":72,"@id":"?IsDefaultBrowserCreation@CreateProcessExtensions@@SAHPEAUCOMMON_STRING@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25500,"/size":40,"@id":"?Release@StateLock@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447776,"/size":60,"@id":"CancelIoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660090,"/size":161,"@id":"CopyNameGraftNow$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349184,"/size":224,"@id":"GetEnvironmentStrings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850016,"/size":32,"@id":"GetGroupPolicyColors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54864,"/size":208,"@id":"GetLocalTime"}

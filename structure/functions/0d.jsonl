@@ -1,7 +1,7 @@
 {"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z","symbol_ids":["?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"]}
 {"@id":"BasepSelectReadyChunk","symbol_ids":["BasepSelectReadyChunk"]}
+{"@id":"BuildExplicitAccessWithNameW","symbol_ids":["BuildExplicitAccessWithNameW"]}
 {"@id":"FaxFreeSenderInformation","symbol_ids":["FaxFreeSenderInformation","FaxGetSenderInformation","FaxSetSenderInformation"]}
 {"@id":"GetRcConfig","symbol_ids":["GetRcConfig"]}
-{"@id":"MFLoadSignedLibrary","symbol_ids":["MFLoadSignedLibrary","SHCreateOplockProvider"]}
 {"@id":"RtlStringCchPrintfW","symbol_ids":["RtlStringCchPrintfW"]}
 {"@id":"UrlApplySchemeA","symbol_ids":["UrlApplySchemeA"]}

@@ -1,10 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":243328,"/size":240,"@id":"?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243328,"/size":223,"@id":"?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785496,"/size":104,"@id":"?DirectoryExists@Common@@YAJPEBGPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":829424,"/size":204,"@id":"BasepBuildNameFromComponentsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655088,"/size":140,"@id":"BasepIsCopyOverSMBCAWithLargeMTU"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515384,"/size":30,"@id":"BasepMoveFileCopyProgress$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467392,"/size":160,"@id":"EnumerateStateAtomValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":730304,"/size":48,"@id":"FillConsoleOutputCharacterA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240960,"/size":52,"@id":"GetSidSubAuthority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513152,"/size":8,"@id":"ICClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513104,"/size":6,"@id":"LsCreateSubline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":789712,"/size":200,"@id":"PerfSetULongCounterValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746240,"/size":408,"@id":"SHRegWriteUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393968,"/size":176,"@id":"TlsFree"}

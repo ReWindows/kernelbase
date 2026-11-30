@@ -1,4 +1,4 @@
-{"@id":"?GetEscapeStringSize@@YAHPEBGKPEAK@Z","symbol_ids":["?GetEscapeStringSize@@YAHPEBGKPEAK@Z"]}
+{"@id":"?GetEscapeStringSize@@YAHPEBGKPEAK@Z","symbol_ids":["?GetEscapeStringSize@@YAHPEBGKPEAK@Z","GetEscapeStringSize"]}
 {"@id":"?IsDrive@@YAHPEBG@Z","symbol_ids":["?IsDrive@@YAHPEBG@Z"]}
 {"@id":"ConverStringWithHeapAlloc","symbol_ids":["ConverStringWithHeapAlloc"]}
 {"@id":"DuplicateToken","symbol_ids":["DuplicateToken"]}
@@ -11,6 +11,7 @@
 {"@id":"OpenPrivateNamespaceW","symbol_ids":["OpenPrivateNamespaceW"]}
 {"@id":"PathAppendA","symbol_ids":["PathAppendA"]}
 {"@id":"RegDeleteKeyValueA","symbol_ids":["RegDeleteKeyValueA"]}
+{"@id":"SHBindToFolderIDListParent","symbol_ids":["SHBindToFolderIDListParent"]}
 {"@id":"SetIsDeveloperModeEnabled","symbol_ids":["SetIsDeveloperModeEnabled"]}
 {"@id":"StrSpnW","symbol_ids":["StrSpnW"]}
 {"@id":"WTSIsServerContainer","symbol_ids":["WTSIsServerContainer"]}

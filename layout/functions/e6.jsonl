@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":271376,"/size":1648,"@id":"?PackageIdBasicFromFullName@Internal@ARI@@YAJPEBGIPEAIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271376,"/size":1635,"@id":"?PackageIdBasicFromFullName@Internal@ARI@@YAJPEBGIPEAIPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490040,"/size":216,"@id":"CsrBasepSetClientTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648192,"/size":128,"@id":"DsGetDomainControllerInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245264,"/size":224,"@id":"GetCurrentPackageId"}
@@ -13,4 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":396656,"/size":48,"@id":"VirtualAllocEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505904,"/size":20,"@id":"__imp_load_EfsClientFreeProtectorList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502912,"/size":32,"@id":"__imp_load_WerRegisterFileWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770736,"/size":37,"@id":"`anonymous namespace'::CleanupContextForChildProcess#2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506848,"/size":32,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerDeriveSidFromMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515296,"/size":15,"@id":"htons"}

@@ -2,7 +2,6 @@
 {"@id":"?IsAsciiCharW@@YAHG@Z","symbol_ids":["?IsAsciiCharW@@YAHG@Z"]}
 {"@id":"Beep","symbol_ids":["Beep"]}
 {"@id":"CopyFileW","symbol_ids":["CopyFileW"]}
-{"@id":"FmsFreeEnumerator","symbol_ids":["FmsFreeEnumerator","FmsInitializeEnumerator","GetCurrentWindow"]}
 {"@id":"GetAppContainerAce","symbol_ids":["GetAppContainerAce"]}
 {"@id":"GetCPHashNode","symbol_ids":["GetCPHashNode"]}
 {"@id":"GetCharExpansion","symbol_ids":["GetCharExpansion"]}

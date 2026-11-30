@@ -1,8 +1,9 @@
-{"@id":"?ConvertSidToString@SidHelper@Common@@SAJQEAXPEAVStringBuffer@2@@Z","symbol_ids":["?ConvertSidToString@SidHelper@Common@@SAJQEAXPEAVStringBuffer@2@@Z"]}
+{"@id":"?ConvertSidToString@SidHelper@Common@@SAJQEAXPEAVStringBuffer@2@@Z","symbol_ids":["?ConvertSidToString@SidHelper@Common@@SAJQEAXPEAVStringBuffer@2@@Z","Common::SidHelper::ConvertSidToString"]}
 {"@id":"?NtSidToString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z","symbol_ids":["?NtSidToString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"]}
-{"@id":"?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z","symbol_ids":["?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z"]}
+{"@id":"?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z","symbol_ids":["?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z","Common::ProcessorArchitectureParseString"]}
 {"@id":"BasepRemotePrefetchSource","symbol_ids":["BasepRemotePrefetchSource"]}
 {"@id":"CreateFileW","symbol_ids":["CreateFileW"]}
+{"@id":"DirNotifyRegister","symbol_ids":["DirNotifyRegister"]}
 {"@id":"FreeGPOListInternalA","symbol_ids":["FreeGPOListInternalA"]}
 {"@id":"HeapSummary","symbol_ids":["HeapSummary"]}
 {"@id":"IsCharAlphaNumericA","symbol_ids":["IsCharAlphaNumericA"]}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":208124,"/size":124,"@id":"?AppendChar@StringBuilder@Common@@QEAAJG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208124,"/size":115,"@id":"?AppendChar@StringBuilder@Common@@QEAAJG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70168,"/size":120,"@id":"?BuildFragment@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249592,"/size":44,"@id":"?Free@ProcessPackageGraphEntry@ARI@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278360,"/size":56,"@id":"?MapErrorForInvalidPackageFullName@Registry@ARI@@YAJJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400832,"/size":496,"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400832,"/size":167,"@id":"?PathMatchSpecHelper@@YAHPEBG0K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329832,"/size":48,"@id":"EnumSubtreeStateClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463776,"/size":208,"@id":"GetOsSafeBootMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851072,"/size":32,"@id":"GetPreferredFont"}
@@ -14,4 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":124256,"/size":224,"@id":"QueryValueInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444576,"/size":160,"@id":"SetNamedPipeHandleState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821920,"/size":80,"@id":"SetThreadIdealProcessorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844432,"/size":16,"@id":"SymUnDName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450848,"/size":96,"@id":"ValStateSetPhysicalIndexFromLogical"}

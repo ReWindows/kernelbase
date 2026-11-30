@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":284516,"/size":60,"@id":"?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208760,"/size":92,"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241160,"/size":792,"@id":"?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH4@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208760,"/size":85,"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241160,"/size":779,"@id":"?VerifyParametersAndGetEffectivePackageMoniker@CreateProcessExtensions@@CAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVStringBuffer@3@PEAH4@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":818160,"/size":44,"@id":"CompareObjectHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11632,"/size":96,"@id":"ConvertFiberToThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724064,"/size":272,"@id":"DestroySortingGlobals"}

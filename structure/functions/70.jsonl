@@ -1,14 +1,15 @@
 {"@id":"??$Allocate@E@ARI@@YAPEAE_K@Z","symbol_ids":["??$Allocate@E@ARI@@YAPEAE_K@Z"]}
 {"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ","symbol_ids":["?GetCurrentModuleName@details@wil@@YAPEBDXZ"]}
-{"@id":"?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z","symbol_ids":["?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z"]}
+{"@id":"?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z","symbol_ids":["?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z","_PrivOpenRelativeUSKeyW"]}
 {"@id":"ConsoleCleanupConnectionState","symbol_ids":["ConsoleCleanupConnectionState"]}
+{"@id":"GetCIMSSM","symbol_ids":["GetCIMSSM"]}
 {"@id":"GetCurrentPackageSecurityContext","symbol_ids":["GetCurrentPackageSecurityContext"]}
 {"@id":"GetMBDefault","symbol_ids":["GetMBDefault"]}
-{"@id":"GetVersionExW_WinBLUE","symbol_ids":["GetVersionExW_WinBLUE","SwitchedGetFileVersionInfo_WinBLUE"]}
 {"@id":"GetWindowsLocaleDataByName","symbol_ids":["GetWindowsLocaleDataByName"]}
 {"@id":"MinSortCompareString","symbol_ids":["MinSortCompareString"]}
 {"@id":"PoolPerAppKeyStateInternal","symbol_ids":["PoolPerAppKeyStateInternal"]}
 {"@id":"StrIsEqualWorker","symbol_ids":["StrIsEqualWorker"]}
+{"@id":"WdiAddFileToInstance","symbol_ids":["WdiAddFileToInstance","WdiAddParameter","WdiCancel","WdiCloseInstance","WdiDeleteQueuedResolution","WdiGetParameterData","WdiGetQueuedResolutionName","WdiGetScenarioSourceName","WdiGetScenarioTypeName","WdiImpersonateClient","WdiLaunchQueuedResolution","WdiQueueCurrentResolution","WdiSetProblemDetectionResult","WdiSetProgress","WdiSetResolution"]}
 {"@id":"WriteConsoleW","symbol_ids":["WriteConsoleW"]}
 {"@id":"__imp_load_BaseRegRestoreKey","symbol_ids":["__imp_load_BaseRegRestoreKey"]}
 {"@id":"sqlite3_snprintf","symbol_ids":["sqlite3_snprintf"]}

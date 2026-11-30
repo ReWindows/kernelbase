@@ -1,11 +1,15 @@
-{"@id":"?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z"]}
+{"@id":"?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetStateRootFolderBase@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetStateRootFolderBase"]}
 {"@id":"AppPolicyGetLifecycleManagement","symbol_ids":["AppPolicyGetLifecycleManagement"]}
 {"@id":"DeleteFiber","symbol_ids":["DeleteFiber"]}
 {"@id":"DisableRegCachingForConstrainedImpersonation","symbol_ids":["DisableRegCachingForConstrainedImpersonation"]}
+{"@id":"DisplayUrlParseError","symbol_ids":["DisplayUrlParseError","PropVariantToBooleanWithDefault","PropVariantToInt32WithDefault","PropVariantToUInt32WithDefault","VariantToBooleanWithDefault","VariantToInt32WithDefault","VariantToUInt32WithDefault"]}
+{"@id":"EnumResourceLanguagesInternal$filt$0","symbol_ids":["EnumResourceLanguagesInternal$filt$0"]}
+{"@id":"ImmGetCompositionStringA","symbol_ids":["ImmGetCompositionStringA","ImmGetCompositionStringW"]}
 {"@id":"PathFileExistsA","symbol_ids":["PathFileExistsA"]}
 {"@id":"PerfIncrementULongLongCounterValue","symbol_ids":["PerfIncrementULongLongCounterValue"]}
 {"@id":"RtlUnicodeStringToAnsiString","symbol_ids":["RtlUnicodeStringToAnsiString"]}
 {"@id":"RtlpGetDynamicTimeZoneInformation","symbol_ids":["RtlpGetDynamicTimeZoneInformation"]}
+{"@id":"SHFormatDateTimeW","symbol_ids":["SHFormatDateTimeW","SHLoadRegUIStringW","StrRetToBufW"]}
 {"@id":"StoreTimeZoneCache","symbol_ids":["StoreTimeZoneCache"]}
 {"@id":"SwitchedRegCloseKeyRaiseUMException_Current","symbol_ids":["SwitchedRegCloseKeyRaiseUMException_Current"]}
 {"@id":"_TlgEnableCallback","symbol_ids":["_TlgEnableCallback"]}

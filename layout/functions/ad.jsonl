@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":288028,"/size":244,"@id":"?GetSystemStorageId@TrustLabelAceHelpers@@CAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288028,"/size":232,"@id":"?GetSystemStorageId@TrustLabelAceHelpers@@CAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":759156,"/size":144,"@id":"?SetStateVersion@StateSpace@@QEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507344,"/size":32,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserMarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":793936,"/size":368,"@id":"AccessCheckByTypeResultListAndAuditAlarmW"}
@@ -6,8 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":446048,"/size":128,"@id":"CreateStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32960,"/size":144,"@id":"FindNLSString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668448,"/size":64,"@id":"IsCharBlankW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844608,"/size":15,"@id":"NetpHandleJoinedStateInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489980,"/size":60,"@id":"RtlSetClientDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82480,"/size":100,"@id":"StrChrIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848208,"/size":26,"@id":"StrToInt64ExW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191232,"/size":124,"@id":"StringCbPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316592,"/size":80,"@id":"UnmapViewOfFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506272,"/size":32,"@id":"api_ms_win_appmodel_state_l1_1_0_AcquireStateLock"}
