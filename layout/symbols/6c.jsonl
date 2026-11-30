@@ -219,7 +219,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_ntuser_private_l1_2_0_GetClipboardAccessToken"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_ntuser_window_l1_1_4_SetForegroundWindow"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"ext_ms_win_profile_userenv_l1_1_0_RsopSetPolicySettingStatusWorker"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardBeginTransaction"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardBeginTransaction"}
 {"/rva":546912,"/size":0,"/vaddr":6442997856,"@id":"ext_ms_win_session_winsta_l1_1_2_WinStationQueryEnforcementCore"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_0_SetupDiGetClassDevsW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_IShellFolder_ParseDisplayName"}

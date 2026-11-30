@@ -2,7 +2,7 @@
 {"/rva":1660224,"/size":0,"/vaddr":6444111168,"@id":"??_C@_09NKOMKOOJ@GdiEntry1?$AA@"}
 {"/rva":1650952,"/size":0,"/vaddr":6444101896,"@id":"??_C@_0BA@PBLPHAKG@RmRpsInitialize?$AA@"}
 {"/rva":2016120,"/size":0,"/vaddr":6444467064,"@id":"??_C@_0BB@DMEBBHBN@TrackPopupMenuEx?$AA@"}
-{"/rva":1612352,"/size":0,"/vaddr":6444063296,"@id":"??_C@_0BB@KADJFBFC@waveOutBreakLoop?$AA@"}
+{"/rva":1612720,"/size":0,"/vaddr":6444063664,"@id":"??_C@_0BB@KADJFBFC@waveOutBreakLoop?$AA@"}
 {"/rva":2006576,"/size":0,"/vaddr":6444457520,"@id":"??_C@_0BB@MOBEKNDB@CloseDirectIoNic?$AA@"}
 {"/rva":2019056,"/size":0,"/vaddr":6444470000,"@id":"??_C@_0BB@MOMNHFBL@IsDialogMessageW?$AA@"}
 {"/rva":1803096,"/size":0,"/vaddr":6444254040,"@id":"??_C@_0BB@NBOIJPJ@CDPSetServicePid?$AA@"}
@@ -10,8 +10,8 @@
 {"/rva":1597112,"/size":0,"/vaddr":6444048056,"@id":"??_C@_0BC@EFBJEFBN@RtlCaptureContext?$AA@"}
 {"/rva":1670400,"/size":0,"/vaddr":6444121344,"@id":"??_C@_0BD@PDHAOCEH@NtGdiOffsetClipRgn?$AA@"}
 {"/rva":1994584,"/size":0,"/vaddr":6444445528,"@id":"??_C@_0BE@HPIIJCIG@SHManagedCreateFile?$AA@"}
-{"/rva":1717080,"/size":0,"/vaddr":6444168024,"@id":"??_C@_0BE@KDOCBKMD@BrokeredMoveFileExW?$AA@"}
-{"/rva":1680144,"/size":0,"/vaddr":6444131088,"@id":"??_C@_0BE@LLHIIBEI@ReleaseActCtxWorker?$AA@"}
+{"/rva":1716904,"/size":0,"/vaddr":6444167848,"@id":"??_C@_0BE@KDOCBKMD@BrokeredMoveFileExW?$AA@"}
+{"/rva":1680120,"/size":0,"/vaddr":6444131064,"@id":"??_C@_0BE@LLHIIBEI@ReleaseActCtxWorker?$AA@"}
 {"/rva":1587352,"/size":0,"/vaddr":6444038296,"@id":"??_C@_0BE@NBFLNPPJ@HkOleRegisterObject?$AA@"}
 {"/rva":1938392,"/size":0,"/vaddr":6444389336,"@id":"??_C@_0BG@FGNLKCJF@HBITMAP_UserUnmarshal?$AA@"}
 {"/rva":2062480,"/size":0,"/vaddr":6444513424,"@id":"??_C@_0BG@GAFIAGFF@sqlite3_result_blob64?$AA@"}
@@ -134,7 +134,7 @@
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"RegisterWebPlatformPermanentSecurityManager"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"ResetPrinterW"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"RouterAssert"}
-{"/procedure_size":24,"/rva":967712,"/size":24,"/vaddr":6443418656,"@id":"SHBindToFolderIDListParent"}
+{"/procedure_size":24,"/rva":967696,"/size":24,"/vaddr":6443418640,"@id":"SHBindToFolderIDListParent"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SamFreeMemory"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"SampFreeMachineInfo"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"SampGetDomainObjectFromAccountContext"}
@@ -183,7 +183,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_power_limitsmanagement_l1_1_0_PowerRegisterLimitsPolicy"}
 {"/rva":546912,"/size":0,"/vaddr":6442997856,"@id":"api_ms_win_security_audit_l1_1_1_AuditQuerySecurity"}
 {"/rva":547376,"/size":0,"/vaddr":6442998320,"@id":"api_ms_win_security_credentials_l2_1_0_CredEncryptAndMarshalBinaryBlob"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_security_lsalookup_l1_1_1_GetIdentityProviderInfoByName"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_security_lsalookup_l1_1_1_GetIdentityProviderInfoByName"}
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"api_ms_win_shell_shdirectory_l1_1_0_SHCreateDirectoryExW"}
 {"/rva":1012368,"/size":0,"/vaddr":6443463312,"@id":"c_PmapEntries_api_ms_win_core_psm_plm_l1_1_2"}
 {"/rva":1019424,"/size":0,"/vaddr":6443470368,"@id":"c_PmapEntries_api_ms_win_core_windowserrorreporting_l1_1_1"}
@@ -228,7 +228,7 @@
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"ext_ms_win_oleacc_l1_1_1_CreateStdAccessibleObject"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"ext_ms_win_profile_userenv_l1_1_1_GetAppContainerRegistryLocationWorker"}
 {"/rva":546752,"/size":0,"/vaddr":6442997696,"@id":"ext_ms_win_provisioning_platform_l1_1_1_InitiateMgmtRefresh"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_GetUserCredentials"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_GetUserCredentials"}
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"ext_ms_win_security_credui_l1_1_1_CredUIConfirmCredentialsW"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"ext_ms_win_security_efswrt_l1_1_0_ProtectFileToIdentity"}
 {"/rva":546912,"/size":0,"/vaddr":6442997856,"@id":"ext_ms_win_session_winsta_l1_1_1_WinStationDisconnect"}

@@ -141,10 +141,10 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_3_PowerSetRequest"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_4_SetTermsrvAppInstallMode"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_private_l1_1_1_EnumerateLocalComputerNamesW"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredReadDomainCredentialsA"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredReadDomainCredentialsA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_GlobalUnlock"}
-{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoFreeUnusedLibraries"}
-{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_IUnknown_AtomicRelease"}
+{"/rva":547200,"/size":0,"/vaddr":6442998144,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoFreeUnusedLibraries"}
+{"/rva":547200,"/size":0,"/vaddr":6442998144,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_IUnknown_AtomicRelease"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTDestroyAllocation2"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTGetProcessSchedulingPriorityClass"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTRender"}

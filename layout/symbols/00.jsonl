@@ -105,7 +105,7 @@
 {"/rva":525744,"/size":96,"/vaddr":6442976688,"@id":"PathFileExistsA"}
 {"/procedure_size":25,"/rva":967168,"/size":25,"/vaddr":6443418112,"@id":"PerfIncrementULongLongCounterValue"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PhoneGetLines"}
-{"/procedure_size":10,"/rva":517456,"/size":10,"/vaddr":6442968400,"@id":"PropVariantGetStringElem"}
+{"/procedure_size":10,"/rva":517440,"/size":10,"/vaddr":6442968384,"@id":"PropVariantGetStringElem"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"RIL_SendMsg"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"RIL_WritePhonebookEntry"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"RasGetConnectionStatistics"}
@@ -114,7 +114,7 @@
 {"/rva":540544,"/size":6,"/vaddr":6442991488,"@id":"RtlUnicodeStringToAnsiString"}
 {"/rva":143868,"/size":416,"/vaddr":6442594812,"@id":"RtlpGetDynamicTimeZoneInformation"}
 {"/procedure_size":6,"/rva":515824,"/size":6,"/vaddr":6442966768,"@id":"SCCDValidateAppxFile"}
-{"/procedure_size":17,"/rva":968192,"/size":17,"/vaddr":6443419136,"@id":"SHFormatDateTimeW"}
+{"/procedure_size":17,"/rva":968176,"/size":17,"/vaddr":6443419120,"@id":"SHFormatDateTimeW"}
 {"/procedure_size":633,"/rva":396208,"/size":633,"/vaddr":6442847152,"@id":"SHUrlParse"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SamIConvertSecurityAttributesToClaimsBlob"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"SamIFree_SAMPR_ULONG_ARRAY"}

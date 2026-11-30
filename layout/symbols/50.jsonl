@@ -3,7 +3,7 @@
 {"/rva":1717208,"/size":0,"/vaddr":6444168152,"@id":"??_C@_09DJNNPHHE@WLGPAInit?$AA@"}
 {"/rva":1994296,"/size":0,"/vaddr":6444445240,"@id":"??_C@_09MEENGPIL@StrCmpNIW?$AA@"}
 {"/rva":1915976,"/size":0,"/vaddr":6444366920,"@id":"??_C@_0BB@BBJJBLAP@LsDisplaySubline?$AA@"}
-{"/rva":1674704,"/size":0,"/vaddr":6444125648,"@id":"??_C@_0BB@DLOCOKNH@NtGdiScaleValues?$AA@"}
+{"/rva":1674432,"/size":0,"/vaddr":6444125376,"@id":"??_C@_0BB@DLOCOKNH@NtGdiScaleValues?$AA@"}
 {"/rva":1874704,"/size":0,"/vaddr":6444325648,"@id":"??_C@_0BB@EAEJINNC@CreateDIBSection?$AA@"}
 {"/rva":2072656,"/size":0,"/vaddr":6444523600,"@id":"??_C@_0BB@EGNMNGAL@WlanStringToSsid?$AA@"}
 {"/rva":1657376,"/size":0,"/vaddr":6444108320,"@id":"??_C@_0BB@MHIHFEEK@GetGlyphOutlineW?$AA@"}
@@ -148,7 +148,7 @@
 {"/rva":1072096,"/size":0,"/vaddr":6443523040,"@id":"c_OmapEntries_api_ms_win_shlwapi_ie_l1_1_0"}
 {"/rva":1242768,"/size":0,"/vaddr":6443693712,"@id":"c_PmapEntries_ext_ms_win_ttlsext_eap_l1_1_0"}
 {"/rva":1297776,"/size":0,"/vaddr":6443748720,"@id":"c_Pmap_apprepapi"}
-{"/rva":1194912,"/size":0,"/vaddr":6443645856,"@id":"c_Pmap_ext_ms_win_ntuser_rectangle_ext_l1_1_0"}
+{"/rva":1194736,"/size":0,"/vaddr":6443645680,"@id":"c_Pmap_ext_ms_win_ntuser_rectangle_ext_l1_1_0"}
 {"/rva":1196192,"/size":0,"/vaddr":6443647136,"@id":"c_Pmap_ext_ms_win_ntuser_server_l1_1_0"}
 {"/rva":1246624,"/size":0,"/vaddr":6443697568,"@id":"c_Pmap_ext_ms_win_wevtapi_eventlog_l1_1_1"}
 {"/rva":1294976,"/size":0,"/vaddr":6443745920,"@id":"c_Pmap_hmkd"}

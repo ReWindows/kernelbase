@@ -118,7 +118,7 @@
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"RegisterMediaTypeClass"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"SCardCancel"}
 {"/procedure_size":4,"/rva":515984,"/size":4,"/vaddr":6442966928,"@id":"SHFormatDrive"}
-{"/procedure_size":28,"/rva":968272,"/size":28,"/vaddr":6443419216,"@id":"SHRegGetBoolUSValueW"}
+{"/procedure_size":28,"/rva":968256,"/size":28,"/vaddr":6443419200,"@id":"SHRegGetBoolUSValueW"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SampBuildSamProtection"}
 {"/rva":2097336,"/size":0,"/vaddr":6444548280,"@id":"SecurityPackageSids"}
 {"/procedure_size":251,"/rva":235124,"/size":251,"/vaddr":6442686068,"@id":"StateAtom::GetSettingInfo"}
@@ -201,7 +201,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_security_tokenbrokerui_l1_1_0_TokenBrokerGetEdgeSids"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_session_winsta_l1_1_2_WinStationVirtualOpenEx"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_DestroyLinkInfo"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_CreateDirectory"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_CreateDirectory"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_shell32_l1_2_1_Win32DeleteFile"}
 {"/rva":546752,"/size":0,"/vaddr":6442997696,"@id":"ext_ms_win_shell_shell32_l1_2_2_GetShellItemFromStorageItem"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"ext_ms_win_storage_sense_l1_2_0_RebootToUosFlashing"}

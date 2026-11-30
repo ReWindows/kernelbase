@@ -12,7 +12,7 @@
 {"/rva":1787936,"/size":0,"/vaddr":6444238880,"@id":"??_C@_0BC@JFJGLAFN@DownloadEmailBody?$AA@"}
 {"/rva":1667208,"/size":0,"/vaddr":6444118152,"@id":"??_C@_0BD@GEIAIIJ@NtGdiEngCreateClip?$AA@"}
 {"/rva":1851064,"/size":0,"/vaddr":6444302008,"@id":"??_C@_0BD@GPABJFAF@JetOSSnapshotAbort?$AA@"}
-{"/rva":1680120,"/size":0,"/vaddr":6444131064,"@id":"??_C@_0BD@OBMNBEFI@QueryActCtxWWorker?$AA@"}
+{"/rva":1680096,"/size":0,"/vaddr":6444131040,"@id":"??_C@_0BD@OBMNBEFI@QueryActCtxWWorker?$AA@"}
 {"/rva":1906768,"/size":0,"/vaddr":6444357712,"@id":"??_C@_0BE@LCMIPGPG@MFAllocateWorkQueue?$AA@"}
 {"/rva":1935024,"/size":0,"/vaddr":6444385968,"@id":"??_C@_0BE@MDJGCNDK@OleCreateLinkToFile?$AA@"}
 {"/rva":2021520,"/size":0,"/vaddr":6444472464,"@id":"??_C@_0BE@MDNGANML@EnumDisplayDevicesW?$AA@"}
@@ -84,7 +84,7 @@
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"CloseTunnel"}
 {"/procedure_size":58,"/rva":563047,"/size":58,"/vaddr":6443013991,"@id":"CopyFileExW$fin$0"}
 {"/rva":476480,"/size":620,"/vaddr":6442927424,"@id":"CreateTransientLocales"}
-{"/procedure_size":10,"/rva":517584,"/size":10,"/vaddr":6442968528,"@id":"CreateXmlReader"}
+{"/procedure_size":10,"/rva":517568,"/size":10,"/vaddr":6442968512,"@id":"CreateXmlReader"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CryptCATAdminCalcHashFromFileHandle"}
 {"/rva":516736,"/size":0,"/vaddr":6442967680,"@id":"DabGetLastScheduledRunTime"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"DriverStoreImportW"}
@@ -142,7 +142,7 @@
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"ToplEdgeSetToVertex"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"TraceDeregisterW"}
 {"/procedure_size":4,"/rva":516928,"/size":4,"/vaddr":6442967872,"@id":"VariantToInt64WithDefault"}
-{"/procedure_size":10,"/rva":517584,"/size":10,"/vaddr":6442968528,"@id":"VectorFromBstr"}
+{"/procedure_size":10,"/rva":517568,"/size":10,"/vaddr":6442968512,"@id":"VectorFromBstr"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"WFDSetPropertyInt"}
 {"/procedure_size":22,"/rva":971312,"/size":22,"/vaddr":6443422256,"@id":"WTSShutdownSystem"}
 {"/rva":498824,"/size":168,"/vaddr":6442949768,"@id":"WerpSetFlags"}
@@ -170,14 +170,14 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_1_0_IsValidSecurityDescriptor"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_credentials_l2_1_0_CredBackupCredentials"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_credentials_l2_1_0_CredRestoreCredentials"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_shcore_registry_l1_1_1_SHGetValueW"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_shcore_registry_l1_1_1_SHRegSetPathW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_shcore_registry_l1_1_1_SHGetValueW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_shcore_registry_l1_1_1_SHRegSetPathW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shcore_sysinfo_l1_1_0_IsOS"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHInvokeCommandOnContextMenuEx"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_winrt_search_folder_l1_1_0_GetScopeFolderType"}
 {"/rva":1213712,"/size":0,"/vaddr":6443664656,"@id":"c_Omap_ext_ms_win_rtcore_ntuser_controllernavigation_l1_1_0"}
 {"/rva":1190432,"/size":0,"/vaddr":6443641376,"@id":"c_PmapEntries_ext_ms_win_ntuser_private_l1_1_0"}
-{"/rva":1248016,"/size":0,"/vaddr":6443698960,"@id":"c_PmapEntries_ext_ms_win_winrt_storage_win32broker_l1_1_0"}
+{"/rva":1248032,"/size":0,"/vaddr":6443698976,"@id":"c_PmapEntries_ext_ms_win_winrt_storage_win32broker_l1_1_0"}
 {"/rva":1042400,"/size":0,"/vaddr":6443493344,"@id":"c_Pmap_api_ms_win_mm_misc_l1_1_0"}
 {"/rva":1062304,"/size":0,"/vaddr":6443513248,"@id":"c_Pmap_api_ms_win_security_base_private_l1_1_1"}
 {"/rva":1241376,"/size":0,"/vaddr":6443692320,"@id":"c_Pmap_ext_ms_win_smbshare_sscore_l1_1_0"}

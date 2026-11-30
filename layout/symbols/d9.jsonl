@@ -55,7 +55,7 @@
 {"/rva":1866464,"/size":0,"/vaddr":6444317408,"@id":"??_C@_0L@BKAPHEDP@FwCopyLUID?$AA@"}
 {"/rva":1740984,"/size":0,"/vaddr":6444191928,"@id":"??_C@_0M@FNKHBFKM@winsync?4dll?$AA@"}
 {"/rva":1771864,"/size":0,"/vaddr":6444222808,"@id":"??_C@_0M@KPBMAAB@drtprov?4dll?$AA@"}
-{"/rva":1612960,"/size":0,"/vaddr":6444063904,"@id":"??_C@_0M@MFCNCNLM@midiInStart?$AA@"}
+{"/rva":1611992,"/size":0,"/vaddr":6444062936,"@id":"??_C@_0M@MFCNCNLM@midiInStart?$AA@"}
 {"/rva":1833336,"/size":0,"/vaddr":6444284280,"@id":"??_C@_0M@PKNDFDDG@DrtPingPeer?$AA@"}
 {"/rva":1994096,"/size":0,"/vaddr":6444445040,"@id":"??_C@_0N@HAENNMHL@StrRetToBSTR?$AA@"}
 {"/rva":1615712,"/size":0,"/vaddr":6444066656,"@id":"??_C@_0P@BIJCGIPF@UnhookWinEvent?$AA@"}
@@ -156,11 +156,11 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_privateprofile_l1_1_0_WritePrivateProfileSectionA"}
 {"/rva":546848,"/size":0,"/vaddr":6442997792,"@id":"api_ms_win_core_psm_plm_l1_1_3_PsmInitializeExtension"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_winrt_error_l1_1_1_RoOriginateError"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHDeleteEmptyKeyA"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHDeleteEmptyKeyA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTGetPresentQueueEvent"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTCheckSharedResourceAccess"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"api_ms_win_gaming_tcui_l1_1_0_TryCancelPendingGameUI"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_http_time_l1_1_0_InternetTimeFromSystemTimeA"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_http_time_l1_1_0_InternetTimeFromSystemTimeA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_mm_mme_l1_1_0_midiOutPrepareHeader"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_mm_playsound_l1_1_0_sndPlaySoundA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_4_HandleDelegatedInput"}

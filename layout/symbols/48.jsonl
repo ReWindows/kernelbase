@@ -79,7 +79,7 @@
 {"/rva":1614920,"/size":0,"/vaddr":6444065864,"@id":"??_C@_0N@GFJBKPON@ActivateHost?$AA@"}
 {"/rva":1842880,"/size":0,"/vaddr":6444293824,"@id":"??_C@_0N@JOBALKLK@glUniform4fv?$AA@"}
 {"/rva":2065160,"/size":0,"/vaddr":6444516104,"@id":"??_C@_0O@BBLKFJFM@sqlite3_close?$AA@"}
-{"/rva":1612640,"/size":0,"/vaddr":6444063584,"@id":"??_C@_0O@BMDBHFMD@auxGetNumDevs?$AA@"}
+{"/rva":1611672,"/size":0,"/vaddr":6444062616,"@id":"??_C@_0O@BMDBHFMD@auxGetNumDevs?$AA@"}
 {"/rva":1681592,"/size":0,"/vaddr":6444132536,"@id":"??_C@_0O@DBPDOBMC@AVIStreamRead?$AA@"}
 {"/rva":1690368,"/size":0,"/vaddr":6444141312,"@id":"??_C@_0O@DEHOJGAC@IsTouchWindow?$AA@"}
 {"/rva":1687232,"/size":0,"/vaddr":6444138176,"@id":"??_C@_0O@HOCECBCN@VpnCmProxyAdd?$AA@"}
@@ -142,8 +142,8 @@
 {"/procedure_size":8,"/rva":516544,"/size":8,"/vaddr":6442967488,"@id":"NetSetupFreeObjectProperties"}
 {"/rva":756424,"/size":488,"/vaddr":6443207368,"@id":"NlsSetSingleOverride"}
 {"/rva":238900,"/size":156,"/vaddr":6442689844,"@id":"NlsStrLenW"}
-{"/procedure_size":10,"/rva":517584,"/size":10,"/vaddr":6442968528,"@id":"PSCreatePropertyDescriptionList"}
-{"/procedure_size":10,"/rva":517456,"/size":10,"/vaddr":6442968400,"@id":"PSCreatePropertyProvider"}
+{"/procedure_size":10,"/rva":517568,"/size":10,"/vaddr":6442968512,"@id":"PSCreatePropertyDescriptionList"}
+{"/procedure_size":10,"/rva":517440,"/size":10,"/vaddr":6442968384,"@id":"PSCreatePropertyProvider"}
 {"/rva":513536,"/size":160,"/vaddr":6442964480,"@id":"PcwAddQueryItem"}
 {"/procedure_size":6,"/rva":515488,"/size":6,"/vaddr":6442966432,"@id":"PcwCreateNotifier#1"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"PickIconDlg"}

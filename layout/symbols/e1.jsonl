@@ -2,8 +2,8 @@
 {"/rva":1817432,"/size":0,"/vaddr":6444268376,"@id":"??_C@_08EAACNJML@KRBFXCF2?$AA@"}
 {"/rva":1746104,"/size":0,"/vaddr":6444197048,"@id":"??_C@_09FADMDFNC@hlink?4dll?$AA@"}
 {"/rva":1874576,"/size":0,"/vaddr":6444325520,"@id":"??_C@_09LNGJNOFN@CreatePen?$AA@"}
-{"/rva":1590952,"/size":0,"/vaddr":6444041896,"@id":"??_C@_0BA@MMLJMHLJ@CreateMailslotA?$AA@"}
-{"/rva":1591176,"/size":0,"/vaddr":6444042120,"@id":"??_C@_0BB@HJJJMEJP@GetComputerNameA?$AA@"}
+{"/rva":1591280,"/size":0,"/vaddr":6444042224,"@id":"??_C@_0BA@MMLJMHLJ@CreateMailslotA?$AA@"}
+{"/rva":1591504,"/size":0,"/vaddr":6444042448,"@id":"??_C@_0BB@HJJJMEJP@GetComputerNameA?$AA@"}
 {"/rva":2019840,"/size":0,"/vaddr":6444470784,"@id":"??_C@_0BB@KHBHHLKH@GetThreadDesktop?$AA@"}
 {"/rva":1580576,"/size":0,"/vaddr":6444031520,"@id":"??_C@_0BB@NMGLEACF@AcquireStateLock?$AA@"}
 {"/rva":1673320,"/size":0,"/vaddr":6444124264,"@id":"??_C@_0BC@PBCEOCLL@ScriptStringXtoCP?$AA@"}

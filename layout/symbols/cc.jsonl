@@ -35,7 +35,7 @@
 {"/rva":1922224,"/size":0,"/vaddr":6444373168,"@id":"??_C@_0BH@PKKOELGL@NetApiBufferReallocate?$AA@"}
 {"/rva":1617560,"/size":0,"/vaddr":6444068504,"@id":"??_C@_0BI@JJIFDOO@ObjectDeleteAuditAlarmW?$AA@"}
 {"/rva":1976440,"/size":0,"/vaddr":6444427384,"@id":"??_C@_0BI@KNOPKIEF@SampReplaceUserV1aFixed?$AA@"}
-{"/rva":1608744,"/size":0,"/vaddr":6444059688,"@id":"??_C@_0BJ@IANLECAO@D3DKMTDestroyPagingQueue?$AA@"}
+{"/rva":1607624,"/size":0,"/vaddr":6444058568,"@id":"??_C@_0BJ@IANLECAO@D3DKMTDestroyPagingQueue?$AA@"}
 {"/rva":1904328,"/size":0,"/vaddr":6444355272,"@id":"??_C@_0BJ@MJJECGOJ@MFCreateStreamDescriptor?$AA@"}
 {"/rva":1643080,"/size":0,"/vaddr":6444094024,"@id":"??_C@_0BK@NGOIJHOF@BluetoothFindServiceClose?$AA@"}
 {"/rva":1658448,"/size":0,"/vaddr":6444109392,"@id":"??_C@_0BK@OBENPFDJ@CreateEllipticRgnIndirect?$AA@"}
@@ -116,8 +116,8 @@
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"OleCreateStaticFromData"}
 {"/rva":413760,"/size":112,"/vaddr":6442864704,"@id":"PathCchFindExtension"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PolicyManager_GetSystemPolicy_AllowLocation"}
-{"/procedure_size":10,"/rva":517456,"/size":10,"/vaddr":6442968400,"@id":"PropVariantToWinRTPropertyValue"}
-{"/procedure_size":15,"/rva":517504,"/size":15,"/vaddr":6442968448,"@id":"SHCreateItemWithParent"}
+{"/procedure_size":10,"/rva":517440,"/size":10,"/vaddr":6442968384,"@id":"PropVariantToWinRTPropertyValue"}
+{"/procedure_size":15,"/rva":517488,"/size":15,"/vaddr":6442968432,"@id":"SHCreateItemWithParent"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SHGetTemporaryPropertyForItem"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"SamIFreeDecodedClaimsSet"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"SampDsGetPrimaryDomainStart"}

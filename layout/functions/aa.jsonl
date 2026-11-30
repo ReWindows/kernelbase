@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":140820,"/size":456,"@id":"IsFileOwnedByTrustedInstaller"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434240,"/size":48,"@id":"IsValidAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":962688,"/size":29,"@id":"PerfStartProviderEx#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":968256,"/size":11,"@id":"SHPackDispParams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968240,"/size":11,"@id":"SHPackDispParams"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556023,"/size":6,"@id":"memcpy"}

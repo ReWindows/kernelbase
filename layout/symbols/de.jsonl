@@ -83,7 +83,7 @@
 {"/procedure_size":12,"/rva":494256,"/size":12,"/vaddr":6442945200,"@id":"FwCSRuleFree"}
 {"/procedure_size":6,"/rva":516032,"/size":6,"/vaddr":6442966976,"@id":"GdipSetClipRect"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"GetConfigDsName"}
-{"/rva":517536,"/size":0,"/vaddr":6442968480,"@id":"GetCurrentWindow"}
+{"/rva":517520,"/size":0,"/vaddr":6442968464,"@id":"GetCurrentWindow"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"GuidBasedDNSNameFromDSName"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"HidP_GetSpecificValueCaps"}
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"IEZoneCheckUrlExA"}
@@ -104,7 +104,7 @@
 {"/rva":966080,"/size":0,"/vaddr":6443417024,"@id":"NgcDeleteContainer"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"OmaDmDeleteAcctInfo"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"PRShowSaveWizardExW"}
-{"/procedure_size":15,"/rva":517504,"/size":15,"/vaddr":6442968448,"@id":"PSCreateSimplePropertyChange"}
+{"/procedure_size":15,"/rva":517488,"/size":15,"/vaddr":6442968432,"@id":"PSCreateSimplePropertyChange"}
 {"/rva":513376,"/size":80,"/vaddr":6442964320,"@id":"PcwCreateQuery"}
 {"/procedure_size":6,"/rva":515488,"/size":6,"/vaddr":6442966432,"@id":"PcwEnumerateInstances#1"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"QuerySourceCreateFromKey"}
@@ -124,7 +124,7 @@
 {"/procedure_size":232,"/rva":359204,"/size":232,"/vaddr":6442810148,"@id":"TrustLabelAceHelpers::GetSystemStorageId"}
 {"/rva":963984,"/size":32,"/vaddr":6443414928,"@id":"UnicodeToMultiByte"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"UrlCacheRetrieveEntryFile"}
-{"/procedure_size":21,"/rva":968448,"/size":21,"/vaddr":6443419392,"@id":"UrlCombineA"}
+{"/procedure_size":21,"/rva":968432,"/size":21,"/vaddr":6443419376,"@id":"UrlCombineA"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"VaultGetInformation"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"WFDLowPrivConfigureFirewallForSessionInt"}
 {"/procedure_size":20,"/rva":963584,"/size":20,"/vaddr":6443414528,"@id":"WSDGenerateFaultEx"}
@@ -153,7 +153,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_marshal_l1_1_0_HMENU_UserMarshal"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_marshal_l1_1_0_HPALETTE_UserSize"}
 {"/rva":546848,"/size":0,"/vaddr":6442997792,"@id":"api_ms_win_core_psm_plm_l1_1_2_PsmInitializeExtension"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHRegGetValueW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHRegGetValueW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTWaitForSynchronizationObject2"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTOutputDuplGetPointerShapeData"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTMarkDeviceAsError"}
@@ -168,7 +168,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_0_CreateWellKnownSid"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_1_AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_2_FreeSid"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_security_lsalookup_l1_1_1_GetIdentityProviderInfoByGUID"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_security_lsalookup_l1_1_1_GetIdentityProviderInfoByGUID"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHGetIniStringW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_IUnknown_OnFocusChangeIS"}
 {"/rva":1196352,"/size":0,"/vaddr":6443647296,"@id":"c_PmapEntries_ext_ms_win_ntuser_sysparams_ext_l1_1_0"}

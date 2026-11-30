@@ -74,7 +74,7 @@
 {"/rva":485224,"/size":904,"/vaddr":6442936168,"@id":"BasepCreateBnoIsolationSymbolicLinks"}
 {"/rva":555784,"/size":72,"/vaddr":6443006728,"@id":"CentennialActivationRemovePIIfromFilePath_Kernel"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"ClipGetLicenseData"}
-{"/procedure_size":15,"/rva":517472,"/size":15,"/vaddr":6442968416,"@id":"CoGetStandardMarshal"}
+{"/procedure_size":15,"/rva":517456,"/size":15,"/vaddr":6442968400,"@id":"CoGetStandardMarshal"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"CoTaskMemAlloc"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"CredUICmdLinePromptForCredentialsW"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CryptMsgCalculateEncodedLength"}
@@ -149,7 +149,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_1_VerifyVersionInfoW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_2_FindResourceA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_4_BackupWrite"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_SetServiceObjectSecurity"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_SetServiceObjectSecurity"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"api_ms_win_gaming_tcui_l1_1_2_ProcessPendingGameUI"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_mm_mci_l1_1_0_mciGetDriverData"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_mm_mme_l1_1_0_midiInAddBuffer"}
@@ -198,7 +198,7 @@
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"ext_ms_win_ntdsa_activedirectoryserver_l1_1_0_DNSHostNameValueCheckForNetlogon"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"ext_ms_win_security_cryptui_l1_1_1_CertSelectionGetSerializedBlob"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"ext_ms_win_security_shutdownext_l1_1_0_ShutdownExDirtyDialog"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardGetDeviceTypeIdW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardGetDeviceTypeIdW"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"ext_ms_win_shell32_shellfolders_l1_1_0_SHGetFolderPathA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_ntshrui_l1_1_0_GetLocalPathFromNetResourceW"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"ext_ms_win_tsf_msctf_l1_1_2_TF_GetShowFloatingStatus"}

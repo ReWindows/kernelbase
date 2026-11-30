@@ -47,7 +47,7 @@
 {"/rva":2068128,"/size":0,"/vaddr":6444519072,"@id":"??_C@_0BO@JBAGODHJ@WinStationQueryUpdateRequired?$AA@"}
 {"/rva":1825576,"/size":0,"/vaddr":6444276520,"@id":"??_C@_0BO@JJAPBPAP@DeviceCredentialSetOpaqueBlob?$AA@"}
 {"/rva":1680416,"/size":0,"/vaddr":6444131360,"@id":"??_C@_0BP@BNIGAFHE@WerUnregisterMemoryBlockWorker?$AA@"}
-{"/rva":1608096,"/size":0,"/vaddr":6444059040,"@id":"??_C@_0BP@PBGODMBF@D3DKMTRegisterTrimNotification?$AA@"}
+{"/rva":1608304,"/size":0,"/vaddr":6444059248,"@id":"??_C@_0BP@PBGODMBF@D3DKMTRegisterTrimNotification?$AA@"}
 {"/rva":1650368,"/size":0,"/vaddr":6444101312,"@id":"??_C@_0CA@KGGBENBK@CreateResourcePolicyStoreClient?$AA@"}
 {"/rva":1719736,"/size":0,"/vaddr":6444170680,"@id":"??_C@_0CC@IBKIHLJI@XblaGetSessionPublicKeyParameter@"}
 {"/rva":1818648,"/size":0,"/vaddr":6444269592,"@id":"??_C@_0CC@NCJOPNML@NgcGetSymmetricPopKeyTransportKe@"}

@@ -144,7 +144,7 @@
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"TpmDisableAutoProvisioning"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"TpmResetAuthLockOut"}
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"UiaDisconnectAllProviders"}
-{"/procedure_size":20,"/rva":968512,"/size":20,"/vaddr":6443419456,"@id":"UrlEscapeA"}
+{"/procedure_size":20,"/rva":968496,"/size":20,"/vaddr":6443419440,"@id":"UrlEscapeA"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"WNetUseConnectionW"}
 {"/procedure_size":22,"/rva":967136,"/size":22,"/vaddr":6443418080,"@id":"WinStationNameFromLogonIdA"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"WlanSaveTemporaryProfile"}
@@ -167,7 +167,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_0_AreAllAccessesGranted"}
 {"/rva":547408,"/size":32,"/vaddr":6442998352,"@id":"api_ms_win_security_provider_l1_1_0_SetSecurityInfo"}
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"api_ms_win_service_private_l1_1_1_I_ScPnPGetServiceName"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_shcore_registry_l1_1_0_SHRegSetPathA"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_shcore_registry_l1_1_0_SHRegSetPathA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shell_namespace_l1_1_0_ILCloneFirst"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_wsl_api_l1_1_0_WslIsDistributionRegistered"}
 {"/rva":1289392,"/size":0,"/vaddr":6443740336,"@id":"c_Omap_xpsrasterservice"}

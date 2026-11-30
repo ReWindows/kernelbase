@@ -22,7 +22,7 @@
 {"/rva":1853464,"/size":0,"/vaddr":6444304408,"@id":"??_C@_0BE@GFJDKKMM@JetCreateInstance2W?$AA@"}
 {"/rva":1892696,"/size":0,"/vaddr":6444343640,"@id":"??_C@_0BE@JPNKGPON@NetIsServiceAccount?$AA@"}
 {"/rva":1853760,"/size":0,"/vaddr":6444304704,"@id":"??_C@_0BE@LDPAGENN@JetCreateDatabase2A?$AA@"}
-{"/rva":1591432,"/size":0,"/vaddr":6444042376,"@id":"??_C@_0BF@HBLKIEKP@GetSystemPowerStatus?$AA@"}
+{"/rva":1591760,"/size":0,"/vaddr":6444042704,"@id":"??_C@_0BF@HBLKIEKP@GetSystemPowerStatus?$AA@"}
 {"/rva":1823344,"/size":0,"/vaddr":6444274288,"@id":"??_C@_0BF@NOGEMEGL@ShaderCache_AddValue?$AA@"}
 {"/rva":2060896,"/size":0,"/vaddr":6444511840,"@id":"??_C@_0BG@EKEFPJKC@sqlite3_value_subtype?$AA@"}
 {"/rva":1715248,"/size":0,"/vaddr":6444166192,"@id":"??_C@_0BG@HOGLEBJM@SetServicingModeState?$AA@"}
@@ -59,7 +59,7 @@
 {"/rva":1997888,"/size":0,"/vaddr":6444448832,"@id":"??_C@_0N@NJGPGFAL@SpInfLockInf?$AA@"}
 {"/rva":2081888,"/size":0,"/vaddr":6444532832,"@id":"??_C@_0O@KODAFDLO@WSLicenseOpen?$AA@"}
 {"/rva":1812480,"/size":0,"/vaddr":6444263424,"@id":"??_C@_0P@KKKNLCGB@CoreUICreateEx?$AA@"}
-{"/rva":1612624,"/size":0,"/vaddr":6444063568,"@id":"??_C@_0P@LGCJNDMJ@auxGetDevCapsW?$AA@"}
+{"/rva":1611656,"/size":0,"/vaddr":6444062600,"@id":"??_C@_0P@LGCJNDMJ@auxGetDevCapsW?$AA@"}
 {"/rva":2106208,"/size":0,"/vaddr":6444557152,"@id":"??_C@_15FAEFDPE@?$APB?$AP?$LH?$AA?$AA@"}
 {"/rva":2106272,"/size":0,"/vaddr":6444557216,"@id":"??_C@_15HNGKIKPF@?$AP?$LC?$AP?$IA?$AA?$AA@"}
 {"/rva":2109008,"/size":0,"/vaddr":6444559952,"@id":"??_C@_15IEDOFBG@?$AG4?$AG?9?$AA?$AA@"}
@@ -84,7 +84,7 @@
 {"/rva":514908,"/size":200,"/vaddr":6442965852,"@id":"ConsoleLaunchServerProcess"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CopyRect"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"CopyStream"}
-{"/procedure_size":15,"/rva":517504,"/size":15,"/vaddr":6442968448,"@id":"CreateInfoTipFromItem"}
+{"/procedure_size":15,"/rva":517488,"/size":15,"/vaddr":6442968432,"@id":"CreateInfoTipFromItem"}
 {"/rva":177184,"/size":288,"/vaddr":6442628128,"@id":"CreateSortVersionDllTableEntry"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"DeleteProfileDirectory"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"DriverStoreDeleteW"}
@@ -161,7 +161,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_marshal_l1_1_0_HPALETTE_UserSize64"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"api_ms_win_core_slapi_l1_1_0_SLQueryLicenseValueFromApp2"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_string_obsolete_l1_1_0_lstrcpynW"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_OpenSCManagerW"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_OpenSCManagerW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTReclaimAllocations2"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_input_ie_interactioncontext_l1_1_0_CreateInteractionContext"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_mm_misc_l1_1_0_mmioWrite"}

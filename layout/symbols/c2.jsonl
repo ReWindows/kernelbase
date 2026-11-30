@@ -8,7 +8,7 @@
 {"/rva":1771552,"/size":0,"/vaddr":6444222496,"@id":"??_C@_0BA@OAKPBDFK@edpauditapi?4dll?$AA@"}
 {"/rva":2017224,"/size":0,"/vaddr":6444468168,"@id":"??_C@_0BB@BKJBIGD@SetClassLongPtrW?$AA@"}
 {"/rva":1938440,"/size":0,"/vaddr":6444389384,"@id":"??_C@_0BB@DKHPPHLK@HBITMAP_UserSize?$AA@"}
-{"/rva":1630504,"/size":0,"/vaddr":6444081448,"@id":"??_C@_0BB@MEILHJLL@Shell_AddOverlay?$AA@"}
+{"/rva":1630416,"/size":0,"/vaddr":6444081360,"@id":"??_C@_0BB@MEILHJLL@Shell_AddOverlay?$AA@"}
 {"/rva":1675160,"/size":0,"/vaddr":6444126104,"@id":"??_C@_0BC@CCKBIGOA@IntersectClipRect?$AA@"}
 {"/rva":1865584,"/size":0,"/vaddr":6444316528,"@id":"??_C@_0BC@HLLKBDCF@FwOpenPolicyStore?$AA@"}
 {"/rva":2036688,"/size":0,"/vaddr":6444487632,"@id":"??_C@_0BC@ICAIEAKE@WsWriteStartCData?$AA@"}
@@ -178,7 +178,7 @@
 {"/rva":1048976,"/size":0,"/vaddr":6443499920,"@id":"c_Pmap_api_ms_win_rtcore_ntuser_private_l1_1_2"}
 {"/rva":1219312,"/size":0,"/vaddr":6443670256,"@id":"c_Pmap_ext_ms_win_security_cfl_l1_1_0"}
 {"/rva":1220656,"/size":0,"/vaddr":6443671600,"@id":"c_Pmap_ext_ms_win_security_developerunlock_l1_1_0"}
-{"/rva":1248176,"/size":0,"/vaddr":6443699120,"@id":"c_Pmap_ext_ms_win_winrt_storage_win32broker_l1_1_0"}
+{"/rva":1248016,"/size":0,"/vaddr":6443698960,"@id":"c_Pmap_ext_ms_win_winrt_storage_win32broker_l1_1_0"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"ext_ms_onecore_orientation_l1_1_0_DeviceOrientationInit"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_advapi32_registry_l1_1_1_RemoteRegEnumValueWrapper"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_advapi32_safer_l1_1_0_SaferIdentifyLevel"}
@@ -216,7 +216,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_EnumChildWindows"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_SetWindowPos"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"ext_ms_win_security_chambers_l1_1_1_CreateProcessInChamber"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardGetDeviceTypeIdW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardGetDeviceTypeIdW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_session_userinit_l1_1_0_SetupHotKeyForKeyboardLayout"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_shell32_l1_2_1_ILFindLastID"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_shell32_l1_2_1_Shell_GetCachedImageIndexW"}

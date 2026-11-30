@@ -22,7 +22,7 @@
 {"/rva":2001440,"/size":0,"/vaddr":6444452384,"@id":"??_C@_0BK@GIEGNAHA@SspiDecryptAuthIdentityEx?$AA@"}
 {"/rva":1945216,"/size":0,"/vaddr":6444396160,"@id":"??_C@_0BK@LJJKDBBE@PeerCollabUnregisterEvent?$AA@"}
 {"/rva":1970872,"/size":0,"/vaddr":6444421816,"@id":"??_C@_0BK@ODKHNEKB@CStdStubBuffer_Disconnect?$AA@"}
-{"/rva":1704152,"/size":0,"/vaddr":6444155096,"@id":"??_C@_0BL@DPMHKNHB@UMgrQueryUserTokenFromName?$AA@"}
+{"/rva":1704448,"/size":0,"/vaddr":6444155392,"@id":"??_C@_0BL@DPMHKNHB@UMgrQueryUserTokenFromName?$AA@"}
 {"/rva":2093352,"/size":0,"/vaddr":6444544296,"@id":"??_C@_0BL@KEDMFEK@CredReadDomainCredentialsW?$AA@"}
 {"/rva":1855056,"/size":0,"/vaddr":6444306000,"@id":"??_C@_0BL@MFJDEEAP@FindNextStorageTypeExAsync?$AA@"}
 {"/rva":1596320,"/size":0,"/vaddr":6444047264,"@id":"??_C@_0BL@PAENHKFO@PsmSetApplicationPriority2?$AA@"}
@@ -102,7 +102,7 @@
 {"/rva":822960,"/size":400,"/vaddr":6443273904,"@id":"RemapPredefinedHandleInternal"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"RemoveInboxInstalledStatusOfPackageForUser"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"RouterLogDeregisterW"}
-{"/rva":517488,"/size":0,"/vaddr":6442968432,"@id":"SHCreateReadOnlySharedMemoryStream"}
+{"/rva":517472,"/size":0,"/vaddr":6442968416,"@id":"SHCreateReadOnlySharedMemoryStream"}
 {"/rva":963824,"/size":0,"/vaddr":6443414768,"@id":"SHMessageBoxCheckExW"}
 {"/procedure_size":4,"/rva":515984,"/size":4,"/vaddr":6442966928,"@id":"SQLDriverConnectW"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SamIUpdateLogonStatistics"}
@@ -153,7 +153,7 @@
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"api_ms_win_service_private_l1_1_0_I_ScValidatePnPService"}
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"api_ms_win_service_private_l1_1_1_WaitServiceState"}
 {"/rva":1192576,"/size":0,"/vaddr":6443643520,"@id":"c_OmapEntries_ext_ms_win_ntuser_private_l1_3_0"}
-{"/rva":991280,"/size":0,"/vaddr":6443442224,"@id":"c_PmapEntries_api_ms_win_core_com_l1_1_1"}
+{"/rva":991296,"/size":0,"/vaddr":6443442240,"@id":"c_PmapEntries_api_ms_win_core_com_l1_1_1"}
 {"/rva":1085328,"/size":0,"/vaddr":6443536272,"@id":"c_PmapEntries_ext_ms_win_appmodel_daxcore_l1_1_0"}
 {"/rva":1229600,"/size":0,"/vaddr":6443680544,"@id":"c_PmapEntries_ext_ms_win_shell_comctl32_init_l1_1_0"}
 {"/rva":1243008,"/size":0,"/vaddr":6443693952,"@id":"c_PmapEntries_ext_ms_win_uiacore_l1_1_1"}

@@ -3,7 +3,7 @@
 {"/rva":2058816,"/size":0,"/vaddr":6444509760,"@id":"??_C@_08GEKFDOBP@SetFormW?$AA@"}
 {"/rva":1623904,"/size":0,"/vaddr":6444074848,"@id":"??_C@_0BA@CMAPCGNO@GetFileUndoText?$AA@"}
 {"/rva":1787248,"/size":0,"/vaddr":6444238192,"@id":"??_C@_0BA@DBHFMLPP@AcmEngineDelete?$AA@"}
-{"/rva":1703800,"/size":0,"/vaddr":6444154744,"@id":"??_C@_0BA@MFODBBDN@UMgrLaunchShell?$AA@"}
+{"/rva":1704096,"/size":0,"/vaddr":6444155040,"@id":"??_C@_0BA@MFODBBDN@UMgrLaunchShell?$AA@"}
 {"/rva":1702384,"/size":0,"/vaddr":6444153328,"@id":"??_C@_0BB@BDIGOCN@SensorGetAccData?$AA@"}
 {"/rva":1625760,"/size":0,"/vaddr":6444076704,"@id":"??_C@_0BB@DKCEIPGI@SHResolveLibrary?$AA@"}
 {"/rva":1973240,"/size":0,"/vaddr":6444424184,"@id":"??_C@_0BB@EODBNFOF@NetGroupSetUsers?$AA@"}
@@ -99,7 +99,7 @@
 {"/rva":375920,"/size":352,"/vaddr":6442826864,"@id":"FindModule"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"FormatPoomIdToString"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"FwRegCreateKey"}
-{"/procedure_size":10,"/rva":517520,"/size":10,"/vaddr":6442968464,"@id":"GUIDFromStringW"}
+{"/procedure_size":10,"/rva":517504,"/size":10,"/vaddr":6442968448,"@id":"GUIDFromStringW"}
 {"/procedure_size":6,"/rva":516032,"/size":6,"/vaddr":6442966976,"@id":"GdipGetMatrixElements"}
 {"/procedure_size":6,"/rva":516032,"/size":6,"/vaddr":6442966976,"@id":"GdipSetStringFormatLineAlign"}
 {"/procedure_size":20,"/rva":965024,"/size":20,"/vaddr":6443415968,"@id":"GdiplusStartup"}
@@ -118,9 +118,9 @@
 {"/procedure_size":6,"/rva":515840,"/size":6,"/vaddr":6442966784,"@id":"JetGetInstanceMiscInfo"}
 {"/procedure_size":6,"/rva":515840,"/size":6,"/vaddr":6442966784,"@id":"JetGetSystemParameterW"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"LoadUrlCacheContent"}
-{"/rva":1171097,"/size":0,"/vaddr":6443622041,"@id":"MRMFILE_MAP_VALUE_LOCATOR_DATA_ITEM"}
+{"/rva":1171133,"/size":0,"/vaddr":6443622077,"@id":"MRMFILE_MAP_VALUE_LOCATOR_DATA_ITEM"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"OleSetClipboard"}
-{"/procedure_size":15,"/rva":517472,"/size":15,"/vaddr":6442968416,"@id":"PSCreatePropertyChangeArray"}
+{"/procedure_size":15,"/rva":517456,"/size":15,"/vaddr":6442968400,"@id":"PSCreatePropertyChangeArray"}
 {"/rva":314640,"/size":16,"/vaddr":6442765584,"@id":"PathIsRootW#1"}
 {"/rva":523412,"/size":60,"/vaddr":6442974356,"@id":"PerfpFindCounter"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PhoneAPIInitialize"}

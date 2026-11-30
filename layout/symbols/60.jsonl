@@ -16,7 +16,7 @@
 {"/rva":1673384,"/size":0,"/vaddr":6444124328,"@id":"??_C@_0BD@LNPFICCO@SelectClipPathImpl?$AA@"}
 {"/rva":1858456,"/size":0,"/vaddr":6444309400,"@id":"??_C@_0BD@MKNCMPKJ@FWClosePolicyStore?$AA@"}
 {"/rva":1791032,"/size":0,"/vaddr":6444241976,"@id":"??_C@_0BD@NGHMNEAA@ApphelpCheckRunApp?$AA@"}
-{"/rva":1612376,"/size":0,"/vaddr":6444063320,"@id":"??_C@_0BD@OCJHEOKA@waveOutGetDevCapsA?$AA@"}
+{"/rva":1612744,"/size":0,"/vaddr":6444063688,"@id":"??_C@_0BD@OCJHEOKA@waveOutGetDevCapsA?$AA@"}
 {"/rva":1844000,"/size":0,"/vaddr":6444294944,"@id":"??_C@_0BE@BEPGJDMM@glGetAttribLocation?$AA@"}
 {"/rva":1913960,"/size":0,"/vaddr":6444364904,"@id":"??_C@_0BE@CDIIIBMH@TF_CreateLangBarMgr?$AA@"}
 {"/rva":1843848,"/size":0,"/vaddr":6444294792,"@id":"??_C@_0BE@DHGHAJFL@glGetProgramInfoLog?$AA@"}
@@ -176,7 +176,7 @@
 {"/rva":1082656,"/size":0,"/vaddr":6443533600,"@id":"c_Pmap_ext_ms_win_advapi32_eventlog_l1_1_1"}
 {"/rva":1094096,"/size":0,"/vaddr":6443545040,"@id":"c_Pmap_ext_ms_win_biometrics_winbio_l1_3_0"}
 {"/rva":1110272,"/size":0,"/vaddr":6443561216,"@id":"c_Pmap_ext_ms_win_deployment_productenumerator_l1_1_0"}
-{"/rva":1239008,"/size":0,"/vaddr":6443689952,"@id":"c_Pmap_ext_ms_win_shell_shlwapi_l1_2_0"}
+{"/rva":1238288,"/size":0,"/vaddr":6443689232,"@id":"c_Pmap_ext_ms_win_shell_shlwapi_l1_2_0"}
 {"/rva":1290400,"/size":0,"/vaddr":6443741344,"@id":"c_Pmap_wer"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_advapi32_registry_l1_1_1_BaseRegGetVersion"}
 {"/rva":546752,"/size":0,"/vaddr":6442997696,"@id":"ext_ms_win_appmodel_deployment_l1_1_0_WPSetEABitsForPackage"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":962912,"/size":32,"@id":"?ControlTraceWDLOAD@@YAK_KPEBGPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306592,"/size":112,"@id":"?FindSchemeW@@YAPEBGPEBGPEAKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17184,"/size":524,"@id":"?GetPublisherRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517536,"/size":10,"@id":"?ReleaseEnterprisePolicyValue@@YAJPEAPEAUEnterprisePolicyValue@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517520,"/size":10,"@id":"?ReleaseEnterprisePolicyValue@@YAJPEAPEAUEnterprisePolicyValue@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413872,"/size":64,"@id":"EqualSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388768,"/size":112,"@id":"FindActCtxSectionGuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":932608,"/size":256,"@id":"GetCommProperties"}

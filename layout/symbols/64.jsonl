@@ -67,7 +67,7 @@
 {"/rva":2004016,"/size":0,"/vaddr":6444454960,"@id":"??_C@_0L@ECMEEOEB@lineGetIDA?$AA@"}
 {"/rva":1995328,"/size":0,"/vaddr":6444446272,"@id":"??_C@_0M@EFCDJKGA@PathIsRootW?$AA@"}
 {"/rva":2059960,"/size":0,"/vaddr":6444510904,"@id":"??_C@_0M@FDPAFKL@AddPrinterW?$AA@"}
-{"/rva":1612864,"/size":0,"/vaddr":6444063808,"@id":"??_C@_0M@JAFFEICM@midiInGetID?$AA@"}
+{"/rva":1611896,"/size":0,"/vaddr":6444062840,"@id":"??_C@_0M@JAFFEICM@midiInGetID?$AA@"}
 {"/rva":1745664,"/size":0,"/vaddr":6444196608,"@id":"??_C@_0N@BBCKHBCL@iphlpapi?4dll?$AA@"}
 {"/rva":1712600,"/size":0,"/vaddr":6444163544,"@id":"??_C@_0N@NGBMECIP@DAD_DragMove?$AA@"}
 {"/rva":1715392,"/size":0,"/vaddr":6444166336,"@id":"??_C@_0O@OFIGPIGO@WerStoreClose?$AA@"}
@@ -140,7 +140,7 @@
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"Shim_CoCreateInstance"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SpcGetCertFromKey"}
 {"/procedure_size":348,"/rva":18740,"/size":348,"/vaddr":6442469684,"@id":"StateEnumerator<AtomSettingsItemFetcher>::EnumerateNextItem"}
-{"/rva":517424,"/size":0,"/vaddr":6442968368,"@id":"StrRetToBSTR"}
+{"/rva":517632,"/size":0,"/vaddr":6442968576,"@id":"StrRetToBSTR"}
 {"/procedure_size":113,"/rva":764948,"/size":113,"/vaddr":6443215892,"@id":"StringCopyWorkerW#3"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"UnregisterCurrentWindowChangeListener"}
 {"/rva":970016,"/size":0,"/vaddr":6443420960,"@id":"VE_CreateApplicationInformation"}
@@ -168,7 +168,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_multipleproviderrouter_l1_1_0_ShowReconnectDialog"}
 {"/rva":546848,"/size":0,"/vaddr":6442997792,"@id":"api_ms_win_core_psm_plm_l1_1_1_PsmQueryMaxMemoryUsage"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"api_ms_win_coreui_secruntime_l1_1_0_OpenThreadForQuery"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredEnumerateW"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredEnumerateW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTPollDisplayChildren"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"api_ms_win_gaming_tcui_l1_1_2_ShowPlayerPickerUIForUser"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"api_ms_win_gaming_tcui_l1_1_3_CheckGamingPrivilegeSilently"}

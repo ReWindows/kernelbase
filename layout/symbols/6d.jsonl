@@ -93,7 +93,7 @@
 {"/procedure_size":15,"/rva":965104,"/size":15,"/vaddr":6443416048,"@id":"CoCreateUserBroker"}
 {"/procedure_size":281,"/rva":325116,"/size":281,"/vaddr":6442776060,"@id":"Common::Base64Encoding::GetChars"}
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"CreateStdAccessibleProxyW"}
-{"/procedure_size":10,"/rva":517584,"/size":10,"/vaddr":6442968528,"@id":"CreateXmlWriter"}
+{"/procedure_size":10,"/rva":517568,"/size":10,"/vaddr":6442968512,"@id":"CreateXmlWriter"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CredUnmarshalCredentialA"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"DriverStoreRunDllW"}
 {"/procedure_size":12,"/rva":494256,"/size":12,"/vaddr":6442945200,"@id":"FwAppContainerChangeFree"}
@@ -146,7 +146,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_3_GetConsoleWindow"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_localization_ansi_l1_1_0_GetNumberFormatA"}
 {"/rva":546848,"/size":0,"/vaddr":6442997792,"@id":"api_ms_win_core_psm_plm_l1_2_0_PsmQueryApplicationProperties"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l3_1_0_SetEntriesInAclW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_advapi32_l3_1_0_SetEntriesInAclW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_LocalLock"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"api_ms_win_downlevel_ole32_l1_1_0_CoGetMarshalSizeMax"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTSharedPrimaryLockNotification"}

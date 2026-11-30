@@ -42,7 +42,7 @@
 {"/rva":1592896,"/size":0,"/vaddr":6444043840,"@id":"??_C@_0BL@NPHAJMON@RemoveDirectoryTransactedW?$AA@"}
 {"/rva":1679696,"/size":0,"/vaddr":6444130640,"@id":"??_C@_0BM@LNANPNJB@TermsrvGetWindowsDirectoryW?$AA@"}
 {"/rva":1795504,"/size":0,"/vaddr":6444246448,"@id":"??_C@_0BO@GLGAAFLM@AuthzInitializeContextFromSid?$AA@"}
-{"/rva":1703768,"/size":0,"/vaddr":6444154712,"@id":"??_C@_0BO@LBPIGJKO@UMgrIsAllowedToActivateAsUser?$AA@"}
+{"/rva":1704064,"/size":0,"/vaddr":6444155008,"@id":"??_C@_0BO@LBPIGJKO@UMgrIsAllowedToActivateAsUser?$AA@"}
 {"/rva":1617808,"/size":0,"/vaddr":6444068752,"@id":"??_C@_0BP@CHEAKNPE@SetSecurityDescriptorRMControl?$AA@"}
 {"/rva":1965560,"/size":0,"/vaddr":6444416504,"@id":"??_C@_0BP@DAIOGMKA@HamStartExtendedExecutionAsync?$AA@"}
 {"/rva":1679536,"/size":0,"/vaddr":6444130480,"@id":"??_C@_0BP@PFANFLBE@TermsrvConvertSysRootToUserDir?$AA@"}
@@ -87,7 +87,7 @@
 {"/rva":488160,"/size":48,"/vaddr":6442939104,"@id":"BaseDllFreeResourceId"}
 {"/procedure_size":25,"/rva":967168,"/size":25,"/vaddr":6443418112,"@id":"BluetoothAddressToString"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CertAddEncodedCertificateToStore"}
-{"/procedure_size":10,"/rva":517536,"/size":10,"/vaddr":6442968480,"@id":"CoGetContextToken"}
+{"/procedure_size":10,"/rva":517520,"/size":10,"/vaddr":6442968464,"@id":"CoGetContextToken"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"CoLockObjectExternal"}
 {"/procedure_size":140,"/rva":321904,"/size":140,"/vaddr":6442772848,"@id":"Common::StringBufferBuilder::SetLength"}
 {"/rva":507424,"/size":128,"/vaddr":6442958368,"@id":"CouldMultiUserAppsBehaviorBePossibleForPackage"}

@@ -112,7 +112,7 @@
 {"/rva":500624,"/size":96,"/vaddr":6442951568,"@id":"CheckRemoteDebuggerPresent"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"CoInternetIsExtensionsOff"}
 {"/procedure_size":259,"/rva":323528,"/size":259,"/vaddr":6442774472,"@id":"Common::GetPackageSignatureOriginFromRegistry"}
-{"/rva":517488,"/size":0,"/vaddr":6442968432,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_UseImplicitFlagsAndPackage"}
+{"/rva":517472,"/size":0,"/vaddr":6442968416,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_UseImplicitFlagsAndPackage"}
 {"/rva":963824,"/size":0,"/vaddr":6443414768,"@id":"DUIDrawShadowText"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"DnsQueryConfig"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"EdpDplUserUnlockComplete"}
@@ -167,7 +167,7 @@
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"api_ms_win_core_com_private_l1_1_1_InternalIrotRegister"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_marshal_l1_1_0_CLIPFORMAT_UserUnmarshal64"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_shlwapi_obsolete_l1_1_0_StrStrA"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_RegisterServiceCtrlHandlerExW"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_RegisterServiceCtrlHandlerExW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_RegisterWaitForSingleObject"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_SetConsoleTitleA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTOfferAllocations"}

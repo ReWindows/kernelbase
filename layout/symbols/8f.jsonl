@@ -86,7 +86,7 @@
 {"/rva":17184,"/size":0,"/vaddr":6442468128,"@id":"?GetPublisherRootPath@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z"}
 {"/rva":516144,"/size":0,"/vaddr":6442967088,"@id":"?KerbClientPackApReply@@YAJPEAUKERB_AP_REPLY@@PEAUKERB_ENCRYPTED_AP_REPLY@@PEAU_KERB_ENCRYPTION_KEY@@PEAPEAEPEAK@Z"}
 {"/rva":516736,"/size":0,"/vaddr":6442967680,"@id":"?NcaGetEvidenceCollectorResult@@YAKPEAXW4NCA_EVCOLLECTOR_@@KKPEAH@Z"}
-{"/rva":517536,"/size":0,"/vaddr":6442968480,"@id":"?ReleaseEnterprisePolicyValue@@YAJPEAPEAUEnterprisePolicyValue@@@Z"}
+{"/rva":517520,"/size":0,"/vaddr":6442968464,"@id":"?ReleaseEnterprisePolicyValue@@YAJPEAPEAUEnterprisePolicyValue@@@Z"}
 {"/rva":516576,"/size":0,"/vaddr":6442967520,"@id":"?SamIRandomizeStoredPassword@@YAJPEAX@Z"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserUnmarshal64@@YAPEAEPEAKPEAEPEAPEAUHSTRING__@@@Z"}
 {"/rva":509712,"/size":0,"/vaddr":6442960656,"@id":"?sqlite3_win32_utf8_to_mbcs_v2@@YAPEADPEBDH@Z"}
@@ -94,7 +94,7 @@
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"BrCreateBrokeredEvent2"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"ConnectToConnectionPoint"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"CoreUnregisterApplicationService"}
-{"/procedure_size":15,"/rva":517472,"/size":15,"/vaddr":6442968416,"@id":"CreateXmlReaderInputWithEncodingCodePage"}
+{"/procedure_size":15,"/rva":517456,"/size":15,"/vaddr":6442968400,"@id":"CreateXmlReaderInputWithEncodingCodePage"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"DefWindowProcA"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"DriverStoreConfigureW"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"DsListInfoForServerW"}
@@ -133,7 +133,7 @@
 {"/rva":515824,"/size":0,"/vaddr":6442966768,"@id":"RtwqAllocateWorkQueue"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"SCardEstablishContext"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"SHCopyKeyW"}
-{"/procedure_size":15,"/rva":517504,"/size":15,"/vaddr":6442968448,"@id":"SHGetViewStatePropertyBag"}
+{"/procedure_size":15,"/rva":517488,"/size":15,"/vaddr":6442968432,"@id":"SHGetViewStatePropertyBag"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SHSetFolderPathW"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SLUnregisterPlugin"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SamEnumerateUsersInDomain2"}
@@ -176,7 +176,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTSignalSynchronizationObjectFromCpu"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTUnlock"}
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"api_ms_win_net_isolation_l1_1_0_NetworkIsolationUnregisterForAppContainerChanges"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_shcore_registry_l1_1_1_SHRegGetValueA"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_shcore_registry_l1_1_1_SHRegGetValueA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shcore_unicodeansi_l1_1_0_SHUnicodeToUnicode"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shell_shellfolders_l1_1_0_SHGetSpecialFolderPathW"}
 {"/rva":1014592,"/size":0,"/vaddr":6443465536,"@id":"c_PmapEntries_api_ms_win_core_shlwapi_legacy_l1_1_0"}
@@ -231,7 +231,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_comdlg32_l1_1_1_PageSetupDlgA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_IconCache_ExpandEnvAndSearchPath"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_ShouldInlineBlobsOnFindChanges"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_CreateDirectory"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_shell_settingsync_l1_1_2_SettingSync_CreateDirectory"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_SHWeakReleaseInterface"}
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"ext_ms_win_wwan_wwapi_l1_1_3_WwanGetDMConfigProfileList"}
 {"/rva":497040,"/size":0,"/vaddr":6442947984,"@id":"glBindFramebuffer"}

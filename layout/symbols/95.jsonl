@@ -90,7 +90,7 @@
 {"/rva":465280,"/size":528,"/vaddr":6442916224,"@id":"CreatePipe"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CredWriteW"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"CtfImeToAsciiEx"}
-{"/procedure_size":10,"/rva":517456,"/size":10,"/vaddr":6442968400,"@id":"D2D1CreateDevice"}
+{"/procedure_size":10,"/rva":517440,"/size":10,"/vaddr":6442968384,"@id":"D2D1CreateDevice"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"DSA_EnumCallback"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"DavFlushFile"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"DsCrackSpn2W"}
@@ -118,7 +118,7 @@
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"MprConfigInterfaceEnumEx"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"NetpProvFreeLdapLsaDomainInfo"}
 {"/rva":966080,"/size":0,"/vaddr":6443417024,"@id":"NgcUnpackPasswordChangeAuthBuffer"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"PSCreatePropertyStoreFromObject#1"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"PSCreatePropertyStoreFromObject#1"}
 {"/rva":497040,"/size":0,"/vaddr":6442947984,"@id":"PhysicalRectFromRelativeRectWithScales"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PreRegisterPackageImplementation"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"QOSSetFlow"}
@@ -127,9 +127,9 @@
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"RangeMapWrite"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"RegSetLicensePolicyID"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"SHCreatePropertyBagOnProfileSection"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"SHCreateShellItem"}
-{"/procedure_size":10,"/rva":517456,"/size":10,"/vaddr":6442968400,"@id":"SHCreateShellItemArrayFromShellItem"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"SHGetKnownFolderIDList"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"SHCreateShellItem"}
+{"/procedure_size":10,"/rva":517440,"/size":10,"/vaddr":6442968384,"@id":"SHCreateShellItemArrayFromShellItem"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"SHGetKnownFolderIDList"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"SHGetValueA"}
 {"/rva":483504,"/size":168,"/vaddr":6442934448,"@id":"SHRegCreateUSKeyW"}
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"SHSimulateDrop"}
@@ -162,7 +162,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_marshal_l1_1_0_HBRUSH_UserUnmarshal"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"api_ms_win_core_multipleproviderrouter_l1_1_0_DoProfileErrorDialog"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_privateprofile_l1_1_1_WritePrivateProfileStringW"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCopyKeyW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCopyKeyW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTDestroyOverlay"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTWaitForSynchronizationObject2"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTDestroyHwContext"}
@@ -175,7 +175,7 @@
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"api_ms_win_security_trustee_l1_1_2_GetAuditedPermissionsFromAclW"}
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"api_ms_win_service_private_l1_1_0_WaitServiceState"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"api_ms_win_shcore_comhelpers_l1_1_0_IUnknown_QueryService"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_shcore_registry_l1_1_1_SHEnumValueA"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_shcore_registry_l1_1_1_SHEnumValueA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_IUnknown_SetOwner"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHInvokeCommandWithFlagsAndSite"}
 {"/rva":1068896,"/size":0,"/vaddr":6443519840,"@id":"c_OmapEntries_api_ms_win_shcore_path_l1_1_0"}

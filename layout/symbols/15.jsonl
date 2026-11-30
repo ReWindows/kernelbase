@@ -117,8 +117,8 @@
 {"/rva":121728,"/size":96,"/vaddr":6442572672,"@id":"RegCreateKeyExA"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"RegEnumKeyW"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"RegLoadKeyW"}
-{"/rva":517456,"/size":0,"/vaddr":6442968400,"@id":"RegisterWindowMonitorChangeListener"}
-{"/procedure_size":32,"/rva":968144,"/size":32,"/vaddr":6443419088,"@id":"SHAnsiToUnicode"}
+{"/rva":517440,"/size":0,"/vaddr":6442968384,"@id":"RegisterWindowMonitorChangeListener"}
+{"/procedure_size":32,"/rva":968128,"/size":32,"/vaddr":6443419072,"@id":"SHAnsiToUnicode"}
 {"/rva":738272,"/size":32,"/vaddr":6443189216,"@id":"SHRegDeleteEmptyUSKeyW"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SafeMultiByteToWideChar"}
 {"/procedure_size":6,"/rva":517280,"/size":6,"/vaddr":6442968224,"@id":"SceWrapperImportSecurityProfile"}

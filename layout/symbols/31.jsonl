@@ -39,7 +39,7 @@
 {"/rva":1878392,"/size":0,"/vaddr":6444329336,"@id":"??_C@_0BL@NILKOHEA@GdipDisposeImageAttributes?$AA@"}
 {"/rva":1814440,"/size":0,"/vaddr":6444265384,"@id":"??_C@_0BM@DGIAFBHJ@CryptFreeOIDFunctionAddress?$AA@"}
 {"/rva":1713376,"/size":0,"/vaddr":6444164320,"@id":"??_C@_0BM@GKDMCFDG@SsCoreExtMiApplicationClose?$AA@"}
-{"/rva":1703592,"/size":0,"/vaddr":6444154536,"@id":"??_C@_0BM@HGCAKPBH@UMgrGetDefaultSignInAccount?$AA@"}
+{"/rva":1703888,"/size":0,"/vaddr":6444154832,"@id":"??_C@_0BM@HGCAKPBH@UMgrGetDefaultSignInAccount?$AA@"}
 {"/rva":1909720,"/size":0,"/vaddr":6444360664,"@id":"??_C@_0BN@ONMDCPFI@MprConfigDeleteRoutingDomain?$AA@"}
 {"/rva":2076224,"/size":0,"/vaddr":6444527168,"@id":"??_C@_0BP@LIMCPAJK@WFDSvcLowPrivConnectSessionInt?$AA@"}
 {"/rva":1683840,"/size":0,"/vaddr":6444134784,"@id":"??_C@_0BP@PKNCOJBD@DoBroadcastSystemMessageWorker?$AA@"}
@@ -108,7 +108,7 @@
 {"/procedure_size":3,"/rva":515648,"/size":3,"/vaddr":6442966592,"@id":"LsaICryptProtectData"}
 {"/procedure_size":13,"/rva":516560,"/size":13,"/vaddr":6442967504,"@id":"NetSetupGetObjectPropertyKeys"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"NetShareAdd"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"PSGetItemPropertyHandler"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"PSGetItemPropertyHandler"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"PSPropertyBag_WriteUnknown"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"PageSetupDlgW"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"PvkFreeCryptProv"}
@@ -116,7 +116,7 @@
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"RasGetProjectionInfoW"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"RegFlushKey#1"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"RegWinstationQuerySecurityConfig_Machine"}
-{"/rva":517456,"/size":0,"/vaddr":6442968400,"@id":"SHCreateMemoryStreamOnSharedBuffer"}
+{"/rva":517440,"/size":0,"/vaddr":6442968384,"@id":"SHCreateMemoryStreamOnSharedBuffer"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SHCreateNotConditionEx"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SHDefExtractIconA"}
 {"/procedure_size":3,"/rva":515648,"/size":3,"/vaddr":6442966592,"@id":"SampGetNT4UpgradeInProgress"}
@@ -165,7 +165,7 @@
 {"/rva":1295680,"/size":0,"/vaddr":6443746624,"@id":"c_Omap_edgeiso"}
 {"/rva":1052512,"/size":0,"/vaddr":6443503456,"@id":"c_PmapEntries_api_ms_win_rtcore_ntuser_winevent_l1_1_0"}
 {"/rva":999472,"/size":0,"/vaddr":6443450416,"@id":"c_Pmap_api_ms_win_core_firmware_l1_1_0"}
-{"/rva":1055328,"/size":0,"/vaddr":6443506272,"@id":"c_Pmap_api_ms_win_security_audit_l1_1_1"}
+{"/rva":1055568,"/size":0,"/vaddr":6443506512,"@id":"c_Pmap_api_ms_win_security_audit_l1_1_1"}
 {"/rva":1240800,"/size":0,"/vaddr":6443691744,"@id":"c_Pmap_ext_ms_win_shell32_shellfolders_l1_1_1"}
 {"/rva":1291984,"/size":0,"/vaddr":6443742928,"@id":"c_Pmap_sbservicetrigger"}
 {"/rva":1290544,"/size":0,"/vaddr":6443741488,"@id":"c_Pmap_w32topl"}

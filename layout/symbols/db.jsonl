@@ -82,13 +82,13 @@
 {"/rva":517712,"/size":0,"/vaddr":6442968656,"@id":"?GetZoneFromUrlPrivateForWebPlatform@@YAJPEAUIWebPlatformSecurityManager@@PEAUIUri@@PEAKKPEAPEAG2K2@Z"}
 {"/rva":515824,"/size":0,"/vaddr":6442966768,"@id":"?MFEnumLocalMFTRegistrations@@YAJPEAPEAX@Z"}
 {"/rva":497040,"/size":0,"/vaddr":6442947984,"@id":"?ObjectStublessClient3@@YAXXZ"}
-{"/rva":517584,"/size":0,"/vaddr":6442968528,"@id":"?ReadPolicy@@YAJW4UpdatePolicy@@PEAPEAUUpdatePolicyValue@@@Z"}
+{"/rva":517568,"/size":0,"/vaddr":6442968512,"@id":"?ReadPolicy@@YAJW4UpdatePolicy@@PEAPEAUUpdatePolicyValue@@@Z"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"AuthzInitializeRemoteAccessCheck"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"AuthzInitializeRemoteResourceManager"}
 {"/rva":1540936,"/size":0,"/vaddr":6443991880,"@id":"BaseUserProfileVariableName"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"BrIncQuota"}
 {"/procedure_size":25,"/rva":963312,"/size":25,"/vaddr":6443414256,"@id":"CfQueryProgress"}
-{"/procedure_size":10,"/rva":517584,"/size":10,"/vaddr":6442968528,"@id":"CoGetObjectContext"}
+{"/procedure_size":10,"/rva":517568,"/size":10,"/vaddr":6442968512,"@id":"CoGetObjectContext"}
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"CoInternetIsFeatureEnabledInternal"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"CommDlgExtendedError"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CountClipboardFormats"}
@@ -122,7 +122,7 @@
 {"/procedure_size":242,"/rva":850204,"/size":242,"/vaddr":6443301148,"@id":"LogRuntimeDestroyPackageFamilyRegistryError"}
 {"/procedure_size":3,"/rva":515648,"/size":3,"/vaddr":6442966592,"@id":"LsaINoMoreWin2KDomain"}
 {"/rva":515824,"/size":0,"/vaddr":6442966768,"@id":"MFCalculateBitmapImageSize"}
-{"/rva":517456,"/size":0,"/vaddr":6442968400,"@id":"PSPropertyBag_ReadStream"}
+{"/rva":517440,"/size":0,"/vaddr":6442968384,"@id":"PSPropertyBag_ReadStream"}
 {"/procedure_size":19,"/rva":966896,"/size":19,"/vaddr":6443417840,"@id":"PSStrFormatKBSizeW"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PSUnregisterPropertySchema"}
 {"/rva":820144,"/size":176,"/vaddr":6443271088,"@id":"PathSearchAndQualifyA"}

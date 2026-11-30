@@ -209,7 +209,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_rtcore_ntuser_clipboard_l1_1_0_RegisterClipboardFormatW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_1_GetWindowBand"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_1_GetFileSecurityW"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_shcore_registry_l1_1_0_SHQueryValueExW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_shcore_registry_l1_1_0_SHQueryValueExW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_storage_exports_internal_l1_1_0_GetRegDataDrivenCommand"}
 {"/rva":1297376,"/size":0,"/vaddr":6443748320,"@id":"c_Omap_cabinet"}
 {"/rva":1214096,"/size":0,"/vaddr":6443665040,"@id":"c_PmapEntries_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0"}

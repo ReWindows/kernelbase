@@ -14,7 +14,7 @@
 {"/rva":2021472,"/size":0,"/vaddr":6444472416,"@id":"??_C@_0BF@FCDNOPBA@EnumDisplaySettingsA?$AA@"}
 {"/rva":1939536,"/size":0,"/vaddr":6444390480,"@id":"??_C@_0BF@GNEKJPCK@CoResumeClassObjects?$AA@"}
 {"/rva":1620600,"/size":0,"/vaddr":6444071544,"@id":"??_C@_0BF@HMGGKKOA@IUnknown_QueryStatus?$AA@"}
-{"/rva":1703720,"/size":0,"/vaddr":6444154664,"@id":"??_C@_0BF@LACELGGL@UMgrInformUserLogoff?$AA@"}
+{"/rva":1704016,"/size":0,"/vaddr":6444154960,"@id":"??_C@_0BF@LACELGGL@UMgrInformUserLogoff?$AA@"}
 {"/rva":1845272,"/size":0,"/vaddr":6444296216,"@id":"??_C@_0BF@OCKEEBNM@eglCreateDeviceANGLE?$AA@"}
 {"/rva":1642072,"/size":0,"/vaddr":6444093016,"@id":"??_C@_0BG@FGOPDPHL@BluetoothRemoveDevice?$AA@"}
 {"/rva":1906744,"/size":0,"/vaddr":6444357688,"@id":"??_C@_0BG@IHIPBPAP@MFAllocateWorkQueueEx?$AA@"}
@@ -130,7 +130,7 @@
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"OlObjectTypeFromOLITEMID"}
 {"/rva":516736,"/size":0,"/vaddr":6442967680,"@id":"OptimizedReverseNumberCompare"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"PSPropertyBag_WriteRECTL"}
-{"/procedure_size":11,"/rva":968064,"/size":11,"/vaddr":6443419008,"@id":"PathCombineW"}
+{"/procedure_size":11,"/rva":968048,"/size":11,"/vaddr":6443418992,"@id":"PathCombineW"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PeerGraphSetProperties"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PeerGroupOpen"}
 {"/rva":900952,"/size":312,"/vaddr":6443351896,"@id":"PerfpEndQuery"}
@@ -174,7 +174,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_private_l1_1_2_CheckElevationEnabled"}
 {"/rva":546848,"/size":0,"/vaddr":6442997792,"@id":"api_ms_win_core_psm_rtimer_l1_1_1_PsmTimerRemainingResourceTimeGet"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"api_ms_win_core_winrt_error_l1_1_0_SetRestrictedErrorInfo"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_StartServiceA"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_StartServiceA"}
 {"/rva":547248,"/size":0,"/vaddr":6442998192,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoInitializeSecurity"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_SetWindowLongPtrA"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"api_ms_win_security_activedirectoryclient_l1_1_0_DsFreeDomainControllerInfoW"}

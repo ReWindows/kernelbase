@@ -6,7 +6,7 @@
 {"/rva":2083912,"/size":0,"/vaddr":6444534856,"@id":"??_C@_0BA@OFEJKLKB@WTSSendMessageA?$AA@"}
 {"/rva":1918136,"/size":0,"/vaddr":6444369080,"@id":"??_C@_0BB@CCADGKFA@SslEnumEccCurves?$AA@"}
 {"/rva":1816568,"/size":0,"/vaddr":6444267512,"@id":"??_C@_0BB@LADGCGAK@CertControlStore?$AA@"}
-{"/rva":1612328,"/size":0,"/vaddr":6444063272,"@id":"??_C@_0BC@EDOENPAJ@waveInGetPosition?$AA@"}
+{"/rva":1612696,"/size":0,"/vaddr":6444063640,"@id":"??_C@_0BC@EDOENPAJ@waveInGetPosition?$AA@"}
 {"/rva":1991520,"/size":0,"/vaddr":6444442464,"@id":"??_C@_0BD@BPHLHBNF@SHGetStockIconInfo?$AA@"}
 {"/rva":1658856,"/size":0,"/vaddr":6444109800,"@id":"??_C@_0BD@DOKONDMO@DwmGetDirtyRgnImpl?$AA@"}
 {"/rva":1940016,"/size":0,"/vaddr":6444390960,"@id":"??_C@_0BD@JMADCKGP@CoGetObjectContext?$AA@"}
@@ -29,7 +29,7 @@
 {"/rva":1944168,"/size":0,"/vaddr":6444395112,"@id":"??_C@_0BH@OHCGHDLF@PeerGroupSearchRecords?$AA@"}
 {"/rva":1890128,"/size":0,"/vaddr":6444341072,"@id":"??_C@_0BI@KECNJDDE@NetpSetLsaPrimaryDomain?$AA@"}
 {"/rva":1976904,"/size":0,"/vaddr":6444427848,"@id":"??_C@_0BJ@CGCKOJCN@SampPositionOfHighestBit?$AA@"}
-{"/rva":1608712,"/size":0,"/vaddr":6444059656,"@id":"??_C@_0BJ@NHJIIFGM@D3DKMTDestroyAllocation2?$AA@"}
+{"/rva":1607592,"/size":0,"/vaddr":6444058536,"@id":"??_C@_0BJ@NHJIIFGM@D3DKMTDestroyAllocation2?$AA@"}
 {"/rva":2038784,"/size":0,"/vaddr":6444489728,"@id":"??_C@_0BJ@OJKAJEBJ@WsGetServiceHostProperty?$AA@"}
 {"/rva":1985128,"/size":0,"/vaddr":6444436072,"@id":"??_C@_0BK@MIFBLOOH@LsaEnumerateLogonSessions?$AA@"}
 {"/rva":1594552,"/size":0,"/vaddr":6444045496,"@id":"??_C@_0BK@OFJMJMM@GetPrivateProfileSectionW?$AA@"}
@@ -107,7 +107,7 @@
 {"/procedure_size":27,"/rva":967232,"/size":27,"/vaddr":6443418176,"@id":"Ndr64AsyncServerCall64"}
 {"/rva":966080,"/size":0,"/vaddr":6443417024,"@id":"NgcGetPregenKeyState"}
 {"/procedure_size":6,"/rva":516848,"/size":6,"/vaddr":6442967792,"@id":"OleUIPasteSpecialW"}
-{"/procedure_size":10,"/rva":517584,"/size":10,"/vaddr":6442968528,"@id":"PSCreateMemoryPropertyStoreMarshalByValue"}
+{"/procedure_size":10,"/rva":517568,"/size":10,"/vaddr":6442968512,"@id":"PSCreateMemoryPropertyStoreMarshalByValue"}
 {"/rva":516736,"/size":0,"/vaddr":6442967680,"@id":"PdhRemoveCounter"}
 {"/rva":2122872,"/size":0,"/vaddr":6444573816,"@id":"ProviderUnregisterFail"}
 {"/rva":963824,"/size":0,"/vaddr":6443414768,"@id":"SHExpandEnvironmentStringsForUserW"}
@@ -144,7 +144,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_shlwapi_legacy_l1_1_0_IsCharDigitW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_shlwapi_legacy_l1_1_0_PathIsRelativeA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_deprecated_apis_legacy_l1_1_0_GetStringTypeExA"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredMarshalCredentialA"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredMarshalCredentialA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_GetProfileStringA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTGetSharedPrimaryHandle"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"api_ms_win_gaming_tcui_l1_1_3_ShowPlayerPickerUIForUser"}

@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":525692,"/size":52,"@id":"McGenEventUnregister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":811888,"/size":176,"@id":"PathIsLFNFileSpecW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499424,"/size":32,"@id":"PsmIsDynamicKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":967872,"/size":30,"@id":"SHGetSetSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967856,"/size":30,"@id":"SHGetSetSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390336,"/size":208,"@id":"SetThreadLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543735,"/size":12,"@id":"__imp_load_QuirkIsEnabledForProcessWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547984,"/size":32,"@id":"ext_ms_win_storage_iscsidsc_l1_1_0_GetIScsiInitiatorNodeNameW"}

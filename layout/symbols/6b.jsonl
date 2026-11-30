@@ -42,7 +42,7 @@
 {"/rva":1917984,"/size":0,"/vaddr":6444368928,"@id":"??_C@_0BI@JBKIDFOP@SslGeneratePreMasterKey?$AA@"}
 {"/rva":1829992,"/size":0,"/vaddr":6444280936,"@id":"??_C@_0BI@LIFAFCCF@Dhcpv6AcquireParameters?$AA@"}
 {"/rva":1986792,"/size":0,"/vaddr":6444437736,"@id":"??_C@_0BI@NEIMMCNB@SetupOpenAppendInfFileW?$AA@"}
-{"/rva":1704432,"/size":0,"/vaddr":6444155376,"@id":"??_C@_0BI@NJFEOHMP@UMgrDisconnectLocalUser?$AA@"}
+{"/rva":1703720,"/size":0,"/vaddr":6444154664,"@id":"??_C@_0BI@NJFEOHMP@UMgrDisconnectLocalUser?$AA@"}
 {"/rva":2067168,"/size":0,"/vaddr":6444518112,"@id":"??_C@_0BJ@JJLNAINM@WinStationShutdownSystem?$AA@"}
 {"/rva":2095224,"/size":0,"/vaddr":6444546168,"@id":"??_C@_0BJ@PAJCAC@AuditLookupCategoryNameW?$AA@"}
 {"/rva":1808912,"/size":0,"/vaddr":6444259856,"@id":"??_C@_0BJ@PFEICLA@ComPlusPartitionsEnabled?$AA@"}
@@ -92,7 +92,7 @@
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"CreateEnvBlock"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"CreateIpNetEntry2"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CreatePalette"}
-{"/rva":517472,"/size":0,"/vaddr":6442968416,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle"}
+{"/rva":517456,"/size":0,"/vaddr":6442968400,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CreateWindowExA"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CryptImportPublicKeyInfoEx"}
 {"/procedure_size":4,"/rva":515984,"/size":4,"/vaddr":6442966928,"@id":"DPA_InsertPtr"}
@@ -127,7 +127,7 @@
 {"/rva":515824,"/size":0,"/vaddr":6442966768,"@id":"MFCreateMuxStreamSample"}
 {"/rva":509712,"/size":0,"/vaddr":6442960656,"@id":"MFGetSystemTime"}
 {"/rva":515824,"/size":0,"/vaddr":6442966768,"@id":"MFIsLocallyRegisteredSchemeHandler"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"MkParseDisplayName"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"MkParseDisplayName"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"MprAdminAddRoutingDomain"}
 {"/rva":426400,"/size":112,"/vaddr":6442877344,"@id":"OpenStateExplicitForUserSidString"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PeerCollabInviteEndpoint"}
@@ -175,7 +175,7 @@
 {"/rva":546848,"/size":0,"/vaddr":6442997792,"@id":"api_ms_win_core_psm_plm_l1_1_2_PsmQueryApplicationProperties2"}
 {"/rva":546960,"/size":0,"/vaddr":6442997904,"@id":"api_ms_win_core_psm_tc_l1_1_1_PsmGetSessionInfo"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"api_ms_win_core_shlwapi_legacy_l1_1_0_PathRemoveExtensionA"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_QueryServiceStatusEx"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_QueryServiceStatusEx"}
 {"/rva":547248,"/size":0,"/vaddr":6442998192,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoGetStandardMarshal"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_IUnknown_GetSite"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTCreateAllocation"}
@@ -232,7 +232,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_printer_winspool_l1_1_4_AbortPrinter"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"ext_ms_win_profile_userenv_l1_1_1_CreateDirectoryJunctionsForSystemWorker"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"ext_ms_win_profile_userenv_l1_1_1_RsopFileAccessCheckWorker"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardTransmit"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardTransmit"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"ext_ms_win_session_usermgr_l1_2_0_UMgrGetImpersonationTokenForContext"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_browsersettingsync_l1_1_0_FindFirstIEHistoryUrlCacheEntryA"}
 {"/rva":546752,"/size":0,"/vaddr":6442997696,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SetPlaceholderReparsePointAttribute"}

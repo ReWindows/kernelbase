@@ -1,5 +1,5 @@
 {"/rva":1773480,"/size":0,"/vaddr":6444224424,"@id":"??_C@_07GDBIHLLK@bcd?4dll?$AA@"}
-{"/rva":1591696,"/size":0,"/vaddr":6444042640,"@id":"??_C@_08JHCHADLJ@OpenFile?$AA@"}
+{"/rva":1590832,"/size":0,"/vaddr":6444041776,"@id":"??_C@_08JHCHADLJ@OpenFile?$AA@"}
 {"/rva":1693776,"/size":0,"/vaddr":6444144720,"@id":"??_C@_08MDDFMIOG@SQLFetch?$AA@"}
 {"/rva":1860712,"/size":0,"/vaddr":6444311656,"@id":"??_C@_09MAGKHBNE@FwWcsICmp?$AA@"}
 {"/rva":1837240,"/size":0,"/vaddr":6444288184,"@id":"??_C@_0BA@EEPMIPAA@StopMessagePump?$AA@"}
@@ -129,7 +129,7 @@
 {"/rva":515824,"/size":0,"/vaddr":6442966768,"@id":"MFGetStrideForBitmapInfoHeader"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"NCryptFinalizeKey"}
 {"/procedure_size":13,"/rva":516560,"/size":13,"/vaddr":6442967504,"@id":"NetSetupDeleteObject"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"PSCreateAdapterFromObject"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"PSCreateAdapterFromObject"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"PatBlt"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PolicyManager_GetAboveLockPolicy_AllowActionCenterNotifications"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"ProxyHelperProviderSetProxyConfiguration"}
@@ -137,7 +137,7 @@
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"RegOpenKeyW"}
 {"/procedure_size":6,"/rva":516976,"/size":6,"/vaddr":6442967920,"@id":"RpcSmDestroyClientContext"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"SCardConnectA"}
-{"/procedure_size":15,"/rva":517504,"/size":15,"/vaddr":6442968448,"@id":"SHBindToFolderIDListParentEx"}
+{"/procedure_size":15,"/rva":517488,"/size":15,"/vaddr":6442968432,"@id":"SHBindToFolderIDListParentEx"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"SendMessageCallbackW"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SetPropertyInteractionContext"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"SetQueryNetSessionCount"}

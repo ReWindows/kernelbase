@@ -136,8 +136,8 @@
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"RegisterWindowMessageA"}
 {"/rva":540568,"/size":6,"/vaddr":6442991512,"@id":"RtlCaptureContext"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"SCardListReadersWithDeviceInstanceIdW"}
-{"/procedure_size":15,"/rva":517504,"/size":15,"/vaddr":6442968448,"@id":"SHCreateShellItemArray"}
-{"/rva":968000,"/size":0,"/vaddr":6443418944,"@id":"SHGlobalCounterDecrement"}
+{"/procedure_size":15,"/rva":517488,"/size":15,"/vaddr":6442968432,"@id":"SHCreateShellItemArray"}
+{"/rva":967984,"/size":0,"/vaddr":6443418928,"@id":"SHGlobalCounterDecrement"}
 {"/rva":385184,"/size":304,"/vaddr":6442836128,"@id":"SHRegGetUSValueW"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"SHRestricted"}
 {"/procedure_size":4,"/rva":515984,"/size":4,"/vaddr":6442966928,"@id":"SQLAllocConnect"}
@@ -183,7 +183,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_1_LoadLibraryA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_5_WaitForMultipleObjects"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_processtopology_obsolete_l1_1_0_SetThreadAffinityMask"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_NotifyServiceStatusChangeW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_NotifyServiceStatusChangeW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTDestroyOutputDupl"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTOpenAdapterFromLuid"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTDestroyOutputDupl"}

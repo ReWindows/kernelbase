@@ -144,7 +144,7 @@
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"StageUpdate"}
 {"/rva":732464,"/size":112,"/vaddr":6443183408,"@id":"StrCSpnA"}
 {"/rva":300672,"/size":96,"/vaddr":6442751616,"@id":"StrCmpNICW#1"}
-{"/procedure_size":10,"/rva":517584,"/size":10,"/vaddr":6442968528,"@id":"StreamFromStringW"}
+{"/procedure_size":10,"/rva":517568,"/size":10,"/vaddr":6442968512,"@id":"StreamFromStringW"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"SymGetModuleInfoW64"}
 {"/rva":475712,"/size":48,"/vaddr":6442926656,"@id":"TrySubmitThreadpoolCallback"}
 {"/rva":515824,"/size":0,"/vaddr":6442966768,"@id":"UnregisterDeviceWithManagement"}

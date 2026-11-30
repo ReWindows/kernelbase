@@ -118,7 +118,7 @@
 {"/procedure_size":6,"/rva":516976,"/size":6,"/vaddr":6442967920,"@id":"RpcBindingSetOption"}
 {"/procedure_size":6,"/rva":516976,"/size":6,"/vaddr":6442967920,"@id":"RpcMgmtInqServerPrincNameA"}
 {"/rva":382896,"/size":144,"/vaddr":6442833840,"@id":"RtlStringCbCopyNW"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"SHCreateLocalServer"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"SHCreateLocalServer"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"SHGetPathFromIDListEx"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SeciAllocateAndSetIPAddress"}
 {"/procedure_size":22,"/rva":967136,"/size":22,"/vaddr":6443418080,"@id":"ServerLicensingGetAvailablePolicyIds"}

@@ -121,7 +121,7 @@
 {"/rva":808528,"/size":208,"/vaddr":6443259472,"@id":"SetConsoleScreenBufferInfoEx"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"SetInteractiveCtrlRotationAngle"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"SetMapMode"}
-{"/rva":517488,"/size":16,"/vaddr":6442968432,"@id":"SettingSync_GetAccountForCollectionPolicy"}
+{"/rva":517472,"/size":16,"/vaddr":6442968416,"@id":"SettingSync_GetAccountForCollectionPolicy"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"SpInfFindFirstLine"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"SqmStartUpload"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"StackWalk"}

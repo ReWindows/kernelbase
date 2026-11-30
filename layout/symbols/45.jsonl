@@ -11,7 +11,7 @@
 {"/rva":1992968,"/size":0,"/vaddr":6444443912,"@id":"??_C@_0BD@EJIHLEAI@SHCreateDataObject?$AA@"}
 {"/rva":1971616,"/size":0,"/vaddr":6444422560,"@id":"??_C@_0BD@FEEDPBCF@TraceDeregisterExA?$AA@"}
 {"/rva":1867800,"/size":0,"/vaddr":6444318744,"@id":"??_C@_0BD@JAHKBGKN@WfpRIOChannelClose?$AA@"}
-{"/rva":1717136,"/size":0,"/vaddr":6444168080,"@id":"??_C@_0BF@FIBDCFO@BrokeredReplaceFileW?$AA@"}
+{"/rva":1716960,"/size":0,"/vaddr":6444167904,"@id":"??_C@_0BF@FIBDCFO@BrokeredReplaceFileW?$AA@"}
 {"/rva":1948840,"/size":0,"/vaddr":6444399784,"@id":"??_C@_0BF@GMNCCPHA@PhoneAPIUninitialize?$AA@"}
 {"/rva":1665408,"/size":0,"/vaddr":6444116352,"@id":"??_C@_0BF@HCIGFBOC@NtGdiDdGetDriverInfo?$AA@"}
 {"/rva":2031344,"/size":0,"/vaddr":6444482288,"@id":"??_C@_0BF@HLMJDAPO@FreeTrafficSelectors?$AA@"}
@@ -70,7 +70,7 @@
 {"/rva":2012872,"/size":0,"/vaddr":6444463816,"@id":"??_C@_0M@MBINGILF@StageUpdate?$AA@"}
 {"/rva":1811384,"/size":0,"/vaddr":6444262328,"@id":"??_C@_0N@BOODPGBP@ReplaceTextW?$AA@"}
 {"/rva":1672600,"/size":0,"/vaddr":6444123544,"@id":"??_C@_0N@DHAMJJBI@PolyTextOutA?$AA@"}
-{"/rva":1612656,"/size":0,"/vaddr":6444063600,"@id":"??_C@_0N@HIGPNENN@auxGetVolume?$AA@"}
+{"/rva":1611688,"/size":0,"/vaddr":6444062632,"@id":"??_C@_0N@HIGPNENN@auxGetVolume?$AA@"}
 {"/rva":2010704,"/size":0,"/vaddr":6444461648,"@id":"??_C@_0N@NANPMPPL@TcDeleteFlow?$AA@"}
 {"/rva":2088016,"/size":0,"/vaddr":6444538960,"@id":"??_C@_0N@OGEMJOHI@ReportEventW?$AA@"}
 {"/rva":1843872,"/size":0,"/vaddr":6444294816,"@id":"??_C@_0O@DHHDCCLF@glGetIntegerv?$AA@"}

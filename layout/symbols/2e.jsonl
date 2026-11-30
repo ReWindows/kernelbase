@@ -98,7 +98,7 @@
 {"/procedure_size":6,"/rva":517296,"/size":6,"/vaddr":6442968240,"@id":"CM_Add_Res_Des"}
 {"/procedure_size":42,"/rva":12476,"/size":42,"/vaddr":6442463420,"@id":"ConvertChar"}
 {"/rva":2235664,"/size":0,"/vaddr":6444686608,"@id":"CopyMemoryNonTemporal"}
-{"/rva":967632,"/size":16,"/vaddr":6443418576,"@id":"CreateRandomAccessStreamOnPlaceholderFile"}
+{"/rva":967616,"/size":16,"/vaddr":6443418560,"@id":"CreateRandomAccessStreamOnPlaceholderFile"}
 {"/rva":944608,"/size":916,"/vaddr":6443395552,"@id":"DeleteVolumeMountPointW"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"DevObjGetDeviceProperty"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"Dhcpv6FreeLeaseInfoArray"}
