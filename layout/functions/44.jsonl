@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":48300,"/size":489,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510544,"/size":80,"@id":"GetSystemDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9504,"/size":224,"@id":"InternetTimeToSystemTimeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577912,"/size":84,"@id":"IsSRRepairPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577816,"/size":84,"@id":"IsSRRepairPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433024,"/size":80,"@id":"PathSkipRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858336,"/size":136,"@id":"QueryGlobalizationUserSettingsStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1024752,"/size":1088,"@id":"SetCommState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":858416,"/size":136,"@id":"QueryGlobalizationUserSettingsStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1024832,"/size":1088,"@id":"SetCommState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15616,"/size":208,"@id":"_OpenSubKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598258,"/size":27,"@id":"`WerpCheckOkToRegister'::`1'::fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859136,"/size":272,"@id":"hgets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598338,"/size":27,"@id":"`WerpCheckOkToRegister'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859216,"/size":272,"@id":"hgets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237904,"/size":40,"@id":"lstrlenW"}

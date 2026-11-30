@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":527644,"/size":52,"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81384,"/size":104,"@id":"ConsoleCallServerWithBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066352,"/size":80,"@id":"FmsGetGdiLogicalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066432,"/size":80,"@id":"FmsGetGdiLogicalFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129296,"/size":804,"@id":"GetExtensionProgIds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539664,"/size":16,"@id":"GetOverlappedResult_Win7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125568,"/size":688,"@id":"GetStringTableEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1048544,"/size":384,"@id":"HeapWalk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551008,"/size":64,"@id":"PerfpCompareCounterSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1048624,"/size":384,"@id":"HeapWalk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550912,"/size":64,"@id":"PerfpCompareCounterSets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361804,"/size":96,"@id":"QueryChpeConfiguration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1049488,"/size":80,"@id":"QueryIdleProcessorCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1049568,"/size":80,"@id":"QueryIdleProcessorCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454944,"/size":208,"@id":"SetHandleInformation"}

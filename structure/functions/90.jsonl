@@ -10,6 +10,7 @@
 {"@id":"GetPersistedRegistryLocationW","symbol_ids":["GetPersistedRegistryLocationW"]}
 {"@id":"GetUserDefaultGeoName","symbol_ids":["GetUserDefaultGeoName"]}
 {"@id":"InitOnceBeginInitialize","symbol_ids":["InitOnceBeginInitialize"]}
+{"@id":"LsaIExtractTargetInfo","symbol_ids":["LsaIExtractTargetInfo"]}
 {"@id":"OpenSortingKey","symbol_ids":["OpenSortingKey"]}
 {"@id":"PropVariantChangeType","symbol_ids":["PropVariantChangeType"]}
 {"@id":"SetThreadPreferredUILanguages","symbol_ids":["SetThreadPreferredUILanguages"]}

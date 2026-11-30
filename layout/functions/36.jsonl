@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":926848,"/size":116,"@id":"??$IsStringProhibitedStartsWith@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926928,"/size":116,"@id":"??$IsStringProhibitedStartsWith@D@ReservedForLocalUse@@YA_N_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8948,"/size":348,"@id":"?GetStructuredSystemAppDataPath@StateSpace@@AEAAJPEAPEAUHKEY__@@PEAPEAUBucketRootPath@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":889460,"/size":148,"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":889540,"/size":148,"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155256,"/size":121,"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":933008,"/size":80,"@id":"AppContainerUnregisterSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":933088,"/size":80,"@id":"AppContainerUnregisterSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487840,"/size":96,"@id":"AppPolicyGetWindowingModel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26240,"/size":240,"@id":"GetAppModelVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20080,"/size":420,"@id":"PathRelativePathToW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":962416,"/size":80,"@id":"PcwIsNotifierAlive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776240,"/size":80,"@id":"StrCpyNXW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":962496,"/size":80,"@id":"PcwIsNotifierAlive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776320,"/size":80,"@id":"StrCpyNXW"}

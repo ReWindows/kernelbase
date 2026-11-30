@@ -2015,6 +2015,12 @@
       "first_windows": "10.0.18363.1916",
       "key": "4102710120-B7E8FA2DA52FA9A4482F5E50458C2118-1",
       "sha256": "da6906153c8af1bb5f1b9e6f754b43584c0dcfacb8bf82ed535d2a8159f3a858"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.18363.2037",
+      "key": "3604034952-9F15A999E014CEE5E336958433E3DD04-1",
+      "sha256": "1057ff353de34a0d6db0ed6505fb4d574491f132733dbddde90ad9d4a6c825de"
     }
   ],
   "format": 2,
