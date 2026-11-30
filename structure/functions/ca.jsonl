@@ -1,5 +1,6 @@
 {"@id":"??$FindExpiredTestsInVector@UProcessTestData@details@tip2@@@details@tip2@@YA_NAEBUExpiredTestContext@01@AEAV?$vector_nothrow@V?$unique_ptr@UProcessTestData@details@tip2@@U?$default_delete@UProcessTestData@details@tip2@@@std@@@std@@@1@AEAV?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@@Z","symbol_ids":["??$FindExpiredTestsInVector@UProcessTestData@details@tip2@@@details@tip2@@YA_NAEBUExpiredTestContext@01@AEAV?$vector_nothrow@V?$unique_ptr@UProcessTestData@details@tip2@@U?$default_delete@UProcessTestData@details@tip2@@@std@@@std@@@1@AEAV?$vector@UTestIdentifier@details@tip2@@U?$allocator@UTestIdentifier@details@tip2@@@details_abi@3@@std@@@Z"]}
 {"@id":"??$ReportTestResult@$02$0EAAAAAAAAAAE@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0EAAAAAAAAAAE@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??R<lambda_4e65771f8e9705340bb5e20894095682>@@QEBA@W4callback_options@fc_tson@@@Z","symbol_ids":["??R<lambda_4e65771f8e9705340bb5e20894095682>@@QEBA@W4callback_options@fc_tson@@@Z"]}
 {"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z","symbol_ids":["?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z"]}
 {"@id":"?RecordReturn@details@wil@@YAHJ@Z","symbol_ids":["?RecordReturn@details@wil@@YAHJ@Z"]}
 {"@id":"?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z","symbol_ids":["?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z"]}
@@ -17,3 +18,4 @@
 {"@id":"PsspMapNtPriorityToWin32","symbol_ids":["PsspMapNtPriorityToWin32"]}
 {"@id":"SampWriteEventLog","symbol_ids":["SampWriteEventLog"]}
 {"@id":"WilFailureWatcherResume","symbol_ids":["WilFailureWatcherResume"]}
+{"@id":"__FC_Subscribe","symbol_ids":["__FC_Subscribe"]}

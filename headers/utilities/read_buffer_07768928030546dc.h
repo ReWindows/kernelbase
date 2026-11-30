@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 3 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 4 member(s).
 namespace tson {
 class read_buffer {
 public:
@@ -14,5 +14,8 @@ public:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0read_buffer@tson@@QEAA@PEBD@Z
     read_buffer(char const *);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0read_buffer@tson@@QEAA@PEAX_K@Z
+    read_buffer(void *, uint64_t);
 };
 } // namespace tson

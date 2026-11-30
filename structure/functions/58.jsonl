@@ -1,11 +1,12 @@
 {"@id":"<lambda_882153d21027bd0969123200c60df93e>::operator()","symbol_ids":["<lambda_882153d21027bd0969123200c60df93e>::operator()"]}
-{"@id":"<lambda_efa23a3e4e980ca79e903e96f5406cd5>::operator()","symbol_ids":["<lambda_efa23a3e4e980ca79e903e96f5406cd5>::operator()"]}
 {"@id":"??$parse_type@_J@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z","symbol_ids":["??$parse_type@_J@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"]}
+{"@id":"??0?$function@$$A6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z@wistd@@QEAA@AEBV01@@Z","symbol_ids":["??0?$function@$$A6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z@wistd@@QEAA@AEBV01@@Z","??0?$function@$$A6AJW4change_time@fc@@_KPEBX@Z@wistd@@QEAA@AEBV01@@Z","??0?$function@$$A6AXIW4__FC_Report_Kind@@IPEBDJPEAX@Z@wistd@@QEAA@AEBV01@@Z"]}
 {"@id":"??0ProcessTestManager@details@tip2@@QEAA@PEAUTestRecoveryContext@12@@Z","symbol_ids":["??0ProcessTestManager@details@tip2@@QEAA@PEAUTestRecoveryContext@12@@Z"]}
 {"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"]}
 {"@id":"?DeleteSettingNode@StateAtom@@IEAAJPEAUStateAtomSetting@@@Z","symbol_ids":["?DeleteSettingNode@StateAtom@@IEAAJPEAUStateAtomSetting@@@Z"]}
 {"@id":"?GenericMapCaseInsensitiveCompare@Common@@YA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z","symbol_ids":["?GenericMapCaseInsensitiveCompare@Common@@YA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"]}
 {"@id":"?LogReadSettingStart@Logging@@SAJXZ","symbol_ids":["?LogReadSettingStart@Logging@@SAJXZ"]}
+{"@id":"?Provider@FeatureTuningTelemetry@details@fc@@SAPEBU_tlgProvider_t@@XZ","symbol_ids":["?Provider@FeatureTuningTelemetry@details@fc@@SAPEBU_tlgProvider_t@@XZ"]}
 {"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"]}
 {"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z","symbol_ids":["?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"]}
 {"@id":"BaseRegGetUserAndMachineClass","symbol_ids":["BaseRegGetUserAndMachineClass"]}

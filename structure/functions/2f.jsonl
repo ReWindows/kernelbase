@@ -3,6 +3,7 @@
 {"@id":"?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","symbol_ids":["?GetHive@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAPEAUHKEY__@@@Z","StateSpace::GetHive"]}
 {"@id":"?LogWriteSettingStop@Logging@@SAJXZ","symbol_ids":["?LogWriteSettingStop@Logging@@SAJXZ"]}
 {"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"]}
+{"@id":"?write_id@json_writer@details@fc_tson@@AEAAXPEBDI@Z","symbol_ids":["?write_id@json_writer@details@fc_tson@@AEAAXPEBDI@Z"]}
 {"@id":"BaseRegOpenClassKey","symbol_ids":["BaseRegOpenClassKey"]}
 {"@id":"BasepIsProcessLongPathAwareByManifest","symbol_ids":["BasepIsProcessLongPathAwareByManifest"]}
 {"@id":"BuildIoRingRegisterBuffers","symbol_ids":["BuildIoRingRegisterBuffers"]}

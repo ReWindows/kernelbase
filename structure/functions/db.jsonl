@@ -1,5 +1,7 @@
 {"@id":"??0?$vector@IV?$allocator@I@utl@@@utl@@QEAA@XZ","symbol_ids":["??0?$vector@IV?$allocator@I@utl@@@utl@@QEAA@XZ"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?ReportFeatureToggleUsage@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GAEBUWilFailureCodeLocation@@@Z","symbol_ids":["?ReportFeatureToggleUsage@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GAEBUWilFailureCodeLocation@@@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z","symbol_ids":["?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z"]}
 {"@id":"GdipGetCompositingMode","symbol_ids":["GdipGetCompositingMode","GdipGetFontSize","GdipGetFontStyle","GdipGetImageEncodersSize","GdipGetImageFlags","GdipGetImageHorizontalResolution","GdipGetImageVerticalResolution","GdipGetPropertyCount","GdipGetTextContrast","GdipGetTextRenderingHint","GdipIsClipEmpty"]}
 {"@id":"GetComputerNameExW","symbol_ids":["GetComputerNameExW"]}
@@ -16,3 +18,4 @@
 {"@id":"ShapingCreateFontCacheData","symbol_ids":["ShapingCreateFontCacheData","ShapingDrawGlyphs","ShapingGetBreakingProperties","ShapingGetGlyphPositions","ShapingGetGlyphs","ShapingLoadScriptEngine"]}
 {"@id":"WMIsContentProtected","symbol_ids":["WMIsContentProtected"]}
 {"@id":"`anonymous namespace'::CallUnbrokered<<lambda_e9a94c9576924eee4859b4e3461a257c> >","symbol_ids":["`anonymous namespace'::CallUnbrokered<<lambda_e9a94c9576924eee4859b4e3461a257c> >"]}
+{"@id":"wil::ThreadFailureCallback<<lambda_96644efa6dfc71f0d52161c93ee425fc> >","symbol_ids":["wil::ThreadFailureCallback<<lambda_96644efa6dfc71f0d52161c93ee425fc> >"]}

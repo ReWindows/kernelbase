@@ -1,7 +1,8 @@
-{"@id":"??1?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEAA@XZ","symbol_ids":["??1?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEAA@XZ","??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"]}
+{"@id":"??1?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEAA@XZ","symbol_ids":["??1?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEAA@XZ","??1?$function@$$A6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z@wistd@@QEAA@XZ","??1?$function@$$A6AJW4change_time@fc@@_KPEBX@Z@wistd@@QEAA@XZ","??1?$function@$$A6AXIW4__FC_Report_Kind@@IPEBDJPEAX@Z@wistd@@QEAA@XZ","??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"]}
 {"@id":"?AppendString@StringBuilder@Common@@QEAAJPEBG@Z","symbol_ids":["?AppendString@StringBuilder@Common@@QEAAJPEBG@Z"]}
 {"@id":"?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z","symbol_ids":["?DefaultBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"]}
 {"@id":"?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1W4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByUserAndPackage@PackageExternalLocation_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_J1W4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
+{"@id":"?erase@?$vector_nothrow@I@fc@@QEAAXPEAI@Z","symbol_ids":["?erase@?$vector_nothrow@I@fc@@QEAAXPEAI@Z"]}
 {"@id":"AddDllDirectory","symbol_ids":["AddDllDirectory"]}
 {"@id":"CharPrevA","symbol_ids":["CharPrevA"]}
 {"@id":"EnumResourceTypesInternal$filt$1","symbol_ids":["EnumResourceTypesInternal$filt$1"]}
@@ -14,3 +15,4 @@
 {"@id":"SHRegGetUSValueA","symbol_ids":["SHRegGetUSValueA"]}
 {"@id":"SetLocaleInfoW","symbol_ids":["SetLocaleInfoW"]}
 {"@id":"WerpCheckOkToRegister","symbol_ids":["WerpCheckOkToRegister"]}
+{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0b2c40933f802670b5633eb19ad28cc9> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_0b2c40933f802670b5633eb19ad28cc9> >::NotifyFailure"]}

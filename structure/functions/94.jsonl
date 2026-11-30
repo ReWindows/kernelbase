@@ -1,5 +1,5 @@
-{"@id":"<lambda_28e683806926aca7c771c655bc4f5685>::operator()","symbol_ids":["<lambda_28e683806926aca7c771c655bc4f5685>::operator()"]}
 {"@id":"??$ReportTestResult@$01$0EAAAAAAAAAAF@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$0EAAAAAAAAAAF@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"]}
+{"@id":"??$find_and_remove@I@fc@@YA_NAEAV?$vector_nothrow@I@0@I@Z","symbol_ids":["??$find_and_remove@I@fc@@YA_NAEAV?$vector_nothrow@I@0@I@Z"]}
 {"@id":"??1StateLock@@AEAA@XZ","symbol_ids":["??1StateLock@@AEAA@XZ"]}
 {"@id":"?GetHivePath@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z","symbol_ids":["?GetHivePath@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"]}
 {"@id":"?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z","symbol_ids":["?GetPackageApplicationContextFromPackageGraph@ReservedForLocalUse@@YAJAEBVProcessPackageGraphEntry@ARI@@IIPEAPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@@Z"]}

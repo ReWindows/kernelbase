@@ -3,6 +3,7 @@
 {"@id":"?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z","symbol_ids":["?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z"]}
 {"@id":"?DeleteSubKeyTree@RegistryKey@Common@@QEAAJPEBG@Z","symbol_ids":["?DeleteSubKeyTree@RegistryKey@Common@@QEAAJPEBG@Z"]}
 {"@id":"?FormatApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBG0PEAIPEAG@Z","symbol_ids":["?FormatApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBG0PEAIPEAG@Z"]}
+{"@id":"?get_keypath_for_store@fc@@YAXW4store_type@1@W4store_kind@1@_KPEAG@Z","symbol_ids":["?get_keypath_for_store@fc@@YAXW4store_type@1@W4store_kind@1@_KPEAG@Z"]}
 {"@id":"?is_tson@tson@@YA_NPEAX_K@Z","symbol_ids":["?is_tson@tson@@YA_NPEAX_K@Z"]}
 {"@id":"BaseRegOpenClassKeyRoot","symbol_ids":["BaseRegOpenClassKeyRoot"]}
 {"@id":"BasepConvertMitigationAuditPolicyFlags","symbol_ids":["BasepConvertMitigationAuditPolicyFlags"]}

@@ -1,3 +1,4 @@
+{"@id":"<lambda_6681e5bf6a01793d4979610c79c7843d>::operator()","symbol_ids":["<lambda_6681e5bf6a01793d4979610c79c7843d>::operator()"]}
 {"@id":"<lambda_8da3066bdbccaa1150133dfcb3b6b195>::operator()","symbol_ids":["<lambda_8da3066bdbccaa1150133dfcb3b6b195>::operator()"]}
 {"@id":"??$FormatName@GPEBG@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z","symbol_ids":["??$FormatName@GPEBG@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z"]}
 {"@id":"??$_Find_lower_bound@I@?$_Tree@V?$_Tmap_traits@IU?$TestCase@UStoredTestData@details@tip2@@@details@tip2@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip2@@@details@tip2@@@std@@@details_abi@3@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip2@@@details@tip2@@@std@@PEAX@std@@@1@AEBI@Z","symbol_ids":["??$_Find_lower_bound@I@?$_Tree@V?$_Tmap_traits@IU?$TestCase@UStoredTestData@details@tip2@@@details@tip2@@U?$less@I@std@@U?$allocator@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip2@@@details@tip2@@@std@@@details_abi@3@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBIU?$TestCase@UStoredTestData@details@tip2@@@details@tip2@@@std@@PEAX@std@@@1@AEBI@Z"]}
@@ -10,7 +11,6 @@
 {"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ","symbol_ids":["?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?_SetStr@ShStrA@@AEAAJPEBGK@Z","symbol_ids":["?_SetStr@ShStrA@@AEAAJPEBGK@Z"]}
 {"@id":"AddRefActCtx","symbol_ids":["AddRefActCtx"]}
-{"@id":"AppModelPolicy_GetPolicy","symbol_ids":["AppModelPolicy_GetPolicy"]}
 {"@id":"CleanLocaleName","symbol_ids":["CleanLocaleName"]}
 {"@id":"ClearCommError","symbol_ids":["ClearCommError"]}
 {"@id":"GetCommModemStatus","symbol_ids":["GetCommModemStatus"]}

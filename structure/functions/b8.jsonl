@@ -1,8 +1,13 @@
+{"@id":"<lambda_435c7493fbd3ec028ee8892054670f91>::<lambda_435c7493fbd3ec028ee8892054670f91>","symbol_ids":["<lambda_435c7493fbd3ec028ee8892054670f91>::<lambda_435c7493fbd3ec028ee8892054670f91>","<lambda_5e91bc208826022c32d752c1ac8d1884>::<lambda_5e91bc208826022c32d752c1ac8d1884>","<lambda_ab847ca6ef09e7e9991c2922a5556920>::<lambda_ab847ca6ef09e7e9991c2922a5556920>"]}
+{"@id":"??$FC_SystemError@AEAIAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@FeatureTuningClientTelemetryCore@details@fc@@SAXAEAIAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@Z","symbol_ids":["??$FC_SystemError@AEAIAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@FeatureTuningClientTelemetryCore@details@fc@@SAXAEAIAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@Z"]}
 {"@id":"??1?$_List_node_emplace_op2@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@std@@QEAA@XZ","symbol_ids":["??1?$_List_node_emplace_op2@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@std@@QEAA@XZ"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_01_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_01_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGAEAI@Z","symbol_ids":["?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGAEAI@Z"]}
 {"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"]}
 {"@id":"?IncrementStatusVersion@Internal@ARI@@YAJXZ","symbol_ids":["?IncrementStatusVersion@Internal@ARI@@YAJXZ"]}
 {"@id":"?PathIsVolumeGUIDWorker@@YA_NPEBG@Z","symbol_ids":["?PathIsVolumeGUIDWorker@@YA_NPEBG@Z"]}
+{"@id":"?deserialize@fc@@YAJ_KPEBEAEAV?$vector_nothrow@Uchange_sequence@fc@@@1@@Z","symbol_ids":["?deserialize@fc@@YAJ_KPEBEAEAV?$vector_nothrow@Uchange_sequence@fc@@@1@@Z"]}
+{"@id":"?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_N@Z","symbol_ids":["?save_value@json_writer@details@fc_tson@@UEAAJPEBDI_N@Z"]}
 {"@id":"AllocateLocallyUniqueId","symbol_ids":["AllocateLocallyUniqueId"]}
 {"@id":"BaseRegOpenClassKeyFromLocation","symbol_ids":["BaseRegOpenClassKeyFromLocation"]}
 {"@id":"DiffTimeInMSec","symbol_ids":["DiffTimeInMSec","DiffTimeInSec","Dns_CreateMulticastSocket","GetCurrentProcess","GetSystemTimeAsUlongLong","MsiSetExternalUIA","PropertySheetA","PropertySheetW","Socket_Create","WfpRIOCreateChannel","socket"]}

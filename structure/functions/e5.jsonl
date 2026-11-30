@@ -1,8 +1,8 @@
 {"@id":"<lambda_de9d55d79e5cbb17c79eb3549afdcdb6>::operator()","symbol_ids":["<lambda_de9d55d79e5cbb17c79eb3549afdcdb6>::operator()"]}
 {"@id":"??$str_printf_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@PEBGZZ","symbol_ids":["??$str_printf_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?FreeProcessHeap@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@PEBGZZ"]}
 {"@id":"?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z","symbol_ids":["?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z","symbol_ids":["?SetLength@StringBuffer@Common@@QEAAJK@Z"]}
-{"@id":"?is_tson_string@tson@@YA_NPEBDAEA_K@Z","symbol_ids":["?is_tson_string@tson@@YA_NPEBDAEA_K@Z"]}
 {"@id":"AddPackageDependency2","symbol_ids":["AddPackageDependency2"]}
 {"@id":"CompareObjectHandles","symbol_ids":["CompareObjectHandles"]}
 {"@id":"ConvertFiberToThread","symbol_ids":["ConvertFiberToThread"]}
@@ -13,5 +13,4 @@
 {"@id":"ReadConsoleInputExW","symbol_ids":["ReadConsoleInputExW"]}
 {"@id":"SetLastError","symbol_ids":["SetLastError"]}
 {"@id":"exit","symbol_ids":["exit"]}
-{"@id":"wil::details::ThreadFailureCallbackFn<<lambda_feac0ec46be932d708445af50abfe0f7> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_feac0ec46be932d708445af50abfe0f7> >::NotifyFailure"]}
 {"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification","symbol_ids":["wil_details_RtlRegisterFeatureConfigurationChangeNotification"]}

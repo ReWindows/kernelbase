@@ -17,3 +17,4 @@
 {"@id":"_PrivCopyOffloadCapable$fin$0","symbol_ids":["_PrivCopyOffloadCapable$fin$0"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
 {"@id":"`WerpGetHeapHandle'::`1'::fin$0","symbol_ids":["`WerpGetHeapHandle'::`1'::fin$0"]}
+{"@id":"wil::ThreadFailureCallback<<lambda_5daaee1bf2a8c1d8e46eb1bbf8bac307> >","symbol_ids":["wil::ThreadFailureCallback<<lambda_5daaee1bf2a8c1d8e46eb1bbf8bac307> >"]}

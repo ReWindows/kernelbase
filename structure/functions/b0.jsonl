@@ -3,6 +3,7 @@
 {"@id":"?GetLocationInfo@PackagedCreateProcess@@CAJPEBGPEAU_FILE_ID_INFO@@AEA_N@Z","symbol_ids":["?GetLocationInfo@PackagedCreateProcess@@CAJPEBGPEAU_FILE_ID_INFO@@AEA_N@Z"]}
 {"@id":"?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z","symbol_ids":["?GetSchemeTypeAndFlagsW@@YA?AW4URL_SCHEME@@PEBGKPEAK@Z"]}
 {"@id":"?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z","symbol_ids":["?LogDMROpenFailed@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"]}
+{"@id":"?reserve@?$vector_nothrow@I@fc@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@I@fc@@QEAA_N_K@Z"]}
 {"@id":"AccessCheck","symbol_ids":["AccessCheck"]}
 {"@id":"AcmEngineCreate","symbol_ids":["AcmEngineCreate","AcmEngineGenerateMigXml"]}
 {"@id":"BaseDllFreeResourceId","symbol_ids":["BaseDllFreeResourceId"]}
