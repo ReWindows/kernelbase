@@ -28,6 +28,7 @@
 {"@id":"DrawThemeIconEx","symbol_ids":["DrawThemeIconEx"]}
 {"@id":"DsRemoveDsDomainA","symbol_ids":["DsRemoveDsDomainA"]}
 {"@id":"FaxEnumPortsA","symbol_ids":["FaxEnumPortsA"]}
+{"@id":"Feature_Servicing_40232193__private_IsEnabled","symbol_ids":["Feature_Servicing_40232193__private_IsEnabled"]}
 {"@id":"FindNextPrinterChangeNotification","symbol_ids":["FindNextPrinterChangeNotification"]}
 {"@id":"ForceSyncFgPolicyInternal","symbol_ids":["ForceSyncFgPolicyInternal","GetTeredoPort","I_NetDfsIsThisADomainName","RasGetPCscf"]}
 {"@id":"FwAdvPolicyDecodeFirewallRule","symbol_ids":["FwAdvPolicyDecodeFirewallRule"]}
