@@ -1961,6 +1961,12 @@
       "first_windows": "10.0.18362.1139",
       "key": "2830668277-88B73AC1A543C19D75D9FEF82843B29F-1",
       "sha256": "6733feea211ea651b5df46d391825d7861126546ae80a42a4c1e7b1abd0e4da5"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.18362.1237",
+      "key": "1911033924-96411710FE9C59DD37F94DA68AD9864F-1",
+      "sha256": "15fb1a344ce1625dcff1cdabe3a9f3ab2305cc38cba9897636e9e45f3794cbf0"
     }
   ],
   "format": 2,
