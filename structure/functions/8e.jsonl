@@ -46,7 +46,7 @@
 {"@id":"RatingAccessDeniedDialog2W","symbol_ids":["RatingAccessDeniedDialog2W"]}
 {"@id":"SafeOpenPromptForShellExec","symbol_ids":["SafeOpenPromptForShellExec"]}
 {"@id":"SetClassLongPtrA","symbol_ids":["SetClassLongPtrA","SetClassLongPtrW"]}
-{"@id":"SetEnrollmentDormant","symbol_ids":["SetEnrollmentDormant"]}
+{"@id":"SetEnrollmentDormant","symbol_ids":["SetEnrollmentDormant","SetIsRecoveryAllowed","SetRecoveryInitiatedByServer"]}
 {"@id":"SetProcessValidCallTargetsSection","symbol_ids":["SetProcessValidCallTargetsSection"]}
 {"@id":"SetupDiGetDeviceInfoListDetailW","symbol_ids":["SetupDiGetDeviceInfoListDetailW"]}
 {"@id":"SpInfSourcePathFromHandle","symbol_ids":["SpInfSourcePathFromHandle"]}

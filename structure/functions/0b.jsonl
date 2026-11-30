@@ -22,6 +22,7 @@
 {"@id":"GdipSetLineTransform","symbol_ids":["GdipSetLineTransform"]}
 {"@id":"GetConsoleAliasA","symbol_ids":["GetConsoleAliasA"]}
 {"@id":"GetDistanceOfClosestLanguageInList","symbol_ids":["GetDistanceOfClosestLanguageInList"]}
+{"@id":"GetIsRecoveryAllowed","symbol_ids":["GetIsRecoveryAllowed","GetRecoveryInitiatedByServer"]}
 {"@id":"GetNearestColor","symbol_ids":["GetNearestColor","SetBkColor","SetLayout","SetTextColor"]}
 {"@id":"HttpTerminate","symbol_ids":["HttpTerminate","ValidateSecurityDescriptor"]}
 {"@id":"InitializeSid","symbol_ids":["InitializeSid"]}

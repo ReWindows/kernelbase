@@ -8,7 +8,6 @@
 {"@id":"AcceptSecurityContext","symbol_ids":["AcceptSecurityContext","SaslAcceptSecurityContext"]}
 {"@id":"AddAccessAllowedAce#1","symbol_ids":["AddAccessAllowedAce"]}
 {"@id":"AddAccessDeniedAce","symbol_ids":["AddAccessDeniedAce"]}
-{"@id":"ApplyDependencyTargetPackageRootFolderACLs","symbol_ids":["ApplyDependencyTargetPackageRootFolderACLs"]}
 {"@id":"BCryptGenerateKeyPair","symbol_ids":["BCryptGenerateKeyPair"]}
 {"@id":"BaseRegQueryInfoKeyOldInternal","symbol_ids":["BaseRegQueryInfoKeyOldInternal"]}
 {"@id":"CfGetSyncRootInfoByPath","symbol_ids":["CfGetSyncRootInfoByPath"]}

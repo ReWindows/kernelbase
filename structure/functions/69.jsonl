@@ -4,7 +4,7 @@
 {"@id":"?IECompatLogProxyContentManaged@@YAXPEBGPEBDHHJK@Z","symbol_ids":["?IECompatLogProxyContentManaged@@YAXPEBGPEBDHHJK@Z"]}
 {"@id":"?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z","symbol_ids":["?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z"]}
 {"@id":"?SetPackageNameAlias@ProcessPackageGraphEntry@ARI@@QEAAJPEBG@Z","symbol_ids":["?SetPackageNameAlias@ProcessPackageGraphEntry@ARI@@QEAAJPEBG@Z","ARI::ProcessPackageGraphEntry::SetPackageNameAlias"]}
-{"@id":"ADsGetLastError","symbol_ids":["ADsGetLastError"]}
+{"@id":"ADsGetLastError","symbol_ids":["ADsGetLastError","DmGetTpmInfo"]}
 {"@id":"ASN1_Encode","symbol_ids":["ASN1_Encode"]}
 {"@id":"AddPackageToPreinstalledAppsVolume","symbol_ids":["AddPackageToPreinstalledAppsVolume"]}
 {"@id":"AppXLookupDisplayName","symbol_ids":["AppXLookupDisplayName"]}

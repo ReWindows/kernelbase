@@ -1,5 +1,5 @@
 {"@id":"??$ReportTestResult@$01$04@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$01$04@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
-{"@id":"?CvCloseDataSource@@YAJ_K@Z","symbol_ids":["?CvCloseDataSource@@YAJ_K@Z","RmReleaseResources","UnregisterCurrentWindowChangeListener"]}
+{"@id":"?CvCloseDataSource@@YAJ_K@Z","symbol_ids":["?CvCloseDataSource@@YAJ_K@Z","DmSetWindowsAIKStorageLocation","RmReleaseResources","UnregisterCurrentWindowChangeListener"]}
 {"@id":"?CvCreateDataSource@@YAJKGKPEA_K@Z","symbol_ids":["?CvCreateDataSource@@YAJKGKPEA_K@Z"]}
 {"@id":"?Get@DependencyGraphIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@DependencyGraph_NoThrow@234@AEAV6234@AEA_N@Z","symbol_ids":["?Get@DependencyGraphIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJW4CacheFlags@DependencyGraph_NoThrow@234@AEAV6234@AEA_N@Z"]}
 {"@id":"?GetSystemMetadataPathForPackageFamily@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","symbol_ids":["?GetSystemMetadataPathForPackageFamily@StateSpace@@AEAAJPEAPEAUBucketRootPath@1@@Z","StateSpace::GetSystemMetadataPathForPackageFamily"]}

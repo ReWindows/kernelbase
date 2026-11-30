@@ -33,7 +33,7 @@
 {"@id":"GdipSetLinePresetBlend","symbol_ids":["GdipSetLinePresetBlend"]}
 {"@id":"GetCurrentPackageApplicationResourcesContext","symbol_ids":["GetCurrentPackageApplicationResourcesContext"]}
 {"@id":"GetDiskFreeSpaceW","symbol_ids":["GetDiskFreeSpaceW"]}
-{"@id":"GetEnrollmentAltitude","symbol_ids":["GetEnrollmentAltitude"]}
+{"@id":"GetEnrollmentAltitude","symbol_ids":["GetEnrollmentAltitude","GetRecoveryRetryCount"]}
 {"@id":"GetGadgetTicket","symbol_ids":["GetGadgetTicket"]}
 {"@id":"GetPackageFullNameFromToken","symbol_ids":["GetPackageFullNameFromToken"]}
 {"@id":"GetPackageSecurityProperty","symbol_ids":["GetPackageSecurityProperty"]}
