@@ -30,3 +30,4 @@
 {"@id":"__imp_load_EnterCriticalPolicySectionInternalWorker","symbol_ids":["__imp_load_EnterCriticalPolicySectionInternalWorker"]}
 {"@id":"__imp_load_QuirkIsEnabled2Worker","symbol_ids":["__imp_load_QuirkIsEnabled2Worker"]}
 {"@id":"__imp_load_WaitForUserPolicyForegroundProcessingInternalWorker","symbol_ids":["__imp_load_WaitForUserPolicyForegroundProcessingInternalWorker"]}
+{"@id":"wil_details_RtlSubscribeWnfStateChangeNotification","symbol_ids":["wil_details_RtlSubscribeWnfStateChangeNotification"]}
