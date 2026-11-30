@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":730320,"/size":48,"@id":"ReadConsoleOutputW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686636,"/size":2772,"@id":"SetLocaleInfoHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348144,"/size":240,"@id":"VerLanguageNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503744,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501968,"/size":32,"@id":"_purecall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503776,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_appcompat_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502000,"/size":32,"@id":"_purecall"}

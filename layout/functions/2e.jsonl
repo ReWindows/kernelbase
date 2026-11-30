@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":330980,"/size":560,"@id":"EnumTableAddKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667120,"/size":80,"@id":"IsCharPunctW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187088,"/size":292,"@id":"MakeLocHashNodeFromSystemLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514064,"/size":32,"@id":"__imp_load_BasepConstructSxsCreateProcessMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506480,"/size":32,"@id":"__imp_load_ZombifyActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515592,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514096,"/size":32,"@id":"__imp_load_BasepConstructSxsCreateProcessMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506512,"/size":32,"@id":"__imp_load_ZombifyActCtxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515624,"/size":12,"@id":"memcmp"}

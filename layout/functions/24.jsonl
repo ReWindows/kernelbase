@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":518736,"/size":6,"@id":"?CleanBrowserEmulationCache@@YAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518752,"/size":6,"@id":"?CleanBrowserEmulationCache@@YAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32044,"/size":153,"@id":"?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785360,"/size":748,"@id":"?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332892,"/size":372,"@id":"EnumStateChooseNext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470464,"/size":304,"@id":"FindNextFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456880,"/size":176,"@id":"GetAppContainerNamedObjectPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470496,"/size":304,"@id":"FindNextFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456912,"/size":176,"@id":"GetAppContainerNamedObjectPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":754352,"/size":80,"@id":"InitializeProcessForWsWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383520,"/size":128,"@id":"PathIsSameRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517552,"/size":6,"@id":"RatingObtainCancel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517616,"/size":6,"@id":"RatingObtainCancel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298576,"/size":368,"@id":"SetFilePointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502124,"/size":240,"@id":"_wsetargv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502156,"/size":240,"@id":"_wsetargv"}
