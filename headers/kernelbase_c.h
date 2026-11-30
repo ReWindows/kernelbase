@@ -3960,6 +3960,8 @@ extern "C" {
 // Export: SubscribeFeatureUsageFlush (ABI unverified)
 // Export: UnsubscribeFeatureUsageFlush (ABI unverified)
 // Export: SetProcessDynamicEnforcedCetCompatibleRanges (ABI unverified)
+// Export: GetTempPath2A (ABI unverified)
+// Export: GetTempPath2W (ABI unverified)
 // Export: SampDeriveMostBasicDsClass (ABI unverified)
 // Export: SetHandleCount (ABI unverified)
 // Export: TlsGetValue (ABI unverified)
