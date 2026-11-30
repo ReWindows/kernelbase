@@ -8,10 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":369264,"/size":208,"@id":"DuplicateTokenEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25920,"/size":176,"@id":"GetHivePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410096,"/size":96,"@id":"GetNamedPipeClientComputerNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735456,"/size":48,"@id":"GetPackageSecurityContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735504,"/size":48,"@id":"GetPackageSecurityContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452576,"/size":64,"@id":"GetProcessIdOfThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405072,"/size":48,"@id":"InitializeAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475872,"/size":224,"@id":"PerfpReadNotificationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411888,"/size":112,"@id":"QueryProcessCycleTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816304,"/size":608,"@id":"RegisterScaleChangeNotificationsForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816304,"/size":656,"@id":"RegisterScaleChangeNotificationsForWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486112,"/size":32,"@id":"__imp_load_QuirkIsEnabled3Worker"}

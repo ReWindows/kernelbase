@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":253196,"/size":132,"@id":"?BuildFilenameForPackage@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199604,"/size":216,"@id":"?GetDigest@CryptoProvider@Common@@QEAAJPEAUCOMMON_BYTES@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727312,"/size":80,"@id":"?IsInRange@StateFileTime@@SA_NAEBU_FILETIME@@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733748,"/size":128,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727356,"/size":80,"@id":"?IsInRange@StateFileTime@@SA_NAEBU_FILETIME@@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733796,"/size":128,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178048,"/size":156,"@id":"?LogInformation@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60968,"/size":80,"@id":"?OpenProcessIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204176,"/size":108,"@id":"?SetCapacity@ByteBuffer@Common@@QEAAJK@Z"}

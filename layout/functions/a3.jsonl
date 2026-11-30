@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":733108,"/size":128,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733156,"/size":128,"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92492,"/size":68,"@id":"?Reset@ShStrW@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12744,"/size":156,"@id":"?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJQEAX0PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":760080,"/size":96,"@id":"AddAuditAccessAceEx"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":401544,"/size":272,"@id":"PcwpSendIoctl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49840,"/size":64,"@id":"SetTEBLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7344,"/size":352,"@id":"UpdatePackageStatusForUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490944,"/size":32,"@id":"api_ms_win_security_accesshlpr_l1_1_0_BuildSecurityDescriptorForSharingAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491056,"/size":32,"@id":"api_ms_win_security_accesshlpr_l1_1_0_BuildSecurityDescriptorForSharingAccess"}

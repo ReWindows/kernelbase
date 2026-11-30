@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":478608,"/size":124,"@id":"RegDeleteKeyExInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773692,"/size":132,"@id":"SaveThreadHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":756212,"/size":220,"@id":"Template_qjzqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490880,"/size":32,"@id":"api_ms_win_core_slapi_l1_1_0_SLQueryLicenseValueFromApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490864,"/size":32,"@id":"api_ms_win_core_slapi_l1_1_0_SLQueryLicenseValueFromApp"}
