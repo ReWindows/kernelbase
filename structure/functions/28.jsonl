@@ -1,4 +1,4 @@
-{"@id":"?EdpCheckIsDpapiNgEntId@@YA_NPEBG@Z","symbol_ids":["?EdpCheckIsDpapiNgEntId@@YA_NPEBG@Z","?EdpCheckIsRmsEntId@@YA_NPEBGPEAPEBG@Z","CanOverrideScaleFactor","GetIsImmersiveColorUsingHighContrast","GetIsImmersiveExpression","SHIsLauncherSizedForced"]}
+{"@id":"?EdpCheckIsDpapiNgEntId@@YA_NPEBG@Z","symbol_ids":["?EdpCheckIsDpapiNgEntId@@YA_NPEBG@Z","?EdpCheckIsRmsEntId@@YA_NPEBGPEAPEBG@Z","CanOverrideScaleFactor","DoesAppProtocolRequireLegacyDecode","GetIsImmersiveColorUsingHighContrast","GetIsImmersiveExpression","SHIsLauncherSizedForced"]}
 {"@id":"?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z","symbol_ids":["?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z"]}
 {"@id":"CeipIsOptedIn","symbol_ids":["CeipIsOptedIn"]}
 {"@id":"EnumDynamicTimeZoneInformation","symbol_ids":["EnumDynamicTimeZoneInformation"]}
