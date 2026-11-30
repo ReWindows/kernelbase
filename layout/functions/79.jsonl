@@ -7,12 +7,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":378768,"/size":64,"@id":"CompareFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369748,"/size":168,"@id":"EnumTableGetKeyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381616,"/size":528,"@id":"ExpandEnvironmentStringsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844240,"/size":32,"@id":"GetDefaultPartitionForCurrentUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844208,"/size":32,"@id":"GetDefaultPartitionForCurrentUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198480,"/size":288,"@id":"GetOverlappedResult"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852224,"/size":31,"@id":"InternalGetWindowText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852160,"/size":31,"@id":"InternalGetWindowText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511648,"/size":96,"@id":"IsBaseCheckElevationPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515840,"/size":13,"@id":"NetSetupCommit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843552,"/size":19,"@id":"RegCreateKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515808,"/size":13,"@id":"NetSetupCommit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843584,"/size":19,"@id":"RegCreateKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653328,"/size":48,"@id":"StrCatBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679836,"/size":62,"@id":"StringLengthWorkerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":846976,"/size":58,"@id":"SymGetSymFromAddr64"}
