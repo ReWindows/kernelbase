@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1181068,"/size":136,"@id":"??$ReportFailure_HrMsg@$02@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1035008,"/size":48,"@id":"??_E?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip2@@U?$allocator@VStoredTipReportingInfo@details@tip2@@@details_abi@3@@std@@EEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645552,"/size":32,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1645568,"/size":32,"@id":"?GetMTAThreadPoolMetrics@@YAHPEAUMTA_METRICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496800,"/size":160,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1128216,"/size":56,"@id":"?Release@StateLock@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1017120,"/size":64,"@id":"CancelIoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1675558,"/size":185,"@id":"CopyNameGraftNow$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1675574,"/size":185,"@id":"CopyNameGraftNow$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1098336,"/size":340,"@id":"GetEnvironmentStrings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1659872,"/size":32,"@id":"GetGroupPolicyColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659888,"/size":32,"@id":"GetGroupPolicyColors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465536,"/size":1504,"@id":"GetLocalTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1253392,"/size":176,"@id":"MoveFileFromAppW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357408,"/size":468,"@id":"NlsDispatchAnsiEnumProc"}

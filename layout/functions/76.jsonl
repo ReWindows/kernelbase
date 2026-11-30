@@ -13,10 +13,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1291188,"/size":328,"@id":"FreeCalendarEraMem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648384,"/size":32,"@id":"GetTickCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1367192,"/size":1308,"@id":"LogInboxPackagePreRegisterInfoFromRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1654240,"/size":14,"@id":"PSPropertyBag_ReadGUID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1654256,"/size":14,"@id":"PSPropertyBag_ReadGUID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255472,"/size":456,"@id":"RegEnumKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182928,"/size":448,"@id":"SHRegOpenUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16800,"/size":16,"@id":"UrlIsNoHistoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673664,"/size":220,"@id":"VirtualFreeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1233744,"/size":32,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_10_GetCurrentPackageInfo3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1649328,"/size":16,"@id":"sqlite3_column_double"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649344,"/size":16,"@id":"sqlite3_column_double"}

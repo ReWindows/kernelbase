@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":378944,"/size":84,"@id":"GetPackagePathByFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500096,"/size":368,"@id":"OpenFileMappingW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":956336,"/size":36,"@id":"ReadConsoleOutputW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1655792,"/size":24,"@id":"RtlEncodeUtf16LE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1655808,"/size":24,"@id":"RtlEncodeUtf16LE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367312,"/size":1292,"@id":"SetLocaleInfoHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520752,"/size":244,"@id":"VerLanguageNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1224400,"/size":32,"@id":"_purecall"}

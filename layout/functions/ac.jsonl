@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1548384,"/size":44,"@id":"?SetEvent@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1375496,"/size":124,"@id":"?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":989744,"/size":48,"@id":"DestroyPrivateObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1653136,"/size":17,"@id":"DsLogEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653152,"/size":17,"@id":"DsLogEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1572368,"/size":48,"@id":"EnumResourceNamesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1154520,"/size":24,"@id":"Feature_Copy_Test_BlockCloningFallback_EnabledAndVariant"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1125744,"/size":164,"@id":"FindNextStreamW"}
@@ -20,6 +20,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1428912,"/size":76,"@id":"SetIsSideloadingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":862704,"/size":96,"@id":"VirtualQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1268512,"/size":48,"@id":"WilFailureWatcherSuspend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1664336,"/size":48,"@id":"_guard_dispatch_icall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1649344,"/size":32,"@id":"ucal_getType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1664352,"/size":48,"@id":"_guard_dispatch_icall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1649360,"/size":32,"@id":"ucal_getType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1154672,"/size":80,"@id":"wil_details_RecordFeatureUsageCallbackUm"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1520116,"/size":124,"@id":"??0?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@QEAA@PEAUTestRecoveryContext@12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1331076,"/size":52,"@id":"?ChangeThreadToken@AutoNoImpersonateDuringScope@Common@@AEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":857984,"/size":100,"@id":"?GetEffectiveToken@CommonHelper@@SAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1654816,"/size":32,"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1654832,"/size":32,"@id":"?PAL_BluetoothFindFirstRadio@Nfp@@YAPEAXPEBU_BLUETOOTH_FIND_RADIO_PARAMS@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1036136,"/size":124,"@id":"?SchemeTypeFromStringA@@YA?AW4URL_SCHEME@@PEBDK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1086928,"/size":64,"@id":"?SetValue@RegistryKey@Common@@QEAAJPEBGPEBXKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155912,"/size":40,"@id":"?TrimEndWhiteSpace@URL_STRING@@QEAAXXZ"}

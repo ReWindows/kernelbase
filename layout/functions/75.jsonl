@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1267308,"/size":236,"@id":"?resume@failure_subscription_manager@details@wil@@QEAAXKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1566448,"/size":228,"@id":"?try_promote_unused_onlastprocess_feature@registry_store@fc@@QEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":972400,"/size":84,"@id":"BasepIoCompletionSimple"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1675749,"/size":16,"@id":"BasepNotifyTrackingService$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1635456,"/size":448,"@id":"GetNumaNodeProcessorMask2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1675765,"/size":16,"@id":"BasepNotifyTrackingService$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1635472,"/size":448,"@id":"GetNumaNodeProcessorMask2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":804048,"/size":144,"@id":"GetNumberFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":813824,"/size":288,"@id":"OutputDebugStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1387264,"/size":16,"@id":"PackagePublisherIdFromPublisher"}

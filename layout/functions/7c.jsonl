@@ -4,14 +4,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1179464,"/size":160,"@id":"?AddFieldInfo@?$EventMetadataBuilder@V?$vector@EV?$allocator@E@std@@@std@@@tld@@AEAAXEW4Type@2@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":798240,"/size":128,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1324360,"/size":124,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValAccTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648832,"/size":32,"@id":"?GetIslandCount@@YAKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648848,"/size":32,"@id":"?GetIslandCount@@YAKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1210688,"/size":60,"@id":"?IsOpcodeSupported@um_io_ring@ioring_impl@@QEAA_NW4IORING_OP_CODE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481784,"/size":88,"@id":"?OnTimer@FeatureStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":737108,"/size":504,"@id":"?ReadData@TipRegistryStorage@details@tip2@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@IU_GUID@@W4TestProperties@@AEAW4TestFlags@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1568240,"/size":192,"@id":"?write_name@json_writer@details@fc_tson@@AEAAXPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1246512,"/size":64,"@id":"BaseCleanupAppcompatCacheSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1121456,"/size":964,"@id":"BasepCheckCopyChunkFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1674680,"/size":162,"@id":"FindFirstFileNameW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1674696,"/size":162,"@id":"FindFirstFileNameW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1220560,"/size":160,"@id":"GetProcessShutdownParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380656,"/size":96,"@id":"GetStagedPackagePathByFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1252112,"/size":48,"@id":"GetThreadEnabledXStateFeatures"}
@@ -22,5 +22,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":862800,"/size":304,"@id":"QueueUserAPC2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576488,"/size":456,"@id":"UnicodeToUTF7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1388000,"/size":112,"@id":"VerifyPackagePublisherA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1663600,"/size":48,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1663616,"/size":48,"@id":"__security_check_cookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796372,"/size":232,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

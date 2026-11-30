@@ -9,13 +9,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1209228,"/size":196,"@id":"BasepBaseCopyStreamStartActivity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503248,"/size":2212,"@id":"BasepGetNamedObjectDirectoryForToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1108064,"/size":224,"@id":"BasepIoCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1655088,"/size":19,"@id":"CStdStubBuffer_QueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1655104,"/size":19,"@id":"CStdStubBuffer_QueryInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1203796,"/size":148,"@id":"CloseAllProcessHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1202544,"/size":13,"@id":"GetCustomAccentLoadStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":826448,"/size":368,"@id":"GetFileType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1070496,"/size":16,"@id":"GetVersion_Win8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1228744,"/size":84,"@id":"IsAreThereVisibleLogoffScriptsInternalWorkerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1666000,"/size":32,"@id":"LoadResource$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1666016,"/size":32,"@id":"LoadResource$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1292496,"/size":320,"@id":"MinSortGetSortKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1056480,"/size":132,"@id":"OpenPackageInfoByFullNameForMachine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171872,"/size":1664,"@id":"RegSetKeySecurity"}
@@ -24,4 +24,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1229134,"/size":18,"@id":"__imp_load_GetPreviousFgPolicyRefreshInfoInternalWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1231311,"/size":139,"@id":"__imp_load_SRCacheContext_Open"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1331840,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0589e553dbdbe3854d0b1de734ee5d2e> >::NotifyFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1659328,"/size":15,"@id":"wsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659344,"/size":15,"@id":"wsprintfA"}

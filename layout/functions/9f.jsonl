@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1552024,"/size":172,"@id":"?WriteUint@?$Writer@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@IEAA_NI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1233888,"/size":32,"@id":"?ext_ms_win_security_lsaadtpriv_l1_1_0_LsapAddClaimsToAdtParamsAt@@YAJPEAU_CLAIM_SECURITY_ATTRIB_INFO_FROM_TOKEN@@PEAU_SE_ADT_PARAMETER_ARRAY@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":976912,"/size":448,"@id":"ConsoleCallServerWithBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648176,"/size":80,"@id":"FmsGetGdiLogicalFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648192,"/size":80,"@id":"FmsGetGdiLogicalFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1109968,"/size":192,"@id":"GetFileAttributesExFromAppW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1380768,"/size":112,"@id":"GetIdForPackageDependencyContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1041232,"/size":16,"@id":"GetOverlappedResult_Win7"}
@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1208892,"/size":136,"@id":"QueryChpeConfiguration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1124224,"/size":96,"@id":"QueryIdleProcessorCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":959584,"/size":288,"@id":"SetHandleInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1659904,"/size":48,"@id":"VidCreateExoPartition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1659920,"/size":48,"@id":"VidCreateExoPartition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1417536,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c2bfac048f38f734398233ac42c3cb40> >::NotifyFailure"}

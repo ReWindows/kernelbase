@@ -18,17 +18,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":558224,"/size":876,"@id":"BasepGetVolumeDosLetterNameFromNTName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493152,"/size":476,"@id":"CreateSemaphoreExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1242560,"/size":80,"@id":"ForceSyncFgPolicyInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648592,"/size":19,"@id":"GdipCreateBitmapFromGraphics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1648608,"/size":19,"@id":"GdipCreateBitmapFromGraphics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39024,"/size":188,"@id":"GetNamedLocaleHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":917872,"/size":96,"@id":"GetSystemDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96512,"/size":3520,"@id":"InternalLcidToName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1651136,"/size":24,"@id":"NetpManageMachineSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1651152,"/size":24,"@id":"NetpManageMachineSecret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1571760,"/size":112,"@id":"ObjectDeleteAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1079808,"/size":32,"@id":"PerfpAllocateMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1327808,"/size":160,"@id":"PublishStateChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1658592,"/size":31,"@id":"QueryAssociations"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1658608,"/size":31,"@id":"QueryAssociations"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1064096,"/size":48,"@id":"SetSecurityDescriptorControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629088,"/size":204,"@id":"StmWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1387648,"/size":128,"@id":"VerifyPackageId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1661952,"/size":7,"@id":"ldap_abandon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1661968,"/size":7,"@id":"ldap_abandon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1544016,"/size":15,"@id":"wistd::__function::__func<`FeatureTuningInitializeGlobals'::`5'::<lambda_2>,long __cdecl(fc::vector_nothrow<unsigned int> &,unsigned __int64 *)>::operator()"}

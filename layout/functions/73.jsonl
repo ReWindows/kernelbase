@@ -9,12 +9,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1325264,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":744808,"/size":72,"@id":"?RtlFreeFastFailOnErr@details_abi@tip2@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1558736,"/size":272,"@id":"?parse@callback_parser@fc_tson@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1619096,"/size":2676,"@id":"BasepCreateAppContainerObjectDirectories"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1622656,"/size":500,"@id":"CreateAppSiloToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1619112,"/size":2676,"@id":"BasepCreateAppContainerObjectDirectories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1622672,"/size":500,"@id":"CreateAppSiloToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501792,"/size":416,"@id":"CreateMutexW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717824,"/size":48,"@id":"GetTickCount64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1114960,"/size":144,"@id":"PathRemoveBlanksA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174924,"/size":1044,"@id":"QueryValueInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655344,"/size":80,"@id":"StrCmpICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1657616,"/size":21,"@id":"UrlEscapeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1657632,"/size":21,"@id":"UrlEscapeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1240639,"/size":139,"@id":"__imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW"}

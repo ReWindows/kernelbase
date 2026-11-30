@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1550424,"/size":48,"@id":"?Uint@?$PrettyWriter@Vjson_write_buffer@fc_tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658752,"/size":16,"@id":"?_Destroy@?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip2@@U?$allocator@VStoredTipReportingInfo@details@tip2@@@details_abi@3@@std@@EEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1156336,"/size":304,"@id":"DeleteStateContainerValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1653712,"/size":7,"@id":"EapTls_SaveUserCredentials"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1631696,"/size":304,"@id":"GetApiSetModuleBaseName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1653728,"/size":7,"@id":"EapTls_SaveUserCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1631712,"/size":304,"@id":"GetApiSetModuleBaseName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1434512,"/size":16,"@id":"GetConsoleCommandHistoryLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839840,"/size":32,"@id":"IsDebuggerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616576,"/size":96,"@id":"PcwRegisterCounterSet"}
@@ -17,6 +17,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":941428,"/size":259,"@id":"PsspValidateWin32WalkMarker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1168448,"/size":1516,"@id":"RemoveExtensionProgIds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80960,"/size":1824,"@id":"SHLoadIndirectStringInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1610548,"/size":124,"@id":"SaveProcessHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1610564,"/size":124,"@id":"SaveProcessHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1225896,"/size":18,"@id":"__imp_load_BaseRegUnLoadKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1238466,"/size":139,"@id":"__imp_load_BasepPostSuccessAppXExtension"}
