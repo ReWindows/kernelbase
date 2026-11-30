@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17376,"/size":64,"@id":"GetPackageContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823827,"/size":93,"@id":"GetVolumeInformationA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458404,"/size":264,"@id":"MapHalfKana"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718784,"/size":48,"@id":"SetLastConsoleEventActive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718912,"/size":48,"@id":"SetLastConsoleEventActive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383488,"/size":64,"@id":"StrIsIntlEqualW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510352,"/size":32,"@id":"__imp_load_TermsrvOpenRegEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498608,"/size":208,"@id":"_invalid_parameter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720820,"/size":210,"@id":"doexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720948,"/size":210,"@id":"doexit"}
