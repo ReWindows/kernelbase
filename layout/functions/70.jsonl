@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":113200,"/size":64,"@id":"??$Allocate@E@ARI@@YAPEAE_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":786912,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586112,"/size":24,"@id":"?GetHResultFromError@Common@@YAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586160,"/size":24,"@id":"?GetHResultFromError@Common@@YAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89708,"/size":464,"@id":"?_PrivOpenRelativeUSKeyW@@YAJPEAUtagUSKEY@@PEBGKH0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":981328,"/size":92,"@id":"AddConsoleAliasA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":985124,"/size":144,"@id":"ConsoleCleanupConnectionState"}
@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":868064,"/size":144,"@id":"PoolPerAppKeyStateInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1068080,"/size":6,"@id":"WdiAddFileToInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46928,"/size":176,"@id":"WriteConsoleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565937,"/size":18,"@id":"__imp_load_BaseRegRestoreKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540688,"/size":16,"@id":"sqlite3_snprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565985,"/size":18,"@id":"__imp_load_BaseRegRestoreKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540736,"/size":16,"@id":"sqlite3_snprintf"}

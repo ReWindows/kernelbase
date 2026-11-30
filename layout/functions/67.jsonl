@@ -18,5 +18,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":290832,"/size":176,"@id":"PathFindFileNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154128,"/size":96,"@id":"RegCreateKeyExW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1018944,"/size":256,"@id":"SetCommConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589325,"/size":27,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581868,"/size":60,"@id":"wil::details::lambda_call<<lambda_d63ffb1015535a097a2a550b8dbdc9aa> >::~lambda_call<<lambda_d63ffb1015535a097a2a550b8dbdc9aa> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589373,"/size":27,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581916,"/size":60,"@id":"wil::details::lambda_call<<lambda_d63ffb1015535a097a2a550b8dbdc9aa> >::~lambda_call<<lambda_d63ffb1015535a097a2a550b8dbdc9aa> >"}

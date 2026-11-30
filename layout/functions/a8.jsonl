@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":851592,"/size":88,"@id":"BasepFreeActivationContextActivationBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38016,"/size":296,"@id":"BasepOpenLowBoxRootDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136832,"/size":384,"@id":"CreateDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346804,"/size":292,"@id":"EnumStateInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346852,"/size":292,"@id":"EnumStateInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":982048,"/size":128,"@id":"GetConsoleAliasExesInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156352,"/size":304,"@id":"GetFileAttributesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542576,"/size":128,"@id":"GetFileVersionInfoSizeExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542624,"/size":128,"@id":"GetFileVersionInfoSizeExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":906208,"/size":176,"@id":"GetPackageInstallTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":789984,"/size":240,"@id":"GetStringTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1065088,"/size":9,"@id":"ILIsEqual"}
@@ -17,6 +17,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1062848,"/size":16,"@id":"MsiLocateComponentW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":966108,"/size":36,"@id":"PerfpIsWildcardInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":910400,"/size":736,"@id":"RefreshPackageInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569036,"/size":139,"@id":"__imp_load_DsBindWithSpnExWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568874,"/size":18,"@id":"__imp_load_GetAppliedGPOListInternalAWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569084,"/size":139,"@id":"__imp_load_DsBindWithSpnExWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568922,"/size":18,"@id":"__imp_load_GetAppliedGPOListInternalAWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1064768,"/size":41,"@id":"pSetupConcatenatePaths"}

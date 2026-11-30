@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":900832,"/size":592,"@id":"GetPackageFamilyNameFromProgId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1057648,"/size":52,"@id":"LookupAccountSidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":958496,"/size":208,"@id":"PerfDecrementULongCounterValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463456,"/size":64,"@id":"PrivilegeCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561856,"/size":80,"@id":"SetThreadPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463504,"/size":64,"@id":"PrivilegeCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561904,"/size":80,"@id":"SetThreadPriorityBoost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190704,"/size":112,"@id":"StrCSpnW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5776,"/size":108,"@id":"StrRChrIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565184,"/size":139,"@id":"__imp_load_BaseRegFlushKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565883,"/size":18,"@id":"__imp_load_RemoteRegQueryMultipleValuesWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565232,"/size":139,"@id":"__imp_load_BaseRegFlushKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565931,"/size":18,"@id":"__imp_load_RemoteRegQueryMultipleValuesWrapper"}

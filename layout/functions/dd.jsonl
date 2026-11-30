@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":916600,"/size":848,"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307044,"/size":88,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245104,"/size":84,"@id":"GetGeoInfoFromGeoId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399808,"/size":192,"@id":"GetModuleInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470096,"/size":132,"@id":"GetNumberFormatEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498200,"/size":216,"@id":"GetRegionName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399856,"/size":192,"@id":"GetModuleInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470144,"/size":132,"@id":"GetNumberFormatEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498248,"/size":216,"@id":"GetRegionName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1028096,"/size":240,"@id":"MapViewOfFile3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425584,"/size":352,"@id":"MapViewOfFileExNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425632,"/size":352,"@id":"MapViewOfFileExNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851728,"/size":64,"@id":"QueryThreadpoolStackInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":871184,"/size":112,"@id":"RegDeleteTreeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1065184,"/size":19,"@id":"SHBindToParent"}

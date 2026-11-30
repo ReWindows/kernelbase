@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1057008,"/size":120,"@id":"BuildTrusteeWithObjectsAndSidA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":997712,"/size":208,"@id":"EnumResourceLanguagesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1010352,"/size":208,"@id":"GetNamedPipeInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484592,"/size":32,"@id":"GetSecurityDescriptorLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484640,"/size":32,"@id":"GetSecurityDescriptorLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":849808,"/size":292,"@id":"MinSortFindString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1063920,"/size":32,"@id":"PSPropertyBag_ReadRECTL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":967332,"/size":172,"@id":"PerfpReplyNotification"}
