@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":277680,"/size":232,"@id":"GetCPFileNameFromRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105920,"/size":128,"@id":"GetDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37024,"/size":56,"@id":"GetPackageOSMaxVersionTested"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846352,"/size":10,"@id":"GetStorageSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846240,"/size":10,"@id":"GetStorageSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506532,"/size":92,"@id":"IsSHCoCreateInstanceWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":778880,"/size":64,"@id":"IsSideloadingPolicyApplied"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221200,"/size":112,"@id":"NlsGetACPFromLocale"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":348960,"/size":292,"@id":"UrlUnescapeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158848,"/size":16,"@id":"WaitForSingleObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500944,"/size":32,"@id":"__imp_load_BaseUpdateAppcompatCacheWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508208,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l4_1_0_LsaEnumerateTrustedDomains"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508192,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l4_1_0_LsaEnumerateTrustedDomains"}
