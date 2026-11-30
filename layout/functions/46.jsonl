@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":552096,"/size":137,"@id":"?Create@StateLock@@SAJPEAXPEAPEAU_HSTATE_LOCK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223492,"/size":299,"@id":"?EnumKey@RegistryKey@Common@@QEAAJKAEAVStringBuffer@2@PEAU_FILETIME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137020,"/size":215,"@id":"?FeedFileServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618336,"/size":136,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_RefreshPackageInfoPpgStatic@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618336,"/size":140,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_RefreshPackageInfoPpgStatic@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36272,"/size":48,"@id":"?GetResourceId@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":958196,"/size":32,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":958928,"/size":192,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}

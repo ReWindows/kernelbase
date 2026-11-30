@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1082204,"/size":220,"@id":"?LogDMRRefreshPackageInfoFailed@DependencyMiniRepository@ARI@@YAXPEBGJ0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619008,"/size":200,"@id":"?RecordFeatureUsageCallback@details@wil@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619012,"/size":200,"@id":"?RecordFeatureUsageCallback@details@wil@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236108,"/size":633,"@id":"?TryOpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724936,"/size":148,"@id":"?finish@write_buffer@tson@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1178976,"/size":64,"@id":"AddAuditAccessAce"}

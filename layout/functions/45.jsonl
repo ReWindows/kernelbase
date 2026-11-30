@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61040,"/size":40,"@id":"?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1057164,"/size":224,"@id":"?LogReadSettingError@Logging@@SAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":700480,"/size":32,"@id":"?Provider@TestInProductionTelemetry@details@tip@@SAQEBU_tlgProvider_t@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619208,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MRTDynamicPackageFix@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619212,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MRTDynamicPackageFix@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144732,"/size":148,"@id":"?WerpHeapGetBlockFromFreeList@@YAPEAU_WER_HEAP_BLOCK_HEADER@@PEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593744,"/size":32,"@id":"?api_ms_win_core_winrt_l1_1_0_RoActivateInstance@@YAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528272,"/size":32,"@id":"AreFileApisANSI"}

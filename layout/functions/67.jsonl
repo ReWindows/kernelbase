@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":692448,"/size":164,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239028,"/size":108,"@id":"?GetTargetLength@ReservedForLocalUse@@YAKPEAPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220604,"/size":110,"@id":"?InsertChars@StringBuilder@Common@@QEAAJKPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619796,"/size":144,"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619800,"/size":144,"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429176,"/size":611,"@id":"?SHUrlParse@@YAJPEBG0PEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1165632,"/size":112,"@id":"AddConsoleAliasW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307272,"/size":148,"@id":"AllocTables"}

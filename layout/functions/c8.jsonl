@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":751872,"/size":32,"@id":"LocalFree$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":759358,"/size":34,"@id":"MergeLNFixedVerInfo$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493104,"/size":192,"@id":"OpenMutexW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618604,"/size":190,"@id":"PackageVersionAndArchitectureFromPackageFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618608,"/size":190,"@id":"PackageVersionAndArchitectureFromPackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565040,"/size":68,"@id":"PerfDeleteInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420160,"/size":240,"@id":"RegDeleteValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1175968,"/size":112,"@id":"SetConsoleWindowInfo"}
