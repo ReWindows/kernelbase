@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":518784,"/size":10,"@id":"?ReadPolicy@@YAJW4UpdatePolicy@@PEAPEAUUpdatePolicyValue@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847488,"/size":14,"@id":"GdipGetCompositingMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518800,"/size":10,"@id":"?ReadPolicy@@YAJW4UpdatePolicy@@PEAPEAUUpdatePolicyValue@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847504,"/size":14,"@id":"GdipGetCompositingMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380496,"/size":956,"@id":"GetComputerNameExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523950,"/size":32,"@id":"GetVolumeInformationByHandleW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743104,"/size":176,"@id":"PathSearchAndQualifyA"}
@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":667712,"/size":64,"@id":"QuirkIsEnabled2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644544,"/size":64,"@id":"RefreshPolicyExInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53772,"/size":500,"@id":"RetrieveTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518032,"/size":4,"@id":"SampGetLoopbackObjectClassId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518048,"/size":4,"@id":"SampGetLoopbackObjectClassId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":740724,"/size":34,"@id":"StrSlash#1"}

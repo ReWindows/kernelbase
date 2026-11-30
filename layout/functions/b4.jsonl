@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6904,"/size":56,"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBGAEBUCOMMON_STRING@2@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250000,"/size":80,"@id":"?Verify@_ALTERNATE_PATH@DependencyMiniRepository@ARI@@QEBAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217392,"/size":328,"@id":"CreateEventA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519296,"/size":6,"@id":"CurrentDateTimeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519344,"/size":6,"@id":"CurrentDateTimeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420112,"/size":100,"@id":"DelayLoadFailureHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844384,"/size":15,"@id":"ElfRegisterEventSourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691536,"/size":96,"@id":"EnumDateFormatsExW"}
