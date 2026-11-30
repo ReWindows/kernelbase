@@ -21,4 +21,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1691756,"/size":32,"@id":"WerpGetFlags$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718512,"/size":420,"@id":"WerpUnregisterMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1251419,"/size":18,"@id":"__imp_load_PerfRegEnumKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636260,"/size":140,"@id":"wil_details_AreDependenciesEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1636264,"/size":136,"@id":"wil_details_AreDependenciesEnabled"}
