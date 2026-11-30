@@ -21,7 +21,7 @@
 {"/rva":2087960,"/size":0,"/vaddr":6444538904,"@id":"??_C@_0BC@NDOGJKMM@FwSetResolveFlags@"}
 {"/rva":2263104,"/size":0,"/vaddr":6444714048,"@id":"??_C@_0BC@OCGJEOGD@FreeEapAuthPacket@"}
 {"/rva":2278944,"/size":0,"/vaddr":6444729888,"@id":"??_C@_0BD@HBNAOLNO@WinBioCloseSession@"}
-{"/rva":2332824,"/size":0,"/vaddr":6444783768,"@id":"??_C@_0BD@LODOGABJ@WHvDeletePartition@"}
+{"/rva":2332720,"/size":0,"/vaddr":6444783664,"@id":"??_C@_0BD@LODOGABJ@WHvDeletePartition@"}
 {"/rva":1769632,"/size":0,"/vaddr":6444220576,"@id":"??_C@_0BE@DEEHFDMF@RemovePackageStatus@"}
 {"/rva":1831768,"/size":0,"/vaddr":6444282712,"@id":"??_C@_0BE@JILAKDFG@GetXapStateRootPath@"}
 {"/rva":2210904,"/size":0,"/vaddr":6444661848,"@id":"??_C@_0BE@LLGALDFO@SamITransformClaims@"}

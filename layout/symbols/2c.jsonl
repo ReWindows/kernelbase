@@ -53,7 +53,7 @@
 {"/rva":1961928,"/size":0,"/vaddr":6444412872,"@id":"??_C@_0BO@LPKEHOAD@ext?9ms?9win?9uiacore?9l1?91?90?4dll@"}
 {"/rva":2295216,"/size":0,"/vaddr":6444746160,"@id":"??_C@_0BO@NPGHCAOL@sqlite3_table_column_metadata@"}
 {"/rva":2120496,"/size":0,"/vaddr":6444571440,"@id":"??_C@_0BP@JJOGOKC@LsaITransformAuthorizationData@"}
-{"/rva":2332928,"/size":0,"/vaddr":6444783872,"@id":"??_C@_0CA@CGFBBOCL@WHvGetVirtualProcessorRegisters@"}
+{"/rva":2332832,"/size":0,"/vaddr":6444783776,"@id":"??_C@_0CA@CGFBBOCL@WHvGetVirtualProcessorRegisters@"}
 {"/rva":2067048,"/size":0,"/vaddr":6444517992,"@id":"??_C@_0CA@NNNCLDOD@EdpAuditLogApplicationGenerated@"}
 {"/rva":1899464,"/size":0,"/vaddr":6444350408,"@id":"??_C@_0CB@NGLCPHLE@GetBcp47TagFromPackageFamilyNam@"}
 {"/rva":2241848,"/size":0,"/vaddr":6444692792,"@id":"??_C@_0CC@LDJEPCK@UiaGetReservedMixedAttributeVal@"}

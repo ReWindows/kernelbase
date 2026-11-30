@@ -59,7 +59,7 @@
 {"/rva":2078424,"/size":0,"/vaddr":6444529368,"@id":"??_C@_0BN@MHKPOLOK@EdpAllowFileAccessForProcess@"}
 {"/rva":1779968,"/size":0,"/vaddr":6444230912,"@id":"??_C@_0BN@PHCJBJML@InternalCallerIsAppContainer@"}
 {"/rva":1905192,"/size":0,"/vaddr":6444356136,"@id":"??_C@_0BO@LNHJCPAH@InitPropVariantFromCLSIDArray@"}
-{"/rva":2333184,"/size":0,"/vaddr":6444784128,"@id":"??_C@_0BP@NMOKDIEN@WHvGetVirtualProcessorCounters@"}
+{"/rva":2333096,"/size":0,"/vaddr":6444784040,"@id":"??_C@_0BP@NMOKDIEN@WHvGetVirtualProcessorCounters@"}
 {"/rva":2218960,"/size":0,"/vaddr":6444669904,"@id":"??_C@_0CA@DINGGOED@SetupDiGetDeviceInfoListDetailW@"}
 {"/rva":2200752,"/size":0,"/vaddr":6444651696,"@id":"??_C@_0CA@FJJCAGNI@RegisterThreadForPauseInjection@"}
 {"/rva":2017808,"/size":0,"/vaddr":6444468752,"@id":"??_C@_0CA@MCGEIFBE@SetApplicationManifestLanguages@"}

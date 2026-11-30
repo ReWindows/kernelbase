@@ -256,7 +256,7 @@
 {"/rva":575808,"/size":0,"/vaddr":6443026752,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveUserColorSetPreference"}
 {"/rva":574464,"/size":0,"/vaddr":6443025408,"@id":"ext_ms_win_winrt_storage_l1_2_3_QueryStorageAccess_FullTrustCaller_ForToken"}
 {"/rva":574800,"/size":0,"/vaddr":6443025744,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_Wwan2CloseHandle"}
-{"/rva":2547480,"/size":0,"/vaddr":6444998424,"@id":"hLocaleKey"}
+{"/rva":2547472,"/size":0,"/vaddr":6444998416,"@id":"hLocaleKey"}
 {"/procedure_size":6,"/rva":542912,"/size":6,"/vaddr":6442993856,"@id":"lineAccept"}
 {"/procedure_size":3,"/rva":531136,"/size":3,"/vaddr":6442982080,"@id":"pSetupGetGlobalFlags"}
 {"/procedure_size":3,"/rva":522592,"/size":3,"/vaddr":6442973536,"@id":"wscProductInfoFree"}

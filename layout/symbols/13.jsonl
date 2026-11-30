@@ -18,7 +18,7 @@
 {"/rva":2109224,"/size":0,"/vaddr":6444560168,"@id":"??_C@_0BE@BJGOIHCO@SymGetSymFromAddr64@"}
 {"/rva":2287200,"/size":0,"/vaddr":6444738144,"@id":"??_C@_0BE@CPGDDIOD@GopherGetAttributeA@"}
 {"/rva":2249944,"/size":0,"/vaddr":6444700888,"@id":"??_C@_0BE@JIJDGBDC@IsCharAlphaNumericW@"}
-{"/rva":2333336,"/size":0,"/vaddr":6444784280,"@id":"??_C@_0BE@MEGHPKCE@WHvRequestInterrupt@"}
+{"/rva":2333160,"/size":0,"/vaddr":6444784104,"@id":"??_C@_0BE@MEGHPKCE@WHvRequestInterrupt@"}
 {"/rva":2299728,"/size":0,"/vaddr":6444750672,"@id":"??_C@_0BE@ONFHFFA@sqlite3_bind_text64@"}
 {"/rva":2029976,"/size":0,"/vaddr":6444480920,"@id":"??_C@_0BE@PEAKNBBF@CM_Delete_Class_Key@"}
 {"/rva":2049504,"/size":0,"/vaddr":6444500448,"@id":"??_C@_0BF@BIBGCHH@DevObjRestartDevices@"}

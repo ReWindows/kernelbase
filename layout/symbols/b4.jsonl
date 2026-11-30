@@ -36,7 +36,7 @@
 {"/rva":2066272,"/size":0,"/vaddr":6444517216,"@id":"??_C@_0BI@IKGHABLJ@TravelLogCreateInstance@"}
 {"/rva":2265632,"/size":0,"/vaddr":6444716576,"@id":"??_C@_0BI@JENBPJAA@WcmSetOperatorCycleData@"}
 {"/rva":2185184,"/size":0,"/vaddr":6444636128,"@id":"??_C@_0BJ@EPEGAMKJ@PSRegisterPropertySchema@"}
-{"/rva":2332376,"/size":0,"/vaddr":6444783320,"@id":"??_C@_0BK@DCIDCCLM@D3DKMTDestroyDCFromMemory@"}
+{"/rva":2332488,"/size":0,"/vaddr":6444783432,"@id":"??_C@_0BK@DCIDCCLM@D3DKMTDestroyDCFromMemory@"}
 {"/rva":1885168,"/size":0,"/vaddr":6444336112,"@id":"??_C@_0BK@IGCLCIIJ@MsaUI_CreateClientContext@"}
 {"/rva":2093064,"/size":0,"/vaddr":6444544008,"@id":"??_C@_0BL@FPHLDINN@FaxRegisterForServerEvents@"}
 {"/rva":2310048,"/size":0,"/vaddr":6444760992,"@id":"??_C@_0BM@IEDOFBAJ@WlanGetAvailableNetworkList@"}

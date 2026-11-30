@@ -41,10 +41,10 @@
 {"/rva":2083744,"/size":0,"/vaddr":6444534688,"@id":"??_C@_0BI@NJPIGKMI@FwTriggerUnregisterWait@"}
 {"/rva":2319880,"/size":0,"/vaddr":6444770824,"@id":"??_C@_0BI@OABJPCOL@ShutdownPlatformLibrary@"}
 {"/rva":1813712,"/size":0,"/vaddr":6444264656,"@id":"??_C@_0BJ@FGIGLEOL@LsaLookupUserAccountType@"}
-{"/rva":2332312,"/size":0,"/vaddr":6444783256,"@id":"??_C@_0BJ@FHEKHAML@FreeDeviceClaimsResponse@"}
+{"/rva":2332344,"/size":0,"/vaddr":6444783288,"@id":"??_C@_0BJ@FHEKHAML@FreeDeviceClaimsResponse@"}
 {"/rva":1863184,"/size":0,"/vaddr":6444314128,"@id":"??_C@_0BJ@IABIHJDF@NtGdiConvertMetafileRect@"}
 {"/rva":2088432,"/size":0,"/vaddr":6444539376,"@id":"??_C@_0BJ@JEMLFHLP@FwOpenOfflinePolicyStore@"}
-{"/rva":2332480,"/size":0,"/vaddr":6444783424,"@id":"??_C@_0BJ@LLOBBNDO@D3DKMTOpenAdapterFromHdc@"}
+{"/rva":2332408,"/size":0,"/vaddr":6444783352,"@id":"??_C@_0BJ@LLOBBNDO@D3DKMTOpenAdapterFromHdc@"}
 {"/rva":2258000,"/size":0,"/vaddr":6444708944,"@id":"??_C@_0BK@BKOLAPNB@DeleteAppContainerProfile@"}
 {"/rva":1897456,"/size":0,"/vaddr":6444348400,"@id":"??_C@_0BK@FANCBHNC@RasChapExt_InvokeConfigUI@"}
 {"/rva":2219944,"/size":0,"/vaddr":6444670888,"@id":"??_C@_0BK@GFJFBLPL@SetupDiCallClassInstaller@"}
@@ -52,7 +52,7 @@
 {"/rva":1918256,"/size":0,"/vaddr":6444369200,"@id":"??_C@_0BL@EPEICHDE@MinCredGetLogonCredentials@"}
 {"/rva":1890472,"/size":0,"/vaddr":6444341416,"@id":"??_C@_0BL@FONPMPPJ@ShutdownBlockReasonDestroy@"}
 {"/rva":1794776,"/size":0,"/vaddr":6444245720,"@id":"??_C@_0BM@IBNMMMAA@WindowsCompareStringOrdinal@"}
-{"/rva":2332592,"/size":0,"/vaddr":6444783536,"@id":"??_C@_0BM@IDINEFHB@WHvEmulatorTryMmioEmulation@"}
+{"/rva":2332656,"/size":0,"/vaddr":6444783600,"@id":"??_C@_0BM@IDINEFHB@WHvEmulatorTryMmioEmulation@"}
 {"/rva":1770200,"/size":0,"/vaddr":6444221144,"@id":"??_C@_0BM@KGHJNNIA@RemovePackageFromFamilyXref@"}
 {"/rva":1901872,"/size":0,"/vaddr":6444352816,"@id":"??_C@_0BN@GICAAGPL@CflGetTransitionScenarioData@"}
 {"/rva":1837392,"/size":0,"/vaddr":6444288336,"@id":"??_C@_0BN@IMKKDLLI@AuthzrExtFreeResourceManager@"}

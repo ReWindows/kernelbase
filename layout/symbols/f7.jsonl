@@ -26,7 +26,7 @@
 {"/rva":2169584,"/size":0,"/vaddr":6444620528,"@id":"??_C@_0BH@BFGPGFHB@LPSAFEARRAY_UserFree64@"}
 {"/rva":2243616,"/size":0,"/vaddr":6444694560,"@id":"??_C@_0BH@MJKAAHJJ@ReadPolicyWithFallback@"}
 {"/rva":2226072,"/size":0,"/vaddr":6444677016,"@id":"??_C@_0BH@PBFIPNAE@SLSetCurrentProductKey@"}
-{"/rva":2332880,"/size":0,"/vaddr":6444783824,"@id":"??_C@_0BH@PKIEEMGK@WHvRunVirtualProcessor@"}
+{"/rva":2332984,"/size":0,"/vaddr":6444783928,"@id":"??_C@_0BH@PKIEEMGK@WHvRunVirtualProcessor@"}
 {"/rva":2124288,"/size":0,"/vaddr":6444575232,"@id":"??_C@_0BI@ELJEELMB@GetIStoreForAccountGuid@"}
 {"/rva":2240496,"/size":0,"/vaddr":6444691440,"@id":"??_C@_0BI@HLELHHNJ@TpmCertGetEkCertFromWeb@"}
 {"/rva":2106280,"/size":0,"/vaddr":6444557224,"@id":"??_C@_0BI@JKOAIMCJ@HttpCreateServerSession@"}
@@ -64,7 +64,7 @@
 {"/rva":2308192,"/size":0,"/vaddr":6444759136,"@id":"??_C@_0CJ@ILMOGNPK@WlanProfileIpConfigurationGetAd@"}
 {"/rva":2090344,"/size":0,"/vaddr":6444541288,"@id":"??_C@_0CJ@JLKPHNHO@CalculateOpenPortOrAuthAppAddrS@"}
 {"/rva":1967088,"/size":0,"/vaddr":6444418032,"@id":"??_C@_0CO@FFALABHI@ext?9ms?9win?9rtcore?9ntuser?9syspar@"}
-{"/rva":2332512,"/size":0,"/vaddr":6444783456,"@id":"??_C@_0CP@CFIMNFEO@D3DKMTQueryRemoteVidPnSourceFro@"}
+{"/rva":2332440,"/size":0,"/vaddr":6444783384,"@id":"??_C@_0CP@CFIMNFEO@D3DKMTQueryRemoteVidPnSourceFro@"}
 {"/rva":1968968,"/size":0,"/vaddr":6444419912,"@id":"??_C@_0DA@MBLEBDGG@ext?9ms?9win?9resources?9languageov@"}
 {"/rva":1834008,"/size":0,"/vaddr":6444284952,"@id":"??_C@_0DD@MPLAFGPD@IsPbmRegisterPlaybackManagerNot@"}
 {"/rva":1859320,"/size":0,"/vaddr":6444310264,"@id":"??_C@_0N@BPIHFHFN@GdiConvertDC@"}

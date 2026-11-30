@@ -45,7 +45,7 @@
 {"/rva":2298448,"/size":0,"/vaddr":6444749392,"@id":"??_C@_0BM@JIPKIKJF@sqlite3_create_collation_v2@"}
 {"/rva":2222968,"/size":0,"/vaddr":6444673912,"@id":"??_C@_0BN@DJBBFMLL@SHBindToFolderIDListParentEx@"}
 {"/rva":1784936,"/size":0,"/vaddr":6444235880,"@id":"??_C@_0BN@HHCJKKIB@GetFileAttributesTransactedW@"}
-{"/rva":2332744,"/size":0,"/vaddr":6444783688,"@id":"??_C@_0BN@MMKLGEJA@WHvCancelRunVirtualProcessor@"}
+{"/rva":2332688,"/size":0,"/vaddr":6444783632,"@id":"??_C@_0BN@MMKLGEJA@WHvCancelRunVirtualProcessor@"}
 {"/rva":1884600,"/size":0,"/vaddr":6444335544,"@id":"??_C@_0BN@PKGEOIHO@WNetConnectionDialog1WWorker@"}
 {"/rva":2311000,"/size":0,"/vaddr":6444761944,"@id":"??_C@_0BO@EABMFOFH@WFDSvcLowPrivCancelSessionInt@"}
 {"/rva":1899784,"/size":0,"/vaddr":6444350728,"@id":"??_C@_0BP@BPJGFDIG@OverlaySetPreferredUILanguages@"}

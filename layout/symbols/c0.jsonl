@@ -29,7 +29,7 @@
 {"/rva":2318424,"/size":0,"/vaddr":6444769368,"@id":"??_C@_0BI@BOGIMDEJ@WTSVirtualChannelOpenEx@"}
 {"/rva":2256080,"/size":0,"/vaddr":6444707024,"@id":"??_C@_0BI@CFLLDILB@GetLeapMonthOfLunarYear@"}
 {"/rva":2215704,"/size":0,"/vaddr":6444666648,"@id":"??_C@_0BI@GANMJJCF@IsDestinationReachableA@"}
-{"/rva":2332904,"/size":0,"/vaddr":6444783848,"@id":"??_C@_0BI@HLKIKGML@WHvSetPartitionProperty@"}
+{"/rva":2333008,"/size":0,"/vaddr":6444783952,"@id":"??_C@_0BI@HLKIKGML@WHvSetPartitionProperty@"}
 {"/rva":2185952,"/size":0,"/vaddr":6444636896,"@id":"??_C@_0BJ@BGDNCNIL@PSPropertyBag_ReadPOINTS@"}
 {"/rva":1809352,"/size":0,"/vaddr":6444260296,"@id":"??_C@_0BJ@BHPHFNFE@RegisterClipboardFormatA@"}
 {"/rva":2060904,"/size":0,"/vaddr":6444511848,"@id":"??_C@_0BJ@CEEEBHLI@RegisterExtendedControls@"}
@@ -44,7 +44,7 @@
 {"/rva":2274048,"/size":0,"/vaddr":6444724992,"@id":"??_C@_0BM@MHBJDCEB@WebSocketEndClientHandshake@"}
 {"/rva":2303240,"/size":0,"/vaddr":6444754184,"@id":"??_C@_0BN@GNDFOCBF@WinStationGetUserCredentials@"}
 {"/rva":1879320,"/size":0,"/vaddr":6444330264,"@id":"??_C@_0BN@KAJIENP@HcnUnregisterServiceCallback@"}
-{"/rva":2332208,"/size":0,"/vaddr":6444783152,"@id":"??_C@_0BO@CMCJPHKE@AntiTheftAckProtectionEnabled@"}
+{"/rva":2332152,"/size":0,"/vaddr":6444783096,"@id":"??_C@_0BO@CMCJPHKE@AntiTheftAckProtectionEnabled@"}
 {"/rva":2196632,"/size":0,"/vaddr":6444647576,"@id":"??_C@_0BP@OCDOLFEH@HTTP2ProcessRuntimePostedEvent@"}
 {"/rva":1891696,"/size":0,"/vaddr":6444342640,"@id":"??_C@_0CB@GFNAJNAP@InitializePointerDeviceInjectio@"}
 {"/rva":1803312,"/size":0,"/vaddr":6444254256,"@id":"??_C@_0CB@HBKKKJEC@D3DKMTRemoveSurfaceFromSwapChai@"}

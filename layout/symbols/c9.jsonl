@@ -25,7 +25,7 @@
 {"/rva":2319416,"/size":0,"/vaddr":6444770360,"@id":"??_C@_0BH@INPIKDMN@WTSEnumerateProcessesW@"}
 {"/rva":1770176,"/size":0,"/vaddr":6444221120,"@id":"??_C@_0BH@PLAOBNGP@RemoveExtensionProgIds@"}
 {"/rva":1867240,"/size":0,"/vaddr":6444318184,"@id":"??_C@_0BI@CALMEJPE@NtGdiEudcLoadUnloadLink@"}
-{"/rva":2332800,"/size":0,"/vaddr":6444783744,"@id":"??_C@_0BI@CCLFLAJM@WHvGetPartitionProperty@"}
+{"/rva":2332904,"/size":0,"/vaddr":6444783848,"@id":"??_C@_0BI@CCLFLAJM@WHvGetPartitionProperty@"}
 {"/rva":2319184,"/size":0,"/vaddr":6444770128,"@id":"??_C@_0BI@HKELCIGO@WTSGetListenerSecurityW@"}
 {"/rva":2158696,"/size":0,"/vaddr":6444609640,"@id":"??_C@_0BI@NACANHMF@NtdsPrepareForDsUpgrade@"}
 {"/rva":1810320,"/size":0,"/vaddr":6444261264,"@id":"??_C@_0BJ@BCCIDMK@GetPointerPenInfoHistory@"}

@@ -244,7 +244,7 @@
 {"/rva":574352,"/size":0,"/vaddr":6443025296,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetThemeInt"}
 {"/rva":574464,"/size":0,"/vaddr":6443025408,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerReportCloseHandle"}
 {"/rva":574464,"/size":0,"/vaddr":6443025408,"@id":"ext_ms_win_xaudio_platform_l1_1_0_GetAudioEndpointIdFromDeviceInterfaceId"}
-{"/rva":2542240,"/size":0,"/vaddr":6444993184,"@id":"gSystemInstallLang"}
+{"/rva":2544096,"/size":0,"/vaddr":6444995040,"@id":"gSystemInstallLang"}
 {"/rva":539936,"/size":0,"/vaddr":6442990880,"@id":"glIsShader"}
 {"/rva":1427112,"/size":0,"/vaddr":6443878056,"@id":"iCountry"}
 {"/procedure_size":6,"/rva":539424,"/size":6,"/vaddr":6442990368,"@id":"mmioAdvance"}
