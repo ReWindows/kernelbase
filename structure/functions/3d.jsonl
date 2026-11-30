@@ -10,6 +10,7 @@
 {"@id":"DirUnBind","symbol_ids":["DirUnBind","RestartDialog","RestartDialogEx"]}
 {"@id":"DoFormatNumber","symbol_ids":["DoFormatNumber"]}
 {"@id":"GetConstructedRegionName","symbol_ids":["GetConstructedRegionName"]}
+{"@id":"Icmp6CreateFile","symbol_ids":["Icmp6CreateFile"]}
 {"@id":"LocalOpenCurrentUser","symbol_ids":["LocalOpenCurrentUser"]}
 {"@id":"OpenGlobalizationUserSettingsKey_ForMua","symbol_ids":["OpenGlobalizationUserSettingsKey_ForMua"]}
 {"@id":"PathCchRemoveExtension","symbol_ids":["PathCchRemoveExtension"]}

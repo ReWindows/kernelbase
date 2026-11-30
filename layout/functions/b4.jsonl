@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114192,"/size":48,"@id":"?Close@AutoSysAppId@ProcessToken@ARI@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107468,"/size":39,"@id":"?FirstLiveSegment@@YAPEAGPEAGPEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":893892,"/size":288,"@id":"?FixRoamingTimestamps@RoamingTimestampFixer@@SAJPEAXAEBU_FILETIME@@11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893924,"/size":288,"@id":"?FixRoamingTimestamps@RoamingTimestampFixer@@SAJPEAXAEBU_FILETIME@@11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79788,"/size":531,"@id":"?GetByPackageFullName@Package_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGAEA_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536864,"/size":6,"@id":"?LsaOfflineOpenPolicyExternal@@YAJPEAG000PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354828,"/size":66,"@id":"?SetStringValue@RegistryKey@Common@@QEAAJPEBGAEBUCOMMON_STRING@2@K@Z"}
@@ -8,14 +8,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":262928,"/size":304,"@id":"CreateEventA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540384,"/size":6,"@id":"CurrentDateTimeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447632,"/size":100,"@id":"DelayLoadFailureHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1057456,"/size":15,"@id":"ElfRegisterEventSourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806112,"/size":96,"@id":"EnumDateFormatsExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598280,"/size":34,"@id":"GetFileVersionInfoByHandle$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586720,"/size":21,"@id":"InternalGetAppliedGDIGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":957664,"/size":92,"@id":"PcwSetCounterSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1057488,"/size":15,"@id":"ElfRegisterEventSourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806144,"/size":96,"@id":"EnumDateFormatsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598312,"/size":34,"@id":"GetFileVersionInfoByHandle$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":957696,"/size":92,"@id":"PcwSetCounterSetSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60120,"/size":424,"@id":"QueryRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74504,"/size":280,"@id":"RTL_TZItoTZI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":988704,"/size":48,"@id":"ReadConsoleOutputA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":988736,"/size":48,"@id":"ReadConsoleOutputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366288,"/size":5024,"@id":"ReplaceFileExInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539856,"/size":4,"@id":"Shell_MergeMenus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291296,"/size":128,"@id":"StrChrA"}
