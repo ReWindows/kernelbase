@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":731120,"/size":160,"@id":"?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330128,"/size":1072,"@id":"GetPhysicallyInstalledSystemMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655392,"/size":656,"@id":"Internal_EnumSystemCodePages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731168,"/size":160,"@id":"?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330224,"/size":1072,"@id":"GetPhysicallyInstalledSystemMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655488,"/size":656,"@id":"Internal_EnumSystemCodePages"}

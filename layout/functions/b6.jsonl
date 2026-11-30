@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204732,"/size":456,"@id":"?OpenPackageKey@AppXMiniRepository@@AEAAJPEBUCOMMON_STRING@Common@@PEAVRegistryKey@3@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803004,"/size":400,"@id":"BaseRegLoadKeyInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436112,"/size":56,"@id":"ChangeTimerQueueTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654032,"/size":112,"@id":"EnumCalendarInfoExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228336,"/size":128,"@id":"GetSystemAppDataKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390404,"/size":348,"@id":"NlsInitIsInteractiveUserProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419264,"/size":32,"@id":"RegDisablePredefinedCacheEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638944,"/size":16,"@id":"UrlIsOpaqueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803100,"/size":400,"@id":"BaseRegLoadKeyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436208,"/size":56,"@id":"ChangeTimerQueueTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654128,"/size":112,"@id":"EnumCalendarInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228432,"/size":128,"@id":"GetSystemAppDataKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390500,"/size":348,"@id":"NlsInitIsInteractiveUserProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419360,"/size":32,"@id":"RegDisablePredefinedCacheEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639040,"/size":16,"@id":"UrlIsOpaqueW"}
