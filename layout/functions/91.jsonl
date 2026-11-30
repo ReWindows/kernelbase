@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":671332,"/size":112,"@id":"??$parse_type@E@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688808,"/size":140,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375056,"/size":1080,"@id":"GetPhysicallyInstalledSystemMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":976704,"/size":784,"@id":"Internal_EnumSystemCodePages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":759366,"/size":153,"@id":"PrivCopyFileExW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600952,"/size":296,"@id":"RetrieveFinalPathName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672772,"/size":112,"@id":"??$parse_type@E@details@tson@@YAJAEAVjson_writer@01@AEAVread_buffer@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690248,"/size":140,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373168,"/size":1080,"@id":"GetPhysicallyInstalledSystemMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":978032,"/size":784,"@id":"Internal_EnumSystemCodePages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760758,"/size":153,"@id":"PrivCopyFileExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600716,"/size":308,"@id":"RetrieveFinalPathName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14048,"/size":80,"@id":"VirtualUnlockEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1250176,"/size":36,"@id":"WdiGetProgress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595216,"/size":32,"@id":"ext_ms_win_audiocore_spatial_l1_1_0_GetHrtfMinFrameCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1251552,"/size":36,"@id":"WdiGetProgress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595040,"/size":32,"@id":"ext_ms_win_audiocore_spatial_l1_1_0_GetHrtfMinFrameCount"}
