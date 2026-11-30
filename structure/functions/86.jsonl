@@ -1,6 +1,7 @@
 {"@id":"??$FormatPublisherId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z","symbol_ids":["??$FormatPublisherId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"]}
 {"@id":"?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z","symbol_ids":["?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z"]}
 {"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","symbol_ids":["?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","AppXMiniRepository::Open"]}
+{"@id":"?Provider@StateManagerTelemetry@@SAQEBU_TlgProvider_t@@XZ","symbol_ids":["?Provider@StateManagerTelemetry@@SAQEBU_TlgProvider_t@@XZ"]}
 {"@id":"BadMemoryWnfCallback","symbol_ids":["BadMemoryWnfCallback"]}
 {"@id":"DsFreeNgcKey","symbol_ids":["DsFreeNgcKey"]}
 {"@id":"GetResourceDirectory","symbol_ids":["GetResourceDirectory"]}
