@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18792,"/size":132,"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457544,"/size":172,"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18792,"/size":344,"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457544,"/size":280,"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691904,"/size":136,"@id":"AttachConsole"}
 {"/cfg_edges":[],"/instructions":[],"/rva":723056,"/size":160,"@id":"CommitStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67888,"/size":96,"@id":"LoadResource"}

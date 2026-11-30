@@ -7,10 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":372448,"/size":112,"@id":"GetSystemWindowsDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371472,"/size":112,"@id":"IsWow64Process"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713968,"/size":416,"@id":"RegLoadKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498432,"/size":11,"@id":"RenFromStdTimeZoneInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58064,"/size":96,"@id":"SetErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402496,"/size":336,"@id":"SetThreadStackGuarantee"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95648,"/size":352,"@id":"SetThreadUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102672,"/size":208,"@id":"StrCmpW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821856,"/size":44,"@id":"WTSEnumerateProcessesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490160,"/size":32,"@id":"__imp_load_EfsClientQueryProtectors"}

@@ -1,14 +1,10 @@
-{"@id":"CoInternetCombineUrlEx","symbol_ids":["CoInternetCombineUrlEx"]}
 {"@id":"ConsoleCreateHandle","symbol_ids":["ConsoleCreateHandle"]}
 {"@id":"ConsoleIsCallerInLowbox","symbol_ids":["ConsoleIsCallerInLowbox"]}
 {"@id":"CopyOffloadIncapableStatus","symbol_ids":["CopyOffloadIncapableStatus"]}
 {"@id":"EnumDeviceDrivers","symbol_ids":["EnumDeviceDrivers","K32EnumDeviceDrivers"]}
 {"@id":"ImpersonateNamedPipeClient","symbol_ids":["ImpersonateNamedPipeClient"]}
-{"@id":"LocalFree$filt$0","symbol_ids":["LocalFree$filt$0"]}
-{"@id":"MergeLNFixedVerInfo$filt$0","symbol_ids":["MergeLNFixedVerInfo$filt$0"]}
 {"@id":"OpenMutexW","symbol_ids":["OpenMutexW"]}
 {"@id":"PerfDeleteInstance","symbol_ids":["PerfDeleteInstance"]}
-{"@id":"RasDialDlgW","symbol_ids":["RasDialDlgW"]}
 {"@id":"RegDeleteValueW","symbol_ids":["RegDeleteValueW"]}
 {"@id":"SetConsoleWindowInfo","symbol_ids":["SetConsoleWindowInfo"]}
 {"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}

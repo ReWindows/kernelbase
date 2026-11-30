@@ -1,15 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207936,"/size":80,"@id":"?ReAlloc@GlobalHeap@Common@@SAJPEAX_KPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729924,"/size":136,"@id":"?RtlStringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207520,"/size":153,"@id":"?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207520,"/size":160,"@id":"?SetValue@StringBuffer@Common@@QEAAJPEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29552,"/size":208,"@id":"ConsoleLaunchServerProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42312,"/size":296,"@id":"CreateSortVersionDllTableEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810752,"/size":32,"@id":"ElfReportEventW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431344,"/size":36,"@id":"GetSecurityDescriptorRMControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":760848,"/size":128,"@id":"ObjectPrivilegeAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":797184,"/size":112,"@id":"QueryIdleProcessorCycleTimeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696788,"/size":492,"@id":"ReadConsoleInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50416,"/size":64,"@id":"SetConsoleMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208212,"/size":77,"@id":"StringCopyWorkerW#2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610544,"/size":96,"@id":"WerpNotifyLoadStringResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489344,"/size":32,"@id":"__imp_load_DsUnBindWWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492480,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_registry_l1_1_0_dll"}

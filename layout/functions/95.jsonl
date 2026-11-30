@@ -1,13 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":448808,"/size":13,"@id":"??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448808,"/size":24,"@id":"??$AutoPtrRtlHeapDeallocate@E@@YAXPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247016,"/size":60,"@id":"?GetAccessibleBytesForEntry@_TOC@DependencyMiniRepository@ARI@@QEBAIII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405024,"/size":528,"@id":"CreatePipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813712,"/size":16,"@id":"FwStringBuild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477088,"/size":168,"@id":"GetComputerNameExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360160,"/size":48,"@id":"GetSystemTimePreciseAsFileTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336284,"/size":266,"@id":"InitalizeGeoIDExclusionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494000,"/size":96,"@id":"IsAppxValidatePackagesPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440396,"/size":120,"@id":"MapKanaWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435616,"/size":204,"@id":"SHRegCreateUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23056,"/size":68,"@id":"UnregisterStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486640,"/size":20,"@id":"__imp_load_QueryActCtxSettingsWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818560,"/size":30,"@id":"wnsprintfW"}

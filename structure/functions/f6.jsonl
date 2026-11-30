@@ -1,10 +1,9 @@
-{"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z","URL::FeedQueryAndFragment"]}
-{"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","StateSpace::GetStateRootPathInternal"]}
+{"@id":"?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z","symbol_ids":["?FeedQueryAndFragment@URL@@QEAAXPEAVURL_STRING@@@Z"]}
+{"@id":"?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z","symbol_ids":["?GetStateRootPathInternal@StateSpace@@AEAAJHPEAUBucketRootPath@1@@Z"]}
 {"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z","symbol_ids":["?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"]}
+{"@id":"CreateDirect3D11DeviceFromDXGIDevice","symbol_ids":["CreateDirect3D11DeviceFromDXGIDevice","CreateDirect3D11SurfaceFromDXGISurface","MFCreateVideoOTA","MFCreateVideoSampleAllocator","MFCreateVideoSampleFromSurface"]}
 {"@id":"CreateMutexExW","symbol_ids":["CreateMutexExW"]}
-{"@id":"CreateStdAccessibleObject","symbol_ids":["CreateStdAccessibleObject","IUnknown_QueryService","UiaProviderForNonClient","UiaProviderFromIAccessible","WerReportCreate"]}
 {"@id":"GetModuleHandleA","symbol_ids":["GetModuleHandleA"]}
 {"@id":"LocalBaseRegUnLoadKey","symbol_ids":["LocalBaseRegUnLoadKey"]}
-{"@id":"PSCreateItemStoresFromDelegate","symbol_ids":["PSCreateItemStoresFromDelegate"]}
 {"@id":"PathFindNextComponentW","symbol_ids":["PathFindNextComponentW"]}
 {"@id":"RsopLoggingEnabledInternal","symbol_ids":["RsopLoggingEnabledInternal"]}

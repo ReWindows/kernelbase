@@ -1,11 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":244392,"/size":325,"@id":"?GetStagedPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244392,"/size":344,"@id":"?GetStagedPackagePathForFullName@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88252,"/size":88,"@id":"?_ShouldBreakBase@@YAHPEBU_UrlParts@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498000,"/size":16,"@id":"CreateWritableSharedMemoryStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259216,"/size":136,"@id":"DeleteStateContainerValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497232,"/size":6,"@id":"EapTls_SaveUserCredentials"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410560,"/size":32,"@id":"IsDebuggerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400000,"/size":96,"@id":"PcwRegisterCounterSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716720,"/size":112,"@id":"PssWalkMarkerFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717744,"/size":255,"@id":"PsspValidateWin32WalkMarker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37184,"/size":416,"@id":"SHLoadIndirectStringInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773480,"/size":116,"@id":"SaveProcessHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483648,"/size":32,"@id":"__imp_load_BaseRegUnLoadKey"}

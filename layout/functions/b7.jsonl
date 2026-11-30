@@ -1,12 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":76400,"/size":108,"@id":"?FeedUntil@URL@@AEAAPEBGPEBGPEAVURL_STRING@@GGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394148,"/size":158,"@id":"?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394148,"/size":172,"@id":"?_PrivUpdateUSKeyComponent@@YAJPEAPEAUHKEY__@@0PEAGKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368652,"/size":100,"@id":"BaseRegGetClassKeyValueState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390336,"/size":68,"@id":"CheckEnumFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416800,"/size":128,"@id":"CreateProcessW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71764,"/size":140,"@id":"NlsCompareInvariantNoCase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391920,"/size":288,"@id":"QueryFullProcessImageNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":782336,"/size":224,"@id":"SetSystemTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653300,"/size":376,"@id":"SetUserLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277560,"/size":88,"@id":"_PrivCopyOffloadStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483584,"/size":32,"@id":"__imp_load_MIDL_user_free_Ext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492608,"/size":32,"@id":"__imp_load_TermsrvGetWindowsDirectoryA"}

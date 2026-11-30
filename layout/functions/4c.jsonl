@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":74424,"/size":207,"@id":"?FeedPath@URL@@QEAAXPEAVURL_STRING@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74424,"/size":216,"@id":"?FeedPath@URL@@QEAAXPEAVURL_STRING@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90232,"/size":32,"@id":"?IsAsciiCharW@@YAHG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769760,"/size":247,"@id":"Beep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769760,"/size":288,"@id":"Beep"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277312,"/size":44,"@id":"CopyFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497920,"/size":16,"@id":"FmsFreeEnumerator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378352,"/size":240,"@id":"GetAppContainerAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112480,"/size":400,"@id":"GetCPHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657716,"/size":8208,"@id":"GetCharExpansion"}

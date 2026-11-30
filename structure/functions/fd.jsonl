@@ -4,7 +4,6 @@
 {"@id":"GetThreadIOPendingFlag","symbol_ids":["GetThreadIOPendingFlag"]}
 {"@id":"IsThreadAFiber","symbol_ids":["IsThreadAFiber"]}
 {"@id":"OpenFileById","symbol_ids":["OpenFileById"]}
-{"@id":"PropVariantToDoubleWithDefault","symbol_ids":["PropVariantToDoubleWithDefault","VariantToDoubleWithDefault"]}
 {"@id":"SetConsoleCursorPosition","symbol_ids":["SetConsoleCursorPosition"]}
 {"@id":"SetConsoleScreenBufferSize","symbol_ids":["SetConsoleScreenBufferSize"]}
 {"@id":"__imp_load_BasepAppContainerEnvironmentExtension","symbol_ids":["__imp_load_BasepAppContainerEnvironmentExtension"]}
