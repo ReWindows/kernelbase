@@ -7,6 +7,7 @@
 {"@id":"EnumStateChooseNext","symbol_ids":["EnumStateChooseNext"]}
 {"@id":"FindNextFileA","symbol_ids":["FindNextFileA"]}
 {"@id":"GetAppContainerNamedObjectPath","symbol_ids":["GetAppContainerNamedObjectPath"]}
+{"@id":"GetNetworkName","symbol_ids":["GetNetworkName","MultiSzToStringArray","StringVectorVariantToMultiSz"]}
 {"@id":"InitializeProcessForWsWatch","symbol_ids":["InitializeProcessForWsWatch","K32InitializeProcessForWsWatch"]}
 {"@id":"PathIsSameRootW","symbol_ids":["PathIsSameRootW"]}
 {"@id":"RatingObtainCancel","symbol_ids":["RatingObtainCancel"]}

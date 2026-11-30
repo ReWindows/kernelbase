@@ -3,6 +3,7 @@
 {"@id":"?ReportFailure_NtStatusMsg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J1PEAD@Z","symbol_ids":["?ReportFailure_NtStatusMsg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@J1PEAD@Z"]}
 {"@id":"AddAccessDeniedObjectAce","symbol_ids":["AddAccessDeniedObjectAce"]}
 {"@id":"CoInternetCanonicalizeIUri","symbol_ids":["CoInternetCanonicalizeIUri","CoInternetCanonicalizeIUriEdge"]}
+{"@id":"ConvertPnpxToMultiSzDeviceDisplayCatagory","symbol_ids":["ConvertPnpxToMultiSzDeviceDisplayCatagory","StringArrayToMultiSz","WSDUriDecode","WSDUriEncode"]}
 {"@id":"GetFileVersionInfoSizeA","symbol_ids":["GetFileVersionInfoSizeA"]}
 {"@id":"IsResourceManagerQueueIsResourceReferencePresent","symbol_ids":["IsResourceManagerQueueIsResourceReferencePresent"]}
 {"@id":"IsWow64Process2","symbol_ids":["IsWow64Process2"]}
