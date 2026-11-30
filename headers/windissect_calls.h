@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3319654227U || rva >= image_size) return nullptr;
+if (live_timestamp != 2262169568U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "2d495fbc48a7197d50b5975e2409b16d4cd2e08df3cf31a8f51b57b6e55c6fe6"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "3913476e8ef163714b885a3a934ed59515070ecf9ab619f28cedaeb8560715a8"; }
 
 // RVA 0x1118; ?_HashData@@YAXPEBEKPEAEK@Z; PDB internal.
 inline void global__HashData(const void* p0, std::uint32_t p1, void* p2, std::uint32_t p3) {
@@ -6292,6 +6292,13 @@ inline void URL_STRING_Contract(void* self, std::int32_t p0) {
     using Fn = std::int32_t (*)(std::uint32_t, void*, void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x876E0U)));
     return target(p0, p1, p2, p3);
+}
+
+// RVA 0x876E0; ?TpmSyncEkCertStores@@YAJXZ; PDB internal.
+[[nodiscard]] inline std::int32_t global_TpmSyncEkCertStores() {
+    using Fn = std::int32_t (*)();
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x876E0U)));
+    return target();
 }
 
 // RVA 0x876E0; ?TpmTakeOwnership@@YAJPEBG@Z; PDB internal.
