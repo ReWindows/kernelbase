@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":439224,"/size":104,"@id":"??1Completer@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439256,"/size":104,"@id":"??1Completer@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182484,"/size":99,"@id":"?ValidateContainerPathAndGetDepth@SettingValidator@@SAJKPEBGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139584,"/size":208,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463296,"/size":48,"@id":"AddSIDToBoundaryDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473984,"/size":7,"@id":"BSTR_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463328,"/size":48,"@id":"AddSIDToBoundaryDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474016,"/size":7,"@id":"BSTR_UserUnmarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309044,"/size":64,"@id":"BasepRemoteFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768704,"/size":16,"@id":"GetConsoleAliasExesLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713696,"/size":404,"@id":"GetConstructedLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105664,"/size":548,"@id":"GetDynamicTimeZoneInformationCacheForYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":950048,"/size":320,"@id":"GetQueuedCompletionStatusEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525770,"/size":29,"@id":"GlobalFree$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525802,"/size":29,"@id":"GlobalFree$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":905876,"/size":104,"@id":"PerfpDuplicateString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298708,"/size":196,"@id":"wil_details_RecordUsageInPropertyCache"}

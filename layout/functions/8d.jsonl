@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":974208,"/size":212,"@id":"GetParentPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":901984,"/size":48,"@id":"StmAlignSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280424,"/size":396,"@id":"WerpRegisterRuntimeExceptionModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511603,"/size":12,"@id":"__imp_load_TermsrvDeleteValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511635,"/size":12,"@id":"__imp_load_TermsrvDeleteValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70464,"/size":224,"@id":"lstrcmpW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298484,"/size":100,"@id":"wil_details_FeaturePropertyCache_ReportUsageToService"}

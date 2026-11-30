@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":959088,"/size":160,"@id":"LoadStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":835936,"/size":16,"@id":"PackageFullNameFromProductId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":945312,"/size":48,"@id":"QueryInterruptTimePrecise"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511910,"/size":12,"@id":"__imp_load_BaseIsDosApplication"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506083,"/size":12,"@id":"__imp_load_GetTimeFormatWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511942,"/size":12,"@id":"__imp_load_BaseIsDosApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506115,"/size":12,"@id":"__imp_load_GetTimeFormatWWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405464,"/size":287,"@id":"_dllonexit3_nolock"}

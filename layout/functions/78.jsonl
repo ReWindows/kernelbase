@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":836096,"/size":124,"@id":"ProductIdFromPackageFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":902032,"/size":96,"@id":"StmAllocateFlat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59712,"/size":44,"@id":"StrChrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507182,"/size":134,"@id":"__imp_load_GetGPOListInternalAWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502756,"/size":68,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507214,"/size":134,"@id":"__imp_load_GetGPOListInternalAWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502788,"/size":68,"@id":"__security_init_cookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":862400,"/size":75,"@id":"`anonymous namespace'::Remover::DeleteFileW"}

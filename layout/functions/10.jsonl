@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":802128,"/size":48,"@id":"GetWsChanges"}
 {"/cfg_edges":[],"/instructions":[],"/rva":979888,"/size":20,"@id":"PSFormatDateTimeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":787328,"/size":128,"@id":"PathRenameExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453200,"/size":48,"@id":"UnregisterGPNotificationInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453232,"/size":48,"@id":"UnregisterGPNotificationInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":846240,"/size":64,"@id":"VerifyPackageRelativeApplicationIdA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511970,"/size":12,"@id":"__imp_load_BasepCheckWebBladeHashes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512002,"/size":12,"@id":"__imp_load_BasepCheckWebBladeHashes"}

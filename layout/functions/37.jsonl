@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":953792,"/size":80,"@id":"GetFileAttributesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413088,"/size":48,"@id":"PcwCollectData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":929488,"/size":144,"@id":"VirtualProtectFromApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522867,"/size":45,"@id":"WerpRegisterFile$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522899,"/size":45,"@id":"WerpRegisterFile$fin$0"}

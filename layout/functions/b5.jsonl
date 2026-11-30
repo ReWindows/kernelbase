@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":982656,"/size":31,"@id":"QueryClsidAssociation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362224,"/size":112,"@id":"QueryThreadCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346448,"/size":112,"@id":"StrCmpNICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511591,"/size":12,"@id":"__imp_load_TermsrvDeleteKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511623,"/size":12,"@id":"__imp_load_TermsrvDeleteKey"}

@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":274912,"/size":182,"@id":"?GetDigest@CryptoProvider@Common@@QEAAJPEAUCOMMON_BYTES@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":817952,"/size":72,"@id":"?IsInRange@StateFileTime@@SA_NAEBU_FILETIME@@00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":838104,"/size":124,"@id":"?LogDMRUnknownSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KIIPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458692,"/size":148,"@id":"?LogInformation@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458724,"/size":148,"@id":"?LogInformation@AppIntegrityEtw@ReservedForLocalUse@@CAXPEBU_EVENT_DESCRIPTOR@@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161180,"/size":71,"@id":"?OpenProcessIfPackaged@AutoSysAppId@ProcessToken@ARI@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264180,"/size":152,"@id":"?SetCapacity@ByteBuffer@Common@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510304,"/size":32,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_DoesVolumeGroupApplyToEndpoint@@YAHPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510336,"/size":32,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_DoesVolumeGroupApplyToEndpoint@@YAHPEBG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298072,"/size":88,"@id":"BasepCloudFileCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217008,"/size":240,"@id":"CloseHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":982784,"/size":35,"@id":"CoInternetParseIUri"}
@@ -18,6 +18,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":136092,"/size":52,"@id":"SafeMultToUShort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98444,"/size":140,"@id":"StringCchCopyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11280,"/size":8,"@id":"WerRegisterAdditionalProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475392,"/size":10,"@id":"WinBioGetEnabledSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523190,"/size":32,"@id":"`WerpValidateHeapSignature'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475424,"/size":10,"@id":"WinBioGetEnabledSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523222,"/size":32,"@id":"`WerpValidateHeapSignature'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298584,"/size":124,"@id":"wil_details_FeaturePropertyCache_ReportUsageToServiceDirect"}

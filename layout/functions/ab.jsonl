@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":695000,"/size":416,"@id":"?BlendPath@@YAXPEBU_UrlParts@@PEAU1@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834284,"/size":96,"@id":"?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145840,"/size":192,"@id":"AppXPostSuccessExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474704,"/size":15,"@id":"CoCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474736,"/size":15,"@id":"CoCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682512,"/size":956,"@id":"CreateSymbolicLinkW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408480,"/size":48,"@id":"CreateThreadpoolTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791496,"/size":1544,"@id":"DuplicateKey"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":691216,"/size":64,"@id":"QuirkGetData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":926608,"/size":48,"@id":"SetDefaultDllDirectories"}
 {"/cfg_edges":[],"/instructions":[],"/rva":801292,"/size":160,"@id":"Wow64FindModuleEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511174,"/size":133,"@id":"__imp_load_CheckForReadOnlyResourceFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505822,"/size":12,"@id":"__imp_load_SetVolumeMountPointWStub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511206,"/size":133,"@id":"__imp_load_CheckForReadOnlyResourceFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505854,"/size":12,"@id":"__imp_load_SetVolumeMountPointWStub"}

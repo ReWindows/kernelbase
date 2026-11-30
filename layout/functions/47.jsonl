@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":142304,"/size":32,"@id":"GetPackagePathByFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":828756,"/size":239,"@id":"LogRuntimeDestroyPackageFamilyRegistryEnumerateError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236592,"/size":224,"@id":"OpenFileMappingW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492640,"/size":32,"@id":"ReadConsoleOutputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492672,"/size":32,"@id":"ReadConsoleOutputW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719092,"/size":3004,"@id":"SetLocaleInfoHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133552,"/size":208,"@id":"VerLanguageNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503408,"/size":32,"@id":"_purecall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503440,"/size":32,"@id":"_purecall"}

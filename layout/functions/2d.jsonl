@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":866768,"/size":212,"@id":"?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":781344,"/size":148,"@id":"?PathCchIsRootA@@YAHPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285144,"/size":47,"@id":"?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472960,"/size":16,"@id":"AutoTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472992,"/size":16,"@id":"AutoTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678164,"/size":468,"@id":"BasepWriteRestartState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401392,"/size":356,"@id":"CreateFiberEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772368,"/size":48,"@id":"FillConsoleOutputAttribute"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":288304,"/size":48,"@id":"PathStripToRootW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":926544,"/size":48,"@id":"RemoveDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10412,"/size":196,"@id":"ValStateAddValueToSortedValues"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473008,"/size":16,"@id":"glGetError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473040,"/size":16,"@id":"glGetError"}

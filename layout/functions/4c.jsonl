@@ -10,12 +10,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":850720,"/size":64,"@id":"GetProtocolProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":979744,"/size":19,"@id":"GetSFGAOFlagsStringsFromAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":962256,"/size":64,"@id":"HeapQueryInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506108,"/size":80,"@id":"IsQuirkGetData2WorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506140,"/size":80,"@id":"IsQuirkGetData2WorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279432,"/size":304,"@id":"MakeConstructedLocaleFromHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344912,"/size":96,"@id":"PathUnquoteSpacesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669040,"/size":64,"@id":"RtlpEdpEnabledStateChangedCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":774608,"/size":32,"@id":"ScrollConsoleScreenBufferA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689648,"/size":48,"@id":"StrToIntExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165864,"/size":156,"@id":"_TlgWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508614,"/size":12,"@id":"__imp_load_SetSecurityInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502272,"/size":328,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508646,"/size":12,"@id":"__imp_load_SetSecurityInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502304,"/size":328,"@id":"__report_gsfailure"}

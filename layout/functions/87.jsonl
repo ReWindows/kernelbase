@@ -2,13 +2,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14632,"/size":384,"@id":"AddTimeZoneRules"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378500,"/size":124,"@id":"BasepAdjustApplicationPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351264,"/size":144,"@id":"CharNextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470240,"/size":64,"@id":"CleanupSortVersionDllTableEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470272,"/size":64,"@id":"CleanupSortVersionDllTableEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350112,"/size":264,"@id":"GetConsoleMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513488,"/size":104,"@id":"GetCurrentJaEraIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513520,"/size":104,"@id":"GetCurrentJaEraIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":774512,"/size":96,"@id":"GetNumberOfConsoleMouseButtons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499552,"/size":48,"@id":"GetProcessPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499584,"/size":48,"@id":"GetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410480,"/size":32,"@id":"IsValidSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472544,"/size":16,"@id":"LocalOpenPerformanceNlsText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472576,"/size":16,"@id":"LocalOpenPerformanceNlsText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99368,"/size":256,"@id":"MakeSortHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350976,"/size":288,"@id":"MapViewOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":727992,"/size":204,"@id":"NlsEnumUnicodeToAnsi"}

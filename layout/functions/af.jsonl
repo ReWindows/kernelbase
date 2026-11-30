@@ -17,7 +17,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":979104,"/size":12,"@id":"WNetSetLastErrorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":984256,"/size":75,"@id":"WTGetSignatureInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773488,"/size":40,"@id":"WriteConsoleOutputCharacterW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511922,"/size":12,"@id":"__imp_load_BasepCheckWinSaferRestrictions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511934,"/size":12,"@id":"__imp_load_NtVdm64CreateProcessInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506568,"/size":12,"@id":"__imp_load_QuirkIsEnabledWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511615,"/size":12,"@id":"__imp_load_TermsrvSetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511954,"/size":12,"@id":"__imp_load_BasepCheckWinSaferRestrictions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511966,"/size":12,"@id":"__imp_load_NtVdm64CreateProcessInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506600,"/size":12,"@id":"__imp_load_QuirkIsEnabledWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511647,"/size":12,"@id":"__imp_load_TermsrvSetKeySecurity"}

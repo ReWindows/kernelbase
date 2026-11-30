@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":822996,"/size":188,"@id":"?EnsureCapacity@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161512,"/size":435,"@id":"?Open@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450540,"/size":116,"@id":"?StrCopyOutW@@YAJPEBGPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449744,"/size":208,"@id":"AppXGetOSMaxVersionTested"}
-{"/cfg_edges":[],"/instructions":[],"/rva":980992,"/size":15,"@id":"CDefFolderMenu_Create2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450572,"/size":116,"@id":"?StrCopyOutW@@YAJPEBGPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449776,"/size":208,"@id":"AppXGetOSMaxVersionTested"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981008,"/size":15,"@id":"CDefFolderMenu_Create2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":950928,"/size":112,"@id":"CreateProcessAsUserA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666368,"/size":128,"@id":"DsBindWithSpnExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425504,"/size":48,"@id":"FlsAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425536,"/size":48,"@id":"FlsAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769744,"/size":16,"@id":"GetConsoleCommandHistoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":747000,"/size":1036,"@id":"GetCurrencyFormatWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":800912,"/size":172,"@id":"GetModuleFileNameExA"}

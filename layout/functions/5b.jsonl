@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":907360,"/size":544,"@id":"PerfpGetOrCreateQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414704,"/size":48,"@id":"ReleaseActCtx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":770656,"/size":64,"@id":"SetConsoleTitleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435520,"/size":236,"@id":"TransactNamedPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435552,"/size":236,"@id":"TransactNamedPipe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206208,"/size":384,"@id":"WriteFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507562,"/size":12,"@id":"__imp_load_GetAppliedGPOListInternalWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503212,"/size":6,"@id":"wcsrchr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507594,"/size":12,"@id":"__imp_load_GetAppliedGPOListInternalWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503244,"/size":6,"@id":"wcsrchr"}

@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":836624,"/size":260,"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":782684,"/size":164,"@id":"?PathMatchSpecHelper@@YAHPEBD0K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202976,"/size":592,"@id":"ConstructKernelKeyPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480896,"/size":224,"@id":"GetCPFileNameFromRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480928,"/size":224,"@id":"GetCPFileNameFromRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102288,"/size":128,"@id":"GetDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":848400,"/size":64,"@id":"GetPackageOSMaxVersionTested"}
 {"/cfg_edges":[],"/instructions":[],"/rva":977824,"/size":10,"@id":"GetStorageSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508192,"/size":78,"@id":"IsSHCoCreateInstanceWorkerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508224,"/size":78,"@id":"IsSHCoCreateInstanceWorkerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":898080,"/size":64,"@id":"IsSideloadingPolicyApplied"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710512,"/size":96,"@id":"NlsGetACPFromLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":901152,"/size":208,"@id":"PerfIncrementULongCounterValue"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":400704,"/size":312,"@id":"UrlUnescapeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":845568,"/size":64,"@id":"VerifyApplicationUserModelIdA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233536,"/size":16,"@id":"WaitForSingleObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505067,"/size":133,"@id":"__imp_load_BaseUpdateAppcompatCacheWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509920,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l4_1_0_LsaEnumerateTrustedDomains"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505099,"/size":133,"@id":"__imp_load_BaseUpdateAppcompatCacheWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509952,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l4_1_0_LsaEnumerateTrustedDomains"}

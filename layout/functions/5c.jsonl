@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":692308,"/size":220,"@id":"?StringIsGUIDWorker@@YA_NPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834848,"/size":128,"@id":"?wil_details_SetEnabledAndHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":982768,"/size":15,"@id":"CoInternetGetSession"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483344,"/size":192,"@id":"InitializeContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483376,"/size":192,"@id":"InitializeContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20368,"/size":304,"@id":"LocalOpenCurrentUserLocalSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393648,"/size":192,"@id":"SetEnvironmentVariableA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":763852,"/size":212,"@id":"SortGetHashCode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":759688,"/size":296,"@id":"WriteErasETW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505338,"/size":12,"@id":"__imp_load_BaseFlushAppcompatCacheWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526339,"/size":29,"@id":"_onexit$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505370,"/size":12,"@id":"__imp_load_BaseFlushAppcompatCacheWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526371,"/size":29,"@id":"_onexit$fin$0"}

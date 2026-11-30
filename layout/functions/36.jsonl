@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":804624,"/size":140,"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163368,"/size":115,"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":860080,"/size":80,"@id":"AppContainerUnregisterSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431104,"/size":96,"@id":"AppPolicyGetWindowingModel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431136,"/size":96,"@id":"AppPolicyGetWindowingModel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":846304,"/size":432,"@id":"GetAppModelVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18384,"/size":480,"@id":"PathRelativePathToW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":899344,"/size":80,"@id":"PcwIsNotifierAlive"}

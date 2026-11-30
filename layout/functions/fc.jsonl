@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":474736,"/size":10,"@id":"?GetAutoUpdatePolicy@@YAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474768,"/size":10,"@id":"?GetAutoUpdatePolicy@@YAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161328,"/size":140,"@id":"?OpenProcess@SysAppId@ProcessToken@ARI@@YAJPEAXPEAPEAU_TOKEN_SECURITY_ATTRIBUTES_INFORMATION@@PEAPEBU_TOKEN_SECURITY_ATTRIBUTE_V1@@PEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":854992,"/size":364,"@id":"?PackageNameAndPublisherIdFromFamilyName@?$Convert@DPEADPEBDUPACKAGE_IDA@@@Identity@ARI@@SAJPEBDPEAIPEAD12@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":875044,"/size":152,"@id":"?ReportFailure_GetLastErrorHrMsg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@1PEAD@Z"}
@@ -6,14 +6,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":255488,"/size":1052,"@id":"BasepCreateProcessParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409680,"/size":96,"@id":"DeleteTimerQueueTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73436,"/size":68,"@id":"GetInvariantSort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525860,"/size":42,"@id":"GetModuleFileNameA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525892,"/size":42,"@id":"GetModuleFileNameA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805728,"/size":208,"@id":"GetPublisherCacheFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664624,"/size":64,"@id":"LeaveCriticalPolicySectionInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200640,"/size":1200,"@id":"LocalBaseRegQueryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513640,"/size":72,"@id":"OpenJapaneseCalendarKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526622,"/size":32,"@id":"PeekNamedPipe$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513672,"/size":72,"@id":"OpenJapaneseCalendarKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526654,"/size":32,"@id":"PeekNamedPipe$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399280,"/size":148,"@id":"PsmCreateKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479360,"/size":64,"@id":"PssWalkMarkerGetPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479392,"/size":64,"@id":"PssWalkMarkerGetPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":687360,"/size":112,"@id":"StrCSpnA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411376,"/size":48,"@id":"TrySubmitThreadpoolCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":929360,"/size":64,"@id":"VirtualAlloc2FromApp"}

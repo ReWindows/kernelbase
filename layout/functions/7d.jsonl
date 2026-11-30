@@ -10,13 +10,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":948752,"/size":224,"@id":"GetThreadSelectedCpuSets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382512,"/size":272,"@id":"GetVersionExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":962496,"/size":80,"@id":"HeapSummaryWorkerRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473696,"/size":27,"@id":"ICInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473728,"/size":27,"@id":"ICInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":932784,"/size":64,"@id":"InitializeEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441360,"/size":64,"@id":"InitializeInvariantSort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441392,"/size":64,"@id":"InitializeInvariantSort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415520,"/size":144,"@id":"IsAppCompatBadLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209344,"/size":2048,"@id":"QueryDosDeviceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":926592,"/size":16,"@id":"ResolveDelayLoadsFromDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981264,"/size":32,"@id":"SHMapIDListToSystemImageListIndexAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981280,"/size":32,"@id":"SHMapIDListToSystemImageListIndexAsync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":774640,"/size":160,"@id":"ScrollConsoleScreenBufferInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116832,"/size":176,"@id":"SystemTimeToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364728,"/size":104,"@id":"Wow64DetectMachineTypeInternal"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173044,"/size":382,"@id":"?EnumerateNextItem@?$StateEnumerator@VRegValueItemFetcher@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":809616,"/size":400,"@id":"?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":778716,"/size":164,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464448,"/size":48,"@id":"ConvertDefaultLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464480,"/size":48,"@id":"ConvertDefaultLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":918912,"/size":112,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473856,"/size":6,"@id":"DsaDisableUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491008,"/size":240,"@id":"EnumPageFilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473888,"/size":6,"@id":"DsaDisableUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491040,"/size":240,"@id":"EnumPageFilesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":944880,"/size":208,"@id":"GetClientTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396992,"/size":144,"@id":"GetDateFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115072,"/size":40,"@id":"GetUserDefaultUILanguage"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":738572,"/size":132,"@id":"ReverseBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393376,"/size":272,"@id":"TlsAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":964864,"/size":1520,"@id":"UnhandledExceptionFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473904,"/size":6,"@id":"showInAddressBookArrayV1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473936,"/size":6,"@id":"showInAddressBookArrayV1"}

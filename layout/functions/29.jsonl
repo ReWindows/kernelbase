@@ -6,14 +6,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":394400,"/size":32,"@id":"EnumUILanguagesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715120,"/size":48,"@id":"GetPtrCalData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28544,"/size":220,"@id":"Internal_EnumTimeFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481584,"/size":96,"@id":"IsCharAlphaNumericW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513120,"/size":78,"@id":"IsLoadAppExecutionAliasInfoExPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481616,"/size":96,"@id":"IsCharAlphaNumericW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513152,"/size":78,"@id":"IsLoadAppExecutionAliasInfoExPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60472,"/size":76,"@id":"LocaleNameIsSafe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":784016,"/size":80,"@id":"PathIsUNCServerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":802736,"/size":240,"@id":"PsmEqualApplication"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24368,"/size":48,"@id":"SetProcessPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469696,"/size":64,"@id":"SetThreadDescription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469216,"/size":48,"@id":"SetThreadpoolThreadMinimum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469728,"/size":64,"@id":"SetThreadDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469248,"/size":48,"@id":"SetThreadpoolThreadMinimum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14336,"/size":296,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513476,"/size":12,"@id":"__imp_load_FreeAppExecutionAliasInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513508,"/size":12,"@id":"__imp_load_FreeAppExecutionAliasInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863116,"/size":146,"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"}

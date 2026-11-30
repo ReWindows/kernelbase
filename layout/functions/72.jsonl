@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":46660,"/size":184,"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420996,"/size":85,"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421028,"/size":85,"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851040,"/size":144,"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143184,"/size":1584,"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7284,"/size":56,"@id":"?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524047,"/size":211,"@id":"BasepCopyFileExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524079,"/size":211,"@id":"BasepCopyFileExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405184,"/size":96,"@id":"CheckTokenCapability"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822540,"/size":286,"@id":"DeletePackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":977456,"/size":32,"@id":"DrawGadgetTree"}
@@ -12,8 +12,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":939040,"/size":608,"@id":"GetCommPorts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388544,"/size":160,"@id":"GetDeviceDriverBaseNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102544,"/size":1152,"@id":"GetLongPathNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510884,"/size":78,"@id":"IsCheckAppXPackageBreakawayPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428816,"/size":80,"@id":"PrefetchVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510916,"/size":78,"@id":"IsCheckAppXPackageBreakawayPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428848,"/size":80,"@id":"PrefetchVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":762424,"/size":964,"@id":"SetUserGeoNameAndIdHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":979280,"/size":22,"@id":"ShellEnableFriendlyUI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702800,"/size":752,"@id":"UrlFixupW"}
