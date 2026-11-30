@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1079280,"/size":261,"@id":"<lambda_67ea006e09076feeee36a224f23880fe>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1082304,"/size":261,"@id":"<lambda_67ea006e09076feeee36a224f23880fe>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77548,"/size":201,"@id":"??$IsStringProhibited@G@ReservedForLocalUse@@YA_N_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":699756,"/size":44,"@id":"??$consume@E@read_buffer@tson@@QEAA_NAEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252380,"/size":64,"@id":"?DetectPath@URL@@QEAAHXZ"}
@@ -7,10 +7,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9216,"/size":224,"@id":"InternetTimeToSystemTimeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628888,"/size":84,"@id":"IsSRRepairPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398096,"/size":80,"@id":"PathSkipRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1051440,"/size":140,"@id":"QueryGlobalizationUserSettingsStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1231200,"/size":1088,"@id":"SetCommState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054464,"/size":140,"@id":"QueryGlobalizationUserSettingsStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1234224,"/size":1088,"@id":"SetCommState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20984,"/size":200,"@id":"_OpenSubKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":777410,"/size":27,"@id":"`WerpCheckOkToRegister'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780434,"/size":27,"@id":"`WerpCheckOkToRegister'::`1'::fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625808,"/size":32,"@id":"api_ms_win_downlevel_ole32_l1_1_0_CLSIDFromProgID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1052224,"/size":288,"@id":"hgets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1055248,"/size":288,"@id":"hgets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181232,"/size":48,"@id":"lstrlenW"}
