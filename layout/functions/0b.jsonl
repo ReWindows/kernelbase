@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":149128,"/size":96,"@id":"?DefaultDetectServer@URL@@AEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156832,"/size":200,"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820408,"/size":160,"@id":"BasepGetComputerNameExWRtlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820424,"/size":160,"@id":"BasepGetComputerNameExWRtlAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451136,"/size":112,"@id":"FindNextChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424512,"/size":48,"@id":"InitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407152,"/size":144,"@id":"MakeAbsoluteSD"}

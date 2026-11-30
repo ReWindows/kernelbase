@@ -2,13 +2,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":219472,"/size":396,"@id":"?HashAndBase64EncodePackageFullName@Common@@YAJPEBGPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238292,"/size":212,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207852,"/size":92,"@id":"?VerifyPackageFullName@Internal@ARI@@YAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824288,"/size":32,"@id":"CGMIsAdministrator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824336,"/size":32,"@id":"CGMIsAdministrator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64992,"/size":236,"@id":"CharUpperBuffA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653344,"/size":3408,"@id":"CreateDirectoryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340752,"/size":352,"@id":"CreateEventW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143204,"/size":184,"@id":"LocalBaseRegSetKeySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802224,"/size":208,"@id":"PurgeComm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742128,"/size":192,"@id":"RegSetKeyValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713744,"/size":116,"@id":"UTFCPInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802240,"/size":208,"@id":"PurgeComm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742144,"/size":192,"@id":"RegSetKeyValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713760,"/size":116,"@id":"UTFCPInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491664,"/size":64,"@id":"WerpNotifyUseStringResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513216,"/size":32,"@id":"_guard_dispatch_icall_nop"}

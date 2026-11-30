@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":148124,"/size":64,"@id":"?DetectPath@URL@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222720,"/size":280,"@id":"?ReallocateCapabilityArray@ReservedForLocalUse@@YAJPEAPEAU_SID_AND_ATTRIBUTES@@PEAPEAXK1K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798016,"/size":12,"@id":"DebugBreak"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714592,"/size":144,"@id":"GetGeoLCID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798032,"/size":12,"@id":"DebugBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714608,"/size":144,"@id":"GetGeoLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443264,"/size":64,"@id":"GetSystemDefaultUILanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672240,"/size":240,"@id":"InternetTimeToSystemTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672368,"/size":240,"@id":"InternetTimeToSystemTimeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244192,"/size":80,"@id":"PathSkipRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802928,"/size":1040,"@id":"SetCommState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802944,"/size":1040,"@id":"SetCommState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27752,"/size":196,"@id":"_OpenSubKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726784,"/size":288,"@id":"hgets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726800,"/size":288,"@id":"hgets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155824,"/size":48,"@id":"lstrlenW"}

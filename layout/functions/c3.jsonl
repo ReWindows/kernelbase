@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":711840,"/size":112,"@id":"ConvertDecimalToWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786400,"/size":144,"@id":"EnumResourceNamesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711856,"/size":112,"@id":"ConvertDecimalToWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786416,"/size":144,"@id":"EnumResourceNamesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475168,"/size":128,"@id":"GetSystemWindowsDirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780208,"/size":204,"@id":"PerfQueryInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742432,"/size":160,"@id":"RegLoadAppKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780224,"/size":204,"@id":"PerfQueryInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742448,"/size":160,"@id":"RegLoadAppKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341104,"/size":48,"@id":"SetEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331408,"/size":80,"@id":"StrCmpICA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380784,"/size":212,"@id":"VerLanguageNameA"}

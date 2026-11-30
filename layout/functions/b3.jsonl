@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10764,"/size":112,"@id":"?WriteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457256,"/size":184,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813852,"/size":180,"@id":"BasepInitializeFindFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698840,"/size":60,"@id":"DestroyCPHashNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813868,"/size":180,"@id":"BasepInitializeFindFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698968,"/size":60,"@id":"DestroyCPHashNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40972,"/size":468,"@id":"FindTimeZoneCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418144,"/size":48,"@id":"GetCurrentActCtx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331904,"/size":208,"@id":"GetModuleBaseNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136848,"/size":1184,"@id":"LocalBaseRegCreateKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811088,"/size":48,"@id":"NeedCurrentDirectoryForExePathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811104,"/size":48,"@id":"NeedCurrentDirectoryForExePathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337472,"/size":160,"@id":"PathFindFileNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125072,"/size":48,"@id":"RegOpenKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503840,"/size":32,"@id":"__imp_load_GetCurrentActCtxWorker"}

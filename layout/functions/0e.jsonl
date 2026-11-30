@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":463348,"/size":220,"@id":"?EnumerateNextItem@?$StateEnumerator@VAtomSettingsItemFetcher@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760516,"/size":108,"@id":"?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760532,"/size":108,"@id":"?GetPackageOrigin@_DEPENDENCY_GRAPH_NODE@DependencyMiniRepository@ARI@@QEBAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12056,"/size":136,"@id":"?LastLiveSegment@@YAPEAGPEAGKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673212,"/size":596,"@id":"CheckRestrictedLocaleList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673340,"/size":596,"@id":"CheckRestrictedLocaleList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103296,"/size":412,"@id":"GetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727792,"/size":144,"@id":"PathAddExtensionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727808,"/size":144,"@id":"PathAddExtensionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461696,"/size":96,"@id":"PerfpCompareInstances"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482824,"/size":200,"@id":"PerfpFreeQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466368,"/size":48,"@id":"ReleaseMutex"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9100,"/size":268,"@id":"?FeedDefaultServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376492,"/size":68,"@id":"?HexToWord@@YAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774292,"/size":152,"@id":"?IsRegistryKeyOwnedBySystem@AppXMiniRepository@@CAJPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774308,"/size":152,"@id":"?IsRegistryKeyOwnedBySystem@AppXMiniRepository@@CAJPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213060,"/size":76,"@id":"?Verify@_MRT_RESOURCES@DependencyMiniRepository@ARI@@QEBAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714444,"/size":148,"@id":"GetGeoInfoFromRegionName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708336,"/size":368,"@id":"NlsEventDataDescCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714460,"/size":148,"@id":"GetGeoInfoFromRegionName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708352,"/size":368,"@id":"NlsEventDataDescCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494208,"/size":640,"@id":"PssWalkSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460624,"/size":32,"@id":"SetSecurityDescriptorRMControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510704,"/size":32,"@id":"__imp_load_BasepQueryAppCompat"}
