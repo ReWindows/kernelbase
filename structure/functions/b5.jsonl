@@ -29,6 +29,7 @@
 {"@id":"GetApplicablePackagesWithAppChosenResources","symbol_ids":["GetApplicablePackagesWithAppChosenResources"]}
 {"@id":"GetBatteryWorkingState","symbol_ids":["GetBatteryWorkingState","KernelShadowStacksIsActive"]}
 {"@id":"GetProcessGroupAffinity","symbol_ids":["GetProcessGroupAffinity"]}
+{"@id":"GetProcessMemoryInfoEx","symbol_ids":["GetProcessMemoryInfoEx"]}
 {"@id":"IEZoneCheckUrlExCacheA","symbol_ids":["IEZoneCheckUrlExCacheA"]}
 {"@id":"IUnknown_QueryServiceExec","symbol_ids":["IUnknown_QueryServiceExec"]}
 {"@id":"LogoffWindowsDialog","symbol_ids":["LogoffWindowsDialog","ShellTurnOffDialog"]}

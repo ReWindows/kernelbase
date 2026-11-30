@@ -15,6 +15,7 @@
 {"@id":"DwmSetWindowAttribute","symbol_ids":["DwmSetWindowAttribute"]}
 {"@id":"DwmpRegisterThumbnail","symbol_ids":["DwmpRegisterThumbnail"]}
 {"@id":"EdpWriteLogSiteLearningEvents","symbol_ids":["EdpWriteLogSiteLearningEvents","GetAddSitesFileUrl","GetIMEI","PolicyManager_FreeStringValue","SczFree","WPRCReleaseInstanceByName"]}
+{"@id":"FWAddHyperVRule1","symbol_ids":["FWAddHyperVRule1","FWSetHyperVRule1"]}
 {"@id":"FidoSignWithCredential","symbol_ids":["FidoSignWithCredential"]}
 {"@id":"FreeGPOListW","symbol_ids":["FreeGPOListW"]}
 {"@id":"FwGetRemoteAdminSettings","symbol_ids":["FwGetRemoteAdminSettings"]}

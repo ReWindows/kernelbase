@@ -19,6 +19,7 @@
 {"@id":"DeleteAllKeyValues","symbol_ids":["DeleteAllKeyValues"]}
 {"@id":"DiInstallDevice","symbol_ids":["DiInstallDevice"]}
 {"@id":"DnsDhcpRegisterAddrs","symbol_ids":["DnsDhcpRegisterAddrs"]}
+{"@id":"DnsQueryRaw","symbol_ids":["DnsQueryRaw"]}
 {"@id":"Dot3DoPlap","symbol_ids":["Dot3DoPlap","WlanDoPlap"]}
 {"@id":"DsReplicaGetInfoW","symbol_ids":["DsReplicaGetInfoW"]}
 {"@id":"EapHostPeerCreateMethodConfiguration","symbol_ids":["EapHostPeerCreateMethodConfiguration"]}

@@ -18,6 +18,7 @@
 {"@id":"DsrGetDomainRegistrationData","symbol_ids":["DsrGetDomainRegistrationData"]}
 {"@id":"EapHostPeerGetMethodProperties","symbol_ids":["EapHostPeerGetMethodProperties"]}
 {"@id":"EnumVisibilityByPackageFullNameInternal","symbol_ids":["EnumVisibilityByPackageFullNameInternal"]}
+{"@id":"FWEnumHyperVRules1","symbol_ids":["FWEnumHyperVRules1"]}
 {"@id":"FwAddHyperVVMCreatorToRegistry","symbol_ids":["FwAddHyperVVMCreatorToRegistry"]}
 {"@id":"FwFreeDynamicKeywordAddressDataBySchemaVersion","symbol_ids":["FwFreeDynamicKeywordAddressDataBySchemaVersion"]}
 {"@id":"GetLastError","symbol_ids":["GetLastError"]}

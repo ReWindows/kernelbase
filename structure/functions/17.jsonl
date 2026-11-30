@@ -26,6 +26,7 @@
 {"@id":"MapResourceToPolicy","symbol_ids":["MapResourceToPolicy"]}
 {"@id":"MkParseDisplayNameEx","symbol_ids":["MkParseDisplayNameEx"]}
 {"@id":"NetDfsGetClientInfo","symbol_ids":["NetDfsGetClientInfo","NetDfsGetInfo","NetSessionGetInfo"]}
+{"@id":"NgcGetPinRecoveryParams","symbol_ids":["NgcGetPinRecoveryParams"]}
 {"@id":"OleCreateFromData","symbol_ids":["OleCreateFromData"]}
 {"@id":"PathBuildRootA","symbol_ids":["PathBuildRootA"]}
 {"@id":"PcwEnumerateInstances","symbol_ids":["PcwEnumerateInstances"]}

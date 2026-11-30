@@ -21,6 +21,7 @@
 {"@id":"EnumPropsExW","symbol_ids":["EnumPropsExW"]}
 {"@id":"EventWriteTransfer","symbol_ids":["EventWriteTransfer"]}
 {"@id":"FindResourceExW$fin$0","symbol_ids":["FindResourceExW$fin$0"]}
+{"@id":"FwConvertFwRuleToHyperVRule","symbol_ids":["FwConvertFwRuleToHyperVRule"]}
 {"@id":"FwGetStaticFwPort","symbol_ids":["FwGetStaticFwPort"]}
 {"@id":"GetConsoleCommandHistoryA","symbol_ids":["GetConsoleCommandHistoryA"]}
 {"@id":"HMENU_UserSize","symbol_ids":["HMENU_UserSize","HMENU_UserSize64"]}

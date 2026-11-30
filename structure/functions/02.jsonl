@@ -21,6 +21,7 @@
 {"@id":"DefaultSortVersion","symbol_ids":["DefaultSortVersion"]}
 {"@id":"DevObjGetClassProperty","symbol_ids":["DevObjGetClassProperty","SetupDiGetClassPropertyExW"]}
 {"@id":"DmStringCchPrintfAllStrings","symbol_ids":["DmStringCchPrintfAllStrings"]}
+{"@id":"DnsCancelQueryRaw","symbol_ids":["DnsCancelQueryRaw"]}
 {"@id":"DwmModifyPreviousDxFrameDuration","symbol_ids":["DwmModifyPreviousDxFrameDuration"]}
 {"@id":"FindParent$fin$0","symbol_ids":["FindParent$fin$0"]}
 {"@id":"FwGetConfig","symbol_ids":["FwGetConfig"]}

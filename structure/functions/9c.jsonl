@@ -7,6 +7,7 @@
 {"@id":"?RemoveStateNameFromList@StateChangeNotification@@CAJPEAVStateSpace@@@Z","symbol_ids":["?RemoveStateNameFromList@StateChangeNotification@@CAJPEAVStateSpace@@@Z"]}
 {"@id":"?_FailFast_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_FailFast_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z","symbol_ids":["?close_reset@?$close_invoke_helper@$00P6AHPEAX@Z$1?CloseHandle@@YAH0@ZPEAX@details@wil@@SAXPEAX@Z"]}
+{"@id":"AADTBAcquireTokenEx","symbol_ids":["AADTBAcquireTokenEx"]}
 {"@id":"AuthzReportSecurityEventFromParams","symbol_ids":["AuthzReportSecurityEventFromParams"]}
 {"@id":"BasepBuildNameFromComponentsW","symbol_ids":["BasepBuildNameFromComponentsW"]}
 {"@id":"BasepIsCopyOverSMBCAWithLargeMTU","symbol_ids":["BasepIsCopyOverSMBCAWithLargeMTU"]}

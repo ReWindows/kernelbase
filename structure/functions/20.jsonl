@@ -18,6 +18,7 @@
 {"@id":"DsGetDomainControllerInfoForNetLogon","symbol_ids":["DsGetDomainControllerInfoForNetLogon"]}
 {"@id":"DuplicateStateContainerHandle","symbol_ids":["DuplicateStateContainerHandle"]}
 {"@id":"FCIFlushCabinet","symbol_ids":["FCIFlushCabinet"]}
+{"@id":"FWCreateHyperVPort1","symbol_ids":["FWCreateHyperVPort1","FWSetHyperVPort1"]}
 {"@id":"GetAcceptLanguagesW","symbol_ids":["GetAcceptLanguagesW"]}
 {"@id":"GetBufferedPaintDC","symbol_ids":["GetBufferedPaintDC","GetBufferedPaintTargetDC"]}
 {"@id":"GetWindowWord","symbol_ids":["GetWindowWord"]}

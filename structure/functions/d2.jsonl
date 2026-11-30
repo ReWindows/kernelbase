@@ -28,6 +28,7 @@
 {"@id":"DwmSetDxFrameDuration","symbol_ids":["DwmSetDxFrameDuration"]}
 {"@id":"DwmpSetColorizationParameters","symbol_ids":["DwmpSetColorizationParameters"]}
 {"@id":"ExpandEnvStringForUser","symbol_ids":["ExpandEnvStringForUser","GetAppContainerSpecificSubPath"]}
+{"@id":"FWGetHyperVProfileConfig0","symbol_ids":["FWGetHyperVProfileConfig0"]}
 {"@id":"FaxAddOutboundRuleA","symbol_ids":["FaxAddOutboundRuleA"]}
 {"@id":"GdipGetTextureTransform","symbol_ids":["GdipGetTextureTransform"]}
 {"@id":"GdipSetLineWrapMode","symbol_ids":["GdipSetLineWrapMode"]}

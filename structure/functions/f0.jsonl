@@ -19,6 +19,7 @@
 {"@id":"DsBindToISTGW","symbol_ids":["DsBindToISTGW"]}
 {"@id":"EapHostPeerInvokeIdentityUI","symbol_ids":["EapHostPeerInvokeIdentityUI"]}
 {"@id":"EcUidToGlobalObjId","symbol_ids":["EcUidToGlobalObjId"]}
+{"@id":"FWSetHyperVProfileConfig0","symbol_ids":["FWSetHyperVProfileConfig0"]}
 {"@id":"FlsGetValue","symbol_ids":["FlsGetValue"]}
 {"@id":"GdipGetCompositingQuality","symbol_ids":["GdipGetCompositingQuality"]}
 {"@id":"GetAppliedGPOListInternalW#1","symbol_ids":["GetAppliedGPOListInternalW"]}
