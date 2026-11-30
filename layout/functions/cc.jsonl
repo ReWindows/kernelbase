@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":759048,"/size":124,"@id":"SetCurrentUserRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224272,"/size":544,"@id":"StrStrIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":936608,"/size":208,"@id":"TransmitCommChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":968480,"/size":22,"@id":"UrlCombineW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968496,"/size":22,"@id":"UrlCombineW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713984,"/size":16,"@id":"WerRegisterAppLocalDump"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548651,"/size":13,"@id":"__imp_load_BasepReportFault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545458,"/size":12,"@id":"__imp_load_DsFreeNgcKeyWorker"}
