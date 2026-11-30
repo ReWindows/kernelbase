@@ -110,8 +110,8 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_window_l1_1_0_FindWindowW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_printer_winspool_l1_1_2_StartDocPrinterW"}
 {"/rva":492048,"/size":0,"/vaddr":6442942992,"@id":"ext_ms_win_rastlsext_eap_l1_1_0_RasTlsExt_GetPinUserBlob"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_setupapi_logging_l1_1_0_SetupWriteTextLog"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_setupapi_logging_l1_1_0_SetupWriteTextLog"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_EnumCommonTasks"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHChangeNotify"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUIWaitForUserAction"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHChangeNotify"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_wer_ui_l1_1_0_WerUIWaitForUserAction"}
 {"/rva":1711424,"/size":0,"/vaddr":6444162368,"@id":"ext-ms-win-kernel32-quirks-l1-1-1_NULL_THUNK_DATA_DLB"}

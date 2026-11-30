@@ -106,7 +106,7 @@
 {"/rva":492704,"/size":0,"/vaddr":6442943648,"@id":"ext_ms_win_ntuser_window_l1_1_3_GetPropW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_printer_winspool_l1_1_2_GetPrinterDriverW"}
 {"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorEnableIdleOperation"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_session_winsta_l1_1_0_WinStationGetParentSessionId"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_win_session_winsta_l1_1_0_WinStationGetParentSessionId"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_0_SetupDiGetDevicePropertyW"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_shell_shlwapi_l1_1_0_AssocQueryStringW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_IsCompositionActive"}

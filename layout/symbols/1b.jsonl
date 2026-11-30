@@ -77,7 +77,7 @@
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_DllDebugObjectRPCHook"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_InternalIrotIsRunning2"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_InternalSetAptCallCtrlOnTlsIfRequired"}
-{"/rva":492272,"/size":0,"/vaddr":6442943216,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsIsStringEmpty"}
+{"/rva":492256,"/size":0,"/vaddr":6442943200,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsIsStringEmpty"}
 {"/rva":492112,"/size":0,"/vaddr":6442943056,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_base_l1_2_0_SetSecurityDescriptorOwner"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_lsalookup_l1_1_2_LsaLookupTranslateSids"}
@@ -94,7 +94,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_advapi32_encryptedfile_l1_1_0_DecryptFileW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_advapi32_registry_l1_1_0_PerfRegQueryInfoKey"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_DeleteAppxMetadataProfile"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_com_ole32_l1_1_2_DestroyRunningObjectTable"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_com_ole32_l1_1_2_DestroyRunningObjectTable"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_2_OleGetAutoConvert"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpManageIPCConnect"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_draw_l1_1_2_GetWorldTransform"}

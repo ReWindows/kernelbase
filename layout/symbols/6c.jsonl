@@ -94,7 +94,7 @@
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_2_0_GetStateRootFolderBase"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"api_ms_win_core_bicltapi_l1_1_3_BiAssociateApplicationExtensionClass"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"api_ms_win_core_biptcltapi_l1_1_3_BiPtCreateEventForPackageName"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"api_ms_win_security_audit_l1_1_1_AuditSetSecurity"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"api_ms_win_security_audit_l1_1_1_AuditSetSecurity"}
 {"/rva":1228072,"/size":0,"/vaddr":6443679016,"@id":"c_PmapEntries_edata"}
 {"/rva":960624,"/size":0,"/vaddr":6443411568,"@id":"c_PmapEntries_ext_ms_win_core_dhcp6client_l1_1_0"}
 {"/rva":998496,"/size":0,"/vaddr":6443449440,"@id":"c_Pmap_ext_ms_win_networking_wlanapi_l1_1_0"}
@@ -104,7 +104,7 @@
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_WPEnterpriseAppAllowed"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_authz_remote_l1_1_0_AuthzrExtAccessCheck"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothFindDeviceClose"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_com_ole32_l1_1_1_DeletePatternAndExtensionTables"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_com_ole32_l1_1_1_DeletePatternAndExtensionTables"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_core_winrt_remote_l1_1_0_GetRemoteEndPointMapperCrossVmPipeName"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_core_winrt_remote_l1_1_0_GetRemoteVmAliasNameLength"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_draw_l1_1_1_GdiFlush"}

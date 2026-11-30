@@ -104,14 +104,14 @@
 {"/rva":1145608,"/size":0,"/vaddr":6443596552,"@id":"c_Pmap_cryptsp"}
 {"/rva":1065584,"/size":0,"/vaddr":6443516528,"@id":"c_Pmap_ext_ms_win_wer_ui_l1_1_0"}
 {"/rva":1120520,"/size":0,"/vaddr":6443571464,"@id":"c_Pmap_slcext"}
-{"/rva":492272,"/size":0,"/vaddr":6442943216,"@id":"ext_ms_mf_pal_l2_1_0_MFSVRTreatZeroDurationFrameAsProgressive"}
+{"/rva":492256,"/size":0,"/vaddr":6442943200,"@id":"ext_ms_mf_pal_l2_1_0_MFSVRTreatZeroDurationFrameAsProgressive"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_advapi32_ntmarta_l1_1_0_GetSecurityInfo"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothGATTGetCharacteristicValue"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_coml2_l1_1_1_Coml2DllGetClassObject"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_2_OleInitialize"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"ext_ms_win_core_resourcemanager_l1_1_0_RmResourceLimitFlagsInitialize"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_policy_l1_1_0_PolicyManager_GetConnectivityPolicy_AllowVPNRoamingOverCellular"}
-{"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"ext_ms_win_kernel32_package_l1_1_0_GetPackageInfo"}
+{"/rva":492288,"/size":0,"/vaddr":6442943232,"@id":"ext_ms_win_kernel32_package_l1_1_0_GetPackageInfo"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_keyboard_l1_1_0_GetActiveWindow"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_menu_l1_1_2_SetMenuItemInfoW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_misc_l1_2_0_CloseGestureInfoHandle"}

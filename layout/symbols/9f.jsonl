@@ -90,7 +90,7 @@
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_2_0_ReleaseStateLock"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"api_ms_win_core_biplmapi_l1_1_1_BiUpdateLockScreenApplications"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_1_CoCreateInstanceFromApp"}
-{"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"api_ms_win_core_com_private_l1_1_1_InternalCallAsProxyExceptionFilter"}
+{"/rva":492288,"/size":0,"/vaddr":6442943232,"@id":"api_ms_win_core_com_private_l1_1_1_InternalCallAsProxyExceptionFilter"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_mm_misc_l1_1_1_mmioDescend"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_2_GetPointerCursorId"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_service_management_l1_1_0_ControlServiceExW"}

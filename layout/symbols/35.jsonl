@@ -117,7 +117,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_draw_l1_1_1_SetBkColor"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gui_ieui_l1_1_0_ReleaseMouseCapture"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gui_ieui_l1_1_0_SetGadgetFlags"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_kernel32_appcompat_l1_1_0_BaseDumpAppcompatCacheWorker"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_kernel32_appcompat_l1_1_0_BaseDumpAppcompatCacheWorker"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_kernel32_registry_l1_1_0_TermsrvOpenUserClasses"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_2_SetDlgItemInt"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_draw_l1_1_0_SetWindowRgn"}
@@ -127,7 +127,7 @@
 {"/rva":492672,"/size":0,"/vaddr":6442943616,"@id":"ext_ms_win_security_credui_l1_1_1_SspiGetCredUIContext"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_session_winsta_l1_1_0_WinStationGetRestrictedLogonInfo"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_LegacyEnumTasks"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_wer_wct_l1_1_0_RegisterWaitChainCOMCallback"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_wer_wct_l1_1_0_RegisterWaitChainCOMCallback"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_1_EvtCreateRenderContext"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_winrt_storage_l1_1_0_CreateStorageItemFromPath_FullTrustCaller"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_wpn_phoneext_l1_1_0_PhoneLegacyAppAllowedToReceiveCallback"}

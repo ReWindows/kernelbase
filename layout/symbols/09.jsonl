@@ -84,7 +84,7 @@
 {"/rva":828696,"/size":0,"/vaddr":6443279640,"@id":"__imp_RtlTimeFieldsToTime"}
 {"/rva":828128,"/size":0,"/vaddr":6443279072,"@id":"__imp_memmove"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerRegisterSid"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_core_bicltapi_l1_1_3_BiFreeMemory"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_core_bicltapi_l1_1_3_BiFreeMemory"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_0_CoSetCancelObject"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_1_ProgIDFromCLSID"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_0_InternalCoUnregisterDisconnectCallback"}
@@ -104,7 +104,7 @@
 {"/rva":909632,"/size":0,"/vaddr":6443360576,"@id":"c_Pmap_api_ms_win_security_cpwl_l1_1_0"}
 {"/rva":1121824,"/size":0,"/vaddr":6443572768,"@id":"c_Pmap_rasman"}
 {"/rva":1118184,"/size":0,"/vaddr":6443569128,"@id":"c_Pmap_windows_networking_vpn"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_mf_pal_l2_1_0_SystemOsNotifyMediaEngineInitialized"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_mf_pal_l2_1_0_SystemOsNotifyMediaEngineInitialized"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_appmodel_deployment_l1_1_1_LaunchByteCodeRpcServer"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_appmodel_opc_l1_1_0_CreateAppxPackageConsumerOnIStream"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_dm_l1_1_0_DMUI_GetUserEditFieldInput"}
@@ -115,7 +115,7 @@
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_networking_wlanstorage_l1_1_0_GetCustomRegRootPath"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_0_SetDlgItemTextW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_window_l1_1_3_EnumWindows"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_session_userinit_l1_1_0_ProcesRemoteSessionInitialCommand"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_win_session_userinit_l1_1_0_ProcesRemoteSessionInitialCommand"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_spinf_inf_l1_1_0_SpInfGetIndirectString"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_DrawThemeBackground"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_xblauth_console_l1_1_0_XblaIsConsole"}

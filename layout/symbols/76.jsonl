@@ -98,9 +98,9 @@
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_biometrics_winbio_l1_2_0_WinBioReleaseFocus"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_firewallapi_webproxy_l1_1_1_FWGetGlobalConfig"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_font_l1_1_2_GetKerningPairsW"}
-{"/rva":492496,"/size":0,"/vaddr":6442943440,"@id":"ext_ms_win_gdi_print_l1_1_0_StartDocA"}
+{"/rva":492480,"/size":0,"/vaddr":6442943424,"@id":"ext_ms_win_gdi_print_l1_1_0_StartDocA"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"ext_ms_win_kernelbase_processthread_l1_1_0_BasepConstructSxsCreateProcessMessage"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_kernelbase_processthread_l1_1_0_BasepReleaseAppXContext"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_kernelbase_processthread_l1_1_0_BasepReleaseAppXContext"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_gui_l1_1_1_DestroyCursor"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_misc_l1_3_0_EnableScrollBar"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_misc_l1_5_0_ScrollWindowEx"}

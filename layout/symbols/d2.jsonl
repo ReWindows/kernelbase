@@ -91,7 +91,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_FindWindowW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_base_l1_2_0_SetSecurityDescriptorGroup"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_lsalookup_l1_1_0_LsaLookupFreeMemory"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_security_trustee_l1_1_1_BuildTrusteeWithObjectsAndSidW"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_security_trustee_l1_1_1_BuildTrusteeWithObjectsAndSidW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_service_management_l2_1_0_QueryServiceObjectSecurity"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHCreateWorkerWindowW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_CreateStorageItemFromPath_FullTrustCaller_ForPackage"}
@@ -106,7 +106,7 @@
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_appmodel_state_ext_l1_2_0_GetAppDataFolder"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_2_CreateItemMoniker"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_3_DdeBindToObject"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_composition_ghost_l1_1_0_DWMGhostSetInShutdown"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_composition_ghost_l1_1_0_DWMGhostSetInShutdown"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_fveapi_query_l1_1_0_FveSysSetUserFlags"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_font_l1_1_1_GetTextFaceW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_rgn_l1_1_0_SetPolyFillMode"}

@@ -86,7 +86,7 @@
 {"/rva":1125872,"/size":0,"/vaddr":6443576816,"@id":"c_Pmap_inseng"}
 {"/rva":1122616,"/size":0,"/vaddr":6443573560,"@id":"c_Pmap_p2p"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_advapi32_eventlog_l1_1_1_GetNumberOfEventLogRecords"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_advapi32_psm_app_l1_1_0_PsmUnblockAppStateChangeCompletion"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_advapi32_psm_app_l1_1_0_PsmUnblockAppStateChangeCompletion"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothGATTBeginReliableWrite"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_bluetooth_apis_private_l1_1_0_BluetoothFindProtocolDescriptorStackClose"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_CloseClusterNode"}

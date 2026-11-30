@@ -125,7 +125,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_printer_winspool_l1_1_2_GetJobW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_iam_l1_1_0_RegisterHotKey"}
 {"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamIGetUserLogonInformation2"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_session_userinit_l1_1_0_DisplayMessageAndExitWindows"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_session_userinit_l1_1_0_DisplayMessageAndExitWindows"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_shell_shlwapi_l1_1_0_SHIsChildOrSelf"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_DrawThemeParentBackground"}
 {"/rva":1092296,"/size":0,"/vaddr":6443543240,"@id":"iDigits"}

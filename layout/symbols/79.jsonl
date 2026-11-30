@@ -114,7 +114,7 @@
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_composition_ghost_l1_1_0_DWMGhostInitialize"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_policy_l1_1_0_PolicyManager_GetSearchPolicy_AllowStoringImagesFromVisionSearch"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_draw_l1_1_1_DPtoLP"}
-{"/rva":492272,"/size":0,"/vaddr":6442943216,"@id":"ext_ms_win_gdi_font_l1_1_2_GetTextCharset"}
+{"/rva":492256,"/size":0,"/vaddr":6442943200,"@id":"ext_ms_win_gdi_font_l1_1_2_GetTextCharset"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_kernel32_sidebyside_l1_1_0_ActivateActCtxWorker"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_networking_wlanapi_l1_1_0_WlanSetProfileMetadata"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_draw_l1_1_0_BeginPaint"}
@@ -126,7 +126,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_printer_winspool_l1_1_2_SetJobW"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_ras_tapi32_l1_1_0_lineInitialize"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_shell_shell32_l1_2_1_DragQueryFileW"}
-{"/rva":492272,"/size":0,"/vaddr":6442943216,"@id":"ext_ms_win_smbshare_sscore_l1_1_0_SsCoreExtMiInstanceAddElement"}
+{"/rva":492256,"/size":0,"/vaddr":6442943200,"@id":"ext_ms_win_smbshare_sscore_l1_1_0_SsCoreExtMiInstanceAddElement"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtIntRetractConfig"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtRender"}
 {"/rva":1092232,"/size":0,"/vaddr":6443543176,"@id":"iCurrDigits"}

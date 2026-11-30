@@ -90,9 +90,9 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_1_GetPointerFrameTouchInfo"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_base_l1_2_0_MakeAbsoluteSD"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_base_private_l1_1_1_MakeAbsoluteSD2"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_security_trustee_l1_1_1_BuildTrusteeWithSidW"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_security_trustee_l1_1_1_BuildTrusteeWithSidW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_service_winsvc_l1_2_0_CreateServiceA"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHFreeDataBlockList"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHFreeDataBlockList"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_SHCreateShellItemArrayFromDataObject"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_storage_exports_internal_l1_1_0_Global_WindowsStorage_iLastSysIcon"}
 {"/rva":894224,"/size":0,"/vaddr":6443345168,"@id":"c_PmapEntries_api_ms_win_mm_misc_l1_1_1"}
@@ -104,11 +104,11 @@
 {"/rva":1125160,"/size":0,"/vaddr":6443576104,"@id":"c_Pmap_mfplat"}
 {"/rva":1123456,"/size":0,"/vaddr":6443574400,"@id":"c_Pmap_nsi"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_advapi32_eventlog_l1_1_1_ReadEventLogW"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_advapi32_registry_l1_1_0_MIDL_user_free_Ext"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_advapi32_registry_l1_1_0_MIDL_user_free_Ext"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_bluetooth_apis_l1_1_0_BluetoothIsVersionAvailable"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_dm_l1_1_0_DMUI_SyncMLAlertShowUI"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_firewallapi_webproxy_l1_1_0_FWGetConfig"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_fsutilext_ifsutil_l1_1_0_SendWithSenseParseWorker"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_win_fsutilext_ifsutil_l1_1_0_SendWithSenseParseWorker"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_draw_l1_1_1_CreateBitmap"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gui_ieui_l1_1_0_GetStdColorI"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_imm_l1_1_1_ImmSetOpenStatus"}

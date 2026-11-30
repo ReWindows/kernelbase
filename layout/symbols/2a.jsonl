@@ -79,12 +79,12 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_navigation_l1_1_0_UnregisterNavigationWindowHandle"}
 {"/rva":492048,"/size":0,"/vaddr":6442942992,"@id":"api_ms_win_security_lsalookup_l1_1_2_LsaLookupUserAccountType"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"api_ms_win_service_private_l1_1_1_I_ScRegisterPreshutdownRestart"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_shcore_comhelpers_l1_1_0_IUnknown_AtomicRelease"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_shcore_comhelpers_l1_1_0_IUnknown_Set"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_shcore_comhelpers_l1_1_0_IUnknown_AtomicRelease"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_shcore_comhelpers_l1_1_0_IUnknown_Set"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHSetWindowBits"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_AssocMakeApplicationByKeyW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHStripMneumonicW"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_AddItemToRecentDocs"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_AddItemToRecentDocs"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_storage_exports_internal_l1_1_0_EnumShellItemsFromEnumFullIdList"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_storage_exports_internal_l1_1_0_Global_WindowsStorage_ccIcon"}
 {"/rva":1336864,"/size":0,"/vaddr":6443787808,"@id":"c_OmapEntries_msls31"}

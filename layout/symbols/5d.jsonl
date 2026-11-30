@@ -73,7 +73,7 @@
 {"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetPackageResourcesContext"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_0_CloseState"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_2_0_DeleteStateContainerValue"}
-{"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"api_ms_win_core_com_l1_1_1_CoAddRefServerProcess"}
+{"/rva":492288,"/size":0,"/vaddr":6442943232,"@id":"api_ms_win_core_com_l1_1_1_CoAddRefServerProcess"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"api_ms_win_core_psm_plm_l1_1_2_PsmResetMaxMemoryUsage"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_winrt_propertysetprivate_l1_1_1_RoCreatePropertySetSerializer"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_base_ansi_l1_1_0_GetFileSecurityA"}
@@ -102,7 +102,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_window_l1_1_1_GetWindowPlacement"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_window_l1_1_3_ShowWindow"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_windowclass_l1_1_0_GetWindowLongPtrW"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_session_usermgr_l1_1_0_UMgrFreeSessionUsers"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_session_usermgr_l1_1_0_UMgrFreeSessionUsers"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHCreateDrvExtIcon"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_IsThemePartDefined"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtSubscribe"}

@@ -73,7 +73,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_coremessaging_host_l1_1_0_GetObjectSecurityDescriptor"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_EnumChildWindows"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_KillTimer"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"api_ms_win_security_audit_l1_1_1_AuditQueryGlobalSaclW"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"api_ms_win_security_audit_l1_1_1_AuditQueryGlobalSaclW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_cryptoapi_l1_1_0_CryptDecrypt"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHCreatePropertyBagOnRegKey"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_GetSystemPersistedStorageItemList"}

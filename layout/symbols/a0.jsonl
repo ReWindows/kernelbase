@@ -79,7 +79,7 @@
 {"/rva":831520,"/size":0,"/vaddr":6443282464,"@id":"__imp_NtSignalAndWaitForSingleObject"}
 {"/rva":827664,"/size":0,"/vaddr":6443278608,"@id":"__imp_RtlReleaseRelativeName"}
 {"/rva":831848,"/size":0,"/vaddr":6443282792,"@id":"__imp_RtlSetThreadErrorMode"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_core_com_private_l1_1_1_CoVrfReleaseThreadState"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_core_com_private_l1_1_1_CoVrfReleaseThreadState"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_core_com_private_l1_1_1_InternalCStdIdentityGetInternalUnk"}
 {"/rva":492048,"/size":0,"/vaddr":6442942992,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHRegGetPathA"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_GetClassInfoExW"}
@@ -103,11 +103,11 @@
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_RpcHandleProxyProcessCreated"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_bluetooth_apis_private_l1_1_0_BluetoothFindFirstProtocolDescriptorStack"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_3_StgCreateDocfile"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpAvoidNetlogonSpnSet"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_domainjoin_netjoin_l1_1_0_NetpAvoidNetlogonSpnSet"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_metafile_l1_1_2_CreateEnhMetaFileW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_rgn_l1_1_0_IntersectClipRect"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_imm_l1_1_0_ImmGetCompositionStringA"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_networking_winipsec_l1_1_0_SPDApiBufferFree"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_networking_winipsec_l1_1_0_SPDApiBufferFree"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_menu_l1_1_2_CheckMenuItem"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_window_l1_1_2_SetCoalescableTimer"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_rawinput_l1_1_0_GetRawInputDeviceList"}

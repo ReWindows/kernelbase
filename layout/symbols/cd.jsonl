@@ -99,7 +99,7 @@
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_0_ReleaseFuncDescs"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_CoGetApartmentID"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_2_UndelegateInput"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_security_audit_l1_1_0_AuditFree"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_security_audit_l1_1_0_AuditFree"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_base_l1_2_0_GetSecurityDescriptorOwner"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"api_ms_win_service_private_l1_1_0_I_ScBroadcastServiceControlMessage"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_ColorHLSToRGB"}
@@ -121,4 +121,4 @@
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_session_usermgr_l1_1_0_UMgrLogonUser"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_wer_xbox_l1_1_0_XerGetMachineStorePath"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_xaml_controls_l1_1_0_CreateApplicationBarProxy"}
-{"/rva":492176,"/size":16,"/vaddr":6442943120,"@id":"ext_ms_win_xaml_pal_l1_1_0_OSTerminateOnOutOfMemory"}
+{"/rva":492512,"/size":16,"/vaddr":6442943456,"@id":"ext_ms_win_xaml_pal_l1_1_0_OSTerminateOnOutOfMemory"}

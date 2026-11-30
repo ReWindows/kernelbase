@@ -99,7 +99,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_OpenClusterNode"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_0_Ole32DllGetClassObject"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_imm_l1_1_0_ImmSetCandidateWindow"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_kernel32_package_l1_1_2_AppContainerFreeMemory"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_kernel32_package_l1_1_2_AppContainerFreeMemory"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_gui_l1_1_0_SetCursor"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_misc_l1_1_0_WaitForInputIdle"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_misc_l1_2_0_GetClipboardFormatNameW"}

@@ -94,7 +94,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_ntuser_ie_message_l1_1_0_WaitMessage"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_credentials_l1_1_0_CredWriteDomainCredentialsA"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shell_shellfolders_l1_1_0_PathIsExe"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_shlwapi_ie_l1_1_0_SHSetParentHwnd"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_shlwapi_ie_l1_1_0_SHSetParentHwnd"}
 {"/rva":1348904,"/size":0,"/vaddr":6443799848,"@id":"c_OmapEntries_ninput"}
 {"/rva":922736,"/size":0,"/vaddr":6443373680,"@id":"c_Omap_api_ms_win_shlwapi_winrt_storage_l1_1_1"}
 {"/rva":1013648,"/size":0,"/vaddr":6443464592,"@id":"c_Omap_ext_ms_win_ntuser_private_l1_1_1"}

@@ -80,10 +80,10 @@
 {"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_GetPackageProperty"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"api_ms_win_core_bicltapi_l1_1_3_BiUpdateEventFlags"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_0_InternalCCFreeUnused"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_core_psm_app_l1_1_0_PsmShutdownApplication"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_security_trustee_l1_1_1_BuildImpersonateTrusteeW"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_core_psm_app_l1_1_0_PsmShutdownApplication"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_security_trustee_l1_1_1_BuildImpersonateTrusteeW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_ColorHLSToRGB"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHFreeDataBlockList"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHFreeDataBlockList"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHGetShellKeyEx"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_storage_exports_internal_l1_1_0_CreateItemArrayFromItemStore"}
 {"/rva":1335120,"/size":0,"/vaddr":6443786064,"@id":"c_OmapEntries_msiltcfg"}
@@ -92,7 +92,7 @@
 {"/rva":998688,"/size":0,"/vaddr":6443449632,"@id":"c_Pmap_ext_ms_win_nfc_semgr_l1_1_0"}
 {"/rva":1030472,"/size":0,"/vaddr":6443481416,"@id":"c_Pmap_ext_ms_win_rtcore_gdi_devcaps_l1_1_0"}
 {"/rva":1069568,"/size":0,"/vaddr":6443520512,"@id":"c_Pmap_ext_ms_win_wwan_wwapi_l1_1_0"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_core_bi_service_l1_1_1_BiDebugActivationNotification"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_core_bi_service_l1_1_1_BiDebugActivationNotification"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_core_winrt_remote_l1_1_0_WaitRemotePipe"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_policy_l1_1_0_PolicyManager_FreeBinaryValue"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_draw_l1_1_0_CreateBitmap"}

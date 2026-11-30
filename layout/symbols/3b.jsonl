@@ -124,9 +124,9 @@
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_oleacc_l1_1_1_ObjectFromLresult"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_GetClassInfoW"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_security_efs_l1_1_0_EdpPlatform_RegisterUserSessionNotification"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_session_wininit_l1_1_0_UnregisterSession0ViewerWindowHookDll"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_session_wininit_l1_1_0_UnregisterSession0ViewerWindowHookDll"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_session_wtsapi32_l1_1_0_WTSQueryUserToken"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_IconCache_RememberRecentlyExtractedIconsW"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_IconCache_RememberRecentlyExtractedIconsW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_shell_shell32_l1_2_0_ShellExecuteExW"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHCreateItemFromParsingName"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerpSetIntegratorReportId"}

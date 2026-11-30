@@ -83,12 +83,12 @@
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_1_CreateStateChangeNotification"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"api_ms_win_core_bicltapi_l1_1_3_BiSignalMultipleEvents"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_InternalSTAInvoke"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_core_psm_app_l1_1_0_PsmBlockAppStateChangeCompletion"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_core_psm_app_l1_1_0_PsmBlockAppStateChangeCompletion"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_winrt_string_l1_1_1_WindowsDeleteString"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_2_CreateDCompositionHwndTarget"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_winevent_l1_1_0_UnhookWinEvent"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"api_ms_win_security_audit_l1_1_1_AuditEnumeratePerUserPolicy"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_security_base_l1_2_0_MapGenericMask"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"api_ms_win_security_audit_l1_1_1_AuditEnumeratePerUserPolicy"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_security_base_l1_2_0_MapGenericMask"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"api_ms_win_service_winsvc_l1_1_0_NotifyServiceStatusChangeA"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"api_ms_win_shcore_stream_winrt_l1_1_0_CreateRandomAccessStreamOverStream"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_IUnknown_HasFocusIO"}
@@ -116,7 +116,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_ChildWindowFromPoint"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_EnumPropsExW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CDBurn_DriveSupportedForDataBurn"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerpFreeString"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerpFreeString"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreatePhoneMapControlSettings"}
 {"/rva":1092216,"/size":0,"/vaddr":6443543160,"@id":"iCurrency"}
 {"/rva":832544,"/size":0,"/vaddr":6443283488,"@id":"ntdll_NULL_THUNK_DATA"}

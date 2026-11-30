@@ -101,13 +101,13 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_core_shutdown_l1_1_0_AbortSystemShutdownW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_ntuser_ie_window_l1_1_0_GetWindowLongW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_powermanagement_l1_1_0_RegisterPowerSettingNotification"}
-{"/rva":492496,"/size":0,"/vaddr":6442943440,"@id":"api_ms_win_rtcore_ntuser_synch_l1_1_0_MsgWaitForMultipleObjects"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"api_ms_win_security_audit_l1_1_1_AuditEnumerateSubCategories"}
+{"/rva":492480,"/size":0,"/vaddr":6442943424,"@id":"api_ms_win_rtcore_ntuser_synch_l1_1_0_MsgWaitForMultipleObjects"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"api_ms_win_security_audit_l1_1_1_AuditEnumerateSubCategories"}
 {"/rva":492048,"/size":0,"/vaddr":6442942992,"@id":"api_ms_win_security_lsalookup_l1_1_2_GetIdentityProviderInfoByGUID"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_IUnknown_CPContainerInvokeIndirect"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHAddDataBlock"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHRegisterClassW"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHRemoveDefaultDialogFont"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHRemoveDefaultDialogFont"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_SHFileOperationA"}
 {"/rva":1032640,"/size":0,"/vaddr":6443483584,"@id":"c_OmapEntries_ext_ms_win_rtcore_ntuser_integration_l1_1_0"}
 {"/rva":1143904,"/size":0,"/vaddr":6443594848,"@id":"c_Omap_edgehtml"}

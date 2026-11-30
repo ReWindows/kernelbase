@@ -118,10 +118,10 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_metafile_l1_1_1_EnumMetaFile"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_private_l1_1_0_DwmHLsurfSetUpdatedId"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_globalization_collation_l1_1_0_WGCGetDefaultGroupingLetters"}
-{"/rva":492272,"/size":0,"/vaddr":6442943216,"@id":"ext_ms_win_msa_device_l1_1_0_MsaDevice_GetDeviceAuthXToken"}
+{"/rva":492256,"/size":0,"/vaddr":6442943200,"@id":"ext_ms_win_msa_device_l1_1_0_MsaDevice_GetDeviceAuthXToken"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_keyboard_l1_1_0_UnregisterHotKey"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_menu_l1_1_1_IsMenu"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_ntuser_message_l1_1_2_PostQuitMessage"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_ntuser_message_l1_1_2_PostQuitMessage"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_misc_l1_2_0_GetGuiResources"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_misc_l1_3_0_IsClipboardFormatAvailable"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_window_l1_1_1_IsIconic"}

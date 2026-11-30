@@ -83,8 +83,8 @@
 {"/rva":1860352,"/size":0,"/vaddr":6444311296,"@id":"__imp_QuirkGetData2Worker"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_2_CreateStateAtom"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_1_CoRegisterPSClsid"}
-{"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"api_ms_win_core_com_private_l1_1_0_InternalAppInvokeExceptionFilter"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_core_com_private_l1_1_0_NdrExtStubInitialize"}
+{"/rva":492288,"/size":0,"/vaddr":6442943232,"@id":"api_ms_win_core_com_private_l1_1_0_InternalAppInvokeExceptionFilter"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_core_com_private_l1_1_0_NdrExtStubInitialize"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_minuser_private_l1_1_1_InjectInput"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_window_l1_1_0_RegisterClassExW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_0_GetPointerTouchInfoHistory"}
@@ -110,5 +110,5 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_1_MessageBoxA"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_keyboard_l1_1_0_GetKeyboardState"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_profile_userenv_l1_1_0_CreateDirectoryJunctionsForUserProfileWorker"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CDBurn_IsLiveFS"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CDBurn_IsLiveFS"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_winbici_l1_1_0_SetDataExpiration"}

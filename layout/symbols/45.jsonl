@@ -59,7 +59,7 @@
 {"/rva":726172,"/size":96,"/vaddr":6443177116,"@id":"?LogReadSettingError@Logging@@SAJJ@Z"}
 {"/rva":499568,"/size":0,"/vaddr":6442950512,"@id":"?NcaEngineOpen@@YAKPEAPEAX@Z"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"?api_ms_win_core_winrt_l1_1_0_RoActivateInstance@@YAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"}
-{"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserSize@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
+{"/rva":492288,"/size":0,"/vaddr":6442943232,"@id":"?api_ms_win_core_winrt_string_l1_1_1_HSTRING_UserSize@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
 {"/rva":449968,"/size":32,"/vaddr":6442900912,"@id":"AreFileApisANSI"}
 {"/rva":366560,"/size":96,"/vaddr":6442817504,"@id":"CheckTokenMembership"}
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"FaxSetPortExW"}
@@ -108,7 +108,7 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_dc_l1_2_0_GetObjectType"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_font_l1_1_2_GetFontData"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_globalization_input_l1_1_1_WGIIsImeInputMethod"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_gui_uxinit_l1_1_0_ThemesOnReconnect"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_gui_uxinit_l1_1_0_ThemesOnReconnect"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_kernel32_quirks_l1_1_1_QuirkGetDataWorker"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_mininput_inputhost_l1_1_0_CreateTouchInputHost"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_mrmcorer_environment_l1_1_0_MrtEvaluate"}

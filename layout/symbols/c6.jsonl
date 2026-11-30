@@ -93,7 +93,7 @@
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_1_CoWaitForMultipleHandles"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l2_1_1_StgCreatePropStg"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_mm_misc_l1_1_1_mmioRenameA"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_rtcore_ntuser_window_l1_1_0_PostQuitMessage"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_rtcore_ntuser_window_l1_1_0_PostQuitMessage"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_security_base_l1_2_0_GetSecurityDescriptorSacl"}
 {"/rva":492048,"/size":0,"/vaddr":6442942992,"@id":"api_ms_win_security_lsalookup_l1_1_1_EnumerateIdentityProviders"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shcore_registry_l1_1_0_SHRegDuplicateHKey"}

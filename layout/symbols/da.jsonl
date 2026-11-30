@@ -130,7 +130,7 @@
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_provisioning_platform_l1_1_0_GetProvisioningTargetUser"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_gdi_rgn_l1_1_1_SetRectRgn"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_minuser_private_ext_l1_1_0_InjectInput"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamIFreeSidAndAttributesList"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamIFreeSidAndAttributesList"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_security_cryptui_l1_1_0_CertSelectionGetSerializedBlob"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_security_cryptui_l1_1_1_CryptUIDlgSelectCertificateFromStore"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SHLaunchPropSheet"}

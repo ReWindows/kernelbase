@@ -80,7 +80,7 @@
 {"/rva":827960,"/size":0,"/vaddr":6443278904,"@id":"__imp_NtCreateEvent"}
 {"/rva":832256,"/size":0,"/vaddr":6443283200,"@id":"__imp_RtlQueryHeapInformation"}
 {"/rva":832520,"/size":0,"/vaddr":6443283464,"@id":"__imp_memset"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppXFreeMemory"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppXFreeMemory"}
 {"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_0_GetPackageApplicationPropertyString"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_0_DeleteStateContainerValue"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"api_ms_win_appmodel_state_l1_1_0_WriteStateAtomValue"}

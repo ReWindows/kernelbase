@@ -91,7 +91,7 @@
 {"/rva":1067864,"/size":0,"/vaddr":6443518808,"@id":"c_Pmap_ext_ms_win_wlan_grouppolicy_l1_1_0"}
 {"/rva":1121240,"/size":0,"/vaddr":6443572184,"@id":"c_Pmap_scapi"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_com_ole32_l1_1_2_CoGetSystemWow64DirectoryW"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_core_psm_service_l1_1_2_PsmHangNotification"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_core_psm_service_l1_1_2_PsmHangNotification"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"ext_ms_win_core_resourcemanager_l1_1_0_RmUnregisterActivityHost"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_core_resourcepolicy_l1_1_0_CreateResourcePolicyEngineClient"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_feclient_encryptedfile_l1_1_0_EfsClientReadFileRaw"}

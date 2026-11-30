@@ -89,7 +89,7 @@
 {"/rva":492048,"/size":0,"/vaddr":6442942992,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHDeleteEmptyKeyA"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"api_ms_win_gaming_tcui_l1_1_0_TryCancelPendingGameUI"}
 {"/rva":492928,"/size":0,"/vaddr":6442943872,"@id":"api_ms_win_http_time_l1_1_0_InternetTimeFromSystemTimeA"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_shlwapi_ie_l1_1_0_SHFillRectClr"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_shlwapi_ie_l1_1_0_SHFillRectClr"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHExpandEnvironmentStringsForUserW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHRemoveDataBlock"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_winrt_search_folder_l1_1_0_CreateSingleVisibleInList"}
@@ -98,7 +98,7 @@
 {"/rva":1022624,"/size":0,"/vaddr":6443473568,"@id":"c_PmapEntries_ext_ms_win_ntuser_windowstation_ansi_l1_1_0"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_onecore_shellremindersapi_l1_1_0_Shell_CreateReminder"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_appmodel_opc_l1_1_0_GetCloneableStream"}
-{"/rva":492272,"/size":0,"/vaddr":6442943216,"@id":"ext_ms_win_audiocore_pal_l1_1_0_IsMuxSelectionSupported"}
+{"/rva":492256,"/size":0,"/vaddr":6442943200,"@id":"ext_ms_win_audiocore_pal_l1_1_0_IsMuxSelectionSupported"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_cmd_util_l1_1_0_SaferWorker"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_devmgmt_dm_l1_1_0_DMCSP_DevDetail_GetProcessorType"}
 {"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"ext_ms_win_kernel32_package_current_l1_1_0_GetCurrentPackageId"}

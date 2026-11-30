@@ -60,7 +60,7 @@
 {"/rva":1089720,"/size":0,"/vaddr":6443540664,"@id":"??_C@_1CC@JIFLAFLH@?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AAS?$AAw?$AAi?$AAt?$AAc?$AAh?$AA?$AA@"}
 {"/rva":1639104,"/size":0,"/vaddr":6444090048,"@id":"??_C@_1FI@JGJNJMJL@?$AAO?$AAv?$AAe?$AAr?$AAr?$AAi?$AAd?$AAe?$AAR?$AAo?$AAa?$AAm?$AAi?$AAn?$AAg?$AAD?$AAa?$AAt?$AAa?$AAM?$AAo?$AAd?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAT@"}
 {"/rva":1639872,"/size":0,"/vaddr":6444090816,"@id":"??_C@_1GE@ECIJADED@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAN?$AAo?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?3?$AA?3?$AA?$HO?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC@"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"?api_ms_win_core_winrt_errorprivate_l1_1_1_RoFailFastWithErrorContextInternal@@YAXJKQEAPEAU_STOWED_EXCEPTION_INFORMATION_V1@@@Z"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"?api_ms_win_core_winrt_errorprivate_l1_1_1_RoFailFastWithErrorContextInternal@@YAXJKQEAPEAU_STOWED_EXCEPTION_INFORMATION_V1@@@Z"}
 {"/rva":499136,"/size":0,"/vaddr":6442950080,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle"}
 {"/rva":432560,"/size":48,"/vaddr":6442883504,"@id":"DeleteAce"}
 {"/rva":812128,"/size":0,"/vaddr":6443263072,"@id":"FaxCheckValidFaxFolder"}

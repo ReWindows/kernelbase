@@ -88,10 +88,10 @@
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"api_ms_win_core_psm_plm_l1_1_2_PsmSetApplicationProperties"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_winrt_error_l1_1_0_RoCaptureErrorContext"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_downlevel_advapi32_l2_1_0_CredWriteDomainCredentialsW"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"api_ms_win_security_audit_l1_1_1_AuditComputeEffectivePolicyBySid"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_shlwapi_ie_l1_1_0_PathUndecorateW"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHSetDefaultDialogFont"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_ColorRGBToHLS"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"api_ms_win_security_audit_l1_1_1_AuditComputeEffectivePolicyBySid"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_shlwapi_ie_l1_1_0_PathUndecorateW"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHSetDefaultDialogFont"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_ColorRGBToHLS"}
 {"/rva":936000,"/size":0,"/vaddr":6443386944,"@id":"c_PmapEntries_ext_ms_onecore_shellremindersapi_l1_1_0"}
 {"/rva":1146168,"/size":0,"/vaddr":6443597112,"@id":"c_Pmap_colbact"}
 {"/rva":968368,"/size":0,"/vaddr":6443419312,"@id":"c_Pmap_ext_ms_win_feclient_encryptedfile_l1_1_0"}

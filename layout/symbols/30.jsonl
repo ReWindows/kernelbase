@@ -92,7 +92,7 @@
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"api_ms_win_appmodel_unlock_l1_1_0_IsSideloadingPolicyApplied"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_l1_1_0_CoWaitForMultipleObjects"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_CoGetClassVersion"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_core_winrt_error_l1_1_1_RoClearError"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_core_winrt_error_l1_1_1_RoClearError"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"api_ms_win_net_isolation_l1_1_0_NetworkIsolationEnumAppContainers"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_AssocMakeProgid"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_storage_exports_internal_l1_1_0_Global_WindowsStorage_fIconCacheHasBeenSuccessfullyCreated"}
@@ -104,7 +104,7 @@
 {"/rva":1117856,"/size":0,"/vaddr":6443568800,"@id":"c_Pmap_winscard"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_appxdeploymentclient_appxdeployonecore_l1_1_0_AppxCreateSharedLocalFolder"}
 {"/rva":491792,"/size":0,"/vaddr":6442942736,"@id":"ext_ms_win_bluetooth_apis_private_l1_1_0_BluetoothFindFirstClassId"}
-{"/rva":492496,"/size":0,"/vaddr":6442943440,"@id":"ext_ms_win_cluster_clusapi_l1_1_0_GetClusterNodeState"}
+{"/rva":492480,"/size":0,"/vaddr":6442943424,"@id":"ext_ms_win_cluster_clusapi_l1_1_0_GetClusterNodeState"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_cluster_clusapi_l1_1_2_ClusterRegCloseReadBatchReply"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_3_OleGetPackageClipboardOwner"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_firewallapi_webproxy_l1_1_0_FWIndicateProxyForUrl"}
@@ -112,7 +112,7 @@
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_net_httpproxyext_l1_1_0_ProxyHelperClientRegisterForEventNotification"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_ntdsa_activedirectoryserver_l1_1_0_DsGetDomainControllerInfoForNetLogon"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_menu_l1_1_0_DestroyMenu"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_ntuser_private_l1_1_0_LoadRemoteFonts"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_ntuser_private_l1_1_0_LoadRemoteFonts"}
 {"/rva":492928,"/size":0,"/vaddr":6442943872,"@id":"ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_GetConfigIgnoreIASLogon"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_SystemParametersInfoA"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_security_efs_l1_1_0_EfsPlatform_SuspendNotificationsAndEncryptFile"}
@@ -120,6 +120,6 @@
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_session_usermgr_l1_1_0_UMgrQueryUserTokenFromName"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_AreAllItemsAvailable"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_DrawThemeBackgroundEx"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_RefreshImmersiveColorPolicyState"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_uxtheme_themes_l1_1_1_RefreshImmersiveColorPolicyState"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_wer_reporting_l1_1_0_WerReportSubmit"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_winrt_storage_removable_l1_1_0_ItemIsUnderPhoneRestrictedFolder"}

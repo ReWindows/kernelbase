@@ -94,7 +94,7 @@
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_cluster_resutils_l1_1_1_ResUtilGetResourceName"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"ext_ms_win_com_ole32_l1_1_3_CoAllowSetForegroundWindow"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_edputil_policy_l1_1_0_EdpGetSourceAppIdForClipboard"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"ext_ms_win_fsutilext_ifsutil_l1_1_0_GetDeviceInstanceWorker"}
+{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"ext_ms_win_fsutilext_ifsutil_l1_1_0_GetDeviceInstanceWorker"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_mrmcorer_environment_l1_1_0_MrtGetQualifierInfo"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"ext_ms_win_net_httpproxyext_l1_1_0_ProxyHelperClientInitialize"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_menu_l1_1_0_CheckMenuItem"}
@@ -102,13 +102,13 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_window_l1_1_0_SetWindowsHookExW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_window_l1_1_3_SetWindowTextW"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_ole32_ie_ext_l1_1_0_OleLoadFromStream"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_ole32_oleautomation_l1_1_0_HWND_UserFree64Ext"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_ole32_oleautomation_l1_1_0_HWND_UserFree64Ext"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_profile_userenv_l1_1_1_CreateLinkFileExWorker"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_AllowSetForegroundWindow"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_GetMessageW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_RealChildWindowFromPoint"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_1_SetupDiGetDeviceInstallParamsW"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CMountPoint_WantAutorunUIGetReady"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CMountPoint_WantAutorunUIGetReady"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CreateFileFolderContextMenu"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_SHCreateByValueOperationInterrupt"}
 {"/rva":492080,"/size":0,"/vaddr":6442943024,"@id":"ext_ms_win_shell_shell32_l1_2_1_SHCreateItemInKnownFolder"}

@@ -94,7 +94,7 @@
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_com_private_l1_1_1_InternalNotifyDDStartOrStop"}
 {"/rva":491824,"/size":0,"/vaddr":6442942768,"@id":"api_ms_win_core_psm_plm_l1_1_2_PsmQueryMemoryUsageByUser"}
 {"/rva":491856,"/size":0,"/vaddr":6442942800,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsCreateString"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_IUnknown_AtomicRelease"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_IUnknown_AtomicRelease"}
 {"/rva":492048,"/size":0,"/vaddr":6442942992,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHDeleteKeyA"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_mm_misc_l1_1_1_mmDrvInstall"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"api_ms_win_mm_misc_l1_1_1_mmioSendMessage"}
@@ -115,14 +115,14 @@
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_dc_l1_2_1_EnumObjects"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_gdi_draw_l1_1_0_PolyBezierTo"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_mf_pal_l1_1_0_MFMCPalUnregisterForResourceNotifications"}
-{"/rva":492320,"/size":0,"/vaddr":6442943264,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmDriverEnum"}
-{"/rva":492320,"/size":0,"/vaddr":6442943264,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmStreamReset"}
+{"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmDriverEnum"}
+{"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"ext_ms_win_mm_msacm_l1_1_0_acmStreamReset"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_dialogbox_l1_1_1_DialogBoxIndirectParamW"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_message_l1_1_1_InSendMessageEx"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_misc_l1_3_0_GetRawInputData"}
-{"/rva":492272,"/size":0,"/vaddr":6442943216,"@id":"ext_ms_win_ntuser_private_l1_1_1_SetWindowServicesDestroyCallback"}
+{"/rva":492256,"/size":0,"/vaddr":6442943200,"@id":"ext_ms_win_ntuser_private_l1_1_1_SetWindowServicesDestroyCallback"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_ntuser_windowclass_l1_1_2_GetWindowLongW"}
-{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"ext_ms_win_profile_profsvc_l1_1_0_RefreshSuspendFolderPolicyAndUploadTaskConfig"}
+{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"ext_ms_win_profile_profsvc_l1_1_0_RefreshSuspendFolderPolicyAndUploadTaskConfig"}
 {"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"ext_ms_win_rtcore_gdi_rgn_l1_1_1_IntersectClipRect"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_shell_shell32_l1_2_1_CIDLData_CreateFromIDArray"}
 {"/rva":492608,"/size":0,"/vaddr":6442943552,"@id":"ext_ms_win_uiacore_l1_1_2_UiaRaiseStructureChangedEvent"}
