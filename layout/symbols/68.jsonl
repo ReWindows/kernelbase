@@ -77,7 +77,7 @@
 {"/rva":3242840,"/size":0,"/vaddr":6445693784,"@id":"??_C@_0CE@CPBPFGKP@D3DKMTOpenAdapterFromGdiDisplay@"}
 {"/rva":3200640,"/size":0,"/vaddr":6445651584,"@id":"??_C@_0CE@FGHBAJJN@SampAllocateNextCurrentRidFromI@"}
 {"/rva":2810672,"/size":0,"/vaddr":6445261616,"@id":"??_C@_0CF@JIKMIBCL@ext?9ms?9win?9uxtheme?9themes?9l1?91?9@"}
-{"/rva":2663048,"/size":0,"/vaddr":6445113992,"@id":"??_C@_0CF@JMACGEIL@GetXboxWirelessNetworkInterface@"}
+{"/rva":2663152,"/size":0,"/vaddr":6445114096,"@id":"??_C@_0CF@JMACGEIL@GetXboxWirelessNetworkInterface@"}
 {"/rva":3216760,"/size":0,"/vaddr":6445667704,"@id":"??_C@_0CH@FIPDBAHE@CDPCreateAppRegistrationManager@"}
 {"/rva":2672928,"/size":0,"/vaddr":6445123872,"@id":"??_C@_0CH@MKLCHJGL@InterruptiveUIStateChanged_Unsu@"}
 {"/rva":3223304,"/size":0,"/vaddr":6445674248,"@id":"??_C@_0CJ@PFLIPCE@EapHostPeerQueryInteractiveUIIn@"}

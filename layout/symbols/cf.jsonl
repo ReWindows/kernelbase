@@ -36,7 +36,7 @@
 {"/rva":3061512,"/size":0,"/vaddr":6445512456,"@id":"??_C@_0BJ@CFCEGENO@PSPropertyBag_WriteSHORT@"}
 {"/rva":2730272,"/size":0,"/vaddr":6445181216,"@id":"??_C@_0BJ@DDBBPCGI@s_GetStartMenuFilesScope@"}
 {"/rva":3071976,"/size":0,"/vaddr":6445522920,"@id":"??_C@_0BJ@FNEJIJED@CDPAccountFromWebAccount@"}
-{"/rva":2663088,"/size":0,"/vaddr":6445114032,"@id":"??_C@_0BJ@LOBMBFOM@IsSystemInSilentBootMode@"}
+{"/rva":2663192,"/size":0,"/vaddr":6445114136,"@id":"??_C@_0BJ@LOBMBFOM@IsSystemInSilentBootMode@"}
 {"/rva":3055464,"/size":0,"/vaddr":6445506408,"@id":"??_C@_0BJ@MPAHJFLC@WinBioGetEnrolledFactors@"}
 {"/rva":3056776,"/size":0,"/vaddr":6445507720,"@id":"??_C@_0BJ@NNKBJAAL@GetSystemDefaultCodepage@"}
 {"/rva":3077864,"/size":0,"/vaddr":6445528808,"@id":"??_C@_0BK@DAJBICBE@SebCreateUserPresentEvent@"}

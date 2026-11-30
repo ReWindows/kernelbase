@@ -224,7 +224,7 @@
 {"/rva":762848,"/size":0,"/vaddr":6443213792,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_AddNewFolderToFrequentPlaces"}
 {"/rva":762848,"/size":0,"/vaddr":6443213792,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_MakeDestinationItem"}
 {"/rva":762848,"/size":0,"/vaddr":6443213792,"@id":"api_ms_win_storage_exports_external_l1_1_2_STORAGE_SHFileOperation"}
-{"/rva":2078080,"/size":0,"/vaddr":6444529024,"@id":"c_Omap_ext_ms_win_shell_shell32_l1_3_0"}
+{"/rva":2078480,"/size":0,"/vaddr":6444529424,"@id":"c_Omap_ext_ms_win_shell_shell32_l1_3_0"}
 {"/rva":2085744,"/size":0,"/vaddr":6444536688,"@id":"c_Omap_ext_ms_win_shell_shlwapi_l1_2_0"}
 {"/rva":1685248,"/size":0,"/vaddr":6444136192,"@id":"c_PmapEntries_api_ms_win_core_firmware_l1_1_0"}
 {"/rva":1710608,"/size":0,"/vaddr":6444161552,"@id":"c_PmapEntries_api_ms_win_core_windowserrorreporting_l1_1_2"}

@@ -65,7 +65,7 @@
 {"/rva":3154664,"/size":0,"/vaddr":6445605608,"@id":"??_C@_0BP@DNKNPINN@ToplGetSpanningTreeEdgesForVtx@"}
 {"/rva":3156424,"/size":0,"/vaddr":6445607368,"@id":"??_C@_0BP@HJINNHEB@RtlMicrodomUpdateCreateTextual@"}
 {"/rva":2651936,"/size":0,"/vaddr":6445102880,"@id":"??_C@_0BP@JBHHLEMB@GetAppExecutionAliasExecutable@"}
-{"/rva":2663352,"/size":0,"/vaddr":6445114296,"@id":"??_C@_0BP@LGCFCLIM@GetEdidForCurrentDisplayDevice@"}
+{"/rva":2663000,"/size":0,"/vaddr":6445113944,"@id":"??_C@_0BP@LGCFCLIM@GetEdidForCurrentDisplayDevice@"}
 {"/rva":2640168,"/size":0,"/vaddr":6445091112,"@id":"??_C@_0CA@FGNOLMJC@SHGetKnownFolderIDList_Internal@"}
 {"/rva":3166248,"/size":0,"/vaddr":6445617192,"@id":"??_C@_0CA@IKLKPMEG@SpInfSectionNameFromLineContext@"}
 {"/rva":3173880,"/size":0,"/vaddr":6445624824,"@id":"??_C@_0CB@NHBJKDHF@WerpSetReportApplicationIdentit@"}

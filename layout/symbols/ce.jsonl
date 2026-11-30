@@ -67,7 +67,7 @@
 {"/rva":2804032,"/size":0,"/vaddr":6445254976,"@id":"??_C@_0CE@CFEPJGBM@api?9ms?9win?9devices?9query?9l1?91?91@"}
 {"/rva":3211640,"/size":0,"/vaddr":6445662584,"@id":"??_C@_0CG@KKNKDNJP@RtwqBeginUnregisterWorkQueueWit@"}
 {"/rva":3313824,"/size":0,"/vaddr":6445764768,"@id":"??_C@_0CG@OJALEBEI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
-{"/rva":2663224,"/size":0,"/vaddr":6445114168,"@id":"??_C@_0CH@GGAHILEH@RegisterExitSilentBootModeNotif@"}
+{"/rva":2663328,"/size":0,"/vaddr":6445114272,"@id":"??_C@_0CH@GGAHILEH@RegisterExitSilentBootModeNotif@"}
 {"/rva":2620872,"/size":0,"/vaddr":6445071816,"@id":"??_C@_0CH@MMKNILCG@D3DKMTGetProcessSchedulingPrior@"}
 {"/rva":2618368,"/size":0,"/vaddr":6445069312,"@id":"??_C@_0CI@BDKKONIP@D3DKMTSetProcessSchedulingPrior@"}
 {"/rva":3223688,"/size":0,"/vaddr":6445674632,"@id":"??_C@_0CJ@DNNEHGIC@GetAppropriateUserLocaleForUser@"}

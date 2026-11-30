@@ -81,7 +81,7 @@
 {"/rva":2660568,"/size":0,"/vaddr":6445111512,"@id":"??_C@_0CK@IEOEPECB@BluetoothFindProtocolDescriptor@"}
 {"/rva":2831440,"/size":0,"/vaddr":6445282384,"@id":"??_C@_0CL@DEEDOKIB@ext?9ms?9win?9rtcore?9ntuser?9cursor@"}
 {"/rva":3232184,"/size":0,"/vaddr":6445683128,"@id":"??_C@_0CO@CJPHNBBM@CDPGetSDKAuthorizationPolicyOfI@"}
-{"/rva":2663000,"/size":0,"/vaddr":6445113944,"@id":"??_C@_0CO@FJBIEHDG@GetWiFiDirectDeviceCategoryForC@"}
+{"/rva":2663104,"/size":0,"/vaddr":6445114048,"@id":"??_C@_0CO@FJBIEHDG@GetWiFiDirectDeviceCategoryForC@"}
 {"/rva":2844312,"/size":0,"/vaddr":6445295256,"@id":"??_C@_0DC@IPAEBIHG@ext?9ms?9win?9hyperv?9devicevirtual@"}
 {"/rva":2765336,"/size":0,"/vaddr":6445216280,"@id":"??_C@_0DN@IHPICEBJ@onecore?2base?2appmodel?2runtime?2s@"}
 {"/rva":2864288,"/size":0,"/vaddr":6445315232,"@id":"??_C@_0M@BCJFHBM@FwFreePorts@"}
@@ -228,7 +228,7 @@
 {"/rva":1713408,"/size":0,"/vaddr":6444164352,"@id":"c_PmapEntries_api_ms_win_core_xstate_l1_1_1"}
 {"/rva":1805648,"/size":0,"/vaddr":6444256592,"@id":"c_PmapEntries_ext_ms_onecore_hcap_svf_l1_1_0"}
 {"/rva":1995904,"/size":0,"/vaddr":6444446848,"@id":"c_PmapEntries_ext_ms_win_ntuser_private_l1_3_2"}
-{"/rva":2078096,"/size":0,"/vaddr":6444529040,"@id":"c_PmapEntries_ext_ms_win_shell_shell32_l1_3_0"}
+{"/rva":2078496,"/size":0,"/vaddr":6444529440,"@id":"c_PmapEntries_ext_ms_win_shell_shell32_l1_3_0"}
 {"/rva":1720256,"/size":0,"/vaddr":6444171200,"@id":"c_Pmap_api_ms_win_downlevel_shlwapi_l2_1_0"}
 {"/rva":1745072,"/size":0,"/vaddr":6444196016,"@id":"c_Pmap_api_ms_win_gaming_deviceinformation_l1_1_0"}
 {"/rva":1857824,"/size":0,"/vaddr":6444308768,"@id":"c_Pmap_ext_ms_win_desktopappx_l1_1_7"}
