@@ -461,6 +461,9 @@ pub struct tip_details_DurableTestManager_class_tip__details__TipRegistryStorage
 pub struct tip_details_ExpiredTestContext { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct tip_details_PersistedRegistryKeyPath { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tip_details_ProcessTestManager { _opaque: [u8; 0] }
 
 #[repr(C)]

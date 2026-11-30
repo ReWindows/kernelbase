@@ -49,3 +49,4 @@
 {"@id":"WsCreateWriter","symbol_ids":["WsCreateWriter"]}
 {"@id":"_ResizePseudoConsole","symbol_ids":["_ResizePseudoConsole"]}
 {"@id":"__imp_load_DsGetDomainControllerInfoWWorker","symbol_ids":["__imp_load_DsGetDomainControllerInfoWWorker"]}
+{"@id":"wil_details_HasTestState","symbol_ids":["wil_details_HasTestState"]}

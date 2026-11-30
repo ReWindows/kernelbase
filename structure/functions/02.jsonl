@@ -21,6 +21,7 @@
 {"@id":"DevObjGetClassProperty","symbol_ids":["DevObjGetClassProperty","SetupDiGetClassPropertyExW"]}
 {"@id":"DmStringCchPrintfAllStrings","symbol_ids":["DmStringCchPrintfAllStrings"]}
 {"@id":"DwmModifyPreviousDxFrameDuration","symbol_ids":["DwmModifyPreviousDxFrameDuration"]}
+{"@id":"Feature_Servicing_CopyEofReached_40135348__private_IsEnabled","symbol_ids":["Feature_Servicing_CopyEofReached_40135348__private_IsEnabled"]}
 {"@id":"FindParent$fin$0","symbol_ids":["FindParent$fin$0"]}
 {"@id":"FwGetConfig","symbol_ids":["FwGetConfig"]}
 {"@id":"GetBitmapDimensionEx","symbol_ids":["GetBitmapDimensionEx"]}

@@ -67,3 +67,4 @@
 {"@id":"WerpAddAppCompatData","symbol_ids":["WerpAddAppCompatData"]}
 {"@id":"WinBioEnrollCommit","symbol_ids":["WinBioEnrollCommit"]}
 {"@id":"WsMarkHeaderAsUnderstood","symbol_ids":["WsMarkHeaderAsUnderstood"]}
+{"@id":"wil_HasFeatureVariantTestState","symbol_ids":["wil_HasFeatureVariantTestState"]}

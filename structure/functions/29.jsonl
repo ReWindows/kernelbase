@@ -63,3 +63,4 @@
 {"@id":"acmStreamConvert","symbol_ids":["acmStreamConvert","acmStreamPrepareHeader","acmStreamUnprepareHeader"]}
 {"@id":"waveOutSetVolume","symbol_ids":["waveOutSetVolume"]}
 {"@id":"wil::details::lambda_call<<lambda_95cce3a7b0e889d5959c28744288d7f4> >::~lambda_call<<lambda_95cce3a7b0e889d5959c28744288d7f4> >","symbol_ids":["wil::details::lambda_call<<lambda_95cce3a7b0e889d5959c28744288d7f4> >::~lambda_call<<lambda_95cce3a7b0e889d5959c28744288d7f4> >"]}
+{"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"]}
