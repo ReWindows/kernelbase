@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":840832,"/size":33,"@id":"RegCreateKeyExA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432688,"/size":80,"@id":"SleepConditionVariableSRW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338256,"/size":160,"@id":"StrStrNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843984,"/size":16,"@id":"_GetStdLocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843952,"/size":16,"@id":"_GetStdLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501088,"/size":28,"@id":"__report_rangecheckfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475008,"/size":80,"@id":"__wgetmainargs"}

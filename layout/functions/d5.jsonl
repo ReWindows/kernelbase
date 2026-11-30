@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":643904,"/size":128,"@id":"GetGPOListInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299648,"/size":304,"@id":"GetStringTypeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48816,"/size":152,"@id":"GetTimeZoneInformationForYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519392,"/size":10,"@id":"RegisterForNetworkChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519408,"/size":10,"@id":"RegisterForNetworkChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453184,"/size":356,"@id":"SetPriorityClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":790240,"/size":16,"@id":"StmDeinitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":767888,"/size":16,"@id":"VerifyPackageFamilyName"}

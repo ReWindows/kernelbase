@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":452624,"/size":64,"@id":"GetVersion_Current"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124212,"/size":76,"@id":"OpenRegistryInternationalKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264512,"/size":12,"@id":"ParseApplicationUserModelId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846368,"/size":15,"@id":"RasIsTrustedCustomDll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846432,"/size":15,"@id":"RasIsTrustedCustomDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171344,"/size":184,"@id":"ResolveLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850048,"/size":25,"@id":"ToplGraphFindEdgesForMST"}
 {"/cfg_edges":[],"/instructions":[],"/rva":730396,"/size":148,"@id":"WriteConsoleInputInternal"}

@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":312768,"/size":48,"@id":"InitOnceExecuteOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412848,"/size":76,"@id":"IsDeveloperModeEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130756,"/size":92,"@id":"KeySemanticsRemovePrefix"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847968,"/size":11,"@id":"SHUnicodeToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847936,"/size":11,"@id":"SHUnicodeToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503424,"/size":32,"@id":"__imp_load_BaseRegSetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508224,"/size":32,"@id":"__imp_load_GenerateGPNotificationInternalWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511488,"/size":48,"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511520,"/size":48,"@id":"ext_ms_win_networking_nlaapi_l1_1_0_NlaAddToTypeSet"}

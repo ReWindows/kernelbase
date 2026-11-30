@@ -7,10 +7,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":501808,"/size":12,"@id":"DbgPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520736,"/size":32,"@id":"DeviceIoControl$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312816,"/size":288,"@id":"EnumSystemGeoID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843200,"/size":64,"@id":"FmsGetGDILogFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843168,"/size":64,"@id":"FmsGetGDILogFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60720,"/size":368,"@id":"GetFileVersionInfoSizeExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315184,"/size":336,"@id":"Internal_EnumDateFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849488,"/size":27,"@id":"PrivateExtractIconsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849520,"/size":27,"@id":"PrivateExtractIconsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433568,"/size":64,"@id":"StrCmpLogicalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507136,"/size":32,"@id":"__imp_load_WerRegisterRuntimeExceptionModuleWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507360,"/size":32,"@id":"__imp_load_WerpNotifyUseStringResourceWorker"}

@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29200,"/size":416,"@id":"LocalBaseRegSaveKeyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358048,"/size":48,"@id":"MoveFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443392,"/size":64,"@id":"PathIsUNCServerShareW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518912,"/size":10,"@id":"PropVariantToBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518928,"/size":10,"@id":"PropVariantToBSTR"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468464,"/size":80,"@id":"VirtualLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509392,"/size":32,"@id":"__imp_load_SHCoCreateInstanceWorker"}

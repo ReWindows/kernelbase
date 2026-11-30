@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":477008,"/size":32,"@id":"OpenRegKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483872,"/size":92,"@id":"PerfpGetBufferPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":810920,"/size":128,"@id":"ProcessIdToHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846240,"/size":30,"@id":"PropVariantToStrRet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846336,"/size":30,"@id":"PropVariantToStrRet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729536,"/size":48,"@id":"ReadConsoleOutputCharacterW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336752,"/size":48,"@id":"ResetEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399808,"/size":16,"@id":"ResolveDelayLoadedAPI"}
