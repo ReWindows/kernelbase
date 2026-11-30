@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":312612,"/size":420,"@id":"BaseRegOpenClassKeyRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620284,"/size":444,"@id":"CopyReparsePoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439216,"/size":48,"@id":"CreateFiber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813104,"/size":15,"@id":"CreateUri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682488,"/size":216,"@id":"FreeCalendarEraMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821824,"/size":15,"@id":"CreateUri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682504,"/size":216,"@id":"FreeCalendarEraMem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265040,"/size":32,"@id":"GetTickCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815776,"/size":15,"@id":"PSPropertyBag_ReadGUID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815872,"/size":15,"@id":"PSPropertyBag_ReadGUID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221312,"/size":640,"@id":"RegEnumKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58240,"/size":192,"@id":"SHRegOpenUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455152,"/size":16,"@id":"UrlIsNoHistoryW"}

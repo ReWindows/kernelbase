@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18792,"/size":132,"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457544,"/size":172,"@id":"?StringCchCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691888,"/size":136,"@id":"AttachConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723040,"/size":160,"@id":"CommitStateAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691904,"/size":136,"@id":"AttachConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723056,"/size":160,"@id":"CommitStateAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67888,"/size":96,"@id":"LoadResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427840,"/size":96,"@id":"PathFileExistsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351888,"/size":124,"@id":"VerpCheckBlock32"}

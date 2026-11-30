@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":496304,"/size":6,"@id":"?MFEnumLocalMFTRegistrations@@YAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814080,"/size":14,"@id":"GdipGetCompositingMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496672,"/size":6,"@id":"?MFEnumLocalMFTRegistrations@@YAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814064,"/size":14,"@id":"GdipGetCompositingMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136656,"/size":996,"@id":"GetComputerNameExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501897,"/size":32,"@id":"GetVolumeInformationByHandleW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707488,"/size":176,"@id":"PathSearchAndQualifyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707504,"/size":176,"@id":"PathSearchAndQualifyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505112,"/size":52,"@id":"PeekNamedPipe$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375712,"/size":48,"@id":"PulseEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630528,"/size":64,"@id":"QuirkIsEnabled2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608208,"/size":64,"@id":"RefreshPolicyExInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338416,"/size":500,"@id":"RetrieveTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497104,"/size":4,"@id":"SampGetLoopbackObjectClassId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705108,"/size":34,"@id":"StrSlash#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497136,"/size":4,"@id":"SampGetLoopbackObjectClassId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705124,"/size":34,"@id":"StrSlash#1"}

@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75788,"/size":80,"@id":"?DefaultDetectServer@URL@@AEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88012,"/size":193,"@id":"?FileBreakServer@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798592,"/size":160,"@id":"BasepGetComputerNameExWRtlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798608,"/size":160,"@id":"BasepGetComputerNameExWRtlAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505600,"/size":135,"@id":"CreateHardLinkW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437200,"/size":96,"@id":"FindNextChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419168,"/size":48,"@id":"InitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402000,"/size":144,"@id":"MakeAbsoluteSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817808,"/size":11,"@id":"PathCombineW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817824,"/size":11,"@id":"PathCombineW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177908,"/size":140,"@id":"RtlStringCbCopyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486048,"/size":32,"@id":"__imp_load_QuirkIsEnabledForPackageWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501821,"/size":32,"@id":"`ARI::CreateProcessExtensions::LoadContextForChildProcess'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491168,"/size":32,"@id":"ext_ms_win_advapi32_lsa_l1_1_0_LsaAddPrivilegesToAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491488,"/size":32,"@id":"ext_ms_win_advapi32_lsa_l1_1_0_LsaAddPrivilegesToAccount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494904,"/size":12,"@id":"memset"}

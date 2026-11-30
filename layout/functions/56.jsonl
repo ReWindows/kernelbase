@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":623408,"/size":3408,"@id":"CreateDirectoryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344832,"/size":368,"@id":"CreateEventW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499650,"/size":32,"@id":"FindResourceExW$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":777328,"/size":208,"@id":"PurgeComm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713488,"/size":192,"@id":"RegSetKeyValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684252,"/size":116,"@id":"UTFCPInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":777344,"/size":208,"@id":"PurgeComm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713504,"/size":192,"@id":"RegSetKeyValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684268,"/size":116,"@id":"UTFCPInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480208,"/size":64,"@id":"WerpNotifyUseStringResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495792,"/size":16,"@id":"_guard_dispatch_icall_nop"}
