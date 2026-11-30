@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":379424,"/size":592,"@id":"RegEnumKeyExA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171128,"/size":124,"@id":"RemoveScriptFromLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501796,"/size":12,"@id":"RtlUnhandledExceptionFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851408,"/size":50,"@id":"WSAAccept"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851312,"/size":50,"@id":"WSAAccept"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503552,"/size":32,"@id":"__imp_load_RemoteRegQueryValueWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513360,"/size":32,"@id":"__imp_load_TermsrvRestoreKey"}
