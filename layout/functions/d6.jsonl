@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":954344,"/size":193,"@id":"<lambda_b7248510f069b4c9b93f7e8525679afb>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":954376,"/size":193,"@id":"<lambda_b7248510f069b4c9b93f7e8525679afb>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53984,"/size":96,"@id":"??1Completer@?$static_lazy@VStateManagerTelemetry@@@details@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202180,"/size":99,"@id":"?ValidateContainerPathAndGetDepth@SettingValidator@@SAJKPEBGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39060,"/size":223,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEAX0_NPEA_N@Z"}
@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":540144,"/size":7,"@id":"BSTR_UserUnmarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603888,"/size":372,"@id":"BaseRegDeleteValueInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320080,"/size":76,"@id":"BasepRemoteFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":997440,"/size":16,"@id":"GetConsoleAliasExesLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804124,"/size":412,"@id":"GetConstructedLocaleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":997472,"/size":16,"@id":"GetConsoleAliasExesLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804156,"/size":412,"@id":"GetConstructedLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75204,"/size":560,"@id":"GetDynamicTimeZoneInformationCacheForYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1044688,"/size":359,"@id":"GetQueuedCompletionStatusEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044720,"/size":359,"@id":"GetQueuedCompletionStatusEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596848,"/size":32,"@id":"GetTempPath2A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617040,"/size":34,"@id":"GlobalFree$fin$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":980860,"/size":108,"@id":"PerfpDuplicateString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1001184,"/size":40,"@id":"ResizePseudoConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617072,"/size":34,"@id":"GlobalFree$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":980892,"/size":108,"@id":"PerfpDuplicateString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1001216,"/size":40,"@id":"ResizePseudoConsole"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405772,"/size":200,"@id":"wil_details_RecordUsageInPropertyCache"}

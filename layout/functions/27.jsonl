@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":131524,"/size":112,"@id":"??$FormatPackageRelativeApplicationId@GPEBG@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929800,"/size":84,"@id":"??$IsPublisherIdValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929832,"/size":84,"@id":"??$IsPublisherIdValid@DPEBD@ReservedForLocalUse@@YA_NPEBDAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461928,"/size":393,"@id":"??1StateSpace@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527232,"/size":3,"@id":"?AfpAdminDisconnect@@YAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466916,"/size":64,"@id":"?CompareMarkWith@URL_STRING@@QEAAKPEBG@Z"}
@@ -8,12 +8,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7144,"/size":116,"@id":"EnumClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440016,"/size":48,"@id":"GetAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541312,"/size":9,"@id":"GetMetroMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1046416,"/size":80,"@id":"GetProcessHandleCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1046448,"/size":80,"@id":"GetProcessHandleCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383280,"/size":80,"@id":"GetWindowsDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373088,"/size":560,"@id":"GlobalAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76200,"/size":184,"@id":"LocalFileTimeToLocalSystemTimeInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1071184,"/size":43,"@id":"QueryBatteryData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071216,"/size":43,"@id":"QueryBatteryData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36608,"/size":64,"@id":"SetCachedSigningLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1051392,"/size":160,"@id":"SetComputerNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1051424,"/size":160,"@id":"SetComputerNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287432,"/size":56,"@id":"StateObjectListRemove"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554976,"/size":12,"@id":"WerGetFlags"}

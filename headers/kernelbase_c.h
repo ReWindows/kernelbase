@@ -1929,6 +1929,7 @@ extern "C" {
 // Export: sqlite3_thread_cleanup (ABI unverified)
 // Export: sqlite3_value_free (ABI unverified)
 // Export: ubrk_close (ABI unverified)
+// Export: ucsdet_close (ABI unverified)
 // Export: vDocumentDefaults (ABI unverified)
 // Export: vPrinterPropPages (ABI unverified)
 // Export: vQueueCreate (ABI unverified)

@@ -14,4 +14,4 @@
 {"@id":"PrivateExtractIconsW","symbol_ids":["PrivateExtractIconsW"]}
 {"@id":"SetProcessValidCallTargetsSection","symbol_ids":["SetProcessValidCallTargetsSection"]}
 {"@id":"StrCmpLogicalW","symbol_ids":["StrCmpLogicalW"]}
-{"@id":"ubrk_setText","symbol_ids":["ubrk_setText"]}
+{"@id":"ubrk_setText","symbol_ids":["ubrk_setText","ucsdet_setText"]}

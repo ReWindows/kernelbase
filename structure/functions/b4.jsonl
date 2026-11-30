@@ -19,3 +19,4 @@
 {"@id":"Shell_MergeMenus","symbol_ids":["Shell_MergeMenus"]}
 {"@id":"StrChrA","symbol_ids":["StrChrA"]}
 {"@id":"__imp_load_ResourceManagerQueueGetString","symbol_ids":["__imp_load_ResourceManagerQueueGetString"]}
+{"@id":"ucsdet_open","symbol_ids":["ucsdet_open"]}
