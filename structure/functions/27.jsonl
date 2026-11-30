@@ -12,6 +12,7 @@
 {"@id":"GetWindowsDirectoryW","symbol_ids":["GetWindowsDirectoryW"]}
 {"@id":"GlobalAlloc","symbol_ids":["GlobalAlloc"]}
 {"@id":"LocalFileTimeToLocalSystemTimeInternal","symbol_ids":["LocalFileTimeToLocalSystemTimeInternal"]}
+{"@id":"PublisherFromPackageFullName","symbol_ids":["PublisherFromPackageFullName"]}
 {"@id":"QueryBatteryData","symbol_ids":["QueryBatteryData"]}
 {"@id":"SetCachedSigningLevel","symbol_ids":["SetCachedSigningLevel"]}
 {"@id":"SetComputerNameA","symbol_ids":["SetComputerNameA"]}

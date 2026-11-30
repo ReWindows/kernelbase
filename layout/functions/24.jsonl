@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":924896,"/size":172,"@id":"??$FormatArchitecture@DPEBD@ReservedForLocalUse@@YA_NIIPEAIPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462196,"/size":60,"@id":"??$IsPublisherValid@GPEBG@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537584,"/size":6,"@id":"?CleanBrowserEmulationCache@@YAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463080,"/size":168,"@id":"?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":947772,"/size":772,"@id":"?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1026368,"/size":112,"@id":"ConvertAuxiliaryCounterToPerformanceCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927152,"/size":172,"@id":"??$FormatArchitecture@DPEBD@ReservedForLocalUse@@YA_NIIPEAIPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462276,"/size":60,"@id":"??$IsPublisherValid@GPEBG@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537600,"/size":6,"@id":"?CleanBrowserEmulationCache@@YAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463160,"/size":168,"@id":"?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":950028,"/size":772,"@id":"?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1028624,"/size":112,"@id":"ConvertAuxiliaryCounterToPerformanceCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61488,"/size":372,"@id":"EnumStateChooseNext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334720,"/size":320,"@id":"FindNextFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435376,"/size":192,"@id":"GetAppContainerNamedObjectPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":887344,"/size":96,"@id":"InitializeProcessForWsWatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430304,"/size":128,"@id":"PathIsSameRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539168,"/size":6,"@id":"RatingObtainCancel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435456,"/size":192,"@id":"GetAppContainerNamedObjectPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":889312,"/size":96,"@id":"InitializeProcessForWsWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430384,"/size":128,"@id":"PathIsSameRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539184,"/size":6,"@id":"RatingObtainCancel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338944,"/size":400,"@id":"SetFilePointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565116,"/size":240,"@id":"_wsetargv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":945760,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_db062242c5255c27003c93c20b7a2aa8> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565132,"/size":240,"@id":"_wsetargv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":948016,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_db062242c5255c27003c93c20b7a2aa8> >::NotifyFailure"}
