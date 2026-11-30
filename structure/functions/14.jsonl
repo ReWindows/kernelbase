@@ -4,6 +4,7 @@
 {"@id":"?IsValidExtensionWorker@@YA_NPEBG@Z","symbol_ids":["?IsValidExtensionWorker@@YA_NPEBG@Z"]}
 {"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z","symbol_ids":["?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"]}
 {"@id":"?_FindFileByPath@@YAJPEBGPEAPEAU_WER_GATHER@@1@Z","symbol_ids":["?_FindFileByPath@@YAJPEBGPEAPEAU_WER_GATHER@@1@Z","_FindFileByPath"]}
+{"@id":"?__private_IsEnabled@?$Feature@U__WilFeatureTraits_Feature_Servicing_2008c_27529029@@@wil@@SA_NXZ","symbol_ids":["?__private_IsEnabled@?$Feature@U__WilFeatureTraits_Feature_Servicing_2008c_27529029@@@wil@@SA_NXZ"]}
 {"@id":"AddExtensionProgId","symbol_ids":["AddExtensionProgId"]}
 {"@id":"AppModelPolicy_GetPolicy_Internal","symbol_ids":["AppModelPolicy_GetPolicy_Internal"]}
 {"@id":"BasepAllowProduceDirtyPagesOnCsvFs","symbol_ids":["BasepAllowProduceDirtyPagesOnCsvFs"]}

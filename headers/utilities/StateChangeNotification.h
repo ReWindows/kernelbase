@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 12 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 18 member(s).
 class StateChangeNotification {
 public:
     // Category: Method | Source: PDB Internal
@@ -24,8 +24,26 @@ public:
     long Unsubscribe();
 private:
     // Category: Method | Source: PDB Internal
+    // Symbol: ?AddStateNameToList@StateChangeNotification@@CAJU_WNF_STATE_NAME@@PEAVStateSpace@@@Z
+    static long AddStateNameToList(_WNF_STATE_NAME, StateSpace *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?DeleteStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z
+    static long DeleteStateName(StateSpace *, _WNF_STATE_NAME *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetPackageStateKey@StateChangeNotification@@CAJ_NPEAPEAUHKEY__@@@Z
+    static long GetPackageStateKey(bool, HKEY__* *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetUserKey@StateChangeNotification@@CAJPEBG_NPEAPEAUHKEY__@@@Z
+    static long GetUserKey(unsigned short const *, bool, HKEY__* *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?OpenAppxKey@StateChangeNotification@@CAJPEAPEAUHKEY__@@@Z
+    static long OpenAppxKey(HKEY__* *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ReadStateName@StateChangeNotification@@CAJPEAVStateSpace@@PEAU_WNF_STATE_NAME@@@Z
     static long ReadStateName(StateSpace *, _WNF_STATE_NAME *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?RemoveStateNameFromList@StateChangeNotification@@CAJPEAVStateSpace@@@Z
+    static long RemoveStateNameFromList(StateSpace *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReportRegReadErrorIfNeeded@StateChangeNotification@@CAJJPEAVStateSpace@@@Z
     static long ReportRegReadErrorIfNeeded(long, StateSpace *);

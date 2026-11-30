@@ -2,6 +2,7 @@
 {"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z","symbol_ids":["?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"]}
 {"@id":"?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z","symbol_ids":["?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"]}
 {"@id":"?SetSize@ShStrA@@QEAAJK@Z","symbol_ids":["?SetSize@ShStrA@@QEAAJK@Z","ShStrA::SetSize"]}
+{"@id":"?reset@?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@QEAAXPEAUSRCacheManager@@@Z","symbol_ids":["?reset@?$unique_ptr@USRCacheManager@@Usrcache_manager_deleter@Cache@StateRepository@@@wistd@@QEAAXPEAUSRCacheManager@@@Z"]}
 {"@id":"BasepUpdateProcessParametersField","symbol_ids":["BasepUpdateProcessParametersField"]}
 {"@id":"CloseStateContainer","symbol_ids":["CloseStateContainer"]}
 {"@id":"CreateNamedPipeW","symbol_ids":["CreateNamedPipeW"]}
@@ -10,6 +11,7 @@
 {"@id":"DirUnBind","symbol_ids":["DirUnBind","RestartDialog","RestartDialogEx"]}
 {"@id":"DoFormatNumber","symbol_ids":["DoFormatNumber"]}
 {"@id":"GetConstructedRegionName","symbol_ids":["GetConstructedRegionName"]}
+{"@id":"Icmp6CreateFile","symbol_ids":["Icmp6CreateFile"]}
 {"@id":"LocalOpenCurrentUser","symbol_ids":["LocalOpenCurrentUser"]}
 {"@id":"OpenGlobalizationUserSettingsKey_ForMua","symbol_ids":["OpenGlobalizationUserSettingsKey_ForMua"]}
 {"@id":"PathCchRemoveExtension","symbol_ids":["PathCchRemoveExtension"]}
