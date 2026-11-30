@@ -5,6 +5,7 @@
 {"@id":"?IsAppContainerToken@AppContainerRegistration@@CAJPEAXPEAH@Z","symbol_ids":["?IsAppContainerToken@AppContainerRegistration@@CAJPEAXPEAH@Z","AppContainerRegistration::IsAppContainerToken"]}
 {"@id":"?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@@Z","symbol_ids":["?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@@Z","Logging::LogEvent"]}
 {"@id":"?Log_IfFailedMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ","symbol_ids":["?Log_IfFailedMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ","wil::details::in1diag3::Log_IfFailedMsg"]}
+{"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
 {"@id":"AppXGetOSMinVersion","symbol_ids":["AppXGetOSMinVersion"]}
 {"@id":"CompareFileTime","symbol_ids":["CompareFileTime"]}
 {"@id":"EnumTableGetKeyState","symbol_ids":["EnumTableGetKeyState"]}

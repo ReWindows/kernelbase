@@ -14,4 +14,5 @@
 {"@id":"RegSetKeySecurity","symbol_ids":["RegSetKeySecurity"]}
 {"@id":"SearchPathA","symbol_ids":["SearchPathA"]}
 {"@id":"__imp_load_GetPreviousFgPolicyRefreshInfoInternalWorker","symbol_ids":["__imp_load_GetPreviousFgPolicyRefreshInfoInternalWorker"]}
+{"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call","symbol_ids":["wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"]}
 {"@id":"wsprintfA","symbol_ids":["wsprintfA","wsprintfW"]}

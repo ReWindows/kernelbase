@@ -1,6 +1,7 @@
 {"@id":"<lambda_1ede30d25075fb73de2f4c228178709f>::operator()","symbol_ids":["<lambda_1ede30d25075fb73de2f4c228178709f>::operator()"]}
 {"@id":"?IsDosDrive@@YAHPEBG@Z","symbol_ids":["?IsDosDrive@@YAHPEBG@Z"]}
 {"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z","symbol_ids":["?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z","AppIntegrityExtensions::PerformPathConsistencyChecks"]}
+{"@id":"?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH@Z","symbol_ids":["?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH@Z"]}
 {"@id":"?wil_details_SetPropertyCacheUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetPropertyCacheUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","wil_details_SetPropertyCacheUsageCallback"]}
 {"@id":"BasepGetVolumeGUIDFromNTName","symbol_ids":["BasepGetVolumeGUIDFromNTName"]}
 {"@id":"BasepMoveFileDelayed","symbol_ids":["BasepMoveFileDelayed"]}
