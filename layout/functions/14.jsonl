@@ -11,7 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":109916,"/size":308,"@id":"BasepCopyGetChunkInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1016688,"/size":68,"@id":"BasepCreateDispositionToWin32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1396064,"/size":7,"@id":"Bcp47GetDirectionality"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607296,"/size":7,"@id":"CM_Get_Device_ID_List_SizeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680112,"/size":10,"@id":"CM_Is_Dock_Station_Present#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1506048,"/size":48,"@id":"ConvertDIBSECTIONToThumbnail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473456,"/size":480,"@id":"CopyOffloadUpdateCache"}

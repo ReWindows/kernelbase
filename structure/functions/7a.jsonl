@@ -11,6 +11,7 @@
 {"@id":"?wil_details_RecordFeatureUsageReporting@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_RecordFeatureUsageReporting@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z"]}
 {"@id":"ASN1ztcharstring_cmp","symbol_ids":["ASN1ztcharstring_cmp"]}
 {"@id":"AfpAdminServerSetInfo","symbol_ids":["AfpAdminServerSetInfo"]}
+{"@id":"CMP_Get_Device_ID_List_Size","symbol_ids":["CMP_Get_Device_ID_List_Size","CM_Get_Device_ID_List_SizeW"]}
 {"@id":"CM_Get_Device_Interface_List_ExW","symbol_ids":["CM_Get_Device_Interface_List_ExW"]}
 {"@id":"ClassicGetSystemMetrics","symbol_ids":["ClassicGetSystemMetrics","DAD_ShowDragImage","DriveType","IEShims_SetRedirectRegistryForThread","IsHVSIEnabledABI","IsNetDrive","RefreshPolicyInternal","SetBatteryHealthWarningState","SetBatteryWorkingState","sqlite3_enable_shared_cache","sqlite3_release_memory","sqlite3_sleep","u_charDigitValue"]}
 {"@id":"ClusterRegSetValue","symbol_ids":["ClusterRegSetValue"]}

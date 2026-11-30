@@ -11,7 +11,6 @@
 {"@id":"BasepCopyGetChunkInfo","symbol_ids":["BasepCopyGetChunkInfo"]}
 {"@id":"BasepCreateDispositionToWin32","symbol_ids":["BasepCreateDispositionToWin32"]}
 {"@id":"Bcp47GetDirectionality","symbol_ids":["Bcp47GetDirectionality"]}
-{"@id":"CM_Get_Device_ID_List_SizeW","symbol_ids":["CM_Get_Device_ID_List_SizeW"]}
 {"@id":"CM_Is_Dock_Station_Present#1","symbol_ids":["CM_Is_Dock_Station_Present"]}
 {"@id":"ConvertDIBSECTIONToThumbnail","symbol_ids":["ConvertDIBSECTIONToThumbnail"]}
 {"@id":"CopyOffloadUpdateCache","symbol_ids":["CopyOffloadUpdateCache"]}
