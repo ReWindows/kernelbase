@@ -8,7 +8,6 @@
 {"@id":"GetLocaleInfoNativeDigits","symbol_ids":["GetLocaleInfoNativeDigits"]}
 {"@id":"GetUserInfoWord","symbol_ids":["GetUserInfoWord"]}
 {"@id":"InstallELAMCertificateInfo","symbol_ids":["InstallELAMCertificateInfo"]}
-{"@id":"LocalBaseRegFlushKey","symbol_ids":["LocalBaseRegFlushKey"]}
 {"@id":"RevertToSelf","symbol_ids":["RevertToSelf"]}
 {"@id":"RtlpGetLastBias","symbol_ids":["RtlpGetLastBias"]}
 {"@id":"SHDefWindowProc","symbol_ids":["SHDefWindowProc","SHSendMessageBroadcastW"]}

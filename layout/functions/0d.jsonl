@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":79332,"/size":386,"@id":"?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800208,"/size":88,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308848,"/size":188,"@id":"BasepSelectReadyChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1075072,"/size":48,"@id":"FaxFreeSenderInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239936,"/size":80,"@id":"GetRcConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105296,"/size":128,"@id":"RtlStringCchPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928448,"/size":48,"@id":"SetProtocolProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793616,"/size":352,"@id":"UrlApplySchemeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":957072,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_775f83007c9fe9420d4fb29af856a389> >::NotifyFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424340,"/size":108,"@id":"wil_details_ModifyFeatureData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230468,"/size":386,"@id":"?IsCBSManifestRegisteredPackage@@YA_NQEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797584,"/size":88,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323184,"/size":188,"@id":"BasepSelectReadyChunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071168,"/size":48,"@id":"FaxFreeSenderInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191012,"/size":92,"@id":"GetRcConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70800,"/size":128,"@id":"RtlStringCchPrintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925808,"/size":48,"@id":"SetProtocolProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790992,"/size":352,"@id":"UrlApplySchemeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":954432,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_775f83007c9fe9420d4fb29af856a389> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264548,"/size":108,"@id":"wil_details_ModifyFeatureData"}

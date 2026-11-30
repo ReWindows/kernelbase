@@ -7,7 +7,6 @@
 {"@id":"IsCharSpaceA","symbol_ids":["IsCharSpaceA"]}
 {"@id":"IsLocaleLanguageEmpty","symbol_ids":["IsLocaleLanguageEmpty"]}
 {"@id":"LoadLibraryExW","symbol_ids":["LoadLibraryExW"]}
-{"@id":"LocalBaseRegEnumKey","symbol_ids":["LocalBaseRegEnumKey"]}
 {"@id":"MSOOBE_DisplayUI","symbol_ids":["MSOOBE_DisplayUI"]}
 {"@id":"QuirkIsEnabledForPackage","symbol_ids":["QuirkIsEnabledForPackage"]}
 {"@id":"WerUICreate","symbol_ids":["WerUICreate"]}

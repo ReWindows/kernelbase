@@ -6,6 +6,7 @@
 {"@id":"?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHUrlCreateFromPath@@YAJPEBGPEAVShStrW@@K@Z","SHUrlCreateFromPath"]}
 {"@id":"CreateTouchTooltip","symbol_ids":["CreateTouchTooltip"]}
 {"@id":"IsDialUpConnection","symbol_ids":["IsDialUpConnection","IsLanConnection"]}
+{"@id":"OpenLocalMachineInternal","symbol_ids":["OpenLocalMachineInternal"]}
 {"@id":"PerfpEnumerateInstances","symbol_ids":["PerfpEnumerateInstances"]}
 {"@id":"RegQueryInfoKeyW","symbol_ids":["RegQueryInfoKeyW"]}
 {"@id":"UpdateProcThreadAttribute","symbol_ids":["UpdateProcThreadAttribute"]}

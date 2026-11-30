@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":574384,"/size":44,"@id":"?AddToCount@UsageIndexProperty@details_abi@wil@@QEAA_NI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181552,"/size":1114,"@id":"?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73884,"/size":352,"@id":"?FormatApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBG0PEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279936,"/size":404,"@id":"BaseRegOpenClassKeyRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773604,"/size":492,"@id":"CopyReparsePoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426512,"/size":48,"@id":"CreateFiber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1073616,"/size":15,"@id":"CreateUri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854412,"/size":340,"@id":"FreeCalendarEraMem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364064,"/size":32,"@id":"GetTickCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1078192,"/size":15,"@id":"PSPropertyBag_ReadGUID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136896,"/size":576,"@id":"RegEnumKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157664,"/size":192,"@id":"SHRegOpenUSKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37152,"/size":16,"@id":"UrlIsNoHistoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523408,"/size":144,"@id":"VirtualFreeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541104,"/size":16,"@id":"sqlite3_column_double"}
-{"/cfg_edges":[],"/instructions":[],"/rva":957136,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570848,"/size":44,"@id":"?AddToCount@UsageIndexProperty@details_abi@wil@@QEAA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137984,"/size":1114,"@id":"?BuildSegments@@YAJPEAGKPEAVShStrW@@HPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227052,"/size":352,"@id":"?FormatApplicationUserModelId@?$Convert@GPEAGPEBGUPACKAGE_ID@@@Identity@ARI@@SAJPEBG0PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427924,"/size":404,"@id":"BaseRegOpenClassKeyRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770980,"/size":492,"@id":"CopyReparsePoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402128,"/size":48,"@id":"CreateFiber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1069712,"/size":15,"@id":"CreateUri"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851788,"/size":340,"@id":"FreeCalendarEraMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356512,"/size":32,"@id":"GetTickCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1074288,"/size":15,"@id":"PSPropertyBag_ReadGUID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94384,"/size":664,"@id":"RegEnumKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113456,"/size":192,"@id":"SHRegOpenUSKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36832,"/size":16,"@id":"UrlIsNoHistoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517984,"/size":144,"@id":"VirtualFreeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537648,"/size":16,"@id":"sqlite3_column_double"}
+{"/cfg_edges":[],"/instructions":[],"/rva":954496,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_c3988caabe1adf69c9d7980cc5498ce5> >::NotifyFailure"}
