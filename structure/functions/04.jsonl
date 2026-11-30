@@ -13,6 +13,7 @@
 {"@id":"?WerpIsProtectedProcess@@YAHPEAX@Z","symbol_ids":["?WerpIsProtectedProcess@@YAHPEAX@Z"]}
 {"@id":"AcceptEx","symbol_ids":["AcceptEx"]}
 {"@id":"AllocateAndInitializeSid","symbol_ids":["AllocateAndInitializeSid","myAllocateAndInitializeSid"]}
+{"@id":"CancelIfTimestampConfigChange","symbol_ids":["CancelIfTimestampConfigChange","UnregisterInterfaceTimestampConfigChange"]}
 {"@id":"CoInternetCombineIUri","symbol_ids":["CoInternetCombineIUri"]}
 {"@id":"ConvertRemoteInterfaceAliasToLuid","symbol_ids":["ConvertRemoteInterfaceAliasToLuid"]}
 {"@id":"CreateFormatEnumerator","symbol_ids":["CreateFormatEnumerator"]}

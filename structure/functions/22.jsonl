@@ -36,7 +36,7 @@
 {"@id":"GetAccountManagedState","symbol_ids":["GetAccountManagedState"]}
 {"@id":"GetHostNameW","symbol_ids":["GetHostNameW"]}
 {"@id":"GetImmersiveColorXamlInfoByIndex","symbol_ids":["GetImmersiveColorXamlInfoByIndex"]}
-{"@id":"GetInterfaceActiveTimestampCapabilities","symbol_ids":["GetInterfaceActiveTimestampCapabilities","GetInterfaceSupportedTimestampCapabilities"]}
+{"@id":"GetInterfaceActiveTimestampCapabilities","symbol_ids":["GetInterfaceActiveTimestampCapabilities","GetInterfaceCurrentTimestampCapabilities","GetInterfaceHardwareTimestampCapabilities","GetInterfaceSupportedTimestampCapabilities"]}
 {"@id":"GetMetaFileBitsEx","symbol_ids":["GetMetaFileBitsEx"]}
 {"@id":"GetMetadataRootForPackage","symbol_ids":["GetMetadataRootForPackage"]}
 {"@id":"GetOtlGlyphAlternates","symbol_ids":["GetOtlGlyphAlternates"]}

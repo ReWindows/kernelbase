@@ -15,6 +15,7 @@
 {"@id":"CheckForHiberboot","symbol_ids":["CheckForHiberboot"]}
 {"@id":"CoAllowSetForegroundWindow","symbol_ids":["CoAllowSetForegroundWindow"]}
 {"@id":"ConvertINetUnicodeToMultiByte","symbol_ids":["ConvertINetUnicodeToMultiByte"]}
+{"@id":"CreateCrossfadeEffectFactory","symbol_ids":["CreateCrossfadeEffectFactory"]}
 {"@id":"CtrlRoutine$fin$0","symbol_ids":["CtrlRoutine$fin$0"]}
 {"@id":"Dot3QueryPlapCredentials","symbol_ids":["Dot3QueryPlapCredentials","WlanQueryPlapCredentials"]}
 {"@id":"DusmGetAttributedNetworkUsage","symbol_ids":["DusmGetAttributedNetworkUsage"]}
