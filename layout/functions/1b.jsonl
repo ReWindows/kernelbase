@@ -18,4 +18,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":515376,"/size":11,"@id":"SampLogPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364128,"/size":208,"@id":"SetEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510976,"/size":32,"@id":"__imp_load_BasepNotifyLoadStringResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509024,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508992,"/size":32,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHCreateThreadRef"}

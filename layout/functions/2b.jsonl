@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":517280,"/size":23,"@id":"WebGetCookies"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647312,"/size":60,"@id":"_TlgCreateWsz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502528,"/size":32,"@id":"__imp_load_CheckDBCSEnabledExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508848,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508816,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}

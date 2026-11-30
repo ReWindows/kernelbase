@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":455808,"/size":48,"@id":"DeleteAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515088,"/size":11,"@id":"DeleteExtValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846128,"/size":20,"@id":"GdipBitmapApplyEffect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846160,"/size":20,"@id":"GdipBitmapApplyEffect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265308,"/size":164,"@id":"GetNLSVersionHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21936,"/size":160,"@id":"GetPackageFamilyNameFromToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":742796,"/size":68,"@id":"GetWsChangesInternal"}

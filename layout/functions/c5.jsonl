@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":768380,"/size":304,"@id":"?InitializePath@DirectoryTreeWalker@Common@@AEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768960,"/size":104,"@id":"?PeekAndCloseDirectoryHandle@FindDataStack@@QEAAHPEAPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216960,"/size":259,"@id":"?_SetStr@ShStrW@@AEAAJPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844880,"/size":14,"@id":"AppCache_BrowserQuota_GetAppCacheUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844944,"/size":14,"@id":"AppCache_BrowserQuota_GetAppCacheUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":788516,"/size":276,"@id":"BasepTrackDataFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418048,"/size":96,"@id":"ClassesEnumTableInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81088,"/size":112,"@id":"CompareStringOrdinal"}

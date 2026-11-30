@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":462288,"/size":12,"@id":"CalculateAspectRatio"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222896,"/size":100,"@id":"CharUpperBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710368,"/size":36,"@id":"CompareStringsCaseInsensitive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845104,"/size":32,"@id":"CreateDUIWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845168,"/size":32,"@id":"CreateDUIWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51504,"/size":192,"@id":"GetApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":699616,"/size":140,"@id":"GetCurrencyFormatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143424,"/size":40,"@id":"GetLengthSid"}
