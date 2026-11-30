@@ -1,10 +1,13 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 6 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 7 member(s).
 namespace StateRepository::Cache::Entity {
 class Application_NoThrow {
 public:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0Application_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ
+    Application_NoThrow();
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindByPackage@Application_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@_JAEAVApplicationIndexIterator_NoThrow@234@@Z
     static long FindByPackage(::StateRepository::Cache::Manager_NoThrow &, int64_t, ::StateRepository::Cache::Entity::ApplicationIndexIterator_NoThrow &);

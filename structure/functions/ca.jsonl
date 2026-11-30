@@ -19,4 +19,3 @@
 {"@id":"SampWriteEventLog","symbol_ids":["SampWriteEventLog"]}
 {"@id":"WilFailureWatcherResume","symbol_ids":["WilFailureWatcherResume"]}
 {"@id":"__FC_Subscribe","symbol_ids":["__FC_Subscribe"]}
-{"@id":"wil::details::lambda_call<<lambda_0da2839f41006dc7375e5efc6d93782c> >::~lambda_call<<lambda_0da2839f41006dc7375e5efc6d93782c> >","symbol_ids":["wil::details::lambda_call<<lambda_0da2839f41006dc7375e5efc6d93782c> >::~lambda_call<<lambda_0da2839f41006dc7375e5efc6d93782c> >"]}

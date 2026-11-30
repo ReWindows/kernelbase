@@ -1,3 +1,4 @@
+{"@id":"<lambda_1e46b86d817732201322cb5038af5bad>::operator()","symbol_ids":["<lambda_1e46b86d817732201322cb5038af5bad>::operator()"]}
 {"@id":"??1TipRegistryStorage@details@tip2@@QEAA@XZ","symbol_ids":["??1TipRegistryStorage@details@tip2@@QEAA@XZ"]}
 {"@id":"?AllocateAndCopyPackageId@ProcessPackageGraphEntry@ARI@@QEBAJPEAIPEAPEAUPACKAGE_ID@@@Z","symbol_ids":["?AllocateAndCopyPackageId@ProcessPackageGraphEntry@ARI@@QEBAJPEAIPEAPEAUPACKAGE_ID@@@Z","ARI::ProcessPackageGraphEntry::AllocateAndCopyPackageId"]}
 {"@id":"?CloseHandle@details@wil@@YAXPEAX@Z","symbol_ids":["?CloseHandle@details@wil@@YAXPEAX@Z"]}
@@ -23,4 +24,4 @@
 {"@id":"UnregisterGPNotificationInternal","symbol_ids":["UnregisterGPNotificationInternal"]}
 {"@id":"VerifyPackageRelativeApplicationIdA","symbol_ids":["VerifyPackageRelativeApplicationIdA"]}
 {"@id":"__imp_load_BasepCheckWebBladeHashes","symbol_ids":["__imp_load_BasepCheckWebBladeHashes"]}
-{"@id":"wil::scope_exit<<lambda_0b89d972cdc021a9e9c3f69c46f7cdee> >","symbol_ids":["wil::scope_exit<<lambda_0b89d972cdc021a9e9c3f69c46f7cdee> >","wil::scope_exit<<lambda_0da2839f41006dc7375e5efc6d93782c> >","wil::scope_exit<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >","wil::scope_exit<<lambda_7fe577f9b04e2cee25f82b8e2ce634de> >","wil::scope_exit<<lambda_f121479452c188dcdba97722e74ab8aa> >","wil::scope_exit<<lambda_f87a3ea7458f3f252b1abcfd1f69d654> >"]}
+{"@id":"wil::scope_exit<<lambda_0b89d972cdc021a9e9c3f69c46f7cdee> >","symbol_ids":["wil::scope_exit<<lambda_0b89d972cdc021a9e9c3f69c46f7cdee> >","wil::scope_exit<<lambda_3fea1148b4a7b592c77e118a68c6b5f5> >","wil::scope_exit<<lambda_7fe577f9b04e2cee25f82b8e2ce634de> >","wil::scope_exit<<lambda_f121479452c188dcdba97722e74ab8aa> >","wil::scope_exit<<lambda_f87a3ea7458f3f252b1abcfd1f69d654> >"]}

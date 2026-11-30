@@ -1,4 +1,5 @@
 {"@id":"??1?$_List_node_emplace_op2@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@std@@QEAA@XZ","symbol_ids":["??1?$_List_node_emplace_op2@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@std@@QEAA@XZ"]}
+{"@id":"?AddString@?$EventBuilder@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAAXPEBG@Z","symbol_ids":["?AddString@?$EventBuilder@V?$vector@EV?$allocator@E@std@@@std@@@tld@@QEAAXPEBG@Z"]}
 {"@id":"?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGAEAI@Z","symbol_ids":["?GetField@Context_NoThrow@Cache@StateRepository@@QEAAJPEBGAEAI@Z"]}
 {"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"]}
 {"@id":"?IncrementStatusVersion@Internal@ARI@@YAJXZ","symbol_ids":["?IncrementStatusVersion@Internal@ARI@@YAJXZ"]}

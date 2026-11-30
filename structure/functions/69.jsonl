@@ -1,9 +1,9 @@
-{"@id":"<lambda_d0969e3c60214ff56664451b20f7e420>::operator()","symbol_ids":["<lambda_d0969e3c60214ff56664451b20f7e420>::operator()"]}
 {"@id":"??$FormatArchitecture@GPEBG@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z","symbol_ids":["??$FormatArchitecture@GPEBG@ReservedForLocalUse@@YA_NIIPEAIPEAG@Z","ReservedForLocalUse::FormatArchitecture<unsigned short,unsigned short const *>"]}
 {"@id":"??$_Insertion_sort_unchecked@PEAIU?$less@X@std@@@std@@YAPEAIQEAI0U?$less@X@0@@Z","symbol_ids":["??$_Insertion_sort_unchecked@PEAIU?$less@X@std@@@std@@YAPEAIQEAI0U?$less@X@0@@Z"]}
 {"@id":"??1?$_Alloc_construct_ptr@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@std@@QEAA@XZ","symbol_ids":["??1?$_Alloc_construct_ptr@U?$allocator@U?$_List_node@V?$shared_ptr@VStoredTipReportingInfo@details@tip2@@@std@@PEAX@std@@@details_abi@tip2@@@std@@QEAA@XZ","??1?$_Alloc_construct_ptr@U?$allocator@V?$_Ref_count_obj_alloc3@VStoredTipReportingInfo@details@tip2@@U?$allocator@VStoredTipReportingInfo@details@tip2@@@details_abi@3@@std@@@details_abi@tip2@@@std@@QEAA@XZ"]}
 {"@id":"??1RegistryKey@Common@@QEAA@XZ","symbol_ids":["??1RegistryKey@Common@@QEAA@XZ"]}
 {"@id":"?AppendPathSegment@PathHelpers@Common@@SAJPEAVStringBuffer@2@PEBG@Z","symbol_ids":["?AppendPathSegment@PathHelpers@Common@@SAJPEAVStringBuffer@2@PEBG@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDataRepairLog2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDataRepairLog2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z","symbol_ids":["?OpenSubKey@RegistryKey@Common@@QEAAJPEBGKAEAVAutoHandleHKEY@2@@Z"]}
 {"@id":"AppXLookupDisplayName","symbol_ids":["AppXLookupDisplayName"]}
 {"@id":"CveEventWrite","symbol_ids":["CveEventWrite"]}

@@ -25,3 +25,4 @@
 {"@id":"StrCatBuffA","symbol_ids":["StrCatBuffA"]}
 {"@id":"StringLengthWorkerW","symbol_ids":["StringLengthWorkerW"]}
 {"@id":"SymGetSymFromAddr64","symbol_ids":["SymGetSymFromAddr64"]}
+{"@id":"ext_ms_win_msi_misc_l1_1_0_MsiViewGetErrorA","symbol_ids":["ext_ms_win_msi_misc_l1_1_0_MsiViewGetErrorA","ext_ms_win_msi_misc_l1_1_0_MsiViewGetErrorW"]}
