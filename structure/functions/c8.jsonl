@@ -9,7 +9,7 @@
 {"@id":"ASN1intx2uint32","symbol_ids":["ASN1intx2uint32","ASN1intx_uoctets"]}
 {"@id":"AcmEngineApply","symbol_ids":["AcmEngineApply","MFJoinIoPort","RegisterDeviceWithManagementUsingAADCredentials","RtwqCancelDeadline","UnregisterServerForPMP","WMNewCloseResizer","WerpAuxmdMapFile","WerpNotifyUseStringResource","WscUnRegisterChanges"]}
 {"@id":"AssocMakeApplicationByKeyW","symbol_ids":["AssocMakeApplicationByKeyW"]}
-{"@id":"AvTaskIndexYield","symbol_ids":["AvTaskIndexYield","CryptProtectMemory","CryptUnprotectMemory"]}
+{"@id":"AvTaskIndexYield","symbol_ids":["AvTaskIndexYield","CryptProtectMemory","CryptUnprotectMemory","IsValidRelativeSecurityDescriptor"]}
 {"@id":"BasepRequestCompressedTrafficForFile","symbol_ids":["BasepRequestCompressedTrafficForFile"]}
 {"@id":"CharUpperA#1","symbol_ids":["CharUpperA"]}
 {"@id":"ClearTheme","symbol_ids":["ClearTheme","RIL_SetMsgMemoryStatus"]}

@@ -67,7 +67,7 @@
 {"@id":"_LoadGlobalCacheGeneration","symbol_ids":["_LoadGlobalCacheGeneration"]}
 {"@id":"mciSendStringW","symbol_ids":["mciSendStringW"]}
 {"@id":"myHExceptionCodePrint","symbol_ids":["myHExceptionCodePrint"]}
-{"@id":"sqlite3_bind_null","symbol_ids":["sqlite3_bind_null","sqlite3_column_bytes","sqlite3_column_bytes16","sqlite3_column_int","sqlite3_column_type"]}
+{"@id":"sqlite3_bind_null","symbol_ids":["sqlite3_bind_null","sqlite3_column_bytes","sqlite3_column_bytes16","sqlite3_column_int","sqlite3_column_type","sqlite3_stmt_explain"]}
 {"@id":"sqlite3_log","symbol_ids":["sqlite3_log"]}
 {"@id":"ucol_close","symbol_ids":["ucol_close"]}
 {"@id":"udat_getCalendar","symbol_ids":["udat_getCalendar"]}

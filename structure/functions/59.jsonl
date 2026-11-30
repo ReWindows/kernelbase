@@ -60,4 +60,5 @@
 {"@id":"ldap_check_filterW","symbol_ids":["ldap_check_filterW","ldap_delete_sW"]}
 {"@id":"ldap_search_extW","symbol_ids":["ldap_search_extW"]}
 {"@id":"lineTranslateAddressW","symbol_ids":["lineTranslateAddressW"]}
+{"@id":"sqlite3_changes64","symbol_ids":["sqlite3_changes64","sqlite3_last_insert_rowid","sqlite3_total_changes64"]}
 {"@id":"ualstrcpynW","symbol_ids":["ualstrcpynW"]}
