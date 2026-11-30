@@ -2,7 +2,7 @@
 {"/rva":2628928,"/size":0,"/vaddr":6445079872,"@id":"??_C@_08MDDFMIOG@SQLFetch@"}
 {"/rva":2700240,"/size":0,"/vaddr":6445151184,"@id":"??_C@_09FIPEMMCO@msiso?4dll@"}
 {"/rva":3169584,"/size":0,"/vaddr":6445620528,"@id":"??_C@_09KDKJLHFG@Subscribe@"}
-{"/rva":2594952,"/size":0,"/vaddr":6445045896,"@id":"??_C@_0BA@BJBEECBF@NtGdiSetIcmMode@"}
+{"/rva":2595016,"/size":0,"/vaddr":6445045960,"@id":"??_C@_0BA@BJBEECBF@NtGdiSetIcmMode@"}
 {"/rva":2879304,"/size":0,"/vaddr":6445330248,"@id":"??_C@_0BA@NGFOLPIB@HBA_OpenAdapter@"}
 {"/rva":3011928,"/size":0,"/vaddr":6445462872,"@id":"??_C@_0BB@BBCPBNHD@GetTemporaryPath@"}
 {"/rva":3102424,"/size":0,"/vaddr":6445553368,"@id":"??_C@_0BB@BMOHHLIH@sqlite3_strnicmp@"}
@@ -11,7 +11,7 @@
 {"/rva":3101848,"/size":0,"/vaddr":6445552792,"@id":"??_C@_0BC@LOMMOGIM@sqlite3_value_int@"}
 {"/rva":3124776,"/size":0,"/vaddr":6445575720,"@id":"??_C@_0BC@MAOAMGDN@WSAEnumProtocolsW@"}
 {"/rva":2536712,"/size":0,"/vaddr":6444987656,"@id":"??_C@_0BC@MMOCJNJN@midiStreamRestart@"}
-{"/rva":2601752,"/size":0,"/vaddr":6445052696,"@id":"??_C@_0BC@PJNKPILD@GetStretchBltMode@"}
+{"/rva":2601816,"/size":0,"/vaddr":6445052760,"@id":"??_C@_0BC@PJNKPILD@GetStretchBltMode@"}
 {"/rva":3098376,"/size":0,"/vaddr":6445549320,"@id":"??_C@_0BD@BLCLMBNL@NsiConnectToServer@"}
 {"/rva":2515152,"/size":0,"/vaddr":6444966096,"@id":"??_C@_0BD@DBIPMLDN@BaseSetLastNTError@"}
 {"/rva":2770336,"/size":0,"/vaddr":6445221280,"@id":"??_C@_0BD@IKEFKGBI@CleanupBatteryData@"}

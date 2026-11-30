@@ -18,7 +18,7 @@
 {"/rva":2793680,"/size":0,"/vaddr":6445244624,"@id":"??_C@_0BD@JAAFAAFA@MsgBlobCreateStack@"}
 {"/rva":2854672,"/size":0,"/vaddr":6445305616,"@id":"??_C@_0BD@MCLLMNPD@FveSysSetUserFlags@"}
 {"/rva":2977232,"/size":0,"/vaddr":6445428176,"@id":"??_C@_0BD@OMILCNII@GetModuleBaseNameA@"}
-{"/rva":2601368,"/size":0,"/vaddr":6445052312,"@id":"??_C@_0BD@PIHBIJLN@GetFontAssocStatus@"}
+{"/rva":2601432,"/size":0,"/vaddr":6445052376,"@id":"??_C@_0BD@PIHBIJLN@GetFontAssocStatus@"}
 {"/rva":3105392,"/size":0,"/vaddr":6445556336,"@id":"??_C@_0BE@DMABDCEC@sqlite3_deserialize@"}
 {"/rva":3134704,"/size":0,"/vaddr":6445585648,"@id":"??_C@_0BE@ILICGECB@OpenBackupEventLogA@"}
 {"/rva":3069480,"/size":0,"/vaddr":6445520424,"@id":"??_C@_0BE@JBCANIF@ToplVertexSetParent@"}
@@ -54,7 +54,7 @@
 {"/rva":2934000,"/size":0,"/vaddr":6445384944,"@id":"??_C@_0BK@OPJLPNKI@NetFreeAadJoinInformation@"}
 {"/rva":3017136,"/size":0,"/vaddr":6445468080,"@id":"??_C@_0BL@CFKANOAH@SetupDefaultQueueCallbackA@"}
 {"/rva":2762640,"/size":0,"/vaddr":6445213584,"@id":"??_C@_0BL@DCIIGFLE@SdbQueryApphelpInformation@"}
-{"/rva":2602064,"/size":0,"/vaddr":6445053008,"@id":"??_C@_0BL@EOKJJLNB@IsValidEnhMetaRecordOffExt@"}
+{"/rva":2602128,"/size":0,"/vaddr":6445053072,"@id":"??_C@_0BL@EOKJJLNB@IsValidEnhMetaRecordOffExt@"}
 {"/rva":3064552,"/size":0,"/vaddr":6445515496,"@id":"??_C@_0BL@HMNCCIB@GetThemeTransitionDuration@"}
 {"/rva":2526288,"/size":0,"/vaddr":6444977232,"@id":"??_C@_0BL@PFKIHGHB@NotifyServiceStatusChangeA@"}
 {"/rva":3007080,"/size":0,"/vaddr":6445458024,"@id":"??_C@_0BM@DPLECM@RtlXmlDefaultCompareStrings@"}
@@ -82,7 +82,7 @@
 {"/rva":2788384,"/size":0,"/vaddr":6445239328,"@id":"??_C@_0M@CCEBBGGG@OpenCluster@"}
 {"/rva":2869848,"/size":0,"/vaddr":6445320792,"@id":"??_C@_0O@FHMOCECB@SetBrushOrgEx@"}
 {"/rva":2576080,"/size":0,"/vaddr":6445027024,"@id":"??_C@_0P@CDNEKIEE@DestroyCluster@"}
-{"/rva":2596904,"/size":0,"/vaddr":6445047848,"@id":"??_C@_0P@DBAHNGEC@SetICMProfileA@"}
+{"/rva":2596968,"/size":0,"/vaddr":6445047912,"@id":"??_C@_0P@DBAHNGEC@SetICMProfileA@"}
 {"/rva":3167104,"/size":0,"/vaddr":6445618048,"@id":"??_C@_0P@FJPAPOPH@?$CFProgramFiles?$CF@"}
 {"/rva":3085648,"/size":0,"/vaddr":6445536592,"@id":"??_C@_0P@JMNILJG@EulaFreeBuffer@"}
 {"/rva":2870768,"/size":0,"/vaddr":6445321712,"@id":"??_C@_0P@OPLPICEC@GetStockObject@"}

@@ -47,9 +47,9 @@
 {"/rva":2560824,"/size":0,"/vaddr":6445011768,"@id":"??_C@_0BK@HKEBEAKO@SafeBaseRegGetKeySecurity@"}
 {"/rva":2544960,"/size":0,"/vaddr":6444995904,"@id":"??_C@_0BK@LHGHCMJA@SHRegGetValueFromHKCUHKLM@"}
 {"/rva":3035168,"/size":0,"/vaddr":6445486112,"@id":"??_C@_0BL@EPADMAIK@TetheringStationInitialize@"}
-{"/rva":2593456,"/size":0,"/vaddr":6445044400,"@id":"??_C@_0BL@FEOANCG@NtGdiHT_Get8BPPMaskPalette@"}
+{"/rva":2593520,"/size":0,"/vaddr":6445044464,"@id":"??_C@_0BL@FEOANCG@NtGdiHT_Get8BPPMaskPalette@"}
 {"/rva":3113424,"/size":0,"/vaddr":6445564368,"@id":"??_C@_0BL@OECPNCEH@WintrustGetDefaultForUsage@"}
-{"/rva":2606680,"/size":0,"/vaddr":6445057624,"@id":"??_C@_0BM@DJAFHJKC@NtGdiEngCreateDeviceSurface@"}
+{"/rva":2590760,"/size":0,"/vaddr":6445041704,"@id":"??_C@_0BM@DJAFHJKC@NtGdiEngCreateDeviceSurface@"}
 {"/rva":2847432,"/size":0,"/vaddr":6445298376,"@id":"??_C@_0BM@GDKHDNAK@JetCreateTableColumnIndex2W@"}
 {"/rva":2548928,"/size":0,"/vaddr":6444999872,"@id":"??_C@_0BM@INGAPDFJ@CheckSmartScreenWithAltFile@"}
 {"/rva":2917976,"/size":0,"/vaddr":6445368920,"@id":"??_C@_0BM@KHNFHILG@MprConfigInterfaceGetHandle@"}

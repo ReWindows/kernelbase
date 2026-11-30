@@ -3,11 +3,11 @@
 {"/rva":1217536,"/size":120,"/vaddr":6443668480,"@id":"??R?$__func@V<lambda_9a6078e406d4e3573af6aa9c2f697a76>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z"}
 {"/rva":3184768,"/size":0,"/vaddr":6445635712,"@id":"??_C@_04KJLDJHIO@lpt3@"}
 {"/rva":2876128,"/size":0,"/vaddr":6445327072,"@id":"??_C@_09EJEFPMLL@GdipGetDC@"}
-{"/rva":2599240,"/size":0,"/vaddr":6445050184,"@id":"??_C@_09MLMOFCAG@FloodFill@"}
+{"/rva":2599304,"/size":0,"/vaddr":6445050248,"@id":"??_C@_09MLMOFCAG@FloodFill@"}
 {"/rva":2853424,"/size":0,"/vaddr":6445304368,"@id":"??_C@_0BA@CKBLCDCI@FWFreeCryptoSet@"}
 {"/rva":2979048,"/size":0,"/vaddr":6445429992,"@id":"??_C@_0BA@DBMKONIG@RasEnumDevicesW@"}
 {"/rva":2914304,"/size":0,"/vaddr":6445365248,"@id":"??_C@_0BA@DDNMFGBH@ReleaseReadLock@"}
-{"/rva":2594048,"/size":0,"/vaddr":6445044992,"@id":"??_C@_0BA@EIOLKHMB@NtGdiPolyPatBlt@"}
+{"/rva":2594112,"/size":0,"/vaddr":6445045056,"@id":"??_C@_0BA@EIOLKHMB@NtGdiPolyPatBlt@"}
 {"/rva":2970808,"/size":0,"/vaddr":6445421752,"@id":"??_C@_0BA@EKPNPGAG@VariantToBuffer@"}
 {"/rva":2818960,"/size":0,"/vaddr":6445269904,"@id":"??_C@_0BA@KNNBECFL@TearDownAutoLog@"}
 {"/rva":2805720,"/size":0,"/vaddr":6445256664,"@id":"??_C@_0BA@PPHPEPCJ@CSebDeleteEvent@"}

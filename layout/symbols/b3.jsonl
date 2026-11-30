@@ -4,7 +4,7 @@
 {"/rva":2768568,"/size":0,"/vaddr":6445219512,"@id":"??_C@_0BA@IKMGOKLO@AuthzModifySids@"}
 {"/rva":3049856,"/size":0,"/vaddr":6445500800,"@id":"??_C@_0BB@CDJNHDMK@SetShellWindowEx@"}
 {"/rva":2823104,"/size":0,"/vaddr":6445274048,"@id":"??_C@_0BB@GGDCECJM@DnsServiceBrowse@"}
-{"/rva":2601456,"/size":0,"/vaddr":6445052400,"@id":"??_C@_0BB@NLBPOBJN@GetGlyphOutlineA@"}
+{"/rva":2601520,"/size":0,"/vaddr":6445052464,"@id":"??_C@_0BB@NLBPOBJN@GetGlyphOutlineA@"}
 {"/rva":2847736,"/size":0,"/vaddr":6445298680,"@id":"??_C@_0BB@OKLNNKKM@JetCreateIndex2W@"}
 {"/rva":2785968,"/size":0,"/vaddr":6445236912,"@id":"??_C@_0BC@EIDMPDFO@JsGetGlobalObject@"}
 {"/rva":3104224,"/size":0,"/vaddr":6445555168,"@id":"??_C@_0BC@IIDKJFCM@sqlite3_next_stmt@"}
@@ -34,7 +34,7 @@
 {"/rva":2666464,"/size":0,"/vaddr":6445117408,"@id":"??_C@_0BL@IDLFOGFG@XboxNetApiSvcExtOpenXvnMgr@"}
 {"/rva":3112000,"/size":0,"/vaddr":6445562944,"@id":"??_C@_0BM@LHFEALNN@WinStationEnumerateLicenses@"}
 {"/rva":2647872,"/size":0,"/vaddr":6445098816,"@id":"??_C@_0BN@KKHICLJB@UMgrQueryUserContextFromName@"}
-{"/rva":2604080,"/size":0,"/vaddr":6445055024,"@id":"??_C@_0BO@HMKHNCFA@NtGdiDDCCISaveCurrentSettings@"}
+{"/rva":2604144,"/size":0,"/vaddr":6445055088,"@id":"??_C@_0BO@HMKHNCFA@NtGdiDDCCISaveCurrentSettings@"}
 {"/rva":2933592,"/size":0,"/vaddr":6445384536,"@id":"??_C@_0BP@MKOAIAGG@NdfCreateNetConnectionIncident@"}
 {"/rva":2926144,"/size":0,"/vaddr":6445377088,"@id":"??_C@_0CA@PBIIAIAI@TF_CreateInputProcessorProfiles@"}
 {"/rva":2719280,"/size":0,"/vaddr":6445170224,"@id":"??_C@_0CB@GFHNAHDD@ext?9ms?9win?9ntuser?9gui?9l1?91?91?4dl@"}
@@ -58,7 +58,7 @@
 {"/rva":2876504,"/size":0,"/vaddr":6445327448,"@id":"??_C@_0N@IBIGGANH@GdipDrawPieI@"}
 {"/rva":3018432,"/size":0,"/vaddr":6445469376,"@id":"??_C@_0N@KFABGIFK@IUnknown_Set@"}
 {"/rva":2771224,"/size":0,"/vaddr":6445222168,"@id":"??_C@_0O@EJMEANMP@LcidFromBcp47@"}
-{"/rva":2598720,"/size":0,"/vaddr":6445049664,"@id":"??_C@_0O@LEFFCFED@EngFreeModule@"}
+{"/rva":2598784,"/size":0,"/vaddr":6445049728,"@id":"??_C@_0O@LEFFCFED@EngFreeModule@"}
 {"/rva":2941088,"/size":0,"/vaddr":6445392032,"@id":"??_C@_0O@PGNDBLFP@DsUpdateOnPDC@"}
 {"/rva":2879584,"/size":0,"/vaddr":6445330528,"@id":"??_C@_0P@MOJJJFKB@HidP_SetUsages@"}
 {"/rva":2942968,"/size":0,"/vaddr":6445393912,"@id":"??_C@_0P@ONBNIPNM@DsWriteNgcKeyA@"}

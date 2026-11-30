@@ -2,7 +2,7 @@
 {"/rva":3048192,"/size":0,"/vaddr":6445499136,"@id":"??_C@_08HJMKNAIC@WinHelpW@"}
 {"/rva":2985984,"/size":0,"/vaddr":6445436928,"@id":"??_C@_09CKIBLFMI@UuidIsNil@"}
 {"/rva":2552336,"/size":0,"/vaddr":6445003280,"@id":"??_C@_09EEKKPIPH@WslLaunch@"}
-{"/rva":2591936,"/size":0,"/vaddr":6445042880,"@id":"??_C@_0BA@CIKJFMHM@NtGdiGetCharSet@"}
+{"/rva":2592000,"/size":0,"/vaddr":6445042944,"@id":"??_C@_0BA@CIKJFMHM@NtGdiGetCharSet@"}
 {"/rva":3061472,"/size":0,"/vaddr":6445512416,"@id":"??_C@_0BA@EGFOKFAB@GetDaysForMonth@"}
 {"/rva":3018568,"/size":0,"/vaddr":6445469512,"@id":"??_C@_0BA@IEJIFOM@IStream_ReadStr@"}
 {"/rva":2535792,"/size":0,"/vaddr":6444986736,"@id":"??_C@_0BA@LMOKOGFL@mmioSendMessage@"}
@@ -15,7 +15,7 @@
 {"/rva":2607032,"/size":0,"/vaddr":6445057976,"@id":"??_C@_0BC@HCKPCBHN@GditPopCallerInfo@"}
 {"/rva":2800384,"/size":0,"/vaddr":6445251328,"@id":"??_C@_0BC@KGDCLPCF@SystemFunction034@"}
 {"/rva":2834176,"/size":0,"/vaddr":6445285120,"@id":"??_C@_0BC@PONOGHJF@SetGadgetRootInfo@"}
-{"/rva":2597520,"/size":0,"/vaddr":6445048464,"@id":"??_C@_0BD@BMMDBFNP@gdiPlaySpoolStream@"}
+{"/rva":2597584,"/size":0,"/vaddr":6445048528,"@id":"??_C@_0BD@BMMDBFNP@gdiPlaySpoolStream@"}
 {"/rva":2629832,"/size":0,"/vaddr":6445080776,"@id":"??_C@_0BD@BONFDKPL@OleIconToCursorExt@"}
 {"/rva":2827792,"/size":0,"/vaddr":6445278736,"@id":"??_C@_0BD@FLPCOINF@Dot3QueryUIRequest@"}
 {"/rva":2512376,"/size":0,"/vaddr":6444963320,"@id":"??_C@_0BD@GIMKLMP@TerminateJobObject@"}
@@ -31,7 +31,7 @@
 {"/rva":2933128,"/size":0,"/vaddr":6445384072,"@id":"??_C@_0BF@PBGPDJNG@NCryptEnumAlgorithms@"}
 {"/rva":2803736,"/size":0,"/vaddr":6445254680,"@id":"??_C@_0BG@BHFLFGDL@CryptVerifySignatureW@"}
 {"/rva":2994448,"/size":0,"/vaddr":6445445392,"@id":"??_C@_0BG@CFIAAHJD@SamChangePasswordUser@"}
-{"/rva":2596024,"/size":0,"/vaddr":6445046968,"@id":"??_C@_0BG@GDKGAHFI@RemoveFontResourceExA@"}
+{"/rva":2596088,"/size":0,"/vaddr":6445047032,"@id":"??_C@_0BG@GDKGAHFI@RemoveFontResourceExA@"}
 {"/rva":3065216,"/size":0,"/vaddr":6445516160,"@id":"??_C@_0BG@GOLDJBDO@GetThemeAppProperties@"}
 {"/rva":3082040,"/size":0,"/vaddr":6445532984,"@id":"??_C@_0BG@NBBAAOKF@WerpAuxmdHashVaRanges@"}
 {"/rva":2977464,"/size":0,"/vaddr":6445428408,"@id":"??_C@_0BH@DGKMCGID@BindIFilterFromStorage@"}

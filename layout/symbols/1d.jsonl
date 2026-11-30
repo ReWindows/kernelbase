@@ -21,11 +21,11 @@
 {"/rva":2782840,"/size":0,"/vaddr":6445233784,"@id":"??_C@_0BE@JCKJNEOH@CM_Request_Eject_PC@"}
 {"/rva":2797664,"/size":0,"/vaddr":6445248608,"@id":"??_C@_0BE@PHONIDMI@CryptEncodeObjectEx@"}
 {"/rva":3124136,"/size":0,"/vaddr":6445575080,"@id":"??_C@_0BF@BKBACDMF@WSCGetProviderInfo32@"}
-{"/rva":2595432,"/size":0,"/vaddr":6445046376,"@id":"??_C@_0BF@CKCNBCOL@NtGdiTransformPoints@"}
+{"/rva":2595496,"/size":0,"/vaddr":6445046440,"@id":"??_C@_0BF@CKCNBCOL@NtGdiTransformPoints@"}
 {"/rva":3023048,"/size":0,"/vaddr":6445473992,"@id":"??_C@_0BF@FICFDHNE@PathRemoveExtensionW@"}
 {"/rva":2928640,"/size":0,"/vaddr":6445379584,"@id":"??_C@_0BF@GCNDMKAC@LssbFDonePresSubline@"}
 {"/rva":2758496,"/size":0,"/vaddr":6445209440,"@id":"??_C@_0BF@HNLGALBJ@StartChangingFidoPin@"}
-{"/rva":2590896,"/size":0,"/vaddr":6445041840,"@id":"??_C@_0BF@IILGLEIL@NtGdiEngGradientFill@"}
+{"/rva":2590960,"/size":0,"/vaddr":6445041904,"@id":"??_C@_0BF@IILGLEIL@NtGdiEngGradientFill@"}
 {"/rva":2632728,"/size":0,"/vaddr":6445083672,"@id":"??_C@_0BF@LDCKNLBN@internalNewLocationW@"}
 {"/rva":2994520,"/size":0,"/vaddr":6445445464,"@id":"??_C@_0BF@LLCMPBJH@SamrValidatePassword@"}
 {"/rva":2647288,"/size":0,"/vaddr":6445098232,"@id":"??_C@_0BF@NICKJOBO@UMgrFreeSessionUsers@"}
@@ -45,7 +45,7 @@
 {"/rva":2975896,"/size":0,"/vaddr":6445426840,"@id":"??_C@_0BJ@MMGDLOGM@InitPropVariantFromCLSID@"}
 {"/rva":3060592,"/size":0,"/vaddr":6445511536,"@id":"??_C@_0BJ@OCAANNHB@GetUserContextFromHandle@"}
 {"/rva":2557312,"/size":0,"/vaddr":6445008256,"@id":"??_C@_0BK@IAILMCDO@SRDeletePackageDependency@"}
-{"/rva":2599600,"/size":0,"/vaddr":6445050544,"@id":"??_C@_0BK@NCMNIKBA@GdiCreateLocalEnhMetaFile@"}
+{"/rva":2599664,"/size":0,"/vaddr":6445050608,"@id":"??_C@_0BK@NCMNIKBA@GdiCreateLocalEnhMetaFile@"}
 {"/rva":3069928,"/size":0,"/vaddr":6445520872,"@id":"??_C@_0BL@FDOFJBAO@ToplScheduleExportReadonly@"}
 {"/rva":2631448,"/size":0,"/vaddr":6445082392,"@id":"??_C@_0BL@FIMMJJMO@StartRoamingClassFactories@"}
 {"/rva":2525536,"/size":0,"/vaddr":6444976480,"@id":"??_C@_0BL@FNBPPMJB@RtlGetExtendedFeaturesMask@"}

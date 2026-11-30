@@ -7,7 +7,7 @@
 {"/rva":3056808,"/size":0,"/vaddr":6445507752,"@id":"??_C@_0BB@CNHJBCOF@GetAsyncKeyState@"}
 {"/rva":2948096,"/size":0,"/vaddr":6445399040,"@id":"??_C@_0BB@LFPGAPEO@ReleaseStgMedium@"}
 {"/rva":2627928,"/size":0,"/vaddr":6445078872,"@id":"??_C@_0BB@NHPCPKKI@DefMDIChildProcA@"}
-{"/rva":2597048,"/size":0,"/vaddr":6445047992,"@id":"??_C@_0BB@NIBBFNED@SetTextAlignImpl@"}
+{"/rva":2597112,"/size":0,"/vaddr":6445048056,"@id":"??_C@_0BB@NIBBFNED@SetTextAlignImpl@"}
 {"/rva":2941960,"/size":0,"/vaddr":6445392904,"@id":"??_C@_0BB@OJJLMAIK@DirReplicaModify@"}
 {"/rva":3005984,"/size":0,"/vaddr":6445456928,"@id":"??_C@_0BC@BPOHPLOK@SedEncProtectDisk@"}
 {"/rva":2616568,"/size":0,"/vaddr":6445067512,"@id":"??_C@_0BC@JDDIAAHM@WerGetFlagsWorker@"}
@@ -19,7 +19,7 @@
 {"/rva":3050512,"/size":0,"/vaddr":6445501456,"@id":"??_C@_0BD@HMCBMPHP@SetClipboardViewer@"}
 {"/rva":2520896,"/size":0,"/vaddr":6444971840,"@id":"??_C@_0BD@IFOPCDLB@PathIsLFNFileSpecW@"}
 {"/rva":2829568,"/size":0,"/vaddr":6445280512,"@id":"??_C@_0BD@OOEGJFED@DriverStoreRunDllW@"}
-{"/rva":2596000,"/size":0,"/vaddr":6445046944,"@id":"??_C@_0BE@FLNBFJKL@RemoveFontResourceA@"}
+{"/rva":2596064,"/size":0,"/vaddr":6445047008,"@id":"??_C@_0BE@FLNBFJKL@RemoveFontResourceA@"}
 {"/rva":3100296,"/size":0,"/vaddr":6445551240,"@id":"??_C@_0BE@FMPIFLFD@DocumentPropertiesA@"}
 {"/rva":2838920,"/size":0,"/vaddr":6445289864,"@id":"??_C@_0BE@KDNBNGBG@IEIsXMLNSRegistered@"}
 {"/rva":3019208,"/size":0,"/vaddr":6445470152,"@id":"??_C@_0BF@BGMBBPMM@SHSetKnownFolderPath@"}

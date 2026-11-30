@@ -1,7 +1,7 @@
 {"/rva":2800816,"/size":0,"/vaddr":6445251760,"@id":"??_C@_08EAACNJML@KRBFXCF2@"}
 {"/rva":2607224,"/size":0,"/vaddr":6445058168,"@id":"??_C@_0BA@DGDBHBKO@GetEnhMetaFileW@"}
 {"/rva":2610000,"/size":0,"/vaddr":6445060944,"@id":"??_C@_0BA@DJGBFJKC@HcsCloseProcess@"}
-{"/rva":2599088,"/size":0,"/vaddr":6445050032,"@id":"??_C@_0BA@FPAKAPPA@EudcUnloadLinkW@"}
+{"/rva":2599152,"/size":0,"/vaddr":6445050096,"@id":"??_C@_0BA@FPAKAPPA@EudcUnloadLinkW@"}
 {"/rva":2499496,"/size":0,"/vaddr":6444950440,"@id":"??_C@_0BA@IGBDCIBF@VerifyPackageId@"}
 {"/rva":2844384,"/size":0,"/vaddr":6445295328,"@id":"??_C@_0BA@KGKCADKB@JetRenameTableW@"}
 {"/rva":2785240,"/size":0,"/vaddr":6445236184,"@id":"??_C@_0BB@CLBPDANH@JsStartDebugging@"}
@@ -24,7 +24,7 @@
 {"/rva":2576056,"/size":0,"/vaddr":6445027000,"@id":"??_C@_0BD@ONIBAGGE@CreateClusterGroup@"}
 {"/rva":3087672,"/size":0,"/vaddr":6445538616,"@id":"??_C@_0BD@OOKJOHJ@WinHttpSendRequest@"}
 {"/rva":2846080,"/size":0,"/vaddr":6445297024,"@id":"??_C@_0BE@CGKHFDDF@JetGetInstanceInfoA@"}
-{"/rva":2592144,"/size":0,"/vaddr":6445043088,"@id":"??_C@_0BE@EDPDPNEG@NtGdiGetDCforBitmap@"}
+{"/rva":2592208,"/size":0,"/vaddr":6445043152,"@id":"??_C@_0BE@EDPDPNEG@NtGdiGetDCforBitmap@"}
 {"/rva":2994368,"/size":0,"/vaddr":6445445312,"@id":"??_C@_0BE@HIFCINB@SamConnectWithCreds@"}
 {"/rva":3052288,"/size":0,"/vaddr":6445503232,"@id":"??_C@_0BE@JDPDAMDI@MessageBoxIndirectW@"}
 {"/rva":2954448,"/size":0,"/vaddr":6445405392,"@id":"??_C@_0BE@OENJMPGD@CoDisconnectContext@"}

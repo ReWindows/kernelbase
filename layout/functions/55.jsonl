@@ -38,7 +38,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":670240,"/size":7,"@id":"MesEncodeIncrementalHandleCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655312,"/size":7,"@id":"NaRuleRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1478096,"/size":16,"@id":"NgcCredProvEnumLogonKeys"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1416960,"/size":48,"@id":"NgcGetLogonDecryptionKeyNameForFirstLogonAfterUpgradeFromThreshold"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1465872,"/size":32,"@id":"OpenOrCreateAppContainerRegKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1488976,"/size":32,"@id":"PSPropertyBag_ReadBSTR"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1489488,"/size":16,"@id":"PSPropertyBag_WriteLONG"}

@@ -4,12 +4,12 @@
 {"/rva":3048280,"/size":0,"/vaddr":6445499224,"@id":"??_C@_09FFPKABOP@WCSToMBEx@"}
 {"/rva":2804496,"/size":0,"/vaddr":6445255440,"@id":"??_C@_0BA@IEJOIHIJ@CryptCreateHash@"}
 {"/rva":2574440,"/size":0,"/vaddr":6445025384,"@id":"??_C@_0BA@IFJPBCAM@ManageCI_Commit@"}
-{"/rva":2594640,"/size":0,"/vaddr":6445045584,"@id":"??_C@_0BA@KNJCBBOB@NtGdiSelectFont@"}
+{"/rva":2594704,"/size":0,"/vaddr":6445045648,"@id":"??_C@_0BA@KNJCBBOB@NtGdiSelectFont@"}
 {"/rva":3055368,"/size":0,"/vaddr":6445506312,"@id":"??_C@_0BA@LEJEHBCO@GetMonitorInfoW@"}
 {"/rva":2986016,"/size":0,"/vaddr":6445436960,"@id":"??_C@_0BA@POFDOKJP@UuidFromStringW@"}
 {"/rva":2870976,"/size":0,"/vaddr":6445321920,"@id":"??_C@_0BB@CHEFENKC@GetGlyphIndicesW@"}
 {"/rva":2511296,"/size":0,"/vaddr":6444962240,"@id":"??_C@_0BB@CMGKAGJ@MoveFileFromAppW@"}
-{"/rva":2605472,"/size":0,"/vaddr":6445056416,"@id":"??_C@_0BB@EIEKBKKA@NtGdiDdUnlockD3D@"}
+{"/rva":2605536,"/size":0,"/vaddr":6445056480,"@id":"??_C@_0BB@EIEKBKKA@NtGdiDdUnlockD3D@"}
 {"/rva":3175256,"/size":0,"/vaddr":6445626200,"@id":"??_C@_0BB@FCGEEBBI@RtlStringCchCatW@"}
 {"/rva":2777456,"/size":0,"/vaddr":6445228400,"@id":"??_C@_0BB@NBOIJPJ@CDPSetServicePid@"}
 {"/rva":2615784,"/size":0,"/vaddr":6445066728,"@id":"??_C@_0BB@OCMIJAGO@TermsrvDeleteKey@"}
@@ -42,7 +42,7 @@
 {"/rva":3070128,"/size":0,"/vaddr":6445521072,"@id":"??_C@_0BG@PNBEMJJE@ToplSTHeapCostReduced@"}
 {"/rva":3054824,"/size":0,"/vaddr":6445505768,"@id":"??_C@_0BG@POHJHJHJ@GetRawInputDeviceList@"}
 {"/rva":3138152,"/size":0,"/vaddr":6445589096,"@id":"??_C@_0BH@CPBJNJMP@CredMarshalCredentialW@"}
-{"/rva":2604464,"/size":0,"/vaddr":6445055408,"@id":"??_C@_0BH@DAEAOOAH@NtGdiDdCreateSurfaceEx@"}
+{"/rva":2604528,"/size":0,"/vaddr":6445055472,"@id":"??_C@_0BH@DAEAOOAH@NtGdiDdCreateSurfaceEx@"}
 {"/rva":2528656,"/size":0,"/vaddr":6444979600,"@id":"??_C@_0BH@DMMLCMAM@D3DKMTOfferAllocations@"}
 {"/rva":3013200,"/size":0,"/vaddr":6445464144,"@id":"??_C@_0BH@JAHGFAMO@SetupSetThreadLogToken@"}
 {"/rva":3125768,"/size":0,"/vaddr":6445576712,"@id":"??_C@_0BH@KBLLDNEA@RemoveDeveloperLicense@"}

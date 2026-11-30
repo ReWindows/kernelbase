@@ -19,7 +19,7 @@
 {"/rva":2665016,"/size":0,"/vaddr":6445115960,"@id":"??_C@_0BC@PJFOONJI@XblaGetXblSandbox@"}
 {"/rva":2507576,"/size":0,"/vaddr":6444958520,"@id":"??_C@_0BD@DCAAAEMM@CleanupTlsOleState@"}
 {"/rva":3114760,"/size":0,"/vaddr":6445565704,"@id":"??_C@_0BD@EHDOLIIJ@WlanWfdGetPeerInfo@"}
-{"/rva":2598680,"/size":0,"/vaddr":6445049624,"@id":"??_C@_0BD@GPALOOGM@EngDeleteSemaphore@"}
+{"/rva":2598744,"/size":0,"/vaddr":6445049688,"@id":"??_C@_0BD@GPALOOGM@EngDeleteSemaphore@"}
 {"/rva":2549504,"/size":0,"/vaddr":6445000448,"@id":"??_C@_0BD@HBNFOGFL@GetFindDataForPath@"}
 {"/rva":2969160,"/size":0,"/vaddr":6445420104,"@id":"??_C@_0BD@NLKBDPEE@HasAppWithContract@"}
 {"/rva":2639840,"/size":0,"/vaddr":6445090784,"@id":"??_C@_0BD@PNKGLNJA@EdpPlatform_ShowUI@"}
@@ -38,13 +38,13 @@
 {"/rva":3135368,"/size":0,"/vaddr":6445586312,"@id":"??_C@_0BG@IOJLJHLJ@LookupPrivilegeValueA@"}
 {"/rva":3049816,"/size":0,"/vaddr":6445500760,"@id":"??_C@_0BG@NKHMJBOG@SetSystemContentRects@"}
 {"/rva":2525400,"/size":0,"/vaddr":6444976344,"@id":"??_C@_0BH@LJJANFAH@WindowsTrimStringStart@"}
-{"/rva":2591144,"/size":0,"/vaddr":6445042088,"@id":"??_C@_0BH@MGOICKAA@NtGdiEngTransparentBlt@"}
+{"/rva":2591208,"/size":0,"/vaddr":6445042152,"@id":"??_C@_0BH@MGOICKAA@NtGdiEngTransparentBlt@"}
 {"/rva":2957392,"/size":0,"/vaddr":6445408336,"@id":"??_C@_0BH@MKCCMLJB@OneXStopAuthentication@"}
 {"/rva":2541344,"/size":0,"/vaddr":6444992288,"@id":"??_C@_0BI@KMFHHBON@AllocateLocallyUniqueId@"}
 {"/rva":3123224,"/size":0,"/vaddr":6445574168,"@id":"??_C@_0BI@NDFOGPPL@WmiQueryGuidInformation@"}
 {"/rva":2798808,"/size":0,"/vaddr":6445249752,"@id":"??_C@_0BI@PFFJLCNF@CertGetEnhancedKeyUsage@"}
 {"/rva":2786816,"/size":0,"/vaddr":6445237760,"@id":"??_C@_0BJ@CDGEPAOI@InprocServer32FromString@"}
-{"/rva":2591592,"/size":0,"/vaddr":6445042536,"@id":"??_C@_0BJ@KCJCEEIG@NtGdiFONTOBJ_pxoGetXform@"}
+{"/rva":2591656,"/size":0,"/vaddr":6445042600,"@id":"??_C@_0BJ@KCJCEEIG@NtGdiFONTOBJ_pxoGetXform@"}
 {"/rva":3085888,"/size":0,"/vaddr":6445536832,"@id":"??_C@_0BJ@MPIHALEH@CreateAndSetCoreAppModel@"}
 {"/rva":2813632,"/size":0,"/vaddr":6445264576,"@id":"??_C@_0BK@EABPHBKH@TelIsProcessorModeAllowed@"}
 {"/rva":3029464,"/size":0,"/vaddr":6445480408,"@id":"??_C@_0BK@EMIAJEI@SspiGetComputerNameForSPN@"}
@@ -97,7 +97,7 @@
 {"/rva":2845400,"/size":0,"/vaddr":6445296344,"@id":"??_C@_0O@KACMPEHO@JetGetVersion@"}
 {"/rva":2864296,"/size":0,"/vaddr":6445315240,"@id":"??_C@_0O@PLDFDMPK@WfpRIOSuspend@"}
 {"/rva":2921216,"/size":0,"/vaddr":6445372160,"@id":"??_C@_0O@PPKHJDGJ@acmStreamOpen@"}
-{"/rva":2597264,"/size":0,"/vaddr":6445048208,"@id":"??_C@_0P@BDNLGLLC@StrokePathImpl@"}
+{"/rva":2597328,"/size":0,"/vaddr":6445048272,"@id":"??_C@_0P@BDNLGLLC@StrokePathImpl@"}
 {"/rva":2927960,"/size":0,"/vaddr":6445378904,"@id":"??_C@_0P@LKIDLLMF@MsiLoadStringW@"}
 {"/rva":3058048,"/size":0,"/vaddr":6445508992,"@id":"??_C@_0P@MDGPCBG@DefWindowProcA@"}
 {"/rva":2636576,"/size":0,"/vaddr":6445087520,"@id":"??_C@_0P@MLGIAGPN@GetUiaEndpoint@"}

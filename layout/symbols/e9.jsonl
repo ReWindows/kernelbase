@@ -23,7 +23,7 @@
 {"/rva":3140904,"/size":0,"/vaddr":6445591848,"@id":"??_C@_0BF@FBHCGDHE@PowerReadDescription@"}
 {"/rva":2842016,"/size":0,"/vaddr":6445292960,"@id":"??_C@_0BF@FHMHOMNO@EfsUtilGetCurrentKey@"}
 {"/rva":3095440,"/size":0,"/vaddr":6445546384,"@id":"??_C@_0BF@GKMHKOJG@DeleteUrlCacheEntryA@"}
-{"/rva":2605824,"/size":0,"/vaddr":6445056768,"@id":"??_C@_0BF@IEDJMIBP@NtGdiDvpColorControl@"}
+{"/rva":2605888,"/size":0,"/vaddr":6445056832,"@id":"??_C@_0BF@IEDJMIBP@NtGdiDvpColorControl@"}
 {"/rva":2961496,"/size":0,"/vaddr":6445412440,"@id":"??_C@_0BG@FDMFFB@PeerGraphGetEventData@"}
 {"/rva":2513072,"/size":0,"/vaddr":6444964016,"@id":"??_C@_0BG@OEMDOHFG@DosDateTimeToFileTime@"}
 {"/rva":2789400,"/size":0,"/vaddr":6445240344,"@id":"??_C@_0BG@PECGKNKO@ClusterRegDeleteValue@"}

@@ -16,7 +16,7 @@
 {"/rva":2844944,"/size":0,"/vaddr":6445295888,"@id":"??_C@_0BC@FGNOHACK@JetOSSnapshotThaw@"}
 {"/rva":3099696,"/size":0,"/vaddr":6445550640,"@id":"??_C@_0BC@JCIDDHNO@GetPrinterDataExW@"}
 {"/rva":3053936,"/size":0,"/vaddr":6445504880,"@id":"??_C@_0BC@ONPMJIEJ@GetWindowLongPtrA@"}
-{"/rva":2597608,"/size":0,"/vaddr":6445048552,"@id":"??_C@_0BD@CJIBOPOA@AddFontResourceExW@"}
+{"/rva":2597672,"/size":0,"/vaddr":6445048616,"@id":"??_C@_0BD@CJIBOPOA@AddFontResourceExW@"}
 {"/rva":3081640,"/size":0,"/vaddr":6445532584,"@id":"??_C@_0BD@EDEEOOMI@WerpGetReportFlags@"}
 {"/rva":2520872,"/size":0,"/vaddr":6444971816,"@id":"??_C@_0BD@JJHHJGGG@PathIsLFNFileSpecA@"}
 {"/rva":2740328,"/size":0,"/vaddr":6445191272,"@id":"??_C@_0BD@LPOEGMNN@coreglobconfig?4dll@"}
@@ -49,7 +49,7 @@
 {"/rva":2793376,"/size":0,"/vaddr":6445244320,"@id":"??_C@_0BK@DLEJNCK@SyncLanguageDataFromCloud@"}
 {"/rva":3104784,"/size":0,"/vaddr":6445555728,"@id":"??_C@_0BK@FGCBKDKH@sqlite3_hard_heap_limit64@"}
 {"/rva":2994672,"/size":0,"/vaddr":6445445616,"@id":"??_C@_0BK@GIBGALAK@SamrQueryInformationUser2@"}
-{"/rva":2602432,"/size":0,"/vaddr":6445053376,"@id":"??_C@_0BK@IJCFEKKO@NtGdiAddFontMemResourceEx@"}
+{"/rva":2602496,"/size":0,"/vaddr":6445053440,"@id":"??_C@_0BK@IJCFEKKO@NtGdiAddFontMemResourceEx@"}
 {"/rva":2579792,"/size":0,"/vaddr":6445030736,"@id":"??_C@_0BK@PGOEPACK@CpmcGetContainerIdForUser@"}
 {"/rva":3058336,"/size":0,"/vaddr":6445509280,"@id":"??_C@_0BL@BBFHHOHB@CreateDialogIndirectParamA@"}
 {"/rva":2607472,"/size":0,"/vaddr":6445058416,"@id":"??_C@_0BL@CCOLJGPF@WGIGetCurrentInputLanguage@"}

@@ -12,7 +12,7 @@
 {"/rva":2779096,"/size":0,"/vaddr":6445230040,"@id":"??_C@_0BC@GFPDILEJ@CDPCreateResource@"}
 {"/rva":2646352,"/size":0,"/vaddr":6445097296,"@id":"??_C@_0BC@GNNMLEBC@UninstallFeatures@"}
 {"/rva":2948768,"/size":0,"/vaddr":6445399712,"@id":"??_C@_0BC@IEKPODEG@OleGetAutoConvert@"}
-{"/rva":2597240,"/size":0,"/vaddr":6445048184,"@id":"??_C@_0BC@KIIFBBB@StrokeAndFillPath@"}
+{"/rva":2597304,"/size":0,"/vaddr":6445048248,"@id":"??_C@_0BC@KIIFBBB@StrokeAndFillPath@"}
 {"/rva":3176616,"/size":0,"/vaddr":6445627560,"@id":"??_C@_0BC@OIAJGHHO@RegGetValueW1?5?$CFws@"}
 {"/rva":2953120,"/size":0,"/vaddr":6445404064,"@id":"??_C@_0BD@CNLEPMMB@CreateClassMoniker@"}
 {"/rva":2820048,"/size":0,"/vaddr":6445270992,"@id":"??_C@_0BD@ENPJLOPE@Reg_ReadUpdateInfo@"}
@@ -44,7 +44,7 @@
 {"/rva":3071368,"/size":0,"/vaddr":6445522312,"@id":"??_C@_0BJ@IONBBMJD@WcCreateSandboxStubFiles@"}
 {"/rva":3030528,"/size":0,"/vaddr":6445481472,"@id":"??_C@_0BK@DGINEIHG@AccountsMgmtAdviseAccount@"}
 {"/rva":2969984,"/size":0,"/vaddr":6445420928,"@id":"??_C@_0BK@GGLEALLP@VariantToUInt32ArrayAlloc@"}
-{"/rva":2596512,"/size":0,"/vaddr":6445047456,"@id":"??_C@_0BK@HELPEILH@ScriptPositionSingleGlyph@"}
+{"/rva":2596576,"/size":0,"/vaddr":6445047520,"@id":"??_C@_0BK@HELPEILH@ScriptPositionSingleGlyph@"}
 {"/rva":2860032,"/size":0,"/vaddr":6445310976,"@id":"??_C@_0BK@JMFBBMIA@FwChangeSourceSignalStart@"}
 {"/rva":2924400,"/size":0,"/vaddr":6445375344,"@id":"??_C@_0BL@FGACBJGK@ASN1BERDecObjectIdentifier@"}
 {"/rva":3139832,"/size":0,"/vaddr":6445590776,"@id":"??_C@_0BL@IKAGIIKI@AuditLookupSubCategoryName@"}
@@ -61,7 +61,7 @@
 {"/rva":2636648,"/size":0,"/vaddr":6445087592,"@id":"??_C@_0CB@LJOBOMAK@TransformPointsFromDesktopVisua@"}
 {"/rva":2585464,"/size":0,"/vaddr":6445036408,"@id":"??_C@_0CB@MJONGPKK@EnsureDesktopAppXPackageShutdow@"}
 {"/rva":2748976,"/size":0,"/vaddr":6445199920,"@id":"??_C@_0CC@KEBMOPIH@api?9ms?9win?9gaming?9tcui?9l1?91?90?4d@"}
-{"/rva":2592840,"/size":0,"/vaddr":6445043784,"@id":"??_C@_0CD@GNCLNAIE@NtGdiGetPhysicalMonitorDescript@"}
+{"/rva":2592904,"/size":0,"/vaddr":6445043848,"@id":"??_C@_0CD@GNCLNAIE@NtGdiGetPhysicalMonitorDescript@"}
 {"/rva":2650728,"/size":0,"/vaddr":6445101672,"@id":"??_C@_0CE@BIPBDJKN@SHELL32_CMountPoint_DoAutorunPr@"}
 {"/rva":2755736,"/size":0,"/vaddr":6445206680,"@id":"??_C@_0CE@BOHAHEBF@api?9ms?9win?9core?9biplmapi?9l1?91?95@"}
 {"/rva":2717944,"/size":0,"/vaddr":6445168888,"@id":"??_C@_0CF@NMDEABHO@ext?9ms?9win?9ntuser?9private?9l1?93?9@"}
@@ -81,7 +81,7 @@
 {"/rva":3045136,"/size":0,"/vaddr":6445496080,"@id":"??_C@_0N@BDBMJOFP@CommitUpdate@"}
 {"/rva":2991160,"/size":0,"/vaddr":6445442104,"@id":"??_C@_0N@CKPKJCPG@TracePrintfA@"}
 {"/rva":2844296,"/size":0,"/vaddr":6445295240,"@id":"??_C@_0N@KAHLMCOH@JetRestore2A@"}
-{"/rva":2595872,"/size":0,"/vaddr":6445046816,"@id":"??_C@_0N@KEKODAAL@PolyDrawImpl@"}
+{"/rva":2595936,"/size":0,"/vaddr":6445046880,"@id":"??_C@_0N@KEKODAAL@PolyDrawImpl@"}
 {"/rva":2504368,"/size":0,"/vaddr":6444955312,"@id":"??_C@_0N@MJFIHEB@BiFreeMemory@"}
 {"/rva":3022712,"/size":0,"/vaddr":6445473656,"@id":"??_C@_0N@NACAHDNJ@SHDeleteKeyA@"}
 {"/rva":2903080,"/size":0,"/vaddr":6445354024,"@id":"??_C@_0O@GNEONFFN@IsDPLInEffect@"}

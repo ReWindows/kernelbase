@@ -5,7 +5,7 @@
 {"/rva":2861368,"/size":0,"/vaddr":6445312312,"@id":"??_C@_09JLOLJBAO@FwSidCopy@"}
 {"/rva":2521952,"/size":0,"/vaddr":6444972896,"@id":"??_C@_09NFECFPIK@StrCmpNCA@"}
 {"/rva":2789696,"/size":0,"/vaddr":6445240640,"@id":"??_C@_0BA@BDALKOF@ClusterOpenEnum@"}
-{"/rva":2600048,"/size":0,"/vaddr":6445050992,"@id":"??_C@_0BB@FAMOEOEN@GdiGetBatchLimit@"}
+{"/rva":2600112,"/size":0,"/vaddr":6445051056,"@id":"??_C@_0BB@FAMOEOEN@GdiGetBatchLimit@"}
 {"/rva":2922888,"/size":0,"/vaddr":6445373832,"@id":"??_C@_0BB@OFOGIBPM@ASN1DEREncEndBlk@"}
 {"/rva":2938768,"/size":0,"/vaddr":6445389712,"@id":"??_C@_0BC@FDNMGFPE@UpdateDSPerfStats@"}
 {"/rva":2943336,"/size":0,"/vaddr":6445394280,"@id":"??_C@_0BC@IANHEELC@DsReplicaGetInfoW@"}
@@ -41,10 +41,10 @@
 {"/rva":2570696,"/size":0,"/vaddr":6445021640,"@id":"??_C@_0BJ@DNPIMBMA@BluetoothFindNextClassId@"}
 {"/rva":2972672,"/size":0,"/vaddr":6445423616,"@id":"??_C@_0BJ@MOCPLKCB@PropVariantGetStringElem@"}
 {"/rva":2565208,"/size":0,"/vaddr":6445016152,"@id":"??_C@_0BJ@NGJFIANO@IsPbmSoundLevelSupported@"}
-{"/rva":2603016,"/size":0,"/vaddr":6445053960,"@id":"??_C@_0BK@BLMFIFCN@NtGdiClearBrushAttributes@"}
+{"/rva":2603080,"/size":0,"/vaddr":6445054024,"@id":"??_C@_0BK@BLMFIFCN@NtGdiClearBrushAttributes@"}
 {"/rva":2917944,"/size":0,"/vaddr":6445368888,"@id":"??_C@_0BK@CPDMFADK@MprConfigInterfaceGetInfo@"}
 {"/rva":2923576,"/size":0,"/vaddr":6445374520,"@id":"??_C@_0BK@DFKKALDM@ASN1BEREncMultibyteString@"}
-{"/rva":2605992,"/size":0,"/vaddr":6445056936,"@id":"??_C@_0BK@FGHGLABD@NtGdiDvpGetVideoPortField@"}
+{"/rva":2606056,"/size":0,"/vaddr":6445057000,"@id":"??_C@_0BK@FGHGLABD@NtGdiDvpGetVideoPortField@"}
 {"/rva":3116672,"/size":0,"/vaddr":6445567616,"@id":"??_C@_0BK@LCMBOJAE@WlanNotifyVsIeProviderInt@"}
 {"/rva":2983672,"/size":0,"/vaddr":6445434616,"@id":"??_C@_0BK@OGJIEODO@HamDisconnectForFullTrust@"}
 {"/rva":2830272,"/size":0,"/vaddr":6445281216,"@id":"??_C@_0BK@PNPFLMMN@DriverPackageEnumRegKeysW@"}

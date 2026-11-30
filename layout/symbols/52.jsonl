@@ -11,7 +11,7 @@
 {"/rva":2546320,"/size":0,"/vaddr":6444997264,"@id":"??_C@_0BB@JJAPCCAB@ShellMessageBoxW@"}
 {"/rva":2576120,"/size":0,"/vaddr":6445027064,"@id":"??_C@_0BB@NGDMOBJ@EvictClusterNode@"}
 {"/rva":2854048,"/size":0,"/vaddr":6445304992,"@id":"??_C@_0BB@OMFFCLDG@FilterGetMessage@"}
-{"/rva":2600744,"/size":0,"/vaddr":6445051688,"@id":"??_C@_0BC@CPLCIHEA@GdiValidateHandle@"}
+{"/rva":2600808,"/size":0,"/vaddr":6445051752,"@id":"??_C@_0BC@CPLCIHEA@GdiValidateHandle@"}
 {"/rva":2837912,"/size":0,"/vaddr":6445288856,"@id":"??_C@_0BC@GFKGFICN@DxcCreateInstance@"}
 {"/rva":2629704,"/size":0,"/vaddr":6445080648,"@id":"??_C@_0BD@CMALGFLG@MonikerLoadTypeLib@"}
 {"/rva":3043736,"/size":0,"/vaddr":6445494680,"@id":"??_C@_0BD@DCJPAIEM@PdcPortSendMessage@"}
@@ -34,7 +34,7 @@
 {"/rva":2516864,"/size":0,"/vaddr":6444967808,"@id":"??_C@_0BI@DAHONJGJ@PcwReadNotificationData@"}
 {"/rva":2914840,"/size":0,"/vaddr":6445365784,"@id":"??_C@_0BI@LANMHDPN@NdisQueryPhysicalMedium@"}
 {"/rva":2895880,"/size":0,"/vaddr":6445346824,"@id":"??_C@_0BI@MMJIGNHL@KerbKdcReplyContainsTgt@"}
-{"/rva":2598192,"/size":0,"/vaddr":6445049136,"@id":"??_C@_0BI@NFGBMCOP@CreateFontIndirectWImpl@"}
+{"/rva":2598256,"/size":0,"/vaddr":6445049200,"@id":"??_C@_0BI@NFGBMCOP@CreateFontIndirectWImpl@"}
 {"/rva":3089792,"/size":0,"/vaddr":6445540736,"@id":"??_C@_0BJ@OGNPAPMI@UnlockUrlCacheEntryFileA@"}
 {"/rva":3072288,"/size":0,"/vaddr":6445523232,"@id":"??_C@_0BK@NBCJHGCH@WcmDeleteProxyInformation@"}
 {"/rva":3001008,"/size":0,"/vaddr":6445451952,"@id":"??_C@_0BK@PCBAMOOA@SamIUpdateLogonStatistics@"}

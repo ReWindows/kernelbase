@@ -19,10 +19,10 @@
 {"/rva":2952072,"/size":0,"/vaddr":6445403016,"@id":"??_C@_0BD@MOOFHELB@HGLOBAL_UserFree64@"}
 {"/rva":2627200,"/size":0,"/vaddr":6445078144,"@id":"??_C@_0BE@EDMKDJCH@RIMRegisterForInput@"}
 {"/rva":2927912,"/size":0,"/vaddr":6445378856,"@id":"??_C@_0BE@ENBIGIHI@MsiLocateComponentW@"}
-{"/rva":2604416,"/size":0,"/vaddr":6445055360,"@id":"??_C@_0BE@KICHCCE@NtGdiDdCreateMoComp@"}
+{"/rva":2604480,"/size":0,"/vaddr":6445055424,"@id":"??_C@_0BE@KICHCCE@NtGdiDdCreateMoComp@"}
 {"/rva":2504600,"/size":0,"/vaddr":6444955544,"@id":"??_C@_0BF@GCBAJPJA@BiSignalTriggerEvent@"}
 {"/rva":2538368,"/size":0,"/vaddr":6444989312,"@id":"??_C@_0BF@HJHDICCD@PerfQueryCounterData@"}
-{"/rva":2596328,"/size":0,"/vaddr":6445047272,"@id":"??_C@_0BF@KCLNOLMO@ScriptCacheGetHeight@"}
+{"/rva":2596392,"/size":0,"/vaddr":6445047336,"@id":"??_C@_0BF@KCLNOLMO@ScriptCacheGetHeight@"}
 {"/rva":3105192,"/size":0,"/vaddr":6445556136,"@id":"??_C@_0BF@PCFPNAD@sqlite3_expanded_sql@"}
 {"/rva":3028120,"/size":0,"/vaddr":6445479064,"@id":"??_C@_0BG@BKKOEPDP@SqmAddToStreamDWord64@"}
 {"/rva":2872544,"/size":0,"/vaddr":6445323488,"@id":"??_C@_0BG@COMIOMEK@CreateRectRgnIndirect@"}

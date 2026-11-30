@@ -10,7 +10,7 @@
 {"/rva":3132072,"/size":0,"/vaddr":6445583016,"@id":"??_C@_0BB@OAMPIGBG@SetFileSecurityW@"}
 {"/rva":2576968,"/size":0,"/vaddr":6445027912,"@id":"??_C@_0BB@OECKMENO@GetClusterNotify@"}
 {"/rva":3084984,"/size":0,"/vaddr":6445535928,"@id":"??_C@_0BC@MCMBDOBH@WinBioGetProperty@"}
-{"/rva":2597416,"/size":0,"/vaddr":6445048360,"@id":"??_C@_0BC@OLAHKGIE@XLATEOBJ_piVector@"}
+{"/rva":2597480,"/size":0,"/vaddr":6445048424,"@id":"??_C@_0BC@OLAHKGIE@XLATEOBJ_piVector@"}
 {"/rva":2781552,"/size":0,"/vaddr":6445232496,"@id":"??_C@_0BD@FGJHDADL@CAGetCACertificate@"}
 {"/rva":2889496,"/size":0,"/vaddr":6445340440,"@id":"??_C@_0BD@FNIHNJLB@SetIpForwardEntry2@"}
 {"/rva":3024904,"/size":0,"/vaddr":6445475848,"@id":"??_C@_0BD@KEKGKFBE@SLUninstallPackage@"}

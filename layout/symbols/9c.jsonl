@@ -39,7 +39,7 @@
 {"/rva":2505976,"/size":0,"/vaddr":6444956920,"@id":"??_C@_0BG@KGDPLLOE@BiPtCreateEventForApp@"}
 {"/rva":3052976,"/size":0,"/vaddr":6445503920,"@id":"??_C@_0BG@MJCFBJP@IsThreadTSFEventAware@"}
 {"/rva":2990376,"/size":0,"/vaddr":6445441320,"@id":"??_C@_0BG@MKBGGFJM@IUnknown_AddRef_Proxy@"}
-{"/rva":2599464,"/size":0,"/vaddr":6445050408,"@id":"??_C@_0BG@NDNBCIHJ@GdiConvertEnhMetaFile@"}
+{"/rva":2599528,"/size":0,"/vaddr":6445050472,"@id":"??_C@_0BG@NDNBCIHJ@GdiConvertEnhMetaFile@"}
 {"/rva":3046400,"/size":0,"/vaddr":6445497344,"@id":"??_C@_0BG@PHKAFMDC@QueryClsidAssociation@"}
 {"/rva":2644952,"/size":0,"/vaddr":6445095896,"@id":"??_C@_0BH@IEOGKANL@SensorSetReportLatency@"}
 {"/rva":2503928,"/size":0,"/vaddr":6444954872,"@id":"??_C@_0BH@JDADBKDC@BiActivateInBackground@"}
@@ -48,7 +48,7 @@
 {"/rva":3127656,"/size":0,"/vaddr":6445578600,"@id":"??_C@_0BI@CDFGDODJ@WTSSetListenerSecurityW@"}
 {"/rva":2874712,"/size":0,"/vaddr":6445325656,"@id":"??_C@_0BI@EBJGPNFK@GdipLoadImageFromStream@"}
 {"/rva":2536312,"/size":0,"/vaddr":6444987256,"@id":"??_C@_0BI@OELOIFEP@midiOutCacheDrumPatches@"}
-{"/rva":2606096,"/size":0,"/vaddr":6445057040,"@id":"??_C@_0BJ@BIIMNJHN@NtGdiDvpGetVideoPortLine@"}
+{"/rva":2606160,"/size":0,"/vaddr":6445057104,"@id":"??_C@_0BJ@BIIMNJHN@NtGdiDvpGetVideoPortLine@"}
 {"/rva":2919544,"/size":0,"/vaddr":6445370488,"@id":"??_C@_0BJ@FOCFEMKC@MprAdminInterfaceSetInfo@"}
 {"/rva":2972608,"/size":0,"/vaddr":6445423552,"@id":"??_C@_0BJ@IJMPNEG@PropVariantGetUInt32Elem@"}
 {"/rva":3028784,"/size":0,"/vaddr":6445479728,"@id":"??_C@_0BJ@JONENCDM@SruRegisterRealTimeStats@"}
@@ -145,7 +145,6 @@
 {"/rva":646016,"/size":16,"/vaddr":6443096960,"@id":"MFCreateMediaSession"}
 {"/rva":656752,"/size":16,"/vaddr":6443107696,"@id":"NduUnregisterByteCountLimit"}
 {"/procedure_size":7,"/rva":672688,"/size":7,"/vaddr":6443123632,"@id":"NetGroupEnum"}
-{"/rva":1416672,"/size":48,"/vaddr":6443867616,"@id":"NgcGetLogonDecryptionKeyName"}
 {"/rva":1483184,"/size":16,"/vaddr":6443934128,"@id":"OmaDmWaitForAllSessionsCompletion"}
 {"/procedure_size":7,"/rva":1483360,"/size":7,"/vaddr":6443934304,"@id":"OneSettingsGetResponseWideStringProperty"}
 {"/rva":665520,"/size":16,"/vaddr":6443116464,"@id":"PdhGetRawCounterArrayA"}

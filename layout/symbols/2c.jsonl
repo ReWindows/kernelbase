@@ -89,7 +89,7 @@
 {"/rva":3061960,"/size":0,"/vaddr":6445512904,"@id":"??_C@_0N@BIIFHAHE@StreamCopyTo@"}
 {"/rva":3134728,"/size":0,"/vaddr":6445585672,"@id":"??_C@_0O@DNOKPFDH@NpGetUserName@"}
 {"/rva":3121056,"/size":0,"/vaddr":6445572000,"@id":"??_C@_0O@GAJAMMAB@WFDGetOOBBlob@"}
-{"/rva":2602224,"/size":0,"/vaddr":6445053168,"@id":"??_C@_0O@JKKDFJKG@LpkPSMTextOut@"}
+{"/rva":2602288,"/size":0,"/vaddr":6445053232,"@id":"??_C@_0O@JKKDFJKG@LpkPSMTextOut@"}
 {"/rva":2739560,"/size":0,"/vaddr":6445190504,"@id":"??_C@_0O@PNKHOOFA@dhcpcsvc6?4dll@"}
 {"/rva":3046560,"/size":0,"/vaddr":6445497504,"@id":"??_C@_0P@MIEDAKPB@IsAsyncMoniker@"}
 {"/rva":2821576,"/size":0,"/vaddr":6445272520,"@id":"??_C@_0P@PHHKDHAC@Dns_FreeMsgBuf@"}

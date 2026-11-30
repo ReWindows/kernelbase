@@ -29,7 +29,7 @@
 {"/rva":2836912,"/size":0,"/vaddr":6445287856,"@id":"??_C@_0BG@JCPPOMHH@DwmSetDxFrameDuration@"}
 {"/rva":2829408,"/size":0,"/vaddr":6445280352,"@id":"??_C@_0BG@LONPCPNC@DriverStoreUnpublishW@"}
 {"/rva":3179368,"/size":0,"/vaddr":6445630312,"@id":"??_C@_0BH@DFBLIHJH@ValidateSettingNode?5?$CFu@"}
-{"/rva":2604328,"/size":0,"/vaddr":6445055272,"@id":"??_C@_0BH@KAFKIHBH@NtGdiDdCreateD3DBuffer@"}
+{"/rva":2604392,"/size":0,"/vaddr":6445055336,"@id":"??_C@_0BH@KAFKIHBH@NtGdiDdCreateD3DBuffer@"}
 {"/rva":2863048,"/size":0,"/vaddr":6445313992,"@id":"??_C@_0BH@MMFAEDEB@FwCreateLocalTempStore@"}
 {"/rva":2780688,"/size":0,"/vaddr":6445231632,"@id":"??_C@_0BH@PDLJOMHF@CDPCreateActivityAsset@"}
 {"/rva":2519200,"/size":0,"/vaddr":6444970144,"@id":"??_C@_0BH@PGMFGIO@PsmRegisterManagerType@"}
@@ -38,7 +38,7 @@
 {"/rva":2527424,"/size":0,"/vaddr":6444978368,"@id":"??_C@_0BI@KBFOJPNF@D3DKMTAcquireKeyedMutex@"}
 {"/rva":3089448,"/size":0,"/vaddr":6445540392,"@id":"??_C@_0BI@OIFMMGGL@UrlCacheGetContentPaths@"}
 {"/rva":3135744,"/size":0,"/vaddr":6445586688,"@id":"??_C@_0BI@PBMDOJKC@InitiateSystemShutdownA@"}
-{"/rva":2602896,"/size":0,"/vaddr":6445053840,"@id":"??_C@_0BI@PILHAMBE@NtGdiCLIPOBJ_ppoGetPath@"}
+{"/rva":2602960,"/size":0,"/vaddr":6445053904,"@id":"??_C@_0BI@PILHAMBE@NtGdiCLIPOBJ_ppoGetPath@"}
 {"/rva":3097944,"/size":0,"/vaddr":6445548888,"@id":"??_C@_0BI@POEAEBDN@winmmbaseFreeMMEHandles@"}
 {"/rva":2628192,"/size":0,"/vaddr":6445079136,"@id":"??_C@_0BJ@EJFKFPLM@SetWindowDisplayAffinity@"}
 {"/rva":2977128,"/size":0,"/vaddr":6445428072,"@id":"??_C@_0BJ@FEKDIPFC@GetProcessImageFileNameW@"}

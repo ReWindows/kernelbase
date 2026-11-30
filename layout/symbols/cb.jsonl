@@ -9,7 +9,7 @@
 {"/rva":2790976,"/size":0,"/vaddr":6445241920,"@id":"??_C@_0BA@NGBOODJB@ImageList_Write@"}
 {"/rva":2864160,"/size":0,"/vaddr":6445315104,"@id":"??_C@_0BA@OBODFCLO@CopyIcmpV4Rules@"}
 {"/rva":3071800,"/size":0,"/vaddr":6445522744,"@id":"??_C@_0BB@CEAKEPFB@WcmQueryProperty@"}
-{"/rva":2605256,"/size":0,"/vaddr":6445056200,"@id":"??_C@_0BB@JHJKJNEL@NtGdiDdReleaseDC@"}
+{"/rva":2605320,"/size":0,"/vaddr":6445056264,"@id":"??_C@_0BB@JHJKJNEL@NtGdiDdReleaseDC@"}
 {"/rva":2911032,"/size":0,"/vaddr":6445361976,"@id":"??_C@_0BC@DMEAFEEC@MFCreateMediaType@"}
 {"/rva":2833176,"/size":0,"/vaddr":6445284120,"@id":"??_C@_0BC@FDFPHPFJ@PurgeThemeHandles@"}
 {"/rva":2610960,"/size":0,"/vaddr":6445061904,"@id":"??_C@_0BC@LCEKFE@HcsGetOperationId@"}
@@ -47,7 +47,7 @@
 {"/rva":2924480,"/size":0,"/vaddr":6445375424,"@id":"??_C@_0BK@BPJPPIAK@ASN1BERDecMultibyteString@"}
 {"/rva":2556184,"/size":0,"/vaddr":6445007128,"@id":"??_C@_0BK@DHACCHCK@SRCache_AllocStringBuffer@"}
 {"/rva":3004072,"/size":0,"/vaddr":6445455016,"@id":"??_C@_0BK@JPEGCMGO@SetCredentialsAttributesA@"}
-{"/rva":2603712,"/size":0,"/vaddr":6445054656,"@id":"??_C@_0BK@NIKLOBFH@NtGdiCreateServerMetaFile@"}
+{"/rva":2603776,"/size":0,"/vaddr":6445054720,"@id":"??_C@_0BK@NIKLOBFH@NtGdiCreateServerMetaFile@"}
 {"/rva":2517352,"/size":0,"/vaddr":6444968296,"@id":"??_C@_0BK@OFJMJMM@GetPrivateProfileSectionW@"}
 {"/rva":2983952,"/size":0,"/vaddr":6445434896,"@id":"??_C@_0BL@CDBFNJKE@HamCreateExtendedExecution@"}
 {"/rva":2611072,"/size":0,"/vaddr":6445062016,"@id":"??_C@_0BL@HAEPHHLK@HcsGetProcessFromOperation@"}
@@ -80,7 +80,7 @@
 {"/rva":2737632,"/size":0,"/vaddr":6445188576,"@id":"??_C@_0DM@JIJNMHID@ext?9ms?9onecore?9appmodel?9statere@"}
 {"/rva":2734800,"/size":0,"/vaddr":6445185744,"@id":"??_C@_0DN@KOGCEIAP@ext?9ms?9win?9appmodel?9datasharing@"}
 {"/rva":2922360,"/size":0,"/vaddr":6445373304,"@id":"??_C@_0M@DFMBFJOA@ASN1_Encode@"}
-{"/rva":2592800,"/size":0,"/vaddr":6445043744,"@id":"??_C@_0N@GICDJIJL@NtGdiGetPath@"}
+{"/rva":2592864,"/size":0,"/vaddr":6445043808,"@id":"??_C@_0N@GICDJIJL@NtGdiGetPath@"}
 {"/rva":2820152,"/size":0,"/vaddr":6445271096,"@id":"??_C@_0N@KFMJFFOM@Query_Cancel@"}
 {"/rva":3048176,"/size":0,"/vaddr":6445499120,"@id":"??_C@_0N@NBLAALBE@WindowFromDC@"}
 {"/rva":2740536,"/size":0,"/vaddr":6445191480,"@id":"??_C@_0N@OGEBEC@comctl32?4dll@"}

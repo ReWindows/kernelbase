@@ -28,12 +28,12 @@
 {"/rva":2581864,"/size":0,"/vaddr":6445032808,"@id":"??_C@_0BF@JMFEBJGE@PsmHangNotification2@"}
 {"/rva":3062200,"/size":0,"/vaddr":6445513144,"@id":"??_C@_0BF@LPCHABCM@FormatPoomIdToString@"}
 {"/rva":3026800,"/size":0,"/vaddr":6445477744,"@id":"??_C@_0BF@OLLDFGDH@SpInfEnumInfSections@"}
-{"/rva":2605496,"/size":0,"/vaddr":6445056440,"@id":"??_C@_0BF@PLMDOPLI@NtGdiDdUpdateOverlay@"}
+{"/rva":2605560,"/size":0,"/vaddr":6445056504,"@id":"??_C@_0BF@PLMDOPLI@NtGdiDdUpdateOverlay@"}
 {"/rva":2923680,"/size":0,"/vaddr":6445374624,"@id":"??_C@_0BG@FGOJBAL@ASN1BEREncExplicitTag@"}
 {"/rva":2574808,"/size":0,"/vaddr":6445025752,"@id":"??_C@_0BG@HALNJJEP@ManageCI_IsInProgress@"}
-{"/rva":2605904,"/size":0,"/vaddr":6445056848,"@id":"??_C@_0BG@JALHCOAM@NtGdiDvpFlipVideoPort@"}
+{"/rva":2605968,"/size":0,"/vaddr":6445056912,"@id":"??_C@_0BG@JALHCOAM@NtGdiDvpFlipVideoPort@"}
 {"/rva":2658816,"/size":0,"/vaddr":6445109760,"@id":"??_C@_0BH@BLONINCL@MemUtilVAQueryCtxIssue@"}
-{"/rva":2601064,"/size":0,"/vaddr":6445052008,"@id":"??_C@_0BH@IGPNFGLK@GetCharacterPlacementW@"}
+{"/rva":2601128,"/size":0,"/vaddr":6445052072,"@id":"??_C@_0BH@IGPNFGLK@GetCharacterPlacementW@"}
 {"/rva":2984216,"/size":0,"/vaddr":6445435160,"@id":"??_C@_0BH@JAJIEJIE@HamConnectForServicing@"}
 {"/rva":3176800,"/size":0,"/vaddr":6445627744,"@id":"??_C@_0BI@CJONBILJ@CreateStateSubcontainer@"}
 {"/rva":2527848,"/size":0,"/vaddr":6444978792,"@id":"??_C@_0BI@DHMOMJCL@D3DKMTCreateKeyedMutex2@"}
@@ -78,9 +78,9 @@
 {"/rva":3180840,"/size":0,"/vaddr":6445631784,"@id":"??_C@_0DD@PJMAPGO@PackageIdFromFullName?$CIpackageFu@"}
 {"/rva":2966064,"/size":0,"/vaddr":6445417008,"@id":"??_C@_0DF@POMFGJJM@PolicyManager_GetExperiencePoli@"}
 {"/rva":2618080,"/size":0,"/vaddr":6445069024,"@id":"??_C@_0M@JJIGJDHA@AVIFileExit@"}
-{"/rva":2596712,"/size":0,"/vaddr":6445047656,"@id":"??_C@_0N@KPNNDCHA@SetAbortProc@"}
+{"/rva":2596776,"/size":0,"/vaddr":6445047720,"@id":"??_C@_0N@KPNNDCHA@SetAbortProc@"}
 {"/rva":2699536,"/size":0,"/vaddr":6445150480,"@id":"??_C@_0N@MFHJJPFA@ntlanman?4dll@"}
-{"/rva":2602560,"/size":0,"/vaddr":6445053504,"@id":"??_C@_0O@BFPPNJM@NtGdiAngleArc@"}
+{"/rva":2602624,"/size":0,"/vaddr":6445053568,"@id":"??_C@_0O@BFPPNJM@NtGdiAngleArc@"}
 {"/rva":2782040,"/size":0,"/vaddr":6445232984,"@id":"??_C@_0O@CCOCLEKN@CAAccessCheck@"}
 {"/rva":2867088,"/size":0,"/vaddr":6445318032,"@id":"??_C@_0O@EPGKECEE@FaxGetVersion@"}
 {"/rva":2888200,"/size":0,"/vaddr":6445339144,"@id":"??_C@_0O@IBBIJLBJ@ImmDisableIME@"}

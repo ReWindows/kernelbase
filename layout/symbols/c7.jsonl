@@ -5,7 +5,7 @@
 {"/rva":2870000,"/size":0,"/vaddr":6445320944,"@id":"??_C@_06GFKLCENA@SaveDC@"}
 {"/rva":3056016,"/size":0,"/vaddr":6445506960,"@id":"??_C@_0BA@BIPECIOF@GetDlgItemTextW@"}
 {"/rva":3071728,"/size":0,"/vaddr":6445522672,"@id":"??_C@_0BA@GHICDGFL@WcmSetParameter@"}
-{"/rva":2599160,"/size":0,"/vaddr":6445050104,"@id":"??_C@_0BA@IHFKECFG@ExtTextOutAImpl@"}
+{"/rva":2599224,"/size":0,"/vaddr":6445050168,"@id":"??_C@_0BA@IHFKECFG@ExtTextOutAImpl@"}
 {"/rva":2895808,"/size":0,"/vaddr":6445346752,"@id":"??_C@_0BA@JNGCPHDA@SIDKeyUnprotect@"}
 {"/rva":2511120,"/size":0,"/vaddr":6444962064,"@id":"??_C@_0BB@CNFPCBEM@CopyFileFromAppW@"}
 {"/rva":2893168,"/size":0,"/vaddr":6445344112,"@id":"??_C@_0BB@GHDNCHJI@DeleteIpNetEntry@"}
@@ -19,14 +19,14 @@
 {"/rva":2807792,"/size":0,"/vaddr":6445258736,"@id":"??_C@_0BC@MNIKNFKD@MiniDumpWriteDump@"}
 {"/rva":3078488,"/size":0,"/vaddr":6445529432,"@id":"??_C@_0BC@OEIBKPHC@WsGetMappedHeader@"}
 {"/rva":2974064,"/size":0,"/vaddr":6445425008,"@id":"??_C@_0BD@BDAKKDJB@PSGetPropertyValue@"}
-{"/rva":2604872,"/size":0,"/vaddr":6445055816,"@id":"??_C@_0BD@BFKJLHIH@NtGdiDdGetDxHandle@"}
+{"/rva":2604936,"/size":0,"/vaddr":6445055880,"@id":"??_C@_0BD@BFKJLHIH@NtGdiDdGetDxHandle@"}
 {"/rva":2906592,"/size":0,"/vaddr":6445357536,"@id":"??_C@_0BD@BNGAKEPC@ValidateWaveFormat@"}
-{"/rva":2598656,"/size":0,"/vaddr":6445049600,"@id":"??_C@_0BD@CDHOBDJK@EngCreateSemaphore@"}
+{"/rva":2598720,"/size":0,"/vaddr":6445049664,"@id":"??_C@_0BD@CDHOBDJK@EngCreateSemaphore@"}
 {"/rva":2978568,"/size":0,"/vaddr":6445429512,"@id":"??_C@_0BD@CDLKIIBO@RasGetErrorStringW@"}
 {"/rva":2781744,"/size":0,"/vaddr":6445232688,"@id":"??_C@_0BD@GPPHINKB@CAEnumNextCertType@"}
 {"/rva":2632424,"/size":0,"/vaddr":6445083368,"@id":"??_C@_0BD@KBPGHJON@GetPackagePassword@"}
 {"/rva":2760608,"/size":0,"/vaddr":6445211552,"@id":"??_C@_0BD@KFJOJHEJ@CM_MapCrToWin32Err@"}
-{"/rva":2591104,"/size":0,"/vaddr":6445042048,"@id":"??_C@_0BD@KKNCPAFN@NtGdiEngStrokePath@"}
+{"/rva":2591168,"/size":0,"/vaddr":6445042112,"@id":"??_C@_0BD@KKNCPAFN@NtGdiEngStrokePath@"}
 {"/rva":2531672,"/size":0,"/vaddr":6444982616,"@id":"??_C@_0BE@FBLJBPKC@D3DKMTOpenSwapChain@"}
 {"/rva":2803864,"/size":0,"/vaddr":6445254808,"@id":"??_C@_0BE@JIACKPCD@CryptSetProviderExA@"}
 {"/rva":2507000,"/size":0,"/vaddr":6444957944,"@id":"??_C@_0BE@NACHLKGA@CoGetDefaultContext@"}
@@ -85,10 +85,10 @@
 {"/rva":2720640,"/size":0,"/vaddr":6445171584,"@id":"??_C@_0CP@HFADAEBC@ext?9ms?9win?9networking?9ncsiuserp@"}
 {"/rva":2965624,"/size":0,"/vaddr":6445416568,"@id":"??_C@_0CP@JPKPFPAE@PolicyManager_GetPolicyStringGi@"}
 {"/rva":2672752,"/size":0,"/vaddr":6445123696,"@id":"??_C@_0DH@HBMCBMAF@mincore?2testinproduction?2includ@"}
-{"/rva":2598048,"/size":0,"/vaddr":6445048992,"@id":"??_C@_0M@GAJDCBMO@CreateDCExW@"}
+{"/rva":2598112,"/size":0,"/vaddr":6445049056,"@id":"??_C@_0M@GAJDCBMO@CreateDCExW@"}
 {"/rva":2740872,"/size":0,"/vaddr":6445191816,"@id":"??_C@_0N@PCLMMADM@capauthz?4dll@"}
 {"/rva":2857024,"/size":0,"/vaddr":6445307968,"@id":"??_C@_0N@PMLMFJK@FwUpdateHash@"}
-{"/rva":2599104,"/size":0,"/vaddr":6445050048,"@id":"??_C@_0O@FKGMILGL@ExtEscapeImpl@"}
+{"/rva":2599168,"/size":0,"/vaddr":6445050112,"@id":"??_C@_0O@FKGMILGL@ExtEscapeImpl@"}
 {"/rva":3099064,"/size":0,"/vaddr":6445550008,"@id":"??_C@_0O@HNKEDABL@SCardConnectA@"}
 {"/rva":2914384,"/size":0,"/vaddr":6445365328,"@id":"??_C@_0O@IELKNAIK@RaInitSidList@"}
 {"/rva":2989320,"/size":0,"/vaddr":6445440264,"@id":"??_C@_0P@ELNNJCED@NdrClientCall2@"}
@@ -115,7 +115,6 @@
 {"/rva":1517568,"/size":16,"/vaddr":6443968512,"@id":"?TpmFetchEkCertificate@@YAJIH@Z"}
 {"/rva":757888,"/size":0,"/vaddr":6443208832,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_DoesVolumeGroupApplyToEndpoint@@YAHPEBG0@Z"}
 {"/rva":757568,"/size":0,"/vaddr":6443208512,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_SetAudioConfig@@YAJAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@_N@Z"}
-{"/rva":3379760,"/size":0,"/vaddr":6445830704,"@id":"?g_arModuleInfo@WARBIRD@@3PAU_MODULE_INFO@1@A"}
 {"/procedure_size":29,"/rva":1472880,"/size":29,"/vaddr":6443923824,"@id":"ASN1BEREncChar16String"}
 {"/procedure_size":29,"/rva":1475280,"/size":29,"/vaddr":6443926224,"@id":"ASN1objectidentifier2_cmp"}
 {"/rva":2477120,"/size":0,"/vaddr":6444928064,"@id":"AccountDomainSids"}

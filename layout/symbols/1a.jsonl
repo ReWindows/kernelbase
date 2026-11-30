@@ -5,7 +5,7 @@
 {"/rva":3121480,"/size":0,"/vaddr":6445572424,"@id":"??_C@_0BA@LMHBBHBG@WFDCloseSession@"}
 {"/rva":2924168,"/size":0,"/vaddr":6445375112,"@id":"??_C@_0BA@NHLEIANL@ASN1BERDecSXVal@"}
 {"/rva":2832656,"/size":0,"/vaddr":6445283600,"@id":"??_C@_0BB@KCCKBBBG@DsRoleFreeMemory@"}
-{"/rva":2600368,"/size":0,"/vaddr":6445051312,"@id":"??_C@_0BC@GABBKELI@GdiLoadType1Fonts@"}
+{"/rva":2600432,"/size":0,"/vaddr":6445051376,"@id":"??_C@_0BC@GABBKELI@GdiLoadType1Fonts@"}
 {"/rva":2698184,"/size":0,"/vaddr":6445149128,"@id":"??_C@_0BC@HPOLHBLK@sedenctestapi?4dll@"}
 {"/rva":2805040,"/size":0,"/vaddr":6445255984,"@id":"??_C@_0BC@KOAJPJHE@CryptUIDlgCertMgr@"}
 {"/rva":2648992,"/size":0,"/vaddr":6445099936,"@id":"??_C@_0BC@MOKLIFAM@DPA_DeleteAllPtrs@"}
@@ -79,7 +79,7 @@
 {"/rva":2700712,"/size":0,"/vaddr":6445151656,"@id":"??_C@_0O@KJOMGLAE@mfnetcore?4dll@"}
 {"/rva":3018192,"/size":0,"/vaddr":6445469136,"@id":"??_C@_0P@BPAAMOJN@SHRegGetValueW@"}
 {"/rva":2994256,"/size":0,"/vaddr":6445445200,"@id":"??_C@_0P@ECHHLMMK@SamDeleteAlias@"}
-{"/rva":2595952,"/size":0,"/vaddr":6445046896,"@id":"??_C@_0P@FOOANKP@PolylineToImpl@"}
+{"/rva":2596016,"/size":0,"/vaddr":6445046960,"@id":"??_C@_0P@FOOANKP@PolylineToImpl@"}
 {"/rva":3064912,"/size":0,"/vaddr":6445515856,"@id":"??_C@_0P@GFDBACLM@GetThemeMetric@"}
 {"/rva":3095808,"/size":0,"/vaddr":6445546752,"@id":"??_C@_0P@GIDJGMPF@AppCacheLookup@"}
 {"/rva":3106024,"/size":0,"/vaddr":6445556968,"@id":"??_C@_0P@JNFJFPDB@sqlite3_config@"}

@@ -1,5 +1,5 @@
 {"/rva":2845280,"/size":0,"/vaddr":6445296224,"@id":"??_C@_07OJPCCEHD@JetInit@"}
-{"/rva":2600016,"/size":0,"/vaddr":6445050960,"@id":"??_C@_09BCDFCEOB@GdiEntry9@"}
+{"/rva":2600080,"/size":0,"/vaddr":6445051024,"@id":"??_C@_09BCDFCEOB@GdiEntry9@"}
 {"/rva":3139896,"/size":0,"/vaddr":6445590840,"@id":"??_C@_09ENBGMGPK@AuditFree@"}
 {"/rva":2947784,"/size":0,"/vaddr":6445398728,"@id":"??_C@_0BA@HEBEPDDD@StringFromGUID2@"}
 {"/rva":2870488,"/size":0,"/vaddr":6445321432,"@id":"??_C@_0BA@HHNPOPIO@GetTextMetricsW@"}
@@ -9,7 +9,7 @@
 {"/rva":2893240,"/size":0,"/vaddr":6445344184,"@id":"??_C@_0BA@OPJAMAHA@DeleteIPAddress@"}
 {"/rva":3084920,"/size":0,"/vaddr":6445535864,"@id":"??_C@_0BB@ONBKHHCF@WinBioImproveEnd@"}
 {"/rva":2933624,"/size":0,"/vaddr":6445384568,"@id":"??_C@_0BC@BDEFIECB@NdfCreateIncident@"}
-{"/rva":2596952,"/size":0,"/vaddr":6445047896,"@id":"??_C@_0BC@KCPPGAND@SetMiterLimitImpl@"}
+{"/rva":2597016,"/size":0,"/vaddr":6445047960,"@id":"??_C@_0BC@KCPPGAND@SetMiterLimitImpl@"}
 {"/rva":3010000,"/size":0,"/vaddr":6445460944,"@id":"??_C@_0BC@KNPKCMDN@RtlDuplicateLBlob@"}
 {"/rva":2625816,"/size":0,"/vaddr":6445076760,"@id":"??_C@_0BC@NHGPJPFD@GetTouchInputInfo@"}
 {"/rva":2943384,"/size":0,"/vaddr":6445394328,"@id":"??_C@_0BC@POAOGGHL@DsReplicaFreeInfo@"}
@@ -71,7 +71,7 @@
 {"/rva":2975864,"/size":0,"/vaddr":6445426808,"@id":"??_C@_0CA@JIMENLGL@InitPropVariantFromDoubleVector@"}
 {"/rva":2726320,"/size":0,"/vaddr":6445177264,"@id":"??_C@_0CA@KLALDEKO@ext?9ms?9win?9fs?9cscapi?9l1?91?91?4dll@"}
 {"/rva":2793832,"/size":0,"/vaddr":6445244776,"@id":"??_C@_0CA@MJODGGGB@CreateDispatcherQueueController@"}
-{"/rva":2605960,"/size":0,"/vaddr":6445056904,"@id":"??_C@_0CA@NDICNIIC@NtGdiDvpGetVideoPortConnectInfo@"}
+{"/rva":2606024,"/size":0,"/vaddr":6445056968,"@id":"??_C@_0CA@NDICNIIC@NtGdiDvpGetVideoPortConnectInfo@"}
 {"/rva":3176824,"/size":0,"/vaddr":6445627768,"@id":"??_C@_0CB@FOHHJKND@DuplicateStateContainerHandle?5?$CF@"}
 {"/rva":2839792,"/size":0,"/vaddr":6445290736,"@id":"??_C@_0CB@GFMKBIPA@EdpShouldShowEnterpriseIndicato@"}
 {"/rva":2909624,"/size":0,"/vaddr":6445360568,"@id":"??_C@_0CC@IDNEKAJF@MFDeserializeAttributesFromStre@"}

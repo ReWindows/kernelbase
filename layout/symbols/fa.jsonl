@@ -11,7 +11,7 @@
 {"/rva":2852272,"/size":0,"/vaddr":6445303216,"@id":"??_C@_0BB@PNPJPCNK@FwMergeAddresses@"}
 {"/rva":2956584,"/size":0,"/vaddr":6445407528,"@id":"??_C@_0BC@EGMPNKMN@OleUIAddVerbMenuW@"}
 {"/rva":2844640,"/size":0,"/vaddr":6445295584,"@id":"??_C@_0BC@NIMBJLHI@JetOpenTempTable3@"}
-{"/rva":2597776,"/size":0,"/vaddr":6445048720,"@id":"??_C@_0BD@HKPHNMOE@CheckColorsInGamut@"}
+{"/rva":2597840,"/size":0,"/vaddr":6445048784,"@id":"??_C@_0BD@HKPHNMOE@CheckColorsInGamut@"}
 {"/rva":2883424,"/size":0,"/vaddr":6445334368,"@id":"??_C@_0BD@MELFFCKN@uloc_toLanguageTag@"}
 {"/rva":3124160,"/size":0,"/vaddr":6445575104,"@id":"??_C@_0BD@PCKKPPNF@WSCGetProviderInfo@"}
 {"/rva":2837496,"/size":0,"/vaddr":6445288440,"@id":"??_C@_0BE@BHFGKLAI@DwmAttachMilContent@"}
@@ -26,7 +26,7 @@
 {"/rva":2896304,"/size":0,"/vaddr":6445347248,"@id":"??_C@_0BF@MPGMEDGE@KerbClientSharedInit@"}
 {"/rva":3132024,"/size":0,"/vaddr":6445582968,"@id":"??_C@_0BG@CILHLCDC@SetNamedSecurityInfoA@"}
 {"/rva":3096584,"/size":0,"/vaddr":6445547528,"@id":"??_C@_0BG@GEFBBCME@Bcp47GetLocalizedName@"}
-{"/rva":2591792,"/size":0,"/vaddr":6445042736,"@id":"??_C@_0BG@NNOGILGJ@NtGdiGetAndSetDCDword@"}
+{"/rva":2591856,"/size":0,"/vaddr":6445042800,"@id":"??_C@_0BG@NNOGILGJ@NtGdiGetAndSetDCDword@"}
 {"/rva":2830072,"/size":0,"/vaddr":6445281016,"@id":"??_C@_0BG@PMNMMPMD@DriverStoreConfigureW@"}
 {"/rva":2578328,"/size":0,"/vaddr":6445029272,"@id":"??_C@_0BH@BNNBBKJD@Coml2DllGetClassObject@"}
 {"/rva":3134800,"/size":0,"/vaddr":6445585744,"@id":"??_C@_0BH@DACDINCN@NotifyBootConfigStatus@"}

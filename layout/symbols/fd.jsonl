@@ -30,7 +30,7 @@
 {"/rva":3092016,"/size":0,"/vaddr":6445542960,"@id":"??_C@_0BF@EKEKKIEF@InternetGetCookieExW@"}
 {"/rva":2577520,"/size":0,"/vaddr":6445028464,"@id":"??_C@_0BF@ILMGKKBE@ResUtilGetDwordValue@"}
 {"/rva":2626304,"/size":0,"/vaddr":6445077248,"@id":"??_C@_0BG@FCBKAKPB@SwitchDesktopWithFade@"}
-{"/rva":2604848,"/size":0,"/vaddr":6445055792,"@id":"??_C@_0BG@FDEFEABB@NtGdiDdGetDriverState@"}
+{"/rva":2604912,"/size":0,"/vaddr":6445055856,"@id":"??_C@_0BG@FDEFEABB@NtGdiDdGetDriverState@"}
 {"/rva":2882040,"/size":0,"/vaddr":6445332984,"@id":"??_C@_0BG@MMLJIOEJ@HttpCancelHttpRequest@"}
 {"/rva":2516608,"/size":0,"/vaddr":6444967552,"@id":"??_C@_0BG@NOMFBMAI@OpenPrivateNamespaceA@"}
 {"/rva":2793624,"/size":0,"/vaddr":6445244568,"@id":"??_C@_0BG@OBFFMBEE@MsgStringCreateShared@"}

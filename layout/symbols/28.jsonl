@@ -16,13 +16,13 @@
 {"/rva":2881840,"/size":0,"/vaddr":6445332784,"@id":"??_C@_0BD@HHHEBGHD@HttpCreateUrlGroup@"}
 {"/rva":2833960,"/size":0,"/vaddr":6445284904,"@id":"??_C@_0BD@HJHKCLOM@ARGBColorFromEnumI@"}
 {"/rva":2923168,"/size":0,"/vaddr":6445374112,"@id":"??_C@_0BD@LMABFKPA@ASN1CEREncBeginBlk@"}
-{"/rva":2605280,"/size":0,"/vaddr":6445056224,"@id":"??_C@_0BE@BDFOCLAI@NtGdiDdRenderMoComp@"}
+{"/rva":2605344,"/size":0,"/vaddr":6445056288,"@id":"??_C@_0BE@BDFOCLAI@NtGdiDdRenderMoComp@"}
 {"/rva":3107464,"/size":0,"/vaddr":6445558408,"@id":"??_C@_0BE@IKGGMOLN@sqlite3_bind_blob64@"}
 {"/rva":2844488,"/size":0,"/vaddr":6445295432,"@id":"??_C@_0BE@KEMGPHLC@JetReadFileInstance@"}
 {"/rva":3065488,"/size":0,"/vaddr":6445516432,"@id":"??_C@_0BF@CFGBAOBD@EndBufferedAnimation@"}
 {"/rva":3101944,"/size":0,"/vaddr":6445552888,"@id":"??_C@_0BF@CNFKDBFA@sqlite3_value_double@"}
 {"/rva":3102400,"/size":0,"/vaddr":6445553344,"@id":"??_C@_0BF@DPOIHDNH@sqlite3_system_errno@"}
-{"/rva":2592512,"/size":0,"/vaddr":6445043456,"@id":"??_C@_0BF@FHELOODE@NtGdiGetGlyphOutline@"}
+{"/rva":2592576,"/size":0,"/vaddr":6445043520,"@id":"??_C@_0BF@FHELOODE@NtGdiGetGlyphOutline@"}
 {"/rva":2936224,"/size":0,"/vaddr":6445387168,"@id":"??_C@_0BF@ICDIDDAD@NetApiBufferAllocate@"}
 {"/rva":2876720,"/size":0,"/vaddr":6445327664,"@id":"??_C@_0BF@JJOEKCBI@GdipDrawCachedBitmap@"}
 {"/rva":3071744,"/size":0,"/vaddr":6445522688,"@id":"??_C@_0BF@MHNBGFAO@WcmRemoveRoutePolicy@"}
@@ -50,7 +50,7 @@
 {"/rva":2978824,"/size":0,"/vaddr":6445429768,"@id":"??_C@_0BN@DPPDIAGB@RasGetConnectionErrorStringW@"}
 {"/rva":2780416,"/size":0,"/vaddr":6445231360,"@id":"??_C@_0BN@ECHJCJNP@CDPCreateActivityStoreReader@"}
 {"/rva":3113360,"/size":0,"/vaddr":6445564304,"@id":"??_C@_0BN@EGMJFADO@WintrustLoadFunctionPointers@"}
-{"/rva":2606168,"/size":0,"/vaddr":6445057112,"@id":"??_C@_0BN@OMKBOON@NtGdiDvpGetVideoSignalStatus@"}
+{"/rva":2606232,"/size":0,"/vaddr":6445057176,"@id":"??_C@_0BN@OMKBOON@NtGdiDvpGetVideoSignalStatus@"}
 {"/rva":2558016,"/size":0,"/vaddr":6445008960,"@id":"??_C@_0BO@CBFFLLDJ@V2IpNatHlpCreateStaticMapping@"}
 {"/rva":3010400,"/size":0,"/vaddr":6445461344,"@id":"??_C@_0BO@FLFONHOM@RtlCreateUtf8UCSStringBuilder@"}
 {"/rva":2552208,"/size":0,"/vaddr":6445003152,"@id":"??_C@_0BP@ENIFBCDH@SHCreateTransientVFolderIDList@"}

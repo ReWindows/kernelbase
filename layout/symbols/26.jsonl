@@ -6,12 +6,12 @@
 {"/rva":2995104,"/size":0,"/vaddr":6445446048,"@id":"??_C@_0BC@NBBFFLBJ@SampWriteEventLog@"}
 {"/rva":2969512,"/size":0,"/vaddr":6445420456,"@id":"??_C@_0BC@NICHOPOG@vDocumentDefaults@"}
 {"/rva":2794992,"/size":0,"/vaddr":6445245936,"@id":"??_C@_0BD@BAPJJLGL@CredUIInitControls@"}
-{"/rva":2600832,"/size":0,"/vaddr":6445051776,"@id":"??_C@_0BD@BJMJEFNM@GetBrushAttributes@"}
+{"/rva":2600896,"/size":0,"/vaddr":6445051840,"@id":"??_C@_0BD@BJMJEFNM@GetBrushAttributes@"}
 {"/rva":2898336,"/size":0,"/vaddr":6445349280,"@id":"??_C@_0BD@NFLDNIPC@I_NetLogonSamLogon@"}
 {"/rva":2516912,"/size":0,"/vaddr":6444967856,"@id":"??_C@_0BD@PIAEPHEK@PcwRemoveQueryItem@"}
 {"/rva":2947184,"/size":0,"/vaddr":6445398128,"@id":"??_C@_0BE@DDLCCBGI@SamOfflineOpenAlias@"}
 {"/rva":2820720,"/size":0,"/vaddr":6445271664,"@id":"??_C@_0BE@FALLMINK@IpHelp_IsAddrOnLink@"}
-{"/rva":2595008,"/size":0,"/vaddr":6445045952,"@id":"??_C@_0BE@FNIHJKGH@NtGdiSetMagicColors@"}
+{"/rva":2595072,"/size":0,"/vaddr":6445046016,"@id":"??_C@_0BE@FNIHJKGH@NtGdiSetMagicColors@"}
 {"/rva":2833736,"/size":0,"/vaddr":6445284680,"@id":"??_C@_0BE@LANBHLGF@DUIStopPVLAnimation@"}
 {"/rva":2774464,"/size":0,"/vaddr":6445225408,"@id":"??_C@_0BE@MDGLBNCO@BCryptDeriveKeyCapi@"}
 {"/rva":2900432,"/size":0,"/vaddr":6445351376,"@id":"??_C@_0BE@MIFLGHDO@LsaIGetNego2Package@"}
@@ -21,7 +21,7 @@
 {"/rva":2914480,"/size":0,"/vaddr":6445365424,"@id":"??_C@_0BF@HMIBAGA@RaCreateWellKnownSid@"}
 {"/rva":3115240,"/size":0,"/vaddr":6445566184,"@id":"??_C@_0BF@ILGLAOKL@WlanSignalValueToBar@"}
 {"/rva":3172096,"/size":0,"/vaddr":6445623040,"@id":"??_C@_0BF@PKKNOBMG@RtlStringCchCopyW?5?$CFu@"}
-{"/rva":2603440,"/size":0,"/vaddr":6445054384,"@id":"??_C@_0BG@FDNHKNFA@NtGdiCreateDIBSection@"}
+{"/rva":2603504,"/size":0,"/vaddr":6445054448,"@id":"??_C@_0BG@FDNHKNFA@NtGdiCreateDIBSection@"}
 {"/rva":2665440,"/size":0,"/vaddr":6445116384,"@id":"??_C@_0BG@HEMBFNLF@XblaIsScarlettConsole@"}
 {"/rva":3115192,"/size":0,"/vaddr":6445566136,"@id":"??_C@_0BG@INIJHBBK@WlanSsidToDisplayName@"}
 {"/rva":3042096,"/size":0,"/vaddr":6445493040,"@id":"??_C@_0BH@BPEMGCJF@UiaClientsAreListening@"}

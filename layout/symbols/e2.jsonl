@@ -1,7 +1,7 @@
 {"/rva":764740,"/size":32,"/vaddr":6443215684,"@id":"??$invoke@P6AXPEAX@ZAEAPEAX@wistd@@YAX$$QEAP6AXPEAX@ZAEAPEAX@Z"}
 {"/rva":3050240,"/size":0,"/vaddr":6445501184,"@id":"??_C@_07LENDAIHG@SetMenu@"}
 {"/rva":3057624,"/size":0,"/vaddr":6445508568,"@id":"??_C@_08DOFOKALF@DrawEdge@"}
-{"/rva":2600192,"/size":0,"/vaddr":6445051136,"@id":"??_C@_0BA@CCAHAMDB@GdiGetPageCount@"}
+{"/rva":2600256,"/size":0,"/vaddr":6445051200,"@id":"??_C@_0BA@CCAHAMDB@GdiGetPageCount@"}
 {"/rva":2522896,"/size":0,"/vaddr":6444973840,"@id":"??_C@_0BA@FCBGIKMJ@Process32FirstW@"}
 {"/rva":2859840,"/size":0,"/vaddr":6445310784,"@id":"??_C@_0BA@KMHLFMDJ@FwDWordMultiply@"}
 {"/rva":3107416,"/size":0,"/vaddr":6445558360,"@id":"??_C@_0BB@GGPBAKIM@sqlite3_bind_int@"}
@@ -45,7 +45,7 @@
 {"/rva":2653056,"/size":0,"/vaddr":6445104000,"@id":"??_C@_0BJ@MAMNFDOF@SHELL32_Printjob_GetPidl@"}
 {"/rva":2514576,"/size":0,"/vaddr":6444965520,"@id":"??_C@_0BJ@OGDGPEEF@SetTermsrvAppInstallMode@"}
 {"/rva":2576992,"/size":0,"/vaddr":6445027936,"@id":"??_C@_0BK@FNAIEDNN@GetClusterResourceTypeKey@"}
-{"/rva":2605400,"/size":0,"/vaddr":6445056344,"@id":"??_C@_0BK@FPCLIFCB@NtGdiDdSetOverlayPosition@"}
+{"/rva":2605464,"/size":0,"/vaddr":6445056408,"@id":"??_C@_0BK@FPCLIFCB@NtGdiDdSetOverlayPosition@"}
 {"/rva":2575344,"/size":0,"/vaddr":6445026288,"@id":"??_C@_0BK@PAOICIFA@CreateClusterNotifyPortV2@"}
 {"/rva":2516552,"/size":0,"/vaddr":6444967496,"@id":"??_C@_0BK@PILIICGH@CreateBoundaryDescriptorA@"}
 {"/rva":2778896,"/size":0,"/vaddr":6445229840,"@id":"??_C@_0BL@BAJKAECC@CDPCreateTestActivityAsset@"}
@@ -93,7 +93,6 @@
 {"/rva":3158880,"/size":0,"/vaddr":6445609824,"@id":"??_C@_19GAFKAMID@?$AAS?$AAy?$AAr?$AAn@"}
 {"/rva":1398144,"/size":16,"/vaddr":6443849088,"@id":"?CDPGetActivityStoreForStoreInfoAndUser@@YAJPEAPEAX_KPEAPEAPEAX@Z"}
 {"/rva":1174896,"/size":268,"/vaddr":6443625840,"@id":"?CountPackageFamilyInGraphByPackageFullName@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJPEBGAEAI@Z"}
-{"/rva":3366864,"/size":0,"/vaddr":6445817808,"@id":"?EncryptionCipher@?1??WarbirdUmGetEncryptionCipher@@9@4PAEA"}
 {"/rva":506400,"/size":288,"/vaddr":6442957344,"@id":"?FindDll@@YAPEBU_DLOAD_DLL_ENTRY@@PEBDPEBU_DLOAD_DLL_MAP@@@Z"}
 {"/rva":646448,"/size":16,"/vaddr":6443097392,"@id":"?FormatTagFromWfx@@YAGPEBUtWAVEFORMATEX@@@Z"}
 {"/rva":779524,"/size":448,"/vaddr":6443230468,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}

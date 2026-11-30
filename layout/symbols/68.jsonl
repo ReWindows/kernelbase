@@ -27,8 +27,8 @@
 {"/rva":2536216,"/size":0,"/vaddr":6444987160,"@id":"??_C@_0BE@NJBNBEIO@midiInPrepareHeader@"}
 {"/rva":2939784,"/size":0,"/vaddr":6445390728,"@id":"??_C@_0BE@ODCGKGPH@SampDoesDomainExist@"}
 {"/rva":2984096,"/size":0,"/vaddr":6445435040,"@id":"??_C@_0BF@CKEFJMIB@HamConnectToServerEx@"}
-{"/rva":2606400,"/size":0,"/vaddr":6445057344,"@id":"??_C@_0BF@KLKJLIKH@NtGdiEndGdiRendering@"}
-{"/rva":2593032,"/size":0,"/vaddr":6445043976,"@id":"??_C@_0BF@PHMGLPNM@NtGdiGetSpoolMessage@"}
+{"/rva":2606464,"/size":0,"/vaddr":6445057408,"@id":"??_C@_0BF@KLKJLIKH@NtGdiEndGdiRendering@"}
+{"/rva":2593096,"/size":0,"/vaddr":6445044040,"@id":"??_C@_0BF@PHMGLPNM@NtGdiGetSpoolMessage@"}
 {"/rva":2958776,"/size":0,"/vaddr":6445409720,"@id":"??_C@_0BG@CJIDMKDO@PeerGroupPasswordJoin@"}
 {"/rva":3094120,"/size":0,"/vaddr":6445545064,"@id":"??_C@_0BG@OPEEMFBG@GetUrlCacheHeaderData@"}
 {"/rva":2613616,"/size":0,"/vaddr":6445064560,"@id":"??_C@_0BG@PIBBHLJC@HgsUnwrapKeyProtector@"}
@@ -40,7 +40,7 @@
 {"/rva":3091824,"/size":0,"/vaddr":6445542768,"@id":"??_C@_0BH@IEPHGOGB@InternetGetProxyForUrl@"}
 {"/rva":2660216,"/size":0,"/vaddr":6445111160,"@id":"??_C@_0BH@MACJBLBF@GetUserColorPreference@"}
 {"/rva":2822632,"/size":0,"/vaddr":6445273576,"@id":"??_C@_0BH@NCALEDEE@DnsStartMulticastQuery@"}
-{"/rva":2593888,"/size":0,"/vaddr":6445044832,"@id":"??_C@_0BI@GCNCPFFM@NtGdiPATHOBJ_vEnumStart@"}
+{"/rva":2593952,"/size":0,"/vaddr":6445044896,"@id":"??_C@_0BI@GCNCPFFM@NtGdiPATHOBJ_vEnumStart@"}
 {"/rva":2887312,"/size":0,"/vaddr":6445338256,"@id":"??_C@_0BI@JEONJOOG@CreateDDrawSurfaceOnDIB@"}
 {"/rva":2894824,"/size":0,"/vaddr":6445345768,"@id":"??_C@_0BI@LAFHGAML@IpNatHlpStartDhcpServer@"}
 {"/rva":2698712,"/size":0,"/vaddr":6445149656,"@id":"??_C@_0BI@LHDMNGKK@proximityservicepal?4dll@"}

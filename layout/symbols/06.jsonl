@@ -3,7 +3,7 @@
 {"/rva":3022352,"/size":0,"/vaddr":6445473296,"@id":"??_C@_08ICENOPE@StrCmpIW@"}
 {"/rva":3056320,"/size":0,"/vaddr":6445507264,"@id":"??_C@_09NEOLAIPD@GetCursor@"}
 {"/rva":2791160,"/size":0,"/vaddr":6445242104,"@id":"??_C@_0BA@DPOLEEEJ@ImageList_Merge@"}
-{"/rva":2602544,"/size":0,"/vaddr":6445053488,"@id":"??_C@_0BA@JNFONDJM@NtGdiAlphaBlend@"}
+{"/rva":2602608,"/size":0,"/vaddr":6445053552,"@id":"??_C@_0BA@JNFONDJM@NtGdiAlphaBlend@"}
 {"/rva":2781224,"/size":0,"/vaddr":6445232168,"@id":"??_C@_0BA@NIANGPMO@GetMsgClassEnum@"}
 {"/rva":2869472,"/size":0,"/vaddr":6445320416,"@id":"??_C@_0BB@BIHJJLKF@SetViewportOrgEx@"}
 {"/rva":2921336,"/size":0,"/vaddr":6445372280,"@id":"??_C@_0BB@HGEPOEKG@acmFormatSuggest@"}
@@ -32,7 +32,7 @@
 {"/rva":3081424,"/size":0,"/vaddr":6445532368,"@id":"??_C@_0BF@MFAPDBPL@WerpOpenMachineQueue@"}
 {"/rva":2933920,"/size":0,"/vaddr":6445384864,"@id":"??_C@_0BF@PJPCGHFO@NetMessageBufferSend@"}
 {"/rva":3032136,"/size":0,"/vaddr":6445483080,"@id":"??_C@_0BG@BNOCDHKA@lineSetStatusMessages@"}
-{"/rva":2594728,"/size":0,"/vaddr":6445045672,"@id":"??_C@_0BI@BDEAFLPF@NtGdiSetBitmapDimension@"}
+{"/rva":2594792,"/size":0,"/vaddr":6445045736,"@id":"??_C@_0BI@BDEAFLPF@NtGdiSetBitmapDimension@"}
 {"/rva":2811080,"/size":0,"/vaddr":6445262024,"@id":"??_C@_0BI@EENKBENJ@DevObjGetDeviceProperty@"}
 {"/rva":2572312,"/size":0,"/vaddr":6445023256,"@id":"??_C@_0BI@KKDDDFLO@BluetoothIsDiscoverable@"}
 {"/rva":2941904,"/size":0,"/vaddr":6445392848,"@id":"??_C@_0BI@NEKHAPDN@DirReplicaReplSingleObj@"}
@@ -78,7 +78,7 @@
 {"/rva":2884984,"/size":0,"/vaddr":6445335928,"@id":"??_C@_0L@LHIMODAJ@ubrk_close@"}
 {"/rva":2945336,"/size":0,"/vaddr":6445396280,"@id":"??_C@_0M@GFABHGIC@NtdsInstall@"}
 {"/rva":2699984,"/size":0,"/vaddr":6445150928,"@id":"??_C@_0M@JECBCPBB@netbios?4dll@"}
-{"/rva":2595936,"/size":0,"/vaddr":6445046880,"@id":"??_C@_0N@DHAMJJBI@PolyTextOutA@"}
+{"/rva":2596000,"/size":0,"/vaddr":6445046944,"@id":"??_C@_0N@DHAMJJBI@PolyTextOutA@"}
 {"/rva":3018536,"/size":0,"/vaddr":6445469480,"@id":"??_C@_0N@FIEMFCCJ@IStream_Size@"}
 {"/rva":3079632,"/size":0,"/vaddr":6445530576,"@id":"??_C@_0N@JIOOMCFC@WsCombineUrl@"}
 {"/rva":2830768,"/size":0,"/vaddr":6445281712,"@id":"??_C@_0N@KLKDIKBA@DSFreeString@"}

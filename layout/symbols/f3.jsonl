@@ -9,7 +9,7 @@
 {"/rva":2979032,"/size":0,"/vaddr":6445429976,"@id":"??_C@_0BA@NDHNKLJE@RasEnumEntriesA@"}
 {"/rva":3127720,"/size":0,"/vaddr":6445578664,"@id":"??_C@_0BA@OFEJKLKB@WTSSendMessageA@"}
 {"/rva":3038456,"/size":0,"/vaddr":6445489400,"@id":"??_C@_0BB@KBDLEPKD@TpmGetTpmVersion@"}
-{"/rva":2597072,"/size":0,"/vaddr":6445048016,"@id":"??_C@_0BB@OKHCDDFI@SetTextColorImpl@"}
+{"/rva":2597136,"/size":0,"/vaddr":6445048080,"@id":"??_C@_0BB@OKHCDDFI@SetTextColorImpl@"}
 {"/rva":2587552,"/size":0,"/vaddr":6445038496,"@id":"??_C@_0BC@JHDJOJEF@NetSetuppCloseLog@"}
 {"/rva":2936736,"/size":0,"/vaddr":6445387680,"@id":"??_C@_0BC@KDLCJGFA@NgcIsConsumerUser@"}
 {"/rva":2800432,"/size":0,"/vaddr":6445251376,"@id":"??_C@_0BC@LEFJKBO@SystemFunction028@"}
@@ -70,7 +70,7 @@
 {"/rva":2832760,"/size":0,"/vaddr":6445283704,"@id":"??_C@_0P@EPMGANGD@UiaOnGetObject@"}
 {"/rva":3055400,"/size":0,"/vaddr":6445506344,"@id":"??_C@_0P@IJKLGIHC@GetMessageTime@"}
 {"/rva":2857936,"/size":0,"/vaddr":6445308880,"@id":"??_C@_0P@NLNEGKO@FwRegDeleteKey@"}
-{"/rva":2594344,"/size":0,"/vaddr":6445045288,"@id":"??_C@_0P@OBNKGEGG@NtGdiRoundRect@"}
+{"/rva":2594408,"/size":0,"/vaddr":6445045352,"@id":"??_C@_0P@OBNKGEGG@NtGdiRoundRect@"}
 {"/rva":3100608,"/size":0,"/vaddr":6445551552,"@id":"??_C@_0P@PPCMIGCH@ConfigurePortW@"}
 {"/rva":3162688,"/size":0,"/vaddr":6445613632,"@id":"??_C@_15DCFBIIPM@?$AA?$CG?$PP?P@"}
 {"/rva":3161384,"/size":0,"/vaddr":6445612328,"@id":"??_C@_15KBBMCKHB@?$PP?$KL?$AA?$AD@"}
