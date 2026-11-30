@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":414576,"/size":48,"@id":"GetThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323320,"/size":152,"@id":"InsertLegacyDecomposedCharacter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":744256,"/size":80,"@id":"PackageRelativeApplicationIdFromProductId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823056,"/size":32,"@id":"VE_CreateApplicationInformation2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823216,"/size":32,"@id":"VE_CreateApplicationInformation2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487552,"/size":32,"@id":"__imp_load_RemoteRegEnumValueWrapper"}

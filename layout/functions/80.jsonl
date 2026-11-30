@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":758664,"/size":120,"@id":"?Create@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGKKQEAU_SECURITY_ATTRIBUTES@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815200,"/size":32,"@id":"?NgcShellLock@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815216,"/size":160,"@id":"?NgcShellLock@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319936,"/size":176,"@id":"FileTimeToSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215104,"/size":416,"@id":"FindFirstVolumeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":734512,"/size":176,"@id":"GetMappedFileNameA"}

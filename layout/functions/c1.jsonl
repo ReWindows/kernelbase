@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20992,"/size":32,"@id":"RemovePackageStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353392,"/size":96,"@id":"SetEnvironmentVariableW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448832,"/size":64,"@id":"SetFileApisToOEM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495088,"/size":32,"@id":"api_ms_win_core_bicltapi_l1_1_3_BiActivateDeferredWorkItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495136,"/size":32,"@id":"api_ms_win_core_bicltapi_l1_1_3_BiActivateDeferredWorkItem"}

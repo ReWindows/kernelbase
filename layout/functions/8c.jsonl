@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":56304,"/size":40,"@id":"InternalLcidToName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773056,"/size":96,"@id":"ObjectDeleteAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402832,"/size":80,"@id":"PerfpAllocateMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736432,"/size":128,"@id":"PublishStateChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736400,"/size":128,"@id":"PublishStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450336,"/size":48,"@id":"SetSecurityDescriptorControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477552,"/size":176,"@id":"StmWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746736,"/size":96,"@id":"VerifyPackageId"}

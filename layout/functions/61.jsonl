@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":749664,"/size":44,"@id":"?CleanupContextForChildProcess@?A0xb331d315@@YAXPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502704,"/size":32,"@id":"?DsAddCloneDCW@@YAKPEAXPEBG1PEAPEAG2PEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502976,"/size":65536,"@id":"?DsAddCloneDCW@@YAKPEAXPEBG1PEAPEAG2PEAK2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260720,"/size":144,"@id":"?FindSetting@StateAtom@@IEBAJPEBGPEAPEAUStateAtomSetting@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445616,"/size":64,"@id":"AdjustTokenGroups"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142144,"/size":1840,"@id":"CreateFileInternal"}
