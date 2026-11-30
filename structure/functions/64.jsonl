@@ -2,7 +2,6 @@
 {"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAK@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$02$0CAAAAAAAAAAK@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"?CanonSegments@@YAXPEAGKH@Z","symbol_ids":["?CanonSegments@@YAXPEAGKH@Z","CanonSegments"]}
 {"@id":"?EtwUpdatePackageStatusError@Internal@ARI@@YAXPEBGJII@Z","symbol_ids":["?EtwUpdatePackageStatusError@Internal@ARI@@YAXPEBGJII@Z"]}
-{"@id":"?Find@Internal@ARI@@YA_NPEBG_KQEAPEBG@Z","symbol_ids":["?Find@Internal@ARI@@YA_NPEBG_KQEAPEBG@Z"]}
 {"@id":"?GetFullName@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ","symbol_ids":["?GetFullName@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"]}
 {"@id":"?IsIntegrityCheckRequiredSideloadedApp@AppIntegrityExtensions@@CA_NW4PackageOrigin@@PEBG@Z","symbol_ids":["?IsIntegrityCheckRequiredSideloadedApp@AppIntegrityExtensions@@CA_NW4PackageOrigin@@PEBG@Z","AppIntegrityExtensions::IsIntegrityCheckRequiredSideloadedApp"]}
 {"@id":"?PathCchAddBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z","symbol_ids":["?PathCchAddBackslashExA@@YAJPEAD_KPEAPEADPEA_K@Z"]}

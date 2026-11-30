@@ -1315,8 +1315,6 @@ extern "C" {
 // Export: _purecall (ABI unverified)
 // Export: _time64 (ABI unverified)
 // Export: time (ABI unverified)
-// Export: MsixIsSystemPackageByAppUserModelId (ABI unverified)
-// Export: MsixIsSystemPackageByPackageFullName (ABI unverified)
 // Export: GetAdjustObjectAttributesForPrivateNamespaceRoutine (ABI unverified)
 // Export: GetEightBitStringToUnicodeSizeRoutine (ABI unverified)
 // Export: GetCurrentThread (ABI unverified)
