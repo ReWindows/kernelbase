@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":176024,"/size":56,"@id":"BaseRegReleaseKeySemantics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16752,"/size":544,"@id":"BasepCreateTokenFromLowboxToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852400,"/size":25,"@id":"FileTimeToLocalFileTimeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845440,"/size":25,"@id":"FindStdColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845408,"/size":25,"@id":"FindStdColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474528,"/size":48,"@id":"FindVolumeClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332784,"/size":96,"@id":"PathRemoveBackslashW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482832,"/size":144,"@id":"PerfpDereferenceInstance"}

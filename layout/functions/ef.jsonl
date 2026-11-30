@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":431744,"/size":384,"@id":"EnumProcesses"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457904,"/size":144,"@id":"GetSharedLocalFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33260,"/size":84,"@id":"KIsSideloadingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731136,"/size":416,"@id":"PathRelativePathToA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731008,"/size":416,"@id":"PathRelativePathToA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116432,"/size":36,"@id":"PeekConsoleInputW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487628,"/size":336,"@id":"PerfpCreateQueryItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351648,"/size":208,"@id":"StrStrA"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":59944,"/size":48,"@id":"??$Allocate@PEAU_MRT_RESOURCES@DependencyMiniRepository@ARI@@@ARI@@YAPEAPEAU_MRT_RESOURCES@DependencyMiniRepository@0@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215388,"/size":36,"@id":"?IsInsignificantWhite@@YAHG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634752,"/size":48,"@id":"DsFreePasswordCredentials"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741536,"/size":352,"@id":"EnumProcessModulesEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741408,"/size":352,"@id":"EnumProcessModulesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69008,"/size":572,"@id":"FindPackagesByPackageFamily"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271604,"/size":40,"@id":"GetLocaleNullStringFromArrayInPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":815936,"/size":224,"@id":"GetProcessDefaultCpuSets"}

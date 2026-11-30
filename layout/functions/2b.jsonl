@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":660804,"/size":144,"@id":"?GetSchemeTypeAndFlagsA@@YA?AW4URL_SCHEME@@PEBDKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748304,"/size":96,"@id":"?NotifyFailure@?$ThreadFailureCallbackFn@V<lambda_a7e2ac7161271bb339dcb3b223e76553>@@@details@wil@@UEAA_NAEBUFailureInfo@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748176,"/size":96,"@id":"?NotifyFailure@?$ThreadFailureCallbackFn@V<lambda_a7e2ac7161271bb339dcb3b223e76553>@@@details@wil@@UEAA_NAEBUFailureInfo@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":853648,"/size":18,"@id":"BrandingLoadStringForEdition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96572,"/size":324,"@id":"ConvertTimeZoneMuiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190608,"/size":144,"@id":"GetEnvironmentVariableW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18432,"/size":112,"@id":"GetPublisherRootFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7312,"/size":64,"@id":"IsCharLowerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125020,"/size":56,"@id":"IsNlsSqmOptedIn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729216,"/size":96,"@id":"PathUnquoteSpacesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729088,"/size":96,"@id":"PathUnquoteSpacesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486412,"/size":104,"@id":"PerfpNextInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416752,"/size":80,"@id":"QueryStateContainerCreatedNew"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799184,"/size":48,"@id":"UnregisterBadMemoryNotification"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":517200,"/size":23,"@id":"WebGetCookies"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647312,"/size":60,"@id":"_TlgCreateWsz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502528,"/size":32,"@id":"__imp_load_CheckDBCSEnabledExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508848,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508864,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}

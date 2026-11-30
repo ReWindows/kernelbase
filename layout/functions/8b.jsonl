@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":518559,"/size":90,"@id":"CreateProcessInternalW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367852,"/size":220,"@id":"EnumTableClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410476,"/size":100,"@id":"GetKeyPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515520,"/size":10,"@id":"MFCreateProtectedEnvironmentAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515536,"/size":10,"@id":"MFCreateProtectedEnvironmentAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673056,"/size":720,"@id":"NlsUpdateLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257668,"/size":172,"@id":"OpenRegistryInternationalKeyWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434696,"/size":312,"@id":"PerfpCreateProvider"}
