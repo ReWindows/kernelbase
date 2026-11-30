@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16056,"/size":136,"@id":"?LastLiveSegment@@YAPEAGPEAGKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681916,"/size":596,"@id":"CheckRestrictedLocaleList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211920,"/size":32,"@id":"GetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514336,"/size":13,"@id":"GetSafeClsidOrAlternateClsid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844288,"/size":15,"@id":"IsoPrefixBrowserAppQualifierToName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514288,"/size":13,"@id":"GetSafeClsidOrAlternateClsid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844224,"/size":15,"@id":"IsoPrefixBrowserAppQualifierToName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":736080,"/size":144,"@id":"PathAddExtensionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480448,"/size":96,"@id":"PerfpCompareInstances"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485528,"/size":168,"@id":"PerfpFreeQuery"}

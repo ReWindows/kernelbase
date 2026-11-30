@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":794864,"/size":80,"@id":"AddResourceAttributeAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":794944,"/size":64,"@id":"AddScopedPolicyIDAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352384,"/size":48,"@id":"BasepValidateExtendedFlagsAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844080,"/size":14,"@id":"CoInternetFeatureValueInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851008,"/size":14,"@id":"CoInternetFeatureValueInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450944,"/size":112,"@id":"CreateProcessAsUserW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31856,"/size":32,"@id":"DefaultHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194096,"/size":188,"@id":"GetProcAddress"}
@@ -23,5 +23,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":848656,"/size":34,"@id":"SqmGetSessionStartTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443264,"/size":48,"@id":"StrToIntExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791536,"/size":120,"@id":"Template_jq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850256,"/size":24,"@id":"WdiCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850288,"/size":24,"@id":"WdiCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278672,"/size":204,"@id":"WriteStateContainerValue"}

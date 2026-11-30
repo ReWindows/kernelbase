@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":120208,"/size":112,"@id":"OpenEventA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315456,"/size":64,"@id":"PssWalkMarkerSeek"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26336,"/size":492,"@id":"RegSetValueExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844352,"/size":49,"@id":"SymGetModuleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844288,"/size":49,"@id":"SymGetModuleInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511088,"/size":12,"@id":"__chkstk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500480,"/size":32,"@id":"__imp_load_GetDateFormatAWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501440,"/size":20,"@id":"__imp_load_QuirkIsEnabledForPackage4Worker"}

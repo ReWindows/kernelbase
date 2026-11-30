@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":483620,"/size":96,"@id":"StmpStreamAllocateNewChunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850352,"/size":14,"@id":"WdiGetClientLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445120,"/size":64,"@id":"WerRegisterMemoryBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850720,"/size":18,"@id":"WerReportSubmit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850752,"/size":18,"@id":"WerReportSubmit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511160,"/size":24,"@id":"wcscmp"}

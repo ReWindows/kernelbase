@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":783012,"/size":180,"@id":"?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268812,"/size":277,"@id":"?PackageFamilyNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":738368,"/size":152,"@id":"?PathCchIsRootA@@YAHPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512512,"/size":16,"@id":"AutoTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512528,"/size":16,"@id":"AutoTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657772,"/size":463,"@id":"BasepWriteRestartState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420304,"/size":360,"@id":"CreateFiberEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35488,"/size":44,"@id":"FillConsoleOutputAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843376,"/size":15,"@id":"FmsGetCurrentFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845040,"/size":15,"@id":"FmsGetCurrentFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805328,"/size":48,"@id":"FreeUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":818204,"/size":192,"@id":"GetClientDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312884,"/size":332,"@id":"GetNumberFormatWorker"}
