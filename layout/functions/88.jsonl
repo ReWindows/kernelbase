@@ -2,14 +2,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":362864,"/size":64,"@id":"?Equals@String@Common@@SAHPEBGK0K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522956,"/size":193,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231344,"/size":210,"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":893668,"/size":168,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893684,"/size":168,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362736,"/size":128,"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595582,"/size":55,"@id":"BaseDllMapResourceIdW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830832,"/size":68,"@id":"GetFallbackDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595598,"/size":55,"@id":"BaseDllMapResourceIdW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830848,"/size":68,"@id":"GetFallbackDisplayName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142480,"/size":236,"@id":"GetUserOverrideWord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300240,"/size":128,"@id":"IsCharAlphaW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456580,"/size":72,"@id":"MapPredefinedRegistryHandleToIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":896640,"/size":144,"@id":"PathAddExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":896656,"/size":144,"@id":"PathAddExtensionA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528224,"/size":14,"@id":"VariantInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1110768,"/size":17,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1093648,"/size":90,"@id":"lstrcpyn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1110848,"/size":17,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1093728,"/size":90,"@id":"lstrcpyn"}

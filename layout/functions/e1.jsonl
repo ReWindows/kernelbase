@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":969460,"/size":152,"@id":"??$FormatNameFromMoniker@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":922836,"/size":120,"@id":"?LogDataStoreError@Logging@@SAJPEBGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":875752,"/size":1760,"@id":"BuildCalEraFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969536,"/size":152,"@id":"??$FormatNameFromMoniker@DPEBD@ReservedForLocalUse@@YA_NPEBDIPEAIPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":922852,"/size":120,"@id":"?LogDataStoreError@Logging@@SAJPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":875768,"/size":1760,"@id":"BuildCalEraFromReg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525712,"/size":37,"@id":"BuildExplicitAccessWithNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1036336,"/size":664,"@id":"CreateConsoleScreenBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036416,"/size":664,"@id":"CreateConsoleScreenBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203888,"/size":1248,"@id":"CreateRemoteThreadEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":911888,"/size":80,"@id":"EnumPageFilesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":911904,"/size":80,"@id":"EnumPageFilesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415000,"/size":164,"@id":"EnumSubtreeStateCopyKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540976,"/size":307,"@id":"GetStringSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67840,"/size":184,"@id":"GetTimeZoneInformation"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":187952,"/size":1296,"@id":"LocalBaseRegQueryInfoKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468560,"/size":144,"@id":"VirtualAllocExNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587490,"/size":18,"@id":"__imp_load_BasepProcessInvalidImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599226,"/size":32,"@id":"`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599242,"/size":32,"@id":"`ReservedForLocalUse::GetDependencyGraph'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585744,"/size":32,"@id":"ext_ms_win_gdi_gdiplus_l1_1_0_GdipAddPathArcI"}

@@ -19,6 +19,7 @@
 {"@id":"QuirkIsEnabled3","symbol_ids":["QuirkIsEnabled3"]}
 {"@id":"SafeMultToUShort","symbol_ids":["SafeMultToUShort"]}
 {"@id":"StringCchCopyNW","symbol_ids":["StringCchCopyNW"]}
+{"@id":"WPRCCreateInstanceUnderInstanceName","symbol_ids":["WPRCCreateInstanceUnderInstanceName"]}
 {"@id":"WerRegisterAdditionalProcess","symbol_ids":["WerRegisterAdditionalProcess"]}
 {"@id":"WinBioGetEnabledSetting","symbol_ids":["WinBioGetEnabledSetting","WinBioGetLogonSetting"]}
 {"@id":"`WerpValidateHeapSignature'::`1'::filt$0","symbol_ids":["`WerpValidateHeapSignature'::`1'::filt$0"]}
