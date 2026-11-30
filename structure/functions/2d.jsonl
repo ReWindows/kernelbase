@@ -17,6 +17,7 @@
 {"@id":"DnsDhcpSrvRegisterInitialize","symbol_ids":["DnsDhcpSrvRegisterInitialize"]}
 {"@id":"DnsUpdateTest_W","symbol_ids":["DnsUpdateTest_W"]}
 {"@id":"EfsClientGetKeyInfo","symbol_ids":["EfsClientGetKeyInfo"]}
+{"@id":"Feature_AlwaysUseAppxExtensionForPackagedProcesses__private_IsEnabledDeviceUsage","symbol_ids":["Feature_AlwaysUseAppxExtensionForPackagedProcesses__private_IsEnabledDeviceUsage"]}
 {"@id":"FileBearsMarkOfTheWeb","symbol_ids":["FileBearsMarkOfTheWeb"]}
 {"@id":"FillConsoleOutputAttribute","symbol_ids":["FillConsoleOutputAttribute"]}
 {"@id":"FmsGetCurrentFilter","symbol_ids":["FmsGetCurrentFilter"]}

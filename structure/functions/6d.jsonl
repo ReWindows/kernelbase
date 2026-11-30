@@ -4,6 +4,7 @@
 {"@id":"?GetByUserSidAsString@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByUserSidAsString@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEBGW4CacheFlags@1234@AEAV1234@AEA_N@Z","StateRepository::Cache::Entity::User_NoThrow::GetByUserSidAsString"]}
 {"@id":"?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0I@Z","symbol_ids":["?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0I@Z","ARI::ProcessPackageGraphEntry::Insert"]}
 {"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z","symbol_ids":["?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"BaseDllFormatMessage","symbol_ids":["BaseDllFormatMessage"]}
 {"@id":"CheckHardwareRequirement","symbol_ids":["CheckHardwareRequirement"]}
 {"@id":"CheckMemoryGates","symbol_ids":["CheckMemoryGates"]}

@@ -401,6 +401,90 @@ pub struct WalkStructuredState_Containers { _opaque: [u8; 0] }
 pub struct di_TelemetryAssert { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct fc { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_config { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_config_api_class_fc__registry_store { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_config_api_class_fc_registry_store__feature_storage { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_config_api_class_fc_registry_store__process_marker { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_details { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_details_FeatureTuningClientTelemetry { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_details_FeatureTuningClientTelemetryCore { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_details_FeatureTuningTelemetry { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_experiment_report { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_registry_store { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_tson { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_tson_callback_parser { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_tson_details_json_allocator { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_tson_details_json_writer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_tson_details_stack_enum_fc_tson__details__json_writer__node_type { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_tson_json_write_buffer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_tson_read_buffer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_tson_write_buffer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_vector_nothrow_struct_fc__change_sequence { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_vector_nothrow_struct_fc__change_subscription { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_vector_nothrow_struct_fc__config { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_vector_nothrow_struct_fc__config_api_class_fc__registry_store___feature_storage { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_vector_nothrow_struct_fc__config_api_class_fc__registry_store___process_marker { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_vector_nothrow_struct_fc__config_api_class_fc__registry_store___subscription { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_vector_nothrow_unsigned_char { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_vector_nothrow_unsigned_int { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct fc_vector_nothrow_unsigned_short { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ioring_impl { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -419,7 +503,16 @@ pub struct lambda_1ad7ecfab602a777ecf020873216a663 { _opaque: [u8; 0] }
 pub struct lambda_2dc8c16b065ff3f125398c2fa221b2b5 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_2eddc1d14d27224349aec1e49e480929 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_3d324ed279477794ffeb04b16fbfcb0c { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_4e4c124ec39f92f1d8674e3458fb02bd { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_4e65771f8e9705340bb5e20894095682 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_5c328152646180ee288d1a9dd0b78bc9 { _opaque: [u8; 0] }
@@ -443,13 +536,22 @@ pub struct lambda_db52de8bccb1c87b75426729c5edfdf4 { _opaque: [u8; 0] }
 pub struct lambda_f196e20f90f9019039bb051f038faab7 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_fba3345bce85dc38c59527ce4dfd0753 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct public____cdecl_tip2_details_TipRegistryAggregateResultsStorage_get_reports_void____2__empty { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct rapidjson_PrettyWriter_class_fc_tson__json_write_buffer__struct_rapidjson__UTF8_char___struct_rapidjson__UTF8_char___class_fc_tson__details__json_allocator__0 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct rapidjson_PrettyWriter_class_tson__json_write_buffer__struct_rapidjson__UTF8_char___struct_rapidjson__UTF8_char___class_tson__details__json_allocator__0 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct rapidjson_Writer_class_fc_tson__json_write_buffer__struct_rapidjson__UTF8_char___struct_rapidjson__UTF8_char___class_fc_tson__details__json_allocator__0 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct rapidjson_Writer_class_tson__json_write_buffer__struct_rapidjson__UTF8_char___struct_rapidjson__UTF8_char___class_tson__details__json_allocator__0 { _opaque: [u8; 0] }
@@ -459,6 +561,9 @@ pub struct rapidjson_internal { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct rapidjson_internal_DiyFp { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct rapidjson_internal_Stack_class_fc_tson__details__json_allocator { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct rapidjson_internal_Stack_class_tson__details__json_allocator { _opaque: [u8; 0] }

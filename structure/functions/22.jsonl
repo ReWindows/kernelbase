@@ -9,6 +9,7 @@
 {"@id":"?OpenTraceFromFileDLOAD@@YA_KPEBGPEBUETW_OPEN_TRACE_OPTIONS@@PEAU_TRACE_LOGFILE_HEADER@@@Z","symbol_ids":["?OpenTraceFromFileDLOAD@@YA_KPEBGPEBUETW_OPEN_TRACE_OPTIONS@@PEAU_TRACE_LOGFILE_HEADER@@@Z","?OpenTraceFromRealTimeLoggerDLOAD@@YA_KPEBGPEBUETW_OPEN_TRACE_OPTIONS@@PEAU_TRACE_LOGFILE_HEADER@@@Z"]}
 {"@id":"?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z","symbol_ids":["?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z"]}
 {"@id":"?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KQEAU_WNF_TYPE_ID@@PEAXPEBXK@Z","symbol_ids":["?WnfCallBack@StateChangeNotification@@CAJU_WNF_STATE_NAME@@KQEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"]}
+{"@id":"?query_updates_for_change_time@registry_store@fc@@AEBAJW4change_time@2@AEAV?$vector_nothrow@I@2@@Z","symbol_ids":["?query_updates_for_change_time@registry_store@fc@@AEBAJW4change_time@2@AEAV?$vector_nothrow@I@2@@Z"]}
 {"@id":"AssocGetDetailsOfPropKey","symbol_ids":["AssocGetDetailsOfPropKey"]}
 {"@id":"BaseRegReleaseKeySemantics","symbol_ids":["BaseRegReleaseKeySemantics"]}
 {"@id":"BasepCreateTokenFromLowboxToken","symbol_ids":["BasepCreateTokenFromLowboxToken"]}

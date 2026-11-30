@@ -6,6 +6,7 @@
 {"@id":"?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPathForPackage@Internal@ARI@@YAJPEBGPEAIPEAG@Z"]}
 {"@id":"?PAL_BluetoothFindDeviceClose@Nfp@@YAHPEAX@Z","symbol_ids":["?PAL_BluetoothFindDeviceClose@Nfp@@YAHPEAX@Z","?PAL_BluetoothFindRadioClose@Nfp@@YAHPEAX@Z","Dns_PingAdapterServers","FCIDestroy","FDIDestroy","FreeADsMem","FreeResource","HostsFile_ReadLine","LeaveCriticalPolicySectionInternal","NetInfo_IsForUpdate","NetInfo_IsTcpipConfigChange","NetInfo_UpdateDnsInterfaceConfigChange","RegisterThreadForPauseInjection","SHChangeNotification_Unlock","SHUnlockShared","SdbCloseApphelpInformation","SymCleanup","UnregisterGPNotificationInternal"]}
 {"@id":"?RegisterPlatformThermalCallbackByPeripheralMap@@YAKP6AXKU_UNICODE_STRING@@KKW4HgMitigationLevel@@PEAX@ZK2@Z","symbol_ids":["?RegisterPlatformThermalCallbackByPeripheralMap@@YAKP6AXKU_UNICODE_STRING@@KKW4HgMitigationLevel@@PEAX@ZK2@Z"]}
+{"@id":"?get_tson_hash@fc@@YAIIPEBE0@Z","symbol_ids":["?get_tson_hash@fc@@YAIIPEBE0@Z"]}
 {"@id":"ASN1utctime_cmp","symbol_ids":["ASN1utctime_cmp"]}
 {"@id":"AcmMatchPluginExecute","symbol_ids":["AcmMatchPluginExecute"]}
 {"@id":"BasepCopyAlternateDataStreams$fin$0","symbol_ids":["BasepCopyAlternateDataStreams$fin$0"]}

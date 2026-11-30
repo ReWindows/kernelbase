@@ -6,6 +6,8 @@
 {"@id":"?ProcessTraceBufferDecrementReferenceDLOAD@@YAKPEBUETW_BUFFER_HEADER@@@Z","symbol_ids":["?ProcessTraceBufferDecrementReferenceDLOAD@@YAKPEBUETW_BUFFER_HEADER@@@Z"]}
 {"@id":"?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z","symbol_ids":["?ReleaseAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z","CreateProcessExtensions::ReleaseAppXContext"]}
 {"@id":"?TpmIsAutoProvisioningEnabledEx@@YAJPEAE0@Z","symbol_ids":["?TpmIsAutoProvisioningEnabledEx@@YAJPEAE0@Z","?TpmPrepForNgc@@YAJPEAE0@Z"]}
+{"@id":"?open_store_key_for_readwrite@fc@@YAJPEAUHKEY__@@W4store_type@1@W4store_kind@1@PEAPEAU2@@Z","symbol_ids":["?open_store_key_for_readwrite@fc@@YAJPEAUHKEY__@@W4store_type@1@W4store_kind@1@PEAPEAU2@@Z"]}
+{"@id":"?reserve@write_buffer@fc_tson@@AEAA_N_K@Z","symbol_ids":["?reserve@write_buffer@fc_tson@@AEAA_N_K@Z"]}
 {"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ","symbol_ids":["?reset@shared_buffer@details@wil@@QEAAXXZ","wil::details::shared_buffer::reset"]}
 {"@id":"ASN1BERDecGeneralizedTime","symbol_ids":["ASN1BERDecGeneralizedTime"]}
 {"@id":"AppDataIUriToFileIUri","symbol_ids":["AppDataIUriToFileIUri"]}

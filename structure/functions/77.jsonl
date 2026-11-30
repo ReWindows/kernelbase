@@ -4,6 +4,7 @@
 {"@id":"?FreeSidsInSidArray@ReservedForLocalUse@@YAXPEAPEAXKH@Z","symbol_ids":["?FreeSidsInSidArray@ReservedForLocalUse@@YAXPEAPEAXKH@Z"]}
 {"@id":"?HvsiLaunchBrowserOnHostIfNeeded@@YAJPEBGHU_GUID@@@Z","symbol_ids":["?HvsiLaunchBrowserOnHostIfNeeded@@YAJPEBGHU_GUID@@@Z"]}
 {"@id":"?UpdateLoaderAlternatePath@Globals@ARI@@SAJXZ","symbol_ids":["?UpdateLoaderAlternatePath@Globals@ARI@@SAJXZ","ARI::Globals::UpdateLoaderAlternatePath"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FeatureTuningAPI@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FeatureTuningAPI@@@details@wil@@QEAA_NXZ"]}
 {"@id":"ASN1BERDecCheck","symbol_ids":["ASN1BERDecCheck","ASN1BERDecNull"]}
 {"@id":"AcquireInteractiveControlBackgroundAccess","symbol_ids":["AcquireInteractiveControlBackgroundAccess"]}
 {"@id":"AppXLookupPerMachineValue","symbol_ids":["AppXLookupPerMachineValue"]}

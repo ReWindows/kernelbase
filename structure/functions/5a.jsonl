@@ -3,7 +3,7 @@
 {"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip2@@@details@tip2@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","symbol_ids":["??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIU?$TestCase@UProcessTestData@details@tip2@@@details@tip2@@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUAggregateReportId@details@tip2@@UAggregateReportData@23@@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ"]}
 {"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","symbol_ids":["?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire"]}
 {"@id":"?CPlApplet@@YAJPEAUHWND__@@G_K_J@Z","symbol_ids":["?CPlApplet@@YAJPEAUHWND__@@G_K_J@Z"]}
-{"@id":"?reserve@?$vector_nothrow@PEAUTestData@details@tip2@@@tip2@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@PEAUTestData@details@tip2@@@tip2@@QEAA_N_K@Z"]}
+{"@id":"?reserve@?$vector_nothrow@PEAUTestData@details@tip2@@@tip2@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@PEAUTestData@details@tip2@@@tip2@@QEAA_N_K@Z","?reserve@?$vector_nothrow@Uchange_sequence@fc@@@fc@@QEAA_N_K@Z"]}
 {"@id":"AppCacheGetFallbackUrl","symbol_ids":["AppCacheGetFallbackUrl"]}
 {"@id":"AuditSetGlobalSaclW","symbol_ids":["AuditSetGlobalSaclW"]}
 {"@id":"BasepCreateBnoIsolationSymbolicLinks","symbol_ids":["BasepCreateBnoIsolationSymbolicLinks"]}

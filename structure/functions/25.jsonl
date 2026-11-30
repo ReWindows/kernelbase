@@ -1,4 +1,5 @@
 {"@id":"<lambda_e1223ddafb89013a0364618988eda786>::operator()","symbol_ids":["<lambda_e1223ddafb89013a0364618988eda786>::operator()"]}
+{"@id":"??$Status@AEAIAEAI@FeatureTuningClientTelemetryCore@details@fc@@SAXAEAI0@Z","symbol_ids":["??$Status@AEAIAEAI@FeatureTuningClientTelemetryCore@details@fc@@SAXAEAI0@Z"]}
 {"@id":"??1?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0A@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0A@$04@@IEAA@XZ","symbol_ids":["??1?$_TlgActivityBase@V?$TraceLoggingThreadActivity@$1?g_hAppmodelRuntimeProvider@@3QEBU_tlgProvider_t@@EB$0A@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0A@$04@@IEAA@XZ","_TlgActivityBase<TraceLoggingThreadActivity<&g_hAppmodelRuntimeProvider,0,5,_TlgReflectorTag_Param0IsHProvider>,0,5>::~_TlgActivityBase<TraceLoggingThreadActivity<&g_hAppmodelRuntimeProvider,0,5,_TlgReflectorTag_Param0IsHProvider>,0,5>"]}
 {"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
 {"@id":"??1ProcessTestData@details@tip2@@QEAA@XZ","symbol_ids":["??1ProcessTestData@details@tip2@@QEAA@XZ"]}
@@ -8,6 +9,7 @@
 {"@id":"?NtSidToString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z","symbol_ids":["?NtSidToString@Security@Common@@YAJPEAXPEAPEAGPEAK@Z"]}
 {"@id":"?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z","symbol_ids":["?ProcessorArchitectureParseString@Common@@YAJPEBG_KPEAI@Z","Common::ProcessorArchitectureParseString"]}
 {"@id":"?ReleaseTestHandle@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAAXAEAUStoredTestData@23@PEAUStoredProps@23@@Z","symbol_ids":["?ReleaseTestHandle@?$DurableTestManager@VTipRegistryStorage@details@tip2@@@details@tip2@@AEAAXAEAUStoredTestData@23@PEAUStoredProps@23@@Z"]}
+{"@id":"?reserve@?$vector_nothrow@Usubscription@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N_K@Z","symbol_ids":["?reserve@?$vector_nothrow@Usubscription@?$config_api@Vregistry_store@fc@@@fc@@@fc@@QEAA_N_K@Z"]}
 {"@id":"ASN1BEREncRemoveZeroBits","symbol_ids":["ASN1BEREncRemoveZeroBits"]}
 {"@id":"BasepRemotePrefetchSource","symbol_ids":["BasepRemotePrefetchSource"]}
 {"@id":"CM_Disconnect_Machine#1","symbol_ids":["CM_Disconnect_Machine"]}
