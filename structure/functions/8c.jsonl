@@ -4,9 +4,9 @@
 {"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z","symbol_ids":["?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"]}
 {"@id":"?TipHookProcessLifecycle@@YAXXZ","symbol_ids":["?TipHookProcessLifecycle@@YAXXZ"]}
 {"@id":"?Verify@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ESU_AddDependencyToProcessPackageGraph_Update@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ESU_AddDependencyToProcessPackageGraph_Update@@@details@wil@@QEAA_NXZ"]}
 {"@id":"AppPolicyGetShowDeveloperDiagnostic","symbol_ids":["AppPolicyGetShowDeveloperDiagnostic"]}
 {"@id":"ApplicationUserModelIdFromProductId","symbol_ids":["ApplicationUserModelIdFromProductId","DabInitialize","DfsrAbortDemotionW","DfsrAbortPromotionW","DfsrCommitDemotionW","DfsrCommitPromotionW","DfsrDeleteSysvolMember","DfsrPrepareForDemotionUsingCredW","DfsrPrepareForDemotionW","DfsrPrepareForPromotionW","DfsrStartDemotionW","DfsrStartPromotionW","DfsrWaitForDemotionW","DfsrWaitForPromotionW","PackageFullNameFromProductId","PackageIdFromProductId","PackageRelativeApplicationIdFromProductId","ProductIdFromPackageFamilyName","SaferiRegisterExtensionDll"]}
+{"@id":"BasepGetSecurityToPrefetchSource","symbol_ids":["BasepGetSecurityToPrefetchSource"]}
 {"@id":"BasepGetVolumeDosLetterNameFromNTName","symbol_ids":["BasepGetVolumeDosLetterNameFromNTName"]}
 {"@id":"CreateSemaphoreExW","symbol_ids":["CreateSemaphoreExW"]}
 {"@id":"ForceSyncFgPolicyInternal","symbol_ids":["ForceSyncFgPolicyInternal"]}

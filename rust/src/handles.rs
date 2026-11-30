@@ -5,12 +5,6 @@
 pub struct ARI { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ARI_AutoPtrAriHeap_class_ARI__ProcessPackageGraphEntry { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ARI_AutoPtrAriHeap_unsigned_short { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ARI_CreateProcessExtensions { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -111,15 +105,6 @@ pub struct Common_AutoPtr_class_Common__StringBuffer__void____cdecl_Common__Auto
 
 #[repr(C)]
 pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__AutoPtrDeallocate_struct__SID______struct__SID { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Common_AutoPtr_unsigned_short__void____cdecl_ARI__AutoPtrAriHeapDeallocate_unsigned_short______unsigned_short { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Common_AutoRtlReaderLock { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Common_AutoRtlWriterLock { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_Base32Encoding { _opaque: [u8; 0] }
@@ -362,9 +347,6 @@ pub struct tip_details_ExpiredTestContext { _opaque: [u8; 0] }
 pub struct tip_details_PersistedRegistryKeyPath { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_details_ProcessTestData { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct tip_details_ProcessTestManager { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -410,12 +392,6 @@ pub struct tip_details_abi_allocator_unsigned_int { _opaque: [u8; 0] }
 pub struct tip_details_abi_allocator_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct tip_vector_nothrow_struct_tip__details__AggregateReport { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct tip_vector_nothrow_struct_tip__details__TestData { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct tson { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -432,9 +408,6 @@ pub struct tson_details_stack_enum_tson__details__json_writer__node_type { _opaq
 
 #[repr(C)]
 pub struct tson_json_write_buffer { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct tson_output_archive { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tson_read_buffer { _opaque: [u8; 0] }

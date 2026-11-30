@@ -1,6 +1,5 @@
 {"@id":"?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z","symbol_ids":["?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"]}
 {"@id":"?Enumerate@TipRegistryStorage@details@tip@@QEAA?AV?$vector@UTestIdentifierAndProps@details@tip@@U?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@std@@I@Z","symbol_ids":["?Enumerate@TipRegistryStorage@details@tip@@QEAA?AV?$vector@UTestIdentifierAndProps@details@tip@@U?$allocator@UTestIdentifierAndProps@details@tip@@@details_abi@3@@std@@I@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?PathAllocCanonicalize@@YAJPEBGW4PATHCCH_OPTIONS@@PEAPEAG@Z","symbol_ids":["?PathAllocCanonicalize@@YAJPEBGW4PATHCCH_OPTIONS@@PEAPEAG@Z","PathAllocCanonicalize"]}
 {"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z","symbol_ids":["?StringCchLengthW@@YAJPEBG_KPEA_K@Z","StringCchLengthW"]}
 {"@id":"?WininetCopyUrlForParse@@YAJPEAVShStrW@@PEBG@Z","symbol_ids":["?WininetCopyUrlForParse@@YAJPEAVShStrW@@PEBG@Z","WininetCopyUrlForParse"]}

@@ -1,6 +1,5 @@
 {"@id":"<lambda_a4e02e672ebba7b3cb5f5619a512348f>::operator()","symbol_ids":["<lambda_a4e02e672ebba7b3cb5f5619a512348f>::operator()"]}
 {"@id":"??$StringContains@GPEBD@ReservedForLocalUse@@YA_NPEBDG@Z","symbol_ids":["??$StringContains@GPEBD@ReservedForLocalUse@@YA_NPEBDG@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MRTResourceLoader@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MRTResourceLoader@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z","symbol_ids":["?GetSerializedBytes@StateAtom@@QEBAJPEAEPEAI@Z"]}
 {"@id":"?IsPackageFamilyInGraph@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBA_NPEBGAEAI@Z","symbol_ids":["?IsPackageFamilyInGraph@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBA_NPEBGAEAI@Z"]}
 {"@id":"?OnSRUMTimer@FeatureStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnSRUMTimer@FeatureStateManager@details@wil@@QEAAXXZ"]}
@@ -15,4 +14,3 @@
 {"@id":"VerpCheckBlock32","symbol_ids":["VerpCheckBlock32"]}
 {"@id":"glCheckFramebufferStatus","symbol_ids":["glCheckFramebufferStatus"]}
 {"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect","symbol_ids":["wil_details_FeatureReporting_ReportUsageToServiceDirect"]}
-{"@id":"wil_details_MapReportingKind","symbol_ids":["wil_details_MapReportingKind"]}

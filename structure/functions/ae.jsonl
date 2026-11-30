@@ -3,7 +3,6 @@
 {"@id":"?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z","symbol_ids":["?DeleteRange@?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAAJ_K0@Z"]}
 {"@id":"?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z","symbol_ids":["?GetSystemMetadataPath@Internal@ARI@@YAJPEAIPEAG@Z","ARI::Internal::GetSystemMetadataPath"]}
 {"@id":"?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z","symbol_ids":["?LogAppHiveLoadError@Logging@@SAJPEBGJ@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MRTResourceLoader@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MRTResourceLoader@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"GetOEMCP","symbol_ids":["GetOEMCP"]}
 {"@id":"GetPtrCalDataByEra","symbol_ids":["GetPtrCalDataByEra"]}
 {"@id":"PathCreateFromUrlAlloc","symbol_ids":["PathCreateFromUrlAlloc"]}

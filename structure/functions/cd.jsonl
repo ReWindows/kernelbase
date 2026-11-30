@@ -1,5 +1,4 @@
 {"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z","symbol_ids":["?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z","?GetObjectContext@@YAJPEAPEAUIObjectContext@@@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?IsSafe@@YAHGG@Z","symbol_ids":["?IsSafe@@YAHGG@Z"]}
 {"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z","symbol_ids":["?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"]}
 {"@id":"AppPolicyGetMediaFoundationCodecLoading","symbol_ids":["AppPolicyGetMediaFoundationCodecLoading"]}

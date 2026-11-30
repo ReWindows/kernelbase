@@ -2,7 +2,6 @@
 {"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z","symbol_ids":["?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"]}
 {"@id":"?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0I@Z","symbol_ids":["?Insert@ProcessPackageGraphEntry@ARI@@SAJPEAV12@0I@Z"]}
 {"@id":"?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z","symbol_ids":["?LookupHandlerByOrdinal@@YAP6A_JXZKPEBU_DLOAD_ORDINAL_MAP@@@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z","symbol_ids":["?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z","StringCchVPrintfW"]}
 {"@id":"BaseDllFormatMessage","symbol_ids":["BaseDllFormatMessage"]}
 {"@id":"CheckMemoryGates","symbol_ids":["CheckMemoryGates","PartitionAccessCheck"]}
@@ -12,4 +11,3 @@
 {"@id":"TZItoRTL_TZI","symbol_ids":["TZItoRTL_TZI"]}
 {"@id":"WerpSetMaxProcessHoldMilliseconds$fin$0","symbol_ids":["WerpSetMaxProcessHoldMilliseconds$fin$0"]}
 {"@id":"__imp_load_FreeGPOListInternalAWorker","symbol_ids":["__imp_load_FreeGPOListInternalAWorker"]}
-{"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath","symbol_ids":["wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"]}

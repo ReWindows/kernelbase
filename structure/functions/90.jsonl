@@ -1,6 +1,7 @@
 {"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z","symbol_ids":["?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z","ARI::DependencyMiniRepository::BuildFilenameForPackageForUserSid"]}
 {"@id":"?CheckBuiltInAccountUser@@YAJAEA_N@Z","symbol_ids":["?CheckBuiltInAccountUser@@YAJAEA_N@Z","CheckBuiltInAccountUser"]}
 {"@id":"?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"]}
+{"@id":"?wil_details_StagingConfig_AreAnyFeaturesConfigured@@YAHPEAUwil_details_StagingConfig@@@Z","symbol_ids":["?wil_details_StagingConfig_AreAnyFeaturesConfigured@@YAHPEAUwil_details_StagingConfig@@@Z"]}
 {"@id":"BaseFormatObjectAttributes","symbol_ids":["BaseFormatObjectAttributes"]}
 {"@id":"GetCurrentPackageApplicationResourcesContext","symbol_ids":["GetCurrentPackageApplicationResourcesContext"]}
 {"@id":"GetDiskFreeSpaceW","symbol_ids":["GetDiskFreeSpaceW"]}

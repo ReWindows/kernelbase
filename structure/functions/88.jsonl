@@ -1,7 +1,6 @@
 {"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z","symbol_ids":["?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z","StateContainer::DuplicateObject"]}
 {"@id":"?Equals@String@Common@@SAHPEBGK0K@Z","symbol_ids":["?Equals@String@Common@@SAHPEBGK0K@Z"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","wil::details::FeatureImpl<__WilFeatureTraits_Feature_WldpDeveloperMode>::GetCachedFeatureEnabledState"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z","symbol_ids":["?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z","StateSpace::GetStateFolder"]}
 {"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z","symbol_ids":["?PathCchStripToRootA@@YAJPEAD_K@Z"]}
 {"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z","symbol_ids":["?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"]}

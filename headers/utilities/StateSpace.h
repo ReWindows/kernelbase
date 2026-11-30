@@ -8,11 +8,11 @@ public:
     // Symbol: ?Create@StateSpace@@SAJPEAPEAV1@@Z
     static long Create(StateSpace * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z
-    static long Create(unsigned short const *, unsigned short const *, StateSpace * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Create@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z
     static long Create(void *, unsigned short const *, StateSpace * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z
+    static long Create(unsigned short const *, unsigned short const *, StateSpace * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z
     long CreateSystemAppDataRoamingSubkey(HKEY__* *);

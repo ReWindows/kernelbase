@@ -15,7 +15,6 @@
 {"@id":"HeapLock","symbol_ids":["HeapLock"]}
 {"@id":"ResetWriteWatch","symbol_ids":["ResetWriteWatch"]}
 {"@id":"StringStartsWith","symbol_ids":["StringStartsWith"]}
-{"@id":"TestRecoverResults","symbol_ids":["TestRecoverResults"]}
 {"@id":"_ParseSourceString","symbol_ids":["_ParseSourceString"]}
 {"@id":"__imp_load_QueryActCtxWWorker","symbol_ids":["__imp_load_QueryActCtxWWorker"]}
 {"@id":"`anonymous namespace'::Remover::DeleteDirectory","symbol_ids":["`anonymous namespace'::Remover::DeleteDirectory"]}

@@ -18,4 +18,3 @@
 {"@id":"UnsubscribeEdpEnabledStateChange","symbol_ids":["UnsubscribeEdpEnabledStateChange","UnsubscribeWdagEnabledStateChange"]}
 {"@id":"WintrustGetRegPolicyFlags","symbol_ids":["WintrustGetRegPolicyFlags"]}
 {"@id":"__imp_load_ProcessPrngGuid","symbol_ids":["__imp_load_ProcessPrngGuid"]}
-{"@id":"wil_details_InvalidateOnFeatureConfigurationChange","symbol_ids":["wil_details_InvalidateOnFeatureConfigurationChange"]}
