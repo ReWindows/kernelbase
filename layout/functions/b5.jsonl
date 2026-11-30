@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":254112,"/size":464,"@id":"?GetStatusForUser@Internal@ARI@@YAJPEAXPEBGPEAIPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624736,"/size":48,"@id":"BaseFlushAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44012,"/size":528,"@id":"ConsoleCreateConnectionObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800672,"/size":112,"@id":"GetProcessGroupAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800688,"/size":112,"@id":"GetProcessGroupAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96964,"/size":188,"@id":"NlsConvertStringToIntegerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16464,"/size":12,"@id":"PackageSidFromFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89152,"/size":184,"@id":"ParseURLW"}

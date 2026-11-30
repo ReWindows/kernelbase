@@ -1,3 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":756120,"/size":88,"@id":"?Close@FindFileHandle@?A0x943201d2@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434160,"/size":160,"@id":"?Create@?$StateEnumerator@VRegKeyItemFetcher@@@@SAJIPEAUtag_STATE_ENUM_ITEM@@PEAVRegKeyItemFetcher@@0PEAIPEA_NPEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20712,"/size":280,"@id":"?OpenPackage@ReservedForLocalUse@@YAJPEBGPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420428,"/size":372,"@id":"BasepSetProcessBackground"}

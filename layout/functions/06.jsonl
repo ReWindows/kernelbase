@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":751392,"/size":44,"@id":"?CleanupContextForChildProcess@?A0x14d20acf@@YAXPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751908,"/size":184,"@id":"?FormatResourceId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496496,"/size":128,"@id":"?GetMinLayoutWidth@@YAJPEAUIUri@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811472,"/size":288,"@id":"BaseDllMapResourceIdA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751956,"/size":184,"@id":"?FormatResourceId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAGPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496448,"/size":128,"@id":"?GetMinLayoutWidth@@YAJPEAUIUri@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811488,"/size":288,"@id":"BaseDllMapResourceIdA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629012,"/size":784,"@id":"BasepCsvCheckCopyChunkFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54960,"/size":92,"@id":"GetCalendar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710320,"/size":208,"@id":"GetConsoleInputExeNameA"}
@@ -9,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":308656,"/size":48,"@id":"GetSystemDefaultLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143884,"/size":944,"@id":"LocalBaseRegEnumValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474432,"/size":96,"@id":"PcwCompleteNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786176,"/size":324,"@id":"SignalObjectAndWait"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786192,"/size":324,"@id":"SignalObjectAndWait"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7824,"/size":600,"@id":"ValStateUpdate"}

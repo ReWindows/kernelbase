@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":716400,"/size":452,"@id":"?PathIsUNCExA@@YAHPEBDPEAPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495936,"/size":16,"@id":"GetOverlappedResult_Vista"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498720,"/size":96,"@id":"GetOverlappedResult_Vista"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223840,"/size":336,"@id":"GetPackageVolumeSisPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52324,"/size":172,"@id":"GetUnicodeFileInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718432,"/size":144,"@id":"PathParseIconLocationA"}

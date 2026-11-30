@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16400,"/size":64,"@id":"?WininetFixFileSlashes@@YAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273960,"/size":112,"@id":"EnumClassKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366016,"/size":48,"@id":"GetAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800784,"/size":80,"@id":"GetProcessHandleCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800800,"/size":80,"@id":"GetProcessHandleCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355824,"/size":80,"@id":"GetWindowsDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322736,"/size":512,"@id":"GlobalAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453248,"/size":64,"@id":"SetCachedSigningLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803504,"/size":128,"@id":"SetComputerNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803520,"/size":128,"@id":"SetComputerNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277728,"/size":56,"@id":"StateObjectListRemove"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453536,"/size":64,"@id":"WerGetFlags"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":71808,"/size":1144,"@id":"?BlendUrls@@YAJAEAVURL@@0PEAVURL_STRING@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444028,"/size":180,"@id":"?Create@StateSpace@@SAJPEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746164,"/size":244,"@id":"?LogDMRApplicationNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799840,"/size":156,"@id":"BasepCpuSetIdListToMasks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786848,"/size":96,"@id":"DebugActiveProcessStop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746212,"/size":244,"@id":"?LogDMRApplicationNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799856,"/size":156,"@id":"BasepCpuSetIdListToMasks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786864,"/size":96,"@id":"DebugActiveProcessStop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453648,"/size":16,"@id":"GetUserDefaultLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689232,"/size":108,"@id":"NlsConvertGroupingStringToUINT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721904,"/size":48,"@id":"PathStripToRootA"}

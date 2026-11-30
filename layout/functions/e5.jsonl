@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":227476,"/size":60,"@id":"?CaseInsensitiveCompare@String@Common@@SAHPEBGK0K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265048,"/size":84,"@id":"?SetLength@StringBuffer@Common@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794000,"/size":44,"@id":"CompareObjectHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":783968,"/size":112,"@id":"ConvertFiberToThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794016,"/size":44,"@id":"CompareObjectHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783984,"/size":112,"@id":"ConvertFiberToThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":700124,"/size":292,"@id":"DestroySortingGlobals"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240688,"/size":448,"@id":"GetFullPathNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71728,"/size":80,"@id":"GetNameHashValue"}

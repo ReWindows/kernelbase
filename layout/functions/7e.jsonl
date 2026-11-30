@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":290080,"/size":136,"@id":"??0StateSpace@@AEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":759040,"/size":192,"@id":"?Encode@UInt32@Common@@SAJKPEAGKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759056,"/size":192,"@id":"?Encode@UInt32@Common@@SAJKPEAGKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452992,"/size":48,"@id":"BaseIsAppcompatInfrastructureDisabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185164,"/size":164,"@id":"BasepCopyCheckNoBuffering"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390640,"/size":88,"@id":"CopyOffloadIsSameVolume"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277520,"/size":160,"@id":"EnumTableRemoveKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774496,"/size":48,"@id":"IsValidRelativeSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774512,"/size":48,"@id":"IsValidRelativeSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369264,"/size":1920,"@id":"MoveFileWithProgressTransactedW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18448,"/size":240,"@id":"RegSaveKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493680,"/size":32,"@id":"__imp_load_BasepGetAppCompatData"}

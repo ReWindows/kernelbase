@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22940,"/size":116,"@id":"?CreateWithSid@StateSpace@@SAJPEAXPEBGPEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739216,"/size":192,"@id":"?GetRoamingLastObservedChangeTime@StateSpace@@QEAAJPEAU_FILETIME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261496,"/size":48,"@id":"?SetLength@ByteBuffer@Common@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753312,"/size":400,"@id":"AppXGetApplicationData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753360,"/size":400,"@id":"AppXGetApplicationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140144,"/size":16,"@id":"CreateFileDowngrade_Win7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274072,"/size":232,"@id":"EnumStateSetLimits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231664,"/size":8124,"@id":"GetStagedPackageOrigin"}

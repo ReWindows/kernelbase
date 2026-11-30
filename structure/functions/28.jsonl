@@ -1,3 +1,4 @@
+{"@id":"?CleanupContextForChildProcess@?A0xf45743ba@@YAXPEAX00@Z","symbol_ids":["?CleanupContextForChildProcess@?A0xf45743ba@@YAXPEAX00@Z"]}
 {"@id":"?EdpCheckIsDpapiNgEntId@@YA_NPEBG@Z","symbol_ids":["?EdpCheckIsDpapiNgEntId@@YA_NPEBG@Z","?EdpCheckIsRmsEntId@@YA_NPEBGPEAPEBG@Z","CanOverrideScaleFactor","GetIsImmersiveColorUsingHighContrast","GetIsImmersiveExpression","SHIsLauncherSizedForced"]}
 {"@id":"?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z","symbol_ids":["?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z"]}
 {"@id":"CeipIsOptedIn","symbol_ids":["CeipIsOptedIn"]}

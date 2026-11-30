@@ -1,4 +1,5 @@
 {"@id":"?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z","symbol_ids":["?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z"]}
+{"@id":"?CleanupContextForChildProcess@?A0xf45743ba@@YAXPEAGPEAX11@Z","symbol_ids":["?CleanupContextForChildProcess@?A0xf45743ba@@YAXPEAGPEAX11@Z"]}
 {"@id":"?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z","symbol_ids":["?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z"]}
 {"@id":"?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRCorrupt@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
 {"@id":"?PathMatchSpecHelper@@YAHPEBD0K@Z","symbol_ids":["?PathMatchSpecHelper@@YAHPEBD0K@Z"]}

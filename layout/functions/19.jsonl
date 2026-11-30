@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":46204,"/size":404,"@id":"ConsoleCommitState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381380,"/size":252,"@id":"GetDateFormatInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724624,"/size":304,"@id":"GetRegistryExtensionFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784448,"/size":96,"@id":"GetThreadIdealProcessorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784464,"/size":96,"@id":"GetThreadIdealProcessorEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64352,"/size":164,"@id":"IsTokenRestricted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108848,"/size":2512,"@id":"LCMapStringEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13856,"/size":304,"@id":"NlsPadInt64ToUnicodeStr"}

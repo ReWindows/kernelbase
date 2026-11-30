@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":668704,"/size":48,"@id":"EnumSystemLocalesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411424,"/size":80,"@id":"GetExitCodeProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729008,"/size":240,"@id":"RegRestoreKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807792,"/size":176,"@id":"SetCurrentDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807808,"/size":176,"@id":"SetCurrentDirectoryA"}
