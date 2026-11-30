@@ -56,7 +56,7 @@
 {"/rva":1754712,"/size":0,"/vaddr":6444205656,"@id":"??_C@_0CD@ECJFDJME@ext?9ms?9win?9ras?9rasapi32?9l1?91?90?4d@"}
 {"/rva":1783048,"/size":0,"/vaddr":6444233992,"@id":"??_C@_0CD@KBMLCJOK@api?9ms?9win?9core?9psm?9plm?9l1?91?92?4d@"}
 {"/rva":1968000,"/size":0,"/vaddr":6444418944,"@id":"??_C@_0CE@PJFAEPLA@RpcServerUnsubscribeForNotificat@"}
-{"/rva":1607928,"/size":0,"/vaddr":6444058872,"@id":"??_C@_0CF@CBPHPBJO@D3DKMTOpenSyncObjectNtHandleFrom@"}
+{"/rva":1608136,"/size":0,"/vaddr":6444059080,"@id":"??_C@_0CF@CBPHPBJO@D3DKMTOpenSyncObjectNtHandleFrom@"}
 {"/rva":1767416,"/size":0,"/vaddr":6444218360,"@id":"??_C@_0CF@MIGFCLLN@ext?9ms?9win?9bluetooth?9apis?9l1?91?90@"}
 {"/rva":1717488,"/size":0,"/vaddr":6444168432,"@id":"??_C@_0CF@PLDINNFJ@DetermineCurrentDisplayRotationA@"}
 {"/rva":2058008,"/size":0,"/vaddr":6444508952,"@id":"??_C@_0CG@DBDIOPEA@SCardListReadersWithDeviceInstan@"}
@@ -131,7 +131,7 @@
 {"/rva":903208,"/size":612,"/vaddr":6443354152,"@id":"PerfpNotifyAndCollect"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"RIL_GetAllEmergencyNumbers"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"RIL_SetMsgInUiccStatus"}
-{"/procedure_size":10,"/rva":517456,"/size":10,"/vaddr":6442968400,"@id":"SHGetItemFromObject"}
+{"/procedure_size":10,"/rva":517440,"/size":10,"/vaddr":6442968384,"@id":"SHGetItemFromObject"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SamCreateAliasInDomain"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SamEnumerateAliasesInDomain"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SamSetSecurityObject"}

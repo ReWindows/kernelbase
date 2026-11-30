@@ -126,7 +126,7 @@
 {"/rva":767612,"/size":212,"/vaddr":6443218556,"@id":"NlsEnumUnicodeToAnsi"}
 {"/rva":515824,"/size":0,"/vaddr":6442966768,"@id":"NuipStreamReleaseFrame"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"PFXIsPFXBlob"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"PSFormatPropertyValue"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"PSFormatPropertyValue"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"PSPropertyBag_WriteULONGLONG"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"PathGetCharTypeW"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PeerGroupUnregisterEvent"}

@@ -22,7 +22,7 @@
 {"/rva":1691536,"/size":0,"/vaddr":6444142480,"@id":"??_C@_0BG@FCBKAKPB@SwitchDesktopWithFade?$AA@"}
 {"/rva":1587136,"/size":0,"/vaddr":6444038080,"@id":"??_C@_0BG@PIHMGHJ@CoVrfCheckThreadState?$AA@"}
 {"/rva":1834808,"/size":0,"/vaddr":6444285752,"@id":"??_C@_0BG@PMNMMPMD@DriverStoreConfigureW?$AA@"}
-{"/rva":1679976,"/size":0,"/vaddr":6444130920,"@id":"??_C@_0BH@FGPNPMGP@DeactivateActCtxWorker?$AA@"}
+{"/rva":1679952,"/size":0,"/vaddr":6444130896,"@id":"??_C@_0BH@FGPNPMGP@DeactivateActCtxWorker?$AA@"}
 {"/rva":1631296,"/size":0,"/vaddr":6444082240,"@id":"??_C@_0BH@GHCNPFPP@LsaLookupPrivilegeName?$AA@"}
 {"/rva":1893960,"/size":0,"/vaddr":6444344904,"@id":"??_C@_0BH@KOMAHBBB@LsaIUpdateLogonSession?$AA@"}
 {"/rva":1878448,"/size":0,"/vaddr":6444329392,"@id":"??_C@_0BH@LACLBCJA@GdipDeleteStringFormat?$AA@"}
@@ -58,7 +58,7 @@
 {"/rva":1665672,"/size":0,"/vaddr":6444116616,"@id":"??_C@_0CE@JNKPFCJK@NtGdiDdNotifyFullscreenSpriteUpd@"}
 {"/rva":2003248,"/size":0,"/vaddr":6444454192,"@id":"??_C@_0CG@BJANCLIF@SebCreateInfrastructureCondition@"}
 {"/rva":1765520,"/size":0,"/vaddr":6444216464,"@id":"??_C@_0CH@BEMEKDJ@ext?9ms?9win?9core?9psm?9service?9l1?91@"}
-{"/rva":1608192,"/size":0,"/vaddr":6444059136,"@id":"??_C@_0CJ@CILJKCOK@D3DKMTSignalSynchronizationObjec@"}
+{"/rva":1608400,"/size":0,"/vaddr":6444059344,"@id":"??_C@_0CJ@CILJKCOK@D3DKMTSignalSynchronizationObjec@"}
 {"/rva":1805456,"/size":0,"/vaddr":6444256400,"@id":"??_C@_0CK@IJALJJKI@CDPCreateActivityStoreInfoWatche@"}
 {"/rva":1960432,"/size":0,"/vaddr":6444411376,"@id":"??_C@_0DB@BDOMHOIN@PAL_ServiceQueryTransientObjectS@"}
 {"/rva":2094200,"/size":0,"/vaddr":6444545144,"@id":"??_C@_0DF@KMLANAPN@ConvertSecurityDescriptorToStrin@"}
@@ -96,7 +96,7 @@
 {"/rva":197872,"/size":48,"/vaddr":6442648816,"@id":"CloseGlobalizationUserSettingsKey"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"ConstructPartialMsgVW"}
 {"/rva":939424,"/size":80,"/vaddr":6443390368,"@id":"CreateRemoteThread"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"CreateXmlWriterOutputWithEncodingName"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"CreateXmlWriterOutputWithEncodingName"}
 {"/procedure_size":31,"/rva":962512,"/size":31,"/vaddr":6443413456,"@id":"CryptGetKeyParam#1"}
 {"/procedure_size":25,"/rva":965696,"/size":25,"/vaddr":6443416640,"@id":"D3DKMTNetDispQueryMiracastDisplayDeviceSupport"}
 {"/rva":497040,"/size":0,"/vaddr":6442947984,"@id":"DeleteProcThreadAttributeList"}
@@ -177,7 +177,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_0_AddAccessAllowedObjectAce"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_1_MakeAbsoluteSD"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_1_SetFileSecurityW"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_security_cpwl_l1_1_0_CreateProcessWithLogonW"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_security_cpwl_l1_1_0_CreateProcessWithLogonW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_credentials_l2_1_0_CredProfileLoadedEx"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"api_ms_win_security_lsalookup_l1_1_2_ReleaseIdentityProviderEnumContext"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_storage_exports_internal_l1_1_0_NeverProvidedByJunction"}
@@ -237,7 +237,7 @@
 {"/rva":546752,"/size":0,"/vaddr":6442997696,"@id":"ext_ms_win_shell_shell32_l1_2_2_SHCreateAssociationRegistration"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_shlwapi_l1_1_1_SHCreateWorkerWindowW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_shlwapi_l1_1_2_SHGetShellKeyEx"}
-{"/rva":547104,"/size":32,"/vaddr":6442998048,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_GetConfigForceNotDomainJoined"}
+{"/rva":547136,"/size":32,"/vaddr":6442998080,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_GetConfigForceNotDomainJoined"}
 {"/rva":1740296,"/size":0,"/vaddr":6444191240,"@id":"iFirstDayOfWeek_buffer"}
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"mmdDevGetInterfaceIdFromMMDevice"}
 {"/rva":509712,"/size":0,"/vaddr":6442960656,"@id":"sqlite3_vmprintf"}

@@ -10,7 +10,7 @@
 {"/rva":1799464,"/size":0,"/vaddr":6444250408,"@id":"??_C@_0BB@KOCALGDH@BCryptFinishHash?$AA@"}
 {"/rva":1916184,"/size":0,"/vaddr":6444367128,"@id":"??_C@_0BC@EPMILGLB@RatingObtainQuery?$AA@"}
 {"/rva":1837584,"/size":0,"/vaddr":6444288528,"@id":"??_C@_0BC@FDFPHPFJ@PurgeThemeHandles?$AA@"}
-{"/rva":1612216,"/size":0,"/vaddr":6444063160,"@id":"??_C@_0BC@FFDGLLNF@waveInGetDevCapsA?$AA@"}
+{"/rva":1612584,"/size":0,"/vaddr":6444063528,"@id":"??_C@_0BC@FFDGLLNF@waveInGetDevCapsA?$AA@"}
 {"/rva":1822280,"/size":0,"/vaddr":6444273224,"@id":"??_C@_0BC@OGHOAHCJ@CryptXmlGetStatus?$AA@"}
 {"/rva":1799720,"/size":0,"/vaddr":6444250664,"@id":"??_C@_0BD@EBJOLLEK@BCryptDuplicateKey?$AA@"}
 {"/rva":1994960,"/size":0,"/vaddr":6444445904,"@id":"??_C@_0BD@KACNNLLC@PathUnquoteSpacesW?$AA@"}
@@ -123,13 +123,13 @@
 {"/rva":895884,"/size":212,"/vaddr":6443346828,"@id":"McTemplateU0qjzqq"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"MprConfigInterfaceCreate"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"MprInfoBlockFind"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"PSCreatePropertyKeyStore"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"PSCreatePropertyKeyStore"}
 {"/rva":963824,"/size":0,"/vaddr":6443414768,"@id":"PathComparePaths"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"PathSetDlgItemPathW"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PeerGroupEnumRecords"}
 {"/procedure_size":25,"/rva":967168,"/size":25,"/vaddr":6443418112,"@id":"PerfStartProviderEx"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PolicyManager_GetConnectivityPolicy_AllowCellularDataRoaming"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"QueryApplicationService"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"QueryApplicationService"}
 {"/rva":121824,"/size":560,"/vaddr":6442572768,"@id":"RegCreateKeyExInternalA"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"ResolveIpNetEntry2"}
 {"/rva":480784,"/size":272,"/vaddr":6442931728,"@id":"SHRegEnumUSValueW"}
@@ -157,7 +157,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_3_CreateFileTransactedW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_shlwapi_legacy_l1_1_0_PathRemoveFileSpecW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_shlwapi_obsolete_l1_1_0_QISearch"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_QueryAllTracesW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_QueryAllTracesW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_ConvertFiberToThread"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTDestroyKeyedMutex"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_mm_mci_l1_1_0_mciSetYieldProc"}

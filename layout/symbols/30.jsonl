@@ -69,7 +69,7 @@
 {"/rva":1584120,"/size":0,"/vaddr":6444035064,"@id":"??_C@_0CO@NAPGGFKB@BiChangeApplicationStateForPacka@"}
 {"/rva":1772680,"/size":0,"/vaddr":6444223624,"@id":"??_C@_0M@DLNPLOBO@cryptsp?4dll?$AA@"}
 {"/rva":1974040,"/size":0,"/vaddr":6444424984,"@id":"??_C@_0N@DPODKCGG@SamOpenGroup?$AA@"}
-{"/rva":1591624,"/size":0,"/vaddr":6444042568,"@id":"??_C@_0N@KCFDJLIF@LoadLibraryW?$AA@"}
+{"/rva":1591952,"/size":0,"/vaddr":6444042896,"@id":"??_C@_0N@KCFDJLIF@LoadLibraryW?$AA@"}
 {"/rva":1745984,"/size":0,"/vaddr":6444196928,"@id":"??_C@_0N@LDMGIPEH@httpprxp?4dll?$AA@"}
 {"/rva":2091040,"/size":0,"/vaddr":6444541984,"@id":"??_C@_0O@FFHKABMK@InitializeSid?$AA@"}
 {"/rva":1840816,"/size":0,"/vaddr":6444291760,"@id":"??_C@_0O@FLNPEOHB@DusmQueryCost?$AA@"}
@@ -137,10 +137,10 @@
 {"/rva":516736,"/size":0,"/vaddr":6442967680,"@id":"RegWinStationQueryW"}
 {"/procedure_size":6,"/rva":516976,"/size":6,"/vaddr":6442967920,"@id":"RpcServerUnregisterIf"}
 {"/rva":515824,"/size":0,"/vaddr":6442966768,"@id":"RtwqUnjoinWorkQueue"}
-{"/procedure_size":10,"/rva":517456,"/size":10,"/vaddr":6442968400,"@id":"SHCreateShellItemArrayFromDataObject"}
+{"/procedure_size":10,"/rva":517440,"/size":10,"/vaddr":6442968384,"@id":"SHCreateShellItemArrayFromDataObject"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"SHFillRectClr"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SHGetDataFromIDListW"}
-{"/procedure_size":24,"/rva":968224,"/size":24,"/vaddr":6443419168,"@id":"SHMessageBoxCheckW"}
+{"/procedure_size":24,"/rva":968208,"/size":24,"/vaddr":6443419152,"@id":"SHMessageBoxCheckW"}
 {"/rva":494256,"/size":0,"/vaddr":6442945200,"@id":"SHSetDefaultDialogFont"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SamrOpenAlias"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SaslEnumerateProfilesA"}
@@ -179,8 +179,8 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_3_CopyFileW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_4_GetTempPathA"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"api_ms_win_core_winrt_error_l1_1_1_RoClearError"}
-{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredFree"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_RegisterServiceCtrlHandlerExA"}
+{"/rva":547200,"/size":0,"/vaddr":6442998144,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredFree"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_RegisterServiceCtrlHandlerExA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_GetConsoleWindow"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_GlobalFindAtomW"}
 {"/rva":547248,"/size":32,"/vaddr":6442998192,"@id":"api_ms_win_downlevel_ole32_l1_1_1_StringFromIID"}
@@ -224,11 +224,11 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_ntuser_menu_l1_1_0_DestroyMenu"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_ntuser_misc_l1_5_1_ShowScrollBar"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"ext_ms_win_ntuser_private_l1_1_0_LoadRemoteFonts"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_GetConfigIgnoreIASLogon"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_raschapext_eap_l1_1_0_RasChapExt_GetConfigIgnoreIASLogon"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_SystemParametersInfoA"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"ext_ms_win_security_efs_l1_1_0_EfsPlatform_SuspendNotificationsAndEncryptFile"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_security_vaultcli_l1_1_1_VaultAddItem"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardGetCardTypeProviderNameW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardGetCardTypeProviderNameW"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"ext_ms_win_session_usermgr_l1_1_0_UMgrQueryUserTokenFromName"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_2_SetupDiGetDeviceInstallParamsA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_2_SetupDiOpenDeviceInfoW"}

@@ -36,7 +36,7 @@
 {"/rva":1622200,"/size":0,"/vaddr":6444073144,"@id":"??_C@_0BL@HDBAAGCH@STORAGE_SHConfirmOperation?$AA@"}
 {"/rva":1671952,"/size":0,"/vaddr":6444122896,"@id":"??_C@_0BL@IJINKLCG@NtGdiStretchDIBitsInternal?$AA@"}
 {"/rva":2044672,"/size":0,"/vaddr":6444495616,"@id":"??_C@_0BL@IKGNECAP@WIMRegisterMessageCallback?$AA@"}
-{"/rva":1632480,"/size":0,"/vaddr":6444083424,"@id":"??_C@_0BM@FDEGMNNN@FreeAppExecutionAliasInfoEx?$AA@"}
+{"/rva":1632584,"/size":0,"/vaddr":6444083528,"@id":"??_C@_0BM@FDEGMNNN@FreeAppExecutionAliasInfoEx?$AA@"}
 {"/rva":1893632,"/size":0,"/vaddr":6444344576,"@id":"??_C@_0BM@PHLPEEPH@DsDeregisterDnsHostRecordsW?$AA@"}
 {"/rva":1624832,"/size":0,"/vaddr":6444075776,"@id":"??_C@_0BO@KEHLJICJ@Global_WindowsStorage_hwndSCN?$AA@"}
 {"/rva":1592664,"/size":0,"/vaddr":6444043608,"@id":"??_C@_0BO@KGBPOKHL@CreateSymbolicLinkTransactedW?$AA@"}
@@ -125,7 +125,7 @@
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"NgcCredProvEnumLogonKeys"}
 {"/rva":966080,"/size":0,"/vaddr":6443417024,"@id":"NgcFidoAuthenticatorMakeCredential"}
 {"/rva":966080,"/size":0,"/vaddr":6443417024,"@id":"NgcShellRequestReboot"}
-{"/rva":517456,"/size":0,"/vaddr":6442968400,"@id":"PSPropertyBag_ReadBSTR"}
+{"/rva":517440,"/size":0,"/vaddr":6442968384,"@id":"PSPropertyBag_ReadBSTR"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"PSPropertyBag_WriteLONG"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PimIMClient_LoadAggregateCache"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"RIL_GetPositionInfo"}
@@ -164,7 +164,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_privateprofile_l1_1_0_GetProfileStringA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_privateprofile_l1_1_1_WritePrivateProfileStringA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_shlwapi_obsolete_l1_1_0_StrToIntExW"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredGetSessionTypes"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_CredGetSessionTypes"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_AddAtomW"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"api_ms_win_downlevel_ole32_l1_1_0_FreePropVariantArray"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTWaitForVerticalBlankEvent"}

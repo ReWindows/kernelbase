@@ -163,12 +163,12 @@
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsCompareStringOrdinal"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_LocalAlloc"}
 {"/rva":547248,"/size":0,"/vaddr":6442998192,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CLSIDFromProgID"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHDeleteKeyW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHDeleteKeyW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTDestroyDCFromMemory"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_mm_mci_l1_1_0_mciGetYieldProc"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_5_InternalEnumThreadWindows"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_1_0_CreateRestrictedToken"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_security_cpwl_l1_1_0_CreateProcessWithTokenW"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_security_cpwl_l1_1_0_CreateProcessWithTokenW"}
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"api_ms_win_service_private_l1_1_2_I_ScQueryServiceConfig"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"api_ms_win_shell_shellfolders_l1_1_0_SHGetFolderPathA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHGetRestriction"}

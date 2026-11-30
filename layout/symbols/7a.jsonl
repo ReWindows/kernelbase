@@ -137,7 +137,7 @@
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"NetworkIsolationDeleteAppContainer"}
 {"/rva":966080,"/size":0,"/vaddr":6443417024,"@id":"NgcGetKeyAttestationForUserIdKey"}
 {"/rva":966080,"/size":0,"/vaddr":6443417024,"@id":"NgcGetSymmetricPopKeyTransportKey"}
-{"/rva":517456,"/size":0,"/vaddr":6442968400,"@id":"PSPropertyBag_ReadULONGLONG"}
+{"/rva":517440,"/size":0,"/vaddr":6442968384,"@id":"PSPropertyBag_ReadULONGLONG"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PeerCollabInviteContact"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PeerGraphGetProperties"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PeerNameToPeerHostName"}
@@ -148,7 +148,7 @@
 {"/procedure_size":15,"/rva":517008,"/size":15,"/vaddr":6442967952,"@id":"RpcErrorAddRecord"}
 {"/rva":515824,"/size":0,"/vaddr":6442966768,"@id":"RtwqGetWorkQueueMMCSSClass"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"SHGetFileDescriptionW"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"SHGetPropertyStoreFromIDList"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"SHGetPropertyStoreFromIDList"}
 {"/rva":494256,"/size":0,"/vaddr":6442945200,"@id":"SHUnregisterClassesW"}
 {"/procedure_size":6,"/rva":963232,"/size":6,"/vaddr":6443414176,"@id":"SafeArrayAccessData"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"SampAcquireReadLock"}

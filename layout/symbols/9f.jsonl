@@ -19,7 +19,7 @@
 {"/rva":1705952,"/size":0,"/vaddr":6444156896,"@id":"??_C@_0BF@EOFGDKK@SHSysErrorMessageBox?$AA@"}
 {"/rva":1810736,"/size":0,"/vaddr":6444261680,"@id":"??_C@_0BF@IABGBOLM@InitCommonControlsEx?$AA@"}
 {"/rva":1805912,"/size":0,"/vaddr":6444256856,"@id":"??_C@_0BF@POFHGHIH@MAPI_CompareEntryIDs?$AA@"}
-{"/rva":1689640,"/size":0,"/vaddr":6444140584,"@id":"??_C@_0BG@LFAHCLGP@CopyAcceleratorTableW?$AA@"}
+{"/rva":1689608,"/size":0,"/vaddr":6444140552,"@id":"??_C@_0BG@LFAHCLGP@CopyAcceleratorTableW?$AA@"}
 {"/rva":2010656,"/size":0,"/vaddr":6444461600,"@id":"??_C@_0BG@NOOFNMLO@TcEnumerateInterfaces?$AA@"}
 {"/rva":2080072,"/size":0,"/vaddr":6444531016,"@id":"??_C@_0BG@PLKANCO@WSCUnInstallNameSpace?$AA@"}
 {"/rva":1946720,"/size":0,"/vaddr":6444397664,"@id":"??_C@_0BH@NLGDKFKC@PeerGraphRegisterEvent?$AA@"}
@@ -58,7 +58,7 @@
 {"/rva":1605608,"/size":0,"/vaddr":6444056552,"@id":"??_C@_0CD@IEOFIGAE@D3DKMTGetContextSchedulingPriori@"}
 {"/rva":1678280,"/size":0,"/vaddr":6444129224,"@id":"??_C@_0CD@NEFGNFKJ@HcsUnregisterComputeSystemCallba@"}
 {"/rva":1756288,"/size":0,"/vaddr":6444207232,"@id":"??_C@_0CE@FDHJNFAM@ext?9ms?9win?9ntuser?9window?9l1?91?92?4@"}
-{"/rva":1703624,"/size":0,"/vaddr":6444154568,"@id":"??_C@_0CE@FHBLHGN@UMgrGetImpersonationTokenForCont@"}
+{"/rva":1703920,"/size":0,"/vaddr":6444154864,"@id":"??_C@_0CE@FHBLHGN@UMgrGetImpersonationTokenForCont@"}
 {"/rva":1707064,"/size":0,"/vaddr":6444158008,"@id":"??_C@_0CE@OHDHGBDD@SHELL32_CLocationContextMenu_Cre@"}
 {"/rva":1755168,"/size":0,"/vaddr":6444206112,"@id":"??_C@_0CH@GNGNNBMO@ext?9ms?9win?9printer?9winspool?9l1?91@"}
 {"/rva":2044128,"/size":0,"/vaddr":6444495072,"@id":"??_C@_0CI@FEPPHFAC@WFDSConMgrConfigureFirewallForIn@"}
@@ -93,7 +93,7 @@
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CertSetCertificateContextProperty"}
 {"/procedure_size":141,"/rva":37320,"/size":141,"/vaddr":6442488264,"@id":"Common::RegistryKey::CreateSubKey"}
 {"/rva":186656,"/size":112,"/vaddr":6442637600,"@id":"ConsoleCallServerWithBuffers"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"CreateXmlWriterOutputWithEncodingCodePage"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"CreateXmlWriterOutputWithEncodingCodePage"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"DeletePortW"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"DeleteSecurityContext"}
 {"/procedure_size":6,"/rva":515824,"/size":6,"/vaddr":6442966768,"@id":"DevCreateObjectQueryFromIds"}
@@ -140,7 +140,7 @@
 {"/procedure_size":22,"/rva":964064,"/size":22,"/vaddr":6443415008,"@id":"ReleaseLayeredRef"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"RetrieveUrlCacheEntryFileA"}
 {"/rva":515824,"/size":0,"/vaddr":6442966768,"@id":"RtwqSetDeadline2"}
-{"/rva":968000,"/size":0,"/vaddr":6443418944,"@id":"SHGlobalCounterIncrement"}
+{"/rva":967984,"/size":0,"/vaddr":6443418928,"@id":"SHGlobalCounterIncrement"}
 {"/rva":494256,"/size":0,"/vaddr":6442945200,"@id":"SHGlobalCounterSetValue"}
 {"/rva":381104,"/size":176,"/vaddr":6442832048,"@id":"SetHandleInformation"}
 {"/rva":509712,"/size":0,"/vaddr":6442960656,"@id":"SettingSync_IsAllowedByGroupPolicy"}
@@ -176,7 +176,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_2_GetPointerCursorId"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_1_ImpersonateAnonymousToken"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_service_management_l1_1_0_ControlServiceExW"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_shcore_registry_l1_1_1_SHSetValueW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_shcore_registry_l1_1_1_SHSetValueW"}
 {"/rva":981328,"/size":0,"/vaddr":6443432272,"@id":"c_PmapEntries_api_ms_win_appmodel_runtime_l1_1_2"}
 {"/rva":1107120,"/size":0,"/vaddr":6443558064,"@id":"c_PmapEntries_ext_ms_win_core_app_package_registration_l1_1_1"}
 {"/rva":1109504,"/size":0,"/vaddr":6443560448,"@id":"c_PmapEntries_ext_ms_win_core_stateseparationext_l1_1_0"}

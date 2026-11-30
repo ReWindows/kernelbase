@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":222656,"/size":192,"@id":"StrCmpW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":971376,"/size":44,"@id":"WTSEnumerateProcessesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":546331,"/size":12,"@id":"__imp_load_EfsClientQueryProtectors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547184,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_OpenTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547104,"/size":32,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_OpenTraceW"}

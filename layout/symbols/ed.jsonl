@@ -57,7 +57,7 @@
 {"/rva":1718072,"/size":0,"/vaddr":6444169016,"@id":"??_C@_0CF@MHNDIIDC@Wwan2OpenDeviceServiceCommandSes@"}
 {"/rva":1761384,"/size":0,"/vaddr":6444212328,"@id":"??_C@_0CH@EGINDIG@ext?9ms?9win?9kernel32?9process?9l1?91@"}
 {"/rva":1625536,"/size":0,"/vaddr":6444076480,"@id":"??_C@_0CH@JIPEKINF@SHCreateShellItemArrayWithFolder@"}
-{"/rva":1608480,"/size":0,"/vaddr":6444059424,"@id":"??_C@_0CK@EBHOAPLC@D3DKMTWaitForSynchronizationObje@"}
+{"/rva":1608688,"/size":0,"/vaddr":6444059632,"@id":"??_C@_0CK@EBHOAPLC@D3DKMTWaitForSynchronizationObje@"}
 {"/rva":1694008,"/size":0,"/vaddr":6444144952,"@id":"??_C@_0L@GBGGFPEL@SQLPutData?$AA@"}
 {"/rva":1590000,"/size":0,"/vaddr":6444040944,"@id":"??_C@_0M@HMFMKMDM@GlobalAlloc?$AA@"}
 {"/rva":2072744,"/size":0,"/vaddr":6444523688,"@id":"??_C@_0M@JAAJFJLB@WlanStartAP?$AA@"}
@@ -195,7 +195,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_ntuser_window_l1_1_4_WindowFromPoint"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_printer_winspool_l1_1_2_GetPrinterDriverDirectoryW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_printer_winspool_l1_1_3_EnumPrinterDriversW"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_rastlsext_eap_l1_1_0_RasTlsExt_SelectCertificate"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_rastlsext_eap_l1_1_0_RasTlsExt_SelectCertificate"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_rtcore_gdi_rgn_l1_1_0_CreatePolygonRgn"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardAccessStartedEvent"}
 {"/rva":546784,"/size":0,"/vaddr":6442997728,"@id":"ext_ms_win_sensors_core_private_l1_1_0_SensorGetPrxData"}

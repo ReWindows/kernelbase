@@ -4,7 +4,7 @@
 {"/rva":2017632,"/size":0,"/vaddr":6444468576,"@id":"??_C@_09DEEPKLKK@ReleaseDC?$AA@"}
 {"/rva":1893888,"/size":0,"/vaddr":6444344832,"@id":"??_C@_09MOBNKCKA@LsarClose?$AA@"}
 {"/rva":1865120,"/size":0,"/vaddr":6444316064,"@id":"??_C@_09MOPCPHGB@FwSetRule?$AA@"}
-{"/rva":1591864,"/size":0,"/vaddr":6444042808,"@id":"??_C@_0BA@FKLJNBDG@SetMailslotInfo?$AA@"}
+{"/rva":1591000,"/size":0,"/vaddr":6444041944,"@id":"??_C@_0BA@FKLJNBDG@SetMailslotInfo?$AA@"}
 {"/rva":2020584,"/size":0,"/vaddr":6444471528,"@id":"??_C@_0BA@LGGPEDOH@GetDpiForWindow?$AA@"}
 {"/rva":1604368,"/size":0,"/vaddr":6444055312,"@id":"??_C@_0BA@MBJGEELF@SHQueryInfoKeyA?$AA@"}
 {"/rva":2052672,"/size":0,"/vaddr":6444503616,"@id":"??_C@_0BB@DEIKIODC@InternetAutodial?$AA@"}
@@ -21,7 +21,7 @@
 {"/rva":1974816,"/size":0,"/vaddr":6444425760,"@id":"??_C@_0BF@LLCMPBJH@SamrValidatePassword?$AA@"}
 {"/rva":2086928,"/size":0,"/vaddr":6444537872,"@id":"??_C@_0BG@MGDPGFPH@WriteEncryptedFileRaw?$AA@"}
 {"/rva":1812216,"/size":0,"/vaddr":6444263160,"@id":"??_C@_0BG@OBFFMBEE@MsgStringCreateShared?$AA@"}
-{"/rva":1591048,"/size":0,"/vaddr":6444041992,"@id":"??_C@_0BG@OEMDOHFG@DosDateTimeToFileTime?$AA@"}
+{"/rva":1591376,"/size":0,"/vaddr":6444042320,"@id":"??_C@_0BG@OEMDOHFG@DosDateTimeToFileTime?$AA@"}
 {"/rva":2060704,"/size":0,"/vaddr":6444511648,"@id":"??_C@_0BH@ELICMPEO@sqlite3_vfs_unregister?$AA@"}
 {"/rva":1630648,"/size":0,"/vaddr":6444081592,"@id":"??_C@_0BH@FHHHNJEG@Shell_FindNextReminder?$AA@"}
 {"/rva":2083384,"/size":0,"/vaddr":6444534328,"@id":"??_C@_0BH@GMEJLGLG@WTSVirtualChannelWrite?$AA@"}
@@ -140,9 +140,9 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_4_SetVolumeLabelW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_privateprofile_l1_1_0_WritePrivateProfileStringA"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"api_ms_win_core_winrt_string_l1_1_0_WindowsTrimStringStart"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_StartServiceCtrlDispatcherW"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_StartTraceA"}
-{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoFreeUnusedLibrariesEx"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_StartServiceCtrlDispatcherW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_StartTraceA"}
+{"/rva":547200,"/size":0,"/vaddr":6442998144,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoFreeUnusedLibrariesEx"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTCreateDCFromMemory"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTCreateAllocation2"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTReleaseKeyedMutex2"}

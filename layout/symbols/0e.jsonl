@@ -81,7 +81,7 @@
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"BCryptConfigureContextFunction"}
 {"/rva":2302432,"/size":0,"/vaddr":6444753376,"@id":"BaseHeapHandleTable"}
 {"/rva":751416,"/size":1220,"/vaddr":6443202360,"@id":"CheckRestrictedLocaleList"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"CreateStorageItemFromShellItem_FullTrustCaller"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"CreateStorageItemFromShellItem_FullTrustCaller"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CryptStringToBinaryW"}
 {"/procedure_size":6,"/rva":515824,"/size":6,"/vaddr":6442966768,"@id":"DafSelectCeremony"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"DnsServiceRegisterCancel"}
@@ -149,7 +149,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_rtcore_ntuser_private_l1_1_5_UndelegateInput"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_0_GetPointerPenInfo"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"api_ms_win_security_base_l1_2_2_QuerySecurityAccessMask"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_shlwapi_ie_l1_1_0_SHRegGetValueW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_shlwapi_ie_l1_1_0_SHRegGetValueW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_storage_exports_external_l1_1_0_STORAGE_CStorageItem_GetValidatedStorageItem"}
 {"/rva":1068976,"/size":0,"/vaddr":6443519920,"@id":"c_PmapEntries_api_ms_win_shcore_registry_l1_1_0"}
 {"/rva":1084848,"/size":0,"/vaddr":6443535792,"@id":"c_PmapEntries_ext_ms_win_appcompat_aepic_l1_1_0"}

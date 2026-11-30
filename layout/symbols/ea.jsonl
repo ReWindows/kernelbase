@@ -41,7 +41,7 @@
 {"/rva":1887440,"/size":0,"/vaddr":6444338384,"@id":"??_C@_0BL@JCMDFNLD@NhGetInterfaceNameFromGuid?$AA@"}
 {"/rva":2066984,"/size":0,"/vaddr":6444517928,"@id":"??_C@_0BL@JPAIECLK@WinStationTerminateProcess?$AA@"}
 {"/rva":1637664,"/size":0,"/vaddr":6444088608,"@id":"??_C@_0BL@LPNBALEH@IsWinmmGetPnpInfoSupported?$AA@"}
-{"/rva":1591752,"/size":0,"/vaddr":6444042696,"@id":"??_C@_0BM@ONKCFHFK@RegisterWaitForSingleObject?$AA@"}
+{"/rva":1590888,"/size":0,"/vaddr":6444041832,"@id":"??_C@_0BM@ONKCFHFK@RegisterWaitForSingleObject?$AA@"}
 {"/rva":2061928,"/size":0,"/vaddr":6444512872,"@id":"??_C@_0BN@ICCPOCMG@sqlite3_rtree_query_callback?$AA@"}
 {"/rva":1956144,"/size":0,"/vaddr":6444407088,"@id":"??_C@_0BO@FAFFJPGM@PropVariantToInt32VectorAlloc?$AA@"}
 {"/rva":2028656,"/size":0,"/vaddr":6444479600,"@id":"??_C@_0BO@FEEHHHOM@GetThemeDocumentationProperty?$AA@"}
@@ -112,7 +112,7 @@
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"RevokeFormatEnumerator"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"RmAccessCheck"}
 {"/rva":430260,"/size":256,"/vaddr":6442881204,"@id":"RtlStringCbPrintfExW"}
-{"/procedure_size":10,"/rva":517584,"/size":10,"/vaddr":6442968528,"@id":"SHCreateShellFolderView"}
+{"/procedure_size":10,"/rva":517568,"/size":10,"/vaddr":6442968512,"@id":"SHCreateShellFolderView"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SHEnumerateUnreadMailAccountsW"}
 {"/procedure_size":208,"/rva":312096,"/size":208,"/vaddr":6442763040,"@id":"SHUrlGetPart"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SLGetApplicationInformation"}
@@ -189,7 +189,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_odbc_odbc32_l1_1_0_SQLBindParameter"}
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"ext_ms_win_ras_rasapi32_l1_1_1_RasGetConnectionStatistics"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_rtcore_ntuser_iam_l1_1_1_ClearForeground"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardEstablishContext"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardEstablishContext"}
 {"/rva":546784,"/size":0,"/vaddr":6442997728,"@id":"ext_ms_win_sensors_core_private_l1_1_2_SensorStartCollection"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"ext_ms_win_session_usermgr_l1_2_0_UMgrLaunchShell"}
 {"/rva":546752,"/size":0,"/vaddr":6442997696,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_RegisterForPackageLifeCycleNotification"}

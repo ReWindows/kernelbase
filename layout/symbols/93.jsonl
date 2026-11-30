@@ -125,7 +125,7 @@
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"HTTP2SocketTransportChannel__ReceiveComplete"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"HTTP_Recv"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"IAS_Close"}
-{"/rva":517584,"/size":0,"/vaddr":6442968528,"@id":"IStream_ReadStrLong"}
+{"/rva":517568,"/size":0,"/vaddr":6442968512,"@id":"IStream_ReadStrLong"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"IntPstMapCertificateToProvider"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"IsDPLInEffect"}
 {"/rva":787284,"/size":132,"/vaddr":6443238228,"@id":"IsValidCurrencyFormat"}
@@ -143,7 +143,7 @@
 {"/rva":508452,"/size":220,"/vaddr":6442959396,"@id":"RtlStringCchCatW"}
 {"/rva":515824,"/size":0,"/vaddr":6442966768,"@id":"RtwqPutWorkItem"}
 {"/procedure_size":15,"/rva":515536,"/size":15,"/vaddr":6442966480,"@id":"SHCoCreateInstance"}
-{"/procedure_size":10,"/rva":517584,"/size":10,"/vaddr":6442968528,"@id":"SHCreateConditionFactory"}
+{"/procedure_size":10,"/rva":517568,"/size":10,"/vaddr":6442968512,"@id":"SHCreateConditionFactory"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"SHLogILFromFSIL"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SampRemoveUserFromGroup"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SamrCloseHandle"}
@@ -193,7 +193,7 @@
 {"/rva":1072832,"/size":0,"/vaddr":6443523776,"@id":"c_OmapEntries_api_ms_win_shlwapi_winrt_storage_l1_1_0"}
 {"/rva":1213872,"/size":0,"/vaddr":6443664816,"@id":"c_OmapEntries_ext_ms_win_rtcore_ntuser_cursor_l1_1_0"}
 {"/rva":1296992,"/size":0,"/vaddr":6443747936,"@id":"c_Omap_coml2"}
-{"/rva":1235520,"/size":0,"/vaddr":6443686464,"@id":"c_Omap_ext_ms_win_shell_shell32_l1_2_2"}
+{"/rva":1235904,"/size":0,"/vaddr":6443686848,"@id":"c_Omap_ext_ms_win_shell_shell32_l1_2_2"}
 {"/rva":1095264,"/size":0,"/vaddr":6443546208,"@id":"c_PmapEntries_ext_ms_win_branding_winbrand_l1_1_2"}
 {"/rva":1151056,"/size":0,"/vaddr":6443602000,"@id":"c_PmapEntries_ext_ms_win_gdi_metafile_l1_1_2"}
 {"/rva":1232880,"/size":0,"/vaddr":6443683824,"@id":"c_PmapEntries_ext_ms_win_shell_propsys_l1_1_0"}

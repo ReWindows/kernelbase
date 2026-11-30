@@ -14,7 +14,7 @@
 {"/rva":1658192,"/size":0,"/vaddr":6444109136,"@id":"??_C@_0BB@KFBCPFEM@CopyEnhMetaFileA?$AA@"}
 {"/rva":1889080,"/size":0,"/vaddr":6444340024,"@id":"??_C@_0BC@BDMDHCCA@DeleteIpNetEntry2?$AA@"}
 {"/rva":1687560,"/size":0,"/vaddr":6444138504,"@id":"??_C@_0BC@FPFOPDNN@RadioDeviceCreate?$AA@"}
-{"/rva":1612768,"/size":0,"/vaddr":6444063712,"@id":"??_C@_0BC@KLHCNPMF@midiInGetDevCapsA?$AA@"}
+{"/rva":1611800,"/size":0,"/vaddr":6444062744,"@id":"??_C@_0BC@KLHCNPMF@midiInGetDevCapsA?$AA@"}
 {"/rva":1809120,"/size":0,"/vaddr":6444260064,"@id":"??_C@_0BD@IIIBKPDH@CfUnlockProperties?$AA@"}
 {"/rva":1643664,"/size":0,"/vaddr":6444094608,"@id":"??_C@_0BD@KMCAMJCJ@LaunchWindowsStore?$AA@"}
 {"/rva":1860032,"/size":0,"/vaddr":6444310976,"@id":"??_C@_0BD@KNHJJPIK@IsCSRuleTunnelMode?$AA@"}
@@ -98,7 +98,7 @@
 {"/procedure_size":49,"/rva":323032,"/size":49,"/vaddr":6442773976,"@id":"Common::ByteBuffer::SetLength"}
 {"/rva":724268,"/size":1556,"/vaddr":6443175212,"@id":"CopyNameGraftNow"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"CreateDataAdviseHolder"}
-{"/procedure_size":15,"/rva":517472,"/size":15,"/vaddr":6442968416,"@id":"CreateInfoTipFromItem2"}
+{"/procedure_size":15,"/rva":517456,"/size":15,"/vaddr":6442968400,"@id":"CreateInfoTipFromItem2"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"CreatePropertySheetPageW"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CryptCATAdminAcquireContext2"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CryptDecodeObject"}
@@ -139,7 +139,7 @@
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"RasSrvHangupConnection"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"ReadEventLogW"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"RegQueryInfoKeyW#1"}
-{"/procedure_size":14,"/rva":967808,"/size":14,"/vaddr":6443418752,"@id":"SHGetFolderPathA"}
+{"/procedure_size":14,"/rva":967792,"/size":14,"/vaddr":6443418736,"@id":"SHGetFolderPathA"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"SKAllocValueW"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SLGetAuthenticationResult"}
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"SetFileHandleAppContainer"}

@@ -127,7 +127,7 @@
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"RegisterFormatEnumerator"}
 {"/rva":923104,"/size":16,"/vaddr":6443374048,"@id":"ResolveDelayLoadsFromDll"}
 {"/procedure_size":15,"/rva":966656,"/size":15,"/vaddr":6443417600,"@id":"SHKnownFolderFromCSIDL"}
-{"/rva":967904,"/size":32,"/vaddr":6443418848,"@id":"SHMapIDListToSystemImageListIndexAsync"}
+{"/rva":967888,"/size":32,"/vaddr":6443418832,"@id":"SHMapIDListToSystemImageListIndexAsync"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SLDepositOfflineConfirmationId"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SampDeReferenceContext"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SampImpersonateClient"}
@@ -168,12 +168,12 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_credentials_l2_1_0_CredpDecodeCredential"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_cryptoapi_l1_1_0_CryptVerifySignatureW"}
 {"/rva":547408,"/size":0,"/vaddr":6442998352,"@id":"api_ms_win_security_provider_l1_1_0_GetExplicitEntriesFromAclW"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_shcore_registry_l1_1_0_SHEnumValueA"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_shcore_registry_l1_1_0_SHEnumValueA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SKGetValueW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_storage_exports_internal_l1_1_0_Global_WindowsStorage_Untyped_rgshil"}
 {"/rva":1344400,"/size":0,"/vaddr":6443795344,"@id":"c_PmapEntries_efsadu"}
-{"/rva":1170400,"/size":0,"/vaddr":6443621344,"@id":"c_PmapEntries_ext_ms_win_mrmcorer_environment_l1_1_0"}
-{"/rva":1210720,"/size":0,"/vaddr":6443661664,"@id":"c_PmapEntries_ext_ms_win_ras_tapi32_l1_1_0"}
+{"/rva":1170432,"/size":0,"/vaddr":6443621376,"@id":"c_PmapEntries_ext_ms_win_mrmcorer_environment_l1_1_0"}
+{"/rva":1210704,"/size":0,"/vaddr":6443661648,"@id":"c_PmapEntries_ext_ms_win_ras_tapi32_l1_1_0"}
 {"/rva":1219536,"/size":0,"/vaddr":6443670480,"@id":"c_PmapEntries_ext_ms_win_security_chambers_l1_1_1"}
 {"/rva":1106512,"/size":0,"/vaddr":6443557456,"@id":"c_Pmap_ext_ms_win_com_psmregister_l1_2_2"}
 {"/rva":1171840,"/size":0,"/vaddr":6443622784,"@id":"c_Pmap_ext_ms_win_msa_user_l1_1_1"}

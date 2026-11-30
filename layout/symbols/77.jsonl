@@ -157,8 +157,8 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_1_LoadLibraryW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_3_GetCompressedFileSizeTransactedW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_toolhelp_l1_1_0_Process32FirstW"}
-{"/rva":547184,"/size":32,"/vaddr":6442998128,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_OpenTraceW"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_RegisterTraceGuidsA"}
+{"/rva":547104,"/size":32,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_OpenTraceW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_RegisterTraceGuidsA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_GetPrivateProfileStringA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTReclaimAllocations"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTSetAllocationPriority"}
@@ -174,13 +174,13 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_2_GetKernelObjectSecurity"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_service_management_l2_1_0_QueryServiceConfig2W"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shcore_path_l1_1_0_PathBuildRootW"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_shcore_registry_l1_1_1_SHQueryValueExW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_shcore_registry_l1_1_1_SHQueryValueExW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHGetViewStatePropertyBag"}
 {"/rva":1296304,"/size":0,"/vaddr":6443747248,"@id":"c_Omap_devmgr"}
 {"/rva":1295088,"/size":0,"/vaddr":6443746032,"@id":"c_Omap_gdi32"}
 {"/rva":977840,"/size":0,"/vaddr":6443428784,"@id":"c_PmapEntries_api_ms_win_appmodel_runtime_internal_l1_1_2"}
 {"/rva":999040,"/size":0,"/vaddr":6443449984,"@id":"c_PmapEntries_api_ms_win_core_featurestaging_l1_1_1"}
-{"/rva":1008704,"/size":0,"/vaddr":6443459648,"@id":"c_PmapEntries_api_ms_win_core_kernel32_private_l1_1_2"}
+{"/rva":1008688,"/size":0,"/vaddr":6443459632,"@id":"c_PmapEntries_api_ms_win_core_kernel32_private_l1_1_2"}
 {"/rva":1119408,"/size":0,"/vaddr":6443570352,"@id":"c_PmapEntries_ext_ms_win_gdi_dc_create_l1_1_1"}
 {"/rva":1212160,"/size":0,"/vaddr":6443663104,"@id":"c_PmapEntries_ext_ms_win_rometadata_dispenser_l1_1_0"}
 {"/rva":1223184,"/size":0,"/vaddr":6443674128,"@id":"c_PmapEntries_ext_ms_win_sensors_core_private_l1_1_2"}
@@ -212,7 +212,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_ntuser_window_l1_1_4_GetLayeredWindowAttributes"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_ntuser_window_l1_1_4_SetActiveImmersiveWindow"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_printer_winspool_l1_1_2_StartDocPrinterW"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_rastlsext_eap_l1_1_0_RasTlsExt_GetPinUserBlob"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_rastlsext_eap_l1_1_0_RasTlsExt_GetPinUserBlob"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_resources_deployment_l1_1_0_MergeRelatedPriFiles"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"ext_ms_win_setupapi_logging_l1_1_0_SetupWriteTextLog"}
 {"/rva":546752,"/size":0,"/vaddr":6442997696,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_EnumCommonTasks"}

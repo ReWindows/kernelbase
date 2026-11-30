@@ -29,7 +29,7 @@
 {"/rva":1671840,"/size":0,"/vaddr":6444122784,"@id":"??_C@_0BJ@FJIAPOK@NtGdiSetUMPDSandboxState?$AA@"}
 {"/rva":1947176,"/size":0,"/vaddr":6444398120,"@id":"??_C@_0BJ@OEFBFPKE@PeerGraphEnumConnections?$AA@"}
 {"/rva":1640704,"/size":0,"/vaddr":6444091648,"@id":"??_C@_0BK@FMLAACDA@WinBioGetProtectionPolicy?$AA@"}
-{"/rva":1674440,"/size":0,"/vaddr":6444125384,"@id":"??_C@_0BK@NBDAPPII@CreateDPIScaledDIBSection?$AA@"}
+{"/rva":1674480,"/size":0,"/vaddr":6444125424,"@id":"??_C@_0BK@NBDAPPII@CreateDPIScaledDIBSection?$AA@"}
 {"/rva":1832336,"/size":0,"/vaddr":6444283280,"@id":"??_C@_0BL@MDGFKAGA@DnsModifyRecordsInSet_UTF8?$AA@"}
 {"/rva":2094088,"/size":0,"/vaddr":6444545032,"@id":"??_C@_0BL@MFGGBCFE@ConvertStringSDToSDDomainW?$AA@"}
 {"/rva":1853336,"/size":0,"/vaddr":6444304280,"@id":"??_C@_0BM@GDKHDNAK@JetCreateTableColumnIndex2W?$AA@"}
@@ -125,14 +125,14 @@
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"RegisterBackupServices"}
 {"/rva":487280,"/size":56,"/vaddr":6442938224,"@id":"RemoveDirectoryW"}
 {"/rva":515824,"/size":0,"/vaddr":6442966768,"@id":"RtwqPutWaitingWorkItem"}
-{"/procedure_size":14,"/rva":967824,"/size":14,"/vaddr":6443418768,"@id":"SHGetFolderPathAndSubDirA"}
+{"/procedure_size":14,"/rva":967808,"/size":14,"/vaddr":6443418752,"@id":"SHGetFolderPathAndSubDirA"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SetPackageStatusBlockingForUserImplementation"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"ShellStatusHostPowerEvent"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"StartInProcTraceSession"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"StringFromIID"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"ThemeUserLogoff"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"UdmCreateSyncCallbackHandler"}
-{"/procedure_size":10,"/rva":517584,"/size":10,"/vaddr":6442968528,"@id":"VariantToStringAlloc"}
+{"/procedure_size":10,"/rva":517568,"/size":10,"/vaddr":6442968512,"@id":"VariantToStringAlloc"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"VerQueryValueA"}
 {"/procedure_size":29,"/rva":970512,"/size":29,"/vaddr":6443421456,"@id":"WdiGetScenarioInfo"}
 {"/procedure_size":169,"/rva":489200,"/size":169,"/vaddr":6442940144,"@id":"WerpHeapCreate"}

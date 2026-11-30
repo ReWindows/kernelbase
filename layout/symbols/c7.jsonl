@@ -1,4 +1,4 @@
-{"/rva":1590872,"/size":0,"/vaddr":6444041816,"@id":"??_C@_09KECPKCEO@CopyFileA?$AA@"}
+{"/rva":1591200,"/size":0,"/vaddr":6444042144,"@id":"??_C@_09KECPKCEO@CopyFileA?$AA@"}
 {"/rva":1674960,"/size":0,"/vaddr":6444125904,"@id":"??_C@_0BA@DMLEGLCO@PlayEnhMetaFile?$AA@"}
 {"/rva":2017304,"/size":0,"/vaddr":6444468248,"@id":"??_C@_0BA@EPPJKAGI@SetActiveWindow?$AA@"}
 {"/rva":1687632,"/size":0,"/vaddr":6444138576,"@id":"??_C@_0BA@OJNGPPGH@RadioDeviceStop?$AA@"}
@@ -20,7 +20,7 @@
 {"/rva":1598552,"/size":0,"/vaddr":6444049496,"@id":"??_C@_0BF@NBANBBFE@PathRenameExtensionW?$AA@"}
 {"/rva":1663544,"/size":0,"/vaddr":6444114488,"@id":"??_C@_0BF@NJBJIPKC@NtGdiCheckBitmapBits?$AA@"}
 {"/rva":1944696,"/size":0,"/vaddr":6444395640,"@id":"??_C@_0BF@PGJENCN@PeerGroupEnumMembers?$AA@"}
-{"/rva":1591104,"/size":0,"/vaddr":6444042048,"@id":"??_C@_0BG@KFDBAGBJ@FileTimeToDosDateTime?$AA@"}
+{"/rva":1591432,"/size":0,"/vaddr":6444042376,"@id":"??_C@_0BG@KFDBAGBJ@FileTimeToDosDateTime?$AA@"}
 {"/rva":1908424,"/size":0,"/vaddr":6444359368,"@id":"??_C@_0BG@NGOJBJDH@MprInfoBlockQuerySize?$AA@"}
 {"/rva":1947792,"/size":0,"/vaddr":6444398736,"@id":"??_C@_0BH@BIKGGJBC@PerfSetCounterRefValue?$AA@"}
 {"/rva":1932072,"/size":0,"/vaddr":6444383016,"@id":"??_C@_0BH@JBMJBGGE@NuipStreamGetNextFrame?$AA@"}
@@ -120,7 +120,7 @@
 {"/procedure_size":27,"/rva":967232,"/size":27,"/vaddr":6443418176,"@id":"Ndr64AsyncServerCallAll"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"NetpRemoveInitialDcRecord"}
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"PFVerifySiteDialog"}
-{"/procedure_size":10,"/rva":517456,"/size":10,"/vaddr":6442968400,"@id":"PSGetPropertyDescription"}
+{"/procedure_size":10,"/rva":517440,"/size":10,"/vaddr":6442968384,"@id":"PSGetPropertyDescription"}
 {"/procedure_size":6,"/rva":515488,"/size":6,"/vaddr":6442966432,"@id":"PcwCreateQuery#1"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PeerGraphSearchRecords"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"QOSAddSocketToFlow"}
@@ -128,7 +128,7 @@
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"RIL_SetEquipmentState"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"RasGetAutodialAddressW"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"RegReplaceKeyW"}
-{"/procedure_size":10,"/rva":517456,"/size":10,"/vaddr":6442968400,"@id":"SHGetNameFromIDList"}
+{"/procedure_size":10,"/rva":517440,"/size":10,"/vaddr":6442968384,"@id":"SHGetNameFromIDList"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SLGetGenuineInformation"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SLUnloadApplicationPolicies"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SLpGetGenuineLocal"}
@@ -212,7 +212,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_printer_winspool_l1_1_4_DeletePrinterDataExW"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"ext_ms_win_profile_userenv_l1_1_0_CreateDirectoryJunctionsForSystemWorker"}
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"ext_ms_win_ras_tapi32_l1_1_1_lineDeallocateCall"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_rastlsext_eap_l1_1_0_RasTlsExt_PackUserBlob"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_rastlsext_eap_l1_1_0_RasTlsExt_PackUserBlob"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_rtcore_ntuser_iam_l1_1_1_SetActivationFilter"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_GetSystemMetrics"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"ext_ms_win_secur32_translatename_l1_1_0_SecpFreeMemory"}

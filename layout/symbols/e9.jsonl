@@ -27,7 +27,7 @@
 {"/rva":1831232,"/size":0,"/vaddr":6444282176,"@id":"??_C@_0BG@FADAGHDK@WBXMLToTextXMLGeneric?$AA@"}
 {"/rva":1640584,"/size":0,"/vaddr":6444091528,"@id":"??_C@_0BG@KFFLIGHD@WinBioEnrollAuthorize?$AA@"}
 {"/rva":1925856,"/size":0,"/vaddr":6444376800,"@id":"??_C@_0BG@MKMENLFK@SampDsAttrFromSamAttr?$AA@"}
-{"/rva":1611944,"/size":0,"/vaddr":6444062888,"@id":"??_C@_0BH@BIHBPKJO@midiOutUnprepareHeader?$AA@"}
+{"/rva":1612312,"/size":0,"/vaddr":6444063256,"@id":"??_C@_0BH@BIHBPKJO@midiOutUnprepareHeader?$AA@"}
 {"/rva":1864768,"/size":0,"/vaddr":6444315712,"@id":"??_C@_0BH@EBPIDCPI@GetRemoteAdminSettings?$AA@"}
 {"/rva":1949576,"/size":0,"/vaddr":6444400520,"@id":"??_C@_0BH@ENNABIJA@FindMatchingContactEx2?$AA@"}
 {"/rva":1628152,"/size":0,"/vaddr":6444079096,"@id":"??_C@_0BH@MIABBPFA@EapSimExtCallRunWizard?$AA@"}
@@ -94,7 +94,7 @@
 {"/rva":77376,"/size":256,"/vaddr":6442528320,"@id":"BaseGetNamedObjectDirectory"}
 {"/rva":167940,"/size":380,"/vaddr":6442618884,"@id":"BasepSetKernelIntegrityLabel"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"BufferedPaintRenderAnimation"}
-{"/rva":517440,"/size":0,"/vaddr":6442968384,"@id":"BuildUniqueLinkName"}
+{"/rva":517424,"/size":0,"/vaddr":6442968368,"@id":"BuildUniqueLinkName"}
 {"/procedure_size":4,"/rva":515984,"/size":4,"/vaddr":6442966928,"@id":"CMP_WaitNoPendingInstallEvents"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"ConvertStringSDToSDDomainW"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
@@ -140,7 +140,7 @@
 {"/procedure_size":6,"/rva":516976,"/size":6,"/vaddr":6442967920,"@id":"RpcObjectSetType"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"RunInstallUninstallStubs"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"SHCreateLeafConditionEx"}
-{"/procedure_size":15,"/rva":517504,"/size":15,"/vaddr":6442968448,"@id":"SHGetPropertyStoreFromParsingName"}
+{"/procedure_size":15,"/rva":517488,"/size":15,"/vaddr":6442968432,"@id":"SHGetPropertyStoreFromParsingName"}
 {"/procedure_size":25,"/rva":962192,"/size":25,"/vaddr":6443413136,"@id":"SetEntriesInAclA"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"ShellIsFriendlyUIActive"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"SpFileQueueFileInUse"}
@@ -186,7 +186,7 @@
 {"/rva":1080288,"/size":0,"/vaddr":6443531232,"@id":"c_PmapEntries_ext_ms_onecore_appmodel_veventdispatcher_l1_1_0"}
 {"/rva":1194624,"/size":0,"/vaddr":6443645568,"@id":"c_PmapEntries_ext_ms_win_ntuser_rawinput_l1_1_0"}
 {"/rva":1091312,"/size":0,"/vaddr":6443542256,"@id":"c_Pmap_ext_ms_win_base_rstrtmgr_l1_1_0"}
-{"/rva":1218800,"/size":0,"/vaddr":6443669744,"@id":"c_Pmap_ext_ms_win_security_authbrokerui_l1_1_0"}
+{"/rva":1218656,"/size":0,"/vaddr":6443669600,"@id":"c_Pmap_ext_ms_win_security_authbrokerui_l1_1_0"}
 {"/rva":1294864,"/size":0,"/vaddr":6443745808,"@id":"c_Pmap_iashlpr"}
 {"/rva":1293808,"/size":0,"/vaddr":6443744752,"@id":"c_Pmap_mshtml"}
 {"/rva":547504,"/size":0,"/vaddr":6442998448,"@id":"ext_ms_win_advapi32_lsa_l1_1_2_LsaSetTrustedDomainInformation"}
@@ -220,7 +220,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_printer_winspool_l1_1_4_EnumPrinterDriversW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_printer_winspool_l1_1_4_WritePrinter"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"ext_ms_win_security_chambers_l1_1_0_DeprovisionRac"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardGetStatusChangeW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardGetStatusChangeW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_session_wtsapi32_l1_1_0_WTSEnumerateSessionsExW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_0_SetupDiEnumDeviceInfo"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_1_SetupDiCallClassInstaller"}

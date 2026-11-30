@@ -35,7 +35,7 @@
 {"/rva":1877208,"/size":0,"/vaddr":6444328152,"@id":"??_C@_0BJ@JBEMKAEK@GdipGetInterpolationMode?$AA@"}
 {"/rva":1682296,"/size":0,"/vaddr":6444133240,"@id":"??_C@_0BK@DKGMDHHP@MFNetPalUseWinINetCaching?$AA@"}
 {"/rva":1983232,"/size":0,"/vaddr":6444434176,"@id":"??_C@_0BK@HPCKPMCE@SceSetupUpdateSecurityKey?$AA@"}
-{"/rva":1607856,"/size":0,"/vaddr":6444058800,"@id":"??_C@_0BK@NAPJEBPJ@D3DKMTOpenAdapterFromLuid?$AA@"}
+{"/rva":1608064,"/size":0,"/vaddr":6444059008,"@id":"??_C@_0BK@NAPJEBPJ@D3DKMTOpenAdapterFromLuid?$AA@"}
 {"/rva":2071312,"/size":0,"/vaddr":6444522256,"@id":"??_C@_0BL@IIEFNNKO@LogonIdFromWinStationNameA?$AA@"}
 {"/rva":1716384,"/size":0,"/vaddr":6444167328,"@id":"??_C@_0BL@KIBLIBGE@IsCurrentNetworkNotTracked?$AA@"}
 {"/rva":2013864,"/size":0,"/vaddr":6444464808,"@id":"??_C@_0BL@LHMKJCDA@RegisterBindStatusCallback?$AA@"}
@@ -138,7 +138,7 @@
 {"/procedure_size":15,"/rva":967360,"/size":15,"/vaddr":6443418304,"@id":"RpcServerUnsubscribeForNotification"}
 {"/rva":963824,"/size":0,"/vaddr":6443414768,"@id":"SHIsExpandableFolder"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"SHShellFolderView_Message"}
-{"/rva":517456,"/size":0,"/vaddr":6442968400,"@id":"SHUnicodeToAnsiCPAlloc"}
+{"/rva":517440,"/size":0,"/vaddr":6442968384,"@id":"SHUnicodeToAnsiCPAlloc"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"SamIFreeSidAndAttributesList"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"SamIFree_SAMPR_GET_GROUPS_BUFFER"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SampGetServerRoleFromFSMO"}

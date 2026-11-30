@@ -46,7 +46,7 @@
 {"/rva":1699808,"/size":0,"/vaddr":6444150752,"@id":"??_C@_0CA@JAJDIJOD@AiExtDisableDesktopRpcInterface?$AA@"}
 {"/rva":1997408,"/size":0,"/vaddr":6444448352,"@id":"??_C@_0CB@PPJAGNFA@SpFileQueueNodeGetSourceFilename@"}
 {"/rva":1762400,"/size":0,"/vaddr":6444213344,"@id":"??_C@_0CC@ENDDEJKI@ext?9ms?9win?9gdi?9private?9l1?91?90?4dl@"}
-{"/rva":1608576,"/size":0,"/vaddr":6444059520,"@id":"??_C@_0CD@BFMAEDII@D3DKMTChangeVideoMemoryReservati@"}
+{"/rva":1608784,"/size":0,"/vaddr":6444059728,"@id":"??_C@_0CD@BFMAEDII@D3DKMTChangeVideoMemoryReservati@"}
 {"/rva":1825912,"/size":0,"/vaddr":6444276856,"@id":"??_C@_0CD@DDAPGNOI@DeviceCredentialMgrHasLogonSessi@"}
 {"/rva":1847312,"/size":0,"/vaddr":6444298256,"@id":"??_C@_0CD@OIOLHPOI@EdpGetEnterpriseIdForUIEnforceme@"}
 {"/rva":2049200,"/size":0,"/vaddr":6444500144,"@id":"??_C@_0CE@JMHEFJEG@UrlCacheContainerSetEntryMaximum@"}
@@ -61,7 +61,7 @@
 {"/rva":2090856,"/size":0,"/vaddr":6444541800,"@id":"??_C@_0L@KJHKJIPF@IsValidSid?$AA@"}
 {"/rva":2038448,"/size":0,"/vaddr":6444489392,"@id":"??_C@_0M@CKKOBHCO@WsPushBytes?$AA@"}
 {"/rva":1670568,"/size":0,"/vaddr":6444121512,"@id":"??_C@_0M@HGGCGGKJ@NtGdiPatBlt?$AA@"}
-{"/rva":1612688,"/size":0,"/vaddr":6444063632,"@id":"??_C@_0N@FGCKPFEP@auxSetVolume?$AA@"}
+{"/rva":1611720,"/size":0,"/vaddr":6444062664,"@id":"??_C@_0N@FGCKPFEP@auxSetVolume?$AA@"}
 {"/rva":2091232,"/size":0,"/vaddr":6444542176,"@id":"??_C@_0N@FIDKBBEB@GetUserNameW?$AA@"}
 {"/rva":1699240,"/size":0,"/vaddr":6444150184,"@id":"??_C@_0N@HGJMDPGE@SetSysColors?$AA@"}
 {"/rva":1853912,"/size":0,"/vaddr":6444304856,"@id":"??_C@_0O@IOIFNOPC@JetCloseTable?$AA@"}
@@ -145,7 +145,7 @@
 {"/rva":546928,"/size":32,"/vaddr":6442997872,"@id":"api_ms_win_ntuser_sysparams_l1_1_0_QueryDisplayConfig"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_rtcore_navigation_l1_1_0_UnregisterNavigationWindowHandle"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_1_AddMandatoryAce"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_security_lsalookup_l1_1_2_LsaLookupUserAccountType"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_security_lsalookup_l1_1_2_LsaLookupUserAccountType"}
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"api_ms_win_service_private_l1_1_1_I_ScRegisterPreshutdownRestart"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"api_ms_win_shcore_comhelpers_l1_1_0_IUnknown_AtomicRelease"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"api_ms_win_shcore_comhelpers_l1_1_0_IUnknown_Set"}

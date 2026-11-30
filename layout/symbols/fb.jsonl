@@ -41,7 +41,7 @@
 {"/rva":2002336,"/size":0,"/vaddr":6444453280,"@id":"??_C@_0BK@DGINEIHG@AccountsMgmtAdviseAccount?$AA@"}
 {"/rva":1716448,"/size":0,"/vaddr":6444167392,"@id":"??_C@_0BK@HLNOJLLK@IsCurrentNetworkOverLimit?$AA@"}
 {"/rva":1876408,"/size":0,"/vaddr":6444327352,"@id":"??_C@_0BL@FLMDGKNM@GdipImageSelectActiveFrame?$AA@"}
-{"/rva":1591912,"/size":0,"/vaddr":6444042856,"@id":"??_C@_0BN@CPKKDOOG@WTSGetActiveConsoleSessionId?$AA@"}
+{"/rva":1591048,"/size":0,"/vaddr":6444041992,"@id":"??_C@_0BN@CPKKDOOG@WTSGetActiveConsoleSessionId?$AA@"}
 {"/rva":1596000,"/size":0,"/vaddr":6444046944,"@id":"??_C@_0BN@HENFDHLF@PsmSetApplicationProperties2?$AA@"}
 {"/rva":2075896,"/size":0,"/vaddr":6444526840,"@id":"??_C@_0BN@IGFHLIGC@WiFiDisplayResetSinkStateInt?$AA@"}
 {"/rva":1869816,"/size":0,"/vaddr":6444320760,"@id":"??_C@_0BN@OLLCLOPL@FaxSendDocumentForBroadcastA?$AA@"}

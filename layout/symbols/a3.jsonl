@@ -64,7 +64,7 @@
 {"/rva":1772776,"/size":0,"/vaddr":6444223720,"@id":"??_C@_0M@DNEEGAAA@crypt32?4dll?$AA@"}
 {"/rva":2088224,"/size":0,"/vaddr":6444539168,"@id":"??_C@_0O@GDDIJOFL@RegUnLoadKeyW?$AA@"}
 {"/rva":2014904,"/size":0,"/vaddr":6444465848,"@id":"??_C@_0O@GLGIOMMO@CopyStgMedium?$AA@"}
-{"/rva":1591160,"/size":0,"/vaddr":6444042104,"@id":"??_C@_0O@IBILDNOM@FindResourceW?$AA@"}
+{"/rva":1591488,"/size":0,"/vaddr":6444042432,"@id":"??_C@_0O@IBILDNOM@FindResourceW?$AA@"}
 {"/rva":1590696,"/size":0,"/vaddr":6444041640,"@id":"??_C@_0P@GPDBCJPL@OpenJobObjectA?$AA@"}
 {"/rva":1741144,"/size":0,"/vaddr":6444192088,"@id":"??_C@_0P@KECECICI@winipcfile?4dll?$AA@"}
 {"/rva":1674360,"/size":0,"/vaddr":6444125304,"@id":"??_C@_0P@KJPAPODL@cGetTTFFromFOT?$AA@"}
@@ -105,7 +105,7 @@
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"FwSetGlobalConfigInLocalTempStore"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"GdiFlush"}
 {"/procedure_size":6,"/rva":516032,"/size":6,"/vaddr":6442966976,"@id":"GdipGetPathGradientPresetBlendCount"}
-{"/procedure_size":10,"/rva":517456,"/size":10,"/vaddr":6442968400,"@id":"GetAppIDRoot"}
+{"/procedure_size":10,"/rva":517440,"/size":10,"/vaddr":6442968384,"@id":"GetAppIDRoot"}
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"GetBrowserTransitionState"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"GetProfileType"}
 {"/rva":482512,"/size":96,"/vaddr":6442933456,"@id":"GetVolumeNameForVolumeMountPointW"}

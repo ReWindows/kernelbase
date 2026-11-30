@@ -79,7 +79,7 @@
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"CoreIsApplicationServiceSupported"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"CreateUpDownControl"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"CredIsProtectedW"}
-{"/procedure_size":10,"/rva":517456,"/size":10,"/vaddr":6442968400,"@id":"DCompositionCreateDevice3"}
+{"/procedure_size":10,"/rva":517440,"/size":10,"/vaddr":6442968384,"@id":"DCompositionCreateDevice3"}
 {"/rva":476384,"/size":48,"/vaddr":6442927328,"@id":"DestroyPrivateObjectSecurity"}
 {"/rva":516736,"/size":0,"/vaddr":6442967680,"@id":"DnsConnectionSetPolicyEntries"}
 {"/procedure_size":16,"/rva":516720,"/size":16,"/vaddr":6442967664,"@id":"DsLogEntry"}
@@ -150,7 +150,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_4_GetSystemWow64DirectoryW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_shlwapi_obsolete_l1_1_0_StrStrNIW"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"api_ms_win_core_winrt_string_l1_1_1_WindowsDuplicateString"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_EnumDependentServicesW"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_EnumDependentServicesW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTSignalSynchronizationObject2"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTWaitForIdle"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTGetDeviceState"}
@@ -215,7 +215,7 @@
 {"/rva":546784,"/size":0,"/vaddr":6442997728,"@id":"ext_ms_win_sensors_utilities_private_l1_1_1_PropKeyFindKeyGetPropVariant"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_setupapi_inf_l1_1_0_SetupGetLineTextW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_PifMgr_OpenProperties"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_shell_settingsync_l1_1_3_SettingSync_CreateDirectory"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_shell_settingsync_l1_1_3_SettingSync_CreateDirectory"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"ext_ms_win_wer_reporting_l1_1_1_WerStoreGetSizeOnDisk"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_2_EvtClose"}
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"ext_ms_win_wwan_wwapi_l1_1_2_WwanGetProfileMetaData"}

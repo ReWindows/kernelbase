@@ -27,7 +27,7 @@
 {"/rva":1946032,"/size":0,"/vaddr":6444396976,"@id":"??_C@_0BI@CNAKBMKA@PeerCollabEnumEndpoints?$AA@"}
 {"/rva":1617000,"/size":0,"/vaddr":6444067944,"@id":"??_C@_0BI@KMFHHBON@AllocateLocallyUniqueId?$AA@"}
 {"/rva":1885648,"/size":0,"/vaddr":6444336592,"@id":"??_C@_0BI@LCGEKKLJ@ImmSetCompositionWindow?$AA@"}
-{"/rva":1674664,"/size":0,"/vaddr":6444125608,"@id":"??_C@_0BI@PJNPKOBL@NtGdiGetDCDpiScaleValue?$AA@"}
+{"/rva":1674704,"/size":0,"/vaddr":6444125648,"@id":"??_C@_0BI@PJNPKOBL@NtGdiGetDCDpiScaleValue?$AA@"}
 {"/rva":1956056,"/size":0,"/vaddr":6444407000,"@id":"??_C@_0BJ@HCDCEPP@PropVariantToInt64Vector?$AA@"}
 {"/rva":2029144,"/size":0,"/vaddr":6444480088,"@id":"??_C@_0BJ@LIFKDABA@EnableThemeDialogTexture?$AA@"}
 {"/rva":2093304,"/size":0,"/vaddr":6444544248,"@id":"??_C@_0BJ@MBOAFDLJ@CredUnmarshalCredentialA?$AA@"}
@@ -117,7 +117,7 @@
 {"/rva":494256,"/size":0,"/vaddr":6442945200,"@id":"NgcFreeEnumState"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"PathUndecorateW"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"PeerGroupCreateInvitation"}
-{"/procedure_size":10,"/rva":517584,"/size":10,"/vaddr":6442968528,"@id":"PhoneGetLinesEx"}
+{"/procedure_size":10,"/rva":517568,"/size":10,"/vaddr":6442968512,"@id":"PhoneGetLinesEx"}
 {"/rva":934272,"/size":208,"/vaddr":6443385216,"@id":"PurgeComm"}
 {"/rva":826400,"/size":192,"/vaddr":6443277344,"@id":"RegSetKeyValueA"}
 {"/procedure_size":6,"/rva":516976,"/size":6,"/vaddr":6442967920,"@id":"RpcServerUseProtseqEpExW"}
@@ -142,7 +142,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_shlwapi_obsolete_l1_1_0_StrTrimA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_shlwapi_obsolete_l1_2_0_StrCSpnW"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"api_ms_win_core_windowserrorreporting_l1_1_1_WerRegisterExcludedMemoryBlock"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHGetValueA"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHGetValueA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTDestroyKeyedMutex"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTShareObjects"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_rtcore_ntuser_window_l1_1_0_EnableWindow"}

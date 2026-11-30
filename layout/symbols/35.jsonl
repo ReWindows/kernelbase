@@ -4,7 +4,7 @@
 {"/rva":1600224,"/size":0,"/vaddr":6444051168,"@id":"??_C@_0BA@GHOMCKCM@WerRegisterFile?$AA@"}
 {"/rva":1858384,"/size":0,"/vaddr":6444309328,"@id":"??_C@_0BA@GNMEEHAB@FWCopyCryptoSet?$AA@"}
 {"/rva":1712992,"/size":0,"/vaddr":6444163936,"@id":"??_C@_0BB@DBBFADGF@SHLimitInputEdit?$AA@"}
-{"/rva":1591224,"/size":0,"/vaddr":6444042168,"@id":"??_C@_0BB@EMIOGOGL@GetConsoleWindow?$AA@"}
+{"/rva":1591552,"/size":0,"/vaddr":6444042496,"@id":"??_C@_0BB@EMIOGOGL@GetConsoleWindow?$AA@"}
 {"/rva":1693952,"/size":0,"/vaddr":6444144896,"@id":"??_C@_0BB@ICEIFNON@SQLNumResultCols?$AA@"}
 {"/rva":1994368,"/size":0,"/vaddr":6444445312,"@id":"??_C@_0BB@IFJHJHNG@ShellMessageBoxA?$AA@"}
 {"/rva":1810904,"/size":0,"/vaddr":6444261848,"@id":"??_C@_0BB@LPEHFECA@ImageList_Remove?$AA@"}
@@ -40,7 +40,7 @@
 {"/rva":1966792,"/size":0,"/vaddr":6444417736,"@id":"??_C@_0BK@BLGPLDCN@HTTP2WinHttpDirectReceive?$AA@"}
 {"/rva":2043032,"/size":0,"/vaddr":6444493976,"@id":"??_C@_0BK@EOOLKBNK@WerAddExcludedApplication?$AA@"}
 {"/rva":1824384,"/size":0,"/vaddr":6444275328,"@id":"??_C@_0BK@FMHCAIMP@ImageDirectoryEntryToData?$AA@"}
-{"/rva":1674496,"/size":0,"/vaddr":6444125440,"@id":"??_C@_0BK@KEFNKCLI@GdiGetVariationStoreDelta?$AA@"}
+{"/rva":1674536,"/size":0,"/vaddr":6444125480,"@id":"??_C@_0BK@KEFNKCLI@GdiGetVariationStoreDelta?$AA@"}
 {"/rva":1702992,"/size":0,"/vaddr":6444153936,"@id":"??_C@_0BK@KKBONFGO@SensorSetDataDeliveryMode?$AA@"}
 {"/rva":2044248,"/size":0,"/vaddr":6444495192,"@id":"??_C@_0BK@LDOILBFN@WFDDisplaySinkSetProperty?$AA@"}
 {"/rva":1940752,"/size":0,"/vaddr":6444391696,"@id":"??_C@_0BL@EBPAFNEB@CoAllowSetForegroundWindow?$AA@"}
@@ -104,7 +104,7 @@
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"DwmUpdateThumbnailProperties"}
 {"/procedure_size":22,"/rva":964064,"/size":22,"/vaddr":6443415008,"@id":"EnsureGadgetTransInitialized"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"FWCopyConnectionSecurityRule"}
-{"/rva":517536,"/size":0,"/vaddr":6442968480,"@id":"FmsInitializeEnumerator"}
+{"/rva":517520,"/size":0,"/vaddr":6442968464,"@id":"FmsInitializeEnumerator"}
 {"/rva":158880,"/size":224,"/vaddr":6442609824,"@id":"FreeLibrary"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"FwMMRuleVerify"}
 {"/rva":550824,"/size":48,"/vaddr":6443001768,"@id":"GetInternalJapaneseErasCount"}

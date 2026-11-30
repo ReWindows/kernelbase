@@ -6,7 +6,7 @@
 {"/rva":1920264,"/size":0,"/vaddr":6444371208,"@id":"??_C@_0BB@DOGJECBO@NetpDoDomainJoin?$AA@"}
 {"/rva":1854088,"/size":0,"/vaddr":6444305032,"@id":"??_C@_0BB@ECJKBEOL@JetBeginSessionA?$AA@"}
 {"/rva":1928136,"/size":0,"/vaddr":6444379080,"@id":"??_C@_0BB@FOOLHIAF@DirReplicaDelete?$AA@"}
-{"/rva":1591200,"/size":0,"/vaddr":6444042144,"@id":"??_C@_0BB@GFABHBEI@GetComputerNameW?$AA@"}
+{"/rva":1591528,"/size":0,"/vaddr":6444042472,"@id":"??_C@_0BB@GFABHBEI@GetComputerNameW?$AA@"}
 {"/rva":2014200,"/size":0,"/vaddr":6444465144,"@id":"??_C@_0BB@IGGAGOFB@IEZoneCheckPathA?$AA@"}
 {"/rva":1671184,"/size":0,"/vaddr":6444122128,"@id":"??_C@_0BB@PLDCHGGO@NtGdiSelectBrush?$AA@"}
 {"/rva":1615472,"/size":0,"/vaddr":6444066416,"@id":"??_C@_0BC@HDALAGGK@DwmKernelShutdown?$AA@"}
@@ -33,7 +33,7 @@
 {"/rva":1691248,"/size":0,"/vaddr":6444142192,"@id":"??_C@_0BI@DEBMJJHP@MITSynthesizeTouchInput?$AA@"}
 {"/rva":1672800,"/size":0,"/vaddr":6444123744,"@id":"??_C@_0BI@EJAEEPIC@RemoveFontResourceWImpl?$AA@"}
 {"/rva":1646280,"/size":0,"/vaddr":6444097224,"@id":"??_C@_0BI@GNOIJIJL@FreeClusFaultDomainInfo?$AA@"}
-{"/rva":1617840,"/size":0,"/vaddr":6444068784,"@id":"??_C@_0BI@HDNKPIAB@AddResourceAttributeAce?$AA@"}
+{"/rva":1617864,"/size":0,"/vaddr":6444068808,"@id":"??_C@_0BI@HDNKPIAB@AddResourceAttributeAce?$AA@"}
 {"/rva":1585880,"/size":0,"/vaddr":6444036824,"@id":"??_C@_0BI@KEMHOJLF@CoFreeUnusedLibrariesEx?$AA@"}
 {"/rva":1672296,"/size":0,"/vaddr":6444123240,"@id":"??_C@_0BI@OIPBAHOL@NtGdiXFORMOBJ_iGetXform?$AA@"}
 {"/rva":2068544,"/size":0,"/vaddr":6444519488,"@id":"??_C@_0BI@OOMJHHKP@WinStationOpenServerExA?$AA@"}
@@ -52,7 +52,7 @@
 {"/rva":2082320,"/size":0,"/vaddr":6444533264,"@id":"??_C@_0BP@IMEPJDA@WSDXMLBuildAnyForSingleElement?$AA@"}
 {"/rva":1940904,"/size":0,"/vaddr":6444391848,"@id":"??_C@_0BP@MHNLCLJM@CStdStubBuffer2_QueryInterface?$AA@"}
 {"/rva":1893344,"/size":0,"/vaddr":6444344288,"@id":"??_C@_0BP@NEDKEFNL@I_NetChainSetClientAttributes2?$AA@"}
-{"/rva":1680032,"/size":0,"/vaddr":6444130976,"@id":"??_C@_0BP@POPINDLF@FindActCtxSectionStringWWorker?$AA@"}
+{"/rva":1680008,"/size":0,"/vaddr":6444130952,"@id":"??_C@_0BP@POPINDLF@FindActCtxSectionStringWWorker?$AA@"}
 {"/rva":2056160,"/size":0,"/vaddr":6444507104,"@id":"??_C@_0CB@FOIBOFPK@GetDefaultInputMethodForLanguage@"}
 {"/rva":1809912,"/size":0,"/vaddr":6444260856,"@id":"??_C@_0CB@HDFPMAAC@ClipGenerateDeviceLicenseRequest@"}
 {"/rva":1919064,"/size":0,"/vaddr":6444370008,"@id":"??_C@_0CC@HHDIMOBJ@NCryptGetProtectionDescriptorInf@"}
@@ -121,7 +121,7 @@
 {"/procedure_size":25,"/rva":967168,"/size":25,"/vaddr":6443418112,"@id":"RegisterTraceGuidsA"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"SAM_MIDL_user_allocate"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"SCardReleaseContext"}
-{"/procedure_size":10,"/rva":517536,"/size":10,"/vaddr":6442968480,"@id":"SHGetThreadUndoManager"}
+{"/procedure_size":10,"/rva":517520,"/size":10,"/vaddr":6442968464,"@id":"SHGetThreadUndoManager"}
 {"/rva":489984,"/size":16,"/vaddr":6442940928,"@id":"SHLoadIndirectString"}
 {"/procedure_size":437,"/rva":313176,"/size":437,"/vaddr":6442764120,"@id":"SHUrlEscape"}
 {"/procedure_size":3,"/rva":515648,"/size":3,"/vaddr":6442966592,"@id":"SampGetNoGcLogonEnforceNTLMCheck"}
@@ -139,7 +139,7 @@
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"VARIANT_UserFree"}
 {"/procedure_size":6,"/rva":963232,"/size":6,"/vaddr":6443414176,"@id":"VarFormat"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"VariantGetElementCount"}
-{"/procedure_size":10,"/rva":517456,"/size":10,"/vaddr":6442968400,"@id":"VariantGetInt64Elem"}
+{"/procedure_size":10,"/rva":517440,"/size":10,"/vaddr":6442968384,"@id":"VariantGetInt64Elem"}
 {"/rva":789840,"/size":608,"/vaddr":6443240784,"@id":"VerifyScripts"}
 {"/procedure_size":15,"/rva":518064,"/size":15,"/vaddr":6442969008,"@id":"WebReceiveProtocolData"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"WlanVerifyProfileIpConfiguration"}
@@ -187,10 +187,10 @@
 {"/rva":1294256,"/size":0,"/vaddr":6443745200,"@id":"c_Omap_mdmregistration"}
 {"/rva":1290192,"/size":0,"/vaddr":6443741136,"@id":"c_Omap_windows_ui_immersive"}
 {"/rva":1022032,"/size":0,"/vaddr":6443472976,"@id":"c_PmapEntries_api_ms_win_coreui_secruntime_l1_1_0"}
-{"/rva":1060528,"/size":0,"/vaddr":6443511472,"@id":"c_PmapEntries_api_ms_win_security_base_l1_2_2"}
+{"/rva":1060512,"/size":0,"/vaddr":6443511456,"@id":"c_PmapEntries_api_ms_win_security_base_l1_2_2"}
 {"/rva":1173008,"/size":0,"/vaddr":6443623952,"@id":"c_PmapEntries_ext_ms_win_net_nfdapi_l1_1_0"}
 {"/rva":1208384,"/size":0,"/vaddr":6443659328,"@id":"c_PmapEntries_ext_ms_win_profile_load_l1_1_0"}
-{"/rva":1238304,"/size":0,"/vaddr":6443689248,"@id":"c_PmapEntries_ext_ms_win_shell_shlwapi_l1_2_0"}
+{"/rva":1239568,"/size":0,"/vaddr":6443690512,"@id":"c_PmapEntries_ext_ms_win_shell_shlwapi_l1_2_0"}
 {"/rva":1242560,"/size":0,"/vaddr":6443693504,"@id":"c_PmapEntries_ext_ms_win_tsf_msctf_l1_1_1"}
 {"/rva":1378032,"/size":0,"/vaddr":6443828976,"@id":"c_PmapEntries_linkinfo"}
 {"/rva":1297312,"/size":0,"/vaddr":6443748256,"@id":"c_Pmap_catsrv"}
@@ -234,7 +234,7 @@
 {"/rva":546752,"/size":0,"/vaddr":6442997696,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_CreateAlternateStreamFileName"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_IconCache_AboutToExtractIcons"}
 {"/rva":546752,"/size":0,"/vaddr":6442997696,"@id":"ext_ms_win_shell_shell32_l1_2_2_GetAppPathFromLink"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_GetUserCredentials"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_GetUserCredentials"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"ext_ms_win_usp10_l1_1_0_ScriptTextOut"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_uxtheme_themes_l1_1_0_GetImmersiveColorFromColorSetEx"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_wevtapi_eventlog_l1_1_3_EvtClose"}

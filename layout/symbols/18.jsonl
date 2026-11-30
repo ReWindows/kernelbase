@@ -94,7 +94,7 @@
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"DhcpNotifyConfigChange"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"DmCopyDirectoryRecursive"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"DsQuoteRdnValueW"}
-{"/procedure_size":10,"/rva":517456,"/size":10,"/vaddr":6442968400,"@id":"DurationBetweenFT"}
+{"/procedure_size":10,"/rva":517440,"/size":10,"/vaddr":6442968384,"@id":"DurationBetweenFT"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"DwmQueryThumbnailSourceSize"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"EnableMouseInPointerForThread"}
 {"/rva":963824,"/size":0,"/vaddr":6443414768,"@id":"FaxGetRecipientInfoA"}
@@ -123,7 +123,7 @@
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"ResetInteractionContext"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"SHExtractIconsW"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"SampSetTransactionDomain"}
-{"/procedure_size":21,"/rva":967936,"/size":21,"/vaddr":6443418880,"@id":"Shell_GetImageLists"}
+{"/procedure_size":21,"/rva":967920,"/size":21,"/vaddr":6443418864,"@id":"Shell_GetImageLists"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"SpInfLocateSection"}
 {"/procedure_size":143,"/rva":233340,"/size":143,"/vaddr":6442684284,"@id":"StateAtom::ValidateSettingNodes"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"StgCreateStorageEx"}

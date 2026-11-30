@@ -116,7 +116,7 @@
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"RegLoadMUIStringW"}
 {"/procedure_size":6,"/rva":518048,"/size":6,"/vaddr":6442968992,"@id":"RmRegisterResources"}
 {"/procedure_size":6,"/rva":517152,"/size":6,"/vaddr":6442968096,"@id":"RpcBindingFree"}
-{"/procedure_size":16,"/rva":517632,"/size":16,"/vaddr":6442968576,"@id":"SHGetFolderPathW"}
+{"/procedure_size":16,"/rva":517616,"/size":16,"/vaddr":6442968560,"@id":"SHGetFolderPathW"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"SampAllocateNextCurrentRidFromIndex"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SampDsInitializeSingleDomain"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"SebSignalEvent"}
@@ -154,9 +154,9 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_marshal_l1_1_0_HMONITOR_UserUnmarshal64"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_privateprofile_l1_1_0_WritePrivateProfileStringW"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"api_ms_win_core_windowserrorreporting_l1_1_0_WerSetFlags"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l4_1_0_AbortSystemShutdownW"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l4_1_0_AbortSystemShutdownW"}
 {"/rva":547248,"/size":0,"/vaddr":6442998192,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoGetClassObject"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_IsOS"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_IsOS"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTTrimProcessCommitment"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_mm_mme_l1_1_0_auxGetDevCapsA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_ntuser_sysparams_l1_1_0_EnumDisplaySettingsExW"}

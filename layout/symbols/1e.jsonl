@@ -1,4 +1,4 @@
-{"/rva":1591640,"/size":0,"/vaddr":6444042584,"@id":"??_C@_09NMPHGNMA@MoveFileA?$AA@"}
+{"/rva":1590776,"/size":0,"/vaddr":6444041720,"@id":"??_C@_09NMPHGNMA@MoveFileA?$AA@"}
 {"/rva":1660352,"/size":0,"/vaddr":6444111296,"@id":"??_C@_09OINKMMGL@GdiEntry3?$AA@"}
 {"/rva":1689552,"/size":0,"/vaddr":6444140496,"@id":"??_C@_0BA@BIKHODIJ@GetKeyboardType?$AA@"}
 {"/rva":1670368,"/size":0,"/vaddr":6444121312,"@id":"??_C@_0BA@DBFMNIJC@NtGdiMonoBitmap?$AA@"}
@@ -50,7 +50,7 @@
 {"/rva":2047872,"/size":0,"/vaddr":6444498816,"@id":"??_C@_0BP@IJLKMMIP@WinHttpGetProxySettingsVersion?$AA@"}
 {"/rva":1756904,"/size":0,"/vaddr":6444207848,"@id":"??_C@_0CB@JOGGOBCA@ext?9ms?9win?9ntuser?9rim?9l1?91?91?4dll@"}
 {"/rva":1795240,"/size":0,"/vaddr":6444246184,"@id":"??_C@_0CB@PGBGHIIG@AuthzInitializeResourceManagerEx@"}
-{"/rva":1591808,"/size":0,"/vaddr":6444042752,"@id":"??_C@_0CD@KCAEGLLC@SetFileCompletionNotificationMod@"}
+{"/rva":1590944,"/size":0,"/vaddr":6444041888,"@id":"??_C@_0CD@KCAEGLLC@SetFileCompletionNotificationMod@"}
 {"/rva":1596232,"/size":0,"/vaddr":6444047176,"@id":"??_C@_0CD@PHNBCECO@PsmQueryTaskCompletionInformatio@"}
 {"/rva":1793496,"/size":0,"/vaddr":6444244440,"@id":"??_C@_0CG@MMABJFMO@RequestPackageOperationImplement@"}
 {"/rva":1775384,"/size":0,"/vaddr":6444226328,"@id":"??_C@_0CI@GMOMAGEH@api?9ms?9win?9service?9core?9ansi?9l1?9@"}
@@ -125,7 +125,7 @@
 {"/rva":431520,"/size":8,"/vaddr":6442882464,"@id":"ResolveDelayLoadedAPI"}
 {"/procedure_size":6,"/rva":516976,"/size":6,"/vaddr":6442967920,"@id":"RpcBindingBind"}
 {"/rva":515824,"/size":0,"/vaddr":6442966768,"@id":"RtwqRemovePeriodicCallback"}
-{"/procedure_size":15,"/rva":517504,"/size":15,"/vaddr":6442968448,"@id":"SHEnumClassesOfCategories"}
+{"/procedure_size":15,"/rva":517488,"/size":15,"/vaddr":6442968432,"@id":"SHEnumClassesOfCategories"}
 {"/procedure_size":3,"/rva":515648,"/size":3,"/vaddr":6442966592,"@id":"SampIsBuiltinDomain"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SampRegObjToDsObj"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SampValidatePwdSettingAttempt"}

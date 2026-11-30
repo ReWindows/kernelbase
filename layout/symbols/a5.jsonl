@@ -176,7 +176,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_3_InitializeTouchInjection"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_0_AccessCheckByType"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_1_SetSecurityDescriptorControl"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_security_lsalookup_l1_1_2_EnumerateIdentityProviders"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_security_lsalookup_l1_1_2_EnumerateIdentityProviders"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHGetIniStringW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_storage_exports_internal_l1_1_0_CShellItem_CreateInstance"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_storage_exports_internal_l1_1_0_RebaseOnDriveLetter"}

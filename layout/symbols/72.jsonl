@@ -47,7 +47,7 @@
 {"/rva":1795184,"/size":0,"/vaddr":6444246128,"@id":"??_C@_0BO@BCAHJGMA@AuthzModifySecurityAttributes?$AA@"}
 {"/rva":1597248,"/size":0,"/vaddr":6444048192,"@id":"??_C@_0CA@EKCLEOHF@RtlInstallFunctionTableCallback?$AA@"}
 {"/rva":1630800,"/size":0,"/vaddr":6444081744,"@id":"??_C@_0CA@KIJLOONK@SpectrumSyncJoinFrameRendezvous?$AA@"}
-{"/rva":1632744,"/size":0,"/vaddr":6444083688,"@id":"??_C@_0CB@BPJIDEIK@PersistAppExecutionAliasToFileEx@"}
+{"/rva":1632848,"/size":0,"/vaddr":6444083792,"@id":"??_C@_0CB@BPJIDEIK@PersistAppExecutionAliasToFileEx@"}
 {"/rva":1812440,"/size":0,"/vaddr":6444263384,"@id":"??_C@_0CC@JCFAMOBC@CoreUICreateSystemWindowIDManage@"}
 {"/rva":1717976,"/size":0,"/vaddr":6444168920,"@id":"??_C@_0CD@ECOMKAEC@Wwan2CloseDeviceServiceDataSessi@"}
 {"/rva":1874256,"/size":0,"/vaddr":6444325200,"@id":"??_C@_0CD@ELOMLGKP@D3DKMTQueryVidPnExclusiveOwnersh@"}

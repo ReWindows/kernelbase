@@ -7,7 +7,7 @@
 {"/rva":2029936,"/size":0,"/vaddr":6444480880,"@id":"??_C@_0BA@HKIAMEHM@VaultCloseVault?$AA@"}
 {"/rva":1584328,"/size":0,"/vaddr":6444035272,"@id":"??_C@_0BA@IIIJFILI@BiNotifyNewUser?$AA@"}
 {"/rva":1705896,"/size":0,"/vaddr":6444156840,"@id":"??_C@_0BA@KAOLCHFO@CreateToolbarEx?$AA@"}
-{"/rva":1612880,"/size":0,"/vaddr":6444063824,"@id":"??_C@_0BB@EPJKIIC@midiInGetNumDevs?$AA@"}
+{"/rva":1611912,"/size":0,"/vaddr":6444062856,"@id":"??_C@_0BB@EPJKIIC@midiInGetNumDevs?$AA@"}
 {"/rva":1920600,"/size":0,"/vaddr":6444371544,"@id":"??_C@_0BB@PIHFJODE@I_NetNotifyDelta?$AA@"}
 {"/rva":1810880,"/size":0,"/vaddr":6444261824,"@id":"??_C@_0BC@BCPAIAHP@ImageList_Replace?$AA@"}
 {"/rva":1932440,"/size":0,"/vaddr":6444383384,"@id":"??_C@_0BC@EAAAODBF@AddDemoAppLicense?$AA@"}
@@ -126,7 +126,7 @@
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"OfflineFilesStart"}
 {"/procedure_size":19,"/rva":966336,"/size":19,"/vaddr":6443417280,"@id":"PropVariantConcatenateAsVector"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"QueryCredentialsAttributesA"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"QueryWindowService"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"QueryWindowService"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"RIL_GetSubscriberNumbers"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"RatingEnableW"}
 {"/procedure_size":3,"/rva":509712,"/size":3,"/vaddr":6442960656,"@id":"SHAppBarMessage"}
@@ -232,7 +232,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_SetProcessDPIAware"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_rtcore_ntuser_wmpointer_l1_1_0_GetCurrentInputMessageSource"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_security_cryptui_l1_1_1_CryptUIDlgSelectCertificateW"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardConnectW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_security_winscard_l1_1_1_SCardConnectW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_comctl32_init_l1_1_1_ImageList_AddMasked"}
 {"/rva":546752,"/size":0,"/vaddr":6442997696,"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_Create_IEnumUICommand"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_shell32_l1_2_1_ShellExecuteExW"}

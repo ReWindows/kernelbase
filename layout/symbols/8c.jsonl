@@ -27,7 +27,7 @@
 {"/rva":1589512,"/size":0,"/vaddr":6444040456,"@id":"??_C@_0BI@FAIPDLNI@DeleteVolumeMountPointA?$AA@"}
 {"/rva":2053832,"/size":0,"/vaddr":6444504776,"@id":"??_C@_0BI@FLECEAII@GetUrlCacheEntryInfoExA?$AA@"}
 {"/rva":1594456,"/size":0,"/vaddr":6444045400,"@id":"??_C@_0BI@KEMAJDCG@CreatePrivateNamespaceA?$AA@"}
-{"/rva":1689664,"/size":0,"/vaddr":6444140608,"@id":"??_C@_0BI@LPCBEHPI@CreateAcceleratorTableW?$AA@"}
+{"/rva":1689632,"/size":0,"/vaddr":6444140576,"@id":"??_C@_0BI@LPCBEHPI@CreateAcceleratorTableW?$AA@"}
 {"/rva":1715408,"/size":0,"/vaddr":6444166352,"@id":"??_C@_0BK@GBJODGGH@WerStoreGetFirstReportKey?$AA@"}
 {"/rva":1835096,"/size":0,"/vaddr":6444286040,"@id":"??_C@_0BK@GLILFHCL@DriverPackageEnumDriversW?$AA@"}
 {"/rva":1984080,"/size":0,"/vaddr":6444435024,"@id":"??_C@_0BK@IPMEKOMF@SspiCompareAuthIdentities?$AA@"}
@@ -162,7 +162,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_marshal_l1_1_0_HMENU_UserUnmarshal"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"api_ms_win_core_windowserrorreporting_l1_1_0_WerUnregisterMemoryBlock"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_GetProfileIntA"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHCreateMemStream"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHCreateMemStream"}
 {"/rva":546752,"/size":0,"/vaddr":6442997696,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHStrDupW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTOpenAdapterFromDeviceName"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_GdiEntry13"}
@@ -170,7 +170,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_rtcore_ntuser_window_l1_1_0_SetForegroundWindow"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_rtcore_ntuser_wmpointer_l1_1_2_GetPointerDevice"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_credentials_l2_1_0_CredProfileLoaded"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_security_lsalookup_l1_1_1_GetDefaultIdentityProvider"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_security_lsalookup_l1_1_1_GetDefaultIdentityProvider"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_service_private_l1_1_3_I_ScSetServiceBitsW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_PathFindSuffixArrayW"}
 {"/rva":1324576,"/size":0,"/vaddr":6443775520,"@id":"c_OmapEntries_d2d1"}

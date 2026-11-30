@@ -3,7 +3,7 @@
 {"/rva":1924544,"/size":0,"/vaddr":6444375488,"@id":"??_C@_0BA@HFKONKAD@NsiGetParameter?$AA@"}
 {"/rva":2089224,"/size":0,"/vaddr":6444540168,"@id":"??_C@_0BA@MPOFGLLA@RegCreateKeyExW?$AA@"}
 {"/rva":1874848,"/size":0,"/vaddr":6444325792,"@id":"??_C@_0BA@OMKIAPCJ@GdiplusShutdown?$AA@"}
-{"/rva":1611840,"/size":0,"/vaddr":6444062784,"@id":"??_C@_0BB@JCNOJBMM@midiOutGetVolume?$AA@"}
+{"/rva":1612208,"/size":0,"/vaddr":6444063152,"@id":"??_C@_0BB@JCNOJBMM@midiOutGetVolume?$AA@"}
 {"/rva":1848792,"/size":0,"/vaddr":6444299736,"@id":"??_C@_0BB@MJGBMBFI@ehIsTraceEnabled?$AA@"}
 {"/rva":1923936,"/size":0,"/vaddr":6444374880,"@id":"??_C@_0BB@MPALDAHE@NlaDeleteTypeSet?$AA@"}
 {"/rva":1908328,"/size":0,"/vaddr":6444359272,"@id":"??_C@_0BB@ODEPGPIP@MprInfoDuplicate?$AA@"}
@@ -41,7 +41,7 @@
 {"/rva":1941736,"/size":0,"/vaddr":6444392680,"@id":"??_C@_0BJ@FCBOHCOG@GetProcessHandleFromHwnd?$AA@"}
 {"/rva":1955400,"/size":0,"/vaddr":6444406344,"@id":"??_C@_0BK@BMAEDJAM@StgDeserializePropVariant?$AA@"}
 {"/rva":1620088,"/size":0,"/vaddr":6444071032,"@id":"??_C@_0BK@CHNEFPMP@GetDpiForShellUIComponent?$AA@"}
-{"/rva":1704456,"/size":0,"/vaddr":6444155400,"@id":"??_C@_0BK@PAPIACAK@UMgrEnumerateSessionUsers?$AA@"}
+{"/rva":1703744,"/size":0,"/vaddr":6444154688,"@id":"??_C@_0BK@PAPIACAK@UMgrEnumerateSessionUsers?$AA@"}
 {"/rva":1708648,"/size":0,"/vaddr":6444159592,"@id":"??_C@_0BL@DJKACJII@SHELL32_GetDiskCleanupPath?$AA@"}
 {"/rva":1720792,"/size":0,"/vaddr":6444171736,"@id":"??_C@_0BL@IDLFOGFG@XboxNetApiSvcExtOpenXvnMgr?$AA@"}
 {"/rva":1841616,"/size":0,"/vaddr":6444292560,"@id":"??_C@_0BL@JKGFLKIM@DwmGetGraphicsStreamClient?$AA@"}

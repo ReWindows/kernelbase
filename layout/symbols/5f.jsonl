@@ -167,7 +167,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_3_MoveFileTransactedW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_localization_ansi_l1_1_0_SetCalendarInfoA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_xstate_l1_1_1_RtlCopyExtendedContext"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l4_1_0_LookupPrivilegeNameW"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l4_1_0_LookupPrivilegeNameW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_downlevel_shlwapi_l2_1_0_SHAnsiToAnsi"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTCreateKeyedMutex2"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_2_D3DKMTNetDispStartMiracastDisplayDevice2"}
@@ -218,7 +218,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_printer_winspool_l1_1_3_DeletePrinterDataExW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_rtcore_gdi_rgn_l1_1_1_SetPolyFillMode"}
 {"/rva":547504,"/size":0,"/vaddr":6442998448,"@id":"ext_ms_win_samsrv_accountstore_l1_1_0_SamrLookupNamesInDomain2"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardReconnect"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_security_winscard_l1_1_0_SCardReconnect"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_setupapi_classinstallers_l1_1_1_SetupDiEnumDeviceInfo"}
 {"/rva":546752,"/size":0,"/vaddr":6442997696,"@id":"ext_ms_win_shell_settingsync_l1_1_1_SettingSync_StartQuiescing"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_shlwapi_l1_2_0_SKAllocValueW"}

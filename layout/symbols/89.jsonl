@@ -71,7 +71,7 @@
 {"/procedure_size":147,"/rva":322128,"/size":147,"/vaddr":6442773072,"@id":"Common::StringBuffer::SetCapacity"}
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"CreatePrivacIEDatabase"}
 {"/procedure_size":15,"/rva":969456,"/size":15,"/vaddr":6443420400,"@id":"CreateURLMoniker"}
-{"/procedure_size":15,"/rva":517472,"/size":15,"/vaddr":6442968416,"@id":"CreateXmlReaderInputWithEncodingName"}
+{"/procedure_size":15,"/rva":517456,"/size":15,"/vaddr":6442968400,"@id":"CreateXmlReaderInputWithEncodingName"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"DisableImmersiveOwner"}
 {"/procedure_size":6,"/rva":516736,"/size":6,"/vaddr":6442967680,"@id":"DwEnumEntryDetailsEx"}
 {"/rva":917824,"/size":48,"/vaddr":6443368768,"@id":"EnumResourceTypesExA"}

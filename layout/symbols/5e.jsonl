@@ -38,7 +38,7 @@
 {"/rva":1808480,"/size":0,"/vaddr":6444259424,"@id":"??_C@_0BJ@NOLKICMN@CMP_DeleteServiceDevices?$AA@"}
 {"/rva":2049400,"/size":0,"/vaddr":6444500344,"@id":"??_C@_0BJ@OGNPAPMI@UnlockUrlCacheEntryFileA?$AA@"}
 {"/rva":1618832,"/size":0,"/vaddr":6444069776,"@id":"??_C@_0BJ@OMEDOPEB@LsaLookupOpenLocalPolicy?$AA@"}
-{"/rva":1704216,"/size":0,"/vaddr":6444155160,"@id":"??_C@_0BJ@PLPLEOGN@UMgrSetCachedCredentials?$AA@"}
+{"/rva":1704512,"/size":0,"/vaddr":6444155456,"@id":"??_C@_0BJ@PLPLEOGN@UMgrSetCachedCredentials?$AA@"}
 {"/rva":1594872,"/size":0,"/vaddr":6444045816,"@id":"??_C@_0BK@BCMBHMBL@GetPrivateProfileSectionA?$AA@"}
 {"/rva":1945464,"/size":0,"/vaddr":6444396408,"@id":"??_C@_0BK@JLIHCANA@PeerCollabSetEndpointName?$AA@"}
 {"/rva":1967320,"/size":0,"/vaddr":6444418264,"@id":"??_C@_0BK@ODGGCOM@HTTP2ContinueDrainChannel?$AA@"}
@@ -116,7 +116,7 @@
 {"/rva":438816,"/size":96,"/vaddr":6442889760,"@id":"EnumTimeFormatsEx"}
 {"/rva":963824,"/size":0,"/vaddr":6443414768,"@id":"FaxGetMessageTiffW"}
 {"/rva":963824,"/size":0,"/vaddr":6443414768,"@id":"FaxGetSenderInfoA"}
-{"/procedure_size":15,"/rva":517504,"/size":15,"/vaddr":6442968448,"@id":"FindMatchingContactEx2"}
+{"/procedure_size":15,"/rva":517488,"/size":15,"/vaddr":6442968432,"@id":"FindMatchingContactEx2"}
 {"/procedure_size":22,"/rva":968928,"/size":22,"/vaddr":6443419872,"@id":"FtpCreateDirectoryA"}
 {"/procedure_size":6,"/rva":516032,"/size":6,"/vaddr":6442966976,"@id":"GdipBitmapSetPixel"}
 {"/procedure_size":6,"/rva":516032,"/size":6,"/vaddr":6442966976,"@id":"GdipDeleteMatrix"}
@@ -174,7 +174,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_private_l1_1_0__lread"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_shlwapi_obsolete_l1_1_0_StrCmpNA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_shutdown_l1_1_0_AbortSystemShutdownW"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_OpenServiceA"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_OpenServiceA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTCheckMultiPlaneOverlaySupport2"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_1_D3DKMTGetOverlayState"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_3_D3DKMTReclaimAllocations"}
@@ -186,7 +186,7 @@
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"api_ms_win_rtcore_ole32_clipboard_l1_1_1_OleIsCurrentClipboard"}
 {"/rva":546912,"/size":0,"/vaddr":6442997856,"@id":"api_ms_win_security_audit_l1_1_1_AuditEnumerateSubCategories"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_1_ObjectPrivilegeAuditAlarmW"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_security_lsalookup_l1_1_2_GetIdentityProviderInfoByGUID"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_security_lsalookup_l1_1_2_GetIdentityProviderInfoByGUID"}
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"api_ms_win_service_private_l1_1_3_I_ScReparseServiceDatabase"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_IUnknown_CPContainerInvokeIndirect"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_SHAddDataBlock"}
@@ -242,7 +242,7 @@
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"ext_ms_win_shell32_shellfolders_l1_1_1_SHGetDesktopFolder"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_shell_shell32_l1_2_2_ILIsParent"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"ext_ms_win_storage_sense_l1_2_0_SelectStorageVolume"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_InvokeNonEapMethodUI"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"ext_ms_win_ttlsext_eap_l1_1_0_TtlsExt_InvokeNonEapMethodUI"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_winrt_storage_fileexplorer_l1_1_0_DoesLinkTrackingExist"}
 {"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"ext_ms_win_wsclient_devlicense_l1_1_1_CheckDeveloperLicense"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"ext_ms_win_xaml_pal_l1_1_0_CreateWinTextBoxProxy"}

@@ -67,7 +67,7 @@
 {"/rva":2310088,"/size":0,"/vaddr":6444761032,"@id":"?cachedAppModelVersion@?1??GetCachedAppModelVersionPtr@ReservedForLocalUse@@YAPEC_KXZ@4_KC"}
 {"/rva":113024,"/size":240,"/vaddr":6442563968,"@id":"AppXGetOSMaxVersionTested"}
 {"/procedure_size":6,"/rva":537472,"/size":6,"/vaddr":6442988416,"@id":"Bcp47GetNlsForm"}
-{"/procedure_size":15,"/rva":967632,"/size":15,"/vaddr":6443418576,"@id":"CDefFolderMenu_Create2"}
+{"/procedure_size":15,"/rva":967616,"/size":15,"/vaddr":6443418560,"@id":"CDefFolderMenu_Create2"}
 {"/procedure_size":6,"/rva":515584,"/size":6,"/vaddr":6442966528,"@id":"CM_Get_Device_Interface_PropertyW"}
 {"/procedure_size":6,"/rva":515584,"/size":6,"/vaddr":6442966528,"@id":"CM_Open_Class_Key_ExW"}
 {"/procedure_size":6,"/rva":515824,"/size":6,"/vaddr":6442966768,"@id":"CdfPluginUpdatePresenceState"}
@@ -146,7 +146,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_2_BackupRead"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_5_AddLocalAlternateComputerNameW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_shlwapi_obsolete_l1_2_0_StrCmpNCW"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHDeleteKeyA"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_downlevel_shlwapi_l2_1_1_SHDeleteKeyA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTQueryAdapterInfo"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTSharedPrimaryLockNotification"}
 {"/rva":547312,"/size":0,"/vaddr":6442998256,"@id":"api_ms_win_mm_joystick_l1_1_0_joyGetDevCapsA"}

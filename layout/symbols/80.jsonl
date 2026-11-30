@@ -109,7 +109,7 @@
 {"/rva":2122984,"/size":0,"/vaddr":6444573928,"@id":"PostNotification"}
 {"/rva":963824,"/size":0,"/vaddr":6443414768,"@id":"ProcessAlphaBitmapI"}
 {"/rva":6356,"/size":176,"/vaddr":6442457300,"@id":"PsspThunkWin32Nt_THREAD_ENTRY"}
-{"/procedure_size":16,"/rva":968368,"/size":16,"/vaddr":6443419312,"@id":"SHStringFromGUIDW"}
+{"/procedure_size":16,"/rva":968352,"/size":16,"/vaddr":6443419296,"@id":"SHStringFromGUIDW"}
 {"/procedure_size":3,"/rva":515648,"/size":3,"/vaddr":6442966592,"@id":"SampNetLogonNotificationRequired"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SampRenameKrbtgtAccount"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SampSplitSid"}

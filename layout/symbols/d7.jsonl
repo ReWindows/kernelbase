@@ -28,7 +28,7 @@
 {"/rva":1630624,"/size":0,"/vaddr":6444081568,"@id":"??_C@_0BI@DBNHMJIE@Shell_FindFirstReminder?$AA@"}
 {"/rva":1957248,"/size":0,"/vaddr":6444408192,"@id":"??_C@_0BI@ENBHGAJF@PSRefreshPropertySchema?$AA@"}
 {"/rva":1847472,"/size":0,"/vaddr":6444298416,"@id":"??_C@_0BI@FOAINLNG@EdpGetContextForProcess?$AA@"}
-{"/rva":1704512,"/size":0,"/vaddr":6444155456,"@id":"??_C@_0BI@IAHPHBKK@UMgrFreeUserCredentials?$AA@"}
+{"/rva":1703800,"/size":0,"/vaddr":6444154744,"@id":"??_C@_0BI@IAHPHBKK@UMgrFreeUserCredentials?$AA@"}
 {"/rva":1830192,"/size":0,"/vaddr":6444281136,"@id":"??_C@_0BI@JNEBOPJN@SafeMultiByteToWideChar?$AA@"}
 {"/rva":1828752,"/size":0,"/vaddr":6444279696,"@id":"??_C@_0BI@KCANHOME@DevRtlGetThreadLogToken?$AA@"}
 {"/rva":1987624,"/size":0,"/vaddr":6444438568,"@id":"??_C@_0BI@PANGNL@SetupFindNextMatchLineW?$AA@"}
@@ -40,7 +40,7 @@
 {"/rva":1614680,"/size":0,"/vaddr":6444065624,"@id":"??_C@_0BK@OACBPBJP@PowerRegisterLimitsPolicy?$AA@"}
 {"/rva":1594424,"/size":0,"/vaddr":6444045368,"@id":"??_C@_0BK@PILIICGH@CreateBoundaryDescriptorA?$AA@"}
 {"/rva":1926784,"/size":0,"/vaddr":6444377728,"@id":"??_C@_0BL@GDOBONJA@GuidBasedDNSNameFromDSName?$AA@"}
-{"/rva":1608656,"/size":0,"/vaddr":6444059600,"@id":"??_C@_0BL@JPMDOLLG@D3DKMTCreateContextVirtual?$AA@"}
+{"/rva":1608864,"/size":0,"/vaddr":6444059808,"@id":"??_C@_0BL@JPMDOLLG@D3DKMTCreateContextVirtual?$AA@"}
 {"/rva":1793696,"/size":0,"/vaddr":6444244640,"@id":"??_C@_0BL@OCNHNNIE@IsPackageInstalledInternal?$AA@"}
 {"/rva":1665336,"/size":0,"/vaddr":6444116280,"@id":"??_C@_0BM@JHEDLDCE@NtGdiDdGetAvailDriverMemory?$AA@"}
 {"/rva":2081648,"/size":0,"/vaddr":6444532592,"@id":"??_C@_0BM@PAEALLCM@wscGeneralSecurityGetStatus?$AA@"}
@@ -67,7 +67,7 @@
 {"/rva":1672496,"/size":0,"/vaddr":6444123440,"@id":"??_C@_0L@OIJGJMCA@PolyBezier?$AA@"}
 {"/rva":1811680,"/size":0,"/vaddr":6444262624,"@id":"??_C@_0M@MODPENJG@ChooseFontW?$AA@"}
 {"/rva":1861232,"/size":0,"/vaddr":6444312176,"@id":"??_C@_0O@JHHJFOMP@FwStringCopyA?$AA@"}
-{"/rva":1591128,"/size":0,"/vaddr":6444042072,"@id":"??_C@_0O@JNBDIIDL@FindResourceA?$AA@"}
+{"/rva":1591456,"/size":0,"/vaddr":6444042400,"@id":"??_C@_0O@JNBDIIDL@FindResourceA?$AA@"}
 {"/rva":2016432,"/size":0,"/vaddr":6444467376,"@id":"??_C@_0P@EIEHJKGP@SetWindowLongW?$AA@"}
 {"/rva":1922272,"/size":0,"/vaddr":6444373216,"@id":"??_C@_0P@FKJOAKMK@WiFiDevNodeOff?$AA@"}
 {"/rva":1670128,"/size":0,"/vaddr":6444121072,"@id":"??_C@_0P@IHJHCHPG@NtGdiInitSpool?$AA@"}

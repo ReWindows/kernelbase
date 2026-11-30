@@ -37,7 +37,7 @@
 {"/rva":1828456,"/size":0,"/vaddr":6444279400,"@id":"??_C@_0BL@JIOCNOAH@DevObjCreateDeviceInfoList?$AA@"}
 {"/rva":1843744,"/size":0,"/vaddr":6444294688,"@id":"??_C@_0BL@MLAOOHPD@glGetShaderPrecisionFormat?$AA@"}
 {"/rva":1619248,"/size":0,"/vaddr":6444070192,"@id":"??_C@_0BL@NPNHCOBE@LocalGetStringForCondition?$AA@"}
-{"/rva":1591304,"/size":0,"/vaddr":6444042248,"@id":"??_C@_0BM@CIPLAJFN@GetNamedPipeClientProcessId?$AA@"}
+{"/rva":1591632,"/size":0,"/vaddr":6444042576,"@id":"??_C@_0BM@CIPLAJFN@GetNamedPipeClientProcessId?$AA@"}
 {"/rva":1829616,"/size":0,"/vaddr":6444280560,"@id":"??_C@_0BN@DDIPKCMC@DhcpFreeEnumeratedInterfaces?$AA@"}
 {"/rva":2029472,"/size":0,"/vaddr":6444480416,"@id":"??_C@_0BN@IFAIIADE@BufferedPaintRenderAnimation?$AA@"}
 {"/rva":1917288,"/size":0,"/vaddr":6444368232,"@id":"??_C@_0BN@KMKAAHGE@CdfPluginUpdatePresenceState?$AA@"}
@@ -46,7 +46,7 @@
 {"/rva":1802160,"/size":0,"/vaddr":6444253104,"@id":"??_C@_0BO@CLADMGDB@BluetoothAuthenticateDeviceEx?$AA@"}
 {"/rva":1983480,"/size":0,"/vaddr":6444434424,"@id":"??_C@_0BP@ECHMJDLJ@SceDcPromoCreateGPOsInSysvolEx?$AA@"}
 {"/rva":1903504,"/size":0,"/vaddr":6444354448,"@id":"??_C@_0CA@FEKNDPIN@MFEndRegisterWorkQueueWithMMCSS?$AA@"}
-{"/rva":1608376,"/size":0,"/vaddr":6444059320,"@id":"??_C@_0CB@CBHGJEJA@D3DKMTUnregisterTrimNotification@"}
+{"/rva":1608584,"/size":0,"/vaddr":6444059528,"@id":"??_C@_0CB@CBHGJEJA@D3DKMTUnregisterTrimNotification@"}
 {"/rva":1902544,"/size":0,"/vaddr":6444353488,"@id":"??_C@_0CB@ECGEGAMD@MFInitAMMediaTypeFromMFMediaType@"}
 {"/rva":1807240,"/size":0,"/vaddr":6444258184,"@id":"??_C@_0CG@CDAFBLPO@IntPstGetNameIdentifierForCertif@"}
 {"/rva":1775048,"/size":0,"/vaddr":6444225992,"@id":"??_C@_0CG@FOFBCBMB@api?9ms?9win?9service?9private?9l1?91?9@"}
@@ -115,7 +115,7 @@
 {"/rva":516736,"/size":0,"/vaddr":6442967680,"@id":"RegWinStationQueryExtendedSettingsW"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"RegisterMacroControls"}
 {"/procedure_size":6,"/rva":518048,"/size":6,"/vaddr":6442968992,"@id":"RmStartSession"}
-{"/procedure_size":10,"/rva":517584,"/size":10,"/vaddr":6442968528,"@id":"SHCreateDefaultExtractIcon"}
+{"/procedure_size":10,"/rva":517568,"/size":10,"/vaddr":6442968512,"@id":"SHCreateDefaultExtractIcon"}
 {"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"SLGetLicense"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SamGetMembersInAlias"}
 {"/procedure_size":6,"/rva":516576,"/size":6,"/vaddr":6442967520,"@id":"SamIHandleObjectUpdate"}
@@ -157,7 +157,7 @@
 {"/rva":547072,"/size":0,"/vaddr":6442998016,"@id":"api_ms_win_core_com_l1_1_1_CoReleaseServerProcess"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"api_ms_win_core_featurestaging_l1_1_1_RecordFeatureUsage"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_5_CreateNamedPipeA"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_StartServiceCtrlDispatcherA"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_StartServiceCtrlDispatcherA"}
 {"/rva":547248,"/size":0,"/vaddr":6442998192,"@id":"api_ms_win_downlevel_ole32_l1_1_1_CoMarshalInterThreadInterfaceInStream"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTQueryResourceInfo"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_mm_misc_l1_1_0_mmioSendMessage"}

@@ -48,7 +48,7 @@
 {"/rva":1588696,"/size":0,"/vaddr":6444039640,"@id":"??_C@_0CG@PNFNHOAF@InternalSetAptCallCtrlOnTlsIfReq@"}
 {"/rva":1707408,"/size":0,"/vaddr":6444158352,"@id":"??_C@_0CH@JHICBNO@SHELL32_CPL_CategoryIdArrayFromV@"}
 {"/rva":1613432,"/size":0,"/vaddr":6444064376,"@id":"??_C@_0CI@EKKMIJLP@NgcSerializeKeyPasswordChangeCre@"}
-{"/rva":1607720,"/size":0,"/vaddr":6444058664,"@id":"??_C@_0CJ@KAJNDBMN@D3DKMTNetDispStartMiracastDispla@"}
+{"/rva":1607928,"/size":0,"/vaddr":6444058872,"@id":"??_C@_0CJ@KAJNDBMN@D3DKMTNetDispStartMiracastDispla@"}
 {"/rva":1636920,"/size":0,"/vaddr":6444087864,"@id":"??_C@_0CJ@KPDFMNMK@IsPbmReportHostedAppStateChangeS@"}
 {"/rva":1624904,"/size":0,"/vaddr":6444075848,"@id":"??_C@_0CM@JIOFCNNI@Global_WindowsStorage_iLastSyste@"}
 {"/rva":1628904,"/size":0,"/vaddr":6444079848,"@id":"??_C@_0CP@BDNBJACK@RegisterOnAfterHostRunningInBack@"}
@@ -77,7 +77,7 @@
 {"/rva":516144,"/size":0,"/vaddr":6442967088,"@id":"?KerbClientVerifyFastArmoredKdcReply@@YAJPEAUKERB_KDC_REQUEST@@PEAPEAUKERB_KDC_REPLY@@PEAU_KERB_ENCRYPTION_KEY@@2PEAT_LARGE_INTEGER@@@Z"}
 {"/rva":516736,"/size":0,"/vaddr":6442967680,"@id":"?NcaEngineClose@@YAKPEAX@Z"}
 {"/rva":497040,"/size":0,"/vaddr":6442947984,"@id":"?ObjectStublessClient18@@YAXXZ"}
-{"/rva":517584,"/size":0,"/vaddr":6442968528,"@id":"?ReadPolicyWithFallback@@YAJW4EnterprisePolicy@@PEAPEAUEnterprisePolicyValue@@@Z"}
+{"/rva":517568,"/size":0,"/vaddr":6442968512,"@id":"?ReadPolicyWithFallback@@YAJW4EnterprisePolicy@@PEAPEAUEnterprisePolicyValue@@@Z"}
 {"/rva":547072,"/size":0,"/vaddr":6442998016,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserSize64@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
 {"/rva":466352,"/size":48,"/vaddr":6442917296,"@id":"AddAccessAllowedAce"}
 {"/procedure_size":6,"/rva":517712,"/size":6,"/vaddr":6442968656,"@id":"AppxProcessUrlAction"}
@@ -183,7 +183,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_0_GetSecurityDescriptorDacl"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_security_base_l1_2_0_SetSecurityDescriptorDacl"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"api_ms_win_security_capability_l1_1_0_RpcClientCapabilityCheck"}
-{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_shcore_registry_l1_1_1_SHDeleteKeyW"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"api_ms_win_shcore_registry_l1_1_1_SHDeleteKeyW"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"api_ms_win_shlwapi_ie_l1_1_0_FixSlashesAndColonW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_0_MayQSForward"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_shlwapi_winrt_storage_l1_1_1_SHSetWindowBits"}

@@ -51,7 +51,7 @@
 {"/rva":2073144,"/size":0,"/vaddr":6444524088,"@id":"??_C@_0BL@JMMGGLGC@WlanSetAutoConfigParameter?$AA@"}
 {"/rva":2006048,"/size":0,"/vaddr":6444456992,"@id":"??_C@_0BL@MLGFLGPB@TetheringStationDisconnect?$AA@"}
 {"/rva":2046272,"/size":0,"/vaddr":6444497216,"@id":"??_C@_0BL@MMKMDJDB@VpnClientPluginGetSecurity?$AA@"}
-{"/rva":1607608,"/size":0,"/vaddr":6444058552,"@id":"??_C@_0BL@OEPGDCKF@D3DKMTMapGpuVirtualAddress?$AA@"}
+{"/rva":1607816,"/size":0,"/vaddr":6444058760,"@id":"??_C@_0BL@OEPGDCKF@D3DKMTMapGpuVirtualAddress?$AA@"}
 {"/rva":1992768,"/size":0,"/vaddr":6444443712,"@id":"??_C@_0BN@BCLGFNCF@SHCreateItemFromRelativeName?$AA@"}
 {"/rva":1908216,"/size":0,"/vaddr":6444359160,"@id":"??_C@_0BO@PAIDHNAA@RasPrivilegeAndCallBackNumber?$AA@"}
 {"/rva":1855304,"/size":0,"/vaddr":6444306248,"@id":"??_C@_0CA@FLJOCDIN@EfsClientWriteFileWithHeaderRaw?$AA@"}
@@ -63,7 +63,7 @@
 {"/rva":1986568,"/size":0,"/vaddr":6444437512,"@id":"??_C@_0CB@OMOIKCGC@SetupQueryInfVersionInformationW@"}
 {"/rva":1764000,"/size":0,"/vaddr":6444214944,"@id":"??_C@_0CC@CFMAKIOI@ext?9ms?9win?9els?9elscore?9l1?91?90?4dl@"}
 {"/rva":1601736,"/size":0,"/vaddr":6444052680,"@id":"??_C@_0CC@JHJKNMDH@RoGetActivatableClassRegistratio@"}
-{"/rva":1607888,"/size":0,"/vaddr":6444058832,"@id":"??_C@_0CC@PKOMPEGH@D3DKMTOpenSyncObjectFromNtHandle@"}
+{"/rva":1608096,"/size":0,"/vaddr":6444059040,"@id":"??_C@_0CC@PKOMPEGH@D3DKMTOpenSyncObjectFromNtHandle@"}
 {"/rva":1700240,"/size":0,"/vaddr":6444151184,"@id":"??_C@_0CD@BAFHNFAK@ProvisionApplicationCapabilities@"}
 {"/rva":1751328,"/size":0,"/vaddr":6444202272,"@id":"??_C@_0CD@KDLHKFL@ext?9ms?9win?9security?9srp?9l1?91?90?4d@"}
 {"/rva":1655992,"/size":0,"/vaddr":6444106936,"@id":"??_C@_0CD@ONJNJFAJ@WaitForUnitAndReportProgressWork@"}
@@ -131,7 +131,7 @@
 {"/procedure_size":10,"/rva":965680,"/size":10,"/vaddr":6443416624,"@id":"NetpSetLsaHandle"}
 {"/rva":966080,"/size":0,"/vaddr":6443417024,"@id":"NgcDeleteContainerEx"}
 {"/procedure_size":6,"/rva":518048,"/size":6,"/vaddr":6442968992,"@id":"OneXIndicateSessionChange"}
-{"/procedure_size":10,"/rva":517488,"/size":10,"/vaddr":6442968432,"@id":"PSCreatePropertyStoreFromPropertySetStorage"}
+{"/procedure_size":10,"/rva":517472,"/size":10,"/vaddr":6442968416,"@id":"PSCreatePropertyStoreFromPropertySetStorage"}
 {"/rva":819264,"/size":192,"/vaddr":6443270208,"@id":"PathIsValidCharA"}
 {"/procedure_size":3,"/rva":497040,"/size":3,"/vaddr":6442947984,"@id":"PathStripPathA"}
 {"/rva":509776,"/size":80,"/vaddr":6442960720,"@id":"PathStripPathW"}
@@ -172,7 +172,7 @@
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_3_GetComputerNameA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_core_kernel32_legacy_l1_1_5_RemoveDirectoryTransactedW"}
 {"/rva":546848,"/size":0,"/vaddr":6442997792,"@id":"api_ms_win_core_psm_plm_l1_2_0_PsmQueryApplicationInterferenceCount"}
-{"/rva":547104,"/size":0,"/vaddr":6442998048,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api_ms_win_downlevel_advapi32_l2_1_1_ConvertStringSecurityDescriptorToSecurityDescriptorW"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_downlevel_kernel32_l2_1_0_MoveFileA"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTCheckVidPnExclusiveOwnership"}
 {"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"api_ms_win_dx_d3dkmt_l1_1_0_D3DKMTCreateAllocation"}

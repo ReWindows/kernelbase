@@ -14,7 +14,7 @@
 {"/rva":1706024,"/size":0,"/vaddr":6444156968,"@id":"??_C@_0BD@HEKCLJCE@SHCreateDrvExtIcon?$AA@"}
 {"/rva":1921840,"/size":0,"/vaddr":6444372784,"@id":"??_C@_0BD@KMIBHEHA@HrRenameConnection?$AA@"}
 {"/rva":1853440,"/size":0,"/vaddr":6444304384,"@id":"??_C@_0BD@NCGOOEDK@JetCreateInstanceA?$AA@"}
-{"/rva":1612512,"/size":0,"/vaddr":6444063456,"@id":"??_C@_0BD@PEEFCKHM@waveOutGetPosition?$AA@"}
+{"/rva":1612880,"/size":0,"/vaddr":6444063824,"@id":"??_C@_0BD@PEEFCKHM@waveOutGetPosition?$AA@"}
 {"/rva":2065776,"/size":0,"/vaddr":6444516720,"@id":"??_C@_0BE@IKGGMOLN@sqlite3_bind_blob64?$AA@"}
 {"/rva":1799864,"/size":0,"/vaddr":6444250808,"@id":"??_C@_0BE@MDGLBNCO@BCryptDeriveKeyCapi?$AA@"}
 {"/rva":1788304,"/size":0,"/vaddr":6444239248,"@id":"??_C@_0BE@NNNDDLFF@GetVersionFromFileW?$AA@"}
@@ -59,7 +59,7 @@
 {"/rva":1792424,"/size":0,"/vaddr":6444243368,"@id":"??_C@_0CJ@FDEOBKKM@GetAllPackagesToBeInstalledForSe@"}
 {"/rva":1710552,"/size":0,"/vaddr":6444161496,"@id":"??_C@_0CJ@HAOIBOCB@SHELL32_SendToMenu_VerifyTargete@"}
 {"/rva":1958760,"/size":0,"/vaddr":6444409704,"@id":"??_C@_0CM@PKHOMPHF@PSCreatePropertyStoreFromPropert@"}
-{"/rva":1607672,"/size":0,"/vaddr":6444058616,"@id":"??_C@_0CO@JEJODMIF@D3DKMTNetDispQueryMiracastDispla@"}
+{"/rva":1607880,"/size":0,"/vaddr":6444058824,"@id":"??_C@_0CO@JEJODMIF@D3DKMTNetDispQueryMiracastDispla@"}
 {"/rva":1951600,"/size":0,"/vaddr":6444402544,"@id":"??_C@_0CP@BPBGMKAJ@PolicyManager_GetExperiencePolic@"}
 {"/rva":1701704,"/size":0,"/vaddr":6444152648,"@id":"??_C@_0CP@CNLFECEB@EfsPlatform_SuspendNotifications@"}
 {"/rva":2024968,"/size":0,"/vaddr":6444475912,"@id":"??_C@_0CP@FLINOGDI@LegacyTimezoneInformationToTimez@"}
@@ -79,7 +79,7 @@
 {"/rva":1811464,"/size":0,"/vaddr":6444262408,"@id":"??_C@_0O@BKDNMFAA@PageSetupDlgW?$AA@"}
 {"/rva":1720064,"/size":0,"/vaddr":6444171008,"@id":"??_C@_0O@CPFIMAEJ@XblaIsConsole?$AA@"}
 {"/rva":1610848,"/size":0,"/vaddr":6444061792,"@id":"??_C@_0O@EGPEMCLN@joyGetNumDevs?$AA@"}
-{"/rva":1612720,"/size":0,"/vaddr":6444063664,"@id":"??_C@_0P@HHDHBFOA@midiDisconnect?$AA@"}
+{"/rva":1611752,"/size":0,"/vaddr":6444062696,"@id":"??_C@_0P@HHDHBFOA@midiDisconnect?$AA@"}
 {"/rva":1821488,"/size":0,"/vaddr":6444272432,"@id":"??_C@_0P@KONILCFO@CryptDeriveKey?$AA@"}
 {"/rva":1865024,"/size":0,"/vaddr":6444315968,"@id":"??_C@_0P@LKHFJCOJ@FwSidsToString?$AA@"}
 {"/rva":1798744,"/size":0,"/vaddr":6444249688,"@id":"??_C@_0P@PNFMIPEP@BCryptSignHash?$AA@"}
