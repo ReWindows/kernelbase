@@ -1,20 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":420996,"/size":339,"@id":"?Initialize@Globals@ARI@@SAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421028,"/size":339,"@id":"?Initialize@Globals@ARI@@SAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99816,"/size":443,"@id":"?QueryItemInfo@StateContainer@@QEAAJPEBGPEAUtag_STATE_ITEM_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":904748,"/size":136,"@id":"BasepCpuSetMasksToIdList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525200,"/size":21,"@id":"BuildTrusteeWithNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364684,"/size":900,"@id":"CreateDBWinMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":904876,"/size":136,"@id":"BasepCpuSetMasksToIdList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525248,"/size":21,"@id":"BuildTrusteeWithNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364716,"/size":900,"@id":"CreateDBWinMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271056,"/size":144,"@id":"CreateFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923200,"/size":12,"@id":"DisableContainerHwnd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487120,"/size":48,"@id":"EnumSystemLocalesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924288,"/size":23,"@id":"GetBrowserProfileDataFilePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527072,"/size":32,"@id":"GetIconResourceInfoGivenILIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470176,"/size":176,"@id":"GetPackageResourcesProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928720,"/size":32,"@id":"IsMatchingPrefix"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426112,"/size":4,"@id":"LockResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423228,"/size":308,"@id":"NullTerminateRegMultiSzString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431200,"/size":528,"@id":"OpenAltSortsKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927424,"/size":22,"@id":"PSStrFormatByteSizeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531600,"/size":32,"@id":"PerfpFreeMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923456,"/size":12,"@id":"DisableContainerHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487152,"/size":48,"@id":"EnumSystemLocalesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924608,"/size":23,"@id":"GetBrowserProfileDataFilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527184,"/size":32,"@id":"GetIconResourceInfoGivenILIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470208,"/size":176,"@id":"GetPackageResourcesProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":928960,"/size":32,"@id":"IsMatchingPrefix"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426144,"/size":4,"@id":"LockResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423260,"/size":308,"@id":"NullTerminateRegMultiSzString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431232,"/size":528,"@id":"OpenAltSortsKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926096,"/size":22,"@id":"PSStrFormatByteSizeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531632,"/size":32,"@id":"PerfpFreeMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159360,"/size":32,"@id":"VerQueryValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795448,"/size":152,"@id":"WriteConsoleOutputString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842192,"/size":96,"@id":"`anonymous namespace'::Remover::VisitorCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795576,"/size":152,"@id":"WriteConsoleOutputString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842320,"/size":96,"@id":"`anonymous namespace'::Remover::VisitorCallback"}

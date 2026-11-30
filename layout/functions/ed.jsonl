@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":401224,"/size":48,"@id":"?Reset@ShStrA@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309796,"/size":1400,"@id":"BasepCopyAlternateDataStreams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499696,"/size":28,"@id":"InitializeSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":900016,"/size":32,"@id":"QueryInterruptTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569945,"/size":29,"@id":"SetConsoleInputExeNameW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421824,"/size":76,"@id":"SetCurrentDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785804,"/size":232,"@id":"StringCchCatNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439120,"/size":80,"@id":"WaitOnAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401256,"/size":48,"@id":"?Reset@ShStrA@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309828,"/size":1400,"@id":"BasepCopyAlternateDataStreams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499728,"/size":28,"@id":"InitializeSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":900144,"/size":32,"@id":"QueryInterruptTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570073,"/size":29,"@id":"SetConsoleInputExeNameW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421856,"/size":76,"@id":"SetCurrentDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785932,"/size":232,"@id":"StringCchCatNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439152,"/size":80,"@id":"WaitOnAddress"}
