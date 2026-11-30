@@ -61,3 +61,4 @@
 {"@id":"__imp_load_BasepReleasePackagedAppInfo","symbol_ids":["__imp_load_BasepReleasePackagedAppInfo"]}
 {"@id":"mixerMessage","symbol_ids":["mixerMessage"]}
 {"@id":"timeBeginPeriod","symbol_ids":["timeBeginPeriod","timeEndPeriod","timeKillEvent"]}
+{"@id":"ucsdet_detect","symbol_ids":["ucsdet_detect"]}

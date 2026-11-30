@@ -68,5 +68,6 @@
 {"@id":"WriteStateContainerValue","symbol_ids":["WriteStateContainerValue"]}
 {"@id":"__imp_load_CPSSPeekDwordSetting","symbol_ids":["__imp_load_CPSSPeekDwordSetting"]}
 {"@id":"acmDriverEnum","symbol_ids":["acmDriverEnum"]}
+{"@id":"ucsdet_close","symbol_ids":["ucsdet_close"]}
 {"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0be3b18deac37a70a078f81157ec4985> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_0be3b18deac37a70a078f81157ec4985> >::NotifyFailure"]}
 {"@id":"wil_details_FeatureDescriptors_SkipPadding","symbol_ids":["wil_details_FeatureDescriptors_SkipPadding"]}

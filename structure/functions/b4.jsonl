@@ -74,4 +74,5 @@
 {"@id":"`anonymous namespace'::IsoGetDefaultScope","symbol_ids":["`anonymous namespace'::IsoGetDefaultScope"]}
 {"@id":"ldap_escape_filter_elementA","symbol_ids":["ldap_escape_filter_elementA"]}
 {"@id":"ucol_getAttribute","symbol_ids":["ucol_getAttribute"]}
+{"@id":"ucsdet_open","symbol_ids":["ucsdet_open"]}
 {"@id":"wil::details::ThreadFailureCallbackFn<<lambda_804ef6e629d1fc44d9611b082b37b5d0> >::NotifyFailure","symbol_ids":["wil::details::ThreadFailureCallbackFn<<lambda_804ef6e629d1fc44d9611b082b37b5d0> >::NotifyFailure"]}
