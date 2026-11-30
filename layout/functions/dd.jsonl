@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25388,"/size":120,"@id":"?GetDynamicApplicationContentUriRules@ReservedForLocalUse@@YAJPEAU_PACKAGE_APPLICATION_CONTEXT_REFERENCE@@PEAI1PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431588,"/size":44,"@id":"?NtCloseHandleHelper@Common@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314496,"/size":176,"@id":"GetModuleInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339680,"/size":132,"@id":"GetNumberFormatEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431620,"/size":44,"@id":"?NtCloseHandleHelper@Common@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314528,"/size":176,"@id":"GetModuleInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339712,"/size":132,"@id":"GetNumberFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232360,"/size":212,"@id":"GetRegionName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334496,"/size":272,"@id":"MapViewOfFileExNuma"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703552,"/size":48,"@id":"QueryThreadpoolStackInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726224,"/size":112,"@id":"RegDeleteTreeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334528,"/size":272,"@id":"MapViewOfFileExNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703568,"/size":48,"@id":"QueryThreadpoolStackInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726240,"/size":112,"@id":"RegDeleteTreeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639984,"/size":128,"@id":"StrCatChainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747008,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747024,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}
