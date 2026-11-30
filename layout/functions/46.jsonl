@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":823360,"/size":579,"@id":"GetVolumeInformationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690540,"/size":488,"@id":"IgnoreCharacters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396528,"/size":176,"@id":"LocalLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846256,"/size":27,"@id":"PropVariantToBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846128,"/size":27,"@id":"PropVariantToBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379232,"/size":48,"@id":"QuirkIsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98480,"/size":64,"@id":"SkipPathTypeIndicator_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708184,"/size":388,"@id":"UTF7ToUnicode"}

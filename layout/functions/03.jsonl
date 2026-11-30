@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":438048,"/size":96,"@id":"PathGetDriveNumberA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739216,"/size":25,"@id":"PsspDefaultProcessHeapFreeRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159296,"/size":144,"@id":"RaiseException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841136,"/size":33,"@id":"RegCreateKeyExA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841168,"/size":33,"@id":"RegCreateKeyExA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430480,"/size":80,"@id":"SleepConditionVariableSRW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365872,"/size":160,"@id":"StrStrNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844096,"/size":16,"@id":"_GetStdLocation"}

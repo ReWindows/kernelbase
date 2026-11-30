@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":210820,"/size":44,"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140576,"/size":135,"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116032,"/size":400,"@id":"ConsoleCommitState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842384,"/size":15,"@id":"D3D10CreateDevice1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842000,"/size":15,"@id":"D3D10CreateDevice1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267284,"/size":252,"@id":"GetDateFormatInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733824,"/size":304,"@id":"GetRegistryExtensionFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":812448,"/size":96,"@id":"GetThreadIdealProcessorEx"}

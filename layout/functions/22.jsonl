@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":210284,"/size":307,"@id":"?BuildPath@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852144,"/size":28,"@id":"?DtcGetTransactionManagerExW@@YAJPEAG0AEBU_GUID@@KPEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852112,"/size":32,"@id":"?DtcGetTransactionManagerExW@@YAJPEAG0AEBU_GUID@@KPEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57248,"/size":40,"@id":"?GetPublisher@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13744,"/size":212,"@id":"?MapDayMonthToDword@@YAKPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769620,"/size":152,"@id":"?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":482032,"/size":144,"@id":"PerfpDereferenceInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286624,"/size":64,"@id":"ReplaceFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516944,"/size":15,"@id":"WSCInstallProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851936,"/size":22,"@id":"WTSConnectSessionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852080,"/size":22,"@id":"WTSConnectSessionA"}

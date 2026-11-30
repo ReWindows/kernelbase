@@ -8,9 +8,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":703328,"/size":308,"@id":"CreateAndMapFileSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31808,"/size":48,"@id":"CreateAppContainerToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104176,"/size":240,"@id":"FindClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843792,"/size":15,"@id":"GdipCreateImageAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843856,"/size":15,"@id":"GdipCreateImageAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631072,"/size":96,"@id":"GenerateGPNotificationInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846960,"/size":30,"@id":"IsNetworkAlive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846832,"/size":30,"@id":"IsNetworkAlive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":761024,"/size":32,"@id":"RemovePackageStatusForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":819760,"/size":384,"@id":"SetComputerNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87040,"/size":104,"@id":"StringCchLengthW"}

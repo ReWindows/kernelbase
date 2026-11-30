@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":639444,"/size":336,"@id":"BasepCopyGetSMBCAChunkInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849104,"/size":11,"@id":"GetPortFromUrlScheme"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849040,"/size":11,"@id":"GetPortFromUrlScheme"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693020,"/size":100,"@id":"GetWCDecomposedSBErr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337152,"/size":352,"@id":"GlobalMemoryStatusEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":842800,"/size":48,"@id":"MultiByteToUnicode"}
@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":515680,"/size":6,"@id":"SceCloseProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125872,"/size":160,"@id":"SetConsoleTitleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":825356,"/size":212,"@id":"SignalStartWerSvc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841936,"/size":31,"@id":"StgConvertPropertyToVariant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842080,"/size":31,"@id":"StgConvertPropertyToVariant"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516960,"/size":15,"@id":"WSCInstallProviderAndChains64_32"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":634416,"/size":112,"@id":"DsReadNgcKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455056,"/size":80,"@id":"FlushViewOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270452,"/size":140,"@id":"GET_CP_HASH_NODE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514288,"/size":6,"@id":"GdipAddPathArcI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514272,"/size":6,"@id":"GdipAddPathArcI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":816928,"/size":80,"@id":"GetCompressedFileSizeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707228,"/size":92,"@id":"IsValidDate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482264,"/size":200,"@id":"PerfpCloseCounterSet"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":505808,"/size":128,"@id":"__tailMerge_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436704,"/size":64,"@id":"_initterm_e"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766428,"/size":5,"@id":"`anonymous namespace'::FindFileHandle::~FindFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508960,"/size":32,"@id":"ext_ms_onecore_comp_dwmmonitor_l1_1_0_DwmMonitorExtInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508928,"/size":32,"@id":"ext_ms_onecore_comp_dwmmonitor_l1_1_0_DwmMonitorExtInitialize"}
