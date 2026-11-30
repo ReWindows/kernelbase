@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":453152,"/size":16,"@id":"GetVersion_WinBLUE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":836672,"/size":16,"@id":"HeapCompact"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504500,"/size":92,"@id":"IsBaseCheckAppcompatCacheExWorkerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518528,"/size":16,"@id":"OleUIPromptUserA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518512,"/size":16,"@id":"OleUIPromptUserA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":810448,"/size":80,"@id":"RegisterBadMemoryNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512576,"/size":32,"@id":"__imp_load_PerfRegCloseKey"}

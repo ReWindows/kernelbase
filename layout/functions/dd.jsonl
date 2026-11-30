@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":385456,"/size":272,"@id":"MapViewOfFileExNuma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725728,"/size":48,"@id":"QueryThreadpoolStackInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749568,"/size":112,"@id":"RegDeleteTreeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850848,"/size":19,"@id":"SHBindToParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850960,"/size":19,"@id":"SHBindToParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664800,"/size":128,"@id":"StrCatChainW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":771792,"/size":64,"@id":"VerifyPackageRelativeApplicationId"}

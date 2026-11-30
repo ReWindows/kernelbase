@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":810704,"/size":48,"@id":"UnregisterBadMemoryNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674960,"/size":400,"@id":"UrlCompareA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":810800,"/size":160,"@id":"VirtualProtectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519728,"/size":23,"@id":"WebGetCookies"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519680,"/size":23,"@id":"WebGetCookies"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659200,"/size":60,"@id":"_TlgCreateWsz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505040,"/size":32,"@id":"__imp_load_CheckDBCSEnabledExt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511360,"/size":32,"@id":"api_ms_win_core_com_midlproxystub_l1_1_0_CStdAsyncStubBuffer2_Connect"}

@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":214012,"/size":40,"@id":"?GetHeap@ReservedForLocalUse@@YAPEAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128464,"/size":58,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718948,"/size":88,"@id":"ConvertDateStringToTokenizedWords"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517488,"/size":6,"@id":"DabInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517328,"/size":6,"@id":"DabInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316376,"/size":808,"@id":"EnumDateTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":803312,"/size":36,"@id":"EnumResourceTypesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":855360,"/size":32,"@id":"FDSA_InsertItem"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":419904,"/size":96,"@id":"RegisterWaitForSingleObjectEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":819088,"/size":16,"@id":"SetCommBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511224,"/size":40,"@id":"_DllMainCRTStartupForGS2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511456,"/size":32,"@id":"api_ms_win_core_psm_tc_l1_1_0_PsmApplyTaskCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511504,"/size":32,"@id":"api_ms_win_core_psm_tc_l1_1_0_PsmApplyTaskCompletion"}
