@@ -1,25 +1,25 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1194620,"/size":2013,"@id":"<lambda_ab847ca6ef09e7e9991c2922a5556920>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1194556,"/size":2013,"@id":"<lambda_ab847ca6ef09e7e9991c2922a5556920>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442544,"/size":112,"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1469804,"/size":264,"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1468428,"/size":264,"@id":"??$ReportTestResult@$02$0CAAAAAAAAAAM@@TestInProductionTelemetry@details@tip2@@SAXAEBUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504280,"/size":975,"@id":"?AppxIntegrityCheck@AppIntegrityExtensions@@SAJPEAU_APPX_PROCESS_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1222192,"/size":48,"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1379408,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_BestEffortRemoveExtensionProgIds@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1222128,"/size":48,"@id":"?NotifyFragment@URL_STRING@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1378080,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_BestEffortRemoveExtensionProgIds@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1092560,"/size":48,"@id":"BaseFreeAppCompatDataForProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1155876,"/size":356,"@id":"BasepCsvEnableDirectIO"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1057400,"/size":372,"@id":"BasepInitializeNtCopyChunkContexts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430720,"/size":2128,"@id":"BasepLoadLibraryAsDataFileInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1143984,"/size":128,"@id":"CreateEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1608140,"/size":52,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1607580,"/size":52,"@id":"Feature_AutoGenerateSparsePackages__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1152752,"/size":160,"@id":"GetCurrentPackageContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38992,"/size":104,"@id":"GetSortHashValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":780012,"/size":200,"@id":"IsValidCurrencyFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633632,"/size":14,"@id":"LsCreateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1633520,"/size":14,"@id":"LsCreateContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127872,"/size":1776,"@id":"PathCchCombineEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1125456,"/size":84,"@id":"QueryUnbiasedInterruptTimePrecise"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1226896,"/size":348,"@id":"ReclaimVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1226832,"/size":348,"@id":"ReclaimVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1150472,"/size":200,"@id":"RtlStringCchCatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":933472,"/size":112,"@id":"SHCoCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1059040,"/size":320,"@id":"SetupComm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1082080,"/size":172,"@id":"SubscribeStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1094552,"/size":176,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1408192,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_b4fe8c3f041ef704305c8b82ba7af9fb> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1406816,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_b4fe8c3f041ef704305c8b82ba7af9fb> >::NotifyFailure"}
