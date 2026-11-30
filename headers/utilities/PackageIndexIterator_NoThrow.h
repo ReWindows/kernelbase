@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 3 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 2 member(s).
 namespace StateRepository::Cache::Entity {
 class PackageIndexIterator_NoThrow {
 public:
@@ -11,8 +11,5 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?OpenByPackageFamily@PackageIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAAJAEAVManager_NoThrow@34@_J@Z
     long OpenByPackageFamily(::StateRepository::Cache::Manager_NoThrow &, int64_t);
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1PackageIndexIterator_NoThrow@Entity@Cache@StateRepository@@QEAA@XZ
-    ~PackageIndexIterator_NoThrow();
 };
 } // namespace StateRepository::Cache::Entity
