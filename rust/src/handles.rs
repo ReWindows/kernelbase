@@ -434,7 +434,7 @@ pub struct fc_details_FeatureTuningTelemetryCore { _opaque: [u8; 0] }
 pub struct fc_details_config_info { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct fc_experiment_report { _opaque: [u8; 0] }
+pub struct fc_details_registry_store_lock { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct fc_registry_store { _opaque: [u8; 0] }

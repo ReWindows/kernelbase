@@ -1,4 +1,3 @@
-{"@id":"??R?$__func@P6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z$$A6AJ0123@Z@__function@wistd@@UEAAJ$$QEAW4change_time@fc@@$$QEAPEA_N$$QEAPEA_K$$QEAPEAPEAX@Z","symbol_ids":["??R?$__func@P6AJW4change_time@fc@@PEA_NPEA_KPEAPEAX@Z$$A6AJ0123@Z@__function@wistd@@UEAAJ$$QEAW4change_time@fc@@$$QEAPEA_N$$QEAPEA_K$$QEAPEAPEAX@Z"]}
 {"@id":"?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z","symbol_ids":["?ActivatorUpdateForIsRouterChanges@@YAJPEAUISimpleTableDispenser@@H@Z"]}
 {"@id":"?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z","symbol_ids":["?Create@StateChangeNotification@@SAJPEAVStateSpace@@PEAPEAV1@@Z","StateChangeNotification::Create"]}
 {"@id":"?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z","symbol_ids":["?GetPublisherRootFolder@StateSpace@@QEAAJPEAGPEAI@Z","StateSpace::GetPublisherRootFolder"]}
@@ -6,7 +5,6 @@
 {"@id":"?StartObject@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ","symbol_ids":["?StartObject@?$PrettyWriter@Vjson_write_buffer@tson@@U?$UTF8@D@rapidjson@@U34@Vjson_allocator@details@2@$0A@@rapidjson@@QEAA_NXZ"]}
 {"@id":"?StartWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ","symbol_ids":["?StartWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ","wil::details::ThreadFailureCallbackHolder::StartWatching"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
-{"@id":"?get_change_tracking_list_for_change_time@registry_store@fc@@AEBAJW4change_time@2@AEAV?$vector_nothrow@I@2@@Z","symbol_ids":["?get_change_tracking_list_for_change_time@registry_store@fc@@AEBAJW4change_time@2@AEAV?$vector_nothrow@I@2@@Z"]}
 {"@id":"ApplyPackageRootFolderACLs","symbol_ids":["ApplyPackageRootFolderACLs"]}
 {"@id":"BasepQueryDeviceCharacteristics","symbol_ids":["BasepQueryDeviceCharacteristics"]}
 {"@id":"CertOpenSystemStoreA","symbol_ids":["CertOpenSystemStoreA"]}
@@ -66,3 +64,4 @@
 {"@id":"WtdsRegisterSensor","symbol_ids":["WtdsRegisterSensor"]}
 {"@id":"bPrinterSetup","symbol_ids":["bPrinterSetup"]}
 {"@id":"unum_setAttribute","symbol_ids":["unum_setAttribute"]}
+{"@id":"wistd::__function::__func<<lambda_5d316730fe5e9f83277248936db55d6e>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()","symbol_ids":["wistd::__function::__func<<lambda_5d316730fe5e9f83277248936db55d6e>,long __cdecl(fc::vector_nothrow<unsigned int> const &,unsigned __int64)>::operator()"]}

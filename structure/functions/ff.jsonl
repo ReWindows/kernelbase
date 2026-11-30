@@ -5,7 +5,6 @@
 {"@id":"?RecoverResults@details@tip2@@YAJPEBUTestRecoveryInfo@@PEBUTestRecoveryContext@12@@Z","symbol_ids":["?RecoverResults@details@tip2@@YAJPEBUTestRecoveryInfo@@PEBUTestRecoveryContext@12@@Z"]}
 {"@id":"?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z","RtlStringCchCopyW"]}
 {"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z","symbol_ids":["?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z","TrustLabelAceHelpers::VerifyTrustSidPresentOnFilesystemObject"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"ASN1BEREncObjectIdentifier","symbol_ids":["ASN1BEREncObjectIdentifier"]}
 {"@id":"BfSetupFilter","symbol_ids":["BfSetupFilter"]}
 {"@id":"ClusterRegReadBatchAddCommand","symbol_ids":["ClusterRegReadBatchAddCommand"]}

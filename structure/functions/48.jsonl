@@ -4,8 +4,6 @@
 {"@id":"?GetMatchingPackageLocation@PackagedCreateProcess@@CAJPEBGAEBU_FILE_ID_INFO@@000_N00PEAVExtendedPackagedAppContext@@AEA_N@Z","symbol_ids":["?GetMatchingPackageLocation@PackagedCreateProcess@@CAJPEBGAEBU_FILE_ID_INFO@@000_N00PEAVExtendedPackagedAppContext@@AEA_N@Z"]}
 {"@id":"?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z","symbol_ids":["?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z"]}
 {"@id":"?baseAccept@URL_STRING@@IEAAXG@Z","symbol_ids":["?baseAccept@URL_STRING@@IEAAXG@Z","URL_STRING::baseAccept"]}
-{"@id":"?get_on_reload_change_tracking_list@registry_store@fc@@AEBAJAEAV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z","symbol_ids":["?get_on_reload_change_tracking_list@registry_store@fc@@AEBAJAEAV?$vector_nothrow@Uchange_sequence@fc@@@2@@Z"]}
-{"@id":"?get_wnf_state_name_for_change_time@details@fc@@YA?AU_WNF_STATE_NAME@@W4change_time@2@@Z","symbol_ids":["?get_wnf_state_name_for_change_time@details@fc@@YA?AU_WNF_STATE_NAME@@W4change_time@2@@Z"]}
 {"@id":"AddAccessAllowedAceEx#1","symbol_ids":["AddAccessAllowedAceEx"]}
 {"@id":"AddStringsToPropVariant","symbol_ids":["AddStringsToPropVariant"]}
 {"@id":"ApplySharedFileACLs","symbol_ids":["ApplySharedFileACLs"]}

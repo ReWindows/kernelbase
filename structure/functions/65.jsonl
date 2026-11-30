@@ -14,7 +14,7 @@
 {"@id":"AppendStrings","symbol_ids":["AppendStrings"]}
 {"@id":"AvSetMmThreadCharacteristicsW","symbol_ids":["AvSetMmThreadCharacteristicsW"]}
 {"@id":"BeginEnrollmentScope","symbol_ids":["BeginEnrollmentScope"]}
-{"@id":"BlockInput","symbol_ids":["BlockInput","CredProfileLoadedEx","DPA_Create","DSA_DeleteAllItems","DSA_Destroy","EnableEUDC","EnableMouseInPointer","ForceEnableNumpadTranslation","ForceFocusBasedMouseWheelRouting","ForceMaxTouchpadSensitivityForCurrentProcess","GetSystemMetrics","IsGUIThread","NotifyBootConfigStatus","RefreshPolicy","SetupOpenLog","ShowCursor"]}
+{"@id":"BlockInput","symbol_ids":["BlockInput","CredProfileLoadedEx","DPA_Create","DSA_DeleteAllItems","DSA_Destroy","EnableEUDC","EnableMouseInPointer","ForceEnableNumpadTranslation","ForceFocusBasedMouseWheelRouting","GetSystemMetrics","IsGUIThread","NotifyBootConfigStatus","RefreshPolicy","SetMaxTouchpadSensitivity","SetupOpenLog","ShowCursor"]}
 {"@id":"CMP_DeleteServiceDevices","symbol_ids":["CMP_DeleteServiceDevices"]}
 {"@id":"CertDuplicateCertificateChain","symbol_ids":["CertDuplicateCertificateChain"]}
 {"@id":"CharUpperA","symbol_ids":["CharUpperA"]}
