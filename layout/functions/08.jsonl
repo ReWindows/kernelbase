@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":919504,"/size":80,"@id":"InstallELAMCertificateInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382864,"/size":64,"@id":"RevertToSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15196,"/size":52,"@id":"RtlpGetLastBias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981264,"/size":8,"@id":"SHDefWindowProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981280,"/size":8,"@id":"SHDefWindowProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":930464,"/size":60,"@id":"SetFileApisToANSI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512030,"/size":12,"@id":"__imp_load_BaseDestroyVDMEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509536,"/size":32,"@id":"api_ms_win_core_psm_appnotify_l1_1_0_RegisterAppStateChangeNotification"}

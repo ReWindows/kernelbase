@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":791280,"/size":16,"@id":"RegKrnSetDllHasThreadStateGlobal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":942768,"/size":272,"@id":"SetCommTimeouts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474432,"/size":6,"@id":"SfcInitProt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474528,"/size":10,"@id":"StrRetToBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474736,"/size":10,"@id":"StrRetToBSTR"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504694,"/size":12,"@id":"__imp_load_SafeBaseRegGetKeySecurity"}

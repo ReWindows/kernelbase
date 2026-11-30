@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":945156,"/size":76,"@id":"RtlSetClientDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":728988,"/size":136,"@id":"RtlStringCbCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104048,"/size":112,"@id":"StrChrIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981504,"/size":26,"@id":"StrToInt64ExW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981520,"/size":26,"@id":"StrToInt64ExW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30848,"/size":120,"@id":"StringCbPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398080,"/size":32,"@id":"UnmapViewOfFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509392,"/size":32,"@id":"api_ms_win_appmodel_state_l1_1_0_AcquireStateLock"}

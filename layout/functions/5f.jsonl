@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":196384,"/size":1664,"@id":"RegGetValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370192,"/size":112,"@id":"SetThreadInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766704,"/size":48,"@id":"SetThreadpoolStackInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981536,"/size":21,"@id":"UrlCombineA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981552,"/size":21,"@id":"UrlCombineA#1"}
