@@ -35,7 +35,7 @@ inline constexpr VTableLayout vtables[] = {
 };
 inline constexpr std::size_t vtable_count = (sizeof(vtables) / sizeof(vtables[0])) - 1;
 inline constexpr VTableSlotLayout vtable_slots[] = {
-    {0x106FB0U, 0U, 0xB97E0U, "?NotifyFailure@?$ThreadFailureCallbackFn@V<lambda_a7e2ac7161271bb339dcb3b223e76553>@@@details@wil@@UEAA_NAEBUFailureInfo@3@@Z", "public: virtual bool __cdecl wil::details::ThreadFailureCallbackFn<class <lambda_a7e2ac7161271bb339dcb3b223e76553> >::NotifyFailure(struct wil::FailureInfo const &)", false, 0},
+    {0x106FB0U, 0U, 0xB97D0U, "?NotifyFailure@?$ThreadFailureCallbackFn@V<lambda_a7e2ac7161271bb339dcb3b223e76553>@@@details@wil@@UEAA_NAEBUFailureInfo@3@@Z", "public: virtual bool __cdecl wil::details::ThreadFailureCallbackFn<class <lambda_a7e2ac7161271bb339dcb3b223e76553> >::NotifyFailure(struct wil::FailureInfo const &)", false, 0},
     {0x147890U, 0U, 0x340F0U, "?SetLength@StringBufferBuilder@Common@@UEAAJK@Z", "public: virtual long __cdecl Common::StringBufferBuilder::SetLength(unsigned long)", false, 0},
     {0, 0, 0, nullptr, nullptr, true, 0},
 };
