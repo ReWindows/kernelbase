@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268128,"/size":128,"@id":"?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287720,"/size":160,"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91568,"/size":1472,"@id":"CompareStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515024,"/size":10,"@id":"CreateCacheServerRpcBinding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515008,"/size":10,"@id":"CreateCacheServerRpcBinding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330252,"/size":504,"@id":"EnumStateCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61280,"/size":80,"@id":"GetErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":755968,"/size":224,"@id":"GetMappedFileNameW"}

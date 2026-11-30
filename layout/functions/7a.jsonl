@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":758428,"/size":164,"@id":"?CheckIfExists@StateChangeNotification@@SAJPEAVStateSpace@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81136,"/size":102,"@id":"?Contract@URL_STRING@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672560,"/size":140,"@id":"?FeedMkServer@URL@@AEAAXPEAVURL_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843280,"/size":16,"@id":"?GetDeviceDebugState@@YAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850832,"/size":16,"@id":"?GetDeviceDebugState@@YAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407612,"/size":457,"@id":"?SHUrlEscape@@YAJPEBGPEAVShStrW@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386624,"/size":1248,"@id":"CreateProcessInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364496,"/size":480,"@id":"DeleteFileW"}
@@ -17,7 +17,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":428480,"/size":76,"@id":"SleepConditionVariableCS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83168,"/size":52,"@id":"StrCmpNCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458624,"/size":80,"@id":"TerminateProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846336,"/size":11,"@id":"VariantClear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847200,"/size":15,"@id":"VariantToDosDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846400,"/size":11,"@id":"VariantClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847328,"/size":15,"@id":"VariantToDosDateTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519552,"/size":36,"@id":"WaitForMultipleObjectsEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500528,"/size":32,"@id":"__imp_load_BasepCopyEncryption"}

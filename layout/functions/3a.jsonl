@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":761576,"/size":200,"@id":"?Walk@WalkStructuredState@@SAJPEAXAEBU_FILETIME@@11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442816,"/size":32,"@id":"FindResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508228,"/size":92,"@id":"IsBasepReportFaultPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512928,"/size":10,"@id":"NetpGetLsaHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514832,"/size":10,"@id":"NetpGetLsaHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389724,"/size":100,"@id":"ParseUIntDownTempBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66656,"/size":40,"@id":"StrCmpCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505264,"/size":32,"@id":"__imp_load_GetSecurityInfo"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":776896,"/size":32,"@id":"?DefaultFindCloseCallback@DirectoryTreeWalker@Common@@CAJPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269640,"/size":104,"@id":"?IsStringProhibited@ReservedForLocalUse@@YA_NIPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842096,"/size":15,"@id":"ApphelpCheckShellObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842176,"/size":15,"@id":"ApphelpCheckShellObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428556,"/size":36,"@id":"BaseFormatTimeOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710588,"/size":60,"@id":"ConvertGroupingWordsToInt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710648,"/size":1768,"@id":"DoFormatCurrency"}
@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":522031,"/size":29,"@id":"LocalLock$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402288,"/size":320,"@id":"SHRegGetBoolUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710388,"/size":64,"@id":"ValidateString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852608,"/size":24,"@id":"WSDUriDecode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514928,"/size":10,"@id":"WebQueryHttpResponseVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852640,"/size":24,"@id":"WSDUriDecode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514912,"/size":10,"@id":"WebQueryHttpResponseVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503328,"/size":128,"@id":"__tailMerge_ext_ms_win_gpapi_grouppolicy_l1_1_0_dll"}
