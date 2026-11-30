@@ -2,6 +2,7 @@
 {"@id":"ConvertDecimalToWord","symbol_ids":["ConvertDecimalToWord"]}
 {"@id":"EnumResourceNamesExA","symbol_ids":["EnumResourceNamesExA"]}
 {"@id":"GetSystemWindowsDirectoryA","symbol_ids":["GetSystemWindowsDirectoryA"]}
+{"@id":"GetTempPath2W","symbol_ids":["GetTempPath2W"]}
 {"@id":"PerfQueryInstance","symbol_ids":["PerfQueryInstance"]}
 {"@id":"RegLoadAppKeyA","symbol_ids":["RegLoadAppKeyA"]}
 {"@id":"RtlpKernelSupportsTimeZoneVirtualization","symbol_ids":["RtlpKernelSupportsTimeZoneVirtualization"]}

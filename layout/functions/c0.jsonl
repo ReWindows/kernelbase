@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":950836,"/size":198,"@id":"<lambda_1ede30d25075fb73de2f4c228178709f>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":951764,"/size":198,"@id":"<lambda_1ede30d25075fb73de2f4c228178709f>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172784,"/size":64,"@id":"?IsDosDrive@@YAHPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48600,"/size":417,"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584892,"/size":196,"@id":"?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773984,"/size":256,"@id":"?wil_details_SetPropertyCacheUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584652,"/size":196,"@id":"?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774912,"/size":256,"@id":"?wil_details_SetPropertyCacheUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123184,"/size":812,"@id":"BasepGetVolumeGUIDFromNTName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552140,"/size":772,"@id":"BasepMoveFileDelayed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551900,"/size":772,"@id":"BasepMoveFileDelayed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463424,"/size":48,"@id":"CallbackMayRunLong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1071968,"/size":32,"@id":"CreateDUIWrapperFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1072976,"/size":32,"@id":"CreateDUIWrapperFromResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22064,"/size":76,"@id":"CreateStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433264,"/size":144,"@id":"GetFileSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498384,"/size":48,"@id":"HeapSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":874880,"/size":112,"@id":"OpenPredefinedKeyForSpecialAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":875808,"/size":112,"@id":"OpenPredefinedKeyForSpecialAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489360,"/size":168,"@id":"SetConsoleCtrlHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390160,"/size":272,"@id":"StrTrimW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538720,"/size":7,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr"}

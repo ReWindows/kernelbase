@@ -18,6 +18,7 @@
 {"@id":"PathCchCanonicalizeEx","symbol_ids":["PathCchCanonicalizeEx"]}
 {"@id":"QuirkIsEnabledForPackage3","symbol_ids":["QuirkIsEnabledForPackage3"]}
 {"@id":"ReadConsoleW","symbol_ids":["ReadConsoleW"]}
+{"@id":"RtlStringCchCopyNW","symbol_ids":["RtlStringCchCopyNW"]}
 {"@id":"SetConsoleActiveScreenBuffer","symbol_ids":["SetConsoleActiveScreenBuffer"]}
 {"@id":"SetProcessInformation","symbol_ids":["SetProcessInformation"]}
 {"@id":"SetUserInfoWord","symbol_ids":["SetUserInfoWord"]}
