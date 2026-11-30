@@ -77,7 +77,7 @@
 {"/rva":2843832,"/size":0,"/vaddr":6445294776,"@id":"??_C@_0N@ILEGEPNK@CompatString@"}
 {"/rva":2528176,"/size":0,"/vaddr":6444979120,"@id":"??_C@_0N@LDGMJMKG@Thread32Next@"}
 {"/rva":3077568,"/size":0,"/vaddr":6445528512,"@id":"??_C@_0N@MABIPGLC@ToplEdgeFree@"}
-{"/rva":3203360,"/size":0,"/vaddr":6445654304,"@id":"??_C@_0O@DPCDIBEI@?2twain_32?4dll@"}
+{"/rva":3203352,"/size":0,"/vaddr":6445654296,"@id":"??_C@_0O@DPCDIBEI@?2twain_32?4dll@"}
 {"/rva":2876184,"/size":0,"/vaddr":6445327128,"@id":"??_C@_0O@EJKNMEE@SelectPalette@"}
 {"/rva":2943072,"/size":0,"/vaddr":6445394016,"@id":"??_C@_0O@NAPFJDGD@NgcRecoverPin@"}
 {"/rva":2839432,"/size":0,"/vaddr":6445290376,"@id":"??_C@_0P@BFHBIFEO@GetScaleFactor@"}
@@ -148,7 +148,7 @@
 {"/rva":670768,"/size":16,"/vaddr":6443121712,"@id":"ReadSwitchState"}
 {"/rva":1135568,"/size":64,"/vaddr":6443586512,"@id":"RegKrnGetAppKeyEventAddressInternal"}
 {"/procedure_size":7,"/rva":670368,"/size":7,"/vaddr":6443121312,"@id":"RegWinstationSetSecurityConfig"}
-{"/rva":3335148,"/size":0,"/vaddr":6445786092,"@id":"RegisterTraceGuidsW#1"}
+{"/rva":3335180,"/size":0,"/vaddr":6445786124,"@id":"RegisterTraceGuidsW#1"}
 {"/procedure_size":7,"/rva":681424,"/size":7,"/vaddr":6443132368,"@id":"RtlNsDestroy"}
 {"/rva":1510336,"/size":48,"/vaddr":6443961280,"@id":"SHGetPerScreenResName"}
 {"/procedure_size":7,"/rva":1512976,"/size":7,"/vaddr":6443963920,"@id":"SLInstallProofOfPurchase"}

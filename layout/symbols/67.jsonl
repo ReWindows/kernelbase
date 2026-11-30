@@ -65,7 +65,7 @@
 {"/rva":2722656,"/size":0,"/vaddr":6445173600,"@id":"??_C@_0CN@KBGMKGFL@ext?9ms?9win?9ntuser?9rotationmanag@"}
 {"/rva":2716768,"/size":0,"/vaddr":6445167712,"@id":"??_C@_0DE@BHFMKCGJ@ext?9ms?9win?9rtcore?9ntuser?9powerm@"}
 {"/rva":2482272,"/size":0,"/vaddr":6444933216,"@id":"??_C@_0DN@NLJPECCG@onecore?2base?2appmodel?2statemana@"}
-{"/rva":3180848,"/size":0,"/vaddr":6445631792,"@id":"??_C@_0L@FFIJHPJL@GetHive?5?$CFu@"}
+{"/rva":3180792,"/size":0,"/vaddr":6445631736,"@id":"??_C@_0L@FFIJHPJL@GetHive?5?$CFu@"}
 {"/rva":3142544,"/size":0,"/vaddr":6445593488,"@id":"??_C@_0L@JGCEAIDP@IsValidAcl@"}
 {"/rva":2866696,"/size":0,"/vaddr":6445317640,"@id":"??_C@_0M@BKMDAJKL@FwArrayCopy@"}
 {"/rva":3061136,"/size":0,"/vaddr":6445512080,"@id":"??_C@_0M@IGGMACEF@GetSysColor@"}
@@ -157,7 +157,7 @@
 {"/procedure_size":7,"/rva":668736,"/size":7,"/vaddr":6443119680,"@id":"RasConnectionNotificationW"}
 {"/procedure_size":20,"/rva":1390640,"/size":20,"/vaddr":6443841584,"@id":"RegCreateKeyExW#1"}
 {"/procedure_size":7,"/rva":711872,"/size":7,"/vaddr":6443162816,"@id":"RemoveDeveloperLicense"}
-{"/rva":3336093,"/size":0,"/vaddr":6445787037,"@id":"RestoreLastError"}
+{"/rva":3336125,"/size":0,"/vaddr":6445787069,"@id":"RestoreLastError"}
 {"/procedure_size":7,"/rva":675056,"/size":7,"/vaddr":6443126000,"@id":"SamChangePasswordUser"}
 {"/procedure_size":7,"/rva":676240,"/size":7,"/vaddr":6443127184,"@id":"SampDuplicateUnicodeString"}
 {"/rva":682432,"/size":16,"/vaddr":6443133376,"@id":"SclAcquireRequiredPrivileges"}
@@ -166,7 +166,7 @@
 {"/procedure_size":29,"/rva":1537072,"/size":29,"/vaddr":6443988016,"@id":"SetDlgItemTextA"}
 {"/procedure_size":18,"/rva":1512256,"/size":18,"/vaddr":6443963200,"@id":"StrRetToBufW#1"}
 {"/procedure_size":7,"/rva":811312,"/size":7,"/vaddr":6443262256,"@id":"TetheringSettingsGenerateDefaultPublicConnectionSettings"}
-{"/rva":3341832,"/size":0,"/vaddr":6445792776,"@id":"TryEnterCriticalSection"}
+{"/rva":3341864,"/size":0,"/vaddr":6445792808,"@id":"TryEnterCriticalSection"}
 {"/procedure_size":7,"/rva":664192,"/size":7,"/vaddr":6443115136,"@id":"UpdateBackupExclusionKey"}
 {"/procedure_size":7,"/rva":610320,"/size":7,"/vaddr":6443061264,"@id":"WFDDisplaySinkDeInit"}
 {"/rva":694320,"/size":16,"/vaddr":6443145264,"@id":"WMOldCloseResizer"}

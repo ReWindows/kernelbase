@@ -11,7 +11,7 @@
 {"/rva":2849176,"/size":0,"/vaddr":6445300120,"@id":"??_C@_0BA@PGMHCPK@MappingDoAction@"}
 {"/rva":2874904,"/size":0,"/vaddr":6445325848,"@id":"??_C@_0BB@EBNIMNBN@FaxEnumMessagesW@"}
 {"/rva":2878168,"/size":0,"/vaddr":6445329112,"@id":"??_C@_0BC@DJOAGEOM@EnumFontFamiliesW@"}
-{"/rva":3181288,"/size":0,"/vaddr":6445632232,"@id":"??_C@_0BC@OEEFHFFI@RtlStringCchCopyW@"}
+{"/rva":3181312,"/size":0,"/vaddr":6445632256,"@id":"??_C@_0BC@OEEFHFFI@RtlStringCchCopyW@"}
 {"/rva":2811800,"/size":0,"/vaddr":6445262744,"@id":"??_C@_0BD@BGDCHDKF@D3D10CreateDevice1@"}
 {"/rva":2861816,"/size":0,"/vaddr":6445312760,"@id":"??_C@_0BD@FMEEEBCD@Isv6AddressesEmpty@"}
 {"/rva":3135376,"/size":0,"/vaddr":6445586320,"@id":"??_C@_0BD@FNMCOIBC@WTSCreateListenerW@"}
@@ -320,7 +320,7 @@
 {"/rva":759504,"/size":0,"/vaddr":6443210448,"@id":"ext_ms_win_xaml_controls_l1_1_0_XamlControlsGetDatePickerSelection"}
 {"/procedure_size":7,"/rva":687888,"/size":7,"/vaddr":6443138832,"@id":"lineGetCallStatus"}
 {"/procedure_size":4,"/rva":626864,"/size":4,"/vaddr":6443077808,"@id":"mmTaskSignal"}
-{"/rva":3374864,"/size":0,"/vaddr":6445825808,"@id":"slash"}
+{"/rva":3374896,"/size":0,"/vaddr":6445825840,"@id":"slash"}
 {"/rva":704304,"/size":16,"/vaddr":6443155248,"@id":"sqlite3_bind_int64"}
 {"/rva":704432,"/size":16,"/vaddr":6443155376,"@id":"sqlite3_bind_value"}
 {"/rva":705712,"/size":16,"/vaddr":6443156656,"@id":"sqlite3_result_blob64"}

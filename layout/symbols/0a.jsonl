@@ -31,7 +31,7 @@
 {"/rva":3130424,"/size":0,"/vaddr":6445581368,"@id":"??_C@_0BH@CFMBLMJM@WMCreateProfileManager@"}
 {"/rva":2569320,"/size":0,"/vaddr":6445020264,"@id":"??_C@_0BH@DCGGGJPG@UserContextExtSetToken@"}
 {"/rva":2503264,"/size":0,"/vaddr":6444954208,"@id":"??_C@_0BH@EPLLMDON@VerifyPackageFullNameA@"}
-{"/rva":3182256,"/size":0,"/vaddr":6445633200,"@id":"??_C@_0BH@EPNIPBJD@RtlQueryInformationAcl@"}
+{"/rva":3182288,"/size":0,"/vaddr":6445633232,"@id":"??_C@_0BH@EPNIPBJD@RtlQueryInformationAcl@"}
 {"/rva":2933224,"/size":0,"/vaddr":6445384168,"@id":"??_C@_0BH@LMBOAFIJ@CtfImeEnumRegisterWord@"}
 {"/rva":3022848,"/size":0,"/vaddr":6445473792,"@id":"??_C@_0BH@NOPEAHCA@SetupDiGetClassDevsExW@"}
 {"/rva":2767352,"/size":0,"/vaddr":6445218296,"@id":"??_C@_0BI@BJNODIBF@LsaSetInformationPolicy@"}

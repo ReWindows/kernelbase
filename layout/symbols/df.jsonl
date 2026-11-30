@@ -96,7 +96,7 @@
 {"/rva":2489424,"/size":0,"/vaddr":6444940368,"@id":"??_C@_1BC@FOGOLNOF@?$AAS?$AA?9?$AA1?$AA?9?$AA5?$AA?9?$AA1?$AA8@"}
 {"/rva":2493568,"/size":0,"/vaddr":6444944512,"@id":"??_C@_1BE@DILMMBJD@?$AA?2?$AA?2?$AA?4?$AA?2?$AAp?$AAi?$AAp?$AAe?$AA?2@"}
 {"/rva":3193960,"/size":0,"/vaddr":6445644904,"@id":"??_C@_1CC@CAIDBNCJ@?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?2?$AAD?$AAa?$AAt?$AAa@"}
-{"/rva":3149512,"/size":0,"/vaddr":6445600456,"@id":"??_C@_1CK@EAGBALEE@?$AAE?$AAD?$AAJ?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt?$AAe?$AAr?$AAD?$AAo?$AAm?$AAa@"}
+{"/rva":3149600,"/size":0,"/vaddr":6445600544,"@id":"??_C@_1CK@EAGBALEE@?$AAE?$AAD?$AAJ?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt?$AAe?$AAr?$AAD?$AAo?$AAm?$AAa@"}
 {"/rva":3193472,"/size":0,"/vaddr":6445644416,"@id":"??_C@_1CO@NEJAINOI@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAC?$AAo?$AAn?$AAt@"}
 {"/rva":3166200,"/size":0,"/vaddr":6445617144,"@id":"??_C@_1M@NOFIHPBE@?$AAH?$AAi?$AAj?$AAr?$AAi@"}
 {"/rva":577308,"/size":0,"/vaddr":6443028252,"@id":"?DigestData@CryptoProvider@Common@@QEAAJPEBUCOMMON_BYTES@2@@Z"}
@@ -335,4 +335,4 @@
 {"/rva":705632,"/size":16,"/vaddr":6443156576,"@id":"sqlite3_profile"}
 {"/procedure_size":293,"/rva":12628,"/size":293,"/vaddr":6442463572,"@id":"tip::details::DurableTestManager<tip::details::TipRegistryStorage>::TestQueryDataHelper"}
 {"/procedure_size":106,"/rva":747552,"/size":106,"/vaddr":6443198496,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_0b95f1578333fd128a0fee4a8740d6a5> >::NotifyFailure"}
-{"/rva":3281632,"/size":0,"/vaddr":6445732576,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3281656,"/size":0,"/vaddr":6445732600,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}

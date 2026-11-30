@@ -324,4 +324,4 @@
 {"/rva":704944,"/size":32,"/vaddr":6443155888,"@id":"sqlite3_vtab_config"}
 {"/procedure_size":7,"/rva":703360,"/size":7,"/vaddr":6443154304,"@id":"waveOutGetPitch"}
 {"/rva":3490928,"/size":0,"/vaddr":6445941872,"@id":"ext-ms-win-kernel32-datetime-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":3274376,"/size":0,"/vaddr":6445725320,"@id":"ext-ms-win-shell32-shellcom-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3274400,"/size":0,"/vaddr":6445725344,"@id":"ext-ms-win-shell32-shellcom-l1-1-0_NULL_THUNK_DATA_DLN"}

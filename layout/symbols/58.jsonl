@@ -113,7 +113,7 @@
 {"/rva":280276,"/size":300,"/vaddr":6442731220,"@id":"BaseRegGetUserAndMachineClass"}
 {"/procedure_size":7,"/rva":1401008,"/size":7,"/vaddr":6443851952,"@id":"CAFindCertTypeByName"}
 {"/procedure_size":7,"/rva":1438560,"/size":7,"/vaddr":6443889504,"@id":"CLSIDFromProgID"}
-{"/rva":3306309,"/size":0,"/vaddr":6445757253,"@id":"CloseThreadpoolWork"}
+{"/rva":3306341,"/size":0,"/vaddr":6445757285,"@id":"CloseThreadpoolWork"}
 {"/procedure_size":7,"/rva":1401088,"/size":7,"/vaddr":6443852032,"@id":"CmsInternalOpenContainerVmmemProcess"}
 {"/rva":682784,"/size":16,"/vaddr":6443133728,"@id":"CommandLineToArgvW"}
 {"/rva":1464704,"/size":32,"/vaddr":6443915648,"@id":"CreateHrtfApoWithDatasetType"}
@@ -193,7 +193,7 @@
 {"/procedure_size":7,"/rva":695440,"/size":7,"/vaddr":6443146384,"@id":"WcmGetProfileList"}
 {"/procedure_size":27,"/rva":815918,"/size":27,"/vaddr":6443266862,"@id":"WerpUnregisterMemoryBlock$fin$0"}
 {"/procedure_size":7,"/rva":702432,"/size":7,"/vaddr":6443153376,"@id":"_GetFileExtensionFromUrl"}
-{"/rva":3272168,"/size":0,"/vaddr":6445723112,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_cng_rng_l1_1_1_dll"}
+{"/rva":3272192,"/size":0,"/vaddr":6445723136,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_cng_rng_l1_1_1_dll"}
 {"/rva":3490728,"/size":0,"/vaddr":6445941672,"@id":"__imp_GetAppliedGPOListInternalAWorker"}
 {"/rva":2406376,"/size":0,"/vaddr":6444857320,"@id":"__imp_RtlAcquireSRWLockExclusive"}
 {"/rva":752274,"/size":18,"/vaddr":6443203218,"@id":"__imp_load_BaseRegDeleteValue"}

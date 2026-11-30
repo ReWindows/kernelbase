@@ -45,7 +45,7 @@
 {"/rva":2793264,"/size":0,"/vaddr":6445244208,"@id":"??_C@_0BK@KIOJCCFC@CfGetSyncRootInfoByHandle@"}
 {"/rva":2984808,"/size":0,"/vaddr":6445435752,"@id":"??_C@_0BK@OMDMJPBO@RasGetSubEntryPropertiesW@"}
 {"/rva":2668704,"/size":0,"/vaddr":6445119648,"@id":"??_C@_0BK@ONNLDACF@CreateApplicationBarProxy@"}
-{"/rva":3183328,"/size":0,"/vaddr":6445634272,"@id":"??_C@_0BL@CEKJJAF@RtlStringCchCatW?5Family?5?$CFd@"}
+{"/rva":3183304,"/size":0,"/vaddr":6445634248,"@id":"??_C@_0BL@CEKJJAF@RtlStringCchCatW?5Family?5?$CFd@"}
 {"/rva":2994224,"/size":0,"/vaddr":6445445168,"@id":"??_C@_0BL@IOLAGOBE@RpcBindingToStringBindingA@"}
 {"/rva":2581064,"/size":0,"/vaddr":6445032008,"@id":"??_C@_0BL@OEAJJEMN@ClusterResourceCloseEnumEx@"}
 {"/rva":3070928,"/size":0,"/vaddr":6445521872,"@id":"??_C@_0BM@CIHBPBCL@IsThemeDialogTextureEnabled@"}
@@ -169,7 +169,7 @@
 {"/rva":566608,"/size":360,"/vaddr":6443017552,"@id":"SystemTimeToTzSpecificLocalTime"}
 {"/procedure_size":4,"/rva":611328,"/size":4,"/vaddr":6443062272,"@id":"TetheringDeinitApi"}
 {"/procedure_size":7,"/rva":688928,"/size":7,"/vaddr":6443139872,"@id":"TokenBindingGenerateMessage"}
-{"/rva":3341748,"/size":0,"/vaddr":6445792692,"@id":"TryAcquireSRWLockShared"}
+{"/rva":3341780,"/size":0,"/vaddr":6445792724,"@id":"TryAcquireSRWLockShared"}
 {"/procedure_size":29,"/rva":1381392,"/size":29,"/vaddr":6443832336,"@id":"UnregisterGPNotification"}
 {"/rva":552496,"/size":80,"/vaddr":6443003440,"@id":"VerifyApplicationUserModelId"}
 {"/procedure_size":7,"/rva":707456,"/size":7,"/vaddr":6443158400,"@id":"WFDLowPrivGetSessionEndpointPairsInt"}

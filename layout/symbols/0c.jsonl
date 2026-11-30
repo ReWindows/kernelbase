@@ -104,7 +104,7 @@
 {"/procedure_size":17,"/rva":1399856,"/size":17,"/vaddr":6443850800,"@id":"CSPrintErrorLineFile"}
 {"/procedure_size":7,"/rva":1480400,"/size":7,"/vaddr":6443931344,"@id":"CStdStubBuffer_Invoke"}
 {"/procedure_size":17,"/rva":1409744,"/size":17,"/vaddr":6443860688,"@id":"CertCloseServerOcspResponse"}
-{"/rva":3306015,"/size":0,"/vaddr":6445756959,"@id":"CloseThreadpool"}
+{"/rva":3306047,"/size":0,"/vaddr":6445756991,"@id":"CloseThreadpool"}
 {"/procedure_size":7,"/rva":1481072,"/size":7,"/vaddr":6443932016,"@id":"CoGetStdMarshalEx"}
 {"/rva":1433120,"/size":32,"/vaddr":6443884064,"@id":"CreateTouchTooltip"}
 {"/procedure_size":29,"/rva":1382816,"/size":29,"/vaddr":6443833760,"@id":"CredGetSessionTypes"}

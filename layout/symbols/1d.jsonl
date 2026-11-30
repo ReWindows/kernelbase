@@ -95,7 +95,7 @@
 {"/rva":3165584,"/size":0,"/vaddr":6445616528,"@id":"??_C@_19MDDGLJIK@?$AAP?$AAh?$AAa?$AAg@"}
 {"/rva":3192616,"/size":0,"/vaddr":6445643560,"@id":"??_C@_1CK@MJNIIEJ@?$AAW?$AAr?$AAi?$AAt?$AAe?$AA?3?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAV?$AAe@"}
 {"/rva":2499568,"/size":0,"/vaddr":6444950512,"@id":"??_C@_1EE@EEJOCBJK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu@"}
-{"/rva":3206160,"/size":0,"/vaddr":6445657104,"@id":"??_C@_1EO@PMMLBCDN@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":3206848,"/size":0,"/vaddr":6445657792,"@id":"??_C@_1EO@PMMLBCDN@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":3172912,"/size":0,"/vaddr":6445623856,"@id":"??_C@_1HM@IHPPCBKD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1399440,"/size":0,"/vaddr":6443850384,"@id":"?CDPGetSDKAuthorizationPolicyOfInteractiveUser@@YAJPEAE@Z"}
 {"/rva":648576,"/size":32,"/vaddr":6443099520,"@id":"?GetAMSubtypeFromD3DFormat@@YA?AU_GUID@@I@Z"}
@@ -139,7 +139,7 @@
 {"/procedure_size":29,"/rva":1460032,"/size":29,"/vaddr":6443910976,"@id":"GetTextExtentPointW"}
 {"/rva":508112,"/size":48,"/vaddr":6442959056,"@id":"HeapDestroy"}
 {"/rva":1543792,"/size":48,"/vaddr":6443994736,"@id":"HvciGetConfigFromVBSKey"}
-{"/rva":3323544,"/size":0,"/vaddr":6445774488,"@id":"InitializeSRWLock"}
+{"/rva":3323576,"/size":0,"/vaddr":6445774520,"@id":"InitializeSRWLock"}
 {"/procedure_size":29,"/rva":1387936,"/size":29,"/vaddr":6443838880,"@id":"InitializeSecurityDescriptor#1"}
 {"/rva":648224,"/size":16,"/vaddr":6443099168,"@id":"MFCreateSampleGrabberSinkActivate"}
 {"/rva":648336,"/size":16,"/vaddr":6443099280,"@id":"MFCreateTopologyNode"}
@@ -178,7 +178,7 @@
 {"/procedure_size":29,"/rva":1564416,"/size":29,"/vaddr":6444015360,"@id":"WinStationWaitSystemEvent"}
 {"/procedure_size":241,"/rva":181068,"/size":241,"/vaddr":6442632012,"@id":"_FindMemBlockByAddress"}
 {"/rva":750605,"/size":19,"/vaddr":6443201549,"@id":"__C_specific_handler"}
-{"/rva":3272072,"/size":0,"/vaddr":6445723016,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_appmodel_staterepository_internal_l1_1_3_dll"}
+{"/rva":3272096,"/size":0,"/vaddr":6445723040,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_appmodel_staterepository_internal_l1_1_3_dll"}
 {"/rva":3378192,"/size":0,"/vaddr":6445829136,"@id":"__hmod__ext_ms_win_security_capauthz_l1_1_1_dll"}
 {"/rva":3491824,"/size":0,"/vaddr":6445942768,"@id":"__imp_BrokeredGetFileAttributesExW"}
 {"/rva":3491008,"/size":0,"/vaddr":6445941952,"@id":"__imp_QuirkIsEnabled3Worker"}

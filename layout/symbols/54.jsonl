@@ -72,7 +72,7 @@
 {"/rva":3170848,"/size":0,"/vaddr":6445621792,"@id":"??_C@_15PIJDNIJ@?$AA3?$AA1@"}
 {"/rva":3205584,"/size":0,"/vaddr":6445656528,"@id":"??_C@_1BE@JPDJANBF@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2@"}
 {"/rva":3173800,"/size":0,"/vaddr":6445624744,"@id":"??_C@_1BK@HCAHJHON@?$AA?$CF?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?$CF@"}
-{"/rva":3202888,"/size":0,"/vaddr":6445653832,"@id":"??_C@_1BO@DDCIOKNA@?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AA?5?$AAP?$AAr?$AAo?$AAm?$AAp?$AAt@"}
+{"/rva":3202936,"/size":0,"/vaddr":6445653880,"@id":"??_C@_1BO@DDCIOKNA@?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AA?5?$AAP?$AAr?$AAo?$AAm?$AAp?$AAt@"}
 {"/rva":3196752,"/size":0,"/vaddr":6445647696,"@id":"??_C@_1DI@MPKCBDIO@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAC?$AAo?$AAm?$AAm?$AAe?$AAr?$AAc?$AAi?$AAa?$AAl@"}
 {"/rva":2695640,"/size":0,"/vaddr":6445146584,"@id":"??_C@_1M@LFCCKPOF@?$AAl?$AAp?$AAt?$AA3?$AA?4@"}
 {"/rva":768784,"/size":0,"/vaddr":6443219728,"@id":"??_G?$__func@V<lambda_9a6078e406d4e3573af6aa9c2f697a76>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAPEAXI@Z"}
@@ -133,7 +133,7 @@
 {"/procedure_size":4,"/rva":683104,"/size":4,"/vaddr":6443134048,"@id":"SHTestTokenMembership"}
 {"/procedure_size":7,"/rva":810336,"/size":7,"/vaddr":6443261280,"@id":"SLOpen"}
 {"/procedure_size":4,"/rva":611328,"/size":4,"/vaddr":6443062272,"@id":"SeciFreeCallContext"}
-{"/rva":3340049,"/size":0,"/vaddr":6445790993,"@id":"SetThreadpoolWaitEx"}
+{"/rva":3340081,"/size":0,"/vaddr":6445791025,"@id":"SetThreadpoolWaitEx"}
 {"/procedure_size":29,"/rva":1434208,"/size":29,"/vaddr":6443885152,"@id":"SetWindowResizeFlag"}
 {"/procedure_size":4,"/rva":682624,"/size":4,"/vaddr":6443133568,"@id":"SfcGetNextProtectedFile"}
 {"/procedure_size":7,"/rva":688800,"/size":7,"/vaddr":6443139744,"@id":"ShapingGetGlyphs"}
@@ -282,5 +282,5 @@
 {"/rva":625616,"/size":16,"/vaddr":6443076560,"@id":"glDebugMessageCallbackKHR"}
 {"/procedure_size":24,"/rva":848522,"/size":24,"/vaddr":6443299466,"@id":"lstrcpynA$filt$0"}
 {"/rva":706336,"/size":16,"/vaddr":6443157280,"@id":"sqlite3_trace_v2"}
-{"/rva":3280680,"/size":0,"/vaddr":6445731624,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":3282224,"/size":0,"/vaddr":6445733168,"@id":"ext-ms-win-kernelbase-processthread-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3280704,"/size":0,"/vaddr":6445731648,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3282248,"/size":0,"/vaddr":6445733192,"@id":"ext-ms-win-kernelbase-processthread-l1-1-0_NULL_THUNK_DATA_DLB"}

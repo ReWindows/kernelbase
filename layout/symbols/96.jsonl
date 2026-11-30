@@ -80,7 +80,7 @@
 {"/rva":2898040,"/size":0,"/vaddr":6445348984,"@id":"??_C@_0P@MDMMOMFO@GetIpNetTable2@"}
 {"/rva":2884168,"/size":0,"/vaddr":6445335112,"@id":"??_C@_0P@MFLCOHNI@GdipCloneImage@"}
 {"/rva":3171120,"/size":0,"/vaddr":6445622064,"@id":"??_C@_15MNOKDHBG@?$PP?$LN?$AAE@"}
-{"/rva":3149368,"/size":0,"/vaddr":6445600312,"@id":"??_C@_1DC@FHDCIJOD@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR@"}
+{"/rva":3149504,"/size":0,"/vaddr":6445600448,"@id":"??_C@_1DC@FHDCIJOD@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR@"}
 {"/rva":3172112,"/size":0,"/vaddr":6445623056,"@id":"??_C@_1DK@LEFFIFFB@?$AA?2?$AAN?$AAl?$AAs?$AA?2?$AAC?$AAa?$AAl?$AAe?$AAn?$AAd?$AAa?$AAr?$AAs?$AA?2@"}
 {"/rva":1171176,"/size":216,"/vaddr":6443622120,"@id":"?GetNext@Containers@WalkStructuredState@@QEAAJPEAPEAX@Z"}
 {"/rva":611328,"/size":0,"/vaddr":6443062272,"@id":"?NdrProxyForwardingFunction17@@YAXXZ"}
@@ -104,7 +104,7 @@
 {"/procedure_size":7,"/rva":1437680,"/size":7,"/vaddr":6443888624,"@id":"DwmpAddSharedProjectedShadowCaster"}
 {"/rva":1439936,"/size":48,"/vaddr":6443890880,"@id":"EdpDllGetLockSessionWrappedKey"}
 {"/rva":628848,"/size":16,"/vaddr":6443079792,"@id":"EdpUtilGetEnterpriseContextByWindowHandle"}
-{"/rva":3311087,"/size":0,"/vaddr":6445762031,"@id":"ExitThread"}
+{"/rva":3311119,"/size":0,"/vaddr":6445762063,"@id":"ExitThread"}
 {"/rva":1449040,"/size":48,"/vaddr":6443899984,"@id":"FaxEnableRoutingMethodA"}
 {"/rva":1452592,"/size":48,"/vaddr":6443903536,"@id":"FaxRegisterForServerEvents"}
 {"/rva":810480,"/size":16,"/vaddr":6443261424,"@id":"FveSetupTpmCallback"}
@@ -152,7 +152,7 @@
 {"/procedure_size":29,"/rva":1498688,"/size":29,"/vaddr":6443949632,"@id":"SetupDiCallClassInstaller"}
 {"/procedure_size":40,"/rva":1515872,"/size":40,"/vaddr":6443966816,"@id":"SqmReadSharedUserId"}
 {"/rva":1034496,"/size":32,"/vaddr":6443485440,"@id":"StrCpyNW#1"}
-{"/rva":3341052,"/size":0,"/vaddr":6445791996,"@id":"SubmitThreadpoolWork"}
+{"/rva":3341084,"/size":0,"/vaddr":6445792028,"@id":"SubmitThreadpoolWork"}
 {"/procedure_size":7,"/rva":689392,"/size":7,"/vaddr":6443140336,"@id":"UiaNodeFromHandle"}
 {"/rva":1543984,"/size":48,"/vaddr":6443994928,"@id":"VbsIsRecommended"}
 {"/procedure_size":18,"/rva":1547104,"/size":18,"/vaddr":6443998048,"@id":"WerUIStart"}

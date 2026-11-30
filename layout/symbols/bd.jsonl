@@ -67,7 +67,7 @@
 {"/rva":2768984,"/size":0,"/vaddr":6445219928,"@id":"??_C@_0CF@IGCKFFNH@RemoveStatusOfMainPackageForAll@"}
 {"/rva":2939072,"/size":0,"/vaddr":6445390016,"@id":"??_C@_0CH@HJNHJNHA@NCryptRegisterProtectionDescrip@"}
 {"/rva":2749672,"/size":0,"/vaddr":6445200616,"@id":"??_C@_0CI@FAMNHII@api?9ms?9win?9security?9provider?9l1@"}
-{"/rva":3203776,"/size":0,"/vaddr":6445654720,"@id":"??_C@_0CK@LHJMFFGI@?6OutputDebugString?5faulted?5duri@"}
+{"/rva":3203736,"/size":0,"/vaddr":6445654680,"@id":"??_C@_0CK@LHJMFFGI@?6OutputDebugString?5faulted?5duri@"}
 {"/rva":2567672,"/size":0,"/vaddr":6445018616,"@id":"??_C@_0CL@FKACJIJD@GetAppExecutionAliasApplication@"}
 {"/rva":2677736,"/size":0,"/vaddr":6445128680,"@id":"??_C@_0CN@KOMLGBMB@onecore?2base?2appmodel?2common?2re@"}
 {"/rva":2719048,"/size":0,"/vaddr":6445169992,"@id":"??_C@_0DA@BHONPAHL@ext?9ms?9win?9resources?9languageov@"}
@@ -170,9 +170,9 @@
 {"/procedure_size":7,"/rva":702560,"/size":7,"/vaddr":6443153504,"@id":"UrlCacheCreateContainer"}
 {"/procedure_size":7,"/rva":685776,"/size":7,"/vaddr":6443136720,"@id":"ValidatePortOrAppAddressString"}
 {"/rva":1370008,"/size":196,"/vaddr":6443820952,"@id":"WaitForWerSvc"}
-{"/rva":3344169,"/size":0,"/vaddr":6445795113,"@id":"WakeByAddressAll"}
+{"/rva":3344201,"/size":0,"/vaddr":6445795145,"@id":"WakeByAddressAll"}
 {"/rva":176292,"/size":300,"/vaddr":6442627236,"@id":"WerpRegisterRestart"}
-{"/rva":3272136,"/size":0,"/vaddr":6445723080,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_psm_app_l1_1_0_dll"}
+{"/rva":3272160,"/size":0,"/vaddr":6445723104,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_psm_app_l1_1_0_dll"}
 {"/rva":2406392,"/size":0,"/vaddr":6444857336,"@id":"__imp_RtlDeleteBoundaryDescriptor"}
 {"/procedure_size":7,"/rva":628016,"/size":7,"/vaddr":6443078960,"@id":"`anonymous namespace'::LCIEGetMarshalSizeMaxForHandle"}
 {"/rva":759392,"/size":0,"/vaddr":6443210336,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_2_GetPackageVolumeSisPath"}

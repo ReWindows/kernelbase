@@ -52,7 +52,7 @@
 {"/rva":3048376,"/size":0,"/vaddr":6445499320,"@id":"??_C@_0BI@IPHLHBHH@UiaHostProviderFromHwnd@"}
 {"/rva":3100952,"/size":0,"/vaddr":6445551896,"@id":"??_C@_0BI@NECHEGFP@FtpSetCurrentDirectoryA@"}
 {"/rva":2993776,"/size":0,"/vaddr":6445444720,"@id":"??_C@_0BJ@HFAHGCEM@RpcMgmtIsServerListening@"}
-{"/rva":3180944,"/size":0,"/vaddr":6445631888,"@id":"??_C@_0BJ@HLDNJCKE@GetPublisherRootPath?5?$CFws@"}
+{"/rva":3180976,"/size":0,"/vaddr":6445631920,"@id":"??_C@_0BJ@HLDNJCKE@GetPublisherRootPath?5?$CFws@"}
 {"/rva":2981248,"/size":0,"/vaddr":6445432192,"@id":"??_C@_0BJ@IMDFJFAH@PSCoerceToCanonicalValue@"}
 {"/rva":2931448,"/size":0,"/vaddr":6445382392,"@id":"??_C@_0BJ@IMHAAABO@WcsSetUsePerUserProfiles@"}
 {"/rva":2918640,"/size":0,"/vaddr":6445369584,"@id":"??_C@_0BJ@MPEGLHKJ@MFConvertColorInfoToDXVA@"}
@@ -65,7 +65,7 @@
 {"/rva":2843192,"/size":0,"/vaddr":6445294136,"@id":"??_C@_0BL@JKGFLKIM@DwmGetGraphicsStreamClient@"}
 {"/rva":3178296,"/size":0,"/vaddr":6445629240,"@id":"??_C@_0BL@PJNJOCCP@LogEvent?5READ_SETTING_STOP@"}
 {"/rva":2865376,"/size":0,"/vaddr":6445316320,"@id":"??_C@_0BL@PKIFDOCK@FwGetStringIdForStatusCode@"}
-{"/rva":3182920,"/size":0,"/vaddr":6445633864,"@id":"??_C@_0BM@GIEKDNFA@GetUserProfileFolderPath?5?$CFu@"}
+{"/rva":3182904,"/size":0,"/vaddr":6445633848,"@id":"??_C@_0BM@GIEKDNFA@GetUserProfileFolderPath?5?$CFu@"}
 {"/rva":2537240,"/size":0,"/vaddr":6444988184,"@id":"??_C@_0BM@HDDGNAAE@D3DKMTGetAllocationPriority@"}
 {"/rva":2831096,"/size":0,"/vaddr":6445282040,"@id":"??_C@_0BM@OJBJKCHL@DnsGetApplicationIdentifier@"}
 {"/rva":2611432,"/size":0,"/vaddr":6445062376,"@id":"??_C@_0BN@GKLNCFBI@NtGdiDdQueryVisRgnUniqueness@"}
@@ -106,8 +106,8 @@
 {"/rva":3168752,"/size":0,"/vaddr":6445619696,"@id":"??_C@_15DDBLGNAG@?$AAm?$AAm@"}
 {"/rva":3171040,"/size":0,"/vaddr":6445621984,"@id":"??_C@_15MNDLKOHE@?$AA?$AM?$AA?4@"}
 {"/rva":2485288,"/size":0,"/vaddr":6444936232,"@id":"??_C@_1BI@DDOHOE@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAT?$AAy?$AAp?$AAe@"}
-{"/rva":3203536,"/size":0,"/vaddr":6445654480,"@id":"??_C@_1BO@FFPNCKK@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu@"}
-{"/rva":3205136,"/size":0,"/vaddr":6445656080,"@id":"??_C@_1GM@EFHCHLHD@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
+{"/rva":3203520,"/size":0,"/vaddr":6445654464,"@id":"??_C@_1BO@FFPNCKK@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu@"}
+{"/rva":3205056,"/size":0,"/vaddr":6445656000,"@id":"??_C@_1GM@EFHCHLHD@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":113384,"/size":44,"/vaddr":6442564328,"@id":"?CountEntries@_TOC@DependencyMiniRepository@ARI@@QEBAII@Z"}
 {"/rva":1443600,"/size":16,"/vaddr":6443894544,"@id":"?FveDeleteRecoveryPasswordsFromCloudDomain@@YAJPEBGPEAU_FVE_AAD_DELETE_REQUEST@@KPEA_N@Z"}
 {"/rva":12928,"/size":0,"/vaddr":6442463872,"@id":"?ReadStoredTestData@?$DurableTestManager@VTipRegistryStorage@details@tip@@@details@tip@@AEAA_NAEAUStoredTestData@23@W4ReadTestDataOptions@23@PEAIPEAUStoredProps@23@@Z"}

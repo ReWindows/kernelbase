@@ -78,7 +78,7 @@
 {"/rva":2677784,"/size":0,"/vaddr":6445128728,"@id":"??_C@_0CN@HKINMKBL@onecore?2base?2appmodel?2package?2p@"}
 {"/rva":3052288,"/size":0,"/vaddr":6445503232,"@id":"??_C@_0CO@CJKFAAPB@UnregisterWebPlatformPermanentS@"}
 {"/rva":2843944,"/size":0,"/vaddr":6445294888,"@id":"??_C@_0DD@HHDMBDAN@EapHostPeerQueryUIBlobFromInter@"}
-{"/rva":3198472,"/size":0,"/vaddr":6445649416,"@id":"??_C@_0DE@LDBKBPNH@WER?1CrashAPI?3?$CFu?3?5ERROR?5Exceptio@"}
+{"/rva":3198512,"/size":0,"/vaddr":6445649456,"@id":"??_C@_0DE@LDBKBPNH@WER?1CrashAPI?3?$CFu?3?5ERROR?5Exceptio@"}
 {"/rva":2973040,"/size":0,"/vaddr":6445423984,"@id":"??_C@_0DI@DAGFDAIG@PolicyManager_GetDeviceLockPoli@"}
 {"/rva":2606080,"/size":0,"/vaddr":6445057024,"@id":"??_C@_0L@DEHMOCAD@GdiEntry12@"}
 {"/rva":2984792,"/size":0,"/vaddr":6445435736,"@id":"??_C@_0L@NACMLNIF@RasHangUpW@"}
@@ -327,5 +327,5 @@
 {"/rva":705696,"/size":0,"/vaddr":6443156640,"@id":"sqlite3_result_text16"}
 {"/rva":706128,"/size":16,"/vaddr":6443157072,"@id":"sqlite3_str_appendall"}
 {"/rva":638672,"/size":32,"/vaddr":6443089616,"@id":"uenum_next"}
-{"/rva":3282064,"/size":0,"/vaddr":6445733008,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3282088,"/size":0,"/vaddr":6445733032,"@id":"ext-ms-win-appmodel-daxcore-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":3491288,"/size":0,"/vaddr":6445942232,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLA"}

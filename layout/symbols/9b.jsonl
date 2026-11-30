@@ -180,7 +180,7 @@
 {"/rva":764968,"/size":140,"/vaddr":6443215912,"@id":"__imp_load_BrokeredOpenCommPort"}
 {"/rva":2405384,"/size":0,"/vaddr":6444856328,"@id":"__imp_memmove_s"}
 {"/rva":755120,"/size":0,"/vaddr":6443206064,"@id":"__tailMerge_ext_ms_win_gpapi_grouppolicy_l1_1_0_dll"}
-{"/rva":3209104,"/size":0,"/vaddr":6445660048,"@id":"_tls_start"}
+{"/rva":3209128,"/size":0,"/vaddr":6445660072,"@id":"_tls_start"}
 {"/procedure_size":32,"/rva":816265,"/size":32,"/vaddr":6443267209,"@id":"`WerpCurrentPeb'::`1'::filt$0"}
 {"/procedure_size":68,"/rva":816341,"/size":68,"/vaddr":6443267285,"@id":"`WerpHeapAlloc'::`1'::fin$0"}
 {"/procedure_size":7,"/rva":627904,"/size":7,"/vaddr":6443078848,"@id":"`anonymous namespace'::LCIE2ChangeComponentSharedFlagBit"}

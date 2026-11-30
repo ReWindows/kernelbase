@@ -93,7 +93,7 @@
 {"/rva":2639800,"/size":0,"/vaddr":6445090744,"@id":"??_C@_0P@OOPHCKOO@RmEnableLimits@"}
 {"/rva":3171160,"/size":0,"/vaddr":6445622104,"@id":"??_C@_15PMMCFLKH@?$PP?C?$AAE@"}
 {"/rva":2492080,"/size":0,"/vaddr":6444943024,"@id":"??_C@_1BG@CPJCOMEA@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAV?$AAo?$AAl?$AAu?$AAm?$AAe@"}
-{"/rva":3181984,"/size":0,"/vaddr":6445632928,"@id":"??_C@_1BG@NBBAGEGF@?$AA?2?$AAp?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAs?$AA?2@"}
+{"/rva":3181968,"/size":0,"/vaddr":6445632912,"@id":"??_C@_1BG@NBBAGEGF@?$AA?2?$AAp?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAs?$AA?2@"}
 {"/rva":2482784,"/size":0,"/vaddr":6444933728,"@id":"??_C@_1BK@NNNMBPFP@?$AAp?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAe?$AAd?$AAA?$AAp?$AAp@"}
 {"/rva":2495504,"/size":0,"/vaddr":6444946448,"@id":"??_C@_1BM@CKIMBCDM@?$AA?2?$AAN?$AAl?$AAs?$AA?2?$AAC?$AAo?$AAd?$AAe?$AAp?$AAa?$AAg?$AAe@"}
 {"/rva":2697408,"/size":0,"/vaddr":6445148352,"@id":"??_C@_1IO@CDCHLHDH@?$AAP?$AAe?$AAr?$AAf?$AAo?$AAr?$AAm?$AA?5?$AAf?$AAi?$AAx?$AAe?$AAd?$AA?5?$AAu@"}
@@ -115,7 +115,7 @@
 {"/procedure_size":7,"/rva":1437888,"/size":7,"/vaddr":6443888832,"@id":"DwmpRegisterThumbnail"}
 {"/rva":1427712,"/size":0,"/vaddr":6443878656,"@id":"EdpCredentialCreate"}
 {"/rva":1427952,"/size":0,"/vaddr":6443878896,"@id":"EdpWriteLogSiteLearningEvents"}
-{"/rva":3310726,"/size":0,"/vaddr":6445761670,"@id":"EventProviderEnabled#1"}
+{"/rva":3310758,"/size":0,"/vaddr":6445761702,"@id":"EventProviderEnabled#1"}
 {"/rva":1416864,"/size":48,"/vaddr":6443867808,"@id":"FidoSignWithCredential"}
 {"/procedure_size":29,"/rva":1542320,"/size":29,"/vaddr":6443993264,"@id":"FreeGPOListW"}
 {"/procedure_size":7,"/rva":1444528,"/size":7,"/vaddr":6443895472,"@id":"FwGetRemoteAdminSettings"}
@@ -137,7 +137,7 @@
 {"/procedure_size":7,"/rva":653456,"/size":7,"/vaddr":6443104400,"@id":"MprAdminInterfaceTransportRemove"}
 {"/procedure_size":7,"/rva":657968,"/size":7,"/vaddr":6443108912,"@id":"NCryptSetProperty"}
 {"/procedure_size":7,"/rva":619936,"/size":7,"/vaddr":6443070880,"@id":"NetDfsGetInfo"}
-{"/rva":1417968,"/size":0,"/vaddr":6443868912,"@id":"NgcGetDefaultDecryptionKeyName"}
+{"/rva":1417968,"/size":48,"/vaddr":6443868912,"@id":"NgcGetDefaultDecryptionKeyName"}
 {"/procedure_size":29,"/rva":1389296,"/size":29,"/vaddr":6443840240,"@id":"OpenProcessToken#1"}
 {"/rva":265680,"/size":16,"/vaddr":6442716624,"@id":"PathCchCanonicalizeEx#1"}
 {"/procedure_size":5,"/rva":686416,"/size":5,"/vaddr":6443137360,"@id":"PathFindFileNameW#1"}
@@ -161,7 +161,7 @@
 {"/procedure_size":13,"/rva":1492768,"/size":13,"/vaddr":6443943712,"@id":"VariantGetInt16Elem"}
 {"/procedure_size":4,"/rva":694240,"/size":4,"/vaddr":6443145184,"@id":"VerQueryValueA#1"}
 {"/rva":1572032,"/size":48,"/vaddr":6444022976,"@id":"WTSQuerySessionInformationA"}
-{"/rva":3343947,"/size":0,"/vaddr":6445794891,"@id":"WaitForThreadpoolWaitCallbacks"}
+{"/rva":3343979,"/size":0,"/vaddr":6445794923,"@id":"WaitForThreadpoolWaitCallbacks"}
 {"/rva":606800,"/size":0,"/vaddr":6443057744,"@id":"WerpAuxmdFreeCopyBuffer"}
 {"/procedure_size":29,"/rva":1292168,"/size":29,"/vaddr":6443743112,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
 {"/procedure_size":11,"/rva":700752,"/size":11,"/vaddr":6443151696,"@id":"WinBioGetDomainLogonSetting"}
@@ -169,7 +169,7 @@
 {"/procedure_size":7,"/rva":698400,"/size":7,"/vaddr":6443149344,"@id":"WsGetWriterProperty"}
 {"/rva":1426976,"/size":0,"/vaddr":6443877920,"@id":"_DismSetAllIntlSettings"}
 {"/rva":472516,"/size":972,"/vaddr":6442923460,"@id":"_PrivCopyOffloadCapable"}
-{"/rva":3271720,"/size":0,"/vaddr":6445722664,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_daxcore_l1_1_2_dll"}
+{"/rva":3271744,"/size":0,"/vaddr":6445722688,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_daxcore_l1_1_2_dll"}
 {"/rva":2406568,"/size":0,"/vaddr":6444857512,"@id":"__imp_NtLoadKeyEx"}
 {"/rva":2407216,"/size":0,"/vaddr":6444858160,"@id":"__imp_RtlCompareUnicodeStrings"}
 {"/rva":2406224,"/size":0,"/vaddr":6444857168,"@id":"__imp_RtlIsMultiUsersInSessionSku"}
@@ -310,4 +310,4 @@
 {"/rva":705024,"/size":16,"/vaddr":6443155968,"@id":"sqlite3_wal_checkpoint"}
 {"/procedure_size":7,"/rva":703232,"/size":7,"/vaddr":6443154176,"@id":"timeKillEvent"}
 {"/rva":639424,"/size":32,"/vaddr":6443090368,"@id":"ureldatefmt_combineDateAndTime"}
-{"/rva":3274136,"/size":0,"/vaddr":6445725080,"@id":"ext-ms-win-kernelbase-processthread-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":3274160,"/size":0,"/vaddr":6445725104,"@id":"ext-ms-win-kernelbase-processthread-l1-1-1_NULL_THUNK_DATA_DLN"}

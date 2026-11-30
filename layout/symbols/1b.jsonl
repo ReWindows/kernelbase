@@ -182,7 +182,7 @@
 {"/procedure_size":4,"/rva":677840,"/size":4,"/vaddr":6443128784,"@id":"SamIFree_SAMPR_ENUMERATION_BUFFER"}
 {"/procedure_size":12,"/rva":676928,"/size":12,"/vaddr":6443127872,"@id":"SampLogPrint"}
 {"/rva":431408,"/size":216,"/vaddr":6442882352,"@id":"SetEnvironmentStringsW"}
-{"/rva":3337979,"/size":0,"/vaddr":6445788923,"@id":"SetEventWhenCallbackReturns"}
+{"/rva":3338011,"/size":0,"/vaddr":6445788955,"@id":"SetEventWhenCallbackReturns"}
 {"/procedure_size":7,"/rva":1479872,"/size":7,"/vaddr":6443930816,"@id":"SetHoldParameterInteractionContext"}
 {"/procedure_size":29,"/rva":1513456,"/size":29,"/vaddr":6443964400,"@id":"SpFileQueueGetFlags"}
 {"/procedure_size":4,"/rva":641824,"/size":4,"/vaddr":6443092768,"@id":"StackWalk64"}

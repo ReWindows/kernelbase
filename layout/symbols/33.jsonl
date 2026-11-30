@@ -149,7 +149,7 @@
 {"/procedure_size":4,"/rva":653488,"/size":4,"/vaddr":6443104432,"@id":"PathParseIconLocationW"}
 {"/rva":1131936,"/size":64,"/vaddr":6443582880,"@id":"PathRemoveExtensionA"}
 {"/procedure_size":7,"/rva":810064,"/size":7,"/vaddr":6443261008,"@id":"PolicyManager_GetExperiencePolicy_AllowScreenCapture"}
-{"/rva":3332502,"/size":0,"/vaddr":6445783446,"@id":"QueryPerformanceCounter"}
+{"/rva":3332534,"/size":0,"/vaddr":6445783478,"@id":"QueryPerformanceCounter"}
 {"/rva":1495728,"/size":0,"/vaddr":6443946672,"@id":"RIL_CloseUiccLogicalChannel"}
 {"/procedure_size":7,"/rva":1507312,"/size":7,"/vaddr":6443958256,"@id":"SHGetStockIconInfo"}
 {"/procedure_size":4,"/rva":611328,"/size":4,"/vaddr":6443062272,"@id":"SampAcquireSamLockExclusive"}

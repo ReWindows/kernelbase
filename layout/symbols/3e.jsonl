@@ -83,7 +83,7 @@
 {"/rva":3168168,"/size":0,"/vaddr":6445619112,"@id":"??_C@_15PAPLCGFL@?$PP?$JA?$PP?$LF@"}
 {"/rva":3163896,"/size":0,"/vaddr":6445614840,"@id":"??_C@_19ENFJPNAJ@?$AA?3?$AA?1?$AA?1?$AA?1@"}
 {"/rva":2493184,"/size":0,"/vaddr":6444944128,"@id":"??_C@_1BO@FOMFCFEN@?$AAA?$AAc?$AAc?$AAe?$AAp?$AAt?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe@"}
-{"/rva":3198336,"/size":0,"/vaddr":6445649280,"@id":"??_C@_1CG@MAMEDOLE@?$AAL?$AAa?$AAu?$AAn?$AAc?$AAh?$AAN?$AAo?$AAn?$AAP?$AAr?$AAo?$AAt?$AAe?$AAc@"}
+{"/rva":3198416,"/size":0,"/vaddr":6445649360,"@id":"??_C@_1CG@MAMEDOLE@?$AAL?$AAa?$AAu?$AAn?$AAc?$AAh?$AAN?$AAo?$AAn?$AAP?$AAr?$AAo?$AAt?$AAe?$AAc@"}
 {"/rva":2660160,"/size":0,"/vaddr":6445111104,"@id":"??_C@_1DA@KHINLFNK@?$AAP?$AAl?$AAa?$AAc?$AAe?$AAh?$AAo?$AAl?$AAd?$AAe?$AAr?$AAC?$AAa?$AAp?$AAa@"}
 {"/rva":3189072,"/size":0,"/vaddr":6445640016,"@id":"??_C@_1DE@DHFKHIGH@?$AAF?$AAi?$AAl?$AAe?$AAT?$AAy?$AAp?$AAe?$AAA?$AAs?$AAs?$AAo?$AAc?$AAi?$AAa@"}
 {"/rva":2675040,"/size":0,"/vaddr":6445125984,"@id":"??_C@_1FK@CKMALABM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAm@"}
@@ -121,7 +121,7 @@
 {"/procedure_size":29,"/rva":1526480,"/size":29,"/vaddr":6443977424,"@id":"EnumChildWindows"}
 {"/procedure_size":28,"/rva":1441408,"/size":28,"/vaddr":6443892352,"@id":"FindNextStorageTypeEx"}
 {"/rva":539776,"/size":16,"/vaddr":6442990720,"@id":"FormatApplicationUserModelId"}
-{"/rva":3312404,"/size":0,"/vaddr":6445763348,"@id":"FreeLibraryWhenCallbackReturns"}
+{"/rva":3312436,"/size":0,"/vaddr":6445763380,"@id":"FreeLibraryWhenCallbackReturns"}
 {"/procedure_size":4,"/rva":607200,"/size":4,"/vaddr":6443058144,"@id":"FwpmFreeMemory0"}
 {"/procedure_size":7,"/rva":635712,"/size":7,"/vaddr":6443086656,"@id":"GdipSetStringFormatAlign"}
 {"/procedure_size":7,"/rva":1394768,"/size":7,"/vaddr":6443845712,"@id":"GetAllPackagesToBeInstalledForUser"}
@@ -303,4 +303,4 @@
 {"/rva":3384408,"/size":0,"/vaddr":6445835352,"@id":"g_wil_details_invalidateFeatureStateCaches"}
 {"/rva":626144,"/size":16,"/vaddr":6443077088,"@id":"glStencilFunc"}
 {"/procedure_size":7,"/rva":711792,"/size":7,"/vaddr":6443162736,"@id":"wscGeneralSecurityGetStatus"}
-{"/rva":3272632,"/size":0,"/vaddr":6445723576,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-2_NULL_THUNK_DATA_DLN"}
+{"/rva":3272656,"/size":0,"/vaddr":6445723600,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-2_NULL_THUNK_DATA_DLN"}

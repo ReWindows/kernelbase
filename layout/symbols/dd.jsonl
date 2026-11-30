@@ -150,7 +150,7 @@
 {"/procedure_size":4,"/rva":627024,"/size":4,"/vaddr":6443077968,"@id":"SampGetNextUnmodifiedRidFromIndex"}
 {"/procedure_size":7,"/rva":678912,"/size":7,"/vaddr":6443129856,"@id":"SceWrapperExportSecurityProfile"}
 {"/rva":1296496,"/size":176,"/vaddr":6443747440,"@id":"SetConsoleNumberOfCommandsInternal"}
-{"/rva":3338440,"/size":0,"/vaddr":6445789384,"@id":"SetLastError#1"}
+{"/rva":3338472,"/size":0,"/vaddr":6445789416,"@id":"SetLastError#1"}
 {"/rva":647440,"/size":16,"/vaddr":6443098384,"@id":"SetManagedExternally"}
 {"/procedure_size":7,"/rva":658384,"/size":7,"/vaddr":6443109328,"@id":"SslExpandPreSharedKey"}
 {"/procedure_size":7,"/rva":687680,"/size":7,"/vaddr":6443138624,"@id":"SspirAcquireCredentialsHandle"}

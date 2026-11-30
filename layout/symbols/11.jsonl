@@ -146,7 +146,7 @@
 {"/procedure_size":10,"/rva":1491440,"/size":10,"/vaddr":6443942384,"@id":"PropVariantToBoolean"}
 {"/procedure_size":15,"/rva":1491968,"/size":15,"/vaddr":6443942912,"@id":"PropVariantToInt32VectorAlloc"}
 {"/procedure_size":7,"/rva":811312,"/size":7,"/vaddr":6443262256,"@id":"RatingEnabledQuery"}
-{"/rva":3335412,"/size":0,"/vaddr":6445786356,"@id":"ReleaseSRWLockShared"}
+{"/rva":3335444,"/size":0,"/vaddr":6445786388,"@id":"ReleaseSRWLockShared"}
 {"/procedure_size":58,"/rva":546752,"/size":58,"/vaddr":6442997696,"@id":"ReservedForLocalUse::GetPackageApplicationContextFromPackageGraph"}
 {"/procedure_size":13,"/rva":1506608,"/size":13,"/vaddr":6443957552,"@id":"SHGetDriveMedia"}
 {"/procedure_size":7,"/rva":612272,"/size":7,"/vaddr":6443063216,"@id":"SamISameSite"}

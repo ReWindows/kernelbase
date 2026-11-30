@@ -109,7 +109,7 @@
 {"/rva":254960,"/size":0,"/vaddr":6442705904,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/rva":1518992,"/size":16,"/vaddr":6443969936,"@id":"?TpmGetVerificationRequest@@YAJIPEAEIPEAG0PEAI@Z"}
 {"/rva":1519184,"/size":16,"/vaddr":6443970128,"@id":"?TpmSetDictionaryAttackParameters@@YAJPEBGIII@Z"}
-{"/rva":3160999,"/size":0,"/vaddr":6445611943,"@id":"?_tlgEvent@?3???$ReportTestResult@$01$0CAAAAAAAAAAF@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?3???$ReportTestResult@$01$0CAAAAAAAAAAF@@123@SAX0@Z@B"}
+{"/rva":3160756,"/size":0,"/vaddr":6445611700,"@id":"?_tlgEvent@?3???$ReportTestResult@$01$0CAAAAAAAAAAF@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?3???$ReportTestResult@$01$0CAAAAAAAAAAF@@123@SAX0@Z@B"}
 {"/rva":606672,"/size":0,"/vaddr":6443057616,"@id":"?destroy@?$__func@V<lambda_9a6078e406d4e3573af6aa9c2f697a76>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXXZ"}
 {"/rva":759504,"/size":0,"/vaddr":6443210448,"@id":"?ext_ms_win_containers_policymanagercli_l1_1_1_CpmcGetContainerId@@YAJPEAU_GUID@@@Z"}
 {"/rva":704112,"/size":16,"/vaddr":6443155056,"@id":"?sqlite3_win32_utf8_to_unicode@@YAPEAGPEBD@Z"}
@@ -173,8 +173,8 @@
 {"/procedure_size":29,"/rva":1561376,"/size":29,"/vaddr":6444012320,"@id":"WinStationReset"}
 {"/procedure_size":7,"/rva":708352,"/size":7,"/vaddr":6443159296,"@id":"WlanGetProfileKeyInfo"}
 {"/rva":759064,"/size":32,"/vaddr":6443210008,"@id":"_DllMainCRTStartupForGS2"}
-{"/rva":3345812,"/size":0,"/vaddr":6445796756,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":3345872,"/size":0,"/vaddr":6445796816,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":3345844,"/size":0,"/vaddr":6445796788,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":3345904,"/size":0,"/vaddr":6445796848,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":3378256,"/size":0,"/vaddr":6445829200,"@id":"__hmod__ext_ms_onecore_appmodel_staterepository_cache_l1_1_0_dll"}
 {"/rva":3490416,"/size":0,"/vaddr":6445941360,"@id":"__imp_CompleteAppExecutionAliasProcessCreationEx"}
 {"/procedure_size":7,"/rva":626800,"/size":7,"/vaddr":6443077744,"@id":"`anonymous namespace'::IsoAllocMessageBuffer"}

@@ -68,7 +68,7 @@
 {"/rva":2807736,"/size":0,"/vaddr":6445258680,"@id":"??_C@_0CC@NCJOPNML@NgcGetSymmetricPopKeyTransportK@"}
 {"/rva":2773840,"/size":0,"/vaddr":6445224784,"@id":"??_C@_0CD@KBEFGNNI@AuthzReportSecurityEventFromPar@"}
 {"/rva":2984624,"/size":0,"/vaddr":6445435568,"@id":"??_C@_0CD@OONFKIFE@RasRegisterEntryChangeNotificat@"}
-{"/rva":3205528,"/size":0,"/vaddr":6445656472,"@id":"??_C@_0CE@KHNJJKKI@?$AN?6Unhandled?5exception?5encounter@"}
+{"/rva":3205384,"/size":0,"/vaddr":6445656328,"@id":"??_C@_0CE@KHNJJKKI@?$AN?6Unhandled?5exception?5encounter@"}
 {"/rva":2779224,"/size":0,"/vaddr":6445230168,"@id":"??_C@_0CE@OLENNODD@BCryptRemoveContextFunctionProv@"}
 {"/rva":2917552,"/size":0,"/vaddr":6445368496,"@id":"??_C@_0CF@PEPHBGPD@MFCreateMediaExtensionActivateN@"}
 {"/rva":3044104,"/size":0,"/vaddr":6445495048,"@id":"??_C@_0CG@BPOHDGBP@TpmManufacturerId_From_TpmVersi@"}
@@ -177,7 +177,7 @@
 {"/procedure_size":7,"/rva":1507728,"/size":7,"/vaddr":6443958672,"@id":"SHSetKnownFolderPath"}
 {"/procedure_size":7,"/rva":675232,"/size":7,"/vaddr":6443126176,"@id":"SamOpenGroup"}
 {"/procedure_size":7,"/rva":676768,"/size":7,"/vaddr":6443127712,"@id":"SampGetSidAttribute"}
-{"/rva":3337687,"/size":0,"/vaddr":6445788631,"@id":"SetCriticalSectionSpinCount"}
+{"/rva":3337719,"/size":0,"/vaddr":6445788663,"@id":"SetCriticalSectionSpinCount"}
 {"/rva":1350432,"/size":224,"/vaddr":6443801376,"@id":"SetThreadSelectedCpuSetMasks"}
 {"/procedure_size":29,"/rva":1501904,"/size":29,"/vaddr":6443952848,"@id":"SetupGetIntField"}
 {"/rva":450016,"/size":92,"/vaddr":6442900960,"@id":"SleepConditionVariableSRW"}
@@ -344,4 +344,4 @@
 {"/rva":606800,"/size":0,"/vaddr":6443057744,"@id":"sqlite3_free"}
 {"/rva":606480,"/size":0,"/vaddr":6443057424,"@id":"sqlite3_threadsafe"}
 {"/rva":638336,"/size":16,"/vaddr":6443089280,"@id":"ucol_open"}
-{"/rva":3273168,"/size":0,"/vaddr":6445724112,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3273192,"/size":0,"/vaddr":6445724136,"@id":"ext-ms-win-appxdeploymentclient-appxdeployonecore-l1-1-0_NULL_THUNK_DATA_DLN"}

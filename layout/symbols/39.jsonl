@@ -31,7 +31,7 @@
 {"/rva":2585488,"/size":0,"/vaddr":6445036432,"@id":"??_C@_0BG@HBCILOPP@IsGameStreamingServer@"}
 {"/rva":3146576,"/size":0,"/vaddr":6445597520,"@id":"??_C@_0BG@ILEKICDL@AuditSetPerUserPolicy@"}
 {"/rva":2907536,"/size":0,"/vaddr":6445358480,"@id":"??_C@_0BG@JFFJCJKD@LsaIExtractTargetInfo@"}
-{"/rva":3204088,"/size":0,"/vaddr":6445655032,"@id":"??_C@_0BG@OHHNKDAA@CsrCreateRemoteThread@"}
+{"/rva":3204296,"/size":0,"/vaddr":6445655240,"@id":"??_C@_0BG@OHHNKDAA@CsrCreateRemoteThread@"}
 {"/rva":2916424,"/size":0,"/vaddr":6445367368,"@id":"??_C@_0BH@HIEDEKEK@MFCreateVideoMediaType@"}
 {"/rva":2622448,"/size":0,"/vaddr":6445073392,"@id":"??_C@_0BH@JHILIGLD@BasepInitAppCompatData@"}
 {"/rva":3145720,"/size":0,"/vaddr":6445596664,"@id":"??_C@_0BH@JIDFKHLF@ConvertSidToStringSidA@"}

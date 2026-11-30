@@ -12,7 +12,7 @@
 {"/rva":2793520,"/size":0,"/vaddr":6445244464,"@id":"??_C@_0BB@KOGJBGFJ@CfAbortOperation@"}
 {"/rva":3052104,"/size":0,"/vaddr":6445503048,"@id":"??_C@_0BB@LNOGPBPJ@LoadJsonFromFile@"}
 {"/rva":3091176,"/size":0,"/vaddr":6445542120,"@id":"??_C@_0BB@OGKMMKDG@WIMGetAttributes@"}
-{"/rva":3180712,"/size":0,"/vaddr":6445631656,"@id":"??_C@_0BC@JENIJMPK@RegGetValue?50x?$CF0x@"}
+{"/rva":3180768,"/size":0,"/vaddr":6445631712,"@id":"??_C@_0BC@JENIJMPK@RegGetValue?50x?$CF0x@"}
 {"/rva":3044640,"/size":0,"/vaddr":6445495584,"@id":"??_C@_0BD@FEGNEOLP@TpmImportOwnerAuth@"}
 {"/rva":2584160,"/size":0,"/vaddr":6445035104,"@id":"??_C@_0BD@NFLEKENI@IsPackageSuspended@"}
 {"/rva":2807776,"/size":0,"/vaddr":6445258720,"@id":"??_C@_0BE@DCHCHMEO@NgcGetPregenUserKey@"}
@@ -148,7 +148,7 @@
 {"/rva":2405128,"/size":0,"/vaddr":6444856072,"@id":"__imp_NtReleaseMutant"}
 {"/rva":2409872,"/size":0,"/vaddr":6444860816,"@id":"__imp_RtlSetCurrentDirectory_U"}
 {"/rva":2406032,"/size":0,"/vaddr":6444856976,"@id":"__imp_sqrt"}
-{"/rva":3207080,"/size":0,"/vaddr":6445658024,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":3207104,"/size":0,"/vaddr":6445658048,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":749616,"/size":36,"/vaddr":6443200560,"@id":"__security_check_cookie"}
 {"/rva":759392,"/size":0,"/vaddr":6443210336,"@id":"api_ms_win_appmodel_runtime_internal_l1_1_9_GetPackageGlobalizationContext"}
 {"/rva":759568,"/size":0,"/vaddr":6443210512,"@id":"api_ms_win_appmodel_state_l1_2_0_UnregisterStateLock"}

@@ -78,7 +78,7 @@
 {"/rva":3015592,"/size":0,"/vaddr":6445466536,"@id":"??_C@_0CH@EHEALE@RtlInitLUnicodeStringFromUnicod@"}
 {"/rva":2902072,"/size":0,"/vaddr":6445353016,"@id":"??_C@_0CI@MNNBCKFN@KerbPackKdcReplyWithEncryptedSe@"}
 {"/rva":2731952,"/size":0,"/vaddr":6445182896,"@id":"??_C@_0CN@GMKBDAIP@ext?9ms?9win?9feclient?9encryptedfi@"}
-{"/rva":3202000,"/size":0,"/vaddr":6445652944,"@id":"??_C@_0EA@BFEKBFKM@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5t@"}
+{"/rva":3201744,"/size":0,"/vaddr":6445652688,"@id":"??_C@_0EA@BFEKBFKM@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5t@"}
 {"/rva":2660592,"/size":0,"/vaddr":6445111536,"@id":"??_C@_0EK@HGNEEAPM@CreateStorageItemFromShellItem_@"}
 {"/rva":2630432,"/size":0,"/vaddr":6445081376,"@id":"??_C@_0M@FECPCECK@InsertMenuA@"}
 {"/rva":2704944,"/size":0,"/vaddr":6445155888,"@id":"??_C@_0M@IHHCDFKP@ntdsapi?4dll@"}
@@ -107,7 +107,7 @@
 {"/rva":2676880,"/size":0,"/vaddr":6445127824,"@id":"AppModelRuntimeGetIsPackageStageInPlaceFailed"}
 {"/procedure_size":7,"/rva":610560,"/size":7,"/vaddr":6443061504,"@id":"AuthBrokerClearThreadClientContext"}
 {"/rva":1353052,"/size":164,"/vaddr":6443803996,"@id":"BasepCpuSetIdListToMasks"}
-{"/rva":3378688,"/size":0,"/vaddr":6445829632,"@id":"BasepCurrentTopLevelFilter"}
+{"/rva":3378696,"/size":0,"/vaddr":6445829640,"@id":"BasepCurrentTopLevelFilter"}
 {"/procedure_size":29,"/rva":1434400,"/size":29,"/vaddr":6443885344,"@id":"BuildDropTarget"}
 {"/procedure_size":7,"/rva":811312,"/size":7,"/vaddr":6443262256,"@id":"ColorCplInitialize"}
 {"/procedure_size":29,"/rva":1381584,"/size":29,"/vaddr":6443832528,"@id":"ControlService"}

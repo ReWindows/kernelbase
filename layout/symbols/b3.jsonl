@@ -84,7 +84,7 @@
 {"/procedure_size":7,"/rva":614880,"/size":7,"/vaddr":6443065824,"@id":"CM_Get_HW_Prof_Flags_ExW"}
 {"/procedure_size":7,"/rva":1486288,"/size":7,"/vaddr":6443937232,"@id":"CanonicalizedComparePropVal"}
 {"/rva":596256,"/size":80,"/vaddr":6443047200,"@id":"CharNextA#1"}
-{"/rva":3379592,"/size":0,"/vaddr":6445830536,"@id":"ConsoleIsConsoleApplication"}
+{"/rva":3379656,"/size":0,"/vaddr":6445830600,"@id":"ConsoleIsConsoleApplication"}
 {"/rva":651904,"/size":16,"/vaddr":6443102848,"@id":"ConvertSDDLToValidSecurityDescriptor"}
 {"/procedure_size":29,"/rva":1456192,"/size":29,"/vaddr":6443907136,"@id":"CreateMetaFileW"}
 {"/procedure_size":11,"/rva":1486336,"/size":11,"/vaddr":6443937280,"@id":"CreateOutlookApp"}
@@ -283,4 +283,4 @@
 {"/rva":639552,"/size":16,"/vaddr":6443090496,"@id":"usearch_getCollator"}
 {"/procedure_size":4,"/rva":606800,"/size":4,"/vaddr":6443057744,"@id":"winmmbaseFreeMMEHandles"}
 {"/procedure_size":73,"/rva":77984,"/size":73,"/vaddr":6442528928,"@id":"wistd::function<long __cdecl(unsigned short *,unsigned __int64,unsigned __int64 *)>::operator()"}
-{"/rva":3282680,"/size":0,"/vaddr":6445733624,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-3_NULL_THUNK_DATA_DLB"}
+{"/rva":3282704,"/size":0,"/vaddr":6445733648,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-3_NULL_THUNK_DATA_DLB"}

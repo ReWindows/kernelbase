@@ -36,7 +36,7 @@
 {"/rva":2666040,"/size":0,"/vaddr":6445116984,"@id":"??_C@_0BG@MFHABFBG@XerDumpNotifyComplete@"}
 {"/rva":2609544,"/size":0,"/vaddr":6445060488,"@id":"??_C@_0BG@NMCHNPCK@NtGdiCreateColorSpace@"}
 {"/rva":3129960,"/size":0,"/vaddr":6445580904,"@id":"??_C@_0BG@PCIOFLPN@WmiSetSingleInstanceW@"}
-{"/rva":3181768,"/size":0,"/vaddr":6445632712,"@id":"??_C@_0BH@HCFBDINM@GetHivePath?5?$CFu?5size?5?$CFu@"}
+{"/rva":3181720,"/size":0,"/vaddr":6445632664,"@id":"??_C@_0BH@HCFBDINM@GetHivePath?5?$CFu?5size?5?$CFu@"}
 {"/rva":3099632,"/size":0,"/vaddr":6445550576,"@id":"??_C@_0BH@JDBFAMIC@InternetAttemptConnect@"}
 {"/rva":3099552,"/size":0,"/vaddr":6445550496,"@id":"??_C@_0BH@KPFIIBHM@InternetAutodialHangup@"}
 {"/rva":2976216,"/size":0,"/vaddr":6445427160,"@id":"??_C@_0BH@MMGPLMNA@DocumentPropertiesWrap@"}
@@ -143,7 +143,7 @@
 {"/procedure_size":29,"/rva":1553616,"/size":29,"/vaddr":6444004560,"@id":"HttpOpenRequestW"}
 {"/procedure_size":4,"/rva":613792,"/size":4,"/vaddr":6443064736,"@id":"IECompatLogFileDownload"}
 {"/procedure_size":29,"/rva":1399952,"/size":29,"/vaddr":6443850896,"@id":"I_CryptUninstallAsn1Module"}
-{"/rva":3323196,"/size":0,"/vaddr":6445774140,"@id":"InitializeConditionVariable"}
+{"/rva":3323228,"/size":0,"/vaddr":6445774172,"@id":"InitializeConditionVariable"}
 {"/rva":763464,"/size":84,"/vaddr":6443214408,"@id":"IsAppxValidatePackagesPresent"}
 {"/procedure_size":7,"/rva":629984,"/size":7,"/vaddr":6443080928,"@id":"JetDefragment3A"}
 {"/procedure_size":7,"/rva":630432,"/size":7,"/vaddr":6443081376,"@id":"JetUpdate"}
@@ -159,7 +159,7 @@
 {"/rva":682944,"/size":0,"/vaddr":6443133888,"@id":"PhysicalRectFromRelativeRectWithScales"}
 {"/procedure_size":7,"/rva":685776,"/size":7,"/vaddr":6443136720,"@id":"PreRegisterPackageImplementation"}
 {"/procedure_size":29,"/rva":1495280,"/size":29,"/vaddr":6443946224,"@id":"QOSSetFlow"}
-{"/rva":3332133,"/size":0,"/vaddr":6445783077,"@id":"QueryDepthSList"}
+{"/rva":3332165,"/size":0,"/vaddr":6445783109,"@id":"QueryDepthSList"}
 {"/rva":1400944,"/size":0,"/vaddr":6443851888,"@id":"RIL_GetPSMediaConfiguration"}
 {"/procedure_size":29,"/rva":1421792,"/size":29,"/vaddr":6443872736,"@id":"RangeMapWrite"}
 {"/procedure_size":7,"/rva":809888,"/size":7,"/vaddr":6443260832,"@id":"RecursiveCopy"}
@@ -182,7 +182,7 @@
 {"/rva":1153712,"/size":224,"/vaddr":6443604656,"@id":"UnregisterStateChangeNotification"}
 {"/procedure_size":7,"/rva":707552,"/size":7,"/vaddr":6443158496,"@id":"WFDQueryPropertyInt"}
 {"/procedure_size":5,"/rva":711504,"/size":5,"/vaddr":6443162448,"@id":"WSCUnInstallNameSpace"}
-{"/rva":3271048,"/size":0,"/vaddr":6445721992,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_datetime_l1_1_0_dll"}
+{"/rva":3271072,"/size":0,"/vaddr":6445722016,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_datetime_l1_1_0_dll"}
 {"/rva":3490176,"/size":0,"/vaddr":6445941120,"@id":"__imp_BaseRegGetVersion"}
 {"/rva":2409208,"/size":0,"/vaddr":6444860152,"@id":"__imp_NtSetContextThread"}
 {"/rva":2408768,"/size":0,"/vaddr":6444859712,"@id":"__imp_NtSetTimerEx"}

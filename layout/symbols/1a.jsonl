@@ -91,7 +91,7 @@
 {"/rva":1399184,"/size":0,"/vaddr":6443850128,"@id":"?CDPGetUserActivitySettings@@YAJPEAPEAPEAX@Z"}
 {"/rva":622768,"/size":0,"/vaddr":6443073712,"@id":"?NrpStartRpcServer@@YAJE@Z"}
 {"/rva":1519120,"/size":16,"/vaddr":6443970064,"@id":"?TpmProvision@@YAJEEPEAI@Z"}
-{"/rva":3160756,"/size":0,"/vaddr":6445611700,"@id":"?_tlgEvent@?3???$ReportTestResult@$01$0CAAAAAAAAAAD@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?3???$ReportTestResult@$01$0CAAAAAAAAAAD@@123@SAX0@Z@B"}
+{"/rva":3160999,"/size":0,"/vaddr":6445611943,"@id":"?_tlgEvent@?3???$ReportTestResult@$01$0CAAAAAAAAAAD@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z@4U<unnamed-type-_tlgEvent>@?3???$ReportTestResult@$01$0CAAAAAAAAAAD@@123@SAX0@Z@B"}
 {"/rva":14676,"/size":0,"/vaddr":6442465620,"@id":"?erase@?$_Tree@V?$_Tmap_traits@U_GUID@@UStoredTestData@details@tip@@UCompareGUID@34@U?$allocator@U?$pair@$$CBU_GUID@@UStoredTestData@details@tip@@@std@@@details_abi@4@$0A@@std@@@std@@QEAA_KAEBU_GUID@@@Z"}
 {"/procedure_size":157,"/rva":95800,"/size":157,"/vaddr":6442546744,"@id":"ARI::ProcessPackageGraphEntry::AllocateAndCopyPackageId"}
 {"/procedure_size":29,"/rva":1558192,"/size":29,"/vaddr":6444009136,"@id":"AddJobW"}
@@ -173,8 +173,8 @@
 {"/procedure_size":7,"/rva":1548400,"/size":7,"/vaddr":6443999344,"@id":"WinBioEnumBiometricUnits"}
 {"/procedure_size":7,"/rva":710576,"/size":7,"/vaddr":6443161520,"@id":"WmiNotificationRegistrationA"}
 {"/rva":597940,"/size":172,"/vaddr":6443048884,"@id":"_StrCmpNA"}
-{"/rva":3272296,"/size":0,"/vaddr":6445723240,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_3_dll"}
-{"/rva":3271304,"/size":0,"/vaddr":6445722248,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell32_shellcom_l1_1_0_dll"}
+{"/rva":3272320,"/size":0,"/vaddr":6445723264,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_appexecutionalias_l1_1_3_dll"}
+{"/rva":3271328,"/size":0,"/vaddr":6445722272,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell32_shellcom_l1_1_0_dll"}
 {"/rva":2405160,"/size":0,"/vaddr":6444856104,"@id":"__imp_NtCreateKey"}
 {"/rva":755530,"/size":18,"/vaddr":6443206474,"@id":"__imp_load_AreThereVisibleLogoffScriptsInternalWorker"}
 {"/rva":755740,"/size":0,"/vaddr":6443206684,"@id":"__tailMerge_ext_ms_win_ntdsapi_activedirectoryclient_l1_1_0_dll"}

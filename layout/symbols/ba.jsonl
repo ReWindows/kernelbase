@@ -57,7 +57,7 @@
 {"/rva":3065608,"/size":0,"/vaddr":6445516552,"@id":"??_C@_0BK@MCKCJCIG@ChangeWindowMessageFilter@"}
 {"/rva":2605024,"/size":0,"/vaddr":6445055968,"@id":"??_C@_0BK@MNPOELBP@EngGetPrinterDataFileName@"}
 {"/rva":2806712,"/size":0,"/vaddr":6445257656,"@id":"??_C@_0BL@DDILONJJ@CDFindCommonCSystemWithKey@"}
-{"/rva":3183032,"/size":0,"/vaddr":6445633976,"@id":"??_C@_0BL@DFEMIENL@RtlStringCchCatW?5publisher@"}
+{"/rva":3183072,"/size":0,"/vaddr":6445634016,"@id":"??_C@_0BL@DFEMIENL@RtlStringCchCatW?5publisher@"}
 {"/rva":2770952,"/size":0,"/vaddr":6445221896,"@id":"??_C@_0BL@MIJALJFF@CommitTakeOwnershipSession@"}
 {"/rva":2611920,"/size":0,"/vaddr":6445062864,"@id":"??_C@_0BM@LIJAAOGA@NtGdiGetBitmapDpiScaleValue@"}
 {"/rva":2600304,"/size":0,"/vaddr":6445051248,"@id":"??_C@_0BN@FOEEAHMH@NtGdiRemoveFontMemResourceEx@"}
@@ -340,4 +340,4 @@
 {"/procedure_size":7,"/rva":1472304,"/size":7,"/vaddr":6443923248,"@id":"mmdDevGetRelatedInterfaceId"}
 {"/rva":706480,"/size":16,"/vaddr":6443157424,"@id":"sqlite3_value_dup"}
 {"/procedure_size":221,"/rva":24520,"/size":221,"/vaddr":6442475464,"@id":"std::map<unsigned int,tip::details::TestCase<tip::details::StoredTestData>,std::less<unsigned int>,tip::details_abi::allocator<std::pair<unsigned int const ,tip::details::TestCase<tip::details::StoredTestData> > > >::_Try_emplace<unsigned int const &>"}
-{"/rva":3281576,"/size":0,"/vaddr":6445732520,"@id":"ext-ms-win-shell32-shellcom-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3281600,"/size":0,"/vaddr":6445732544,"@id":"ext-ms-win-shell32-shellcom-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -79,7 +79,7 @@
 {"/rva":2756656,"/size":0,"/vaddr":6445207600,"@id":"??_C@_0CO@LDDIDBIM@api?9ms?9win?9core?9winrt?9errorpriv@"}
 {"/rva":2754408,"/size":0,"/vaddr":6445205352,"@id":"??_C@_0CP@GMBBDOPC@api?9ms?9win?9gaming?9expandedresou@"}
 {"/rva":2713112,"/size":0,"/vaddr":6445164056,"@id":"??_C@_0DC@FNECBOEC@ext?9ms?9win?9session?9candidateacc@"}
-{"/rva":3202352,"/size":0,"/vaddr":6445653296,"@id":"??_C@_0EA@BBOJNMFD@WER?1Heap?3?$CFu?3?5ERROR?5Exception?5wh@"}
+{"/rva":3202608,"/size":0,"/vaddr":6445653552,"@id":"??_C@_0EA@BBOJNMFD@WER?1Heap?3?$CFu?3?5ERROR?5Exception?5wh@"}
 {"/rva":2592592,"/size":0,"/vaddr":6445043536,"@id":"??_C@_0EH@MPDCLKKN@PolicyManager_GetSecurityPolicy@"}
 {"/rva":3029760,"/size":0,"/vaddr":6445480704,"@id":"??_C@_0L@DNAKKCMO@PathIsURLW@"}
 {"/rva":3105664,"/size":0,"/vaddr":6445556608,"@id":"??_C@_0L@JHBKLIBG@SCardAudit@"}
@@ -132,7 +132,7 @@
 {"/procedure_size":7,"/rva":636464,"/size":7,"/vaddr":6443087408,"@id":"IcfGetOperationalMode"}
 {"/procedure_size":29,"/rva":1468608,"/size":29,"/vaddr":6443919552,"@id":"ImmGetDefaultIMEWnd"}
 {"/procedure_size":7,"/rva":633152,"/size":7,"/vaddr":6443084096,"@id":"Int_FwValidateComplianceAndReduceAuthSetToVersion"}
-{"/rva":3323933,"/size":0,"/vaddr":6445774877,"@id":"InterlockedPushListSListEx"}
+{"/rva":3323965,"/size":0,"/vaddr":6445774909,"@id":"InterlockedPushListSListEx"}
 {"/procedure_size":29,"/rva":1554320,"/size":29,"/vaddr":6444005264,"@id":"InternetCanonicalizeUrlW"}
 {"/procedure_size":29,"/rva":1381392,"/size":29,"/vaddr":6443832336,"@id":"InternetCloseHandle"}
 {"/rva":755248,"/size":0,"/vaddr":6443206192,"@id":"IsAreThereVisibleLogoffScriptsInternalWorkerPresent"}
@@ -153,7 +153,7 @@
 {"/procedure_size":7,"/rva":1486912,"/size":7,"/vaddr":6443937856,"@id":"PolicyManager_GetDeviceLockPolicy_AlphanumericDevicePasswordRequired"}
 {"/procedure_size":7,"/rva":610352,"/size":7,"/vaddr":6443061296,"@id":"PowerInternalSetActiveScheme"}
 {"/procedure_size":7,"/rva":1492592,"/size":7,"/vaddr":6443943536,"@id":"PropVariantToVariant"}
-{"/rva":3332561,"/size":0,"/vaddr":6445783505,"@id":"QueryPerformanceFrequency"}
+{"/rva":3332593,"/size":0,"/vaddr":6445783537,"@id":"QueryPerformanceFrequency"}
 {"/rva":398752,"/size":640,"/vaddr":6442849696,"@id":"RegSetKeySecurity"}
 {"/rva":1041424,"/size":208,"/vaddr":6443492368,"@id":"RemoveDirectoryFromAppW"}
 {"/procedure_size":7,"/rva":1486016,"/size":7,"/vaddr":6443936960,"@id":"RetrievePdmPrinterConfigData"}
@@ -321,4 +321,4 @@
 {"/rva":607200,"/size":0,"/vaddr":6443058144,"@id":"udatpg_close"}
 {"/procedure_size":105,"/rva":1246288,"/size":105,"/vaddr":6443697232,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_f159b0ff1914f7fe7538c3722644a39c> >::NotifyFailure"}
 {"/procedure_size":15,"/rva":692544,"/size":15,"/vaddr":6443143488,"@id":"wsprintfA"}
-{"/rva":3273584,"/size":0,"/vaddr":6445724528,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3273608,"/size":0,"/vaddr":6445724552,"@id":"ext-ms-win-kernel32-errorhandling-l1-1-0_NULL_THUNK_DATA_DLN"}

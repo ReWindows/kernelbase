@@ -193,7 +193,7 @@
 {"/procedure_size":29,"/rva":1565824,"/size":29,"/vaddr":6444016768,"@id":"WintrustGetDefaultForUsage"}
 {"/procedure_size":7,"/rva":708640,"/size":7,"/vaddr":6443159584,"@id":"WlanInternalGetNetworkBssListWithFTMData"}
 {"/procedure_size":7,"/rva":698304,"/size":7,"/vaddr":6443149248,"@id":"WsGetReaderProperty"}
-{"/rva":3271144,"/size":0,"/vaddr":6445722088,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_sidebyside_l1_1_0_dll"}
+{"/rva":3271168,"/size":0,"/vaddr":6445722112,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_sidebyside_l1_1_0_dll"}
 {"/rva":3378632,"/size":0,"/vaddr":6445829576,"@id":"__hmod__ext_ms_win_appmodel_appexecutionalias_l1_1_1_dll"}
 {"/rva":2408576,"/size":0,"/vaddr":6444859520,"@id":"__imp_NtCreateNamedPipeFile"}
 {"/rva":2408752,"/size":0,"/vaddr":6444859696,"@id":"__imp_NtCreateTimer"}

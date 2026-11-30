@@ -83,7 +83,7 @@
 {"/rva":2642192,"/size":0,"/vaddr":6445093136,"@id":"??_C@_0DJ@LGHPJPAC@RegisterVisualReferenceIdWithCo@"}
 {"/rva":2517176,"/size":0,"/vaddr":6444968120,"@id":"??_C@_0M@DEOPCMEJ@LocalUnlock@"}
 {"/rva":3084192,"/size":0,"/vaddr":6445535136,"@id":"??_C@_0M@JDNHKGIP@WsReadChars@"}
-{"/rva":3181968,"/size":0,"/vaddr":6445632912,"@id":"??_C@_0M@OJMGHOPA@LoadHive?5?$CFu@"}
+{"/rva":3181992,"/size":0,"/vaddr":6445632936,"@id":"??_C@_0M@OJMGHOPA@LoadHive?5?$CFu@"}
 {"/rva":2899200,"/size":0,"/vaddr":6445350144,"@id":"??_C@_0N@DMMMGKND@EnableRouter@"}
 {"/rva":2936080,"/size":0,"/vaddr":6445387024,"@id":"??_C@_0N@EPNLBOFI@RatingEnable@"}
 {"/rva":3059864,"/size":0,"/vaddr":6445510808,"@id":"??_C@_0N@ILMNBIMG@IsCharAlphaA@"}
@@ -119,7 +119,7 @@
 {"/procedure_size":29,"/rva":810080,"/size":29,"/vaddr":6443261024,"@id":"DrainThreadCoreMessagingCompletions"}
 {"/rva":809888,"/size":0,"/vaddr":6443260832,"@id":"EfsReprotectFile"}
 {"/procedure_size":7,"/rva":685776,"/size":7,"/vaddr":6443136720,"@id":"EnterprisePolicyManagerStore_DeleteVirtuallyDeletedHive"}
-{"/rva":3310638,"/size":0,"/vaddr":6445761582,"@id":"EventActivityIdControl#1"}
+{"/rva":3310670,"/size":0,"/vaddr":6445761614,"@id":"EventActivityIdControl#1"}
 {"/procedure_size":29,"/rva":1542224,"/size":29,"/vaddr":6443993168,"@id":"ExpandEnvironmentStringsForUserA"}
 {"/procedure_size":7,"/rva":1485984,"/size":7,"/vaddr":6443936928,"@id":"FindSavedPdmScannerById"}
 {"/procedure_size":16,"/rva":1463232,"/size":16,"/vaddr":6443914176,"@id":"GdipCreatePen1"}

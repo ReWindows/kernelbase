@@ -69,7 +69,7 @@
 {"/rva":2937648,"/size":0,"/vaddr":6445388592,"@id":"??_C@_0CD@PDPFDCDF@SslIncrementProviderReferenceCo@"}
 {"/rva":2896640,"/size":0,"/vaddr":6445347584,"@id":"??_C@_0CE@IHNKDGPC@InternalDeleteUnicastIpAddressE@"}
 {"/rva":2814256,"/size":0,"/vaddr":6445265200,"@id":"??_C@_0CF@CLGCJOGF@DafStartListenForInboundAssocia@"}
-{"/rva":3198640,"/size":0,"/vaddr":6445649584,"@id":"??_C@_0CF@ILCOPMBJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
+{"/rva":3198472,"/size":0,"/vaddr":6445649416,"@id":"??_C@_0CF@ILCOPMBJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
 {"/rva":3049648,"/size":0,"/vaddr":6445500592,"@id":"??_C@_0CF@NHCAEEOA@Pdcv2ActivationClientRenewActiv@"}
 {"/rva":2708696,"/size":0,"/vaddr":6445159640,"@id":"??_C@_0CH@GJOKKLPD@ext?9ms?9win?9wevtapi?9eventlog?9l1?9@"}
 {"/rva":2713984,"/size":0,"/vaddr":6445164928,"@id":"??_C@_0CI@LMCFKAKP@ext?9ms?9win?9security?9vaultcli?9l1@"}
@@ -310,4 +310,4 @@
 {"/procedure_size":30,"/rva":1568720,"/size":30,"/vaddr":6444019664,"@id":"recv"}
 {"/procedure_size":38,"/rva":24828,"/size":38,"/vaddr":6442475772,"@id":"std::_Tree_temp_node<tip::details_abi::allocator<std::_Tree_node<std::pair<unsigned int const ,tip::details::TestCase<tip::details::StoredTestData> >,void *> > >::~_Tree_temp_node<tip::details_abi::allocator<std::_Tree_node<std::pair<unsigned int const ,tip::details::TestCase<tip::details::StoredTestData> >,void *> > >"}
 {"/rva":637408,"/size":16,"/vaddr":6443088352,"@id":"u_hasBinaryProperty"}
-{"/rva":3282456,"/size":0,"/vaddr":6445733400,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3282480,"/size":0,"/vaddr":6445733424,"@id":"ext-ms-win-advapi32-npusername-l1-1-0_NULL_THUNK_DATA_DLB"}

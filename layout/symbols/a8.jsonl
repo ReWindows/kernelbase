@@ -199,7 +199,7 @@
 {"/procedure_size":7,"/rva":696336,"/size":7,"/vaddr":6443147280,"@id":"WebSetProtocolOption"}
 {"/procedure_size":4,"/rva":633712,"/size":4,"/vaddr":6443084656,"@id":"WfpRIOCreateCompletionQueue"}
 {"/procedure_size":7,"/rva":1566432,"/size":7,"/vaddr":6444017376,"@id":"WofWimAddEntry"}
-{"/rva":3271688,"/size":0,"/vaddr":6445722632,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_appmodel_deployment_internal_l1_1_0_dll"}
+{"/rva":3271712,"/size":0,"/vaddr":6445722656,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_appmodel_deployment_internal_l1_1_0_dll"}
 {"/rva":2405512,"/size":0,"/vaddr":6444856456,"@id":"__imp_NtDeleteValueKey"}
 {"/rva":2409568,"/size":0,"/vaddr":6444860512,"@id":"__imp_NtRaiseHardError"}
 {"/rva":2405600,"/size":0,"/vaddr":6444856544,"@id":"__imp_RtlLCIDToCultureName"}

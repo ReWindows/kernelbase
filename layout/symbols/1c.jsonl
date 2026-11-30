@@ -294,4 +294,4 @@
 {"/rva":704816,"/size":16,"/vaddr":6443155760,"@id":"sqlite3_create_filename"}
 {"/rva":704576,"/size":0,"/vaddr":6443155520,"@id":"sqlite3_db_release_memory"}
 {"/rva":3490800,"/size":0,"/vaddr":6445941744,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":3281280,"/size":0,"/vaddr":6445732224,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3281304,"/size":0,"/vaddr":6445732248,"@id":"ext-ms-win-gpapi-grouppolicy-l1-1-0_NULL_THUNK_DATA_DLB"}

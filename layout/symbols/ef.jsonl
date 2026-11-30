@@ -64,7 +64,7 @@
 {"/rva":2560768,"/size":0,"/vaddr":6445011712,"@id":"??_C@_0CE@DANKKCGL@SRCacheContext_GetField_MultiSt@"}
 {"/rva":2574784,"/size":0,"/vaddr":6445025728,"@id":"??_C@_0CE@MHDAJGNK@WinBioNgcGetAuthorizationWithTi@"}
 {"/rva":2647664,"/size":0,"/vaddr":6445098608,"@id":"??_C@_0CF@BJLFMHMM@LsapAdtLoadProcessCreationParam@"}
-{"/rva":3198912,"/size":0,"/vaddr":6445649856,"@id":"??_C@_0CF@FOGAACPA@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
+{"/rva":3199120,"/size":0,"/vaddr":6445650064,"@id":"??_C@_0CF@FOGAACPA@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
 {"/rva":2647768,"/size":0,"/vaddr":6445098712,"@id":"??_C@_0CF@HPECIBLH@LsapAdtLogAuditFailureEventWith@"}
 {"/rva":2784176,"/size":0,"/vaddr":6445235120,"@id":"??_C@_0CH@NFEMOAJF@CDPGetActivityStoreForStoreInfo@"}
 {"/rva":2753512,"/size":0,"/vaddr":6445204456,"@id":"??_C@_0CI@OLIGHDBK@api?9ms?9win?9ngc?9serialization?9l1@"}
@@ -75,7 +75,7 @@
 {"/rva":2677688,"/size":0,"/vaddr":6445128632,"@id":"??_C@_0CP@KKCHMNBJ@onecore?2base?2appmodel?2common?2st@"}
 {"/rva":2740488,"/size":0,"/vaddr":6445191432,"@id":"??_C@_0DA@ELONDEG@ext?9ms?9win?9appmodel?9appcontaine@"}
 {"/rva":2717016,"/size":0,"/vaddr":6445167960,"@id":"??_C@_0DB@NDPALGNA@ext?9ms?9win?9rtcore?9ntuser?9messag@"}
-{"/rva":3198856,"/size":0,"/vaddr":6445649800,"@id":"??_C@_0DD@KKNFMBJB@WER?1CrashAPI?3?$CFu?3?5ERROR?5Unable?5t@"}
+{"/rva":3198648,"/size":0,"/vaddr":6445649592,"@id":"??_C@_0DD@KKNFMBJB@WER?1CrashAPI?3?$CFu?3?5ERROR?5Unable?5t@"}
 {"/rva":2603488,"/size":0,"/vaddr":6445054432,"@id":"??_C@_0L@BKJDDCEG@UspFreeMem@"}
 {"/rva":2998984,"/size":0,"/vaddr":6445449928,"@id":"??_C@_0L@PMENMJEC@NetUserAdd@"}
 {"/rva":2540992,"/size":0,"/vaddr":6444991936,"@id":"??_C@_0M@DBKMBBPJ@mmioRenameA@"}
@@ -178,7 +178,7 @@
 {"/procedure_size":7,"/rva":697344,"/size":7,"/vaddr":6443148288,"@id":"WsCreateChannelForListener"}
 {"/procedure_size":7,"/rva":698320,"/size":7,"/vaddr":6443149264,"@id":"WsGetSecurityContextProperty"}
 {"/rva":1427424,"/size":16,"/vaddr":6443878368,"@id":"_DismGetUsedSpace"}
-{"/rva":3271176,"/size":0,"/vaddr":6445722120,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_mrmcorer_resmanager_l1_1_0_dll"}
+{"/rva":3271200,"/size":0,"/vaddr":6445722144,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_mrmcorer_resmanager_l1_1_0_dll"}
 {"/procedure_size":34,"/rva":822740,"/size":34,"/vaddr":6443273684,"@id":"__dllonexit3$fin$0"}
 {"/rva":2410320,"/size":0,"/vaddr":6444861264,"@id":"__guard_xfg_dispatch_icall_fptr"}
 {"/rva":2404888,"/size":0,"/vaddr":6444855832,"@id":"__imp_NtCopyFileChunk"}

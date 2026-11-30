@@ -57,8 +57,8 @@
 {"/rva":2508080,"/size":0,"/vaddr":6444959024,"@id":"??_C@_0BM@MEDMHFIH@CmsGetContainerFriendlyName@"}
 {"/rva":2802152,"/size":0,"/vaddr":6445253096,"@id":"??_C@_0BM@NMKPCKJI@CryptSIPRetrieveSubjectGuid@"}
 {"/rva":3092808,"/size":0,"/vaddr":6445543752,"@id":"??_C@_0BM@OILCLAEA@VpnClientPluginManifestFind@"}
-{"/rva":3199256,"/size":0,"/vaddr":6445650200,"@id":"??_C@_0BM@PBPNPNOH@WER?1CrashAPI?3?$CFu?3?5ERROR?5OOM?6@"}
-{"/rva":3182416,"/size":0,"/vaddr":6445633360,"@id":"??_C@_0BM@PNFGPEJF@RtlCreateSecurityDescriptor@"}
+{"/rva":3199400,"/size":0,"/vaddr":6445650344,"@id":"??_C@_0BM@PBPNPNOH@WER?1CrashAPI?3?$CFu?3?5ERROR?5OOM?6@"}
+{"/rva":3182432,"/size":0,"/vaddr":6445633376,"@id":"??_C@_0BM@PNFGPEJF@RtlCreateSecurityDescriptor@"}
 {"/rva":2987752,"/size":0,"/vaddr":6445438696,"@id":"??_C@_0BN@EAKMPGFD@RegIsSrcAcceptingConnections@"}
 {"/rva":2906784,"/size":0,"/vaddr":6445357728,"@id":"??_C@_0BN@KILPIHFI@LsaIGetSupplementalTokenInfo@"}
 {"/rva":2836096,"/size":0,"/vaddr":6445287040,"@id":"??_C@_0BN@MPFAPIDP@DriverPackageGetVersionInfoW@"}
@@ -93,7 +93,7 @@
 {"/rva":3125336,"/size":0,"/vaddr":6445576280,"@id":"??_C@_0M@PPKJCLCK@WlanConnect@"}
 {"/rva":2549832,"/size":0,"/vaddr":6445000776,"@id":"??_C@_0N@KCDFNLAJ@I_ScRpcBindW@"}
 {"/rva":3061960,"/size":0,"/vaddr":6445512904,"@id":"??_C@_0O@BKDFNDHE@GetMessagePos@"}
-{"/rva":3182448,"/size":0,"/vaddr":6445633392,"@id":"??_C@_0O@DDIJMJAD@RtlAddAce?5?$CFlu@"}
+{"/rva":3182416,"/size":0,"/vaddr":6445633360,"@id":"??_C@_0O@DDIJMJAD@RtlAddAce?5?$CFlu@"}
 {"/rva":2949840,"/size":0,"/vaddr":6445400784,"@id":"??_C@_0O@GPFMNGCB@DsReplicaDelW@"}
 {"/rva":3141928,"/size":0,"/vaddr":6445592872,"@id":"??_C@_0P@GCGDFHKB@LsaOpenAccount@"}
 {"/rva":2833600,"/size":0,"/vaddr":6445284544,"@id":"??_C@_0P@OKNNFHO@Dot3SetProfile@"}

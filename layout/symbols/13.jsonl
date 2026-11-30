@@ -91,7 +91,7 @@
 {"/rva":631984,"/size":0,"/vaddr":6443082928,"@id":"?feclient_EfsClientDecryptFile@@YAKPEBGK@Z"}
 {"/procedure_size":50,"/rva":18392,"/size":50,"/vaddr":6442469336,"@id":"ARI::GetExternalLocation"}
 {"/rva":495108,"/size":76,"/vaddr":6442946052,"@id":"AllocatePredefinedHandleUnit"}
-{"/rva":3379484,"/size":0,"/vaddr":6445830428,"@id":"BasepTimerQueueDoneFlag"}
+{"/rva":3379476,"/size":0,"/vaddr":6445830420,"@id":"BasepTimerQueueDoneFlag"}
 {"/rva":3387040,"/size":0,"/vaddr":6445837984,"@id":"BasepUEFLock"}
 {"/procedure_size":7,"/rva":1401104,"/size":7,"/vaddr":6443852048,"@id":"CAEnumCertTypesForCAEx"}
 {"/procedure_size":7,"/rva":614432,"/size":7,"/vaddr":6443065376,"@id":"CM_Enable_DevNode_Ex"}
@@ -169,7 +169,7 @@
 {"/procedure_size":32,"/rva":816784,"/size":32,"/vaddr":6443267728,"@id":"WriteFile$filt$0"}
 {"/procedure_size":7,"/rva":708080,"/size":7,"/vaddr":6443159024,"@id":"WwanDeleteProfile"}
 {"/rva":233024,"/size":456,"/vaddr":6442683968,"@id":"_GetMUIStringFromCache"}
-{"/rva":3272392,"/size":0,"/vaddr":6445723336,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":3272416,"/size":0,"/vaddr":6445723360,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":2405408,"/size":0,"/vaddr":6444856352,"@id":"__imp_NtSubmitIoRing"}
 {"/rva":3490032,"/size":0,"/vaddr":6445940976,"@id":"__imp_SRUpdatePackageStatusForUserSid"}
 {"/rva":2406624,"/size":0,"/vaddr":6444857568,"@id":"__imp__strlwr"}

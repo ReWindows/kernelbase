@@ -74,7 +74,7 @@
 {"/rva":2727968,"/size":0,"/vaddr":6445178912,"@id":"??_C@_0CO@IFFDOHCP@ext?9ms?9win?9kernel32?9updateresou@"}
 {"/rva":2626160,"/size":0,"/vaddr":6445077104,"@id":"??_C@_0DA@MDGMBCGL@MsaUser_OverrideTicketRequestFo@"}
 {"/rva":3187680,"/size":0,"/vaddr":6445638624,"@id":"??_C@_0EI@KHELKIKG@onecore?2Base?2AppModel?2Runtime?2S@"}
-{"/rva":3201040,"/size":0,"/vaddr":6445651984,"@id":"??_C@_0FC@NIAIPMKI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Stringcc@"}
+{"/rva":3200800,"/size":0,"/vaddr":6445651744,"@id":"??_C@_0FC@NIAIPMKI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Stringcc@"}
 {"/rva":2998944,"/size":0,"/vaddr":6445449888,"@id":"??_C@_0L@CIINJEP@NetUserDel@"}
 {"/rva":3144736,"/size":0,"/vaddr":6445595680,"@id":"??_C@_0L@DKJFKO@CredWriteW@"}
 {"/rva":2875832,"/size":0,"/vaddr":6445326776,"@id":"??_C@_0L@HEPIFIHM@SetRectRgn@"}
@@ -174,7 +174,7 @@
 {"/rva":1351168,"/size":64,"/vaddr":6443802112,"@id":"Wow64GetThreadContext"}
 {"/procedure_size":7,"/rva":698000,"/size":7,"/vaddr":6443148944,"@id":"WsGetErrorString"}
 {"/rva":1426976,"/size":0,"/vaddr":6443877920,"@id":"_DismSetProductKey"}
-{"/rva":3271112,"/size":0,"/vaddr":6445722056,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_quirks_l1_1_1_dll"}
+{"/rva":3271136,"/size":0,"/vaddr":6445722080,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_quirks_l1_1_1_dll"}
 {"/rva":2407368,"/size":0,"/vaddr":6444858312,"@id":"__imp_NtDuplicateToken"}
 {"/rva":2410216,"/size":0,"/vaddr":6444861160,"@id":"__imp_NtSetInformationKey"}
 {"/rva":2409032,"/size":0,"/vaddr":6444859976,"@id":"__imp_NtSetSystemTime"}

@@ -7,7 +7,7 @@
 {"/rva":2965664,"/size":0,"/vaddr":6445416608,"@id":"??_C@_0BA@FPHKFPAH@PeerGroupDelete@"}
 {"/rva":2931976,"/size":0,"/vaddr":6445382920,"@id":"??_C@_0BA@IFGJPBOE@TF_UninitSystem@"}
 {"/rva":2882256,"/size":0,"/vaddr":6445333200,"@id":"??_C@_0BB@ECGDJLGL@GdipGetFontStyle@"}
-{"/rva":3203728,"/size":0,"/vaddr":6445654672,"@id":"??_C@_0BB@KEJJOLCH@DBWIN_DATA_READY@"}
+{"/rva":3203784,"/size":0,"/vaddr":6445654728,"@id":"??_C@_0BB@KEJJOLCH@DBWIN_DATA_READY@"}
 {"/rva":2604048,"/size":0,"/vaddr":6445054992,"@id":"??_C@_0BB@KFBCPFEM@CopyEnhMetaFileA@"}
 {"/rva":2670536,"/size":0,"/vaddr":6445121480,"@id":"??_C@_0BD@DPNCJLI@XblaHasTrustedTime@"}
 {"/rva":2818328,"/size":0,"/vaddr":6445269272,"@id":"??_C@_0BD@FJNCFFIG@DfsrStartDemotionW@"}
@@ -51,7 +51,7 @@
 {"/rva":2951536,"/size":0,"/vaddr":6445402480,"@id":"??_C@_0BN@OPHICOBN@NtdsSetReplicaMachineAccount@"}
 {"/rva":3184232,"/size":0,"/vaddr":6445635176,"@id":"??_C@_0BP@CNDFMIII@FixStructuredRoamingTimestamps@"}
 {"/rva":2550472,"/size":0,"/vaddr":6445001416,"@id":"??_C@_0CA@DFKBCAHI@SHTaskPoolSetThreadReuseAllowed@"}
-{"/rva":3182552,"/size":0,"/vaddr":6445633496,"@id":"??_C@_0CA@ODCJBCPM@RtlSetControlSecurityDescriptor@"}
+{"/rva":3182528,"/size":0,"/vaddr":6445633472,"@id":"??_C@_0CA@ODCJBCPM@RtlSetControlSecurityDescriptor@"}
 {"/rva":2724584,"/size":0,"/vaddr":6445175528,"@id":"??_C@_0CB@CAKONDHF@ext?9ms?9win?9ntuser?9gui?9l1?92?90?4dl@"}
 {"/rva":2585040,"/size":0,"/vaddr":6445035984,"@id":"??_C@_0CC@EIGGOCGK@CpmcGetContainerPolicyInfoForUs@"}
 {"/rva":3038048,"/size":0,"/vaddr":6445488992,"@id":"??_C@_0CC@KLBAODA@SebCreateKnownFoldersChangedEve@"}
@@ -63,8 +63,8 @@
 {"/rva":2981168,"/size":0,"/vaddr":6445432112,"@id":"??_C@_0CG@IFBINNIE@PSCreateDelayedMultiplexPropert@"}
 {"/rva":2523208,"/size":0,"/vaddr":6444974152,"@id":"??_C@_0CG@KONGGGPL@PsmRegisterAppStateChangeNotifi@"}
 {"/rva":2724296,"/size":0,"/vaddr":6445175240,"@id":"??_C@_0CG@LHADLJNB@ext?9ms?9win?9ntuser?9keyboard?9l1?93@"}
-{"/rva":3182952,"/size":0,"/vaddr":6445633896,"@id":"??_C@_0CJ@LNPOFCCC@GetSystemMetadataPathForPackage@"}
-{"/rva":3198528,"/size":0,"/vaddr":6445649472,"@id":"??_C@_0DC@HKMADDFG@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpAcqu@"}
+{"/rva":3182968,"/size":0,"/vaddr":6445633912,"@id":"??_C@_0CJ@LNPOFCCC@GetSystemMetadataPathForPackage@"}
+{"/rva":3198704,"/size":0,"/vaddr":6445649648,"@id":"??_C@_0DC@HKMADDFG@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpAcqu@"}
 {"/rva":2701760,"/size":0,"/vaddr":6445152704,"@id":"??_C@_0L@HOMBKNEE@weretw?4dll@"}
 {"/rva":3008592,"/size":0,"/vaddr":6445459536,"@id":"??_C@_0N@FOBIKHAJ@SamIFreeVoid@"}
 {"/rva":2745912,"/size":0,"/vaddr":6445196856,"@id":"??_C@_0N@KHKFNFCH@colorcnv?4dll@"}
@@ -77,7 +77,7 @@
 {"/rva":2792312,"/size":0,"/vaddr":6445243256,"@id":"??_C@_0P@NPCLMKGJ@JsCallFunction@"}
 {"/rva":3170440,"/size":0,"/vaddr":6445621384,"@id":"??_C@_15NNLIPGPP@?$AA?$CK?$AAF@"}
 {"/rva":3168640,"/size":0,"/vaddr":6445619584,"@id":"??_C@_15PLGAFEHM@?$AAp?$AAF@"}
-{"/rva":3204864,"/size":0,"/vaddr":6445655808,"@id":"??_C@_1BO@NLDNEEHD@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAG?$AAL?$AAO?$AAB?$AAA?$AAL?$AAR?$AAO?$AAO?$AAT@"}
+{"/rva":3204856,"/size":0,"/vaddr":6445655800,"@id":"??_C@_1BO@NLDNEEHD@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAG?$AAL?$AAO?$AAB?$AAA?$AAL?$AAR?$AAO?$AAO?$AAT@"}
 {"/rva":3192000,"/size":0,"/vaddr":6445642944,"@id":"??_C@_1CE@MMAEDKDD@?$AAa?$AAb?$AAc?$AA_?$AA1?$AA2?$AA3?$AA4?$AA5?$AA6?$AA7?$AA8?$AA9?$AA0?$AAa@"}
 {"/rva":3194784,"/size":0,"/vaddr":6445645728,"@id":"??_C@_1CO@COMKHFBH@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAU?$AAW?$AAP?$AAL?$AAa?$AAu?$AAn?$AAc@"}
 {"/rva":3188576,"/size":0,"/vaddr":6445639520,"@id":"??_C@_1DK@DJMIJCBA@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAR?$AAe?$AAl?$AAa?$AAt?$AAi?$AAv?$AAe@"}
@@ -110,7 +110,7 @@
 {"/rva":620592,"/size":0,"/vaddr":6443071536,"@id":"GetEnrollmentSID"}
 {"/rva":700880,"/size":16,"/vaddr":6443151824,"@id":"GetInstalledEULAPath"}
 {"/rva":344544,"/size":136,"/vaddr":6442795488,"@id":"GetLocHashNode"}
-{"/rva":3321822,"/size":0,"/vaddr":6445772766,"@id":"GetTraceLoggerHandle#1"}
+{"/rva":3321854,"/size":0,"/vaddr":6445772798,"@id":"GetTraceLoggerHandle#1"}
 {"/rva":537776,"/size":16,"/vaddr":6442988720,"@id":"GetUnicodeStringToEightBitStringRoutine"}
 {"/procedure_size":7,"/rva":671648,"/size":7,"/vaddr":6443122592,"@id":"HTTP2ProcessComplexTSend"}
 {"/procedure_size":7,"/rva":636656,"/size":7,"/vaddr":6443087600,"@id":"HttpCreateRequestQueueEx"}

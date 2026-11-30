@@ -92,7 +92,7 @@
 {"/rva":2500776,"/size":0,"/vaddr":6444951720,"@id":"??_C@_0P@KFPEPDPL@AppXFreeMemory@"}
 {"/rva":3171664,"/size":0,"/vaddr":6445622608,"@id":"??_C@_15IGLNACBO@?$AA?$EA?$AAK@"}
 {"/rva":2489504,"/size":0,"/vaddr":6444940448,"@id":"??_C@_1BE@BELCAPND@?$AAF?$AAu?$AAl?$AAl?$AAT?$AAr?$AAu?$AAs?$AAt@"}
-{"/rva":3182032,"/size":0,"/vaddr":6445632976,"@id":"??_C@_1CI@LIGNMDMK@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAG?$AAe?$AAt@"}
+{"/rva":3182008,"/size":0,"/vaddr":6445632952,"@id":"??_C@_1CI@LIGNMDMK@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAG?$AAe?$AAt@"}
 {"/rva":46880,"/size":0,"/vaddr":6442497824,"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z"}
 {"/rva":811312,"/size":0,"/vaddr":6443262256,"@id":"?CDPInitializeUserServicePhase2@@YAJXZ"}
 {"/rva":29588,"/size":0,"/vaddr":6442480532,"@id":"?CheckBuiltInAccountUser@@YAJAEA_N@Z"}
@@ -111,7 +111,7 @@
 {"/rva":1398864,"/size":16,"/vaddr":6443849808,"@id":"Cab_ExtractSelected"}
 {"/procedure_size":4,"/rva":617760,"/size":4,"/vaddr":6443068704,"@id":"CertFreeCertificateChain"}
 {"/procedure_size":4,"/rva":613440,"/size":4,"/vaddr":6443064384,"@id":"CloseCompressor"}
-{"/rva":3306126,"/size":0,"/vaddr":6445757070,"@id":"CloseThreadpoolCleanupGroupMembers"}
+{"/rva":3306158,"/size":0,"/vaddr":6445757102,"@id":"CloseThreadpoolCleanupGroupMembers"}
 {"/procedure_size":40,"/rva":1520832,"/size":40,"/vaddr":6443971776,"@id":"CoInternetCombineIUriEdge"}
 {"/procedure_size":67,"/rva":722500,"/size":67,"/vaddr":6443173444,"@id":"Common::RegistryKey::SetStringValue"}
 {"/rva":651888,"/size":16,"/vaddr":6443102832,"@id":"ConvertByteArrayToWideStr"}

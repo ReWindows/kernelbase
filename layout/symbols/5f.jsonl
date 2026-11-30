@@ -203,7 +203,7 @@
 {"/procedure_size":32,"/rva":1566352,"/size":32,"/vaddr":6444017296,"@id":"WmiSetSingleItemW"}
 {"/rva":1427168,"/size":0,"/vaddr":6443878112,"@id":"_DismGetEffectiveSystemUILanguage"}
 {"/rva":1426976,"/size":0,"/vaddr":6443877920,"@id":"_DismRemoveAppxPackageFamilyFromUninstallBlocklist"}
-{"/rva":3271944,"/size":0,"/vaddr":6445722888,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_npusername_l1_1_0_dll"}
+{"/rva":3271968,"/size":0,"/vaddr":6445722912,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_npusername_l1_1_0_dll"}
 {"/rva":2408104,"/size":0,"/vaddr":6444859048,"@id":"__imp_LdrQueryOptionalDelayLoadedAPI"}
 {"/rva":2408160,"/size":0,"/vaddr":6444859104,"@id":"__imp_LdrResFindResourceDirectory"}
 {"/rva":2405768,"/size":0,"/vaddr":6444856712,"@id":"__imp_RtlGetFileMUIPath"}

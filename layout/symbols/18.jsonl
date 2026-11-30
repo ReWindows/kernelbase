@@ -292,4 +292,4 @@
 {"/procedure_size":4,"/rva":710128,"/size":4,"/vaddr":6443161072,"@id":"ldap_get_values_lenW"}
 {"/rva":2037392,"/size":0,"/vaddr":6444488336,"@id":"sThousand"}
 {"/procedure_size":30,"/rva":1568864,"/size":30,"/vaddr":6444019808,"@id":"sendto"}
-{"/rva":3282600,"/size":0,"/vaddr":6445733544,"@id":"api-ms-win-core-psm-app-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3282624,"/size":0,"/vaddr":6445733568,"@id":"api-ms-win-core-psm-app-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -55,7 +55,7 @@
 {"/rva":2612632,"/size":0,"/vaddr":6445063576,"@id":"??_C@_0BL@CCOLJGPF@WGIGetCurrentInputLanguage@"}
 {"/rva":2613360,"/size":0,"/vaddr":6445064304,"@id":"??_C@_0BL@CLPMHCEA@FreeGPOListInternalWWorker@"}
 {"/rva":2586360,"/size":0,"/vaddr":6445037304,"@id":"??_C@_0BL@KCBADGOO@SkuGetProductKeyForEdition@"}
-{"/rva":3180312,"/size":0,"/vaddr":6445631256,"@id":"??_C@_0BL@MLLKLJBH@userSidString?4GetChars?5?$CFws@"}
+{"/rva":3180336,"/size":0,"/vaddr":6445631280,"@id":"??_C@_0BL@MLLKLJBH@userSidString?4GetChars?5?$CFws@"}
 {"/rva":3112576,"/size":0,"/vaddr":6445563520,"@id":"??_C@_0BL@NNLOOMDH@sqlite3_create_function_v2@"}
 {"/rva":2866216,"/size":0,"/vaddr":6445317160,"@id":"??_C@_0BM@JFDPJFBG@FwConstructRemoteMachineSPN@"}
 {"/rva":2514720,"/size":0,"/vaddr":6444965664,"@id":"??_C@_0BN@GNFEBAJF@InternalIsProcessInitialized@"}
@@ -84,7 +84,7 @@
 {"/rva":2741872,"/size":0,"/vaddr":6445192816,"@id":"??_C@_0CN@GELJMKKB@ext?9ms?9onecore?9spectrumsyncclie@"}
 {"/rva":2583728,"/size":0,"/vaddr":6445034672,"@id":"??_C@_0CN@LHKCGHFO@CoTryGetInterceptorForAppModelV@"}
 {"/rva":2715088,"/size":0,"/vaddr":6445166032,"@id":"??_C@_0CP@HBPDLPLE@ext?9ms?9win?9security?9credui?9inte@"}
-{"/rva":3200200,"/size":0,"/vaddr":6445651144,"@id":"??_C@_0DJ@BGPHJHOG@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryI@"}
+{"/rva":3199944,"/size":0,"/vaddr":6445650888,"@id":"??_C@_0DJ@BGPHJHOG@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryI@"}
 {"/rva":2834008,"/size":0,"/vaddr":6445284952,"@id":"??_C@_0L@BCCHAOLA@Dot3DoPlap@"}
 {"/rva":3039216,"/size":0,"/vaddr":6445490160,"@id":"??_C@_0L@CEODJBNN@lineAnswer@"}
 {"/rva":2746272,"/size":0,"/vaddr":6445197216,"@id":"??_C@_0L@IMBMLBAE@cabapi?4dll@"}
@@ -307,4 +307,4 @@
 {"/rva":637504,"/size":16,"/vaddr":6443088448,"@id":"ubrk_previous"}
 {"/procedure_size":7,"/rva":703392,"/size":7,"/vaddr":6443154336,"@id":"waveOutPrepareHeader"}
 {"/procedure_size":7,"/rva":711760,"/size":7,"/vaddr":6443162704,"@id":"wscAntiSpywareGetStatus"}
-{"/rva":3272648,"/size":0,"/vaddr":6445723592,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-4_NULL_THUNK_DATA_DLN"}
+{"/rva":3272672,"/size":0,"/vaddr":6445723616,"@id":"ext-ms-onecore-appmodel-staterepository-cache-l1-1-4_NULL_THUNK_DATA_DLN"}

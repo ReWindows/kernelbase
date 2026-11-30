@@ -5,7 +5,7 @@
 {"/rva":2823224,"/size":0,"/vaddr":6445274168,"@id":"??_C@_09CDBCKOLF@DmRunTask@"}
 {"/rva":2945296,"/size":0,"/vaddr":6445396240,"@id":"??_C@_09KKBDHKLE@THRestore@"}
 {"/rva":2987632,"/size":0,"/vaddr":6445438576,"@id":"??_C@_0BA@BLKMDBFC@RegPdEnumerateW@"}
-{"/rva":3180664,"/size":0,"/vaddr":6445631608,"@id":"??_C@_0BA@FABHBKJB@Package?5?$CFws?5?$CFws@"}
+{"/rva":3180696,"/size":0,"/vaddr":6445631640,"@id":"??_C@_0BA@FABHBKJB@Package?5?$CFws?5?$CFws@"}
 {"/rva":2665936,"/size":0,"/vaddr":6445116880,"@id":"??_C@_0BA@FBPIPGNF@XerGetMachineId@"}
 {"/rva":2623496,"/size":0,"/vaddr":6445074440,"@id":"??_C@_0BA@HHBJKIFO@AVIStreamLength@"}
 {"/rva":2933504,"/size":0,"/vaddr":6445384448,"@id":"??_C@_0BA@KBHEGNBM@MoInitMediaType@"}
@@ -198,7 +198,7 @@
 {"/procedure_size":7,"/rva":610544,"/size":7,"/vaddr":6443061488,"@id":"WFDLowPrivUnregisterVMgrCallerInt"}
 {"/procedure_size":7,"/rva":652928,"/size":7,"/vaddr":6443103872,"@id":"WNetOpenEnumW"}
 {"/procedure_size":16,"/rva":1569952,"/size":16,"/vaddr":6444020896,"@id":"WSDXMLGetNameFromBuiltinNamespace"}
-{"/rva":3344262,"/size":0,"/vaddr":6445795206,"@id":"WakeConditionVariable"}
+{"/rva":3344294,"/size":0,"/vaddr":6445795238,"@id":"WakeConditionVariable"}
 {"/procedure_size":7,"/rva":694624,"/size":7,"/vaddr":6443145568,"@id":"WebTerminate"}
 {"/procedure_size":29,"/rva":1562848,"/size":29,"/vaddr":6444013792,"@id":"WinStationGetMachinePolicy"}
 {"/procedure_size":7,"/rva":709584,"/size":7,"/vaddr":6443160528,"@id":"WpLoadProfile"}
@@ -340,4 +340,4 @@
 {"/procedure_size":29,"/rva":1400240,"/size":29,"/vaddr":6443851184,"@id":"myCoTaskMemAlloc"}
 {"/rva":638528,"/size":32,"/vaddr":6443089472,"@id":"udatpg_getBestPattern"}
 {"/rva":3490360,"/size":0,"/vaddr":6445941304,"@id":"ext-ms-win-advapi32-registry-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":3273920,"/size":0,"/vaddr":6445724864,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3273944,"/size":0,"/vaddr":6445724888,"@id":"ext-ms-win-kernel32-sidebyside-l1-1-0_NULL_THUNK_DATA_DLN"}

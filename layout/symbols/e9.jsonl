@@ -96,7 +96,7 @@
 {"/rva":611328,"/size":0,"/vaddr":6443062272,"@id":"?ObjectStublessClient14@@YAXXZ"}
 {"/rva":611328,"/size":0,"/vaddr":6443062272,"@id":"?ObjectStublessClient24@@YAXXZ"}
 {"/rva":39716,"/size":0,"/vaddr":6442490660,"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z"}
-{"/rva":3386968,"/size":0,"/vaddr":6445837912,"@id":"?g_pshutdownTestReporter@details@tip@@3PEAVShutdownTestReporter@12@EA"}
+{"/rva":3386984,"/size":0,"/vaddr":6445837928,"@id":"?g_pshutdownTestReporter@details@tip@@3PEAVShutdownTestReporter@12@EA"}
 {"/rva":3386240,"/size":0,"/vaddr":6445837184,"@id":"?g_szUCCanon@@3PAGA"}
 {"/procedure_size":29,"/rva":1473968,"/size":29,"/vaddr":6443924912,"@id":"ASN1BERDecZeroMultibyteString"}
 {"/procedure_size":340,"/rva":719296,"/size":340,"/vaddr":6443170240,"@id":"AppContainerRegistration::UnregisterSid"}

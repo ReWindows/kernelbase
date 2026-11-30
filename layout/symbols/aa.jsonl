@@ -16,7 +16,7 @@
 {"/rva":2977352,"/size":0,"/vaddr":6445428296,"@id":"??_C@_0BF@CDFPMEPH@VariantGetUInt64Elem@"}
 {"/rva":2890936,"/size":0,"/vaddr":6445341880,"@id":"??_C@_0BF@IGEIBLPO@ubrk_openBinaryRules@"}
 {"/rva":2966736,"/size":0,"/vaddr":6445417680,"@id":"??_C@_0BF@JALIKDOP@PeerCollabGetContact@"}
-{"/rva":3182072,"/size":0,"/vaddr":6445633016,"@id":"??_C@_0BF@LAJNJFOO@RegSetValueExW?5?$CFu?3?$CFu@"}
+{"/rva":3182112,"/size":0,"/vaddr":6445633056,"@id":"??_C@_0BF@LAJNJFOO@RegSetValueExW?5?$CFu?3?$CFu@"}
 {"/rva":2894328,"/size":0,"/vaddr":6445345272,"@id":"??_C@_0BF@NKDKFLKP@ImmGetAppCompatFlags@"}
 {"/rva":2880136,"/size":0,"/vaddr":6445331080,"@id":"??_C@_0BG@CMCLCLJL@GdipSetMatrixElements@"}
 {"/rva":2620648,"/size":0,"/vaddr":6445071592,"@id":"??_C@_0BG@GACCEDCB@QuirkIsEnabled3Worker@"}
@@ -152,7 +152,7 @@
 {"/rva":731616,"/size":120,"/vaddr":6443182560,"@id":"PerfStartProviderEx#1"}
 {"/procedure_size":7,"/rva":669424,"/size":7,"/vaddr":6443120368,"@id":"RasSetSubEntryPropertiesW"}
 {"/procedure_size":7,"/rva":670176,"/size":7,"/vaddr":6443121120,"@id":"RegWdQueryW"}
-{"/rva":3335788,"/size":0,"/vaddr":6445786732,"@id":"RemoveVectoredContinueHandler"}
+{"/rva":3335820,"/size":0,"/vaddr":6445786764,"@id":"RemoveVectoredContinueHandler"}
 {"/procedure_size":12,"/rva":1510864,"/size":12,"/vaddr":6443961808,"@id":"SHPackDispParams"}
 {"/procedure_size":4,"/rva":633904,"/size":4,"/vaddr":6443084848,"@id":"SamDsExtAlloc"}
 {"/procedure_size":7,"/rva":661088,"/size":7,"/vaddr":6443112032,"@id":"SamIGCLookupNames"}
@@ -294,5 +294,5 @@
 {"/rva":704144,"/size":16,"/vaddr":6443155088,"@id":"sqlite3_get_auxdata"}
 {"/procedure_size":312,"/rva":217020,"/size":312,"/vaddr":6442667964,"@id":"tip::details::TipRegistryStorage::TipRegistryStorage"}
 {"/rva":1013976,"/size":236,"/vaddr":6443464920,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
-{"/rva":3270600,"/size":0,"/vaddr":6445721544,"@id":"wil_details_featureDescriptors_a"}
-{"/rva":3272464,"/size":0,"/vaddr":6445723408,"@id":"api-ms-win-security-provider-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":3270624,"/size":0,"/vaddr":6445721568,"@id":"wil_details_featureDescriptors_a"}
+{"/rva":3272488,"/size":0,"/vaddr":6445723432,"@id":"api-ms-win-security-provider-l1-1-0_NULL_THUNK_DATA_DLN"}

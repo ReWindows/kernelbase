@@ -110,7 +110,7 @@
 {"/rva":810128,"/size":0,"/vaddr":6443261072,"@id":"BindNetworkInterfaceIdToAccountId"}
 {"/procedure_size":29,"/rva":1420768,"/size":29,"/vaddr":6443871712,"@id":"CSCUnpinFileW"}
 {"/rva":3384980,"/size":0,"/vaddr":6445835924,"@id":"CachedWow64ProcessEnvironment"}
-{"/rva":3305309,"/size":0,"/vaddr":6445756253,"@id":"CancelThreadpoolIo"}
+{"/rva":3305341,"/size":0,"/vaddr":6445756285,"@id":"CancelThreadpoolIo"}
 {"/rva":303488,"/size":112,"/vaddr":6442754432,"@id":"CharLowerBuffW"}
 {"/procedure_size":21,"/rva":1520880,"/size":21,"/vaddr":6443971824,"@id":"CoInternetCreateExtension"}
 {"/rva":314256,"/size":544,"/vaddr":6442765200,"@id":"CompareStringW"}
@@ -181,7 +181,7 @@
 {"/procedure_size":7,"/rva":698416,"/size":7,"/vaddr":6443149360,"@id":"WsGetXmlAttribute"}
 {"/procedure_size":7,"/rva":706752,"/size":7,"/vaddr":6443157696,"@id":"_WinStationShadowTarget"}
 {"/rva":3380196,"/size":0,"/vaddr":6445831140,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkxdUwooUkilerwviUlyquivUznwGEUkviukOlyq@provider"}
-{"/rva":3271752,"/size":0,"/vaddr":6445722696,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_daxcore_l1_1_0_dll"}
+{"/rva":3271776,"/size":0,"/vaddr":6445722720,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_appmodel_daxcore_l1_1_0_dll"}
 {"/rva":811555,"/size":12,"/vaddr":6443262499,"@id":"__chkstk"}
 {"/rva":3378144,"/size":0,"/vaddr":6445829088,"@id":"__hmod__ext_ms_win_ntdsapi_activedirectoryclient_l1_1_1_dll"}
 {"/rva":3491776,"/size":0,"/vaddr":6445942720,"@id":"__imp_BrokeredDeleteFileW"}
@@ -312,5 +312,5 @@
 {"/rva":3386608,"/size":0,"/vaddr":6445837552,"@id":"hSortingKey"}
 {"/rva":2700224,"/size":0,"/vaddr":6445151168,"@id":"iLZero_buffer"}
 {"/rva":706640,"/size":16,"/vaddr":6443157584,"@id":"sqlite3_vsnprintf"}
-{"/rva":3282664,"/size":0,"/vaddr":6445733608,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":3282688,"/size":0,"/vaddr":6445733632,"@id":"ext-ms-win-appmodel-appexecutionalias-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":3491192,"/size":0,"/vaddr":6445942136,"@id":"ext-ms-win-kernel32-registry-l1-1-0_NULL_THUNK_DATA_DLA"}

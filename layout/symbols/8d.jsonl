@@ -179,7 +179,7 @@
 {"/rva":1282264,"/size":52,"/vaddr":6443733208,"@id":"StmAlignSize"}
 {"/rva":1517088,"/size":16,"/vaddr":6443968032,"@id":"SyncGetDeviceUniqueID"}
 {"/procedure_size":4,"/rva":695024,"/size":4,"/vaddr":6443145968,"@id":"ToplSTHeapCostReduced"}
-{"/rva":3341688,"/size":0,"/vaddr":6445792632,"@id":"TryAcquireSRWLockExclusive"}
+{"/rva":3341720,"/size":0,"/vaddr":6445792664,"@id":"TryAcquireSRWLockExclusive"}
 {"/procedure_size":159,"/rva":518008,"/size":159,"/vaddr":6442968952,"@id":"URL::FeedPort"}
 {"/procedure_size":7,"/rva":707888,"/size":7,"/vaddr":6443158832,"@id":"WFDSvcLowPrivConnectSessionInt"}
 {"/rva":178124,"/size":424,"/vaddr":6442629068,"@id":"WerpRegisterRuntimeExceptionModule"}
