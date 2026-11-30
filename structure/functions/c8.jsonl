@@ -14,6 +14,7 @@
 {"@id":"LocalFree$filt$0","symbol_ids":["LocalFree$filt$0"]}
 {"@id":"MergeLNFixedVerInfo$filt$0","symbol_ids":["MergeLNFixedVerInfo$filt$0"]}
 {"@id":"OpenMutexW","symbol_ids":["OpenMutexW"]}
+{"@id":"PackageVersionAndArchitectureFromPackageFullName","symbol_ids":["PackageVersionAndArchitectureFromPackageFullName"]}
 {"@id":"PerfDeleteInstance","symbol_ids":["PerfDeleteInstance"]}
 {"@id":"RegDeleteValueW","symbol_ids":["RegDeleteValueW"]}
 {"@id":"SetConsoleWindowInfo","symbol_ids":["SetConsoleWindowInfo"]}

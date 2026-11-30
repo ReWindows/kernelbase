@@ -6,7 +6,6 @@
 {"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_02_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_02_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z","symbol_ids":["?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z"]}
 {"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z","symbol_ids":["?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z","?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"]}
-{"@id":"BasepCopyFileExW$fin$1","symbol_ids":["BasepCopyFileExW$fin$1"]}
 {"@id":"CopyFileExW$fin$0","symbol_ids":["CopyFileExW$fin$0"]}
 {"@id":"CreateTransientLocales","symbol_ids":["CreateTransientLocales"]}
 {"@id":"DsGetDcOpenW","symbol_ids":["DsGetDcOpenW"]}

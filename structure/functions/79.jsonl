@@ -10,7 +10,6 @@
 {"@id":"CompareFileTime","symbol_ids":["CompareFileTime"]}
 {"@id":"EnumTableGetKeyState","symbol_ids":["EnumTableGetKeyState"]}
 {"@id":"ExpandEnvironmentStringsA","symbol_ids":["ExpandEnvironmentStringsA"]}
-{"@id":"Feature_3115951418__private_IsEnabledFallback","symbol_ids":["Feature_3115951418__private_IsEnabledFallback"]}
 {"@id":"GetConsoleAliasesA","symbol_ids":["GetConsoleAliasesA"]}
 {"@id":"GetCurrentPackageGlobalizationContext","symbol_ids":["GetCurrentPackageGlobalizationContext"]}
 {"@id":"GetDefaultPartitionForCurrentUser","symbol_ids":["GetDefaultPartitionForCurrentUser"]}

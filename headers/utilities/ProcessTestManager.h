@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 9 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 10 member(s).
 namespace tip::details {
 class ProcessTestManager {
 public:
@@ -26,6 +26,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TestUnlockData@ProcessTestManager@details@tip@@QEAAXPEAUHTIPTEST__@@W4TestUnlockOptions@@PEBDAEAUTestInfo@@@Z
     void TestUnlockData(HTIPTEST__*, int, char const *, TestInfo &);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1ProcessTestManager@details@tip@@QEAA@XZ
+    ~ProcessTestManager();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseTestHandle@ProcessTestManager@details@tip@@AEAAXAEAUProcessTestData@23@@Z

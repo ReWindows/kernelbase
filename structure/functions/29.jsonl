@@ -18,4 +18,3 @@
 {"@id":"TzSpecificLocalTimeToSystemTimeEx","symbol_ids":["TzSpecificLocalTimeToSystemTimeEx"]}
 {"@id":"__imp_load_FreeAppExecutionAliasInfoEx","symbol_ids":["__imp_load_FreeAppExecutionAliasInfoEx"]}
 {"@id":"`anonymous namespace'::TemporarilyAppendFileNameToPath::Append","symbol_ids":["`anonymous namespace'::TemporarilyAppendFileNameToPath::Append"]}
-{"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"]}

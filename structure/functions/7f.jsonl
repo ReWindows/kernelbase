@@ -13,6 +13,7 @@
 {"@id":"PathCchAddExtension","symbol_ids":["PathCchAddExtension"]}
 {"@id":"PerfSetULongLongCounterValue","symbol_ids":["PerfSetULongLongCounterValue"]}
 {"@id":"RtlSleepConditionVariableSRW","symbol_ids":["RtlSleepConditionVariableSRW"]}
+{"@id":"RunningInSystem","symbol_ids":["RunningInSystem"]}
 {"@id":"SetFileSecurityW","symbol_ids":["SetFileSecurityW"]}
 {"@id":"SetSystemTimeAdjustment","symbol_ids":["SetSystemTimeAdjustment"]}
 {"@id":"StrToIntA","symbol_ids":["StrToIntA"]}
