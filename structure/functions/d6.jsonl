@@ -17,7 +17,7 @@
 {"@id":"CreateTunnel","symbol_ids":["CreateTunnel"]}
 {"@id":"CryptVerifyDetachedMessageSignature","symbol_ids":["CryptVerifyDetachedMessageSignature"]}
 {"@id":"DCompositionAttachMouseDragToHwnd","symbol_ids":["DCompositionAttachMouseDragToHwnd","DCompositionAttachMouseWheelToHwnd"]}
-{"@id":"DhcpIsEnabled","symbol_ids":["DhcpIsEnabled","DhcpIsMeteredDetected","InternetIsSuffixDomain","InternetIsSuffixTld","IsFullDCInSiteForNetlogon","IsRODCInSiteForNetlogon"]}
+{"@id":"DhcpIsEnabled","symbol_ids":["DhcpIsEnabled","DhcpIsMeteredDetected","InternetIsSuffixDomain","InternetIsSuffixTld","IsDotlessTld","IsFullDCInSiteForNetlogon","IsRODCInSiteForNetlogon"]}
 {"@id":"DismGetMountedImageInfo","symbol_ids":["DismGetMountedImageInfo"]}
 {"@id":"EnterprisePolicyManagerStore_DeleteProviderContextSidAreaPolicy","symbol_ids":["EnterprisePolicyManagerStore_DeleteProviderContextSidAreaPolicy","SLRegisterPlugin","WSNotifyPackageInstalled"]}
 {"@id":"EnumMonitorsW","symbol_ids":["EnumMonitorsW","EnumPortsW"]}
