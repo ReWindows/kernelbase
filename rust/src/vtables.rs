@@ -11,8 +11,8 @@ pub struct VTableSlot { pub table_rva: u32, pub slot: u32, pub byte_offset: u32,
 
 pub static VTABLES: &[VTableInfo] = &[
     VTableInfo { name: "const StateManagerTelemetry::`vftable'", rva: 0x106328, first_slot: 0, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const Common::StringBufferBuilder::`vftable'", rva: 0x1A5430, first_slot: 4, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const wil::TraceLoggingProvider::`vftable'", rva: 0x1A5450, first_slot: 5, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const Common::StringBufferBuilder::`vftable'", rva: 0x1A5440, first_slot: 4, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const wil::TraceLoggingProvider::`vftable'", rva: 0x1A5460, first_slot: 5, slot_count: 6, confidence: "likely" },
 ];
 
 pub static VTABLE_SLOTS: &[VTableSlot] = &[
@@ -20,13 +20,13 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0x106328, slot: 1, byte_offset: 8, target_rva: 0x7EB60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x106328, slot: 2, byte_offset: 16, target_rva: 0xD9020, target_id: Some("?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::OnErrorReported(bool, struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x106328, slot: 3, byte_offset: 24, target_rva: 0xD8D10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A5430, slot: 0, byte_offset: 0, target_rva: 0x3D1F0, target_id: Some("?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl Common::StringBufferBuilder::SetLength(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A5450, slot: 0, byte_offset: 0, target_rva: 0xD8FE0, target_id: Some("?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("private: virtual bool __cdecl wil::TraceLoggingProvider::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A5450, slot: 1, byte_offset: 8, target_rva: 0x7EB60, target_id: Some("?Initialize@TraceLoggingProvider@wil@@MEAAXXZ"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::Initialize(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A5450, slot: 2, byte_offset: 16, target_rva: 0xD9020, target_id: Some("?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::OnErrorReported(bool, struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A5450, slot: 3, byte_offset: 24, target_rva: 0xD8D10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A5450, slot: 4, byte_offset: 32, target_rva: 0xE5B70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x1A5450, slot: 5, byte_offset: 40, target_rva: 0xE5BE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A5440, slot: 0, byte_offset: 0, target_rva: 0x3D1F0, target_id: Some("?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl Common::StringBufferBuilder::SetLength(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A5460, slot: 0, byte_offset: 0, target_rva: 0xD8FE0, target_id: Some("?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("private: virtual bool __cdecl wil::TraceLoggingProvider::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A5460, slot: 1, byte_offset: 8, target_rva: 0x7EB60, target_id: Some("?Initialize@TraceLoggingProvider@wil@@MEAAXXZ"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::Initialize(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A5460, slot: 2, byte_offset: 16, target_rva: 0xD9020, target_id: Some("?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::OnErrorReported(bool, struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A5460, slot: 3, byte_offset: 24, target_rva: 0xD8D10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A5460, slot: 4, byte_offset: 32, target_rva: 0xE5B70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x1A5460, slot: 5, byte_offset: 40, target_rva: 0xE5BE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
 ];
 
 /// Reads a raw function pointer from an object's primary vftable.
