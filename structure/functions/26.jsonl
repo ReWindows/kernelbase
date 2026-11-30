@@ -1,5 +1,5 @@
 {"@id":"?DeleteSetting@StateAtom@@QEAAJPEBG@Z","symbol_ids":["?DeleteSetting@StateAtom@@QEAAJPEBG@Z"]}
-{"@id":"?FamilyMonikerStringToSid@PackageSid@@SAJPEBUCOMMON_STRING@Common@@PEAPEAX@Z","symbol_ids":["?FamilyMonikerStringToSid@PackageSid@@SAJPEBUCOMMON_STRING@Common@@PEAPEAX@Z","PackageSid::FamilyMonikerStringToSid"]}
+{"@id":"?FamilyMonikerStringToSid@PackageSid@@SAJPEBUCOMMON_STRING@Common@@PEAPEAX@Z","symbol_ids":["?FamilyMonikerStringToSid@PackageSid@@SAJPEBUCOMMON_STRING@Common@@PEAPEAX@Z"]}
 {"@id":"?FormatPackageRelativeApplicationId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z","symbol_ids":["?FormatPackageRelativeApplicationId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"]}
 {"@id":"?PackagePublisherIdFromPublisher@Internal@ARI@@YAJPEBGPEAIPEAG@Z","symbol_ids":["?PackagePublisherIdFromPublisher@Internal@ARI@@YAJPEBGPEAIPEAG@Z"]}
 {"@id":"?PathCchRemoveFileSpecA@@YAJPEAD_K@Z","symbol_ids":["?PathCchRemoveFileSpecA@@YAJPEAD_K@Z"]}
@@ -10,8 +10,8 @@
 {"@id":"GetCurrentProcessId","symbol_ids":["GetCurrentProcessId"]}
 {"@id":"GetDriveTypeA","symbol_ids":["GetDriveTypeA"]}
 {"@id":"GetHiragana","symbol_ids":["GetHiragana"]}
-{"@id":"NetpLoadFullJoinState","symbol_ids":["NetpLoadFullJoinState"]}
-{"@id":"PSPropertyBag_ReadBOOL","symbol_ids":["PSPropertyBag_ReadBOOL","PSPropertyBag_ReadDWORD","PSPropertyBag_ReadInt","PSPropertyBag_ReadLONG","PropVariantGetBooleanElem","PropVariantGetInt32Elem","PropVariantGetUInt32Elem","RegisterScaleChangeSink","RegisterScaleChangeSinkForWindow","SHWindowsPolicyGetValue","VariantGetBooleanElem","VariantGetInt32Elem","VariantGetUInt32Elem","WSGetEvaluatePackageAttempted"]}
+{"@id":"PSPropertyBag_ReadBOOL","symbol_ids":["PSPropertyBag_ReadBOOL","PSPropertyBag_ReadDWORD","PSPropertyBag_ReadInt","PSPropertyBag_ReadLONG","RegisterScaleChangeSink","RegisterScaleChangeSinkForWindow","SHWindowsPolicyGetValue"]}
+{"@id":"PSPropertyBag_ReadType","symbol_ids":["PSPropertyBag_ReadType"]}
 {"@id":"QueryMemoryResourceNotification","symbol_ids":["QueryMemoryResourceNotification"]}
 {"@id":"RemoveUnitFromList","symbol_ids":["RemoveUnitFromList"]}
 {"@id":"SetFileInformationByHandle","symbol_ids":["SetFileInformationByHandle"]}

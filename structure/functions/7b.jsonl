@@ -5,5 +5,3 @@
 {"@id":"IsSyncForegroundPolicyRefresh","symbol_ids":["IsSyncForegroundPolicyRefresh"]}
 {"@id":"MapGenericMask","symbol_ids":["MapGenericMask"]}
 {"@id":"MapUserPhysicalPages","symbol_ids":["MapUserPhysicalPages"]}
-{"@id":"TdhGetPropertySize","symbol_ids":["TdhGetPropertySize"]}
-{"@id":"htonl","symbol_ids":["htonl","ntohl"]}

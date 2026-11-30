@@ -1,13 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":743384,"/size":152,"@id":"?Append@TemporarilyAppendFileNameToPath@?A0x3f6af734@@QEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6564,"/size":143,"@id":"?CanonCombineSegs@@YAXPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6564,"/size":152,"@id":"?CanonCombineSegs@@YAXPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":742376,"/size":88,"@id":"?DeleteFileW@Remover@?A0x53f96602@@AEAAJPEBGAEBU_WIN32_FIND_DATAW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385832,"/size":165,"@id":"?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17116,"/size":483,"@id":"?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385832,"/size":172,"@id":"?LogEvent@Logging@@CAJPEBU_EVENT_DESCRIPTOR@@PEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17116,"/size":500,"@id":"?PackageSidFromFamilyName@Internal@ARI@@YAJPEBGPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67968,"/size":240,"@id":"FindResourceExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245072,"/size":112,"@id":"GetStateRootFolderBase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427600,"/size":16,"@id":"GetVersion_WinBLUE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481456,"/size":16,"@id":"HeapCompact"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485220,"/size":92,"@id":"IsBaseCheckAppcompatCacheExWorkerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498352,"/size":16,"@id":"OleUIPromptUserA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769872,"/size":80,"@id":"RegisterBadMemoryNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493008,"/size":32,"@id":"__imp_load_PerfRegCloseKey"}

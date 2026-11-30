@@ -1,12 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":615292,"/size":27,"@id":"BasepCopyFileCallbackNew$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343088,"/size":280,"@id":"GetDynamicTimeZoneInformationEffectiveYears"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608768,"/size":128,"@id":"GetGPOListInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327584,"/size":300,"@id":"GetStringTypeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337840,"/size":160,"@id":"GetTimeZoneInformationForYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499840,"/size":10,"@id":"RegisterForNetworkChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426176,"/size":336,"@id":"SetPriorityClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":758256,"/size":16,"@id":"StmDeinitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":736016,"/size":16,"@id":"VerifyPackageFamilyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681400,"/size":300,"@id":"WriteRegistryFailureEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40608,"/size":368,"@id":"_OpenMuiStringCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822976,"/size":19,"@id":"midiOutOpen"}

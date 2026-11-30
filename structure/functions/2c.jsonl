@@ -8,7 +8,6 @@
 {"@id":"GetUILanguageInfo","symbol_ids":["GetUILanguageInfo"]}
 {"@id":"IsDeveloperModePolicyApplied","symbol_ids":["IsDeveloperModePolicyApplied"]}
 {"@id":"IsValidNLSVersion","symbol_ids":["IsValidNLSVersion"]}
-{"@id":"LocalReAlloc$filt$0","symbol_ids":["LocalReAlloc$filt$0"]}
 {"@id":"PssWalkMarkerCreate","symbol_ids":["PssWalkMarkerCreate"]}
 {"@id":"RemoveDirectoryA","symbol_ids":["RemoveDirectoryA"]}
 {"@id":"SHRegDeleteUSValueW","symbol_ids":["SHRegDeleteUSValueW"]}

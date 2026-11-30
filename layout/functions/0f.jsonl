@@ -1,6 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":492992,"/size":16,"@id":"ApiSetQueryApiSetPresence"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772016,"/size":80,"@id":"CreateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817008,"/size":8,"@id":"LresultFromObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497888,"/size":15,"@id":"LsCreateLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628816,"/size":112,"@id":"StrCSpnIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629664,"/size":80,"@id":"StrIsIntlEqualA"}

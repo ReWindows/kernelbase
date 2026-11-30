@@ -1,9 +1,7 @@
 {"@id":"?SbFilterProcedure_Registry@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_Registry@@YAPEAXPEAX@Z"]}
 {"@id":"BasepGetVolumeNameForVolumeMountPoint","symbol_ids":["BasepGetVolumeNameForVolumeMountPoint"]}
-{"@id":"BstrFromVector","symbol_ids":["BstrFromVector","CoCreateFreeThreadedMarshaler","CoGetObjectContext","CreateClassMoniker","CreateHostNameFromString","CreateNetworkAdapterFromGuid","CreatePointerMoniker","CreateStoreManager","CreateXmlReader","CreateXmlWriter","GetDefaultKindsForExtension","GetRunningObjectTable","GetSystemPersistedStorageItemList","ILLoadFromStreamEx","IStream_ReadStrLong","IndexedDB_BrowserQuota_GetSpaceConsumption","PSCreateAggregatePropertyProvider","PSCreateMemoryPropertyStore","PSCreateMemoryPropertyStoreMarshalByValue","PSCreatePropertyDescriptionList","PSGetNameFromPropertyKey","PSGetPropertySystem","PropVariantToBSTR","PropVariantToDouble","PropVariantToInt64","PropVariantToStringAlloc","PropVariantToUInt64","RegisterCurrentWindowChangeListener","SHCreateAssociationRegistration","SHCreateConditionFactory","SHCreateDefaultExtractIcon","SHCreateShellFolderView","SHCreateShellFolderViewEx","SHCreateStartModelWithStockFactory","SHCreateViewPinUnpinControllerWithStockFactory","SHGetIDListFromObject","SHILCreateFromPath","StreamFromStringW","VariantToDouble","VariantToInt64","VariantToStringAlloc","VariantToUInt64","VectorFromBstr"]}
 {"@id":"EnumUILanguagesProcW","symbol_ids":["EnumUILanguagesProcW"]}
 {"@id":"GetThreadLocale","symbol_ids":["GetThreadLocale"]}
-{"@id":"InitPropVariantFromBuffer","symbol_ids":["InitPropVariantFromBuffer","InitVariantFromBuffer","InitVariantFromResource"]}
 {"@id":"IsCharUpperW","symbol_ids":["IsCharUpperW"]}
 {"@id":"MapViewOfFileFromApp","symbol_ids":["MapViewOfFileFromApp"]}
 {"@id":"PssQuerySnapshot","symbol_ids":["PssQuerySnapshot"]}

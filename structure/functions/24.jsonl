@@ -1,10 +1,9 @@
-{"@id":"?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z","symbol_ids":["?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z","URL::FeedPort"]}
+{"@id":"?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z","symbol_ids":["?FeedPort@URL@@AEAAPEBGPEBGPEAVURL_STRING@@@Z"]}
 {"@id":"?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z","symbol_ids":["?LogError@ErrorContext@CreateProcessExtensions@@QEAAXJPEAUCOMMON_STRING@Common@@@Z"]}
 {"@id":"EnumStateChooseNext","symbol_ids":["EnumStateChooseNext"]}
 {"@id":"FindNextFileA","symbol_ids":["FindNextFileA"]}
 {"@id":"GetAppContainerNamedObjectPath","symbol_ids":["GetAppContainerNamedObjectPath"]}
 {"@id":"InitializeProcessForWsWatch","symbol_ids":["InitializeProcessForWsWatch","K32InitializeProcessForWsWatch"]}
 {"@id":"PathIsSameRootW","symbol_ids":["PathIsSameRootW"]}
-{"@id":"RatingObtainCancel","symbol_ids":["RatingObtainCancel"]}
 {"@id":"SetFilePointer","symbol_ids":["SetFilePointer"]}
 {"@id":"_wsetargv","symbol_ids":["_wsetargv"]}

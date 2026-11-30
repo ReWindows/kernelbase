@@ -5,12 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":317840,"/size":20,"@id":"GetCurrentThreadId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646940,"/size":152,"@id":"GetReadingLayoutFromStringMatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405920,"/size":60,"@id":"GetSystemPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500560,"/size":29,"@id":"LocalFree$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62784,"/size":224,"@id":"PathCchRemoveFileSpec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705984,"/size":48,"@id":"PathMatchSpecExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498304,"/size":7,"@id":"SHAnsiToUnicodeCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706656,"/size":132,"@id":"SHTruncateString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706656,"/size":176,"@id":"SHTruncateString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179072,"/size":228,"@id":"SetComputerNameEx2W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494208,"/size":128,"@id":"__tailMerge_ext_ms_win_kernelbase_processthread_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699280,"/size":20,"@id":"_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699280,"/size":288,"@id":"_exit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492832,"/size":32,"@id":"api_ms_win_shell_shellfolders_l1_1_0_PathCleanupSpec"}

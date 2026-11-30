@@ -1,15 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91948,"/size":279,"@id":"?BuildPath@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91948,"/size":288,"@id":"?BuildPath@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823776,"/size":20,"@id":"?DtcGetTransactionManagerExW@@YAJPEAG0AEBU_GUID@@KPEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249568,"/size":40,"@id":"?GetPublisher@_PACKAGE_IDENTITY@DependencyMiniRepository@ARI@@QEBAPEBGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641872,"/size":368,"@id":"?MapDayMonthToDword@@YAKPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746560,"/size":152,"@id":"?WalkDirectoryTree@Common@@YAJPEBGIP6AJPEAX0PEBU_WIN32_FIND_DATAW@@@Z1P6AJ1PEAGPEAPEAXPEAU2@@ZP6AJ116@ZP6AJ11@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324100,"/size":44,"@id":"BaseRegReleaseKeySemantics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26456,"/size":552,"@id":"BasepCreateTokenFromLowboxToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821648,"/size":25,"@id":"FileTimeToLocalFileTimeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814704,"/size":25,"@id":"FindStdColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455360,"/size":48,"@id":"FindVolumeClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326560,"/size":96,"@id":"PathRemoveBackslashW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468716,"/size":164,"@id":"PerfpDereferenceInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269232,"/size":64,"@id":"ReplaceFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500032,"/size":15,"@id":"WSCInstallProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823744,"/size":22,"@id":"WTSConnectSessionA"}

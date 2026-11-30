@@ -2,7 +2,6 @@
 {"@id":"?ResultFromKnownLastError@@YAJXZ","symbol_ids":["?ResultFromKnownLastError@@YAJXZ"]}
 {"@id":"?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z","symbol_ids":["?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z"]}
 {"@id":"BasepAddPrefixAlias","symbol_ids":["BasepAddPrefixAlias"]}
-{"@id":"FindNextStorageTypeEx","symbol_ids":["FindNextStorageTypeEx"]}
 {"@id":"FormatApplicationUserModelId","symbol_ids":["FormatApplicationUserModelId"]}
 {"@id":"GetCalendarInfoW","symbol_ids":["GetCalendarInfoW"]}
 {"@id":"GetCommState","symbol_ids":["GetCommState"]}
@@ -11,7 +10,6 @@
 {"@id":"GetSystemDefaultLangID","symbol_ids":["GetSystemDefaultLangID"]}
 {"@id":"GetVolumeNameForRoot","symbol_ids":["GetVolumeNameForRoot"]}
 {"@id":"HeapCreate","symbol_ids":["HeapCreate"]}
-{"@id":"ImmGetVirtualKey","symbol_ids":["ImmGetVirtualKey"]}
 {"@id":"Internal_EnumCalendarInfo","symbol_ids":["Internal_EnumCalendarInfo"]}
 {"@id":"IsDsBindWithSpnExWWorkerPresent","symbol_ids":["IsDsBindWithSpnExWWorkerPresent","IsDsCrackNamesWWorkerPresent","IsDsFreeDomainControllerInfoWWorkerPresent","IsDsFreeNameResultWWorkerPresent","IsDsFreePasswordCredentialsWorkerPresent","IsDsGetDomainControllerInfoWWorkerPresent","IsDsMakePasswordCredentialsWWorkerPresent","IsDsUnBindWWorkerPresent"]}
 {"@id":"PathCombineW","symbol_ids":["PathCombineW"]}
@@ -20,7 +18,6 @@
 {"@id":"SetProtectedPolicy","symbol_ids":["SetProtectedPolicy"]}
 {"@id":"StringCchLengthA","symbol_ids":["StringCchLengthA"]}
 {"@id":"UnlockFileEx","symbol_ids":["UnlockFileEx"]}
-{"@id":"UrlEscapeW#1","symbol_ids":["UrlEscapeW"]}
 {"@id":"__imp_load_BaseRegCloseKey","symbol_ids":["__imp_load_BaseRegCloseKey"]}
 {"@id":"__imp_load_DsFreeNameResultWWorker","symbol_ids":["__imp_load_DsFreeNameResultWWorker"]}
 {"@id":"__imp_load_ForceSyncFgPolicyInternalWorker","symbol_ids":["__imp_load_ForceSyncFgPolicyInternalWorker"]}
