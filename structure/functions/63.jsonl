@@ -8,7 +8,6 @@
 {"@id":"GetLogicalDriveStringsW","symbol_ids":["GetLogicalDriveStringsW"]}
 {"@id":"GetLongPathNameA","symbol_ids":["GetLongPathNameA"]}
 {"@id":"IsDsFreeNgcKeyWorkerPresent","symbol_ids":["IsDsFreeNgcKeyWorkerPresent","IsDsReadNgcKeyWWorkerPresent","IsDsWriteNgcKeyWWorkerPresent"]}
-{"@id":"LocalBaseRegOpenKey","symbol_ids":["LocalBaseRegOpenKey"]}
 {"@id":"OpenEventA","symbol_ids":["OpenEventA"]}
 {"@id":"PssWalkMarkerSeek","symbol_ids":["PssWalkMarkerSeek","PssWalkMarkerSetPosition"]}
 {"@id":"RegSetValueExA","symbol_ids":["RegSetValueExA"]}
