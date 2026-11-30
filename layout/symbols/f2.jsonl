@@ -1,6 +1,6 @@
 {"/rva":573312,"/size":188,"/vaddr":6443024256,"@id":"??$swap_wil@Uheap_buffer@details_abi@wil@@@wistd@@YAXAEAUheap_buffer@details_abi@wil@@0@Z"}
 {"/rva":904544,"/size":92,"/vaddr":6443355488,"@id":"??1?$Array@VStringBuffer@Common@@V?$ContainerOperations@VStringBuffer@Common@@V12@@2@VNoKey@2@V?$ContainerOperations@VNoKey@Common@@VStringBuffer@2@@2@V?$ArrayOperations@VStringBuffer@Common@@VNoKey@2@@2@@Common@@QEAA@XZ"}
-{"/rva":2324680,"/size":0,"/vaddr":6444775624,"@id":"??_C@_04DAGONPGJ@com3?$AA@"}
+{"/rva":2324664,"/size":0,"/vaddr":6444775608,"@id":"??_C@_04DAGONPGJ@com3?$AA@"}
 {"/rva":2221440,"/size":0,"/vaddr":6444672384,"@id":"??_C@_08DOFOKALF@DrawEdge?$AA@"}
 {"/rva":2032840,"/size":0,"/vaddr":6444483784,"@id":"??_C@_0BA@DFEIJLDC@DuiCreateObject?$AA@"}
 {"/rva":1996248,"/size":0,"/vaddr":6444447192,"@id":"??_C@_0BA@FMJKKMH@SysprepComplus2?$AA@"}
@@ -10,7 +10,7 @@
 {"/rva":2116216,"/size":0,"/vaddr":6444567160,"@id":"??_C@_0BA@POEBKNEF@I_NetNotifyRole?$AA@"}
 {"/rva":2123600,"/size":0,"/vaddr":6444574544,"@id":"??_C@_0BC@BKPKFOJF@DsCheckConstraint?$AA@"}
 {"/rva":2082872,"/size":0,"/vaddr":6444533816,"@id":"??_C@_0BC@IEGALAEH@GetIcmpStatistics?$AA@"}
-{"/rva":2302768,"/size":0,"/vaddr":6444753712,"@id":"??_C@_0BC@KMHFCAGJ@WHvSetupPartition?$AA@"}
+{"/rva":2302680,"/size":0,"/vaddr":6444753624,"@id":"??_C@_0BC@KMHFCAGJ@WHvSetupPartition?$AA@"}
 {"/rva":2009528,"/size":0,"/vaddr":6444460472,"@id":"??_C@_0BC@LHLNNOLL@CryptEncodeObject?$AA@"}
 {"/rva":1850624,"/size":0,"/vaddr":6444301568,"@id":"??_C@_0BD@FPMHCAKK@SetFontEnumeration?$AA@"}
 {"/rva":1982344,"/size":0,"/vaddr":6444433288,"@id":"??_C@_0BE@HMFICAAD@LsaAddAccountRights?$AA@"}

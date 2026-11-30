@@ -1,4 +1,4 @@
-{"/rva":2324712,"/size":0,"/vaddr":6444775656,"@id":"??_C@_04FEACBKGN@com7?$AA@"}
+{"/rva":2324696,"/size":0,"/vaddr":6444775640,"@id":"??_C@_04FEACBKGN@com7?$AA@"}
 {"/rva":2027064,"/size":0,"/vaddr":6444478008,"@id":"??_C@_07CBCGPHIB@DnsFree?$AA@"}
 {"/rva":1849608,"/size":0,"/vaddr":6444300552,"@id":"??_C@_07CHPFKHEN@Polygon?$AA@"}
 {"/rva":2240192,"/size":0,"/vaddr":6444691136,"@id":"??_C@_0BA@GFDCBIAF@WsGetReaderNode?$AA@"}
@@ -39,7 +39,7 @@
 {"/rva":2248040,"/size":0,"/vaddr":6444698984,"@id":"??_C@_0BI@IEBHMAOC@WICCreateImagingFactory?$AA@"}
 {"/rva":2285712,"/size":0,"/vaddr":6444736656,"@id":"??_C@_0BJ@BMIJCBJC@GetSecondaryListViewHwnd?$AA@"}
 {"/rva":2015592,"/size":0,"/vaddr":6444466536,"@id":"??_C@_0BJ@CBPJNEIF@CryptGetDefaultProviderA?$AA@"}
-{"/rva":2302144,"/size":0,"/vaddr":6444753088,"@id":"??_C@_0BJ@CFGOCDFE@AntiTheftUnprotectDevice?$AA@"}
+{"/rva":2302088,"/size":0,"/vaddr":6444753032,"@id":"??_C@_0BJ@CFGOCDFE@AntiTheftUnprotectDevice?$AA@"}
 {"/rva":1894776,"/size":0,"/vaddr":6444345720,"@id":"??_C@_0BJ@DGGPONJD@ProcessStorageCardChange?$AA@"}
 {"/rva":1804256,"/size":0,"/vaddr":6444255200,"@id":"??_C@_0BJ@IBKKPNNC@CreateTdlMigratorForUser?$AA@"}
 {"/rva":2154248,"/size":0,"/vaddr":6444605192,"@id":"??_C@_0BK@IEOAOMBM@PSPropertyBag_WritePOINTL?$AA@"}

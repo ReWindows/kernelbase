@@ -69,7 +69,7 @@
 {"/rva":2205944,"/size":0,"/vaddr":6444656888,"@id":"??_C@_0P@MNGOFFKK@TpmSetInstance?$AA@"}
 {"/rva":2313856,"/size":0,"/vaddr":6444764800,"@id":"??_C@_15BMBDCGHJ@?$AAP?$AAH?$AA?$AA@"}
 {"/rva":2318632,"/size":0,"/vaddr":6444769576,"@id":"??_C@_1CE@CNACFJPG@?$AAO?$AAp?$AAe?$AAn?$AAS?$AAt?$AAa?$AAt?$AAe?$AAE?$AAx?$AAp?$AAl?$AAi?$AAc?$AAi?$AAt?$AA?$AA@"}
-{"/rva":2326000,"/size":0,"/vaddr":6444776944,"@id":"??_C@_1CO@NEJAINOI@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAU?$AAr?$AAi?$AAs?$AA?$AA@"}
+{"/rva":2326032,"/size":0,"/vaddr":6444776976,"@id":"??_C@_1CO@NEJAINOI@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAU?$AAr?$AAi?$AAs?$AA?$AA@"}
 {"/rva":957456,"/size":68,"/vaddr":6443408400,"@id":"??_GPackageValidationData@AppIntegrityExtensions@@QEAAPEAXI@Z"}
 {"/rva":42776,"/size":56,"/vaddr":6442493720,"@id":"?CaseInsensitiveEquals@String@Common@@SAHPEBG0@Z"}
 {"/rva":955628,"/size":716,"/vaddr":6443406572,"@id":"?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z"}

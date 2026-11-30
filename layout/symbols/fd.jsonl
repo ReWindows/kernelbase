@@ -66,7 +66,7 @@
 {"/rva":2310392,"/size":0,"/vaddr":6444761336,"@id":"??_C@_19IAEDEBGB@?$AAM?$AAe?$AAr?$AAc?$AA?$AA@"}
 {"/rva":2310408,"/size":0,"/vaddr":6444761352,"@id":"??_C@_19MKJFPONJ@?$AAM?$AAe?$AAr?$AAo?$AA?$AA@"}
 {"/rva":1743912,"/size":0,"/vaddr":6444194856,"@id":"??_C@_1CG@NDPCIMIK@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAN?$AAa?$AAm?$AAe?$AAd?$AAP?$AAi?$AAp?$AAe?$AA?2?$AA?$AA@"}
-{"/rva":2300944,"/size":0,"/vaddr":6444751888,"@id":"??_C@_1M@KICHJPFN@?$AAl?$AAp?$AAt?$AA4?$AA?4?$AA?$AA@"}
+{"/rva":2300912,"/size":0,"/vaddr":6444751856,"@id":"??_C@_1M@KICHJPFN@?$AAl?$AAp?$AAt?$AA4?$AA?4?$AA?$AA@"}
 {"/rva":553824,"/size":0,"/vaddr":6443004768,"@id":"?CStdStubBuffer2_Connect@@YAJPEAUIRpcStubBuffer@@PEAUIUnknown@@@Z"}
 {"/rva":526096,"/size":0,"/vaddr":6442977040,"@id":"?GetAbsoluteAppContainerRegistryRootPath@@YAXPEAGK@Z"}
 {"/rva":553824,"/size":0,"/vaddr":6443004768,"@id":"?GetChamberSidFromId@NetWPHelper@@YAJPEBGPEAPEAG@Z"}

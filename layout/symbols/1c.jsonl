@@ -60,7 +60,7 @@
 {"/rva":1888304,"/size":0,"/vaddr":6444339248,"@id":"??_C@_0CK@LCDPBFMC@SHELL32_CMountPoint_WantAutorunU@"}
 {"/rva":2147952,"/size":0,"/vaddr":6444598896,"@id":"??_C@_0EC@JMAEHJFE@PolicyManager_GetDeviceLockPolic@"}
 {"/rva":2064400,"/size":0,"/vaddr":6444515344,"@id":"??_C@_0L@GGIJLCOK@FaxGetJobA?$AA@"}
-{"/rva":2325608,"/size":0,"/vaddr":6444776552,"@id":"??_C@_0N@BCAFEKCH@DispName?5?$CFws?$AA@"}
+{"/rva":2325624,"/size":0,"/vaddr":6444776568,"@id":"??_C@_0N@BCAFEKCH@DispName?5?$CFws?$AA@"}
 {"/rva":2216848,"/size":0,"/vaddr":6444667792,"@id":"??_C@_0N@HADBEMKH@SendMessageW?$AA@"}
 {"/rva":2124320,"/size":0,"/vaddr":6444575264,"@id":"??_C@_0N@HDLEHODF@DirFindEntry?$AA@"}
 {"/rva":1844088,"/size":0,"/vaddr":6444295032,"@id":"??_C@_0N@KEGONIAG@NtGdiEllipse?$AA@"}

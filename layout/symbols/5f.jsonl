@@ -1,4 +1,4 @@
-{"/rva":2324664,"/size":0,"/vaddr":6444775608,"@id":"??_C@_04CFILNOL@com1?$AA@"}
+{"/rva":2324652,"/size":0,"/vaddr":6444775596,"@id":"??_C@_04CFILNOL@com1?$AA@"}
 {"/rva":2124136,"/size":0,"/vaddr":6444575080,"@id":"??_C@_0BA@EPMGMIIH@DirProtectEntry?$AA@"}
 {"/rva":1867832,"/size":0,"/vaddr":6444318776,"@id":"??_C@_0BA@GOJDDEGO@GetWindowRgnBox?$AA@"}
 {"/rva":1794384,"/size":0,"/vaddr":6444245328,"@id":"??_C@_0BA@IEBAGDBO@SHIsChildOrSelf?$AA@"}
@@ -89,7 +89,7 @@
 {"/rva":2311720,"/size":0,"/vaddr":6444762664,"@id":"??_C@_1BM@LKJGNIEF@?$AAs?$AAP?$AAo?$AAs?$AAi?$AAt?$AAi?$AAv?$AAe?$AAS?$AAi?$AAg?$AAn?$AA?$AA@"}
 {"/rva":1745056,"/size":0,"/vaddr":6444196000,"@id":"??_C@_1DM@EIIGPCD@?$AAP?$AAe?$AAn?$AAd?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAR?$AAe?$AAn?$AAa?$AAm?$AAe?$AAO?$AAp?$AAe?$AAr?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":1737552,"/size":0,"/vaddr":6444188496,"@id":"??_C@_1FG@OIKMDGPO@?$AAT?$AAM?$AAP?$AA?$AA?$AAB?$AAA?$AAC?$AAK?$AAU?$AAP?$AA?$AA?$AAI?$AAN?$AAI?$AA?$AA?$AAF?$AAI?$AAN?$AAD?$AA?$AA?$AAG?$AAM?$AAE?$AAM?$AA?$AA?$AAL?$AAM?$AAE?$AAM?$AA?$AA?$AAE?$AAN@"}
-{"/rva":2300864,"/size":0,"/vaddr":6444751808,"@id":"??_C@_1M@PIOKAOOO@?$AAl?$AAp?$AAt?$AA1?$AA?4?$AA?$AA@"}
+{"/rva":2300896,"/size":0,"/vaddr":6444751840,"@id":"??_C@_1M@PIOKAOOO@?$AAl?$AAp?$AAt?$AA1?$AA?4?$AA?$AA@"}
 {"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"?KerbClientBuildAsReqAuthenticator@@YAJPEAU_KERB_ENCRYPTION_KEY@@0PEAUKERB_ADJUSTED_TIME@@PEAUKERB_PA_DATA@@@Z"}
 {"/rva":567584,"/size":0,"/vaddr":6443018528,"@id":"?api_ms_win_core_winrt_string_l1_1_0_HSTRING_UserSize@@YAKPEAKKPEAPEAUHSTRING__@@@Z"}
 {"/rva":1908352,"/size":0,"/vaddr":6444359296,"@id":"?registryToApiSetTypeTable@SettingsTypeSystem@@1QBUtag_RegistryTypeToApiSetTypeTableEntry@1@B"}

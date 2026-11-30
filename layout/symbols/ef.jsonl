@@ -1,7 +1,7 @@
 {"/procedure_size":226,"/rva":888676,"/size":226,"/vaddr":6443339620,"@id":"<lambda_cb68dd66dde55f3155a4758b2bcf9086>::operator()"}
 {"/rva":278508,"/size":56,"/vaddr":6442729452,"@id":"??4?$AutoPtr@U_SID@@$1??$AutoPtrDeallocate@U_SID@@@Common@@YAXPEAU1@@Z@Common@@QEAAPEAU_SID@@PEAU2@@Z"}
 {"/rva":2289620,"/size":0,"/vaddr":6444740564,"@id":"??_C@_04HMPAHLHO@?4pps?$AA@"}
-{"/rva":2324768,"/size":0,"/vaddr":6444775712,"@id":"??_C@_04MNNPFCIK@lpt7?$AA@"}
+{"/rva":2324784,"/size":0,"/vaddr":6444775728,"@id":"??_C@_04MNNPFCIK@lpt7?$AA@"}
 {"/rva":2244864,"/size":0,"/vaddr":6444695808,"@id":"??_C@_07BOCBCCNK@EvtNext?$AA@"}
 {"/rva":2110624,"/size":0,"/vaddr":6444561568,"@id":"??_C@_07CFFLKINJ@DMOEnum?$AA@"}
 {"/rva":2308760,"/size":0,"/vaddr":6444759704,"@id":"??_C@_09FBNMMHMJ@Exception?$AA@"}

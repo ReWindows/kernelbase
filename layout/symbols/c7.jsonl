@@ -1,5 +1,5 @@
-{"/rva":2324632,"/size":0,"/vaddr":6444775576,"@id":"??_C@_02DJGKEECL@?4?4?$AA@"}
-{"/rva":2324656,"/size":0,"/vaddr":6444775600,"@id":"??_C@_04CJHFOOCI@com2?$AA@"}
+{"/rva":2324640,"/size":0,"/vaddr":6444775584,"@id":"??_C@_02DJGKEECL@?4?4?$AA@"}
+{"/rva":2324672,"/size":0,"/vaddr":6444775616,"@id":"??_C@_04CJHFOOCI@com2?$AA@"}
 {"/rva":1763864,"/size":0,"/vaddr":6444214808,"@id":"??_C@_09KECPKCEO@CopyFileA?$AA@"}
 {"/rva":1852032,"/size":0,"/vaddr":6444302976,"@id":"??_C@_0BA@DMLEGLCO@PlayEnhMetaFile?$AA@"}
 {"/rva":2216808,"/size":0,"/vaddr":6444667752,"@id":"??_C@_0BA@EPPJKAGI@SetActiveWindow?$AA@"}
@@ -91,6 +91,7 @@
 {"/rva":123600,"/size":0,"/vaddr":6442574544,"@id":"?SetCapacity@ByteBuffer@Common@@QEAAJK@Z"}
 {"/rva":567696,"/size":0,"/vaddr":6443018640,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_DoesVolumeGroupApplyToEndpoint@@YAHPEBG0@Z"}
 {"/rva":567488,"/size":0,"/vaddr":6443018432,"@id":"?ext_ms_win_audiocore_policymanager_l1_1_0_AudioPolicyManagerExtension_SetAudioConfig@@YAJAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@_N@Z"}
+{"/rva":2519008,"/size":0,"/vaddr":6444969952,"@id":"?g_arModuleInfo@WARBIRD@@3PAU_MODULE_INFO@1@A"}
 {"/procedure_size":293,"/rva":43688,"/size":293,"/vaddr":6442494632,"@id":"ARI::GetStagedPackagePathForFullName"}
 {"/rva":1741360,"/size":0,"/vaddr":6444192304,"@id":"AccountDomainSids"}
 {"/rva":594848,"/size":144,"/vaddr":6443045792,"@id":"ArmFeatureUsageSubscriberFlushNotification"}

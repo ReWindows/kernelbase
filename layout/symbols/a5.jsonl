@@ -56,7 +56,7 @@
 {"/rva":1829920,"/size":0,"/vaddr":6444280864,"@id":"??_C@_0BO@BCOKAGF@DMCSP_DevDetail_GetDeviceName?$AA@"}
 {"/rva":2209072,"/size":0,"/vaddr":6444660016,"@id":"??_C@_0BO@DMPKHECO@TpmCertGetHealthCorrelationId?$AA@"}
 {"/rva":1991696,"/size":0,"/vaddr":6444442640,"@id":"??_C@_0BO@FAJHJCEK@GetApplicationLayoutDirection?$AA@"}
-{"/rva":2302056,"/size":0,"/vaddr":6444753000,"@id":"??_C@_0BP@CILAFHAL@AntiTheftCheckProtectionStatus?$AA@"}
+{"/rva":2302160,"/size":0,"/vaddr":6444753104,"@id":"??_C@_0BP@CILAFHAL@AntiTheftCheckProtectionStatus?$AA@"}
 {"/rva":1890240,"/size":0,"/vaddr":6444341184,"@id":"??_C@_0BP@MJCHINLM@SHELL32_IconOverlayManagerInit?$AA@"}
 {"/rva":2278344,"/size":0,"/vaddr":6444729288,"@id":"??_C@_0CB@NDCEIDN@WlanHostedNetworkFreeWCNSettings@"}
 {"/rva":1905736,"/size":0,"/vaddr":6444356680,"@id":"??_C@_0CC@GGBGACGI@NtDeleteWnfStateName?5?$CFws?5?$CFws?5?$CFul@"}
@@ -79,7 +79,7 @@
 {"/rva":2314384,"/size":0,"/vaddr":6444765328,"@id":"??_C@_15GOOCIIBI@?$AG?$CI?$AG?4?$AA?$AA@"}
 {"/rva":2314448,"/size":0,"/vaddr":6444765392,"@id":"??_C@_15IFNLOGKJ@?$AG?$CK?$AGI?$AA?$AA@"}
 {"/rva":2315480,"/size":0,"/vaddr":6444766424,"@id":"??_C@_15KOLCCKKM@?$AG4?$AGJ?$AA?$AA@"}
-{"/rva":2325264,"/size":0,"/vaddr":6444776208,"@id":"??_C@_1CK@MJNIIEJ@?$AAW?$AAr?$AAi?$AAt?$AAe?$AA?3?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":2325304,"/size":0,"/vaddr":6444776248,"@id":"??_C@_1CK@MJNIIEJ@?$AAW?$AAr?$AAi?$AAt?$AAe?$AA?3?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":2321360,"/size":0,"/vaddr":6444772304,"@id":"??_C@_1DI@BAEEFJHA@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?3?$AA?3?$AAS?$AAe?$AAt?$AAS?$AAt?$AAa?$AAt?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":2322064,"/size":0,"/vaddr":6444773008,"@id":"??_C@_1EG@JHLPMFDM@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AA?3?$AA?3?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAK@"}
 {"/rva":2301872,"/size":0,"/vaddr":6444752816,"@id":"??_C@_1IC@EIBAHNMB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}

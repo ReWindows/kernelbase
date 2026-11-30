@@ -31,7 +31,7 @@
 {"/rva":2093056,"/size":0,"/vaddr":6444544000,"@id":"??_C@_0BK@LEJEIPKP@CopyMimeAttachmentsToMapi?$AA@"}
 {"/rva":2166944,"/size":0,"/vaddr":6444617888,"@id":"??_C@_0BL@CPLNBNHH@RpcMgmtInqServerPrincNameA?$AA@"}
 {"/rva":2162480,"/size":0,"/vaddr":6444613424,"@id":"??_C@_0BL@KKCCIIPN@HamTerminateActivityHostEx?$AA@"}
-{"/rva":2302344,"/size":0,"/vaddr":6444753288,"@id":"??_C@_0BL@NIDNDABA@WHvEmulatorDestroyEmulator?$AA@"}
+{"/rva":2302280,"/size":0,"/vaddr":6444753224,"@id":"??_C@_0BL@NIDNDABA@WHvEmulatorDestroyEmulator?$AA@"}
 {"/rva":2183464,"/size":0,"/vaddr":6444634408,"@id":"??_C@_0BM@DOIMICKO@QueryCredentialsAttributesA?$AA@"}
 {"/rva":2072784,"/size":0,"/vaddr":6444523728,"@id":"??_C@_0BM@DOOCCPJJ@GdipCreateBitmapFromFileICM?$AA@"}
 {"/rva":1865360,"/size":0,"/vaddr":6444316304,"@id":"??_C@_0BM@JEOIPHPE@ProxyHelperClientInitialize?$AA@"}
