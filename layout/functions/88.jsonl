@@ -2,15 +2,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":42668,"/size":52,"@id":"?Equals@String@Common@@SAHPEBGK0K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68724,"/size":226,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WldpDeveloperMode@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79300,"/size":210,"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1033764,"/size":168,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033796,"/size":168,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42540,"/size":128,"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":732512,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757537,"/size":55,"@id":"BaseDllMapResourceIdW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":970928,"/size":68,"@id":"GetFallbackDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757569,"/size":55,"@id":"BaseDllMapResourceIdW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":970960,"/size":68,"@id":"GetFallbackDisplayName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469264,"/size":236,"@id":"GetUserOverrideWord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550496,"/size":128,"@id":"IsCharAlphaW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502948,"/size":72,"@id":"MapPredefinedRegistryHandleToIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1036736,"/size":144,"@id":"PathAddExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036768,"/size":144,"@id":"PathAddExtensionA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568752,"/size":14,"@id":"VariantInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1248576,"/size":17,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1232848,"/size":90,"@id":"lstrcpyn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1248608,"/size":17,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1232880,"/size":90,"@id":"lstrcpyn"}

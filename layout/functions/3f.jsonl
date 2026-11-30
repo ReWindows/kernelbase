@@ -2,23 +2,23 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":704340,"/size":48,"@id":"??4key_cache@TipRegistryStorage@details@tip@@QEAAAEAV0123@$$QEAV0123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584824,"/size":142,"@id":"?CreateSubKey@RegistryKey@Common@@QEAAJPEBGKKQEAU_SECURITY_ATTRIBUTES@@AEAVAutoHandleHKEY@2@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147748,"/size":206,"@id":"?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1116008,"/size":144,"@id":"?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1162620,"/size":328,"@id":"?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1116040,"/size":144,"@id":"?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1162652,"/size":328,"@id":"?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643696,"/size":36,"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761296,"/size":263,"@id":"BasepCopyFileExW$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761226,"/size":64,"@id":"CopyFileExW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761328,"/size":263,"@id":"BasepCopyFileExW$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761258,"/size":64,"@id":"CopyFileExW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346748,"/size":536,"@id":"CreateTransientLocales"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567984,"/size":16,"@id":"DsGetDcOpenW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541248,"/size":16,"@id":"GetCommandLineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444144,"/size":528,"@id":"GetFileInformationByHandleEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1103120,"/size":32,"@id":"GetPackageContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1230641,"/size":111,"@id":"GetVolumeInformationA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1103152,"/size":32,"@id":"GetPackageContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1230673,"/size":111,"@id":"GetVolumeInformationA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543860,"/size":236,"@id":"MapHalfKana"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1177808,"/size":48,"@id":"SetLastConsoleEventActive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1177840,"/size":48,"@id":"SetLastConsoleEventActive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457168,"/size":64,"@id":"StrIsIntlEqualW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548988,"/size":180,"@id":"WerpSetFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1215680,"/size":64,"@id":"Wow64SuspendThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1215712,"/size":64,"@id":"Wow64SuspendThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627107,"/size":18,"@id":"__imp_load_TermsrvOpenRegEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616736,"/size":197,"@id":"_invalid_parameter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1028420,"/size":260,"@id":"doexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1127792,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_511a88a8b5860933233e54584ef69cbd> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1028452,"/size":260,"@id":"doexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1127824,"/size":105,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_511a88a8b5860933233e54584ef69cbd> >::NotifyFailure"}

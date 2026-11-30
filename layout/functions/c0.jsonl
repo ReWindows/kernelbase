@@ -1,16 +1,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":647456,"/size":20,"@id":"?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683724,"/size":592,"@id":"??$ReportTestResult@$04$0EAAAAAAAAAAM@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1130796,"/size":780,"@id":"?GetProxyAppPackageFullNameSRCache@ReservedForLocalUse@@YAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1130828,"/size":780,"@id":"?GetProxyAppPackageFullNameSRCache@ReservedForLocalUse@@YAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153880,"/size":72,"@id":"?IsDosDrive@@YAHPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27240,"/size":418,"@id":"?PerformPathConsistencyChecks@AppIntegrityExtensions@@SAJPEBG00PEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311464,"/size":812,"@id":"BasepGetVolumeGUIDFromNTName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587160,"/size":668,"@id":"BasepMoveFileDelayed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509952,"/size":44,"@id":"CallbackMayRunLong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1248064,"/size":48,"@id":"CreateDUIWrapperFromResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1248096,"/size":48,"@id":"CreateDUIWrapperFromResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582624,"/size":80,"@id":"CreateStateLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452736,"/size":144,"@id":"GetFileSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519104,"/size":48,"@id":"HeapSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1041684,"/size":108,"@id":"OpenPredefinedKeyForSpecialAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1041716,"/size":108,"@id":"OpenPredefinedKeyForSpecialAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512192,"/size":168,"@id":"SetConsoleCtrlHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159840,"/size":276,"@id":"StrTrimW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568256,"/size":8,"@id":"`anonymous namespace'::LCIESerializable_UnpackWStr"}

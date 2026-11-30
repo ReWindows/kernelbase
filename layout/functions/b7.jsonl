@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1109052,"/size":140,"@id":"??$FormatName@DPEBD@ReservedForLocalUse@@YA_NPEBDIAEAIPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1109084,"/size":140,"@id":"??$FormatName@DPEBD@ReservedForLocalUse@@YA_NPEBDIAEAIPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657836,"/size":592,"@id":"??$ReportTestResult@$01$0CAAAAAAAAAAL@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":701888,"/size":356,"@id":"??0PersistedRegistryKeyPath@details@tip@@QEAA@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167288,"/size":120,"@id":"?FeedUntil@URL@@AEAAPEBGPEBGPEAVURL_STRING@@GGGG@Z"}
@@ -9,9 +9,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":539228,"/size":100,"@id":"BaseRegGetClassKeyValueState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311192,"/size":88,"@id":"CheckEnumFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353904,"/size":128,"@id":"CreateProcessW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1098992,"/size":640,"@id":"GetExtensionProperty2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1099024,"/size":640,"@id":"GetExtensionProperty2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453792,"/size":304,"@id":"QueryFullProcessImageNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1212016,"/size":256,"@id":"SetSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1212048,"/size":256,"@id":"SetSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496264,"/size":88,"@id":"_PrivCopyOffloadStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618670,"/size":18,"@id":"__imp_load_MIDL_user_free_Ext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627035,"/size":18,"@id":"__imp_load_TermsrvGetWindowsDirectoryA"}

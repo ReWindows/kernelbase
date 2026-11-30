@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39292,"/size":181,"@id":"??RRegValueItemFetcher@@QEAAJPEAGPEAKPEAW4tag_STATE_ITEM_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":764512,"/size":65536,"@id":"??__Fempty@?1??get_reports@TipRegistryAggregateResultsStorage@details@tip@@QEAAAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@XZ@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":764544,"/size":65536,"@id":"??__Fempty@?1??get_reports@TipRegistryAggregateResultsStorage@details@tip@@QEAAAEAV?$vector@UAggregateReport@details@tip@@U?$allocator@UAggregateReport@details@tip@@@details_abi@3@@std@@XZ@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27748,"/size":143,"@id":"?CaseInsensitiveStartsWith@String@Common@@SAJPEBG0PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532072,"/size":244,"@id":"?OpenSystemAppDataRoamingSubkey@StateSpace@@QEAAJKPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188976,"/size":272,"@id":"BaseGetNamedObjectDirectory"}
@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":569552,"/size":13,"@id":"BuildUniqueLinkName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566768,"/size":5,"@id":"CMP_WaitNoPendingInstallEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171056,"/size":104,"@id":"CreateEventExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1225968,"/size":96,"@id":"FindFirstChangeNotificationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1226000,"/size":96,"@id":"FindFirstChangeNotificationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92592,"/size":116,"@id":"GetCurrentPackageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386656,"/size":208,"@id":"GetQueuedCompletionStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385984,"/size":32,"@id":"GetSystemTimeAsFileTime"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":90004,"/size":158,"@id":"<lambda_54ea55b06f7fe596eb739e3598ac0933>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":962224,"/size":32,"@id":"??1last_error_context@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":962256,"/size":32,"@id":"??1last_error_context@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463452,"/size":141,"@id":"?Create@CryptoProvider@Common@@SAJPEAPEAV12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580024,"/size":232,"@id":"?EtwUpdatePackageStatusForUserError@Internal@ARI@@YAXPEBGPEAXJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521268,"/size":138,"@id":"?GetSharedLocalFolder@StateSpace@@QEAAJPEAGPEAI@Z"}
@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35072,"/size":208,"@id":"GetPackageFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552800,"/size":92,"@id":"ObjectCloseAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614288,"/size":80,"@id":"PathCanonicalizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1037088,"/size":320,"@id":"PathCommonPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1037120,"/size":320,"@id":"PathCommonPrefixA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208496,"/size":452,"@id":"RegCloseKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607620,"/size":548,"@id":"WriteConsoleOutputInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567328,"/size":32,"@id":"ubrk_open"}
-{"/cfg_edges":[],"/instructions":[],"/rva":937204,"/size":128,"@id":"wil_QueryFeatureState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":937236,"/size":128,"@id":"wil_QueryFeatureState"}

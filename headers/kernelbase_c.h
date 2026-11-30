@@ -3388,6 +3388,7 @@ extern "C" {
 // Export: GetEnrollmentAuthPolicy (ABI unverified)
 // Export: GetEnrollmentCurCryptoProvider (ABI unverified)
 // Export: GetEnrollmentPartnerOpaqueID (ABI unverified)
+// Export: GetEnrollmentTenantID (ABI unverified)
 // Export: GetEnrollmentType (ABI unverified)
 // Export: GetIUriPriv (ABI unverified)
 // Export: GetIUriPriv2 (ABI unverified)
