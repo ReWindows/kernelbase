@@ -19,6 +19,7 @@
 {"@id":"CryptStringToBinaryA","symbol_ids":["CryptStringToBinaryA"]}
 {"@id":"D3DKMTSetVidPnSourceHwProtection","symbol_ids":["D3DKMTSetVidPnSourceHwProtection"]}
 {"@id":"DevObjRestartDevices","symbol_ids":["DevObjRestartDevices"]}
+{"@id":"DmGetKeyFromContext","symbol_ids":["DmGetKeyFromContext"]}
 {"@id":"DsWriteAccountSpnA","symbol_ids":["DsWriteAccountSpnA"]}
 {"@id":"DuplicateTokenEx","symbol_ids":["DuplicateTokenEx"]}
 {"@id":"EditConditionalAceClaims","symbol_ids":["EditConditionalAceClaims"]}

@@ -19,7 +19,6 @@
 {"@id":"DsBindA","symbol_ids":["DsBindA"]}
 {"@id":"EncodeBase64W","symbol_ids":["EncodeBase64W"]}
 {"@id":"FDICopy","symbol_ids":["FDICopy"]}
-{"@id":"Feature_Servicing_IncorrectParametersInNtCreateFileFix__private_IsEnabled","symbol_ids":["Feature_Servicing_IncorrectParametersInNtCreateFileFix__private_IsEnabled"]}
 {"@id":"FreeModifyFeaturesResult","symbol_ids":["FreeModifyFeaturesResult"]}
 {"@id":"FwCreateLocalTempStore","symbol_ids":["FwCreateLocalTempStore"]}
 {"@id":"FwFreeObjects","symbol_ids":["FwFreeObjects"]}

@@ -11,6 +11,7 @@
 {"@id":"CreateHrtfEngineFactory","symbol_ids":["CreateHrtfEngineFactory"]}
 {"@id":"CreateURLMonikerEx","symbol_ids":["CreateURLMonikerEx"]}
 {"@id":"CryptXmlEnumAlgorithmInfo","symbol_ids":["CryptXmlEnumAlgorithmInfo"]}
+{"@id":"DmGenerateMaaAttestationClaims","symbol_ids":["DmGenerateMaaAttestationClaims"]}
 {"@id":"DsQuerySitesFree","symbol_ids":["DsQuerySitesFree"]}
 {"@id":"DusmSetUserDataPlan","symbol_ids":["DusmSetUserDataPlan"]}
 {"@id":"EscapeURL","symbol_ids":["EscapeURL"]}
