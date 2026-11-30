@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":413740,"/size":187,"@id":"?DuplicateObject@StateContainer@@QEAAJPEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265692,"/size":209,"@id":"?GetStateFolder@StateSpace@@QEAAJW4tag_STATE_PERSIST_ATTRIB@@PEAGPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":864772,"/size":168,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":864180,"/size":168,"@id":"?PathCchStripToRootA@@YAJPEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203340,"/size":132,"@id":"?SharedLocalIsEnabled@Policy@@SAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604493,"/size":55,"@id":"BaseDllMapResourceIdW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603901,"/size":55,"@id":"BaseDllMapResourceIdW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36752,"/size":80,"@id":"GetFallbackDisplayName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173552,"/size":240,"@id":"GetUserOverrideWord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357152,"/size":112,"@id":"IsCharAlphaW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468736,"/size":68,"@id":"MapPredefinedRegistryHandleToIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":867712,"/size":144,"@id":"PathAddExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536224,"/size":14,"@id":"VariantInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1068896,"/size":16,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1055456,"/size":89,"@id":"lstrcpyn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":952352,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_99f23f91b2286eab4e8edf882d0000b1> >::NotifyFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468720,"/size":68,"@id":"MapPredefinedRegistryHandleToIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867120,"/size":144,"@id":"PathAddExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536160,"/size":14,"@id":"VariantInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1068304,"/size":16,"@id":"`anonymous namespace'::IsoPrefixScopeQualifierToName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054864,"/size":89,"@id":"lstrcpyn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":951760,"/size":9,"@id":"wil::details::ThreadFailureCallbackFn<<lambda_99f23f91b2286eab4e8edf882d0000b1> >::NotifyFailure"}
