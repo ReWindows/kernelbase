@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":87628,"/size":100,"@id":"?DefaultBreakPath@@YAXPEAPEAGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749748,"/size":312,"@id":"?SerializeCapabilitiesAndAttributes@AppXMiniRepository@@AEAAJAEAVRegistryKey@Common@@QEAU_SID_AND_ATTRIBUTES@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247988,"/size":52,"@id":"?Verify@_DEPENDENCY_GRAPH@DependencyMiniRepository@ARI@@QEBAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731936,"/size":16,"@id":"ApplicationUserModelIdFromProductId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731888,"/size":16,"@id":"ApplicationUserModelIdFromProductId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173332,"/size":540,"@id":"BasepGetVolumeDosLetterNameFromNTName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138128,"/size":192,"@id":"CreateSemaphoreExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607184,"/size":64,"@id":"ForceSyncFgPolicyInternal"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":724192,"/size":128,"@id":"PublishStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448784,"/size":48,"@id":"SetSecurityDescriptorControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473696,"/size":176,"@id":"StmWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734528,"/size":96,"@id":"VerifyPackageId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734480,"/size":96,"@id":"VerifyPackageId"}

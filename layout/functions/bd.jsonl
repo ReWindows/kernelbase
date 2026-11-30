@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":629984,"/size":80,"@id":"IsCharDigitW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402288,"/size":176,"@id":"PathCchStripToRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706592,"/size":128,"@id":"PathIsSameRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814928,"/size":112,"@id":"SHGetThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814896,"/size":112,"@id":"SHGetThreadRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52496,"/size":172,"@id":"SetupAnsiOemCodeHashNodes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329024,"/size":128,"@id":"StrCmpNIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20020,"/size":156,"@id":"WaitForWerSvc"}

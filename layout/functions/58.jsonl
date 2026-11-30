@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":729352,"/size":96,"@id":"?DeleteSettingNode@StateAtom@@IEAAJPEAUStateAtomSetting@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729304,"/size":96,"@id":"?DeleteSettingNode@StateAtom@@IEAAJPEAUStateAtomSetting@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":748848,"/size":204,"@id":"?GetDevelopmentMode@AppXMiniRepository@@QEAAJPEBUCOMMON_STRING@Common@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430796,"/size":212,"@id":"?PackageIdBasicFromFamilyName@Internal@ARI@@YAJPEBGIPEAIPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8076,"/size":128,"@id":"?Register@StateChangeNotification@@SAJPEAVStateSpace@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740576,"/size":160,"@id":"AppXUpdatePackageCapabilities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740528,"/size":160,"@id":"AppXUpdatePackageCapabilities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319588,"/size":336,"@id":"BaseRegGetUserAndMachineClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497968,"/size":16,"@id":"CreateStorageItemFromShellItem_FullTrustCaller_ForPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679120,"/size":332,"@id":"GetCodePageDLLPathName"}

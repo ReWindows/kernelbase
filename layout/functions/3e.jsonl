@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":734016,"/size":256,"@id":"?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733968,"/size":256,"@id":"?LogDMRSectionNotFound@DependencyMiniRepository@ARI@@YAXPEBGJ_K0PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34664,"/size":44,"@id":"?ResultFromKnownLastError@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250160,"/size":52,"@id":"?Verify@_HEADER@DependencyMiniRepository@ARI@@QEBAJ_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397436,"/size":324,"@id":"BasepAddPrefixAlias"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416544,"/size":12,"@id":"FormatApplicationUserModelId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460736,"/size":144,"@id":"GetCalendarInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":776256,"/size":896,"@id":"GetCommState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735952,"/size":148,"@id":"GetPackagePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735904,"/size":148,"@id":"GetPackagePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357168,"/size":112,"@id":"GetProcessVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332704,"/size":48,"@id":"GetSystemDefaultLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166992,"/size":1392,"@id":"GetVolumeNameForRoot"}

@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":244872,"/size":92,"@id":"?BuildFilenameForPackageForUserSid@DependencyMiniRepository@ARI@@YAJPEAXPEBGPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737356,"/size":48,"@id":"?CleanupContextForChildProcess@?A0xb331d315@@YAXPEAGPEAX11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737308,"/size":48,"@id":"?CleanupContextForChildProcess@?A0xb331d315@@YAXPEAGPEAX11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":742412,"/size":248,"@id":"?GetFirstFindHandle@DirectoryTreeWalker@Common@@AEAAJPEAPEAXPEAPEAU_WIN32_FIND_DATAW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137936,"/size":192,"@id":"BaseFormatObjectAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257712,"/size":144,"@id":"GetCurrentPackageApplicationResourcesContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468144,"/size":432,"@id":"GetDiskFreeSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735744,"/size":208,"@id":"GetPackageFullNameFromToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735552,"/size":192,"@id":"GetPackageSecurityProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735696,"/size":208,"@id":"GetPackageFullNameFromToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735504,"/size":192,"@id":"GetPackageSecurityProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365456,"/size":64,"@id":"InitOnceBeginInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47304,"/size":100,"@id":"OpenSortingKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383392,"/size":96,"@id":"SetThreadPreferredUILanguages"}

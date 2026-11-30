@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":85564,"/size":164,"@id":"?BuildUrl@@YAJPEAU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198352,"/size":88,"@id":"?IsChildAppContainerSid@AppContainerRegistration@@CAJQEAXPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737500,"/size":148,"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737452,"/size":148,"@id":"?LogDMRExceptionDuringLoad@DependencyMiniRepository@ARI@@YAXPEBGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192928,"/size":1376,"@id":"?PreCreationExtension@CreateProcessExtensions@@SAJPEAXPEAUCOMMON_STRING@Common@@PEAU_SECURITY_CAPABILITIES@@PEAVErrorContext@1@PEAPEAU_APPX_PROCESS_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426592,"/size":96,"@id":"CheckTokenCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813040,"/size":128,"@id":"DrawGadgetTree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813008,"/size":96,"@id":"DrawGadgetTree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791040,"/size":400,"@id":"FindFirstFileExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24256,"/size":160,"@id":"GetAppDataFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60688,"/size":160,"@id":"GetDeviceDriverBaseNameA"}

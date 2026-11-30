@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":741688,"/size":120,"@id":"??1DirectoryTreeWalker@Common@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741684,"/size":120,"@id":"??1DirectoryTreeWalker@Common@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241016,"/size":1096,"@id":"?CreateSystemAppDataRoamingSubkey@StateSpace@@QEAAJPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237892,"/size":128,"@id":"?ParseVersion@ReservedForLocalUse@@YAJPEBGPEAUPACKAGE_VERSION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203460,"/size":84,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
