@@ -1,20 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1394388,"/size":389,"@id":"<lambda_289659d6286f51cdad0570fc9f7fae54>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1318888,"/size":169,"@id":"<lambda_857db541adc8db6f2f374b8e9a5c162b>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1110928,"/size":160,"@id":"??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1181412,"/size":60,"@id":"??$_Deallocate@$0BA@@std@@YAXPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1398964,"/size":389,"@id":"<lambda_289659d6286f51cdad0570fc9f7fae54>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1321112,"/size":169,"@id":"<lambda_857db541adc8db6f2f374b8e9a5c162b>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1110352,"/size":160,"@id":"??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1183572,"/size":60,"@id":"??$_Deallocate@$0BA@@std@@YAXPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119344,"/size":592,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543428,"/size":24,"@id":"?CloseHandleHelper@Common@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472284,"/size":176,"@id":"?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1648720,"/size":29,"@id":"AddGadgetMessageHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1129920,"/size":64,"@id":"GetPackageFamilyNameFromFilePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1045696,"/size":160,"@id":"GetSystemTimeAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1071776,"/size":64,"@id":"McGenEventUnregister_EventUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1302288,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1657104,"/size":29,"@id":"AddGadgetMessageHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1129344,"/size":64,"@id":"GetPackageFamilyNameFromFilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1045024,"/size":160,"@id":"GetSystemTimeAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071104,"/size":64,"@id":"McGenEventUnregister_EventUnregister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1304512,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163296,"/size":124,"@id":"StrCmpNA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":996672,"/size":352,"@id":"StrToInt64ExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1645824,"/size":24,"@id":"SystemFunction030"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1682278,"/size":29,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1662544,"/size":11,"@id":"WinBioGetDomainLogonSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1002896,"/size":1044,"@id":"_PrivCopyOffloadCapable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1736720,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1406096,"/size":479,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":995936,"/size":352,"@id":"StrToInt64ExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1654208,"/size":24,"@id":"SystemFunction030"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1690742,"/size":29,"@id":"WerpRegisterAppLocalDumpSubpath$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1671104,"/size":11,"@id":"WinBioGetDomainLogonSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1002160,"/size":1044,"@id":"_PrivCopyOffloadCapable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1749008,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1410672,"/size":479,"@id":"`anonymous namespace'::Remover::FindFirstFileW"}

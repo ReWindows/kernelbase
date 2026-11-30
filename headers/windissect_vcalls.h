@@ -208,6 +208,14 @@ inline void wistd____function____func_void____cdecl____uint64_t___void___cdecl__
     return function_ptr(self, p0);
 }
 
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+inline void tip2__details__test_data_interface_vslot_4_enhance_reporting(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    function_ptr(self, p0);
+}
+
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 inline void tip2__details__merged_data_struct__tip_AddDependencyToProcessPackageGraphInboxS_a3d058d0e05d6952_vslot_0_evaluate(void* self) {
     using Fn = void (*)(void*);
@@ -221,14 +229,6 @@ inline void tip2__details__merged_data_struct__tip_AddDependencyToProcessPackage
     using Fn = void (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    function_ptr(self, p0);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-inline void tip2__details__merged_data_struct__tip_AddDependencyToProcessPackageGraphInboxS_a3d058d0e05d6952_vslot_3_on_result(void* self, const void* p0) {
-    using Fn = void (*)(void*, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
     function_ptr(self, p0);
 }
 
