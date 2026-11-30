@@ -1,6 +1,7 @@
 {"@id":"?Log_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z","symbol_ids":["?Log_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"]}
 {"@id":"?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z","RtlStringCchCopyW"]}
 {"@id":"?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z","symbol_ids":["?VerifyTrustSidPresentOnFilesystemObject@TrustLabelAceHelpers@@SAJPEBGPEAX_NPEA_N@Z","TrustLabelAceHelpers::VerifyTrustSidPresentOnFilesystemObject"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"CompareStringA","symbol_ids":["CompareStringA"]}
 {"@id":"CreateCacheServerRpcBinding","symbol_ids":["CreateCacheServerRpcBinding","GetServerForPMP"]}
 {"@id":"EnumStateCopy","symbol_ids":["EnumStateCopy"]}

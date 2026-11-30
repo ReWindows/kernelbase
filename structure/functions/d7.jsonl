@@ -1,7 +1,9 @@
+{"@id":"??$RemoveTestFromVector@UStoredTestData@details@tip@@@details@tip@@YAXPEAUStoredTestData@01@AEAV?$vector_nothrow@V?$unique_ptr@UStoredTestData@details@tip@@U?$default_delete@UStoredTestData@details@tip@@@std@@@std@@@1@@Z","symbol_ids":["??$RemoveTestFromVector@UStoredTestData@details@tip@@@details@tip@@YAXPEAUStoredTestData@01@AEAV?$vector_nothrow@V?$unique_ptr@UStoredTestData@details@tip@@U?$default_delete@UStoredTestData@details@tip@@@std@@@std@@@1@@Z"]}
 {"@id":"??$ReportTestResult@$04$0M@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z","symbol_ids":["??$ReportTestResult@$04$0M@@TestInProductionTelemetry@details@tip@@SAXAEBUTipReportingInfo@@@Z"]}
 {"@id":"??_GStateContainer@@QEAAPEAXI@Z","symbol_ids":["??_GStateContainer@@QEAAPEAXI@Z"]}
 {"@id":"?CreateCacheMapIfNeeded@Common@@YAJXZ","symbol_ids":["?CreateCacheMapIfNeeded@Common@@YAJXZ"]}
 {"@id":"?GetByUserSid@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXW4CacheFlags@1234@AEAV1234@AEA_N@Z","symbol_ids":["?GetByUserSid@User_NoThrow@Entity@Cache@StateRepository@@SAJAEAVManager_NoThrow@34@PEAXW4CacheFlags@1234@AEAV1234@AEA_N@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z","symbol_ids":["?ReleaseMutex@details@wil@@YAXPEAX@Z"]}
 {"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z","symbol_ids":["?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z"]}
 {"@id":"?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
