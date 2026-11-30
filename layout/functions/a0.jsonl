@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":115808,"/size":224,"@id":"GetConsoleScreenBufferInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436272,"/size":128,"@id":"InitializeProcThreadAttributeList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662240,"/size":160,"@id":"UrlCanonicalizeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516832,"/size":15,"@id":"ldap_search_sW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516848,"/size":15,"@id":"ldap_search_sW"}

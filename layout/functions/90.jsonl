@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":460640,"/size":208,"@id":"GetPackageFullNameFromToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":759984,"/size":192,"@id":"GetPackageSecurityProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374576,"/size":64,"@id":"InitOnceBeginInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514560,"/size":18,"@id":"LsaIExtractTargetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514592,"/size":18,"@id":"LsaIExtractTargetInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":832900,"/size":36,"@id":"OpenCurrentUserInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131420,"/size":100,"@id":"OpenSortingKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516160,"/size":19,"@id":"PropVariantChangeType"}

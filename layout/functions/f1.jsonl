@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":778720,"/size":96,"@id":"?GetUnlockPolicyValue@@YAJPEBGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":762752,"/size":60,"@id":"?IsPublisherValid@ReservedForLocalUse@@YA_NPEBGAEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136624,"/size":216,"@id":"?StartDigest@CryptoProvider@Common@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841600,"/size":32,"@id":"AvSetMmThreadCharacteristicsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841552,"/size":32,"@id":"AvSetMmThreadCharacteristicsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631280,"/size":112,"@id":"GetAppliedGPOListInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481008,"/size":352,"@id":"GetDateFormatA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470224,"/size":96,"@id":"LocateXStateFeature"}
