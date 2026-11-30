@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":729108,"/size":132,"@id":"?DeleteSetting@StateAtom@@QEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198628,"/size":464,"@id":"?FamilyMonikerStringToSid@PackageSid@@SAJPEBUCOMMON_STRING@Common@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198628,"/size":458,"@id":"?FamilyMonikerStringToSid@PackageSid@@SAJPEBUCOMMON_STRING@Common@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229584,"/size":152,"@id":"?FormatPackageRelativeApplicationId@ReservedForLocalUse@@YA_NPEBGIPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739104,"/size":160,"@id":"?PackagePublisherIdFromPublisher@Internal@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":701716,"/size":184,"@id":"?PathCchRemoveFileSpecA@@YAJPEAD_K@Z"}
@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":451536,"/size":32,"@id":"GetCurrentProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176064,"/size":96,"@id":"GetDriveTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665796,"/size":52,"@id":"GetHiragana"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815760,"/size":48,"@id":"PSPropertyBag_ReadBOOL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815504,"/size":176,"@id":"PSPropertyBag_ReadType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496528,"/size":10,"@id":"NetpLoadFullJoinState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815760,"/size":10,"@id":"PSPropertyBag_ReadBOOL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428144,"/size":100,"@id":"QueryMemoryResourceNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419556,"/size":60,"@id":"RemoveUnitFromList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419904,"/size":152,"@id":"SetFileInformationByHandle"}

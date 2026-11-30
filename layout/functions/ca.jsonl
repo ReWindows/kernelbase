@@ -1,8 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":229736,"/size":596,"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9496,"/size":228,"@id":"?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229736,"/size":588,"@id":"?Create@StateSpace@@SAJPEBG0PEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9496,"/size":222,"@id":"?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448736,"/size":72,"@id":"DeleteTimerQueueEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421712,"/size":76,"@id":"FreeLibraryAndExitThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147984,"/size":96,"@id":"GetModuleHandleExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416144,"/size":76,"@id":"GetNLSVersionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324024,"/size":444,"@id":"LookupRedirectionNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211836,"/size":612,"@id":"NullTerminateRegExpandSzString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718128,"/size":23,"@id":"PsspMapNtPriorityToWin32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497632,"/size":16,"@id":"SampWriteEventLog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485392,"/size":128,"@id":"__tailMerge_ext_ms_win_kernel32_quirks_l1_1_0_dll"}

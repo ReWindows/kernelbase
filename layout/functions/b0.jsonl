@@ -3,6 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":350752,"/size":128,"@id":"AccessCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":810208,"/size":32,"@id":"AcmEngineCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68224,"/size":48,"@id":"BaseDllFreeResourceId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497904,"/size":10,"@id":"CoGetContextToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372080,"/size":176,"@id":"CreateIoCompletionPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769648,"/size":16,"@id":"GetEightBitStringToUnicodeSizeRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425568,"/size":64,"@id":"GetSecurityDescriptorGroup"}
@@ -10,4 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":634608,"/size":176,"@id":"ParseURLA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163136,"/size":176,"@id":"PathSearchAndQualifyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393072,"/size":32,"@id":"RegDeleteKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772633,"/size":36,"@id":"SignalObjectAndWait$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757784,"/size":128,"@id":"Template_jqq"}

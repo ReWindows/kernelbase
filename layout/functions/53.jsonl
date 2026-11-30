@@ -1,9 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":614292,"/size":336,"@id":"BasepCopyGetSMBCAChunkInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819440,"/size":11,"@id":"GetPortFromUrlScheme"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668176,"/size":100,"@id":"GetWCDecomposedSBErr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331232,"/size":448,"@id":"GlobalMemoryStatusEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":812672,"/size":48,"@id":"MultiByteToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174432,"/size":112,"@id":"OpenCodePageKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772160,"/size":192,"@id":"OpenWaitableTimerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19776,"/size":244,"@id":"RaiseFailFastException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497664,"/size":6,"@id":"SceCloseProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446064,"/size":160,"@id":"SetConsoleTitleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20176,"/size":208,"@id":"SignalStartWerSvc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811824,"/size":31,"@id":"StgConvertPropertyToVariant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498896,"/size":15,"@id":"WSCInstallProviderAndChains64_32"}

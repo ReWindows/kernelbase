@@ -8,6 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":676720,"/size":108,"@id":"GetUILanguageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":753632,"/size":80,"@id":"IsDeveloperModePolicyApplied"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686336,"/size":116,"@id":"IsValidNLSVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504831,"/size":32,"@id":"LocalReAlloc$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716576,"/size":128,"@id":"PssWalkMarkerCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785376,"/size":64,"@id":"RemoveDirectoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393440,"/size":16,"@id":"SHRegDeleteUSValueW"}

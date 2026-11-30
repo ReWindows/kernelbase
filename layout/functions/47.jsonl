@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":497840,"/size":16,"@id":"?CStdAsyncStubBuffer2_Connect@@YAJPEAUIRpcStubBuffer@@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202616,"/size":148,"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497840,"/size":6,"@id":"?CStdAsyncStubBuffer2_Connect@@YAJPEAUIRpcStubBuffer@@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202616,"/size":142,"@id":"?GetCurrentUserSid@SidHelper@Common@@SAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703600,"/size":240,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772912,"/size":112,"@id":"DebugActiveProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148208,"/size":64,"@id":"GetModuleHandleW"}

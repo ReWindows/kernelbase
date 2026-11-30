@@ -1,11 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":631896,"/size":24,"@id":"?EraseMarkedText@URL_STRING@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":748940,"/size":180,"@id":"?GetMultiStringValue@RegistryKey@Common@@QEAAJPEBGPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230780,"/size":292,"@id":"?PackageFamilyNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230780,"/size":277,"@id":"?PackageFamilyNameFromId@Internal@ARI@@YAJPEBUPACKAGE_ID@@PEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":701404,"/size":152,"@id":"?PathCchIsRootA@@YAHPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618008,"/size":536,"@id":"BasepWriteRestartState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496336,"/size":16,"@id":"AutoTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618008,"/size":463,"@id":"BasepWriteRestartState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439264,"/size":360,"@id":"CreateFiberEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693792,"/size":48,"@id":"FillConsoleOutputAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813312,"/size":32,"@id":"FmsGetCurrentFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813312,"/size":15,"@id":"FmsGetCurrentFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766672,"/size":48,"@id":"FreeUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":780928,"/size":192,"@id":"GetClientDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354628,"/size":332,"@id":"GetNumberFormatWorker"}

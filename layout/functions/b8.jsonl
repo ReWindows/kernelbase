@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":88424,"/size":68,"@id":"?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88424,"/size":62,"@id":"?BreakFragment@@YAXPEBQEBGPEAU_UrlParts@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446576,"/size":48,"@id":"AllocateLocallyUniqueId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320448,"/size":736,"@id":"BaseRegOpenClassKeyFromLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334736,"/size":32,"@id":"EnumProcessModules"}

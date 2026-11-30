@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":232400,"/size":960,"@id":"?PackageIdBasicFromFullName@Internal@ARI@@YAJPEBGIPEAIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232400,"/size":939,"@id":"?PackageIdBasicFromFullName@Internal@ARI@@YAJPEBGIPEAIPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467156,"/size":216,"@id":"CsrBasepSetClientTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477472,"/size":100,"@id":"DsGetDomainControllerInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362976,"/size":224,"@id":"GetCurrentPackageId"}
@@ -14,3 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":490448,"/size":32,"@id":"__imp_load_EfsClientFreeProtectorList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487296,"/size":32,"@id":"__imp_load_WerRegisterFileWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491056,"/size":32,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerDeriveSidFromMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498976,"/size":15,"@id":"htons"}

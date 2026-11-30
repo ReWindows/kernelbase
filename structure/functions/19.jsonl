@@ -3,9 +3,11 @@
 {"@id":"?NextChar@URL@@AEAAPEBGPEBG@Z","symbol_ids":["?NextChar@URL@@AEAAPEBGPEBG@Z"]}
 {"@id":"?SetLength@StringBufferBuilder@Common@@UEAAJK@Z","symbol_ids":["?SetLength@StringBufferBuilder@Common@@UEAAJK@Z"]}
 {"@id":"ConsoleCommitState","symbol_ids":["ConsoleCommitState"]}
+{"@id":"D3D10CreateDevice1","symbol_ids":["D3D10CreateDevice1","OleCreateFromData"]}
 {"@id":"GetDateFormatInternal","symbol_ids":["GetDateFormatInternal"]}
 {"@id":"GetRegistryExtensionFlags","symbol_ids":["GetRegistryExtensionFlags"]}
 {"@id":"GetThreadIdealProcessorEx","symbol_ids":["GetThreadIdealProcessorEx"]}
+{"@id":"IsDeviceAtUserJoined","symbol_ids":["IsDeviceAtUserJoined","IsDeviceJoined"]}
 {"@id":"IsTokenRestricted","symbol_ids":["IsTokenRestricted"]}
 {"@id":"LCMapStringEx","symbol_ids":["LCMapStringEx"]}
 {"@id":"NlsPadInt64ToUnicodeStr","symbol_ids":["NlsPadInt64ToUnicodeStr"]}
