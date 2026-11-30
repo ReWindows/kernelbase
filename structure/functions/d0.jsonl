@@ -5,6 +5,7 @@
 {"@id":"?_Xlength_error@std@@YAXPEBD@Z","symbol_ids":["?_Xlength_error@std@@YAXPEBD@Z"]}
 {"@id":"BaseSetDnsName","symbol_ids":["BaseSetDnsName"]}
 {"@id":"DsGetDcSiteCoverageW","symbol_ids":["DsGetDcSiteCoverageW"]}
+{"@id":"FeatureServicing_45389246_EnableKey","symbol_ids":["FeatureServicing_45389246_EnableKey"]}
 {"@id":"GetSecurityDescriptorOwner","symbol_ids":["GetSecurityDescriptorOwner"]}
 {"@id":"LoadStringW","symbol_ids":["LoadStringW"]}
 {"@id":"LocalOpenDynData","symbol_ids":["LocalOpenDynData","RegLoadMUIStringA","SfpDeleteCatalog","SfpInstallCatalog"]}

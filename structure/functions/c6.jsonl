@@ -12,6 +12,7 @@
 {"@id":"CloseState","symbol_ids":["CloseState"]}
 {"@id":"CryptGetDefaultProviderW","symbol_ids":["CryptGetDefaultProviderW"]}
 {"@id":"EnumDateFormatsW","symbol_ids":["EnumDateFormatsW"]}
+{"@id":"Feature_Servicing_Kernel_DMA_Compliance__private_IsEnabled","symbol_ids":["Feature_Servicing_Kernel_DMA_Compliance__private_IsEnabled"]}
 {"@id":"GetFileSecurityW","symbol_ids":["GetFileSecurityW"]}
 {"@id":"GetNLSVersion","symbol_ids":["GetNLSVersion"]}
 {"@id":"InsertSortHashNode","symbol_ids":["InsertSortHashNode"]}
