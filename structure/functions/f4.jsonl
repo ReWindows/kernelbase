@@ -14,4 +14,3 @@
 {"@id":"PathMatchSingleSpec","symbol_ids":["PathMatchSingleSpec"]}
 {"@id":"RegRestoreKeyW","symbol_ids":["RegRestoreKeyW"]}
 {"@id":"SetCurrentDirectoryA","symbol_ids":["SetCurrentDirectoryA"]}
-{"@id":"wil_details_IsEnabledFallback","symbol_ids":["wil_details_IsEnabledFallback"]}
