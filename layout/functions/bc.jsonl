@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":359364,"/size":156,"@id":"IsValidExtensionWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92560,"/size":2032,"@id":"MultiByteToWideChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263808,"/size":48,"@id":"NlsIsUserDefaultLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848224,"/size":19,"@id":"PSGetNamedPropertyFromPropertyStorage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848160,"/size":19,"@id":"PSGetNamedPropertyFromPropertyStorage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157120,"/size":32,"@id":"PathCchCombine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":782664,"/size":164,"@id":"PerfpLookupInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411600,"/size":128,"@id":"QueryActCtxSettingsW"}

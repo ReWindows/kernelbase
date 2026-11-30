@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":786896,"/size":80,"@id":"AddResourceAttributeAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":786976,"/size":64,"@id":"AddScopedPolicyIDAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141652,"/size":36,"@id":"BasepValidateExtendedFlagsAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853344,"/size":14,"@id":"CoInternetFeatureValueInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853568,"/size":14,"@id":"CoInternetFeatureValueInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451760,"/size":112,"@id":"CreateProcessAsUserW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32592,"/size":32,"@id":"DefaultHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130096,"/size":188,"@id":"GetProcAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":744560,"/size":96,"@id":"GetStateContainerDepth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515088,"/size":15,"@id":"HlinkCreateFromMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515120,"/size":15,"@id":"HlinkCreateFromMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413532,"/size":124,"@id":"KIsUnlockSettingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520048,"/size":32,"@id":"LocalFree$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428480,"/size":56,"@id":"MakeSelfRelativeSD"}
@@ -20,8 +20,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17936,"/size":76,"@id":"RegisterStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":723808,"/size":144,"@id":"SHRegSetUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489792,"/size":160,"@id":"SetThreadGroupAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851168,"/size":34,"@id":"SqmGetSessionStartTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851152,"/size":34,"@id":"SqmGetSessionStartTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444208,"/size":48,"@id":"StrToIntExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":783568,"/size":120,"@id":"Template_jq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852848,"/size":24,"@id":"WdiCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852912,"/size":24,"@id":"WdiCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437952,"/size":208,"@id":"WriteStateContainerValue"}

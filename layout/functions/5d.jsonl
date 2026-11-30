@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343420,"/size":244,"@id":"?BuildServer@@YAJPEBU_UrlParts@@KPEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437624,"/size":40,"@id":"?CloseHandleHelper@Common@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845280,"/size":22,"@id":"AddGadgetMessageHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845328,"/size":22,"@id":"AddGadgetMessageHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403908,"/size":288,"@id":"BaseRegMapClassRegistrationKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408640,"/size":144,"@id":"GetSystemTimeAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":734352,"/size":80,"@id":"ProcessAppKeyEventInitFn"}
