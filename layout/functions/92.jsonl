@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":428192,"/size":416,"@id":"SetFileAttributesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34976,"/size":68,"@id":"UnsubscribeStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31424,"/size":192,"@id":"UpdatePackageStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518496,"/size":15,"@id":"UuidCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518480,"/size":15,"@id":"UuidCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733200,"/size":48,"@id":"WriteConsoleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508944,"/size":32,"@id":"__imp_load_DsGetDomainControllerInfoWWorker"}

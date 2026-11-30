@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":824912,"/size":96,"@id":"GetThreadIOPendingFlag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438720,"/size":32,"@id":"IsThreadAFiber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429488,"/size":336,"@id":"OpenFileById"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518240,"/size":4,"@id":"PropVariantToDoubleWithDefault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518208,"/size":4,"@id":"PropVariantToDoubleWithDefault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458752,"/size":64,"@id":"SetConsoleCursorPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":732480,"/size":80,"@id":"SetConsoleScreenBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513984,"/size":32,"@id":"__imp_load_BasepAppContainerEnvironmentExtension"}

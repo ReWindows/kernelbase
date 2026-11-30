@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":510624,"/size":20,"@id":"__imp_load_EfsClientFreeProtectorList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507632,"/size":32,"@id":"__imp_load_WerRegisterFileWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":774016,"/size":37,"@id":"`anonymous namespace'::CleanupContextForChildProcess#2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511648,"/size":32,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerDeriveSidFromMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519936,"/size":15,"@id":"htons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512032,"/size":32,"@id":"api_ms_win_appmodel_identity_l1_2_0_AppContainerDeriveSidFromMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519952,"/size":15,"@id":"htons"}
