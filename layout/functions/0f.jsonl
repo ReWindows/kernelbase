@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":492992,"/size":16,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772032,"/size":80,"@id":"CreateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628816,"/size":112,"@id":"StrCSpnIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629664,"/size":80,"@id":"StrIsIntlEqualA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509296,"/size":16,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807840,"/size":80,"@id":"CreateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458436,"/size":396,"@id":"LocalBaseRegLoadKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4756,"/size":140,"@id":"RtlStringCchCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657104,"/size":112,"@id":"StrCSpnIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657840,"/size":80,"@id":"StrIsIntlEqualA"}

@@ -9,4 +9,3 @@
 {"@id":"UnicodeOrASCIIFromUnicode","symbol_ids":["UnicodeOrASCIIFromUnicode"]}
 {"@id":"Wow64RedirectKeyPathInternal","symbol_ids":["Wow64RedirectKeyPathInternal"]}
 {"@id":"_GetMUIStringFromCache","symbol_ids":["_GetMUIStringFromCache"]}
-{"@id":"ext_ms_win_ntuser_mouse_l1_1_0_GetDoubleClickTime","symbol_ids":["ext_ms_win_ntuser_mouse_l1_1_0_GetDoubleClickTime"]}

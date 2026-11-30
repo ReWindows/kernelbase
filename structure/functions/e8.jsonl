@@ -1,5 +1,6 @@
 {"@id":"AllocateUserPhysicalPagesNuma","symbol_ids":["AllocateUserPhysicalPagesNuma"]}
 {"@id":"BasePrepareReasonContext","symbol_ids":["BasePrepareReasonContext"]}
+{"@id":"BasepCopyEncryptionIfNeeded","symbol_ids":["BasepCopyEncryptionIfNeeded"]}
 {"@id":"FindLocaleHashNode","symbol_ids":["FindLocaleHashNode"]}
 {"@id":"GetFileMUIPath","symbol_ids":["GetFileMUIPath"]}
 {"@id":"GetProductInfo","symbol_ids":["GetProductInfo"]}

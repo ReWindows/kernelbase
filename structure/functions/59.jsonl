@@ -8,6 +8,7 @@
 {"@id":"GetCurrentPackageFamilyName","symbol_ids":["GetCurrentPackageFamilyName"]}
 {"@id":"GetCurrentPackageResourcesContext","symbol_ids":["GetCurrentPackageResourcesContext"]}
 {"@id":"GetModuleFileNameW","symbol_ids":["GetModuleFileNameW"]}
+{"@id":"GetSystemWow64Directory2A","symbol_ids":["GetSystemWow64Directory2A"]}
 {"@id":"IsValidCalendarType","symbol_ids":["IsValidCalendarType"]}
 {"@id":"NlsProcessInitialize","symbol_ids":["NlsProcessInitialize"]}
 {"@id":"PathCchSkipRoot","symbol_ids":["PathCchSkipRoot"]}

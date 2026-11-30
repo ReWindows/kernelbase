@@ -10,6 +10,7 @@
 {"@id":"EnumFindResource","symbol_ids":["EnumFindResource"]}
 {"@id":"EnumProcesses","symbol_ids":["EnumProcesses","K32EnumProcesses"]}
 {"@id":"GetSharedLocalFolder","symbol_ids":["GetSharedLocalFolder"]}
+{"@id":"KIsSideloadingEnabled","symbol_ids":["KIsSideloadingEnabled"]}
 {"@id":"PathRelativePathToA","symbol_ids":["PathRelativePathToA"]}
 {"@id":"PeekConsoleInputW","symbol_ids":["PeekConsoleInputW"]}
 {"@id":"PerfpCreateQueryItem","symbol_ids":["PerfpCreateQueryItem"]}

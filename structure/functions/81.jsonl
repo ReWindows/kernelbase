@@ -12,5 +12,4 @@
 {"@id":"PerfpGetStringSize","symbol_ids":["PerfpGetStringSize"]}
 {"@id":"SearchPathW","symbol_ids":["SearchPathW"]}
 {"@id":"WerUnregisterMemoryBlock","symbol_ids":["WerUnregisterMemoryBlock"]}
-{"@id":"Wow64NtQueryValueKey","symbol_ids":["Wow64NtQueryValueKey"]}
 {"@id":"_initterm","symbol_ids":["_initterm"]}

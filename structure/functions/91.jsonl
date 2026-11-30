@@ -1,4 +1,3 @@
 {"@id":"?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z","symbol_ids":["?PackageFullNameFromProductId@Internal@ARI@@YAJPEBU_GUID@@_KPEAIPEAG@Z"]}
 {"@id":"GetPhysicallyInstalledSystemMemory","symbol_ids":["GetPhysicallyInstalledSystemMemory"]}
 {"@id":"Internal_EnumSystemCodePages","symbol_ids":["Internal_EnumSystemCodePages"]}
-{"@id":"RetrieveFinalPathName","symbol_ids":["RetrieveFinalPathName"]}

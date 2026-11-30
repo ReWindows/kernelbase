@@ -1,4 +1,5 @@
 {"@id":"?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z","symbol_ids":["?ReadSetting@StateAtom@@IEBAJPEBGPEAW4tag_STATE_VALUE_TYPE@@PEAIPEAPEBX@Z"]}
+{"@id":"BasepBaseCopyStreamStartActivity","symbol_ids":["BasepBaseCopyStreamStartActivity"]}
 {"@id":"BasepIoCompletion","symbol_ids":["BasepIoCompletion"]}
 {"@id":"CloseAllProcessHandles","symbol_ids":["CloseAllProcessHandles"]}
 {"@id":"GetCustomAccentLoadStatus","symbol_ids":["GetCustomAccentLoadStatus"]}

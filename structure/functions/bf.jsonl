@@ -1,4 +1,3 @@
-{"@id":"BaseRegSetValueInternal","symbol_ids":["BaseRegSetValueInternal"]}
 {"@id":"DisconnectNamedPipe","symbol_ids":["DisconnectNamedPipe"]}
 {"@id":"GetSystemTimes","symbol_ids":["GetSystemTimes"]}
 {"@id":"ReadConsoleInputExA","symbol_ids":["ReadConsoleInputExA"]}

@@ -4,6 +4,7 @@
 {"@id":"AddDllDirectory","symbol_ids":["AddDllDirectory"]}
 {"@id":"CharPrevA","symbol_ids":["CharPrevA"]}
 {"@id":"GetDynamicTimeZoneInformationRaw","symbol_ids":["GetDynamicTimeZoneInformationRaw"]}
+{"@id":"IsGlobalizationUserSettingsKeyRedirected","symbol_ids":["IsGlobalizationUserSettingsKeyRedirected"]}
 {"@id":"PackageNameAndPublisherIdFromFamilyName","symbol_ids":["PackageNameAndPublisherIdFromFamilyName"]}
 {"@id":"SHRegGetUSValueA","symbol_ids":["SHRegGetUSValueA"]}
 {"@id":"SetLocaleInfoW","symbol_ids":["SetLocaleInfoW"]}

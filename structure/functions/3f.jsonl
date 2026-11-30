@@ -1,6 +1,5 @@
 {"@id":"?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z","symbol_ids":["?EscapeSegmentsGetNeededSize@@YAKPEAGKK@Z"]}
 {"@id":"?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z","symbol_ids":["?EtwUpdatePackageStatusSuccess@Internal@ARI@@YAXPEBGII@Z"]}
-{"@id":"?SchemeTypeFromStringW@@YA?AW4URL_SCHEME@@PEBGK@Z","symbol_ids":["?SchemeTypeFromStringW@@YA?AW4URL_SCHEME@@PEBGK@Z"]}
 {"@id":"CreateTransientLocales","symbol_ids":["CreateTransientLocales"]}
 {"@id":"GetCommandLineA","symbol_ids":["GetCommandLineA"]}
 {"@id":"GetFileInformationByHandleEx","symbol_ids":["GetFileInformationByHandleEx"]}

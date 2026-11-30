@@ -5,6 +5,7 @@
 {"@id":"DestroySortingGlobals","symbol_ids":["DestroySortingGlobals"]}
 {"@id":"GetFullPathNameA","symbol_ids":["GetFullPathNameA"]}
 {"@id":"GetNameHashValue","symbol_ids":["GetNameHashValue"]}
+{"@id":"LoadEnclaveData","symbol_ids":["LoadEnclaveData"]}
 {"@id":"PathAllocCanonicalize","symbol_ids":["PathAllocCanonicalize"]}
 {"@id":"ReadConsoleInputExW","symbol_ids":["ReadConsoleInputExW"]}
 {"@id":"SetLastError","symbol_ids":["SetLastError"]}

@@ -4,6 +4,7 @@
 {"@id":"BaseFreeAppCompatDataForProcess","symbol_ids":["BaseFreeAppCompatDataForProcess"]}
 {"@id":"BasepCsvEnableDirectIO","symbol_ids":["BasepCsvEnableDirectIO"]}
 {"@id":"BasepLoadLibraryAsDataFileInternal","symbol_ids":["BasepLoadLibraryAsDataFileInternal"]}
+{"@id":"CreateEnclave","symbol_ids":["CreateEnclave"]}
 {"@id":"GetCurrentPackageContext","symbol_ids":["GetCurrentPackageContext"]}
 {"@id":"GetSortHashValue","symbol_ids":["GetSortHashValue"]}
 {"@id":"IStream_ReadStrLong","symbol_ids":["IStream_ReadStrLong","IndexedDB_BrowserQuota_GetSpaceConsumption","RegisterCurrentWindowChangeListener","SHCreateAssociationRegistration","SHCreateStartModelWithStockFactory","SHCreateViewPinUnpinControllerWithStockFactory"]}
@@ -14,4 +15,3 @@
 {"@id":"SHCoCreateInstance","symbol_ids":["SHCoCreateInstance"]}
 {"@id":"SetupComm","symbol_ids":["SetupComm"]}
 {"@id":"SubscribeStateChangeNotification","symbol_ids":["SubscribeStateChangeNotification"]}
-{"@id":"_guard_check_icall","symbol_ids":["_guard_check_icall"]}

@@ -10,7 +10,6 @@
 {"@id":"OpenEventW","symbol_ids":["OpenEventW"]}
 {"@id":"OpenProcessToken","symbol_ids":["OpenProcessToken"]}
 {"@id":"PathIsUNCEx","symbol_ids":["PathIsUNCEx"]}
-{"@id":"QueryValueInternalW","symbol_ids":["QueryValueInternalW"]}
 {"@id":"SetNamedPipeHandleState","symbol_ids":["SetNamedPipeHandleState"]}
 {"@id":"SetThreadIdealProcessorEx","symbol_ids":["SetThreadIdealProcessorEx"]}
 {"@id":"ValStateSetPhysicalIndexFromLogical","symbol_ids":["ValStateSetPhysicalIndexFromLogical"]}

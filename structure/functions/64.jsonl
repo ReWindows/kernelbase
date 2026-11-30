@@ -7,6 +7,7 @@
 {"@id":"GetLCIDFromTransientLanguageKey","symbol_ids":["GetLCIDFromTransientLanguageKey"]}
 {"@id":"GetThreadPriority","symbol_ids":["GetThreadPriority"]}
 {"@id":"HashData","symbol_ids":["HashData"]}
+{"@id":"LocalBaseRegDeleteKeyEx","symbol_ids":["LocalBaseRegDeleteKeyEx"]}
 {"@id":"NlsSqmUnspecifiedLocaleName","symbol_ids":["NlsSqmUnspecifiedLocaleName"]}
 {"@id":"RegKrnSetDllHasThreadStateGlobal","symbol_ids":["RegKrnSetDllHasThreadStateGlobal"]}
 {"@id":"SetCommTimeouts","symbol_ids":["SetCommTimeouts"]}

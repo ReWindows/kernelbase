@@ -1,7 +1,5 @@
 {"@id":"?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?DefaultFindNextCallback@DirectoryTreeWalker@Common@@CAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"]}
-{"@id":"BaseRegDeleteKeyExInternal","symbol_ids":["BaseRegDeleteKeyExInternal"]}
 {"@id":"InitializeContext","symbol_ids":["InitializeContext"]}
-{"@id":"LocalBaseRegCloseKey","symbol_ids":["LocalBaseRegCloseKey"]}
 {"@id":"LocalOpenCurrentUserLocalSettings","symbol_ids":["LocalOpenCurrentUserLocalSettings"]}
 {"@id":"SetEnvironmentVariableA","symbol_ids":["SetEnvironmentVariableA"]}
 {"@id":"SortGetHashCode","symbol_ids":["SortGetHashCode"]}

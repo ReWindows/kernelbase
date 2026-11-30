@@ -1,5 +1,4 @@
 {"@id":"?FormatName@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z","symbol_ids":["?FormatName@ReservedForLocalUse@@YA_NPEBGIAEAIPEAG@Z"]}
-{"@id":"?Push@FindDataStack@@QEAAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["?Push@FindDataStack@@QEAAJPEAX0PEAU_WIN32_FIND_DATAW@@@Z"]}
 {"@id":"BasepDisableLocalFileBuffering","symbol_ids":["BasepDisableLocalFileBuffering"]}
 {"@id":"BasepIsCopyCancelled","symbol_ids":["BasepIsCopyCancelled"]}
 {"@id":"FreeEnvironmentStringsA","symbol_ids":["FreeEnvironmentStringsA","FreeEnvironmentStringsW","PerfpFree"]}

@@ -1,4 +1,3 @@
-{"@id":"?EdpCheckIsDpapiNgEntId@@YA_NPEBG@Z","symbol_ids":["?EdpCheckIsDpapiNgEntId@@YA_NPEBG@Z","?EdpCheckIsRmsEntId@@YA_NPEBGPEAPEBG@Z","CanOverrideScaleFactor","DoesAppProtocolRequireLegacyDecode","GetIsImmersiveColorUsingHighContrast","GetIsImmersiveExpression","SHIsLauncherSizedForced"]}
 {"@id":"?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z","symbol_ids":["?IsStringProhibitedContains@ReservedForLocalUse@@YA_NIPEBG@Z"]}
 {"@id":"CeipIsOptedIn","symbol_ids":["CeipIsOptedIn"]}
 {"@id":"EnumDynamicTimeZoneInformation","symbol_ids":["EnumDynamicTimeZoneInformation"]}
@@ -10,4 +9,5 @@
 {"@id":"StringIsGUIDWorker","symbol_ids":["StringIsGUIDWorker"]}
 {"@id":"ValidateStringArray","symbol_ids":["ValidateStringArray"]}
 {"@id":"__imp_load_BaseRegGetVersion","symbol_ids":["__imp_load_BaseRegGetVersion"]}
+{"@id":"__imp_load_GetEnterpriseActionForCopy","symbol_ids":["__imp_load_GetEnterpriseActionForCopy"]}
 {"@id":"ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetPlaceholderStatesFromFileAttributesAndReparsePointTag","symbol_ids":["ext_ms_win_shell_exports_internal_l1_1_0_SHELL32_GetPlaceholderStatesFromFileAttributesAndReparsePointTag"]}

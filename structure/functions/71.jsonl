@@ -1,7 +1,6 @@
 {"@id":"?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z","symbol_ids":["?LogDMRDuplicateSectionFound@DependencyMiniRepository@ARI@@YAXPEBGJ_KI0PEBX@Z"]}
 {"@id":"?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z","symbol_ids":["?SHPathCreateFromUrl@@YAJPEBGPEAVShStrW@@K@Z"]}
 {"@id":"AllocateUserPhysicalPages","symbol_ids":["AllocateUserPhysicalPages"]}
-{"@id":"BaseRegGetKeySecurityOldInternal","symbol_ids":["BaseRegGetKeySecurityOldInternal"]}
 {"@id":"EnumerateStateContainerItems","symbol_ids":["EnumerateStateContainerItems"]}
 {"@id":"FileTimeToLocalFileTime","symbol_ids":["FileTimeToLocalFileTime"]}
 {"@id":"GetCurrentNlsCache","symbol_ids":["GetCurrentNlsCache"]}

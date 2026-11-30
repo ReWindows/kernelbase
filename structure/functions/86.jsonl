@@ -1,3 +1,4 @@
+{"@id":"?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z","symbol_ids":["?KerbDHCreateBCryptKey@@YAJAEBU_CERT_X942_DH_PARAMETERS@@PEAPEAX@Z"]}
 {"@id":"?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z","symbol_ids":["?Open@AppXMiniRepository@@SAJPEAX_NPEAPEAV1@@Z"]}
 {"@id":"BadMemoryWnfCallback","symbol_ids":["BadMemoryWnfCallback"]}
 {"@id":"DsFreeNgcKey","symbol_ids":["DsFreeNgcKey"]}
@@ -5,6 +6,7 @@
 {"@id":"GetVolumeInformationByHandleW","symbol_ids":["GetVolumeInformationByHandleW"]}
 {"@id":"IsValidLocale","symbol_ids":["IsValidLocale"]}
 {"@id":"LoadLibraryW","symbol_ids":["LoadLibraryW"]}
+{"@id":"LocalBaseRegDeleteValue","symbol_ids":["LocalBaseRegDeleteValue"]}
 {"@id":"PSPropertyBag_ReadPOINTL","symbol_ids":["PSPropertyBag_ReadPOINTL"]}
 {"@id":"PathCchRemoveBackslash","symbol_ids":["PathCchRemoveBackslash"]}
 {"@id":"PathCreateFromUrlA","symbol_ids":["PathCreateFromUrlA"]}

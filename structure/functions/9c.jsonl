@@ -1,6 +1,5 @@
 {"@id":"?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z","symbol_ids":["?Create@StateContainer@@SAJAEAVStateSpace@@W4tag_STATE_PERSIST_ATTRIB@@PEBGW4tag_STATE_CREATE_DISPOSITION@@PEAPEAV1@@Z"]}
 {"@id":"?DirectoryExists@Common@@YAJPEBGPEA_N@Z","symbol_ids":["?DirectoryExists@Common@@YAJPEBGPEA_N@Z"]}
-{"@id":"BaseRegRestoreKeyInternal","symbol_ids":["BaseRegRestoreKeyInternal"]}
 {"@id":"BasepBuildNameFromComponentsW","symbol_ids":["BasepBuildNameFromComponentsW"]}
 {"@id":"BasepIsCopyOverSMBCAWithLargeMTU","symbol_ids":["BasepIsCopyOverSMBCAWithLargeMTU"]}
 {"@id":"EnumerateStateAtomValues","symbol_ids":["EnumerateStateAtomValues"]}
@@ -11,3 +10,4 @@
 {"@id":"SHRegWriteUSValueA","symbol_ids":["SHRegWriteUSValueA"]}
 {"@id":"TlsFree","symbol_ids":["TlsFree"]}
 {"@id":"__imp_load_DsReadNgcKeyWWorker","symbol_ids":["__imp_load_DsReadNgcKeyWWorker"]}
+{"@id":"__tailMerge_ext_ms_win_security_efswrt_l1_1_1_dll","symbol_ids":["__tailMerge_ext_ms_win_security_efswrt_l1_1_1_dll"]}

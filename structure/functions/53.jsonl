@@ -4,6 +4,7 @@
 {"@id":"MultiByteToUnicode","symbol_ids":["MultiByteToUnicode","UnicodeToMultiByte"]}
 {"@id":"OpenCodePageKey","symbol_ids":["OpenCodePageKey"]}
 {"@id":"OpenWaitableTimerW","symbol_ids":["OpenWaitableTimerW"]}
+{"@id":"PathReplaceGreedy","symbol_ids":["PathReplaceGreedy"]}
 {"@id":"RaiseFailFastException","symbol_ids":["RaiseFailFastException"]}
 {"@id":"SetConsoleTitleW","symbol_ids":["SetConsoleTitleW"]}
 {"@id":"SignalStartWerSvc","symbol_ids":["SignalStartWerSvc"]}

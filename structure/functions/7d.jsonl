@@ -7,10 +7,12 @@
 {"@id":"GetThreadSelectedCpuSets","symbol_ids":["GetThreadSelectedCpuSets"]}
 {"@id":"GetVersionExA","symbol_ids":["GetVersionExA"]}
 {"@id":"HeapSummaryWorkerRoutine","symbol_ids":["HeapSummaryWorkerRoutine"]}
+{"@id":"InitializeEnclave","symbol_ids":["InitializeEnclave"]}
 {"@id":"InitializeInvariantSort","symbol_ids":["InitializeInvariantSort"]}
 {"@id":"QueryDosDeviceW","symbol_ids":["QueryDosDeviceW"]}
 {"@id":"ResolveDelayLoadsFromDll","symbol_ids":["ResolveDelayLoadsFromDll"]}
 {"@id":"SHMapIDListToSystemImageListIndexAsync","symbol_ids":["SHMapIDListToSystemImageListIndexAsync"]}
 {"@id":"ScrollConsoleScreenBufferInternal","symbol_ids":["ScrollConsoleScreenBufferInternal"]}
 {"@id":"SystemTimeToFileTime","symbol_ids":["SystemTimeToFileTime"]}
+{"@id":"Wow64DetectMachineTypeInternal","symbol_ids":["Wow64DetectMachineTypeInternal"]}
 {"@id":"_unlockexit","symbol_ids":["_unlockexit"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 12 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 13 member(s).
 namespace Common {
 class RegistryKey {
 public:
@@ -18,14 +18,17 @@ public:
     // Symbol: ?GetStringValue@RegistryKey@Common@@QEAAJPEBGKPEAKPEAG1@Z
     long GetStringValue(unsigned short const *, unsigned long, unsigned long *, unsigned short *, unsigned long *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetUInt32Value@RegistryKey@Common@@QEAAJPEBGPEAI@Z
+    long GetUInt32Value(unsigned short const *, unsigned int *);
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetUInt64Value@RegistryKey@Common@@QEAAJPEBGPEA_K@Z
     long GetUInt64Value(unsigned short const *, uint64_t *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z
-    long GetValue(unsigned short const *, void *, unsigned long *, unsigned long *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetValue@RegistryKey@Common@@QEAAJPEBG_KAEAVByteBuffer@2@PEAK@Z
     long GetValue(unsigned short const *, uint64_t, ::Common::ByteBuffer &, unsigned long *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z
+    long GetValue(unsigned short const *, void *, unsigned long *, unsigned long *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsKeyOwnedByUser@RegistryKey@Common@@SAJQEAUHKEY__@@PEAXPEA_N@Z
     static long IsKeyOwnedByUser(HKEY__* const, void *, bool *);

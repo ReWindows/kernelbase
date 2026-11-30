@@ -6,7 +6,6 @@
 {"@id":"GetPublisherCacheFolder","symbol_ids":["GetPublisherCacheFolder"]}
 {"@id":"LeaveCriticalPolicySectionInternal","symbol_ids":["LeaveCriticalPolicySectionInternal"]}
 {"@id":"LocalBaseRegQueryValue","symbol_ids":["LocalBaseRegQueryValue"]}
-{"@id":"OpenJapaneseCalendarKey","symbol_ids":["OpenJapaneseCalendarKey"]}
 {"@id":"PsmCreateKey","symbol_ids":["PsmCreateKey"]}
 {"@id":"PssWalkMarkerGetPosition","symbol_ids":["PssWalkMarkerGetPosition","PssWalkMarkerTell"]}
 {"@id":"StrCSpnA","symbol_ids":["StrCSpnA"]}

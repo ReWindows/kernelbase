@@ -1,4 +1,4 @@
-{"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z","symbol_ids":["??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z","?Free@ARI@@YAXPEAX@Z"]}
+{"@id":"??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z","symbol_ids":["??$AutoPtrRtlHeapDeallocate@G@@YAXPEAG@Z","??$AutoPtrRtlHeapDeallocate@U_WIN32_FIND_DATAW@@@@YAXPEAU_WIN32_FIND_DATAW@@@Z","??$AutoPtrRtlHeapDeallocate@Utag_STATE_ENUM_ITEM@@@@YAXPEAUtag_STATE_ENUM_ITEM@@@Z"]}
 {"@id":"?CleanupContextForChildProcess@?A0xb331d315@@YAXPEAX00@Z","symbol_ids":["?CleanupContextForChildProcess@?A0xb331d315@@YAXPEAX00@Z"]}
 {"@id":"ConsoleCallServerWithBuffers","symbol_ids":["ConsoleCallServerWithBuffers"]}
 {"@id":"FmsGetGdiLogicalFont","symbol_ids":["FmsGetGdiLogicalFont"]}

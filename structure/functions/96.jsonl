@@ -8,6 +8,5 @@
 {"@id":"GetMBCompSB","symbol_ids":["GetMBCompSB"]}
 {"@id":"GetPackageApplicationPropertyString","symbol_ids":["GetPackageApplicationPropertyString"]}
 {"@id":"IsDefaultVersion","symbol_ids":["IsDefaultVersion"]}
-{"@id":"RtlULongLongAdd","symbol_ids":["RtlULongLongAdd"]}
 {"@id":"SHRegDeleteEmptyUSKeyA","symbol_ids":["SHRegDeleteEmptyUSKeyA"]}
-{"@id":"ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime","symbol_ids":["ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime"]}
+{"@id":"ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime","symbol_ids":["ext_ms_win_ntuser_caret_l1_1_0_GetCaretBlinkTime","ext_ms_win_ntuser_mouse_l1_1_0_GetDoubleClickTime"]}

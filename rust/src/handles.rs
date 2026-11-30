@@ -65,12 +65,6 @@ pub struct AppIntegrityExtensions { _opaque: [u8; 0] }
 pub struct AppXMiniRepository { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct AtomSettingsItemFetcher { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct AutoPtrRtlHeap_struct__WIN32_FIND_DATAW { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CTLocalAllocPolicy { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -84,6 +78,9 @@ pub struct Common_AutoPtr_struct__SID__void____cdecl_Common__AutoPtrDeallocate_s
 
 #[repr(C)]
 pub struct Common_Base32Encoding { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Common_Base64Encoding { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Common_BcryptLibrary { _opaque: [u8; 0] }
@@ -141,6 +138,12 @@ pub struct FindDataStack { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Logging { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NetWPHelper { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Nfp { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct PackageSid { _opaque: [u8; 0] }

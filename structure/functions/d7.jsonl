@@ -2,6 +2,7 @@
 {"@id":"?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z","symbol_ids":["?Unregister@StateChangeNotification@@SAJPEAVStateSpace@@@Z"]}
 {"@id":"?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z","symbol_ids":["?Verify@_TOC@DependencyMiniRepository@ARI@@QEBAJI@Z"]}
 {"@id":"BasepTpIoCallback","symbol_ids":["BasepTpIoCallback"]}
+{"@id":"CheckIfExcludedNationsListIsAllowed","symbol_ids":["CheckIfExcludedNationsListIsAllowed"]}
 {"@id":"CreateThreadpoolCleanupGroup","symbol_ids":["CreateThreadpoolCleanupGroup"]}
 {"@id":"EnumTableGetRootState","symbol_ids":["EnumTableGetRootState"]}
 {"@id":"GetConstructedLanguageName","symbol_ids":["GetConstructedLanguageName"]}

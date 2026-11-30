@@ -1,7 +1,6 @@
 {"@id":"?IsPublisherIdValid@ReservedForLocalUse@@YA_NPEBGAEAI@Z","symbol_ids":["?IsPublisherIdValid@ReservedForLocalUse@@YA_NPEBGAEAI@Z"]}
 {"@id":"DnsHostnameToComputerNameExW","symbol_ids":["DnsHostnameToComputerNameExW"]}
 {"@id":"FreeLibrary","symbol_ids":["FreeLibrary"]}
-{"@id":"GetInternalJapaneseErasCount","symbol_ids":["GetInternalJapaneseErasCount"]}
 {"@id":"GetStringTypeExW","symbol_ids":["GetStringTypeExW"]}
 {"@id":"InternetTimeToSystemTimeA","symbol_ids":["InternetTimeToSystemTimeA"]}
 {"@id":"MakeNamedLocaleHashNode","symbol_ids":["MakeNamedLocaleHashNode"]}

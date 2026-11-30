@@ -3,6 +3,7 @@
 {"@id":"?IsLocalDrive@URL@@AEAAHPEBG@Z","symbol_ids":["?IsLocalDrive@URL@@AEAAHPEBG@Z"]}
 {"@id":"?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z","symbol_ids":["?LookupHandlerByName@@YAP6A_JXZPEBDPEBU_DLOAD_PROCNAME_MAP@@@Z"]}
 {"@id":"?SHUrlUnescapeA@@YAJPEADK@Z","symbol_ids":["?SHUrlUnescapeA@@YAJPEADK@Z"]}
+{"@id":"BasepCopyIsServerSku","symbol_ids":["BasepCopyIsServerSku"]}
 {"@id":"PerfpGetOrCreateQuery","symbol_ids":["PerfpGetOrCreateQuery"]}
 {"@id":"ReleaseActCtx","symbol_ids":["ReleaseActCtx"]}
 {"@id":"TransactNamedPipe","symbol_ids":["TransactNamedPipe"]}

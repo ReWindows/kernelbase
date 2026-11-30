@@ -1,4 +1,3 @@
-{"@id":"??$AutoPtrRtlHeapDeallocate@U_WIN32_FIND_DATAW@@@@YAXPEAU_WIN32_FIND_DATAW@@@Z","symbol_ids":["??$AutoPtrRtlHeapDeallocate@U_WIN32_FIND_DATAW@@@@YAXPEAU_WIN32_FIND_DATAW@@@Z","??$AutoPtrRtlHeapDeallocate@Utag_STATE_ENUM_ITEM@@@@YAXPEAUtag_STATE_ENUM_ITEM@@@Z"]}
 {"@id":"?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z","symbol_ids":["?GetCatalogCRMClerk@@YAJPEAPEAUICrmLogControl@@@Z","?GetObjectContext@@YAJPEAPEAUIObjectContext@@@Z"]}
 {"@id":"?IsSafe@@YAHGG@Z","symbol_ids":["?IsSafe@@YAHGG@Z"]}
 {"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z","symbol_ids":["?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"]}
@@ -8,9 +7,11 @@
 {"@id":"GetLegacyComposition","symbol_ids":["GetLegacyComposition"]}
 {"@id":"GetStringScripts","symbol_ids":["GetStringScripts"]}
 {"@id":"GetSystemMetadataPathForPackageFamily","symbol_ids":["GetSystemMetadataPathForPackageFamily"]}
+{"@id":"GetSystemWow64Directory2W","symbol_ids":["GetSystemWow64Directory2W"]}
 {"@id":"PathIsValidCharA","symbol_ids":["PathIsValidCharA"]}
 {"@id":"PathStripPathA","symbol_ids":["PathStripPathA"]}
 {"@id":"PathStripPathW","symbol_ids":["PathStripPathW"]}
 {"@id":"PerfpAddQueryItemToStream","symbol_ids":["PerfpAddQueryItemToStream"]}
 {"@id":"WriteConsoleOutputAttribute","symbol_ids":["WriteConsoleOutputAttribute"]}
+{"@id":"__imp_load_ProtectFileToIdentity","symbol_ids":["__imp_load_ProtectFileToIdentity"]}
 {"@id":"__imp_load_TermsrvGetWindowsDirectoryW","symbol_ids":["__imp_load_TermsrvGetWindowsDirectoryW"]}
