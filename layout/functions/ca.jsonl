@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":355664,"/size":435,"@id":"LookupRedirectionNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224632,"/size":580,"@id":"NullTerminateRegExpandSzString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14132,"/size":23,"@id":"PsspMapNtPriorityToWin32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521440,"/size":16,"@id":"SampWriteEventLog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521408,"/size":16,"@id":"SampWriteEventLog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419696,"/size":80,"@id":"wil_details_SetPropertyFlagCallback"}
