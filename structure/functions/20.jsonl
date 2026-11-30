@@ -15,6 +15,7 @@
 {"@id":"GetAcceptLanguagesW","symbol_ids":["GetAcceptLanguagesW"]}
 {"@id":"HBA_FreeLibrary","symbol_ids":["HBA_FreeLibrary","HBA_LoadLibrary"]}
 {"@id":"IsBasepCopyEncryptionPresent","symbol_ids":["IsBasepCopyEncryptionPresent","IsBasepGetComputerNameFromNtPathPresent","IsBasepSetFileEncryptionCompressionPresent","IsSetVolumeMountPointWStubPresent"]}
+{"@id":"IsPackageHardeningAllowed","symbol_ids":["IsPackageHardeningAllowed"]}
 {"@id":"LCIDToLocaleName","symbol_ids":["LCIDToLocaleName"]}
 {"@id":"LegacyTimezoneInformationToTimezoneInformation","symbol_ids":["LegacyTimezoneInformationToTimezoneInformation"]}
 {"@id":"OpenExtendedLocaleKey","symbol_ids":["OpenExtendedLocaleKey"]}

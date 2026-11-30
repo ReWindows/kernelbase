@@ -16,3 +16,4 @@
 {"@id":"PopIoRingCompletion","symbol_ids":["PopIoRingCompletion"]}
 {"@id":"QueryAppMemoryInformation","symbol_ids":["QueryAppMemoryInformation"]}
 {"@id":"QuirkIsEnabledForPackage2","symbol_ids":["QuirkIsEnabledForPackage2"]}
+{"@id":"wil::details::lambda_call<<lambda_51355fec4e97300861b72c8444b19950> >::~lambda_call<<lambda_51355fec4e97300861b72c8444b19950> >","symbol_ids":["wil::details::lambda_call<<lambda_51355fec4e97300861b72c8444b19950> >::~lambda_call<<lambda_51355fec4e97300861b72c8444b19950> >"]}

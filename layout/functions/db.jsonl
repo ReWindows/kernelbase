@@ -1,22 +1,22 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1287836,"/size":28,"@id":"??0?$vector@IV?$allocator@I@utl@@@utl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1362428,"/size":216,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1528072,"/size":284,"@id":"?MergeCachedResults@details@tip2@@YAXAEAV?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEBV?$map@UAggregateReportId@tip2@@UAggregateReportData@2@U?$less@UAggregateReportId@tip2@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@tip2@@UAggregateReportData@2@@std@@@details_abi@2@@4@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1281912,"/size":284,"@id":"?ReportFeatureToggleUsage@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GAEBUWilFailureCodeLocation@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1374068,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518468,"/size":348,"@id":"?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1623792,"/size":15,"@id":"GdipGetCompositingMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843280,"/size":2028,"@id":"GetComputerNameExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1064928,"/size":240,"@id":"GetRegistryValueWithFallbackW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1643360,"/size":32,"@id":"GetVolumeInformationByHandleW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641140,"/size":124,"@id":"McTemplateU0qq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1317632,"/size":176,"@id":"PathSearchAndQualifyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1643520,"/size":64,"@id":"PeekNamedPipe$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":946864,"/size":64,"@id":"PulseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1269760,"/size":64,"@id":"QuirkIsEnabled2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1262176,"/size":80,"@id":"RefreshPolicyExInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84000,"/size":1392,"@id":"RetrieveTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1628176,"/size":5,"@id":"SampGetLoopbackObjectClassId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1633008,"/size":7,"@id":"ShapingCreateFontCacheData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1636848,"/size":10,"@id":"WMIsContentProtected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799972,"/size":91,"@id":"`anonymous namespace'::CallUnbrokered<<lambda_e9a94c9576924eee4859b4e3461a257c> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1409272,"/size":54,"@id":"wil::ThreadFailureCallback<<lambda_96644efa6dfc71f0d52161c93ee425fc> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1283628,"/size":28,"@id":"??0?$vector@IV?$allocator@I@utl@@@utl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1376004,"/size":216,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1525828,"/size":284,"@id":"?MergeCachedResults@details@tip2@@YAXAEAV?$vector@UAggregateReport@tip2@@U?$allocator@UAggregateReport@tip2@@@details_abi@2@@std@@AEBV?$map@UAggregateReportId@tip2@@UAggregateReportData@2@U?$less@UAggregateReportId@tip2@@@std@@U?$allocator@U?$pair@$$CBUAggregateReportId@tip2@@UAggregateReportData@2@@std@@@details_abi@2@@4@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1277704,"/size":284,"@id":"?ReportFeatureToggleUsage@FeatureToggleTelemetry@details@wil@@SAXW4ReportKind@23@W4ReportProperties@23@IW4WilFailureSubscriptionIdKind@@GAEBUWilFailureCodeLocation@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1388144,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602964,"/size":348,"@id":"?ReportWNFCreateErrorIfNeeded@StateChangeNotification@@CAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1623584,"/size":15,"@id":"GdipGetCompositingMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842032,"/size":2028,"@id":"GetComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1062944,"/size":240,"@id":"GetRegistryValueWithFallbackW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1643232,"/size":32,"@id":"GetVolumeInformationByHandleW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651908,"/size":124,"@id":"McTemplateU0qq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1313424,"/size":176,"@id":"PathSearchAndQualifyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1643392,"/size":64,"@id":"PeekNamedPipe$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":945616,"/size":64,"@id":"PulseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1265552,"/size":64,"@id":"QuirkIsEnabled2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1257968,"/size":80,"@id":"RefreshPolicyExInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84720,"/size":1392,"@id":"RetrieveTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1627968,"/size":5,"@id":"SampGetLoopbackObjectClassId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1632800,"/size":7,"@id":"ShapingCreateFontCacheData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1636640,"/size":10,"@id":"WMIsContentProtected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797668,"/size":91,"@id":"`anonymous namespace'::CallUnbrokered<<lambda_e9a94c9576924eee4859b4e3461a257c> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1400904,"/size":54,"@id":"wil::ThreadFailureCallback<<lambda_96644efa6dfc71f0d52161c93ee425fc> >"}

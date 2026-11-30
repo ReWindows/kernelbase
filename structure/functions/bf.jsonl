@@ -9,6 +9,7 @@
 {"@id":"BigStrcat","symbol_ids":["BigStrcat","DsrWriteAutoJoinSvcAdminEvent","DsrWriteAutoJoinSvcDebugEvent"]}
 {"@id":"DisconnectNamedPipe","symbol_ids":["DisconnectNamedPipe"]}
 {"@id":"GetSystemTimes","symbol_ids":["GetSystemTimes"]}
+{"@id":"IsRunningOnLocalSystem","symbol_ids":["IsRunningOnLocalSystem"]}
 {"@id":"MoveFileWithProgressTransactedW$fin$0","symbol_ids":["MoveFileWithProgressTransactedW$fin$0"]}
 {"@id":"ReadConsoleInputExA","symbol_ids":["ReadConsoleInputExA"]}
 {"@id":"ReadFile","symbol_ids":["ReadFile"]}
