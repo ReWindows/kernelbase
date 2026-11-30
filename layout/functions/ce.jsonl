@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":457592,"/size":120,"@id":"?GetPackagePath_LocalMachine@ARI@@YAJPEBGPEAIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457624,"/size":120,"@id":"?GetPackagePath_LocalMachine@ARI@@YAJPEBGPEAIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217184,"/size":144,"@id":"?GetPackagePath_Read@ARI@@YAJPEAUHKEY__@@PEAIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635196,"/size":68,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455840,"/size":64,"@id":"AddMandatoryAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387008,"/size":192,"@id":"CreateWaitableTimerExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289024,"/size":36,"@id":"GetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699228,"/size":236,"@id":"IsValidSortId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423520,"/size":524,"@id":"ReadSettingsCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635164,"/size":68,"@id":"?GetValue@RegistryKey@Common@@QEAAJPEBGPEAXPEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455872,"/size":64,"@id":"AddMandatoryAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387040,"/size":192,"@id":"CreateWaitableTimerExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289056,"/size":36,"@id":"GetSecurityDescriptorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699324,"/size":236,"@id":"IsValidSortId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423552,"/size":524,"@id":"ReadSettingsCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38112,"/size":304,"@id":"TzSpecificLocalTimeToSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31556,"/size":200,"@id":"_GetMuiStringCacheID"}
