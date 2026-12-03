@@ -1,25 +1,57 @@
 {"@id":"?<lambda_invoker_cdecl>@<lambda_5dce0da71e288338b5fb44c2606543f3>@@CA@XZ","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_5dce0da71e288338b5fb44c2606543f3>@@CA@XZ"]}
-{"@id":"??$FC_SystemError@AEAIAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@Z","symbol_ids":["??$FC_SystemError@AEAIAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@FeatureTuningClientTelemetry@details@fc@@SAXAEAIAEAY0M@DAEAW4__FC_Report_Kind@@AEAJAEAY0EA@D@Z"]}
-{"@id":"??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$03@@@Z","symbol_ids":["??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$03@@@Z"]}
-{"@id":"?AutoHandleCloseContainer@State@@YAXPEAX@Z","symbol_ids":["?AutoHandleCloseContainer@State@@YAXPEAX@Z"]}
+{"@id":"??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$03@@@Z","symbol_ids":["??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$03@@@Z","_tlgWriteTemplate<long __cdecl(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,unsigned int,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer,_GUID const *,_GUID const *>::Write<_tlgWrapSz<unsigned short>,_tlgWrapperByVal<4> >"]}
+{"@id":"??1?$unique_ptr@$$BY0A@GUprocess_heap_deleter@wil@@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@$$BY0A@GUprocess_heap_deleter@wil@@@wistd@@QEAA@XZ","??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ","??1?$unique_ptr@V?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"]}
+{"@id":"?CDPGetAccountsNeedAttention@@YAJPEAH@Z","symbol_ids":["?CDPGetAccountsNeedAttention@@YAJPEAH@Z","?CDPIsEnabled@@YAJPEAH@Z","?WldpIsProductionConfiguration@@YAJPEAH@Z","?WldpIsWcosProductionConfiguration@@YAJPEAH@Z","AutoPilotIsLocalProfileAvailable","AutoPilotIsNetworkRequired","CdplIsSupported","DmIsRunningInSystemContext","DmIsSystemOrAdmin","DsrCanCurrentUserProvisionNgcKey","DwmIsCompositionEnabled","DwmpDxgiIsThreadDesktopComposited","EdpGetSourceIsEnlightenedForClipboard","EdpIsConsumerDataProtectionSupported","FveCanPinExceptionPolicyBeApplied","FveCanStandardUsersChangePin","GetConversationSyncEnabled","GetProtectionPolicyState","IEGetBitnessPolicySummary","IsSharedAppsEnabled","IsSystemInAuditBoot","NgcCallerIsAppContainer","NgcNeedProvision","NgcNeedProvisionForAccount","PolicyManager_GetAboveLockPolicy_AllowActionCenterNotifications","PolicyManager_GetAccountsPolicy_AllowAddingNonMicrosoftAccountsManually","PolicyManager_GetAccountsPolicy_AllowMicrosoftAccountConnection","PolicyManager_GetApplicationManagementPolicy_AllowStore","PolicyManager_GetBrowserPolicy_AllowBrowser","PolicyManager_GetCameraPolicy_AllowCamera","PolicyManager_GetConnectivityPolicy_AllowNFC","PolicyManager_GetConnectivityPolicy_AllowUSBConnection","PolicyManager_GetDeviceLockPolicy_AllowIdleReturnWithoutPassword","PolicyManager_GetDeviceLockPolicy_AllowSimpleDevicePassword","PolicyManager_GetDeviceLockPolicy_DevicePasswordEnabled","PolicyManager_GetDeviceLockPolicy_DevicePasswordExpiration","PolicyManager_GetDeviceLockPolicy_DevicePasswordHistory","PolicyManager_GetDeviceLockPolicy_MaxDevicePasswordFailedAttempts","PolicyManager_GetDeviceLockPolicy_MaxInactivityTimeDeviceLock","PolicyManager_GetDeviceLockPolicy_MinDevicePasswordComplexCharacters","PolicyManager_GetDeviceLockPolicy_MinDevicePasswordLength","PolicyManager_GetExperiencePolicy_AllowCopyPaste","PolicyManager_GetExperiencePolicy_AllowCortana","PolicyManager_GetExperiencePolicy_AllowScreenCapture","PolicyManager_GetExperiencePolicy_AllowSyncMySettings","PolicyManager_GetExperiencePolicy_AllowVoiceRecording","PolicyManager_GetSearchPolicy_AllowSearchToUseLocation","PolicyManager_GetSecurityPolicy_RequireDeviceEncryption","PolicyManager_GetSystemPolicy_AllowUserToResetPhone","PolicyManager_GetWiFiPolicy_AllowAutoConnectToWiFiSenseHotspots","PolicyManager_GetWiFiPolicy_AllowInternetSharing","PolicyManager_GetWiFiPolicy_AllowManualWiFiConfiguration","PolicyManager_GetWiFiPolicy_AllowWiFi","RoGetDesignMode","RoGetDesignModeV2","TelIsOsInProcessorMode","TetheringGetIsPeerlessTimeoutEnabled","TetheringIs5GHzSupported","UirIsRecordingActive","WldpCheckDeviceEncryptionNotStarted","WldpCheckWcosDeviceEncryptionSecure","WldpIsProductionConfigurationInProc","WldpIsVulnerableDriverBlocklistDisabled","WldpIsVulnerableDriverBlocklistEligibleToDisable"]}
 {"@id":"?ContextToObject@Application_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z","symbol_ids":["?ContextToObject@Application_NoThrow@Entity@Cache@StateRepository@@CAJAEAVContext_NoThrow@34@AEAV1234@W4CacheFlags@1234@_J@Z"]}
-{"@id":"?Create@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGKKQEAU_SECURITY_ATTRIBUTES@@PEAK@Z","symbol_ids":["?Create@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGKKQEAU_SECURITY_ATTRIBUTES@@PEAK@Z"]}
-{"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVrtlsrwlock@3@@Z","symbol_ids":["?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVrtlsrwlock@3@@Z"]}
-{"@id":"?PreCreationExtension_Stop_@AppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@QEAAXXZ","symbol_ids":["?PreCreationExtension_Stop_@AppxCreateProcessExtensionsTelemetry@AppxCreateProcessExtensions@@QEAAXXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoGenerateSparsePackagesForMCPB@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AutoGenerateSparsePackagesForMCPB@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?Create@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGKKQEAU_SECURITY_ATTRIBUTES@@PEAK@Z","symbol_ids":["?Create@RegistryKey@Common@@QEAAJQEAUHKEY__@@PEBGKKQEAU_SECURITY_ATTRIBUTES@@PEAK@Z","Common::RegistryKey::Create"]}
+{"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVrtlsrwlock@3@@Z","symbol_ids":["?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVrtlsrwlock@3@@Z","wil::details_abi::SubscriptionList::OnSignaled"]}
 {"@id":"ApphelpCheckRunApp","symbol_ids":["ApphelpCheckRunApp"]}
+{"@id":"AuthziInitializeAuditEvent","symbol_ids":["AuthziInitializeAuditEvent"]}
+{"@id":"BrSignalBrokerEvent2","symbol_ids":["BrSignalBrokerEvent2"]}
+{"@id":"CertGetCertificateChain","symbol_ids":["CertGetCertificateChain"]}
 {"@id":"CreateRemoteThreadEx$fin$0","symbol_ids":["CreateRemoteThreadEx$fin$0"]}
 {"@id":"CryptGetHashParam","symbol_ids":["CryptGetHashParam","CryptGetKeyParam","CryptGetProvParam"]}
-{"@id":"Feature_DesktopAppOptionalIdentityForSparsePackages__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_DesktopAppOptionalIdentityForSparsePackages__private_IsEnabledDeviceUsageNoInline"]}
-{"@id":"Feature_OutsideInProtection__private_IsEnabledFallback","symbol_ids":["Feature_OutsideInProtection__private_IsEnabledFallback"]}
+{"@id":"DCompositionCreateSharedResourceHandle","symbol_ids":["DCompositionCreateSharedResourceHandle"]}
+{"@id":"DrawThemeTextEx","symbol_ids":["DrawThemeTextEx"]}
+{"@id":"EdpUtilIsAppEnlightened","symbol_ids":["EdpUtilIsAppEnlightened"]}
+{"@id":"FaxSetConfigurationW","symbol_ids":["FaxSetConfigurationW"]}
 {"@id":"FileTimeToSystemTime","symbol_ids":["FileTimeToSystemTime"]}
 {"@id":"FindFirstVolumeW","symbol_ids":["FindFirstVolumeW"]}
+{"@id":"FwGetAppBlockList","symbol_ids":["FwGetAppBlockList"]}
+{"@id":"GdipSetEffectParameters","symbol_ids":["GdipSetEffectParameters"]}
 {"@id":"GetMappedFileNameA","symbol_ids":["GetMappedFileNameA","K32GetMappedFileNameA"]}
+{"@id":"ImageDirectoryEntryToData","symbol_ids":["ImageDirectoryEntryToData"]}
 {"@id":"InternalCreateDirectoryW","symbol_ids":["InternalCreateDirectoryW"]}
+{"@id":"InternetEnumPerSiteCookieDecisionA","symbol_ids":["InternetEnumPerSiteCookieDecisionA"]}
+{"@id":"IpcAccessCheck","symbol_ids":["IpcAccessCheck"]}
 {"@id":"IsStringProperty","symbol_ids":["IsStringProperty"]}
+{"@id":"JetPrereadIndexRanges","symbol_ids":["JetPrereadIndexRanges"]}
+{"@id":"LookupPrivilegeValueW","symbol_ids":["LookupPrivilegeValueW"]}
+{"@id":"NCryptOpenStorageProvider","symbol_ids":["NCryptOpenStorageProvider","SslOpenProvider"]}
+{"@id":"NduRegisterAppQuotaNotification","symbol_ids":["NduRegisterAppQuotaNotification"]}
+{"@id":"NetInfo_ResetServerPriorities","symbol_ids":["NetInfo_ResetServerPriorities","Reg_FreeUpdateInfo"]}
+{"@id":"PSCoerceToCanonicalValue","symbol_ids":["PSCoerceToCanonicalValue"]}
+{"@id":"ParseExtrasXmlForExtensionInfo","symbol_ids":["ParseExtrasXmlForExtensionInfo"]}
 {"@id":"PerfSetCounterSetInfo","symbol_ids":["PerfSetCounterSetInfo"]}
+{"@id":"ProcessAlphaBitmapI","symbol_ids":["ProcessAlphaBitmapI"]}
 {"@id":"PsspThunkWin32Nt_THREAD_ENTRY","symbol_ids":["PsspThunkWin32Nt_THREAD_ENTRY"]}
 {"@id":"SHStringFromGUIDW","symbol_ids":["SHStringFromGUIDW"]}
+{"@id":"SampNetLogonNotificationRequired","symbol_ids":["SampNetLogonNotificationRequired"]}
+{"@id":"SampSplitSid","symbol_ids":["SampSplitSid"]}
+{"@id":"SetProcessDpiAwarenessInternal","symbol_ids":["SetProcessDpiAwarenessInternal"]}
 {"@id":"SetThreadContext","symbol_ids":["SetThreadContext"]}
-{"@id":"StrCmpNCA","symbol_ids":["StrCmpNCA"]}
+{"@id":"StrCmpNCA","symbol_ids":["StrCmpNCA","StrCmpNICA"]}
+{"@id":"SwDevicePropertySet","symbol_ids":["SwDevicePropertySet"]}
+{"@id":"WFDLowPrivOpenSessionByDafObjectIdInt","symbol_ids":["WFDLowPrivOpenSessionByDafObjectIdInt"]}
+{"@id":"WSANSPIoctl","symbol_ids":["WSANSPIoctl"]}
 {"@id":"WaitForDebugEvent","symbol_ids":["WaitForDebugEvent"]}
+{"@id":"WerReportSetUIOption","symbol_ids":["WerReportSetUIOption"]}
+{"@id":"WlanRenameProfile","symbol_ids":["WlanRenameProfile"]}
+{"@id":"WlanSendUIResponse","symbol_ids":["WlanSendUIResponse"]}
+{"@id":"WlanSetFilterList","symbol_ids":["WlanSetFilterList"]}
+{"@id":"WlanWfdGetPeerInfo","symbol_ids":["WlanWfdGetPeerInfo"]}
+{"@id":"`anonymous namespace'::IsoGetProcessIdIsoIntegrity","symbol_ids":["`anonymous namespace'::IsoGetProcessIdIsoIntegrity"]}
+{"@id":"`anonymous namespace'::IsoRemoveDependency","symbol_ids":["`anonymous namespace'::IsoRemoveDependency"]}
+{"@id":"`anonymous namespace'::LCIESerializable_PackWStr","symbol_ids":["`anonymous namespace'::LCIESerializable_PackWStr"]}
+{"@id":"ldap_first_attributeA","symbol_ids":["ldap_first_attributeA"]}
+{"@id":"wil::details::ScopeExitFn<<lambda_76883a711c184fdf90564e1cc08621cd> >::~ScopeExitFn<<lambda_76883a711c184fdf90564e1cc08621cd> >","symbol_ids":["wil::details::ScopeExitFn<<lambda_76883a711c184fdf90564e1cc08621cd> >::~ScopeExitFn<<lambda_76883a711c184fdf90564e1cc08621cd> >"]}

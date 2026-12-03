@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 14 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 13 member(s).
 namespace ioring_impl {
 class um_io_ring {
 public:
@@ -17,6 +17,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?PopCompletion@um_io_ring@ioring_impl@@QEAA?AU?$pair@UIORING_CQE@@_N@utl@@XZ
     WindissectOpaque PopCompletion();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetCompletionEventHandle@um_io_ring@ioring_impl@@QEAAJPEAX@Z
+    long SetCompletionEventHandle(void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Setup@um_io_ring@ioring_impl@@QEAAJW4IORING_VERSION@@UIORING_CREATE_FLAGS@@II@Z
     long Setup(int, IORING_CREATE_FLAGS, unsigned int, unsigned int);
@@ -30,14 +33,8 @@ public:
     // Symbol: ?ValidateFileRef@um_io_ring@ioring_impl@@QEAAJUIORING_HANDLE_REF@@@Z
     long ValidateFileRef(IORING_HANDLE_REF);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ValidateSegmentArray@um_io_ring@ioring_impl@@QEAAJIQEAT_FILE_SEGMENT_ELEMENT@@I@Z
-    long ValidateSegmentArray(unsigned int, _FILE_SEGMENT_ELEMENT * const, unsigned int);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?ValidateSqeFlags@um_io_ring@ioring_impl@@QEAAJW4IORING_SQE_FLAGS@@0@Z
     long ValidateSqeFlags(int, int);
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0um_io_ring@ioring_impl@@QEAA@XZ
-    um_io_ring();
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1um_io_ring@ioring_impl@@QEAA@XZ
     ~um_io_ring();

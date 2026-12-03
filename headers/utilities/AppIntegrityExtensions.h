@@ -27,7 +27,7 @@ private:
     // Symbol: ?GetWindowsAppsLocation@AppIntegrityExtensions@@CAJPEAPEAG@Z
     static long GetWindowsAppsLocation(unsigned short * *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsIntegrityCheckRequiredSideloadedApp@AppIntegrityExtensions@@CA_NW4_PackageOrigin@@PEBG@Z
+    // Symbol: ?IsIntegrityCheckRequiredSideloadedApp@AppIntegrityExtensions@@CA_NW4PackageOrigin@@PEBG@Z
     static bool IsIntegrityCheckRequiredSideloadedApp(int, unsigned short const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ValidationThreadPoolCallback@AppIntegrityExtensions@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z

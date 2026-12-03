@@ -1,14 +1,11 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 4 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 3 member(s).
 class CreateProcessExtensions {
 public:
     class ErrorContext;
 public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AcquireAppXContext@CreateProcessExtensions@@SAXPEAU_APPX_PROCESS_CONTEXT@@@Z
-    static void AcquireAppXContext(_APPX_PROCESS_CONTEXT *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateSharedLocalFolder@CreateProcessExtensions@@SAJAEBUCOMMON_STRING@Common@@@Z
     static long CreateSharedLocalFolder(::Common::COMMON_STRING const &);

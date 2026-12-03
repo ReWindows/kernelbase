@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 4 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 3 member(s).
 class ShStrA {
 public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Append@ShStrA@@QEAAJPEBDK@Z
-    long Append(char const *, unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Reset@ShStrA@@QEAAXXZ
     void Reset();

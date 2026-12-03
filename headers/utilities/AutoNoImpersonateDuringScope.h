@@ -5,9 +5,9 @@
 namespace Common {
 class AutoNoImpersonateDuringScope {
 public:
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1AutoNoImpersonateDuringScope@Common@@QEAA@XZ
-    ~AutoNoImpersonateDuringScope();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?DropImpersonation@AutoNoImpersonateDuringScope@Common@@QEAAJXZ
+    long DropImpersonation();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ChangeThreadToken@AutoNoImpersonateDuringScope@Common@@AEAAJPEAX@Z

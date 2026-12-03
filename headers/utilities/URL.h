@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 21 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 22 member(s).
 class URL {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CopySegment@URL@@QEAAPEBGPEBGPEAVURL_STRING@@PEAH@Z
+    unsigned short const * CopySegment(unsigned short const *, URL_STRING *, int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DetectAbsolutePath@URL@@QEAAHXZ
     int DetectAbsolutePath();
@@ -31,13 +34,13 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FeedServer@URL@@QEAAXPEAVURL_STRING@@@Z
     void FeedServer(URL_STRING *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Setup@URL@@QEAAXPEBGK@Z
+    void Setup(unsigned short const *, unsigned long);
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DefaultDetectServer@URL@@AEAAHXZ
     int DefaultDetectServer();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?DetectFileServer@URL@@AEAAHXZ
-    int DetectFileServer();
     // Category: Method | Source: PDB Internal
     // Symbol: ?DetectSymbols@URL@@AEAAHGGG@Z
     int DetectSymbols(unsigned short, unsigned short, unsigned short);

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernelbase.dll by Windissect. 20 member(s).
+// Reconstructed from kernelbase.dll by Windissect. 14 member(s).
 class AppContainerRegistration {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,9 +16,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnregisterSid@AppContainerRegistration@@SAJQEAX@Z
     static long UnregisterSid(void * const);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?UnregisterTraceLoggingIfNeeded@AppContainerRegistration@@SAXXZ
-    static void UnregisterTraceLoggingIfNeeded();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckPolicyChildAppContainer@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAHPEAPEAU_SID@@@Z
@@ -39,18 +36,6 @@ private:
     // Symbol: ?IsChildAppContainerSid@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEAH@Z
     static long IsChildAppContainerSid(_GUID const *, void * const, int *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LookupDisplayNameFromRegistry@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z
-    static long LookupDisplayNameFromRegistry(void * const, ::Common::StringBuffer *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?LookupDisplayNameFromSRCache@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z
-    static long LookupDisplayNameFromSRCache(void * const, ::Common::StringBuffer *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?LookupMonikerFromRegistry@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z
-    static long LookupMonikerFromRegistry(void * const, ::Common::StringBuffer *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?LookupMonikerFromSRCache@AppContainerRegistration@@CAJQEAXPEAVStringBuffer@Common@@@Z
-    static long LookupMonikerFromSRCache(void * const, ::Common::StringBuffer *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?LookupStringValue@AppContainerRegistration@@CAJPEBU_GUID@@QEAXPEBGKPEAVStringBuffer@Common@@@Z
     static long LookupStringValue(_GUID const *, void * const, unsigned short const *, unsigned long, ::Common::StringBuffer *);
     // Category: Method | Source: PDB Internal
@@ -59,9 +44,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?OpenMappingsRegistryKey@AppContainerRegistration@@CAJPEBU_GUID@@PEAXPEAVRegistryKey@Common@@PEAG@Z
     static long OpenMappingsRegistryKey(_GUID const *, void *, ::Common::RegistryKey *, unsigned short *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?SRCachePackageFamilyFromSid@AppContainerRegistration@@CAJPEBU_GUID@@AEAVManager_NoThrow@Cache@StateRepository@@PEAXW4CacheFlags@PackageFamily_NoThrow@Entity@45@AEAV7845@AEA_N@Z
-    static long SRCachePackageFamilyFromSid(_GUID const *, ::StateRepository::Cache::Manager_NoThrow &, void *, int, ::StateRepository::Cache::Entity::PackageFamily_NoThrow &, bool &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?VerifyChildParentAppContainerRelationship@AppContainerRegistration@@CAJPEBU_GUID@@QEAX1PEAH@Z
     static long VerifyChildParentAppContainerRelationship(_GUID const *, void * const, void * const, int *);
